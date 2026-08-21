@@ -1,0 +1,951 @@
+"""Bounded value-neutral entity/relation references for Subject Graph cognition.
+
+Stable identities remain structural sidecars.  The graph sees only masks,
+normalized objective facts, staleness, and relation endpoint one-hots.  A
+graph token may name a reference slot through configured structural token
+ports, but this owner never ranks candidates or supplies a correct target.
+"""
+from __future__ import annotations
+
+from dataclasses import asdict, dataclass
+from typing import Any
+
+import numpy as np
+
+from .config import (
+    SUBJECT_VM_ENTITY_REFERENCE_FEATURE_WIDTH,
+    SubjectVMActivationConfig,
+)
+from .recall_request import SubjectVMCognitionOperationBatch
+
+
+ENTITY_RELATION_WORKING_SET_SCHEMA = (
+    "se-subject-vm-bounded-entity-relation-working-set-v1"
+)
+ENTITY_REFERENCE_FEATURE_NAMES = (
+    "present",
+    "observed-current",
+    "objective-fact-present",
+    "energy-ratio",
+    "retained-reference",
+    "staleness-fraction",
+)
+
+
+@dataclass
+class SubjectVMEntityRelationWorkingSetAccounting:
+    refresh_calls: int = 0
+    refreshed_rows: int = 0
+    observed_references: int = 0
+    inserted_references: int = 0
+    evicted_references: int = 0
+    expired_references: int = 0
+    dead_or_remapped_references: int = 0
+    relation_writes: int = 0
+    relation_evictions: int = 0
+    relation_drops: int = 0
+    resolved_entity_operations: int = 0
+    ambiguous_entity_operations: int = 0
+    resolved_relation_operations: int = 0
+    ambiguous_relation_operations: int = 0
+
+
+@dataclass(frozen=True)
+class SubjectVMEntityRelationWorkingSetView:
+    """One immutable row-aligned view reused by bounded cognition microsteps."""
+
+    tick: int
+    rows: np.ndarray
+    owner_entity_ids: np.ndarray
+    owner_subject_ids: np.ndarray
+    entity_ids: np.ndarray
+    subject_ids: np.ndarray
+    entity_observed: np.ndarray
+    entity_fact_present: np.ndarray
+    entity_energy_ratio: np.ndarray
+    entity_last_seen_ticks: np.ndarray
+    relation_event_ids: np.ndarray
+    relation_event_ticks: np.ndarray
+    relation_source_slots: np.ndarray
+    relation_target_slots: np.ndarray
+    retention_ticks: int
+
+    @property
+    def row_count(self) -> int:
+        return int(np.asarray(self.rows).size)
+
+    @property
+    def entity_capacity(self) -> int:
+        return int(np.asarray(self.entity_ids).shape[1])
+
+    @property
+    def relation_capacity(self) -> int:
+        return int(np.asarray(self.relation_event_ids).shape[1])
+
+    def normalized(self) -> "SubjectVMEntityRelationWorkingSetView":
+        rows = np.asarray(self.rows, dtype=np.int32)
+        owner_entities = np.asarray(self.owner_entity_ids, dtype=np.uint64)
+        owner_subjects = np.asarray(self.owner_subject_ids, dtype=np.uint64)
+        entity_ids = np.asarray(self.entity_ids, dtype=np.uint64)
+        subject_ids = np.asarray(self.subject_ids, dtype=np.uint64)
+        observed = np.asarray(self.entity_observed, dtype=bool)
+        fact_present = np.asarray(self.entity_fact_present, dtype=bool)
+        energy = np.asarray(self.entity_energy_ratio, dtype=np.float32)
+        last_seen = np.asarray(self.entity_last_seen_ticks, dtype=np.int64)
+        relation_ids = np.asarray(self.relation_event_ids, dtype=np.uint64)
+        relation_ticks = np.asarray(self.relation_event_ticks, dtype=np.int64)
+        relation_sources = np.asarray(self.relation_source_slots, dtype=np.int16)
+        relation_targets = np.asarray(self.relation_target_slots, dtype=np.int16)
+        count = int(rows.size)
+        now = int(self.tick)
+        if now < 0:
+            raise ValueError("working-set tick must be non-negative")
+        if rows.ndim != 1 or np.unique(rows).size != count:
+            raise ValueError("working-set rows must be unique and one-dimensional")
+        if owner_entities.shape != (count,) or owner_subjects.shape != (count,):
+            raise ValueError("working-set owner identities must align with rows")
+        if np.any(owner_entities == 0) or np.any(owner_subjects == 0):
+            raise ValueError("working-set owners require positive stable identities")
+        if entity_ids.ndim != 2 or entity_ids.shape[0] != count:
+            raise ValueError("working-set entity references must align with rows")
+        entity_shape = entity_ids.shape
+        for name, value in (
+            ("subject_ids", subject_ids),
+            ("entity_observed", observed),
+            ("entity_fact_present", fact_present),
+            ("entity_energy_ratio", energy),
+            ("entity_last_seen_ticks", last_seen),
+        ):
+            if value.shape != entity_shape:
+                raise ValueError(f"working-set {name} shape mismatch")
+        if entity_shape[1] < 2:
+            raise ValueError("working-set requires owner plus at least one external slot")
+        present = entity_ids != 0
+        if np.any((subject_ids != 0) != present):
+            raise ValueError("working-set entity/subject references must appear together")
+        if np.any(observed & ~present) or np.any(fact_present & ~present):
+            raise ValueError("working-set masks cannot expose an empty entity slot")
+        if np.any(last_seen[present] < 0) or np.any(last_seen[~present] != -1):
+            raise ValueError("working-set entity ticks do not match slot occupancy")
+        if np.any(last_seen[present] > now):
+            raise ValueError("working-set entity reference cannot come from the future")
+        if np.any(~np.isfinite(energy)) or np.any(energy < 0.0):
+            raise ValueError("working-set objective fact values must be finite and non-negative")
+        if np.any(energy[~fact_present] != 0.0):
+            raise ValueError("working-set missing objective facts require zero values")
+        if not np.array_equal(entity_ids[:, 0], owner_entities) or not np.array_equal(
+            subject_ids[:, 0], owner_subjects
+        ):
+            raise ValueError("working-set slot zero must bind the owner")
+        if np.any(~observed[:, 0]) or np.any(~fact_present[:, 0]):
+            raise ValueError("working-set owner reference must be current and fact-bearing")
+        if relation_ids.ndim != 2 or relation_ids.shape[0] != count:
+            raise ValueError("working-set relation references must align with rows")
+        relation_shape = relation_ids.shape
+        for name, value in (
+            ("relation_event_ticks", relation_ticks),
+            ("relation_source_slots", relation_sources),
+            ("relation_target_slots", relation_targets),
+        ):
+            if value.shape != relation_shape:
+                raise ValueError(f"working-set {name} shape mismatch")
+        relation_present = relation_ids != 0
+        if np.any(relation_ticks[relation_present] < 0) or np.any(
+            relation_ticks[~relation_present] != -1
+        ):
+            raise ValueError("working-set relation ticks do not match occupancy")
+        if np.any(relation_ticks[relation_present] > now):
+            raise ValueError("working-set relation reference cannot come from the future")
+        e = int(entity_shape[1])
+        valid_endpoints = (
+            (relation_sources >= 0)
+            & (relation_sources < e)
+            & (relation_targets >= 0)
+            & (relation_targets < e)
+            & (relation_sources != relation_targets)
+        )
+        if np.any(relation_present & ~valid_endpoints):
+            raise ValueError("working-set relation endpoint is invalid")
+        if np.any(~relation_present & ((relation_sources != -1) | (relation_targets != -1))):
+            raise ValueError("empty working-set relations require empty endpoints")
+        for batch_index in range(count):
+            active_relations = np.flatnonzero(relation_present[batch_index])
+            if active_relations.size:
+                source_slots = relation_sources[batch_index, active_relations].astype(np.int32)
+                target_slots = relation_targets[batch_index, active_relations].astype(np.int32)
+                if np.any(~present[batch_index, source_slots]) or np.any(
+                    ~present[batch_index, target_slots]
+                ):
+                    raise ValueError("working-set relation references an empty entity slot")
+        retention = int(self.retention_ticks)
+        if retention <= 0:
+            raise ValueError("working-set retention must be positive")
+        return SubjectVMEntityRelationWorkingSetView(
+            tick=now,
+            rows=rows.copy(),
+            owner_entity_ids=owner_entities.copy(),
+            owner_subject_ids=owner_subjects.copy(),
+            entity_ids=entity_ids.copy(),
+            subject_ids=subject_ids.copy(),
+            entity_observed=observed.copy(),
+            entity_fact_present=fact_present.copy(),
+            entity_energy_ratio=energy.copy(),
+            entity_last_seen_ticks=last_seen.copy(),
+            relation_event_ids=relation_ids.copy(),
+            relation_event_ticks=relation_ticks.copy(),
+            relation_source_slots=relation_sources.copy(),
+            relation_target_slots=relation_targets.copy(),
+            retention_ticks=retention,
+        )
+
+    def neural_input_values(self) -> np.ndarray:
+        """Return value-neutral features; stable identities never enter floats."""
+
+        view = self.normalized()
+        present = view.entity_ids != 0
+        age = np.where(
+            present,
+            np.maximum(int(view.tick) - view.entity_last_seen_ticks, 0),
+            0,
+        )
+        age_fraction = np.clip(
+            age.astype(np.float32) / max(float(view.retention_ticks), 1.0),
+            0.0,
+            1.0,
+        )
+        entity_features = np.stack(
+            (
+                present.astype(np.float32),
+                view.entity_observed.astype(np.float32),
+                view.entity_fact_present.astype(np.float32),
+                view.entity_energy_ratio,
+                (present & ~view.entity_observed).astype(np.float32),
+                age_fraction,
+            ),
+            axis=2,
+        )
+        if entity_features.shape[2] != SUBJECT_VM_ENTITY_REFERENCE_FEATURE_WIDTH:
+            raise RuntimeError("working-set entity feature contract drifted")
+        relation_present = view.relation_event_ids != 0
+        relation_age = np.where(
+            relation_present,
+            np.maximum(int(view.tick) - view.relation_event_ticks, 0),
+            0,
+        )
+        relation_age_fraction = np.clip(
+            relation_age.astype(np.float32) / max(float(view.retention_ticks), 1.0),
+            0.0,
+            1.0,
+        )
+        e = view.entity_capacity
+        relation_features = np.zeros(
+            (view.row_count, view.relation_capacity, 2 + 2 * e),
+            dtype=np.float32,
+        )
+        relation_features[:, :, 0] = relation_present.astype(np.float32)
+        relation_features[:, :, 1] = relation_age_fraction
+        for batch_index in range(view.row_count):
+            for relation_slot in np.flatnonzero(relation_present[batch_index]).tolist():
+                source = int(view.relation_source_slots[batch_index, relation_slot])
+                target = int(view.relation_target_slots[batch_index, relation_slot])
+                relation_features[batch_index, relation_slot, 2 + source] = 1.0
+                relation_features[batch_index, relation_slot, 2 + e + target] = 1.0
+        result = np.concatenate(
+            (
+                entity_features.reshape(view.row_count, -1),
+                relation_features.reshape(view.row_count, -1),
+            ),
+            axis=1,
+        ).astype(np.float32, copy=False)
+        if np.any(~np.isfinite(result)):
+            raise ValueError("working-set neural features must be finite")
+        return result
+
+
+class SubjectVMEntityRelationWorkingSetOwner:
+    """Host-authoritative bounded reference table with stable-owner checks."""
+
+    def __init__(
+        self,
+        *,
+        entity_capacity: int,
+        relation_capacity: int,
+        retention_ticks: int,
+        row_capacity: int,
+    ) -> None:
+        if not 2 <= int(entity_capacity) <= 16:
+            raise ValueError("working-set entity capacity must be in [2, 16]")
+        if not 1 <= int(relation_capacity) <= 32:
+            raise ValueError("working-set relation capacity must be in [1, 32]")
+        if not 1 <= int(retention_ticks) <= 65535:
+            raise ValueError("working-set retention must be in [1, 65535]")
+        if int(row_capacity) <= 0:
+            raise ValueError("working-set row capacity must be positive")
+        self.entity_capacity = int(entity_capacity)
+        self.relation_capacity = int(relation_capacity)
+        self.retention_ticks = int(retention_ticks)
+        self.row_capacity = int(row_capacity)
+        r, e, q = self.row_capacity, self.entity_capacity, self.relation_capacity
+        self.occupied = np.zeros(r, dtype=bool)
+        self.owner_entity_id = np.zeros(r, dtype=np.uint64)
+        self.owner_subject_id = np.zeros(r, dtype=np.uint64)
+        self.entity_id = np.zeros((r, e), dtype=np.uint64)
+        self.subject_id = np.zeros((r, e), dtype=np.uint64)
+        self.entity_observed = np.zeros((r, e), dtype=bool)
+        self.entity_fact_present = np.zeros((r, e), dtype=bool)
+        self.entity_energy_ratio = np.zeros((r, e), dtype=np.float32)
+        self.entity_last_seen_tick = np.full((r, e), -1, dtype=np.int64)
+        self.relation_event_id = np.zeros((r, q), dtype=np.uint64)
+        self.relation_event_tick = np.full((r, q), -1, dtype=np.int64)
+        self.relation_source_slot = np.full((r, q), -1, dtype=np.int16)
+        self.relation_target_slot = np.full((r, q), -1, dtype=np.int16)
+        self.accounting = SubjectVMEntityRelationWorkingSetAccounting()
+
+    @staticmethod
+    def snapshot_array_names() -> tuple[str, ...]:
+        return (
+            "occupied",
+            "owner_entity_id",
+            "owner_subject_id",
+            "entity_id",
+            "subject_id",
+            "entity_observed",
+            "entity_fact_present",
+            "entity_energy_ratio",
+            "entity_last_seen_tick",
+            "relation_event_id",
+            "relation_event_tick",
+            "relation_source_slot",
+            "relation_target_slot",
+        )
+
+    def _rows(self, rows: np.ndarray) -> np.ndarray:
+        normalized = np.asarray(rows, dtype=np.int32)
+        if normalized.ndim != 1 or (
+            normalized.size
+            and (
+                np.any(normalized < 0)
+                or np.any(normalized >= self.row_capacity)
+                or np.unique(normalized).size != normalized.size
+            )
+        ):
+            raise ValueError("working-set rows must be unique in-capacity indices")
+        return normalized
+
+    def initialize_rows(
+        self, rows: np.ndarray, entity_ids: np.ndarray, subject_ids: np.ndarray
+    ) -> None:
+        normalized = self._rows(rows)
+        entities = np.asarray(entity_ids, dtype=np.uint64)
+        subjects = np.asarray(subject_ids, dtype=np.uint64)
+        if entities.shape != normalized.shape or subjects.shape != normalized.shape:
+            raise ValueError("working-set owner identities must align with rows")
+        if np.any(entities == 0) or np.any(subjects == 0):
+            raise ValueError("working-set owner identities must be positive")
+        self.clear_rows(normalized)
+        self.occupied[normalized] = True
+        self.owner_entity_id[normalized] = entities
+        self.owner_subject_id[normalized] = subjects
+        self.entity_id[normalized, 0] = entities
+        self.subject_id[normalized, 0] = subjects
+
+    def _clear_relation_slots(self, row: int, slots: np.ndarray) -> None:
+        if slots.size == 0:
+            return
+        self.relation_event_id[row, slots] = 0
+        self.relation_event_tick[row, slots] = -1
+        self.relation_source_slot[row, slots] = -1
+        self.relation_target_slot[row, slots] = -1
+
+    def _clear_entity_slot(self, row: int, slot: int) -> None:
+        if slot == 0:
+            raise ValueError("working-set owner slot cannot be cleared independently")
+        linked = np.flatnonzero(
+            (self.relation_source_slot[row] == slot)
+            | (self.relation_target_slot[row] == slot)
+        )
+        self._clear_relation_slots(row, linked)
+        self.entity_id[row, slot] = 0
+        self.subject_id[row, slot] = 0
+        self.entity_observed[row, slot] = False
+        self.entity_fact_present[row, slot] = False
+        self.entity_energy_ratio[row, slot] = 0.0
+        self.entity_last_seen_tick[row, slot] = -1
+
+    def clear_rows(self, rows: np.ndarray) -> None:
+        normalized = self._rows(rows)
+        for name in self.snapshot_array_names():
+            array = getattr(self, name)
+            if name in {
+                "entity_last_seen_tick",
+                "relation_event_tick",
+                "relation_source_slot",
+                "relation_target_slot",
+            }:
+                array[normalized] = -1
+            else:
+                array[normalized] = 0
+
+    def move_rows(self, source_rows: np.ndarray, destination_rows: np.ndarray) -> None:
+        sources = self._rows(source_rows)
+        destinations = self._rows(destination_rows)
+        if sources.shape != destinations.shape:
+            raise ValueError("working-set move rows must align")
+        if np.intersect1d(sources, destinations).size:
+            raise ValueError("working-set move source/destination rows must differ")
+        if np.any(~self.occupied[sources]) or np.any(self.occupied[destinations]):
+            raise ValueError("working-set move requires occupied sources and empty destinations")
+        for name in self.snapshot_array_names():
+            array = getattr(self, name)
+            array[destinations] = array[sources]
+        self.clear_rows(sources)
+
+    @staticmethod
+    def _live_identity_map(
+        alive: np.ndarray, entity_ids: np.ndarray, subject_ids: np.ndarray
+    ) -> dict[int, int]:
+        live = np.flatnonzero(np.asarray(alive, dtype=bool))
+        entities = np.asarray(entity_ids, dtype=np.uint64)
+        subjects = np.asarray(subject_ids, dtype=np.uint64)
+        if entities.shape != subjects.shape or entities.ndim != 1:
+            raise ValueError("working-set world identities must be aligned vectors")
+        if np.any(entities[live] == 0) or np.any(subjects[live] == 0):
+            raise ValueError("working-set live identities must be positive")
+        live_entities = entities[live]
+        if np.unique(live_entities).size != live_entities.size:
+            raise ValueError("working-set live entity identities must be unique")
+        return {
+            int(entities[row]): int(subjects[row])
+            for row in live.tolist()
+        }
+
+    def _validate_owner_rows(
+        self,
+        rows: np.ndarray,
+        owner_entity_ids: np.ndarray,
+        owner_subject_ids: np.ndarray,
+    ) -> None:
+        if np.any(~self.occupied[rows]):
+            raise ValueError("working-set refresh requires initialized rows")
+        if not np.array_equal(self.owner_entity_id[rows], owner_entity_ids) or not np.array_equal(
+            self.owner_subject_id[rows], owner_subject_ids
+        ):
+            raise ValueError("working-set owner identity is stale")
+
+    def refresh_observations(
+        self,
+        *,
+        rows: np.ndarray,
+        owner_entity_ids: np.ndarray,
+        owner_subject_ids: np.ndarray,
+        owner_energy_ratio: np.ndarray,
+        observed_entity_ids: np.ndarray,
+        observed_energy_ratio: np.ndarray,
+        observed_mask: np.ndarray,
+        alive: np.ndarray,
+        world_entity_ids: np.ndarray,
+        world_subject_ids: np.ndarray,
+        tick: int,
+    ) -> SubjectVMEntityRelationWorkingSetView:
+        normalized = self._rows(rows)
+        owner_entities = np.asarray(owner_entity_ids, dtype=np.uint64)
+        owner_subjects = np.asarray(owner_subject_ids, dtype=np.uint64)
+        owner_energy = np.asarray(owner_energy_ratio, dtype=np.float32)
+        candidates = np.asarray(observed_entity_ids, dtype=np.uint64)
+        candidate_energy = np.asarray(observed_energy_ratio, dtype=np.float32)
+        mask = np.asarray(observed_mask, dtype=bool)
+        count = int(normalized.size)
+        if owner_entities.shape != (count,) or owner_subjects.shape != (count,):
+            raise ValueError("working-set refresh owner identities must align")
+        if (
+            owner_energy.shape != (count,)
+            or np.any(~np.isfinite(owner_energy))
+            or np.any(owner_energy < 0.0)
+        ):
+            raise ValueError(
+                "working-set owner energy facts must align, be finite and non-negative"
+            )
+        if candidates.ndim != 2 or candidates.shape[0] != count:
+            raise ValueError("working-set observed references must align with rows")
+        if candidate_energy.shape != candidates.shape or mask.shape != candidates.shape:
+            raise ValueError("working-set observed fact arrays must align")
+        if np.any(~np.isfinite(candidate_energy)) or np.any(candidate_energy < 0.0):
+            raise ValueError("working-set observed energy facts must be finite and non-negative")
+        if np.any(mask & (candidates == 0)) or np.any(~mask & (candidates != 0)):
+            raise ValueError("working-set observed identity mask is inconsistent")
+        if np.any(candidate_energy[~mask] != 0.0):
+            raise ValueError("working-set masked observations require zero facts")
+        self._validate_owner_rows(
+            normalized, owner_entities, owner_subjects
+        )
+        now = int(tick)
+        if now < 0:
+            raise ValueError("working-set tick must be non-negative")
+        live = self._live_identity_map(alive, world_entity_ids, world_subject_ids)
+        for batch_index, row in enumerate(normalized.tolist()):
+            owner_id = int(owner_entities[batch_index])
+            owner_subject = int(owner_subjects[batch_index])
+            if live.get(owner_id) != owner_subject:
+                raise ValueError("working-set owner is not live at refresh")
+            self.entity_id[row, 0] = np.uint64(owner_id)
+            self.subject_id[row, 0] = np.uint64(owner_subject)
+            self.entity_observed[row] = False
+            self.entity_observed[row, 0] = True
+            self.entity_fact_present[row, 0] = True
+            self.entity_energy_ratio[row, 0] = np.float32(owner_energy[batch_index])
+            self.entity_last_seen_tick[row, 0] = np.int64(now)
+
+            for slot in range(1, self.entity_capacity):
+                entity_id = int(self.entity_id[row, slot])
+                if entity_id == 0:
+                    continue
+                subject_id = int(self.subject_id[row, slot])
+                if live.get(entity_id) != subject_id:
+                    self._clear_entity_slot(row, slot)
+                    self.accounting.dead_or_remapped_references += 1
+                    continue
+                age = now - int(self.entity_last_seen_tick[row, slot])
+                if age >= self.retention_ticks:
+                    self._clear_entity_slot(row, slot)
+                    self.accounting.expired_references += 1
+
+            seen: set[int] = set()
+            for candidate_slot in range(candidates.shape[1]):
+                if not bool(mask[batch_index, candidate_slot]):
+                    continue
+                entity_id = int(candidates[batch_index, candidate_slot])
+                if entity_id == owner_id or entity_id in seen:
+                    continue
+                seen.add(entity_id)
+                subject_id = live.get(entity_id)
+                if subject_id is None:
+                    raise ValueError("working-set observation refers to a stale entity identity")
+                existing = np.flatnonzero(self.entity_id[row] == np.uint64(entity_id))
+                if existing.size:
+                    slot = int(existing[0])
+                else:
+                    empty = np.flatnonzero(self.entity_id[row, 1:] == 0) + 1
+                    if empty.size:
+                        slot = int(empty[0])
+                    else:
+                        external = np.arange(1, self.entity_capacity, dtype=np.int32)
+                        ages = self.entity_last_seen_tick[row, external]
+                        slot = int(external[int(np.argmin(ages))])
+                        self._clear_entity_slot(row, slot)
+                        self.accounting.evicted_references += 1
+                    self.entity_id[row, slot] = np.uint64(entity_id)
+                    self.subject_id[row, slot] = np.uint64(subject_id)
+                    self.accounting.inserted_references += 1
+                self.entity_observed[row, slot] = True
+                self.entity_fact_present[row, slot] = True
+                self.entity_energy_ratio[row, slot] = np.float32(
+                    candidate_energy[batch_index, candidate_slot]
+                )
+                self.entity_last_seen_tick[row, slot] = np.int64(now)
+                self.accounting.observed_references += 1
+
+            relation_present = self.relation_event_id[row] != 0
+            expired_relations = np.flatnonzero(
+                relation_present
+                & ((now - self.relation_event_tick[row]) >= self.retention_ticks)
+            )
+            self._clear_relation_slots(row, expired_relations)
+
+        self.accounting.refresh_calls += 1
+        self.accounting.refreshed_rows += count
+        return self.view(normalized, tick=now)
+
+    def record_entity_references(
+        self,
+        *,
+        rows: np.ndarray,
+        entity_ids: np.ndarray,
+        subject_ids: np.ndarray,
+        present: np.ndarray,
+        alive: np.ndarray,
+        world_entity_ids: np.ndarray,
+        world_subject_ids: np.ndarray,
+        tick: int,
+    ) -> None:
+        """Retain one provenance-resolved identity per row without inventing facts.
+
+        This is the neutral seam used by a recalled event or relation endpoint.
+        The reference is refreshed at the current cognition tick; any historical
+        age remains on the relation/event provenance rather than being rewritten
+        as a current objective observation.
+        """
+
+        normalized = self._rows(rows)
+        references = np.asarray(entity_ids, dtype=np.uint64)
+        reference_subjects = np.asarray(subject_ids, dtype=np.uint64)
+        mask = np.asarray(present, dtype=bool)
+        expected = (normalized.size,)
+        if (
+            references.shape != expected
+            or reference_subjects.shape != expected
+            or mask.shape != expected
+        ):
+            raise ValueError("working-set retained entity references must align")
+        if np.any(mask & ((references == 0) | (reference_subjects == 0))):
+            raise ValueError(
+                "working-set retained entity reference requires stable identities"
+            )
+        if np.any(~mask & ((references != 0) | (reference_subjects != 0))):
+            raise ValueError(
+                "masked working-set retained entity reference must be empty"
+            )
+        if np.any(~self.occupied[normalized]):
+            raise ValueError(
+                "working-set retained entity reference requires initialized rows"
+            )
+        now = int(tick)
+        if now < 0:
+            raise ValueError("working-set retained entity tick must be non-negative")
+        live = self._live_identity_map(
+            alive, world_entity_ids, world_subject_ids
+        )
+        for index, row in enumerate(normalized.tolist()):
+            owner_id = int(self.owner_entity_id[row])
+            owner_subject = int(self.owner_subject_id[row])
+            if live.get(owner_id) != owner_subject:
+                raise ValueError(
+                    "working-set retained entity owner is not live"
+                )
+            if not bool(mask[index]):
+                continue
+            entity_id = int(references[index])
+            subject_id = int(reference_subjects[index])
+            if live.get(entity_id) != subject_id:
+                raise ValueError(
+                    "working-set retained entity identity is stale or remapped"
+                )
+            if entity_id == owner_id:
+                self.entity_last_seen_tick[row, 0] = np.int64(now)
+                continue
+            existing = np.flatnonzero(
+                self.entity_id[row] == np.uint64(entity_id)
+            )
+            if existing.size:
+                slot = int(existing[0])
+            else:
+                empty = np.flatnonzero(self.entity_id[row, 1:] == 0) + 1
+                if empty.size:
+                    slot = int(empty[0])
+                else:
+                    external = np.arange(1, self.entity_capacity, dtype=np.int32)
+                    ages = self.entity_last_seen_tick[row, external]
+                    slot = int(external[int(np.argmin(ages))])
+                    self._clear_entity_slot(row, slot)
+                    self.accounting.evicted_references += 1
+                self.entity_id[row, slot] = np.uint64(entity_id)
+                self.subject_id[row, slot] = np.uint64(subject_id)
+                self.entity_observed[row, slot] = False
+                self.entity_fact_present[row, slot] = False
+                self.entity_energy_ratio[row, slot] = np.float32(0.0)
+                self.accounting.inserted_references += 1
+            self.entity_last_seen_tick[row, slot] = np.int64(now)
+
+    def record_relation_references(
+        self,
+        *,
+        rows: np.ndarray,
+        event_ids: np.ndarray,
+        event_ticks: np.ndarray,
+        source_entity_ids: np.ndarray,
+        target_entity_ids: np.ndarray,
+        present: np.ndarray,
+        tick: int,
+    ) -> None:
+        """Record explicit provenance-bound relations; no endpoint is inferred."""
+
+        normalized = self._rows(rows)
+        event_values = np.asarray(event_ids, dtype=np.uint64)
+        event_tick_values = np.asarray(event_ticks, dtype=np.int64)
+        source_values = np.asarray(source_entity_ids, dtype=np.uint64)
+        target_values = np.asarray(target_entity_ids, dtype=np.uint64)
+        mask = np.asarray(present, dtype=bool)
+        expected = (normalized.size,)
+        if any(
+            value.shape != expected
+            for value in (
+                event_values,
+                event_tick_values,
+                source_values,
+                target_values,
+                mask,
+            )
+        ):
+            raise ValueError("working-set relation reference arrays must align")
+        now = int(tick)
+        if now < 0:
+            raise ValueError("working-set relation tick must be non-negative")
+        for index, row in enumerate(normalized.tolist()):
+            if not bool(self.occupied[row]):
+                raise ValueError(
+                    "working-set relation reference requires an initialized owner row"
+                )
+            if not mask[index]:
+                if any(
+                    int(value[index]) != neutral
+                    for value, neutral in (
+                        (event_values, 0),
+                        (event_tick_values, -1),
+                        (source_values, 0),
+                        (target_values, 0),
+                    )
+                ):
+                    raise ValueError("masked relation reference must be structurally empty")
+                continue
+            event_id = int(event_values[index])
+            event_tick = int(event_tick_values[index])
+            source_id = int(source_values[index])
+            target_id = int(target_values[index])
+            if event_id <= 0 or source_id <= 0 or target_id <= 0 or source_id == target_id:
+                raise ValueError("working-set relation requires positive distinct identities")
+            if event_tick < 0 or event_tick > now:
+                raise ValueError("working-set relation provenance tick is invalid")
+            source = np.flatnonzero(self.entity_id[row] == np.uint64(source_id))
+            target = np.flatnonzero(self.entity_id[row] == np.uint64(target_id))
+            if source.size != 1 or target.size != 1:
+                self.accounting.relation_drops += 1
+                continue
+            existing = np.flatnonzero(
+                self.relation_event_id[row] == np.uint64(event_id)
+            )
+            if existing.size:
+                slot = int(existing[0])
+                if (
+                    int(self.relation_event_tick[row, slot]) != event_tick
+                    or int(self.relation_source_slot[row, slot]) != int(source[0])
+                    or int(self.relation_target_slot[row, slot]) != int(target[0])
+                ):
+                    raise ValueError(
+                        "working-set relation event provenance cannot be rebound"
+                    )
+            else:
+                empty = np.flatnonzero(self.relation_event_id[row] == 0)
+                if empty.size:
+                    slot = int(empty[0])
+                else:
+                    oldest_tick = np.min(self.relation_event_tick[row])
+                    oldest = np.flatnonzero(
+                        self.relation_event_tick[row] == oldest_tick
+                    )
+                    oldest_ids = self.relation_event_id[row, oldest]
+                    slot = int(oldest[int(np.argmin(oldest_ids))])
+                    self.accounting.relation_evictions += 1
+            self.relation_event_id[row, slot] = np.uint64(event_id)
+            self.relation_event_tick[row, slot] = np.int64(event_tick)
+            self.relation_source_slot[row, slot] = np.int16(source[0])
+            self.relation_target_slot[row, slot] = np.int16(target[0])
+            self.accounting.relation_writes += 1
+
+    def view(
+        self, rows: np.ndarray, *, tick: int
+    ) -> SubjectVMEntityRelationWorkingSetView:
+        normalized = self._rows(rows)
+        if np.any(~self.occupied[normalized]):
+            raise ValueError("working-set view requires initialized rows")
+        return SubjectVMEntityRelationWorkingSetView(
+            tick=int(tick),
+            rows=normalized.copy(),
+            owner_entity_ids=self.owner_entity_id[normalized].copy(),
+            owner_subject_ids=self.owner_subject_id[normalized].copy(),
+            entity_ids=self.entity_id[normalized].copy(),
+            subject_ids=self.subject_id[normalized].copy(),
+            entity_observed=self.entity_observed[normalized].copy(),
+            entity_fact_present=self.entity_fact_present[normalized].copy(),
+            entity_energy_ratio=self.entity_energy_ratio[normalized].copy(),
+            entity_last_seen_ticks=self.entity_last_seen_tick[normalized].copy(),
+            relation_event_ids=self.relation_event_id[normalized].copy(),
+            relation_event_ticks=self.relation_event_tick[normalized].copy(),
+            relation_source_slots=self.relation_source_slot[normalized].copy(),
+            relation_target_slots=self.relation_target_slot[normalized].copy(),
+            retention_ticks=self.retention_ticks,
+        ).normalized()
+
+    def validate_owners(
+        self, alive: np.ndarray, entity_ids: np.ndarray, subject_ids: np.ndarray
+    ) -> None:
+        live = np.asarray(alive, dtype=bool)
+        entities = np.asarray(entity_ids, dtype=np.uint64)
+        subjects = np.asarray(subject_ids, dtype=np.uint64)
+        if live.shape != (self.row_capacity,) or entities.shape != live.shape or subjects.shape != live.shape:
+            raise ValueError("working-set owner validation world arrays mismatch")
+        if not np.array_equal(self.occupied, live):
+            raise ValueError("working-set occupancy is stale")
+        if not np.array_equal(self.owner_entity_id[live], entities[live]) or not np.array_equal(
+            self.owner_subject_id[live], subjects[live]
+        ):
+            raise ValueError("working-set stable owner identity is stale")
+
+    def snapshot_state(self) -> dict[str, Any]:
+        return {
+            "schema": ENTITY_RELATION_WORKING_SET_SCHEMA,
+            "entity_capacity": self.entity_capacity,
+            "relation_capacity": self.relation_capacity,
+            "retention_ticks": self.retention_ticks,
+            "row_capacity": self.row_capacity,
+            "arrays": {
+                name: getattr(self, name).copy()
+                for name in self.snapshot_array_names()
+            },
+            "accounting": asdict(self.accounting),
+        }
+
+    @classmethod
+    def from_snapshot(
+        cls, payload: dict[str, Any]
+    ) -> "SubjectVMEntityRelationWorkingSetOwner":
+        if payload.get("schema") != ENTITY_RELATION_WORKING_SET_SCHEMA:
+            raise ValueError("unsupported entity/relation working-set snapshot schema")
+        owner = cls(
+            entity_capacity=int(payload["entity_capacity"]),
+            relation_capacity=int(payload["relation_capacity"]),
+            retention_ticks=int(payload["retention_ticks"]),
+            row_capacity=int(payload["row_capacity"]),
+        )
+        arrays = payload.get("arrays")
+        if not isinstance(arrays, dict):
+            raise ValueError("working-set snapshot arrays must be an object")
+        for name in owner.snapshot_array_names():
+            if name not in arrays:
+                raise ValueError(f"working-set snapshot missing array {name!r}")
+            target = getattr(owner, name)
+            value = np.asarray(arrays[name], dtype=target.dtype)
+            if value.shape != target.shape:
+                raise ValueError(f"working-set snapshot array {name!r} shape mismatch")
+            target[:] = value
+        accounting_raw = payload.get("accounting", {})
+        owner.accounting = SubjectVMEntityRelationWorkingSetAccounting(
+            **{
+                key: int(accounting_raw.get(key, default))
+                for key, default in asdict(
+                    SubjectVMEntityRelationWorkingSetAccounting()
+                ).items()
+            }
+        )
+        return owner
+
+    def clone(self) -> "SubjectVMEntityRelationWorkingSetOwner":
+        return type(self).from_snapshot(self.snapshot_state())
+
+    def diagnostics(self) -> dict[str, Any]:
+        return {
+            "schema": ENTITY_RELATION_WORKING_SET_SCHEMA,
+            "entity_capacity": self.entity_capacity,
+            "relation_capacity": self.relation_capacity,
+            "retention_ticks": self.retention_ticks,
+            "occupied_rows": int(np.count_nonzero(self.occupied)),
+            "retained_entity_references": int(np.count_nonzero(self.entity_id)),
+            "retained_relation_references": int(
+                np.count_nonzero(self.relation_event_id)
+            ),
+            "stable_ids_in_neural_features": False,
+            "adapter_candidate_ranking": False,
+            "accounting": asdict(self.accounting),
+        }
+
+
+def bind_operation_references(
+    operation: SubjectVMCognitionOperationBatch,
+    view: SubjectVMEntityRelationWorkingSetView,
+    *,
+    activation_cfg: SubjectVMActivationConfig,
+    accounting: SubjectVMEntityRelationWorkingSetAccounting | None = None,
+) -> SubjectVMCognitionOperationBatch:
+    """Resolve exact-one graph structural emissions without ranking a winner."""
+
+    normalized_view = view.normalized()
+    normalized = operation.normalized(
+        row_count=normalized_view.row_count,
+        token_width=int(np.asarray(operation.operation_tokens).shape[1]),
+    )
+    if not np.array_equal(normalized.rows, normalized_view.rows):
+        raise ValueError("cognition operation and working-set rows drifted")
+    entity_ports = np.asarray(
+        activation_cfg.entity_reference_token_ports, dtype=np.int32
+    )
+    relation_ports = np.asarray(
+        activation_cfg.relation_reference_token_ports, dtype=np.int32
+    )
+    if entity_ports.shape != (normalized_view.entity_capacity,) or relation_ports.shape != (
+        normalized_view.relation_capacity,
+    ):
+        raise ValueError("reference token ports do not match working-set capacities")
+    tokens = np.asarray(normalized.operation_tokens, dtype=np.float32)
+    entity_slots = np.full(normalized_view.row_count, -1, dtype=np.int16)
+    entity_ids = np.zeros(normalized_view.row_count, dtype=np.uint64)
+    subject_ids = np.zeros(normalized_view.row_count, dtype=np.uint64)
+    relation_slots = np.full(normalized_view.row_count, -1, dtype=np.int16)
+    relation_ids = np.zeros(normalized_view.row_count, dtype=np.uint64)
+    relation_source_ids = np.zeros(normalized_view.row_count, dtype=np.uint64)
+    relation_target_ids = np.zeros(normalized_view.row_count, dtype=np.uint64)
+    entity_present = normalized_view.entity_ids != 0
+    relation_present = normalized_view.relation_event_ids != 0
+    for index in range(normalized_view.row_count):
+        if not bool(normalized.emitted[index]):
+            continue
+        positive_entities = np.flatnonzero(tokens[index, entity_ports] > 0.0)
+        if positive_entities.size == 1:
+            slot = int(positive_entities[0])
+            if entity_present[index, slot]:
+                entity_slots[index] = np.int16(slot)
+                entity_ids[index] = normalized_view.entity_ids[index, slot]
+                subject_ids[index] = normalized_view.subject_ids[index, slot]
+                if accounting is not None:
+                    accounting.resolved_entity_operations += 1
+        elif positive_entities.size > 1 and accounting is not None:
+            accounting.ambiguous_entity_operations += 1
+        positive_relations = np.flatnonzero(tokens[index, relation_ports] > 0.0)
+        if positive_relations.size == 1:
+            slot = int(positive_relations[0])
+            if relation_present[index, slot]:
+                source_slot = int(
+                    normalized_view.relation_source_slots[index, slot]
+                )
+                target_slot = int(
+                    normalized_view.relation_target_slots[index, slot]
+                )
+                relation_slots[index] = np.int16(slot)
+                relation_ids[index] = normalized_view.relation_event_ids[index, slot]
+                relation_source_ids[index] = normalized_view.entity_ids[
+                    index, source_slot
+                ]
+                relation_target_ids[index] = normalized_view.entity_ids[
+                    index, target_slot
+                ]
+                if accounting is not None:
+                    accounting.resolved_relation_operations += 1
+        elif positive_relations.size > 1 and accounting is not None:
+            accounting.ambiguous_relation_operations += 1
+    return SubjectVMCognitionOperationBatch(
+        schema=normalized.schema,
+        operation_source=normalized.operation_source,
+        tick=normalized.tick,
+        rows=normalized.rows.copy(),
+        cognition_ordinals=normalized.cognition_ordinals.copy(),
+        emitted=normalized.emitted.copy(),
+        operation_tokens=normalized.operation_tokens.copy(),
+        query_coordinate_mask=normalized.query_coordinate_mask.copy(),
+        entity_reference_slots=entity_slots,
+        entity_reference_entity_ids=entity_ids,
+        entity_reference_subject_ids=subject_ids,
+        relation_reference_slots=relation_slots,
+        relation_reference_event_ids=relation_ids,
+        relation_source_entity_ids=relation_source_ids,
+        relation_target_entity_ids=relation_target_ids,
+    ).normalized(
+        row_count=normalized_view.row_count,
+        token_width=int(tokens.shape[1]),
+    )
+
+
+__all__ = [
+    "ENTITY_REFERENCE_FEATURE_NAMES",
+    "ENTITY_RELATION_WORKING_SET_SCHEMA",
+    "SubjectVMEntityRelationWorkingSetAccounting",
+    "SubjectVMEntityRelationWorkingSetOwner",
+    "SubjectVMEntityRelationWorkingSetView",
+    "bind_operation_references",
+]

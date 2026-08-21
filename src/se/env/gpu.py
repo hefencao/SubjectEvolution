@@ -822,6 +822,7 @@ class DeviceInformationField:
         direct_message_plan: DirectMessageObservationPlan,
         run_seed: int,
         tick: int,
+        world_stable_ids: Any | None = None,
     ) -> InformationObservation:
         """Build the policy observation batch entirely on this backend.
 
@@ -840,6 +841,15 @@ class DeviceInformationField:
         )
         partner_indices = xp.asarray(partners, dtype=xp.int32)
         energies = xp.asarray(energy, dtype=xp.float32)
+        world_ids = (
+            None
+            if world_stable_ids is None
+            else xp.asarray(world_stable_ids, dtype=xp.uint64)
+        )
+        if world_ids is not None and world_ids.shape != energies.shape:
+            raise ValueError(
+                "world stable ids must align with partner-indexed energy"
+            )
         groups = xp.asarray(group_id, dtype=xp.uint64)
         own_groups = xp.asarray(own_group_id, dtype=xp.uint64)
         # Match the CPU reference dtype exactly.  Promoting sensor quality to
@@ -967,6 +977,13 @@ class DeviceInformationField:
             )
         perceived_energy = xp.maximum(actual_partner_energy + partner_noise, 0.0)
         perceived_energy = xp.where(partner_mask, perceived_energy, 0.0).astype(xp.float32)
+        partner_entity_id = (
+            None
+            if world_ids is None
+            else xp.where(
+                partner_mask, world_ids[safe_partners], xp.uint64(0)
+            ).astype(xp.uint64)
+        )
         partner_groups = groups[safe_partners]
         group_match = (own_groups[:, None] != 0) & (own_groups[:, None] == partner_groups) & partner_mask
         partner_missing = (
@@ -997,6 +1014,7 @@ class DeviceInformationField:
             partner_mask=partner_mask,
             uncertainty=uncertainty,
             subject_vm_signals=subject_vm_signals,
+            partner_entity_id=partner_entity_id,
         )
 
     def to_numpy(self, value: Any) -> Any:

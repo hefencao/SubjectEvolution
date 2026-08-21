@@ -736,6 +736,9 @@ def run_stage_parity(
                 stable_ids=backend.asarray(
                     entity.entity_id[active], dtype=backend.xp.uint64
                 ),
+                world_stable_ids=backend.asarray(
+                    entity.entity_id, dtype=backend.xp.uint64
+                ),
                 cell_ids=backend.asarray(cells_active, dtype=backend.xp.int32),
                 partners=backend.asarray(partners, dtype=backend.xp.int32),
                 energy=backend.asarray(entity.energy, dtype=backend.xp.float32),
@@ -759,6 +762,7 @@ def run_stage_parity(
                 "partner_energy",
                 "partner_group_match",
                 "partner_mask",
+                "partner_entity_id",
                 "uncertainty",
             )
             stages.append(

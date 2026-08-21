@@ -26,6 +26,9 @@ SUBJECT_VM_STAGE3C5_SCHEMA = "partitioned-subject-graph-vm-stage3c5-objective-ev
 SUBJECT_VM_ACTIVATION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_ACTIVATION_SCHEMA = "bounded-phased-forward-routing-v1"
 SUBJECT_VM_INPUT_PORT_SCHEMA = "objective-entity-input-ports-v1"
+SUBJECT_VM_ENTITY_RELATION_WORKING_SET_INPUT_PORT_SCHEMA = (
+    "objective-entity-relation-working-set-input-ports-v1"
+)
 SUBJECT_VM_OUTPUT_PORT_SCHEMA = "action-potential-output-ports-v1"
 SUBJECT_VM_TRACE_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_TRACE_SCHEMA = "continuous-internal-token-objective-event-v1"
@@ -161,6 +164,8 @@ SUBJECT_VM_MODULATION_TARGET_NAMES = (
     "edge-bandwidth",
 )
 SUBJECT_VM_MODULATION_TARGET_WIDTH = len(SUBJECT_VM_MODULATION_TARGET_NAMES)
+SUBJECT_VM_BASE_INPUT_PORT_WIDTH = 16
+SUBJECT_VM_ENTITY_REFERENCE_FEATURE_WIDTH = 6
 SUBJECT_VM_REGION_NAMES = (
     "fast-sensorimotor",
     "persistent-state",
@@ -209,6 +214,37 @@ class SubjectVMActivationConfig:
     output_port_schema: str = SUBJECT_VM_ACTIVATION_DISABLED_SCHEMA
     activation_clip: float = 0.0
     output_clip: float = 0.0
+    entity_reference_capacity: int = 0
+    relation_reference_capacity: int = 0
+    reference_retention_ticks: int = 0
+    entity_reference_token_ports: tuple[int, ...] = ()
+    relation_reference_token_ports: tuple[int, ...] = ()
+
+
+def subject_vm_entity_relation_working_set_enabled(
+    cfg: SubjectVMActivationConfig,
+) -> bool:
+    """Return whether the activation consumes bounded structural references."""
+
+    return (
+        cfg.input_port_schema
+        == SUBJECT_VM_ENTITY_RELATION_WORKING_SET_INPUT_PORT_SCHEMA
+    )
+
+
+def subject_vm_input_port_width(cfg: SubjectVMActivationConfig) -> int:
+    """Return the exact graph-visible input width for one activation schema."""
+
+    if not subject_vm_entity_relation_working_set_enabled(cfg):
+        return SUBJECT_VM_BASE_INPUT_PORT_WIDTH
+    entity_capacity = int(cfg.entity_reference_capacity)
+    relation_capacity = int(cfg.relation_reference_capacity)
+    relation_feature_width = 2 + 2 * entity_capacity
+    return (
+        SUBJECT_VM_BASE_INPUT_PORT_WIDTH
+        + entity_capacity * SUBJECT_VM_ENTITY_REFERENCE_FEATURE_WIDTH
+        + relation_capacity * relation_feature_width
+    )
 
 
 @dataclass(frozen=True)
@@ -915,6 +951,10 @@ class SubjectVMConfig:
         }
 
     @property
+    def entity_relation_working_set_enabled(self) -> bool:
+        return subject_vm_entity_relation_working_set_enabled(self.activation)
+
+    @property
     def trace_enabled(self) -> bool:
         return self.schema in {
             SUBJECT_VM_STAGE3_SCHEMA,
@@ -1040,6 +1080,11 @@ def _load_activation_config(raw: Any) -> SubjectVMActivationConfig:
         "output_port_schema",
         "activation_clip",
         "output_clip",
+        "entity_reference_capacity",
+        "relation_reference_capacity",
+        "reference_retention_ticks",
+        "entity_reference_token_ports",
+        "relation_reference_token_ports",
     }
     unknown = sorted(set(raw) - allowed)
     if unknown:
@@ -1054,6 +1099,15 @@ def _load_activation_config(raw: Any) -> SubjectVMActivationConfig:
         ),
         activation_clip=float(raw.get("activation_clip", 0.0)),
         output_clip=float(raw.get("output_clip", 0.0)),
+        entity_reference_capacity=int(raw.get("entity_reference_capacity", 0)),
+        relation_reference_capacity=int(raw.get("relation_reference_capacity", 0)),
+        reference_retention_ticks=int(raw.get("reference_retention_ticks", 0)),
+        entity_reference_token_ports=tuple(
+            int(value) for value in raw.get("entity_reference_token_ports", ())
+        ),
+        relation_reference_token_ports=tuple(
+            int(value) for value in raw.get("relation_reference_token_ports", ())
+        ),
     )
 
 
@@ -2503,9 +2557,12 @@ def _validate_activation(cfg: SubjectVMActivationConfig) -> None:
         raise ValueError(
             f"active subject_vm requires activation schema {SUBJECT_VM_ACTIVATION_SCHEMA!r}"
         )
-    if cfg.input_port_schema != SUBJECT_VM_INPUT_PORT_SCHEMA:
+    if cfg.input_port_schema not in {
+        SUBJECT_VM_INPUT_PORT_SCHEMA,
+        SUBJECT_VM_ENTITY_RELATION_WORKING_SET_INPUT_PORT_SCHEMA,
+    }:
         raise ValueError(
-            f"active subject_vm requires input ports {SUBJECT_VM_INPUT_PORT_SCHEMA!r}"
+            "active subject_vm requires input ports from an approved objective schema"
         )
     if cfg.output_port_schema != SUBJECT_VM_OUTPUT_PORT_SCHEMA:
         raise ValueError(
@@ -2515,6 +2572,61 @@ def _validate_activation(cfg: SubjectVMActivationConfig) -> None:
         raise ValueError("subject_vm activation_clip must be in (0, 64]")
     if not 0.0 < cfg.output_clip <= 64.0:
         raise ValueError("subject_vm output_clip must be in (0, 64]")
+    if cfg.input_port_schema == SUBJECT_VM_INPUT_PORT_SCHEMA:
+        if (
+            int(cfg.entity_reference_capacity) != 0
+            or int(cfg.relation_reference_capacity) != 0
+            or int(cfg.reference_retention_ticks) != 0
+            or tuple(cfg.entity_reference_token_ports)
+            or tuple(cfg.relation_reference_token_ports)
+        ):
+            raise ValueError(
+                "legacy subject_vm input ports require disabled entity/relation references"
+            )
+        return
+    if not 2 <= int(cfg.entity_reference_capacity) <= 16:
+        raise ValueError("entity reference capacity must be in [2, 16]")
+    if not 1 <= int(cfg.relation_reference_capacity) <= 32:
+        raise ValueError("relation reference capacity must be in [1, 32]")
+    if not 1 <= int(cfg.reference_retention_ticks) <= 65535:
+        raise ValueError("reference retention ticks must be in [1, 65535]")
+    if len(tuple(cfg.entity_reference_token_ports)) != int(
+        cfg.entity_reference_capacity
+    ):
+        raise ValueError("entity reference token ports must match entity capacity")
+    if len(tuple(cfg.relation_reference_token_ports)) != int(
+        cfg.relation_reference_capacity
+    ):
+        raise ValueError("relation reference token ports must match relation capacity")
+
+
+def _validate_entity_relation_working_set(cfg: SubjectVMConfig) -> None:
+    activation = cfg.activation
+    if not cfg.entity_relation_working_set_enabled:
+        return
+    if not cfg.trace_enabled or int(cfg.trace.token_width) <= 0:
+        raise ValueError("entity/relation working set requires graph token trace")
+    entity_ports = tuple(int(value) for value in activation.entity_reference_token_ports)
+    relation_ports = tuple(
+        int(value) for value in activation.relation_reference_token_ports
+    )
+    all_ports = entity_ports + relation_ports
+    if len(set(all_ports)) != len(all_ports):
+        raise ValueError("entity/relation reference token ports must be disjoint")
+    if any(value < 0 or value >= int(cfg.trace.token_width) for value in all_ports):
+        raise ValueError("entity/relation reference token port is outside token width")
+    recall = cfg.thought_event.recall
+    if (
+        not recall.request_emission.enabled
+        or recall.request_emission.schema
+        != SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_OPERATION_SCHEMA
+        or not recall.cognitive_microstep.enabled
+        or recall.cognitive_microstep.schema
+        != SUBJECT_VM_COGNITIVE_MICROSTEP_ORDERED_BUDGET_SCHEMA
+    ):
+        raise ValueError(
+            "entity/relation working set requires ordered cognition operation scheduling"
+        )
 
 
 def _validate_trace(cfg: SubjectVMTraceConfig) -> None:
@@ -3242,6 +3354,7 @@ def validate_subject_vm_config(cfg: SubjectVMConfig) -> None:
             return
 
         _validate_activation(cfg.activation)
+        _validate_entity_relation_working_set(cfg)
         if cfg.schema == SUBJECT_VM_STAGE2_SCHEMA:
             _validate_disabled_trace(cfg.trace)
             _validate_disabled_eligibility(cfg.eligibility)
@@ -3379,6 +3492,11 @@ def _disabled_activation_payload(value: Any) -> bool:
         and value.get("output_port_schema") == SUBJECT_VM_ACTIVATION_DISABLED_SCHEMA
         and float(value.get("activation_clip", 0.0)) == 0.0
         and float(value.get("output_clip", 0.0)) == 0.0
+        and int(value.get("entity_reference_capacity", 0)) == 0
+        and int(value.get("relation_reference_capacity", 0)) == 0
+        and int(value.get("reference_retention_ticks", 0)) == 0
+        and tuple(value.get("entity_reference_token_ports", ())) == ()
+        and tuple(value.get("relation_reference_token_ports", ())) == ()
     )
 
 
@@ -3966,6 +4084,27 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
     section = payload.get("subject_vm")
     if not isinstance(section, Mapping):
         return payload
+    if isinstance(section, dict):
+        activation_section = section.get("activation")
+        if (
+            isinstance(activation_section, dict)
+            and activation_section.get(
+                "input_port_schema", SUBJECT_VM_ACTIVATION_DISABLED_SCHEMA
+            )
+            != SUBJECT_VM_ENTITY_RELATION_WORKING_SET_INPUT_PORT_SCHEMA
+            and int(activation_section.get("entity_reference_capacity", 0)) == 0
+            and int(activation_section.get("relation_reference_capacity", 0)) == 0
+            and int(activation_section.get("reference_retention_ticks", 0)) == 0
+            and tuple(activation_section.get("entity_reference_token_ports", ()))
+            == ()
+            and tuple(activation_section.get("relation_reference_token_ports", ()))
+            == ()
+        ):
+            activation_section.pop("entity_reference_capacity", None)
+            activation_section.pop("relation_reference_capacity", None)
+            activation_section.pop("reference_retention_ticks", None)
+            activation_section.pop("entity_reference_token_ports", None)
+            activation_section.pop("relation_reference_token_ports", None)
     if isinstance(section, dict) and _disabled_trace_payload(section.get("trace")):
         section.pop("trace", None)
     if isinstance(section, dict):
@@ -4187,6 +4326,9 @@ __all__ = [
     "SUBJECT_VM_KNOWLEDGE_RESPONSE_CONTEXT_BITS",
     "SUBJECT_VM_KNOWLEDGE_RESPONSE_OUTCOME_WIDTH",
     "SUBJECT_VM_KNOWLEDGE_RESPONSE_CARRIER_WIDTH",
+    "SUBJECT_VM_BASE_INPUT_PORT_WIDTH",
+    "SUBJECT_VM_ENTITY_REFERENCE_FEATURE_WIDTH",
+    "SUBJECT_VM_ENTITY_RELATION_WORKING_SET_INPUT_PORT_SCHEMA",
     "SUBJECT_VM_INPUT_PORT_SCHEMA",
     "SUBJECT_VM_MODULATION_DISABLED_SCHEMA",
     "SUBJECT_VM_MODULATION_FACT_WIDTH",
@@ -4272,6 +4414,8 @@ __all__ = [
     "SubjectVMEvaluationConfig",
     "SubjectVMFeedbackIngressConfig",
     "subject_vm_feedback_event_width",
+    "subject_vm_entity_relation_working_set_enabled",
+    "subject_vm_input_port_width",
     "subject_vm_prediction_error_feedback_start",
     "subject_vm_prediction_error_ingress_enabled",
     "subject_vm_recalled_prediction_error_feedback_start",

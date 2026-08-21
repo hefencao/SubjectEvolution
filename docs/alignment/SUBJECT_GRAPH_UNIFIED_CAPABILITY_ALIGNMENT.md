@@ -2,7 +2,7 @@
 
 > **ACTIVE ALIGNMENT AUTHORITY.** Promoted from the frozen/legacy `docs/迭代/v0.193_主体图统一能力实验重新对齐.md` source. The old path is retained byte-for-byte because frozen targets may bind its SHA; this file is the current cross-iteration direction owner.
 
-状态：**SUBJECT-NN-R0 架构边界已冻结；SUBJECT-NN-R1 ordered operation carrier 组件已支持；完整实体求解链未实现。**
+状态：**SUBJECT-NN-R0 架构边界已冻结；SUBJECT-NN-R1 ordered operation 与 SUBJECT-NN-R2 entity/relation working-set 组件已支持；完整实体求解链未实现。**
 
 ## 1. 重新对齐的根问题
 
@@ -271,4 +271,6 @@ persistent Goal
 
 在这条 production chain 建成前，assessor、probe、selector、read-only candidate study 或 threshold/no-request 学习都不得声称实体已具有相应神经认知能力。
 
-R1 已关闭其中最窄的调度/载体断点：default-off operation carrier 保存 successive graph activation 的 checked `cognition_ordinal`，fixed-budget scheduler 不因 carrier silence/no-request 提前停止或筛掉 row，首个 Shared Recall consumer 才做 legacy request 适配。这个结论不建立通用 operation route、entity/relation working set、pre-mask residual、A/B candidate 或深链压缩；因此本节 production chain 的总体门仍然开放。
+R1 已关闭最窄的调度/载体断点：default-off operation carrier 保存 successive graph activation 的 checked `cognition_ordinal`，fixed-budget scheduler 不因 carrier silence/no-request 提前停止或筛掉 row，首个 Shared Recall consumer 才做 legacy request 适配。R2 又关闭 bounded neutral address 断点：current masked partner identity/energy、provenance-resolved identity-only reference 与 explicit relation endpoint 可进入统一图，stable ID 不进入 float feature，graph structural reference 以 exactly-one emission 解析且不做 adapter ranking。
+
+R2 仍不自动把 selected ThoughtEvent 解析进 working set，也没有 `Action + target + bounded arguments` consumer、pre-mask residual、A/B autonomous candidate loop 或深链压缩；因此本节 production chain 的总体门仍然开放。

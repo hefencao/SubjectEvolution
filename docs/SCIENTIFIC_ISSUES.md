@@ -9,14 +9,14 @@
 | ID | 当前问题 | 已知边界 | 下一合法动作 |
 |---|---|---|---|
 | SUBJECT-NN-01 | persistent Goal 如何在 candidate infeasible 后保留，并与 feasibility/prediction residual 并存 | 当前 policy mask 会在 sample 前删除资源不足的 `REPRODUCE`，未满足 intent/residual 不回 Subject Graph | 先冻结 pre-mask candidate/result ABI；不得把 residual 变成 fixed utility 或 semantic subgoal |
-| SUBJECT-NN-02 | 图怎样在 A/B 等实体与 A—B relation 间形成可学习的地址与候选 | observation/trace 有部分 partner/interaction事实，但固定 graph ingress、working set 与 generic target binding 不完整 | 构建 bounded neutral entity/relation references；必须做 permutation、owner-remap、missing/stale controls |
-| SUBJECT-NN-03 | 多个持续 cognition item 的优先顺序与 route 怎样表达 | R1 已实现每 activation 一条 operation、checked `cognition_ordinal` 与 fixed-budget continuation；首个 consumer 仍固定为 Shared Recall，一次 activation 多输出/多 route 尚未实现 | 保持 emission order 为唯一顺序；R2/R3 分别补结构引用与 candidate route，不加 priority scalar/argmax/semantic stop |
+| SUBJECT-NN-02 | 图怎样在 A/B 等实体与 A—B relation 间形成可学习的地址与候选 | R2 已实现 bounded neutral entity/relation slot、partner fact ingress 与 exact-one graph reference binding；selected recall 尚未自动更新 working set，Action target consumer 不存在 | R3 复用 R2 reference 构建 candidate；R4 再补 automatic recall/multi-evidence update，继续保留 permutation/remap/stale controls |
+| SUBJECT-NN-03 | 多个持续 cognition item 的优先顺序与 route 怎样表达 | R1 已实现 graph-emission ordinal/fixed budget，R2 让 operation 可引用结构 slot；首个 consumer 仍固定为 Shared Recall，一次 activation 多输出/多 consumer route 尚未实现 | 保持 emission order 为唯一顺序；R3 补 candidate consumer route，不加 priority scalar/argmax/semantic stop |
 | SUBJECT-NN-04 | prediction 怎样比较 `candidate(A)` 与 `candidate(B)` | current candidate projection只含 feasibility 已允许的 canonical Action，不含 target/resource arguments | 支持 pre-mask `Action + target + bounded arguments -> predicted facts/residual`；最终执行 mask仍归 ordinary policy |
 | SUBJECT-NN-05 | 完整深链怎样经训练压缩成浅映射 | existing plasticity/PC0 transport可复用，但 production 没有 multi-operation trajectory learning contract | 完整链先可执行；再做 cognition-depth、credit/memory cuts、relation permutation、availability reversal 与 held transfer |
 | PRED-ASSESSOR-01 | objective/world evidence 能否替代 manual prediction scorer | OA0 source contract与 pre-freeze diagnostic保留，未冻结 target | `HOLD_USER_REPRIORITIZED`；fresh `74501..74508` 继续禁止，不阻塞 SUBJECT-NN production work |
 | VALUE-01 | residual/candidate relevance 如何形成内生 value 而非 designer reward | Objective-Fact 与 signed residual 只描述事实/误差；SG-57 只关闭 resource0 bounded composition | 等 carrier/addressing/candidate chain存在后再定位；禁止固定 energy value 或 correct-target reward |
 | SG-11 | high-confidence policy 下如何内生产生 alternative-Action exposure，并与 delayed credit / retained state 协同 | G4 static recoding 已资格，reversal 未资格；oracle exposure只证明 downstream sufficiency，既有局部 rescue 已冻结 | 当前 parked；未来恢复仍禁止 phase/correct-Action/oracle/latest/terminal selector |
-| SG-10 | Shared ThoughtEvent single selected-event / finite working set 对一般 cognition 是否足够 | LRQ0/RBW0等关闭 bounded query/read component；当前仍无 multi-evidence entity/relation working set | 由 X/Y→A→B 链的 R4 切片定位；不得 oracle 选正确 memory |
+| SG-10 | Shared ThoughtEvent single selected-event / finite working set 对一般 cognition 是否足够 | LRQ0/RBW0等关闭 bounded query/read；R2 关闭 entity/relation reference table，但 selected recall 仍单 event 且不会自动写入 working set | 由 X/Y→A→B 链的 R4 multi-evidence/visited-set 切片定位；不得 oracle 选正确 memory |
 | ENV-01 | 环境多元性是否足以支撑更一般主体能力 | 已有 multi-axis object/process/niche/custody substrate，正式多元资格仍 parked | 先推进主体 cognition；不得按 alive、谱系比例或单资源库存闭环调环境 |
 | LANG-01 | signal/communication 何时可称语言或认知 token | transport 与部分 communication substrate 已有，跨情境组合、指称与未见组合未资格 | 必须有符号置换、未见组合、因果使用与成本控制；不得把固定路标码叫词义 |
 
@@ -56,7 +56,7 @@ World feedback: transfer/resistance/resource delta
 - `requested=false`/`stopped_no_request` 只是 legacy carrier/scheduler 事实，不是 completion claim；
 - 若未来一次 activation 多输出，必须保存 graph causal emission order，adapter 不得排序或 argmax。
 
-Goal、residual、candidate 与 recall evidence 的**并存能力仍未关闭**：R1 只有 ordered token carrier，没有 bounded entity/relation/item working set。不得从“scheduler 会继续运行”外推为“Goal 已被网络保持”。
+Goal、residual、candidate 与 recall evidence 的**并存能力仍未关闭**：R2 只有 bounded entity/relation reference table，不是通用 latent-item/Goal/candidate memory；selected recall 也尚未自动更新它。不得从“scheduler 会继续运行”或“A/B slot 可寻址”外推为“Goal 已被网络保持”或“A→B 已能求解”。
 
 ## 5. 深链压缩的资格边界
 

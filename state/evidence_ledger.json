@@ -2372,6 +2372,24 @@
         "src/se/runtime/subject_vm_activation.py"
       ],
       "claim_boundary": "Carrier/order/fixed-budget scheduler component only. First consumer is Shared Recall; no generic route, cross-tick operation queue, entity/relation working set, Action target/arguments, infeasible-intent residual, autonomous A/B solver, Goal completion, trajectory compression, value, planner, Desire or topology claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
+      "experiment_id": "SUBJECT-NN-R2",
+      "class": "ENGINEERING_COMPONENT",
+      "status": "SUPPORTED_DEFAULT_OFF_FULL_VALIDATED",
+      "summary": "A default-off bounded entity-local working set now exposes masked current partner identity/energy and explicit provenance-resolved entity/relation references to the unified Subject Graph. Stable uint64 identities remain sidecars; neural inputs contain only masks, normalized objective energy facts, staleness and relation endpoint one-hots. Identity-only recall does not invent facts, relation provenance cannot be rebound, exact-one graph structural emissions resolve without argmax/ranking, and one immutable view is reused across cognition ordinals. Entity/relation permutation, availability reversal, ambiguity, expiry/remap/eviction, dynamic-width lifecycle/checkpoint and CPU/GPU parity controls pass.",
+      "artifacts": [
+        "docs/results/SUBJECT_NN_R2_ENTITY_RELATION_WORKING_SET_COMPONENT.md",
+        "tests/test_subject_vm_entity_relation_working_set.py",
+        "src/se/subject_vm/entity_relation_working_set.py",
+        "src/se/subject_vm/ports.py",
+        "src/se/subject_vm/runtime.py",
+        "src/se/runtime/subject_vm_activation.py",
+        "src/se/information.py",
+        "src/se/env/gpu.py"
+      ],
+      "claim_boundary": "Neutral bounded entity/relation reference and partner-fact ingress component only. No automatic selected-ThoughtEvent ingestion, semantic relation meaning, generic Action candidate target/arguments, pre-mask infeasible residual, autonomous A/B solving, multi-evidence recall, Goal completion, trajectory compression, value, planner, Desire or topology claim."
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 > **研究线级长期对齐权威。规范语言：中文。** PRED / Goal-driven cognition 在 PRED-GOAL-R0 之后必须读取本文。本文规定 request、prediction、Goal/subgoal update 与其它 ThoughtEvent 如何获得训练 credit；不新增永久 `TeacherNetwork`、语义化 reward port 或 Goal/Q owner。代码标识、协议字段和任务标签保持原文。
 
-状态：**PRED-PC0 + PRED-GOAL-PC1 DEVELOPMENT-SUPPORTED / SUBJECT-NN-R1 ORDERED CARRIER SUPPORTED / TRUE TRAJECTORY CREDIT OPEN / PRED-OA0 HOLD**。
+状态：**PRED-PC0 + PRED-GOAL-PC1 DEVELOPMENT-SUPPORTED / SUBJECT-NN-R1 ORDERED CARRIER + SUBJECT-NN-R2 ENTITY-RELATION REFERENCES SUPPORTED / TRUE TRAJECTORY CREDIT OPEN / PRED-OA0 HOLD**。
 
 ## 1. 为什么复杂 cognition 不能主要依赖 terminal-only credit
 
@@ -172,4 +172,4 @@ knowledge/social route 的边界同时收窄：`KnowledgeVerificationCreditAudit
 
 对于 `persistent reproduction Goal -> energy residual -> A insufficient -> B viable`，process-credit 的下一职责是等待真实 ordered operation trajectory 存在后，绑定每步的 candidate/result/provenance，而不是预先给 request 或 B target 打分。深链压缩资格至少要比较相同 held task 下的 cognition depth，并做 credit cut、memory cut、entity/relation permutation 与 availability reversal；terminal outcome 校准 trajectory，局部 objective prediction/feasibility evidence只评价真正获得证据的 step。
 
-R1 已提供 ordinal-bearing operation carrier 与 intermediate/final ThoughtEvent identity 的调度基础，但 operation 仍只有 Shared Recall consumer，且不含 entity/candidate/result provenance。它不是“真实 ordered solving trajectory 已存在”的充分条件。process-credit 不得仅按 ordinal 奖励较早/较晚步骤，也不得把 emitted/silent 当正确 request/stop 标签；必须等待后续 working-set 与 candidate/residual owner 形成可核验 step content。
+R1 已提供 ordinal-bearing operation carrier 与 intermediate/final ThoughtEvent identity 的调度基础；R2 已让 operation 可引用 bounded entity/relation provenance，但首个 consumer 仍只有 Shared Recall，selected evidence 不自动更新 working set，且没有 Action candidate/result。二者不是“真实 ordered solving trajectory 已存在”的充分条件。process-credit 不得仅按 ordinal 或 A/B slot 奖励较早/较晚步骤，也不得把 emitted/silent 当正确 request/stop 标签；必须等待 candidate/residual owner 形成可核验 step content。

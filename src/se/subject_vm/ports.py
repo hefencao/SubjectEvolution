@@ -1,7 +1,19 @@
 """Approved objective input and action-potential output port adapters."""
 from __future__ import annotations
 
+from typing import TYPE_CHECKING
+
 import numpy as np
+
+from .config import (
+    SUBJECT_VM_ENTITY_REFERENCE_FEATURE_WIDTH,
+    SubjectVMActivationConfig,
+    subject_vm_entity_relation_working_set_enabled,
+    subject_vm_input_port_width,
+)
+
+if TYPE_CHECKING:
+    from .entity_relation_working_set import SubjectVMEntityRelationWorkingSetView
 
 SUBJECT_VM_INPUT_PORTS = (
     "constant-one",
@@ -22,6 +34,54 @@ SUBJECT_VM_INPUT_PORTS = (
     "retained-policy-state-3",
 )
 SUBJECT_VM_OUTPUT_PORTS = tuple(f"action-potential-{index}" for index in range(8))
+SUBJECT_VM_ENTITY_REFERENCE_FEATURE_NAMES = (
+    "present",
+    "observed-current",
+    "objective-fact-present",
+    "energy-ratio",
+    "retained-reference",
+    "staleness-fraction",
+)
+
+
+def subject_vm_input_port_names(
+    cfg: SubjectVMActivationConfig,
+) -> tuple[str, ...]:
+    """Return stable names for one configured objective ingress schema."""
+
+    if not subject_vm_entity_relation_working_set_enabled(cfg):
+        return SUBJECT_VM_INPUT_PORTS
+    if (
+        len(SUBJECT_VM_ENTITY_REFERENCE_FEATURE_NAMES)
+        != SUBJECT_VM_ENTITY_REFERENCE_FEATURE_WIDTH
+    ):
+        raise RuntimeError("subject_vm entity reference feature names drifted")
+    entity_capacity = int(cfg.entity_reference_capacity)
+    entity_names = tuple(
+        f"entity-reference-{slot}-{feature}"
+        for slot in range(entity_capacity)
+        for feature in SUBJECT_VM_ENTITY_REFERENCE_FEATURE_NAMES
+    )
+    relation_names: list[str] = []
+    for slot in range(int(cfg.relation_reference_capacity)):
+        relation_names.extend(
+            (
+                f"relation-reference-{slot}-present",
+                f"relation-reference-{slot}-staleness-fraction",
+            )
+        )
+        relation_names.extend(
+            f"relation-reference-{slot}-source-slot-{entity_slot}"
+            for entity_slot in range(entity_capacity)
+        )
+        relation_names.extend(
+            f"relation-reference-{slot}-target-slot-{entity_slot}"
+            for entity_slot in range(entity_capacity)
+        )
+    result = SUBJECT_VM_INPUT_PORTS + entity_names + tuple(relation_names)
+    if len(result) != subject_vm_input_port_width(cfg):
+        raise RuntimeError("subject_vm dynamic input port names drifted")
+    return result
 
 
 def build_objective_input_ports(
@@ -35,8 +95,10 @@ def build_objective_input_ports(
     signals: np.ndarray,
     uncertainty: np.ndarray,
     retained_policy_state: np.ndarray,
+    activation_config: SubjectVMActivationConfig | None = None,
+    entity_relation_working_set: "SubjectVMEntityRelationWorkingSetView | None" = None,
 ) -> np.ndarray:
-    """Build the fixed Stage-2 input vector without subjective interpretation."""
+    """Build objective ports plus an optional value-neutral structural view."""
     energy = np.asarray(energy, dtype=np.float32)
     integrity = np.asarray(integrity, dtype=np.float32)
     fertility = np.asarray(fertility, dtype=np.float32)
@@ -62,15 +124,41 @@ def build_objective_input_ports(
     if max_energy <= 0.0:
         raise ValueError("subject_vm max_energy must be positive")
 
-    result = np.empty((count, len(SUBJECT_VM_INPUT_PORTS)), dtype=np.float32)
-    result[:, 0] = 1.0
-    result[:, 1] = np.clip(energy / float(max_energy), 0.0, 1.5)
-    result[:, 2] = np.clip(integrity, 0.0, 1.0)
-    result[:, 3] = np.clip(fertility, 0.0, 2.0)
-    result[:, 4:8] = np.clip(local_resources / capacities[None, :], 0.0, 1.5)
-    result[:, 8:11] = signals
-    result[:, 11] = uncertainty.mean(axis=1)
-    result[:, 12:16] = retained_policy_state
+    base = np.empty((count, len(SUBJECT_VM_INPUT_PORTS)), dtype=np.float32)
+    base[:, 0] = 1.0
+    base[:, 1] = np.clip(energy / float(max_energy), 0.0, 1.5)
+    base[:, 2] = np.clip(integrity, 0.0, 1.0)
+    base[:, 3] = np.clip(fertility, 0.0, 2.0)
+    base[:, 4:8] = np.clip(local_resources / capacities[None, :], 0.0, 1.5)
+    base[:, 8:11] = signals
+    base[:, 11] = uncertainty.mean(axis=1)
+    base[:, 12:16] = retained_policy_state
+    working_set_enabled = bool(
+        activation_config is not None
+        and subject_vm_entity_relation_working_set_enabled(activation_config)
+    )
+    if not working_set_enabled:
+        if entity_relation_working_set is not None:
+            raise ValueError(
+                "legacy subject_vm inputs cannot consume an entity/relation working set"
+            )
+        result = base
+    else:
+        if entity_relation_working_set is None:
+            raise ValueError(
+                "entity/relation subject_vm inputs require a working-set view"
+            )
+        structural = np.asarray(
+            entity_relation_working_set.neural_input_values(), dtype=np.float32
+        )
+        expected_width = subject_vm_input_port_width(activation_config) - len(
+            SUBJECT_VM_INPUT_PORTS
+        )
+        if structural.shape != (count, expected_width):
+            raise ValueError(
+                "subject_vm entity/relation working-set neural width mismatch"
+            )
+        result = np.concatenate((base, structural), axis=1)
     if np.any(~np.isfinite(result)):
         raise ValueError("subject_vm objective input ports must be finite")
     return result
@@ -78,6 +166,8 @@ def build_objective_input_ports(
 
 __all__ = [
     "SUBJECT_VM_INPUT_PORTS",
+    "SUBJECT_VM_ENTITY_REFERENCE_FEATURE_NAMES",
     "SUBJECT_VM_OUTPUT_PORTS",
     "build_objective_input_ports",
+    "subject_vm_input_port_names",
 ]

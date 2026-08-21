@@ -126,7 +126,7 @@ world history、graph token history、local eligibility、subject-owned memory �
 - 属于 config/checkpoint/clone identity；
 - search/read/ingress/parent-link 有独立计数成本。
 
-所有现有 schema 每次 request 仍只选择一个历史 event，request 只保存一个 excluded event identity，且 ThoughtEvent core 没有 entity/relation working-set references。graph retained node state 可承载额外时间信息，但当前执行只实际读写 state coordinate 0；配置允许的更宽 `node_state_width` 不得被解释为已实现多 item recurrent state。multi-history/multi-head 与 bounded entity/relation working set 尚未成为通用能力。历史 T3～T8 及后续 recall mechanism 的资格与数值不在本文维护，见 `docs/results/` 与 machine ledgers。
+所有现有 schema 每次 request 仍只选择一个历史 event，request 只保存一个 excluded event identity。R2 已增加独立于 ThoughtEvent core 的 opt-in bounded entity/relation address view：它可保留 current/provenance-resolved identity 与 explicit event endpoints，但 selected recall 尚不自动写入该 view，multi-history/multi-head 仍不存在。graph retained node state 可承载额外时间信息，但当前执行只实际读写 state coordinate 0；配置允许的更宽 `node_state_width` 不得被解释为已实现多 item recurrent state。历史 T3～T8 及后续 recall mechanism 的资格与数值不在本文维护，见 `docs/results/` 与 machine ledgers。
 
 PRED-CTX0 之后需进一步区分 **memory selection bandwidth** 与 **token read bandwidth**。ThoughtEvent token 已可保存多个 graph-produced latent coordinates；若 goal/desire/intermediate solution 已形成于该 latent state，不应复制成新的 Goal owner。当前 T3/PRED-CTX0 的主要结构限制之一是 single ingress path：一个 selected ThoughtEvent 即使含多个相关 latent coordinates，也只能通过一个固定 `node_recall_port/node_recall_gate` 回到 live graph。后续扩展必须新增 opt-in bounded schema，保留旧 single-path schema 的冻结语义；branch-specific predictor/solver 只可产生共享 recall request/query，不得各自拥有 memory selector。
 
@@ -294,6 +294,7 @@ VM 自身不得把 assessment、source-count、result label 或 observer utility
 - configuration 与 port contract；
 - storage 与 lifecycle；
 - activation 与 runtime orchestration；
+- bounded entity/relation structural working set、neutral ingress 与 operation reference binding；
 - trace 与 delayed association；
 - eligibility 与 modulation；
 - transaction、guarded live write 与 update safety；
@@ -329,6 +330,7 @@ VM 自身不得把 assessment、source-count、result label 或 observer utility
 - 语义中立 categorical sampling trace，可导出完整 mask、logits、probability、CDF 与 draw，但不进入 checkpoint 或 branch identity；
 - 外部只读诊断研究。
 - default-off 的逐 activation ordered cognition operation carrier、Shared Recall consumer adapter 与 fixed-budget all-active-row scheduler；
+- default-off bounded entity/relation working-set owner、masked partner identity/energy ingress、structural sidecar、exact-one graph reference binding 与 lifecycle/checkpoint route；
 
 尚未授权或尚未作为通用能力实现：
 
@@ -337,7 +339,7 @@ VM 自身不得把 assessment、source-count、result label 或 observer utility
 - 永久 retention；
 - learned attention/addressing weight；
 - Goal 与 feasibility/prediction residual 的并存生产路径；
-- bounded entity/relation working set 与 generic target references；
+- automatic selected-recall/multi-evidence 到 entity/relation working set 的更新，以及 ordinary Action generic target consumer；
 - `Action + target + bounded arguments` 的 pre-mask candidate prediction；
 - generic CognitionOperation route/address 与一次 activation 多 operation emission；
 - multi-operation trajectory 到浅映射的 production learning/资格；

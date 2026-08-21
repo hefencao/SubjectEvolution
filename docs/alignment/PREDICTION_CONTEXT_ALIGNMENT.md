@@ -2,7 +2,7 @@
 
 > **LINE-SCOPED ALIGNMENT AUTHORITY.** Required when the active research line enters prediction-context work. Legacy target-bound source remains immutable at its old iteration path.
 
-状态：**SUBJECT-NN-R1 ORDERED CARRIER SUPPORTED / ENTITY-RELATION CONTEXT GAP ACTIVE**。本文不把 carrier 组件外推为 entity/candidate context，也不预授权新的 formal experiment。
+状态：**SUBJECT-NN-R1 ORDERED CARRIER + SUBJECT-NN-R2 NEUTRAL ENTITY-RELATION CONTEXT COMPONENT SUPPORTED / PARAMETERIZED CANDIDATE CONTEXT GAP ACTIVE**。本文不把 reference component 外推为完整 candidate context，也不预授权新的 formal experiment。
 
 ## 1. 背景与重新定位
 
@@ -160,17 +160,17 @@ C_t + Action + target_entity_reference + bounded argument coordinates
 
 这些引用是 value-neutral objective addresses，不是 friend/enemy/trust 或 correct-target label。prediction 必须能评估尚被 ordinary executor 判为 infeasible 的 intent；最终 feasibility mask 与 sampling authority仍归 policy/world owner。
 
-R1 现在能保存 successive activation 的 operation 顺序，并让 cognition 在 fixed budget 内不因 no-request 终止；它没有扩大 `C_t`。当前 operation token 没有 entity/relation reference、generic route 或 candidate binding，Shared Recall 也仍是唯一 consumer。下一 source-first 审查仍必须从 ordinary observation/identity/relation owners 建立中立 working-set view，不能把 A/B 作为 query/target sidecar 写入 carrier。
+R1 保存 successive activation 的 operation 顺序，并让 cognition 在 fixed budget 内不因 no-request 终止。R2 已扩大 `C_t` 的中立结构部分：current masked partner identity/energy 与 provenance-resolved entity/relation reference 可进入 bounded working set，stable identity 只作 sidecar；operation 可从 graph structural emission 解析 exactly-one reference。R2 不会把 A/B 写成 correct target，也没有 Action candidate consumer、automatic selected-recall ingestion 或 residual result。因此下一 source-first 审查是让 pre-mask prediction 消费 `Action + R2 target reference + bounded arguments`，不是再造 relation/value owner。
 
 ## 7. 下一 source-first 审查顺序
 
 在新增实验或机制前，依次回答：
 
 1. **现有 recall 时序**：是否已经是 current observation -> same-tick strict-prior recall -> full activation；如果不是，缺的是 query/addressing 还是 phase wiring？
-2. **现有 relation owner**：硬编码 relationship 字段在哪里、由谁更新、是否已经有 graph-local relation state / interaction trace 可复用？
+2. **现有 relation owner**：R2 structural reference 已可寻址哪些 ordinary event/endpoint；哪些 selected ThoughtEvent provenance 仍需 owner-local 自动 ingestion，哪些 relation-local state 仍不存在？
 3. **现有 Objective-Fact / adapter**：actor-external target/source facts 是否已存在但未进 prediction；21D scale normalization 是否已有 owner？
 4. **现有 prediction ingress**：prediction readout 能否直接消费 current fact + recalled state + relation-addressed carrier，还是 source representation 在进入 terminal prediction node 前被丢失？
-5. 只有确认现有 owner 不能解释具体 observation 后，才允许提出新的 relation/addressing/adapter mechanism，并填写 governance `new_mechanism_gate`。
+5. 只有确认现有 owner 不能解释具体 observation 后，才允许提出新的 candidate/residual 或 recall-ingestion mechanism，并填写 governance `new_mechanism_gate`。
 
 ## 8. 当前非目标
 

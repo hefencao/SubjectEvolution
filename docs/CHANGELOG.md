@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.201.0 — bounded entity/relation working set
+
+- Added a default-off entity-local working-set schema that exposes masked current partner identity/energy and explicit provenance-resolved entity/relation references to the unified Subject Graph. Stable identities remain structural sidecars; graph floats contain only objective masks/facts, staleness and relation endpoint one-hots.
+- Added exact-one graph structural reference binding without priority, `argmax` or adapter ranking, plus bounded retention/eviction, lifecycle, checkpoint/restore/clone and same-view reuse across ordered cognition ordinals. Identity-only recall does not invent an energy fact and relation event provenance cannot be rebound.
+- Preserved legacy 16D input and ThoughtEvent address identities, added CPU/GPU masked partner-identity parity, and kept the claim boundary below automatic recall ingestion, Action target/arguments, pre-mask residual solving, autonomous A→B cognition, multi-evidence recall and trajectory compression.
+
 ## v0.200.0 — ordered cognition operation carrier
 
 - Added a default-off `SubjectVMCognitionOperationBatch` that preserves one graph-produced operation per activation with explicit `cognition_ordinal`; the carrier has no request threshold, priority score, completion flag, semantic Goal, or value field.

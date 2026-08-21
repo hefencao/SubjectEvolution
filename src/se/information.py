@@ -172,6 +172,10 @@ class InformationObservation:
     # consumed by legacy policy or Subject Graph unless a later subject-owned
     # ingress explicitly opts in.
     environment_observation: Any | None = None
+    # Stable partner identity is an objective structural sidecar.  It is never
+    # converted to a floating neural feature; the opt-in Subject-VM working set
+    # uses it only for slot binding, lifecycle validation and provenance.
+    partner_entity_id: np.ndarray | None = None
 
 
 @dataclass(frozen=True)
@@ -919,6 +923,9 @@ class InformationSystem:
             )
         perceived_energy = np.maximum(actual_partner_energy + partner_noise, 0.0)
         perceived_energy = np.where(partner_mask, perceived_energy, 0.0).astype(np.float32)
+        partner_entity_id = np.where(
+            partner_mask, stable_ids[safe_partners], np.uint64(0)
+        ).astype(np.uint64, copy=False)
         own_groups = group_id[active, None]
         partner_groups = group_id[safe_partners]
         group_match = (own_groups != 0) & (own_groups == partner_groups) & partner_mask
@@ -952,4 +959,5 @@ class InformationSystem:
             uncertainty=uncertainty,
             subject_vm_signals=subject_vm_signals,
             received_signal_events=received_signal_events,
+            partner_entity_id=partner_entity_id,
         )

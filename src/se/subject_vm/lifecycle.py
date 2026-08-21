@@ -5,7 +5,11 @@ from dataclasses import dataclass
 
 import numpy as np
 
-from .config import SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA, subject_vm_feedback_event_width
+from .config import (
+    SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA,
+    subject_vm_feedback_event_width,
+    subject_vm_input_port_width,
+)
 from .storage import ACTIVATION_PHASE_MASK, SUPPORTED_OPERATOR_IDS, SubjectVMStorage
 from .feedback_ingress import SubjectVMFeedbackIngressAccounting
 from .feedback_plasticity import SubjectVMFeedbackPlasticityAccounting
@@ -330,8 +334,9 @@ def _mutate_topology_row(
     expressed = np.flatnonzero(storage.node_expressed[child_row])
     if expressed.size and _draw(seed, 90) < float(cfg.node_input_probability):
         node = int(expressed[int(_draw(seed, 91) * expressed.size) % expressed.size])
-        choice = int(_draw(seed, 92) * 17) % 17
-        port = -1 if choice == 16 else choice
+        input_width = subject_vm_input_port_width(storage.cfg.activation)
+        choice = int(_draw(seed, 92) * (input_width + 1)) % (input_width + 1)
+        port = -1 if choice == input_width else choice
         storage.node_input_port[child_row, node] = np.int16(port)
         storage.node_input_gate[child_row, node] = np.float32(
             0.0 if port < 0 else _nonzero_gate(cfg, seed, 93, float(storage.node_input_gate[child_row, node]))

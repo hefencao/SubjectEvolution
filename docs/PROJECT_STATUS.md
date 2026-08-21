@@ -1,14 +1,14 @@
 # SubjectEvolution 当前项目状态
 
-版本：**0.200.0**
+版本：**0.201.0**
 
 当前状态的机器入口是 `state/governance_manifest.json` 及 capability / experiment / hypothesis / decision / evidence 五个 registry；本页只保留当前能力边界、活动任务与下一合法动作。冻结数字与历史叙事只查 `docs/results/`，长期规则只查 manifest 指向的 `docs/alignment/` owner。
 
 ## 1. 当前活动任务
 
-- active experiment：`SUBJECT-NN-R1`。
+- active experiment：`SUBJECT-NN-R2`。
 - machine status：`COMPLETE_COMPONENT_SUPPORTED`。
-- global `next_experiment_ids=[]`；R2 尚需单独 source-first 准入，不能把后续完整方案一次预装。
+- global `next_experiment_ids=[]`；R3 尚需单独 source-first 准入，不能把后续完整方案一次预装。
 - Git work type：`[EVOLVE-SUBJECT]`。
 - `PRED-OA0` 保持 `HOLD_USER_REPRIORITIZED`：pre-freeze diagnostic 保留，canonical target 未冻结，fresh `74501..74508` 继续禁止。
 
@@ -26,7 +26,7 @@ persistent reproduction Goal(X,Y)
 
 这些名称是 observer 可读描述；Subject Graph 不接收 correct A/B、Goal/satisfied、correct query/Action 或 fixed energy value。
 
-## 2. R1 已关闭的能力切片
+## 2. R1 / R2 已关闭的能力切片
 
 `SUBJECT-NN-R1` 已实现 default-off ordered cognition operation carrier 与匹配 scheduler：
 
@@ -40,30 +40,42 @@ persistent reproduction Goal(X,Y)
 
 组件结论与逐步例子见 `docs/results/SUBJECT_NN_R1_ORDERED_COGNITION_OPERATION_COMPONENT.md`。
 
+`SUBJECT-NN-R2` 进一步实现 default-off bounded entity/relation working set 与 neutral ingress：
+
+- current partner stable identity 与 energy 按最终 perception mask 在 CPU/GPU 一致产生；masked slot 的 identity/fact 同时归零；
+- slot 0 固定 self；其它 slot 可保存 current observation 或 provenance-resolved identity-only reference，二者通过 `observed-current` / `objective-fact-present` 明确区分；
+- stable entity/subject/event identity 只在 uint64 sidecar/lifecycle/provenance 中存在，graph float input 只有 mask、normalized energy、staleness 与 relation endpoint one-hot；
+- explicit ordinary provenance 可写 A—B relation，即使 B 不是 current partner；identity-only B 不伪造 B.energy；
+- graph operation 只在 exactly-one positive structural port 时解析 entity/relation，多激活 fail closed，不做 adapter ranking/`argmax`；
+- initial activation 与同 world tick 的所有 ordered microstep 复用同一个 immutable view，先后仍只由 graph emission / `cognition_ordinal` 给出；
+- bounded capacity/retention/eviction、death/remap、birth/compaction、checkpoint/restore/clone 与 dynamic input width 已接入；legacy 16D input 与 ThoughtEvent address key 保持不变。
+
+组件结论与 A—B identity-only 示例见 `docs/results/SUBJECT_NN_R2_ENTITY_RELATION_WORKING_SET_COMPONENT.md`。
+
 ## 3. 仍然开放的真实神经能力缺口
 
-R1 不会让 X/Y→A→B 自动成立。当前仍缺：
+R1/R2 不会让 X/Y→A→B 自动成立。当前仍缺：
 
-1. ordinary observation 已有 `partner_energy/partner_mask`，固定 SubjectVM ingress 尚未消费；
-2. stable entity/relation identity 没有进入 bounded graph working set，generic target binding 不存在；
-3. operation 还没有通用 route/address，只能在 Shared Recall consumer seam 使用；
-4. policy feasibility mask 在 sample 前删除资源不足的 `REPRODUCE`，未满足 intent/residual 不回图；
-5. candidate prediction 只含 feasibility 已允许的 canonical Action，不含 target/resource arguments；
-6. Shared Recall 一次仍只返回一个 selected event，A transfer 与 A—B relation 不能作为多个结构引用共同保持；
+1. selected ThoughtEvent/relation evidence 尚未自动写入 working set；当前 production route 只有 explicit provenance API，R2 view 在本 world tick 内 immutable；
+2. operation 还没有通用 consumer route，只能在 Shared Recall seam 使用；entity reference 尚未成为 ordinary Action target binding；
+3. policy feasibility mask 在 sample 前删除资源不足的 `REPRODUCE`，未满足 intent/residual 不回图；
+4. candidate prediction 只含 feasibility 已允许的 canonical Action，不含 target/resource arguments；
+5. Shared Recall 一次仍只返回一个 selected event，缺 bounded multi-evidence/visited-set update；
+6. persistent Goal、candidate residual 与 entity/relation evidence 尚无通用 multi-item 并存合同；
 7. 配置允许的 `node_state_width > 1` 执行仍只使用 coordinate 0；
 8. production runtime 尚无完整 multi-operation trajectory → shallow mapping 的可验证学习闭环。
 
-R1 关闭的是 B 类 owner gap 中的 carrier/order 子项；A exposure、其余 B owner、C value/relevance、D learning/selection 与 E identifiability 仍开放。
+R1 关闭 carrier/order 子项，R2 关闭 current partner fact 与 bounded neutral entity/relation reference 子项；其余 A exposure、B candidate/residual owner、C value/relevance、D learning/selection 与完整链 E identifiability 仍开放。
 
 ## 4. 下一合法动作
 
-下一步是 `R2 bounded entity/relation working set 与 neutral ingress` 的 source-first review/准入，而不是继续 assessor audit：
+下一步是 `R3 完整 candidate 与 feasibility residual 回流` 的 source-first review/准入，而不是继续 assessor audit：
 
-- 先审查 ordinary `InformationObservation`、interaction/ThoughtEvent provenance、relationship state、stable entity/subject identity 与现有 target-binding owner 哪些可直接复用；
-- 最小 seam 只保存 bounded objective reference/address/provenance，不命名 friend/enemy/valuable/correct target；
-- current partner energy/mask 的进入必须是中立 transduction，不把 B 或“energy 有价值”写进图；
-- 需要 entity permutation、relation permutation、missing/stale identity、owner remap 与 B availability reversal 控制；
-- 只有现有 owner 不能解释具体断点时才新增 working-set route；R3 pre-mask candidate/residual、R4 multi-evidence、R5 compression 继续分别准入。
+- 先审查 ordinary Action proposal、policy feasibility mask、prediction commitment/result 与 target binding owner 的准确 phase boundary；
+- 最小 candidate 必须保存 `Action + entity reference + bounded arguments`，但不能携带 correct target、utility、Goal/satisfied 或 semantic subgoal；
+- solver-facing prediction 必须能读取尚不可执行的 intent，并返回 coordinate-preserving objective feasibility/prediction evidence；最终 mask/sample/world authority仍归 ordinary policy；
+- deterministic mechanism test 依次覆盖 `REPRODUCE insufficient`、`candidate(A) insufficient`、`candidate(B) viable`，但 harness 不得替图选 A/B；
+- automatic recall→working-set、多证据/visited set 属 R4，trajectory compression 属 R5，继续分别准入。
 
 ## 5. 当前可复用能力与冻结边界
 
@@ -86,7 +98,8 @@ SubjectEvolution
 ├── [EVOLVE-SUBJECT]
 │   ├── [DONE] SUBJECT-NN-R0 entity-local cognition architecture boundary
 │   ├── [DONE] SUBJECT-NN-R1 ordered operation carrier / fixed-budget scheduler
-│   ├── [NEXT REVIEW] R2 bounded entity/relation working set
+│   ├── [DONE] SUBJECT-NN-R2 bounded entity/relation working set / neutral ingress
+│   ├── [NEXT REVIEW] R3 pre-mask candidate / feasibility residual
 │   ├── [HOLD] PRED-OA0 objective assessor preregistration
 │   └── [BLOCKED] TOPO-T0
 ├── [ENGINEERING] state-first governance / bounded FULL impact guard retained
@@ -95,7 +108,7 @@ SubjectEvolution
 
 ## 7. 交付与验证边界
 
-- shared runtime/config 变化形成工程版本 `0.200.0`，相对基线 `eddb90ac` 必须完成 bounded `FULL`，不能用 focused pytest 替代；
+- shared runtime/config 变化形成工程版本 `0.201.0`，相对基线 `9460b58b` 必须完成 bounded `FULL`，不能用 focused pytest 替代；
 - 实质进度与本页、machine registries、alignment、active iteration source 与 R1 result 必须同 commit；
-- R1 的 claim 只在 governance/docs/version/focused regression 与 bounded FULL 同时通过后成立；
+- R2 的 claim 只在 governance/docs/version/focused regression 与 bounded FULL 同时通过后成立；
 - `.codegraph/` 是本地未跟踪索引，不进入提交。

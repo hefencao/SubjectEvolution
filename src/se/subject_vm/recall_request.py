@@ -117,6 +117,16 @@ class SubjectVMCognitionOperationBatch:
     emitted: np.ndarray
     operation_tokens: np.ndarray
     query_coordinate_mask: np.ndarray
+    # Stable identities remain structural sidecars.  They are resolved only
+    # after graph execution from bounded working-set slots and never enter the
+    # floating operation token or Shared Recall query.
+    entity_reference_slots: np.ndarray | None = None
+    entity_reference_entity_ids: np.ndarray | None = None
+    entity_reference_subject_ids: np.ndarray | None = None
+    relation_reference_slots: np.ndarray | None = None
+    relation_reference_event_ids: np.ndarray | None = None
+    relation_source_entity_ids: np.ndarray | None = None
+    relation_target_entity_ids: np.ndarray | None = None
 
     def normalized(
         self,
@@ -156,6 +166,82 @@ class SubjectVMCognitionOperationBatch:
             raise ValueError("subject_vm cognition operation tokens must be finite")
         if int(row_count) and not np.any(mask):
             raise ValueError("subject_vm cognition operation requires query coordinates")
+        entity_slots = (
+            np.full(int(row_count), -1, dtype=np.int16)
+            if self.entity_reference_slots is None
+            else np.asarray(self.entity_reference_slots, dtype=np.int16)
+        )
+        entity_ids = (
+            np.zeros(int(row_count), dtype=np.uint64)
+            if self.entity_reference_entity_ids is None
+            else np.asarray(self.entity_reference_entity_ids, dtype=np.uint64)
+        )
+        entity_subject_ids = (
+            np.zeros(int(row_count), dtype=np.uint64)
+            if self.entity_reference_subject_ids is None
+            else np.asarray(self.entity_reference_subject_ids, dtype=np.uint64)
+        )
+        relation_slots = (
+            np.full(int(row_count), -1, dtype=np.int16)
+            if self.relation_reference_slots is None
+            else np.asarray(self.relation_reference_slots, dtype=np.int16)
+        )
+        relation_event_ids = (
+            np.zeros(int(row_count), dtype=np.uint64)
+            if self.relation_reference_event_ids is None
+            else np.asarray(self.relation_reference_event_ids, dtype=np.uint64)
+        )
+        relation_source_ids = (
+            np.zeros(int(row_count), dtype=np.uint64)
+            if self.relation_source_entity_ids is None
+            else np.asarray(self.relation_source_entity_ids, dtype=np.uint64)
+        )
+        relation_target_ids = (
+            np.zeros(int(row_count), dtype=np.uint64)
+            if self.relation_target_entity_ids is None
+            else np.asarray(self.relation_target_entity_ids, dtype=np.uint64)
+        )
+        structural_vectors = (
+            entity_slots,
+            entity_ids,
+            entity_subject_ids,
+            relation_slots,
+            relation_event_ids,
+            relation_source_ids,
+            relation_target_ids,
+        )
+        if any(value.shape != expected_rows for value in structural_vectors):
+            raise ValueError(
+                "subject_vm cognition operation structural reference shape mismatch"
+            )
+        entity_selected = entity_slots >= 0
+        if np.any(entity_slots < -1):
+            raise ValueError("subject_vm cognition operation entity slot is invalid")
+        if np.any((entity_ids != 0) != entity_selected) or np.any(
+            (entity_subject_ids != 0) != entity_selected
+        ):
+            raise ValueError(
+                "subject_vm cognition operation entity reference is incomplete"
+            )
+        relation_selected = relation_slots >= 0
+        if np.any(relation_slots < -1):
+            raise ValueError("subject_vm cognition operation relation slot is invalid")
+        if np.any((relation_event_ids != 0) != relation_selected) or np.any(
+            (relation_source_ids != 0) != relation_selected
+        ) or np.any((relation_target_ids != 0) != relation_selected):
+            raise ValueError(
+                "subject_vm cognition operation relation reference is incomplete"
+            )
+        if np.any(
+            relation_selected & (relation_source_ids == relation_target_ids)
+        ):
+            raise ValueError(
+                "subject_vm cognition operation relation endpoints must differ"
+            )
+        if np.any(~emitted & (entity_selected | relation_selected)):
+            raise ValueError(
+                "silent cognition operation cannot carry structural references"
+            )
         return SubjectVMCognitionOperationBatch(
             schema=self.schema,
             operation_source=source,
@@ -165,6 +251,13 @@ class SubjectVMCognitionOperationBatch:
             emitted=emitted.copy(),
             operation_tokens=tokens.copy(),
             query_coordinate_mask=mask.copy(),
+            entity_reference_slots=entity_slots.copy(),
+            entity_reference_entity_ids=entity_ids.copy(),
+            entity_reference_subject_ids=entity_subject_ids.copy(),
+            relation_reference_slots=relation_slots.copy(),
+            relation_reference_event_ids=relation_event_ids.copy(),
+            relation_source_entity_ids=relation_source_ids.copy(),
+            relation_target_entity_ids=relation_target_ids.copy(),
         )
 
     def as_recall_request(self) -> SubjectVMThoughtEventRecallRequest:

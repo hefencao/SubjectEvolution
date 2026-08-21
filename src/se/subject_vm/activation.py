@@ -22,6 +22,7 @@ from .config import (
     SUBJECT_VM_INTERACTION_EVENT_ROUTING_PERMUTATION_INVARIANT_SUM_SCHEMA,
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA,
     subject_vm_feedback_event_width,
+    subject_vm_input_port_width,
 )
 from .binding import (
     SubjectVMTargetCandidateBatch,
@@ -209,7 +210,7 @@ def execute_activation(
     inputs = np.asarray(input_values, dtype=np.float32)
     if inputs.ndim != 2 or inputs.shape[0] != normalized_rows.size:
         raise ValueError("subject_vm input batch must align with active rows")
-    if inputs.shape[1] != 16:
+    if inputs.shape[1] != subject_vm_input_port_width(storage.cfg.activation):
         raise ValueError("subject_vm input batch does not match approved port width")
     if output_width != 8:
         raise ValueError("subject_vm output width does not match approved action ports")

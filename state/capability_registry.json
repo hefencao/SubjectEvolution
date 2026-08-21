@@ -615,14 +615,15 @@
     },
     {
       "id": "CAP-SUBJECT-NN-R0-ENTITY-LOCAL-COGNITION",
-      "status": "ARCHITECTURE_BOUNDARY_FROZEN_R1_COMPONENT_SEPARATED",
+      "status": "ARCHITECTURE_BOUNDARY_FROZEN_R1_R2_COMPONENTS_SEPARATED",
       "owner": "Unified Subject Graph + Shared ThoughtEvent/Recall + ordinary Prediction/Policy owners; R0 freezes the staged X/Y -> A -> B capability boundary while each runtime slice is tracked separately",
       "evidence_ids": [
         "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
-        "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT"
+        "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
+        "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT"
       ],
       "supports": "source-level acceptance contract and staged owner boundaries for persistent Goal plus residual, graph-emission-order priority, bounded entity/relation addressing, parameterized candidate prediction and trajectory-depth compression",
-      "does_not_support": "execution of the X/Y reproduction -> A -> B chain, graph-owned A/B selection, generic Action arguments, entity/relation working set, residual loop, deep-to-shallow learning, general solver/planner/value/Desire/topology"
+      "does_not_support": "execution of the X/Y reproduction -> A -> B chain, automatic recalled-evidence ingestion, graph-owned A/B selection, Action target/arguments, residual loop, deep-to-shallow learning, general solver/planner/value/Desire/topology"
     },
     {
       "id": "CAP-SUBJECT-NN-R1-ORDERED-COGNITION-OPERATION",
@@ -634,6 +635,18 @@
       ],
       "supports": "one graph-produced operation per activation, causal cognition_ordinal order, fixed-budget continuation for all active rows despite operation silence, Shared Recall boundary adaptation, and legacy request-scheduler isolation",
       "does_not_support": "generic operation routing beyond Shared Recall, cross-tick operation queue, entity/relation working set, partner facts ingress, Action target/arguments, infeasible-intent residual, autonomous A/B solution, Goal completion, trajectory compression, value/Q/planner/Desire/topology"
+    },
+    {
+      "id": "CAP-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF",
+      "owner": "Unified Subject Graph activation ingress + bounded entity-local structural reference owner + ordinary observation/provenance identities; no semantic relation, selector or second memory",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
+        "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
+        "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT"
+      ],
+      "supports": "default-off bounded self/current/recalled entity references, objective partner-energy fact ingress, provenance-bound relation endpoints, stable-ID sidecars excluded from float neural features, exact-one graph structural reference binding, lifecycle/checkpoint ownership, and one immutable view reused across ordered cognition ordinals",
+      "does_not_support": "automatic selected-ThoughtEvent to working-set ingestion, semantic relationship meaning, adapter candidate ranking, generic operation routing, Action target/arguments, infeasible-intent residual, autonomous A/B solving, multi-evidence recall, Goal completion, trajectory compression, value/Q/planner/Desire/topology"
     }
   ]
 }

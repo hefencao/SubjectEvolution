@@ -1,7 +1,7 @@
 """Disabled null object and host-authoritative Subject VM runtime."""
 from __future__ import annotations
 
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, replace
 from typing import Any
 
 import numpy as np
@@ -20,9 +20,15 @@ from .config import (
     SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA,
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA,
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA,
+    SUBJECT_VM_BASE_INPUT_PORT_WIDTH,
     SubjectVMConfig,
     subject_vm_recalled_prediction_error_feedback_start,
     subject_vm_recalled_prediction_error_ingress_enabled,
+)
+from .entity_relation_working_set import (
+    SubjectVMEntityRelationWorkingSetOwner,
+    SubjectVMEntityRelationWorkingSetView,
+    bind_operation_references,
 )
 from .eligibility import SubjectVMLocalEligibilityUsage
 from .interaction_event_reception import (
@@ -122,7 +128,8 @@ RUNTIME_SCHEMA_V18 = "se-subject-vm-runtime-v18"
 RUNTIME_SCHEMA_V19 = "se-subject-vm-runtime-v19"
 RUNTIME_SCHEMA_V20 = "se-subject-vm-runtime-v20"
 RUNTIME_SCHEMA_V21 = "se-subject-vm-runtime-v21"
-RUNTIME_SCHEMA = "se-subject-vm-runtime-v22"
+RUNTIME_SCHEMA_V22 = "se-subject-vm-runtime-v22"
+RUNTIME_SCHEMA = "se-subject-vm-runtime-v23"
 
 
 @dataclass(frozen=True)
@@ -575,6 +582,8 @@ class SubjectVMRuntime:
         interaction_event_reception_owner: SubjectVMInteractionEventReceptionOwner | None = None,
         prediction_owner: SubjectVMPredictionOwner | None = None,
         carried_recall_request: SubjectVMCarriedRecallRequest | None = None,
+        entity_relation_working_set_owner: SubjectVMEntityRelationWorkingSetOwner
+        | None = None,
         restore_mode: str = "initialized",
         activation_accounting: SubjectVMActivationAccounting | None = None,
         trace_accounting: SubjectVMTraceAccounting | None = None,
@@ -598,6 +607,7 @@ class SubjectVMRuntime:
         self.interaction_event_reception_owner = interaction_event_reception_owner
         self.prediction_owner = prediction_owner
         self.carried_recall_request = carried_recall_request
+        self.entity_relation_working_set_owner = entity_relation_working_set_owner
         self.restore_mode = str(restore_mode)
         self.activation_accounting = (
             activation_accounting or SubjectVMActivationAccounting()
@@ -672,6 +682,12 @@ class SubjectVMRuntime:
             raise ValueError("subject_vm interaction-event reception configuration/owner disagrees")
         if cfg.prediction.enabled != (prediction_owner is not None):
             raise ValueError("subject_vm prediction configuration/owner disagrees")
+        if cfg.entity_relation_working_set_enabled != (
+            entity_relation_working_set_owner is not None
+        ):
+            raise ValueError(
+                "subject_vm entity/relation working-set configuration/owner disagrees"
+            )
 
     @classmethod
     def initialize(
@@ -723,6 +739,20 @@ class SubjectVMRuntime:
         prediction_owner = SubjectVMPredictionOwner(entity_capacity, storage.edge_capacity) if cfg.prediction.enabled else None
         if prediction_owner is not None:
             prediction_owner.initialize_rows(rows, entity_ids[rows], subject_ids[rows])
+        entity_relation_working_set_owner = (
+            SubjectVMEntityRelationWorkingSetOwner(
+                entity_capacity=int(cfg.activation.entity_reference_capacity),
+                relation_capacity=int(cfg.activation.relation_reference_capacity),
+                retention_ticks=int(cfg.activation.reference_retention_ticks),
+                row_capacity=entity_capacity,
+            )
+            if cfg.entity_relation_working_set_enabled
+            else None
+        )
+        if entity_relation_working_set_owner is not None:
+            entity_relation_working_set_owner.initialize_rows(
+                rows, entity_ids[rows], subject_ids[rows]
+            )
         mode = (
             "initialized-stage3c5-empty"
             if cfg.evaluation_enabled
@@ -754,6 +784,7 @@ class SubjectVMRuntime:
             evaluation_ledger=evaluation_ledger,
             interaction_event_reception_owner=interaction_event_reception_owner,
             prediction_owner=prediction_owner,
+            entity_relation_working_set_owner=entity_relation_working_set_owner,
             restore_mode=mode,
         )
 
@@ -764,6 +795,98 @@ class SubjectVMRuntime:
     @property
     def activation_enabled(self) -> bool:
         return self.cfg.activation_enabled
+
+    @property
+    def entity_relation_working_set_enabled(self) -> bool:
+        return self.entity_relation_working_set_owner is not None
+
+    def refresh_entity_relation_working_set(
+        self,
+        *,
+        rows: np.ndarray,
+        owner_entity_ids: np.ndarray,
+        owner_subject_ids: np.ndarray,
+        owner_energy_ratio: np.ndarray,
+        observed_entity_ids: np.ndarray,
+        observed_energy_ratio: np.ndarray,
+        observed_mask: np.ndarray,
+        alive: np.ndarray,
+        world_entity_ids: np.ndarray,
+        world_subject_ids: np.ndarray,
+        tick: int,
+    ) -> SubjectVMEntityRelationWorkingSetView:
+        """Refresh the opt-in value-neutral structural view for one world tick."""
+
+        owner = self.entity_relation_working_set_owner
+        if owner is None:
+            raise RuntimeError("subject_vm entity/relation working set is not enabled")
+        return owner.refresh_observations(
+            rows=rows,
+            owner_entity_ids=owner_entity_ids,
+            owner_subject_ids=owner_subject_ids,
+            owner_energy_ratio=owner_energy_ratio,
+            observed_entity_ids=observed_entity_ids,
+            observed_energy_ratio=observed_energy_ratio,
+            observed_mask=observed_mask,
+            alive=alive,
+            world_entity_ids=world_entity_ids,
+            world_subject_ids=world_subject_ids,
+            tick=tick,
+        )
+
+    def record_relation_references(
+        self,
+        *,
+        rows: np.ndarray,
+        event_ids: np.ndarray,
+        event_ticks: np.ndarray,
+        source_entity_ids: np.ndarray,
+        target_entity_ids: np.ndarray,
+        present: np.ndarray,
+        tick: int,
+    ) -> None:
+        """Record ordinary provenance-bound relation endpoints without inference."""
+
+        owner = self.entity_relation_working_set_owner
+        if owner is None:
+            raise RuntimeError("subject_vm entity/relation working set is not enabled")
+        owner.record_relation_references(
+            rows=rows,
+            event_ids=event_ids,
+            event_ticks=event_ticks,
+            source_entity_ids=source_entity_ids,
+            target_entity_ids=target_entity_ids,
+            present=present,
+            tick=tick,
+        )
+
+    def record_entity_references(
+        self,
+        *,
+        rows: np.ndarray,
+        entity_ids: np.ndarray,
+        subject_ids: np.ndarray,
+        present: np.ndarray,
+        alive: np.ndarray,
+        world_entity_ids: np.ndarray,
+        world_subject_ids: np.ndarray,
+        tick: int,
+    ) -> None:
+        """Retain provenance-resolved identities without inventing facts."""
+
+        owner = self.entity_relation_working_set_owner
+        if owner is None:
+            raise RuntimeError("subject_vm entity/relation working set is not enabled")
+        owner.record_entity_references(
+            rows=rows,
+            entity_ids=entity_ids,
+            subject_ids=subject_ids,
+            present=present,
+            alive=alive,
+            world_entity_ids=world_entity_ids,
+            world_subject_ids=world_subject_ids,
+            tick=tick,
+        )
 
     @property
     def trace_enabled(self) -> bool:
@@ -1254,11 +1377,30 @@ class SubjectVMRuntime:
         contribution_trace_rows: np.ndarray | None = None,
         knowledge_response_observation: object | None = None,
         thought_event_recall_request: SubjectVMThoughtEventRecallRequest | None = None,
+        entity_relation_working_set: SubjectVMEntityRelationWorkingSetView
+        | None = None,
         internal_microstep: bool = False,
         cognition_ordinal: int = 1,
     ) -> SubjectVMActivationResult:
         if not self.activation_enabled or self.storage is None:
             raise RuntimeError("subject_vm activation is not enabled")
+        working_set_view = None
+        if self.entity_relation_working_set_enabled:
+            if entity_relation_working_set is None:
+                raise ValueError(
+                    "subject_vm activation requires an entity/relation working-set view"
+                )
+            working_set_view = entity_relation_working_set.normalized()
+            if not np.array_equal(
+                working_set_view.rows, np.asarray(rows, dtype=np.int32)
+            ):
+                raise ValueError(
+                    "subject_vm activation and entity/relation working-set rows drifted"
+                )
+        elif entity_relation_working_set is not None:
+            raise ValueError(
+                "legacy subject_vm activation cannot consume an entity/relation working set"
+            )
         self.last_recall_physical_cost_batch = None
         self.last_thought_event_recall_selection = None
         self.last_emitted_cognition_operation = None
@@ -1628,6 +1770,20 @@ class SubjectVMRuntime:
             enable_feedback_plasticity_writes=not internal_microstep,
             cognition_ordinal=int(cognition_ordinal),
         )
+        if working_set_view is not None:
+            operation = result.emitted_cognition_operation
+            if operation is not None:
+                operation = bind_operation_references(
+                    operation,
+                    working_set_view,
+                    activation_cfg=self.cfg.activation,
+                    accounting=(
+                        None
+                        if self.entity_relation_working_set_owner is None
+                        else self.entity_relation_working_set_owner.accounting
+                    ),
+                )
+                result = replace(result, emitted_cognition_operation=operation)
         self.activation_accounting.record(result)
         self.last_emitted_cognition_operation = result.emitted_cognition_operation
         self.last_emitted_thought_event_recall_request = result.emitted_recall_request
@@ -1649,7 +1805,9 @@ class SubjectVMRuntime:
             else None
         )
         self._pending_thought_event_address_keys = (
-            np.asarray(input_values, dtype=np.float32).copy()
+            np.asarray(input_values, dtype=np.float32)[
+                :, :SUBJECT_VM_BASE_INPUT_PORT_WIDTH
+            ].copy()
             if self._pending_thought_tokens is not None
             else None
         )
@@ -2104,6 +2262,11 @@ class SubjectVMRuntime:
         if self.prediction_owner is not None:
             children = np.asarray(child_rows, dtype=np.int32)
             self.prediction_owner.initialize_rows(children, entity_ids[children], subject_ids[children])
+        if self.entity_relation_working_set_owner is not None:
+            children = np.asarray(child_rows, dtype=np.int32)
+            self.entity_relation_working_set_owner.initialize_rows(
+                children, entity_ids[children], subject_ids[children]
+            )
 
     def release_deaths(
         self,
@@ -2124,6 +2287,8 @@ class SubjectVMRuntime:
             self.evaluation_ledger.clear_rows(normalized)
         if self.prediction_owner is not None:
             self.prediction_owner.clear_rows(normalized)
+        if self.entity_relation_working_set_owner is not None:
+            self.entity_relation_working_set_owner.clear_rows(normalized)
         if self.interaction_event_reception_owner is not None:
             self.interaction_event_reception_owner.release_subjects(subject_ids[normalized])
         release_dead_rows(
@@ -2149,6 +2314,10 @@ class SubjectVMRuntime:
             self.evaluation_ledger.move_rows(source_rows, destination_rows)
         if self.prediction_owner is not None:
             self.prediction_owner.move_rows(source_rows, destination_rows)
+        if self.entity_relation_working_set_owner is not None:
+            self.entity_relation_working_set_owner.move_rows(
+                source_rows, destination_rows
+            )
 
     def validate_owners(
         self,
@@ -2162,6 +2331,10 @@ class SubjectVMRuntime:
             self.thought_event_arena.validate_owners(alive, entity_ids, subject_ids)
         if self.prediction_owner is not None:
             self.prediction_owner.validate_owners(alive, entity_ids, subject_ids)
+        if self.entity_relation_working_set_owner is not None:
+            self.entity_relation_working_set_owner.validate_owners(
+                alive, entity_ids, subject_ids
+            )
 
     def snapshot_state(self) -> dict[str, Any] | None:
         if self.storage is None:
@@ -2191,6 +2364,10 @@ class SubjectVMRuntime:
         }
         if self.prediction_owner is not None:
             payload["prediction_owner"] = self.prediction_owner.snapshot_state()
+        if self.entity_relation_working_set_owner is not None:
+            payload["entity_relation_working_set"] = (
+                self.entity_relation_working_set_owner.snapshot_state()
+            )
         if self.carried_recall_request is not None:
             payload["carried_recall_request"] = self.carried_recall_request.snapshot_state()
         if self.interaction_event_reception_owner is not None:
@@ -2249,6 +2426,7 @@ class SubjectVMRuntime:
         schema = payload.get("schema")
         if schema not in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V22,
             RUNTIME_SCHEMA_V21,
             RUNTIME_SCHEMA_V20,
             RUNTIME_SCHEMA_V19,
@@ -2302,9 +2480,13 @@ class SubjectVMRuntime:
         )
         compatibility_empty_thought_event = (
             cfg.thought_event_enabled
-            and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V21, RUNTIME_SCHEMA_V20, RUNTIME_SCHEMA_V17, RUNTIME_SCHEMA_V16, RUNTIME_SCHEMA_V12}
+            and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V22, RUNTIME_SCHEMA_V21, RUNTIME_SCHEMA_V20, RUNTIME_SCHEMA_V17, RUNTIME_SCHEMA_V16, RUNTIME_SCHEMA_V12}
         )
-        compatibility_empty_prediction = cfg.prediction.enabled and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V21}
+        compatibility_empty_prediction = cfg.prediction.enabled and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V22, RUNTIME_SCHEMA_V21}
+        compatibility_empty_entity_relation_working_set = (
+            cfg.entity_relation_working_set_enabled
+            and schema != RUNTIME_SCHEMA
+        )
         if schema == RUNTIME_SCHEMA_V1:
             expected_contract = STAGE1_DEVICE_CONTRACT.schema
         elif schema == RUNTIME_SCHEMA_V2:
@@ -2474,7 +2656,7 @@ class SubjectVMRuntime:
                 )
             thought_event_arena.validate_owners(alive, entity_ids, subject_ids)
         thought_event_recall_accounting = SubjectVMThoughtEventRecallAccounting()
-        if cfg.thought_event_recall_enabled and schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V17, RUNTIME_SCHEMA_V16, RUNTIME_SCHEMA_V15, RUNTIME_SCHEMA_V14, RUNTIME_SCHEMA_V13}:
+        if cfg.thought_event_recall_enabled and schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V22, RUNTIME_SCHEMA_V17, RUNTIME_SCHEMA_V16, RUNTIME_SCHEMA_V15, RUNTIME_SCHEMA_V14, RUNTIME_SCHEMA_V13}:
             recall_raw = payload.get("thought_event_recall_accounting", {})
             thought_event_recall_accounting = SubjectVMThoughtEventRecallAccounting(
                 **{
@@ -2544,6 +2726,56 @@ class SubjectVMRuntime:
                     entity_capacity, payload["prediction_owner"], edge_capacity=storage.edge_capacity
                 )
                 prediction_owner.validate_owners(alive, entity_ids, subject_ids)
+        entity_relation_working_set_owner = None
+        if cfg.entity_relation_working_set_enabled:
+            if compatibility_empty_entity_relation_working_set:
+                entity_relation_working_set_owner = (
+                    SubjectVMEntityRelationWorkingSetOwner(
+                        entity_capacity=int(
+                            cfg.activation.entity_reference_capacity
+                        ),
+                        relation_capacity=int(
+                            cfg.activation.relation_reference_capacity
+                        ),
+                        retention_ticks=int(
+                            cfg.activation.reference_retention_ticks
+                        ),
+                        row_capacity=entity_capacity,
+                    )
+                )
+                entity_relation_working_set_owner.initialize_rows(
+                    rows, entity_ids[rows], subject_ids[rows]
+                )
+                restore_mode = (
+                    "compatibility-empty-entity-relation-working-set-rebuild"
+                )
+            else:
+                working_set_payload = payload.get("entity_relation_working_set")
+                if not isinstance(working_set_payload, dict):
+                    raise ValueError(
+                        "subject_vm entity/relation working-set checkpoint must be an object"
+                    )
+                entity_relation_working_set_owner = (
+                    SubjectVMEntityRelationWorkingSetOwner.from_snapshot(
+                        working_set_payload
+                    )
+                )
+                if (
+                    entity_relation_working_set_owner.row_capacity
+                    != int(entity_capacity)
+                    or entity_relation_working_set_owner.entity_capacity
+                    != int(cfg.activation.entity_reference_capacity)
+                    or entity_relation_working_set_owner.relation_capacity
+                    != int(cfg.activation.relation_reference_capacity)
+                    or entity_relation_working_set_owner.retention_ticks
+                    != int(cfg.activation.reference_retention_ticks)
+                ):
+                    raise ValueError(
+                        "subject_vm entity/relation working-set checkpoint configuration mismatch"
+                    )
+                entity_relation_working_set_owner.validate_owners(
+                    alive, entity_ids, subject_ids
+                )
         interaction_event_reception_owner = None
         if cfg.interaction_event_reception.enabled:
             reception_payload = payload.get("interaction_event_reception")
@@ -2575,6 +2807,7 @@ class SubjectVMRuntime:
             interaction_event_reception_owner=interaction_event_reception_owner,
             prediction_owner=prediction_owner,
             carried_recall_request=carried_recall_request,
+            entity_relation_working_set_owner=entity_relation_working_set_owner,
             restore_mode=restore_mode,
             activation_accounting=activation_accounting,
             trace_accounting=trace_accounting,
@@ -2596,6 +2829,7 @@ class SubjectVMRuntime:
         return {
             "enabled": self.enabled,
             "activation_enabled": self.activation_enabled,
+            "entity_relation_working_set_enabled": self.entity_relation_working_set_enabled,
             "trace_enabled": self.trace_enabled,
             "thought_event_enabled": self.thought_event_enabled,
             "thought_event_recall_enabled": self.thought_event_recall_enabled,
@@ -2626,6 +2860,11 @@ class SubjectVMRuntime:
             "feedback_plasticity_accounting": asdict(self.feedback_plasticity_accounting),
             "interaction_event_reception_enabled": self.interaction_event_reception_enabled,
             "interaction_event_reception": (None if self.interaction_event_reception_owner is None else self.interaction_event_reception_owner.diagnostics()),
+            "entity_relation_working_set": (
+                None
+                if self.entity_relation_working_set_owner is None
+                else self.entity_relation_working_set_owner.diagnostics()
+            ),
             "signal_projection_accounting": asdict(self.signal_projection_accounting),
             "signal_target_projection_accounting": asdict(self.signal_target_projection_accounting),
             "trace_storage": (
@@ -2684,6 +2923,11 @@ class SubjectVMRuntime:
                     self.carried_recall_request.snapshot_state()
                 ).normalized(token_width=int(self.cfg.trace.token_width))
             ),
+            entity_relation_working_set_owner=(
+                None
+                if self.entity_relation_working_set_owner is None
+                else self.entity_relation_working_set_owner.clone()
+            ),
             restore_mode=self.restore_mode,
             activation_accounting=SubjectVMActivationAccounting(
                 **asdict(self.activation_accounting)
@@ -2737,6 +2981,12 @@ __all__ = [
     "RUNTIME_SCHEMA_V14",
     "RUNTIME_SCHEMA_V15",
     "RUNTIME_SCHEMA_V16",
+    "RUNTIME_SCHEMA_V17",
+    "RUNTIME_SCHEMA_V18",
+    "RUNTIME_SCHEMA_V19",
+    "RUNTIME_SCHEMA_V20",
+    "RUNTIME_SCHEMA_V21",
+    "RUNTIME_SCHEMA_V22",
     "STAGE1_DEVICE_CONTRACT",
     "STAGE2_DEVICE_CONTRACT",
     "STAGE3_DEVICE_CONTRACT",

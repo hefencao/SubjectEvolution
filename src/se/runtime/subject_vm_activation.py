@@ -60,6 +60,37 @@ def subject_vm_action_potentials(
     runtime.require_execution_backend(
         simulation.execution_backend, requested_backend=simulation.requested_backend
     )
+    entity_relation_working_set = None
+    if bool(getattr(runtime, "entity_relation_working_set_enabled", False)):
+        partner_entity_ids = getattr(information, "partner_entity_id", None)
+        if partner_entity_ids is None:
+            raise RuntimeError(
+                "entity/relation Subject VM ingress requires stable partner identities"
+            )
+        max_energy = float(simulation.cfg.entities.max_energy)
+        entity_relation_working_set = runtime.refresh_entity_relation_working_set(
+            rows=np.asarray(active, dtype=np.int32),
+            owner_entity_ids=np.asarray(
+                simulation.entities.entity_id[active], dtype=np.uint64
+            ),
+            owner_subject_ids=np.asarray(
+                simulation.entities.primary_subject_id[active], dtype=np.uint64
+            ),
+            owner_energy_ratio=np.clip(
+                np.asarray(energy, dtype=np.float32) / max_energy, 0.0, 1.5
+            ),
+            observed_entity_ids=np.asarray(partner_entity_ids, dtype=np.uint64),
+            observed_energy_ratio=np.clip(
+                np.asarray(information.partner_energy, dtype=np.float32) / max_energy,
+                0.0,
+                1.5,
+            ),
+            observed_mask=np.asarray(information.partner_mask, dtype=bool),
+            alive=simulation.entities.alive,
+            world_entity_ids=simulation.entities.entity_id,
+            world_subject_ids=simulation.entities.primary_subject_id,
+            tick=int(simulation.tick),
+        )
     inputs = build_objective_input_ports(
         energy=energy,
         max_energy=simulation.cfg.entities.max_energy,
@@ -74,6 +105,8 @@ def subject_vm_action_potentials(
         ),
         uncertainty=information.uncertainty,
         retained_policy_state=simulation.entities.memory[active],
+        activation_config=getattr(runtime.cfg, "activation", None),
+        entity_relation_working_set=entity_relation_working_set,
     )
     carried_recall_request = runtime.consume_carried_recall_request(
         rows=np.asarray(active, dtype=np.int32),
@@ -99,6 +132,7 @@ def subject_vm_action_potentials(
         contribution_trace_rows=contribution_rows,
         knowledge_response_observation=knowledge_observation,
         thought_event_recall_request=carried_recall_request,
+        entity_relation_working_set=entity_relation_working_set,
     )
     full_action_potentials = np.asarray(result.action_potentials, dtype=np.float32).copy()
     active_rows = np.asarray(active, dtype=np.int32)
@@ -243,6 +277,7 @@ def subject_vm_action_potentials(
                 contribution_trace_rows=contribution_rows,
                 knowledge_response_observation=knowledge_observation,
                 thought_event_recall_request=continuing_request,
+                entity_relation_working_set=entity_relation_working_set,
                 internal_microstep=True,
                 cognition_ordinal=expected_ordinal + 1,
             )
@@ -368,6 +403,7 @@ def subject_vm_action_potentials(
                 contribution_trace_rows=step_contribution_rows,
                 knowledge_response_observation=knowledge_observation,
                 thought_event_recall_request=continuing_request,
+                entity_relation_working_set=entity_relation_working_set,
                 internal_microstep=True,
             )
             executed_microsteps += 1

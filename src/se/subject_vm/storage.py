@@ -24,6 +24,7 @@ from .config import (
     SUBJECT_VM_STAGE3C4_SCHEMA,
     SUBJECT_VM_STAGE3C5_SCHEMA,
     SubjectVMConfig,
+    subject_vm_input_port_width,
 )
 
 STORAGE_SCHEMA_V1 = "se-subject-vm-inert-storage-v1"
@@ -708,7 +709,9 @@ class SubjectVMStorage:
             raise ValueError("subject_vm node retention must be in [0, 1]")
         input_port = self.node_input_port[expressed]
         output_port = self.node_output_port[expressed]
-        if np.any(input_port < -1) or np.any(input_port >= 16):
+        if np.any(input_port < -1) or np.any(
+            input_port >= subject_vm_input_port_width(self.cfg.activation)
+        ):
             raise ValueError("subject_vm input port is outside the approved schema")
         if np.any(output_port < -1) or np.any(output_port >= 8):
             raise ValueError("subject_vm output port is outside the approved schema")

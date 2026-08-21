@@ -1508,6 +1508,18 @@
       ],
       "source_doc": "docs/迭代/v0.201_实体神经认知架构恢复.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET",
+      "status": "COMPONENT_SUPPORTED_BOUNDARY_ACTIVE",
+      "decision": "Accept the default-off bounded entity/relation working-set owner, neutral dynamic graph ingress and exact-one operation reference binding as the R2 component. Stable entity/subject/event identities remain structural uint64 sidecars; graph floats contain only masks, objective energy facts, staleness and relation endpoint one-hots. Current partner identity follows the final perception mask on CPU/GPU. Provenance-resolved identity may be retained without inventing a fact, and relation events cannot be inferred or rebound. Graph emission remains the only operation ordering; structural ambiguity fails closed without argmax/ranking. Preserve legacy 16D input and ThoughtEvent address identities. Do not infer automatic recall ingestion, semantic relation meaning, Action target/arguments, pre-mask residual, autonomous X/Y -> A -> B solving, multi-evidence recall, trajectory compression, value/Q/planner/Desire/topology.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
+        "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
+        "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT"
+      ],
+      "source_doc": "docs/迭代/v0.201_实体神经认知架构恢复.md",
+      "next_experiment_ids": []
     }
   ]
 }

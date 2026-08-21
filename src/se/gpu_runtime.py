@@ -1010,6 +1010,7 @@ class HybridGpuRuntime:
         policy_local_resources_host: np.ndarray | None = None
         device_info = self.information_field.observe(
             stable_ids=stable_ids[active],
+            world_stable_ids=stable_ids,
             cell_ids=cells,
             partners=partners,
             energy=energy,
@@ -1303,6 +1304,9 @@ class HybridGpuRuntime:
                     else self._download(device_info.subject_vm_signals).astype(np.float32, copy=False)
                 ),
                 received_signal_events=direct_events,
+                partner_entity_id=self._download(
+                    device_info.partner_entity_id
+                ).astype(np.uint64, copy=False),
             )
             subject_vm_potentials_host = subject_vm_potential_provider(
                 active_host, policy_local_resources_host, host_info_for_subject_vm
@@ -1431,6 +1435,11 @@ class HybridGpuRuntime:
                 device_info.signals.nbytes
                 + device_info.signal_mask.nbytes
                 + device_info.partner_mask.nbytes
+                + (
+                    0
+                    if device_info.partner_entity_id is None
+                    else device_info.partner_entity_id.nbytes
+                )
                 + device_info.uncertainty.nbytes
             )
         host_info = host_info_for_subject_vm if host_info_for_subject_vm is not None else (
@@ -1470,6 +1479,9 @@ class HybridGpuRuntime:
                     )
                 ),
                 received_signal_events=direct_events,
+                partner_entity_id=self._download(
+                    device_info.partner_entity_id
+                ).astype(np.uint64, copy=False),
             )
             if need_host_information
             else None

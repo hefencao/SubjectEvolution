@@ -3126,6 +3126,12 @@ def validate_config(cfg: SimulationConfig) -> None:
         SIGNAL_TARGET_SELECTION_FIXED_FIRST_SCHEMA, SIGNAL_TARGET_SELECTION_SUBJECT_VM_SCHEMA,
     }:
         raise ValueError("information.signal_target_selection_schema is unsupported")
+    if cfg.subject_vm.entity_relation_working_set_enabled and int(
+        cfg.subject_vm.activation.entity_reference_capacity
+    ) < int(cfg.policy.partner_samples) + 1:
+        raise ValueError(
+            "Subject-VM entity reference capacity must cover policy.partner_samples + 1"
+        )
     if cfg.information.signal_target_selection_schema == SIGNAL_TARGET_SELECTION_SUBJECT_VM_SCHEMA:
         if cfg.information.signal_action_emission_schema != SIGNAL_ACTION_EMISSION_ROLE_NEUTRAL_DIRECT_ONLY_SCHEMA:
             raise ValueError("Subject-VM signal target selection requires role-neutral direct-only signalling")

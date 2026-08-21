@@ -2282,25 +2282,25 @@
       "question": "Can the unified entity-local Subject Graph preserve a Goal through infeasible candidates, use ordered cognition operations plus bounded entity/relation references to traverse X/Y reproduction -> energy residual -> A insufficient -> B viable, and learn to compress the deep chain without oracle targets or designer value?",
       "competing_explanations": [
         {
-          "id": "HYP-SUBNNR0-A-EXPOSURE",
-          "class": "A_signal_exposure_insufficient",
-          "status": "SOURCE_GAP_SUPPORTED",
-          "statement": "Relevant ordinary partner energy/mask and interaction identities already exist in observation/trace owners but are not exposed through the fixed SubjectVM input/working-set path; neutral exposure may close part of the chain without semantic machinery.",
-          "evidence_ids": [
-            "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW"
+      "id": "HYP-SUBNNR0-A-EXPOSURE",
+      "class": "A_signal_exposure_insufficient",
+      "status": "NEUTRAL_PARTNER_FACT_INGRESS_COMPONENT_CLOSED_OTHER_EXPOSURE_GAPS_OPEN",
+      "statement": "R2 closes the bounded neutral ingress of current masked partner identity/energy and provenance-resolved identity/relation references into the unified graph. Automatic selected-ThoughtEvent/relation ingestion, complete candidate facts and residual/result exposure remain open; no semantic adapter or value label is admitted.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
+        "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT"
           ],
-          "next_experiment_ids": [
-            "SUBJECT-NN-R0"
-          ]
+      "next_experiment_ids": []
         },
       {
-        "id": "HYP-SUBNNR0-B-OWNER",
-        "class": "B_owner_missing",
-        "status": "ORDERED_OPERATION_ROUTE_CLOSED_OTHER_GENERIC_GAPS_OPEN",
-        "statement": "R1 closes the default-off graph-order-preserving operation carrier/fixed-budget scheduler route. The production graph still lacks bounded entity/relation working-set references, generic target/argument candidate binding, generic operation routing beyond Shared Recall and a pre-mask residual return route; these remain generic owner/route gaps rather than evidence for a semantic solver network.",
-        "evidence_ids": [
-          "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
-          "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT"
+      "id": "HYP-SUBNNR0-B-OWNER",
+      "class": "B_owner_missing",
+      "status": "ORDERED_OPERATION_AND_ENTITY_RELATION_COMPONENTS_CLOSED_CANDIDATE_RESIDUAL_GAPS_OPEN",
+      "statement": "R1 closes the graph-order-preserving operation/fixed-budget route and R2 closes the bounded neutral entity/relation reference owner and ingress. Production still lacks automatic recall-to-working-set ingestion, generic operation routing beyond Shared Recall, Action target/argument candidate binding and a pre-mask residual return route; these remain generic owner/route gaps rather than evidence for a semantic solver network.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
+        "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
+        "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT"
         ],
         "next_experiment_ids": []
         },
@@ -2327,16 +2327,15 @@
           "next_experiment_ids": []
         },
         {
-          "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
-          "class": "E_task_not_identifiable",
-          "status": "CONTROLS_REQUIRED",
-          "statement": "Current observation, fixture construction or adapter selection could reveal B/correct target and mimic deep cognition; entity/relation permutation, availability reversal, memory/credit cuts and cognition-depth observation are required.",
-          "evidence_ids": [
-            "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW"
+      "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
+      "class": "E_task_not_identifiable",
+      "status": "R2_STRUCTURAL_CONTROLS_SUPPORTED_FULL_CHAIN_CONTROLS_REQUIRED",
+      "statement": "R2 component tests show entity/relation slot permutation, availability reversal, missing/stale identity, owner remap and ambiguous structural emissions do not let the adapter fix A/B. Full-chain memory/credit cuts, held outcome and cognition-depth controls remain required because current observation or a future candidate fixture could still reveal B.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
+        "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT"
           ],
-          "next_experiment_ids": [
-            "SUBJECT-NN-R0"
-          ]
+      "next_experiment_ids": []
         }
       ]
     },
@@ -2586,6 +2585,21 @@
         "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT"
       ],
       "note": "Implemented as a default-off carrier plus matched fixed-budget scheduler. First consumer remains Shared Recall. It does not solve generic operation routing, entity/relation addressing, infeasible-intent residual return, Action target/arguments or trajectory compression; legacy frozen schemas remain isolated."
+    },
+    {
+      "id": "MECH-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF",
+      "mechanism_kind": "route",
+      "statement": "Add a default-off bounded entity-local working-set view that exposes current objective partner facts and provenance-resolved entity/relation structure to the existing unified Subject Graph while keeping stable identities as non-neural sidecars and resolving graph-emitted references without ranking.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW"
+      ],
+      "existing_mechanisms_inadequate_reason": "The fixed 16D SubjectVM ingress omits ordinary partner energy and stable identity, ThoughtEvent/interaction provenance has no bounded entity/relation address view, and the SIGNAL-only target projection uses action-specific winner selection rather than a generic neutral structural reference.",
+      "next_experiment_id": null,
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT"
+      ],
+      "note": "Implemented as a bounded reference owner, dynamic opt-in ingress and exact-one structural operation binding. Selected recall evidence is not automatically ingested, relation meaning is not supplied, and Action target/arguments, residual solving, multi-evidence recall and depth compression remain open."
     }
   ],
   "mechanism_admission_rule": {

@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-R1",
+  "active_experiment_id": "SUBJECT-NN-R2",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -2897,7 +2897,8 @@
       "mechanism_scope": "architecture/source review and implementation ordering only; every runtime slice remains separately admitted and bounded",
       "evidence_ids": [
         "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
-        "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT"
+        "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
+        "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT"
       ],
       "stop_first_enforced": false,
       "formal_evidence": false,
@@ -2944,6 +2945,50 @@
       "formal_evidence": false,
       "next_experiment_ids": [],
       "interpretation": "R1 closes only the ordered carrier/fixed-budget scheduler route. The first consumer remains Shared Recall; there is no generic operation route, entity/relation working set, pre-mask candidate residual loop or depth-compression claim."
+    },
+    {
+      "id": "SUBJECT-NN-R2",
+      "status": "COMPLETE_COMPONENT_SUPPORTED",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "source_doc": "docs/迭代/v0.201_实体神经认知架构恢复.md",
+      "purpose": "Implement the smallest default-off bounded value-neutral entity/relation working set and graph ingress needed to keep current and provenance-resolved A/B-style references across ordered cognition without supplying semantic relation meaning, candidate rank or correct target.",
+      "stop_conditions": [
+        "Stop if stable entity/subject/event identities are converted to floating neural values rather than remaining structural sidecars.",
+        "Stop if observation, recall or relation adapters label friend/enemy/value, supply correct A/B, rank candidates, use argmax/winner or reinterpret energy as designer utility.",
+        "Stop if recalled identity invents a current objective fact, relation endpoints are inferred without explicit provenance, or an existing relation event can be rebound.",
+        "Stop if the new input width changes legacy 16D schemas, ThoughtEvent address identity or legacy QE0/QC0/MS0/MR0/IT0 scheduling semantics.",
+        "Do not claim Action target/arguments, infeasible-intent residual, autonomous A/B solving, multi-evidence recall or trajectory compression from this component."
+      ],
+      "support_conditions": [
+        "A bounded entity-local owner keeps self, current observed partners and provenance-resolved identity-only references with retention, lifecycle, checkpoint and clone contracts.",
+        "Graph-visible features contain only masks, normalized objective energy facts, staleness and relation endpoint one-hots; stable uint64 identities remain sidecars.",
+        "CPU/GPU ordinary observation publishes masked stable partner identity with parity, and the same immutable view is reused across all ordered microsteps in one world tick.",
+        "A graph operation resolves an entity or relation only from exactly one positive configured structural emission and fails closed on ambiguity without ranking.",
+        "Entity/relation permutation, availability reversal, identity-only recall, non-current relation endpoint, expiry/remap/eviction, dynamic-width and checkpoint regressions plus bounded FULL pass."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNR0-A-EXPOSURE",
+        "HYP-SUBNNR0-B-OWNER",
+        "HYP-SUBNNR0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "default-off value-neutral structural address view over ordinary observation/provenance identities, consumed by the existing unified Subject Graph and ordered operation carrier",
+      "mechanism_admission": {
+        "mechanism_kind": "route",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW"
+        ],
+        "existing_mechanisms_inadequate_reason": "The fixed 16D SubjectVM ingress omits existing partner energy and stable identity; ThoughtEvent/interaction owners retain event provenance but expose no bounded entity/relation address view; SIGNAL target projection is action-specific and argmax-based, so it cannot provide neutral generic structural references for ordered cognition."
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
+        "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
+        "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "next_experiment_ids": [],
+      "interpretation": "R2 closes only the neutral structural reference and partner-fact ingress component. Explicit APIs can retain provenance-resolved entity identities and relations, but selected ThoughtEvents are not yet automatically ingested; there is no Action candidate consumer, pre-mask residual loop, autonomous X/Y -> A -> B solution or depth-compression claim."
     }
   ]
 }

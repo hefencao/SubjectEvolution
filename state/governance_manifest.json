@@ -29,14 +29,14 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "SUBJECT-NN-R1-ORDERED-COGNITION-OPERATION",
+  "active_research_line": "SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET",
   "active_task": {
-    "id": "SUBJECT-NN-R1",
+    "id": "SUBJECT-NN-R2",
     "type": "EXPERIMENT",
     "status": "COMPLETE_COMPONENT_SUPPORTED",
-    "purpose": "Close only the default-off graph-emission-order carrier and fixed-budget cognition scheduler route; preserve the R0 X/Y -> A -> B acceptance boundary and leave entity/relation addressing, candidate residual and compression for separately admitted slices."
+    "purpose": "Close only the default-off bounded neutral entity/relation reference and partner-fact ingress component; preserve graph-emission order and the R0 X/Y -> A -> B boundary while leaving automatic recall ingestion, candidate residual and compression for separately admitted slices."
   },
-  "active_experiment_id": "SUBJECT-NN-R1",
+  "active_experiment_id": "SUBJECT-NN-R2",
   "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"
@@ -122,7 +122,8 @@
     "DEC-ATTR-IE0-DEVELOPMENT",
     "DEC-PRED-PC0-PROCESS-CREDIT",
     "DEC-SUBJECT-NN-R0-ARCHITECTURE",
-    "DEC-SUBJECT-NN-R1-ORDERED-OPERATION"
+    "DEC-SUBJECT-NN-R1-ORDERED-OPERATION",
+    "DEC-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
