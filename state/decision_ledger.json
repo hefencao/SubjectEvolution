@@ -1475,7 +1475,7 @@
     },
     {
       "id": "DEC-PRED-OA0-SOURCE-REVIEW",
-      "status": "ACTIVE",
+      "status": "HOLD_USER_REPRIORITIZED_DIAGNOSTIC_PRESERVED",
       "decision": "Admit PRED-OA0 only as a study-local composition of existing P1 prediction settlement and PRED-PC0 identity-bound process credit. Require exact retained commitment serial, later world-event provenance and positive delay before producing PROCESS_ASSESSOR_OBJECTIVE evidence; reject same-tick self-assessment, serial mismatch and provenance cut. Preserve native prediction writes disabled and compare correct binding against manual-reference, same-score shuffled identity and settlement-cut. The 74491..74500 diagnostic supports preregistration review only. Do not execute 74501..74508 before canonical target freeze, and do not infer request/Goal usefulness, knowledge/social authority, general self-teacher, value/Q/planning/Desire/topology.",
       "evidence_ids": [
         "EVID-PRED-OA0-OWNER-AUDIT",
@@ -1484,6 +1484,18 @@
         "EVID-PRED-GOAL-PC1-DEVELOPMENT"
       ],
       "source_doc": "docs/迭代/v0.200_PRED_OA0_客观预测证据过程评价.md",
+      "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-R0-ARCHITECTURE",
+      "status": "ACTIVE",
+      "decision": "Reprioritize from PRED-OA0 assessor preregistration to entity-local neural cognition architecture. Preserve the OA0 pre-freeze diagnostic and continue rejecting fresh 74501..74508. Use the X/Y reproduction -> energy residual -> A insufficient -> B viable chain as the production acceptance anchor: an infeasible candidate returns value-neutral residual without deleting the Goal; graph causal emission order/cognition ordinal defines operation priority; fixed cognition budget/world boundary truncates without semantic stop; entity/relation references and Action target/arguments remain neutral structural fields. Stage ordered operation carrier, bounded entity/relation working set, pre-mask parameterized prediction/residual, multi-evidence recall and trajectory compression separately. No adapter argmax, correct A/B selector, designer value, second memory, Goal/Teacher/Q/planner/Desire/topology owner is admitted.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
+        "EVID-PRED-GOAL-PC1-DEVELOPMENT",
+        "EVID-PRED-PC0-DEVELOPMENT"
+      ],
+      "source_doc": "docs/迭代/v0.201_实体神经认知架构恢复.md",
       "next_experiment_ids": []
     }
   ]

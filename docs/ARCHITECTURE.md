@@ -148,7 +148,9 @@ Subject Graph activation 只消费获准的普通输入：objective/body-state p
 
 Objective-Fact 可以包含 source/target/entity-addressed 的客观 interaction facts，但不得因此预设 friend/enemy/trust 或固定价值。raw physical fact 继续作为审计权威；进入 graph/prediction 的数值尺度转换应由中立、coordinate-local、单调/有界的 fact adapter 负责，不得在 adapter 内混合坐标形成 utility。
 
-action system 继续拥有 feasibility mask、categorical sampling、intent 与 world settlement。Subject Graph 不重采样 Action，也不能用未来 consequence 回流当前 sample。
+action system 继续拥有最终 feasibility mask、categorical sampling、intent execution 与 world settlement。Subject Graph 不重采样 Action，也不能用未来 consequence 回流当前 sample。solver-facing prediction 与最终 execution mask 必须分层：前者若要形成 feasibility residual，需能读取尚不可执行的 `Action + target reference + bounded arguments`；后者只允许 viable candidate 进入真实 sample/world。当前 production candidate projection 尚未满足这一完整合同，不得把被 mask 删除的 intent 解释为 Goal 已解决。
+
+连续 cognition 的通用调度语义是 ordered operation stream：第一版每个 activation 最多产生一条 operation，跨 activation 的 `cognition_ordinal` 保存 graph causal order。adapter 不另算 priority/argmax；fixed cognition budget、world boundary 与普通成本负责截断，不新增 semantic stop。legacy `requested=false/stopped_no_request` 只能解释为旧 carrier/scheduler 状态。
 
 反馈学习的当前结构是：
 
@@ -201,7 +203,7 @@ trace runtime 为 subject-time alignment 研究提供明确的 experiment-only a
 
 ### 7.7 统一 ThoughtEvent、recall 与 communication seam
 
-统一 ThoughtEvent arena 复用同一次 Subject Graph activation 产生的 continuous token，并保存稳定 event identity、parent DAG、bounded retention、checkpoint/clone/lifecycle 与独立计数成本。当前 forward recall 只提供 latest strict-prior / single-ingress bootstrap；它进入普通 graph accumulator，不直接拥有 Objective-Fact、value 或 Action outcome。
+统一 ThoughtEvent arena 复用同一次 Subject Graph activation 产生的 continuous token，并保存稳定 event identity、parent DAG、`cognition_ordinal`、bounded retention、checkpoint/clone/lifecycle 与独立计数成本。legacy forward recall 提供 latest strict-prior / single-ingress bootstrap；已有 opt-in schema 可做 latent-token query、bounded multi-coordinate ingress 与 single selected-event microstep，但 production 仍缺少可同时保持多个 entity/relation references、candidate/result 与 visited set 的 bounded working-set contract。所有 recall 都进入普通 graph accumulator，不直接拥有 Objective-Fact value 或 Action outcome。
 
 极短暂 thought 与较长期 memory 必须共享同一种 ThoughtEvent 表示和 identity；未来 multi-history/read-head 只能扩展寻址/容量，不得引入第二套“短思维 token”。
 

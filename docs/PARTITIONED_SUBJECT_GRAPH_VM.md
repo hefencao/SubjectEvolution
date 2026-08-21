@@ -114,7 +114,7 @@ world history、graph token history、local eligibility、subject-owned memory �
 
 ### 4.4 ThoughtEvent 与最小前向 recall
 
-统一 ThoughtEvent arena 保存 graph-produced pre-action token、稳定 event identity、tick/expiry 和 parent DAG metadata。当前 forward recall 是有界 bootstrap：每个主体至多读取最近一个严格早于当前 tick 的 retained ThoughtEvent，并通过声明式 `node_recall_port/node_recall_gate` 将有限 coordinate 送回普通 node accumulator。
+统一 ThoughtEvent arena 保存 graph-produced pre-action token、稳定 event identity、tick/expiry、`cognition_ordinal` 和 parent DAG metadata。legacy forward recall 是 latest strict-prior / single-ingress bootstrap；已有 opt-in schema 允许 current-fact/latent-token query、single selected-event 的 bounded multi-coordinate ingress、request carry、same-world-tick microstep 与 intermediate ThoughtEvent persistence。
 
 该路径：
 
@@ -126,7 +126,7 @@ world history、graph token history、local eligibility、subject-owned memory �
 - 属于 config/checkpoint/clone identity；
 - search/read/ingress/parent-link 有独立计数成本。
 
-当前机制只提供 single-history/single-ingress bootstrap；graph retained node state 仍可承载额外时间信息。multi-history/multi-head 尚未成为通用能力。历史 T3～T8 的资格与数值不在本文维护，见 `docs/results/THOUGHT_EVENT_RESULTS.md` 及对应专门 result ledger。
+所有现有 schema 每次 request 仍只选择一个历史 event，request 只保存一个 excluded event identity，且 ThoughtEvent core 没有 entity/relation working-set references。graph retained node state 可承载额外时间信息，但当前执行只实际读写 state coordinate 0；配置允许的更宽 `node_state_width` 不得被解释为已实现多 item recurrent state。multi-history/multi-head 与 bounded entity/relation working set 尚未成为通用能力。历史 T3～T8 及后续 recall mechanism 的资格与数值不在本文维护，见 `docs/results/` 与 machine ledgers。
 
 PRED-CTX0 之后需进一步区分 **memory selection bandwidth** 与 **token read bandwidth**。ThoughtEvent token 已可保存多个 graph-produced latent coordinates；若 goal/desire/intermediate solution 已形成于该 latent state，不应复制成新的 Goal owner。当前 T3/PRED-CTX0 的主要结构限制之一是 single ingress path：一个 selected ThoughtEvent 即使含多个相关 latent coordinates，也只能通过一个固定 `node_recall_port/node_recall_gate` 回到 live graph。后续扩展必须新增 opt-in bounded schema，保留旧 single-path schema 的冻结语义；branch-specific predictor/solver 只可产生共享 recall request/query，不得各自拥有 memory selector。
 
@@ -134,7 +134,7 @@ PRED-CTX0 之后需进一步区分 **memory selection bandwidth** 与 **token re
 
 ## 5. 所有权与依赖方向
 
-现有 action strategy 仍是最小可遗传感觉—运动基线。feasibility mask、categorical sampling、intent 与 world settlement 仍由物理 action 系统权威拥有。
+现有 action strategy 仍是最小可遗传感觉—运动基线。最终 feasibility mask、categorical sampling、intent execution 与 world settlement 仍由物理 action 系统权威拥有。solver-facing candidate/prediction 若要形成 residual，必须位于最终 mask 之前并保存 `Action + target + bounded arguments`；当前 production projection 只覆盖有限 Action identity，不能声称已满足该合同。
 
 启用时，Subject VM 是可选主路径 action-potential residual 的唯一所有者。legacy knowledge residual、latent router、quantized working-memory 与 sparse-selection route 可以为旧 checkpoint 和基线保留，但不得作为竞争 residual owner 同时执行。
 
@@ -155,7 +155,9 @@ knowledge provenance 仍是客观外部 store。functional module 仍是具身�
 → 世界执行与结算
 ```
 
-零延迟 routing 只能指向允许的更早 activation phase。其他 recurrence 必须读取上一个保留状态或明确 delayed edge。普通 activation 中 `node_input`、single ThoughtEvent `node_recall`、`node_feedback`、incoming edge 与 retained `node_state` 汇入同一 node accumulator，Thought token 与 Action 只是同图 readout；feedback plasticity 已直接写 lifetime learned deltas。`mean-expressed-v1` 保留为历史兼容的默认 modulation readout；`non-action-feedback-causal-subgraph-mean-v1` 只把当前 tick 中实际非零的基础 Objective-Fact feedback path 作为 causal root，并沿当前 tick、zero-delay、nonzero-gate graph path 扩展 readout mask；SG-12C 候选 `fact-causal-node-gated-readout-v1` 复用同一 causal mask，但只让 `node_modulation_gate != 0` 的节点拥有显式 readout 权重，并以 `Σ(gate·state)/Σ|gate|` 聚合。own-Action one-hot 不能单独建立 modulation root，但可以在 fact-causal graph computation 中经普通 edge 参与；interaction-event 扩展 carrier 当前也不自动取得 modulation-root 权限。当前 recall 仍是 latest strict-prior 的 single-coordinate/single-ingress bootstrap，multi-history/read-head 尚未成为通用能力，未来扩展不得由实验 harness 指定“正确历史事件”。
+零延迟 routing 只能指向允许的更早 activation phase。其他 recurrence 必须读取上一个保留状态或明确 delayed edge。普通 activation 中 `node_input`、selected ThoughtEvent `node_recall`、`node_feedback`、incoming edge 与 retained `node_state` 汇入同一 node accumulator，Thought token 与 Action 只是同图 readout；feedback plasticity 已直接写 lifetime learned deltas。`mean-expressed-v1` 保留为历史兼容的默认 modulation readout；`non-action-feedback-causal-subgraph-mean-v1` 只把当前 tick 中实际非零的基础 Objective-Fact feedback path 作为 causal root，并沿当前 tick、zero-delay、nonzero-gate graph path 扩展 readout mask；SG-12C 候选 `fact-causal-node-gated-readout-v1` 复用同一 causal mask，但只让 `node_modulation_gate != 0` 的节点拥有显式 readout 权重，并以 `Σ(gate·state)/Σ|gate|` 聚合。own-Action one-hot 不能单独建立 modulation root，但可以在 fact-causal graph computation 中经普通 edge 参与；interaction-event 扩展 carrier 当前也不自动取得 modulation-root 权限。
+
+认知 microstep 当前由 request bool 选择 continuing rows，并在 no-request 时 early-stop；这是 legacy scheduler 事实，不是 semantic completion。新通用 seam 应每 activation 最多发出一条 ordered cognition operation，以 `cognition_ordinal` 保留 graph causal order，由 fixed budget/world boundary 截断。未来多输出不得先按 port 求和或 adapter argmax 后丢失 emission order。
 
 ### 6.2 客观事件轨迹（Objective trace）
 
@@ -333,6 +335,11 @@ VM 自身不得把 assessment、source-count、result label 或 observer utility
 - 自动 keep/revert；
 - 永久 retention；
 - learned attention/addressing weight；
+- Goal 与 feasibility/prediction residual 的并存生产路径；
+- bounded entity/relation working set 与 generic target references；
+- `Action + target + bounded arguments` 的 pre-mask candidate prediction；
+- graph-emission-order-preserving cognition operation ABI；
+- multi-operation trajectory 到浅映射的 production learning/资格；
 - online topology evolution；
 - 语义化 partner、trust 或 role network；
 - communication ecological factorial、structured ingress 与 language mapping；

@@ -1,8 +1,8 @@
 # Goal 驱动认知对齐
 
-> **研究线级长期对齐权威。规范语言：中文。** PRED / 深层认知在 PRED-LS0 之后必须读取本文。本文只重新约束 `request/stop` 与 Goal 的含义，不新增语义化 Goal owner。Desire 仅作为搁置假设记录。代码标识、协议字段和任务标签保持原文。
+> **研究线级长期对齐权威。规范语言：中文。** PRED / 深层认知在 PRED-LS0 之后必须读取本文。本文约束 Goal、ordered request/operation 与 cognition truncation 的含义，不新增语义化 Goal 或 stop owner。Desire 仅作为搁置假设记录。代码标识、协议字段和任务标签保持原文。
 
-状态：**PRED-GOAL-PC1 DEVELOPMENT-SUPPORTED / PRED-OA0 OBJECTIVE ASSESSOR PREREGISTRATION REVIEW ACTIVE**。
+状态：**PRED-GOAL-PC1 DEVELOPMENT-SUPPORTED / SUBJECT-NN-R0 ENTITY-LOCAL COGNITION ARCHITECTURE REVIEW ACTIVE / PRED-OA0 HOLD**。
 
 ## 1. PRED-LS0 不是“认知控制已经学会”的资格证明
 
@@ -21,19 +21,19 @@ PRED-LS0 保留一个很窄但有效的机制结论：已有 graph-token request
 - 不得把 LS0 解释成“主体已经学会何时继续/停止思考”；
 - 不得仅凭 LS0 直接外推自然任务中的 microstep benefit。
 
-## 2. Request 是低层认知操作 ABI，不是语义化 continue bit
+## 2. Request 是有序认知操作 ABI，不是 continue/stop bit
 
-已有 QE0 request adapter 继续有效。graph-produced token 提供：
+已有 QE0 request adapter 的历史 carrier 结论继续有效。graph-produced token 提供：
 
 - request-control carrier；
 - latent query token 与 coordinate mask；
 - 仅作 provenance 的 `request_source`。
 
-threshold 只是执行边界。`requested=false` 的规范含义只有：**当前没有发出下一条 Shared Recall 操作请求**。
+threshold 只属于 legacy schema 的转导边界。`requested=false` 的规范含义至多是：**该 legacy adapter 当前没有转导出一条 Shared Recall 操作**。它不能代表 request 已不重要、Goal 已完成或网络选择停止思考。
 
-它不得被解释为“主体已经判断思考完成”“Goal 已满足”或其它高层语义。
+低成本 cognition 下，content-bearing request 通常会持续存在。多个认知项目的优先性首先由 Subject Graph 的 causal emission order / `cognition_ordinal` 表达，不另设数值 priority ports，也不由 adapter 做 `argmax`。当前安全的最小 ABI 是每 activation 一条 operation；未来若一次 activation 多输出，必须保留 causal emission order。
 
-MS0 可以在没有 request 时结束 bounded scheduler，但那只是 runtime termination condition，不是已资格化的 learned cognitive-stop claim。
+MS0 的 `stopped_no_request` 只是旧 runtime termination branch，不是推荐的认知合同。新 cognition schema 应由 fixed cognition budget、world boundary 与普通计算成本截断；carrier silence 只能记作 no-op/silence。是否出现 completion-sensitive behavior 必须由任务反事实识别，不能由专门 stop bit 定义。
 
 ## 3. Goal 不新增 owner，但也不是任意 token 的同义词
 
@@ -44,7 +44,7 @@ Goal candidate 应仍然是 graph-produced latent cognitive state；只有当它
 1. **持续性 / 可寻址性**：早期形成后能作为普通 ThoughtEvent 或相关 latent state 保存在已有 arena 中；
 2. **反复因果回注**：后续 cognition 会通过 Shared Recall/query 多次重新取得或重建它，而不只是被动残留；
 3. **对求解形成约束**：它的回注会改变 solver/predictor 状态或之后的 Action，并与延迟任务后果存在因果关系；
-4. **完成敏感性**：当客观任务状态已经使目标完成、失效或过时时，Goal-driven re-entry/request 应自行衰退，不允许由 study 输入 `goal_satisfied=true` 之类答案；
+4. **完成敏感性**：当客观任务状态已经使目标完成、失效或过时时，Goal 对之后 operation 的因果约束应改变，网络应把其它 operation 排在前面或不再重建同一求解链；不允许由 study 输入 `goal_satisfied=true`，也不要求专门 stop 输出；
 5. **反事实必要性**：切断该 candidate Goal 的 memory/re-entry route，应选择性损害需要长期保持的任务，同时尽量保留 matched immediate-reactive controls。
 
 因此，“Goal”是对**已学习因果角色**的 observer 解释，不是 token schema 字段。
@@ -67,7 +67,7 @@ Goal candidate 应仍然是 graph-produced latent cognitive state；只有当它
     -> terminal/world outcome 校准 trajectory 与 assessor reliability
 ```
 
-有意义的 stop 不应通过 `stop = reward` 或 `request = punishment` 直接训练。更合理的是：当前 latent/task state 已无法产生有价值的 Goal-conditioned next operation，于是网络自然不再发出 request，scheduler 才结束。
+不得通过 `stop = reward` 或 `request = punishment` 直接训练认知控制。当前合同不要求语义 stop：Goal-conditioned operation 可以在低成本预算内持续产生，由 emission order 表达先后，并在 world boundary / cognition budget 处 yield。任务完成的证据是 Goal 对后续 operation/Action 的因果作用发生合适变化，而不是 request 被强制归零。
 
 **过程信用修正：** 不得把远端 terminal consequence 作为所有历史 Goal/request step 的主要 teacher。应优先评价真正获得证据的 request、prediction 与 intermediate ThoughtEvent；terminal outcome 主要承担 trajectory calibration、assessor reliability calibration 与残余长期后果。过程评价边界由 `PROCESS_CREDIT_TEACHER_ALIGNMENT.md` 统一规定。
 
@@ -111,7 +111,7 @@ Goal / current latent state
 - memory 可用 vs Goal 被反复使用；
 - Goal-driven cognition vs 固定 reactive mapping；
 - 有用 request vs 任意增加 compute；
-- completion-sensitive cessation vs threshold saturation / budget exhaustion。
+- completion-sensitive operation reordering / causal disengagement vs 固定 threshold、预算耗尽或当前 observation shortcut。
 
 ## 7. Goal 可能首先需要多个 ThoughtEvent，而不是更宽的单 token
 
@@ -139,9 +139,9 @@ Desire **不是当前实现或实验目标**。
 - existing eligibility / delayed feedback plasticity；
 - PRED-PC0 已资格化的 identity-bound process-credit transport substrate。
 
-PRED-GOAL-PC1 已用现有 owner 构造出 deferred-cue 最小组合任务：early cue 形成普通 latent ThoughtEvent，晚期 generic marker request 在 newer distractor 存在时重新选择早期 event；`deferred` 必须依赖该 re-entry，`reactive` 则由 current fact 直接解决。冻结前 `74291..74300` diagnostic 10/10 支持 fixture 可识别，且 reciprocal recoding 使用对称 signed basis route，避免把局部 gate 跨零死区误当 Goal failure。
+PRED-GOAL-PC1 已用现有 owner 构造出 deferred-cue 最小组合任务：early cue 形成普通 latent ThoughtEvent，晚期 generic marker request 在 newer distractor 存在时重新选择早期 event；`deferred` 必须依赖该 re-entry，`reactive` 则由 current fact 直接解决。其 frozen development 只支持 bounded Goal-like persistence/re-entry × process-credit composition，不得外推为自然 Goal 语义、自主 teacher 或实体间多步求解。
 
-当前唯一允许动作是冻结 PRED-GOAL-PC1 canonical target；fresh `74301..74308` 在 target freeze 前禁止执行。通过也只能支持 bounded Goal-like persistence/re-entry × process-credit composition，不得外推为自然 Goal 语义或自主 teacher。
+`SUBJECT-NN-R0` 当前进一步要求 Goal 与 feasibility/prediction residual 并存，并通过 ordered cognition operation、entity/relation working set 与 parameterized candidate 形成生产求解链。详细合同只在 `docs/迭代/v0.201_实体神经认知架构恢复.md`；本文不复制其切片协议。
 
 ## 10. PRED-GOAL-PC1 fresh development 边界
 
@@ -149,10 +149,23 @@ replacement target `995d2d59…` 的 fresh `74301..74308` 为 8/8 supported，in
 
 因此 bounded owner gap 已关闭：不需要新 Goal owner 才能形成“早期 latent state 持久化 -> 后续 request/re-entry -> 约束 prediction -> process credit 回到 Goal/request/prediction step”的最小闭环。下一问题不是再扩 Goal schema，而是 manual scorer 如何由 objective/world、其它实体/知识与 separated self-assessment 逐步替代。
 
-## 11. PRED-OA0：先关闭最硬的 objective prediction assessor
+## 11. PRED-OA0：diagnostic 保留，研发顺序已暂停
 
-post-PC1 source audit 没有发现新的 teacher owner 缺口。P1 settlement 已保存 commitment serial、later world event identity 与 predicted/realized/error Objective-Fact；PC0 已保存 target cognition identity 与 exact step-local carrier。`PRED-OA0` 因此只用 study training middleware 对这两份既有记录做 serial/provenance/time join，不修改 Goal schema 或 shared runtime。
+post-PC1 source audit 没有发现新的 teacher owner 缺口。P1 settlement 已保存 commitment serial、later world event identity 与 predicted/realized/error Objective-Fact；PC0 已保存 target cognition identity 与 exact step-local carrier。`PRED-OA0` 的 study-local serial/provenance/time join 设计与 diagnostic 仍有效，不修改 Goal schema 或 shared runtime。
 
-pre-freeze diagnostic 已确认该 fixture 可识别：正确 objective settlement binding 与 manual residual benchmark 一致；同 score multiset 错绑 cognition identity、settlement cut 均不能替代；same-tick 自评、serial mismatch 与 world-provenance cut fail closed。当前仍只是 preregistration review，fresh `74501..74508` 必须等 canonical target freeze 后才可执行。
+pre-freeze diagnostic 已确认该 fixture 可识别：正确 objective settlement binding 与 manual residual benchmark 一致；同 score multiset 错绑 cognition identity、settlement cut 均不能替代；same-tick 自评、serial mismatch 与 world-provenance cut fail closed。用户已将它置为 `HOLD_USER_REPRIORITIZED`；canonical target 未冻结，fresh `74501..74508` 继续禁止，且不得让 assessor review 阻塞实体神经认知 production gap 的实现。
 
 OA0 即使通过也只关闭 prediction aspect 的 objective assessor，不自动给 Goal formation 或 request usefulness评分。knowledge/social audit 仍缺 target cognition/provenance binding，一般 self-teacher 仍缺独立证据；二者不得提前直接驱动 process credit。
+
+## 12. SUBJECT-NN-R0 对 Goal/request 的当前硬锚点
+
+实体求解链的最小解释是：persistent Goal 产生一个 candidate；candidate feasibility failure 产生 residual；Goal 不被 residual 覆盖；residual、entity/relation evidence 与 recalled memory 共同约束下一条 ordered operation。对于 `X/Y reproduction -> X.energy deficit -> A insufficient -> B viable`，图必须自己形成 A/B 的地址与先后，middleware 只能提供普通客观事实和事后 observer truth。
+
+这一链关闭前，禁止再把以下 surrogate 当作能力：
+
+- `request` threshold 学会归零；
+- scheduler 的 `stopped_no_request`；
+- feasibility mask 直接删除未满足 intent；
+- adapter-side priority/argmax；
+- 只含 Action enum、不含 target/arguments 的 candidate prediction；
+- probe 选择正确 A/B 后验证 downstream chain。

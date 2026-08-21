@@ -29,14 +29,14 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-OA0-DIAGNOSTIC-SUPPORTED-PREREGISTRATION-REVIEW",
+  "active_research_line": "SUBJECT-NN-R0-ENTITY-LOCAL-COGNITION-ARCHITECTURE-REVIEW",
   "active_task": {
-    "id": "PRED-OA0",
+    "id": "SUBJECT-NN-R0",
     "type": "EXPERIMENT",
-    "status": "DIAGNOSTIC_SUPPORTED_PREREGISTRATION_REVIEW",
-    "purpose": "Freeze no fresh evidence yet: review and preregister study-only exact composition from later Objective-Fact prediction settlement to PRED-PC0 cognition-identity process assessment; fresh 74501..74508 remain unauthorized."
+    "status": "ARCHITECTURE_REVIEW_ACTIVE",
+    "purpose": "Reconstruct production entity-local neural cognition around persistent Goal plus residual, graph-ordered operations, bounded entity/relation addressing, parameterized candidate prediction and deep-to-shallow learning; PRED-OA0 diagnostic is preserved on hold."
   },
-  "active_experiment_id": "PRED-OA0",
+  "active_experiment_id": "SUBJECT-NN-R0",
   "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"
@@ -101,6 +101,12 @@
         "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
         "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
         "docs/alignment/PROCESS_CREDIT_TEACHER_ALIGNMENT.md"
+      ],
+      "SUBJECT": [
+        "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
+        "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
+        "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
+        "docs/alignment/PROCESS_CREDIT_TEACHER_ALIGNMENT.md"
       ]
     },
     "legacy_target_bound_sources_may_remain": true
@@ -115,7 +121,7 @@
     "DEC-PRED-IT0-DEVELOPMENT-V2",
     "DEC-ATTR-IE0-DEVELOPMENT",
     "DEC-PRED-PC0-PROCESS-CREDIT",
-    "DEC-PRED-OA0-SOURCE-REVIEW"
+    "DEC-SUBJECT-NN-R0-ARCHITECTURE"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

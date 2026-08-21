@@ -2,7 +2,7 @@
 
 > **LINE-SCOPED ALIGNMENT AUTHORITY.** Required when the active research line enters deep-prediction / recall work. Legacy target-bound source remains immutable at its old iteration path.
 
-状态：**POST-PRED-LS0 ARCHITECTURE ALIGNMENT / GOAL-DRIVEN COGNITION REVIEW**。本文仍禁止新增语义 Goal owner、planner/Q/rollout 或 hand-named goal coordinate，但进一步修正旧表述：Goal 与 Desire 都可显化为 graph-produced latent state，却不应被假定具有相同动力学结构。Goal-driven request/stop 的当前权威边界见 `docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md`。
+状态：**SUBJECT-NN-R0 ENTITY-LOCAL COGNITION ARCHITECTURE REVIEW**。本文仍禁止新增语义 Goal/stop owner、planner/Q/rollout 或 hand-named goal coordinate。Goal 与 Desire 都可显化为 graph-produced latent state，却不应被假定具有相同动力学结构；request/operation 的当前权威边界见 `docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md`。
 
 ## 1. 核心修正：Goal/Desire 不新增 owner，但动力学职责不同
 
@@ -112,22 +112,24 @@ candidate currently infeasible
 
 它不是 Goal 存储，不定义 desired state，也不能直接产生 utility。
 
-## 7. cognitive depth 与 world tick 已分离，但 learned cognition-control 尚未解决
+## 7. cognitive depth 与 world tick 已分离，但 ordered operation loop 尚未解决
 
 PRED-MS0/MR0 已提供 bounded same-world-tick cognitive microstep 与 per-requesting-row selective execution；PRED-IT0 已提供 intermediate ThoughtEvent persistence/ancestry。因此“能不能在一个 world tick 内多想一步”已经不是主要缺口。
 
-当前缺口转为：额外 cognition **为了什么继续、依据什么终止**。PRED-LS0 只证明 request carrier 可被直接 request-contingent consequence 塑形；它不证明 useful cognition-control。后续不得把 `request_token >= threshold` 直接解释成 learned need-to-think，也不得把 `requested=false` 直接解释成 Goal satisfaction。
+当前缺口不是再定义一个“为什么停止”的 bit，而是：额外 cognition **按什么因果顺序处理哪些持续 Goal/residual/entity/relation item**。PRED-LS0 只证明 request carrier 可被直接 request-contingent consequence 塑形；它不证明 useful cognition-control。后续不得把 `request_token >= threshold` 直接解释成 learned need-to-think，也不得把 `requested=false` 直接解释成 Goal satisfaction。
 
 Goal-driven cognition 应把 continuing request 置于以下因果链中：
 
 ```text
 latent Goal / unresolved constraint
 -> Shared Recall / solver / predictor
--> content-bearing next operation request
+-> graph-ordered content-bearing next operation
 -> bounded cognition
 -> later Action/world consequence
 -> delayed credit to Goal formation/re-entry routes
 ```
+
+低成本 configuration 下 operation/request 通常持续，由 `cognition_ordinal` 与 graph causal emission order 表达优先顺序；fixed cognition budget / world boundary 负责 yield。不得新增数值 priority slots、adapter `argmax` 或 semantic stop。
 
 详见 `GOAL_DRIVEN_COGNITION_ALIGNMENT.md`。
 
@@ -135,13 +137,14 @@ latent Goal / unresolved constraint
 
 已完成的 bounded substrate 保留：RBW0 -> LRQ0 -> PFE0/FEI0 -> QE0 -> QC0/MS0 -> MR0 -> IT0。
 
-当前**不**直接进入“LS0 request -> natural-task reward”的后继实验。先进行 Goal-driven cognition owner/task-identifiability review：
+当前**不**直接进入“LS0 request -> natural-task reward”的后继实验。`SUBJECT-NN-R0` 先恢复 entity-local production cognition contracts：
 
-1. 明确 Goal 的 persistence / addressability / recurrent causal re-entry / completion sensitivity；
-2. 设计不直接奖励 request/no-request 的复杂任务；
-3. 检查现有 delayed credit 是否能把最终 objective consequence 回传到 Goal formation / maintenance / reuse；
-4. 只有出现 concrete owner gap 后才准入新 runtime mechanism；
-5. Desire 暂时 parked，不作为当前能力门。
+1. 明确 Goal 与 feasibility/prediction residual 必须并存；
+2. 建立 graph-emission-order-preserving cognition operation carrier，不用 stop/priority sidecar；
+3. 让 current/recalled entity 与 relation references 进入 bounded working set；
+4. 让 prediction 在 feasibility mask 前评估 `Action + target + bounded arguments` 并回传 residual；
+5. 完整深链成立后，再检查 delayed/process credit 能否把它压缩为浅映射；
+6. 只有 concrete owner gap 通过 governance gate 后才准入对应 runtime slice；Desire 继续 parked。
 
 ## 9. 非目标
 
@@ -176,3 +179,9 @@ PRED-FEI0 已证明 historical prediction-error residual 能进入同一次当�
 真正更前置的 wiring gap 是：LRQ0 Shared Recall selection 在 `execute_activation()` 之前发生，而 `thought_event_recall_request` 当前来自 caller；activation 末尾新形成的 graph token 没有 production-neutral route 自动生成下一 Shared Recall Request。Stage-3B-2 已有 graph-token request-control + token-similarity 先例，但 owner/timing 是 post-world delayed association，不能直接替代 pre-action ThoughtEvent recall。
 
 PRED-QE0 因此只准入 default-off ephemeral `graph token -> Shared Recall Request` adapter；request 作为 activation output 留给未来 consumer，本门不自行消费、不第二次 activation。只有该 emission route 资格化后，如果 same-world-tick deep cognition 的明确 assay 仍需要消费刚生成的 request，才有结构依据审查 bounded cognitive microstep scheduler。
+
+## 13. SUBJECT-NN-R0：从单 query recursion 转为实体寻址求解链
+
+QE0/MS0/IT0 证明了 request carrier、bounded microstep 与 ordered ThoughtEvent identity 的局部机制，但 current production loop 仍把 request 压成 bool、每步只读一个 event，并缺少 entity/relation working set 与 parameterized candidate。`X/Y reproduction -> energy residual -> A -> B` 说明，deep recall 的目标不是简单增加同一 query 的次数，而是让每次 recall/prediction result 改写下一 operation 的结构引用，同时保留原 Goal。
+
+当前最小顺序是：ordered operation carrier → bounded entity/relation references → pre-mask candidate/residual prediction → multi-evidence working-set update → trajectory-depth compression。详细字段与切片 claim boundary 由 `docs/迭代/v0.201_实体神经认知架构恢复.md` 负责。

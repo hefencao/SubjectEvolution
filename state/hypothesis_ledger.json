@@ -2210,7 +2210,7 @@
     },
     {
       "issue_id": "ISSUE-PRED-ENDOGENOUS-ASSESSOR",
-      "status": "ACTIVE",
+      "status": "HOLD_USER_REPRIORITIZED",
       "question": "Can objective/world, knowledge/social and separated self evidence replace manual process scorers while preserving exact cognition identity, provenance, confidence and horizon?",
       "competing_explanations": [
         {
@@ -2272,6 +2272,71 @@
           ],
           "next_experiment_ids": [
             "PRED-OA0"
+          ]
+        }
+      ]
+    },
+    {
+      "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
+      "status": "ACTIVE",
+      "question": "Can the unified entity-local Subject Graph preserve a Goal through infeasible candidates, use ordered cognition operations plus bounded entity/relation references to traverse X/Y reproduction -> energy residual -> A insufficient -> B viable, and learn to compress the deep chain without oracle targets or designer value?",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBNNR0-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "SOURCE_GAP_SUPPORTED",
+          "statement": "Relevant ordinary partner energy/mask and interaction identities already exist in observation/trace owners but are not exposed through the fixed SubjectVM input/working-set path; neutral exposure may close part of the chain without semantic machinery.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW"
+          ],
+          "next_experiment_ids": [
+            "SUBJECT-NN-R0"
+          ]
+        },
+        {
+          "id": "HYP-SUBNNR0-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "MULTIPLE_GENERIC_ROUTE_GAPS_SUPPORTED",
+          "statement": "The production graph lacks a graph-order-preserving cognition operation ABI, bounded entity/relation working-set references, generic target/argument candidate binding and a pre-mask residual return route; these are generic owner/route gaps rather than a missing semantic solver network.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW"
+          ],
+          "next_experiment_ids": [
+            "SUBJECT-NN-R0"
+          ]
+        },
+        {
+          "id": "HYP-SUBNNR0-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "OPEN_AFTER_CARRIER_AND_ADDRESSING",
+          "statement": "Even with a computable chain, the graph may not learn which objective residual/candidate remains relevant to a persistent Goal; fixed energy value or correct-target middleware would conceal this open endogenous relevance/value problem.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
+            "EVID-PRED-GOAL-PC1-DEVELOPMENT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNR0-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "OPEN_AFTER_COMPLETE_CHAIN",
+          "statement": "Existing node/edge plasticity and step-local credit may be insufficiently exposed or trained to compress an executable multi-operation chain into a shallow mapping; this cannot be tested before the production chain exists.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
+            "EVID-PRED-PC0-DEVELOPMENT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "CONTROLS_REQUIRED",
+          "statement": "Current observation, fixture construction or adapter selection could reveal B/correct target and mimic deep cognition; entity/relation permutation, availability reversal, memory/credit cuts and cognition-depth observation are required.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW"
+          ],
+          "next_experiment_ids": [
+            "SUBJECT-NN-R0"
           ]
         }
       ]
@@ -2507,6 +2572,18 @@
       "existing_mechanisms_inadequate_reason": "PRED-LS0 directly shapes the request bit. Current local eligibility aggregates contributions from successive activations/microsteps into one node/edge carrier, so separately scored cognition steps cannot be identity-bound after the fact even though ThoughtEvent identities exist.",
       "next_experiment_id": null,
       "note": "First use deterministic task-specific scorer with terminal-only, shuffled-process and process-cut controls. Goal qualification remains blocked until process-credit component is supported."
+    },
+    {
+      "id": "MECH-SUBJECT-NN-R1-ORDERED-COGNITION-OPERATION",
+      "status": "HYPOTHESIS_ONLY",
+      "mechanism_kind": "route",
+      "statement": "Add a default-off bounded CognitionOperation carrier that emits at most one graph-produced operation per activation, preserves cognition_ordinal/causal emission order, and yields only at fixed cognition budget or world boundary without semantic priority or stop fields.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW"
+      ],
+      "existing_mechanisms_inadequate_reason": "QE0 thresholding collapses graph output to a requested bool plus one query, MS0/MR0 use no-request as an early-stop branch, and activation output aggregation cannot represent multiple causal emissions. These owners preserve a bounded request carrier but not the ordered continuous operation contract required by the X/Y -> A -> B solving chain.",
+      "next_experiment_id": null,
+      "note": "Carrier/order hypothesis only. It does not solve entity/relation addressing, infeasible-intent residual return, Action target/arguments or trajectory compression. Legacy frozen schemas must remain byte-compatible."
     }
   ],
   "mechanism_admission_rule": {

@@ -604,7 +604,7 @@
     },
     {
       "id": "CAP-PRED-OA0-OBJECTIVE-PREDICTION-ASSESSOR",
-      "status": "DIAGNOSTIC_SUPPORTED_NOT_QUALIFIED",
+      "status": "HOLD_USER_REPRIORITIZED_DIAGNOSTIC_PRESERVED",
       "owner": "Study-local exact join over existing P1 settlement and PRED-PC0 cognition identity/process carrier; no shared assessor owner",
       "evidence_ids": [
         "EVID-PRED-OA0-OWNER-AUDIT",
@@ -612,6 +612,16 @@
       ],
       "supports": "pre-freeze fixture/guard identifiability for later Objective-Fact settlement to exact prediction-step assessment, including serial/time/provenance fail-closed controls and same-score wrong-identity discrimination",
       "does_not_support": "development-qualified endogenous assessor, request/Goal usefulness, knowledge/social source authority, general self-assessment, Objective-Fact value/reward, natural-task benefit, Q/planning/Desire/topology"
+    },
+    {
+      "id": "CAP-SUBJECT-NN-R0-ENTITY-LOCAL-COGNITION",
+      "status": "ARCHITECTURE_GAPS_IDENTIFIED_NOT_IMPLEMENTED",
+      "owner": "Unified Subject Graph + Shared ThoughtEvent/Recall + ordinary Prediction/Policy owners; proposed ordered cognition operation and entity/relation working-set seams remain unimplemented",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW"
+      ],
+      "supports": "source-level acceptance contract and staged owner boundaries for persistent Goal plus residual, graph-emission-order priority, bounded entity/relation addressing, parameterized candidate prediction and trajectory-depth compression",
+      "does_not_support": "execution of the X/Y reproduction -> A -> B chain, graph-owned A/B selection, generic Action arguments, continuous ordered cognition runtime, deep-to-shallow learning, general solver/planner/value/Desire/topology"
     }
   ]
 }

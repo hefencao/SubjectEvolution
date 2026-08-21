@@ -2,7 +2,7 @@
 
 > **研究线级长期对齐权威。规范语言：中文。** PRED / Goal-driven cognition 在 PRED-GOAL-R0 之后必须读取本文。本文规定 request、prediction、Goal/subgoal update 与其它 ThoughtEvent 如何获得训练 credit；不新增永久 `TeacherNetwork`、语义化 reward port 或 Goal/Q owner。代码标识、协议字段和任务标签保持原文。
 
-状态：**PRED-PC0 + PRED-GOAL-PC1 DEVELOPMENT-SUPPORTED / PRED-OA0 OBJECTIVE ASSESSOR PREREGISTRATION REVIEW ACTIVE**。
+状态：**PRED-PC0 + PRED-GOAL-PC1 DEVELOPMENT-SUPPORTED / SUBJECT-NN-R0 ARCHITECTURE REVIEW ACTIVE / PRED-OA0 HOLD**。
 
 ## 1. 为什么复杂 cognition 不能主要依赖 terminal-only credit
 
@@ -165,3 +165,9 @@ PC1 fresh 8/8 说明 task-specific scorer 不必直接奖励 request bit：reque
 pre-freeze diagnostic 已支持 correct objective binding、manual-reference、same-score shuffled identity 与 settlement-cut 的可识别性，并确认 same-tick/serial/provenance guards fail closed。当前尚未冻结 target，`74501..74508` 不得执行。
 
 knowledge/social route 的边界同时收窄：`KnowledgeVerificationCreditAudit` 已能按 source subject、signed quality、evidence、delay 校准 relation interest，并排除 self/orphan row；但它不携带 target cognition identity 或 provenance world/content event，因此仍是 source-reliability evidence，不是已资格 process assessment。一般 self-assessment 也不得从 OA0 的 objective settlement 结果外推。
+
+## 14. SUBJECT-NN-R0：先形成可评价的真实求解轨迹
+
+`PRED-OA0` diagnostic 与 source contract 保留，但研发顺序已置为 `HOLD_USER_REPRIORITIZED`；fresh `74501..74508` 未授权。当前不能继续用更多 assessor qualification 替代 production cognition gaps。
+
+对于 `persistent reproduction Goal -> energy residual -> A insufficient -> B viable`，process-credit 的下一职责是等待真实 ordered operation trajectory 存在后，绑定每步的 candidate/result/provenance，而不是预先给 request 或 B target 打分。深链压缩资格至少要比较相同 held task 下的 cognition depth，并做 credit cut、memory cut、entity/relation permutation 与 availability reversal；terminal outcome 校准 trajectory，局部 objective prediction/feasibility evidence只评价真正获得证据的 step。

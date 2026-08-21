@@ -8,56 +8,71 @@
 
 | ID | 当前问题 | 已知边界 | 下一合法动作 |
 |---|---|---|---|
-| PRED-ASSESSOR-01 | manual process scorer 如何逐步被 objective/world、knowledge/social 与 separated self evidence 替代 | PC0 已关闭 exact cognition-identity transport；PC1 已关闭 bounded Goal-like composition。OA0 source audit 找到既有 P1 settlement + PC0 snapshot 的 objective join；pre-freeze diagnostic 只证明 fixture 可识别 | 先冻结 `PRED-OA0` target，再运行 fresh `74501..74508` 与 independent raw-only assessment；禁止提前启动其它 source |
-| PRED-ASSESSOR-KNOW | 其它实体/知识 evidence 何时可从 source reliability 变成 target-step process assessment | `KnowledgeVerificationCreditAudit` 已有 source subject、signed quality、evidence、delay，social route 有 self/orphan exclusion；仍缺 target cognition identity 与 provenance world/content event | OA0 之后另做 source-first binding/reliability review；当前不得直接调用 process write |
-| PRED-ASSESSOR-SELF | 主体 graph 何时可以合法评价自己的 cognition | prior prediction → later world settlement 有时间/证据分离；同 activation 自评没有独立 evidence | 只有在 objective route 资格化后，设计 time/path/evidence-separated self assessor；禁止“生成后立即自夸并强化” |
-| GOAL-01 | bounded Goal-like re-entry 能否扩展为更自然的完成敏感、长期任务能力 | PC1 只支持 deterministic deferred-cue composition；request 仍是低层 ABI，Goal 仍是 learned causal-role observer 解释 | 先关闭 assessor validity；不得扩 Goal schema、固定 coordinate、planner/Q 或 Desire owner |
-| VALUE-01 | bounded resource0 sign composition 如何扩展为多坐标、延迟、关系与跨情境 value system | Objective-Fact 不等于价值；SG-57 只关闭 resource0 bounded composition | 需要独立 state-first evidence；不得从 OA0 prediction residual 推出 outcome utility |
-| SG-11 | high-confidence policy 下如何内生产生 alternative-Action exposure，并与 delayed credit / retained state 协同 | G4 static recoding 已资格，reversal 未资格；oracle exposure 只证明 downstream sufficiency，既有局部 rescue 已冻结 | 当前次级 parked；未来恢复仍禁止 phase/correct-Action/oracle/latest/terminal selector |
-| SG-10 | Shared ThoughtEvent 的 bounded single-selected-memory / finite read bandwidth 对一般 cognition 是否足够 | CTX0/RBW0/LRQ0 已关闭若干 bounded addressing/read/query 门，但未资格 arbitrary branch merge 或 open-ended solver | 只有独立能力 failure 定位 recall capacity 后才审查，不得 oracle 选正确 memory |
-| ENV-01 | 环境多元性是否足以支撑更一般主体能力 | 已有 multi-axis object/process/niche/custody substrate，正式多元资格仍 parked | 先推进主体 assessor/cognition；不得按 alive、谱系比例或单资源库存闭环调环境 |
+| SUBJECT-NN-01 | persistent Goal 如何在 candidate infeasible 后保留，并与 feasibility/prediction residual 并存 | 当前 policy mask 会在 sample 前删除资源不足的 `REPRODUCE`，未满足 intent/residual 不回 Subject Graph | 先冻结 pre-mask candidate/result ABI；不得把 residual 变成 fixed utility 或 semantic subgoal |
+| SUBJECT-NN-02 | 图怎样在 A/B 等实体与 A—B relation 间形成可学习的地址与候选 | observation/trace 有部分 partner/interaction事实，但固定 graph ingress、working set 与 generic target binding 不完整 | 构建 bounded neutral entity/relation references；必须做 permutation、owner-remap、missing/stale controls |
+| SUBJECT-NN-03 | 多个持续 cognition item 的优先顺序怎样表达 | 当前 request threshold 退化成 bool，MS0/MR0 以 no-request early-stop；output aggregation 不保存多 emission order | 第一版每 activation 一条 operation，`cognition_ordinal`/causal emission order 是顺序；不加 priority scalar/argmax/semantic stop |
+| SUBJECT-NN-04 | prediction 怎样比较 `candidate(A)` 与 `candidate(B)` | current candidate projection只含 feasibility 已允许的 canonical Action，不含 target/resource arguments | 支持 pre-mask `Action + target + bounded arguments -> predicted facts/residual`；最终执行 mask仍归 ordinary policy |
+| SUBJECT-NN-05 | 完整深链怎样经训练压缩成浅映射 | existing plasticity/PC0 transport可复用，但 production 没有 multi-operation trajectory learning contract | 完整链先可执行；再做 cognition-depth、credit/memory cuts、relation permutation、availability reversal 与 held transfer |
+| PRED-ASSESSOR-01 | objective/world evidence 能否替代 manual prediction scorer | OA0 source contract与 pre-freeze diagnostic保留，未冻结 target | `HOLD_USER_REPRIORITIZED`；fresh `74501..74508` 继续禁止，不阻塞 SUBJECT-NN production work |
+| VALUE-01 | residual/candidate relevance 如何形成内生 value 而非 designer reward | Objective-Fact 与 signed residual 只描述事实/误差；SG-57 只关闭 resource0 bounded composition | 等 carrier/addressing/candidate chain存在后再定位；禁止固定 energy value 或 correct-target reward |
+| SG-11 | high-confidence policy 下如何内生产生 alternative-Action exposure，并与 delayed credit / retained state 协同 | G4 static recoding 已资格，reversal 未资格；oracle exposure只证明 downstream sufficiency，既有局部 rescue 已冻结 | 当前 parked；未来恢复仍禁止 phase/correct-Action/oracle/latest/terminal selector |
+| SG-10 | Shared ThoughtEvent single selected-event / finite working set 对一般 cognition 是否足够 | LRQ0/RBW0等关闭 bounded query/read component；当前仍无 multi-evidence entity/relation working set | 由 X/Y→A→B 链的 R4 切片定位；不得 oracle 选正确 memory |
+| ENV-01 | 环境多元性是否足以支撑更一般主体能力 | 已有 multi-axis object/process/niche/custody substrate，正式多元资格仍 parked | 先推进主体 cognition；不得按 alive、谱系比例或单资源库存闭环调环境 |
 | LANG-01 | signal/communication 何时可称语言或认知 token | transport 与部分 communication substrate 已有，跨情境组合、指称与未见组合未资格 | 必须有符号置换、未见组合、因果使用与成本控制；不得把固定路标码叫词义 |
-| LANG-02 | 不同 seed/区域的内部对象指称如何比较 | node ID/token 不可直接对齐 | 使用功能、因果、结构与成本层级 observer mapping；mapping 不得反馈主体 |
-| LANG-03 | 基础 cognition 与 language 是否出现结构同态 | 当前只是工作假设 | 需要多世界独立 source、置换与未见组合证据，不从单个网络可视化下结论 |
 
-## 3. PRED-OA0 当前识别问题
+## 3. X/Y→A→B 当前识别问题
 
-OA0 只把一个 prediction step 的两类既有记录拼接起来：
+验收链要求同时存在：
 
 ```text
-commit-time process snapshot
-    + retained commitment_serial
-    -> later realized Objective-Fact settlement
-    -> PROCESS_ASSESSOR_OBJECTIVE record
-    -> exact target cognition carrier
+Goal: reproduction(X,Y) success
+Fact/residual: X.energy insufficient
+Memory/evidence: A participated in transfer; A—B relation
+Candidate 1: ordinary interaction(target=A, resource=k)
+Prediction 1: insufficient support
+Candidate 2: ordinary interaction(target=B, resource=k)
+Prediction 2: viable
+World feedback: transfer/resistance/resource delta
 ```
 
-这个设计必须同时排除五种混淆：
+必须排除五类混淆：
 
-1. **row coincidence**：同一 entity row 不等于同一 prediction commitment；必须核对 serial；
-2. **same-tick self-confirmation**：assessment tick 必须晚于 target cognition tick；
-3. **无 provenance 的 scalar**：必须保存非零 world event identity 与 coordinate mask；
-4. **native learner 混入**：P1 node/edge write 必须关闭，只观察 PC0 process write；
-5. **固定 sign/identity shortcut**：reciprocal basis + same-score shuffled cognition identity 必须成立。
+1. **A exposure**：事实已经由 ordinary owner 产生，但没有进入 graph/working set；不得用 semantic adapter 修复；
+2. **B owner**：ordered operation、entity/relation references、target/arguments 或 residual route 确实缺失；只能逐切片准入；
+3. **C value**：计算链存在但网络不认为 residual/candidate 与 Goal 有关；不得固定 energy good/bad；
+4. **D selection/learning**：深链可运行但没有被 credit/experience 压缩；不得用手写 shortcut 代替；
+5. **E identifiability**：B 可能从 current observation 直接可见，或 harness/selector 替图选中；必须用 reciprocal entity/relation recoding 与 cuts 排除。
 
-diagnostic 阳性只允许进入 target freeze，不允许直接写成 capability。fresh development 若失败，首先按 A exposure、B owner、C semantic validity、D selection、E identifiability 五类解释竞争审查；不得调 seed、pairs、score clip 或 gate rescue。
+设计中的 A/B/energy/Goal 是 observer shorthand。runtime 可使用 ordinary Action enum、Objective-Fact coordinate、stable entity/event references 与连续 latent token，但不能收到 `correct_target=B`、`goal_satisfied`、`energy valuable`、correct query 或正确历史事件。
 
-## 4. Knowledge/social 与 self 的后续边界
+## 4. Request、顺序与截断
 
-knowledge reliability 当前以 source subject 为 owner，process credit 以 target cognition identity 为 owner。下一 review 若发生，必须明确哪个真实 event/content 把两者连接起来，并保留 confidence 与 delay；不能把 relation trust 或 knowledge quality 静默压成权威 reward。
+当前修正不寻找专门 `stop`：
 
-self assessor 必须至少满足一种分离：
+- 低成本 cognition 中 request/operation 通常持续；
+- Goal、residual、candidate 与 recall evidence 可以同时保持；
+- 第一版逐 activation 只消费一条 operation；`cognition_ordinal` 即 causal priority order；
+- fixed cognition budget、world boundary 与 ordinary compute cost 负责 yield；
+- `requested=false`/`stopped_no_request` 只是 legacy carrier/scheduler 事实，不是 completion claim；
+- 若未来一次 activation 多输出，必须保存 graph causal emission order，adapter 不得排序或 argmax。
 
-- 时间分离：prior prediction 与 later realized fact；
-- 路径分离：solver candidate 与独立 prediction/constraint path；
-- 证据分离：present candidate 与 historical/frozen evidence 或 alternate branch。
+## 5. 深链压缩的资格边界
 
-OA0 只测试第一项中最硬的 objective settlement，不授权后两项。
+“训练后变浅”至少要同时满足：
 
-## 5. 全局硬边界
+- same held task/context 下完成相同或更好的 ordinary world outcome；
+- executed cognition ordinals/recall operations 明显减少；
+- B availability reversal 时能恢复深求解或换候选，而不是固定 B；
+- entity/relation permutation 后保持功能映射；
+- memory cut、credit cut、relation cut 分别产生预注册的选择性损害；
+- observer 不进入 runtime selection/write。
 
-- `TOPO-T0` hard-blocked；不得因 assessor 问题新增 topology owner。
-- 不新增 `TeacherNetwork`、central critic、semantic reward、Q/planner、Goal bit、Desire owner 或第二 memory。
-- Objective-Fact 只描述发生的事实；prediction residual 只校准预测，不给 fact coordinate 预设价值。
-- probe/oracle 可作 observer 或验证 select 后链路，不能把答案送入正在验证的主体能力。
-- 第二次同类 negative 后回到 owner/exposure/identifiability review，不用更多 audit rounds 替代机制或能力审查。
+单纯把历史 B 放入 current input、缓存 middleware winner、减少 scheduler max steps 或输出一个固定 Action，都不属于学习压缩。
+
+## 6. 全局硬边界
+
+- `TOPO-T0` hard-blocked；不得因 cognition gap 新增 topology owner。
+- 不新增 `TeacherNetwork`、central critic、semantic reward、Q/planner/rollout、Goal bit、stop bit、Desire owner 或第二 memory。
+- Objective-Fact 只描述发生的事实；prediction/feasibility residual 不给 coordinate 预设价值。
+- probe/oracle 可作 observer 或验证 select 后链路，不能把 A/B、correct query/Action/target 写回主体。
+- 第二次同类 negative 后回到 owner/exposure/identifiability review，不用更多 audit rounds 替代生产机制实现。

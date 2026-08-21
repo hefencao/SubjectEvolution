@@ -2344,6 +2344,20 @@
         "docs/results/PRED_OA0_OBJECTIVE_ASSESSOR_DIAGNOSTIC.md"
       ],
       "claim_boundary": "Diagnostic/preregistration design evidence only; no objective assessor development qualification and no knowledge/social/self-teacher claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
+      "experiment_id": "SUBJECT-NN-R0",
+      "class": "ARCHITECTURE_SOURCE_REVIEW",
+      "status": "PRODUCTION_GAPS_IDENTIFIED_IMPLEMENTATION_NOT_CLAIMED",
+      "summary": "Source review walks the X/Y reproduction -> X.energy residual -> recall A/A-B -> reject insufficient A -> select viable B -> ordinary world feedback chain. It finds reproduction intent/residual is lost at the pre-sample feasibility mask; partner energy/identity is absent from fixed SubjectVM ingress; generic target/relation working-set addressing and Action arguments are missing; candidate prediction is feasible-Action-only; recall collapses to one bool/query/event; MS0 treats no-request as early stop; output ordering and multi-coordinate recurrent state are not preserved as claimed; production trajectory-depth compression is absent. Graph emission/cognition ordinal order, not numeric priority slots, is selected as the scheduling contract; fixed budget/world boundary replaces semantic stop.",
+      "artifacts": [
+        "docs/results/SUBJECT_NN_R0_ENTITY_LOCAL_COGNITION_ARCHITECTURE_REVIEW.md",
+        "docs/迭代/v0.201_实体神经认知架构恢复.md",
+        "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
+        "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md"
+      ],
+      "claim_boundary": "Architecture/source review only. No ordered operation runtime, entity/relation addressing, parameterized candidate residual loop, A/B solving capability, depth compression, value, planner, Desire or topology capability is implemented or qualified."
     }
   ]
 }

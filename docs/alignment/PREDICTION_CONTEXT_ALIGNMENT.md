@@ -2,7 +2,7 @@
 
 > **LINE-SCOPED ALIGNMENT AUTHORITY.** Required when the active research line enters prediction-context work. Legacy target-bound source remains immutable at its old iteration path.
 
-状态：**POST-PRED-OE0 DESIGN ALIGNMENT / SOURCE AUDIT REQUIRED**。本文只冻结下一阶段的架构边界与审查顺序，不声明新机制已实现，也不预授权新的 formal experiment。
+状态：**SUBJECT-NN-R0 ENTITY/RELATION CONTEXT GAP ACTIVE**。本文只冻结架构边界与审查顺序，不声明新机制已实现，也不预授权新的 formal experiment。
 
 ## 1. 背景与重新定位
 
@@ -146,6 +146,19 @@ raw Objective-Fact (审计权威、保留物理单位)
 ## 6.1 PRED-CTX0 后的深度预测修正
 
 PRED-CTX0 证明 current fact 可以在同一 live activation 前选择相关 strict-prior ThoughtEvent，但它只解决“选哪条 memory”的 fast-path addressing，不等于深度预测已经具备。后续架构修正见 `docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md`。关键修正是：goal/desire 若已存在于 graph-produced ThoughtEvent token，应继续作为 latent thought state 保存，不新增 Goal owner；当前更直接的 source gap 是 recalled token 的 single-coordinate ingress 带宽，以及 predictor/solver 对同一 ThoughtEvent arena 的 branch-conditioned latent query。
+
+## 6.2 SUBJECT-NN-R0：context 必须包含 candidate binding
+
+`X/Y reproduction -> X.energy residual -> candidate(A) -> candidate(B)` 暴露出比 prediction horizon 更前置的 context gap：当前 ordinary graph ingress 没有消费已有 `partner_energy/partner_mask`，stable entity/target identity 没有成为 generic graph address，candidate prediction 也只含 Action enum 而不含 target/resource arguments。
+
+因此 prediction context 的最小结构不再只是 `F_t + M(F_t) + H_t`，还必须携带 bounded candidate binding：
+
+```text
+C_t + Action + target_entity_reference + bounded argument coordinates
+-> predicted Objective-Fact + feasibility evidence + residual
+```
+
+这些引用是 value-neutral objective addresses，不是 friend/enemy/trust 或 correct-target label。prediction 必须能评估尚被 ordinary executor 判为 infeasible 的 intent；最终 feasibility mask 与 sampling authority仍归 policy/world owner。
 
 ## 7. 下一 source-first 审查顺序
 

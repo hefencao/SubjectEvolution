@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PRED-OA0",
+  "active_experiment_id": "SUBJECT-NN-R0",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -2789,7 +2789,7 @@
     },
     {
       "id": "PRED-OA0",
-      "status": "DIAGNOSTIC_SUPPORTED_PREREGISTRATION_REVIEW",
+      "status": "HOLD_USER_REPRIORITIZED",
       "evidence_class": "DIAGNOSTIC",
       "source_doc": "docs/迭代/v0.200_PRED_OA0_客观预测证据过程评价.md",
       "purpose": "Test whether an exact prediction cognition carrier can receive process assessment from later realized Objective-Fact settlement through existing P1 and PRED-PC0 records, without a manual task answer or new teacher owner.",
@@ -2864,7 +2864,43 @@
         ]
       },
       "runbook": "studies/d1z_subject_vm_objective_process_assessor_poa0_v1/LOCAL_RUN_COMMANDS.md",
-      "interpretation": "Pre-freeze 74491..74500 diagnostic is 10/10 supported. This establishes fixture/guard identifiability only; objective prediction assessor development remains unqualified until a canonical target is frozen and fresh 74501..74508 plus independent raw-only assessment pass."
+      "interpretation": "Pre-freeze 74491..74500 diagnostic is 10/10 supported and preserved. User reprioritized work to entity neural cognition architecture before target freeze; fresh 74501..74508 remain unauthorized and unexecuted."
+    },
+    {
+      "id": "SUBJECT-NN-R0",
+      "status": "ARCHITECTURE_REVIEW_ACTIVE",
+      "evidence_class": "ARCHITECTURE_REVIEW",
+      "source_doc": "docs/迭代/v0.201_实体神经认知架构恢复.md",
+      "purpose": "Reconstruct the production entity-local neural cognition contract around a persistent reproduction Goal, feasibility/prediction residuals, graph-ordered cognition operations, bounded entity/relation addressing, parameterized Action candidates and learned deep-to-shallow compression.",
+      "stop_conditions": [
+        "Stop a design slice if the adapter, fixture or observer supplies the correct A/B entity, query, relation, Action, Goal/satisfied label or value sign to the Subject Graph.",
+        "Stop if an infeasible candidate deletes or overwrites the persistent Goal instead of returning value-neutral objective residual evidence.",
+        "Stop if priority is implemented as adapter-side numeric slots/argmax or cognition completion is defined by a semantic stop bit/request reset.",
+        "Stop if the design adds a second semantic memory, GoalNetwork, controller, critic, Q/planner/rollout, fixed Objective-Fact value or topology owner.",
+        "Do not claim the X/Y -> A -> B chain or depth compression from carrier-only, addressing-only, prediction-only or observer-only evidence."
+      ],
+      "support_conditions": [
+        "Freeze one concrete X/Y reproduction -> energy residual -> A insufficient -> B viable acceptance chain with cognition/world timing and no answer leakage.",
+        "Map every current production break at source level, including residual loss, missing entity/relation ingress, incomplete candidate arguments, request/order collapse and missing trajectory compression.",
+        "Define graph causal emission order/cognition ordinal as priority and fixed cognition budget/world boundary as truncation without semantic stop.",
+        "Stage the smallest owner-preserving implementation sequence and preserve legacy QE0/QC0/MS0/MR0/IT0 frozen semantics.",
+        "Keep every proposed runtime mechanism hypothesis-only until its concrete source gap and claim boundary are recorded."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNR0-A-EXPOSURE",
+        "HYP-SUBNNR0-B-OWNER",
+        "HYP-SUBNNR0-C-VALUE",
+        "HYP-SUBNNR0-D-SELECTION",
+        "HYP-SUBNNR0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "architecture/source review and implementation ordering only; ordered cognition operation ABI is recorded separately as hypothesis-only",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW"
+      ],
+      "stop_first_enforced": false,
+      "formal_evidence": false,
+      "next_experiment_ids": []
     }
   ]
 }

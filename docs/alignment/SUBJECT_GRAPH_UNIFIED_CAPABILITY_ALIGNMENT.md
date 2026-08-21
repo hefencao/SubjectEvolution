@@ -2,7 +2,7 @@
 
 > **ACTIVE ALIGNMENT AUTHORITY.** Promoted from the frozen/legacy `docs/迭代/v0.193_主体图统一能力实验重新对齐.md` source. The old path is retained byte-for-byte because frozen targets may bind its SHA; this file is the current cross-iteration direction owner.
 
-状态：**当前设计权威记录；本轮只调整科学解释与后续授权，不修改 runtime 科学机制。**
+状态：**SUBJECT-NN-R0 ENTITY-LOCAL COGNITION ARCHITECTURE REVIEW；当前只冻结生产能力边界，不声称 runtime 已实现。**
 
 ## 1. 重新对齐的根问题
 
@@ -252,3 +252,21 @@ SG-57 whole-population formal 以 fresh selection source 为唯一重复单位�
 因此 §8.1 所要求的“长期 lifecycle selection 形成 endogenous hereditary value interpretation 后重新接回原始 SG-38/44 抢夺 ThoughtEvent 物理链”已在 **resource0 sign-carrier compositional integration** 边界内关闭。不得把该结论扩大为完整 evolved graph 迁移、连续 value magnitude 或一般价值体系。
 
 该关闭解除此前对 PRED / GEN / TOPO 的阶段性 PARK：后续严格按已有 authority `v0.193_预测 / 泛化 / 拓扑阶段启动.md` 执行 `P0 → P1 → G0 → T0`。当前只允许 P0 ownership/storage contract；不得因为阶段解锁就同时新增 prediction layer、generalization benchmark 与 topology evolution。
+
+## 12. 2026-08-21 实体神经认知能力恢复
+
+PRED-PC0/PRED-GOAL-PC1 与 PRED-OA0 diagnostic 说明若干 transport/assessor component 可工作，但不能替代统一图真正求解一个带实体地址、失败 residual 与多步 candidate 的任务。当前 active anchor 改为：
+
+```text
+persistent Goal
+-> infeasible candidate 的客观 residual（Goal 不删除）
+-> addressed recall / entity-relation working set
+-> Action + target + bounded arguments prediction
+-> ordered next cognition operation
+-> viable ordinary Action / world feedback
+-> trajectory learning and depth compression
+```
+
+图的 causal emission order / `cognition_ordinal` 是 operation 优先顺序；不新增 priority scalar 或 adapter winner。低成本 cognition 通常持续，由 fixed cognition budget/world boundary 截断；不新增 semantic stop。`X/Y reproduction -> energy deficit -> A insufficient -> B viable` 是当前最小可读验收链，详细 owner/gap/切片边界见 `docs/迭代/v0.201_实体神经认知架构恢复.md`。
+
+在这条 production chain 建成前，assessor、probe、selector、read-only candidate study 或 threshold/no-request 学习都不得声称实体已具有相应神经认知能力。
