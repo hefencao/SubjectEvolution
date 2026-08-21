@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.200.0 — ordered cognition operation carrier
+
+- Added a default-off `SubjectVMCognitionOperationBatch` that preserves one graph-produced operation per activation with explicit `cognition_ordinal`; the carrier has no request threshold, priority score, completion flag, semantic Goal, or value field.
+- Added a matched fixed-budget microstep schema. Shared Recall consumes emitted operations through an owner-local adapter, while every active entity receives the same bounded cognition steps even when its current operation carrier is silent; `stopped_no_request` remains legacy-only semantics.
+- Preserved legacy QE0/QC0/MS0/MR0/IT0 config and scheduling paths. R1 does not add entity/relation working-set addressing, Action target/arguments, infeasible-intent residual return, trajectory compression, planner/Q/value, Desire, or topology.
+
 ## v0.198.0 — PRED-PC0 cognition-identity process credit
 
 - Added a bounded training-time process-assessment carrier keyed to existing ThoughtEvent-style cognition identity; no permanent TeacherNetwork, Q/planner, Goal owner or second memory.

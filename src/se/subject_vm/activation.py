@@ -38,7 +38,9 @@ from .eligibility import (
     mark_node_eligibility,
 )
 from .recall_request import (
+    SubjectVMCognitionOperationBatch,
     SubjectVMThoughtEventRecallRequest,
+    emit_graph_token_cognition_operation,
     emit_graph_token_recall_request,
 )
 from .storage import ACTIVATION_PHASE_MASK, SubjectVMStorage
@@ -90,6 +92,7 @@ class SubjectVMActivationResult:
     action_potentials: np.ndarray
     usage: SubjectVMActivationUsage
     thought_tokens: SubjectVMThoughtTokenBatch | None = None
+    emitted_cognition_operation: SubjectVMCognitionOperationBatch | None = None
     emitted_recall_request: SubjectVMThoughtEventRecallRequest | None = None
     eligibility_usage: SubjectVMLocalEligibilityUsage | None = None
     target_candidates: SubjectVMTargetCandidateBatch | None = None
@@ -186,6 +189,7 @@ def execute_activation(
     feedback_event_ticks: np.ndarray | None = None,
     recalled_prediction_error_event_ids: np.ndarray | None = None,
     recalled_prediction_error_event_ticks: np.ndarray | None = None,
+    cognition_ordinal: int = 1,
     enable_learning_writes: bool = True,
     enable_eligibility_writes: bool | None = None,
     enable_feedback_plasticity_writes: bool | None = None,
@@ -794,6 +798,11 @@ def execute_activation(
         thought_tokens,
         cfg=storage.cfg.thought_event.recall.request_emission,
     ) if storage.cfg.thought_event_recall_enabled else None
+    emitted_cognition_operation = emit_graph_token_cognition_operation(
+        thought_tokens,
+        cfg=storage.cfg.thought_event.recall.request_emission,
+        cognition_ordinal=int(cognition_ordinal),
+    ) if storage.cfg.thought_event_recall_enabled else None
     policy_causal_trace = None
     if capture_policy_causal_trace:
         assert policy_node_rank is not None
@@ -824,6 +833,7 @@ def execute_activation(
         action_potentials=potentials,
         usage=usage,
         thought_tokens=thought_tokens,
+        emitted_cognition_operation=emitted_cognition_operation,
         emitted_recall_request=emitted_recall_request,
         eligibility_usage=eligibility_usage,
         target_candidates=target_candidates,

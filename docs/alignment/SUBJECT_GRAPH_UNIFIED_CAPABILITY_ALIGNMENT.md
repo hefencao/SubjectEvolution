@@ -2,7 +2,7 @@
 
 > **ACTIVE ALIGNMENT AUTHORITY.** Promoted from the frozen/legacy `docs/迭代/v0.193_主体图统一能力实验重新对齐.md` source. The old path is retained byte-for-byte because frozen targets may bind its SHA; this file is the current cross-iteration direction owner.
 
-状态：**SUBJECT-NN-R0 ENTITY-LOCAL COGNITION ARCHITECTURE REVIEW；当前只冻结生产能力边界，不声称 runtime 已实现。**
+状态：**SUBJECT-NN-R0 架构边界已冻结；SUBJECT-NN-R1 ordered operation carrier 组件已支持；完整实体求解链未实现。**
 
 ## 1. 重新对齐的根问题
 
@@ -270,3 +270,5 @@ persistent Goal
 图的 causal emission order / `cognition_ordinal` 是 operation 优先顺序；不新增 priority scalar 或 adapter winner。低成本 cognition 通常持续，由 fixed cognition budget/world boundary 截断；不新增 semantic stop。`X/Y reproduction -> energy deficit -> A insufficient -> B viable` 是当前最小可读验收链，详细 owner/gap/切片边界见 `docs/迭代/v0.201_实体神经认知架构恢复.md`。
 
 在这条 production chain 建成前，assessor、probe、selector、read-only candidate study 或 threshold/no-request 学习都不得声称实体已具有相应神经认知能力。
+
+R1 已关闭其中最窄的调度/载体断点：default-off operation carrier 保存 successive graph activation 的 checked `cognition_ordinal`，fixed-budget scheduler 不因 carrier silence/no-request 提前停止或筛掉 row，首个 Shared Recall consumer 才做 legacy request 适配。这个结论不建立通用 operation route、entity/relation working set、pre-mask residual、A/B candidate 或深链压缩；因此本节 production chain 的总体门仍然开放。

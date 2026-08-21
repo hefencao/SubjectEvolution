@@ -8,7 +8,12 @@ import numpy as np
 
 from ..backend import backend_from_array
 from ..policy import Action, PolicyDecision
-from ..subject_vm import SubjectVMRuntime, SubjectVMThoughtEventRecallRequest, build_objective_input_ports
+from ..subject_vm import (
+    SUBJECT_VM_COGNITIVE_MICROSTEP_ORDERED_BUDGET_SCHEMA,
+    SubjectVMRuntime,
+    SubjectVMThoughtEventRecallRequest,
+    build_objective_input_ports,
+)
 from ..subject_vm.activation_contribution import SubjectVMActivationContributionBatch
 
 if TYPE_CHECKING:
@@ -110,6 +115,8 @@ def subject_vm_action_potentials(
     internal_thought_event_ids_by_step: list[tuple[int, ...]] = []
     requested_rows_by_step: list[int] = []
     executed_rows_by_step: list[int] = []
+    emitted_operation_rows_by_step: list[int] = []
+    operation_ordinals_by_step: list[int] = []
     internal_eligibility_write_steps = 0
     internal_feedback_plasticity_steps = 0
     stopped_no_request = False
@@ -152,7 +159,133 @@ def subject_vm_action_potentials(
             records=tuple(by_row[row] for row in ordered_rows),
         )
 
-    if micro_cfg is not None and bool(micro_cfg.enabled):
+    ordered_microstep = bool(
+        micro_cfg is not None
+        and micro_cfg.enabled
+        and micro_cfg.schema == SUBJECT_VM_COGNITIVE_MICROSTEP_ORDERED_BUDGET_SCHEMA
+    )
+    if ordered_microstep:
+        current_rows = active_rows.copy()
+        current_result = result
+        current_contribution = result.contribution_trace
+        current_pending = None
+        for step_index in range(int(micro_cfg.max_microsteps)):
+            expected_ordinal = step_index + 1
+            operation = current_result.emitted_cognition_operation
+            continuing_request = None
+            emitted_count = 0
+            if operation is not None:
+                normalized_operation = operation.normalized(
+                    row_count=int(current_rows.size),
+                    token_width=int(runtime.cfg.trace.token_width),
+                )
+                if not np.array_equal(normalized_operation.rows, current_rows):
+                    raise RuntimeError("subject_vm cognition operation rows drifted")
+                if np.any(normalized_operation.cognition_ordinals != expected_ordinal):
+                    raise RuntimeError("subject_vm cognition operation ordinal drifted")
+                emitted_count = int(np.count_nonzero(normalized_operation.emitted))
+                continuing_request = normalized_operation.as_recall_request().normalized(
+                    row_count=int(current_rows.size),
+                    token_width=int(runtime.cfg.trace.token_width),
+                )
+                excluded = np.asarray(
+                    continuing_request.excluded_event_ids, dtype=np.uint64
+                ).copy()
+                if bool(micro_cfg.exclude_previous_recalled_event):
+                    previous = getattr(runtime, "last_thought_event_recall_selection", None)
+                    if previous is not None:
+                        previous_selected = np.asarray(previous.selected, dtype=bool)
+                        previous_ids = np.asarray(previous.event_ids, dtype=np.uint64)
+                        excluded[previous_selected] = previous_ids[previous_selected]
+                continuing_request = SubjectVMThoughtEventRecallRequest(
+                    query_schema=continuing_request.query_schema,
+                    request_source=(
+                        f"{continuing_request.request_source}:ordinal-{expected_ordinal}"
+                    ),
+                    requested=continuing_request.requested.copy(),
+                    query_tokens=continuing_request.query_tokens.copy(),
+                    query_coordinate_mask=(
+                        continuing_request.query_coordinate_mask.copy()
+                    ),
+                    excluded_event_ids=excluded,
+                ).normalized(
+                    row_count=int(current_rows.size),
+                    token_width=int(runtime.cfg.trace.token_width),
+                )
+            emitted_operation_rows_by_step.append(emitted_count)
+            operation_ordinals_by_step.append(expected_ordinal)
+
+            if current_pending is None:
+                tokens = current_result.thought_tokens
+                if tokens is not None and bool(np.any(tokens.emitted)):
+                    current_pending = runtime.take_pending_activation_metadata()
+                else:
+                    runtime.discard_pending_activation_metadata()
+            intermediate_ids = np.zeros(current_rows.size, dtype=np.uint64)
+            if (
+                current_pending is not None
+                and bool(getattr(micro_cfg, "persist_intermediate_thought_events", False))
+            ):
+                intermediate_ids = runtime.commit_internal_thought_events(
+                    current_pending,
+                    tick=int(simulation.tick),
+                    cognition_ordinal=expected_ordinal,
+                )
+            internal_thought_event_ids_by_step.append(
+                tuple(int(value) for value in intermediate_ids.tolist())
+            )
+
+            current_result = runtime.activate(
+                rows=current_rows,
+                input_values=np.asarray(inputs, dtype=np.float32),
+                tick=simulation.tick,
+                output_width=len(Action),
+                contribution_trace_rows=contribution_rows,
+                knowledge_response_observation=knowledge_observation,
+                thought_event_recall_request=continuing_request,
+                internal_microstep=True,
+                cognition_ordinal=expected_ordinal + 1,
+            )
+            executed_microsteps += 1
+            executed_rows_by_step.append(int(current_rows.size))
+            full_action_potentials[:] = np.asarray(
+                current_result.action_potentials, dtype=np.float32
+            )
+            internal_eligibility_write_steps += int(
+                current_result.eligibility_usage is not None
+            )
+            internal_feedback_plasticity_steps += int(
+                current_result.feedback_plasticity is not None
+            )
+            selection = getattr(runtime, "last_thought_event_recall_selection", None)
+            selected_rows_by_step.append(
+                0 if selection is None else int(np.count_nonzero(selection.selected))
+            )
+            selected_event_ids_by_step.append(
+                ()
+                if selection is None
+                else tuple(
+                    int(value)
+                    for value in np.asarray(selection.event_ids, dtype=np.uint64).tolist()
+                )
+            )
+            current_contribution = current_result.contribution_trace
+            current_pending = None
+            tokens = current_result.thought_tokens
+            if tokens is not None and bool(np.any(tokens.emitted)):
+                current_pending = runtime.take_pending_activation_metadata()
+                if bool(
+                    getattr(micro_cfg, "persist_intermediate_thought_events", False)
+                ):
+                    current_pending = runtime.attach_previous_internal_event_ids(
+                        current_pending, intermediate_ids
+                    )
+
+        budget_exhausted = executed_microsteps == int(micro_cfg.max_microsteps)
+        if current_pending is not None:
+            runtime.restore_pending_activation_metadata(current_pending)
+        result_contribution = current_contribution
+    elif micro_cfg is not None and bool(micro_cfg.enabled):
         current_rows = active_rows.copy()
         current_result = result
         current_contribution = result.contribution_trace
@@ -302,6 +435,18 @@ def subject_vm_action_potentials(
         "budget_exhausted": bool(budget_exhausted),
         "wall_seconds": float(time.perf_counter() - started),
     }
+    if ordered_microstep:
+        runtime.last_cognitive_microstep_trace.update(
+            {
+                "schema": SUBJECT_VM_COGNITIVE_MICROSTEP_ORDERED_BUDGET_SCHEMA,
+                "emitted_operation_rows_by_step": tuple(
+                    emitted_operation_rows_by_step
+                ),
+                "operation_ordinals_by_step": tuple(operation_ordinals_by_step),
+                "termination_reason": "cognition_budget_exhausted",
+                "world_boundary_yield": True,
+            }
+        )
     simulation._stage_subject_vm_activation_contribution_trace(result_contribution)
     return full_action_potentials
 

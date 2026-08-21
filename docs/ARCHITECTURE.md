@@ -150,7 +150,7 @@ Objective-Fact 可以包含 source/target/entity-addressed 的客观 interaction
 
 action system 继续拥有最终 feasibility mask、categorical sampling、intent execution 与 world settlement。Subject Graph 不重采样 Action，也不能用未来 consequence 回流当前 sample。solver-facing prediction 与最终 execution mask 必须分层：前者若要形成 feasibility residual，需能读取尚不可执行的 `Action + target reference + bounded arguments`；后者只允许 viable candidate 进入真实 sample/world。当前 production candidate projection 尚未满足这一完整合同，不得把被 mask 删除的 intent 解释为 Goal 已解决。
 
-连续 cognition 的通用调度语义是 ordered operation stream：第一版每个 activation 最多产生一条 operation，跨 activation 的 `cognition_ordinal` 保存 graph causal order。adapter 不另算 priority/argmax；fixed cognition budget、world boundary 与普通成本负责截断，不新增 semantic stop。legacy `requested=false/stopped_no_request` 只能解释为旧 carrier/scheduler 状态。
+连续 cognition 已有 default-off 的第一版 ordered operation 调度：每个 activation 最多产生一条 row-aligned operation，跨 activation 的 checked `cognition_ordinal` 保存 graph causal order。adapter 不另算 priority/argmax；匹配 scheduler 对所有 active rows 执行固定 internal-step budget，carrier silence 只影响首个 Shared Recall consumer，不构成 row-gating 或 semantic completion。fixed cognition budget、world boundary 与普通成本负责截断；legacy `requested=false/stopped_no_request` 只解释旧 carrier/scheduler 状态。当前 operation 尚无通用 route/address，不能从该组件外推 Prediction/Action candidate 分派或 entity solving。
 
 反馈学习的当前结构是：
 
@@ -203,7 +203,7 @@ trace runtime 为 subject-time alignment 研究提供明确的 experiment-only a
 
 ### 7.7 统一 ThoughtEvent、recall 与 communication seam
 
-统一 ThoughtEvent arena 复用同一次 Subject Graph activation 产生的 continuous token，并保存稳定 event identity、parent DAG、`cognition_ordinal`、bounded retention、checkpoint/clone/lifecycle 与独立计数成本。legacy forward recall 提供 latest strict-prior / single-ingress bootstrap；已有 opt-in schema 可做 latent-token query、bounded multi-coordinate ingress 与 single selected-event microstep，但 production 仍缺少可同时保持多个 entity/relation references、candidate/result 与 visited set 的 bounded working-set contract。所有 recall 都进入普通 graph accumulator，不直接拥有 Objective-Fact value 或 Action outcome。
+统一 ThoughtEvent arena 复用同一次 Subject Graph activation 产生的 continuous token，并保存稳定 event identity、parent DAG、`cognition_ordinal`、bounded retention、checkpoint/clone/lifecycle 与独立计数成本。legacy forward recall 提供 latest strict-prior / single-ingress bootstrap；已有 opt-in schema 可做 latent-token query、bounded multi-coordinate ingress 与 single selected-event microstep。R1 另以 default-off carrier 保存 successive activation operation order，并只在 Shared Recall consumer boundary 适配既有 request；它不新增 memory。production 仍缺少可同时保持多个 entity/relation references、candidate/result 与 visited set 的 bounded working-set contract。所有 recall 都进入普通 graph accumulator，不直接拥有 Objective-Fact value 或 Action outcome。
 
 极短暂 thought 与较长期 memory 必须共享同一种 ThoughtEvent 表示和 identity；未来 multi-history/read-head 只能扩展寻址/容量，不得引入第二套“短思维 token”。
 

@@ -1488,12 +1488,23 @@
     },
     {
       "id": "DEC-SUBJECT-NN-R0-ARCHITECTURE",
-      "status": "ACTIVE",
+      "status": "ARCHITECTURE_BOUNDARY_FROZEN",
       "decision": "Reprioritize from PRED-OA0 assessor preregistration to entity-local neural cognition architecture. Preserve the OA0 pre-freeze diagnostic and continue rejecting fresh 74501..74508. Use the X/Y reproduction -> energy residual -> A insufficient -> B viable chain as the production acceptance anchor: an infeasible candidate returns value-neutral residual without deleting the Goal; graph causal emission order/cognition ordinal defines operation priority; fixed cognition budget/world boundary truncates without semantic stop; entity/relation references and Action target/arguments remain neutral structural fields. Stage ordered operation carrier, bounded entity/relation working set, pre-mask parameterized prediction/residual, multi-evidence recall and trajectory compression separately. No adapter argmax, correct A/B selector, designer value, second memory, Goal/Teacher/Q/planner/Desire/topology owner is admitted.",
       "evidence_ids": [
         "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
         "EVID-PRED-GOAL-PC1-DEVELOPMENT",
         "EVID-PRED-PC0-DEVELOPMENT"
+      ],
+      "source_doc": "docs/迭代/v0.201_实体神经认知架构恢复.md",
+      "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-R1-ORDERED-OPERATION",
+      "status": "COMPONENT_SUPPORTED_BOUNDARY_ACTIVE",
+      "decision": "Accept the default-off SubjectVMCognitionOperationBatch and matched fixed-budget cognition scheduler as the R1 carrier/order component. Successive graph activations, recorded by checked cognition_ordinal, are the only priority order; no numeric priority ports, adapter argmax/winner or semantic stop is admitted. Operation silence controls only Shared Recall consumption and does not row-gate or terminate the fixed budget. Preserve legacy QE0/QC0/MS0/MR0/IT0 schema semantics. Do not infer generic operation routing, cross-tick operation queue, entity/relation addressing, partner-energy ingress, Action target/arguments, infeasible-intent residual, X/Y -> A -> B solving, Goal completion, depth compression, value/Q/planner/Desire/topology.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
+        "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT"
       ],
       "source_doc": "docs/迭代/v0.201_实体神经认知架构恢复.md",
       "next_experiment_ids": []

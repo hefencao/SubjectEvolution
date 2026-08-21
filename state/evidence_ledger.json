@@ -2358,6 +2358,20 @@
         "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md"
       ],
       "claim_boundary": "Architecture/source review only. No ordered operation runtime, entity/relation addressing, parameterized candidate residual loop, A/B solving capability, depth compression, value, planner, Desire or topology capability is implemented or qualified."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
+      "experiment_id": "SUBJECT-NN-R1",
+      "class": "ENGINEERING_COMPONENT",
+      "status": "SUPPORTED_DEFAULT_OFF_FULL_VALIDATED",
+      "summary": "A default-off row-aligned cognition operation carrier now preserves checked cognition_ordinal order across bounded same-world-tick graph activations without requested, priority, stop, Goal or value fields. The matched scheduler executes all active rows for the full configured internal-step budget; operation silence only suppresses Shared Recall consumption. Trace terminates at cognition-budget/world boundary with stopped_no_request=false. Shared Recall adaptation is owner-local, ordinal wraparound is rejected, and legacy request/carry/MS0/MR0/IT0 schemas remain isolated.",
+      "artifacts": [
+        "docs/results/SUBJECT_NN_R1_ORDERED_COGNITION_OPERATION_COMPONENT.md",
+        "tests/test_subject_vm_ordered_cognition_operation.py",
+        "src/se/subject_vm/recall_request.py",
+        "src/se/runtime/subject_vm_activation.py"
+      ],
+      "claim_boundary": "Carrier/order/fixed-budget scheduler component only. First consumer is Shared Recall; no generic route, cross-tick operation queue, entity/relation working set, Action target/arguments, infeasible-intent residual, autonomous A/B solver, Goal completion, trajectory compression, value, planner, Desire or topology claim."
     }
   ]
 }

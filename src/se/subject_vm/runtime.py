@@ -64,6 +64,7 @@ from .lifecycle import inherit_birth_rows, release_dead_rows
 from .live_write import SubjectVMLiveWriteLedger
 from .recall_request import (
     SUBJECT_VM_RECALL_REQUEST_LATENT_TOKEN_QUERY_SCHEMA,
+    SubjectVMCognitionOperationBatch,
     SubjectVMCarriedRecallRequest,
     SubjectVMThoughtEventRecallRequest,
 )
@@ -640,6 +641,7 @@ class SubjectVMRuntime:
         self._pending_causal_evidence_event_ids: np.ndarray | None = None
         self.last_recall_physical_cost_batch: SubjectVMRecallPhysicalCostBatch | None = None
         self.last_thought_event_recall_selection: SubjectVMThoughtEventRecallSelectionBatch | None = None
+        self.last_emitted_cognition_operation: SubjectVMCognitionOperationBatch | None = None
         self.last_emitted_thought_event_recall_request: SubjectVMThoughtEventRecallRequest | None = None
         self.last_emitted_thought_event_recall_rows: np.ndarray | None = None
         self.last_consumed_carried_recall_request: SubjectVMThoughtEventRecallRequest | None = None
@@ -1253,11 +1255,13 @@ class SubjectVMRuntime:
         knowledge_response_observation: object | None = None,
         thought_event_recall_request: SubjectVMThoughtEventRecallRequest | None = None,
         internal_microstep: bool = False,
+        cognition_ordinal: int = 1,
     ) -> SubjectVMActivationResult:
         if not self.activation_enabled or self.storage is None:
             raise RuntimeError("subject_vm activation is not enabled")
         self.last_recall_physical_cost_batch = None
         self.last_thought_event_recall_selection = None
+        self.last_emitted_cognition_operation = None
         self.last_emitted_thought_event_recall_request = None
         self.last_emitted_thought_event_recall_rows = None
         self.last_topology_physical_cost_batch = None
@@ -1622,8 +1626,10 @@ class SubjectVMRuntime:
             enable_learning_writes=True,
             enable_eligibility_writes=True,
             enable_feedback_plasticity_writes=not internal_microstep,
+            cognition_ordinal=int(cognition_ordinal),
         )
         self.activation_accounting.record(result)
+        self.last_emitted_cognition_operation = result.emitted_cognition_operation
         self.last_emitted_thought_event_recall_request = result.emitted_recall_request
         self.last_emitted_thought_event_recall_rows = (
             None

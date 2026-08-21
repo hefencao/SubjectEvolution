@@ -2293,17 +2293,16 @@
             "SUBJECT-NN-R0"
           ]
         },
-        {
-          "id": "HYP-SUBNNR0-B-OWNER",
-          "class": "B_owner_missing",
-          "status": "MULTIPLE_GENERIC_ROUTE_GAPS_SUPPORTED",
-          "statement": "The production graph lacks a graph-order-preserving cognition operation ABI, bounded entity/relation working-set references, generic target/argument candidate binding and a pre-mask residual return route; these are generic owner/route gaps rather than a missing semantic solver network.",
-          "evidence_ids": [
-            "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW"
-          ],
-          "next_experiment_ids": [
-            "SUBJECT-NN-R0"
-          ]
+      {
+        "id": "HYP-SUBNNR0-B-OWNER",
+        "class": "B_owner_missing",
+        "status": "ORDERED_OPERATION_ROUTE_CLOSED_OTHER_GENERIC_GAPS_OPEN",
+        "statement": "R1 closes the default-off graph-order-preserving operation carrier/fixed-budget scheduler route. The production graph still lacks bounded entity/relation working-set references, generic target/argument candidate binding, generic operation routing beyond Shared Recall and a pre-mask residual return route; these remain generic owner/route gaps rather than evidence for a semantic solver network.",
+        "evidence_ids": [
+          "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
+          "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT"
+        ],
+        "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNR0-C-VALUE",
@@ -2575,7 +2574,7 @@
     },
     {
       "id": "MECH-SUBJECT-NN-R1-ORDERED-COGNITION-OPERATION",
-      "status": "HYPOTHESIS_ONLY",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF",
       "mechanism_kind": "route",
       "statement": "Add a default-off bounded CognitionOperation carrier that emits at most one graph-produced operation per activation, preserves cognition_ordinal/causal emission order, and yields only at fixed cognition budget or world boundary without semantic priority or stop fields.",
       "unexplained_observation_evidence_ids": [
@@ -2583,7 +2582,10 @@
       ],
       "existing_mechanisms_inadequate_reason": "QE0 thresholding collapses graph output to a requested bool plus one query, MS0/MR0 use no-request as an early-stop branch, and activation output aggregation cannot represent multiple causal emissions. These owners preserve a bounded request carrier but not the ordered continuous operation contract required by the X/Y -> A -> B solving chain.",
       "next_experiment_id": null,
-      "note": "Carrier/order hypothesis only. It does not solve entity/relation addressing, infeasible-intent residual return, Action target/arguments or trajectory compression. Legacy frozen schemas must remain byte-compatible."
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT"
+      ],
+      "note": "Implemented as a default-off carrier plus matched fixed-budget scheduler. First consumer remains Shared Recall. It does not solve generic operation routing, entity/relation addressing, infeasible-intent residual return, Action target/arguments or trajectory compression; legacy frozen schemas remain isolated."
     }
   ],
   "mechanism_admission_rule": {

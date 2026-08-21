@@ -2,7 +2,7 @@
 
 > **LINE-SCOPED ALIGNMENT AUTHORITY.** Required when the active research line enters deep-prediction / recall work. Legacy target-bound source remains immutable at its old iteration path.
 
-状态：**SUBJECT-NN-R0 ENTITY-LOCAL COGNITION ARCHITECTURE REVIEW**。本文仍禁止新增语义 Goal/stop owner、planner/Q/rollout 或 hand-named goal coordinate。Goal 与 Desire 都可显化为 graph-produced latent state，却不应被假定具有相同动力学结构；request/operation 的当前权威边界见 `docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md`。
+状态：**SUBJECT-NN-R1 ORDERED OPERATION COMPONENT SUPPORTED / ENTITY-LOCAL SOLVING CHAIN OPEN**。本文仍禁止新增语义 Goal/stop owner、planner/Q/rollout 或 hand-named goal coordinate。Goal 与 Desire 都可显化为 graph-produced latent state，却不应被假定具有相同动力学结构；request/operation 的当前权威边界见 `docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md`。
 
 ## 1. 核心修正：Goal/Desire 不新增 owner，但动力学职责不同
 
@@ -185,3 +185,5 @@ PRED-QE0 因此只准入 default-off ephemeral `graph token -> Shared Recall Req
 QE0/MS0/IT0 证明了 request carrier、bounded microstep 与 ordered ThoughtEvent identity 的局部机制，但 current production loop 仍把 request 压成 bool、每步只读一个 event，并缺少 entity/relation working set 与 parameterized candidate。`X/Y reproduction -> energy residual -> A -> B` 说明，deep recall 的目标不是简单增加同一 query 的次数，而是让每次 recall/prediction result 改写下一 operation 的结构引用，同时保留原 Goal。
 
 当前最小顺序是：ordered operation carrier → bounded entity/relation references → pre-mask candidate/residual prediction → multi-evidence working-set update → trajectory-depth compression。详细字段与切片 claim boundary 由 `docs/迭代/v0.201_实体神经认知架构恢复.md` 负责。
+
+其中第一项已由 R1 以 default-off component 关闭：每 activation 一条 operation，successive activation 以 checked ordinal 排序；全 active-row fixed budget 不由 operation silence 截断；Shared Recall 只在 consumer boundary 适配 request。后四项仍开放。尤其“R1 会继续 activation”不等于 Goal/residual 已并存，也不等于同一 selected event 足以承载 A transfer 与 A—B relation。

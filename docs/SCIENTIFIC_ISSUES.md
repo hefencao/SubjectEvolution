@@ -10,7 +10,7 @@
 |---|---|---|---|
 | SUBJECT-NN-01 | persistent Goal 如何在 candidate infeasible 后保留，并与 feasibility/prediction residual 并存 | 当前 policy mask 会在 sample 前删除资源不足的 `REPRODUCE`，未满足 intent/residual 不回 Subject Graph | 先冻结 pre-mask candidate/result ABI；不得把 residual 变成 fixed utility 或 semantic subgoal |
 | SUBJECT-NN-02 | 图怎样在 A/B 等实体与 A—B relation 间形成可学习的地址与候选 | observation/trace 有部分 partner/interaction事实，但固定 graph ingress、working set 与 generic target binding 不完整 | 构建 bounded neutral entity/relation references；必须做 permutation、owner-remap、missing/stale controls |
-| SUBJECT-NN-03 | 多个持续 cognition item 的优先顺序怎样表达 | 当前 request threshold 退化成 bool，MS0/MR0 以 no-request early-stop；output aggregation 不保存多 emission order | 第一版每 activation 一条 operation，`cognition_ordinal`/causal emission order 是顺序；不加 priority scalar/argmax/semantic stop |
+| SUBJECT-NN-03 | 多个持续 cognition item 的优先顺序与 route 怎样表达 | R1 已实现每 activation 一条 operation、checked `cognition_ordinal` 与 fixed-budget continuation；首个 consumer 仍固定为 Shared Recall，一次 activation 多输出/多 route 尚未实现 | 保持 emission order 为唯一顺序；R2/R3 分别补结构引用与 candidate route，不加 priority scalar/argmax/semantic stop |
 | SUBJECT-NN-04 | prediction 怎样比较 `candidate(A)` 与 `candidate(B)` | current candidate projection只含 feasibility 已允许的 canonical Action，不含 target/resource arguments | 支持 pre-mask `Action + target + bounded arguments -> predicted facts/residual`；最终执行 mask仍归 ordinary policy |
 | SUBJECT-NN-05 | 完整深链怎样经训练压缩成浅映射 | existing plasticity/PC0 transport可复用，但 production 没有 multi-operation trajectory learning contract | 完整链先可执行；再做 cognition-depth、credit/memory cuts、relation permutation、availability reversal 与 held transfer |
 | PRED-ASSESSOR-01 | objective/world evidence 能否替代 manual prediction scorer | OA0 source contract与 pre-freeze diagnostic保留，未冻结 target | `HOLD_USER_REPRIORITIZED`；fresh `74501..74508` 继续禁止，不阻塞 SUBJECT-NN production work |
@@ -50,11 +50,13 @@ World feedback: transfer/resistance/resource delta
 当前修正不寻找专门 `stop`：
 
 - 低成本 cognition 中 request/operation 通常持续；
-- Goal、residual、candidate 与 recall evidence 可以同时保持；
-- 第一版逐 activation 只消费一条 operation；`cognition_ordinal` 即 causal priority order；
-- fixed cognition budget、world boundary 与 ordinary compute cost 负责 yield；
+- R1 已让第一版逐 activation 只消费一条 operation；successive graph emission 的 `cognition_ordinal` 即 causal priority order；
+- R1 operation silence 只控制 Shared Recall 是否消费，不 row-gate 剩余 cognition；
+- fixed cognition budget、world boundary 与 ordinary compute cost 负责 yield，正常新 trace 为 `cognition_budget_exhausted`；
 - `requested=false`/`stopped_no_request` 只是 legacy carrier/scheduler 事实，不是 completion claim；
 - 若未来一次 activation 多输出，必须保存 graph causal emission order，adapter 不得排序或 argmax。
+
+Goal、residual、candidate 与 recall evidence 的**并存能力仍未关闭**：R1 只有 ordered token carrier，没有 bounded entity/relation/item working set。不得从“scheduler 会继续运行”外推为“Goal 已被网络保持”。
 
 ## 5. 深链压缩的资格边界
 

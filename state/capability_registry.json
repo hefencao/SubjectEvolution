@@ -615,13 +615,25 @@
     },
     {
       "id": "CAP-SUBJECT-NN-R0-ENTITY-LOCAL-COGNITION",
-      "status": "ARCHITECTURE_GAPS_IDENTIFIED_NOT_IMPLEMENTED",
-      "owner": "Unified Subject Graph + Shared ThoughtEvent/Recall + ordinary Prediction/Policy owners; proposed ordered cognition operation and entity/relation working-set seams remain unimplemented",
+      "status": "ARCHITECTURE_BOUNDARY_FROZEN_R1_COMPONENT_SEPARATED",
+      "owner": "Unified Subject Graph + Shared ThoughtEvent/Recall + ordinary Prediction/Policy owners; R0 freezes the staged X/Y -> A -> B capability boundary while each runtime slice is tracked separately",
       "evidence_ids": [
-        "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW"
+        "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
+        "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT"
       ],
       "supports": "source-level acceptance contract and staged owner boundaries for persistent Goal plus residual, graph-emission-order priority, bounded entity/relation addressing, parameterized candidate prediction and trajectory-depth compression",
-      "does_not_support": "execution of the X/Y reproduction -> A -> B chain, graph-owned A/B selection, generic Action arguments, continuous ordered cognition runtime, deep-to-shallow learning, general solver/planner/value/Desire/topology"
+      "does_not_support": "execution of the X/Y reproduction -> A -> B chain, graph-owned A/B selection, generic Action arguments, entity/relation working set, residual loop, deep-to-shallow learning, general solver/planner/value/Desire/topology"
+    },
+    {
+      "id": "CAP-SUBJECT-NN-R1-ORDERED-COGNITION-OPERATION",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF",
+      "owner": "Existing unified Subject Graph token readout + Shared Recall consumer + bounded cognition scheduler; no second controller, semantic Goal/stop or priority selector",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
+        "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT"
+      ],
+      "supports": "one graph-produced operation per activation, causal cognition_ordinal order, fixed-budget continuation for all active rows despite operation silence, Shared Recall boundary adaptation, and legacy request-scheduler isolation",
+      "does_not_support": "generic operation routing beyond Shared Recall, cross-tick operation queue, entity/relation working set, partner facts ingress, Action target/arguments, infeasible-intent residual, autonomous A/B solution, Goal completion, trajectory compression, value/Q/planner/Desire/topology"
     }
   ]
 }

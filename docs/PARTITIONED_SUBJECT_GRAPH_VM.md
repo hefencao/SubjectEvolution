@@ -2,7 +2,7 @@
 
 状态：**当前机制合同**
 合同代次：**v1**
-仓库审查版本：**v0.169**
+仓库审查版本：**v0.200**
 
 本文档定义当前有效的 Subject Graph VM 架构和安全边界。它不是版本日志，也不是实验结果台账。Stage 3C 的历史结论由 `docs/results/SUBJECT_VM_STAGE3C_RESULTS.md` 汇总；可执行细节由 `protocols/decisions/` 管理。
 
@@ -157,7 +157,7 @@ knowledge provenance 仍是客观外部 store。functional module 仍是具身�
 
 零延迟 routing 只能指向允许的更早 activation phase。其他 recurrence 必须读取上一个保留状态或明确 delayed edge。普通 activation 中 `node_input`、selected ThoughtEvent `node_recall`、`node_feedback`、incoming edge 与 retained `node_state` 汇入同一 node accumulator，Thought token 与 Action 只是同图 readout；feedback plasticity 已直接写 lifetime learned deltas。`mean-expressed-v1` 保留为历史兼容的默认 modulation readout；`non-action-feedback-causal-subgraph-mean-v1` 只把当前 tick 中实际非零的基础 Objective-Fact feedback path 作为 causal root，并沿当前 tick、zero-delay、nonzero-gate graph path 扩展 readout mask；SG-12C 候选 `fact-causal-node-gated-readout-v1` 复用同一 causal mask，但只让 `node_modulation_gate != 0` 的节点拥有显式 readout 权重，并以 `Σ(gate·state)/Σ|gate|` 聚合。own-Action one-hot 不能单独建立 modulation root，但可以在 fact-causal graph computation 中经普通 edge 参与；interaction-event 扩展 carrier 当前也不自动取得 modulation-root 权限。
 
-认知 microstep 当前由 request bool 选择 continuing rows，并在 no-request 时 early-stop；这是 legacy scheduler 事实，不是 semantic completion。新通用 seam 应每 activation 最多发出一条 ordered cognition operation，以 `cognition_ordinal` 保留 graph causal order，由 fixed budget/world boundary 截断。未来多输出不得先按 port 求和或 adapter argmax 后丢失 emission order。
+legacy 认知 microstep 仍由 request bool 选择 continuing rows，并在 no-request 时 early-stop；这是旧 scheduler 事实，不是 semantic completion。R1 已增加独立 default-off seam：每 activation 最多发出一条 ordered cognition operation，以 checked `cognition_ordinal` 保留 successive graph causal order，所有 active rows 执行完整 fixed internal-step budget，由 budget/world boundary 截断。operation silence 只影响首个 Shared Recall consumer，不使用 legacy `requested_rows_by_step`、priority 或 stop 解释。当前 seam 尚无 generic route/address；未来多输出不得先按 port 求和或 adapter argmax 后丢失 emission order。
 
 ### 6.2 客观事件轨迹（Objective trace）
 
@@ -328,6 +328,7 @@ VM 自身不得把 assessment、source-count、result label 或 observer utility
 - experiment-only alignment intervention；
 - 语义中立 categorical sampling trace，可导出完整 mask、logits、probability、CDF 与 draw，但不进入 checkpoint 或 branch identity；
 - 外部只读诊断研究。
+- default-off 的逐 activation ordered cognition operation carrier、Shared Recall consumer adapter 与 fixed-budget all-active-row scheduler；
 
 尚未授权或尚未作为通用能力实现：
 
@@ -338,7 +339,7 @@ VM 自身不得把 assessment、source-count、result label 或 observer utility
 - Goal 与 feasibility/prediction residual 的并存生产路径；
 - bounded entity/relation working set 与 generic target references；
 - `Action + target + bounded arguments` 的 pre-mask candidate prediction；
-- graph-emission-order-preserving cognition operation ABI；
+- generic CognitionOperation route/address 与一次 activation 多 operation emission；
 - multi-operation trajectory 到浅映射的 production learning/资格；
 - online topology evolution；
 - 语义化 partner、trust 或 role network；

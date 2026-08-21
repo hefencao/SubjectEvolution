@@ -2,7 +2,7 @@
 
 > **LINE-SCOPED ALIGNMENT AUTHORITY.** Required when the active research line enters prediction-context work. Legacy target-bound source remains immutable at its old iteration path.
 
-状态：**SUBJECT-NN-R0 ENTITY/RELATION CONTEXT GAP ACTIVE**。本文只冻结架构边界与审查顺序，不声明新机制已实现，也不预授权新的 formal experiment。
+状态：**SUBJECT-NN-R1 ORDERED CARRIER SUPPORTED / ENTITY-RELATION CONTEXT GAP ACTIVE**。本文不把 carrier 组件外推为 entity/candidate context，也不预授权新的 formal experiment。
 
 ## 1. 背景与重新定位
 
@@ -159,6 +159,8 @@ C_t + Action + target_entity_reference + bounded argument coordinates
 ```
 
 这些引用是 value-neutral objective addresses，不是 friend/enemy/trust 或 correct-target label。prediction 必须能评估尚被 ordinary executor 判为 infeasible 的 intent；最终 feasibility mask 与 sampling authority仍归 policy/world owner。
+
+R1 现在能保存 successive activation 的 operation 顺序，并让 cognition 在 fixed budget 内不因 no-request 终止；它没有扩大 `C_t`。当前 operation token 没有 entity/relation reference、generic route 或 candidate binding，Shared Recall 也仍是唯一 consumer。下一 source-first 审查仍必须从 ordinary observation/identity/relation owners 建立中立 working-set view，不能把 A/B 作为 query/target sidecar 写入 carrier。
 
 ## 7. 下一 source-first 审查顺序
 

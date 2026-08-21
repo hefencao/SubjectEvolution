@@ -2,7 +2,7 @@
 
 > **研究线级长期对齐权威。规范语言：中文。** PRED / 深层认知在 PRED-LS0 之后必须读取本文。本文约束 Goal、ordered request/operation 与 cognition truncation 的含义，不新增语义化 Goal 或 stop owner。Desire 仅作为搁置假设记录。代码标识、协议字段和任务标签保持原文。
 
-状态：**PRED-GOAL-PC1 DEVELOPMENT-SUPPORTED / SUBJECT-NN-R0 ENTITY-LOCAL COGNITION ARCHITECTURE REVIEW ACTIVE / PRED-OA0 HOLD**。
+状态：**PRED-GOAL-PC1 DEVELOPMENT-SUPPORTED / SUBJECT-NN-R1 ORDERED CARRIER SUPPORTED / ENTITY-LOCAL GOAL+RESIDUAL CHAIN OPEN / PRED-OA0 HOLD**。
 
 ## 1. PRED-LS0 不是“认知控制已经学会”的资格证明
 
@@ -34,6 +34,8 @@ threshold 只属于 legacy schema 的转导边界。`requested=false` 的规范�
 低成本 cognition 下，content-bearing request 通常会持续存在。多个认知项目的优先性首先由 Subject Graph 的 causal emission order / `cognition_ordinal` 表达，不另设数值 priority ports，也不由 adapter 做 `argmax`。当前安全的最小 ABI 是每 activation 一条 operation；未来若一次 activation 多输出，必须保留 causal emission order。
 
 MS0 的 `stopped_no_request` 只是旧 runtime termination branch，不是推荐的认知合同。新 cognition schema 应由 fixed cognition budget、world boundary 与普通计算成本截断；carrier silence 只能记作 no-op/silence。是否出现 completion-sensitive behavior 必须由任务反事实识别，不能由专门 stop bit 定义。
+
+R1 已按该合同实现新 schema：operation batch 不含 `requested`/priority/stop 字段，scheduler 对所有 active rows 消耗完整 fixed internal-step budget；silence 只在 Shared Recall consumer seam 转为该 row 不读取 memory，trace 仍为 budget/world-boundary yield。ordinal 由 successive graph activation 的实际顺序产生并做边界校验，不是图外评分器给出的 importance scalar。R1 尚未证明 Goal 的五项动力学角色，也未提供多个 latent item 的 working set。
 
 ## 3. Goal 不新增 owner，但也不是任意 token 的同义词
 
@@ -169,3 +171,5 @@ OA0 即使通过也只关闭 prediction aspect 的 objective assessor，不自�
 - adapter-side priority/argmax；
 - 只含 Action enum、不含 target/arguments 的 candidate prediction；
 - probe 选择正确 A/B 后验证 downstream chain。
+
+R1 只从上述 surrogate 中移除了“scheduler 依赖 `stopped_no_request`”这一结构性障碍；其它 surrogate 禁止项及完整 Goal+residual 门继续有效。

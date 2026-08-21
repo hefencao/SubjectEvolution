@@ -6,6 +6,11 @@ from typing import TYPE_CHECKING
 
 import numpy as np
 
+from .config import (
+    SUBJECT_VM_RECALL_REQUEST_EMISSION_GRAPH_TOKEN_SCHEMA,
+    SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_OPERATION_SCHEMA,
+)
+
 if TYPE_CHECKING:
     from .config import SubjectVMRecallRequestEmissionConfig
     from .trace import SubjectVMThoughtTokenBatch
@@ -13,6 +18,8 @@ if TYPE_CHECKING:
 SUBJECT_VM_RECALL_REQUEST_LATENT_TOKEN_QUERY_SCHEMA = (
     "partial-latent-token-cosine-query-v1"
 )
+SUBJECT_VM_COGNITION_OPERATION_SCHEMA = "ordered-shared-recall-cognition-operation-v1"
+SUBJECT_VM_COGNITION_OPERATION_MAX_ORDINAL = 15
 
 
 @dataclass(frozen=True)
@@ -89,6 +96,90 @@ class SubjectVMThoughtEventRecallRequest:
             query_tokens=normalized.query_tokens[pos].copy(),
             query_coordinate_mask=normalized.query_coordinate_mask[pos].copy(),
             excluded_event_ids=normalized.excluded_event_ids[pos].copy(),
+        )
+
+
+@dataclass(frozen=True)
+class SubjectVMCognitionOperationBatch:
+    """One graph-emitted, row-aligned cognition operation per activation.
+
+    ``cognition_ordinals`` preserve causal emission order. They are not scores,
+    priorities, completion flags, or semantic Goal labels. The first bounded
+    consumer is Shared Recall; ``as_recall_request`` performs that owner-local
+    adaptation without changing scheduler continuation.
+    """
+
+    schema: str
+    operation_source: str
+    tick: int
+    rows: np.ndarray
+    cognition_ordinals: np.ndarray
+    emitted: np.ndarray
+    operation_tokens: np.ndarray
+    query_coordinate_mask: np.ndarray
+
+    def normalized(
+        self,
+        *,
+        row_count: int,
+        token_width: int,
+    ) -> "SubjectVMCognitionOperationBatch":
+        if self.schema != SUBJECT_VM_COGNITION_OPERATION_SCHEMA:
+            raise ValueError("unsupported subject_vm cognition operation schema")
+        source = str(self.operation_source).strip()
+        if not source:
+            raise ValueError("subject_vm cognition operation source must be non-empty")
+        rows = np.asarray(self.rows, dtype=np.int32)
+        raw_ordinals = np.asarray(self.cognition_ordinals)
+        if not np.issubdtype(raw_ordinals.dtype, np.integer):
+            raise ValueError("subject_vm cognition operation ordinals must be integers")
+        checked_ordinals = raw_ordinals.astype(np.int64, copy=False)
+        emitted = np.asarray(self.emitted, dtype=bool)
+        tokens = np.asarray(self.operation_tokens, dtype=np.float32)
+        mask = np.asarray(self.query_coordinate_mask, dtype=bool)
+        expected_rows = (int(row_count),)
+        expected_tokens = (int(row_count), int(token_width))
+        if rows.shape != expected_rows or np.unique(rows).size != rows.size:
+            raise ValueError("subject_vm cognition operation rows are invalid")
+        if checked_ordinals.shape != expected_rows:
+            raise ValueError("subject_vm cognition operation ordinal shape mismatch")
+        if np.any(checked_ordinals < 1) or np.any(
+            checked_ordinals > SUBJECT_VM_COGNITION_OPERATION_MAX_ORDINAL
+        ):
+            raise ValueError("subject_vm cognition operation ordinal is outside bounded range")
+        ordinals = checked_ordinals.astype(np.uint8, copy=True)
+        if emitted.shape != expected_rows:
+            raise ValueError("subject_vm cognition operation emitted mask shape mismatch")
+        if tokens.shape != expected_tokens or mask.shape != expected_tokens:
+            raise ValueError("subject_vm cognition operation token shape mismatch")
+        if np.any(~np.isfinite(tokens)):
+            raise ValueError("subject_vm cognition operation tokens must be finite")
+        if int(row_count) and not np.any(mask):
+            raise ValueError("subject_vm cognition operation requires query coordinates")
+        return SubjectVMCognitionOperationBatch(
+            schema=self.schema,
+            operation_source=source,
+            tick=int(self.tick),
+            rows=rows.copy(),
+            cognition_ordinals=ordinals.copy(),
+            emitted=emitted.copy(),
+            operation_tokens=tokens.copy(),
+            query_coordinate_mask=mask.copy(),
+        )
+
+    def as_recall_request(self) -> SubjectVMThoughtEventRecallRequest:
+        """Adapt emitted rows to the existing Shared Recall consumer only."""
+        normalized = self.normalized(
+            row_count=int(np.asarray(self.rows).size),
+            token_width=int(np.asarray(self.operation_tokens).shape[1]),
+        )
+        return SubjectVMThoughtEventRecallRequest(
+            query_schema=SUBJECT_VM_RECALL_REQUEST_LATENT_TOKEN_QUERY_SCHEMA,
+            request_source=normalized.operation_source,
+            requested=normalized.emitted.copy(),
+            query_tokens=normalized.operation_tokens.copy(),
+            query_coordinate_mask=normalized.query_coordinate_mask.copy(),
+            excluded_event_ids=None,
         )
 
 
@@ -181,6 +272,8 @@ def emit_graph_token_recall_request(
     """
     if not bool(cfg.enabled):
         return None
+    if cfg.schema != SUBJECT_VM_RECALL_REQUEST_EMISSION_GRAPH_TOKEN_SCHEMA:
+        return None
     if tokens is None:
         return None
     values = np.asarray(tokens.tokens, dtype=np.float32)
@@ -207,9 +300,53 @@ def emit_graph_token_recall_request(
     )
 
 
+def emit_graph_token_cognition_operation(
+    tokens: "SubjectVMThoughtTokenBatch | None",
+    *,
+    cfg: "SubjectVMRecallRequestEmissionConfig",
+    cognition_ordinal: int,
+    operation_source: str = "graph-token-ordered-operation",
+) -> SubjectVMCognitionOperationBatch | None:
+    """Project a graph token into one ordered operation without stop/priority fields."""
+    if not bool(cfg.enabled):
+        return None
+    if cfg.schema != SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_OPERATION_SCHEMA:
+        return None
+    if tokens is None:
+        return None
+    ordinal = int(cognition_ordinal)
+    if not 1 <= ordinal <= SUBJECT_VM_COGNITION_OPERATION_MAX_ORDINAL:
+        raise ValueError("subject_vm cognition operation ordinal is outside bounded range")
+    values = np.asarray(tokens.tokens, dtype=np.float32)
+    emitted = np.asarray(tokens.emitted, dtype=bool)
+    rows = np.asarray(tokens.rows, dtype=np.int32)
+    if values.ndim != 2 or emitted.shape != (values.shape[0],):
+        raise ValueError("subject_vm ordered cognition operation token batch shape mismatch")
+    coordinate_mask = np.zeros_like(values, dtype=bool)
+    for raw_port in cfg.query_token_ports:
+        port = int(raw_port)
+        if port < 0 or port >= values.shape[1]:
+            raise ValueError("subject_vm cognition operation query port is outside token width")
+        coordinate_mask[:, port] = True
+    return SubjectVMCognitionOperationBatch(
+        schema=SUBJECT_VM_COGNITION_OPERATION_SCHEMA,
+        operation_source=str(operation_source),
+        tick=int(tokens.tick),
+        rows=rows.copy(),
+        cognition_ordinals=np.full(rows.size, ordinal, dtype=np.uint8),
+        emitted=emitted.copy(),
+        operation_tokens=values.copy(),
+        query_coordinate_mask=coordinate_mask,
+    ).normalized(row_count=int(rows.size), token_width=int(values.shape[1]))
+
+
 __all__ = [
+    "SUBJECT_VM_COGNITION_OPERATION_MAX_ORDINAL",
+    "SUBJECT_VM_COGNITION_OPERATION_SCHEMA",
     "SUBJECT_VM_RECALL_REQUEST_LATENT_TOKEN_QUERY_SCHEMA",
+    "SubjectVMCognitionOperationBatch",
     "SubjectVMThoughtEventRecallRequest",
     "SubjectVMCarriedRecallRequest",
+    "emit_graph_token_cognition_operation",
     "emit_graph_token_recall_request",
 ]

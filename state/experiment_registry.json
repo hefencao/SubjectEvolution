@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-R0",
+  "active_experiment_id": "SUBJECT-NN-R1",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -2868,7 +2868,7 @@
     },
     {
       "id": "SUBJECT-NN-R0",
-      "status": "ARCHITECTURE_REVIEW_ACTIVE",
+      "status": "COMPLETE_ARCHITECTURE_BOUNDARY_FROZEN",
       "evidence_class": "ARCHITECTURE_REVIEW",
       "source_doc": "docs/迭代/v0.201_实体神经认知架构恢复.md",
       "purpose": "Reconstruct the production entity-local neural cognition contract around a persistent reproduction Goal, feasibility/prediction residuals, graph-ordered cognition operations, bounded entity/relation addressing, parameterized Action candidates and learned deep-to-shallow compression.",
@@ -2894,13 +2894,56 @@
         "HYP-SUBNNR0-E-IDENTIFIABILITY"
       ],
       "new_mechanism": false,
-      "mechanism_scope": "architecture/source review and implementation ordering only; ordered cognition operation ABI is recorded separately as hypothesis-only",
+      "mechanism_scope": "architecture/source review and implementation ordering only; every runtime slice remains separately admitted and bounded",
       "evidence_ids": [
-        "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW"
+        "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
+        "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT"
       ],
       "stop_first_enforced": false,
       "formal_evidence": false,
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-R1",
+      "status": "COMPLETE_COMPONENT_SUPPORTED",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "source_doc": "docs/迭代/v0.201_实体神经认知架构恢复.md",
+      "purpose": "Implement the smallest default-off graph-emission-order-preserving cognition operation carrier and fixed-budget scheduler without semantic request priority, stop, Goal, value or a second controller.",
+      "stop_conditions": [
+        "Stop if operation ordering is selected by adapter priority ports, numeric ranking, argmax, winner or semantic task labels rather than successive graph emission order.",
+        "Stop if request silence/zero is treated as Goal completion or terminates the ordered scheduler before its fixed cognition budget.",
+        "Stop if ordered operation fields contain correct entity/query/Action, Goal/satisfied, value/reward, priority score or stop/completion labels.",
+        "Stop if the slice changes legacy QE0/QC0/MS0/MR0/IT0 schemas or their request-selective scheduling semantics.",
+        "Do not claim entity/relation addressing, Action target/arguments, infeasible-intent residual, A/B solving or trajectory compression from this component."
+      ],
+      "support_conditions": [
+        "A bounded row-aligned carrier contains graph token, emitted mask and checked cognition_ordinal but no requested/priority/stop/Goal/value field.",
+        "The matched scheduler executes every active row for the full configured internal-step budget even when an operation row is silent.",
+        "Shared Recall consumes an emitted operation only through its owner-local adapter; operation ordinal/order does not change selection semantics.",
+        "Trace records consumed operation ordinals, emitted row counts, cognition-budget exhaustion and world-boundary yield while stopped_no_request remains false.",
+        "Legacy request/carry/microstep schemas stay isolated and focused plus bounded FULL validation pass."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNR0-B-OWNER",
+        "HYP-SUBNNR0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "default-off carrier and scheduler route over the existing unified Subject Graph token and Shared Recall owners",
+      "mechanism_admission": {
+        "mechanism_kind": "route",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW"
+        ],
+        "existing_mechanisms_inadequate_reason": "QE0 thresholding collapses graph output into requested bool plus query and MS0/MR0 terminate or row-gate on that bool. They cannot preserve a continuing causal operation stream whose order comes only from successive graph emissions."
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
+        "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "next_experiment_ids": [],
+      "interpretation": "R1 closes only the ordered carrier/fixed-budget scheduler route. The first consumer remains Shared Recall; there is no generic operation route, entity/relation working set, pre-mask candidate residual loop or depth-compression claim."
     }
   ]
 }

@@ -68,12 +68,18 @@ SUBJECT_VM_RECALL_REQUEST_EMISSION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_RECALL_REQUEST_EMISSION_GRAPH_TOKEN_SCHEMA = (
     "graph-token-shared-recall-request-emission-v1"
 )
+SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_OPERATION_SCHEMA = (
+    "graph-token-ordered-cognition-operation-emission-v1"
+)
 SUBJECT_VM_RECALL_REQUEST_CARRY_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_RECALL_REQUEST_CARRY_NEXT_ACTIVATION_SCHEMA = (
     "owner-matched-next-activation-recall-request-carry-v1"
 )
 SUBJECT_VM_COGNITIVE_MICROSTEP_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_COGNITIVE_MICROSTEP_SCHEMA = "bounded-shared-recall-subject-graph-cycle-v1"
+SUBJECT_VM_COGNITIVE_MICROSTEP_ORDERED_BUDGET_SCHEMA = (
+    "bounded-ordered-cognition-operation-budget-v1"
+)
 SUBJECT_VM_INTERMEDIATE_THOUGHT_EVENT_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_INTERMEDIATE_THOUGHT_EVENT_SCHEMA = "ordered-same-tick-thought-event-v1"
 SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_DISABLED_SCHEMA = "disabled"
@@ -451,11 +457,13 @@ class SubjectVMRecallStructureEvolutionConfig:
 
 @dataclass(frozen=True)
 class SubjectVMRecallRequestEmissionConfig:
-    """Default-off graph-token emission of a later Shared Recall request.
+    """Default-off graph-token emission at the Shared Recall boundary.
 
-    The request control coordinate and query coordinate set are structural ports,
-    not semantic goal/failure/value labels.  Emission is ephemeral: it does not
-    select memory, execute another activation, or create a second memory owner.
+    The legacy schema uses one structural request-control coordinate.  The
+    ordered-operation schema has no request threshold/control coordinate and
+    treats the query coordinate set as the first consumer-specific projection
+    of a graph-produced operation.  Neither schema gives a coordinate semantic
+    goal/failure/value meaning or creates a second memory owner.
     """
 
     schema: str = SUBJECT_VM_RECALL_REQUEST_EMISSION_DISABLED_SCHEMA
@@ -2248,10 +2256,10 @@ def _validate_recall_request_emission(
     recall: SubjectVMThoughtEventRecallConfig,
     trace: SubjectVMTraceConfig,
 ) -> None:
-    if (
-        cfg.schema != SUBJECT_VM_RECALL_REQUEST_EMISSION_GRAPH_TOKEN_SCHEMA
-        or not cfg.enabled
-    ):
+    if not cfg.enabled or cfg.schema not in {
+        SUBJECT_VM_RECALL_REQUEST_EMISSION_GRAPH_TOKEN_SCHEMA,
+        SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_OPERATION_SCHEMA,
+    }:
         raise ValueError(
             "enabled subject_vm recall request emission requires approved graph-token schema"
         )
@@ -2259,21 +2267,33 @@ def _validate_recall_request_emission(
         raise ValueError(
             "graph-token recall request emission requires latent-token Shared Recall schema"
         )
+    ordered = cfg.schema == SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_OPERATION_SCHEMA
     request_port = int(cfg.request_token_port)
-    if not 0 <= request_port < int(trace.token_width):
-        raise ValueError("subject_vm recall request emission request_token_port is outside token width")
-    if not 0.0 < float(cfg.request_threshold) <= float(trace.token_clip):
-        raise ValueError(
-            "subject_vm recall request emission request_threshold must be in (0, token_clip]"
-        )
+    if ordered:
+        if request_port != -1 or float(cfg.request_threshold) != 0.0:
+            raise ValueError(
+                "ordered cognition operation emission cannot configure request control/threshold"
+            )
+    else:
+        if not 0 <= request_port < int(trace.token_width):
+            raise ValueError(
+                "subject_vm recall request emission request_token_port is outside token width"
+            )
+        if not 0.0 < float(cfg.request_threshold) <= float(trace.token_clip):
+            raise ValueError(
+                "subject_vm recall request emission request_threshold must be in (0, token_clip]"
+            )
     ports = tuple(int(value) for value in cfg.query_token_ports)
     if not ports:
-        raise ValueError("subject_vm recall request emission requires at least one query token port")
-    if len(ports) > min(16, int(trace.token_width) - 1):
+        raise ValueError(
+            "subject_vm recall request emission requires at least one query token port"
+        )
+    reserved = 0 if ordered else 1
+    if len(ports) > min(16, int(trace.token_width) - reserved):
         raise ValueError("subject_vm recall request emission query token ports exceed bounded width")
     if len(set(ports)) != len(ports):
         raise ValueError("subject_vm recall request emission query token ports must be unique")
-    if request_port in ports:
+    if not ordered and request_port in ports:
         raise ValueError("subject_vm recall request control port must be excluded from query coordinates")
     if any(port < 0 or port >= int(trace.token_width) for port in ports):
         raise ValueError("subject_vm recall request emission query token port is outside token width")
@@ -2298,7 +2318,11 @@ def _validate_recall_request_carry(
         raise ValueError(
             "enabled subject_vm recall request carry requires approved next-activation schema"
         )
-    if not recall.request_emission.enabled:
+    if (
+        not recall.request_emission.enabled
+        or recall.request_emission.schema
+        != SUBJECT_VM_RECALL_REQUEST_EMISSION_GRAPH_TOKEN_SCHEMA
+    ):
         raise ValueError("recall request carry requires graph-token request emission")
     if recall.schema != SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA:
         raise ValueError("recall request carry requires latent-token Shared Recall schema")
@@ -2316,10 +2340,21 @@ def _validate_disabled_cognitive_microstep(cfg: SubjectVMCognitiveMicrostepConfi
 def _validate_cognitive_microstep(
     cfg: SubjectVMCognitiveMicrostepConfig, *, recall: SubjectVMThoughtEventRecallConfig, thought_event: SubjectVMThoughtEventConfig
 ) -> None:
-    if cfg.schema != SUBJECT_VM_COGNITIVE_MICROSTEP_SCHEMA or not cfg.enabled:
+    if cfg.schema not in {
+        SUBJECT_VM_COGNITIVE_MICROSTEP_SCHEMA,
+        SUBJECT_VM_COGNITIVE_MICROSTEP_ORDERED_BUDGET_SCHEMA,
+    } or not cfg.enabled:
         raise ValueError("enabled subject_vm cognitive microstep requires approved bounded schema")
-    if not recall.request_emission.enabled:
-        raise ValueError("cognitive microstep requires graph-token recall request emission")
+    required_emission_schema = (
+        SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_OPERATION_SCHEMA
+        if cfg.schema == SUBJECT_VM_COGNITIVE_MICROSTEP_ORDERED_BUDGET_SCHEMA
+        else SUBJECT_VM_RECALL_REQUEST_EMISSION_GRAPH_TOKEN_SCHEMA
+    )
+    if (
+        not recall.request_emission.enabled
+        or recall.request_emission.schema != required_emission_schema
+    ):
+        raise ValueError("cognitive microstep emission schema does not match scheduler schema")
     if recall.schema != SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA:
         raise ValueError("cognitive microstep requires latent-token Shared Recall schema")
     if not 1 <= int(cfg.max_microsteps) <= 4:
@@ -4193,10 +4228,12 @@ __all__ = [
     "SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA",
     "SUBJECT_VM_RECALL_REQUEST_EMISSION_DISABLED_SCHEMA",
     "SUBJECT_VM_RECALL_REQUEST_EMISSION_GRAPH_TOKEN_SCHEMA",
+    "SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_OPERATION_SCHEMA",
     "SUBJECT_VM_RECALL_REQUEST_CARRY_DISABLED_SCHEMA",
     "SUBJECT_VM_RECALL_REQUEST_CARRY_NEXT_ACTIVATION_SCHEMA",
     "SUBJECT_VM_COGNITIVE_MICROSTEP_DISABLED_SCHEMA",
     "SUBJECT_VM_COGNITIVE_MICROSTEP_SCHEMA",
+    "SUBJECT_VM_COGNITIVE_MICROSTEP_ORDERED_BUDGET_SCHEMA",
     "SUBJECT_VM_INTERMEDIATE_THOUGHT_EVENT_DISABLED_SCHEMA",
     "SUBJECT_VM_INTERMEDIATE_THOUGHT_EVENT_SCHEMA",
     "SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_DISABLED_SCHEMA",
