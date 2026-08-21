@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.203.0 — cognition observability guards
+
+- 新增 `se.analysis.cognition_working_set_telemetry`：把 entity/relation working-set 的 fail-closed accounting 聚合为 resolved/ambiguous 分数与预算判定，快照中的 `accounting` 可直接提取，歧义不再藏在原始计数后面。
+- 新增 `se.analysis.cognition_microstep_cost`：从 cognitive microstep trace 汇总每 tick 激活乘数、额外激活行、emitted/recall 行与 wall_seconds 统计，有序预算调度的性能回归可量化。
+- 新增 `scripts/check_cognition_budget.py`：对任一 Simulation config 静态报告动态 ingress 宽度（legacy 16D + E×6 + R×(2+2E)）、结构引用端口占 token_width 比例与 `policy.partner_samples + 1` 容量余量，超阈值非零退出；不触共享 runtime。
+
 ## v0.202.0 — t1 integrity checksum decoupled from project version
 
 - `subject_vm_thought_event_t1_integrity` 的 `assessment_sha256` canonical 载荷不再包含 `project_version`：冻结协议 pin 不再随工程版本推进失效，bounded FULL 不会因版本字段长期带病。
