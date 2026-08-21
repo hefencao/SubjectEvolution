@@ -1,0 +1,53 @@
+{
+  "schema": "se-subject-vm-pred-oa0-diagnostic-report-v1",
+  "stage": "PRED-OA0",
+  "evidence_class": "DIAGNOSTIC",
+  "diagnostic_seeds": [
+    74491,
+    74492,
+    74493,
+    74494,
+    74495,
+    74496,
+    74497,
+    74498,
+    74499,
+    74500
+  ],
+  "future_fresh_seeds_not_authorized": [
+    74501,
+    74502,
+    74503,
+    74504,
+    74505,
+    74506,
+    74507,
+    74508
+  ],
+  "record_count": 10,
+  "supported_source_count": 10,
+  "all_supported": true,
+  "statuses": {
+    "74491": "SUPPORTED",
+    "74492": "SUPPORTED",
+    "74493": "SUPPORTED",
+    "74494": "SUPPORTED",
+    "74495": "SUPPORTED",
+    "74496": "SUPPORTED",
+    "74497": "SUPPORTED",
+    "74498": "SUPPORTED",
+    "74499": "SUPPORTED",
+    "74500": "SUPPORTED"
+  },
+  "diagnostic_summary": {
+    "max_objective_mae": 2.7823448181196753e-05,
+    "min_objective_route_margin": 0.7999721765518188,
+    "min_shuffled_mae": 2.7998536109924315,
+    "min_settlement_cut_mae": 0.8,
+    "all_evidence_contracts": true,
+    "all_action_neutral": true
+  },
+  "claim_boundary": "study-only composition of existing prediction settlement and identity-bound process credit for one prediction aspect; not request/Goal usefulness, autonomous self teacher, knowledge/social reliability, value/reward, planner/Q, or topology",
+  "fresh_seed_execution_authorized": false,
+  "report_sha256": "d2c6247e96c0428696a9204b54497b6232f773b15bb2eaf055d9817242a1c709"
+}

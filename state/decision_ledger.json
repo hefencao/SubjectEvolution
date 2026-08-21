@@ -1464,13 +1464,26 @@
     },
     {
       "id": "DEC-PRED-GOAL-PC1-DEVELOPMENT",
-      "status": "ACTIVE",
+      "status": "SUPERSEDED_BY_PRED_OA0_REVIEW",
       "decision": "Accept PRED-GOAL-PC1 as bounded development support for Goal-like latent persistence/re-entry × cognition-identity process-credit composition. Preserve request as low-level cognition-operation ABI and Goal as observer interpretation of a learned causal role. The manual deterministic scorer remains training middleware only. Next review must source-first audit endogenous assessor sources (objective/world evidence first, then knowledge/social reliability and separated self-assessment) rather than extending Goal semantics or adding TeacherNetwork/Q/planner/value/Desire/topology owners.",
       "evidence_ids": [
         "EVID-PRED-GOAL-PC1-DEVELOPMENT",
         "EVID-PRED-GOAL-PC1-INDEPENDENT"
       ],
       "source_doc": "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
+      "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-PRED-OA0-SOURCE-REVIEW",
+      "status": "ACTIVE",
+      "decision": "Admit PRED-OA0 only as a study-local composition of existing P1 prediction settlement and PRED-PC0 identity-bound process credit. Require exact retained commitment serial, later world-event provenance and positive delay before producing PROCESS_ASSESSOR_OBJECTIVE evidence; reject same-tick self-assessment, serial mismatch and provenance cut. Preserve native prediction writes disabled and compare correct binding against manual-reference, same-score shuffled identity and settlement-cut. The 74491..74500 diagnostic supports preregistration review only. Do not execute 74501..74508 before canonical target freeze, and do not infer request/Goal usefulness, knowledge/social authority, general self-teacher, value/Q/planning/Desire/topology.",
+      "evidence_ids": [
+        "EVID-PRED-OA0-OWNER-AUDIT",
+        "EVID-PRED-OA0-DIAGNOSTIC",
+        "EVID-PRED-PC0-DEVELOPMENT",
+        "EVID-PRED-GOAL-PC1-DEVELOPMENT"
+      ],
+      "source_doc": "docs/迭代/v0.200_PRED_OA0_客观预测证据过程评价.md",
       "next_experiment_ids": []
     }
   ]

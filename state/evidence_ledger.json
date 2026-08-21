@@ -2320,6 +2320,30 @@
         "studies/d1z_subject_vm_goal_process_composition_pgpc1_v1/frozen/independent_assessment.json"
       ],
       "claim_boundary": "Independent result reproduction only."
+    },
+    {
+      "id": "EVID-PRED-OA0-OWNER-AUDIT",
+      "experiment_id": "PRED-OA0",
+      "class": "CONTRACT",
+      "status": "EXISTING_OWNER_COMPOSITION_IDENTIFIED",
+      "summary": "Source-first audit finds PRED-PC0 target cognition identity/step-local carrier and P1 later settlement serial/world-event/predicted-realized-error evidence sufficient for a study-local exact join. No shared teacher/runtime owner is admitted. KnowledgeVerificationCreditAudit remains source-reliability evidence because it lacks target cognition and provenance-event binding; general same-activation self-assessment remains unqualified.",
+      "artifacts": [
+        "studies/d1z_subject_vm_objective_process_assessor_poa0_v1/owner_audit.json",
+        "docs/迭代/v0.200_PRED_OA0_客观预测证据过程评价.md"
+      ],
+      "claim_boundary": "Owner/source review only; no endogenous assessor capability or direct knowledge/self authority claim."
+    },
+    {
+      "id": "EVID-PRED-OA0-DIAGNOSTIC",
+      "experiment_id": "PRED-OA0",
+      "class": "DIAGNOSTIC",
+      "status": "SUPPORTED_10_OF_10_EXCLUDED_FROM_DEVELOPMENT",
+      "summary": "Pre-freeze 74491..74500 diagnostic is 10/10 supported. Correct objective settlement binding matches manual residual reference; maximum held-probe MAE is 2.7823448181196753e-05 and minimum reciprocal route margin is 0.7999721765518188. Same-score shuffled identity has minimum MAE 2.7998536109924315; settlement-cut MAE is 0.8 with exact-zero learned delta. Serial/time/provenance guards and Action isolation all pass. Fresh 74501..74508 remain code-rejected and unexecuted.",
+      "artifacts": [
+        "studies/d1z_subject_vm_objective_process_assessor_poa0_v1/diagnostic_report.json",
+        "docs/results/PRED_OA0_OBJECTIVE_ASSESSOR_DIAGNOSTIC.md"
+      ],
+      "claim_boundary": "Diagnostic/preregistration design evidence only; no objective assessor development qualification and no knowledge/social/self-teacher claim."
     }
   ]
 }

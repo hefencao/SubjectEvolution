@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PRED-GOAL-PC1",
+  "active_experiment_id": "PRED-OA0",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -2756,7 +2756,9 @@
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "next_experiment_ids": [],
+      "next_experiment_ids": [
+        "PRED-OA0"
+      ],
       "diagnostic_seeds_excluded": [
         74291,
         74292,
@@ -2784,6 +2786,85 @@
       ],
       "target_freeze_commit": "ad661783e8796a43c07705a875c353a150abb16d",
       "interpretation": "Fresh 74301..74308 canonical development and independent raw-only assessment are 8/8. Correct process binding learns reciprocal Goal-forming route, deferred-only re-entry, low prediction error and exact early-event selection; Goal recall cut destroys deferred performance. Terminal-only remains a weaker aggregate-credit benchmark, while shuffled same-score identity and cut controls fail."
+    },
+    {
+      "id": "PRED-OA0",
+      "status": "DIAGNOSTIC_SUPPORTED_PREREGISTRATION_REVIEW",
+      "evidence_class": "DIAGNOSTIC",
+      "source_doc": "docs/迭代/v0.200_PRED_OA0_客观预测证据过程评价.md",
+      "purpose": "Test whether an exact prediction cognition carrier can receive process assessment from later realized Objective-Fact settlement through existing P1 and PRED-PC0 records, without a manual task answer or new teacher owner.",
+      "stop_conditions": [
+        "Stop if task target, correct prediction, Goal/query/ThoughtEvent identity or correct Action enters Subject Graph forward input.",
+        "Stop if same-row coincidence replaces exact retained commitment-serial binding, or if same-tick/no-provenance evidence can write.",
+        "Stop if native prediction learning cannot be cut from the process-supervision effect.",
+        "Stop if TeacherNetwork, critic/value/Q/planner, second memory, Goal/Desire, shared checkpoint state or topology owner is required.",
+        "No fresh 74501..74508 before canonical target freeze; no rescue seed/arm/horizon/score/threshold change after freeze."
+      ],
+      "support_conditions": [
+        "Correct objective assessment learns the same reciprocal prediction route and held probe as a manual residual reference.",
+        "Shuffled objective evidence preserves the score multiset but is non-equivalent when bound to the wrong cognition identity; settlement-cut learned delta is exact zero.",
+        "Target identity, commitment serial, later world provenance, positive delay and objective source are exact; same-tick, serial mismatch and provenance cut fail closed.",
+        "Action potentials remain exact zero and native prediction writes remain disabled.",
+        "After target freeze, all 8 fresh sources and independent raw-only assessment reproduce all frozen gates."
+      ],
+      "discriminates_explanations": [
+        "HYP-PREDASSR-A-EXPOSURE",
+        "HYP-PREDASSR-B-OWNER",
+        "HYP-PREDASSR-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "study-local composition of existing prediction settlement and identity-bound process-credit records; no shared runtime owner",
+      "protocol": {
+        "diagnostic_seeds_excluded": [
+          74491,
+          74492,
+          74493,
+          74494,
+          74495,
+          74496,
+          74497,
+          74498,
+          74499,
+          74500
+        ],
+        "future_fresh_seeds_not_authorized": [
+          74501,
+          74502,
+          74503,
+          74504,
+          74505,
+          74506,
+          74507,
+          74508
+        ],
+        "arms": [
+          "objective-assessment",
+          "manual-reference",
+          "shuffled-objective",
+          "settlement-cut"
+        ],
+        "recodings": [
+          "basis-a",
+          "basis-b"
+        ],
+        "training_pairs": 12,
+        "evidence_join": "row + retained commitment_serial + later world event provenance + positive delay"
+      },
+      "evidence_ids": [
+        "EVID-PRED-OA0-OWNER-AUDIT",
+        "EVID-PRED-OA0-DIAGNOSTIC"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "next_experiment_ids": [],
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ]
+      },
+      "runbook": "studies/d1z_subject_vm_objective_process_assessor_poa0_v1/LOCAL_RUN_COMMANDS.md",
+      "interpretation": "Pre-freeze 74491..74500 diagnostic is 10/10 supported. This establishes fixture/guard identifiability only; objective prediction assessor development remains unqualified until a canonical target is frozen and fresh 74501..74508 plus independent raw-only assessment pass."
     }
   ]
 }

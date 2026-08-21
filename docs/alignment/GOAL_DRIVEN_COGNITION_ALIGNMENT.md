@@ -2,7 +2,7 @@
 
 > **研究线级长期对齐权威。规范语言：中文。** PRED / 深层认知在 PRED-LS0 之后必须读取本文。本文只重新约束 `request/stop` 与 Goal 的含义，不新增语义化 Goal owner。Desire 仅作为搁置假设记录。代码标识、协议字段和任务标签保持原文。
 
-状态：**PRED-GOAL-PC1 DEVELOPMENT-SUPPORTED / ENDOGENOUS ASSESSOR REVIEW NEXT**。
+状态：**PRED-GOAL-PC1 DEVELOPMENT-SUPPORTED / PRED-OA0 OBJECTIVE ASSESSOR PREREGISTRATION REVIEW ACTIVE**。
 
 ## 1. PRED-LS0 不是“认知控制已经学会”的资格证明
 
@@ -148,3 +148,11 @@ PRED-GOAL-PC1 已用现有 owner 构造出 deferred-cue 最小组合任务：ear
 replacement target `995d2d59…` 的 fresh `74301..74308` 为 8/8 supported，independent raw-only 8/8 all-gates。correct process binding 在两个 reciprocal basis recoding 中都形成 deferred-only request、reactive no-request、exact early-event re-entry 与低 prediction error；Goal recall cut 使 deferred error 回到 1.0。
 
 因此 bounded owner gap 已关闭：不需要新 Goal owner 才能形成“早期 latent state 持久化 -> 后续 request/re-entry -> 约束 prediction -> process credit 回到 Goal/request/prediction step”的最小闭环。下一问题不是再扩 Goal schema，而是 manual scorer 如何由 objective/world、其它实体/知识与 separated self-assessment 逐步替代。
+
+## 11. PRED-OA0：先关闭最硬的 objective prediction assessor
+
+post-PC1 source audit 没有发现新的 teacher owner 缺口。P1 settlement 已保存 commitment serial、later world event identity 与 predicted/realized/error Objective-Fact；PC0 已保存 target cognition identity 与 exact step-local carrier。`PRED-OA0` 因此只用 study training middleware 对这两份既有记录做 serial/provenance/time join，不修改 Goal schema 或 shared runtime。
+
+pre-freeze diagnostic 已确认该 fixture 可识别：正确 objective settlement binding 与 manual residual benchmark 一致；同 score multiset 错绑 cognition identity、settlement cut 均不能替代；same-tick 自评、serial mismatch 与 world-provenance cut fail closed。当前仍只是 preregistration review，fresh `74501..74508` 必须等 canonical target freeze 后才可执行。
+
+OA0 即使通过也只关闭 prediction aspect 的 objective assessor，不自动给 Goal formation 或 request usefulness评分。knowledge/social audit 仍缺 target cognition/provenance binding，一般 self-teacher 仍缺独立证据；二者不得提前直接驱动 process credit。

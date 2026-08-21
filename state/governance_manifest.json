@@ -29,14 +29,14 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-GOAL-PC1-COMPLETE-NEXT-ENDOGENOUS-ASSESSOR-REVIEW",
+  "active_research_line": "PRED-OA0-DIAGNOSTIC-SUPPORTED-PREREGISTRATION-REVIEW",
   "active_task": {
-    "id": "PRED-GOAL-PC1",
+    "id": "PRED-OA0",
     "type": "EXPERIMENT",
-    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "Freeze bounded Goal-like re-entry × identity-bound process-credit composition evidence, then source-first review endogenous objective/knowledge/self assessor composition; no successor experiment pre-authorized."
+    "status": "DIAGNOSTIC_SUPPORTED_PREREGISTRATION_REVIEW",
+    "purpose": "Freeze no fresh evidence yet: review and preregister study-only exact composition from later Objective-Fact prediction settlement to PRED-PC0 cognition-identity process assessment; fresh 74501..74508 remain unauthorized."
   },
-  "active_experiment_id": "PRED-GOAL-PC1",
+  "active_experiment_id": "PRED-OA0",
   "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"
@@ -114,7 +114,8 @@
     "DEC-PRED-MR0-DEVELOPMENT",
     "DEC-PRED-IT0-DEVELOPMENT-V2",
     "DEC-ATTR-IE0-DEVELOPMENT",
-    "DEC-PRED-PC0-PROCESS-CREDIT"
+    "DEC-PRED-PC0-PROCESS-CREDIT",
+    "DEC-PRED-OA0-SOURCE-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

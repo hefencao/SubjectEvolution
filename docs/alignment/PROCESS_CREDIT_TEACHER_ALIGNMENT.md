@@ -2,7 +2,7 @@
 
 > **研究线级长期对齐权威。规范语言：中文。** PRED / Goal-driven cognition 在 PRED-GOAL-R0 之后必须读取本文。本文规定 request、prediction、Goal/subgoal update 与其它 ThoughtEvent 如何获得训练 credit；不新增永久 `TeacherNetwork`、语义化 reward port 或 Goal/Q owner。代码标识、协议字段和任务标签保持原文。
 
-状态：**PRED-PC0 + PRED-GOAL-PC1 DEVELOPMENT-SUPPORTED / ENDOGENOUS ASSESSOR REVIEW NEXT**。
+状态：**PRED-PC0 + PRED-GOAL-PC1 DEVELOPMENT-SUPPORTED / PRED-OA0 OBJECTIVE ASSESSOR PREREGISTRATION REVIEW ACTIVE**。
 
 ## 1. 为什么复杂 cognition 不能主要依赖 terminal-only credit
 
@@ -157,3 +157,11 @@ Desire 保持 `PARKED_HYPOTHESIS_ONLY`。process-credit 工作不得新增 Desir
 PC1 fresh 8/8 说明 task-specific scorer 不必直接奖励 request bit：request score 可以来自 `no-recall` 与 `forced-recall` 的 task error 差；Goal formation 与 prediction 也可以拥有不同 cognition identity 的评分。shuffled same-score wrong-identity 不能复制结果。
 
 这只证明 manual middleware 可以正确运输 task-derived process evidence，不证明它应成为永久 teacher。下一 review 应优先复用已经存在的 objective prediction settlement / realized fact 作为最硬 endogenous assessor，再审查 knowledge/social source reliability 与 time/path/evidence-separated self-teacher。
+
+## 13. PRED-OA0 source-first review
+
+源码 join 审查确认 objective prediction assessor 不需要新 owner：PC0 snapshot 提供 target cognition identity 与 step-local carrier，P1 settlement 提供 later world event、commitment serial 与 coordinate-preserving residual。PRED-OA0 的 study-local adapter 只有在 row、serial、later tick 与非零 world provenance 全部一致时才产生 `PROCESS_ASSESSOR_OBJECTIVE` record；native prediction write 关闭，避免把 P1 自己的 learner 误作 process-credit effect。
+
+pre-freeze diagnostic 已支持 correct objective binding、manual-reference、same-score shuffled identity 与 settlement-cut 的可识别性，并确认 same-tick/serial/provenance guards fail closed。当前尚未冻结 target，`74501..74508` 不得执行。
+
+knowledge/social route 的边界同时收窄：`KnowledgeVerificationCreditAudit` 已能按 source subject、signed quality、evidence、delay 校准 relation interest，并排除 self/orphan row；但它不携带 target cognition identity 或 provenance world/content event，因此仍是 source-reliability evidence，不是已资格 process assessment。一般 self-assessment 也不得从 OA0 的 objective settlement 结果外推。

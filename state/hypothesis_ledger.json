@@ -2145,7 +2145,7 @@
     },
     {
       "issue_id": "ISSUE-PRED-GOAL-R0",
-      "status": "BOUNDED_COMPOSITION_SUPPORTED_ENDOGENOUS_ASSESSOR_REVIEW_NEXT",
+      "status": "BOUNDED_COMPOSITION_SUPPORTED_PRED_OA0_OBJECTIVE_ASSESSOR_ACTIVE",
       "question": "Can Goal-like latent state be learned through repeated process-supervised request/prediction/solver usefulness rather than direct request shaping or terminal-only long-range credit?",
       "competing_explanations": [
         {
@@ -2173,11 +2173,13 @@
         {
           "id": "HYP-PREDGOALR0-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "MANUAL_PROCESS_ASSESSMENT_SUFFICIENT_ENDOGENOUS_SOURCE_OPEN",
+          "status": "OBJECTIVE_PREDICTION_ASSESSOR_DIAGNOSTIC_SUPPORTED_OTHER_SOURCES_OPEN",
           "statement": "The principal learning gap is not merely delayed terminal value: complex cognition requires provenance-bearing per-step assessment of request/prediction/intermediate ThoughtEvents. Terminal outcome should calibrate/residualize, not be the sole teacher.",
           "evidence_ids": [
             "EVID-PRED-GOAL-R0-SOURCE-REVIEW",
-            "EVID-PRED-PC0-OWNER-AUDIT"
+            "EVID-PRED-PC0-OWNER-AUDIT",
+            "EVID-PRED-OA0-OWNER-AUDIT",
+            "EVID-PRED-OA0-DIAGNOSTIC"
           ],
           "next_experiment_ids": []
         },
@@ -2203,6 +2205,74 @@
             "EVID-PRED-PC0-OWNER-AUDIT"
           ],
           "next_experiment_ids": []
+        }
+      ]
+    },
+    {
+      "issue_id": "ISSUE-PRED-ENDOGENOUS-ASSESSOR",
+      "status": "ACTIVE",
+      "question": "Can objective/world, knowledge/social and separated self evidence replace manual process scorers while preserving exact cognition identity, provenance, confidence and horizon?",
+      "competing_explanations": [
+        {
+          "id": "HYP-PREDASSR-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "OBJECTIVE_PREDICTION_EXPOSURE_DIAGNOSTIC_SUFFICIENT_PREREG_PENDING",
+          "statement": "Existing prediction commitments may already receive enough later realized Objective-Fact settlements to create bounded prediction-aspect assessment without additional exposure machinery.",
+          "evidence_ids": [
+            "EVID-PRED-OA0-OWNER-AUDIT",
+            "EVID-PRED-OA0-DIAGNOSTIC"
+          ],
+          "next_experiment_ids": [
+            "PRED-OA0"
+          ]
+        },
+        {
+          "id": "HYP-PREDASSR-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "DISFAVORED_FOR_OBJECTIVE_PREDICTION_STUDY_COMPOSITION",
+          "statement": "A new assessor/teacher owner might be required if existing PC0 target identity and P1 settlement evidence cannot be joined exactly; source audit instead finds a study-local serial/provenance/time join sufficient for this component.",
+          "evidence_ids": [
+            "EVID-PRED-OA0-OWNER-AUDIT",
+            "EVID-PRED-PC0-DEVELOPMENT",
+            "EVID-PRED-P1-DEVELOPMENT"
+          ],
+          "next_experiment_ids": [
+            "PRED-OA0"
+          ]
+        },
+        {
+          "id": "HYP-PREDASSR-C-SEMANTIC-VALIDITY",
+          "class": "C_value_system_absent",
+          "status": "OBJECTIVE_PREDICTION_RESIDUAL_BOUNDED_OTHER_ASPECTS_OPEN",
+          "statement": "Prediction residual has coordinate-preserving objective semantics without assigning Objective-Fact value, but request/Goal usefulness and knowledge/self source reliability remain separate open semantic-validity problems.",
+          "evidence_ids": [
+            "EVID-PRED-OA0-OWNER-AUDIT",
+            "EVID-PRED-GOAL-PC1-DEVELOPMENT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-PREDASSR-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "OUT_OF_SCOPE_FOR_OBJECTIVE_ASSESSOR_COMPONENT",
+          "statement": "Natural lifecycle selection may be required for general assessor reliability, but it is not part of the bounded objective prediction evidence transport assay.",
+          "evidence_ids": [
+            "EVID-PRED-OA0-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-PREDASSR-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "DIAGNOSTIC_GUARDS_SUPPORTED_FRESH_PENDING",
+          "statement": "Same-row or same-tick pairing can masquerade as endogenous assessment; exact commitment serial, later world provenance, reciprocal routes, shuffled identity and settlement-cut controls are required.",
+          "evidence_ids": [
+            "EVID-PRED-OA0-OWNER-AUDIT",
+            "EVID-PRED-OA0-DIAGNOSTIC"
+          ],
+          "next_experiment_ids": [
+            "PRED-OA0"
+          ]
         }
       ]
     },
