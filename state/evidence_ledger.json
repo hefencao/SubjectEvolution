@@ -2458,6 +2458,19 @@
         "tests/test_subject_vm_e3_emission_credit.py"
       ],
       "claim_boundary": "Carrier component only: no learning policy (when/how much to score), no reward semantics, no usefulness claim; production scoring sources stay frozen to settled participation facts plus teacher middleware in component tests."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-E4-CREDIT-BINDING-COMPONENT",
+      "experiment_id": "SUBJECT-NN-E4",
+      "class": "ENGINEERING_COMPONENT",
+      "status": "SUPPORTED_DEFAULT_OFF_FULL_VALIDATED",
+      "summary": "Default-off binding route joins one settled ObjectiveEvent (row, target entity id, argument coordinate, non-zero signed delta) to exactly one E2 candidate/E3 carrier by the frozen join key; the written value is only the binary sign-consistency fact (+1 agreement / -1 contradiction / 0 non-comparable), zero-match and ambiguous cases write nothing with distinct reasons. Seven deterministic mechanism tests cover both match directions, three no-match reasons, ambiguous fail-closed, reciprocal-recoding evidence following objective sign, end-to-end snapshot write-through on captured support, and invalid-fact rejection.",
+      "artifacts": [
+        "docs/迭代/v0.208_E4_settlement_credit_binding.md",
+        "src/se/subject_vm/settlement_credit_binding.py",
+        "tests/test_subject_vm_e4_settlement_binding.py"
+      ],
+      "claim_boundary": "Transport component only: no reward semantics, no emission-improvement measurement, no immediate modification of emission structure; learning-policy evaluation belongs to later admitted slices."
     }
   ]
 }

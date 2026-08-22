@@ -229,9 +229,9 @@ def derive_action_candidates(
             continue
         rows_out.append(index)
         actions_out.append(int(positive_actions[0]))
-        args_out.append(
-            [int(argument_ports_arr[positive_args[0]])] if positive_args.size == 1 else [-1]
-        )
+        # Argument value is the Objective-Fact coordinate: the index within the
+        # declared argument port enumeration, never the raw token coordinate.
+        args_out.append([int(positive_args[0])] if positive_args.size == 1 else [-1])
         if entity_reference_slots is not None:
             slots_out.append(int(entity_reference_slots[index]))
         else:

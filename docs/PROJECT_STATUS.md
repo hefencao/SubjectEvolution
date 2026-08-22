@@ -1,6 +1,6 @@
 # SubjectEvolution 当前项目状态
 
-版本：**0.208.0**
+版本：**0.209.0**
 
 当前状态的机器入口是 `state/governance_manifest.json` 及 capability / experiment / hypothesis / decision / evidence 五个 registry；本页只保留当前能力边界、活动任务与下一合法动作。冻结数字与历史叙事只查 `docs/results/`，长期规则只查 manifest 指向的 `docs/alignment/` owner。
 
@@ -121,7 +121,8 @@ SubjectEvolution
 │   │   └── [DONE] v0.207.0 组件实现：三组结构端口 exactly-one 解析 + fail-closed 计数 + 只读 last_emitted_action_candidates（bounded FULL 通过）
 │   ├── [ADMITTED] SUBJECT-NN-E3 emission-local credit carrier
 │   │   └── [DONE] v0.208.0 组件实现：emission 键控快照捕获 + apply_emission_credit exact-binding（bounded FULL 通过）
-│   ├── [ADMITTED] SUBJECT-NN-E4 settlement→emission credit binding (design frozen, implementation pending)
+│   ├── [ADMITTED] SUBJECT-NN-E4 settlement→emission credit binding
+│   │   └── [DONE] v0.209.0 组件实现：join key 绑定 + 二元符号一致性证据 + 三重 cut（bounded FULL 通过）
 │   ├── [ADMITTED] R3 pre-mask candidate / feasibility residual
 │   │   └── [DONE] v0.204.0 组件实现：candidate ABI + evaluate_action_candidates + gated residual ingress + 6 项 mechanism tests（bounded FULL 55/55 通过）
 │   ├── [HOLD] PRED-OA0 objective assessor preregistration

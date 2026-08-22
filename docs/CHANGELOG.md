@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.209.0 — SUBJECT-NN-E4 settlement credit binding
+
+- 新增 default-off 绑定 route `bind_settlement_to_emission` / `apply_matched_settlement_credit`：settled ObjectiveEvent 按 (row, target entity id, argument coordinate) join 到唯一 emission 候选，score 仅为二元符号一致性事实 ±1；零匹配/歧义零写并区分 reason；经 apply_emission_credit exact-binding 回写。
+- E2 ABI 语义精化：candidate.argument_coordinates 现存声明端口组内的 Objective-Fact coordinate（组内索引），非原始 token 坐标。
+- 7 项 mechanism tests：双向 match、三类 no-match、ambiguous fail-closed、reciprocal 随客观符号翻转、端到端快照回写、非法 fact 拒绝。
+
 ## v0.208.0 — SUBJECT-NN-E3 emission credit carrier
 
 - 新增 default-off `emission_credit_capture_enabled`：route 发生时按 (tick, cognition_ordinal, row) 捕获净 node eligibility/fast 与 edge eligibility gate 快照，并记录 emission 的结构 token 端口集合。

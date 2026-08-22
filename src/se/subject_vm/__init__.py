@@ -278,6 +278,14 @@ from .entity_relation_working_set import (
     SubjectVMEntityRelationWorkingSetView,
     bind_operation_references,
 )
+from .settlement_credit_binding import (
+    SUBJECT_VM_EMISSION_CREDIT_BINDING_SCHEMA,
+    SubjectVMSettlementFact,
+    SubjectVMEmissionCreditBindingResult,
+    apply_matched_settlement_credit,
+    bind_settlement_to_emission,
+    settlement_sign_vs_residual,
+)
 from .emission_credit import (
     SUBJECT_VM_EMISSION_CREDIT_SCHEMA,
     SubjectVMEmissionCreditSnapshotBatch,
@@ -688,6 +696,12 @@ __all__ = [
     "SubjectVMEmissionCreditSnapshotBatch",
     "apply_emission_credit",
     "build_emission_credit_snapshot",
+    "SUBJECT_VM_EMISSION_CREDIT_BINDING_SCHEMA",
+    "SubjectVMSettlementFact",
+    "SubjectVMEmissionCreditBindingResult",
+    "apply_matched_settlement_credit",
+    "bind_settlement_to_emission",
+    "settlement_sign_vs_residual",
     "subject_vm_candidate_route_enabled",
     "SubjectVMThoughtEventRecallRequest",
     "emit_graph_token_cognition_operation",
