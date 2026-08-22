@@ -194,6 +194,8 @@ def execute_activation(
     enable_learning_writes: bool = True,
     enable_eligibility_writes: bool | None = None,
     enable_feedback_plasticity_writes: bool | None = None,
+    emission_support_node: np.ndarray | None = None,
+    emission_support_edge: np.ndarray | None = None,
 ) -> SubjectVMActivationResult:
     """Execute bounded activation and optional graph-defined token readout."""
     eligibility_writes = (
@@ -769,6 +771,8 @@ def execute_activation(
             prior_node_policy_eligibility_fast=prior_node_policy_eligibility_fast,
             prior_edge_policy_eligibility=prior_edge_policy_eligibility,
             prior_edge_policy_eligibility_fast=prior_edge_policy_eligibility_fast,
+            emission_support_node=emission_support_node,
+            emission_support_edge=emission_support_edge,
             tick=int(tick),
         )
 

@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.210.0 — SUBJECT-NN-E5 carrier consumption gate
+
+- feedback-plasticity config 新增 default-off `emission_carrier_consumption_enabled`；开启且存在 staged E3 载体时，下一次同 row activation 的 learned delta 严格限于快照净支持集（node fast/slow 与 edge 同步掩码），plasticity owner 内部完成支持集乘法。
+- runtime 新增 `stage_emission_carriers`（一次性消费）；carrier-cut/plasticity-cut 精确零、双载体无串扰、disabled 时 legacy trace 字节不变。4 项 mechanism tests 全绿。
+
 ## v0.209.0 — SUBJECT-NN-E4 settlement credit binding
 
 - 新增 default-off 绑定 route `bind_settlement_to_emission` / `apply_matched_settlement_credit`：settled ObjectiveEvent 按 (row, target entity id, argument coordinate) join 到唯一 emission 候选，score 仅为二元符号一致性事实 ±1；零匹配/歧义零写并区分 reason；经 apply_emission_credit exact-binding 回写。

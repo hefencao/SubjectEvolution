@@ -217,6 +217,8 @@ def apply_distributed_feedback_plasticity(
     prior_node_policy_eligibility_fast: np.ndarray | None = None,
     prior_edge_policy_eligibility: np.ndarray | None = None,
     prior_edge_policy_eligibility_fast: np.ndarray | None = None,
+    emission_support_node: np.ndarray | None = None,
+    emission_support_edge: np.ndarray | None = None,
 ) -> SubjectVMFeedbackPlasticityBatch:
     """Apply graph-generated modulation to all prior local eligibility carriers.
 
@@ -255,6 +257,22 @@ def apply_distributed_feedback_plasticity(
         or edge_policy_fast.shape != edge_prior.shape
     ):
         raise ValueError("feedback plasticity temporal basis shape mismatch")
+    if emission_support_node is not None:
+        support = np.asarray(emission_support_node, dtype=np.float32)
+        if support.shape != node_prior.shape:
+            raise ValueError("emission support node mask shape mismatch")
+        node_prior = node_prior * support
+        node_fast = node_fast * support
+        node_policy_prior = node_policy_prior * support
+        node_policy_fast = node_policy_fast * support
+    if emission_support_edge is not None:
+        support_e = np.asarray(emission_support_edge, dtype=np.float32)
+        if support_e.shape != edge_prior.shape:
+            raise ValueError("emission support edge mask shape mismatch")
+        edge_prior = edge_prior * support_e
+        edge_fast = edge_fast * support_e
+        edge_policy_prior = edge_policy_prior * support_e
+        edge_policy_fast = edge_policy_fast * support_e
     if (
         np.any(~np.isfinite(feedback))
         or np.any(~np.isfinite(node_prior))

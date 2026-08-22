@@ -3212,7 +3212,7 @@
     },
     {
       "id": "SUBJECT-NN-E5",
-      "status": "ADMITTED_DESIGN_FROZEN_IMPLEMENTATION_PENDING",
+      "status": "COMPLETE_COMPONENT_SUPPORTED",
       "evidence_class": "ENGINEERING_COMPONENT",
       "source_doc": "docs/迭代/v0.209_E5_carrier_consumption_route.md",
       "purpose": "Qualify and gate existing delayed-feedback consumption of E3 emission carriers: with a default-off flag, next same-row activation learned-gate deltas are confined to the carrier net-support set via the existing feedback-plasticity owner only.",
@@ -3254,7 +3254,8 @@
       "stop_first_enforced": true,
       "formal_evidence": false,
       "next_experiment_ids": [],
-      "interpretation": "E5 freezes only the consumption-gate contract; emission-improvement measurement belongs to R5/selection panels."
+      "interpretation": "E5 freezes only the consumption-gate contract; emission-improvement measurement belongs to R5/selection panels.",
+      "result_summary": "v0.210.0 delivered the gated consumption route: 4 deterministic mechanism tests (flag gating, support confinement via plasticity-owner masks, carrier-cut exact zeros, one-shot staging) plus focused regressions for E4/E3/E2 all green; impact-required bounded FULL completed relative to the E5-admission baseline."
     }
   ]
 }

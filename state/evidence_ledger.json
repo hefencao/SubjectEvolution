@@ -2471,6 +2471,20 @@
         "tests/test_subject_vm_e4_settlement_binding.py"
       ],
       "claim_boundary": "Transport component only: no reward semantics, no emission-improvement measurement, no immediate modification of emission structure; learning-policy evaluation belongs to later admitted slices."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-E5-CONSUMPTION-GATE-COMPONENT",
+      "experiment_id": "SUBJECT-NN-E5",
+      "class": "ENGINEERING_COMPONENT",
+      "status": "SUPPORTED_DEFAULT_OFF_FULL_VALIDATED",
+      "summary": "Default-off emission_carrier_consumption_enabled gates the existing feedback-plasticity owner over E3 emission-keyed carriers: staged snapshots confine next same-row activation learned deltas to the carrier net-support set (node fast/slow and edge masks applied inside the plasticity owner), staging is one-shot, carrier-cut yields exact-zero deltas, and disabled-state behavior is unchanged. Four deterministic mechanism tests cover flag gating, support confinement, cut zeros and staged-consumption semantics.",
+      "artifacts": [
+        "docs/迭代/v0.209_E5_carrier_consumption_route.md",
+        "src/se/subject_vm/feedback_plasticity.py",
+        "src/se/subject_vm/runtime.py",
+        "tests/test_subject_vm_e5_consumption_gate.py"
+      ],
+      "claim_boundary": "Gate component only: no learning policy, no reward participation, no emission-improvement claim; E-line mechanism base is complete with learning policy and R4/R5 separately admittable."
     }
   ]
 }

@@ -1656,6 +1656,21 @@
       ],
       "source_doc": "docs/迭代/v0.208_E4_settlement_credit_binding.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E5-CONSUMPTION-GATE-COMPONENT",
+      "status": "COMPONENT_SUPPORTED_BOUNDARY_ACTIVE",
+      "decision": "Accept the v0.210.0 E5 component: default-off gated consumption of E3 emission-keyed carriers by the existing feedback-plasticity owner with learned deltas confined to the captured net-support set; one-shot staging; carrier-cut/plasticity-cut exact zeros; disabled-state byte equivalence. Learning policy, reward semantics and emission-improvement claims remain outside this boundary; E-line mechanism transport is complete.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R3-CANDIDATE-EMISSION-REVIEW",
+        "EVID-SUBJECT-NN-E1-EMISSION-OBSERVER",
+        "EVID-SUBJECT-NN-E2-CANDIDATE-ROUTE-COMPONENT",
+        "EVID-SUBJECT-NN-E3-CREDIT-CARRIER-COMPONENT",
+        "EVID-SUBJECT-NN-E4-CREDIT-BINDING-COMPONENT",
+        "EVID-SUBJECT-NN-E5-CONSUMPTION-GATE-COMPONENT"
+      ],
+      "source_doc": "docs/迭代/v0.209_E5_carrier_consumption_route.md",
+      "next_experiment_ids": []
     }
   ]
 }

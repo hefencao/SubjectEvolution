@@ -772,6 +772,7 @@ class SubjectVMFeedbackPlasticityConfig:
     edge_forward_gate_bound: float = 0.0
     max_l1_delta_per_tick: float = 0.0
     eligibility_source_schema: str = SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_LOCAL_SCHEMA
+    emission_carrier_consumption_enabled: bool = False
     evolution: SubjectVMFeedbackPlasticityEvolutionConfig = SubjectVMFeedbackPlasticityEvolutionConfig()
     physical_cost: SubjectVMFeedbackPlasticityPhysicalCostConfig = SubjectVMFeedbackPlasticityPhysicalCostConfig()
 
@@ -1791,7 +1792,8 @@ def _load_feedback_plasticity_config(raw: Any) -> SubjectVMFeedbackPlasticityCon
         "schema", "enabled", "modulation_clip", "modulation_readout_schema", "step_scale",
         "node_bias_delta_clip", "edge_forward_gate_delta_clip",
         "node_bias_bound", "edge_forward_gate_bound",
-        "max_l1_delta_per_tick", "eligibility_source_schema", "evolution", "physical_cost",
+        "max_l1_delta_per_tick", "eligibility_source_schema",
+        "emission_carrier_consumption_enabled", "evolution", "physical_cost",
     }
     unknown = sorted(set(raw) - allowed)
     if unknown:
@@ -1807,6 +1809,7 @@ def _load_feedback_plasticity_config(raw: Any) -> SubjectVMFeedbackPlasticityCon
         node_bias_bound=float(raw.get("node_bias_bound", 0.0)),
         edge_forward_gate_bound=float(raw.get("edge_forward_gate_bound", 0.0)),
         max_l1_delta_per_tick=float(raw.get("max_l1_delta_per_tick", 0.0)),
+        emission_carrier_consumption_enabled=bool(raw.get("emission_carrier_consumption_enabled", False)),
         eligibility_source_schema=str(raw.get(
             "eligibility_source_schema",
             SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_LOCAL_SCHEMA,

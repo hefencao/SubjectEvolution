@@ -624,6 +624,7 @@ class SubjectVMRuntime:
         self.last_emitted_action_candidates: SubjectVMActionCandidateBatch | None = None
         self.last_candidate_route_accounting = None
         self.last_emission_credit_snapshots = None
+        self._staged_emission_carriers = None
         self.activation_accounting = (
             activation_accounting or SubjectVMActivationAccounting()
         )
@@ -827,6 +828,13 @@ class SubjectVMRuntime:
         if normalized.rows.size and int(np.max(normalized.rows)) >= capacity:
             raise ValueError("staged candidate residual rows exceed entity capacity")
         self._staged_candidate_residuals = normalized
+
+    def stage_emission_carriers(self, batch) -> None:
+        """Stage one E3 snapshot batch for gated consumption on the next activation."""
+
+        if not self.cfg.feedback_plasticity.emission_carrier_consumption_enabled:
+            raise ValueError("staging emission carriers requires emission_carrier_consumption_enabled")
+        self._staged_emission_carriers = batch.normalized()
 
     def clear_staged_candidate_residuals(self) -> None:
         self._staged_candidate_residuals = None
@@ -1796,6 +1804,25 @@ class SubjectVMRuntime:
                 "node_fast": self.storage.node_eligibility_fast_value[_ec_rows].copy(),
                 "edge": self.storage.edge_eligibility_gate[_ec_rows].copy(),
             }
+        emission_support_node = None
+        emission_support_edge = None
+        if (
+            self.cfg.feedback_plasticity.emission_carrier_consumption_enabled
+            and self._staged_emission_carriers is not None
+        ):
+            staged = self._staged_emission_carriers
+            exec_rows = np.asarray(rows, dtype=np.int32)
+            if not np.array_equal(np.asarray(staged.rows, dtype=np.int32), exec_rows):
+                raise ValueError("staged emission carriers rows must match activation rows")
+            node_mask = (staged.net_node_eligibility != 0.0).astype(np.float32)
+            edge_mask = (
+                (staged.net_edge_eligibility_gate != 0.0).astype(np.float32)
+                if staged.net_edge_eligibility_gate.ndim == 2
+                else None
+            )
+            emission_support_node = node_mask
+            emission_support_edge = edge_mask
+            self._staged_emission_carriers = None
         result = execute_activation(
             self.storage,
             rows=rows,
@@ -1839,6 +1866,8 @@ class SubjectVMRuntime:
             enable_eligibility_writes=True,
             enable_feedback_plasticity_writes=not internal_microstep,
             cognition_ordinal=int(cognition_ordinal),
+            emission_support_node=emission_support_node,
+            emission_support_edge=emission_support_edge,
         )
         if working_set_view is not None:
             operation = result.emitted_cognition_operation
