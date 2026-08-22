@@ -47,6 +47,7 @@ from ..execution import (
     DeterministicActionConflictResolver,
     GpuActionConflictResolver,
     ShareResolution,
+    materialize_intent_targets,
 )
 from ..gpu_runtime import HybridGpuRuntime
 from ..information import InformationSystem, SignalEmissionBatch, SignalEmissionPlan, SignalEmissionScheduler
@@ -150,6 +151,11 @@ from .subject_vm_activation import (
     subject_vm_action_potentials,
 )
 from .subject_vm_trace import capture_subject_vm_objective_snapshot, commit_subject_vm_objective_events
+from ..subject_vm.action_candidate import (
+    SUBJECT_VM_ACTION_CANDIDATE_SCHEMA,
+    SubjectVMCandidateResidualBatch,
+)
+from ..subject_vm.config import subject_vm_candidate_residual_ingress_enabled
 from .observation import RuntimeObservationMixin
 from .subject_object_interaction_runtime import SubjectObjectInteractionMixin
 from .subject_object_intent_runtime import SubjectObjectIntentMixin
@@ -618,6 +624,98 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
         self.environment.validate_object_state()
         self.subject_vm.validate_owners(ent.alive, ent.entity_id, ent.primary_subject_id)
         self.knowledge.validate(ent.alive, ent.primary_subject_id)
+
+    def _stage_subject_vm_world_candidate_residuals(
+        self,
+        intents: ActionIntentBatch,
+        resolutions: ActionResolutionBatch,
+    ) -> None:
+        """Expose ordinary settlement facts to the optional R3 residual carrier.
+
+        This is a world-owned, value-neutral bridge: a graph candidate that
+        was admitted alongside the ordinary policy action receives a finite
+        feasibility fact from the resolver (positive on successful settlement,
+        negative on failure).  No target is selected here and no candidate is
+        ranked.  Rows that lost the ordinary Action compatibility gate remain
+        absent from the staged evidence and cannot be scored by E6.
+        """
+
+        runtime = self.subject_vm
+        runtime.last_staged_candidate_residuals = None
+        candidates = runtime.last_emitted_action_candidates
+        if candidates is None:
+            return
+        if not subject_vm_candidate_residual_ingress_enabled(runtime.cfg.feedback_ingress):
+            return
+        normalized = candidates.normalized()
+        intent_rows = np.asarray(intents.carrier_index, dtype=np.int32)
+        candidate_rows = np.asarray(normalized.rows, dtype=np.int32)
+        intent_by_row = {int(row): index for index, row in enumerate(intent_rows.tolist())}
+        candidate_by_row = {
+            int(row): index for index, row in enumerate(candidate_rows.tolist())
+        }
+        present = np.zeros(intent_rows.size, dtype=bool)
+        feasible = np.zeros(intent_rows.size, dtype=bool)
+        residuals = np.zeros(intent_rows.size, dtype=np.float32)
+        route = (
+            np.zeros(intent_rows.size, dtype=bool)
+            if intents.candidate_route is None
+            else np.asarray(intents.candidate_route, dtype=bool)
+        )
+        max_args = int(np.asarray(normalized.argument_coordinates).shape[1])
+        action_ids = np.zeros(intent_rows.size, dtype=np.int16)
+        entity_slots = np.full(intent_rows.size, -1, dtype=np.int16)
+        entity_ids = np.zeros(intent_rows.size, dtype=np.uint64)
+        ordinals = np.zeros(intent_rows.size, dtype=np.int32)
+        argument_coordinates = np.full((intent_rows.size, max_args), -1, dtype=np.int16)
+        argument_values = np.zeros((intent_rows.size, max_args), dtype=np.float32)
+        for row, candidate_index in candidate_by_row.items():
+            intent_index = intent_by_row.get(int(row))
+            if intent_index is None or not bool(route[intent_index]):
+                continue
+            present[intent_index] = True
+            success = bool(resolutions.success[intent_index])
+            feasible[intent_index] = success
+            residuals[intent_index] = np.float32(1.0 if success else -1.0)
+            action_ids[intent_index] = np.asarray(normalized.action_ids, dtype=np.int16)[
+                candidate_index
+            ]
+            entity_slots[intent_index] = np.asarray(
+                normalized.entity_reference_slots, dtype=np.int16
+            )[candidate_index]
+            entity_ids[intent_index] = np.asarray(
+                normalized.entity_reference_entity_ids, dtype=np.uint64
+            )[candidate_index]
+            ordinals[intent_index] = np.asarray(
+                normalized.cognition_ordinals, dtype=np.int32
+            )[candidate_index]
+            argument_coordinates[intent_index] = np.asarray(
+                normalized.argument_coordinates, dtype=np.int16
+            )[candidate_index]
+            argument_values[intent_index] = np.asarray(
+                normalized.argument_values, dtype=np.float32
+            )[candidate_index]
+        if not np.any(present):
+            return
+        residual_batch = SubjectVMCandidateResidualBatch(
+            schema=SUBJECT_VM_ACTION_CANDIDATE_SCHEMA,
+            rows=intent_rows.copy(),
+            present=present,
+            feasible=feasible,
+            residuals=residuals,
+            identity_bound=(
+                entity_slots >= 0
+            ) & (
+                entity_ids != 0
+            ),
+            action_ids=action_ids,
+            entity_reference_slots=entity_slots,
+            cognition_ordinals=ordinals,
+            entity_reference_entity_ids=entity_ids,
+            argument_coordinates=argument_coordinates.copy(),
+            argument_values=argument_values.copy(),
+        ).normalized()
+        runtime.stage_candidate_residuals(residual_batch)
     @property
     def benefit_internal_energy_total(self) -> float:
         return float(self.benefit_flow_energy_total[BenefitFlowKind.INTERNAL])
@@ -1344,6 +1442,7 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
             contribution_weights=arbitration.contribution_weights,
             heuristic_control=arbitration.heuristic_applied,
             autonomy_control=arbitration.autonomy_applied,
+            parameterized_candidates=self.subject_vm.last_emitted_action_candidates,
         )
         self._record_policy_observation_traces(active=active, entities=ent, intents=intents, decision=decision)
         active_raw_harvest_room = raw_harvest_room(
@@ -1402,6 +1501,10 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
             resource_store=resource_store_snapshot,
             resource_store_capacity=resource_store_capacity_snapshot,
         )
+        # Stable candidate target identities are resolved by the world owner
+        # against this immutable snapshot.  Stale/dead references become
+        # INVALID_TARGET and never fall back to the proposing owner.
+        intents = materialize_intent_targets(snapshot, intents)
         harvest_allocator = (
             self.gpu_runtime.resolve_harvest
             if self.gpu_runtime is not None
@@ -1414,6 +1517,7 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
         share = resolution_plan.share
         signal_rows = resolution_plan.signal_rows
         birth_requests = resolution_plan.birth_requests
+        self._stage_subject_vm_world_candidate_residuals(intents, resolutions)
         reproduce = intents.action == int(Action.REPRODUCE)
         stats.reproduction_rejected_capacity = int(
             np.count_nonzero(
@@ -1715,6 +1819,11 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
                 ent.primary_subject_id[newborns] = body_subjects
                 ent.lineage_subject_id[newborns] = lineage_subjects
                 self.subject_vm.inherit_births(accepted_parents, newborns, ent.entity_id, ent.primary_subject_id)
+                # Candidate residuals are one-shot evidence for the exact
+                # active row set that produced the preceding settlement.  A
+                # birth changes that set before the next activation, so do
+                # not let the old batch be reinterpreted for a newborn row.
+                self.subject_vm.clear_staged_candidate_residuals()
                 ent.energy[accepted_parents] -= np.asarray(
                     reproduction_energy_cost(ent.genotype[accepted_parents], cfg),
                     dtype=np.float32,
@@ -2123,6 +2232,10 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
             stats.death_cause_counts = np.bincount(cause_codes, minlength=8)[:8]
             self.total_death_cause_counts += stats.death_cause_counts
             self.total_deaths += stats.deaths
+            # Death/remap invalidates any residual batch staged for the next
+            # activation.  Keep the last batch only as current-tick
+            # provenance for E6 binding; clear the pending one-shot carrier.
+            self.subject_vm.clear_staged_candidate_residuals()
         # With no death this tick no new stale relation target can exist, so
         # skip the otherwise full fixed-slot relationship-table scan.
         if dead.size:

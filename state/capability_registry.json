@@ -623,7 +623,7 @@
         "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT"
       ],
       "supports": "source-level acceptance contract and staged owner boundaries for persistent Goal plus residual, graph-emission-order priority, bounded entity/relation addressing, parameterized candidate prediction and trajectory-depth compression",
-      "does_not_support": "execution of the X/Y reproduction -> A -> B chain, automatic recalled-evidence ingestion, graph-owned A/B selection, Action target/arguments, residual loop, deep-to-shallow learning, general solver/planner/value/Desire/topology"
+      "does_not_support": "execution of the X/Y reproduction -> A -> B chain, automatic recalled-evidence ingestion, graph-owned A/B selection, generic Action target/argument operators, residual loop, deep-to-shallow learning, general solver/planner/value/Desire/topology"
     },
     {
       "id": "CAP-SUBJECT-NN-R1-ORDERED-COGNITION-OPERATION",
@@ -634,7 +634,7 @@
         "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT"
       ],
       "supports": "one graph-produced operation per activation, causal cognition_ordinal order, fixed-budget continuation for all active rows despite operation silence, Shared Recall boundary adaptation, and legacy request-scheduler isolation",
-      "does_not_support": "generic operation routing beyond Shared Recall, cross-tick operation queue, entity/relation working set, partner facts ingress, Action target/arguments, infeasible-intent residual, autonomous A/B solution, Goal completion, trajectory compression, value/Q/planner/Desire/topology"
+      "does_not_support": "generic operation routing beyond Shared Recall, cross-tick operation queue, entity/relation working set, partner facts ingress, generic Action target/argument operators, infeasible-intent residual, autonomous A/B solution, Goal completion, trajectory compression, value/Q/planner/Desire/topology"
     },
     {
       "id": "CAP-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET",
@@ -646,7 +646,7 @@
         "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT"
       ],
       "supports": "default-off bounded self/current/recalled entity references, objective partner-energy fact ingress, provenance-bound relation endpoints, stable-ID sidecars excluded from float neural features, exact-one graph structural reference binding, lifecycle/checkpoint ownership, and one immutable view reused across ordered cognition ordinals",
-      "does_not_support": "automatic selected-ThoughtEvent to working-set ingestion, semantic relationship meaning, adapter candidate ranking, generic operation routing, Action target/arguments, infeasible-intent residual, autonomous A/B solving, multi-evidence recall, Goal completion, trajectory compression, value/Q/planner/Desire/topology"
+      "does_not_support": "automatic selected-ThoughtEvent to working-set ingestion, semantic relationship meaning, adapter candidate ranking, generic operation routing, generic Action target/argument operators, infeasible-intent residual, autonomous A/B solving, multi-evidence recall, Goal completion, trajectory compression, value/Q/planner/Desire/topology"
     },
     {
       "id": "CAP-SUBJECT-NN-R3-PRE-MASK-CANDIDATE-RESIDUAL",
@@ -672,6 +672,18 @@
       ],
       "supports": "In deterministic single-subject founder fixtures: repeated objective binary evidence compresses a graph-emitted deep chain into first-step direct emission with held-out completion not degraded (formal 4/4 fresh seeds 77201..77204); identity-conditioned rejection evidence switches the trained shortcut back to the now-viable candidate under availability reversal; one-step completion is strictly dependent on arena-resident evidence (retention truncation converts completion into fail-closed silence).",
       "does_not_support": "Learned emission policy beyond designed selector wiring plus E-line plasticity (thresholds are founder constants, scoring schedule is caller-driven); generalization beyond these fixtures; natural-task or multi-entity scaling; scalar reward/value/Q; planner/Desire; arbitrary-depth correct credit; topology change or selection claims. TOPO-T0 remains blocked."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
+      "status": "DEVELOPMENT_SUPPORTED_DEFAULT_OFF_MINIMAL_TRANSPORT",
+      "owner": "Existing ActionIntentBatch/ordinary conflict resolver plus world-owned stable-entity materialization; graph candidate provenance is attached only when canonical Action agrees with the ordinary policy proposal",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-WORLD-INTENT-OWNER-AUDIT",
+        "EVID-SUBJECT-NN-WORLD-INTENT-PROVENANCE-FIX",
+        "EVID-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT"
+      ],
+      "supports": "Default-off neutral transport of a graph-produced candidate-compatible canonical Action with stable target_entity_id, bounded argument coordinates/values and cognition provenance through immutable world target resolution into the ordinary intent/settlement provenance path; stale/dead/remapped targets and lifecycle row drift fail closed",
+      "does_not_support": "A generic request/contest/transfer/reproduction operator; candidate ranking or Action selection; Goal persistence, natural X/Y→A→B, natural E6 carrier consumption, general solver/planning/value/Q, topology or any target-specific Action semantics. Existing R3/E2/E3/E4/E5/R5 narrow fixtures remain fallback/control only."
     }
   ]
 }

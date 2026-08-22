@@ -1778,9 +1778,15 @@ class SubjectVMRuntime:
                     np.asarray(staged_candidate_residuals.rows, dtype=np.int32),
                     normalized_feedback_rows,
                 ):
-                    raise ValueError(
-                        "staged candidate residual rows must match activation rows"
-                    )
+                    # Birth/death or an external lifecycle owner may change the
+                    # active row set between the world settlement that staged
+                    # this one-shot batch and the next activation.  Treat that
+                    # batch as stale evidence: discard both carriers and let
+                    # the ordinary ingress continue with absent residuals.
+                    # A stale residual must never be reindexed by dense row or
+                    # allowed to reach a different entity.
+                    staged_candidate_residuals = None
+                    self.last_staged_candidate_residuals = None
             recalled_prediction_evidence = None
             if subject_vm_recalled_prediction_error_ingress_enabled(
                 self.cfg.feedback_ingress
@@ -2171,7 +2177,19 @@ class SubjectVMRuntime:
         if deltas.shape[0] != settlement_rows.size:
             accounting["missing_context"] += 1
             return
-        residual_values = np.asarray(residuals.residuals, dtype=np.float32)
+        residual_rows = np.asarray(residuals.rows, dtype=np.int32)
+        residual_values_all = np.asarray(residuals.residuals, dtype=np.float32)
+        if residual_values_all.shape != residual_rows.shape:
+            accounting["missing_context"] += 1
+            return
+        residual_by_row = {
+            int(row): index for index, row in enumerate(residual_rows.tolist())
+        }
+        residual_values = np.zeros(candidate_rows.size, dtype=np.float32)
+        for candidate_index, candidate_row in enumerate(candidate_rows.tolist()):
+            residual_index = residual_by_row.get(int(candidate_row))
+            if residual_index is not None:
+                residual_values[candidate_index] = residual_values_all[residual_index]
         matched_any = False
         for index in range(int(settlement_rows.size)):
             delta = float(deltas[index, 0])

@@ -2643,6 +2643,29 @@
         "tests/test_subject_vm_e6_production_scheduling.py"
       ],
       "claim_boundary": "P0 transport/evidence-integrity component only: no parameterized world owner, natural X/Y→A→B trajectory, general solver, value, planning or topology claim; existing narrow fixtures remain controls."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
+      "experiment_id": "SUBJECT-NN-WORLD-INTENT",
+      "class": "ENGINEERING_COMPONENT",
+      "status": "SUPPORTED_P1_MINIMAL_TRANSPORT_DEFAULT_OFF",
+      "summary": "v0.223.0 implements the minimum neutral world-intent transport: build_intents attaches a graph candidate only when its canonical Action agrees with the ordinary policy proposal, preserving stable target_entity_id, bounded argument coordinates/values, cognition_ordinal and candidate/policy provenance; the world owner resolves stable targets against one immutable snapshot and maps stale/dead/remapped identities to INVALID_TARGET without owner fallback; ObjectiveEvent snapshots retain target and argument provenance. Pending candidate residuals are cleared after birth/death and discarded on activation row-set drift, so one-shot evidence cannot be reindexed onto a new entity. Legacy policy-only and disabled candidate routes keep sidecars absent.",
+      "artifacts": [
+        "docs/迭代/v0.222_参数化世界Intent合同审查.md",
+        "docs/迭代/v0.223_参数化世界Intent最小transport实现.md",
+        "docs/SCIENTIFIC_ISSUES.md",
+        "docs/PROJECT_STATUS.md",
+        "src/se/intents.py",
+        "src/se/execution.py",
+        "src/se/runtime/sim.py",
+        "src/se/runtime/subject_vm_activation.py",
+        "src/se/runtime/subject_vm_trace.py",
+        "src/se/subject_vm/action_candidate.py",
+        "src/se/subject_vm/runtime.py",
+        "tests/test_subject_vm_world_intent_owner.py",
+        "tests/test_subject_vm_action_candidate_r3.py"
+      ],
+      "claim_boundary": "Minimum transport component only: ordinary SHARE can exercise target settlement provenance, but argument values remain neutral transport; no generic request/contest/transfer/reproduction operator, candidate arbitration/ranking, Goal persistence, natural X/Y→A→B, natural E6 consumption, general solver/planning/value/topology claim. Existing narrow R3/E2/E3/E4/E5/R5 routes remain default-off fallback/control."
     }
   ]
 }

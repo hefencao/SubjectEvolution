@@ -8,7 +8,7 @@ can share the same auditable intent/result contract.
 
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from typing import Any, Callable, Protocol
 
 import numpy as np
@@ -172,6 +172,40 @@ class GpuHarvestPlanner(Protocol):
         intents: ActionIntentBatch,
     ) -> HarvestResolution:
         """Return one stable, non-mutating harvest allocation plan."""
+
+
+def materialize_intent_targets(
+    snapshot: ActionResolutionSnapshot,
+    intents: ActionIntentBatch,
+) -> ActionIntentBatch:
+    """Resolve stable target sidecars against one immutable world snapshot.
+
+    Dense target indices remain a legacy carrier, but any parameterized
+    stable target is authoritative. Missing, dead or remapped identities are
+    represented by ``-1`` so the existing resolver reports
+    ``INVALID_TARGET``; they never fall back to the proposing owner row.
+    """
+
+    target_ids = intents.target_entity_id
+    if target_ids is None:
+        return intents
+    ids = np.asarray(target_ids, dtype=np.uint64)
+    if ids.shape != intents.intent_id.shape:
+        raise ValueError("intent target entity ids must align with intent rows")
+    resolved = np.asarray(intents.target_index, dtype=np.int32).copy()
+    world_ids = np.asarray(snapshot.entity_id, dtype=np.uint64)
+    alive = np.asarray(snapshot.alive, dtype=bool)
+    if world_ids.shape != alive.shape:
+        raise ValueError("world target identity and alive snapshots must align")
+    for index, target_id in enumerate(ids.tolist()):
+        if int(target_id) == 0:
+            continue
+        matches = np.flatnonzero(world_ids == np.uint64(target_id)).astype(np.int32)
+        if matches.size != 1 or not bool(alive[int(matches[0])]):
+            resolved[index] = -1
+        else:
+            resolved[index] = int(matches[0])
+    return replace(intents, target_index=resolved)
 
 
 class ActionConflictResolver(Protocol):
@@ -427,6 +461,7 @@ class DeterministicActionConflictResolver:
         harvest_allocator: HarvestAllocator,
     ) -> ActionResolutionPlan:
         resolutions = empty_resolutions(intents)
+        intents = materialize_intent_targets(snapshot, intents)
 
         harvest = self._resolve_harvest(snapshot, intents, harvest_allocator)
         harvest_rows = harvest.rows
@@ -600,6 +635,7 @@ __all__ = [
     "GpuHarvestPlanner",
     "HarvestAllocator",
     "HarvestResolution",
+    "materialize_intent_targets",
     "order_reproduction_candidates",
     "ShareResolution",
 ]

@@ -121,6 +121,11 @@ class SubjectVMObjectiveEventBatch:
     # this event has no target (or its provenance is unavailable); consumers
     # must fail closed rather than reconstructing a target from the owner row.
     target_entity_ids: np.ndarray | None = None
+    # Optional bounded neutral argument provenance transported with the
+    # parameterized intent.  These are coordinates/values only; they are not
+    # reward, Goal or correct-target labels.
+    argument_coordinates: np.ndarray | None = None
+    argument_values: np.ndarray | None = None
 
 
 @dataclass(frozen=True)
@@ -878,6 +883,22 @@ class SubjectVMTraceStorage:
         ):
             if np.asarray(value).shape != (count, RESOURCE_DELTA_WIDTH):
                 raise ValueError("subject_vm resource delta has an invalid shape")
+        if batch.target_entity_ids is not None and np.asarray(
+            batch.target_entity_ids
+        ).shape != (count,):
+            raise ValueError("subject_vm target entity provenance must align with rows")
+        if batch.argument_coordinates is not None:
+            coordinates = np.asarray(batch.argument_coordinates, dtype=np.int16)
+            if coordinates.ndim != 2 or coordinates.shape[0] != count:
+                raise ValueError("subject_vm argument coordinates have an invalid shape")
+            if batch.argument_values is not None:
+                values = np.asarray(batch.argument_values, dtype=np.float32)
+                if values.shape != coordinates.shape or np.any(~np.isfinite(values)):
+                    raise ValueError("subject_vm argument values have an invalid shape")
+                if np.any(values[coordinates < 0] != 0.0):
+                    raise ValueError("subject_vm padded argument values must be zero")
+        elif batch.argument_values is not None:
+            raise ValueError("subject_vm argument values require coordinates")
         return count
 
     def _association_address_tokens(

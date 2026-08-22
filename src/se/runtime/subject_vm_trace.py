@@ -32,6 +32,8 @@ class SubjectVMObjectiveSnapshot:
     action_ids: np.ndarray
     sampled_probability: np.ndarray
     state: np.ndarray
+    argument_coordinates: np.ndarray | None = None
+    argument_values: np.ndarray | None = None
 
 
 def _state(simulation: "Simulation", rows: np.ndarray) -> np.ndarray:
@@ -72,6 +74,12 @@ def capture_subject_vm_objective_snapshot(
     targets = np.asarray(intents.target_index, dtype=np.int32)
     target_subject_ids = np.zeros(rows.size, dtype=np.uint64)
     target_entity_ids = np.zeros(rows.size, dtype=np.uint64)
+    explicit_target_ids = getattr(intents, "target_entity_id", None)
+    if explicit_target_ids is not None:
+        explicit_target_ids = np.asarray(explicit_target_ids, dtype=np.uint64)
+        if explicit_target_ids.shape != rows.shape:
+            raise ValueError("intent target provenance must align with objective rows")
+        target_entity_ids[:] = explicit_target_ids
     valid = (targets >= 0) & (targets < simulation.entities.alive.size)
     if np.any(valid):
         valid_rows = np.flatnonzero(valid)
@@ -79,10 +87,21 @@ def capture_subject_vm_objective_snapshot(
         alive = simulation.entities.alive[target_rows]
         valid_rows = valid_rows[alive]
         target_rows = targets[valid_rows]
-        target_subject_ids[valid_rows] = simulation.entities.primary_subject_id[
-            target_rows
-        ]
-        target_entity_ids[valid_rows] = simulation.entities.entity_id[target_rows]
+        if explicit_target_ids is None:
+            target_subject_ids[valid_rows] = simulation.entities.primary_subject_id[
+                target_rows
+            ]
+            target_entity_ids[valid_rows] = simulation.entities.entity_id[target_rows]
+        else:
+            matching = (
+                simulation.entities.entity_id[target_rows]
+                == explicit_target_ids[valid_rows]
+            )
+            valid_rows = valid_rows[matching]
+            target_rows = target_rows[matching]
+            target_subject_ids[valid_rows] = simulation.entities.primary_subject_id[
+                target_rows
+            ]
     return SubjectVMObjectiveSnapshot(
         tick=int(simulation.tick),
         rows=rows.copy(),
@@ -98,6 +117,16 @@ def capture_subject_vm_objective_snapshot(
             intents.sampled_probability, dtype=np.float32
         ).copy(),
         state=_state(simulation, rows).copy(),
+        argument_coordinates=(
+            None
+            if getattr(intents, "argument_coordinates", None) is None
+            else np.asarray(intents.argument_coordinates, dtype=np.int16).copy()
+        ),
+        argument_values=(
+            None
+            if getattr(intents, "argument_values", None) is None
+            else np.asarray(intents.argument_values, dtype=np.float32).copy()
+        ),
     )
 
 
@@ -145,6 +174,8 @@ def commit_subject_vm_objective_events(
             resolutions.internal_resource_delta, dtype=np.float32
         ).copy(),
         resolution_energy_cost=np.asarray(resolutions.energy_cost, dtype=np.float32).copy(),
+        argument_coordinates=snapshot.argument_coordinates,
+        argument_values=snapshot.argument_values,
     )
     feedback_batch = None
     if simulation.subject_vm_feedback_correspondence_ablation_enabled:

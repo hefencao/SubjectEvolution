@@ -1,0 +1,166 @@
+"""Neutral graph-candidate -> ordinary world-intent owner checks."""
+from __future__ import annotations
+
+import numpy as np
+from types import SimpleNamespace
+
+from se.execution import (
+    ActionResolutionSnapshot,
+    materialize_intent_targets,
+)
+from se.intents import build_intents
+from se.policy import Action, PolicyDecision
+from se.subject_vm.action_candidate import (
+    SUBJECT_VM_ACTION_CANDIDATE_SCHEMA,
+    SubjectVMActionCandidateBatch,
+)
+from se.runtime.subject_vm_activation import subject_vm_action_potentials
+
+
+def _decision(*, action: Action, target: int = -1) -> PolicyDecision:
+    return PolicyDecision(
+        action=np.asarray([int(action)], dtype=np.int16),
+        probability=np.ones(1, dtype=np.float32),
+        entropy=np.zeros(1, dtype=np.float32),
+        direction_x=np.zeros(1, dtype=np.float32),
+        direction_y=np.zeros(1, dtype=np.float32),
+        selected_partner=np.asarray([target], dtype=np.int32),
+        logits=np.zeros((1, len(Action)), dtype=np.float32),
+    )
+
+
+def _candidate(*, action: Action, target_id: int, ordinal: int = 2) -> SubjectVMActionCandidateBatch:
+    return SubjectVMActionCandidateBatch(
+        schema=SUBJECT_VM_ACTION_CANDIDATE_SCHEMA,
+        rows=np.asarray([0], dtype=np.int32),
+        action_ids=np.asarray([int(action)], dtype=np.int16),
+        entity_reference_slots=np.asarray([1 if target_id else -1], dtype=np.int16),
+        argument_coordinates=np.asarray([[0]], dtype=np.int16),
+        argument_values=np.asarray([[0.25]], dtype=np.float32),
+        cognition_ordinals=np.asarray([ordinal], dtype=np.int32),
+        entity_reference_entity_ids=np.asarray([target_id], dtype=np.uint64),
+    )
+
+
+def test_parameterized_candidate_preserves_target_argument_and_ordinal() -> None:
+    active = np.asarray([0], dtype=np.int32)
+    stable_ids = np.asarray([101, 202, 303], dtype=np.uint64)
+    intents = build_intents(
+        active,
+        stable_ids,
+        _decision(action=Action.SHARE, target=1),
+        7,
+        parameterized_candidates=_candidate(
+            action=Action.SHARE, target_id=303, ordinal=4
+        ),
+    )
+
+    assert intents.candidate_route is not None and bool(intents.candidate_route[0])
+    assert int(intents.action[0]) == int(Action.SHARE)
+    assert int(intents.target_index[0]) == 2
+    assert int(intents.target_entity_id[0]) == 303
+    assert intents.argument_coordinates.tolist() == [[0]]
+    assert intents.argument_values.tolist() == [[0.25]]
+    assert int(intents.cognition_ordinal[0]) == 4
+    assert int(intents.intent_id[0]) != int(intents.policy_intent_id[0])
+
+
+def test_candidate_action_disagreement_does_not_become_hidden_selector() -> None:
+    active = np.asarray([0], dtype=np.int32)
+    stable_ids = np.asarray([101, 202], dtype=np.uint64)
+    policy = build_intents(
+        active,
+        stable_ids,
+        _decision(action=Action.REST),
+        7,
+        parameterized_candidates=_candidate(action=Action.SHARE, target_id=202),
+    )
+
+    assert not bool(policy.candidate_route[0])
+    assert int(policy.action[0]) == int(Action.REST)
+    assert int(policy.target_index[0]) == -1
+    assert int(policy.candidate_action_id[0]) == int(Action.SHARE)
+
+
+def test_stale_stable_target_fails_closed_without_owner_fallback() -> None:
+    active = np.asarray([0], dtype=np.int32)
+    stable_ids = np.asarray([101, 202], dtype=np.uint64)
+    intents = build_intents(
+        active,
+        stable_ids,
+        _decision(action=Action.SHARE),
+        7,
+        parameterized_candidates=_candidate(action=Action.SHARE, target_id=999),
+    )
+    snapshot = ActionResolutionSnapshot(
+        active=active,
+        cells=np.asarray([0], dtype=np.int32),
+        entity_id=stable_ids,
+        alive=np.asarray([True, True]),
+        energy=np.asarray([1.0, 1.0], dtype=np.float32),
+        fertility=np.asarray([1.0, 1.0], dtype=np.float32),
+        primary_subject_id=np.asarray([11, 22], dtype=np.uint64),
+        free_slot_count=0,
+    )
+    materialized = materialize_intent_targets(snapshot, intents)
+    assert int(materialized.target_index[0]) == -1
+    assert int(materialized.target_entity_id[0]) == 999
+
+
+def test_disabled_parameterization_keeps_legacy_sidecars_absent() -> None:
+    intents = build_intents(
+        np.asarray([0], dtype=np.int32),
+        np.asarray([101, 202], dtype=np.uint64),
+        _decision(action=Action.SHARE, target=1),
+        7,
+    )
+    assert intents.target_entity_id is None
+    assert intents.argument_coordinates is None
+    assert intents.candidate_route is None
+    assert intents.policy_intent_id is None
+
+
+def test_silent_graph_tick_clears_previous_candidate_sidecar() -> None:
+    class _Runtime:
+        def __init__(self) -> None:
+            self.last_emitted_action_candidates = object()
+            self.last_emission_credit_snapshots = object()
+            self.cleared_staged = False
+
+        def advance_interaction_event_reception(self, **_kwargs):
+            return None
+
+        def advance_thought_events(self, *_args, **_kwargs):
+            return None
+
+        def clear_recall_physical_cost_batch(self):
+            return None
+
+        def has_expressed_graph(self, _active):
+            return False
+
+        def clear_staged_candidate_residuals(self):
+            self.cleared_staged = True
+
+    runtime = _Runtime()
+    simulation = SimpleNamespace(
+        subject_vm=runtime,
+        tick=3,
+        entities=SimpleNamespace(
+            alive=np.asarray([True]),
+            entity_id=np.asarray([101], dtype=np.uint64),
+            primary_subject_id=np.asarray([11], dtype=np.uint64),
+        ),
+        _stage_subject_vm_activation_contribution_trace=lambda _batch: None,
+    )
+    result = subject_vm_action_potentials(
+        simulation,
+        np.asarray([0], dtype=np.int32),
+        np.asarray([1.0], dtype=np.float32),
+        np.zeros((1, 4), dtype=np.float32),
+        SimpleNamespace(),
+    )
+    assert result is None
+    assert runtime.last_emitted_action_candidates is None
+    assert runtime.last_emission_credit_snapshots is None
+    assert runtime.cleared_staged

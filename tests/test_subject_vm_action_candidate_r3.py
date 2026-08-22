@@ -191,6 +191,28 @@ def test_residual_ingress_writes_segment_and_consumes_once() -> None:
     assert runtime._staged_candidate_residuals is None
 
 
+def test_residual_ingress_discards_stale_row_set_without_reindexing() -> None:
+    runtime = _runtime(enabled=True)
+    batch = evaluate_action_candidates(
+        _candidates(rows=(0,), actions=(6,), slots=(-1,)),
+        supply=[0.10],
+        demand=[0.50],
+    )
+    runtime.stage_candidate_residuals(batch)
+
+    # A birth/death can change the active cohort before the one-shot batch is
+    # consumed.  The stale row must fail closed rather than being broadcast
+    # or reindexed onto row 1.
+    runtime.activate(
+        rows=np.asarray([0, 1], dtype=np.int32),
+        input_values=np.zeros((2, 16), dtype=np.float32),
+        tick=6,
+        output_width=8,
+    )
+    assert runtime._staged_candidate_residuals is None
+    assert runtime.last_staged_candidate_residuals is None
+
+
 def test_reciprocal_binding_swap_follows_supply_not_labels() -> None:
     batch_a = _candidates(rows=(0,), actions=(6,), slots=(1,))
     batch_b = _candidates(rows=(0,), actions=(6,), slots=(2,))

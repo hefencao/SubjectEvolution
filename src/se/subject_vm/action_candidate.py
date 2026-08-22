@@ -31,6 +31,11 @@ class SubjectVMActionCandidateBatch:
     # it from the operation's resolved working-set reference rather than
     # reconstructing it from a dense owner row.
     entity_reference_entity_ids: np.ndarray | None = None
+    # Optional bounded Objective-Fact argument values aligned with
+    # ``argument_coordinates``.  Legacy fixture constructors may omit this
+    # field; production graph routes materialize the finite graph-token value
+    # at the selected argument port.
+    argument_values: np.ndarray | None = None
 
     def normalized(self) -> "SubjectVMActionCandidateBatch":
         rows = np.asarray(self.rows, dtype=np.int32)
@@ -43,6 +48,11 @@ class SubjectVMActionCandidateBatch:
             np.zeros(count, dtype=np.uint64)
             if self.entity_reference_entity_ids is None
             else np.asarray(self.entity_reference_entity_ids, dtype=np.uint64)
+        )
+        argument_values = (
+            np.zeros(args.shape, dtype=np.float32)
+            if self.argument_values is None
+            else np.asarray(self.argument_values, dtype=np.float32)
         )
         if self.schema != SUBJECT_VM_ACTION_CANDIDATE_SCHEMA:
             raise ValueError("unsupported subject_vm action candidate schema")
@@ -62,6 +72,12 @@ class SubjectVMActionCandidateBatch:
             raise ValueError("action candidate cognition ordinals must align")
         if entity_ids.shape != (count,):
             raise ValueError("action candidate entity reference ids must align")
+        if argument_values.shape != args.shape:
+            raise ValueError("action candidate argument values must align with coordinates")
+        if np.any(~np.isfinite(argument_values)):
+            raise ValueError("action candidate argument values must be finite")
+        if np.any(argument_values[args < 0] != 0.0):
+            raise ValueError("padded action candidate arguments must have zero values")
         if np.any((slots >= 0) & (entity_ids == 0)) and self.entity_reference_entity_ids is not None:
             raise ValueError("bound action candidate entity references require stable ids")
         if np.any((slots < 0) & (entity_ids != 0)):
@@ -74,6 +90,7 @@ class SubjectVMActionCandidateBatch:
             argument_coordinates=args.copy(),
             cognition_ordinals=ordinals.copy(),
             entity_reference_entity_ids=entity_ids.copy(),
+            argument_values=argument_values.copy(),
         )
 
 
@@ -91,6 +108,8 @@ class SubjectVMCandidateResidualBatch:
     entity_reference_slots: np.ndarray
     cognition_ordinals: np.ndarray
     entity_reference_entity_ids: np.ndarray | None = None
+    argument_coordinates: np.ndarray | None = None
+    argument_values: np.ndarray | None = None
 
     def normalized(self) -> "SubjectVMCandidateResidualBatch":
         present = np.asarray(self.present, dtype=bool)
@@ -109,8 +128,26 @@ class SubjectVMCandidateResidualBatch:
             if self.entity_reference_entity_ids is None
             else np.asarray(self.entity_reference_entity_ids, dtype=np.uint64)
         )
+        argument_coordinates = (
+            np.full((count, 1), -1, dtype=np.int16)
+            if self.argument_coordinates is None
+            else np.asarray(self.argument_coordinates, dtype=np.int16)
+        )
+        argument_values = (
+            np.zeros(argument_coordinates.shape, dtype=np.float32)
+            if self.argument_values is None
+            else np.asarray(self.argument_values, dtype=np.float32)
+        )
         if entity_ids.shape != (count,):
             raise ValueError("candidate residual entity reference ids must align")
+        if argument_coordinates.ndim != 2 or argument_coordinates.shape[0] != count:
+            raise ValueError("candidate residual argument coordinates must align")
+        if argument_values.shape != argument_coordinates.shape:
+            raise ValueError("candidate residual argument values must align")
+        if np.any(~np.isfinite(argument_values)):
+            raise ValueError("candidate residual argument values must be finite")
+        if np.any(argument_values[argument_coordinates < 0] != 0.0):
+            raise ValueError("padded candidate residual arguments must have zero values")
         return SubjectVMCandidateResidualBatch(
             schema=self.schema,
             rows=np.asarray(self.rows, dtype=np.int32).copy(),
@@ -124,6 +161,8 @@ class SubjectVMCandidateResidualBatch:
             ).copy(),
             cognition_ordinals=np.asarray(self.cognition_ordinals, dtype=np.int32).copy(),
             entity_reference_entity_ids=entity_ids.copy(),
+            argument_coordinates=argument_coordinates.copy(),
+            argument_values=argument_values.copy(),
         )
 
     def feedback_values(self) -> np.ndarray:
@@ -180,6 +219,8 @@ def evaluate_action_candidates(
         entity_reference_slots=normalized.entity_reference_slots.copy(),
         cognition_ordinals=normalized.cognition_ordinals.copy(),
         entity_reference_entity_ids=normalized.entity_reference_entity_ids.copy(),
+        argument_coordinates=normalized.argument_coordinates.copy(),
+        argument_values=normalized.argument_values.copy(),
     )
 
 
@@ -247,6 +288,7 @@ def derive_action_candidates(
     slots_out: list[int] = []
     entities_out: list[int] = []
     ordinals_out: list[int] = []
+    argument_values_out: list[list[float]] = []
 
     for index in range(tokens.shape[0]):
         accounting.rows_seen += 1
@@ -269,6 +311,11 @@ def derive_action_candidates(
         # Argument value is the Objective-Fact coordinate: the index within the
         # declared argument port enumeration, never the raw token coordinate.
         args_out.append([int(positive_args[0])] if positive_args.size == 1 else [-1])
+        argument_values_out.append(
+            [float(row_tokens[argument_ports_arr[positive_args[0]]])]
+            if positive_args.size == 1
+            else [0.0]
+        )
         if entity_reference_slots is not None:
             slots_out.append(int(entity_reference_slots[index]))
         else:
@@ -284,8 +331,10 @@ def derive_action_candidates(
 
     max_args = max(len(a) for a in args_out)
     padded = np.full((len(rows_out), max_args), -1, dtype=np.int16)
+    padded_values = np.zeros((len(rows_out), max_args), dtype=np.float32)
     for i, a in enumerate(args_out):
         padded[i, : len(a)] = a
+        padded_values[i, : len(argument_values_out[i])] = argument_values_out[i]
     batch = SubjectVMActionCandidateBatch(
         schema=SUBJECT_VM_ACTION_CANDIDATE_SCHEMA,
         rows=np.asarray(rows_out, dtype=np.int32),
@@ -294,6 +343,7 @@ def derive_action_candidates(
         argument_coordinates=padded,
         cognition_ordinals=ordinals[np.asarray(rows_out, dtype=np.int32)].copy(),
         entity_reference_entity_ids=np.asarray(entities_out, dtype=np.uint64),
+        argument_values=padded_values,
     ).normalized()
     return batch, accounting
 

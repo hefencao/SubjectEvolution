@@ -46,6 +46,12 @@ def subject_vm_action_potentials(
 ) -> np.ndarray | None:
     """Return bounded potentials only when an expressed Stage-2 graph exists."""
     runtime = simulation.subject_vm
+    # Candidate emissions and their E3 snapshots are one-tick ephemeral
+    # context.  Clear the previous emission before probing the current graph;
+    # otherwise a silent/no-graph tick could accidentally attach the prior
+    # entity's parameterized proposal to the next ordinary policy intent.
+    runtime.last_emitted_action_candidates = None
+    runtime.last_emission_credit_snapshots = None
     runtime.advance_interaction_event_reception(
         tick=simulation.tick,
         alive=simulation.entities.alive,
@@ -55,6 +61,7 @@ def subject_vm_action_potentials(
     runtime.advance_thought_events(active, tick=simulation.tick)
     runtime.clear_recall_physical_cost_batch()
     if not runtime.has_expressed_graph(active):
+        runtime.clear_staged_candidate_residuals()
         simulation._stage_subject_vm_activation_contribution_trace(None)
         return None
     runtime.require_execution_backend(

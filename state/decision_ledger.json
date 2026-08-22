@@ -1905,6 +1905,20 @@
       "next_experiment_ids": [
         "SUBJECT-NN-WORLD-INTENT"
       ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
+      "status": "COMPONENT_SUPPORTED_GENERAL_OPERATOR_OPEN",
+      "decision": "Accept the v0.223.0 minimum neutral world-intent transport component. A graph-produced candidate is attached to an ordinary intent only when its canonical Action matches the sampled policy Action; stable target identity, bounded argument coordinates/values, cognition ordinal and candidate/policy provenance are retained. The world owner resolves target_entity_id against one immutable snapshot, stale/dead/remapped targets become INVALID_TARGET without owner fallback, and ObjectiveEvent provenance is preserved. Birth/death and activation row-set drift clear one-shot staged residuals instead of reindexing them. This closes the transport owner boundary only: ordinary SHARE can exercise target settlement, while arguments remain neutral transport and request/contest/transfer/reproduction operators, candidate arbitration, natural E6 consumption, Goal persistence, natural X/Y→A→B and general solver claims remain open. Existing narrow R3/E2/E3/E4/E5/R5 routes remain default-off fallback/control; TOPO-T0 stays hard-blocked.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-WORLD-INTENT-OWNER-AUDIT",
+        "EVID-SUBJECT-NN-WORLD-INTENT-PROVENANCE-FIX",
+        "EVID-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT"
+      ],
+      "source_doc": "docs/迭代/v0.223_参数化世界Intent最小transport实现.md",
+      "next_experiment_ids": [
+        "SUBJECT-NN-WORLD-INTENT"
+      ]
     }
   ]
 }

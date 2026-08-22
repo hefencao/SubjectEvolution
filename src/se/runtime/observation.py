@@ -105,7 +105,12 @@ class RuntimeObservationMixin:
             subject_ids=np.asarray(
                 entities.primary_subject_id[active], dtype=np.uint64
             ),
-            event_ids=np.asarray(intents.intent_id, dtype=np.uint64),
+            event_ids=np.asarray(
+                intents.policy_intent_id
+                if getattr(intents, "policy_intent_id", None) is not None
+                else intents.intent_id,
+                dtype=np.uint64,
+            ),
             decision=decision,
         )
 

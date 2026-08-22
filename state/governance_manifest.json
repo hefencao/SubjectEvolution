@@ -34,7 +34,7 @@
     "id": "SUBJECT-NN-R5-STAGE-B",
     "type": "EXPERIMENT",
     "status": "COMPLETE_FORMAL_SUPPORTED",
-    "purpose": "Stage-b closed (formal 4/4); CAP registered; E6 Part B delivered; E6 Part A blocked pending a parameterized-intent world-substrate contract; continuous probe remains recording-only with P0 metric/row-integrity defects governed and P1 per-match lifecycle/world-intent review next."
+    "purpose": "Stage-b closed (formal 4/4); CAP registered; E6 Part B delivered; continuous probe remains recording-only with P0 metric/row-integrity defects governed; the next SUBJECT-NN-WORLD-INTENT unit has delivered minimum neutral transport while per-match lifecycle and general operator semantics remain open."
   },
   "active_experiment_id": "SUBJECT-NN-R5-STAGE-B",
   "next_experiment_ids": [
@@ -157,7 +157,8 @@
     "DEC-SUBJECT-NN-E3-ROW-CONVENTION-GOVERNANCE",
     "DEC-SUBJECT-NN-E6-CONSUMPTION-METRIC-GOVERNANCE",
     "DEC-SUBJECT-NN-WORLD-PARAMETERIZED-INTENT-ADMISSION",
-    "DEC-SUBJECT-NN-WORLD-INTENT-PRIORITY-REVIEW"
+    "DEC-SUBJECT-NN-WORLD-INTENT-PRIORITY-REVIEW",
+    "DEC-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

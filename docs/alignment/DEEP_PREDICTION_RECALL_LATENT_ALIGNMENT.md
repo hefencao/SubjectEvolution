@@ -112,6 +112,12 @@ candidate currently infeasible
 
 它不是 Goal 存储，不定义 desired state，也不能直接产生 utility。
 
+`SUBJECT-NN-WORLD-INTENT` v0.223.0 只把 graph candidate 的 stable target、bounded
+argument values 与 cognition provenance 作为中性 sidecar 送入 ordinary world
+intent/settlement；它不把 residual 变成 value，也不提供 request/contest/transfer
+operator、candidate ranking 或 Goal owner。stale/dead target 与 active-row drift
+必须 fail closed，已有 R3/R5 窄 route 继续只是 default-off control。
+
 ## 7. cognitive depth 与 world tick 已分离，但 ordered operation loop 尚未解决
 
 PRED-MS0/MR0 已提供 bounded same-world-tick cognitive microstep 与 per-requesting-row selective execution；PRED-IT0 已提供 intermediate ThoughtEvent persistence/ancestry。因此“能不能在一个 world tick 内多想一步”已经不是主要缺口。

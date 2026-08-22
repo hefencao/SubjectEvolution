@@ -172,4 +172,4 @@ OA0 即使通过也只关闭 prediction aspect 的 objective assessor，不自�
 - 只含 Action enum、不含 target/arguments 的 candidate prediction；
 - probe 选择正确 A/B 后验证 downstream chain。
 
-R1 从上述 surrogate 中移除了“scheduler 依赖 `stopped_no_request`”这一结构性障碍；R2 又让 A/B-style identity/relation 可作为中立结构地址，而不提供 correct target。其它 surrogate 禁止项及完整 Goal+residual、candidate/result 与 autonomous A→B 门继续有效。
+R1 从上述 surrogate 中移除了“scheduler 依赖 `stopped_no_request`”这一结构性障碍；R2 又让 A/B-style identity/relation 可作为中立结构地址，而不提供 correct target。0.223.0 再补了 candidate-compatible world-intent 的 stable target/argument/provenance transport，但没有 Goal/residual 并存 owner、candidate comparison、通用 operator 或 autonomous A→B。其它 surrogate 禁止项及完整 Goal+residual、candidate/result 与 autonomous A→B 门继续有效。

@@ -88,6 +88,7 @@ def test_derive_exactly_one_semantics_and_fail_closed_counters() -> None:
     assert batch.action_ids.tolist() == [1]
     assert batch.argument_coordinates.tolist() == [[1]]  # Objective-Fact coordinate = index in declared group
     assert batch.entity_reference_slots.tolist() == [-1]
+    assert batch.argument_values.tolist() == [[1.0]]
     assert acc.rows_seen == 5
     assert acc.emitted_candidates == 1
     assert acc.silent_rows == 1
