@@ -20,7 +20,7 @@
 | ENV-01 | 环境多元性是否足以支撑更一般主体能力 | 已有 multi-axis object/process/niche/custody substrate，正式多元资格仍 parked；PSR-01 曾因 substrate 符号类完全冗余中止，说明 fixture 可辨识性可退化 | 先推进主体 cognition；不得按 alive、谱系比例或单资源库存闭环调环境。R5 级 formal 前置：跨 fixture 家族迁移性诊断；符号类/结构冗余静态检查并入 fixture-health gate |
 | LANG-01 | signal/communication 何时可称语言或认知 token | transport 与部分 communication substrate 已有，跨情境组合、指称与未见组合未资格 | 必须有符号置换、未见组合、因果使用与成本控制；不得把固定路标码叫词义 |
 | TOPO-T0 | 固定拓扑在何种观察下可解锁结构变异审查 | 所有 lifetime 学习目前限于固定拓扑参数级；cognition gap 本身不构成新增 topology owner 的理由 | 解锁判据（预先冻结）：固定拓扑下出现可复现的"参数学习不足以关闭的 cognition gap"，且 A/B/D/E 解释已逐项排除；此时才准入独立 mechanism-admission review。继续禁止以扩 audit、selector 或阈值代偿 |
-SUBJECT-NN-R3-COMPONENT | 图何时能**自己形成并学习发射** candidate operation（而非 caller/study 构造） | source review 已冻结断点与 A-E 竞争解释（v0.205_candidate_emission_review）：固定 query_token_ports 投影无 candidate 字段契约、无 emission 端口族/credit 载体、未执行 emission 无 world 信号，R3 residual 是唯一内生评估证据 | E1 已支持 exposure（4/4 seeds：coord0=energy 臂，coord1/2=partner 供给臂，角色集分离且过 tick 级置换零分布）；下一步是 emission-learning 切片的 source-first 准入提案（端口族+token→candidate route+credit 载体），仍禁止 harness 代答与 residual-as-value
+SUBJECT-NN-R3-COMPONENT | 图何时能**自己形成并学习发射** candidate operation（而非 caller/study 构造） | source review 已冻结断点与 A-E 竞争解释（v0.205_candidate_emission_review）：固定 query_token_ports 投影无 candidate 字段契约、无 emission 端口族/credit 载体、未执行 emission 无 world 信号，R3 residual 是唯一内生评估证据 | E1 已支持 exposure（4/4 seeds：coord0=energy 臂，coord1/2=partner 供给臂，角色集分离且过 tick 级置换零分布）；E2 已准入（v0.206 contract）：default-off token→candidate 生产 route 先行资格化，credit 载体与学习切片随后各自准入；仍禁止 harness 代答与 residual-as-value
 
 
 ## 3. X/Y→A→B 当前识别问题

@@ -1567,6 +1567,17 @@
       ],
       "source_doc": "docs/迭代/v0.205_candidate_emission_review.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E2-CANDIDATE-ROUTE-ADMISSION",
+      "status": "ADMITTED_BOUNDARY_ACTIVE",
+      "decision": "Admit the SUBJECT-NN-E2 slice under docs/迭代/v0.206_E2_candidate_emission_route.md: a default-off read-only route deriving SubjectVMActionCandidateBatch fields from graph output structure via exactly-one action token ports, exactly-one-or-zero argument token ports and reused R2 entity reference binding; multi-positive drops with explicit ambiguity accounting; output is read-only last_emitted_action_candidates plus counters. No policy contact, no learning write, no credit carrier; disabled-state traces of all prior slices stay byte-identical.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R3-CANDIDATE-EMISSION-REVIEW",
+        "EVID-SUBJECT-NN-E1-EMISSION-OBSERVER"
+      ],
+      "source_doc": "docs/迭代/v0.206_E2_candidate_emission_route.md",
+      "next_experiment_ids": []
     }
   ]
 }

@@ -86,10 +86,11 @@ R1 关闭 carrier/order 子项，R2 关闭 current partner fact 与 bounded neut
 
 R3 组件已交付（v0.204.0，`DEC-SUBJECT-NN-R3-CANDIDATE-RESIDUAL-COMPONENT`）。当前开放问题按序：
 
-1. **E1 已支持**（4/4 seeds，`DEC-SUBJECT-NN-E1-EMISSION-OBSERVER`）：token 级 exposure 存在且角色分离干净；下一步为 emission-learning 切片的 source-first 准入提案（emission 端口族、token→candidate 生产 route、emission-local credit 载体三件需逐项过 §1.0.2）；
-2. **R4 multi-evidence recall / visited set** 与 automatic recall→working-set ingestion：entity/relation 身份接入 ThoughtEvent 寻址一并设计；
-3. **R5 trajectory credit / 深链压缩**：完整链可执行后进行，formal 前置 fixture 迁移性与功效预检；
-4. 热路径向量化 + `normalized()` 缓存（shared runtime 工程单元，需 FULL）；
+1. **E2 已准入**（`DEC-SUBJECT-NN-E2-CANDIDATE-ROUTE-ADMISSION`，v0.206 contract）：实现 default-off token→candidate 生产 route——三组结构端口（8×action / argument 枚举 / 复用 R2 entity refs）、exactly-one-or-zero 解析、fail-closed 计数、只读 `last_emitted_action_candidates`；disabled 时 R1/R2/R3 trace 逐字节不变；
+2. **E2 之后**：emission-local credit 载体（PC0 扩展）与 emission-learning 各自独立准入；
+3. **R4 multi-evidence recall / visited set** 与 automatic recall→working-set ingestion：entity/relation 身份接入 ThoughtEvent 寻址一并设计；
+4. **R5 trajectory credit / 深链压缩**：完整链可执行后进行，formal 前置 fixture 迁移性与功效预检；
+
 5. `SUBSTRATE-01` 已关闭：`node_state_width>1` 属冻结遗留声明容量（stage1/stage3c5 身份），非可遗传变异；多坐标执行留待独立准入切片（GOVERNANCE §4.5 legacy-pin 规则）。
 
 ## 5. 当前可复用能力与冻结边界
@@ -115,6 +116,7 @@ SubjectEvolution
 │   ├── [DONE] SUBJECT-NN-R1 ordered operation carrier / fixed-budget scheduler
 │   ├── [DONE] SUBJECT-NN-R2 bounded entity/relation working set / neutral ingress
 │   ├── [DONE] SUBJECT-NN-E1 read-only emission observer (v0.206.0, 4/4 supported)
+│   ├── [ADMITTED] SUBJECT-NN-E2 candidate production route (design frozen, implementation pending)
 │   ├── [ADMITTED] R3 pre-mask candidate / feasibility residual
 │   │   └── [DONE] v0.204.0 组件实现：candidate ABI + evaluate_action_candidates + gated residual ingress + 6 项 mechanism tests（bounded FULL 55/55 通过）
 │   ├── [HOLD] PRED-OA0 objective assessor preregistration

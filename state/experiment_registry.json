@@ -3037,7 +3037,7 @@
       "formal_evidence": false,
       "interpretation": "R3 admission freezes only the contract above; runtime implementation, deterministic mechanism tests and any checkpoint schema bump remain separate accepted engineering slices under this frozen boundary.",
       "result_summary": "v0.204.0 delivered the default-off candidate ABI, pure objective residual evaluation and the gated pre-mask residual feedback segment; 6 mechanism tests plus legacy isolation regressions passed and impact-required bounded FULL completed 55/55 batches relative to the R3-admission baseline. Component supported: candidates are still caller/study-constructed, not graph-learned.",
-      "next_experiment_ids": ["SUBJECT-NN-E1"]
+      "next_experiment_ids": []
     },
     {
       "id": "SUBJECT-NN-E1",
@@ -3074,7 +3074,51 @@
       "target_path": "studies/d1z_subject_vm_emission_observer_e1_v1/target.json",
       "target_identity": "65eaafbc5d0ec6fb5baa6ab7f1a123e042b74b72a33e2c9132dc3b5994a72351",
       "next_experiment_ids": [],
-      "result_summary": "Fresh seeds 76101..76104: 4/4 supported with independent raw-only recheck 4/4 per gate. Exposed structure is exactly the preregistered role separation (coord0 energy-arm; coord1/2 partner-supply arms); tick-level permutation nulls beaten by >=0.05; snapshot hashes identical. Exposure signal exists at token level; emission-learning implementation remains separately admittable, not auto-authorized."
+      "result_summary": "Fresh seeds 76101..76104: 4/4 supported with independent raw-only recheck 4/4 per gate. Exposed structure is exactly the preregistered role separation (coord0 energy-arm; coord1/2 partner-supply arms); tick-level permutation nulls beaten by >=0.05; snapshot hashes identical. Exposure signal exists at token level; emission-learning implementation remains separately admittable, not auto-authorized.",
+      "next_experiment_ids": ["SUBJECT-NN-E2"]
+    },
+    {
+      "id": "SUBJECT-NN-E2",
+      "status": "ADMITTED_DESIGN_FROZEN_IMPLEMENTATION_PENDING",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "source_doc": "docs/迭代/v0.206_E2_candidate_emission_route.md",
+      "purpose": "Default-off production route that derives SubjectVMActionCandidateBatch fields (Action identity via exactly-one action token ports, bounded argument coordinates via exactly-one-or-zero ports, entity references reused from R2 exact-one binding) directly from graph output structure, exposed read-only without policy contact or learning.",
+      "stop_conditions": [
+        "Stop if any candidate field value comes from adapter constants, observers, world outcomes or answer labels instead of configured graph token structure ports.",
+        "Stop if multi-positive port activation is resolved by argmax/ranking/winner instead of fail-closed counting and drop.",
+        "Stop if the route touches Action potentials, policy logits, sampler, feasibility mask or any learning write.",
+        "Stop if enabling the route changes any disabled-state trace byte of legacy QE0/QC0/MS0/MR0/IT0, R1 carrier, R2 working-set or R3 residual ingress.",
+        "Stop if emission structural coordinates are claimed without declared budget or checkpoint schema changes silently."
+      ],
+      "support_conditions": [
+        "New default-off config declares candidate_action_token_ports (8 canonical actions), candidate_argument_token_ports (bounded Objective-Fact coordinate enumeration) and reuses R2 entity_reference_token_ports.",
+        "At most one candidate per row per activation; Action identity and each argument require exactly-one positive port or all-zero for no-argument; multi-positive drops the row with ambiguous_candidate_emissions counting; zero-positive counts silent_candidate_emissions.",
+        "Output is a read-only last_emitted_action_candidates batch plus accounting only; evaluation stays external and staged residuals remain caller-driven.",
+        "Disabled default leaves R1/R2/R3 traces byte-identical.",
+        "Deterministic mechanism tests cover all three port groups, fail-closed counters and disabled equivalence; R1/R2/R3 focused regressions plus impact-required bounded FULL pass."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNR0-B-OWNER",
+        "HYP-SUBNNR0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "default-off read-only graph-output-to-candidate production route over existing R1 carrier tokens, R2 reference binding and R3 residual components",
+      "mechanism_admission": {
+        "mechanism_kind": "route",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-R3-CANDIDATE-EMISSION-REVIEW",
+          "EVID-SUBJECT-NN-E1-EMISSION-OBSERVER"
+        ],
+        "existing_mechanisms_inadequate_reason": "E1 shows token-level exposure exists, but no production route maps graph output structure into SubjectVMActionCandidateBatch fields; emit_graph_token_cognition_operation only projects Shared Recall query semantics and bind_operation_references only consumes references."
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R3-CANDIDATE-EMISSION-REVIEW",
+        "EVID-SUBJECT-NN-E1-EMISSION-OBSERVER"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "next_experiment_ids": [],
+      "interpretation": "E2 admission freezes only the production-route contract; emission-local credit carriers, learning and selection remain separately admittable slices."
     }
   ]
 }
