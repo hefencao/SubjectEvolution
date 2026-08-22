@@ -1778,6 +1778,17 @@
       ],
       "source_doc": "docs/迭代/v0.219_G5M_recall_content_fixture.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-G5M-FIXTURE-COMPONENT",
+      "status": "DEVELOPMENT_SUPPORTED_BOUNDARY_ACTIVE",
+      "decision": "Accept the v0.219 G5M fixture delivery inside the stage-b runner: exposure writes exactly one graph-produced perception event into the arena; settlements never re-enter because pending activation metadata is discarded before their feedback-only commit; decision episodes receive zero objective inputs and allow exactly one cognition step; a single legacy recall-ingress node drives both intent emitters through opposite-signed zero-delay edges with fail-closed silence on absent selection. Development result 4/4 seeds: intact and credit-cut complete every episode, memory-cut completes none, so the frozen G5 memory-cut direction is measurable and supported. This closes the last stage-b development gap; canonical target freeze for the formal panel is the next governance action.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R5-STAGE-B-DEVELOPMENT",
+        "EVID-SUBJECT-NN-G5M-DEVELOPMENT"
+      ],
+      "source_doc": "docs/迭代/v0.219_G5M_recall_content_fixture.md",
+      "next_experiment_ids": []
     }
   ]
 }

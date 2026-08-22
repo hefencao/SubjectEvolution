@@ -85,6 +85,167 @@ N_IDA, N_REL, N_LEARN, N_A, N_B, N_MOD, N_ARG = range(7)
 
 ORDINAL_BASELINE = 2  # deep chain: A fails at ordinal 1, B executes at ordinal 2
 
+G5M_EPISODES = 12
+
+# node indices for the dedicated G5M fixture graph
+G_OBS, G_REC, G_PA, G_PB, G_MOD, G_LEARN, G_ARG = range(7)
+
+
+def _g5m_runtime(arm: str):
+    """Dedicated fixture for the G5M recall-participation assay.
+
+    The only viability-carrying coordinate is token 19 of the arena event; a
+    single legacy recall-ingress node reads it and drives both intent
+    emitters through opposite-signed zero-delay edges.  With nothing selected
+    the reader is zero and both emitters fall below their thresholds
+    (fail-closed), so truncated retention cannot be compensated by any fresh
+    objective input (decision activations receive none).
+    """
+    cfg = _config(
+        consumption=True,
+        recall_enabled=True,
+        arena_retention=1 if arm == "memory-cut" else 64,
+    )
+    rows = np.asarray([0], dtype=np.int32)
+    runtime = SubjectVMRuntime.initialize(
+        cfg,
+        entity_capacity=1,
+        active_rows=rows,
+        entity_ids=np.asarray([11], dtype=np.uint64),
+        subject_ids=np.asarray([101], dtype=np.uint64),
+    )
+    storage = runtime.storage
+
+    def express(node, *, bias, phase=0, **kw):
+        storage.node_expressed[0, node] = True
+        storage.node_operator_id[0, node] = OP_LINEAR
+        storage.node_activation_period[0, node] = np.uint16(1)
+        storage.node_activation_phase[0, node] = phase
+        storage.node_bias[0, node] = np.float32(bias)
+        if kw.get("input_port") is not None:
+            storage.node_input_port[0, node] = np.int16(kw["input_port"])
+            storage.node_input_gate[0, node] = np.float32(kw.get("input_gate", 1.0))
+        if kw.get("trace_port") is not None:
+            storage.node_trace_port[0, node] = np.int16(kw["trace_port"])
+            storage.node_trace_gate[0, node] = np.float32(kw.get("trace_gate", 1.0))
+        if kw.get("recall_port") is not None:
+            storage.node_recall_port[0, node] = np.int16(kw["recall_port"])
+            storage.node_recall_gate[0, node] = np.float32(kw.get("recall_gate", 1.0))
+        if kw.get("elig"):
+            storage.node_plasticity_flags[0, node] |= LOCAL_ELIGIBILITY_FLAG
+            storage.node_eligibility_gate[0, node] = np.float32(1.0)
+        if kw.get("mod_gate"):
+            storage.node_modulation_gate[0, node] = np.float32(kw["mod_gate"])
+        if kw.get("feedback_port") is not None:
+            storage.node_feedback_port[0, node] = np.int16(kw["feedback_port"])
+            storage.node_feedback_gate[0, node] = np.float32(kw["feedback_gate"])
+
+    f_coord = SUBJECT_VM_FEEDBACK_ACTION_WIDTH
+    express(G_OBS, bias=0.0, phase=0, input_port=0, trace_port=19)
+    express(G_REC, bias=0.0, phase=0, recall_port=19)
+    express(G_PA, bias=-0.30, phase=1, trace_port=ACTION_PORTS[INTENT_A_ACTION])
+    express(G_PB, bias=-0.30, phase=1, trace_port=ACTION_PORTS[INTENT_B_ACTION])
+    express(G_MOD, bias=0.0, phase=0, mod_gate=1.0, feedback_port=f_coord, feedback_gate=1.0)
+    express(G_LEARN, bias=-0.30, phase=0, elig=True)
+    express(G_ARG, bias=0.50, phase=1, trace_port=ARGUMENT_PORTS[0])
+
+    def edge(src, dst, gate):
+        from se.subject_vm.storage import ACTIVATION_PHASE_MASK
+
+        free = int(np.flatnonzero(~storage.edge_expressed[0])[0])
+        storage.edge_expressed[0, free] = True
+        storage.edge_source[0, free] = src
+        storage.edge_target[0, free] = dst
+        storage.edge_delay[0, free] = 0
+        storage.edge_forward_gate[0, free] = np.float32(gate)
+        storage.edge_bandwidth[0, free] = np.float32(8.0)
+        storage.edge_phase_mask[0, free] = ACTIVATION_PHASE_MASK
+
+    edge(G_REC, G_PA, 1.0)   # A emitted only above the positive viability threshold
+    edge(G_REC, G_PB, -1.0)  # B emitted only below the negative threshold
+    storage.validate_internal()
+    return runtime
+
+
+def run_g5m_block(arm: str, seed: int) -> dict:
+    """Recall-content participation assay (SUBJECT-NN-G5M, v0.219 contract).
+
+    The world instance's viable partner is exposed exactly once through an
+    ordinary perception ObjectiveEvent whose graph-produced tokens persist
+    only in the arena (settlements never re-enter the arena because pending
+    metadata is discarded before their feedback-only commit).  Every episode
+    allows ONE cognition step; its emission selector reads the remembered
+    token coordinate through the legacy single-path recall ingress.  With
+    arena evidence present the subject completes every episode; with
+    retention truncated the selector sees zeros and fail-closed ambiguity
+    leaves the episode incomplete.
+    """
+    runtime = _g5m_runtime(arm)
+    regime_a_viable = bool((seed % 2) == 1)  # deterministic world instance
+    observed = 0.90 if regime_a_viable else -0.90
+    world_supply = {
+        INTENT_A_ACTION: (SUPPLY_B if regime_a_viable else SUPPLY_A),
+        INTENT_B_ACTION: (SUPPLY_A if regime_a_viable else SUPPLY_B),
+    }
+    completed_by_episode: list[bool] = []
+
+    # --- exposure (once): ordinary perception event, graph-produced tokens ---
+    inputs = np.zeros((1, 16), dtype=np.float32)
+    inputs[0, 0] = np.float32(observed)
+    result = runtime.activate(
+        rows=np.asarray([0], dtype=np.int32),
+        input_values=inputs,
+        tick=1,
+        output_width=8,
+    )
+    assert result.thought_tokens is not None and bool(
+        np.any(result.thought_tokens.emitted)
+    )
+    runtime.commit_objective_events(
+        _objective_event(
+            runtime, tick=1, event_id=7000 + seed % 97,
+            action_id=INTENT_A_ACTION, delta=float(observed),
+        )
+    )
+
+    # --- one-step decision episodes ---
+    for ep in range(1, G5M_EPISODES + 1):
+        tick = ep * 5 + 2
+        runtime.advance_thought_events(
+            np.asarray([0], dtype=np.int32), tick=tick
+        )  # arena retention purge (as the production adapter does every tick)
+        runtime.activate(
+            rows=np.asarray([0], dtype=np.int32),
+            input_values=np.zeros((1, 16), dtype=np.float32),
+            tick=tick,
+            output_width=8,
+        )
+        candidates = runtime.last_emitted_action_candidates
+        runtime.discard_pending_activation_metadata()  # settlements stay out of the arena
+        completed = False
+        if candidates is not None and candidates.rows.size:
+            intent = int(candidates.action_ids[0])
+            residual_batch = evaluate_action_candidates(
+                candidates, supply=[world_supply[intent]], demand=[DEMAND]
+            )
+            if bool(residual_batch.feasible[0]):
+                _settle(
+                    runtime,
+                    tick=tick + 1,
+                    event_id=7100 + ep,
+                    residual_batch=residual_batch,
+                    delta=float(residual_batch.residuals[0]) * EXECUTION_GAIN,
+                    apply_credit=arm != "credit-cut",
+                )
+                completed = True
+        completed_by_episode.append(completed)
+
+    return {
+        "regime_a_viable": bool(regime_a_viable),
+        "completed_by_episode": [bool(v) for v in completed_by_episode],
+        "completed_count": int(sum(completed_by_episode)),
+    }
+
 
 def _regions():
     from se.subject_vm import SUBJECT_VM_REGION_NAMES
@@ -385,6 +546,9 @@ def run_arm(arm: str, seed: int) -> dict:
     probe_reversal = arm == "B-reversal"
     probe_ordinal, probe_first_intent = episode(EPISODES + 1, reversal=probe_reversal)
 
+    # G5M recall-content participation assay (separate dedicated fixture).
+    g5m = run_g5m_block(arm, seed)
+
     deep_episodes = sum(1 for value in ordinals_by_episode if value is not None and value > 1)
     compressed_episodes = sum(1 for value in ordinals_by_episode if value == 1)
     failed_episodes = sum(1 for value in ordinals_by_episode if value is None)
@@ -403,6 +567,7 @@ def run_arm(arm: str, seed: int) -> dict:
             "first_intent": int(probe_first_intent) if probe_first_intent is not None else None,
             "reversal": bool(probe_reversal),
         },
+        "g5m": g5m,
         "held_out_supply": {"intent_A": supply_a, "intent_B": supply_b},
     }
 
@@ -452,10 +617,10 @@ def evaluate_gates(arms: dict) -> dict:
         probe["ordinal"] == 1
         and (credit_cut["heldout_probe"]["ordinal"] is None or credit_cut["heldout_probe"]["ordinal"] > 1)
     )
-    g5_memory = (
-        memory_cut["heldout_probe"]["ordinal"] is None
-        or memory_cut["heldout_probe"]["ordinal"] > 1
-        or memory_cut["consumed_units"] < intact["consumed_units"]
+    g5_memory = bool(
+        arms["intact"]["g5m"]["completed_count"] == G5M_EPISODES
+        and arms["memory-cut"]["g5m"]["completed_count"] == 0
+        and arms["credit-cut"]["g5m"]["completed_count"] == G5M_EPISODES
     )
     gates = {
         "G1_learning_occurred": bool(g1),

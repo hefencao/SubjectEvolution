@@ -12,6 +12,7 @@ from pathlib import Path
 
 INTENT_A = 0
 INTENT_B = 1
+G5M_EPISODES = 12
 CORE_GATES = (
     "G1_learning_occurred",
     "G2_ordinal_reduction",
@@ -63,10 +64,12 @@ def assess_record(record: dict) -> dict:
             or credit_cut["heldout_probe"]["ordinal"] > 1
         )
     )
+    # G5M block: arena evidence is the only viability source; intact and
+    # credit-cut complete every one-step episode, memory-cut completes none.
     g5_memory = bool(
-        memory_cut["heldout_probe"]["ordinal"] is None
-        or memory_cut["heldout_probe"]["ordinal"] > 1
-        or memory_cut["consumed_units"] < intact["consumed_units"]
+        arms["intact"]["g5m"]["completed_count"] == G5M_EPISODES
+        and memory_cut["g5m"]["completed_count"] == 0
+        and credit_cut["g5m"]["completed_count"] == G5M_EPISODES
     )
     return {
         "seed": int(record["seed"]),

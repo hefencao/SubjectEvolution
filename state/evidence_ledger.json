@@ -2490,8 +2490,8 @@
       "id": "EVID-SUBJECT-NN-R5-STAGE-B-DEVELOPMENT",
       "experiment_id": "SUBJECT-NN-R5-STAGE-B",
       "class": "DEVELOPMENT",
-      "status": "PARTIAL_G1_G2_G3_G4_G5CREDIT_SUPPORTED_G5MEMORY_NOT_DEMONSTRATED",
-      "summary": "Sim-level credit-consumption loop with identity-conditioned recovery: every panel episode drives real runtime activations; candidates are graph-produced through the E2 structural-port route, pre-mask evaluated (R3), executed as ordinary fixture physics with runtime-committed ObjectiveEvents; settled evidence flows through E4 exact binding into E3 carriers staged for E5-gated consumption confined to captured net support. With the G3R v2 rejection face wired in, signed rejection evidence conditions unlearning: under availability reversal the trained graph switches to the now-viable candidate and executes within the same episode. Across 77101..77104 (4/4 deterministic): G1 learning occurred; G2 held-out probe ordinal 1 < baseline 2; G3 reversal recovery via candidate switch; G4 permutation preserved; G5 credit-cut direction supported (drift-only never compresses). Not demonstrated: G5 memory-cut damage (solving route consumes residual facts, not recalled evidence). Independent raw-only assessor reproduces all gate evaluations.",
+      "status": "DEVELOPMENT_GATES_G1_G5_SUPPORTED_ALL_SEEDS",
+      "summary": "Stage-b development panel complete across two fixtures. (a) Deep-chain fixture with sim-level credit-consumption loop and identity-conditioned recovery: candidates graph-produced (E2 route), pre-mask evaluated (R3), executed as ordinary fixture physics with runtime-committed ObjectiveEvents; settled evidence flows E4 exact binding into E3 carriers staged for E5-gated consumption confined to captured net support; the G3R v2 rejection face supplies signed identity-conditioned evidence so reversal switches the trained shortcut to the now-viable candidate. (b) G5M recall-content fixture: viability exposed once via a perception event whose graph-produced tokens persist only in the arena; one-step episodes read it through legacy recall; retention truncation yields fail-closed silence. Across 77101..77104 (4/4): G1 learning occurred; G2 held-out probe ordinal 1 < baseline 2; G3 reversal switch-recovery; G4 permutation preserved; G5 both directions — credit-cut never compresses, memory-cut completes 0/48 vs intact/credit-cut 48/48. Independent raw-only assessor reproduces all gates.",
       "artifacts": [
         "studies/d1z_subject_vm_r5_stage_b_v1/run_development.py",
         "studies/d1z_subject_vm_r5_stage_b_v1/independent_assessment.py",
@@ -2513,6 +2513,18 @@
         "tests/test_subject_vm_g3r_identity_rejection.py"
       ],
       "claim_boundary": "Face component only: identity coordinates are self-provenance fact inputs for ordinary graph routing; no correctness-label source exists, no recovery wiring has been measured yet, and no G3 claim is made by this component."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-G5M-DEVELOPMENT",
+      "experiment_id": "SUBJECT-NN-G5M",
+      "class": "DEVELOPMENT",
+      "status": "SUPPORTED_4_OF_4_DETERMINISTIC",
+      "summary": "Recall-content participation assay: the world instance's viable partner is exposed exactly once through an ordinary perception ObjectiveEvent whose graph-produced token coordinate 19 persists only in the arena; decision episodes receive zero objective inputs and allow exactly one cognition step whose single legacy recall-ingress reader drives intent A above +0.30 and intent B below -0.30 through opposite-signed edges. 4/4 deterministic seeds: intact 48/48 completed, credit-cut 48/48, memory-cut 0/48 — retention truncation alone converts completion into fail-closed silence, and no subject path bypasses the arena.",
+      "artifacts": [
+        "docs/迭代/v0.219_G5M_recall_content_fixture.md",
+        "studies/d1z_subject_vm_r5_stage_b_v1/run_development.py"
+      ],
+      "claim_boundary": "Development fixture only: memory consumption is founder-wired structural selection, not learned recall policy; no general memory-capability claim; formal seeds stay unauthorized until canonical target freeze."
     }
   ]
 }

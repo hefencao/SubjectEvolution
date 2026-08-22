@@ -33,8 +33,8 @@
   "active_task": {
     "id": "SUBJECT-NN-R5-STAGE-B",
     "type": "EXPERIMENT",
-    "status": "DEVELOPMENT_G1_G2_G3_G4_G5CREDIT_SUPPORTED",
-    "purpose": "Sim-level loop with identity-conditioned recovery delivered: G1/G2/G3/G4 and G5-credit direction supported 4/4 development seeds; only G5-memory (recall-content-participating solving route) remains open before canonical target freeze. No compression qualification claim; formal seeds stay unauthorized."
+    "status": "DEVELOPMENT_GATES_G1_G5_SUPPORTED_PENDING_TARGET_FREEZE",
+    "purpose": "Stage-b development panel complete: all gates G1-G5 supported on every development seed across the deep-chain and G5M fixtures; independent raw-only assessor agrees. Next legal step is canonical target freeze authorizing fresh formal seeds for G6."
   },
   "active_experiment_id": "SUBJECT-NN-R5-STAGE-B",
   "next_experiment_ids": [],
@@ -144,7 +144,8 @@
     "DEC-SUBJECT-NN-G3R-IDENTITY-REJECTION-ADMISSION",
     "DEC-SUBJECT-NN-G3R-IDENTITY-REJECTION-COMPONENT",
     "DEC-SUBJECT-NN-R5-STAGE-B-G3R-RECOVERY-ITERATION",
-    "DEC-SUBJECT-NN-G5M-FIXTURE-ADMISSION"
+    "DEC-SUBJECT-NN-G5M-FIXTURE-ADMISSION",
+    "DEC-SUBJECT-NN-G5M-FIXTURE-COMPONENT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

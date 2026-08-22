@@ -3364,7 +3364,7 @@
     },
     {
       "id": "SUBJECT-NN-R5-STAGE-B",
-      "status": "DEVELOPMENT_G1_G2_G3_G4_G5CREDIT_SUPPORTED",
+      "status": "DEVELOPMENT_GATES_G1_G5_SUPPORTED_PENDING_TARGET_FREEZE",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.214_R5_stage_b_压缩资格面板.md",
       "purpose": "Deep-chain compression qualification panel: intact vs credit-cut/memory-cut/relation-permutation/B-reversal arms over preregistered episode budget, with six gates G1-G6 (learning occurred, ordinal reduction >=30% with non-degrading held-out outcome, B-reversal recovery, permutation/novel-entity preservation, directional selective damages, independent assessor).",
@@ -3395,7 +3395,8 @@
         "EVID-SUBJECT-NN-E2-CANDIDATE-ROUTE-COMPONENT",
         "EVID-SUBJECT-NN-E4-CREDIT-BINDING-COMPONENT",
         "EVID-SUBJECT-NN-E5-CONSUMPTION-GATE-COMPONENT",
-        "EVID-SUBJECT-NN-R5-STAGE-B-DEVELOPMENT"
+        "EVID-SUBJECT-NN-R5-STAGE-B-DEVELOPMENT",
+        "EVID-SUBJECT-NN-G5M-DEVELOPMENT"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
@@ -3406,8 +3407,8 @@
         77104
       ],
       "next_experiment_ids": [],
-      "result_summary": "G3 recovery direction CLOSED in development via the admitted G3R face (v0.218 v2 rejection ingress): founder wiring now reads the staged batch's own action-identity one-hot, forming signed rejection evidence (+|R| only when the A-emitting intent itself failed) that releases the alternative on A-failure and suppresses the fixed shortcut on B-failure. Across 77101..77104 (4/4, deterministic): G1 learning occurred; G2 held-out probe ordinal 1 after compression; G3 B-reversal recovery switches to the now-viable candidate and executes every late episode; G4 role permutation preserved; G5 credit-cut direction supported (drift-only never crosses the compression threshold within budget, dL stays negative, while evidence-added learning crosses by ep10). Still NOT demonstrated: G5 memory-cut damage (this fixture's solving route consumes residual facts rather than recalled evidence). Independent raw-only assessor reproduces all gates.",
-      "interpretation": "Only G5-memory remains open before canonical target freeze: it requires a separately admitted fixture contract in which recall content actually participates in the solving route. Formal seeds stay unauthorized."
+      "result_summary": "Stage-b development panel COMPLETE across both fixtures: (a) deep-chain fixture with identity-conditioned recovery — G1 learning occurred, G2 held-out probe ordinal 1 < baseline 2, G3 reversal switches to the now-viable candidate, G4 permutation preserved, G5 credit-cut direction supported; (b) G5M recall-content fixture (v0.219 contract) — the world instance's viable partner is exposed once through an ordinary perception ObjectiveEvent whose graph-produced tokens persist only in the arena; settlements never re-enter (pending metadata discarded before feedback-only commit); a single legacy recall-ingress reader drives both intent emitters through opposite-signed edges. 4/4 deterministic seeds: intact and credit-cut complete 12/12 one-step episodes, memory-cut completes 0/12 (retention truncation leaves the selector at fail-closed silence). All gates G1-G5 supported on every development seed; independent raw-only assessor agrees.",
+      "interpretation": "Development phase complete. Next legal step is canonical target freeze for the formal panel (G6 fresh seeds) under the frozen v0.214 gate table; fresh formal seeds remain unauthorized until that freeze commit."
     },
     {
       "id": "SUBJECT-NN-G3R",
@@ -3452,7 +3453,7 @@
     },
     {
       "id": "SUBJECT-NN-G5M",
-      "status": "ADMITTED_DESIGN_FROZEN_IMPLEMENTATION_PENDING",
+      "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.219_G5M_recall_content_fixture.md",
       "purpose": "Close the last stage-b development gap: make the solving route genuinely consume recalled evidence so the frozen G5 memory-cut direction (held-out completion failure) becomes measurable.",
@@ -3488,7 +3489,8 @@
       "stop_first_enforced": true,
       "formal_evidence": false,
       "next_experiment_ids": [],
-      "interpretation": "Admission freezes the fixture contract only; implementation and panel re-run are the next engineering units. Formal seeds stay unauthorized until canonical target freeze."
+      "interpretation": "Admission freezes the fixture contract only; implementation and panel re-run are the next engineering units. Formal seeds stay unauthorized until canonical target freeze.",
+      "result_summary": "v0.219 fixture delivered inside the stage-b runner as the dedicated G5M block: exposure writes one graph-produced perception event into the arena (token coordinate 19 carries the signed viability fact read from objective input port 0 during the exposure activation); decision episodes receive zero objective inputs and allow exactly one cognition step; the single legacy recall-ingress node drives intent A above +0.30 and intent B below -0.30 through opposite-signed zero-delay edges, so absent selection yields fail-closed silence. Across 77101..77104 (4/4): intact 48/48 episodes completed, credit-cut 48/48 (structural selection needs no binary evidence), memory-cut 0/48 (retention_ticks=1 expires the only evidence before every decision). Independent raw-only assessor reproduces the separation."
     }
   ]
 }
