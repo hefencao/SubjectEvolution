@@ -87,7 +87,7 @@ R1 关闭 carrier/order 子项，R2 关闭 current partner fact 与 bounded neut
 
 R5 stage-b sim-level loop 已交付（v0.215.0，`DEC-SUBJECT-NN-R5-STAGE-B-SIMLOOP-COMPONENT`），开发面板诚实部分：G1/G2/G4/G5-credit 支持，G3/G5-memory 未证明。当前开放问题按序：
 
-1. **G3 恢复机制切片**：B-reversal 恢复需要 identity-conditioned negative evidence 或 exploration diversity——staged pre-mask residual ingress 目前不携带 action identity；任何新 ingress 面需要新准入提案（不得把 action-identity 事实变成 correct-label）；
+1. **G3 恢复切片准入**：源审查已冻结（`DEC-SUBJECT-NN-G3-RECOVERY-SOURCE-REVIEW`，v0.216）——拒识事实无身份、学习增量无遗忘面、成功反馈永续为主因；三个最小切片候选（identity-tagged rejection ingress / bounded forgetting face / freshness-bounded feedback）均需先按新机制门准入再实现；
 2. **memory-dependent solving 切片**：G5-memory 要求求解路线真实消费 recalled evidence；需先准入一个 recall-content 参与决策的 fixture 合同；
 3. **canonical target freeze**：上述两切片关闭或显式降级后，才允许冻结 stage-b canonical target 并授权 fresh formal seeds；
 4. **emission-learning 学习策略**：E 线载体已就位，何时/如何给分的学习策略仍需独立准入提案；

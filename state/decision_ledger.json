@@ -1726,6 +1726,16 @@
       ],
       "source_doc": "docs/迭代/v0.214_R5_stage_b_压缩资格面板.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-G3-RECOVERY-SOURCE-REVIEW",
+      "status": "SOURCE_REVIEW_FROZEN_SLICE_NOT_ADMITTED",
+      "decision": "Freeze the G3 B-reversal recovery source review (docs/迭代/v0.216_G3_reversal_recovery_source_review.md): the trained fixed-B shortcut persists because staged pre-mask rejection facts carry no action identity, learned deltas have no forgetting face, and settled feedback never expires; a quantitative founder-wiring attempt showed identity-conditioned suppression is linearly separable in principle but has no stable joint window against permanent learned drift on the shared co-flip scalar. B/owner is the supported primary explanation with an E identifiability component from non-expiring success feedback. Three minimal recovery-slice candidates are frozen (identity-tagged rejection ingress route extension; bounded forgetting face on the plasticity owner; freshness-bounded feedback) and each requires separate admission before implementation; panel gates/seeds/thresholds stay untouched.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R5-STAGE-B-DEVELOPMENT"
+      ],
+      "source_doc": "docs/迭代/v0.216_G3_reversal_recovery_source_review.md",
+      "next_experiment_ids": []
     }
   ]
 }
