@@ -1629,6 +1629,33 @@
       ],
       "source_doc": "docs/迭代/v0.209_E5_carrier_consumption_route.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E3-CREDIT-CARRIER-COMPONENT",
+      "status": "COMPONENT_SUPPORTED_BOUNDARY_ACTIVE",
+      "decision": "Accept the v0.208.0 E3 component: default-off emission-keyed eligibility snapshot capture with structural port recording and apply_emission_credit exact-binding write-back ([-1,1] clamp, exact-zero on zero-net carriers). Disabled-state equivalence verified; bounded FULL completed. Learning policy, reward semantics, usefulness claims and any selection panel remain outside this boundary.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R3-CANDIDATE-EMISSION-REVIEW",
+        "EVID-SUBJECT-NN-E1-EMISSION-OBSERVER",
+        "EVID-SUBJECT-NN-E2-CANDIDATE-ROUTE-COMPONENT",
+        "EVID-SUBJECT-NN-E3-CREDIT-CARRIER-COMPONENT"
+      ],
+      "source_doc": "docs/迭代/v0.207_E3_emission_credit_carrier.md",
+      "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E4-CREDIT-BINDING-COMPONENT",
+      "status": "COMPONENT_SUPPORTED_BOUNDARY_ACTIVE",
+      "decision": "Accept the v0.209.0 E4 component: default-off settlement-to-emission binding route producing only the binary sign-consistency fact through apply_emission_credit exact-binding, with zero-match/ambiguous fail-closed reasons and disabled-state equivalence. Reward semantics, emission-improvement measurement and learning policy stay outside this boundary.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R3-CANDIDATE-EMISSION-REVIEW",
+        "EVID-SUBJECT-NN-E1-EMISSION-OBSERVER",
+        "EVID-SUBJECT-NN-E2-CANDIDATE-ROUTE-COMPONENT",
+        "EVID-SUBJECT-NN-E3-CREDIT-CARRIER-COMPONENT",
+        "EVID-SUBJECT-NN-E4-CREDIT-BINDING-COMPONENT"
+      ],
+      "source_doc": "docs/迭代/v0.208_E4_settlement_credit_binding.md",
+      "next_experiment_ids": []
     }
   ]
 }
