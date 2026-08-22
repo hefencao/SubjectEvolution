@@ -1578,6 +1578,18 @@
       ],
       "source_doc": "docs/迭代/v0.206_E2_candidate_emission_route.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E2-CANDIDATE-ROUTE-COMPONENT",
+      "status": "COMPONENT_SUPPORTED_BOUNDARY_ACTIVE",
+      "decision": "Accept the v0.207.0 E2 component: default-off graph-output-to-candidate production route with exactly-one action/argument structural parsing, reused R2 reference binding, fail-closed ambiguity accounting and read-only last_emitted_action_candidates exposure. Disabled-state byte equivalence over prior slices verified; bounded FULL completed. Learning, credit carriers, candidate usefulness claims and any policy contact remain outside this boundary.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R3-CANDIDATE-EMISSION-REVIEW",
+        "EVID-SUBJECT-NN-E1-EMISSION-OBSERVER",
+        "EVID-SUBJECT-NN-E2-CANDIDATE-ROUTE-COMPONENT"
+      ],
+      "source_doc": "docs/迭代/v0.206_E2_candidate_emission_route.md",
+      "next_experiment_ids": []
     }
   ]
 }

@@ -2431,6 +2431,20 @@
         "tests/test_subject_vm_emission_observer_e1.py"
       ],
       "claim_boundary": "Observer diagnostic only: exposure is necessary-not-sufficient for emission learning; no runtime change, no learning implementation, no value/reward interpretation of residuals."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-E2-CANDIDATE-ROUTE-COMPONENT",
+      "experiment_id": "SUBJECT-NN-E2",
+      "class": "ENGINEERING_COMPONENT",
+      "status": "SUPPORTED_DEFAULT_OFF_FULL_VALIDATED",
+      "summary": "Default-off production route derives SubjectVMActionCandidateBatch fields from pure graph token structure: exactly-one positive action token port yields the Action identity, the argument group requires exactly-one-or-zero ports, entity references reuse R2 exact-one binding; multi-positive rows drop with ambiguous counters and zero-positive rows count silent. Output is read-only last_emitted_action_candidates plus route accounting; disabled default keeps legacy traces byte-identical; deterministic mechanism tests cover all three port groups and fail-closed semantics.",
+      "artifacts": [
+        "docs/迭代/v0.206_E2_candidate_emission_route.md",
+        "src/se/subject_vm/action_candidate.py",
+        "src/se/subject_vm/runtime.py",
+        "tests/test_subject_vm_e2_candidate_route.py"
+      ],
+      "claim_boundary": "Route component only: candidates are structure-derived, not learned or ranked; no policy contact; emission-local credit carriers and learning remain separately admittable."
     }
   ]
 }

@@ -148,6 +148,7 @@ SUBJECT_VM_THOUGHT_EVENT_RECALL_CONTENT_MODES = (
 )
 SUBJECT_VM_MODULATION_FACT_WIDTH = 21
 SUBJECT_VM_CANDIDATE_RESIDUAL_FACT_WIDTH = 4
+SUBJECT_VM_CANDIDATE_ROUTE_ACTION_PORT_COUNT = 8
 SUBJECT_VM_FEEDBACK_ACTION_WIDTH = 8
 SUBJECT_VM_FEEDBACK_EVENT_WIDTH = SUBJECT_VM_FEEDBACK_ACTION_WIDTH + SUBJECT_VM_MODULATION_FACT_WIDTH
 SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH = 2
@@ -222,6 +223,8 @@ class SubjectVMActivationConfig:
     reference_retention_ticks: int = 0
     entity_reference_token_ports: tuple[int, ...] = ()
     relation_reference_token_ports: tuple[int, ...] = ()
+    candidate_action_token_ports: tuple[int, ...] = ()
+    candidate_argument_token_ports: tuple[int, ...] = ()
 
 
 def subject_vm_entity_relation_working_set_enabled(
@@ -247,6 +250,16 @@ def subject_vm_input_port_width(cfg: SubjectVMActivationConfig) -> int:
         SUBJECT_VM_BASE_INPUT_PORT_WIDTH
         + entity_capacity * SUBJECT_VM_ENTITY_REFERENCE_FEATURE_WIDTH
         + relation_capacity * relation_feature_width
+    )
+
+
+def subject_vm_candidate_route_enabled(cfg: SubjectVMActivationConfig) -> bool:
+    """Route is enabled only when both structural port groups are declared."""
+
+    return (
+        len(cfg.candidate_action_token_ports)
+        == SUBJECT_VM_CANDIDATE_ROUTE_ACTION_PORT_COUNT
+        and len(cfg.candidate_argument_token_ports) > 0
     )
 
 
@@ -1106,6 +1119,8 @@ def _load_activation_config(raw: Any) -> SubjectVMActivationConfig:
         "reference_retention_ticks",
         "entity_reference_token_ports",
         "relation_reference_token_ports",
+        "candidate_action_token_ports",
+        "candidate_argument_token_ports",
     }
     unknown = sorted(set(raw) - allowed)
     if unknown:
@@ -1128,6 +1143,12 @@ def _load_activation_config(raw: Any) -> SubjectVMActivationConfig:
         ),
         relation_reference_token_ports=tuple(
             int(value) for value in raw.get("relation_reference_token_ports", ())
+        ),
+        candidate_action_token_ports=tuple(
+            int(value) for value in raw.get("candidate_action_token_ports", ())
+        ),
+        candidate_argument_token_ports=tuple(
+            int(value) for value in raw.get("candidate_argument_token_ports", ())
         ),
     )
 
@@ -4128,6 +4149,8 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
             activation_section.pop("reference_retention_ticks", None)
             activation_section.pop("entity_reference_token_ports", None)
             activation_section.pop("relation_reference_token_ports", None)
+            activation_section.pop("candidate_action_token_ports", None)
+            activation_section.pop("candidate_argument_token_ports", None)
     if isinstance(section, dict) and _disabled_trace_payload(section.get("trace")):
         section.pop("trace", None)
     if isinstance(section, dict):

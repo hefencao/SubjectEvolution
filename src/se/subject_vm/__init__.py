@@ -99,6 +99,7 @@ from .config import (
     SUBJECT_VM_CANDIDATE_RESIDUAL_INGRESS_DISABLED_SCHEMA,
     SUBJECT_VM_CANDIDATE_RESIDUAL_INGRESS_SCHEMA,
     SUBJECT_VM_CANDIDATE_RESIDUAL_FACT_WIDTH,
+    subject_vm_candidate_route_enabled,
     SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_DISABLED_SCHEMA,
     SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_SCHEMA,
     SUBJECT_VM_FEEDBACK_INGRESS_PHYSICAL_COST_DISABLED_SCHEMA,
@@ -279,8 +280,11 @@ from .entity_relation_working_set import (
 )
 from .action_candidate import (
     SUBJECT_VM_ACTION_CANDIDATE_SCHEMA,
+    SUBJECT_VM_CANDIDATE_ROUTE_ACTION_PORT_COUNT,
     SubjectVMActionCandidateBatch,
     SubjectVMCandidateResidualBatch,
+    SubjectVMCandidateRouteAccounting,
+    derive_action_candidates,
     evaluate_action_candidates,
 )
 from .feedback_plasticity import (
@@ -671,6 +675,10 @@ __all__ = [
     "SubjectVMActionCandidateBatch",
     "SubjectVMCandidateResidualBatch",
     "evaluate_action_candidates",
+    "derive_action_candidates",
+    "SubjectVMCandidateRouteAccounting",
+    "SUBJECT_VM_CANDIDATE_ROUTE_ACTION_PORT_COUNT",
+    "subject_vm_candidate_route_enabled",
     "SubjectVMThoughtEventRecallRequest",
     "emit_graph_token_cognition_operation",
     "emit_graph_token_recall_request",

@@ -156,7 +156,114 @@ def evaluate_action_candidates(
     )
 
 
+SUBJECT_VM_CANDIDATE_ROUTE_ACTION_PORT_COUNT = 8
+
+
+@dataclass
+class SubjectVMCandidateRouteAccounting:
+    """Fail-closed counters for the graph-to-candidate production route."""
+
+    rows_seen: int = 0
+    emitted_candidates: int = 0
+    silent_rows: int = 0
+    ambiguous_action_rows: int = 0
+    ambiguous_argument_rows: int = 0
+
+
+def derive_action_candidates(
+    *,
+    operation_tokens: np.ndarray,
+    emitted: np.ndarray,
+    action_ports: tuple[int, ...],
+    argument_ports: tuple[int, ...],
+    entity_reference_slots: np.ndarray | None = None,
+    entity_reference_entity_ids: np.ndarray | None = None,
+) -> tuple[SubjectVMActionCandidateBatch | None, SubjectVMCandidateRouteAccounting]:
+    """Derive one candidate per emitted row from pure token structure.
+
+    Action identity requires exactly-one positive action port; the argument
+    group requires exactly-one positive port or all-zero (no arguments).
+    Multi-positive rows are dropped and counted; nothing is ever ranked.
+    """
+
+    accounting = SubjectVMCandidateRouteAccounting()
+    tokens = np.asarray(operation_tokens, dtype=np.float32)
+    emitted_mask = np.asarray(emitted, dtype=bool)
+    if tokens.ndim != 2:
+        raise ValueError("candidate route operation tokens must be two-dimensional")
+    if emitted_mask.shape != (tokens.shape[0],):
+        raise ValueError("candidate route emitted mask must align with rows")
+    if len(tuple(action_ports)) != SUBJECT_VM_CANDIDATE_ROUTE_ACTION_PORT_COUNT:
+        raise ValueError("candidate route requires exactly eight action token ports")
+    if len(tuple(argument_ports)) == 0:
+        raise ValueError("candidate route requires a non-empty argument port group")
+    width = tokens.shape[1]
+    for port in (*action_ports, *argument_ports):
+        if not 0 <= int(port) < width:
+            raise ValueError("candidate route port outside token width")
+
+    action_ports_arr = np.asarray(action_ports, dtype=np.int32)
+    argument_ports_arr = np.asarray(argument_ports, dtype=np.int32)
+    rows_out: list[int] = []
+    actions_out: list[int] = []
+    args_out: list[list[int]] = []
+    slots_out: list[int] = []
+    entities_out: list[int] = []
+    ordinals_out: list[int] = []
+
+    for index in range(tokens.shape[0]):
+        accounting.rows_seen += 1
+        if not bool(emitted_mask[index]):
+            continue
+        row_tokens = tokens[index]
+        positive_actions = np.flatnonzero(row_tokens[action_ports_arr] > 0.0)
+        positive_args = np.flatnonzero(row_tokens[argument_ports_arr] > 0.0)
+        if positive_actions.size == 0:
+            accounting.silent_rows += 1
+            continue
+        if positive_actions.size > 1:
+            accounting.ambiguous_action_rows += 1
+            continue
+        if positive_args.size > 1:
+            accounting.ambiguous_argument_rows += 1
+            continue
+        rows_out.append(index)
+        actions_out.append(int(positive_actions[0]))
+        args_out.append(
+            [int(argument_ports_arr[positive_args[0]])] if positive_args.size == 1 else [-1]
+        )
+        if entity_reference_slots is not None:
+            slots_out.append(int(entity_reference_slots[index]))
+        else:
+            slots_out.append(-1)
+        if entity_reference_entity_ids is not None:
+            entities_out.append(int(entity_reference_entity_ids[index]))
+        else:
+            entities_out.append(0)
+        accounting.emitted_candidates += 1
+
+    if not rows_out:
+        return None, accounting
+
+    max_args = max(len(a) for a in args_out)
+    padded = np.full((len(rows_out), max_args), -1, dtype=np.int16)
+    for i, a in enumerate(args_out):
+        padded[i, : len(a)] = a
+    batch = SubjectVMActionCandidateBatch(
+        schema=SUBJECT_VM_ACTION_CANDIDATE_SCHEMA,
+        rows=np.asarray(rows_out, dtype=np.int32),
+        action_ids=np.asarray(actions_out, dtype=np.int16),
+        entity_reference_slots=np.asarray(slots_out, dtype=np.int16),
+        argument_coordinates=padded,
+        cognition_ordinals=np.ones(len(rows_out), dtype=np.int32),
+    ).normalized()
+    return batch, accounting
+
+
 __all__ = [
+    "SUBJECT_VM_CANDIDATE_ROUTE_ACTION_PORT_COUNT",
+    "SubjectVMCandidateRouteAccounting",
+    "derive_action_candidates",
     "SUBJECT_VM_ACTION_CANDIDATE_SCHEMA",
     "SubjectVMActionCandidateBatch",
     "SubjectVMCandidateResidualBatch",

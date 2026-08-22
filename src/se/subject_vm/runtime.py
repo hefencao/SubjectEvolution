@@ -31,8 +31,10 @@ from .action_candidate import (
     SUBJECT_VM_ACTION_CANDIDATE_SCHEMA,
     SubjectVMActionCandidateBatch,
     SubjectVMCandidateResidualBatch,
+    derive_action_candidates,
     evaluate_action_candidates,
 )
+from .config import subject_vm_candidate_route_enabled
 from .entity_relation_working_set import (
     SubjectVMEntityRelationWorkingSetOwner,
     SubjectVMEntityRelationWorkingSetView,
@@ -618,6 +620,8 @@ class SubjectVMRuntime:
         self.entity_relation_working_set_owner = entity_relation_working_set_owner
         self.restore_mode = str(restore_mode)
         self._staged_candidate_residuals: SubjectVMCandidateResidualBatch | None = None
+        self.last_emitted_action_candidates: SubjectVMActionCandidateBatch | None = None
+        self.last_candidate_route_accounting = None
         self.activation_accounting = (
             activation_accounting or SubjectVMActivationAccounting()
         )
@@ -1836,6 +1840,32 @@ class SubjectVMRuntime:
                     ),
                 )
                 result = replace(result, emitted_cognition_operation=operation)
+        if subject_vm_candidate_route_enabled(self.cfg.activation):
+            operation = result.emitted_cognition_operation
+            if operation is not None:
+                bound_slots = (
+                    None
+                    if working_set_view is None or result.emitted_cognition_operation is None
+                    else np.asarray(operation.entity_reference_slots, dtype=np.int16)
+                )
+                bound_ids = (
+                    None
+                    if working_set_view is None or result.emitted_cognition_operation is None
+                    else np.asarray(operation.entity_reference_entity_ids, dtype=np.uint64)
+                )
+                batch, accounting = derive_action_candidates(
+                    operation_tokens=np.asarray(operation.operation_tokens, dtype=np.float32),
+                    emitted=np.asarray(operation.emitted, dtype=bool),
+                    action_ports=tuple(self.cfg.activation.candidate_action_token_ports),
+                    argument_ports=tuple(self.cfg.activation.candidate_argument_token_ports),
+                    entity_reference_slots=bound_slots,
+                    entity_reference_entity_ids=bound_ids,
+                )
+                self.last_candidate_route_accounting = accounting
+                self.last_emitted_action_candidates = batch
+            else:
+                self.last_candidate_route_accounting = None
+                self.last_emitted_action_candidates = None
         self.activation_accounting.record(result)
         self.last_emitted_cognition_operation = result.emitted_cognition_operation
         self.last_emitted_thought_event_recall_request = result.emitted_recall_request

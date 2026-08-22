@@ -1,6 +1,6 @@
 # SubjectEvolution 当前项目状态
 
-版本：**0.206.0**
+版本：**0.207.0**
 
 当前状态的机器入口是 `state/governance_manifest.json` 及 capability / experiment / hypothesis / decision / evidence 五个 registry；本页只保留当前能力边界、活动任务与下一合法动作。冻结数字与历史叙事只查 `docs/results/`，长期规则只查 manifest 指向的 `docs/alignment/` owner。
 
@@ -116,7 +116,8 @@ SubjectEvolution
 │   ├── [DONE] SUBJECT-NN-R1 ordered operation carrier / fixed-budget scheduler
 │   ├── [DONE] SUBJECT-NN-R2 bounded entity/relation working set / neutral ingress
 │   ├── [DONE] SUBJECT-NN-E1 read-only emission observer (v0.206.0, 4/4 supported)
-│   ├── [ADMITTED] SUBJECT-NN-E2 candidate production route (design frozen, implementation pending)
+│   ├── [ADMITTED] SUBJECT-NN-E2 candidate production route
+│   │   └── [DONE] v0.207.0 组件实现：三组结构端口 exactly-one 解析 + fail-closed 计数 + 只读 last_emitted_action_candidates（bounded FULL 通过）
 │   ├── [ADMITTED] R3 pre-mask candidate / feasibility residual
 │   │   └── [DONE] v0.204.0 组件实现：candidate ABI + evaluate_action_candidates + gated residual ingress + 6 项 mechanism tests（bounded FULL 55/55 通过）
 │   ├── [HOLD] PRED-OA0 objective assessor preregistration

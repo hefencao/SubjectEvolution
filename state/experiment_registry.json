@@ -3079,7 +3079,7 @@
     },
     {
       "id": "SUBJECT-NN-E2",
-      "status": "ADMITTED_DESIGN_FROZEN_IMPLEMENTATION_PENDING",
+      "status": "COMPLETE_COMPONENT_SUPPORTED",
       "evidence_class": "ENGINEERING_COMPONENT",
       "source_doc": "docs/迭代/v0.206_E2_candidate_emission_route.md",
       "purpose": "Default-off production route that derives SubjectVMActionCandidateBatch fields (Action identity via exactly-one action token ports, bounded argument coordinates via exactly-one-or-zero ports, entity references reused from R2 exact-one binding) directly from graph output structure, exposed read-only without policy contact or learning.",
@@ -3118,7 +3118,8 @@
       "stop_first_enforced": true,
       "formal_evidence": false,
       "next_experiment_ids": [],
-      "interpretation": "E2 admission freezes only the production-route contract; emission-local credit carriers, learning and selection remain separately admittable slices."
+      "interpretation": "E2 admission freezes only the production-route contract; emission-local credit carriers, learning and selection remain separately admittable slices.",
+      "result_summary": "v0.207.0 delivered the default-off route with 5 deterministic mechanism tests (three port groups, fail-closed counters, disabled equivalence via runtime smoke) and focused regressions for R1/R2/R3/E1 all green; impact-required bounded FULL completed relative to the E2-admission baseline."
     }
   ]
 }

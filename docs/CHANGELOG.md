@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.207.0 — SUBJECT-NN-E2 candidate production route
+
+- 新增 default-off graph→candidate 生产 route：`candidate_action_token_ports`(8) / `candidate_argument_token_ports` / 复用 R2 entity refs；exactly-one-or-zero 解析，多正 fail-closed 计数（ambiguous/silent），产出只读 `last_emitted_action_candidates` 与 route accounting。
+- 零 policy/学习/credit 接触；disabled 时 R1/R2/R3 trace 逐字节不变；deterministic mechanism tests 5 项覆盖三组端口解析、fail-closed 与 disabled 等价。
+
 ## v0.206.0 — SUBJECT-NN-E1 read-only emission observer
 
 - 新增 study-only 观察者实验 `SUBJECT-NN-E1`：确定性 founder 布线 fixture 上统计 token 坐标与客观 residual 符号的联合分离（Cohen's d ≥0.25），tick 级标签置换零分布 + 角色集分离 + 快照哈希隔离四门；4/4 fresh seeds 支持，独立 raw-only 复评一致。
