@@ -33,8 +33,8 @@
   "active_task": {
     "id": "SUBJECT-NN-R5-STAGE-B",
     "type": "EXPERIMENT",
-    "status": "DEVELOPMENT_GATES_G1_G5_SUPPORTED_PENDING_TARGET_FREEZE",
-    "purpose": "Stage-b development panel complete: all gates G1-G5 supported on every development seed across the deep-chain and G5M fixtures; independent raw-only assessor agrees. Next legal step is canonical target freeze authorizing fresh formal seeds for G6."
+    "status": "FORMAL_READY_TARGET_FROZEN",
+    "purpose": "Stage-b canonical target frozen (sha256 2dcd29016b87...); fresh formal seeds 77201..77204 authorized under the frozen runbook for G6 (independent raw-only assessor on fresh seeds). Development panel remains the supported evidence base."
   },
   "active_experiment_id": "SUBJECT-NN-R5-STAGE-B",
   "next_experiment_ids": [],
@@ -145,7 +145,8 @@
     "DEC-SUBJECT-NN-G3R-IDENTITY-REJECTION-COMPONENT",
     "DEC-SUBJECT-NN-R5-STAGE-B-G3R-RECOVERY-ITERATION",
     "DEC-SUBJECT-NN-G5M-FIXTURE-ADMISSION",
-    "DEC-SUBJECT-NN-G5M-FIXTURE-COMPONENT"
+    "DEC-SUBJECT-NN-G5M-FIXTURE-COMPONENT",
+    "DEC-SUBJECT-NN-R5-STAGE-B-TARGET-FREEZE"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

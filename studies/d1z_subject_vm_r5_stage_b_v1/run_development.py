@@ -657,10 +657,11 @@ def run_seed(seed: int) -> dict:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--output-root", required=True)
+    parser.add_argument("--seeds", type=int, nargs="+", default=[77101, 77102, 77103, 77104])
     args = parser.parse_args()
     out = Path(args.output_root)
     out.mkdir(parents=True, exist_ok=True)
-    seeds = [77101, 77102, 77103, 77104]
+    seeds = [int(seed) for seed in args.seeds]
     records = [run_seed(seed) for seed in seeds]
     for record in records:
         path = out / f"seed_{record['seed']}.json"

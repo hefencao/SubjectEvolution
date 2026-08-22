@@ -1789,6 +1789,17 @@
       ],
       "source_doc": "docs/迭代/v0.219_G5M_recall_content_fixture.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-R5-STAGE-B-TARGET-FREEZE",
+      "status": "TARGET_FROZEN_FORMAL_AUTHORIZED",
+      "decision": "Freeze the stage-b canonical target (studies/d1z_subject_vm_r5_stage_b_v1/target.json, canonical sha256 2dcd29016b8785a8a0283b9a24c95b1f5e691d8063db8889d050c62e95902d4e): preregistered gates G1-G6 verbatim from docs/迭代/v0.214_R5_stage_b_压缩资格面板.md plus the G5M memory-cut criterion from docs/迭代/v0.219_G5M_recall_content_fixture.md; development seeds 77101..77104 recorded with all gate directions supported 4/4 by the runner and the independent raw-only assessor; fresh formal seeds 77201..77204 are now authorized under the frozen runbook. Gates, seeds and thresholds may not be modified after result recovery.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R5-STAGE-B-DEVELOPMENT",
+        "EVID-SUBJECT-NN-G5M-DEVELOPMENT"
+      ],
+      "source_doc": "docs/迭代/v0.214_R5_stage_b_压缩资格面板.md",
+      "next_experiment_ids": []
     }
   ]
 }

@@ -3364,7 +3364,7 @@
     },
     {
       "id": "SUBJECT-NN-R5-STAGE-B",
-      "status": "DEVELOPMENT_GATES_G1_G5_SUPPORTED_PENDING_TARGET_FREEZE",
+      "status": "FORMAL_READY",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.214_R5_stage_b_压缩资格面板.md",
       "purpose": "Deep-chain compression qualification panel: intact vs credit-cut/memory-cut/relation-permutation/B-reversal arms over preregistered episode budget, with six gates G1-G6 (learning occurred, ordinal reduction >=30% with non-degrading held-out outcome, B-reversal recovery, permutation/novel-entity preservation, directional selective damages, independent assessor).",
@@ -3408,7 +3408,9 @@
       ],
       "next_experiment_ids": [],
       "result_summary": "Stage-b development panel COMPLETE across both fixtures: (a) deep-chain fixture with identity-conditioned recovery — G1 learning occurred, G2 held-out probe ordinal 1 < baseline 2, G3 reversal switches to the now-viable candidate, G4 permutation preserved, G5 credit-cut direction supported; (b) G5M recall-content fixture (v0.219 contract) — the world instance's viable partner is exposed once through an ordinary perception ObjectiveEvent whose graph-produced tokens persist only in the arena; settlements never re-enter (pending metadata discarded before feedback-only commit); a single legacy recall-ingress reader drives both intent emitters through opposite-signed edges. 4/4 deterministic seeds: intact and credit-cut complete 12/12 one-step episodes, memory-cut completes 0/12 (retention truncation leaves the selector at fail-closed silence). All gates G1-G5 supported on every development seed; independent raw-only assessor agrees.",
-      "interpretation": "Development phase complete. Next legal step is canonical target freeze for the formal panel (G6 fresh seeds) under the frozen v0.214 gate table; fresh formal seeds remain unauthorized until that freeze commit."
+      "interpretation": "Development phase complete. Next legal step is canonical target freeze for the formal panel (G6 fresh seeds) under the frozen v0.214 gate table; fresh formal seeds remain unauthorized until that freeze commit.",
+      "target_path": "studies/d1z_subject_vm_r5_stage_b_v1/target.json",
+      "target_identity": "2dcd29016b8785a8a0283b9a24c95b1f5e691d8063db8889d050c62e95902d4e"
     },
     {
       "id": "SUBJECT-NN-G3R",

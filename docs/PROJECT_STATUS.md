@@ -7,10 +7,8 @@
 ## 1. 当前活动任务
 
 - active experiment：`SUBJECT-NN-R5-STAGE-B`。
-- machine status：`DEVELOPMENT_GATES_G1_G5_SUPPORTED_PENDING_TARGET_FREEZE`。
-- **stage-b 开发面板全部完成**（4/4 seeds，runner 与独立 assessor 一致）：
-  - 深链 fixture：G1 学习发生；G2 probe ordinal 1 < 基线；G3 reversal 后切换可行候选执行；G4 置换保持；G5-credit 方向成立；
-  - G5M recall fixture（v0.219）：可行身份一次性经感知事件入 arena、结算不回写 arena、单步预算、legacy 单路 recall 驱动双向发射器——intact/credit-cut 48/48 完成，memory-cut 0/48（retention 截断→fail-closed 沉默）。
+- machine status：`FORMAL_READY_TARGET_FROZEN`。
+- stage-b 开发面板全部完成（G1–G5 全门 4/4 seeds，runner 与独立 assessor 一致）；canonical target 已冻结（sha256 `2dcd2901…`，gates G1–G6 + G5M 判据 + fixture pins），**fresh formal seeds `77201..77204` 已授权**（runbook：`studies/d1z_subject_vm_r5_stage_b_v1/LOCAL_RUN_COMMANDS.md`）。
 - Git work type：`[EVOLVE-SUBJECT]`。
 - `PRED-OA0` 保持 `HOLD_USER_REPRIORITIZED`：pre-freeze diagnostic 保留，canonical target 未冻结，fresh `74501..74508` 继续禁止。
 
@@ -86,9 +84,9 @@ R1 关闭 carrier/order 子项，R2 关闭 current partner fact 与 bounded neut
 
 ## 4. 下一合法动作
 
-**stage-b 开发面板已全部完成（G1–G5 全门 4/4 seeds）**。当前开放问题按序：
+**stage-b canonical target 已冻结（`DEC-SUBJECT-NN-R5-STAGE-B-TARGET-FREEZE`），fresh formal seeds `77201..77204` 已授权**。当前开放问题按序：
 
-1. **canonical target freeze**：按 v0.214 冻结 gate 表冻结 stage-b canonical target，随后授权 fresh formal seeds 执行 G6（独立 assessor 于 fresh seeds 复核全部门）；
+1. **formal 面板执行（G6）**：按冻结 runbook 在项目外 result root 运行 `--seeds 77201 77202 77203 77204`，独立 raw-only assessor 复核；结果回收后 gates/seeds/thresholds 不得改动；
 2. **emission-learning 学习策略**：E 线载体已就位，何时/如何给分的学习策略仍需独立准入提案；
 3. `SUBSTRATE-01` 保持关闭：`node_state_width>1` 属冻结遗留声明容量，多坐标执行留待独立准入切片。
 

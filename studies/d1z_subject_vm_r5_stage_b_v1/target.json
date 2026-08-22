@@ -1,0 +1,85 @@
+{
+  "schema": "se-subject-vm-r5-stage-b-target-v1",
+  "stage": "SUBJECT-NN-R5-STAGE-B",
+  "evidence_class": "DEVELOPMENT",
+  "source_contracts": [
+    "docs/迭代/v0.213_R5_trajectory_credit与深链压缩.md",
+    "docs/迭代/v0.214_R5_stage_b_压缩资格面板.md",
+    "docs/迭代/v0.217_G3R_identity_tagged_rejection_ingress.md",
+    "docs/迭代/v0.219_G5M_recall_content_fixture.md"
+  ],
+  "development_seeds": [
+    77101,
+    77102,
+    77103,
+    77104
+  ],
+  "fresh_formal_seeds": [
+    77201,
+    77202,
+    77203,
+    77204
+  ],
+  "required_sources": 4,
+  "arms": [
+    "intact",
+    "credit-cut",
+    "memory-cut",
+    "relation-permutation",
+    "B-reversal"
+  ],
+  "preregistered_gates": {
+    "G1_learning_occurred": "intact arm 训练后 emission 载体 plasticity consumed_units > 0 且 learned delta 支持集 ⊆ E3 净支持集；全部执行候选的结算事件与发射载体精确绑定",
+    "G2_ordinal_reduction": "held-out 任务 executed cognition ordinals 相对训练前基线下降且完成 equal-or-better",
+    "G3_B_reversal_recovery": "翻转可行身份后恢复深求解或切换候选（非固定 B）——经 G3R 身份条件证据实现为切换到当前可行候选并执行",
+    "G4_permutation_preserved": "entity/relation permutation 与角色互换下功能映射保持",
+    "G5_credit_cut_direction": "credit-cut 仅移除 E4 二元写入即不得压缩（漂移在 episode 预算内不过阈值），方向预注册",
+    "G5_memory_cut_direction": "G5M 块：intact 与 credit-cut 完成 G5M_EPISODES 全部单步 episode，memory-cut 完成数为零（retention 截断使选择器 fail-closed 沉默），方向预注册",
+    "G6_independent_assessor": "独立 raw-only assessor 于 fresh seeds 复核全部门"
+  },
+  "fixture_pins": {
+    "deep_chain": {
+      "episodes": 12,
+      "heldout_probe_episode": "EPISODES+1",
+      "B_reversal_onset": "episode index >= EPISODES//2（供给角色互换）",
+      "relation_permutation": "起点即交换两 partner 的 objective supply 角色",
+      "credit_cut_semantics": "仅跳过 E4 apply 写入（零写）；E5 staging/consumption 保持启用",
+      "demand": 0.5,
+      "supply_A_insufficient": 0.15,
+      "supply_B_viable": 0.9,
+      "execution_gain": 1.0,
+      "observation_noise_std": 0.005,
+      "eligibility": {
+        "decay": 0.9,
+        "clip": 8.0,
+        "max_age_ticks": 32
+      },
+      "plasticity": {
+        "step_scale": 0.15,
+        "modulation_clip": 1.0,
+        "node_bias_delta_clip": 0.5,
+        "edge_forward_gate_delta_clip": 0.5,
+        "node_bias_bound": 2.0,
+        "edge_forward_gate_bound": 4.0,
+        "max_l1_delta_per_tick": 16.0,
+        "modulation_readout_schema": "graph-owned-modulation-readout-v1"
+      },
+      "candidate_residual_ingress_schema": "pre-mask-action-candidate-residual-ingress-v2"
+    },
+    "g5m_block": {
+      "episodes": 12,
+      "single_cognition_step_per_episode": true,
+      "exposure": "tick=1 一次普通感知 ObjectiveEvent，token 坐标 19 由图自身激活产生（objective input port 0 = ±0.90 世界可行性测量）；结算事件永不回写 arena（pending metadata 先行 discard，feedback-only commit）",
+      "decision_inputs": "全零（无任何新鲜客观输入；arena 为唯一事实源）",
+      "decision_ticks": "episode*5+2（memory-cut retention=1 时必然已过期）",
+      "selector_thresholds": "intent A 在召回值 > +0.30 发射；intent B 在 < −0.30 发射；无选择则 fail-closed 沉默",
+      "world_regime": "seed 奇数 → A 可行；偶数 → B 可行",
+      "memory_cut_retention_ticks": 1
+    }
+  },
+  "runner": "studies/d1z_subject_vm_r5_stage_b_v1/run_development.py",
+  "independent_assessor": "studies/d1z_subject_vm_r5_stage_b_v1/independent_assessment.py",
+  "formal_runbook": "studies/d1z_subject_vm_r5_stage_b_v1/LOCAL_RUN_COMMANDS.md",
+  "fresh_formal_seeds_unauthorized_until_target_freeze": true,
+  "canonical_sha256": "2dcd29016b8785a8a0283b9a24c95b1f5e691d8063db8889d050c62e95902d4e"
+}
