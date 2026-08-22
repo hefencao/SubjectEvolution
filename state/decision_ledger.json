@@ -1768,6 +1768,16 @@
       ],
       "source_doc": "docs/迭代/v0.214_R5_stage_b_压缩资格面板.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-G5M-FIXTURE-ADMISSION",
+      "status": "ADMITTED_BOUNDARY_ACTIVE",
+      "decision": "Admit the SUBJECT-NN-G5M slice under docs/迭代/v0.219_G5M_recall_content_fixture.md: a study-local fixture contract in which the world-instance's viable partner is exposed exactly once at training start via an ordinary perception ObjectiveEvent whose graph-produced tokens persist only in the arena; the emission selector consumes it through existing legacy latest-prior recall plus single-coordinate node_recall_port ingress; episodes allow one cognition step so held-out completion fails deterministically on seeds where the no-memory default order mismatches the world instance. Memory-cut stays retention_ticks=1; no subject path may bypass the arena; no new shared-runtime mechanism, storage or learning surface; TOPO-T0 stays hard-blocked. Implementation and panel re-run are separate engineering units; formal seeds stay unauthorized until canonical target freeze.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R5-STAGE-B-DEVELOPMENT"
+      ],
+      "source_doc": "docs/迭代/v0.219_G5M_recall_content_fixture.md",
+      "next_experiment_ids": []
     }
   ]
 }

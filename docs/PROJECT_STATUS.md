@@ -87,8 +87,8 @@ R1 关闭 carrier/order 子项，R2 关闭 current partner fact 与 bounded neut
 
 R5 stage-b sim-level loop 已交付（v0.215.0，`DEC-SUBJECT-NN-R5-STAGE-B-SIMLOOP-COMPONENT`），开发面板诚实部分：G1/G2/G4/G5-credit 支持，G3/G5-memory 未证明。当前开放问题按序：
 
-1. **G5-memory fixture 合同准入**：G3 恢复已关闭（`DEC-SUBJECT-NN-R5-STAGE-B-G3R-RECOVERY-ITERATION`）；唯一剩余开发缺口是 memory-cut 选择性损害——需先准入一个 recall-content 真实参与求解路线的 fixture 合同；
-2. **canonical target freeze**：G5-memory 切片关闭或显式降级后，冻结 stage-b canonical target 并授权 fresh formal seeds（G6）；
+1. **G5-memory fixture 已准入**（`DEC-SUBJECT-NN-G5M-FIXTURE-ADMISSION`，v0.219 合同）：可行身份仅在训练起点经一条普通感知 ObjectiveEvent 暴露一次、仅存于 arena；selector 经 legacy recall + 单坐标 ingress 消费；episode 单步预算使 memory-cut 的 held-out 完成失败成为确定性判据。**下一步：实现 fixture + 面板重跑，然后 canonical target freeze（G6 fresh formal seeds）**；
+2. **canonical target freeze**：G5M 实现关闭 G5-memory 后，冻结 stage-b canonical target 并授权 fresh formal seeds（G6）；
 3. **emission-learning 学习策略**：E 线载体已就位，何时/如何给分的学习策略仍需独立准入提案；
 4. `SUBSTRATE-01` 保持关闭：`node_state_width>1` 属冻结遗留声明容量，多坐标执行留待独立准入切片。
 
@@ -134,6 +134,7 @@ SubjectEvolution
 │   │   ├── [ADMITTED] v0.217 G3R identity-tagged rejection ingress（v2 face 合同）
 │   │   ├── [DONE] v0.218.0 G3R 组件实现：v2 拒识面 + 自产 action one-hot + 三态宽度核算（7 项 mechanism tests；focused 回归全绿）
 │   │   └── [G3 CLOSED / DEV] 身份条件恢复接线：4/4 seeds G1/G2/G3/G4/G5-credit 支持——reversal 后切换到可行候选并执行；仅 G5-memory 待 recall-content fixture 合同
+│   ├── [ADMITTED] SUBJECT-NN-G5M recall-content fixture（v0.219：可行身份一次性入 arena、单步预算、memory-cut 方向确定性化；实现待做）
 │   ├── [HOLD] PRED-OA0 objective assessor preregistration
 │   └── [BLOCKED] TOPO-T0
 ├── [ENGINEERING] state-first governance / bounded FULL impact guard retained

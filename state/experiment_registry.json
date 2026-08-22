@@ -3449,6 +3449,46 @@
       "next_experiment_ids": [],
       "interpretation": "Admission freezes only the mechanism-face contract and its acceptance tests; G3 recovery wiring inside the frozen v0.214 panel remains a separate iteration and must not alter gates, seeds or thresholds.",
       "result_summary": "v0.218.0 delivered the default-off pre-mask-action-candidate-residual-ingress-v2 face: the four rejection-fact coordinates are followed by an 8-coordinate one-hot of the staged batch's own action_ids (self-provenance; empty rows all-zero; clip never applied to the identity block); segment width accounting is exact across disabled/v1/v2 (0/4/12) and feedback event width follows; ingress validation now mirrors sibling faces (enabled requires clip in (0,1e6], disabled requires exact defaults). 7 deterministic mechanism tests pass; focused regressions R3/E2/E3/E4/E5/R5-a/R5-loop/deep-chain/FBI1 all green (51 passed)."
+    },
+    {
+      "id": "SUBJECT-NN-G5M",
+      "status": "ADMITTED_DESIGN_FROZEN_IMPLEMENTATION_PENDING",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.219_G5M_recall_content_fixture.md",
+      "purpose": "Close the last stage-b development gap: make the solving route genuinely consume recalled evidence so the frozen G5 memory-cut direction (held-out completion failure) becomes measurable.",
+      "stop_conditions": [
+        "Stop if the viable-partner identity has any subject path bypassing the arena (observation arrays, evaluation parameters, assessor backflow).",
+        "Stop if shared-runtime machinery beyond the existing recall ingress/RBW0 coordinate read is required.",
+        "Stop if the memory-cut direction cannot be stated as a deterministic per-seed completion criterion.",
+        "Stop if frozen v0.214 gate values, development seeds or arm definitions must change."
+      ],
+      "support_conditions": [
+        "Intact completes held-out in one cognition step after training; credit-cut and memory-cut each break it with preregistered directions (three arms pairwise separated).",
+        "Memory-cut completion failure holds on every development seed and is strictly attributable to arena evidence loss (retention toggle reproduces/removes it).",
+        "Relation-permutation and B-reversal keep their v0.214 directions under the new fixture.",
+        "Independent raw-only assessor reproduces all gates from raw records.",
+        "Focused regressions (G3R/E-line/R5 loop) stay green; no src change means no version advance."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNR0-B-OWNER",
+        "HYP-SUBNNR0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "study-local fixture contract: one-shot world-state exposure via an ordinary perception ObjectiveEvent whose graph-produced tokens persist only in the arena, consumed by the emission selector through existing legacy recall + single-coordinate node_recall_port ingress; no shared runtime surface",
+      "mechanism_admission": {
+        "mechanism_kind": "none-study-fixture",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-R5-STAGE-B-DEVELOPMENT"
+        ],
+        "existing_mechanisms_inadequate_reason": "All objective facts needed for solving are supplied per episode by harness observation arrays, so the arena holds nothing that is lost by retention truncation and memory-cut cannot produce any behavioral difference."
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R5-STAGE-B-DEVELOPMENT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "next_experiment_ids": [],
+      "interpretation": "Admission freezes the fixture contract only; implementation and panel re-run are the next engineering units. Formal seeds stay unauthorized until canonical target freeze."
     }
   ]
 }
