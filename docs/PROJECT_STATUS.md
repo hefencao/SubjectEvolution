@@ -87,7 +87,7 @@ R1 关闭 carrier/order 子项，R2 关闭 current partner fact 与 bounded neut
 
 R5 stage-b sim-level loop 已交付（v0.215.0，`DEC-SUBJECT-NN-R5-STAGE-B-SIMLOOP-COMPONENT`），开发面板诚实部分：G1/G2/G4/G5-credit 支持，G3/G5-memory 未证明。当前开放问题按序：
 
-1. **G3 恢复切片准入**：源审查已冻结（`DEC-SUBJECT-NN-G3-RECOVERY-SOURCE-REVIEW`，v0.216）——拒识事实无身份、学习增量无遗忘面、成功反馈永续为主因；三个最小切片候选（identity-tagged rejection ingress / bounded forgetting face / freshness-bounded feedback）均需先按新机制门准入再实现；
+1. **G3 恢复切片**：源审查已冻结（`DEC-SUBJECT-NN-G3-RECOVERY-SOURCE-REVIEW`，v0.216）；其中最小候选 **identity-tagged rejection ingress 已准入**（`DEC-SUBJECT-NN-G3R-IDENTITY-REJECTION-ADMISSION`，v0.217 合同）：default-off `pre-mask-action-candidate-residual-ingress-v2`，在四拒识坐标后追加 staged batch 自身 `action_ids` 的 8 坐标 one-hot（自产 provenance，非 correctness label）；v1/disabled 字节不变、无 storage/学习面变化。**下一步：按合同实现 + 确定性机制测试，再在 v0.214 冻结面板内做 G3 恢复接线迭代（不改 gates/seeds/thresholds）**；
 2. **memory-dependent solving 切片**：G5-memory 要求求解路线真实消费 recalled evidence；需先准入一个 recall-content 参与决策的 fixture 合同；
 3. **canonical target freeze**：上述两切片关闭或显式降级后，才允许冻结 stage-b canonical target 并授权 fresh formal seeds；
 4. **emission-learning 学习策略**：E 线载体已就位，何时/如何给分的学习策略仍需独立准入提案；
@@ -130,7 +130,9 @@ SubjectEvolution
 │   │   └── [SUBSLICE 1 DONE] v0.211.0 visited set / arena 实体标签 / 有序多证据选择；子切片 1/2/3 已交付（v0.211–v0.213）；R4 组件面完成 ✅
 │   ├── [ADMITTED] SUBJECT-NN-R5 trajectory credit / 深链压缩
 │   │   ├── [STAGE A DONE] v0.214.0 轨迹记录组件（carrier 键/指纹/端口/残差补录；bounded FULL 通过）
-│   │   └── [STAGE B DEV PARTIAL] v0.215.0 sim-level credit-consumption loop：G1/G2/G4/G5-credit 4/4 seeds 支持；G3/G5-memory 未证明（机制面边界，诚实记录）；formal 待 target freeze
+│   │   ├── [STAGE B DEV PARTIAL] v0.215.0 sim-level credit-consumption loop：G1/G2/G4/G5-credit 4/4 seeds 支持；G3/G5-memory 未证明（机制面边界，诚实记录）；formal 待 target freeze
+│   │   ├── [REVIEW] v0.216 G3 源审查：B/owner 主因（无身份通道/无遗忘面/反馈永续），三个恢复切片候选冻结
+│   │   └── [ADMITTED] v0.217 G3R identity-tagged rejection ingress（v2 face：拒识事实 + 自产 action one-hot；实现待做）
 │   ├── [HOLD] PRED-OA0 objective assessor preregistration
 │   └── [BLOCKED] TOPO-T0
 ├── [ENGINEERING] state-first governance / bounded FULL impact guard retained

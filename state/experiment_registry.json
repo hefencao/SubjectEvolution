@@ -3069,13 +3069,17 @@
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "development_seeds": [76101, 76102, 76103, 76104],
+      "development_seeds": [
+        76101,
+        76102,
+        76103,
+        76104
+      ],
       "runbook": "studies/d1z_subject_vm_emission_observer_e1_v1/LOCAL_RUN_COMMANDS.md",
       "target_path": "studies/d1z_subject_vm_emission_observer_e1_v1/target.json",
       "target_identity": "65eaafbc5d0ec6fb5baa6ab7f1a123e042b74b72a33e2c9132dc3b5994a72351",
       "next_experiment_ids": [],
-      "result_summary": "Fresh seeds 76101..76104: 4/4 supported with independent raw-only recheck 4/4 per gate. Exposed structure is exactly the preregistered role separation (coord0 energy-arm; coord1/2 partner-supply arms); tick-level permutation nulls beaten by >=0.05; snapshot hashes identical. Exposure signal exists at token level; emission-learning implementation remains separately admittable, not auto-authorized.",
-      "next_experiment_ids": []
+      "result_summary": "Fresh seeds 76101..76104: 4/4 supported with independent raw-only recheck 4/4 per gate. Exposed structure is exactly the preregistered role separation (coord0 energy-arm; coord1/2 partner-supply arms); tick-level permutation nulls beaten by >=0.05; snapshot hashes identical. Exposure signal exists at token level; emission-learning implementation remains separately admittable, not auto-authorized."
     },
     {
       "id": "SUBJECT-NN-E2",
@@ -3119,7 +3123,9 @@
       "formal_evidence": false,
       "interpretation": "E2 admission freezes only the production-route contract; emission-local credit carriers, learning and selection remain separately admittable slices.",
       "result_summary": "v0.207.0 delivered the default-off route with 5 deterministic mechanism tests (three port groups, fail-closed counters, disabled equivalence via runtime smoke) and focused regressions for R1/R2/R3/E1 all green; impact-required bounded FULL completed relative to the E2-admission baseline.",
-      "next_experiment_ids": ["SUBJECT-NN-E3"]
+      "next_experiment_ids": [
+        "SUBJECT-NN-E3"
+      ]
     },
     {
       "id": "SUBJECT-NN-E3",
@@ -3160,10 +3166,11 @@
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "next_experiment_ids": [],
+      "next_experiment_ids": [
+        "SUBJECT-NN-E4"
+      ],
       "interpretation": "E3 freezes only the carrier-capture contract; learning policy (when/how much to score) is explicitly out of scope and remains separately admittable.",
-      "result_summary": "v0.208.0 delivered the default-off emission-keyed snapshot capture with exact-binding apply_emission_credit write-back; 6 deterministic mechanism tests passed (key/port capture, exact binding, cut zeros, score clamp, non-crosstalk, misaligned rejection) and focused regressions for E2/R3/E1 stayed green; impact-required bounded FULL completed relative to the E3-admission baseline.",
-      "next_experiment_ids": ["SUBJECT-NN-E4"]
+      "result_summary": "v0.208.0 delivered the default-off emission-keyed snapshot capture with exact-binding apply_emission_credit write-back; 6 deterministic mechanism tests passed (key/port capture, exact binding, cut zeros, score clamp, non-crosstalk, misaligned rejection) and focused regressions for E2/R3/E1 stayed green; impact-required bounded FULL completed relative to the E3-admission baseline."
     },
     {
       "id": "SUBJECT-NN-E4",
@@ -3253,10 +3260,11 @@
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "next_experiment_ids": [],
+      "next_experiment_ids": [
+        "SUBJECT-NN-R4"
+      ],
       "interpretation": "E5 freezes only the consumption-gate contract; emission-improvement measurement belongs to R5/selection panels.",
-      "result_summary": "v0.210.0 delivered the gated consumption route: 4 deterministic mechanism tests (flag gating, support confinement via plasticity-owner masks, carrier-cut exact zeros, one-shot staging) plus focused regressions for E4/E3/E2 all green; impact-required bounded FULL completed relative to the E5-admission baseline.",
-      "next_experiment_ids": ["SUBJECT-NN-R4"]
+      "result_summary": "v0.210.0 delivered the gated consumption route: 4 deterministic mechanism tests (flag gating, support confinement via plasticity-owner masks, carrier-cut exact zeros, one-shot staging) plus focused regressions for E4/E3/E2 all green; impact-required bounded FULL completed relative to the E5-admission baseline."
     },
     {
       "id": "SUBJECT-NN-R4",
@@ -3300,10 +3308,11 @@
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "next_experiment_ids": [],
+      "next_experiment_ids": [
+        "SUBJECT-NN-R5"
+      ],
       "interpretation": "R4 admission freezes the contract above; implementation may deliver sub-slices separately under this boundary. Learning effects remain with later slices.",
-      "result_summary": "Subslice 1 (v0.211.0): visited set / entity tags sidecar / ordered selection (7 tests). Subslice 2 (v0.212.0): sim-level automatic ingestion call site via ingest_selected_event_tags with default-off auto_ingest_selected_provenance (2 tests); identity-only fact-present invariant held. Subslice 3 (v0.213.0): select_multi_evidence_results builds the widened K*token_width block (deterministic, zero-padded) exposed for existing RBW0 node_recall_port consumption; R4 component surface complete.",
-      "next_experiment_ids": ["SUBJECT-NN-R5"]
+      "result_summary": "Subslice 1 (v0.211.0): visited set / entity tags sidecar / ordered selection (7 tests). Subslice 2 (v0.212.0): sim-level automatic ingestion call site via ingest_selected_event_tags with default-off auto_ingest_selected_provenance (2 tests); identity-only fact-present invariant held. Subslice 3 (v0.213.0): select_multi_evidence_results builds the widened K*token_width block (deterministic, zero-padded) exposed for existing RBW0 node_recall_port consumption; R4 component surface complete."
     },
     {
       "id": "SUBJECT-NN-R5",
@@ -3390,10 +3399,54 @@
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "development_seeds": [77101, 77102, 77103, 77104],
+      "development_seeds": [
+        77101,
+        77102,
+        77103,
+        77104
+      ],
       "next_experiment_ids": [],
       "result_summary": "Sim-level loop delivered (v0.215.0): every episode drives real runtime.activate steps; candidates are graph-produced via the E2 structural-port route, evaluated pre-mask (R3), and viable ones execute as ordinary fixture physics whose ObjectiveEvent is committed to the runtime; the settled event reduces to the E4 binary sign-consistency fact, is written into the E3 emission carrier, staged once, and consumed by E5-gated plasticity with learned deltas confined to the captured net support. Across 4/4 development seeds: G1 learning occurred (intact arm consumed_units>0, 13/13 bindings), G2 ordinal reduction held-out probe 1 < baseline 2 after [2,2,2,2,2]->[1x7], G4 role permutation preserved; G5 credit-cut direction supported (credit-cut never compresses and drifts to a no-execution dead zone); G3 B-reversal recovery NOT demonstrated (trained fixed-B shortcut cannot re-suppress B because staged pre-mask residual facts carry no action identity) and G5 memory-cut damage NOT demonstrated (this fixture's solving route is residual-fact-based, so arena-retention cut leaves behavior intact). Panel honestly partial: no compression qualification claim; formal seeds stay unauthorized until canonical target freeze.",
       "interpretation": "G3/G5-memory failures localize to mechanism-base boundaries, not fixture tuning: recovery requires identity-conditioned negative evidence or exploration diversity outside the current ingress faces; memory dependence requires a solving route that actually consumes recalled evidence. Both need separately admitted slices before any formal stage-b panel."
+    },
+    {
+      "id": "SUBJECT-NN-G3R",
+      "status": "ADMITTED_DESIGN_FROZEN_IMPLEMENTATION_PENDING",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "source_doc": "docs/迭代/v0.217_G3R_identity_tagged_rejection_ingress.md",
+      "purpose": "Close the G3 recovery owner gap admitted by DEC-SUBJECT-NN-G3-RECOVERY-SOURCE-REVIEW: extend the staged pre-mask rejection fact face with the subject's own emitted Action identity one-hot (self-provenance), so identity-conditioned unlearning becomes expressible without any harness answer entering the subject path.",
+      "stop_conditions": [
+        "Stop if the identity coordinates have any fill path other than the runtime's own staged candidate action_ids.",
+        "Stop if enabling the v2 schema changes v1/disabled byte semantics or the feedback-width accounting of other schemas.",
+        "Stop if storage/checkpoint arrays or a new learning surface are required.",
+        "Stop if deterministic mechanism tests cannot separate self-produced one-hot from harness injection."
+      ],
+      "support_conditions": [
+        "Config accepts pre-mask-action-candidate-residual-ingress-v2; width function returns exactly 4 (v1) / 0 (disabled) / 12 (v2) for the segment.",
+        "v2 feedback_values appends an action one-hot strictly matching batch action_ids; empty rows are all-zero; clip never applies to the one-hot block.",
+        "Deterministic mechanism tests cover one-hot correctness, empty-row zeros, v1 byte equivalence, disabled equivalence and three-state width accounting.",
+        "Focused regressions (R3/E2/E3/E4/E5/R5 loop) stay green; any shared-runtime delta completes impact-guard bounded FULL."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNR0-B-OWNER",
+        "HYP-SUBNNR0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "default-off extension of the existing staged candidate-residual ingress face with self-provenance action identity coordinates; no storage/checkpoint/learning-surface change",
+      "mechanism_admission": {
+        "mechanism_kind": "route",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-R5-STAGE-B-DEVELOPMENT"
+        ],
+        "existing_mechanisms_inadequate_reason": "The v1 residual ingress segment is identity-free [present, feasible, residual, identity_bound]; settled-event feedback exposes action one-hot only for executed settlements, and infeasible candidates are never executed by the frozen R3 boundary, so rejected-intent identity cannot reach the graph through any existing face."
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R5-STAGE-B-DEVELOPMENT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "next_experiment_ids": [],
+      "interpretation": "Admission freezes only the mechanism-face contract and its acceptance tests; G3 recovery wiring inside the frozen v0.214 panel remains a separate iteration and must not alter gates, seeds or thresholds."
     }
   ]
 }

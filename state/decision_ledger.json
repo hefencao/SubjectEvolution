@@ -1736,6 +1736,16 @@
       ],
       "source_doc": "docs/迭代/v0.216_G3_reversal_recovery_source_review.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-G3R-IDENTITY-REJECTION-ADMISSION",
+      "status": "ADMITTED_BOUNDARY_ACTIVE",
+      "decision": "Admit the SUBJECT-NN-G3R slice under docs/迭代/v0.217_G3R_identity_tagged_rejection_ingress.md: a default-off pre-mask-action-candidate-residual-ingress-v2 face appending the staged batch's own action_ids as an 8-coordinate one-hot after the existing four rejection-fact coordinates (segment width 4->12 when enabled). Identity coordinates are self-provenance of what the subject itself emitted, populated only from runtime-owned staged candidates; they are ordinary fact inputs for graph routing only, never correctness labels, ranking or utility. v1 and disabled paths stay byte-identical; no storage/checkpoint arrays and no new learning surface; TOPO-T0 stays hard-blocked. G3 recovery wiring inside the frozen v0.214 panel is a separate iteration and must not alter gates, seeds or thresholds.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R5-STAGE-B-DEVELOPMENT"
+      ],
+      "source_doc": "docs/迭代/v0.217_G3R_identity_tagged_rejection_ingress.md",
+      "next_experiment_ids": []
     }
   ]
 }
