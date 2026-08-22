@@ -3497,7 +3497,7 @@
     },
     {
       "id": "SUBJECT-NN-E6",
-      "status": "PART_B_DELIVERED_PART_A_PENDING_PRODUCTION_EVALUATION_DESIGN",
+      "status": "PART_B_DELIVERED_PART_A_BLOCKED_PENDING_PARAMETERIZED_INTENT_CONTRACT",
       "evidence_class": "ENGINEERING_COMPONENT",
       "source_doc": "docs/迭代/v0.220_E6_production_credit_scheduling.md",
       "purpose": "Wire the qualified E-line credit transport into the production simulation under a fixed objective schedule: default-off viable-candidate execution seam into the existing intent arbitration plus runtime-owned E4 binding/staging at the settlement seam.",
@@ -3534,7 +3534,7 @@
       "stop_first_enforced": true,
       "formal_evidence": false,
       "next_experiment_ids": [],
-      "interpretation": "Admission freezes the two-part contract only. Whether carrier consumption occurs naturally and whether emission structure moves are development measurements after implementation, not promotion claims.",
+      "interpretation": "Part B delivered (v0.219.0). Part A source review (docs/迭代/v0.221_E6_partA_source_review.md) found the execution seam vacuous for canonical actions (mask already covers them from the same objective source) and undefined for parameterized candidates (production intents have no target-parameter channel). Parameterized intents are a separate world-substrate admission domain adjacent to TOPO-T0; Part B alone carries E6's production value for any future scoring source.",
       "result_summary": "Part B delivered (v0.219.0): default-off emission_credit_binding_enabled executes the existing E4 exact binding at the settlement seam inside commit_objective_events — each settled row joins at most one emitted candidate (residuals cached from the R3 staging call), matched evidence is written once and carriers staged for E5 consumption; zero-delta/ambiguous/non-comparable/missing-context/row-mismatch are only counted in emission_credit_scheduling_accounting. Flag-off keeps every byte unchanged; 6 deterministic mechanism tests pass and focused regressions stay green. Part A (viable-candidate execution seam) remains pending a separate design unit defining production evaluation semantics for objective supply/demand facts."
     }
   ]

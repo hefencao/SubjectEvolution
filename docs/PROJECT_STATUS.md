@@ -89,7 +89,7 @@ R1 关闭 carrier/order 子项，R2 关闭 current partner fact 与 bounded neut
 
 **stage-b 已关闭（`DEC-SUBJECT-NN-R5-STAGE-B-FORMAL`：formal G6 4/4 fresh seeds 全门支持）；CAP 条目已入册；emission-learning 学习策略已准入（v0.220）**。当前开放问题按序：
 
-1. **E6 Part A 待设计**（Part B 已交付，v0.219.0，`DEC-SUBJECT-NN-E6-PRODUCTION-CREDIT-COMPONENT`）：runtime-owned 结算匹配信用调度已 default-off 落地；可行候选执行 seam 需先设计生产评估语义（objective supply/demand 事实来源），作为独立子切片准入；
+1. **E6 Part A 已冻结为不可准入**（`DEC-SUBJECT-NN-E6-PART-A-SOURCE-REVIEW`，v0.221）：canonical Action 的执行 seam 与既有掩码同源冗余；参数化候选无生产 intent 对应物——需 world-substrate 层面的参数化 intent 合同（TOPO-T0 相邻准入域），不设时间表。**开放：连续仿真 development 探针**（观察 Part B 调度在自然结算下是否发生载体消费）；
 2. `SUBSTRATE-01` 保持关闭；`TOPO-T0` 继续 hard-blocked。
 
 ## 5. 当前可复用能力与冻结边界
@@ -138,7 +138,7 @@ SubjectEvolution
 │   └── [STAGE CLOSED ✅] G5M fixture + formal G6：intact/credit-cut 48/48 vs memory-cut 0/48；target freeze 后 fresh seeds 77201..77204 全门 4/4 支持（raw 入 studies/formal/）
 ├── [EVOLVE-SUBJECT] E-line 后续
 │   ├── [DONE] CAP 入册：CAP-SUBJECT-NN-R5-STAGE-B-DEEP-CHAIN-COMPRESSION（fixture-scoped 边界）
-│   └── [ADMITTED→PART B DONE] E6 production credit scheduling：v0.219.0 结算匹配信用调度落地（default-off，6 项 tests）；Part A 待生产评估语义子切片
+│   └── [PART B DONE / A BLOCKED] E6 production credit scheduling：v0.219.0 调度落地；Part A 经 v0.221 审查不可准入（参数化 intent 属 world-substrate 准入域）
 ├── [HOLD] PRED-OA0 objective assessor preregistration
 └── [BLOCKED] TOPO-T0
 ├── [ENGINEERING] state-first governance / bounded FULL impact guard retained

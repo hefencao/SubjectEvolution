@@ -1833,6 +1833,16 @@
       ],
       "source_doc": "docs/迭代/v0.220_E6_production_credit_scheduling.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E6-PART-A-SOURCE-REVIEW",
+      "status": "SOURCE_REVIEW_FROZEN_PART_A_NOT_ADMITTABLE",
+      "decision": "Freeze the E6 Part A source review (docs/迭代/v0.221_E6_partA_source_review.md): a viable-candidate execution seam is redundant for canonical actions because the ordinary feasibility mask derives from the same single objective source, and undefined for parameterized candidates because production intents carry no target-parameter channel. Part A as scoped in v0.220 is therefore not admissible; parameterized intents require a separate world-substrate contract adjacent to TOPO-T0. E6's production value is carried by delivered Part B, which schedules any future scoring source without further runtime change.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-COMPONENT"
+      ],
+      "source_doc": "docs/迭代/v0.221_E6_partA_source_review.md",
+      "next_experiment_ids": []
     }
   ]
 }

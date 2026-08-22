@@ -34,7 +34,7 @@
     "id": "SUBJECT-NN-R5-STAGE-B",
     "type": "EXPERIMENT",
     "status": "COMPLETE_FORMAL_SUPPORTED",
-    "purpose": "Stage-b closed (formal 4/4 fresh seeds); CAP registered; E6 Part B delivered (settlement-matched credit scheduling, default-off). Open: E6 Part A viable-candidate execution seam pending production evaluation-semantics design."
+    "purpose": "Stage-b closed (formal 4/4); CAP registered; E6 Part B delivered. E6 Part A blocked pending a parameterized-intent world-substrate contract (see v0.221 source review). Open: continuous-simulation development probe of natural carrier consumption."
   },
   "active_experiment_id": "SUBJECT-NN-R5-STAGE-B",
   "next_experiment_ids": [],
@@ -149,7 +149,8 @@
     "DEC-SUBJECT-NN-R5-STAGE-B-TARGET-FREEZE",
     "DEC-SUBJECT-NN-R5-STAGE-B-FORMAL",
     "DEC-SUBJECT-NN-E6-PRODUCTION-CREDIT-ADMISSION",
-    "DEC-SUBJECT-NN-E6-PRODUCTION-CREDIT-COMPONENT"
+    "DEC-SUBJECT-NN-E6-PRODUCTION-CREDIT-COMPONENT",
+    "DEC-SUBJECT-NN-E6-PART-A-SOURCE-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
