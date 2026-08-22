@@ -3117,7 +3117,6 @@
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "next_experiment_ids": [],
       "interpretation": "E2 admission freezes only the production-route contract; emission-local credit carriers, learning and selection remain separately admittable slices.",
       "result_summary": "v0.207.0 delivered the default-off route with 5 deterministic mechanism tests (three port groups, fail-closed counters, disabled equivalence via runtime smoke) and focused regressions for R1/R2/R3/E1 all green; impact-required bounded FULL completed relative to the E2-admission baseline.",
       "next_experiment_ids": ["SUBJECT-NN-E3"]
@@ -3162,7 +3161,54 @@
       "stop_first_enforced": true,
       "formal_evidence": false,
       "next_experiment_ids": [],
-      "interpretation": "E3 freezes only the carrier-capture contract; learning policy (when/how much to score) is explicitly out of scope and remains separately admittable."
+      "interpretation": "E3 freezes only the carrier-capture contract; learning policy (when/how much to score) is explicitly out of scope and remains separately admittable.",
+      "result_summary": "v0.208.0 delivered the default-off emission-keyed snapshot capture with exact-binding apply_emission_credit write-back; 6 deterministic mechanism tests passed (key/port capture, exact binding, cut zeros, score clamp, non-crosstalk, misaligned rejection) and focused regressions for E2/R3/E1 stayed green; impact-required bounded FULL completed relative to the E3-admission baseline.",
+      "next_experiment_ids": ["SUBJECT-NN-E4"]
+    },
+    {
+      "id": "SUBJECT-NN-E4",
+      "status": "ADMITTED_DESIGN_FROZEN_IMPLEMENTATION_PENDING",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "source_doc": "docs/迭代/v0.208_E4_settlement_credit_binding.md",
+      "purpose": "Default-off binding route converting a settled ObjectiveEvent of an executed candidate into binary sign-consistency evidence written to exactly one earlier emission carrier via frozen join key (row, target entity id, matched argument coordinate).",
+      "stop_conditions": [
+        "Stop if scores are anything other than the binary sign-consistency fact (+1/-1); continuous reward/utility/fitness scalars are forbidden.",
+        "Stop if the join key leaks across rows, target entities or argument coordinates, or mixes with Shared Recall event keys.",
+        "Stop if any write occurs without an exact key match, or disabled-state R1/E2/E3 traces change.",
+        "Stop if correct-action/target labels, oracle outcomes or observer scoring enter the binding path.",
+        "Stop if binding modifies emission-generation structure immediately (learning-policy overreach)."
+      ],
+      "support_conditions": [
+        "Binding consumes only E3 captured snapshots plus one settled ObjectiveEvent (row, target entity, argument coordinate, signed delta).",
+        "Evidence exists only when the emitted residual sign is comparable to the settled delta sign for the matched coordinate; score is +1/-1 by agreement or contradiction.",
+        "Write goes through apply_emission_credit to exactly one carrier; zero-match settlements count unmatched_settlements and write nothing.",
+        "Deterministic mechanism tests cover match both directions, no-match zero-write, reciprocal recoding flipping evidence with objective sign, and triple cuts (credit/emission/binding) exact zero plus disabled equivalence.",
+        "Focused regressions cover PC0/E2/E3 controls; impact-required bounded FULL passes."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNR0-B-OWNER",
+        "HYP-SUBNNR0-D-SELECTION",
+        "HYP-SUBNNR0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "default-off settlement-to-emission-carrier binding route over existing E3 snapshots and ordinary settlement owner",
+      "mechanism_admission": {
+        "mechanism_kind": "route",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-R3-CANDIDATE-EMISSION-REVIEW"
+        ],
+        "existing_mechanisms_inadequate_reason": "E3 captures and writes carriers but nothing connects later settled outcomes of executed candidates back to the earlier emissions that referenced them; without this transport the carriers can never receive objective evidence."
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R3-CANDIDATE-EMISSION-REVIEW",
+        "EVID-SUBJECT-NN-E1-EMISSION-OBSERVER",
+        "EVID-SUBJECT-NN-E2-CANDIDATE-ROUTE-COMPONENT",
+        "EVID-SUBJECT-NN-E3-CREDIT-CARRIER-COMPONENT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "next_experiment_ids": [],
+      "interpretation": "E4 freezes only the evidence-transport contract; measuring whether emissions improve over time belongs to R5/selection panels."
     }
   ]
 }

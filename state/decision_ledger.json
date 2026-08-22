@@ -1602,6 +1602,19 @@
       ],
       "source_doc": "docs/迭代/v0.207_E3_emission_credit_carrier.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E4-CREDIT-BINDING-ADMISSION",
+      "status": "ADMITTED_BOUNDARY_ACTIVE",
+      "decision": "Admit the SUBJECT-NN-E4 slice under docs/迭代/v0.208_E4_settlement_credit_binding.md: a default-off read-only route joining settled ObjectiveEvents of executed candidates to earlier E3 emission carriers via the frozen key (row, target entity id, matched argument coordinate), producing only the binary sign-consistency fact (+1/-1) written through apply_emission_credit; zero-match settlements write nothing and are counted. No reward scalars, no labels, no immediate modification of emission structure.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R3-CANDIDATE-EMISSION-REVIEW",
+        "EVID-SUBJECT-NN-E1-EMISSION-OBSERVER",
+        "EVID-SUBJECT-NN-E2-CANDIDATE-ROUTE-COMPONENT",
+        "EVID-SUBJECT-NN-E3-CREDIT-CARRIER-COMPONENT"
+      ],
+      "source_doc": "docs/迭代/v0.208_E4_settlement_credit_binding.md",
+      "next_experiment_ids": []
     }
   ]
 }
