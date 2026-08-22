@@ -2345,6 +2345,67 @@
       "question": "Does a long-lived distributed attractor / activation bias across tasks better characterize Desire than explicit Goal-like memory?",
       "competing_explanations": [],
       "note": "Recorded only. No Desire owner, semantic port, memory or experiment is authorized; revisit only after Goal-driven complex-task competence exposes a cross-task preference/goal-selection gap."
+    },
+    {
+      "issue_id": "ISSUE-SUBJECT-NN-E6-CONTINUOUS-PROBE",
+      "status": "ACTIVE",
+      "question": "Can the v0.220 E6 continuous probe identify natural emission-carrier consumption, or is the observation still confounded by missing evaluation context, aggregate feedback counters and row/staging lifetime defects?",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBNNE6PROBE-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "SUPPORTED_MISSING_EVALUATION_CONTEXT",
+          "statement": "The natural production loop emits candidates but does not provide a parameterized objective evaluation/residual context at settlement, so E6 records missing_context rather than a carrier-consumption opportunity.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-E6-CONTINUOUS-PROBE",
+            "EVID-SUBJECT-NN-E6-COMPONENT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNE6PROBE-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "OPEN_CARRIER_SPECIFIC_OBSERVER_AND_STAGING_OWNER",
+          "statement": "The runtime exposes aggregate feedback-plasticity updates but no independent matched/staged/consumed carrier accounting, and E6 staging currently accepts a whole snapshot after one match; a carrier-specific observation/selection owner is still missing.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-E6-CONTINUOUS-PROBE",
+            "EVID-SUBJECT-NN-E6-COMPONENT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNE6PROBE-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NOT_TESTED_NEUTRAL_PROBE",
+          "statement": "The probe is value-neutral and does not test residual relevance, Goal relation or any endogenous value interpretation; no value conclusion is permitted.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-E6-CONTINUOUS-PROBE"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNE6PROBE-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_RECORDING_ONLY",
+          "statement": "The 60-tick founder-wired probe does not test lifetime learning, selection or emission-structure change; selection pressure is outside this observation.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-E6-CONTINUOUS-PROBE"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNE6PROBE-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "SUPPORTED_METRIC_AND_ROW_CONFUSION",
+          "statement": "Aggregate updated-target counts cannot identify carrier consumption when matched=0, and shape-inferred positional/full row conventions plus unvalidated negative rows can silently confound multi-entity binding; the current probe cannot resolve these alternatives.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-E6-CONTINUOUS-PROBE",
+            "EVID-SUBJECT-NN-E6-COMPONENT"
+          ],
+          "next_experiment_ids": []
+        }
+      ],
+      "note": "Governance started at P0: keep the probe recording-only, preserve the matched=0 negative, repair carrier-specific observation and E3 row/staging contracts before any natural-consumption or learning claim. No new mechanism is admitted by this issue."
     }
   ],
   "mechanism_proposals": [

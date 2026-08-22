@@ -1843,6 +1843,17 @@
       ],
       "source_doc": "docs/迭代/v0.221_E6_partA_source_review.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E6-CONTINUOUS-PROBE-GOVERNANCE",
+      "status": "GOVERNANCE_P0_ACTIVE_RECORDING_ONLY",
+      "decision": "Review commit 9f73334c as a governance-only boundary: classify the E6 continuous probe as recording-only and do not promote natural carrier consumption or emission learning. The report's carrier_consumption_ticks is aggregate ordinary feedback-plasticity updated-target accounting, not a carrier-specific observation; matched=0 therefore remains the only valid E6 scheduling result. Freeze further E3 multi-entity consumption interpretation until row convention is explicit, negative/bounds checks are enforced, and multi-row matched/unmatched staging is cut-tested. Next order is P0 metric/row integrity, P1 per-match carrier/context lifetime plus a separate parameterized world-intent contract, then P2 probe lineage/independent assessment. No Subject Graph network, priority scalar, stop owner, Goal owner, selector or fixture-specific solver is admitted.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-CONTINUOUS-PROBE",
+        "EVID-SUBJECT-NN-E6-COMPONENT"
+      ],
+      "source_doc": "docs/SCIENTIFIC_ISSUES.md",
+      "next_experiment_ids": []
     }
   ]
 }

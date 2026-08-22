@@ -2557,6 +2557,22 @@
         "tests/test_subject_vm_e6_production_scheduling.py"
       ],
       "claim_boundary": "Part B transport component only: scoring still requires caller-side pre-mask residual staging (production evaluation semantics belong to Part A); no natural-task learning claim; disabled paths byte-identical."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-E6-CONTINUOUS-PROBE",
+      "experiment_id": "SUBJECT-NN-E6",
+      "class": "DEVELOPMENT_PROBE",
+      "status": "RECORDING_ONLY_NOT_CAPABILITY_EVIDENCE",
+      "implementation_commit": "9f73334c0582cc216ce6bff37a50e831ecf35fe2",
+      "summary": "The v0.220 continuous probe ran 60 natural ticks with a founder-wired emitter and produced candidates on 60/60 ticks, while settlement scheduling recorded missing_context=60 and matched=0. The report field carrier_consumption_ticks is derived from aggregate feedback-plasticity updated_nodes + updated_edges (ordinary feedback updates), so its value 71 is not evidence that an E6 emission carrier was staged or consumed. The probe therefore confirms the missing evaluation-context boundary only; it does not qualify natural carrier consumption or emission learning.",
+      "artifacts": [
+        "studies/d1z_subject_vm_e6_continuous_probe_v1/run_probe.py",
+        "studies/d1z_subject_vm_e6_continuous_probe_v1/probe_report.json",
+        "tests/test_subject_vm_e6_production_scheduling.py",
+        "docs/SCIENTIFIC_ISSUES.md",
+        "docs/PROJECT_STATUS.md"
+      ],
+      "claim_boundary": "Recording-only development probe: no natural E6 carrier-consumption claim, no Subject Graph capability promotion, no parameterized-intent/world contract, and no selection or value conclusion. The matched=0 observation and the metric-integrity negative must be preserved for follow-up governance."
     }
   ]
 }

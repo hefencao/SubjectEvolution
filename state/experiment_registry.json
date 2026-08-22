@@ -3511,7 +3511,7 @@
         "Part A: exactly one viable emitted candidate enters the ordinary intent stream; paired-disabled behavior byte-identical.",
         "Part B: every matching settlement binds exactly once with automatic one-shot staging; zero-match/ambiguous only counted; triple cuts exact-zero; no crosstalk across ticks/rows.",
         "Focused regressions (R3/E2-E5/G3R/R5 loop) stay green; shared-runtime delta completes impact-guard bounded FULL.",
-        "Continuous-simulation development probe reports whether carrier consumption occurs naturally (consumed_units>0) and whether emission structure moves - recording only, no capability promotion."
+        "Any continuous-simulation development probe must record candidate emissions, matched/staged/consumed carrier-specific counts, ordinary feedback counts and missing evaluation context separately; recording only, no capability promotion."
       ],
       "discriminates_explanations": [
         "HYP-SUBNNR0-B-OWNER",
@@ -3529,12 +3529,13 @@
       },
       "evidence_ids": [
         "EVID-SUBJECT-NN-R5-STAGE-B-FORMAL",
-        "EVID-SUBJECT-NN-E6-COMPONENT"
+        "EVID-SUBJECT-NN-E6-COMPONENT",
+        "EVID-SUBJECT-NN-E6-CONTINUOUS-PROBE"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
       "next_experiment_ids": [],
-      "interpretation": "Part B delivered (v0.219.0). Part A source review (docs/迭代/v0.221_E6_partA_source_review.md) found the execution seam vacuous for canonical actions (mask already covers them from the same objective source) and undefined for parameterized candidates (production intents have no target-parameter channel); parameterized intents are a separate world-substrate admission domain adjacent to TOPO-T0. Continuous-simulation probe (v0.220.0, studies/d1z_subject_vm_e6_continuous_probe_v1): natural 60-tick run with founder-injected emitter produced candidates in 60/60 ticks while scheduling counted missing_context=60 and matched=0 - natural carrier consumption requires the evaluation seam, confirming the review conclusion; ordinary feedback plasticity ran throughout (71 updated targets). The probe also surfaced and fixed a latent shared-runtime defect: emission-credit snapshots now accept positional row subsets from multi-entity emissions.",
+      "interpretation": "Part B delivered (v0.219.0). Part A source review (docs/迭代/v0.221_E6_partA_source_review.md) found the execution seam vacuous for canonical actions (mask already covers them from the same objective source) and undefined for parameterized candidates (production intents have no target-parameter channel); parameterized intents are a separate world-substrate admission domain adjacent to TOPO-T0. The v0.220 continuous probe is recording-only: its natural 60-tick run with a founder-injected emitter produced candidates in 60/60 ticks while scheduling counted missing_context=60 and matched=0, confirming the missing evaluation-context boundary but not natural carrier consumption. Its reported carrier_consumption_ticks=71 is aggregate ordinary feedback-plasticity updates, not a carrier-specific counter, so it cannot support an E6 consumption claim. The probe also surfaced a latent shared-runtime defect: emission-credit snapshots now accept positional row subsets from multi-entity emissions; that overloaded row convention and negative-row boundary remain under P0 governance review.",
       "result_summary": "Part B delivered (v0.219.0): default-off emission_credit_binding_enabled executes the existing E4 exact binding at the settlement seam inside commit_objective_events — each settled row joins at most one emitted candidate (residuals cached from the R3 staging call), matched evidence is written once and carriers staged for E5 consumption; zero-delta/ambiguous/non-comparable/missing-context/row-mismatch are only counted in emission_credit_scheduling_accounting. Flag-off keeps every byte unchanged; 6 deterministic mechanism tests pass and focused regressions stay green. Part A (viable-candidate execution seam) remains pending a separate design unit defining production evaluation semantics for objective supply/demand facts."
     }
   ]

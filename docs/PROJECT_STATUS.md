@@ -89,8 +89,9 @@ R1 关闭 carrier/order 子项，R2 关闭 current partner fact 与 bounded neut
 
 **stage-b 已关闭（`DEC-SUBJECT-NN-R5-STAGE-B-FORMAL`：formal G6 4/4 fresh seeds 全门支持）；CAP 条目已入册；emission-learning 学习策略已准入（v0.220）**。当前开放问题按序：
 
-1. **E6 Part A 已冻结为不可准入**（`DEC-SUBJECT-NN-E6-PART-A-SOURCE-REVIEW`，v0.221）：canonical Action 的执行 seam 与既有掩码同源冗余；参数化候选无生产 intent 对应物——需 world-substrate 层面的参数化 intent 合同（TOPO-T0 相邻准入域），不设时间表。**连续仿真探针已执行**（v0.220.0）：自然模式 60 ticks 候选 60/60 发射、`missing_context=60`/`matched=0`——证实自然消费需要该评估 seam；E5 普通可塑性照常运行（71 更新目标）；探针另暴露并修复 E3 快照多实体行约定缺陷（位置子集约定，回归测试覆盖）；
-2. `SUBSTRATE-01` 保持关闭；`TOPO-T0` 继续 hard-blocked。
+1. **E6 Part A 已冻结为不可准入**（`DEC-SUBJECT-NN-E6-PART-A-SOURCE-REVIEW`，v0.221）：canonical Action 的执行 seam 与既有掩码同源冗余；参数化候选无生产 intent 对应物——需 world-substrate 层面的参数化 intent 合同（TOPO-T0 相邻准入域），不设时间表。**连续仿真探针已执行但仅作 recording-only**（v0.220.0）：自然模式 60 ticks 候选 60/60 发射、`missing_context=60`/`matched=0`；报告中的 `carrier_consumption_ticks=71` 实际是普通反馈可塑性累计更新，不是 E6 carrier-specific consumption，不能作为自然消费证据；E3 快照行约定修复也需先经过显式 convention/边界审查；治理详情见 `SCIENTIFIC_ISSUES.md` §2.1 与 `DEC-SUBJECT-NN-E6-CONTINUOUS-PROBE-GOVERNANCE`；
+2. **治理按 P0→P1→P2 启动**：先冻结消费观测与 E3 行绑定解释，再处理 per-match carrier/context 生命周期与参数化 world intent，最后补 probe lineage；不新增主体网络或 fixture-specific solver。
+3. `SUBSTRATE-01` 保持关闭；`TOPO-T0` 继续 hard-blocked。
 
 ## 5. 当前可复用能力与冻结边界
 

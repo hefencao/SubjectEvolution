@@ -22,6 +22,20 @@
 | TOPO-T0 | 固定拓扑在何种观察下可解锁结构变异审查 | 所有 lifetime 学习目前限于固定拓扑参数级；cognition gap 本身不构成新增 topology owner 的理由 | 解锁判据（预先冻结）：固定拓扑下出现可复现的"参数学习不足以关闭的 cognition gap"，且 A/B/D/E 解释已逐项排除；此时才准入独立 mechanism-admission review。继续禁止以扩 audit、selector 或阈值代偿 |
 SUBJECT-NN-R3-COMPONENT | 图何时能**自己形成并学习发射** candidate operation（而非 caller/study 构造） | source review 已冻结断点与 A-E 竞争解释（v0.205_candidate_emission_review）：固定 query_token_ports 投影无 candidate 字段契约、无 emission 端口族/credit 载体、未执行 emission 无 world 信号，R3 residual 是唯一内生评估证据 | E1 已支持 exposure（4/4 seeds：coord0=energy 臂，coord1/2=partner 供给臂，角色集分离且过 tick 级置换零分布）；E2 已准入（v0.206 contract）：default-off token→candidate 生产 route 先行资格化，credit 载体与学习切片随后各自准入；仍禁止 harness 代答与 residual-as-value
 
+### 2.1 `9f73334c` 最新提交审查：优先级与治理启动
+
+本节只记录最新提交引入或暴露的治理问题，不把探针结果升级为主体能力。优先级含义：P0 会污染证据或可能造成共享运行时错绑，必须先冻结；P1 是进入下一主体/世界机制前必须关闭的 owner/contract 缺口；P2 是在重新申请 evidence 前补齐的可复现性要求。
+
+| 优先级 | 问题 | 证据与判定 | 立即治理动作 |
+|---|---|---|---|
+| P0 | 消费观测量误命名 | `matched=0` 而 `carrier_consumption_ticks` 仍可为 1/71；该字段来自普通反馈塑性累计，不是 carrier-specific counter | 将 E6 连续探针标为 `recording-only`；禁止以 71 更新目标声称发生 E6 消费；要求新增 matched/staged/consumed 分离计数后再复核 |
+| P0 | E3 行约定可歧义错绑 | 位置子集与全量数组由 shape 猜测；负 row 没有在 snapshot normalization 被拒绝 | 冻结多实体 E3 消费；先做显式约定、边界检查和多行错绑回归，再讨论自然消费 |
+| P1 | E6 staging/context 生命周期未闭合 | 单行匹配会 stage 整个 snapshot；残差 latest sidecar 未明确一次性失效，无法证明 unmatched/expired carrier 不被消费 | 做 per-match staging、residual 清理与 multi-row/expiry cut 的 source review；不把 Part B 解释为已具备自然学习闭环 |
+| P1 | world intent 仍不可结算 | canonical Action 没有增量执行 seam，参数化候选没有生产 target/argument 通道；`missing_context=60` 是 owner 缺口而非神经网络失败 | 只准入独立 world-substrate 参数化 intent 合同；保持 `TOPO-T0` hard-blocked，不在主体内为 X/Y fixture 增加专用路由 |
+| P2 | 探针 lineage 不足 | founder wiring、固定小图、无 target/source fingerprint 与独立 raw-only assessor；只能作边界诊断 | 补齐 lineage/assessment 合同后才可注册为可比较 evidence；当前 negative 和 recording-only 限定必须保留 |
+
+本轮治理从 P0 开始：E6 连续探针不产生 capability promotion；P0 两项先作为共享 runtime/evidence-integrity 阻断登记，P1 再处理 carrier/context 与参数化 world substrate，P2 最后补 evidence lineage。该顺序不授权修改主体网络，也不引入 priority scalar、stop owner、Goal owner 或第二套 solver。
+
 
 ## 3. X/Y→A→B 当前识别问题
 
