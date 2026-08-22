@@ -1,0 +1,336 @@
+{
+  "schema": "se-subject-vm-r5-stage-b-record-v2",
+  "seed": 77201,
+  "arms": {
+    "intact": {
+      "ordinals": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "first_intents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "ordinal_baseline": 2,
+      "compressed_episodes": 3,
+      "deep_episodes": 9,
+      "failed_episodes": 0,
+      "consumed_units": 20,
+      "bindings_matched": 13,
+      "bindings_total": 13,
+      "heldout_probe": {
+        "ordinal": 1,
+        "first_intent": 1,
+        "reversal": false
+      },
+      "g5m": {
+        "regime_a_viable": true,
+        "completed_by_episode": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "completed_count": 12
+      },
+      "held_out_supply": {
+        "intent_A": 0.15,
+        "intent_B": 0.9
+      }
+    },
+    "credit-cut": {
+      "ordinals": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "first_intents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ordinal_baseline": 2,
+      "compressed_episodes": 0,
+      "deep_episodes": 12,
+      "failed_episodes": 0,
+      "consumed_units": 24,
+      "bindings_matched": 13,
+      "bindings_total": 13,
+      "heldout_probe": {
+        "ordinal": 2,
+        "first_intent": 0,
+        "reversal": false
+      },
+      "g5m": {
+        "regime_a_viable": true,
+        "completed_by_episode": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "completed_count": 12
+      },
+      "held_out_supply": {
+        "intent_A": 0.15,
+        "intent_B": 0.9
+      }
+    },
+    "memory-cut": {
+      "ordinals": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "first_intents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "ordinal_baseline": 2,
+      "compressed_episodes": 3,
+      "deep_episodes": 9,
+      "failed_episodes": 0,
+      "consumed_units": 20,
+      "bindings_matched": 13,
+      "bindings_total": 13,
+      "heldout_probe": {
+        "ordinal": 1,
+        "first_intent": 1,
+        "reversal": false
+      },
+      "g5m": {
+        "regime_a_viable": true,
+        "completed_by_episode": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "completed_count": 0
+      },
+      "held_out_supply": {
+        "intent_A": 0.15,
+        "intent_B": 0.9
+      }
+    },
+    "relation-permutation": {
+      "ordinals": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "first_intents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ordinal_baseline": 2,
+      "compressed_episodes": 12,
+      "deep_episodes": 0,
+      "failed_episodes": 0,
+      "consumed_units": 12,
+      "bindings_matched": 13,
+      "bindings_total": 13,
+      "heldout_probe": {
+        "ordinal": 1,
+        "first_intent": 0,
+        "reversal": false
+      },
+      "g5m": {
+        "regime_a_viable": true,
+        "completed_by_episode": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "completed_count": 12
+      },
+      "held_out_supply": {
+        "intent_A": 0.9,
+        "intent_B": 0.15
+      }
+    },
+    "B-reversal": {
+      "ordinals": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "first_intents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ordinal_baseline": 2,
+      "compressed_episodes": 6,
+      "deep_episodes": 6,
+      "failed_episodes": 0,
+      "consumed_units": 17,
+      "bindings_matched": 13,
+      "bindings_total": 13,
+      "heldout_probe": {
+        "ordinal": 1,
+        "first_intent": 0,
+        "reversal": true
+      },
+      "g5m": {
+        "regime_a_viable": true,
+        "completed_by_episode": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "completed_count": 12
+      },
+      "held_out_supply": {
+        "intent_A": 0.15,
+        "intent_B": 0.9
+      }
+    }
+  },
+  "gates": {
+    "G1_learning_occurred": true,
+    "G2_ordinal_reduction": true,
+    "G3_B_reversal_recovery": true,
+    "G4_permutation_preserved": true,
+    "G5_selective_damage": true,
+    "G5_credit_cut_direction": true,
+    "G5_memory_cut_direction": true
+  },
+  "supported": true
+}

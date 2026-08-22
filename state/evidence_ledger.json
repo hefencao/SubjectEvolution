@@ -2525,6 +2525,24 @@
         "studies/d1z_subject_vm_r5_stage_b_v1/run_development.py"
       ],
       "claim_boundary": "Development fixture only: memory consumption is founder-wired structural selection, not learned recall policy; no general memory-capability claim; formal seeds stay unauthorized until canonical target freeze."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-R5-STAGE-B-FORMAL",
+      "experiment_id": "SUBJECT-NN-R5-STAGE-B",
+      "class": "DEVELOPMENT",
+      "status": "FORMAL_SUPPORTED_4_OF_4_FRESH_SEEDS",
+      "summary": "Formal panel under frozen canonical target sha256 2dcd29016b87... on fresh seeds 77201..77204: all preregistered gates supported per seed by both the runner gate block and the independent raw-only assessor. Deep-chain fixture shows binary-evidence-driven compression of a graph-emitted deep chain (held-out ordinal reduction with non-degrading completion), identity-conditioned reversal recovery via candidate switching, permutation preservation, and directional selective damages for credit-cut (no compression without E4 writes) ; G5M recall fixture shows completion strictly dependent on arena-resident evidence (memory-cut 0/48 vs intact/credit-cut 48/48).",
+      "artifacts": [
+        "studies/d1z_subject_vm_r5_stage_b_v1/target.json",
+        "studies/d1z_subject_vm_r5_stage_b_v1/formal/development_report.json",
+        "studies/d1z_subject_vm_r5_stage_b_v1/formal/independent_assessment.json",
+        "studies/d1z_subject_vm_r5_stage_b_v1/formal/seed_77201.json",
+        "studies/d1z_subject_vm_r5_stage_b_v1/formal/seed_77202.json",
+        "studies/d1z_subject_vm_r5_stage_b_v1/formal/seed_77203.json",
+        "studies/d1z_subject_vm_r5_stage_b_v1/formal/seed_77204.json",
+        "studies/d1z_subject_vm_r5_stage_b_v1/independent_assessment.py"
+      ],
+      "claim_boundary": "Fixture-scoped stage capability only: single-subject deterministic founder fixtures; compression measured as executed ordinals and completion in these fixtures; no general solver/planning/value/topology claim; TOPO-T0 remains blocked."
     }
   ]
 }

@@ -7,10 +7,13 @@
 ## 1. 当前活动任务
 
 - active experiment：`SUBJECT-NN-R5-STAGE-B`。
-- machine status：`FORMAL_READY_TARGET_FROZEN`。
-- stage-b 开发面板全部完成（G1–G5 全门 4/4 seeds，runner 与独立 assessor 一致）；canonical target 已冻结（sha256 `2dcd2901…`，gates G1–G6 + G5M 判据 + fixture pins），**fresh formal seeds `77201..77204` 已授权**（runbook：`studies/d1z_subject_vm_r5_stage_b_v1/LOCAL_RUN_COMMANDS.md`）。
+- machine status：`COMPLETE_FORMAL_SUPPORTED`。
+- **stage-b 已关闭**：canonical target（sha256 `2dcd2901…`）下 formal 面板 G6 于 fresh seeds `77201..77204` **4/4 全门支持**，runner 与独立 raw-only assessor 一致：
+  - 深链 fixture：G1 学习发生；G2 probe ordinal 1 < 基线；G3 reversal 切换可行候选执行；G4 置换保持；G5-credit 方向成立；
+  - G5M recall fixture：intact/credit-cut 48/48 完成，memory-cut 0/48——完成严格依赖 arena 内证据。
+  - 边界：单主体 founder fixture 的 ordinals/completion 二维压缩测量；无 general solver/planning/value/topology 声明。
 - Git work type：`[EVOLVE-SUBJECT]`。
-- `PRED-OA0` 保持 `HOLD_USER_REPRIORITIZED`：pre-freeze diagnostic 保留，canonical target 未冻结，fresh `74501..74508` 继续禁止。
+- `PRED-OA0` 保持 `HOLD_USER_REPRIORITIZED`。
 
 R0 已冻结的生产验收锚点不变：
 
@@ -84,11 +87,11 @@ R1 关闭 carrier/order 子项，R2 关闭 current partner fact 与 bounded neut
 
 ## 4. 下一合法动作
 
-**stage-b canonical target 已冻结（`DEC-SUBJECT-NN-R5-STAGE-B-TARGET-FREEZE`），fresh formal seeds `77201..77204` 已授权**。当前开放问题按序：
+**stage-b 已关闭（`DEC-SUBJECT-NN-R5-STAGE-B-FORMAL`：formal G6 4/4 fresh seeds 全门支持）**。当前开放问题按序：
 
-1. **formal 面板执行（G6）**：按冻结 runbook 在项目外 result root 运行 `--seeds 77201 77202 77203 77204`，独立 raw-only assessor 复核；结果回收后 gates/seeds/thresholds 不得改动；
-2. **emission-learning 学习策略**：E 线载体已就位，何时/如何给分的学习策略仍需独立准入提案；
-3. `SUBSTRATE-01` 保持关闭：`node_state_width>1` 属冻结遗留声明容量，多坐标执行留待独立准入切片。
+1. **emission-learning 学习策略准入**：E 线载体与 stage-b 面板均已就位，"何时/如何给分"的学习策略（真实 trajectory 上的评分策略）需独立准入提案；
+2. **stage 结论入 capability registry**：将 fixture 边界内的压缩能力以 bounded CAP 条目入册（含 reversal 恢复与 recall 依赖边界）；
+3. `SUBSTRATE-01` 保持关闭；`TOPO-T0` 继续 hard-blocked。
 
 ## 5. 当前可复用能力与冻结边界
 
@@ -133,7 +136,8 @@ SubjectEvolution
 │   │   ├── [DONE] v0.218.0 G3R 组件实现：v2 拒识面 + 自产 action one-hot + 三态宽度核算（7 项 mechanism tests；focused 回归全绿）
 │   │   └── [G3 CLOSED / DEV] 身份条件恢复接线：4/4 seeds G1/G2/G3/G4/G5-credit 支持——reversal 后切换到可行候选并执行
 │   ├── [ADMITTED] SUBJECT-NN-G5M recall-content fixture（v0.219：可行身份一次性入 arena、单步预算、memory-cut 方向确定性化）
-│   ├── [DEV COMPLETE] G5M fixture 实现 + 面板完成：intact/credit-cut 48/48 完成、memory-cut 0/48；G1–G5 全门 4/4 seeds 支持；待 canonical target freeze（G6）
+│   ├── [DONE] G5M fixture 实现 + 面板完成：intact/credit-cut 48/48 完成、memory-cut 0/48；G1–G5 全门 4/4 seeds 支持
+│   └── [STAGE CLOSED ✅] target freeze（sha256 2dcd2901…）+ formal G6：fresh seeds 77201..77204 全门 4/4 支持（runner + 独立 assessor 一致）；raw records 入 studies/formal/
 │   ├── [HOLD] PRED-OA0 objective assessor preregistration
 │   └── [BLOCKED] TOPO-T0
 ├── [ENGINEERING] state-first governance / bounded FULL impact guard retained

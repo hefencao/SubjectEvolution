@@ -1800,6 +1800,18 @@
       ],
       "source_doc": "docs/迭代/v0.214_R5_stage_b_压缩资格面板.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-R5-STAGE-B-FORMAL",
+      "status": "FORMAL_SUPPORTED_STAGE_CLOSED",
+      "decision": "Accept the stage-b formal result: under the frozen canonical target (sha256 2dcd29016b87...), fresh formal seeds 77201..77204 support every preregistered gate (G1-G5) in both runner and independent raw-only assessment, closing the SUBJECT-NN-R5-STAGE-B slice within its frozen claim boundary — fixture-scoped deep-chain compression driven by the E4 binary sign-consistency fact through E3 carriers and E5-gated plasticity, identity-conditioned reversal recovery via the admitted G3R face, and recall-content-dependent completion via the G5M fixture. No general solver/planning/value/topology claims are made; TOPO-T0 stays hard-blocked.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R5-STAGE-B-DEVELOPMENT",
+        "EVID-SUBJECT-NN-G5M-DEVELOPMENT",
+        "EVID-SUBJECT-NN-R5-STAGE-B-FORMAL"
+      ],
+      "source_doc": "docs/迭代/v0.214_R5_stage_b_压缩资格面板.md",
+      "next_experiment_ids": []
     }
   ]
 }

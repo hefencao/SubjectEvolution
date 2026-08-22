@@ -33,8 +33,8 @@
   "active_task": {
     "id": "SUBJECT-NN-R5-STAGE-B",
     "type": "EXPERIMENT",
-    "status": "FORMAL_READY_TARGET_FROZEN",
-    "purpose": "Stage-b canonical target frozen (sha256 2dcd29016b87...); fresh formal seeds 77201..77204 authorized under the frozen runbook for G6 (independent raw-only assessor on fresh seeds). Development panel remains the supported evidence base."
+    "status": "COMPLETE_FORMAL_SUPPORTED",
+    "purpose": "Stage-b closed: formal panel G6 supported 4/4 fresh seeds under the frozen canonical target; all gates G1-G5 true in runner and independent raw-only assessment. Next open directions: emission-learning policy admission."
   },
   "active_experiment_id": "SUBJECT-NN-R5-STAGE-B",
   "next_experiment_ids": [],
@@ -146,7 +146,8 @@
     "DEC-SUBJECT-NN-R5-STAGE-B-G3R-RECOVERY-ITERATION",
     "DEC-SUBJECT-NN-G5M-FIXTURE-ADMISSION",
     "DEC-SUBJECT-NN-G5M-FIXTURE-COMPONENT",
-    "DEC-SUBJECT-NN-R5-STAGE-B-TARGET-FREEZE"
+    "DEC-SUBJECT-NN-R5-STAGE-B-TARGET-FREEZE",
+    "DEC-SUBJECT-NN-R5-STAGE-B-FORMAL"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

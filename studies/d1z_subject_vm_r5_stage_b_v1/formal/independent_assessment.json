@@ -1,0 +1,69 @@
+{
+  "schema": "se-subject-vm-r5-stage-b-independent-assessment-v1",
+  "assessments": [
+    {
+      "seed": 77201,
+      "gates": {
+        "G1_learning_occurred": true,
+        "G2_ordinal_reduction": true,
+        "G3_B_reversal_recovery": true,
+        "G4_permutation_preserved": true,
+        "G5_credit_cut_direction": true,
+        "G5_memory_cut_direction": true,
+        "G5_selective_damage": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 77202,
+      "gates": {
+        "G1_learning_occurred": true,
+        "G2_ordinal_reduction": true,
+        "G3_B_reversal_recovery": true,
+        "G4_permutation_preserved": true,
+        "G5_credit_cut_direction": true,
+        "G5_memory_cut_direction": true,
+        "G5_selective_damage": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 77203,
+      "gates": {
+        "G1_learning_occurred": true,
+        "G2_ordinal_reduction": true,
+        "G3_B_reversal_recovery": true,
+        "G4_permutation_preserved": true,
+        "G5_credit_cut_direction": true,
+        "G5_memory_cut_direction": true,
+        "G5_selective_damage": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 77204,
+      "gates": {
+        "G1_learning_occurred": true,
+        "G2_ordinal_reduction": true,
+        "G3_B_reversal_recovery": true,
+        "G4_permutation_preserved": true,
+        "G5_credit_cut_direction": true,
+        "G5_memory_cut_direction": true,
+        "G5_selective_damage": true
+      },
+      "supported": true
+    }
+  ],
+  "all_supported": true,
+  "per_gate_all_seeds": {
+    "G1_learning_occurred": true,
+    "G2_ordinal_reduction": true,
+    "G3_B_reversal_recovery": true,
+    "G4_permutation_preserved": true,
+    "G5_selective_damage": true
+  },
+  "partial_gate_status": {
+    "G5_credit_cut_direction": true,
+    "G5_memory_cut_direction": true
+  }
+}
