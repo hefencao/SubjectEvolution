@@ -36,6 +36,11 @@ from .action_candidate import (
 )
 from .config import subject_vm_candidate_route_enabled
 from .emission_credit import build_emission_credit_snapshot
+from .trajectory import (
+    SubjectVMTrajectoryRecorder,
+    SubjectVMTrajectoryStep,
+    net_support_fingerprint,
+)
 from .entity_relation_working_set import (
     SubjectVMEntityRelationWorkingSetOwner,
     SubjectVMEntityRelationWorkingSetView,
@@ -626,6 +631,8 @@ class SubjectVMRuntime:
         self.last_emission_credit_snapshots = None
         self.last_multi_evidence_results = None
         self.last_multi_evidence_token_block = None
+        self.trajectory_recorder: SubjectVMTrajectoryRecorder | None = None
+        self.last_trajectory_steps: list[SubjectVMTrajectoryStep] = []
         self._staged_emission_carriers = None
         self.activation_accounting = (
             activation_accounting or SubjectVMActivationAccounting()
@@ -1961,7 +1968,7 @@ class SubjectVMRuntime:
                             if int(pp) not in ports_row
                         )
                         structural_ports.append(ports_row[:8])
-                    self.last_emission_credit_snapshots = build_emission_credit_snapshot(
+                    emission_snapshots = build_emission_credit_snapshot(
                         tick=int(tick),
                         rows=batch.rows,
                         cognition_ordinals=batch.cognition_ordinals,
@@ -1979,6 +1986,28 @@ class SubjectVMRuntime:
                         ],
                         structural_token_ports_rows=structural_ports,
                     )
+                    self.last_emission_credit_snapshots = emission_snapshots
+
+                    if self.cfg.activation.trajectory_recording_enabled:
+                        if self.trajectory_recorder is None:
+                            self.trajectory_recorder = SubjectVMTrajectoryRecorder()
+                        for bi in range(int(np.asarray(batch.rows).size)):
+                            net_node = emission_snapshots.net_node_eligibility[bi]
+                            net_edge = np.zeros(0, dtype=np.float32)
+                            step = SubjectVMTrajectoryStep(
+                                tick=int(tick),
+                                row=int(batch.rows[bi]),
+                                cognition_ordinal=int(batch.cognition_ordinals[bi]),
+                                action_id=int(batch.action_ids[bi]),
+                                entity_reference_slot=int(batch.entity_reference_slots[bi]),
+                                entity_reference_entity_id=int(operation.entity_reference_entity_ids[bi]),
+                                argument_coordinates=tuple(int(v) for v in batch.argument_coordinates[bi] if v >= 0),
+                                structural_token_ports=tuple(int(v) for v in structural_ports[bi] if v >= 0),
+                                carrier_key=(int(tick), int(batch.cognition_ordinals[bi]), int(batch.rows[bi])),
+                                net_support_fingerprint=net_support_fingerprint(net_node, net_edge),
+                            )
+                            self.trajectory_recorder.record(step)
+                            self.last_trajectory_steps.append(step)
             else:
                 self.last_candidate_route_accounting = None
                 self.last_emitted_action_candidates = None

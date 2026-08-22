@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.214.0 — SUBJECT-NN-R5 stage a: trajectory recording
+
+- 新增 default-off `trajectory_recording_enabled`（activation config）：route 发射候选时按 (tick, cognition_ordinal, row) 记录结构化轨迹步骤（Action/entity slot/OF arguments/结构端口集合/E3 载体键 + 净支持集指纹）；`attach_residual` 允许 caller 评估后补录 objective residual/feasibility。
+- `SubjectVMTrajectoryRecorder` snapshot/restore/clone 全量携带且相互独立；disabled 时零记录、零行为变化。5 项 mechanism tests 全绿。
+
 ## v0.213.0 — SUBJECT-NN-R4 subslice 3: widened multi-coordinate token block
 
 - recall config 新增 `multi_evidence_max_results`（K，0=禁用）；runtime `select_multi_evidence_results` 构造 (rows, K*token_width) 加宽 token 块（newest-first、零填充），暴露 last_multi_evidence_results/token_block；确定性可复入。

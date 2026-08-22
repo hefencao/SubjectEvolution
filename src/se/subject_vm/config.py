@@ -226,6 +226,7 @@ class SubjectVMActivationConfig:
     candidate_action_token_ports: tuple[int, ...] = ()
     candidate_argument_token_ports: tuple[int, ...] = ()
     emission_credit_capture_enabled: bool = False
+    trajectory_recording_enabled: bool = False
 
 
 def subject_vm_entity_relation_working_set_enabled(
@@ -1126,6 +1127,7 @@ def _load_activation_config(raw: Any) -> SubjectVMActivationConfig:
         "candidate_action_token_ports",
         "candidate_argument_token_ports",
         "emission_credit_capture_enabled",
+        "trajectory_recording_enabled",
     }
     unknown = sorted(set(raw) - allowed)
     if unknown:
@@ -1158,6 +1160,7 @@ def _load_activation_config(raw: Any) -> SubjectVMActivationConfig:
         emission_credit_capture_enabled=bool(
             raw.get("emission_credit_capture_enabled", False)
         ),
+        trajectory_recording_enabled=bool(raw.get("trajectory_recording_enabled", False)),
     )
 
 
@@ -4167,6 +4170,8 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
             activation_section.pop("candidate_argument_token_ports", None)
             if not activation_section.get("emission_credit_capture_enabled", False):
                 activation_section.pop("emission_credit_capture_enabled", None)
+            if not activation_section.get("trajectory_recording_enabled", False):
+                activation_section.pop("trajectory_recording_enabled", None)
     if isinstance(section, dict) and _disabled_trace_payload(section.get("trace")):
         section.pop("trace", None)
     if isinstance(section, dict):
@@ -4240,6 +4245,10 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
                 recall_section.get("cognitive_microstep")
             ):
                 recall_section.pop("cognitive_microstep", None)
+            if not recall_section.get("auto_ingest_selected_provenance", False):
+                recall_section.pop("auto_ingest_selected_provenance", None)
+            if int(recall_section.get("multi_evidence_max_results", 0)) == 0:
+                recall_section.pop("multi_evidence_max_results", None)
             if _disabled_thought_event_recall_payload(recall_section):
                 thought_event_section.pop("recall", None)
     if isinstance(section, dict) and _disabled_thought_event_payload(
@@ -4306,6 +4315,10 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
             "modulation_readout_schema", SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_MEAN_EXPRESSED_SCHEMA
         ) == SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_MEAN_EXPRESSED_SCHEMA:
             plasticity_section.pop("modulation_readout_schema", None)
+        if isinstance(plasticity_section, dict) and not plasticity_section.get(
+            "emission_carrier_consumption_enabled", False
+        ):
+            plasticity_section.pop("emission_carrier_consumption_enabled", None)
     if isinstance(section, dict) and _disabled_feedback_plasticity_payload(
         section.get("feedback_plasticity")
     ):

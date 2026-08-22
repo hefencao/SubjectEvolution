@@ -292,6 +292,18 @@ from .emission_credit import (
     apply_emission_credit,
     build_emission_credit_snapshot,
 )
+from .trajectory import (
+    SUBJECT_VM_TRAJECTORY_RECORDING_SCHEMA,
+    SubjectVMTrajectoryRecorder,
+    SubjectVMTrajectoryStep,
+    net_support_fingerprint as trajectory_net_support_fingerprint,
+)
+from .trajectory import (
+    SUBJECT_VM_TRAJECTORY_RECORDING_SCHEMA,
+    SubjectVMTrajectoryRecorder,
+    SubjectVMTrajectoryStep,
+    net_support_fingerprint as trajectory_net_support_fingerprint,
+)
 from .recall_visited import SubjectVMRecallVisitedSet
 from .thought_event import THOUGHT_EVENT_ENTITY_TAG_CAPACITY
 from .action_candidate import (
@@ -700,6 +712,14 @@ __all__ = [
     "build_emission_credit_snapshot",
     "SUBJECT_VM_EMISSION_CREDIT_BINDING_SCHEMA",
     "SubjectVMRecallVisitedSet",
+    "SUBJECT_VM_TRAJECTORY_RECORDING_SCHEMA",
+    "SubjectVMTrajectoryRecorder",
+    "SubjectVMTrajectoryStep",
+    "trajectory_net_support_fingerprint",
+    "SUBJECT_VM_TRAJECTORY_RECORDING_SCHEMA",
+    "SubjectVMTrajectoryRecorder",
+    "SubjectVMTrajectoryStep",
+    "trajectory_net_support_fingerprint",
     "THOUGHT_EVENT_ENTITY_TAG_CAPACITY",
     "SubjectVMSettlementFact",
     "SubjectVMEmissionCreditBindingResult",

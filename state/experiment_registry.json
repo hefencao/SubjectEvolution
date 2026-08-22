@@ -3307,7 +3307,7 @@
     },
     {
       "id": "SUBJECT-NN-R5",
-      "status": "ADMITTED_DESIGN_FROZEN_IMPLEMENTATION_PENDING",
+      "status": "STAGE_A_DELIVERED_STAGE_B_PENDING",
       "evidence_class": "ENGINEERING_COMPONENT",
       "source_doc": "docs/迭代/v0.213_R5_trajectory_credit与深链压缩.md",
       "purpose": "Two-stage contract: (a) default-off trajectory recording of full multi-step solving (ordinal, candidate/result/provenance, exact step-local carrier); (b) deep-chain compression qualification requiring post-training held-out completion with significantly fewer executed ordinals, no held-out degradation, and preregistered credit/memory/relation/B-reversal selective damages.",
