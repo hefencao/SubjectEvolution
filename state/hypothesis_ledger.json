@@ -2662,7 +2662,7 @@
       "evidence_ids": [
         "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT"
       ],
-      "note": "Implemented as a bounded reference owner, dynamic opt-in ingress and exact-one structural operation binding. Selected recall evidence is not automatically ingested, relation meaning is not supplied, and Action target/arguments, residual solving, multi-evidence recall and depth compression remain open."
+      "note": "Implemented as a bounded reference owner, dynamic opt-in ingress and exact-one structural operation binding. v0.225 adds exact selected-event identity-only provenance ingestion and stale-tag lifecycle protection; relation meaning is not supplied, and Action target/arguments, residual solving, multi-evidence consumption and depth compression remain open."
     },
     {
       "id": "MECH-SUBJECT-NN-WORLD-PARAMETERIZED-INTENT",
@@ -2683,6 +2683,22 @@
         "EVID-SUBJECT-NN-WORLD-INTENT-PREMASK-EXCHANGE"
       ],
       "note": "v0.223.0 implements and tests only the minimum generic target/optional-argument transport through ordinary arbitration/settlement; v0.224.0 adds a default-off factual pre-mask residual route and signed SHARE energy/raw-resource control with explicit physical source/receiver capacity arbitration. Canonical Action mismatch is not promoted, stable target resolution and lifecycle row drift fail closed, and provenance is retained. Request/contest/transfer/reproduction operator semantics, candidate comparison, persistent Goal/residual ownership, natural E6 consumption and an X/Y→A→B trajectory remain open. Permutation/reversal/cut panels are optional observer diagnostics rather than generation gates. Existing narrow fixtures remain default-off controls; TOPO-T0 remains hard-blocked and X/Y-specific routing is forbidden."
+    },
+    {
+      "id": "MECH-SUBJECT-NN-R4-SELECTED-PROVENANCE-CONSUMPTION",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF",
+      "mechanism_kind": "route",
+      "statement": "Extend the existing R4 selected-event ingestion seam with exact event-identity lookup, complete bounded entity-tag consumption, neutral ObjectiveEvent target sidecars and arena tag lifecycle clearing, without adding relation semantics or a second memory owner.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
+        "EVID-SUBJECT-NN-R4-SELECTED-PROVENANCE-COMPONENT"
+      ],
+      "existing_mechanisms_inadequate_reason": "The prior R4 call site resolved selected rows through latest_slot and wrote only one tag, while ObjectiveEvent target provenance stopped at the event/trace boundary; slot reuse could therefore select the wrong identity or leak stale tags. No existing owner provided an exact selected-event-to-working-set identity route.",
+      "next_experiment_id": null,
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R4-SELECTED-PROVENANCE-COMPONENT"
+      ],
+      "note": "Default-off lifecycle/provenance route only. It preserves identity as a sidecar, does not set current fact/energy, infer relation endpoints, rank candidates, or produce X/Y→A→B. Existing narrow R3/E2/E3/E4/E5/R5 and v0.224 paths remain fallback/control."
     }
   ],
   "mechanism_admission_rule": {

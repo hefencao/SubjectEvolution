@@ -694,6 +694,16 @@
       ],
       "supports": "Default-off factual pre-mask supply/demand residual staging for graph candidates, signed parameterized SHARE energy/raw-resource exchange with explicit physical source/receiver sidecars, bounded source/receiver capacity arbitration, physical-direction feedback/benefit accounting, stale/dead/row-drift fail-closed behavior, and legacy/disabled equivalence",
       "does_not_support": "Persistent Goal, generic request/contest/transfer/reproduction operator, candidate comparison/ranking/priority, residual-as-value/reward, natural X/Y→A→B, natural E6 consumption, general solver/planning/value/Q, or topology. The narrow route is retained only as fallback/control."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-R4-SELECTED-PROVENANCE-CONSUMPTION",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF",
+      "owner": "Existing SubjectVMThoughtEventArena identity sidecar plus R2 entity-relation working-set owner; no relation inference, selector or second memory",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R4-SELECTED-PROVENANCE-COMPONENT"
+      ],
+      "supports": "Exact selected ThoughtEvent identity lookup and bounded identity-only ingestion of all valid event entity tags into the existing working set; explicit ObjectiveEvent target entity/subject provenance can be retained as a neutral event sidecar; recycled/re-tagged slots and missing/stale identities fail closed",
+      "does_not_support": "Current-fact or energy fabrication, relation inference from tag co-occurrence, candidate ranking, generic operation/world operator, persistent Goal/residual ownership, natural X/Y→A→B, natural E6 consumption, solver/planning/value/Q, or topology. Existing narrow R3/E2/E3/E4/E5/R5 and v0.224 routes remain default-off fallback/control."
     }
   ]
 }

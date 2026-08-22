@@ -3306,7 +3306,8 @@
         "EVID-SUBJECT-NN-R3-CANDIDATE-EMISSION-REVIEW",
         "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
         "EVID-PRED-RBW0-DEVELOPMENT",
-        "EVID-PRED-LRQ0-DEVELOPMENT"
+        "EVID-PRED-LRQ0-DEVELOPMENT",
+        "EVID-SUBJECT-NN-R4-SELECTED-PROVENANCE-COMPONENT"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
@@ -3314,7 +3315,7 @@
         "SUBJECT-NN-R5"
       ],
       "interpretation": "R4 admission freezes the contract above; implementation may deliver sub-slices separately under this boundary. Learning effects remain with later slices.",
-      "result_summary": "Subslice 1 (v0.211.0): visited set / entity tags sidecar / ordered selection (7 tests). Subslice 2 (v0.212.0): sim-level automatic ingestion call site via ingest_selected_event_tags with default-off auto_ingest_selected_provenance (2 tests); identity-only fact-present invariant held. Subslice 3 (v0.213.0): select_multi_evidence_results builds the widened K*token_width block (deterministic, zero-padded) exposed for existing RBW0 node_recall_port consumption; R4 component surface complete."
+      "result_summary": "Subslice 1 (v0.211.0): visited set / entity tags sidecar / ordered selection (7 tests). Subslice 2 (v0.212.0): sim-level automatic ingestion call site via ingest_selected_event_tags with default-off auto_ingest_selected_provenance (2 tests); identity-only fact-present invariant held. Subslice 3 (v0.213.0): select_multi_evidence_results builds the widened K*token_width block (deterministic, zero-padded) exposed for existing RBW0 node_recall_port consumption. v0.225.0 closes the selected-provenance lifecycle slice: exact event-id lookup, all bounded tags, ObjectiveEvent target sidecar, and recycled/re-tagged stale-tag fail-closed tests; R4 remains a default-off identity component with no relation inference or natural solving claim."
     },
     {
       "id": "SUBJECT-NN-R5",

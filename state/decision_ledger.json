@@ -1932,6 +1932,18 @@
       "next_experiment_ids": [
         "SUBJECT-NN-WORLD-INTENT"
       ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-R4-SELECTED-PROVENANCE-CONSUMPTION",
+      "status": "P0_COMPONENT_SUPPORTED_DEFAULT_OFF",
+      "decision": "Accept v0.225 selected-provenance consumption as a bounded default-off R4 route. Resolve every selected event by exact (row,event_id), pass all bounded entity tags through the existing identity-only working-set owner, and retain explicit ObjectiveEvent target entity/subject provenance as a neutral ThoughtEvent sidecar. Clear tags on arena slot recycle and shorter re-tag; missing/stale/non-unique identities and row-shape drift fail closed. Do not infer relations, current facts, candidate rank, Goal/residual semantics or Action/world operators. Preserve R3/E2/E3/E4/E5/R5 and v0.224 narrow implementations as fallback/control and do not claim natural X/Y→A→B.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R4-SELECTED-PROVENANCE-COMPONENT"
+      ],
+      "source_doc": "docs/迭代/v0.225_选中证据working-set消费治理.md",
+      "next_experiment_ids": [
+        "SUBJECT-NN-WORLD-INTENT"
+      ]
     }
   ]
 }

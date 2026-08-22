@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.225.0 — R4 selected provenance working-set consumption governance
+
+- selected ThoughtEvent provenance now resolves by exact `(row,event_id)` identity; an older
+  selected event cannot be replaced by a newer `latest_slot` event.
+- all bounded entity tags are passed through the existing identity-only working-set owner;
+  ObjectiveEvent target entity/subject provenance is retained as a neutral ThoughtEvent
+  sidecar for later recall, without fabricating facts or relations.
+- recycled or shorter re-tagged arena slots clear stale entity tags; missing/stale identities
+  fail closed. The route remains default-off and focused evidence does not qualify natural
+  `X/Y→A→B`, Goal, solver, value or planning capability.
+
 ## v0.221.0 — E3 emission snapshot row-contract governance
 
 - 将 emission-credit snapshot ABI 升为 v2：builder 必须显式声明 `positional`（已按候选行选取）或 `indexed`（完整容量按稳定行号索引），不再根据数组 shape 猜测；normalized 与 builder 拒绝负/重复/越界行、before/after 错配及 structural-port 长度错配。

@@ -289,6 +289,7 @@ class SubjectVMThoughtEventArena:
         self.child_reference_count[row, slot] = 0
         self.reactivation_count[row, slot] = 0
         self.last_reactivated_tick[row, slot] = -1
+        self.event_entity_tags[row, slot] = 0
 
     def _event_slot(self, row: int, event_id: int) -> int | None:
         matches = np.flatnonzero(
@@ -300,6 +301,19 @@ class SubjectVMThoughtEventArena:
         if matches.size != 1:
             raise ValueError("subject_vm ThoughtEvent identity is duplicated within a subject")
         return int(matches[0])
+
+    def event_slot(self, row: int, event_id: int) -> int | None:
+        """Return the retained slot for an exact event identity.
+
+        Consumers that receive a selected event must resolve the selected
+        identity itself.  Looking up the newest slot is unsafe when a query
+        selects an older event and a newer event has since been committed.
+        This small public seam keeps that lifecycle rule in the arena owner
+        rather than making adapters reach into the private storage helper.
+        """
+
+        normalized = self._rows(np.asarray([row], dtype=np.int32))
+        return self._event_slot(int(normalized[0]), int(event_id))
 
     def advance_rows(
         self,
@@ -1045,6 +1059,10 @@ class SubjectVMThoughtEventArena:
             raise ValueError("entity tag capacity exceeded")
         if np.any(values == 0):
             raise ValueError("entity tags must be positive stable ids")
+        # Tagging is a replacement operation.  Clear the bounded sidecar first
+        # so a shorter re-tag cannot retain stale identities from the previous
+        # event/provenance write.
+        self.event_entity_tags[int(row), slot] = 0
         self.event_entity_tags[int(row), slot, : values.size] = values
 
     def event_slots_tagged_with(self, row: int, entity_id: int, *, before_tick: int, excluded_ids=()):

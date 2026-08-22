@@ -2469,6 +2469,29 @@ class SubjectVMRuntime:
                 owner_subject_ids=self.storage.owner_subject_id,
                 accounting=self.thought_event_accounting,
             )
+            # Preserve explicit world target provenance as a bounded recall
+            # address.  This is an observer-neutral identity sidecar: it does
+            # not expose target facts, select a future target, or infer a
+            # relation.  The selected event consumer may later ingest the
+            # identity through the working-set owner after exact event-id
+            # lookup.  Stale/incomplete target provenance remains untagged.
+            target_entity_ids = getattr(batch, "target_entity_ids", None)
+            target_subject_ids = getattr(batch, "target_subject_ids", None)
+            if target_entity_ids is not None and target_subject_ids is not None:
+                target_entities = np.asarray(target_entity_ids, dtype=np.uint64)
+                target_subjects = np.asarray(target_subject_ids, dtype=np.uint64)
+                if target_entities.shape != (batch.rows.size,) or target_subjects.shape != (
+                    batch.rows.size,
+                ):
+                    raise ValueError("subject_vm ThoughtEvent target provenance must align")
+                for index in np.flatnonzero(
+                    emitted & (target_entities != 0) & (target_subjects != 0)
+                ).tolist():
+                    self.thought_event_arena.tag_event_entities(
+                        int(batch.rows[index]),
+                        int(batch.event_ids[index]),
+                        [int(target_entities[index])],
+                    )
         self._stage_carried_recall_request(batch)
         self._pending_thought_tokens = None
         self._pending_thought_event_address_keys = None

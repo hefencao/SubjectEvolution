@@ -1,6 +1,6 @@
 # SubjectEvolution 当前项目状态
 
-版本：**0.224.0**
+版本：**0.225.0**
 
 当前状态的机器入口是 `state/governance_manifest.json` 及 capability / experiment / hypothesis / decision / evidence 五个 registry；本页只保留当前能力边界、活动任务与下一合法动作。冻结数字与历史叙事只查 `docs/results/`，长期规则只查 manifest 指向的 `docs/alignment/` owner。
 
@@ -39,7 +39,6 @@ persistent reproduction Goal(X,Y)
 - ordered/legacy config schema 隔离，legacy carry 只接受 legacy request emission；QE0/QC0/MS0/MR0/IT0 行为保持原路径；
 - ordinal 原值在 `uint8` 物化前检查，拒绝整数回绕。
 组件结论与逐步例子见 `docs/results/SUBJECT_NN_R1_ORDERED_COGNITION_OPERATION_COMPONENT.md`。
-
 `SUBJECT-NN-R2` 进一步实现 default-off bounded entity/relation working set 与 neutral ingress：
 
 - current partner stable identity 与 energy 按最终 perception mask 在 CPU/GPU 一致产生；masked slot 的 identity/fact 同时归零；
@@ -56,7 +55,7 @@ persistent reproduction Goal(X,Y)
 
 R1/R2 不会让 X/Y→A→B 自动成立。当前仍缺：
 
-1. selected ThoughtEvent/relation evidence 尚未自动写入 working set；当前 production route 只有 explicit provenance API，R2 view 在本 world tick 内 immutable；
+1. selected ThoughtEvent 的 bounded identity provenance 已可通过 exact `(row,event_id)` lookup 自动写入 working set（v0.225，默认关闭）；relation endpoint 仍只能由 explicit provenance 提供，不能从 tags 共现推断，R2 view 在本 world tick 内 immutable；
 2. operation 还没有通用 consumer route，只能在 Shared Recall seam 使用；entity reference 已可在 candidate-compatible ordinary Action seam 作为 stable target transport，但尚无通用 request/contest/transfer operator；
 3. policy feasibility mask 在 sample 前仍拥有最终 Action 权；default-off pre-mask route 可以把普通 supply/demand residual 暴露给下一 activation，但不维持 Goal、不绕过 mask，也不把 residual 变成 utility；
 4. R3 candidate projection 与 parameterized SHARE/resource exchange 仍是窄的 feasibility/control 评估面；production 最小 transport 已保留 target/argument，但尚无通用 candidate comparison、operator 语义或 solver；
@@ -74,7 +73,7 @@ R1 关闭 carrier/order 子项，R2 关闭 current partner fact 与 bounded neut
 | 链路步骤 | 当前位置 | 关闭切片 |
 |---|---|---|
 | persistent Goal 与 `X.energy insufficient` residual 并存 | **已通（fixture 级）**：R3 candidate ABI + pre-mask residual 回流；stage-b 面板中 REPRODUCE 残差与 Goal 并存 | R3 |
-| recall/address A 与 A—B evidence 进入 working set | **部分**：R4 多证据召回 + identity-only auto-ingestion 组件面完成；本 fixture 求解路线消费 residual facts 而非 recalled evidence（G5-memory 未证明的根因） | R4 |
+| recall/address A 与 A—B evidence 进入 working set | **部分**：v0.225 已关闭 selected-event exact identity/provenance ingestion 与 stale-tag 生命周期面；relation 仍需 explicit provenance，且本 fixture 求解路线消费 residual facts 而非 recalled evidence（G5-memory 未证明的根因） | R4 |
 | `candidate(target=A)` prediction → insufficient residual | **已通（fixture 级）**：E2 route 图产候选 + R3 评估，A 不足残差回流下一 activation；0.222.0 起 candidate ABI 保留稳定 target sidecar 与实际 `cognition_ordinal` | R3/E2 |
 | 排除 A 后 address B、viable candidate 进 policy | **已通（fixture 级）**：失败残差经 staged ingress 释放 B；训练后首 activation 直发 B（G2） | E2/R3 |
 | ordinary world feedback 更新 prediction/relation/credit | **target transport 已通（sim-level）**：candidate-compatible intent 进入普通 resolver，stable target 在 immutable snapshot 解析，ObjectiveEvent 保留 target/argument provenance；default-off pre-mask residual 与 signed energy/raw SHARE control 可进入同一普通 settlement，但通用 request/contest operator 与自然 E6 消费仍开放 | E3/E4/E5/WORLD-INTENT |
@@ -87,9 +86,10 @@ R1 关闭 carrier/order 子项，R2 关闭 current partner fact 与 bounded neut
 **stage-b 已关闭（`DEC-SUBJECT-NN-R5-STAGE-B-FORMAL`：formal G6 4/4 fresh seeds 全门支持）；CAP 条目已入册；emission-learning 学习策略已准入（v0.220）**。当前开放问题按序：
 
 1. **P0 evidence integrity 已关闭（0.222.0）**：candidate route 保留 graph operation 的 stable target sidecar 与实际 `cognition_ordinal`；E6 binding 只接受 ObjectiveEvent 的显式 target provenance，owner ID 不再回退，合法 settlement subset 按 row 绑定。自然 E6/world 结果仍未因此自动获得能力晋升；已有窄实现继续保留为 default-off 对照。
-2. **E6 Part A 已冻结为不可准入**（`DEC-SUBJECT-NN-E6-PART-A-SOURCE-REVIEW`，v0.221）：canonical Action 的执行 seam 与既有掩码同源冗余；参数化候选无生产 intent 对应物——需 world-substrate 层面的参数化 intent 合同（TOPO-T0 相邻准入域）。**连续仿真探针仅作 recording-only**（v0.220.0）：自然模式 60 ticks 候选 60/60 发射、`missing_context=60`/`matched=0`；原 `carrier_consumption_ticks=71` 已改为 `ordinary_feedback_updated_targets=71`，runtime-owned `carrier_accounting` 的 staged/consumed batches/rows 均为 0，因此仍无自然消费证据。P0 E3 行约定、候选 target/ordinal 与 settlement target provenance 已分别治理；下一步进入 P1 per-match staging/context 生命周期与参数化 world intent 实现审查；
-3. **P1 world-intent 最小 transport 与 control 扩展已实现（0.224.0），完整 operator 仍开放**：`SUBJECT-NN-WORLD-INTENT` 的 default-off candidate route 可保留 stable `target_entity_id`、bounded argument coordinates/values、`cognition_ordinal` 与 candidate/policy provenance；world owner 在 immutable snapshot 中解析 live target，stale/dead fail-closed，并把 target/argument provenance 带入 ObjectiveEvent。新增的 pre-mask route 只计算普通 objective supply/demand residual；parameterized `SHARE` 只作为 role-neutral signed energy/raw-resource exchange control，受 source/receiver capacity arbitration 约束，并保持 legacy/disabled 等价。不一致 Action 不被隐式提升为 selector；尚无通用 request/contest/transfer operator，不能把这段 transport/control 解释成 X/Y→A→B 或通用 solver。`X/Y→A→B`、固定 Action、target permutation/reversal 只作自然轨迹出现后的可选诊断，不是生成或资格硬门；不新增主体网络或 fixture-specific solver。
-4. `SUBSTRATE-01` 保持关闭；`TOPO-T0` 继续 hard-blocked。
+2. **P0 R4 selected provenance 生命周期已关闭（0.225.0）**：selected event 以 exact `(row,event_id)` 查找，全部 bounded tags 经既有 identity-only working-set owner 写入；ObjectiveEvent target provenance 只作为中性 sidecar；槽位回收/re-tag 会清除旧 tags，missing/stale/不对齐 fail-closed。该组件不提供 relation 推断、Goal、solver 或自然链证据；R3/E2/E3/E4/E5/R5 与 v0.224 窄能力继续保留为 default-off fallback/control。
+3. **E6 Part A 已冻结为不可准入**（`DEC-SUBJECT-NN-E6-PART-A-SOURCE-REVIEW`，v0.221）：canonical Action 的执行 seam 与既有掩码同源冗余；参数化候选无生产 intent 对应物——需 world-substrate 层面的参数化 intent 合同（TOPO-T0 相邻准入域）。**连续仿真探针仅作 recording-only**（v0.220.0）：自然模式 60 ticks 候选 60/60 发射、`missing_context=60`/`matched=0`；原 `carrier_consumption_ticks=71` 已改为 `ordinary_feedback_updated_targets=71`，runtime-owned `carrier_accounting` 的 staged/consumed batches/rows 均为 0，因此仍无自然消费证据。P0 E3 行约定、候选 target/ordinal 与 settlement target provenance 已分别治理；下一步进入 P1 per-match staging/context 生命周期与参数化 world intent 实现审查；
+4. **P1 world-intent 最小 transport 与 control 扩展已实现（0.224.0），完整 operator 仍开放**：`SUBJECT-NN-WORLD-INTENT` 的 default-off candidate route 可保留 stable `target_entity_id`、bounded argument coordinates/values、`cognition_ordinal` 与 candidate/policy provenance；world owner 在 immutable snapshot 中解析 live target，stale/dead fail-closed，并把 target/argument provenance 带入 ObjectiveEvent。新增的 pre-mask route 只计算普通 objective supply/demand residual；parameterized `SHARE` 只作为 role-neutral signed energy/raw-resource exchange control，受 source/receiver capacity arbitration 约束，并保持 legacy/disabled 等价。不一致 Action 不被隐式提升为 selector；尚无通用 request/contest/transfer operator，不能把这段 transport/control 解释成 X/Y→A→B 或通用 solver。`X/Y→A→B`、固定 Action、target permutation/reversal 只作自然轨迹出现后的可选诊断，不是生成或资格硬门；不新增主体网络或 fixture-specific solver。
+5. `SUBSTRATE-01` 保持关闭；`TOPO-T0` 继续 hard-blocked。
 
 ## 5. 当前可复用能力与冻结边界
 
@@ -125,7 +125,7 @@ SubjectEvolution
 │   ├── [ADMITTED] R3 pre-mask candidate / feasibility residual
 │   │   └── [DONE] v0.204.0 组件实现：candidate ABI + evaluate_action_candidates + gated residual ingress + 6 项 mechanism tests（bounded FULL 55/55 通过）
 │   ├── [ADMITTED] SUBJECT-NN-R4 multi-evidence recall + entity addressing
-│   │   └── [SUBSLICE 1 DONE] v0.211.0 visited set / arena 实体标签 / 有序多证据选择；子切片 1/2/3 已交付（v0.211–v0.213）；R4 组件面完成 ✅
+│   │   └── [DONE] v0.211–v0.213 visited set / entity tags / ordered K ingress；v0.225 exact selected-event provenance ingestion + recycled-tag fail-closed 生命周期治理 ✅（默认关闭）
 │   ├── [ADMITTED] SUBJECT-NN-R5 trajectory credit / 深链压缩
 │   │   ├── [STAGE A DONE] v0.214.0 轨迹记录组件（carrier 键/指纹/端口/残差补录；bounded FULL 通过）
 │   │   ├── [STAGE B DEV PARTIAL] v0.215.0 sim-level credit-consumption loop：G1/G2/G4/G5-credit 4/4 seeds 支持；G3/G5-memory 未证明（机制面边界，诚实记录）；formal 待 target freeze

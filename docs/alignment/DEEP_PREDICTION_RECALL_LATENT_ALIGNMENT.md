@@ -147,7 +147,7 @@ latent Goal / unresolved constraint
 
 1. 明确 Goal 与 feasibility/prediction residual 必须并存；
 2. 建立 graph-emission-order-preserving cognition operation carrier，不用 stop/priority sidecar（R1 已支持）；
-3. 让 current/provenance-resolved entity 与 relation references 进入 bounded working set（R2 组件已支持；selected recall 自动 ingestion 仍开放）；
+3. 让 current/provenance-resolved entity 与 relation references 进入 bounded working set（R2 与 v0.225 selected identity-only ingestion 已支持；relation endpoint 仍需 explicit provenance）；
 4. 让 prediction 在 feasibility mask 前评估 `Action + target + bounded arguments` 并回传 residual（R3 待准入）；
 5. 完整深链成立后，再检查 delayed/process credit 能否把它压缩为浅映射；
 6. 只有 concrete owner gap 通过 governance gate 后才准入对应 runtime slice；Desire 继续 parked。
@@ -188,7 +188,7 @@ PRED-QE0 因此只准入 default-off ephemeral `graph token -> Shared Recall Req
 
 ## 13. SUBJECT-NN-R0：从单 query recursion 转为实体寻址求解链
 
-QE0/MS0/IT0 证明了 request carrier、bounded microstep 与 ordered ThoughtEvent identity 的局部机制；R1/R2 又分别补上 fixed-budget ordered operation 与 bounded neutral entity/relation reference。current production loop 仍每步只读一个 selected event，且没有 automatic recall-to-working-set update 或通用 parameterized candidate solver。v0.224 的 default-off pre-mask residual/resource exchange 只是普通事实回流与 world control，不是 deep recall 或 Goal owner。`X/Y reproduction -> energy residual -> A -> B` 说明，deep recall 的目标不是简单增加同一 query 的次数，而是让每次 recall/prediction result 改写下一 operation 的结构引用，同时保留原 Goal。
+QE0/MS0/IT0 证明了 request carrier、bounded microstep 与 ordered ThoughtEvent identity 的局部机制；R1/R2 又分别补上 fixed-budget ordered operation 与 bounded neutral entity/relation reference。v0.225 已提供 exact selected-event identity-only ingestion，但 current production loop 仍每步只读一个 selected event，relation endpoint 仍需 explicit provenance，且没有通用 parameterized candidate solver。v0.224 的 default-off pre-mask residual/resource exchange 只是普通事实回流与 world control，不是 deep recall 或 Goal owner。`X/Y reproduction -> energy residual -> A -> B` 说明，deep recall 的目标不是简单增加同一 query 的次数，而是让每次 recall/prediction result 改写下一 operation 的结构引用，同时保留原 Goal。
 
 当前最小顺序是：R1 ordered operation carrier（已支持）→ R2 bounded entity/relation references（组件已支持）→ R3 pre-mask candidate/residual prediction → R4 multi-evidence working-set update → R5 trajectory-depth compression。详细字段与切片 claim boundary 由 `docs/迭代/v0.201_实体神经认知架构恢复.md` 负责。
 

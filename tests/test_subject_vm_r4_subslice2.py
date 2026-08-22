@@ -10,6 +10,7 @@ from se.subject_vm import SubjectVMRuntime
 from se.subject_vm.thought_event import SubjectVMThoughtEventAppendBatch, SubjectVMThoughtEventAccounting
 from se.runtime.subject_vm_activation import ingest_selected_event_tags
 from tests.test_subject_vm_r4_multi_evidence import _arena, _commit
+from tests.test_subject_vm_thought_event_t1 import _event, _express, _runtime
 
 
 def _runtime_with_working_set_and_flag(flag: bool):
@@ -132,3 +133,114 @@ def test_disabled_flag_is_noop() -> None:
         )
         == 0
     )
+
+
+def test_selected_event_identity_is_not_replaced_by_newer_latest_event() -> None:
+    runtime, rows = _runtime_with_working_set_and_flag(flag=True)
+    arena = _arena()
+    _commit(arena, 0, tick=2, event_id=100, entity_id=11, subject_id=101)
+    arena.tag_event_entities(0, 100, [12, 13])
+    _commit(arena, 0, tick=3, event_id=101, entity_id=11, subject_id=101)
+    arena.tag_event_entities(0, 101, [12])
+    runtime.thought_event_arena = arena
+
+    selection = SimpleNamespace(
+        selected=np.asarray([True], dtype=bool),
+        event_ids=np.asarray([100], dtype=np.uint64),
+    )
+    written = ingest_selected_event_tags(
+        runtime,
+        rows=rows,
+        selection=selection,
+        alive=np.asarray([True, True, True]),
+        world_entity_ids=np.asarray([11, 12, 13], dtype=np.uint64),
+        world_subject_ids=np.asarray([101, 102, 103], dtype=np.uint64),
+        tick=5,
+    )
+    assert written == 2
+    owner = runtime.entity_relation_working_set_owner
+    assert owner is not None
+    assert set(int(value) for value in owner.entity_id[0].tolist()) >= {11, 12, 13}
+    assert not bool(owner.entity_fact_present[0, 1:].any())
+
+
+def test_missing_selected_event_fails_closed_without_working_set_write() -> None:
+    runtime, rows = _runtime_with_working_set_and_flag(flag=True)
+    arena = _arena()
+    _commit(arena, 0, tick=2, event_id=100, entity_id=11, subject_id=101)
+    arena.tag_event_entities(0, 100, [12])
+    runtime.thought_event_arena = arena
+
+    selection = SimpleNamespace(
+        selected=np.asarray([True], dtype=bool),
+        event_ids=np.asarray([999], dtype=np.uint64),
+    )
+    assert (
+        ingest_selected_event_tags(
+            runtime,
+            rows=rows,
+            selection=selection,
+            alive=np.asarray([True, True, True]),
+            world_entity_ids=np.asarray([11, 12, 13], dtype=np.uint64),
+            world_subject_ids=np.asarray([101, 102, 103], dtype=np.uint64),
+            tick=5,
+        )
+        == 0
+    )
+    owner = runtime.entity_relation_working_set_owner
+    assert owner is not None
+    assert owner.entity_id[0, 1:].tolist() == [0, 0, 0]
+
+
+def test_objective_target_provenance_becomes_recall_identity_sidecar() -> None:
+    runtime = _runtime(thought_event=True, capacity=2, active=1)
+    _express(runtime)
+    runtime.activate(
+        rows=np.asarray([0], dtype=np.int32),
+        input_values=np.zeros((1, 16), dtype=np.float32),
+        tick=1,
+        output_width=8,
+    )
+    event = _event(runtime, event_id=901, tick=1)
+    event = replace(
+        event,
+        target_subject_ids=np.asarray([102], dtype=np.uint64),
+        target_entity_ids=np.asarray([12], dtype=np.uint64),
+    )
+    runtime.commit_objective_events(event)
+    arena = runtime.thought_event_arena
+    assert arena is not None
+    slot = arena.event_slot(0, 901)
+    assert slot is not None
+    assert arena.event_entity_tags[0, slot, 0] == 12
+
+
+def test_recycled_event_slot_cannot_retain_old_entity_tags() -> None:
+    runtime, rows = _runtime_with_working_set_and_flag(flag=True)
+    arena = _arena(row_capacity=2)
+    _commit(arena, 0, tick=2, event_id=100, entity_id=11, subject_id=101)
+    arena.tag_event_entities(0, 100, [12, 13])
+    # The helper arena has a bounded ring; advance until event 100 is recycled.
+    _commit(arena, 0, tick=3, event_id=101, entity_id=11, subject_id=101)
+    _commit(arena, 0, tick=4, event_id=102, entity_id=11, subject_id=101)
+    arena.tag_event_entities(0, 102, [12])
+    runtime.thought_event_arena = arena
+
+    selection = SimpleNamespace(
+        selected=np.asarray([True], dtype=bool),
+        event_ids=np.asarray([102], dtype=np.uint64),
+    )
+    written = ingest_selected_event_tags(
+        runtime,
+        rows=rows,
+        selection=selection,
+        alive=np.asarray([True, True, True]),
+        world_entity_ids=np.asarray([11, 12, 13], dtype=np.uint64),
+        world_subject_ids=np.asarray([101, 102, 103], dtype=np.uint64),
+        tick=10,
+    )
+    assert written == 1
+    owner = runtime.entity_relation_working_set_owner
+    assert owner is not None
+    assert 12 in set(int(value) for value in owner.entity_id[0].tolist())
+    assert 13 not in set(int(value) for value in owner.entity_id[0].tolist())

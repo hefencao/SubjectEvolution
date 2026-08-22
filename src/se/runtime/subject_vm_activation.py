@@ -168,6 +168,7 @@ def subject_vm_action_potentials(
     )
     selected_rows_by_step: list[int] = []
     selected_event_ids_by_step: list[tuple[int, ...]] = []
+    selected_provenance_ingested_by_step: list[int] = []
     internal_thought_event_ids_by_step: list[tuple[int, ...]] = []
     requested_rows_by_step: list[int] = []
     executed_rows_by_step: list[int] = []
@@ -315,6 +316,19 @@ def subject_vm_action_potentials(
                 current_result.feedback_plasticity is not None
             )
             selection = getattr(runtime, "last_thought_event_recall_selection", None)
+            selected_provenance_ingested_by_step.append(
+                ingest_selected_event_tags(
+                    runtime,
+                    rows=current_rows,
+                    selection=selection,
+                    alive=simulation.entities.alive,
+                    world_entity_ids=simulation.entities.entity_id,
+                    world_subject_ids=simulation.entities.primary_subject_id,
+                    tick=int(simulation.tick),
+                )
+                if selection is not None
+                else 0
+            )
             selected_rows_by_step.append(
                 0 if selection is None else int(np.count_nonzero(selection.selected))
             )
@@ -436,6 +450,19 @@ def subject_vm_action_potentials(
             internal_eligibility_write_steps += int(current_result.eligibility_usage is not None)
             internal_feedback_plasticity_steps += int(current_result.feedback_plasticity is not None)
             selection = getattr(runtime, "last_thought_event_recall_selection", None)
+            selected_provenance_ingested_by_step.append(
+                ingest_selected_event_tags(
+                    runtime,
+                    rows=current_rows,
+                    selection=selection,
+                    alive=simulation.entities.alive,
+                    world_entity_ids=simulation.entities.entity_id,
+                    world_subject_ids=simulation.entities.primary_subject_id,
+                    tick=int(simulation.tick),
+                )
+                if selection is not None
+                else 0
+            )
             selected_rows_by_step.append(
                 0 if selection is None else int(np.count_nonzero(selection.selected))
             )
@@ -486,6 +513,9 @@ def subject_vm_action_potentials(
         "extra_activation_row_count": int(sum(executed_rows_by_step)),
         "selected_rows_by_step": tuple(selected_rows_by_step),
         "selected_event_ids_by_step": tuple(selected_event_ids_by_step),
+        "selected_provenance_ingested_by_step": tuple(
+            selected_provenance_ingested_by_step
+        ),
         "internal_thought_event_ids_by_step": tuple(internal_thought_event_ids_by_step),
         "internal_eligibility_write_steps": int(internal_eligibility_write_steps),
         "internal_feedback_plasticity_steps": int(internal_feedback_plasticity_steps),
@@ -654,9 +684,15 @@ def ingest_selected_event_tags(
     world_subject_ids,
     tick,
 ) -> int:
-    """R4 auto-ingestion: write selected events' entity tags into the working
-    set identity-only via the existing explicit seam.  Returns the number of
-    references written; zero when disabled or no tags exist."""
+    """Ingest selected event identities into the bounded working set.
+
+    The selected event id is the only lookup key.  In particular, this must
+    not use ``latest_slot``: a query may select an older event while a newer
+    event is retained in the same arena row.  Every tagged identity is passed
+    through the existing lifecycle-checked explicit seam and remains
+    identity-only; no current energy/fact bit or relation endpoint is
+    fabricated.  The return value counts identity references written.
+    """
 
     recall_cfg = runtime.cfg.thought_event.recall if getattr(runtime.cfg, "thought_event", None) else None
     if recall_cfg is None or not bool(getattr(recall_cfg, "auto_ingest_selected_provenance", False)):
@@ -666,34 +702,42 @@ def ingest_selected_event_tags(
         return 0
     selected = np.asarray(selection.selected, dtype=bool)
     event_ids = np.asarray(selection.event_ids, dtype=np.uint64)
+    selected_rows = np.asarray(rows, dtype=np.int32)
+    if selected.shape != selected_rows.shape or event_ids.shape != selected_rows.shape:
+        raise ValueError("selected event provenance rows must align")
     arena = runtime.thought_event_arena
+    if arena is None:
+        return 0
     written = 0
-    for index, row in enumerate(np.asarray(rows, dtype=np.int32).tolist()):
+    live_entity_ids = np.asarray(world_entity_ids, dtype=np.uint64)
+    live_subject_ids = np.asarray(world_subject_ids, dtype=np.uint64)
+    for index, row in enumerate(selected_rows.tolist()):
         if not bool(selected[index]):
             continue
-        slot = arena.latest_slot(row)
-        if slot is None or int(arena.event_id[row, slot]) != int(event_ids[index]):
+        event_id = int(event_ids[index])
+        if event_id == 0:
+            continue
+        slot = arena.event_slot(int(row), event_id)
+        if slot is None:
             continue
         tags = arena.event_entity_tags[row, slot]
         for value in tags.tolist():
             if value == 0:
                 continue
-            subject = world_subject_ids[world_entity_ids == value]
+            subject = live_subject_ids[live_entity_ids == np.uint64(value)]
             if subject.size != 1:
                 continue
-            before = int(owner.entity_id[row].size) and np.count_nonzero(owner.entity_id[row])
             owner.record_entity_references(
                 rows=np.asarray([row], dtype=np.int32),
                 entity_ids=np.asarray([value], dtype=np.uint64),
                 subject_ids=np.asarray([subject[0]], dtype=np.uint64),
                 present=np.asarray([True], dtype=bool),
-                alive=alive,
-                world_entity_ids=world_entity_ids,
-                world_subject_ids=world_subject_ids,
+                alive=np.asarray(alive, dtype=bool),
+                world_entity_ids=live_entity_ids,
+                world_subject_ids=live_subject_ids,
                 tick=int(tick),
             )
             written += 1
-            break  # identity-only: one reference per selected event per tick
     return written
 
 
