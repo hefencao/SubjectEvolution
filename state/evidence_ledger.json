@@ -2405,6 +2405,19 @@
         "tests/test_subject_vm_action_candidate_r3.py"
       ],
       "claim_boundary": "Component only: candidates are caller/study-constructed for mechanism verification; the graph does not yet learn to emit them, residuals are not value, Goal persistence is not claimed, automatic recall ingestion/multi-evidence recall/trajectory compression stay in later slices."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-R3-CANDIDATE-EMISSION-REVIEW",
+      "experiment_id": "SUBJECT-NN-R3",
+      "class": "ARCHITECTURE_SOURCE_REVIEW",
+      "status": "EMISSION_GAPS_IDENTIFIED_SLICE_NOT_ADMITTED",
+      "summary": "Source review of spontaneous candidate emission: emit_graph_token_cognition_operation projects graph tokens through fixed query_token_ports with Shared Recall as the only consumer; no output-port contract maps token coordinates to candidate fields (Action identity, entity reference slots, argument coordinates); feedback plasticity does not touch the token-to-operation projection and PC0 process credit has no emission-correctness scorer; unexecuted emissions receive no world outcome signal, leaving R3 residuals as the only内生 evaluation evidence. Freezes A-E competing explanations and proposes a read-only emission observer (SUBJECT-NN-E1) as the minimal next study.",
+      "artifacts": [
+        "docs/迭代/v0.205_candidate_emission_review.md",
+        "src/se/subject_vm/recall_request.py",
+        "src/se/subject_vm/entity_relation_working_set.py"
+      ],
+      "claim_boundary": "Source review only: no emission capability exists or is claimed; no emission-learning implementation is admitted; observer outputs must not feed back into the subject path."
     }
   ]
 }

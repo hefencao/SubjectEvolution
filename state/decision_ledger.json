@@ -1545,6 +1545,17 @@
       ],
       "source_doc": "docs/迭代/v0.204_R3_完整candidate与feasibility_residual回流.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-R3-EMISSION-REVIEW",
+      "status": "SOURCE_REVIEW_FROZEN_SLICE_NOT_ADMITTED",
+      "decision": "Freeze the candidate-emission source review (docs/迭代/v0.205_candidate_emission_review.md): spontaneous emission currently has no output-port contract mapping token coordinates to candidate fields, no emission-local credit carrier, and no world signal for unexecuted emissions; R3 residuals are the only endogenous evaluation evidence. A-E competing explanations are frozen. The minimal next step is the read-only SUBJECT-NN-E1 emission observer study; emission-learning implementation stays inadmissible until E1 separates exposure from owner/value/selection/identifiability explanations.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R3-CANDIDATE-RESIDUAL-COMPONENT",
+        "EVID-SUBJECT-NN-R3-CANDIDATE-EMISSION-REVIEW"
+      ],
+      "source_doc": "docs/迭代/v0.205_candidate_emission_review.md",
+      "next_experiment_ids": []
     }
   ]
 }

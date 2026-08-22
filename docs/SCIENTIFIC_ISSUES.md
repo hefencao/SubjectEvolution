@@ -20,7 +20,7 @@
 | ENV-01 | 环境多元性是否足以支撑更一般主体能力 | 已有 multi-axis object/process/niche/custody substrate，正式多元资格仍 parked；PSR-01 曾因 substrate 符号类完全冗余中止，说明 fixture 可辨识性可退化 | 先推进主体 cognition；不得按 alive、谱系比例或单资源库存闭环调环境。R5 级 formal 前置：跨 fixture 家族迁移性诊断；符号类/结构冗余静态检查并入 fixture-health gate |
 | LANG-01 | signal/communication 何时可称语言或认知 token | transport 与部分 communication substrate 已有，跨情境组合、指称与未见组合未资格 | 必须有符号置换、未见组合、因果使用与成本控制；不得把固定路标码叫词义 |
 | TOPO-T0 | 固定拓扑在何种观察下可解锁结构变异审查 | 所有 lifetime 学习目前限于固定拓扑参数级；cognition gap 本身不构成新增 topology owner 的理由 | 解锁判据（预先冻结）：固定拓扑下出现可复现的"参数学习不足以关闭的 cognition gap"，且 A/B/D/E 解释已逐项排除；此时才准入独立 mechanism-admission review。继续禁止以扩 audit、selector 或阈值代偿 |
-| SUBJECT-NN-R3-COMPONENT | 图何时能**自己形成并学习发射** candidate operation（而非 caller/study 构造） | v0.204.0 组件已支持：candidate ABI、objective residual 评估与 gated ingress 通过 mechanism tests 与 bounded FULL 55/55；候选目前由 caller/study 显式构造，图尚未学会在 ordinal 序列中自发产生 candidate emission（C 类 value/relevance 学习开放） | 在 R4/R5 前评估是否需要独立 emission-learning 切片；禁止 harness/oracle 代答 candidate 形成；residual 仍不得成为 value |
+| SUBJECT-NN-R3-COMPONENT | 图何时能**自己形成并学习发射** candidate operation（而非 caller/study 构造） | source review 已冻结断点与 A-E 竞争解释（v0.205_candidate_emission_review）：固定 query_token_ports 投影无 candidate 字段契约、无 emission 端口族/credit 载体、未执行 emission 无 world 信号，R3 residual 是唯一内生评估证据 | 最小下一步：SUBJECT-NN-E1 read-only emission observer 准入（study 侧统计 token 端口活性 × residual 符号，输出不回写主体）；E1 通过前禁止任何 emission-learning 实现 |
 
 ## 3. X/Y→A→B 当前识别问题
 

@@ -86,7 +86,7 @@ R1 关闭 carrier/order 子项，R2 关闭 current partner fact 与 bounded neut
 
 R3 组件已交付（v0.204.0，`DEC-SUBJECT-NN-R3-CANDIDATE-RESIDUAL-COMPONENT`）。当前开放问题按序：
 
-1. **candidate emission-learning 评估**（SCIENTIFIC_ISSUES `SUBJECT-NN-R3-COMPONENT`）：图能否在 ordinal 序列中自发形成 candidate operation；禁止 harness/oracle 代答；
+1. **SUBJECT-NN-E1 read-only emission observer**（source review 已冻结，`DEC-SUBJECT-NN-R3-EMISSION-REVIEW`）：study 侧统计 token 端口活性 × R3 residual 符号，输出不回写主体；E1 通过前禁止 emission-learning 实现；
 2. **R4 multi-evidence recall / visited set** 与 automatic recall→working-set ingestion：entity/relation 身份接入 ThoughtEvent 寻址一并设计；
 3. **R5 trajectory credit / 深链压缩**：完整链可执行后进行，formal 前置 fixture 迁移性与功效预检；
 4. 热路径向量化 + `normalized()` 缓存（shared runtime 工程单元，需 FULL）；
