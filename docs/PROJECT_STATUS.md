@@ -123,6 +123,7 @@ SubjectEvolution
 │   │   └── [DONE] v0.208.0 组件实现：emission 键控快照捕获 + apply_emission_credit exact-binding（bounded FULL 通过）
 │   ├── [ADMITTED] SUBJECT-NN-E4 settlement→emission credit binding
 │   │   └── [DONE] v0.209.0 组件实现：join key 绑定 + 二元符号一致性证据 + 三重 cut（bounded FULL 通过）
+│   ├── [ADMITTED] SUBJECT-NN-E5 carrier→delayed-feedback consumption gate (design frozen, implementation pending)
 │   ├── [ADMITTED] R3 pre-mask candidate / feasibility residual
 │   │   └── [DONE] v0.204.0 组件实现：candidate ABI + evaluate_action_candidates + gated residual ingress + 6 项 mechanism tests（bounded FULL 55/55 通过）
 │   ├── [HOLD] PRED-OA0 objective assessor preregistration

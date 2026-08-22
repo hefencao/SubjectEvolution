@@ -3209,6 +3209,52 @@
       "formal_evidence": false,
       "next_experiment_ids": [],
       "interpretation": "E4 freezes only the evidence-transport contract; measuring whether emissions improve over time belongs to R5/selection panels."
+    },
+    {
+      "id": "SUBJECT-NN-E5",
+      "status": "ADMITTED_DESIGN_FROZEN_IMPLEMENTATION_PENDING",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "source_doc": "docs/迭代/v0.209_E5_carrier_consumption_route.md",
+      "purpose": "Qualify and gate existing delayed-feedback consumption of E3 emission carriers: with a default-off flag, next same-row activation learned-gate deltas are confined to the carrier net-support set via the existing feedback-plasticity owner only.",
+      "stop_conditions": [
+        "Stop if consumption produces learned deltas outside the carrier net-support set.",
+        "Stop if a new optimizer/critic/second learning-write surface is required instead of the existing feedback-plasticity owner.",
+        "Stop if reward scalars, correct labels or observer scores participate in the consumption decision.",
+        "Stop if disabled-state traces of R1/R2/R3/E2/E4 change.",
+        "Stop if consumption directly alters action potentials/policy logits outside the existing sampled-policy eligibility contract."
+      ],
+      "support_conditions": [
+        "Default-off boolean on the existing feedback-plasticity config face gates consumption of E3 snapshots.",
+        "Mechanism test: single-carrier consumption support is a subset of the snapshot net-support set.",
+        "Carrier-cut (zeroed snapshot) and plasticity-cut (flag off) both yield exact-zero learned deltas.",
+        "Two sequential carriers consume without crosstalk; disabled equivalence holds.",
+        "Focused regressions cover PC0/E2/E3/E4 controls; impact-required bounded FULL passes."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNR0-B-OWNER",
+        "HYP-SUBNNR0-D-SELECTION",
+        "HYP-SUBNNR0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "default-off gating of the existing feedback-plasticity owner over E3 emission-keyed carriers; no new learning surface",
+      "mechanism_admission": {
+        "mechanism_kind": "route",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-R3-CANDIDATE-EMISSION-REVIEW"
+        ],
+        "existing_mechanisms_inadequate_reason": "The existing plasticity owner consumes recall/ThoughtEvent-keyed eligibility; without an explicit gated route for emission-keyed carriers the E1-E4 evidence transport cannot influence future token production through any qualified path."
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R3-CANDIDATE-EMISSION-REVIEW",
+        "EVID-SUBJECT-NN-E1-EMISSION-OBSERVER",
+        "EVID-SUBJECT-NN-E2-CANDIDATE-ROUTE-COMPONENT",
+        "EVID-SUBJECT-NN-E3-CREDIT-CARRIER-COMPONENT",
+        "EVID-SUBJECT-NN-E4-CREDIT-BINDING-COMPONENT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "next_experiment_ids": [],
+      "interpretation": "E5 freezes only the consumption-gate contract; emission-improvement measurement belongs to R5/selection panels."
     }
   ]
 }
