@@ -99,6 +99,7 @@ SUBJECT_VM_RECALLED_PREDICTION_ERROR_INGRESS_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_RECALLED_PREDICTION_ERROR_INGRESS_SCHEMA = "selected-thought-event-prediction-error-v1"
 SUBJECT_VM_CANDIDATE_RESIDUAL_INGRESS_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_CANDIDATE_RESIDUAL_INGRESS_SCHEMA = "pre-mask-action-candidate-residual-ingress-v1"
+SUBJECT_VM_CANDIDATE_RESIDUAL_INGRESS_V2_SCHEMA = "pre-mask-action-candidate-residual-ingress-v2"
 SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_SCHEMA = "bounded-heritable-feedback-ingress-v1"
 SUBJECT_VM_FEEDBACK_INGRESS_PHYSICAL_COST_DISABLED_SCHEMA = "disabled"
@@ -699,9 +700,32 @@ def subject_vm_candidate_residual_feedback_start(cfg: SubjectVMFeedbackIngressCo
 
 
 def subject_vm_candidate_residual_ingress_enabled(cfg: SubjectVMFeedbackIngressConfig) -> bool:
+    return cfg.candidate_residual_schema in {
+        SUBJECT_VM_CANDIDATE_RESIDUAL_INGRESS_SCHEMA,
+        SUBJECT_VM_CANDIDATE_RESIDUAL_INGRESS_V2_SCHEMA,
+    }
+
+
+def subject_vm_candidate_residual_identity_ingress_enabled(
+    cfg: SubjectVMFeedbackIngressConfig,
+) -> bool:
+    """G3R: v2 appends the staged candidate's own action identity one-hot."""
+
     return (
-        cfg.candidate_residual_schema == SUBJECT_VM_CANDIDATE_RESIDUAL_INGRESS_SCHEMA
+        cfg.candidate_residual_schema == SUBJECT_VM_CANDIDATE_RESIDUAL_INGRESS_V2_SCHEMA
     )
+
+
+def subject_vm_candidate_residual_segment_width(cfg: SubjectVMFeedbackIngressConfig) -> int:
+    """Return the graph-visible candidate-residual segment width (0 when off)."""
+
+    if not subject_vm_candidate_residual_ingress_enabled(cfg):
+        return 0
+    if subject_vm_candidate_residual_identity_ingress_enabled(cfg):
+        return int(SUBJECT_VM_CANDIDATE_RESIDUAL_FACT_WIDTH) + int(
+            SUBJECT_VM_FEEDBACK_ACTION_WIDTH
+        )
+    return int(SUBJECT_VM_CANDIDATE_RESIDUAL_FACT_WIDTH)
 
 
 def subject_vm_feedback_event_width(cfg: SubjectVMFeedbackIngressConfig) -> int:
@@ -709,8 +733,7 @@ def subject_vm_feedback_event_width(cfg: SubjectVMFeedbackIngressConfig) -> int:
     width = subject_vm_recalled_prediction_error_feedback_start(cfg)
     if subject_vm_recalled_prediction_error_ingress_enabled(cfg):
         width += int(SUBJECT_VM_MODULATION_FACT_WIDTH)
-    if subject_vm_candidate_residual_ingress_enabled(cfg):
-        width += int(SUBJECT_VM_CANDIDATE_RESIDUAL_FACT_WIDTH)
+    width += subject_vm_candidate_residual_segment_width(cfg)
     return width
 
 
@@ -3063,6 +3086,15 @@ def _validate_feedback_ingress(cfg: SubjectVMFeedbackIngressConfig) -> None:
         or float(cfg.recalled_prediction_error_clip) != 0.0
     ):
         raise ValueError("disabled recalled prediction error ingress requires exact defaults")
+    if subject_vm_candidate_residual_ingress_enabled(cfg):
+        if not 0.0 < float(cfg.candidate_residual_clip) <= 1_000_000.0:
+            raise ValueError("candidate residual ingress clip must be in (0, 1000000]")
+    elif (
+        cfg.candidate_residual_schema
+        != SUBJECT_VM_CANDIDATE_RESIDUAL_INGRESS_DISABLED_SCHEMA
+        or float(cfg.candidate_residual_clip) != 0.0
+    ):
+        raise ValueError("disabled candidate residual ingress requires exact defaults")
     evolution = cfg.evolution
     if evolution.enabled:
         if evolution.schema != SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_SCHEMA:

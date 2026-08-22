@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.218.0 — SUBJECT-NN-G3R: identity-tagged rejection ingress
+
+- 新增 default-off `pre-mask-action-candidate-residual-ingress-v2`：在 v1 四拒识坐标 `[present, feasible, residual, identity_bound]` 之后追加被 staged batch 自身 `action_ids` 的 8 坐标 Action one-hot（自产 provenance；空行全零；clip 永不作用于 one-hot 块）；段宽 4→12，`subject_vm_feedback_event_width` 精确核算三态（disabled/v1/v2）。
+- feedback ingress 校验对齐兄弟 face：v1/v2 启用要求 `candidate_residual_clip ∈ (0, 1e6]`，disabled 要求精确默认值。7 项确定性 mechanism tests 覆盖 one-hot 正确性、多行、缺席全零、clip 隔离、越界拒绝、v1 字节等价与校验规则。
+- 边界：身份坐标只来自 runtime 自有 staged candidates，不得承载 harness 标签；无 storage/checkpoint 数组、无新学习面；G3 恢复接线留待 v0.214 冻结面板内独立迭代。
+
 ## v0.215.0 — SUBJECT-NN-R5 stage b: sim-level credit-consumption loop
 
 - 面板 runner 重写为 sim-level loop：每 episode 驱动真实 `runtime.activate`；candidate 由图经 E2 结构端口产生，R3 pre-mask 评估，可行 candidate 作为普通 fixture 物理执行并把 ObjectiveEvent 提交进 runtime（真实结算事件）；E4 二元符号一致性事实写入 E3 载体、一次性 staged、E5 门控 plasticity 消费且 learned delta 限制在捕获净支持集。

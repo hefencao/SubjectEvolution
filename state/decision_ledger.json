@@ -1746,6 +1746,17 @@
       ],
       "source_doc": "docs/迭代/v0.217_G3R_identity_tagged_rejection_ingress.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-G3R-IDENTITY-REJECTION-COMPONENT",
+      "status": "COMPONENT_SUPPORTED_BOUNDARY_ACTIVE",
+      "decision": "Accept the v0.218.0 G3R component: default-off pre-mask-action-candidate-residual-ingress-v2 appends the staged batch's own action_ids as an exact 8-coordinate one-hot after the four rejection-fact coordinates; identity is self-provenance populated only from runtime-owned staged candidates, never clipped or label-sourced; width accounting is exact across disabled/v1/v2 and ingress validation mirrors sibling faces. Seven deterministic mechanism tests pass and focused regressions stay green. G3 recovery wiring inside the frozen v0.214 panel remains the separate next iteration and must not alter gates, seeds or thresholds.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R5-STAGE-B-DEVELOPMENT",
+        "EVID-SUBJECT-NN-G3R-COMPONENT"
+      ],
+      "source_doc": "docs/迭代/v0.217_G3R_identity_tagged_rejection_ingress.md",
+      "next_experiment_ids": []
     }
   ]
 }

@@ -2498,6 +2498,20 @@
         "tests/test_subject_vm_r5_stage_b_loop.py"
       ],
       "claim_boundary": "Development panel only on a deterministic single-row fixture: compression claim limited to executed ordinals and completion in this fixture; no general solver/planning/value claim; no formal qualification; fresh formal seeds stay unauthorized until canonical target freeze."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-G3R-COMPONENT",
+      "experiment_id": "SUBJECT-NN-G3R",
+      "class": "ENGINEERING_COMPONENT",
+      "status": "SUPPORTED_DEFAULT_OFF_FULL_VALIDATED",
+      "summary": "Default-off v2 candidate-residual rejection face appends the staged batch's own emitted Action identity as an exact one-hot after the four identity-free rejection coordinates: identity is populated only from runtime-owned staged candidates, never clipped, zero on absent rows, rejected when outside the canonical Action width, and the segment width accounting is exact across disabled/v1/v2. Ingress validation now requires a positive clip when enabled and exact defaults when disabled. Seven deterministic mechanism tests cover one-hot correctness, multi-row alignment, absent-batch zeros, clip isolation, out-of-range rejection, v1 byte equivalence and validation rules.",
+      "artifacts": [
+        "docs/迭代/v0.217_G3R_identity_tagged_rejection_ingress.md",
+        "src/se/subject_vm/config.py",
+        "src/se/subject_vm/feedback_ingress.py",
+        "tests/test_subject_vm_g3r_identity_rejection.py"
+      ],
+      "claim_boundary": "Face component only: identity coordinates are self-provenance fact inputs for ordinary graph routing; no correctness-label source exists, no recovery wiring has been measured yet, and no G3 claim is made by this component."
     }
   ]
 }

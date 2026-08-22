@@ -3411,7 +3411,7 @@
     },
     {
       "id": "SUBJECT-NN-G3R",
-      "status": "ADMITTED_DESIGN_FROZEN_IMPLEMENTATION_PENDING",
+      "status": "COMPLETE_COMPONENT_SUPPORTED",
       "evidence_class": "ENGINEERING_COMPONENT",
       "source_doc": "docs/迭代/v0.217_G3R_identity_tagged_rejection_ingress.md",
       "purpose": "Close the G3 recovery owner gap admitted by DEC-SUBJECT-NN-G3-RECOVERY-SOURCE-REVIEW: extend the staged pre-mask rejection fact face with the subject's own emitted Action identity one-hot (self-provenance), so identity-conditioned unlearning becomes expressible without any harness answer entering the subject path.",
@@ -3441,12 +3441,14 @@
         "existing_mechanisms_inadequate_reason": "The v1 residual ingress segment is identity-free [present, feasible, residual, identity_bound]; settled-event feedback exposes action one-hot only for executed settlements, and infeasible candidates are never executed by the frozen R3 boundary, so rejected-intent identity cannot reach the graph through any existing face."
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-R5-STAGE-B-DEVELOPMENT"
+        "EVID-SUBJECT-NN-R5-STAGE-B-DEVELOPMENT",
+        "EVID-SUBJECT-NN-G3R-COMPONENT"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
       "next_experiment_ids": [],
-      "interpretation": "Admission freezes only the mechanism-face contract and its acceptance tests; G3 recovery wiring inside the frozen v0.214 panel remains a separate iteration and must not alter gates, seeds or thresholds."
+      "interpretation": "Admission freezes only the mechanism-face contract and its acceptance tests; G3 recovery wiring inside the frozen v0.214 panel remains a separate iteration and must not alter gates, seeds or thresholds.",
+      "result_summary": "v0.218.0 delivered the default-off pre-mask-action-candidate-residual-ingress-v2 face: the four rejection-fact coordinates are followed by an 8-coordinate one-hot of the staged batch's own action_ids (self-provenance; empty rows all-zero; clip never applied to the identity block); segment width accounting is exact across disabled/v1/v2 (0/4/12) and feedback event width follows; ingress validation now mirrors sibling faces (enabled requires clip in (0,1e6], disabled requires exact defaults). 7 deterministic mechanism tests pass; focused regressions R3/E2/E3/E4/E5/R5-a/R5-loop/deep-chain/FBI1 all green (51 passed)."
     }
   ]
 }

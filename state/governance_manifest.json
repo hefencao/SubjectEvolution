@@ -34,7 +34,7 @@
     "id": "SUBJECT-NN-R5-STAGE-B",
     "type": "EXPERIMENT",
     "status": "DEVELOPMENT_PARTIAL_G1_G2_G4_G5CREDIT_SUPPORTED",
-    "purpose": "Sim-level credit-consumption loop delivered: G1/G2/G4 and G5-credit direction supported 4/4 development seeds; G3 B-reversal recovery and G5 memory-cut damage not demonstrated (identity-free residual facts; residual-fact-based solving route). No compression qualification claim; formal seeds stay unauthorized until canonical target freeze."
+    "purpose": "Sim-level credit-consumption loop delivered (G1/G2/G4/G5-credit 4/4 dev seeds); G3 recovery face implemented (G3R v2 rejection ingress, component-supported) with recovery wiring as the next iteration; G5-memory fixture contract still open. No compression qualification claim; formal seeds stay unauthorized until canonical target freeze."
   },
   "active_experiment_id": "SUBJECT-NN-R5-STAGE-B",
   "next_experiment_ids": [],
@@ -141,7 +141,8 @@
     "DEC-SUBJECT-NN-R5-STAGE-B-PANEL-DESIGN",
     "DEC-SUBJECT-NN-R5-STAGE-B-SIMLOOP-COMPONENT",
     "DEC-SUBJECT-NN-G3-RECOVERY-SOURCE-REVIEW",
-    "DEC-SUBJECT-NN-G3R-IDENTITY-REJECTION-ADMISSION"
+    "DEC-SUBJECT-NN-G3R-IDENTITY-REJECTION-ADMISSION",
+    "DEC-SUBJECT-NN-G3R-IDENTITY-REJECTION-COMPONENT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

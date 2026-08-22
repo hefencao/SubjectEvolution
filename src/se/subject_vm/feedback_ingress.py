@@ -23,8 +23,12 @@ from .config import (
     SUBJECT_VM_KNOWLEDGE_RESPONSE_CONTEXT_BITS,
     SUBJECT_VM_KNOWLEDGE_RESPONSE_OUTCOME_WIDTH,
     SUBJECT_VM_MODULATION_FACT_WIDTH,
+    SUBJECT_VM_CANDIDATE_RESIDUAL_FACT_WIDTH,
+    SUBJECT_VM_FEEDBACK_ACTION_WIDTH,
     subject_vm_candidate_residual_feedback_start,
+    subject_vm_candidate_residual_identity_ingress_enabled,
     subject_vm_candidate_residual_ingress_enabled,
+    subject_vm_candidate_residual_segment_width,
     subject_vm_feedback_event_width,
     subject_vm_prediction_error_feedback_start,
     subject_vm_prediction_error_ingress_enabled,
@@ -490,7 +494,13 @@ def read_latest_objective_feedback(
         residual_start = subject_vm_candidate_residual_feedback_start(
             storage.cfg.feedback_ingress
         )
-        residual_stop = residual_start + SUBJECT_VM_CANDIDATE_RESIDUAL_FACT_WIDTH
+        identity_enabled = subject_vm_candidate_residual_identity_ingress_enabled(
+            storage.cfg.feedback_ingress
+        )
+        segment_width = subject_vm_candidate_residual_segment_width(
+            storage.cfg.feedback_ingress
+        )
+        residual_stop = residual_start + segment_width
         residual_clip = float(storage.cfg.feedback_ingress.candidate_residual_clip)
         if candidate_residual_batch is not None:
             residual_rows = np.asarray(candidate_residual_batch.rows, dtype=np.int32)
@@ -502,10 +512,30 @@ def read_latest_objective_feedback(
             residual_values = np.asarray(
                 candidate_residual_batch.feedback_values(), dtype=np.float32
             )
+            expected_value_width = SUBJECT_VM_CANDIDATE_RESIDUAL_FACT_WIDTH + (
+                SUBJECT_VM_FEEDBACK_ACTION_WIDTH if identity_enabled else 0
+            )
             if residual_values.shape != (count, SUBJECT_VM_CANDIDATE_RESIDUAL_FACT_WIDTH):
                 raise ValueError("candidate residual values shape mismatch")
             if not np.all(np.isfinite(residual_values)):
                 raise ValueError("candidate residual values must be finite")
+            action_one_hot = None
+            if identity_enabled:
+                # G3R self-provenance: one-hot over the batch's OWN emitted
+                # action ids; never populated from any external label source.
+                action_ids = np.asarray(candidate_residual_batch.action_ids, dtype=np.int16)
+                if action_ids.shape != (count,):
+                    raise ValueError("candidate residual action ids must align with rows")
+                if np.any(action_ids < 0) or np.any(
+                    action_ids >= SUBJECT_VM_FEEDBACK_ACTION_WIDTH
+                ):
+                    raise ValueError("candidate residual action id outside the Action width")
+                action_one_hot = np.zeros(
+                    (count, SUBJECT_VM_FEEDBACK_ACTION_WIDTH), dtype=np.float32
+                )
+                present_mask = np.asarray(candidate_residual_batch.present, dtype=bool)
+                for index in np.flatnonzero(present_mask).tolist():
+                    action_one_hot[index, int(action_ids[index])] = 1.0
             for index in np.flatnonzero(
                 np.asarray(candidate_residual_batch.present, dtype=bool)
             ).tolist():
@@ -514,7 +544,15 @@ def read_latest_objective_feedback(
                 )
                 clipped[0] = 1.0
                 clipped[3] = residual_values[index, 3]
-                values[index, residual_start:residual_stop] = clipped.astype(np.float32)
+                row_values = np.zeros(segment_width, dtype=np.float32)
+                row_values[:SUBJECT_VM_CANDIDATE_RESIDUAL_FACT_WIDTH] = clipped.astype(
+                    np.float32
+                )
+                if action_one_hot is not None:
+                    row_values[SUBJECT_VM_CANDIDATE_RESIDUAL_FACT_WIDTH:] = action_one_hot[
+                        index
+                    ]
+                values[index, residual_start:residual_stop] = row_values
 
     return SubjectVMFeedbackIngressBatch(
         tick=int(tick),
