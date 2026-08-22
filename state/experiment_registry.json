@@ -1,7 +1,9 @@
 {
   "format_version": 1,
   "active_experiment_id": "SUBJECT-NN-R5-STAGE-B",
-  "next_experiment_ids": [],
+  "next_experiment_ids": [
+    "SUBJECT-NN-WORLD-INTENT"
+  ],
   "experiments": [
     {
       "id": "SG-55",
@@ -3537,6 +3539,52 @@
       "next_experiment_ids": [],
       "interpretation": "Part B delivered (v0.219.0). Part A source review (docs/迭代/v0.221_E6_partA_source_review.md) found the execution seam vacuous for canonical actions (mask already covers them from the same objective source) and undefined for parameterized candidates (production intents have no target-parameter channel); parameterized intents are a separate world-substrate admission domain adjacent to TOPO-T0. The v0.220 continuous probe is recording-only: its natural 60-tick run with a founder-injected emitter produced candidates in 60/60 ticks while scheduling counted missing_context=60 and matched=0, confirming the missing evaluation-context boundary but not natural carrier consumption. Its reported carrier_consumption_ticks=71 is aggregate ordinary feedback-plasticity updates, not a carrier-specific counter, so it cannot support an E6 consumption claim. The probe surfaced a latent shared-runtime row-binding defect; v0.221 closes that P0 by making the E3 snapshot row convention explicit and fail-closed in schema v2. E6 natural-consumption interpretation remains frozen while P1 reviews per-match staging/context lifetime.",
       "result_summary": "Part B delivered (v0.219.0): default-off emission_credit_binding_enabled executes the existing E4 exact binding at the settlement seam inside commit_objective_events — each settled row joins at most one emitted candidate (residuals cached from the R3 staging call), matched evidence is written once and carriers staged for E5 consumption; zero-delta/ambiguous/non-comparable/missing-context/row-mismatch are only counted in emission_credit_scheduling_accounting. Flag-off keeps every byte unchanged; 6 deterministic mechanism tests pass and focused regressions stay green. v0.221 closes the probe's P0 metric/row-integrity defects with explicit E3 row convention and separate staged/consumed versus ordinary-feedback counters; the natural probe remains recording-only. Part A (viable-candidate execution seam) remains pending a separate design unit defining production evaluation semantics for objective supply/demand facts."
+    },
+    {
+      "id": "SUBJECT-NN-WORLD-INTENT",
+      "status": "DESIGN_ADMITTED_IMPLEMENTATION_NOT_ADMITTED",
+      "evidence_class": "CONTRACT_AUDIT",
+      "source_doc": "docs/迭代/v0.222_参数化世界Intent合同审查.md",
+      "purpose": "Define a reusable world-substrate contract for graph-produced parameterized intents with stable target entity identity and bounded Objective-Fact arguments, so the same canonical Action can reach different entities through ordinary arbitration and settlement.",
+      "stop_conditions": [
+        "Stop if target identity is inferred from owner row, hidden selector/oracle, or target-specific Action IDs.",
+        "Stop if parameterized proposals bypass ordinary mask/conflict arbitration, gain priority, or require a second solver/planner/GoalNetwork.",
+        "Stop if arguments or settlement introduce reward/value/Goal/correct-target labels, or if inherited SubjectObjectIntentSystem is reused as a Subject Graph consumer.",
+        "Stop if stale/dead target, reciprocal permutation, target transport, argument transport or candidate-to-intent cuts cannot be isolated."
+      ],
+      "support_conditions": [
+        "A single canonical Action ID with different stable target entities resolves through one world-owned immutable snapshot and produces ordinary ObjectiveEvents.",
+        "Bounded argument coordinates/values remain finite, neutral and auditable; disabled route preserves ordinary policy/world behavior.",
+        "Target/argument/resolution provenance is available for E4/E6 binding without observer answers entering SubjectVM.",
+        "If a neutral request/contest/transfer operator is absent, its separate world mechanism admission identifies the unexplained observation and does not name X/Y/A/B/energy in the operator."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNR0-A-EXPOSURE",
+        "HYP-SUBNNR0-B-OWNER",
+        "HYP-SUBNNR0-E-IDENTIFIABILITY",
+        "HYP-SUBNNE6PROBE-A-EXPOSURE",
+        "HYP-SUBNNE6PROBE-B-OWNER"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "world-substrate design/admission only; no shared runtime implementation, no SubjectVM solver, no new value or topology owner",
+      "mechanism_admission": {
+        "mechanism_kind": "substrate",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-WORLD-INTENT-OWNER-AUDIT",
+          "EVID-SUBJECT-NN-E6-CONTINUOUS-PROBE",
+          "EVID-SUBJECT-NN-R5-STAGE-B-FORMAL"
+        ],
+        "existing_mechanisms_inadequate_reason": "Current policy intents have no stable SubjectVM target/argument channel; the resolver cannot execute R3 parameterized candidates, and the inherited object-intent owner is explicitly outside Subject Graph. A generic world owner is required before a natural E6 evaluation seam or X/Y chain can be identified."
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-WORLD-INTENT-OWNER-AUDIT",
+        "EVID-SUBJECT-NN-E6-CONTINUOUS-PROBE"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "next_experiment_ids": [],
+      "interpretation": "Design admission only. Freeze the target/argument ABI and world-owner cuts before any implementation; TOPO-T0 remains hard-blocked and the R5 fixture does not qualify this contract.",
+      "result_summary": "Source-first audit delivered: ActionIntentBatch target_index is policy-derived dense state, SubjectVM candidate ABI omits stable target identity/numeric arguments, REPRODUCE ignores target, and SubjectObjectIntentSystem is an independent inherited route. No production X/Y→A→B world chain is currently executable; this contract is the next owner gate."
     }
   ]
 }

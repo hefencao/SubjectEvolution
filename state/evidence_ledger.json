@@ -2592,6 +2592,23 @@
         "docs/SCIENTIFIC_ISSUES.md"
       ],
       "claim_boundary": "Evidence-integrity contract only: closes the P0 row-binding ambiguity; no natural carrier-consumption, emission-learning, value, world-intent or Subject Graph capability claim. E6 matched/staged/consumed semantics remain under P1 review."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-WORLD-INTENT-OWNER-AUDIT",
+      "experiment_id": "SUBJECT-NN-WORLD-INTENT",
+      "class": "CONTRACT_AUDIT",
+      "status": "DESIGN_BOUNDARY_ONLY",
+      "summary": "Source-first world owner audit confirms that current ActionIntentBatch carries only policy-derived dense target_index, SubjectVM candidate ABI lacks stable target identity and numeric argument values, the conflict resolver consumes target only for inherited SHARE while REPRODUCE ignores it, and SubjectObjectIntentSystem is an independent inherited route with subject_graph_consumer=false. The E6 missing_context observation is therefore a shared world-intent owner gap, not evidence for a Subject Graph-specific solver.",
+      "artifacts": [
+        "docs/迭代/v0.222_参数化世界Intent合同审查.md",
+        "src/se/intents.py",
+        "src/se/execution.py",
+        "src/se/runtime/sim.py",
+        "src/se/subject_vm/action_candidate.py",
+        "src/se/runtime/subject_object_intent_runtime.py",
+        "src/se/subjects/object_interaction_intent.py"
+      ],
+      "claim_boundary": "Design/owner audit only: no parameterized world intent implementation, no target-aware SubjectVM capability, no natural X/Y chain, no value or planning claim. Implementation requires a separate world-substrate unit and ordinary arbitration/settlement cuts."
     }
   ]
 }

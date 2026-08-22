@@ -1876,6 +1876,20 @@
       ],
       "source_doc": "docs/SCIENTIFIC_ISSUES.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-WORLD-PARAMETERIZED-INTENT-ADMISSION",
+      "status": "DESIGN_ADMITTED_IMPLEMENTATION_NOT_ADMITTED",
+      "decision": "Admit a separate world-substrate design review for a neutral parameterized intent contract. Extend the existing intent/arbitration owner only after freezing stable target_entity_id resolution, bounded argument coordinates/values, canonical Action identity shared across targets, ordinary conflict/settlement provenance and target/argument/stale/permutation cuts. Do not reuse inherited SubjectObjectIntentSystem as a Subject Graph consumer, do not add X/Y-specific routes or second solver, and keep TOPO-T0 hard-blocked. No shared runtime implementation is authorized by this design admission.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-WORLD-INTENT-OWNER-AUDIT",
+        "EVID-SUBJECT-NN-E6-CONTINUOUS-PROBE",
+        "EVID-SUBJECT-NN-R5-STAGE-B-FORMAL"
+      ],
+      "source_doc": "docs/迭代/v0.222_参数化世界Intent合同审查.md",
+      "next_experiment_ids": [
+        "SUBJECT-NN-WORLD-INTENT"
+      ]
     }
   ]
 }

@@ -90,7 +90,7 @@ R1 关闭 carrier/order 子项，R2 关闭 current partner fact 与 bounded neut
 **stage-b 已关闭（`DEC-SUBJECT-NN-R5-STAGE-B-FORMAL`：formal G6 4/4 fresh seeds 全门支持）；CAP 条目已入册；emission-learning 学习策略已准入（v0.220）**。当前开放问题按序：
 
 1. **E6 Part A 已冻结为不可准入**（`DEC-SUBJECT-NN-E6-PART-A-SOURCE-REVIEW`，v0.221）：canonical Action 的执行 seam 与既有掩码同源冗余；参数化候选无生产 intent 对应物——需 world-substrate 层面的参数化 intent 合同（TOPO-T0 相邻准入域），不设时间表。**连续仿真探针仅作 recording-only**（v0.220.0）：自然模式 60 ticks 候选 60/60 发射、`missing_context=60`/`matched=0`；原 `carrier_consumption_ticks=71` 已改为 `ordinary_feedback_updated_targets=71`，runtime-owned `carrier_accounting` 的 staged/consumed batches/rows 均为 0，因此仍无自然消费证据。P0 E3 行约定与消费指标治理已完成：载体快照 ABI 升为 v2，调用方必须显式声明 `positional` 或 `indexed`，两种语义均拒绝负行、越界与端口长度错配，并有相同形状歧义与多行边界回归；下一步仅进入 P1 per-match staging/context 生命周期与参数化 world intent 合同审查；治理详情见 `SCIENTIFIC_ISSUES.md` §2.1、`DEC-SUBJECT-NN-E6-CONTINUOUS-PROBE-GOVERNANCE` 与 `DEC-SUBJECT-NN-E3-ROW-CONVENTION-GOVERNANCE`；
-2. **治理按 P0→P1→P2 启动**：先冻结消费观测与 E3 行绑定解释，再处理 per-match carrier/context 生命周期与参数化 world intent，最后补 probe lineage；不新增主体网络或 fixture-specific solver。
+2. **P1 world-intent 设计审查已准入、实现未准入**：`SUBJECT-NN-WORLD-INTENT`（`docs/迭代/v0.222_参数化世界Intent合同审查.md`）固定 stable target/entity、bounded arguments、普通 arbitration/settlement 与 cuts；先完成 world owner/source audit，再决定是否实现，不新增主体网络或 fixture-specific solver。
 3. `SUBSTRATE-01` 保持关闭；`TOPO-T0` 继续 hard-blocked。
 
 ## 5. 当前可复用能力与冻结边界
