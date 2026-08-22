@@ -30,7 +30,8 @@ from se.subject_vm import (
     OBJECTIVE_EVENT_DELTA_NAMES,
     OP_LINEAR,
     SUBJECT_VM_ACTIVATION_SCHEMA,
-    SUBJECT_VM_CANDIDATE_RESIDUAL_INGRESS_SCHEMA,
+    SUBJECT_VM_CANDIDATE_RESIDUAL_INGRESS_V2_SCHEMA,
+    SUBJECT_VM_CANDIDATE_RESIDUAL_FACT_WIDTH,
     SUBJECT_VM_ELIGIBILITY_SCHEMA,
     SUBJECT_VM_FEEDBACK_INGRESS_SCHEMA,
     SUBJECT_VM_FEEDBACK_PLASTICITY_SCHEMA,
@@ -80,7 +81,7 @@ ARMS = ("intact", "credit-cut", "memory-cut", "relation-permutation", "B-reversa
 ARM_SALT = {name: index for index, name in enumerate(ARMS)}  # stable across runs
 
 # node indices in the founder graph (execution order == index order per phase)
-N_SEL, N_LEARN, N_A, N_B, N_MOD, N_ARG = range(6)
+N_IDA, N_REL, N_LEARN, N_A, N_B, N_MOD, N_ARG = range(7)
 
 ORDINAL_BASELINE = 2  # deep chain: A fails at ordinal 1, B executes at ordinal 2
 
@@ -99,15 +100,15 @@ def _config(*, consumption: bool, recall_enabled: bool, arena_retention: int = 6
         schema=SUBJECT_VM_FEEDBACK_INGRESS_SCHEMA,
         enabled=True,
         fact_clip=4.0,
-        max_ingress_paths=2,
-        candidate_residual_schema=SUBJECT_VM_CANDIDATE_RESIDUAL_INGRESS_SCHEMA,
+        max_ingress_paths=4,
+        candidate_residual_schema=SUBJECT_VM_CANDIDATE_RESIDUAL_INGRESS_V2_SCHEMA,
         candidate_residual_clip=4.0,
     )
     plasticity = SubjectVMFeedbackPlasticityConfig(
         schema=SUBJECT_VM_FEEDBACK_PLASTICITY_SCHEMA,
         enabled=True,
         modulation_clip=1.0,
-        step_scale=0.5,
+        step_scale=0.15,
         node_bias_delta_clip=0.5,
         edge_forward_gate_delta_clip=0.5,
         node_bias_bound=2.0,
@@ -206,18 +207,23 @@ def _runtime(arm: str):
             storage.node_modulation_gate[0, node] = np.float32(mod_gate)
 
     r_coord = subject_vm_candidate_residual_feedback_start(cfg.feedback_ingress) + 2
+    ida_coord = (
+        subject_vm_candidate_residual_feedback_start(cfg.feedback_ingress)
+        + SUBJECT_VM_CANDIDATE_RESIDUAL_FACT_WIDTH
+    )  # G3R identity one-hot coordinate of intent A (action id 0)
     f_coord = SUBJECT_VM_FEEDBACK_ACTION_WIDTH  # objective fact coordinate 0
 
-    express(N_SEL, bias=0.20, phase=0)
-    storage.node_feedback_port[0, N_SEL] = np.int16(r_coord)
-    storage.node_feedback_gate[0, N_SEL] = np.float32(1.0)
-    express(N_LEARN, bias=0.03, elig=True, phase=1)
+    express(N_IDA, bias=0.0, phase=0)
+    storage.node_feedback_port[0, N_IDA] = np.int16(ida_coord)
+    storage.node_feedback_gate[0, N_IDA] = np.float32(1.0)
+    express(N_REL, bias=0.0, phase=1)
+    storage.node_feedback_port[0, N_REL] = np.int16(r_coord)
+    storage.node_feedback_gate[0, N_REL] = np.float32(1.0)
+    express(N_LEARN, bias=-0.30, elig=True, phase=2)
     storage.node_eligibility_gate[0, N_LEARN] = np.float32(1.0)
-    express(N_A, bias=0.02, trace_port=ACTION_PORTS[INTENT_A_ACTION], phase=2)
-    express(N_B, bias=-0.01, trace_port=ACTION_PORTS[INTENT_B_ACTION], elig=True, phase=2)
-    storage.node_eligibility_gate[0, N_B] = np.float32(1.0)
-    express(N_MOD, bias=0.0, elig=True, mod_gate=1.0, phase=3)
-    storage.node_eligibility_gate[0, N_MOD] = np.float32(1.0)
+    express(N_A, bias=0.02, trace_port=ACTION_PORTS[INTENT_A_ACTION], phase=3)
+    express(N_B, bias=-0.01, trace_port=ACTION_PORTS[INTENT_B_ACTION], phase=3)
+    express(N_MOD, bias=0.0, mod_gate=1.0, phase=3)
     storage.node_feedback_port[0, N_MOD] = np.int16(f_coord)
     storage.node_feedback_gate[0, N_MOD] = np.float32(1.0)
     express(N_ARG, bias=0.50, trace_port=ARGUMENT_PORTS[0])
@@ -234,9 +240,10 @@ def _runtime(arm: str):
         storage.edge_bandwidth[0, free] = np.float32(8.0)
         storage.edge_phase_mask[0, free] = ACTIVATION_PHASE_MASK
 
-    edge(N_SEL, N_LEARN, -1.0)   # L mirrors -(sel): rises after failure / with credit
-    edge(N_LEARN, N_A, -1.0)     # A off once the learned mirror crosses +0.02
-    edge(N_LEARN, N_B, 0.5)      # B on at the same mirror crossing: exact co-flip
+    edge(N_IDA, N_REL, 1.0)      # signed rejection evidence: +|R| only when A itself failed
+    edge(N_REL, N_LEARN, 1.2)    # release on own-A failure / suppress on B failure
+    edge(N_LEARN, N_A, -1.0)     # A off once the learned co-flip crosses its threshold
+    edge(N_LEARN, N_B, 0.5)      # B on at the same crossing: exact co-flip
     storage.validate_internal()
     return runtime
 

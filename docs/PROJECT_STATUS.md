@@ -7,9 +7,9 @@
 ## 1. 当前活动任务
 
 - active experiment：`SUBJECT-NN-R5-STAGE-B`。
-- machine status：`DEVELOPMENT_PARTIAL_G1_G2_G4_G5CREDIT_SUPPORTED`。
-- v0.215.0 已交付 sim-level credit-consumption loop：每个 episode 驱动真实 `runtime.activate` 步骤；candidate 由图自身经 E2 结构端口产生、以 R3 pre-mask 评估；可行 candidate 作为普通 fixture 物理执行并把 ObjectiveEvent 提交进 runtime；结算事实经 E4 精确绑定写入 E3 载体、一次性 staged、由 E5 门控 plasticity 在下一同 row activation 消费（learned delta 限制在捕获净支持集内）。
-- 开发面板 4/4 seeds：G1 学习发生（intact arm consumed_units>0、13/13 bindings）；G2 held-out probe ordinal 1 < 基线 2（[2,2,2,2,2]→[1×7]）；G4 角色置换保持；G5 credit-cut 方向成立（无二元证据则不压缩并漂入不可执行死区）。**未证明**：G3 B-reversal 恢复（训练后的 fixed-B shortcut 无法重新抑制 B——staged pre-mask residual fact 不携带 action identity，任何失败都会释放 B）与 G5 memory-cut 选择性损害（本 fixture 的求解路线消费 residual facts 而非 recalled evidence）。面板诚实部分交付，不作压缩资格声明。
+- machine status：`DEVELOPMENT_G1_G2_G3_G4_G5CREDIT_SUPPORTED`。
+- v0.215.0 sim-level credit-consumption loop 之上，**G3 恢复方向已在开发面板内关闭**（v0.218 G3R v2 拒识面 + 身份条件接线）：staged batch 自产 action one-hot 构成带符号拒识证据——自身 A 失败释放替代意图、B 失败抑制固定捷径。4/4 seeds：G1 学习发生；G2 held-out probe ordinal 1；**G3 reversal 后每次 episode 都切换到当前可行候选并执行**；G4 置换保持；G5 credit-cut 方向成立（仅漂移在预算内永不过阈值，dL 为负）。
+- **仍未证明**：G5 memory-cut 选择性损害（本 fixture 求解路线消费 residual facts 而非 recalled evidence）。
 - Git work type：`[EVOLVE-SUBJECT]`。
 - `PRED-OA0` 保持 `HOLD_USER_REPRIORITIZED`：pre-freeze diagnostic 保留，canonical target 未冻结，fresh `74501..74508` 继续禁止。
 
@@ -87,11 +87,10 @@ R1 关闭 carrier/order 子项，R2 关闭 current partner fact 与 bounded neut
 
 R5 stage-b sim-level loop 已交付（v0.215.0，`DEC-SUBJECT-NN-R5-STAGE-B-SIMLOOP-COMPONENT`），开发面板诚实部分：G1/G2/G4/G5-credit 支持，G3/G5-memory 未证明。当前开放问题按序：
 
-1. **G3 恢复切片**：源审查已冻结（`DEC-SUBJECT-NN-G3-RECOVERY-SOURCE-REVIEW`，v0.216）；最小候选 **identity-tagged rejection ingress 已实现**（v0.218.0，`pre-mask-action-candidate-residual-ingress-v2`：拒识四坐标 + staged batch 自产 action one-hot；7 项 mechanism tests + focused 回归全绿）。**下一步：在 v0.214 冻结面板内做 G3 恢复接线迭代（SEP 类节点读身份坐标），不改 gates/seeds/thresholds**；
-2. **memory-dependent solving 切片**：G5-memory 要求求解路线真实消费 recalled evidence；需先准入一个 recall-content 参与决策的 fixture 合同；
-3. **canonical target freeze**：上述两切片关闭或显式降级后，才允许冻结 stage-b canonical target 并授权 fresh formal seeds；
-4. **emission-learning 学习策略**：E 线载体已就位，何时/如何给分的学习策略仍需独立准入提案；
-5. `SUBSTRATE-01` 保持关闭：`node_state_width>1` 属冻结遗留声明容量，多坐标执行留待独立准入切片。
+1. **G5-memory fixture 合同准入**：G3 恢复已关闭（`DEC-SUBJECT-NN-R5-STAGE-B-G3R-RECOVERY-ITERATION`）；唯一剩余开发缺口是 memory-cut 选择性损害——需先准入一个 recall-content 真实参与求解路线的 fixture 合同；
+2. **canonical target freeze**：G5-memory 切片关闭或显式降级后，冻结 stage-b canonical target 并授权 fresh formal seeds（G6）；
+3. **emission-learning 学习策略**：E 线载体已就位，何时/如何给分的学习策略仍需独立准入提案；
+4. `SUBSTRATE-01` 保持关闭：`node_state_width>1` 属冻结遗留声明容量，多坐标执行留待独立准入切片。
 
 ## 5. 当前可复用能力与冻结边界
 
@@ -133,7 +132,8 @@ SubjectEvolution
 │   │   ├── [STAGE B DEV PARTIAL] v0.215.0 sim-level credit-consumption loop：G1/G2/G4/G5-credit 4/4 seeds 支持；G3/G5-memory 未证明（机制面边界，诚实记录）；formal 待 target freeze
 │   │   ├── [REVIEW] v0.216 G3 源审查：B/owner 主因（无身份通道/无遗忘面/反馈永续），三个恢复切片候选冻结
 │   │   ├── [ADMITTED] v0.217 G3R identity-tagged rejection ingress（v2 face 合同）
-│   │   └── [DONE] v0.218.0 G3R 组件实现：v2 拒识面 + 自产 action one-hot + 三态宽度核算（7 项 mechanism tests；focused 回归全绿）
+│   │   ├── [DONE] v0.218.0 G3R 组件实现：v2 拒识面 + 自产 action one-hot + 三态宽度核算（7 项 mechanism tests；focused 回归全绿）
+│   │   └── [G3 CLOSED / DEV] 身份条件恢复接线：4/4 seeds G1/G2/G3/G4/G5-credit 支持——reversal 后切换到可行候选并执行；仅 G5-memory 待 recall-content fixture 合同
 │   ├── [HOLD] PRED-OA0 objective assessor preregistration
 │   └── [BLOCKED] TOPO-T0
 ├── [ENGINEERING] state-first governance / bounded FULL impact guard retained

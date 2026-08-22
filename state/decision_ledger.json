@@ -1757,6 +1757,17 @@
       ],
       "source_doc": "docs/迭代/v0.217_G3R_identity_tagged_rejection_ingress.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-R5-STAGE-B-G3R-RECOVERY-ITERATION",
+      "status": "DEVELOPMENT_SUPPORTED_BOUNDARY_ACTIVE",
+      "decision": "Accept the stage-b G3 recovery iteration under the frozen v0.214 panel contract: founder wiring now consumes the admitted G3R v2 rejection face so signed identity-conditioned evidence releases the alternative intent on own-A failure and suppresses the fixed shortcut on B-failure. Development gates G1/G2/G3/G4 and the G5 credit-cut direction are supported 4/4 deterministic seeds; the trained shortcut switches to the now-viable candidate under availability reversal instead of persisting. G5 memory-cut damage remains not demonstrated because the fixture's solving route consumes residual facts rather than recalled evidence, and still requires a separately admitted recall-content fixture contract before canonical target freeze. Panel gates, seeds and thresholds are unchanged.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R5-STAGE-B-DEVELOPMENT",
+        "EVID-SUBJECT-NN-G3R-COMPONENT"
+      ],
+      "source_doc": "docs/迭代/v0.214_R5_stage_b_压缩资格面板.md",
+      "next_experiment_ids": []
     }
   ]
 }
