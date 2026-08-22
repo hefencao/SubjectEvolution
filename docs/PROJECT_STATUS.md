@@ -1,6 +1,6 @@
 # SubjectEvolution 当前项目状态
 
-版本：**0.225.0**
+版本：**0.226.0**
 
 当前状态的机器入口是 `state/governance_manifest.json` 及 capability / experiment / hypothesis / decision / evidence 五个 registry；本页只保留当前能力边界、活动任务与下一合法动作。冻结数字与历史叙事只查 `docs/results/`，长期规则只查 manifest 指向的 `docs/alignment/` owner。
 
@@ -14,8 +14,7 @@
   - 边界：单主体 founder fixture 的 ordinals/completion 二维压缩测量；无 general solver/planning/value/topology 声明。
 - Git work type：`[EVOLVE-SUBJECT]`。
 - `PRED-OA0` 保持 `HOLD_USER_REPRIORITIZED`。
-- next experiment：`SUBJECT-NN-WORLD-INTENT`（最小中性 transport 与 default-off residual/resource control 已实现，通用 operator 与自然轨迹观察仍开放）。
-- v0.226 已交付 study-local recording-only 自然轨迹观察：固定角色中立随机 graph、8 个固定 seed、每 seed 64 ticks；panel summary 保留 addressed candidate、pre-mask residual、ordinary targeted route 的命中与未命中。该观察不构成自然 `X/Y→A→B`、Goal、solver、value、planning、selection 或 topology 能力资格。
+- next experiment：`SUBJECT-NN-WORLD-INTENT`（最小中性 transport 与 default-off residual/resource control 已实现，通用 operator 与自然轨迹观察仍开放）；v0.226 已交付 study-local recording-only 自然轨迹观察：固定角色中立随机 graph、8 个固定 seed、每 seed 64 ticks；panel summary 保留 addressed candidate、pre-mask residual、ordinary targeted route 的命中与未命中。该观察不构成自然 `X/Y→A→B`、Goal、solver、value、planning、selection 或 topology 能力资格；v0.226.0 又补齐 active-row provenance，修复只关闭证据错绑/崩溃风险，不新增主体求解能力。
 R0 已冻结的生产观察锚点不变；它用于暴露能力边界，不是要求网络预先生成的固定步骤：
 
 ```text
@@ -63,8 +62,7 @@ R1/R2 不会让 X/Y→A→B 自动成立。当前仍缺：
 5. Shared Recall 一次仍只返回一个 selected event，缺 bounded multi-evidence/visited-set update；
 6. persistent Goal、candidate residual 与 entity/relation evidence 尚无通用 multi-item 并存合同；
 7. 配置允许的 `node_state_width > 1` 执行仍只使用 coordinate 0；
-8. production runtime 尚无完整 multi-operation trajectory → shallow mapping 的可验证学习闭环。
-9. 有限随机 substrate 的 candidate/address/ordinary-feedback 暴露仍是稀疏观察，尚无自然多步 target-switch 或可资格化的 X/Y→A→B 轨迹；这只是 recording-only 边界，不授权按命中率增加 selector/operator。
+8. production runtime 尚无完整 multi-operation trajectory → shallow mapping 的可验证学习闭环；有限随机 substrate 的 candidate/address/ordinary-feedback 暴露仍是稀疏观察，尚无自然多步 target-switch 或可资格化的 X/Y→A→B 轨迹；这只是 recording-only 边界，不授权按命中率增加 selector/operator。v0.226.0 的 active-row provenance 修复只保证 birth/death 或稀疏 active-row 后不把候选错绑到 dense position，不提供 relation inference、candidate comparison 或自然多步链。
 
 R1 关闭 carrier/order 子项，R2 关闭 current partner fact 与 bounded neutral entity/relation reference 子项；其余 A exposure、B candidate/residual owner、C value/relevance、D learning/selection 与完整链 E identifiability 仍开放。
 
@@ -87,7 +85,7 @@ R1 关闭 carrier/order 子项，R2 关闭 current partner fact 与 bounded neut
 
 **stage-b 已关闭（`DEC-SUBJECT-NN-R5-STAGE-B-FORMAL`：formal G6 4/4 fresh seeds 全门支持）；CAP 条目已入册；emission-learning 学习策略已准入（v0.220）**。当前开放问题按序：
 
-1. **P0 evidence integrity 已关闭（0.222.0）**：candidate route 保留 graph operation 的 stable target sidecar 与实际 `cognition_ordinal`；E6 binding 只接受 ObjectiveEvent 的显式 target provenance，owner ID 不再回退，合法 settlement subset 按 row 绑定。自然 E6/world 结果仍未因此自动获得能力晋升；已有窄实现继续保留为 default-off 对照。
+1. **P0 evidence integrity 已关闭（0.222.0）**：candidate route 保留 graph operation 的 stable target sidecar 与实际 `cognition_ordinal`；E6 binding 只接受 ObjectiveEvent 的显式 target provenance，owner ID 不再回退，合法 settlement subset 按 row 绑定。v0.226.0 又让真实 world rows 贯穿 candidate derivation、emission-credit snapshot、structural capture 与候选对齐的 trajectory sidecar；非连续/稀疏 rows 回归通过，缺失 row 只 fail-closed，不猜测 dense index。自然 E6/world 结果仍未因此自动获得能力晋升；已有窄实现继续保留为 default-off 对照。
 2. **P0 R4 selected provenance 生命周期已关闭（0.225.0）**：selected event 以 exact `(row,event_id)` 查找，全部 bounded tags 经既有 identity-only working-set owner 写入；ObjectiveEvent target provenance 只作为中性 sidecar；槽位回收/re-tag 会清除旧 tags，missing/stale/不对齐 fail-closed。该组件不提供 relation 推断、Goal、solver 或自然链证据；R3/E2/E3/E4/E5/R5 与 v0.224 窄能力继续保留为 default-off fallback/control。
 3. **E6 Part A 已冻结为不可准入**（`DEC-SUBJECT-NN-E6-PART-A-SOURCE-REVIEW`，v0.221）：canonical Action 的执行 seam 与既有掩码同源冗余；参数化候选无生产 intent 对应物——需 world-substrate 层面的参数化 intent 合同（TOPO-T0 相邻准入域）。**连续仿真探针仅作 recording-only**（v0.220.0）：自然模式 60 ticks 候选 60/60 发射、`missing_context=60`/`matched=0`；原 `carrier_consumption_ticks=71` 已改为 `ordinary_feedback_updated_targets=71`，runtime-owned `carrier_accounting` 的 staged/consumed batches/rows 均为 0，因此仍无自然消费证据。P0 E3 行约定、候选 target/ordinal 与 settlement target provenance 已分别治理；下一步进入 P1 per-match staging/context 生命周期与参数化 world intent 实现审查；
 4. **P1 world-intent 最小 transport 与 control 扩展已实现（0.224.0），完整 operator 仍开放**：`SUBJECT-NN-WORLD-INTENT` 的 default-off candidate route 可保留 stable `target_entity_id`、bounded argument coordinates/values、`cognition_ordinal` 与 candidate/policy provenance；world owner 在 immutable snapshot 中解析 live target，stale/dead fail-closed，并把 target/argument provenance 带入 ObjectiveEvent。新增的 pre-mask route 只计算普通 objective supply/demand residual；parameterized `SHARE` 只作为 role-neutral signed energy/raw-resource exchange control，受 source/receiver capacity arbitration 约束，并保持 legacy/disabled 等价。不一致 Action 不被隐式提升为 selector；尚无通用 request/contest/transfer operator，不能把这段 transport/control 解释成 X/Y→A→B 或通用 solver。v0.226 recording-only panel 只观察这些中性 seam 在随机 substrate 中的稀疏暴露；`X/Y→A→B`、固定 Action、target permutation/reversal 只作自然轨迹出现后的可选诊断，不是生成或资格硬门；不新增主体网络或 fixture-specific solver。
@@ -141,15 +139,14 @@ SubjectEvolution
 │   ├── [DONE] CAP 入册：CAP-SUBJECT-NN-R5-STAGE-B-DEEP-CHAIN-COMPRESSION（fixture-scoped 边界）
 │   └── [PART B DONE / A BLOCKED] E6 production credit scheduling：v0.219.0 调度落地；v0.221.0 完成 metric/row-integrity，v0.222.0 完成 candidate target/ordinal 与 settlement provenance P0；Part A 经 v0.221 审查不可准入（参数化 intent 属 world-substrate 准入域）
 ├── [IN PROGRESS / MINIMAL TRANSPORT] SUBJECT-NN-WORLD-INTENT
-│   ├── [DONE COMPONENT + CONTROL] v0.223.0 candidate-compatible target/argument/provenance transport 接入 ordinary resolver；v0.224.0 default-off pre-mask factual residual + signed energy/raw SHARE capacity path；通用 request/contest/transfer operator、自然 X/Y→A→B 与通用求解仍不声称
-│   └── [RECORDING-ONLY] v0.226 fixed role-neutral random-substrate natural trajectory observation；命中/未命中均保留，不作能力资格或生成硬门
+│   └── [DONE COMPONENT + CONTROL] v0.223.0 candidate-compatible target/argument/provenance transport 接入 ordinary resolver；v0.224.0 default-off pre-mask factual residual + signed energy/raw SHARE capacity path；通用 request/contest/transfer operator、自然 X/Y→A→B 与通用求解仍不声称；v0.226 recording-only fixed role-neutral random-substrate natural trajectory observation 保留命中/未命中，不作能力资格或生成硬门
 ├── [HOLD] PRED-OA0 objective assessor preregistration
 └── [BLOCKED] TOPO-T0
 ├── [ENGINEERING] state-first governance / bounded FULL impact guard retained
 │   ├── [DONE] t1 integrity checksum 与 project_version 解耦并刷新 pin（v0.202.0；canonical 载荷剔除版本字段，pin 不再随升版失效）
 │   ├── [DONE] cognition 观测性守卫（v0.203.0）：working-set 歧义遥测聚合、microstep 每 tick 激活成本汇总、`scripts/check_cognition_budget.py` ingress/token 静态预算报告
 │   ├── [DONE] v0.205.0 working-set 热路径向量化：normalized()/neural_input_values 视图内 memoization、bind_operation_references 2D 化、refresh slot 扫描掩码化（插入循环语义逐字节不变）
-│   ├── [DONE] v0.215.0 route 静默/歧义 emission fail-closed 修复：route-enabled activation 无 candidate 时清空 emission-credit 快照，不再解引用 null batch（E2/E3/E5 focused 回归全绿）
+│   ├── [DONE] v0.215.0 route 静默/歧义 emission fail-closed 修复：route-enabled activation 无 candidate 时清空 emission-credit 快照，不再解引用 null batch（E2/E3/E5 focused 回归全绿）；v0.226.0 又关闭 candidate/credit/trajectory active-row provenance 错绑（非连续 rows 保持真实身份，stale mapping fail-closed）
 │   └── [DONE] SUBSTRATE-01 关闭：node_state_width>1 为冻结遗留声明容量（非可遗传变异），GOVERNANCE §4.5 增补 legacy-pin 规则；多坐标执行留待独立准入切片
 └── [DOC-GOV] machine registry owns active/next；Markdown owner 不复制历史台账
     └── [DONE] 入口文档稳定化与治理清单入册：README 去版本化并改为使命/成果索引，PROJECT_GOVERNANCE 新增声明容量、legacy 退役判据、冻结校验和易变元数据与入口稳定规则，SCIENTIFIC_ISSUES 登记 TOPO-T0 解锁判据与 SUBSTRATE-01 并补 ENV-01/SG-10，ThoughtEvent 合同同步 recall 底座表述
@@ -157,6 +154,6 @@ SubjectEvolution
 
 ## 7. 交付与验证边界
 
-- shared runtime 变化（v0.215.0 route fail-closed 修复）相对基线必须完成 bounded `FULL`，不能用 focused pytest 替代；
+- shared runtime 变化（v0.226.0 active-row provenance 修复）相对基线必须完成 bounded `FULL`，不能用 focused pytest 替代；
 - 实质进度与本页、machine registries、alignment、active iteration source 必须同 commit；stage-b 的任何资格 claim 只在 governance/docs/version/focused regression、bounded FULL 与 canonical target freeze 同时满足后成立；
 - `.codegraph/` 是本地未跟踪索引，不进入提交。

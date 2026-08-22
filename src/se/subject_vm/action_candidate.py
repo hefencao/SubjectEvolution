@@ -244,6 +244,7 @@ def derive_action_candidates(
     emitted: np.ndarray,
     action_ports: tuple[int, ...],
     argument_ports: tuple[int, ...],
+    rows: np.ndarray | None = None,
     cognition_ordinals: np.ndarray | None = None,
     entity_reference_slots: np.ndarray | None = None,
     entity_reference_entity_ids: np.ndarray | None = None,
@@ -263,10 +264,19 @@ def derive_action_candidates(
         if cognition_ordinals is None
         else np.asarray(cognition_ordinals, dtype=np.int32)
     )
+    operation_rows = (
+        np.arange(tokens.shape[0], dtype=np.int32)
+        if rows is None
+        else np.asarray(rows, dtype=np.int32)
+    )
     if tokens.ndim != 2:
         raise ValueError("candidate route operation tokens must be two-dimensional")
     if emitted_mask.shape != (tokens.shape[0],):
         raise ValueError("candidate route emitted mask must align with rows")
+    if operation_rows.shape != (tokens.shape[0],):
+        raise ValueError("candidate route operation rows must align with tokens")
+    if np.any(operation_rows < 0) or np.unique(operation_rows).size != operation_rows.size:
+        raise ValueError("candidate route operation rows must be unique and non-negative")
     if ordinals.shape != (tokens.shape[0],):
         raise ValueError("candidate route cognition ordinals must align")
     if cognition_ordinals is not None and np.any(ordinals <= 0):
@@ -306,8 +316,12 @@ def derive_action_candidates(
         if positive_args.size > 1:
             accounting.ambiguous_argument_rows += 1
             continue
-        rows_out.append(index)
+        # Preserve the stable world row carried by the operation.  Using the
+        # position within a non-contiguous active-row batch would rebind a
+        # candidate to another entity after birth/death compaction.
+        rows_out.append(int(operation_rows[index]))
         actions_out.append(int(positive_actions[0]))
+        ordinals_out.append(int(ordinals[index]))
         # Argument value is the Objective-Fact coordinate: the index within the
         # declared argument port enumeration, never the raw token coordinate.
         args_out.append([int(positive_args[0])] if positive_args.size == 1 else [-1])
@@ -341,7 +355,7 @@ def derive_action_candidates(
         action_ids=np.asarray(actions_out, dtype=np.int16),
         entity_reference_slots=np.asarray(slots_out, dtype=np.int16),
         argument_coordinates=padded,
-        cognition_ordinals=ordinals[np.asarray(rows_out, dtype=np.int32)].copy(),
+        cognition_ordinals=np.asarray(ordinals_out, dtype=np.int32),
         entity_reference_entity_ids=np.asarray(entities_out, dtype=np.uint64),
         argument_values=padded_values,
     ).normalized()

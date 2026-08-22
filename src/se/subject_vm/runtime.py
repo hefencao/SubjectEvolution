@@ -2053,6 +2053,7 @@ class SubjectVMRuntime:
                     emitted=np.asarray(operation.emitted, dtype=bool),
                     action_ports=tuple(self.cfg.activation.candidate_action_token_ports),
                     argument_ports=tuple(self.cfg.activation.candidate_argument_token_ports),
+                    rows=np.asarray(operation.rows, dtype=np.int32),
                     cognition_ordinals=np.asarray(operation.cognition_ordinals, dtype=np.int32),
                     entity_reference_slots=bound_slots,
                     entity_reference_entity_ids=bound_ids,
@@ -2067,13 +2068,36 @@ class SubjectVMRuntime:
                     row_positions = {
                         int(r): i for i, r in enumerate(emission_credit_before["rows"].tolist())
                     }
-                    sel = [row_positions[int(r)] for r in batch.rows.tolist()]
+                    sel = [row_positions.get(int(r)) for r in batch.rows.tolist()]
+                    if any(position is None for position in sel):
+                        # A candidate whose operation row is not part of the
+                        # captured activation cohort is stale provenance.  Do
+                        # not guess a dense position or let the observer crash.
+                        self.last_emission_credit_snapshots = None
+                        emission_snapshots = None
+                        sel = []
+                    else:
+                        sel = [int(position) for position in sel]
                     action_ports_cfg = tuple(self.cfg.activation.candidate_action_token_ports)
                     arg_ports_cfg = tuple(self.cfg.activation.candidate_argument_token_ports)
                     entity_ports_cfg = tuple(self.cfg.activation.entity_reference_token_ports)
                     structural_ports: list[list[int]] = []
                     op_tokens = np.asarray(operation.operation_tokens, dtype=np.float32)
-                    for i, row_i in enumerate(batch.rows.tolist()):
+                    operation_positions = {
+                        int(row): position
+                        for position, row in enumerate(
+                            np.asarray(operation.rows, dtype=np.int32).tolist()
+                        )
+                    }
+                    for i, row_i in (enumerate(batch.rows.tolist()) if sel else ()):
+                        operation_position = operation_positions.get(int(row_i))
+                        if operation_position is None:
+                            # Candidate/world-row provenance drift is a
+                            # fail-closed observation error, never a reason
+                            # to index the token matrix by a dense world row.
+                            self.last_emission_credit_snapshots = None
+                            structural_ports = []
+                            break
                         ports_row = [int(action_ports_cfg[batch.action_ids[i]])]
                         for value in batch.argument_coordinates[i].tolist():
                             if value >= 0:
@@ -2083,32 +2107,35 @@ class SubjectVMRuntime:
                             ports_row.append(int(entity_ports_cfg[slot]))
                         ports_row.extend(
                             int(pp)
-                            for pp in np.flatnonzero(op_tokens[row_i] > 0.0)
+                            for pp in np.flatnonzero(op_tokens[operation_position] > 0.0)
                             if int(pp) not in ports_row
                         )
                         structural_ports.append(ports_row[:8])
-                    emission_snapshots = build_emission_credit_snapshot(
-                        tick=int(tick),
-                        rows=batch.rows,
-                        cognition_ordinals=batch.cognition_ordinals,
-                        before_node_eligibility=emission_credit_before["node"][sel],
-                        after_node_eligibility=self.storage.node_eligibility_value[
-                            np.asarray(batch.rows, dtype=np.int32)
-                        ],
-                        before_node_eligibility_fast=emission_credit_before["node_fast"][sel],
-                        after_node_eligibility_fast=self.storage.node_eligibility_fast_value[
-                            np.asarray(batch.rows, dtype=np.int32)
-                        ],
-                        before_edge_eligibility_gate=emission_credit_before["edge"][sel],
-                        after_edge_eligibility_gate=self.storage.edge_eligibility_gate[
-                            np.asarray(batch.rows, dtype=np.int32)
-                        ],
-                        structural_token_ports_rows=structural_ports,
-                        row_convention=SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_POSITIONAL,
-                    )
+                    if len(structural_ports) != int(np.asarray(batch.rows).size):
+                        emission_snapshots = None
+                    else:
+                        emission_snapshots = build_emission_credit_snapshot(
+                            tick=int(tick),
+                            rows=batch.rows,
+                            cognition_ordinals=batch.cognition_ordinals,
+                            before_node_eligibility=emission_credit_before["node"][sel],
+                            after_node_eligibility=self.storage.node_eligibility_value[
+                                np.asarray(batch.rows, dtype=np.int32)
+                            ],
+                            before_node_eligibility_fast=emission_credit_before["node_fast"][sel],
+                            after_node_eligibility_fast=self.storage.node_eligibility_fast_value[
+                                np.asarray(batch.rows, dtype=np.int32)
+                            ],
+                            before_edge_eligibility_gate=emission_credit_before["edge"][sel],
+                            after_edge_eligibility_gate=self.storage.edge_eligibility_gate[
+                                np.asarray(batch.rows, dtype=np.int32)
+                            ],
+                            structural_token_ports_rows=structural_ports,
+                            row_convention=SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_POSITIONAL,
+                        )
                     self.last_emission_credit_snapshots = emission_snapshots
 
-                    if self.cfg.activation.trajectory_recording_enabled:
+                    if emission_snapshots is not None and self.cfg.activation.trajectory_recording_enabled:
                         if self.trajectory_recorder is None:
                             self.trajectory_recorder = SubjectVMTrajectoryRecorder()
                         for bi in range(int(np.asarray(batch.rows).size)):
@@ -2120,7 +2147,9 @@ class SubjectVMRuntime:
                                 cognition_ordinal=int(batch.cognition_ordinals[bi]),
                                 action_id=int(batch.action_ids[bi]),
                                 entity_reference_slot=int(batch.entity_reference_slots[bi]),
-                                entity_reference_entity_id=int(operation.entity_reference_entity_ids[bi]),
+                                entity_reference_entity_id=int(
+                                    batch.entity_reference_entity_ids[bi]
+                                ),
                                 argument_coordinates=tuple(int(v) for v in batch.argument_coordinates[bi] if v >= 0),
                                 structural_token_ports=tuple(int(v) for v in structural_ports[bi] if v >= 0),
                                 carrier_key=(int(tick), int(batch.cognition_ordinals[bi]), int(batch.rows[bi])),

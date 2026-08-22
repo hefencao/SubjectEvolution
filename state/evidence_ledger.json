@@ -2725,6 +2725,23 @@
         "docs/CHANGELOG.md"
       ],
       "claim_boundary": "Recording-only observer evidence: no natural capability qualification, no target/Goal/query/priority/stop/reward/value/solver injection, no observer feedback, no generic operator admission. Existing narrow R3/E2/E3/E4/E5/R5 and v0.224 paths remain default-off fallback/control."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-WORLD-INTENT-ACTIVE-ROW-PROVENANCE",
+      "experiment_id": "SUBJECT-NN-WORLD-INTENT",
+      "class": "ENGINEERING_COMPONENT",
+      "status": "SUPPORTED_P0_ACTIVE_ROW_PROVENANCE_CLOSED_NO_CAPABILITY_PROMOTION",
+      "summary": "v0.226.0 closes a shared-runtime row identity defect exposed after birth/death and sparse candidate emissions. Candidate derivation preserves operation.rows instead of dense batch positions; emission-credit and structural token capture map stable world rows to captured activation positions and fail closed on stale/missing provenance; trajectory target sidecars use candidate-batch alignment. Focused candidate/emission/trajectory regressions pass, and the fixed-seed 91003 128-tick recording-only scan completes without KeyError or IndexError.",
+      "artifacts": [
+        "src/se/subject_vm/action_candidate.py",
+        "src/se/subject_vm/runtime.py",
+        "tests/test_subject_vm_e2_candidate_route.py",
+        "tests/test_version_consistency.py",
+        "docs/SCIENTIFIC_ISSUES.md",
+        "docs/PROJECT_STATUS.md",
+        "docs/CHANGELOG.md"
+      ],
+      "claim_boundary": "Evidence-integrity component only: no Goal persistence, relation inference, candidate comparison, request/contest/transfer operator, priority/stop owner, natural X/Y→A→B, solver, value, planning, learning-compression, selection or topology claim. Existing narrow R3/E2/E3/E4/E5/R5 and v0.224 paths remain default-off fallback/control."
     }
   ]
 }

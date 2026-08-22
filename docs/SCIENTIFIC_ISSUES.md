@@ -86,6 +86,21 @@ v0.226 设计源为 `docs/迭代/v0.226_自然轨迹recording-only观察设计.m
 Subject Graph 网络、Goal/solver/planner/value/priority/stop/topology owner；`X/Y→A→B`
 仍是自然轨迹出现后的可读 observer 锚点，不是生成合同。
 
+### 2.5 v0.226.0 active-row provenance 工程治理：先封错绑，再继续观察
+
+本轮长跑暴露的是共享 runtime 的行身份问题，而不是自然链能力缺失。候选 batch 在静默/歧义过滤
+后可能只保留稀疏 world rows；若把 world row 当作 activation batch position，会在 birth/death
+压缩后把 token、eligibility carrier 或 trajectory target 绑到另一实体，甚至直接抛出
+`KeyError`/`IndexError`。治理结论如下：
+
+| 优先级 | 问题 | 判定 | 治理动作 |
+|---|---|---|---|
+| P0 | candidate/credit/trajectory 是否把 stable world row 当 dense position | **已关闭（v0.226.0）**：operation 真实 rows 贯穿 candidate ABI；row→position 只在 activation cohort 内解析；structural capture、emission snapshot 与 trajectory sidecar 均按 batch/operation 对齐 | 缺失或 stale provenance 一律 fail-closed；保留非连续 active-row 回归与长跑扫描；不得由 owner row、数组位置或 subject identity 猜目标 |
+| P1 | 修复是否被误读为自然 solver 或提升窄实现 | **未改变能力边界**：修复只保证记录/载体完整性，未新增 Goal、relation inference、candidate comparison、request/contest/transfer operator 或 priority/stop owner | R3/E2/E3/E4/E5/R5 与 v0.224 SHARE/pre-mask 继续 default-off fallback/control；v0.226 panel 仍 recording-only，命中与未命中都保留 |
+
+本轮 focused regression 与 seed `91003`、128 ticks 长跑均通过；该证据只支持 row/provenance
+完整性，不支持自然 `X/Y→A→B`、Goal、solver、value 或 planning 资格。
+
 
 ## 3. X/Y→A→B 当前识别问题
 

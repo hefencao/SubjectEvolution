@@ -1,11 +1,13 @@
 # Changelog
 
-## Unreleased — v0.226 natural trajectory recording-only observation
+## v0.226.0 — natural trajectory recording-only observation + active-row provenance repair
 
 - 新增 study-local、角色中立的有限随机 Subject Graph substrate 观察器；记录 candidate、stable target provenance、pre-mask residual、普通结算、recall/provenance ingestion 与 ObjectiveEvent，不向 runtime 注入 Goal、正确 target、priority、stop、reward 或 solver。
 - 固定 seeds `91001..91008`、每 seed 64 ticks 的 panel summary 保留命中与未命中；观察到的 addressed candidate 与 ordinary target route 只作为 recording-only evidence，不晋升自然 `X/Y→A→B`、Goal、solver、value、planning、selection 或 topology 能力。
 - 修正 observer-side 计数：无 target 的普通 Action 不再计入 targeted success/failure；失败后换 target 仅在前后均为有 target 的 ordinary route 时计数；trace 的 `target_subject_id` 不再误称为 entity target。
 - 既有 R3/E2/E3/E4/E5/R5 与 v0.224 窄实现保留为 default-off fallback/control。
+- candidate route 现在保留 operation 携带的真实 world row；emission-credit/structural token capture 通过稳定 row→activation-position 映射，非连续或 stale row 不再触发 dense-index 错绑、`KeyError` 或 `IndexError`。
+- trajectory 记录从候选批次读取已对齐的 target sidecar，并加入 birth/death 后稀疏 active-row 回归；该工程修复不改变默认关闭的窄能力边界。
 
 ## v0.225.0 — R4 selected provenance working-set consumption governance
 

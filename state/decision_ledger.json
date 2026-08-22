@@ -1956,6 +1956,18 @@
       "next_experiment_ids": [
         "SUBJECT-NN-WORLD-INTENT"
       ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-WORLD-INTENT-ACTIVE-ROW-PROVENANCE",
+      "status": "P0_COMPONENT_CLOSED_NO_CAPABILITY_PROMOTION",
+      "decision": "Accept the v0.226.0 shared-runtime active-row provenance repair as an evidence-integrity component only. Candidate derivation preserves operation-provided world rows; emission-credit and structural-token capture resolve row-to-activation-position only within the captured cohort; stale or missing rows fail closed; trajectory target sidecars use the candidate batch alignment. Non-contiguous active-row regression and the 91003/128-tick scan pass. This closes dense-row misbinding and crash risk after birth/death or sparse emission, but does not add Goal persistence, relation inference, candidate comparison, request/contest/transfer operators, priority/stop owners, natural X/Y→A→B, solver, value or planning capability. Retain R3/E2/E3/E4/E5/R5 and v0.224 as default-off fallback/control.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-WORLD-INTENT-ACTIVE-ROW-PROVENANCE"
+      ],
+      "source_doc": "docs/SCIENTIFIC_ISSUES.md",
+      "next_experiment_ids": [
+        "SUBJECT-NN-WORLD-INTENT"
+      ]
     }
   ]
 }

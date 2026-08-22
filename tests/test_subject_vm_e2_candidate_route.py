@@ -96,6 +96,19 @@ def test_derive_exactly_one_semantics_and_fail_closed_counters() -> None:
     assert acc.ambiguous_argument_rows == 1
 
 
+def test_derive_preserves_noncontiguous_world_rows() -> None:
+    tokens, emitted = _operation([{9}, {10}], [True, True])
+    batch, _ = derive_action_candidates(
+        operation_tokens=tokens,
+        emitted=emitted,
+        action_ports=ACTION_PORTS,
+        argument_ports=ARGUMENT_PORTS,
+        rows=np.asarray([3, 25], dtype=np.int32),
+    )
+    assert batch is not None
+    assert batch.rows.tolist() == [3, 25]
+
+
 def test_derive_rejects_misdeclared_ports() -> None:
     tokens, emitted = _operation([set()], [True])
     with pytest.raises(ValueError, match="eight action token ports"):
@@ -165,3 +178,50 @@ def test_runtime_route_produces_candidates_from_graph_output() -> None:
 
     accounting = runtime.last_candidate_route_accounting
     assert accounting is not None and accounting.emitted_candidates == 1
+
+
+def test_runtime_route_preserves_noncontiguous_rows_and_sparse_capture() -> None:
+    base = _config_with_route(enabled=True)
+    cfg = replace(
+        base,
+        activation=replace(
+            base.activation,
+            emission_credit_capture_enabled=True,
+            trajectory_recording_enabled=True,
+        ),
+    )
+    rows = np.asarray([3, 25], dtype=np.int32)
+    runtime = SubjectVMRuntime.initialize(
+        cfg,
+        entity_capacity=32,
+        active_rows=rows,
+        entity_ids=np.arange(1000, 1032, dtype=np.uint64),
+        subject_ids=np.arange(2000, 2032, dtype=np.uint64),
+    )
+
+    # Only the second, non-contiguous world row emits.  The first row is a
+    # valid silent member of the activation cohort and must not shift the
+    # candidate or carrier token position to dense world-row 25.
+    storage = runtime.storage
+    storage.node_expressed[25, 0] = True
+    storage.node_activation_period[25, 0] = np.uint16(1)
+    storage.node_input_port[25, 0] = np.int16(0)
+    storage.node_input_gate[25, 0] = np.float32(1.0)
+    storage.node_trace_port[25, 0] = np.int16(9)
+    storage.node_trace_gate[25, 0] = np.float32(1.0)
+
+    inputs = np.zeros((rows.size, 16), dtype=np.float32)
+    inputs[:, 0] = 1.0
+    runtime.activate(
+        rows=rows,
+        input_values=inputs,
+        tick=3,
+        output_width=8,
+    )
+    runtime.discard_pending_activation_metadata()
+
+    candidates = runtime.last_emitted_action_candidates
+    assert candidates is not None and candidates.rows.tolist() == [25]
+    snapshots = runtime.last_emission_credit_snapshots
+    assert snapshots is not None and snapshots.rows.tolist() == [25]
+    assert runtime.last_trajectory_steps[0].row == 25
