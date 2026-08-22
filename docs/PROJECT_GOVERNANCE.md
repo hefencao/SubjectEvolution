@@ -64,6 +64,25 @@ registry 的增量迁移以"条目自足"为完成判据：每个 CAP/experiment
 
 禁止因为局部任务树写着“下一轮”就继续阈值/null/selector chasing。
 
+### 1.1.1 现象锚点不得倒写为生成合同
+
+用于暴露能力边界的现象（例如观察到一条实体间多步求解轨迹）只是
+observer-side 的诊断锚点，不是主体必须生成的固定步骤、固定 Action、固定
+target 或固定参数组合。架构扩展只能补足可复用的中性 carrier、owner、寻址、
+时序和普通世界结算能力；不得为了让某个现象出现而预装正确实体、目标、查询、
+优先级或 solver。
+
+目标置换、可用性反转、memory/credit cut 等可以作为后续可选诊断，帮助区分
+解释，但除非单独冻结了对应研究问题，不得把它们或某个 X/Y/A/B 链写成实现
+准入的硬支持条件。硬门只保留证据安全与架构所有权不变量：无 oracle/semantic
+label、无第二套 solver、稳定身份不丢失、普通 arbitration/settlement 不被绕过，
+以及 stale/dead 引用 fail-closed。
+
+已有窄能力实现不因边界收紧而删除。它们可以作为 default-off 的组件对照、
+fallback 或诊断基线保留，但必须在 owner、配置、证据和 claim boundary 中明确
+标记其窄范围；不得把窄实现接到新的生产主体路径后再以通过原 fixture 解释为
+通用能力。
+
 ### 1.2 被验证能力与探针隔离
 
 探针可以很强，但探针输出不得参与正在验证的能力。

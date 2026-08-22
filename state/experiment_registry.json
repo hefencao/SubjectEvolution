@@ -3550,13 +3550,14 @@
         "Stop if target identity is inferred from owner row, hidden selector/oracle, or target-specific Action IDs.",
         "Stop if parameterized proposals bypass ordinary mask/conflict arbitration, gain priority, or require a second solver/planner/GoalNetwork.",
         "Stop if arguments or settlement introduce reward/value/Goal/correct-target labels, or if inherited SubjectObjectIntentSystem is reused as a Subject Graph consumer.",
-        "Stop if stale/dead target, reciprocal permutation, target transport, argument transport or candidate-to-intent cuts cannot be isolated."
+        "Stop if stale/dead target cannot fail closed, or if candidate-to-intent transport falls back to the owner identity."
       ],
       "support_conditions": [
-        "A single canonical Action ID with different stable target entities resolves through one world-owned immutable snapshot and produces ordinary ObjectiveEvents.",
-        "Bounded argument coordinates/values remain finite, neutral and auditable; disabled route preserves ordinary policy/world behavior.",
+        "A graph-produced parameterized proposal with an explicit canonical Action mapping and optional stable target/argument payload can reach the ordinary intent/conflict/settlement owner and produce an ObjectiveEvent.",
+        "Target identity, optional bounded argument coordinates/values and cognition provenance remain finite, neutral and auditable; disabled route preserves ordinary policy/world behavior.",
         "Target/argument/resolution provenance is available for E4/E6 binding without observer answers entering SubjectVM.",
-        "If a neutral request/contest/transfer operator is absent, its separate world mechanism admission identifies the unexplained observation and does not name X/Y/A/B/energy in the operator."
+        "If a neutral request/contest/transfer operator is absent, its separate world mechanism admission identifies the unexplained observation and does not name X/Y/A/B/energy in the operator.",
+        "Target permutation, availability reversal, transport cuts and an X/Y→A→B trajectory are optional observer diagnostics after a natural trajectory exists, not generation or qualification requirements."
       ],
       "discriminates_explanations": [
         "HYP-SUBNNR0-A-EXPOSURE",
@@ -3578,13 +3579,14 @@
       },
       "evidence_ids": [
         "EVID-SUBJECT-NN-WORLD-INTENT-OWNER-AUDIT",
-        "EVID-SUBJECT-NN-E6-CONTINUOUS-PROBE"
+        "EVID-SUBJECT-NN-E6-CONTINUOUS-PROBE",
+        "EVID-SUBJECT-NN-WORLD-INTENT-PRIORITY-AUDIT"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
       "next_experiment_ids": [],
-      "interpretation": "Design admission only. Freeze the target/argument ABI and world-owner cuts before any implementation; TOPO-T0 remains hard-blocked and the R5 fixture does not qualify this contract.",
-      "result_summary": "Source-first audit delivered: ActionIntentBatch target_index is policy-derived dense state, SubjectVM candidate ABI omits stable target identity/numeric arguments, REPRODUCE ignores target, and SubjectObjectIntentSystem is an independent inherited route. No production X/Y→A→B world chain is currently executable; this contract is the next owner gate."
+      "interpretation": "Design admission only. First close candidate target/ordinal and E6 settlement-provenance evidence defects, then freeze the minimum generic target/argument transport and ordinary world-owner boundary before implementation; optional permutation/reversal/cut diagnostics do not define the generated capability. TOPO-T0 remains hard-blocked and the R5 fixture does not qualify this contract.",
+      "result_summary": "Source-first audit delivered: ActionIntentBatch target_index is policy-derived dense state, SubjectVM candidate ABI omits stable target identity/numeric arguments, REPRODUCE ignores target, and SubjectObjectIntentSystem is an independent inherited route. The latest review additionally found dropped candidate entity IDs, hard-coded cognition ordinal 1 and owner-derived E6 settlement target. No production parameterized world chain is currently executable; existing narrow fixtures remain default-off controls."
     }
   ]
 }

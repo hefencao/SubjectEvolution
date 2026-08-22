@@ -15,7 +15,7 @@
 - Git work type：`[EVOLVE-SUBJECT]`。
 - `PRED-OA0` 保持 `HOLD_USER_REPRIORITIZED`。
 
-R0 已冻结的生产验收锚点不变：
+R0 已冻结的生产观察锚点不变；它用于暴露能力边界，不是要求网络预先生成的固定步骤：
 
 ```text
 persistent reproduction Goal(X,Y)
@@ -26,7 +26,6 @@ persistent reproduction Goal(X,Y)
 -> ordinary Action/world feedback
 -> repeated learning compresses deep chain into a shallower mapping
 ```
-
 这些名称是 observer 可读描述；Subject Graph 不接收 correct A/B、Goal/satisfied、correct query/Action 或 fixed energy value。
 
 ## 2. R1 / R2 已关闭的能力切片
@@ -83,15 +82,16 @@ R1 关闭 carrier/order 子项，R2 关闭 current partner fact 与 bounded neut
 | ordinary world feedback 更新 prediction/relation/credit | **已通（sim-level）**：结算 ObjectiveEvent 提交 runtime → E4 绑定 → E3 载体 → E5 门控消费（G1） | E3/E4/E5 |
 | 重复训练后深链压缩为浅映射 | **开发支持（fixture 级）**：[2×5]→[1×7]，held-out probe ordinal 1；G3 reversal 恢复未证明 | R5-b |
 
-整体判读：链路已在确定性单行 fixture 内越过 ordinal 0 并可被二元符号证据压缩；所有结论限于此 fixture 的 ordinals 与 outcome 二维。identity-conditioned negative evidence 与 recall-content 参与决策是当前两个已定位的机制面缺口。
+整体判读：链路已在确定性单行 fixture 内越过 ordinal 0 并可被二元符号证据压缩；所有结论限于此 fixture 的 ordinals 与 outcome 二维。identity-conditioned negative evidence 与 recall-content 参与决策是当前两个已定位的机制面缺口。该 fixture 继续作为窄能力对照保留，不反向规定生产网络必须生成 A/B、固定 Action 或固定参数。
 
 ## 4. 下一合法动作
 
 **stage-b 已关闭（`DEC-SUBJECT-NN-R5-STAGE-B-FORMAL`：formal G6 4/4 fresh seeds 全门支持）；CAP 条目已入册；emission-learning 学习策略已准入（v0.220）**。当前开放问题按序：
 
-1. **E6 Part A 已冻结为不可准入**（`DEC-SUBJECT-NN-E6-PART-A-SOURCE-REVIEW`，v0.221）：canonical Action 的执行 seam 与既有掩码同源冗余；参数化候选无生产 intent 对应物——需 world-substrate 层面的参数化 intent 合同（TOPO-T0 相邻准入域），不设时间表。**连续仿真探针仅作 recording-only**（v0.220.0）：自然模式 60 ticks 候选 60/60 发射、`missing_context=60`/`matched=0`；原 `carrier_consumption_ticks=71` 已改为 `ordinary_feedback_updated_targets=71`，runtime-owned `carrier_accounting` 的 staged/consumed batches/rows 均为 0，因此仍无自然消费证据。P0 E3 行约定与消费指标治理已完成：载体快照 ABI 升为 v2，调用方必须显式声明 `positional` 或 `indexed`，两种语义均拒绝负行、越界与端口长度错配，并有相同形状歧义与多行边界回归；下一步仅进入 P1 per-match staging/context 生命周期与参数化 world intent 合同审查；治理详情见 `SCIENTIFIC_ISSUES.md` §2.1、`DEC-SUBJECT-NN-E6-CONTINUOUS-PROBE-GOVERNANCE` 与 `DEC-SUBJECT-NN-E3-ROW-CONVENTION-GOVERNANCE`；
-2. **P1 world-intent 设计审查已准入、实现未准入**：`SUBJECT-NN-WORLD-INTENT`（`docs/迭代/v0.222_参数化世界Intent合同审查.md`）固定 stable target/entity、bounded arguments、普通 arbitration/settlement 与 cuts；先完成 world owner/source audit，再决定是否实现，不新增主体网络或 fixture-specific solver。
-3. `SUBSTRATE-01` 保持关闭；`TOPO-T0` 继续 hard-blocked。
+1. **P0 evidence integrity 先行**：candidate route 当前丢失 stable target identity、把 cognition ordinal 全部写为 `1`，E6 binding 还把 owner ID 当 settlement target；在这些问题关闭前，不提升任何 candidate→intent、自然消费或深链顺序证据。已有窄实现继续保留为 default-off 对照。
+2. **E6 Part A 已冻结为不可准入**（`DEC-SUBJECT-NN-E6-PART-A-SOURCE-REVIEW`，v0.221）：canonical Action 的执行 seam 与既有掩码同源冗余；参数化候选无生产 intent 对应物——需 world-substrate 层面的参数化 intent 合同（TOPO-T0 相邻准入域），不设时间表。**连续仿真探针仅作 recording-only**（v0.220.0）：自然模式 60 ticks 候选 60/60 发射、`missing_context=60`/`matched=0`；原 `carrier_consumption_ticks=71` 已改为 `ordinary_feedback_updated_targets=71`，runtime-owned `carrier_accounting` 的 staged/consumed batches/rows 均为 0，因此仍无自然消费证据。P0 E3 行约定与消费指标治理已完成：载体快照 ABI 升为 v2，调用方必须显式声明 `positional` 或 `indexed`，两种语义均拒绝负行、越界与端口长度错配，并有相同形状歧义与多行边界回归；P0 evidence fixes 后再进入 P1 per-match staging/context 生命周期与参数化 world intent 合同审查；治理详情见 `SCIENTIFIC_ISSUES.md` §2.1、`DEC-SUBJECT-NN-E6-CONTINUOUS-PROBE-GOVERNANCE` 与 `DEC-SUBJECT-NN-E3-ROW-CONVENTION-GOVERNANCE`；
+3. **P1 world-intent 设计审查已准入、实现未准入**：`SUBJECT-NN-WORLD-INTENT`（`docs/迭代/v0.222_参数化世界Intent合同审查.md`）只冻结最小通用 target/argument/provenance transport、普通 arbitration/settlement 与 stale/dead fail-closed；先完成 world owner/source audit，再决定是否实现。`X/Y→A→B`、固定 Action、target permutation/reversal 只作自然轨迹出现后的可选诊断，不是生成或资格硬门；不新增主体网络或 fixture-specific solver。
+4. `SUBSTRATE-01` 保持关闭；`TOPO-T0` 继续 hard-blocked。
 
 ## 5. 当前可复用能力与冻结边界
 

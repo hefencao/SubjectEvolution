@@ -9,10 +9,10 @@
 | ID | 当前问题 | 已知边界 | 下一合法动作 |
 |---|---|---|---|
 | SUBJECT-NN-01 | persistent Goal 如何在 candidate infeasible 后保留，并与 feasibility/prediction residual 并存 | 当前 policy mask 会在 sample 前删除资源不足的 `REPRODUCE`，未满足 intent/residual 不回 Subject Graph | v0.204.0 组件已实现 pre-mask candidate ABI 与 objective residual 回流（bounded FULL 通过）；被否定 candidate 的 identity/address 保持可引用；Goal 样持久性仍不由本切片声称，residual 不得成为 fixed utility |
-| SUBJECT-NN-02 | 图怎样在 A/B 等实体与 A—B relation 间形成可学习的地址与候选 | R2 已实现 bounded neutral entity/relation slot、partner fact ingress 与 exact-one graph reference binding；selected recall 尚未自动更新 working set，Action target consumer 不存在 | R3 复用 R2 reference 构建 candidate；R4 再补 automatic recall/multi-evidence update，继续保留 permutation/remap/stale controls |
+| SUBJECT-NN-02 | 图怎样在 A/B 等实体与 A—B relation 间形成可学习的地址与候选 | R2 已实现 bounded neutral entity/relation slot、partner fact ingress 与 exact-one graph reference binding；selected recall 尚未自动更新 working set，Action target consumer 不存在；E2 fixture route 仍丢失 stable target sidecar | 先治理 candidate target/provenance transport；R4 automatic recall/multi-evidence 与 target consumer 仍是独立 owner 问题，permutation/remap/stale 作为可选诊断保留 |
 | SUBJECT-NN-03 | 多个持续 cognition item 的优先顺序与 route 怎样表达 | R1 已实现 graph-emission ordinal/fixed budget，R2 让 operation 可引用结构 slot；首个 consumer 仍固定为 Shared Recall，一次 activation 多输出/多 consumer route 尚未实现 | 保持 emission order 为唯一顺序；R3 补 candidate consumer route，不加 priority scalar/argmax/semantic stop |
-| SUBJECT-NN-04 | prediction 怎样比较 `candidate(A)` 与 `candidate(B)` | current candidate projection只含 feasibility 已允许的 canonical Action，不含 target/resource arguments | 组件已支持 pre-mask `Action + target + bounded arguments -> residual/feasibility`；`candidate(A)/candidate(B)` 比较的**自发使用**仍待 emission-learning；最终 mask/arbitration 权威归 ordinary policy |
-| SUBJECT-NN-05 | 完整深链怎样经训练压缩成浅映射 | existing plasticity/PC0 transport可复用，但 production 没有 multi-operation trajectory learning contract | 完整链先可执行；再做 cognition-depth、credit/memory cuts、relation permutation、availability reversal 与 held transfer |
+| SUBJECT-NN-04 | prediction 怎样比较 `candidate(A)` 与 `candidate(B)` | current candidate projection只含 feasibility 已允许的 canonical Action，不含 target/resource arguments；R3/E2 的 slots/coordinates 只在 fixture/component API 中存在，production stable target/value transport 尚未形成 | 维持窄 projection 作为对照；先补最小中性 target/optional-argument owner，再观察网络是否自然形成多候选比较；最终 mask/arbitration 权威归 ordinary policy |
+| SUBJECT-NN-05 | 完整深链怎样经训练压缩成浅映射 | existing plasticity/PC0 transport可复用，但 production 没有 multi-operation trajectory learning contract；R5 仅是窄 fixture | 若自然出现可比较的深链，再用 cognition-depth、credit/memory cuts、relation permutation、availability reversal 与 held transfer 做可选诊断；不得为取得现象预装 shortcut |
 | PRED-ASSESSOR-01 | objective/world evidence 能否替代 manual prediction scorer | OA0 source contract与 pre-freeze diagnostic保留，未冻结 target | `HOLD_USER_REPRIORITIZED`；fresh `74501..74508` 继续禁止，不阻塞 SUBJECT-NN production work |
 | VALUE-01 | residual/candidate relevance 如何形成内生 value 而非 designer reward；resource0 符号之外的价值形态（上下文条件/多坐标）能否被催化筛选 | Objective-Fact 与 signed residual 只描述事实/误差；SG-57 只关闭 resource0 bounded composition；固定价值 fixture/受控解释属中间件许可层，不进内生主张 | 主线等 carrier/addressing/candidate chain 存在后再定位；候选分支见 PROJECT_STATUS `[CANDIDATE BRANCH]`，逐分支独立准入；禁止固定 energy value 或 correct-target reward |
 | SG-11 | high-confidence policy 下如何内生产生 alternative-Action exposure，并与 delayed credit / retained state 协同 | G4 static recoding 已资格，reversal 未资格；oracle exposure只证明 downstream sufficiency，既有局部 rescue 已冻结 | 当前 parked；未来恢复仍禁止 phase/correct-Action/oracle/latest/terminal selector |
@@ -22,7 +22,7 @@
 | TOPO-T0 | 固定拓扑在何种观察下可解锁结构变异审查 | 所有 lifetime 学习目前限于固定拓扑参数级；cognition gap 本身不构成新增 topology owner 的理由 | 解锁判据（预先冻结）：固定拓扑下出现可复现的"参数学习不足以关闭的 cognition gap"，且 A/B/D/E 解释已逐项排除；此时才准入独立 mechanism-admission review。继续禁止以扩 audit、selector 或阈值代偿 |
 SUBJECT-NN-R3-COMPONENT | 图何时能**自己形成并学习发射** candidate operation（而非 caller/study 构造） | source review 已冻结断点与 A-E 竞争解释（v0.205_candidate_emission_review）：固定 query_token_ports 投影无 candidate 字段契约、无 emission 端口族/credit 载体、未执行 emission 无 world 信号，R3 residual 是唯一内生评估证据 | E1 已支持 exposure（4/4 seeds：coord0=energy 臂，coord1/2=partner 供给臂，角色集分离且过 tick 级置换零分布）；E2 已准入（v0.206 contract）：default-off token→candidate 生产 route 先行资格化，credit 载体与学习切片随后各自准入；仍禁止 harness 代答与 residual-as-value
 
-### 2.1 `9f73334c` 最新提交审查：优先级与治理启动
+### 2.1 `fb11f0d5` 最新提交审查：优先级与治理启动
 
 本节只记录最新提交引入或暴露的治理问题，不把探针结果升级为主体能力。优先级含义：P0 会污染证据或可能造成共享运行时错绑，必须先冻结；P1 是进入下一主体/世界机制前必须关闭的 owner/contract 缺口；P2 是在重新申请 evidence 前补齐的可复现性要求。
 
@@ -30,16 +30,20 @@ SUBJECT-NN-R3-COMPONENT | 图何时能**自己形成并学习发射** candidate 
 |---|---|---|---|
 | P0 | 消费观测量误命名 | **已治理（v0.221.0）**：原 `carrier_consumption_ticks=71` 已改名为 `ordinary_feedback_updated_targets`；runtime 另行记录 `staged_batches/rows` 与 `consumed_batches/rows`，自然探针显示四项 carrier 计数均为 0，而 `matched=0` 保持不变 | 保留 E6 探针 `recording-only`；不得把普通反馈更新数解释为 carrier 消费；下一步进入 P1 per-match staging/context 生命周期审查 |
 | P0 | E3 行约定可歧义错绑 | **已治理（v0.221.0）**：载体快照 schema 升为 v2；builder 必须显式声明 `positional` 或 `indexed`，不再按 shape 猜测；normalized/builder 拒绝负行、越界、重复行及 structural-port 长度错配；同形状歧义与多行边界回归已覆盖 | 保留多实体自然消费冻结；下一步只审查 per-match staging/context 生命周期；不得把该修复解释为自然 carrier consumption |
+| P0 | candidate target / cognition provenance 丢失 | `derive_action_candidates()` 接收 `entity_reference_entity_ids` 却不写入 ABI，并把实际 `cognition_ordinal` 全部物化为 `1`；后续 resolver/trajectory 无法知道图实际寻址的稳定实体或发射顺序 | 在任何新 evidence 或 world route 前冻结该错绑：target identity 与 operation ordinal 必须 fail-closed 传输；修复前不得声称 candidate→intent 或深链顺序证据 |
+| P0 | E6 settlement target 可能把 owner 当 target | `_auto_bind_emission_credit()` 当前从 `storage.owner_entity_id` 构造 `target_entity_id`，而不是从已结算事件的真实 target provenance 读取；这会让 matched 证据产生错误归属 | 关闭自然 E6 matched/staged/consumed 解释；先做 target provenance source review 与 subset settlement 生命周期修复，不增加主体网络 |
 | P1 | E6 staging/context 生命周期未闭合 | 单行匹配会 stage 整个 snapshot；残差 latest sidecar 未明确一次性失效，无法证明 unmatched/expired carrier 不被消费 | 做 per-match staging、residual 清理与 multi-row/expiry cut 的 source review；不把 Part B 解释为已具备自然学习闭环 |
-| P1 | world intent 仍不可结算 | canonical Action 没有增量执行 seam，参数化候选没有生产 target/argument 通道；`missing_context=60` 是 owner 缺口而非神经网络失败；已有 `SubjectObjectIntentSystem` 明确不是 Subject Graph consumer | 已登记独立设计审查 `docs/迭代/v0.222_参数化世界Intent合同审查.md` / `DEC-SUBJECT-NN-WORLD-PARAMETERIZED-INTENT-ADMISSION`：只扩展通用 intent owner 与 world resolver，A/B 共享 canonical Action；实现前必须完成 target/argument、settlement、cuts 与 owner audit；保持 `TOPO-T0` hard-blocked，不在主体内为 X/Y fixture 增加专用路由 |
+| P1 | world intent 仍不可结算 | canonical Action 没有增量执行 seam，参数化候选没有生产 target/argument 通道；`missing_context=60` 是 owner 缺口而非神经网络失败；已有 `SubjectObjectIntentSystem` 明确不是 Subject Graph consumer | 只扩展通用 intent owner/world resolver，让任意中性 proposal 有机会进入普通 arbitration/settlement；target/argument transport 与 stale/dead fail-closed 是架构门，但不要求网络生成 X/Y/A/B 或某个固定 Action；保持 `TOPO-T0` hard-blocked，不在主体内写 fixture-specific route |
+| P1 | 参数化字段与 canonical Action 映射尚未形成生产合同 | R3 ABI 只有 slot/coordinate，没有 stable target ID、numeric argument value、明确的 canonical Action 映射；`ActionIntentBatch`/`ActionResolutionBatch` 也未保留完整 target/argument/provenance | 先冻结最小中性 payload 与 owner 责任；允许纯 identity 或无 argument 的 proposal，不预装 energy/request/contest 语义；已有窄 ABI 保留为 default-off 对照 |
 | P2 | 探针 lineage 不足 | founder wiring、固定小图、无 target/source fingerprint 与独立 raw-only assessor；只能作边界诊断 | 补齐 lineage/assessment 合同后才可注册为可比较 evidence；当前 negative 和 recording-only 限定必须保留 |
+| P2 | 把观察锚点倒写成生成/资格硬门 | 若把 `X/Y→A→B`、target permutation、availability reversal 或固定多步 cuts 写成实现必须满足的 support condition，网络会被反向训练/接线成窄 solver | 将这些保留为自然轨迹出现后的可选 observer 诊断；硬门只检查无 oracle、无第二 solver、身份不丢失、普通结算与 stale/dead fail-closed |
 
-本轮治理从 P0 开始：E6 连续探针不产生 capability promotion；P0 两项先作为共享 runtime/evidence-integrity 阻断登记，P1 再处理 carrier/context 与参数化 world substrate，P2 最后补 evidence lineage。该顺序不授权修改主体网络，也不引入 priority scalar、stop owner、Goal owner 或第二套 solver。
+本轮治理从 P0 开始：先冻结 target/provenance 与 cognition-order 证据解释，再处理 E6 per-match 生命周期；P1 只推进最小通用 world owner 合同，P2 再补可选诊断 lineage。`X/Y→A→B` 是能力边界的观察锚点，不是生成目标；已有窄实现保留为 default-off 对照，不得接成新的主体生产 shortcut。该顺序不引入 priority scalar、stop owner、Goal owner 或第二套 solver。
 
 
 ## 3. X/Y→A→B 当前识别问题
 
-验收链要求同时存在：
+以下链是用于识别能力边界的观察锚点（若自然出现），不是要求网络预先生成的固定步骤：
 
 ```text
 Goal: reproduction(X,Y) success
@@ -52,13 +56,13 @@ Prediction 2: viable
 World feedback: transfer/resistance/resource delta
 ```
 
-必须排除五类混淆：
+若观察到类似轨迹，再用以下五类竞争解释定位断点；它们不是为了让网络过门而预装的 selector/cut：
 
 1. **A exposure**：事实已经由 ordinary owner 产生，但没有进入 graph/working set；不得用 semantic adapter 修复；
 2. **B owner**：ordered operation、entity/relation references、target/arguments 或 residual route 确实缺失；只能逐切片准入；
 3. **C value**：计算链存在但网络不认为 residual/candidate 与 Goal 有关；不得固定 energy good/bad；
 4. **D selection/learning**：深链可运行但没有被 credit/experience 压缩；不得用手写 shortcut 代替；
-5. **E identifiability**：B 可能从 current observation 直接可见，或 harness/selector 替图选中；必须用 reciprocal entity/relation recoding 与 cuts 排除。
+5. **E identifiability**：B 可能从 current observation 直接可见，或 harness/selector 替图选中；reciprocal entity/relation recoding 与 cuts 可作为事后诊断，但不是所有 world-owner 实现的固定准入门。
 
 设计中的 A/B/energy/Goal 是 observer shorthand。runtime 可使用 ordinary Action enum、Objective-Fact coordinate、stable entity/event references 与连续 latent token，但不能收到 `correct_target=B`、`goal_satisfied`、`energy valuable`、correct query 或正确历史事件。
 

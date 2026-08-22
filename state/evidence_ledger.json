@@ -2609,6 +2609,24 @@
         "src/se/subjects/object_interaction_intent.py"
       ],
       "claim_boundary": "Design/owner audit only: no parameterized world intent implementation, no target-aware SubjectVM capability, no natural X/Y chain, no value or planning claim. Implementation requires a separate world-substrate unit and ordinary arbitration/settlement cuts."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-WORLD-INTENT-PRIORITY-AUDIT",
+      "experiment_id": "SUBJECT-NN-WORLD-INTENT",
+      "class": "CONTRACT_AUDIT",
+      "status": "P0_EVIDENCE_BLOCK_P1_MINIMAL_OWNER_REVIEW",
+      "summary": "Review of fb11f0d5 and its source boundary finds two evidence-integrity blockers before any parameterized world claim: derive_action_candidates drops the supplied stable entity IDs and materializes every candidate cognition ordinal as 1, while E6 auto-binding derives settlement target identity from owner_entity_id and requires full candidate/objective row equality. The same review re-prioritizes the world contract: X/Y→A→B, fixed Action sharing, permutations, reversals and cuts are observer diagnostics rather than generation requirements; only neutral transport, ordinary settlement/arbitration, no-oracle ownership and stale/dead fail-closed are hard architectural gates. Existing narrow fixtures remain default-off controls.",
+      "artifacts": [
+        "docs/SCIENTIFIC_ISSUES.md",
+        "docs/PROJECT_STATUS.md",
+        "docs/PROJECT_GOVERNANCE.md",
+        "docs/迭代/v0.222_参数化世界Intent合同审查.md",
+        "src/se/subject_vm/action_candidate.py",
+        "src/se/subject_vm/runtime.py",
+        "src/se/intents.py",
+        "src/se/execution.py"
+      ],
+      "claim_boundary": "Governance/source audit only: blocks candidate-to-intent, natural E6 and trajectory-order promotion until provenance defects are repaired; does not require or claim an X/Y→A→B phenomenon, general solver, value, planning or topology capability."
     }
   ]
 }

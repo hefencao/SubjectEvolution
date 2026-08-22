@@ -2674,7 +2674,7 @@
       ],
       "existing_mechanisms_inadequate_reason": "The continuous probe emits candidates but production scheduling has missing_context=60/matched=0. ActionIntentBatch has only policy-derived dense target_index, SubjectVM candidates lack stable target identity/numeric argument values, REPRODUCE ignores target, and the existing SubjectObjectIntentSystem is an inherited independent owner with subject_graph_consumer=false. No current shared world owner can carry the same canonical Action to different entity targets through ordinary conflict and settlement.",
       "next_experiment_id": "SUBJECT-NN-WORLD-INTENT",
-      "note": "Design only. Before implementation, freeze target/argument ABI, stale/dead/permutation/transport cuts, ordinary arbitration equivalence and a world operator admission if request/contest/transfer is not expressible by existing neutral Action semantics. TOPO-T0 remains hard-blocked; X/Y-specific routing is forbidden."
+      "note": "Design only. P0 source review first freezes candidate target identity, cognition ordinal and E6 settlement target provenance; then implementation may admit only a minimum generic target/optional-argument transport through ordinary arbitration/settlement. Stale/dead references must fail closed, but permutation/reversal/cut panels and an X/Y→A→B trajectory are optional observer diagnostics rather than generation gates. Existing narrow fixtures remain default-off controls; TOPO-T0 remains hard-blocked and X/Y-specific routing is forbidden."
     }
   ],
   "mechanism_admission_rule": {

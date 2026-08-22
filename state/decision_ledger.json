@@ -1880,13 +1880,27 @@
     {
       "id": "DEC-SUBJECT-NN-WORLD-PARAMETERIZED-INTENT-ADMISSION",
       "status": "DESIGN_ADMITTED_IMPLEMENTATION_NOT_ADMITTED",
-      "decision": "Admit a separate world-substrate design review for a neutral parameterized intent contract. Extend the existing intent/arbitration owner only after freezing stable target_entity_id resolution, bounded argument coordinates/values, canonical Action identity shared across targets, ordinary conflict/settlement provenance and target/argument/stale/permutation cuts. Do not reuse inherited SubjectObjectIntentSystem as a Subject Graph consumer, do not add X/Y-specific routes or second solver, and keep TOPO-T0 hard-blocked. No shared runtime implementation is authorized by this design admission.",
+      "decision": "Admit a separate world-substrate design review for a neutral parameterized intent contract. Extend the existing intent/arbitration owner only after freezing stable target_entity_id resolution, optional bounded argument coordinates/values, explicit canonical Action mapping, ordinary conflict/settlement provenance and stale/dead fail-closed behavior. Target permutation/reversal/cut panels are optional observer diagnostics, not generation requirements. Do not reuse inherited SubjectObjectIntentSystem as a Subject Graph consumer, do not add X/Y-specific routes or second solver, and keep TOPO-T0 hard-blocked. No shared runtime implementation is authorized by this design admission.",
       "evidence_ids": [
         "EVID-SUBJECT-NN-WORLD-INTENT-OWNER-AUDIT",
         "EVID-SUBJECT-NN-E6-CONTINUOUS-PROBE",
         "EVID-SUBJECT-NN-R5-STAGE-B-FORMAL"
       ],
       "source_doc": "docs/迭代/v0.222_参数化世界Intent合同审查.md",
+      "next_experiment_ids": [
+        "SUBJECT-NN-WORLD-INTENT"
+      ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-WORLD-INTENT-PRIORITY-REVIEW",
+      "status": "GOVERNANCE_P0_BLOCKED_P1_MINIMAL_CONTRACT",
+      "decision": "After reviewing fb11f0d5, block all candidate-to-intent, natural E6 and trajectory-order capability promotion until two inherited provenance defects are repaired: candidate route must preserve supplied stable target identity and actual cognition ordinal, and E6 binding must use settled target provenance rather than owner_entity_id while handling subset rows. Re-scope the world-intent design to a minimum generic transport/ordinary-settlement owner: X/Y→A→B, fixed Action sharing, permutations, reversals and cuts are optional observer diagnostics, not generation or qualification requirements. Keep existing narrow R3/E2/E3/E4/E5/R5 fixtures as default-off controls; prohibit oracle/semantic labels, second solver, target-specific Action IDs, owner-identity fallback, arbitration bypass and topology expansion.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-WORLD-INTENT-PRIORITY-AUDIT",
+        "EVID-SUBJECT-NN-WORLD-INTENT-OWNER-AUDIT",
+        "EVID-SUBJECT-NN-E6-CONTINUOUS-PROBE"
+      ],
+      "source_doc": "docs/SCIENTIFIC_ISSUES.md",
       "next_experiment_ids": [
         "SUBJECT-NN-WORLD-INTENT"
       ]
