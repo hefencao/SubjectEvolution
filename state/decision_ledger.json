@@ -1697,6 +1697,20 @@
       ],
       "source_doc": "docs/迭代/v0.214_R5_stage_b_压缩资格面板.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-R5-TRAJECTORY-COMPRESSION-ADMISSION",
+      "status": "ADMITTED_BOUNDARY_ACTIVE",
+      "decision": "Admit the SUBJECT-NN-R5 two-stage slice under docs/迭代/v0.213_R5_trajectory_credit与深链压缩.md. Stage a: default-off per-step trajectory recording with checkpoint carriage (delivered v0.214.0). Stage b: compression qualification only after end-to-end executability is proven — held-out completion equal-or-better with preregistered ordinal reduction, B-reversal recovery, permutation preservation, novel-entity recoding, credit-cut/memory-cut selective damages, interventional depth observer and independent assessor. Training signal limited to frozen E4 binary sign-consistency facts plus teacher middleware in component tests; no designer reward/value/topology.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R3-CANDIDATE-EMISSION-REVIEW",
+        "EVID-SUBJECT-NN-E1-EMISSION-OBSERVER",
+        "EVID-SUBJECT-NN-E2-CANDIDATE-ROUTE-COMPONENT",
+        "EVID-SUBJECT-NN-E3-CREDIT-CARRIER-COMPONENT",
+        "EVID-SUBJECT-NN-E4-CREDIT-BINDING-COMPONENT",
+        "EVID-SUBJECT-NN-E5-CONSUMPTION-GATE-COMPONENT"
+      ],
+      "source_doc": "docs/迭代/v0.213_R5_trajectory_credit与深链压缩.md",
+      "next_experiment_ids": []
     }
-  ]
-}
+  ]}
