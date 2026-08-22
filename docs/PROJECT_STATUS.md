@@ -90,7 +90,7 @@ R3 组件已交付（v0.204.0，`DEC-SUBJECT-NN-R3-CANDIDATE-RESIDUAL-COMPONENT`
 2. **E3 已准入**（`DEC-SUBJECT-NN-E3-CREDIT-CARRIER-ADMISSION`）：实现 emission 键控 `(tick, ordinal, row)` 资格快照捕获，复用 PC0 exact-binding 回写；学习策略不在本切片；
 3. **emission-learning 学习切片**：载体已就位，何时/如何给分的学习策略需新准入提案；
 4. **R4 multi-evidence recall / visited set** 与 automatic recall→working-set ingestion：entity/relation 身份接入 ThoughtEvent 寻址一并设计；
-5. **R5 trajectory credit / 深链压缩**：完整链可执行后进行，formal 前置 fixture 迁移性与功效预检；
+5. **R5 已准入**（`DEC-SUBJECT-NN-R5-TRAJECTORY-COMPRESSION-ADMISSION`）：stage-a 轨迹记录先行（深链可执行为前置），stage-b 压缩资格按预注册 cut 组与干预性 depth observer 执行；
 
 5. `SUBSTRATE-01` 已关闭：`node_state_width>1` 属冻结遗留声明容量（stage1/stage3c5 身份），非可遗传变异；多坐标执行留待独立准入切片（GOVERNANCE §4.5 legacy-pin 规则）。
 
@@ -129,6 +129,7 @@ SubjectEvolution
 │   │   └── [DONE] v0.204.0 组件实现：candidate ABI + evaluate_action_candidates + gated residual ingress + 6 项 mechanism tests（bounded FULL 55/55 通过）
 │   ├── [ADMITTED] SUBJECT-NN-R4 multi-evidence recall + entity addressing
 │   │   └── [SUBSLICE 1 DONE] v0.211.0 visited set / arena 实体标签 / 有序多证据选择；子切片 1/2/3 已交付（v0.211–v0.213）；R4 组件面完成 ✅
+│   ├── [ADMITTED] SUBJECT-NN-R5 trajectory credit / 深链压缩 (两阶段合同冻结，stage-a 待启动)
 │   ├── [HOLD] PRED-OA0 objective assessor preregistration
 │   └── [BLOCKED] TOPO-T0
 ├── [ENGINEERING] state-first governance / bounded FULL impact guard retained

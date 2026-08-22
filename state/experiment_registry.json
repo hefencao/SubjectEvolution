@@ -3302,7 +3302,56 @@
       "formal_evidence": false,
       "next_experiment_ids": [],
       "interpretation": "R4 admission freezes the contract above; implementation may deliver sub-slices separately under this boundary. Learning effects remain with later slices.",
-      "result_summary": "Subslice 1 (v0.211.0): visited set / entity tags sidecar / ordered selection (7 tests). Subslice 2 (v0.212.0): sim-level automatic ingestion call site via ingest_selected_event_tags with default-off auto_ingest_selected_provenance (2 tests); identity-only fact-present invariant held. Subslice 3 (v0.213.0): select_multi_evidence_results builds the widened K*token_width block (deterministic, zero-padded) exposed for existing RBW0 node_recall_port consumption; R4 component surface complete."
+      "result_summary": "Subslice 1 (v0.211.0): visited set / entity tags sidecar / ordered selection (7 tests). Subslice 2 (v0.212.0): sim-level automatic ingestion call site via ingest_selected_event_tags with default-off auto_ingest_selected_provenance (2 tests); identity-only fact-present invariant held. Subslice 3 (v0.213.0): select_multi_evidence_results builds the widened K*token_width block (deterministic, zero-padded) exposed for existing RBW0 node_recall_port consumption; R4 component surface complete.",
+      "next_experiment_ids": ["SUBJECT-NN-R5"]
+    },
+    {
+      "id": "SUBJECT-NN-R5",
+      "status": "ADMITTED_DESIGN_FROZEN_IMPLEMENTATION_PENDING",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "source_doc": "docs/迭代/v0.213_R5_trajectory_credit与深链压缩.md",
+      "purpose": "Two-stage contract: (a) default-off trajectory recording of full multi-step solving (ordinal, candidate/result/provenance, exact step-local carrier); (b) deep-chain compression qualification requiring post-training held-out completion with significantly fewer executed ordinals, no held-out degradation, and preregistered credit/memory/relation/B-reversal selective damages.",
+      "stop_conditions": [
+        "Stage a: stop if any training panel starts before end-to-end deep-chain executability is proven by deterministic mechanism tests.",
+        "Stage a: stop if trajectory lacks exact step-local carrier keys or candidate/residual/provenance fields.",
+        "Stage b: stop if training signal includes designer scalar reward, correct labels or residual-as-value beyond the frozen E4 binary sign-consistency fact.",
+        "Stage b: stop if compression is achieved by non-learning means (reduced scheduler budget, cached winner, fixed shortcut).",
+        "Stage b: stop if held-out outcome degrades while claiming compression, or if any preregistered cut fails to produce its directional selective damage.",
+        "Both: stop on topology change, new learning surface, or disabled-state trace changes of R3/R4/E1-E5."
+      ],
+      "support_conditions": [
+        "Stage a: default-off per-step trajectory records ordinal, Action+target+arguments, predicted facts/feasibility/residual, selected evidence references, E3 carrier key and net-support fingerprint; checkpoint/restore/clone carry trajectory; focused regressions plus bounded FULL pass.",
+        "Stage b: post-training same held task completes with ordinary world outcome equal-or-better and executed ordinals/recall operations drop below a preregistered threshold.",
+        "Stage b: B availability reversal restores deep solving or switches candidates instead of fixed B; entity/relation permutation preserves functional mapping; novel entity recoding preserves the compressed mapping.",
+        "Stage b: credit-cut and memory-cut each produce their preregistered directional selective damage; cognition-depth observer is interventional.",
+        "Independent raw-only assessor reproduces all gates across fresh seeds."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNR0-C-VALUE",
+        "HYP-SUBNNR0-D-SELECTION",
+        "HYP-SUBNNR0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "stage-a default-off trajectory recording over existing E3/PC0 carriers; stage-b learning-effect qualification using only frozen binary evidence transport and existing plasticity owner",
+      "mechanism_admission": {
+        "mechanism_kind": "route",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-R3-CANDIDATE-EMISSION-REVIEW"
+        ],
+        "existing_mechanisms_inadequate_reason": "All mechanism bases (candidate/residual, emission transport, multi-evidence recall) exist as components, but nothing records complete solving trajectories or qualifies that training compresses them; without stage-a records stage-b claims are unidentifiable."
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R3-CANDIDATE-EMISSION-REVIEW",
+        "EVID-SUBJECT-NN-E1-EMISSION-OBSERVER",
+        "EVID-SUBJECT-NN-E2-CANDIDATE-ROUTE-COMPONENT",
+        "EVID-SUBJECT-NN-E3-CREDIT-CARRIER-COMPONENT",
+        "EVID-SUBJECT-NN-E4-CREDIT-BINDING-COMPONENT",
+        "EVID-SUBJECT-NN-E5-CONSUMPTION-GATE-COMPONENT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "next_experiment_ids": [],
+      "interpretation": "R5 freezes both stage contracts; implementation proceeds stage-a first. No general-solver/planning/value claims; LANG-01 stays separate."
     }
   ]
 }
