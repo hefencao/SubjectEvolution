@@ -1,0 +1,14 @@
+{
+  "schema": "se-subject-vm-e6-continuous-probe-v1",
+  "ticks": 60,
+  "episodes_with_candidates": 60,
+  "scheduling_accounting": {
+    "matched": 0,
+    "no_matching_emission": 0,
+    "ambiguous_binding_matches": 0,
+    "not_comparable": 0,
+    "missing_context": 60
+  },
+  "carrier_consumption_ticks": 71,
+  "note": "natural mode: no caller-side residual staging anywhere in the loop"
+}

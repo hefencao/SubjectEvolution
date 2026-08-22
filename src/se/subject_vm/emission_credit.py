@@ -94,6 +94,14 @@ def build_emission_credit_snapshot(
     def _net(after: np.ndarray, before: np.ndarray) -> np.ndarray:
         after_arr = np.asarray(after, dtype=np.float32)
         before_arr = np.asarray(before, dtype=np.float32)
+        if after_arr.shape != before_arr.shape:
+            raise ValueError("emission credit snapshot before/after shapes differ")
+        if np.any(~np.isfinite(after_arr)) or np.any(~np.isfinite(before_arr)):
+            raise ValueError("emission credit snapshot carriers must be finite")
+        if after_arr.shape[0] == count:
+            # Positional convention: caller already selected exactly the rows.
+            return (after_arr - before_arr).astype(np.float32)
+        # Legacy convention: full carrier arrays indexed by the row ids.
         if count and int(rows_arr.max()) >= min(after_arr.shape[0], before_arr.shape[0]):
             raise ValueError("emission credit snapshot rows exceed carrier rows")
         return (after_arr[rows_arr] - before_arr[rows_arr]).astype(np.float32)

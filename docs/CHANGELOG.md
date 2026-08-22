@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.220.0 — E6 continuous probe + emission-snapshot row-convention fix
+
+- 修复共享运行时潜在缺陷：`build_emission_credit_snapshot` 此前把 `rows` 同时当作绑定键与位置索引，多实体生产路径（发射行 ≠ 前缀行）必然抛错；现支持双约定——调用方可传已按发射行选好的位置子集（count 对齐）或旧式全量载体数组。回归测试覆盖位置约定。
+- E6 连续仿真 development 探针（`studies/d1z_subject_vm_e6_continuous_probe_v1`）：自然模式 60 ticks、founder 注入单实体发射器、无任何 caller 残差 staging。结果：候选 60/60 发射、结算匹配调度 `missing_context=60`、`matched=0`——自然消费需要评估 seam（Part A 域，v0.221 已冻结为不可准入）；E5 普通反馈可塑性照常运行（71 更新目标）。调度面验证为"正确但因缺失评估而闲置"。
+
 ## v0.219.0 — SUBJECT-NN-E6 Part B: settlement-matched credit scheduling
 
 - 新增 default-off `emission_credit_binding_enabled`（feedback_plasticity 配置面）：启用后 `commit_objective_events` 在结算 seam 自动执行既有 E4 精确绑定——每行结算事件至多匹配一个已发射候选（残差经 R3 ingress staged 时由 runtime 缓存于 `last_staged_candidate_residuals`），匹配即写入一次并自动 staging 载体供 E5 消费；零差/歧义/不可比仅计数（`emission_credit_scheduling_accounting`）。固定客观时刻表：无阈值、无速率、无 reward。

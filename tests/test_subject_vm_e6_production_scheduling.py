@@ -146,3 +146,27 @@ def test_row_mismatch_counted_as_missing_context() -> None:
     accounting = runtime.emission_credit_scheduling_accounting
     assert accounting["missing_context"] >= 1 and accounting["matched"] == 0
     assert runtime.storage.node_eligibility_value.tolist() == before.tolist()
+
+
+def test_snapshot_supports_positional_row_subsets() -> None:
+    """Production multi-entity emissions pass pre-selected carrier rows."""
+    from se.subject_vm import build_emission_credit_snapshot
+
+    rows = np.asarray([5], dtype=np.int32)  # entity row 5 among many actives
+    before = np.zeros((1, 3), dtype=np.float32)
+    after = before.copy()
+    after[0, 1] = 0.25
+    snapshots = build_emission_credit_snapshot(
+        tick=9,
+        rows=rows,
+        cognition_ordinals=np.asarray([1], dtype=np.int32),
+        before_node_eligibility=before,
+        after_node_eligibility=after,
+        before_node_eligibility_fast=np.zeros((1, 3), dtype=np.float32),
+        after_node_eligibility_fast=np.zeros((1, 3), dtype=np.float32),
+        before_edge_eligibility_gate=np.zeros((1, 2), dtype=np.float32),
+        after_edge_eligibility_gate=np.zeros((1, 2), dtype=np.float32),
+        structural_token_ports_rows=[[8]],
+    )
+    assert snapshots.key(0) == (9, 1, 5)
+    assert snapshots.net_node_eligibility[0, 1] == pytest.approx(0.25)
