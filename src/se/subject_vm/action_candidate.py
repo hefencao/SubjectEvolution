@@ -26,6 +26,11 @@ class SubjectVMActionCandidateBatch:
     entity_reference_slots: np.ndarray
     argument_coordinates: np.ndarray
     cognition_ordinals: np.ndarray
+    # Stable target identity is a structural sidecar.  ``None`` keeps legacy
+    # study fixtures source-compatible, but production graph routes must fill
+    # it from the operation's resolved working-set reference rather than
+    # reconstructing it from a dense owner row.
+    entity_reference_entity_ids: np.ndarray | None = None
 
     def normalized(self) -> "SubjectVMActionCandidateBatch":
         rows = np.asarray(self.rows, dtype=np.int32)
@@ -34,6 +39,11 @@ class SubjectVMActionCandidateBatch:
         args = np.asarray(self.argument_coordinates, dtype=np.int16)
         ordinals = np.asarray(self.cognition_ordinals, dtype=np.int32)
         count = int(rows.size)
+        entity_ids = (
+            np.zeros(count, dtype=np.uint64)
+            if self.entity_reference_entity_ids is None
+            else np.asarray(self.entity_reference_entity_ids, dtype=np.uint64)
+        )
         if self.schema != SUBJECT_VM_ACTION_CANDIDATE_SCHEMA:
             raise ValueError("unsupported subject_vm action candidate schema")
         if rows.ndim != 1 or np.unique(rows).size != count:
@@ -50,6 +60,12 @@ class SubjectVMActionCandidateBatch:
             raise ValueError("empty action candidate arguments require -1 padding")
         if ordinals.shape != (count,):
             raise ValueError("action candidate cognition ordinals must align")
+        if entity_ids.shape != (count,):
+            raise ValueError("action candidate entity reference ids must align")
+        if np.any((slots >= 0) & (entity_ids == 0)) and self.entity_reference_entity_ids is not None:
+            raise ValueError("bound action candidate entity references require stable ids")
+        if np.any((slots < 0) & (entity_ids != 0)):
+            raise ValueError("unbound action candidate cannot carry a stable entity id")
         return SubjectVMActionCandidateBatch(
             schema=self.schema,
             rows=rows.copy(),
@@ -57,6 +73,7 @@ class SubjectVMActionCandidateBatch:
             entity_reference_slots=slots.copy(),
             argument_coordinates=args.copy(),
             cognition_ordinals=ordinals.copy(),
+            entity_reference_entity_ids=entity_ids.copy(),
         )
 
 
@@ -73,6 +90,7 @@ class SubjectVMCandidateResidualBatch:
     action_ids: np.ndarray
     entity_reference_slots: np.ndarray
     cognition_ordinals: np.ndarray
+    entity_reference_entity_ids: np.ndarray | None = None
 
     def normalized(self) -> "SubjectVMCandidateResidualBatch":
         present = np.asarray(self.present, dtype=bool)
@@ -86,6 +104,13 @@ class SubjectVMCandidateResidualBatch:
         if not np.all(np.isfinite(residuals)):
             raise ValueError("candidate residuals must be finite")
         identity_bound = np.asarray(self.identity_bound, dtype=bool)
+        entity_ids = (
+            np.zeros(count, dtype=np.uint64)
+            if self.entity_reference_entity_ids is None
+            else np.asarray(self.entity_reference_entity_ids, dtype=np.uint64)
+        )
+        if entity_ids.shape != (count,):
+            raise ValueError("candidate residual entity reference ids must align")
         return SubjectVMCandidateResidualBatch(
             schema=self.schema,
             rows=np.asarray(self.rows, dtype=np.int32).copy(),
@@ -98,6 +123,7 @@ class SubjectVMCandidateResidualBatch:
                 self.entity_reference_slots, dtype=np.int16
             ).copy(),
             cognition_ordinals=np.asarray(self.cognition_ordinals, dtype=np.int32).copy(),
+            entity_reference_entity_ids=entity_ids.copy(),
         )
 
     def feedback_values(self) -> np.ndarray:
@@ -153,6 +179,7 @@ def evaluate_action_candidates(
         action_ids=normalized.action_ids.copy(),
         entity_reference_slots=normalized.entity_reference_slots.copy(),
         cognition_ordinals=normalized.cognition_ordinals.copy(),
+        entity_reference_entity_ids=normalized.entity_reference_entity_ids.copy(),
     )
 
 
@@ -176,6 +203,7 @@ def derive_action_candidates(
     emitted: np.ndarray,
     action_ports: tuple[int, ...],
     argument_ports: tuple[int, ...],
+    cognition_ordinals: np.ndarray | None = None,
     entity_reference_slots: np.ndarray | None = None,
     entity_reference_entity_ids: np.ndarray | None = None,
 ) -> tuple[SubjectVMActionCandidateBatch | None, SubjectVMCandidateRouteAccounting]:
@@ -189,10 +217,19 @@ def derive_action_candidates(
     accounting = SubjectVMCandidateRouteAccounting()
     tokens = np.asarray(operation_tokens, dtype=np.float32)
     emitted_mask = np.asarray(emitted, dtype=bool)
+    ordinals = (
+        np.zeros(tokens.shape[0], dtype=np.int32)
+        if cognition_ordinals is None
+        else np.asarray(cognition_ordinals, dtype=np.int32)
+    )
     if tokens.ndim != 2:
         raise ValueError("candidate route operation tokens must be two-dimensional")
     if emitted_mask.shape != (tokens.shape[0],):
         raise ValueError("candidate route emitted mask must align with rows")
+    if ordinals.shape != (tokens.shape[0],):
+        raise ValueError("candidate route cognition ordinals must align")
+    if cognition_ordinals is not None and np.any(ordinals <= 0):
+        raise ValueError("candidate route cognition ordinals must be positive")
     if len(tuple(action_ports)) != SUBJECT_VM_CANDIDATE_ROUTE_ACTION_PORT_COUNT:
         raise ValueError("candidate route requires exactly eight action token ports")
     if len(tuple(argument_ports)) == 0:
@@ -255,7 +292,8 @@ def derive_action_candidates(
         action_ids=np.asarray(actions_out, dtype=np.int16),
         entity_reference_slots=np.asarray(slots_out, dtype=np.int16),
         argument_coordinates=padded,
-        cognition_ordinals=np.ones(len(rows_out), dtype=np.int32),
+        cognition_ordinals=ordinals[np.asarray(rows_out, dtype=np.int32)].copy(),
+        entity_reference_entity_ids=np.asarray(entities_out, dtype=np.uint64),
     ).normalized()
     return batch, accounting
 

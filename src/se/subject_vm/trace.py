@@ -117,6 +117,10 @@ class SubjectVMObjectiveEventBatch:
     resolution_resource_delta: np.ndarray
     resolution_internal_resource_delta: np.ndarray
     resolution_energy_cost: np.ndarray
+    # Stable world target identity captured at the intent seam.  Zero means
+    # this event has no target (or its provenance is unavailable); consumers
+    # must fail closed rather than reconstructing a target from the owner row.
+    target_entity_ids: np.ndarray | None = None
 
 
 @dataclass(frozen=True)

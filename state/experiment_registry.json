@@ -3542,7 +3542,7 @@
     },
     {
       "id": "SUBJECT-NN-WORLD-INTENT",
-      "status": "DESIGN_ADMITTED_IMPLEMENTATION_NOT_ADMITTED",
+      "status": "P0_PROVENANCE_CLOSED_P1_OWNER_IMPLEMENTATION_IN_PROGRESS",
       "evidence_class": "CONTRACT_AUDIT",
       "source_doc": "docs/迭代/v0.222_参数化世界Intent合同审查.md",
       "purpose": "Define a reusable world-substrate contract for graph-produced parameterized intents with stable target entity identity and bounded Objective-Fact arguments, so the same canonical Action can reach different entities through ordinary arbitration and settlement.",
@@ -3580,13 +3580,14 @@
       "evidence_ids": [
         "EVID-SUBJECT-NN-WORLD-INTENT-OWNER-AUDIT",
         "EVID-SUBJECT-NN-E6-CONTINUOUS-PROBE",
-        "EVID-SUBJECT-NN-WORLD-INTENT-PRIORITY-AUDIT"
+        "EVID-SUBJECT-NN-WORLD-INTENT-PRIORITY-AUDIT",
+        "EVID-SUBJECT-NN-WORLD-INTENT-PROVENANCE-FIX"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
       "next_experiment_ids": [],
-      "interpretation": "Design admission only. First close candidate target/ordinal and E6 settlement-provenance evidence defects, then freeze the minimum generic target/argument transport and ordinary world-owner boundary before implementation; optional permutation/reversal/cut diagnostics do not define the generated capability. TOPO-T0 remains hard-blocked and the R5 fixture does not qualify this contract.",
-      "result_summary": "Source-first audit delivered: ActionIntentBatch target_index is policy-derived dense state, SubjectVM candidate ABI omits stable target identity/numeric arguments, REPRODUCE ignores target, and SubjectObjectIntentSystem is an independent inherited route. The latest review additionally found dropped candidate entity IDs, hard-coded cognition ordinal 1 and owner-derived E6 settlement target. No production parameterized world chain is currently executable; existing narrow fixtures remain default-off controls."
+      "interpretation": "P0 provenance defects are closed in 0.222.0. The experiment remains implementation-gated on a minimum generic target/optional-argument transport, ordinary arbitration/settlement and per-match lifecycle; optional permutation/reversal/cut diagnostics do not define the generated capability. TOPO-T0 remains hard-blocked and the R5 fixture does not qualify this contract.",
+      "result_summary": "Source-first audit remains valid for the world-owner gap: ActionIntentBatch target_index is policy-derived dense state, SubjectVM candidates still need a production target/argument route, REPRODUCE ignores target, and SubjectObjectIntentSystem is an independent inherited route. 0.222.0 now preserves candidate target sidecars and actual cognition ordinals, carries ObjectiveEvent target provenance, and rejects owner-identity fallback. No production parameterized world chain is yet claimed; existing narrow fixtures remain default-off controls."
     }
   ]
 }

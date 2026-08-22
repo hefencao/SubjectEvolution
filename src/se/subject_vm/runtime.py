@@ -641,6 +641,7 @@ class SubjectVMRuntime:
             "ambiguous_binding_matches": 0,
             "not_comparable": 0,
             "missing_context": 0,
+            "missing_target_provenance": 0,
         }
         # Observer-only accounting for the E3/E5 carrier lifecycle.  These
         # counters are deliberately separate from ordinary feedback
@@ -1971,6 +1972,7 @@ class SubjectVMRuntime:
                     emitted=np.asarray(operation.emitted, dtype=bool),
                     action_ports=tuple(self.cfg.activation.candidate_action_token_ports),
                     argument_ports=tuple(self.cfg.activation.candidate_argument_token_ports),
+                    cognition_ordinals=np.asarray(operation.cognition_ordinals, dtype=np.int32),
                     entity_reference_slots=bound_slots,
                     entity_reference_entity_ids=bound_ids,
                 )
@@ -2145,27 +2147,60 @@ class SubjectVMRuntime:
         if candidates is None or snapshots is None or residuals is None:
             accounting["missing_context"] += 1
             return
-        if not np.array_equal(
-            np.asarray(candidates.rows, dtype=np.int32),
-            np.asarray(batch.rows, dtype=np.int32),
-        ):
-            accounting["missing_context"] += 1
+        candidate_rows = np.asarray(candidates.rows, dtype=np.int32)
+        settlement_rows = np.asarray(batch.rows, dtype=np.int32)
+        target_entity_ids = getattr(batch, "target_entity_ids", None)
+        target_entity_ids = (
+            np.zeros(settlement_rows.size, dtype=np.uint64)
+            if target_entity_ids is None
+            else np.asarray(target_entity_ids, dtype=np.uint64)
+        )
+        if target_entity_ids.shape != settlement_rows.shape:
+            accounting["missing_target_provenance"] += 1
+            return
+        candidate_target_ids = getattr(candidates, "entity_reference_entity_ids", None)
+        if candidate_target_ids is None:
+            candidate_target_ids = np.zeros(candidate_rows.size, dtype=np.uint64)
+        else:
+            candidate_target_ids = np.asarray(candidate_target_ids, dtype=np.uint64)
+        if candidate_target_ids.shape != candidate_rows.shape:
+            accounting["missing_target_provenance"] += 1
             return
 
         deltas = np.asarray(batch.objective_delta, dtype=np.float32)
-        world_entity_ids = self.storage.owner_entity_id[
-            np.asarray(candidates.rows, dtype=np.int32)
-        ]
-        for index in range(int(batch.rows.size)):
+        if deltas.shape[0] != settlement_rows.size:
+            accounting["missing_context"] += 1
+            return
+        residual_values = np.asarray(residuals.residuals, dtype=np.float32)
+        matched_any = False
+        for index in range(int(settlement_rows.size)):
             delta = float(deltas[index, 0])
             if delta == 0.0 or not bool(np.isfinite(delta)):
                 accounting["not_comparable"] += 1
                 continue
+            row = int(settlement_rows[index])
+            row_candidates = np.flatnonzero(candidate_rows == row).astype(np.int32)
+            if row_candidates.size != 1:
+                accounting[
+                    "ambiguous_binding_matches"
+                    if row_candidates.size > 1
+                    else "missing_context"
+                ] += 1
+                continue
+            candidate_index = int(row_candidates[0])
+            args = np.asarray(candidates.argument_coordinates, dtype=np.int32)
+            if args.ndim != 2 or args.shape[0] != candidate_rows.size or args.shape[1] == 0:
+                accounting["missing_context"] += 1
+                continue
+            target_entity_id = int(target_entity_ids[index])
+            if target_entity_id == 0:
+                accounting["missing_target_provenance"] += 1
+                continue
             try:
                 fact = SubjectVMSettlementFact(
-                    row=int(batch.rows[index]),
-                    target_entity_id=int(world_entity_ids[index]),
-                    argument_coordinate=int(candidates.argument_coordinates[index, 0]),
+                    row=row,
+                    target_entity_id=target_entity_id,
+                    argument_coordinate=int(args[candidate_index, 0]),
                     signed_delta=delta,
                 )
             except ValueError:
@@ -2174,10 +2209,8 @@ class SubjectVMRuntime:
             binding = bind_settlement_to_emission(
                 candidates=candidates,
                 settlement=fact,
-                row_world_entity_ids=world_entity_ids.copy(),
-                emitted_residuals=np.asarray(
-                    residuals.residuals, dtype=np.float32
-                ),
+                row_world_entity_ids=candidate_target_ids.copy(),
+                emitted_residuals=residual_values,
             )
             if binding.matched_index < 0:
                 key = (
@@ -2192,12 +2225,13 @@ class SubjectVMRuntime:
                 snapshots=snapshots,
                 candidates=candidates,
                 result=binding,
-                emitted_residuals=np.asarray(residuals.residuals, dtype=np.float32),
+                emitted_residuals=residual_values,
                 settled_signed_delta=delta,
             )
             accounting["matched"] += 1
-            if self.cfg.feedback_plasticity.emission_carrier_consumption_enabled:
-                self.stage_emission_carriers(snapshots)
+            matched_any = True
+        if matched_any and self.cfg.feedback_plasticity.emission_carrier_consumption_enabled:
+            self.stage_emission_carriers(snapshots)
 
     def commit_objective_events(
         self,

@@ -1893,10 +1893,11 @@
     },
     {
       "id": "DEC-SUBJECT-NN-WORLD-INTENT-PRIORITY-REVIEW",
-      "status": "GOVERNANCE_P0_BLOCKED_P1_MINIMAL_CONTRACT",
-      "decision": "After reviewing fb11f0d5, block all candidate-to-intent, natural E6 and trajectory-order capability promotion until two inherited provenance defects are repaired: candidate route must preserve supplied stable target identity and actual cognition ordinal, and E6 binding must use settled target provenance rather than owner_entity_id while handling subset rows. Re-scope the world-intent design to a minimum generic transport/ordinary-settlement owner: X/Y→A→B, fixed Action sharing, permutations, reversals and cuts are optional observer diagnostics, not generation or qualification requirements. Keep existing narrow R3/E2/E3/E4/E5/R5 fixtures as default-off controls; prohibit oracle/semantic labels, second solver, target-specific Action IDs, owner-identity fallback, arbitration bypass and topology expansion.",
+      "status": "GOVERNANCE_P0_CLOSED_P1_MINIMAL_CONTRACT",
+      "decision": "After reviewing fb11f0d5, close the two inherited provenance blockers in 0.222.0: candidate route now preserves supplied stable target identity and actual cognition ordinal, and E6 binding now uses settled target provenance rather than owner_entity_id while handling subset rows. Keep candidate-to-intent, natural E6 and trajectory-order promotion gated on the remaining generic world owner and per-match lifecycle contract. Re-scope the world-intent design to a minimum generic transport/ordinary-settlement owner: X/Y→A→B, fixed Action sharing, permutations, reversals and cuts are optional observer diagnostics, not generation or qualification requirements. Keep existing narrow R3/E2/E3/E4/E5/R5 fixtures as default-off controls; prohibit oracle/semantic labels, second solver, target-specific Action IDs, owner-identity fallback, arbitration bypass and topology expansion.",
       "evidence_ids": [
         "EVID-SUBJECT-NN-WORLD-INTENT-PRIORITY-AUDIT",
+        "EVID-SUBJECT-NN-WORLD-INTENT-PROVENANCE-FIX",
         "EVID-SUBJECT-NN-WORLD-INTENT-OWNER-AUDIT",
         "EVID-SUBJECT-NN-E6-CONTINUOUS-PROBE"
       ],

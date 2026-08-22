@@ -28,6 +28,7 @@ class SubjectVMObjectiveSnapshot:
     entity_ids: np.ndarray
     subject_ids: np.ndarray
     target_subject_ids: np.ndarray
+    target_entity_ids: np.ndarray
     action_ids: np.ndarray
     sampled_probability: np.ndarray
     state: np.ndarray
@@ -70,6 +71,7 @@ def capture_subject_vm_objective_snapshot(
     rows = np.asarray(intents.carrier_index, dtype=np.int32)
     targets = np.asarray(intents.target_index, dtype=np.int32)
     target_subject_ids = np.zeros(rows.size, dtype=np.uint64)
+    target_entity_ids = np.zeros(rows.size, dtype=np.uint64)
     valid = (targets >= 0) & (targets < simulation.entities.alive.size)
     if np.any(valid):
         valid_rows = np.flatnonzero(valid)
@@ -80,6 +82,7 @@ def capture_subject_vm_objective_snapshot(
         target_subject_ids[valid_rows] = simulation.entities.primary_subject_id[
             target_rows
         ]
+        target_entity_ids[valid_rows] = simulation.entities.entity_id[target_rows]
     return SubjectVMObjectiveSnapshot(
         tick=int(simulation.tick),
         rows=rows.copy(),
@@ -89,6 +92,7 @@ def capture_subject_vm_objective_snapshot(
             np.uint64, copy=True
         ),
         target_subject_ids=target_subject_ids,
+        target_entity_ids=target_entity_ids,
         action_ids=np.asarray(intents.action, dtype=np.int16).copy(),
         sampled_probability=np.asarray(
             intents.sampled_probability, dtype=np.float32
@@ -131,6 +135,7 @@ def commit_subject_vm_objective_events(
         subject_ids=snapshot.subject_ids,
         action_ids=snapshot.action_ids,
         target_subject_ids=snapshot.target_subject_ids,
+        target_entity_ids=snapshot.target_entity_ids,
         success=np.asarray(resolutions.success, dtype=bool).copy(),
         failure_reason=np.asarray(resolutions.failure_reason, dtype=np.uint8).copy(),
         sampled_probability=snapshot.sampled_probability,

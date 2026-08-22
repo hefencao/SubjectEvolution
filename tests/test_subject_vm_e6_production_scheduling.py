@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import sys
 from pathlib import Path
+from dataclasses import replace
 
 import numpy as np
 import pytest
@@ -45,6 +46,7 @@ def _event(runtime, *, tick, event_id, delta):
         subject_ids=runtime.storage.owner_subject_id[[0]].copy(),
         action_ids=np.asarray([INTENT_A], dtype=np.int16),
         target_subject_ids=np.asarray([0], dtype=np.uint64),
+        target_entity_ids=np.asarray([201], dtype=np.uint64),
         success=np.asarray([True], dtype=bool),
         failure_reason=np.asarray([0], dtype=np.uint8),
         sampled_probability=np.asarray([1.0], dtype=np.float32),
@@ -59,6 +61,14 @@ def _emit_and_stage(runtime):
     """One activation emitting intent A; stage its non-zero residual."""
     _, candidates = _activate(runtime, 1)
     assert candidates is not None and int(candidates.action_ids[0]) == INTENT_A
+    # P0 contract: the synthetic candidate carries an explicit stable target
+    # sidecar; the settlement seam must not infer it from the owner row.
+    runtime.last_emitted_action_candidates = replace(
+        candidates,
+        entity_reference_slots=np.asarray([1], dtype=np.int16),
+        entity_reference_entity_ids=np.asarray([201], dtype=np.uint64),
+    ).normalized()
+    candidates = runtime.last_emitted_action_candidates
     residual_batch = evaluate_action_candidates(
         candidates, supply=[SUPPLY_A], demand=[DEMAND]
     )
@@ -151,6 +161,22 @@ def test_row_mismatch_counted_as_missing_context() -> None:
     accounting = runtime.emission_credit_scheduling_accounting
     assert accounting["missing_context"] >= 1 and accounting["matched"] == 0
     assert runtime.storage.node_eligibility_value.tolist() == before.tolist()
+
+
+def test_settlement_target_never_falls_back_to_owner_entity() -> None:
+    runtime = _runtime(binding=True)
+    _emit_and_stage(runtime)
+    owner_id = int(runtime.storage.owner_entity_id[0])
+    assert owner_id != 201
+    event = _event(runtime, tick=2, event_id=906, delta=0.40)
+    event = replace(event, target_entity_ids=np.asarray([owner_id], dtype=np.uint64))
+    before = runtime.storage.node_eligibility_value.copy()
+    runtime.commit_objective_events(event)
+    accounting = runtime.emission_credit_scheduling_accounting
+    assert accounting["matched"] == 0
+    assert accounting["no_matching_emission"] >= 1
+    assert runtime._staged_emission_carriers is None
+    assert np.array_equal(runtime.storage.node_eligibility_value, before)
 
 
 def test_snapshot_supports_positional_row_subsets() -> None:

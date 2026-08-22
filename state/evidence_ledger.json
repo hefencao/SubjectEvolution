@@ -2627,6 +2627,22 @@
         "src/se/execution.py"
       ],
       "claim_boundary": "Governance/source audit only: blocks candidate-to-intent, natural E6 and trajectory-order promotion until provenance defects are repaired; does not require or claim an X/Y→A→B phenomenon, general solver, value, planning or topology capability."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-WORLD-INTENT-PROVENANCE-FIX",
+      "experiment_id": "SUBJECT-NN-WORLD-INTENT",
+      "class": "ENGINEERING_COMPONENT",
+      "status": "SUPPORTED_P0_PROVENANCE_CLOSED_P1_OWNER_OPEN",
+      "summary": "0.222.0 closes the inherited evidence-integrity defects: graph candidate derivation preserves operation-provided stable entity sidecars and actual cognition ordinals; ObjectiveEvent snapshots carry stable target entity provenance; E6 settlement binding uses that provenance and candidate sidecars, handles settled row subsets, and never falls back to storage.owner_entity_id. Missing or stale identities fail closed. Focused R3/E2/E3/E4/E5/R5 regressions and an explicit owner-identity negative pass.",
+      "artifacts": [
+        "src/se/subject_vm/action_candidate.py",
+        "src/se/subject_vm/runtime.py",
+        "src/se/subject_vm/trace.py",
+        "src/se/runtime/subject_vm_trace.py",
+        "tests/test_subject_vm_e2_candidate_route.py",
+        "tests/test_subject_vm_e6_production_scheduling.py"
+      ],
+      "claim_boundary": "P0 transport/evidence-integrity component only: no parameterized world owner, natural X/Y→A→B trajectory, general solver, value, planning or topology claim; existing narrow fixtures remain controls."
     }
   ]
 }
