@@ -1590,6 +1590,18 @@
       ],
       "source_doc": "docs/迭代/v0.206_E2_candidate_emission_route.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E3-CREDIT-CARRIER-ADMISSION",
+      "status": "ADMITTED_BOUNDARY_ACTIVE",
+      "decision": "Admit the SUBJECT-NN-E3 slice under docs/迭代/v0.207_E3_emission_credit_carrier.md: a default-off emission-keyed eligibility snapshot capture over the existing PC0 process-supervision carrier, keyed by (tick, cognition_ordinal, row) with the emission's structural token-port set recorded; write-back only via existing apply_direct_process_supervision exact-binding semantics using frozen objective evidence sources (settled ObjectiveEvent participation facts; manual/task teacher middleware in component tests only). No new learning surface, no reward semantics; learning policy stays out of scope.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R3-CANDIDATE-EMISSION-REVIEW",
+        "EVID-SUBJECT-NN-E1-EMISSION-OBSERVER",
+        "EVID-SUBJECT-NN-E2-CANDIDATE-ROUTE-COMPONENT"
+      ],
+      "source_doc": "docs/迭代/v0.207_E3_emission_credit_carrier.md",
+      "next_experiment_ids": []
     }
   ]
 }

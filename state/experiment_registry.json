@@ -3075,7 +3075,7 @@
       "target_identity": "65eaafbc5d0ec6fb5baa6ab7f1a123e042b74b72a33e2c9132dc3b5994a72351",
       "next_experiment_ids": [],
       "result_summary": "Fresh seeds 76101..76104: 4/4 supported with independent raw-only recheck 4/4 per gate. Exposed structure is exactly the preregistered role separation (coord0 energy-arm; coord1/2 partner-supply arms); tick-level permutation nulls beaten by >=0.05; snapshot hashes identical. Exposure signal exists at token level; emission-learning implementation remains separately admittable, not auto-authorized.",
-      "next_experiment_ids": ["SUBJECT-NN-E2"]
+      "next_experiment_ids": []
     },
     {
       "id": "SUBJECT-NN-E2",
@@ -3119,7 +3119,50 @@
       "formal_evidence": false,
       "next_experiment_ids": [],
       "interpretation": "E2 admission freezes only the production-route contract; emission-local credit carriers, learning and selection remain separately admittable slices.",
-      "result_summary": "v0.207.0 delivered the default-off route with 5 deterministic mechanism tests (three port groups, fail-closed counters, disabled equivalence via runtime smoke) and focused regressions for R1/R2/R3/E1 all green; impact-required bounded FULL completed relative to the E2-admission baseline."
+      "result_summary": "v0.207.0 delivered the default-off route with 5 deterministic mechanism tests (three port groups, fail-closed counters, disabled equivalence via runtime smoke) and focused regressions for R1/R2/R3/E1 all green; impact-required bounded FULL completed relative to the E2-admission baseline.",
+      "next_experiment_ids": ["SUBJECT-NN-E3"]
+    },
+    {
+      "id": "SUBJECT-NN-E3",
+      "status": "ADMITTED_DESIGN_FROZEN_IMPLEMENTATION_PENDING",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "source_doc": "docs/迭代/v0.207_E3_emission_credit_carrier.md",
+      "purpose": "Capture a step-local eligibility snapshot keyed by (tick, cognition_ordinal, row) at candidate-emission time so later objective evidence can be written back through existing PC0 direct-supervision semantics to exactly one carrier.",
+      "stop_conditions": [
+        "Stop if the carrier key detaches from emission identity or mixes with recall event keys causing attribution crosstalk.",
+        "Stop if scoring evidence includes designer reward, correct-action labels or observer usefulness scores in the production path.",
+        "Stop if writes exceed existing feedback-plasticity/local-eligibility carriers (new optimizer/critic/second learning surface).",
+        "Stop if credit-cut/emission-cut controls are not exact zero or disabled-state R1/E2 traces change."
+      ],
+      "support_conditions": [
+        "Default-off snapshot variant captures net node/edge eligibility deltas at emission time keyed by (tick, cognition_ordinal, row) and records the emission's structural token-port set.",
+        "Write-back uses existing apply_direct_process_supervision exact-binding semantics: shuffled binding learns reciprocal roles, terminal-only stays identity-ambiguous, cuts exact-zero.",
+        "Objective evidence sources frozen to settled ObjectiveEvent participation facts of later executed sibling candidates plus manual/task teacher middleware in component tests only.",
+        "Deterministic mechanism tests cover exact binding, no cross-emission crosstalk, double-cut zeros and disabled equivalence; PC0/R1/E2 focused regressions plus impact-required bounded FULL pass."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNR0-B-OWNER",
+        "HYP-SUBNNR0-D-SELECTION",
+        "HYP-SUBNNR0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "default-off emission-keyed eligibility snapshot capture over the existing PC0 process-supervision carrier; no new learning surface",
+      "mechanism_admission": {
+        "mechanism_kind": "route",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-R3-CANDIDATE-EMISSION-REVIEW"
+        ],
+        "existing_mechanisms_inadequate_reason": "PC0 snapshots key on ThoughtEvent event ids from the recall path; ordered-operation emissions have (tick, ordinal) identity but no capture entry, so delayed objective evidence cannot reach the step that produced an emission."
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R3-CANDIDATE-EMISSION-REVIEW",
+        "EVID-SUBJECT-NN-E1-EMISSION-OBSERVER",
+        "EVID-SUBJECT-NN-E2-CANDIDATE-ROUTE-COMPONENT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "next_experiment_ids": [],
+      "interpretation": "E3 freezes only the carrier-capture contract; learning policy (when/how much to score) is explicitly out of scope and remains separately admittable."
     }
   ]
 }
