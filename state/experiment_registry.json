@@ -3260,7 +3260,7 @@
     },
     {
       "id": "SUBJECT-NN-R4",
-      "status": "IMPLEMENTATION_SUBSLICE_1_DELIVERED_INGRESS_PENDING",
+      "status": "COMPLETE_COMPONENT_SUPPORTED",
       "evidence_class": "ENGINEERING_COMPONENT",
       "source_doc": "docs/迭代/v0.210_R4_多证据recall与实体寻址.md",
       "purpose": "Bounded ordered multi-evidence recall with visited-set semantics, entity-addressed recall opt-in schema, and automatic identity-only ingestion of selected-event provenance into the R2 working set.",
@@ -3302,7 +3302,7 @@
       "formal_evidence": false,
       "next_experiment_ids": [],
       "interpretation": "R4 admission freezes the contract above; implementation may deliver sub-slices separately under this boundary. Learning effects remain with later slices.",
-      "result_summary": "Subslice 1 (v0.211.0): visited set / entity tags sidecar / ordered selection (7 tests). Subslice 2 (v0.212.0): sim-level automatic ingestion call site via ingest_selected_event_tags with default-off auto_ingest_selected_provenance (2 tests); identity-only fact-present invariant held. Remaining subslice: RBW0-style multi-coordinate ingress wiring for K results."
+      "result_summary": "Subslice 1 (v0.211.0): visited set / entity tags sidecar / ordered selection (7 tests). Subslice 2 (v0.212.0): sim-level automatic ingestion call site via ingest_selected_event_tags with default-off auto_ingest_selected_provenance (2 tests); identity-only fact-present invariant held. Subslice 3 (v0.213.0): select_multi_evidence_results builds the widened K*token_width block (deterministic, zero-padded) exposed for existing RBW0 node_recall_port consumption; R4 component surface complete."
     }
   ]
 }

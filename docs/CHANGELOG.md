@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.213.0 — SUBJECT-NN-R4 subslice 3: widened multi-coordinate token block
+
+- recall config 新增 `multi_evidence_max_results`（K，0=禁用）；runtime `select_multi_evidence_results` 构造 (rows, K*token_width) 加宽 token 块（newest-first、零填充），暴露 last_multi_evidence_results/token_block；确定性可复入。
+- R4 组件面完成；node_recall_port 对加宽块的消费沿既有 RBW0 路径。
+
 ## v0.212.0 — SUBJECT-NN-R4 subslice 2: auto-ingestion call site
 
 - recall config 新增 default-off `auto_ingest_selected_provenance`；开启且存在 working set 时，sim 级 activation 流程在初始 recall 选择后调用新 helper `ingest_selected_event_tags`，把选中事件的 arena 实体标签经既有 explicit seam 以 identity-only 写入 working set（每事件每 tick 至多一条引用）。

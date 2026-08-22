@@ -624,6 +624,8 @@ class SubjectVMRuntime:
         self.last_emitted_action_candidates: SubjectVMActionCandidateBatch | None = None
         self.last_candidate_route_accounting = None
         self.last_emission_credit_snapshots = None
+        self.last_multi_evidence_results = None
+        self.last_multi_evidence_token_block = None
         self._staged_emission_carriers = None
         self.activation_accounting = (
             activation_accounting or SubjectVMActivationAccounting()
@@ -828,6 +830,35 @@ class SubjectVMRuntime:
         if normalized.rows.size and int(np.max(normalized.rows)) >= capacity:
             raise ValueError("staged candidate residual rows exceed entity capacity")
         self._staged_candidate_residuals = normalized
+
+    def select_multi_evidence_results(self, rows, *, tick):
+        """R4 subslice 3: build the widened recall token block for K results.
+
+        Returns (results_by_row, token_block) where token_block has width
+        K * token_width and row r's slot j holds the raw token of the j-th
+        newest strict-prior result (zero-padded when fewer than K exist).
+        Disabled (K=0) yields (None, None).
+        """
+
+        k = int(getattr(self.cfg.thought_event.recall, "multi_evidence_max_results", 0))
+        if k <= 0:
+            return None, None
+        arena = self.thought_event_arena
+        token_width = int(arena.token_width)
+        rows_arr = np.asarray(rows, dtype=np.int32)
+        block = np.zeros((rows_arr.size, k * token_width), dtype=np.float32)
+        results_by_row = {}
+        for index, row in enumerate(rows_arr.tolist()):
+            results = arena.select_multi_evidence_events(row, tick=int(tick), k=k)
+            results_by_row[row] = [
+                (eid, etick) for eid, etick, _slot in results
+            ]
+            for j, (_eid, _etick, slot) in enumerate(results):
+                start = j * token_width
+                block[index, start : start + token_width] = arena.token[row, slot]
+        self.last_multi_evidence_results = results_by_row
+        self.last_multi_evidence_token_block = block
+        return results_by_row, block
 
     def stage_emission_carriers(self, batch) -> None:
         """Stage one E3 snapshot batch for gated consumption on the next activation."""

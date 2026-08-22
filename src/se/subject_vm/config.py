@@ -575,6 +575,7 @@ class SubjectVMThoughtEventRecallConfig:
     read_per_coordinate_cost_units: int = 0
     ingress_per_path_cost_units: int = 0
     auto_ingest_selected_provenance: bool = False
+    multi_evidence_max_results: int = 0
     request_emission: SubjectVMRecallRequestEmissionConfig = SubjectVMRecallRequestEmissionConfig()
     request_carry: SubjectVMRecallRequestCarryConfig = SubjectVMRecallRequestCarryConfig()
     cognitive_microstep: SubjectVMCognitiveMicrostepConfig = SubjectVMCognitiveMicrostepConfig()
@@ -1613,6 +1614,7 @@ def _load_thought_event_recall_config(raw: Any) -> SubjectVMThoughtEventRecallCo
         "read_per_coordinate_cost_units",
         "ingress_per_path_cost_units",
         "auto_ingest_selected_provenance",
+        "multi_evidence_max_results",
         "request_emission",
         "request_carry",
         "cognitive_microstep",
@@ -1625,6 +1627,7 @@ def _load_thought_event_recall_config(raw: Any) -> SubjectVMThoughtEventRecallCo
         schema=str(raw.get("schema", SUBJECT_VM_THOUGHT_EVENT_RECALL_DISABLED_SCHEMA)),
         enabled=bool(raw.get("enabled", False)),
         auto_ingest_selected_provenance=bool(raw.get("auto_ingest_selected_provenance", False)),
+        multi_evidence_max_results=int(raw.get("multi_evidence_max_results", 0)),
         content_mode=str(raw.get("content_mode", "identity")),
         min_age_ticks=int(raw.get("min_age_ticks", 0)),
         max_ingress_paths=int(raw.get("max_ingress_paths", 0)),
