@@ -14,7 +14,17 @@ from tests.test_subject_vm_e2_candidate_route import _config_with_route
 
 
 def _runtime(with_trajectory: bool):
-    cfg = _config_with_route(enabled=True)
+    base = _config_with_route(enabled=True)
+    cfg = replace(
+        base,
+        thought_event=replace(
+            base.thought_event,
+            enabled=True,
+            capacity_per_subject=8,
+            max_parent_count=2,
+            retention_ticks=64,
+        ),
+    )
     if with_trajectory:
         cfg = replace(
             cfg,
