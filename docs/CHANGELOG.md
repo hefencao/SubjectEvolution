@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.206.0 — SUBJECT-NN-E1 read-only emission observer
+
+- 新增 study-only 观察者实验 `SUBJECT-NN-E1`：确定性 founder 布线 fixture 上统计 token 坐标与客观 residual 符号的联合分离（Cohen's d ≥0.25），tick 级标签置换零分布 + 角色集分离 + 快照哈希隔离四门；4/4 fresh seeds 支持，独立 raw-only 复评一致。
+- 结论：emission 的 exposure 信号已在 token 层存在；emission-learning 实现仍需单独准入，本切片零 shared runtime 改动。
+
 ## v0.205.0 — working-set hot-path vectorization
 
 - `SubjectVMEntityRelationWorkingSetView.normalized()` 与 `neural_input_values()` 增加不可变视图内的 memoization：同一 world tick 内多消费方（ports/runtime/bind）不再重复全量拷贝与校验；缓存属性不进入 dataclass eq 字段。

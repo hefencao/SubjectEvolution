@@ -2418,6 +2418,19 @@
         "src/se/subject_vm/entity_relation_working_set.py"
       ],
       "claim_boundary": "Source review only: no emission capability exists or is claimed; no emission-learning implementation is admitted; observer outputs must not feed back into the subject path."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-E1-EMISSION-OBSERVER",
+      "experiment_id": "SUBJECT-NN-E1",
+      "class": "DEVELOPMENT",
+      "status": "SUPPORTED_4_OF_4_OBSERVER_ONLY",
+      "summary": "Read-only emission observer over deterministic founder-wired fixtures: token coordinate 0 separates under the objective REPRODUCE-residual arm while coordinates 1/2 separate only under partner-supply arms (Cohen's d >= 0.25), role sets are disjoint, every exposed coordinate beats its own arm's tick-level label-permutation null by >=0.05 across 4/4 seeds, and runtime snapshot hashes are identical before/after the observer pass. Exposure signal for candidate emission therefore already exists at the token level without any harness answer entering the subject path.",
+      "artifacts": [
+        "studies/d1z_subject_vm_emission_observer_e1_v1/target.json",
+        "src/se/experiments/subject_vm_emission_observer_e1.py",
+        "tests/test_subject_vm_emission_observer_e1.py"
+      ],
+      "claim_boundary": "Observer diagnostic only: exposure is necessary-not-sufficient for emission learning; no runtime change, no learning implementation, no value/reward interpretation of residuals."
     }
   ]
 }

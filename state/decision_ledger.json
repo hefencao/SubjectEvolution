@@ -1556,6 +1556,17 @@
       ],
       "source_doc": "docs/迭代/v0.205_candidate_emission_review.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E1-EMISSION-OBSERVER",
+      "status": "DEVELOPMENT_SUPPORTED_OBSERVER_ONLY",
+      "decision": "Accept the SUBJECT-NN-E1 read-only emission observer result: token-level exposure correlated with objective residual roles exists (4/4 seeds, disjoint role sets, tick-permutation nulls beaten, snapshot isolation exact). This authorizes proposing an emission-learning slice; it does not itself admit any runtime learning mechanism, and residuals remain value-free.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R3-CANDIDATE-EMISSION-REVIEW",
+        "EVID-SUBJECT-NN-E1-EMISSION-OBSERVER"
+      ],
+      "source_doc": "docs/迭代/v0.205_candidate_emission_review.md",
+      "next_experiment_ids": []
     }
   ]
 }

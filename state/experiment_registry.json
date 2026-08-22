@@ -3037,7 +3037,44 @@
       "formal_evidence": false,
       "interpretation": "R3 admission freezes only the contract above; runtime implementation, deterministic mechanism tests and any checkpoint schema bump remain separate accepted engineering slices under this frozen boundary.",
       "result_summary": "v0.204.0 delivered the default-off candidate ABI, pure objective residual evaluation and the gated pre-mask residual feedback segment; 6 mechanism tests plus legacy isolation regressions passed and impact-required bounded FULL completed 55/55 batches relative to the R3-admission baseline. Component supported: candidates are still caller/study-constructed, not graph-learned.",
-      "next_experiment_ids": []
+      "next_experiment_ids": ["SUBJECT-NN-E1"]
+    },
+    {
+      "id": "SUBJECT-NN-E1",
+      "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.206_E1_readonly_emission_observer.md",
+      "purpose": "Read-only emission observer: test whether graph token coordinates already carry objective-residual-correlated signal (A/exposure) without any runtime change or harness answer entering the subject path.",
+      "stop_conditions": [
+        "Stop/hold if any observer output enters subject inputs (snapshot-hash isolation fails).",
+        "Stop/hold if exposed coordinates overlap between energy-arm and partner-supply-arm role sets across seeds.",
+        "Stop/hold if exposed coordinates fail their own arm's tick-level label-permutation null."
+      ],
+      "support_conditions": [
+        ">=3 token coordinates with |Cohen's d| >= 0.25 across the three objective-label arms per seed.",
+        "Energy-arm and partner-supply-arm role sets are disjoint with >=2 partner-arm coordinates.",
+        "Each exposed coordinate beats its own arm's tick-permutation max-|d| by >=0.05 in >=4/4 preregistered seeds.",
+        "Runtime snapshot canonical hash identical before/after observer pass in every seed."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNR0-A-EXPOSURE",
+        "HYP-SUBNNR0-B-OWNER",
+        "HYP-SUBNNR0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "study-only read-only observer over existing runtime; no shared runtime/config/checkpoint delta",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R3-CANDIDATE-EMISSION-REVIEW",
+        "EVID-SUBJECT-NN-E1-EMISSION-OBSERVER"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "development_seeds": [76101, 76102, 76103, 76104],
+      "runbook": "studies/d1z_subject_vm_emission_observer_e1_v1/LOCAL_RUN_COMMANDS.md",
+      "target_path": "studies/d1z_subject_vm_emission_observer_e1_v1/target.json",
+      "target_identity": "65eaafbc5d0ec6fb5baa6ab7f1a123e042b74b72a33e2c9132dc3b5994a72351",
+      "next_experiment_ids": [],
+      "result_summary": "Fresh seeds 76101..76104: 4/4 supported with independent raw-only recheck 4/4 per gate. Exposed structure is exactly the preregistered role separation (coord0 energy-arm; coord1/2 partner-supply arms); tick-level permutation nulls beaten by >=0.05; snapshot hashes identical. Exposure signal exists at token level; emission-learning implementation remains separately admittable, not auto-authorized."
     }
   ]
 }

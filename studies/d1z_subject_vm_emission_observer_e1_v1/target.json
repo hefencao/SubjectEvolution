@@ -1,0 +1,21 @@
+{
+  "schema": "se-subject-vm-emission-observer-e1-target-v1",
+  "stage": "SUBJECT-NN-E1",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    76101,
+    76102,
+    76103,
+    76104
+  ],
+  "source_review": "docs/迭代/v0.205_candidate_emission_review.md",
+  "preregistered_gates": {
+    "G1_exposure": ">=3 token coordinates with |Cohen's d| >= 0.25 across the three objective-label arms, and >=24 emitted samples per seed",
+    "G2_role_separation": "energy-arm exposed coordinates are disjoint from partner-supply-arm exposed coordinates, with >=2 partner-arm coordinates",
+    "G3_shuffle_null": "each exposed coordinate beats its own arm's tick-level label-permutation max-|d| (200 rounds) by >=0.05",
+    "G4_isolation": "runtime snapshot canonical hash identical before/after observer pass; observer outputs never enter subject inputs"
+  },
+  "required_sources": 4,
+  "fresh_formal_seeds_unauthorized_until_target_freeze": true,
+  "canonical_sha256": "65eaafbc5d0ec6fb5baa6ab7f1a123e042b74b72a33e2c9132dc3b5994a72351"
+}

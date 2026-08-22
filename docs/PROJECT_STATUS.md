@@ -1,6 +1,6 @@
 # SubjectEvolution 当前项目状态
 
-版本：**0.205.0**
+版本：**0.206.0**
 
 当前状态的机器入口是 `state/governance_manifest.json` 及 capability / experiment / hypothesis / decision / evidence 五个 registry；本页只保留当前能力边界、活动任务与下一合法动作。冻结数字与历史叙事只查 `docs/results/`，长期规则只查 manifest 指向的 `docs/alignment/` owner。
 
@@ -86,7 +86,7 @@ R1 关闭 carrier/order 子项，R2 关闭 current partner fact 与 bounded neut
 
 R3 组件已交付（v0.204.0，`DEC-SUBJECT-NN-R3-CANDIDATE-RESIDUAL-COMPONENT`）。当前开放问题按序：
 
-1. **SUBJECT-NN-E1 read-only emission observer**（source review 已冻结，`DEC-SUBJECT-NN-R3-EMISSION-REVIEW`）：study 侧统计 token 端口活性 × R3 residual 符号，输出不回写主体；E1 通过前禁止 emission-learning 实现；
+1. **E1 已支持**（4/4 seeds，`DEC-SUBJECT-NN-E1-EMISSION-OBSERVER`）：token 级 exposure 存在且角色分离干净；下一步为 emission-learning 切片的 source-first 准入提案（emission 端口族、token→candidate 生产 route、emission-local credit 载体三件需逐项过 §1.0.2）；
 2. **R4 multi-evidence recall / visited set** 与 automatic recall→working-set ingestion：entity/relation 身份接入 ThoughtEvent 寻址一并设计；
 3. **R5 trajectory credit / 深链压缩**：完整链可执行后进行，formal 前置 fixture 迁移性与功效预检；
 4. 热路径向量化 + `normalized()` 缓存（shared runtime 工程单元，需 FULL）；
@@ -114,6 +114,7 @@ SubjectEvolution
 │   ├── [DONE] SUBJECT-NN-R0 entity-local cognition architecture boundary
 │   ├── [DONE] SUBJECT-NN-R1 ordered operation carrier / fixed-budget scheduler
 │   ├── [DONE] SUBJECT-NN-R2 bounded entity/relation working set / neutral ingress
+│   ├── [DONE] SUBJECT-NN-E1 read-only emission observer (v0.206.0, 4/4 supported)
 │   ├── [ADMITTED] R3 pre-mask candidate / feasibility residual
 │   │   └── [DONE] v0.204.0 组件实现：candidate ABI + evaluate_action_candidates + gated residual ingress + 6 项 mechanism tests（bounded FULL 55/55 通过）
 │   ├── [HOLD] PRED-OA0 objective assessor preregistration
