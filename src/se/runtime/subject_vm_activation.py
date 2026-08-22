@@ -139,6 +139,16 @@ def subject_vm_action_potentials(
     active_position = {int(row): index for index, row in enumerate(active_rows.tolist())}
     executed_microsteps = 0
     initial_selection = getattr(runtime, "last_thought_event_recall_selection", None)
+    if initial_selection is not None and bool(np.any(initial_selection.selected)):
+        ingest_selected_event_tags(
+            runtime,
+            rows=active_rows,
+            selection=initial_selection,
+            alive=simulation.entities.alive,
+            world_entity_ids=simulation.entities.entity_id,
+            world_subject_ids=simulation.entities.primary_subject_id,
+            tick=int(simulation.tick),
+        )
     initial_selected_event_ids = (
         ()
         if initial_selection is None
@@ -485,6 +495,59 @@ def subject_vm_action_potentials(
         )
     simulation._stage_subject_vm_activation_contribution_trace(result_contribution)
     return full_action_potentials
+
+
+def ingest_selected_event_tags(
+    runtime,
+    *,
+    rows,
+    selection,
+    alive,
+    world_entity_ids,
+    world_subject_ids,
+    tick,
+) -> int:
+    """R4 auto-ingestion: write selected events' entity tags into the working
+    set identity-only via the existing explicit seam.  Returns the number of
+    references written; zero when disabled or no tags exist."""
+
+    recall_cfg = runtime.cfg.thought_event.recall if getattr(runtime.cfg, "thought_event", None) else None
+    if recall_cfg is None or not bool(getattr(recall_cfg, "auto_ingest_selected_provenance", False)):
+        return 0
+    owner = getattr(runtime, "entity_relation_working_set_owner", None)
+    if owner is None:
+        return 0
+    selected = np.asarray(selection.selected, dtype=bool)
+    event_ids = np.asarray(selection.event_ids, dtype=np.uint64)
+    arena = runtime.thought_event_arena
+    written = 0
+    for index, row in enumerate(np.asarray(rows, dtype=np.int32).tolist()):
+        if not bool(selected[index]):
+            continue
+        slot = arena.latest_slot(row)
+        if slot is None or int(arena.event_id[row, slot]) != int(event_ids[index]):
+            continue
+        tags = arena.event_entity_tags[row, slot]
+        for value in tags.tolist():
+            if value == 0:
+                continue
+            subject = world_subject_ids[world_entity_ids == value]
+            if subject.size != 1:
+                continue
+            before = int(owner.entity_id[row].size) and np.count_nonzero(owner.entity_id[row])
+            owner.record_entity_references(
+                rows=np.asarray([row], dtype=np.int32),
+                entity_ids=np.asarray([value], dtype=np.uint64),
+                subject_ids=np.asarray([subject[0]], dtype=np.uint64),
+                present=np.asarray([True], dtype=bool),
+                alive=alive,
+                world_entity_ids=world_entity_ids,
+                world_subject_ids=world_subject_ids,
+                tick=int(tick),
+            )
+            written += 1
+            break  # identity-only: one reference per selected event per tick
+    return written
 
 
 def commit_subject_vm_prediction(

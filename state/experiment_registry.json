@@ -3302,7 +3302,7 @@
       "formal_evidence": false,
       "next_experiment_ids": [],
       "interpretation": "R4 admission freezes the contract above; implementation may deliver sub-slices separately under this boundary. Learning effects remain with later slices.",
-      "result_summary": "Subslice 1 (v0.211.0) delivered SubjectVMRecallVisitedSet, arena event_entity_tags sidecar with pre-R4 checkpoint tolerance, tag_event_entities/event_slots_tagged_with entity-addressed query and select_multi_evidence_events bounded newest-first ordered selection; 7 deterministic mechanism tests passed. Remaining subslices: RBW0-style multi-coordinate ingress wiring and the sim-level automatic ingestion call site."
+      "result_summary": "Subslice 1 (v0.211.0): visited set / entity tags sidecar / ordered selection (7 tests). Subslice 2 (v0.212.0): sim-level automatic ingestion call site via ingest_selected_event_tags with default-off auto_ingest_selected_provenance (2 tests); identity-only fact-present invariant held. Remaining subslice: RBW0-style multi-coordinate ingress wiring for K results."
     }
   ]
 }

@@ -1,6 +1,6 @@
 # SubjectEvolution 当前项目状态
 
-版本：**0.211.0**
+版本：**0.212.0**
 
 当前状态的机器入口是 `state/governance_manifest.json` 及 capability / experiment / hypothesis / decision / evidence 五个 registry；本页只保留当前能力边界、活动任务与下一合法动作。冻结数字与历史叙事只查 `docs/results/`，长期规则只查 manifest 指向的 `docs/alignment/` owner。
 
@@ -128,7 +128,7 @@ SubjectEvolution
 │   ├── [ADMITTED] R3 pre-mask candidate / feasibility residual
 │   │   └── [DONE] v0.204.0 组件实现：candidate ABI + evaluate_action_candidates + gated residual ingress + 6 项 mechanism tests（bounded FULL 55/55 通过）
 │   ├── [ADMITTED] SUBJECT-NN-R4 multi-evidence recall + entity addressing
-│   │   └── [SUBSLICE 1 DONE] v0.211.0 visited set / arena 实体标签 / 有序多证据选择；ingress 接线与自动 ingestion 调用点待后续子切片
+│   │   └── [SUBSLICE 1 DONE] v0.211.0 visited set / arena 实体标签 / 有序多证据选择；子切片 1/2 已交付（v0.211/v0.212）；RBW0 式 K 结果 ingress 接线待子切片 3
 │   ├── [HOLD] PRED-OA0 objective assessor preregistration
 │   └── [BLOCKED] TOPO-T0
 ├── [ENGINEERING] state-first governance / bounded FULL impact guard retained

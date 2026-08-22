@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.212.0 — SUBJECT-NN-R4 subslice 2: auto-ingestion call site
+
+- recall config 新增 default-off `auto_ingest_selected_provenance`；开启且存在 working set 时，sim 级 activation 流程在初始 recall 选择后调用新 helper `ingest_selected_event_tags`，把选中事件的 arena 实体标签经既有 explicit seam 以 identity-only 写入 working set（每事件每 tick 至多一条引用）。
+- flag 关闭或无 owner/无标签时零行为变化。
+
 ## v0.211.0 — SUBJECT-NN-R4 subslice 1: visited set / entity tags / ordered selection
 
 - 新增 `SubjectVMRecallVisitedSet`（有界有序排除集，显式溢出淘汰计数）。
