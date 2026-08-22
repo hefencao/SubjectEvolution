@@ -2445,6 +2445,19 @@
         "tests/test_subject_vm_e2_candidate_route.py"
       ],
       "claim_boundary": "Route component only: candidates are structure-derived, not learned or ranked; no policy contact; emission-local credit carriers and learning remain separately admittable."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-E3-CREDIT-CARRIER-COMPONENT",
+      "experiment_id": "SUBJECT-NN-E3",
+      "class": "ENGINEERING_COMPONENT",
+      "status": "SUPPORTED_DEFAULT_OFF_FULL_VALIDATED",
+      "summary": "Default-off emission_credit_capture_enabled captures net node eligibility/fast and edge eligibility-gate deltas at candidate-emission time keyed by (tick, cognition_ordinal, row) with the emission's structural token-port set; apply_emission_credit writes one objective score through exact binding onto the captured net support with [-1,1] clamp and exact-zero on zero-net carriers. Mechanism tests cover key/port capture, exact binding and cut zeros, score clamping, two-emission non-crosstalk, misaligned-row rejection and disabled equivalence.",
+      "artifacts": [
+        "docs/迭代/v0.207_E3_emission_credit_carrier.md",
+        "src/se/subject_vm/emission_credit.py",
+        "tests/test_subject_vm_e3_emission_credit.py"
+      ],
+      "claim_boundary": "Carrier component only: no learning policy (when/how much to score), no reward semantics, no usefulness claim; production scoring sources stay frozen to settled participation facts plus teacher middleware in component tests."
     }
   ]
 }

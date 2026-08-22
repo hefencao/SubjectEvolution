@@ -1,6 +1,6 @@
 # SubjectEvolution 当前项目状态
 
-版本：**0.207.0**
+版本：**0.208.0**
 
 当前状态的机器入口是 `state/governance_manifest.json` 及 capability / experiment / hypothesis / decision / evidence 五个 registry；本页只保留当前能力边界、活动任务与下一合法动作。冻结数字与历史叙事只查 `docs/results/`，长期规则只查 manifest 指向的 `docs/alignment/` owner。
 
@@ -88,7 +88,7 @@ R3 组件已交付（v0.204.0，`DEC-SUBJECT-NN-R3-CANDIDATE-RESIDUAL-COMPONENT`
 
 1. **E2 已准入**（`DEC-SUBJECT-NN-E2-CANDIDATE-ROUTE-ADMISSION`，v0.206 contract）：实现 default-off token→candidate 生产 route——三组结构端口（8×action / argument 枚举 / 复用 R2 entity refs）、exactly-one-or-zero 解析、fail-closed 计数、只读 `last_emitted_action_candidates`；disabled 时 R1/R2/R3 trace 逐字节不变；
 2. **E3 已准入**（`DEC-SUBJECT-NN-E3-CREDIT-CARRIER-ADMISSION`）：实现 emission 键控 `(tick, ordinal, row)` 资格快照捕获，复用 PC0 exact-binding 回写；学习策略不在本切片；
-3. **E3 之后**：emission-learning 学习切片（何时给分/给多大）单独准入；
+3. **emission-learning 学习切片**：载体已就位，何时/如何给分的学习策略需新准入提案；
 4. **R4 multi-evidence recall / visited set** 与 automatic recall→working-set ingestion：entity/relation 身份接入 ThoughtEvent 寻址一并设计；
 5. **R5 trajectory credit / 深链压缩**：完整链可执行后进行，formal 前置 fixture 迁移性与功效预检；
 
@@ -119,7 +119,8 @@ SubjectEvolution
 │   ├── [DONE] SUBJECT-NN-E1 read-only emission observer (v0.206.0, 4/4 supported)
 │   ├── [ADMITTED] SUBJECT-NN-E2 candidate production route
 │   │   └── [DONE] v0.207.0 组件实现：三组结构端口 exactly-one 解析 + fail-closed 计数 + 只读 last_emitted_action_candidates（bounded FULL 通过）
-│   ├── [ADMITTED] SUBJECT-NN-E3 emission-local credit carrier (design frozen, implementation pending)
+│   ├── [ADMITTED] SUBJECT-NN-E3 emission-local credit carrier
+│   │   └── [DONE] v0.208.0 组件实现：emission 键控快照捕获 + apply_emission_credit exact-binding（bounded FULL 通过）
 │   ├── [ADMITTED] R3 pre-mask candidate / feasibility residual
 │   │   └── [DONE] v0.204.0 组件实现：candidate ABI + evaluate_action_candidates + gated residual ingress + 6 项 mechanism tests（bounded FULL 55/55 通过）
 │   ├── [HOLD] PRED-OA0 objective assessor preregistration

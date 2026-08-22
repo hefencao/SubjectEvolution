@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.208.0 — SUBJECT-NN-E3 emission credit carrier
+
+- 新增 default-off `emission_credit_capture_enabled`：route 发生时按 (tick, cognition_ordinal, row) 捕获净 node eligibility/fast 与 edge eligibility gate 快照，并记录 emission 的结构 token 端口集合。
+- `apply_emission_credit` 提供单一客观分数的 exact-binding 回写（零净载体精确零写）；score 限幅 [-1,1]；disabled 时零行为变化。
+- 6 项 mechanism tests：键与端口捕获、exact binding/cut、score 限幅、双 emission 无串扰、misaligned rows 拒绝、disabled 等价。
+
 ## v0.207.0 — SUBJECT-NN-E2 candidate production route
 
 - 新增 default-off graph→candidate 生产 route：`candidate_action_token_ports`(8) / `candidate_argument_token_ports` / 复用 R2 entity refs；exactly-one-or-zero 解析，多正 fail-closed 计数（ambiguous/silent），产出只读 `last_emitted_action_candidates` 与 route accounting。

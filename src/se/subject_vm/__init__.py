@@ -278,6 +278,12 @@ from .entity_relation_working_set import (
     SubjectVMEntityRelationWorkingSetView,
     bind_operation_references,
 )
+from .emission_credit import (
+    SUBJECT_VM_EMISSION_CREDIT_SCHEMA,
+    SubjectVMEmissionCreditSnapshotBatch,
+    apply_emission_credit,
+    build_emission_credit_snapshot,
+)
 from .action_candidate import (
     SUBJECT_VM_ACTION_CANDIDATE_SCHEMA,
     SUBJECT_VM_CANDIDATE_ROUTE_ACTION_PORT_COUNT,
@@ -678,6 +684,10 @@ __all__ = [
     "derive_action_candidates",
     "SubjectVMCandidateRouteAccounting",
     "SUBJECT_VM_CANDIDATE_ROUTE_ACTION_PORT_COUNT",
+    "SUBJECT_VM_EMISSION_CREDIT_SCHEMA",
+    "SubjectVMEmissionCreditSnapshotBatch",
+    "apply_emission_credit",
+    "build_emission_credit_snapshot",
     "subject_vm_candidate_route_enabled",
     "SubjectVMThoughtEventRecallRequest",
     "emit_graph_token_cognition_operation",

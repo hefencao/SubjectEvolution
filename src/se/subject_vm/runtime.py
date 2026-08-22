@@ -35,6 +35,7 @@ from .action_candidate import (
     evaluate_action_candidates,
 )
 from .config import subject_vm_candidate_route_enabled
+from .emission_credit import build_emission_credit_snapshot
 from .entity_relation_working_set import (
     SubjectVMEntityRelationWorkingSetOwner,
     SubjectVMEntityRelationWorkingSetView,
@@ -622,6 +623,7 @@ class SubjectVMRuntime:
         self._staged_candidate_residuals: SubjectVMCandidateResidualBatch | None = None
         self.last_emitted_action_candidates: SubjectVMActionCandidateBatch | None = None
         self.last_candidate_route_accounting = None
+        self.last_emission_credit_snapshots = None
         self.activation_accounting = (
             activation_accounting or SubjectVMActivationAccounting()
         )
@@ -1782,6 +1784,18 @@ class SubjectVMRuntime:
                 if np.any(active_feedback_nodes):
                     causal_evidence_event_ids[index] = selected_ids[index]
 
+        emission_credit_before = None
+        if (
+            self.cfg.activation.emission_credit_capture_enabled
+            and subject_vm_candidate_route_enabled(self.cfg.activation)
+        ):
+            _ec_rows = np.asarray(rows, dtype=np.int32)
+            emission_credit_before = {
+                "rows": _ec_rows.copy(),
+                "node": self.storage.node_eligibility_value[_ec_rows].copy(),
+                "node_fast": self.storage.node_eligibility_fast_value[_ec_rows].copy(),
+                "edge": self.storage.edge_eligibility_gate[_ec_rows].copy(),
+            }
         result = execute_activation(
             self.storage,
             rows=rows,
@@ -1863,6 +1877,48 @@ class SubjectVMRuntime:
                 )
                 self.last_candidate_route_accounting = accounting
                 self.last_emitted_action_candidates = batch
+                if emission_credit_before is not None:
+                    row_positions = {
+                        int(r): i for i, r in enumerate(emission_credit_before["rows"].tolist())
+                    }
+                    sel = [row_positions[int(r)] for r in batch.rows.tolist()]
+                    action_ports_cfg = tuple(self.cfg.activation.candidate_action_token_ports)
+                    arg_ports_cfg = tuple(self.cfg.activation.candidate_argument_token_ports)
+                    entity_ports_cfg = tuple(self.cfg.activation.entity_reference_token_ports)
+                    structural_ports: list[list[int]] = []
+                    op_tokens = np.asarray(operation.operation_tokens, dtype=np.float32)
+                    for i, row_i in enumerate(batch.rows.tolist()):
+                        ports_row = [int(action_ports_cfg[batch.action_ids[i]])]
+                        for value in batch.argument_coordinates[i].tolist():
+                            if value >= 0:
+                                ports_row.append(int(value))
+                        slot = int(batch.entity_reference_slots[i])
+                        if 0 <= slot < len(entity_ports_cfg):
+                            ports_row.append(int(entity_ports_cfg[slot]))
+                        ports_row.extend(
+                            int(pp)
+                            for pp in np.flatnonzero(op_tokens[row_i] > 0.0)
+                            if int(pp) not in ports_row
+                        )
+                        structural_ports.append(ports_row[:8])
+                    self.last_emission_credit_snapshots = build_emission_credit_snapshot(
+                        tick=int(tick),
+                        rows=batch.rows,
+                        cognition_ordinals=batch.cognition_ordinals,
+                        before_node_eligibility=emission_credit_before["node"][sel],
+                        after_node_eligibility=self.storage.node_eligibility_value[
+                            np.asarray(batch.rows, dtype=np.int32)
+                        ],
+                        before_node_eligibility_fast=emission_credit_before["node_fast"][sel],
+                        after_node_eligibility_fast=self.storage.node_eligibility_fast_value[
+                            np.asarray(batch.rows, dtype=np.int32)
+                        ],
+                        before_edge_eligibility_gate=emission_credit_before["edge"][sel],
+                        after_edge_eligibility_gate=self.storage.edge_eligibility_gate[
+                            np.asarray(batch.rows, dtype=np.int32)
+                        ],
+                        structural_token_ports_rows=structural_ports,
+                    )
             else:
                 self.last_candidate_route_accounting = None
                 self.last_emitted_action_candidates = None

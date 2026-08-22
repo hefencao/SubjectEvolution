@@ -225,6 +225,7 @@ class SubjectVMActivationConfig:
     relation_reference_token_ports: tuple[int, ...] = ()
     candidate_action_token_ports: tuple[int, ...] = ()
     candidate_argument_token_ports: tuple[int, ...] = ()
+    emission_credit_capture_enabled: bool = False
 
 
 def subject_vm_entity_relation_working_set_enabled(
@@ -1121,6 +1122,7 @@ def _load_activation_config(raw: Any) -> SubjectVMActivationConfig:
         "relation_reference_token_ports",
         "candidate_action_token_ports",
         "candidate_argument_token_ports",
+        "emission_credit_capture_enabled",
     }
     unknown = sorted(set(raw) - allowed)
     if unknown:
@@ -1149,6 +1151,9 @@ def _load_activation_config(raw: Any) -> SubjectVMActivationConfig:
         ),
         candidate_argument_token_ports=tuple(
             int(value) for value in raw.get("candidate_argument_token_ports", ())
+        ),
+        emission_credit_capture_enabled=bool(
+            raw.get("emission_credit_capture_enabled", False)
         ),
     )
 
@@ -4151,6 +4156,8 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
             activation_section.pop("relation_reference_token_ports", None)
             activation_section.pop("candidate_action_token_ports", None)
             activation_section.pop("candidate_argument_token_ports", None)
+            if not activation_section.get("emission_credit_capture_enabled", False):
+                activation_section.pop("emission_credit_capture_enabled", None)
     if isinstance(section, dict) and _disabled_trace_payload(section.get("trace")):
         section.pop("trace", None)
     if isinstance(section, dict):
