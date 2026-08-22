@@ -226,6 +226,11 @@ class SubjectVMActivationConfig:
     relation_reference_token_ports: tuple[int, ...] = ()
     candidate_action_token_ports: tuple[int, ...] = ()
     candidate_argument_token_ports: tuple[int, ...] = ()
+    # Evaluate graph-emitted candidates against the ordinary world facts
+    # before policy feasibility masking.  This is a default-off route: it
+    # stages only objective residual evidence and never changes logits,
+    # masks, arbitration or Action sampling.
+    pre_mask_candidate_evaluation_enabled: bool = False
     emission_credit_capture_enabled: bool = False
     trajectory_recording_enabled: bool = False
 
@@ -1150,6 +1155,7 @@ def _load_activation_config(raw: Any) -> SubjectVMActivationConfig:
         "relation_reference_token_ports",
         "candidate_action_token_ports",
         "candidate_argument_token_ports",
+        "pre_mask_candidate_evaluation_enabled",
         "emission_credit_capture_enabled",
         "trajectory_recording_enabled",
     }
@@ -1180,6 +1186,9 @@ def _load_activation_config(raw: Any) -> SubjectVMActivationConfig:
         ),
         candidate_argument_token_ports=tuple(
             int(value) for value in raw.get("candidate_argument_token_ports", ())
+        ),
+        pre_mask_candidate_evaluation_enabled=bool(
+            raw.get("pre_mask_candidate_evaluation_enabled", False)
         ),
         emission_credit_capture_enabled=bool(
             raw.get("emission_credit_capture_enabled", False)
@@ -2669,6 +2678,10 @@ def _validate_activation(cfg: SubjectVMActivationConfig) -> None:
             raise ValueError(
                 "legacy subject_vm input ports require disabled entity/relation references"
             )
+        if cfg.pre_mask_candidate_evaluation_enabled and not subject_vm_candidate_route_enabled(cfg):
+            raise ValueError(
+                "pre-mask candidate evaluation requires the candidate production route"
+            )
         return
     if not 2 <= int(cfg.entity_reference_capacity) <= 16:
         raise ValueError("entity reference capacity must be in [2, 16]")
@@ -2684,6 +2697,10 @@ def _validate_activation(cfg: SubjectVMActivationConfig) -> None:
         cfg.relation_reference_capacity
     ):
         raise ValueError("relation reference token ports must match relation capacity")
+    if cfg.pre_mask_candidate_evaluation_enabled and not subject_vm_candidate_route_enabled(cfg):
+        raise ValueError(
+            "pre-mask candidate evaluation requires the candidate production route"
+        )
 
 
 def _validate_entity_relation_working_set(cfg: SubjectVMConfig) -> None:
@@ -3592,6 +3609,7 @@ def _disabled_activation_payload(value: Any) -> bool:
         and int(value.get("reference_retention_ticks", 0)) == 0
         and tuple(value.get("entity_reference_token_ports", ())) == ()
         and tuple(value.get("relation_reference_token_ports", ())) == ()
+        and not bool(value.get("pre_mask_candidate_evaluation_enabled", False))
     )
 
 
@@ -4202,6 +4220,8 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
             activation_section.pop("relation_reference_token_ports", None)
             activation_section.pop("candidate_action_token_ports", None)
             activation_section.pop("candidate_argument_token_ports", None)
+            if not activation_section.get("pre_mask_candidate_evaluation_enabled", False):
+                activation_section.pop("pre_mask_candidate_evaluation_enabled", None)
             if not activation_section.get("emission_credit_capture_enabled", False):
                 activation_section.pop("emission_credit_capture_enabled", None)
             if not activation_section.get("trajectory_recording_enabled", False):

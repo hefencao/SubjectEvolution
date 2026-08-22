@@ -3542,9 +3542,9 @@
     },
     {
       "id": "SUBJECT-NN-WORLD-INTENT",
-      "status": "P0_PROVENANCE_CLOSED_P1_MINIMAL_TRANSPORT_SUPPORTED_GENERAL_OPERATOR_OPEN",
+      "status": "P0_PROVENANCE_CLOSED_P1_TRANSPORT_PREMASK_EXCHANGE_SUPPORTED_GENERAL_OPERATOR_OPEN",
       "evidence_class": "ENGINEERING_COMPONENT",
-      "source_doc": "docs/迭代/v0.223_参数化世界Intent最小transport实现.md",
+      "source_doc": "docs/迭代/v0.224_参数化世界Intent与pre-mask资源交换治理.md",
       "purpose": "Define a reusable world-substrate contract for graph-produced parameterized intents with stable target entity identity and bounded Objective-Fact arguments, so the same canonical Action can reach different entities through ordinary arbitration and settlement.",
       "stop_conditions": [
         "Stop if target identity is inferred from owner row, hidden selector/oracle, or target-specific Action IDs.",
@@ -3582,13 +3582,14 @@
         "EVID-SUBJECT-NN-E6-CONTINUOUS-PROBE",
         "EVID-SUBJECT-NN-WORLD-INTENT-PRIORITY-AUDIT",
         "EVID-SUBJECT-NN-WORLD-INTENT-PROVENANCE-FIX",
-        "EVID-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT"
+        "EVID-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
+        "EVID-SUBJECT-NN-WORLD-INTENT-PREMASK-EXCHANGE"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
       "next_experiment_ids": [],
-      "interpretation": "P0 provenance defects are closed in 0.222.0 and the v0.223.0 minimum transport component is supported: candidate-compatible canonical Actions carry stable target/argument/provenance through ordinary intent and settlement, stale/dead/remapped targets and lifecycle row drift fail closed, and disabled policy/world behavior remains unchanged. This does not implement a generic request/contest/transfer/reproduction operator, candidate arbitration, natural E6 consumption or a SubjectVM solver. Optional permutation/reversal/cut diagnostics do not define the generated capability. TOPO-T0 remains hard-blocked and the R5 fixture does not qualify this contract.",
-      "result_summary": "The source-first world-owner gap is narrowed but not converted into a solver: ActionIntentBatch now carries target_entity_id, bounded argument coordinates/values, cognition ordinal and candidate/policy provenance; world-owned materialization resolves live stable identities in one immutable snapshot and rejects stale/dead/remapped targets without owner fallback; ObjectiveEvent snapshots retain target/argument provenance; birth/death and activation row drift discard one-shot residual context. Ordinary SHARE can exercise target settlement. Arguments remain neutral transport, and no natural X/Y→A→B trajectory, general operator, candidate ranking, Goal persistence, natural E6 consumption, value or planning claim is made. Existing narrow fixtures remain default-off fallback/control."
+      "interpretation": "P0 provenance defects are closed in 0.222.0. The v0.223.0 minimum transport and v0.224.0 pre-mask/resource-exchange control components are supported only as default-off world substrate: candidate-compatible canonical Actions carry stable target/argument/provenance through ordinary intent and settlement; pre-mask factual residuals remain separate from settlement success; signed SHARE source/receiver direction is capacity-bounded; stale/dead/remapped targets, invalid arguments and lifecycle row drift fail closed. This does not implement a generic request/contest/transfer/reproduction operator, candidate arbitration, natural E6 consumption, persistent Goal or a SubjectVM solver. Optional permutation/reversal/cut diagnostics do not define the generated capability. TOPO-T0 remains hard-blocked and the R5 fixture does not qualify this contract.",
+      "result_summary": "The source-first world-owner gap is narrowed but not converted into a solver: ActionIntentBatch carries target_entity_id, bounded argument coordinates/values, cognition ordinal and candidate/policy provenance; world-owned materialization resolves live stable identities in one immutable snapshot; ObjectiveEvent snapshots retain target/argument provenance. v0.224 adds a default-off pre-mask supply/demand residual stage and a role-neutral signed energy/raw-resource SHARE control with explicit physical source/receiver sidecars and ordinary capacity arbitration. Legacy/disabled paths remain equivalent, and invalid/stale/dead/row-drift cases fail closed. No natural X/Y→A→B trajectory, generic operator, candidate ranking, Goal persistence, natural E6 consumption, value or planning claim is made. Existing narrow fixtures remain default-off fallback/control."
     }
   ]
 }

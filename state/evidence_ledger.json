@@ -2666,6 +2666,27 @@
         "tests/test_subject_vm_action_candidate_r3.py"
       ],
       "claim_boundary": "Minimum transport component only: ordinary SHARE can exercise target settlement provenance, but argument values remain neutral transport; no generic request/contest/transfer/reproduction operator, candidate arbitration/ranking, Goal persistence, natural X/Y→A→B, natural E6 consumption, general solver/planning/value/topology claim. Existing narrow R3/E2/E3/E4/E5/R5 routes remain default-off fallback/control."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-WORLD-INTENT-PREMASK-EXCHANGE",
+      "experiment_id": "SUBJECT-NN-WORLD-INTENT",
+      "class": "ENGINEERING_COMPONENT",
+      "status": "SUPPORTED_P1_DEFAULT_OFF_FALLBACK_CONTROL",
+      "summary": "v0.224.0 adds a default-off factual pre-mask residual route and a neutral parameterized SHARE control. Pre-mask supply/demand facts are staged on the complete activation row set and are not overwritten by settlement success/failure; signed energy/raw-resource requests resolve physical source/receiver direction and are bounded by ordinary capacity arbitration. Legacy and disabled routes remain equivalent, while stale/dead targets, invalid arguments and lifecycle row drift fail closed.",
+      "artifacts": [
+        "docs/迭代/v0.224_参数化世界Intent与pre-mask资源交换治理.md",
+        "docs/SCIENTIFIC_ISSUES.md",
+        "docs/PROJECT_STATUS.md",
+        "src/se/execution.py",
+        "src/se/intents.py",
+        "src/se/runtime/share_settlement.py",
+        "src/se/runtime/sim.py",
+        "src/se/runtime/subject_vm_activation.py",
+        "src/se/subject_vm/config.py",
+        "src/se/subject_vm/runtime.py",
+        "tests/test_subject_vm_parameterized_share_exchange.py"
+      ],
+      "claim_boundary": "Narrow default-off fallback/control only: no persistent Goal, generic request/contest/transfer/reproduction operator, candidate ranking/priority, natural X/Y→A→B, natural E6 consumption, general solver/planning/value/topology claim. Focused tests are mechanism evidence, not natural capability qualification."
     }
   ]
 }

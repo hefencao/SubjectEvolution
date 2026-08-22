@@ -2295,13 +2295,14 @@
       {
       "id": "HYP-SUBNNR0-B-OWNER",
       "class": "B_owner_missing",
-          "status": "MINIMAL_WORLD_TRANSPORT_SUPPORTED_GENERAL_OPERATOR_OPEN",
-          "statement": "R1 closes the graph-order-preserving operation/fixed-budget route and R2 closes the bounded neutral entity/relation reference owner and ingress. v0.223.0 closes the minimum candidate-compatible world transport carrying stable target identity, bounded arguments and provenance through ordinary settlement with stale/dead/lifecycle fail-closed behavior. Automatic recall-to-working-set ingestion, generic operation routing beyond Shared Recall, candidate comparison, pre-mask residual/result ownership and request/contest/transfer semantics remain open generic owner gaps rather than evidence for a semantic solver network.",
+          "status": "MINIMAL_TRANSPORT_PREMASK_EXCHANGE_CONTROL_SUPPORTED_GENERAL_OPERATOR_OPEN",
+          "statement": "R1 closes the graph-order-preserving operation/fixed-budget route and R2 closes the bounded neutral entity/relation reference owner and ingress. v0.223.0 closes the minimum candidate-compatible world transport carrying stable target identity, bounded arguments and provenance through ordinary settlement with stale/dead/lifecycle fail-closed behavior. v0.224.0 adds only a default-off factual pre-mask residual route and signed SHARE energy/raw-resource control with ordinary capacity arbitration; it is retained as fallback/control. Automatic recall-to-working-set ingestion, generic operation routing beyond Shared Recall, candidate comparison, persistent Goal/residual ownership and request/contest/transfer semantics remain open generic owner gaps rather than evidence for a semantic solver network.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
-            "EVID-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT"
+            "EVID-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
+            "EVID-SUBJECT-NN-WORLD-INTENT-PREMASK-EXCHANGE"
           ],
         "next_experiment_ids": []
         },
@@ -2665,7 +2666,7 @@
     },
     {
       "id": "MECH-SUBJECT-NN-WORLD-PARAMETERIZED-INTENT",
-      "status": "MINIMAL_TRANSPORT_SUPPORTED_GENERAL_OPERATOR_OPEN",
+      "status": "MINIMAL_TRANSPORT_PREMASK_EXCHANGE_CONTROL_SUPPORTED_GENERAL_OPERATOR_OPEN",
       "mechanism_kind": "substrate",
       "statement": "Extend the existing world intent owner with one neutral parameterized Action contract carrying stable target entity identity plus bounded Objective-Fact argument coordinates/values, resolving targets in the world snapshot before existing arbitration and settlement; do not add a second solver or target-specific Action IDs.",
       "unexplained_observation_evidence_ids": [
@@ -2678,9 +2679,10 @@
       "evidence_ids": [
         "EVID-SUBJECT-NN-WORLD-INTENT-OWNER-AUDIT",
         "EVID-SUBJECT-NN-WORLD-INTENT-PROVENANCE-FIX",
-        "EVID-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT"
+        "EVID-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
+        "EVID-SUBJECT-NN-WORLD-INTENT-PREMASK-EXCHANGE"
       ],
-      "note": "v0.223.0 implements and tests only the minimum generic target/optional-argument transport through ordinary arbitration/settlement: canonical Action mismatch is not promoted, stable target resolution and lifecycle row drift fail closed, and provenance is retained. Request/contest/transfer/reproduction operator semantics, candidate comparison, natural E6 consumption and an X/Y→A→B trajectory remain open. Permutation/reversal/cut panels are optional observer diagnostics rather than generation gates. Existing narrow fixtures remain default-off controls; TOPO-T0 remains hard-blocked and X/Y-specific routing is forbidden."
+      "note": "v0.223.0 implements and tests only the minimum generic target/optional-argument transport through ordinary arbitration/settlement; v0.224.0 adds a default-off factual pre-mask residual route and signed SHARE energy/raw-resource control with explicit physical source/receiver capacity arbitration. Canonical Action mismatch is not promoted, stable target resolution and lifecycle row drift fail closed, and provenance is retained. Request/contest/transfer/reproduction operator semantics, candidate comparison, persistent Goal/residual ownership, natural E6 consumption and an X/Y→A→B trajectory remain open. Permutation/reversal/cut panels are optional observer diagnostics rather than generation gates. Existing narrow fixtures remain default-off controls; TOPO-T0 remains hard-blocked and X/Y-specific routing is forbidden."
     }
   ],
   "mechanism_admission_rule": {

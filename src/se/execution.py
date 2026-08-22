@@ -24,6 +24,7 @@ from .runtime.reproduction import (
 )
 from .random_api import RandomContext, Stream, keys, uniform01
 from se.env.niches import (
+    RESOURCE_CHANNELS,
     constrain_harvest_request_rates,
     harvest_request_rates,
     selective_harvest_enabled,
@@ -157,6 +158,14 @@ class ShareResolution:
     success: np.ndarray
     valid_target: np.ndarray
     relation_updates: RelationUpdatePlan
+    # Parameterized candidate rows use a role-neutral signed exchange payload.
+    # ``source_indices``/``receiver_indices`` are the physical transfer
+    # direction; the public owner/target arrays remain the proposer-facing
+    # relation endpoints.  Legacy SHARE rows leave these fields ``None``.
+    source_indices: np.ndarray | None = None
+    receiver_indices: np.ndarray | None = None
+    argument_coordinates: np.ndarray | None = None
+    requested_amounts: np.ndarray | None = None
 
 
 class GpuHarvestPlanner(Protocol):
@@ -228,6 +237,352 @@ class DeterministicActionConflictResolver:
     def __init__(self, cfg: SimulationConfig) -> None:
         self.cfg = cfg
 
+    @staticmethod
+    def _parameterized_share_rows(
+        intents: ActionIntentBatch, rows: np.ndarray
+    ) -> np.ndarray:
+        coordinates = getattr(intents, "argument_coordinates", None)
+        if coordinates is None:
+            return np.empty(0, dtype=np.int32)
+        values = np.asarray(coordinates, dtype=np.int16)
+        if values.ndim != 2 or values.shape[0] != intents.action.size:
+            raise ValueError("parameterized SHARE argument coordinates must align with intents")
+        return rows[np.any(values[rows] >= 0, axis=1)].astype(np.int32, copy=False)
+
+    @staticmethod
+    def _stable_share_order(
+        snapshot: ActionResolutionSnapshot,
+        intents: ActionIntentBatch,
+        rows: np.ndarray,
+    ) -> np.ndarray:
+        """Order share rows by stable target then stable proposer identity."""
+
+        values = np.asarray(rows, dtype=np.int32)
+        targets = np.asarray(intents.target_index[values], dtype=np.int32)
+        safe_targets = np.where(
+            (targets >= 0) & (targets < snapshot.entity_id.size), targets, 0
+        )
+        order = np.lexsort(
+            (
+                np.asarray(intents.carrier_id[values], dtype=np.uint64),
+                np.asarray(snapshot.entity_id[safe_targets], dtype=np.uint64),
+            )
+        )
+        return values[order].astype(np.int32, copy=False)
+
+    def _resolve_parameterized_shares(
+        self,
+        snapshot: ActionResolutionSnapshot,
+        intents: ActionIntentBatch,
+        resolutions: ActionResolutionBatch,
+        rows: np.ndarray,
+    ) -> ShareResolution:
+        """Resolve signed, bounded resource exchange arguments.
+
+        This is a neutral world operator, not an Action selector: the caller
+        has already sampled canonical ``SHARE`` and ordinary arbitration still
+        owns the final settlement.  Argument coordinate zero addresses energy;
+        one through ``RESOURCE_CHANNELS`` address raw-resource channels.  A
+        positive amount requests target -> proposer, a negative amount uses the
+        legacy proposer -> target direction with an explicit bounded amount.
+        """
+
+        rows = self._stable_share_order(snapshot, intents, rows)
+        coordinates_all = np.asarray(intents.argument_coordinates, dtype=np.int16)
+        if coordinates_all.ndim != 2 or coordinates_all.shape[0] != intents.action.size:
+            raise ValueError("parameterized SHARE argument coordinates must align with intents")
+        coordinates = coordinates_all[rows]
+        if intents.argument_values is None:
+            values = np.zeros(coordinates.shape, dtype=np.float32)
+        else:
+            values_all = np.asarray(intents.argument_values, dtype=np.float32)
+            if values_all.ndim != 2 or values_all.shape != coordinates_all.shape:
+                raise ValueError("parameterized SHARE argument values must align with coordinates")
+            values = values_all[rows]
+        if values.shape != coordinates.shape:
+            raise ValueError("parameterized SHARE argument values must align with coordinates")
+        owners = np.asarray(intents.carrier_index[rows], dtype=np.int32)
+        targets = np.asarray(intents.target_index[rows], dtype=np.int32)
+        owner_in_bounds = (owners >= 0) & (owners < snapshot.alive.size)
+        target_in_bounds = (targets >= 0) & (targets < snapshot.alive.size)
+        safe_owners = np.where(owner_in_bounds, owners, 0).astype(np.int32)
+        safe_targets = np.where(target_in_bounds, targets, 0).astype(np.int32)
+        valid_target = (
+            owner_in_bounds
+            & target_in_bounds
+            & snapshot.alive[safe_owners]
+            & snapshot.alive[safe_targets]
+            & (safe_targets != safe_owners)
+        )
+        channels = np.full(rows.size, -1, dtype=np.int16)
+        signed = np.zeros(rows.size, dtype=np.float64)
+        invalid_argument = np.zeros(rows.size, dtype=bool)
+        for index in range(rows.size):
+            active = np.flatnonzero(coordinates[index] >= 0)
+            if active.size != 1:
+                invalid_argument[index] = True
+                continue
+            slot = int(active[0])
+            channels[index] = np.int16(coordinates[index, slot])
+            signed[index] = float(values[index, slot])
+        invalid_argument |= (
+            (channels < 0)
+            | (channels > RESOURCE_CHANNELS)
+            | ~np.isfinite(signed)
+            | (np.abs(signed) <= 1.0e-8)
+        )
+
+        source = np.where(signed >= 0.0, safe_targets, safe_owners).astype(np.int32)
+        receiver = np.where(signed >= 0.0, owners, safe_targets).astype(np.int32)
+        requested = np.abs(signed).astype(np.float64)
+        actual_energy = np.zeros(rows.size, dtype=np.float64)
+        actual_raw = np.zeros((rows.size, RESOURCE_CHANNELS), dtype=np.float64)
+        source_available = np.zeros(rows.size, dtype=np.float64)
+        receiver_room = np.zeros(rows.size, dtype=np.float64)
+        energy_rows = np.flatnonzero(
+            valid_target & ~invalid_argument & (channels == 0)
+        ).astype(np.int32)
+        if energy_rows.size:
+            source_available[energy_rows] = np.maximum(
+                snapshot.energy[source[energy_rows]] - 0.5, 0.0
+            )
+            receiver_room[energy_rows] = np.maximum(
+                float(self.cfg.entities.max_energy)
+                - snapshot.energy[receiver[energy_rows]],
+                0.0,
+            )
+            proposed = np.minimum(requested[energy_rows], source_available[energy_rows])
+            source_total = np.bincount(
+                source[energy_rows], weights=proposed, minlength=snapshot.alive.size
+            )
+            receiver_total = np.bincount(
+                receiver[energy_rows], weights=proposed, minlength=snapshot.alive.size
+            )
+            source_capacity = np.zeros(snapshot.alive.size, dtype=np.float64)
+            receiver_capacity = np.zeros(snapshot.alive.size, dtype=np.float64)
+            np.maximum.at(source_capacity, source[energy_rows], source_available[energy_rows])
+            np.maximum.at(receiver_capacity, receiver[energy_rows], receiver_room[energy_rows])
+            source_scale = np.ones(snapshot.alive.size, dtype=np.float64)
+            receiver_scale = np.ones(snapshot.alive.size, dtype=np.float64)
+            used = source_total > 0.0
+            source_scale[used] = np.minimum(1.0, source_capacity[used] / source_total[used])
+            used = receiver_total > 0.0
+            receiver_scale[used] = np.minimum(1.0, receiver_capacity[used] / receiver_total[used])
+            actual_energy[energy_rows] = (
+                proposed
+                * source_scale[source[energy_rows]]
+                * receiver_scale[receiver[energy_rows]]
+            )
+
+        stores = None
+        capacities = None
+        raw_rows = np.flatnonzero(
+            valid_target & ~invalid_argument & (channels >= 1) & (channels <= RESOURCE_CHANNELS)
+        ).astype(np.int32)
+        if raw_rows.size:
+            if self.cfg.social.share_schema != "energy-and-raw-resource-need-balanced-v1":
+                invalid_argument[raw_rows] = True
+            elif snapshot.resource_store is None or snapshot.resource_store_capacity is None:
+                invalid_argument[raw_rows] = True
+            else:
+                stores = np.asarray(snapshot.resource_store, dtype=np.float64)
+                capacities = np.asarray(snapshot.resource_store_capacity, dtype=np.float64)
+                if stores.shape != capacities.shape or stores.shape != (
+                    snapshot.alive.size,
+                    RESOURCE_CHANNELS,
+                ):
+                    raise ValueError(
+                        "parameterized resource exchange requires [entity, RESOURCE_CHANNELS] snapshots"
+                    )
+                for channel in range(1, RESOURCE_CHANNELS + 1):
+                    channel_rows = raw_rows[channels[raw_rows] == channel]
+                    if channel_rows.size == 0:
+                        continue
+                    channel_index = channel - 1
+                    reserve = float(self.cfg.social.resource_share_reserve_fraction) * capacities[
+                        source[channel_rows], channel_index
+                    ]
+                    available = np.maximum(
+                        stores[source[channel_rows], channel_index] - reserve, 0.0
+                    )
+                    room = np.maximum(
+                        capacities[receiver[channel_rows], channel_index]
+                        - stores[receiver[channel_rows], channel_index],
+                        0.0,
+                    )
+                    source_available[channel_rows] = available
+                    receiver_room[channel_rows] = room
+                    proposed = np.minimum(requested[channel_rows], available)
+                    source_total = np.bincount(
+                        source[channel_rows],
+                        weights=proposed,
+                        minlength=snapshot.alive.size,
+                    )
+                    receiver_total = np.bincount(
+                        receiver[channel_rows],
+                        weights=proposed,
+                        minlength=snapshot.alive.size,
+                    )
+                    source_capacity = np.zeros(snapshot.alive.size, dtype=np.float64)
+                    receiver_capacity = np.zeros(snapshot.alive.size, dtype=np.float64)
+                    np.maximum.at(source_capacity, source[channel_rows], available)
+                    np.maximum.at(receiver_capacity, receiver[channel_rows], room)
+                    source_scale = np.ones(snapshot.alive.size, dtype=np.float64)
+                    receiver_scale = np.ones(snapshot.alive.size, dtype=np.float64)
+                    used = source_total > 0.0
+                    source_scale[used] = np.minimum(1.0, source_capacity[used] / source_total[used])
+                    used = receiver_total > 0.0
+                    receiver_scale[used] = np.minimum(1.0, receiver_capacity[used] / receiver_total[used])
+                    actual_raw[channel_rows, channel_index] = (
+                        proposed
+                        * source_scale[source[channel_rows]]
+                        * receiver_scale[receiver[channel_rows]]
+                    )
+
+        energy_success = actual_energy > 1.0e-8
+        raw_success = np.any(actual_raw > 1.0e-8, axis=1)
+        success = valid_target & ~invalid_argument & (energy_success | raw_success)
+        resolutions.success[rows] = success
+        resolutions.failure_reason[rows[~valid_target]] = FailureReason.INVALID_TARGET
+        # Preserve target lifecycle failures when both the target and the
+        # argument are invalid; the world boundary must report the first
+        # non-addressable owner rather than masking it as an argument error.
+        resolutions.failure_reason[rows[invalid_argument & valid_target]] = (
+            FailureReason.INVALID_ARGUMENT
+        )
+        no_resource = valid_target & ~invalid_argument & ~success & (
+            source_available <= 1.0e-8
+        )
+        resolutions.failure_reason[rows[no_resource]] = FailureReason.INSUFFICIENT_RESOURCE
+        capacity_failed = valid_target & ~invalid_argument & ~success & ~no_resource
+        resolutions.failure_reason[rows[capacity_failed]] = FailureReason.INSUFFICIENT_CAPACITY
+
+        proposer_sign = np.where(source == owners, -1.0, 1.0).astype(np.float32)
+        resolutions.resource_delta[rows, 0] = proposer_sign * actual_energy.astype(np.float32)
+        resolutions.internal_resource_delta[rows] = proposer_sign[:, None] * actual_raw.astype(np.float32)
+        relation_updates = build_share_relation_update_plan(
+            self.cfg,
+            rows,
+            owners,
+            targets,
+            success,
+            valid_target,
+            intents.submit_tick,
+        )
+        return ShareResolution(
+            rows=rows.astype(np.int32, copy=False),
+            owner_indices=owners,
+            target_indices=targets,
+            amounts=actual_energy.astype(np.float32),
+            resource_amounts=actual_raw.astype(np.float32),
+            success=success,
+            valid_target=valid_target,
+            relation_updates=relation_updates,
+            source_indices=source,
+            receiver_indices=receiver,
+            argument_coordinates=channels,
+            requested_amounts=requested.astype(np.float32),
+        )
+
+    def _resolve_mixed_parameterized_shares(
+        self,
+        snapshot: ActionResolutionSnapshot,
+        intents: ActionIntentBatch,
+        resolutions: ActionResolutionBatch,
+        rows: np.ndarray,
+        parameterized_rows: np.ndarray,
+    ) -> ShareResolution:
+        """Compose legacy and parameterized rows under one settlement owner."""
+
+        legacy_action = np.asarray(intents.action, dtype=np.int16).copy()
+        legacy_action[parameterized_rows] = np.int16(Action.REST)
+        legacy = self._resolve_shares(
+            snapshot,
+            replace(intents, action=legacy_action, argument_coordinates=None, argument_values=None),
+            resolutions,
+        )
+        parameter_action = np.full_like(legacy_action, np.int16(Action.REST))
+        parameter_action[parameterized_rows] = np.int16(Action.SHARE)
+        parameter = self._resolve_parameterized_shares(
+            snapshot,
+            replace(intents, action=parameter_action),
+            resolutions,
+            parameterized_rows,
+        )
+        combined_rows = np.concatenate((legacy.rows, parameter.rows)).astype(np.int32, copy=False)
+        combined_owners = np.concatenate((legacy.owner_indices, parameter.owner_indices)).astype(
+            np.int32, copy=False
+        )
+        combined_targets = np.concatenate((legacy.target_indices, parameter.target_indices)).astype(
+            np.int32, copy=False
+        )
+        combined_amounts = np.concatenate((legacy.amounts, parameter.amounts)).astype(
+            np.float32, copy=False
+        )
+        combined_raw = np.concatenate((legacy.resource_amounts, parameter.resource_amounts)).astype(
+            np.float32, copy=False
+        )
+        combined_success = np.concatenate((legacy.success, parameter.success)).astype(bool, copy=False)
+        combined_valid = np.concatenate((legacy.valid_target, parameter.valid_target)).astype(
+            bool, copy=False
+        )
+        combined_source = np.concatenate(
+            (legacy.owner_indices, np.asarray(parameter.source_indices, dtype=np.int32))
+        ).astype(np.int32, copy=False)
+        combined_receiver = np.concatenate(
+            (legacy.target_indices, np.asarray(parameter.receiver_indices, dtype=np.int32))
+        ).astype(np.int32, copy=False)
+        combined_arguments = np.concatenate(
+            (
+                np.full(legacy.rows.size, -1, dtype=np.int16),
+                np.asarray(parameter.argument_coordinates, dtype=np.int16),
+            )
+        )
+        combined_requested = np.concatenate(
+            (
+                np.asarray(legacy.amounts, dtype=np.float32),
+                np.asarray(parameter.requested_amounts, dtype=np.float32),
+            )
+        )
+        ordered = self._stable_share_order(snapshot, intents, combined_rows)
+        row_positions = {int(row): index for index, row in enumerate(combined_rows.tolist())}
+        order_indices = np.asarray(
+            [row_positions[int(row)] for row in ordered.tolist()], dtype=np.int32
+        )
+        ordered_owners = combined_owners[order_indices]
+        ordered_targets = combined_targets[order_indices]
+        ordered_amounts = combined_amounts[order_indices]
+        ordered_raw = combined_raw[order_indices]
+        ordered_success = combined_success[order_indices]
+        ordered_valid = combined_valid[order_indices]
+        ordered_source = combined_source[order_indices]
+        ordered_receiver = combined_receiver[order_indices]
+        ordered_arguments = combined_arguments[order_indices]
+        ordered_requested = combined_requested[order_indices]
+        relation_updates = build_share_relation_update_plan(
+            self.cfg,
+            ordered,
+            ordered_owners,
+            ordered_targets,
+            ordered_success,
+            ordered_valid,
+            intents.submit_tick,
+        )
+        return ShareResolution(
+            rows=ordered.astype(np.int32),
+            owner_indices=ordered_owners,
+            target_indices=ordered_targets,
+            amounts=ordered_amounts,
+            resource_amounts=ordered_raw,
+            success=ordered_success,
+            valid_target=ordered_valid,
+            relation_updates=relation_updates,
+            source_indices=ordered_source,
+            receiver_indices=ordered_receiver,
+            argument_coordinates=ordered_arguments,
+            requested_amounts=ordered_requested,
+        )
+
     def _resolve_shares(
         self,
         snapshot: ActionResolutionSnapshot,
@@ -245,6 +600,11 @@ class DeterministicActionConflictResolver:
                 success=np.empty(0, dtype=bool),
                 valid_target=np.empty(0, dtype=bool),
                 relation_updates=empty_relation_update_plan(intents.submit_tick),
+            )
+        parameterized_rows = self._parameterized_share_rows(intents, rows)
+        if parameterized_rows.size:
+            return self._resolve_mixed_parameterized_shares(
+                snapshot, intents, resolutions, rows, parameterized_rows
             )
         owners = intents.carrier_index[rows]
         targets = intents.target_index[rows]

@@ -188,7 +188,7 @@ PRED-QE0 因此只准入 default-off ephemeral `graph token -> Shared Recall Req
 
 ## 13. SUBJECT-NN-R0：从单 query recursion 转为实体寻址求解链
 
-QE0/MS0/IT0 证明了 request carrier、bounded microstep 与 ordered ThoughtEvent identity 的局部机制；R1/R2 又分别补上 fixed-budget ordered operation 与 bounded neutral entity/relation reference。current production loop 仍每步只读一个 selected event，且没有 automatic recall-to-working-set update 或 parameterized candidate。`X/Y reproduction -> energy residual -> A -> B` 说明，deep recall 的目标不是简单增加同一 query 的次数，而是让每次 recall/prediction result 改写下一 operation 的结构引用，同时保留原 Goal。
+QE0/MS0/IT0 证明了 request carrier、bounded microstep 与 ordered ThoughtEvent identity 的局部机制；R1/R2 又分别补上 fixed-budget ordered operation 与 bounded neutral entity/relation reference。current production loop 仍每步只读一个 selected event，且没有 automatic recall-to-working-set update 或通用 parameterized candidate solver。v0.224 的 default-off pre-mask residual/resource exchange 只是普通事实回流与 world control，不是 deep recall 或 Goal owner。`X/Y reproduction -> energy residual -> A -> B` 说明，deep recall 的目标不是简单增加同一 query 的次数，而是让每次 recall/prediction result 改写下一 operation 的结构引用，同时保留原 Goal。
 
 当前最小顺序是：R1 ordered operation carrier（已支持）→ R2 bounded entity/relation references（组件已支持）→ R3 pre-mask candidate/residual prediction → R4 multi-evidence working-set update → R5 trajectory-depth compression。详细字段与切片 claim boundary 由 `docs/迭代/v0.201_实体神经认知架构恢复.md` 负责。
 

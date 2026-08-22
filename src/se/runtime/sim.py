@@ -641,7 +641,6 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
         """
 
         runtime = self.subject_vm
-        runtime.last_staged_candidate_residuals = None
         candidates = runtime.last_emitted_action_candidates
         if candidates is None:
             return
@@ -649,6 +648,20 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
             return
         normalized = candidates.normalized()
         intent_rows = np.asarray(intents.carrier_index, dtype=np.int32)
+        # A pre-mask evaluation is the objective fact for the next cognitive
+        # step (for example, a reproduction energy deficit).  Settlement is a
+        # separate world consequence and must not overwrite that residual with
+        # a one-bit success/failure fact.  Keep the pre-mask batch for both
+        # normal ingress and E6 binding when it belongs to this exact cohort.
+        pre_mask = runtime._staged_candidate_residuals
+        if pre_mask is not None and np.array_equal(
+            np.asarray(pre_mask.rows, dtype=np.int32), intent_rows
+        ):
+            runtime.last_staged_candidate_residuals = pre_mask
+            return
+        if pre_mask is not None:
+            runtime._staged_candidate_residuals = None
+        runtime.last_staged_candidate_residuals = None
         candidate_rows = np.asarray(normalized.rows, dtype=np.int32)
         intent_by_row = {int(row): index for index, row in enumerate(intent_rows.tolist())}
         candidate_by_row = {
@@ -738,8 +751,32 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
         committed = share.success & share.valid_target & (share.amounts > 1e-8)
         if not np.any(committed):
             return
-        owners = share.owner_indices[committed]
-        targets = share.target_indices[committed]
+        if share.source_indices is None and share.receiver_indices is None:
+            source = share.owner_indices
+            receiver = share.target_indices
+        elif share.source_indices is not None and share.receiver_indices is not None:
+            source = np.asarray(share.source_indices, dtype=np.int32)
+            receiver = np.asarray(share.receiver_indices, dtype=np.int32)
+        else:
+            raise ValueError("share physical transfer indices must be supplied together")
+        in_bounds = (
+            (source >= 0)
+            & (source < self.entities.alive.size)
+            & (receiver >= 0)
+            & (receiver < self.entities.alive.size)
+        )
+        safe_source = np.where(in_bounds, source, 0).astype(np.int32)
+        safe_receiver = np.where(in_bounds, receiver, 0).astype(np.int32)
+        committed &= (
+            in_bounds
+            & self.entities.alive[safe_source]
+            & self.entities.alive[safe_receiver]
+            & (safe_source != safe_receiver)
+        )
+        if not np.any(committed):
+            return
+        owners = safe_source[committed]
+        targets = safe_receiver[committed]
         amounts = np.asarray(share.amounts[committed], dtype=np.float64)
         owner_groups = self.social.group_id[owners]
         target_groups = self.social.group_id[targets]

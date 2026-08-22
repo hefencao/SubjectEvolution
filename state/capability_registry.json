@@ -684,6 +684,16 @@
       ],
       "supports": "Default-off neutral transport of a graph-produced candidate-compatible canonical Action with stable target_entity_id, bounded argument coordinates/values and cognition provenance through immutable world target resolution into the ordinary intent/settlement provenance path; stale/dead/remapped targets and lifecycle row drift fail closed",
       "does_not_support": "A generic request/contest/transfer/reproduction operator; candidate ranking or Action selection; Goal persistence, natural X/Y→A→B, natural E6 carrier consumption, general solver/planning/value/Q, topology or any target-specific Action semantics. Existing R3/E2/E3/E4/E5/R5 narrow fixtures remain fallback/control only."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-PREMASK-RESOURCE-EXCHANGE-CONTROL",
+      "status": "DEVELOPMENT_SUPPORTED_DEFAULT_OFF_FALLBACK_CONTROL",
+      "owner": "Existing R3 candidate residual ingress plus ordinary ActionConflictResolver/share settlement; no SubjectVM solver, Goal owner, priority selector or second world planner",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-WORLD-INTENT-PREMASK-EXCHANGE"
+      ],
+      "supports": "Default-off factual pre-mask supply/demand residual staging for graph candidates, signed parameterized SHARE energy/raw-resource exchange with explicit physical source/receiver sidecars, bounded source/receiver capacity arbitration, physical-direction feedback/benefit accounting, stale/dead/row-drift fail-closed behavior, and legacy/disabled equivalence",
+      "does_not_support": "Persistent Goal, generic request/contest/transfer/reproduction operator, candidate comparison/ranking/priority, residual-as-value/reward, natural X/Y→A→B, natural E6 consumption, general solver/planning/value/Q, or topology. The narrow route is retained only as fallback/control."
     }
   ]
 }

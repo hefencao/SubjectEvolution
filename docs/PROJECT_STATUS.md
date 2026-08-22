@@ -1,6 +1,6 @@
 # SubjectEvolution 当前项目状态
 
-版本：**0.223.0**
+版本：**0.224.0**
 
 当前状态的机器入口是 `state/governance_manifest.json` 及 capability / experiment / hypothesis / decision / evidence 五个 registry；本页只保留当前能力边界、活动任务与下一合法动作。冻结数字与历史叙事只查 `docs/results/`，长期规则只查 manifest 指向的 `docs/alignment/` owner。
 
@@ -14,7 +14,7 @@
   - 边界：单主体 founder fixture 的 ordinals/completion 二维压缩测量；无 general solver/planning/value/topology 声明。
 - Git work type：`[EVOLVE-SUBJECT]`。
 - `PRED-OA0` 保持 `HOLD_USER_REPRIORITIZED`。
-- next experiment：`SUBJECT-NN-WORLD-INTENT`（最小中性 transport 已实现，通用 operator 与自然轨迹观察仍开放）。
+- next experiment：`SUBJECT-NN-WORLD-INTENT`（最小中性 transport 与 default-off residual/resource control 已实现，通用 operator 与自然轨迹观察仍开放）。
 R0 已冻结的生产观察锚点不变；它用于暴露能力边界，不是要求网络预先生成的固定步骤：
 
 ```text
@@ -58,8 +58,8 @@ R1/R2 不会让 X/Y→A→B 自动成立。当前仍缺：
 
 1. selected ThoughtEvent/relation evidence 尚未自动写入 working set；当前 production route 只有 explicit provenance API，R2 view 在本 world tick 内 immutable；
 2. operation 还没有通用 consumer route，只能在 Shared Recall seam 使用；entity reference 已可在 candidate-compatible ordinary Action seam 作为 stable target transport，但尚无通用 request/contest/transfer operator；
-3. policy feasibility mask 在 sample 前删除资源不足的 `REPRODUCE`，未满足 intent/residual 不回图；
-4. R3 candidate projection 仍是窄的 feasibility/fixture 评估面；production 最小 transport 已保留 target/argument，但尚无通用 candidate comparison、operator 语义或 solver；
+3. policy feasibility mask 在 sample 前仍拥有最终 Action 权；default-off pre-mask route 可以把普通 supply/demand residual 暴露给下一 activation，但不维持 Goal、不绕过 mask，也不把 residual 变成 utility；
+4. R3 candidate projection 与 parameterized SHARE/resource exchange 仍是窄的 feasibility/control 评估面；production 最小 transport 已保留 target/argument，但尚无通用 candidate comparison、operator 语义或 solver；
 5. Shared Recall 一次仍只返回一个 selected event，缺 bounded multi-evidence/visited-set update；
 6. persistent Goal、candidate residual 与 entity/relation evidence 尚无通用 multi-item 并存合同；
 7. 配置允许的 `node_state_width > 1` 执行仍只使用 coordinate 0；
@@ -77,7 +77,7 @@ R1 关闭 carrier/order 子项，R2 关闭 current partner fact 与 bounded neut
 | recall/address A 与 A—B evidence 进入 working set | **部分**：R4 多证据召回 + identity-only auto-ingestion 组件面完成；本 fixture 求解路线消费 residual facts 而非 recalled evidence（G5-memory 未证明的根因） | R4 |
 | `candidate(target=A)` prediction → insufficient residual | **已通（fixture 级）**：E2 route 图产候选 + R3 评估，A 不足残差回流下一 activation；0.222.0 起 candidate ABI 保留稳定 target sidecar 与实际 `cognition_ordinal` | R3/E2 |
 | 排除 A 后 address B、viable candidate 进 policy | **已通（fixture 级）**：失败残差经 staged ingress 释放 B；训练后首 activation 直发 B（G2） | E2/R3 |
-| ordinary world feedback 更新 prediction/relation/credit | **target transport 已通（sim-level）**：candidate-compatible intent 进入普通 resolver，stable target 在 immutable snapshot 解析，ObjectiveEvent 保留 target/argument provenance；E4/E5 可继续消费普通结算事实。通用 request/contest operator 与自然 E6 消费仍开放 | E3/E4/E5/WORLD-INTENT |
+| ordinary world feedback 更新 prediction/relation/credit | **target transport 已通（sim-level）**：candidate-compatible intent 进入普通 resolver，stable target 在 immutable snapshot 解析，ObjectiveEvent 保留 target/argument provenance；default-off pre-mask residual 与 signed energy/raw SHARE control 可进入同一普通 settlement，但通用 request/contest operator 与自然 E6 消费仍开放 | E3/E4/E5/WORLD-INTENT |
 | 重复训练后深链压缩为浅映射 | **开发支持（fixture 级）**：[2×5]→[1×7]，held-out probe ordinal 1；G3 reversal 恢复未证明 | R5-b |
 
 整体判读：链路已在确定性单行 fixture 内越过 ordinal 0 并可被二元符号证据压缩；所有结论限于此 fixture 的 ordinals 与 outcome 二维。identity-conditioned negative evidence 与 recall-content 参与决策是当前两个已定位的机制面缺口。该 fixture 继续作为窄能力对照保留，不反向规定生产网络必须生成 A/B、固定 Action 或固定参数。
@@ -88,7 +88,7 @@ R1 关闭 carrier/order 子项，R2 关闭 current partner fact 与 bounded neut
 
 1. **P0 evidence integrity 已关闭（0.222.0）**：candidate route 保留 graph operation 的 stable target sidecar 与实际 `cognition_ordinal`；E6 binding 只接受 ObjectiveEvent 的显式 target provenance，owner ID 不再回退，合法 settlement subset 按 row 绑定。自然 E6/world 结果仍未因此自动获得能力晋升；已有窄实现继续保留为 default-off 对照。
 2. **E6 Part A 已冻结为不可准入**（`DEC-SUBJECT-NN-E6-PART-A-SOURCE-REVIEW`，v0.221）：canonical Action 的执行 seam 与既有掩码同源冗余；参数化候选无生产 intent 对应物——需 world-substrate 层面的参数化 intent 合同（TOPO-T0 相邻准入域）。**连续仿真探针仅作 recording-only**（v0.220.0）：自然模式 60 ticks 候选 60/60 发射、`missing_context=60`/`matched=0`；原 `carrier_consumption_ticks=71` 已改为 `ordinary_feedback_updated_targets=71`，runtime-owned `carrier_accounting` 的 staged/consumed batches/rows 均为 0，因此仍无自然消费证据。P0 E3 行约定、候选 target/ordinal 与 settlement target provenance 已分别治理；下一步进入 P1 per-match staging/context 生命周期与参数化 world intent 实现审查；
-3. **P1 world-intent 最小 transport 已实现（0.223.0），完整 operator 仍开放**：`SUBJECT-NN-WORLD-INTENT` 的 default-off candidate route 可保留 stable `target_entity_id`、bounded argument coordinates/values、`cognition_ordinal` 与 candidate/policy provenance；world owner 在 immutable snapshot 中解析 live target，stale/dead fail-closed，并把 target/argument provenance 带入 ObjectiveEvent。候选只有在 canonical Action 与普通 policy proposal 一致时才进入该 intent；不一致不被隐式提升为 Action selector。现有 ordinary `SHARE` 可验证 target 结算，但尚无通用 request/contest/transfer operator，不能把这段 transport 解释成 X/Y→A→B 或通用 solver。`X/Y→A→B`、固定 Action、target permutation/reversal 只作自然轨迹出现后的可选诊断，不是生成或资格硬门；不新增主体网络或 fixture-specific solver。
+3. **P1 world-intent 最小 transport 与 control 扩展已实现（0.224.0），完整 operator 仍开放**：`SUBJECT-NN-WORLD-INTENT` 的 default-off candidate route 可保留 stable `target_entity_id`、bounded argument coordinates/values、`cognition_ordinal` 与 candidate/policy provenance；world owner 在 immutable snapshot 中解析 live target，stale/dead fail-closed，并把 target/argument provenance 带入 ObjectiveEvent。新增的 pre-mask route 只计算普通 objective supply/demand residual；parameterized `SHARE` 只作为 role-neutral signed energy/raw-resource exchange control，受 source/receiver capacity arbitration 约束，并保持 legacy/disabled 等价。不一致 Action 不被隐式提升为 selector；尚无通用 request/contest/transfer operator，不能把这段 transport/control 解释成 X/Y→A→B 或通用 solver。`X/Y→A→B`、固定 Action、target permutation/reversal 只作自然轨迹出现后的可选诊断，不是生成或资格硬门；不新增主体网络或 fixture-specific solver。
 4. `SUBSTRATE-01` 保持关闭；`TOPO-T0` 继续 hard-blocked。
 
 ## 5. 当前可复用能力与冻结边界
@@ -96,7 +96,7 @@ R1 关闭 carrier/order 子项，R2 关闭 current partner fact 与 bounded neut
 - PRED-CTX0 / RBW0 / LRQ0 / PFE0 / FEI0 / QE0 / QC0 / MS0 / MR0 / IT0：Shared ThoughtEvent addressing/read/query/evidence/request/microstep/persistence 的 bounded substrate保留；不自动构成 entity solver。
 - PRED-PC0：exact cognition-identity process-credit transport 已 supported；真实 trajectory/assessor validity 仍未自动成立。
 - PRED-GOAL-PC1：bounded Goal-like re-entry × process-credit composition 已 supported；不支持 Goal 与真实 infeasible candidate residual 的生产闭环。
-- P1 / PRED-G0 / BIND-G0 / PRED-ERR-I0：neutral prediction、fixed-topology generalization、sampled-Action binding 与 settled-error consumption 已 bounded-supported；parameterized pre-mask candidate 的窄评估仍是 fixture/control，world transport 已最小接通但通用 operator 未形成。
+- P1 / PRED-G0 / BIND-G0 / PRED-ERR-I0：neutral prediction、fixed-topology generalization、sampled-Action binding 与 settled-error consumption 已 bounded-supported；parameterized pre-mask candidate 与 signed resource exchange 仅作为 default-off fixture/control，world transport 已最小接通但通用 operator 未形成。
 - SG-11G4：static recoding qualification 与 reversal boundary 保留；不得把 oracle/correct-Action exposure 当成 A/B entity selection 或当前 cognition owner。
 - `12b18282` 引入的 bounded-FULL impact guard 继续管理 shared runtime/config/checkpoint 影响；focused pytest 不能替代 impact-required FULL。
 - `TOPO-T0` 继续 hard-blocked；Objective-Fact 是事实，不是 designer reward。
@@ -139,7 +139,7 @@ SubjectEvolution
 │   ├── [DONE] CAP 入册：CAP-SUBJECT-NN-R5-STAGE-B-DEEP-CHAIN-COMPRESSION（fixture-scoped 边界）
 │   └── [PART B DONE / A BLOCKED] E6 production credit scheduling：v0.219.0 调度落地；v0.221.0 完成 metric/row-integrity，v0.222.0 完成 candidate target/ordinal 与 settlement provenance P0；Part A 经 v0.221 审查不可准入（参数化 intent 属 world-substrate 准入域）
 ├── [IN PROGRESS / MINIMAL TRANSPORT] SUBJECT-NN-WORLD-INTENT
-│   └── [DONE COMPONENT] v0.223.0 candidate-compatible target/argument/provenance transport 接入 ordinary resolver；通用 request/contest/transfer operator 与自然 X/Y→A→B 仍不声称
+│   └── [DONE COMPONENT + CONTROL] v0.223.0 candidate-compatible target/argument/provenance transport 接入 ordinary resolver；v0.224.0 default-off pre-mask factual residual + signed energy/raw SHARE capacity path；通用 request/contest/transfer operator、自然 X/Y→A→B 与通用求解仍不声称
 ├── [HOLD] PRED-OA0 objective assessor preregistration
 └── [BLOCKED] TOPO-T0
 ├── [ENGINEERING] state-first governance / bounded FULL impact guard retained

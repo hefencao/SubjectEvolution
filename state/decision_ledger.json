@@ -1919,6 +1919,19 @@
       "next_experiment_ids": [
         "SUBJECT-NN-WORLD-INTENT"
       ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-WORLD-INTENT-PREMASK-EXCHANGE-GOVERNANCE",
+      "status": "P1_COMPONENT_SUPPORTED_DEFAULT_OFF_FALLBACK_CONTROL_GENERAL_OPERATOR_OPEN",
+      "decision": "Accept the v0.224.0 pre-mask/resource-exchange component only as a narrow default-off fallback/control. Pre-mask supply/demand residuals remain ordinary Objective-Facts for the next activation and cannot overwrite Goal state, policy mask, sampling, arbitration or world commit. Parameterized SHARE arguments use a role-neutral signed amount: physical source/receiver sidecars govern bounded energy/raw-resource settlement, while proposer-facing owner/target provenance remains separate. Legacy and disabled paths must remain equivalent; invalid/stale/dead/row-drift cases fail closed. This does not admit a request/contest/transfer/reproduction operator, candidate ranking or priority, natural X/Y→A→B, natural E6 consumption, general solver/value/planning or topology owner. Any broader operator requires a new world-substrate admission.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
+        "EVID-SUBJECT-NN-WORLD-INTENT-PREMASK-EXCHANGE"
+      ],
+      "source_doc": "docs/迭代/v0.224_参数化世界Intent与pre-mask资源交换治理.md",
+      "next_experiment_ids": [
+        "SUBJECT-NN-WORLD-INTENT"
+      ]
     }
   ]
 }

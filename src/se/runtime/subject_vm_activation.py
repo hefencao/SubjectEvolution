@@ -8,11 +8,16 @@ import numpy as np
 
 from ..backend import backend_from_array
 from ..policy import Action, PolicyDecision
+from ..runtime.reproduction import reproduction_energy_requirement
+from se.env.niches import RESOURCE_CHANNELS
 from ..subject_vm import (
     SUBJECT_VM_COGNITIVE_MICROSTEP_ORDERED_BUDGET_SCHEMA,
+    SUBJECT_VM_ACTION_CANDIDATE_SCHEMA,
     SubjectVMRuntime,
+    SubjectVMCandidateResidualBatch,
     SubjectVMThoughtEventRecallRequest,
     build_objective_input_ports,
+    subject_vm_candidate_residual_ingress_enabled,
 )
 from ..subject_vm.activation_contribution import SubjectVMActivationContributionBatch
 
@@ -500,8 +505,143 @@ def subject_vm_action_potentials(
                 "world_boundary_yield": True,
             }
         )
+    if bool(
+        getattr(
+            getattr(runtime.cfg, "activation", None),
+            "pre_mask_candidate_evaluation_enabled",
+            False,
+        )
+    ):
+        _stage_pre_mask_candidate_residuals(
+            simulation,
+            active_rows=active_rows,
+            energy=np.asarray(energy, dtype=np.float32),
+            candidates=runtime.last_emitted_action_candidates,
+        )
     simulation._stage_subject_vm_activation_contribution_trace(result_contribution)
     return full_action_potentials
+
+
+def _stage_pre_mask_candidate_residuals(
+    simulation: "Simulation",
+    *,
+    active_rows: np.ndarray,
+    energy: np.ndarray,
+    candidates,
+) -> None:
+    """Evaluate graph candidates against ordinary objective facts pre-mask.
+
+    This route is deliberately read-only with respect to policy control.  It
+    computes supply/demand facts for the emitted candidate, stages the same
+    residual ABI already consumed by the Subject Graph, and leaves policy
+    feasibility masking, sampling and world arbitration untouched.  The
+    parameterized ``SHARE`` convention is role-neutral: a coordinate/value
+    payload is a signed resource amount relative to the proposer (positive
+    means the referenced target supplies the proposer; negative means the
+    proposer supplies the target).  Coordinate zero is entity energy and
+    coordinates one through ``RESOURCE_CHANNELS`` are raw-resource channels.
+    """
+
+    runtime = simulation.subject_vm
+    if not subject_vm_candidate_residual_ingress_enabled(runtime.cfg.feedback_ingress):
+        return
+    if candidates is None:
+        return
+    normalized = candidates.normalized()
+    if normalized.rows.size == 0:
+        return
+    active = np.asarray(active_rows, dtype=np.int32)
+    owner_positions = {int(row): index for index, row in enumerate(active.tolist())}
+    world_ids = np.asarray(simulation.entities.entity_id, dtype=np.uint64)
+    alive = np.asarray(simulation.entities.alive, dtype=bool)
+    target_ids = np.asarray(normalized.entity_reference_entity_ids, dtype=np.uint64)
+    args = np.asarray(normalized.argument_coordinates, dtype=np.int16)
+    values = np.asarray(normalized.argument_values, dtype=np.float32)
+    actions = np.asarray(normalized.action_ids, dtype=np.int16)
+    owner_energy = np.asarray(energy, dtype=np.float32)
+    if owner_energy.shape != active.shape:
+        raise ValueError("pre-mask candidate owner energy must align with active rows")
+    requirements = np.asarray(
+        reproduction_energy_requirement(
+            simulation.entities.genotype[active], simulation.cfg
+        ),
+        dtype=np.float32,
+    )
+    resource_store = getattr(simulation.entities, "resource_store", None)
+    if resource_store is None:
+        resource_store = np.zeros((world_ids.size, RESOURCE_CHANNELS), dtype=np.float32)
+    resource_store = np.asarray(resource_store, dtype=np.float32)
+
+    supply = np.zeros(normalized.rows.size, dtype=np.float64)
+    demand = np.zeros(normalized.rows.size, dtype=np.float64)
+    for index, row_value in enumerate(np.asarray(normalized.rows, dtype=np.int32).tolist()):
+        owner_position = owner_positions.get(int(row_value))
+        if owner_position is None:
+            # A candidate that outlived its activation row is not a fact for a
+            # different entity.  Keep it infeasible and let the row-aligned
+            # staging helper drop it if the active cohort has changed.
+            supply[index] = 0.0
+            demand[index] = 1.0
+            continue
+        action = int(actions[index])
+        if action == int(Action.REPRODUCE):
+            supply[index] = float(owner_energy[owner_position])
+            demand[index] = float(requirements[owner_position])
+            continue
+        if action == int(Action.SIGNAL):
+            supply[index] = float(owner_energy[owner_position])
+            demand[index] = float(simulation.cfg.entities.signal_cost)
+            continue
+        if action != int(Action.SHARE):
+            # Movement, harvest, rest and flee have no pre-mask scalar
+            # resource requirement in the existing policy contract.  They
+            # still receive an objective-feasible fact without a preference
+            # or ranking interpretation.
+            supply[index] = 1.0
+            demand[index] = 0.0
+            continue
+
+        coordinate = -1
+        value = 0.0
+        for coordinate_value, argument_value in zip(args[index].tolist(), values[index].tolist(), strict=True):
+            if coordinate_value >= 0:
+                coordinate = int(coordinate_value)
+                value = float(argument_value)
+                break
+        target_id = int(target_ids[index])
+        if coordinate < 0:
+            # Legacy owner -> target SHARE uses the existing fixed amount.
+            supply[index] = float(owner_energy[owner_position])
+            demand[index] = float(simulation.cfg.entities.share_amount)
+            continue
+        demand[index] = abs(value)
+        target_matches = np.flatnonzero(world_ids == np.uint64(target_id)).astype(np.int32)
+        if target_id == 0 or target_matches.size != 1 or not bool(alive[int(target_matches[0])]):
+            supply[index] = 0.0
+            demand[index] = max(demand[index], 1.0e-6)
+            continue
+        target_row = int(target_matches[0])
+        source_row = target_row if value >= 0.0 else int(row_value)
+        if coordinate == 0:
+            supply[index] = float(simulation.entities.energy[source_row])
+        elif (
+            1 <= coordinate <= RESOURCE_CHANNELS
+            and simulation.cfg.social.share_schema
+            == "energy-and-raw-resource-need-balanced-v1"
+        ):
+            supply[index] = float(resource_store[source_row, coordinate - 1])
+        else:
+            # Unknown objective coordinate is an invalid parameterized fact,
+            # not a permissive fallback to owner energy.
+            supply[index] = 0.0
+            demand[index] = max(demand[index], 1.0e-6)
+
+    evaluated = runtime.evaluate_action_candidates(
+        normalized,
+        supply=supply,
+        demand=demand,
+    )
+    runtime.stage_candidate_residuals_for_rows(active, evaluated)
 
 
 def ingest_selected_event_tags(

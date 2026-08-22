@@ -16,6 +16,7 @@ class FailureReason(IntEnum):
     INSUFFICIENT_CAPACITY = 2
     INSUFFICIENT_RESOURCE = 3
     DISABLED_BY_INTERVENTION = 4
+    INVALID_ARGUMENT = 5
 
 
 @dataclass(frozen=True)

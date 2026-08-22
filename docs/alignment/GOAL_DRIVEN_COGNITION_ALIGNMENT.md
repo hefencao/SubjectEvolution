@@ -161,7 +161,7 @@ OA0 即使通过也只关闭 prediction aspect 的 objective assessor，不自�
 
 ## 12. SUBJECT-NN-R0 对 Goal/request 的当前硬锚点
 
-实体求解链的最小解释是：persistent Goal 产生一个 candidate；candidate feasibility failure 产生 residual；Goal 不被 residual 覆盖；residual、entity/relation evidence 与 recalled memory 共同约束下一条 ordered operation。对于 `X/Y reproduction -> X.energy deficit -> A insufficient -> B viable`，图必须自己形成 A/B 的地址与先后，middleware 只能提供普通客观事实和事后 observer truth。
+实体求解链的最小解释是：persistent Goal 产生一个 candidate；candidate feasibility failure 产生 residual；Goal 不被 residual 覆盖；residual、entity/relation evidence 与 recalled memory 共同约束下一条 ordered operation。v0.224 的 pre-mask route 只把普通 supply/demand residual 暴露给下一 activation，尚未提供 Goal persistence 或 candidate comparison owner。对于 `X/Y reproduction -> X.energy deficit -> A insufficient -> B viable`，图必须自己形成 A/B 的地址与先后，middleware 只能提供普通客观事实和事后 observer truth。
 
 这一链关闭前，禁止再把以下 surrogate 当作能力：
 
@@ -172,4 +172,4 @@ OA0 即使通过也只关闭 prediction aspect 的 objective assessor，不自�
 - 只含 Action enum、不含 target/arguments 的 candidate prediction；
 - probe 选择正确 A/B 后验证 downstream chain。
 
-R1 从上述 surrogate 中移除了“scheduler 依赖 `stopped_no_request`”这一结构性障碍；R2 又让 A/B-style identity/relation 可作为中立结构地址，而不提供 correct target。0.223.0 再补了 candidate-compatible world-intent 的 stable target/argument/provenance transport，但没有 Goal/residual 并存 owner、candidate comparison、通用 operator 或 autonomous A→B。其它 surrogate 禁止项及完整 Goal+residual、candidate/result 与 autonomous A→B 门继续有效。
+R1 从上述 surrogate 中移除了“scheduler 依赖 `stopped_no_request`”这一结构性障碍；R2 又让 A/B-style identity/relation 可作为中立结构地址，而不提供 correct target。0.223.0 再补了 candidate-compatible world-intent 的 stable target/argument/provenance transport，0.224.0 增加 default-off factual pre-mask residual 与 signed SHARE control，但没有 Goal/residual 并存 owner、candidate comparison、通用 operator 或 autonomous A→B。其它 surrogate 禁止项及完整 Goal+residual、candidate/result 与 autonomous A→B 门继续有效。

@@ -149,7 +149,7 @@ PRED-CTX0 证明 current fact 可以在同一 live activation 前选择相关 st
 
 ## 6.2 SUBJECT-NN-R0：context 必须包含 candidate binding
 
-`X/Y reproduction -> X.energy residual -> candidate(A) -> candidate(B)` 暴露出比 prediction horizon 更前置的 context gap：ordinary graph ingress 仍未把 selected recall 自动写回 working set，candidate comparison/operator 仍不存在。0.223.0 已让 candidate-compatible proposal 以 stable entity/target identity、bounded argument values 与 ordinal provenance 进入 ordinary intent/settlement transport，但这不是 candidate ranking 或 target-specific selector。
+`X/Y reproduction -> X.energy residual -> candidate(A) -> candidate(B)` 暴露出比 prediction horizon 更前置的 context gap：ordinary graph ingress 仍未把 selected recall 自动写回 working set，candidate comparison/operator 仍不存在。0.223.0 已让 candidate-compatible proposal 以 stable entity/target identity、bounded argument values 与 ordinal provenance 进入 ordinary intent/settlement transport；0.224.0 的 pre-mask residual 与 signed SHARE 仅是 default-off factual/control path，仍不是 candidate ranking 或 target-specific selector。
 
 因此 prediction context 的最小结构不再只是 `F_t + M(F_t) + H_t`，还必须携带 bounded candidate binding：
 
@@ -160,7 +160,7 @@ C_t + Action + target_entity_reference + bounded argument coordinates
 
 这些引用是 value-neutral objective addresses，不是 friend/enemy/trust 或 correct-target label。prediction 必须能评估尚被 ordinary executor 判为 infeasible 的 intent；最终 feasibility mask 与 sampling authority仍归 policy/world owner。
 
-R1 保存 successive activation 的 operation 顺序，并让 cognition 在 fixed budget 内不因 no-request 终止。R2 已扩大 `C_t` 的中立结构部分：current masked partner identity/energy 与 provenance-resolved entity/relation reference 可进入 bounded working set，stable identity 只作 sidecar；operation 可从 graph structural emission 解析 exactly-one reference。0.223.0 的 world owner 已提供最小 candidate transport 与 ordinary ObjectiveEvent provenance；它不把 A/B 写成 correct target，也不提供 Action candidate consumer、automatic selected-recall ingestion、candidate comparison 或 residual result。因此下一 source-first 审查是让 pre-mask prediction/solver 形成真正可比较的 candidate facts，而不是再造 relation/value owner。
+R1 保存 successive activation 的 operation 顺序，并让 cognition 在 fixed budget 内不因 no-request 终止。R2 已扩大 `C_t` 的中立结构部分：current masked partner identity/energy 与 provenance-resolved entity/relation reference 可进入 bounded working set，stable identity 只作 sidecar；operation 可从 graph structural emission 解析 exactly-one reference。0.223.0 的 world owner 已提供最小 candidate transport 与 ordinary ObjectiveEvent provenance；0.224.0 只增加 default-off pre-mask supply/demand residual 与 signed SHARE resource control。它不把 A/B 写成 correct target，也不提供 Action candidate consumer、automatic selected-recall ingestion、candidate comparison 或 Goal/residual persistence。因此下一 source-first 审查是让 prediction/solver 自然形成可比较的 candidate facts，而不是再造 relation/value owner。
 
 ## 7. 下一 source-first 审查顺序
 

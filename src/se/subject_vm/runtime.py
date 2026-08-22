@@ -866,6 +866,80 @@ class SubjectVMRuntime:
         self._staged_candidate_residuals = normalized
         self.last_staged_candidate_residuals = normalized
 
+    def stage_candidate_residuals_for_rows(
+        self,
+        rows: np.ndarray,
+        batch: SubjectVMCandidateResidualBatch,
+    ) -> None:
+        """Stage candidate residuals on the exact next activation row set.
+
+        Candidate emissions are sparse: only rows that emitted a candidate have
+        a residual record.  Feedback ingress, however, is row-aligned with the
+        complete activation cohort.  This helper expands the sparse result to
+        that cohort without dense-row reindexing and leaves absent rows as
+        neutral zero facts.  A candidate from a stale/foreign row is ignored,
+        which preserves the existing fail-closed lifecycle contract.
+        """
+
+        activation_rows = np.asarray(rows, dtype=np.int32)
+        if activation_rows.ndim != 1 or np.unique(activation_rows).size != activation_rows.size:
+            raise ValueError("candidate residual activation rows must be unique")
+        normalized = batch.normalized()
+        candidate_rows = np.asarray(normalized.rows, dtype=np.int32)
+        row_positions = {
+            int(row): index for index, row in enumerate(activation_rows.tolist())
+        }
+        width = int(np.asarray(normalized.argument_coordinates).shape[1])
+        count = int(activation_rows.size)
+        present = np.zeros(count, dtype=bool)
+        feasible = np.zeros(count, dtype=bool)
+        residuals = np.zeros(count, dtype=np.float32)
+        identity_bound = np.zeros(count, dtype=bool)
+        action_ids = np.zeros(count, dtype=np.int16)
+        entity_slots = np.full(count, -1, dtype=np.int16)
+        entity_ids = np.zeros(count, dtype=np.uint64)
+        ordinals = np.zeros(count, dtype=np.int32)
+        argument_coordinates = np.full((count, width), -1, dtype=np.int16)
+        argument_values = np.zeros((count, width), dtype=np.float32)
+        for source_index, row in enumerate(candidate_rows.tolist()):
+            destination = row_positions.get(int(row))
+            if destination is None:
+                continue
+            present[destination] = bool(normalized.present[source_index])
+            feasible[destination] = bool(normalized.feasible[source_index])
+            residuals[destination] = np.float32(normalized.residuals[source_index])
+            identity_bound[destination] = bool(normalized.identity_bound[source_index])
+            action_ids[destination] = np.int16(normalized.action_ids[source_index])
+            entity_slots[destination] = np.int16(
+                normalized.entity_reference_slots[source_index]
+            )
+            entity_ids[destination] = np.uint64(
+                normalized.entity_reference_entity_ids[source_index]
+            )
+            ordinals[destination] = np.int32(normalized.cognition_ordinals[source_index])
+            argument_coordinates[destination] = np.asarray(
+                normalized.argument_coordinates[source_index], dtype=np.int16
+            )
+            argument_values[destination] = np.asarray(
+                normalized.argument_values[source_index], dtype=np.float32
+            )
+        self.stage_candidate_residuals(
+            SubjectVMCandidateResidualBatch(
+                schema=SUBJECT_VM_ACTION_CANDIDATE_SCHEMA,
+                rows=activation_rows.copy(),
+                present=present,
+                feasible=feasible,
+                residuals=residuals,
+                identity_bound=identity_bound,
+                action_ids=action_ids,
+                entity_reference_slots=entity_slots,
+                cognition_ordinals=ordinals,
+                entity_reference_entity_ids=entity_ids,
+                argument_coordinates=argument_coordinates,
+                argument_values=argument_values,
+            )
+        )
+
     def select_multi_evidence_results(self, rows, *, tick):
         """R4 subslice 3: build the widened recall token block for K results.
 
@@ -907,6 +981,7 @@ class SubjectVMRuntime:
 
     def clear_staged_candidate_residuals(self) -> None:
         self._staged_candidate_residuals = None
+        self.last_staged_candidate_residuals = None
 
     def evaluate_action_candidates(
         self,

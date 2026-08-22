@@ -8,10 +8,10 @@
 
 | ID | 当前问题 | 已知边界 | 下一合法动作 |
 |---|---|---|---|
-| SUBJECT-NN-01 | persistent Goal 如何在 candidate infeasible 后保留，并与 feasibility/prediction residual 并存 | 当前 policy mask 会在 sample 前删除资源不足的 `REPRODUCE`，未满足 intent/residual 不回 Subject Graph | v0.204.0 组件已实现 pre-mask candidate ABI 与 objective residual 回流（bounded FULL 通过）；被否定 candidate 的 identity/address 保持可引用；Goal 样持久性仍不由本切片声称，residual 不得成为 fixed utility |
-| SUBJECT-NN-02 | 图怎样在 A/B 等实体与 A—B relation 间形成可学习的地址与候选 | R2 已实现 bounded neutral entity/relation slot、partner fact ingress 与 exact-one graph reference binding；0.223.0 的 `SUBJECT-NN-WORLD-INTENT` 已补 candidate-compatible stable target/argument transport 与 stale/dead fail-closed；selected recall 尚未自动更新 working set，通用 Action operator 仍不存在 | 继续补 R4 automatic recall/multi-evidence 与通用 request/contest/transfer operator；permutation/remap/stale 作为可选诊断保留，不把 X/Y→A→B 变成生成门 |
+| SUBJECT-NN-01 | persistent Goal 如何在 candidate infeasible 后保留，并与 feasibility/prediction residual 并存 | policy mask 仍拥有最终 Action 权；v0.224 default-off pre-mask route 能回流普通 supply/demand residual，但没有 Goal owner，也不把 residual 变成 utility | 保留 residual 为 one-shot Objective-Fact；继续补 Goal/candidate/evidence 的并存 owner 审查，不用 mask bypass、selector 或 fixed energy value 代偿 |
+| SUBJECT-NN-02 | 图怎样在 A/B 等实体与 A—B relation 间形成可学习的地址与候选 | R2 已实现 bounded neutral entity/relation slot、partner fact ingress 与 exact-one graph reference binding；0.224 的 `SUBJECT-NN-WORLD-INTENT` 已补 candidate-compatible stable target/argument transport、signed SHARE control 与 stale/dead/row-drift fail-closed；selected recall 尚未自动更新 working set，通用 Action operator 仍不存在 | 继续补 R4 automatic recall/multi-evidence 与通用 request/contest/transfer operator；permutation/remap/stale 作为可选诊断保留，不把 X/Y→A→B 变成生成门 |
 | SUBJECT-NN-03 | 多个持续 cognition item 的优先顺序与 route 怎样表达 | R1 已实现 graph-emission ordinal/fixed budget，R2 让 operation 可引用结构 slot；首个 consumer 仍固定为 Shared Recall，一次 activation 多输出/多 consumer route 尚未实现 | 保持 emission order 为唯一顺序；R3 补 candidate consumer route，不加 priority scalar/argmax/semantic stop |
-| SUBJECT-NN-04 | prediction 怎样比较 `candidate(A)` 与 `candidate(B)` | R3/E2 窄 projection 仍只提供 fixture 级 feasibility/residual；0.223.0 production 最小 transport 已保留 stable target、bounded arguments 与 ordinal，但不提供 candidate comparison、target-specific selector 或 operator 语义 | 维持窄 projection 作为 fallback/control；继续让普通 policy 保持 mask/arbitration 权威，等待自然多候选轨迹后再审查比较与学习，不预装 A/B |
+| SUBJECT-NN-04 | prediction 怎样比较 `candidate(A)` 与 `candidate(B)` | R3/E2 窄 projection 与 v0.224 signed SHARE control 只提供 fixture/control 级 feasibility/residual/world settlement；transport 保留 stable target、bounded arguments 与 ordinal，但不提供 candidate comparison、target-specific selector 或 operator 语义 | 维持窄 projection 与 resource exchange 作为 fallback/control；继续让普通 policy 保持 mask/arbitration 权威，等待自然多候选轨迹后再审查比较与学习，不预装 A/B |
 | SUBJECT-NN-05 | 完整深链怎样经训练压缩成浅映射 | existing plasticity/PC0 transport可复用，但 production 没有 multi-operation trajectory learning contract；R5 仅是窄 fixture | 若自然出现可比较的深链，再用 cognition-depth、credit/memory cuts、relation permutation、availability reversal 与 held transfer 做可选诊断；不得为取得现象预装 shortcut |
 | PRED-ASSESSOR-01 | objective/world evidence 能否替代 manual prediction scorer | OA0 source contract与 pre-freeze diagnostic保留，未冻结 target | `HOLD_USER_REPRIORITIZED`；fresh `74501..74508` 继续禁止，不阻塞 SUBJECT-NN production work |
 | VALUE-01 | residual/candidate relevance 如何形成内生 value 而非 designer reward；resource0 符号之外的价值形态（上下文条件/多坐标）能否被催化筛选 | Objective-Fact 与 signed residual 只描述事实/误差；SG-57 只关闭 resource0 bounded composition；固定价值 fixture/受控解释属中间件许可层，不进内生主张 | 主线等 carrier/addressing/candidate chain 存在后再定位；候选分支见 PROJECT_STATUS `[CANDIDATE BRANCH]`，逐分支独立准入；禁止固定 energy value 或 correct-target reward |
@@ -39,6 +39,21 @@ SUBJECT-NN-R3-COMPONENT | 图何时能**自己形成并学习发射** candidate 
 | P2 | 把观察锚点倒写成生成/资格硬门 | 若把 `X/Y→A→B`、target permutation、availability reversal 或固定多步 cuts 写成实现必须满足的 support condition，网络会被反向训练/接线成窄 solver | 将这些保留为自然轨迹出现后的可选 observer 诊断；硬门只检查无 oracle、无第二 solver、身份不丢失、普通结算与 stale/dead fail-closed |
 
 本轮治理已关闭 P0 target/provenance 与 cognition-order 错绑（0.222.0），并在 0.223.0 完成最小中性 world-intent transport；E6 per-match 生命周期与通用 operator 仍开放。`X/Y→A→B` 是能力边界的观察锚点，不是生成目标；已有窄实现保留为 default-off、fallback 或对照，不得接成新的主体生产 shortcut。该顺序不引入 priority scalar、stop owner、Goal owner 或第二套 solver。
+
+### 2.2 `6519591f` 之后的 v0.224 治理：先分离事实回流与世界结算
+
+本轮继续按架构缺口推进，不按 X/Y 繁殖例子倒推专用网络。优先级如下：
+
+| 优先级 | 问题 | 判定 | 治理动作 |
+|---|---|---|---|
+| P0 | pre-mask residual 是否会被 settlement 成败位覆盖，或因 birth/death/row drift 错绑到别的实体 | **已关闭组件边界**：完整 activation row 对齐、one-shot 清理、stale/dead fail-closed；已有 pre-mask batch 不被 settlement bridge 覆盖 | 保留 residual 为普通 Objective-Fact；继续禁止 residual 改写 mask、sampling、arbitration 或 commit；任何新生命周期 owner 需另立审查 |
+| P1 | 参数化 argument 是否会滑向窄 `ASK/CONTEST/energy` solver | **控制范围已冻结**：仅实现 role-neutral signed `SHARE` energy/raw-resource exchange，source/receiver capacity 由普通 world owner 结算；legacy/disabled 等价 | 将该能力单独登记为 default-off fallback/control；不得以 X/Y/A/B、固定 Action、priority 或 reward 扩展；通用 operator 另立 mechanism admission |
+| P1 | proposer-facing relation endpoint 与物理 transfer direction 是否混淆 | **已关闭组件边界**：`owner/target` 保留关系 provenance，`source/receiver` 负责 energy/raw commit、delayed material feedback 与 benefit-flow 观察 | 保持两套 sidecar 分离；source/receiver 不可由 dense owner row 推断，缺失即 fail-closed |
+| P2 | focused exchange/residual tests 是否被误读为自然 A→B 能力 | **未声称**：当前只验证中性 transport、容量、stale/dead、row drift 与 legacy equivalence；无自然轨迹、Goal persistence、candidate ranking 或 general solver 结论 | `X/Y→A→B`、permutation、reversal、cut 只作自然轨迹出现后的 observer 诊断；窄实现继续保留为 fallback/control |
+
+v0.224 的实现与边界见 `docs/迭代/v0.224_参数化世界Intent与pre-mask资源交换治理.md`。本节不授权新增
+Subject Graph 网络、第二 solver、priority scalar、semantic stop、Goal owner、designer reward 或
+`TOPO-T0` topology owner。
 
 
 ## 3. X/Y→A→B 当前识别问题
