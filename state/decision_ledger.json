@@ -1684,6 +1684,19 @@
       ],
       "source_doc": "docs/迭代/v0.210_R4_多证据recall与实体寻址.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-R5-STAGE-B-PANEL-DESIGN",
+      "status": "DESIGN_FROZEN_IMPLEMENTATION_PENDING_TARGET_FREEZE",
+      "decision": "Freeze the stage-b compression qualification panel design (docs/迭代/v0.214_R5_stage_b_压缩资格面板.md): five arms (intact/credit-cut/memory-cut/relation-permutation/B-reversal), six gates G1-G6 including >=30 percent ordinal reduction with non-degrading held-out outcome and directional selective damages; development seeds 77101..77104; fresh formal seeds unauthorized until canonical target freeze.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R3-CANDIDATE-EMISSION-REVIEW",
+        "EVID-SUBJECT-NN-E2-CANDIDATE-ROUTE-COMPONENT",
+        "EVID-SUBJECT-NN-E4-CREDIT-BINDING-COMPONENT",
+        "EVID-SUBJECT-NN-E5-CONSUMPTION-GATE-COMPONENT"
+      ],
+      "source_doc": "docs/迭代/v0.214_R5_stage_b_压缩资格面板.md",
+      "next_experiment_ids": []
     }
   ]
 }

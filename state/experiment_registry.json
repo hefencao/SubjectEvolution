@@ -3352,6 +3352,46 @@
       "formal_evidence": false,
       "next_experiment_ids": [],
       "interpretation": "R5 freezes both stage contracts; implementation proceeds stage-a first. No general-solver/planning/value claims; LANG-01 stays separate."
+    },
+    {
+      "id": "SUBJECT-NN-R5-STAGE-B",
+      "status": "DESIGN_FROZEN_IMPLEMENTATION_PENDING_TARGET_FREEZE",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.214_R5_stage_b_压缩资格面板.md",
+      "purpose": "Deep-chain compression qualification panel: intact vs credit-cut/memory-cut/relation-permutation/B-reversal arms over preregistered episode budget, with six gates G1-G6 (learning occurred, ordinal reduction >=30% with non-degrading held-out outcome, B-reversal recovery, permutation/novel-entity preservation, directional selective damages, independent assessor).",
+      "stop_conditions": [
+        "Stop if designer scalar reward, correct labels or residual-as-value enter the training signal.",
+        "Stop if the intact arm shows zero carrier consumption within the preregistered episode budget.",
+        "Stop if held-out outcome degrades while claiming compression.",
+        "Stop if any of the four cuts fails to produce its preregistered directional selective damage.",
+        "Stop if fresh formal seeds execute before canonical target freeze."
+      ],
+      "support_conditions": [
+        "G1 learning occurred: consumed_units > 0 and learned gate delta support subset-of E3 net support in the intact arm.",
+        "G2 ordinal reduction: held-out executed ordinals drop >=30 percent with equal-or-better completion.",
+        "G3 B availability reversal restores deep solving or switches candidates.",
+        "G4 relation permutation and novel entity recoding preserve functional mapping.",
+        "G5 credit-cut restores baseline ordinals and memory-cut breaks held-out completion, directions preregistered.",
+        "G6 independent raw-only assessor reproduces all gates on fresh seeds."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNR0-C-VALUE",
+        "HYP-SUBNNR0-D-SELECTION",
+        "HYP-SUBNNR0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "development panel composing E3/E4/E5 transport with existing plasticity owner; no new runtime surface",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R3-CANDIDATE-EMISSION-REVIEW",
+        "EVID-SUBJECT-NN-E2-CANDIDATE-ROUTE-COMPONENT",
+        "EVID-SUBJECT-NN-E4-CREDIT-BINDING-COMPONENT",
+        "EVID-SUBJECT-NN-E5-CONSUMPTION-GATE-COMPONENT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "development_seeds": [77101, 77102, 77103, 77104],
+      "next_experiment_ids": [],
+      "interpretation": "Panel design frozen; runner implementation is the next engineering unit. Fresh formal seeds stay unauthorized until canonical target freeze."
     }
   ]
 }
