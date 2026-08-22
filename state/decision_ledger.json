@@ -1822,6 +1822,17 @@
       ],
       "source_doc": "docs/迭代/v0.220_E6_production_credit_scheduling.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E6-PRODUCTION-CREDIT-COMPONENT",
+      "status": "COMPONENT_SUPPORTED_BOUNDARY_ACTIVE",
+      "decision": "Accept the v0.219.0 E6 Part B component: default-off emission_credit_binding_enabled executes the existing E4 exact binding at the settlement seam with automatic one-shot carrier staging under a fixed objective schedule; non-matching settlements are only counted; flag-off byte equivalence holds. Part A (viable-candidate execution seam) remains pending a separate design unit that defines production evaluation semantics for objective supply/demand facts before any candidate enters ordinary arbitration.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R5-STAGE-B-FORMAL",
+        "EVID-SUBJECT-NN-E6-COMPONENT"
+      ],
+      "source_doc": "docs/迭代/v0.220_E6_production_credit_scheduling.md",
+      "next_experiment_ids": []
     }
   ]
 }

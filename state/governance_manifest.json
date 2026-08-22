@@ -34,7 +34,7 @@
     "id": "SUBJECT-NN-R5-STAGE-B",
     "type": "EXPERIMENT",
     "status": "COMPLETE_FORMAL_SUPPORTED",
-    "purpose": "Stage-b closed: formal panel G6 supported 4/4 fresh seeds under the frozen canonical target; all gates G1-G5 true in runner and independent raw-only assessment. Next open directions: emission-learning policy admission."
+    "purpose": "Stage-b closed (formal 4/4 fresh seeds); CAP registered; E6 Part B delivered (settlement-matched credit scheduling, default-off). Open: E6 Part A viable-candidate execution seam pending production evaluation-semantics design."
   },
   "active_experiment_id": "SUBJECT-NN-R5-STAGE-B",
   "next_experiment_ids": [],
@@ -148,7 +148,8 @@
     "DEC-SUBJECT-NN-G5M-FIXTURE-COMPONENT",
     "DEC-SUBJECT-NN-R5-STAGE-B-TARGET-FREEZE",
     "DEC-SUBJECT-NN-R5-STAGE-B-FORMAL",
-    "DEC-SUBJECT-NN-E6-PRODUCTION-CREDIT-ADMISSION"
+    "DEC-SUBJECT-NN-E6-PRODUCTION-CREDIT-ADMISSION",
+    "DEC-SUBJECT-NN-E6-PRODUCTION-CREDIT-COMPONENT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

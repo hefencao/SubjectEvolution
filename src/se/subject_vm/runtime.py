@@ -34,6 +34,11 @@ from .action_candidate import (
     derive_action_candidates,
     evaluate_action_candidates,
 )
+from .settlement_credit_binding import (
+    SubjectVMSettlementFact,
+    apply_matched_settlement_credit,
+    bind_settlement_to_emission,
+)
 from .config import subject_vm_candidate_route_enabled
 from .emission_credit import build_emission_credit_snapshot
 from .trajectory import (
@@ -626,6 +631,14 @@ class SubjectVMRuntime:
         self.entity_relation_working_set_owner = entity_relation_working_set_owner
         self.restore_mode = str(restore_mode)
         self._staged_candidate_residuals: SubjectVMCandidateResidualBatch | None = None
+        self.last_staged_candidate_residuals: SubjectVMCandidateResidualBatch | None = None
+        self.emission_credit_scheduling_accounting: dict[str, int] = {
+            "matched": 0,
+            "no_matching_emission": 0,
+            "ambiguous_binding_matches": 0,
+            "not_comparable": 0,
+            "missing_context": 0,
+        }
         self.last_emitted_action_candidates: SubjectVMActionCandidateBatch | None = None
         self.last_candidate_route_accounting = None
         self.last_emission_credit_snapshots = None
@@ -837,6 +850,7 @@ class SubjectVMRuntime:
         if normalized.rows.size and int(np.max(normalized.rows)) >= capacity:
             raise ValueError("staged candidate residual rows exceed entity capacity")
         self._staged_candidate_residuals = normalized
+        self.last_staged_candidate_residuals = normalized
 
     def select_multi_evidence_results(self, rows, *, tick):
         """R4 subslice 3: build the widened recall token block for K results.
@@ -2096,6 +2110,76 @@ class SubjectVMRuntime:
         self.last_policy_decision_eligibility_batch = batch
         return batch
 
+    def _auto_bind_emission_credit(self, batch: SubjectVMObjectiveEventBatch) -> None:
+        """E6 Part B: settlement-matched emission-credit scheduling.
+
+        Fixed objective schedule: each settled ObjectiveEvent row joins at most
+        one emitted candidate through the existing E4 exact binding; matched
+        rows are written once and their carriers staged for E5 consumption.
+        Zero-match, ambiguous and non-comparable settlements are counted, not
+        written. No thresholds, rates, discounts or reward participate.
+        """
+        accounting = self.emission_credit_scheduling_accounting
+        candidates = self.last_emitted_action_candidates
+        snapshots = self.last_emission_credit_snapshots
+        residuals = self.last_staged_candidate_residuals
+        if candidates is None or snapshots is None or residuals is None:
+            accounting["missing_context"] += 1
+            return
+        if not np.array_equal(
+            np.asarray(candidates.rows, dtype=np.int32),
+            np.asarray(batch.rows, dtype=np.int32),
+        ):
+            accounting["missing_context"] += 1
+            return
+
+        deltas = np.asarray(batch.objective_delta, dtype=np.float32)
+        world_entity_ids = self.storage.owner_entity_id[
+            np.asarray(candidates.rows, dtype=np.int32)
+        ]
+        for index in range(int(batch.rows.size)):
+            delta = float(deltas[index, 0])
+            if delta == 0.0 or not bool(np.isfinite(delta)):
+                accounting["not_comparable"] += 1
+                continue
+            try:
+                fact = SubjectVMSettlementFact(
+                    row=int(batch.rows[index]),
+                    target_entity_id=int(world_entity_ids[index]),
+                    argument_coordinate=int(candidates.argument_coordinates[index, 0]),
+                    signed_delta=delta,
+                )
+            except ValueError:
+                accounting["not_comparable"] += 1
+                continue
+            binding = bind_settlement_to_emission(
+                candidates=candidates,
+                settlement=fact,
+                row_world_entity_ids=world_entity_ids.copy(),
+                emitted_residuals=np.asarray(
+                    residuals.residuals, dtype=np.float32
+                ),
+            )
+            if binding.matched_index < 0:
+                key = (
+                    "ambiguous_binding_matches"
+                    if binding.reason == "ambiguous_binding_matches"
+                    else "no_matching_emission"
+                )
+                accounting[key] += 1
+                continue
+            apply_matched_settlement_credit(
+                self.storage,
+                snapshots=snapshots,
+                candidates=candidates,
+                result=binding,
+                emitted_residuals=np.asarray(residuals.residuals, dtype=np.float32),
+                settled_signed_delta=delta,
+            )
+            accounting["matched"] += 1
+            if self.cfg.feedback_plasticity.emission_carrier_consumption_enabled:
+                self.stage_emission_carriers(snapshots)
+
     def commit_objective_events(
         self,
         batch: SubjectVMObjectiveEventBatch,
@@ -2120,6 +2204,8 @@ class SubjectVMRuntime:
             if not np.array_equal(selected_feedback_batch.rows, batch.rows):
                 raise ValueError("subject_vm feedback batch rows differ from objective event")
             commit_latest_objective_feedback(self.storage, selected_feedback_batch)
+        if self.cfg.feedback_plasticity.emission_credit_binding_enabled:
+            self._auto_bind_emission_credit(batch)
         if self.evaluation_ledger is not None:
             self.evaluation_ledger.observe(batch)
         if self._pending_thought_tokens is None:

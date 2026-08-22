@@ -1,6 +1,6 @@
 # SubjectEvolution 当前项目状态
 
-版本：**0.218.0**
+版本：**0.219.0**
 
 当前状态的机器入口是 `state/governance_manifest.json` 及 capability / experiment / hypothesis / decision / evidence 五个 registry；本页只保留当前能力边界、活动任务与下一合法动作。冻结数字与历史叙事只查 `docs/results/`，长期规则只查 manifest 指向的 `docs/alignment/` owner。
 
@@ -89,7 +89,7 @@ R1 关闭 carrier/order 子项，R2 关闭 current partner fact 与 bounded neut
 
 **stage-b 已关闭（`DEC-SUBJECT-NN-R5-STAGE-B-FORMAL`：formal G6 4/4 fresh seeds 全门支持）；CAP 条目已入册；emission-learning 学习策略已准入（v0.220）**。当前开放问题按序：
 
-1. **E6 实现**（`DEC-SUBJECT-NN-E6-PRODUCTION-CREDIT-ADMISSION`）：Part A viable-candidate 执行 seam + Part B runtime-owned 结算匹配信用调度（default-off，二元事实边界不变）；实现后做连续仿真 development 探针；
+1. **E6 Part A 待设计**（Part B 已交付，v0.219.0，`DEC-SUBJECT-NN-E6-PRODUCTION-CREDIT-COMPONENT`）：runtime-owned 结算匹配信用调度已 default-off 落地；可行候选执行 seam 需先设计生产评估语义（objective supply/demand 事实来源），作为独立子切片准入；
 2. `SUBSTRATE-01` 保持关闭；`TOPO-T0` 继续 hard-blocked。
 
 ## 5. 当前可复用能力与冻结边界
@@ -135,11 +135,10 @@ SubjectEvolution
 │   │   ├── [DONE] v0.218.0 G3R 组件实现：v2 拒识面 + 自产 action one-hot + 三态宽度核算（7 项 mechanism tests；focused 回归全绿）
 │   │   └── [G3 CLOSED / DEV] 身份条件恢复接线：4/4 seeds G1/G2/G3/G4/G5-credit 支持——reversal 后切换到可行候选并执行
 │   ├── [ADMITTED] SUBJECT-NN-G5M recall-content fixture（v0.219：可行身份一次性入 arena、单步预算、memory-cut 方向确定性化）
-│   ├── [DONE] G5M fixture 实现 + 面板完成：intact/credit-cut 48/48 完成、memory-cut 0/48；G1–G5 全门 4/4 seeds 支持
-│   └── [STAGE CLOSED ✅] target freeze（sha256 2dcd2901…）+ formal G6：fresh seeds 77201..77204 全门 4/4 支持（runner + 独立 assessor 一致）；raw records 入 studies/formal/
+│   └── [STAGE CLOSED ✅] G5M fixture + formal G6：intact/credit-cut 48/48 vs memory-cut 0/48；target freeze 后 fresh seeds 77201..77204 全门 4/4 支持（raw 入 studies/formal/）
 ├── [EVOLVE-SUBJECT] E-line 后续
 │   ├── [DONE] CAP 入册：CAP-SUBJECT-NN-R5-STAGE-B-DEEP-CHAIN-COMPRESSION（fixture-scoped 边界）
-│   └── [ADMITTED] SUBJECT-NN-E6 production credit scheduling（v0.220：Part A 可行候选执行 seam + Part B runtime-owned 结算匹配信用调度；实现待做）
+│   └── [ADMITTED→PART B DONE] E6 production credit scheduling：v0.219.0 结算匹配信用调度落地（default-off，6 项 tests）；Part A 待生产评估语义子切片
 ├── [HOLD] PRED-OA0 objective assessor preregistration
 └── [BLOCKED] TOPO-T0
 ├── [ENGINEERING] state-first governance / bounded FULL impact guard retained

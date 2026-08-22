@@ -2543,6 +2543,20 @@
         "studies/d1z_subject_vm_r5_stage_b_v1/independent_assessment.py"
       ],
       "claim_boundary": "Fixture-scoped stage capability only: single-subject deterministic founder fixtures; compression measured as executed ordinals and completion in these fixtures; no general solver/planning/value/topology claim; TOPO-T0 remains blocked."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-E6-COMPONENT",
+      "experiment_id": "SUBJECT-NN-E6",
+      "class": "ENGINEERING_COMPONENT",
+      "status": "SUPPORTED_DEFAULT_OFF_PART_B",
+      "summary": "Runtime-owned settlement-matched credit scheduling: with emission_credit_binding_enabled, commit_objective_events joins each settled ObjectiveEvent row to at most one emitted candidate through the frozen E4 exact binding using residuals staged via the R3 ingress, writes matched binary evidence once into the E3 carrier, stages it one-shot for E5-gated consumption, and counts zero-match/ambiguous/non-comparable/missing-context/row-mismatch settlements without writing. Fixed objective schedule: no thresholds, rates, discounts or reward participation.",
+      "artifacts": [
+        "docs/迭代/v0.220_E6_production_credit_scheduling.md",
+        "src/se/subject_vm/config.py",
+        "src/se/subject_vm/runtime.py",
+        "tests/test_subject_vm_e6_production_scheduling.py"
+      ],
+      "claim_boundary": "Part B transport component only: scoring still requires caller-side pre-mask residual staging (production evaluation semantics belong to Part A); no natural-task learning claim; disabled paths byte-identical."
     }
   ]
 }

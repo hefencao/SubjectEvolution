@@ -149,9 +149,18 @@ def _config():
     )
 
 
-def _runtime():
+def _runtime(binding: bool = False):
+    cfg = _config()
+    if binding:
+        cfg = replace(
+            cfg,
+            feedback_plasticity=replace(
+                cfg.feedback_plasticity,
+                emission_credit_binding_enabled=True,
+            ),
+        )
     runtime = SubjectVMRuntime.initialize(
-        _config(),
+        cfg,
         entity_capacity=1,
         active_rows=np.asarray([0], dtype=np.int32),
         entity_ids=np.asarray([11], dtype=np.uint64),

@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.219.0 — SUBJECT-NN-E6 Part B: settlement-matched credit scheduling
+
+- 新增 default-off `emission_credit_binding_enabled`（feedback_plasticity 配置面）：启用后 `commit_objective_events` 在结算 seam 自动执行既有 E4 精确绑定——每行结算事件至多匹配一个已发射候选（残差经 R3 ingress staged 时由 runtime 缓存于 `last_staged_candidate_residuals`），匹配即写入一次并自动 staging 载体供 E5 消费；零差/歧义/不可比仅计数（`emission_credit_scheduling_accounting`）。固定客观时刻表：无阈值、无速率、无 reward。
+- flag 关闭时逐字节不变；6 项确定性 mechanism tests 覆盖 flag-off 无写、单次绑定+staged 消费、零差计数、缺上下文与行不匹配 fail-closed。
+- Part A（可行候选执行 seam）待生产评估语义设计后作为独立子切片交付。
+
 ## v0.218.0 — SUBJECT-NN-G3R: identity-tagged rejection ingress
 
 - 新增 default-off `pre-mask-action-candidate-residual-ingress-v2`：在 v1 四拒识坐标 `[present, feasible, residual, identity_bound]` 之后追加被 staged batch 自身 `action_ids` 的 8 坐标 Action one-hot（自产 provenance；空行全零；clip 永不作用于 one-hot 块）；段宽 4→12，`subject_vm_feedback_event_width` 精确核算三态（disabled/v1/v2）。
