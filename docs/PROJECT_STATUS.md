@@ -90,7 +90,7 @@ R1 关闭 carrier/order 子项，R2 关闭 current partner fact 与 bounded neut
 **stage-b 已关闭（`DEC-SUBJECT-NN-R5-STAGE-B-FORMAL`：formal G6 4/4 fresh seeds 全门支持）**。当前开放问题按序：
 
 1. **emission-learning 学习策略准入**：E 线载体与 stage-b 面板均已就位，"何时/如何给分"的学习策略（真实 trajectory 上的评分策略）需独立准入提案；
-2. **stage 结论入 capability registry**：将 fixture 边界内的压缩能力以 bounded CAP 条目入册（含 reversal 恢复与 recall 依赖边界）；
+2. **stage 结论已入册**：`CAP-SUBJECT-NN-R5-STAGE-B-DEEP-CHAIN-COMPRESSION`（fixture-scoped，formal 4/4 fresh seeds）已入 capability registry，含 reversal 恢复与 recall 依赖边界；
 3. `SUBSTRATE-01` 保持关闭；`TOPO-T0` 继续 hard-blocked。
 
 ## 5. 当前可复用能力与冻结边界

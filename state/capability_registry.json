@@ -660,6 +660,18 @@
       ],
       "supports": "default-off parameterized candidate storage (Action identity + entity slots + bounded argument coordinates + provenance), pre-mask solver-facing evaluation of intents forbidden by the ordinary feasibility mask returning coordinate-preserving signed residuals with feasibility evidence, and one-shot clip-bounded residual ingress into the same activation; reciprocal binding swap follows objective supply rather than labels",
       "does_not_support": "graph-learned candidate emission, candidate ranking/winner, residual-as-value/reward, execution of infeasible candidates, Goal persistence owner, automatic recall ingestion, multi-evidence recall, autonomous X/Y->A->B solving, trajectory compression, value/Q/planner/Desire/topology"
+    },
+    {
+      "id": "CAP-SUBJECT-NN-R5-STAGE-B-DEEP-CHAIN-COMPRESSION",
+      "status": "DEVELOPMENT_SUPPORTED_FIXTURE_SCOPED_FORMAL_4_OF_4_FRESH_SEEDS",
+      "owner": "Unified Subject Graph founder fixture: graph-emitted candidates via the E2 structural-port route, R3 pre-mask residual evaluation, ordinary execution with runtime-committed ObjectiveEvents; E4 exact binding of the binary sign-consistency fact into E3 emission-keyed carriers; E5-gated consumption by the existing plasticity owner confined to captured net support; G3R v2 identity-tagged rejection facts for reversal recovery; legacy single-path recall ingress carrying arena-resident viability evidence.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R5-STAGE-B-FORMAL",
+        "EVID-SUBJECT-NN-R5-STAGE-B-DEVELOPMENT",
+        "EVID-SUBJECT-NN-G5M-DEVELOPMENT"
+      ],
+      "supports": "In deterministic single-subject founder fixtures: repeated objective binary evidence compresses a graph-emitted deep chain into first-step direct emission with held-out completion not degraded (formal 4/4 fresh seeds 77201..77204); identity-conditioned rejection evidence switches the trained shortcut back to the now-viable candidate under availability reversal; one-step completion is strictly dependent on arena-resident evidence (retention truncation converts completion into fail-closed silence).",
+      "does_not_support": "Learned emission policy beyond designed selector wiring plus E-line plasticity (thresholds are founder constants, scoring schedule is caller-driven); generalization beyond these fixtures; natural-task or multi-entity scaling; scalar reward/value/Q; planner/Desire; arbitrary-depth correct credit; topology change or selection claims. TOPO-T0 remains blocked."
     }
   ]
 }
