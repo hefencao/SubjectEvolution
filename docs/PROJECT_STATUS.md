@@ -1,6 +1,6 @@
 # SubjectEvolution 当前项目状态
 
-版本：**0.204.0**
+版本：**0.205.0**
 
 当前状态的机器入口是 `state/governance_manifest.json` 及 capability / experiment / hypothesis / decision / evidence 五个 registry；本页只保留当前能力边界、活动任务与下一合法动作。冻结数字与历史叙事只查 `docs/results/`，长期规则只查 manifest 指向的 `docs/alignment/` owner。
 
@@ -121,7 +121,7 @@ SubjectEvolution
 ├── [ENGINEERING] state-first governance / bounded FULL impact guard retained
 │   ├── [DONE] t1 integrity checksum 与 project_version 解耦并刷新 pin（v0.202.0；canonical 载荷剔除版本字段，pin 不再随升版失效）
 │   ├── [DONE] cognition 观测性守卫（v0.203.0）：working-set 歧义遥测聚合、microstep 每 tick 激活成本汇总、`scripts/check_cognition_budget.py` ingress/token 静态预算报告
-│   └── [PENDING] working-set 热路径向量化与 `normalized()` 单 tick 缓存（shared runtime，需独立升版单元 + FULL）
+│   ├── [DONE] v0.205.0 working-set 热路径向量化：normalized()/neural_input_values 视图内 memoization、bind_operation_references 2D 化、refresh slot 扫描掩码化（插入循环语义逐字节不变）
 └── [DOC-GOV] machine registry owns active/next；Markdown owner 不复制历史台账
     └── [DONE] 入口文档稳定化与治理清单入册：README 去版本化并改为使命/成果索引，PROJECT_GOVERNANCE 新增声明容量、legacy 退役判据、冻结校验和易变元数据与入口稳定规则，SCIENTIFIC_ISSUES 登记 TOPO-T0 解锁判据与 SUBSTRATE-01 并补 ENV-01/SG-10，ThoughtEvent 合同同步 recall 底座表述
 ```

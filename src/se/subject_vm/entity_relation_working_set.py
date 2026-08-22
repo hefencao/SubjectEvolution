@@ -83,6 +83,9 @@ class SubjectVMEntityRelationWorkingSetView:
         return int(np.asarray(self.relation_event_ids).shape[1])
 
     def normalized(self) -> "SubjectVMEntityRelationWorkingSetView":
+        cached = getattr(self, "_normalized_cache", None)
+        if cached is not None:
+            return cached
         rows = np.asarray(self.rows, dtype=np.int32)
         owner_entities = np.asarray(self.owner_entity_ids, dtype=np.uint64)
         owner_subjects = np.asarray(self.owner_subject_ids, dtype=np.uint64)
@@ -180,7 +183,7 @@ class SubjectVMEntityRelationWorkingSetView:
         retention = int(self.retention_ticks)
         if retention <= 0:
             raise ValueError("working-set retention must be positive")
-        return SubjectVMEntityRelationWorkingSetView(
+        result = SubjectVMEntityRelationWorkingSetView(
             tick=now,
             rows=rows.copy(),
             owner_entity_ids=owner_entities.copy(),
@@ -197,10 +200,15 @@ class SubjectVMEntityRelationWorkingSetView:
             relation_target_slots=relation_targets.copy(),
             retention_ticks=retention,
         )
+        object.__setattr__(result, "_normalized_cache", result)
+        return result
 
     def neural_input_values(self) -> np.ndarray:
         """Return value-neutral features; stable identities never enter floats."""
 
+        cached = getattr(self, "_neural_cache", None)
+        if cached is not None:
+            return cached
         view = self.normalized()
         present = view.entity_ids != 0
         age = np.where(
@@ -259,6 +267,7 @@ class SubjectVMEntityRelationWorkingSetView:
         ).astype(np.float32, copy=False)
         if np.any(~np.isfinite(result)):
             raise ValueError("working-set neural features must be finite")
+        object.__setattr__(self, "_neural_cache", result)
         return result
 
 
@@ -482,34 +491,49 @@ class SubjectVMEntityRelationWorkingSetOwner:
         if now < 0:
             raise ValueError("working-set tick must be non-negative")
         live = self._live_identity_map(alive, world_entity_ids, world_subject_ids)
+        if not all(
+            live.get(int(owner_id)) == int(owner_subject)
+            for owner_id, owner_subject in zip(
+                owner_entities.tolist(), owner_subjects.tolist()
+            )
+        ):
+            raise ValueError("working-set owner is not live at refresh")
+
+        self.entity_id[normalized, 0] = owner_entities
+        self.subject_id[normalized, 0] = owner_subjects
+        self.entity_observed[normalized, :] = False
+        self.entity_observed[normalized, 0] = True
+        self.entity_fact_present[normalized, 0] = True
+        self.entity_energy_ratio[normalized, 0] = owner_energy
+        self.entity_last_seen_tick[normalized, 0] = np.int64(now)
+
+        external_rows = normalized[:, None]
+        external_cols = np.arange(1, self.entity_capacity, dtype=np.int32)[None, :]
+        ext_ids = self.entity_id[external_rows, external_cols]
+        ext_subjects = self.subject_id[external_rows, external_cols]
+        present_ext = ext_ids != 0
+        live_subject_lookup = np.array(
+            [live.get(int(value), -1) for value in ext_ids.ravel().tolist()],
+            dtype=np.int64,
+        ).reshape(ext_ids.shape)
+        live_ok_ext = live_subject_lookup == ext_subjects.astype(np.int64)
+        ages_ext = now - self.entity_last_seen_tick[external_rows, external_cols]
+        dead_ext = present_ext & ~live_ok_ext
+        expired_ext = present_ext & live_ok_ext & (ages_ext >= self.retention_ticks)
+        cleared_ext = dead_ext | expired_ext
+
+        if np.any(cleared_ext):
+            for batch_index, row in enumerate(normalized.tolist()):
+                hit_slots = external_cols[0][cleared_ext[batch_index]]
+                for slot in hit_slots.tolist():
+                    self._clear_entity_slot(row, int(slot))
+            self.accounting.dead_or_remapped_references += int(dead_ext.sum())
+            self.accounting.expired_references += int(expired_ext.sum())
+
+        seen: set[int] = set()
         for batch_index, row in enumerate(normalized.tolist()):
             owner_id = int(owner_entities[batch_index])
-            owner_subject = int(owner_subjects[batch_index])
-            if live.get(owner_id) != owner_subject:
-                raise ValueError("working-set owner is not live at refresh")
-            self.entity_id[row, 0] = np.uint64(owner_id)
-            self.subject_id[row, 0] = np.uint64(owner_subject)
-            self.entity_observed[row] = False
-            self.entity_observed[row, 0] = True
-            self.entity_fact_present[row, 0] = True
-            self.entity_energy_ratio[row, 0] = np.float32(owner_energy[batch_index])
-            self.entity_last_seen_tick[row, 0] = np.int64(now)
-
-            for slot in range(1, self.entity_capacity):
-                entity_id = int(self.entity_id[row, slot])
-                if entity_id == 0:
-                    continue
-                subject_id = int(self.subject_id[row, slot])
-                if live.get(entity_id) != subject_id:
-                    self._clear_entity_slot(row, slot)
-                    self.accounting.dead_or_remapped_references += 1
-                    continue
-                age = now - int(self.entity_last_seen_tick[row, slot])
-                if age >= self.retention_ticks:
-                    self._clear_entity_slot(row, slot)
-                    self.accounting.expired_references += 1
-
-            seen: set[int] = set()
+            seen.clear()
             for candidate_slot in range(candidates.shape[1]):
                 if not bool(mask[batch_index, candidate_slot]):
                     continue
@@ -554,6 +578,7 @@ class SubjectVMEntityRelationWorkingSetOwner:
         self.accounting.refresh_calls += 1
         self.accounting.refreshed_rows += count
         return self.view(normalized, tick=now)
+
 
     def record_entity_references(
         self,
@@ -874,6 +899,8 @@ def bind_operation_references(
     ):
         raise ValueError("reference token ports do not match working-set capacities")
     tokens = np.asarray(normalized.operation_tokens, dtype=np.float32)
+    row_indices = np.arange(normalized_view.row_count)
+    emitted = np.asarray(normalized.emitted, dtype=bool)
     entity_slots = np.full(normalized_view.row_count, -1, dtype=np.int16)
     entity_ids = np.zeros(normalized_view.row_count, dtype=np.uint64)
     subject_ids = np.zeros(normalized_view.row_count, dtype=np.uint64)
@@ -883,42 +910,59 @@ def bind_operation_references(
     relation_target_ids = np.zeros(normalized_view.row_count, dtype=np.uint64)
     entity_present = normalized_view.entity_ids != 0
     relation_present = normalized_view.relation_event_ids != 0
-    for index in range(normalized_view.row_count):
-        if not bool(normalized.emitted[index]):
-            continue
-        positive_entities = np.flatnonzero(tokens[index, entity_ports] > 0.0)
-        if positive_entities.size == 1:
-            slot = int(positive_entities[0])
-            if entity_present[index, slot]:
-                entity_slots[index] = np.int16(slot)
-                entity_ids[index] = normalized_view.entity_ids[index, slot]
-                subject_ids[index] = normalized_view.subject_ids[index, slot]
-                if accounting is not None:
-                    accounting.resolved_entity_operations += 1
-        elif positive_entities.size > 1 and accounting is not None:
-            accounting.ambiguous_entity_operations += 1
-        positive_relations = np.flatnonzero(tokens[index, relation_ports] > 0.0)
-        if positive_relations.size == 1:
-            slot = int(positive_relations[0])
-            if relation_present[index, slot]:
-                source_slot = int(
-                    normalized_view.relation_source_slots[index, slot]
-                )
-                target_slot = int(
-                    normalized_view.relation_target_slots[index, slot]
-                )
-                relation_slots[index] = np.int16(slot)
-                relation_ids[index] = normalized_view.relation_event_ids[index, slot]
-                relation_source_ids[index] = normalized_view.entity_ids[
-                    index, source_slot
-                ]
-                relation_target_ids[index] = normalized_view.entity_ids[
-                    index, target_slot
-                ]
-                if accounting is not None:
-                    accounting.resolved_relation_operations += 1
-        elif positive_relations.size > 1 and accounting is not None:
-            accounting.ambiguous_relation_operations += 1
+
+    entity_positive = tokens[:, entity_ports] > 0.0
+    entity_counts = entity_positive.sum(axis=1)
+    entity_single = emitted & (entity_counts == 1)
+    entity_multi = emitted & (entity_counts > 1)
+    entity_slot_guess = np.argmax(entity_positive, axis=1).astype(np.int16)
+    entity_has_guess = entity_single.copy()
+    bound_entities = np.zeros(normalized_view.row_count, dtype=bool)
+    if np.any(entity_has_guess):
+        bound_entities[entity_has_guess] = entity_present[
+            row_indices[entity_has_guess], entity_slot_guess[entity_has_guess]
+        ]
+    entity_slots[bound_entities] = entity_slot_guess[bound_entities]
+    if np.any(bound_entities):
+        entity_ids[bound_entities] = normalized_view.entity_ids[
+            row_indices[bound_entities], entity_slots[bound_entities]
+        ]
+        subject_ids[bound_entities] = normalized_view.subject_ids[
+            row_indices[bound_entities], entity_slots[bound_entities]
+        ]
+    if accounting is not None:
+        accounting.resolved_entity_operations += int(bound_entities.sum())
+        accounting.ambiguous_entity_operations += int(entity_multi.sum())
+
+    relation_positive = tokens[:, relation_ports] > 0.0
+    relation_counts = relation_positive.sum(axis=1)
+    relation_single = emitted & (relation_counts == 1)
+    relation_multi = emitted & (relation_counts > 1)
+    relation_slot_guess = np.argmax(relation_positive, axis=1).astype(np.int16)
+    bound_relations = np.zeros(normalized_view.row_count, dtype=bool)
+    if np.any(relation_single):
+        bound_relations[relation_single] = relation_present[
+            row_indices[relation_single], relation_slot_guess[relation_single]
+        ]
+    relation_slots[bound_relations] = relation_slot_guess[bound_relations]
+    if np.any(bound_relations):
+        bound_rows = row_indices[bound_relations]
+        bound_slots = relation_slots[bound_relations]
+        relation_ids[bound_relations] = normalized_view.relation_event_ids[
+            bound_rows, bound_slots
+        ]
+        source_slots = normalized_view.relation_source_slots[bound_rows, bound_slots]
+        target_slots = normalized_view.relation_target_slots[bound_rows, bound_slots]
+        relation_source_ids[bound_relations] = normalized_view.entity_ids[
+            bound_rows, source_slots
+        ]
+        relation_target_ids[bound_relations] = normalized_view.entity_ids[
+            bound_rows, target_slots
+        ]
+    if accounting is not None:
+        accounting.resolved_relation_operations += int(bound_relations.sum())
+        accounting.ambiguous_relation_operations += int(relation_multi.sum())
+
     return SubjectVMCognitionOperationBatch(
         schema=normalized.schema,
         operation_source=normalized.operation_source,

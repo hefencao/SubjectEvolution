@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.205.0 — working-set hot-path vectorization
+
+- `SubjectVMEntityRelationWorkingSetView.normalized()` 与 `neural_input_values()` 增加不可变视图内的 memoization：同一 world tick 内多消费方（ports/runtime/bind）不再重复全量拷贝与校验；缓存属性不进入 dataclass eq 字段。
+- `bind_operation_references` 由逐 row Python 循环改为 2D 向量化 exactly-one 解析（counts/argmax/gather），resolved/ambiguous accounting 语义逐条保持。
+- `refresh_observations` 的 slot 存活/过期扫描向量化（searchsorted-free dict lookup + 掩码运算），清槽复用既有 `_clear_entity_slot`（含 linked-relation 清理），candidate 插入循环语义与确定性驱逐顺序逐字节不变。
+
 ## v0.204.0 — SUBJECT-NN-R3 pre-mask candidate/residual component
 
 - 新增 default-off `SubjectVMActionCandidateBatch` ABI（`se-subject-vm-action-candidate-v1`）：仅保存 Action identity、R2 entity reference slot、bounded Objective-Fact argument coordinates 与 cognition ordinal provenance；无 value/priority/goal 位。
