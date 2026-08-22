@@ -1671,6 +1671,19 @@
       ],
       "source_doc": "docs/迭代/v0.209_E5_carrier_consumption_route.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-R4-MULTI-EVIDENCE-ADMISSION",
+      "status": "ADMITTED_BOUNDARY_ACTIVE",
+      "decision": "Admit the SUBJECT-NN-R4 slice under docs/迭代/v0.210_R4_多证据recall与实体寻址.md: bounded ordered multi-evidence recall (<=K strict-prior events, deterministic tie-break, RBW0-style ingress), visited-set exclusion within one cognition chain with explicit overflow counting, an opt-in entity-addressed recall schema (slot or stable entity id; zero-match yields zero selection), and runtime automatic identity-only ingestion of selected-event provenance into the R2 working set via the existing explicit seams. Single Shared Recall owner preserved; no value/priority semantics; disabled legacy byte equivalence required.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R3-CANDIDATE-EMISSION-REVIEW",
+        "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
+        "EVID-PRED-RBW0-DEVELOPMENT",
+        "EVID-PRED-LRQ0-DEVELOPMENT"
+      ],
+      "source_doc": "docs/迭代/v0.210_R4_多证据recall与实体寻址.md",
+      "next_experiment_ids": []
     }
   ]
 }

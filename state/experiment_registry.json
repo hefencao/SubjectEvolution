@@ -3255,7 +3255,53 @@
       "formal_evidence": false,
       "next_experiment_ids": [],
       "interpretation": "E5 freezes only the consumption-gate contract; emission-improvement measurement belongs to R5/selection panels.",
-      "result_summary": "v0.210.0 delivered the gated consumption route: 4 deterministic mechanism tests (flag gating, support confinement via plasticity-owner masks, carrier-cut exact zeros, one-shot staging) plus focused regressions for E4/E3/E2 all green; impact-required bounded FULL completed relative to the E5-admission baseline."
+      "result_summary": "v0.210.0 delivered the gated consumption route: 4 deterministic mechanism tests (flag gating, support confinement via plasticity-owner masks, carrier-cut exact zeros, one-shot staging) plus focused regressions for E4/E3/E2 all green; impact-required bounded FULL completed relative to the E5-admission baseline.",
+      "next_experiment_ids": ["SUBJECT-NN-R4"]
+    },
+    {
+      "id": "SUBJECT-NN-R4",
+      "status": "ADMITTED_DESIGN_FROZEN_IMPLEMENTATION_PENDING",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "source_doc": "docs/迭代/v0.210_R4_多证据recall与实体寻址.md",
+      "purpose": "Bounded ordered multi-evidence recall with visited-set semantics, entity-addressed recall opt-in schema, and automatic identity-only ingestion of selected-event provenance into the R2 working set.",
+      "stop_conditions": [
+        "Stop if harness/oracle/observer designates correct memory, entity or relation in any selection path.",
+        "Stop if ordered results exceed a declared bound or are ranked by anything other than existing deterministic similarity then tick then event id.",
+        "Stop if visited-set overflow silently forgets without explicit eviction counting or contaminates across subjects.",
+        "Stop if automatic identity-only ingestion fabricates current facts or rebinds relation provenance.",
+        "Stop if the opt-in addressing schema changes legacy 16D address-key byte semantics while disabled, or if disabled paths of E1-E5 change."
+      ],
+      "support_conditions": [
+        "Bounded ordered results: one query returns <=K strict-prior events (declared constant; deterministic tie-break similarity -> tick -> event_id), each entering RBW0-style multi-coordinate ingress.",
+        "Visited set: repeatable queries exclude already-returned ids within one cognition chain; capacity K*max_microsteps with oldest-evicted explicit counting.",
+        "Entity-addressed recall: opt-in address key accepts an entity reference slot or stable entity id; zero matches yield zero selection without latest-prior fallback.",
+        "Automatic ingestion: selected event provenance enters the working set via record_entity_references/relation APIs identity-only (fact-present stays unset).",
+        "Deterministic mechanism tests cover dual-evidence addressing/consumption, visited exclusion, entity-key hit/zero-hit, permutation/remap/stale controls and disabled legacy byte equivalence; focused regressions over CTX0/RBW0/LRQ0/QE0/QC0/MS0/MR0/IT0 plus impact-required bounded FULL pass."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNR0-A-EXPOSURE",
+        "HYP-SUBNNR0-B-OWNER",
+        "HYP-SUBNNR0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "default-off bounded multi-evidence selection semantics, opt-in entity addressing schema and runtime auto-ingestion call site over the single Shared Recall owner and R2 explicit seams",
+      "mechanism_admission": {
+        "mechanism_kind": "route",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-R3-CANDIDATE-EMISSION-REVIEW"
+        ],
+        "existing_mechanisms_inadequate_reason": "Shared Recall returns exactly one event per activation with single-id exclusion, addresses only via the legacy 16D objective ingress, and selected events never reach the R2 working set automatically; dual-evidence chains (A transfer + A-B) therefore cannot be addressed or consumed."
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R3-CANDIDATE-EMISSION-REVIEW",
+        "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
+        "EVID-PRED-RBW0-DEVELOPMENT",
+        "EVID-PRED-LRQ0-DEVELOPMENT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "next_experiment_ids": [],
+      "interpretation": "R4 admission freezes the contract above; implementation may deliver sub-slices separately under this boundary. Learning effects remain with later slices."
     }
   ]
 }
