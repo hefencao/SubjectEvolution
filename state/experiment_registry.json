@@ -3494,6 +3494,46 @@
       "next_experiment_ids": [],
       "interpretation": "Admission freezes the fixture contract only; implementation and panel re-run are the next engineering units. Formal seeds stay unauthorized until canonical target freeze.",
       "result_summary": "v0.219 fixture delivered inside the stage-b runner as the dedicated G5M block: exposure writes one graph-produced perception event into the arena (token coordinate 19 carries the signed viability fact read from objective input port 0 during the exposure activation); decision episodes receive zero objective inputs and allow exactly one cognition step; the single legacy recall-ingress node drives intent A above +0.30 and intent B below -0.30 through opposite-signed zero-delay edges, so absent selection yields fail-closed silence. Across 77101..77104 (4/4): intact 48/48 episodes completed, credit-cut 48/48 (structural selection needs no binary evidence), memory-cut 0/48 (retention_ticks=1 expires the only evidence before every decision). Independent raw-only assessor reproduces the separation."
+    },
+    {
+      "id": "SUBJECT-NN-E6",
+      "status": "ADMITTED_DESIGN_FROZEN_IMPLEMENTATION_PENDING",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "source_doc": "docs/迭代/v0.220_E6_production_credit_scheduling.md",
+      "purpose": "Wire the qualified E-line credit transport into the production simulation under a fixed objective schedule: default-off viable-candidate execution seam into the existing intent arbitration plus runtime-owned E4 binding/staging at the settlement seam.",
+      "stop_conditions": [
+        "Stop if viable candidate proposals bypass existing mask/arbitration or gain any priority.",
+        "Stop if binding requires anything beyond the frozen binary sign-consistency fact (continuous scores, labels, teacher middleware in production).",
+        "Stop if disabled-state byte equivalence cannot be maintained.",
+        "Stop if storage/checkpoint arrays or a new learning surface are required."
+      ],
+      "support_conditions": [
+        "Part A: exactly one viable emitted candidate enters the ordinary intent stream; paired-disabled behavior byte-identical.",
+        "Part B: every matching settlement binds exactly once with automatic one-shot staging; zero-match/ambiguous only counted; triple cuts exact-zero; no crosstalk across ticks/rows.",
+        "Focused regressions (R3/E2-E5/G3R/R5 loop) stay green; shared-runtime delta completes impact-guard bounded FULL.",
+        "Continuous-simulation development probe reports whether carrier consumption occurs naturally (consumed_units>0) and whether emission structure moves - recording only, no capability promotion."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNR0-B-OWNER",
+        "HYP-SUBNNR0-D-SELECTION",
+        "HYP-SUBNNR0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "default-off production wiring of already-qualified E2/E3/E4/E5 components: viable-candidate proposal seam into existing arbitration and runtime-owned settlement-matched credit scheduling; no new learning surface, parameter owner, reward scalar or storage arrays",
+      "mechanism_admission": {
+        "mechanism_kind": "route",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-R5-STAGE-B-FORMAL"
+        ],
+        "existing_mechanisms_inadequate_reason": "All E-line credit transport to date is study-driven composition; commit_objective_events never joins settlements to emitted candidates and nothing in production calls bind_settlement_to_emission/stage_emission_carriers, so endogenous credit has never acted outside scripted fixtures."
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R5-STAGE-B-FORMAL"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "next_experiment_ids": [],
+      "interpretation": "Admission freezes the two-part contract only. Whether carrier consumption occurs naturally and whether emission structure moves are development measurements after implementation, not promotion claims."
     }
   ]
 }

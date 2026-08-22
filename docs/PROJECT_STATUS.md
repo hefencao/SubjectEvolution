@@ -87,11 +87,10 @@ R1 关闭 carrier/order 子项，R2 关闭 current partner fact 与 bounded neut
 
 ## 4. 下一合法动作
 
-**stage-b 已关闭（`DEC-SUBJECT-NN-R5-STAGE-B-FORMAL`：formal G6 4/4 fresh seeds 全门支持）**。当前开放问题按序：
+**stage-b 已关闭（`DEC-SUBJECT-NN-R5-STAGE-B-FORMAL`：formal G6 4/4 fresh seeds 全门支持）；CAP 条目已入册；emission-learning 学习策略已准入（v0.220）**。当前开放问题按序：
 
-1. **emission-learning 学习策略准入**：E 线载体与 stage-b 面板均已就位，"何时/如何给分"的学习策略（真实 trajectory 上的评分策略）需独立准入提案；
-2. **stage 结论已入册**：`CAP-SUBJECT-NN-R5-STAGE-B-DEEP-CHAIN-COMPRESSION`（fixture-scoped，formal 4/4 fresh seeds）已入 capability registry，含 reversal 恢复与 recall 依赖边界；
-3. `SUBSTRATE-01` 保持关闭；`TOPO-T0` 继续 hard-blocked。
+1. **E6 实现**（`DEC-SUBJECT-NN-E6-PRODUCTION-CREDIT-ADMISSION`）：Part A viable-candidate 执行 seam + Part B runtime-owned 结算匹配信用调度（default-off，二元事实边界不变）；实现后做连续仿真 development 探针；
+2. `SUBSTRATE-01` 保持关闭；`TOPO-T0` 继续 hard-blocked。
 
 ## 5. 当前可复用能力与冻结边界
 
@@ -138,8 +137,11 @@ SubjectEvolution
 │   ├── [ADMITTED] SUBJECT-NN-G5M recall-content fixture（v0.219：可行身份一次性入 arena、单步预算、memory-cut 方向确定性化）
 │   ├── [DONE] G5M fixture 实现 + 面板完成：intact/credit-cut 48/48 完成、memory-cut 0/48；G1–G5 全门 4/4 seeds 支持
 │   └── [STAGE CLOSED ✅] target freeze（sha256 2dcd2901…）+ formal G6：fresh seeds 77201..77204 全门 4/4 支持（runner + 独立 assessor 一致）；raw records 入 studies/formal/
-│   ├── [HOLD] PRED-OA0 objective assessor preregistration
-│   └── [BLOCKED] TOPO-T0
+├── [EVOLVE-SUBJECT] E-line 后续
+│   ├── [DONE] CAP 入册：CAP-SUBJECT-NN-R5-STAGE-B-DEEP-CHAIN-COMPRESSION（fixture-scoped 边界）
+│   └── [ADMITTED] SUBJECT-NN-E6 production credit scheduling（v0.220：Part A 可行候选执行 seam + Part B runtime-owned 结算匹配信用调度；实现待做）
+├── [HOLD] PRED-OA0 objective assessor preregistration
+└── [BLOCKED] TOPO-T0
 ├── [ENGINEERING] state-first governance / bounded FULL impact guard retained
 │   ├── [DONE] t1 integrity checksum 与 project_version 解耦并刷新 pin（v0.202.0；canonical 载荷剔除版本字段，pin 不再随升版失效）
 │   ├── [DONE] cognition 观测性守卫（v0.203.0）：working-set 歧义遥测聚合、microstep 每 tick 激活成本汇总、`scripts/check_cognition_budget.py` ingress/token 静态预算报告

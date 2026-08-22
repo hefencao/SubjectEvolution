@@ -1812,6 +1812,16 @@
       ],
       "source_doc": "docs/迭代/v0.214_R5_stage_b_压缩资格面板.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E6-PRODUCTION-CREDIT-ADMISSION",
+      "status": "ADMITTED_BOUNDARY_ACTIVE",
+      "decision": "Admit the SUBJECT-NN-E6 slice under docs/迭代/v0.220_E6_production_credit_scheduling.md: Part A adds a default-off seam where a single viable graph-emitted candidate per activation enters the ordinary intent stream as a proposal under existing mask/sampling/arbitration authority; Part B adds runtime-owned settlement-matched execution of the existing E4 binding plus one-shot E3 staging under a fixed objective schedule (one bind per matching settlement, zero-match/ambiguous counted not written, no thresholds/rates/reward). Training signal remains the frozen binary sign-consistency fact; unexecuted emissions stay unscored; disabled paths byte-identical; no storage/checkpoint/new-learning-surface; TOPO-T0 stays hard-blocked. Whether consumption occurs naturally and whether emission structure moves are post-implementation development measurements without promotion claims.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R5-STAGE-B-FORMAL"
+      ],
+      "source_doc": "docs/迭代/v0.220_E6_production_credit_scheduling.md",
+      "next_experiment_ids": []
     }
   ]
 }
