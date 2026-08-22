@@ -120,6 +120,8 @@ bootstrap 只用于让通用架构可执行和可审计。任何 fixed mean、si
 
 runtime/config 允许声明的每一维容量都必须被执行路径真实读写；若声明维度暂不执行，必须先移出 birth mutation 与 checkpoint 语义承诺，不得保留"基因可变但表型不可见"的中性漂移面。已知违例与处置见 `SCIENTIFIC_ISSUES.md` 的 `SUBSTRATE-01`。
 
+历史遗留的声明维度（如 stage1/stage3c5 的 `node_state_width>1`）已进入冻结研究身份与 checkpoint payload，按冻结字节兼容原则保留原样；此类维度不得被任何 birth mutation 或选择压力触及。新引入的 schema/config 面不得再暴露未执行容量；为既有维度补齐真实执行的，必须作为独立切片走 §1.0.2 准入。
+
 ### 4.6 Legacy 认知路径的退役判据
 
 legacy QE0/QC0/MS0/MR0/IT0 路径在 ordered carrier 达到以下条件前不得删除：ordered schema 已覆盖其全部生产用途、无 frozen result 依赖其 byte 语义、且退役经独立 `[ENGINEERING]` 切片验证。退役判据一旦写下，兼容义务只减不增；禁止以"暂时并行"为名无限期扩双栈。

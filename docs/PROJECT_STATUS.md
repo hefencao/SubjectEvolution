@@ -90,7 +90,7 @@ R3 组件已交付（v0.204.0，`DEC-SUBJECT-NN-R3-CANDIDATE-RESIDUAL-COMPONENT`
 2. **R4 multi-evidence recall / visited set** 与 automatic recall→working-set ingestion：entity/relation 身份接入 ThoughtEvent 寻址一并设计；
 3. **R5 trajectory credit / 深链压缩**：完整链可执行后进行，formal 前置 fixture 迁移性与功效预检；
 4. 热路径向量化 + `normalized()` 缓存（shared runtime 工程单元，需 FULL）；
-5. `SUBSTRATE-01` node_state_width 二选一处置。
+5. `SUBSTRATE-01` 已关闭：`node_state_width>1` 属冻结遗留声明容量（stage1/stage3c5 身份），非可遗传变异；多坐标执行留待独立准入切片（GOVERNANCE §4.5 legacy-pin 规则）。
 
 ## 5. 当前可复用能力与冻结边界
 
@@ -122,6 +122,7 @@ SubjectEvolution
 │   ├── [DONE] t1 integrity checksum 与 project_version 解耦并刷新 pin（v0.202.0；canonical 载荷剔除版本字段，pin 不再随升版失效）
 │   ├── [DONE] cognition 观测性守卫（v0.203.0）：working-set 歧义遥测聚合、microstep 每 tick 激活成本汇总、`scripts/check_cognition_budget.py` ingress/token 静态预算报告
 │   ├── [DONE] v0.205.0 working-set 热路径向量化：normalized()/neural_input_values 视图内 memoization、bind_operation_references 2D 化、refresh slot 扫描掩码化（插入循环语义逐字节不变）
+│   └── [DONE] SUBSTRATE-01 关闭：node_state_width>1 为冻结遗留声明容量（非可遗传变异），GOVERNANCE §4.5 增补 legacy-pin 规则；多坐标执行留待独立准入切片
 └── [DOC-GOV] machine registry owns active/next；Markdown owner 不复制历史台账
     └── [DONE] 入口文档稳定化与治理清单入册：README 去版本化并改为使命/成果索引，PROJECT_GOVERNANCE 新增声明容量、legacy 退役判据、冻结校验和易变元数据与入口稳定规则，SCIENTIFIC_ISSUES 登记 TOPO-T0 解锁判据与 SUBSTRATE-01 并补 ENV-01/SG-10，ThoughtEvent 合同同步 recall 底座表述
 ```

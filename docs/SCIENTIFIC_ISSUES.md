@@ -20,7 +20,6 @@
 | ENV-01 | 环境多元性是否足以支撑更一般主体能力 | 已有 multi-axis object/process/niche/custody substrate，正式多元资格仍 parked；PSR-01 曾因 substrate 符号类完全冗余中止，说明 fixture 可辨识性可退化 | 先推进主体 cognition；不得按 alive、谱系比例或单资源库存闭环调环境。R5 级 formal 前置：跨 fixture 家族迁移性诊断；符号类/结构冗余静态检查并入 fixture-health gate |
 | LANG-01 | signal/communication 何时可称语言或认知 token | transport 与部分 communication substrate 已有，跨情境组合、指称与未见组合未资格 | 必须有符号置换、未见组合、因果使用与成本控制；不得把固定路标码叫词义 |
 | TOPO-T0 | 固定拓扑在何种观察下可解锁结构变异审查 | 所有 lifetime 学习目前限于固定拓扑参数级；cognition gap 本身不构成新增 topology owner 的理由 | 解锁判据（预先冻结）：固定拓扑下出现可复现的"参数学习不足以关闭的 cognition gap"，且 A/B/D/E 解释已逐项排除；此时才准入独立 mechanism-admission review。继续禁止以扩 audit、selector 或阈值代偿 |
-| SUBSTRATE-01 | 声明容量与执行容量不一致如何处置（`node_state_width`） | `node_state_width` 是全局 config 维度（非个体可遗传变异），storage 分配 `(e,n,d≤64)` 而 execution 只读写 coordinate 0；声明容量对表型无影响，违反 PROJECT_GOVERNANCE §4.5 声明=执行原则 | 二选一：R 线需要多坐标 recurrent state 时实现真实读写；否则收紧 config 校验为 `==1`。不得长期保留"声明可选但执行无效"的配置面 |
 | SUBJECT-NN-R3-COMPONENT | 图何时能**自己形成并学习发射** candidate operation（而非 caller/study 构造） | v0.204.0 组件已支持：candidate ABI、objective residual 评估与 gated ingress 通过 mechanism tests 与 bounded FULL 55/55；候选目前由 caller/study 显式构造，图尚未学会在 ordinal 序列中自发产生 candidate emission（C 类 value/relevance 学习开放） | 在 R4/R5 前评估是否需要独立 emission-learning 切片；禁止 harness/oracle 代答 candidate 形成；residual 仍不得成为 value |
 
 ## 3. X/Y→A→B 当前识别问题
