@@ -111,6 +111,88 @@ def test_auto_ingest_writes_identity_only_reference() -> None:
     assert not bool(owner.entity_fact_present[0].any())
 
 
+def test_auto_ingest_consumes_explicit_relation_sidecar_without_inference() -> None:
+    runtime, rows = _runtime_with_working_set_and_flag(flag=True)
+    arena = _arena()
+    _commit(arena, 0, tick=2, event_id=100, entity_id=11, subject_id=101)
+    arena.tag_event_relations(
+        0,
+        100,
+        relation_event_ids=[9001],
+        relation_event_ticks=[2],
+        source_entity_ids=[11],
+        target_entity_ids=[12],
+        source_subject_ids=[101],
+        target_subject_ids=[102],
+    )
+    runtime.thought_event_arena = arena
+    selection = SimpleNamespace(
+        selected=np.asarray([True], dtype=bool),
+        event_ids=np.asarray([100], dtype=np.uint64),
+    )
+    written = ingest_selected_event_tags(
+        runtime,
+        rows=rows,
+        selection=selection,
+        alive=np.asarray([True, True, True]),
+        world_entity_ids=np.asarray([11, 12, 13], dtype=np.uint64),
+        world_subject_ids=np.asarray([101, 102, 103], dtype=np.uint64),
+        tick=5,
+    )
+    assert written == 1
+    owner = runtime.entity_relation_working_set_owner
+    assert owner is not None
+    target_slot = int(np.flatnonzero(owner.entity_id[0] == np.uint64(12))[0])
+    assert not bool(owner.entity_fact_present[0, target_slot])
+    assert owner.relation_event_id[0, 0] == np.uint64(9001)
+    assert owner.entity_id[0, int(owner.relation_source_slot[0, 0])] == np.uint64(11)
+    assert owner.entity_id[0, int(owner.relation_target_slot[0, 0])] == np.uint64(12)
+
+
+def test_relation_endpoint_lifecycle_fails_closed_for_dead_or_remapped_subject() -> None:
+    for alive, world_subject_ids in (
+        (
+            np.asarray([True, False, True]),
+            np.asarray([101, 102, 103], dtype=np.uint64),
+        ),
+        (
+            np.asarray([True, True, True]),
+            np.asarray([101, 999, 103], dtype=np.uint64),
+        ),
+    ):
+        runtime, rows = _runtime_with_working_set_and_flag(flag=True)
+        arena = _arena()
+        _commit(arena, 0, tick=2, event_id=100, entity_id=11, subject_id=101)
+        arena.tag_event_relations(
+            0,
+            100,
+            relation_event_ids=[9001],
+            relation_event_ticks=[2],
+            source_entity_ids=[11],
+            target_entity_ids=[12],
+            source_subject_ids=[101],
+            target_subject_ids=[102],
+        )
+        runtime.thought_event_arena = arena
+        written = ingest_selected_event_tags(
+            runtime,
+            rows=rows,
+            selection=SimpleNamespace(
+                selected=np.asarray([True], dtype=bool),
+                event_ids=np.asarray([100], dtype=np.uint64),
+            ),
+            alive=alive,
+            world_entity_ids=np.asarray([11, 12, 13], dtype=np.uint64),
+            world_subject_ids=world_subject_ids,
+            tick=5,
+        )
+        assert written == 0
+        owner = runtime.entity_relation_working_set_owner
+        assert owner is not None
+        assert not bool(owner.relation_event_id[0].any())
+        assert owner.entity_id[0, 1:].tolist() == [0, 0, 0]
+
+
 def test_disabled_flag_is_noop() -> None:
     runtime, rows = _runtime_with_working_set_and_flag(flag=False)
     arena = _arena()
@@ -213,6 +295,20 @@ def test_objective_target_provenance_becomes_recall_identity_sidecar() -> None:
     slot = arena.event_slot(0, 901)
     assert slot is not None
     assert arena.event_entity_tags[0, slot, 0] == 12
+    (
+        relation_ids,
+        relation_ticks,
+        sources,
+        targets,
+        source_subjects,
+        target_subjects,
+    ) = arena.event_relation_provenance(0, 901)
+    assert relation_ids[0] == np.uint64(901)
+    assert relation_ticks[0] == 1
+    assert sources[0] == np.uint64(11)
+    assert targets[0] == np.uint64(12)
+    assert source_subjects[0] == np.uint64(101)
+    assert target_subjects[0] == np.uint64(102)
 
 
 def test_recycled_event_slot_cannot_retain_old_entity_tags() -> None:

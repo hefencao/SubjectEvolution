@@ -2742,6 +2742,30 @@
         "docs/CHANGELOG.md"
       ],
       "claim_boundary": "Evidence-integrity component only: no Goal persistence, relation inference, candidate comparison, request/contest/transfer operator, priority/stop owner, natural X/Y→A→B, solver, value, planning, learning-compression, selection or topology claim. Existing narrow R3/E2/E3/E4/E5/R5 and v0.224 paths remain default-off fallback/control."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-R4-RELATION-PROVENANCE-COMPONENT",
+      "experiment_id": "SUBJECT-NN-R4",
+      "class": "ENGINEERING_COMPONENT",
+      "status": "SUPPORTED_P0_EXPLICIT_RELATION_CONSUMER_DEFAULT_OFF",
+      "summary": "v0.227.0 closes the selected-event explicit relation provenance consumer boundary. ObjectiveEvent source/target/event identities plus endpoint subject identities are stored in a bounded ThoughtEvent sidecar; selected events resolve by exact (row,event_id), endpoints are first checked against the live entity→subject map and entered through the existing identity-only owner, then the explicit relation is recorded. Missing, future, dead/remapped and rebind cases fail closed; tags are never treated as relation inference.",
+      "artifacts": [
+        "src/se/subject_vm/thought_event.py",
+        "src/se/subject_vm/runtime.py",
+        "src/se/runtime/subject_vm_activation.py",
+        "src/se/subject_vm/__init__.py",
+        "tests/test_subject_vm_r4_multi_evidence.py",
+        "tests/test_subject_vm_r4_subslice2.py",
+        "docs/迭代/v0.227_R4_selected_relation_provenance_consumer治理.md",
+        "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
+        "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
+        "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
+        "docs/alignment/PROCESS_CREDIT_TEACHER_ALIGNMENT.md",
+        "docs/SCIENTIFIC_ISSUES.md",
+        "docs/PROJECT_STATUS.md",
+        "docs/CHANGELOG.md"
+      ],
+      "claim_boundary": "Explicit identity/provenance consumer component only: no relation inference or relation meaning, current fact/energy fabrication, candidate comparison/ranking, Goal/residual persistence, request/contest/transfer/reproduction operator, natural X/Y→A→B, solver/planning/value/Q or topology claim. Existing narrow R3/E2/E3/E4/E5/R5 and v0.224 paths remain default-off fallback/control."
     }
   ]
 }

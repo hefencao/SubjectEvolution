@@ -1968,6 +1968,19 @@
       "next_experiment_ids": [
         "SUBJECT-NN-WORLD-INTENT"
       ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-R4-RELATION-PROVENANCE-COMPONENT",
+      "status": "P0_COMPONENT_SUPPORTED_DEFAULT_OFF",
+      "decision": "Accept v0.227.0 as a bounded default-off R4 explicit relation-provenance consumer. ObjectiveEvent source/target/event and endpoint-subject provenance is retained in a bounded ThoughtEvent sidecar; selected events resolve by exact (row,event_id), live endpoint identities pass through the existing identity-only entity owner, and only explicit relation records enter the relation working set. Missing, future, dead/remapped endpoints (including entity-ID reuse by another subject) and relation rebind attempts fail closed. This does not infer relations from tag co-occurrence, add relation meaning, compare candidates, persist Goal/residual, or provide request/contest/transfer/reproduction operators, natural X/Y→A→B, solver, value, planning or topology. Preserve existing R3/E2/E3/E4/E5/R5 and v0.224 narrow implementations as default-off fallback/control.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R4-SELECTED-PROVENANCE-COMPONENT",
+        "EVID-SUBJECT-NN-R4-RELATION-PROVENANCE-COMPONENT"
+      ],
+      "source_doc": "docs/迭代/v0.227_R4_selected_relation_provenance_consumer治理.md",
+      "next_experiment_ids": [
+        "SUBJECT-NN-WORLD-INTENT"
+      ]
     }
   ]
 }

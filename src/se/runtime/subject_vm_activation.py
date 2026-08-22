@@ -688,10 +688,11 @@ def ingest_selected_event_tags(
 
     The selected event id is the only lookup key.  In particular, this must
     not use ``latest_slot``: a query may select an older event while a newer
-    event is retained in the same arena row.  Every tagged identity is passed
-    through the existing lifecycle-checked explicit seam and remains
-    identity-only; no current energy/fact bit or relation endpoint is
-    fabricated.  The return value counts identity references written.
+    event is retained in the same arena row.  Every tagged identity and
+    explicitly stored relation endpoint is passed through the existing
+    lifecycle-checked seams and remains identity-only; no current energy/fact
+    bit or relation endpoint is inferred.  The return value counts provenance
+    references written.
     """
 
     recall_cfg = runtime.cfg.thought_event.recall if getattr(runtime.cfg, "thought_event", None) else None
@@ -709,8 +710,17 @@ def ingest_selected_event_tags(
     if arena is None:
         return 0
     written = 0
-    live_entity_ids = np.asarray(world_entity_ids, dtype=np.uint64)
-    live_subject_ids = np.asarray(world_subject_ids, dtype=np.uint64)
+    world_entity_ids = np.asarray(world_entity_ids, dtype=np.uint64)
+    world_subject_ids = np.asarray(world_subject_ids, dtype=np.uint64)
+    alive_mask = np.asarray(alive, dtype=bool)
+    if (
+        world_entity_ids.ndim != 1
+        or world_subject_ids.shape != world_entity_ids.shape
+        or alive_mask.shape != world_entity_ids.shape
+    ):
+        raise ValueError("selected event provenance world identities must align")
+    live_entity_ids = world_entity_ids[alive_mask]
+    live_subject_ids = world_subject_ids[alive_mask]
     for index, row in enumerate(selected_rows.tolist()):
         if not bool(selected[index]):
             continue
@@ -732,9 +742,93 @@ def ingest_selected_event_tags(
                 entity_ids=np.asarray([value], dtype=np.uint64),
                 subject_ids=np.asarray([subject[0]], dtype=np.uint64),
                 present=np.asarray([True], dtype=bool),
-                alive=np.asarray(alive, dtype=bool),
-                world_entity_ids=live_entity_ids,
-                world_subject_ids=live_subject_ids,
+                alive=alive_mask,
+                world_entity_ids=world_entity_ids,
+                world_subject_ids=world_subject_ids,
+                tick=int(tick),
+            )
+            written += 1
+        relation_reader = getattr(arena, "event_relation_provenance", None)
+        if relation_reader is None:
+            continue
+        relation_provenance = relation_reader(int(row), event_id)
+        if len(relation_provenance) == 4:
+            # Pre-v0.227 arenas can be supplied by an older in-memory owner;
+            # without endpoint subject provenance we cannot prove remap safety.
+            relation_ids, relation_ticks, relation_sources, relation_targets = (
+                relation_provenance
+            )
+            relation_source_subjects = np.zeros_like(np.asarray(relation_sources, dtype=np.uint64))
+            relation_target_subjects = np.zeros_like(np.asarray(relation_targets, dtype=np.uint64))
+        elif len(relation_provenance) == 6:
+            (
+                relation_ids,
+                relation_ticks,
+                relation_sources,
+                relation_targets,
+                relation_source_subjects,
+                relation_target_subjects,
+            ) = relation_provenance
+        else:
+            raise ValueError("selected event relation provenance arity mismatch")
+        relation_ids = np.asarray(relation_ids, dtype=np.uint64)
+        relation_ticks = np.asarray(relation_ticks, dtype=np.int64)
+        relation_sources = np.asarray(relation_sources, dtype=np.uint64)
+        relation_targets = np.asarray(relation_targets, dtype=np.uint64)
+        relation_source_subjects = np.asarray(relation_source_subjects, dtype=np.uint64)
+        relation_target_subjects = np.asarray(relation_target_subjects, dtype=np.uint64)
+        if not (
+            relation_ids.shape
+            == relation_ticks.shape
+            == relation_sources.shape
+            == relation_targets.shape
+            == relation_source_subjects.shape
+            == relation_target_subjects.shape
+        ):
+            raise ValueError("selected event relation provenance shape mismatch")
+        relation_present = relation_ids != 0
+        for relation_index in np.flatnonzero(relation_present).tolist():
+            relation_id = int(relation_ids[relation_index])
+            relation_tick = int(relation_ticks[relation_index])
+            source_id = int(relation_sources[relation_index])
+            target_id = int(relation_targets[relation_index])
+            source_subject_id = int(relation_source_subjects[relation_index])
+            target_subject_id = int(relation_target_subjects[relation_index])
+            source_subject = live_subject_ids[live_entity_ids == np.uint64(source_id)]
+            target_subject = live_subject_ids[live_entity_ids == np.uint64(target_id)]
+            # Dead, remapped or missing endpoints are deliberately ignored.
+            # The owner remains fail-closed and does not reconstruct them from
+            # the selected row or from co-occurring entity tags.
+            if (
+                source_subject_id == 0
+                or target_subject_id == 0
+                or source_subject.size != 1
+                or target_subject.size != 1
+                or int(source_subject[0]) != source_subject_id
+                or int(target_subject[0]) != target_subject_id
+            ):
+                continue
+            for endpoint_id, endpoint_subject in (
+                (source_id, int(source_subject[0])),
+                (target_id, int(target_subject[0])),
+            ):
+                owner.record_entity_references(
+                    rows=np.asarray([row], dtype=np.int32),
+                    entity_ids=np.asarray([endpoint_id], dtype=np.uint64),
+                    subject_ids=np.asarray([endpoint_subject], dtype=np.uint64),
+                    present=np.asarray([True], dtype=bool),
+                    alive=alive_mask,
+                    world_entity_ids=world_entity_ids,
+                    world_subject_ids=world_subject_ids,
+                    tick=int(tick),
+                )
+            owner.record_relation_references(
+                rows=np.asarray([row], dtype=np.int32),
+                event_ids=np.asarray([relation_id], dtype=np.uint64),
+                event_ticks=np.asarray([relation_tick], dtype=np.int64),
+                source_entity_ids=np.asarray([source_id], dtype=np.uint64),
+                target_entity_ids=np.asarray([target_id], dtype=np.uint64),
+                present=np.asarray([True], dtype=bool),
                 tick=int(tick),
             )
             written += 1

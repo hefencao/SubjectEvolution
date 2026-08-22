@@ -8,7 +8,11 @@ from __future__ import annotations
 import numpy as np
 import pytest
 
-from se.subject_vm import SubjectVMRecallVisitedSet, THOUGHT_EVENT_ENTITY_TAG_CAPACITY
+from se.subject_vm import (
+    SubjectVMRecallVisitedSet,
+    THOUGHT_EVENT_ENTITY_TAG_CAPACITY,
+    THOUGHT_EVENT_RELATION_TAG_CAPACITY,
+)
 from se.subject_vm.thought_event import SubjectVMThoughtEventArena
 
 
@@ -146,6 +150,81 @@ def test_tag_capacity_and_retained_requirement() -> None:
         arena.tag_event_entities(0, 404, [201])
 
 
+def test_explicit_relation_sidecar_is_exact_event_bound_and_roundtrips() -> None:
+    arena = _arena()
+    _commit(arena, 0, tick=2, event_id=100, entity_id=11, subject_id=101)
+    arena.tag_event_relations(
+        0,
+        100,
+        relation_event_ids=[9001],
+        relation_event_ticks=[2],
+        source_entity_ids=[11],
+        target_entity_ids=[201],
+        source_subject_ids=[101],
+        target_subject_ids=[20101],
+    )
+    (
+        relation_ids,
+        relation_ticks,
+        sources,
+        targets,
+        source_subjects,
+        target_subjects,
+    ) = arena.event_relation_provenance(0, 100)
+    assert relation_ids.tolist() == [9001, 0, 0, 0]
+    assert relation_ticks.tolist() == [2, -1, -1, -1]
+    assert sources.tolist() == [11, 0, 0, 0]
+    assert targets.tolist() == [201, 0, 0, 0]
+    assert source_subjects.tolist() == [101, 0, 0, 0]
+    assert target_subjects.tolist() == [20101, 0, 0, 0]
+    with pytest.raises(ValueError, match="cannot be rebound"):
+        arena.tag_event_relations(
+            0,
+            100,
+            relation_event_ids=[9001],
+            relation_event_ticks=[2],
+            source_entity_ids=[11],
+            target_entity_ids=[202],
+            source_subject_ids=[101],
+            target_subject_ids=[20201],
+        )
+    restored = SubjectVMThoughtEventArena.from_snapshot(
+        arena.cfg, arena.entity_capacity, arena.snapshot_state()
+    )
+    np.testing.assert_array_equal(restored.event_relation_ids, arena.event_relation_ids)
+    np.testing.assert_array_equal(
+        restored.event_relation_source_subject_ids,
+        arena.event_relation_source_subject_ids,
+    )
+
+
+def test_relation_sidecar_capacity_and_future_ticks_fail_closed() -> None:
+    arena = _arena()
+    _commit(arena, 0, tick=2, event_id=100, entity_id=11, subject_id=101)
+    with pytest.raises(ValueError, match="bounded"):
+        arena.tag_event_relations(
+            0,
+            100,
+            relation_event_ids=list(range(1, THOUGHT_EVENT_RELATION_TAG_CAPACITY + 2)),
+            relation_event_ticks=[2] * (THOUGHT_EVENT_RELATION_TAG_CAPACITY + 1),
+            source_entity_ids=[11] * (THOUGHT_EVENT_RELATION_TAG_CAPACITY + 1),
+            target_entity_ids=[201] * (THOUGHT_EVENT_RELATION_TAG_CAPACITY + 1),
+            source_subject_ids=[101] * (THOUGHT_EVENT_RELATION_TAG_CAPACITY + 1),
+            target_subject_ids=[20101] * (THOUGHT_EVENT_RELATION_TAG_CAPACITY + 1),
+        )
+    with pytest.raises(ValueError, match="future"):
+        arena.tag_event_relations(
+            0,
+            100,
+            relation_event_ids=[9002],
+            relation_event_ticks=[3],
+            source_entity_ids=[11],
+            target_entity_ids=[201],
+            source_subject_ids=[101],
+            target_subject_ids=[20101],
+        )
+
+
 def test_legacy_snapshot_without_tags_restores_with_zeros() -> None:
     arena = _arena()
     _commit(arena, 0, tick=2, event_id=100, entity_id=11, subject_id=101)
@@ -157,6 +236,26 @@ def test_legacy_snapshot_without_tags_restores_with_zeros() -> None:
     )
     assert restored.event_entity_tags.shape == arena.event_entity_tags.shape
     assert int(restored.event_entity_tags.sum()) == 0
+
+
+def test_pre_relation_snapshot_restores_empty_relation_sidecar() -> None:
+    arena = _arena()
+    _commit(arena, 0, tick=2, event_id=100, entity_id=11, subject_id=101)
+    payload = arena.snapshot_state()
+    payload["schema"] = "se-subject-vm-thought-event-arena-t1-v3"
+    for name in (
+        "event_relation_ids",
+        "event_relation_ticks",
+        "event_relation_source_ids",
+        "event_relation_target_ids",
+        "event_relation_source_subject_ids",
+        "event_relation_target_subject_ids",
+    ):
+        payload["arrays"].pop(name)
+    restored = SubjectVMThoughtEventArena.from_snapshot(
+        arena.cfg, arena.entity_capacity, payload
+    )
+    assert not np.any(restored.event_relation_ids)
 
 
 def test_entity_tag_capacity_constant_exported() -> None:

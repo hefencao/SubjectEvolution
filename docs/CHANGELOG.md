@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.227.0 — R4 selected relation provenance consumer
+
+- selected ObjectiveEvent source/target/event plus endpoint-subject provenance is retained in a bounded ThoughtEvent relation sidecar and resolved only through exact `(row,event_id)` lookup.
+- selected relation endpoints first pass the existing identity-only working-set owner; missing, future, dead/remapped (including entity-ID reuse by another subject) and relation-rebind cases fail closed, and entity-tag co-occurrence never infers a relation.
+- focused R4 regressions cover sidecar lifecycle, checkpoint compatibility, capacity/future-tick validation, exact consumer binding and neutral fact-presence invariants.
+- This is a default-off identity/provenance component only. Existing R3/E2/E3/E4/E5/R5 and v0.224 SHARE/pre-mask implementations remain fallback/control; no relation inference, candidate comparison, Goal, solver, value, planning or natural `X/Y→A→B` claim is added.
+
 ## v0.226.0 — natural trajectory recording-only observation + active-row provenance repair
 
 - 新增 study-local、角色中立的有限随机 Subject Graph substrate 观察器；记录 candidate、stable target provenance、pre-mask residual、普通结算、recall/provenance ingestion 与 ObjectiveEvent，不向 runtime 注入 Goal、正确 target、priority、stop、reward 或 solver。

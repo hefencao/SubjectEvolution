@@ -2750,17 +2750,18 @@
       "id": "MECH-SUBJECT-NN-R4-SELECTED-PROVENANCE-CONSUMPTION",
       "status": "COMPONENT_SUPPORTED_DEFAULT_OFF",
       "mechanism_kind": "route",
-      "statement": "Extend the existing R4 selected-event ingestion seam with exact event-identity lookup, complete bounded entity-tag consumption, neutral ObjectiveEvent target sidecars and arena tag lifecycle clearing, without adding relation semantics or a second memory owner.",
+      "statement": "Extend the existing R4 selected-event ingestion seam with exact event-identity lookup, complete bounded entity-tag consumption, neutral ObjectiveEvent target sidecars, explicit relation provenance sidecars and arena tag lifecycle clearing, without adding relation semantics or a second memory owner.",
       "unexplained_observation_evidence_ids": [
         "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
         "EVID-SUBJECT-NN-R4-SELECTED-PROVENANCE-COMPONENT"
       ],
-      "existing_mechanisms_inadequate_reason": "The prior R4 call site resolved selected rows through latest_slot and wrote only one tag, while ObjectiveEvent target provenance stopped at the event/trace boundary; slot reuse could therefore select the wrong identity or leak stale tags. No existing owner provided an exact selected-event-to-working-set identity route.",
+      "existing_mechanisms_inadequate_reason": "The prior R4 call site resolved selected rows through latest_slot and wrote only one tag, while ObjectiveEvent target and relation provenance stopped at the event/trace boundary; slot reuse could therefore select the wrong identity or leak stale tags. No existing owner provided an exact selected-event-to-working-set identity/relation route.",
       "next_experiment_id": null,
       "evidence_ids": [
-        "EVID-SUBJECT-NN-R4-SELECTED-PROVENANCE-COMPONENT"
+        "EVID-SUBJECT-NN-R4-SELECTED-PROVENANCE-COMPONENT",
+        "EVID-SUBJECT-NN-R4-RELATION-PROVENANCE-COMPONENT"
       ],
-      "note": "Default-off lifecycle/provenance route only. It preserves identity as a sidecar, does not set current fact/energy, infer relation endpoints, rank candidates, or produce X/Y→A→B. Existing narrow R3/E2/E3/E4/E5/R5 and v0.224 paths remain fallback/control."
+      "note": "Default-off lifecycle/provenance route only. It consumes explicit relation endpoints as identity sidecars but does not infer relation endpoints or semantics, set current fact/energy, rank candidates, or produce X/Y→A→B. Existing narrow R3/E2/E3/E4/E5/R5 and v0.224 paths remain fallback/control."
     }
   ],
   "mechanism_admission_rule": {

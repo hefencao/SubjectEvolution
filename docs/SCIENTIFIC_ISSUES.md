@@ -9,11 +9,11 @@
 | ID | 当前问题 | 已知边界 | 下一合法动作 |
 |---|---|---|---|
 | SUBJECT-NN-01 | persistent Goal 如何在 candidate infeasible 后保留，并与 feasibility/prediction residual 并存 | policy mask 仍拥有最终 Action 权；v0.224 default-off pre-mask route 能回流普通 supply/demand residual，但没有 Goal owner，也不把 residual 变成 utility | 保留 residual 为 one-shot Objective-Fact；继续补 Goal/candidate/evidence 的并存 owner 审查，不用 mask bypass、selector 或 fixed energy value 代偿 |
-| SUBJECT-NN-02 | 图怎样在 A/B 等实体与 A—B relation 间形成可学习的地址与候选 | R2 已实现 bounded neutral entity/relation slot、partner fact ingress 与 exact-one graph reference binding；v0.225 已让 selected event 的 explicit identity provenance 通过 exact `(row,event_id)` lookup 自动写入 working set，并清理 recycled/stale tags；relation endpoint 仍不能由 tags 共现推断，通用 Action operator 仍不存在 | 保持 selected ingestion 为 default-off identity-only route；继续补 explicit relation provenance 的通用消费与 request/contest/transfer operator；permutation/remap/stale 作为可选诊断保留，不把 X/Y→A→B 变成生成门 |
+| SUBJECT-NN-02 | 图怎样在 A/B 等实体与 A—B relation 间形成可学习的地址与候选 | R2 已实现 bounded neutral entity/relation slot、partner fact ingress 与 exact-one graph reference binding；v0.225 已让 selected event 的 explicit identity provenance 通过 exact `(row,event_id)` lookup 自动写入 working set，并清理 recycled/stale tags；v0.227 又补齐显式 relation sidecar 的 exact consumer；relation endpoint 仍不能由 tags 共现推断，通用 Action operator 仍不存在 | 保持 selected relation ingestion 为 default-off identity-only route；继续审查 request/contest/transfer operator 与 candidate comparison；permutation/remap/stale 作为可选诊断保留，不把 X/Y→A→B 变成生成门 |
 | SUBJECT-NN-03 | 多个持续 cognition item 的优先顺序与 route 怎样表达 | R1 已实现 graph-emission ordinal/fixed budget，R2 让 operation 可引用结构 slot；首个 consumer 仍固定为 Shared Recall，一次 activation 多输出/多 consumer route 尚未实现 | 保持 emission order 为唯一顺序；R3 补 candidate consumer route，不加 priority scalar/argmax/semantic stop |
 | SUBJECT-NN-04 | prediction 怎样比较 `candidate(A)` 与 `candidate(B)` | R3/E2 窄 projection 与 v0.224 signed SHARE control 只提供 fixture/control 级 feasibility/residual/world settlement；transport 保留 stable target、bounded arguments 与 ordinal，但不提供 candidate comparison、target-specific selector 或 operator 语义 | 维持窄 projection 与 resource exchange 作为 fallback/control；继续让普通 policy 保持 mask/arbitration 权威，等待自然多候选轨迹后再审查比较与学习，不预装 A/B |
 | SUBJECT-NN-05 | 完整深链怎样经训练压缩成浅映射 | existing plasticity/PC0 transport可复用，但 production 没有 multi-operation trajectory learning contract；R5 仅是窄 fixture | 若自然出现可比较的深链，再用 cognition-depth、credit/memory cuts、relation permutation、availability reversal 与 held transfer 做可选诊断；不得为取得现象预装 shortcut |
-| SUBJECT-NN-06 | 在有限、相对混沌且不预装角色的 graph substrate 中，实体寻址候选、普通结算反馈与多步换 target 是否会自然出现 | v0.226 recording-only panel 已固定随机 graph 规则并保留命中/未命中；自然 candidate/address 暴露不等于 Goal、solver、value 或 `X/Y→A→B` 能力，relation consumer 与通用 request/contest/transfer operator 仍缺 | 继续使用固定 seed/固定 tick 的 recording-only 观察；先按 A/B/C/D/E 审查 exposure、owner、relevance、selection、identifiability，不按命中率改 graph，不把 X/Y/A/B 链写成生成/资格硬门；自然轨迹出现后才可另立可选 observer cuts |
+| SUBJECT-NN-06 | 在有限、相对混沌且不预装角色的 graph substrate 中，实体寻址候选、普通结算反馈与多步换 target 是否会自然出现 | v0.226 recording-only panel 已固定随机 graph 规则并保留命中/未命中；v0.227 只让显式 relation provenance 可被 selected event 消费；自然 candidate/address 暴露不等于 Goal、solver、value 或 `X/Y→A→B` 能力，通用 request/contest/transfer operator 仍缺 | 继续使用固定 seed/固定 tick 的 recording-only 观察；先按 A/B/C/D/E 审查 exposure、owner、relevance、selection、identifiability，不按命中率改 graph，不把 X/Y/A/B 链写成生成/资格硬门；自然轨迹出现后才可另立可选 observer cuts |
 | PRED-ASSESSOR-01 | objective/world evidence 能否替代 manual prediction scorer | OA0 source contract与 pre-freeze diagnostic保留，未冻结 target | `HOLD_USER_REPRIORITIZED`；fresh `74501..74508` 继续禁止，不阻塞 SUBJECT-NN production work |
 | VALUE-01 | residual/candidate relevance 如何形成内生 value 而非 designer reward；resource0 符号之外的价值形态（上下文条件/多坐标）能否被催化筛选 | Objective-Fact 与 signed residual 只描述事实/误差；SG-57 只关闭 resource0 bounded composition；固定价值 fixture/受控解释属中间件许可层，不进内生主张 | 主线等 carrier/addressing/candidate chain 存在后再定位；候选分支见 PROJECT_STATUS `[CANDIDATE BRANCH]`，逐分支独立准入；禁止固定 energy value 或 correct-target reward |
 | SG-11 | high-confidence policy 下如何内生产生 alternative-Action exposure，并与 delayed credit / retained state 协同 | G4 static recoding 已资格，reversal 未资格；oracle exposure只证明 downstream sufficiency，既有局部 rescue 已冻结 | 当前 parked；未来恢复仍禁止 phase/correct-Action/oracle/latest/terminal selector |
@@ -100,6 +100,21 @@ Subject Graph 网络、Goal/solver/planner/value/priority/stop/topology owner；
 
 本轮 focused regression 与 seed `91003`、128 ticks 长跑均通过；该证据只支持 row/provenance
 完整性，不支持自然 `X/Y→A→B`、Goal、solver、value 或 planning 资格。
+
+### 2.6 `v0.227` selected relation provenance 治理：补显式消费，不生成关系语义
+
+本轮关闭的是 R4 已准入 identity-only seam 的一个具体 owner 缺口：working set 已有
+`record_relation_references()` 与 relation structural binding，但 selected ThoughtEvent
+此前只消费 entity tags，显式 source/target/event provenance 在 recall 边界丢失。治理结论如下：
+
+| 优先级 | 问题 | 判定 | 治理动作 |
+|---|---|---|---|
+| P0 | selected event 的显式 relation provenance 是否在 exact identity lookup 后丢失 | **已关闭（v0.227.0）**：ObjectiveEvent 的 source/target/event 及端点 subject 关系 sidecar 进入 bounded ThoughtEvent arena；selected event 仍按 exact `(row,event_id)` 查找，端点先走既有 identity-only entity owner，再写 relation slot | 维持 default-off；缺失、未来 tick、死/重映射（含 entity ID 被其它 subject 复用）端点或 relation rebind 一律 fail-closed；不得从 tag 共现推断端点 |
+| P1 | relation sidecar 是否被误读为 relation meaning、candidate comparison 或 natural A→B solver | **未改变能力边界**：sidecar 只有稳定 event/endpoint identity 与 tick，神经输入仍只有 relation presence/age/endpoint slot one-hot | 继续审查通用 request/contest/transfer operator 与 candidate comparison；X/Y→A→B、目标置换/reversal/cut 只作自然轨迹出现后的可选 observer 诊断 |
+| P2 | 现有窄实现是否因边界收紧被删除或接成生产 shortcut | **保留**：R3/E2/E3/E4/E5/R5 与 v0.224 SHARE/pre-mask 继续作为 default-off fallback/control | 在 capability/decision/evidence claim boundary 中标记窄范围，不以 fixture 命中解释自然能力 |
+
+该切片复用 R4/R2 的既有 owner，没有新增 memory、Goal、solver、value、priority、stop 或
+topology owner；下一缺口仍是通用 operator/candidate comparison，而不是补一个 X/Y 专用路径。
 
 
 ## 3. X/Y→A→B 当前识别问题

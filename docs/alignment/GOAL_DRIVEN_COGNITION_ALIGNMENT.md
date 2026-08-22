@@ -143,7 +143,7 @@ Desire **不是当前实现或实验目标**。
 
 PRED-GOAL-PC1 已用现有 owner 构造出 deferred-cue 最小组合任务：early cue 形成普通 latent ThoughtEvent，晚期 generic marker request 在 newer distractor 存在时重新选择早期 event；`deferred` 必须依赖该 re-entry，`reactive` 则由 current fact 直接解决。其 frozen development 只支持 bounded Goal-like persistence/re-entry × process-credit composition，不得外推为自然 Goal 语义、自主 teacher 或实体间多步求解。
 
-`SUBJECT-NN-R0` 当前进一步要求 Goal 与 feasibility/prediction residual 并存，并通过 ordered cognition operation、entity/relation working set 与 parameterized candidate 形成生产求解链。R1 已关闭 emission-order/fixed-budget carrier，R2 与 v0.225 已关闭 bounded neutral entity/relation reference 及 selected identity-only ingestion；这些仍没有实现 Goal/residual 并存、relation inference 或 candidate result。详细合同只在 `docs/迭代/v0.201_实体神经认知架构恢复.md`；本文不复制其切片协议。
+`SUBJECT-NN-R0` 当前进一步要求 Goal 与 feasibility/prediction residual 并存，并通过 ordered cognition operation、entity/relation working set 与 parameterized candidate 形成生产求解链。R1 已关闭 emission-order/fixed-budget carrier，R2 与 v0.225 已关闭 bounded neutral entity/relation reference 及 selected identity-only ingestion，v0.227 又补齐 explicit relation sidecar 的 selected consumer；这些仍没有实现 Goal/residual 并存、relation inference 或 candidate result。详细合同只在 `docs/迭代/v0.201_实体神经认知架构恢复.md`；本文不复制其切片协议。
 
 ## 10. PRED-GOAL-PC1 fresh development 边界
 
@@ -172,4 +172,4 @@ OA0 即使通过也只关闭 prediction aspect 的 objective assessor，不自�
 - 只含 Action enum、不含 target/arguments 的 candidate prediction；
 - probe 选择正确 A/B 后验证 downstream chain。
 
-R1 从上述 surrogate 中移除了“scheduler 依赖 `stopped_no_request`”这一结构性障碍；R2 又让 A/B-style identity/relation 可作为中立结构地址，而不提供 correct target。0.223.0 再补了 candidate-compatible world-intent 的 stable target/argument/provenance transport，0.224.0 增加 default-off factual pre-mask residual 与 signed SHARE control，但没有 Goal/residual 并存 owner、candidate comparison、通用 operator 或 autonomous A→B。其它 surrogate 禁止项及完整 Goal+residual、candidate/result 与 autonomous A→B 门继续有效。
+R1 从上述 surrogate 中移除了“scheduler 依赖 `stopped_no_request`”这一结构性障碍；R2 又让 A/B-style identity/relation 可作为中立结构地址，而不提供 correct target。v0.227 在 v0.225 的基础上补了 explicit relation sidecar 的 selected consumer，但仍不提供 relation inference。0.223.0 再补了 candidate-compatible world-intent 的 stable target/argument/provenance transport，0.224.0 增加 default-off factual pre-mask residual 与 signed SHARE control，但没有 Goal/residual 并存 owner、candidate comparison、通用 operator 或 autonomous A→B。其它 surrogate 禁止项及完整 Goal+residual、candidate/result 与 autonomous A→B 门继续有效。

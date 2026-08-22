@@ -2521,6 +2521,35 @@ class SubjectVMRuntime:
                         int(batch.event_ids[index]),
                         [int(target_entities[index])],
                     )
+                    source_entity = int(batch.entity_ids[index])
+                    target_entity = int(target_entities[index])
+                    if source_entity != target_entity:
+                        # This is an explicit ordinary event source/target
+                        # provenance sidecar.  It does not assign relation
+                        # meaning and is consumed only by the exact-event
+                        # identity route when that route is enabled.
+                        self.thought_event_arena.tag_event_relations(
+                            int(batch.rows[index]),
+                            int(batch.event_ids[index]),
+                            relation_event_ids=np.asarray(
+                                [int(batch.event_ids[index])], dtype=np.uint64
+                            ),
+                            relation_event_ticks=np.asarray(
+                                [int(batch.tick)], dtype=np.int64
+                            ),
+                            source_entity_ids=np.asarray(
+                                [source_entity], dtype=np.uint64
+                            ),
+                            target_entity_ids=np.asarray(
+                                [target_entity], dtype=np.uint64
+                            ),
+                            source_subject_ids=np.asarray(
+                                [int(batch.subject_ids[index])], dtype=np.uint64
+                            ),
+                            target_subject_ids=np.asarray(
+                                [int(target_subjects[index])], dtype=np.uint64
+                            ),
+                        )
         self._stage_carried_recall_request(batch)
         self._pending_thought_tokens = None
         self._pending_thought_event_address_keys = None

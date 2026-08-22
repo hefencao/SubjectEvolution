@@ -149,7 +149,7 @@ PRED-CTX0 证明 current fact 可以在同一 live activation 前选择相关 st
 
 ## 6.2 SUBJECT-NN-R0：context 必须包含 candidate binding
 
-`X/Y reproduction -> X.energy residual -> candidate(A) -> candidate(B)` 暴露出比 prediction horizon 更前置的 context gap：v0.225 已把 selected event 的 explicit identity provenance 通过 exact event lookup 写回 bounded working set，但 relation endpoint 仍需 explicit provenance，candidate comparison/operator 仍不存在。0.223.0 已让 candidate-compatible proposal 以 stable entity/target identity、bounded argument values 与 ordinal provenance 进入 ordinary intent/settlement transport；0.224.0 的 pre-mask residual 与 signed SHARE 仅是 default-off factual/control path，仍不是 candidate ranking 或 target-specific selector。
+`X/Y reproduction -> X.energy residual -> candidate(A) -> candidate(B)` 暴露出比 prediction horizon 更前置的 context gap：v0.225 已把 selected event 的 explicit identity provenance 通过 exact event lookup 写回 bounded working set，v0.227 又把显式 source/target/event relation provenance 经同一 exact event lookup 写入 relation working-set slot；但 relation inference、candidate comparison/operator 仍不存在。0.223.0 已让 candidate-compatible proposal 以 stable entity/target identity、bounded argument values 与 ordinal provenance 进入 ordinary intent/settlement transport；0.224.0 的 pre-mask residual 与 signed SHARE 仅是 default-off factual/control path，仍不是 candidate ranking 或 target-specific selector。
 
 因此 prediction context 的最小结构不再只是 `F_t + M(F_t) + H_t`，还必须携带 bounded candidate binding：
 
@@ -160,14 +160,14 @@ C_t + Action + target_entity_reference + bounded argument coordinates
 
 这些引用是 value-neutral objective addresses，不是 friend/enemy/trust 或 correct-target label。prediction 必须能评估尚被 ordinary executor 判为 infeasible 的 intent；最终 feasibility mask 与 sampling authority仍归 policy/world owner。
 
-R1 保存 successive activation 的 operation 顺序，并让 cognition 在 fixed budget 内不因 no-request 终止。R2 已扩大 `C_t` 的中立结构部分：current masked partner identity/energy 与 provenance-resolved entity/relation reference 可进入 bounded working set，stable identity 只作 sidecar；operation 可从 graph structural emission 解析 exactly-one reference。v0.225 的 world/ThoughtEvent owner 已提供 exact selected-event identity-only ingestion 与 ordinary ObjectiveEvent target provenance sidecar；0.223.0 的 world owner 已提供最小 candidate transport；0.224.0 只增加 default-off pre-mask supply/demand residual 与 signed SHARE resource control。它不把 A/B 写成 correct target，也不提供 Action candidate consumer、relation inference、candidate comparison 或 Goal/residual persistence。因此下一 source-first 审查是让 prediction/solver 自然形成可比较的 candidate facts，而不是再造 relation/value owner。
+R1 保存 successive activation 的 operation 顺序，并让 cognition 在 fixed budget 内不因 no-request 终止。R2 已扩大 `C_t` 的中立结构部分：current masked partner identity/energy 与 provenance-resolved entity/relation reference 可进入 bounded working set，stable identity 只作 sidecar；operation 可从 graph structural emission 解析 exactly-one reference。v0.225 的 world/ThoughtEvent owner 已提供 exact selected-event identity-only ingestion 与 ordinary ObjectiveEvent target provenance sidecar；v0.227 又补齐 explicit relation sidecar 的 selected consumer，但不从 tag 共现推断端点。0.223.0 的 world owner 已提供最小 candidate transport；0.224.0 只增加 default-off pre-mask supply/demand residual 与 signed SHARE resource control。它不把 A/B 写成 correct target，也不提供 Action candidate consumer、relation inference、candidate comparison 或 Goal/residual persistence。因此下一 source-first 审查是让 prediction/solver 自然形成可比较的 candidate facts，而不是再造 relation/value owner。
 
 ## 7. 下一 source-first 审查顺序
 
 在新增实验或机制前，依次回答：
 
 1. **现有 recall 时序**：是否已经是 current observation -> same-tick strict-prior recall -> full activation；如果不是，缺的是 query/addressing 还是 phase wiring？
-2. **现有 relation owner**：R2 structural reference 已可寻址哪些 ordinary event/endpoint；哪些 selected ThoughtEvent provenance 仍需 owner-local 自动 ingestion，哪些 relation-local state 仍不存在？
+2. **现有 relation owner**：R2 structural reference 与 v0.227 selected relation sidecar consumer 已可寻址哪些 ordinary event/endpoint；哪些 relation-local state、relation inference 与 operator 仍不存在？
 3. **现有 Objective-Fact / adapter**：actor-external target/source facts 是否已存在但未进 prediction；21D scale normalization 是否已有 owner？
 4. **现有 prediction ingress**：prediction readout 能否直接消费 current fact + recalled state + relation-addressed carrier，还是 source representation 在进入 terminal prediction node 前被丢失？
 5. 只有确认现有 owner 不能解释具体 observation 后，才允许提出新的 candidate/residual 或 recall-ingestion mechanism，并填写 governance `new_mechanism_gate`。

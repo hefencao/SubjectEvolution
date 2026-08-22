@@ -20,9 +20,11 @@ from .ports import SUBJECT_VM_INPUT_PORTS
 
 THOUGHT_EVENT_ARENA_SCHEMA_V1 = "se-subject-vm-thought-event-arena-t1-v1"
 THOUGHT_EVENT_ARENA_SCHEMA_V2 = "se-subject-vm-thought-event-arena-t1-v2"
-THOUGHT_EVENT_ARENA_SCHEMA = "se-subject-vm-thought-event-arena-t1-v3"
+THOUGHT_EVENT_ARENA_SCHEMA_V3 = "se-subject-vm-thought-event-arena-t1-v3"
+THOUGHT_EVENT_ARENA_SCHEMA = "se-subject-vm-thought-event-arena-t1-v4"
 THOUGHT_EVENT_FINAL_COGNITION_ORDINAL = np.uint8(255)
 THOUGHT_EVENT_ENTITY_TAG_CAPACITY = 4
+THOUGHT_EVENT_RELATION_TAG_CAPACITY = 4
 THOUGHT_EVENT_INTERNAL_DOMAIN_BIT = np.uint64(1 << 63)
 THOUGHT_EVENT_INTERNAL_MAX_ENTITY_ID = (1 << 31) - 1
 THOUGHT_EVENT_INTERNAL_MAX_TICK = (1 << 28) - 1
@@ -193,6 +195,24 @@ class SubjectVMThoughtEventArena:
         self.reactivation_count = np.zeros((e, c), dtype=np.uint32)
         self.last_reactivated_tick = np.full((e, c), -1, dtype=np.int64)
         self.event_entity_tags = np.zeros((e, c, THOUGHT_EVENT_ENTITY_TAG_CAPACITY), dtype=np.uint64)
+        self.event_relation_ids = np.zeros(
+            (e, c, THOUGHT_EVENT_RELATION_TAG_CAPACITY), dtype=np.uint64
+        )
+        self.event_relation_ticks = np.full(
+            (e, c, THOUGHT_EVENT_RELATION_TAG_CAPACITY), -1, dtype=np.int64
+        )
+        self.event_relation_source_ids = np.zeros(
+            (e, c, THOUGHT_EVENT_RELATION_TAG_CAPACITY), dtype=np.uint64
+        )
+        self.event_relation_target_ids = np.zeros(
+            (e, c, THOUGHT_EVENT_RELATION_TAG_CAPACITY), dtype=np.uint64
+        )
+        self.event_relation_source_subject_ids = np.zeros(
+            (e, c, THOUGHT_EVENT_RELATION_TAG_CAPACITY), dtype=np.uint64
+        )
+        self.event_relation_target_subject_ids = np.zeros(
+            (e, c, THOUGHT_EVENT_RELATION_TAG_CAPACITY), dtype=np.uint64
+        )
 
     @staticmethod
     def snapshot_array_names() -> tuple[str, ...]:
@@ -216,6 +236,12 @@ class SubjectVMThoughtEventArena:
             "reactivation_count",
             "last_reactivated_tick",
             "event_entity_tags",
+            "event_relation_ids",
+            "event_relation_ticks",
+            "event_relation_source_ids",
+            "event_relation_target_ids",
+            "event_relation_source_subject_ids",
+            "event_relation_target_subject_ids",
         )
 
     def allocated_nbytes(self) -> int:
@@ -246,6 +272,7 @@ class SubjectVMThoughtEventArena:
                 "event_tick",
                 "expiry_tick",
                 "last_reactivated_tick",
+                "event_relation_ticks",
             }:
                 array[normalized] = -1
             else:
@@ -290,6 +317,12 @@ class SubjectVMThoughtEventArena:
         self.reactivation_count[row, slot] = 0
         self.last_reactivated_tick[row, slot] = -1
         self.event_entity_tags[row, slot] = 0
+        self.event_relation_ids[row, slot] = 0
+        self.event_relation_ticks[row, slot] = -1
+        self.event_relation_source_ids[row, slot] = 0
+        self.event_relation_target_ids[row, slot] = 0
+        self.event_relation_source_subject_ids[row, slot] = 0
+        self.event_relation_target_subject_ids[row, slot] = 0
 
     def _event_slot(self, row: int, event_id: int) -> int | None:
         matches = np.flatnonzero(
@@ -953,6 +986,43 @@ class SubjectVMThoughtEventArena:
                 raise ValueError("subject_vm ThoughtEvent weight padding is non-zero")
             if np.any(~np.isfinite(self.parent_weight[row, slot, :count])):
                 raise ValueError("subject_vm ThoughtEvent parent weight is non-finite")
+            relation_ids = self.event_relation_ids[row, slot]
+            relation_ticks = self.event_relation_ticks[row, slot]
+            relation_sources = self.event_relation_source_ids[row, slot]
+            relation_targets = self.event_relation_target_ids[row, slot]
+            relation_source_subjects = self.event_relation_source_subject_ids[row, slot]
+            relation_target_subjects = self.event_relation_target_subject_ids[row, slot]
+            relation_present = relation_ids != 0
+            if np.any(relation_ticks[relation_present] < 0) or np.any(
+                relation_ticks[relation_present] > self.event_tick[row, slot]
+            ):
+                raise ValueError("subject_vm ThoughtEvent relation provenance tick is invalid")
+            if np.any(relation_sources[relation_present] == 0) or np.any(
+                relation_targets[relation_present] == 0
+            ) or np.any(
+                relation_sources[relation_present]
+                == relation_targets[relation_present]
+            ):
+                raise ValueError("subject_vm ThoughtEvent relation endpoints are invalid")
+            if np.any(relation_source_subjects[relation_present] == 0) or np.any(
+                relation_target_subjects[relation_present] == 0
+            ):
+                raise ValueError("subject_vm ThoughtEvent relation endpoint subjects are invalid")
+            if np.unique(relation_ids[relation_present]).size != int(
+                np.count_nonzero(relation_present)
+            ):
+                raise ValueError("subject_vm ThoughtEvent relation provenance ids are duplicated")
+            if np.any(~relation_present & (relation_ticks != -1)) or np.any(
+                ~relation_present & ((relation_sources != 0) | (relation_targets != 0))
+            ):
+                raise ValueError("subject_vm ThoughtEvent relation provenance padding is non-zero")
+            if np.any(
+                ~relation_present
+                & ((relation_source_subjects != 0) | (relation_target_subjects != 0))
+            ):
+                raise ValueError(
+                    "subject_vm ThoughtEvent relation endpoint subject padding is non-zero"
+                )
         if np.any(~np.isfinite(self.address_key)):
             raise ValueError("subject_vm ThoughtEvent address key is non-finite")
         invalid = ~valid
@@ -962,6 +1032,14 @@ class SubjectVMThoughtEventArena:
             raise ValueError("invalid subject_vm ThoughtEvent retained identity")
         if np.any(self.cognition_ordinal[invalid] != 0):
             raise ValueError("invalid subject_vm ThoughtEvent retained cognition ordinal")
+        if np.any(self.event_relation_ids[invalid] != 0) or np.any(
+            self.event_relation_ticks[invalid] != -1
+        ) or np.any(self.event_relation_source_ids[invalid] != 0) or np.any(
+            self.event_relation_target_ids[invalid] != 0
+        ) or np.any(self.event_relation_source_subject_ids[invalid] != 0) or np.any(
+            self.event_relation_target_subject_ids[invalid] != 0
+        ):
+            raise ValueError("invalid subject_vm ThoughtEvent retained relation provenance")
         expected_counts = valid.sum(axis=1, dtype=np.uint32)
         if not np.array_equal(self.event_count, expected_counts):
             raise ValueError("subject_vm ThoughtEvent event_count drifted")
@@ -989,7 +1067,12 @@ class SubjectVMThoughtEventArena:
         payload: dict[str, Any],
     ) -> "SubjectVMThoughtEventArena":
         schema = payload.get("schema")
-        if schema not in {THOUGHT_EVENT_ARENA_SCHEMA, THOUGHT_EVENT_ARENA_SCHEMA_V2, THOUGHT_EVENT_ARENA_SCHEMA_V1}:
+        if schema not in {
+            THOUGHT_EVENT_ARENA_SCHEMA,
+            THOUGHT_EVENT_ARENA_SCHEMA_V3,
+            THOUGHT_EVENT_ARENA_SCHEMA_V2,
+            THOUGHT_EVENT_ARENA_SCHEMA_V1,
+        }:
             raise ValueError("unsupported subject_vm ThoughtEvent arena schema")
         result = cls(cfg, entity_capacity)
         expected = (
@@ -1008,7 +1091,7 @@ class SubjectVMThoughtEventArena:
         )
         if actual != expected:
             raise ValueError("subject_vm ThoughtEvent checkpoint capacity mismatch")
-        if schema == THOUGHT_EVENT_ARENA_SCHEMA and int(
+        if schema in {THOUGHT_EVENT_ARENA_SCHEMA, THOUGHT_EVENT_ARENA_SCHEMA_V3} and int(
             payload.get("address_width", -1)
         ) != result.address_width:
             raise ValueError("subject_vm ThoughtEvent checkpoint address width mismatch")
@@ -1023,6 +1106,15 @@ class SubjectVMThoughtEventArena:
                     continue
                 if name == "event_entity_tags":
                     continue  # pre-R4 checkpoints carry no entity tags; zeros default
+                if name in {
+                    "event_relation_ids",
+                    "event_relation_ticks",
+                    "event_relation_source_ids",
+                    "event_relation_target_ids",
+                    "event_relation_source_subject_ids",
+                    "event_relation_target_subject_ids",
+                } and schema != THOUGHT_EVENT_ARENA_SCHEMA:
+                    continue  # pre-relation-provenance checkpoints default to empty
                 raise ValueError(
                     f"subject_vm ThoughtEvent checkpoint is missing array {name}"
                 )
@@ -1033,7 +1125,11 @@ class SubjectVMThoughtEventArena:
                     f"subject_vm ThoughtEvent checkpoint shape mismatch for {name}"
                 )
             setattr(result, name, restored.copy())
-        if schema in {THOUGHT_EVENT_ARENA_SCHEMA_V1, THOUGHT_EVENT_ARENA_SCHEMA_V2}:
+        if schema in {
+            THOUGHT_EVENT_ARENA_SCHEMA_V1,
+            THOUGHT_EVENT_ARENA_SCHEMA_V2,
+            THOUGHT_EVENT_ARENA_SCHEMA_V3,
+        }:
             result.cognition_ordinal[result.event_valid] = THOUGHT_EVENT_FINAL_COGNITION_ORDINAL
         result.validate_internal()
         return result
@@ -1064,6 +1160,133 @@ class SubjectVMThoughtEventArena:
         # event/provenance write.
         self.event_entity_tags[int(row), slot] = 0
         self.event_entity_tags[int(row), slot, : values.size] = values
+
+    def tag_event_relations(
+        self,
+        row: int,
+        event_id: int,
+        *,
+        relation_event_ids,
+        relation_event_ticks,
+        source_entity_ids,
+        target_entity_ids,
+        source_subject_ids,
+        target_subject_ids,
+    ) -> None:
+        """Attach explicit objective relation provenance to one retained event.
+
+        Relation endpoints are copied only when supplied by an ordinary
+        provenance owner.  This sidecar does not infer edges from co-occurring
+        entity tags and cannot be rebound after the event has been tagged.
+        """
+
+        slot = self._event_slot(int(row), int(event_id))
+        if slot is None:
+            raise ValueError("relation tagging requires a retained event")
+        relation_ids = np.asarray(relation_event_ids, dtype=np.uint64)
+        relation_ticks = np.asarray(relation_event_ticks, dtype=np.int64)
+        sources = np.asarray(source_entity_ids, dtype=np.uint64)
+        targets = np.asarray(target_entity_ids, dtype=np.uint64)
+        source_subjects = np.asarray(source_subject_ids, dtype=np.uint64)
+        target_subjects = np.asarray(target_subject_ids, dtype=np.uint64)
+        if any(
+            value.ndim != 1
+            or value.size > THOUGHT_EVENT_RELATION_TAG_CAPACITY
+            for value in (
+                relation_ids,
+                relation_ticks,
+                sources,
+                targets,
+                source_subjects,
+                target_subjects,
+            )
+        ) or not (
+            relation_ids.size
+            == relation_ticks.size
+            == sources.size
+            == targets.size
+            == source_subjects.size
+            == target_subjects.size
+        ):
+            raise ValueError("relation provenance arrays must be bounded and aligned")
+        if (
+            np.any(relation_ids == 0)
+            or np.any(sources == 0)
+            or np.any(targets == 0)
+            or np.any(source_subjects == 0)
+            or np.any(target_subjects == 0)
+        ):
+            raise ValueError("relation provenance identities must be positive")
+        if np.any(sources == targets):
+            raise ValueError("relation provenance endpoints must differ")
+        event_tick = int(self.event_tick[int(row), slot])
+        if np.any(relation_ticks < 0) or np.any(relation_ticks > event_tick):
+            raise ValueError("relation provenance tick must not be in the future")
+        if np.unique(relation_ids).size != relation_ids.size:
+            raise ValueError("relation provenance event ids must be unique")
+
+        old_ids = self.event_relation_ids[int(row), slot]
+        old_ticks = self.event_relation_ticks[int(row), slot]
+        old_sources = self.event_relation_source_ids[int(row), slot]
+        old_targets = self.event_relation_target_ids[int(row), slot]
+        old_source_subjects = self.event_relation_source_subject_ids[int(row), slot]
+        old_target_subjects = self.event_relation_target_subject_ids[int(row), slot]
+        new_ids = np.zeros(THOUGHT_EVENT_RELATION_TAG_CAPACITY, dtype=np.uint64)
+        new_ticks = np.full(THOUGHT_EVENT_RELATION_TAG_CAPACITY, -1, dtype=np.int64)
+        new_sources = np.zeros(THOUGHT_EVENT_RELATION_TAG_CAPACITY, dtype=np.uint64)
+        new_targets = np.zeros(THOUGHT_EVENT_RELATION_TAG_CAPACITY, dtype=np.uint64)
+        new_source_subjects = np.zeros(
+            THOUGHT_EVENT_RELATION_TAG_CAPACITY, dtype=np.uint64
+        )
+        new_target_subjects = np.zeros(
+            THOUGHT_EVENT_RELATION_TAG_CAPACITY, dtype=np.uint64
+        )
+        new_ids[: relation_ids.size] = relation_ids
+        new_ticks[: relation_ticks.size] = relation_ticks
+        new_sources[: sources.size] = sources
+        new_targets[: targets.size] = targets
+        new_source_subjects[: source_subjects.size] = source_subjects
+        new_target_subjects[: target_subjects.size] = target_subjects
+        if np.any(old_ids != 0) and not (
+            np.array_equal(old_ids, new_ids)
+            and np.array_equal(old_ticks, new_ticks)
+            and np.array_equal(old_sources, new_sources)
+            and np.array_equal(old_targets, new_targets)
+            and np.array_equal(old_source_subjects, new_source_subjects)
+            and np.array_equal(old_target_subjects, new_target_subjects)
+        ):
+            raise ValueError("relation provenance cannot be rebound")
+        self.event_relation_ids[int(row), slot] = new_ids
+        self.event_relation_ticks[int(row), slot] = new_ticks
+        self.event_relation_source_ids[int(row), slot] = new_sources
+        self.event_relation_target_ids[int(row), slot] = new_targets
+        self.event_relation_source_subject_ids[int(row), slot] = new_source_subjects
+        self.event_relation_target_subject_ids[int(row), slot] = new_target_subjects
+
+    def event_relation_provenance(self, row: int, event_id: int) -> tuple[np.ndarray, ...]:
+        """Return exact-event relation sidecars for a selected event."""
+
+        slot = self._event_slot(int(row), int(event_id))
+        if slot is None:
+            return tuple(
+                array.copy()
+                for array in (
+                    np.zeros(THOUGHT_EVENT_RELATION_TAG_CAPACITY, dtype=np.uint64),
+                    np.full(THOUGHT_EVENT_RELATION_TAG_CAPACITY, -1, dtype=np.int64),
+                    np.zeros(THOUGHT_EVENT_RELATION_TAG_CAPACITY, dtype=np.uint64),
+                    np.zeros(THOUGHT_EVENT_RELATION_TAG_CAPACITY, dtype=np.uint64),
+                    np.zeros(THOUGHT_EVENT_RELATION_TAG_CAPACITY, dtype=np.uint64),
+                    np.zeros(THOUGHT_EVENT_RELATION_TAG_CAPACITY, dtype=np.uint64),
+                )
+            )
+        return (
+            self.event_relation_ids[int(row), slot].copy(),
+            self.event_relation_ticks[int(row), slot].copy(),
+            self.event_relation_source_ids[int(row), slot].copy(),
+            self.event_relation_target_ids[int(row), slot].copy(),
+            self.event_relation_source_subject_ids[int(row), slot].copy(),
+            self.event_relation_target_subject_ids[int(row), slot].copy(),
+        )
 
     def event_slots_tagged_with(self, row: int, entity_id: int, *, before_tick: int, excluded_ids=()):
         """Retained strict-prior slots tagged with entity_id, newest first."""
@@ -1142,6 +1365,10 @@ class SubjectVMThoughtEventArena:
             "allocated_nbytes": self.allocated_nbytes(),
             "stored_events": int(np.count_nonzero(self.event_valid)),
             "stored_parent_links": int(np.sum(self.parent_count, dtype=np.uint64)),
+            "stored_relation_provenance": int(
+                np.count_nonzero(self.event_relation_ids)
+            ),
+            "relation_provenance_inferred": False,
             "objective_fact_fields": False,
             "action_fields": False,
             "forward_recall_enabled": bool(self.cfg.thought_event_recall_enabled),
@@ -1156,6 +1383,9 @@ __all__ = [
     "THOUGHT_EVENT_ARENA_SCHEMA",
     "THOUGHT_EVENT_ARENA_SCHEMA_V1",
     "THOUGHT_EVENT_ARENA_SCHEMA_V2",
+    "THOUGHT_EVENT_ARENA_SCHEMA_V3",
+    "THOUGHT_EVENT_ENTITY_TAG_CAPACITY",
+    "THOUGHT_EVENT_RELATION_TAG_CAPACITY",
     "THOUGHT_EVENT_FINAL_COGNITION_ORDINAL",
     "THOUGHT_EVENT_INTERNAL_DOMAIN_BIT",
     "THOUGHT_EVENT_INTERNAL_MAX_ENTITY_ID",
