@@ -5,6 +5,7 @@ import numpy as np
 import pytest
 
 from se.subject_vm import (
+    SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_INDEXED,
     SubjectVMActionCandidateBatch,
     SubjectVMSettlementFact,
     bind_settlement_to_emission,
@@ -132,6 +133,7 @@ def test_end_to_end_write_through_snapshot_support() -> None:
         before_edge_eligibility_gate=np.zeros((2, 2), dtype=np.float32),
         after_edge_eligibility_gate=np.zeros((2, 2), dtype=np.float32),
         structural_token_ports_rows=[[9]],
+        row_convention=SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_INDEXED,
     )
 
     storage_node = np.zeros((2, 4), dtype=np.float32)

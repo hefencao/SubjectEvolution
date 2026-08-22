@@ -9,6 +9,7 @@ import pytest
 from se.subject_vm.storage import LOCAL_ELIGIBILITY_FLAG
 from se.subject_vm import (
     SUBJECT_VM_EMISSION_CREDIT_SCHEMA,
+    SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_INDEXED,
     SubjectVMRuntime,
     build_emission_credit_snapshot,
 )
@@ -65,6 +66,7 @@ def _snapshot(runtime, rows, net_node):
         before_edge_eligibility_gate=np.zeros((2, edge_capacity), dtype=np.float32),
         after_edge_eligibility_gate=np.zeros((2, edge_capacity), dtype=np.float32),
         structural_token_ports_rows=[[9]],
+        row_convention=SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_INDEXED,
     )
 
 
@@ -92,11 +94,19 @@ def test_consumption_confined_to_support_and_one_shot() -> None:
     storage.node_eligibility_value[0, 0] = 1.0
     storage.node_eligibility_value[0, 1] = 1.0
     runtime.stage_emission_carriers(_snapshot(runtime, [0], net_node=[1.0, 0.0]))
+    assert runtime.emission_carrier_accounting == {
+        "staged_batches": 1,
+        "staged_rows": 1,
+        "consumed_batches": 0,
+        "consumed_rows": 0,
+    }
 
     reference = storage.node_learned_bias_delta.copy() if hasattr(storage, "node_learned_bias_delta") else None
     _drive(runtime)
 
     assert runtime._staged_emission_carriers is None  # one-shot consumed
+    assert runtime.emission_carrier_accounting["consumed_batches"] == 1
+    assert runtime.emission_carrier_accounting["consumed_rows"] == 1
     if reference is not None:
         changed = np.flatnonzero((storage.node_learned_bias_delta - reference)[0])
         # learned deltas confined to supported subset when plasticity wrote anything

@@ -291,6 +291,8 @@ from .settlement_credit_binding import (
 )
 from .emission_credit import (
     SUBJECT_VM_EMISSION_CREDIT_SCHEMA,
+    SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_INDEXED,
+    SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_POSITIONAL,
     SubjectVMEmissionCreditSnapshotBatch,
     apply_emission_credit,
     build_emission_credit_snapshot,
@@ -713,6 +715,8 @@ __all__ = [
     "SubjectVMCandidateRouteAccounting",
     "SUBJECT_VM_CANDIDATE_ROUTE_ACTION_PORT_COUNT",
     "SUBJECT_VM_EMISSION_CREDIT_SCHEMA",
+    "SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_INDEXED",
+    "SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_POSITIONAL",
     "SubjectVMEmissionCreditSnapshotBatch",
     "apply_emission_credit",
     "build_emission_credit_snapshot",

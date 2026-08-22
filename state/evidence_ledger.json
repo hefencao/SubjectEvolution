@@ -2564,7 +2564,7 @@
       "class": "DEVELOPMENT_PROBE",
       "status": "RECORDING_ONLY_NOT_CAPABILITY_EVIDENCE",
       "implementation_commit": "9f73334c0582cc216ce6bff37a50e831ecf35fe2",
-      "summary": "The v0.220 continuous probe ran 60 natural ticks with a founder-wired emitter and produced candidates on 60/60 ticks, while settlement scheduling recorded missing_context=60 and matched=0. The report field carrier_consumption_ticks is derived from aggregate feedback-plasticity updated_nodes + updated_edges (ordinary feedback updates), so its value 71 is not evidence that an E6 emission carrier was staged or consumed. The probe therefore confirms the missing evaluation-context boundary only; it does not qualify natural carrier consumption or emission learning.",
+      "summary": "The v0.220 continuous probe ran 60 natural ticks with a founder-wired emitter and produced candidates on 60/60 ticks, while settlement scheduling recorded missing_context=60 and matched=0. The former carrier_consumption_ticks field is now explicitly named ordinary_feedback_updated_targets (value 71), while runtime-owned carrier_accounting reports staged_batches/rows=0 and consumed_batches/rows=0. The probe therefore confirms the missing evaluation-context boundary only; it does not qualify natural carrier consumption or emission learning.",
       "artifacts": [
         "studies/d1z_subject_vm_e6_continuous_probe_v1/run_probe.py",
         "studies/d1z_subject_vm_e6_continuous_probe_v1/probe_report.json",
@@ -2573,6 +2573,25 @@
         "docs/PROJECT_STATUS.md"
       ],
       "claim_boundary": "Recording-only development probe: no natural E6 carrier-consumption claim, no Subject Graph capability promotion, no parameterized-intent/world contract, and no selection or value conclusion. The matched=0 observation and the metric-integrity negative must be preserved for follow-up governance."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-E3-ROW-CONVENTION-COMPONENT",
+      "experiment_id": "SUBJECT-NN-E6",
+      "class": "ENGINEERING_COMPONENT",
+      "status": "SUPPORTED_P0_GOVERNANCE_FIX",
+      "summary": "E3 emission-credit snapshot schema v2 makes the carrier-array row convention explicit. Production capture declares positional selected rows; indexed callers declare full-capacity arrays. Shape-based inference is removed, negative/duplicate/out-of-range rows and structural-port length mismatches fail closed, and deterministic tests cover same-shape ambiguity plus multi-row positional/indexed boundaries. The observer-only E5/E6 lifecycle counters separately report staged and consumed batches/rows; ordinary feedback updates are no longer exposed as carrier consumption.",
+      "artifacts": [
+        "src/se/subject_vm/emission_credit.py",
+        "src/se/subject_vm/runtime.py",
+        "tests/test_subject_vm_e3_emission_credit.py",
+        "tests/test_subject_vm_e4_settlement_binding.py",
+        "tests/test_subject_vm_e5_consumption_gate.py",
+        "tests/test_subject_vm_e6_production_scheduling.py",
+        "studies/d1z_subject_vm_e6_continuous_probe_v1/run_probe.py",
+        "studies/d1z_subject_vm_e6_continuous_probe_v1/probe_report.json",
+        "docs/SCIENTIFIC_ISSUES.md"
+      ],
+      "claim_boundary": "Evidence-integrity contract only: closes the P0 row-binding ambiguity; no natural carrier-consumption, emission-learning, value, world-intent or Subject Graph capability claim. E6 matched/staged/consumed semantics remain under P1 review."
     }
   ]
 }

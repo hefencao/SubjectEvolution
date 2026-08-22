@@ -28,8 +28,8 @@ SUBJECT-NN-R3-COMPONENT | 图何时能**自己形成并学习发射** candidate 
 
 | 优先级 | 问题 | 证据与判定 | 立即治理动作 |
 |---|---|---|---|
-| P0 | 消费观测量误命名 | `matched=0` 而 `carrier_consumption_ticks` 仍可为 1/71；该字段来自普通反馈塑性累计，不是 carrier-specific counter | 将 E6 连续探针标为 `recording-only`；禁止以 71 更新目标声称发生 E6 消费；要求新增 matched/staged/consumed 分离计数后再复核 |
-| P0 | E3 行约定可歧义错绑 | 位置子集与全量数组由 shape 猜测；负 row 没有在 snapshot normalization 被拒绝 | 冻结多实体 E3 消费；先做显式约定、边界检查和多行错绑回归，再讨论自然消费 |
+| P0 | 消费观测量误命名 | **已治理（v0.221.0）**：原 `carrier_consumption_ticks=71` 已改名为 `ordinary_feedback_updated_targets`；runtime 另行记录 `staged_batches/rows` 与 `consumed_batches/rows`，自然探针显示四项 carrier 计数均为 0，而 `matched=0` 保持不变 | 保留 E6 探针 `recording-only`；不得把普通反馈更新数解释为 carrier 消费；下一步进入 P1 per-match staging/context 生命周期审查 |
+| P0 | E3 行约定可歧义错绑 | **已治理（v0.221.0）**：载体快照 schema 升为 v2；builder 必须显式声明 `positional` 或 `indexed`，不再按 shape 猜测；normalized/builder 拒绝负行、越界、重复行及 structural-port 长度错配；同形状歧义与多行边界回归已覆盖 | 保留多实体自然消费冻结；下一步只审查 per-match staging/context 生命周期；不得把该修复解释为自然 carrier consumption |
 | P1 | E6 staging/context 生命周期未闭合 | 单行匹配会 stage 整个 snapshot；残差 latest sidecar 未明确一次性失效，无法证明 unmatched/expired carrier 不被消费 | 做 per-match staging、residual 清理与 multi-row/expiry cut 的 source review；不把 Part B 解释为已具备自然学习闭环 |
 | P1 | world intent 仍不可结算 | canonical Action 没有增量执行 seam，参数化候选没有生产 target/argument 通道；`missing_context=60` 是 owner 缺口而非神经网络失败 | 只准入独立 world-substrate 参数化 intent 合同；保持 `TOPO-T0` hard-blocked，不在主体内为 X/Y fixture 增加专用路由 |
 | P2 | 探针 lineage 不足 | founder wiring、固定小图、无 target/source fingerprint 与独立 raw-only assessor；只能作边界诊断 | 补齐 lineage/assessment 合同后才可注册为可比较 evidence；当前 negative 和 recording-only 限定必须保留 |

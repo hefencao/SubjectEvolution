@@ -21,6 +21,7 @@ sys.path.insert(0, str(PROJECT / "src"))
 
 from se.subject_vm import (
     OBJECTIVE_EVENT_DELTA_NAMES,
+    SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_POSITIONAL,
     SubjectVMObjectiveEventBatch,
     evaluate_action_candidates,
 )
@@ -94,6 +95,8 @@ def test_matching_settlement_binds_once_and_stages_carriers() -> None:
     # carriers staged once for E5 consumption; next same-row activation consumes them
     staged = runtime._staged_emission_carriers
     assert staged is not None and staged.size == 1
+    assert runtime.emission_carrier_accounting["staged_batches"] == 1
+    assert runtime.emission_carrier_accounting["staged_rows"] == 1
 
 
 def test_staged_carriers_consumed_one_shot_by_next_activation() -> None:
@@ -104,6 +107,8 @@ def test_staged_carriers_consumed_one_shot_by_next_activation() -> None:
 
     result, _ = _activate(runtime, 11)  # tick strictly later than the settlement
     assert runtime._staged_emission_carriers is None
+    assert runtime.emission_carrier_accounting["consumed_batches"] == 1
+    assert runtime.emission_carrier_accounting["consumed_rows"] == 1
     assert result.feedback_plasticity is not None
 
 
@@ -167,6 +172,7 @@ def test_snapshot_supports_positional_row_subsets() -> None:
         before_edge_eligibility_gate=np.zeros((1, 2), dtype=np.float32),
         after_edge_eligibility_gate=np.zeros((1, 2), dtype=np.float32),
         structural_token_ports_rows=[[8]],
+        row_convention=SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_POSITIONAL,
     )
     assert snapshots.key(0) == (9, 1, 5)
     assert snapshots.net_node_eligibility[0, 1] == pytest.approx(0.25)

@@ -9,6 +9,12 @@
     "not_comparable": 0,
     "missing_context": 60
   },
-  "carrier_consumption_ticks": 71,
+  "ordinary_feedback_updated_targets": 71,
+  "carrier_accounting": {
+    "staged_batches": 0,
+    "staged_rows": 0,
+    "consumed_batches": 0,
+    "consumed_rows": 0
+  },
   "note": "natural mode: no caller-side residual staging anywhere in the loop"
 }

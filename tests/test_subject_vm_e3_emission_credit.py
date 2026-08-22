@@ -8,6 +8,8 @@ import pytest
 
 from se.subject_vm import (
     SUBJECT_VM_EMISSION_CREDIT_SCHEMA,
+    SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_INDEXED,
+    SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_POSITIONAL,
     SubjectVMRuntime,
     apply_emission_credit,
 )
@@ -115,7 +117,7 @@ def test_disabled_default_captures_nothing() -> None:
     runtime.activate(rows=rows, input_values=inputs, tick=3, output_width=8)
     runtime.discard_pending_activation_metadata()
     assert runtime.last_emission_credit_snapshots is None
-    assert SUBJECT_VM_EMISSION_CREDIT_SCHEMA.endswith("v1")
+    assert SUBJECT_VM_EMISSION_CREDIT_SCHEMA.endswith("v2")
 
 
 def test_build_snapshot_rejects_misaligned_rows() -> None:
@@ -132,6 +134,7 @@ def test_build_snapshot_rejects_misaligned_rows() -> None:
             before_edge_eligibility_gate=np.zeros((1, 2), dtype=np.float32),
             after_edge_eligibility_gate=np.zeros((1, 2), dtype=np.float32),
             structural_token_ports_rows=[[9], [10]],
+            row_convention=SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_INDEXED,
         )
 
 
@@ -155,6 +158,7 @@ def test_two_emissions_do_not_crosstalk() -> None:
         before_edge_eligibility_gate=storage.edge_eligibility_gate.copy(),
         after_edge_eligibility_gate=storage.edge_eligibility_gate.copy(),
         structural_token_ports_rows=[[10]],
+        row_convention=SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_INDEXED,
     )
     assert snapshots.key(0) != second.key(0)
     reference = storage.node_eligibility_value.copy()
@@ -163,3 +167,57 @@ def test_two_emissions_do_not_crosstalk() -> None:
     nonzero_after = np.flatnonzero(second.net_node_eligibility[0] != 0.0)
     if nonzero_after.size:
         assert set(np.flatnonzero(delta)).issubset(set(nonzero_after.tolist()))
+
+
+def test_row_convention_is_explicit_when_subset_size_matches_capacity() -> None:
+    rows = np.asarray([1], dtype=np.int32)
+    before = np.zeros((1, 2), dtype=np.float32)
+    after = before.copy()
+    after[0, 0] = 0.25
+
+    positional = build_emission_credit_snapshot(
+        tick=1,
+        rows=rows,
+        cognition_ordinals=np.ones(1, dtype=np.int32),
+        before_node_eligibility=before,
+        after_node_eligibility=after,
+        before_node_eligibility_fast=before,
+        after_node_eligibility_fast=after,
+        before_edge_eligibility_gate=np.zeros((1, 1), dtype=np.float32),
+        after_edge_eligibility_gate=np.zeros((1, 1), dtype=np.float32),
+        structural_token_ports_rows=[[9]],
+        row_convention=SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_POSITIONAL,
+    )
+    assert positional.net_node_eligibility[0, 0] == pytest.approx(0.25)
+
+    with pytest.raises(ValueError, match="rows exceed carrier rows"):
+        build_emission_credit_snapshot(
+            tick=1,
+            rows=rows,
+            cognition_ordinals=np.ones(1, dtype=np.int32),
+            before_node_eligibility=before,
+            after_node_eligibility=after,
+            before_node_eligibility_fast=before,
+            after_node_eligibility_fast=after,
+            before_edge_eligibility_gate=np.zeros((1, 1), dtype=np.float32),
+            after_edge_eligibility_gate=np.zeros((1, 1), dtype=np.float32),
+            structural_token_ports_rows=[[9]],
+            row_convention=SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_INDEXED,
+        )
+
+
+def test_negative_rows_are_rejected_before_indexing() -> None:
+    with pytest.raises(ValueError, match="non-negative"):
+        build_emission_credit_snapshot(
+            tick=0,
+            rows=np.asarray([-1], dtype=np.int32),
+            cognition_ordinals=np.ones(1, dtype=np.int32),
+            before_node_eligibility=np.zeros((1, 1), dtype=np.float32),
+            after_node_eligibility=np.zeros((1, 1), dtype=np.float32),
+            before_node_eligibility_fast=np.zeros((1, 1), dtype=np.float32),
+            after_node_eligibility_fast=np.zeros((1, 1), dtype=np.float32),
+            before_edge_eligibility_gate=np.zeros((1, 1), dtype=np.float32),
+            after_edge_eligibility_gate=np.zeros((1, 1), dtype=np.float32),
+            structural_token_ports_rows=[[9]],
+            row_convention=SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_INDEXED,
+        )

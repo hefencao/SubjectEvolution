@@ -40,7 +40,10 @@ from .settlement_credit_binding import (
     bind_settlement_to_emission,
 )
 from .config import subject_vm_candidate_route_enabled
-from .emission_credit import build_emission_credit_snapshot
+from .emission_credit import (
+    SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_POSITIONAL,
+    build_emission_credit_snapshot,
+)
 from .trajectory import (
     SubjectVMTrajectoryRecorder,
     SubjectVMTrajectoryStep,
@@ -639,6 +642,16 @@ class SubjectVMRuntime:
             "not_comparable": 0,
             "missing_context": 0,
         }
+        # Observer-only accounting for the E3/E5 carrier lifecycle.  These
+        # counters are deliberately separate from ordinary feedback
+        # plasticity updates; an updated node/edge is not evidence that an
+        # emission carrier was staged or consumed.
+        self.emission_carrier_accounting: dict[str, int] = {
+            "staged_batches": 0,
+            "staged_rows": 0,
+            "consumed_batches": 0,
+            "consumed_rows": 0,
+        }
         self.last_emitted_action_candidates: SubjectVMActionCandidateBatch | None = None
         self.last_candidate_route_accounting = None
         self.last_emission_credit_snapshots = None
@@ -886,7 +899,10 @@ class SubjectVMRuntime:
 
         if not self.cfg.feedback_plasticity.emission_carrier_consumption_enabled:
             raise ValueError("staging emission carriers requires emission_carrier_consumption_enabled")
-        self._staged_emission_carriers = batch.normalized()
+        normalized = batch.normalized()
+        self._staged_emission_carriers = normalized
+        self.emission_carrier_accounting["staged_batches"] += 1
+        self.emission_carrier_accounting["staged_rows"] += int(normalized.size)
 
     def clear_staged_candidate_residuals(self) -> None:
         self._staged_candidate_residuals = None
@@ -1875,6 +1891,8 @@ class SubjectVMRuntime:
             emission_support_node = node_mask
             emission_support_edge = edge_mask
             self._staged_emission_carriers = None
+            self.emission_carrier_accounting["consumed_batches"] += 1
+            self.emission_carrier_accounting["consumed_rows"] += int(staged.size)
         result = execute_activation(
             self.storage,
             rows=rows,
@@ -2003,6 +2021,7 @@ class SubjectVMRuntime:
                             np.asarray(batch.rows, dtype=np.int32)
                         ],
                         structural_token_ports_rows=structural_ports,
+                        row_convention=SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_POSITIONAL,
                     )
                     self.last_emission_credit_snapshots = emission_snapshots
 

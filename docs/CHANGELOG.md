@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.221.0 — E3 emission snapshot row-contract governance
+
+- 将 emission-credit snapshot ABI 升为 v2：builder 必须显式声明 `positional`（已按候选行选取）或 `indexed`（完整容量按稳定行号索引），不再根据数组 shape 猜测；normalized 与 builder 拒绝负/重复/越界行、before/after 错配及 structural-port 长度错配。
+- 补充同形状歧义、多行 indexed/positional 与负行回归；该修复只关闭证据完整性 P0，不产生自然 carrier 消费或 emission-learning 能力结论。
+
 ## v0.220.0 — E6 continuous probe + emission-snapshot row-convention fix
 
 - 修复共享运行时潜在缺陷：`build_emission_credit_snapshot` 此前把 `rows` 同时当作绑定键与位置索引，多实体生产路径（发射行 ≠ 前缀行）必然抛错；现支持双约定——调用方可传已按发射行选好的位置子集（count 对齐）或旧式全量载体数组。回归测试覆盖位置约定。

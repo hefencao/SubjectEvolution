@@ -216,10 +216,11 @@ def main() -> None:
         "ticks": int(sim.tick),
         "episodes_with_candidates": emissions,
         "scheduling_accounting": dict(sim.subject_vm.emission_credit_scheduling_accounting),
-        "carrier_consumption_ticks": int(
+        "ordinary_feedback_updated_targets": int(
             getattr(sim.subject_vm.feedback_plasticity_accounting, "updated_nodes", 0)
             + getattr(sim.subject_vm.feedback_plasticity_accounting, "updated_edges", 0)
         ),
+        "carrier_accounting": dict(sim.subject_vm.emission_carrier_accounting),
         "note": "natural mode: no caller-side residual staging anywhere in the loop",
     }
     (out / "probe_report.json").write_text(

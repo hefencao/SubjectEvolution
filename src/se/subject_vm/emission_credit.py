@@ -12,7 +12,21 @@ from dataclasses import dataclass
 
 import numpy as np
 
-SUBJECT_VM_EMISSION_CREDIT_SCHEMA = "se-subject-vm-emission-credit-carrier-v1"
+SUBJECT_VM_EMISSION_CREDIT_SCHEMA = "se-subject-vm-emission-credit-carrier-v2"
+
+# The carrier arrays are either already row-selected (``positional``) or are
+# full-capacity arrays addressed by ``rows`` (``indexed``).  This must be an
+# explicit call-site contract: inferring the convention from the first
+# dimension is ambiguous whenever the selected subset happens to have the
+# same size as the full carrier array.
+SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_POSITIONAL = "positional"
+SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_INDEXED = "indexed"
+_ROW_CONVENTIONS = frozenset(
+    {
+        SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_POSITIONAL,
+        SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_INDEXED,
+    }
+)
 
 
 @dataclass(frozen=True)
@@ -20,6 +34,7 @@ class SubjectVMEmissionCreditSnapshotBatch:
     """One captured emission step; exact binding target for delayed evidence."""
 
     schema: str
+    row_convention: str
     tick: int
     rows: np.ndarray
     cognition_ordinals: np.ndarray
@@ -37,8 +52,14 @@ class SubjectVMEmissionCreditSnapshotBatch:
         count = rows.size
         if self.schema != SUBJECT_VM_EMISSION_CREDIT_SCHEMA:
             raise ValueError("unsupported subject_vm emission credit schema")
-        if rows.ndim != 1 or np.unique(rows).size != count:
-            raise ValueError("emission credit snapshot rows must be unique")
+        if self.row_convention not in _ROW_CONVENTIONS:
+            raise ValueError("unsupported emission credit row convention")
+        if (
+            rows.ndim != 1
+            or np.unique(rows).size != count
+            or np.any(rows < 0)
+        ):
+            raise ValueError("emission credit snapshot rows must be unique and non-negative")
         ordinals = np.asarray(self.cognition_ordinals, dtype=np.int32)
         if ordinals.shape != (count,) or np.any(ordinals <= 0):
             raise ValueError("emission credit cognition ordinals must align and be positive")
@@ -56,6 +77,7 @@ class SubjectVMEmissionCreditSnapshotBatch:
             raise ValueError("emission credit structural ports must align")
         return SubjectVMEmissionCreditSnapshotBatch(
             schema=self.schema,
+            row_convention=self.row_convention,
             tick=int(self.tick),
             rows=rows.copy(),
             cognition_ordinals=ordinals.copy(),
@@ -85,11 +107,23 @@ def build_emission_credit_snapshot(
     before_edge_eligibility_gate: np.ndarray,
     after_edge_eligibility_gate: np.ndarray,
     structural_token_ports_rows: list[list[int]],
+    row_convention: str,
 ) -> SubjectVMEmissionCreditSnapshotBatch:
-    """Build one normalized snapshot from explicit before/after carrier copies."""
+    """Build one normalized snapshot from explicit before/after carrier copies.
+
+    ``row_convention=\"positional\"`` means every carrier array is already
+    selected in the same order as ``rows``.  ``row_convention=\"indexed\"``
+    means every carrier array covers the full row capacity and is indexed by
+    ``rows``.  The caller must choose one; the builder never guesses from
+    array shape.
+    """
 
     rows_arr = np.asarray(rows, dtype=np.int32)
     count = int(rows_arr.size)
+    if row_convention not in _ROW_CONVENTIONS:
+        raise ValueError("unsupported emission credit row convention")
+    if rows_arr.ndim != 1 or np.unique(rows_arr).size != count or np.any(rows_arr < 0):
+        raise ValueError("emission credit snapshot rows must be unique and non-negative")
 
     def _net(after: np.ndarray, before: np.ndarray) -> np.ndarray:
         after_arr = np.asarray(after, dtype=np.float32)
@@ -98,23 +132,31 @@ def build_emission_credit_snapshot(
             raise ValueError("emission credit snapshot before/after shapes differ")
         if np.any(~np.isfinite(after_arr)) or np.any(~np.isfinite(before_arr)):
             raise ValueError("emission credit snapshot carriers must be finite")
-        if after_arr.shape[0] == count:
-            # Positional convention: caller already selected exactly the rows.
+        if after_arr.ndim == 0:
+            raise ValueError("emission credit snapshot carriers must have row dimension")
+        if row_convention == SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_POSITIONAL:
+            if after_arr.shape[0] != count:
+                raise ValueError(
+                    "positional emission credit carriers must align with selected rows"
+                )
             return (after_arr - before_arr).astype(np.float32)
-        # Legacy convention: full carrier arrays indexed by the row ids.
-        if count and int(rows_arr.max()) >= min(after_arr.shape[0], before_arr.shape[0]):
+        # Indexed convention: full carrier arrays indexed by stable row ids.
+        if count and int(rows_arr.max()) >= after_arr.shape[0]:
             raise ValueError("emission credit snapshot rows exceed carrier rows")
         return (after_arr[rows_arr] - before_arr[rows_arr]).astype(np.float32)
 
     net_node = _net(after_node_eligibility, before_node_eligibility)
     net_fast = _net(after_node_eligibility_fast, before_node_eligibility_fast)
     net_edge = _net(after_edge_eligibility_gate, before_edge_eligibility_gate)
+    if len(structural_token_ports_rows) != count:
+        raise ValueError("emission credit structural ports must align with rows")
     width = max((len(p) for p in structural_token_ports_rows), default=1)
     ports = np.full((count, max(width, 1)), -1, dtype=np.int16)
     for i, row_ports in enumerate(structural_token_ports_rows):
         ports[i, : len(row_ports)] = row_ports
     return SubjectVMEmissionCreditSnapshotBatch(
         schema=SUBJECT_VM_EMISSION_CREDIT_SCHEMA,
+        row_convention=row_convention,
         tick=int(tick),
         rows=rows_arr.copy(),
         cognition_ordinals=np.asarray(cognition_ordinals, dtype=np.int32).copy(),
@@ -158,6 +200,8 @@ def apply_emission_credit(
 
 __all__ = [
     "SUBJECT_VM_EMISSION_CREDIT_SCHEMA",
+    "SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_POSITIONAL",
+    "SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_INDEXED",
     "SubjectVMEmissionCreditSnapshotBatch",
     "apply_emission_credit",
     "build_emission_credit_snapshot",
