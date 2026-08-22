@@ -3355,7 +3355,7 @@
     },
     {
       "id": "SUBJECT-NN-R5-STAGE-B",
-      "status": "DESIGN_FROZEN_IMPLEMENTATION_PENDING_TARGET_FREEZE",
+      "status": "RUNNER_DELIVERED_G1_INTEGRATION_PENDING",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.214_R5_stage_b_压缩资格面板.md",
       "purpose": "Deep-chain compression qualification panel: intact vs credit-cut/memory-cut/relation-permutation/B-reversal arms over preregistered episode budget, with six gates G1-G6 (learning occurred, ordinal reduction >=30% with non-degrading held-out outcome, B-reversal recovery, permutation/novel-entity preservation, directional selective damages, independent assessor).",
@@ -3391,6 +3391,7 @@
       "formal_evidence": false,
       "development_seeds": [77101, 77102, 77103, 77104],
       "next_experiment_ids": [],
+      "result_summary": "Development runner delivered (studies/d1z_subject_vm_r5_stage_b_v1). Fixture-level composition passes G2 ordinal reduction, G3 B-reversal recovery and G5 selective damage across 4 seeds; G1 carrier consumption requires the sim-level settlement->feedback loop (E4 binding writes carriers but E5 consumption reads them only after real settled events), so the panel is honestly partial: no compression claim is made.",
       "interpretation": "Panel design frozen; runner implementation is the next engineering unit. Fresh formal seeds stay unauthorized until canonical target freeze."
     }
   ]
