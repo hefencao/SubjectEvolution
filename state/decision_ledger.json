@@ -1944,6 +1944,18 @@
       "next_experiment_ids": [
         "SUBJECT-NN-WORLD-INTENT"
       ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-NATURAL-TRAJECTORY-RECORDING-GOVERNANCE",
+      "status": "P1_RECORDING_ONLY_NO_CAPABILITY_PROMOTION",
+      "decision": "Accept v0.226 only as a study-local recording-only natural-trajectory observer. Use a fixed finite role-neutral seeded graph substrate and preserve both hits and misses; record candidate target sidecars, pre-mask residuals, ordinary route/settlement, recall/provenance and ObjectiveEvent rows without selecting, ranking or feeding observer classifications back into runtime. Keep target_subject_id distinct from entity target provenance and count target changes only for two addressed ordinary routes separated by a real failure. Do not make X/Y→A→B, Goal persistence, solver, value, planning, selection or topology a generation/support gate. Preserve existing narrow R3/E2/E3/E4/E5/R5 and v0.224 implementations as default-off fallback/control; any generic relation/operator addition requires a new world-substrate mechanism admission.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-NATURAL-TRAJECTORY-OBSERVATION"
+      ],
+      "source_doc": "docs/迭代/v0.226_自然轨迹recording-only观察设计.md",
+      "next_experiment_ids": [
+        "SUBJECT-NN-WORLD-INTENT"
+      ]
     }
   ]
 }

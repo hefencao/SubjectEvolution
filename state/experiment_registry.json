@@ -3591,6 +3591,52 @@
       "next_experiment_ids": [],
       "interpretation": "P0 provenance defects are closed in 0.222.0. The v0.223.0 minimum transport and v0.224.0 pre-mask/resource-exchange control components are supported only as default-off world substrate: candidate-compatible canonical Actions carry stable target/argument/provenance through ordinary intent and settlement; pre-mask factual residuals remain separate from settlement success; signed SHARE source/receiver direction is capacity-bounded; stale/dead/remapped targets, invalid arguments and lifecycle row drift fail closed. This does not implement a generic request/contest/transfer/reproduction operator, candidate arbitration, natural E6 consumption, persistent Goal or a SubjectVM solver. Optional permutation/reversal/cut diagnostics do not define the generated capability. TOPO-T0 remains hard-blocked and the R5 fixture does not qualify this contract.",
       "result_summary": "The source-first world-owner gap is narrowed but not converted into a solver: ActionIntentBatch carries target_entity_id, bounded argument coordinates/values, cognition ordinal and candidate/policy provenance; world-owned materialization resolves live stable identities in one immutable snapshot; ObjectiveEvent snapshots retain target/argument provenance. v0.224 adds a default-off pre-mask supply/demand residual stage and a role-neutral signed energy/raw-resource SHARE control with explicit physical source/receiver sidecars and ordinary capacity arbitration. Legacy/disabled paths remain equivalent, and invalid/stale/dead/row-drift cases fail closed. No natural X/Y→A→B trajectory, generic operator, candidate ranking, Goal persistence, natural E6 consumption, value or planning claim is made. Existing narrow fixtures remain default-off fallback/control."
+    },
+    {
+      "id": "SUBJECT-NN-WORLD-INTENT-NATURAL-OBSERVATION",
+      "status": "RECORDING_ONLY_PANEL_EXECUTED_NO_QUALIFICATION",
+      "evidence_class": "DEVELOPMENT_PROBE",
+      "source_doc": "docs/迭代/v0.226_自然轨迹recording-only观察设计.md",
+      "purpose": "Observe, without semantic roles or observer feedback, whether a finite seeded role-neutral Subject Graph substrate naturally exposes candidate emissions, entity target sidecars, ordinary settlement feedback and recall/provenance trajectories.",
+      "stop_conditions": [
+        "Stop if X/Y/A/B, Goal, correct target/query, priority, stop, reward/value or solver labels enter graph state, world state or generation.",
+        "Stop if graph generation, candidate/target selection, silent-graph repair or route interpretation adapts to observed hit rates.",
+        "Stop if observer classification feeds policy, world arbitration, plasticity or graph state, or if a founder-specific chain/second solver is introduced.",
+        "Stop if subject-level target provenance is relabeled as an entity target or missing identity is reconstructed from owner row."
+      ],
+      "support_conditions": [
+        "Every fixed seed and tick, including empty/silent/ambiguous/stale/failed rows, is retained in the recording contract.",
+        "Candidate, pre-mask residual, ordinary route/settlement, recall/provenance and ObjectiveEvent fields remain separately joined by existing row/tick/provenance contracts.",
+        "The panel remains recording-only; hit/miss counts do not become generation gates or capability qualification conditions.",
+        "Existing narrow R3/E2/E3/E4/E5/R5 and v0.224 paths remain default-off fallback/control rather than being deleted or attached as a production shortcut."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNR0-A-EXPOSURE",
+        "HYP-SUBNNR0-B-OWNER",
+        "HYP-SUBNNR0-C-VALUE",
+        "HYP-SUBNNR0-D-SELECTION",
+        "HYP-SUBNNR0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "study-local read-only observation over existing SubjectVM/world owners; no runtime mechanism admission",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-NATURAL-TRAJECTORY-OBSERVATION"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "development_seeds": [
+        91001,
+        91002,
+        91003,
+        91004,
+        91005,
+        91006,
+        91007,
+        91008
+      ],
+      "next_experiment_ids": [],
+      "interpretation": "This panel records sparse natural exposure only. It does not qualify natural X/Y→A→B, Goal persistence, candidate comparison, generic operator semantics, solver/planning/value, learning compression, selection, generalization or topology. Further operator work requires a separate world-substrate mechanism admission.",
+      "result_summary": "Fixed seeds 91001..91008 over 64 ticks were recorded on a finite seeded role-neutral graph substrate. The panel summary preserves addressed candidates, pre-mask residuals, ordinary targeted routes, recall/provenance counts, misses and failures with graph/report hashes. No capability promotion or generation rule change is authorized by this observation."
     }
   ]
 }

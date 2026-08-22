@@ -2408,6 +2408,68 @@
         }
       ],
       "note": "Governance started at P0: keep the probe recording-only, preserve the matched=0 negative, repair carrier-specific observation and E3 row/staging contracts before any natural-consumption or learning claim. No new mechanism is admitted by this issue."
+    },
+    {
+      "issue_id": "ISSUE-SUBJECT-NN-NATURAL-TRAJECTORY",
+      "status": "ACTIVE_RECORDING_ONLY_NO_QUALIFICATION",
+      "question": "在不预装实体角色、Goal、正确 target 或 solver 的有限随机 Subject Graph substrate 中，candidate/address/ordinary feedback 的多步轨迹是否会自然出现？",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBNNNATURAL-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "OPEN_SPARSE_RANDOM_SUBSTRATE_EXPOSURE",
+          "statement": "随机 graph 中表达、端口、phase、gate 与边的稀疏组合可能使 candidate、target sidecar、residual 或 recall 暴露只在部分 seed/row 出现；空图、静默与未寻址结果必须保留，不能用修补规则提高命中率。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-TRAJECTORY-OBSERVATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNNATURAL-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "SUPPORTED_GENERIC_OPERATOR_RELATION_GAPS_OPEN",
+          "statement": "现有 R2/v0.225 只提供 bounded identity/provenance，v0.223/v0.224 只提供中性 target/argument transport 与窄 SHARE/pre-mask control；explicit relation consumer、candidate comparison 与 request/contest/transfer operator 仍缺，不能以 X/Y 专用 route 代替。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-TRAJECTORY-OBSERVATION",
+            "EVID-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
+            "EVID-SUBJECT-NN-WORLD-INTENT-PREMASK-EXCHANGE"
+          ],
+          "next_experiment_ids": [
+            "SUBJECT-NN-WORLD-INTENT"
+          ]
+        },
+        {
+          "id": "HYP-SUBNNNATURAL-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NOT_TESTED_VALUE_NEUTRAL_OBSERVATION",
+          "statement": "recording-only panel 不测试 Goal relevance、residual interpretation 或 endogenous value；不能把 addressed candidate 的出现解释为网络已知道哪一个 target 值得继续。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-TRAJECTORY-OBSERVATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNNATURAL-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_RECORDING_ONLY",
+          "statement": "固定 seed、有限 tick 的观察没有跨代 selection 或长期 trajectory learning；不能据此判断深链是否会被压缩。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-TRAJECTORY-OBSERVATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNNATURAL-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "OPEN_NATURAL_CHAIN_NOT_IDENTIFIABLE_YET",
+          "statement": "当前自然面板尚未提供完整 `X/Y→A→B`、failure-after-target-switch 或 held outcome 反事实；target permutation、availability reversal 与 cuts 只能在自然候选轨迹出现后作为独立 observer 诊断，不能反向成为生成硬门。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-TRAJECTORY-OBSERVATION"
+          ],
+          "next_experiment_ids": []
+        }
+      ],
+      "note": "v0.226 只登记 recording-only panel 与 observer-side join 修正。保留命中与未命中；不新增 Subject Graph 网络、Goal/solver/planner/value/priority/stop/topology owner。"
     }
   ],
   "mechanism_proposals": [

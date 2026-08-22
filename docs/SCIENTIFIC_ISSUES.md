@@ -13,6 +13,7 @@
 | SUBJECT-NN-03 | 多个持续 cognition item 的优先顺序与 route 怎样表达 | R1 已实现 graph-emission ordinal/fixed budget，R2 让 operation 可引用结构 slot；首个 consumer 仍固定为 Shared Recall，一次 activation 多输出/多 consumer route 尚未实现 | 保持 emission order 为唯一顺序；R3 补 candidate consumer route，不加 priority scalar/argmax/semantic stop |
 | SUBJECT-NN-04 | prediction 怎样比较 `candidate(A)` 与 `candidate(B)` | R3/E2 窄 projection 与 v0.224 signed SHARE control 只提供 fixture/control 级 feasibility/residual/world settlement；transport 保留 stable target、bounded arguments 与 ordinal，但不提供 candidate comparison、target-specific selector 或 operator 语义 | 维持窄 projection 与 resource exchange 作为 fallback/control；继续让普通 policy 保持 mask/arbitration 权威，等待自然多候选轨迹后再审查比较与学习，不预装 A/B |
 | SUBJECT-NN-05 | 完整深链怎样经训练压缩成浅映射 | existing plasticity/PC0 transport可复用，但 production 没有 multi-operation trajectory learning contract；R5 仅是窄 fixture | 若自然出现可比较的深链，再用 cognition-depth、credit/memory cuts、relation permutation、availability reversal 与 held transfer 做可选诊断；不得为取得现象预装 shortcut |
+| SUBJECT-NN-06 | 在有限、相对混沌且不预装角色的 graph substrate 中，实体寻址候选、普通结算反馈与多步换 target 是否会自然出现 | v0.226 recording-only panel 已固定随机 graph 规则并保留命中/未命中；自然 candidate/address 暴露不等于 Goal、solver、value 或 `X/Y→A→B` 能力，relation consumer 与通用 request/contest/transfer operator 仍缺 | 继续使用固定 seed/固定 tick 的 recording-only 观察；先按 A/B/C/D/E 审查 exposure、owner、relevance、selection、identifiability，不按命中率改 graph，不把 X/Y/A/B 链写成生成/资格硬门；自然轨迹出现后才可另立可选 observer cuts |
 | PRED-ASSESSOR-01 | objective/world evidence 能否替代 manual prediction scorer | OA0 source contract与 pre-freeze diagnostic保留，未冻结 target | `HOLD_USER_REPRIORITIZED`；fresh `74501..74508` 继续禁止，不阻塞 SUBJECT-NN production work |
 | VALUE-01 | residual/candidate relevance 如何形成内生 value 而非 designer reward；resource0 符号之外的价值形态（上下文条件/多坐标）能否被催化筛选 | Objective-Fact 与 signed residual 只描述事实/误差；SG-57 只关闭 resource0 bounded composition；固定价值 fixture/受控解释属中间件许可层，不进内生主张 | 主线等 carrier/addressing/candidate chain 存在后再定位；候选分支见 PROJECT_STATUS `[CANDIDATE BRANCH]`，逐分支独立准入；禁止固定 energy value 或 correct-target reward |
 | SG-11 | high-confidence policy 下如何内生产生 alternative-Action exposure，并与 delayed credit / retained state 协同 | G4 static recoding 已资格，reversal 未资格；oracle exposure只证明 downstream sufficiency，既有局部 rescue 已冻结 | 当前 parked；未来恢复仍禁止 phase/correct-Action/oracle/latest/terminal selector |
@@ -68,6 +69,22 @@ Subject Graph 网络、第二 solver、priority scalar、semantic stop、Goal ow
 v0.225 的中文设计源为 `docs/迭代/v0.225_选中证据working-set消费治理.md`。本轮不新增
 Goal/solver/planner/value/priority/stop/topology owner，也不因自然轨迹尚未出现而追加 selector 或
 专用 operator。
+
+### 2.4 `v0.226` 自然轨迹 recording-only 治理：先观察，不把稀疏命中倒写成窄 solver
+
+本轮的优先级是观察完整性与架构边界，而不是提高某个链的命中率：
+
+| 优先级 | 问题 | 判定 | 治理动作 |
+|---|---|---|---|
+| P0 | observer 是否把 subject/entity、candidate/residual、ordinary route/settlement 错接 | **已关闭 observer-side 计数偏差**：`target_subject_id` 保持 subject 语义；无 target 的普通 Action 不计入 targeted success/failure；失败后换 target 只连接前后均有 target 的 ordinary route | 保持 exact row/target provenance、完整记录空/静默/歧义/失败；任何缺失 sidecar 不得从 owner row 猜测 |
+| P1 | 有限随机 substrate 是否已经自然暴露可寻址候选与普通 world feedback | **仅 recording-only**：固定 panel 保留 addressed candidate、residual、ordinary targeted route 的命中与未命中；不存在自然 `X/Y→A→B`、Goal persistence 或稳定多步 solver 资格 | 继续固定 seed/tick 观察；命中与未命中都进入 panel summary，不按结果改变 graph 生成或增加 selector/operator |
+| P1 | relation endpoint、candidate comparison 与 request/contest/transfer operator 是否仍由普通 owner 提供 | **开放 owner 缺口**：R2/v0.225 只提供 bounded identity/provenance，v0.224 `SHARE`/pre-mask 只是 fallback/control；不能从自然 target 暴露反推通用语义 | 若未来出现自然多步迹象，先做 source-first owner audit；增加通用 operator 必须另立 world-substrate mechanism admission，不按 X/Y/energy 命名 |
+| P2 | 有价值的窄实现是否会因边界收紧被删除，或重新接成生产 shortcut | **保留**：R3/E2/E3/E4/E5/R5 与 v0.224 路径仍可作 default-off fallback/control 和对照 | 在 capability/decision/evidence claim boundary 中标记窄范围；不得用其 fixture 命中替代自然能力证据 |
+
+v0.226 设计源为 `docs/迭代/v0.226_自然轨迹recording-only观察设计.md`，panel summary 为
+`studies/d1z_subject_vm_natural_trajectory_observation_v1/panel_summary.json`。本轮不新增
+Subject Graph 网络、Goal/solver/planner/value/priority/stop/topology owner；`X/Y→A→B`
+仍是自然轨迹出现后的可读 observer 锚点，不是生成合同。
 
 
 ## 3. X/Y→A→B 当前识别问题

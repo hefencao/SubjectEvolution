@@ -1,0 +1,146 @@
+from __future__ import annotations
+
+import importlib.util
+from pathlib import Path
+
+import numpy as np
+
+
+PROJECT = Path(__file__).resolve().parents[1]
+MODULE_PATH = (
+    PROJECT
+    / "studies"
+    / "d1z_subject_vm_natural_trajectory_observation_v1"
+    / "run_observation.py"
+)
+SPEC = importlib.util.spec_from_file_location("natural_observation", MODULE_PATH)
+assert SPEC is not None and SPEC.loader is not None
+MODULE = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(MODULE)
+
+
+def _runtime(seed: int):
+    from se.subject_vm import SubjectVMRuntime
+
+    cfg = MODULE.subject_vm_config()
+    rows = np.arange(4, dtype=np.int32)
+    return SubjectVMRuntime.initialize(
+        cfg,
+        entity_capacity=4,
+        active_rows=rows,
+        entity_ids=np.asarray([11, 12, 13, 14], dtype=np.uint64),
+        subject_ids=np.asarray([101, 102, 103, 104], dtype=np.uint64),
+    ), rows, seed
+
+
+def test_random_substrate_is_seeded_and_not_a_named_fixture() -> None:
+    first, rows, seed = _runtime(91001)
+    second, _, _ = _runtime(91001)
+    first_hash = MODULE.randomize_graph_structure(first, rows, seed=seed)
+    second_hash = MODULE.randomize_graph_structure(second, rows, seed=seed)
+    assert first_hash == second_hash
+    assert np.array_equal(first.storage.node_expressed, second.storage.node_expressed)
+    assert np.array_equal(first.storage.edge_source, second.storage.edge_source)
+    assert np.array_equal(first.storage.node_trace_port, second.storage.node_trace_port)
+    assert first_hash != MODULE.randomize_graph_structure(
+        _runtime(91002)[0], rows, seed=91002
+    )
+    # The initializer has no semantic role table or fixed X/Y/A/B wiring.
+    assert not hasattr(first, "goal")
+    assert not hasattr(first, "solver")
+
+
+def test_summary_keeps_natural_observation_recording_only() -> None:
+    records = [
+        {
+            "tick": 1,
+            "candidate_emissions": [
+                {
+                    "row": 0,
+                    "target_entity_id": 11,
+                    "ordinary_route": True,
+                    "world_success": False,
+                },
+                {
+                    "row": 1,
+                    "target_entity_id": 0,
+                    "ordinary_route": True,
+                    "world_success": True,
+                },
+            ],
+            "pre_mask_residuals": [
+                {"residual": -0.2}
+            ],
+            "selected_recall_count": 1,
+            "selected_provenance_ingested": 1,
+            "objective_events": [],
+        },
+        {
+            "tick": 2,
+            "candidate_emissions": [
+                {
+                    "row": 0,
+                    "target_entity_id": 12,
+                    "ordinary_route": True,
+                    "world_success": True,
+                },
+                {
+                    "row": 1,
+                    "target_entity_id": 13,
+                    "ordinary_route": False,
+                    "world_success": True,
+                },
+            ],
+            "pre_mask_residuals": [],
+            "selected_recall_count": 0,
+            "selected_provenance_ingested": 0,
+            "objective_events": [],
+        },
+    ]
+    report = MODULE.summarize_records(records, seed=1, graph_hash="hash")
+    assert report["addressed_target_change_after_failure_count"] == 1
+    assert report["ordinary_targeted_success_count"] == 1
+    assert report["ordinary_targeted_failure_count"] == 1
+    assert report["negative_pre_mask_residual_count"] == 1
+    assert report["goal_or_value_inference_performed"] is False
+    assert report["observer_target_selection_performed"] is False
+    assert report["natural_capability_qualification"] is False
+
+
+def test_target_change_requires_a_later_tick() -> None:
+    records = [
+        {
+            "tick": 1,
+            "candidate_emissions": [
+                {
+                    "row": 0,
+                    "target_entity_id": 11,
+                    "ordinary_route": True,
+                    "world_success": False,
+                },
+                {
+                    "row": 0,
+                    "target_entity_id": 12,
+                    "ordinary_route": True,
+                    "world_success": True,
+                },
+            ],
+            "pre_mask_residuals": [],
+            "selected_recall_count": 0,
+            "selected_provenance_ingested": 0,
+            "objective_events": [],
+        }
+    ]
+    report = MODULE.summarize_records(records, seed=1, graph_hash="hash")
+    assert report["addressed_target_change_after_failure_count"] == 0
+
+
+def test_non_route_candidate_does_not_inherit_ordinary_settlement_result(tmp_path: Path) -> None:
+    report = MODULE.run_observation(output_root=tmp_path, seed=91006, ticks=1)
+    non_route = [
+        candidate
+        for candidate in report["tick_records"][0]["candidate_emissions"]
+        if not candidate["ordinary_route"]
+    ]
+    assert non_route
+    assert all(candidate["world_success"] is None for candidate in non_route)

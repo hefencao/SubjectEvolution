@@ -1,0 +1,38 @@
+{
+  "schema": "se-subject-vm-natural-trajectory-observation-v1",
+  "study_id": "SUBJECT-NN-WORLD-INTENT-NATURAL-OBSERVATION",
+  "status": "RECORDING_ONLY_DESIGN",
+  "panel_summary": "studies/d1z_subject_vm_natural_trajectory_observation_v1/panel_summary.json",
+  "purpose": "Observe whether a finite, seed-derived role-neutral Subject Graph substrate naturally emits multi-step entity-addressed candidate/residual/feedback trajectories after the world-intent transport components are available.",
+  "production_runtime_modified": false,
+  "founder_wiring": false,
+  "semantic_roles_preinstalled": false,
+  "observer_selection_oracle": false,
+  "goal_value_solver_injected": false,
+  "graph_generation_rule": {
+    "kind": "seeded_role_neutral_random_substrate",
+    "per_row_expression": "independent Bernoulli over finite node capacity",
+    "ports": "uniformly sampled from existing bounded ABI coordinates",
+    "edges": "uniformly sampled finite zero/one-delay edges respecting phase validity",
+    "feedback": "ordinary Objective-Fact ingress only; no E3/E4/E5 carrier consumption"
+  },
+  "stop_conditions": [
+    "Stop if the runner assigns X/Y/A/B, Goal, correct target, correct query, priority, stop, reward or value labels to SubjectVM inputs.",
+    "Stop if the runner selects or ranks a candidate/target, repairs a silent graph, or changes graph generation after observing hit rates.",
+    "Stop if a founder-specific hand-wired chain, inherited SubjectObjectIntentSystem route, or second solver/planner is used.",
+    "Stop if observer classification is fed back into graph state, policy, world arbitration or learning."
+  ],
+  "recording_conditions": [
+    "Record every seed and every tick, including empty graph, silent, ambiguous, stale and failed rows.",
+    "Record candidate identity/arguments only when supplied by the existing bounded provenance owner.",
+    "Record pre-mask residuals as ordinary facts and settlement feedback separately.",
+    "Record target changes after failure only as observer-side event ordering; do not make them a generation gate."
+  ],
+  "optional_diagnostics_after_observation": [
+    "target permutation",
+    "availability reversal",
+    "memory/credit cuts",
+    "relation provenance cut"
+  ],
+  "claim_boundary": "Recording-only observer trajectory evidence. No natural X/Y→A→B, Goal persistence, solver, planning, value, selection, topology or generalization claim is authorized by this study. Existing narrow R3/E2/E3/E4/E5/R5 and v0.224 routes remain default-off fallback/control."
+}
