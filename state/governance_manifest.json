@@ -33,8 +33,8 @@
   "active_task": {
     "id": "SUBJECT-NN-R3",
     "type": "EXPERIMENT",
-    "status": "ADMITTED_DESIGN_FROZEN_IMPLEMENTATION_PENDING",
-    "purpose": "Close the ordinal-0 breakpoint: default-off parameterized candidates plus solver-facing pre-mask prediction return coordinate-preserving objective residuals while ordinary policy keeps final mask/sampling/arbitration authority."
+    "status": "COMPLETE_COMPONENT_SUPPORTED",
+    "purpose": "Default-off parameterized candidates plus pre-mask solver-facing residual evaluation are component-supported; graph-learned candidate emission, Goal persistence and X/Y->A->B integration remain open under the frozen boundary."
   },
   "active_experiment_id": "SUBJECT-NN-R3",
   "next_experiment_ids": [],
@@ -124,7 +124,8 @@
     "DEC-SUBJECT-NN-R0-ARCHITECTURE",
     "DEC-SUBJECT-NN-R1-ORDERED-OPERATION",
     "DEC-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET",
-    "DEC-SUBJECT-NN-R3-CANDIDATE-RESIDUAL-ADMISSION"
+    "DEC-SUBJECT-NN-R3-CANDIDATE-RESIDUAL-ADMISSION",
+    "DEC-SUBJECT-NN-R3-CANDIDATE-RESIDUAL-COMPONENT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

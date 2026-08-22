@@ -2390,6 +2390,21 @@
         "src/se/env/gpu.py"
       ],
       "claim_boundary": "Neutral bounded entity/relation reference and partner-fact ingress component only. No automatic selected-ThoughtEvent ingestion, semantic relation meaning, generic Action candidate target/arguments, pre-mask infeasible residual, autonomous A/B solving, multi-evidence recall, Goal completion, trajectory compression, value, planner, Desire or topology claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-R3-CANDIDATE-RESIDUAL-COMPONENT",
+      "experiment_id": "SUBJECT-NN-R3",
+      "class": "ENGINEERING_COMPONENT",
+      "status": "SUPPORTED_DEFAULT_OFF_FULL_VALIDATED",
+      "summary": "Default-off SubjectVMActionCandidateBatch stores only Action identity, R2 entity reference slots, bounded Objective-Fact argument coordinates and cognition-ordinal provenance. Pure evaluate_action_candidates returns coordinate-preserving signed residuals and feasibility evidence from caller-assembled objective supply/demand facts without ranking, value interpretation or live writes. A gated pre-mask-action-candidate-residual-ingress-v1 feedback segment ([present, feasible, residual, identity-bound], clip-bounded) is staged once per activation and consumed same-tick; disabled schema keeps legacy widths byte-identical. Mechanism tests cover REPRODUCE-insufficient, candidate(A)-insufficient vs candidate(B)-viable, reciprocal binding swap following supply rather than labels, residual-cut, staging mismatch fail-closed and bounded FULL relative to baseline.",
+      "artifacts": [
+        "docs/迭代/v0.204_R3_完整candidate与feasibility_residual回流.md",
+        "src/se/subject_vm/action_candidate.py",
+        "src/se/subject_vm/feedback_ingress.py",
+        "src/se/subject_vm/runtime.py",
+        "tests/test_subject_vm_action_candidate_r3.py"
+      ],
+      "claim_boundary": "Component only: candidates are caller/study-constructed for mechanism verification; the graph does not yet learn to emit them, residuals are not value, Goal persistence is not claimed, automatic recall ingestion/multi-evidence recall/trajectory compression stay in later slices."
     }
   ]
 }

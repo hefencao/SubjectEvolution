@@ -1524,13 +1524,26 @@
     {
       "id": "DEC-SUBJECT-NN-R3-CANDIDATE-RESIDUAL-ADMISSION",
       "status": "ADMITTED_BOUNDARY_ACTIVE",
-      "decision": "Admit the SUBJECT-NN-R3 slice under the frozen source contract docs/迭代/v0.203_R3_完整candidate与feasibility_residual回流.md: a default-off parameterized candidate ABI (Action identity + R2 entity reference slots + bounded Objective-Fact argument coordinates + provenance) plus a solver-facing prediction route that evaluates intents still forbidden by the ordinary feasibility mask and returns coordinate-preserving objective residuals through the existing neutral ingress. Ordinary policy keeps mask/sampling/arbitration authority; PRED-OW0 commitment semantics are unchanged; residuals are facts, not utility. Deterministic mechanism tests (REPRODUCE-insufficient, candidate(A)-insufficient, candidate(B)-viable with reciprocal recoding and residual/mask cuts) precede any training or evolution panel. No Goal owner, semantic stop, multi-evidence recall, trajectory compression, value/Q/planner/Desire/topology is admitted by this decision; TOPO-T0 stays hard-blocked.",
+      "decision": "Admit the SUBJECT-NN-R3 slice under the frozen source contract docs/迭代/v0.204_R3_完整candidate与feasibility_residual回流.md: a default-off parameterized candidate ABI (Action identity + R2 entity reference slots + bounded Objective-Fact argument coordinates + provenance) plus a solver-facing prediction route that evaluates intents still forbidden by the ordinary feasibility mask and returns coordinate-preserving objective residuals through the existing neutral ingress. Ordinary policy keeps mask/sampling/arbitration authority; PRED-OW0 commitment semantics are unchanged; residuals are facts, not utility. Deterministic mechanism tests (REPRODUCE-insufficient, candidate(A)-insufficient, candidate(B)-viable with reciprocal recoding and residual/mask cuts) precede any training or evolution panel. No Goal owner, semantic stop, multi-evidence recall, trajectory compression, value/Q/planner/Desire/topology is admitted by this decision; TOPO-T0 stays hard-blocked.",
       "evidence_ids": [
         "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
         "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
         "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT"
       ],
-      "source_doc": "docs/迭代/v0.203_R3_完整candidate与feasibility_residual回流.md",
+      "source_doc": "docs/迭代/v0.204_R3_完整candidate与feasibility_residual回流.md",
+      "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-R3-CANDIDATE-RESIDUAL-COMPONENT",
+      "status": "COMPONENT_SUPPORTED_BOUNDARY_ACTIVE",
+      "decision": "Accept the v0.204.0 R3 component: default-off SubjectVMActionCandidateBatch (Action identity + R2 entity reference slots + bounded Objective-Fact argument coordinates + cognition-ordinal provenance), pure evaluate_action_candidates over caller-assembled objective supply/demand returning coordinate-preserving signed residuals with feasibility evidence, and the gated pre-mask-action-candidate-residual-ingress-v1 feedback segment staged once per activation. Bounded FULL completed relative to the admission baseline; legacy disabled-schema widths stay byte-identical. Boundary: candidates are caller/study-constructed for mechanism verification, not graph-learned emissions; residuals are facts not value; infeasible candidates are never executed; Goal persistence, automatic recall ingestion, multi-evidence recall, trajectory compression, value/Q/planner/Desire/topology remain unclaimed and TOPO-T0 stays hard-blocked.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
+        "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
+        "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
+        "EVID-SUBJECT-NN-R3-CANDIDATE-RESIDUAL-COMPONENT"
+      ],
+      "source_doc": "docs/迭代/v0.204_R3_完整candidate与feasibility_residual回流.md",
       "next_experiment_ids": []
     }
   ]

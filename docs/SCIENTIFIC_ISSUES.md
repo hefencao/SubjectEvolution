@@ -8,10 +8,10 @@
 
 | ID | 当前问题 | 已知边界 | 下一合法动作 |
 |---|---|---|---|
-| SUBJECT-NN-01 | persistent Goal 如何在 candidate infeasible 后保留，并与 feasibility/prediction residual 并存 | 当前 policy mask 会在 sample 前删除资源不足的 `REPRODUCE`，未满足 intent/residual 不回 Subject Graph | pre-mask candidate/result ABI 已由 R3 准入合同冻结（v0.203 source doc）；进入实现与 mechanism test；residual 仍不得成为 fixed utility 或 semantic subgoal，Goal 样持久性不由本切片声称 |
+| SUBJECT-NN-01 | persistent Goal 如何在 candidate infeasible 后保留，并与 feasibility/prediction residual 并存 | 当前 policy mask 会在 sample 前删除资源不足的 `REPRODUCE`，未满足 intent/residual 不回 Subject Graph | v0.204.0 组件已实现 pre-mask candidate ABI 与 objective residual 回流（bounded FULL 通过）；被否定 candidate 的 identity/address 保持可引用；Goal 样持久性仍不由本切片声称，residual 不得成为 fixed utility |
 | SUBJECT-NN-02 | 图怎样在 A/B 等实体与 A—B relation 间形成可学习的地址与候选 | R2 已实现 bounded neutral entity/relation slot、partner fact ingress 与 exact-one graph reference binding；selected recall 尚未自动更新 working set，Action target consumer 不存在 | R3 复用 R2 reference 构建 candidate；R4 再补 automatic recall/multi-evidence update，继续保留 permutation/remap/stale controls |
 | SUBJECT-NN-03 | 多个持续 cognition item 的优先顺序与 route 怎样表达 | R1 已实现 graph-emission ordinal/fixed budget，R2 让 operation 可引用结构 slot；首个 consumer 仍固定为 Shared Recall，一次 activation 多输出/多 consumer route 尚未实现 | 保持 emission order 为唯一顺序；R3 补 candidate consumer route，不加 priority scalar/argmax/semantic stop |
-| SUBJECT-NN-04 | prediction 怎样比较 `candidate(A)` 与 `candidate(B)` | current candidate projection只含 feasibility 已允许的 canonical Action，不含 target/resource arguments | R3 已准入：按冻结合同实现 pre-mask `Action + target + bounded arguments -> predicted facts/residual`；最终执行 mask/arbitration 权威仍归 ordinary policy |
+| SUBJECT-NN-04 | prediction 怎样比较 `candidate(A)` 与 `candidate(B)` | current candidate projection只含 feasibility 已允许的 canonical Action，不含 target/resource arguments | 组件已支持 pre-mask `Action + target + bounded arguments -> residual/feasibility`；`candidate(A)/candidate(B)` 比较的**自发使用**仍待 emission-learning；最终 mask/arbitration 权威归 ordinary policy |
 | SUBJECT-NN-05 | 完整深链怎样经训练压缩成浅映射 | existing plasticity/PC0 transport可复用，但 production 没有 multi-operation trajectory learning contract | 完整链先可执行；再做 cognition-depth、credit/memory cuts、relation permutation、availability reversal 与 held transfer |
 | PRED-ASSESSOR-01 | objective/world evidence 能否替代 manual prediction scorer | OA0 source contract与 pre-freeze diagnostic保留，未冻结 target | `HOLD_USER_REPRIORITIZED`；fresh `74501..74508` 继续禁止，不阻塞 SUBJECT-NN production work |
 | VALUE-01 | residual/candidate relevance 如何形成内生 value 而非 designer reward；resource0 符号之外的价值形态（上下文条件/多坐标）能否被催化筛选 | Objective-Fact 与 signed residual 只描述事实/误差；SG-57 只关闭 resource0 bounded composition；固定价值 fixture/受控解释属中间件许可层，不进内生主张 | 主线等 carrier/addressing/candidate chain 存在后再定位；候选分支见 PROJECT_STATUS `[CANDIDATE BRANCH]`，逐分支独立准入；禁止固定 energy value 或 correct-target reward |
@@ -21,7 +21,7 @@
 | LANG-01 | signal/communication 何时可称语言或认知 token | transport 与部分 communication substrate 已有，跨情境组合、指称与未见组合未资格 | 必须有符号置换、未见组合、因果使用与成本控制；不得把固定路标码叫词义 |
 | TOPO-T0 | 固定拓扑在何种观察下可解锁结构变异审查 | 所有 lifetime 学习目前限于固定拓扑参数级；cognition gap 本身不构成新增 topology owner 的理由 | 解锁判据（预先冻结）：固定拓扑下出现可复现的"参数学习不足以关闭的 cognition gap"，且 A/B/D/E 解释已逐项排除；此时才准入独立 mechanism-admission review。继续禁止以扩 audit、selector 或阈值代偿 |
 | SUBSTRATE-01 | 声明容量与执行容量不一致如何处置（`node_state_width`） | `node_state_width` 是全局 config 维度（非个体可遗传变异），storage 分配 `(e,n,d≤64)` 而 execution 只读写 coordinate 0；声明容量对表型无影响，违反 PROJECT_GOVERNANCE §4.5 声明=执行原则 | 二选一：R 线需要多坐标 recurrent state 时实现真实读写；否则收紧 config 校验为 `==1`。不得长期保留"声明可选但执行无效"的配置面 |
-| SUBJECT-NN-R3-IMPL | R3 冻结合同的实现与 deterministic mechanism test | 合同已冻结：default-off parameterized candidate ABI + pre-mask solver-facing prediction/residual 回流；policy 保持最终 mask/sampling 权威（见 v0.203 source doc 与 experiment_registry 停止/支持条件） | 按 stop-first 顺序实现最小机制测试：`REPRODUCE insufficient` → `candidate(A) insufficient` → `candidate(B) viable`，reciprocal recoding 与 residual/mask cut 强制；checkpoint bump 显式并保留兼容路径 |
+| SUBJECT-NN-R3-COMPONENT | 图何时能**自己形成并学习发射** candidate operation（而非 caller/study 构造） | v0.204.0 组件已支持：candidate ABI、objective residual 评估与 gated ingress 通过 mechanism tests 与 bounded FULL 55/55；候选目前由 caller/study 显式构造，图尚未学会在 ordinal 序列中自发产生 candidate emission（C 类 value/relevance 学习开放） | 在 R4/R5 前评估是否需要独立 emission-learning 切片；禁止 harness/oracle 代答 candidate 形成；residual 仍不得成为 value |
 
 ## 3. X/Y→A→B 当前识别问题
 

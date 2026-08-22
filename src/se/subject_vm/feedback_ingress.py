@@ -10,11 +10,12 @@ an evolvable network may or may not form useful correspondence.
 from __future__ import annotations
 
 from dataclasses import dataclass
-from typing import Protocol
+from typing import Any, Protocol
 
 import numpy as np
 
 from .config import (
+    SUBJECT_VM_CANDIDATE_RESIDUAL_FACT_WIDTH,
     SUBJECT_VM_FEEDBACK_ACTION_WIDTH,
     SUBJECT_VM_FEEDBACK_EVENT_WIDTH,
     SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH,
@@ -22,6 +23,8 @@ from .config import (
     SUBJECT_VM_KNOWLEDGE_RESPONSE_CONTEXT_BITS,
     SUBJECT_VM_KNOWLEDGE_RESPONSE_OUTCOME_WIDTH,
     SUBJECT_VM_MODULATION_FACT_WIDTH,
+    subject_vm_candidate_residual_feedback_start,
+    subject_vm_candidate_residual_ingress_enabled,
     subject_vm_feedback_event_width,
     subject_vm_prediction_error_feedback_start,
     subject_vm_prediction_error_ingress_enabled,
@@ -233,6 +236,7 @@ def read_latest_objective_feedback(
     knowledge_response: _KnowledgeResponseObservation | None = None,
     prediction_error: _PredictionErrorObservation | None = None,
     recalled_prediction_evidence: _RecalledPredictionEvidenceObservation | None = None,
+    candidate_residual_batch: Any = None,
 ) -> SubjectVMFeedbackIngressBatch:
     """Read the latest settled event only when it strictly predates activation."""
     normalized = storage._rows(rows)
@@ -481,6 +485,36 @@ def read_latest_objective_feedback(
             recalled_prediction_error_selected[index] = True
             recalled_prediction_error_event_ids[index] = requested_event_ids[index]
             recalled_prediction_error_event_ticks[index] = evidence_ticks[index]
+
+    if subject_vm_candidate_residual_ingress_enabled(storage.cfg.feedback_ingress):
+        residual_start = subject_vm_candidate_residual_feedback_start(
+            storage.cfg.feedback_ingress
+        )
+        residual_stop = residual_start + SUBJECT_VM_CANDIDATE_RESIDUAL_FACT_WIDTH
+        residual_clip = float(storage.cfg.feedback_ingress.candidate_residual_clip)
+        if candidate_residual_batch is not None:
+            residual_rows = np.asarray(candidate_residual_batch.rows, dtype=np.int32)
+            if (
+                residual_rows.shape != normalized.shape
+                or not np.array_equal(residual_rows, normalized)
+            ):
+                raise ValueError("candidate residual batch rows mismatch feedback rows")
+            residual_values = np.asarray(
+                candidate_residual_batch.feedback_values(), dtype=np.float32
+            )
+            if residual_values.shape != (count, SUBJECT_VM_CANDIDATE_RESIDUAL_FACT_WIDTH):
+                raise ValueError("candidate residual values shape mismatch")
+            if not np.all(np.isfinite(residual_values)):
+                raise ValueError("candidate residual values must be finite")
+            for index in np.flatnonzero(
+                np.asarray(candidate_residual_batch.present, dtype=bool)
+            ).tolist():
+                clipped = np.clip(
+                    residual_values[index], -residual_clip, residual_clip
+                )
+                clipped[0] = 1.0
+                clipped[3] = residual_values[index, 3]
+                values[index, residual_start:residual_stop] = clipped.astype(np.float32)
 
     return SubjectVMFeedbackIngressBatch(
         tick=int(tick),

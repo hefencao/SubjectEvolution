@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.204.0 — SUBJECT-NN-R3 pre-mask candidate/residual component
+
+- 新增 default-off `SubjectVMActionCandidateBatch` ABI（`se-subject-vm-action-candidate-v1`）：仅保存 Action identity、R2 entity reference slot、bounded Objective-Fact argument coordinates 与 cognition ordinal provenance；无 value/priority/goal 位。
+- 新增纯函数 `evaluate_action_candidates`：对 caller 组装的客观 supply/demand 事实返回 signed residual 与 feasibility evidence；不排名、不做价值解释、不写 runtime 状态。
+- feedback ingress 新增 gated 段 `pre-mask-action-candidate-residual-ingress-v1`：4 维 [present, feasible, residual, identity-bound]，按 `candidate_residual_clip` 截断，runtime 一次性 staging 在同 tick activation 消费；disabled 时 legacy 宽度与行为逐字节不变。
+- deterministic mechanism tests 覆盖 `REPRODUCE insufficient` / `candidate(A) insufficient` / `candidate(B) viable`、reciprocal binding swap 随 supply 翻转而非标签、residual-cut 与 staging 行不匹配 fail-closed。Goal 持久性、自动 recall ingestion、多证据召回与深链压缩不在本切片。
+
 ## v0.203.0 — cognition observability guards
 
 - 新增 `se.analysis.cognition_working_set_telemetry`：把 entity/relation working-set 的 fail-closed accounting 聚合为 resolved/ambiguous 分数与预算判定，快照中的 `accounting` 可直接提取，歧义不再藏在原始计数后面。

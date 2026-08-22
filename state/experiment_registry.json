@@ -2992,9 +2992,9 @@
     },
     {
       "id": "SUBJECT-NN-R3",
-      "status": "ADMITTED_DESIGN_FROZEN_IMPLEMENTATION_PENDING",
+      "status": "COMPLETE_COMPONENT_SUPPORTED",
       "evidence_class": "ENGINEERING_COMPONENT",
-      "source_doc": "docs/迭代/v0.203_R3_完整candidate与feasibility_residual回流.md",
+      "source_doc": "docs/迭代/v0.204_R3_完整candidate与feasibility_residual回流.md",
       "purpose": "Close the ordinal-0 and candidate-comparison breakpoints: evaluate parameterized Action+entity+arguments candidates with solver-facing prediction before the ordinary feasibility mask and return coordinate-preserving objective residuals without deleting the producing intent.",
       "stop_conditions": [
         "Stop if the candidate consumer rewrites Action potentials, policy logits, sampler input or the final feasibility mask arbitration authority.",
@@ -3033,8 +3033,9 @@
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "next_experiment_ids": [],
-      "interpretation": "R3 admission freezes only the contract above; runtime implementation, deterministic mechanism tests and any checkpoint schema bump remain separate accepted engineering slices under this frozen boundary."
+      "interpretation": "R3 admission freezes only the contract above; runtime implementation, deterministic mechanism tests and any checkpoint schema bump remain separate accepted engineering slices under this frozen boundary.",
+      "result_summary": "v0.204.0 delivered the default-off candidate ABI, pure objective residual evaluation and the gated pre-mask residual feedback segment; 6 mechanism tests plus legacy isolation regressions passed and impact-required bounded FULL completed 55/55 batches relative to the R3-admission baseline. Component supported: candidates are still caller/study-constructed, not graph-learned.",
+      "next_experiment_ids": []
     }
   ]
 }

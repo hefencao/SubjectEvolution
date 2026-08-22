@@ -97,6 +97,8 @@ SUBJECT_VM_PREDICTION_ERROR_INGRESS_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_PREDICTION_ERROR_INGRESS_SCHEMA = "latest-settled-objective-fact-prediction-error-v1"
 SUBJECT_VM_RECALLED_PREDICTION_ERROR_INGRESS_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_RECALLED_PREDICTION_ERROR_INGRESS_SCHEMA = "selected-thought-event-prediction-error-v1"
+SUBJECT_VM_CANDIDATE_RESIDUAL_INGRESS_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_CANDIDATE_RESIDUAL_INGRESS_SCHEMA = "pre-mask-action-candidate-residual-ingress-v1"
 SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_SCHEMA = "bounded-heritable-feedback-ingress-v1"
 SUBJECT_VM_FEEDBACK_INGRESS_PHYSICAL_COST_DISABLED_SCHEMA = "disabled"
@@ -145,6 +147,7 @@ SUBJECT_VM_THOUGHT_EVENT_RECALL_CONTENT_MODES = (
     "deterministic-cross-subject-shuffle-control",
 )
 SUBJECT_VM_MODULATION_FACT_WIDTH = 21
+SUBJECT_VM_CANDIDATE_RESIDUAL_FACT_WIDTH = 4
 SUBJECT_VM_FEEDBACK_ACTION_WIDTH = 8
 SUBJECT_VM_FEEDBACK_EVENT_WIDTH = SUBJECT_VM_FEEDBACK_ACTION_WIDTH + SUBJECT_VM_MODULATION_FACT_WIDTH
 SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH = 2
@@ -637,6 +640,8 @@ class SubjectVMFeedbackIngressConfig:
     prediction_error_clip: float = 0.0
     recalled_prediction_error_schema: str = SUBJECT_VM_RECALLED_PREDICTION_ERROR_INGRESS_DISABLED_SCHEMA
     recalled_prediction_error_clip: float = 0.0
+    candidate_residual_schema: str = SUBJECT_VM_CANDIDATE_RESIDUAL_INGRESS_DISABLED_SCHEMA
+    candidate_residual_clip: float = 0.0
     evolution: SubjectVMFeedbackIngressEvolutionConfig = SubjectVMFeedbackIngressEvolutionConfig()
     physical_cost: SubjectVMFeedbackIngressPhysicalCostConfig = SubjectVMFeedbackIngressPhysicalCostConfig()
 
@@ -668,11 +673,27 @@ def subject_vm_recalled_prediction_error_ingress_enabled(cfg: SubjectVMFeedbackI
     )
 
 
+def subject_vm_candidate_residual_feedback_start(cfg: SubjectVMFeedbackIngressConfig) -> int:
+    """Return first coordinate reserved for pre-mask candidate residual facts."""
+    width = subject_vm_recalled_prediction_error_feedback_start(cfg)
+    if subject_vm_recalled_prediction_error_ingress_enabled(cfg):
+        width += int(SUBJECT_VM_MODULATION_FACT_WIDTH)
+    return width
+
+
+def subject_vm_candidate_residual_ingress_enabled(cfg: SubjectVMFeedbackIngressConfig) -> bool:
+    return (
+        cfg.candidate_residual_schema == SUBJECT_VM_CANDIDATE_RESIDUAL_INGRESS_SCHEMA
+    )
+
+
 def subject_vm_feedback_event_width(cfg: SubjectVMFeedbackIngressConfig) -> int:
     """Return the graph-visible feedback width without selecting any event."""
     width = subject_vm_recalled_prediction_error_feedback_start(cfg)
     if subject_vm_recalled_prediction_error_ingress_enabled(cfg):
         width += int(SUBJECT_VM_MODULATION_FACT_WIDTH)
+    if subject_vm_candidate_residual_ingress_enabled(cfg):
+        width += int(SUBJECT_VM_CANDIDATE_RESIDUAL_FACT_WIDTH)
     return width
 
 
@@ -1670,7 +1691,7 @@ def _load_feedback_ingress_config(raw: Any) -> SubjectVMFeedbackIngressConfig:
         return SubjectVMFeedbackIngressConfig()
     if not isinstance(raw, Mapping):
         raise ValueError("subject_vm.feedback_ingress must be an object")
-    allowed = {"schema", "enabled", "fact_clip", "max_ingress_paths", "interaction_event_slots", "interaction_event_routing_schema", "knowledge_response_schema", "knowledge_response_slots", "knowledge_outcome_clip", "prediction_error_schema", "prediction_error_clip", "recalled_prediction_error_schema", "recalled_prediction_error_clip", "evolution", "physical_cost"}
+    allowed = {"schema", "enabled", "fact_clip", "max_ingress_paths", "interaction_event_slots", "interaction_event_routing_schema", "knowledge_response_schema", "knowledge_response_slots", "knowledge_outcome_clip", "prediction_error_schema", "prediction_error_clip", "recalled_prediction_error_schema", "recalled_prediction_error_clip", "candidate_residual_schema", "candidate_residual_clip", "evolution", "physical_cost"}
     unknown = sorted(set(raw) - allowed)
     if unknown:
         raise ValueError(f"unknown subject_vm.feedback_ingress fields: {unknown}")
@@ -1688,6 +1709,8 @@ def _load_feedback_ingress_config(raw: Any) -> SubjectVMFeedbackIngressConfig:
         prediction_error_clip=float(raw.get("prediction_error_clip", 0.0)),
         recalled_prediction_error_schema=str(raw.get("recalled_prediction_error_schema", SUBJECT_VM_RECALLED_PREDICTION_ERROR_INGRESS_DISABLED_SCHEMA)),
         recalled_prediction_error_clip=float(raw.get("recalled_prediction_error_clip", 0.0)),
+        candidate_residual_schema=str(raw.get("candidate_residual_schema", SUBJECT_VM_CANDIDATE_RESIDUAL_INGRESS_DISABLED_SCHEMA)),
+        candidate_residual_clip=float(raw.get("candidate_residual_clip", 0.0)),
         evolution=_load_feedback_ingress_evolution_config(raw.get("evolution")),
         physical_cost=_load_feedback_ingress_physical_cost_config(raw.get("physical_cost")),
     )
@@ -4223,6 +4246,9 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
             if feedback_section.get("recalled_prediction_error_schema", SUBJECT_VM_RECALLED_PREDICTION_ERROR_INGRESS_DISABLED_SCHEMA) == SUBJECT_VM_RECALLED_PREDICTION_ERROR_INGRESS_DISABLED_SCHEMA:
                 feedback_section.pop("recalled_prediction_error_schema", None)
                 feedback_section.pop("recalled_prediction_error_clip", None)
+            if feedback_section.get("candidate_residual_schema", SUBJECT_VM_CANDIDATE_RESIDUAL_INGRESS_DISABLED_SCHEMA) == SUBJECT_VM_CANDIDATE_RESIDUAL_INGRESS_DISABLED_SCHEMA:
+                feedback_section.pop("candidate_residual_schema", None)
+                feedback_section.pop("candidate_residual_clip", None)
             if _disabled_feedback_ingress_evolution_payload(feedback_section.get("evolution")):
                 feedback_section.pop("evolution", None)
             if _disabled_feedback_ingress_physical_cost_payload(feedback_section.get("physical_cost")):

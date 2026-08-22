@@ -22,8 +22,16 @@ from .config import (
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA,
     SUBJECT_VM_BASE_INPUT_PORT_WIDTH,
     SubjectVMConfig,
+    subject_vm_candidate_residual_feedback_start,
+    subject_vm_candidate_residual_ingress_enabled,
     subject_vm_recalled_prediction_error_feedback_start,
     subject_vm_recalled_prediction_error_ingress_enabled,
+)
+from .action_candidate import (
+    SUBJECT_VM_ACTION_CANDIDATE_SCHEMA,
+    SubjectVMActionCandidateBatch,
+    SubjectVMCandidateResidualBatch,
+    evaluate_action_candidates,
 )
 from .entity_relation_working_set import (
     SubjectVMEntityRelationWorkingSetOwner,
@@ -609,6 +617,7 @@ class SubjectVMRuntime:
         self.carried_recall_request = carried_recall_request
         self.entity_relation_working_set_owner = entity_relation_working_set_owner
         self.restore_mode = str(restore_mode)
+        self._staged_candidate_residuals: SubjectVMCandidateResidualBatch | None = None
         self.activation_accounting = (
             activation_accounting or SubjectVMActivationAccounting()
         )
@@ -799,6 +808,37 @@ class SubjectVMRuntime:
     @property
     def entity_relation_working_set_enabled(self) -> bool:
         return self.entity_relation_working_set_owner is not None
+
+    def stage_candidate_residuals(self, batch: SubjectVMCandidateResidualBatch) -> None:
+        """Stage one one-shot pre-mask residual batch for the next activation."""
+
+        if not subject_vm_candidate_residual_ingress_enabled(self.cfg.feedback_ingress):
+            raise ValueError(
+                "staging candidate residuals requires the R3 candidate_residual_schema"
+            )
+        normalized = batch.normalized()
+        capacity = int(self.entity_capacity)
+        if normalized.rows.size and int(np.max(normalized.rows)) >= capacity:
+            raise ValueError("staged candidate residual rows exceed entity capacity")
+        self._staged_candidate_residuals = normalized
+
+    def clear_staged_candidate_residuals(self) -> None:
+        self._staged_candidate_residuals = None
+
+    def evaluate_action_candidates(
+        self,
+        candidates: SubjectVMActionCandidateBatch,
+        *,
+        supply: np.ndarray,
+        demand: np.ndarray,
+    ) -> SubjectVMCandidateResidualBatch:
+        """Evaluate parameterized intents from objective facts without live writes."""
+
+        if not subject_vm_candidate_residual_ingress_enabled(self.cfg.feedback_ingress):
+            raise ValueError(
+                "candidate evaluation requires the R3 candidate_residual_schema"
+            )
+        return evaluate_action_candidates(candidates, supply=supply, demand=demand)
 
     def refresh_entity_relation_working_set(
         self,
@@ -1645,8 +1685,19 @@ class SubjectVMRuntime:
             )
 
         feedback_selection = None
+        staged_candidate_residuals: SubjectVMCandidateResidualBatch | None = None
         if self.cfg.feedback_ingress.enabled:
             normalized_feedback_rows = np.asarray(rows, dtype=np.int32)
+            if subject_vm_candidate_residual_ingress_enabled(self.cfg.feedback_ingress):
+                staged_candidate_residuals = self._staged_candidate_residuals
+                self._staged_candidate_residuals = None
+                if staged_candidate_residuals is not None and not np.array_equal(
+                    np.asarray(staged_candidate_residuals.rows, dtype=np.int32),
+                    normalized_feedback_rows,
+                ):
+                    raise ValueError(
+                        "staged candidate residual rows must match activation rows"
+                    )
             recalled_prediction_evidence = None
             if subject_vm_recalled_prediction_error_ingress_enabled(
                 self.cfg.feedback_ingress
@@ -1681,6 +1732,7 @@ class SubjectVMRuntime:
                 ),
                 prediction_error=self.prediction_owner,
                 recalled_prediction_evidence=recalled_prediction_evidence,
+                candidate_residual_batch=staged_candidate_residuals,
             )
             feedback_cost_batch = build_feedback_physical_cost_batch(
                 self.storage, rows=normalized_feedback_rows, tick=int(tick)

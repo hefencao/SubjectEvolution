@@ -647,6 +647,19 @@
       ],
       "supports": "default-off bounded self/current/recalled entity references, objective partner-energy fact ingress, provenance-bound relation endpoints, stable-ID sidecars excluded from float neural features, exact-one graph structural reference binding, lifecycle/checkpoint ownership, and one immutable view reused across ordered cognition ordinals",
       "does_not_support": "automatic selected-ThoughtEvent to working-set ingestion, semantic relationship meaning, adapter candidate ranking, generic operation routing, Action target/arguments, infeasible-intent residual, autonomous A/B solving, multi-evidence recall, Goal completion, trajectory compression, value/Q/planner/Desire/topology"
+    },
+    {
+      "id": "CAP-SUBJECT-NN-R3-PRE-MASK-CANDIDATE-RESIDUAL",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF",
+      "owner": "Unified Subject Graph feedback ingress + default-off parameterized candidate ABI + pure objective residual evaluation; ordinary policy keeps final mask/sampling/arbitration authority",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
+        "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
+        "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
+        "EVID-SUBJECT-NN-R3-CANDIDATE-RESIDUAL-COMPONENT"
+      ],
+      "supports": "default-off parameterized candidate storage (Action identity + entity slots + bounded argument coordinates + provenance), pre-mask solver-facing evaluation of intents forbidden by the ordinary feasibility mask returning coordinate-preserving signed residuals with feasibility evidence, and one-shot clip-bounded residual ingress into the same activation; reciprocal binding swap follows objective supply rather than labels",
+      "does_not_support": "graph-learned candidate emission, candidate ranking/winner, residual-as-value/reward, execution of infeasible candidates, Goal persistence owner, automatic recall ingestion, multi-evidence recall, autonomous X/Y->A->B solving, trajectory compression, value/Q/planner/Desire/topology"
     }
   ]
 }

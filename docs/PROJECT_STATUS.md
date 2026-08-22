@@ -1,14 +1,14 @@
 # SubjectEvolution 当前项目状态
 
-版本：**0.203.0**
+版本：**0.204.0**
 
 当前状态的机器入口是 `state/governance_manifest.json` 及 capability / experiment / hypothesis / decision / evidence 五个 registry；本页只保留当前能力边界、活动任务与下一合法动作。冻结数字与历史叙事只查 `docs/results/`，长期规则只查 manifest 指向的 `docs/alignment/` owner。
 
 ## 1. 当前活动任务
 
 - active experiment：`SUBJECT-NN-R3`。
-- machine status：`ADMITTED_DESIGN_FROZEN_IMPLEMENTATION_PENDING`。
-- global `next_experiment_ids=[]`；R3 已按 source-first 准入冻结合同（v0.203 source doc + registry 停止/支持条件），实现与 deterministic mechanism test 是接下来的独立工程切片。
+- machine status：`COMPLETE_COMPONENT_SUPPORTED`。
+- global `next_experiment_ids=[]`；R3 组件（candidate ABI + pre-mask residual 回流）已实现并通过 bounded FULL；graph 自发 candidate emission、Goal 持久性与 R4/R5 维持各自准入门槛。
 - Git work type：`[EVOLVE-SUBJECT]`。
 - `PRED-OA0` 保持 `HOLD_USER_REPRIORITIZED`：pre-freeze diagnostic 保留，canonical target 未冻结，fresh `74501..74508` 继续禁止。
 
@@ -84,14 +84,13 @@ R1 关闭 carrier/order 子项，R2 关闭 current partner fact 与 bounded neut
 
 ## 4. 下一合法动作
 
-R3 已准入（`DEC-SUBJECT-NN-R3-CANDIDATE-RESIDUAL-ADMISSION`），下一步是按冻结合同实现，而不是重新设计：
+R3 组件已交付（v0.204.0，`DEC-SUBJECT-NN-R3-CANDIDATE-RESIDUAL-COMPONENT`）。当前开放问题按序：
 
-- 实现 default-off `SubjectVMActionCandidate` ABI：仅存 Action identity、R2 entity reference slots、bounded Objective-Fact argument coordinates 与 provenance；
-- 扩展 solver-facing prediction 使其能评估尚被 ordinary mask 禁止的 intent，返回 predicted facts + feasibility evidence + signed residual；不得复用 PRED-CF0 feasible-only 批语义冒充 pre-mask 覆盖；
-- residual 经既有 neutral ingress 回图，被否定 candidate 的 identity/address 保持可引用；
-- ordinary policy mask/sampling/arbitration 与 PRED-OW0 commitment seam 语义不变；
-- deterministic mechanism test 顺序：`REPRODUCE insufficient` → `candidate(A) insufficient` → `candidate(B) viable`，reciprocal entity recoding 与 residual/mask cut 强制，harness 不供答案；
-- automatic recall→working-set、多证据/visited set 属 R4，trajectory compression 属 R5，继续分别准入。
+1. **candidate emission-learning 评估**（SCIENTIFIC_ISSUES `SUBJECT-NN-R3-COMPONENT`）：图能否在 ordinal 序列中自发形成 candidate operation；禁止 harness/oracle 代答；
+2. **R4 multi-evidence recall / visited set** 与 automatic recall→working-set ingestion：entity/relation 身份接入 ThoughtEvent 寻址一并设计；
+3. **R5 trajectory credit / 深链压缩**：完整链可执行后进行，formal 前置 fixture 迁移性与功效预检；
+4. 热路径向量化 + `normalized()` 缓存（shared runtime 工程单元，需 FULL）；
+5. `SUBSTRATE-01` node_state_width 二选一处置。
 
 ## 5. 当前可复用能力与冻结边界
 
@@ -115,7 +114,8 @@ SubjectEvolution
 │   ├── [DONE] SUBJECT-NN-R0 entity-local cognition architecture boundary
 │   ├── [DONE] SUBJECT-NN-R1 ordered operation carrier / fixed-budget scheduler
 │   ├── [DONE] SUBJECT-NN-R2 bounded entity/relation working set / neutral ingress
-│   ├── [ADMITTED] R3 pre-mask candidate / feasibility residual（design frozen, implementation pending）
+│   ├── [ADMITTED] R3 pre-mask candidate / feasibility residual
+│   │   └── [DONE] v0.204.0 组件实现：candidate ABI + evaluate_action_candidates + gated residual ingress + 6 项 mechanism tests（bounded FULL 55/55 通过）
 │   ├── [HOLD] PRED-OA0 objective assessor preregistration
 │   └── [BLOCKED] TOPO-T0
 ├── [ENGINEERING] state-first governance / bounded FULL impact guard retained
