@@ -2485,6 +2485,19 @@
         "tests/test_subject_vm_e5_consumption_gate.py"
       ],
       "claim_boundary": "Gate component only: no learning policy, no reward participation, no emission-improvement claim; E-line mechanism base is complete with learning policy and R4/R5 separately admittable."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-R5-STAGE-B-DEVELOPMENT",
+      "experiment_id": "SUBJECT-NN-R5-STAGE-B",
+      "class": "DEVELOPMENT",
+      "status": "PARTIAL_G1_G2_G4_G5CREDIT_SUPPORTED_G3_G5MEMORY_NOT_DEMONSTRATED",
+      "summary": "Sim-level credit-consumption loop delivered: every panel episode drives real runtime activations; candidates are graph-produced through the E2 structural-port route, evaluated pre-mask with harness objective supply/demand facts, and viable candidates execute as ordinary fixture physics whose ObjectiveEvent is committed to the runtime; each settlement reduces to the E4 binary sign-consistency fact, is written into exactly one E3 emission carrier, staged once, and consumed by E5-gated plasticity with learned deltas confined to the captured net support. Across 77101..77104 (4/4): G1 learning occurred (intact arm consumed_units>0 with 13/13 bindings); G2 held-out probe ordinal 1 < baseline 2 after [2,2,2,2,2]->[1x7]; G4 role permutation preserved. Not demonstrated: G3 B-reversal recovery (the trained fixed-B shortcut cannot re-suppress B because staged pre-mask residual facts carry no action identity, so any failure releases B) and G5 memory-cut damage (this fixture's solving route consumes residual facts rather than recalled evidence). Independent raw-only assessor reproduces all gate evaluations.",
+      "artifacts": [
+        "studies/d1z_subject_vm_r5_stage_b_v1/run_development.py",
+        "studies/d1z_subject_vm_r5_stage_b_v1/independent_assessment.py",
+        "tests/test_subject_vm_r5_stage_b_loop.py"
+      ],
+      "claim_boundary": "Development panel only on a deterministic single-row fixture: compression claim limited to executed ordinals and completion in this fixture; no general solver/planning/value claim; no formal qualification; fresh formal seeds stay unauthorized until canonical target freeze."
     }
   ]
 }

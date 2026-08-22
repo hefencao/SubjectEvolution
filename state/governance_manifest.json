@@ -31,12 +31,12 @@
   ],
   "active_research_line": "SUBJECT-NN-R3-PRE-MASK-CANDIDATE-RESIDUAL",
   "active_task": {
-    "id": "SUBJECT-NN-R3",
+    "id": "SUBJECT-NN-R5-STAGE-B",
     "type": "EXPERIMENT",
-    "status": "COMPLETE_COMPONENT_SUPPORTED",
-    "purpose": "Default-off parameterized candidates plus pre-mask solver-facing residual evaluation are component-supported; graph-learned candidate emission, Goal persistence and X/Y->A->B integration remain open under the frozen boundary."
+    "status": "DEVELOPMENT_PARTIAL_G1_G2_G4_G5CREDIT_SUPPORTED",
+    "purpose": "Sim-level credit-consumption loop delivered: G1/G2/G4 and G5-credit direction supported 4/4 development seeds; G3 B-reversal recovery and G5 memory-cut damage not demonstrated (identity-free residual facts; residual-fact-based solving route). No compression qualification claim; formal seeds stay unauthorized until canonical target freeze."
   },
-  "active_experiment_id": "SUBJECT-NN-R3",
+  "active_experiment_id": "SUBJECT-NN-R5-STAGE-B",
   "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"
@@ -138,7 +138,8 @@
     "DEC-SUBJECT-NN-E5-CONSUMPTION-GATE-COMPONENT",
     "DEC-SUBJECT-NN-R4-MULTI-EVIDENCE-ADMISSION",
     "DEC-SUBJECT-NN-R5-TRAJECTORY-COMPRESSION-ADMISSION",
-    "DEC-SUBJECT-NN-R5-STAGE-B-PANEL-DESIGN"
+    "DEC-SUBJECT-NN-R5-STAGE-B-PANEL-DESIGN",
+    "DEC-SUBJECT-NN-R5-STAGE-B-SIMLOOP-COMPONENT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

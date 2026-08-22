@@ -1944,7 +1944,11 @@ class SubjectVMRuntime:
                 )
                 self.last_candidate_route_accounting = accounting
                 self.last_emitted_action_candidates = batch
-                if emission_credit_before is not None:
+                if batch is None:
+                    # Silent/ambiguous emission rows: no candidate identity and
+                    # therefore no capturable carrier for this activation.
+                    self.last_emission_credit_snapshots = None
+                elif emission_credit_before is not None:
                     row_positions = {
                         int(r): i for i, r in enumerate(emission_credit_before["rows"].tolist())
                     }

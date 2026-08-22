@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.215.0 — SUBJECT-NN-R5 stage b: sim-level credit-consumption loop
+
+- 面板 runner 重写为 sim-level loop：每 episode 驱动真实 `runtime.activate`；candidate 由图经 E2 结构端口产生，R3 pre-mask 评估，可行 candidate 作为普通 fixture 物理执行并把 ObjectiveEvent 提交进 runtime（真实结算事件）；E4 二元符号一致性事实写入 E3 载体、一次性 staged、E5 门控 plasticity 消费且 learned delta 限制在捕获净支持集。
+- 开发面板（seeds 77101..77104）诚实结果：G1/G2/G4 与 G5 credit-cut 方向 4/4 支持；G3 B-reversal 恢复与 G5 memory-cut 损害未证明（identity-free residual facts / residual-fact-based solving），formal seeds 继续禁止至 canonical target freeze。新增独立 raw-only assessor 与 `tests/test_subject_vm_r5_stage_b_loop.py` loop-closure mechanism tests。
+- 共享运行时修复：route-enabled activation 在静默/歧义 emission（derive 返回 None）时清空 emission-credit 快照而非解引用 null batch（fail-closed）；新增测试覆盖静默发射路径。
+
 ## v0.214.0 — SUBJECT-NN-R5 stage a: trajectory recording
 
 - 新增 default-off `trajectory_recording_enabled`（activation config）：route 发射候选时按 (tick, cognition_ordinal, row) 记录结构化轨迹步骤（Action/entity slot/OF arguments/结构端口集合/E3 载体键 + 净支持集指纹）；`attach_residual` 允许 caller 评估后补录 objective residual/feasibility。

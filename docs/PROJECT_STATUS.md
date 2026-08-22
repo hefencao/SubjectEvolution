@@ -1,14 +1,15 @@
 # SubjectEvolution 当前项目状态
 
-版本：**0.214.0**
+版本：**0.215.0**
 
 当前状态的机器入口是 `state/governance_manifest.json` 及 capability / experiment / hypothesis / decision / evidence 五个 registry；本页只保留当前能力边界、活动任务与下一合法动作。冻结数字与历史叙事只查 `docs/results/`，长期规则只查 manifest 指向的 `docs/alignment/` owner。
 
 ## 1. 当前活动任务
 
-- active experiment：`SUBJECT-NN-R3`。
-- machine status：`COMPLETE_COMPONENT_SUPPORTED`。
-- global `next_experiment_ids=[]`；R3 组件（candidate ABI + pre-mask residual 回流）已实现并通过 bounded FULL；graph 自发 candidate emission、Goal 持久性与 R4/R5 维持各自准入门槛。
+- active experiment：`SUBJECT-NN-R5-STAGE-B`。
+- machine status：`DEVELOPMENT_PARTIAL_G1_G2_G4_G5CREDIT_SUPPORTED`。
+- v0.215.0 已交付 sim-level credit-consumption loop：每个 episode 驱动真实 `runtime.activate` 步骤；candidate 由图自身经 E2 结构端口产生、以 R3 pre-mask 评估；可行 candidate 作为普通 fixture 物理执行并把 ObjectiveEvent 提交进 runtime；结算事实经 E4 精确绑定写入 E3 载体、一次性 staged、由 E5 门控 plasticity 在下一同 row activation 消费（learned delta 限制在捕获净支持集内）。
+- 开发面板 4/4 seeds：G1 学习发生（intact arm consumed_units>0、13/13 bindings）；G2 held-out probe ordinal 1 < 基线 2（[2,2,2,2,2]→[1×7]）；G4 角色置换保持；G5 credit-cut 方向成立（无二元证据则不压缩并漂入不可执行死区）。**未证明**：G3 B-reversal 恢复（训练后的 fixed-B shortcut 无法重新抑制 B——staged pre-mask residual fact 不携带 action identity，任何失败都会释放 B）与 G5 memory-cut 选择性损害（本 fixture 的求解路线消费 residual facts 而非 recalled evidence）。面板诚实部分交付，不作压缩资格声明。
 - Git work type：`[EVOLVE-SUBJECT]`。
 - `PRED-OA0` 保持 `HOLD_USER_REPRIORITIZED`：pre-freeze diagnostic 保留，canonical target 未冻结，fresh `74501..74508` 继续禁止。
 
@@ -73,26 +74,24 @@ R1 关闭 carrier/order 子项，R2 关闭 current partner fact 与 bounded neut
 
 | 链路步骤 | 当前位置 | 关闭切片 |
 |---|---|---|
-| persistent Goal 与 `X.energy insufficient` residual 并存 | **断裂**：feasibility mask 在 sample 前删除不可行 intent，residual 不回图 | R3 |
-| recall/address A 与 A—B evidence 进入 working set | **部分**：R2 显式 provenance seam 可保留 identity/relation；selected ThoughtEvent 尚不自动 ingest，Shared Recall 仍单事件 | R4 |
-| `candidate(target=A)` prediction → insufficient residual | **断裂**：candidate 无 `Action+target+arguments` consumer，prediction 只覆盖 feasibility 已允许的 canonical Action | R3 |
-| 排除 A 后 address B、viable candidate 进 policy | **断裂**：依赖前一步 residual 回流与多证据召回 | R3/R4 |
-| ordinary world feedback 更新 prediction/relation/credit | **已通（bounded）**：PRED-OW0/OE0 一步结算与 Action-conditioned binding、PRED-PC0 过程信用 transport 已支持 | — |
-| 重复训练后深链压缩为浅映射 | **未开始** | R5 |
+| persistent Goal 与 `X.energy insufficient` residual 并存 | **已通（fixture 级）**：R3 candidate ABI + pre-mask residual 回流；stage-b 面板中 REPRODUCE 残差与 Goal 并存 | R3 |
+| recall/address A 与 A—B evidence 进入 working set | **部分**：R4 多证据召回 + identity-only auto-ingestion 组件面完成；本 fixture 求解路线消费 residual facts 而非 recalled evidence（G5-memory 未证明的根因） | R4 |
+| `candidate(target=A)` prediction → insufficient residual | **已通（fixture 级）**：E2 route 图产候选 + R3 评估，A 不足残差回流下一 activation | R3/E2 |
+| 排除 A 后 address B、viable candidate 进 policy | **已通（fixture 级）**：失败残差经 staged ingress 释放 B；训练后首 activation 直发 B（G2） | E2/R3 |
+| ordinary world feedback 更新 prediction/relation/credit | **已通（sim-level）**：结算 ObjectiveEvent 提交 runtime → E4 绑定 → E3 载体 → E5 门控消费（G1） | E3/E4/E5 |
+| 重复训练后深链压缩为浅映射 | **开发支持（fixture 级）**：[2×5]→[1×7]，held-out probe ordinal 1；G3 reversal 恢复未证明 | R5-b |
 
-整体判读：链路尚未越过 ordinal 0。R1/R2 保证的是"若图形成 operation 与结构引用，可按 causal order 跨 activation 保持并被消费"，而形成 residual 与 parameterized candidate 的 owner 全部在 R3 之后。
+整体判读：链路已在确定性单行 fixture 内越过 ordinal 0 并可被二元符号证据压缩；所有结论限于此 fixture 的 ordinals 与 outcome 二维。identity-conditioned negative evidence 与 recall-content 参与决策是当前两个已定位的机制面缺口。
 
 ## 4. 下一合法动作
 
-R3 组件已交付（v0.204.0，`DEC-SUBJECT-NN-R3-CANDIDATE-RESIDUAL-COMPONENT`）。当前开放问题按序：
+R5 stage-b sim-level loop 已交付（v0.215.0，`DEC-SUBJECT-NN-R5-STAGE-B-SIMLOOP-COMPONENT`），开发面板诚实部分：G1/G2/G4/G5-credit 支持，G3/G5-memory 未证明。当前开放问题按序：
 
-1. **E2 已准入**（`DEC-SUBJECT-NN-E2-CANDIDATE-ROUTE-ADMISSION`，v0.206 contract）：实现 default-off token→candidate 生产 route——三组结构端口（8×action / argument 枚举 / 复用 R2 entity refs）、exactly-one-or-zero 解析、fail-closed 计数、只读 `last_emitted_action_candidates`；disabled 时 R1/R2/R3 trace 逐字节不变；
-2. **E3 已准入**（`DEC-SUBJECT-NN-E3-CREDIT-CARRIER-ADMISSION`）：实现 emission 键控 `(tick, ordinal, row)` 资格快照捕获，复用 PC0 exact-binding 回写；学习策略不在本切片；
-3. **emission-learning 学习切片**：载体已就位，何时/如何给分的学习策略需新准入提案；
-4. **R4 multi-evidence recall / visited set** 与 automatic recall→working-set ingestion：entity/relation 身份接入 ThoughtEvent 寻址一并设计；
-5. **R5 已准入**（`DEC-SUBJECT-NN-R5-TRAJECTORY-COMPRESSION-ADMISSION`）：stage-a 轨迹记录先行（深链可执行为前置），stage-b 压缩资格按预注册 cut 组与干预性 depth observer 执行；
-
-5. `SUBSTRATE-01` 已关闭：`node_state_width>1` 属冻结遗留声明容量（stage1/stage3c5 身份），非可遗传变异；多坐标执行留待独立准入切片（GOVERNANCE §4.5 legacy-pin 规则）。
+1. **G3 恢复机制切片**：B-reversal 恢复需要 identity-conditioned negative evidence 或 exploration diversity——staged pre-mask residual ingress 目前不携带 action identity；任何新 ingress 面需要新准入提案（不得把 action-identity 事实变成 correct-label）；
+2. **memory-dependent solving 切片**：G5-memory 要求求解路线真实消费 recalled evidence；需先准入一个 recall-content 参与决策的 fixture 合同；
+3. **canonical target freeze**：上述两切片关闭或显式降级后，才允许冻结 stage-b canonical target 并授权 fresh formal seeds；
+4. **emission-learning 学习策略**：E 线载体已就位，何时/如何给分的学习策略仍需独立准入提案；
+5. `SUBSTRATE-01` 保持关闭：`node_state_width>1` 属冻结遗留声明容量，多坐标执行留待独立准入切片。
 
 ## 5. 当前可复用能力与冻结边界
 
@@ -130,13 +129,15 @@ SubjectEvolution
 │   ├── [ADMITTED] SUBJECT-NN-R4 multi-evidence recall + entity addressing
 │   │   └── [SUBSLICE 1 DONE] v0.211.0 visited set / arena 实体标签 / 有序多证据选择；子切片 1/2/3 已交付（v0.211–v0.213）；R4 组件面完成 ✅
 │   ├── [ADMITTED] SUBJECT-NN-R5 trajectory credit / 深链压缩
-│   │   └── [STAGE A DONE] v0.214.0 轨迹记录组件（carrier 键/指纹/端口/残差补录；bounded FULL 通过）；stage-b 压缩资格待深链端到端验证
+│   │   ├── [STAGE A DONE] v0.214.0 轨迹记录组件（carrier 键/指纹/端口/残差补录；bounded FULL 通过）
+│   │   └── [STAGE B DEV PARTIAL] v0.215.0 sim-level credit-consumption loop：G1/G2/G4/G5-credit 4/4 seeds 支持；G3/G5-memory 未证明（机制面边界，诚实记录）；formal 待 target freeze
 │   ├── [HOLD] PRED-OA0 objective assessor preregistration
 │   └── [BLOCKED] TOPO-T0
 ├── [ENGINEERING] state-first governance / bounded FULL impact guard retained
 │   ├── [DONE] t1 integrity checksum 与 project_version 解耦并刷新 pin（v0.202.0；canonical 载荷剔除版本字段，pin 不再随升版失效）
 │   ├── [DONE] cognition 观测性守卫（v0.203.0）：working-set 歧义遥测聚合、microstep 每 tick 激活成本汇总、`scripts/check_cognition_budget.py` ingress/token 静态预算报告
 │   ├── [DONE] v0.205.0 working-set 热路径向量化：normalized()/neural_input_values 视图内 memoization、bind_operation_references 2D 化、refresh slot 扫描掩码化（插入循环语义逐字节不变）
+│   ├── [DONE] v0.215.0 route 静默/歧义 emission fail-closed 修复：route-enabled activation 无 candidate 时清空 emission-credit 快照，不再解引用 null batch（E2/E3/E5 focused 回归全绿）
 │   └── [DONE] SUBSTRATE-01 关闭：node_state_width>1 为冻结遗留声明容量（非可遗传变异），GOVERNANCE §4.5 增补 legacy-pin 规则；多坐标执行留待独立准入切片
 └── [DOC-GOV] machine registry owns active/next；Markdown owner 不复制历史台账
     └── [DONE] 入口文档稳定化与治理清单入册：README 去版本化并改为使命/成果索引，PROJECT_GOVERNANCE 新增声明容量、legacy 退役判据、冻结校验和易变元数据与入口稳定规则，SCIENTIFIC_ISSUES 登记 TOPO-T0 解锁判据与 SUBSTRATE-01 并补 ENV-01/SG-10，ThoughtEvent 合同同步 recall 底座表述
@@ -144,7 +145,7 @@ SubjectEvolution
 
 ## 7. 交付与验证边界
 
-- shared runtime/config 变化形成工程版本 `0.201.0`，相对基线 `9460b58b` 必须完成 bounded `FULL`，不能用 focused pytest 替代；
-- 实质进度与本页、machine registries、alignment、active iteration source 与 R1 result 必须同 commit；
-- R2 的 claim 只在 governance/docs/version/focused regression 与 bounded FULL 同时通过后成立；
+- shared runtime 变化（v0.215.0 route fail-closed 修复）相对基线必须完成 bounded `FULL`，不能用 focused pytest 替代；
+- 实质进度与本页、machine registries、alignment、active iteration source 必须同 commit；
+- stage-b 的任何资格 claim 只在 governance/docs/version/focused regression、bounded FULL 与 canonical target freeze 同时满足后成立；
 - `.codegraph/` 是本地未跟踪索引，不进入提交。

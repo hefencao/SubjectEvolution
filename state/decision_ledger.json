@@ -1712,5 +1712,20 @@
       ],
       "source_doc": "docs/迭代/v0.213_R5_trajectory_credit与深链压缩.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-R5-STAGE-B-SIMLOOP-COMPONENT",
+      "status": "DEVELOPMENT_PARTIAL_BOUNDARY_ACTIVE",
+      "decision": "Accept the v0.215.0 stage-b sim-level loop delivery: the panel now drives real runtime activations so candidates are graph-produced (E2 route), pre-mask evaluated (R3), executed as ordinary fixture physics with runtime-committed ObjectiveEvents, and settled evidence flows through E4 exact binding into E3 carriers staged for E5-gated consumption confined to captured net support. Development gates G1/G2/G4 and G5-credit direction are supported 4/4 seeds; G3 B-reversal recovery and G5 memory-cut damage are NOT demonstrated and localize to mechanism-base boundaries: staged pre-mask residual facts carry no action identity (any failure releases B), and this fixture's solving route consumes no recalled evidence. No compression qualification claim; formal seeds stay unauthorized until canonical target freeze; G3 recovery or memory-dependent solving require separately admitted slices. The shared-runtime delta in this unit is limited to a fail-closed fix: route-enabled activations with silent/ambiguous emissions now clear emission-credit snapshots instead of dereferencing a null candidate batch.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R3-CANDIDATE-EMISSION-REVIEW",
+        "EVID-SUBJECT-NN-E2-CANDIDATE-ROUTE-COMPONENT",
+        "EVID-SUBJECT-NN-E4-CREDIT-BINDING-COMPONENT",
+        "EVID-SUBJECT-NN-E5-CONSUMPTION-GATE-COMPONENT",
+        "EVID-SUBJECT-NN-R5-STAGE-B-DEVELOPMENT"
+      ],
+      "source_doc": "docs/迭代/v0.214_R5_stage_b_压缩资格面板.md",
+      "next_experiment_ids": []
     }
-  ]}
+  ]
+}
