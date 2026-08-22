@@ -22,6 +22,7 @@ THOUGHT_EVENT_ARENA_SCHEMA_V1 = "se-subject-vm-thought-event-arena-t1-v1"
 THOUGHT_EVENT_ARENA_SCHEMA_V2 = "se-subject-vm-thought-event-arena-t1-v2"
 THOUGHT_EVENT_ARENA_SCHEMA = "se-subject-vm-thought-event-arena-t1-v3"
 THOUGHT_EVENT_FINAL_COGNITION_ORDINAL = np.uint8(255)
+THOUGHT_EVENT_ENTITY_TAG_CAPACITY = 4
 THOUGHT_EVENT_INTERNAL_DOMAIN_BIT = np.uint64(1 << 63)
 THOUGHT_EVENT_INTERNAL_MAX_ENTITY_ID = (1 << 31) - 1
 THOUGHT_EVENT_INTERNAL_MAX_TICK = (1 << 28) - 1
@@ -191,6 +192,7 @@ class SubjectVMThoughtEventArena:
         self.child_reference_count = np.zeros((e, c), dtype=np.uint32)
         self.reactivation_count = np.zeros((e, c), dtype=np.uint32)
         self.last_reactivated_tick = np.full((e, c), -1, dtype=np.int64)
+        self.event_entity_tags = np.zeros((e, c, THOUGHT_EVENT_ENTITY_TAG_CAPACITY), dtype=np.uint64)
 
     @staticmethod
     def snapshot_array_names() -> tuple[str, ...]:
@@ -213,6 +215,7 @@ class SubjectVMThoughtEventArena:
             "child_reference_count",
             "reactivation_count",
             "last_reactivated_tick",
+            "event_entity_tags",
         )
 
     def allocated_nbytes(self) -> int:
@@ -1004,6 +1007,8 @@ class SubjectVMThoughtEventArena:
                     continue
                 if name == "cognition_ordinal" and schema in {THOUGHT_EVENT_ARENA_SCHEMA_V1, THOUGHT_EVENT_ARENA_SCHEMA_V2}:
                     continue
+                if name == "event_entity_tags":
+                    continue  # pre-R4 checkpoints carry no entity tags; zeros default
                 raise ValueError(
                     f"subject_vm ThoughtEvent checkpoint is missing array {name}"
                 )
@@ -1023,6 +1028,90 @@ class SubjectVMThoughtEventArena:
         return type(self).from_snapshot(
             self.cfg, self.entity_capacity, self.snapshot_state()
         )
+
+    def tag_event_entities(
+        self,
+        row: int,
+        event_id: int,
+        entity_ids,
+    ) -> None:
+        """Attach up to THOUGHT_EVENT_ENTITY_TAG_CAPACITY stable entity ids."""
+
+        slot = self._event_slot(int(row), int(event_id))
+        if slot is None:
+            raise ValueError("entity tagging requires a retained event")
+        values = np.asarray(entity_ids, dtype=np.uint64)
+        if values.size > THOUGHT_EVENT_ENTITY_TAG_CAPACITY:
+            raise ValueError("entity tag capacity exceeded")
+        if np.any(values == 0):
+            raise ValueError("entity tags must be positive stable ids")
+        self.event_entity_tags[int(row), slot, : values.size] = values
+
+    def event_slots_tagged_with(self, row: int, entity_id: int, *, before_tick: int, excluded_ids=()):
+        """Retained strict-prior slots tagged with entity_id, newest first."""
+
+        excluded = {int(v) for v in excluded_ids}
+        candidates = np.flatnonzero(
+            (self.event_entity_tags[int(row)] == np.uint64(entity_id)).any(axis=1)
+            & self.event_valid[int(row)]
+            & (self.event_tick[int(row)] < int(before_tick))
+        )
+        ordered = sorted(
+            candidates.tolist(),
+            key=lambda slot: (
+                -int(self.event_tick[row, slot]),
+                -int(self.cognition_ordinal[row, slot]),
+                int(self.event_id[row, slot]),
+            ),
+        )
+        return [sl for sl in ordered if int(self.event_id[row, sl]) not in excluded]
+
+    def select_multi_evidence_events(
+        self,
+        row: int,
+        *,
+        tick: int,
+        k: int,
+        visited_ids=(),
+        entity_tag: int | None = None,
+    ):
+        """R4 bounded ordered strict-prior selection (newest-first, deterministic).
+
+        Excludes visited ids, optionally filters by an entity tag, never
+        falls back to latest-prior on zero matches, and consumes no random
+        numbers.  Returns a list of ``(event_id, tick, slot)`` with at most
+        ``k`` entries.
+        """
+
+        if int(k) <= 0:
+            raise ValueError("multi-evidence selection requires positive k")
+        excluded = {int(v) for v in visited_ids}
+        candidates = np.flatnonzero(
+            self.event_valid[int(row)]
+            & (self.event_tick[int(row)] < int(tick))
+        )
+        if entity_tag is not None:
+            tagged = (
+                self.event_entity_tags[int(row)] == np.uint64(entity_tag)
+            ).any(axis=1)
+            candidates = candidates[tagged[candidates]]
+        ordered = sorted(
+            candidates.tolist(),
+            key=lambda sl: (
+                -int(self.event_tick[row, sl]),
+                -int(self.cognition_ordinal[row, sl]),
+                int(self.event_id[row, sl]),
+            ),
+        )
+        results = []
+        for sl in ordered:
+            eid = int(self.event_id[row, sl])
+            if eid in excluded:
+                continue
+            results.append((eid, int(self.event_tick[row, sl]), sl))
+            if len(results) >= int(k):
+                break
+        return results
 
     def diagnostics(self) -> dict[str, Any]:
         return {

@@ -3260,7 +3260,7 @@
     },
     {
       "id": "SUBJECT-NN-R4",
-      "status": "ADMITTED_DESIGN_FROZEN_IMPLEMENTATION_PENDING",
+      "status": "IMPLEMENTATION_SUBSLICE_1_DELIVERED_INGRESS_PENDING",
       "evidence_class": "ENGINEERING_COMPONENT",
       "source_doc": "docs/迭代/v0.210_R4_多证据recall与实体寻址.md",
       "purpose": "Bounded ordered multi-evidence recall with visited-set semantics, entity-addressed recall opt-in schema, and automatic identity-only ingestion of selected-event provenance into the R2 working set.",
@@ -3301,7 +3301,8 @@
       "stop_first_enforced": true,
       "formal_evidence": false,
       "next_experiment_ids": [],
-      "interpretation": "R4 admission freezes the contract above; implementation may deliver sub-slices separately under this boundary. Learning effects remain with later slices."
+      "interpretation": "R4 admission freezes the contract above; implementation may deliver sub-slices separately under this boundary. Learning effects remain with later slices.",
+      "result_summary": "Subslice 1 (v0.211.0) delivered SubjectVMRecallVisitedSet, arena event_entity_tags sidecar with pre-R4 checkpoint tolerance, tag_event_entities/event_slots_tagged_with entity-addressed query and select_multi_evidence_events bounded newest-first ordered selection; 7 deterministic mechanism tests passed. Remaining subslices: RBW0-style multi-coordinate ingress wiring and the sim-level automatic ingestion call site."
     }
   ]
 }

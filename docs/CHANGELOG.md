@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.211.0 — SUBJECT-NN-R4 subslice 1: visited set / entity tags / ordered selection
+
+- 新增 `SubjectVMRecallVisitedSet`（有界有序排除集，显式溢出淘汰计数）。
+- ThoughtEvent arena 新增 `event_entity_tags` sidecar（容量 4，pre-R4 checkpoint 兼容零缺省）与 `tag_event_entities` / `event_slots_tagged_with` / `select_multi_evidence_events`：bounded newest-first 有序 strict-prior 选择，支持 visited 排除与实体标签过滤，零命中零选择。
+- RBW0 式多坐标 ingress 接线与自动 ingestion 的 sim 级调用点属后续子切片；本切片为 owner 级组件。
+
 ## v0.210.0 — SUBJECT-NN-E5 carrier consumption gate
 
 - feedback-plasticity config 新增 default-off `emission_carrier_consumption_enabled`；开启且存在 staged E3 载体时，下一次同 row activation 的 learned delta 严格限于快照净支持集（node fast/slow 与 edge 同步掩码），plasticity owner 内部完成支持集乘法。

@@ -292,6 +292,8 @@ from .emission_credit import (
     apply_emission_credit,
     build_emission_credit_snapshot,
 )
+from .recall_visited import SubjectVMRecallVisitedSet
+from .thought_event import THOUGHT_EVENT_ENTITY_TAG_CAPACITY
 from .action_candidate import (
     SUBJECT_VM_ACTION_CANDIDATE_SCHEMA,
     SUBJECT_VM_CANDIDATE_ROUTE_ACTION_PORT_COUNT,
@@ -697,6 +699,8 @@ __all__ = [
     "apply_emission_credit",
     "build_emission_credit_snapshot",
     "SUBJECT_VM_EMISSION_CREDIT_BINDING_SCHEMA",
+    "SubjectVMRecallVisitedSet",
+    "THOUGHT_EVENT_ENTITY_TAG_CAPACITY",
     "SubjectVMSettlementFact",
     "SubjectVMEmissionCreditBindingResult",
     "apply_matched_settlement_credit",
