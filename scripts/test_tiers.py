@@ -58,6 +58,10 @@ _RESEARCH_EXACT = {
     "test_subject_vm_feedback_structure_interaction_probe.py",
     "test_subject_vm_topology_evolution_sg06a_source_health.py",
     "test_subject_vm_graph_owned_modulation_readout_g12c.py",
+    # PRED-OA0 is a frozen study contract.  Its target/source identity guard
+    # must remain strict and is re-run with the study, not on every shared
+    # runtime FULL after unrelated default-off evolution.
+    "test_subject_vm_pred_oa0_objective_assessor.py",
 }
 
 _HARDWARE_EXACT = {"test_parity.py"}
