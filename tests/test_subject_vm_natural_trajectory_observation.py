@@ -182,3 +182,62 @@ def test_non_route_candidate_does_not_inherit_ordinary_settlement_result(tmp_pat
     ]
     assert non_route
     assert all(candidate["world_success"] is None for candidate in non_route)
+
+
+def test_recording_preserves_generic_provenance_sidecars(tmp_path: Path) -> None:
+    report = MODULE.run_observation(output_root=tmp_path, seed=91006, ticks=1)
+    tick = report["tick_records"][0]
+    assert report["observer_provenance_join_schema"] == (
+        "subject-vm-natural-observer-provenance-v1"
+    )
+    assert tick["candidate_emissions"]
+    candidate = tick["candidate_emissions"][0]
+    for key in (
+        "intent_id",
+        "policy_intent_id",
+        "candidate_action_id",
+        "objective_item_parent_id",
+        "target_entity_present_after_step",
+    ):
+        assert key in candidate
+    assert tick["objective_events"]
+    event = tick["objective_events"][0]
+    for key in (
+        "intent_id",
+        "target_entity_id",
+        "argument_coordinates",
+        "cognition_ordinal",
+        "objective_item_parent_id",
+    ):
+        assert key in event
+
+
+def test_summary_counts_parent_and_event_joins_without_semantic_inference() -> None:
+    report = MODULE.summarize_records(
+        [
+            {
+                "tick": 1,
+                "candidate_emissions": [
+                    {
+                        "row": 0,
+                        "target_entity_id": 11,
+                        "objective_item_parent_id": 91,
+                        "ordinary_route": True,
+                        "world_success": False,
+                    }
+                ],
+                "pre_mask_residuals": [
+                    {"residual": -0.2, "objective_item_parent_id": 91}
+                ],
+                "selected_recall_count": 0,
+                "selected_provenance_ingested": 0,
+                "objective_events": [{"intent_id": 123}],
+            }
+        ],
+        seed=1,
+        graph_hash="hash",
+    )
+    assert report["candidate_parent_provenance_count"] == 1
+    assert report["residual_parent_provenance_count"] == 1
+    assert report["objective_event_intent_provenance_join_count"] == 1
+    assert report["natural_capability_qualification"] is False

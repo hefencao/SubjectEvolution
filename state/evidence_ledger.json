@@ -2950,6 +2950,21 @@
         "docs/alignment/PROCESS_CREDIT_TEACHER_ALIGNMENT.md"
       ],
       "claim_boundary": "Exact parent-provenance feedback component only: no Goal/completion semantics, residual-as-value/reward, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operator, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Existing narrow routes remain default-off fallback/control/对照."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-WORLD-INTENT-OBSERVER-PROVENANCE",
+      "experiment_id": "SUBJECT-NN-WORLD-INTENT",
+      "class": "RECORDING_ONLY_OBSERVER",
+      "status": "SUPPORTED_OBSERVER_PROVENANCE_NO_CAPABILITY_PROMOTION",
+      "summary": "The natural recording-only runner now performs an observer-side unique join across stable intent identity, real world row, candidate row and trace event. Candidate/residual/ObjectiveEvent records retain ObjectiveItem parent, target sidecar, record-time world-presence, argument, cognition ordinal and candidate/policy provenance; missing, duplicate or stale joins remain explicit missing evidence and never re-enter SubjectVM/world.",
+      "artifacts": [
+        "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+        "tests/test_subject_vm_natural_trajectory_observation.py",
+        "docs/迭代/v0.236_实体WorldIntent通用反馈治理.md",
+        "docs/SCIENTIFIC_ISSUES.md",
+        "docs/PROJECT_STATUS.md"
+      ],
+      "claim_boundary": "Study-local recording-integrity evidence only: no Goal/completion semantics, candidate comparison/ranking/priority, generic request/contest/transfer/reproduction operator, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology claim. Existing narrow routes remain default-off fallback/control/对照."
     }
   ]
 }

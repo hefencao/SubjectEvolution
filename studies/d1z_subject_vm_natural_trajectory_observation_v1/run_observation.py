@@ -393,18 +393,151 @@ def _jsonable(value: Any) -> Any:
     return str(value)
 
 
-def _event_rows(runtime: Any, tick: int) -> list[dict[str, Any]]:
+def _event_rows(simulation: Simulation, tick: int) -> list[dict[str, Any]]:
+    """Join trace events to the ordinary intent/candidate provenance.
+
+    The join is observer-side only.  The trace arena intentionally stores
+    subject-level event facts, while stable entity/argument/item sidecars live
+    at the ordinary intent and candidate seams.  A missing or ambiguous join
+    is represented by empty provenance; it is never reconstructed from a
+    dense row, owner identity or tag co-occurrence.
+    """
+
+    runtime = simulation.subject_vm
     trace = runtime.trace_storage
     if trace is None:
         return []
+    intents = simulation.last_intents
+    intent_by_id: dict[int, int] = {}
+    ambiguous_intents: set[int] = set()
+    if intents is not None:
+        for index, event_id in enumerate(
+            np.asarray(intents.intent_id, dtype=np.uint64).tolist()
+        ):
+            key = int(event_id)
+            if key in intent_by_id:
+                ambiguous_intents.add(key)
+            else:
+                intent_by_id[key] = int(index)
+        for key in ambiguous_intents:
+            intent_by_id.pop(key, None)
+
+    candidates = runtime.last_emitted_action_candidates
+    candidate_by_intent: dict[int, int] = {}
+    ambiguous_candidates: set[int] = set()
+    if intents is not None and candidates is not None:
+        normalized_candidates = candidates.normalized()
+        intent_by_row = {
+            int(row): index
+            for index, row in enumerate(
+                np.asarray(intents.carrier_index, dtype=np.int32).tolist()
+            )
+        }
+        for candidate_index, row in enumerate(
+            np.asarray(normalized_candidates.rows, dtype=np.int32).tolist()
+        ):
+            intent_index = intent_by_row.get(int(row))
+            if intent_index is None:
+                continue
+            event_id = int(np.asarray(intents.intent_id, dtype=np.uint64)[intent_index])
+            if event_id in ambiguous_candidates:
+                continue
+            if event_id in candidate_by_intent:
+                candidate_by_intent.pop(event_id, None)
+                ambiguous_candidates.add(event_id)
+                continue
+            candidate_by_intent[event_id] = int(candidate_index)
+
+    def _intent_provenance(event_id: int) -> dict[str, Any]:
+        if intents is None or event_id not in intent_by_id:
+            return {
+                "target_entity_id": 0,
+                "target_entity_present_after_step": None,
+                "argument_coordinates": None,
+                "argument_values": None,
+                "cognition_ordinal": None,
+                "candidate_route": None,
+                "candidate_action_id": None,
+                "policy_intent_id": None,
+                "objective_item_parent_id": 0,
+            }
+        index = int(intent_by_id[event_id])
+        target_ids = getattr(intents, "target_entity_id", None)
+        target_id = (
+            0
+            if target_ids is None
+            else int(np.asarray(target_ids, dtype=np.uint64)[index])
+        )
+        target_entity_present_after_step: bool | None = None
+        if target_id != 0:
+            target_index = int(np.asarray(intents.target_index, dtype=np.int32)[index])
+            target_entity_present_after_step = bool(
+                0 <= target_index < simulation.entities.alive.size
+                and bool(simulation.entities.alive[target_index])
+                and int(simulation.entities.entity_id[target_index]) == target_id
+            )
+        coordinates = getattr(intents, "argument_coordinates", None)
+        values = getattr(intents, "argument_values", None)
+        ordinals = getattr(intents, "cognition_ordinal", None)
+        routes = getattr(intents, "candidate_route", None)
+        action_ids = getattr(intents, "candidate_action_id", None)
+        policy_ids = getattr(intents, "policy_intent_id", None)
+        result = {
+            "target_entity_id": target_id,
+            "target_entity_present_after_step": target_entity_present_after_step,
+            "argument_coordinates": (
+                None
+                if coordinates is None
+                else _jsonable(np.asarray(coordinates, dtype=np.int16)[index])
+            ),
+            "argument_values": (
+                None
+                if values is None
+                else _jsonable(np.asarray(values, dtype=np.float32)[index])
+            ),
+            "cognition_ordinal": (
+                None
+                if ordinals is None
+                else int(np.asarray(ordinals, dtype=np.int32)[index])
+            ),
+            "candidate_route": (
+                None if routes is None else bool(np.asarray(routes, dtype=bool)[index])
+            ),
+            "candidate_action_id": (
+                None
+                if action_ids is None
+                else int(np.asarray(action_ids, dtype=np.int16)[index])
+            ),
+            "policy_intent_id": (
+                None
+                if policy_ids is None
+                else int(np.asarray(policy_ids, dtype=np.uint64)[index])
+            ),
+            "objective_item_parent_id": 0,
+        }
+        candidate_index = candidate_by_intent.get(event_id)
+        if candidate_index is not None and candidates is not None:
+            normalized = candidates.normalized()
+            result["objective_item_parent_id"] = int(
+                np.asarray(normalized.objective_item_parent_ids, dtype=np.uint64)[
+                    candidate_index
+                ]
+            )
+        return result
+
     result: list[dict[str, Any]] = []
     for row in np.flatnonzero(np.any(trace.event_valid, axis=1)).tolist():
         slots = np.flatnonzero(trace.event_valid[row] & (trace.event_tick[row] == int(tick)))
         for slot in slots.tolist():
+            event_id = int(trace.event_id[row, slot])
+            provenance = _intent_provenance(event_id)
             result.append(
                 {
                     "row": int(row),
-                    "event_id": int(trace.event_id[row, slot]),
+                    "event_id": event_id,
+                    "intent_id": (
+                        event_id if event_id in intent_by_id else None
+                    ),
                     "entity_id": int(trace.entity_id[row, slot]),
                     # The production trace retains the subject-level target
                     # identity.  It does not persist the entity sidecar, so
@@ -414,6 +547,7 @@ def _event_rows(runtime: Any, tick: int) -> list[dict[str, Any]]:
                     "action_id": int(trace.action_id[row, slot]),
                     "success": bool(trace.success[row, slot]),
                     "objective_delta": _jsonable(trace.objective_delta[row, slot]),
+                    **provenance,
                 }
             )
     return result
@@ -448,15 +582,47 @@ def record_tick(simulation: Simulation) -> dict[str, Any]:
                 if route and simulation.last_resolutions is not None:
                     success = bool(simulation.last_resolutions.success[intent_index])
                     failure_reason = int(simulation.last_resolutions.failure_reason[intent_index])
+            target_id = int(normalized.entity_reference_entity_ids[index])
+            target_entity_present_after_step: bool | None = None
+            if route and target_id != 0 and intent_index is not None:
+                target_index = int(simulation.last_intents.target_index[intent_index])
+                target_entity_present_after_step = bool(
+                    0 <= target_index < simulation.entities.alive.size
+                    and bool(simulation.entities.alive[target_index])
+                    and int(simulation.entities.entity_id[target_index]) == target_id
+                )
             candidate_rows.append(
                 {
                     "row": int(row_value),
                     "action_id": int(normalized.action_ids[index]),
-                    "target_entity_id": int(normalized.entity_reference_entity_ids[index]),
+                    "target_entity_id": target_id,
+                    "target_entity_present_after_step": target_entity_present_after_step,
                     "entity_reference_slot": int(normalized.entity_reference_slots[index]),
                     "argument_coordinates": _jsonable(normalized.argument_coordinates[index]),
                     "argument_values": _jsonable(normalized.argument_values[index]),
                     "cognition_ordinal": int(normalized.cognition_ordinals[index]),
+                    "objective_item_parent_id": int(
+                        normalized.objective_item_parent_ids[index]
+                    ),
+                    "intent_id": (
+                        None
+                        if intent_index is None or simulation.last_intents is None
+                        else int(simulation.last_intents.intent_id[intent_index])
+                    ),
+                    "policy_intent_id": (
+                        None
+                        if intent_index is None
+                        or simulation.last_intents is None
+                        or simulation.last_intents.policy_intent_id is None
+                        else int(simulation.last_intents.policy_intent_id[intent_index])
+                    ),
+                    "candidate_action_id": (
+                        None
+                        if intent_index is None
+                        or simulation.last_intents is None
+                        or simulation.last_intents.candidate_action_id is None
+                        else int(simulation.last_intents.candidate_action_id[intent_index])
+                    ),
                     "ordinary_route": route,
                     "world_success": success,
                     "failure_reason": failure_reason,
@@ -478,6 +644,12 @@ def record_tick(simulation: Simulation) -> dict[str, Any]:
                     "identity_bound": bool(normalized.identity_bound[index]),
                     "target_entity_id": int(normalized.entity_reference_entity_ids[index]),
                     "cognition_ordinal": int(normalized.cognition_ordinals[index]),
+                    "action_id": int(normalized.action_ids[index]),
+                    "argument_coordinates": _jsonable(normalized.argument_coordinates[index]),
+                    "argument_values": _jsonable(normalized.argument_values[index]),
+                    "objective_item_parent_id": int(
+                        normalized.objective_item_parent_ids[index]
+                    ),
                 }
             )
 
@@ -509,7 +681,7 @@ def record_tick(simulation: Simulation) -> dict[str, Any]:
         # ``Simulation.step`` increments its public tick after committing the
         # current world event; the trace event therefore carries the prior
         # world tick.
-        "objective_events": _event_rows(runtime, max(int(simulation.tick) - 1, 0)),
+        "objective_events": _event_rows(simulation, max(int(simulation.tick) - 1, 0)),
     }
 
 
@@ -528,6 +700,22 @@ def summarize_records(records: list[dict[str, Any]], *, seed: int, graph_hash: s
         for residual in record["pre_mask_residuals"]
     ]
     negative_residuals = [residual for residual in residuals if residual["residual"] < 0.0]
+    parented_candidates = [
+        candidate
+        for candidate in candidates
+        if int(candidate.get("objective_item_parent_id", 0)) != 0
+    ]
+    parented_residuals = [
+        residual
+        for residual in residuals
+        if int(residual.get("objective_item_parent_id", 0)) != 0
+    ]
+    event_provenance_joins = [
+        event
+        for record in records
+        for event in record["objective_events"]
+        if event.get("intent_id") is not None
+    ]
     addressed_after_failure = 0
     last_by_row: dict[int, tuple[int, dict[str, Any]]] = {}
     # Candidates are grouped by tick so that two emissions from one cognitive
@@ -561,6 +749,10 @@ def summarize_records(records: list[dict[str, Any]], *, seed: int, graph_hash: s
         "addressed_candidate_emission_count": len(addressed),
         "pre_mask_residual_count": len(residuals),
         "negative_pre_mask_residual_count": len(negative_residuals),
+        "candidate_parent_provenance_count": len(parented_candidates),
+        "residual_parent_provenance_count": len(parented_residuals),
+        "objective_event_intent_provenance_join_count": len(event_provenance_joins),
+        "observer_provenance_join_schema": "subject-vm-natural-observer-provenance-v1",
         "ordinary_targeted_route_count": int(
             sum(bool(candidate["ordinary_route"]) and candidate["target_entity_id"] != 0 for candidate in candidates)
         ),

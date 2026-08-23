@@ -2079,6 +2079,16 @@
       ],
       "source_doc": "docs/迭代/v0.236_实体WorldIntent通用反馈治理.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-WORLD-INTENT-OBSERVER-PROVENANCE",
+      "status": "P1_RECORDING_ONLY_OBSERVER_SUPPORT",
+      "decision": "接受 natural recording-only runner 的 observer-side provenance join 作为证据完整性组件：按 stable intent_id、真实 world row、candidate row 与 trace event 做唯一连接，保留 ObjectiveItem parent、target sidecar、记录时刻的 world-presence、argument、cognition ordinal 及 candidate/policy provenance；缺失、重复、stale 或无法 join 的字段保持缺失，不从 owner row、slot 共现或 observer 分类猜测，也不把 post-step presence 反推为 resolver 成功。该组件不改 SubjectVM/world/generation，不添加 Goal、comparison、priority、solver 或 generic operator；现有 one-latest、R3/E2/E3/E4/E5/R5、v0.224 SHARE/pre-mask、provenance、ordered lifecycle 与既有 recording-only 路径继续作为 fallback/control/对照。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-WORLD-INTENT-OBSERVER-PROVENANCE"
+      ],
+      "source_doc": "docs/迭代/v0.236_实体WorldIntent通用反馈治理.md",
+      "next_experiment_ids": []
     }
   ]
 }
