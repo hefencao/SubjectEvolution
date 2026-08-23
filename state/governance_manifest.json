@@ -20,6 +20,7 @@
     "docs/alignment/PROCESS_CREDIT_TEACHER_ALIGNMENT.md",
     "docs/PROJECT_STATUS.md",
     "docs/SCIENTIFIC_ISSUES.md",
+    "docs/迭代/v0.246_PRED-OA0_冻结source快照复现治理.md",
     "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md"
   ],
   "required_machine_state": [
@@ -182,7 +183,7 @@
     "DEC-PRED-OA0-DEVELOPMENT",
     "DEC-SUBJECT-NN-COGNITION-ITEM-CARRIER-GOVERNANCE",
     "DEC-SUBJECT-NN-CROSS-ACTIVATION-RECALL-EVIDENCE-LIFECYCLE",
-    "DEC-ENGINEERING-FROZEN-SOURCE-PIN-PRED-OA0"
+    "DEC-ENGINEERING-FROZEN-SOURCE-SNAPSHOT-PRED-OA0"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

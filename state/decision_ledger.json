@@ -2276,6 +2276,17 @@
       ],
       "source_doc": "docs/迭代/v0.245_跨activation_recall证据生命周期实现.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-ENGINEERING-FROZEN-SOURCE-SNAPSHOT-PRED-OA0",
+      "status": "P0_GOVERNANCE_IMPLEMENTED_LIVE_HOLD",
+      "decision": "v0.246 选择历史 source snapshot 解决 PRED-OA0 冻结合同的可复现性，不放宽 study-local verify_target()。固定提交 49ff7f6d885090696f0b399628db56416f86d30a 中的 target 与 11 个 source identity 由显式 commit/source-set 校验并物化到无 .git 的临时 tree；专用入口只从该 tree 运行历史 development runner 与 independent raw-only assessor，并把输出标记为 historical_reproduction、current_live_rerun_eligible=false。历史复现已 8/8 + 8/8 通过，但不恢复当前 checkout 的 live rerun eligibility，不刷新 target/report/canonical identity；OA0 与自然 X/Y 报告继续 HOLD。该治理不新增 Goal、priority、selector、comparison、solver、第二 memory 或 X/Y 专用 operator，后续回到当前 Subject Graph 可复用 owner 审查。",
+      "evidence_ids": [
+        "EVID-ENGINEERING-FROZEN-SOURCE-PIN-PRED-OA0",
+        "EVID-ENGINEERING-FROZEN-SOURCE-SNAPSHOT-PRED-OA0"
+      ],
+      "source_doc": "docs/迭代/v0.246_PRED-OA0_冻结source快照复现治理.md",
+      "next_experiment_ids": []
     }
   ]
 }

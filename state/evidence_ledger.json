@@ -3269,6 +3269,28 @@
         "docs/迭代/v0.245_跨activation_recall证据生命周期实现.md"
       ],
       "claim_boundary": "Engineering source-pin/reproducibility blocker only; no invalidation of the historical OA0 result, no new OA0 result, and no natural X/Y or lifecycle capability claim."
+    },
+    {
+      "id": "EVID-ENGINEERING-FROZEN-SOURCE-SNAPSHOT-PRED-OA0",
+      "experiment_id": "PRED-OA0",
+      "class": "ENGINEERING_HISTORICAL_REPRODUCTION",
+      "status": "VERIFIED_HISTORICAL_REPRODUCTION_8_OF_8",
+      "summary": "v0.246 materializes the exact source set from frozen commit 49ff7f6d885090696f0b399628db56416f86d30a in a disposable source-only tree and runs the historical PRED-OA0 development runner plus independent raw-only assessor. Target bytes and all 11 source identities match; development and independent assessment both report 8/8 supported. The output is explicitly historical_reproduction and does not make the current checkout live-rerun eligible.",
+      "artifacts": [
+        "src/se/historical_target_provenance.py",
+        "scripts/run_pred_oa0_historical_reproduction.py",
+        "tests/test_historical_target_provenance.py",
+        "docs/迭代/v0.246_PRED-OA0_冻结source快照复现治理.md",
+        "docs/PROJECT_STATUS.md",
+        "docs/SCIENTIFIC_ISSUES.md",
+        "studies/d1z_subject_vm_objective_process_assessor_poa0_v1/target.json"
+      ],
+      "result_root": "/tmp/pred_oa0_historical_repro_v0246",
+      "target_canonical_sha256": "77b2404875e753999f37704a7437b478dd34ff0bf926d973b7b5e3cfe494915f",
+      "source_identity_commit": "49ff7f6d885090696f0b399628db56416f86d30a",
+      "development_supported_source_count": 8,
+      "independent_supported_source_count": 8,
+      "claim_boundary": "Historical source reproducibility only; current live verify_target remains strict and fail-closed, old target/report/canonical identity are unchanged, and no current-code OA0, natural X/Y, Goal, selector, priority, comparison, solver or operator capability claim is made."
     }
   ]
 }

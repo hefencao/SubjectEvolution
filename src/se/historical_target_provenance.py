@@ -18,7 +18,9 @@ from __future__ import annotations
 import hashlib
 import json
 from pathlib import Path
+import shutil
 import subprocess
+import tarfile
 from typing import Any
 
 
@@ -40,6 +42,19 @@ def _git(project: Path, *args: str, check: bool = True) -> subprocess.CompletedP
 def _blob(project: Path, commit: str, relative_path: str) -> bytes | None:
     proc = _git(project, "show", f"{commit}:{relative_path}", check=False)
     return proc.stdout if proc.returncode == 0 else None
+
+
+def resolve_git_commit(*, project: Path, ref: str) -> str:
+    """Resolve an explicit ref to one immutable commit identity."""
+
+    ref = str(ref).strip()
+    if not ref:
+        raise ValueError("historical source commit/ref must not be empty")
+    resolved = _git(project.resolve(), "rev-parse", "--verify", f"{ref}^{{commit}}").stdout
+    commit = resolved.decode("ascii", errors="strict").strip()
+    if not commit:
+        raise ValueError(f"historical source ref did not resolve to a commit: {ref}")
+    return commit
 
 
 def verify_historical_target_source_identity(
@@ -141,4 +156,86 @@ def verify_historical_target_source_identity(
     )
 
 
-__all__ = ["verify_historical_target_source_identity"]
+def verify_historical_target_source_identity_at_commit(
+    *,
+    project: Path,
+    target: Path,
+    commit: str,
+) -> dict[str, Any]:
+    """Require the frozen target/source set to coexist at one explicit commit.
+
+    ``verify_historical_target_source_identity`` searches reachable history for
+    provenance.  Historical reproduction needs a stronger contract: the
+    operator names the exact commit used for the temporary source snapshot, and
+    this helper rejects a ref that merely reaches an older compatible commit.
+    """
+
+    project = project.resolve()
+    resolved = resolve_git_commit(project=project, ref=commit)
+    report = verify_historical_target_source_identity(project=project, target=target, ref=resolved)
+    if report.get("source_identity_commit") != resolved:
+        raise ValueError(
+            "explicit historical source commit does not contain the byte-exact target/source set: "
+            f"{resolved}"
+        )
+    report["requested_source_identity_commit"] = resolved
+    return report
+
+
+def materialize_git_source_snapshot(*, project: Path, commit: str, destination: Path) -> dict[str, Any]:
+    """Materialize a disposable source-only tree from one Git commit.
+
+    The destination must not exist beforehand.  The resulting tree contains no
+    ``.git`` directory and is intentionally suitable only for historical
+    reproduction; it is not a project archive or disaster-recovery artifact.
+    Symlinks and hardlinks are rejected so an archive cannot escape the explicit
+    destination during extraction.
+    """
+
+    project = project.resolve()
+    resolved = resolve_git_commit(project=project, ref=commit)
+    destination = destination.expanduser().resolve()
+    if destination.exists():
+        raise FileExistsError(f"historical source snapshot destination already exists: {destination}")
+    destination.mkdir(parents=True)
+    process = subprocess.Popen(
+        ["git", "-C", str(project), "archive", "--format=tar", resolved],
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+    )
+    try:
+        if process.stdout is None:
+            raise RuntimeError("git archive did not provide a stdout stream")
+        with tarfile.open(fileobj=process.stdout, mode="r|") as archive:
+            for member in archive:
+                if member.issym() or member.islnk():
+                    raise ValueError("historical source snapshot rejects symlink/hardlink archive members")
+                candidate = (destination / member.name).resolve()
+                if candidate != destination and destination not in candidate.parents:
+                    raise ValueError(f"historical source snapshot member escapes destination: {member.name}")
+                archive.extract(member, path=destination, filter="data")
+        stderr = process.stderr.read() if process.stderr is not None else b""
+        returncode = process.wait()
+    except BaseException:
+        process.kill()
+        process.wait()
+        shutil.rmtree(destination, ignore_errors=True)
+        raise
+    if returncode != 0:
+        shutil.rmtree(destination, ignore_errors=True)
+        detail = stderr.decode("utf-8", errors="replace").strip()
+        raise RuntimeError(f"git archive failed ({returncode}): {detail}")
+    return {
+        "status": "MATERIALIZED_HISTORICAL_SOURCE_SNAPSHOT",
+        "source_identity_commit": resolved,
+        "destination": str(destination),
+        "contains_git_directory": False,
+    }
+
+
+__all__ = [
+    "materialize_git_source_snapshot",
+    "resolve_git_commit",
+    "verify_historical_target_source_identity",
+    "verify_historical_target_source_identity_at_commit",
+]

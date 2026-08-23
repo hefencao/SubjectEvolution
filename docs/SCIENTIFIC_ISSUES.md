@@ -15,7 +15,7 @@
 | SUBJECT-NN-08 | ordinary world-intent/feedback 是否能在不引入窄 operator 的情况下保留 exact ObjectiveItem ancestry 并形成可复用的下一 tick 反馈接缝 | v0.236 修复 settlement fallback 遗漏 `objective_item_parent_ids` 的通用生命周期缺口；v0.237 在既有 ObjectiveItem owner 上增加 schema-gated exact settlement `event/tick/success` context，旧 schema/窄 control 保持不变；普通 target materialization、policy/mask/sampling、arbitration、settlement 与 ObjectiveEvent owner 已存在，但 generic request/contest/transfer/reproduction operator 仍未准入；`SHARE` 和继承的 `SubjectObjectIntentSystem` 只是 fallback/control | P0 先验证 parent/event/tick/stale/dead/remap/row-drift fail-closed、旧 checkpoint 空恢复、旧 schema 等价与新 schema 宽度；再判断是否存在可复用 generic operator；任何新 operator 另立中性 mechanism admission，不把 X/Y→A→B 写成生成或资格硬门 |
 | SUBJECT-NN-09 | 有认知内容但无 Action candidate 的 ordered operation 如何与 residual/entity/relation evidence 共存 | v0.243 已复用既有 ObjectiveItem owner 完成 default-off neutral cognition-item persistence；无 Action item 使用 `Action=-1`、padding、neutral residual=0，结构 sidecar 与生命周期检查保持 fail-closed | **P0 已关闭 carrier/owner 子问题；**继续审查 Goal/residual 并存、candidate comparison 与通用 operator；自然 X/Y 实验与报告仍暂缓，不把该实现外推为 Goal 或 solver 能力 |
 | SUBJECT-NN-10 | 多证据 recall 如何跨 activation/tick 保持 visited/excluded、身份与时序，使 evidence→next operation→further recall 可复用 | v0.245 已选择方案 A，在既有 request/carry 内实现 default-off bounded exact event-id history（容量 `[1,16]`）、`source_tick`/`carry_serial`、strict-prior/same-tick、owner remap/death/expiry/eviction/drop 与 checkpoint/clone/cost accounting；`SubjectVMRecallVisitedSet` 仍不是 runtime owner，legacy single-exclusion/K=0/disabled 保持等价 | **P0 治理实现已完成；**继续验证多 activation 的可识别性与自然 exposure，但自然 X/Y 实验和轻量报告仍 HOLD；不以报告命中率追加 selector、第二 memory 或窄 operator |
-| ENGINEERING-FROZEN-SOURCE-PIN-01 | frozen experiment 的 `source_identity` 如何在共享 runtime 的 default-off 演进后保持可复验，而不改写历史 target/结果 | `PRED-OA0` target 仍绑定 `49ff7f6d` 时的 `src/se/subject_vm/runtime.py` SHA；v0.245 生命周期实现只在 disabled/default-off 路径外增加 carrier，但当前 `verify_target()` 已 fail-closed，bounded FULL 第 8 批因此阻断。该失败是冻结合同/可复验性问题，不是 OA0 机制结果或 X/Y negative | **P0：**保持 OA0 历史 target/报告 byte-exact，先选择并冻结 source snapshot 或显式兼容性合同，独立验证 disabled path 行为等价；在此之前不刷新 target SHA、不恢复依赖该 target 的报告、不把 FULL 失败改成通过 |
+| ENGINEERING-FROZEN-SOURCE-PIN-01 | frozen experiment 的 `source_identity` 如何在共享 runtime 的 default-off 演进后保持可复验，而不改写历史 target/结果 | `PRED-OA0` target 仍绑定 `49ff7f6d` 时的 `src/se/subject_vm/runtime.py` SHA；v0.245 生命周期实现只在 disabled/default-off 路径外增加 carrier，但当前 `verify_target()` 已 fail-closed。该失败是冻结合同/可复验性问题，不是 OA0 机制结果或 X/Y negative | **P0 治理实现完成：**选择历史 source snapshot；`src/se/historical_target_provenance.py` 现在能按显式 commit 验证并物化无 `.git` 临时树，`scripts/run_pred_oa0_historical_reproduction.py` 仅从该树运行旧 runner/独立 assessor。严格 live guard、旧 target/报告/canonical identity 保持不变；历史复现不等于当前代码复验，OA0 与自然 X/Y 报告继续 HOLD，后续只可在新 target/新复验合同下重新评估 |
 | PRED-ASSESSOR-01 | objective/world evidence 能否替代 manual prediction scorer | OA0 bounded fresh panel 与 independent raw-only assessor 均 8/8 全门支持；只关闭一个 prediction-aspect transport 切片，其他 assessor 来源与 Goal/usefulness 仍开放 | 保留该窄能力为 fallback/control；不要把 objective residual 外推为 reward/value 或自然 Goal。后续主体工作继续审查可复用 Goal/residual/实体求解 owner，若新实验出现 stop condition 先搁置结果并治理，不调 gate 或新增窄能力 |
 | VALUE-01 | residual/candidate relevance 如何形成内生 value 而非 designer reward；resource0 符号之外的价值形态（上下文条件/多坐标）能否被催化筛选 | Objective-Fact 与 signed residual 只描述事实/误差；SG-57 只关闭 resource0 bounded composition；固定价值 fixture/受控解释属中间件许可层，不进内生主张 | 主线等 carrier/addressing/candidate chain 存在后再定位；候选分支见 PROJECT_STATUS `[CANDIDATE BRANCH]`，逐分支独立准入；禁止固定 energy value 或 correct-target reward |
 | SG-11 | high-confidence policy 下如何内生产生 alternative-Action exposure，并与 delayed credit / retained state 协同 | G4 static recoding 已资格，reversal 未资格；oracle exposure只证明 downstream sufficiency，既有局部 rescue 已冻结 | 当前 parked；未来恢复仍禁止 phase/correct-Action/oracle/latest/terminal selector |
@@ -59,6 +59,22 @@ OA0 或自然 X/Y 报告。
    OA0 的 disabled path 与冻结执行源等价，并让 verifier 能区分历史复现与当前代码；
 3. 只有 source-pin 合同完成且 OA0 research rerun 恢复后，才重新评估是否需要任何报告
    动作；自然 X/Y 轻量报告在此之前保持 HOLD。
+
+### 2.20 source snapshot 治理实现：历史复现与 live rerun 分离
+
+本轮选择历史 source snapshot，而不是改变 `verify_target()` 的严格 live source guard。
+`verify_historical_target_source_identity_at_commit()` 要求 target bytes 与完整
+`source_identity` 在明确的 `49ff7f6d885090696f0b399628db56416f86d30a` 同一提交中共存；
+`materialize_git_source_snapshot()` 以无 `.git` 的临时 tree 供复现。OA0 专用入口
+`scripts/run_pred_oa0_historical_reproduction.py` 在该 tree 的 `PYTHONPATH` 下分别执行
+历史 development runner 与 independent raw-only assessor，并把输出标记为
+`historical_reproduction`、`current_live_rerun_eligible=false`。
+
+因此 G015 的历史完整性证明、历史复现和当前 live rerun 现在是三个不同层次：G015 不替代
+study-local `verify_target()`，历史复现不刷新旧报告，当前 source mismatch 仍必须
+fail-closed。治理实现不增加 Goal、priority、selector、comparison、solver 或任何
+X/Y 专用 operator；OA0 与自然 X/Y panel/轻量报告继续 HOLD，下一步回到当前网络的
+可复用 owner 与能力边界审查。
 
 ## 3. X/Y→A→B 当前识别问题
 以下链是用于识别能力边界的观察锚点。当前只要出现其中可由稳定 provenance 支持的粗粒度 target-address 现象，就记录为最低限度的 `X/Y→A→B` 类 exposure；这不是要求网络预先生成固定步骤，也不把现象提升为 Goal、relation inference、比较或求解资格：
