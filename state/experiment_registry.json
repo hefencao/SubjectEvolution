@@ -3593,13 +3593,14 @@
         "EVID-SUBJECT-NN-WORLD-INTENT-PREMASK-EXCHANGE",
         "EVID-SUBJECT-NN-WORLD-INTENT-ACTIVE-ROW-PROVENANCE",
         "EVID-SUBJECT-NN-CANDIDATE-RESULT-NEUTRAL-PERSISTENCE",
-        "EVID-SUBJECT-NN-CANDIDATE-RESULT-FACT-PERSISTENCE"
+        "EVID-SUBJECT-NN-CANDIDATE-RESULT-FACT-PERSISTENCE",
+        "EVID-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
       "next_experiment_ids": [],
-      "interpretation": "P0 provenance defects are closed in 0.222.0/0.226.0/0.227.0. The v0.223.0 minimum transport, v0.224.0 pre-mask/resource-exchange control, v0.228.0 candidate target identity persistence and v0.229.0 opt-in candidate-result fact persistence are supported only as default-off world/SubjectVM substrate: candidate-compatible canonical Actions carry stable target/argument/provenance through ordinary intent and settlement; graph candidate targets and neutral result facts may persist in bounded R2 slots; pre-mask factual residuals remain separate from settlement success; signed SHARE source/receiver direction is capacity-bounded; stale/dead/remapped targets, invalid arguments, owner-stale identities, retention expiry and lifecycle row drift fail closed. This does not implement a generic request/contest/transfer/reproduction operator, candidate arbitration/comparison, natural E6 consumption, persistent Goal or a SubjectVM solver. Optional permutation/reversal/cut diagnostics do not define the generated capability. TOPO-T0 remains hard-blocked and the R5 fixture does not qualify this contract.",
-      "result_summary": "The source-first world-owner gap is narrowed but not converted into a solver: ActionIntentBatch carries target_entity_id, bounded argument coordinates/values, cognition ordinal and candidate/policy provenance; world-owned materialization resolves live stable identities in one immutable snapshot; ObjectiveEvent snapshots retain target/argument provenance. v0.224 adds a default-off pre-mask supply/demand residual stage and a role-neutral signed energy/raw-resource SHARE control with explicit physical source/receiver sidecars and ordinary capacity arbitration. v0.228 reuses the R2 bounded entity owner to retain graph candidate targets across activation refresh without writing observed/current facts or energy; v0.229 adds an opt-in one-latest-per-slot neutral result fact sidecar exposing only presence, feasibility, signed residual and age while retaining structural fields outside neural input. Legacy/disabled paths remain equivalent, and invalid/stale/dead/row-drift/retention cases fail closed. No natural X/Y→A→B trajectory, generic operator, candidate ranking, Goal persistence, natural E6 consumption, value or planning claim is made. Existing narrow fixtures remain default-off fallback/control."
+      "interpretation": "P0 provenance defects are closed in 0.222.0/0.226.0/0.227.0. The v0.223.0 minimum transport, v0.224.0 pre-mask/resource-exchange control, v0.228.0 candidate target identity persistence and v0.229.0 opt-in candidate-result fact persistence are supported only as default-off world/SubjectVM substrate: candidate-compatible canonical Actions carry stable target/argument/provenance through ordinary intent and settlement; graph candidate targets and neutral result facts may persist in bounded R2 slots; pre-mask factual residuals remain separate from settlement success; signed SHARE source/receiver direction is capacity-bounded; stale/dead/remapped targets, invalid arguments, owner-stale identities, retention expiry and lifecycle row drift fail closed. v0.232.0 closes the strict ordered ThoughtEvent ancestry owner through descendant-first eviction and exact internal validation, while final-only legacy lifecycle remains fallback/control. This does not implement a generic request/contest/transfer/reproduction operator, candidate arbitration/comparison, natural E6 consumption, persistent Goal or a SubjectVM solver. Optional permutation/reversal/cut diagnostics do not define the generated capability. TOPO-T0 remains hard-blocked and the R5 fixture does not qualify this contract.",
+      "result_summary": "The source-first world-owner gap is narrowed but not converted into a solver: ActionIntentBatch carries target_entity_id, bounded argument coordinates/values, cognition ordinal and candidate/policy provenance; world-owned materialization resolves live stable identities in one immutable snapshot; ObjectiveEvent snapshots retain target/argument provenance. v0.224 adds a default-off pre-mask supply/demand residual stage and a role-neutral signed energy/raw-resource SHARE control with explicit physical source/receiver sidecars and ordinary capacity arbitration. v0.228 reuses the R2 bounded entity owner to retain graph candidate targets across activation refresh without writing observed/current facts or energy; v0.229 adds an opt-in one-latest-per-slot neutral result fact sidecar exposing only presence, feasibility, signed residual and age while retaining structural fields outside neural input. v0.232.0 makes strict ordered ThoughtEvent age eviction ancestry-safe and validates parent/child bookkeeping; the final-only path remains a compatibility control. Legacy/disabled paths remain equivalent, and invalid/stale/dead/row-drift/retention cases fail closed. No natural X/Y→A→B trajectory, generic operator, candidate ranking, Goal persistence, natural E6 consumption, value or planning claim is made. Existing narrow fixtures remain default-off fallback/control."
     },
     {
       "id": "SUBJECT-NN-WORLD-INTENT-NATURAL-OBSERVATION",
@@ -3663,7 +3664,7 @@
         "Initial and every internal ordered activation stage its graph-produced candidate through the existing one-shot neutral pre-mask residual route for the next activation.",
         "Observer trace preserves row, Action, stable target sidecar, cognition ordinal, feasible and signed residual in graph emission order without feeding the subject.",
         "Natural observation graph input ports use subject_vm_input_port_width(active_schema), preserving legacy 16D/R2 42D and opt-in candidate-result/R4 widths.",
-        "Focused regressions, compileall, governance check and impact-required bounded FULL pass; no natural X/Y→A→B qualification is inferred."
+        "ThoughtEvent strict ordered ancestry validation and descendant-first expiry are enabled without changing final-only legacy controls; focused regressions, compileall, governance check and impact-required bounded FULL pass; no natural X/Y→A→B qualification is inferred."
       ],
       "discriminates_explanations": [
         "HYP-SUBNNR0-A-EXPOSURE",
@@ -3686,7 +3687,8 @@
       "evidence_ids": [
         "EVID-SUBJECT-NN-NATURAL-TRAJECTORY-OBSERVATION",
         "EVID-SUBJECT-NN-CANDIDATE-RESULT-FACT-PERSISTENCE",
-        "EVID-SUBJECT-NN-R4-MULTI-EVIDENCE-ACTIVATION"
+        "EVID-SUBJECT-NN-R4-MULTI-EVIDENCE-ACTIVATION",
+        "EVID-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
@@ -3709,8 +3711,8 @@
         92016
       ],
       "next_experiment_ids": [],
-      "interpretation": "v0.231 closes only a generic phase/width exposure route; v0.232 completes one role-neutral recording-only panel after a capacity preflight. Natural target-switch, Goal persistence, comparison, solver, value, learning compression, selection, generalization and topology remain open.",
-      "result_summary": "v0.232 panel uses candidate-result input width=78, R4 K=2, ThoughtEvent capacity=64 and retention=48; fixed seeds 92001..92016 over 256 ticks complete with 12,288 ordered activation steps and 225,248 ordered candidate/residual rows. Ordinary targeted route=1,334 (success=1,275, failure=59), target change after failure=0. capacity=12 fails closed at tick 150 in the preflight and is retained only as a lifecycle control. No capability promotion or generation rule change is authorized; existing narrow fixtures remain default-off fallback/control."
+      "interpretation": "v0.231 closes only a generic phase/width exposure route; v0.232 completes one role-neutral recording-only panel after a capacity preflight; v0.232.0 closes the strict ordered ThoughtEvent ancestry owner without changing the panel's semantic boundary. Natural target-switch, Goal persistence, comparison, solver, value, learning compression, selection, generalization and topology remain open.",
+      "result_summary": "v0.232 panel uses candidate-result input width=78, R4 K=2, ThoughtEvent capacity=64 and retention=48; fixed seeds 92001..92016 over 256 ticks complete with 12,288 ordered activation steps and 225,248 ordered candidate/residual rows. Ordinary targeted route=1,334 (success=1,275, failure=59), target change after failure=0. capacity=12 fails closed at tick 150 in the preflight and is retained only as a lifecycle control; v0.232.0 makes strict ordered expiry descendant-first and validates parent/child bookkeeping. No capability promotion or generation rule change is authorized; existing narrow fixtures remain default-off fallback/control."
     }
   ]
 }

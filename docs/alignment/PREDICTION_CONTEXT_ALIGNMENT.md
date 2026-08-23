@@ -172,6 +172,11 @@ v0.232 panel 的 capacity preflight 只校验 ThoughtEvent parent ancestry 在�
 窗口内不会让观察 runner 假报主体失败；它不为 candidate comparison、Goal/residual 并存或
 natural `X/Y→A→B` 提供额外语义。
 
+v0.232.0 又把 strict ordered ancestry 的 age eviction 改为 descendant-first fail-closed
+级联，并在 arena 内验证 parent identity 与 child-reference 计数；final-only T1–T8
+fallback/control 的历史字节语义不变。该生命周期修复不改变 prediction context 的中性边界，
+也不产生 Goal、candidate comparison 或 relation operator。
+
 ## 7. 下一 source-first 审查顺序
 
 在新增实验或机制前，依次回答：

@@ -182,3 +182,8 @@ outcome、credit/memory cut 与 identifiability 证据。
 v0.232 panel 的 `capacity=12` fail-closed 被保留为 lifecycle negative，不进入任何
 process-credit 或学习结论；`capacity=64` 只保证 recording-only 轨迹可完整回收，不能把
 failure 后未换 target 解释为 credit、selection 或深链压缩证据。
+
+v0.232.0 的 strict ordered ancestry cascade 与内部一致性校验只修复 ThoughtEvent
+生命周期 owner；final-only T1–T8 fallback/control 的旧 accounting/report 字节语义保持
+不变。因此它不提供 process-credit、Goal persistence、candidate comparison 或深链压缩证据，
+后续仍须等待可核验的 step content 与 ordinary outcome。

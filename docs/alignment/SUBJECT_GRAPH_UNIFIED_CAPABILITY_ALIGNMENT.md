@@ -82,6 +82,12 @@ v0.232 的 role-neutral panel 进一步做了生命周期 preflight：`capacity=
 bounded panel 合同。该差异属于 ThoughtEvent capacity/retention owner，不是主体能否生成
 candidate 或 target-switch 的能力结果；已有窄 route 继续作为 fallback/control。
 
+v0.232.0 已关闭 strict ordered row 的 ancestry owner 缺口：age eviction 采用
+descendant-first 级联，`validate_internal()` 校验 active parent identity、invalid-slot
+padding 与 `child_reference_count` 一致性；final-only T1–T8 的旧字节语义仍保留为
+fallback/control。该修复只恢复 ThoughtEvent 生命周期完整性，不增加 Goal、candidate
+comparison、relation inference 或自然 `X/Y→A→B` 求解能力。
+
 ### 3.3 feedback / response knowledge
 
 FB-I1、A9/A6 carrier 与 K1/K2 response copies 都应只作为同一 Subject Graph 的低语义 ingress。raw physical sign、Action identity、objective fact 不具有 designer-defined good/bad 价值；K3 preference、best-response、Top-k 不得成为 active Subject-VM authority。

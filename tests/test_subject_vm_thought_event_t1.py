@@ -227,7 +227,152 @@ def test_parent_dag_lifecycle_and_count_only_costs() -> None:
     )
     assert not np.any(arena.event_valid[0])
     assert runtime.thought_event_accounting.expired_events == 2
+    assert arena.ancestry_cascade_events == 0
     assert runtime.thought_event_accounting.counted_retention_cost_units > 0
+
+
+def test_parent_expiry_cascades_to_live_child_without_dangling_ancestry() -> None:
+    runtime = _runtime(thought_event=True, capacity=1)
+    arena = runtime.thought_event_arena
+    assert arena is not None and runtime.storage is not None
+    owners_e = runtime.storage.owner_entity_id
+    owners_s = runtime.storage.owner_subject_id
+
+    def append(event_id: int, tick: int, parents: tuple[int, ...] = ()) -> None:
+        parent_ids = np.zeros((1, 2), dtype=np.uint64)
+        parent_weights = np.zeros((1, 2), dtype=np.float32)
+        if parents:
+            parent_ids[0, : len(parents)] = parents
+            parent_weights[0, : len(parents)] = 1.0 / len(parents)
+        arena.append(
+            SubjectVMThoughtEventAppendBatch(
+                tick=tick,
+                rows=np.array([0], dtype=np.int32),
+                event_ids=np.array([event_id], dtype=np.uint64),
+                entity_ids=owners_e[[0]].copy(),
+                subject_ids=owners_s[[0]].copy(),
+                emitted=np.array([True]),
+                tokens=np.zeros((1, 4), dtype=np.float32),
+                parent_count=np.array([len(parents)], dtype=np.uint8),
+                parent_event_ids=parent_ids,
+                parent_weights=parent_weights,
+                cognition_ordinals=np.array([tick + 1], dtype=np.uint8),
+            ),
+            owner_entity_ids=owners_e,
+            owner_subject_ids=owners_s,
+            accounting=runtime.thought_event_accounting,
+        )
+
+    append(2001, 0)
+    append(2002, 1, (2001,))
+    # The parent expires at tick 3; the child would otherwise remain valid
+    # through tick 4.  It must be removed with the parent instead of retaining
+    # a dangling parent_event_id.
+    arena.advance_rows(
+        np.array([0], dtype=np.int32), tick=4, accounting=runtime.thought_event_accounting
+    )
+    assert not np.any(arena.event_valid[0])
+    assert runtime.thought_event_accounting.expired_events == 1
+    assert arena.ancestry_cascade_events == 1
+    arena.validate_internal()
+
+
+def test_multilevel_parent_expiry_cascade_is_descendant_first() -> None:
+    runtime = _runtime(thought_event=True, capacity=1)
+    arena = runtime.thought_event_arena
+    assert arena is not None and runtime.storage is not None
+    owners_e = runtime.storage.owner_entity_id
+    owners_s = runtime.storage.owner_subject_id
+
+    def append(event_id: int, tick: int, parent: int | None = None) -> None:
+        parent_ids = np.zeros((1, 2), dtype=np.uint64)
+        parent_weights = np.zeros((1, 2), dtype=np.float32)
+        count = 0 if parent is None else 1
+        if parent is not None:
+            parent_ids[0, 0] = parent
+            parent_weights[0, 0] = 1.0
+        arena.append(
+            SubjectVMThoughtEventAppendBatch(
+                tick=tick,
+                rows=np.array([0], dtype=np.int32),
+                event_ids=np.array([event_id], dtype=np.uint64),
+                entity_ids=owners_e[[0]].copy(),
+                subject_ids=owners_s[[0]].copy(),
+                emitted=np.array([True]),
+                tokens=np.zeros((1, 4), dtype=np.float32),
+                parent_count=np.array([count], dtype=np.uint8),
+                parent_event_ids=parent_ids,
+                parent_weights=parent_weights,
+                cognition_ordinals=np.array([tick + 1], dtype=np.uint8),
+            ),
+            owner_entity_ids=owners_e,
+            owner_subject_ids=owners_s,
+            accounting=runtime.thought_event_accounting,
+        )
+
+    append(3001, 0)
+    append(3002, 1, 3001)
+    append(3003, 2, 3002)
+    arena.advance_rows(
+        np.array([0], dtype=np.int32), tick=4, accounting=runtime.thought_event_accounting
+    )
+    assert not np.any(arena.event_valid[0])
+    assert runtime.thought_event_accounting.expired_events == 1
+    assert arena.ancestry_cascade_events == 2
+    arena.validate_internal()
+
+
+def test_validate_internal_rejects_dangling_parent_and_child_count_drift() -> None:
+    runtime = _runtime(thought_event=True, capacity=1)
+    arena = runtime.thought_event_arena
+    assert arena is not None and runtime.storage is not None
+    owners_e = runtime.storage.owner_entity_id
+    owners_s = runtime.storage.owner_subject_id
+    parent_ids = np.zeros((1, 2), dtype=np.uint64)
+    parent_weights = np.zeros((1, 2), dtype=np.float32)
+    arena.append(
+        SubjectVMThoughtEventAppendBatch(
+            tick=0,
+            rows=np.array([0], dtype=np.int32),
+            event_ids=np.array([4001], dtype=np.uint64),
+            entity_ids=owners_e[[0]].copy(),
+            subject_ids=owners_s[[0]].copy(),
+            emitted=np.array([True]),
+            tokens=np.zeros((1, 4), dtype=np.float32),
+            parent_count=np.array([0], dtype=np.uint8),
+            parent_event_ids=parent_ids,
+            parent_weights=parent_weights,
+            cognition_ordinals=np.array([1], dtype=np.uint8),
+        ),
+        owner_entity_ids=owners_e,
+        owner_subject_ids=owners_s,
+        accounting=runtime.thought_event_accounting,
+    )
+    parent_ids[0, 0] = 4001
+    parent_weights[0, 0] = 1.0
+    arena.append(
+        SubjectVMThoughtEventAppendBatch(
+            tick=1,
+            rows=np.array([0], dtype=np.int32),
+            event_ids=np.array([4002], dtype=np.uint64),
+            entity_ids=owners_e[[0]].copy(),
+            subject_ids=owners_s[[0]].copy(),
+            emitted=np.array([True]),
+            tokens=np.zeros((1, 4), dtype=np.float32),
+            parent_count=np.array([1], dtype=np.uint8),
+            parent_event_ids=parent_ids,
+            parent_weights=parent_weights,
+            cognition_ordinals=np.array([2], dtype=np.uint8),
+        ),
+        owner_entity_ids=owners_e,
+        owner_subject_ids=owners_s,
+        accounting=runtime.thought_event_accounting,
+    )
+    parent_slot = arena._event_slot(0, 4001)
+    assert parent_slot is not None
+    arena._clear_slot(0, parent_slot)
+    with pytest.raises(ValueError, match="active parent identity is missing"):
+        arena.validate_internal()
 
 
 def test_checkpoint_clone_birth_death_and_compaction_preserve_arena_contract() -> None:

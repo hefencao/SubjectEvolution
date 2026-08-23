@@ -2029,6 +2029,18 @@
       ],
       "source_doc": "docs/迭代/v0.232_有序面板ThoughtEvent容量治理.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE",
+      "status": "P0_COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME_NO_CAPABILITY_PROMOTION",
+      "decision": "Accept v0.232.0 as a shared-runtime strict ordered ThoughtEvent lifecycle component. When an age-expired parent still has retained descendants, clear descendants before the parent through a bounded parent→children reverse index and expose only an arena diagnostic for cascaded removals; do not reindex or guess missing identities. validate_internal() must reject dangling active parents, self-reference, invalid-slot ancestry padding and child_reference_count drift. Preserve final-only T1–T8 legacy accounting/report byte semantics as fallback/control. This closes an owner/lifecycle risk only and does not add Goal/residual semantics, candidate comparison, relation inference, generic request/contest/transfer/reproduction operators, natural X/Y→A→B, solver, value, planning, trajectory compression or topology. Require bounded FULL before capability promotion and preserve existing narrow implementations as fallback/control/对照.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE"
+      ],
+      "source_doc": "docs/迭代/v0.232_ThoughtEvent祖先生命周期治理.md",
+      "next_experiment_ids": [
+        "SUBJECT-NN-WORLD-INTENT"
+      ]
     }
   ]
 }

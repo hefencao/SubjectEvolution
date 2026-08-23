@@ -47,6 +47,11 @@ v0.232 长 horizon panel 显示 ThoughtEvent capacity 也必须先满足通用 b
 是冻结的 recording-only 面板参数；它不引入 Goal owner、completion 语义或 target-specific
 shortcut，已有窄能力继续保留为 fallback/control。
 
+v0.232.0 已治理 strict ordered row 的 parent 生命周期：age eviction 先清后代再清祖先，
+并由 arena 校验 active parent identity 与 child-reference 反向计数；final-only T1–T8
+仍保留旧 fallback/control 语义。该组件不把 result fact 变成 Goal，也不新增 priority、
+semantic stop、selector 或 solver。
+
 ## 3. Goal 不新增 owner，但也不是任意 token 的同义词
 
 禁止新增 `GoalNetwork`、固定 Goal coordinate、Goal bit、planner/Q owner 或第二套 memory owner。

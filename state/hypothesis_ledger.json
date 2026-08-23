@@ -2297,14 +2297,15 @@
       "id": "HYP-SUBNNR0-B-OWNER",
       "class": "B_owner_missing",
           "status": "MINIMAL_TRANSPORT_PREMASK_EXCHANGE_CONTROL_SUPPORTED_GENERAL_OPERATOR_OPEN",
-      "statement": "R1 closes the graph-order-preserving operation/fixed-budget route and R2 closes the bounded neutral entity/relation reference owner and ingress. v0.223.0 closes the minimum candidate-compatible world transport carrying stable target identity, bounded arguments and provenance through ordinary settlement with stale/dead/lifecycle fail-closed behavior. v0.224.0 adds only a default-off factual pre-mask residual route and signed SHARE energy/raw-resource control with ordinary capacity arbitration; v0.228.0 reuses the R2 owner to retain graph candidate target identity without current-fact fabrication. These remain fallback/control seams. Automatic recall-to-working-set ingestion, generic operation routing beyond Shared Recall, candidate comparison, persistent Goal/residual ownership and request/contest/transfer semantics remain open generic owner gaps rather than evidence for a semantic solver network.",
+          "statement": "R1 closes the graph-order-preserving operation/fixed-budget route and R2 closes the bounded neutral entity/relation reference owner and ingress. v0.223.0 closes the minimum candidate-compatible world transport carrying stable target identity, bounded arguments and provenance through ordinary settlement with stale/dead/lifecycle fail-closed behavior. v0.224.0 adds only a default-off factual pre-mask residual route and signed SHARE energy/raw-resource control with ordinary capacity arbitration; v0.228.0 reuses the R2 owner to retain graph candidate target identity without current-fact fabrication; v0.232.0 closes strict ordered ThoughtEvent ancestry eviction/validation. These remain fallback/control seams. Automatic recall-to-working-set ingestion, generic operation routing beyond Shared Recall, candidate comparison, persistent Goal/residual ownership and request/contest/transfer semantics remain open generic owner gaps rather than evidence for a semantic solver network.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
-        "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
-        "EVID-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
-        "EVID-SUBJECT-NN-WORLD-INTENT-PREMASK-EXCHANGE",
-        "EVID-SUBJECT-NN-CANDIDATE-RESULT-NEUTRAL-PERSISTENCE"
+            "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
+            "EVID-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
+            "EVID-SUBJECT-NN-WORLD-INTENT-PREMASK-EXCHANGE",
+            "EVID-SUBJECT-NN-CANDIDATE-RESULT-NEUTRAL-PERSISTENCE",
+            "EVID-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE"
           ],
         "next_experiment_ids": []
         },
@@ -2472,6 +2473,65 @@
         }
       ],
       "note": "v0.226 只登记 recording-only panel 与 observer-side join 修正。保留命中与未命中；不新增 Subject Graph 网络、Goal/solver/planner/value/priority/stop/topology owner。"
+    },
+    {
+      "issue_id": "ISSUE-SUBJECT-NN-THOUGHT-EVENT-LIFECYCLE",
+      "status": "CLOSED_COMPONENT_SUPPORTED_NO_CAPABILITY_PROMOTION",
+      "question": "Does the bounded ThoughtEvent arena preserve strict ordered parent ancestry under retention expiry, overwrite and checkpoint validation without a second memory or experiment-specific selector?",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBNNTEV-A-LIFECYCLE-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "CLOSED_COMPONENT_BOUNDARY",
+          "statement": "The v0.232 capacity preflight exposed a lifecycle observation, not missing task content; descendant-first eviction now keeps strict ordered ancestry observable and fail-closed.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-WORLD-INTENT-ORDERED-FACT-CARRY",
+            "EVID-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNTEV-B-LIFECYCLE-OWNER",
+          "class": "B_owner_missing",
+          "status": "CLOSED_STRICT_ORDERED_OWNER",
+          "statement": "The shared owner gap was parent age eviction leaving retained descendants with dangling identities; bounded reverse indexing, descendant-first cascade and exact validation close that owner for strict ordered rows. Final-only T1–T8 remains an explicit compatibility control.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNTEV-C-NO-VALUE-CLAIM",
+          "class": "C_value_system_absent",
+          "status": "NOT_TESTED_AND_OUT_OF_SCOPE",
+          "statement": "Lifecycle integrity does not define Goal relevance, residual value or any reward/value interpretation.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNTEV-D-NO-SELECTION-CLAIM",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_AND_OUT_OF_SCOPE",
+          "statement": "The component has no lifetime learning, selection or trajectory-compression claim; existing narrow routes remain fallback/control.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNTEV-E-NO_TASK_QUALIFICATION",
+          "class": "E_task_not_identifiable",
+          "status": "CLOSED_LIFECYCLE_ONLY_TASKS_REMAIN_OPEN",
+          "statement": "Ancestry checks identify owner corruption but cannot qualify Goal persistence, candidate comparison, natural target-switch or X/Y→A→B solving; those remain separate open questions.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE"
+          ],
+          "next_experiment_ids": []
+        }
+      ],
+      "note": "v0.232.0 closes the strict ordered ThoughtEvent lifecycle owner with descendant-first eviction and exact validation. It is a shared-runtime component boundary only; no capability promotion is authorized before bounded FULL, and final-only T1–T8 plus other narrow implementations remain fallback/control/对照。"
     }
   ],
   "mechanism_proposals": [
@@ -2834,6 +2894,21 @@
         "EVID-SUBJECT-NN-WORLD-INTENT-ORDERED-FACT-CARRY"
       ],
       "note": "Default-off component plus recording-only panel. Step-local candidate/residual trace is observer-side, policy mask/sampling/arbitration/settlement and same-tick immutable working-set authority remain unchanged. The panel freezes input width=78, R4 K=2 and ThoughtEvent capacity=64/retention=48 after capacity=12 fail-closed at tick 150; this is lifecycle evidence, not a capability claim. No Goal/completion, candidate comparison/ranking/priority, relation inference, generic operator, natural X/Y→A→B, solver, value, planning, learning compression, selection, generalization or topology claim. Existing narrow routes remain fallback/control."
+    },
+    {
+      "id": "MECH-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "mechanism_kind": "owner",
+      "statement": "Strengthen the existing bounded SubjectVMThoughtEventArena owner for strict ordered cognition: derive a bounded parent→children reverse index at age eviction, clear descendants before an expired ancestor, and validate active parent identity plus exact child_reference_count without adding semantic cognition owners.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-WORLD-INTENT-ORDERED-FACT-CARRY"
+      ],
+      "existing_mechanisms_inadequate_reason": "The prior shared age-eviction path cleared an expired parent independently of a retained child, leaving dangling parent_event_id state and making the ordered panel fail closed only through capacity preflight. Existing child_reference_count bookkeeping had no reverse-index cascade or internal exact reconstruction. A generic lifecycle owner repair is required; expanding capacity or adding an X/Y-specific selector would not explain or solve the corruption.",
+      "next_experiment_id": "SUBJECT-NN-WORLD-INTENT",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE"
+      ],
+      "note": "Strict ordered lifecycle remains default-off and requires bounded FULL before promotion. Final-only T1–T8, R3/E2/E3/E4/E5/R5, v0.224, provenance, recording-only and multi-evidence implementations remain fallback/control/对照. This owner does not add Goal/residual semantics, comparison, priority, stop, relation inference, generic operator, solver, value, planning or topology."
     }
   ],
   "mechanism_admission_rule": {

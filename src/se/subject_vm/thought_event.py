@@ -218,6 +218,13 @@ class SubjectVMThoughtEventArena:
         self.event_relation_target_subject_ids = np.zeros(
             (e, c, THOUGHT_EVENT_RELATION_TAG_CAPACITY), dtype=np.uint64
         )
+        # Diagnostic only; kept outside the historical accounting payload so
+        # legacy frozen reports remain byte-compatible.
+        self._ancestry_cascade_events = 0
+
+    @property
+    def ancestry_cascade_events(self) -> int:
+        return int(self._ancestry_cascade_events)
 
     @staticmethod
     def snapshot_array_names() -> tuple[str, ...]:
@@ -329,6 +336,79 @@ class SubjectVMThoughtEventArena:
         self.event_relation_source_subject_ids[row, slot] = 0
         self.event_relation_target_subject_ids[row, slot] = 0
 
+    def _descendant_first_eviction_order(
+        self, row: int, root_slots: np.ndarray
+    ) -> list[int]:
+        """Return an ancestry-safe clear order for age-expired roots.
+
+        A parent may reach its age ceiling before a child that still retains
+        the parent's immutable identity.  Clearing that parent in isolation
+        would leave a dangling ancestry edge.  Build the bounded reverse
+        index from the retained rows and clear every descendant before its
+        expired ancestor.  Descendants removed by this cascade are not
+        reported as age-expired; the arena diagnostic counter makes the early,
+        fail-closed eviction observable without changing legacy accounting
+        payloads.
+        """
+
+        valid = self.event_valid[int(row)]
+        children_by_parent: dict[int, list[int]] = {}
+        for child_slot in np.flatnonzero(valid).tolist():
+            count = int(self.parent_count[int(row), child_slot])
+            child_parent_ids = self.parent_event_id[
+                int(row), child_slot, :count
+            ]
+            for parent_id in child_parent_ids.tolist():
+                parent_key = int(parent_id)
+                if parent_key != 0:
+                    children_by_parent.setdefault(parent_key, []).append(child_slot)
+
+        seen: set[int] = set()
+        order: list[int] = []
+        for root_slot in sorted(int(slot) for slot in np.asarray(root_slots).tolist()):
+            if root_slot in seen or not valid[root_slot]:
+                continue
+            stack: list[tuple[int, bool]] = [(root_slot, False)]
+            while stack:
+                slot, postorder = stack.pop()
+                if not valid[slot]:
+                    continue
+                if postorder:
+                    order.append(slot)
+                    continue
+                if slot in seen:
+                    continue
+                seen.add(slot)
+                stack.append((slot, True))
+                event_key = int(self.event_id[int(row), slot])
+                for child_slot in reversed(children_by_parent.get(event_key, ())):
+                    if child_slot not in seen:
+                        stack.append((child_slot, False))
+        return order
+
+    def _strict_ancestry_lifecycle(self, row: int) -> bool:
+        """Whether this row uses the ancestry-safe ordered lifecycle.
+
+        Final-only ThoughtEvent chains remain a legacy fallback for frozen
+        T1--T8 controls.  Ordered cognition explicitly enables the strict
+        owner; a row carrying an intermediate cognition ordinal also opts
+        into it, so a directly constructed ordered chain cannot silently use
+        the legacy dangling-parent behavior.
+        """
+
+        if bool(self.cfg.thought_event.recall.cognitive_microstep.enabled):
+            return True
+        valid = self.event_valid[int(row)]
+        return bool(
+            np.any(
+                valid
+                & (
+                    self.cognition_ordinal[int(row)]
+                    != THOUGHT_EVENT_FINAL_COGNITION_ORDINAL
+                )
+            )
+        )
+
     def _event_slot(self, row: int, event_id: int) -> int | None:
         matches = np.flatnonzero(
             self.event_valid[int(row)]
@@ -382,10 +462,22 @@ class SubjectVMThoughtEventArena:
             expired_slots = np.flatnonzero(
                 self.event_valid[row] & (now > self.expiry_tick[row])
             )
-            for slot in expired_slots.tolist():
-                self._clear_slot(row, int(slot))
             if expired_slots.size:
+                if self._strict_ancestry_lifecycle(row):
+                    eviction_order = self._descendant_first_eviction_order(
+                        row, expired_slots
+                    )
+                else:
+                    # Frozen final-only controls retain their historical
+                    # byte behavior; ordered cognition uses the strict
+                    # descendant-first contract above.
+                    eviction_order = [int(slot) for slot in expired_slots.tolist()]
+                for slot in eviction_order:
+                    self._clear_slot(row, int(slot))
                 accounting.expired_events += int(expired_slots.size)
+                self._ancestry_cascade_events += int(
+                    len(eviction_order) - int(expired_slots.size)
+                )
                 self.event_count[row] = np.uint32(
                     np.count_nonzero(self.event_valid[row])
                 )
@@ -981,6 +1073,7 @@ class SubjectVMThoughtEventArena:
         counts = self.parent_count.astype(np.int64)
         if np.any(counts > self.max_parent_count):
             raise ValueError("subject_vm ThoughtEvent parent count drifted")
+        expected_child_reference_count = np.zeros_like(self.child_reference_count)
         for row, slot in zip(*np.nonzero(valid), strict=True):
             count = int(counts[row, slot])
             if np.any(self.parent_event_id[row, slot, :count] == 0):
@@ -991,6 +1084,19 @@ class SubjectVMThoughtEventArena:
                 raise ValueError("subject_vm ThoughtEvent weight padding is non-zero")
             if np.any(~np.isfinite(self.parent_weight[row, slot, :count])):
                 raise ValueError("subject_vm ThoughtEvent parent weight is non-finite")
+            strict_lifecycle = self._strict_ancestry_lifecycle(int(row))
+            for parent_id in self.parent_event_id[row, slot, :count].tolist():
+                parent_key = int(parent_id)
+                if parent_key == int(self.event_id[row, slot]):
+                    raise ValueError("subject_vm ThoughtEvent cannot reference itself")
+                parent_slot = self._event_slot(row, parent_key)
+                if parent_slot is None:
+                    if strict_lifecycle:
+                        raise ValueError(
+                            "subject_vm ThoughtEvent active parent identity is missing"
+                        )
+                    continue
+                expected_child_reference_count[row, parent_slot] += np.uint32(1)
             relation_ids = self.event_relation_ids[row, slot]
             relation_ticks = self.event_relation_ticks[row, slot]
             relation_sources = self.event_relation_source_ids[row, slot]
@@ -1045,6 +1151,16 @@ class SubjectVMThoughtEventArena:
             self.event_relation_target_subject_ids[invalid] != 0
         ):
             raise ValueError("invalid subject_vm ThoughtEvent retained relation provenance")
+        if np.any(self.parent_count[invalid] != 0) or np.any(
+            self.parent_event_id[invalid] != 0
+        ) or np.any(self.parent_weight[invalid] != 0.0):
+            raise ValueError("invalid subject_vm ThoughtEvent retained ancestry")
+        if np.any(self.child_reference_count[invalid] != 0):
+            raise ValueError("invalid subject_vm ThoughtEvent retained child references")
+        if not np.array_equal(
+            self.child_reference_count, expected_child_reference_count
+        ):
+            raise ValueError("subject_vm ThoughtEvent child reference counts drifted")
         expected_counts = valid.sum(axis=1, dtype=np.uint32)
         if not np.array_equal(self.event_count, expected_counts):
             raise ValueError("subject_vm ThoughtEvent event_count drifted")

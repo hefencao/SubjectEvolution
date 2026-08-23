@@ -65,6 +65,11 @@ v0.232 panel 的 `capacity=12` fail-closed 与 `capacity=64` 完成结果只用�
 ThoughtEvent bounded ancestry 生命周期；不把容量调节、target failure 或零 target-switch
 解释成 prediction/recall 能力资格，也不改变 legacy/K=0 边界。
 
+v0.232.0 已在 strict ordered lifecycle 中按 descendant-first 清理 age-expired ancestry，
+并由 `validate_internal()` 拒绝 dangling parent、padding 或 child-reference 漂移；
+final-only legacy/K=0 路径继续作为 fallback/control。它只关闭共享生命周期 owner 风险，
+不改变多事件语义、Goal/residual 并存、candidate comparison 或下一 operation 形成仍开放的边界。
+
 当前已关闭的最小接线形态是：
 
 ```text

@@ -755,6 +755,16 @@
       ],
       "supports": "Every initial or internal ordered activation can stage its graph-produced candidate through the existing one-shot neutral pre-mask residual seam for the next activation; step-local row/Action/stable-target/ordinal/feasible/residual trace is retained observer-side; natural graph input ports derive their width from the active schema so opt-in candidate-result/R4 coordinates are exposed",
       "does_not_support": "Candidate comparison/ranking/priority, Goal/completion, relation inference, generic request/contest/transfer/reproduction operator, same-tick working-set refresh, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology. The v0.232 panel also does not turn a capacity/retention preflight into a SubjectVM capability claim. Existing narrow R3/E2/E3/E4/E5/R5, v0.224, provenance, v0.226 and v0.230 routes remain default-off fallback/control."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "owner": "Existing SubjectVMThoughtEventArena bounded parent-DAG owner; strict ordered cognition uses descendant-first age eviction and internal consistency validation, while final-only legacy controls remain byte-compatible",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE"
+      ],
+      "supports": "Strict ordered ThoughtEvent rows fail closed without dangling ancestry: age-expired parents clear descendants first, active parent identities and child-reference counts are validated, and invalid-slot ancestry padding is rejected; checkpoint/clone uses the same bounded arrays",
+      "does_not_support": "Goal/residual semantics, candidate comparison/ranking/priority, relation inference, request/contest/transfer/reproduction operators, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Final-only T1–T8 behavior is retained only as fallback/control, and this lifecycle component is not a SubjectVM capability qualification."
     }
   ]
 }

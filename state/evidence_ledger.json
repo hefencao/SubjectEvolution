@@ -2859,6 +2859,27 @@
         "docs/SCIENTIFIC_ISSUES.md"
       ],
       "claim_boundary": "Bounded default-off phase/width route plus recording-only panel evidence: no Goal/completion semantics, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operator, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology. The capacity preflight is a lifecycle contract, not a SubjectVM capability result. Existing narrow R3/E2/E3/E4/E5/R5, v0.224, provenance, v0.226 and v0.230 routes remain fallback/control."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE",
+      "experiment_id": "SUBJECT-NN-WORLD-INTENT-ORDERED-FACT-CARRY",
+      "class": "ENGINEERING_COMPONENT",
+      "status": "SUPPORTED_P0_STRICT_ORDERED_LIFECYCLE_CLOSED_NO_CAPABILITY_PROMOTION",
+      "summary": "v0.232.0 closes the strict ordered ThoughtEvent ancestry lifecycle gap exposed by the v0.232 capacity preflight. Ordered rows build a bounded parent→children reverse index during age eviction and clear descendants before an expired ancestor, so retained children never keep dangling parent identities. validate_internal() checks active parent identity, self-reference, invalid-slot ancestry padding and exact child_reference_count reconstruction. Final-only T1–T8 controls preserve historical accounting/report byte semantics; cascade count remains arena-only diagnostic. Focused T1/ancestry/IT0, T5/T6, ordered cognition, R4 and ordered panel regressions pass.",
+      "artifacts": [
+        "src/se/subject_vm/thought_event.py",
+        "tests/test_subject_vm_thought_event_t1.py",
+        "docs/迭代/v0.232_ThoughtEvent祖先生命周期治理.md",
+        "docs/迭代/v0.232_有序面板ThoughtEvent容量治理.md",
+        "docs/PROJECT_STATUS.md",
+        "docs/SCIENTIFIC_ISSUES.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md",
+        "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
+        "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
+        "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
+        "docs/alignment/PROCESS_CREDIT_TEACHER_ALIGNMENT.md"
+      ],
+      "claim_boundary": "Shared lifecycle component only: no Goal/residual ownership, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operator, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Strict ordered lifecycle remains default-off; final-only T1–T8 and existing narrow R3/E2/E3/E4/E5/R5, v0.224, provenance, recording-only and multi-evidence routes remain fallback/control. Shared-runtime bounded FULL is required before any promotion."
     }
   ]
 }
