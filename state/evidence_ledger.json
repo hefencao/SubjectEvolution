@@ -3042,6 +3042,22 @@
         "docs/SCIENTIFIC_ISSUES.md"
       ],
       "claim_boundary": "Paired observer-only evidence about exposure/identifiability of an already-admitted neutral feedback schema: no Goal persistence or completion, candidate comparison/ranking/priority, generic request/contest/transfer/reproduction operator, relation inference, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology claim. The width-74 panel remains a fallback/control/对照."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-WORLD-INTENT-CANDIDATE-TRAJECTORY-OBSERVER",
+      "experiment_id": "SUBJECT-NN-WORLD-INTENT-CANDIDATE-TRAJECTORY-OBSERVER",
+      "class": "RECORDING_ONLY_OBSERVER",
+      "status": "SUPPORTED_NEUTRAL_TRAJECTORY_RECORDING_ONLY_NO_CAPABILITY_PROMOTION",
+      "summary": "v0.239 widens the study-local candidate observer to ordinary and non-ordinary graph emissions without changing runtime. Across 16 width-74 control and 16 width-86 feedback reports, 17,431 targeted candidates joined a stable proposer through explicit policy_intent_id/intent_id→ObjectiveEvent.entity_id provenance; 6 remained unjoinable. Exact residual matching left 1,885 sidecars unavailable. Folding repeated target episodes yielded 16 different-target transitions from 4 sources, while negative residual→different target and ordinary failure→different target were both zero. Missing, ambiguous and lifecycle-unknown records remain fail-closed; no observer result entered SubjectVM/world/policy/settlement or altered generation.",
+      "artifacts": [
+        "studies/d1z_subject_vm_objective_item_trajectory_panel_v1/analyze_candidate_trajectory.py",
+        "tests/test_subject_vm_candidate_trajectory_observer.py",
+        "docs/迭代/v0.239_实体WorldIntent中性candidate轨迹观察治理.md",
+        "docs/results/SUBJECT_NN_WORLD_INTENT_CANDIDATE_TRAJECTORY_OBSERVER.md",
+        "docs/PROJECT_STATUS.md",
+        "docs/SCIENTIFIC_ISSUES.md"
+      ],
+      "claim_boundary": "Study-local recording-only exposure and identifiability evidence: a target transition is not failure recovery, Goal persistence/completion, candidate comparison/ranking/priority, generic request/contest/transfer/reproduction operator, relation inference, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Existing narrow implementations, the width-74 control and the older target-switch observer remain fallback/control/对照."
     }
   ]
 }

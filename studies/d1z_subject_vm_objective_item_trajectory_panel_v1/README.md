@@ -17,5 +17,10 @@ solver。首个 candidate 是否写入一个 owner-issued item、后续 graph �
 在 ordinary targeted failure 后是否于更晚 tick 发出不同非零 target。它不向
 SubjectVM/world 回流，也不把 switch 或 zero switch 当资格门。
 
+另有 `analyze_candidate_trajectory.py` 观察更宽的 graph candidate 面：ordinary 与
+non-ordinary candidate 都保留，按显式 policy/intent provenance 连接 proposer，并独立
+记录 target transition、negative residual 与 residual sidecar unavailable。该分析只描述
+局部结构迹象，不把 transition 解释成 Goal、solver 或自然 `X/Y→A→B`。
+
 旧的 v0.232 ordered panel 与 R3/E2/E3/E4/E5/R5、v0.224 SHARE/pre-mask 等
 窄实现不被替换；它们仍作为 fallback/control/对照。

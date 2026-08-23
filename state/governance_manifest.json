@@ -33,8 +33,8 @@
   "active_task": {
     "id": "SUBJECT-NN-WORLD-INTENT",
     "type": "EXPERIMENT",
-    "status": "GOVERNANCE_ACTIVE_FEEDBACK_CONTEXT",
-    "purpose": "v0.237 continues source-first governance for the ordinary world-intent and feedback owner: preserve exact parent/target/argument/ordinal provenance, add only a schema-gated neutral settlement feedback context on existing ObjectiveItems, review reusable resolver/settlement owners, and admit no semantic operator without a separate neutral mechanism gate."
+    "status": "GOVERNANCE_ACTIVE_CANDIDATE_TRAJECTORY_OBSERVER",
+    "purpose": "v0.239 continues source-first governance for the ordinary world-intent and feedback owner: preserve exact parent/target/argument/ordinal provenance, observe ordinary and non-ordinary candidate trajectories through explicit stable provenance, review residual-sidecar and lifecycle exposure gaps, and admit no semantic operator without a separate neutral mechanism gate."
   },
   "active_experiment_id": "SUBJECT-NN-WORLD-INTENT",
   "next_experiment_ids": [],
@@ -171,7 +171,8 @@
     "DEC-SUBJECT-NN-WORLD-INTENT-OBJECTIVE-ITEM-EXPOSURE",
     "DEC-SUBJECT-NN-OBJECTIVE-ITEM-FEEDBACK-CONTEXT",
     "DEC-SUBJECT-NN-WORLD-INTENT-TARGET-SWITCH-OBSERVER",
-    "DEC-SUBJECT-NN-WORLD-INTENT-FEEDBACK-TARGET-SWITCH"
+    "DEC-SUBJECT-NN-WORLD-INTENT-FEEDBACK-TARGET-SWITCH",
+    "DEC-SUBJECT-NN-WORLD-INTENT-CANDIDATE-TRAJECTORY-OBSERVER"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

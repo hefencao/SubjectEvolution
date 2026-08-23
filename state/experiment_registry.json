@@ -3543,10 +3543,10 @@
     },
     {
       "id": "SUBJECT-NN-WORLD-INTENT",
-      "status": "GOVERNANCE_ACTIVE_FEEDBACK_CONTEXT",
+      "status": "GOVERNANCE_ACTIVE_CANDIDATE_TRAJECTORY_OBSERVER",
       "evidence_class": "ENGINEERING_COMPONENT",
-      "source_doc": "docs/迭代/v0.237_实体WorldIntent反馈上下文治理.md",
-      "purpose": "Continue source-first governance for the ordinary world-intent and feedback owner: preserve exact ObjectiveItem parent/target/argument/ordinal provenance, add only a schema-gated neutral settlement feedback context on existing ObjectiveItems, review reusable resolver/settlement owners, and do not add a semantic operator without a separate neutral mechanism admission.",
+      "source_doc": "docs/迭代/v0.239_实体WorldIntent中性candidate轨迹观察治理.md",
+      "purpose": "Continue source-first governance for the ordinary world-intent and feedback owner: preserve exact ObjectiveItem parent/target/argument/ordinal provenance, observe ordinary and non-ordinary candidate trajectories through explicit stable provenance, review residual-sidecar and lifecycle exposure gaps, and do not add a semantic operator without a separate neutral mechanism admission.",
       "stop_conditions": [
         "Stop if target identity is inferred from owner row, hidden selector/oracle, or target-specific Action IDs.",
         "Stop if parameterized proposals bypass ordinary mask/conflict arbitration, gain priority, or require a second solver/planner/GoalNetwork.",
@@ -3554,7 +3554,8 @@
         "Stop if stale/dead target cannot fail closed, or if candidate-to-intent transport falls back to the owner identity.",
         "Stop if candidate target/result persistence writes observed/current fact/energy, derives identity from dense row or tag co-occurrence, exposes Action/argument/ordinal as neural values, or requires a GoalNetwork, selector, comparison/ranking owner or second memory.",
         "Stop if settlement fallback, ObjectiveEvent or residual staging drops exact ObjectiveItem parent/target/argument/ordinal provenance, or if stale/dead/remapped/row-drift/ambiguous references fall back to proposer identity.",
-        "Stop if world feedback writes an ObjectiveItem sidecar without exact parent/event identity, crosses rows, overwrites the pre-mask residual, exposes semantic failure labels or turns success into value/Goal/priority/stop."
+        "Stop if world feedback writes an ObjectiveItem sidecar without exact parent/event identity, crosses rows, overwrites the pre-mask residual, exposes semantic failure labels or turns success into value/Goal/priority/stop.",
+        "Stop if the wider observer reconstructs proposer/target identity from dense rows, owner rows or slot co-occurrence, drops ordinary_route=false candidates, or feeds transition/residual/failure classifications back into SubjectVM/world/policy/settlement."
       ],
       "support_conditions": [
         "A graph-produced parameterized proposal with an explicit canonical Action mapping and optional stable target/argument payload can reach the ordinary intent/conflict/settlement owner and produce an ObjectiveEvent.",
@@ -3564,7 +3565,8 @@
         "If a neutral request/contest/transfer operator is absent, its separate world mechanism admission identifies the unexplained observation and does not name X/Y/A/B/energy in the operator.",
         "Target permutation, availability reversal, transport cuts and an X/Y→A→B trajectory are optional observer diagnostics after a natural trajectory exists, not generation or qualification requirements.",
         "Parent/target/argument/ordinal provenance remains exact across ordinary settlement success, failure, empty result and fallback residual; focused regressions, governance checks and impact-required bounded FULL pass before any recording-only panel is interpreted.",
-        "The feedback-context owner writes only exact parent-bound event/tick/success sidecars; the new schema exposes present/success/age, while the old ObjectiveItem schema, legacy widths and narrow controls remain behaviorally equivalent."
+        "The feedback-context owner writes only exact parent-bound event/tick/success sidecars; the new schema exposes present/success/age, while the old ObjectiveItem schema, legacy widths and narrow controls remain behaviorally equivalent.",
+        "The candidate observer retains ordinary and non-ordinary emissions, uses only explicit unique provenance joins, keeps unavailable residual/lifecycle evidence visible, and treats target transitions as descriptive rather than a capability gate."
       ],
       "discriminates_explanations": [
         "HYP-SUBNNWORLD-A-EXPOSURE",
@@ -3600,13 +3602,14 @@
         "EVID-SUBJECT-NN-WORLD-INTENT-SOURCE-REVIEW",
         "EVID-SUBJECT-NN-WORLD-INTENT-PARENT-PROVENANCE",
         "EVID-SUBJECT-NN-WORLD-INTENT-OBSERVER-PROVENANCE",
-        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FEEDBACK-CONTEXT"
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FEEDBACK-CONTEXT",
+        "EVID-SUBJECT-NN-WORLD-INTENT-CANDIDATE-TRAJECTORY-OBSERVER"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
       "next_experiment_ids": [],
-  "interpretation": "The v0.223.0 minimum transport, v0.224.0 pre-mask/resource-exchange control, v0.228.0 candidate target identity persistence and v0.229.0 opt-in candidate-result fact persistence remain default-off world/SubjectVM substrate; v0.236 closes fallback parent-provenance omission and adds observer provenance, while v0.237 adds only a schema-gated exact parent-bound settlement feedback context. Ordinary resolver, arbitration, settlement and ObjectiveEvent remain authoritative; generic request/contest/transfer/reproduction semantics, candidate comparison, natural E6 consumption, persistent Goal and SubjectVM solver remain open. Existing narrow fixtures and recording-only paths remain fallback/control, and no natural X/Y→A→B claim is made.",
-  "result_summary": "v0.237 focused owner/world regressions and the impact-required bounded core FULL (263 files, 58/58 batches) support the default-off feedback-context component: exact event/tick/success is attached only to an existing parent, pre-mask residual remains intact, stale/dead/remapped/row-drift and zero identities fail closed, old checkpoints restore the sidecar empty, and the new schema alone widens graph input. No Goal, priority, semantic stop, selector, second memory, solver, generic operator or natural capability qualification is admitted."
+  "interpretation": "The v0.223.0 minimum transport, v0.224.0 pre-mask/resource-exchange control, v0.228.0 candidate target identity persistence and v0.229.0 opt-in candidate-result fact persistence remain default-off world/SubjectVM substrate; v0.236 closes fallback parent-provenance omission and adds observer provenance, v0.237 adds only a schema-gated exact parent-bound settlement feedback context, and v0.239 widens observer coverage without widening the SubjectVM control surface. Ordinary resolver, arbitration, settlement and ObjectiveEvent remain authoritative; generic request/contest/transfer/reproduction semantics, candidate comparison, natural E6 consumption, persistent Goal and SubjectVM solver remain open. Existing narrow fixtures and recording-only paths remain fallback/control, and no natural X/Y→A→B claim is made.",
+  "result_summary": "v0.239 observer-side analysis retains ordinary/non-ordinary candidates and exact stable provenance: 17,431 identity-bound targeted candidates, 6 unjoinable, 16 folded transitions from 4 sources, zero negative-residual or ordinary-failure transitions, and 1,885 unavailable residual sidecars. This supports only a neutral exposure/identifiability observation; no Goal, priority, semantic stop, selector, second memory, solver, generic operator or natural capability qualification is admitted."
     },
     {
       "id": "SUBJECT-NN-WORLD-INTENT-NATURAL-OBSERVATION",
@@ -3915,6 +3918,62 @@
       ],
       "interpretation": "The width-86 neutral feedback context did not produce a stable-proposer target switch in this fixed panel, while preserving the width-74 control. This is paired exposure/owner/identifiability evidence only; no natural X/Y→A→B, Goal, comparison, solver, value, selection or trajectory-compression qualification is made.",
       "result_summary": "Treatment reports complete for all 16 seeds: 786 identity-bound targeted candidates, 84 failures, zero unjoinable candidates, zero target switches and zero switch successes. Existing width-74 control remains separately frozen with 1172 identity-bound candidates, 79 failures, one unjoinable candidate and zero switches."
+    },
+    {
+      "id": "SUBJECT-NN-WORLD-INTENT-CANDIDATE-TRAJECTORY-OBSERVER",
+      "status": "RECORDING_ONLY_PANEL_EXECUTED_NO_QUALIFICATION",
+      "evidence_class": "RECORDING_ONLY_OBSERVER",
+      "source_doc": "docs/迭代/v0.239_实体WorldIntent中性candidate轨迹观察治理.md",
+      "purpose": "Widen the recording-only candidate trajectory view so ordinary and non-ordinary graph emissions remain visible, while checking stable proposer and residual provenance without adding a selector, semantic operator or runtime feedback route.",
+      "stop_conditions": [
+        "Stop if proposer or target identity is reconstructed from dense rows, owner rows, slot co-occurrence or observer output instead of the candidate's explicit policy_intent_id/intent_id and a unique same-tick ObjectiveEvent.entity_id join.",
+        "Stop if residuals are matched by row or owner identity alone, duplicate (row, action, target, cognition_ordinal) keys are guessed, or missing/ambiguous/lifecycle-unknown sidecars are hidden.",
+        "Stop if ordinary/non-ordinary counts, target transitions, residual signs or failure labels alter graph generation, capacity, horizon, ports, world parameters, policy/mask/sampling/arbitration/settlement or learning.",
+        "Stop if observer output injects X/Y/A/B, Goal, correct target/query/Action, energy value, reward, priority, semantic stop, selector, planner, second memory, solver or generic request/contest/transfer/reproduction semantics into the subject or world."
+      ],
+      "support_conditions": [
+        "Analyze the frozen width-74 ObjectiveItem control and width-86 neutral feedback reports with the existing 16 seeds (92001..92016) per panel, 256 ticks, 24 initial entities, max 64, capacity 4, reference ports (6,7,19,21), R4 K=2 and ThoughtEvent capacity 64/retention 48.",
+        "Retain every non-zero-target graph candidate regardless of ordinary_route, and bind proposer identity only through candidate policy_intent_id/intent_id to a unique ObjectiveEvent intent_id/policy_intent_id key; failed joins remain unjoinable.",
+        "Join residual only on the exact row/action/target/cognition_ordinal tuple; fold repeated same-target emissions into episodes but keep target lifecycle unknown as follow-up evidence.",
+        "Keep ordinary failure, negative residual, empty, silent, stale, ambiguous, parent-drop, unavailable-residual and unjoinable records descriptive; the observer does not change runtime state or feed any classification back."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNWORLD-A-EXPOSURE",
+        "HYP-SUBNNWORLD-B-OWNER",
+        "HYP-SUBNNWORLD-C-VALUE",
+        "HYP-SUBNNWORLD-D-SELECTION",
+        "HYP-SUBNNWORLD-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "study-local recording-only analysis over existing ObjectiveItem/world-intent owners; no SubjectVM/world mechanism admission",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-WORLD-INTENT-CANDIDATE-TRAJECTORY-OBSERVER"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "development_seeds": [
+        92001,
+        92002,
+        92003,
+        92004,
+        92005,
+        92006,
+        92007,
+        92008,
+        92009,
+        92010,
+        92011,
+        92012,
+        92013,
+        92014,
+        92015,
+        92016
+      ],
+      "next_experiment_ids": [
+        "SUBJECT-NN-WORLD-INTENT"
+      ],
+      "interpretation": "The wider observer finds limited neutral target-address variation in the finite substrate: ordinary and non-ordinary candidates are both retained, 16 folded different-target transitions occur across 4 sources, but no transition is identifiable as negative-residual- or ordinary-failure-conditioned and residual sidecar availability is incomplete. This is exposure/owner/identifiability evidence only; it does not qualify or disqualify natural X/Y→A→B, Goal, comparison, solver, value, selection or trajectory compression.",
+      "result_summary": "Across 32 frozen reports, 17,431 identity-bound targeted candidates and 6 unjoinable candidates were recorded; 1,885 residual sidecars were unavailable. The observer folded 16 different-target transitions from 4 sources, with negative residual→different target=0 and ordinary failure→different target=0. Focused observer tests pass; no graph/world/policy/settlement feedback or hit-rate adaptation occurred. Existing narrow implementations and both control/observer panels remain fallback/control/对照."
     }
   ]
 }

@@ -2617,13 +2617,14 @@
           "id": "HYP-SUBNNWORLD-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
           "status": "P1_FEEDBACK_CONTEXT_SUPPORTED_GENERIC_EXPOSURE_OPEN",
-          "statement": "The ordinary resolver and ObjectiveEvent contained target, argument, resolution and physical facts that were not exposed together with the pre-mask residual/item view at the next activation. v0.237 adds and validates a schema-gated exact parent-bound event/tick/success context; the v0.238 fixed panel still shows no stable-proposer target switch after failure, so broader target-conditioned exposure remains open rather than being inferred from zero switch.",
+          "statement": "The ordinary resolver and ObjectiveEvent contained target, argument, resolution and physical facts that were not exposed together with the pre-mask residual/item view at the next activation. v0.237 adds and validates a schema-gated exact parent-bound event/tick/success context; the v0.238 fixed panel and wider v0.239 observer expose limited target-address variation but no identifiable failure/residual-conditioned switch, so broader target-conditioned exposure remains open rather than being inferred from either zero or nonzero transition counts.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-WORLD-INTENT-SOURCE-REVIEW",
             "EVID-SUBJECT-NN-WORLD-INTENT-PARENT-PROVENANCE",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FEEDBACK-CONTEXT",
             "EVID-SUBJECT-NN-WORLD-INTENT-TARGET-SWITCH-OBSERVER",
-            "EVID-SUBJECT-NN-WORLD-INTENT-FEEDBACK-TARGET-SWITCH-OBSERVER"
+            "EVID-SUBJECT-NN-WORLD-INTENT-FEEDBACK-TARGET-SWITCH-OBSERVER",
+            "EVID-SUBJECT-NN-WORLD-INTENT-CANDIDATE-TRAJECTORY-OBSERVER"
           ],
           "next_experiment_ids": []
         },
@@ -2631,14 +2632,15 @@
           "id": "HYP-SUBNNWORLD-B-OWNER",
           "class": "B_owner_missing",
           "status": "P1_FEEDBACK_CONTEXT_OWNER_SUPPORTED_GENERIC_OPERATOR_OPEN",
-          "statement": "The fallback residual parent-provenance omission is closed by v0.236, and v0.237 admits only a reusable exact parent-bound feedback-context owner on existing ObjectiveItems. The v0.238 observer found 79 identity-bound failures but no later different-target emission; this does not authorize a target-specific operator. No generic request/contest/transfer/reproduction operator is admitted; existing SHARE and inherited SubjectObjectIntentSystem remain narrow/control boundaries.",
+          "statement": "The fallback residual parent-provenance omission is closed by v0.236, and v0.237 admits only a reusable exact parent-bound feedback-context owner on existing ObjectiveItems. The v0.238 observer found 79 identity-bound failures but no later different-target emission; v0.239 finds only a small neutral transition trace with no failure/residual conditioning and incomplete residual sidecars. This does not authorize a target-specific operator. No generic request/contest/transfer/reproduction operator is admitted; existing SHARE and inherited SubjectObjectIntentSystem remain narrow/control boundaries.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-WORLD-INTENT-SOURCE-REVIEW",
             "EVID-SUBJECT-NN-WORLD-INTENT-PARENT-PROVENANCE",
             "EVID-SUBJECT-NN-WORLD-INTENT-PREMASK-EXCHANGE",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FEEDBACK-CONTEXT",
             "EVID-SUBJECT-NN-WORLD-INTENT-TARGET-SWITCH-OBSERVER",
-            "EVID-SUBJECT-NN-WORLD-INTENT-FEEDBACK-TARGET-SWITCH-OBSERVER"
+            "EVID-SUBJECT-NN-WORLD-INTENT-FEEDBACK-TARGET-SWITCH-OBSERVER",
+            "EVID-SUBJECT-NN-WORLD-INTENT-CANDIDATE-TRAJECTORY-OBSERVER"
           ],
           "next_experiment_ids": []
         },
@@ -2648,7 +2650,8 @@
           "status": "NOT_TESTED_VALUE_NEUTRAL_GOVERNANCE",
           "statement": "Residual sign, settlement success/failure and physical delta remain Objective-Facts. This source-first governance does not test Goal relevance, endogenous value or completion, and must not turn SHARE direction or failure_reason into reward.",
           "evidence_ids": [
-            "EVID-SUBJECT-NN-WORLD-INTENT-SOURCE-REVIEW"
+            "EVID-SUBJECT-NN-WORLD-INTENT-SOURCE-REVIEW",
+            "EVID-SUBJECT-NN-WORLD-INTENT-CANDIDATE-TRAJECTORY-OBSERVER"
           ],
           "next_experiment_ids": []
         },
@@ -2658,7 +2661,8 @@
           "status": "NOT_TESTED_RECORDING_ONLY_GOVERNANCE",
           "statement": "The feedback ancestry component has no lifetime learning, cross-generation selection or trajectory-compression claim; any later natural observation must preserve silent and failed seeds and cannot tune capacity or ports from hit rate.",
           "evidence_ids": [
-            "EVID-SUBJECT-NN-WORLD-INTENT-SOURCE-REVIEW"
+            "EVID-SUBJECT-NN-WORLD-INTENT-SOURCE-REVIEW",
+            "EVID-SUBJECT-NN-WORLD-INTENT-CANDIDATE-TRAJECTORY-OBSERVER"
           ],
           "next_experiment_ids": []
         },
@@ -2666,17 +2670,18 @@
           "id": "HYP-SUBNNWORLD-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
           "status": "P1_TARGET_SWITCH_NOT_IDENTIFIED_NO_HARD_GATE",
-          "statement": "A candidate/feedback record can still be explained by current observation, inherited narrow SHARE semantics or harness-side target choice. The v0.238 observer requires a unique stable proposer join and found zero target switches; that is an identifiability/exposure observation, not proof that the chain cannot occur. Exact item/target/argument/ordinal joins, stale/dead/row-drift fail-closed behavior and observer-only natural-chain notes remain required; X/Y→A→B is not a generation or qualification gate.",
+          "statement": "A candidate/feedback record can still be explained by current observation, inherited narrow SHARE semantics, harness-side target choice or target lifecycle changes. The v0.238 observer requires a unique stable proposer join and found zero target switches, while v0.239 finds 16 folded transitions but no identifiable failure/residual conditioning and 1,885 unavailable residual sidecars; these remain identifiability/exposure observations, not proof that the chain can or cannot occur. Exact item/target/argument/ordinal joins, stale/dead/row-drift/lifecycle fail-closed behavior and observer-only natural-chain notes remain required; X/Y→A→B is not a generation or qualification gate.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-WORLD-INTENT-SOURCE-REVIEW",
             "EVID-SUBJECT-NN-WORLD-INTENT-PARENT-PROVENANCE",
             "EVID-SUBJECT-NN-WORLD-INTENT-TARGET-SWITCH-OBSERVER",
-            "EVID-SUBJECT-NN-WORLD-INTENT-FEEDBACK-TARGET-SWITCH-OBSERVER"
+            "EVID-SUBJECT-NN-WORLD-INTENT-FEEDBACK-TARGET-SWITCH-OBSERVER",
+            "EVID-SUBJECT-NN-WORLD-INTENT-CANDIDATE-TRAJECTORY-OBSERVER"
           ],
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.237 source-first governance records exact parent/event feedback context; v0.238 adds a fail-closed stable-proposer target-switch observer and a paired width-86 neutral feedback-schema panel. Both control and treatment have zero switch, which remains a competing exposure/owner/identifiability observation rather than a capability negative or hard gate. Generic request/contest/transfer/reproduction semantics, Goal, selector, priority scalar, semantic stop, second memory or solver are still not admitted. Existing narrow implementations remain fallback/control/对照."
+      "note": "v0.237 source-first governance records exact parent/event feedback context; v0.238 adds a fail-closed stable-proposer target-switch observer and a paired width-86 neutral feedback-schema panel; v0.239 widens the observer to ordinary/non-ordinary candidate emissions and preserves 16 local target transitions without converting them to failure recovery. The zero and nonzero transition results remain competing exposure/owner/identifiability observations rather than capability negatives, positives or hard gates. Residual-sidecar unavailability remains an open recording seam. Generic request/contest/transfer/reproduction semantics, Goal, selector, priority scalar, semantic stop, second memory or solver are still not admitted. Existing narrow implementations remain fallback/control/对照."
     }
   ],
   "mechanism_proposals": [

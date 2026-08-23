@@ -1,6 +1,5 @@
 # 当前科学问题
 ## 1. 职责
-
 本文只登记仍会改变下一科学决策的问题。已关闭能力、冻结数字、历史 negative/invalid 与逐轮日志只查 `docs/results/` 和 machine ledgers；当前执行顺序查 `PROJECT_STATUS.md`。
 ## 2. 活动问题注册表
 
@@ -39,9 +38,7 @@ SUBJECT-NN-R3-COMPONENT | 图何时能**自己形成并学习发射** candidate 
 | P2 | 把观察锚点倒写成生成/资格硬门 | 若把 `X/Y→A→B`、target permutation、availability reversal 或固定多步 cuts 写成实现必须满足的 support condition，网络会被反向训练/接线成窄 solver | 将这些保留为自然轨迹出现后的可选 observer 诊断；硬门只检查无 oracle、无第二 solver、身份不丢失、普通结算与 stale/dead fail-closed |
 
 本轮治理已关闭 P0 target/provenance 与 cognition-order 错绑（0.222.0），并在 0.223.0 完成最小中性 world-intent transport；E6 per-match 生命周期与通用 operator 仍开放。`X/Y→A→B` 是能力边界的观察锚点，不是生成目标；已有窄实现保留为 default-off、fallback 或对照，不得接成新的主体生产 shortcut。该顺序不引入 priority scalar、stop owner、Goal owner 或第二套 solver。
-
 ### 2.2 `6519591f` 之后的 v0.224 治理：先分离事实回流与世界结算
-
 本轮继续按架构缺口推进，不按 X/Y 繁殖例子倒推专用网络。优先级如下：
 
 | 优先级 | 问题 | 判定 | 治理动作 |
@@ -54,9 +51,7 @@ SUBJECT-NN-R3-COMPONENT | 图何时能**自己形成并学习发射** candidate 
 v0.224 的实现与边界见 `docs/迭代/v0.224_参数化世界Intent与pre-mask资源交换治理.md`。本节不授权新增
 Subject Graph 网络、第二 solver、priority scalar、semantic stop、Goal owner、designer reward 或
 `TOPO-T0` topology owner。
-
 ### 2.3 `v0.225` 选中证据消费治理：先封身份生命周期，再观察自然现象
-
 本轮关闭的是 R4 selected-event provenance 的共享 owner 缺口，不是 X/Y 任务能力。优先级如下：
 
 | 优先级 | 问题 | 判定 | 治理动作 |
@@ -68,9 +63,7 @@ Subject Graph 网络、第二 solver、priority scalar、semantic stop、Goal ow
 v0.225 的中文设计源为 `docs/迭代/v0.225_选中证据working-set消费治理.md`。本轮不新增
 Goal/solver/planner/value/priority/stop/topology owner，也不因自然轨迹尚未出现而追加 selector 或
 专用 operator。
-
 ### 2.4 `v0.226` 自然轨迹 recording-only 治理：先观察，不把稀疏命中倒写成窄 solver
-
 本轮的优先级是观察完整性与架构边界，而不是提高某个链的命中率：
 
 | 优先级 | 问题 | 判定 | 治理动作 |
@@ -85,7 +78,6 @@ v0.226 设计源为 `docs/迭代/v0.226_自然轨迹recording-only观察设计.m
 Subject Graph 网络、Goal/solver/planner/value/priority/stop/topology owner；`X/Y→A→B`
 仍是自然轨迹出现后的可读 observer 锚点，不是生成合同。
 ### 2.5 v0.226.0 active-row provenance 工程治理：先封错绑，再继续观察
-
 本轮长跑暴露的是共享 runtime 的行身份问题，而不是自然链能力缺失。候选 batch 在静默/歧义过滤
 后可能只保留稀疏 world rows；若把 world row 当作 activation batch position，会在 birth/death
 压缩后把 token、eligibility carrier 或 trajectory target 绑到另一实体，甚至直接抛出
@@ -99,7 +91,6 @@ Subject Graph 网络、Goal/solver/planner/value/priority/stop/topology owner；
 本轮 focused regression 与 seed `91003`、128 ticks 长跑均通过；该证据只支持 row/provenance
 完整性，不支持自然 `X/Y→A→B`、Goal、solver、value 或 planning 资格。
 ### 2.6 `v0.227` selected relation provenance 治理：补显式消费，不生成关系语义
-
 本轮关闭的是 R4 已准入 identity-only seam 的一个具体 owner 缺口：working set 已有
 `record_relation_references()` 与 relation structural binding，但 selected ThoughtEvent
 此前只消费 entity tags，显式 source/target/event provenance 在 recall 边界丢失。治理结论如下：
@@ -126,16 +117,15 @@ P0：exact item target 已经由 live owner slot 接入 ordinary candidate，Act
 本轮只治理可复用的事实关联缺口，不为繁殖例子补 operator：P0 普通 bridge 将 settlement 的 exact `event_id/tick/success` 写回同 row 的已有 parent，stale/dead/remapped/row-drift/zero identity fail-closed 计 drop；新 schema 仅暴露 per-item `present/success/age`，pre-mask residual 不覆盖、不比较、不排序，旧 schema 保持原宽度/行为。P1 focused owner/world regressions 与 impact-required bounded FULL（263 files、58/58 batches）均已通过，组件维持 default-off 工程边界；P2 继续 recording-only 保留自然 `X/Y→A→B` 的空/静默/冲突/失败/drop，不作资格硬门。既有 one-latest、R3/E2/E3/E4/E5/R5、v0.224 SHARE/pre-mask、provenance、ordered lifecycle 与 recording-only 路径保留为 fallback/control；不新增 ASK、CONTEST、TRANSFER、REPRODUCE、GoalNetwork、selector、planner、priority 或 stop owner。
 
 ### 2.11 `v0.238` 中性 target-switch 观察后的优先级治理
-本轮不把“失败后换 target”变成生成目标，只检查有限随机 substrate 是否已有可识别迹象。优先级如下：
+本轮只检查有限 substrate，不把“失败后换 target”写成生成目标。P0：唯一 `intent_id → ObjectiveEvent.entity_id` join，缺失/歧义/row drift 保持无法 join；P1：width-74/86 panel 均有 identity-bound failure 但 target-switch=0，不能区分 exposure、owner 或 identifiability；P2：value、selection、credit 未测试。
 
-| 优先级 | 问题 | 判定 | 治理动作 |
-|---|---|---|---|
-| P0 | observer 是否把 proposer、target、failure 与后续 candidate 错绑 | **已关闭观察合同**：只接受唯一 `intent_id → ObjectiveEvent.entity_id` stable join；缺失/歧义/row drift 不从 dense row、owner row 或 slot 猜测 | 保留无法 join、空、静默、失败、stale、eviction、parent-drop；observer 不向 SubjectVM/world 回流分类 |
-| P1 | 失败后不同 target 是否自然出现 | **未观察到**：width-74 control 有 79 条 identity-bound targeted failure、1 条不可 join；接入 v0.237 neutral feedback context 的 width-86 treatment 有 84 条失败、0 条不可 join；两组 target-switch=0，后续成功 switch=0 | 先做 existing generic operator、Goal/residual continuation 与 exposure/owner source-first 审查；不得按零结果改 seed/density/horizon/capacity/port，不加入 A/B 专用 operator |
-| P1 | 零 switch 是否能区分 exposure、owner 缺失与任务不可识别 | **仍开放**：ObjectiveItem parent/feedback context 可记录，但通用 candidate comparison/request/contest/transfer/reproduction consumer 尚未准入；有限 panel 可能没有足够多目标失败链 | 后续只运行固定 observer 协议；新机制必须登记中性 unexplained observation 与既有 owner 不足理由 |
-| P2 | value、selection、trajectory compression 是否已被测试 | **未测试**：recording-only 无 credit、跨代 selection、Goal/value 或 semantic stop | 不把零 switch 外推为 learning/value negative；既有窄实现继续作为 fallback/control/对照 |
+治理动作：固定 observer 协议并保留空、静默、失败、stale、eviction、parent-drop；不得按零结果调参、加入 A/B operator、comparison/selector/priority/stop，或把窄实现接成生产 shortcut。详见 v0.238 result/design owners；width-74 control 与既有窄实现保留为 fallback/control/对照。
 
-结果 owner：`docs/results/SUBJECT_NN_WORLD_INTENT_TARGET_SWITCH_OBSERVER.md`、`docs/results/SUBJECT_NN_WORLD_INTENT_FEEDBACK_TARGET_SWITCH_OBSERVER.md`；设计与停止条件：`docs/迭代/v0.238_实体WorldIntent中性换目标轨迹观察治理.md`。本轮不新增主体网络、第二 memory、selector、priority scalar、semantic stop、planner、solver 或 topology owner；width-74 control 继续保留。
+### 2.12 `v0.239` 更宽 candidate 轨迹观察后的优先级治理
+
+本轮修正 v0.238 的窄筛选：observer 同时保留 ordinary/non-ordinary candidate，不改变 SubjectVM/world。P0：只用显式 `policy_intent_id/intent_id → ObjectiveEvent.entity_id` 唯一 join，6 条无法 join 继续保留；P1：出现 16 条 folded different-target transition（4 个 source），但 `negative residual → different target=0`、`ordinary failure → different target=0`，且 1,885 条 residual sidecar unavailable；P1：`cognition_ordinal`/emission order 只作 causal order，不是 priority scalar；P2：Goal/value/selection/深链压缩未测试。
+
+治理动作：不把 transition 当 A/B、Goal、winner 或资格门，不调 graph/capacity/ports，不新增 comparison/selector/X/Y operator；先审查 residual sidecar、ordinal、parent/target lifecycle 的通用 owner。结果与设计 owner 为 `docs/results/SUBJECT_NN_WORLD_INTENT_CANDIDATE_TRAJECTORY_OBSERVER.md`、`studies/d1z_subject_vm_objective_item_trajectory_panel_v1/analyze_candidate_trajectory.py`、`docs/迭代/v0.239_实体WorldIntent中性candidate轨迹观察治理.md`；旧 target-switch observer、width-74 control 与其它窄实现继续作 fallback/control/对照。
 ## 3. X/Y→A→B 当前识别问题
 以下链是用于识别能力边界的观察锚点（若自然出现），不是要求网络预先生成的固定步骤：
 ```text
@@ -148,9 +138,7 @@ Candidate 2: ordinary interaction(target=B, resource=k)
 Prediction 2: viable
 World feedback: transfer/resistance/resource delta
 ```
-
 若观察到类似轨迹，再用以下五类竞争解释定位断点；它们不是为了让网络过门而预装的 selector/cut：
-
 1. **A exposure**：事实已经由 ordinary owner 产生，但没有进入 graph/working set；不得用 semantic adapter 修复；
 2. **B owner**：ordered operation、entity/relation references、target/arguments 或 residual route 确实缺失；只能逐切片准入；
 3. **C value**：计算链存在但网络不认为 residual/candidate 与 Goal 有关；不得固定 energy good/bad；
