@@ -3766,6 +3766,43 @@
       ],
       "interpretation": "The bounded owner/lifecycle/transport component is supported default-off after focused regressions, governance checks and impact-required bounded FULL. It remains an engineering component: no X/Y→A→B, Goal, solver, planning, value, selection or generalization qualification is authorized; a later role-neutral recording-only observation may only note natural emissions.",
       "result_summary": "v0.235 focused owner/lifecycle/runtime regressions (40 tests), compileall, git diff check, governance check and core bounded FULL (262 test files, 58/58 batches) pass. Exact item target transport to ordinary candidate and next-item parent provenance are supported default-off; no natural capability claim."
+    },
+    {
+      "id": "SUBJECT-NN-WORLD-INTENT-OBJECTIVE-ITEM-EXPOSURE",
+      "status": "RECORDING_ONLY_PANEL_EXECUTED_NO_QUALIFICATION",
+      "evidence_class": "DEVELOPMENT_PROBE",
+      "source_doc": "docs/迭代/v0.236_实体WorldIntent通用反馈治理.md",
+      "purpose": "Observe whether the already-admitted generic ObjectiveItem owner is naturally addressed by a finite role-neutral Subject Graph substrate and whether candidate/residual parent provenance survives into observer records, without adding a semantic operator or changing the old panel.",
+      "stop_conditions": [
+        "Stop if X/Y/A/B, Goal, energy-value, correct target/query, priority, stop, reward/value or solver labels enter graph state, world state or generation.",
+        "Stop if graph generation, ObjectiveItem capacity, reference ports, target selection or observer classification adapts to parent hit rate.",
+        "Stop if ObjectiveItem identity is inferred from dense row, owner row, slot co-occurrence or observer output, or if parent/target stale references do not fail closed.",
+        "Stop if the route bypasses policy/mask/sampling/arbitration/settlement or modifies the existing v0.232 panel and narrow fallback/control implementations."
+      ],
+      "support_conditions": [
+        "The panel uses the fixed paired seeds 92001..92016, 256 ticks, 24 initial entities and 64 max entities with the existing seeded role-neutral graph rule.",
+        "Only the existing objective-entity-relation-objective-item input schema, capacity=4 and four pre-registered item-reference ports (6,7,19,21) are enabled; no new runtime owner is added.",
+        "All candidate, residual, ObjectiveItem owner, ordinary settlement, empty/silent/ambiguous/stale/drop and observer provenance rows remain separately recorded.",
+        "Parent continuation counts are descriptive exposure evidence only and cannot become a generation, capacity, threshold, selector or capability gate."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNWORLD-A-EXPOSURE",
+        "HYP-SUBNNWORLD-B-OWNER",
+        "HYP-SUBNNWORLD-C-VALUE",
+        "HYP-SUBNNWORLD-D-SELECTION",
+        "HYP-SUBNNWORLD-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "study-local recording-only configuration over existing ObjectiveItem/ordered candidate/world owners; no runtime mechanism admission",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-WORLD-INTENT-OBJECTIVE-ITEM-EXPOSURE"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "development_seeds": [92001, 92002, 92003, 92004, 92005, 92006, 92007, 92008, 92009, 92010, 92011, 92012, 92013, 92014, 92015, 92016],
+      "next_experiment_ids": [],
+      "interpretation": "The existing generic owner produced candidate parent provenance in 13/16 paired sources and residual parent provenance in 13/16, while other sources stayed empty or silent. This is recording-only exposure/lifecycle evidence, not Goal persistence, candidate comparison, generic operator, solver or natural X/Y→A→B qualification.",
+      "result_summary": "16×256 fixed panel complete: 889 candidate parent rows, 754 residual parent rows, 219974 observer intent joins, 1173 ordinary targeted routes (1094 successes, 79 failures). Owner diagnostics retain empty/silent/ambiguous/stale/eviction/parent-drop records; no hit-rate adaptation or capability promotion. Focused regressions and the impact-required bounded core FULL (263 files, 58/58 batches) pass; the formal se-validate wrapper remains blocked only by eight pre-existing branch commit-cohesion violations."
     }
   ]
 }

@@ -851,6 +851,13 @@ def _stage_pre_mask_candidate_residuals(
         for index, target_id_value in enumerate(
             np.asarray(evaluated.entity_reference_entity_ids, dtype=np.uint64).tolist()
         ):
+            # ``0`` is the explicit no-target sidecar.  Do not resolve it
+            # against an inactive world slot whose dense ``entity_id`` is
+            # also zero; ObjectiveItem target identity is an atomic
+            # entity/subject pair and an unaddressed candidate must keep both
+            # fields empty.
+            if int(target_id_value) == 0:
+                continue
             target_matches = np.flatnonzero(world_ids == np.uint64(target_id_value))
             if target_matches.size == 1:
                 item_target_subjects[index] = world_subject_ids[int(target_matches[0])]

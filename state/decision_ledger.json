@@ -2089,6 +2089,16 @@
       ],
       "source_doc": "docs/迭代/v0.236_实体WorldIntent通用反馈治理.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-WORLD-INTENT-OBJECTIVE-ITEM-EXPOSURE",
+      "status": "P1_RECORDING_ONLY_PANEL_COMPLETE_NO_QUALIFICATION",
+      "decision": "建立并完成一个独立的 ObjectiveItem-enabled recording-only 面板：复用旧 ordered fact-carry panel 的 16 个 paired role-neutral seeds、256 ticks、普通 policy/mask/sampling/arbitration/settlement 与 observer join，仅切换到已有 objective-item input ABI（capacity=4，reference ports 6/7/19/21）。接受 13/16 source 出现 candidate parent provenance（889 条）与 13/16 source 出现 residual parent provenance（754 条）作为 generic owner 的自然结构暴露；空、静默、冲突、stale、eviction 与 parent-drop 原样保留。该观察不授权 Goal、comparison、priority、generic request/contest/transfer/reproduction operator、solver 或自然 X/Y→A→B 资格；旧 one-latest、R3/E2/E3/E4/E5/R5、SHARE/pre-mask、provenance、ordered lifecycle 与旧 recording panel 继续作为 fallback/control/对照。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-WORLD-INTENT-OBJECTIVE-ITEM-EXPOSURE"
+      ],
+      "source_doc": "docs/迭代/v0.236_实体WorldIntent通用反馈治理.md",
+      "next_experiment_ids": []
     }
   ]
 }

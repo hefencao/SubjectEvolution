@@ -2965,6 +2965,27 @@
         "docs/PROJECT_STATUS.md"
       ],
       "claim_boundary": "Study-local recording-integrity evidence only: no Goal/completion semantics, candidate comparison/ranking/priority, generic request/contest/transfer/reproduction operator, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology claim. Existing narrow routes remain default-off fallback/control/对照."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-WORLD-INTENT-OBJECTIVE-ITEM-EXPOSURE",
+      "experiment_id": "SUBJECT-NN-WORLD-INTENT-OBJECTIVE-ITEM-EXPOSURE",
+      "class": "RECORDING_ONLY_OBSERVER",
+      "status": "SUPPORTED_RECORDING_ONLY_NO_CAPABILITY_PROMOTION",
+      "summary": "A fixed 16-seed×256-tick role-neutral ObjectiveItem-enabled panel reused the existing ordered candidate/world/observer owners with input width=74, ObjectiveItem capacity=4 and item-reference ports (6,7,19,21). 13/16 paired sources produced candidate parent provenance (889 rows) and 13/16 produced residual parent provenance (754 rows); 3/16 remained empty/silent. The observer retained 219974 intent joins, 1173 ordinary targeted routes (1094 successes, 79 failures), 133779 item writes, 129953 evictions, 1233 parent drops and 29563 ambiguous item references without adapting graph/capacity or interpreting any count as a gate. The run also exposed and closed the generic no-target entity/subject sidecar atomicity bug: dense empty entity_id=0 is no longer resolved to a nonzero subject. Focused regressions and the impact-required bounded core FULL (263 files, 58/58 batches) pass; the formal se-validate wrapper remains blocked only by eight pre-existing branch commit-cohesion violations.",
+      "artifacts": [
+        "src/se/runtime/subject_vm_activation.py",
+        "studies/d1z_subject_vm_objective_item_trajectory_panel_v1/run_observation.py",
+        "studies/d1z_subject_vm_objective_item_trajectory_panel_v1/study.json",
+        "studies/d1z_subject_vm_objective_item_trajectory_panel_v1/panel_summary.json",
+        "studies/d1z_subject_vm_objective_item_trajectory_panel_v1/README.md",
+        "studies/d1z_subject_vm_objective_item_trajectory_panel_v1/LOCAL_RUN_COMMANDS.md",
+        "tests/test_subject_vm_objective_item_trajectory_panel.py",
+        "tests/test_subject_vm_objective_item_progression.py",
+        "docs/迭代/v0.236_实体WorldIntent通用反馈治理.md",
+        "docs/PROJECT_STATUS.md",
+        "docs/SCIENTIFIC_ISSUES.md"
+      ],
+      "claim_boundary": "Recording-only exposure/lifecycle evidence for an existing generic owner: no Goal persistence or completion, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operator, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology claim. Existing narrow implementations remain default-off fallback/control/对照."
     }
   ]
 }

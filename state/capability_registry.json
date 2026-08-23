@@ -785,6 +785,16 @@
       ],
       "supports": "Exact ObjectiveItem parent provenance is copied from a normalized graph candidate into the fallback candidate-residual feedback batch after ordinary settlement, while target identity, bounded arguments and cognition ordinal remain aligned; policy, mask, sampling, arbitration and settlement ownership is unchanged and stale/dead/row-drift inputs remain fail-closed",
       "does_not_support": "Generic request/contest/transfer/reproduction operator, candidate comparison/ranking/priority, Goal persistence or completion, relation inference, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Existing one-latest result, R3/E2/E3/E4/E5/R5, v0.224 and recording-only routes remain fallback/control/对照."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-OBJECTIVE-ITEM-RECORDING-EXPOSURE",
+      "status": "DEVELOPMENT_SUPPORTED_RECORDING_ONLY",
+      "owner": "Study-local ObjectiveItem-enabled configuration over the existing R2 working-set/ordered candidate owners; observer-only diagnostics, no new SubjectVM/world owner",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-WORLD-INTENT-OBJECTIVE-ITEM-EXPOSURE"
+      ],
+      "supports": "Across a fixed 16-seed×256-tick role-neutral random substrate, the existing generic ObjectiveItem owner sometimes resolves graph-emitted item references and preserves candidate/residual parent provenance; empty, silent, ambiguous, stale, evicted and parent-drop rows remain observable and the no-target entity/subject sidecar stays atomically empty",
+      "does_not_support": "Goal persistence or completion, candidate comparison/ranking/priority, generic request/contest/transfer/reproduction operator, relation inference, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology. This is recording-only exposure evidence; existing narrow one-latest, R3/E2/E3/E4/E5/R5, v0.224 and ordered panels remain fallback/control/对照."
     }
   ]
 }
