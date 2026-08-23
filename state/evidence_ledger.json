@@ -2906,6 +2906,50 @@
         "docs/alignment/PROCESS_CREDIT_TEACHER_ALIGNMENT.md"
       ],
       "claim_boundary": "Generic bounded owner/transport component only: no Goal/completion semantics, residual-as-value/reward, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operator, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Existing narrow routes remain default-off fallback/control/对照; a later role-neutral recording-only panel may observe natural emissions but cannot promote this component to a natural capability claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-WORLD-INTENT-SOURCE-REVIEW",
+      "experiment_id": "SUBJECT-NN-WORLD-INTENT",
+      "class": "ENGINEERING_COMPONENT",
+      "status": "SOURCE_REVIEW_ACTIVE_NO_OPERATOR_ADMISSION",
+      "summary": "v0.236 source-first review maps the existing ordinary world-intent owner: ActionIntentBatch carries stable target, bounded arguments and cognition provenance; immutable target materialization, policy/mask/sampling, conflict arbitration, settlement and ObjectiveEvent remain separate owners. Inherited SubjectObjectIntentSystem is not a Subject Graph consumer, and the narrow signed SHARE/pre-mask route does not establish a generic request/contest/transfer/reproduction operator. The review records the missing owner boundary without adding semantic labels, a selector or a solver.",
+      "artifacts": [
+        "src/se/intents.py",
+        "src/se/execution.py",
+        "src/se/runtime/sim.py",
+        "src/se/runtime/subject_vm_activation.py",
+        "tests/test_subject_vm_world_intent_owner.py",
+        "docs/迭代/v0.236_实体WorldIntent通用反馈治理.md",
+        "docs/PROJECT_STATUS.md",
+        "docs/SCIENTIFIC_ISSUES.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md",
+        "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
+        "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
+        "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
+        "docs/alignment/PROCESS_CREDIT_TEACHER_ALIGNMENT.md"
+      ],
+      "claim_boundary": "Source-review and owner-boundary evidence only: no generic request/contest/transfer/reproduction operator, candidate comparison/ranking/priority, Goal persistence, natural X/Y→A→B, natural E6 consumption, solver/planning/value/Q, trajectory compression, selection, generalization or topology claim. Existing one-latest, R3/E2/E3/E4/E5/R5, v0.224 SHARE/pre-mask and recording-only routes remain fallback/control/对照."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-WORLD-INTENT-PARENT-PROVENANCE",
+      "experiment_id": "SUBJECT-NN-WORLD-INTENT",
+      "class": "ENGINEERING_COMPONENT",
+      "status": "SUPPORTED_P0_FEEDBACK_ANCESTRY_DEFAULT_OFF",
+      "summary": "v0.236 closes a generic feedback lifecycle seam: when the world-feedback bridge reconstructs a fallback candidate residual after ordinary settlement, it now copies the normalized candidate's exact ObjectiveItem parent sidecar together with target, bounded arguments and cognition ordinal. The focused regression preserves parent identity for a successful settlement fallback; policy, mask, sampling, arbitration and settlement are unchanged, and the component remains default-off engineering evidence rather than natural cognition evidence.",
+      "artifacts": [
+        "src/se/runtime/sim.py",
+        "src/se/subject_vm/action_candidate.py",
+        "tests/test_subject_vm_world_intent_owner.py",
+        "docs/迭代/v0.236_实体WorldIntent通用反馈治理.md",
+        "docs/PROJECT_STATUS.md",
+        "docs/SCIENTIFIC_ISSUES.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md",
+        "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
+        "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
+        "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
+        "docs/alignment/PROCESS_CREDIT_TEACHER_ALIGNMENT.md"
+      ],
+      "claim_boundary": "Exact parent-provenance feedback component only: no Goal/completion semantics, residual-as-value/reward, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operator, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Existing narrow routes remain default-off fallback/control/对照."
     }
   ]
 }

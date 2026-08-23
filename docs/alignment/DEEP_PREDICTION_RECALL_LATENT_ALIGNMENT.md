@@ -73,9 +73,10 @@ final-only legacy/K=0 路径继续作为 fallback/control。它只关闭共享�
 v0.233 的下一 owner 只保留 bounded ObjectiveItem 的 neutral residual/fact 与 exact
 continuation address；多个 item 由 emission order 共存，不在 middleware 里排名。v0.235
 进一步把 exact item 的 live target sidecar 接入 ordinary candidate，并把 item identity
-带入下一 item 的 parent provenance；它为后续 deep prediction/recall 检查提供内容底物，
-但不预装 A/B、Goal、query 或 solver。stale、ambiguous、冲突与 row drift 仍 fail-closed，
-窄 fixture 继续作为 fallback/control。
+带入下一 item 的 parent provenance；v0.236 修复了 world-feedback fallback 在构造
+residual 时遗漏 parent sidecar 的生命周期接缝。它们为后续 deep prediction/recall 检查
+提供内容底物，但不预装 A/B、Goal、query 或 solver。stale、ambiguous、冲突与 row drift
+仍 fail-closed，窄 fixture 继续作为 fallback/control；通用 world operator 仍开放。
 
 当前已关闭的最小接线形态是：
 

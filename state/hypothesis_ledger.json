@@ -2535,34 +2535,35 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION",
-      "status": "ACTIVE_DESIGN_ADMITTED_IMPLEMENTATION_IN_PROGRESS",
+      "status": "CLOSED_COMPONENT_SUPPORTED_NEXT_WORLD_INTENT",
       "question": "Can the existing bounded entity/relation working-set owner preserve persistent neutral constraints/residuals alongside multiple graph-emitted candidate results and let later ordered operations address them without a selector, priority scalar, second memory or fixture-specific solver?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNITEM-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "OPEN_ITEM_FEATURE_EXPOSURE",
+          "status": "SUPPORTED_ITEM_COMPONENT_NEXT_WORLD_FEEDBACK_REVIEW",
           "statement": "Objective facts and candidate results may exist in ordinary world/pre-mask owners but are not exposed together as a bounded graph-visible item view; missing items, stale rows and retention expiry must remain observable rather than repaired by labels.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-NATURAL-TRAJECTORY-OBSERVATION",
             "EVID-SUBJECT-NN-WORLD-INTENT-ORDERED-FACT-CARRY"
           ],
           "next_experiment_ids": [
-            "SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION"
+            "SUBJECT-NN-WORLD-INTENT"
           ]
         },
         {
           "id": "HYP-SUBNNITEM-B-OWNER",
           "class": "B_owner_missing",
-          "status": "SUPPORTED_GENERIC_OBJECTIVE_ITEM_OWNER_GAP",
+          "status": "SUPPORTED_GENERIC_OBJECTIVE_ITEM_OWNER_COMPONENT",
           "statement": "v0.229 retains only one latest result per entity slot and v0.232 fixes only ThoughtEvent ancestry; no existing owner preserves a persistent neutral item/residual plus multiple candidate records and exact continuation address across ordered activations.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-CANDIDATE-RESULT-FACT-PERSISTENCE",
             "EVID-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE",
-            "EVID-SUBJECT-NN-R5-STAGE-B-FORMAL"
+            "EVID-SUBJECT-NN-R5-STAGE-B-FORMAL",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION"
           ],
           "next_experiment_ids": [
-            "SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION"
+            "SUBJECT-NN-WORLD-INTENT"
           ]
         },
         {
@@ -2575,7 +2576,7 @@
             "EVID-PRED-GOAL-PC1-DEVELOPMENT"
           ],
           "next_experiment_ids": [
-            "SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION"
+            "SUBJECT-NN-WORLD-INTENT"
           ]
         },
         {
@@ -2588,7 +2589,7 @@
             "EVID-SUBJECT-NN-NATURAL-TRAJECTORY-OBSERVATION"
           ],
           "next_experiment_ids": [
-            "SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION"
+            "SUBJECT-NN-WORLD-INTENT"
           ]
         },
         {
@@ -2601,11 +2602,73 @@
             "EVID-SUBJECT-NN-WORLD-INTENT-ORDERED-FACT-CARRY"
           ],
           "next_experiment_ids": [
-            "SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION"
+            "SUBJECT-NN-WORLD-INTENT"
           ]
         }
       ],
-      "note": "v0.233 starts governance for a generic ObjectiveItem substrate/route. It must reuse the existing R2 working-set owner, preserve graph emission order, avoid comparison/priority/semantic stop and retain all narrow implementations as fallback/control. No natural X/Y→A→B qualification is implied."
+      "note": "v0.235 closes the generic ObjectiveItem owner/transport component: exact item target reaches an ordinary candidate and exact parent provenance is retained. v0.236 moves the unresolved question to ordinary world feedback/operator ownership; preserve graph emission order, avoid comparison/priority/semantic stop and retain all narrow implementations as fallback/control. No natural X/Y→A→B qualification is implied."
+    },
+    {
+      "issue_id": "ISSUE-SUBJECT-NN-WORLD-INTENT",
+      "status": "ACTIVE",
+      "question": "Can the existing ordinary world-intent and feedback owners preserve exact ObjectiveItem ancestry while a role-neutral Subject Graph operation crosses candidate transport, policy, settlement and next-tick feedback, without a target-specific operator or hidden priority?",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBNNWORLD-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "OPEN_FEEDBACK_CONTEXT_EXPOSURE",
+          "statement": "The ordinary resolver and ObjectiveEvent may contain target, argument, resolution and physical facts that are not exposed together with the pre-mask residual/item view at the next activation; the source-first review must distinguish missing exposure from missing owner.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-WORLD-INTENT-SOURCE-REVIEW",
+            "EVID-SUBJECT-NN-WORLD-INTENT-PARENT-PROVENANCE"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNWORLD-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "P0_PARENT_PROVENANCE_CLOSED_P1_GENERIC_OPERATOR_OPEN",
+          "statement": "The fallback residual parent-provenance omission is closed by the v0.236 owner-preserving fix, but no generic request/contest/transfer/reproduction operator or reusable feedback-context owner has yet been admitted. Existing SHARE and inherited SubjectObjectIntentSystem remain narrow/control boundaries.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-WORLD-INTENT-SOURCE-REVIEW",
+            "EVID-SUBJECT-NN-WORLD-INTENT-PARENT-PROVENANCE",
+            "EVID-SUBJECT-NN-WORLD-INTENT-PREMASK-EXCHANGE"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNWORLD-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NOT_TESTED_VALUE_NEUTRAL_GOVERNANCE",
+          "statement": "Residual sign, settlement success/failure and physical delta remain Objective-Facts. This source-first governance does not test Goal relevance, endogenous value or completion, and must not turn SHARE direction or failure_reason into reward.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-WORLD-INTENT-SOURCE-REVIEW"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNWORLD-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_RECORDING_ONLY_GOVERNANCE",
+          "statement": "The feedback ancestry component has no lifetime learning, cross-generation selection or trajectory-compression claim; any later natural observation must preserve silent and failed seeds and cannot tune capacity or ports from hit rate.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-WORLD-INTENT-SOURCE-REVIEW"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNWORLD-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "OPEN_PARENT_AND_OPERATOR_IDENTIFIABILITY",
+          "statement": "A candidate/feedback record can still be explained by current observation, inherited narrow SHARE semantics or harness-side target choice. Exact item/target/argument/ordinal joins, stale/dead/row-drift fail-closed behavior and observer-only natural-chain notes are required; X/Y→A→B is not a generation or qualification gate.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-WORLD-INTENT-SOURCE-REVIEW",
+            "EVID-SUBJECT-NN-WORLD-INTENT-PARENT-PROVENANCE"
+          ],
+          "next_experiment_ids": []
+        }
+      ],
+      "note": "v0.236 source-first governance records the priority order P0 ancestry/feedback lifecycle, P0 generic operator ownership, P1 resource/contest/settlement reuse and P2 role-neutral natural observation. No ASK/CONTEST/TRANSFER/REPRODUCE semantics, Goal, selector, priority scalar, semantic stop, second memory or solver is admitted; existing narrow implementations remain fallback/control/对照."
     }
   ],
   "mechanism_proposals": [
@@ -3001,6 +3064,22 @@
         "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION"
       ],
       "note": "Focused owner/lifecycle/runtime regressions, compileall, governance check and impact-required bounded FULL support the default-off item-to-ordinary-candidate route. Item order is graph emission/cognition ordinal; exact target/parent provenance is structural only; no comparison, winner, priority, semantic stop, Goal label, operator semantics, second memory or production shortcut is admitted. Existing one-latest result, R3/E2/E3/E4/E5, v0.224 and recording-only paths remain fallback/control."
+    },
+    {
+      "id": "MECH-SUBJECT-NN-WORLD-INTENT-FEEDBACK-ANCESTRY",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF",
+      "mechanism_kind": "owner",
+      "statement": "Extend the existing ordinary world-feedback fallback bridge to preserve the exact ObjectiveItem parent sidecar while reconstructing candidate residual feedback after settlement; keep target, bounded argument and cognition ordinal aligned and leave policy, arbitration and settlement ownership unchanged.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-WORLD-INTENT-SOURCE-REVIEW",
+        "EVID-SUBJECT-NN-WORLD-INTENT-PARENT-PROVENANCE"
+      ],
+      "existing_mechanisms_inadequate_reason": "The v0.235 ordinary candidate route carried exact item identity into the candidate, but the existing world-feedback fallback reconstruction copied only Action, target, argument and ordinal. No other owner restored the parent sidecar after settlement, so a later ordered operation could receive the residual fact without its exact continuation ancestry. The minimal owner-preserving copy closes that generic lifecycle seam; it does not explain or authorize a semantic request/contest/transfer/reproduction operator.",
+      "next_experiment_id": "SUBJECT-NN-WORLD-INTENT",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-WORLD-INTENT-PARENT-PROVENANCE"
+      ],
+      "note": "Default-off engineering component only. The existing narrow SHARE/pre-mask path remains fallback/control; no Goal, value, comparison, priority, semantic stop, second memory, solver, selector or natural X/Y→A→B claim is made."
     }
   ],
   "mechanism_admission_rule": {

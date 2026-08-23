@@ -2068,6 +2068,17 @@
       "next_experiment_ids": [
         "SUBJECT-NN-WORLD-INTENT"
       ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-WORLD-INTENT-SOURCE-FIRST-GOVERNANCE",
+      "status": "GOVERNANCE_ACTIVE_SOURCE_REVIEW",
+      "decision": "v0.236 先对普通 world-intent/feedback owner 做 source-first 治理：接受 fallback residual 保留 exact ObjectiveItem parent provenance 的最小通用修复；继续复用 ordinary target materialization、policy/mask/sampling、arbitration、settlement 与 ObjectiveEvent owner。通用 request/contest/transfer/reproduction operator、candidate comparison/winner/priority、Goal/semantic stop、第二 memory、solver 或 SubjectObjectIntentSystem consumer 均未准入；现有 one-latest、R3/E2/E3/E4/E5/R5、v0.224 SHARE/pre-mask、provenance、ordered lifecycle 与 recording-only 路径保留为 fallback/control/对照。若后续观察仍显示 generic operator 缺口，必须以中性 unexplained observation 另立 mechanism admission；自然 X/Y→A→B 只作 observer 锚点，不是生成或资格硬门。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-WORLD-INTENT-SOURCE-REVIEW",
+        "EVID-SUBJECT-NN-WORLD-INTENT-PARENT-PROVENANCE"
+      ],
+      "source_doc": "docs/迭代/v0.236_实体WorldIntent通用反馈治理.md",
+      "next_experiment_ids": []
     }
   ]
 }

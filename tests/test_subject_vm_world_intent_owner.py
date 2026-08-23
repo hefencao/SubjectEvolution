@@ -8,12 +8,14 @@ from se.execution import (
     ActionResolutionSnapshot,
     materialize_intent_targets,
 )
-from se.intents import build_intents
+from se.intents import build_intents, empty_resolutions
 from se.policy import Action, PolicyDecision
 from se.subject_vm.action_candidate import (
     SUBJECT_VM_ACTION_CANDIDATE_SCHEMA,
     SubjectVMActionCandidateBatch,
 )
+from se.subject_vm.config import SUBJECT_VM_CANDIDATE_RESIDUAL_INGRESS_SCHEMA
+from se.runtime.sim import Simulation
 from se.runtime.subject_vm_activation import subject_vm_action_potentials
 
 
@@ -29,7 +31,9 @@ def _decision(*, action: Action, target: int = -1) -> PolicyDecision:
     )
 
 
-def _candidate(*, action: Action, target_id: int, ordinal: int = 2) -> SubjectVMActionCandidateBatch:
+def _candidate(
+    *, action: Action, target_id: int, ordinal: int = 2, parent_id: int = 0
+) -> SubjectVMActionCandidateBatch:
     return SubjectVMActionCandidateBatch(
         schema=SUBJECT_VM_ACTION_CANDIDATE_SCHEMA,
         rows=np.asarray([0], dtype=np.int32),
@@ -39,6 +43,7 @@ def _candidate(*, action: Action, target_id: int, ordinal: int = 2) -> SubjectVM
         argument_values=np.asarray([[0.25]], dtype=np.float32),
         cognition_ordinals=np.asarray([ordinal], dtype=np.int32),
         entity_reference_entity_ids=np.asarray([target_id], dtype=np.uint64),
+        objective_item_parent_ids=np.asarray([parent_id], dtype=np.uint64),
     )
 
 
@@ -105,6 +110,51 @@ def test_stale_stable_target_fails_closed_without_owner_fallback() -> None:
     materialized = materialize_intent_targets(snapshot, intents)
     assert int(materialized.target_index[0]) == -1
     assert int(materialized.target_entity_id[0]) == 999
+
+
+def test_world_feedback_fallback_preserves_objective_item_parent_provenance() -> None:
+    """Settlement fallback must not erase the exact continuation ancestry."""
+
+    candidate = _candidate(
+        action=Action.SHARE,
+        target_id=303,
+        ordinal=4,
+        parent_id=0xABC,
+    )
+    intents = build_intents(
+        np.asarray([0], dtype=np.int32),
+        np.asarray([101, 202, 303], dtype=np.uint64),
+        _decision(action=Action.SHARE, target=2),
+        7,
+        parameterized_candidates=candidate,
+    )
+    resolutions = empty_resolutions(intents)
+    resolutions.success[0] = True
+
+    class _Runtime:
+        cfg = SimpleNamespace(
+            feedback_ingress=SimpleNamespace(
+                candidate_residual_schema=SUBJECT_VM_CANDIDATE_RESIDUAL_INGRESS_SCHEMA
+            )
+        )
+
+        def __init__(self) -> None:
+            self.last_emitted_action_candidates = candidate
+            self._staged_candidate_residuals = None
+            self.last_staged_candidate_residuals = None
+
+        def stage_candidate_residuals(self, batch) -> None:
+            self._staged_candidate_residuals = batch
+            self.last_staged_candidate_residuals = batch
+
+    runtime = _Runtime()
+    Simulation._stage_subject_vm_world_candidate_residuals(
+        SimpleNamespace(subject_vm=runtime), intents, resolutions
+    )
+
+    staged = runtime.last_staged_candidate_residuals
+    assert staged is not None
+    assert staged.objective_item_parent_ids.tolist() == [0xABC]
 
 
 def test_disabled_parameterization_keeps_legacy_sidecars_absent() -> None:

@@ -106,8 +106,9 @@ parent/target/Action/argument/ordinal 保留在 sidecar，容量不足按 oldest
 staging 可在同一 owner 内保留多个 item。objective-item schema 与旧 R2/candidate-result
 schema 隔离；configured item-reference token port 经过 exactly-one 解析后可把 owner-issued
 item identity 与 target sidecar 带入下一条 ordered operation，silent/ambiguous/empty item
-仍 fail-closed。ordinary candidate continuation consumer 尚未接入，因而这只是
-substrate/route 实现进度，不是 Goal、solver 或自然链能力结论。
+仍 fail-closed；v0.235 已将该 exact target sidecar 接入 ordinary candidate，并把 item
+identity 保留为下一 item 的 parent provenance。world operator 的通用语义与自然反馈闭环
+仍开放，因而这仍不是 Goal、solver 或自然链能力结论。
 
 ### 3.3 feedback / response knowledge
 

@@ -31,15 +31,13 @@
   ],
   "active_research_line": "SUBJECT-NN-R3-PRE-MASK-CANDIDATE-RESIDUAL",
   "active_task": {
-    "id": "SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION",
+    "id": "SUBJECT-NN-WORLD-INTENT",
     "type": "EXPERIMENT",
-    "status": "COMPLETE_COMPONENT_SUPPORTED",
-    "purpose": "v0.235 completes the generic bounded ObjectiveItem-to-ordinary-candidate continuation over the existing R2 working set: persistent neutral fact/residual items, multiple graph-emitted candidates, exact target/parent continuation addresses and emission-order carry. It does not add Goal labels, comparison, priority, stop, second memory, solver or world operator; v0.232 lifecycle and all narrow implementations remain fallback/control."
+    "status": "GOVERNANCE_ACTIVE_SOURCE_REVIEW",
+    "purpose": "v0.236 starts source-first governance for the ordinary world-intent and feedback owner after the v0.235 ObjectiveItem continuation component: preserve exact parent/target/argument/ordinal provenance through settlement fallback, review reusable resolver/settlement owners, and admit no semantic operator without a separate neutral mechanism gate."
   },
-  "active_experiment_id": "SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION",
-  "next_experiment_ids": [
-    "SUBJECT-NN-WORLD-INTENT"
-  ],
+  "active_experiment_id": "SUBJECT-NN-WORLD-INTENT",
+  "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -167,7 +165,8 @@
     "DEC-SUBJECT-NN-R4-MULTI-EVIDENCE-ACTIVATION",
     "DEC-SUBJECT-NN-WORLD-INTENT-ORDERED-FACT-CARRY",
     "DEC-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE",
-    "DEC-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION"
+    "DEC-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION",
+    "DEC-SUBJECT-NN-WORLD-INTENT-SOURCE-FIRST-GOVERNANCE"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

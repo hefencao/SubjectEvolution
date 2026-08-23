@@ -680,6 +680,7 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
         entity_slots = np.full(intent_rows.size, -1, dtype=np.int16)
         entity_ids = np.zeros(intent_rows.size, dtype=np.uint64)
         ordinals = np.zeros(intent_rows.size, dtype=np.int32)
+        objective_item_parent_ids = np.zeros(intent_rows.size, dtype=np.uint64)
         argument_coordinates = np.full((intent_rows.size, max_args), -1, dtype=np.int16)
         argument_values = np.zeros((intent_rows.size, max_args), dtype=np.float32)
         for row, candidate_index in candidate_by_row.items():
@@ -701,6 +702,9 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
             )[candidate_index]
             ordinals[intent_index] = np.asarray(
                 normalized.cognition_ordinals, dtype=np.int32
+            )[candidate_index]
+            objective_item_parent_ids[intent_index] = np.asarray(
+                normalized.objective_item_parent_ids, dtype=np.uint64
             )[candidate_index]
             argument_coordinates[intent_index] = np.asarray(
                 normalized.argument_coordinates, dtype=np.int16
@@ -727,6 +731,7 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
             entity_reference_entity_ids=entity_ids,
             argument_coordinates=argument_coordinates.copy(),
             argument_values=argument_values.copy(),
+            objective_item_parent_ids=objective_item_parent_ids,
         ).normalized()
         runtime.stage_candidate_residuals(residual_batch)
     @property

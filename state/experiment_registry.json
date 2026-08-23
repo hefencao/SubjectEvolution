@@ -1,9 +1,7 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION",
-  "next_experiment_ids": [
-    "SUBJECT-NN-WORLD-INTENT"
-  ],
+  "active_experiment_id": "SUBJECT-NN-WORLD-INTENT",
+  "next_experiment_ids": [],
   "experiments": [
     {
       "id": "SG-55",
@@ -3545,16 +3543,17 @@
     },
     {
       "id": "SUBJECT-NN-WORLD-INTENT",
-      "status": "P0_PROVENANCE_CLOSED_P1_TRANSPORT_PREMASK_CANDIDATE_IDENTITY_AND_RESULT_FACT_SUPPORTED_GENERAL_OPERATOR_OPEN",
+      "status": "GOVERNANCE_ACTIVE_SOURCE_REVIEW",
       "evidence_class": "ENGINEERING_COMPONENT",
-      "source_doc": "docs/迭代/v0.229_candidate_result_fact_persistence治理.md",
-      "purpose": "Define a reusable default-off world/SubjectVM boundary for graph-produced parameterized intents with stable target identity, bounded Objective-Fact arguments and neutral candidate-result fact persistence, while ordinary arbitration and settlement remain authoritative.",
+      "source_doc": "docs/迭代/v0.236_实体WorldIntent通用反馈治理.md",
+      "purpose": "Start source-first governance for the ordinary world-intent and feedback owner after v0.235: preserve exact ObjectiveItem parent/target/argument/ordinal provenance through settlement fallback, review reusable resolver/settlement owners, and do not add a semantic operator without a separate neutral mechanism admission.",
       "stop_conditions": [
         "Stop if target identity is inferred from owner row, hidden selector/oracle, or target-specific Action IDs.",
         "Stop if parameterized proposals bypass ordinary mask/conflict arbitration, gain priority, or require a second solver/planner/GoalNetwork.",
         "Stop if arguments or settlement introduce reward/value/Goal/correct-target labels, or if inherited SubjectObjectIntentSystem is reused as a Subject Graph consumer.",
         "Stop if stale/dead target cannot fail closed, or if candidate-to-intent transport falls back to the owner identity.",
-        "Stop if candidate target/result persistence writes observed/current fact/energy, derives identity from dense row or tag co-occurrence, exposes Action/argument/ordinal as neural values, or requires a GoalNetwork, selector, comparison/ranking owner or second memory."
+        "Stop if candidate target/result persistence writes observed/current fact/energy, derives identity from dense row or tag co-occurrence, exposes Action/argument/ordinal as neural values, or requires a GoalNetwork, selector, comparison/ranking owner or second memory.",
+        "Stop if settlement fallback, ObjectiveEvent or residual staging drops exact ObjectiveItem parent/target/argument/ordinal provenance, or if stale/dead/remapped/row-drift/ambiguous references fall back to proposer identity."
       ],
       "support_conditions": [
         "A graph-produced parameterized proposal with an explicit canonical Action mapping and optional stable target/argument payload can reach the ordinary intent/conflict/settlement owner and produce an ObjectiveEvent.",
@@ -3562,14 +3561,15 @@
         "Target/argument/resolution provenance is available for E4/E6 binding without observer answers entering SubjectVM.",
         "A graph-emitted candidate target and its pre-mask result may be retained only in existing live bounded entity slots; result graph features are limited to presence/feasibility/signed residual/age, and observed/fact_present/energy remain separate.",
         "If a neutral request/contest/transfer operator is absent, its separate world mechanism admission identifies the unexplained observation and does not name X/Y/A/B/energy in the operator.",
-        "Target permutation, availability reversal, transport cuts and an X/Y→A→B trajectory are optional observer diagnostics after a natural trajectory exists, not generation or qualification requirements."
+        "Target permutation, availability reversal, transport cuts and an X/Y→A→B trajectory are optional observer diagnostics after a natural trajectory exists, not generation or qualification requirements.",
+        "Parent/target/argument/ordinal provenance remains exact across ordinary settlement success, failure, empty result and fallback residual; focused regressions, governance checks and impact-required bounded FULL pass before any recording-only panel is interpreted."
       ],
       "discriminates_explanations": [
-        "HYP-SUBNNR0-A-EXPOSURE",
-        "HYP-SUBNNR0-B-OWNER",
-        "HYP-SUBNNR0-E-IDENTIFIABILITY",
-        "HYP-SUBNNE6PROBE-A-EXPOSURE",
-        "HYP-SUBNNE6PROBE-B-OWNER"
+        "HYP-SUBNNWORLD-A-EXPOSURE",
+        "HYP-SUBNNWORLD-B-OWNER",
+        "HYP-SUBNNWORLD-C-VALUE",
+        "HYP-SUBNNWORLD-D-SELECTION",
+        "HYP-SUBNNWORLD-E-IDENTIFIABILITY"
       ],
       "new_mechanism": true,
       "mechanism_scope": "world-substrate default-off minimum transport plus identity-only target and neutral candidate-result fact persistence over the existing intent/conflict/settlement and R2 working-set owners; no SubjectVM solver, no new value or topology owner, and no generic request/contest/transfer operator",
@@ -3594,13 +3594,15 @@
         "EVID-SUBJECT-NN-WORLD-INTENT-ACTIVE-ROW-PROVENANCE",
         "EVID-SUBJECT-NN-CANDIDATE-RESULT-NEUTRAL-PERSISTENCE",
         "EVID-SUBJECT-NN-CANDIDATE-RESULT-FACT-PERSISTENCE",
-        "EVID-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE"
+        "EVID-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE",
+        "EVID-SUBJECT-NN-WORLD-INTENT-SOURCE-REVIEW",
+        "EVID-SUBJECT-NN-WORLD-INTENT-PARENT-PROVENANCE"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
       "next_experiment_ids": [],
-      "interpretation": "P0 provenance defects are closed in 0.222.0/0.226.0/0.227.0. The v0.223.0 minimum transport, v0.224.0 pre-mask/resource-exchange control, v0.228.0 candidate target identity persistence and v0.229.0 opt-in candidate-result fact persistence are supported only as default-off world/SubjectVM substrate: candidate-compatible canonical Actions carry stable target/argument/provenance through ordinary intent and settlement; graph candidate targets and neutral result facts may persist in bounded R2 slots; pre-mask factual residuals remain separate from settlement success; signed SHARE source/receiver direction is capacity-bounded; stale/dead/remapped targets, invalid arguments, owner-stale identities, retention expiry and lifecycle row drift fail closed. v0.232.0 closes the strict ordered ThoughtEvent ancestry owner through descendant-first eviction and exact internal validation, while final-only legacy lifecycle remains fallback/control. This does not implement a generic request/contest/transfer/reproduction operator, candidate arbitration/comparison, natural E6 consumption, persistent Goal or a SubjectVM solver. Optional permutation/reversal/cut diagnostics do not define the generated capability. TOPO-T0 remains hard-blocked and the R5 fixture does not qualify this contract.",
-      "result_summary": "The source-first world-owner gap is narrowed but not converted into a solver: ActionIntentBatch carries target_entity_id, bounded argument coordinates/values, cognition ordinal and candidate/policy provenance; world-owned materialization resolves live stable identities in one immutable snapshot; ObjectiveEvent snapshots retain target/argument provenance. v0.224 adds a default-off pre-mask supply/demand residual stage and a role-neutral signed energy/raw-resource SHARE control with explicit physical source/receiver sidecars and ordinary capacity arbitration. v0.228 reuses the R2 bounded entity owner to retain graph candidate targets across activation refresh without writing observed/current facts or energy; v0.229 adds an opt-in one-latest-per-slot neutral result fact sidecar exposing only presence, feasibility, signed residual and age while retaining structural fields outside neural input. v0.232.0 makes strict ordered ThoughtEvent age eviction ancestry-safe and validates parent/child bookkeeping; the final-only path remains a compatibility control. Legacy/disabled paths remain equivalent, and invalid/stale/dead/row-drift/retention cases fail closed. No natural X/Y→A→B trajectory, generic operator, candidate ranking, Goal persistence, natural E6 consumption, value or planning claim is made. Existing narrow fixtures remain default-off fallback/control."
+      "interpretation": "The v0.223.0 minimum transport, v0.224.0 pre-mask/resource-exchange control, v0.228.0 candidate target identity persistence and v0.229.0 opt-in candidate-result fact persistence remain default-off world/SubjectVM substrate; v0.236 source-first review closes the discovered fallback parent-provenance omission without adding semantic world operators. Ordinary resolver, arbitration, settlement and ObjectiveEvent remain authoritative; generic request/contest/transfer/reproduction semantics, candidate comparison, natural E6 consumption, persistent Goal and SubjectVM solver remain open. Existing narrow fixtures and recording-only paths remain fallback/control, and no natural X/Y→A→B claim is made.",
+      "result_summary": "v0.236 preserves exact ObjectiveItem parent provenance when the world-feedback bridge reconstructs fallback candidate residuals after ordinary settlement; the focused regression is default-off engineering evidence only. Source-first owner review is active for reusable operator/feedback seams. No Goal, priority, semantic stop, selector, second memory, solver, generic operator or natural capability qualification is admitted."
     },
     {
       "id": "SUBJECT-NN-WORLD-INTENT-NATURAL-OBSERVATION",
