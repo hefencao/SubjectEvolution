@@ -134,6 +134,10 @@ class SubjectVMCognitionOperationBatch:
     objective_item_reference_ids: np.ndarray | None = None
     objective_item_target_entity_ids: np.ndarray | None = None
     objective_item_target_subject_ids: np.ndarray | None = None
+    # Emitted item-reference ports that were ambiguous or did not resolve to
+    # a live retained item.  This is an audit/fail-closed bit only; it never
+    # becomes a neural value or a candidate preference.
+    objective_item_reference_invalid: np.ndarray | None = None
 
     def normalized(
         self,
@@ -228,6 +232,11 @@ class SubjectVMCognitionOperationBatch:
             if self.objective_item_target_subject_ids is None
             else np.asarray(self.objective_item_target_subject_ids, dtype=np.uint64)
         )
+        objective_item_invalid = (
+            np.zeros(int(row_count), dtype=bool)
+            if self.objective_item_reference_invalid is None
+            else np.asarray(self.objective_item_reference_invalid, dtype=bool)
+        )
         structural_vectors = (
             entity_slots,
             entity_ids,
@@ -240,6 +249,7 @@ class SubjectVMCognitionOperationBatch:
             objective_item_ids,
             objective_item_target_ids,
             objective_item_target_subjects,
+            objective_item_invalid,
         )
         if any(value.shape != expected_rows for value in structural_vectors):
             raise ValueError(
@@ -284,6 +294,10 @@ class SubjectVMCognitionOperationBatch:
             raise ValueError(
                 "unbound cognition operation ObjectiveItem cannot carry a target sidecar"
             )
+        if np.any(objective_item_invalid & ~emitted):
+            raise ValueError(
+                "silent cognition operation cannot carry an invalid ObjectiveItem reference"
+            )
         if np.any(~emitted & (entity_selected | relation_selected | objective_item_selected)):
             raise ValueError(
                 "silent cognition operation cannot carry structural references"
@@ -308,6 +322,7 @@ class SubjectVMCognitionOperationBatch:
             objective_item_reference_ids=objective_item_ids.copy(),
             objective_item_target_entity_ids=objective_item_target_ids.copy(),
             objective_item_target_subject_ids=objective_item_target_subjects.copy(),
+            objective_item_reference_invalid=objective_item_invalid.copy(),
         )
 
     def as_recall_request(self) -> SubjectVMThoughtEventRecallRequest:

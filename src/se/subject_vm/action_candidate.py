@@ -36,6 +36,17 @@ class SubjectVMActionCandidateBatch:
     # field; production graph routes materialize the finite graph-token value
     # at the selected argument port.
     argument_values: np.ndarray | None = None
+    # Exact ObjectiveItem identity used as structural parent provenance for a
+    # continuation candidate.  It is never converted to a neural feature and
+    # does not imply that the item is a winner or a semantic Goal.
+    objective_item_parent_ids: np.ndarray | None = None
+
+    @property
+    def objective_item_reference_ids(self) -> np.ndarray:
+        """Compatibility alias for the exact parent item address."""
+
+        normalized = self.normalized()
+        return np.asarray(normalized.objective_item_parent_ids, dtype=np.uint64).copy()
 
     def normalized(self) -> "SubjectVMActionCandidateBatch":
         rows = np.asarray(self.rows, dtype=np.int32)
@@ -53,6 +64,11 @@ class SubjectVMActionCandidateBatch:
             np.zeros(args.shape, dtype=np.float32)
             if self.argument_values is None
             else np.asarray(self.argument_values, dtype=np.float32)
+        )
+        objective_item_parent_ids = (
+            np.zeros(count, dtype=np.uint64)
+            if self.objective_item_parent_ids is None
+            else np.asarray(self.objective_item_parent_ids, dtype=np.uint64)
         )
         if self.schema != SUBJECT_VM_ACTION_CANDIDATE_SCHEMA:
             raise ValueError("unsupported subject_vm action candidate schema")
@@ -74,6 +90,8 @@ class SubjectVMActionCandidateBatch:
             raise ValueError("action candidate entity reference ids must align")
         if argument_values.shape != args.shape:
             raise ValueError("action candidate argument values must align with coordinates")
+        if objective_item_parent_ids.shape != (count,):
+            raise ValueError("action candidate ObjectiveItem parent ids must align")
         if np.any(~np.isfinite(argument_values)):
             raise ValueError("action candidate argument values must be finite")
         if np.any(argument_values[args < 0] != 0.0):
@@ -91,6 +109,7 @@ class SubjectVMActionCandidateBatch:
             cognition_ordinals=ordinals.copy(),
             entity_reference_entity_ids=entity_ids.copy(),
             argument_values=argument_values.copy(),
+            objective_item_parent_ids=objective_item_parent_ids.copy(),
         )
 
 
@@ -110,6 +129,17 @@ class SubjectVMCandidateResidualBatch:
     entity_reference_entity_ids: np.ndarray | None = None
     argument_coordinates: np.ndarray | None = None
     argument_values: np.ndarray | None = None
+    # Structural provenance copied from the ordinary candidate route.  A
+    # non-zero value means this candidate was emitted by an exact retained
+    # ObjectiveItem continuation; it is used only as the next item's parent.
+    objective_item_parent_ids: np.ndarray | None = None
+
+    @property
+    def objective_item_reference_ids(self) -> np.ndarray:
+        """Compatibility alias for the exact parent item address."""
+
+        normalized = self.normalized()
+        return np.asarray(normalized.objective_item_parent_ids, dtype=np.uint64).copy()
 
     def normalized(self) -> "SubjectVMCandidateResidualBatch":
         present = np.asarray(self.present, dtype=bool)
@@ -138,12 +168,19 @@ class SubjectVMCandidateResidualBatch:
             if self.argument_values is None
             else np.asarray(self.argument_values, dtype=np.float32)
         )
+        objective_item_parent_ids = (
+            np.zeros(count, dtype=np.uint64)
+            if self.objective_item_parent_ids is None
+            else np.asarray(self.objective_item_parent_ids, dtype=np.uint64)
+        )
         if entity_ids.shape != (count,):
             raise ValueError("candidate residual entity reference ids must align")
         if argument_coordinates.ndim != 2 or argument_coordinates.shape[0] != count:
             raise ValueError("candidate residual argument coordinates must align")
         if argument_values.shape != argument_coordinates.shape:
             raise ValueError("candidate residual argument values must align")
+        if objective_item_parent_ids.shape != (count,):
+            raise ValueError("candidate residual ObjectiveItem parent ids must align")
         if np.any(~np.isfinite(argument_values)):
             raise ValueError("candidate residual argument values must be finite")
         if np.any(argument_values[argument_coordinates < 0] != 0.0):
@@ -163,6 +200,7 @@ class SubjectVMCandidateResidualBatch:
             entity_reference_entity_ids=entity_ids.copy(),
             argument_coordinates=argument_coordinates.copy(),
             argument_values=argument_values.copy(),
+            objective_item_parent_ids=objective_item_parent_ids.copy(),
         )
 
     def feedback_values(self) -> np.ndarray:
@@ -221,6 +259,7 @@ def evaluate_action_candidates(
         entity_reference_entity_ids=normalized.entity_reference_entity_ids.copy(),
         argument_coordinates=normalized.argument_coordinates.copy(),
         argument_values=normalized.argument_values.copy(),
+        objective_item_parent_ids=normalized.objective_item_parent_ids.copy(),
     )
 
 
@@ -236,6 +275,9 @@ class SubjectVMCandidateRouteAccounting:
     silent_rows: int = 0
     ambiguous_action_rows: int = 0
     ambiguous_argument_rows: int = 0
+    objective_item_continuation_rows: int = 0
+    objective_item_continuation_drops: int = 0
+    objective_item_target_conflicts: int = 0
 
 
 def derive_action_candidates(
@@ -248,6 +290,10 @@ def derive_action_candidates(
     cognition_ordinals: np.ndarray | None = None,
     entity_reference_slots: np.ndarray | None = None,
     entity_reference_entity_ids: np.ndarray | None = None,
+    objective_item_parent_ids: np.ndarray | None = None,
+    objective_item_reference_ids: np.ndarray | None = None,
+    objective_item_target_entity_ids: np.ndarray | None = None,
+    objective_item_reference_invalid: np.ndarray | None = None,
 ) -> tuple[SubjectVMActionCandidateBatch | None, SubjectVMCandidateRouteAccounting]:
     """Derive one candidate per emitted row from pure token structure.
 
@@ -281,6 +327,48 @@ def derive_action_candidates(
         raise ValueError("candidate route cognition ordinals must align")
     if cognition_ordinals is not None and np.any(ordinals <= 0):
         raise ValueError("candidate route cognition ordinals must be positive")
+    if objective_item_parent_ids is not None and objective_item_reference_ids is not None:
+        if not np.array_equal(
+            np.asarray(objective_item_parent_ids, dtype=np.uint64),
+            np.asarray(objective_item_reference_ids, dtype=np.uint64),
+        ):
+            raise ValueError("candidate route ObjectiveItem parent/reference ids disagree")
+    parent_source = (
+        objective_item_parent_ids
+        if objective_item_parent_ids is not None
+        else objective_item_reference_ids
+    )
+    parent_ids = (
+        np.zeros(tokens.shape[0], dtype=np.uint64)
+        if parent_source is None
+        else np.asarray(parent_source, dtype=np.uint64)
+    )
+    target_ids = (
+        np.zeros(tokens.shape[0], dtype=np.uint64)
+        if objective_item_target_entity_ids is None
+        else np.asarray(objective_item_target_entity_ids, dtype=np.uint64)
+    )
+    if parent_ids.shape != (tokens.shape[0],) or target_ids.shape != (tokens.shape[0],):
+        raise ValueError("candidate route ObjectiveItem sidecars must align")
+    invalid_item_refs = (
+        np.zeros(tokens.shape[0], dtype=bool)
+        if objective_item_reference_invalid is None
+        else np.asarray(objective_item_reference_invalid, dtype=bool)
+    )
+    if invalid_item_refs.shape != (tokens.shape[0],):
+        raise ValueError("candidate route invalid ObjectiveItem sidecars must align")
+    if entity_reference_slots is not None:
+        entity_slots_values = np.asarray(entity_reference_slots, dtype=np.int16)
+        if entity_slots_values.shape != (tokens.shape[0],):
+            raise ValueError("candidate route entity reference slots must align")
+    else:
+        entity_slots_values = None
+    if entity_reference_entity_ids is not None:
+        entity_id_values = np.asarray(entity_reference_entity_ids, dtype=np.uint64)
+        if entity_id_values.shape != (tokens.shape[0],):
+            raise ValueError("candidate route entity reference ids must align")
+    else:
+        entity_id_values = None
     if len(tuple(action_ports)) != SUBJECT_VM_CANDIDATE_ROUTE_ACTION_PORT_COUNT:
         raise ValueError("candidate route requires exactly eight action token ports")
     if len(tuple(argument_ports)) == 0:
@@ -299,10 +387,14 @@ def derive_action_candidates(
     entities_out: list[int] = []
     ordinals_out: list[int] = []
     argument_values_out: list[list[float]] = []
+    parent_ids_out: list[int] = []
 
     for index in range(tokens.shape[0]):
         accounting.rows_seen += 1
         if not bool(emitted_mask[index]):
+            continue
+        if bool(invalid_item_refs[index]):
+            accounting.objective_item_continuation_drops += 1
             continue
         row_tokens = tokens[index]
         positive_actions = np.flatnonzero(row_tokens[action_ports_arr] > 0.0)
@@ -316,6 +408,21 @@ def derive_action_candidates(
         if positive_args.size > 1:
             accounting.ambiguous_argument_rows += 1
             continue
+        parent_id = int(parent_ids[index])
+        target_id = int(target_ids[index])
+        if parent_id != 0:
+            accounting.objective_item_continuation_rows += 1
+            bound_slot = -1 if entity_slots_values is None else int(entity_slots_values[index])
+            bound_entity = 0 if entity_id_values is None else int(entity_id_values[index])
+            if target_id != 0 and (bound_slot < 0 or bound_entity == 0):
+                # An item target that cannot be resolved through the live
+                # working-set address is not rebound from a dense row.
+                accounting.objective_item_continuation_drops += 1
+                continue
+            if target_id != 0 and bound_entity != target_id:
+                accounting.objective_item_target_conflicts += 1
+                accounting.objective_item_continuation_drops += 1
+                continue
         # Preserve the stable world row carried by the operation.  Using the
         # position within a non-contiguous active-row batch would rebind a
         # candidate to another entity after birth/death compaction.
@@ -330,12 +437,13 @@ def derive_action_candidates(
             if positive_args.size == 1
             else [0.0]
         )
-        if entity_reference_slots is not None:
-            slots_out.append(int(entity_reference_slots[index]))
+        parent_ids_out.append(parent_id)
+        if entity_slots_values is not None:
+            slots_out.append(int(entity_slots_values[index]))
         else:
             slots_out.append(-1)
-        if entity_reference_entity_ids is not None:
-            entities_out.append(int(entity_reference_entity_ids[index]))
+        if entity_id_values is not None:
+            entities_out.append(int(entity_id_values[index]))
         else:
             entities_out.append(0)
         accounting.emitted_candidates += 1
@@ -358,6 +466,7 @@ def derive_action_candidates(
         cognition_ordinals=np.asarray(ordinals_out, dtype=np.int32),
         entity_reference_entity_ids=np.asarray(entities_out, dtype=np.uint64),
         argument_values=padded_values,
+        objective_item_parent_ids=np.asarray(parent_ids_out, dtype=np.uint64),
     ).normalized()
     return batch, accounting
 

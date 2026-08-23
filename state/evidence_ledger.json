@@ -2880,6 +2880,32 @@
         "docs/alignment/PROCESS_CREDIT_TEACHER_ALIGNMENT.md"
       ],
       "claim_boundary": "Shared lifecycle component only: no Goal/residual ownership, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operator, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Strict ordered lifecycle remains default-off; final-only T1–T8 and existing narrow R3/E2/E3/E4/E5/R5, v0.224, provenance, recording-only and multi-evidence routes remain fallback/control. Shared-runtime bounded FULL is required before any promotion."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION",
+      "experiment_id": "SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION",
+      "class": "ENGINEERING_COMPONENT",
+      "status": "SUPPORTED_DEFAULT_OFF_FULL_VALIDATED",
+      "summary": "v0.235.0 closes the generic ObjectiveItem continuation seam over the existing R2 bounded owner. An exact owner-issued item reference resolves only through a live working-set slot; its target sidecar is carried into the ordinary graph Action/argument candidate, and the exact item identity is retained as the next ObjectiveItem parent. Ambiguous, stale, dead, remapped, conflicting and row-drift references fail closed. Focused owner/lifecycle/runtime regressions (40 tests), compileall, git diff check and governance check pass; the impact-required core bounded FULL passes 262 core test files in 58/58 batches. This is default-off engineering evidence, not natural cognition evidence.",
+      "artifacts": [
+        "src/se/subject_vm/action_candidate.py",
+        "src/se/subject_vm/entity_relation_working_set.py",
+        "src/se/subject_vm/recall_request.py",
+        "src/se/subject_vm/runtime.py",
+        "src/se/runtime/subject_vm_activation.py",
+        "tests/test_subject_vm_objective_item_progression.py",
+        "tests/test_subject_vm_action_candidate_r3.py",
+        "tests/test_subject_vm_candidate_result_persistence.py",
+        "docs/迭代/v0.235_实体ObjectiveItem普通候选推进治理.md",
+        "docs/PROJECT_STATUS.md",
+        "docs/SCIENTIFIC_ISSUES.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md",
+        "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
+        "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
+        "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
+        "docs/alignment/PROCESS_CREDIT_TEACHER_ALIGNMENT.md"
+      ],
+      "claim_boundary": "Generic bounded owner/transport component only: no Goal/completion semantics, residual-as-value/reward, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operator, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Existing narrow routes remain default-off fallback/control/对照; a later role-neutral recording-only panel may observe natural emissions but cannot promote this component to a natural capability claim."
     }
   ]
 }

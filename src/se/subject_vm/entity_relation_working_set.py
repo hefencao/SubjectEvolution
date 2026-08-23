@@ -1996,6 +1996,7 @@ def bind_operation_references(
     item_ids = np.zeros(normalized_view.row_count, dtype=np.uint64)
     item_target_ids = np.zeros(normalized_view.row_count, dtype=np.uint64)
     item_target_subjects = np.zeros(normalized_view.row_count, dtype=np.uint64)
+    item_invalid = np.zeros(normalized_view.row_count, dtype=bool)
     if item_ports.size:
         item_positive = tokens[:, item_ports] > 0.0
         item_counts = item_positive.sum(axis=1)
@@ -2004,6 +2005,7 @@ def bind_operation_references(
         item_slot_guess = np.argmax(item_positive, axis=1).astype(np.int16)
         item_present = normalized_view.objective_item_identity != 0
         bound_items = np.zeros(normalized_view.row_count, dtype=bool)
+        item_invalid[item_multi] = True
         if np.any(item_single):
             candidate_slots = item_slot_guess[item_single]
             candidate_rows = row_indices[item_single]
@@ -2013,6 +2015,11 @@ def bind_operation_references(
                 bound_items[selected_positions] = item_present[
                     candidate_rows[in_range], candidate_slots[in_range]
                 ]
+            # Exactly one emitted slot that is empty/stale is an invalid
+            # continuation, not an ordinary candidate with the item silently
+            # removed.
+            single_positions = np.flatnonzero(item_single)
+            item_invalid[single_positions[~bound_items[single_positions]]] = True
         item_slots[bound_items] = item_slot_guess[bound_items]
         if np.any(bound_items):
             bound_rows = row_indices[bound_items]
@@ -2026,6 +2033,36 @@ def bind_operation_references(
             item_target_subjects[bound_items] = normalized_view.objective_item_target_subject_ids[
                 bound_rows, bound_slots
             ]
+            # A continuation target may be carried into the ordinary
+            # candidate route only through an already retained live entity
+            # slot.  Resolve by exact stable identity; never infer a slot from
+            # dense row position.  If absent, retain the item sidecar for
+            # audit but leave the candidate address unbound so the consumer
+            # fails closed.
+            for operation_position in np.flatnonzero(bound_items).tolist():
+                target_id = int(item_target_ids[operation_position])
+                if target_id == 0:
+                    continue
+                matches = np.flatnonzero(
+                    entity_present[operation_position]
+                    & (normalized_view.entity_ids[operation_position] == np.uint64(target_id))
+                )
+                if matches.size != 1:
+                    continue
+                target_slot = int(matches[0])
+                direct_slot = int(entity_slots[operation_position])
+                if direct_slot >= 0:
+                    # The ordinary entity address and item target must agree;
+                    # the candidate consumer performs the final fail-closed
+                    # conflict check without selecting either side.
+                    continue
+                entity_slots[operation_position] = np.int16(target_slot)
+                entity_ids[operation_position] = normalized_view.entity_ids[
+                    operation_position, target_slot
+                ]
+                subject_ids[operation_position] = normalized_view.subject_ids[
+                    operation_position, target_slot
+                ]
         if accounting is not None:
             accounting.resolved_objective_item_operations += int(bound_items.sum())
             accounting.ambiguous_objective_item_operations += int(item_multi.sum())
@@ -2050,6 +2087,7 @@ def bind_operation_references(
         objective_item_reference_ids=item_ids,
         objective_item_target_entity_ids=item_target_ids,
         objective_item_target_subject_ids=item_target_subjects,
+        objective_item_reference_invalid=item_invalid,
     ).normalized(
         row_count=normalized_view.row_count,
         token_width=int(tokens.shape[1]),

@@ -90,11 +90,15 @@ comparison、relation inference 或自然 `X/Y→A→B` 求解能力。
 
 v0.233 开始治理内容层缺口：复用同一个 R2 working-set owner 增加 bounded
 ObjectiveItem 地址面，使持久中性 fact/residual 与多个 graph-emitted candidate 能按
-emission order 共存，并为后续 ordered operation 保留 exact continuation address。该
-设计不是第二 memory 或 GoalNetwork；graph 只看到 presence/feasible/signed residual/age，
-stable item/target/parent/Action/argument/ordinal 留在 structural sidecar。candidate
-comparison、winner、priority、semantic stop、通用 operator 与自然 `X/Y→A→B` 资格仍开放。
-具体停止/支持条件只在 `docs/迭代/v0.233_实体ObjectiveItem与候选推进治理.md` 维护。
+emission order 共存，并为后续 ordered operation 保留 exact continuation address。v0.235
+又把 configured exact item reference 的 live target sidecar 接入 ordinary candidate，并
+将 exact item identity 保留为下一 item 的 parent provenance；stale/ambiguous/冲突/row-drift
+仍 fail-closed。该设计不是第二 memory 或 GoalNetwork；graph 只看到
+presence/feasible/signed residual/age，stable item/target/parent/Action/argument/ordinal 留在
+structural sidecar。candidate comparison、winner、priority、semantic stop、通用 operator 与
+自然 `X/Y→A→B` 资格仍开放。具体停止/支持条件只在
+`docs/迭代/v0.235_实体ObjectiveItem普通候选推进治理.md` 维护；旧 one-latest result、
+R3/E2/E3/E4/E5/R5、v0.224 与 recording-only 路径继续作为 fallback/control/对照。
 
 当前实现已把该地址面接入既有 owner：item identity 与 emission sequence 由 owner 维护，
 parent/target/Action/argument/ordinal 保留在 sidecar，容量不足按 oldest emission order

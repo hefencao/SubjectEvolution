@@ -188,7 +188,8 @@ v0.232.0 的 strict ordered ancestry cascade 与内部一致性校验只修复 T
 不变。因此它不提供 process-credit、Goal persistence、candidate comparison 或深链压缩证据，
 后续仍须等待可核验的 step content 与 ordinary outcome。
 
-v0.233 的 ObjectiveItem 只提供中性 step content 与 exact continuation sidecar；它不产生
+v0.233 的 ObjectiveItem 只提供中性 step content 与 exact continuation sidecar；v0.235
+允许该 sidecar 继续进入 ordinary candidate，并成为下一 item 的 exact parent，但它不产生
 process score、Goal label、correct subgoal 或 winner。process credit 仍须绑定真实获得的
-cognition identity 与 objective/other-entity/self evidence，不能按 ordinal、A/B 槽位或
-residual 符号直接奖励。
+cognition identity 与 objective/other-entity/self evidence，不能按 ordinal、A/B 槽位、item
+parent 或 residual 符号直接奖励。

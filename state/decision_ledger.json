@@ -2044,7 +2044,7 @@
     },
     {
       "id": "DEC-SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION-ADMISSION",
-      "status": "DESIGN_ADMITTED_IMPLEMENTATION_IN_PROGRESS",
+      "status": "P0_COMPONENT_SUPPORTED_DEFAULT_OFF",
       "decision": "在 v0.232 ThoughtEvent 生命周期修复之后，优先实现一个复用 R2 bounded working-set owner 的中性 ObjectiveItem 地址面：让持久 fact/residual 与多个 graph-emitted candidate 按 cognition emission order 共存，并给后续 ordered operation 提供 exact continuation address。该决定不授权 Goal 标签、比较/winner、priority、semantic stop、第二 memory、solver、planner、通用 request/contest/transfer/reproduction operator 或绕过普通 policy/world owner；X/Y→A→B 只保留为自然轨迹 observer 锚点。已有 one-latest result、R3/E2/E3/E4/E5/R5、v0.224 与 recording-only 实现保留为 fallback/control/对照。",
       "evidence_ids": [
         "EVID-SUBJECT-NN-CANDIDATE-RESULT-FACT-PERSISTENCE",
@@ -2052,9 +2052,21 @@
         "EVID-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE",
         "EVID-SUBJECT-NN-NATURAL-TRAJECTORY-OBSERVATION"
       ],
-      "source_doc": "docs/迭代/v0.233_实体ObjectiveItem与候选推进治理.md",
+      "source_doc": "docs/迭代/v0.235_实体ObjectiveItem普通候选推进治理.md",
       "next_experiment_ids": [
         "SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION"
+      ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION",
+      "status": "P0_COMPONENT_SUPPORTED_DEFAULT_OFF",
+      "decision": "接受 v0.235 的 ObjectiveItem→ordinary candidate continuation 作为既有 R2 bounded working-set owner 上的 default-off 工程组件：exact owner-issued item identity 只能通过 live slot 解析 target sidecar，普通 Action/argument 仍来自图 token；candidate 不比较、不选 winner，exact item identity 只作为下一 item 的 parent provenance。stale/dead/remapped/ambiguous/row-drift、item/direct-entity conflict 与失效 parent 一律 fail-closed。该组件不加入 Goal、priority、semantic stop、第二 memory、solver、通用 request/contest/transfer/reproduction operator 或 world shortcut；已有 one-latest result、R3/E2/E3/E4/E5/R5、v0.224 与 recording-only 实现保留为 fallback/control/对照，X/Y→A→B 仅作自然 observer 锚点。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION"
+      ],
+      "source_doc": "docs/迭代/v0.235_实体ObjectiveItem普通候选推进治理.md",
+      "next_experiment_ids": [
+        "SUBJECT-NN-WORLD-INTENT"
       ]
     }
   ]

@@ -2986,7 +2986,7 @@
     },
     {
       "id": "MECH-SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION",
-      "status": "DESIGN_ADMITTED_IMPLEMENTATION_IN_PROGRESS",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF",
       "mechanism_kind": "owner",
       "statement": "Extend the existing bounded R2 entity/relation working-set owner with a neutral, bounded ObjectiveItem address surface that can retain persistent fact/residual items and multiple graph-emitted candidate records in cognition emission order, while exposing only neutral fact features to the Subject Graph and keeping identity/provenance structural.",
       "unexplained_observation_evidence_ids": [
@@ -2996,9 +2996,11 @@
         "EVID-SUBJECT-NN-NATURAL-TRAJECTORY-OBSERVATION"
       ],
       "existing_mechanisms_inadequate_reason": "The existing one-latest-per-entity candidate-result sidecar cannot retain repeated candidates for one address, has no shared persistent item/residual identity, and provides no exact continuation handle for a later ordered operation. ThoughtEvent ancestry repair protects event lifetime but does not own objective candidate content. Adding a generic bounded item owner is therefore required to make the next neural capability check possible; a target-specific solver, selector or ranking table would not explain the owner gap and would violate the observation-anchor boundary.",
-      "next_experiment_id": "SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION",
-      "evidence_ids": [],
-      "note": "Admission only. Implementation must remain default-off, schema-isolated and legacy-equivalent. Item order is graph emission/cognition ordinal; no comparison, winner, priority, semantic stop, Goal label, operator semantics, second memory or production shortcut is admitted. Existing one-latest result, R3/E2/E3/E4/E5, v0.224 and recording-only paths remain fallback/control."
+      "next_experiment_id": "SUBJECT-NN-WORLD-INTENT",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION"
+      ],
+      "note": "Focused owner/lifecycle/runtime regressions, compileall, governance check and impact-required bounded FULL support the default-off item-to-ordinary-candidate route. Item order is graph emission/cognition ordinal; exact target/parent provenance is structural only; no comparison, winner, priority, semantic stop, Goal label, operator semantics, second memory or production shortcut is admitted. Existing one-latest result, R3/E2/E3/E4/E5, v0.224 and recording-only paths remain fallback/control."
     }
   ],
   "mechanism_admission_rule": {

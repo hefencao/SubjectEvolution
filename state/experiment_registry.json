@@ -3716,10 +3716,10 @@
     },
     {
       "id": "SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION",
-      "status": "DESIGN_ADMITTED_IMPLEMENTATION_IN_PROGRESS",
+      "status": "COMPLETE_COMPONENT_SUPPORTED",
       "evidence_class": "ENGINEERING_COMPONENT",
-      "source_doc": "docs/迭代/v0.233_实体ObjectiveItem与候选推进治理.md",
-      "purpose": "Close the generic content-owner gap after v0.232: retain persistent neutral fact/residual items and multiple graph-emitted candidate records in the existing bounded working-set owner, preserving emission order and exact continuation addresses without candidate comparison or a fixture-specific solver.",
+      "source_doc": "docs/迭代/v0.235_实体ObjectiveItem普通候选推进治理.md",
+      "purpose": "Close the generic content-owner and transport gap after v0.234: retain persistent neutral fact/residual items and multiple graph-emitted candidate records in the existing bounded working-set owner, then carry an exact item target into an ordinary candidate and preserve the exact parent for the next item without candidate comparison or a fixture-specific solver.",
       "stop_conditions": [
         "Stop if Goal/correct-target/X/Y/A/B/energy-value labels, semantic operator meanings, winner/comparison, priority scalar or semantic stop enter SubjectVM, world or generation.",
         "Stop if the route adds a second memory/GoalNetwork/Q/planner/selector, bypasses ordinary policy mask/sampling/arbitration/settlement, or changes legacy/disabled bytes.",
@@ -3753,12 +3753,16 @@
         ],
         "existing_mechanisms_inadequate_reason": "The current one-latest-per-entity result sidecar cannot retain repeated candidate attempts for one address, has no shared persistent fact/residual item identity, and offers no exact continuation handle to a later ordered operation. ThoughtEvent ancestry repair protects event lifetime but does not own objective candidate content. A generic bounded item owner is required before the next neural capability check; X/Y-specific solver wiring would not explain the owner gap."
       },
-      "evidence_ids": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION"
+      ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "next_experiment_ids": [],
-      "interpretation": "Design admission only. The first implementation must prove owner/lifecycle/transport invariants and neutral legacy equivalence. A later recording-only observation may note whether a role-neutral finite substrate emits multi-step candidates, but no X/Y→A→B, Goal, solver, planning, value, selection or generalization qualification is authorized.",
-      "result_summary": "Not run."
+      "next_experiment_ids": [
+        "SUBJECT-NN-WORLD-INTENT"
+      ],
+      "interpretation": "The bounded owner/lifecycle/transport component is supported default-off after focused regressions, governance checks and impact-required bounded FULL. It remains an engineering component: no X/Y→A→B, Goal, solver, planning, value, selection or generalization qualification is authorized; a later role-neutral recording-only observation may only note natural emissions.",
+      "result_summary": "v0.235 focused owner/lifecycle/runtime regressions (40 tests), compileall, git diff check, governance check and core bounded FULL (262 test files, 58/58 batches) pass. Exact item target transport to ordinary candidate and next-item parent provenance are supported default-off; no natural capability claim."
     }
   ]
 }

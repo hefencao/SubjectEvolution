@@ -921,6 +921,7 @@ class SubjectVMRuntime:
         entity_slots = np.full(count, -1, dtype=np.int16)
         entity_ids = np.zeros(count, dtype=np.uint64)
         ordinals = np.zeros(count, dtype=np.int32)
+        objective_item_parent_ids = np.zeros(count, dtype=np.uint64)
         argument_coordinates = np.full((count, width), -1, dtype=np.int16)
         argument_values = np.zeros((count, width), dtype=np.float32)
         for source_index, row in enumerate(candidate_rows.tolist()):
@@ -939,6 +940,9 @@ class SubjectVMRuntime:
                 normalized.entity_reference_entity_ids[source_index]
             )
             ordinals[destination] = np.int32(normalized.cognition_ordinals[source_index])
+            objective_item_parent_ids[destination] = np.uint64(
+                normalized.objective_item_parent_ids[source_index]
+            )
             argument_coordinates[destination] = np.asarray(
                 normalized.argument_coordinates[source_index], dtype=np.int16
             )
@@ -959,6 +963,7 @@ class SubjectVMRuntime:
                 entity_reference_entity_ids=entity_ids,
                 argument_coordinates=argument_coordinates,
                 argument_values=argument_values,
+                objective_item_parent_ids=objective_item_parent_ids,
             )
         )
 
@@ -2223,6 +2228,15 @@ class SubjectVMRuntime:
                     cognition_ordinals=np.asarray(operation.cognition_ordinals, dtype=np.int32),
                     entity_reference_slots=bound_slots,
                     entity_reference_entity_ids=bound_ids,
+                    objective_item_parent_ids=np.asarray(
+                        operation.objective_item_reference_ids, dtype=np.uint64
+                    ),
+                    objective_item_target_entity_ids=np.asarray(
+                        operation.objective_item_target_entity_ids, dtype=np.uint64
+                    ),
+                    objective_item_reference_invalid=np.asarray(
+                        operation.objective_item_reference_invalid, dtype=bool
+                    ),
                 )
                 self.last_candidate_route_accounting = accounting
                 self.last_emitted_action_candidates = batch

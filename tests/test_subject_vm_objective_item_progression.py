@@ -15,6 +15,8 @@ from se.subject_vm import (
     SubjectVMRuntime,
     bind_operation_references,
     build_objective_input_ports,
+    derive_action_candidates,
+    evaluate_action_candidates,
     subject_vm_input_port_names,
     subject_vm_input_port_width,
     validate_subject_vm_config,
@@ -209,6 +211,7 @@ def test_ordered_operation_can_address_exact_objective_item_sidecar() -> None:
     )
     assert ambiguous.objective_item_reference_slots.tolist() == [-1]
     assert ambiguous.objective_item_reference_ids.tolist() == [0]
+    assert ambiguous.objective_item_reference_invalid.tolist() == [True]
 
     owner.refresh_observations(
         rows=ROWS,
@@ -227,6 +230,129 @@ def test_ordered_operation_can_address_exact_objective_item_sidecar() -> None:
     stale = bind_operation_references(operation, expired, activation_cfg=activation)
     assert stale.objective_item_reference_slots.tolist() == [-1]
     assert stale.objective_item_reference_ids.tolist() == [0]
+    assert stale.objective_item_reference_invalid.tolist() == [True]
+
+
+def test_exact_item_continuation_becomes_ordinary_candidate_with_parent_provenance() -> None:
+    owner = _owner(capacity=3)
+    owner.record_candidate_references(
+        rows=ROWS,
+        target_entity_ids=np.asarray([301], dtype=np.uint64),
+        target_subject_ids=np.asarray([1301], dtype=np.uint64),
+        present=np.asarray([True], dtype=bool),
+        alive=ALIVE,
+        world_entity_ids=ENTITY_IDS,
+        world_subject_ids=SUBJECT_IDS,
+        tick=1,
+    )
+    _emit(owner, target=301, target_subject=1301, ordinal=1)
+    view = owner.view(ROWS, tick=1).normalized()
+    item_id = int(view.objective_item_identity[0, 0])
+    base = _r2_config()
+    activation = replace(
+        base.activation,
+        input_port_schema=SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA,
+        objective_item_capacity=3,
+        objective_item_reference_token_ports=(4, 5, 6),
+    )
+
+    # The graph emits a fresh ordinary Action/argument together with an exact
+    # retained-item address.  The item supplies only structural target and
+    # parent provenance; no item feature is interpreted as Action semantics.
+    tokens = np.zeros((1, 20), dtype=np.float32)
+    tokens[0, 5] = 1.0  # ObjectiveItem slot 1? zero-based port enumeration -> slot 1.
+    tokens[0, 8] = 1.0  # first ordinary Action port
+    tokens[0, 16] = 0.75  # first ordinary argument port
+    operation = SubjectVMCognitionOperationBatch(
+        schema=SUBJECT_VM_COGNITION_OPERATION_SCHEMA,
+        operation_source="neutral-item-continuation-test",
+        tick=1,
+        rows=ROWS,
+        cognition_ordinals=np.asarray([2], dtype=np.uint8),
+        emitted=np.asarray([True], dtype=bool),
+        operation_tokens=tokens,
+        query_coordinate_mask=np.pad(
+            np.asarray([[True]], dtype=bool), ((0, 0), (7, 12)), constant_values=False
+        ),
+    )
+    bound = bind_operation_references(operation, view, activation_cfg=activation)
+    # Port 5 addresses item slot 1, so first create a second item and use it.
+    _emit(owner, target=301, target_subject=1301, ordinal=2)
+    view = owner.view(ROWS, tick=1).normalized()
+    item_id = int(view.objective_item_identity[0, 1])
+    bound = bind_operation_references(operation, view, activation_cfg=activation)
+    assert bound.objective_item_reference_ids.tolist() == [item_id]
+    assert bound.entity_reference_entity_ids.tolist() == [301]
+
+    candidates, accounting = derive_action_candidates(
+        operation_tokens=bound.operation_tokens,
+        emitted=bound.emitted,
+        action_ports=tuple(range(8, 16)),
+        argument_ports=(16, 17, 18),
+        rows=bound.rows,
+        cognition_ordinals=bound.cognition_ordinals,
+        entity_reference_slots=bound.entity_reference_slots,
+        entity_reference_entity_ids=bound.entity_reference_entity_ids,
+        objective_item_parent_ids=bound.objective_item_reference_ids,
+        objective_item_target_entity_ids=bound.objective_item_target_entity_ids,
+    )
+    assert candidates is not None
+    assert candidates.action_ids.tolist() == [0]
+    assert candidates.entity_reference_entity_ids.tolist() == [301]
+    assert candidates.objective_item_parent_ids.tolist() == [item_id]
+    assert accounting.objective_item_continuation_rows == 1
+    assert accounting.objective_item_continuation_drops == 0
+
+    evaluated = evaluate_action_candidates(candidates, supply=np.asarray([1.0]), demand=np.asarray([0.25]))
+    owner.record_objective_items(
+        rows=evaluated.rows,
+        item_ids=np.zeros(1, dtype=np.uint64),
+        parent_item_ids=evaluated.objective_item_parent_ids,
+        item_kinds=np.zeros(1, dtype=np.int16),
+        target_entity_ids=evaluated.entity_reference_entity_ids,
+        target_subject_ids=np.asarray([1301], dtype=np.uint64),
+        present=evaluated.present,
+        feasible=evaluated.feasible,
+        residuals=evaluated.residuals,
+        action_ids=evaluated.action_ids,
+        argument_coordinates=np.pad(
+            evaluated.argument_coordinates, ((0, 0), (0, 7)), constant_values=-1
+        ),
+        argument_values=np.pad(
+            evaluated.argument_values, ((0, 0), (0, 7)), constant_values=0.0
+        ),
+        cognition_ordinals=evaluated.cognition_ordinals,
+        alive=ALIVE,
+        world_entity_ids=ENTITY_IDS,
+        world_subject_ids=SUBJECT_IDS,
+        tick=2,
+    )
+    child_view = owner.view(ROWS, tick=2).normalized()
+    child_slots = np.flatnonzero(child_view.objective_item_valid[0])
+    child_slot = int(child_slots[-1])
+    assert int(child_view.objective_item_parent_identity[0, child_slot]) == item_id
+
+    # A simultaneous direct entity address to a different target is an
+    # ambiguous continuation, not a reason to choose one target.
+    conflict_tokens = tokens.copy()
+    conflict_tokens[0, 0] = 1.0  # direct owner entity slot
+    conflict = bind_operation_references(
+        replace(operation, operation_tokens=conflict_tokens), view, activation_cfg=activation
+    )
+    rejected, conflict_accounting = derive_action_candidates(
+        operation_tokens=conflict.operation_tokens,
+        emitted=conflict.emitted,
+        action_ports=tuple(range(8, 16)),
+        argument_ports=(16, 17, 18),
+        rows=conflict.rows,
+        cognition_ordinals=conflict.cognition_ordinals,
+        entity_reference_slots=conflict.entity_reference_slots,
+        entity_reference_entity_ids=conflict.entity_reference_entity_ids,
+        objective_item_parent_ids=conflict.objective_item_reference_ids,
+        objective_item_target_entity_ids=conflict.objective_item_target_entity_ids,
+    )
+    assert rejected is None
+    assert conflict_accounting.objective_item_target_conflicts == 1
 
 
 def test_objective_item_parent_tree_and_target_lifecycle_fail_closed() -> None:
@@ -358,3 +484,99 @@ def test_ordered_pre_mask_candidates_are_recorded_as_multiple_objective_items() 
         [-1.0, -1.0, -1.0]
     )
     assert runtime.last_cognitive_microstep_trace["candidate_feedback_steps"]
+
+
+def test_ordered_runtime_transports_item_target_to_candidate_and_child_parent() -> None:
+    """Exercise the generic item-address seam through the live ordered runtime.
+
+    The fixture seeds one neutral item only to make an exact structural
+    address available.  The graph emits an ordinary Action, one argument and
+    the configured item-reference port; the runtime must carry the item's
+    live target into the ordinary candidate and preserve that item identity as
+    the parent of the next retained item.  No target comparison or winner is
+    involved.
+    """
+
+    base = _integration_config(candidate_results=False)
+    objective_activation = replace(
+        base.activation,
+        input_port_schema=SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA,
+        objective_item_capacity=4,
+        objective_item_reference_token_ports=(4, 5, 6, 7),
+    )
+    cfg = replace(base, activation=objective_activation)
+    validate_subject_vm_config(cfg)
+    runtime, simulation, information, rows = _integration_fixture(cfg)
+    owner = runtime.entity_relation_working_set_owner
+    assert owner is not None
+
+    # The node-level trace is ordinary graph output: action port 14 is the
+    # canonical action id 6, argument port 16 is the first argument, and item
+    # port 4 addresses the only seeded item (slot 0).
+    storage = runtime.storage
+    assert storage is not None
+    storage.node_expressed[0, 2] = True
+    storage.node_activation_period[0, 2] = np.uint16(1)
+    storage.node_input_port[0, 2] = np.int16(0)
+    storage.node_input_gate[0, 2] = np.float32(1.0)
+    storage.node_trace_port[0, 2] = np.int16(4)
+    storage.node_trace_gate[0, 2] = np.float32(1.0)
+
+    # The integration fixture has not refreshed the owner yet.  Seed a live,
+    # target-bearing neutral item exactly as an ordinary middleware fact would
+    # be recorded; the item identity is owner-issued.
+    owner.refresh_observations(
+        rows=rows,
+        owner_entity_ids=simulation.entities.entity_id[:1],
+        owner_subject_ids=simulation.entities.primary_subject_id[:1],
+        owner_energy_ratio=np.asarray([0.1], dtype=np.float32),
+        observed_entity_ids=np.asarray([[201]], dtype=np.uint64),
+        observed_energy_ratio=np.asarray([[0.5]], dtype=np.float32),
+        observed_mask=np.asarray([[True]], dtype=bool),
+        alive=simulation.entities.alive,
+        world_entity_ids=simulation.entities.entity_id,
+        world_subject_ids=simulation.entities.primary_subject_id,
+        tick=1,
+    )
+    item_coordinates = np.full(
+        (1, SUBJECT_VM_OBJECTIVE_ITEM_ARGUMENT_WIDTH), -1, dtype=np.int16
+    )
+    item_values = np.zeros_like(item_coordinates, dtype=np.float32)
+    owner.record_objective_items(
+        rows=rows,
+        item_ids=np.zeros(1, dtype=np.uint64),
+        parent_item_ids=np.zeros(1, dtype=np.uint64),
+        item_kinds=np.zeros(1, dtype=np.int16),
+        target_entity_ids=np.asarray([201], dtype=np.uint64),
+        target_subject_ids=np.asarray([1201], dtype=np.uint64),
+        present=np.asarray([True], dtype=bool),
+        feasible=np.asarray([False], dtype=bool),
+        residuals=np.asarray([-1.0], dtype=np.float32),
+        action_ids=np.asarray([6], dtype=np.int16),
+        argument_coordinates=item_coordinates,
+        argument_values=item_values,
+        cognition_ordinals=np.asarray([1], dtype=np.int32),
+        alive=simulation.entities.alive,
+        world_entity_ids=simulation.entities.entity_id,
+        world_subject_ids=simulation.entities.primary_subject_id,
+        tick=1,
+    )
+    seeded_id = int(owner.view(rows, tick=1).normalized().objective_item_identity[0, 0])
+
+    _run_integration_tick(runtime, simulation, information, rows)
+
+    candidates = runtime.last_emitted_action_candidates
+    assert candidates is not None
+    assert candidates.entity_reference_entity_ids.tolist() == [201]
+    assert candidates.objective_item_parent_ids.tolist() == [seeded_id]
+    assert runtime.last_candidate_route_accounting is not None
+    assert runtime.last_candidate_route_accounting.objective_item_continuation_rows == 1
+    assert runtime.last_candidate_route_accounting.objective_item_continuation_drops == 0
+
+    retained = owner.view(rows, tick=1).normalized()
+    child_slots = np.flatnonzero(
+        retained.objective_item_valid[0]
+        & (retained.objective_item_parent_identity[0] == np.uint64(seeded_id))
+    )
+    assert child_slots.size >= 1
+    assert np.all(retained.objective_item_target_entity_ids[0, child_slots] == 201)

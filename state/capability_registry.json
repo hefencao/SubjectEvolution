@@ -765,6 +765,16 @@
       ],
       "supports": "Strict ordered ThoughtEvent rows fail closed without dangling ancestry: age-expired parents clear descendants first, active parent identities and child-reference counts are validated, and invalid-slot ancestry padding is rejected; checkpoint/clone uses the same bounded arrays",
       "does_not_support": "Goal/residual semantics, candidate comparison/ranking/priority, relation inference, request/contest/transfer/reproduction operators, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Final-only T1–T8 behavior is retained only as fallback/control, and this lifecycle component is not a SubjectVM capability qualification."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF",
+      "owner": "Existing R2 bounded entity/relation working-set owner plus ordered candidate route; no second memory, Goal owner, selector or world shortcut",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION"
+      ],
+      "supports": "Exact owner-issued ObjectiveItem references can resolve a live target sidecar into the ordinary graph-emitted candidate address; Action and argument remain graph tokens, exact item identity is preserved as next-item parent provenance, emission/cognition order is retained, and stale/dead/remapped/ambiguous/conflicting/row-drift references fail closed",
+      "does_not_support": "Goal persistence or completion semantics, residual-as-value/reward, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operators, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Existing one-latest result, R3/E2/E3/E4/E5/R5, v0.224 and recording-only routes remain fallback/control/对照."
     }
   ]
 }

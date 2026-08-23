@@ -179,8 +179,10 @@ fallback/control 的历史字节语义不变。该生命周期修复不改变 pr
 
 v0.233 的 ObjectiveItem 设计补的是有界内容寻址与生命周期，不是 prediction selector：
 item 的 stable identity/parent/ordinal 只做 structural join，graph-visible 部分保持中性
-fact/residual/age。它必须服从 strict-prior 与 world-boundary 时序，不能把未来结果、正确
-target 或 observer classification 送回当前 prediction。
+fact/residual/age。v0.235 的 continuation consumer 只把 exact live target sidecar 复用为
+ordinary candidate address，并把 exact identity 写入下一 item parent；它必须服从 strict-
+prior 与 world-boundary 时序，不能把未来结果、正确 target 或 observer classification 送回
+当前 prediction。
 
 ## 7. 下一 source-first 审查顺序
 

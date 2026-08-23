@@ -33,8 +33,8 @@
   "active_task": {
     "id": "SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION",
     "type": "EXPERIMENT",
-    "status": "DESIGN_ADMITTED_IMPLEMENTATION_IN_PROGRESS",
-    "purpose": "v0.233 starts governance and implementation of a generic bounded ObjectiveItem owner over the existing R2 working set: persistent neutral fact/residual items, multiple graph-emitted candidates, exact continuation addresses and emission-order carry. It does not add Goal labels, comparison, priority, stop, second memory, solver or world operator; v0.232 lifecycle and all narrow implementations remain fallback/control."
+    "status": "COMPLETE_COMPONENT_SUPPORTED",
+    "purpose": "v0.235 completes the generic bounded ObjectiveItem-to-ordinary-candidate continuation over the existing R2 working set: persistent neutral fact/residual items, multiple graph-emitted candidates, exact target/parent continuation addresses and emission-order carry. It does not add Goal labels, comparison, priority, stop, second memory, solver or world operator; v0.232 lifecycle and all narrow implementations remain fallback/control."
   },
   "active_experiment_id": "SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION",
   "next_experiment_ids": [
@@ -166,7 +166,8 @@
     "DEC-SUBJECT-NN-CANDIDATE-RESULT-FACT-PERSISTENCE",
     "DEC-SUBJECT-NN-R4-MULTI-EVIDENCE-ACTIVATION",
     "DEC-SUBJECT-NN-WORLD-INTENT-ORDERED-FACT-CARRY",
-    "DEC-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE"
+    "DEC-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE",
+    "DEC-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

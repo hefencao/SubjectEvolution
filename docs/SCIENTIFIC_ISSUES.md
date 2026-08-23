@@ -118,13 +118,13 @@ Subject Graph 网络、Goal/solver/planner/value/priority/stop/topology owner；
 Stop-first 依据 `route` mechanism admission（world-intent/R4/R5 evidence）；保留 R3/E2/E3/E4/E5/R5、v0.224 与其它窄实现为 default-off fallback/control，不新增 selector、solver、GoalNetwork、priority/stop、reward 或第二 memory。v0.231 治理按优先级登记：P0 关闭每个 ordered activation 的 candidate/residual staging 丢失与 active-schema input width 遗漏；P1 保持 graph emission order、same-tick immutable view 且不引入 comparison/Goal；P2 保留上述窄实现及 v0.225/v0.227 provenance、v0.226 recording-only、v0.230 multi-evidence 作为对照。下一步只观察 role-neutral panel 的自然暴露，`X/Y→A→B` 不作生成或资格硬门。
 
 ### 2.8 `v0.232.0` 最新提交后：ObjectiveItem / Goal-residual / 候选推进治理
-
 v0.232.0 只修复 ThoughtEvent parent/child 生命周期，不能替代内容层 owner。本轮按优先级保留以下开放问题：P0——多个 candidate 与持久 fact/residual 是否能在同一 bounded address 面按 emission order 共存，以及下一 ordered operation 能否用 exact item/target sidecar 继续推进而不由 adapter 选 winner；P1——item 的容量、过期、row compaction、dead/remap、checkpoint/clone 是否 deterministic 且 fail-closed；P1——residual 必须继续是 Objective-Fact，窄 SHARE/R3/R5 只作 fallback/control；P2——`X/Y→A→B` 只作自然 observer 锚点，不作生成或资格硬门。
 治理动作：复用 R2 working-set owner 增加 default-off、bounded、neutral ObjectiveItem；stable item/target/parent/Action/argument/ordinal 留在 structural sidecar，graph 只读 `presence/feasible/signed residual/age`，容量按 oldest emission order；v0.234 已补 configured exact item-reference sidecar binding，但 ordinary candidate continuation consumer 仍开放。禁止第二 memory、GoalNetwork、比较/priority/selector/solver/semantic stop。设计源为 `docs/迭代/v0.233_实体ObjectiveItem与候选推进治理.md`，机器状态为 `SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION`；旧 one-latest result、R3/E2/E3/E4/E5/R5、v0.224 与 recording-only panel 保留为对照。
+### 2.9 `v0.235` exact item → ordinary candidate 推进治理
+P0：exact item target 已经由 live owner slot 接入 ordinary candidate，Action/argument 仍来自图 token；item identity 只作下一 item 的 structural parent。P0：stale/dead/remapped/ambiguous/row-drift、item/direct-entity 冲突均 fail-closed，不从 dense row 或 observer 猜 identity。P1：focused/runtime 回归、治理检查与 bounded FULL（262 files、58/58 batches）通过；ObjectiveItem opt-in，旧 one-latest、R3/E2/E3/E4/E5/R5、v0.224 与 recording-only 继续作 fallback/control。P2：不把 transport 解释成 Goal/solver 或 X/Y 专用能力，`X/Y→A→B` 只作自然 observer 锚点；治理源为 `docs/迭代/v0.235_实体ObjectiveItem普通候选推进治理.md`。
+本轮新增真实 ordered runtime 链 `exact item target → ordinary candidate → next item(parent=exact identity)`；仅登记 default-off engineering evidence，不运行自然资格 panel，也不按命中率反向调整网络。
 ## 3. X/Y→A→B 当前识别问题
-
 以下链是用于识别能力边界的观察锚点（若自然出现），不是要求网络预先生成的固定步骤：
-
 ```text
 Goal: reproduction(X,Y) success
 Fact/residual: X.energy insufficient

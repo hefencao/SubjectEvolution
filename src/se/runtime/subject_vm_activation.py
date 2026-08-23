@@ -857,7 +857,9 @@ def _stage_pre_mask_candidate_residuals(
         runtime.record_objective_items(
             rows=np.asarray(evaluated.rows, dtype=np.int32),
             item_ids=np.zeros(normalized.rows.size, dtype=np.uint64),
-            parent_item_ids=np.zeros(normalized.rows.size, dtype=np.uint64),
+            parent_item_ids=np.asarray(
+                evaluated.objective_item_parent_ids, dtype=np.uint64
+            ),
             item_kinds=np.zeros(normalized.rows.size, dtype=np.int16),
             target_entity_ids=np.asarray(
                 evaluated.entity_reference_entity_ids, dtype=np.uint64
