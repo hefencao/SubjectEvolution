@@ -14,7 +14,11 @@ from se.subject_vm.action_candidate import (
     SUBJECT_VM_ACTION_CANDIDATE_SCHEMA,
     SubjectVMActionCandidateBatch,
 )
-from se.subject_vm.config import SUBJECT_VM_CANDIDATE_RESIDUAL_INGRESS_SCHEMA
+from se.subject_vm.config import (
+    SUBJECT_VM_CANDIDATE_RESIDUAL_INGRESS_SCHEMA,
+    SUBJECT_VM_CANDIDATE_RESIDUAL_INGRESS_DISABLED_SCHEMA,
+    SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_FEEDBACK_INPUT_PORT_SCHEMA,
+)
 from se.runtime.sim import Simulation
 from se.runtime.subject_vm_activation import subject_vm_action_potentials
 
@@ -133,6 +137,9 @@ def test_world_feedback_fallback_preserves_objective_item_parent_provenance() ->
 
     class _Runtime:
         cfg = SimpleNamespace(
+            activation=SimpleNamespace(
+                input_port_schema=SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_FEEDBACK_INPUT_PORT_SCHEMA
+            ),
             feedback_ingress=SimpleNamespace(
                 candidate_residual_schema=SUBJECT_VM_CANDIDATE_RESIDUAL_INGRESS_SCHEMA
             )
@@ -142,6 +149,11 @@ def test_world_feedback_fallback_preserves_objective_item_parent_provenance() ->
             self.last_emitted_action_candidates = candidate
             self._staged_candidate_residuals = None
             self.last_staged_candidate_residuals = None
+            self.entity_relation_working_set_enabled = True
+            self.feedback_calls = []
+
+        def record_objective_item_feedback(self, **kwargs) -> None:
+            self.feedback_calls.append(kwargs)
 
         def stage_candidate_residuals(self, batch) -> None:
             self._staged_candidate_residuals = batch
@@ -155,6 +167,56 @@ def test_world_feedback_fallback_preserves_objective_item_parent_provenance() ->
     staged = runtime.last_staged_candidate_residuals
     assert staged is not None
     assert staged.objective_item_parent_ids.tolist() == [0xABC]
+    assert len(runtime.feedback_calls) == 1
+    assert runtime.feedback_calls[0]["rows"].tolist() == [0]
+    assert runtime.feedback_calls[0]["parent_item_ids"].tolist() == [0xABC]
+    assert runtime.feedback_calls[0]["event_ids"].tolist() == intents.intent_id.tolist()
+    assert runtime.feedback_calls[0]["success"].tolist() == [True]
+
+
+def test_world_feedback_context_does_not_require_candidate_residual_ingress() -> None:
+    candidate = _candidate(
+        action=Action.SHARE,
+        target_id=303,
+        ordinal=4,
+        parent_id=0xABC,
+    )
+    intents = build_intents(
+        np.asarray([0], dtype=np.int32),
+        np.asarray([101, 202, 303], dtype=np.uint64),
+        _decision(action=Action.SHARE, target=2),
+        7,
+        parameterized_candidates=candidate,
+    )
+    resolutions = empty_resolutions(intents)
+
+    class _Runtime:
+        cfg = SimpleNamespace(
+            activation=SimpleNamespace(
+                input_port_schema=SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_FEEDBACK_INPUT_PORT_SCHEMA
+            ),
+            feedback_ingress=SimpleNamespace(
+                candidate_residual_schema=SUBJECT_VM_CANDIDATE_RESIDUAL_INGRESS_DISABLED_SCHEMA
+            ),
+        )
+
+        def __init__(self) -> None:
+            self.last_emitted_action_candidates = candidate
+            self._staged_candidate_residuals = None
+            self.last_staged_candidate_residuals = None
+            self.entity_relation_working_set_enabled = True
+            self.feedback_calls = []
+
+        def record_objective_item_feedback(self, **kwargs) -> None:
+            self.feedback_calls.append(kwargs)
+
+    runtime = _Runtime()
+    Simulation._stage_subject_vm_world_candidate_residuals(
+        SimpleNamespace(subject_vm=runtime), intents, resolutions
+    )
+    assert len(runtime.feedback_calls) == 1
+    assert runtime.feedback_calls[0]["parent_item_ids"].tolist() == [0xABC]
+    assert runtime.last_staged_candidate_residuals is None
 
 
 def test_disabled_parameterization_keeps_legacy_sidecars_absent() -> None:

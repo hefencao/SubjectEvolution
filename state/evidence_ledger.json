@@ -2986,6 +2986,26 @@
         "docs/SCIENTIFIC_ISSUES.md"
       ],
       "claim_boundary": "Recording-only exposure/lifecycle evidence for an existing generic owner: no Goal persistence or completion, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operator, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology claim. Existing narrow implementations remain default-off fallback/control/对照."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FEEDBACK-CONTEXT",
+      "experiment_id": "SUBJECT-NN-WORLD-INTENT",
+      "class": "IMPLEMENTATION_TEST",
+      "status": "SUPPORTED_DEFAULT_OFF_FULL_VALIDATED",
+      "summary": "v0.237 adds a schema-gated neutral world-feedback context on existing ObjectiveItems. Focused regressions and the impact-required bounded core FULL (263 files, 58/58 batches) show exact parent/event/tick/success binding, pre-mask residual preservation, stale/dead/remapped/row-drift/zero fail-closed drops, snapshot/restore, old-schema width isolation and settlement-bridge writeback; feedback writeback is independent of candidate residual ingress.",
+      "artifacts": [
+        "src/se/subject_vm/entity_relation_working_set.py",
+        "src/se/subject_vm/config.py",
+        "src/se/subject_vm/ports.py",
+        "src/se/subject_vm/runtime.py",
+        "src/se/runtime/sim.py",
+        "tests/test_subject_vm_objective_item_progression.py",
+        "tests/test_subject_vm_world_intent_owner.py",
+        "docs/迭代/v0.237_实体WorldIntent反馈上下文治理.md",
+        "docs/PROJECT_STATUS.md",
+        "docs/SCIENTIFIC_ISSUES.md"
+      ],
+      "claim_boundary": "Default-off engineering owner evidence only: exact parent-bound neutral feedback context and schema/legacy lifecycle contracts are supported by focused regressions and bounded FULL. No Goal/completion semantics, residual-as-value/reward, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operator, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology claim. Existing narrow implementations remain fallback/control/对照."
     }
   ]
 }

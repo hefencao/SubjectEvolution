@@ -2099,6 +2099,18 @@
       ],
       "source_doc": "docs/迭代/v0.236_实体WorldIntent通用反馈治理.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-OBJECTIVE-ITEM-FEEDBACK-CONTEXT",
+      "status": "P0_COMPONENT_SUPPORTED_DEFAULT_OFF",
+      "decision": "接受 v0.237 的 ObjectiveItem settlement feedback-context 作为既有 owner 上的 default-off、role-neutral、schema-gated 工程组件：普通 world bridge 只能把 exact parent 对应的 event_id/tick/success 写回同一 row 的既有 item sidecar；pre-mask residual 不得被覆盖，stable identity/failure label/reward/value/score 不进入图，新 schema 只暴露 per-item world-feedback-present/success/age。focused 回归、治理检查与 impact-required bounded core FULL（263 files、58/58 batches）已通过；stale/dead/remapped/row-drift/zero identity 与旧 checkpoint/旧 ObjectiveItem schema fail-closed/等价。通用 request/contest/transfer/reproduction、Goal、comparison、priority、semantic stop、selector、第二 memory、solver 与自然 X/Y→A→B 仍未准入；SHARE、one-latest、R3/E2/E3/E4/E5/R5 与 recording-only 实现保留为 fallback/control/对照。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FEEDBACK-CONTEXT"
+      ],
+      "source_doc": "docs/迭代/v0.237_实体WorldIntent反馈上下文治理.md",
+      "next_experiment_ids": [
+        "SUBJECT-NN-WORLD-INTENT"
+      ]
     }
   ]
 }

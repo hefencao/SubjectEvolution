@@ -795,6 +795,16 @@
       ],
       "supports": "Across a fixed 16-seed×256-tick role-neutral random substrate, the existing generic ObjectiveItem owner sometimes resolves graph-emitted item references and preserves candidate/residual parent provenance; empty, silent, ambiguous, stale, evicted and parent-drop rows remain observable and the no-target entity/subject sidecar stays atomically empty",
       "does_not_support": "Goal persistence or completion, candidate comparison/ranking/priority, generic request/contest/transfer/reproduction operator, relation inference, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology. This is recording-only exposure evidence; existing narrow one-latest, R3/E2/E3/E4/E5/R5, v0.224 and ordered panels remain fallback/control/对照."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-OBJECTIVE-ITEM-FEEDBACK-CONTEXT",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF",
+      "owner": "Existing ObjectiveItem working-set owner plus ordinary world settlement bridge; schema-gated sidecar only, no second memory, Goal owner, selector or generic operator",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FEEDBACK-CONTEXT"
+      ],
+      "supports": "A schema-gated ObjectiveItem feedback-context owner attaches exact settled event identity, tick and success to an already retained parent on the same row; pre-mask feasibility/residual stays separate, stale/dead/remapped/row-drift/zero identities fail closed, old checkpoints restore the optional sidecar empty, and the new graph schema exposes only per-item world-feedback-present/success/age",
+      "does_not_support": "Goal persistence or completion, residual-as-value/reward, candidate comparison/ranking/priority, request/contest/transfer/reproduction operators, relation inference, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology. This remains a default-off engineering component, not a natural capability qualification; old ObjectiveItem, SHARE, R3/E2/E3/E4/E5/R5 and recording-only routes remain fallback/control/对照."
     }
   ]
 }

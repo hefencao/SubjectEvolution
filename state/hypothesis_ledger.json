@@ -2616,23 +2616,25 @@
         {
           "id": "HYP-SUBNNWORLD-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "OPEN_FEEDBACK_CONTEXT_EXPOSURE",
-          "statement": "The ordinary resolver and ObjectiveEvent may contain target, argument, resolution and physical facts that are not exposed together with the pre-mask residual/item view at the next activation; the source-first review must distinguish missing exposure from missing owner.",
+          "status": "P0_FEEDBACK_CONTEXT_COMPONENT_SUPPORTED_P1_GENERIC_OPERATOR_OPEN",
+          "statement": "The ordinary resolver and ObjectiveEvent contained target, argument, resolution and physical facts that were not exposed together with the pre-mask residual/item view at the next activation. v0.237 adds and validates a schema-gated exact parent-bound event/tick/success context; broader operator exposure remains open.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-WORLD-INTENT-SOURCE-REVIEW",
-            "EVID-SUBJECT-NN-WORLD-INTENT-PARENT-PROVENANCE"
+            "EVID-SUBJECT-NN-WORLD-INTENT-PARENT-PROVENANCE",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FEEDBACK-CONTEXT"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNWORLD-B-OWNER",
           "class": "B_owner_missing",
-          "status": "P0_PARENT_PROVENANCE_CLOSED_P1_GENERIC_OPERATOR_OPEN",
-          "statement": "The fallback residual parent-provenance omission is closed by the v0.236 owner-preserving fix, but no generic request/contest/transfer/reproduction operator or reusable feedback-context owner has yet been admitted. Existing SHARE and inherited SubjectObjectIntentSystem remain narrow/control boundaries.",
+          "status": "P0_FEEDBACK_CONTEXT_OWNER_COMPONENT_SUPPORTED_P1_GENERIC_OPERATOR_OPEN",
+          "statement": "The fallback residual parent-provenance omission is closed by v0.236, and v0.237 admits only a reusable exact parent-bound feedback-context owner on existing ObjectiveItems. No generic request/contest/transfer/reproduction operator is admitted; existing SHARE and inherited SubjectObjectIntentSystem remain narrow/control boundaries.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-WORLD-INTENT-SOURCE-REVIEW",
             "EVID-SUBJECT-NN-WORLD-INTENT-PARENT-PROVENANCE",
-            "EVID-SUBJECT-NN-WORLD-INTENT-PREMASK-EXCHANGE"
+            "EVID-SUBJECT-NN-WORLD-INTENT-PREMASK-EXCHANGE",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FEEDBACK-CONTEXT"
           ],
           "next_experiment_ids": []
         },
@@ -2668,7 +2670,7 @@
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.236 source-first governance records the priority order P0 ancestry/feedback lifecycle, P0 generic operator ownership, P1 resource/contest/settlement reuse and P2 role-neutral natural observation. No ASK/CONTEST/TRANSFER/REPRODUCE semantics, Goal, selector, priority scalar, semantic stop, second memory or solver is admitted; existing narrow implementations remain fallback/control/对照."
+      "note": "v0.237 source-first governance records the priority order P0 exact parent/event feedback context, P0 generic operator ownership, P1 resource/contest/settlement reuse and P2 role-neutral natural observation. The feedback-context component is schema-gated and validated by bounded FULL; no ASK/CONTEST/TRANSFER/REPRODUCE semantics, Goal, selector, priority scalar, semantic stop, second memory or solver is admitted. Existing narrow implementations remain fallback/control/对照."
     }
   ],
   "mechanism_proposals": [
@@ -3080,6 +3082,23 @@
         "EVID-SUBJECT-NN-WORLD-INTENT-PARENT-PROVENANCE"
       ],
       "note": "Default-off engineering component only. The existing narrow SHARE/pre-mask path remains fallback/control; no Goal, value, comparison, priority, semantic stop, second memory, solver, selector or natural X/Y→A→B claim is made."
+    },
+    {
+      "id": "MECH-SUBJECT-NN-OBJECTIVE-ITEM-FEEDBACK-CONTEXT",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF",
+      "mechanism_kind": "owner",
+      "statement": "Extend the existing ObjectiveItem owner with a schema-gated, role-neutral settlement feedback-context sidecar: bind exact event identity, tick and success to the existing parent item on the same row, preserve pre-mask residual separately, and expose only bounded present/success/age features to the graph.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-WORLD-INTENT-SOURCE-REVIEW",
+        "EVID-SUBJECT-NN-WORLD-INTENT-PARENT-PROVENANCE",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION"
+      ],
+      "existing_mechanisms_inadequate_reason": "The ordinary settlement and ObjectiveEvent owners already carried world outcomes, while the ObjectiveItem owner carried pre-mask facts and exact continuation identity; no existing owner joined those facts on the exact parent for the next activation. A minimal sidecar owner closes that lifecycle/exposure gap without adding semantic operators, comparison, value, Goal or a second memory.",
+      "next_experiment_id": "SUBJECT-NN-WORLD-INTENT",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FEEDBACK-CONTEXT"
+      ],
+      "note": "Default-off component validated by the impact-required bounded core FULL (263 files, 58/58 batches). Exact parent/event/tick/success, stale/dead/remap/row-drift/zero fail-closed behavior and old-schema/checkpoint equivalence hold. Existing one-latest, SHARE, R3/E2/E3/E4/E5/R5 and recording-only paths remain fallback/control; generic request/contest/transfer/reproduction and natural X/Y→A→B remain open."
     }
   ],
   "mechanism_admission_rule": {

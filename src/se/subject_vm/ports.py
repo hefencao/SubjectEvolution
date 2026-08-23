@@ -8,10 +8,12 @@ import numpy as np
 from .config import (
     SUBJECT_VM_CANDIDATE_RESULT_FEATURE_WIDTH,
     SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH,
+    SUBJECT_VM_OBJECTIVE_ITEM_FEEDBACK_FEATURE_WIDTH,
     SUBJECT_VM_ENTITY_REFERENCE_FEATURE_WIDTH,
     SubjectVMActivationConfig,
     subject_vm_candidate_result_input_enabled,
     subject_vm_objective_item_input_enabled,
+    subject_vm_objective_item_feedback_input_enabled,
     subject_vm_entity_relation_working_set_enabled,
     subject_vm_input_port_width,
 )
@@ -57,6 +59,11 @@ SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_NAMES = (
     "item-feasible",
     "item-residual",
     "item-age-fraction",
+)
+SUBJECT_VM_OBJECTIVE_ITEM_FEEDBACK_FEATURE_NAMES = (
+    "world-feedback-present",
+    "world-feedback-success",
+    "world-feedback-age-fraction",
 )
 
 
@@ -107,11 +114,24 @@ def subject_vm_input_port_names(
     if subject_vm_objective_item_input_enabled(cfg):
         if len(SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_NAMES) != SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH:
             raise RuntimeError("subject_vm objective item feature names drifted")
-        objective_item_names = tuple(
-            f"objective-item-{slot}-{feature}"
-            for slot in range(int(cfg.objective_item_capacity))
-            for feature in SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_NAMES
-        )
+        objective_item_names_list: list[str] = []
+        for slot in range(int(cfg.objective_item_capacity)):
+            objective_item_names_list.extend(
+                f"objective-item-{slot}-{feature}"
+                for feature in SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_NAMES
+            )
+            if subject_vm_objective_item_feedback_input_enabled(cfg):
+                objective_item_names_list.extend(
+                    f"objective-item-{slot}-{feature}"
+                    for feature in SUBJECT_VM_OBJECTIVE_ITEM_FEEDBACK_FEATURE_NAMES
+                )
+        objective_item_names = tuple(objective_item_names_list)
+        if subject_vm_objective_item_feedback_input_enabled(cfg):
+            if (
+                len(SUBJECT_VM_OBJECTIVE_ITEM_FEEDBACK_FEATURE_NAMES)
+                != SUBJECT_VM_OBJECTIVE_ITEM_FEEDBACK_FEATURE_WIDTH
+            ):
+                raise RuntimeError("subject_vm objective item feedback feature names drifted")
     result = SUBJECT_VM_INPUT_PORTS + entity_names + tuple(relation_names) + candidate_result_names + objective_item_names
     if len(result) != subject_vm_input_port_width(cfg):
         raise RuntimeError("subject_vm dynamic input port names drifted")
@@ -196,7 +216,16 @@ def build_objective_input_ports(
         if subject_vm_objective_item_input_enabled(activation_config):
             expected_width -= (
                 int(activation_config.objective_item_capacity)
-                * SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH
+                * (
+                    SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH
+                    + (
+                        SUBJECT_VM_OBJECTIVE_ITEM_FEEDBACK_FEATURE_WIDTH
+                        if subject_vm_objective_item_feedback_input_enabled(
+                            activation_config
+                        )
+                        else 0
+                    )
+                )
             )
         if structural.shape != (count, expected_width):
             raise ValueError(
@@ -205,10 +234,21 @@ def build_objective_input_ports(
         parts = [base, structural]
         if subject_vm_objective_item_input_enabled(activation_config):
             objective = np.asarray(
-                entity_relation_working_set.neural_objective_item_values(),
+                entity_relation_working_set.neural_objective_item_values(
+                    include_world_feedback=subject_vm_objective_item_feedback_input_enabled(
+                        activation_config
+                    )
+                ),
                 dtype=np.float32,
             )
-            expected_objective_width = int(activation_config.objective_item_capacity) * SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH
+            expected_objective_width = int(activation_config.objective_item_capacity) * (
+                SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH
+                + (
+                    SUBJECT_VM_OBJECTIVE_ITEM_FEEDBACK_FEATURE_WIDTH
+                    if subject_vm_objective_item_feedback_input_enabled(activation_config)
+                    else 0
+                )
+            )
             if objective.shape != (count, expected_objective_width):
                 raise ValueError("subject_vm objective item neural width mismatch")
             parts.append(objective)
@@ -223,6 +263,7 @@ __all__ = [
     "SUBJECT_VM_ENTITY_REFERENCE_FEATURE_NAMES",
     "SUBJECT_VM_CANDIDATE_RESULT_FEATURE_NAMES",
     "SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_NAMES",
+    "SUBJECT_VM_OBJECTIVE_ITEM_FEEDBACK_FEATURE_NAMES",
     "SUBJECT_VM_OUTPUT_PORTS",
     "build_objective_input_ports",
     "subject_vm_input_port_names",

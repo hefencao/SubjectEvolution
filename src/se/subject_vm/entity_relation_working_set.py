@@ -16,6 +16,7 @@ from .config import (
     SUBJECT_VM_CANDIDATE_RESULT_FEATURE_WIDTH,
     SUBJECT_VM_ENTITY_REFERENCE_FEATURE_WIDTH,
     SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH,
+    SUBJECT_VM_OBJECTIVE_ITEM_FEEDBACK_FEATURE_WIDTH,
     SubjectVMActivationConfig,
 )
 from .recall_request import SubjectVMCognitionOperationBatch
@@ -64,6 +65,8 @@ class SubjectVMEntityRelationWorkingSetAccounting:
     objective_item_expired: int = 0
     objective_item_evictions: int = 0
     objective_item_parent_drops: int = 0
+    objective_item_feedback_writes: int = 0
+    objective_item_feedback_drops: int = 0
     resolved_entity_operations: int = 0
     ambiguous_entity_operations: int = 0
     resolved_relation_operations: int = 0
@@ -112,6 +115,10 @@ class SubjectVMEntityRelationWorkingSetView:
     objective_item_argument_values: np.ndarray
     objective_item_cognition_ordinals: np.ndarray
     objective_item_emission_sequences: np.ndarray
+    objective_item_feedback_valid: np.ndarray
+    objective_item_feedback_event_ids: np.ndarray
+    objective_item_feedback_ticks: np.ndarray
+    objective_item_feedback_success: np.ndarray
     retention_ticks: int
 
     @property
@@ -180,6 +187,18 @@ class SubjectVMEntityRelationWorkingSetView:
         )
         item_sequences = np.asarray(
             self.objective_item_emission_sequences, dtype=np.uint64
+        )
+        item_feedback_valid = np.asarray(
+            self.objective_item_feedback_valid, dtype=bool
+        )
+        item_feedback_event_ids = np.asarray(
+            self.objective_item_feedback_event_ids, dtype=np.uint64
+        )
+        item_feedback_ticks = np.asarray(
+            self.objective_item_feedback_ticks, dtype=np.int64
+        )
+        item_feedback_success = np.asarray(
+            self.objective_item_feedback_success, dtype=bool
         )
         count = int(rows.size)
         now = int(self.tick)
@@ -273,6 +292,10 @@ class SubjectVMEntityRelationWorkingSetView:
             ("objective_item_action_ids", item_actions),
             ("objective_item_cognition_ordinals", item_ordinals),
             ("objective_item_emission_sequences", item_sequences),
+            ("objective_item_feedback_valid", item_feedback_valid),
+            ("objective_item_feedback_event_ids", item_feedback_event_ids),
+            ("objective_item_feedback_ticks", item_feedback_ticks),
+            ("objective_item_feedback_success", item_feedback_success),
         ):
             if value.shape != item_shape:
                 raise ValueError(f"working-set {name} shape mismatch")
@@ -302,6 +325,19 @@ class SubjectVMEntityRelationWorkingSetView:
             raise ValueError("empty objective items require empty cognition ordinals")
         if np.any(item_sequences[item_present] == 0) or np.any(item_sequences[~item_present] != 0):
             raise ValueError("working-set objective-item emission sequence is invalid")
+        feedback_present = item_feedback_event_ids != 0
+        if np.any(item_feedback_valid != feedback_present):
+            raise ValueError("working-set objective-item feedback validity does not match identity")
+        if np.any(item_feedback_valid & ~item_present):
+            raise ValueError("working-set objective-item feedback cannot bind an empty item")
+        if np.any(item_feedback_ticks[item_feedback_valid] < 0) or np.any(
+            item_feedback_ticks[~item_feedback_valid] != -1
+        ):
+            raise ValueError("working-set objective-item feedback ticks do not match occupancy")
+        if np.any(item_feedback_ticks[item_feedback_valid] > now):
+            raise ValueError("working-set objective-item feedback cannot come from the future")
+        if np.any(item_feedback_success[~item_feedback_valid]):
+            raise ValueError("empty objective-item feedback requires false success")
         item_arg_present = item_coordinates >= 0
         if np.any(item_coordinates < -1):
             raise ValueError("working-set objective-item argument coordinate is invalid")
@@ -415,6 +451,10 @@ class SubjectVMEntityRelationWorkingSetView:
             objective_item_argument_values=item_values.copy(),
             objective_item_cognition_ordinals=item_ordinals.copy(),
             objective_item_emission_sequences=item_sequences.copy(),
+            objective_item_feedback_valid=item_feedback_valid.copy(),
+            objective_item_feedback_event_ids=item_feedback_event_ids.copy(),
+            objective_item_feedback_ticks=item_feedback_ticks.copy(),
+            objective_item_feedback_success=item_feedback_success.copy(),
             retention_ticks=retention,
         )
         object.__setattr__(result, "_normalized_cache", result)
@@ -529,22 +569,37 @@ class SubjectVMEntityRelationWorkingSetView:
         object.__setattr__(self, cache_name, result)
         return result
 
-    def neural_objective_item_values(self) -> np.ndarray:
+    def neural_objective_item_values(
+        self, *, include_world_feedback: bool = False
+    ) -> np.ndarray:
         """Return bounded neutral ObjectiveItem features in emission order.
 
         Item identity, parent/target identity, Action, arguments and ordinal are
         structural sidecars.  The graph receives only the four neutral facts
-        ``present``, ``feasible``, signed residual and age.  Empty capacity is
-        represented by exact zero padding; no item is selected or compared.
+        ``present``, ``feasible``, signed residual and age.  The optional
+        world-feedback extension adds only exact feedback presence, success and
+        age; it does not expose event identity, failure labels or a score.
+        Empty capacity is represented by exact zero padding; no item is
+        selected or compared.
         """
 
-        cached = getattr(self, "_neural_objective_item_cache", None)
+        cache_name = (
+            "_neural_objective_item_feedback_cache"
+            if include_world_feedback
+            else "_neural_objective_item_cache"
+        )
+        cached = getattr(self, cache_name, None)
         if cached is not None:
             return cached
         view = self.normalized()
         capacity = int(view.objective_item_identity.shape[1])
+        feature_width = int(SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH) + (
+            int(SUBJECT_VM_OBJECTIVE_ITEM_FEEDBACK_FEATURE_WIDTH)
+            if include_world_feedback
+            else 0
+        )
         features = np.zeros(
-            (view.row_count, capacity, SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH),
+            (view.row_count, capacity, feature_width),
             dtype=np.float32,
         )
         for batch_index in range(view.row_count):
@@ -579,10 +634,32 @@ class SubjectVMEntityRelationWorkingSetView:
                 view.objective_item_residual[batch_index, slots], -1.0, 1.0
             )
             features[batch_index, :active_count, 3] = age_fraction
+            if include_world_feedback:
+                feedback_valid = view.objective_item_feedback_valid[batch_index, slots]
+                feedback_age = np.maximum(
+                    int(view.tick)
+                    - view.objective_item_feedback_ticks[batch_index, slots],
+                    0,
+                )
+                feedback_age_fraction = np.clip(
+                    np.where(feedback_valid, feedback_age, 0).astype(np.float32)
+                    / max(float(view.retention_ticks), 1.0),
+                    0.0,
+                    1.0,
+                )
+                start = int(SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH)
+                features[batch_index, :active_count, start] = feedback_valid.astype(
+                    np.float32
+                )
+                features[batch_index, :active_count, start + 1] = (
+                    feedback_valid
+                    & view.objective_item_feedback_success[batch_index, slots]
+                ).astype(np.float32)
+                features[batch_index, :active_count, start + 2] = feedback_age_fraction
         result = features.reshape(view.row_count, -1)
         if np.any(~np.isfinite(result)):
             raise ValueError("working-set objective-item neural features must be finite")
-        object.__setattr__(self, "_neural_objective_item_cache", result)
+        object.__setattr__(self, cache_name, result)
         return result
 
 
@@ -673,6 +750,14 @@ class SubjectVMEntityRelationWorkingSetOwner:
         self.objective_item_emission_sequence = np.zeros(
             (r, item_capacity), dtype=np.uint64
         )
+        self.objective_item_feedback_valid = np.zeros((r, item_capacity), dtype=bool)
+        self.objective_item_feedback_event_id = np.zeros(
+            (r, item_capacity), dtype=np.uint64
+        )
+        self.objective_item_feedback_tick = np.full(
+            (r, item_capacity), -1, dtype=np.int64
+        )
+        self.objective_item_feedback_success = np.zeros((r, item_capacity), dtype=bool)
         self.next_objective_item_identity = np.uint64(SUBJECT_VM_OBJECTIVE_ITEM_ID_START)
         self.next_objective_item_emission_sequence = np.uint64(1)
         self.accounting = SubjectVMEntityRelationWorkingSetAccounting()
@@ -715,6 +800,10 @@ class SubjectVMEntityRelationWorkingSetOwner:
             "objective_item_argument_value",
             "objective_item_cognition_ordinal",
             "objective_item_emission_sequence",
+            "objective_item_feedback_valid",
+            "objective_item_feedback_event_id",
+            "objective_item_feedback_tick",
+            "objective_item_feedback_success",
         )
 
     def _rows(self, rows: np.ndarray) -> np.ndarray:
@@ -798,6 +887,10 @@ class SubjectVMEntityRelationWorkingSetOwner:
         self.objective_item_argument_value[row, slot] = 0.0
         self.objective_item_cognition_ordinal[row, slot] = 0
         self.objective_item_emission_sequence[row, slot] = 0
+        self.objective_item_feedback_valid[row, slot] = False
+        self.objective_item_feedback_event_id[row, slot] = 0
+        self.objective_item_feedback_tick[row, slot] = -1
+        self.objective_item_feedback_success[row, slot] = False
 
     def _allocate_objective_item_identity(self) -> int:
         value = int(self.next_objective_item_identity)
@@ -890,6 +983,7 @@ class SubjectVMEntityRelationWorkingSetOwner:
                 "relation_target_slot",
                 "candidate_result_last_seen_tick",
                 "objective_item_last_seen_tick",
+                "objective_item_feedback_tick",
             }:
                 array[normalized] = -1
             elif name in {
@@ -1575,6 +1669,65 @@ class SubjectVMEntityRelationWorkingSetOwner:
             self.objective_item_emission_sequence[row, slot] = np.uint64(sequence)
             self.accounting.objective_item_writes += 1
 
+    def record_objective_item_feedback(
+        self,
+        *,
+        rows: np.ndarray,
+        parent_item_ids: np.ndarray,
+        event_ids: np.ndarray,
+        success: np.ndarray,
+        tick: int,
+    ) -> None:
+        """Attach one ordinary world outcome to an existing ObjectiveItem.
+
+        The parent item is an exact structural handle supplied by the
+        candidate route.  This method never creates an item, rebinds it to a
+        different row, or interprets success as value.  A same-tick later
+        emission may refresh the factual context; older/future identities fail
+        closed.
+        """
+
+        normalized = self._rows(rows)
+        parent_values = np.asarray(parent_item_ids, dtype=np.uint64)
+        event_values = np.asarray(event_ids, dtype=np.uint64)
+        success_values = np.asarray(success, dtype=bool)
+        count = int(normalized.size)
+        if any(value.shape != (count,) for value in (parent_values, event_values, success_values)):
+            raise ValueError("working-set objective-item feedback arrays must align")
+        now = int(tick)
+        if now < 0:
+            raise ValueError("working-set objective-item feedback tick must be non-negative")
+        if self.objective_item_capacity == 0:
+            self.accounting.objective_item_feedback_drops += int(
+                np.count_nonzero(parent_values)
+            )
+            return
+        for index, row_value in enumerate(normalized.tolist()):
+            parent_id = int(parent_values[index])
+            event_id = int(event_values[index])
+            if parent_id == 0:
+                continue
+            if event_id == 0 or not bool(self.occupied[int(row_value)]):
+                self.accounting.objective_item_feedback_drops += 1
+                continue
+            locations = self._objective_item_locations(parent_id)
+            if len(locations) != 1 or locations[0][0] != int(row_value):
+                self.accounting.objective_item_feedback_drops += 1
+                continue
+            row, slot = locations[0]
+            if now < int(self.objective_item_last_seen_tick[row, slot]):
+                self.accounting.objective_item_feedback_drops += 1
+                continue
+            previous_tick = int(self.objective_item_feedback_tick[row, slot])
+            if previous_tick > now:
+                self.accounting.objective_item_feedback_drops += 1
+                continue
+            self.objective_item_feedback_valid[row, slot] = True
+            self.objective_item_feedback_event_id[row, slot] = np.uint64(event_id)
+            self.objective_item_feedback_tick[row, slot] = np.int64(now)
+            self.objective_item_feedback_success[row, slot] = bool(success_values[index])
+            self.accounting.objective_item_feedback_writes += 1
+
     def record_relation_references(
         self,
         *,
@@ -1735,6 +1888,18 @@ class SubjectVMEntityRelationWorkingSetOwner:
             objective_item_emission_sequences=self.objective_item_emission_sequence[
                 normalized
             ].copy(),
+            objective_item_feedback_valid=self.objective_item_feedback_valid[
+                normalized
+            ].copy(),
+            objective_item_feedback_event_ids=self.objective_item_feedback_event_id[
+                normalized
+            ].copy(),
+            objective_item_feedback_ticks=self.objective_item_feedback_tick[
+                normalized
+            ].copy(),
+            objective_item_feedback_success=self.objective_item_feedback_success[
+                normalized
+            ].copy(),
             retention_ticks=self.retention_ticks,
         ).normalized()
 
@@ -1754,7 +1919,7 @@ class SubjectVMEntityRelationWorkingSetOwner:
             raise ValueError("working-set stable owner identity is stale")
         if self.objective_item_capacity:
             live_map = self._live_identity_map(live, entities, subjects)
-            active = np.flatnonzero(self.objective_item_valid)
+            active = np.argwhere(self.objective_item_valid)
             for row, slot in active.tolist():
                 target = int(self.objective_item_target_entity_id[row, slot])
                 target_subject = int(self.objective_item_target_subject_id[row, slot])
@@ -1768,6 +1933,16 @@ class SubjectVMEntityRelationWorkingSetOwner:
                     ].tolist()
                 ):
                     raise ValueError("working-set objective-item parent identity is stale")
+                feedback_valid = bool(self.objective_item_feedback_valid[row, slot])
+                feedback_event = int(self.objective_item_feedback_event_id[row, slot])
+                feedback_tick = int(self.objective_item_feedback_tick[row, slot])
+                if feedback_valid != (feedback_event != 0):
+                    raise ValueError("working-set objective-item feedback identity is invalid")
+                if feedback_valid and (
+                    feedback_tick < int(self.objective_item_last_seen_tick[row, slot])
+                    or feedback_tick < 0
+                ):
+                    raise ValueError("working-set objective-item feedback tick is stale")
 
     def snapshot_state(self) -> dict[str, Any]:
         return {
@@ -1824,6 +1999,7 @@ class SubjectVMEntityRelationWorkingSetOwner:
             name
             for name in owner.snapshot_array_names()
             if name.startswith("objective_item_")
+            and not name.startswith("objective_item_feedback_")
         }
         if owner.objective_item_capacity > 0 and not objective_names.issubset(arrays):
             missing = sorted(objective_names - set(arrays))
@@ -1834,8 +2010,9 @@ class SubjectVMEntityRelationWorkingSetOwner:
             if name not in arrays and name in base_names:
                 raise ValueError(f"working-set snapshot missing array {name!r}")
             if name not in arrays:
-                # Older v1 snapshots predate candidate-result persistence.  The
-                # optional sidecar is intentionally restored empty.
+                # Older v1 snapshots predate candidate-result persistence and
+                # the optional world-feedback context.  Those sidecars are
+                # intentionally restored empty.
                 continue
             target = getattr(owner, name)
             value = np.asarray(arrays[name], dtype=target.dtype)
@@ -1883,7 +2060,11 @@ class SubjectVMEntityRelationWorkingSetOwner:
             "retained_objective_items": int(
                 np.count_nonzero(self.objective_item_valid)
             ),
+            "retained_objective_item_feedback": int(
+                np.count_nonzero(self.objective_item_feedback_valid)
+            ),
             "objective_item_capacity": self.objective_item_capacity,
+            "objective_item_feedback_context": "schema-gated",
             "objective_item_emission_order": True,
             "stable_ids_in_neural_features": False,
             "adapter_candidate_ranking": False,

@@ -8,8 +8,10 @@ import pytest
 from se.subject_vm import (
     SUBJECT_VM_COGNITION_OPERATION_SCHEMA,
     SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA,
+    SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_FEEDBACK_INPUT_PORT_SCHEMA,
     SUBJECT_VM_OBJECTIVE_ITEM_ARGUMENT_WIDTH,
     SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH,
+    SUBJECT_VM_OBJECTIVE_ITEM_FEEDBACK_FEATURE_WIDTH,
     SubjectVMCognitionOperationBatch,
     SubjectVMEntityRelationWorkingSetOwner,
     SubjectVMRuntime,
@@ -143,6 +145,81 @@ def test_objective_items_coexist_in_emission_order_and_neural_values_are_neutral
     assert updated.objective_item_identity[0].tolist() == view.objective_item_identity[0].tolist()
     assert updated.objective_item_residual[0, 1] == pytest.approx(0.25)
     assert owner.accounting.objective_item_updates == 1
+
+
+def test_world_feedback_context_binds_exact_parent_without_overwriting_pre_mask_fact() -> None:
+    owner = _owner(capacity=2)
+    _emit(owner, target=201, target_subject=1201, feasible=False, residual=-0.4)
+    item_id = int(owner.view(ROWS, tick=1).objective_item_identity[0, 0])
+
+    owner.record_objective_item_feedback(
+        rows=ROWS,
+        parent_item_ids=np.asarray([item_id], dtype=np.uint64),
+        event_ids=np.asarray([9001], dtype=np.uint64),
+        success=np.asarray([False], dtype=bool),
+        tick=1,
+    )
+    view = owner.view(ROWS, tick=1).normalized()
+    assert view.objective_item_residual[0, 0] == pytest.approx(-0.4)
+    assert view.objective_item_feedback_valid.tolist() == [[True, False]]
+    assert view.objective_item_feedback_event_ids[0, 0] == 9001
+    assert not bool(view.objective_item_feedback_success[0, 0])
+
+    features = view.neural_objective_item_values(include_world_feedback=True)
+    assert features.shape == (
+        1,
+        2 * (SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH + SUBJECT_VM_OBJECTIVE_ITEM_FEEDBACK_FEATURE_WIDTH),
+    )
+    first = features.reshape(1, 2, -1)[0, 0]
+    np.testing.assert_allclose(first, [1.0, 0.0, -0.4, 0.0, 1.0, 0.0, 0.0])
+
+    # A parent from another row or a missing identity cannot be rebound to the
+    # current row; the previous exact context remains untouched.
+    owner.record_objective_item_feedback(
+        rows=ROWS,
+        parent_item_ids=np.asarray([item_id + 1], dtype=np.uint64),
+        event_ids=np.asarray([9002], dtype=np.uint64),
+        success=np.asarray([True], dtype=bool),
+        tick=2,
+    )
+    owner.record_objective_item_feedback(
+        rows=ROWS,
+        parent_item_ids=np.asarray([item_id], dtype=np.uint64),
+        event_ids=np.asarray([9003], dtype=np.uint64),
+        success=np.asarray([True], dtype=bool),
+        tick=0,
+    )
+    retained = owner.view(ROWS, tick=2).normalized()
+    assert retained.objective_item_feedback_event_ids[0, 0] == 9001
+    assert not bool(retained.objective_item_feedback_success[0, 0])
+    assert owner.accounting.objective_item_feedback_drops == 2
+
+    restored = SubjectVMEntityRelationWorkingSetOwner.from_snapshot(owner.snapshot_state())
+    restored_view = restored.view(ROWS, tick=2).normalized()
+    np.testing.assert_array_equal(
+        restored_view.objective_item_feedback_event_ids,
+        retained.objective_item_feedback_event_ids,
+    )
+
+
+def test_objective_item_feedback_schema_is_opt_in_and_width_is_schema_derived() -> None:
+    base = _r2_config()
+    activation = replace(
+        base.activation,
+        input_port_schema=SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_FEEDBACK_INPUT_PORT_SCHEMA,
+        objective_item_capacity=2,
+        objective_item_reference_token_ports=(4, 5),
+    )
+    cfg = replace(base, activation=activation)
+    validate_subject_vm_config(cfg)
+    assert subject_vm_input_port_width(activation) == 42 + 2 * (
+        SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH
+        + SUBJECT_VM_OBJECTIVE_ITEM_FEEDBACK_FEATURE_WIDTH
+    )
+    names = subject_vm_input_port_names(activation)
+    assert "objective-item-0-world-feedback-present" in names
+    assert "objective-item-1-world-feedback-success" in names
+    assert names[-1] == "objective-item-1-world-feedback-age-fraction"
 
 
 def test_objective_item_eviction_is_oldest_emission_order_and_parent_is_fail_closed() -> None:

@@ -155,7 +155,10 @@ from ..subject_vm.action_candidate import (
     SUBJECT_VM_ACTION_CANDIDATE_SCHEMA,
     SubjectVMCandidateResidualBatch,
 )
-from ..subject_vm.config import subject_vm_candidate_residual_ingress_enabled
+from ..subject_vm.config import (
+    subject_vm_candidate_residual_ingress_enabled,
+    subject_vm_objective_item_feedback_input_enabled,
+)
 from .observation import RuntimeObservationMixin
 from .subject_object_interaction_runtime import SubjectObjectInteractionMixin
 from .subject_object_intent_runtime import SubjectObjectIntentMixin
@@ -644,10 +647,57 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
         candidates = runtime.last_emitted_action_candidates
         if candidates is None:
             return
-        if not subject_vm_candidate_residual_ingress_enabled(runtime.cfg.feedback_ingress):
-            return
         normalized = candidates.normalized()
         intent_rows = np.asarray(intents.carrier_index, dtype=np.int32)
+        candidate_rows = np.asarray(normalized.rows, dtype=np.int32)
+        intent_by_row = {int(row): index for index, row in enumerate(intent_rows.tolist())}
+        candidate_by_row = {
+            int(row): index for index, row in enumerate(candidate_rows.tolist())
+        }
+        route = (
+            np.zeros(intent_rows.size, dtype=bool)
+            if intents.candidate_route is None
+            else np.asarray(intents.candidate_route, dtype=bool)
+        )
+        # Preserve the ordinary settlement fact on the exact retained
+        # ObjectiveItem that issued this candidate.  This is a bounded,
+        # value-neutral context carrier: it records only world presence,
+        # success and age on the existing item owner; it never creates an item,
+        # compares candidates or changes policy/arbitration.
+        feedback_rows: list[int] = []
+        feedback_parent_ids: list[int] = []
+        feedback_event_ids: list[int] = []
+        feedback_success: list[bool] = []
+        parent_values = np.asarray(normalized.objective_item_parent_ids, dtype=np.uint64)
+        for row, candidate_index in candidate_by_row.items():
+            intent_index = intent_by_row.get(int(row))
+            if intent_index is None or not bool(route[intent_index]):
+                continue
+            parent_id = int(parent_values[candidate_index])
+            if parent_id == 0:
+                continue
+            feedback_rows.append(int(row))
+            feedback_parent_ids.append(parent_id)
+            feedback_event_ids.append(int(intents.intent_id[intent_index]))
+            feedback_success.append(bool(resolutions.success[intent_index]))
+        activation_cfg = getattr(getattr(runtime, "cfg", None), "activation", None)
+        feedback_context_enabled = activation_cfg is not None and subject_vm_objective_item_feedback_input_enabled(
+            activation_cfg
+        )
+        if (
+            feedback_context_enabled
+            and feedback_rows
+            and bool(getattr(runtime, "entity_relation_working_set_enabled", False))
+        ):
+            runtime.record_objective_item_feedback(
+                rows=np.asarray(feedback_rows, dtype=np.int32),
+                parent_item_ids=np.asarray(feedback_parent_ids, dtype=np.uint64),
+                event_ids=np.asarray(feedback_event_ids, dtype=np.uint64),
+                success=np.asarray(feedback_success, dtype=bool),
+                tick=int(intents.submit_tick),
+            )
+        if not subject_vm_candidate_residual_ingress_enabled(runtime.cfg.feedback_ingress):
+            return
         # A pre-mask evaluation is the objective fact for the next cognitive
         # step (for example, a reproduction energy deficit).  Settlement is a
         # separate world consequence and must not overwrite that residual with
@@ -662,19 +712,9 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
         if pre_mask is not None:
             runtime._staged_candidate_residuals = None
         runtime.last_staged_candidate_residuals = None
-        candidate_rows = np.asarray(normalized.rows, dtype=np.int32)
-        intent_by_row = {int(row): index for index, row in enumerate(intent_rows.tolist())}
-        candidate_by_row = {
-            int(row): index for index, row in enumerate(candidate_rows.tolist())
-        }
         present = np.zeros(intent_rows.size, dtype=bool)
         feasible = np.zeros(intent_rows.size, dtype=bool)
         residuals = np.zeros(intent_rows.size, dtype=np.float32)
-        route = (
-            np.zeros(intent_rows.size, dtype=bool)
-            if intents.candidate_route is None
-            else np.asarray(intents.candidate_route, dtype=bool)
-        )
         max_args = int(np.asarray(normalized.argument_coordinates).shape[1])
         action_ids = np.zeros(intent_rows.size, dtype=np.int16)
         entity_slots = np.full(intent_rows.size, -1, dtype=np.int16)

@@ -22,7 +22,6 @@ from .config import (
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA,
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA,
     SUBJECT_VM_BASE_INPUT_PORT_WIDTH,
-    SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA,
     SubjectVMConfig,
     subject_vm_candidate_residual_feedback_start,
     subject_vm_candidate_residual_ingress_enabled,
@@ -44,6 +43,8 @@ from .settlement_credit_binding import (
 from .config import (
     subject_vm_candidate_route_enabled,
     subject_vm_candidate_result_input_enabled,
+    subject_vm_objective_item_input_enabled,
+    subject_vm_objective_item_feedback_input_enabled,
 )
 from .emission_credit import (
     SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_POSITIONAL,
@@ -815,8 +816,7 @@ class SubjectVMRuntime:
                 row_capacity=entity_capacity,
                 objective_item_capacity=(
                     int(cfg.activation.objective_item_capacity)
-                    if cfg.activation.input_port_schema
-                    == SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA
+                    if subject_vm_objective_item_input_enabled(cfg.activation)
                     else 0
                 ),
             )
@@ -1205,7 +1205,7 @@ class SubjectVMRuntime:
         owner = self.entity_relation_working_set_owner
         if owner is None:
             raise RuntimeError("subject_vm entity/relation working set is not enabled")
-        if self.cfg.activation.input_port_schema != SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA:
+        if not subject_vm_objective_item_input_enabled(self.cfg.activation):
             raise RuntimeError(
                 "objective-item persistence requires the opt-in objective-item input schema"
             )
@@ -1226,6 +1226,32 @@ class SubjectVMRuntime:
             alive=alive,
             world_entity_ids=world_entity_ids,
             world_subject_ids=world_subject_ids,
+            tick=tick,
+        )
+
+    def record_objective_item_feedback(
+        self,
+        *,
+        rows: np.ndarray,
+        parent_item_ids: np.ndarray,
+        event_ids: np.ndarray,
+        success: np.ndarray,
+        tick: int,
+    ) -> None:
+        """Attach exact ordinary settlement facts to retained ObjectiveItems."""
+
+        owner = self.entity_relation_working_set_owner
+        if owner is None:
+            raise RuntimeError("subject_vm entity/relation working set is not enabled")
+        if not subject_vm_objective_item_feedback_input_enabled(self.cfg.activation):
+            raise RuntimeError(
+                "objective-item feedback requires the opt-in objective-item feedback input schema"
+            )
+        owner.record_objective_item_feedback(
+            rows=rows,
+            parent_item_ids=parent_item_ids,
+            event_ids=event_ids,
+            success=success,
             tick=tick,
         )
 
@@ -3488,8 +3514,7 @@ class SubjectVMRuntime:
                         ),
                         objective_item_capacity=(
                             int(cfg.activation.objective_item_capacity)
-                            if cfg.activation.input_port_schema
-                            == SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA
+                            if subject_vm_objective_item_input_enabled(cfg.activation)
                             else 0
                         ),
                         row_capacity=entity_capacity,
@@ -3524,8 +3549,7 @@ class SubjectVMRuntime:
                     or entity_relation_working_set_owner.objective_item_capacity
                     != (
                         int(cfg.activation.objective_item_capacity)
-                        if cfg.activation.input_port_schema
-                        == SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA
+                        if subject_vm_objective_item_input_enabled(cfg.activation)
                         else 0
                     )
                 ):
