@@ -1,0 +1,42 @@
+{
+  "schema": "se-subject-vm-xyab-natural-trajectory-panel-v1",
+  "study_id": "SUBJECT-NN-XYAB-NATURAL-TRAJECTORY",
+  "status": "DESIGN_FROZEN_PENDING_RECORDING_ONLY_EXECUTION",
+  "runner": "run_observation.py",
+  "parent_study": "SUBJECT-NN-WORLD-INTENT-CANDIDATE-TRAJECTORY-OBSERVER",
+  "purpose": "在不预装角色、Goal、正确 target 或 solver 的前提下，记录有限随机 Subject Graph 中 stable proposer 的 target transition、显式 relation provenance、residual/ordinary context 与 birth/death lifecycle context。",
+  "production_runtime_modified": false,
+  "founder_wiring": false,
+  "semantic_roles_preinstalled": false,
+  "observer_selection_oracle": false,
+  "goal_value_solver_injected": false,
+  "frozen_panel": {
+    "seeds": [92101, 92102, 92103, 92104, 92105, 92106, 92107, 92108, 92109, 92110, 92111, 92112, 92113, 92114, 92115, 92116],
+    "ticks": 512,
+    "initial_entities": 24,
+    "max_entities": 64,
+    "input_port_schema": "objective-entity-relation-objective-item-input-ports-v1",
+    "objective_item_capacity": 4,
+    "objective_item_reference_token_ports": [6, 7, 19, 21],
+    "recall_schema": "bounded-multi-evidence-token-block-prior-thought-event-recall-v1",
+    "multi_evidence_max_results": 2,
+    "thought_event_capacity_per_subject": 64,
+    "thought_event_retention_ticks": 48,
+    "backend": "cpu",
+    "graph_rule": "v0.226 seeded role-neutral Bernoulli expression and uniform bounded ports/edges"
+  },
+  "recording_conditions": [
+    "保留所有 non-zero-target ordinary/non-ordinary candidate，并只用显式 policy_intent_id/intent_id→ObjectiveEvent.entity_id 做 stable proposer join。",
+    "只从 live working-set view 的 explicit event/source/target sidecar 导出 relation context；缺失、stale、dead、row drift 与 endpoint invalid 保持 unavailable。",
+    "记录 exact residual、residual-stage presence、birth/death counts、empty/silent/eviction/parent-drop/unjoinable 与 lifecycle-marked/unknown absence。",
+    "observer 不修改 SubjectVM/world/generation/policy/mask/arbitration/settlement，也不把分类回流主体。"
+  ],
+  "stop_conditions": [
+    "不得注入 X/Y/A/B、Goal、correct target/query/Action、energy value、reward、priority、selector、planner、second memory、solver 或 generic operator。",
+    "不得按 transition/relation 命中率修改 graph、seed、horizon、capacity、ports、world、policy、mask、arbitration、settlement 或 learning。",
+    "不得从 dense row、owner row、slot 共现、subject id 或 observer output 猜 stable identity；exact mismatch 必须 fail-closed。",
+    "不得把 absent residual sidecar 直接解释成 birth/death，也不得把 transition 命名为 Goal、comparison、solver、value 或资格。",
+    "既有窄实现、width-74/feedback panels、ObjectiveItem continuation 与 provenance/ordered lifecycle routes 保留为 fallback/control/对照。"
+  ],
+  "claim_boundary": "Recording-only observer evidence. transition、relation bridge、failure/residual 与 lifecycle 统计不构成自然 X/Y→A→B、Goal、solver、value、selection、generalization 或 topology 资格。"
+}

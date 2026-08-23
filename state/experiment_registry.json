@@ -4012,6 +4012,7 @@
       "stop_first_enforced": true,
       "formal_evidence": false,
       "development_seeds": [92101, 92102, 92103, 92104, 92105, 92106, 92107, 92108, 92109, 92110, 92111, 92112, 92113, 92114, 92115, 92116],
+      "runbook": "studies/d1z_subject_vm_xyab_natural_trajectory_v1/LOCAL_RUN_COMMANDS.md",
       "next_experiment_ids": [],
       "interpretation": "待执行。target transition、relation bridge 与 failure/residual 条件均为 observer-side 分层描述；即使出现，也不构成自然 X/Y→A→B、Goal、comparison、solver、value、selection、generalization 或 topology 资格。"
     }
