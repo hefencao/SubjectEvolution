@@ -50,6 +50,15 @@ class ActionIntentBatch:
     candidate_action_id: np.ndarray | None = None
     candidate_route: np.ndarray | None = None
     policy_intent_id: np.ndarray | None = None
+    # Optional explicit relation provenance carried by a graph candidate.
+    # These fields are structural transport only; arbitration and settlement
+    # do not infer or rank relations from them.
+    relation_reference_slots: np.ndarray | None = None
+    relation_reference_event_ids: np.ndarray | None = None
+    relation_source_entity_ids: np.ndarray | None = None
+    relation_target_entity_ids: np.ndarray | None = None
+    relation_source_subject_ids: np.ndarray | None = None
+    relation_target_subject_ids: np.ndarray | None = None
 
 
 @dataclass
@@ -240,6 +249,12 @@ def merge_parameterized_candidates(
     max_args = int(np.asarray(normalized.argument_coordinates).shape[1])
     argument_coordinates = np.full((count, max_args), -1, dtype=np.int16)
     argument_values = np.zeros((count, max_args), dtype=np.float32)
+    relation_slots = np.full(count, -1, dtype=np.int16)
+    relation_event_ids = np.zeros(count, dtype=np.uint64)
+    relation_source_ids = np.zeros(count, dtype=np.uint64)
+    relation_target_ids = np.zeros(count, dtype=np.uint64)
+    relation_source_subject_ids = np.zeros(count, dtype=np.uint64)
+    relation_target_subject_ids = np.zeros(count, dtype=np.uint64)
     if policy_intents.target_entity_id is None:
         target_entity_ids = np.zeros(count, dtype=np.uint64)
         policy_target_indices = np.asarray(
@@ -293,6 +308,24 @@ def merge_parameterized_candidates(
                 target_indices[position] = int(matches[0])
         argument_coordinates[position] = candidate_args[candidate_index]
         argument_values[position] = candidate_values[candidate_index]
+        relation_slots[position] = np.asarray(
+            normalized.relation_reference_slots, dtype=np.int16
+        )[candidate_index]
+        relation_event_ids[position] = np.asarray(
+            normalized.relation_reference_event_ids, dtype=np.uint64
+        )[candidate_index]
+        relation_source_ids[position] = np.asarray(
+            normalized.relation_source_entity_ids, dtype=np.uint64
+        )[candidate_index]
+        relation_target_ids[position] = np.asarray(
+            normalized.relation_target_entity_ids, dtype=np.uint64
+        )[candidate_index]
+        relation_source_subject_ids[position] = np.asarray(
+            normalized.relation_source_subject_ids, dtype=np.uint64
+        )[candidate_index]
+        relation_target_subject_ids[position] = np.asarray(
+            normalized.relation_target_subject_ids, dtype=np.uint64
+        )[candidate_index]
         intent_ids[position] = _parameterized_intent_id(
             carrier_id=int(policy_intents.carrier_id[position]),
             tick=int(tick),
@@ -330,6 +363,12 @@ def merge_parameterized_candidates(
             if policy_intents.policy_intent_id is not None
             else np.asarray(policy_intents.intent_id, dtype=np.uint64).copy()
         ),
+        relation_reference_slots=relation_slots,
+        relation_reference_event_ids=relation_event_ids,
+        relation_source_entity_ids=relation_source_ids,
+        relation_target_entity_ids=relation_target_ids,
+        relation_source_subject_ids=relation_source_subject_ids,
+        relation_target_subject_ids=relation_target_subject_ids,
     )
 
 

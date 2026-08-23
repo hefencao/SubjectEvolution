@@ -127,6 +127,8 @@ class SubjectVMCognitionOperationBatch:
     relation_reference_event_ids: np.ndarray | None = None
     relation_source_entity_ids: np.ndarray | None = None
     relation_target_entity_ids: np.ndarray | None = None
+    relation_source_subject_ids: np.ndarray | None = None
+    relation_target_subject_ids: np.ndarray | None = None
     # An optional ObjectiveItem structural address.  The graph can emit one
     # configured item-reference port; the bounded owner resolves it to an
     # owner-issued identity and target sidecar after graph execution.
@@ -212,6 +214,16 @@ class SubjectVMCognitionOperationBatch:
             if self.relation_target_entity_ids is None
             else np.asarray(self.relation_target_entity_ids, dtype=np.uint64)
         )
+        relation_source_subject_ids = (
+            np.zeros(int(row_count), dtype=np.uint64)
+            if self.relation_source_subject_ids is None
+            else np.asarray(self.relation_source_subject_ids, dtype=np.uint64)
+        )
+        relation_target_subject_ids = (
+            np.zeros(int(row_count), dtype=np.uint64)
+            if self.relation_target_subject_ids is None
+            else np.asarray(self.relation_target_subject_ids, dtype=np.uint64)
+        )
         objective_item_slots = (
             np.full(int(row_count), -1, dtype=np.int16)
             if self.objective_item_reference_slots is None
@@ -245,6 +257,8 @@ class SubjectVMCognitionOperationBatch:
             relation_event_ids,
             relation_source_ids,
             relation_target_ids,
+            relation_source_subject_ids,
+            relation_target_subject_ids,
             objective_item_slots,
             objective_item_ids,
             objective_item_target_ids,
@@ -269,7 +283,9 @@ class SubjectVMCognitionOperationBatch:
             raise ValueError("subject_vm cognition operation relation slot is invalid")
         if np.any((relation_event_ids != 0) != relation_selected) or np.any(
             (relation_source_ids != 0) != relation_selected
-        ) or np.any((relation_target_ids != 0) != relation_selected):
+        ) or np.any((relation_target_ids != 0) != relation_selected) or np.any(
+            (relation_source_subject_ids != 0) != relation_selected
+        ) or np.any((relation_target_subject_ids != 0) != relation_selected):
             raise ValueError(
                 "subject_vm cognition operation relation reference is incomplete"
             )
@@ -318,6 +334,8 @@ class SubjectVMCognitionOperationBatch:
             relation_reference_event_ids=relation_event_ids.copy(),
             relation_source_entity_ids=relation_source_ids.copy(),
             relation_target_entity_ids=relation_target_ids.copy(),
+            relation_source_subject_ids=relation_source_subject_ids.copy(),
+            relation_target_subject_ids=relation_target_subject_ids.copy(),
             objective_item_reference_slots=objective_item_slots.copy(),
             objective_item_reference_ids=objective_item_ids.copy(),
             objective_item_target_entity_ids=objective_item_target_ids.copy(),

@@ -175,7 +175,7 @@ latent Goal / unresolved constraint
 
 1. 明确 Goal 与 feasibility/prediction residual 必须并存；
 2. 建立 graph-emission-order-preserving cognition operation carrier，不用 stop/priority sidecar（R1 已支持）；
-3. 让 current/provenance-resolved entity 与 relation references 进入 bounded working set（R2 与 v0.225 selected identity-only ingestion 已支持；v0.227 又支持 explicit relation sidecar 的 selected consumer；v0.228 复用同一 owner 保留 graph candidate target address，v0.229 的 opt-in schema 再保留 neutral result facts，但 relation inference/operator 仍缺）；
+3. 让 current/provenance-resolved entity 与 relation references 进入 bounded working set（R2 与 v0.225 selected identity-only ingestion 已支持；v0.227 又支持 explicit relation sidecar 的 selected consumer；v0.228 复用同一 owner 保留 graph candidate target address，v0.229 的 opt-in schema 再保留 neutral result facts，v0.241 沿 candidate/residual/intent/snapshot/event 保留 explicit relation sidecar，但 relation inference/operator 仍缺）；
 4. 让 prediction 在 feasibility mask 前评估 `Action + target + bounded arguments` 并回传 residual（R3 待准入）；
 5. 完整深链成立后，再检查 delayed/process credit 能否把它压缩为浅映射；
 6. 只有 concrete owner gap 通过 governance gate 后才准入对应 runtime slice；Desire 继续 parked。

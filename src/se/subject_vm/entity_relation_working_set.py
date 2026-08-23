@@ -2118,6 +2118,8 @@ def bind_operation_references(
     relation_ids = np.zeros(normalized_view.row_count, dtype=np.uint64)
     relation_source_ids = np.zeros(normalized_view.row_count, dtype=np.uint64)
     relation_target_ids = np.zeros(normalized_view.row_count, dtype=np.uint64)
+    relation_source_subject_ids = np.zeros(normalized_view.row_count, dtype=np.uint64)
+    relation_target_subject_ids = np.zeros(normalized_view.row_count, dtype=np.uint64)
     entity_present = normalized_view.entity_ids != 0
     relation_present = normalized_view.relation_event_ids != 0
 
@@ -2167,6 +2169,12 @@ def bind_operation_references(
             bound_rows, source_slots
         ]
         relation_target_ids[bound_relations] = normalized_view.entity_ids[
+            bound_rows, target_slots
+        ]
+        relation_source_subject_ids[bound_relations] = normalized_view.subject_ids[
+            bound_rows, source_slots
+        ]
+        relation_target_subject_ids[bound_relations] = normalized_view.subject_ids[
             bound_rows, target_slots
         ]
     if accounting is not None:
@@ -2275,6 +2283,8 @@ def bind_operation_references(
         relation_reference_event_ids=relation_ids,
         relation_source_entity_ids=relation_source_ids,
         relation_target_entity_ids=relation_target_ids,
+        relation_source_subject_ids=relation_source_subject_ids,
+        relation_target_subject_ids=relation_target_subject_ids,
         objective_item_reference_slots=item_slots,
         objective_item_reference_ids=item_ids,
         objective_item_target_entity_ids=item_target_ids,

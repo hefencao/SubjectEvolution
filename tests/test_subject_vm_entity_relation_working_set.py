@@ -721,6 +721,8 @@ def test_relation_endpoint_permutation_follows_working_set_slots() -> None:
             view,
             activation_cfg=activation_cfg,
         )
+        assert bound.relation_source_subject_ids.tolist() == [1201]
+        assert bound.relation_target_subject_ids.tolist() == [1301]
         endpoints = (
             int(bound.relation_source_entity_ids[0]),
             int(bound.relation_target_entity_ids[0]),

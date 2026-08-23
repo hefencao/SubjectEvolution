@@ -2182,6 +2182,18 @@
       ],
       "source_doc": "docs/results/SUBJECT_NN_XYAB_NATURAL_TRAJECTORY_OBSERVER.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-R4-CANDIDATE-RELATION-PROVENANCE-CARRIER",
+      "status": "P0_COMPONENT_SUPPORTED_DEFAULT_OFF",
+      "decision": "接受 v0.241.0 的 explicit relation provenance carrier 作为既有 R2/R4、candidate/residual、ordinary intent 与 ObjectiveEvent owner 之间的 default-off shared-runtime 组件：relation slot/event/source-target entity/endpoint-subject sidecars 以 exact row-aligned structural data 沿 candidate→residual→ActionIntent→ObjectiveSnapshot→ObjectiveEvent 传播；完整 pair 做 shape/subject/self/stale/dead/remap 校验，显式 relation 优先于 legacy target-only fallback，旧半配对 target provenance 按历史语义视为 unavailable。该组件不进入 neural float，不新增 relation inference、candidate comparison/ranking/priority、Goal/residual owner、request/contest/transfer/reproduction operator、自然 X/Y→A→B、solver、value、selection 或 topology；既有窄实现与 recording-only panels 保留为 fallback/control/对照。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R4-CANDIDATE-RELATION-PROVENANCE-CARRIER"
+      ],
+      "source_doc": "docs/迭代/v0.240_实体X_Y_A_B中性轨迹实验治理.md",
+      "next_experiment_ids": [
+        "SUBJECT-NN-WORLD-INTENT"
+      ]
     }
   ]
 }

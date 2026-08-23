@@ -63,7 +63,7 @@
     "event_identity_and_token_join_required": true,
     "checkpoint_restore_identity_required": true,
     "clone_identity_required": true,
-    "integrity_assessment_sha256": "11371f1f4f9c8e67fc6f83f91ee9eb2f3f3a8e979a6c308fe14043f9b56753ec",
+    "integrity_assessment_sha256": "928d3ba9710cc00a979c3b70638acb757b578e88d5cf65313353e10755f384a0",
     "revalidated_project_version": "0.193.0"
   },
   "forbidden_in_t1": [

@@ -924,6 +924,12 @@ class SubjectVMRuntime:
         objective_item_parent_ids = np.zeros(count, dtype=np.uint64)
         argument_coordinates = np.full((count, width), -1, dtype=np.int16)
         argument_values = np.zeros((count, width), dtype=np.float32)
+        relation_slots = np.full(count, -1, dtype=np.int16)
+        relation_event_ids = np.zeros(count, dtype=np.uint64)
+        relation_source_ids = np.zeros(count, dtype=np.uint64)
+        relation_target_ids = np.zeros(count, dtype=np.uint64)
+        relation_source_subject_ids = np.zeros(count, dtype=np.uint64)
+        relation_target_subject_ids = np.zeros(count, dtype=np.uint64)
         for source_index, row in enumerate(candidate_rows.tolist()):
             destination = row_positions.get(int(row))
             if destination is None:
@@ -949,6 +955,24 @@ class SubjectVMRuntime:
             argument_values[destination] = np.asarray(
                 normalized.argument_values[source_index], dtype=np.float32
             )
+            relation_slots[destination] = np.int16(
+                normalized.relation_reference_slots[source_index]
+            )
+            relation_event_ids[destination] = np.uint64(
+                normalized.relation_reference_event_ids[source_index]
+            )
+            relation_source_ids[destination] = np.uint64(
+                normalized.relation_source_entity_ids[source_index]
+            )
+            relation_target_ids[destination] = np.uint64(
+                normalized.relation_target_entity_ids[source_index]
+            )
+            relation_source_subject_ids[destination] = np.uint64(
+                normalized.relation_source_subject_ids[source_index]
+            )
+            relation_target_subject_ids[destination] = np.uint64(
+                normalized.relation_target_subject_ids[source_index]
+            )
         self.stage_candidate_residuals(
             SubjectVMCandidateResidualBatch(
                 schema=SUBJECT_VM_ACTION_CANDIDATE_SCHEMA,
@@ -964,6 +988,12 @@ class SubjectVMRuntime:
                 argument_coordinates=argument_coordinates,
                 argument_values=argument_values,
                 objective_item_parent_ids=objective_item_parent_ids,
+                relation_reference_slots=relation_slots,
+                relation_reference_event_ids=relation_event_ids,
+                relation_source_entity_ids=relation_source_ids,
+                relation_target_entity_ids=relation_target_ids,
+                relation_source_subject_ids=relation_source_subject_ids,
+                relation_target_subject_ids=relation_target_subject_ids,
             )
         )
 
@@ -2263,6 +2293,24 @@ class SubjectVMRuntime:
                     objective_item_reference_invalid=np.asarray(
                         operation.objective_item_reference_invalid, dtype=bool
                     ),
+                    relation_reference_slots=np.asarray(
+                        operation.relation_reference_slots, dtype=np.int16
+                    ),
+                    relation_reference_event_ids=np.asarray(
+                        operation.relation_reference_event_ids, dtype=np.uint64
+                    ),
+                    relation_source_entity_ids=np.asarray(
+                        operation.relation_source_entity_ids, dtype=np.uint64
+                    ),
+                    relation_target_entity_ids=np.asarray(
+                        operation.relation_target_entity_ids, dtype=np.uint64
+                    ),
+                    relation_source_subject_ids=np.asarray(
+                        operation.relation_source_subject_ids, dtype=np.uint64
+                    ),
+                    relation_target_subject_ids=np.asarray(
+                        operation.relation_target_subject_ids, dtype=np.uint64
+                    ),
                 )
                 self.last_candidate_route_accounting = accounting
                 self.last_emitted_action_candidates = batch
@@ -2715,57 +2763,102 @@ class SubjectVMRuntime:
                 owner_subject_ids=self.storage.owner_subject_id,
                 accounting=self.thought_event_accounting,
             )
-            # Preserve explicit world target provenance as a bounded recall
-            # address.  This is an observer-neutral identity sidecar: it does
-            # not expose target facts, select a future target, or infer a
-            # relation.  The selected event consumer may later ingest the
-            # identity through the working-set owner after exact event-id
-            # lookup.  Stale/incomplete target provenance remains untagged.
+            # Preserve explicit world target and relation provenance as bounded
+            # recall addresses.  These are observer-neutral identity sidecars:
+            # they do not expose target facts, select a future target, or infer
+            # a relation.  The selected event consumer may later ingest them
+            # through the working-set owner after exact event-id lookup.
             target_entity_ids = getattr(batch, "target_entity_ids", None)
             target_subject_ids = getattr(batch, "target_subject_ids", None)
-            if target_entity_ids is not None and target_subject_ids is not None:
-                target_entities = np.asarray(target_entity_ids, dtype=np.uint64)
-                target_subjects = np.asarray(target_subject_ids, dtype=np.uint64)
-                if target_entities.shape != (batch.rows.size,) or target_subjects.shape != (
-                    batch.rows.size,
-                ):
-                    raise ValueError("subject_vm ThoughtEvent target provenance must align")
-                for index in np.flatnonzero(
-                    emitted & (target_entities != 0) & (target_subjects != 0)
-                ).tolist():
+            target_entities = (
+                None
+                if target_entity_ids is None
+                else np.asarray(target_entity_ids, dtype=np.uint64)
+            )
+            target_subjects = (
+                None
+                if target_subject_ids is None
+                else np.asarray(target_subject_ids, dtype=np.uint64)
+            )
+            # Legacy ObjectiveEvent fixtures may expose only one target
+            # provenance field (usually ``target_subject_ids``).  Before the
+            # explicit sidecar contract those incomplete fields were simply
+            # unavailable, so retain that compatibility: do not infer a
+            # target/relation from a partial pair and do not reject the event.
+            # New producers that provide both fields still get strict shape
+            # validation below.
+            if target_entities is None or target_subjects is None:
+                target_entities = None
+                target_subjects = None
+            elif (
+                target_entities.shape != (batch.rows.size,)
+                or target_subjects.shape != (batch.rows.size,)
+            ):
+                raise ValueError("subject_vm ThoughtEvent target provenance must align")
+            relation_fields = (
+                getattr(batch, "relation_reference_slots", None),
+                getattr(batch, "relation_reference_event_ids", None),
+                getattr(batch, "relation_source_entity_ids", None),
+                getattr(batch, "relation_target_entity_ids", None),
+                getattr(batch, "relation_source_subject_ids", None),
+                getattr(batch, "relation_target_subject_ids", None),
+            )
+            explicit_relations = any(value is not None for value in relation_fields)
+            if explicit_relations and any(value is None for value in relation_fields):
+                raise ValueError("subject_vm ThoughtEvent relation provenance fields must be paired")
+            relation_arrays = (
+                tuple(
+                    np.asarray(value)
+                    for value in relation_fields
+                )
+                if explicit_relations
+                else None
+            )
+            for index in np.flatnonzero(emitted).tolist():
+                has_target = (
+                    target_entities is not None
+                    and int(target_entities[index]) != 0
+                    and int(target_subjects[index]) != 0
+                )
+                if has_target:
                     self.thought_event_arena.tag_event_entities(
                         int(batch.rows[index]),
                         int(batch.event_ids[index]),
                         [int(target_entities[index])],
                     )
-                    source_entity = int(batch.entity_ids[index])
-                    target_entity = int(target_entities[index])
-                    if source_entity != target_entity:
-                        # This is an explicit ordinary event source/target
-                        # provenance sidecar.  It does not assign relation
-                        # meaning and is consumed only by the exact-event
-                        # identity route when that route is enabled.
+                explicit_relation = False
+                if relation_arrays is not None:
+                    relation_slot, relation_id, source_id, target_id, source_subject, target_subject = (
+                        array[index] for array in relation_arrays
+                    )
+                    explicit_relation = int(relation_slot) >= 0
+                    if explicit_relation:
                         self.thought_event_arena.tag_event_relations(
                             int(batch.rows[index]),
                             int(batch.event_ids[index]),
-                            relation_event_ids=np.asarray(
-                                [int(batch.event_ids[index])], dtype=np.uint64
-                            ),
-                            relation_event_ticks=np.asarray(
-                                [int(batch.tick)], dtype=np.int64
-                            ),
-                            source_entity_ids=np.asarray(
-                                [source_entity], dtype=np.uint64
-                            ),
-                            target_entity_ids=np.asarray(
-                                [target_entity], dtype=np.uint64
-                            ),
-                            source_subject_ids=np.asarray(
-                                [int(batch.subject_ids[index])], dtype=np.uint64
-                            ),
-                            target_subject_ids=np.asarray(
-                                [int(target_subjects[index])], dtype=np.uint64
-                            ),
+                            relation_event_ids=np.asarray([int(relation_id)], dtype=np.uint64),
+                            relation_event_ticks=np.asarray([int(batch.tick)], dtype=np.int64),
+                            source_entity_ids=np.asarray([int(source_id)], dtype=np.uint64),
+                            target_entity_ids=np.asarray([int(target_id)], dtype=np.uint64),
+                            source_subject_ids=np.asarray([int(source_subject)], dtype=np.uint64),
+                            target_subject_ids=np.asarray([int(target_subject)], dtype=np.uint64),
+                        )
+                # For legacy target-only events, preserve the existing
+                # source/target relation fallback.  An explicit relation
+                # sidecar takes precedence and is never overwritten.
+                if has_target and not explicit_relation:
+                    source_entity = int(batch.entity_ids[index])
+                    target_entity = int(target_entities[index])
+                    if source_entity != target_entity:
+                        self.thought_event_arena.tag_event_relations(
+                            int(batch.rows[index]),
+                            int(batch.event_ids[index]),
+                            relation_event_ids=np.asarray([int(batch.event_ids[index])], dtype=np.uint64),
+                            relation_event_ticks=np.asarray([int(batch.tick)], dtype=np.int64),
+                            source_entity_ids=np.asarray([source_entity], dtype=np.uint64),
+                            target_entity_ids=np.asarray([target_entity], dtype=np.uint64),
+                            source_subject_ids=np.asarray([int(batch.subject_ids[index])], dtype=np.uint64),
+                            target_subject_ids=np.asarray([int(target_subjects[index])], dtype=np.uint64),
                         )
         self._stage_carried_recall_request(batch)
         self._pending_thought_tokens = None

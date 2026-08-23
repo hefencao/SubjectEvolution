@@ -36,8 +36,14 @@ def _decision(*, action: Action, target: int = -1) -> PolicyDecision:
 
 
 def _candidate(
-    *, action: Action, target_id: int, ordinal: int = 2, parent_id: int = 0
+    *,
+    action: Action,
+    target_id: int,
+    ordinal: int = 2,
+    parent_id: int = 0,
+    relation: tuple[int, int, int, int, int, int] | None = None,
 ) -> SubjectVMActionCandidateBatch:
+    relation = relation or (-1, 0, 0, 0, 0, 0)
     return SubjectVMActionCandidateBatch(
         schema=SUBJECT_VM_ACTION_CANDIDATE_SCHEMA,
         rows=np.asarray([0], dtype=np.int32),
@@ -48,6 +54,12 @@ def _candidate(
         cognition_ordinals=np.asarray([ordinal], dtype=np.int32),
         entity_reference_entity_ids=np.asarray([target_id], dtype=np.uint64),
         objective_item_parent_ids=np.asarray([parent_id], dtype=np.uint64),
+        relation_reference_slots=np.asarray([relation[0]], dtype=np.int16),
+        relation_reference_event_ids=np.asarray([relation[1]], dtype=np.uint64),
+        relation_source_entity_ids=np.asarray([relation[2]], dtype=np.uint64),
+        relation_target_entity_ids=np.asarray([relation[3]], dtype=np.uint64),
+        relation_source_subject_ids=np.asarray([relation[4]], dtype=np.uint64),
+        relation_target_subject_ids=np.asarray([relation[5]], dtype=np.uint64),
     )
 
 
@@ -74,6 +86,26 @@ def test_parameterized_candidate_preserves_target_argument_and_ordinal() -> None
     assert int(intents.intent_id[0]) != int(intents.policy_intent_id[0])
 
 
+def test_parameterized_candidate_preserves_relation_identity_and_endpoint_subjects() -> None:
+    intents = build_intents(
+        np.asarray([0], dtype=np.int32),
+        np.asarray([101, 202, 303], dtype=np.uint64),
+        _decision(action=Action.SHARE, target=2),
+        7,
+        parameterized_candidates=_candidate(
+            action=Action.SHARE,
+            target_id=303,
+            relation=(0, 9001, 202, 303, 1202, 1303),
+        ),
+    )
+    assert intents.relation_reference_slots.tolist() == [0]
+    assert intents.relation_reference_event_ids.tolist() == [9001]
+    assert intents.relation_source_entity_ids.tolist() == [202]
+    assert intents.relation_target_entity_ids.tolist() == [303]
+    assert intents.relation_source_subject_ids.tolist() == [1202]
+    assert intents.relation_target_subject_ids.tolist() == [1303]
+
+
 def test_candidate_action_disagreement_does_not_become_hidden_selector() -> None:
     active = np.asarray([0], dtype=np.int32)
     stable_ids = np.asarray([101, 202], dtype=np.uint64)
@@ -89,6 +121,8 @@ def test_candidate_action_disagreement_does_not_become_hidden_selector() -> None
     assert int(policy.action[0]) == int(Action.REST)
     assert int(policy.target_index[0]) == -1
     assert int(policy.candidate_action_id[0]) == int(Action.SHARE)
+    assert policy.relation_reference_slots.tolist() == [-1]
+    assert policy.relation_reference_event_ids.tolist() == [0]
 
 
 def test_stale_stable_target_fails_closed_without_owner_fallback() -> None:
@@ -124,6 +158,7 @@ def test_world_feedback_fallback_preserves_objective_item_parent_provenance() ->
         target_id=303,
         ordinal=4,
         parent_id=0xABC,
+        relation=(0, 9001, 202, 303, 1202, 1303),
     )
     intents = build_intents(
         np.asarray([0], dtype=np.int32),
@@ -167,6 +202,9 @@ def test_world_feedback_fallback_preserves_objective_item_parent_provenance() ->
     staged = runtime.last_staged_candidate_residuals
     assert staged is not None
     assert staged.objective_item_parent_ids.tolist() == [0xABC]
+    assert staged.relation_reference_event_ids.tolist() == [9001]
+    assert staged.relation_source_subject_ids.tolist() == [1202]
+    assert staged.relation_target_subject_ids.tolist() == [1303]
     assert len(runtime.feedback_calls) == 1
     assert runtime.feedback_calls[0]["rows"].tolist() == [0]
     assert runtime.feedback_calls[0]["parent_item_ids"].tolist() == [0xABC]

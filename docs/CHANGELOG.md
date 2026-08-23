@@ -1,5 +1,18 @@
 # Changelog
 
+## v0.241.0 — neutral relation-provenance carrier and legacy compatibility
+
+- 沿既有 `candidate → residual → ActionIntent → ObjectiveSnapshot → ObjectiveEvent` owner
+  传播 explicit relation slot/event/source/target/entity-subject sidecars；它们保持 structural
+  provenance，不进入 neural float、selector、value、Goal 或 world operator。
+- 对 self、partial、stale、dead、remapped、row-drift 与 subject-pair 不一致统一 fail-closed；
+  explicit relation sidecar 优先于 legacy target-only fallback，避免重复或错误覆盖关系记录。
+- 旧事件仅提供半配对 target provenance 时恢复历史等价：将其视为 unavailable 并跳过 target/
+  relation fallback，不把旧 fixture 的 schema 缺失误报为运行时错误。
+- focused relation/candidate/working-set/world-intent regressions 与 T1 integrity pin 已更新；
+  该工程 epoch 不构成 relation inference、candidate comparison、Goal/residual persistence、
+  自然 `X/Y→A→B` 或深链压缩资格。既有窄实现继续作为 default-off fallback/control/对照。
+
 ## v0.230.0 — bounded multi-evidence cognition route
 
 - 修复 R4 只读 helper 与实际 activation 之间的能力断点：新增 default-off

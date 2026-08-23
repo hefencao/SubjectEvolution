@@ -40,6 +40,15 @@ class SubjectVMActionCandidateBatch:
     # continuation candidate.  It is never converted to a neural feature and
     # does not imply that the item is a winner or a semantic Goal.
     objective_item_parent_ids: np.ndarray | None = None
+    # Explicit relation provenance from the graph operation.  These are
+    # structural sidecars only; this route never infers a relation or chooses
+    # an endpoint.
+    relation_reference_slots: np.ndarray | None = None
+    relation_reference_event_ids: np.ndarray | None = None
+    relation_source_entity_ids: np.ndarray | None = None
+    relation_target_entity_ids: np.ndarray | None = None
+    relation_source_subject_ids: np.ndarray | None = None
+    relation_target_subject_ids: np.ndarray | None = None
 
     @property
     def objective_item_reference_ids(self) -> np.ndarray:
@@ -70,6 +79,36 @@ class SubjectVMActionCandidateBatch:
             if self.objective_item_parent_ids is None
             else np.asarray(self.objective_item_parent_ids, dtype=np.uint64)
         )
+        relation_slots = (
+            np.full(count, -1, dtype=np.int16)
+            if self.relation_reference_slots is None
+            else np.asarray(self.relation_reference_slots, dtype=np.int16)
+        )
+        relation_event_ids = (
+            np.zeros(count, dtype=np.uint64)
+            if self.relation_reference_event_ids is None
+            else np.asarray(self.relation_reference_event_ids, dtype=np.uint64)
+        )
+        relation_source_ids = (
+            np.zeros(count, dtype=np.uint64)
+            if self.relation_source_entity_ids is None
+            else np.asarray(self.relation_source_entity_ids, dtype=np.uint64)
+        )
+        relation_target_ids = (
+            np.zeros(count, dtype=np.uint64)
+            if self.relation_target_entity_ids is None
+            else np.asarray(self.relation_target_entity_ids, dtype=np.uint64)
+        )
+        relation_source_subject_ids = (
+            np.zeros(count, dtype=np.uint64)
+            if self.relation_source_subject_ids is None
+            else np.asarray(self.relation_source_subject_ids, dtype=np.uint64)
+        )
+        relation_target_subject_ids = (
+            np.zeros(count, dtype=np.uint64)
+            if self.relation_target_subject_ids is None
+            else np.asarray(self.relation_target_subject_ids, dtype=np.uint64)
+        )
         if self.schema != SUBJECT_VM_ACTION_CANDIDATE_SCHEMA:
             raise ValueError("unsupported subject_vm action candidate schema")
         if rows.ndim != 1 or np.unique(rows).size != count:
@@ -92,6 +131,29 @@ class SubjectVMActionCandidateBatch:
             raise ValueError("action candidate argument values must align with coordinates")
         if objective_item_parent_ids.shape != (count,):
             raise ValueError("action candidate ObjectiveItem parent ids must align")
+        if any(
+            value.shape != (count,)
+            for value in (
+                relation_slots,
+                relation_event_ids,
+                relation_source_ids,
+                relation_target_ids,
+                relation_source_subject_ids,
+                relation_target_subject_ids,
+            )
+        ):
+            raise ValueError("action candidate relation provenance must align")
+        relation_selected = relation_slots >= 0
+        if np.any(relation_slots < -1):
+            raise ValueError("action candidate relation reference slots are invalid")
+        if np.any((relation_event_ids != 0) != relation_selected) or np.any(
+            (relation_source_ids != 0) != relation_selected
+        ) or np.any((relation_target_ids != 0) != relation_selected) or np.any(
+            (relation_source_subject_ids != 0) != relation_selected
+        ) or np.any((relation_target_subject_ids != 0) != relation_selected):
+            raise ValueError("action candidate relation provenance is incomplete")
+        if np.any(relation_selected & (relation_source_ids == relation_target_ids)):
+            raise ValueError("action candidate relation endpoints must differ")
         if np.any(~np.isfinite(argument_values)):
             raise ValueError("action candidate argument values must be finite")
         if np.any(argument_values[args < 0] != 0.0):
@@ -110,6 +172,12 @@ class SubjectVMActionCandidateBatch:
             entity_reference_entity_ids=entity_ids.copy(),
             argument_values=argument_values.copy(),
             objective_item_parent_ids=objective_item_parent_ids.copy(),
+            relation_reference_slots=relation_slots.copy(),
+            relation_reference_event_ids=relation_event_ids.copy(),
+            relation_source_entity_ids=relation_source_ids.copy(),
+            relation_target_entity_ids=relation_target_ids.copy(),
+            relation_source_subject_ids=relation_source_subject_ids.copy(),
+            relation_target_subject_ids=relation_target_subject_ids.copy(),
         )
 
 
@@ -133,6 +201,12 @@ class SubjectVMCandidateResidualBatch:
     # non-zero value means this candidate was emitted by an exact retained
     # ObjectiveItem continuation; it is used only as the next item's parent.
     objective_item_parent_ids: np.ndarray | None = None
+    relation_reference_slots: np.ndarray | None = None
+    relation_reference_event_ids: np.ndarray | None = None
+    relation_source_entity_ids: np.ndarray | None = None
+    relation_target_entity_ids: np.ndarray | None = None
+    relation_source_subject_ids: np.ndarray | None = None
+    relation_target_subject_ids: np.ndarray | None = None
 
     @property
     def objective_item_reference_ids(self) -> np.ndarray:
@@ -173,6 +247,36 @@ class SubjectVMCandidateResidualBatch:
             if self.objective_item_parent_ids is None
             else np.asarray(self.objective_item_parent_ids, dtype=np.uint64)
         )
+        relation_slots = (
+            np.full(count, -1, dtype=np.int16)
+            if self.relation_reference_slots is None
+            else np.asarray(self.relation_reference_slots, dtype=np.int16)
+        )
+        relation_event_ids = (
+            np.zeros(count, dtype=np.uint64)
+            if self.relation_reference_event_ids is None
+            else np.asarray(self.relation_reference_event_ids, dtype=np.uint64)
+        )
+        relation_source_ids = (
+            np.zeros(count, dtype=np.uint64)
+            if self.relation_source_entity_ids is None
+            else np.asarray(self.relation_source_entity_ids, dtype=np.uint64)
+        )
+        relation_target_ids = (
+            np.zeros(count, dtype=np.uint64)
+            if self.relation_target_entity_ids is None
+            else np.asarray(self.relation_target_entity_ids, dtype=np.uint64)
+        )
+        relation_source_subject_ids = (
+            np.zeros(count, dtype=np.uint64)
+            if self.relation_source_subject_ids is None
+            else np.asarray(self.relation_source_subject_ids, dtype=np.uint64)
+        )
+        relation_target_subject_ids = (
+            np.zeros(count, dtype=np.uint64)
+            if self.relation_target_subject_ids is None
+            else np.asarray(self.relation_target_subject_ids, dtype=np.uint64)
+        )
         if entity_ids.shape != (count,):
             raise ValueError("candidate residual entity reference ids must align")
         if argument_coordinates.ndim != 2 or argument_coordinates.shape[0] != count:
@@ -181,6 +285,29 @@ class SubjectVMCandidateResidualBatch:
             raise ValueError("candidate residual argument values must align")
         if objective_item_parent_ids.shape != (count,):
             raise ValueError("candidate residual ObjectiveItem parent ids must align")
+        if any(
+            value.shape != (count,)
+            for value in (
+                relation_slots,
+                relation_event_ids,
+                relation_source_ids,
+                relation_target_ids,
+                relation_source_subject_ids,
+                relation_target_subject_ids,
+            )
+        ):
+            raise ValueError("candidate residual relation provenance must align")
+        relation_selected = relation_slots >= 0
+        if np.any(relation_slots < -1):
+            raise ValueError("candidate residual relation reference slots are invalid")
+        if np.any((relation_event_ids != 0) != relation_selected) or np.any(
+            (relation_source_ids != 0) != relation_selected
+        ) or np.any((relation_target_ids != 0) != relation_selected) or np.any(
+            (relation_source_subject_ids != 0) != relation_selected
+        ) or np.any((relation_target_subject_ids != 0) != relation_selected):
+            raise ValueError("candidate residual relation provenance is incomplete")
+        if np.any(relation_selected & (relation_source_ids == relation_target_ids)):
+            raise ValueError("candidate residual relation endpoints must differ")
         if np.any(~np.isfinite(argument_values)):
             raise ValueError("candidate residual argument values must be finite")
         if np.any(argument_values[argument_coordinates < 0] != 0.0):
@@ -201,6 +328,12 @@ class SubjectVMCandidateResidualBatch:
             argument_coordinates=argument_coordinates.copy(),
             argument_values=argument_values.copy(),
             objective_item_parent_ids=objective_item_parent_ids.copy(),
+            relation_reference_slots=relation_slots.copy(),
+            relation_reference_event_ids=relation_event_ids.copy(),
+            relation_source_entity_ids=relation_source_ids.copy(),
+            relation_target_entity_ids=relation_target_ids.copy(),
+            relation_source_subject_ids=relation_source_subject_ids.copy(),
+            relation_target_subject_ids=relation_target_subject_ids.copy(),
         )
 
     def feedback_values(self) -> np.ndarray:
@@ -218,6 +351,40 @@ class SubjectVMCandidateResidualBatch:
         if not np.all(np.isfinite(values)):
             raise ValueError("candidate residual feedback values must be finite")
         return values.astype(np.float32, copy=False)
+
+
+def project_candidate_relation_sidecars(
+    normalized: Any,
+    candidate_by_row: dict[int, int],
+    intent_by_row: dict[int, int],
+    route: np.ndarray,
+    count: int,
+) -> dict[str, np.ndarray]:
+    """Project relation sidecars from sparse candidate rows to intent rows."""
+
+    fields = (
+        ("relation_reference_slots", np.int16, -1),
+        ("relation_reference_event_ids", np.uint64, 0),
+        ("relation_source_entity_ids", np.uint64, 0),
+        ("relation_target_entity_ids", np.uint64, 0),
+        ("relation_source_subject_ids", np.uint64, 0),
+        ("relation_target_subject_ids", np.uint64, 0),
+    )
+    outputs = {
+        name: np.full(count, fill, dtype=dtype)
+        for name, dtype, fill in fields
+    }
+    sources = tuple(
+        np.asarray(getattr(normalized, name), dtype=dtype)
+        for name, dtype, _ in fields
+    )
+    for row, candidate_index in candidate_by_row.items():
+        intent_index = intent_by_row.get(int(row))
+        if intent_index is None or not bool(route[intent_index]):
+            continue
+        for (name, _dtype, _fill), source in zip(fields, sources):
+            outputs[name][intent_index] = source[candidate_index]
+    return outputs
 
 
 def evaluate_action_candidates(
@@ -260,6 +427,12 @@ def evaluate_action_candidates(
         argument_coordinates=normalized.argument_coordinates.copy(),
         argument_values=normalized.argument_values.copy(),
         objective_item_parent_ids=normalized.objective_item_parent_ids.copy(),
+        relation_reference_slots=normalized.relation_reference_slots.copy(),
+        relation_reference_event_ids=normalized.relation_reference_event_ids.copy(),
+        relation_source_entity_ids=normalized.relation_source_entity_ids.copy(),
+        relation_target_entity_ids=normalized.relation_target_entity_ids.copy(),
+        relation_source_subject_ids=normalized.relation_source_subject_ids.copy(),
+        relation_target_subject_ids=normalized.relation_target_subject_ids.copy(),
     )
 
 
@@ -294,6 +467,12 @@ def derive_action_candidates(
     objective_item_reference_ids: np.ndarray | None = None,
     objective_item_target_entity_ids: np.ndarray | None = None,
     objective_item_reference_invalid: np.ndarray | None = None,
+    relation_reference_slots: np.ndarray | None = None,
+    relation_reference_event_ids: np.ndarray | None = None,
+    relation_source_entity_ids: np.ndarray | None = None,
+    relation_target_entity_ids: np.ndarray | None = None,
+    relation_source_subject_ids: np.ndarray | None = None,
+    relation_target_subject_ids: np.ndarray | None = None,
 ) -> tuple[SubjectVMActionCandidateBatch | None, SubjectVMCandidateRouteAccounting]:
     """Derive one candidate per emitted row from pure token structure.
 
@@ -369,6 +548,61 @@ def derive_action_candidates(
             raise ValueError("candidate route entity reference ids must align")
     else:
         entity_id_values = None
+    relation_slots_values = (
+        np.full(tokens.shape[0], -1, dtype=np.int16)
+        if relation_reference_slots is None
+        else np.asarray(relation_reference_slots, dtype=np.int16)
+    )
+    relation_event_values = (
+        np.zeros(tokens.shape[0], dtype=np.uint64)
+        if relation_reference_event_ids is None
+        else np.asarray(relation_reference_event_ids, dtype=np.uint64)
+    )
+    relation_source_values = (
+        np.zeros(tokens.shape[0], dtype=np.uint64)
+        if relation_source_entity_ids is None
+        else np.asarray(relation_source_entity_ids, dtype=np.uint64)
+    )
+    relation_target_values = (
+        np.zeros(tokens.shape[0], dtype=np.uint64)
+        if relation_target_entity_ids is None
+        else np.asarray(relation_target_entity_ids, dtype=np.uint64)
+    )
+    relation_source_subject_values = (
+        np.zeros(tokens.shape[0], dtype=np.uint64)
+        if relation_source_subject_ids is None
+        else np.asarray(relation_source_subject_ids, dtype=np.uint64)
+    )
+    relation_target_subject_values = (
+        np.zeros(tokens.shape[0], dtype=np.uint64)
+        if relation_target_subject_ids is None
+        else np.asarray(relation_target_subject_ids, dtype=np.uint64)
+    )
+    if any(
+        value.shape != (tokens.shape[0],)
+        for value in (
+            relation_slots_values,
+            relation_event_values,
+            relation_source_values,
+            relation_target_values,
+            relation_source_subject_values,
+            relation_target_subject_values,
+        )
+    ):
+        raise ValueError("candidate route relation provenance must align")
+    relation_selected_values = relation_slots_values >= 0
+    if np.any(relation_slots_values < -1):
+        raise ValueError("candidate route relation reference slots are invalid")
+    if np.any((relation_event_values != 0) != relation_selected_values) or np.any(
+        (relation_source_values != 0) != relation_selected_values
+    ) or np.any((relation_target_values != 0) != relation_selected_values) or np.any(
+        (relation_source_subject_values != 0) != relation_selected_values
+    ) or np.any((relation_target_subject_values != 0) != relation_selected_values):
+        raise ValueError("candidate route relation provenance is incomplete")
+    if np.any(
+        relation_selected_values & (relation_source_values == relation_target_values)
+    ):
+        raise ValueError("candidate route relation endpoints must differ")
     if len(tuple(action_ports)) != SUBJECT_VM_CANDIDATE_ROUTE_ACTION_PORT_COUNT:
         raise ValueError("candidate route requires exactly eight action token ports")
     if len(tuple(argument_ports)) == 0:
@@ -388,6 +622,12 @@ def derive_action_candidates(
     ordinals_out: list[int] = []
     argument_values_out: list[list[float]] = []
     parent_ids_out: list[int] = []
+    relation_slots_out: list[int] = []
+    relation_event_ids_out: list[int] = []
+    relation_source_ids_out: list[int] = []
+    relation_target_ids_out: list[int] = []
+    relation_source_subject_ids_out: list[int] = []
+    relation_target_subject_ids_out: list[int] = []
 
     for index in range(tokens.shape[0]):
         accounting.rows_seen += 1
@@ -438,6 +678,12 @@ def derive_action_candidates(
             else [0.0]
         )
         parent_ids_out.append(parent_id)
+        relation_slots_out.append(int(relation_slots_values[index]))
+        relation_event_ids_out.append(int(relation_event_values[index]))
+        relation_source_ids_out.append(int(relation_source_values[index]))
+        relation_target_ids_out.append(int(relation_target_values[index]))
+        relation_source_subject_ids_out.append(int(relation_source_subject_values[index]))
+        relation_target_subject_ids_out.append(int(relation_target_subject_values[index]))
         if entity_slots_values is not None:
             slots_out.append(int(entity_slots_values[index]))
         else:
@@ -467,6 +713,16 @@ def derive_action_candidates(
         entity_reference_entity_ids=np.asarray(entities_out, dtype=np.uint64),
         argument_values=padded_values,
         objective_item_parent_ids=np.asarray(parent_ids_out, dtype=np.uint64),
+        relation_reference_slots=np.asarray(relation_slots_out, dtype=np.int16),
+        relation_reference_event_ids=np.asarray(relation_event_ids_out, dtype=np.uint64),
+        relation_source_entity_ids=np.asarray(relation_source_ids_out, dtype=np.uint64),
+        relation_target_entity_ids=np.asarray(relation_target_ids_out, dtype=np.uint64),
+        relation_source_subject_ids=np.asarray(
+            relation_source_subject_ids_out, dtype=np.uint64
+        ),
+        relation_target_subject_ids=np.asarray(
+            relation_target_subject_ids_out, dtype=np.uint64
+        ),
     ).normalized()
     return batch, accounting
 

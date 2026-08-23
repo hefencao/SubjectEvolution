@@ -855,6 +855,16 @@
       ],
       "supports": "A fixed role-neutral 16×512 panel can retain ordinary and non-ordinary non-zero-target candidates, exact stable-proposer/residual joins, explicit working-set relation sidecars and lifecycle-marked residual absence. It exposes limited target-address variation (19 folded transitions, 3 with negative residual observer context) without observer feedback or runtime changes.",
       "does_not_support": "Failure-conditioned recovery, relation inference/bridge competence, natural X/Y→A→B, Goal persistence or completion, candidate comparison/ranking/priority, generic request/contest/transfer/reproduction operator, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Residual sign is not value and emission order/cognition_ordinal is not a priority owner. Existing narrow implementations and old panels remain fallback/control/对照."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-R4-CANDIDATE-RELATION-PROVENANCE-CARRIER",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "owner": "Existing R2/R4 relation working-set, candidate/residual, ordinary intent and ObjectiveEvent owners; structural sidecar only, no relation inference or selector",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R4-CANDIDATE-RELATION-PROVENANCE-CARRIER"
+      ],
+      "supports": "Explicit relation slot/event/source-target entity and endpoint-subject provenance remains aligned from graph candidate through residual, ActionIntent, ObjectiveSnapshot and ObjectiveEvent; complete identity pairs are validated and self/partial/stale/dead/remapped/row-drift references fail closed, while legacy half-paired target provenance is treated as unavailable for compatibility",
+      "does_not_support": "Relation inference or meaning, candidate comparison/ranking/priority, persistent Goal/residual ownership, generic request/contest/transfer/reproduction operator, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Existing narrow R3/E2/E3/E4/E5/R5, SHARE/pre-mask and recording-only panels remain fallback/control/对照."
     }
   ]
 }

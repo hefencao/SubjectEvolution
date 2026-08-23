@@ -7,8 +7,10 @@ from types import SimpleNamespace
 import numpy as np
 
 from se.subject_vm import SubjectVMRuntime
+from se.policy import Action
 from se.subject_vm.thought_event import SubjectVMThoughtEventAppendBatch, SubjectVMThoughtEventAccounting
 from se.runtime.subject_vm_activation import ingest_selected_event_tags
+from se.runtime.subject_vm_trace import capture_subject_vm_objective_snapshot
 from tests.test_subject_vm_r4_multi_evidence import _arena, _commit
 from tests.test_subject_vm_thought_event_t1 import _event, _express, _runtime
 
@@ -309,6 +311,106 @@ def test_objective_target_provenance_becomes_recall_identity_sidecar() -> None:
     assert targets[0] == np.uint64(12)
     assert source_subjects[0] == np.uint64(101)
     assert target_subjects[0] == np.uint64(102)
+
+
+def test_explicit_relation_sidecar_wins_over_legacy_target_fallback() -> None:
+    runtime = _runtime(thought_event=True, capacity=2, active=1)
+    _express(runtime)
+    runtime.activate(
+        rows=np.asarray([0], dtype=np.int32),
+        input_values=np.zeros((1, 16), dtype=np.float32),
+        tick=1,
+        output_width=8,
+    )
+    event = replace(
+        _event(runtime, event_id=902, tick=1),
+        target_subject_ids=np.asarray([102], dtype=np.uint64),
+        target_entity_ids=np.asarray([12], dtype=np.uint64),
+        relation_reference_slots=np.asarray([0], dtype=np.int16),
+        relation_reference_event_ids=np.asarray([9001], dtype=np.uint64),
+        relation_source_entity_ids=np.asarray([11], dtype=np.uint64),
+        relation_target_entity_ids=np.asarray([12], dtype=np.uint64),
+        relation_source_subject_ids=np.asarray([101], dtype=np.uint64),
+        relation_target_subject_ids=np.asarray([102], dtype=np.uint64),
+    )
+    runtime.commit_objective_events(event)
+    arena = runtime.thought_event_arena
+    assert arena is not None
+    (
+        relation_ids,
+        relation_ticks,
+        sources,
+        targets,
+        source_subjects,
+        target_subjects,
+    ) = arena.event_relation_provenance(0, 902)
+    assert relation_ids[0] == np.uint64(9001)
+    assert relation_ticks[0] == 1
+    assert sources[0] == np.uint64(11)
+    assert targets[0] == np.uint64(12)
+    assert source_subjects[0] == np.uint64(101)
+    assert target_subjects[0] == np.uint64(102)
+    assert relation_ids[1] == np.uint64(0)
+
+
+def test_candidate_relation_snapshot_fails_closed_for_dead_or_remapped_subject() -> None:
+    def _snapshot(*, alive_target: bool, target_subject: int):
+        entities = SimpleNamespace(
+            alive=np.asarray([True, alive_target, True], dtype=bool),
+            entity_id=np.asarray([11, 12, 13], dtype=np.uint64),
+            primary_subject_id=np.asarray([101, target_subject, 103], dtype=np.uint64),
+            energy=np.ones(3, dtype=np.float32),
+            integrity=np.ones(3, dtype=np.float32),
+            fertility=np.ones(3, dtype=np.float32),
+            x=np.zeros(3, dtype=np.float32),
+            y=np.zeros(3, dtype=np.float32),
+            vx=np.zeros(3, dtype=np.float32),
+            vy=np.zeros(3, dtype=np.float32),
+            information_store=np.zeros(3, dtype=np.float32),
+        )
+        simulation = SimpleNamespace(
+            tick=4,
+            entities=entities,
+            subject_vm=SimpleNamespace(
+                has_pending_thought_tokens=True,
+                has_active_evaluation_windows=False,
+                feedback_ingress_enabled=False,
+                prediction_enabled=False,
+            ),
+        )
+        intents = SimpleNamespace(
+            carrier_index=np.asarray([0], dtype=np.int32),
+            target_index=np.asarray([1], dtype=np.int32),
+            intent_id=np.asarray([77], dtype=np.uint64),
+            action=np.asarray([int(Action.SHARE)], dtype=np.int16),
+            sampled_probability=np.asarray([1.0], dtype=np.float32),
+            target_entity_id=np.asarray([12], dtype=np.uint64),
+            argument_coordinates=None,
+            argument_values=None,
+            relation_reference_slots=np.asarray([0], dtype=np.int16),
+            relation_reference_event_ids=np.asarray([9001], dtype=np.uint64),
+            relation_source_entity_ids=np.asarray([11], dtype=np.uint64),
+            relation_target_entity_ids=np.asarray([12], dtype=np.uint64),
+            relation_source_subject_ids=np.asarray([101], dtype=np.uint64),
+            relation_target_subject_ids=np.asarray([102], dtype=np.uint64),
+        )
+        return capture_subject_vm_objective_snapshot(simulation, intents)
+
+    valid = _snapshot(alive_target=True, target_subject=102)
+    assert valid is not None
+    assert valid.relation_reference_slots.tolist() == [0]
+    assert valid.relation_source_subject_ids.tolist() == [101]
+    assert valid.relation_target_subject_ids.tolist() == [102]
+
+    for alive_target, target_subject in ((False, 102), (True, 999)):
+        invalid = _snapshot(alive_target=alive_target, target_subject=target_subject)
+        assert invalid is not None
+        assert invalid.relation_reference_slots.tolist() == [-1]
+        assert invalid.relation_reference_event_ids.tolist() == [0]
+        assert invalid.relation_source_entity_ids.tolist() == [0]
+        assert invalid.relation_target_entity_ids.tolist() == [0]
+        assert invalid.relation_source_subject_ids.tolist() == [0]
+        assert invalid.relation_target_subject_ids.tolist() == [0]
 
 
 def test_recycled_event_slot_cannot_retain_old_entity_tags() -> None:

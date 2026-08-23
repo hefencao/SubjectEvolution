@@ -34,6 +34,12 @@ class SubjectVMObjectiveSnapshot:
     state: np.ndarray
     argument_coordinates: np.ndarray | None = None
     argument_values: np.ndarray | None = None
+    relation_reference_slots: np.ndarray | None = None
+    relation_reference_event_ids: np.ndarray | None = None
+    relation_source_entity_ids: np.ndarray | None = None
+    relation_target_entity_ids: np.ndarray | None = None
+    relation_source_subject_ids: np.ndarray | None = None
+    relation_target_subject_ids: np.ndarray | None = None
 
 
 def _state(simulation: "Simulation", rows: np.ndarray) -> np.ndarray:
@@ -102,6 +108,112 @@ def capture_subject_vm_objective_snapshot(
             target_subject_ids[valid_rows] = simulation.entities.primary_subject_id[
                 target_rows
             ]
+    relation_reference_slots = getattr(intents, "relation_reference_slots", None)
+    relation_reference_event_ids = getattr(intents, "relation_reference_event_ids", None)
+    relation_source_entity_ids = getattr(intents, "relation_source_entity_ids", None)
+    relation_target_entity_ids = getattr(intents, "relation_target_entity_ids", None)
+    relation_source_subject_ids = getattr(intents, "relation_source_subject_ids", None)
+    relation_target_subject_ids = getattr(intents, "relation_target_subject_ids", None)
+    relation_identity_fields = (
+        relation_reference_slots,
+        relation_reference_event_ids,
+        relation_source_entity_ids,
+        relation_target_entity_ids,
+    )
+    relation_subject_fields = (
+        relation_source_subject_ids,
+        relation_target_subject_ids,
+    )
+    if any(value is not None for value in relation_subject_fields) and not any(
+        value is not None for value in relation_identity_fields
+    ):
+        raise ValueError("intent relation endpoint subjects require relation provenance")
+    if any(value is not None for value in relation_identity_fields):
+        if any(value is None for value in relation_identity_fields):
+            raise ValueError("intent relation provenance fields must be supplied together")
+        if any(value is None for value in relation_subject_fields):
+            raise ValueError("intent relation endpoint subject fields must be supplied together")
+        relation_reference_slots = np.asarray(relation_reference_slots, dtype=np.int16).copy()
+        relation_reference_event_ids = np.asarray(
+            relation_reference_event_ids, dtype=np.uint64
+        ).copy()
+        relation_source_entity_ids = np.asarray(
+            relation_source_entity_ids, dtype=np.uint64
+        ).copy()
+        relation_target_entity_ids = np.asarray(
+            relation_target_entity_ids, dtype=np.uint64
+        ).copy()
+        relation_source_subject_ids = np.asarray(
+            relation_source_subject_ids, dtype=np.uint64
+        ).copy()
+        relation_target_subject_ids = np.asarray(
+            relation_target_subject_ids, dtype=np.uint64
+        ).copy()
+        if any(
+            value.shape != rows.shape
+            for value in (
+                relation_reference_slots,
+                relation_reference_event_ids,
+                relation_source_entity_ids,
+                relation_target_entity_ids,
+                relation_source_subject_ids,
+                relation_target_subject_ids,
+            )
+        ):
+            raise ValueError("intent relation provenance must align with objective rows")
+        relation_selected = relation_reference_slots >= 0
+        if np.any(relation_reference_slots < -1):
+            raise ValueError("intent relation reference slots are invalid")
+        if np.any((relation_reference_event_ids != 0) != relation_selected) or np.any(
+            (relation_source_entity_ids != 0) != relation_selected
+        ) or np.any((relation_target_entity_ids != 0) != relation_selected) or np.any(
+            (relation_source_subject_ids != 0) != relation_selected
+        ) or np.any((relation_target_subject_ids != 0) != relation_selected):
+            raise ValueError("intent relation provenance is incomplete")
+        if np.any(relation_selected & (relation_source_entity_ids == relation_target_entity_ids)):
+            raise ValueError("intent relation endpoints must differ")
+        for index in np.flatnonzero(relation_reference_slots >= 0).tolist():
+            source_matches = np.flatnonzero(
+                simulation.entities.alive
+                & (simulation.entities.entity_id == relation_source_entity_ids[index])
+            )
+            target_matches = np.flatnonzero(
+                simulation.entities.alive
+                & (simulation.entities.entity_id == relation_target_entity_ids[index])
+            )
+            if (
+                relation_reference_event_ids[index] == 0
+                or relation_source_entity_ids[index] == relation_target_entity_ids[index]
+                or source_matches.size != 1
+                or target_matches.size != 1
+                or relation_source_subject_ids[index]
+                != simulation.entities.primary_subject_id[int(source_matches[0])]
+                or relation_target_subject_ids[index]
+                != simulation.entities.primary_subject_id[int(target_matches[0])]
+            ):
+                relation_reference_slots[index] = np.int16(-1)
+                relation_reference_event_ids[index] = np.uint64(0)
+                relation_source_entity_ids[index] = np.uint64(0)
+                relation_target_entity_ids[index] = np.uint64(0)
+                relation_source_subject_ids[index] = np.uint64(0)
+                relation_target_subject_ids[index] = np.uint64(0)
+                continue
+            relation_source_subject_ids[index] = simulation.entities.primary_subject_id[
+                int(source_matches[0])
+            ]
+            relation_target_subject_ids[index] = simulation.entities.primary_subject_id[
+                int(target_matches[0])
+            ]
+            if (
+                relation_source_subject_ids[index] == 0
+                or relation_target_subject_ids[index] == 0
+            ):
+                relation_reference_slots[index] = np.int16(-1)
+                relation_reference_event_ids[index] = np.uint64(0)
+                relation_source_entity_ids[index] = np.uint64(0)
+                relation_target_entity_ids[index] = np.uint64(0)
+                relation_source_subject_ids[index] = np.uint64(0)
+                relation_target_subject_ids[index] = np.uint64(0)
     return SubjectVMObjectiveSnapshot(
         tick=int(simulation.tick),
         rows=rows.copy(),
@@ -127,6 +239,28 @@ def capture_subject_vm_objective_snapshot(
             if getattr(intents, "argument_values", None) is None
             else np.asarray(intents.argument_values, dtype=np.float32).copy()
         ),
+        relation_reference_slots=(
+            None
+            if relation_reference_slots is None
+            else relation_reference_slots
+        ),
+        relation_reference_event_ids=(
+            None
+            if relation_reference_event_ids is None
+            else relation_reference_event_ids
+        ),
+        relation_source_entity_ids=(
+            None
+            if relation_source_entity_ids is None
+            else relation_source_entity_ids
+        ),
+        relation_target_entity_ids=(
+            None
+            if relation_target_entity_ids is None
+            else relation_target_entity_ids
+        ),
+        relation_source_subject_ids=relation_source_subject_ids,
+        relation_target_subject_ids=relation_target_subject_ids,
     )
 
 
@@ -176,6 +310,12 @@ def commit_subject_vm_objective_events(
         resolution_energy_cost=np.asarray(resolutions.energy_cost, dtype=np.float32).copy(),
         argument_coordinates=snapshot.argument_coordinates,
         argument_values=snapshot.argument_values,
+        relation_reference_slots=snapshot.relation_reference_slots,
+        relation_reference_event_ids=snapshot.relation_reference_event_ids,
+        relation_source_entity_ids=snapshot.relation_source_entity_ids,
+        relation_target_entity_ids=snapshot.relation_target_entity_ids,
+        relation_source_subject_ids=snapshot.relation_source_subject_ids,
+        relation_target_subject_ids=snapshot.relation_target_subject_ids,
     )
     feedback_batch = None
     if simulation.subject_vm_feedback_correspondence_ablation_enabled:

@@ -3100,6 +3100,38 @@
       "result_root": "/tmp/se-xyab-natural-panel-live.CJ1uMa",
       "aggregate_sha256": "8f0ddbe616d2e357c1b9bf4b741f72f393ab3de10d5cd79b85710b44b28abd7b",
       "claim_boundary": "Recording-only exposure and provenance/lifecycle evidence: limited target-address variation is not failure recovery, natural X/Y→A→B, Goal persistence, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operator, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Residual sign is not value; emission order/cognition_ordinal is causal order, not a priority owner. Existing narrow implementations and old panels remain fallback/control/对照."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-R4-CANDIDATE-RELATION-PROVENANCE-CARRIER",
+      "experiment_id": "SUBJECT-NN-WORLD-INTENT",
+      "class": "IMPLEMENTATION_TEST",
+      "status": "SUPPORTED_DEFAULT_OFF_FULL_VALIDATED",
+      "summary": "v0.241.0 adds a neutral explicit relation-provenance carrier across candidate, residual, ActionIntent, ObjectiveSnapshot and ObjectiveEvent owners. Focused regressions cover exact row alignment, complete endpoint entity/subject pairs, self/partial/stale/dead/remapped references, legacy half-paired target provenance, and T1 integrity pin refresh; the sidecar is structural only, does not enter neural floats or feed a selector/operator, and no natural-trajectory or relation-bridge capability qualification is made.",
+      "artifacts": [
+        "src/se/intents.py",
+        "src/se/runtime/sim.py",
+        "src/se/runtime/subject_vm_trace.py",
+        "src/se/subject_vm/action_candidate.py",
+        "src/se/subject_vm/entity_relation_working_set.py",
+        "src/se/subject_vm/recall_request.py",
+        "src/se/subject_vm/runtime.py",
+        "src/se/subject_vm/trace.py",
+        "tests/test_subject_vm_action_candidate_r3.py",
+        "tests/test_subject_vm_entity_relation_working_set.py",
+        "tests/test_subject_vm_r4_subslice2.py",
+        "tests/test_subject_vm_thought_event_t1.py",
+        "tests/test_subject_vm_thought_event_t1_integrity.py",
+        "tests/test_subject_vm_world_intent_owner.py",
+        "tests/test_subject_vm_objective_item_trajectory_panel.py",
+        "tests/test_subject_vm_r4_multi_evidence.py",
+        "protocols/decisions/subject_vm_thought_event_t1_v1.json",
+        "docs/迭代/v0.240_实体X_Y_A_B中性轨迹实验治理.md",
+        "docs/迭代/v0.241_实体关系provenance载体治理.md",
+        "docs/SCIENTIFIC_ISSUES.md",
+        "docs/PROJECT_STATUS.md"
+      ],
+      "result": "Focused SubjectVM provenance, working-set, R4, action-candidate, world-intent and T1 integrity tests pass (52 tests); the impact-required bounded core FULL passes all 266 core files in 58/58 batches (source fingerprint ab923077dfa7...). Complete new sidecars remain exact/paired and fail closed on invalid identity/lifecycle cases; selected-consumer relation rebinds are counted as drops, explicit relations take precedence over legacy target-only fallback, and old half-paired fixtures remain unavailable rather than failing schema compatibility.",
+      "claim_boundary": "Default-off structural provenance/identity-integrity component only: no relation inference or meaning, Goal/residual owner, candidate comparison/ranking/priority, generic request/contest/transfer/reproduction operator, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology claim. Existing narrow R3/E2/E3/E4/E5/R5, SHARE/pre-mask, ObjectiveItem and recording-only panels remain fallback/control/对照."
     }
   ]
 }

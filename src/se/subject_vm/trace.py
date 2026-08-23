@@ -126,6 +126,15 @@ class SubjectVMObjectiveEventBatch:
     # reward, Goal or correct-target labels.
     argument_coordinates: np.ndarray | None = None
     argument_values: np.ndarray | None = None
+    # Optional explicit relation provenance transported with a graph
+    # candidate.  Relation identity/endpoints are sidecars for exact
+    # provenance only; they are not graph features, selectors or semantics.
+    relation_reference_slots: np.ndarray | None = None
+    relation_reference_event_ids: np.ndarray | None = None
+    relation_source_entity_ids: np.ndarray | None = None
+    relation_target_entity_ids: np.ndarray | None = None
+    relation_source_subject_ids: np.ndarray | None = None
+    relation_target_subject_ids: np.ndarray | None = None
 
 
 @dataclass(frozen=True)
@@ -899,6 +908,50 @@ class SubjectVMTraceStorage:
                     raise ValueError("subject_vm padded argument values must be zero")
         elif batch.argument_values is not None:
             raise ValueError("subject_vm argument values require coordinates")
+        relation_values = (
+            batch.relation_reference_slots,
+            batch.relation_reference_event_ids,
+            batch.relation_source_entity_ids,
+            batch.relation_target_entity_ids,
+            batch.relation_source_subject_ids,
+            batch.relation_target_subject_ids,
+        )
+        if any(value is not None for value in relation_values):
+            if any(value is None for value in relation_values):
+                raise ValueError("subject_vm relation provenance fields must be supplied together")
+            relation_slots = np.asarray(batch.relation_reference_slots, dtype=np.int16)
+            relation_ids = np.asarray(batch.relation_reference_event_ids, dtype=np.uint64)
+            relation_sources = np.asarray(batch.relation_source_entity_ids, dtype=np.uint64)
+            relation_targets = np.asarray(batch.relation_target_entity_ids, dtype=np.uint64)
+            relation_source_subjects = np.asarray(
+                batch.relation_source_subject_ids, dtype=np.uint64
+            )
+            relation_target_subjects = np.asarray(
+                batch.relation_target_subject_ids, dtype=np.uint64
+            )
+            if any(
+                value.shape != (count,)
+                for value in (
+                    relation_slots,
+                    relation_ids,
+                    relation_sources,
+                    relation_targets,
+                    relation_source_subjects,
+                    relation_target_subjects,
+                )
+            ):
+                raise ValueError("subject_vm relation provenance must align with rows")
+            relation_selected = relation_slots >= 0
+            if np.any(relation_slots < -1):
+                raise ValueError("subject_vm relation reference slots are invalid")
+            if np.any((relation_ids != 0) != relation_selected) or np.any(
+                (relation_sources != 0) != relation_selected
+            ) or np.any((relation_targets != 0) != relation_selected) or np.any(
+                (relation_source_subjects != 0) != relation_selected
+            ) or np.any((relation_target_subjects != 0) != relation_selected):
+                raise ValueError("subject_vm relation provenance is incomplete")
+            if np.any(relation_selected & (relation_sources == relation_targets)):
+                raise ValueError("subject_vm relation endpoints must differ")
         return count
 
     def _association_address_tokens(

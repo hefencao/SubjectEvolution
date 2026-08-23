@@ -153,7 +153,7 @@ from .subject_vm_activation import (
 from .subject_vm_trace import capture_subject_vm_objective_snapshot, commit_subject_vm_objective_events
 from ..subject_vm.action_candidate import (
     SUBJECT_VM_ACTION_CANDIDATE_SCHEMA,
-    SubjectVMCandidateResidualBatch,
+    SubjectVMCandidateResidualBatch, project_candidate_relation_sidecars,
 )
 from ..subject_vm.config import (
     subject_vm_candidate_residual_ingress_enabled,
@@ -723,6 +723,7 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
         objective_item_parent_ids = np.zeros(intent_rows.size, dtype=np.uint64)
         argument_coordinates = np.full((intent_rows.size, max_args), -1, dtype=np.int16)
         argument_values = np.zeros((intent_rows.size, max_args), dtype=np.float32)
+        relation_sidecars = project_candidate_relation_sidecars(normalized, candidate_by_row, intent_by_row, route, intent_rows.size)
         for row, candidate_index in candidate_by_row.items():
             intent_index = intent_by_row.get(int(row))
             if intent_index is None or not bool(route[intent_index]):
@@ -772,6 +773,7 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
             argument_coordinates=argument_coordinates.copy(),
             argument_values=argument_values.copy(),
             objective_item_parent_ids=objective_item_parent_ids,
+            **relation_sidecars,
         ).normalized()
         runtime.stage_candidate_residuals(residual_batch)
     @property

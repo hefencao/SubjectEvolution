@@ -99,6 +99,93 @@ def test_pre_mask_evaluation_returns_objective_residuals_without_ranking() -> No
         )
 
 
+def test_candidate_and_residual_preserve_explicit_relation_provenance() -> None:
+    candidate = SubjectVMActionCandidateBatch(
+        schema=SUBJECT_VM_ACTION_CANDIDATE_SCHEMA,
+        rows=np.asarray([3], dtype=np.int32),
+        action_ids=np.asarray([2], dtype=np.int16),
+        entity_reference_slots=np.asarray([1], dtype=np.int16),
+        entity_reference_entity_ids=np.asarray([202], dtype=np.uint64),
+        argument_coordinates=np.asarray([[-1]], dtype=np.int16),
+        cognition_ordinals=np.asarray([4], dtype=np.int32),
+        relation_reference_slots=np.asarray([0], dtype=np.int16),
+        relation_reference_event_ids=np.asarray([9001], dtype=np.uint64),
+        relation_source_entity_ids=np.asarray([101], dtype=np.uint64),
+        relation_target_entity_ids=np.asarray([202], dtype=np.uint64),
+        relation_source_subject_ids=np.asarray([11], dtype=np.uint64),
+        relation_target_subject_ids=np.asarray([22], dtype=np.uint64),
+    ).normalized()
+
+    residual = evaluate_action_candidates(candidate, supply=[0.25], demand=[0.5])
+    assert residual.relation_reference_slots.tolist() == [0]
+    assert residual.relation_reference_event_ids.tolist() == [9001]
+    assert residual.relation_source_entity_ids.tolist() == [101]
+    assert residual.relation_target_entity_ids.tolist() == [202]
+    assert residual.relation_source_subject_ids.tolist() == [11]
+    assert residual.relation_target_subject_ids.tolist() == [22]
+
+
+def test_relation_provenance_rejects_partial_or_self_endpoints() -> None:
+    base = dict(
+        schema=SUBJECT_VM_ACTION_CANDIDATE_SCHEMA,
+        rows=np.asarray([0], dtype=np.int32),
+        action_ids=np.asarray([1], dtype=np.int16),
+        entity_reference_slots=np.asarray([-1], dtype=np.int16),
+        argument_coordinates=np.asarray([[-1]], dtype=np.int16),
+        cognition_ordinals=np.asarray([1], dtype=np.int32),
+        relation_reference_slots=np.asarray([0], dtype=np.int16),
+        relation_reference_event_ids=np.asarray([9001], dtype=np.uint64),
+        relation_source_entity_ids=np.asarray([101], dtype=np.uint64),
+        relation_target_entity_ids=np.asarray([101], dtype=np.uint64),
+        relation_source_subject_ids=np.asarray([11], dtype=np.uint64),
+        relation_target_subject_ids=np.asarray([11], dtype=np.uint64),
+    )
+    with pytest.raises(ValueError, match="endpoints must differ"):
+        SubjectVMActionCandidateBatch(**base).normalized()
+    base["relation_target_entity_ids"] = np.asarray([0], dtype=np.uint64)
+    with pytest.raises(ValueError, match="incomplete"):
+        SubjectVMActionCandidateBatch(**base).normalized()
+    base["relation_target_entity_ids"] = np.asarray([101], dtype=np.uint64)
+    base["relation_source_subject_ids"] = np.asarray([0], dtype=np.uint64)
+    base["relation_target_subject_ids"] = np.asarray([11], dtype=np.uint64)
+    with pytest.raises(ValueError, match="incomplete"):
+        SubjectVMActionCandidateBatch(**base).normalized()
+
+
+def test_row_expanded_residual_staging_keeps_relation_sidecar_on_real_row() -> None:
+    runtime = _runtime(enabled=True)
+    residual = SubjectVMCandidateResidualBatch(
+        schema=SUBJECT_VM_ACTION_CANDIDATE_SCHEMA,
+        rows=np.asarray([3], dtype=np.int32),
+        present=np.asarray([True], dtype=bool),
+        feasible=np.asarray([False], dtype=bool),
+        residuals=np.asarray([-0.25], dtype=np.float32),
+        identity_bound=np.asarray([True], dtype=bool),
+        action_ids=np.asarray([2], dtype=np.int16),
+        entity_reference_slots=np.asarray([1], dtype=np.int16),
+        entity_reference_entity_ids=np.asarray([202], dtype=np.uint64),
+        cognition_ordinals=np.asarray([4], dtype=np.int32),
+        argument_coordinates=np.asarray([[-1]], dtype=np.int16),
+        argument_values=np.asarray([[0.0]], dtype=np.float32),
+        relation_reference_slots=np.asarray([0], dtype=np.int16),
+        relation_reference_event_ids=np.asarray([9001], dtype=np.uint64),
+        relation_source_entity_ids=np.asarray([101], dtype=np.uint64),
+        relation_target_entity_ids=np.asarray([202], dtype=np.uint64),
+        relation_source_subject_ids=np.asarray([11], dtype=np.uint64),
+        relation_target_subject_ids=np.asarray([22], dtype=np.uint64),
+    )
+    runtime.stage_candidate_residuals_for_rows(
+        np.asarray([0, 3], dtype=np.int32), residual
+    )
+    staged = runtime.last_staged_candidate_residuals
+    assert staged is not None
+    assert staged.rows.tolist() == [0, 3]
+    assert staged.relation_reference_slots.tolist() == [-1, 0]
+    assert staged.relation_reference_event_ids.tolist() == [0, 9001]
+    assert staged.relation_source_subject_ids.tolist() == [0, 11]
+    assert staged.relation_target_subject_ids.tolist() == [0, 22]
+
+
 def test_feedback_width_gating() -> None:
     disabled = _config_with_ingress()
     assert not subject_vm_candidate_residual_ingress_enabled(disabled.feedback_ingress)

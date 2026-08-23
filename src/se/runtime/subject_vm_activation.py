@@ -1039,15 +1039,21 @@ def ingest_selected_event_tags(
                         world_subject_ids=world_subject_ids,
                         tick=int(tick),
                     )
-                owner.record_relation_references(
-                    rows=np.asarray([row], dtype=np.int32),
-                    event_ids=np.asarray([relation_id], dtype=np.uint64),
-                    event_ticks=np.asarray([relation_tick], dtype=np.int64),
-                    source_entity_ids=np.asarray([source_id], dtype=np.uint64),
-                    target_entity_ids=np.asarray([target_id], dtype=np.uint64),
-                    present=np.asarray([True], dtype=bool),
-                    tick=int(tick),
-                )
+                try:
+                    owner.record_relation_references(
+                        rows=np.asarray([row], dtype=np.int32),
+                        event_ids=np.asarray([relation_id], dtype=np.uint64),
+                        event_ticks=np.asarray([relation_tick], dtype=np.int64),
+                        source_entity_ids=np.asarray([source_id], dtype=np.uint64),
+                        target_entity_ids=np.asarray([target_id], dtype=np.uint64),
+                        present=np.asarray([True], dtype=bool),
+                        tick=int(tick),
+                    )
+                except ValueError as error:
+                    if "cannot be rebound" not in str(error):
+                        raise
+                    owner.accounting.relation_drops += 1
+                    continue
                 written += 1
     return written
 
