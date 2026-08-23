@@ -127,6 +127,13 @@ class SubjectVMCognitionOperationBatch:
     relation_reference_event_ids: np.ndarray | None = None
     relation_source_entity_ids: np.ndarray | None = None
     relation_target_entity_ids: np.ndarray | None = None
+    # An optional ObjectiveItem structural address.  The graph can emit one
+    # configured item-reference port; the bounded owner resolves it to an
+    # owner-issued identity and target sidecar after graph execution.
+    objective_item_reference_slots: np.ndarray | None = None
+    objective_item_reference_ids: np.ndarray | None = None
+    objective_item_target_entity_ids: np.ndarray | None = None
+    objective_item_target_subject_ids: np.ndarray | None = None
 
     def normalized(
         self,
@@ -201,6 +208,26 @@ class SubjectVMCognitionOperationBatch:
             if self.relation_target_entity_ids is None
             else np.asarray(self.relation_target_entity_ids, dtype=np.uint64)
         )
+        objective_item_slots = (
+            np.full(int(row_count), -1, dtype=np.int16)
+            if self.objective_item_reference_slots is None
+            else np.asarray(self.objective_item_reference_slots, dtype=np.int16)
+        )
+        objective_item_ids = (
+            np.zeros(int(row_count), dtype=np.uint64)
+            if self.objective_item_reference_ids is None
+            else np.asarray(self.objective_item_reference_ids, dtype=np.uint64)
+        )
+        objective_item_target_ids = (
+            np.zeros(int(row_count), dtype=np.uint64)
+            if self.objective_item_target_entity_ids is None
+            else np.asarray(self.objective_item_target_entity_ids, dtype=np.uint64)
+        )
+        objective_item_target_subjects = (
+            np.zeros(int(row_count), dtype=np.uint64)
+            if self.objective_item_target_subject_ids is None
+            else np.asarray(self.objective_item_target_subject_ids, dtype=np.uint64)
+        )
         structural_vectors = (
             entity_slots,
             entity_ids,
@@ -209,6 +236,10 @@ class SubjectVMCognitionOperationBatch:
             relation_event_ids,
             relation_source_ids,
             relation_target_ids,
+            objective_item_slots,
+            objective_item_ids,
+            objective_item_target_ids,
+            objective_item_target_subjects,
         )
         if any(value.shape != expected_rows for value in structural_vectors):
             raise ValueError(
@@ -238,7 +269,22 @@ class SubjectVMCognitionOperationBatch:
             raise ValueError(
                 "subject_vm cognition operation relation endpoints must differ"
             )
-        if np.any(~emitted & (entity_selected | relation_selected)):
+        objective_item_selected = objective_item_slots >= 0
+        if np.any(objective_item_slots < -1):
+            raise ValueError("subject_vm cognition operation ObjectiveItem slot is invalid")
+        if np.any((objective_item_ids != 0) != objective_item_selected):
+            raise ValueError(
+                "subject_vm cognition operation ObjectiveItem reference is incomplete"
+            )
+        if np.any((objective_item_target_ids != 0) != (objective_item_target_subjects != 0)):
+            raise ValueError(
+                "subject_vm cognition operation ObjectiveItem target is incomplete"
+            )
+        if np.any(~objective_item_selected & (objective_item_target_ids != 0)):
+            raise ValueError(
+                "unbound cognition operation ObjectiveItem cannot carry a target sidecar"
+            )
+        if np.any(~emitted & (entity_selected | relation_selected | objective_item_selected)):
             raise ValueError(
                 "silent cognition operation cannot carry structural references"
             )
@@ -258,6 +304,10 @@ class SubjectVMCognitionOperationBatch:
             relation_reference_event_ids=relation_event_ids.copy(),
             relation_source_entity_ids=relation_source_ids.copy(),
             relation_target_entity_ids=relation_target_ids.copy(),
+            objective_item_reference_slots=objective_item_slots.copy(),
+            objective_item_reference_ids=objective_item_ids.copy(),
+            objective_item_target_entity_ids=objective_item_target_ids.copy(),
+            objective_item_target_subject_ids=objective_item_target_subjects.copy(),
         )
 
     def as_recall_request(self) -> SubjectVMThoughtEventRecallRequest:

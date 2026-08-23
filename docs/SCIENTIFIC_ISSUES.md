@@ -120,7 +120,7 @@ Stop-first 依据 `route` mechanism admission（world-intent/R4/R5 evidence）�
 ### 2.8 `v0.232.0` 最新提交后：ObjectiveItem / Goal-residual / 候选推进治理
 
 v0.232.0 只修复 ThoughtEvent parent/child 生命周期，不能替代内容层 owner。本轮按优先级保留以下开放问题：P0——多个 candidate 与持久 fact/residual 是否能在同一 bounded address 面按 emission order 共存，以及下一 ordered operation 能否用 exact item/target sidecar 继续推进而不由 adapter 选 winner；P1——item 的容量、过期、row compaction、dead/remap、checkpoint/clone 是否 deterministic 且 fail-closed；P1——residual 必须继续是 Objective-Fact，窄 SHARE/R3/R5 只作 fallback/control；P2——`X/Y→A→B` 只作自然 observer 锚点，不作生成或资格硬门。
-治理动作：复用 R2 working-set owner 增加 default-off、bounded、neutral ObjectiveItem；stable item/target/parent/Action/argument/ordinal 留在 structural sidecar，graph 只读 `presence/feasible/signed residual/age`，容量按 oldest emission order，禁止第二 memory、GoalNetwork、比较/priority/selector/solver/semantic stop。设计源为 `docs/迭代/v0.233_实体ObjectiveItem与候选推进治理.md`，机器状态为 `SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION`；旧 one-latest result、R3/E2/E3/E4/E5/R5、v0.224 与 recording-only panel 保留为对照。
+治理动作：复用 R2 working-set owner 增加 default-off、bounded、neutral ObjectiveItem；stable item/target/parent/Action/argument/ordinal 留在 structural sidecar，graph 只读 `presence/feasible/signed residual/age`，容量按 oldest emission order；v0.234 已补 configured exact item-reference sidecar binding，但 ordinary candidate continuation consumer 仍开放。禁止第二 memory、GoalNetwork、比较/priority/selector/solver/semantic stop。设计源为 `docs/迭代/v0.233_实体ObjectiveItem与候选推进治理.md`，机器状态为 `SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION`；旧 one-latest result、R3/E2/E3/E4/E5/R5、v0.224 与 recording-only panel 保留为对照。
 ## 3. X/Y→A→B 当前识别问题
 
 以下链是用于识别能力边界的观察锚点（若自然出现），不是要求网络预先生成的固定步骤：

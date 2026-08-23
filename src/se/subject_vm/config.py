@@ -240,6 +240,7 @@ class SubjectVMActivationConfig:
     objective_item_capacity: int = 0
     entity_reference_token_ports: tuple[int, ...] = ()
     relation_reference_token_ports: tuple[int, ...] = ()
+    objective_item_reference_token_ports: tuple[int, ...] = ()
     candidate_action_token_ports: tuple[int, ...] = ()
     candidate_argument_token_ports: tuple[int, ...] = ()
     # Evaluate graph-emitted candidates against the ordinary world facts
@@ -1219,6 +1220,7 @@ def _load_activation_config(raw: Any) -> SubjectVMActivationConfig:
         "objective_item_capacity",
         "entity_reference_token_ports",
         "relation_reference_token_ports",
+        "objective_item_reference_token_ports",
         "candidate_action_token_ports",
         "candidate_argument_token_ports",
         "pre_mask_candidate_evaluation_enabled",
@@ -1247,6 +1249,9 @@ def _load_activation_config(raw: Any) -> SubjectVMActivationConfig:
         ),
         relation_reference_token_ports=tuple(
             int(value) for value in raw.get("relation_reference_token_ports", ())
+        ),
+        objective_item_reference_token_ports=tuple(
+            int(value) for value in raw.get("objective_item_reference_token_ports", ())
         ),
         candidate_action_token_ports=tuple(
             int(value) for value in raw.get("candidate_action_token_ports", ())
@@ -2803,6 +2808,7 @@ def _validate_activation(cfg: SubjectVMActivationConfig) -> None:
             or int(cfg.objective_item_capacity) != 0
             or tuple(cfg.entity_reference_token_ports)
             or tuple(cfg.relation_reference_token_ports)
+            or tuple(cfg.objective_item_reference_token_ports)
         ):
             raise ValueError(
                 "legacy subject_vm input ports require disabled entity/relation references"
@@ -2822,6 +2828,16 @@ def _validate_activation(cfg: SubjectVMActivationConfig) -> None:
         raise ValueError("objective item capacity must be in [1, 32] when enabled")
     if not subject_vm_objective_item_input_enabled(cfg) and int(cfg.objective_item_capacity) != 0:
         raise ValueError("objective item capacity requires the objective-item input schema")
+    if not subject_vm_objective_item_input_enabled(cfg) and tuple(
+        cfg.objective_item_reference_token_ports
+    ):
+        raise ValueError("objective item reference ports require the objective-item input schema")
+    if subject_vm_objective_item_input_enabled(cfg) and tuple(
+        cfg.objective_item_reference_token_ports
+    ) and len(tuple(cfg.objective_item_reference_token_ports)) != int(
+        cfg.objective_item_capacity
+    ):
+        raise ValueError("objective item reference ports must match item capacity")
     if len(tuple(cfg.entity_reference_token_ports)) != int(
         cfg.entity_reference_capacity
     ):
@@ -2846,7 +2862,10 @@ def _validate_entity_relation_working_set(cfg: SubjectVMConfig) -> None:
     relation_ports = tuple(
         int(value) for value in activation.relation_reference_token_ports
     )
-    all_ports = entity_ports + relation_ports
+    item_ports = tuple(
+        int(value) for value in activation.objective_item_reference_token_ports
+    )
+    all_ports = entity_ports + relation_ports + item_ports
     if len(set(all_ports)) != len(all_ports):
         raise ValueError("entity/relation reference token ports must be disjoint")
     if any(value < 0 or value >= int(cfg.trace.token_width) for value in all_ports):
@@ -3743,6 +3762,7 @@ def _disabled_activation_payload(value: Any) -> bool:
         and int(value.get("objective_item_capacity", 0)) == 0
         and tuple(value.get("entity_reference_token_ports", ())) == ()
         and tuple(value.get("relation_reference_token_ports", ())) == ()
+        and tuple(value.get("objective_item_reference_token_ports", ())) == ()
         and not bool(value.get("pre_mask_candidate_evaluation_enabled", False))
     )
 
@@ -4350,6 +4370,8 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
             == ()
             and tuple(activation_section.get("relation_reference_token_ports", ()))
             == ()
+            and tuple(activation_section.get("objective_item_reference_token_ports", ()))
+            == ()
         ):
             activation_section.pop("entity_reference_capacity", None)
             activation_section.pop("relation_reference_capacity", None)
@@ -4357,6 +4379,7 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
             activation_section.pop("objective_item_capacity", None)
             activation_section.pop("entity_reference_token_ports", None)
             activation_section.pop("relation_reference_token_ports", None)
+            activation_section.pop("objective_item_reference_token_ports", None)
             activation_section.pop("candidate_action_token_ports", None)
             activation_section.pop("candidate_argument_token_ports", None)
             if not activation_section.get("pre_mask_candidate_evaluation_enabled", False):

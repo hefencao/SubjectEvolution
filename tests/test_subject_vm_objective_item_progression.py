@@ -6,11 +6,14 @@ import numpy as np
 import pytest
 
 from se.subject_vm import (
+    SUBJECT_VM_COGNITION_OPERATION_SCHEMA,
     SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA,
     SUBJECT_VM_OBJECTIVE_ITEM_ARGUMENT_WIDTH,
     SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH,
+    SubjectVMCognitionOperationBatch,
     SubjectVMEntityRelationWorkingSetOwner,
     SubjectVMRuntime,
+    bind_operation_references,
     build_objective_input_ports,
     subject_vm_input_port_names,
     subject_vm_input_port_width,
@@ -159,6 +162,71 @@ def test_objective_item_eviction_is_oldest_emission_order_and_parent_is_fail_clo
     _emit(owner, parent_id=999999, ordinal=4)
     assert owner.accounting.objective_item_parent_drops >= 1
     assert int(np.count_nonzero(owner.view(ROWS, tick=1).objective_item_valid)) == 2
+
+
+def test_ordered_operation_can_address_exact_objective_item_sidecar() -> None:
+    owner = _owner(capacity=3)
+    _emit(owner, target=201, target_subject=1201, ordinal=1)
+    _emit(owner, target=301, target_subject=1301, ordinal=2)
+    view = owner.view(ROWS, tick=1).normalized()
+    item_id = int(view.objective_item_identity[0, 1])
+
+    base = _r2_config()
+    activation = replace(
+        base.activation,
+        input_port_schema=SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA,
+        objective_item_capacity=3,
+        objective_item_reference_token_ports=(4, 5, 6),
+    )
+    validate_subject_vm_config(replace(base, activation=activation))
+    operation_tokens = np.zeros((1, 8), dtype=np.float32)
+    operation_tokens[0, 5] = 1.0
+    query_mask = np.zeros_like(operation_tokens, dtype=bool)
+    query_mask[0, 7] = True
+    operation = SubjectVMCognitionOperationBatch(
+        schema=SUBJECT_VM_COGNITION_OPERATION_SCHEMA,
+        operation_source="neutral-item-address-test",
+        tick=1,
+        rows=ROWS,
+        cognition_ordinals=np.asarray([2], dtype=np.uint8),
+        emitted=np.asarray([True], dtype=bool),
+        operation_tokens=operation_tokens,
+        query_coordinate_mask=query_mask,
+    )
+    bound = bind_operation_references(operation, view, activation_cfg=activation)
+    assert bound.objective_item_reference_slots.tolist() == [1]
+    assert bound.objective_item_reference_ids.tolist() == [item_id]
+    assert bound.objective_item_target_entity_ids.tolist() == [301]
+    assert bound.objective_item_target_subject_ids.tolist() == [1301]
+    assert not hasattr(bound.as_recall_request(), "objective_item_reference_ids")
+
+    ambiguous_tokens = operation_tokens.copy()
+    ambiguous_tokens[0, 4] = 1.0
+    ambiguous = bind_operation_references(
+        replace(operation, operation_tokens=ambiguous_tokens),
+        view,
+        activation_cfg=activation,
+    )
+    assert ambiguous.objective_item_reference_slots.tolist() == [-1]
+    assert ambiguous.objective_item_reference_ids.tolist() == [0]
+
+    owner.refresh_observations(
+        rows=ROWS,
+        owner_entity_ids=ENTITY_IDS[:1],
+        owner_subject_ids=SUBJECT_IDS[:1],
+        owner_energy_ratio=np.asarray([0.2], dtype=np.float32),
+        observed_entity_ids=np.zeros((1, 1), dtype=np.uint64),
+        observed_energy_ratio=np.zeros((1, 1), dtype=np.float32),
+        observed_mask=np.zeros((1, 1), dtype=bool),
+        alive=ALIVE,
+        world_entity_ids=ENTITY_IDS,
+        world_subject_ids=SUBJECT_IDS,
+        tick=6,
+    )
+    expired = owner.view(ROWS, tick=6).normalized()
+    stale = bind_operation_references(operation, expired, activation_cfg=activation)
+    assert stale.objective_item_reference_slots.tolist() == [-1]
+    assert stale.objective_item_reference_ids.tolist() == [0]
 
 
 def test_objective_item_parent_tree_and_target_lifecycle_fail_closed() -> None:

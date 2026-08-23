@@ -100,8 +100,10 @@ comparison、winner、priority、semantic stop、通用 operator 与自然 `X/Y�
 parent/target/Action/argument/ordinal 保留在 sidecar，容量不足按 oldest emission order
 驱逐，stale/dead/remapped/expired 与失效 parent fail-closed；ordered pre-mask candidate
 staging 可在同一 owner 内保留多个 item。objective-item schema 与旧 R2/candidate-result
-schema 隔离，exact operation continuation sidecar 仍未实现，因而这只是 substrate/route
-实现进度，不是 Goal、solver 或自然链能力结论。
+schema 隔离；configured item-reference token port 经过 exactly-one 解析后可把 owner-issued
+item identity 与 target sidecar 带入下一条 ordered operation，silent/ambiguous/empty item
+仍 fail-closed。ordinary candidate continuation consumer 尚未接入，因而这只是
+substrate/route 实现进度，不是 Goal、solver 或自然链能力结论。
 
 ### 3.3 feedback / response knowledge
 

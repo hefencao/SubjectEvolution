@@ -68,6 +68,8 @@ class SubjectVMEntityRelationWorkingSetAccounting:
     ambiguous_entity_operations: int = 0
     resolved_relation_operations: int = 0
     ambiguous_relation_operations: int = 0
+    resolved_objective_item_operations: int = 0
+    ambiguous_objective_item_operations: int = 0
 
 
 @dataclass(frozen=True)
@@ -1912,11 +1914,20 @@ def bind_operation_references(
     relation_ports = np.asarray(
         activation_cfg.relation_reference_token_ports, dtype=np.int32
     )
+    item_ports = np.asarray(
+        activation_cfg.objective_item_reference_token_ports, dtype=np.int32
+    )
+    tokens = np.asarray(normalized.operation_tokens, dtype=np.float32)
     if entity_ports.shape != (normalized_view.entity_capacity,) or relation_ports.shape != (
         normalized_view.relation_capacity,
     ):
         raise ValueError("reference token ports do not match working-set capacities")
-    tokens = np.asarray(normalized.operation_tokens, dtype=np.float32)
+    if item_ports.size not in (0, int(normalized_view.objective_item_identity.shape[1])):
+        raise ValueError("ObjectiveItem reference token ports do not match working-set capacity")
+    if item_ports.size and np.any(item_ports < 0):
+        raise ValueError("ObjectiveItem reference token ports must be non-negative")
+    if item_ports.size and np.any(item_ports >= tokens.shape[1]):
+        raise ValueError("ObjectiveItem reference token port is outside operation width")
     row_indices = np.arange(normalized_view.row_count)
     emitted = np.asarray(normalized.emitted, dtype=bool)
     entity_slots = np.full(normalized_view.row_count, -1, dtype=np.int16)
@@ -1981,6 +1992,44 @@ def bind_operation_references(
         accounting.resolved_relation_operations += int(bound_relations.sum())
         accounting.ambiguous_relation_operations += int(relation_multi.sum())
 
+    item_slots = np.full(normalized_view.row_count, -1, dtype=np.int16)
+    item_ids = np.zeros(normalized_view.row_count, dtype=np.uint64)
+    item_target_ids = np.zeros(normalized_view.row_count, dtype=np.uint64)
+    item_target_subjects = np.zeros(normalized_view.row_count, dtype=np.uint64)
+    if item_ports.size:
+        item_positive = tokens[:, item_ports] > 0.0
+        item_counts = item_positive.sum(axis=1)
+        item_single = emitted & (item_counts == 1)
+        item_multi = emitted & (item_counts > 1)
+        item_slot_guess = np.argmax(item_positive, axis=1).astype(np.int16)
+        item_present = normalized_view.objective_item_identity != 0
+        bound_items = np.zeros(normalized_view.row_count, dtype=bool)
+        if np.any(item_single):
+            candidate_slots = item_slot_guess[item_single]
+            candidate_rows = row_indices[item_single]
+            in_range = candidate_slots < item_present.shape[1]
+            if np.any(in_range):
+                selected_positions = np.flatnonzero(item_single)[in_range]
+                bound_items[selected_positions] = item_present[
+                    candidate_rows[in_range], candidate_slots[in_range]
+                ]
+        item_slots[bound_items] = item_slot_guess[bound_items]
+        if np.any(bound_items):
+            bound_rows = row_indices[bound_items]
+            bound_slots = item_slots[bound_items]
+            item_ids[bound_items] = normalized_view.objective_item_identity[
+                bound_rows, bound_slots
+            ]
+            item_target_ids[bound_items] = normalized_view.objective_item_target_entity_ids[
+                bound_rows, bound_slots
+            ]
+            item_target_subjects[bound_items] = normalized_view.objective_item_target_subject_ids[
+                bound_rows, bound_slots
+            ]
+        if accounting is not None:
+            accounting.resolved_objective_item_operations += int(bound_items.sum())
+            accounting.ambiguous_objective_item_operations += int(item_multi.sum())
+
     return SubjectVMCognitionOperationBatch(
         schema=normalized.schema,
         operation_source=normalized.operation_source,
@@ -1997,6 +2046,10 @@ def bind_operation_references(
         relation_reference_event_ids=relation_ids,
         relation_source_entity_ids=relation_source_ids,
         relation_target_entity_ids=relation_target_ids,
+        objective_item_reference_slots=item_slots,
+        objective_item_reference_ids=item_ids,
+        objective_item_target_entity_ids=item_target_ids,
+        objective_item_target_subject_ids=item_target_subjects,
     ).normalized(
         row_count=normalized_view.row_count,
         token_width=int(tokens.shape[1]),
