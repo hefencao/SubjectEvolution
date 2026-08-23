@@ -2194,6 +2194,17 @@
       "next_experiment_ids": [
         "SUBJECT-NN-WORLD-INTENT"
       ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-XYAB-COARSE-EXPOSURE-ACCEPTANCE",
+      "status": "P1_RECORDING_ONLY_COARSE_EXPOSURE_ACCEPTED",
+      "decision": "接受 SUBJECT-NN-XYAB-NATURAL-TRAJECTORY 已出现的非零 folded target-address variation 作为最低限度的粗粒度 X/Y→A→B 类观察现象：正式 v0.240 bundle 有 19 条 transition（5/16 seeds），v0.241 carrier compatibility/replay 有 23 条（5/16 seeds），均不改变 SubjectVM/world/generation/policy/settlement。该接受只命名 observer-side coarse exposure，不命名完整/语义 X/Y→A→B、failure recovery、relation inference、Goal、comparison、solver、value、selection 或深链压缩；ordinary failure→different target=0 与 relation bridge=0 不是主体 negative，也不授权按计数调 graph/capacity/ports/horizon/policy/learning。保留 R3/E2/E3/E4/E5/R5、SHARE/pre-mask、ObjectiveItem、旧 panels 与其他窄实现作为 fallback/control/对照。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-XYAB-NATURAL-TRAJECTORY-OBSERVER",
+        "EVID-SUBJECT-NN-XYAB-COARSE-EXPOSURE-REPLAY"
+      ],
+      "source_doc": "docs/迭代/v0.240_实体X_Y_A_B中性轨迹实验治理.md",
+      "next_experiment_ids": []
     }
   ]
 }

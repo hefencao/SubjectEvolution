@@ -3084,7 +3084,7 @@
       "experiment_id": "SUBJECT-NN-XYAB-NATURAL-TRAJECTORY",
       "class": "RECORDING_ONLY_OBSERVER",
       "status": "SUPPORTED_RECORDING_ONLY_NO_CAPABILITY_PROMOTION",
-      "summary": "正式 role-neutral 16×512 panel 在不改变 SubjectVM/world/generation/policy/settlement 的前提下，记录 18,725 条 identity-bound targeted candidate 与 6 条 unjoinable；折叠得到 19 条 different-target transition（5/16 seeds），其中 3 条带 negative residual observer 字段，ordinary failure→different target=0。residual joined=17,297，unavailable=1,428 且全部 lifecycle-marked absent；unknown absence、exact-key missing、target mismatch、key ambiguity 均为 0。relation-bound candidate=2,626，relation bridge=0，relation context unavailable=15,675，invalid relation=0。16/16 report checksum/seed/tick/合同独立复核通过，aggregate analyzer 重算一致。",
+      "summary": "正式 role-neutral 16×512 panel 在不改变 SubjectVM/world/generation/policy/settlement 的前提下，记录 18,725 条 identity-bound targeted candidate 与 6 条 unjoinable；折叠得到 19 条 different-target transition（5/16 seeds），其中 3 条带 negative residual observer 字段，ordinary failure→different target=0。按当前治理口径，这满足最低限度的粗粒度 X/Y→A→B 类 target-address exposure 观察条件，但不构成完整/语义链。residual joined=17,297，unavailable=1,428 且全部 lifecycle-marked absent；unknown absence、exact-key missing、target mismatch、key ambiguity 均为 0。relation-bound candidate=2,626，relation bridge=0，relation context unavailable=15,675，invalid relation=0。16/16 report checksum/seed/tick/合同独立复核通过，aggregate analyzer 重算一致。",
       "artifacts": [
         "studies/d1z_subject_vm_xyab_natural_trajectory_v1/run_observation.py",
         "studies/d1z_subject_vm_xyab_natural_trajectory_v1/study.json",
@@ -3099,7 +3099,7 @@
       ],
       "result_root": "/tmp/se-xyab-natural-panel-live.CJ1uMa",
       "aggregate_sha256": "8f0ddbe616d2e357c1b9bf4b741f72f393ab3de10d5cd79b85710b44b28abd7b",
-      "claim_boundary": "Recording-only exposure and provenance/lifecycle evidence: limited target-address variation is not failure recovery, natural X/Y→A→B, Goal persistence, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operator, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Residual sign is not value; emission order/cognition_ordinal is causal order, not a priority owner. Existing narrow implementations and old panels remain fallback/control/对照."
+      "claim_boundary": "Recording-only exposure and provenance/lifecycle evidence: limited target-address variation is accepted only as a coarse X/Y→A→B-like observation, not a complete or semantic chain, failure recovery, Goal persistence, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operator, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Residual sign is not value; emission order/cognition_ordinal is causal order, not a priority owner. Existing narrow implementations and old panels remain fallback/control/对照."
     },
     {
       "id": "EVID-SUBJECT-NN-R4-CANDIDATE-RELATION-PROVENANCE-CARRIER",
@@ -3131,7 +3131,24 @@
         "docs/PROJECT_STATUS.md"
       ],
       "result": "Focused SubjectVM provenance, working-set, R4, action-candidate, world-intent and T1 integrity tests pass (52 tests); the impact-required bounded core FULL passes all 266 core files in 58/58 batches (source fingerprint ab923077dfa7...). Complete new sidecars remain exact/paired and fail closed on invalid identity/lifecycle cases; selected-consumer relation rebinds are counted as drops, explicit relations take precedence over legacy target-only fallback, and old half-paired fixtures remain unavailable rather than failing schema compatibility.",
-      "claim_boundary": "Default-off structural provenance/identity-integrity component only: no relation inference or meaning, Goal/residual owner, candidate comparison/ranking/priority, generic request/contest/transfer/reproduction operator, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology claim. Existing narrow R3/E2/E3/E4/E5/R5, SHARE/pre-mask, ObjectiveItem and recording-only panels remain fallback/control/对照."
+      "claim_boundary": "Default-off structural provenance/identity-integrity component only: no relation inference or meaning, Goal/residual owner, candidate comparison/ranking/priority, complete or semantic natural X/Y→A→B, generic request/contest/transfer/reproduction operator, solver/planning/value/Q, trajectory compression, selection, generalization or topology claim. Existing narrow R3/E2/E3/E4/E5/R5, SHARE/pre-mask, ObjectiveItem and recording-only panels remain fallback/control/对照."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-XYAB-COARSE-EXPOSURE-REPLAY",
+      "experiment_id": "SUBJECT-NN-XYAB-NATURAL-TRAJECTORY",
+      "class": "RECORDING_ONLY_REPLAY",
+      "status": "SUPPORTED_COARSE_EXPOSURE_NO_SEMANTIC_QUALIFICATION",
+      "summary": "v0.241 explicit relation-provenance carrier 接入后，按原 v0.240 冻结合同完成 compatibility/replay：16 seeds×512 ticks，18,725 identity-bound targeted candidate、6 unjoinable、23 folded different-target transition（5/16 seeds），3 条带 negative residual observer 字段，ordinary failure→different target=0，residual joined=17,297，lifecycle-marked absent=1,428，relation-bound candidate=2,487，relation bridge=0，invalid relation=0。该 replay 与正式 bundle 分开保存，支持将有限 substrate 的非零 target-address variation 记录为粗粒度 X/Y→A→B 类 exposure，但不支持完整语义链或任何 Goal/solver/value/selection 资格。",
+      "artifacts": [
+        "studies/d1z_subject_vm_xyab_natural_trajectory_v1/run_observation.py",
+        "studies/d1z_subject_vm_objective_item_trajectory_panel_v1/analyze_candidate_trajectory.py",
+        "docs/迭代/v0.240_实体X_Y_A_B中性轨迹实验治理.md",
+        "docs/results/SUBJECT_NN_XYAB_NATURAL_TRAJECTORY_OBSERVER.md",
+        "/tmp/se-xyab-natural-panel-v241/aggregate_analysis.json"
+      ],
+      "result_root": "/tmp/se-xyab-natural-panel-v241",
+      "aggregate_sha256": "fcdd76c948c54e6b3240957783dfabd62d95932de0232d4695db7ab3a09c6b27",
+      "claim_boundary": "Recording-only compatibility/replay evidence: coarse target-address exposure is accepted as the minimum observable X/Y→A→B-like phenomenon, but it is not a complete or semantic X/Y→A→B chain, failure recovery, relation inference/bridge competence, Goal persistence, candidate comparison/ranking/priority, value/reward, generic operator, solver/planning/Q, trajectory compression, selection, generalization or topology claim. Existing narrow implementations remain fallback/control/对照."
     }
   ]
 }

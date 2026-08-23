@@ -34,7 +34,7 @@
     "id": "SUBJECT-NN-XYAB-NATURAL-TRAJECTORY",
     "type": "EXPERIMENT",
     "status": "RECORDING_ONLY_PANEL_EXECUTED_NO_QUALIFICATION",
-    "purpose": "v0.240 completed a role-neutral recording-only panel for natural candidate target transitions with explicit relation provenance, residual context and birth/death lifecycle counts; no X/Y/A/B, Goal, selector, solver or semantic operator was injected, the result is not a capability qualification, and existing narrow implementations remain fallback/control/对照."
+    "purpose": "v0.240 completed a role-neutral recording-only panel for natural candidate target transitions with explicit relation provenance, residual context and birth/death lifecycle counts; the observed target-address variation is accepted only as a coarse X/Y→A→B-like exposure phenomenon, not as a semantic Goal/relation/solver capability. No X/Y/A/B, Goal, selector, solver or semantic operator was injected, and existing narrow implementations remain fallback/control/对照."
   },
   "active_experiment_id": "SUBJECT-NN-XYAB-NATURAL-TRAJECTORY",
   "next_experiment_ids": [],
@@ -176,7 +176,8 @@
     "DEC-SUBJECT-NN-OBJECTIVE-ITEM-EMISSION-ADDRESS",
     "DEC-SUBJECT-NN-XYAB-NATURAL-TRAJECTORY-PREREGISTRATION",
     "DEC-SUBJECT-NN-XYAB-NATURAL-TRAJECTORY-RESULT",
-    "DEC-SUBJECT-NN-R4-CANDIDATE-RELATION-PROVENANCE-CARRIER"
+    "DEC-SUBJECT-NN-R4-CANDIDATE-RELATION-PROVENANCE-CARRIER",
+    "DEC-SUBJECT-NN-XYAB-COARSE-EXPOSURE-ACCEPTANCE"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

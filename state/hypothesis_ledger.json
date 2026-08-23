@@ -2421,10 +2421,11 @@
           "id": "HYP-SUBNNNATURAL-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
           "status": "SUPPORTED_SPARSE_TARGET_EXPOSURE_LIFECYCLE_CONTEXT_OPEN",
-          "statement": "正式 16×512 panel 在不改 runtime 的前提下记录到 18,725 条 identity-bound candidate 与 19 条 folded different-target transition（5/16 seeds），其中 3 条带 negative residual observer 字段；这支持有限 substrate 的稀疏 target-address exposure，但 lifecycle/empty/silent 与 relation context 仍必须保持显式缺失，不能用修补规则提高命中率。",
+          "statement": "正式 16×512 panel 在不改 runtime 的前提下记录到 18,725 条 identity-bound candidate 与 19 条 folded different-target transition（5/16 seeds），其中 3 条带 negative residual observer 字段；按当前治理口径，这已支持有限 substrate 的粗粒度 X/Y→A→B 类 target-address exposure 观察现象，但 lifecycle/empty/silent 与 relation context 仍必须保持显式缺失，不能用修补规则提高命中率。v0.241 replay 又得到 23 条 transition，作为兼容性复核而不覆盖正式结果。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-NATURAL-TRAJECTORY-OBSERVATION",
-            "EVID-SUBJECT-NN-XYAB-NATURAL-TRAJECTORY-OBSERVER"
+            "EVID-SUBJECT-NN-XYAB-NATURAL-TRAJECTORY-OBSERVER",
+            "EVID-SUBJECT-NN-XYAB-COARSE-EXPOSURE-REPLAY"
           ],
           "next_experiment_ids": []
         },
@@ -2469,15 +2470,16 @@
           "id": "HYP-SUBNNNATURAL-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
           "status": "PANEL_TARGET_VARIATION_NOT_NATURAL_CHAIN_IDENTIFIABLE",
-          "statement": "正式 panel 观察到 19 条 target transition，但 ordinary failure→different target=0、relation bridge=0，且没有 held outcome、target permutation、availability reversal 或 memory/credit cut；因此仍不能识别完整 `X/Y→A→B`、failure recovery、Goal 或 solver。后续 controls 只能作为独立 observer 诊断，不能反向成为生成硬门。",
+          "statement": "正式 panel 观察到 19 条 target transition，v0.241 replay 观察到 23 条；这足以识别并接受粗粒度 `X/Y→A→B` 类 target-address exposure，但 ordinary failure→different target=0、relation bridge=0，且没有 held outcome、target permutation、availability reversal 或 memory/credit cut，因此仍不能识别完整/语义 `X/Y→A→B`、failure recovery、Goal 或 solver。后续 controls 只能作为独立 observer 诊断，不能反向成为生成硬门。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-NATURAL-TRAJECTORY-OBSERVATION",
-            "EVID-SUBJECT-NN-XYAB-NATURAL-TRAJECTORY-OBSERVER"
+            "EVID-SUBJECT-NN-XYAB-NATURAL-TRAJECTORY-OBSERVER",
+            "EVID-SUBJECT-NN-XYAB-COARSE-EXPOSURE-REPLAY"
           ],
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.240 formal panel 已回收为 recording-only evidence：P0 exact provenance/lifecycle seam 关闭，P1 只支持有限 target-address exposure，P2 Goal/solver/value/selection/深链压缩保持未测试。保留命中与未命中；不新增 Subject Graph 网络、Goal/solver/planner/value/priority/stop/topology owner；既有窄实现继续作为 fallback/control/对照。"
+      "note": "v0.240 formal panel 已回收为 recording-only evidence：P0 exact provenance/lifecycle seam 关闭，P1 的最低粗粒度 target-address exposure（可记录为 X/Y→A→B 类现象）已观察并接受，P2 Goal/solver/value/selection/深链压缩保持未测试。保留命中与未命中；不新增 Subject Graph 网络、Goal/solver/planner/value/priority/stop/topology owner；既有窄实现继续作为 fallback/control/对照。"
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-THOUGHT-EVENT-LIFECYCLE",

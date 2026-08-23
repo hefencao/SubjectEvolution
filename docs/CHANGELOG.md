@@ -11,7 +11,8 @@
   relation fallback，不把旧 fixture 的 schema 缺失误报为运行时错误。
 - focused relation/candidate/working-set/world-intent regressions 与 T1 integrity pin 已更新；
   该工程 epoch 不构成 relation inference、candidate comparison、Goal/residual persistence、
-  自然 `X/Y→A→B` 或深链压缩资格。既有窄实现继续作为 default-off fallback/control/对照。
+  完整/语义自然 `X/Y→A→B` 或深链压缩资格；v0.240/v0.241 recording-only panel 的粗粒度
+  target-address exposure 仅作为最低观察现象接受。既有窄实现继续作为 default-off fallback/control/对照。
 
 ## v0.230.0 — bounded multi-evidence cognition route
 

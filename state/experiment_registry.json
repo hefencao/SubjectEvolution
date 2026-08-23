@@ -4008,15 +4008,16 @@
       "evidence_ids": [
         "EVID-SUBJECT-NN-WORLD-INTENT-CANDIDATE-TRAJECTORY-OBSERVER",
         "EVID-SUBJECT-NN-OBJECTIVE-ITEM-EMISSION-ADDRESS",
-        "EVID-SUBJECT-NN-XYAB-NATURAL-TRAJECTORY-OBSERVER"
+        "EVID-SUBJECT-NN-XYAB-NATURAL-TRAJECTORY-OBSERVER",
+        "EVID-SUBJECT-NN-XYAB-COARSE-EXPOSURE-REPLAY"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
       "development_seeds": [92101, 92102, 92103, 92104, 92105, 92106, 92107, 92108, 92109, 92110, 92111, 92112, 92113, 92114, 92115, 92116],
       "runbook": "studies/d1z_subject_vm_xyab_natural_trajectory_v1/LOCAL_RUN_COMMANDS.md",
       "next_experiment_ids": [],
-      "interpretation": "已执行并回收。16 个 source 均完成 512 ticks；18,725 条 identity-bound targeted candidate 中出现 19 条 folded different-target transition（5/16 seeds），其中 3 条带 negative residual observer 字段，ordinary failure→different target=0，relation bridge=0，1,428 条 residual unavailable 均为 lifecycle-marked absence。target transition、relation bridge 与 failure/residual 条件均为 observer-side 分层描述，不构成自然 X/Y→A→B、Goal、comparison、solver、value、selection、generalization 或 topology 资格；既有窄实现继续作为 fallback/control/对照。",
-      "result_summary": "正式 panel 原始 bundle 位于项目外 /tmp/se-xyab-natural-panel-live.CJ1uMa；16/16 report checksum、seed/tick/合同独立复核通过，aggregate analyzer 重算一致。结果 owner 为 docs/results/SUBJECT_NN_XYAB_NATURAL_TRAJECTORY_OBSERVER.md。"
+      "interpretation": "已执行并回收。16 个 source 均完成 512 ticks；18,725 条 identity-bound targeted candidate 中出现 19 条 folded different-target transition（5/16 seeds），其中 3 条带 negative residual observer 字段，ordinary failure→different target=0，relation bridge=0，1,428 条 residual unavailable 均为 lifecycle-marked absence。按当前治理口径，这满足最低限度的粗粒度 X/Y→A→B 类 target-address exposure 观察条件；但不构成完整/语义 X/Y→A→B、failure recovery、relation inference、Goal、comparison、solver、value、selection、generalization 或 topology 资格。relation bridge=0 不是 relation negative；既有窄实现继续作为 fallback/control/对照。",
+      "result_summary": "正式 panel 原始 bundle 位于项目外 /tmp/se-xyab-natural-panel-live.CJ1uMa；16/16 report checksum、seed/tick/合同独立复核通过，aggregate analyzer 重算一致。结果 owner 为 docs/results/SUBJECT_NN_XYAB_NATURAL_TRAJECTORY_OBSERVER.md。v0.241 carrier 后 compatibility/replay 仍按同合同得到 23 条 folded transition（5/16 seeds），replay aggregate SHA-256 为 fcdd76c948c54e6b3240957783dfabd62d95932de0232d4695db7ab3a09c6b27，正式 bundle 不被覆盖。"
     }
   ]
 }
