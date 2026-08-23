@@ -2159,6 +2159,19 @@
       "next_experiment_ids": [
         "SUBJECT-NN-WORLD-INTENT"
       ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-XYAB-NATURAL-TRAJECTORY-PREREGISTRATION",
+      "status": "DESIGN_FROZEN_PENDING_RECORDING_ONLY_EXECUTION",
+      "decision": "冻结 SUBJECT-NN-XYAB-NATURAL-TRAJECTORY 的 recording-only 中性自然轨迹合同：使用独立 seeds 92101..92116、每个 source 512 ticks、24 initial entities、max 64，复用既有 role-neutral graph、ObjectiveItem capacity=4、reference ports (6,7,19,21)、R4 K=2、ThoughtEvent capacity=64/retention=48 与普通 policy/world owners。observer 只记录 stable proposer 的 target transition、显式 working-set relation event/source/target provenance、exact residual/ordinary feedback、birth/death counts 与 absent/stale/dead/eviction/parent-drop/unjoinable 状态；不得注入 X/Y/A/B、Goal、correct target/query/Action、energy value、reward、priority、selector、planner、solver 或 generic operator，也不得向 SubjectVM/world/generation/policy/settlement 回流。transition、relation bridge、failure/residual 条件均为描述性证据，不是生成目标、资格硬门或 capability claim；既有窄实现继续作为 fallback/control/对照。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-WORLD-INTENT-CANDIDATE-TRAJECTORY-OBSERVER",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-EMISSION-ADDRESS"
+      ],
+      "source_doc": "docs/迭代/v0.240_实体X_Y_A_B中性轨迹实验治理.md",
+      "next_experiment_ids": [
+        "SUBJECT-NN-XYAB-NATURAL-TRAJECTORY"
+      ]
     }
   ]
 }

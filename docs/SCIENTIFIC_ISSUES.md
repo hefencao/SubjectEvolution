@@ -126,6 +126,12 @@ P0：exact item target 已经由 live owner slot 接入 ordinary candidate，Act
 本轮修正 v0.238 的窄筛选：observer 同时保留 ordinary/non-ordinary candidate，不改变 SubjectVM/world。P0：只用显式 `policy_intent_id/intent_id → ObjectiveEvent.entity_id` 唯一 join，6 条无法 join 继续保留；P1：出现 16 条 folded different-target transition（4 个 source），但 `negative residual → different target=0`、`ordinary failure → different target=0`，且 1,885 条 residual sidecar unavailable；v2 analyzer 显示这 1,885 条全部是 source tick 无 residual sidecar，exact key 缺失/target mismatch/exact key 歧义均为 0，未把原因猜成 lifecycle 事件；P1：`cognition_ordinal`/emission order 只作 causal order，不是 priority scalar；P2：Goal/value/selection/深链压缩未测试。
 
 治理动作：不把 transition 当 A/B、Goal、winner 或资格门，不调 graph/capacity/ports，不新增 comparison/selector/X/Y operator；已先在 study-local analyzer 增加 fail-closed 的 residual unavailable 原因计数，当前不修改 SubjectVM/world；后续只审查 producer/lifecycle recording seam、ordinal、parent/target lifecycle 的通用 owner。结果与设计 owner 为 `docs/results/SUBJECT_NN_WORLD_INTENT_CANDIDATE_TRAJECTORY_OBSERVER.md`、`studies/d1z_subject_vm_objective_item_trajectory_panel_v1/analyze_candidate_trajectory.py`、`docs/迭代/v0.239_实体WorldIntent中性candidate轨迹观察治理.md`；旧 target-switch observer、width-74 control 与其它窄实现继续作 fallback/control/对照。
+
+### 2.13 `v0.240` X/Y→A→B 中性自然轨迹 panel preregistration
+
+本轮把 v0.239 暴露的少量 target 地址变化扩展为独立、role-neutral、recording-only 观察，不把实验命名中的 X/Y/A/B 当作运行时角色。P0 是 candidate、residual、relation provenance 与 birth/death 是否能按同一 tick 对齐；P1 是有限随机 substrate 是否自然出现 proposer→A→B target transition；P2 是 Goal、比较、求解与深链压缩，本轮不测试。关系只接受 live working-set 的显式 event/source/target sidecar，residual 只接受 exact `(row, action, target, cognition_ordinal)`，缺失、歧义、stale、dead、remap、row drift、eviction、parent-drop 与 unjoinable 全部保留并 fail-closed。
+
+冻结合同：`SUBJECT-NN-XYAB-NATURAL-TRAJECTORY`，schema `se-subject-vm-xyab-natural-trajectory-panel-v1`，独立 seeds `92101..92116`，每 source 512 ticks，24 initial entities、max 64、ObjectiveItem capacity=4、reference ports `(6,7,19,21)`、R4 K=2、ThoughtEvent capacity=64/retention=48、CPU backend 与普通 policy/world owners。不得把 X/Y/A/B、Goal、correct target/query/Action、energy value、reward、priority、selector、planner、solver 或 generic operator 注入主体、world、generation 或 candidate control；不得把 transition/relation/failure/residual 计数回流或用来调参。transition、relation bridge 与 failure-conditioned transition 只是描述性 exposure，不构成能力资格；零 transition 也不是主体 negative。既有窄实现与旧 width-74/feedback panels 继续作为 fallback/control/对照。
 ## 3. X/Y→A→B 当前识别问题
 以下链是用于识别能力边界的观察锚点（若自然出现），不是要求网络预先生成的固定步骤：
 ```text

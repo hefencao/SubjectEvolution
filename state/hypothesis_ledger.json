@@ -2627,7 +2627,9 @@
             "EVID-SUBJECT-NN-WORLD-INTENT-FEEDBACK-TARGET-SWITCH-OBSERVER",
             "EVID-SUBJECT-NN-WORLD-INTENT-CANDIDATE-TRAJECTORY-OBSERVER"
           ],
-          "next_experiment_ids": []
+          "next_experiment_ids": [
+            "SUBJECT-NN-XYAB-NATURAL-TRAJECTORY"
+          ]
         },
         {
           "id": "HYP-SUBNNWORLD-B-OWNER",
@@ -2643,7 +2645,9 @@
             "EVID-SUBJECT-NN-WORLD-INTENT-FEEDBACK-TARGET-SWITCH-OBSERVER",
             "EVID-SUBJECT-NN-WORLD-INTENT-CANDIDATE-TRAJECTORY-OBSERVER"
           ],
-          "next_experiment_ids": []
+          "next_experiment_ids": [
+            "SUBJECT-NN-XYAB-NATURAL-TRAJECTORY"
+          ]
         },
         {
           "id": "HYP-SUBNNWORLD-C-VALUE",
@@ -2679,7 +2683,9 @@
             "EVID-SUBJECT-NN-WORLD-INTENT-FEEDBACK-TARGET-SWITCH-OBSERVER",
             "EVID-SUBJECT-NN-WORLD-INTENT-CANDIDATE-TRAJECTORY-OBSERVER"
           ],
-          "next_experiment_ids": []
+          "next_experiment_ids": [
+            "SUBJECT-NN-XYAB-NATURAL-TRAJECTORY"
+          ]
         }
       ],
       "note": "v0.237 source-first governance records exact parent/event feedback context; v0.238 adds a fail-closed stable-proposer target-switch observer and a paired width-86 neutral feedback-schema panel; v0.239 widens the observer to ordinary/non-ordinary candidate emissions and preserves 16 local target transitions without converting them to failure recovery. The zero and nonzero transition results remain competing exposure/owner/identifiability observations rather than capability negatives, positives or hard gates. Residual-sidecar unavailability remains an open recording seam. Generic request/contest/transfer/reproduction semantics, Goal, selector, priority scalar, semantic stop, second memory or solver are still not admitted. Existing narrow implementations remain fallback/control/对照."

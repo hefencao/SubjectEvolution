@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-WORLD-INTENT",
+  "active_experiment_id": "SUBJECT-NN-XYAB-NATURAL-TRAJECTORY",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -3975,6 +3975,45 @@
       ],
       "interpretation": "The wider observer finds limited neutral target-address variation in the finite substrate: ordinary and non-ordinary candidates are both retained, 16 folded different-target transitions occur across 4 sources, but no transition is identifiable as negative-residual- or ordinary-failure-conditioned. v2 analysis classifies all 1,885 unavailable residual sidecars as source-tick sidecar absent, with exact-key missing, target mismatch and exact-key ambiguity all zero; the observer does not infer birth/death from absence. This is exposure/owner/identifiability evidence only; it does not qualify or disqualify natural X/Y→A→B, Goal, comparison, solver, value, selection or trajectory compression.",
       "result_summary": "Across 32 frozen reports, 17,431 identity-bound targeted candidates and 6 unjoinable candidates were recorded; 1,885 residual sidecars were unavailable and v2 classified all 1,885 as source-tick sidecar absent (exact-key missing/target-mismatch/exact-key-ambiguous=0). The observer folded 16 different-target transitions from 4 sources, with negative residual→different target=0 and ordinary failure→different target=0. Focused observer and classifier tests pass; no graph/world/policy/settlement feedback or hit-rate adaptation occurred. Existing narrow implementations and both control/observer panels remain fallback/control/对照."
+    },
+    {
+      "id": "SUBJECT-NN-XYAB-NATURAL-TRAJECTORY",
+      "status": "DESIGN_FROZEN_PENDING_RECORDING_ONLY_EXECUTION",
+      "evidence_class": "RECORDING_ONLY_OBSERVER",
+      "source_doc": "docs/迭代/v0.240_实体X_Y_A_B中性轨迹实验治理.md",
+      "purpose": "在不预装 X/Y/A/B、Goal、正确 target 或 solver 的前提下，使用独立 role-neutral graph sources 观察稳定 proposer 的 candidate target transition，并同时保留显式 relation provenance、residual/ordinary feedback 与 birth/death lifecycle context，完成可复核的自然 X/Y→A→B 观察实验。",
+      "stop_conditions": [
+        "不得把 X/Y/A/B、Goal、correct target/query/Action、energy value、reward、priority、selector、planner、second memory、solver 或 generic operator 注入主体、world、generation 或 candidate control。",
+        "不得按 transition/relation 命中率修改 graph、seed、horizon、capacity、ports、world、policy、mask、arbitration、settlement 或 learning。",
+        "不得从 dense row、owner row、slot 共现、subject id 或 observer 输出猜测 stable identity；缺失、歧义、stale、dead、remap 与 row drift 必须 fail-closed。",
+        "不得把 absent residual sidecar 直接解释成 birth/death，或把 target transition 直接命名为 Goal、comparison、solver、value 或自然能力资格。",
+        "不得删除、重写或接入既有窄实现为主体 shortcut。"
+      ],
+      "support_conditions": [
+        "固定独立 seeds 92101..92116、512 ticks、24 initial entities、max 64；复用 role-neutral seeded Bernoulli graph 与普通 policy/mask/sampling/arbitration/settlement。",
+        "复用 ObjectiveItem capacity=4、reference ports (6,7,19,21)、R4 K=2、ThoughtEvent capacity=64/retention=48 与 CPU backend。",
+        "保留所有 non-zero-target ordinary/non-ordinary candidates；proposer 仅通过 candidate policy_intent_id/intent_id 到同 tick ObjectiveEvent.entity_id 的唯一 join。",
+        "记录 exact residual、explicit working-set relation event/source/target sidecars、birth/death counts、residual-stage presence、empty/silent/stale/eviction/parent-drop/unjoinable 状态；observer 不回流。",
+        "独立 analyzer 与 synthetic provenance/lifecycle tests 通过，16 个 source 均完成 512 ticks 且报告 checksum 与冻结参数一致。"
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNWORLD-A-EXPOSURE",
+        "HYP-SUBNNWORLD-B-OWNER",
+        "HYP-SUBNNWORLD-C-VALUE",
+        "HYP-SUBNNWORLD-D-SELECTION",
+        "HYP-SUBNNWORLD-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "study-local recording-only relation/lifecycle observer over existing ObjectiveItem, R2 relation, candidate, residual and ordinary world owners; no SubjectVM/world mechanism admission",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-WORLD-INTENT-CANDIDATE-TRAJECTORY-OBSERVER",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-EMISSION-ADDRESS"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "development_seeds": [92101, 92102, 92103, 92104, 92105, 92106, 92107, 92108, 92109, 92110, 92111, 92112, 92113, 92114, 92115, 92116],
+      "next_experiment_ids": [],
+      "interpretation": "待执行。target transition、relation bridge 与 failure/residual 条件均为 observer-side 分层描述；即使出现，也不构成自然 X/Y→A→B、Goal、comparison、solver、value、selection、generalization 或 topology 资格。"
     }
   ]
 }

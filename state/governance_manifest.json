@@ -31,12 +31,12 @@
   ],
   "active_research_line": "SUBJECT-NN-R3-PRE-MASK-CANDIDATE-RESIDUAL",
   "active_task": {
-    "id": "SUBJECT-NN-WORLD-INTENT",
+    "id": "SUBJECT-NN-XYAB-NATURAL-TRAJECTORY",
     "type": "EXPERIMENT",
-    "status": "GOVERNANCE_ACTIVE_CANDIDATE_TRAJECTORY_OBSERVER",
-    "purpose": "v0.239 continues source-first governance for the ordinary world-intent and feedback owner: preserve exact parent/target/argument/ordinal provenance, observe ordinary and non-ordinary candidate trajectories through explicit stable provenance, review residual-sidecar and lifecycle exposure gaps, and admit no semantic operator without a separate neutral mechanism gate."
+    "status": "DESIGN_FROZEN_PENDING_RECORDING_ONLY_EXECUTION",
+    "purpose": "v0.240 freezes a role-neutral recording-only panel for natural candidate target transitions with explicit relation provenance, residual context and birth/death lifecycle counts; no X/Y/A/B, Goal, selector, solver or semantic operator is injected, and existing narrow implementations remain fallback/control/对照."
   },
-  "active_experiment_id": "SUBJECT-NN-WORLD-INTENT",
+  "active_experiment_id": "SUBJECT-NN-XYAB-NATURAL-TRAJECTORY",
   "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"
@@ -173,7 +173,8 @@
     "DEC-SUBJECT-NN-WORLD-INTENT-TARGET-SWITCH-OBSERVER",
     "DEC-SUBJECT-NN-WORLD-INTENT-FEEDBACK-TARGET-SWITCH",
     "DEC-SUBJECT-NN-WORLD-INTENT-CANDIDATE-TRAJECTORY-OBSERVER",
-    "DEC-SUBJECT-NN-OBJECTIVE-ITEM-EMISSION-ADDRESS"
+    "DEC-SUBJECT-NN-OBJECTIVE-ITEM-EMISSION-ADDRESS",
+    "DEC-SUBJECT-NN-XYAB-NATURAL-TRAJECTORY-PREREGISTRATION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
