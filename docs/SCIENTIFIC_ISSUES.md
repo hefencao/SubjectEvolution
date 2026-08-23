@@ -7,13 +7,14 @@
 |---|---|---|---|
 | SUBJECT-NN-01 | persistent Goal 如何在 candidate infeasible 后保留，并与 feasibility/prediction residual 并存 | policy mask 仍拥有最终 Action 权；v0.224 default-off pre-mask route 能回流普通 supply/demand residual，但没有 Goal owner，也不把 residual 变成 utility | 保留 residual 为 one-shot Objective-Fact；继续补 Goal/candidate/evidence 的并存 owner 审查，不用 mask bypass、selector 或 fixed energy value 代偿 |
 | SUBJECT-NN-02 | 图怎样在 A/B 等实体与 A—B relation 间形成可学习的地址与候选 | R2 已实现 bounded neutral entity/relation slot、partner fact ingress 与 exact-one graph reference binding；v0.225 已让 selected event 的 explicit identity provenance 通过 exact `(row,event_id)` lookup 自动写入 working set，并清理 recycled/stale tags；v0.227 又补齐显式 relation sidecar 的 exact consumer；v0.228 保留 graph candidate target 的 identity-only 地址，v0.229 在 opt-in schema 中再保留 neutral result facts，但不写 current fact；v0.238.0 修复 ObjectiveItem neural emission-order logical port 与 eviction 后物理 slot 复用的错位，v0.241.0 又让 explicit relation provenance 沿 candidate/residual/intent/snapshot/event 保持为 structural sidecar；relation endpoint 仍不能由 tags 共现推断，通用 Action operator 仍不存在 | **P0：**保持 relation provenance 的端到端 exact carrier、self/partial/stale/dead/remap fail-closed 与旧半配对兼容；**P1：**审查通用 relation consumer、persistent Goal/residual 并存和 candidate comparison；**P2：**permutation/remap/stale 作为可选诊断保留，不把 X/Y→A→B 变成生成门 |
-| SUBJECT-NN-03 | 多个持续 cognition item 的优先顺序与 route 怎样表达 | R1 已实现 graph-emission ordinal/fixed budget；v0.230 让 opt-in R4 route 在一次 activation 读取最多 K 个 distinct event，但 emission order/ordinal 仍是唯一顺序，跨 activation visited/excluded 与多 consumer route 尚未闭合 | 保持 emission order 为唯一顺序；继续审查跨 chain evidence working-set owner，不加 priority scalar/argmax/semantic stop |
+| SUBJECT-NN-03 | 多个持续 cognition item 的优先顺序与 route 怎样表达 | R1 已实现 graph-emission ordinal/fixed budget；v0.230 让 opt-in R4 route 在一次 activation 读取最多 K 个 distinct event，但 emission order/ordinal 仍是唯一顺序，request/carry 每行只有一个 exclusion，跨 activation visited/excluded 与多 consumer route 尚未闭合 | 保持 emission order 为唯一顺序；先治理跨 chain evidence working-set/lifecycle owner，不加 priority scalar/argmax/semantic stop |
 | SUBJECT-NN-04 | prediction 怎样比较 `candidate(A)` 与 `candidate(B)` | R3/E2 窄 projection 与 v0.224 signed SHARE control 只提供 fixture/control 级 feasibility/residual/world settlement；v0.228 保留 graph-emitted target identity，v0.229 的 opt-in result channel 只保留每个地址槽最新的 presence/feasible/signed residual/age，仍不提供 candidate comparison、target-specific selector 或 operator 语义 | 维持窄 projection、resource exchange 与 candidate-result persistence 作为 fallback/control；继续让普通 policy 保持 mask/arbitration 权威，先补通用 residual/Goal 并存与比较 owner 审查，等待自然多候选轨迹后再做可选诊断，不预装 A/B |
 | SUBJECT-NN-05 | 完整深链怎样经训练压缩成浅映射 | existing plasticity/PC0 transport可复用，但 production 没有 multi-operation trajectory learning contract；R5 仅是窄 fixture | 若自然出现可比较的深链，再用 cognition-depth、credit/memory cuts、relation permutation、availability reversal 与 held transfer 做可选诊断；不得为取得现象预装 shortcut |
 | SUBJECT-NN-06 | 在有限、相对混沌且不预装角色的 graph substrate 中，实体寻址候选、普通结算反馈与多步换 target 是否会自然出现 | v0.226 recording-only panel 已固定随机 graph 规则并保留命中/未命中；v0.227 只让显式 relation provenance 可被 selected event 消费；v0.228 保留 candidate target 地址，v0.229 只增加 opt-in neutral result-fact persistence；v0.240/v0.241 已观察到稀疏粗粒度 target-address variation，可作为最低 `X/Y→A→B` 现象记录，但不等于 Goal、solver、value 或完整语义链，通用 request/contest/transfer operator 仍缺。生命周期可识别性仍是开放边界：正式 19 条 transition 中 17 条至少一端 `target_present_after_step` 不可用（仅 2 条两端均可见），v0.241 replay 为 21/23（仅 2 条两端均可见），所以当前只能称 address variation，不能称 live target switch | 继续使用固定 seed/固定 tick 的 recording-only 观察；先按 A/B/C/D/E 审查 exposure、owner、relevance、selection、identifiability，不按命中率改 graph，不把语义 X/Y/A/B 链写成生成/资格硬门；粗粒度现象已满足后，下一步转向可复用 owner 审查，不为重现其数量追加窄 operator |
 | SUBJECT-NN-07 | ThoughtEvent bounded arena 的 capacity、retention 与 parent ancestry 生命周期是否足以支撑 long-horizon ordered cognition | v0.232 panel 在 `capacity=12`、`retention=48` 时于 tick 150 因活动祖先保护 fail-closed；`capacity=64` 后 16 seeds×256 ticks 完成。v0.232.0 已在 strict ordered row 上按 descendant-first 级联清除 age-expired parent 的 descendants，并由 `validate_internal()` 检查 active parent 与 child-reference 计数；final-only T1–T8 窄路径保留旧 fallback/control 字节语义。该问题已从 shared owner 缺口降为已治理生命周期合同，不能解释为 SubjectVM 的求解 negative | 保持固定 capacity preflight 与 fail-closed 合同；下一步审查 persistent Goal/residual、candidate comparison 与通用 operator，不得按 A/B 命中率调容量或用静默丢 parent 代偿 |
 | SUBJECT-NN-08 | ordinary world-intent/feedback 是否能在不引入窄 operator 的情况下保留 exact ObjectiveItem ancestry 并形成可复用的下一 tick 反馈接缝 | v0.236 修复 settlement fallback 遗漏 `objective_item_parent_ids` 的通用生命周期缺口；v0.237 在既有 ObjectiveItem owner 上增加 schema-gated exact settlement `event/tick/success` context，旧 schema/窄 control 保持不变；普通 target materialization、policy/mask/sampling、arbitration、settlement 与 ObjectiveEvent owner 已存在，但 generic request/contest/transfer/reproduction operator 仍未准入；`SHARE` 和继承的 `SubjectObjectIntentSystem` 只是 fallback/control | P0 先验证 parent/event/tick/stale/dead/remap/row-drift fail-closed、旧 checkpoint 空恢复、旧 schema 等价与新 schema 宽度；再判断是否存在可复用 generic operator；任何新 operator 另立中性 mechanism admission，不把 X/Y→A→B 写成生成或资格硬门 |
 | SUBJECT-NN-09 | 有认知内容但无 Action candidate 的 ordered operation 如何与 residual/entity/relation evidence 共存 | v0.243 已复用既有 ObjectiveItem owner 完成 default-off neutral cognition-item persistence；无 Action item 使用 `Action=-1`、padding、neutral residual=0，结构 sidecar 与生命周期检查保持 fail-closed | **P0 已关闭 carrier/owner 子问题；**继续审查 Goal/residual 并存、candidate comparison 与通用 operator；自然 X/Y 实验与报告仍暂缓，不把该实现外推为 Goal 或 solver 能力 |
+| SUBJECT-NN-10 | 多证据 recall 如何跨 activation/tick 保持 visited/excluded、身份与时序，使 evidence→next operation→further recall 可复用 | v0.230 已把 `K≤4` distinct strict-prior token block 接入一次 activation；但 `excluded_event_ids`、carried source 与 ordered microstep 仍只保留单一/上一条 event，`SubjectVMRecallVisitedSet` 尚非 runtime-owned 生命周期 owner；同 tick 新 event、row drift、death/remap、expiry/eviction、overflow 处理需要重新冻结 | **P0：**自然 X/Y 实验和轻量报告 HOLD；先按 `v0.244_跨activation_recall证据生命周期治理.md` 完成 bounded owner、strict-prior、same-tick、identity、schema-equivalence 与 cost 合同；不以报告命中率追加 selector、第二 memory 或窄 operator |
 | PRED-ASSESSOR-01 | objective/world evidence 能否替代 manual prediction scorer | OA0 bounded fresh panel 与 independent raw-only assessor 均 8/8 全门支持；只关闭一个 prediction-aspect transport 切片，其他 assessor 来源与 Goal/usefulness 仍开放 | 保留该窄能力为 fallback/control；不要把 objective residual 外推为 reward/value 或自然 Goal。后续主体工作继续审查可复用 Goal/residual/实体求解 owner，若新实验出现 stop condition 先搁置结果并治理，不调 gate 或新增窄能力 |
 | VALUE-01 | residual/candidate relevance 如何形成内生 value 而非 designer reward；resource0 符号之外的价值形态（上下文条件/多坐标）能否被催化筛选 | Objective-Fact 与 signed residual 只描述事实/误差；SG-57 只关闭 resource0 bounded composition；固定价值 fixture/受控解释属中间件许可层，不进内生主张 | 主线等 carrier/addressing/candidate chain 存在后再定位；候选分支见 PROJECT_STATUS `[CANDIDATE BRANCH]`，逐分支独立准入；禁止固定 energy value 或 correct-target reward |
 | SG-11 | high-confidence policy 下如何内生产生 alternative-Action exposure，并与 delayed credit / retained state 协同 | G4 static recoding 已资格，reversal 未资格；oracle exposure只证明 downstream sufficiency，既有局部 rescue 已冻结 | 当前 parked；未来恢复仍禁止 phase/correct-Action/oracle/latest/terminal selector |
@@ -66,6 +67,38 @@ carrier/owner 缺口，不是 X/Y 实验的 negative，也不应通过增加 sel
    X/Y 报告仍暂缓，不按 transition 数或命中率调 graph/capacity/ports/horizon/policy/learning；
 5. 实现只关闭 carrier exposure/owner 子问题，不宣称 Goal、comparison、solver、value、
    request/contest/transfer、失败恢复或深链压缩能力；已有窄实现继续作为 fallback/control/对照。
+
+### 2.17 `v0.244` 跨 activation recall evidence 生命周期：先治理，报告 HOLD
+
+最新 source-first 审查确认 v0.243 的 no-Action cognition-item carrier 已经完成，但
+R4 多证据读取的下一段通用生命周期仍有断点。当前一次 activation 可以从同一
+ThoughtEvent arena 读出 `K≤4` 条 strict-prior evidence；然而 request 每行只有一个
+`excluded_event_id`，`SubjectVMCarriedRecallRequest` 只保存上一条 source event，
+ordered microstep 只临时排除上一轮选中项，`SubjectVMRecallVisitedSet` 也只是 helper/test
+组件而非按 entity/subject 隔离的 runtime owner。因此下面的复用链尚未成立：
+
+```text
+current fact → evidence[0..K-1] → next operation
+             → further recall（排除已消费 evidence）
+```
+
+治理优先级：
+
+1. **P0 owner**：在现有 arena/request/carry 边界内择一冻结 bounded multi-exclusion
+   carry 或 runtime-owned visited lifecycle；不得同时引入两套 memory/visited owner；
+2. **P1 时序/身份**：保证 current fact 先 query、只读 strict-prior、同 tick 新 event
+   不可见、下一 operation 才可继续 carry，row drift/death/remap/expiry/eviction/overflow
+   和 tick gap 均 exact 或 fail-closed；
+3. **P2 兼容/成本**：legacy single-exclusion、`K=0`、disabled schema、checkpoint/
+   clone 与随机流保持等价，overflow/eviction/drop 与 search/read cost 有 runtime-owned
+   记录；
+4. **P3 实验**：上述治理完成前不运行新的 X/Y panel、不恢复轻量报告；完成后也只重新
+   观察有限中性 target-address exposure，不把完整语义链、failure recovery、Goal、
+   comparison、solver 或 trajectory compression 设为生成硬门。
+
+`emission order/cognition_ordinal` 继续只是因果顺序，不是 priority scalar；低成本
+request 可以持续产生，缺少 request 不能解释为 stop。已有窄 route、recording-only panel
+与 OA0 继续作为 fallback/control/对照。
 
 ## 3. X/Y→A→B 当前识别问题
 以下链是用于识别能力边界的观察锚点。当前只要出现其中可由稳定 provenance 支持的粗粒度 target-address 现象，就记录为最低限度的 `X/Y→A→B` 类 exposure；这不是要求网络预先生成固定步骤，也不把现象提升为 Goal、relation inference、比较或求解资格：

@@ -2254,6 +2254,18 @@
       ],
       "source_doc": "docs/迭代/v0.242_实体中性认知条目持久化治理.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-CROSS-ACTIVATION-RECALL-EVIDENCE-LIFECYCLE",
+      "status": "P0_GOVERNANCE_ADMITTED_HYPOTHESIS_ONLY",
+      "decision": "v0.244 source-first 审查确认 R4 多证据 recall 的一次 activation 接线已存在，但跨 activation/tick 的 evidence lifecycle 尚未闭合：request 每行只有一个 excluded_event_id，SubjectVMCarriedRecallRequest 只保存上一条 source event，ordered microstep 只临时排除上一轮结果，SubjectVMRecallVisitedSet 尚非 runtime-owned、按 entity/subject 隔离且可 checkpoint/clone 的 bounded owner。自然 X/Y 实验与轻量报告继续 HOLD。先在既有 ThoughtEvent arena/request/carry/working-set 边界内择一治理 bounded multi-exclusion carry 或 runtime-owned visited lifecycle，冻结 current-fact same-tick query、strict-prior、same-tick immutability、stable identity、row drift、death/remap、expiry、eviction、overflow、checkpoint/clone、cost 与 legacy schema-equivalence；不得新增 Goal/GoalNetwork、priority scalar、selector、semantic stop、第二 memory 或 ASK/CONTEST/TRANSFER/REPRODUCE operator，亦不得按 transition/命中率追加窄能力。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-CROSS-ACTIVATION-RECALL-LIFECYCLE-AUDIT",
+        "EVID-SUBJECT-NN-R4-MULTI-EVIDENCE-ACTIVATION",
+        "EVID-SUBJECT-NN-COGNITION-ITEM-PERSISTENCE"
+      ],
+      "source_doc": "docs/迭代/v0.244_跨activation_recall证据生命周期治理.md",
+      "next_experiment_ids": []
     }
   ]
 }

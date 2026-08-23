@@ -215,3 +215,24 @@ residual/age`。同 tick view 不变，下一 activation 才看到新 item，所
 remap/expiry/row-drift/eviction/ambiguous continuation fail-closed。该切片不引入
 request 归零规则、priority/winner/selector、completion bit、第二 memory 或通用
 operator；该实现不恢复自然 X/Y 报告，既有窄能力仅作对照；自然报告仍按治理暂缓。
+
+## 14. v0.244：持续 request 不等于 evidence 已完成跨 activation 传递
+
+v0.243 的 neutral cognition-item persistence 只保证 content-bearing、无 Action 的
+ordered operation 有 owner-issued 地址；它没有把 request 变成 completion/stop，也没有
+让多证据 recall 自动拥有跨 activation 的 visited/excluded 状态。当前 R4 一次可读取
+`K≤4` 条 strict-prior evidence，但 request/carry 每行只有一个 exclusion/source event，
+ordered microstep 只排除上一轮结果，visited helper 也不是 production lifecycle owner。
+
+因此当前 Goal 相关的最低通用链仍是未闭合的：
+
+```text
+current fact → bounded evidence → next operation
+             → further recall excluding exact consumed evidence
+```
+
+治理顺序是先冻结 bounded evidence-lifecycle owner、strict-prior/same-tick 与身份/过期/
+eviction/overflow 合同，再重新评估 Goal/residual/evidence 并存。低思考代价时 request
+可以持续产生；`requested=false`、budget exhaustion 或 world boundary 不能被解释为
+Goal 完成。自然 X/Y 实验与报告在治理完成前继续 HOLD，不新增 GoalNetwork、priority、
+selector、semantic stop、第二 memory 或专用 operator。

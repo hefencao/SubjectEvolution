@@ -227,3 +227,18 @@ residual/age`。同一 tick 的 working-set snapshot 不因写入改变，下一
 fail-closed。该 carrier 只保证内容可寻址，不提供 prediction comparison、Goal
 semantics、value、selector 或 generic operator；该实现不恢复自然 X/Y 实验/报告，后续仍须
 另行验证 Goal/residual、candidate comparison 与通用 operator。
+
+## 10. v0.244：prediction context 的跨 activation evidence carrier 仍有缺口
+
+v0.243 只解决了无 Action operation 的 `ObjectiveItem` 地址，不解决 R4 evidence
+在下一 activation 的 visited/excluded 生命周期。当前多证据 token block 可以进入本次
+activation，但 request/carry 每行只保留一个 exclusion/source event，ordered microstep
+只排除上一轮 recalled event；因此 `current fact + evidence[0..K-1]` 不能稳定形成下一
+operation 的可复用 recall context。
+
+下一步只允许在现有 arena、request/carry 与 working-set owner 上治理一个 bounded、
+default-off、identity-safe 的 lifecycle carrier：current fact 必须在本 tick 先产生
+query，selection 只读 strict-prior，刚提交的 ThoughtEvent 不得回读，下一 activation
+才消费 carry；entity/subject remap、row drift、death、expiry、eviction、overflow 与
+tick gap 必须 exact 或 fail-closed。不得以 candidate selector、Goal/priority/semantic
+stop、第二 memory 或 X/Y operator 填补该缺口；治理完成前自然 X/Y 报告继续 HOLD。

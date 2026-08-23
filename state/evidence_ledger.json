@@ -3212,6 +3212,27 @@
         "docs/SCIENTIFIC_ISSUES.md"
       ],
       "claim_boundary": "Default-off shared-runtime carrier/owner evidence only: no Goal/completion semantics, residual-as-value/reward, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operator, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology claim. Existing narrow implementations and parked natural reports remain fallback/control/对照."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-CROSS-ACTIVATION-RECALL-LIFECYCLE-AUDIT",
+      "experiment_id": null,
+      "class": "CONTRACT_AUDIT",
+      "status": "GOVERNANCE_P0_LIFECYCLE_GAP_OPEN",
+      "summary": "v0.244 source-first audit confirms that the existing R4 multi-evidence route can deliver up to K≤4 distinct strict-prior token blocks in one activation, but the request/carry ABI retains only one excluded/source event per row and the SubjectVMRecallVisitedSet helper is not a runtime-owned, entity/subject-isolated checkpointable lifecycle state. Cross-activation evidence exclusion and further-recall continuity are therefore not yet a reusable production capability.",
+      "artifacts": [
+        "src/se/subject_vm/recall_request.py",
+        "src/se/subject_vm/recall_visited.py",
+        "src/se/subject_vm/thought_event.py",
+        "src/se/subject_vm/runtime.py",
+        "src/se/runtime/subject_vm_activation.py",
+        "tests/test_subject_vm_r4_multi_evidence_activation.py",
+        "docs/迭代/v0.244_跨activation_recall证据生命周期治理.md",
+        "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
+        "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
+        "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md"
+      ],
+      "claim_boundary": "Governance/source audit only: natural X/Y experiments and reports remain HOLD; no new lifecycle implementation, Goal, selector, priority, second memory, semantic stop, generic operator, solver, value or trajectory-compression claim is made."
     }
   ]
 }

@@ -323,3 +323,24 @@ neutral cognition-item persistence：无 Action 只保存 owner-issued identity�
 order 与结构 sidecar，图仍只读既有 `present/feasible/residual/age` 中性字段，失效引用、row drift、
 eviction、death/remap 与旧 schema 全部 fail-closed。该切片只关闭 carrier/owner 子问题，不恢复
 自然实验，也不声称 Goal、comparison、solver、value 或深链压缩。
+
+## 13. v0.244 source-first：多证据 recall 生命周期是下一通用 owner 缺口
+
+v0.243 只完成了 ObjectiveItem carrier；重新盘点统一图的 recall 入口后发现，R4
+`K≤4` token block 的**一次 activation 接线**与**跨 activation evidence 生命周期**是
+两个不同问题。当前 `SubjectVMThoughtEventRecallRequest` 每行只有一个
+`excluded_event_id`，`SubjectVMCarriedRecallRequest` 只保存上一条 source event，
+ordered microstep 只排除上一轮结果；已有 `SubjectVMRecallVisitedSet` 还不是生产 runtime
+owner。因此下列通用链不能被宣称已实现：
+
+```text
+current fact → strict-prior evidence[0..K-1]
+             → next operation → further recall(exact visited/excluded)
+```
+
+治理必须先在现有 arena/request/carry/working-set 边界内择一 bounded、default-off、
+按 entity/subject 隔离的 lifecycle carrier，冻结 strict-prior、same-tick immutability、
+stable identity、row drift、death/remap、expiry、eviction、overflow、checkpoint/clone、
+cost 与 legacy schema-equivalence；不得新增第二 memory、Goal/priority/selector/stop、
+X/Y operator 或把 request 归零解释为完成。治理完成前自然 X/Y 实验与报告继续 HOLD，
+既有窄实现和 recording-only 面板只作 fallback/control/对照。

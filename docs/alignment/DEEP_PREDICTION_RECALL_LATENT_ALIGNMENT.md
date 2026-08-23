@@ -243,3 +243,31 @@ QE0/MS0/IT0 证明了 request carrier、bounded microstep 与 ordered ThoughtEve
 当前最小顺序是：R1 ordered operation carrier（已支持）→ R2 bounded entity/relation references（组件已支持）→ R3 pre-mask candidate/residual prediction → R4 multi-evidence working-set update（v0.230 仅关闭 activation 接线 component，visited/fact-addressed/next-operation 仍开放）→ R5 trajectory-depth compression。详细字段与切片 claim boundary 由 `docs/迭代/v0.201_实体神经认知架构恢复.md` 负责。
 
 其中第一项已由 R1 以 default-off component 关闭：每 activation 一条 operation，successive activation 以 checked ordinal 排序；全 active-row fixed budget 不由 operation silence 截断；Shared Recall 只在 consumer boundary 适配 request。R4 的 v0.225/v0.227 组件已能保留 selected event 的显式 entity/relation provenance，v0.228 又能保留 graph candidate target address，v0.229 可在 opt-in schema 保留 neutral result facts，v0.230 再让最多 K 个 distinct event token block 真正进入同一 activation，但不提供 relation meaning、candidate comparison、跨 chain visited/excluded 或通用 candidate consumer。后四项仍开放。尤其“R1 会继续 activation”或“R4 能读 K 个 event”都不等于 Goal/residual 已并存，也不等于同一 selected event 或 retained target/result 足以完成 A transfer 与 A—B relation 的求解。
+
+## 14. v0.244：多证据 recall 的跨 activation 生命周期尚未闭合
+
+v0.230 的 R4 component 已能在一次 activation 读取最多 `K≤4` 个 distinct
+strict-prior ThoughtEvent token，并由同一 arena 记录 parent/provenance；v0.243 又让
+没有 Action 的 ordered operation 拥有中性 ObjectiveItem 地址。这两项不能合并解释为
+“证据可以跨 activation 继续被使用”。source-first 审查确认：request 每行只有一个
+`excluded_event_id`，`SubjectVMCarriedRecallRequest` 只保存上一条 `source_event_id`，
+ordered microstep 只临时排除上一轮结果；`SubjectVMRecallVisitedSet` 仍是 helper/test
+组件，尚未成为按 entity/subject 隔离、可 checkpoint/clone 的 runtime owner。
+
+当前真实边界是：
+
+```text
+current fact → one-activation evidence block → next operation
+```
+
+而不是可复用的：
+
+```text
+current fact → evidence[0..K-1] → next operation
+             → further recall excluding exact consumed ids
+```
+
+因此本轮先治理 bounded evidence-lifecycle owner、strict-prior/same-tick 时序、stable
+identity/remap/expiry/eviction/overflow 与 legacy schema-equivalence；不引入第二 memory、
+Goal/priority/selector/semantic stop 或 X/Y 专用 solver。低成本 request 可持续产生，
+emission order 仍只是因果顺序。治理完成前，自然 X/Y 实验与报告保持 HOLD。

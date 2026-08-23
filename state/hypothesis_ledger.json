@@ -2767,6 +2767,69 @@
         }
       ],
       "note": "v0.243 关闭 carrier/owner 子问题：既有 ObjectiveItem owner 已实现 default-off neutral cognition-item persistence，focused 回归、治理检查与 bounded FULL 通过。自然 X/Y 实验与报告仍暂缓；本 issue 不授权 Goal、comparison、solver、value、request/contest/transfer/reproduction operator 或深链压缩，现有窄实现保留为 fallback/control/对照。"
+    },
+    {
+      "issue_id": "ISSUE-SUBJECT-NN-RECALL-EVIDENCE-LIFECYCLE",
+      "status": "ACTIVE_P0_GOVERNANCE",
+      "question": "Can bounded multi-evidence recall preserve exact visited/excluded evidence across activations and world ticks so evidence can constrain a next operation and further recall without a second memory or X/Y-specific solver?",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBNNRECALL-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "SUPPORTED_SINGLE_ACTIVATION_EXPOSURE_CROSS_ACTIVATION_OPEN",
+          "statement": "R4 can expose up to K distinct strict-prior token blocks in one activation, but the selected evidence set is not carried as a reusable bounded address into the next activation; current fact-to-next-operation evidence exposure is therefore incomplete.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-R4-MULTI-EVIDENCE-ACTIVATION",
+            "EVID-SUBJECT-NN-COGNITION-ITEM-PERSISTENCE",
+            "EVID-SUBJECT-NN-CROSS-ACTIVATION-RECALL-LIFECYCLE-AUDIT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNRECALL-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "P0_OWNER_GAP_ADMITTED_PENDING_SOURCE_AUDIT",
+          "statement": "Request/carry rows currently retain one excluded/source event and SubjectVMRecallVisitedSet is not a runtime-owned, entity/subject-isolated lifecycle state. A bounded owner is missing; adding a second memory or semantic selector is not justified.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-R4-MULTI-EVIDENCE-ACTIVATION",
+            "EVID-SUBJECT-NN-R4-CANDIDATE-RELATION-PROVENANCE-CARRIER",
+            "EVID-SUBJECT-NN-CROSS-ACTIVATION-RECALL-LIFECYCLE-AUDIT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNRECALL-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NOT_TESTED_NEUTRAL_RECALL_GOVERNANCE",
+          "statement": "Visited/excluded state is an address/lifecycle constraint only; this governance does not test Goal relevance, residual value, reward or semantic usefulness.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNRECALL-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_LIFECYCLE_ONLY",
+          "statement": "A cross-activation evidence carrier tests neither lifetime learning nor selection/trajectory compression; natural reports remain parked until the owner contract is valid.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-R5-STAGE-B-FORMAL"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNRECALL-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "P0_IDENTITY_TIMING_CAPACITY_CONTROLS_REQUIRED_NO_GENERATION_GATE",
+          "statement": "Without exact multi-event identity, strict-prior timing, same-tick immutability and explicit expiry/eviction/overflow/drop records, repeated recall cannot be distinguished from duplicate, future-leaking or row-rebound evidence. These are lifecycle controls, not X/Y support gates.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE",
+            "EVID-SUBJECT-NN-CROSS-ACTIVATION-RECALL-LIFECYCLE-AUDIT"
+          ],
+          "next_experiment_ids": []
+        }
+      ],
+      "note": "v0.244 P0–P2 source-first治理问题。自然 X/Y 实验与轻量报告保持 HOLD；先在现有 arena/request/carry 边界内择一 bounded default-off lifecycle owner，并冻结 strict-prior、same-tick、identity、capacity、cost 与 legacy schema-equivalence。不得新增 Goal、priority、selector、semantic stop、第二 memory 或 ASK/CONTEST/TRANSFER/REPRODUCE operator；既有窄实现保留为 fallback/control/对照。"
     }
   ],
   "mechanism_proposals": [
@@ -3229,6 +3292,23 @@
         "EVID-SUBJECT-NN-COGNITION-ITEM-PERSISTENCE"
       ],
       "note": "v0.243 实现完成并由 focused persistence/lifecycle/legacy-equivalence 回归、治理检查与 bounded core FULL 支持。default-off；same-tick working-set view immutable，new item next activation visible，stale/dead/remap/expiry/row-drift/eviction/ambiguous references fail closed。该机制只关闭 carrier/owner 子问题，所有自然 X/Y 实验与报告继续搁置，不构成 Goal、comparison、solver、value、failure recovery 或 trajectory-compression qualification；既有窄实现保留为 fallback/control/对照。"
+    },
+    {
+      "id": "MECH-SUBJECT-NN-CROSS-ACTIVATION-RECALL-EVIDENCE-LIFECYCLE",
+      "status": "P0_GOVERNANCE_ADMITTED_HYPOTHESIS_ONLY",
+      "mechanism_kind": "owner",
+      "statement": "Within the existing ThoughtEvent arena/request/carry boundary, provide one bounded default-off evidence-lifecycle carrier that preserves exact multi-event visited/excluded identity per entity/subject across the allowed activation/tick horizon, while keeping selection, graph emission order and ordinary policy/world ownership unchanged.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-R4-MULTI-EVIDENCE-ACTIVATION",
+        "EVID-SUBJECT-NN-COGNITION-ITEM-PERSISTENCE",
+        "EVID-SUBJECT-NN-CROSS-ACTIVATION-RECALL-LIFECYCLE-AUDIT"
+      ],
+      "existing_mechanisms_inadequate_reason": "R4 already delivers a bounded multi-event token block in one activation, and v0.243 supplies neutral item addresses, but the current request/carry ABI stores only one exclusion/source event and the visited helper has no production runtime lifecycle. No existing owner therefore explains how exact consumed evidence remains excluded while a later operation issues further recall after row movement, tick boundaries or lifecycle changes.",
+      "next_experiment_id": null,
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-CROSS-ACTIVATION-RECALL-LIFECYCLE-AUDIT"
+      ],
+      "note": "治理准入但尚未实现；先比较 bounded multi-exclusion request/carry 与 runtime-owned visited reference 两个边界，择一后再写实现合同。必须记录 source tick、stable entity/subject、exact event-id set、serial、age/expiry、overflow/eviction/drop 与成本；stale/dead/remap/row-drift/同 tick future leakage 一律 fail-closed。不得引入第二 memory、Goal/priority/selector/semantic stop 或 X/Y 专用 operator；自然 X/Y 实验与报告继续 HOLD。"
     }
   ],
   "mechanism_admission_rule": {
