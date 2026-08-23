@@ -2532,6 +2532,80 @@
         }
       ],
       "note": "v0.232.0 closes the strict ordered ThoughtEvent lifecycle owner with descendant-first eviction and exact validation. It is a shared-runtime component boundary only; no capability promotion is authorized before bounded FULL, and final-only T1–T8 plus other narrow implementations remain fallback/control/对照。"
+    },
+    {
+      "issue_id": "ISSUE-SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION",
+      "status": "ACTIVE_DESIGN_ADMITTED_IMPLEMENTATION_IN_PROGRESS",
+      "question": "Can the existing bounded entity/relation working-set owner preserve persistent neutral constraints/residuals alongside multiple graph-emitted candidate results and let later ordered operations address them without a selector, priority scalar, second memory or fixture-specific solver?",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBNNITEM-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "OPEN_ITEM_FEATURE_EXPOSURE",
+          "statement": "Objective facts and candidate results may exist in ordinary world/pre-mask owners but are not exposed together as a bounded graph-visible item view; missing items, stale rows and retention expiry must remain observable rather than repaired by labels.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-TRAJECTORY-OBSERVATION",
+            "EVID-SUBJECT-NN-WORLD-INTENT-ORDERED-FACT-CARRY"
+          ],
+          "next_experiment_ids": [
+            "SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION"
+          ]
+        },
+        {
+          "id": "HYP-SUBNNITEM-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "SUPPORTED_GENERIC_OBJECTIVE_ITEM_OWNER_GAP",
+          "statement": "v0.229 retains only one latest result per entity slot and v0.232 fixes only ThoughtEvent ancestry; no existing owner preserves a persistent neutral item/residual plus multiple candidate records and exact continuation address across ordered activations.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-CANDIDATE-RESULT-FACT-PERSISTENCE",
+            "EVID-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE",
+            "EVID-SUBJECT-NN-R5-STAGE-B-FORMAL"
+          ],
+          "next_experiment_ids": [
+            "SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION"
+          ]
+        },
+        {
+          "id": "HYP-SUBNNITEM-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NOT_TESTED_NEUTRAL_ITEM_ROUTE",
+          "statement": "A retained signed residual is still an Objective-Fact, not a Goal, reward or value. The route must leave relevance and long-term interpretation to the graph and later ordinary evidence.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-CANDIDATE-RESULT-FACT-PERSISTENCE",
+            "EVID-PRED-GOAL-PC1-DEVELOPMENT"
+          ],
+          "next_experiment_ids": [
+            "SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION"
+          ]
+        },
+        {
+          "id": "HYP-SUBNNITEM-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_RECORDING_ONLY_FIRST",
+          "statement": "Even a complete item route may not be learned, reused or compressed by lifetime plasticity/selection; item substrate implementation cannot be interpreted as trajectory learning.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-R5-STAGE-B-FORMAL",
+            "EVID-SUBJECT-NN-NATURAL-TRAJECTORY-OBSERVATION"
+          ],
+          "next_experiment_ids": [
+            "SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION"
+          ]
+        },
+        {
+          "id": "HYP-SUBNNITEM-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "OPEN_NO_GENERATION_HARD_GATE",
+          "statement": "A multi-item recording can still be explained by current observation, harness-side target choice or hidden ranking. Exact item identity, emission order, stale/dead cuts and observer-only X/Y→A→B classification are required; the chain itself is not a support gate.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-TRAJECTORY-OBSERVATION",
+            "EVID-SUBJECT-NN-WORLD-INTENT-ORDERED-FACT-CARRY"
+          ],
+          "next_experiment_ids": [
+            "SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION"
+          ]
+        }
+      ],
+      "note": "v0.233 starts governance for a generic ObjectiveItem substrate/route. It must reuse the existing R2 working-set owner, preserve graph emission order, avoid comparison/priority/semantic stop and retain all narrow implementations as fallback/control. No natural X/Y→A→B qualification is implied."
     }
   ],
   "mechanism_proposals": [
@@ -2909,6 +2983,22 @@
         "EVID-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE"
       ],
       "note": "Strict ordered lifecycle remains default-off and requires bounded FULL before promotion. Final-only T1–T8, R3/E2/E3/E4/E5/R5, v0.224, provenance, recording-only and multi-evidence implementations remain fallback/control/对照. This owner does not add Goal/residual semantics, comparison, priority, stop, relation inference, generic operator, solver, value, planning or topology."
+    },
+    {
+      "id": "MECH-SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION",
+      "status": "DESIGN_ADMITTED_IMPLEMENTATION_IN_PROGRESS",
+      "mechanism_kind": "owner",
+      "statement": "Extend the existing bounded R2 entity/relation working-set owner with a neutral, bounded ObjectiveItem address surface that can retain persistent fact/residual items and multiple graph-emitted candidate records in cognition emission order, while exposing only neutral fact features to the Subject Graph and keeping identity/provenance structural.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-CANDIDATE-RESULT-FACT-PERSISTENCE",
+        "EVID-SUBJECT-NN-WORLD-INTENT-ORDERED-FACT-CARRY",
+        "EVID-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE",
+        "EVID-SUBJECT-NN-NATURAL-TRAJECTORY-OBSERVATION"
+      ],
+      "existing_mechanisms_inadequate_reason": "The existing one-latest-per-entity candidate-result sidecar cannot retain repeated candidates for one address, has no shared persistent item/residual identity, and provides no exact continuation handle for a later ordered operation. ThoughtEvent ancestry repair protects event lifetime but does not own objective candidate content. Adding a generic bounded item owner is therefore required to make the next neural capability check possible; a target-specific solver, selector or ranking table would not explain the owner gap and would violate the observation-anchor boundary.",
+      "next_experiment_id": "SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION",
+      "evidence_ids": [],
+      "note": "Admission only. Implementation must remain default-off, schema-isolated and legacy-equivalent. Item order is graph emission/cognition ordinal; no comparison, winner, priority, semantic stop, Goal label, operator semantics, second memory or production shortcut is admitted. Existing one-latest result, R3/E2/E3/E4/E5, v0.224 and recording-only paths remain fallback/control."
     }
   ],
   "mechanism_admission_rule": {

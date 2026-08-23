@@ -6,15 +6,15 @@
 
 ## 1. 当前活动任务
 
-- active experiment：`SUBJECT-NN-R5-STAGE-B`。
-- machine status：`COMPLETE_FORMAL_SUPPORTED`。
+- active experiment：`SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION`。
+- machine status：`DESIGN_ADMITTED_IMPLEMENTATION_IN_PROGRESS`。
 - **stage-b 已关闭**：canonical target（sha256 `2dcd2901…`）下 formal 面板 G6 于 fresh seeds `77201..77204` **4/4 全门支持**，runner 与独立 raw-only assessor 一致：
   - 深链 fixture：G1 学习发生；G2 probe ordinal 1 < 基线；G3 reversal 切换可行候选执行；G4 置换保持；G5-credit 方向成立；
   - G5M recall fixture：intact/credit-cut 48/48 完成，memory-cut 0/48——完成严格依赖 arena 内证据。
   - 边界：单主体 founder fixture 的 ordinals/completion 二维压缩测量；无 general solver/planning/value/topology 声明。
 - Git work type：`[EVOLVE-SUBJECT]`。
 - `PRED-OA0` 保持 `HOLD_USER_REPRIORITIZED`。
-- next experiment：`SUBJECT-NN-WORLD-INTENT`（v0.232.0 已先完成 ordered ThoughtEvent ancestry/retention/eviction owner 治理，再决定是否提出新的主体机制）；已完成的 `SUBJECT-NN-WORLD-INTENT-ORDERED-FACT-CARRY` panel 使用最小中性 transport、default-off residual/resource control、candidate target identity、candidate-result fact persistence 与 R4 bounded multi-evidence token-block route。v0.226 已交付 study-local recording-only 自然轨迹观察：固定角色中立随机 graph、8 个固定 seed、每 seed 64 ticks；panel summary 保留 addressed candidate、pre-mask residual、ordinary targeted route 的命中与未命中。该观察不构成自然 `X/Y→A→B`、Goal、solver、value、planning、selection 或 topology 能力资格；v0.226.0 补齐 active-row provenance，v0.227.0 补齐 selected event 的显式 relation provenance consumer，v0.228.0 补齐 graph candidate target 的中性地址保留，v0.229.0 在 opt-in schema 中补齐中性 result facts 的跨 tick owner 边界，v0.230.0 将 R4 distinct-event token block 接入 activation，v0.231.0 又让每个 ordered activation 的 candidate residual 在下一 activation 真实回流，并让自然 runner 按 active schema 暴露全部 input width；v0.232 panel-local 治理冻结 ThoughtEvent `capacity=64/retention=48` 后完成 16 seeds×256 ticks，保留 12,288 个 ordered activation steps 与 225,248 个中性 candidate/residual rows，但 failure 后 target switch 仍为 0；v0.232.0 将 strict ordered row 的 parent expiry 改为 descendant-first fail-closed cascade，并加入 ancestry consistency 校验，同时保留 final-only T1–T8 窄路径的 fallback/control 字节语义；这只关闭 shared lifecycle owner 风险，不新增主体求解能力。旧版 `SUBJECT-NN-WORLD-INTENT` 作为父路线标识保留在历史与兼容说明中。
+- 当前治理从 v0.233 `SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION` 开始：在既有 R2 working-set owner 内补一个 default-off、bounded、neutral 的 ObjectiveItem 地址面，使持久事实/残差与多个 graph-emitted candidate 能按 emission order 共存，并为下一 ordered operation 提供 exact continuation address。它不加入 Goal 标签、比较/winner、priority、semantic stop、第二 memory、solver 或 world operator；旧的 one-latest result、R3/E2/E3/E4/E5/R5、v0.224 与 recording-only 路径保留为 fallback/control。完成 owner/lifecycle/legacy-equivalence 与 bounded FULL 后，再进入 `SUBJECT-NN-WORLD-INTENT`；v0.226/v0.232 的自然观察仍不构成 `X/Y→A→B` 资格。
 R0 已冻结的生产观察锚点不变；它用于暴露能力边界，不是要求网络预先生成的固定步骤：
 ```text
 persistent reproduction Goal(X,Y)

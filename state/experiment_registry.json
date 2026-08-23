@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-R5-STAGE-B",
+  "active_experiment_id": "SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION",
   "next_experiment_ids": [
     "SUBJECT-NN-WORLD-INTENT"
   ],
@@ -3713,6 +3713,52 @@
       "next_experiment_ids": [],
       "interpretation": "v0.231 closes only a generic phase/width exposure route; v0.232 completes one role-neutral recording-only panel after a capacity preflight; v0.232.0 closes the strict ordered ThoughtEvent ancestry owner without changing the panel's semantic boundary. Natural target-switch, Goal persistence, comparison, solver, value, learning compression, selection, generalization and topology remain open.",
       "result_summary": "v0.232 panel uses candidate-result input width=78, R4 K=2, ThoughtEvent capacity=64 and retention=48; fixed seeds 92001..92016 over 256 ticks complete with 12,288 ordered activation steps and 225,248 ordered candidate/residual rows. Ordinary targeted route=1,334 (success=1,275, failure=59), target change after failure=0. capacity=12 fails closed at tick 150 in the preflight and is retained only as a lifecycle control; v0.232.0 makes strict ordered expiry descendant-first and validates parent/child bookkeeping. No capability promotion or generation rule change is authorized; existing narrow fixtures remain default-off fallback/control."
+    },
+    {
+      "id": "SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION",
+      "status": "DESIGN_ADMITTED_IMPLEMENTATION_IN_PROGRESS",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "source_doc": "docs/迭代/v0.233_实体ObjectiveItem与候选推进治理.md",
+      "purpose": "Close the generic content-owner gap after v0.232: retain persistent neutral fact/residual items and multiple graph-emitted candidate records in the existing bounded working-set owner, preserving emission order and exact continuation addresses without candidate comparison or a fixture-specific solver.",
+      "stop_conditions": [
+        "Stop if Goal/correct-target/X/Y/A/B/energy-value labels, semantic operator meanings, winner/comparison, priority scalar or semantic stop enter SubjectVM, world or generation.",
+        "Stop if the route adds a second memory/GoalNetwork/Q/planner/selector, bypasses ordinary policy mask/sampling/arbitration/settlement, or changes legacy/disabled bytes.",
+        "Stop if identity is inferred from dense rows, owner rows, tag co-occurrence or observer output, or if stale/dead/remapped/expired items do not fail closed.",
+        "Stop if item retention/capacity or candidate count is adapted from recording hit rate, or if the X/Y→A→B observation anchor becomes a generation or qualification hard gate.",
+        "Stop before any natural-chain claim if focused owner/lifecycle/legacy-equivalence tests or impact-required bounded FULL fail."
+      ],
+      "support_conditions": [
+        "Existing R2 working-set owner can retain bounded neutral items with persistent residual/fact state and multiple candidate records in graph emission/cognition ordinal order.",
+        "Graph-visible item features are limited to neutral presence/feasibility/signed residual/age; stable item, target, parent, Action, arguments and provenance remain structural sidecars.",
+        "A later ordered operation can address an exact retained item/candidate and emit a new ordinary candidate proposal without ranking or priority; ordinary policy/world owners remain authoritative.",
+        "Capacity, retention, row compaction, dead/remap, checkpoint/clone and legacy R2/result-persistence paths are deterministic and fail closed; narrow implementations remain fallback/control.",
+        "Focused mechanism tests, compile/governance checks and impact-required bounded FULL pass before a role-neutral recording-only panel is run."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNITEM-A-EXPOSURE",
+        "HYP-SUBNNITEM-B-OWNER",
+        "HYP-SUBNNITEM-C-VALUE",
+        "HYP-SUBNNITEM-D-SELECTION",
+        "HYP-SUBNNITEM-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "default-off extension of the existing R2 bounded entity/relation working-set owner and ordered candidate route; no second memory, Goal semantic owner, comparison/ranking, priority/stop, solver or world operator",
+      "mechanism_admission": {
+        "mechanism_kind": "owner",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-CANDIDATE-RESULT-FACT-PERSISTENCE",
+          "EVID-SUBJECT-NN-WORLD-INTENT-ORDERED-FACT-CARRY",
+          "EVID-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE",
+          "EVID-SUBJECT-NN-NATURAL-TRAJECTORY-OBSERVATION"
+        ],
+        "existing_mechanisms_inadequate_reason": "The current one-latest-per-entity result sidecar cannot retain repeated candidate attempts for one address, has no shared persistent fact/residual item identity, and offers no exact continuation handle to a later ordered operation. ThoughtEvent ancestry repair protects event lifetime but does not own objective candidate content. A generic bounded item owner is required before the next neural capability check; X/Y-specific solver wiring would not explain the owner gap."
+      },
+      "evidence_ids": [],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "next_experiment_ids": [],
+      "interpretation": "Design admission only. The first implementation must prove owner/lifecycle/transport invariants and neutral legacy equivalence. A later recording-only observation may note whether a role-neutral finite substrate emits multi-step candidates, but no X/Y→A→B, Goal, solver, planning, value, selection or generalization qualification is authorized.",
+      "result_summary": "Not run."
     }
   ]
 }

@@ -52,6 +52,12 @@ v0.232.0 已治理 strict ordered row 的 parent 生命周期：age eviction 先
 仍保留旧 fallback/control 语义。该组件不把 result fact 变成 Goal，也不新增 priority、
 semantic stop、selector 或 solver。
 
+v0.233 将下一实现边界收窄为通用 ObjectiveItem owner：在既有 R2 working set 中让中性
+fact/residual 与多个 candidate 记录按 graph emission order 共存，并允许后续 operation
+通过 exact item address 继续产生普通候选提案。这里的 item 不是 `goal` 标签，residual
+不是 value；不新增比较器、priority、stop、第二 memory 或 solver。自然 `X/Y→A→B`
+仍仅是 observer 观察锚点，窄 R3/E2/E3/E4/E5/R5 与 v0.224 routes 继续作为对照。
+
 ## 3. Goal 不新增 owner，但也不是任意 token 的同义词
 
 禁止新增 `GoalNetwork`、固定 Goal coordinate、Goal bit、planner/Q owner 或第二套 memory owner。

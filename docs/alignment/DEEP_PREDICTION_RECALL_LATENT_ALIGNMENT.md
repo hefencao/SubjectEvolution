@@ -70,6 +70,11 @@ v0.232.0 已在 strict ordered lifecycle 中按 descendant-first 清理 age-expi
 final-only legacy/K=0 路径继续作为 fallback/control。它只关闭共享生命周期 owner 风险，
 不改变多事件语义、Goal/residual 并存、candidate comparison 或下一 operation 形成仍开放的边界。
 
+v0.233 的下一 owner 只保留 bounded ObjectiveItem 的 neutral residual/fact 与 exact
+continuation address；多个 item 由 emission order 共存，不在 middleware 里排名。它为
+后续 deep prediction/recall 检查提供内容底物，但不预装 A/B、Goal、query 或 solver，窄
+fixture 继续作为 fallback/control。
+
 当前已关闭的最小接线形态是：
 
 ```text

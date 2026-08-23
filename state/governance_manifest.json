@@ -31,12 +31,12 @@
   ],
   "active_research_line": "SUBJECT-NN-R3-PRE-MASK-CANDIDATE-RESIDUAL",
   "active_task": {
-    "id": "SUBJECT-NN-R5-STAGE-B",
+    "id": "SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION",
     "type": "EXPERIMENT",
-    "status": "COMPLETE_FORMAL_SUPPORTED",
-    "purpose": "Stage-b closed (formal 4/4); CAP registered; E6 Part B delivered; continuous probe remains recording-only with P0 metric/row-integrity defects governed; SUBJECT-NN-WORLD-INTENT delivered minimum neutral transport, default-off pre-mask/resource control, v0.228 candidate target identity persistence, v0.229 opt-in candidate-result fact persistence, v0.230 multi-evidence activation and v0.231 ordered candidate-fact carry/input-width wiring; v0.232 completed the role-neutral ordered panel after a ThoughtEvent capacity preflight, and v0.232.0 closed the strict ordered ThoughtEvent ancestry lifecycle owner while E6 per-match staging lifecycle, persistent Goal/residual semantics, candidate comparison, relation/operator semantics and general solver remain open. v0.226/v0.232 natural trajectories remain recording-only."
+    "status": "DESIGN_ADMITTED_IMPLEMENTATION_IN_PROGRESS",
+    "purpose": "v0.233 starts governance and implementation of a generic bounded ObjectiveItem owner over the existing R2 working set: persistent neutral fact/residual items, multiple graph-emitted candidates, exact continuation addresses and emission-order carry. It does not add Goal labels, comparison, priority, stop, second memory, solver or world operator; v0.232 lifecycle and all narrow implementations remain fallback/control."
   },
-  "active_experiment_id": "SUBJECT-NN-R5-STAGE-B",
+  "active_experiment_id": "SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION",
   "next_experiment_ids": [
     "SUBJECT-NN-WORLD-INTENT"
   ],

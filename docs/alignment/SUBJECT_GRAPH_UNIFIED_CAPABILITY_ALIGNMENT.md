@@ -88,6 +88,14 @@ padding 与 `child_reference_count` 一致性；final-only T1–T8 的旧字节�
 fallback/control。该修复只恢复 ThoughtEvent 生命周期完整性，不增加 Goal、candidate
 comparison、relation inference 或自然 `X/Y→A→B` 求解能力。
 
+v0.233 开始治理内容层缺口：复用同一个 R2 working-set owner 增加 bounded
+ObjectiveItem 地址面，使持久中性 fact/residual 与多个 graph-emitted candidate 能按
+emission order 共存，并为后续 ordered operation 保留 exact continuation address。该
+设计不是第二 memory 或 GoalNetwork；graph 只看到 presence/feasible/signed residual/age，
+stable item/target/parent/Action/argument/ordinal 留在 structural sidecar。candidate
+comparison、winner、priority、semantic stop、通用 operator 与自然 `X/Y→A→B` 资格仍开放。
+具体停止/支持条件只在 `docs/迭代/v0.233_实体ObjectiveItem与候选推进治理.md` 维护。
+
 ### 3.3 feedback / response knowledge
 
 FB-I1、A9/A6 carrier 与 K1/K2 response copies 都应只作为同一 Subject Graph 的低语义 ingress。raw physical sign、Action identity、objective fact 不具有 designer-defined good/bad 价值；K3 preference、best-response、Top-k 不得成为 active Subject-VM authority。

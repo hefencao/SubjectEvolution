@@ -177,6 +177,11 @@ v0.232.0 又把 strict ordered ancestry 的 age eviction 改为 descendant-first
 fallback/control 的历史字节语义不变。该生命周期修复不改变 prediction context 的中性边界，
 也不产生 Goal、candidate comparison 或 relation operator。
 
+v0.233 的 ObjectiveItem 设计补的是有界内容寻址与生命周期，不是 prediction selector：
+item 的 stable identity/parent/ordinal 只做 structural join，graph-visible 部分保持中性
+fact/residual/age。它必须服从 strict-prior 与 world-boundary 时序，不能把未来结果、正确
+target 或 observer classification 送回当前 prediction。
+
 ## 7. 下一 source-first 审查顺序
 
 在新增实验或机制前，依次回答：

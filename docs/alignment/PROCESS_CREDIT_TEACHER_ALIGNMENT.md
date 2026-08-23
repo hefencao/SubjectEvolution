@@ -187,3 +187,8 @@ v0.232.0 的 strict ordered ancestry cascade 与内部一致性校验只修复 T
 生命周期 owner；final-only T1–T8 fallback/control 的旧 accounting/report 字节语义保持
 不变。因此它不提供 process-credit、Goal persistence、candidate comparison 或深链压缩证据，
 后续仍须等待可核验的 step content 与 ordinary outcome。
+
+v0.233 的 ObjectiveItem 只提供中性 step content 与 exact continuation sidecar；它不产生
+process score、Goal label、correct subgoal 或 winner。process credit 仍须绑定真实获得的
+cognition identity 与 objective/other-entity/self evidence，不能按 ordinal、A/B 槽位或
+residual 符号直接奖励。
