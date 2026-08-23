@@ -833,7 +833,7 @@
       "evidence_ids": [
         "EVID-SUBJECT-NN-WORLD-INTENT-CANDIDATE-TRAJECTORY-OBSERVER"
       ],
-      "supports": "A wider recording-only view retains ordinary and non-ordinary graph candidates with non-zero targets, joins stable proposer identity only through unique candidate policy_intent_id/intent_id to ObjectiveEvent.entity_id, matches residual only by exact row/action/target/cognition_ordinal, and folds repeated target emissions into descriptive episodes while preserving missing/ambiguous/lifecycle-unknown records",
+      "supports": "A wider recording-only view retains ordinary and non-ordinary graph candidates with non-zero targets, joins stable proposer identity only through unique candidate policy_intent_id/intent_id to ObjectiveEvent.entity_id, matches residual only by exact row/action/target/cognition_ordinal, folds repeated target emissions into descriptive episodes, and classifies unavailable residual sidecars as absent-source, key-missing, target-mismatch or key-ambiguous without guessing lifecycle causes",
       "does_not_support": "Failure-conditioned recovery, natural target switching, X/Y→A→B, Goal persistence or completion, candidate comparison/ranking/priority, generic request/contest/transfer/reproduction operator, relation inference, solver/planning/value/Q, trajectory compression, selection, generalization or topology. The 16-transition observation is not a qualification gate; existing narrow one-latest, R3/E2/E3/E4/E5/R5, v0.224, ObjectiveItem, feedback-context and width-74 panels remain fallback/control/对照."
     }
   ]

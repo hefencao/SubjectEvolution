@@ -20,7 +20,7 @@ from pathlib import Path
 from typing import Any, Iterable
 
 
-ANALYSIS_SCHEMA = "se-subject-vm-neutral-candidate-trajectory-observer-v1"
+ANALYSIS_SCHEMA = "se-subject-vm-neutral-candidate-trajectory-observer-v2"
 PANEL_SCHEMAS = frozenset(
     {
         "se-subject-vm-objective-item-trajectory-panel-v1",
@@ -49,7 +49,12 @@ def _event_index(record: dict[str, Any]) -> tuple[dict[int, dict[str, Any]], set
     return index, ambiguous
 
 
-def _residual_index(record: dict[str, Any]) -> tuple[dict[tuple[int, int, int, int], dict[str, Any]], int]:
+def _residual_index(
+    record: dict[str, Any],
+) -> tuple[
+    dict[tuple[int, int, int, int], dict[str, Any]],
+    set[tuple[int, int, int, int]],
+]:
     """Index a unique exact residual sidecar; duplicate keys are not guessed."""
 
     index: dict[tuple[int, int, int, int], dict[str, Any]] = {}
@@ -67,7 +72,7 @@ def _residual_index(record: dict[str, Any]) -> tuple[dict[tuple[int, int, int, i
             index[key] = residual
     for key in ambiguous:
         index.pop(key, None)
-    return index, len(ambiguous)
+    return index, ambiguous
 
 
 def _candidate_rows(record: dict[str, Any]) -> tuple[list[dict[str, Any]], dict[str, int]]:
@@ -80,6 +85,10 @@ def _candidate_rows(record: dict[str, Any]) -> tuple[list[dict[str, Any]], dict[
         "residual_joined": 0,
         "residual_unavailable": 0,
         "ambiguous_residual_keys": 0,
+        "residual_sidecar_absent": 0,
+        "residual_key_missing": 0,
+        "residual_target_mismatch": 0,
+        "residual_key_ambiguous": 0,
     }
     source_records = record.get("tick_records")
     if not isinstance(source_records, list):
@@ -88,7 +97,7 @@ def _candidate_rows(record: dict[str, Any]) -> tuple[list[dict[str, Any]], dict[
         events, ambiguous_events = _event_index(source)
         residuals, ambiguous_residuals = _residual_index(source)
         accounting["ambiguous_proposer_keys"] += len(ambiguous_events)
-        accounting["ambiguous_residual_keys"] += ambiguous_residuals
+        accounting["ambiguous_residual_keys"] += len(ambiguous_residuals)
         for candidate in source.get("candidate_emissions", ()):
             target_id = int(candidate.get("target_entity_id", 0))
             if target_id == 0:
@@ -115,6 +124,33 @@ def _candidate_rows(record: dict[str, Any]) -> tuple[list[dict[str, Any]], dict[
             residual = residuals.get(residual_key)
             if residual is None:
                 accounting["residual_unavailable"] += 1
+                if residual_key in ambiguous_residuals:
+                    accounting["residual_key_ambiguous"] += 1
+                elif not source.get("pre_mask_residuals"):
+                    # The runtime/observer emitted a candidate but exported
+                    # no residual rows for this source tick.  Keep this
+                    # distinct from a malformed or mismatched residual key;
+                    # lifecycle clearing can legitimately produce this seam.
+                    accounting["residual_sidecar_absent"] += 1
+                else:
+                    same_row_action_ordinal = [
+                        item
+                        for item in source.get("pre_mask_residuals", ())
+                        if (
+                            int(item["row"]),
+                            int(item["action_id"]),
+                            int(item["cognition_ordinal"]),
+                        )
+                        == (
+                            residual_key[0],
+                            residual_key[1],
+                            residual_key[3],
+                        )
+                    ]
+                    if same_row_action_ordinal:
+                        accounting["residual_target_mismatch"] += 1
+                    else:
+                        accounting["residual_key_missing"] += 1
             else:
                 accounting["residual_joined"] += 1
             rows.append(
@@ -229,6 +265,12 @@ def analyze_report(report: dict[str, Any]) -> dict[str, Any]:
         ],
         "ambiguous_proposer_key_count": accounting["ambiguous_proposer_keys"],
         "ambiguous_residual_key_count": accounting["ambiguous_residual_keys"],
+        "residual_unavailable_reason_counts": {
+            "sidecar_absent": accounting["residual_sidecar_absent"],
+            "key_missing": accounting["residual_key_missing"],
+            "target_mismatch": accounting["residual_target_mismatch"],
+            "key_ambiguous": accounting["residual_key_ambiguous"],
+        },
         "transitions": transitions,
         "target_lifecycle_follow_up_required": any(
             item["later"].get("target_present_after_step") is None
@@ -267,6 +309,12 @@ def analyze_paths(paths: Iterable[str | Path]) -> dict[str, Any]:
         "ambiguous_proposer_key_count",
         "ambiguous_residual_key_count",
     )
+    residual_reason_keys = (
+        "residual_sidecar_absent",
+        "residual_key_missing",
+        "residual_target_mismatch",
+        "residual_key_ambiguous",
+    )
     return {
         "schema": ANALYSIS_SCHEMA,
         "panel_schemas": sorted({str(result["panel_schema"]) for result in per_seed}),
@@ -275,6 +323,12 @@ def analyze_paths(paths: Iterable[str | Path]) -> dict[str, Any]:
         **{
             key: int(sum(int(result[key]) for result in per_seed))
             for key in sums
+        },
+        "residual_unavailable_reason_counts": {
+            name.removeprefix("residual_"): int(
+                sum(int(result["accounting"][name]) for result in per_seed)
+            )
+            for name in residual_reason_keys
         },
         "seeds_with_target_transition": sum(
             int(result["target_transition_count"] > 0) for result in per_seed

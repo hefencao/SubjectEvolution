@@ -123,9 +123,9 @@ P0：exact item target 已经由 live owner slot 接入 ordinary candidate，Act
 
 ### 2.12 `v0.239` 更宽 candidate 轨迹观察后的优先级治理
 
-本轮修正 v0.238 的窄筛选：observer 同时保留 ordinary/non-ordinary candidate，不改变 SubjectVM/world。P0：只用显式 `policy_intent_id/intent_id → ObjectiveEvent.entity_id` 唯一 join，6 条无法 join 继续保留；P1：出现 16 条 folded different-target transition（4 个 source），但 `negative residual → different target=0`、`ordinary failure → different target=0`，且 1,885 条 residual sidecar unavailable；P1：`cognition_ordinal`/emission order 只作 causal order，不是 priority scalar；P2：Goal/value/selection/深链压缩未测试。
+本轮修正 v0.238 的窄筛选：observer 同时保留 ordinary/non-ordinary candidate，不改变 SubjectVM/world。P0：只用显式 `policy_intent_id/intent_id → ObjectiveEvent.entity_id` 唯一 join，6 条无法 join 继续保留；P1：出现 16 条 folded different-target transition（4 个 source），但 `negative residual → different target=0`、`ordinary failure → different target=0`，且 1,885 条 residual sidecar unavailable；v2 analyzer 显示这 1,885 条全部是 source tick 无 residual sidecar，exact key 缺失/target mismatch/exact key 歧义均为 0，未把原因猜成 lifecycle 事件；P1：`cognition_ordinal`/emission order 只作 causal order，不是 priority scalar；P2：Goal/value/selection/深链压缩未测试。
 
-治理动作：不把 transition 当 A/B、Goal、winner 或资格门，不调 graph/capacity/ports，不新增 comparison/selector/X/Y operator；先审查 residual sidecar、ordinal、parent/target lifecycle 的通用 owner。结果与设计 owner 为 `docs/results/SUBJECT_NN_WORLD_INTENT_CANDIDATE_TRAJECTORY_OBSERVER.md`、`studies/d1z_subject_vm_objective_item_trajectory_panel_v1/analyze_candidate_trajectory.py`、`docs/迭代/v0.239_实体WorldIntent中性candidate轨迹观察治理.md`；旧 target-switch observer、width-74 control 与其它窄实现继续作 fallback/control/对照。
+治理动作：不把 transition 当 A/B、Goal、winner 或资格门，不调 graph/capacity/ports，不新增 comparison/selector/X/Y operator；已先在 study-local analyzer 增加 fail-closed 的 residual unavailable 原因计数，当前不修改 SubjectVM/world；后续只审查 producer/lifecycle recording seam、ordinal、parent/target lifecycle 的通用 owner。结果与设计 owner 为 `docs/results/SUBJECT_NN_WORLD_INTENT_CANDIDATE_TRAJECTORY_OBSERVER.md`、`studies/d1z_subject_vm_objective_item_trajectory_panel_v1/analyze_candidate_trajectory.py`、`docs/迭代/v0.239_实体WorldIntent中性candidate轨迹观察治理.md`；旧 target-switch observer、width-74 control 与其它窄实现继续作 fallback/control/对照。
 ## 3. X/Y→A→B 当前识别问题
 以下链是用于识别能力边界的观察锚点（若自然出现），不是要求网络预先生成的固定步骤：
 ```text

@@ -125,3 +125,42 @@ def test_candidate_trajectory_accepts_nonordinary_candidate_without_selector():
     result = module.analyze_report(record)
     assert result["identity_bound_targeted_candidate_count"] == 1
     assert result["ordinary_failure_to_different_target_count"] == 0
+
+
+def test_candidate_trajectory_distinguishes_absent_residual_sidecar():
+    module = _module()
+    record = _record(include_later_event=False)
+    record["pre_mask_residuals"] = []
+    result = module.analyze_report(record)
+    assert result["residual_unavailable_targeted_candidate_count"] == 1
+    assert result["residual_unavailable_reason_counts"] == {
+        "sidecar_absent": 1,
+        "key_missing": 0,
+        "target_mismatch": 0,
+        "key_ambiguous": 0,
+    }
+
+
+def test_candidate_trajectory_distinguishes_target_mismatch_and_ambiguous_key():
+    module = _module()
+    record = _record(include_later_event=False)
+    record["pre_mask_residuals"][0]["target_entity_id"] = 999
+    result = module.analyze_report(record)
+    assert result["residual_unavailable_reason_counts"] == {
+        "sidecar_absent": 0,
+        "key_missing": 0,
+        "target_mismatch": 1,
+        "key_ambiguous": 0,
+    }
+
+    ambiguous = _record(include_later_event=False)
+    ambiguous["pre_mask_residuals"].append(
+        dict(ambiguous["pre_mask_residuals"][0])
+    )
+    result = module.analyze_report(ambiguous)
+    assert result["residual_unavailable_reason_counts"] == {
+        "sidecar_absent": 0,
+        "key_missing": 0,
+        "target_mismatch": 0,
+        "key_ambiguous": 1,
+    }

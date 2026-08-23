@@ -2617,7 +2617,7 @@
           "id": "HYP-SUBNNWORLD-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
           "status": "P1_FEEDBACK_CONTEXT_SUPPORTED_GENERIC_EXPOSURE_OPEN",
-          "statement": "The ordinary resolver and ObjectiveEvent contained target, argument, resolution and physical facts that were not exposed together with the pre-mask residual/item view at the next activation. v0.237 adds and validates a schema-gated exact parent-bound event/tick/success context; the v0.238 fixed panel and wider v0.239 observer expose limited target-address variation but no identifiable failure/residual-conditioned switch, so broader target-conditioned exposure remains open rather than being inferred from either zero or nonzero transition counts.",
+            "statement": "The ordinary resolver and ObjectiveEvent contained target, argument, resolution and physical facts that were not exposed together with the pre-mask residual/item view at the next activation. v0.237 adds and validates a schema-gated exact parent-bound event/tick/success context; the v0.238 fixed panel and wider v0.239 observer expose limited target-address variation but no identifiable failure/residual-conditioned switch. v2 analysis shows every unavailable residual is a source-tick sidecar absence, with no exact-key missing, target-mismatch or duplicate-key evidence; producer/lifecycle exposure remains open rather than being inferred from either zero or nonzero transition counts.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-WORLD-INTENT-SOURCE-REVIEW",
             "EVID-SUBJECT-NN-WORLD-INTENT-PARENT-PROVENANCE",
@@ -2632,7 +2632,7 @@
           "id": "HYP-SUBNNWORLD-B-OWNER",
           "class": "B_owner_missing",
           "status": "P1_FEEDBACK_CONTEXT_OWNER_SUPPORTED_GENERIC_OPERATOR_OPEN",
-          "statement": "The fallback residual parent-provenance omission is closed by v0.236, and v0.237 admits only a reusable exact parent-bound feedback-context owner on existing ObjectiveItems. The v0.238 observer found 79 identity-bound failures but no later different-target emission; v0.239 finds only a small neutral transition trace with no failure/residual conditioning and incomplete residual sidecars. This does not authorize a target-specific operator. No generic request/contest/transfer/reproduction operator is admitted; existing SHARE and inherited SubjectObjectIntentSystem remain narrow/control boundaries.",
+            "statement": "The fallback residual parent-provenance omission is closed by v0.236, and v0.237 admits only a reusable exact parent-bound feedback-context owner on existing ObjectiveItems. The v0.238 observer found 79 identity-bound failures but no later different-target emission; v0.239 finds only a small neutral transition trace with no failure/residual conditioning. v2 analysis narrows the incomplete residual sidecars to source-tick absence (exact-key missing, target-mismatch and duplicate-key evidence are zero), but does not identify the producer/lifecycle cause. This does not authorize a target-specific operator. No generic request/contest/transfer/reproduction operator is admitted; existing SHARE and inherited SubjectObjectIntentSystem remain narrow/control boundaries.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-WORLD-INTENT-SOURCE-REVIEW",
             "EVID-SUBJECT-NN-WORLD-INTENT-PARENT-PROVENANCE",
@@ -2670,7 +2670,7 @@
           "id": "HYP-SUBNNWORLD-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
           "status": "P1_TARGET_SWITCH_NOT_IDENTIFIED_NO_HARD_GATE",
-          "statement": "A candidate/feedback record can still be explained by current observation, inherited narrow SHARE semantics, harness-side target choice or target lifecycle changes. The v0.238 observer requires a unique stable proposer join and found zero target switches, while v0.239 finds 16 folded transitions but no identifiable failure/residual conditioning and 1,885 unavailable residual sidecars; these remain identifiability/exposure observations, not proof that the chain can or cannot occur. Exact item/target/argument/ordinal joins, stale/dead/row-drift/lifecycle fail-closed behavior and observer-only natural-chain notes remain required; X/Y→A→B is not a generation or qualification gate.",
+            "statement": "A candidate/feedback record can still be explained by current observation, inherited narrow SHARE semantics, harness-side target choice or target lifecycle changes. The v0.238 observer requires a unique stable proposer join and found zero target switches, while v0.239 finds 16 folded transitions but no identifiable failure/residual conditioning and 1,885 unavailable residual sidecars. v2 shows all unavailable entries are source-tick sidecar absence, without exact-key mismatch or ambiguity, but does not prove why the producer/lifecycle seam omitted them; these remain identifiability/exposure observations, not proof that the chain can or cannot occur. Exact item/target/argument/ordinal joins, stale/dead/row-drift/lifecycle fail-closed behavior and observer-only natural-chain notes remain required; X/Y→A→B is not a generation or qualification gate.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-WORLD-INTENT-SOURCE-REVIEW",
             "EVID-SUBJECT-NN-WORLD-INTENT-PARENT-PROVENANCE",
