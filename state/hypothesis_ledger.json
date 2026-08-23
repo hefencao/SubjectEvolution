@@ -2305,7 +2305,7 @@
       "id": "HYP-SUBNNR0-B-OWNER",
       "class": "B_owner_missing",
           "status": "MINIMAL_TRANSPORT_PREMASK_EXCHANGE_CONTROL_SUPPORTED_GENERAL_OPERATOR_OPEN",
-      "statement": "R1 closes the graph-order-preserving operation/fixed-budget route and R2 closes the bounded neutral entity/relation reference owner and ingress. v0.223.0 closes the minimum candidate-compatible world transport carrying stable target identity, bounded arguments and provenance through ordinary settlement with stale/dead/lifecycle fail-closed behavior. v0.224.0 adds only a default-off factual pre-mask residual route and signed SHARE energy/raw-resource control with ordinary capacity arbitration; v0.228.0 reuses the R2 owner to retain graph candidate target identity without current-fact fabrication; v0.232.0 closes strict ordered ThoughtEvent ancestry eviction/validation; v0.241.0 carries complete explicit relation provenance through candidate/residual/intent/snapshot/event while preserving legacy half-pair unavailable semantics. These remain fallback/control seams. Automatic recall-to-working-set ingestion, generic operation routing beyond Shared Recall, candidate comparison, persistent Goal/residual ownership and request/contest/transfer semantics remain open generic owner gaps rather than evidence for a semantic solver network.",
+      "statement": "R1 closes the graph-order-preserving operation/fixed-budget route and R2 closes the bounded neutral entity/relation reference owner and ingress. v0.223.0 closes the minimum candidate-compatible world transport carrying stable target identity, bounded arguments and provenance through ordinary settlement with stale/dead/lifecycle fail-closed behavior. v0.224.0 adds only a default-off factual pre-mask residual route and signed SHARE energy/raw-resource control with ordinary capacity arbitration; v0.228.0 reuses the R2 owner to retain graph candidate target identity without current-fact fabrication; v0.232.0 closes strict ordered ThoughtEvent ancestry eviction/validation; v0.241.0 carries complete explicit relation provenance through candidate/residual/intent/snapshot/event while preserving legacy half-pair unavailable semantics. v0.242 source review then finds a narrower generic owner gap: an emitted ordered operation with cognition content but no Action candidate receives no owner-issued ObjectiveItem identity and cannot continue at the next activation. These remain fallback/control seams. Automatic recall-to-working-set ingestion, generic operation routing beyond Shared Recall, candidate comparison, persistent Goal/residual ownership and request/contest/transfer semantics remain open generic owner gaps rather than evidence for a semantic solver network.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2704,6 +2704,69 @@
         }
       ],
       "note": "v0.237 source-first governance records exact parent/event feedback context; v0.238 adds a fail-closed stable-proposer target-switch observer and a paired width-86 neutral feedback-schema panel; v0.239 widens the observer to ordinary/non-ordinary candidate emissions and preserves 16 local target transitions without converting them to failure recovery. The zero and nonzero transition results remain competing exposure/owner/identifiability observations rather than capability negatives, positives or hard gates. Residual-sidecar unavailability remains an open recording seam. Generic request/contest/transfer/reproduction semantics, Goal, selector, priority scalar, semantic stop, second memory or solver are still not admitted. Existing narrow implementations remain fallback/control/对照."
+    },
+    {
+      "issue_id": "ISSUE-SUBJECT-NN-COGNITION-ITEM-CARRIER",
+      "status": "ACTIVE_P0_GOVERNANCE",
+      "question": "Can the existing bounded ObjectiveItem owner persist an emitted ordered cognition operation that has content but no Action candidate, so it can continue alongside residual and entity/relation evidence without adding semantic Goal or selector machinery?",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBNNITEMCARRIER-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "SUPPORTED_NO_ACTION_CARRIER_GAP",
+          "statement": "The scheduler and trace expose a content-bearing ordinal operation, but the candidate-only write path does not expose a neutral item address when no Action candidate exists; the next activation therefore cannot see that operation in the bounded working set.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-EMISSION-ADDRESS"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMCARRIER-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "P0_OWNER_GAP_ADMITTED_PENDING_IMPLEMENTATION",
+          "statement": "No existing owner issues a persistent ObjectiveItem identity for an emitted operation without an Action candidate. Reusing the existing bounded ObjectiveItem owner with Action=-1, padding and structural sidecar is the minimum generic repair; a second memory or semantic operator is not justified.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-EMISSION-ADDRESS",
+            "EVID-SUBJECT-NN-NATURAL-TRAJECTORY-OBSERVATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMCARRIER-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NOT_TESTED_NEUTRAL_CARRIER",
+          "statement": "The carrier does not test Goal relevance, residual value, completion or utility. Neutral residual=0 for a no-Action item must not be interpreted as satisfaction or silence.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMCARRIER-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_CARRIER_ONLY",
+          "statement": "Owner persistence alone tests neither lifetime learning nor selection/trajectory compression; natural experiments remain parked until the carrier contract is valid.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-R5-STAGE-B-FORMAL"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMCARRIER-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "P0_LIFECYCLE_CONTROLS_REQUIRED_NO_GENERATION_GATE",
+          "statement": "A no-Action item is only identifiable if identity, parent, row, ordinal and lifecycle sidecars are exact; stale/dead/remap/expiry/row-drift/eviction/ambiguous references must fail closed. Emission order is causal order, not priority, and X/Y transition counts are not a support gate.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-EMISSION-ADDRESS",
+            "EVID-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE"
+          ],
+          "next_experiment_ids": []
+        }
+      ],
+      "note": "v0.242 P0治理问题。先实现既有 ObjectiveItem owner 的 default-off neutral cognition-item persistence，再考虑任何 recording-only 观察；自然 X/Y 报告在 focused + bounded FULL 前搁置。现有窄实现保留为 fallback/control/对照；本 issue 不授权 Goal、comparison、solver、value、request/contest/transfer/reproduction operator 或深链压缩。"
     }
   ],
   "mechanism_proposals": [
@@ -3148,6 +3211,25 @@
         "EVID-SUBJECT-NN-OBJECTIVE-ITEM-EMISSION-ADDRESS"
       ],
       "note": "Default-off shared-runtime addressing/identity-integrity component only. Emission sequence remains causal order rather than priority; empty, stale, ambiguous and row/lifecycle-invalid references fail closed. Existing narrow implementations, legacy schemas, width-74 controls and recording-only panels remain fallback/control/对照; no Goal/completion, residual-as-value, candidate comparison, generic request/contest/transfer/reproduction operator, natural X/Y→A→B, solver, planning, value, selection, generalization or topology claim is made."
+    },
+    {
+      "id": "MECH-SUBJECT-NN-COGNITION-ITEM-PERSISTENCE",
+      "status": "P0_GOVERNANCE_ADMITTED_DEFAULT_OFF_PENDING_IMPLEMENTATION",
+      "mechanism_kind": "owner",
+      "statement": "Reuse the existing bounded ObjectiveItem owner so every graph-emitted ordered cognition operation can receive at most one owner-issued item, including a content-bearing operation with no Action candidate; represent the latter with Action=-1, padded arguments and neutral residual=0 while keeping identity, parent, ordinal, emission order, target and provenance structural.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-EMISSION-ADDRESS",
+        "EVID-SUBJECT-NN-NATURAL-TRAJECTORY-OBSERVATION"
+      ],
+      "existing_mechanisms_inadequate_reason": "The current ObjectiveItem producer is candidate-only: ordered operations without a unique Action candidate remain in the scheduler trace but have no owner-issued address for the next activation. Existing one-latest candidate-result, ThoughtEvent ancestry and emission-address repairs do not create this no-Action item. A minimal reuse of the same owner closes the carrier/lifecycle observation without adding a second memory, selector, priority, Goal or semantic operator.",
+      "next_experiment_id": null,
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-EMISSION-ADDRESS"
+      ],
+      "note": "治理准入、实现待开始。default-off；same-tick working-set view immutable，new item next activation visible，stale/dead/remap/expiry/row-drift/eviction/ambiguous references fail closed。focused tests、governance check 与 impact-required bounded FULL 全部通过前，所有自然 X/Y 实验与报告保持搁置。实现成功只关闭 carrier/owner 子问题，不构成 Goal、comparison、solver、value、failure recovery 或 trajectory-compression qualification；既有窄实现保留为 fallback/control/对照。"
     }
   ],
   "mechanism_admission_rule": {

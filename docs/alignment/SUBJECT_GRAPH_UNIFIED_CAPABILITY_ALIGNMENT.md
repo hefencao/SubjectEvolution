@@ -315,3 +315,11 @@ persistent Goal
 R1 已关闭最窄的调度/载体断点：default-off operation carrier 保存 successive graph activation 的 checked `cognition_ordinal`，fixed-budget scheduler 不因 carrier silence/no-request 提前停止或筛掉 row，首个 Shared Recall consumer 才做 legacy request 适配。R2 又关闭 bounded neutral address 断点：current masked partner identity/energy、provenance-resolved identity-only reference 与 explicit relation endpoint 可进入统一图，stable ID 不进入 float feature，graph structural reference 以 exactly-one emission 解析且不做 adapter ranking。
 
 v0.225 已让 selected ThoughtEvent 的 explicit identity provenance 通过 exact `(row,event_id)` lookup 进入 bounded working set；v0.227 又让 ObjectiveEvent 显式 source/target/event relation provenance 经同一 exact lookup 写入 relation slot，v0.228 再复用既有 entity owner 保留 graph candidate target 的 identity-only address，v0.229 在 opt-in schema 保留 neutral candidate result facts，v0.230 再把最多 K 个 distinct strict-prior event token block 接入一次 graph activation，v0.241 又让 explicit relation slot/event/source/target/subject sidecar 沿 candidate/residual/intent/snapshot/event 保持，仍不从 tags 共现推断端点或写 current fact。relation inference 与通用 consumer 仍未实现；也没有通用 `Action + target + bounded arguments` operator、Goal/residual semantics、candidate comparison、A/B autonomous candidate loop 或深链压缩。0.223.0 的 `SUBJECT-NN-WORLD-INTENT` 补了 default-off candidate-compatible target/argument/provenance transport；0.224.0 只增加事实型 pre-mask residual 与 signed energy/raw SHARE control，stable target 仍在 immutable world snapshot 中解析，stale/dead fail-closed，普通 policy 仍掌握 Action/arbitration；因此本节 production chain 的总体门仍然开放。
+
+v0.242 source-first 审查进一步定位一个不依赖 X/Y 语义的 carrier 缺口：ObjectiveItem owner 目前只在
+Action candidate 经过 pre-mask staging 时分配 item identity；有内容但无 Action 的 ordered operation
+虽保留 ordinal/trace，却不能在下一 activation 继续寻址。治理先准入复用同一 owner 的 default-off
+neutral cognition-item persistence：无 Action 只保存 owner-issued identity、parent/ordinal/emission
+order 与结构 sidecar，图仍只读既有 `present/feasible/residual/age` 中性字段，失效引用、row drift、
+eviction、death/remap 与旧 schema 全部 fail-closed。该切片关闭前不恢复自然实验，也不声称 Goal、
+comparison、solver、value 或深链压缩。

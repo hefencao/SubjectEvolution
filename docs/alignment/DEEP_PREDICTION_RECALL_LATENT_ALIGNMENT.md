@@ -194,6 +194,28 @@ latent Goal / unresolved constraint
 - Desire 专门实现/实验；
 - `TOPO-T0`。
 
+## 14. v0.242：无 Action cognition operation 的中性 carrier 先治理
+
+source-first 审查发现，现有 `ObjectiveItem` owner 只在 graph emission 形成
+Action candidate 时分配 item identity。一个有认知内容、但没有 Action candidate 的
+ordered operation 虽然保留 `cognition_ordinal`/trace，却没有 owner-issued 的持久地址，
+因而不能在下一 activation 与 residual、entity/relation evidence 组成同一 bounded
+working set。该缺口属于内容寻址与生命周期 owner，不是 Goal、request、priority 或
+solver 语义。
+
+治理只准入既有 owner 的 default-off neutral persistence：每个 emitted operation 至多
+产生一个 owner-issued item；无 Action 使用 `Action=-1`、参数 padding 与 neutral
+residual=0，parent、ordinal、emission order、target/identity/provenance 保留在结构
+sidecar，图仍只看既有 `present/feasible/residual/age` 中性字段。同 tick working-set
+view 保持 immutable，新 item 最早下一 activation 可见；stale/dead/remap/expiry/
+row-drift/eviction/ambiguous 引用必须 fail-closed。不得新增第二 memory、GoalNetwork、
+selector、priority scalar、semantic stop 或 ASK/CONTEST/TRANSFER/REPRODUCE operator。
+
+该 carrier 通过 focused lifecycle/legacy-equivalence 与 bounded FULL 前，暂停自然实体
+实验和报告；通过后也只关闭 carrier/owner 子问题，不提升 Goal、candidate comparison、
+solver、value 或深链压缩资格。已有窄 route、recording-only panel 与 OA0 保留为
+fallback/control/对照。
+
 ## 10. PRED-RBW0 后 source review：Shared latent-token query
 
 PRED-RBW0 已关闭 selected-token 读取带宽问题；下一真实断点是 branch 如何请求 memory。源码审查确认无需新的 recall network：Stage-3B-2 已有 token cosine / control-coordinate exclusion / deterministic tie-break，ThoughtEvent arena 已有 strict-prior token owner。当前实现把 token-similarity 数学抽为共享 value-neutral primitive，并增加 opt-in branch-neutral request：`requested + partial/full query token + coordinate mask + request_source provenance`。
