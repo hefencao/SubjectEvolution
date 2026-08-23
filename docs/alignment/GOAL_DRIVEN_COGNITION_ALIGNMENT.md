@@ -175,13 +175,13 @@ replacement target `995d2d59…` 的 fresh `74301..74308` 为 8/8 supported，in
 
 因此 bounded owner gap 已关闭：不需要新 Goal owner 才能形成“早期 latent state 持久化 -> 后续 request/re-entry -> 约束 prediction -> process credit 回到 Goal/request/prediction step”的最小闭环。下一问题不是再扩 Goal schema，而是 manual scorer 如何由 objective/world、其它实体/知识与 separated self-assessment 逐步替代。
 
-## 11. PRED-OA0：diagnostic 保留，研发顺序已暂停
+## 11. PRED-OA0：objective assessor bounded development 已完成
 
 post-PC1 source audit 没有发现新的 teacher owner 缺口。P1 settlement 已保存 commitment serial、later world event identity 与 predicted/realized/error Objective-Fact；PC0 已保存 target cognition identity 与 exact step-local carrier。`PRED-OA0` 的 study-local serial/provenance/time join 设计与 diagnostic 仍有效，不修改 Goal schema 或 shared runtime。
 
-pre-freeze diagnostic 已确认该 fixture 可识别：正确 objective settlement binding 与 manual residual benchmark 一致；同 score multiset 错绑 cognition identity、settlement cut 均不能替代；same-tick 自评、serial mismatch 与 world-provenance cut fail closed。用户已将它置为 `HOLD_USER_REPRIORITIZED`；canonical target 未冻结，fresh `74501..74508` 继续禁止，且不得让 assessor review 阻塞实体神经认知 production gap 的实现。
+pre-freeze diagnostic 之后，canonical target `77b2404875e753999f37704a7437b478dd34ff0bf926d973b7b5e3cfe494915f` 已冻结；fresh `74501..74508` 与 independent raw-only assessor 均 8/8 全门通过。正确 objective settlement binding 与 manual residual benchmark 一致；同 score multiset 错绑 cognition identity、settlement cut 均不能替代；same-tick 自评、serial mismatch 与 world-provenance cut fail closed。该结果只关闭 prediction aspect 的 objective process-assessment transport，不把 assessor review 外推成自然 Goal 或实体求解能力。
 
-OA0 即使通过也只关闭 prediction aspect 的 objective assessor，不自动给 Goal formation 或 request usefulness评分。knowledge/social audit 仍缺 target cognition/provenance binding，一般 self-teacher 仍缺独立证据；二者不得提前直接驱动 process credit。
+OA0 的通过只关闭 prediction aspect 的 objective assessor，不自动给 Goal formation 或 request usefulness 评分。knowledge/social audit 仍缺 target cognition/provenance binding，一般 self-teacher 仍缺独立证据；二者不得提前直接驱动 process credit。Goal/residual 并存、通用 candidate/relation owner 与自然多步求解仍属于 `SUBJECT-NN` 架构治理，不得为 OA0 门新增窄网络。
 
 ## 12. SUBJECT-NN-R0 对 Goal/request 的当前硬锚点
 

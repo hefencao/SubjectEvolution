@@ -2,7 +2,7 @@
 
 > **研究线级长期对齐权威。规范语言：中文。** PRED / Goal-driven cognition 在 PRED-GOAL-R0 之后必须读取本文。本文规定 request、prediction、Goal/subgoal update 与其它 ThoughtEvent 如何获得训练 credit；不新增永久 `TeacherNetwork`、语义化 reward port 或 Goal/Q owner。代码标识、协议字段和任务标签保持原文。
 
-状态：**PRED-PC0 + PRED-GOAL-PC1 DEVELOPMENT-SUPPORTED / SUBJECT-NN-R1 ORDERED CARRIER + SUBJECT-NN-R2 ENTITY-RELATION REFERENCES SUPPORTED / TRUE TRAJECTORY CREDIT OPEN / PRED-OA0 HOLD**。
+状态：**PRED-PC0 + PRED-GOAL-PC1 DEVELOPMENT-SUPPORTED / PRED-OA0 OBJECTIVE-ASSESSOR DEVELOPMENT-SUPPORTED BOUNDED / SUBJECT-NN-R1 ORDERED CARRIER + SUBJECT-NN-R2 ENTITY-RELATION REFERENCES SUPPORTED / TRUE TRAJECTORY CREDIT OPEN**。
 
 ## 1. 为什么复杂 cognition 不能主要依赖 terminal-only credit
 
@@ -162,13 +162,13 @@ PC1 fresh 8/8 说明 task-specific scorer 不必直接奖励 request bit：reque
 
 源码 join 审查确认 objective prediction assessor 不需要新 owner：PC0 snapshot 提供 target cognition identity 与 step-local carrier，P1 settlement 提供 later world event、commitment serial 与 coordinate-preserving residual。PRED-OA0 的 study-local adapter 只有在 row、serial、later tick 与非零 world provenance 全部一致时才产生 `PROCESS_ASSESSOR_OBJECTIVE` record；native prediction write 关闭，避免把 P1 自己的 learner 误作 process-credit effect。
 
-pre-freeze diagnostic 已支持 correct objective binding、manual-reference、same-score shuffled identity 与 settlement-cut 的可识别性，并确认 same-tick/serial/provenance guards fail closed。当前尚未冻结 target，`74501..74508` 不得执行。
+pre-freeze diagnostic 之后，canonical target 已冻结；fresh `74501..74508` 与 independent raw-only assessor 均 8/8 全门通过。结果支持 later Objective-Fact settlement 经 exact serial/time/provenance join 运输 prediction-aspect process credit，并确认 same-tick/serial/provenance guards fail closed；它仍不是 autonomous assessor 或 Goal/usefulness 资格。
 
 knowledge/social route 的边界同时收窄：`KnowledgeVerificationCreditAudit` 已能按 source subject、signed quality、evidence、delay 校准 relation interest，并排除 self/orphan row；但它不携带 target cognition identity 或 provenance world/content event，因此仍是 source-reliability evidence，不是已资格 process assessment。一般 self-assessment 也不得从 OA0 的 objective settlement 结果外推。
 
 ## 14. SUBJECT-NN-R0：先形成可评价的真实求解轨迹
 
-`PRED-OA0` diagnostic 与 source contract 保留，但研发顺序已置为 `HOLD_USER_REPRIORITIZED`；fresh `74501..74508` 未授权。当前不能继续用更多 assessor qualification 替代 production cognition gaps。
+`PRED-OA0` bounded objective assessor development 已完成并保留为窄能力/fallback/control。当前不能继续用更多 assessor qualification 替代 production cognition gaps；后续应回到 `SUBJECT-NN` 实体神经认知架构的可复用 owner 治理。
 
 对于 `persistent reproduction Goal -> energy residual -> A insufficient -> B viable`，process-credit 的下一职责是等待真实 ordered operation trajectory 存在后，绑定每步的 candidate/result/provenance，而不是预先给 request 或 B target 打分。深链压缩资格至少要比较相同 held task 下的 cognition depth，并做 credit cut、memory cut、entity/relation permutation 与 availability reversal；terminal outcome 校准 trajectory，局部 objective prediction/feasibility evidence只评价真正获得证据的 step。
 

@@ -2145,7 +2145,7 @@
     },
     {
       "issue_id": "ISSUE-PRED-GOAL-R0",
-      "status": "BOUNDED_COMPOSITION_SUPPORTED_PRED_OA0_OBJECTIVE_ASSESSOR_ACTIVE",
+      "status": "BOUNDED_GOAL_COMPOSITION_AND_OBJECTIVE_ASSESSOR_SUPPORTED_OTHER_CAPABILITIES_OPEN",
       "question": "Can Goal-like latent state be learned through repeated process-supervised request/prediction/solver usefulness rather than direct request shaping or terminal-only long-range credit?",
       "competing_explanations": [
         {
@@ -2154,7 +2154,9 @@
           "status": "DISFAVORED_FOR_BOUNDED_DEFERRED_CUE_TASK",
           "statement": "A complex task may fail to expose enough repeated Goal formation/re-entry opportunities for delayed credit even if the owner stack is sufficient.",
           "evidence_ids": [
-            "EVID-PRED-GOAL-R0-SOURCE-REVIEW"
+            "EVID-PRED-GOAL-R0-SOURCE-REVIEW",
+            "EVID-PRED-GOAL-PC1-DEVELOPMENT",
+            "EVID-PRED-OA0-DEVELOPMENT"
           ],
           "next_experiment_ids": []
         },
@@ -2166,7 +2168,9 @@
           "evidence_ids": [
             "EVID-PRED-GOAL-R0-SOURCE-REVIEW",
             "EVID-PRED-MS0-DEVELOPMENT",
-            "EVID-PRED-IT0-DEVELOPMENT-V2"
+            "EVID-PRED-IT0-DEVELOPMENT-V2",
+            "EVID-PRED-GOAL-PC1-DEVELOPMENT",
+            "EVID-PRED-OA0-DEVELOPMENT"
           ],
           "next_experiment_ids": []
         },
@@ -2179,7 +2183,9 @@
             "EVID-PRED-GOAL-R0-SOURCE-REVIEW",
             "EVID-PRED-PC0-OWNER-AUDIT",
             "EVID-PRED-OA0-OWNER-AUDIT",
-            "EVID-PRED-OA0-DIAGNOSTIC"
+            "EVID-PRED-OA0-DIAGNOSTIC",
+            "EVID-PRED-GOAL-PC1-DEVELOPMENT",
+            "EVID-PRED-OA0-DEVELOPMENT"
           ],
           "next_experiment_ids": []
         },
@@ -2196,13 +2202,15 @@
         {
           "id": "HYP-PREDGOALR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "DISFAVORED_PC1_FRESH_IDENTIFIABLE",
+          "status": "DISFAVORED_PC1_OA0_FRESH_IDENTIFIABLE_BOUNDED",
           "statement": "LS0 directly makes signed consequence contingent on the request bit, so success is identifiable as binary carrier learning without demonstrating that extra cognition advances a Goal. Future tasks must remove direct request shaping and require latent persistence/re-entry.",
           "evidence_ids": [
             "EVID-PRED-LS0-DEVELOPMENT",
             "EVID-PRED-LS0-INDEPENDENT",
             "EVID-PRED-GOAL-R0-SOURCE-REVIEW",
-            "EVID-PRED-PC0-OWNER-AUDIT"
+            "EVID-PRED-PC0-OWNER-AUDIT",
+            "EVID-PRED-GOAL-PC1-DEVELOPMENT",
+            "EVID-PRED-OA0-INDEPENDENT"
           ],
           "next_experiment_ids": []
         }

@@ -604,14 +604,21 @@
     },
     {
       "id": "CAP-PRED-OA0-OBJECTIVE-PREDICTION-ASSESSOR",
-      "status": "HOLD_USER_REPRIORITIZED_DIAGNOSTIC_PRESERVED",
-      "owner": "Study-local exact join over existing P1 settlement and PRED-PC0 cognition identity/process carrier; no shared assessor owner",
+      "status": "DEVELOPMENT_SUPPORTED_BOUNDED",
+      "owner": "Study-local exact join over existing P1 settlement and PRED-PC0 cognition identity/process carrier; no shared assessor/teacher owner",
+      "source_docs": [
+        "docs/results/PRED_OA0_OBJECTIVE_ASSESSOR_DEVELOPMENT.md",
+        "docs/迭代/v0.200_PRED_OA0_客观预测证据过程评价_完成态.md"
+      ],
       "evidence_ids": [
         "EVID-PRED-OA0-OWNER-AUDIT",
-        "EVID-PRED-OA0-DIAGNOSTIC"
+        "EVID-PRED-OA0-DIAGNOSTIC",
+        "EVID-PRED-OA0-TARGET-FREEZE",
+        "EVID-PRED-OA0-DEVELOPMENT",
+        "EVID-PRED-OA0-INDEPENDENT"
       ],
-      "supports": "pre-freeze fixture/guard identifiability for later Objective-Fact settlement to exact prediction-step assessment, including serial/time/provenance fail-closed controls and same-score wrong-identity discrimination",
-      "does_not_support": "development-qualified endogenous assessor, request/Goal usefulness, knowledge/social source authority, general self-assessment, Objective-Fact value/reward, natural-task benefit, Q/planning/Desire/topology"
+      "supports": "In a frozen bounded fixed-topology fixture, later Objective-Fact settlement can replace the prediction-aspect manual process scorer through exact row/commitment-serial/time/world-provenance binding; reciprocal route swap, wrong-identity and settlement-cut controls remain identifiable.",
+      "does_not_support": "Autonomous assessor correctness or authority, request/Goal usefulness, knowledge/social source authority, general self-assessment, Objective-Fact value/reward, natural-task benefit, entity solving, Q/planning/Desire/topology. Existing narrow routes remain fallback/control/对照."
     },
     {
       "id": "CAP-SUBJECT-NN-R0-ENTITY-LOCAL-COGNITION",
@@ -875,24 +882,6 @@
       ],
       "supports": "The frozen role-neutral panel and v0.241 compatibility replay show a non-zero folded different-target transition phenomenon (19 in the formal bundle and 23 in replay, each across 5/16 seeds). This is sufficient to retain and name a coarse X/Y→A→B-like target-address exposure for architecture-boundary review, without injecting roles, Goal, correct target or solver semantics.",
       "does_not_support": "A complete or semantic X/Y→A→B chain, failure-conditioned recovery, relation inference or bridge competence, Goal persistence/completion, candidate comparison/ranking/priority, value/reward, generic request/contest/transfer/reproduction operator, solver/planning/Q, trajectory compression, selection, generalization or topology. Existing narrow implementations remain fallback/control/对照."
-    },
-    {
-      "id": "CAP-PRED-OA0-OBJECTIVE-ASSESSOR",
-      "status": "DEVELOPMENT_SUPPORTED_BOUNDED",
-      "owner": "Study-local adapter joining existing P1 prediction settlement to PRED-PC0 identity-bound process-credit records; no shared teacher/critic/value owner",
-      "source_docs": [
-        "docs/results/PRED_OA0_OBJECTIVE_ASSESSOR_DEVELOPMENT.md",
-        "docs/迭代/v0.200_PRED_OA0_客观预测证据过程评价.md"
-      ],
-      "evidence_ids": [
-        "EVID-PRED-OA0-DEVELOPMENT",
-        "EVID-PRED-OA0-INDEPENDENT"
-      ],
-      "limits": [
-        "One bounded Objective-Fact prediction aspect and fixed two-route fixture only",
-        "Manual residual reference remains a training-side benchmark",
-        "No autonomous assessor authority, request/Goal usefulness, natural entity solving, value/reward, planner/Q, Desire or topology claim"
-      ]
     }
   ]
 }

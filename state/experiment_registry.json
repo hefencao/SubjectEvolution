@@ -2558,7 +2558,7 @@
     },
     {
       "id": "PRED-GOAL-R0",
-      "status": "REVIEW_ACTIVE",
+      "status": "COMPLETE_BOUNDED_ARCHITECTURE_REVIEW",
       "evidence_class": "ARCHITECTURE_REVIEW",
       "source_doc": "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
       "purpose": "Reconstruct learned cognitive continue/stop around persistent Goal-like latent ThoughtEvent dynamics before authorizing any successor request/microstep benefit study.",
@@ -2594,7 +2594,8 @@
       ],
       "stop_first_enforced": false,
       "formal_evidence": false,
-      "next_experiment_ids": []
+      "next_experiment_ids": [],
+      "interpretation": "Source-first review is complete as a bounded architecture boundary: existing ThoughtEvent/Recall/request/microstep owners can compose Goal-like persistence/re-entry without a semantic Goal owner, while completion-sensitive cessation, natural entity solving, general assessor reliability and long-horizon credit remain open capability questions. The review authorized the separately frozen PC0/PC1 composition line; it does not qualify natural Goal semantics."
     },
     {
       "id": "PRED-PC0",
@@ -2756,9 +2757,7 @@
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "next_experiment_ids": [
-        "PRED-OA0"
-      ],
+      "next_experiment_ids": [],
       "diagnostic_seeds_excluded": [
         74291,
         74292,
@@ -2791,7 +2790,7 @@
       "id": "PRED-OA0",
       "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
       "evidence_class": "DEVELOPMENT",
-      "source_doc": "docs/迭代/v0.200_PRED_OA0_客观预测证据过程评价.md",
+      "source_doc": "docs/迭代/v0.200_PRED_OA0_客观预测证据过程评价_完成态.md",
       "purpose": "Test whether an exact prediction cognition carrier can receive process assessment from later realized Objective-Fact settlement through existing P1 and PRED-PC0 records, without a manual task answer or new teacher owner.",
       "stop_conditions": [
         "Stop if task target, correct prediction, Goal/query/ThoughtEvent identity or correct Action enters Subject Graph forward input.",

@@ -2219,7 +2219,7 @@
     },
     {
       "id": "DEC-PRED-OA0-TARGET-FREEZE",
-      "status": "TARGET_FROZEN_UNRUN",
+      "status": "SUPERSEDED_BY_DEVELOPMENT",
       "decision": "恢复用户明确要求的 PRED-OA0 Goal 后继：冻结 canonical target 77b2404875e753999f37704a7437b478dd34ff0bf926d973b7b5e3cfe494915f，使用 fresh 74501..74508、12 training pairs、basis-a/b reciprocal recoding 与 objective-assessment/manual-reference/shuffled-objective/settlement-cut 四臂。fresh runner 只能在 target identity 与 source identity 全部通过时执行；diagnostic 74491..74500 永久排除。该步骤只验证 later Objective-Fact settlement 是否能替代 manual prediction scorer 的 process-assessment transport，不扩大为 Goal、自然实体求解、teacher/value/Q/planner 或 topology 能力。",
       "evidence_ids": [
         "EVID-PRED-OA0-OWNER-AUDIT",
