@@ -145,7 +145,7 @@ raw Objective-Fact (审计权威、保留物理单位)
 
 ## 6.1 PRED-CTX0 后的深度预测修正
 
-PRED-CTX0 证明 current fact 可以在同一 live activation 前选择相关 strict-prior ThoughtEvent，但它只解决“选哪条 memory”的 fast-path addressing，不等于深度预测已经具备。后续架构修正见 `docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md`。关键修正是：goal/desire 若已存在于 graph-produced ThoughtEvent token，应继续作为 latent thought state 保存，不新增 Goal owner；当前更直接的 source gap 是 recalled token 的 single-coordinate ingress 带宽，以及 predictor/solver 对同一 ThoughtEvent arena 的 branch-conditioned latent query。
+PRED-CTX0 证明 current fact 可以在同一 live activation 前选择相关 strict-prior ThoughtEvent，但它只解决“选哪条 memory”的 fast-path addressing，不等于深度预测已经具备。v0.230 已把 opt-in R4 的 K≤4 distinct event token block 接到同一 live activation，但这只是读取带宽 component，不提供 candidate comparison 或多事件 prediction-evidence join。后续架构修正见 `docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md`。关键修正是：goal/desire 若已存在于 graph-produced ThoughtEvent token，应继续作为 latent thought state 保存，不新增 Goal owner；当前更直接的 source gap 是跨 activation visited/excluded、事实寻址与 predictor/solver 对同一 ThoughtEvent arena 的 branch-conditioned latent query。
 
 ## 6.2 SUBJECT-NN-R0：context 必须包含 candidate binding
 
@@ -160,7 +160,7 @@ C_t + Action + target_entity_reference + bounded argument coordinates
 
 这些引用是 value-neutral objective addresses，不是 friend/enemy/trust 或 correct-target label。prediction 必须能评估尚被 ordinary executor 判为 infeasible 的 intent；最终 feasibility mask 与 sampling authority仍归 policy/world owner。
 
-R1 保存 successive activation 的 operation 顺序，并让 cognition 在 fixed budget 内不因 no-request 终止。R2 已扩大 `C_t` 的中立结构部分：current masked partner identity/energy 与 provenance-resolved entity/relation reference 可进入 bounded working set，stable identity 只作 sidecar；operation 可从 graph structural emission 解析 exactly-one reference。v0.225 的 world/ThoughtEvent owner 已提供 exact selected-event identity-only ingestion 与 ordinary ObjectiveEvent target provenance sidecar；v0.227 又补齐 explicit relation sidecar 的 selected consumer，v0.228 则复用同一 bounded entity owner 保留 graph candidate target address，v0.229 的 opt-in schema 再保留中性 result facts，但不从 tag 共现推断端点，也不把 target 变成 current fact。0.223.0 的 world owner 已提供最小 candidate transport；0.224.0 只增加 default-off pre-mask supply/demand residual 与 signed SHARE resource control。它不把 A/B 写成 correct target，也不提供 Action candidate consumer、relation inference、candidate comparison 或 Goal/residual persistence。因此下一 source-first 审查是让 prediction/solver 自然形成可比较的 candidate facts，而不是再造 relation/value owner。
+R1 保存 successive activation 的 operation 顺序，并让 cognition 在 fixed budget 内不因 no-request 终止。R2 已扩大 `C_t` 的中立结构部分：current masked partner identity/energy 与 provenance-resolved entity/relation reference 可进入 bounded working set，stable identity 只作 sidecar；operation 可从 graph structural emission 解析 exactly-one reference。v0.225 的 world/ThoughtEvent owner 已提供 exact selected-event identity-only ingestion 与 ordinary ObjectiveEvent target provenance sidecar；v0.227 又补齐 explicit relation sidecar 的 selected consumer，v0.228 则复用同一 bounded entity owner 保留 graph candidate target address，v0.229 的 opt-in schema 再保留中性 result facts，v0.230 再让最多 K 个 distinct strict-prior token block 进入同一 activation，但不从 tag 共现推断端点，也不把 target 变成 current fact。0.223.0 的 world owner 已提供最小 candidate transport；0.224.0 只增加 default-off pre-mask supply/demand residual 与 signed SHARE resource control。它不把 A/B 写成 correct target，也不提供 Action candidate consumer、relation inference、candidate comparison 或 Goal/residual persistence。因此下一 source-first 审查是让 prediction/solver 自然形成可比较的 candidate facts，而不是再造 relation/value owner。
 
 ## 7. 下一 source-first 审查顺序
 

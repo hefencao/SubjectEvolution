@@ -2801,6 +2801,22 @@
         "EVID-SUBJECT-NN-CANDIDATE-RESULT-FACT-PERSISTENCE"
       ],
       "note": "v0.229.0 focused/runtime integration supports graph candidate -> pre-mask result -> next-tick input visibility and legacy R2 isolation. Retention, entity eviction, dead/remap and old checkpoint behavior fail closed. This is a default-off fallback/control component; no Goal/completion, comparison/ranking/priority, generic operator, natural X/Y→A→B, solver, value, planning or topology claim."
+    },
+    {
+      "id": "MECH-SUBJECT-NN-R4-MULTI-EVIDENCE-ACTIVATION",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF",
+      "mechanism_kind": "route",
+      "statement": "Wire the already-admitted bounded R4 multi-evidence selection into the existing Subject Graph activation as a K-bounded flattened token block, preserving per-event identity, parent DAG and provenance lifecycle without adding a selector or memory owner.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-R4-SELECTED-PROVENANCE-COMPONENT",
+        "EVID-SUBJECT-NN-R3-CANDIDATE-EMISSION-REVIEW"
+      ],
+      "existing_mechanisms_inadequate_reason": "The prior R4 helper could deterministically enumerate multiple strict-prior events but only returned a read-only block; activation still consumed one primary event and its graph recall width, so dual evidence could not reach the Subject Graph or parent/provenance owners as distinct inputs.",
+      "next_experiment_id": "SUBJECT-NN-WORLD-INTENT",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R4-MULTI-EVIDENCE-ACTIVATION"
+      ],
+      "note": "Default-off component only. K is bounded at four, selection remains existing deterministic rank, graph emission order/ordinal remains the only ordering signal, and request silence is not semantic stop. Visited/excluded carry, fact-addressed K selection, multi-event prediction-evidence joins and natural X/Y→A→B remain open. Existing narrow routes remain fallback/control."
     }
   ],
   "mechanism_admission_rule": {

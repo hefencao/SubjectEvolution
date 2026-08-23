@@ -114,7 +114,7 @@ world history、graph token history、local eligibility、subject-owned memory �
 
 ### 4.4 ThoughtEvent 与最小前向 recall
 
-统一 ThoughtEvent arena 保存 graph-produced pre-action token、稳定 event identity、tick/expiry、`cognition_ordinal` 和 parent DAG metadata。legacy forward recall 是 latest strict-prior / single-ingress bootstrap；已有 opt-in schema 允许 current-fact/latent-token query、single selected-event 的 bounded multi-coordinate ingress、request carry、same-world-tick microstep 与 intermediate ThoughtEvent persistence。
+统一 ThoughtEvent arena 保存 graph-produced pre-action token、稳定 event identity、tick/expiry、`cognition_ordinal` 和 parent DAG metadata。legacy forward recall 是 latest strict-prior / single-ingress bootstrap；已有 opt-in schema 允许 current-fact/latent-token query、single selected-event 的 bounded multi-coordinate ingress、request carry、same-world-tick microstep 与 intermediate ThoughtEvent persistence；v0.230 的 R4 schema 允许一次 activation 读取最多 K≤4 个 distinct strict-prior event token block，并保留逐事件 identity/parent provenance。该 component 不提供 Goal、comparison 或 generic operator。
 
 该路径：
 
@@ -126,7 +126,7 @@ world history、graph token history、local eligibility、subject-owned memory �
 - 属于 config/checkpoint/clone identity；
 - search/read/ingress/parent-link 有独立计数成本。
 
-所有现有 schema 每次 request 仍只选择一个历史 event，request 只保存一个 excluded event identity。R2 已增加独立于 ThoughtEvent core 的 opt-in bounded entity/relation address view：它可保留 current/provenance-resolved identity 与 explicit event endpoints，但 selected recall 尚不自动写入该 view，multi-history/multi-head 仍不存在。graph retained node state 可承载额外时间信息，但当前执行只实际读写 state coordinate 0；配置允许的更宽 `node_state_width` 不得被解释为已实现多 item recurrent state。历史 T3～T8 及后续 recall mechanism 的资格与数值不在本文维护，见 `docs/results/` 与 machine ledgers。
+legacy schema 每次 request 仍只选择一个历史 event，request 只保存一个 excluded event identity；v0.230 的 opt-in R4 schema 可在一次 activation 选择最多 K≤4 个 distinct strict-prior events 并保留逐事件 identity。R2 已增加独立于 ThoughtEvent core 的 opt-in bounded entity/relation address view：它可保留 current/provenance-resolved identity 与 explicit event endpoints，v0.225/v0.227/v0.230 已把显式 selected identity/provenance 逐条写入既有 view，但 current fact、visited-chain 与 multi-history/multi-head 仍不存在。graph retained node state 可承载额外时间信息，但当前执行只实际读写 state coordinate 0；配置允许的更宽 `node_state_width` 不得被解释为已实现多 item recurrent state。历史 T3～T8 及后续 recall mechanism 的资格与数值不在本文维护，见 `docs/results/` 与 machine ledgers。
 
 PRED-CTX0 之后需进一步区分 **memory selection bandwidth** 与 **token read bandwidth**。ThoughtEvent token 已可保存多个 graph-produced latent coordinates；若 goal/desire/intermediate solution 已形成于该 latent state，不应复制成新的 Goal owner。当前 T3/PRED-CTX0 的主要结构限制之一是 single ingress path：一个 selected ThoughtEvent 即使含多个相关 latent coordinates，也只能通过一个固定 `node_recall_port/node_recall_gate` 回到 live graph。后续扩展必须新增 opt-in bounded schema，保留旧 single-path schema 的冻结语义；branch-specific predictor/solver 只可产生共享 recall request/query，不得各自拥有 memory selector。
 
@@ -339,7 +339,7 @@ VM 自身不得把 assessment、source-count、result label 或 observer utility
 - 永久 retention；
 - learned attention/addressing weight；
 - Goal 与 feasibility/prediction residual 的并存生产路径；
-- automatic selected-recall/multi-evidence 到 entity/relation working set 的更新，以及 ordinary Action generic target consumer；
+- current-fact/Goal/candidate comparison 语义的 automatic selected-recall/multi-evidence working-set 求解，以及 ordinary Action generic target consumer；v0.225/v0.227/v0.230 仅提供显式 identity/provenance 的 bounded 逐事件接线；
 - `Action + target + bounded arguments` 的 pre-mask candidate prediction；
 - generic CognitionOperation route/address 与一次 activation 多 operation emission；
 - multi-operation trajectory 到浅映射的 production learning/资格；

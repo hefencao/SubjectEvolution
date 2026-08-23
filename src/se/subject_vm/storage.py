@@ -25,6 +25,7 @@ from .config import (
     SUBJECT_VM_STAGE3C5_SCHEMA,
     SubjectVMConfig,
     subject_vm_input_port_width,
+    subject_vm_recall_input_width,
 )
 
 STORAGE_SCHEMA_V1 = "se-subject-vm-inert-storage-v1"
@@ -627,7 +628,10 @@ class SubjectVMStorage:
                 gate = float(self.node_recall_gate[row, node])
                 valid = (
                     bool(self.node_expressed[row, node])
-                    and 0 <= port < int(self.cfg.trace.token_width)
+                    and 0 <= port < int(subject_vm_recall_input_width(
+                        token_width=self.cfg.trace.token_width,
+                        recall=self.cfg.thought_event.recall,
+                    ))
                     and np.isfinite(gate)
                     and gate_min <= gate <= gate_max
                 )
@@ -740,7 +744,11 @@ class SubjectVMStorage:
         recall_port = self.node_recall_port[expressed]
         recall_gate = self.node_recall_gate[expressed]
         if self.cfg.thought_event_recall_enabled:
-            if np.any(recall_port < -1) or np.any(recall_port >= self.cfg.trace.token_width):
+            recall_width = subject_vm_recall_input_width(
+                token_width=self.cfg.trace.token_width,
+                recall=self.cfg.thought_event.recall,
+            )
+            if np.any(recall_port < -1) or np.any(recall_port >= recall_width):
                 raise ValueError("subject_vm recall port is outside the approved token width")
             if np.any((recall_port == -1) & (recall_gate != 0.0)):
                 raise ValueError("subject_vm disabled node recall port requires zero gate")

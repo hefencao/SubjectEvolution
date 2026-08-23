@@ -35,7 +35,7 @@ threshold 只属于 legacy schema 的转导边界。`requested=false` 的规范�
 
 MS0 的 `stopped_no_request` 只是旧 runtime termination branch，不是推荐的认知合同。新 cognition schema 应由 fixed cognition budget、world boundary 与普通计算成本截断；carrier silence 只能记作 no-op/silence。是否出现 completion-sensitive behavior 必须由任务反事实识别，不能由专门 stop bit 定义。
 
-R1 已按该合同实现新 schema：operation batch 不含 `requested`/priority/stop 字段，scheduler 对所有 active rows 消耗完整 fixed internal-step budget；silence 只在 Shared Recall consumer seam 转为该 row 不读取 memory，trace 仍为 budget/world-boundary yield。ordinal 由 successive graph activation 的实际顺序产生并做边界校验，不是图外评分器给出的 importance scalar。R1 尚未证明 Goal 的五项动力学角色，也未提供多个 latent item 的 working set。
+R1 已按该合同实现新 schema：operation batch 不含 `requested`/priority/stop 字段，scheduler 对所有 active rows 消耗完整 fixed internal-step budget；silence 只在 Shared Recall consumer seam 转为该 row 不读取 memory，trace 仍为 budget/world-boundary yield。ordinal 由 successive graph activation 的实际顺序产生并做边界校验，不是图外评分器给出的 importance scalar。v0.230 的 R4 component 允许一次 activation 读取最多 K≤4 个 distinct strict-prior token block，但不把 K、相似度或 token slot 解释成 priority，也不因一次 no-match 将持续 request 归零。R1 尚未证明 Goal 的五项动力学角色，也未提供跨 activation 的通用多 item working set。
 
 ## 3. Goal 不新增 owner，但也不是任意 token 的同义词
 
@@ -117,7 +117,7 @@ Goal / current latent state
 
 ## 7. Goal 可能首先需要多个 ThoughtEvent，而不是更宽的单 token
 
-当前 fixed-width ThoughtEvent token 以后可能在同时承载 final Goal、current subgoal、constraint、prediction、unresolved intermediate state 时成为带宽瓶颈，但现在不得直接通过扩大 token width 或创建 semantic slots 解决。
+当前 fixed-width ThoughtEvent token 以后可能在同时承载 final Goal、current subgoal、constraint、prediction、unresolved intermediate state 时成为带宽瓶颈；v0.230 的 K×token_width block 只是 bounded 多事件读取，不扩大单事件 token 或创建 semantic slots，不能把它解释为更宽的 Goal/value 通道。
 
 IT0 已允许多个有序的 same-tick ThoughtEvent。优先验证多个可寻址 ThoughtEvent / DAG node 是否能承载不同 task-relevant latent item；只有在现有 arena 出现具体 capacity failure 后，才准入 multi-item parallel output 或更宽 token semantics。
 

@@ -735,6 +735,16 @@
       ],
       "supports": "Opt-in persistence of one latest graph-emitted candidate result per existing entity address slot, exposing only result presence, feasibility, signed residual and bounded age to the graph while retaining Action/argument/cognition provenance in structural sidecars; retention, lifecycle eviction, checkpoint compatibility and legacy R2 isolation are enforced",
       "does_not_support": "Goal persistence or completion semantics, residual/value/reward interpretation, candidate comparison/ranking/priority, generic request/contest/transfer/reproduction operators, relation meaning/inference, natural X/Y→A→B, solver/planning, trajectory compression, selection or topology. Existing narrow R3/E2/E3/E4/E5/R5, v0.224 and recording-only routes remain fallback/control."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-R4-MULTI-EVIDENCE-ACTIVATION",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF",
+      "owner": "Existing Shared Recall/ThoughtEvent arena and one Subject Graph activation; no second memory, selector, priority scalar, Goal or solver owner",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R4-MULTI-EVIDENCE-ACTIVATION"
+      ],
+      "supports": "Opt-in bounded K≤4 distinct strict-prior ThoughtEvent token blocks enter one graph activation with deterministic similarity/tick/ordinal/event-id ordering, dynamic recall-port width, exact multi-event parent identity and existing provenance/lifecycle checks; legacy single-event schemas and K=0 remain unchanged",
+      "does_not_support": "Visited/excluded updates across cognition chains, fact-addressed K selection, multi-event prediction-evidence joins, candidate comparison/ranking/priority, persistent Goal/residual, generic request/contest/transfer/reproduction operator, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Existing narrow R3/E2/E3/E4/E5/R5, v0.224, provenance, result-persistence and recording-only routes remain fallback/control."
     }
   ]
 }

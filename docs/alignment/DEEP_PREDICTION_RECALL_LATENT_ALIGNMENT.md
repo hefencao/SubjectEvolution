@@ -2,7 +2,7 @@
 
 > **LINE-SCOPED ALIGNMENT AUTHORITY.** Required when the active research line enters deep-prediction / recall work. Legacy target-bound source remains immutable at its old iteration path.
 
-状态：**SUBJECT-NN-R1 ORDERED OPERATION + SUBJECT-NN-R2 ENTITY-RELATION REFERENCE COMPONENTS SUPPORTED / ENTITY-LOCAL SOLVING CHAIN OPEN**。本文仍禁止新增语义 Goal/stop owner、planner/Q/rollout 或 hand-named goal coordinate。Goal 与 Desire 都可显化为 graph-produced latent state，却不应被假定具有相同动力学结构；request/operation 的当前权威边界见 `docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md`。
+状态：**SUBJECT-NN-R1 ORDERED OPERATION + SUBJECT-NN-R2 ENTITY-RELATION REFERENCE + R4 BOUNDED MULTI-EVIDENCE ACTIVATION COMPONENTS SUPPORTED / ENTITY-LOCAL SOLVING CHAIN OPEN**。本文仍禁止新增语义 Goal/stop owner、planner/Q/rollout 或 hand-named goal coordinate。Goal 与 Desire 都可显化为 graph-produced latent state，却不应被假定具有相同动力学结构；request/operation 的当前权威边界见 `docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md`。
 
 ## 1. 核心修正：Goal/Desire 不新增 owner，但动力学职责不同
 
@@ -51,26 +51,27 @@ current fact -> R0 fact-addressed recall -> live graph state
 
 branch 只产生 query / request / optional coordinate mask 或 latent summary；memory selection 与历史 token ownership 仍归 ThoughtEvent arena。不得让 predictor、solver、relation branch 各自维护独立 memory 网络。
 
-## 3. 深度的第一处真实瓶颈：读取带宽而不是保存
+## 3. 深度的第一处真实瓶颈：读取带宽 component 已接线，组合语义仍开放
 
-源码审查确认：ThoughtEvent 已保存完整 continuous token，但当前 T3/PRED-CTX0 forward recall 在 config、storage、runtime 三层都冻结为 **single ingress path**。因此即使历史 token 中多个 latent coordinates 共同表示一个 desired-state / constraint / intermediate solution，同一次 live activation 也只能通过一个固定 `node_recall_port/node_recall_gate` 读取一个 coordinate。
+源码审查确认：ThoughtEvent 已保存完整 continuous token。v0.230 已在不改变 legacy schema 的前提下，把 opt-in R4 的最多 K≤4 个 distinct strict-prior event token block 接到同一次 live activation；每个 block 仍通过动态宽度的 `node_recall_port/node_recall_gate` 进入同一 Subject Graph。该 component 只解决“多事件能否到达图”的 wiring gap，不解决跨事件的 visited/excluded、事实寻址、共同约束或下一 operation 形成。
 
-下一最小实现应先解决：
+当前已关闭的最小接线形态是：
 
 ```text
-one selected ThoughtEvent token
--> bounded multiple declared recall ports/gates
+K selected strict-prior ThoughtEvents (K≤4, opt-in)
+-> flattened bounded token block
+-> declared graph recall ports/gates
 -> same single live graph activation
 ```
 
 要求：
 
 - 旧 `single-latest-prior...` 与 `single-fact-addressed...` schema 继续严格 single-path，不修改其冻结语义；
-- 新 schema opt-in、bounded、默认关闭；
-- 仍只选择一个 ThoughtEvent，不在本门引入 multi-history merge；
-- 多坐标 ingress 仍使用 `node_recall_port/node_recall_gate`，不引入 goal/desire semantic port；
+- 新 R4 schema opt-in、bounded、默认关闭；K=0/legacy 仍是单事件；
+- 事件选择仍由既有 deterministic rank 完成，不在本门引入 winner/priority/semantic merge；
+- 多事件 token ingress 仍使用 `node_recall_port/node_recall_gate`，不引入 goal/desire semantic port；
 - cost/accounting 按实际 active paths 计数；
-- checkpoint/clone/branch identity 保持显式。
+- checkpoint/clone/branch identity 与 bounded parent DAG 保持显式；prediction evidence 目前仍只按 primary event join，等待独立 owner 审查。
 
 ## 4. branch-conditioned query：复用已有 token-similarity primitive
 
@@ -178,7 +179,7 @@ PRED-RBW0 已关闭 selected-token 读取带宽问题；下一真实断点是 br
 
 ## 11. PRED-PFE0 source review：prediction failure evidence 不新增 memory owner
 
-PRED-LRQ0 后的 owner audit 确认 ThoughtEvent / trace / ObjectiveEvent 已共享 action-event identity。prediction settlement 已生成 exact predicted / realized / error，但 prediction owner 只保留 latest error。当前实现因此把 settlement 作为 existing trace event 的 value-neutral sidecar：仅存 commitment identity、predicted 21D 与 clipped error 21D；realized facts 与 physical failure 继续从 trace 既有 raw fields 重建/读取。Shared Recall selection 不变，branch 只按 selected event id 读取 evidence。
+PRED-LRQ0 后的 owner audit 确认 ThoughtEvent / trace / ObjectiveEvent 已共享 action-event identity。prediction settlement 已生成 exact predicted / realized / error，但 prediction owner 只保留 latest error。当前实现因此把 settlement 作为 existing trace event 的 value-neutral sidecar：仅存 commitment identity、predicted 21D 与 clipped error 21D；realized facts 与 physical failure 继续从 trace 既有 raw fields 重建/读取。legacy Shared Recall 仍按一个 selected event join evidence；v0.230 multi-evidence token block 的 primary event join 是显式兼容边界，多个 event 的 prediction-evidence 聚合尚未准入。
 
 这仍不定义 fixed failure/goal coordinate。`failure_reason` 是 ordinary physical execution fact，error coordinate 是 neutral prediction residual；二者都不等于 utility。旧 trace v10 checkpoint 恢复时 sidecar invalid/zero，不伪造历史预测。
 
@@ -192,8 +193,8 @@ PRED-QE0 因此只准入 default-off ephemeral `graph token -> Shared Recall Req
 
 ## 13. SUBJECT-NN-R0：从单 query recursion 转为实体寻址求解链
 
-QE0/MS0/IT0 证明了 request carrier、bounded microstep 与 ordered ThoughtEvent identity 的局部机制；R1/R2 又分别补上 fixed-budget ordered operation 与 bounded neutral entity/relation reference。v0.225 已提供 exact selected-event identity-only ingestion，v0.227 又提供 explicit relation sidecar 的 selected consumer，v0.228 再保留 graph candidate target address，v0.229 的 opt-in schema 可保留中性 result facts，但 current production loop 仍每步只读一个 selected event，没有 relation inference 或通用 parameterized candidate solver。v0.224 的 default-off pre-mask residual/resource exchange 只是普通事实回流与 world control，不是 deep recall 或 Goal owner。`X/Y reproduction -> energy residual -> A -> B` 说明，deep recall 的目标不是简单增加同一 query 的次数，而是让每次 recall/prediction result 改写下一 operation 的结构引用，同时保留原 Goal。
+QE0/MS0/IT0 证明了 request carrier、bounded microstep 与 ordered ThoughtEvent identity 的局部机制；R1/R2 又分别补上 fixed-budget ordered operation 与 bounded neutral entity/relation reference。v0.225 已提供 exact selected-event identity-only ingestion，v0.227 又提供 explicit relation sidecar 的 selected consumer，v0.228 再保留 graph candidate target address，v0.229 的 opt-in schema 可保留中性 result facts，v0.230 让 opt-in production loop 一次可读最多 K 个 selected event token block；但 legacy/primary evidence join、relation inference 与通用 parameterized candidate solver 仍不存在。v0.224 的 default-off pre-mask residual/resource exchange 只是普通事实回流与 world control，不是 deep recall 或 Goal owner。`X/Y reproduction -> energy residual -> A -> B` 说明，deep recall 的目标不是简单增加同一 query 的次数，而是让每次 recall/prediction result 改写下一 operation 的结构引用，同时保留原 Goal。
 
-当前最小顺序是：R1 ordered operation carrier（已支持）→ R2 bounded entity/relation references（组件已支持）→ R3 pre-mask candidate/residual prediction → R4 multi-evidence working-set update → R5 trajectory-depth compression。详细字段与切片 claim boundary 由 `docs/迭代/v0.201_实体神经认知架构恢复.md` 负责。
+当前最小顺序是：R1 ordered operation carrier（已支持）→ R2 bounded entity/relation references（组件已支持）→ R3 pre-mask candidate/residual prediction → R4 multi-evidence working-set update（v0.230 仅关闭 activation 接线 component，visited/fact-addressed/next-operation 仍开放）→ R5 trajectory-depth compression。详细字段与切片 claim boundary 由 `docs/迭代/v0.201_实体神经认知架构恢复.md` 负责。
 
-其中第一项已由 R1 以 default-off component 关闭：每 activation 一条 operation，successive activation 以 checked ordinal 排序；全 active-row fixed budget 不由 operation silence 截断；Shared Recall 只在 consumer boundary 适配 request。R4 的 v0.225/v0.227 组件已能保留 selected event 的显式 entity/relation provenance，v0.228 又能保留 graph candidate target address，v0.229 可在 opt-in schema 保留 neutral result facts，但不提供 relation meaning、candidate comparison 或通用 candidate consumer。后四项仍开放。尤其“R1 会继续 activation”不等于 Goal/residual 已并存，也不等于同一 selected event 或 retained target/result 足以完成 A transfer 与 A—B relation 的求解。
+其中第一项已由 R1 以 default-off component 关闭：每 activation 一条 operation，successive activation 以 checked ordinal 排序；全 active-row fixed budget 不由 operation silence 截断；Shared Recall 只在 consumer boundary 适配 request。R4 的 v0.225/v0.227 组件已能保留 selected event 的显式 entity/relation provenance，v0.228 又能保留 graph candidate target address，v0.229 可在 opt-in schema 保留 neutral result facts，v0.230 再让最多 K 个 distinct event token block 真正进入同一 activation，但不提供 relation meaning、candidate comparison、跨 chain visited/excluded 或通用 candidate consumer。后四项仍开放。尤其“R1 会继续 activation”或“R4 能读 K 个 event”都不等于 Goal/residual 已并存，也不等于同一 selected event 或 retained target/result 足以完成 A transfer 与 A—B relation 的求解。

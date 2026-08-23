@@ -1,5 +1,18 @@
 # Changelog
 
+## v0.230.0 — bounded multi-evidence cognition route
+
+- 修复 R4 只读 helper 与实际 activation 之间的能力断点：新增 default-off
+  `bounded-multi-evidence-token-block-prior-thought-event-recall-v1`，在 K≤4 时把 distinct
+  strict-prior events 以 K×token_width block 送入同一 Subject Graph；旧 schema/K=0 的
+  单事件宽度和行为不变。
+- 每个 selected event 保留 exact identity、bounded parent DAG 与 provenance ingestion；
+  graph recall port 的动态宽度、retention/eviction/dead/remap/row 生命周期均 fail-closed，
+  不引入 selector、priority、Goal、value、solver 或 semantic stop。
+- focused R4 activation、legacy multi-ingress 与配置边界回归通过；该 component 不构成
+  自然 `X/Y→A→B`、Goal、candidate comparison 或通用 operator 资格。既有 R3/E2/E3/E4/E5/R5
+  与 v0.224 窄实现继续作为 fallback/control。
+
 ## v0.229.0 — neutral candidate-result fact persistence
 
 - the opt-in candidate-result input schema extends the existing R2 working set with one latest neutral result per addressed entity slot: presence, feasibility, signed residual and age are graph-visible, while Action/argument/ordinal remain structural sidecars.

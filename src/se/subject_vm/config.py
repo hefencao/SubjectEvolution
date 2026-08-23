@@ -70,6 +70,13 @@ SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_MULTI_INGRESS_SCHEMA = (
 SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA = (
     "bounded-multi-coordinate-latent-token-query-prior-thought-event-recall-v1"
 )
+# R4's original multi-ingress schema reads several coordinates from one
+# selected event.  This opt-in extension keeps that schema byte-compatible
+# while allowing a bounded flattened token block containing several distinct
+# strict-prior events.  K=0 remains the legacy/single-event path.
+SUBJECT_VM_THOUGHT_EVENT_RECALL_MULTI_EVIDENCE_SCHEMA = (
+    "bounded-multi-evidence-token-block-prior-thought-event-recall-v1"
+)
 SUBJECT_VM_RECALL_REQUEST_EMISSION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_RECALL_REQUEST_EMISSION_GRAPH_TOKEN_SCHEMA = (
     "graph-token-shared-recall-request-emission-v1"
@@ -610,6 +617,25 @@ class SubjectVMThoughtEventRecallConfig:
     request_carry: SubjectVMRecallRequestCarryConfig = SubjectVMRecallRequestCarryConfig()
     cognitive_microstep: SubjectVMCognitiveMicrostepConfig = SubjectVMCognitiveMicrostepConfig()
     structure_evolution: SubjectVMRecallStructureEvolutionConfig = SubjectVMRecallStructureEvolutionConfig()
+
+
+def subject_vm_recall_input_width(
+    *, token_width: int, recall: SubjectVMThoughtEventRecallConfig
+) -> int:
+    """Return graph-visible recall width without changing legacy schemas.
+
+    The multi-evidence route exposes K independent token blocks.  All other
+    schemas keep the historical single ``token_width`` input.  This helper is
+    intentionally purely structural; it carries no ranking or value meaning.
+    """
+
+    width = int(token_width)
+    if width < 0:
+        raise ValueError("subject_vm recall token width must be non-negative")
+    k = int(recall.multi_evidence_max_results)
+    if recall.schema == SUBJECT_VM_THOUGHT_EVENT_RECALL_MULTI_EVIDENCE_SCHEMA and k > 0:
+        return width * k
+    return width
 
 
 @dataclass(frozen=True)
@@ -2435,7 +2461,10 @@ def _validate_recall_request_emission(
         raise ValueError(
             "enabled subject_vm recall request emission requires approved graph-token schema"
         )
-    if recall.schema != SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA:
+    if recall.schema not in {
+        SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA,
+        SUBJECT_VM_THOUGHT_EVENT_RECALL_MULTI_EVIDENCE_SCHEMA,
+    }:
         raise ValueError(
             "graph-token recall request emission requires latent-token Shared Recall schema"
         )
@@ -2496,7 +2525,10 @@ def _validate_recall_request_carry(
         != SUBJECT_VM_RECALL_REQUEST_EMISSION_GRAPH_TOKEN_SCHEMA
     ):
         raise ValueError("recall request carry requires graph-token request emission")
-    if recall.schema != SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA:
+    if recall.schema not in {
+        SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA,
+        SUBJECT_VM_THOUGHT_EVENT_RECALL_MULTI_EVIDENCE_SCHEMA,
+    }:
         raise ValueError("recall request carry requires latent-token Shared Recall schema")
     if int(cfg.max_age_ticks) != 1:
         raise ValueError("next-activation recall request carry max_age_ticks is frozen at 1")
@@ -2527,7 +2559,10 @@ def _validate_cognitive_microstep(
         or recall.request_emission.schema != required_emission_schema
     ):
         raise ValueError("cognitive microstep emission schema does not match scheduler schema")
-    if recall.schema != SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA:
+    if recall.schema not in {
+        SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA,
+        SUBJECT_VM_THOUGHT_EVENT_RECALL_MULTI_EVIDENCE_SCHEMA,
+    }:
         raise ValueError("cognitive microstep requires latent-token Shared Recall schema")
     if not 1 <= int(cfg.max_microsteps) <= 4:
         raise ValueError("cognitive microstep max_microsteps must be in [1, 4]")
@@ -2555,6 +2590,7 @@ def _validate_thought_event_recall(
         SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_SCHEMA,
         SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_MULTI_INGRESS_SCHEMA,
         SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA,
+        SUBJECT_VM_THOUGHT_EVENT_RECALL_MULTI_EVIDENCE_SCHEMA,
     } or not cfg.enabled:
         raise ValueError(
             "enabled subject_vm thought_event recall requires an approved recall schema"
@@ -2579,15 +2615,44 @@ def _validate_thought_event_recall(
                 f"[2, {maximum}]"
             )
         if (
-            cfg.schema != SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA
+            cfg.schema
+            not in {
+                SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA,
+                SUBJECT_VM_THOUGHT_EVENT_RECALL_MULTI_EVIDENCE_SCHEMA,
+            }
             and float(cfg.query_similarity_threshold) != 0.0
         ):
             raise ValueError("fact-addressed multi-coordinate recall requires zero latent-token query threshold")
         if (
-            cfg.schema == SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA
+            cfg.schema
+            in {
+                SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA,
+                SUBJECT_VM_THOUGHT_EVENT_RECALL_MULTI_EVIDENCE_SCHEMA,
+            }
             and not 0.0 <= float(cfg.query_similarity_threshold) <= 1.0
         ):
             raise ValueError("latent-token recall query similarity threshold must be in [0, 1]")
+    k = int(cfg.multi_evidence_max_results)
+    if k < 0 or k > 4:
+        raise ValueError("subject_vm multi_evidence_max_results must be in [0, 4]")
+    if k > 0 and cfg.schema != SUBJECT_VM_THOUGHT_EVENT_RECALL_MULTI_EVIDENCE_SCHEMA:
+        raise ValueError(
+            "multi_evidence_max_results requires the bounded multi-evidence schema"
+        )
+    if cfg.schema == SUBJECT_VM_THOUGHT_EVENT_RECALL_MULTI_EVIDENCE_SCHEMA and k < 1:
+        raise ValueError(
+            "bounded multi-evidence recall requires multi_evidence_max_results in [1, 4]"
+        )
+    if (
+        cfg.schema == SUBJECT_VM_THOUGHT_EVENT_RECALL_MULTI_EVIDENCE_SCHEMA
+        and int(thought_event.max_parent_count) < k
+    ):
+        raise ValueError(
+            "bounded multi-evidence recall requires parent capacity >= configured K"
+        )
+    if cfg.schema == SUBJECT_VM_THOUGHT_EVENT_RECALL_MULTI_EVIDENCE_SCHEMA:
+        if float(cfg.query_similarity_threshold) < 0.0 or float(cfg.query_similarity_threshold) > 1.0:
+            raise ValueError("multi-evidence query similarity threshold must be in [0, 1]")
     if cfg.request_emission.enabled:
         _validate_recall_request_emission(
             cfg.request_emission, recall=cfg, trace=trace
@@ -2623,7 +2688,10 @@ def _validate_thought_event_recall(
 
 
 def _validate_thought_event(
-    cfg: SubjectVMThoughtEventConfig, *, trace: SubjectVMTraceConfig
+    cfg: SubjectVMThoughtEventConfig,
+    *,
+    trace: SubjectVMTraceConfig,
+    feedback_ingress: SubjectVMFeedbackIngressConfig | None = None,
 ) -> None:
     if cfg.schema != SUBJECT_VM_THOUGHT_EVENT_SCHEMA or not cfg.enabled:
         raise ValueError(
@@ -2655,6 +2723,19 @@ def _validate_thought_event(
         )
     if cfg.recall.enabled:
         _validate_thought_event_recall(cfg.recall, thought_event=cfg, trace=trace)
+        if cfg.recall.schema == SUBJECT_VM_THOUGHT_EVENT_RECALL_MULTI_EVIDENCE_SCHEMA:
+            required_parent_count = int(cfg.recall.multi_evidence_max_results)
+            micro_cfg = cfg.recall.cognitive_microstep
+            if bool(micro_cfg.enabled and micro_cfg.persist_intermediate_thought_events):
+                required_parent_count += 1
+            if feedback_ingress is not None and subject_vm_recalled_prediction_error_ingress_enabled(
+                feedback_ingress
+            ):
+                required_parent_count += 1
+            if int(cfg.max_parent_count) < required_parent_count:
+                raise ValueError(
+                    "bounded multi-evidence recall requires parent capacity for selected events and enabled sidecar parents"
+                )
     else:
         _validate_disabled_thought_event_recall(cfg.recall)
 
@@ -2665,7 +2746,11 @@ def _validate_thought_event_extension(cfg: SubjectVMConfig) -> None:
             raise ValueError(
                 "subject_vm thought_event requires enabled Stage-3-or-later Subject VM"
             )
-        _validate_thought_event(cfg.thought_event, trace=cfg.trace)
+        _validate_thought_event(
+            cfg.thought_event,
+            trace=cfg.trace,
+            feedback_ingress=cfg.feedback_ingress,
+        )
     else:
         _validate_disabled_thought_event(cfg.thought_event)
 
@@ -4533,6 +4618,7 @@ __all__ = [
     "SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_SCHEMA",
     "SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_MULTI_INGRESS_SCHEMA",
     "SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA",
+    "SUBJECT_VM_THOUGHT_EVENT_RECALL_MULTI_EVIDENCE_SCHEMA",
     "SUBJECT_VM_RECALL_REQUEST_EMISSION_DISABLED_SCHEMA",
     "SUBJECT_VM_RECALL_REQUEST_EMISSION_GRAPH_TOKEN_SCHEMA",
     "SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_OPERATION_SCHEMA",
@@ -4582,6 +4668,7 @@ __all__ = [
     "subject_vm_entity_relation_working_set_enabled",
     "subject_vm_candidate_result_input_enabled",
     "subject_vm_input_port_width",
+    "subject_vm_recall_input_width",
     "subject_vm_prediction_error_feedback_start",
     "subject_vm_prediction_error_ingress_enabled",
     "subject_vm_recalled_prediction_error_feedback_start",

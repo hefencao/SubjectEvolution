@@ -2815,6 +2815,28 @@
         "docs/CHANGELOG.md"
       ],
       "claim_boundary": "Neutral result-fact persistence component only: no Goal/completion semantics, residual-as-value/reward, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operator, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection or topology claim. Existing narrow R3/E2/E3/E4/E5/R5, v0.224 and recording-only routes remain fallback/control."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-R4-MULTI-EVIDENCE-ACTIVATION",
+      "experiment_id": "SUBJECT-NN-R4",
+      "class": "ENGINEERING_COMPONENT",
+      "status": "SUPPORTED_P0_BOUNDED_ACTIVATION_DEFAULT_OFF",
+      "summary": "v0.230.0 closes the R4 wiring gap between deterministic multi-evidence selection and live activation. Opt-in K≤4 distinct strict-prior events are flattened into one graph recall input block; selected identities and bounded parent DAG links are preserved, selected provenance consumes every event through exact lifecycle checks, and dynamic recall-port width is isolated from legacy single-event schemas. Focused multi-evidence/legacy/provenance regressions and compile checks pass; this remains a component boundary rather than natural cognition evidence.",
+      "artifacts": [
+        "src/se/subject_vm/config.py",
+        "src/se/subject_vm/thought_event.py",
+        "src/se/subject_vm/runtime.py",
+        "src/se/subject_vm/activation.py",
+        "src/se/subject_vm/storage.py",
+        "src/se/subject_vm/lifecycle.py",
+        "src/se/runtime/subject_vm_activation.py",
+        "tests/test_subject_vm_r4_multi_evidence_activation.py",
+        "docs/迭代/v0.230_R4_有界多证据认知路径治理.md",
+        "docs/CHANGELOG.md",
+        "docs/PROJECT_STATUS.md",
+        "docs/SCIENTIFIC_ISSUES.md"
+      ],
+      "claim_boundary": "Bounded activation/provenance component only: no Goal persistence, candidate comparison, priority/selector, visited/excluded chain semantics, fact-addressed K selection, multi-event prediction-evidence join, generic request/contest/transfer/reproduction operator, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology claim. Existing narrow implementations remain default-off fallback/control."
     }
   ]
 }

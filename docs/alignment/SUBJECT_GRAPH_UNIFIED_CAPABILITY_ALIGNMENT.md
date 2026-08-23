@@ -57,17 +57,18 @@ incoming graph edges ────────────────┤
 
 ### 3.2 ThoughtEvent recall
 
-当前不是多头。普通 runtime 仍是：
+普通 runtime 的 legacy 路径仍是单事件；v0.230 另提供一个显式 default-off bounded
+multi-evidence component。当前边界是：
 
 ```text
 retained ThoughtEvents
-→ deterministic latest strict-prior event
-→ one configured token coordinate
-→ at most one recall ingress path per subject
+→ deterministic strict-prior selection
+→ legacy: one event / one configured token coordinate；opt-in R4: K≤4 event token blocks
+→ legacy: at most one ingress path；opt-in R4: bounded K×token_width recall width
 → same Subject Graph
 ```
 
-Subject Graph 自己的 recurrent state 可以延续旧信息，因此 single recall 不必然一轮即断；但多历史并行、旧 thought 重访、分支汇合、不同历史权重都存在结构性限制。未来若证据表明这是瓶颈，应增加通用 bounded multi-history/read-head substrate；权重/addressing 必须属于可演化 graph 结构或通用计算规则，实验 harness 不能指定“正确 thought”。
+v0.230 只把可寻址的多条 strict-prior token block 接到既有图输入，并逐条保留 event identity、parent DAG 与 provenance；排序仍是既有 deterministic similarity/tick/ordinal/event-id 规则，不是 priority/value。Subject Graph 自己的 recurrent state 可以延续旧信息，因此 single recall 不必然一轮即断；但跨 activation 的 visited/excluded、fact-addressed K 选择、多个 prediction evidence join、分支汇合与不同历史权重仍存在结构性限制。未来若证据表明这是瓶颈，应增加通用 bounded multi-history/read-head substrate；权重/addressing 必须属于可演化 graph 结构或通用计算规则，实验 harness 不能指定“正确 thought”。
 
 ### 3.3 feedback / response knowledge
 
@@ -273,4 +274,4 @@ persistent Goal
 
 R1 已关闭最窄的调度/载体断点：default-off operation carrier 保存 successive graph activation 的 checked `cognition_ordinal`，fixed-budget scheduler 不因 carrier silence/no-request 提前停止或筛掉 row，首个 Shared Recall consumer 才做 legacy request 适配。R2 又关闭 bounded neutral address 断点：current masked partner identity/energy、provenance-resolved identity-only reference 与 explicit relation endpoint 可进入统一图，stable ID 不进入 float feature，graph structural reference 以 exactly-one emission 解析且不做 adapter ranking。
 
-v0.225 已让 selected ThoughtEvent 的 explicit identity provenance 通过 exact `(row,event_id)` lookup 进入 bounded working set；v0.227 又让 ObjectiveEvent 显式 source/target/event relation provenance 经同一 exact lookup 进入 relation slot，v0.228 再复用既有 entity owner 保留 graph candidate target 的 identity-only address，v0.229 在 opt-in schema 保留 neutral candidate result facts，仍不从 tags 共现推断端点或写 current fact。relation inference 与通用 consumer 仍未实现；也没有通用 `Action + target + bounded arguments` operator、Goal/residual semantics、candidate comparison、A/B autonomous candidate loop 或深链压缩。0.223.0 的 `SUBJECT-NN-WORLD-INTENT` 补了 default-off candidate-compatible target/argument/provenance transport；0.224.0 只增加事实型 pre-mask residual 与 signed energy/raw SHARE control，stable target 仍在 immutable world snapshot 中解析，stale/dead fail-closed，普通 policy 仍掌握 Action/arbitration；因此本节 production chain 的总体门仍然开放。
+v0.225 已让 selected ThoughtEvent 的 explicit identity provenance 通过 exact `(row,event_id)` lookup 进入 bounded working set；v0.227 又让 ObjectiveEvent 显式 source/target/event relation provenance 经同一 exact lookup 写入 relation slot，v0.228 再复用既有 entity owner 保留 graph candidate target 的 identity-only address，v0.229 在 opt-in schema 保留 neutral candidate result facts，v0.230 再把最多 K 个 distinct strict-prior event token block 接入一次 graph activation，仍不从 tags 共现推断端点或写 current fact。relation inference 与通用 consumer 仍未实现；也没有通用 `Action + target + bounded arguments` operator、Goal/residual semantics、candidate comparison、A/B autonomous candidate loop 或深链压缩。0.223.0 的 `SUBJECT-NN-WORLD-INTENT` 补了 default-off candidate-compatible target/argument/provenance transport；0.224.0 只增加事实型 pre-mask residual 与 signed energy/raw SHARE control，stable target 仍在 immutable world snapshot 中解析，stale/dead fail-closed，普通 policy 仍掌握 Action/arbitration；因此本节 production chain 的总体门仍然开放。

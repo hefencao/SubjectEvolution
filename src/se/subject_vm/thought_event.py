@@ -101,6 +101,11 @@ class SubjectVMThoughtEventRecallSelectionBatch:
     similarities: np.ndarray | None = None
     request_source: str = ""
     query_schema: str = ""
+    # Optional R4 multi-evidence payload.  Legacy selectors leave these as
+    # ``None`` and retain their exact one-event shapes/semantics.
+    multi_event_ids: np.ndarray | None = None
+    multi_event_ticks: np.ndarray | None = None
+    recalled_token_block: np.ndarray | None = None
 
 
 @dataclass
@@ -1353,6 +1358,235 @@ class SubjectVMThoughtEventArena:
             if len(results) >= int(k):
                 break
         return results
+
+    def _multi_recall_content(
+        self,
+        raw_block: np.ndarray,
+        event_ids: np.ndarray,
+        *,
+        tick: int,
+    ) -> np.ndarray:
+        """Apply the existing neutral recall content controls per event."""
+
+        raw = np.asarray(raw_block, dtype=np.float32)
+        ids = np.asarray(event_ids, dtype=np.uint64)
+        if raw.ndim != 3 or raw.shape[0:2] != ids.shape or raw.shape[2] != self.token_width:
+            raise ValueError("subject_vm multi-evidence token block shape mismatch")
+        selected = ids != 0
+        mode = str(self.cfg.thought_event.recall.content_mode)
+        if mode == "identity":
+            recalled = raw.copy()
+        elif mode == "rotate-one-coordinate-control":
+            recalled = np.roll(raw, shift=1, axis=2)
+        elif mode == "zero-content-control":
+            recalled = np.zeros_like(raw)
+        elif mode == "deterministic-cross-subject-shuffle-control":
+            recalled = raw.copy()
+            active = np.flatnonzero(np.any(selected, axis=1))
+            if active.size > 1:
+                keys = ids[active, 0].astype(np.uint64, copy=True)
+                with np.errstate(over="ignore"):
+                    keys ^= np.uint64(int(tick)) * np.uint64(0x9E3779B97F4A7C15)
+                    keys ^= keys >> np.uint64(30)
+                    keys *= np.uint64(0xBF58476D1CE4E5B9)
+                    keys ^= keys >> np.uint64(27)
+                order = active[np.argsort(keys, kind="stable")]
+                recalled[order] = raw[np.roll(order, 1)]
+            elif active.size == 1:
+                recalled[active[0]] = 0.0
+        else:
+            raise ValueError("unsupported subject_vm ThoughtEvent recall content mode")
+        recalled[~selected] = 0.0
+        return recalled
+
+    def _build_multi_recall_selection(
+        self,
+        *,
+        rows: np.ndarray,
+        tick: int,
+        event_slots: list[list[int]],
+        similarities: np.ndarray | None = None,
+        request_source: str = "",
+        query_schema: str = "",
+    ) -> SubjectVMThoughtEventRecallSelectionBatch:
+        normalized = self._rows(rows)
+        k = int(self.cfg.thought_event.recall.multi_evidence_max_results)
+        if k <= 0:
+            raise ValueError("multi-evidence selection requires positive configured K")
+        count = int(normalized.size)
+        ids = np.zeros((count, k), dtype=np.uint64)
+        ticks = np.full((count, k), -1, dtype=np.int64)
+        raw_block = np.zeros((count, k, self.token_width), dtype=np.float32)
+        for index, row in enumerate(normalized.tolist()):
+            for slot_index, slot in enumerate(event_slots[index][:k]):
+                ids[index, slot_index] = self.event_id[row, slot]
+                ticks[index, slot_index] = self.event_tick[row, slot]
+                raw_block[index, slot_index] = self.token[row, slot]
+        selected = ids[:, 0] != 0
+        primary_ids = ids[:, 0].copy()
+        primary_ticks = ticks[:, 0].copy()
+        primary_raw = raw_block[:, 0].copy()
+        recalled_block = self._multi_recall_content(raw_block, ids, tick=int(tick))
+        primary_recalled = recalled_block[:, 0].copy()
+        return SubjectVMThoughtEventRecallSelectionBatch(
+            tick=int(tick),
+            rows=normalized.copy(),
+            selected=selected,
+            event_ids=primary_ids,
+            event_ticks=primary_ticks,
+            raw_tokens=primary_raw,
+            recalled_tokens=primary_recalled,
+            content_mode=str(self.cfg.thought_event.recall.content_mode),
+            similarities=(None if similarities is None else np.asarray(similarities, dtype=np.float32)),
+            request_source=str(request_source),
+            query_schema=str(query_schema),
+            multi_event_ids=ids,
+            multi_event_ticks=ticks,
+            recalled_token_block=recalled_block.reshape(count, k * self.token_width),
+        )
+
+    def select_multi_evidence_fact_addressed_prior(
+        self,
+        rows: np.ndarray,
+        *,
+        tick: int,
+        current_address_keys: np.ndarray,
+        accounting: SubjectVMThoughtEventRecallAccounting,
+        eligible: np.ndarray | None = None,
+    ) -> SubjectVMThoughtEventRecallSelectionBatch:
+        """Select up to K fact-addressed strict-prior events by existing cosine order."""
+
+        normalized = self._rows(rows)
+        keys = np.asarray(current_address_keys, dtype=np.float32)
+        if keys.shape != (normalized.size, self.address_width):
+            raise ValueError("subject_vm current recall address key shape mismatch")
+        eligible_mask = np.ones(normalized.size, dtype=bool) if eligible is None else np.asarray(eligible, dtype=bool)
+        if eligible_mask.shape != (normalized.size,):
+            raise ValueError("subject_vm ThoughtEvent recall eligible mask must align with rows")
+        now = int(tick)
+        latest_allowed_tick = now - int(self.cfg.thought_event.recall.min_age_ticks)
+        event_slots: list[list[int]] = []
+        similarity_values = np.zeros(normalized.size, dtype=np.float32)
+        for index, row in enumerate(normalized.tolist()):
+            chosen: list[tuple[float, int, int, int, int]] = []
+            if eligible_mask[index]:
+                query = keys[index].astype(np.float64, copy=True)
+                query[0] = 0.0
+                query_norm = float(np.linalg.norm(query))
+                if query_norm > 0.0:
+                    candidates = np.flatnonzero(
+                        self.event_valid[row]
+                        & (self.event_tick[row] <= np.int64(latest_allowed_tick))
+                    )
+                    candidate_keys = self.address_key[row, candidates].astype(np.float64, copy=True)
+                    if candidates.size:
+                        candidate_keys[:, 0] = 0.0
+                        norms = np.linalg.norm(candidate_keys, axis=1)
+                        for local, candidate_norm in enumerate(norms.tolist()):
+                            if candidate_norm == 0.0:
+                                continue
+                            score = float(np.dot(candidate_keys[local], query) / (candidate_norm * query_norm))
+                            slot = int(candidates[local])
+                            chosen.append(
+                                (
+                                    score,
+                                    int(self.event_tick[row, slot]),
+                                    int(self.cognition_ordinal[row, slot]),
+                                    int(self.event_id[row, slot]),
+                                    slot,
+                                )
+                            )
+            chosen.sort(key=lambda item: (-item[0], -item[1], -item[2], -item[3]))
+            event_slots.append([item[4] for item in chosen])
+            if chosen:
+                similarity_values[index] = np.float32(chosen[0][0])
+        selected_count = sum(min(len(value), int(self.cfg.thought_event.recall.multi_evidence_max_results)) for value in event_slots)
+        accounting.recall_calls += 1
+        accounting.requested_rows += int(np.count_nonzero(eligible_mask))
+        accounting.candidate_slots_scanned += int(np.count_nonzero(eligible_mask)) * self.capacity
+        accounting.selected_events += int(selected_count)
+        accounting.read_coordinates += int(selected_count) * self.token_width
+        accounting.counted_search_cost_units += int(np.count_nonzero(eligible_mask)) * self.capacity * int(self.cfg.thought_event.recall.search_per_slot_cost_units)
+        accounting.counted_read_cost_units += int(selected_count) * (
+            int(self.cfg.thought_event.recall.read_base_cost_units)
+            + self.token_width * int(self.cfg.thought_event.recall.read_per_coordinate_cost_units)
+        )
+        accounting.last_recall_tick = now
+        return self._build_multi_recall_selection(
+            rows=normalized,
+            tick=now,
+            event_slots=event_slots,
+            similarities=similarity_values,
+            query_schema="fact-addressed-multi-evidence",
+        )
+
+    def select_multi_evidence_latent_token_query_prior(
+        self,
+        rows: np.ndarray,
+        *,
+        tick: int,
+        request: SubjectVMThoughtEventRecallRequest,
+        accounting: SubjectVMThoughtEventRecallAccounting,
+        eligible: np.ndarray | None = None,
+    ) -> SubjectVMThoughtEventRecallSelectionBatch:
+        """Select up to K latent-query events using the existing rank primitive."""
+
+        normalized = self._rows(rows)
+        normalized_request = request.normalized(row_count=int(normalized.size), token_width=int(self.token_width))
+        eligible_mask = np.ones(normalized.size, dtype=bool) if eligible is None else np.asarray(eligible, dtype=bool)
+        if eligible_mask.shape != (normalized.size,):
+            raise ValueError("subject_vm ThoughtEvent recall eligible mask must align with rows")
+        requested = np.asarray(normalized_request.requested, dtype=bool) & eligible_mask
+        latest_allowed_tick = int(tick) - int(self.cfg.thought_event.recall.min_age_ticks)
+        event_slots: list[list[int]] = []
+        similarities = np.zeros(normalized.size, dtype=np.float32)
+        for index, row in enumerate(normalized.tolist()):
+            if not requested[index]:
+                event_slots.append([])
+                continue
+            valid = self.event_valid[row] & (self.event_tick[row] <= np.int64(latest_allowed_tick))
+            excluded = int(normalized_request.excluded_event_ids[index])
+            if excluded:
+                valid &= self.event_id[row] != np.uint64(excluded)
+            ranked = rank_token_similarity_candidates(
+                query_token=normalized_request.query_tokens[index],
+                historical_tokens=self.token[row],
+                event_valid=valid,
+                event_ticks=self.event_tick[row],
+                event_ids=self.event_id[row],
+                event_ordinals=self.cognition_ordinal[row],
+                coordinate_mask=normalized_request.query_coordinate_mask[index],
+                tie_break="latest",
+            )
+            ranked = tuple(
+                candidate
+                for candidate in ranked
+                if float(candidate.similarity) >= float(self.cfg.thought_event.recall.query_similarity_threshold)
+            )
+            event_slots.append([int(candidate.slot) for candidate in ranked])
+            if ranked:
+                similarities[index] = np.float32(ranked[0].similarity)
+        selected_count = sum(min(len(value), int(self.cfg.thought_event.recall.multi_evidence_max_results)) for value in event_slots)
+        requested_count = int(np.count_nonzero(requested))
+        accounting.recall_calls += 1
+        accounting.requested_rows += requested_count
+        accounting.candidate_slots_scanned += requested_count * self.capacity
+        accounting.selected_events += int(selected_count)
+        accounting.read_coordinates += int(selected_count) * self.token_width
+        accounting.counted_search_cost_units += requested_count * self.capacity * int(self.cfg.thought_event.recall.search_per_slot_cost_units)
+        accounting.counted_read_cost_units += int(selected_count) * (
+            int(self.cfg.thought_event.recall.read_base_cost_units)
+            + self.token_width * int(self.cfg.thought_event.recall.read_per_coordinate_cost_units)
+        )
+        accounting.last_recall_tick = int(tick)
+        return self._build_multi_recall_selection(
+            rows=normalized,
+            tick=int(tick),
+            event_slots=event_slots,
+            similarities=similarities,
+            request_source=normalized_request.request_source,
+            query_schema=normalized_request.query_schema,
+        )
 
     def diagnostics(self) -> dict[str, Any]:
         return {

@@ -18,6 +18,7 @@ from .config import (
     SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_SCHEMA,
     SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_MULTI_INGRESS_SCHEMA,
     SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA,
+    SUBJECT_VM_THOUGHT_EVENT_RECALL_MULTI_EVIDENCE_SCHEMA,
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA,
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA,
     SUBJECT_VM_BASE_INPUT_PORT_WIDTH,
@@ -227,6 +228,9 @@ def _slice_pending_metadata(
         content_mode=str(selection.content_mode),
         similarities=(None if selection.similarities is None else np.asarray(selection.similarities, dtype=np.float32)[pos].copy()),
         request_source=str(selection.request_source), query_schema=str(selection.query_schema),
+        multi_event_ids=(None if selection.multi_event_ids is None else np.asarray(selection.multi_event_ids, dtype=np.uint64)[pos].copy()),
+        multi_event_ticks=(None if selection.multi_event_ticks is None else np.asarray(selection.multi_event_ticks, dtype=np.int64)[pos].copy()),
+        recalled_token_block=(None if selection.recalled_token_block is None else np.asarray(selection.recalled_token_block, dtype=np.float32)[pos].copy()),
     )
     causal = metadata.policy_causal_trace
     sliced_causal = None if causal is None else SubjectVMPolicyCausalTraceBatch(
@@ -330,6 +334,8 @@ def _merge_pending_metadata(
     else:
         template = next(value for value in selection_parts if value is not None)
         token_width = int(np.asarray(template.raw_tokens).shape[1])
+        multi_template = template.multi_event_ids
+        multi_shape = None if multi_template is None else np.asarray(multi_template).shape[1:]
         normalized: list[SubjectVMThoughtEventRecallSelectionBatch] = []
         weights: list[np.ndarray] = []
         for part, value in zip(parts, selection_parts, strict=True):
@@ -342,6 +348,9 @@ def _merge_pending_metadata(
                     recalled_tokens=np.zeros((count, token_width), dtype=np.float32), content_mode=str(template.content_mode),
                     similarities=(None if template.similarities is None else np.zeros(count, dtype=np.float32)),
                     request_source='none', query_schema=str(template.query_schema),
+                    multi_event_ids=(None if multi_shape is None else np.zeros((count, *multi_shape), dtype=np.uint64)),
+                    multi_event_ticks=(None if multi_shape is None else np.full((count, *multi_shape), -1, dtype=np.int64)),
+                    recalled_token_block=(None if multi_shape is None else np.zeros((count, int(np.prod(multi_shape)) * token_width), dtype=np.float32)),
                 ))
                 weights.append(np.zeros(count, dtype=np.float32))
             else:
@@ -358,6 +367,9 @@ def _merge_pending_metadata(
             content_mode=str(template.content_mode),
             similarities=(None if template.similarities is None else scat('similarities', np.float32)),
             request_source='mixed-final-microstep-selection', query_schema=str(template.query_schema),
+            multi_event_ids=(None if multi_shape is None else scat('multi_event_ids', np.uint64)),
+            multi_event_ticks=(None if multi_shape is None else scat('multi_event_ticks', np.int64)),
+            recalled_token_block=(None if multi_shape is None else scat('recalled_token_block', np.float32)),
         )
         merged_weights = np.concatenate(weights)[order].copy()
 
@@ -1719,7 +1731,12 @@ class SubjectVMRuntime:
             multi_ingress = self.cfg.thought_event.recall.schema in {
                 SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_MULTI_INGRESS_SCHEMA,
                 SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA,
+                SUBJECT_VM_THOUGHT_EVENT_RECALL_MULTI_EVIDENCE_SCHEMA,
             }
+            multi_evidence_route = (
+                self.cfg.thought_event.recall.schema
+                == SUBJECT_VM_THOUGHT_EVENT_RECALL_MULTI_EVIDENCE_SCHEMA
+            )
             for index, row in enumerate(normalized_recall_rows.tolist()):
                 paths = np.flatnonzero(
                     self.storage.node_expressed[row]
@@ -1769,7 +1786,10 @@ class SubjectVMRuntime:
                 )
             elif (
                 self.cfg.thought_event.recall.schema
-                == SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA
+                in {
+                    SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA,
+                    SUBJECT_VM_THOUGHT_EVENT_RECALL_MULTI_EVIDENCE_SCHEMA,
+                }
             ):
                 if thought_event_recall_request is None:
                     query_requested_mask = np.zeros(normalized_recall_rows.size, dtype=bool)
@@ -1792,13 +1812,22 @@ class SubjectVMRuntime:
                         token_width=int(self.thought_event_arena.token_width),
                     )
                     query_requested_mask = np.asarray(normalized_request.requested, dtype=bool)
-                recall_selection = self.thought_event_arena.select_latent_token_query_prior(
-                    normalized_recall_rows,
-                    tick=int(tick),
-                    request=normalized_request,
-                    accounting=self.thought_event_recall_accounting,
-                    eligible=eligible,
-                )
+                if multi_evidence_route:
+                    recall_selection = self.thought_event_arena.select_multi_evidence_latent_token_query_prior(
+                        normalized_recall_rows,
+                        tick=int(tick),
+                        request=normalized_request,
+                        accounting=self.thought_event_recall_accounting,
+                        eligible=eligible,
+                    )
+                else:
+                    recall_selection = self.thought_event_arena.select_latent_token_query_prior(
+                        normalized_recall_rows,
+                        tick=int(tick),
+                        request=normalized_request,
+                        accounting=self.thought_event_recall_accounting,
+                        eligible=eligible,
+                    )
             else:
                 if thought_event_recall_request is not None:
                     raise ValueError("legacy latest-prior recall does not accept a branch latent-token request")
@@ -1816,12 +1845,17 @@ class SubjectVMRuntime:
             if query_requested_mask is not None:
                 eligible_rows &= query_requested_mask
             recall_search_units = eligible_rows.astype(np.int64) * int(self.thought_event_arena.capacity) * int(self.cfg.thought_event.recall.search_per_slot_cost_units)
-            recall_read_units = recall_selection.selected.astype(np.int64) * (
+            selected_event_counts = (
+                np.count_nonzero(np.asarray(recall_selection.multi_event_ids, dtype=np.uint64), axis=1).astype(np.int64)
+                if recall_selection.multi_event_ids is not None
+                else recall_selection.selected.astype(np.int64)
+            )
+            recall_read_units = selected_event_counts * (
                 int(self.cfg.thought_event.recall.read_base_cost_units)
                 + int(self.thought_event_arena.token_width) * int(self.cfg.thought_event.recall.read_per_coordinate_cost_units)
             )
             active_ingress_paths = (
-                recall_selection.selected.astype(np.int64)
+                selected_event_counts
                 * active_path_counts.astype(np.int64)
             )
             recall_ingress_units = active_ingress_paths * int(
@@ -2053,7 +2087,13 @@ class SubjectVMRuntime:
             contribution_trace_rows=contribution_trace_rows,
             temporary_write_lineage_by_row=trace_lineage,
             recalled_tokens=(
-                None if recall_selection is None else recall_selection.recalled_tokens
+                None
+                if recall_selection is None
+                else (
+                    recall_selection.recalled_token_block
+                    if recall_selection.recalled_token_block is not None
+                    else recall_selection.recalled_tokens
+                )
             ),
             recalled_event_ids=(
                 None if recall_selection is None else recall_selection.event_ids
@@ -2510,12 +2550,23 @@ class SubjectVMRuntime:
                     & (recall_parent_weights != 0.0)
                 )
                 for index in np.flatnonzero(linked).tolist():
-                    parent_slot = int(parent_count[index])
-                    if parent_slot >= int(self.cfg.thought_event.max_parent_count):
-                        raise RuntimeError("subject_vm final ThoughtEvent parent capacity exhausted")
-                    parent_event_ids[index, parent_slot] = recall_selection.event_ids[index]
-                    parent_weights[index, parent_slot] = recall_parent_weights[index]
-                    parent_count[index] = np.uint8(parent_slot + 1)
+                    recalled_ids = (
+                        np.asarray(recall_selection.multi_event_ids, dtype=np.uint64)[index]
+                        if recall_selection.multi_event_ids is not None
+                        else np.asarray([recall_selection.event_ids[index]], dtype=np.uint64)
+                    )
+                    for recalled_id in recalled_ids.tolist():
+                        if int(recalled_id) == 0:
+                            continue
+                        existing = parent_event_ids[index, : int(parent_count[index])]
+                        if np.any(existing == np.uint64(recalled_id)):
+                            continue
+                        parent_slot = int(parent_count[index])
+                        if parent_slot >= int(self.cfg.thought_event.max_parent_count):
+                            raise RuntimeError("subject_vm final ThoughtEvent parent capacity exhausted")
+                        parent_event_ids[index, parent_slot] = np.uint64(recalled_id)
+                        parent_weights[index, parent_slot] = recall_parent_weights[index]
+                        parent_count[index] = np.uint8(parent_slot + 1)
             evidence_ids = self._pending_causal_evidence_event_ids
             if evidence_ids is not None:
                 evidence_ids = np.asarray(evidence_ids, dtype=np.uint64)
@@ -2680,12 +2731,23 @@ class SubjectVMRuntime:
                 raise RuntimeError("intermediate ThoughtEvent recall rows drifted")
             linked = np.asarray(selection.selected, dtype=bool) & emitted & (recall_weights != 0.0)
             for index in np.flatnonzero(linked).tolist():
-                slot = int(parent_count[index])
-                if slot >= int(self.cfg.thought_event.max_parent_count):
-                    raise RuntimeError("intermediate ThoughtEvent parent capacity exhausted")
-                parent_event_ids[index, slot] = np.asarray(selection.event_ids, dtype=np.uint64)[index]
-                parent_weights[index, slot] = recall_weights[index]
-                parent_count[index] = np.uint8(slot + 1)
+                recalled_ids = (
+                    np.asarray(selection.multi_event_ids, dtype=np.uint64)[index]
+                    if selection.multi_event_ids is not None
+                    else np.asarray([np.asarray(selection.event_ids, dtype=np.uint64)[index]], dtype=np.uint64)
+                )
+                for recalled_id in recalled_ids.tolist():
+                    if int(recalled_id) == 0:
+                        continue
+                    existing = parent_event_ids[index, : int(parent_count[index])]
+                    if np.any(existing == np.uint64(recalled_id)):
+                        continue
+                    slot = int(parent_count[index])
+                    if slot >= int(self.cfg.thought_event.max_parent_count):
+                        raise RuntimeError("subject_vm intermediate ThoughtEvent parent capacity exhausted")
+                    parent_event_ids[index, slot] = np.uint64(recalled_id)
+                    parent_weights[index, slot] = recall_weights[index]
+                    parent_count[index] = np.uint8(slot + 1)
         evidence_ids = metadata.causal_evidence_event_ids
         if evidence_ids is not None:
             evidence_ids = np.asarray(evidence_ids, dtype=np.uint64)

@@ -476,7 +476,7 @@ ThoughtEvent 是 graph-produced temporal event/可审计记录；observer 可以
 
 ### 11.2 当前 recall 边界
 
-当前 forward recall 仍是 bounded single-history bootstrap，不是 multi-head。是否需要 multi-history/read heads 必须由独立能力失败定位，而不是因为架构审美提前实现。未来若增加多历史读取，应允许多个历史项按主体自身 addressing/weight 聚合；实验不得选择“正确 thought”。
+当前 forward recall 的 legacy/default path 仍是 bounded single-history bootstrap；v0.230 的 opt-in R4 path 已提供 K≤4 token-block 读取，但仍不是 multi-head 或跨 activation working-set。是否需要更强 multi-history/read heads 必须由独立能力失败定位，而不是因为架构审美提前实现。未来若增加多历史读取，应允许多个历史项按主体自身 addressing/weight 聚合；实验不得选择“正确 thought”。
 
 ### 11.3 当前价值/学习边界
 

@@ -2005,6 +2005,18 @@
       "next_experiment_ids": [
         "SUBJECT-NN-WORLD-INTENT"
       ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-R4-MULTI-EVIDENCE-ACTIVATION",
+      "status": "P0_COMPONENT_SUPPORTED_DEFAULT_OFF",
+      "decision": "Accept v0.230.0 as the bounded R4 activation wiring component. The opt-in multi-evidence schema sends at most K≤4 distinct strict-prior event token blocks through the existing graph recall ports, records every selected identity in the ThoughtEvent parent DAG and consumes all selected event provenance through the existing lifecycle-checked owner. Deterministic rank and cognition emission order remain the only ordering mechanisms; no priority scalar, selector, Goal, value, solver or semantic stop is added. Legacy schemas/K=0, retention/eviction/dead/remap/row-drift behavior remain fail-closed and unchanged. This does not qualify natural X/Y→A→B, candidate comparison, generic operator or multi-event prediction-evidence joins. Preserve existing narrow R3/E2/E3/E4/E5/R5, v0.224, provenance, result-persistence and recording-only routes as fallback/control.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R4-MULTI-EVIDENCE-ACTIVATION"
+      ],
+      "source_doc": "docs/迭代/v0.230_R4_有界多证据认知路径治理.md",
+      "next_experiment_ids": [
+        "SUBJECT-NN-WORLD-INTENT"
+      ]
     }
   ]
 }

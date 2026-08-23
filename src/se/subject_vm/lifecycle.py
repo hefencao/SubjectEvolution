@@ -9,6 +9,7 @@ from .config import (
     SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA,
     subject_vm_feedback_event_width,
     subject_vm_input_port_width,
+    subject_vm_recall_input_width,
 )
 from .storage import ACTIVATION_PHASE_MASK, SUPPORTED_OPERATOR_IDS, SubjectVMStorage
 from .feedback_ingress import SubjectVMFeedbackIngressAccounting
@@ -114,9 +115,13 @@ def _mutate_recall_structure_row(
     if _draw(seed, 1) < float(cfg.port_mutation_probability) and expressed_nodes.size:
         if host is None:
             host = int(expressed_nodes[int(_draw(seed, 2) * expressed_nodes.size) % expressed_nodes.size])
-        choice_count = int(storage.cfg.trace.token_width) + 1
+        recall_width = subject_vm_recall_input_width(
+            token_width=storage.cfg.trace.token_width,
+            recall=storage.cfg.thought_event.recall,
+        )
+        choice_count = int(recall_width) + 1
         choice = int(_draw(seed, 3) * choice_count) % choice_count
-        new_port = -1 if choice == int(storage.cfg.trace.token_width) else choice
+        new_port = -1 if choice == int(recall_width) else choice
         storage.node_recall_port[child_row, host] = np.int16(new_port)
         if new_port < 0:
             storage.node_recall_gate[child_row, host] = np.float32(0.0)

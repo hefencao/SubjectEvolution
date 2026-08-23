@@ -23,6 +23,7 @@ from .config import (
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA,
     subject_vm_feedback_event_width,
     subject_vm_input_port_width,
+    subject_vm_recall_input_width,
 )
 from .binding import (
     SubjectVMTargetCandidateBatch,
@@ -219,8 +220,12 @@ def execute_activation(
     if np.any(~np.isfinite(inputs)):
         raise ValueError("subject_vm input batch must contain finite values")
     token_width = int(storage.cfg.trace.token_width) if storage.cfg.trace_enabled else 0
+    recall_input_width = subject_vm_recall_input_width(
+        token_width=token_width,
+        recall=storage.cfg.thought_event.recall,
+    ) if storage.cfg.thought_event_recall_enabled else token_width
     if recalled_tokens is None:
-        recall_tokens = np.zeros((normalized_rows.size, token_width), dtype=np.float32)
+        recall_tokens = np.zeros((normalized_rows.size, recall_input_width), dtype=np.float32)
         recall_event_ids = np.zeros(normalized_rows.size, dtype=np.uint64)
         recall_event_ticks = np.full(normalized_rows.size, -1, dtype=np.int64)
         recall_mode = None
@@ -231,7 +236,7 @@ def execute_activation(
         recall_mode = str(recall_content_mode)
         if not storage.cfg.thought_event_recall_enabled:
             raise ValueError("subject_vm activation received recall while recall is disabled")
-        if recall_tokens.shape != (normalized_rows.size, token_width):
+        if recall_tokens.shape != (normalized_rows.size, recall_input_width):
             raise ValueError("subject_vm recalled token batch shape mismatch")
         if recall_event_ids.shape != (normalized_rows.size,) or recall_event_ticks.shape != (normalized_rows.size,):
             raise ValueError("subject_vm recalled event identity batch shape mismatch")
