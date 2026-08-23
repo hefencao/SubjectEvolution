@@ -3078,6 +3078,28 @@
         "docs/SCIENTIFIC_ISSUES.md"
       ],
       "claim_boundary": "Default-off shared-runtime addressing/identity-integrity component only: no Goal/completion semantics, residual-as-value/reward, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operator, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology claim. Existing narrow implementations remain fallback/control/对照."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-XYAB-NATURAL-TRAJECTORY-OBSERVER",
+      "experiment_id": "SUBJECT-NN-XYAB-NATURAL-TRAJECTORY",
+      "class": "RECORDING_ONLY_OBSERVER",
+      "status": "SUPPORTED_RECORDING_ONLY_NO_CAPABILITY_PROMOTION",
+      "summary": "正式 role-neutral 16×512 panel 在不改变 SubjectVM/world/generation/policy/settlement 的前提下，记录 18,725 条 identity-bound targeted candidate 与 6 条 unjoinable；折叠得到 19 条 different-target transition（5/16 seeds），其中 3 条带 negative residual observer 字段，ordinary failure→different target=0。residual joined=17,297，unavailable=1,428 且全部 lifecycle-marked absent；unknown absence、exact-key missing、target mismatch、key ambiguity 均为 0。relation-bound candidate=2,626，relation bridge=0，relation context unavailable=15,675，invalid relation=0。16/16 report checksum/seed/tick/合同独立复核通过，aggregate analyzer 重算一致。",
+      "artifacts": [
+        "studies/d1z_subject_vm_xyab_natural_trajectory_v1/run_observation.py",
+        "studies/d1z_subject_vm_xyab_natural_trajectory_v1/study.json",
+        "studies/d1z_subject_vm_xyab_natural_trajectory_v1/README.md",
+        "studies/d1z_subject_vm_xyab_natural_trajectory_v1/LOCAL_RUN_COMMANDS.md",
+        "studies/d1z_subject_vm_objective_item_trajectory_panel_v1/analyze_candidate_trajectory.py",
+        "tests/test_subject_vm_candidate_trajectory_observer.py",
+        "docs/迭代/v0.240_实体X_Y_A_B中性轨迹实验治理.md",
+        "docs/results/SUBJECT_NN_XYAB_NATURAL_TRAJECTORY_OBSERVER.md",
+        "docs/PROJECT_STATUS.md",
+        "docs/SCIENTIFIC_ISSUES.md"
+      ],
+      "result_root": "/tmp/se-xyab-natural-panel-live.CJ1uMa",
+      "aggregate_sha256": "8f0ddbe616d2e357c1b9bf4b741f72f393ab3de10d5cd79b85710b44b28abd7b",
+      "claim_boundary": "Recording-only exposure and provenance/lifecycle evidence: limited target-address variation is not failure recovery, natural X/Y→A→B, Goal persistence, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operator, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Residual sign is not value; emission order/cognition_ordinal is causal order, not a priority owner. Existing narrow implementations and old panels remain fallback/control/对照."
     }
   ]
 }

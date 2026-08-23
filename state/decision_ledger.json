@@ -2172,6 +2172,16 @@
       "next_experiment_ids": [
         "SUBJECT-NN-XYAB-NATURAL-TRAJECTORY"
       ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-XYAB-NATURAL-TRAJECTORY-RESULT",
+      "status": "P1_RECORDING_ONLY_PANEL_EXECUTED_NO_QUALIFICATION",
+      "decision": "接受 SUBJECT-NN-XYAB-NATURAL-TRAJECTORY 的正式 recording-only 结果回收：16 个独立 source 均完成 512 ticks，18,725 条 identity-bound targeted candidate、6 条 unjoinable、19 条 folded different-target transition（5/16 seeds），其中 3 条带 negative residual observer 字段；ordinary failure→different target=0，residual unavailable=1,428 且全部 lifecycle-marked absent，relation-bound candidate=2,626、relation bridge=0、relation context unavailable=15,675、invalid relation=0。结果只支持有限 substrate 的中性 target-address/provenance exposure，并关闭本轮 P0 exact join/lifecycle recording seam；不构成 X/Y→A→B、failure recovery、Goal、comparison、solver、value、selection 或深链压缩资格。不得将 residual sign 解释为 value、将 emission order/cognition_ordinal 解释为 priority，或按命中率调 graph/capacity/ports/horizon/policy/learning。保留既有 R3/E2/E3/E4/E5/R5、SHARE/pre-mask、ObjectiveItem、ordered lifecycle、旧 width-74/feedback panels 与其它窄实现作为 fallback/control/对照；下一步仅按 A/B/C/D/E source-first 审查通用 relation consumer、Goal/residual 并存与 ordinary feedback owner。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-XYAB-NATURAL-TRAJECTORY-OBSERVER"
+      ],
+      "source_doc": "docs/results/SUBJECT_NN_XYAB_NATURAL_TRAJECTORY_OBSERVER.md",
+      "next_experiment_ids": []
     }
   ]
 }

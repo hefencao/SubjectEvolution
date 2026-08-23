@@ -33,8 +33,8 @@
   "active_task": {
     "id": "SUBJECT-NN-XYAB-NATURAL-TRAJECTORY",
     "type": "EXPERIMENT",
-    "status": "DESIGN_FROZEN_PENDING_RECORDING_ONLY_EXECUTION",
-    "purpose": "v0.240 freezes a role-neutral recording-only panel for natural candidate target transitions with explicit relation provenance, residual context and birth/death lifecycle counts; no X/Y/A/B, Goal, selector, solver or semantic operator is injected, and existing narrow implementations remain fallback/control/对照."
+    "status": "RECORDING_ONLY_PANEL_EXECUTED_NO_QUALIFICATION",
+    "purpose": "v0.240 completed a role-neutral recording-only panel for natural candidate target transitions with explicit relation provenance, residual context and birth/death lifecycle counts; no X/Y/A/B, Goal, selector, solver or semantic operator was injected, the result is not a capability qualification, and existing narrow implementations remain fallback/control/对照."
   },
   "active_experiment_id": "SUBJECT-NN-XYAB-NATURAL-TRAJECTORY",
   "next_experiment_ids": [],
@@ -174,7 +174,8 @@
     "DEC-SUBJECT-NN-WORLD-INTENT-FEEDBACK-TARGET-SWITCH",
     "DEC-SUBJECT-NN-WORLD-INTENT-CANDIDATE-TRAJECTORY-OBSERVER",
     "DEC-SUBJECT-NN-OBJECTIVE-ITEM-EMISSION-ADDRESS",
-    "DEC-SUBJECT-NN-XYAB-NATURAL-TRAJECTORY-PREREGISTRATION"
+    "DEC-SUBJECT-NN-XYAB-NATURAL-TRAJECTORY-PREREGISTRATION",
+    "DEC-SUBJECT-NN-XYAB-NATURAL-TRAJECTORY-RESULT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

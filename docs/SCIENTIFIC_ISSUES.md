@@ -131,7 +131,21 @@ P0：exact item target 已经由 live owner slot 接入 ordinary candidate，Act
 
 本轮把 v0.239 暴露的少量 target 地址变化扩展为独立、role-neutral、recording-only 观察，不把实验命名中的 X/Y/A/B 当作运行时角色。P0 是 candidate、residual、relation provenance 与 birth/death 是否能按同一 tick 对齐；P1 是有限随机 substrate 是否自然出现 proposer→A→B target transition；P2 是 Goal、比较、求解与深链压缩，本轮不测试。关系只接受 live working-set 的显式 event/source/target sidecar，residual 只接受 exact `(row, action, target, cognition_ordinal)`，缺失、歧义、stale、dead、remap、row drift、eviction、parent-drop 与 unjoinable 全部保留并 fail-closed。
 
-冻结合同：`SUBJECT-NN-XYAB-NATURAL-TRAJECTORY`，schema `se-subject-vm-xyab-natural-trajectory-panel-v1`，独立 seeds `92101..92116`，每 source 512 ticks，24 initial entities、max 64、ObjectiveItem capacity=4、reference ports `(6,7,19,21)`、R4 K=2、ThoughtEvent capacity=64/retention=48、CPU backend 与普通 policy/world owners。study-local runner 已实现 live working-set relation sidecar、birth/death 与 residual-stage observer 字段，analyzer 及 synthetic exact-join/lifecycle tests 已通过；这不改变运行时。不得把 X/Y/A/B、Goal、correct target/query/Action、energy value、reward、priority、selector、planner、solver 或 generic operator 注入主体、world、generation 或 candidate control；不得把 transition/relation/failure/residual 计数回流或用来调参。transition、relation bridge 与 failure-conditioned transition 只是描述性 exposure，不构成能力资格；零 transition 也不是主体 negative。既有窄实现与旧 width-74/feedback panels 继续作为 fallback/control/对照。
+冻结合同：`SUBJECT-NN-XYAB-NATURAL-TRAJECTORY`，schema `se-subject-vm-xyab-natural-trajectory-panel-v1`，独立 seeds `92101..92116`，每 source 512 ticks，24 initial entities、max 64、ObjectiveItem capacity=4、reference ports `(6,7,19,21)`、R4 K=2、ThoughtEvent capacity=64/retention=48、CPU backend 与普通 policy/world owners。study-local runner 已实现 live working-set relation sidecar、birth/death 与 residual-stage observer 字段，analyzer 及 synthetic exact-join/lifecycle tests 已通过；正式 panel 已完成且独立复核 16/16 report checksum、seed/tick/合同一致。结果为 18,725 条 identity-bound candidate、6 条 unjoinable、19 条 folded transition（5/16 seeds），其中 3 条带 negative residual observer 字段；ordinary failure→different target=0、relation bridge=0、lifecycle-marked residual absence=1,428、unknown/key mismatch/target mismatch/key ambiguity=0。结果只关闭 P0 recording seam 并暴露有限 target-address variation，不改变运行时，也不构成 X/Y→A→B、Goal、comparison、solver、value、selection 或深链压缩资格。不得把 X/Y/A/B、Goal、correct target/query/Action、energy value、reward、priority、selector、planner、solver 或 generic operator 注入主体、world、generation 或 candidate control；不得把 transition/relation/failure/residual 计数回流或用来调参。既有窄实现与旧 width-74/feedback panels 继续作为 fallback/control/对照。结果 owner：`docs/results/SUBJECT_NN_XYAB_NATURAL_TRAJECTORY_OBSERVER.md`。
+
+### 2.14 `v0.240` 正式结果后的优先级治理
+
+- **P0：已关闭本轮记录接缝。** proposer、residual、relation 与 lifecycle 均按显式 provenance
+  exact join；缺失、歧义、stale、dead、remap、row drift、eviction、parent-drop 与
+  unjoinable 继续 fail-closed。`relation bridge=0` 不是 relation 能力 negative。
+- **P1：自然地址变化已暴露，但通用求解 owner 仍开放。** 19 条 folded transition 与 3 条
+  negative-residual transition 只能说明有限 substrate 的 target-address exposure；由于
+  ordinary failure→different target=0、relation bridge=0，不能命名为 failure recovery 或
+  `X/Y→A→B`。下一动作是 source-first 审查可复用 relation consumer、Goal/residual 并存和
+  ordinary feedback owner，不实现 X/Y/A/B 专用 operator。
+- **P2：Goal、比较、value、selection 与深链压缩未测试。** 不以本 panel 的零结果或少量
+  transition 调整 graph、capacity、ports、horizon、policy、learning，不新增 selector、
+  priority scalar 或 semantic stop；已有窄实现继续作为 fallback/control/对照。
 ## 3. X/Y→A→B 当前识别问题
 以下链是用于识别能力边界的观察锚点（若自然出现），不是要求网络预先生成的固定步骤：
 ```text

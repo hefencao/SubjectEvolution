@@ -845,6 +845,16 @@
       ],
       "supports": "ObjectiveItem token ports denote logical emission positions matching neural feature order; binding maps that position by emission sequence back to the retained physical slot before reading stable identity/target sidecars, so oldest eviction and slot reuse cannot silently rebind a logical item",
       "does_not_support": "Goal persistence or completion, residual-as-value/reward, candidate comparison/ranking/priority, generic request/contest/transfer/reproduction operators, relation inference, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Empty, stale, ambiguous and lifecycle-invalid references remain fail-closed; existing narrow implementations, legacy schemas and recording-only panels remain fallback/control/对照."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-XYAB-NATURAL-TRAJECTORY-OBSERVER",
+      "status": "DEVELOPMENT_SUPPORTED_RECORDING_ONLY",
+      "owner": "Study-local relation/lifecycle observer over existing ObjectiveItem, R2 working-set, candidate, residual and ordinary world owners; no SubjectVM/world owner, selector or feedback route",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-XYAB-NATURAL-TRAJECTORY-OBSERVER"
+      ],
+      "supports": "A fixed role-neutral 16×512 panel can retain ordinary and non-ordinary non-zero-target candidates, exact stable-proposer/residual joins, explicit working-set relation sidecars and lifecycle-marked residual absence. It exposes limited target-address variation (19 folded transitions, 3 with negative residual observer context) without observer feedback or runtime changes.",
+      "does_not_support": "Failure-conditioned recovery, relation inference/bridge competence, natural X/Y→A→B, Goal persistence or completion, candidate comparison/ranking/priority, generic request/contest/transfer/reproduction operator, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Residual sign is not value and emission order/cognition_ordinal is not a priority owner. Existing narrow implementations and old panels remain fallback/control/对照."
     }
   ]
 }

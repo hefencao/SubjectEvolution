@@ -3978,7 +3978,7 @@
     },
     {
       "id": "SUBJECT-NN-XYAB-NATURAL-TRAJECTORY",
-      "status": "DESIGN_FROZEN_PENDING_RECORDING_ONLY_EXECUTION",
+      "status": "RECORDING_ONLY_PANEL_EXECUTED_NO_QUALIFICATION",
       "evidence_class": "RECORDING_ONLY_OBSERVER",
       "source_doc": "docs/迭代/v0.240_实体X_Y_A_B中性轨迹实验治理.md",
       "purpose": "在不预装 X/Y/A/B、Goal、正确 target 或 solver 的前提下，使用独立 role-neutral graph sources 观察稳定 proposer 的 candidate target transition，并同时保留显式 relation provenance、residual/ordinary feedback 与 birth/death lifecycle context，完成可复核的自然 X/Y→A→B 观察实验。",
@@ -4007,14 +4007,16 @@
       "mechanism_scope": "study-local recording-only relation/lifecycle observer over existing ObjectiveItem, R2 relation, candidate, residual and ordinary world owners; no SubjectVM/world mechanism admission",
       "evidence_ids": [
         "EVID-SUBJECT-NN-WORLD-INTENT-CANDIDATE-TRAJECTORY-OBSERVER",
-        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-EMISSION-ADDRESS"
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-EMISSION-ADDRESS",
+        "EVID-SUBJECT-NN-XYAB-NATURAL-TRAJECTORY-OBSERVER"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
       "development_seeds": [92101, 92102, 92103, 92104, 92105, 92106, 92107, 92108, 92109, 92110, 92111, 92112, 92113, 92114, 92115, 92116],
       "runbook": "studies/d1z_subject_vm_xyab_natural_trajectory_v1/LOCAL_RUN_COMMANDS.md",
       "next_experiment_ids": [],
-      "interpretation": "待执行。target transition、relation bridge 与 failure/residual 条件均为 observer-side 分层描述；即使出现，也不构成自然 X/Y→A→B、Goal、comparison、solver、value、selection、generalization 或 topology 资格。"
+      "interpretation": "已执行并回收。16 个 source 均完成 512 ticks；18,725 条 identity-bound targeted candidate 中出现 19 条 folded different-target transition（5/16 seeds），其中 3 条带 negative residual observer 字段，ordinary failure→different target=0，relation bridge=0，1,428 条 residual unavailable 均为 lifecycle-marked absence。target transition、relation bridge 与 failure/residual 条件均为 observer-side 分层描述，不构成自然 X/Y→A→B、Goal、comparison、solver、value、selection、generalization 或 topology 资格；既有窄实现继续作为 fallback/control/对照。",
+      "result_summary": "正式 panel 原始 bundle 位于项目外 /tmp/se-xyab-natural-panel-live.CJ1uMa；16/16 report checksum、seed/tick/合同独立复核通过，aggregate analyzer 重算一致。结果 owner 为 docs/results/SUBJECT_NN_XYAB_NATURAL_TRAJECTORY_OBSERVER.md。"
     }
   ]
 }
