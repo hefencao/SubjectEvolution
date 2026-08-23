@@ -17,6 +17,8 @@ from typing import Any, Iterable
 
 
 PANEL_SCHEMA = "se-subject-vm-objective-item-trajectory-panel-v1"
+FEEDBACK_PANEL_SCHEMA = "se-subject-vm-world-intent-feedback-target-switch-panel-v1"
+PANEL_SCHEMAS = frozenset((PANEL_SCHEMA, FEEDBACK_PANEL_SCHEMA))
 ANALYSIS_SCHEMA = "se-subject-vm-neutral-target-switch-observer-v1"
 
 
@@ -157,13 +159,15 @@ def _find_switches(rows: Iterable[dict[str, Any]]) -> list[dict[str, Any]]:
 def analyze_report(report: dict[str, Any]) -> dict[str, Any]:
     """Analyze one frozen panel report without semantic target labels."""
 
-    if report.get("schema") != PANEL_SCHEMA:
-        raise ValueError("target-switch observer requires the ObjectiveItem panel schema")
+    panel_schema = report.get("schema")
+    if panel_schema not in PANEL_SCHEMAS:
+        raise ValueError("target-switch observer requires a registered ObjectiveItem panel schema")
     rows, unjoinable = _candidate_rows(report)
     switches = _find_switches(rows)
     failures = [row for row in rows if row.get("world_success") is False]
     return {
         "schema": ANALYSIS_SCHEMA,
+        "panel_schema": panel_schema,
         "seed": int(report.get("seed", -1)),
         "targeted_candidate_count": len(rows),
         "targeted_failure_count": len(failures),
@@ -198,7 +202,7 @@ def analyze_paths(paths: Iterable[str | Path]) -> dict[str, Any]:
     ]
     return {
         "schema": ANALYSIS_SCHEMA,
-        "panel_schema": PANEL_SCHEMA,
+        "panel_schemas": sorted({str(result["panel_schema"]) for result in per_seed}),
         "recording_only": True,
         "seed_count": len(per_seed),
         "seeds_with_target_switch": sum(

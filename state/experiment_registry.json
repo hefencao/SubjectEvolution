@@ -3861,6 +3861,60 @@
       ],
       "interpretation": "The fixed panel yielded 1172 identity-bound targeted candidates, 79 failures, one unjoinable targeted record and zero later different-target switches. This is exposure/owner/identifiability evidence only; it does not qualify or disqualify natural X/Y→A→B, Goal, comparison, solver, value, selection or trajectory compression. Existing narrow routes remain fallback/control/对照.",
       "result_summary": "The observer implementation and focused synthetic tests pass. External fixed reports were analyzed without changing the panel; raw reports and the aggregate analysis remain outside the repository, while the frozen result owner records the contract and counts."
+    },
+    {
+      "id": "SUBJECT-NN-WORLD-INTENT-FEEDBACK-TARGET-SWITCH",
+      "status": "RECORDING_ONLY_PAIRED_PANEL_EXECUTED_NO_QUALIFICATION",
+      "evidence_class": "RECORDING_ONLY_OBSERVER",
+      "source_doc": "docs/迭代/v0.238_实体WorldIntent中性换目标轨迹观察治理.md",
+      "purpose": "Compare the fixed width-74 ObjectiveItem control with a width-86 panel that enables only the already-admitted v0.237 neutral world-feedback present/success/age context, asking whether a stable proposer naturally changes target after an ordinary failure.",
+      "stop_conditions": [
+        "Stop if the feedback schema is used to inject X/Y/A/B, Goal, correct target/query/Action, energy value, reward, selector, priority, semantic stop, planner, second memory or solver.",
+        "Stop if treatment/control counts alter graph generation, capacity, horizon, ports, world parameters, policy/mask/sampling/arbitration/settlement or learning.",
+        "Stop if proposer/target identity is reconstructed from dense rows, owner rows, slot co-occurrence or observer output instead of exact stable provenance, or if the width-74 control is removed/rewired."
+      ],
+      "support_conditions": [
+        "Treatment uses only the existing objective-item-feedback input schema (width 86) and the same fixed seeds 92001..92016, 256 ticks, 24 initial entities, max 64, capacity 4, ports (6,7,19,21), R4 K=2 and ThoughtEvent capacity 64/retention 48.",
+        "The observer counts only ordinary targeted candidates with a unique stable proposer and requires earlier failure plus later different non-zero target; missing/ambiguous joins fail closed.",
+        "All control/treatment empty, silent, failure, stale, ambiguous, eviction, parent-drop and unjoinable records remain available; observer does not modify SubjectVM/world."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNWORLD-A-EXPOSURE",
+        "HYP-SUBNNWORLD-B-OWNER",
+        "HYP-SUBNNWORLD-C-VALUE",
+        "HYP-SUBNNWORLD-D-SELECTION",
+        "HYP-SUBNNWORLD-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "study-local paired schema configuration over the existing ObjectiveItem/world-feedback owner; no SubjectVM/world mechanism admission",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-WORLD-INTENT-FEEDBACK-TARGET-SWITCH-OBSERVER"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "development_seeds": [
+        92001,
+        92002,
+        92003,
+        92004,
+        92005,
+        92006,
+        92007,
+        92008,
+        92009,
+        92010,
+        92011,
+        92012,
+        92013,
+        92014,
+        92015,
+        92016
+      ],
+      "next_experiment_ids": [
+        "SUBJECT-NN-WORLD-INTENT"
+      ],
+      "interpretation": "The width-86 neutral feedback context did not produce a stable-proposer target switch in this fixed panel, while preserving the width-74 control. This is paired exposure/owner/identifiability evidence only; no natural X/Y→A→B, Goal, comparison, solver, value, selection or trajectory-compression qualification is made.",
+      "result_summary": "Treatment reports complete for all 16 seeds: 786 identity-bound targeted candidates, 84 failures, zero unjoinable candidates, zero target switches and zero switch successes. Existing width-74 control remains separately frozen with 1172 identity-bound candidates, 79 failures, one unjoinable candidate and zero switches."
     }
   ]
 }

@@ -3022,6 +3022,26 @@
         "docs/SCIENTIFIC_ISSUES.md"
       ],
       "claim_boundary": "Observer-only target-switch exposure/identifiability evidence: no Goal persistence or completion, candidate comparison/ranking/priority, generic request/contest/transfer/reproduction operator, relation inference, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology claim. Existing narrow implementations remain fallback/control/对照."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-WORLD-INTENT-FEEDBACK-TARGET-SWITCH-OBSERVER",
+      "experiment_id": "SUBJECT-NN-WORLD-INTENT-FEEDBACK-TARGET-SWITCH",
+      "class": "RECORDING_ONLY_OBSERVER",
+      "status": "SUPPORTED_PAIRED_RECORDING_ONLY_NO_CAPABILITY_PROMOTION",
+      "summary": "A paired fixed 16-seed×256-tick panel enabled only the existing v0.237 schema-gated ObjectiveItem world-feedback present/success/age context (input width 86), while retaining the width-74 no-feedback panel as control. The treatment yielded 786 identity-bound ordinary targeted candidates and 84 failures; the control yielded 1172 identity-bound candidates, 79 failures and 1 unjoinable record. Neither panel produced a same-stable-proposer later different-target switch or a switch success. No graph/world/learning feedback or hit-rate adaptation occurred.",
+      "artifacts": [
+        "studies/d1z_subject_vm_world_intent_feedback_target_switch_panel_v1/run_observation.py",
+        "studies/d1z_subject_vm_world_intent_feedback_target_switch_panel_v1/study.json",
+        "studies/d1z_subject_vm_world_intent_feedback_target_switch_panel_v1/README.md",
+        "studies/d1z_subject_vm_world_intent_feedback_target_switch_panel_v1/LOCAL_RUN_COMMANDS.md",
+        "studies/d1z_subject_vm_objective_item_trajectory_panel_v1/analyze_target_switch.py",
+        "tests/test_subject_vm_feedback_target_switch_panel.py",
+        "docs/迭代/v0.238_实体WorldIntent中性换目标轨迹观察治理.md",
+        "docs/results/SUBJECT_NN_WORLD_INTENT_FEEDBACK_TARGET_SWITCH_OBSERVER.md",
+        "docs/PROJECT_STATUS.md",
+        "docs/SCIENTIFIC_ISSUES.md"
+      ],
+      "claim_boundary": "Paired observer-only evidence about exposure/identifiability of an already-admitted neutral feedback schema: no Goal persistence or completion, candidate comparison/ranking/priority, generic request/contest/transfer/reproduction operator, relation inference, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology claim. The width-74 panel remains a fallback/control/对照."
     }
   ]
 }

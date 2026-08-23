@@ -2123,6 +2123,18 @@
       "next_experiment_ids": [
         "SUBJECT-NN-WORLD-INTENT"
       ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-WORLD-INTENT-FEEDBACK-TARGET-SWITCH",
+      "status": "P1_PAIRED_RECORDING_ONLY_NO_TARGET_SWITCH",
+      "decision": "接受一个 paired feedback-schema recording-only 面板作为 v0.237 neutral feedback-context 的边界诊断：旧 width-74 ObjectiveItem panel 继续作为 control，新 panel 只切换到已有 width-86 schema-gated present/success/age context，seeds/ticks/world owners/observer join 保持固定。treatment 记录 786 条 identity-bound targeted candidate 与 84 条失败，control 记录 1172 条 candidate、79 条失败与 1 条不可 join；两者均没有同一稳定 proposer 在失败后切换到不同非零 target，也没有成功切换。该结果不构成 feedback 组件无效、自然 X/Y→A→B negative、Goal/value/selection/learning 结论，不授权按计数调参或增加 operator/selector/priority/semantic stop；width-74 control 与所有既有窄实现保留为 fallback/control/对照。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-WORLD-INTENT-FEEDBACK-TARGET-SWITCH-OBSERVER"
+      ],
+      "source_doc": "docs/迭代/v0.238_实体WorldIntent中性换目标轨迹观察治理.md",
+      "next_experiment_ids": [
+        "SUBJECT-NN-WORLD-INTENT"
+      ]
     }
   ]
 }

@@ -2622,7 +2622,8 @@
             "EVID-SUBJECT-NN-WORLD-INTENT-SOURCE-REVIEW",
             "EVID-SUBJECT-NN-WORLD-INTENT-PARENT-PROVENANCE",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FEEDBACK-CONTEXT",
-            "EVID-SUBJECT-NN-WORLD-INTENT-TARGET-SWITCH-OBSERVER"
+            "EVID-SUBJECT-NN-WORLD-INTENT-TARGET-SWITCH-OBSERVER",
+            "EVID-SUBJECT-NN-WORLD-INTENT-FEEDBACK-TARGET-SWITCH-OBSERVER"
           ],
           "next_experiment_ids": []
         },
@@ -2636,7 +2637,8 @@
             "EVID-SUBJECT-NN-WORLD-INTENT-PARENT-PROVENANCE",
             "EVID-SUBJECT-NN-WORLD-INTENT-PREMASK-EXCHANGE",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FEEDBACK-CONTEXT",
-            "EVID-SUBJECT-NN-WORLD-INTENT-TARGET-SWITCH-OBSERVER"
+            "EVID-SUBJECT-NN-WORLD-INTENT-TARGET-SWITCH-OBSERVER",
+            "EVID-SUBJECT-NN-WORLD-INTENT-FEEDBACK-TARGET-SWITCH-OBSERVER"
           ],
           "next_experiment_ids": []
         },
@@ -2668,12 +2670,13 @@
           "evidence_ids": [
             "EVID-SUBJECT-NN-WORLD-INTENT-SOURCE-REVIEW",
             "EVID-SUBJECT-NN-WORLD-INTENT-PARENT-PROVENANCE",
-            "EVID-SUBJECT-NN-WORLD-INTENT-TARGET-SWITCH-OBSERVER"
+            "EVID-SUBJECT-NN-WORLD-INTENT-TARGET-SWITCH-OBSERVER",
+            "EVID-SUBJECT-NN-WORLD-INTENT-FEEDBACK-TARGET-SWITCH-OBSERVER"
           ],
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.237 source-first governance records exact parent/event feedback context; v0.238 adds a fail-closed stable-proposer target-switch observer. The fixed panel's zero switch remains a competing exposure/owner/identifiability observation, not a capability negative or hard gate. Generic request/contest/transfer/reproduction semantics, Goal, selector, priority scalar, semantic stop, second memory or solver are still not admitted. Existing narrow implementations remain fallback/control/对照."
+      "note": "v0.237 source-first governance records exact parent/event feedback context; v0.238 adds a fail-closed stable-proposer target-switch observer and a paired width-86 neutral feedback-schema panel. Both control and treatment have zero switch, which remains a competing exposure/owner/identifiability observation rather than a capability negative or hard gate. Generic request/contest/transfer/reproduction semantics, Goal, selector, priority scalar, semantic stop, second memory or solver are still not admitted. Existing narrow implementations remain fallback/control/对照."
     }
   ],
   "mechanism_proposals": [

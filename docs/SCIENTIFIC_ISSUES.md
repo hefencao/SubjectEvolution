@@ -131,11 +131,11 @@ P0：exact item target 已经由 live owner slot 接入 ordinary candidate，Act
 | 优先级 | 问题 | 判定 | 治理动作 |
 |---|---|---|---|
 | P0 | observer 是否把 proposer、target、failure 与后续 candidate 错绑 | **已关闭观察合同**：只接受唯一 `intent_id → ObjectiveEvent.entity_id` stable join；缺失/歧义/row drift 不从 dense row、owner row 或 slot 猜测 | 保留无法 join、空、静默、失败、stale、eviction、parent-drop；observer 不向 SubjectVM/world 回流分类 |
-| P1 | 失败后不同 target 是否自然出现 | **未观察到**：固定 16×256 panel 中有 79 条 identity-bound targeted failure，target-switch=0，后续成功 switch=0；另有 1 条 targeted candidate 因 proposer join 缺失保持不可识别 | 先做 existing generic operator、Goal/residual continuation 与 exposure/owner source-first 审查；不得按零结果改 seed/density/horizon/capacity/port，不加入 A/B 专用 operator |
+| P1 | 失败后不同 target 是否自然出现 | **未观察到**：width-74 control 有 79 条 identity-bound targeted failure、1 条不可 join；接入 v0.237 neutral feedback context 的 width-86 treatment 有 84 条失败、0 条不可 join；两组 target-switch=0，后续成功 switch=0 | 先做 existing generic operator、Goal/residual continuation 与 exposure/owner source-first 审查；不得按零结果改 seed/density/horizon/capacity/port，不加入 A/B 专用 operator |
 | P1 | 零 switch 是否能区分 exposure、owner 缺失与任务不可识别 | **仍开放**：ObjectiveItem parent/feedback context 可记录，但通用 candidate comparison/request/contest/transfer/reproduction consumer 尚未准入；有限 panel 可能没有足够多目标失败链 | 后续只运行固定 observer 协议；新机制必须登记中性 unexplained observation 与既有 owner 不足理由 |
 | P2 | value、selection、trajectory compression 是否已被测试 | **未测试**：recording-only 无 credit、跨代 selection、Goal/value 或 semantic stop | 不把零 switch 外推为 learning/value negative；既有窄实现继续作为 fallback/control/对照 |
 
-结果 owner：`docs/results/SUBJECT_NN_WORLD_INTENT_TARGET_SWITCH_OBSERVER.md`；设计与停止条件：`docs/迭代/v0.238_实体WorldIntent中性换目标轨迹观察治理.md`。本轮不新增主体网络、第二 memory、selector、priority scalar、semantic stop、planner、solver 或 topology owner。
+结果 owner：`docs/results/SUBJECT_NN_WORLD_INTENT_TARGET_SWITCH_OBSERVER.md`、`docs/results/SUBJECT_NN_WORLD_INTENT_FEEDBACK_TARGET_SWITCH_OBSERVER.md`；设计与停止条件：`docs/迭代/v0.238_实体WorldIntent中性换目标轨迹观察治理.md`。本轮不新增主体网络、第二 memory、selector、priority scalar、semantic stop、planner、solver 或 topology owner；width-74 control 继续保留。
 ## 3. X/Y→A→B 当前识别问题
 以下链是用于识别能力边界的观察锚点（若自然出现），不是要求网络预先生成的固定步骤：
 ```text

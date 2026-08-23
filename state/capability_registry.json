@@ -815,6 +815,16 @@
       ],
       "supports": "A reproducible, fail-closed diagnostic for a later different non-zero target after the same stable proposer's ordinary targeted failure; missing or ambiguous proposer joins remain unjoinable, and zero/failed/silent sources remain descriptive evidence",
       "does_not_support": "Natural target switching, X/Y→A→B, Goal persistence or completion, candidate comparison/ranking/priority, generic request/contest/transfer/reproduction operator, relation inference, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Existing narrow implementations remain fallback/control/对照."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-WORLD-INTENT-FEEDBACK-TARGET-SWITCH-OBSERVER",
+      "status": "DEVELOPMENT_SUPPORTED_PAIRED_RECORDING_ONLY",
+      "owner": "Study-local paired observer: existing width-74 ObjectiveItem control plus v0.237 width-86 neutral feedback schema; no SubjectVM/world mutation or target selector",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-WORLD-INTENT-FEEDBACK-TARGET-SWITCH-OBSERVER"
+      ],
+      "supports": "A fixed paired comparison can expose whether the already-admitted ObjectiveItem world-feedback present/success/age context changes stable-proposer target-switch observability while preserving exact joins and fail-closed records; both treatment and control retain zero/failed/silent evidence",
+      "does_not_support": "Natural target switching, X/Y→A→B, Goal persistence or completion, candidate comparison/ranking/priority, generic request/contest/transfer/reproduction operator, relation inference, solver/planning/value/Q, trajectory compression, selection, generalization or topology. The width-74 panel and all existing narrow implementations remain fallback/control/对照."
     }
   ]
 }
