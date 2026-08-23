@@ -79,10 +79,18 @@ def test_pred_oa0_adapter_requires_later_world_provenance_and_commitment_identit
 
 
 def test_pred_oa0_preserves_fresh_panel_until_target_freeze() -> None:
-    assert not (HERE / "target.json").exists()
     assert not set(oa.DIAGNOSTIC_SEEDS) & set(oa.FUTURE_FRESH_SEEDS)
-    with pytest.raises(ValueError, match="diagnostic seeds only"):
+    with pytest.raises(ValueError, match="frozen canonical target"):
         oa.run_record(seed=oa.FUTURE_FRESH_SEEDS[0])
+
+
+def test_pred_oa0_target_freeze_separates_diagnostic_and_fresh_contracts() -> None:
+    target = HERE / "target.json"
+    assert target.is_file()
+    verified = oa.verify_target(project=ROOT, target=target)
+    assert verified["target_sha256"] == json.loads(target.read_text(encoding="utf-8"))["canonical_sha256"]
+    with pytest.raises(ValueError, match="diagnostic/fresh seed panels"):
+        oa.run_record(seed=oa.DIAGNOSTIC_SEEDS[0], target_sha256=verified["target_sha256"])
 
 
 def test_pred_oa0_checked_in_diagnostic_and_owner_audit_keep_claim_bounded() -> None:

@@ -1,0 +1,124 @@
+{
+  "schema": "se-subject-vm-pred-oa0-target-v1",
+  "stage": "PRED-OA0",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    74501,
+    74502,
+    74503,
+    74504,
+    74505,
+    74506,
+    74507,
+    74508
+  ],
+  "diagnostic_seeds_excluded": [
+    74491,
+    74492,
+    74493,
+    74494,
+    74495,
+    74496,
+    74497,
+    74498,
+    74499,
+    74500
+  ],
+  "parameters": {
+    "training_pairs": 12,
+    "target_magnitude": 0.8,
+    "step_scale": 0.25,
+    "intact_mae_ceiling": 0.05,
+    "shuffled_mae_floor": 1.0,
+    "cut_mae_floor": 0.75,
+    "route_margin_floor": 0.5,
+    "equality_tolerance": 1e-07
+  },
+  "recodings": ["basis-a", "basis-b"],
+  "arms": [
+    "objective-assessment",
+    "manual-reference",
+    "shuffled-objective",
+    "settlement-cut"
+  ],
+  "protocol": {
+    "training_pairs": 12,
+    "target_magnitude": 0.8,
+    "reciprocal_recodings": ["basis-a", "basis-b"],
+    "evidence_join": "row + retained commitment_serial + later world event provenance + positive delay",
+    "objective_assessment": "later realized Objective-Fact settlement residual only",
+    "manual_reference": "same residual as a training-side benchmark, never a Subject Graph forward input",
+    "shuffled_objective": "same score multiset with cognition-identity payloads exchanged within each pair",
+    "settlement_cut": "prediction and later settlement run, process-supervision write omitted",
+    "native_prediction_write": false,
+    "action_potentials": "exact zero required"
+  },
+  "stop_conditions": [
+    "Stop if task target, correct prediction, Goal/query/ThoughtEvent identity or correct Action enters Subject Graph forward input.",
+    "Stop if same-row coincidence replaces exact retained commitment-serial binding, or if same-tick/no-provenance evidence can write.",
+    "Stop if native prediction learning cannot be cut from the process-supervision effect.",
+    "Stop if TeacherNetwork, critic/value/Q/planner, second memory, Goal/Desire, shared checkpoint state or topology owner is required.",
+    "Do not rescue a failed fresh panel by changing seeds, arms, horizon, score, thresholds or claim boundaries."
+  ],
+  "support_conditions": [
+    "Objective assessment learns the same reciprocal prediction route and held probe as the manual residual reference.",
+    "Shuffled objective evidence preserves the score multiset but is non-equivalent when bound to the wrong cognition identity; settlement-cut learned delta is exact zero.",
+    "Target identity, commitment serial, later world provenance, positive delay and objective source are exact; same-tick, serial mismatch and provenance cut fail closed.",
+    "Action potentials remain exact zero and native prediction writes remain disabled.",
+    "All 8 fresh sources and an independent raw-only assessor reproduce every frozen gate."
+  ],
+  "discriminates_explanations": [
+    "HYP-PREDASSR-A-EXPOSURE",
+    "HYP-PREDASSR-B-OWNER",
+    "HYP-PREDASSR-E-IDENTIFIABILITY"
+  ],
+  "claim_boundary": "fresh bounded composition of later objective prediction settlement with identity-bound process credit; not Goal semantics, natural entity solving, autonomous teacher, value/reward, planner/Q, or topology",
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/subject_vm/process_supervision.py",
+      "sha256": "37b065c021215fb7093b22b034f928bda10d7b46b937c70761a79fe8993c2eaf"
+    },
+    {
+      "path": "src/se/subject_vm/prediction.py",
+      "sha256": "66099367f9cfadd36ac326e58775bbc0a231290d7004d44a567e500e4907c9a9"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "494cc9582a68774abe22ff146fef65a1be3b6bd61fe434804a15220f77418f2c"
+    },
+    {
+      "path": "studies/d1z_subject_vm_objective_process_assessor_poa0_v1/contract.py",
+      "sha256": "b42f8f2cf67453b8ce29ee8751251fe1b08f353e5dcdd1297d5a8cc45678797c"
+    },
+    {
+      "path": "studies/d1z_subject_vm_objective_process_assessor_poa0_v1/run_diagnostic.py",
+      "sha256": "ac703e0c308f5464f23fa37ebf2f819e225624a4307633e86057e8c094321ca5"
+    },
+    {
+      "path": "studies/d1z_subject_vm_objective_process_assessor_poa0_v1/run_development.py",
+      "sha256": "928d0e548da85aae8889e9a544fbda8ccd77e9a76ada4172c485eb9ecbff9a8a"
+    },
+    {
+      "path": "studies/d1z_subject_vm_objective_process_assessor_poa0_v1/independent_assessment.py",
+      "sha256": "ac9712f3a801b793b56aa4e088a8b0eb472a7206dfe46ee8f4a84ec0edefa1d1"
+    },
+    {
+      "path": "studies/d1z_subject_vm_objective_process_assessor_poa0_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "6d234780b3b73520d929d94b077b995a1b394ad54aea5f453921a605347c5e69"
+    },
+    {
+      "path": "studies/d1z_subject_vm_objective_process_assessor_poa0_v1/owner_audit.json",
+      "sha256": "f1fc70e58ca52a24d5f197a190cb323ea0827b148442bb98e87a0798d9207d11"
+    },
+    {
+      "path": "tests/test_subject_vm_pred_oa0_objective_assessor.py",
+      "sha256": "e3906d4afcb0e60db4a41f5147790cc87a1bdc5729004814e5444f2ceb0ef297"
+    },
+    {
+      "path": "docs/迭代/v0.200_PRED_OA0_客观预测证据过程评价.md",
+      "sha256": "38d1fab3d850498140431f9be8a0ad083d2d45cdd9c8169569eada3852b8e7dd"
+    }
+  ],
+  "canonical_sha256": "77b2404875e753999f37704a7437b478dd34ff0bf926d973b7b5e3cfe494915f"
+}

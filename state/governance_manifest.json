@@ -31,12 +31,12 @@
   ],
   "active_research_line": "SUBJECT-NN-R3-PRE-MASK-CANDIDATE-RESIDUAL",
   "active_task": {
-    "id": "SUBJECT-NN-XYAB-NATURAL-TRAJECTORY",
+    "id": "PRED-OA0",
     "type": "EXPERIMENT",
-    "status": "COMPLETE_RECORDING_ONLY_COARSE_EXPOSURE",
-    "purpose": "v0.240/v0.241 completed and closed a role-neutral recording-only panel for natural candidate target transitions with explicit relation provenance, residual context and birth/death lifecycle counts; the observed target-address variation is accepted only as a coarse X/Y→A→B-like exposure phenomenon, not as a semantic Goal/relation/solver capability. No X/Y/A/B, Goal, selector, solver or semantic operator was injected, and existing narrow implementations remain fallback/control/对照."
+    "status": "TARGET_FROZEN_UNRUN",
+    "purpose": "Resume the explicitly reprioritized Goal line by freezing and running the bounded objective-settlement assessor successor. This study only composes existing prediction settlement and identity-bound process credit; it does not add a Goal/teacher/value/planner/operator owner or claim natural entity solving."
   },
-  "active_experiment_id": "SUBJECT-NN-XYAB-NATURAL-TRAJECTORY",
+  "active_experiment_id": "PRED-OA0",
   "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"
@@ -178,7 +178,8 @@
     "DEC-SUBJECT-NN-XYAB-NATURAL-TRAJECTORY-RESULT",
     "DEC-SUBJECT-NN-R4-CANDIDATE-RELATION-PROVENANCE-CARRIER",
     "DEC-SUBJECT-NN-XYAB-COARSE-EXPOSURE-ACCEPTANCE",
-    "DEC-SUBJECT-NN-XYAB-NATURAL-TRAJECTORY-CLOSEOUT"
+    "DEC-SUBJECT-NN-XYAB-NATURAL-TRAJECTORY-CLOSEOUT",
+    "DEC-PRED-OA0-TARGET-FREEZE"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

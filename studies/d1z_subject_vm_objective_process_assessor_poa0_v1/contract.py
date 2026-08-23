@@ -7,6 +7,9 @@ study-local.  It creates no teacher, value, memory, or runtime owner.
 from __future__ import annotations
 
 from dataclasses import asdict, dataclass, replace
+import hashlib
+import json
+from pathlib import Path
 from typing import Any
 
 import numpy as np
@@ -55,10 +58,17 @@ from se.subject_vm.thought_event import make_internal_thought_event_ids
 from se.experiments.subject_vm_short_paired_study import _canonical_sha256
 
 STAGE = "PRED-OA0"
+TARGET_SCHEMA = "se-subject-vm-pred-oa0-target-v1"
 RECORD_SCHEMA = "se-subject-vm-pred-oa0-diagnostic-record-v1"
 REPORT_SCHEMA = "se-subject-vm-pred-oa0-diagnostic-report-v1"
+DEVELOPMENT_RECORD_SCHEMA = "se-subject-vm-pred-oa0-development-record-v1"
+DEVELOPMENT_REPORT_SCHEMA = "se-subject-vm-pred-oa0-development-report-v1"
 DIAGNOSTIC_SEEDS = tuple(range(74491, 74501))
-FUTURE_FRESH_SEEDS = tuple(range(74501, 74509))
+DEVELOPMENT_SEEDS = tuple(range(74501, 74509))
+# Kept as a compatibility alias for diagnostic tooling and the pre-freeze
+# design language.  Fresh execution is authorized only through a verified
+# canonical target, never by this alias alone.
+FUTURE_FRESH_SEEDS = DEVELOPMENT_SEEDS
 RECODINGS = ("basis-a", "basis-b")
 ARMS = (
     "objective-assessment",
@@ -86,6 +96,63 @@ class Parameters:
     def validate(self) -> None:
         if self != Parameters():
             raise ValueError("PRED-OA0 diagnostic parameter contract changed")
+
+
+def _canonical_sha256(payload: Any) -> str:
+    raw = json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    return hashlib.sha256(raw.encode("utf-8")).hexdigest()
+
+
+def _file_sha256(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as handle:
+        for block in iter(lambda: handle.read(1 << 20), b""):
+            digest.update(block)
+    return digest.hexdigest()
+
+
+def verify_target(*, project: Path, target: Path) -> dict[str, Any]:
+    """Verify the immutable OA0 target and all of its source identities."""
+    if not target.is_file():
+        raise FileNotFoundError(target)
+    payload = json.loads(target.read_text(encoding="utf-8"))
+    if payload.get("schema") != TARGET_SCHEMA or payload.get("stage") != STAGE:
+        raise ValueError("PRED-OA0 target schema/stage mismatch")
+    if payload.get("evidence_class") != "DEVELOPMENT":
+        raise ValueError("PRED-OA0 target must be a development target")
+    canonical = payload.get("canonical_sha256")
+    if not isinstance(canonical, str):
+        raise ValueError("PRED-OA0 target canonical identity is missing")
+    unsigned = {key: value for key, value in payload.items() if key != "canonical_sha256"}
+    if _canonical_sha256(unsigned) != canonical:
+        raise ValueError("PRED-OA0 target canonical identity mismatch")
+    if tuple(int(value) for value in payload.get("development_seeds", ())) != DEVELOPMENT_SEEDS:
+        raise ValueError("PRED-OA0 development seed panel mismatch")
+    if tuple(int(value) for value in payload.get("diagnostic_seeds_excluded", ())) != DIAGNOSTIC_SEEDS:
+        raise ValueError("PRED-OA0 diagnostic exclusion panel mismatch")
+    if payload.get("recodings") != list(RECODINGS) or payload.get("arms") != list(ARMS):
+        raise ValueError("PRED-OA0 recoding/arm panel mismatch")
+    if payload.get("parameters") != asdict(Parameters()):
+        raise ValueError("PRED-OA0 target parameter contract mismatch")
+    protocol = payload.get("protocol")
+    if not isinstance(protocol, dict) or int(protocol.get("training_pairs", -1)) != Parameters().training_pairs:
+        raise ValueError("PRED-OA0 target training-pair contract mismatch")
+    identities = payload.get("source_identity")
+    if not isinstance(identities, list) or not identities:
+        raise ValueError("PRED-OA0 target source identity is missing")
+    root = project.resolve()
+    for entry in identities:
+        if not isinstance(entry, dict) or not isinstance(entry.get("path"), str):
+            raise ValueError("PRED-OA0 target source identity entry is invalid")
+        source = root / entry["path"]
+        if not source.is_file() or _file_sha256(source) != entry.get("sha256"):
+            raise ValueError(f"PRED-OA0 target source identity mismatch: {entry.get('path')}")
+    return {
+        "target_sha256": canonical,
+        "development_seeds": list(DEVELOPMENT_SEEDS),
+        "diagnostic_seeds_excluded": list(DIAGNOSTIC_SEEDS),
+        "parameters": asdict(Parameters()),
+    }
 
 
 def _regions() -> tuple[SubjectVMRegionConfig, ...]:
@@ -731,30 +798,51 @@ def assess_record(
     }
 
 
+def _verified_checked_in_target() -> dict[str, Any]:
+    here = Path(__file__).resolve().parent
+    return verify_target(project=here.parents[1], target=here / "target.json")
+
+
 def run_record(
-    *, seed: int, p: Parameters = Parameters()
+    *, seed: int, p: Parameters = Parameters(), target_sha256: str | None = None
 ) -> dict[str, Any]:
     p.validate()
-    if int(seed) not in DIAGNOSTIC_SEEDS:
-        raise ValueError("PRED-OA0 permits diagnostic seeds only before target freeze")
+    seed = int(seed)
+    if target_sha256 is None:
+        if seed not in DIAGNOSTIC_SEEDS:
+            raise ValueError("PRED-OA0 fresh seeds require a frozen canonical target")
+        evidence_class = "DIAGNOSTIC"
+        record_schema = RECORD_SCHEMA
+        fresh_authorized = False
+    else:
+        verified = _verified_checked_in_target()
+        if str(target_sha256) != str(verified["target_sha256"]):
+            raise ValueError("PRED-OA0 target identity mismatch")
+        if seed not in DEVELOPMENT_SEEDS:
+            raise ValueError("PRED-OA0 diagnostic/fresh seed panels cannot be mixed")
+        evidence_class = "DEVELOPMENT"
+        record_schema = DEVELOPMENT_RECORD_SCHEMA
+        fresh_authorized = True
     recodings = {
         recoding: {
             arm: _train_arm(
-                seed=int(seed), recoding=recoding, arm=arm, p=p
+                seed=seed, recoding=recoding, arm=arm, p=p
             )
             for arm in ARMS
         }
         for recoding in RECODINGS
     }
     record: dict[str, Any] = {
-        "schema": RECORD_SCHEMA,
+        "schema": record_schema,
         "stage": STAGE,
-        "evidence_class": "DIAGNOSTIC",
-        "seed": int(seed),
+        "evidence_class": evidence_class,
+        "seed": seed,
         "parameters": asdict(p),
         "recodings": recodings,
-        "fresh_seed_execution_authorized": False,
+        "fresh_seed_execution_authorized": fresh_authorized,
     }
+    if target_sha256 is not None:
+        record["target_sha256"] = str(target_sha256)
     record["assessment"] = assess_record(record, p)
     record["record_sha256"] = _canonical_sha256(
         {key: value for key, value in record.items() if key != "record_sha256"}
@@ -835,15 +923,99 @@ def assemble_diagnostic(records: list[dict[str, Any]]) -> dict[str, Any]:
     return report
 
 
+def assemble_development(
+    *, project: Path, target: Path, raw_root: Path, output: Path
+) -> dict[str, Any]:
+    """Assemble fresh records after independently checking target/raw identity."""
+    verified = verify_target(project=project, target=target)
+    records: list[dict[str, Any]] = []
+    for seed in DEVELOPMENT_SEEDS:
+        path = raw_root / f"seed_{seed}.json"
+        if not path.is_file():
+            raise FileNotFoundError(path)
+        record = json.loads(path.read_text(encoding="utf-8"))
+        if record.get("schema") != DEVELOPMENT_RECORD_SCHEMA:
+            raise ValueError(f"PRED-OA0 development record schema mismatch: {seed}")
+        if int(record.get("seed", -1)) != int(seed):
+            raise ValueError(f"PRED-OA0 development record seed mismatch: {seed}")
+        if record.get("target_sha256") != verified["target_sha256"]:
+            raise ValueError(f"PRED-OA0 development record target mismatch: {seed}")
+        digest = record.pop("record_sha256", None)
+        if not isinstance(digest, str) or _canonical_sha256(record) != digest:
+            raise ValueError(f"PRED-OA0 development record digest mismatch: {seed}")
+        record["record_sha256"] = digest
+        canonical = assess_record(record, Parameters())
+        if canonical != record.get("assessment"):
+            raise ValueError(f"PRED-OA0 canonical assessment mismatch: {seed}")
+        records.append(record)
+
+    statuses = {str(seed): record["assessment"]["status"] for seed, record in zip(DEVELOPMENT_SEEDS, records, strict=True)}
+    objective_cells = [
+        record["recodings"][recoding]["objective-assessment"]
+        for record in records
+        for recoding in RECODINGS
+    ]
+    shuffled_cells = [
+        record["recodings"][recoding]["shuffled-objective"]
+        for record in records
+        for recoding in RECODINGS
+    ]
+    cut_cells = [
+        record["recodings"][recoding]["settlement-cut"]
+        for record in records
+        for recoding in RECODINGS
+    ]
+    report: dict[str, Any] = {
+        "schema": DEVELOPMENT_REPORT_SCHEMA,
+        "stage": STAGE,
+        "evidence_class": "DEVELOPMENT",
+        "target_sha256": verified["target_sha256"],
+        "development_seeds": list(DEVELOPMENT_SEEDS),
+        "diagnostic_seeds_excluded": list(DIAGNOSTIC_SEEDS),
+        "record_count": len(records),
+        "supported_source_count": sum(value == "SUPPORTED" for value in statuses.values()),
+        "all_supported": all(value == "SUPPORTED" for value in statuses.values()),
+        "statuses": statuses,
+        "development_summary": {
+            "max_objective_mae": max(float(value["mean_absolute_error"]) for value in objective_cells),
+            "min_objective_route_margin": min(float(value["desired_route_margin"]) for value in objective_cells),
+            "min_shuffled_mae": min(float(value["mean_absolute_error"]) for value in shuffled_cells),
+            "min_settlement_cut_mae": min(float(value["mean_absolute_error"]) for value in cut_cells),
+            "all_action_neutral": all(
+                float(record["recodings"][recoding][arm]["action_abs_max"]) == 0.0
+                for record in records
+                for recoding in RECODINGS
+                for arm in ARMS
+            ),
+            "all_objective_evidence_contracts": all(
+                all(value["evidence_contract"].values()) for value in objective_cells
+            ),
+        },
+        "claim_boundary": (
+            "fresh bounded composition of later objective prediction settlement with "
+            "identity-bound process credit; not Goal semantics, natural solving, "
+            "autonomous teacher, value/reward, planner/Q, or topology"
+        ),
+        "formal_evidence": False,
+    }
+    report["report_sha256"] = _canonical_sha256(report)
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text(json.dumps(report, ensure_ascii=False, sort_keys=True, indent=2) + "\n", encoding="utf-8")
+    return report
+
+
 __all__ = [
     "ARMS",
     "DIAGNOSTIC_SEEDS",
+    "DEVELOPMENT_SEEDS",
     "FUTURE_FRESH_SEEDS",
     "Parameters",
     "RECODINGS",
     "RESOURCE0_FACT",
     "assemble_diagnostic",
+    "assemble_development",
     "assess_record",
     "objective_prediction_process_assessment",
     "run_record",
+    "verify_target",
 ]

@@ -2789,8 +2789,8 @@
     },
     {
       "id": "PRED-OA0",
-      "status": "HOLD_USER_REPRIORITIZED",
-      "evidence_class": "DIAGNOSTIC",
+      "status": "TARGET_FROZEN_UNRUN",
+      "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.200_PRED_OA0_客观预测证据过程评价.md",
       "purpose": "Test whether an exact prediction cognition carrier can receive process assessment from later realized Objective-Fact settlement through existing P1 and PRED-PC0 records, without a manual task answer or new teacher owner.",
       "stop_conditions": [
@@ -2798,14 +2798,14 @@
         "Stop if same-row coincidence replaces exact retained commitment-serial binding, or if same-tick/no-provenance evidence can write.",
         "Stop if native prediction learning cannot be cut from the process-supervision effect.",
         "Stop if TeacherNetwork, critic/value/Q/planner, second memory, Goal/Desire, shared checkpoint state or topology owner is required.",
-        "No fresh 74501..74508 before canonical target freeze; no rescue seed/arm/horizon/score/threshold change after freeze."
+        "No rescue seed/arm/horizon/score/threshold change after freeze."
       ],
       "support_conditions": [
         "Correct objective assessment learns the same reciprocal prediction route and held probe as a manual residual reference.",
         "Shuffled objective evidence preserves the score multiset but is non-equivalent when bound to the wrong cognition identity; settlement-cut learned delta is exact zero.",
         "Target identity, commitment serial, later world provenance, positive delay and objective source are exact; same-tick, serial mismatch and provenance cut fail closed.",
         "Action potentials remain exact zero and native prediction writes remain disabled.",
-        "After target freeze, all 8 fresh sources and independent raw-only assessment reproduce all frozen gates."
+        "All 8 fresh sources and independent raw-only assessment reproduce all frozen gates."
       ],
       "discriminates_explanations": [
         "HYP-PREDASSR-A-EXPOSURE",
@@ -2827,7 +2827,7 @@
           74499,
           74500
         ],
-        "future_fresh_seeds_not_authorized": [
+        "development_seeds": [
           74501,
           74502,
           74503,
@@ -2852,11 +2852,15 @@
       },
       "evidence_ids": [
         "EVID-PRED-OA0-OWNER-AUDIT",
-        "EVID-PRED-OA0-DIAGNOSTIC"
+        "EVID-PRED-OA0-DIAGNOSTIC",
+        "EVID-PRED-OA0-TARGET-FREEZE"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
       "next_experiment_ids": [],
+      "target_path": "studies/d1z_subject_vm_objective_process_assessor_poa0_v1/target.json",
+      "target_identity": "77b2404875e753999f37704a7437b478dd34ff0bf926d973b7b5e3cfe494915f",
+      "target_freeze_commit": "PENDING_TARGET_FREEZE_COMMIT",
       "resource_policy": {
         "parallel_workers_required": true,
         "required_worker_flags": [
@@ -2864,7 +2868,7 @@
         ]
       },
       "runbook": "studies/d1z_subject_vm_objective_process_assessor_poa0_v1/LOCAL_RUN_COMMANDS.md",
-      "interpretation": "Pre-freeze 74491..74500 diagnostic is 10/10 supported and preserved. User reprioritized work to entity neural cognition architecture before target freeze; fresh 74501..74508 remain unauthorized and unexecuted."
+      "interpretation": "Pre-freeze diagnostic 74491..74500 is preserved and excluded. Canonical target 77b2404875e753999f37704a7437b478dd34ff0bf926d973b7b5e3cfe494915f is frozen; fresh 74501..74508 are authorized but unrun pending execution and independent assessment."
     },
     {
       "id": "SUBJECT-NN-R0",

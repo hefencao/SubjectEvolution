@@ -3149,6 +3149,21 @@
       "result_root": "/tmp/se-xyab-natural-panel-v241",
       "aggregate_sha256": "fcdd76c948c54e6b3240957783dfabd62d95932de0232d4695db7ab3a09c6b27",
       "claim_boundary": "Recording-only compatibility/replay evidence: coarse target-address exposure is accepted as the minimum observable X/Y→A→B-like phenomenon, but it is not a complete or semantic X/Y→A→B chain, failure recovery, relation inference/bridge competence, Goal persistence, candidate comparison/ranking/priority, value/reward, generic operator, solver/planning/Q, trajectory compression, selection, generalization or topology claim. Existing narrow implementations remain fallback/control/对照."
+    },
+    {
+      "id": "EVID-PRED-OA0-TARGET-FREEZE",
+      "experiment_id": "PRED-OA0",
+      "class": "PREREGISTRATION_TARGET",
+      "status": "FROZEN_UNRUN",
+      "summary": "Canonical PRED-OA0 development target 77b2404875e753999f37704a7437b478dd34ff0bf926d973b7b5e3cfe494915f freezes fresh seeds 74501..74508, diagnostic exclusion 74491..74500, 12 training pairs, two reciprocal recodings, four arms, objective evidence join guards, exact-zero Action/write cuts and all support/stop conditions. No fresh source has been executed in this freeze step.",
+      "artifacts": [
+        "studies/d1z_subject_vm_objective_process_assessor_poa0_v1/target.json",
+        "studies/d1z_subject_vm_objective_process_assessor_poa0_v1/contract.py",
+        "studies/d1z_subject_vm_objective_process_assessor_poa0_v1/run_development.py",
+        "studies/d1z_subject_vm_objective_process_assessor_poa0_v1/independent_assessment.py",
+        "docs/迭代/v0.200_PRED_OA0_客观预测证据过程评价.md"
+      ],
+      "claim_boundary": "Target identity only; no fresh development support, objective assessor qualification or Goal/natural-solving claim."
     }
   ]
 }
