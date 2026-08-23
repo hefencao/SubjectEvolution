@@ -178,3 +178,7 @@ v0.231 让已有 candidate/residual owner 在每个 ordered activation 边界 st
 activation，并把中间 step content 以 observer trace 保存；这补的是 phase/lifecycle 暴露，
 不是 process-credit、winner、priority 或 Goal。任何训练/选择结论仍需独立的 ordinary
 outcome、credit/memory cut 与 identifiability 证据。
+
+v0.232 panel 的 `capacity=12` fail-closed 被保留为 lifecycle negative，不进入任何
+process-credit 或学习结论；`capacity=64` 只保证 recording-only 轨迹可完整回收，不能把
+failure 后未换 target 解释为 credit、selection 或深链压缩证据。

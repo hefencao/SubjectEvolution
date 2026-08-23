@@ -748,13 +748,13 @@
     },
     {
       "id": "CAP-SUBJECT-NN-WORLD-INTENT-ORDERED-FACT-CARRY",
-      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF_PANEL_PENDING",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF_RECORDING_ONLY_PANEL_COMPLETE",
       "owner": "Existing ordered cognition scheduler + pre-mask Objective-Fact residual ingress + active-schema input-width owner; observer trace only, no selector or second memory",
       "evidence_ids": [
         "EVID-SUBJECT-NN-WORLD-INTENT-ORDERED-FACT-CARRY"
       ],
       "supports": "Every initial or internal ordered activation can stage its graph-produced candidate through the existing one-shot neutral pre-mask residual seam for the next activation; step-local row/Action/stable-target/ordinal/feasible/residual trace is retained observer-side; natural graph input ports derive their width from the active schema so opt-in candidate-result/R4 coordinates are exposed",
-      "does_not_support": "Candidate comparison/ranking/priority, Goal/completion, relation inference, generic request/contest/transfer/reproduction operator, same-tick working-set refresh, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Existing narrow R3/E2/E3/E4/E5/R5, v0.224, provenance, v0.226 and v0.230 routes remain default-off fallback/control."
+      "does_not_support": "Candidate comparison/ranking/priority, Goal/completion, relation inference, generic request/contest/transfer/reproduction operator, same-tick working-set refresh, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology. The v0.232 panel also does not turn a capacity/retention preflight into a SubjectVM capability claim. Existing narrow R3/E2/E3/E4/E5/R5, v0.224, provenance, v0.226 and v0.230 routes remain default-off fallback/control."
     }
   ]
 }

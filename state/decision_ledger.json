@@ -2020,17 +2020,15 @@
     },
     {
       "id": "DEC-SUBJECT-NN-WORLD-INTENT-ORDERED-FACT-CARRY",
-      "status": "P0_COMPONENT_SUPPORTED_DEFAULT_OFF_PANEL_PENDING",
-      "decision": "Accept v0.231.0 as a bounded default-off phase/width route over existing owners. Every initial or internal ordered activation may stage its graph-produced candidate through the ordinary pre-mask Objective-Fact residual seam for the next activation, and the observer may retain step-local candidate/residual records in graph emission order. The natural runner must derive graph input width from the active schema so candidate-result/R4 opt-in coordinates are actually exposed. Keep policy mask, sampling, arbitration, settlement and same-tick immutable working-set authority unchanged; do not add comparison, winner, Goal, priority, semantic stop, solver, value, second memory or topology. Preserve narrow R3/E2/E3/E4/E5/R5, v0.224, provenance, v0.226 and v0.230 routes as fallback/control and do not claim natural X/Y→A→B.",
+      "status": "P0_COMPONENT_SUPPORTED_DEFAULT_OFF_RECORDING_ONLY_PANEL_COMPLETE",
+      "decision": "Accept v0.231.0 as a bounded default-off phase/width route over existing owners and v0.232 as its role-neutral recording-only panel. Every initial or internal ordered activation may stage its graph-produced candidate through the ordinary pre-mask Objective-Fact residual seam for the next activation, and the observer may retain step-local candidate/residual records in graph emission order. The panel uses active input width=78, R4 K=2 and freezes ThoughtEvent capacity=64/retention=48 after a capacity=12 fail-closed preflight; this is a lifecycle contract, not a SubjectVM capability result. Keep policy mask, sampling, arbitration, settlement and same-tick immutable working-set authority unchanged; do not add comparison, winner, Goal, priority, semantic stop, solver, value, second memory or topology. Preserve narrow R3/E2/E3/E4/E5/R5, v0.224, provenance, v0.226 and v0.230 routes as fallback/control and do not claim natural X/Y→A→B.",
       "evidence_ids": [
         "EVID-SUBJECT-NN-NATURAL-TRAJECTORY-OBSERVATION",
         "EVID-SUBJECT-NN-CANDIDATE-RESULT-FACT-PERSISTENCE",
         "EVID-SUBJECT-NN-R4-MULTI-EVIDENCE-ACTIVATION"
       ],
-      "source_doc": "docs/迭代/v0.231_有序候选事实回流与输入宽度治理.md",
-      "next_experiment_ids": [
-        "SUBJECT-NN-WORLD-INTENT-ORDERED-FACT-CARRY"
-      ]
+      "source_doc": "docs/迭代/v0.232_有序面板ThoughtEvent容量治理.md",
+      "next_experiment_ids": []
     }
   ]
 }

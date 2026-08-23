@@ -61,6 +61,10 @@ width。这只修复 phase/width 暴露，不增加 candidate comparison、Goal�
 stop；R2 same-tick view 仍 immutable，跨 activation visited/excluded 与
 evidence→next-operation 仍是开放 owner 问题。
 
+v0.232 panel 的 `capacity=12` fail-closed 与 `capacity=64` 完成结果只用于界定
+ThoughtEvent bounded ancestry 生命周期；不把容量调节、target failure 或零 target-switch
+解释成 prediction/recall 能力资格，也不改变 legacy/K=0 边界。
+
 当前已关闭的最小接线形态是：
 
 ```text

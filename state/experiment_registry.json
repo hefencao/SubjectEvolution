@@ -2,7 +2,7 @@
   "format_version": 1,
   "active_experiment_id": "SUBJECT-NN-R5-STAGE-B",
   "next_experiment_ids": [
-    "SUBJECT-NN-WORLD-INTENT-ORDERED-FACT-CARRY"
+    "SUBJECT-NN-WORLD-INTENT"
   ],
   "experiments": [
     {
@@ -3649,9 +3649,9 @@
     },
     {
       "id": "SUBJECT-NN-WORLD-INTENT-ORDERED-FACT-CARRY",
-      "status": "COMPONENT_IMPLEMENTED_PANEL_PENDING",
+      "status": "COMPONENT_SUPPORTED_RECORDING_ONLY_PANEL_COMPLETE",
       "evidence_class": "ENGINEERING_COMPONENT",
-      "source_doc": "docs/迭代/v0.231_有序候选事实回流与输入宽度治理.md",
+      "source_doc": "docs/迭代/v0.232_有序面板ThoughtEvent容量治理.md",
       "purpose": "Expose existing neutral candidate/residual facts at every bounded ordered activation boundary and derive study graph input width from the active schema, so declared candidate-result and R4 inputs are not silently dropped.",
       "stop_conditions": [
         "Stop if candidate staging is changed by hit rate, external labels, entity names or a target-specific selector.",
@@ -3690,10 +3690,27 @@
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "development_seeds": [],
+      "development_seeds": [
+        92001,
+        92002,
+        92003,
+        92004,
+        92005,
+        92006,
+        92007,
+        92008,
+        92009,
+        92010,
+        92011,
+        92012,
+        92013,
+        92014,
+        92015,
+        92016
+      ],
       "next_experiment_ids": [],
-      "interpretation": "v0.231 closes only a generic phase/width exposure route. A new role-neutral panel must freeze fresh seeds, ticks, schema/K/capacity and graph rule before execution; natural target-switch, Goal persistence, comparison, solver, value, learning compression, selection, generalization and topology remain open.",
-      "result_summary": "Implementation and focused mechanism coverage are delivered; panel execution is pending source-identity and fresh-target freeze. Existing narrow fixtures remain default-off fallback/control."
+      "interpretation": "v0.231 closes only a generic phase/width exposure route; v0.232 completes one role-neutral recording-only panel after a capacity preflight. Natural target-switch, Goal persistence, comparison, solver, value, learning compression, selection, generalization and topology remain open.",
+      "result_summary": "v0.232 panel uses candidate-result input width=78, R4 K=2, ThoughtEvent capacity=64 and retention=48; fixed seeds 92001..92016 over 256 ticks complete with 12,288 ordered activation steps and 225,248 ordered candidate/residual rows. Ordinary targeted route=1,334 (success=1,275, failure=59), target change after failure=0. capacity=12 fails closed at tick 150 in the preflight and is retained only as a lifecycle control. No capability promotion or generation rule change is authorized; existing narrow fixtures remain default-off fallback/control."
     }
   ]
 }

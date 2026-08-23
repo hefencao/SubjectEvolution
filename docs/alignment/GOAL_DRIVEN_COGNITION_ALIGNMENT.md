@@ -42,6 +42,11 @@ v0.231 只把已有 candidate/residual Objective-Fact 在 ordered activation 边
 completion bit、comparison、priority 或 semantic stop。低成本 request 仍可持续，world
 boundary/fixed budget 才是截断边界。
 
+v0.232 长 horizon panel 显示 ThoughtEvent capacity 也必须先满足通用 bounded ancestry
+合同：`capacity=12` 的 fail-closed 只能作为生命周期对照，`capacity=64/retention=48`
+是冻结的 recording-only 面板参数；它不引入 Goal owner、completion 语义或 target-specific
+shortcut，已有窄能力继续保留为 fallback/control。
+
 ## 3. Goal 不新增 owner，但也不是任意 token 的同义词
 
 禁止新增 `GoalNetwork`、固定 Goal coordinate、Goal bit、planner/Q owner 或第二套 memory owner。

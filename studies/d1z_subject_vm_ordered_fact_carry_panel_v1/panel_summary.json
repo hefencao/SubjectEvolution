@@ -1,0 +1,71 @@
+{
+  "schema": "se-subject-vm-ordered-fact-carry-panel-v1-summary",
+  "study_id": "SUBJECT-NN-WORLD-INTENT-ORDERED-FACT-CARRY-PANEL",
+  "status": "RECORDING_ONLY_OBSERVATION_COMPLETE",
+  "runner": "run_observation.py",
+  "backend": "cpu",
+  "seeds": [92001, 92002, 92003, 92004, 92005, 92006, 92007, 92008, 92009, 92010, 92011, 92012, 92013, 92014, 92015, 92016],
+  "ticks_per_seed": 256,
+  "input_port_schema": "objective-entity-relation-candidate-result-input-ports-v1",
+  "input_port_width": 78,
+  "recall_schema": "bounded-multi-evidence-token-block-prior-thought-event-recall-v1",
+  "multi_evidence_max_results": 2,
+  "thought_event_capacity_per_subject": 64,
+  "thought_event_retention_ticks": 48,
+  "capacity_preflight": {
+    "seed": 92001,
+    "ticks": 256,
+    "capacity_12": {
+      "status": "FAIL_CLOSED_PANEL_CAPACITY",
+      "failure_tick": 150,
+      "error": "subject_vm ThoughtEvent capacity cannot preserve active causal ancestry"
+    },
+    "capacity_64": {
+      "status": "COMPLETE",
+      "max_retained_events_per_subject_observed": 49
+    },
+    "interpretation": "capacity=12 是面板生命周期合同不足，不解释为 SubjectVM 能力失败；capacity=64 按 retention_ticks+1 的通用 bounded ancestry 上限加固定 headroom 冻结。"
+  },
+  "seed_reports": [
+    {"seed": 92001, "panel_report_sha256": "d0fbecb7686da1e421c088c2a15c6298d94ad551810e0d173c43319e691c6911", "candidate_emission_count": 6168, "addressed_candidate_emission_count": 1487, "ordinary_targeted_route_count": 118, "ordinary_targeted_success_count": 114, "ordinary_targeted_failure_count": 4, "ordered_candidate_feedback_candidate_count": 18405, "ordered_candidate_feedback_negative_residual_count": 54, "addressed_target_change_after_failure_count": 0},
+    {"seed": 92002, "panel_report_sha256": "7445fc5005e0aeae96322e4a4d679316e4fa8a9bc90becdd45f85644d84ecd79", "candidate_emission_count": 4442, "addressed_candidate_emission_count": 1438, "ordinary_targeted_route_count": 120, "ordinary_targeted_success_count": 120, "ordinary_targeted_failure_count": 0, "ordered_candidate_feedback_candidate_count": 13303, "ordered_candidate_feedback_negative_residual_count": 1554, "addressed_target_change_after_failure_count": 0},
+    {"seed": 92003, "panel_report_sha256": "4de7654d3f3b05eeef8e269f5a912d3646125d024bf6fc5b47eabdc76c996ad1", "candidate_emission_count": 665, "addressed_candidate_emission_count": 16, "ordinary_targeted_route_count": 2, "ordinary_targeted_success_count": 2, "ordinary_targeted_failure_count": 0, "ordered_candidate_feedback_candidate_count": 2119, "ordered_candidate_feedback_negative_residual_count": 865, "addressed_target_change_after_failure_count": 0},
+    {"seed": 92004, "panel_report_sha256": "e62853adfbd48d0abb55271c9e352ce37e018e0403ccc1c6c2aefae894f11bb9", "candidate_emission_count": 6870, "addressed_candidate_emission_count": 1601, "ordinary_targeted_route_count": 102, "ordinary_targeted_success_count": 79, "ordinary_targeted_failure_count": 23, "ordered_candidate_feedback_candidate_count": 21036, "ordered_candidate_feedback_negative_residual_count": 3559, "addressed_target_change_after_failure_count": 0},
+    {"seed": 92005, "panel_report_sha256": "777f6615a9f1f97f9f6183c78c91c158abec7e95d7a47b9ab24127e05135a9e4", "candidate_emission_count": 3126, "addressed_candidate_emission_count": 649, "ordinary_targeted_route_count": 15, "ordinary_targeted_success_count": 15, "ordinary_targeted_failure_count": 0, "ordered_candidate_feedback_candidate_count": 9387, "ordered_candidate_feedback_negative_residual_count": 1026, "addressed_target_change_after_failure_count": 0},
+    {"seed": 92006, "panel_report_sha256": "c75c0f9fbfd76b1b16b776a399c358df89b8f761f27c9636fa0c08c7a9f20189", "candidate_emission_count": 7349, "addressed_candidate_emission_count": 1298, "ordinary_targeted_route_count": 92, "ordinary_targeted_success_count": 92, "ordinary_targeted_failure_count": 0, "ordered_candidate_feedback_candidate_count": 22070, "ordered_candidate_feedback_negative_residual_count": 483, "addressed_target_change_after_failure_count": 0},
+    {"seed": 92007, "panel_report_sha256": "a98bc489aa5727a450085a5ebe815b88ee14e2c127af60cd18e16358b3fe5f86", "candidate_emission_count": 4751, "addressed_candidate_emission_count": 1, "ordinary_targeted_route_count": 0, "ordinary_targeted_success_count": 0, "ordinary_targeted_failure_count": 0, "ordered_candidate_feedback_candidate_count": 14270, "ordered_candidate_feedback_negative_residual_count": 1574, "addressed_target_change_after_failure_count": 0},
+    {"seed": 92008, "panel_report_sha256": "5d036f6cd8ec4983ab524b8395203ab5a6081a0c7821c02cd1554f3b01010d73", "candidate_emission_count": 2292, "addressed_candidate_emission_count": 2, "ordinary_targeted_route_count": 0, "ordinary_targeted_success_count": 0, "ordinary_targeted_failure_count": 0, "ordered_candidate_feedback_candidate_count": 6843, "ordered_candidate_feedback_negative_residual_count": 2003, "addressed_target_change_after_failure_count": 0},
+    {"seed": 92009, "panel_report_sha256": "8284e95bc2df4aaf38635ef5895a0fdfde993a54ad11698c61367d764fb2082b", "candidate_emission_count": 6318, "addressed_candidate_emission_count": 3308, "ordinary_targeted_route_count": 283, "ordinary_targeted_success_count": 283, "ordinary_targeted_failure_count": 0, "ordered_candidate_feedback_candidate_count": 18938, "ordered_candidate_feedback_negative_residual_count": 0, "addressed_target_change_after_failure_count": 0},
+    {"seed": 92010, "panel_report_sha256": "6ab633c54b3d531b3a53d97d0f60ec41942c3b4ce9c7703c320e2c1bf045bec2", "candidate_emission_count": 5319, "addressed_candidate_emission_count": 1414, "ordinary_targeted_route_count": 141, "ordinary_targeted_success_count": 141, "ordinary_targeted_failure_count": 0, "ordered_candidate_feedback_candidate_count": 15895, "ordered_candidate_feedback_negative_residual_count": 1510, "addressed_target_change_after_failure_count": 0},
+    {"seed": 92011, "panel_report_sha256": "6a43e2f43dafc3fa67751f9c56a5c11e0f693bd094bd80743f421730da6b7b3d", "candidate_emission_count": 4260, "addressed_candidate_emission_count": 473, "ordinary_targeted_route_count": 39, "ordinary_targeted_success_count": 39, "ordinary_targeted_failure_count": 0, "ordered_candidate_feedback_candidate_count": 12761, "ordered_candidate_feedback_negative_residual_count": 506, "addressed_target_change_after_failure_count": 0},
+    {"seed": 92012, "panel_report_sha256": "b139e3525a7338de691f1236fe319ee1f0681ed98b41184cba3cda7dbd6b0fd2", "candidate_emission_count": 5231, "addressed_candidate_emission_count": 648, "ordinary_targeted_route_count": 92, "ordinary_targeted_success_count": 92, "ordinary_targeted_failure_count": 0, "ordered_candidate_feedback_candidate_count": 15701, "ordered_candidate_feedback_negative_residual_count": 1824, "addressed_target_change_after_failure_count": 0},
+    {"seed": 92013, "panel_report_sha256": "85b017904faebdb26ccba9368fc2e64d8ac19fe3020695ebf92554808e5d7297", "candidate_emission_count": 4890, "addressed_candidate_emission_count": 1, "ordinary_targeted_route_count": 0, "ordinary_targeted_success_count": 0, "ordinary_targeted_failure_count": 0, "ordered_candidate_feedback_candidate_count": 14713, "ordered_candidate_feedback_negative_residual_count": 2002, "addressed_target_change_after_failure_count": 0},
+    {"seed": 92014, "panel_report_sha256": "cd701671852ac7fd281b2a127f96a9041b3207e5c279648c323bf40985192523", "candidate_emission_count": 4907, "addressed_candidate_emission_count": 526, "ordinary_targeted_route_count": 124, "ordinary_targeted_success_count": 122, "ordinary_targeted_failure_count": 2, "ordered_candidate_feedback_candidate_count": 14346, "ordered_candidate_feedback_negative_residual_count": 1302, "addressed_target_change_after_failure_count": 0},
+    {"seed": 92015, "panel_report_sha256": "ef9b8969032f78c1794521ba13012a95f32884dcb87c917ec9f171abd5aed3ca", "candidate_emission_count": 3701, "addressed_candidate_emission_count": 259, "ordinary_targeted_route_count": 19, "ordinary_targeted_success_count": 19, "ordinary_targeted_failure_count": 0, "ordered_candidate_feedback_candidate_count": 11104, "ordered_candidate_feedback_negative_residual_count": 203, "addressed_target_change_after_failure_count": 0},
+    {"seed": 92016, "panel_report_sha256": "0ca959fc50c5c6d7bbb3e1b54b6df8beab5aca185085a1771bd1b4cc2833736c", "candidate_emission_count": 4784, "addressed_candidate_emission_count": 1258, "ordinary_targeted_route_count": 187, "ordinary_targeted_success_count": 157, "ordinary_targeted_failure_count": 30, "ordered_candidate_feedback_candidate_count": 14357, "ordered_candidate_feedback_negative_residual_count": 3504, "addressed_target_change_after_failure_count": 0}
+  ],
+  "aggregate": {
+    "candidate_emission_count": 75073,
+    "addressed_candidate_emission_count": 14379,
+    "pre_mask_residual_count": 64158,
+    "negative_pre_mask_residual_count": 5935,
+    "ordinary_targeted_route_count": 1334,
+    "ordinary_targeted_success_count": 1275,
+    "ordinary_targeted_failure_count": 59,
+    "addressed_target_change_after_failure_count": 0,
+    "selected_recall_count": 51641,
+    "selected_provenance_ingested_count": 53801,
+    "objective_event_count": 220254,
+    "ordered_candidate_feedback_step_count": 12288,
+    "ordered_candidate_feedback_candidate_count": 225248,
+    "ordered_candidate_feedback_negative_residual_count": 21969
+  },
+  "reproducibility": {
+    "repeat_seed": 92001,
+    "repeat_panel_report_sha256": "d0fbecb7686da1e421c088c2a15c6298d94ad551810e0d173c43319e691c6911",
+    "same_seed_byte_identical": true,
+    "raw_reports": "project-external; hashes above identify the recorded outputs"
+  },
+  "interpretation": "固定角色中立随机 substrate 下，candidate/result/R4 与 ordered feedback 确实被暴露并记录；普通 targeted failure 后没有 target switch。该 0 只进入 A/B/C/D/E 架构审查，不是生成失败或资格硬门。既有 R3/E2/E3/E4/E5/R5、v0.224、v0.226 与 v0.230 窄能力继续保留为 default-off fallback/control。",
+  "claim_boundary": "Recording-only observer evidence；不声称 Goal persistence、candidate comparison、relation inference、request/contest/transfer/reproduction operator、solver、planning、value、learning compression、selection、generalization、natural X/Y→A→B 或 topology。"
+}

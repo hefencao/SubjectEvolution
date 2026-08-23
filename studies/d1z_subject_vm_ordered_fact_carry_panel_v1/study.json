@@ -1,0 +1,46 @@
+{
+  "schema": "se-subject-vm-ordered-fact-carry-panel-v1",
+  "study_id": "SUBJECT-NN-WORLD-INTENT-ORDERED-FACT-CARRY-PANEL",
+  "status": "RECORDING_ONLY_DESIGN",
+  "runner": "run_observation.py",
+  "parent_study": "SUBJECT-NN-WORLD-INTENT-NATURAL-OBSERVATION",
+  "purpose": "在不预装角色或目标的有限随机图上，观察 candidate-result 与 R4 K=2 接线后每个 ordered activation 的中性 candidate/residual 暴露。",
+  "production_runtime_modified": false,
+  "founder_wiring": false,
+  "semantic_roles_preinstalled": false,
+  "observer_selection_oracle": false,
+  "goal_value_solver_injected": false,
+  "frozen_panel": {
+    "seeds": [92001, 92002, 92003, 92004, 92005, 92006, 92007, 92008, 92009, 92010, 92011, 92012, 92013, 92014, 92015, 92016],
+    "ticks": 256,
+    "initial_entities": 24,
+    "max_entities": 64,
+    "input_port_schema": "objective-entity-relation-candidate-result-input-ports-v1",
+    "recall_schema": "bounded-multi-evidence-token-block-prior-thought-event-recall-v1",
+    "multi_evidence_max_results": 2,
+    "thought_event_capacity_per_subject": 64,
+    "thought_event_retention_ticks": 48,
+    "thought_event_capacity_basis": "49 retained world-boundary events at one final commit per tick, plus bounded headroom",
+    "backend": "cpu",
+    "graph_rule": "v0.226 seeded role-neutral Bernoulli expression and uniform bounded ports/edges"
+  },
+  "recording_conditions": [
+    "记录每个 tick 的空、静默、候选、feasible、signed residual、失败与 target unchanged/changed；",
+    "记录每个 ordered activation 的 row、Action、stable target sidecar、cognition ordinal 与 residual；",
+    "ThoughtEvent capacity/retention 只按通用 bounded ancestry 上限冻结，不按是否出现 A/B 调参；",
+    "任何 stale/dead/remapped/row-drift 或容量不足均保留 fail-closed 事实，不改写为主体负结果。"
+  ],
+  "stop_conditions": [
+    "不得给 X/Y/A/B、energy、ASK、CONTEST、TRANSFER 或 REPRODUCE 预装图角色、目标、reward、priority 或 stop；",
+    "不得按命中率、目标实体或 observer 分类修改 graph substrate、容量或输入宽度；",
+    "不得把 ordered feedback 送入 comparison/winner/Goal/solver/planner 或绕过 policy/arbitration/settlement；",
+    "不得改写旧 v0.226 panel 或删除既有窄能力；它们继续作为 default-off fallback/control/对照。"
+  ],
+  "optional_observer_diagnostics": [
+    "target permutation",
+    "availability reversal",
+    "relation provenance cut",
+    "memory/credit cuts"
+  ],
+  "claim_boundary": "Recording-only observer evidence. 不声称自然 X/Y→A→B、Goal persistence、candidate comparison、solver、planning、value、selection、generalization 或 topology 能力。"
+}

@@ -168,6 +168,10 @@ priority。自然 substrate 的随机 graph 也按 active schema 暴露完整 in
 candidate-result/R4 segment 确实可作为普通 graph input；same-tick working-set 仍 immutable，
 不借此引入 Goal 或多候选排序 owner。
 
+v0.232 panel 的 capacity preflight 只校验 ThoughtEvent parent ancestry 在固定 retention
+窗口内不会让观察 runner 假报主体失败；它不为 candidate comparison、Goal/residual 并存或
+natural `X/Y→A→B` 提供额外语义。
+
 ## 7. 下一 source-first 审查顺序
 
 在新增实验或机制前，依次回答：

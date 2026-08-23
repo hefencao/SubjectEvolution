@@ -77,6 +77,11 @@ candidate 都经已有 pre-mask evaluator staging 到下一 activation，observe
 segment 不会停留在 sidecar。R2 working-set view 仍在同一 world tick 内 immutable，result
 fact 仍是下一 refresh 可见的 bounded neutral latest record。
 
+v0.232 的 role-neutral panel 进一步做了生命周期 preflight：`capacity=12` 在长 horizon
+上会因 active parent ancestry 保护 fail-closed，`capacity=64/retention=48` 才满足冻结的
+bounded panel 合同。该差异属于 ThoughtEvent capacity/retention owner，不是主体能否生成
+candidate 或 target-switch 的能力结果；已有窄 route 继续作为 fallback/control。
+
 ### 3.3 feedback / response knowledge
 
 FB-I1、A9/A6 carrier 与 K1/K2 response copies 都应只作为同一 Subject Graph 的低语义 ingress。raw physical sign、Action identity、objective fact 不具有 designer-defined good/bad 价值；K3 preference、best-response、Top-k 不得成为 active Subject-VM authority。
