@@ -22,6 +22,7 @@ from .config import (
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA,
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA,
     SUBJECT_VM_BASE_INPUT_PORT_WIDTH,
+    SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA,
     SubjectVMConfig,
     subject_vm_candidate_residual_feedback_start,
     subject_vm_candidate_residual_ingress_enabled,
@@ -812,6 +813,12 @@ class SubjectVMRuntime:
                 relation_capacity=int(cfg.activation.relation_reference_capacity),
                 retention_ticks=int(cfg.activation.reference_retention_ticks),
                 row_capacity=entity_capacity,
+                objective_item_capacity=(
+                    int(cfg.activation.objective_item_capacity)
+                    if cfg.activation.input_port_schema
+                    == SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA
+                    else 0
+                ),
             )
             if cfg.entity_relation_working_set_enabled
             else None
@@ -1164,6 +1171,56 @@ class SubjectVMRuntime:
             argument_coordinates=argument_coordinates,
             argument_values=argument_values,
             cognition_ordinals=cognition_ordinals,
+            tick=tick,
+        )
+
+    def record_objective_items(
+        self,
+        *,
+        rows: np.ndarray,
+        item_ids: np.ndarray,
+        parent_item_ids: np.ndarray,
+        item_kinds: np.ndarray,
+        target_entity_ids: np.ndarray,
+        target_subject_ids: np.ndarray,
+        present: np.ndarray,
+        feasible: np.ndarray,
+        residuals: np.ndarray,
+        action_ids: np.ndarray,
+        argument_coordinates: np.ndarray,
+        argument_values: np.ndarray,
+        cognition_ordinals: np.ndarray,
+        alive: np.ndarray,
+        world_entity_ids: np.ndarray,
+        world_subject_ids: np.ndarray,
+        tick: int,
+    ) -> None:
+        """Persist generic neutral ObjectiveItems in the opt-in owner."""
+
+        owner = self.entity_relation_working_set_owner
+        if owner is None:
+            raise RuntimeError("subject_vm entity/relation working set is not enabled")
+        if self.cfg.activation.input_port_schema != SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA:
+            raise RuntimeError(
+                "objective-item persistence requires the opt-in objective-item input schema"
+            )
+        owner.record_objective_items(
+            rows=rows,
+            item_ids=item_ids,
+            parent_item_ids=parent_item_ids,
+            item_kinds=item_kinds,
+            target_entity_ids=target_entity_ids,
+            target_subject_ids=target_subject_ids,
+            present=present,
+            feasible=feasible,
+            residuals=residuals,
+            action_ids=action_ids,
+            argument_coordinates=argument_coordinates,
+            argument_values=argument_values,
+            cognition_ordinals=cognition_ordinals,
+            alive=alive,
+            world_entity_ids=world_entity_ids,
+            world_subject_ids=world_subject_ids,
             tick=tick,
         )
 
@@ -3415,6 +3472,12 @@ class SubjectVMRuntime:
                         retention_ticks=int(
                             cfg.activation.reference_retention_ticks
                         ),
+                        objective_item_capacity=(
+                            int(cfg.activation.objective_item_capacity)
+                            if cfg.activation.input_port_schema
+                            == SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA
+                            else 0
+                        ),
                         row_capacity=entity_capacity,
                     )
                 )
@@ -3444,6 +3507,13 @@ class SubjectVMRuntime:
                     != int(cfg.activation.relation_reference_capacity)
                     or entity_relation_working_set_owner.retention_ticks
                     != int(cfg.activation.reference_retention_ticks)
+                    or entity_relation_working_set_owner.objective_item_capacity
+                    != (
+                        int(cfg.activation.objective_item_capacity)
+                        if cfg.activation.input_port_schema
+                        == SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA
+                        else 0
+                    )
                 ):
                     raise ValueError(
                         "subject_vm entity/relation working-set checkpoint configuration mismatch"

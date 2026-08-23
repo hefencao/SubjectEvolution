@@ -32,6 +32,9 @@ SUBJECT_VM_ENTITY_RELATION_WORKING_SET_INPUT_PORT_SCHEMA = (
 SUBJECT_VM_ENTITY_RELATION_CANDIDATE_RESULT_INPUT_PORT_SCHEMA = (
     "objective-entity-relation-candidate-result-input-ports-v1"
 )
+SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA = (
+    "objective-entity-relation-objective-item-input-ports-v1"
+)
 SUBJECT_VM_OUTPUT_PORT_SCHEMA = "action-potential-output-ports-v1"
 SUBJECT_VM_TRACE_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_TRACE_SCHEMA = "continuous-internal-token-objective-event-v1"
@@ -182,6 +185,7 @@ SUBJECT_VM_MODULATION_TARGET_WIDTH = len(SUBJECT_VM_MODULATION_TARGET_NAMES)
 SUBJECT_VM_BASE_INPUT_PORT_WIDTH = 16
 SUBJECT_VM_ENTITY_REFERENCE_FEATURE_WIDTH = 6
 SUBJECT_VM_CANDIDATE_RESULT_FEATURE_WIDTH = 4
+SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH = 4
 SUBJECT_VM_REGION_NAMES = (
     "fast-sensorimotor",
     "persistent-state",
@@ -233,6 +237,7 @@ class SubjectVMActivationConfig:
     entity_reference_capacity: int = 0
     relation_reference_capacity: int = 0
     reference_retention_ticks: int = 0
+    objective_item_capacity: int = 0
     entity_reference_token_ports: tuple[int, ...] = ()
     relation_reference_token_ports: tuple[int, ...] = ()
     candidate_action_token_ports: tuple[int, ...] = ()
@@ -256,6 +261,7 @@ def subject_vm_entity_relation_working_set_enabled(
         in {
             SUBJECT_VM_ENTITY_RELATION_WORKING_SET_INPUT_PORT_SCHEMA,
             SUBJECT_VM_ENTITY_RELATION_CANDIDATE_RESULT_INPUT_PORT_SCHEMA,
+            SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA,
         }
     )
 
@@ -265,10 +271,15 @@ def subject_vm_candidate_result_input_enabled(
 ) -> bool:
     """Return whether bounded candidate-result facts are graph-visible."""
 
-    return (
-        cfg.input_port_schema
-        == SUBJECT_VM_ENTITY_RELATION_CANDIDATE_RESULT_INPUT_PORT_SCHEMA
-    )
+    return cfg.input_port_schema == SUBJECT_VM_ENTITY_RELATION_CANDIDATE_RESULT_INPUT_PORT_SCHEMA
+
+
+def subject_vm_objective_item_input_enabled(
+    cfg: SubjectVMActivationConfig,
+) -> bool:
+    """Return whether the bounded neutral ObjectiveItem segment is graph-visible."""
+
+    return cfg.input_port_schema == SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA
 
 
 def subject_vm_input_port_width(cfg: SubjectVMActivationConfig) -> int:
@@ -286,6 +297,11 @@ def subject_vm_input_port_width(cfg: SubjectVMActivationConfig) -> int:
         + (
             entity_capacity * SUBJECT_VM_CANDIDATE_RESULT_FEATURE_WIDTH
             if subject_vm_candidate_result_input_enabled(cfg)
+            else 0
+        )
+        + (
+            int(cfg.objective_item_capacity) * SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH
+            if subject_vm_objective_item_input_enabled(cfg)
             else 0
         )
     )
@@ -1200,6 +1216,7 @@ def _load_activation_config(raw: Any) -> SubjectVMActivationConfig:
         "entity_reference_capacity",
         "relation_reference_capacity",
         "reference_retention_ticks",
+        "objective_item_capacity",
         "entity_reference_token_ports",
         "relation_reference_token_ports",
         "candidate_action_token_ports",
@@ -1224,6 +1241,7 @@ def _load_activation_config(raw: Any) -> SubjectVMActivationConfig:
         entity_reference_capacity=int(raw.get("entity_reference_capacity", 0)),
         relation_reference_capacity=int(raw.get("relation_reference_capacity", 0)),
         reference_retention_ticks=int(raw.get("reference_retention_ticks", 0)),
+        objective_item_capacity=int(raw.get("objective_item_capacity", 0)),
         entity_reference_token_ports=tuple(
             int(value) for value in raw.get("entity_reference_token_ports", ())
         ),
@@ -2764,6 +2782,7 @@ def _validate_activation(cfg: SubjectVMActivationConfig) -> None:
         SUBJECT_VM_INPUT_PORT_SCHEMA,
         SUBJECT_VM_ENTITY_RELATION_WORKING_SET_INPUT_PORT_SCHEMA,
         SUBJECT_VM_ENTITY_RELATION_CANDIDATE_RESULT_INPUT_PORT_SCHEMA,
+        SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA,
     }:
         raise ValueError(
             "active subject_vm requires input ports from an approved objective schema"
@@ -2781,6 +2800,7 @@ def _validate_activation(cfg: SubjectVMActivationConfig) -> None:
             int(cfg.entity_reference_capacity) != 0
             or int(cfg.relation_reference_capacity) != 0
             or int(cfg.reference_retention_ticks) != 0
+            or int(cfg.objective_item_capacity) != 0
             or tuple(cfg.entity_reference_token_ports)
             or tuple(cfg.relation_reference_token_ports)
         ):
@@ -2798,6 +2818,10 @@ def _validate_activation(cfg: SubjectVMActivationConfig) -> None:
         raise ValueError("relation reference capacity must be in [1, 32]")
     if not 1 <= int(cfg.reference_retention_ticks) <= 65535:
         raise ValueError("reference retention ticks must be in [1, 65535]")
+    if subject_vm_objective_item_input_enabled(cfg) and not 1 <= int(cfg.objective_item_capacity) <= 32:
+        raise ValueError("objective item capacity must be in [1, 32] when enabled")
+    if not subject_vm_objective_item_input_enabled(cfg) and int(cfg.objective_item_capacity) != 0:
+        raise ValueError("objective item capacity requires the objective-item input schema")
     if len(tuple(cfg.entity_reference_token_ports)) != int(
         cfg.entity_reference_capacity
     ):
@@ -3716,6 +3740,7 @@ def _disabled_activation_payload(value: Any) -> bool:
         and int(value.get("entity_reference_capacity", 0)) == 0
         and int(value.get("relation_reference_capacity", 0)) == 0
         and int(value.get("reference_retention_ticks", 0)) == 0
+        and int(value.get("objective_item_capacity", 0)) == 0
         and tuple(value.get("entity_reference_token_ports", ())) == ()
         and tuple(value.get("relation_reference_token_ports", ())) == ()
         and not bool(value.get("pre_mask_candidate_evaluation_enabled", False))
@@ -4316,6 +4341,7 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
             not in {
                 SUBJECT_VM_ENTITY_RELATION_WORKING_SET_INPUT_PORT_SCHEMA,
                 SUBJECT_VM_ENTITY_RELATION_CANDIDATE_RESULT_INPUT_PORT_SCHEMA,
+                SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA,
             }
             and int(activation_section.get("entity_reference_capacity", 0)) == 0
             and int(activation_section.get("relation_reference_capacity", 0)) == 0
@@ -4328,6 +4354,7 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
             activation_section.pop("entity_reference_capacity", None)
             activation_section.pop("relation_reference_capacity", None)
             activation_section.pop("reference_retention_ticks", None)
+            activation_section.pop("objective_item_capacity", None)
             activation_section.pop("entity_reference_token_ports", None)
             activation_section.pop("relation_reference_token_ports", None)
             activation_section.pop("candidate_action_token_ports", None)
@@ -4577,8 +4604,10 @@ __all__ = [
     "SUBJECT_VM_BASE_INPUT_PORT_WIDTH",
     "SUBJECT_VM_ENTITY_REFERENCE_FEATURE_WIDTH",
     "SUBJECT_VM_CANDIDATE_RESULT_FEATURE_WIDTH",
+    "SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH",
     "SUBJECT_VM_ENTITY_RELATION_WORKING_SET_INPUT_PORT_SCHEMA",
     "SUBJECT_VM_ENTITY_RELATION_CANDIDATE_RESULT_INPUT_PORT_SCHEMA",
+    "SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA",
     "SUBJECT_VM_INPUT_PORT_SCHEMA",
     "SUBJECT_VM_MODULATION_DISABLED_SCHEMA",
     "SUBJECT_VM_MODULATION_FACT_WIDTH",
@@ -4667,6 +4696,7 @@ __all__ = [
     "subject_vm_feedback_event_width",
     "subject_vm_entity_relation_working_set_enabled",
     "subject_vm_candidate_result_input_enabled",
+    "subject_vm_objective_item_input_enabled",
     "subject_vm_input_port_width",
     "subject_vm_recall_input_width",
     "subject_vm_prediction_error_feedback_start",

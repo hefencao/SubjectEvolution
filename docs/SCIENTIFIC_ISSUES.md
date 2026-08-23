@@ -86,7 +86,6 @@ v0.226 设计源为 `docs/迭代/v0.226_自然轨迹recording-only观察设计.m
 `studies/d1z_subject_vm_natural_trajectory_observation_v1/panel_summary.json`。本轮不新增
 Subject Graph 网络、Goal/solver/planner/value/priority/stop/topology owner；`X/Y→A→B`
 仍是自然轨迹出现后的可读 observer 锚点，不是生成合同。
-
 ### 2.5 v0.226.0 active-row provenance 工程治理：先封错绑，再继续观察
 
 本轮长跑暴露的是共享 runtime 的行身份问题，而不是自然链能力缺失。候选 batch 在静默/歧义过滤
@@ -114,27 +113,14 @@ Subject Graph 网络、Goal/solver/planner/value/priority/stop/topology owner；
 | P2 | 现有窄实现是否因边界收紧被删除或接成生产 shortcut | **保留**：R3/E2/E3/E4/E5/R5 与 v0.224 SHARE/pre-mask 继续作为 default-off fallback/control | 在 capability/decision/evidence claim boundary 中标记窄范围，不以 fixture 命中解释自然能力 |
 
 该切片复用 R4/R2 的既有 owner，没有新增 memory、Goal、solver、value、priority、stop 或 topology owner；下一缺口仍是通用 operator/candidate comparison，而不是补一个 X/Y 专用路径。
-
 ### 2.7 `v0.228` candidate result neutral persistence 治理
 `54d7f5a1` 的 source-first 结论：P0 已关闭 graph candidate target 的 live identity-only 跨 activation 保留（stale/dead/remap/self/row drift fail-closed，不能写 current fact）；P1 仍缺 Goal/residual 并存、candidate comparison 与通用 operator；P2 不把自然 `X/Y→A→B`、permutation/reversal/cut 变成生成门。
 Stop-first 依据 `route` mechanism admission（world-intent/R4/R5 evidence）；保留 R3/E2/E3/E4/E5/R5、v0.224 与其它窄实现为 default-off fallback/control，不新增 selector、solver、GoalNetwork、priority/stop、reward 或第二 memory。v0.231 治理按优先级登记：P0 关闭每个 ordered activation 的 candidate/residual staging 丢失与 active-schema input width 遗漏；P1 保持 graph emission order、same-tick immutable view 且不引入 comparison/Goal；P2 保留上述窄实现及 v0.225/v0.227 provenance、v0.226 recording-only、v0.230 multi-evidence 作为对照。下一步只观察 role-neutral panel 的自然暴露，`X/Y→A→B` 不作生成或资格硬门。
 
 ### 2.8 `v0.232.0` 最新提交后：ObjectiveItem / Goal-residual / 候选推进治理
 
-v0.232.0 的 ancestry 修复已经完成并提交。它只修复 ThoughtEvent 的 parent/child 生命周期，不能替代内容层 owner。按优先级处理如下：
-
-| 优先级 | 问题 | 当前判定 | 治理动作 |
-|---|---|---|---|
-| **P0** | 多个 candidate result 是否能和持久事实/残差在同一有界地址面共存 | **开放，B-owner 证据充分**：v0.229 每个 entity slot 只留 latest；owner 没有重复候选的 emission-order 记录，也没有持久 item/residual 与 candidate 的统一 continuation handle | 在既有 R2 working-set owner 内增加 default-off、bounded、neutral ObjectiveItem 地址面；保留 stable item/target/parent/Action/argument/ordinal 为 structural sidecar，graph 只读 presence/feasible/signed residual/age；不得增加第二 memory 或 GoalNetwork |
-| **P0** | 下一 ordered operation 是否能寻址并继续推进旧 candidate，而不是被 adapter 选 winner | **开放，B-owner + A-exposure**：当前 `merge_parameterized_candidates()` 只在 candidate Action 等于已采样 Action 时接入 world，candidate result 没有 exact continuation route；不应改成 priority 或 semantic stop | 让 graph-emitted operation 通过 exact item identity/target sidecar 产生下一次普通候选提案；仍服从 policy mask、sampling、ordinary arbitration/settlement，不保证任何固定 target/action |
-| **P1** | item 生命周期、容量、row compaction、dead/remap、checkpoint/clone 是否可审计 | **部分已有**：v0.232 关闭 ThoughtEvent ancestry owner，但 objective item content 尚无 owner；过期/驱逐不能按 residual 大小或 hit rate 自适应 | 复用现有 bounded owner 的 deterministic emission-order oldest eviction；missing/stale/dead/remapped/expired fail-closed；保留 empty/silent/ambiguous/failed rows |
-| **P1** | residual 是否被误当 Goal/value/reward，或窄 SHARE/R3/R5 被接成生产 shortcut | **治理边界已冻结**：residual 仍是 Objective-Fact；既有窄实现有价值但只作 fallback/control/对照 | 不加入 `goal_satisfied`、correct target/query、energy value、ASK/CONTEST/TRANSFER/REPRODUCE 专用 operator、比较器、priority scalar、selector、solver 或 semantic stop |
-| **P2** | `X/Y→A→B` 是否被过度要求为生成资格 | **明确否定**：它只是自然出现后的 observer 锚点；有限相对混沌 substrate 只需记录是否出现该现象 | 先验证通用 item/continuation owner，再做 role-neutral recording-only 观察；permutation/reversal/cut 仅作可选诊断，不作为生成门 |
-
-本轮设计源为 `docs/迭代/v0.233_实体ObjectiveItem与候选推进治理.md`，对应机器状态为
-`SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION`。旧 one-latest result、R3/E2/E3/E4/E5/R5、
-v0.224 SHARE/pre-mask、v0.226/v0.232 recording-only panel 均保留，不删除也不接成主体生产 shortcut。
-
+v0.232.0 只修复 ThoughtEvent parent/child 生命周期，不能替代内容层 owner。本轮按优先级保留以下开放问题：P0——多个 candidate 与持久 fact/residual 是否能在同一 bounded address 面按 emission order 共存，以及下一 ordered operation 能否用 exact item/target sidecar 继续推进而不由 adapter 选 winner；P1——item 的容量、过期、row compaction、dead/remap、checkpoint/clone 是否 deterministic 且 fail-closed；P1——residual 必须继续是 Objective-Fact，窄 SHARE/R3/R5 只作 fallback/control；P2——`X/Y→A→B` 只作自然 observer 锚点，不作生成或资格硬门。
+治理动作：复用 R2 working-set owner 增加 default-off、bounded、neutral ObjectiveItem；stable item/target/parent/Action/argument/ordinal 留在 structural sidecar，graph 只读 `presence/feasible/signed residual/age`，容量按 oldest emission order，禁止第二 memory、GoalNetwork、比较/priority/selector/solver/semantic stop。设计源为 `docs/迭代/v0.233_实体ObjectiveItem与候选推进治理.md`，机器状态为 `SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION`；旧 one-latest result、R3/E2/E3/E4/E5/R5、v0.224 与 recording-only panel 保留为对照。
 ## 3. X/Y→A→B 当前识别问题
 
 以下链是用于识别能力边界的观察锚点（若自然出现），不是要求网络预先生成的固定步骤：
@@ -159,7 +145,6 @@ World feedback: transfer/resistance/resource delta
 5. **E identifiability**：B 可能从 current observation 直接可见，或 harness/selector 替图选中；reciprocal entity/relation recoding 与 cuts 可作为事后诊断，但不是所有 world-owner 实现的固定准入门。
 
 设计中的 A/B/energy/Goal 是 observer shorthand。runtime 可使用 ordinary Action enum、Objective-Fact coordinate、stable entity/event references 与连续 latent token，但不能收到 `correct_target=B`、`goal_satisfied`、`energy valuable`、correct query 或正确历史事件。
-
 ## 4. Request、顺序与截断
 
 当前修正不寻找专门 `stop`：
@@ -172,7 +157,6 @@ World feedback: transfer/resistance/resource delta
 - 若未来一次 activation 多输出，必须保存 graph causal emission order，adapter 不得排序或 argmax。
 
 Goal、residual、candidate 与 recall evidence 的**并存能力仍未关闭**：R2/R4/v0.225 已有 bounded entity/relation reference table 与 selected identity-only ingestion，但不是通用 latent-item/Goal/candidate memory；relation 仍需 explicit provenance，selected token 也没有通用 candidate consumer。不得从“scheduler 会继续运行”或“A/B slot 可寻址”外推为“Goal 已被网络保持”或“A→B 已能求解”。
-
 ## 5. 深链压缩的资格边界
 
 “训练后变浅”至少要同时满足：

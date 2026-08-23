@@ -96,6 +96,13 @@ stable item/target/parent/Action/argument/ordinal 留在 structural sidecar。ca
 comparison、winner、priority、semantic stop、通用 operator 与自然 `X/Y→A→B` 资格仍开放。
 具体停止/支持条件只在 `docs/迭代/v0.233_实体ObjectiveItem与候选推进治理.md` 维护。
 
+当前实现已把该地址面接入既有 owner：item identity 与 emission sequence 由 owner 维护，
+parent/target/Action/argument/ordinal 保留在 sidecar，容量不足按 oldest emission order
+驱逐，stale/dead/remapped/expired 与失效 parent fail-closed；ordered pre-mask candidate
+staging 可在同一 owner 内保留多个 item。objective-item schema 与旧 R2/candidate-result
+schema 隔离，exact operation continuation sidecar 仍未实现，因而这只是 substrate/route
+实现进度，不是 Goal、solver 或自然链能力结论。
+
 ### 3.3 feedback / response knowledge
 
 FB-I1、A9/A6 carrier 与 K1/K2 response copies 都应只作为同一 Subject Graph 的低语义 ingress。raw physical sign、Action identity、objective fact 不具有 designer-defined good/bad 价值；K3 preference、best-response、Top-k 不得成为 active Subject-VM authority。

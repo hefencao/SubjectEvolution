@@ -15,6 +15,7 @@ import numpy as np
 from .config import (
     SUBJECT_VM_CANDIDATE_RESULT_FEATURE_WIDTH,
     SUBJECT_VM_ENTITY_REFERENCE_FEATURE_WIDTH,
+    SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH,
     SubjectVMActivationConfig,
 )
 from .recall_request import SubjectVMCognitionOperationBatch
@@ -27,6 +28,8 @@ ENTITY_RELATION_WORKING_SET_SCHEMA_V1 = (
 # remain byte-compatible; candidate-result arrays are optional extensions.
 ENTITY_RELATION_WORKING_SET_SCHEMA = ENTITY_RELATION_WORKING_SET_SCHEMA_V1
 SUBJECT_VM_CANDIDATE_RESULT_ARGUMENT_WIDTH = 8
+SUBJECT_VM_OBJECTIVE_ITEM_ARGUMENT_WIDTH = SUBJECT_VM_CANDIDATE_RESULT_ARGUMENT_WIDTH
+SUBJECT_VM_OBJECTIVE_ITEM_ID_START = 1 << 48
 ENTITY_REFERENCE_FEATURE_NAMES = (
     "present",
     "observed-current",
@@ -55,6 +58,12 @@ class SubjectVMEntityRelationWorkingSetAccounting:
     candidate_result_drops: int = 0
     candidate_result_expired: int = 0
     candidate_result_collisions: int = 0
+    objective_item_writes: int = 0
+    objective_item_updates: int = 0
+    objective_item_drops: int = 0
+    objective_item_expired: int = 0
+    objective_item_evictions: int = 0
+    objective_item_parent_drops: int = 0
     resolved_entity_operations: int = 0
     ambiguous_entity_operations: int = 0
     resolved_relation_operations: int = 0
@@ -87,6 +96,20 @@ class SubjectVMEntityRelationWorkingSetView:
     candidate_result_argument_coordinates: np.ndarray
     candidate_result_argument_values: np.ndarray
     candidate_result_cognition_ordinals: np.ndarray
+    objective_item_valid: np.ndarray
+    objective_item_identity: np.ndarray
+    objective_item_parent_identity: np.ndarray
+    objective_item_kind: np.ndarray
+    objective_item_target_entity_ids: np.ndarray
+    objective_item_target_subject_ids: np.ndarray
+    objective_item_feasible: np.ndarray
+    objective_item_residual: np.ndarray
+    objective_item_last_seen_ticks: np.ndarray
+    objective_item_action_ids: np.ndarray
+    objective_item_argument_coordinates: np.ndarray
+    objective_item_argument_values: np.ndarray
+    objective_item_cognition_ordinals: np.ndarray
+    objective_item_emission_sequences: np.ndarray
     retention_ticks: int
 
     @property
@@ -131,6 +154,30 @@ class SubjectVMEntityRelationWorkingSetView:
         )
         result_ordinals = np.asarray(
             self.candidate_result_cognition_ordinals, dtype=np.int32
+        )
+        item_valid = np.asarray(self.objective_item_valid, dtype=bool)
+        item_identity = np.asarray(self.objective_item_identity, dtype=np.uint64)
+        item_parent = np.asarray(self.objective_item_parent_identity, dtype=np.uint64)
+        item_kind = np.asarray(self.objective_item_kind, dtype=np.int16)
+        item_targets = np.asarray(
+            self.objective_item_target_entity_ids, dtype=np.uint64
+        )
+        item_target_subjects = np.asarray(
+            self.objective_item_target_subject_ids, dtype=np.uint64
+        )
+        item_feasible = np.asarray(self.objective_item_feasible, dtype=bool)
+        item_residual = np.asarray(self.objective_item_residual, dtype=np.float32)
+        item_ticks = np.asarray(self.objective_item_last_seen_ticks, dtype=np.int64)
+        item_actions = np.asarray(self.objective_item_action_ids, dtype=np.int16)
+        item_coordinates = np.asarray(
+            self.objective_item_argument_coordinates, dtype=np.int16
+        )
+        item_values = np.asarray(self.objective_item_argument_values, dtype=np.float32)
+        item_ordinals = np.asarray(
+            self.objective_item_cognition_ordinals, dtype=np.int32
+        )
+        item_sequences = np.asarray(
+            self.objective_item_emission_sequences, dtype=np.uint64
         )
         count = int(rows.size)
         now = int(self.tick)
@@ -209,6 +256,75 @@ class SubjectVMEntityRelationWorkingSetView:
             raise ValueError("padded candidate-result arguments require zero values")
         if np.any((~result_valid)[..., None] & result_arg_present):
             raise ValueError("empty candidate-result records require empty arguments")
+        if item_identity.ndim != 2 or item_identity.shape[0] != count:
+            raise ValueError("working-set objective items must align with rows")
+        item_shape = item_identity.shape
+        for name, value in (
+            ("objective_item_valid", item_valid),
+            ("objective_item_parent_identity", item_parent),
+            ("objective_item_kind", item_kind),
+            ("objective_item_target_entity_ids", item_targets),
+            ("objective_item_target_subject_ids", item_target_subjects),
+            ("objective_item_feasible", item_feasible),
+            ("objective_item_residual", item_residual),
+            ("objective_item_last_seen_ticks", item_ticks),
+            ("objective_item_action_ids", item_actions),
+            ("objective_item_cognition_ordinals", item_ordinals),
+            ("objective_item_emission_sequences", item_sequences),
+        ):
+            if value.shape != item_shape:
+                raise ValueError(f"working-set {name} shape mismatch")
+        expected_item_args = item_shape + (SUBJECT_VM_OBJECTIVE_ITEM_ARGUMENT_WIDTH,)
+        if item_coordinates.shape != expected_item_args:
+            raise ValueError("working-set objective-item argument coordinates shape mismatch")
+        if item_values.shape != expected_item_args:
+            raise ValueError("working-set objective-item argument values shape mismatch")
+        item_present = item_identity != 0
+        if np.any(item_valid != item_present):
+            raise ValueError("working-set objective-item validity does not match identity")
+        if np.any(item_parent[item_present] == item_identity[item_present]):
+            raise ValueError("working-set objective-item cannot parent itself")
+        if np.any((item_targets != 0) != (item_target_subjects != 0)):
+            raise ValueError("working-set objective-item target identities must appear together")
+        if np.any(item_kind[item_present] < 0) or np.any(item_kind[~item_present] != 0):
+            raise ValueError("working-set objective-item kind is invalid")
+        if np.any(~np.isfinite(item_residual)):
+            raise ValueError("working-set objective-item residuals must be finite")
+        if np.any(item_ticks[item_present] < 0) or np.any(item_ticks[~item_present] != -1):
+            raise ValueError("working-set objective-item ticks do not match occupancy")
+        if np.any(item_ticks[item_present] > now):
+            raise ValueError("working-set objective item cannot come from the future")
+        if np.any(item_actions[~item_present] != -1):
+            raise ValueError("empty objective items require empty Action identities")
+        if np.any(item_ordinals[~item_present] != 0):
+            raise ValueError("empty objective items require empty cognition ordinals")
+        if np.any(item_sequences[item_present] == 0) or np.any(item_sequences[~item_present] != 0):
+            raise ValueError("working-set objective-item emission sequence is invalid")
+        item_arg_present = item_coordinates >= 0
+        if np.any(item_coordinates < -1):
+            raise ValueError("working-set objective-item argument coordinate is invalid")
+        if np.any(~np.isfinite(item_values)):
+            raise ValueError("working-set objective-item argument values must be finite")
+        if np.any(item_values[~item_arg_present] != 0.0):
+            raise ValueError("padded objective-item arguments require zero values")
+        if np.any((~item_present)[..., None] & item_arg_present):
+            raise ValueError("empty objective items require empty arguments")
+        for batch_index in range(count):
+            active_items = np.flatnonzero(item_present[batch_index])
+            if active_items.size:
+                if np.unique(item_identity[batch_index, active_items]).size != active_items.size:
+                    raise ValueError("working-set objective-item identities must be unique")
+                if np.unique(item_sequences[batch_index, active_items]).size != active_items.size:
+                    raise ValueError("working-set objective-item emission sequences must be unique")
+                active_ids = {
+                    int(value) for value in item_identity[batch_index, active_items].tolist()
+                }
+                for item_slot in active_items.tolist():
+                    parent_id = int(item_parent[batch_index, item_slot])
+                    if parent_id != 0 and parent_id not in active_ids:
+                        raise ValueError(
+                            "working-set objective-item parent must be retained in the same row"
+                        )
         if np.any(~np.isfinite(energy)) or np.any(energy < 0.0):
             raise ValueError("working-set objective fact values must be finite and non-negative")
         if np.any(energy[~fact_present] != 0.0):
@@ -283,6 +399,20 @@ class SubjectVMEntityRelationWorkingSetView:
             candidate_result_argument_coordinates=result_coordinates.copy(),
             candidate_result_argument_values=result_values.copy(),
             candidate_result_cognition_ordinals=result_ordinals.copy(),
+            objective_item_valid=item_valid.copy(),
+            objective_item_identity=item_identity.copy(),
+            objective_item_parent_identity=item_parent.copy(),
+            objective_item_kind=item_kind.copy(),
+            objective_item_target_entity_ids=item_targets.copy(),
+            objective_item_target_subject_ids=item_target_subjects.copy(),
+            objective_item_feasible=item_feasible.copy(),
+            objective_item_residual=item_residual.copy(),
+            objective_item_last_seen_ticks=item_ticks.copy(),
+            objective_item_action_ids=item_actions.copy(),
+            objective_item_argument_coordinates=item_coordinates.copy(),
+            objective_item_argument_values=item_values.copy(),
+            objective_item_cognition_ordinals=item_ordinals.copy(),
+            objective_item_emission_sequences=item_sequences.copy(),
             retention_ticks=retention,
         )
         object.__setattr__(result, "_normalized_cache", result)
@@ -397,6 +527,62 @@ class SubjectVMEntityRelationWorkingSetView:
         object.__setattr__(self, cache_name, result)
         return result
 
+    def neural_objective_item_values(self) -> np.ndarray:
+        """Return bounded neutral ObjectiveItem features in emission order.
+
+        Item identity, parent/target identity, Action, arguments and ordinal are
+        structural sidecars.  The graph receives only the four neutral facts
+        ``present``, ``feasible``, signed residual and age.  Empty capacity is
+        represented by exact zero padding; no item is selected or compared.
+        """
+
+        cached = getattr(self, "_neural_objective_item_cache", None)
+        if cached is not None:
+            return cached
+        view = self.normalized()
+        capacity = int(view.objective_item_identity.shape[1])
+        features = np.zeros(
+            (view.row_count, capacity, SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH),
+            dtype=np.float32,
+        )
+        for batch_index in range(view.row_count):
+            active = np.flatnonzero(view.objective_item_valid[batch_index])
+            if active.size == 0:
+                continue
+            # Sequence is the only replay order.  It is monotonic per owner
+            # and intentionally unrelated to residual magnitude/feasibility.
+            order = active[
+                np.argsort(
+                    view.objective_item_emission_sequences[batch_index, active],
+                    kind="stable",
+                )
+            ]
+            active_count = min(int(order.size), capacity)
+            slots = order[:active_count]
+            age = np.maximum(
+                int(view.tick)
+                - view.objective_item_last_seen_ticks[batch_index, slots],
+                0,
+            )
+            age_fraction = np.clip(
+                age.astype(np.float32) / max(float(view.retention_ticks), 1.0),
+                0.0,
+                1.0,
+            )
+            features[batch_index, :active_count, 0] = 1.0
+            features[batch_index, :active_count, 1] = view.objective_item_feasible[
+                batch_index, slots
+            ].astype(np.float32)
+            features[batch_index, :active_count, 2] = np.clip(
+                view.objective_item_residual[batch_index, slots], -1.0, 1.0
+            )
+            features[batch_index, :active_count, 3] = age_fraction
+        result = features.reshape(view.row_count, -1)
+        if np.any(~np.isfinite(result)):
+            raise ValueError("working-set objective-item neural features must be finite")
+        object.__setattr__(self, "_neural_objective_item_cache", result)
+        return result
+
 
 class SubjectVMEntityRelationWorkingSetOwner:
     """Host-authoritative bounded reference table with stable-owner checks."""
@@ -408,6 +594,7 @@ class SubjectVMEntityRelationWorkingSetOwner:
         relation_capacity: int,
         retention_ticks: int,
         row_capacity: int,
+        objective_item_capacity: int = 0,
     ) -> None:
         if not 2 <= int(entity_capacity) <= 16:
             raise ValueError("working-set entity capacity must be in [2, 16]")
@@ -417,10 +604,13 @@ class SubjectVMEntityRelationWorkingSetOwner:
             raise ValueError("working-set retention must be in [1, 65535]")
         if int(row_capacity) <= 0:
             raise ValueError("working-set row capacity must be positive")
+        if not 0 <= int(objective_item_capacity) <= 32:
+            raise ValueError("working-set objective-item capacity must be in [0, 32]")
         self.entity_capacity = int(entity_capacity)
         self.relation_capacity = int(relation_capacity)
         self.retention_ticks = int(retention_ticks)
         self.row_capacity = int(row_capacity)
+        self.objective_item_capacity = int(objective_item_capacity)
         r, e, q = self.row_capacity, self.entity_capacity, self.relation_capacity
         self.occupied = np.zeros(r, dtype=bool)
         self.owner_entity_id = np.zeros(r, dtype=np.uint64)
@@ -447,6 +637,42 @@ class SubjectVMEntityRelationWorkingSetOwner:
             (r, e, SUBJECT_VM_CANDIDATE_RESULT_ARGUMENT_WIDTH), dtype=np.float32
         )
         self.candidate_result_cognition_ordinal = np.zeros((r, e), dtype=np.int32)
+        item_capacity = self.objective_item_capacity
+        self.objective_item_valid = np.zeros((r, item_capacity), dtype=bool)
+        self.objective_item_identity = np.zeros((r, item_capacity), dtype=np.uint64)
+        self.objective_item_parent_identity = np.zeros(
+            (r, item_capacity), dtype=np.uint64
+        )
+        self.objective_item_kind = np.zeros((r, item_capacity), dtype=np.int16)
+        self.objective_item_target_entity_id = np.zeros(
+            (r, item_capacity), dtype=np.uint64
+        )
+        self.objective_item_target_subject_id = np.zeros(
+            (r, item_capacity), dtype=np.uint64
+        )
+        self.objective_item_feasible = np.zeros((r, item_capacity), dtype=bool)
+        self.objective_item_residual = np.zeros((r, item_capacity), dtype=np.float32)
+        self.objective_item_last_seen_tick = np.full(
+            (r, item_capacity), -1, dtype=np.int64
+        )
+        self.objective_item_action_id = np.full((r, item_capacity), -1, dtype=np.int16)
+        self.objective_item_argument_coordinate = np.full(
+            (r, item_capacity, SUBJECT_VM_OBJECTIVE_ITEM_ARGUMENT_WIDTH),
+            -1,
+            dtype=np.int16,
+        )
+        self.objective_item_argument_value = np.zeros(
+            (r, item_capacity, SUBJECT_VM_OBJECTIVE_ITEM_ARGUMENT_WIDTH),
+            dtype=np.float32,
+        )
+        self.objective_item_cognition_ordinal = np.zeros(
+            (r, item_capacity), dtype=np.int32
+        )
+        self.objective_item_emission_sequence = np.zeros(
+            (r, item_capacity), dtype=np.uint64
+        )
+        self.next_objective_item_identity = np.uint64(SUBJECT_VM_OBJECTIVE_ITEM_ID_START)
+        self.next_objective_item_emission_sequence = np.uint64(1)
         self.accounting = SubjectVMEntityRelationWorkingSetAccounting()
 
     @staticmethod
@@ -473,6 +699,20 @@ class SubjectVMEntityRelationWorkingSetOwner:
             "candidate_result_argument_coordinate",
             "candidate_result_argument_value",
             "candidate_result_cognition_ordinal",
+            "objective_item_valid",
+            "objective_item_identity",
+            "objective_item_parent_identity",
+            "objective_item_kind",
+            "objective_item_target_entity_id",
+            "objective_item_target_subject_id",
+            "objective_item_feasible",
+            "objective_item_residual",
+            "objective_item_last_seen_tick",
+            "objective_item_action_id",
+            "objective_item_argument_coordinate",
+            "objective_item_argument_value",
+            "objective_item_cognition_ordinal",
+            "objective_item_emission_sequence",
         )
 
     def _rows(self, rows: np.ndarray) -> np.ndarray:
@@ -539,6 +779,104 @@ class SubjectVMEntityRelationWorkingSetOwner:
         self.candidate_result_argument_value[row, slot] = 0.0
         self.candidate_result_cognition_ordinal[row, slot] = 0
 
+    def _clear_objective_item_slot(self, row: int, slot: int) -> None:
+        """Clear one ObjectiveItem and its structural continuation sidecars."""
+
+        self.objective_item_valid[row, slot] = False
+        self.objective_item_identity[row, slot] = 0
+        self.objective_item_parent_identity[row, slot] = 0
+        self.objective_item_kind[row, slot] = 0
+        self.objective_item_target_entity_id[row, slot] = 0
+        self.objective_item_target_subject_id[row, slot] = 0
+        self.objective_item_feasible[row, slot] = False
+        self.objective_item_residual[row, slot] = 0.0
+        self.objective_item_last_seen_tick[row, slot] = -1
+        self.objective_item_action_id[row, slot] = -1
+        self.objective_item_argument_coordinate[row, slot] = -1
+        self.objective_item_argument_value[row, slot] = 0.0
+        self.objective_item_cognition_ordinal[row, slot] = 0
+        self.objective_item_emission_sequence[row, slot] = 0
+
+    def _allocate_objective_item_identity(self) -> int:
+        value = int(self.next_objective_item_identity)
+        if value < SUBJECT_VM_OBJECTIVE_ITEM_ID_START or value >= (1 << 64) - 1:
+            raise OverflowError("working-set objective-item identity capacity exhausted")
+        self.next_objective_item_identity = np.uint64(value + 1)
+        return value
+
+    def _allocate_objective_item_sequence(self) -> int:
+        value = int(self.next_objective_item_emission_sequence)
+        if value <= 0 or value >= (1 << 64) - 1:
+            raise OverflowError("working-set objective-item emission sequence exhausted")
+        self.next_objective_item_emission_sequence = np.uint64(value + 1)
+        return value
+
+    def _objective_item_locations(self, item_id: int) -> list[tuple[int, int]]:
+        if int(item_id) == 0 or self.objective_item_capacity == 0:
+            return []
+        matches = np.argwhere(
+            self.objective_item_valid
+            & (self.objective_item_identity == np.uint64(item_id))
+        )
+        return [(int(row), int(slot)) for row, slot in matches.tolist()]
+
+    def _expire_objective_items(
+        self, rows: np.ndarray, *, tick: int, live: dict[int, int]
+    ) -> None:
+        """Expire invalid ObjectiveItems and descendants without rebinding."""
+
+        if self.objective_item_capacity == 0:
+            return
+        now = int(tick)
+        for row_value in np.asarray(rows, dtype=np.int32).tolist():
+            row = int(row_value)
+            active = self.objective_item_valid[row].copy()
+            changed = True
+            while changed:
+                changed = False
+                for slot in np.flatnonzero(active).tolist():
+                    target_id = int(self.objective_item_target_entity_id[row, slot])
+                    target_subject = int(self.objective_item_target_subject_id[row, slot])
+                    stale_target = target_id != 0 and live.get(target_id) != target_subject
+                    age = now - int(self.objective_item_last_seen_tick[row, slot])
+                    expired = age >= self.retention_ticks
+                    parent_id = int(self.objective_item_parent_identity[row, slot])
+                    parent_missing = parent_id != 0 and not any(
+                        int(self.objective_item_identity[row, parent_slot]) == parent_id
+                        for parent_slot in np.flatnonzero(active).tolist()
+                    )
+                    if stale_target or expired or parent_missing:
+                        if expired:
+                            self.accounting.objective_item_expired += 1
+                        elif parent_missing:
+                            self.accounting.objective_item_parent_drops += 1
+                        else:
+                            self.accounting.objective_item_drops += 1
+                        self._clear_objective_item_slot(row, slot)
+                        active[slot] = False
+                        changed = True
+
+    def _clear_objective_item_tree(self, row: int, slot: int) -> int:
+        """Clear an item and retained descendants; return descendants cleared."""
+
+        if not bool(self.objective_item_valid[row, slot]):
+            return 0
+        pending = [int(self.objective_item_identity[row, slot])]
+        cleared_descendants = 0
+        self._clear_objective_item_slot(row, slot)
+        while pending:
+            parent_id = pending.pop(0)
+            children = np.flatnonzero(
+                self.objective_item_valid[row]
+                & (self.objective_item_parent_identity[row] == np.uint64(parent_id))
+            )
+            for child_slot in children.tolist():
+                child_id = int(self.objective_item_identity[row, child_slot])
+                self._clear_objective_item_slot(row, int(child_slot))
+                pending.append(child_id)
+                cleared_descendants += 1
+        return cleared_descendants
+
     def clear_rows(self, rows: np.ndarray) -> None:
         normalized = self._rows(rows)
         for name in self.snapshot_array_names():
@@ -549,11 +887,14 @@ class SubjectVMEntityRelationWorkingSetOwner:
                 "relation_source_slot",
                 "relation_target_slot",
                 "candidate_result_last_seen_tick",
+                "objective_item_last_seen_tick",
             }:
                 array[normalized] = -1
             elif name in {
                 "candidate_result_action_id",
                 "candidate_result_argument_coordinate",
+                "objective_item_action_id",
+                "objective_item_argument_coordinate",
             }:
                 array[normalized] = -1
             else:
@@ -752,6 +1093,7 @@ class SubjectVMEntityRelationWorkingSetOwner:
             self._clear_relation_slots(row, expired_relations)
 
         self._expire_candidate_results(normalized, tick=now)
+        self._expire_objective_items(normalized, tick=now, live=live)
 
         self.accounting.refresh_calls += 1
         self.accounting.refreshed_rows += count
@@ -1027,6 +1369,210 @@ class SubjectVMEntityRelationWorkingSetOwner:
             self.candidate_result_cognition_ordinal[row, slot] = np.int32(ordinals[index])
             self.accounting.candidate_result_writes += 1
 
+    def record_objective_items(
+        self,
+        *,
+        rows: np.ndarray,
+        item_ids: np.ndarray,
+        parent_item_ids: np.ndarray,
+        item_kinds: np.ndarray,
+        target_entity_ids: np.ndarray,
+        target_subject_ids: np.ndarray,
+        present: np.ndarray,
+        feasible: np.ndarray,
+        residuals: np.ndarray,
+        action_ids: np.ndarray,
+        argument_coordinates: np.ndarray,
+        argument_values: np.ndarray,
+        cognition_ordinals: np.ndarray,
+        alive: np.ndarray,
+        world_entity_ids: np.ndarray,
+        world_subject_ids: np.ndarray,
+        tick: int,
+    ) -> None:
+        """Append or update generic neutral ObjectiveItems in emission order.
+
+        ``item_ids == 0`` requests a new owner-issued identity.  A non-zero
+        identity must already exist in the same owner row; the owner never
+        accepts externally invented identities.  Structural fields are
+        immutable after creation, while neutral feasibility/residual/timestamp
+        facts may be updated by an exact continuation handle.  Invalid parent,
+        target or expired references are dropped without rebinding.
+        """
+
+        normalized = self._rows(rows)
+        count = int(normalized.size)
+        item_values = np.asarray(item_ids, dtype=np.uint64)
+        parent_values = np.asarray(parent_item_ids, dtype=np.uint64)
+        kind_values = np.asarray(item_kinds, dtype=np.int16)
+        target_values = np.asarray(target_entity_ids, dtype=np.uint64)
+        target_subject_values = np.asarray(target_subject_ids, dtype=np.uint64)
+        present_values = np.asarray(present, dtype=bool)
+        feasible_values = np.asarray(feasible, dtype=bool)
+        residual_values = np.asarray(residuals, dtype=np.float32)
+        action_values = np.asarray(action_ids, dtype=np.int16)
+        coordinates = np.asarray(argument_coordinates, dtype=np.int16)
+        values = np.asarray(argument_values, dtype=np.float32)
+        ordinals = np.asarray(cognition_ordinals, dtype=np.int32)
+        scalar_values = (
+            item_values,
+            parent_values,
+            kind_values,
+            target_values,
+            target_subject_values,
+            present_values,
+            feasible_values,
+            residual_values,
+            action_values,
+            ordinals,
+        )
+        if any(np.asarray(value).shape != (count,) for value in scalar_values):
+            raise ValueError("working-set objective-item scalar arrays must align")
+        expected_args = (count, SUBJECT_VM_OBJECTIVE_ITEM_ARGUMENT_WIDTH)
+        if coordinates.shape != expected_args or values.shape != expected_args:
+            raise ValueError("working-set objective-item arguments must use bounded width")
+        if np.any(~np.isfinite(residual_values)) or np.any(~np.isfinite(values)):
+            raise ValueError("working-set objective-item values must be finite")
+        if np.any(kind_values < 0):
+            raise ValueError("working-set objective-item kinds must be non-negative")
+        if np.any(action_values < -1) or np.any(ordinals < 0):
+            raise ValueError("working-set objective-item structural identity is invalid")
+        if np.any(coordinates < -1) or np.any(values[coordinates < 0] != 0.0):
+            raise ValueError("working-set objective-item argument padding is invalid")
+        if np.any((target_values == 0) != (target_subject_values == 0)):
+            # This branch is only a cheap scalar guard; the per-row check below
+            # provides the fail-closed accounting for invalid target entries.
+            raise ValueError("working-set objective-item target identities must appear together")
+        now = int(tick)
+        if now < 0:
+            raise ValueError("working-set objective-item tick must be non-negative")
+        live = self._live_identity_map(alive, world_entity_ids, world_subject_ids)
+        self._expire_objective_items(normalized, tick=now, live=live)
+        if self.objective_item_capacity == 0:
+            self.accounting.objective_item_drops += int(np.count_nonzero(present_values))
+            return
+
+        for index, row_value in enumerate(normalized.tolist()):
+            row = int(row_value)
+            if not self.occupied[row]:
+                raise ValueError("working-set objective item requires initialized owner row")
+            owner_id = int(self.owner_entity_id[row])
+            owner_subject = int(self.owner_subject_id[row])
+            if live.get(owner_id) != owner_subject:
+                raise ValueError("working-set objective-item owner is stale")
+            if not bool(present_values[index]):
+                if any(
+                    (
+                        int(item_values[index]) != 0,
+                        int(parent_values[index]) != 0,
+                        int(kind_values[index]) != 0,
+                        int(target_values[index]) != 0,
+                        int(target_subject_values[index]) != 0,
+                        bool(feasible_values[index]),
+                        float(residual_values[index]) != 0.0,
+                        int(action_values[index]) != -1,
+                        int(ordinals[index]) != 0,
+                        bool(np.any(coordinates[index] >= 0)),
+                        bool(np.any(values[index] != 0.0)),
+                    )
+                ):
+                    raise ValueError("masked objective-item emission must be structurally empty")
+                continue
+
+            item_id = int(item_values[index])
+            parent_id = int(parent_values[index])
+            target_id = int(target_values[index])
+            target_subject = int(target_subject_values[index])
+            if target_id == 0 or target_subject == 0:
+                if target_id != 0 or target_subject != 0:
+                    self.accounting.objective_item_drops += 1
+                    continue
+            elif live.get(target_id) != target_subject:
+                self.accounting.objective_item_drops += 1
+                continue
+
+            locations = self._objective_item_locations(item_id)
+            if item_id != 0:
+                if len(locations) != 1 or locations[0][0] != row:
+                    # An identity cannot be rebound across rows or created by
+                    # the caller; both cases fail closed.
+                    self.accounting.objective_item_drops += 1
+                    continue
+                slot = locations[0][1]
+                existing_parent = int(self.objective_item_parent_identity[row, slot])
+                existing_kind = int(self.objective_item_kind[row, slot])
+                existing_target = int(self.objective_item_target_entity_id[row, slot])
+                existing_target_subject = int(
+                    self.objective_item_target_subject_id[row, slot]
+                )
+                existing_action = int(self.objective_item_action_id[row, slot])
+                existing_ordinal = int(self.objective_item_cognition_ordinal[row, slot])
+                if (
+                    parent_id != existing_parent
+                    or int(kind_values[index]) != existing_kind
+                    or target_id != existing_target
+                    or target_subject != existing_target_subject
+                    or int(action_values[index]) != existing_action
+                    or int(ordinals[index]) != existing_ordinal
+                    or not np.array_equal(
+                        coordinates[index], self.objective_item_argument_coordinate[row, slot]
+                    )
+                    or not np.array_equal(
+                        values[index], self.objective_item_argument_value[row, slot]
+                    )
+                ):
+                    self.accounting.objective_item_drops += 1
+                    continue
+                self.objective_item_feasible[row, slot] = bool(feasible_values[index])
+                self.objective_item_residual[row, slot] = np.float32(residual_values[index])
+                self.objective_item_last_seen_tick[row, slot] = np.int64(now)
+                self.accounting.objective_item_updates += 1
+                continue
+
+            if parent_id != 0:
+                parent_locations = self._objective_item_locations(parent_id)
+                if len(parent_locations) != 1 or parent_locations[0][0] != row:
+                    self.accounting.objective_item_parent_drops += 1
+                    continue
+            empty = np.flatnonzero(~self.objective_item_valid[row])
+            if empty.size == 0:
+                active_slots = np.flatnonzero(self.objective_item_valid[row])
+                oldest_sequence = np.min(
+                    self.objective_item_emission_sequence[row, active_slots]
+                )
+                oldest = active_slots[
+                    self.objective_item_emission_sequence[row, active_slots]
+                    == oldest_sequence
+                ]
+                slot = int(oldest[0])
+                self.accounting.objective_item_evictions += 1
+                self._clear_objective_item_tree(row, slot)
+                # Parent eviction can invalidate the requested continuation;
+                # do not silently attach the new item to a different parent.
+                if parent_id != 0 and not self._objective_item_locations(parent_id):
+                    self.accounting.objective_item_parent_drops += 1
+                    continue
+            else:
+                slot = int(empty[0])
+
+            new_id = self._allocate_objective_item_identity()
+            sequence = self._allocate_objective_item_sequence()
+            self.objective_item_valid[row, slot] = True
+            self.objective_item_identity[row, slot] = np.uint64(new_id)
+            self.objective_item_parent_identity[row, slot] = np.uint64(parent_id)
+            self.objective_item_kind[row, slot] = np.int16(kind_values[index])
+            self.objective_item_target_entity_id[row, slot] = np.uint64(target_id)
+            self.objective_item_target_subject_id[row, slot] = np.uint64(target_subject)
+            self.objective_item_feasible[row, slot] = bool(feasible_values[index])
+            self.objective_item_residual[row, slot] = np.float32(residual_values[index])
+            self.objective_item_last_seen_tick[row, slot] = np.int64(now)
+            self.objective_item_action_id[row, slot] = np.int16(action_values[index])
+            self.objective_item_argument_coordinate[row, slot] = coordinates[index]
+            self.objective_item_argument_value[row, slot] = values[index]
+            self.objective_item_cognition_ordinal[row, slot] = np.int32(ordinals[index])
+            self.objective_item_emission_sequence[row, slot] = np.uint64(sequence)
+            self.accounting.objective_item_writes += 1
+
     def record_relation_references(
         self,
         *,
@@ -1157,6 +1703,36 @@ class SubjectVMEntityRelationWorkingSetOwner:
             candidate_result_cognition_ordinals=self.candidate_result_cognition_ordinal[
                 normalized
             ].copy(),
+            objective_item_valid=self.objective_item_valid[normalized].copy(),
+            objective_item_identity=self.objective_item_identity[normalized].copy(),
+            objective_item_parent_identity=self.objective_item_parent_identity[
+                normalized
+            ].copy(),
+            objective_item_kind=self.objective_item_kind[normalized].copy(),
+            objective_item_target_entity_ids=self.objective_item_target_entity_id[
+                normalized
+            ].copy(),
+            objective_item_target_subject_ids=self.objective_item_target_subject_id[
+                normalized
+            ].copy(),
+            objective_item_feasible=self.objective_item_feasible[normalized].copy(),
+            objective_item_residual=self.objective_item_residual[normalized].copy(),
+            objective_item_last_seen_ticks=self.objective_item_last_seen_tick[
+                normalized
+            ].copy(),
+            objective_item_action_ids=self.objective_item_action_id[normalized].copy(),
+            objective_item_argument_coordinates=self.objective_item_argument_coordinate[
+                normalized
+            ].copy(),
+            objective_item_argument_values=self.objective_item_argument_value[
+                normalized
+            ].copy(),
+            objective_item_cognition_ordinals=self.objective_item_cognition_ordinal[
+                normalized
+            ].copy(),
+            objective_item_emission_sequences=self.objective_item_emission_sequence[
+                normalized
+            ].copy(),
             retention_ticks=self.retention_ticks,
         ).normalized()
 
@@ -1174,6 +1750,22 @@ class SubjectVMEntityRelationWorkingSetOwner:
             self.owner_subject_id[live], subjects[live]
         ):
             raise ValueError("working-set stable owner identity is stale")
+        if self.objective_item_capacity:
+            live_map = self._live_identity_map(live, entities, subjects)
+            active = np.flatnonzero(self.objective_item_valid)
+            for row, slot in active.tolist():
+                target = int(self.objective_item_target_entity_id[row, slot])
+                target_subject = int(self.objective_item_target_subject_id[row, slot])
+                if target != 0 and live_map.get(target) != target_subject:
+                    raise ValueError("working-set objective-item target identity is stale")
+                parent = int(self.objective_item_parent_identity[row, slot])
+                if parent != 0 and not any(
+                    int(value) == parent
+                    for value in self.objective_item_identity[row][
+                        self.objective_item_valid[row]
+                    ].tolist()
+                ):
+                    raise ValueError("working-set objective-item parent identity is stale")
 
     def snapshot_state(self) -> dict[str, Any]:
         return {
@@ -1182,6 +1774,11 @@ class SubjectVMEntityRelationWorkingSetOwner:
             "relation_capacity": self.relation_capacity,
             "retention_ticks": self.retention_ticks,
             "row_capacity": self.row_capacity,
+            "objective_item_capacity": self.objective_item_capacity,
+            "next_objective_item_identity": int(self.next_objective_item_identity),
+            "next_objective_item_emission_sequence": int(
+                self.next_objective_item_emission_sequence
+            ),
             "arrays": {
                 name: getattr(self, name).copy()
                 for name in self.snapshot_array_names()
@@ -1201,6 +1798,7 @@ class SubjectVMEntityRelationWorkingSetOwner:
             relation_capacity=int(payload["relation_capacity"]),
             retention_ticks=int(payload["retention_ticks"]),
             row_capacity=int(payload["row_capacity"]),
+            objective_item_capacity=int(payload.get("objective_item_capacity", 0)),
         )
         arrays = payload.get("arrays")
         if not isinstance(arrays, dict):
@@ -1220,6 +1818,16 @@ class SubjectVMEntityRelationWorkingSetOwner:
             "relation_source_slot",
             "relation_target_slot",
         }
+        objective_names = {
+            name
+            for name in owner.snapshot_array_names()
+            if name.startswith("objective_item_")
+        }
+        if owner.objective_item_capacity > 0 and not objective_names.issubset(arrays):
+            missing = sorted(objective_names - set(arrays))
+            raise ValueError(
+                f"working-set snapshot missing objective-item arrays: {missing}"
+            )
         for name in owner.snapshot_array_names():
             if name not in arrays and name in base_names:
                 raise ValueError(f"working-set snapshot missing array {name!r}")
@@ -1241,6 +1849,16 @@ class SubjectVMEntityRelationWorkingSetOwner:
                 ).items()
             }
         )
+        owner.next_objective_item_identity = np.uint64(
+            int(payload.get("next_objective_item_identity", SUBJECT_VM_OBJECTIVE_ITEM_ID_START))
+        )
+        owner.next_objective_item_emission_sequence = np.uint64(
+            int(payload.get("next_objective_item_emission_sequence", 1))
+        )
+        if int(owner.next_objective_item_identity) < SUBJECT_VM_OBJECTIVE_ITEM_ID_START or int(
+            owner.next_objective_item_emission_sequence
+        ) <= 0:
+            raise ValueError("working-set objective-item allocator state is invalid")
         return owner
 
     def clone(self) -> "SubjectVMEntityRelationWorkingSetOwner":
@@ -1260,6 +1878,11 @@ class SubjectVMEntityRelationWorkingSetOwner:
             "retained_candidate_results": int(
                 np.count_nonzero(self.candidate_result_valid)
             ),
+            "retained_objective_items": int(
+                np.count_nonzero(self.objective_item_valid)
+            ),
+            "objective_item_capacity": self.objective_item_capacity,
+            "objective_item_emission_order": True,
             "stable_ids_in_neural_features": False,
             "adapter_candidate_ranking": False,
             "candidate_result_comparison": False,
@@ -1385,6 +2008,8 @@ __all__ = [
     "ENTITY_RELATION_WORKING_SET_SCHEMA_V1",
     "ENTITY_RELATION_WORKING_SET_SCHEMA",
     "SUBJECT_VM_CANDIDATE_RESULT_ARGUMENT_WIDTH",
+    "SUBJECT_VM_OBJECTIVE_ITEM_ARGUMENT_WIDTH",
+    "SUBJECT_VM_OBJECTIVE_ITEM_ID_START",
     "SubjectVMEntityRelationWorkingSetAccounting",
     "SubjectVMEntityRelationWorkingSetOwner",
     "SubjectVMEntityRelationWorkingSetView",

@@ -14,11 +14,13 @@ from ..subject_vm import (
     SUBJECT_VM_COGNITIVE_MICROSTEP_ORDERED_BUDGET_SCHEMA,
     SUBJECT_VM_ACTION_CANDIDATE_SCHEMA,
     SUBJECT_VM_CANDIDATE_RESULT_ARGUMENT_WIDTH,
+    SUBJECT_VM_OBJECTIVE_ITEM_ARGUMENT_WIDTH,
     SubjectVMRuntime,
     SubjectVMCandidateResidualBatch,
     SubjectVMThoughtEventRecallRequest,
     build_objective_input_ports,
     subject_vm_candidate_result_input_enabled,
+    subject_vm_objective_item_input_enabled,
     subject_vm_candidate_residual_ingress_enabled,
 )
 from ..subject_vm.activation_contribution import SubjectVMActivationContributionBatch
@@ -820,6 +822,59 @@ def _stage_pre_mask_candidate_residuals(
             cognition_ordinals=np.asarray(
                 evaluated.cognition_ordinals, dtype=np.int32
             ),
+            tick=int(simulation.tick),
+        )
+    if subject_vm_objective_item_input_enabled(runtime.cfg.activation):
+        # The generic ObjectiveItem owner keeps every graph-emitted candidate
+        # in emission order.  It is a neutral address surface: no result
+        # comparison, priority, selector or policy/world shortcut is added.
+        argument_width = SUBJECT_VM_OBJECTIVE_ITEM_ARGUMENT_WIDTH
+        item_coordinates = np.full(
+            (normalized.rows.size, argument_width), -1, dtype=np.int16
+        )
+        item_values = np.zeros(
+            (normalized.rows.size, argument_width), dtype=np.float32
+        )
+        source_width = int(np.asarray(evaluated.argument_coordinates).shape[1])
+        if source_width > argument_width:
+            raise ValueError("objective-item argument width exceeds bounded owner capacity")
+        item_coordinates[:, :source_width] = np.asarray(
+            evaluated.argument_coordinates, dtype=np.int16
+        )
+        item_values[:, :source_width] = np.asarray(
+            evaluated.argument_values, dtype=np.float32
+        )
+        world_subject_ids = np.asarray(
+            simulation.entities.primary_subject_id, dtype=np.uint64
+        )
+        item_target_subjects = np.zeros(normalized.rows.size, dtype=np.uint64)
+        for index, target_id_value in enumerate(
+            np.asarray(evaluated.entity_reference_entity_ids, dtype=np.uint64).tolist()
+        ):
+            target_matches = np.flatnonzero(world_ids == np.uint64(target_id_value))
+            if target_matches.size == 1:
+                item_target_subjects[index] = world_subject_ids[int(target_matches[0])]
+        runtime.record_objective_items(
+            rows=np.asarray(evaluated.rows, dtype=np.int32),
+            item_ids=np.zeros(normalized.rows.size, dtype=np.uint64),
+            parent_item_ids=np.zeros(normalized.rows.size, dtype=np.uint64),
+            item_kinds=np.zeros(normalized.rows.size, dtype=np.int16),
+            target_entity_ids=np.asarray(
+                evaluated.entity_reference_entity_ids, dtype=np.uint64
+            ),
+            target_subject_ids=item_target_subjects,
+            present=np.asarray(evaluated.present, dtype=bool),
+            feasible=np.asarray(evaluated.feasible, dtype=bool),
+            residuals=np.asarray(evaluated.residuals, dtype=np.float32),
+            action_ids=np.asarray(evaluated.action_ids, dtype=np.int16),
+            argument_coordinates=item_coordinates,
+            argument_values=item_values,
+            cognition_ordinals=np.asarray(
+                evaluated.cognition_ordinals, dtype=np.int32
+            ),
+            alive=alive,
+            world_entity_ids=world_ids,
+            world_subject_ids=world_subject_ids,
             tick=int(simulation.tick),
         )
     runtime.stage_candidate_residuals_for_rows(active, evaluated)

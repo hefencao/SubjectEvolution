@@ -1,6 +1,6 @@
 # SubjectEvolution 当前项目状态
 
-版本：**0.232.0**
+版本：**0.233.0**
 
 当前状态的机器入口是 `state/governance_manifest.json` 及 capability / experiment / hypothesis / decision / evidence 五个 registry；本页只保留当前能力边界、活动任务与下一合法动作。冻结数字与历史叙事只查 `docs/results/`，长期规则只查 manifest 指向的 `docs/alignment/` owner。
 
@@ -14,7 +14,7 @@
   - 边界：单主体 founder fixture 的 ordinals/completion 二维压缩测量；无 general solver/planning/value/topology 声明。
 - Git work type：`[EVOLVE-SUBJECT]`。
 - `PRED-OA0` 保持 `HOLD_USER_REPRIORITIZED`。
-- 当前治理从 v0.233 `SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION` 开始：在既有 R2 working-set owner 内补一个 default-off、bounded、neutral 的 ObjectiveItem 地址面，使持久事实/残差与多个 graph-emitted candidate 能按 emission order 共存，并为下一 ordered operation 提供 exact continuation address。它不加入 Goal 标签、比较/winner、priority、semantic stop、第二 memory、solver 或 world operator；旧的 one-latest result、R3/E2/E3/E4/E5/R5、v0.224 与 recording-only 路径保留为 fallback/control。完成 owner/lifecycle/legacy-equivalence 与 bounded FULL 后，再进入 `SUBJECT-NN-WORLD-INTENT`；v0.226/v0.232 的自然观察仍不构成 `X/Y→A→B` 资格。
+- 当前治理从 v0.233 `SUBJECT-NN-OBJECTIVE-ITEM-PROGRESSION` 开始：在既有 R2 working-set owner 内补一个 default-off、bounded、neutral 的 ObjectiveItem 地址面，使持久事实/残差与多个 graph-emitted candidate 能按 emission order 共存，并为下一 ordered operation 提供 exact continuation address；当前已接入 owner-issued identity、parent/target sidecar、oldest-order eviction、失效 fail-closed 与 ordered pre-mask staging，但 exact operation continuation 尚未实现。它不加入 Goal 标签、比较/winner、priority、semantic stop、第二 memory、solver 或 world operator；旧的 one-latest result、R3/E2/E3/E4/E5/R5、v0.224 与 recording-only 路径保留为 fallback/control。完成 owner/lifecycle/legacy-equivalence 与 bounded FULL 后，再进入 `SUBJECT-NN-WORLD-INTENT`；v0.226/v0.232 的自然观察仍不构成 `X/Y→A→B` 资格。
 R0 已冻结的生产观察锚点不变；它用于暴露能力边界，不是要求网络预先生成的固定步骤：
 ```text
 persistent reproduction Goal(X,Y)
@@ -143,7 +143,7 @@ SubjectEvolution
 │   ├── [DONE] CAP 入册：CAP-SUBJECT-NN-R5-STAGE-B-DEEP-CHAIN-COMPRESSION（fixture-scoped 边界）
 │   └── [PART B DONE / A BLOCKED] E6 production credit scheduling：v0.219.0 调度落地；v0.221.0 完成 metric/row-integrity，v0.222.0 完成 candidate target/ordinal 与 settlement provenance P0；Part A 经 v0.221 审查不可准入（参数化 intent 属 world-substrate 准入域）
 ├── [IN PROGRESS / MINIMAL TRANSPORT] SUBJECT-NN-WORLD-INTENT
-│   └── [DONE COMPONENT + CONTROL / PANEL RECORDING-ONLY] v0.223.0 candidate-compatible target/argument/provenance transport 接入 ordinary resolver；v0.224.0 default-off pre-mask factual residual + signed energy/raw SHARE capacity path；v0.228.0 candidate target identity-only persistence 复用 R2 bounded owner；v0.229.0 opt-in neutral candidate-result facts persistence（输入只读四个中性事实，sidecar 保留结构字段）；通用 request/contest/transfer operator、自然 X/Y→A→B 与通用求解仍不声称；v0.226 recording-only fixed role-neutral random-substrate natural trajectory observation 保留命中/未命中，不作能力资格或生成硬门；v0.231.0 ordered candidate residual 每个 activation 边界回流至下一 activation，observer trace 保留 cognition ordinal，natural runner 按 active schema 计算 input width，避免 opt-in segment 被旧 literal 遗漏；v0.232 panel-local capacity governance 完成 16 seeds×256 ticks，capacity/retention 差异仅作生命周期证据；v0.232.0 strict ordered ancestry eviction/validation owner 完成，final-only legacy fallback 保留；不新增 selector、Goal、comparison 或 solver
+│   └── [DONE COMPONENT + CONTROL / PANEL RECORDING-ONLY] v0.223.0 candidate-compatible target/argument/provenance transport 接入 ordinary resolver；v0.224.0 default-off pre-mask factual residual + signed energy/raw SHARE capacity path；v0.228.0 candidate target identity-only persistence 复用 R2 bounded owner；v0.229.0 opt-in neutral candidate-result facts persistence（输入只读四个中性事实，sidecar 保留结构字段）；通用 request/contest/transfer operator、自然 X/Y→A→B 与通用求解仍不声称；v0.226 recording-only fixed role-neutral random-substrate natural trajectory observation 保留命中/未命中，不作能力资格或生成硬门；v0.231.0 ordered candidate residual 每个 activation 边界回流至下一 activation，observer trace 保留 cognition ordinal，natural runner 按 active schema 计算 input width，避免 opt-in segment 被旧 literal 遗漏；v0.232 panel-local capacity governance 完成 16 seeds×256 ticks，capacity/retention 差异仅作生命周期证据；v0.232.0 strict ordered ancestry eviction/validation owner 完成，final-only legacy fallback 保留；v0.233.0 ObjectiveItem owner/lifecycle 与 ordered pre-mask staging 接入，exact operation continuation 尚未实现；不新增 selector、Goal、comparison 或 solver
 ├── [HOLD] PRED-OA0 objective assessor preregistration
 └── [BLOCKED] TOPO-T0
 ├── [ENGINEERING] state-first governance / bounded FULL impact guard retained
@@ -156,4 +156,4 @@ SubjectEvolution
     └── [DONE] 入口文档稳定化与治理清单入册：README 去版本化并改为使命/成果索引，PROJECT_GOVERNANCE 新增声明容量、legacy 退役判据、冻结校验和易变元数据与入口稳定规则，SCIENTIFIC_ISSUES 登记 TOPO-T0 解锁判据与 SUBSTRATE-01 并补 ENV-01/SG-10，ThoughtEvent 合同同步 recall 底座表述
 ```
 ## 7. 交付与验证边界
-- shared runtime 变化（v0.226.0 active-row provenance、v0.227.0 relation provenance sidecar/consumer、v0.228.0 candidate target persistence、v0.229.0 candidate-result fact sidecar、v0.230.0 bounded multi-evidence activation、v0.231.0 ordered candidate-fact carry、v0.232.0 strict ordered ThoughtEvent ancestry lifecycle）相对基线必须完成 bounded `FULL`，不能用 focused pytest 替代；实质进度与本页、machine registries、alignment、active iteration source 必须同 commit；stage-b 的任何资格 claim 只在 governance/docs/version/focused regression、bounded FULL 与 canonical target freeze 同时满足后成立；`.codegraph/` 是本地未跟踪索引，不进入提交。
+- shared runtime 变化（v0.226.0 active-row provenance、v0.227.0 relation provenance sidecar/consumer、v0.228.0 candidate target persistence、v0.229.0 candidate-result fact sidecar、v0.230.0 bounded multi-evidence activation、v0.231.0 ordered candidate-fact carry、v0.232.0 strict ordered ThoughtEvent ancestry lifecycle、v0.233.0 ObjectiveItem owner/lifecycle/staging）相对基线必须完成 bounded `FULL`，不能用 focused pytest 替代；实质进度与本页、machine registries、alignment、active iteration source 必须同 commit；stage-b 的任何资格 claim 只在 governance/docs/version/focused regression、bounded FULL 与 canonical target freeze 同时满足后成立；`.codegraph/` 是本地未跟踪索引，不进入提交。
