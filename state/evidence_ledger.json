@@ -2766,6 +2766,29 @@
         "docs/CHANGELOG.md"
       ],
       "claim_boundary": "Explicit identity/provenance consumer component only: no relation inference or relation meaning, current fact/energy fabrication, candidate comparison/ranking, Goal/residual persistence, request/contest/transfer/reproduction operator, natural X/Y→A→B, solver/planning/value/Q or topology claim. Existing narrow R3/E2/E3/E4/E5/R5 and v0.224 paths remain default-off fallback/control."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-CANDIDATE-RESULT-NEUTRAL-PERSISTENCE",
+      "experiment_id": "SUBJECT-NN-WORLD-INTENT",
+      "class": "ENGINEERING_COMPONENT",
+      "status": "SUPPORTED_P0_NEUTRAL_IDENTITY_PERSISTENCE_DEFAULT_OFF",
+      "summary": "v0.228.0 reuses the existing bounded entity working-set owner to retain a graph-emitted candidate target as an identity-only address across activation refresh. Live entity/subject validation, self-target exclusion, dead/unknown/remapped/owner-stale fail-closed behavior and existing age eviction/relation cleanup are preserved; the target never writes observed/current fact/energy, and candidate residual remains the existing one-shot Objective-Fact ingress.",
+      "artifacts": [
+        "src/se/subject_vm/entity_relation_working_set.py",
+        "src/se/subject_vm/runtime.py",
+        "src/se/runtime/subject_vm_activation.py",
+        "tests/test_subject_vm_entity_relation_working_set.py",
+        "docs/迭代/v0.228_candidate_result_neutral_persistence治理.md",
+        "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
+        "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
+        "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
+        "docs/alignment/PROCESS_CREDIT_TEACHER_ALIGNMENT.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md",
+        "docs/SCIENTIFIC_ISSUES.md",
+        "docs/PROJECT_STATUS.md",
+        "docs/CHANGELOG.md"
+      ],
+      "claim_boundary": "Neutral identity-persistence component only: no current-fact/energy fabrication, relation inference/meaning, candidate comparison/ranking/priority, persistent Goal/residual ownership, request/contest/transfer/reproduction operator, natural X/Y→A→B, solver/planning/value/Q, trajectory compression or topology claim. Existing narrow R3/E2/E3/E4/E5/R5 and v0.224 paths remain default-off fallback/control."
     }
   ]
 }

@@ -671,6 +671,49 @@ def _stage_pre_mask_candidate_residuals(
         supply=supply,
         demand=demand,
     )
+    # Preserve a graph-emitted target as a bounded, identity-only reference for
+    # the next activation.  This does not choose a candidate: all rows are
+    # offered in emission order and the existing working-set eviction policy
+    # remains the only capacity rule.  The residual/feasibility facts continue
+    # through the ordinary one-shot feedback ingress below.
+    if bool(getattr(runtime, "entity_relation_working_set_enabled", False)):
+        reference_rows: list[int] = []
+        reference_targets: list[int] = []
+        reference_subjects: list[int] = []
+        world_subject_ids = np.asarray(
+            simulation.entities.primary_subject_id, dtype=np.uint64
+        )
+        for index, row_value in enumerate(
+            np.asarray(normalized.rows, dtype=np.int32).tolist()
+        ):
+            if int(row_value) not in owner_positions:
+                continue
+            target_id = int(target_ids[index])
+            if target_id == 0:
+                continue
+            matches = np.flatnonzero(world_ids == np.uint64(target_id)).astype(np.int32)
+            if matches.size != 1:
+                continue
+            target_row = int(matches[0])
+            if not bool(alive[target_row]):
+                continue
+            owner_row = int(row_value)
+            if target_row == owner_row:
+                continue
+            reference_rows.append(owner_row)
+            reference_targets.append(target_id)
+            reference_subjects.append(int(world_subject_ids[target_row]))
+        if reference_rows:
+            runtime.record_candidate_references(
+                rows=np.asarray(reference_rows, dtype=np.int32),
+                target_entity_ids=np.asarray(reference_targets, dtype=np.uint64),
+                target_subject_ids=np.asarray(reference_subjects, dtype=np.uint64),
+                present=np.ones(len(reference_rows), dtype=bool),
+                alive=alive,
+                world_entity_ids=world_ids,
+                world_subject_ids=world_subject_ids,
+                tick=int(simulation.tick),
+            )
     runtime.stage_candidate_residuals_for_rows(active, evaluated)
 
 

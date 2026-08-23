@@ -277,6 +277,178 @@ def test_recalled_identity_and_relation_retain_b_without_inventing_energy_fact()
     assert retained.relation_target_slots.tolist() == [[b_slot]]
 
 
+def test_candidate_target_persistence_is_identity_only_and_survives_refresh() -> None:
+    alive, entity_ids, subject_ids = _world()
+    owner = SubjectVMEntityRelationWorkingSetOwner(
+        entity_capacity=3,
+        relation_capacity=1,
+        retention_ticks=3,
+        row_capacity=4,
+    )
+    rows = np.asarray([0], dtype=np.int32)
+    owner.initialize_rows(rows, entity_ids[:1], subject_ids[:1])
+    owner.refresh_observations(
+        rows=rows,
+        owner_entity_ids=entity_ids[:1],
+        owner_subject_ids=subject_ids[:1],
+        owner_energy_ratio=np.asarray([0.4], dtype=np.float32),
+        observed_entity_ids=np.zeros((1, 2), dtype=np.uint64),
+        observed_energy_ratio=np.zeros((1, 2), dtype=np.float32),
+        observed_mask=np.zeros((1, 2), dtype=bool),
+        alive=alive,
+        world_entity_ids=entity_ids,
+        world_subject_ids=subject_ids,
+        tick=4,
+    )
+
+    owner.record_candidate_references(
+        rows=rows,
+        target_entity_ids=np.asarray([301], dtype=np.uint64),
+        target_subject_ids=np.asarray([1301], dtype=np.uint64),
+        present=np.asarray([True], dtype=bool),
+        alive=alive,
+        world_entity_ids=entity_ids,
+        world_subject_ids=subject_ids,
+        tick=5,
+    )
+    view = owner.view(rows, tick=5).normalized()
+    target_slot = int(np.flatnonzero(view.entity_ids[0] == np.uint64(301))[0])
+    assert not bool(view.entity_observed[0, target_slot])
+    assert not bool(view.entity_fact_present[0, target_slot])
+    assert view.entity_energy_ratio[0, target_slot] == 0.0
+    assert owner.accounting.candidate_reference_writes == 1
+
+    # A normal next-tick observation refresh keeps the candidate address but
+    # does not promote it to a current observation or fabricate an energy fact.
+    refreshed = owner.refresh_observations(
+        rows=rows,
+        owner_entity_ids=entity_ids[:1],
+        owner_subject_ids=subject_ids[:1],
+        owner_energy_ratio=np.asarray([0.4], dtype=np.float32),
+        observed_entity_ids=np.asarray([[201]], dtype=np.uint64),
+        observed_energy_ratio=np.asarray([[0.25]], dtype=np.float32),
+        observed_mask=np.asarray([[True]], dtype=bool),
+        alive=alive,
+        world_entity_ids=entity_ids,
+        world_subject_ids=subject_ids,
+        tick=6,
+    ).normalized()
+    retained_slot = int(np.flatnonzero(refreshed.entity_ids[0] == np.uint64(301))[0])
+    assert retained_slot == target_slot
+    assert not bool(refreshed.entity_observed[0, retained_slot])
+    assert not bool(refreshed.entity_fact_present[0, retained_slot])
+    assert refreshed.entity_energy_ratio[0, retained_slot] == 0.0
+
+
+def test_candidate_target_lifecycle_fail_closed_and_eviction_clears_links() -> None:
+    alive, entity_ids, subject_ids = _world()
+    rows = np.asarray([0], dtype=np.int32)
+
+    def initialized(*, entity_capacity: int = 3) -> SubjectVMEntityRelationWorkingSetOwner:
+        result = SubjectVMEntityRelationWorkingSetOwner(
+            entity_capacity=entity_capacity,
+            relation_capacity=1,
+            retention_ticks=3,
+            row_capacity=4,
+        )
+        result.initialize_rows(rows, entity_ids[:1], subject_ids[:1])
+        result.refresh_observations(
+            rows=rows,
+            owner_entity_ids=entity_ids[:1],
+            owner_subject_ids=subject_ids[:1],
+            owner_energy_ratio=np.asarray([0.4], dtype=np.float32),
+            observed_entity_ids=np.zeros((1, 2), dtype=np.uint64),
+            observed_energy_ratio=np.zeros((1, 2), dtype=np.float32),
+            observed_mask=np.zeros((1, 2), dtype=bool),
+            alive=alive,
+            world_entity_ids=entity_ids,
+            world_subject_ids=subject_ids,
+            tick=4,
+        )
+        return result
+
+    # Dead, unknown and remapped identities are dropped and never rebound.
+    owner = initialized()
+    for target_id, target_subject, world_alive, world_subjects in (
+        (301, 1301, np.asarray([True, True, False, False], dtype=bool), subject_ids),
+        (999, 1999, alive, subject_ids),
+        (201, 1201, alive, np.asarray([1101, 9999, 1301, 0], dtype=np.uint64)),
+    ):
+        owner.record_candidate_references(
+            rows=rows,
+            target_entity_ids=np.asarray([target_id], dtype=np.uint64),
+            target_subject_ids=np.asarray([target_subject], dtype=np.uint64),
+            present=np.asarray([True], dtype=bool),
+            alive=world_alive,
+            world_entity_ids=entity_ids,
+            world_subject_ids=world_subjects,
+            tick=5,
+        )
+    assert owner.view(rows, tick=5).entity_ids.tolist() == [[101, 0, 0]]
+    assert owner.accounting.candidate_reference_drops == 3
+
+    # A self-target is valid input but is not an external addressable slot.
+    owner.record_candidate_references(
+        rows=rows,
+        target_entity_ids=np.asarray([101], dtype=np.uint64),
+        target_subject_ids=np.asarray([1101], dtype=np.uint64),
+        present=np.asarray([True], dtype=bool),
+        alive=alive,
+        world_entity_ids=entity_ids,
+        world_subject_ids=subject_ids,
+        tick=5,
+    )
+    assert owner.view(rows, tick=5).entity_ids.tolist() == [[101, 0, 0]]
+
+    # With one external slot, replacing a linked recalled target must clear the
+    # relation rather than leave an endpoint pointing at the evicted slot.
+    owner = initialized(entity_capacity=2)
+    owner.record_entity_references(
+        rows=rows,
+        entity_ids=np.asarray([201], dtype=np.uint64),
+        subject_ids=np.asarray([1201], dtype=np.uint64),
+        present=np.asarray([True], dtype=bool),
+        alive=alive,
+        world_entity_ids=entity_ids,
+        world_subject_ids=subject_ids,
+        tick=5,
+    )
+    owner.record_relation_references(
+        rows=rows,
+        event_ids=np.asarray([9002], dtype=np.uint64),
+        event_ticks=np.asarray([5], dtype=np.int64),
+        source_entity_ids=np.asarray([101], dtype=np.uint64),
+        target_entity_ids=np.asarray([201], dtype=np.uint64),
+        present=np.asarray([True], dtype=bool),
+        tick=5,
+    )
+    owner.record_candidate_references(
+        rows=rows,
+        target_entity_ids=np.asarray([301], dtype=np.uint64),
+        target_subject_ids=np.asarray([1301], dtype=np.uint64),
+        present=np.asarray([True], dtype=bool),
+        alive=alive,
+        world_entity_ids=entity_ids,
+        world_subject_ids=subject_ids,
+        tick=6,
+    )
+    view = owner.view(rows, tick=6).normalized()
+    assert view.entity_ids.tolist() == [[101, 301]]
+    assert not np.any(view.relation_event_ids)
+
+    with pytest.raises(ValueError, match="owner is stale"):
+        owner.record_candidate_references(
+            rows=rows,
+            target_entity_ids=np.asarray([301], dtype=np.uint64),
+            target_subject_ids=np.asarray([1301], dtype=np.uint64),
+            present=np.asarray([True], dtype=bool),
+            alive=np.asarray([False, True, True, False], dtype=bool),
+            world_entity_ids=entity_ids,
+            world_subject_ids=subject_ids,
+            tick=7,
+        )
+
+
 def test_global_config_allows_bounded_recall_headroom_and_rejects_shortfall() -> None:
     base = load_config("configs/mvp_small.json")
     cfg = replace(

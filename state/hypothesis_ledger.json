@@ -2285,10 +2285,11 @@
       "id": "HYP-SUBNNR0-A-EXPOSURE",
       "class": "A_signal_exposure_insufficient",
       "status": "NEUTRAL_PARTNER_FACT_INGRESS_COMPONENT_CLOSED_OTHER_EXPOSURE_GAPS_OPEN",
-      "statement": "R2 closes the bounded neutral ingress of current masked partner identity/energy and provenance-resolved identity/relation references into the unified graph. Automatic selected-ThoughtEvent/relation ingestion, complete candidate facts and residual/result exposure remain open; no semantic adapter or value label is admitted.",
+      "statement": "R2 closes the bounded neutral ingress of current masked partner identity/energy and provenance-resolved identity/relation references into the unified graph. v0.225/v0.227 close selected explicit provenance ingestion, and v0.228 retains graph-emitted candidate target identity across activation refresh without writing current facts; complete candidate result/residual exposure and semantic comparison remain open, with no adapter or value label admitted.",
       "evidence_ids": [
         "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
-        "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT"
+        "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
+        "EVID-SUBJECT-NN-CANDIDATE-RESULT-NEUTRAL-PERSISTENCE"
           ],
       "next_experiment_ids": []
         },
@@ -2296,13 +2297,14 @@
       "id": "HYP-SUBNNR0-B-OWNER",
       "class": "B_owner_missing",
           "status": "MINIMAL_TRANSPORT_PREMASK_EXCHANGE_CONTROL_SUPPORTED_GENERAL_OPERATOR_OPEN",
-          "statement": "R1 closes the graph-order-preserving operation/fixed-budget route and R2 closes the bounded neutral entity/relation reference owner and ingress. v0.223.0 closes the minimum candidate-compatible world transport carrying stable target identity, bounded arguments and provenance through ordinary settlement with stale/dead/lifecycle fail-closed behavior. v0.224.0 adds only a default-off factual pre-mask residual route and signed SHARE energy/raw-resource control with ordinary capacity arbitration; it is retained as fallback/control. Automatic recall-to-working-set ingestion, generic operation routing beyond Shared Recall, candidate comparison, persistent Goal/residual ownership and request/contest/transfer semantics remain open generic owner gaps rather than evidence for a semantic solver network.",
+      "statement": "R1 closes the graph-order-preserving operation/fixed-budget route and R2 closes the bounded neutral entity/relation reference owner and ingress. v0.223.0 closes the minimum candidate-compatible world transport carrying stable target identity, bounded arguments and provenance through ordinary settlement with stale/dead/lifecycle fail-closed behavior. v0.224.0 adds only a default-off factual pre-mask residual route and signed SHARE energy/raw-resource control with ordinary capacity arbitration; v0.228.0 reuses the R2 owner to retain graph candidate target identity without current-fact fabrication. These remain fallback/control seams. Automatic recall-to-working-set ingestion, generic operation routing beyond Shared Recall, candidate comparison, persistent Goal/residual ownership and request/contest/transfer semantics remain open generic owner gaps rather than evidence for a semantic solver network.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
-            "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
-            "EVID-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
-            "EVID-SUBJECT-NN-WORLD-INTENT-PREMASK-EXCHANGE"
+        "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
+        "EVID-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
+        "EVID-SUBJECT-NN-WORLD-INTENT-PREMASK-EXCHANGE",
+        "EVID-SUBJECT-NN-CANDIDATE-RESULT-NEUTRAL-PERSISTENCE"
           ],
         "next_experiment_ids": []
         },
@@ -2762,6 +2764,26 @@
         "EVID-SUBJECT-NN-R4-RELATION-PROVENANCE-COMPONENT"
       ],
       "note": "Default-off lifecycle/provenance route only. It consumes explicit relation endpoints as identity sidecars but does not infer relation endpoints or semantics, set current fact/energy, rank candidates, or produce X/Y→A→B. Existing narrow R3/E2/E3/E4/E5/R5 and v0.224 paths remain fallback/control."
+    },
+    {
+      "id": "MECH-SUBJECT-NN-CANDIDATE-RESULT-NEUTRAL-PERSISTENCE",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF",
+      "mechanism_kind": "route",
+      "statement": "Reuse the existing R2 bounded entity working-set owner to retain graph-emitted candidate target identity across activation refresh while leaving candidate residual on the ordinary one-shot Objective-Fact ingress; no selection, ranking or semantic relation is added.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-WORLD-INTENT-OWNER-AUDIT",
+        "EVID-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
+        "EVID-SUBJECT-NN-WORLD-INTENT-PREMASK-EXCHANGE",
+        "EVID-SUBJECT-NN-WORLD-INTENT-ACTIVE-ROW-PROVENANCE",
+        "EVID-SUBJECT-NN-R4-RELATION-PROVENANCE-COMPONENT",
+        "EVID-SUBJECT-NN-R5-STAGE-B-FORMAL"
+      ],
+      "existing_mechanisms_inadequate_reason": "World intent transport preserves a candidate target through ordinary intent/settlement, and R4 preserves selected explicit relation provenance, but no existing activation-boundary owner retains a graph candidate target as a stable address for the next Subject Graph working-set view while keeping one-shot residual transport aligned. A generic bounded route is therefore required; it must not be replaced with X/Y-specific solver wiring.",
+      "next_experiment_id": "SUBJECT-NN-WORLD-INTENT",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-CANDIDATE-RESULT-NEUTRAL-PERSISTENCE"
+      ],
+      "note": "Default-off identity-only route. Live entity/subject validation, self-target exclusion, stale/dead/remapped/owner-stale fail-closed and existing age eviction/relation cleanup are mandatory. Retained identity never sets observed/current fact/energy; residual is not Goal, value or candidate comparison. Existing narrow R3/E2/E3/E4/E5/R5 and v0.224 routes remain fallback/control."
     }
   ],
   "mechanism_admission_rule": {

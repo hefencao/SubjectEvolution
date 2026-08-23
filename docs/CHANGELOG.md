@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.228.0 — neutral candidate-result identity persistence
+
+- graph-emitted candidate targets now reuse the existing bounded entity working set as an identity-only retained reference across activations; live entity/subject validation, self-target exclusion, stale/dead/remap fail-closed and existing age eviction/relation cleanup are preserved.
+- retained candidate targets never set `observed`, `fact_present` or energy; candidate residual/result still uses the existing one-shot Objective-Fact ingress, with ordinary policy mask, sampling, arbitration and settlement unchanged.
+- focused working-set tests cover persistence across refresh, neutral fact invariants, dead/unknown/remapped identities, self references, capacity eviction and linked-relation cleanup. This remains a default-off route component; R3/E2/E3/E4/E5/R5 and v0.224 SHARE/pre-mask implementations remain fallback/control, with no Goal, candidate comparison, solver, value or natural `X/Y→A→B` claim.
+
 ## v0.227.0 — R4 selected relation provenance consumer
 
 - selected ObjectiveEvent source/target/event plus endpoint-subject provenance is retained in a bounded ThoughtEvent relation sidecar and resolved only through exact `(row,event_id)` lookup.

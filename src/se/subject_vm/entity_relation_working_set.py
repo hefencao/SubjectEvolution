@@ -44,6 +44,8 @@ class SubjectVMEntityRelationWorkingSetAccounting:
     relation_writes: int = 0
     relation_evictions: int = 0
     relation_drops: int = 0
+    candidate_reference_writes: int = 0
+    candidate_reference_drops: int = 0
     resolved_entity_operations: int = 0
     ambiguous_entity_operations: int = 0
     resolved_relation_operations: int = 0
@@ -669,6 +671,83 @@ class SubjectVMEntityRelationWorkingSetOwner:
                 self.entity_energy_ratio[row, slot] = np.float32(0.0)
                 self.accounting.inserted_references += 1
             self.entity_last_seen_tick[row, slot] = np.int64(now)
+
+    def record_candidate_references(
+        self,
+        *,
+        rows: np.ndarray,
+        target_entity_ids: np.ndarray,
+        target_subject_ids: np.ndarray,
+        present: np.ndarray,
+        alive: np.ndarray,
+        world_entity_ids: np.ndarray,
+        world_subject_ids: np.ndarray,
+        tick: int,
+    ) -> None:
+        """Retain graph-produced candidate targets as neutral references.
+
+        Candidate target identity is a structural sidecar, not a winner or a
+        relation label.  The candidate residual itself remains on the normal
+        objective-feedback ingress; this route only lets a later activation
+        address the same live target through the existing bounded entity
+        working set.  Invalid/dead/remapped targets are dropped by the caller
+        contract rather than rebound to the owner row.
+        """
+
+        normalized = self._rows(rows)
+        targets = np.asarray(target_entity_ids, dtype=np.uint64)
+        subjects = np.asarray(target_subject_ids, dtype=np.uint64)
+        mask = np.asarray(present, dtype=bool)
+        expected = (normalized.size,)
+        if targets.shape != expected or subjects.shape != expected or mask.shape != expected:
+            raise ValueError("working-set candidate references must align")
+        if np.any(mask & ((targets == 0) | (subjects == 0))):
+            raise ValueError("working-set candidate reference requires stable identities")
+        if np.any(~mask & ((targets != 0) | (subjects != 0))):
+            raise ValueError("masked working-set candidate reference must be empty")
+        now = int(tick)
+        if now < 0:
+            raise ValueError("working-set candidate reference tick must be non-negative")
+        live = self._live_identity_map(alive, world_entity_ids, world_subject_ids)
+        for index, row in enumerate(normalized.tolist()):
+            if not self.occupied[row]:
+                raise ValueError("working-set candidate reference requires initialized owner row")
+            owner_id = int(self.owner_entity_id[row])
+            owner_subject = int(self.owner_subject_id[row])
+            if live.get(owner_id) != owner_subject:
+                raise ValueError("working-set candidate owner is stale")
+            if not bool(mask[index]):
+                continue
+            target_id = int(targets[index])
+            target_subject = int(subjects[index])
+            if target_id == owner_id:
+                # A self-reference adds no addressable information and must not
+                # consume an external working-set slot.
+                continue
+            if live.get(target_id) != target_subject:
+                self.accounting.candidate_reference_drops += 1
+                continue
+            existing = np.flatnonzero(self.entity_id[row] == np.uint64(target_id))
+            if existing.size:
+                slot = int(existing[0])
+            else:
+                empty = np.flatnonzero(self.entity_id[row, 1:] == 0) + 1
+                if empty.size:
+                    slot = int(empty[0])
+                else:
+                    external = np.arange(1, self.entity_capacity, dtype=np.int32)
+                    ages = self.entity_last_seen_tick[row, external]
+                    slot = int(external[int(np.argmin(ages))])
+                    self._clear_entity_slot(row, slot)
+                    self.accounting.evicted_references += 1
+                self.entity_id[row, slot] = np.uint64(target_id)
+                self.subject_id[row, slot] = np.uint64(target_subject)
+                self.entity_observed[row, slot] = False
+                self.entity_fact_present[row, slot] = False
+                self.entity_energy_ratio[row, slot] = np.float32(0.0)
+                self.accounting.inserted_references += 1
+            self.entity_last_seen_tick[row, slot] = np.int64(now)
+            self.accounting.candidate_reference_writes += 1
 
     def record_relation_references(
         self,

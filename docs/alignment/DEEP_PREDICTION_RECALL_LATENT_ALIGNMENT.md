@@ -114,9 +114,11 @@ candidate currently infeasible
 
 `SUBJECT-NN-WORLD-INTENT` v0.223.0 只把 graph candidate 的 stable target、bounded
 argument values 与 cognition provenance 作为中性 sidecar 送入 ordinary world
-intent/settlement；它不把 residual 变成 value，也不提供 request/contest/transfer
-operator、candidate ranking 或 Goal owner。stale/dead target 与 active-row drift
-必须 fail closed，已有 R3/R5 窄 route 继续只是 default-off control。
+intent/settlement；v0.228.0 复用 R2 bounded entity owner 把 candidate target 作为
+identity-only address 保留到下一 activation，但不提升为 current fact。它不把 residual
+变成 value，也不提供 request/contest/transfer operator、candidate ranking 或 Goal owner。
+stale/dead target 与 active-row drift 必须 fail closed，已有 R3/R5 窄 route 继续只是
+default-off control。
 
 ## 7. cognitive depth 与 world tick 已分离，但 ordered operation loop 尚未解决
 
@@ -147,7 +149,7 @@ latent Goal / unresolved constraint
 
 1. 明确 Goal 与 feasibility/prediction residual 必须并存；
 2. 建立 graph-emission-order-preserving cognition operation carrier，不用 stop/priority sidecar（R1 已支持）；
-3. 让 current/provenance-resolved entity 与 relation references 进入 bounded working set（R2 与 v0.225 selected identity-only ingestion 已支持；v0.227 又支持 explicit relation sidecar 的 selected consumer，但 relation inference/operator 仍缺）；
+3. 让 current/provenance-resolved entity 与 relation references 进入 bounded working set（R2 与 v0.225 selected identity-only ingestion 已支持；v0.227 又支持 explicit relation sidecar 的 selected consumer；v0.228 复用同一 owner 保留 graph candidate target address，但 relation inference/operator 仍缺）；
 4. 让 prediction 在 feasibility mask 前评估 `Action + target + bounded arguments` 并回传 residual（R3 待准入）；
 5. 完整深链成立后，再检查 delayed/process credit 能否把它压缩为浅映射；
 6. 只有 concrete owner gap 通过 governance gate 后才准入对应 runtime slice；Desire 继续 parked。
@@ -188,8 +190,8 @@ PRED-QE0 因此只准入 default-off ephemeral `graph token -> Shared Recall Req
 
 ## 13. SUBJECT-NN-R0：从单 query recursion 转为实体寻址求解链
 
-QE0/MS0/IT0 证明了 request carrier、bounded microstep 与 ordered ThoughtEvent identity 的局部机制；R1/R2 又分别补上 fixed-budget ordered operation 与 bounded neutral entity/relation reference。v0.225 已提供 exact selected-event identity-only ingestion，v0.227 又提供 explicit relation sidecar 的 selected consumer，但 current production loop 仍每步只读一个 selected event，没有 relation inference 或通用 parameterized candidate solver。v0.224 的 default-off pre-mask residual/resource exchange 只是普通事实回流与 world control，不是 deep recall 或 Goal owner。`X/Y reproduction -> energy residual -> A -> B` 说明，deep recall 的目标不是简单增加同一 query 的次数，而是让每次 recall/prediction result 改写下一 operation 的结构引用，同时保留原 Goal。
+QE0/MS0/IT0 证明了 request carrier、bounded microstep 与 ordered ThoughtEvent identity 的局部机制；R1/R2 又分别补上 fixed-budget ordered operation 与 bounded neutral entity/relation reference。v0.225 已提供 exact selected-event identity-only ingestion，v0.227 又提供 explicit relation sidecar 的 selected consumer，v0.228 再保留 graph candidate target address，但 current production loop 仍每步只读一个 selected event，没有 relation inference 或通用 parameterized candidate solver。v0.224 的 default-off pre-mask residual/resource exchange 只是普通事实回流与 world control，不是 deep recall 或 Goal owner。`X/Y reproduction -> energy residual -> A -> B` 说明，deep recall 的目标不是简单增加同一 query 的次数，而是让每次 recall/prediction result 改写下一 operation 的结构引用，同时保留原 Goal。
 
 当前最小顺序是：R1 ordered operation carrier（已支持）→ R2 bounded entity/relation references（组件已支持）→ R3 pre-mask candidate/residual prediction → R4 multi-evidence working-set update → R5 trajectory-depth compression。详细字段与切片 claim boundary 由 `docs/迭代/v0.201_实体神经认知架构恢复.md` 负责。
 
-其中第一项已由 R1 以 default-off component 关闭：每 activation 一条 operation，successive activation 以 checked ordinal 排序；全 active-row fixed budget 不由 operation silence 截断；Shared Recall 只在 consumer boundary 适配 request。R4 的 v0.225/v0.227 组件已能保留 selected event 的显式 entity/relation provenance，但不提供 relation meaning 或 candidate consumer。后四项仍开放。尤其“R1 会继续 activation”不等于 Goal/residual 已并存，也不等于同一 selected event 足以完成 A transfer 与 A—B relation 的求解。
+其中第一项已由 R1 以 default-off component 关闭：每 activation 一条 operation，successive activation 以 checked ordinal 排序；全 active-row fixed budget 不由 operation silence 截断；Shared Recall 只在 consumer boundary 适配 request。R4 的 v0.225/v0.227 组件已能保留 selected event 的显式 entity/relation provenance，v0.228 又能保留 graph candidate target address，但不提供 relation meaning、candidate comparison 或通用 candidate consumer。后四项仍开放。尤其“R1 会继续 activation”不等于 Goal/residual 已并存，也不等于同一 selected event 或 retained target 足以完成 A transfer 与 A—B relation 的求解。

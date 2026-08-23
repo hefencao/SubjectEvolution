@@ -1981,6 +1981,18 @@
       "next_experiment_ids": [
         "SUBJECT-NN-WORLD-INTENT"
       ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-CANDIDATE-RESULT-NEUTRAL-PERSISTENCE",
+      "status": "P0_COMPONENT_SUPPORTED_DEFAULT_OFF",
+      "decision": "Accept v0.228.0 as a bounded default-off candidate-result identity-persistence route. Graph-emitted candidate targets are validated against the live entity→subject map and retained through the existing R2 entity working set; self targets do not consume external slots, stale/dead/remapped/foreign/owner-stale identities fail closed, and age eviction clears linked relations. Retained targets never set observed/current fact/energy, while candidate residual remains one-shot Objective-Fact ingress and ordinary policy mask/sampling/arbitration/settlement remain authoritative. This does not add relation meaning, candidate comparison/ranking/priority, persistent Goal/residual ownership, request/contest/transfer/reproduction operators, natural X/Y→A→B, solver, value, planning or topology. Preserve R3/E2/E3/E4/E5/R5 and v0.224 narrow implementations as default-off fallback/control.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-CANDIDATE-RESULT-NEUTRAL-PERSISTENCE"
+      ],
+      "source_doc": "docs/迭代/v0.228_candidate_result_neutral_persistence治理.md",
+      "next_experiment_ids": [
+        "SUBJECT-NN-WORLD-INTENT"
+      ]
     }
   ]
 }

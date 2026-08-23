@@ -1086,6 +1086,34 @@ class SubjectVMRuntime:
             tick=tick,
         )
 
+    def record_candidate_references(
+        self,
+        *,
+        rows: np.ndarray,
+        target_entity_ids: np.ndarray,
+        target_subject_ids: np.ndarray,
+        present: np.ndarray,
+        alive: np.ndarray,
+        world_entity_ids: np.ndarray,
+        world_subject_ids: np.ndarray,
+        tick: int,
+    ) -> None:
+        """Retain graph candidate targets without selecting or ranking them."""
+
+        owner = self.entity_relation_working_set_owner
+        if owner is None:
+            raise RuntimeError("subject_vm entity/relation working set is not enabled")
+        owner.record_candidate_references(
+            rows=rows,
+            target_entity_ids=target_entity_ids,
+            target_subject_ids=target_subject_ids,
+            present=present,
+            alive=alive,
+            world_entity_ids=world_entity_ids,
+            world_subject_ids=world_subject_ids,
+            tick=tick,
+        )
+
     @property
     def trace_enabled(self) -> bool:
         return self.cfg.trace_enabled
