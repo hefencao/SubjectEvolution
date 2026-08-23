@@ -2205,6 +2205,17 @@
       ],
       "source_doc": "docs/迭代/v0.240_实体X_Y_A_B中性轨迹实验治理.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-XYAB-NATURAL-TRAJECTORY-CLOSEOUT",
+      "status": "COMPLETE_RECORDING_ONLY_COARSE_EXPOSURE",
+      "decision": "关闭 SUBJECT-NN-XYAB-NATURAL-TRAJECTORY 的当前 recording-only 实验：冻结合同的 16 个 source 均完成 512 ticks，原始 formal bundle 与 v0.241 compatibility/replay 均通过独立 checksum/参数复核，独立 analyzer 重算得到 23 条 folded different-target transition（5/16 seeds）、3 条 negative-residual context、ordinary failure→different target=0、6 条 unjoinable、residual unavailable 1,428 且全部 lifecycle-marked absent、relation bridge=0、invalid relation=0、proposer/residual identity ambiguity=0。按用户确认的最低条件，非零 target-address variation 足以完成粗粒度 X/Y→A→B 类现象观察；本 closeout 不把它提升为完整/语义 X/Y→A→B、Goal、relation inference、failure recovery、comparison、solver、value、selection 或深链压缩资格。不得以 closeout 结果调 graph/capacity/ports/horizon/policy/learning；保留所有窄实现、旧 panel 与 replay 作为 fallback/control/对照，后续若推进只审查可复用 owner，不新增 X/Y/A/B 专用 operator。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-XYAB-NATURAL-TRAJECTORY-OBSERVER",
+        "EVID-SUBJECT-NN-XYAB-COARSE-EXPOSURE-REPLAY"
+      ],
+      "source_doc": "docs/迭代/v0.240_实体X_Y_A_B中性轨迹实验治理.md",
+      "next_experiment_ids": []
     }
   ]
 }

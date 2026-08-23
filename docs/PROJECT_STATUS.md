@@ -3,7 +3,7 @@
 当前状态的机器入口是 `state/governance_manifest.json` 及 capability / experiment / hypothesis / decision / evidence 五个 registry；本页只保留当前能力边界、活动任务与下一合法动作。冻结数字与历史叙事只查 `docs/results/`，长期规则只查 manifest 指向的 `docs/alignment/` owner。
 ## 1. 当前活动任务
 - active experiment：`SUBJECT-NN-XYAB-NATURAL-TRAJECTORY`。
-- machine status：`RECORDING_ONLY_PANEL_EXECUTED_NO_QUALIFICATION`。
+- machine status：`COMPLETE_RECORDING_ONLY_COARSE_EXPOSURE`（粗粒度现象已完成收口；语义能力仍未资格化）。
 - **stage-b 已关闭**：canonical target（sha256 `2dcd2901…`）下 formal 面板 G6 于 fresh seeds `77201..77204` **4/4 全门支持**，runner 与独立 raw-only assessor 一致：
   - 深链 fixture：G1 学习发生；G2 probe ordinal 1 < 基线；G3 reversal 切换可行候选执行；G4 置换保持；G5-credit 方向成立；
   - G5M recall fixture：intact/credit-cut 48/48 完成，memory-cut 0/48——完成严格依赖 arena 内证据。

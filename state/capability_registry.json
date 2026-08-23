@@ -868,7 +868,7 @@
     },
     {
       "id": "CAP-SUBJECT-NN-XYAB-COARSE-TARGET-ADDRESS-EXPOSURE",
-      "status": "DEVELOPMENT_SUPPORTED_RECORDING_ONLY_COARSE_EXPOSURE",
+      "status": "COMPLETE_RECORDING_ONLY_COARSE_EXPOSURE",
       "owner": "Study-local neutral target-address observer over the existing candidate/residual/ordinary owners; no SubjectVM/world semantic owner or selector",
       "evidence_ids": [
         "EVID-SUBJECT-NN-XYAB-COARSE-EXPOSURE-REPLAY"
