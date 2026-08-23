@@ -236,3 +236,11 @@ eviction/overflow 合同，再重新评估 Goal/residual/evidence 并存。低�
 可以持续产生；`requested=false`、budget exhaustion 或 world boundary 不能被解释为
 Goal 完成。自然 X/Y 实验与报告在治理完成前继续 HOLD，不新增 GoalNetwork、priority、
 selector、semantic stop、第二 memory 或专用 operator。
+
+v0.245 已完成该顺序中的 bounded carrier 治理：采用 request/carry multi-exclusion
+history，而非新增 visited memory。history 按 entity/subject 保持 exact event identity，
+只作为 strict-prior recall 的中性过滤；carry serial、expiry/eviction/drop、row drift、
+death/remap、same-tick 与 checkpoint/clone 均有 fail-closed 合同，legacy single
+exclusion 与 disabled route 不变。该实现不把持续 request 归零、预算耗尽或 world boundary
+解释为 Goal stop，也不提供 Goal/residual usefulness、candidate comparison、A/B solver 或
+failure recovery；自然 X/Y 报告继续搁置。

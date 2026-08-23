@@ -271,3 +271,15 @@ current fact → evidence[0..K-1] → next operation
 identity/remap/expiry/eviction/overflow 与 legacy schema-equivalence；不引入第二 memory、
 Goal/priority/selector/semantic stop 或 X/Y 专用 solver。低成本 request 可持续产生，
 emission order 仍只是因果顺序。治理完成前，自然 X/Y 实验与报告保持 HOLD。
+
+## 15. v0.245：request/carry bounded evidence lifecycle 已落地
+
+本轮选择方案 A，而不是把 `SubjectVMRecallVisitedSet` 升级成第二个 runtime owner。新增
+default-off `bounded-evidence-lifecycle-next-activation-recall-carry-v1`，在已有
+`request/carry` ABI 上携带按 entity/subject 映射的 exact event-id history、`source_tick`
+与 `carry_serial`；R4/ordered continuation 传递同一 activation 的全部 selected IDs。
+history 只参与 arena 的中性过滤，选择、排序、emission order 与 ordinary policy/world
+owner 不变。容量、eviction、expiry/drop、tick-gap、remap/death、checkpoint/clone 与
+cost 均由 lifecycle accounting 记录并在不确定时 fail-closed；legacy single-exclusion、
+`K=0`、disabled schema 与旧 snapshot 保持等价。该实现只关闭 evidence carrier/lifecycle
+子问题，不提升 Goal、solver、failure recovery 或 X/Y 报告资格。

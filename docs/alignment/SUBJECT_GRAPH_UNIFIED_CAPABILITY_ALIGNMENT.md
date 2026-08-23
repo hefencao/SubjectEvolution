@@ -344,3 +344,17 @@ stable identity、row drift、death/remap、expiry、eviction、overflow、check
 cost 与 legacy schema-equivalence；不得新增第二 memory、Goal/priority/selector/stop、
 X/Y operator 或把 request 归零解释为完成。治理完成前自然 X/Y 实验与报告继续 HOLD，
 既有窄实现和 recording-only 面板只作 fallback/control/对照。
+
+## 14. v0.245：bounded recall evidence lifecycle 治理落地
+
+本轮选择方案 A，在既有 request/carry 边界实现
+`bounded-evidence-lifecycle-next-activation-recall-carry-v1`，不把
+`SubjectVMRecallVisitedSet` 升级为第二 runtime owner。carry 按 stable entity/subject
+映射复原 row，保存 bounded oldest-to-newest exact event-id history、source tick 与
+serial；同一 activation 的全部 selected R4 evidence 可进入下一 operation 的 recall
+filter。arena 仍拥有 strict-prior selection，graph emission order 仍只是因果顺序，
+history 不进入 neural value/priority/selector。capacity eviction、expiry/drop、owner
+remap/death、same-tick/future、tick gap、checkpoint/clone 与 cost 均 runtime-owned，
+不确定时 fail-closed；legacy single-exclusion、`K=0`、disabled route/旧 snapshot 保持
+等价。该治理只关闭 carrier/lifecycle 缺口，不提升 Goal、comparison、solver、failure
+recovery、value 或自然 X/Y 报告资格。

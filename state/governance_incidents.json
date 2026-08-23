@@ -100,14 +100,14 @@
     },
     {
       "id": "INC-PRED-IT0-TA01-OBSERVER-PIN",
-      "status": "RESOLVED_BY_VERSIONED_OBSERVER_REPREREG",
-      "summary": "PRED-IT0 post-freeze FULL exposed TA-01 historical source pin on thought_event_causal_ancestry.py. Historical target was preserved; observer v1 restored byte-exact; enhanced current resolver moved to v2; 722xx final authority superseded.",
+      "status": "RECURRED_AUTOMATED_HISTORICAL_PIN_CHECK",
+      "summary": "Historical source-pin compatibility recurred when v0.245 shared runtime evolution made PRED-OA0 live rerun verification fail. Historical targets remain byte-exact and the current G015 check now verifies their source set in reachable Git history; live rerun eligibility still fails closed until a new source-compatible target is separately frozen.",
       "error_class": "historical-source-pin-compatibility",
-      "occurrences_at_least": 1,
+      "occurrences_at_least": 2,
       "automation": {
-        "status": "NOT_YET_REQUIRED",
-        "check_ids": [],
-        "note": "First recorded occurrence. Existing historical target integrity correctly stopped FULL; versioned observer correction preserves the frozen target. Reassess automation if this class recurs."
+        "status": "IMPLEMENTED",
+        "check_ids": ["G015"],
+        "note": "G015 verifies every target with a source_identity against a byte-exact target/source commit in reachable history. Study-specific verify_target remains the separate live-rerun guard and is not weakened."
       }
     },
     {

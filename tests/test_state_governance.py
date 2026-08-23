@@ -186,7 +186,7 @@ def test_active_normative_authority_is_chinese_first() -> None:
 def test_governance_check_passes_on_repository_authority() -> None:
     report = governance_check(ROOT)
     assert report["status"] == "ok", report["errors"]
-    assert set(report["checks"]) == {f"G{index:03d}" for index in range(1, 15)}
+    assert set(report["checks"]) == {f"G{index:03d}" for index in range(1, 16)}
 
 
 def test_replay_summary_is_concise_and_json_remains_available(

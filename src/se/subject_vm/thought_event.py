@@ -148,6 +148,21 @@ class SubjectVMThoughtEventRecallAccounting:
 
 
 @dataclass
+class SubjectVMRecallEvidenceLifecycleAccounting:
+    """Conditional accounting for the opt-in bounded request/carry owner."""
+
+    carried_rows: int = 0
+    consumed_events: int = 0
+    history_evictions: int = 0
+    history_drops: int = 0
+    expiry_drops: int = 0
+    identity_drops: int = 0
+    tick_gap_drops: int = 0
+    overflow_drops: int = 0
+    counted_cost_units: int = 0
+
+
+@dataclass
 class SubjectVMThoughtEventAccounting:
     emitted_events: int = 0
     expired_events: int = 0
@@ -943,8 +958,14 @@ class SubjectVMThoughtEventArena:
                 continue
             valid = self.event_valid[row].copy()
             valid &= self.event_tick[row] <= np.int64(latest_allowed_tick)
-            excluded_event_id = int(normalized_request.excluded_event_ids[index])
-            if excluded_event_id != 0:
+            excluded_event_ids = {int(normalized_request.excluded_event_ids[index])}
+            history = normalized_request.excluded_event_id_history
+            if history is not None and history.shape[1]:
+                excluded_event_ids.update(
+                    int(value) for value in history[index].tolist()
+                )
+            excluded_event_ids.discard(0)
+            for excluded_event_id in excluded_event_ids:
                 valid &= self.event_id[row] != np.uint64(excluded_event_id)
             if not np.any(valid):
                 continue
@@ -1661,8 +1682,14 @@ class SubjectVMThoughtEventArena:
                 event_slots.append([])
                 continue
             valid = self.event_valid[row] & (self.event_tick[row] <= np.int64(latest_allowed_tick))
-            excluded = int(normalized_request.excluded_event_ids[index])
-            if excluded:
+            excluded_event_ids = {int(normalized_request.excluded_event_ids[index])}
+            history = normalized_request.excluded_event_id_history
+            if history is not None and history.shape[1]:
+                excluded_event_ids.update(
+                    int(value) for value in history[index].tolist()
+                )
+            excluded_event_ids.discard(0)
+            for excluded in excluded_event_ids:
                 valid &= self.event_id[row] != np.uint64(excluded)
             ranked = rank_token_similarity_candidates(
                 query_token=normalized_request.query_tokens[index],

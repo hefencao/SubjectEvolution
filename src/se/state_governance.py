@@ -14,6 +14,8 @@ import re
 import subprocess
 from typing import Any, Iterable
 
+from .historical_target_provenance import verify_historical_target_source_identity
+
 
 REQUIRED_REGISTRIES = (
     "state/capability_registry.json",
@@ -32,7 +34,7 @@ CANONICAL_FAILURE_CLASSES = (
 )
 IMPLEMENTED_CHECK_IDS = {
     "G001", "G002", "G003", "G004", "G005", "G006", "G007", "G008", "G009", "G010", "G011",
-    "G012", "G013", "G014"
+    "G012", "G013", "G014", "G015"
 }
 _FORMAL_CLASSES = {"FORMAL", "FORMAL_DIAGNOSTIC"}
 _PREREG_STATUSES = {"PREREGISTERED", "FORMAL_READY", "RUNNING", "COMPLETE", "FORMAL_QUALIFIED", "FORMAL_NEGATIVE"}
@@ -505,6 +507,33 @@ def governance_check(
             errors.append(f"G014 {owner} lost Chinese normative-language authority rule")
     if not any(message.startswith("G014") for message in errors):
         checks["G014"] = "active alignment and experiment authorities carry Chinese normative text"
+
+    # G015: a later shared-runtime evolution must not erase the historical
+    # source set of a frozen target.  This check intentionally validates the
+    # target/source pair in reachable Git history; live rerun eligibility
+    # remains the study-specific verify_target contract and may fail closed.
+    historical_target_errors: list[str] = []
+    for exp_id, experiment in experiments.items():
+        target_path = experiment.get("target_path")
+        if not target_path:
+            continue
+        path = project / str(target_path)
+        if not path.is_file():
+            continue
+        try:
+            payload = _load_json(path)
+        except ValueError:
+            continue
+        identities = payload.get("source_identity")
+        if not isinstance(identities, list) or not identities:
+            continue
+        try:
+            verify_historical_target_source_identity(project=project, target=path)
+        except (OSError, RuntimeError, ValueError) as exc:
+            historical_target_errors.append(f"G015 {exp_id}: {exc}")
+    errors.extend(historical_target_errors)
+    if not historical_target_errors:
+        checks["G015"] = "frozen targets retain a byte-exact source set in reachable history"
 
     return {
         "schema": "se-state-governance-check-v1",

@@ -3295,7 +3295,7 @@
     },
     {
       "id": "MECH-SUBJECT-NN-CROSS-ACTIVATION-RECALL-EVIDENCE-LIFECYCLE",
-      "status": "P0_GOVERNANCE_ADMITTED_HYPOTHESIS_ONLY",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF",
       "mechanism_kind": "owner",
       "statement": "Within the existing ThoughtEvent arena/request/carry boundary, provide one bounded default-off evidence-lifecycle carrier that preserves exact multi-event visited/excluded identity per entity/subject across the allowed activation/tick horizon, while keeping selection, graph emission order and ordinary policy/world ownership unchanged.",
       "unexplained_observation_evidence_ids": [
@@ -3308,7 +3308,7 @@
       "evidence_ids": [
         "EVID-SUBJECT-NN-CROSS-ACTIVATION-RECALL-LIFECYCLE-AUDIT"
       ],
-      "note": "治理准入但尚未实现；先比较 bounded multi-exclusion request/carry 与 runtime-owned visited reference 两个边界，择一后再写实现合同。必须记录 source tick、stable entity/subject、exact event-id set、serial、age/expiry、overflow/eviction/drop 与成本；stale/dead/remap/row-drift/同 tick future leakage 一律 fail-closed。不得引入第二 memory、Goal/priority/selector/semantic stop 或 X/Y 专用 operator；自然 X/Y 实验与报告继续 HOLD。"
+      "note": "v0.245 选择 bounded multi-exclusion request/carry 方案并实现 default-off lifecycle：source tick、stable entity/subject、exact event-id history、serial、age/expiry、overflow/eviction/drop 与 cost 均由 runtime owner 记录；stale/dead/remap/row-drift/同 tick future leakage 一律 fail-closed。SubjectVMRecallVisitedSet 未升级为第二 memory owner。focused lifecycle/legacy-equivalence/checkpoint/clone 回归通过；不得引入 Goal/priority/selector/semantic stop 或 X/Y 专用 operator；自然 X/Y 实验与报告继续 HOLD。"
     }
   ],
   "mechanism_admission_rule": {

@@ -3233,6 +3233,42 @@
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md"
       ],
       "claim_boundary": "Governance/source audit only: natural X/Y experiments and reports remain HOLD; no new lifecycle implementation, Goal, selector, priority, second memory, semantic stop, generic operator, solver, value or trajectory-compression claim is made."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-CROSS-ACTIVATION-RECALL-LIFECYCLE-IMPLEMENTATION",
+      "experiment_id": null,
+      "class": "IMPLEMENTATION_TEST",
+      "status": "SUPPORTED_DEFAULT_OFF_FOCUSED_LEGACY_VALIDATED",
+      "summary": "v0.245 implements scheme A: a default-off bounded request/carry history preserves exact selected R4 event IDs per stable entity/subject across the next activation, with source tick/serial, strict-prior and same-tick guards, owner remap/death/tick-gap/expiry/drop fail-closed, deterministic capacity eviction and runtime-owned lifecycle cost accounting. Ordered continuation carries all selected IDs; legacy single-exclusion, K=0, disabled route and old snapshots retain their prior shapes/semantics.",
+      "artifacts": [
+        "src/se/subject_vm/config.py",
+        "src/se/subject_vm/recall_request.py",
+        "src/se/subject_vm/thought_event.py",
+        "src/se/subject_vm/runtime.py",
+        "src/se/runtime/subject_vm_activation.py",
+        "tests/test_subject_vm_recall_evidence_lifecycle.py",
+        "tests/test_subject_vm_pred_qc0_cross_tick_query_carry.py",
+        "tests/test_subject_vm_r4_multi_evidence_activation.py",
+        "tests/test_subject_vm_ordered_cognition_operation.py",
+        "tests/test_subject_vm_pred_ms0_bounded_cognitive_microstep.py",
+        "docs/迭代/v0.245_跨activation_recall证据生命周期实现.md"
+      ],
+      "result": "Focused lifecycle tests and the relevant legacy/R4/ordered/microstep/ObjectiveItem regression set pass; governance check passes, including G015 historical source-pin verification. The bounded FULL is not complete because the existing PRED-OA0 live source_identity guard fails after the shared runtime extension; no natural X/Y panel or capability report was run or resumed.",
+      "claim_boundary": "Default-off bounded carrier/lifecycle implementation evidence only; no Goal, priority, selector, second memory, semantic stop, candidate comparison, failure recovery, natural X/Y solving, value, solver, planning, trajectory compression or topology claim."
+    },
+    {
+      "id": "EVID-ENGINEERING-FROZEN-SOURCE-PIN-PRED-OA0",
+      "experiment_id": "PRED-OA0",
+      "class": "ENGINEERING_VALIDATION_BLOCKER",
+      "status": "BLOCKED_SOURCE_IDENTITY_MISMATCH",
+      "summary": "After the v0.245 shared runtime extension, PRED-OA0 verify_target() rejects the frozen target because src/se/subject_vm/runtime.py no longer matches the SHA recorded at target freeze commit 49ff7f6d. Diagnostic behavior remains numerically supported when run without target verification, but that rerun is not historical evidence and does not authorize rewriting the frozen target or report.",
+      "artifacts": [
+        "studies/d1z_subject_vm_objective_process_assessor_poa0_v1/target.json",
+        "studies/d1z_subject_vm_objective_process_assessor_poa0_v1/contract.py",
+        "src/se/subject_vm/runtime.py",
+        "docs/迭代/v0.245_跨activation_recall证据生命周期实现.md"
+      ],
+      "claim_boundary": "Engineering source-pin/reproducibility blocker only; no invalidation of the historical OA0 result, no new OA0 result, and no natural X/Y or lifecycle capability claim."
     }
   ]
 }

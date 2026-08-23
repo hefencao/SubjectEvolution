@@ -7,6 +7,7 @@ from typing import TYPE_CHECKING
 import numpy as np
 
 from .config import (
+    SUBJECT_VM_RECALL_EXCLUSION_HISTORY_MAX_CAPACITY,
     SUBJECT_VM_RECALL_REQUEST_EMISSION_GRAPH_TOKEN_SCHEMA,
     SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_OPERATION_SCHEMA,
 )
@@ -38,6 +39,10 @@ class SubjectVMThoughtEventRecallRequest:
     query_tokens: np.ndarray
     query_coordinate_mask: np.ndarray
     excluded_event_ids: np.ndarray | None = None
+    # Optional bounded history used only by the opt-in evidence-lifecycle
+    # carry.  A zero is padding; non-zero IDs are ordered oldest-to-newest.
+    # Keeping the legacy one-dimensional field preserves the old request ABI.
+    excluded_event_id_history: np.ndarray | None = None
 
     def normalized(
         self,
@@ -69,6 +74,44 @@ class SubjectVMThoughtEventRecallRequest:
         )
         if excluded.shape != (int(row_count),):
             raise ValueError("subject_vm ThoughtEvent recall excluded event ids shape mismatch")
+        if self.excluded_event_id_history is None:
+            history = np.zeros((int(row_count), 0), dtype=np.uint64)
+        else:
+            history = np.asarray(self.excluded_event_id_history, dtype=np.uint64)
+            if history.ndim != 2 or history.shape[0] != int(row_count):
+                raise ValueError(
+                    "subject_vm ThoughtEvent recall excluded event history shape mismatch"
+                )
+            if history.shape[1] > SUBJECT_VM_RECALL_EXCLUSION_HISTORY_MAX_CAPACITY:
+                raise ValueError(
+                    "subject_vm ThoughtEvent recall excluded event history exceeds bounded capacity"
+                )
+            for row_history in history.tolist():
+                seen_zero = False
+                seen: set[int] = set()
+                for raw_id in row_history:
+                    event_id = int(raw_id)
+                    if event_id == 0:
+                        seen_zero = True
+                        continue
+                    if seen_zero:
+                        raise ValueError(
+                            "subject_vm ThoughtEvent recall excluded event history has nonzero padding"
+                        )
+                    if event_id in seen:
+                        raise ValueError(
+                            "subject_vm ThoughtEvent recall excluded event history contains duplicates"
+                        )
+                    seen.add(event_id)
+        for index, event_id in enumerate(excluded.tolist()):
+            if int(event_id) and int(event_id) in {
+                int(value)
+                for value in history[index].tolist()
+                if int(value) != 0
+            }:
+                raise ValueError(
+                    "subject_vm ThoughtEvent recall legacy and history exclusions overlap"
+                )
         return SubjectVMThoughtEventRecallRequest(
             query_schema=self.query_schema,
             request_source=source,
@@ -76,6 +119,7 @@ class SubjectVMThoughtEventRecallRequest:
             query_tokens=tokens.copy(),
             query_coordinate_mask=mask.copy(),
             excluded_event_ids=excluded.copy(),
+            excluded_event_id_history=history.copy(),
         )
 
     def subset(self, positions: np.ndarray) -> "SubjectVMThoughtEventRecallRequest":
@@ -96,6 +140,7 @@ class SubjectVMThoughtEventRecallRequest:
             query_tokens=normalized.query_tokens[pos].copy(),
             query_coordinate_mask=normalized.query_coordinate_mask[pos].copy(),
             excluded_event_ids=normalized.excluded_event_ids[pos].copy(),
+            excluded_event_id_history=normalized.excluded_event_id_history[pos].copy(),
         )
 
 
@@ -356,6 +401,7 @@ class SubjectVMCognitionOperationBatch:
             query_tokens=normalized.operation_tokens.copy(),
             query_coordinate_mask=normalized.query_coordinate_mask.copy(),
             excluded_event_ids=None,
+            excluded_event_id_history=None,
         )
 
 
@@ -369,6 +415,7 @@ class SubjectVMCarriedRecallRequest:
     subject_ids: np.ndarray
     source_event_ids: np.ndarray
     request: SubjectVMThoughtEventRecallRequest
+    carry_serial: int = 0
 
     def normalized(self, *, token_width: int) -> "SubjectVMCarriedRecallRequest":
         rows = np.asarray(self.rows, dtype=np.int32)
@@ -381,6 +428,8 @@ class SubjectVMCarriedRecallRequest:
         if source_event_ids.shape != (count,):
             raise ValueError("subject_vm carried recall source event id shape mismatch")
         request = self.request.normalized(row_count=count, token_width=int(token_width))
+        if int(self.carry_serial) < 0:
+            raise ValueError("subject_vm carried recall serial must be non-negative")
         return SubjectVMCarriedRecallRequest(
             source_tick=int(self.source_tick),
             rows=rows.copy(),
@@ -388,11 +437,12 @@ class SubjectVMCarriedRecallRequest:
             subject_ids=subject_ids.copy(),
             source_event_ids=source_event_ids.copy(),
             request=request,
+            carry_serial=int(self.carry_serial),
         )
 
     def snapshot_state(self) -> dict[str, object]:
         normalized = self.normalized(token_width=int(np.asarray(self.request.query_tokens).shape[1]))
-        return {
+        payload = {
             "source_tick": int(normalized.source_tick),
             "rows": normalized.rows.tolist(),
             "entity_ids": normalized.entity_ids.astype(np.uint64).tolist(),
@@ -407,6 +457,12 @@ class SubjectVMCarriedRecallRequest:
                 "excluded_event_ids": normalized.request.excluded_event_ids.astype(np.uint64).tolist(),
             },
         }
+        history = normalized.request.excluded_event_id_history
+        if history is not None and history.shape[1]:
+            payload["request"]["excluded_event_id_history"] = history.astype(np.uint64).tolist()
+        if int(normalized.carry_serial):
+            payload["carry_serial"] = int(normalized.carry_serial)
+        return payload
 
     @classmethod
     def from_snapshot(cls, payload: dict[str, object]) -> "SubjectVMCarriedRecallRequest":
@@ -421,10 +477,18 @@ class SubjectVMCarriedRecallRequest:
             query_coordinate_mask=np.asarray(
                 request_payload.get("query_coordinate_mask", []), dtype=bool
             ),
-            excluded_event_ids=np.asarray(
-                request_payload.get("excluded_event_ids", []), dtype=np.uint64
-            ),
-        )
+                excluded_event_ids=np.asarray(
+                    request_payload.get("excluded_event_ids", []), dtype=np.uint64
+                ),
+                excluded_event_id_history=(
+                    None
+                    if "excluded_event_id_history" not in request_payload
+                    else np.asarray(
+                        request_payload.get("excluded_event_id_history", []),
+                        dtype=np.uint64,
+                    )
+                ),
+            )
         return cls(
             source_tick=int(payload.get("source_tick", -1)),
             rows=np.asarray(payload.get("rows", []), dtype=np.int32),
@@ -432,6 +496,7 @@ class SubjectVMCarriedRecallRequest:
             subject_ids=np.asarray(payload.get("subject_ids", []), dtype=np.uint64),
             source_event_ids=np.asarray(payload.get("source_event_ids", []), dtype=np.uint64),
             request=request,
+            carry_serial=int(payload.get("carry_serial", 0)),
         )
 
 def emit_graph_token_recall_request(

@@ -30,6 +30,59 @@ if TYPE_CHECKING:
     from .sim import Simulation
 
 
+def _extend_lifecycle_request_history(
+    runtime: SubjectVMRuntime,
+    request: SubjectVMThoughtEventRecallRequest,
+    *,
+    target_rows: np.ndarray,
+    selection: object | None,
+) -> SubjectVMThoughtEventRecallRequest:
+    """Carry all selected event IDs into the next bounded cognition activation."""
+
+    if not runtime.recall_evidence_lifecycle_enabled:
+        return request
+    normalized = request.normalized(
+        row_count=int(np.asarray(target_rows).size),
+        token_width=int(runtime.cfg.trace.token_width),
+    )
+    capacity = int(runtime.cfg.thought_event.recall.request_carry.exclusion_history_capacity)
+    source_history = normalized.excluded_event_id_history
+    if source_history is None or source_history.shape[1] == 0:
+        history = np.zeros((int(np.asarray(target_rows).size), capacity), dtype=np.uint64)
+    elif source_history.shape[1] == capacity:
+        history = source_history.copy()
+    else:
+        raise RuntimeError("subject_vm cognition lifecycle exclusion history width drifted")
+    if selection is not None:
+        selection_rows = np.asarray(getattr(selection, "rows"), dtype=np.int32)
+        index_by_row = {int(row): index for index, row in enumerate(selection_rows.tolist())}
+        selected_ids = getattr(selection, "multi_event_ids", None)
+        if selected_ids is None:
+            selected_ids = np.asarray(getattr(selection, "event_ids"), dtype=np.uint64)[:, None]
+        else:
+            selected_ids = np.asarray(selected_ids, dtype=np.uint64)
+        for index, row in enumerate(np.asarray(target_rows, dtype=np.int32).tolist()):
+            source_index = index_by_row.get(int(row))
+            if source_index is None:
+                continue
+            if bool(np.asarray(getattr(selection, "selected"), dtype=bool)[source_index]):
+                runtime._append_lifecycle_history(
+                    history[index : index + 1], selected_ids[source_index]
+                )
+    return SubjectVMThoughtEventRecallRequest(
+        query_schema=normalized.query_schema,
+        request_source=normalized.request_source,
+        requested=normalized.requested.copy(),
+        query_tokens=normalized.query_tokens.copy(),
+        query_coordinate_mask=normalized.query_coordinate_mask.copy(),
+        excluded_event_ids=normalized.excluded_event_ids.copy(),
+        excluded_event_id_history=history,
+    ).normalized(
+        row_count=int(np.asarray(target_rows).size),
+        token_width=int(runtime.cfg.trace.token_width),
+    )
+
+
 def initialize_subject_vm_runtime(
     simulation: "Simulation", active: np.ndarray
 ) -> SubjectVMRuntime:
@@ -129,6 +182,7 @@ def subject_vm_action_potentials(
         entity_ids=simulation.entities.entity_id,
         subject_ids=simulation.entities.primary_subject_id,
         tick=int(simulation.tick),
+        alive=simulation.entities.alive,
     )
     contribution_rows = simulation._subject_vm_activation_contribution_rows(active)
     knowledge_observation = (
@@ -340,9 +394,20 @@ def subject_vm_action_potentials(
                         continuing_request.query_coordinate_mask.copy()
                     ),
                     excluded_event_ids=excluded,
+                    excluded_event_id_history=(
+                        None
+                        if not runtime.recall_evidence_lifecycle_enabled
+                        else continuing_request.excluded_event_id_history.copy()
+                    ),
                 ).normalized(
                     row_count=int(current_rows.size),
                     token_width=int(runtime.cfg.trace.token_width),
+                )
+                continuing_request = _extend_lifecycle_request_history(
+                    runtime,
+                    continuing_request,
+                    target_rows=current_rows,
+                    selection=getattr(runtime, "last_thought_event_recall_selection", None),
                 )
             emitted_operation_rows_by_step.append(emitted_count)
             operation_ordinals_by_step.append(expected_ordinal)
@@ -485,9 +550,20 @@ def subject_vm_action_potentials(
                 query_tokens=continuing_request.query_tokens.copy(),
                 query_coordinate_mask=continuing_request.query_coordinate_mask.copy(),
                 excluded_event_ids=excluded,
+                excluded_event_id_history=(
+                    None
+                    if not runtime.recall_evidence_lifecycle_enabled
+                    else continuing_request.excluded_event_id_history.copy()
+                ),
             ).normalized(
                 row_count=int(continuing_rows.size),
                 token_width=int(runtime.cfg.trace.token_width),
+            )
+            continuing_request = _extend_lifecycle_request_history(
+                runtime,
+                continuing_request,
+                target_rows=continuing_rows,
+                selection=getattr(runtime, "last_thought_event_recall_selection", None),
             )
             continuing_pending = runtime.subset_pending_activation_metadata(
                 current_pending, continuing_rows

@@ -2257,14 +2257,24 @@
     },
     {
       "id": "DEC-SUBJECT-NN-CROSS-ACTIVATION-RECALL-EVIDENCE-LIFECYCLE",
-      "status": "P0_GOVERNANCE_ADMITTED_HYPOTHESIS_ONLY",
-      "decision": "v0.244 source-first 审查确认 R4 多证据 recall 的一次 activation 接线已存在，但跨 activation/tick 的 evidence lifecycle 尚未闭合：request 每行只有一个 excluded_event_id，SubjectVMCarriedRecallRequest 只保存上一条 source event，ordered microstep 只临时排除上一轮结果，SubjectVMRecallVisitedSet 尚非 runtime-owned、按 entity/subject 隔离且可 checkpoint/clone 的 bounded owner。自然 X/Y 实验与轻量报告继续 HOLD。先在既有 ThoughtEvent arena/request/carry/working-set 边界内择一治理 bounded multi-exclusion carry 或 runtime-owned visited lifecycle，冻结 current-fact same-tick query、strict-prior、same-tick immutability、stable identity、row drift、death/remap、expiry、eviction、overflow、checkpoint/clone、cost 与 legacy schema-equivalence；不得新增 Goal/GoalNetwork、priority scalar、selector、semantic stop、第二 memory 或 ASK/CONTEST/TRANSFER/REPRODUCE operator，亦不得按 transition/命中率追加窄能力。",
+      "status": "P0_COMPONENT_SUPPORTED_DEFAULT_OFF",
+      "decision": "v0.245 按 v0.244 source-first 合同选择方案 A，在既有 ThoughtEvent arena/request/carry 边界实现 default-off bounded multi-exclusion lifecycle：carry 按 stable entity/subject 映射保存 oldest-to-newest exact event-id history、source_tick 与 carry_serial；R4/ordered continuation 传递同一 activation 的全部 selected IDs，history 只作为 strict-prior recall 的中性地址过滤。same-tick 新 event、row drift、death/remap、expiry、eviction、capacity overflow、tick gap、serial/checkpoint/clone 与 cost/drop 均按合同验证，不确定时 fail-closed；legacy single-exclusion、K=0、disabled route 与旧 snapshot 保持等价。SubjectVMRecallVisitedSet 不升级为第二 runtime owner。focused lifecycle 与 legacy 回归通过；自然 X/Y 实验与轻量报告继续 HOLD。不得新增 Goal/GoalNetwork、priority scalar、selector、semantic stop、第二 memory 或 ASK/CONTEST/TRANSFER/REPRODUCE operator，亦不得按 transition/命中率追加窄能力。",
       "evidence_ids": [
         "EVID-SUBJECT-NN-CROSS-ACTIVATION-RECALL-LIFECYCLE-AUDIT",
         "EVID-SUBJECT-NN-R4-MULTI-EVIDENCE-ACTIVATION",
         "EVID-SUBJECT-NN-COGNITION-ITEM-PERSISTENCE"
       ],
-      "source_doc": "docs/迭代/v0.244_跨activation_recall证据生命周期治理.md",
+      "source_doc": "docs/迭代/v0.245_跨activation_recall证据生命周期实现.md",
+      "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-ENGINEERING-FROZEN-SOURCE-PIN-PRED-OA0",
+      "status": "P0_GOVERNANCE_HOLD",
+      "decision": "v0.245 共享 runtime 的 default-off evidence-lifecycle 扩展使 PRED-OA0 frozen target 绑定的旧 src/se/subject_vm/runtime.py source_identity 与当前工作树不一致；verify_target() 因冻结合同 fail-closed，core bounded FULL 第 8 批阻断。该问题不是 OA0 机制结果或自然 X/Y negative。保持旧 target、报告与 canonical identity byte-exact，不刷新 SHA、不放宽 verifier、不用当前 runtime 重跑覆盖历史 evidence；先在 source snapshot 与显式 default-off compatibility contract 之间择一，证明 disabled path 等价并恢复可复验性。source-pin 治理完成前，依赖该 target 的报告和自然 X/Y 轻量报告均 HOLD。",
+      "evidence_ids": [
+        "EVID-ENGINEERING-FROZEN-SOURCE-PIN-PRED-OA0"
+      ],
+      "source_doc": "docs/迭代/v0.245_跨activation_recall证据生命周期实现.md",
       "next_experiment_ids": []
     }
   ]

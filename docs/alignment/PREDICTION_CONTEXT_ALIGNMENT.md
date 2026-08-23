@@ -242,3 +242,11 @@ query，selection 只读 strict-prior，刚提交的 ThoughtEvent 不得回读�
 才消费 carry；entity/subject remap、row drift、death、expiry、eviction、overflow 与
 tick gap 必须 exact 或 fail-closed。不得以 candidate selector、Goal/priority/semantic
 stop、第二 memory 或 X/Y operator 填补该缺口；治理完成前自然 X/Y 报告继续 HOLD。
+
+v0.245 已选择并实现 request/carry 方案：bounded lifecycle carry 保存 stable owner
+identity、source tick/serial 与 oldest-to-newest exact event-id history，R4/ordered
+continuation 将全部 selected IDs 传递到下一 activation。history 是地址过滤而不是
+prediction/value/selector；容量 eviction、expiry/drop、owner mismatch、future tick、
+checkpoint/clone 与 cost 均有 runtime-owned 记录，legacy route/旧 snapshot 保持等价。
+这只使 evidence carrier 可复用，不使 prediction 能比较 candidate、形成 Goal relevance
+或完成自然 X/Y 求解；报告仍保持 HOLD。

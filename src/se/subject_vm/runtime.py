@@ -19,6 +19,8 @@ from .config import (
     SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_MULTI_INGRESS_SCHEMA,
     SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA,
     SUBJECT_VM_THOUGHT_EVENT_RECALL_MULTI_EVIDENCE_SCHEMA,
+    SUBJECT_VM_RECALL_REQUEST_CARRY_EVIDENCE_LIFECYCLE_SCHEMA,
+    SUBJECT_VM_RECALL_EXCLUSION_HISTORY_MAX_CAPACITY,
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA,
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA,
     SUBJECT_VM_BASE_INPUT_PORT_WIDTH,
@@ -131,6 +133,7 @@ from .thought_event import (
     SubjectVMThoughtEventAppendBatch,
     SubjectVMThoughtEventArena,
     SubjectVMThoughtEventRecallAccounting,
+    SubjectVMRecallEvidenceLifecycleAccounting,
     SubjectVMThoughtEventRecallSelectionBatch,
     THOUGHT_EVENT_FINAL_COGNITION_ORDINAL,
     THOUGHT_EVENT_INTERNAL_DOMAIN_BIT,
@@ -630,6 +633,8 @@ class SubjectVMRuntime:
         trace_accounting: SubjectVMTraceAccounting | None = None,
         thought_event_accounting: SubjectVMThoughtEventAccounting | None = None,
         thought_event_recall_accounting: SubjectVMThoughtEventRecallAccounting | None = None,
+        evidence_lifecycle_accounting: SubjectVMRecallEvidenceLifecycleAccounting | None = None,
+        recall_carry_serial: int = 0,
         eligibility_accounting: SubjectVMEligibilityAccounting | None = None,
         topology_evolution_accounting: SubjectVMTopologyEvolutionAccounting | None = None,
         feedback_ingress_accounting: SubjectVMFeedbackIngressAccounting | None = None,
@@ -648,6 +653,9 @@ class SubjectVMRuntime:
         self.interaction_event_reception_owner = interaction_event_reception_owner
         self.prediction_owner = prediction_owner
         self.carried_recall_request = carried_recall_request
+        self.recall_carry_serial = int(recall_carry_serial)
+        if self.recall_carry_serial < 0:
+            raise ValueError("subject_vm recall carry serial must be non-negative")
         self.entity_relation_working_set_owner = entity_relation_working_set_owner
         self.restore_mode = str(restore_mode)
         self._staged_candidate_residuals: SubjectVMCandidateResidualBatch | None = None
@@ -689,6 +697,10 @@ class SubjectVMRuntime:
             thought_event_recall_accounting
             or SubjectVMThoughtEventRecallAccounting()
         )
+        self.evidence_lifecycle_accounting = (
+            evidence_lifecycle_accounting
+            or SubjectVMRecallEvidenceLifecycleAccounting()
+        )
         self.eligibility_accounting = (
             eligibility_accounting or SubjectVMEligibilityAccounting()
         )
@@ -724,6 +736,8 @@ class SubjectVMRuntime:
         self.last_emitted_thought_event_recall_request: SubjectVMThoughtEventRecallRequest | None = None
         self.last_emitted_thought_event_recall_rows: np.ndarray | None = None
         self.last_consumed_carried_recall_request: SubjectVMThoughtEventRecallRequest | None = None
+        self.last_normalized_thought_event_recall_request: SubjectVMThoughtEventRecallRequest | None = None
+        self.last_normalized_thought_event_recall_rows: np.ndarray | None = None
         self.last_cognitive_microstep_trace: dict[str, object] | None = None
         self.last_topology_physical_cost_batch: SubjectVMTopologyPhysicalCostBatch | None = None
         self.last_feedback_physical_cost_batch: SubjectVMFeedbackPhysicalCostBatch | None = None
@@ -1324,6 +1338,14 @@ class SubjectVMRuntime:
     def thought_event_recall_enabled(self) -> bool:
         return self.cfg.thought_event_recall_enabled
 
+    @property
+    def recall_evidence_lifecycle_enabled(self) -> bool:
+        carry = self.cfg.thought_event.recall.request_carry
+        return bool(
+            carry.enabled
+            and carry.schema == SUBJECT_VM_RECALL_REQUEST_CARRY_EVIDENCE_LIFECYCLE_SCHEMA
+        )
+
     def enqueue_interaction_events(self, batch, *, settle_tick: int) -> None:
         if self.interaction_event_reception_owner is None:
             return
@@ -1676,6 +1698,83 @@ class SubjectVMRuntime:
             applied_l1_delta=l1, cost_units=units, energy_cost=energy,
         )
 
+    def _lifecycle_history_capacity(self) -> int:
+        if not self.recall_evidence_lifecycle_enabled:
+            return 0
+        capacity = int(self.cfg.thought_event.recall.request_carry.exclusion_history_capacity)
+        if not 1 <= capacity <= SUBJECT_VM_RECALL_EXCLUSION_HISTORY_MAX_CAPACITY:
+            raise RuntimeError("subject_vm evidence lifecycle history capacity is invalid")
+        return capacity
+
+    def _append_lifecycle_history(
+        self, history: np.ndarray, selected_ids: np.ndarray
+    ) -> np.ndarray:
+        """Append exact event IDs oldest-to-newest with explicit bounded eviction."""
+
+        capacity = self._lifecycle_history_capacity()
+        if history.ndim != 2 or history.shape[1] != capacity:
+            raise ValueError("subject_vm evidence lifecycle history capacity drifted")
+        values = np.asarray(selected_ids, dtype=np.uint64).reshape(-1)
+        for raw_id in values.tolist():
+            event_id = int(raw_id)
+            if event_id == 0:
+                continue
+            row_history = history
+            # This helper is called row-by-row by the staging method; the
+            # temporary one-row view keeps the mutation explicit.
+            if row_history.shape[0] != 1:
+                raise ValueError("subject_vm evidence lifecycle append requires one row")
+            existing = [int(value) for value in row_history[0].tolist() if int(value) != 0]
+            if event_id in existing:
+                continue
+            if len(existing) >= capacity:
+                existing = existing[1:]
+                self.evidence_lifecycle_accounting.history_evictions += 1
+            existing.append(event_id)
+            row_history[0, :] = 0
+            row_history[0, : len(existing)] = np.asarray(existing, dtype=np.uint64)
+            self.evidence_lifecycle_accounting.counted_cost_units += int(
+                self.cfg.thought_event.recall.request_carry.exclusion_history_cost_units
+            )
+        return history
+
+    def _sanitize_lifecycle_history(
+        self,
+        *,
+        row: int,
+        history: np.ndarray,
+        tick: int,
+    ) -> np.ndarray | None:
+        """Drop expired/evicted IDs and reject future or ambiguous evidence."""
+
+        arena = self.thought_event_arena
+        capacity = self._lifecycle_history_capacity()
+        if arena is None or history.shape != (capacity,):
+            self.evidence_lifecycle_accounting.history_drops += 1
+            return None
+        kept: list[int] = []
+        for raw_id in history.tolist():
+            event_id = int(raw_id)
+            if event_id == 0:
+                continue
+            slots = np.flatnonzero(arena.event_id[int(row)] == np.uint64(event_id))
+            valid_slots = slots[arena.event_valid[int(row), slots]] if slots.size else slots
+            if valid_slots.size != 1:
+                self.evidence_lifecycle_accounting.history_drops += 1
+                if slots.size:
+                    self.evidence_lifecycle_accounting.expiry_drops += 1
+                continue
+            slot = int(valid_slots[0])
+            event_tick = int(arena.event_tick[int(row), slot])
+            if event_tick >= int(tick):
+                self.evidence_lifecycle_accounting.tick_gap_drops += 1
+                return None
+            kept.append(event_id)
+        result = np.zeros(capacity, dtype=np.uint64)
+        if kept:
+            result[: len(kept)] = np.asarray(kept, dtype=np.uint64)
+        return result
+
     def consume_carried_recall_request(
         self,
         *,
@@ -1683,6 +1782,7 @@ class SubjectVMRuntime:
         entity_ids: np.ndarray,
         subject_ids: np.ndarray,
         tick: int,
+        alive: np.ndarray | None = None,
     ) -> SubjectVMThoughtEventRecallRequest | None:
         """Consume one owner-matched request emitted by the immediately prior activation.
 
@@ -1704,26 +1804,81 @@ class SubjectVMRuntime:
             return None
         self.carried_recall_request = None
         if age > int(carry_cfg.max_age_ticks):
+            if self.recall_evidence_lifecycle_enabled:
+                self.evidence_lifecycle_accounting.tick_gap_drops += 1
             return None
         current_rows = np.asarray(rows, dtype=np.int32)
         owners = np.asarray(entity_ids, dtype=np.uint64)
         subjects = np.asarray(subject_ids, dtype=np.uint64)
         count = int(current_rows.size)
+        if owners.ndim != 1 or subjects.shape != owners.shape:
+            raise ValueError("subject_vm carried recall owner arrays must be one-dimensional and aligned")
+        if alive is not None:
+            alive_values = np.asarray(alive, dtype=bool)
+            if alive_values.ndim != 1 or alive_values.size != owners.size:
+                raise ValueError("subject_vm carried recall alive array shape mismatch")
+        else:
+            alive_values = None
         requested = np.zeros(count, dtype=bool)
         query_tokens = np.zeros((count, self.thought_event_arena.token_width), dtype=np.float32)
         query_mask = np.zeros_like(query_tokens, dtype=bool)
         excluded = np.zeros(count, dtype=np.uint64)
-        index_by_entity = {int(entity): index for index, entity in enumerate(normalized.entity_ids.tolist())}
+        lifecycle = self.recall_evidence_lifecycle_enabled
+        history_capacity = self._lifecycle_history_capacity()
+        history = (
+            np.zeros((count, history_capacity), dtype=np.uint64)
+            if lifecycle
+            else None
+        )
+        index_by_owner: dict[tuple[int, int], int] = {}
+        ambiguous_owner_keys: set[tuple[int, int]] = set()
+        for index, (entity, subject) in enumerate(
+            zip(normalized.entity_ids.tolist(), normalized.subject_ids.tolist(), strict=True)
+        ):
+            key = (int(entity), int(subject))
+            if key in index_by_owner:
+                ambiguous_owner_keys.add(key)
+            else:
+                index_by_owner[key] = index
         for target_index, row in enumerate(current_rows.tolist()):
-            entity = int(owners[row])
-            source_index = index_by_entity.get(entity)
-            if source_index is None:
+            if row < 0 or row >= owners.size:
+                if lifecycle:
+                    self.evidence_lifecycle_accounting.identity_drops += 1
                 continue
-            if int(subjects[row]) != int(normalized.subject_ids[source_index]):
+            if alive_values is not None and not bool(alive_values[row]):
+                if lifecycle:
+                    self.evidence_lifecycle_accounting.identity_drops += 1
+                continue
+            key = (int(owners[row]), int(subjects[row]))
+            source_index = index_by_owner.get(key)
+            if source_index is None or key in ambiguous_owner_keys:
+                if lifecycle:
+                    self.evidence_lifecycle_accounting.identity_drops += 1
                 continue
             requested[target_index] = bool(normalized.request.requested[source_index])
             query_tokens[target_index] = normalized.request.query_tokens[source_index]
             query_mask[target_index] = normalized.request.query_coordinate_mask[source_index]
+            if lifecycle:
+                source_history = normalized.request.excluded_event_id_history
+                if source_history is None or source_history.shape[1] not in {0, history_capacity}:
+                    requested[target_index] = False
+                    self.evidence_lifecycle_accounting.history_drops += 1
+                    continue
+                if source_history.shape[1] == history_capacity:
+                    sanitized = self._sanitize_lifecycle_history(
+                        row=int(row),
+                        history=source_history[source_index],
+                        tick=int(tick),
+                    )
+                    if sanitized is None:
+                        requested[target_index] = False
+                        continue
+                    assert history is not None
+                    history[target_index] = sanitized
+                    self.evidence_lifecycle_accounting.counted_cost_units += int(
+                        np.count_nonzero(sanitized)
+                    ) * int(carry_cfg.exclusion_history_cost_units)
+                self.evidence_lifecycle_accounting.carried_rows += 1
             if bool(carry_cfg.exclude_source_event):
                 excluded[target_index] = normalized.source_event_ids[source_index]
         request = SubjectVMThoughtEventRecallRequest(
@@ -1733,6 +1888,7 @@ class SubjectVMRuntime:
             query_tokens=query_tokens,
             query_coordinate_mask=query_mask,
             excluded_event_ids=excluded,
+            excluded_event_id_history=history,
         ).normalized(row_count=count, token_width=int(self.thought_event_arena.token_width))
         self.last_consumed_carried_recall_request = request
         return request
@@ -1755,13 +1911,80 @@ class SubjectVMRuntime:
         normalized = request.normalized(
             row_count=int(emitted_rows.size), token_width=int(self.thought_event_arena.token_width)
         )
+        carry_serial = 0
+        carry_request = normalized
+        if self.recall_evidence_lifecycle_enabled:
+            capacity = self._lifecycle_history_capacity()
+            consumed = self.last_normalized_thought_event_recall_request
+            consumed_rows = self.last_normalized_thought_event_recall_rows
+            history = np.zeros((emitted_rows.size, capacity), dtype=np.uint64)
+            if consumed is not None and consumed_rows is not None:
+                consumed_rows = np.asarray(consumed_rows, dtype=np.int32)
+                try:
+                    consumed_positions = _positions_for_rows(consumed_rows, emitted_rows)
+                except ValueError:
+                    self.evidence_lifecycle_accounting.overflow_drops += 1
+                    self.carried_recall_request = None
+                    return
+                consumed_normalized = consumed.normalized(
+                    row_count=int(consumed_rows.size),
+                    token_width=int(self.thought_event_arena.token_width),
+                )
+                consumed_history = consumed_normalized.excluded_event_id_history
+                if consumed_history is not None:
+                    if consumed_history.shape[1] not in {0, capacity}:
+                        self.evidence_lifecycle_accounting.overflow_drops += 1
+                        self.carried_recall_request = None
+                        return
+                    if consumed_history.shape[1] == capacity:
+                        history[:] = consumed_history[consumed_positions]
+            selection = self.last_thought_event_recall_selection
+            if selection is not None:
+                selection_rows = np.asarray(selection.rows, dtype=np.int32)
+                try:
+                    selection_positions = _positions_for_rows(selection_rows, emitted_rows)
+                except ValueError:
+                    self.evidence_lifecycle_accounting.history_drops += 1
+                    self.carried_recall_request = None
+                    return
+                selected_ids_full = (
+                    np.asarray(selection.multi_event_ids, dtype=np.uint64)
+                    if selection.multi_event_ids is not None
+                    else np.asarray(selection.event_ids, dtype=np.uint64)[:, None]
+                )
+                selected_ids = selected_ids_full[selection_positions]
+                for index in range(int(emitted_rows.size)):
+                    row_history = history[index : index + 1]
+                    self._append_lifecycle_history(row_history, selected_ids[index])
+                self.evidence_lifecycle_accounting.consumed_events += int(
+                    np.count_nonzero(selected_ids)
+                )
+            else:
+                self.evidence_lifecycle_accounting.history_drops += 1
+                self.carried_recall_request = None
+                return
+            carry_serial = int(self.recall_carry_serial) + 1
+            self.recall_carry_serial = carry_serial
+            carry_request = SubjectVMThoughtEventRecallRequest(
+                query_schema=normalized.query_schema,
+                request_source=f"{normalized.request_source}:evidence-lifecycle",
+                requested=normalized.requested.copy(),
+                query_tokens=normalized.query_tokens.copy(),
+                query_coordinate_mask=normalized.query_coordinate_mask.copy(),
+                excluded_event_ids=np.zeros(emitted_rows.size, dtype=np.uint64),
+                excluded_event_id_history=history,
+            ).normalized(
+                row_count=int(emitted_rows.size),
+                token_width=int(self.thought_event_arena.token_width),
+            )
         self.carried_recall_request = SubjectVMCarriedRecallRequest(
             source_tick=int(batch.tick),
             rows=emitted_rows.copy(),
             entity_ids=np.asarray(batch.entity_ids, dtype=np.uint64)[positions].copy(),
             subject_ids=np.asarray(batch.subject_ids, dtype=np.uint64)[positions].copy(),
             source_event_ids=np.asarray(batch.event_ids, dtype=np.uint64)[positions].copy(),
-            request=normalized,
+            request=carry_request,
+            carry_serial=carry_serial,
         ).normalized(token_width=int(self.thought_event_arena.token_width))
 
     def activate(
@@ -1803,6 +2026,8 @@ class SubjectVMRuntime:
         self.last_emitted_cognition_operation = None
         self.last_emitted_thought_event_recall_request = None
         self.last_emitted_thought_event_recall_rows = None
+        self.last_normalized_thought_event_recall_request = None
+        self.last_normalized_thought_event_recall_rows = None
         self.last_topology_physical_cost_batch = None
         self.last_feedback_physical_cost_batch = None
         if (
@@ -1930,6 +2155,8 @@ class SubjectVMRuntime:
                         token_width=int(self.thought_event_arena.token_width),
                     )
                     query_requested_mask = np.asarray(normalized_request.requested, dtype=bool)
+                self.last_normalized_thought_event_recall_request = normalized_request
+                self.last_normalized_thought_event_recall_rows = normalized_recall_rows.copy()
                 if multi_evidence_route:
                     recall_selection = self.thought_event_arena.select_multi_evidence_latent_token_query_prior(
                         normalized_recall_rows,
@@ -3252,6 +3479,11 @@ class SubjectVMRuntime:
                 payload["thought_event_recall_accounting"] = asdict(
                     self.thought_event_recall_accounting
                 )
+        if self.recall_evidence_lifecycle_enabled:
+            payload["evidence_lifecycle_accounting"] = asdict(
+                self.evidence_lifecycle_accounting
+            )
+            payload["recall_carry_serial"] = int(self.recall_carry_serial)
         if self.eligibility_enabled:
             payload["eligibility_accounting"] = asdict(
                 self.eligibility_accounting
@@ -3531,6 +3763,22 @@ class SubjectVMRuntime:
                     ).items()
                 }
             )
+        evidence_lifecycle_accounting = SubjectVMRecallEvidenceLifecycleAccounting()
+        recall_carry_serial = 0
+        if (
+            cfg.thought_event.recall.request_carry.schema
+            == SUBJECT_VM_RECALL_REQUEST_CARRY_EVIDENCE_LIFECYCLE_SCHEMA
+        ):
+            lifecycle_raw = payload.get("evidence_lifecycle_accounting", {})
+            evidence_lifecycle_accounting = SubjectVMRecallEvidenceLifecycleAccounting(
+                **{
+                    key: int(lifecycle_raw.get(key, default))
+                    for key, default in asdict(
+                        SubjectVMRecallEvidenceLifecycleAccounting()
+                    ).items()
+                }
+            )
+            recall_carry_serial = int(payload.get("recall_carry_serial", 0))
         if cfg.eligibility_enabled:
             if compatibility_empty_eligibility:
                 restore_mode = (
@@ -3672,6 +3920,13 @@ class SubjectVMRuntime:
                 carried_recall_request = SubjectVMCarriedRecallRequest.from_snapshot(
                     carry_payload
                 ).normalized(token_width=int(cfg.trace.token_width))
+        if (
+            cfg.thought_event.recall.request_carry.schema
+            == SUBJECT_VM_RECALL_REQUEST_CARRY_EVIDENCE_LIFECYCLE_SCHEMA
+            and carried_recall_request is not None
+            and int(carried_recall_request.carry_serial) != int(recall_carry_serial)
+        ):
+            raise ValueError("subject_vm evidence lifecycle carry serial mismatch")
         return cls(
             cfg,
             entity_capacity,
@@ -3689,6 +3944,8 @@ class SubjectVMRuntime:
             trace_accounting=trace_accounting,
             thought_event_accounting=thought_event_accounting,
             thought_event_recall_accounting=thought_event_recall_accounting,
+            evidence_lifecycle_accounting=evidence_lifecycle_accounting,
+            recall_carry_serial=recall_carry_serial,
             eligibility_accounting=eligibility_accounting,
             topology_evolution_accounting=topology_evolution_accounting,
             feedback_ingress_accounting=feedback_ingress_accounting,
@@ -3730,6 +3987,11 @@ class SubjectVMRuntime:
             "thought_event_recall_accounting": asdict(
                 self.thought_event_recall_accounting
             ),
+            "evidence_lifecycle_enabled": self.recall_evidence_lifecycle_enabled,
+            "evidence_lifecycle_accounting": asdict(
+                self.evidence_lifecycle_accounting
+            ),
+            "recall_carry_serial": int(self.recall_carry_serial),
             "eligibility_accounting": asdict(self.eligibility_accounting),
             "topology_evolution_accounting": asdict(self.topology_evolution_accounting),
             "feedback_ingress_accounting": asdict(self.feedback_ingress_accounting),
@@ -3815,6 +4077,10 @@ class SubjectVMRuntime:
             thought_event_recall_accounting=SubjectVMThoughtEventRecallAccounting(
                 **asdict(self.thought_event_recall_accounting)
             ),
+            evidence_lifecycle_accounting=SubjectVMRecallEvidenceLifecycleAccounting(
+                **asdict(self.evidence_lifecycle_accounting)
+            ),
+            recall_carry_serial=int(self.recall_carry_serial),
             eligibility_accounting=SubjectVMEligibilityAccounting(
                 **asdict(self.eligibility_accounting)
             ),

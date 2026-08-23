@@ -94,6 +94,10 @@ SUBJECT_VM_RECALL_REQUEST_CARRY_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_RECALL_REQUEST_CARRY_NEXT_ACTIVATION_SCHEMA = (
     "owner-matched-next-activation-recall-request-carry-v1"
 )
+SUBJECT_VM_RECALL_REQUEST_CARRY_EVIDENCE_LIFECYCLE_SCHEMA = (
+    "bounded-evidence-lifecycle-next-activation-recall-carry-v1"
+)
+SUBJECT_VM_RECALL_EXCLUSION_HISTORY_MAX_CAPACITY = 16
 SUBJECT_VM_COGNITIVE_MICROSTEP_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_COGNITIVE_MICROSTEP_SCHEMA = "bounded-shared-recall-subject-graph-cycle-v1"
 SUBJECT_VM_COGNITIVE_MICROSTEP_ORDERED_BUDGET_SCHEMA = (
@@ -614,13 +618,18 @@ class SubjectVMRecallRequestCarryConfig:
     This route only preserves an already-emitted request until the next owner-matched
     activation. It does not advance world time, suppress an Action, or execute a
     second activation. ``exclude_source_event`` prevents the just-committed emitting
-    ThoughtEvent from winning its own carried query on the next activation.
+    ThoughtEvent from winning its own carried query on the next activation.  The
+    evidence-lifecycle schema additionally carries a bounded oldest-to-newest set
+    of exact consumed event IDs; it remains an address filter, not a selector or
+    semantic completion state.
     """
 
     schema: str = SUBJECT_VM_RECALL_REQUEST_CARRY_DISABLED_SCHEMA
     enabled: bool = False
     max_age_ticks: int = 0
     exclude_source_event: bool = False
+    exclusion_history_capacity: int = 0
+    exclusion_history_cost_units: int = 0
 
 
 @dataclass(frozen=True)
@@ -1699,7 +1708,14 @@ def _load_recall_request_carry_config(raw: Any) -> SubjectVMRecallRequestCarryCo
         return SubjectVMRecallRequestCarryConfig()
     if not isinstance(raw, Mapping):
         raise ValueError("subject_vm.thought_event.recall.request_carry must be an object")
-    allowed = {"schema", "enabled", "max_age_ticks", "exclude_source_event"}
+    allowed = {
+        "schema",
+        "enabled",
+        "max_age_ticks",
+        "exclude_source_event",
+        "exclusion_history_capacity",
+        "exclusion_history_cost_units",
+    }
     unknown = sorted(set(raw) - allowed)
     if unknown:
         raise ValueError(
@@ -1710,6 +1726,8 @@ def _load_recall_request_carry_config(raw: Any) -> SubjectVMRecallRequestCarryCo
         enabled=bool(raw.get("enabled", False)),
         max_age_ticks=int(raw.get("max_age_ticks", 0)),
         exclude_source_event=bool(raw.get("exclude_source_event", False)),
+        exclusion_history_capacity=int(raw.get("exclusion_history_capacity", 0)),
+        exclusion_history_cost_units=int(raw.get("exclusion_history_cost_units", 0)),
     )
 
 
@@ -2562,10 +2580,14 @@ def _validate_recall_request_carry(
     *,
     recall: SubjectVMThoughtEventRecallConfig,
 ) -> None:
-    if (
-        cfg.schema != SUBJECT_VM_RECALL_REQUEST_CARRY_NEXT_ACTIVATION_SCHEMA
-        or not cfg.enabled
-    ):
+    if not cfg.enabled:
+        raise ValueError(
+            "enabled subject_vm recall request carry requires approved next-activation schema"
+        )
+    if cfg.schema not in {
+        SUBJECT_VM_RECALL_REQUEST_CARRY_NEXT_ACTIVATION_SCHEMA,
+        SUBJECT_VM_RECALL_REQUEST_CARRY_EVIDENCE_LIFECYCLE_SCHEMA,
+    }:
         raise ValueError(
             "enabled subject_vm recall request carry requires approved next-activation schema"
         )
@@ -2584,6 +2606,26 @@ def _validate_recall_request_carry(
         raise ValueError("next-activation recall request carry max_age_ticks is frozen at 1")
     if not bool(cfg.exclude_source_event):
         raise ValueError("next-activation recall request carry requires source-event exclusion")
+    if cfg.schema == SUBJECT_VM_RECALL_REQUEST_CARRY_NEXT_ACTIVATION_SCHEMA:
+        if int(cfg.exclusion_history_capacity) != 0 or int(cfg.exclusion_history_cost_units) != 0:
+            raise ValueError(
+                "legacy next-activation recall request carry cannot configure exclusion history"
+            )
+        return
+    if recall.schema != SUBJECT_VM_THOUGHT_EVENT_RECALL_MULTI_EVIDENCE_SCHEMA:
+        raise ValueError(
+            "evidence lifecycle carry requires bounded multi-evidence recall"
+        )
+    capacity = int(cfg.exclusion_history_capacity)
+    if not 1 <= capacity <= SUBJECT_VM_RECALL_EXCLUSION_HISTORY_MAX_CAPACITY:
+        raise ValueError(
+            "evidence lifecycle exclusion history capacity must be in [1, 16]"
+        )
+    cost = int(cfg.exclusion_history_cost_units)
+    if not 0 <= cost <= 1_000_000:
+        raise ValueError(
+            "evidence lifecycle exclusion history cost units must be in [0, 1000000]"
+        )
 
 
 def _validate_disabled_cognitive_microstep(cfg: SubjectVMCognitiveMicrostepConfig) -> None:
@@ -4038,6 +4080,8 @@ def _disabled_recall_request_carry_payload(value: Any) -> bool:
         and value.get("enabled") is False
         and int(value.get("max_age_ticks", 0)) == 0
         and value.get("exclude_source_event") is False
+        and int(value.get("exclusion_history_capacity", 0)) == 0
+        and int(value.get("exclusion_history_cost_units", 0)) == 0
     )
 
 
@@ -4707,6 +4751,8 @@ __all__ = [
     "SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_OPERATION_SCHEMA",
     "SUBJECT_VM_RECALL_REQUEST_CARRY_DISABLED_SCHEMA",
     "SUBJECT_VM_RECALL_REQUEST_CARRY_NEXT_ACTIVATION_SCHEMA",
+    "SUBJECT_VM_RECALL_REQUEST_CARRY_EVIDENCE_LIFECYCLE_SCHEMA",
+    "SUBJECT_VM_RECALL_EXCLUSION_HISTORY_MAX_CAPACITY",
     "SUBJECT_VM_COGNITIVE_MICROSTEP_DISABLED_SCHEMA",
     "SUBJECT_VM_COGNITIVE_MICROSTEP_SCHEMA",
     "SUBJECT_VM_COGNITIVE_MICROSTEP_ORDERED_BUDGET_SCHEMA",
