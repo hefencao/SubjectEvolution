@@ -13,7 +13,7 @@
 | SUBJECT-NN-06 | 在有限、相对混沌且不预装角色的 graph substrate 中，实体寻址候选、普通结算反馈与多步换 target 是否会自然出现 | v0.226 recording-only panel 已固定随机 graph 规则并保留命中/未命中；v0.227 只让显式 relation provenance 可被 selected event 消费；v0.228 保留 candidate target 地址，v0.229 只增加 opt-in neutral result-fact persistence；v0.240/v0.241 已观察到稀疏粗粒度 target-address variation，可作为最低 `X/Y→A→B` 现象记录，但不等于 Goal、solver、value 或完整语义链，通用 request/contest/transfer operator 仍缺。生命周期可识别性仍是开放边界：正式 19 条 transition 中 17 条至少一端 `target_present_after_step` 不可用（仅 2 条两端均可见），v0.241 replay 为 21/23（仅 2 条两端均可见），所以当前只能称 address variation，不能称 live target switch | 继续使用固定 seed/固定 tick 的 recording-only 观察；先按 A/B/C/D/E 审查 exposure、owner、relevance、selection、identifiability，不按命中率改 graph，不把语义 X/Y/A/B 链写成生成/资格硬门；粗粒度现象已满足后，下一步转向可复用 owner 审查，不为重现其数量追加窄 operator |
 | SUBJECT-NN-07 | ThoughtEvent bounded arena 的 capacity、retention 与 parent ancestry 生命周期是否足以支撑 long-horizon ordered cognition | v0.232 panel 在 `capacity=12`、`retention=48` 时于 tick 150 因活动祖先保护 fail-closed；`capacity=64` 后 16 seeds×256 ticks 完成。v0.232.0 已在 strict ordered row 上按 descendant-first 级联清除 age-expired parent 的 descendants，并由 `validate_internal()` 检查 active parent 与 child-reference 计数；final-only T1–T8 窄路径保留旧 fallback/control 字节语义。该问题已从 shared owner 缺口降为已治理生命周期合同，不能解释为 SubjectVM 的求解 negative | 保持固定 capacity preflight 与 fail-closed 合同；下一步审查 persistent Goal/residual、candidate comparison 与通用 operator，不得按 A/B 命中率调容量或用静默丢 parent 代偿 |
 | SUBJECT-NN-08 | ordinary world-intent/feedback 是否能在不引入窄 operator 的情况下保留 exact ObjectiveItem ancestry 并形成可复用的下一 tick 反馈接缝 | v0.236 修复 settlement fallback 遗漏 `objective_item_parent_ids` 的通用生命周期缺口；v0.237 在既有 ObjectiveItem owner 上增加 schema-gated exact settlement `event/tick/success` context，旧 schema/窄 control 保持不变；普通 target materialization、policy/mask/sampling、arbitration、settlement 与 ObjectiveEvent owner 已存在，但 generic request/contest/transfer/reproduction operator 仍未准入；`SHARE` 和继承的 `SubjectObjectIntentSystem` 只是 fallback/control | P0 先验证 parent/event/tick/stale/dead/remap/row-drift fail-closed、旧 checkpoint 空恢复、旧 schema 等价与新 schema 宽度；再判断是否存在可复用 generic operator；任何新 operator 另立中性 mechanism admission，不把 X/Y→A→B 写成生成或资格硬门 |
-| SUBJECT-NN-09 | 有认知内容但无 Action candidate 的 ordered operation 如何与 residual/entity/relation evidence 共存 | 当前 ObjectiveItem owner 只从 graph-emitted candidate 写入 item；operation 可被执行并记录 ordinal，但无 Action 时没有 owner-issued 持久地址，Goal-like state 与后续 residual 不能在同一 bounded working set 中继续寻址 | **P0：**先准入并实现复用既有 ObjectiveItem owner 的 default-off neutral cognition-item persistence；只保留 emitted/parent/ordinal/emission order 等结构字段，图只见既有中性 features；stale/dead/remap/expiry/row-drift/eviction fail-closed，focused + bounded FULL 通过后再恢复任何观察 |
+| SUBJECT-NN-09 | 有认知内容但无 Action candidate 的 ordered operation 如何与 residual/entity/relation evidence 共存 | v0.243 已复用既有 ObjectiveItem owner 完成 default-off neutral cognition-item persistence；无 Action item 使用 `Action=-1`、padding、neutral residual=0，结构 sidecar 与生命周期检查保持 fail-closed | **P0 已关闭 carrier/owner 子问题；**继续审查 Goal/residual 并存、candidate comparison 与通用 operator；自然 X/Y 实验与报告仍暂缓，不把该实现外推为 Goal 或 solver 能力 |
 | PRED-ASSESSOR-01 | objective/world evidence 能否替代 manual prediction scorer | OA0 bounded fresh panel 与 independent raw-only assessor 均 8/8 全门支持；只关闭一个 prediction-aspect transport 切片，其他 assessor 来源与 Goal/usefulness 仍开放 | 保留该窄能力为 fallback/control；不要把 objective residual 外推为 reward/value 或自然 Goal。后续主体工作继续审查可复用 Goal/residual/实体求解 owner，若新实验出现 stop condition 先搁置结果并治理，不调 gate 或新增窄能力 |
 | VALUE-01 | residual/candidate relevance 如何形成内生 value 而非 designer reward；resource0 符号之外的价值形态（上下文条件/多坐标）能否被催化筛选 | Objective-Fact 与 signed residual 只描述事实/误差；SG-57 只关闭 resource0 bounded composition；固定价值 fixture/受控解释属中间件许可层，不进内生主张 | 主线等 carrier/addressing/candidate chain 存在后再定位；候选分支见 PROJECT_STATUS `[CANDIDATE BRANCH]`，逐分支独立准入；禁止固定 energy value 或 correct-target reward |
 | SG-11 | high-confidence policy 下如何内生产生 alternative-Action exposure，并与 delayed credit / retained state 协同 | G4 static recoding 已资格，reversal 未资格；oracle exposure只证明 downstream sufficiency，既有局部 rescue 已冻结 | 当前 parked；未来恢复仍禁止 phase/correct-Action/oracle/latest/terminal selector |
@@ -45,14 +45,13 @@ v0.241 carrier 后的 compatibility/replay（`/tmp/se-xyab-natural-panel-v241`�
 
 兼容性处置是治理的一部分：新 producer 对完整 sidecar 严格校验，旧 producer 的半配对 target 字段则视为 unavailable 而非抛错，以免把历史 fixture 的 schema 缺失误报为主体能力错误。该处置不放宽 explicit relation 的完整性门，也不允许从 owner row、slot 共现或 observer 输出猜测身份。T1 integrity pin 仅因 observer-side arena schema 增加 relation diagnostics 而刷新，不能把 checksum 变化解释为科学能力变化。
 
-### 2.16 `v0.242` 无 Action cognition item 的 owner 缺口：先治理，暂缓实验
+### 2.16 `v0.243` 无 Action cognition item 的 owner 治理收口
 
-最新 source-first 审查发现，已有 ObjectiveItem owner 的写入入口只接收 pre-mask
-candidate batch。ordered operation 即使有 graph 内容、ordinal 与 recall/query 轨迹，只要
-没有唯一 Action candidate，就不会分配 owner-issued item identity；因此后续 activation 无法
-把该内容与 residual、entity/relation 组成可继续寻址的 bounded working set。这是一个通用
+v0.242 source-first 审查发现，已有 ObjectiveItem owner 的写入入口只接收 pre-mask
+candidate batch；ordered operation 即使有 graph 内容、ordinal 与 recall/query 轨迹，只要
+没有唯一 Action candidate，就不会分配 owner-issued item identity。这是一个通用
 carrier/owner 缺口，不是 X/Y 实验的 negative，也不应通过增加 selector、request threshold
-或第二套 memory 修补。
+或第二套 memory 修补。v0.243 已完成最小治理实现。
 
 治理处置：
 
@@ -63,9 +62,9 @@ carrier/owner 缺口，不是 X/Y 实验的 negative，也不应通过增加 sel
 3. item identity、parent、target、ordinal、Action、arguments、provenance 永不进入 neural
    float；同 tick view 仍 immutable，下一 activation 才能看到新 item；无效/过期/重映射/
    歧义/row drift/eviction 一律 fail-closed；
-4. 在 focused owner/lifecycle/legacy-equivalence 与 bounded FULL 通过前，搁置新的自然
-   X/Y 报告，不按 transition 数或命中率调 graph/capacity/ports/horizon/policy/learning；
-5. 实现成功只关闭 carrier exposure/owner 子问题，不宣称 Goal、comparison、solver、value、
+4. focused owner/lifecycle/legacy-equivalence、治理检查与 bounded FULL 均已通过；新的自然
+   X/Y 报告仍暂缓，不按 transition 数或命中率调 graph/capacity/ports/horizon/policy/learning；
+5. 实现只关闭 carrier exposure/owner 子问题，不宣称 Goal、comparison、solver、value、
    request/contest/transfer、失败恢复或深链压缩能力；已有窄实现继续作为 fallback/control/对照。
 
 ## 3. X/Y→A→B 当前识别问题

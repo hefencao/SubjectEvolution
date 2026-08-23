@@ -882,6 +882,21 @@
       ],
       "supports": "The frozen role-neutral panel and v0.241 compatibility replay show a non-zero folded different-target transition phenomenon (19 in the formal bundle and 23 in replay, each across 5/16 seeds). This is sufficient to retain and name a coarse X/Y→A→B-like target-address exposure for architecture-boundary review, without injecting roles, Goal, correct target or solver semantics.",
       "does_not_support": "A complete or semantic X/Y→A→B chain, failure-conditioned recovery, relation inference or bridge competence, Goal persistence/completion, candidate comparison/ranking/priority, value/reward, generic request/contest/transfer/reproduction operator, solver/planning/Q, trajectory compression, selection, generalization or topology. Existing narrow implementations remain fallback/control/对照."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-COGNITION-ITEM-PERSISTENCE",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "owner": "Existing bounded ObjectiveItem owner plus ordered cognition operation staging; no second memory, Goal owner, selector, priority scalar or generic operator",
+      "source_docs": [
+        "docs/迭代/v0.242_实体中性认知条目持久化治理.md",
+        "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
+        "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md"
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-COGNITION-ITEM-PERSISTENCE"
+      ],
+      "supports": "Each emitted ordered cognition operation can receive at most one owner-issued ObjectiveItem through the existing default-off owner. No-Action operations retain Action=-1, padded arguments and neutral residual=0; candidate and no-Action records share one emission-ordered owner write, while identity/parent/ordinal/target/provenance remain structural sidecars and become visible no earlier than the next activation.",
+      "does_not_support": "Goal persistence or completion, residual-as-value/reward, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operators, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Stale/dead/remapped/invalid/row-drift/expired/evicted/ambiguous references remain fail-closed; existing narrow implementations remain fallback/control/对照."
     }
   ]
 }

@@ -209,14 +209,15 @@ prediction；通用 world operator 仍需单独 source-first admission。
 
 原始 ThoughtEvent 分层归因物理显化目标继续保留。prediction/context work 的目的之一正是让 historical ThoughtEvent / memory 能在正确时序成为行为与归因链的真实内部输入，而不是让 prediction/value/control chain 成为独立终点。
 
-## 9. v0.242：candidate context 之前的无 Action item 地址缺口
+## 9. v0.243：candidate context 之前的无 Action item 地址缺口
 
 `C_t + Action + target + arguments` 不是所有 cognition operation 的前提。source-first
 审查发现，一条 graph-emitted operation 可能有内容和 ordinal，但没有唯一 Action
 candidate；当前 owner 仅为 candidate 路径分配 `ObjectiveItem`，所以该 operation 的
 parent/continuation 无法跨 activation 与 residual、entity/relation evidence 共存。这
 是 prediction context 的 carrier/lifecycle 缺口，不应通过预置 Action、target、Goal
-或 comparison 修补。
+或 comparison 修补。v0.243 已在既有 owner 内完成 default-off 的最小 persistence，未改变
+candidate context 或 prediction semantics。
 
 最小治理协议仍沿用现有 bounded owner：无 Action item 以 `Action=-1`、参数 padding、
 neutral residual=0 表示，identity、parent、ordinal、emission order、target 与
@@ -224,5 +225,5 @@ provenance 全留在 structural sidecar；神经输入只暴露既有中性 `pre
 residual/age`。同一 tick 的 working-set snapshot 不因写入改变，下一 activation 才可
 读取；失效 identity、row drift、death/remap、expiry、eviction 与 ambiguity 一律
 fail-closed。该 carrier 只保证内容可寻址，不提供 prediction comparison、Goal
-semantics、value、selector 或 generic operator；focused 与 bounded FULL 完成前不恢复
-自然 X/Y 实验/报告。
+semantics、value、selector 或 generic operator；该实现不恢复自然 X/Y 实验/报告，后续仍须
+另行验证 Goal/residual、candidate comparison 与通用 operator。

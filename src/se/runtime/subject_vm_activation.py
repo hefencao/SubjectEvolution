@@ -181,6 +181,7 @@ def subject_vm_action_potentials(
                 energy if owner_energy is None else owner_energy, dtype=np.float32
             ),
             candidates=runtime.last_emitted_action_candidates,
+            operation=runtime.last_emitted_cognition_operation,
         )
         candidates = runtime.last_emitted_action_candidates
         if candidates is None:
@@ -629,6 +630,7 @@ def _stage_pre_mask_candidate_residuals(
     active_rows: np.ndarray,
     energy: np.ndarray,
     candidates,
+    operation=None,
 ) -> SubjectVMCandidateResidualBatch | None:
     """Evaluate graph candidates against ordinary objective facts pre-mask.
 
@@ -647,9 +649,21 @@ def _stage_pre_mask_candidate_residuals(
     if not subject_vm_candidate_residual_ingress_enabled(runtime.cfg.feedback_ingress):
         return None
     if candidates is None:
+        _record_objective_item_operations(
+            simulation,
+            operation=operation,
+            evaluated=None,
+            candidates=None,
+        )
         return None
     normalized = candidates.normalized()
     if normalized.rows.size == 0:
+        _record_objective_item_operations(
+            simulation,
+            operation=operation,
+            evaluated=None,
+            candidates=normalized,
+        )
         return None
     active = np.asarray(active_rows, dtype=np.int32)
     owner_positions = {int(row): index for index, row in enumerate(active.tolist())}
@@ -824,70 +838,190 @@ def _stage_pre_mask_candidate_residuals(
             ),
             tick=int(simulation.tick),
         )
-    if subject_vm_objective_item_input_enabled(runtime.cfg.activation):
-        # The generic ObjectiveItem owner keeps every graph-emitted candidate
-        # in emission order.  It is a neutral address surface: no result
-        # comparison, priority, selector or policy/world shortcut is added.
-        argument_width = SUBJECT_VM_OBJECTIVE_ITEM_ARGUMENT_WIDTH
-        item_coordinates = np.full(
-            (normalized.rows.size, argument_width), -1, dtype=np.int16
-        )
-        item_values = np.zeros(
-            (normalized.rows.size, argument_width), dtype=np.float32
-        )
-        source_width = int(np.asarray(evaluated.argument_coordinates).shape[1])
-        if source_width > argument_width:
-            raise ValueError("objective-item argument width exceeds bounded owner capacity")
-        item_coordinates[:, :source_width] = np.asarray(
-            evaluated.argument_coordinates, dtype=np.int16
-        )
-        item_values[:, :source_width] = np.asarray(
-            evaluated.argument_values, dtype=np.float32
-        )
-        world_subject_ids = np.asarray(
-            simulation.entities.primary_subject_id, dtype=np.uint64
-        )
-        item_target_subjects = np.zeros(normalized.rows.size, dtype=np.uint64)
-        for index, target_id_value in enumerate(
-            np.asarray(evaluated.entity_reference_entity_ids, dtype=np.uint64).tolist()
-        ):
-            # ``0`` is the explicit no-target sidecar.  Do not resolve it
-            # against an inactive world slot whose dense ``entity_id`` is
-            # also zero; ObjectiveItem target identity is an atomic
-            # entity/subject pair and an unaddressed candidate must keep both
-            # fields empty.
-            if int(target_id_value) == 0:
-                continue
-            target_matches = np.flatnonzero(world_ids == np.uint64(target_id_value))
-            if target_matches.size == 1:
-                item_target_subjects[index] = world_subject_ids[int(target_matches[0])]
-        runtime.record_objective_items(
-            rows=np.asarray(evaluated.rows, dtype=np.int32),
-            item_ids=np.zeros(normalized.rows.size, dtype=np.uint64),
-            parent_item_ids=np.asarray(
-                evaluated.objective_item_parent_ids, dtype=np.uint64
-            ),
-            item_kinds=np.zeros(normalized.rows.size, dtype=np.int16),
-            target_entity_ids=np.asarray(
-                evaluated.entity_reference_entity_ids, dtype=np.uint64
-            ),
-            target_subject_ids=item_target_subjects,
-            present=np.asarray(evaluated.present, dtype=bool),
-            feasible=np.asarray(evaluated.feasible, dtype=bool),
-            residuals=np.asarray(evaluated.residuals, dtype=np.float32),
-            action_ids=np.asarray(evaluated.action_ids, dtype=np.int16),
-            argument_coordinates=item_coordinates,
-            argument_values=item_values,
-            cognition_ordinals=np.asarray(
-                evaluated.cognition_ordinals, dtype=np.int32
-            ),
-            alive=alive,
-            world_entity_ids=world_ids,
-            world_subject_ids=world_subject_ids,
-            tick=int(simulation.tick),
-        )
+    _record_objective_item_operations(
+        simulation,
+        operation=operation,
+        evaluated=evaluated,
+        candidates=normalized,
+    )
     runtime.stage_candidate_residuals_for_rows(active, evaluated)
     return evaluated
+
+
+def _record_objective_item_operations(
+    simulation: "Simulation",
+    *,
+    operation,
+    evaluated: SubjectVMCandidateResidualBatch | None,
+    candidates,
+) -> None:
+    """Persist candidate and no-Action operations through one owner call.
+
+    The existing ObjectiveItem owner is the only persistence owner.  A graph
+    operation with no unique Action candidate receives one neutral item when
+    it is emitted and its structural references are valid; ambiguous Action
+    emissions and invalid item continuations remain fail-closed.  Combining
+    both paths before the owner call preserves graph emission order and avoids
+    duplicate writes for a candidate row.
+    """
+
+    runtime = simulation.subject_vm
+    if not subject_vm_objective_item_input_enabled(runtime.cfg.activation):
+        return
+    if operation is None:
+        return
+    active_rows = np.asarray(operation.rows, dtype=np.int32)
+    operation = operation.normalized(
+        row_count=int(active_rows.size),
+        token_width=int(np.asarray(operation.operation_tokens).shape[1]),
+    )
+    action_ports = np.asarray(
+        runtime.cfg.activation.candidate_action_token_ports, dtype=np.int32
+    )
+    if action_ports.size == 0:
+        return
+    tokens = np.asarray(operation.operation_tokens, dtype=np.float32)
+    positive_action_counts = np.count_nonzero(
+        tokens[:, action_ports] > 0.0, axis=1
+    )
+    invalid_item_refs = np.asarray(
+        operation.objective_item_reference_invalid, dtype=bool
+    )
+    candidate = None if candidates is None else candidates.normalized()
+    result = None if evaluated is None else evaluated.normalized()
+    candidate_by_row = (
+        {}
+        if candidate is None
+        else {
+            int(row): index
+            for index, row in enumerate(np.asarray(candidate.rows, dtype=np.int32).tolist())
+        }
+    )
+    result_by_row = (
+        {}
+        if result is None
+        else {
+            int(row): index
+            for index, row in enumerate(np.asarray(result.rows, dtype=np.int32).tolist())
+        }
+    )
+    world_ids = np.asarray(simulation.entities.entity_id, dtype=np.uint64)
+    world_subject_ids = np.asarray(
+        simulation.entities.primary_subject_id, dtype=np.uint64
+    )
+    alive = np.asarray(simulation.entities.alive, dtype=bool)
+    argument_width = SUBJECT_VM_OBJECTIVE_ITEM_ARGUMENT_WIDTH
+    rows_out: list[int] = []
+    parent_ids_out: list[int] = []
+    target_ids_out: list[int] = []
+    target_subjects_out: list[int] = []
+    present_out: list[bool] = []
+    feasible_out: list[bool] = []
+    residuals_out: list[float] = []
+    action_ids_out: list[int] = []
+    argument_coordinates_out: list[np.ndarray] = []
+    argument_values_out: list[np.ndarray] = []
+    ordinals_out: list[int] = []
+
+    def target_subject(target_id: int) -> int:
+        if target_id == 0:
+            return 0
+        matches = np.flatnonzero(world_ids == np.uint64(target_id))
+        if matches.size != 1:
+            return 0
+        return int(world_subject_ids[int(matches[0])])
+
+    for operation_index, row_value in enumerate(active_rows.tolist()):
+        if not bool(operation.emitted[operation_index]):
+            continue
+        row = int(row_value)
+        result_index = result_by_row.get(row)
+        if result_index is not None and result is not None:
+            source_coordinates = np.asarray(
+                result.argument_coordinates[result_index], dtype=np.int16
+            )
+            source_values = np.asarray(
+                result.argument_values[result_index], dtype=np.float32
+            )
+            if source_coordinates.size > argument_width:
+                raise ValueError(
+                    "objective-item argument width exceeds bounded owner capacity"
+                )
+            coordinates = np.full(argument_width, -1, dtype=np.int16)
+            values = np.zeros(argument_width, dtype=np.float32)
+            coordinates[: source_coordinates.size] = source_coordinates
+            values[: source_values.size] = source_values
+            target_id = int(result.entity_reference_entity_ids[result_index])
+            target_subject_id = target_subject(target_id)
+            if target_id != 0 and target_subject_id == 0:
+                # Keep stale/dead/remapped candidate addresses fail-closed;
+                # never pass a half-paired target into the owner validator.
+                continue
+            rows_out.append(row)
+            parent_ids_out.append(int(result.objective_item_parent_ids[result_index]))
+            target_ids_out.append(target_id)
+            target_subjects_out.append(target_subject_id)
+            present_out.append(bool(result.present[result_index]))
+            feasible_out.append(bool(result.feasible[result_index]))
+            residuals_out.append(float(result.residuals[result_index]))
+            action_ids_out.append(int(result.action_ids[result_index]))
+            argument_coordinates_out.append(coordinates)
+            argument_values_out.append(values)
+            ordinals_out.append(int(result.cognition_ordinals[result_index]))
+            continue
+
+        # Only a genuinely Action-less emitted operation is a neutral item.
+        # Ambiguous actions, stale item references and other dropped candidate
+        # routes are not silently converted into a new item.
+        if (
+            int(positive_action_counts[operation_index]) != 0
+            or bool(invalid_item_refs[operation_index])
+            or row in candidate_by_row
+        ):
+            continue
+        target_id = int(operation.entity_reference_entity_ids[operation_index])
+        target_subject_id = int(
+            operation.entity_reference_subject_ids[operation_index]
+        )
+        if (target_id == 0) != (target_subject_id == 0):
+            # The owner validates target pairs atomically; an invalid pair is
+            # an unaddressable structural reference, not a new item.
+            continue
+        rows_out.append(row)
+        parent_ids_out.append(int(operation.objective_item_reference_ids[operation_index]))
+        target_ids_out.append(target_id)
+        target_subjects_out.append(target_subject_id)
+        present_out.append(True)
+        feasible_out.append(False)
+        residuals_out.append(0.0)
+        action_ids_out.append(-1)
+        argument_coordinates_out.append(
+            np.full(argument_width, -1, dtype=np.int16)
+        )
+        argument_values_out.append(np.zeros(argument_width, dtype=np.float32))
+        ordinals_out.append(int(operation.cognition_ordinals[operation_index]))
+
+    if not rows_out:
+        return
+    runtime.record_objective_items(
+        rows=np.asarray(rows_out, dtype=np.int32),
+        item_ids=np.zeros(len(rows_out), dtype=np.uint64),
+        parent_item_ids=np.asarray(parent_ids_out, dtype=np.uint64),
+        item_kinds=np.zeros(len(rows_out), dtype=np.int16),
+        target_entity_ids=np.asarray(target_ids_out, dtype=np.uint64),
+        target_subject_ids=np.asarray(target_subjects_out, dtype=np.uint64),
+        present=np.asarray(present_out, dtype=bool),
+        feasible=np.asarray(feasible_out, dtype=bool),
+        residuals=np.asarray(residuals_out, dtype=np.float32),
+        action_ids=np.asarray(action_ids_out, dtype=np.int16),
+        argument_coordinates=np.asarray(argument_coordinates_out, dtype=np.int16),
+        argument_values=np.asarray(argument_values_out, dtype=np.float32),
+        cognition_ordinals=np.asarray(ordinals_out, dtype=np.int32),
+        alive=alive,
+        world_entity_ids=world_ids,
+        world_subject_ids=world_subject_ids,
+        tick=int(simulation.tick),
+    )
 
 
 def ingest_selected_event_tags(

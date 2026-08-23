@@ -198,14 +198,15 @@ OA0 的通过只关闭 prediction aspect 的 objective assessor，不自动给 G
 
 R1 从上述 surrogate 中移除了“scheduler 依赖 `stopped_no_request`”这一结构性障碍；R2 又让 A/B-style identity/relation 可作为中立结构地址，而不提供 correct target。v0.227 在 v0.225 的基础上补了 explicit relation sidecar 的 selected consumer，v0.228 复用同一 owner 保留 graph candidate target address，v0.229 在 opt-in schema 保留中性 result facts，但仍不提供 relation inference。0.223.0 再补了 candidate-compatible world-intent 的 stable target/argument/provenance transport，0.224.0 增加 default-off factual pre-mask residual 与 signed SHARE control，但没有 Goal/residual 并存 owner、candidate comparison、通用 operator 或 autonomous A→B。其它 surrogate 禁止项及完整 Goal+residual、candidate/result 与 autonomous A→B 门继续有效。
 
-## 13. v0.242：持续认知不应因缺少 Action 而丢失地址
+## 13. v0.243：持续认知不应因缺少 Action 而丢失地址
 
 低成本 cognition 下，content-bearing operation 通常会持续产生，图的 emission order
 只是因果顺序，不是 priority scalar；因此 operation 没有 Action candidate 不能被当作
 silence、completion 或 semantic stop。source-first 审查发现，当前 ObjectiveItem owner
 仅在 Action candidate 路径写入 item，导致“有内容、无 Action”的 ordered operation 在
 下一 activation 丢失 owner-issued continuation address。这是通用 carrier/owner 缺口，
-不是为了 X/Y fixture 增加一个 Goal 或 request 机制。
+不是为了 X/Y fixture 增加一个 Goal 或 request 机制。v0.243 已复用同一 owner 完成该
+default-off carrier，未增加 Goal 或 request 机制。
 
 治理复用同一 bounded `ObjectiveItem` owner，按 emission order 为每个 operation 至多
 分配一个 item；无 Action 只写 `Action=-1`、padding、neutral residual=0，结构 sidecar
@@ -213,4 +214,4 @@ silence、completion 或 semantic stop。source-first 审查发现，当前 Obje
 residual/age`。同 tick view 不变，下一 activation 才看到新 item，所有 stale/dead/
 remap/expiry/row-drift/eviction/ambiguous continuation fail-closed。该切片不引入
 request 归零规则、priority/winner/selector、completion bit、第二 memory 或通用
-operator；自然 X/Y 报告在 focused + bounded FULL 完成前搁置，既有窄能力仅作对照。
+operator；该实现不恢复自然 X/Y 报告，既有窄能力仅作对照；自然报告仍按治理暂缓。

@@ -3193,6 +3193,25 @@
       "result_root": "/tmp/pred_oa0_development_49ff7f6d",
       "report_sha256": "834f3a44edbbb692d0c11cf9528bef2c4d676de12b11395c1dbf3bf0e75b0562",
       "claim_boundary": "Independent result reproduction only; no additional objective assessor or Goal capability claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-COGNITION-ITEM-PERSISTENCE",
+      "experiment_id": null,
+      "class": "IMPLEMENTATION_TEST",
+      "status": "SUPPORTED_DEFAULT_OFF_FULL_VALIDATED",
+      "summary": "v0.243 reuses the existing bounded ObjectiveItem owner to persist every emitted ordered cognition operation at most once, including no-Action operations represented by Action=-1, padded arguments and neutral residual=0. Candidate and no-Action records are merged in graph emission order through one owner write; identity, parent, ordinal, target and provenance remain structural sidecars, same-tick working-set views stay immutable and new items are visible only on the next activation. Focused persistence/lifecycle/legacy-equivalence regressions pass, governance check passes and bounded core FULL completes 58/58 batches; stale/dead/remapped/invalid/row-drift/expiry/eviction/ambiguous references fail closed.",
+      "artifacts": [
+        "src/se/runtime/subject_vm_activation.py",
+        "tests/test_subject_vm_neutral_cognition_item_persistence.py",
+        "tests/test_subject_vm_objective_item_progression.py",
+        "tests/test_subject_vm_entity_relation_working_set.py",
+        "tests/test_subject_vm_candidate_result_persistence.py",
+        "tests/test_subject_vm_world_intent_owner.py",
+        "docs/迭代/v0.242_实体中性认知条目持久化治理.md",
+        "docs/PROJECT_STATUS.md",
+        "docs/SCIENTIFIC_ISSUES.md"
+      ],
+      "claim_boundary": "Default-off shared-runtime carrier/owner evidence only: no Goal/completion semantics, residual-as-value/reward, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operator, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology claim. Existing narrow implementations and parked natural reports remain fallback/control/对照."
     }
   ]
 }

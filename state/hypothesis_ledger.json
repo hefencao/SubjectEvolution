@@ -2707,13 +2707,13 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-COGNITION-ITEM-CARRIER",
-      "status": "ACTIVE_P0_GOVERNANCE",
+      "status": "CLOSED_COMPONENT_SUPPORTED_NO_CAPABILITY_PROMOTION",
       "question": "Can the existing bounded ObjectiveItem owner persist an emitted ordered cognition operation that has content but no Action candidate, so it can continue alongside residual and entity/relation evidence without adding semantic Goal or selector machinery?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNITEMCARRIER-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "SUPPORTED_NO_ACTION_CARRIER_GAP",
+          "status": "CLOSED_NO_ACTION_CARRIER_COMPONENT",
           "statement": "The scheduler and trace expose a content-bearing ordinal operation, but the candidate-only write path does not expose a neutral item address when no Action candidate exists; the next activation therefore cannot see that operation in the bounded working set.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
@@ -2725,7 +2725,7 @@
         {
           "id": "HYP-SUBNNITEMCARRIER-B-OWNER",
           "class": "B_owner_missing",
-          "status": "P0_OWNER_GAP_ADMITTED_PENDING_IMPLEMENTATION",
+          "status": "CLOSED_OWNER_SUPPORTED_DEFAULT_OFF",
           "statement": "No existing owner issues a persistent ObjectiveItem identity for an emitted operation without an Action candidate. Reusing the existing bounded ObjectiveItem owner with Action=-1, padding and structural sidecar is the minimum generic repair; a second memory or semantic operator is not justified.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION",
@@ -2757,7 +2757,7 @@
         {
           "id": "HYP-SUBNNITEMCARRIER-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "P0_LIFECYCLE_CONTROLS_REQUIRED_NO_GENERATION_GATE",
+          "status": "CLOSED_LIFECYCLE_CONTROLS_COMPONENT_NO_GENERATION_GATE",
           "statement": "A no-Action item is only identifiable if identity, parent, row, ordinal and lifecycle sidecars are exact; stale/dead/remap/expiry/row-drift/eviction/ambiguous references must fail closed. Emission order is causal order, not priority, and X/Y transition counts are not a support gate.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-EMISSION-ADDRESS",
@@ -2766,7 +2766,7 @@
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.242 P0治理问题。先实现既有 ObjectiveItem owner 的 default-off neutral cognition-item persistence，再考虑任何 recording-only 观察；自然 X/Y 报告在 focused + bounded FULL 前搁置。现有窄实现保留为 fallback/control/对照；本 issue 不授权 Goal、comparison、solver、value、request/contest/transfer/reproduction operator 或深链压缩。"
+      "note": "v0.243 关闭 carrier/owner 子问题：既有 ObjectiveItem owner 已实现 default-off neutral cognition-item persistence，focused 回归、治理检查与 bounded FULL 通过。自然 X/Y 实验与报告仍暂缓；本 issue 不授权 Goal、comparison、solver、value、request/contest/transfer/reproduction operator 或深链压缩，现有窄实现保留为 fallback/control/对照。"
     }
   ],
   "mechanism_proposals": [
@@ -3214,7 +3214,7 @@
     },
     {
       "id": "MECH-SUBJECT-NN-COGNITION-ITEM-PERSISTENCE",
-      "status": "P0_GOVERNANCE_ADMITTED_DEFAULT_OFF_PENDING_IMPLEMENTATION",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
       "mechanism_kind": "owner",
       "statement": "Reuse the existing bounded ObjectiveItem owner so every graph-emitted ordered cognition operation can receive at most one owner-issued item, including a content-bearing operation with no Action candidate; represent the latter with Action=-1, padded arguments and neutral residual=0 while keeping identity, parent, ordinal, emission order, target and provenance structural.",
       "unexplained_observation_evidence_ids": [
@@ -3226,10 +3226,9 @@
       "existing_mechanisms_inadequate_reason": "The current ObjectiveItem producer is candidate-only: ordered operations without a unique Action candidate remain in the scheduler trace but have no owner-issued address for the next activation. Existing one-latest candidate-result, ThoughtEvent ancestry and emission-address repairs do not create this no-Action item. A minimal reuse of the same owner closes the carrier/lifecycle observation without adding a second memory, selector, priority, Goal or semantic operator.",
       "next_experiment_id": null,
       "evidence_ids": [
-        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION",
-        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-EMISSION-ADDRESS"
+        "EVID-SUBJECT-NN-COGNITION-ITEM-PERSISTENCE"
       ],
-      "note": "治理准入、实现待开始。default-off；same-tick working-set view immutable，new item next activation visible，stale/dead/remap/expiry/row-drift/eviction/ambiguous references fail closed。focused tests、governance check 与 impact-required bounded FULL 全部通过前，所有自然 X/Y 实验与报告保持搁置。实现成功只关闭 carrier/owner 子问题，不构成 Goal、comparison、solver、value、failure recovery 或 trajectory-compression qualification；既有窄实现保留为 fallback/control/对照。"
+      "note": "v0.243 实现完成并由 focused persistence/lifecycle/legacy-equivalence 回归、治理检查与 bounded core FULL 支持。default-off；same-tick working-set view immutable，new item next activation visible，stale/dead/remap/expiry/row-drift/eviction/ambiguous references fail closed。该机制只关闭 carrier/owner 子问题，所有自然 X/Y 实验与报告继续搁置，不构成 Goal、comparison、solver、value、failure recovery 或 trajectory-compression qualification；既有窄实现保留为 fallback/control/对照。"
     }
   ],
   "mechanism_admission_rule": {

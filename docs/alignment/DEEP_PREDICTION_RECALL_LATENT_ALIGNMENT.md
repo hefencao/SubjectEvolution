@@ -194,7 +194,7 @@ latent Goal / unresolved constraint
 - Desire 专门实现/实验；
 - `TOPO-T0`。
 
-## 14. v0.242：无 Action cognition operation 的中性 carrier 先治理
+## 14. v0.243：无 Action cognition operation 的中性 carrier 已治理
 
 source-first 审查发现，现有 `ObjectiveItem` owner 只在 graph emission 形成
 Action candidate 时分配 item identity。一个有认知内容、但没有 Action candidate 的
@@ -211,8 +211,8 @@ view 保持 immutable，新 item 最早下一 activation 可见；stale/dead/rem
 row-drift/eviction/ambiguous 引用必须 fail-closed。不得新增第二 memory、GoalNetwork、
 selector、priority scalar、semantic stop 或 ASK/CONTEST/TRANSFER/REPRODUCE operator。
 
-该 carrier 通过 focused lifecycle/legacy-equivalence 与 bounded FULL 前，暂停自然实体
-实验和报告；通过后也只关闭 carrier/owner 子问题，不提升 Goal、candidate comparison、
+该 carrier 已通过 focused lifecycle/legacy-equivalence 与 bounded FULL；只关闭
+carrier/owner 子问题，不恢复自然实体实验和报告，也不提升 Goal、candidate comparison、
 solver、value 或深链压缩资格。已有窄 route、recording-only panel 与 OA0 保留为
 fallback/control/对照。
 
