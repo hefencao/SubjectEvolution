@@ -369,3 +369,13 @@ objective-item schema 开启时独立记录合法无 Action operation；pre-mask
 独立 default-off Objective-Fact route，二者不互相赋予 value 或优先级语义。same-tick
 immutability、sidecar provenance、stale/dead/remap/row-drift/eviction fail-closed 与
 窄 fallback/control 全部保持不变；自然 X/Y 报告继续 HOLD。
+
+## 16. v0.247：复合中性 working-set ingress
+
+v0.246 只解除 cognition-item persistence 对 candidate-residual 窄路由的依赖；四种旧
+input schema 仍使 entity/relation evidence、candidate-result 与 ObjectiveItem 不能同时
+进入一次 activation。v0.247 的 default-off composite schema 复用同一 owner，按
+`entity → relation → candidate-result → ObjectiveItem` 拼接既有中性 segments，并保持
+stable identity、Action、target、arguments、parent、ordinal、provenance 的 sidecar 边界。
+这只是 signal exposure/可识别性机制，不是 Goal、comparison、priority、selector、第二
+memory、generic operator 或自然 `X/Y→A→B` 求解；旧 schema、窄实现与报告 HOLD 状态均保留。

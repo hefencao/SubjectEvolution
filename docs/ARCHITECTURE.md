@@ -146,6 +146,13 @@ Subject Graph activation 只消费获准的普通输入：objective/body-state p
 
 entity/relation view 的 stable entity/subject/event identity 只作为 lifecycle、slot binding 与 provenance sidecar，不转换成 float neural value。graph 可见部分只有 current/fact/present mask、coordinate-local normalized energy、staleness与 relation endpoint slot one-hot。current partner identity 必须服从 ordinary perception mask；recalled identity 不得伪造 current fact；relation endpoint 必须来自 explicit ordinary provenance。该 view 是有界地址底座，不定义 friend/enemy/trust/value，也不替 graph 排名 candidate。
 
+在 default-off composite input schema 下，同一 bounded working-set owner 可以把
+entity/relation references、candidate-result 的中性 `present/feasible/residual/age`
+与 ObjectiveItem 的同类中性 feature 在一个 activation 中顺序暴露。composite 只是既有
+segments 的拼接和宽度合同，不新增 memory、selector、comparison 或 Goal owner；stable
+identity、Action、target、arguments、parent、ordinal 与 provenance 仍留在 structural
+sidecar，旧 single-segment schema 的宽度和字节语义保持不变。
+
 对于 prediction/context，长期方向不是把 raw Objective-Fact 历史窗口直接堆入 prediction head，而是让 current fact、strict-prior ThoughtEvent recall、retained graph state 与可寻址关系状态在**同一 tick 的因果前置阶段**汇入统一图。current fact 若用于 recall query，必须先于本 tick 新 ThoughtEvent/Action/world result；不得通过等待下一 tick 的新 token 才让本 tick observation 的 recall 参与 prediction。该合同只规定时序与 owner 边界，具体 addressing 能力是否已实现由 `PARTITIONED_SUBJECT_GRAPH_VM.md` 和活动迭代文档说明。
 
 Objective-Fact 可以包含 source/target/entity-addressed 的客观 interaction facts，但不得因此预设 friend/enemy/trust 或固定价值。raw physical fact 继续作为审计权威；进入 graph/prediction 的数值尺度转换应由中立、coordinate-local、单调/有界的 fact adapter 负责，不得在 adapter 内混合坐标形成 utility。

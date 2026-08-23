@@ -259,3 +259,15 @@ ObjectiveItem 的 neutral input 只是统一图可消费的 bounded carrier。so
 关闭推断“没有 cognition”。v0.246 已在生产适配器解耦两条入口；candidate feasibility、
 residual、policy mask 与 ordinary world settlement 保持原 owner，旧 schema 和窄 control
 继续等价，后续自然实验仍待治理完成后再评估。
+
+## 12. v0.247：中性 candidate/result 与 cognition item 必须可同时暴露
+
+v0.246 解决的是 ObjectiveItem producer 不应依赖窄 residual route；继续 source-first
+复查发现四种 graph input schema 仍互斥，导致同一 working-set owner 虽能分别保存
+entity/relation evidence、candidate-result fact 与 neutral cognition item，却不能在同一
+activation 共同暴露。v0.247 只增加 default-off composite schema，按
+`base → entity → relation → candidate-result → ObjectiveItem` 拼接既有 segments，并由
+同一 width/name builder 计算合同。stable identity、Action、target、arguments、parent、
+ordinal 与 provenance 仍是 sidecar；中性 residual 不变成 value，也不增加比较、winner、
+priority、selector、Goal、semantic stop 或 generic operator。旧 schema、checkpoint/clone、
+disabled payload 和 same-tick/fail-closed 生命周期语义保持等价；自然 X/Y 报告继续 HOLD。

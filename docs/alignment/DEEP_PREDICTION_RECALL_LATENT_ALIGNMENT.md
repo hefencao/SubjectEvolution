@@ -292,3 +292,14 @@ owner-issued carrier；该 carrier 不应被 candidate residual 的窄 ingress �
 仍保存中性 item 地址，residual route 关闭只意味着没有该类 Objective-Fact，不意味着
 operation 被删除。该切片不增加 recall bandwidth、prediction head、selector 或第二 memory，
 自然 X/Y 与深链压缩仍未资格化。
+
+## 17. v0.247：复合中性 ingress 只补齐可识别性
+
+source-first 审查进一步发现，single-segment input schema 会把 owner 已保存的
+`ObjectiveItem`、candidate-result 与 entity/relation evidence 互相排斥。新增的
+default-off composite schema 只复用同一 working-set owner 并拼接三段 neutral facts；它
+不引入第二 memory、Goal/selector/comparison、priority、semantic stop 或专用 operator。
+因此 composite 使
+`persistent item + candidate residual + entity/relation evidence` 可被同一 graph activation
+同时看见，但不表示 graph 已比较 candidate、保持 Goal、推断 relation 或完成自然
+`X/Y→A→B`。旧 schema 与 fallback/control 继续保留。

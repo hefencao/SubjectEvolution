@@ -2830,6 +2830,68 @@
         }
       ],
       "note": "v0.244 P0–P2 source-first治理问题。自然 X/Y 实验与轻量报告保持 HOLD；先在现有 arena/request/carry 边界内择一 bounded default-off lifecycle owner，并冻结 strict-prior、same-tick、identity、capacity、cost 与 legacy schema-equivalence。不得新增 Goal、priority、selector、semantic stop、第二 memory 或 ASK/CONTEST/TRANSFER/REPRODUCE operator；既有窄实现保留为 fallback/control/对照。"
+    },
+    {
+      "issue_id": "ISSUE-SUBJECT-NN-COMPOSITE-NEUTRAL-INPUT",
+      "status": "ACTIVE_P0_GOVERNANCE",
+      "question": "Can one bounded Subject Graph activation expose persistent neutral cognition items, candidate residual/result facts and entity/relation evidence together without adding a second memory, comparison or semantic solver?",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBNNCOMPOSITE-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "P0_SCHEMA_EXPOSURE_GAP",
+          "statement": "The existing owner can retain each neutral segment separately, but mutually-exclusive input schemas prevent the graph from seeing item, candidate-result and entity/relation facts in one activation; a composite schema is needed to distinguish exposure from graph computation failure.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-COGNITION-ITEM-ROUTE-DECOUPLING",
+            "EVID-SUBJECT-NN-CANDIDATE-RESULT-FACT-PERSISTENCE",
+            "EVID-SUBJECT-NN-R4-CANDIDATE-RELATION-PROVENANCE-CARRIER"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNCOMPOSITE-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "NOT_TESTED_REUSE_EXISTING_OWNER",
+          "statement": "No new owner is justified: the same bounded working-set owner already stores all three neutral segments; only the schema-gated input composition is missing.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-COGNITION-ITEM-ROUTE-DECOUPLING",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNCOMPOSITE-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NOT_TESTED_NEUTRAL_INPUT",
+          "statement": "Composite exposure carries only neutral presence, feasibility, signed residual and age facts; it does not test Goal relevance, value, reward or completion.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-COGNITION-ITEM-PERSISTENCE"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNCOMPOSITE-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_COMPONENT_ONLY",
+          "statement": "A composite input route tests exposure and lifecycle only; it makes no lifetime-learning, selection or trajectory-compression claim.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-COGNITION-ITEM-PERSISTENCE"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNCOMPOSITE-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "P0_WIDTH_ORDER_IDENTITY_CONTROLS_REQUIRED",
+          "statement": "Without a mechanically checked segment order/width and sidecar-only identity contract, composite input could silently drift feature positions or leak stable target semantics; old schema equivalence and stale/dead/remap/row-drift fail-closed controls are required.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-EMISSION-ADDRESS",
+            "EVID-SUBJECT-NN-R4-CANDIDATE-RELATION-PROVENANCE-CARRIER"
+          ],
+          "next_experiment_ids": []
+        }
+      ],
+      "note": "v0.247 source-first治理：先补 default-off composite neutral ingress，再重新审查 Goal/residual/evidence 并存。该 issue 不授权第二 memory、GoalNetwork、priority、selector、comparison、semantic stop 或 ASK/CONTEST/TRANSFER/REPRODUCE operator；自然 X/Y 实验与轻量报告继续 HOLD，既有窄实现保留为 fallback/control/对照。"
     }
   ],
   "mechanism_proposals": [
@@ -3326,6 +3388,23 @@
         "EVID-SUBJECT-NN-COGNITION-ITEM-ROUTE-DECOUPLING"
       ],
       "note": "v0.246 default-off shared-runtime route repair. Objective-item schema on + pre-mask/candidate-residual off now persists each valid no-Action ordered operation in emission order; candidate residual, policy, world settlement, sidecars, same-tick immutability and fail-closed lifecycle remain unchanged. Focused ObjectiveItem/candidate/progression regression passes. This closes only an owner/route confound; natural X/Y reports remain HOLD and no Goal/comparison/solver/value/selection claim is made."
+    },
+    {
+      "id": "MECH-SUBJECT-NN-COMPOSITE-NEUTRAL-INPUT",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "mechanism_kind": "route",
+      "statement": "Add one default-off composite input schema that reuses the existing bounded working-set owner and concatenates entity/relation, candidate-result and ObjectiveItem neutral feature segments in a stable order.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-COGNITION-ITEM-ROUTE-DECOUPLING",
+        "EVID-SUBJECT-NN-CANDIDATE-RESULT-FACT-PERSISTENCE",
+        "EVID-SUBJECT-NN-R4-CANDIDATE-RELATION-PROVENANCE-CARRIER"
+      ],
+      "existing_mechanisms_inadequate_reason": "The existing four input schemas are mutually exclusive even though the same working-set owner already stores the neutral segments separately. Without a composite schema, a graph cannot distinguish absent computation from absent simultaneous exposure of persistent cognition content, candidate residual/result facts and entity/relation evidence. Adding a second owner, selector or semantic solver would not explain this schema-level observation and would violate the observation-anchor boundary.",
+      "next_experiment_id": null,
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-COMPOSITE-NEUTRAL-INPUT"
+      ],
+      "note": "Default-off route only. Graph floats remain neutral present/feasible/residual/age features; stable identity, Action, target, arguments, parent, ordinal and provenance stay in sidecar. Old schema widths/names/checkpoint bytes and disabled payloads remain unchanged; no Goal, comparison, priority, selector, second memory or generic operator is admitted. Natural X/Y report remains HOLD."
     }
   ],
   "mechanism_admission_rule": {

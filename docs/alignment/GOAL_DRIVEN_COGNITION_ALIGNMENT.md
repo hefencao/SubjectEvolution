@@ -253,3 +253,13 @@ failure recovery；自然 X/Y 报告继续搁置。
 operation，仍以 `Action=-1`、padding、neutral residual=0 表示，且同 tick view 不变、
 下一 activation 才可见。该治理不新增 Goal owner、priority、selector、第二 memory 或
 专用 operator；自然 X/Y 报告保持 HOLD。
+
+## 16. v0.247：Goal-like carrier 与 candidate evidence 的中性共存
+
+无 Action item 的 owner 地址与 candidate residual 分别存在后，仍需避免 input schema
+互斥造成假的 exposure 缺口。v0.247 仅开放一个 default-off composite ingress，让同一
+bounded owner 在一个 activation 中顺序暴露 entity/relation、candidate-result 与
+ObjectiveItem 的中性 `present/feasible/residual/age` features。它不赋予 Goal 语义、不做
+candidate comparison/winner/priority/selector、不改变 request 持续性，也不新增第二
+memory 或 ASK/CONTEST/TRANSFER/REPRODUCE operator。完整实体求解链与自然 X/Y 报告仍
+保持 HOLD。

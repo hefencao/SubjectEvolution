@@ -927,6 +927,23 @@
       ],
       "supports": "When the objective-item schema is enabled but pre-mask/candidate-residual ingress is disabled, each valid graph-emitted no-Action ordered operation still receives at most one owner-issued neutral item in emission order; existing candidate residual, policy, world settlement and structural sidecar owners remain independent.",
       "does_not_support": "Goal persistence or completion, residual-as-value/reward, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operators, natural X/Y→A→B, failure-conditioned recovery, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Same-tick views remain immutable and stale/dead/remapped/ambiguous references fail closed."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-COMPOSITE-NEUTRAL-INPUT",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "owner": "Existing SubjectVMEntityRelationWorkingSetOwner with a schema-gated composite input builder; no second memory, selector, comparison or Goal owner",
+      "source_docs": [
+        "docs/迭代/v0.247_实体中性复合输入共存治理.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md",
+        "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
+        "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
+        "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md"
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-COMPOSITE-NEUTRAL-INPUT"
+      ],
+      "supports": "A default-off composite schema exposes existing entity/relation references, candidate-result neutral facts and ObjectiveItem neutral facts in one stable base→entity→relation→candidate-result→ObjectiveItem input order, while reusing the same bounded working-set owner and preserving structural sidecars.",
+      "does_not_support": "Goal persistence or completion, residual-as-value/reward, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operators, natural X/Y→A→B, failure-conditioned recovery, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Legacy schemas, disabled payloads and narrow implementations remain fallback/control/对照."
     }
   ]
 }

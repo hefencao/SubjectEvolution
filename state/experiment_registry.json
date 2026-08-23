@@ -4033,6 +4033,49 @@
       "next_experiment_ids": [],
       "interpretation": "已执行、独立复核并完成 closeout。16 个 source 均完成 512 ticks；18,725 条 identity-bound targeted candidate 中出现 19 条 folded different-target transition（5/16 seeds），其中 3 条带 negative residual observer 字段，ordinary failure→different target=0，relation bridge=0，1,428 条 residual unavailable 均为 lifecycle-marked absence。按当前治理口径，这满足最低限度的粗粒度 X/Y→A→B 类 target-address exposure 观察条件；但不构成完整/语义 X/Y→A→B、failure recovery、relation inference、Goal、comparison、solver、value、selection、generalization 或 topology 资格。relation bridge=0 不是 relation negative；既有窄实现继续作为 fallback/control/对照。",
       "result_summary": "正式 panel 原始 bundle 位于项目外 /tmp/se-xyab-natural-panel-live.CJ1uMa；16/16 report checksum、seed/tick/合同独立复核通过，aggregate analyzer 重算一致。结果 owner 为 docs/results/SUBJECT_NN_XYAB_NATURAL_TRAJECTORY_OBSERVER.md。v0.241 carrier 后 compatibility/replay 仍按同合同得到 23 条 folded transition（5/16 seeds），replay aggregate SHA-256 为 fcdd76c948c54e6b3240957783dfabd62d95932de0232d4695db7ab3a09c6b27，正式 bundle 不被覆盖；closeout 只关闭该 recording-only 实验，不关闭语义能力。"
+    },
+    {
+      "id": "SUBJECT-NN-COMPOSITE-NEUTRAL-INPUT",
+      "status": "COMPLETE_COMPONENT_SUPPORTED",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "source_doc": "docs/迭代/v0.247_实体中性复合输入共存治理.md",
+      "purpose": "Govern and implement one default-off composite graph input schema so existing neutral ObjectiveItem, candidate-result and entity/relation working-set facts can coexist in one activation without adding a semantic solver or second memory.",
+      "stop_conditions": [
+        "Stop if Goal, correct target/query/Action, priority, winner, value/reward or experiment answers enter graph input.",
+        "Stop if a second owner, memory, selector, comparator, semantic stop or X/Y-specific operator is introduced.",
+        "Stop if stable sidecar identity leaks into float features, stale/dead/remapped references are guessed, or old schema width/name/checkpoint/disabled semantics drift.",
+        "Stop if natural X/Y reports are resumed or tuned before focused, governance and shared-runtime bounded FULL validation completes."
+      ],
+      "support_conditions": [
+        "Composite schema exposes base→entity→relation→candidate-result→ObjectiveItem neutral segments with mechanically checked width and names.",
+        "The existing bounded working-set owner and checkpoint/clone/lifecycle contracts are reused; same-tick views remain immutable and invalid references fail closed.",
+        "Legacy/single-segment schemas and narrow fallback/control paths remain behaviorally equivalent."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNCOMPOSITE-A-EXPOSURE",
+        "HYP-SUBNNCOMPOSITE-B-OWNER",
+        "HYP-SUBNNCOMPOSITE-C-VALUE",
+        "HYP-SUBNNCOMPOSITE-D-SELECTION",
+        "HYP-SUBNNCOMPOSITE-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "default-off shared-runtime input route reusing existing SubjectVMEntityRelationWorkingSetOwner; no natural experiment",
+      "mechanism_admission": {
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-COGNITION-ITEM-ROUTE-DECOUPLING",
+          "EVID-SUBJECT-NN-CANDIDATE-RESULT-FACT-PERSISTENCE",
+          "EVID-SUBJECT-NN-R4-CANDIDATE-RELATION-PROVENANCE-CARRIER"
+        ],
+        "existing_mechanisms_inadequate_reason": "The existing four input schemas are mutually exclusive even though the same working-set owner already stores the neutral segments separately; without a composite schema simultaneous exposure cannot be distinguished from missing graph computation."
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-COMPOSITE-NEUTRAL-INPUT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "Focused composite/legacy/checkpoint/clone regression passes; governance check passes; shared-runtime bounded core FULL completes 58/58 batches with complete=true and passed=true. The default-off route exposes only neutral segments and leaves natural X/Y and all reports on HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": []
     }
   ]
 }

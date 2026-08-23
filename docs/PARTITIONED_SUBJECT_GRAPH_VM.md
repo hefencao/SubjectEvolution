@@ -338,7 +338,9 @@ VM 自身不得把 assessment、source-count、result label 或 observer utility
 - 自动 keep/revert；
 - 永久 retention；
 - learned attention/addressing weight；
-- Goal 与 feasibility/prediction residual 的并存生产路径；
+- Goal 语义与 feasibility/prediction residual 的并存求解路径；default-off composite
+  ingress 现在只允许中性 ObjectiveItem、candidate-result 与 entity/relation features
+  共存，不提供 Goal owner 或 comparison；
 - current-fact/Goal/candidate comparison 语义的 automatic selected-recall/multi-evidence working-set 求解，以及 ordinary Action generic target consumer；v0.225/v0.227/v0.230 仅提供显式 identity/provenance 的 bounded 逐事件接线；
 - `Action + target + bounded arguments` 的 pre-mask candidate prediction；
 - generic CognitionOperation route/address 与一次 activation 多 operation emission；

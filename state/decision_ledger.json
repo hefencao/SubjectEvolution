@@ -2299,6 +2299,18 @@
       ],
       "source_doc": "docs/迭代/v0.246_实体中性认知条目生产路由治理.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-COMPOSITE-NEUTRAL-INPUT",
+      "status": "P0_COMPONENT_ADMITTED_DEFAULT_OFF",
+      "decision": "v0.247 source-first 审查确认四种既有 graph input schema 互斥，使同一个 bounded working-set owner 虽能分别保存 entity/relation evidence、candidate-result facts 与 neutral ObjectiveItems，却不能在同一 activation 同时暴露它们。准入一个 default-off composite schema，复用同一 owner，按 base→entity→relation→candidate-result→ObjectiveItem 拼接既有 neutral segments；不新增 owner、memory、Goal、comparison、winner、priority、selector、semantic stop 或 ASK/CONTEST/TRANSFER/REPRODUCE operator。stable identity、Action、target、arguments、parent、ordinal、provenance 继续留在 sidecar，旧 schema/width/checkpoint/disabled payload 与生命周期 fail-closed 合同保持不变。自然 X/Y 实验与轻量报告继续 HOLD，完成 focused、治理和 shared-runtime bounded FULL 后再复查。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-COGNITION-ITEM-ROUTE-DECOUPLING",
+        "EVID-SUBJECT-NN-CANDIDATE-RESULT-FACT-PERSISTENCE",
+        "EVID-SUBJECT-NN-R4-CANDIDATE-RELATION-PROVENANCE-CARRIER"
+      ],
+      "source_doc": "docs/迭代/v0.247_实体中性复合输入共存治理.md",
+      "next_experiment_ids": []
     }
   ]
 }

@@ -3308,6 +3308,28 @@
       ],
       "result": "Focused ObjectiveItem/candidate-result/progression regression: 22 passed; legacy QC0 adapter and related prediction regression: 29 passed. New route test confirms objective-item schema on with pre-mask and candidate-residual ingress off still retains three no-Action items with Action=-1 and residual=0. Shared-runtime bounded core FULL completed 58/58 batches with complete=true and passed=true; governance check passed. This closes only the owner/route repair and does not change any experiment/report qualification.",
       "claim_boundary": "Default-off shared-runtime owner/route repair only; no Goal, residual usefulness, candidate comparison, failure recovery, natural X/Y solving, value, solver, planning, trajectory compression, selection, generalization or topology claim. Natural X/Y and OA0 reports remain HOLD."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-COMPOSITE-NEUTRAL-INPUT",
+      "experiment_id": null,
+      "class": "IMPLEMENTATION_TEST",
+      "status": "SUPPORTED_DEFAULT_OFF_FULL_VALIDATED",
+      "summary": "v0.247 implements one default-off composite input schema by reusing the existing bounded working-set owner and exposing entity/relation, candidate-result and ObjectiveItem neutral feature segments together in stable base→entity→relation→candidate-result→ObjectiveItem order. Focused composite/legacy/checkpoint/clone regressions pass, governance check passes, and the impact-required shared-runtime bounded core FULL completes 58/58 batches with complete=true and passed=true; no natural experiment or report qualification is authorized.",
+      "artifacts": [
+        "src/se/subject_vm/config.py",
+        "src/se/subject_vm/ports.py",
+        "src/se/subject_vm/__init__.py",
+        "src/se/runtime/subject_vm_activation.py",
+        "tests/test_subject_vm_composite_neutral_input.py",
+        "tests/test_version_consistency.py",
+        "docs/迭代/v0.247_实体中性复合输入共存治理.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md",
+        "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
+        "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
+        "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
+        ".validation/FULL_TEST_REPORT.json"
+      ],
+      "claim_boundary": "Governance/implementation evidence only: no Goal persistence or completion, residual-as-value/reward, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operator, natural X/Y→A→B, failure recovery, solver/planning/value/Q, trajectory compression, selection, generalization or topology claim."
     }
   ]
 }
