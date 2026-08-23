@@ -2147,6 +2147,18 @@
       "next_experiment_ids": [
         "SUBJECT-NN-WORLD-INTENT"
       ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-OBJECTIVE-ITEM-EMISSION-ADDRESS",
+      "status": "P0_COMPONENT_SUPPORTED_DEFAULT_OFF",
+      "decision": "接受 v0.238.0 ObjectiveItem logical emission-address 修复作为既有 R2/ObjectiveItem owner 上的 default-off shared-runtime 组件：neural item feature 的 emission-order logical position 与 operation token port 使用同一顺序，binding 再映射到真实 physical slot 后读取 identity/target sidecar。该修复只关闭 eviction/slot-reuse 的通用 addressing 与证据完整性错绑，不新增 comparison、winner、priority、selector、Goal、solver 或 generic operator；空、stale、ambiguous、row/lifecycle-invalid 引用继续 fail-closed，已有窄实现、旧 schema、width-74 control 与 recording-only 面板保留为 fallback/control/对照。focused regressions、governance check 与 impact-required bounded core FULL（266 files、58/58 batches）通过。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-EMISSION-ADDRESS"
+      ],
+      "source_doc": "docs/迭代/v0.239_实体WorldIntent中性candidate轨迹观察治理.md",
+      "next_experiment_ids": [
+        "SUBJECT-NN-WORLD-INTENT"
+      ]
     }
   ]
 }

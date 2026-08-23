@@ -2183,25 +2183,36 @@ def bind_operation_references(
         item_counts = item_positive.sum(axis=1)
         item_single = emitted & (item_counts == 1)
         item_multi = emitted & (item_counts > 1)
-        item_slot_guess = np.argmax(item_positive, axis=1).astype(np.int16)
+        # ObjectiveItem neural features are exposed in emission order, while
+        # the bounded owner stores items in reusable physical slots.  The
+        # token port therefore denotes a *logical* emission position; map it
+        # back to the retained physical slot before exposing any structural
+        # sidecar.  This keeps eviction/slot reuse from rebinding a logical
+        # item to the newest occupant of an old slot.
+        item_logical_position = np.argmax(item_positive, axis=1).astype(np.int16)
         item_present = normalized_view.objective_item_identity != 0
         bound_items = np.zeros(normalized_view.row_count, dtype=bool)
         item_invalid[item_multi] = True
         if np.any(item_single):
-            candidate_slots = item_slot_guess[item_single]
-            candidate_rows = row_indices[item_single]
-            in_range = candidate_slots < item_present.shape[1]
-            if np.any(in_range):
-                selected_positions = np.flatnonzero(item_single)[in_range]
-                bound_items[selected_positions] = item_present[
-                    candidate_rows[in_range], candidate_slots[in_range]
+            for operation_position in np.flatnonzero(item_single).tolist():
+                row = int(operation_position)
+                active_slots = np.flatnonzero(item_present[row])
+                active_slots = active_slots[
+                    np.argsort(
+                        normalized_view.objective_item_emission_sequences[row, active_slots],
+                        kind="stable",
+                    )
                 ]
-            # Exactly one emitted slot that is empty/stale is an invalid
-            # continuation, not an ordinary candidate with the item silently
-            # removed.
-            single_positions = np.flatnonzero(item_single)
-            item_invalid[single_positions[~bound_items[single_positions]]] = True
-        item_slots[bound_items] = item_slot_guess[bound_items]
+                logical_position = int(item_logical_position[row])
+                if logical_position >= int(active_slots.size):
+                    # Exactly one emitted logical port that has no retained
+                    # item is an invalid continuation, not an ordinary
+                    # candidate with the item silently removed.
+                    item_invalid[row] = True
+                    continue
+                physical_slot = int(active_slots[logical_position])
+                bound_items[row] = True
+                item_slots[row] = np.int16(physical_slot)
         if np.any(bound_items):
             bound_rows = row_indices[bound_items]
             bound_slots = item_slots[bound_items]

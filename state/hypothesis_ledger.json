@@ -2560,7 +2560,8 @@
             "EVID-SUBJECT-NN-CANDIDATE-RESULT-FACT-PERSISTENCE",
             "EVID-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE",
             "EVID-SUBJECT-NN-R5-STAGE-B-FORMAL",
-            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION"
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-EMISSION-ADDRESS"
           ],
           "next_experiment_ids": [
             "SUBJECT-NN-WORLD-INTENT"
@@ -3110,6 +3111,22 @@
         "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FEEDBACK-CONTEXT"
       ],
       "note": "Default-off component validated by the impact-required bounded core FULL (263 files, 58/58 batches). Exact parent/event/tick/success, stale/dead/remap/row-drift/zero fail-closed behavior and old-schema/checkpoint equivalence hold. Existing one-latest, SHARE, R3/E2/E3/E4/E5/R5 and recording-only paths remain fallback/control; generic request/contest/transfer/reproduction and natural X/Y→A→B remain open."
+    },
+    {
+      "id": "MECH-SUBJECT-NN-OBJECTIVE-ITEM-EMISSION-ADDRESS",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "mechanism_kind": "owner",
+      "statement": "Align the existing ObjectiveItem neural logical emission address with the retained physical slot owner: expose item features in emission sequence order, then map an operation token's logical position back to the matching live slot before reading identity and target sidecars.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION",
+        "EVID-SUBJECT-NN-CANDIDATE-RESULT-FACT-PERSISTENCE"
+      ],
+      "existing_mechanisms_inadequate_reason": "The existing bounded ObjectiveItem owner retained stable items and exact sidecars, but neural feature exposure used emission order while operation binding treated the token port as a physical slot. Oldest eviction followed by slot reuse could therefore silently bind a logical item to a newer occupant, leaving the generic continuation owner present but its address evidence invalid. A small owner-side address translation is required; adding comparison, priority, selector or a fixture-specific solver would not explain this lifecycle/addressing observation.",
+      "next_experiment_id": "SUBJECT-NN-WORLD-INTENT",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-EMISSION-ADDRESS"
+      ],
+      "note": "Default-off shared-runtime addressing/identity-integrity component only. Emission sequence remains causal order rather than priority; empty, stale, ambiguous and row/lifecycle-invalid references fail closed. Existing narrow implementations, legacy schemas, width-74 controls and recording-only panels remain fallback/control/对照; no Goal/completion, residual-as-value, candidate comparison, generic request/contest/transfer/reproduction operator, natural X/Y→A→B, solver, planning, value, selection, generalization or topology claim is made."
     }
   ],
   "mechanism_admission_rule": {

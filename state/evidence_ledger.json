@@ -3058,6 +3058,26 @@
         "docs/SCIENTIFIC_ISSUES.md"
       ],
       "claim_boundary": "Study-local recording-only exposure and identifiability evidence: a target transition is not failure recovery, Goal persistence/completion, candidate comparison/ranking/priority, generic request/contest/transfer/reproduction operator, relation inference, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Existing narrow implementations, the width-74 control and the older target-switch observer remain fallback/control/对照."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-OBJECTIVE-ITEM-EMISSION-ADDRESS",
+      "experiment_id": "SUBJECT-NN-WORLD-INTENT",
+      "class": "IMPLEMENTATION_TEST",
+      "status": "SUPPORTED_DEFAULT_OFF_FULL_VALIDATED",
+      "summary": "v0.238.0 fixes a generic ObjectiveItem addressing seam: neural item values are ordered by emission sequence, while operation token ports now resolve the corresponding logical position back to the retained physical slot before sidecar binding. Focused ObjectiveItem/working-set/world-intent/version regressions pass, and the impact-required bounded core FULL passes all 266 core files in 58/58 batches. Initial contiguous slots, eviction/slot reuse, stale/ambiguous references and legacy schemas remain fail-closed/equivalent.",
+      "artifacts": [
+        "src/se/subject_vm/entity_relation_working_set.py",
+        "tests/test_subject_vm_objective_item_progression.py",
+        "tests/test_subject_vm_entity_relation_working_set.py",
+        "tests/test_subject_vm_candidate_result_persistence.py",
+        "tests/test_subject_vm_world_intent_owner.py",
+        "tests/test_subject_vm_objective_item_trajectory_panel.py",
+        "tests/test_version_consistency.py",
+        "docs/迭代/v0.239_实体WorldIntent中性candidate轨迹观察治理.md",
+        "docs/PROJECT_STATUS.md",
+        "docs/SCIENTIFIC_ISSUES.md"
+      ],
+      "claim_boundary": "Default-off shared-runtime addressing/identity-integrity component only: no Goal/completion semantics, residual-as-value/reward, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operator, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology claim. Existing narrow implementations remain fallback/control/对照."
     }
   ]
 }

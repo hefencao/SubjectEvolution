@@ -835,6 +835,16 @@
       ],
       "supports": "A wider recording-only view retains ordinary and non-ordinary graph candidates with non-zero targets, joins stable proposer identity only through unique candidate policy_intent_id/intent_id to ObjectiveEvent.entity_id, matches residual only by exact row/action/target/cognition_ordinal, folds repeated target emissions into descriptive episodes, and classifies unavailable residual sidecars as absent-source, key-missing, target-mismatch or key-ambiguous without guessing lifecycle causes",
       "does_not_support": "Failure-conditioned recovery, natural target switching, X/Y→A→B, Goal persistence or completion, candidate comparison/ranking/priority, generic request/contest/transfer/reproduction operator, relation inference, solver/planning/value/Q, trajectory compression, selection, generalization or topology. The 16-transition observation is not a qualification gate; existing narrow one-latest, R3/E2/E3/E4/E5/R5, v0.224, ObjectiveItem, feedback-context and width-74 panels remain fallback/control/对照."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-OBJECTIVE-ITEM-EMISSION-ADDRESS",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "owner": "Existing ObjectiveItem neural feature view plus exact operation-reference binding; no comparison, priority, selector or second memory",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-EMISSION-ADDRESS"
+      ],
+      "supports": "ObjectiveItem token ports denote logical emission positions matching neural feature order; binding maps that position by emission sequence back to the retained physical slot before reading stable identity/target sidecars, so oldest eviction and slot reuse cannot silently rebind a logical item",
+      "does_not_support": "Goal persistence or completion, residual-as-value/reward, candidate comparison/ranking/priority, generic request/contest/transfer/reproduction operators, relation inference, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Empty, stale, ambiguous and lifecycle-invalid references remain fail-closed; existing narrow implementations, legacy schemas and recording-only panels remain fallback/control/对照."
     }
   ]
 }

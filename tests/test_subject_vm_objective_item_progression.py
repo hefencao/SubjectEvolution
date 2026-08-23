@@ -310,6 +310,53 @@ def test_ordered_operation_can_address_exact_objective_item_sidecar() -> None:
     assert stale.objective_item_reference_invalid.tolist() == [True]
 
 
+def test_objective_item_reference_ports_follow_emission_order_after_eviction() -> None:
+    owner = _owner(capacity=3)
+    _emit(owner, residual=-0.1, ordinal=1)
+    first = owner.view(ROWS, tick=1).normalized()
+    first_id = int(first.objective_item_identity[0, 0])
+    _emit(owner, residual=-0.2, ordinal=2)
+    second = owner.view(ROWS, tick=1).normalized()
+    second_id = int(second.objective_item_identity[0, 1])
+    _emit(owner, residual=-0.3, ordinal=3)
+    _emit(owner, residual=-0.4, ordinal=4)
+
+    view = owner.view(ROWS, tick=1).normalized()
+    assert first_id not in view.objective_item_identity[0].tolist()
+    assert second_id in view.objective_item_identity[0].tolist()
+    # Neural features are ordered by emission sequence, while storage slots
+    # are reused after eviction.  The first logical port therefore addresses
+    # the retained second item, not the newly reused physical slot zero.
+    logical_features = view.neural_objective_item_values().reshape(1, 3, -1)[0]
+    np.testing.assert_allclose(logical_features[:, 2], [-0.2, -0.3, -0.4])
+
+    base = _r2_config()
+    activation = replace(
+        base.activation,
+        input_port_schema=SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA,
+        objective_item_capacity=3,
+        objective_item_reference_token_ports=(4, 5, 6),
+    )
+    operation_tokens = np.zeros((1, 8), dtype=np.float32)
+    operation_tokens[0, 4] = 1.0  # logical emission-order item position zero
+    operation = SubjectVMCognitionOperationBatch(
+        schema=SUBJECT_VM_COGNITION_OPERATION_SCHEMA,
+        operation_source="neutral-item-emission-order-test",
+        tick=1,
+        rows=ROWS,
+        cognition_ordinals=np.asarray([2], dtype=np.uint8),
+        emitted=np.asarray([True], dtype=bool),
+        operation_tokens=operation_tokens,
+        query_coordinate_mask=np.asarray(
+            [[False, False, False, False, False, False, False, True]],
+            dtype=bool,
+        ),
+    )
+    bound = bind_operation_references(operation, view, activation_cfg=activation)
+    assert bound.objective_item_reference_slots.tolist() == [1]
+    assert bound.objective_item_reference_ids.tolist() == [second_id]
+
+
 def test_exact_item_continuation_becomes_ordinary_candidate_with_parent_provenance() -> None:
     owner = _owner(capacity=3)
     owner.record_candidate_references(
