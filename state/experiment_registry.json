@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-XYAB-NATURAL-TRAJECTORY",
+  "active_experiment_id": "PRED-OA0",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -2789,7 +2789,7 @@
     },
     {
       "id": "PRED-OA0",
-      "status": "TARGET_FROZEN_UNRUN",
+      "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.200_PRED_OA0_客观预测证据过程评价.md",
       "purpose": "Test whether an exact prediction cognition carrier can receive process assessment from later realized Objective-Fact settlement through existing P1 and PRED-PC0 records, without a manual task answer or new teacher owner.",
@@ -2853,14 +2853,16 @@
       "evidence_ids": [
         "EVID-PRED-OA0-OWNER-AUDIT",
         "EVID-PRED-OA0-DIAGNOSTIC",
-        "EVID-PRED-OA0-TARGET-FREEZE"
+        "EVID-PRED-OA0-TARGET-FREEZE",
+        "EVID-PRED-OA0-DEVELOPMENT",
+        "EVID-PRED-OA0-INDEPENDENT"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
       "next_experiment_ids": [],
       "target_path": "studies/d1z_subject_vm_objective_process_assessor_poa0_v1/target.json",
       "target_identity": "77b2404875e753999f37704a7437b478dd34ff0bf926d973b7b5e3cfe494915f",
-      "target_freeze_commit": "PENDING_TARGET_FREEZE_COMMIT",
+      "target_freeze_commit": "49ff7f6d885090696f0b399628db56416f86d30a",
       "resource_policy": {
         "parallel_workers_required": true,
         "required_worker_flags": [
@@ -2868,7 +2870,17 @@
         ]
       },
       "runbook": "studies/d1z_subject_vm_objective_process_assessor_poa0_v1/LOCAL_RUN_COMMANDS.md",
-      "interpretation": "Pre-freeze diagnostic 74491..74500 is preserved and excluded. Canonical target 77b2404875e753999f37704a7437b478dd34ff0bf926d973b7b5e3cfe494915f is frozen; fresh 74501..74508 are authorized but unrun pending execution and independent assessment."
+      "fresh_seeds": [
+        74501,
+        74502,
+        74503,
+        74504,
+        74505,
+        74506,
+        74507,
+        74508
+      ],
+      "interpretation": "Fresh 74501..74508 canonical development and independent raw-only assessment are 8/8. Objective settlement matches manual residual reference; shuffled identity is non-equivalent; settlement-cut learned delta is exact zero; serial/time/provenance, Action isolation and native-write cuts pass. Qualified only for bounded objective prediction process-assessment transport, not autonomous assessor authority, Goal usefulness or natural entity solving."
     },
     {
       "id": "SUBJECT-NN-R0",

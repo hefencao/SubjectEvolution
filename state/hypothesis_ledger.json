@@ -2210,21 +2210,21 @@
     },
     {
       "issue_id": "ISSUE-PRED-ENDOGENOUS-ASSESSOR",
-      "status": "HOLD_USER_REPRIORITIZED",
+      "status": "OBJECTIVE_PREDICTION_ASSESSOR_BOUNDED_SUPPORTED_OTHER_ASPECTS_OPEN",
       "question": "Can objective/world, knowledge/social and separated self evidence replace manual process scorers while preserving exact cognition identity, provenance, confidence and horizon?",
       "competing_explanations": [
         {
           "id": "HYP-PREDASSR-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "OBJECTIVE_PREDICTION_EXPOSURE_DIAGNOSTIC_SUFFICIENT_PREREG_PENDING",
+          "status": "OBJECTIVE_PREDICTION_EXPOSURE_FRESH_DEVELOPMENT_SUPPORTED",
           "statement": "Existing prediction commitments may already receive enough later realized Objective-Fact settlements to create bounded prediction-aspect assessment without additional exposure machinery.",
           "evidence_ids": [
             "EVID-PRED-OA0-OWNER-AUDIT",
-            "EVID-PRED-OA0-DIAGNOSTIC"
+            "EVID-PRED-OA0-DIAGNOSTIC",
+            "EVID-PRED-OA0-DEVELOPMENT",
+            "EVID-PRED-OA0-INDEPENDENT"
           ],
-          "next_experiment_ids": [
-            "PRED-OA0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDASSR-B-OWNER",
@@ -2234,11 +2234,10 @@
           "evidence_ids": [
             "EVID-PRED-OA0-OWNER-AUDIT",
             "EVID-PRED-PC0-DEVELOPMENT",
-            "EVID-PRED-P1-DEVELOPMENT"
+            "EVID-PRED-P1-DEVELOPMENT",
+            "EVID-PRED-OA0-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-OA0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDASSR-C-SEMANTIC-VALIDITY",
@@ -2247,7 +2246,8 @@
           "statement": "Prediction residual has coordinate-preserving objective semantics without assigning Objective-Fact value, but request/Goal usefulness and knowledge/self source reliability remain separate open semantic-validity problems.",
           "evidence_ids": [
             "EVID-PRED-OA0-OWNER-AUDIT",
-            "EVID-PRED-GOAL-PC1-DEVELOPMENT"
+            "EVID-PRED-GOAL-PC1-DEVELOPMENT",
+            "EVID-PRED-OA0-DEVELOPMENT"
           ],
           "next_experiment_ids": []
         },
@@ -2264,15 +2264,15 @@
         {
           "id": "HYP-PREDASSR-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "DIAGNOSTIC_GUARDS_SUPPORTED_FRESH_PENDING",
+          "status": "FRESH_IDENTIFIABILITY_SUPPORTED_BOUNDED",
           "statement": "Same-row or same-tick pairing can masquerade as endogenous assessment; exact commitment serial, later world provenance, reciprocal routes, shuffled identity and settlement-cut controls are required.",
           "evidence_ids": [
             "EVID-PRED-OA0-OWNER-AUDIT",
-            "EVID-PRED-OA0-DIAGNOSTIC"
+            "EVID-PRED-OA0-DIAGNOSTIC",
+            "EVID-PRED-OA0-DEVELOPMENT",
+            "EVID-PRED-OA0-INDEPENDENT"
           ],
-          "next_experiment_ids": [
-            "PRED-OA0"
-          ]
+          "next_experiment_ids": []
         }
       ]
     },

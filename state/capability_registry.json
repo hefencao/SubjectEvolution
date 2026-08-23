@@ -875,6 +875,24 @@
       ],
       "supports": "The frozen role-neutral panel and v0.241 compatibility replay show a non-zero folded different-target transition phenomenon (19 in the formal bundle and 23 in replay, each across 5/16 seeds). This is sufficient to retain and name a coarse X/Y→A→B-like target-address exposure for architecture-boundary review, without injecting roles, Goal, correct target or solver semantics.",
       "does_not_support": "A complete or semantic X/Y→A→B chain, failure-conditioned recovery, relation inference or bridge competence, Goal persistence/completion, candidate comparison/ranking/priority, value/reward, generic request/contest/transfer/reproduction operator, solver/planning/Q, trajectory compression, selection, generalization or topology. Existing narrow implementations remain fallback/control/对照."
+    },
+    {
+      "id": "CAP-PRED-OA0-OBJECTIVE-ASSESSOR",
+      "status": "DEVELOPMENT_SUPPORTED_BOUNDED",
+      "owner": "Study-local adapter joining existing P1 prediction settlement to PRED-PC0 identity-bound process-credit records; no shared teacher/critic/value owner",
+      "source_docs": [
+        "docs/results/PRED_OA0_OBJECTIVE_ASSESSOR_DEVELOPMENT.md",
+        "docs/迭代/v0.200_PRED_OA0_客观预测证据过程评价.md"
+      ],
+      "evidence_ids": [
+        "EVID-PRED-OA0-DEVELOPMENT",
+        "EVID-PRED-OA0-INDEPENDENT"
+      ],
+      "limits": [
+        "One bounded Objective-Fact prediction aspect and fixed two-route fixture only",
+        "Manual residual reference remains a training-side benchmark",
+        "No autonomous assessor authority, request/Goal usefulness, natural entity solving, value/reward, planner/Q, Desire or topology claim"
+      ]
     }
   ]
 }

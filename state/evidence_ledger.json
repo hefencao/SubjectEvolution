@@ -3164,6 +3164,34 @@
         "docs/迭代/v0.200_PRED_OA0_客观预测证据过程评价.md"
       ],
       "claim_boundary": "Target identity only; no fresh development support, objective assessor qualification or Goal/natural-solving claim."
+    },
+    {
+      "id": "EVID-PRED-OA0-DEVELOPMENT",
+      "experiment_id": "PRED-OA0",
+      "class": "DEVELOPMENT",
+      "status": "SUPPORTED_8_OF_8",
+      "summary": "Fresh 74501..74508 under target 77b2404875e753999f37704a7437b478dd34ff0bf926d973b7b5e3cfe494915f are 8/8 supported. Objective settlement assessment matches manual residual reference; maximum objective MAE is 2.7823448181196753e-05, minimum reciprocal route margin is 0.7999721765518188, shuffled minimum MAE is 2.7998536109924315, settlement-cut MAE is 0.8 with exact-zero learned delta, all evidence/action/write guards pass.",
+      "artifacts": [
+        "docs/results/PRED_OA0_OBJECTIVE_ASSESSOR_DEVELOPMENT.md",
+        "/tmp/pred_oa0_development_49ff7f6d/development_report.json",
+        "/tmp/pred_oa0_development_49ff7f6d/execution.json"
+      ],
+      "result_root": "/tmp/pred_oa0_development_49ff7f6d",
+      "report_sha256": "9e99f28067a05b2920556df7c9b37213d10cc1c92ed413eea0a876fe8c827",
+      "claim_boundary": "Bounded objective prediction settlement→identity-bound process-credit composition only; no autonomous assessor authority, Goal semantics, request usefulness, natural entity solving, value/reward, planner/Q, Desire or topology claim."
+    },
+    {
+      "id": "EVID-PRED-OA0-INDEPENDENT",
+      "experiment_id": "PRED-OA0",
+      "class": "INDEPENDENT_RAW_ONLY_ASSESSMENT",
+      "status": "SUPPORTED_8_OF_8_ALL_GATES",
+      "summary": "Independent assessor recomputes all frozen OA0 gates from raw records without calling canonical assess_record(); all 8 fresh sources pass and target identity matches.",
+      "artifacts": [
+        "/tmp/pred_oa0_development_49ff7f6d/independent_assessment.json"
+      ],
+      "result_root": "/tmp/pred_oa0_development_49ff7f6d",
+      "report_sha256": "834f3a44edbbb692d0c11cf9528bef2c4d676de12b11395c1dbf3bf0e75b0562",
+      "claim_boundary": "Independent result reproduction only; no additional objective assessor or Goal capability claim."
     }
   ]
 }

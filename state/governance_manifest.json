@@ -33,8 +33,8 @@
   "active_task": {
     "id": "PRED-OA0",
     "type": "EXPERIMENT",
-    "status": "TARGET_FROZEN_UNRUN",
-    "purpose": "Resume the explicitly reprioritized Goal line by freezing and running the bounded objective-settlement assessor successor. This study only composes existing prediction settlement and identity-bound process credit; it does not add a Goal/teacher/value/planner/operator owner or claim natural entity solving."
+    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
+    "purpose": "PRED-OA0 completed the explicitly reprioritized Goal-line successor: an existing prediction cognition carrier received later Objective-Fact settlement process assessment through exact identity/serial/provenance/time joins. This remains a bounded assessor-transport result, not autonomous Goal or natural entity solving."
   },
   "active_experiment_id": "PRED-OA0",
   "next_experiment_ids": [],
@@ -179,7 +179,8 @@
     "DEC-SUBJECT-NN-R4-CANDIDATE-RELATION-PROVENANCE-CARRIER",
     "DEC-SUBJECT-NN-XYAB-COARSE-EXPOSURE-ACCEPTANCE",
     "DEC-SUBJECT-NN-XYAB-NATURAL-TRAJECTORY-CLOSEOUT",
-    "DEC-PRED-OA0-TARGET-FREEZE"
+    "DEC-PRED-OA0-TARGET-FREEZE",
+    "DEC-PRED-OA0-DEVELOPMENT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
