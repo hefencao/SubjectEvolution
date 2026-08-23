@@ -13,10 +13,12 @@ from se.env.niches import RESOURCE_CHANNELS
 from ..subject_vm import (
     SUBJECT_VM_COGNITIVE_MICROSTEP_ORDERED_BUDGET_SCHEMA,
     SUBJECT_VM_ACTION_CANDIDATE_SCHEMA,
+    SUBJECT_VM_CANDIDATE_RESULT_ARGUMENT_WIDTH,
     SubjectVMRuntime,
     SubjectVMCandidateResidualBatch,
     SubjectVMThoughtEventRecallRequest,
     build_objective_input_ports,
+    subject_vm_candidate_result_input_enabled,
     subject_vm_candidate_residual_ingress_enabled,
 )
 from ..subject_vm.activation_contribution import SubjectVMActivationContributionBatch
@@ -714,6 +716,45 @@ def _stage_pre_mask_candidate_residuals(
                 world_subject_ids=world_subject_ids,
                 tick=int(simulation.tick),
             )
+    if subject_vm_candidate_result_input_enabled(runtime.cfg.activation):
+        # Persist the result beside the addressed entity slot.  The bounded
+        # owner keeps one latest result per slot; it does not compare or rank
+        # duplicate candidates and it never turns residual into utility.
+        argument_width = SUBJECT_VM_CANDIDATE_RESULT_ARGUMENT_WIDTH
+        result_coordinates = np.full(
+            (normalized.rows.size, argument_width), -1, dtype=np.int16
+        )
+        result_values = np.zeros(
+            (normalized.rows.size, argument_width), dtype=np.float32
+        )
+        source_width = int(np.asarray(evaluated.argument_coordinates).shape[1])
+        if source_width > argument_width:
+            raise ValueError("candidate-result argument width exceeds bounded owner capacity")
+        result_coordinates[:, :source_width] = np.asarray(
+            evaluated.argument_coordinates, dtype=np.int16
+        )
+        result_values[:, :source_width] = np.asarray(
+            evaluated.argument_values, dtype=np.float32
+        )
+        runtime.record_candidate_results(
+            rows=np.asarray(evaluated.rows, dtype=np.int32),
+            present=np.asarray(evaluated.present, dtype=bool),
+            feasible=np.asarray(evaluated.feasible, dtype=bool),
+            residuals=np.asarray(evaluated.residuals, dtype=np.float32),
+            action_ids=np.asarray(evaluated.action_ids, dtype=np.int16),
+            entity_reference_slots=np.asarray(
+                evaluated.entity_reference_slots, dtype=np.int16
+            ),
+            entity_reference_entity_ids=np.asarray(
+                evaluated.entity_reference_entity_ids, dtype=np.uint64
+            ),
+            argument_coordinates=result_coordinates,
+            argument_values=result_values,
+            cognition_ordinals=np.asarray(
+                evaluated.cognition_ordinals, dtype=np.int32
+            ),
+            tick=int(simulation.tick),
+        )
     runtime.stage_candidate_residuals_for_rows(active, evaluated)
 
 

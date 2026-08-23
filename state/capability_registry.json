@@ -725,6 +725,16 @@
       ],
       "supports": "Default-off retention of a graph-emitted candidate stable target as an identity-only bounded entity reference across activation refresh; live entity/subject validation, self-target exclusion, stale/dead/remap fail-closed behavior and existing age eviction/relation cleanup are preserved, while candidate residual remains ordinary one-shot Objective-Fact ingress",
       "does_not_support": "Current observation or energy fabrication, relation meaning/inference, candidate comparison/ranking/priority, persistent Goal/residual ownership, request/contest/transfer/reproduction operator, natural X/Y→A→B, solver/planning/value/Q, trajectory compression or topology. Existing R3/E2/E3/E4/E5/R5 and v0.224 routes remain default-off fallback/control."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-CANDIDATE-RESULT-FACT-PERSISTENCE",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF",
+      "owner": "Existing R2 bounded entity working-set owner plus graph pre-mask candidate evaluation; no Goal, selector, comparison, relation inference or second memory",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-CANDIDATE-RESULT-FACT-PERSISTENCE"
+      ],
+      "supports": "Opt-in persistence of one latest graph-emitted candidate result per existing entity address slot, exposing only result presence, feasibility, signed residual and bounded age to the graph while retaining Action/argument/cognition provenance in structural sidecars; retention, lifecycle eviction, checkpoint compatibility and legacy R2 isolation are enforced",
+      "does_not_support": "Goal persistence or completion semantics, residual/value/reward interpretation, candidate comparison/ranking/priority, generic request/contest/transfer/reproduction operators, relation meaning/inference, natural X/Y→A→B, solver/planning, trajectory compression, selection or topology. Existing narrow R3/E2/E3/E4/E5/R5, v0.224 and recording-only routes remain fallback/control."
     }
   ]
 }

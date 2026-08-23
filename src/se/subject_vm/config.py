@@ -29,6 +29,9 @@ SUBJECT_VM_INPUT_PORT_SCHEMA = "objective-entity-input-ports-v1"
 SUBJECT_VM_ENTITY_RELATION_WORKING_SET_INPUT_PORT_SCHEMA = (
     "objective-entity-relation-working-set-input-ports-v1"
 )
+SUBJECT_VM_ENTITY_RELATION_CANDIDATE_RESULT_INPUT_PORT_SCHEMA = (
+    "objective-entity-relation-candidate-result-input-ports-v1"
+)
 SUBJECT_VM_OUTPUT_PORT_SCHEMA = "action-potential-output-ports-v1"
 SUBJECT_VM_TRACE_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_TRACE_SCHEMA = "continuous-internal-token-objective-event-v1"
@@ -171,6 +174,7 @@ SUBJECT_VM_MODULATION_TARGET_NAMES = (
 SUBJECT_VM_MODULATION_TARGET_WIDTH = len(SUBJECT_VM_MODULATION_TARGET_NAMES)
 SUBJECT_VM_BASE_INPUT_PORT_WIDTH = 16
 SUBJECT_VM_ENTITY_REFERENCE_FEATURE_WIDTH = 6
+SUBJECT_VM_CANDIDATE_RESULT_FEATURE_WIDTH = 4
 SUBJECT_VM_REGION_NAMES = (
     "fast-sensorimotor",
     "persistent-state",
@@ -242,7 +246,21 @@ def subject_vm_entity_relation_working_set_enabled(
 
     return (
         cfg.input_port_schema
-        == SUBJECT_VM_ENTITY_RELATION_WORKING_SET_INPUT_PORT_SCHEMA
+        in {
+            SUBJECT_VM_ENTITY_RELATION_WORKING_SET_INPUT_PORT_SCHEMA,
+            SUBJECT_VM_ENTITY_RELATION_CANDIDATE_RESULT_INPUT_PORT_SCHEMA,
+        }
+    )
+
+
+def subject_vm_candidate_result_input_enabled(
+    cfg: SubjectVMActivationConfig,
+) -> bool:
+    """Return whether bounded candidate-result facts are graph-visible."""
+
+    return (
+        cfg.input_port_schema
+        == SUBJECT_VM_ENTITY_RELATION_CANDIDATE_RESULT_INPUT_PORT_SCHEMA
     )
 
 
@@ -258,6 +276,11 @@ def subject_vm_input_port_width(cfg: SubjectVMActivationConfig) -> int:
         SUBJECT_VM_BASE_INPUT_PORT_WIDTH
         + entity_capacity * SUBJECT_VM_ENTITY_REFERENCE_FEATURE_WIDTH
         + relation_capacity * relation_feature_width
+        + (
+            entity_capacity * SUBJECT_VM_CANDIDATE_RESULT_FEATURE_WIDTH
+            if subject_vm_candidate_result_input_enabled(cfg)
+            else 0
+        )
     )
 
 
@@ -2655,6 +2678,7 @@ def _validate_activation(cfg: SubjectVMActivationConfig) -> None:
     if cfg.input_port_schema not in {
         SUBJECT_VM_INPUT_PORT_SCHEMA,
         SUBJECT_VM_ENTITY_RELATION_WORKING_SET_INPUT_PORT_SCHEMA,
+        SUBJECT_VM_ENTITY_RELATION_CANDIDATE_RESULT_INPUT_PORT_SCHEMA,
     }:
         raise ValueError(
             "active subject_vm requires input ports from an approved objective schema"
@@ -4204,7 +4228,10 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
             and activation_section.get(
                 "input_port_schema", SUBJECT_VM_ACTIVATION_DISABLED_SCHEMA
             )
-            != SUBJECT_VM_ENTITY_RELATION_WORKING_SET_INPUT_PORT_SCHEMA
+            not in {
+                SUBJECT_VM_ENTITY_RELATION_WORKING_SET_INPUT_PORT_SCHEMA,
+                SUBJECT_VM_ENTITY_RELATION_CANDIDATE_RESULT_INPUT_PORT_SCHEMA,
+            }
             and int(activation_section.get("entity_reference_capacity", 0)) == 0
             and int(activation_section.get("relation_reference_capacity", 0)) == 0
             and int(activation_section.get("reference_retention_ticks", 0)) == 0
@@ -4464,7 +4491,9 @@ __all__ = [
     "SUBJECT_VM_KNOWLEDGE_RESPONSE_CARRIER_WIDTH",
     "SUBJECT_VM_BASE_INPUT_PORT_WIDTH",
     "SUBJECT_VM_ENTITY_REFERENCE_FEATURE_WIDTH",
+    "SUBJECT_VM_CANDIDATE_RESULT_FEATURE_WIDTH",
     "SUBJECT_VM_ENTITY_RELATION_WORKING_SET_INPUT_PORT_SCHEMA",
+    "SUBJECT_VM_ENTITY_RELATION_CANDIDATE_RESULT_INPUT_PORT_SCHEMA",
     "SUBJECT_VM_INPUT_PORT_SCHEMA",
     "SUBJECT_VM_MODULATION_DISABLED_SCHEMA",
     "SUBJECT_VM_MODULATION_FACT_WIDTH",
@@ -4551,6 +4580,7 @@ __all__ = [
     "SubjectVMFeedbackIngressConfig",
     "subject_vm_feedback_event_width",
     "subject_vm_entity_relation_working_set_enabled",
+    "subject_vm_candidate_result_input_enabled",
     "subject_vm_input_port_width",
     "subject_vm_prediction_error_feedback_start",
     "subject_vm_prediction_error_ingress_enabled",

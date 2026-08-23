@@ -1989,6 +1989,18 @@
       "evidence_ids": [
         "EVID-SUBJECT-NN-CANDIDATE-RESULT-NEUTRAL-PERSISTENCE"
       ],
+      "source_doc": "docs/迭代/v0.229_candidate_result_fact_persistence治理.md",
+      "next_experiment_ids": [
+        "SUBJECT-NN-WORLD-INTENT"
+      ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-CANDIDATE-RESULT-FACT-PERSISTENCE",
+      "status": "P0_COMPONENT_SUPPORTED_DEFAULT_OFF",
+      "decision": "Accept v0.229.0 as a bounded default-off candidate-result fact persistence component on the existing R2 entity working-set owner. When the opt-in candidate-result input schema is enabled, graph-produced pre-mask results retain one latest record per existing entity address; graph-visible values are only presence, feasibility, signed residual and age, while Action, argument and cognition ordinal remain structural/provenance sidecars. Retention, dead/remap, entity eviction, checkpoint compatibility and legacy R2 isolation are mandatory. Do not infer Goal/completion, value/reward, candidate comparison/ranking/priority, relation meaning, generic request/contest/transfer/reproduction operators, natural X/Y→A→B, solver, planning, trajectory compression or topology; preserve R3/E2/E3/E4/E5/R5, v0.224 and recording-only routes as fallback/control.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-CANDIDATE-RESULT-FACT-PERSISTENCE"
+      ],
       "source_doc": "docs/迭代/v0.228_candidate_result_neutral_persistence治理.md",
       "next_experiment_ids": [
         "SUBJECT-NN-WORLD-INTENT"

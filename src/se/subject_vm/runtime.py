@@ -39,7 +39,10 @@ from .settlement_credit_binding import (
     apply_matched_settlement_credit,
     bind_settlement_to_emission,
 )
-from .config import subject_vm_candidate_route_enabled
+from .config import (
+    subject_vm_candidate_route_enabled,
+    subject_vm_candidate_result_input_enabled,
+)
 from .emission_credit import (
     SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_POSITIONAL,
     build_emission_credit_snapshot,
@@ -1111,6 +1114,44 @@ class SubjectVMRuntime:
             alive=alive,
             world_entity_ids=world_entity_ids,
             world_subject_ids=world_subject_ids,
+            tick=tick,
+        )
+
+    def record_candidate_results(
+        self,
+        *,
+        rows: np.ndarray,
+        present: np.ndarray,
+        feasible: np.ndarray,
+        residuals: np.ndarray,
+        action_ids: np.ndarray,
+        entity_reference_slots: np.ndarray,
+        entity_reference_entity_ids: np.ndarray,
+        argument_coordinates: np.ndarray,
+        argument_values: np.ndarray,
+        cognition_ordinals: np.ndarray,
+        tick: int,
+    ) -> None:
+        """Persist neutral candidate facts in the existing bounded owner."""
+
+        owner = self.entity_relation_working_set_owner
+        if owner is None:
+            raise RuntimeError("subject_vm entity/relation working set is not enabled")
+        if not subject_vm_candidate_result_input_enabled(self.cfg.activation):
+            raise RuntimeError(
+                "candidate-result persistence requires the opt-in result input schema"
+            )
+        owner.record_candidate_results(
+            rows=rows,
+            present=present,
+            feasible=feasible,
+            residuals=residuals,
+            action_ids=action_ids,
+            entity_reference_slots=entity_reference_slots,
+            entity_reference_entity_ids=entity_reference_entity_ids,
+            argument_coordinates=argument_coordinates,
+            argument_values=argument_values,
+            cognition_ordinals=cognition_ordinals,
             tick=tick,
         )
 

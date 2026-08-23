@@ -13,15 +13,20 @@ from typing import Any
 import numpy as np
 
 from .config import (
+    SUBJECT_VM_CANDIDATE_RESULT_FEATURE_WIDTH,
     SUBJECT_VM_ENTITY_REFERENCE_FEATURE_WIDTH,
     SubjectVMActivationConfig,
 )
 from .recall_request import SubjectVMCognitionOperationBatch
 
 
-ENTITY_RELATION_WORKING_SET_SCHEMA = (
+ENTITY_RELATION_WORKING_SET_SCHEMA_V1 = (
     "se-subject-vm-bounded-entity-relation-working-set-v1"
 )
+# The nested snapshot keeps its v1 identity so existing checkpoint consumers
+# remain byte-compatible; candidate-result arrays are optional extensions.
+ENTITY_RELATION_WORKING_SET_SCHEMA = ENTITY_RELATION_WORKING_SET_SCHEMA_V1
+SUBJECT_VM_CANDIDATE_RESULT_ARGUMENT_WIDTH = 8
 ENTITY_REFERENCE_FEATURE_NAMES = (
     "present",
     "observed-current",
@@ -46,6 +51,10 @@ class SubjectVMEntityRelationWorkingSetAccounting:
     relation_drops: int = 0
     candidate_reference_writes: int = 0
     candidate_reference_drops: int = 0
+    candidate_result_writes: int = 0
+    candidate_result_drops: int = 0
+    candidate_result_expired: int = 0
+    candidate_result_collisions: int = 0
     resolved_entity_operations: int = 0
     ambiguous_entity_operations: int = 0
     resolved_relation_operations: int = 0
@@ -70,6 +79,14 @@ class SubjectVMEntityRelationWorkingSetView:
     relation_event_ticks: np.ndarray
     relation_source_slots: np.ndarray
     relation_target_slots: np.ndarray
+    candidate_result_valid: np.ndarray
+    candidate_result_feasible: np.ndarray
+    candidate_result_residual: np.ndarray
+    candidate_result_last_seen_ticks: np.ndarray
+    candidate_result_action_ids: np.ndarray
+    candidate_result_argument_coordinates: np.ndarray
+    candidate_result_argument_values: np.ndarray
+    candidate_result_cognition_ordinals: np.ndarray
     retention_ticks: int
 
     @property
@@ -101,6 +118,20 @@ class SubjectVMEntityRelationWorkingSetView:
         relation_ticks = np.asarray(self.relation_event_ticks, dtype=np.int64)
         relation_sources = np.asarray(self.relation_source_slots, dtype=np.int16)
         relation_targets = np.asarray(self.relation_target_slots, dtype=np.int16)
+        result_valid = np.asarray(self.candidate_result_valid, dtype=bool)
+        result_feasible = np.asarray(self.candidate_result_feasible, dtype=bool)
+        result_residual = np.asarray(self.candidate_result_residual, dtype=np.float32)
+        result_ticks = np.asarray(self.candidate_result_last_seen_ticks, dtype=np.int64)
+        result_actions = np.asarray(self.candidate_result_action_ids, dtype=np.int16)
+        result_coordinates = np.asarray(
+            self.candidate_result_argument_coordinates, dtype=np.int16
+        )
+        result_values = np.asarray(
+            self.candidate_result_argument_values, dtype=np.float32
+        )
+        result_ordinals = np.asarray(
+            self.candidate_result_cognition_ordinals, dtype=np.int32
+        )
         count = int(rows.size)
         now = int(self.tick)
         if now < 0:
@@ -123,6 +154,21 @@ class SubjectVMEntityRelationWorkingSetView:
         ):
             if value.shape != entity_shape:
                 raise ValueError(f"working-set {name} shape mismatch")
+        for name, value in (
+            ("candidate_result_valid", result_valid),
+            ("candidate_result_feasible", result_feasible),
+            ("candidate_result_residual", result_residual),
+            ("candidate_result_last_seen_ticks", result_ticks),
+            ("candidate_result_action_ids", result_actions),
+            ("candidate_result_cognition_ordinals", result_ordinals),
+        ):
+            if value.shape != entity_shape:
+                raise ValueError(f"working-set {name} shape mismatch")
+        expected_result_args = entity_shape + (SUBJECT_VM_CANDIDATE_RESULT_ARGUMENT_WIDTH,)
+        if result_coordinates.shape != expected_result_args:
+            raise ValueError("working-set candidate-result argument coordinates shape mismatch")
+        if result_values.shape != expected_result_args:
+            raise ValueError("working-set candidate-result argument values shape mismatch")
         if entity_shape[1] < 2:
             raise ValueError("working-set requires owner plus at least one external slot")
         present = entity_ids != 0
@@ -134,6 +180,35 @@ class SubjectVMEntityRelationWorkingSetView:
             raise ValueError("working-set entity ticks do not match slot occupancy")
         if np.any(last_seen[present] > now):
             raise ValueError("working-set entity reference cannot come from the future")
+        if np.any(result_valid & ~present):
+            raise ValueError("working-set candidate result cannot bind an empty entity slot")
+        if np.any(~np.isfinite(result_residual)):
+            raise ValueError("working-set candidate-result residuals must be finite")
+        if np.any(result_ticks[result_valid] < 0) or np.any(result_ticks[~result_valid] != -1):
+            raise ValueError("working-set candidate-result ticks do not match occupancy")
+        if np.any(result_ticks[result_valid] > now):
+            raise ValueError("working-set candidate result cannot come from the future")
+        if np.any(result_valid & (result_actions < 0)) or np.any(
+            ~result_valid & (result_actions != -1)
+        ):
+            raise ValueError("working-set candidate-result action identity is invalid")
+        if np.any(~result_valid & result_feasible):
+            raise ValueError("empty candidate-result records cannot be feasible")
+        if np.any(~result_valid & (result_residual != 0.0)):
+            raise ValueError("empty candidate-result records require zero residual")
+        if np.any(result_valid & (result_ordinals <= 0)) or np.any(
+            ~result_valid & (result_ordinals != 0)
+        ):
+            raise ValueError("working-set candidate-result cognition ordinal is invalid")
+        result_arg_present = result_coordinates >= 0
+        if np.any(result_coordinates < -1):
+            raise ValueError("working-set candidate-result argument coordinate is invalid")
+        if np.any(~np.isfinite(result_values)):
+            raise ValueError("working-set candidate-result argument values must be finite")
+        if np.any(result_values[~result_arg_present] != 0.0):
+            raise ValueError("padded candidate-result arguments require zero values")
+        if np.any((~result_valid)[..., None] & result_arg_present):
+            raise ValueError("empty candidate-result records require empty arguments")
         if np.any(~np.isfinite(energy)) or np.any(energy < 0.0):
             raise ValueError("working-set objective fact values must be finite and non-negative")
         if np.any(energy[~fact_present] != 0.0):
@@ -200,15 +275,31 @@ class SubjectVMEntityRelationWorkingSetView:
             relation_event_ticks=relation_ticks.copy(),
             relation_source_slots=relation_sources.copy(),
             relation_target_slots=relation_targets.copy(),
+            candidate_result_valid=result_valid.copy(),
+            candidate_result_feasible=result_feasible.copy(),
+            candidate_result_residual=result_residual.copy(),
+            candidate_result_last_seen_ticks=result_ticks.copy(),
+            candidate_result_action_ids=result_actions.copy(),
+            candidate_result_argument_coordinates=result_coordinates.copy(),
+            candidate_result_argument_values=result_values.copy(),
+            candidate_result_cognition_ordinals=result_ordinals.copy(),
             retention_ticks=retention,
         )
         object.__setattr__(result, "_normalized_cache", result)
         return result
 
-    def neural_input_values(self) -> np.ndarray:
-        """Return value-neutral features; stable identities never enter floats."""
+    def neural_input_values(
+        self, *, include_candidate_results: bool = False
+    ) -> np.ndarray:
+        """Return neutral features; stable identities never enter floats.
 
-        cached = getattr(self, "_neural_cache", None)
+        Candidate-result facts are opt-in.  They expose only bounded presence,
+        feasibility, signed residual and age; Action/argument identities stay
+        in the structural sidecar and are never converted to neural values.
+        """
+
+        cache_name = "_neural_candidate_cache" if include_candidate_results else "_neural_cache"
+        cached = getattr(self, cache_name, None)
         if cached is not None:
             return cached
         view = self.normalized()
@@ -260,16 +351,50 @@ class SubjectVMEntityRelationWorkingSetView:
                 target = int(view.relation_target_slots[batch_index, relation_slot])
                 relation_features[batch_index, relation_slot, 2 + source] = 1.0
                 relation_features[batch_index, relation_slot, 2 + e + target] = 1.0
+        parts = [
+            entity_features.reshape(view.row_count, -1),
+            relation_features.reshape(view.row_count, -1),
+        ]
+        if include_candidate_results:
+            result_age = np.where(
+                view.candidate_result_valid,
+                np.maximum(int(view.tick) - view.candidate_result_last_seen_ticks, 0),
+                0,
+            )
+            result_age_fraction = np.clip(
+                result_age.astype(np.float32) / max(float(view.retention_ticks), 1.0),
+                0.0,
+                1.0,
+            )
+            result_features = np.stack(
+                (
+                    view.candidate_result_valid.astype(np.float32),
+                    (view.candidate_result_valid & view.candidate_result_feasible).astype(
+                        np.float32
+                    ),
+                    np.clip(
+                        np.where(
+                            view.candidate_result_valid,
+                            view.candidate_result_residual,
+                            0.0,
+                        ),
+                        -1.0,
+                        1.0,
+                    ).astype(np.float32),
+                    result_age_fraction,
+                ),
+                axis=2,
+            )
+            if result_features.shape[2] != SUBJECT_VM_CANDIDATE_RESULT_FEATURE_WIDTH:
+                raise RuntimeError("working-set candidate-result feature contract drifted")
+            parts.append(result_features.reshape(view.row_count, -1))
         result = np.concatenate(
-            (
-                entity_features.reshape(view.row_count, -1),
-                relation_features.reshape(view.row_count, -1),
-            ),
+            tuple(parts),
             axis=1,
         ).astype(np.float32, copy=False)
         if np.any(~np.isfinite(result)):
             raise ValueError("working-set neural features must be finite")
-        object.__setattr__(self, "_neural_cache", result)
+        object.__setattr__(self, cache_name, result)
         return result
 
 
@@ -310,6 +435,18 @@ class SubjectVMEntityRelationWorkingSetOwner:
         self.relation_event_tick = np.full((r, q), -1, dtype=np.int64)
         self.relation_source_slot = np.full((r, q), -1, dtype=np.int16)
         self.relation_target_slot = np.full((r, q), -1, dtype=np.int16)
+        self.candidate_result_valid = np.zeros((r, e), dtype=bool)
+        self.candidate_result_feasible = np.zeros((r, e), dtype=bool)
+        self.candidate_result_residual = np.zeros((r, e), dtype=np.float32)
+        self.candidate_result_last_seen_tick = np.full((r, e), -1, dtype=np.int64)
+        self.candidate_result_action_id = np.full((r, e), -1, dtype=np.int16)
+        self.candidate_result_argument_coordinate = np.full(
+            (r, e, SUBJECT_VM_CANDIDATE_RESULT_ARGUMENT_WIDTH), -1, dtype=np.int16
+        )
+        self.candidate_result_argument_value = np.zeros(
+            (r, e, SUBJECT_VM_CANDIDATE_RESULT_ARGUMENT_WIDTH), dtype=np.float32
+        )
+        self.candidate_result_cognition_ordinal = np.zeros((r, e), dtype=np.int32)
         self.accounting = SubjectVMEntityRelationWorkingSetAccounting()
 
     @staticmethod
@@ -328,6 +465,14 @@ class SubjectVMEntityRelationWorkingSetOwner:
             "relation_event_tick",
             "relation_source_slot",
             "relation_target_slot",
+            "candidate_result_valid",
+            "candidate_result_feasible",
+            "candidate_result_residual",
+            "candidate_result_last_seen_tick",
+            "candidate_result_action_id",
+            "candidate_result_argument_coordinate",
+            "candidate_result_argument_value",
+            "candidate_result_cognition_ordinal",
         )
 
     def _rows(self, rows: np.ndarray) -> np.ndarray:
@@ -382,6 +527,17 @@ class SubjectVMEntityRelationWorkingSetOwner:
         self.entity_fact_present[row, slot] = False
         self.entity_energy_ratio[row, slot] = 0.0
         self.entity_last_seen_tick[row, slot] = -1
+        self._clear_candidate_result_slot(row, slot)
+
+    def _clear_candidate_result_slot(self, row: int, slot: int) -> None:
+        self.candidate_result_valid[row, slot] = False
+        self.candidate_result_feasible[row, slot] = False
+        self.candidate_result_residual[row, slot] = 0.0
+        self.candidate_result_last_seen_tick[row, slot] = -1
+        self.candidate_result_action_id[row, slot] = -1
+        self.candidate_result_argument_coordinate[row, slot] = -1
+        self.candidate_result_argument_value[row, slot] = 0.0
+        self.candidate_result_cognition_ordinal[row, slot] = 0
 
     def clear_rows(self, rows: np.ndarray) -> None:
         normalized = self._rows(rows)
@@ -392,6 +548,12 @@ class SubjectVMEntityRelationWorkingSetOwner:
                 "relation_event_tick",
                 "relation_source_slot",
                 "relation_target_slot",
+                "candidate_result_last_seen_tick",
+            }:
+                array[normalized] = -1
+            elif name in {
+                "candidate_result_action_id",
+                "candidate_result_argument_coordinate",
             }:
                 array[normalized] = -1
             else:
@@ -442,6 +604,18 @@ class SubjectVMEntityRelationWorkingSetOwner:
             self.owner_subject_id[rows], owner_subject_ids
         ):
             raise ValueError("working-set owner identity is stale")
+
+    def _expire_candidate_results(self, rows: np.ndarray, *, tick: int) -> None:
+        now = int(tick)
+        for row in np.asarray(rows, dtype=np.int32).tolist():
+            valid = self.candidate_result_valid[row]
+            expired = np.flatnonzero(
+                valid
+                & ((now - self.candidate_result_last_seen_tick[row]) >= self.retention_ticks)
+            )
+            for slot in expired.tolist():
+                self._clear_candidate_result_slot(int(row), int(slot))
+            self.accounting.candidate_result_expired += int(expired.size)
 
     def refresh_observations(
         self,
@@ -576,6 +750,8 @@ class SubjectVMEntityRelationWorkingSetOwner:
                 & ((now - self.relation_event_tick[row]) >= self.retention_ticks)
             )
             self._clear_relation_slots(row, expired_relations)
+
+        self._expire_candidate_results(normalized, tick=now)
 
         self.accounting.refresh_calls += 1
         self.accounting.refreshed_rows += count
@@ -749,6 +925,108 @@ class SubjectVMEntityRelationWorkingSetOwner:
             self.entity_last_seen_tick[row, slot] = np.int64(now)
             self.accounting.candidate_reference_writes += 1
 
+    def record_candidate_results(
+        self,
+        *,
+        rows: np.ndarray,
+        present: np.ndarray,
+        feasible: np.ndarray,
+        residuals: np.ndarray,
+        action_ids: np.ndarray,
+        entity_reference_slots: np.ndarray,
+        entity_reference_entity_ids: np.ndarray,
+        argument_coordinates: np.ndarray,
+        argument_values: np.ndarray,
+        cognition_ordinals: np.ndarray,
+        tick: int,
+    ) -> None:
+        """Retain neutral candidate facts by their existing entity address.
+
+        This extends the bounded entity working set rather than creating a
+        semantic Goal store.  One latest result may occupy each entity slot;
+        duplicate slots in one emission batch are rejected, never ranked.
+        ``residuals`` remain signed Objective-Facts and are not interpreted as
+        value, reward, priority or completion.
+        """
+
+        normalized = self._rows(rows)
+        present_values = np.asarray(present, dtype=bool)
+        feasible_values = np.asarray(feasible, dtype=bool)
+        residual_values = np.asarray(residuals, dtype=np.float32)
+        actions = np.asarray(action_ids, dtype=np.int16)
+        slots = np.asarray(entity_reference_slots, dtype=np.int16)
+        target_ids = np.asarray(entity_reference_entity_ids, dtype=np.uint64)
+        coordinates = np.asarray(argument_coordinates, dtype=np.int16)
+        values = np.asarray(argument_values, dtype=np.float32)
+        ordinals = np.asarray(cognition_ordinals, dtype=np.int32)
+        count = int(normalized.size)
+        if any(
+            value.shape != (count,)
+            for value in (
+                present_values,
+                feasible_values,
+                residual_values,
+                actions,
+                slots,
+                target_ids,
+                ordinals,
+            )
+        ):
+            raise ValueError("working-set candidate-result scalar arrays must align")
+        expected_args = (count, SUBJECT_VM_CANDIDATE_RESULT_ARGUMENT_WIDTH)
+        if coordinates.shape != expected_args or values.shape != expected_args:
+            raise ValueError("working-set candidate-result arguments must use bounded width")
+        if np.any(~np.isfinite(residual_values)) or np.any(~np.isfinite(values)):
+            raise ValueError("working-set candidate-result values must be finite")
+        if np.any(present_values & (actions < 0)) or np.any(
+            present_values & (ordinals <= 0)
+        ):
+            raise ValueError("working-set candidate-result identity is invalid")
+        if np.any(coordinates < -1) or np.any(values[coordinates < 0] != 0.0):
+            raise ValueError("working-set candidate-result argument padding is invalid")
+        now = int(tick)
+        if now < 0:
+            raise ValueError("working-set candidate-result tick must be non-negative")
+        written_slots: set[tuple[int, int]] = set()
+        for index, row_value in enumerate(normalized.tolist()):
+            row = int(row_value)
+            if not self.occupied[row]:
+                raise ValueError("working-set candidate result requires initialized owner row")
+            if not bool(present_values[index]):
+                continue
+            slot = int(slots[index])
+            target_id = int(target_ids[index])
+            if slot < 0:
+                # Unbound candidates are owner-local (for example a
+                # reproduction feasibility result) and use slot zero.
+                slot = 0
+                if target_id != 0:
+                    self.accounting.candidate_result_drops += 1
+                    continue
+            elif slot >= self.entity_capacity or target_id == 0:
+                self.accounting.candidate_result_drops += 1
+                continue
+            if self.entity_id[row, slot] == 0 or (
+                slot == 0
+                and target_id not in {0, int(self.owner_entity_id[row])}
+            ) or (slot > 0 and int(self.entity_id[row, slot]) != target_id):
+                self.accounting.candidate_result_drops += 1
+                continue
+            key = (row, slot)
+            if key in written_slots:
+                self.accounting.candidate_result_collisions += 1
+                continue
+            written_slots.add(key)
+            self.candidate_result_valid[row, slot] = True
+            self.candidate_result_feasible[row, slot] = bool(feasible_values[index])
+            self.candidate_result_residual[row, slot] = np.float32(residual_values[index])
+            self.candidate_result_last_seen_tick[row, slot] = np.int64(now)
+            self.candidate_result_action_id[row, slot] = np.int16(actions[index])
+            self.candidate_result_argument_coordinate[row, slot] = coordinates[index]
+            self.candidate_result_argument_value[row, slot] = values[index]
+            self.candidate_result_cognition_ordinal[row, slot] = np.int32(ordinals[index])
+            self.accounting.candidate_result_writes += 1
+
     def record_relation_references(
         self,
         *,
@@ -865,6 +1143,20 @@ class SubjectVMEntityRelationWorkingSetOwner:
             relation_event_ticks=self.relation_event_tick[normalized].copy(),
             relation_source_slots=self.relation_source_slot[normalized].copy(),
             relation_target_slots=self.relation_target_slot[normalized].copy(),
+            candidate_result_valid=self.candidate_result_valid[normalized].copy(),
+            candidate_result_feasible=self.candidate_result_feasible[normalized].copy(),
+            candidate_result_residual=self.candidate_result_residual[normalized].copy(),
+            candidate_result_last_seen_ticks=self.candidate_result_last_seen_tick[normalized].copy(),
+            candidate_result_action_ids=self.candidate_result_action_id[normalized].copy(),
+            candidate_result_argument_coordinates=self.candidate_result_argument_coordinate[
+                normalized
+            ].copy(),
+            candidate_result_argument_values=self.candidate_result_argument_value[
+                normalized
+            ].copy(),
+            candidate_result_cognition_ordinals=self.candidate_result_cognition_ordinal[
+                normalized
+            ].copy(),
             retention_ticks=self.retention_ticks,
         ).normalized()
 
@@ -901,7 +1193,8 @@ class SubjectVMEntityRelationWorkingSetOwner:
     def from_snapshot(
         cls, payload: dict[str, Any]
     ) -> "SubjectVMEntityRelationWorkingSetOwner":
-        if payload.get("schema") != ENTITY_RELATION_WORKING_SET_SCHEMA:
+        schema = payload.get("schema")
+        if schema != ENTITY_RELATION_WORKING_SET_SCHEMA:
             raise ValueError("unsupported entity/relation working-set snapshot schema")
         owner = cls(
             entity_capacity=int(payload["entity_capacity"]),
@@ -912,9 +1205,28 @@ class SubjectVMEntityRelationWorkingSetOwner:
         arrays = payload.get("arrays")
         if not isinstance(arrays, dict):
             raise ValueError("working-set snapshot arrays must be an object")
+        base_names = {
+            "occupied",
+            "owner_entity_id",
+            "owner_subject_id",
+            "entity_id",
+            "subject_id",
+            "entity_observed",
+            "entity_fact_present",
+            "entity_energy_ratio",
+            "entity_last_seen_tick",
+            "relation_event_id",
+            "relation_event_tick",
+            "relation_source_slot",
+            "relation_target_slot",
+        }
         for name in owner.snapshot_array_names():
-            if name not in arrays:
+            if name not in arrays and name in base_names:
                 raise ValueError(f"working-set snapshot missing array {name!r}")
+            if name not in arrays:
+                # Older v1 snapshots predate candidate-result persistence.  The
+                # optional sidecar is intentionally restored empty.
+                continue
             target = getattr(owner, name)
             value = np.asarray(arrays[name], dtype=target.dtype)
             if value.shape != target.shape:
@@ -945,8 +1257,12 @@ class SubjectVMEntityRelationWorkingSetOwner:
             "retained_relation_references": int(
                 np.count_nonzero(self.relation_event_id)
             ),
+            "retained_candidate_results": int(
+                np.count_nonzero(self.candidate_result_valid)
+            ),
             "stable_ids_in_neural_features": False,
             "adapter_candidate_ranking": False,
+            "candidate_result_comparison": False,
             "accounting": asdict(self.accounting),
         }
 
@@ -1066,7 +1382,9 @@ def bind_operation_references(
 
 __all__ = [
     "ENTITY_REFERENCE_FEATURE_NAMES",
+    "ENTITY_RELATION_WORKING_SET_SCHEMA_V1",
     "ENTITY_RELATION_WORKING_SET_SCHEMA",
+    "SUBJECT_VM_CANDIDATE_RESULT_ARGUMENT_WIDTH",
     "SubjectVMEntityRelationWorkingSetAccounting",
     "SubjectVMEntityRelationWorkingSetOwner",
     "SubjectVMEntityRelationWorkingSetView",

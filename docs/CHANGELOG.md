@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.229.0 — neutral candidate-result fact persistence
+
+- the opt-in candidate-result input schema extends the existing R2 working set with one latest neutral result per addressed entity slot: presence, feasibility, signed residual and age are graph-visible, while Action/argument/ordinal remain structural sidecars.
+- graph-produced pre-mask results persist across the next activation, expire with the bounded retention contract, and clear with entity eviction/dead/remapped lifecycle changes; no comparison, ranking, priority, Goal, value or policy control is added.
+- focused and runtime integration tests cover graph emission, pre-mask persistence, next-tick input visibility, retention/eviction cleanup, checkpoint compatibility and legacy R2 isolation. This remains default-off; R3/E2/E3/E4/E5/R5 and v0.224 remain fallback/control.
+
 ## v0.228.0 — neutral candidate-result identity persistence
 
 - graph-emitted candidate targets now reuse the existing bounded entity working set as an identity-only retained reference across activations; live entity/subject validation, self-target exclusion, stale/dead/remap fail-closed and existing age eviction/relation cleanup are preserved.

@@ -6,8 +6,10 @@ from typing import TYPE_CHECKING
 import numpy as np
 
 from .config import (
+    SUBJECT_VM_CANDIDATE_RESULT_FEATURE_WIDTH,
     SUBJECT_VM_ENTITY_REFERENCE_FEATURE_WIDTH,
     SubjectVMActivationConfig,
+    subject_vm_candidate_result_input_enabled,
     subject_vm_entity_relation_working_set_enabled,
     subject_vm_input_port_width,
 )
@@ -41,6 +43,12 @@ SUBJECT_VM_ENTITY_REFERENCE_FEATURE_NAMES = (
     "energy-ratio",
     "retained-reference",
     "staleness-fraction",
+)
+SUBJECT_VM_CANDIDATE_RESULT_FEATURE_NAMES = (
+    "result-present",
+    "result-feasible",
+    "result-residual",
+    "result-age-fraction",
 )
 
 
@@ -78,7 +86,16 @@ def subject_vm_input_port_names(
             f"relation-reference-{slot}-target-slot-{entity_slot}"
             for entity_slot in range(entity_capacity)
         )
-    result = SUBJECT_VM_INPUT_PORTS + entity_names + tuple(relation_names)
+    candidate_result_names: tuple[str, ...] = ()
+    if subject_vm_candidate_result_input_enabled(cfg):
+        if len(SUBJECT_VM_CANDIDATE_RESULT_FEATURE_NAMES) != SUBJECT_VM_CANDIDATE_RESULT_FEATURE_WIDTH:
+            raise RuntimeError("subject_vm candidate-result feature names drifted")
+        candidate_result_names = tuple(
+            f"entity-reference-{slot}-{feature}"
+            for slot in range(entity_capacity)
+            for feature in SUBJECT_VM_CANDIDATE_RESULT_FEATURE_NAMES
+        )
+    result = SUBJECT_VM_INPUT_PORTS + entity_names + tuple(relation_names) + candidate_result_names
     if len(result) != subject_vm_input_port_width(cfg):
         raise RuntimeError("subject_vm dynamic input port names drifted")
     return result
@@ -149,7 +166,12 @@ def build_objective_input_ports(
                 "entity/relation subject_vm inputs require a working-set view"
             )
         structural = np.asarray(
-            entity_relation_working_set.neural_input_values(), dtype=np.float32
+            entity_relation_working_set.neural_input_values(
+                include_candidate_results=subject_vm_candidate_result_input_enabled(
+                    activation_config
+                )
+            ),
+            dtype=np.float32,
         )
         expected_width = subject_vm_input_port_width(activation_config) - len(
             SUBJECT_VM_INPUT_PORTS
@@ -167,6 +189,7 @@ def build_objective_input_ports(
 __all__ = [
     "SUBJECT_VM_INPUT_PORTS",
     "SUBJECT_VM_ENTITY_REFERENCE_FEATURE_NAMES",
+    "SUBJECT_VM_CANDIDATE_RESULT_FEATURE_NAMES",
     "SUBJECT_VM_OUTPUT_PORTS",
     "build_objective_input_ports",
     "subject_vm_input_port_names",
