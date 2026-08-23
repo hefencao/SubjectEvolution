@@ -2287,6 +2287,18 @@
       ],
       "source_doc": "docs/迭代/v0.246_PRED-OA0_冻结source快照复现治理.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-COGNITION-ITEM-ROUTE-DECOUPLING",
+      "status": "P0_COMPONENT_SUPPORTED_DEFAULT_OFF",
+      "decision": "v0.246 source-first 审查确认 neutral cognition-item persistence 被 pre-mask/candidate-residual 窄路由错误门控。复用既有 ObjectiveItem owner，在 objective-item schema 开启而窄 residual route 关闭时仍记录每个合法无 Action ordered operation；candidate residual 计算、policy/mask、world settlement、结构 sidecar、same-tick immutability 与 stale/dead/remap/row-drift/eviction fail-closed 保持原合同。新增 focused 回归通过后再恢复任何自然 X/Y 评估；不得新增 Goal/GoalNetwork、priority、selector、comparison、第二 memory 或 ASK/CONTEST/TRANSFER/REPRODUCE operator。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-COGNITION-ITEM-PERSISTENCE",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION",
+        "EVID-SUBJECT-NN-COGNITION-ITEM-ROUTE-DECOUPLING"
+      ],
+      "source_doc": "docs/迭代/v0.246_实体中性认知条目生产路由治理.md",
+      "next_experiment_ids": []
     }
   ]
 }

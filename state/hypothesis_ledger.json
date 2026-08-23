@@ -3309,6 +3309,23 @@
         "EVID-SUBJECT-NN-CROSS-ACTIVATION-RECALL-LIFECYCLE-AUDIT"
       ],
       "note": "v0.245 选择 bounded multi-exclusion request/carry 方案并实现 default-off lifecycle：source tick、stable entity/subject、exact event-id history、serial、age/expiry、overflow/eviction/drop 与 cost 均由 runtime owner 记录；stale/dead/remap/row-drift/同 tick future leakage 一律 fail-closed。SubjectVMRecallVisitedSet 未升级为第二 memory owner。focused lifecycle/legacy-equivalence/checkpoint/clone 回归通过；不得引入 Goal/priority/selector/semantic stop 或 X/Y 专用 operator；自然 X/Y 实验与报告继续 HOLD。"
+    },
+    {
+      "id": "MECH-SUBJECT-NN-COGNITION-ITEM-ROUTE-DECOUPLING",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF",
+      "mechanism_kind": "route",
+      "statement": "Keep neutral cognition-item persistence on the existing ObjectiveItem owner independently of the optional pre-mask candidate-residual ingress, so a valid no-Action graph operation retains an owner-issued address without manufacturing candidate facts.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-COGNITION-ITEM-PERSISTENCE",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION",
+        "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW"
+      ],
+      "existing_mechanisms_inadequate_reason": "The v0.243 owner contract already defined neutral no-Action items, but the production adapter returned before invoking that owner whenever pre-mask/candidate-residual ingress was disabled. This route coupling made a reusable carrier depend on a narrow factual control and prevented experiments from distinguishing missing graph content from disabled persistence. Reusing the same owner at the route seam is sufficient; a new memory, selector, comparator, value or X/Y operator is not.",
+      "next_experiment_id": null,
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-COGNITION-ITEM-ROUTE-DECOUPLING"
+      ],
+      "note": "v0.246 default-off shared-runtime route repair. Objective-item schema on + pre-mask/candidate-residual off now persists each valid no-Action ordered operation in emission order; candidate residual, policy, world settlement, sidecars, same-tick immutability and fail-closed lifecycle remain unchanged. Focused ObjectiveItem/candidate/progression regression passes. This closes only an owner/route confound; natural X/Y reports remain HOLD and no Goal/comparison/solver/value/selection claim is made."
     }
   ],
   "mechanism_admission_rule": {

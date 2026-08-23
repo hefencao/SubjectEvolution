@@ -6,6 +6,7 @@ import pytest
 
 import se.runtime.subject_vm_activation as activation_adapter
 from se.subject_vm import (
+    SUBJECT_VM_CANDIDATE_RESIDUAL_INGRESS_DISABLED_SCHEMA,
     SUBJECT_VM_COGNITION_OPERATION_SCHEMA,
     SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA,
     SUBJECT_VM_OBJECTIVE_ITEM_ARGUMENT_WIDTH,
@@ -145,6 +146,45 @@ def test_live_no_action_operation_persists_neutral_owner_item() -> None:
     assert float(view.objective_item_residual[0, slot]) == 0.0
     features = view.neural_objective_item_values().reshape(1, 4, -1)[0]
     assert any(np.allclose(row, [1.0, 0.0, 0.0, 0.0]) for row in features)
+
+
+def test_live_no_action_item_does_not_depend_on_pre_mask_residual_route() -> None:
+    """The generic item carrier remains active when the narrow residual route is off."""
+
+    base = _integration_config(candidate_results=False)
+    activation = replace(
+        base.activation,
+        input_port_schema=SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA,
+        objective_item_capacity=4,
+        pre_mask_candidate_evaluation_enabled=False,
+    )
+    feedback_ingress = replace(
+        base.feedback_ingress,
+        candidate_residual_schema=SUBJECT_VM_CANDIDATE_RESIDUAL_INGRESS_DISABLED_SCHEMA,
+        candidate_residual_clip=0.0,
+    )
+    cfg = replace(base, activation=activation, feedback_ingress=feedback_ingress)
+    validate_subject_vm_config(cfg)
+    runtime, simulation, _information, rows = _integration_fixture(cfg)
+    storage = runtime.storage
+    assert storage is not None
+    # Keep one content-bearing operation while removing every Action trace;
+    # the production adapter must still assign an owner-issued item.
+    storage.node_trace_gate[0, 0] = np.float32(0.0)
+
+    result = activation_adapter.subject_vm_action_potentials(
+        simulation,
+        rows,
+        np.asarray([1.0], dtype=np.float32),
+        np.zeros((1, 4), dtype=np.float32),
+        _information,
+    )
+    assert result is not None
+    view = runtime.entity_relation_working_set_owner.view(rows, tick=1).normalized()
+    active = np.flatnonzero(view.objective_item_valid[0])
+    assert active.size == 3
+    assert np.all(view.objective_item_action_ids[0, active] == -1)
+    assert np.allclose(view.objective_item_residual[0, active], 0.0)
 
 
 def test_no_action_continuation_uses_exact_parent_and_target_sidecar() -> None:

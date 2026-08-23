@@ -218,6 +218,8 @@ def subject_vm_action_potentials(
         rows: np.ndarray | None = None,
         owner_energy: np.ndarray | None = None,
     ) -> None:
+        candidates = runtime.last_emitted_action_candidates
+        operation = getattr(runtime, "last_emitted_cognition_operation", None)
         if not bool(
             getattr(
                 getattr(runtime.cfg, "activation", None),
@@ -225,6 +227,15 @@ def subject_vm_action_potentials(
                 False,
             )
         ):
+            # Item persistence is independent of the optional pre-mask
+            # residual evaluation route.  Keep the generic no-Action carrier
+            # alive when this narrow candidate-fact path is disabled.
+            _record_objective_item_operations(
+                simulation,
+                operation=operation,
+                evaluated=None,
+                candidates=candidates,
+            )
             return
         evaluated = _stage_pre_mask_candidate_residuals(
             simulation,
@@ -234,10 +245,9 @@ def subject_vm_action_potentials(
             energy=np.asarray(
                 energy if owner_energy is None else owner_energy, dtype=np.float32
             ),
-            candidates=runtime.last_emitted_action_candidates,
-            operation=runtime.last_emitted_cognition_operation,
+            candidates=candidates,
+            operation=operation,
         )
-        candidates = runtime.last_emitted_action_candidates
         if candidates is None:
             candidate_feedback_steps.append(
                 {
@@ -722,7 +732,19 @@ def _stage_pre_mask_candidate_residuals(
     """
 
     runtime = simulation.subject_vm
+    candidates = runtime.last_emitted_action_candidates
+    operation = getattr(runtime, "last_emitted_cognition_operation", None)
     if not subject_vm_candidate_residual_ingress_enabled(runtime.cfg.feedback_ingress):
+        # Neutral cognition-item persistence is an owner/lifecycle route in
+        # its own right.  It must not disappear merely because the optional
+        # pre-mask residual ingress is disabled; otherwise a no-Action graph
+        # operation would be addressable only in the narrow residual control.
+        _record_objective_item_operations(
+            simulation,
+            operation=operation,
+            evaluated=None,
+            candidates=candidates,
+        )
         return None
     if candidates is None:
         _record_objective_item_operations(
@@ -942,7 +964,10 @@ def _record_objective_item_operations(
     """
 
     runtime = simulation.subject_vm
-    if not subject_vm_objective_item_input_enabled(runtime.cfg.activation):
+    activation_cfg = getattr(runtime.cfg, "activation", None)
+    if activation_cfg is None or not subject_vm_objective_item_input_enabled(
+        activation_cfg
+    ):
         return
     if operation is None:
         return
@@ -951,9 +976,7 @@ def _record_objective_item_operations(
         row_count=int(active_rows.size),
         token_width=int(np.asarray(operation.operation_tokens).shape[1]),
     )
-    action_ports = np.asarray(
-        runtime.cfg.activation.candidate_action_token_ports, dtype=np.int32
-    )
+    action_ports = np.asarray(activation_cfg.candidate_action_token_ports, dtype=np.int32)
     if action_ports.size == 0:
         return
     tokens = np.asarray(operation.operation_tokens, dtype=np.float32)

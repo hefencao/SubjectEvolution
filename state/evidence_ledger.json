@@ -3291,6 +3291,23 @@
       "development_supported_source_count": 8,
       "independent_supported_source_count": 8,
       "claim_boundary": "Historical source reproducibility only; current live verify_target remains strict and fail-closed, old target/report/canonical identity are unchanged, and no current-code OA0, natural X/Y, Goal, selector, priority, comparison, solver or operator capability claim is made."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-COGNITION-ITEM-ROUTE-DECOUPLING",
+      "experiment_id": null,
+      "class": "IMPLEMENTATION_TEST",
+      "status": "SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "summary": "v0.246 source-first route repair decouples neutral cognition-item persistence from the optional pre-mask candidate-residual ingress. With objective-item input enabled and both narrow routes disabled, three successive graph-emitted no-Action ordered operations receive owner-issued neutral items in emission order; no candidate fact, target choice or policy/world mutation is introduced.",
+      "artifacts": [
+        "src/se/runtime/subject_vm_activation.py",
+        "tests/test_subject_vm_neutral_cognition_item_persistence.py",
+        "tests/test_subject_vm_objective_item_progression.py",
+        "tests/test_subject_vm_candidate_result_persistence.py",
+        "docs/迭代/v0.246_实体中性认知条目生产路由治理.md",
+        "docs/迭代/v0.246_实体神经网络与XYAB实验轻量报告_HOLD.md"
+      ],
+      "result": "Focused ObjectiveItem/candidate-result/progression regression: 22 passed; legacy QC0 adapter and related prediction regression: 29 passed. New route test confirms objective-item schema on with pre-mask and candidate-residual ingress off still retains three no-Action items with Action=-1 and residual=0. Shared-runtime bounded core FULL completed 58/58 batches with complete=true and passed=true; governance check passed. This closes only the owner/route repair and does not change any experiment/report qualification.",
+      "claim_boundary": "Default-off shared-runtime owner/route repair only; no Goal, residual usefulness, candidate comparison, failure recovery, natural X/Y solving, value, solver, planning, trajectory compression, selection, generalization or topology claim. Natural X/Y and OA0 reports remain HOLD."
     }
   ]
 }

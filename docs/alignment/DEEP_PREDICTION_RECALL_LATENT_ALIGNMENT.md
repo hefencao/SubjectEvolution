@@ -283,3 +283,12 @@ owner 不变。容量、eviction、expiry/drop、tick-gap、remap/death、checkp
 cost 均由 lifecycle accounting 记录并在不确定时 fail-closed；legacy single-exclusion、
 `K=0`、disabled schema 与旧 snapshot 保持等价。该实现只关闭 evidence carrier/lifecycle
 子问题，不提升 Goal、solver、failure recovery 或 X/Y 报告资格。
+
+## 16. v0.246：evidence/carrier producer 的路由独立性
+
+跨 activation evidence 能否形成下一 operation，首先要求 graph operation 有稳定的
+owner-issued carrier；该 carrier 不应被 candidate residual 的窄 ingress 隐式拥有。v0.246
+让 ObjectiveItem persistence 与 pre-mask residual evaluation 分离：无 Action operation
+仍保存中性 item 地址，residual route 关闭只意味着没有该类 Objective-Fact，不意味着
+operation 被删除。该切片不增加 recall bandwidth、prediction head、selector 或第二 memory，
+自然 X/Y 与深链压缩仍未资格化。

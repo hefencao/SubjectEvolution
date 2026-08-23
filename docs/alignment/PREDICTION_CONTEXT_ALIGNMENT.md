@@ -250,3 +250,12 @@ prediction/value/selector；容量 eviction、expiry/drop、owner mismatch、fut
 checkpoint/clone 与 cost 均有 runtime-owned 记录，legacy route/旧 snapshot 保持等价。
 这只使 evidence carrier 可复用，不使 prediction 能比较 candidate、形成 Goal relevance
 或完成自然 X/Y 求解；报告仍保持 HOLD。
+
+## 11. v0.246：candidate residual 不是 cognition-item 的生产前提
+
+ObjectiveItem 的 neutral input 只是统一图可消费的 bounded carrier。source-first 复查确认
+其 producer 不应依赖 pre-mask candidate-residual ingress：当窄 residual route 关闭时，
+无 Action operation 仍需获得 owner-issued item，图只看到既有中性字段，不能从 route
+关闭推断“没有 cognition”。v0.246 已在生产适配器解耦两条入口；candidate feasibility、
+residual、policy mask 与 ordinary world settlement 保持原 owner，旧 schema 和窄 control
+继续等价，后续自然实验仍待治理完成后再评估。

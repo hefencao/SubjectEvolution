@@ -358,3 +358,14 @@ remap/death、same-tick/future、tick gap、checkpoint/clone 与 cost 均 runtim
 不确定时 fail-closed；legacy single-exclusion、`K=0`、disabled route/旧 snapshot 保持
 等价。该治理只关闭 carrier/lifecycle 缺口，不提升 Goal、comparison、solver、failure
 recovery、value 或自然 X/Y 报告资格。
+
+## 15. v0.246：中性 cognition-item 生产路由与 residual 解耦
+
+source-first 复查发现 v0.243 的 `ObjectiveItem` persistence 入口被窄的
+`pre_mask_candidate_evaluation`/candidate-residual route 提前门控；关闭该 route 时，
+无 Action 的 graph operation 没有 owner-issued 地址。这是通用 carrier 的 owner/route
+缺口，不是 Goal、comparison 或 X/Y solver 缺口。现已让同一 ObjectiveItem owner 在
+objective-item schema 开启时独立记录合法无 Action operation；pre-mask residual 仍是
+独立 default-off Objective-Fact route，二者不互相赋予 value 或优先级语义。same-tick
+immutability、sidecar provenance、stale/dead/remap/row-drift/eviction fail-closed 与
+窄 fallback/control 全部保持不变；自然 X/Y 报告继续 HOLD。

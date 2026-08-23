@@ -244,3 +244,12 @@ death/remap、same-tick 与 checkpoint/clone 均有 fail-closed 合同，legacy 
 exclusion 与 disabled route 不变。该实现不把持续 request 归零、预算耗尽或 world boundary
 解释为 Goal stop，也不提供 Goal/residual usefulness、candidate comparison、A/B solver 或
 failure recovery；自然 X/Y 报告继续搁置。
+
+## 15. v0.246：持续 cognition item 不得依赖窄 residual 路由
+
+低成本 cognition 下，graph operation 即使没有 Action candidate 也可能有可复用内容；
+它不能因为 pre-mask/candidate-residual ingress 关闭而失去 owner-issued 地址，更不能被
+解释为 stop 或 Goal 完成。v0.246 让既有 ObjectiveItem owner 独立接收合法无 Action
+operation，仍以 `Action=-1`、padding、neutral residual=0 表示，且同 tick view 不变、
+下一 activation 才可见。该治理不新增 Goal owner、priority、selector、第二 memory 或
+专用 operator；自然 X/Y 报告保持 HOLD。
