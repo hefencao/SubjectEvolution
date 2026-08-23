@@ -55,6 +55,12 @@ branch 只产生 query / request / optional coordinate mask 或 latent summary�
 
 源码审查确认：ThoughtEvent 已保存完整 continuous token。v0.230 已在不改变 legacy schema 的前提下，把 opt-in R4 的最多 K≤4 个 distinct strict-prior event token block 接到同一次 live activation；每个 block 仍通过动态宽度的 `node_recall_port/node_recall_gate` 进入同一 Subject Graph。该 component 只解决“多事件能否到达图”的 wiring gap，不解决跨事件的 visited/excluded、事实寻址、共同约束或下一 operation 形成。
 
+v0.231 又让已有 pre-mask candidate/residual route 在 ordered microstep 的每个 activation
+边界逐步 staging 到下一 activation，并使 natural runner 从 active schema 计算完整 input
+width。这只修复 phase/width 暴露，不增加 candidate comparison、Goal、solver 或 semantic
+stop；R2 same-tick view 仍 immutable，跨 activation visited/excluded 与
+evidence→next-operation 仍是开放 owner 问题。
+
 当前已关闭的最小接线形态是：
 
 ```text

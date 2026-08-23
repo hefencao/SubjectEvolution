@@ -2837,6 +2837,22 @@
         "docs/SCIENTIFIC_ISSUES.md"
       ],
       "claim_boundary": "Bounded activation/provenance component only: no Goal persistence, candidate comparison, priority/selector, visited/excluded chain semantics, fact-addressed K selection, multi-event prediction-evidence join, generic request/contest/transfer/reproduction operator, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology claim. Existing narrow implementations remain default-off fallback/control."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-WORLD-INTENT-ORDERED-FACT-CARRY",
+      "experiment_id": "SUBJECT-NN-WORLD-INTENT-ORDERED-FACT-CARRY",
+      "class": "ENGINEERING_COMPONENT",
+      "status": "SUPPORTED_COMPONENT_PANEL_PENDING",
+      "summary": "v0.231.0 closes a bounded phase/width exposure gap over existing owners: every initial or internal ordered activation stages its graph-produced candidate through the ordinary pre-mask Objective-Fact residual seam for the next activation, while observer trace preserves each ordinal's neutral candidate/residual fields. The natural runner derives graph input width from the active schema so opt-in candidate-result/R4 coordinates are not silently omitted. Policy mask, sampling, arbitration, settlement and same-tick immutable working-set authority are unchanged; no natural X/Y→A→B qualification is claimed.",
+      "artifacts": [
+        "docs/迭代/v0.231_有序候选事实回流与输入宽度治理.md",
+        "src/se/runtime/subject_vm_activation.py",
+        "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+        "tests/test_subject_vm_candidate_result_persistence.py",
+        "docs/PROJECT_STATUS.md",
+        "docs/SCIENTIFIC_ISSUES.md"
+      ],
+      "claim_boundary": "Bounded default-off phase/width route only: no Goal/completion semantics, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operator, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Existing narrow R3/E2/E3/E4/E5/R5, v0.224, provenance, v0.226 and v0.230 routes remain fallback/control."
     }
   ]
 }

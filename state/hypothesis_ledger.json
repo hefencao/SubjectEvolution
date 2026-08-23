@@ -2817,6 +2817,23 @@
         "EVID-SUBJECT-NN-R4-MULTI-EVIDENCE-ACTIVATION"
       ],
       "note": "Default-off component only. K is bounded at four, selection remains existing deterministic rank, graph emission order/ordinal remains the only ordering signal, and request silence is not semantic stop. Visited/excluded carry, fact-addressed K selection, multi-event prediction-evidence joins and natural X/Y→A→B remain open. Existing narrow routes remain fallback/control."
+    },
+    {
+      "id": "MECH-SUBJECT-NN-WORLD-INTENT-ORDERED-FACT-CARRY",
+      "status": "COMPONENT_IMPLEMENTED_PANEL_PENDING",
+      "mechanism_kind": "route",
+      "statement": "Reuse the existing ordered cognition scheduler and pre-mask Objective-Fact ingress so every graph-produced candidate at an initial or internal activation boundary is staged for the next activation, while the natural observation graph derives input width from its active schema.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-NATURAL-TRAJECTORY-OBSERVATION",
+        "EVID-SUBJECT-NN-CANDIDATE-RESULT-FACT-PERSISTENCE",
+        "EVID-SUBJECT-NN-R4-MULTI-EVIDENCE-ACTIVATION"
+      ],
+      "existing_mechanisms_inadequate_reason": "The pre-mask route previously staged only after the whole ordered microstep loop, so earlier graph operations could not expose ordinary residual facts to later activation. The natural runner also hard-coded legacy input width and could omit declared opt-in candidate-result/R4 coordinates. A bounded phase/width route is required; it must remain neutral and cannot be replaced with an X/Y-specific selector or comparison owner.",
+      "next_experiment_id": "SUBJECT-NN-WORLD-INTENT-ORDERED-FACT-CARRY",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-WORLD-INTENT-ORDERED-FACT-CARRY"
+      ],
+      "note": "Default-off component only. Step-local candidate/residual trace is observer-side, policy mask/sampling/arbitration/settlement and same-tick immutable working-set authority remain unchanged. No Goal/completion, candidate comparison/ranking/priority, relation inference, generic operator, natural X/Y→A→B, solver, value, planning, learning compression, selection, generalization or topology claim. Existing narrow routes remain fallback/control."
     }
   ],
   "mechanism_admission_rule": {

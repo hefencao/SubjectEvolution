@@ -148,6 +148,76 @@ def subject_vm_action_potentials(
         thought_event_recall_request=carried_recall_request,
         entity_relation_working_set=entity_relation_working_set,
     )
+    # Candidate evaluation is a normal objective-fact ingress for the next
+    # activation.  Previously this was only staged after the entire
+    # microstep loop, which meant ordered cognition could emit several
+    # operations but none of the earlier candidate residuals could affect a
+    # later activation in the same world boundary.  Keep the route neutral:
+    # every emitted candidate is offered in graph emission order, while the
+    # existing policy mask/sampler and world settlement remain authoritative.
+    candidate_feedback_steps: list[dict[str, object]] = []
+
+    def expose_candidate_feedback(
+        *,
+        rows: np.ndarray | None = None,
+        owner_energy: np.ndarray | None = None,
+    ) -> None:
+        if not bool(
+            getattr(
+                getattr(runtime.cfg, "activation", None),
+                "pre_mask_candidate_evaluation_enabled",
+                False,
+            )
+        ):
+            return
+        evaluated = _stage_pre_mask_candidate_residuals(
+            simulation,
+            active_rows=np.asarray(
+                active if rows is None else rows, dtype=np.int32
+            ),
+            energy=np.asarray(
+                energy if owner_energy is None else owner_energy, dtype=np.float32
+            ),
+            candidates=runtime.last_emitted_action_candidates,
+        )
+        candidates = runtime.last_emitted_action_candidates
+        if candidates is None:
+            candidate_feedback_steps.append(
+                {
+                    "rows": (),
+                    "action_ids": (),
+                    "entity_reference_entity_ids": (),
+                    "cognition_ordinals": (),
+                    "feasible": (),
+                    "residuals": (),
+                }
+            )
+            return
+        normalized_candidates = candidates.normalized()
+        candidate_feedback_steps.append(
+            {
+                "rows": tuple(int(value) for value in normalized_candidates.rows.tolist()),
+                "action_ids": tuple(
+                    int(value) for value in normalized_candidates.action_ids.tolist()
+                ),
+                "entity_reference_entity_ids": tuple(
+                    int(value)
+                    for value in normalized_candidates.entity_reference_entity_ids.tolist()
+                ),
+                "cognition_ordinals": tuple(
+                    int(value)
+                    for value in normalized_candidates.cognition_ordinals.tolist()
+                ),
+                "feasible": ()
+                if evaluated is None
+                else tuple(bool(value) for value in evaluated.feasible.tolist()),
+                "residuals": ()
+                if evaluated is None
+                else tuple(float(value) for value in evaluated.residuals.tolist()),
+            }
+        )
+
+    expose_candidate_feedback()
     full_action_potentials = np.asarray(result.action_potentials, dtype=np.float32).copy()
     active_rows = np.asarray(active, dtype=np.int32)
     active_position = {int(row): index for index, row in enumerate(active_rows.tolist())}
@@ -306,6 +376,7 @@ def subject_vm_action_potentials(
                 internal_microstep=True,
                 cognition_ordinal=expected_ordinal + 1,
             )
+            expose_candidate_feedback()
             executed_microsteps += 1
             executed_rows_by_step.append(int(current_rows.size))
             full_action_potentials[:] = np.asarray(
@@ -444,6 +515,10 @@ def subject_vm_action_potentials(
                 entity_relation_working_set=entity_relation_working_set,
                 internal_microstep=True,
             )
+            expose_candidate_feedback(
+                rows=continuing_rows,
+                owner_energy=np.asarray(energy, dtype=np.float32)[input_positions],
+            )
             executed_microsteps += 1
             executed_rows_by_step.append(int(continuing_rows.size))
             full_action_potentials[input_positions] = np.asarray(
@@ -535,20 +610,12 @@ def subject_vm_action_potentials(
                 "operation_ordinals_by_step": tuple(operation_ordinals_by_step),
                 "termination_reason": "cognition_budget_exhausted",
                 "world_boundary_yield": True,
+                "candidate_feedback_steps": tuple(candidate_feedback_steps),
             }
         )
-    if bool(
-        getattr(
-            getattr(runtime.cfg, "activation", None),
-            "pre_mask_candidate_evaluation_enabled",
-            False,
-        )
-    ):
-        _stage_pre_mask_candidate_residuals(
-            simulation,
-            active_rows=active_rows,
-            energy=np.asarray(energy, dtype=np.float32),
-            candidates=runtime.last_emitted_action_candidates,
+    elif candidate_feedback_steps:
+        runtime.last_cognitive_microstep_trace["candidate_feedback_steps"] = tuple(
+            candidate_feedback_steps
         )
     simulation._stage_subject_vm_activation_contribution_trace(result_contribution)
     return full_action_potentials
@@ -560,7 +627,7 @@ def _stage_pre_mask_candidate_residuals(
     active_rows: np.ndarray,
     energy: np.ndarray,
     candidates,
-) -> None:
+) -> SubjectVMCandidateResidualBatch | None:
     """Evaluate graph candidates against ordinary objective facts pre-mask.
 
     This route is deliberately read-only with respect to policy control.  It
@@ -576,12 +643,12 @@ def _stage_pre_mask_candidate_residuals(
 
     runtime = simulation.subject_vm
     if not subject_vm_candidate_residual_ingress_enabled(runtime.cfg.feedback_ingress):
-        return
+        return None
     if candidates is None:
-        return
+        return None
     normalized = candidates.normalized()
     if normalized.rows.size == 0:
-        return
+        return None
     active = np.asarray(active_rows, dtype=np.int32)
     owner_positions = {int(row): index for index, row in enumerate(active.tolist())}
     world_ids = np.asarray(simulation.entities.entity_id, dtype=np.uint64)
@@ -756,6 +823,7 @@ def _stage_pre_mask_candidate_residuals(
             tick=int(simulation.tick),
         )
     runtime.stage_candidate_residuals_for_rows(active, evaluated)
+    return evaluated
 
 
 def ingest_selected_event_tags(

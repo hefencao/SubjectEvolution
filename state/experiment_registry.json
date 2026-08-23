@@ -2,7 +2,7 @@
   "format_version": 1,
   "active_experiment_id": "SUBJECT-NN-R5-STAGE-B",
   "next_experiment_ids": [
-    "SUBJECT-NN-WORLD-INTENT"
+    "SUBJECT-NN-WORLD-INTENT-ORDERED-FACT-CARRY"
   ],
   "experiments": [
     {
@@ -3646,6 +3646,54 @@
       "next_experiment_ids": [],
       "interpretation": "This panel records sparse natural exposure only. It does not qualify natural X/Y→A→B, Goal persistence, candidate comparison, generic operator semantics, solver/planning/value, learning compression, selection, generalization or topology. Further operator work requires a separate world-substrate mechanism admission.",
       "result_summary": "Fixed seeds 91001..91008 over 64 ticks were recorded on a finite seeded role-neutral graph substrate. The panel summary preserves addressed candidates, pre-mask residuals, ordinary targeted routes, recall/provenance counts, misses and failures with graph/report hashes. No capability promotion or generation rule change is authorized by this observation."
+    },
+    {
+      "id": "SUBJECT-NN-WORLD-INTENT-ORDERED-FACT-CARRY",
+      "status": "COMPONENT_IMPLEMENTED_PANEL_PENDING",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "source_doc": "docs/迭代/v0.231_有序候选事实回流与输入宽度治理.md",
+      "purpose": "Expose existing neutral candidate/residual facts at every bounded ordered activation boundary and derive study graph input width from the active schema, so declared candidate-result and R4 inputs are not silently dropped.",
+      "stop_conditions": [
+        "Stop if candidate staging is changed by hit rate, external labels, entity names or a target-specific selector.",
+        "Stop if residual/result facts enter reward/value/Goal/completion, bypass policy mask/arbitration/settlement, or are compared by a new owner.",
+        "Stop if row/slot/owner identity is guessed, stale/dead/remapped/row-drift evidence is reindexed, or legacy widths change.",
+        "Stop if same-tick working-set immutability is bypassed, or a second memory, solver, planner, priority/stop or topology owner is introduced."
+      ],
+      "support_conditions": [
+        "Initial and every internal ordered activation stage its graph-produced candidate through the existing one-shot neutral pre-mask residual route for the next activation.",
+        "Observer trace preserves row, Action, stable target sidecar, cognition ordinal, feasible and signed residual in graph emission order without feeding the subject.",
+        "Natural observation graph input ports use subject_vm_input_port_width(active_schema), preserving legacy 16D/R2 42D and opt-in candidate-result/R4 widths.",
+        "Focused regressions, compileall, governance check and impact-required bounded FULL pass; no natural X/Y→A→B qualification is inferred."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNR0-A-EXPOSURE",
+        "HYP-SUBNNR0-B-OWNER",
+        "HYP-SUBNNNATURAL-A-EXPOSURE",
+        "HYP-SUBNNNATURAL-B-OWNER",
+        "HYP-SUBNNNATURAL-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "default-off route over existing pre-mask candidate evaluation, feedback ingress, ordered cognition scheduler and schema width owner; study runner wiring only, no new memory/Goal/solver/value/topology owner",
+      "mechanism_admission": {
+        "mechanism_kind": "route",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-NATURAL-TRAJECTORY-OBSERVATION",
+          "EVID-SUBJECT-NN-CANDIDATE-RESULT-FACT-PERSISTENCE",
+          "EVID-SUBJECT-NN-R4-MULTI-EVIDENCE-ACTIVATION"
+        ],
+        "existing_mechanisms_inadequate_reason": "The existing pre-mask route staged only after the entire ordered microstep loop, so earlier graph operations could not expose their ordinary residual to a later activation; the natural runner also hard-coded legacy input width and could omit declared opt-in candidate-result/R4 coordinates. Reusing the existing next-activation ingress and active-schema width owner closes this phase/width gap without adding semantic selection."
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-NATURAL-TRAJECTORY-OBSERVATION",
+        "EVID-SUBJECT-NN-CANDIDATE-RESULT-FACT-PERSISTENCE",
+        "EVID-SUBJECT-NN-R4-MULTI-EVIDENCE-ACTIVATION"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "development_seeds": [],
+      "next_experiment_ids": [],
+      "interpretation": "v0.231 closes only a generic phase/width exposure route. A new role-neutral panel must freeze fresh seeds, ticks, schema/K/capacity and graph rule before execution; natural target-switch, Goal persistence, comparison, solver, value, learning compression, selection, generalization and topology remain open.",
+      "result_summary": "Implementation and focused mechanism coverage are delivered; panel execution is pending source-identity and fresh-target freeze. Existing narrow fixtures remain default-off fallback/control."
     }
   ]
 }

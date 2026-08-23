@@ -162,6 +162,12 @@ C_t + Action + target_entity_reference + bounded argument coordinates
 
 R1 保存 successive activation 的 operation 顺序，并让 cognition 在 fixed budget 内不因 no-request 终止。R2 已扩大 `C_t` 的中立结构部分：current masked partner identity/energy 与 provenance-resolved entity/relation reference 可进入 bounded working set，stable identity 只作 sidecar；operation 可从 graph structural emission 解析 exactly-one reference。v0.225 的 world/ThoughtEvent owner 已提供 exact selected-event identity-only ingestion 与 ordinary ObjectiveEvent target provenance sidecar；v0.227 又补齐 explicit relation sidecar 的 selected consumer，v0.228 则复用同一 bounded entity owner 保留 graph candidate target address，v0.229 的 opt-in schema 再保留中性 result facts，v0.230 再让最多 K 个 distinct strict-prior token block 进入同一 activation，但不从 tag 共现推断端点，也不把 target 变成 current fact。0.223.0 的 world owner 已提供最小 candidate transport；0.224.0 只增加 default-off pre-mask supply/demand residual 与 signed SHARE resource control。它不把 A/B 写成 correct target，也不提供 Action candidate consumer、relation inference、candidate comparison 或 Goal/residual persistence。因此下一 source-first 审查是让 prediction/solver 自然形成可比较的 candidate facts，而不是再造 relation/value owner。
 
+v0.231 的 phase 修复使 `candidate → ordinary residual → next activation` 在 ordered
+microstep 内不再被 loop 末端 staging 截断；中间记录仍是 observer-only，不能成为比较器或
+priority。自然 substrate 的随机 graph 也按 active schema 暴露完整 input width，因此
+candidate-result/R4 segment 确实可作为普通 graph input；same-tick working-set 仍 immutable，
+不借此引入 Goal 或多候选排序 owner。
+
 ## 7. 下一 source-first 审查顺序
 
 在新增实验或机制前，依次回答：

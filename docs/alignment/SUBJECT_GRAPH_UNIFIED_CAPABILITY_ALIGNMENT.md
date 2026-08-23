@@ -70,6 +70,13 @@ retained ThoughtEvents
 
 v0.230 只把可寻址的多条 strict-prior token block 接到既有图输入，并逐条保留 event identity、parent DAG 与 provenance；排序仍是既有 deterministic similarity/tick/ordinal/event-id 规则，不是 priority/value。Subject Graph 自己的 recurrent state 可以延续旧信息，因此 single recall 不必然一轮即断；但跨 activation 的 visited/excluded、fact-addressed K 选择、多个 prediction evidence join、分支汇合与不同历史权重仍存在结构性限制。未来若证据表明这是瓶颈，应增加通用 bounded multi-history/read-head substrate；权重/addressing 必须属于可演化 graph 结构或通用计算规则，实验 harness 不能指定“正确 thought”。
 
+v0.231 又修复了 world-boundary 内的 phase wiring：ordered cognition 的每个 graph-emitted
+candidate 都经已有 pre-mask evaluator staging 到下一 activation，observer 可按
+`cognition_ordinal` 看到中间 candidate/residual；这不是 candidate comparison 或 winner
+选择。自然 runner 同时使用 active schema 的真实 input width，使 candidate-result/R4 opt-in
+segment 不会停留在 sidecar。R2 working-set view 仍在同一 world tick 内 immutable，result
+fact 仍是下一 refresh 可见的 bounded neutral latest record。
+
 ### 3.3 feedback / response knowledge
 
 FB-I1、A9/A6 carrier 与 K1/K2 response copies 都应只作为同一 Subject Graph 的低语义 ingress。raw physical sign、Action identity、objective fact 不具有 designer-defined good/bad 价值；K3 preference、best-response、Top-k 不得成为 active Subject-VM authority。

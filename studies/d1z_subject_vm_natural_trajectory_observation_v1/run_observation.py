@@ -63,6 +63,7 @@ from se.subject_vm import (
     SubjectVMThoughtEventRecallConfig,
     SubjectVMTraceConfig,
     SUBJECT_VM_REGION_NAMES,
+    subject_vm_input_port_width,
 )
 from se.subject_vm.storage import ACTIVATION_PHASE_MASK, LOCAL_ELIGIBILITY_FLAG
 
@@ -212,11 +213,10 @@ def randomize_graph_structure(
         raise ValueError("natural observation requires an enabled SubjectVM storage")
     normalized_rows = np.asarray(rows, dtype=np.int32)
     rng = np.random.default_rng(int(seed))
-    input_width = int(
-        16
-        + len(ENTITY_REFERENCE_PORTS) * 6
-        + len(RELATION_REFERENCE_PORTS) * (2 + 2 * len(ENTITY_REFERENCE_PORTS))
-    )
+    # Derive the graph ingress width from the active schema.  The previous
+    # literal covered legacy R2 only and silently left opt-in candidate-result
+    # facts outside the random graph's input port distribution.
+    input_width = int(subject_vm_input_port_width(storage.cfg.activation))
     feedback_width = 8 + 21 + 4
     node_capacity = int(storage.node_capacity)
     edge_capacity = int(storage.edge_capacity)

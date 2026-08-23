@@ -34,11 +34,11 @@
     "id": "SUBJECT-NN-R5-STAGE-B",
     "type": "EXPERIMENT",
     "status": "COMPLETE_FORMAL_SUPPORTED",
-    "purpose": "Stage-b closed (formal 4/4); CAP registered; E6 Part B delivered; continuous probe remains recording-only with P0 metric/row-integrity defects governed; SUBJECT-NN-WORLD-INTENT delivered minimum neutral transport, default-off pre-mask/resource control, v0.228 candidate target identity persistence and v0.229 opt-in candidate-result fact persistence, while per-match lifecycle, persistent Goal/residual semantics, candidate comparison, relation/operator semantics and general solver remain open. v0.226 natural trajectories remain recording-only."
+    "purpose": "Stage-b closed (formal 4/4); CAP registered; E6 Part B delivered; continuous probe remains recording-only with P0 metric/row-integrity defects governed; SUBJECT-NN-WORLD-INTENT delivered minimum neutral transport, default-off pre-mask/resource control, v0.228 candidate target identity persistence, v0.229 opt-in candidate-result fact persistence, v0.230 multi-evidence activation and v0.231 ordered candidate-fact carry/input-width wiring, while per-match lifecycle, persistent Goal/residual semantics, candidate comparison, relation/operator semantics and general solver remain open. v0.226 natural trajectories remain recording-only."
   },
   "active_experiment_id": "SUBJECT-NN-R5-STAGE-B",
   "next_experiment_ids": [
-    "SUBJECT-NN-WORLD-INTENT"
+    "SUBJECT-NN-WORLD-INTENT-ORDERED-FACT-CARRY"
   ],
   "hard_blocks": [
     "TOPO-T0"
@@ -164,7 +164,8 @@
     "DEC-SUBJECT-NN-R4-RELATION-PROVENANCE-COMPONENT",
     "DEC-SUBJECT-NN-NATURAL-TRAJECTORY-RECORDING-GOVERNANCE",
     "DEC-SUBJECT-NN-CANDIDATE-RESULT-FACT-PERSISTENCE",
-    "DEC-SUBJECT-NN-R4-MULTI-EVIDENCE-ACTIVATION"
+    "DEC-SUBJECT-NN-R4-MULTI-EVIDENCE-ACTIVATION",
+    "DEC-SUBJECT-NN-WORLD-INTENT-ORDERED-FACT-CARRY"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

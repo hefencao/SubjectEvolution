@@ -117,7 +117,7 @@ Subject Graph 网络、Goal/solver/planner/value/priority/stop/topology owner；
 
 ### 2.7 `v0.228` candidate result neutral persistence 治理
 `54d7f5a1` 的 source-first 结论：P0 已关闭 graph candidate target 的 live identity-only 跨 activation 保留（stale/dead/remap/self/row drift fail-closed，不能写 current fact）；P1 仍缺 Goal/residual 并存、candidate comparison 与通用 operator；P2 不把自然 `X/Y→A→B`、permutation/reversal/cut 变成生成门。
-Stop-first 依据 `route` mechanism admission（world-intent/R4/R5 evidence）；保留 R3/E2/E3/E4/E5/R5、v0.224 与其它窄实现为 default-off fallback/control，不新增 selector、solver、GoalNetwork、priority/stop、reward 或第二 memory。
+Stop-first 依据 `route` mechanism admission（world-intent/R4/R5 evidence）；保留 R3/E2/E3/E4/E5/R5、v0.224 与其它窄实现为 default-off fallback/control，不新增 selector、solver、GoalNetwork、priority/stop、reward 或第二 memory。v0.231 治理按优先级登记：P0 关闭每个 ordered activation 的 candidate/residual staging 丢失与 active-schema input width 遗漏；P1 保持 graph emission order、same-tick immutable view 且不引入 comparison/Goal；P2 保留上述窄实现及 v0.225/v0.227 provenance、v0.226 recording-only、v0.230 multi-evidence 作为对照。下一步只观察 role-neutral panel 的自然暴露，`X/Y→A→B` 不作生成或资格硬门。
 
 ## 3. X/Y→A→B 当前识别问题
 

@@ -461,3 +461,55 @@ def test_runtime_candidate_result_flows_from_graph_to_next_tick_and_legacy_isola
     ).normalized()
     assert not np.any(legacy_view.candidate_result_valid)
     np.testing.assert_allclose(legacy_inputs[0], first_inputs[0][:, :42])
+
+
+def test_ordered_candidate_residual_is_available_to_each_next_activation(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """Each ordered graph emission gets the ordinary residual ingress seam.
+
+    This is deliberately a transport/lifecycle assertion, not a candidate
+    winner assertion: all emitted rows remain in cognition order and the
+    staged batch is merely consumed by the next activation.
+    """
+
+    cfg = _integration_config(candidate_results=True)
+    runtime, simulation, information, rows = _integration_fixture(cfg)
+    observed_staged: list[tuple[np.ndarray, np.ndarray] | None] = []
+    base_activate = runtime.activate
+
+    def capture_activation(**kwargs):
+        staged = runtime._staged_candidate_residuals
+        observed_staged.append(
+            None
+            if staged is None
+            else (
+                np.asarray(staged.rows, dtype=np.int32).copy(),
+                np.asarray(staged.residuals, dtype=np.float32).copy(),
+            )
+        )
+        return base_activate(**kwargs)
+
+    monkeypatch.setattr(runtime, "activate", capture_activation)
+    _run_integration_tick(runtime, simulation, information, rows)
+
+    # The initial activation has no prior candidate; each bounded internal
+    # activation sees the residual staged by its predecessor.
+    assert len(observed_staged) == 3
+    assert observed_staged[0] is None
+    for staged in observed_staged[1:]:
+        assert staged is not None
+        staged_rows, staged_residuals = staged
+        np.testing.assert_array_equal(staged_rows, np.asarray([0], dtype=np.int32))
+        np.testing.assert_allclose(staged_residuals, np.asarray([-1.0], dtype=np.float32))
+
+    trace = runtime.last_cognitive_microstep_trace
+    assert trace is not None
+    candidate_steps = trace["candidate_feedback_steps"]
+    assert len(candidate_steps) == 3
+    assert [step["cognition_ordinals"] for step in candidate_steps] == [
+        (1,),
+        (2,),
+        (3,),
+    ]
+    assert all(step["feasible"] == (False,) for step in candidate_steps)

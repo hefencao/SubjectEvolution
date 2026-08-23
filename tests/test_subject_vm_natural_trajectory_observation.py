@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import importlib.util
+from dataclasses import replace
 from pathlib import Path
 
 import numpy as np
@@ -48,6 +49,43 @@ def test_random_substrate_is_seeded_and_not_a_named_fixture() -> None:
     # The initializer has no semantic role table or fixed X/Y/A/B wiring.
     assert not hasattr(first, "goal")
     assert not hasattr(first, "solver")
+
+
+def test_random_substrate_uses_opt_in_candidate_result_width() -> None:
+    from se.subject_vm import (
+        SUBJECT_VM_ENTITY_RELATION_CANDIDATE_RESULT_INPUT_PORT_SCHEMA,
+        SubjectVMRuntime,
+        subject_vm_input_port_width,
+    )
+
+    cfg = MODULE.subject_vm_config()
+    cfg = replace(
+        cfg,
+        activation=replace(
+            cfg.activation,
+            input_port_schema=SUBJECT_VM_ENTITY_RELATION_CANDIDATE_RESULT_INPUT_PORT_SCHEMA,
+        ),
+    )
+    rows = np.arange(4, dtype=np.int32)
+    runtime = SubjectVMRuntime.initialize(
+        cfg,
+        entity_capacity=4,
+        active_rows=rows,
+        entity_ids=np.asarray([11, 12, 13, 14], dtype=np.uint64),
+        subject_ids=np.asarray([101, 102, 103, 104], dtype=np.uint64),
+    )
+    MODULE.randomize_graph_structure(runtime, rows, seed=91001)
+    assert runtime.storage is not None
+    width = subject_vm_input_port_width(cfg.activation)
+    legacy_width = 16 + 5 * 6 + 1 * (2 + 2 * 5)
+    selected = runtime.storage.node_input_port[runtime.storage.node_expressed]
+    selected = selected[selected >= 0]
+    assert selected.size
+    assert np.all(selected < width)
+    # The fixed seed reaches the opt-in candidate-result segment; this guards
+    # against silently reverting to the legacy literal while keeping the
+    # graph initializer role-neutral.
+    assert np.any(selected >= legacy_width)
 
 
 def test_summary_keeps_natural_observation_recording_only() -> None:
