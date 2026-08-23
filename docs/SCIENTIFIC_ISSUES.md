@@ -124,6 +124,18 @@ P0：exact item target 已经由 live owner slot 接入 ordinary candidate，Act
 
 ### 2.10 `v0.237` World-Intent feedback-context owner 治理
 本轮只治理可复用的事实关联缺口，不为繁殖例子补 operator：P0 普通 bridge 将 settlement 的 exact `event_id/tick/success` 写回同 row 的已有 parent，stale/dead/remapped/row-drift/zero identity fail-closed 计 drop；新 schema 仅暴露 per-item `present/success/age`，pre-mask residual 不覆盖、不比较、不排序，旧 schema 保持原宽度/行为。P1 focused owner/world regressions 与 impact-required bounded FULL（263 files、58/58 batches）均已通过，组件维持 default-off 工程边界；P2 继续 recording-only 保留自然 `X/Y→A→B` 的空/静默/冲突/失败/drop，不作资格硬门。既有 one-latest、R3/E2/E3/E4/E5/R5、v0.224 SHARE/pre-mask、provenance、ordered lifecycle 与 recording-only 路径保留为 fallback/control；不新增 ASK、CONTEST、TRANSFER、REPRODUCE、GoalNetwork、selector、planner、priority 或 stop owner。
+
+### 2.11 `v0.238` 中性 target-switch 观察后的优先级治理
+本轮不把“失败后换 target”变成生成目标，只检查有限随机 substrate 是否已有可识别迹象。优先级如下：
+
+| 优先级 | 问题 | 判定 | 治理动作 |
+|---|---|---|---|
+| P0 | observer 是否把 proposer、target、failure 与后续 candidate 错绑 | **已关闭观察合同**：只接受唯一 `intent_id → ObjectiveEvent.entity_id` stable join；缺失/歧义/row drift 不从 dense row、owner row 或 slot 猜测 | 保留无法 join、空、静默、失败、stale、eviction、parent-drop；observer 不向 SubjectVM/world 回流分类 |
+| P1 | 失败后不同 target 是否自然出现 | **未观察到**：固定 16×256 panel 中有 79 条 identity-bound targeted failure，target-switch=0，后续成功 switch=0；另有 1 条 targeted candidate 因 proposer join 缺失保持不可识别 | 先做 existing generic operator、Goal/residual continuation 与 exposure/owner source-first 审查；不得按零结果改 seed/density/horizon/capacity/port，不加入 A/B 专用 operator |
+| P1 | 零 switch 是否能区分 exposure、owner 缺失与任务不可识别 | **仍开放**：ObjectiveItem parent/feedback context 可记录，但通用 candidate comparison/request/contest/transfer/reproduction consumer 尚未准入；有限 panel 可能没有足够多目标失败链 | 后续只运行固定 observer 协议；新机制必须登记中性 unexplained observation 与既有 owner 不足理由 |
+| P2 | value、selection、trajectory compression 是否已被测试 | **未测试**：recording-only 无 credit、跨代 selection、Goal/value 或 semantic stop | 不把零 switch 外推为 learning/value negative；既有窄实现继续作为 fallback/control/对照 |
+
+结果 owner：`docs/results/SUBJECT_NN_WORLD_INTENT_TARGET_SWITCH_OBSERVER.md`；设计与停止条件：`docs/迭代/v0.238_实体WorldIntent中性换目标轨迹观察治理.md`。本轮不新增主体网络、第二 memory、selector、priority scalar、semantic stop、planner、solver 或 topology owner。
 ## 3. X/Y→A→B 当前识别问题
 以下链是用于识别能力边界的观察锚点（若自然出现），不是要求网络预先生成的固定步骤：
 ```text

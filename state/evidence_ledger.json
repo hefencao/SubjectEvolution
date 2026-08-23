@@ -3006,6 +3006,22 @@
         "docs/SCIENTIFIC_ISSUES.md"
       ],
       "claim_boundary": "Default-off engineering owner evidence only: exact parent-bound neutral feedback context and schema/legacy lifecycle contracts are supported by focused regressions and bounded FULL. No Goal/completion semantics, residual-as-value/reward, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operator, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology claim. Existing narrow implementations remain fallback/control/对照."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-WORLD-INTENT-TARGET-SWITCH-OBSERVER",
+      "experiment_id": "SUBJECT-NN-WORLD-INTENT-TARGET-SWITCH-OBSERVER",
+      "class": "RECORDING_ONLY_OBSERVER",
+      "status": "SUPPORTED_RECORDING_ONLY_NO_CAPABILITY_PROMOTION",
+      "summary": "A fixed 16-seed×256-tick ObjectiveItem panel was analyzed using only a unique intent_id→ObjectiveEvent.entity_id proposer join. Of 1173 ordinary targeted routes, 1172 remained identity-bound and 1 stayed unjoinable; 79 identity-bound routes failed. No stable proposer later emitted a different non-zero target after failure, and no target-switch success occurred. Empty, silent, stale, ambiguous, eviction, parent-drop and unjoinable records remain preserved; the observer did not feed classifications back or tune the substrate.",
+      "artifacts": [
+        "studies/d1z_subject_vm_objective_item_trajectory_panel_v1/analyze_target_switch.py",
+        "tests/test_subject_vm_target_switch_observer.py",
+        "docs/迭代/v0.238_实体WorldIntent中性换目标轨迹观察治理.md",
+        "docs/results/SUBJECT_NN_WORLD_INTENT_TARGET_SWITCH_OBSERVER.md",
+        "docs/PROJECT_STATUS.md",
+        "docs/SCIENTIFIC_ISSUES.md"
+      ],
+      "claim_boundary": "Observer-only target-switch exposure/identifiability evidence: no Goal persistence or completion, candidate comparison/ranking/priority, generic request/contest/transfer/reproduction operator, relation inference, natural X/Y→A→B, solver/planning/value/Q, trajectory compression, selection, generalization or topology claim. Existing narrow implementations remain fallback/control/对照."
     }
   ]
 }

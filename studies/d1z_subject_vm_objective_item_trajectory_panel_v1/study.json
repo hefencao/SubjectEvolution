@@ -1,10 +1,10 @@
 {
   "schema": "se-subject-vm-objective-item-trajectory-panel-v1",
   "study_id": "SUBJECT-NN-WORLD-INTENT-OBJECTIVE-ITEM-EXPOSURE",
-  "status": "RECORDING_ONLY_DESIGN",
+  "status": "RECORDING_ONLY_EXECUTED_NO_QUALIFICATION",
   "runner": "run_observation.py",
   "parent_study": "SUBJECT-NN-WORLD-INTENT-ORDERED-FACT-CARRY",
-  "purpose": "在保持既有 role-neutral 随机 graph 与 ordinary world owners 不变的条件下，观察准入的 ObjectiveItem owner 是否自然产生可寻址 item、后续 candidate parent continuation 与完整 provenance。",
+  "purpose": "在保持既有 role-neutral 随机 graph 与 ordinary world owners 不变的条件下，观察准入的 ObjectiveItem owner 是否自然产生可寻址 item、后续 candidate parent continuation、完整 provenance，以及失败后同一稳定 proposer 是否自然换到另一个非零 target。",
   "production_runtime_modified": false,
   "founder_wiring": false,
   "semantic_roles_preinstalled": false,
@@ -43,5 +43,14 @@
     "relation provenance cut",
     "memory/credit cuts"
   ],
+  "target_switch_observer": {
+    "runner": "analyze_target_switch.py",
+    "proposer_join": "unique intent_id→ObjectiveEvent.entity_id; missing/ambiguous joins fail closed",
+    "candidate_filter": "ordinary_route=true and target_entity_id>0",
+    "switch_condition": "earlier world_success=false, later tick, same stable proposer, different non-zero target",
+    "feedback_to_subject_or_world": false,
+    "qualification_gate": false,
+    "result_owner": "docs/results/SUBJECT_NN_WORLD_INTENT_TARGET_SWITCH_OBSERVER.md"
+  },
   "claim_boundary": "Recording-only observer evidence. 不声称 Goal persistence、candidate comparison、generic request/contest/transfer/reproduction operator、solver、planning、value、selection、generalization、topology 或自然 X/Y→A→B 能力资格。"
 }

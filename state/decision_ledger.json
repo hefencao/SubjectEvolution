@@ -2111,6 +2111,18 @@
       "next_experiment_ids": [
         "SUBJECT-NN-WORLD-INTENT"
       ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-WORLD-INTENT-TARGET-SWITCH-OBSERVER",
+      "status": "P1_RECORDING_ONLY_TARGET_SWITCH_NOT_OBSERVED",
+      "decision": "接受 v0.238 的 stable-proposer target-switch observer 作为 recording-only 证据完整性与可识别性组件：只使用唯一 intent_id→ObjectiveEvent.entity_id join，在同一稳定 proposer 的 ordinary targeted failure 之后寻找更晚的不同非零 target；缺失/歧义/row drift 不从 dense row、owner row 或 slot 猜测。固定 16×256 ObjectiveItem panel 中 identity-bound targeted failure 为 79，target-switch 为 0，后续成功 switch 为 0；该零结果不构成自然 X/Y→A→B、Goal、value、selection、learning 或 generic operator negative，也不是调参、selector、priority、semantic stop 或 A/B 专用机制的理由。既有 one-latest、R3/E2/E3/E4/E5/R5、v0.224 SHARE/pre-mask、provenance、ordered lifecycle、ObjectiveItem continuation/feedback-context 与旧 recording-only 路径继续作为 fallback/control/对照。下一步优先做 existing exposure/owner/identifiability source-first 审查，并保留无法 join、空、静默、失败、stale、eviction 与 parent-drop 记录。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-WORLD-INTENT-TARGET-SWITCH-OBSERVER"
+      ],
+      "source_doc": "docs/迭代/v0.238_实体WorldIntent中性换目标轨迹观察治理.md",
+      "next_experiment_ids": [
+        "SUBJECT-NN-WORLD-INTENT"
+      ]
     }
   ]
 }
