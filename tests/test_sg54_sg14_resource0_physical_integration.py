@@ -77,8 +77,10 @@ def test_frozen_target_keeps_scientific_sources_while_active_mainline_doc_may_ev
             continue
         path = root / row["path"]
         assert hashlib.sha256(path.read_bytes()).hexdigest() == row["sha256"], row["path"]
-    # SG-54 historically allowed this source to evolve; current live semantics now reside in stable alignment.
+    # Frozen SG-54 details belong to the result owner; the active alignment only keeps stable boundaries.
     stage = (root / active_authority).read_text(encoding="utf-8")
-    assert "SG-54" in stage
-    assert "resource0" in stage
-    assert "selector 不读取 gate、fitness、useful-score、lineage performance 或后续 physical outcome" in stage
+    result = (root / "docs/results/SG54_SG14_RESOURCE0_PHYSICAL_INTEGRATION_DEVELOPMENT.md").read_text(encoding="utf-8")
+    assert "分层归因的任何正面或负面结果都不自动授权" in stage
+    assert "SG-54" in result
+    assert "resource0" in result
+    assert "donor selector 不读取 gate/sign/fitness/outcome" in result

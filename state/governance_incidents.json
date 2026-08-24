@@ -137,6 +137,19 @@
         ]
       },
       "error_class": "alignment-authority-buried-in-iteration-history"
+    },
+    {
+      "id": "ERR-ALIGNMENT-ITERATION-DIARY",
+      "occurrences_at_least": 2,
+      "automation": {
+        "status": "IMPLEMENTED",
+        "check_ids": [],
+        "commands": [
+          "PYTHONPATH=src python -m pytest -q tests/test_documentation_governance.py"
+        ],
+        "note": "documentation-governance regression rejects versioned headings, concrete seed/panel/target identities, hashes and result-ratio diary content in active alignment owners"
+      },
+      "error_class": "iteration-local-diary-in-long-term-alignment"
     }
   ]
 }

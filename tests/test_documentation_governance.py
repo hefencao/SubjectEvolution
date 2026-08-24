@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import json
 import re
 from pathlib import Path
 
@@ -225,6 +226,31 @@ def test_alignment_directory_is_explicit_cross_iteration_direction_owner() -> No
     ):
         assert relative in manifest
         assert (ROOT / relative).is_file()
+
+
+def test_active_alignment_owners_are_iteration_neutral() -> None:
+    manifest = json.loads(_text("state/governance_manifest.json"))
+    alignment = manifest["alignment_authority"]
+    paths = {
+        *alignment["always_read"],
+        *alignment["active_read"],
+        *(path for rows in alignment["research_line_map"].values() for path in rows),
+    }
+    forbidden = (
+        re.compile(r"\bv0\.\d+\b"),
+        re.compile(r"(?i)\b(?:sha256|canonical_sha256|target_identity)\b"),
+        re.compile(r"(?i)\b(?:fresh|formal|development)\s+(?:seed|panel|source|target)\b"),
+        re.compile(r"\b\d+/\d+\b"),
+        re.compile(r"\b[0-9a-f]{16,}\b"),
+        re.compile(r"(?m)^#{2,4}\s+(?:SG-\d+|ATTR-[A-Z0-9]|PRED-[A-Z0-9]|Post-)"),
+    )
+    offenders = {}
+    for relative in sorted(paths):
+        text = _text(relative)
+        hits = [pattern.pattern for pattern in forbidden if pattern.search(text)]
+        if hits:
+            offenders[relative] = hits
+    assert offenders == {}
 
 
 def test_historical_snapshots_remain_non_normative() -> None:

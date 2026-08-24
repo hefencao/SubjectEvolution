@@ -65,11 +65,13 @@ def test_sg44_frozen_formal_evidence_keeps_source_fixture_and_claim_identity() -
     assert report['record_count'] == 160
     assert report['source_count'] == 8
     assert report['qualified_source_count'] == 7
-    # stage_authority is an active project document and is intentionally allowed to evolve after the formal.
-    # Preserve its historical binding in the target, but verify the current authority still states the same bounded SG-44 result.
+    # The active alignment owner is intentionally stable and result-free; the frozen claim remains in its result owner.
     assert len(bindings['stage_authority_sha256']) == 64
     stage=Path('docs/alignment/THOUGHT_ATTRIBUTION_MAINLINE.md').read_text(encoding='utf-8')
-    assert 'SG-44：controlled-value physical distributed ThoughtEvent attribution 已资格（7/8 source）' in stage
+    result=Path('docs/results/SG44_DISTRIBUTED_THOUGHTEVENT_ATTRIBUTION_FORMAL.md').read_text(encoding='utf-8')
+    assert '本文件只有在跨迭代解释边界真正改变时才修改' in stage
+    assert '现有 Subject Graph 在不增加新网络层时，已资格 bounded distributed ThoughtEvent attribution' in result
+    assert '7/8 source' in result
     assert target['claim_boundary']['prediction_layer_added'] is False
     assert target['claim_boundary']['secondary_credit_required_to_be_zero'] is False
 
