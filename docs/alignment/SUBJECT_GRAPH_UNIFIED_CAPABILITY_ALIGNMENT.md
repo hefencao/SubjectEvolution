@@ -424,3 +424,19 @@ payload、same-tick view、emission order 与生命周期语义保持不变。fo
 回归、治理检查与 bounded FULL 通过前，自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD；即使
 组件验证通过，也只说明 ancestry exposure，不说明 Goal persistence、candidate comparison、
 failure recovery、solver 或深链压缩。
+
+## 20. v0.252：ObjectiveItem candidate context 的中性绑定
+
+v0.251 后，ObjectiveItem 的 target 与 parent slot 已进入图，但 Action identity、bounded
+argument coordinates/value 仍是 sidecar。source-first 的最小置换显示：在相同 facts、
+target、parent、residual 下改变候选描述，旧 graph input 不变，因而不能把
+`candidate(A/B) → prediction/residual` 的不可见性与网络未组合区分开。准入既有
+working-set owner 内的 default-off candidate-context schema，在 target/parent segment 后
+追加 bounded Action one-hot 与逐 argument coordinate one-hot/value；按 emission order
+逐项编码，非法 Action/coordinate 或失效 sidecar 全零。
+
+该机制是 signal exposure/identifiability 组件，不是 Goal、value、comparison、priority、
+selector、solver 或 generic Action operator。stable identity、semantic role、ordinal、
+provenance 与 lifecycle 仍留 structural sidecar；request 在低成本 cognition 下仍可持续，
+`cognition_ordinal`/graph emission order 仍只表达因果顺序。focused、治理检查与 shared
+runtime bounded FULL 完成前自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD。

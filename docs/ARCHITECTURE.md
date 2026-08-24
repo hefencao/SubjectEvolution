@@ -171,6 +171,18 @@ stable item identity、Action、arguments、ordinal 与 provenance 继续是 sid
 checkpoint、disabled path、emission order 与生命周期不变。该 route 只关闭 ancestry
 signal 可识别性接缝，不提供 Goal、comparison、priority、selector 或 generic operator。
 
+v0.252 沿同一 bounded ObjectiveItem carrier 继续进行 source-first 检查：target slot 与
+parent slot 已可见后，Action identity、bounded argument coordinate/value 仍只在
+structural sidecar；同一 target、parent、residual 下改变候选 Action/arguments 时，旧图
+输入完全相同。新增 default-off
+`objective-entity-relation-objective-item-candidate-context-input-ports-v1` 在 facts、
+target、parent 段之后追加 bounded Action one-hot，以及每个 argument slot 的 coordinate
+one-hot 与 clipped value。它按 logical emission order 逐 item 编码，不排序、不比较、不
+选择 winner；越界 Action/coordinate 与 invalid sidecar 全零，stable identity、semantic
+role、ordinal、provenance、lifecycle 仍不进入 neural float。该 route 只关闭 candidate
+context 的 signal exposure/identifiability 接缝，不提供 Goal、prediction comparison、
+priority、selector、failure recovery 或 generic operator。
+
 对于 prediction/context，长期方向不是把 raw Objective-Fact 历史窗口直接堆入 prediction head，而是让 current fact、strict-prior ThoughtEvent recall、retained graph state 与可寻址关系状态在**同一 tick 的因果前置阶段**汇入统一图。current fact 若用于 recall query，必须先于本 tick 新 ThoughtEvent/Action/world result；不得通过等待下一 tick 的新 token 才让本 tick observation 的 recall 参与 prediction。该合同只规定时序与 owner 边界，具体 addressing 能力是否已实现由 `PARTITIONED_SUBJECT_GRAPH_VM.md` 和活动迭代文档说明。
 
 Objective-Fact 可以包含 source/target/entity-addressed 的客观 interaction facts，但不得因此预设 friend/enemy/trust 或固定价值。raw physical fact 继续作为审计权威；进入 graph/prediction 的数值尺度转换应由中立、coordinate-local、单调/有界的 fact adapter 负责，不得在 adapter 内混合坐标形成 utility。

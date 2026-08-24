@@ -47,6 +47,9 @@ SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_ADDRESS_INPUT_PORT_SCHEMA = (
 SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_ANCESTRY_INPUT_PORT_SCHEMA = (
     "objective-entity-relation-objective-item-ancestry-input-ports-v1"
 )
+SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CANDIDATE_CONTEXT_INPUT_PORT_SCHEMA = (
+    "objective-entity-relation-objective-item-candidate-context-input-ports-v1"
+)
 SUBJECT_VM_OUTPUT_PORT_SCHEMA = "action-potential-output-ports-v1"
 SUBJECT_VM_TRACE_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_TRACE_SCHEMA = "continuous-internal-token-objective-event-v1"
@@ -210,6 +213,25 @@ SUBJECT_VM_ENTITY_REFERENCE_FEATURE_WIDTH = 6
 SUBJECT_VM_CANDIDATE_RESULT_FEATURE_WIDTH = 4
 SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH = 4
 SUBJECT_VM_OBJECTIVE_ITEM_FEEDBACK_FEATURE_WIDTH = 3
+# A bounded, value-neutral descriptor for a retained candidate operation.  The
+# argument coordinate block is one-hot so coordinate ordinals are not treated
+# as a scalar priority; the final value in each argument block is clipped by
+# the adapter before entering the graph.
+SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ACTION_FEATURE_WIDTH = (
+    SUBJECT_VM_CANDIDATE_ROUTE_ACTION_PORT_COUNT
+)
+SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_SLOT_COUNT = 8
+SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURES_PER_SLOT = (
+    SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_SLOT_COUNT + 1
+)
+SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURE_WIDTH = (
+    SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_SLOT_COUNT
+    * SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURES_PER_SLOT
+)
+SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_CONTEXT_FEATURE_WIDTH = (
+    SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ACTION_FEATURE_WIDTH
+    + SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURE_WIDTH
+)
 SUBJECT_VM_REGION_NAMES = (
     "fast-sensorimotor",
     "persistent-state",
@@ -291,6 +313,7 @@ def subject_vm_entity_relation_working_set_enabled(
             SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CANDIDATE_RESULT_INPUT_PORT_SCHEMA,
             SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_ADDRESS_INPUT_PORT_SCHEMA,
             SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_ANCESTRY_INPUT_PORT_SCHEMA,
+            SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CANDIDATE_CONTEXT_INPUT_PORT_SCHEMA,
         }
     )
 
@@ -317,6 +340,7 @@ def subject_vm_objective_item_input_enabled(
         SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CANDIDATE_RESULT_INPUT_PORT_SCHEMA,
         SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_ADDRESS_INPUT_PORT_SCHEMA,
         SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_ANCESTRY_INPUT_PORT_SCHEMA,
+        SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CANDIDATE_CONTEXT_INPUT_PORT_SCHEMA,
     }
 
 
@@ -341,6 +365,7 @@ def subject_vm_objective_item_target_address_input_enabled(
         in {
             SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_ADDRESS_INPUT_PORT_SCHEMA,
             SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_ANCESTRY_INPUT_PORT_SCHEMA,
+            SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CANDIDATE_CONTEXT_INPUT_PORT_SCHEMA,
         }
     )
 
@@ -350,9 +375,20 @@ def subject_vm_objective_item_parent_address_input_enabled(
 ) -> bool:
     """Return whether neutral ObjectiveItem-to-item parent slots are visible."""
 
+    return cfg.input_port_schema in {
+        SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_ANCESTRY_INPUT_PORT_SCHEMA,
+        SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CANDIDATE_CONTEXT_INPUT_PORT_SCHEMA,
+    }
+
+
+def subject_vm_objective_item_candidate_context_input_enabled(
+    cfg: SubjectVMActivationConfig,
+) -> bool:
+    """Return whether neutral Action/argument candidate context is visible."""
+
     return (
         cfg.input_port_schema
-        == SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_ANCESTRY_INPUT_PORT_SCHEMA
+        == SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CANDIDATE_CONTEXT_INPUT_PORT_SCHEMA
     )
 
 
@@ -372,6 +408,11 @@ def subject_vm_input_port_width(cfg: SubjectVMActivationConfig) -> int:
     objective_item_parent_address_width = (
         int(cfg.objective_item_capacity)
         if subject_vm_objective_item_parent_address_input_enabled(cfg)
+        else 0
+    )
+    objective_item_candidate_context_width = (
+        int(SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_CONTEXT_FEATURE_WIDTH)
+        if subject_vm_objective_item_candidate_context_input_enabled(cfg)
         else 0
     )
     return (
@@ -394,6 +435,7 @@ def subject_vm_input_port_width(cfg: SubjectVMActivationConfig) -> int:
                 )
                 + objective_item_target_address_width
                 + objective_item_parent_address_width
+                + objective_item_candidate_context_width
                 )
             if subject_vm_objective_item_input_enabled(cfg)
             else 0
@@ -2930,6 +2972,7 @@ def _validate_activation(cfg: SubjectVMActivationConfig) -> None:
         SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CANDIDATE_RESULT_INPUT_PORT_SCHEMA,
         SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_ADDRESS_INPUT_PORT_SCHEMA,
         SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_ANCESTRY_INPUT_PORT_SCHEMA,
+        SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CANDIDATE_CONTEXT_INPUT_PORT_SCHEMA,
     }:
         raise ValueError(
             "active subject_vm requires input ports from an approved objective schema"
@@ -4513,6 +4556,7 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
                 SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CANDIDATE_RESULT_INPUT_PORT_SCHEMA,
                 SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_ADDRESS_INPUT_PORT_SCHEMA,
                 SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_ANCESTRY_INPUT_PORT_SCHEMA,
+                SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CANDIDATE_CONTEXT_INPUT_PORT_SCHEMA,
             }
             and int(activation_section.get("entity_reference_capacity", 0)) == 0
             and int(activation_section.get("relation_reference_capacity", 0)) == 0
@@ -4780,6 +4824,11 @@ __all__ = [
     "SUBJECT_VM_CANDIDATE_RESULT_FEATURE_WIDTH",
     "SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH",
     "SUBJECT_VM_OBJECTIVE_ITEM_FEEDBACK_FEATURE_WIDTH",
+    "SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ACTION_FEATURE_WIDTH",
+    "SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_SLOT_COUNT",
+    "SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURES_PER_SLOT",
+    "SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURE_WIDTH",
+    "SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_CONTEXT_FEATURE_WIDTH",
     "SUBJECT_VM_ENTITY_RELATION_WORKING_SET_INPUT_PORT_SCHEMA",
     "SUBJECT_VM_ENTITY_RELATION_CANDIDATE_RESULT_INPUT_PORT_SCHEMA",
     "SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA",
@@ -4787,6 +4836,7 @@ __all__ = [
     "SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CANDIDATE_RESULT_INPUT_PORT_SCHEMA",
     "SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_ADDRESS_INPUT_PORT_SCHEMA",
     "SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_ANCESTRY_INPUT_PORT_SCHEMA",
+    "SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CANDIDATE_CONTEXT_INPUT_PORT_SCHEMA",
     "SUBJECT_VM_INPUT_PORT_SCHEMA",
     "SUBJECT_VM_MODULATION_DISABLED_SCHEMA",
     "SUBJECT_VM_MODULATION_FACT_WIDTH",
@@ -4882,6 +4932,7 @@ __all__ = [
     "subject_vm_objective_item_feedback_input_enabled",
     "subject_vm_objective_item_target_address_input_enabled",
     "subject_vm_objective_item_parent_address_input_enabled",
+    "subject_vm_objective_item_candidate_context_input_enabled",
     "subject_vm_input_port_width",
     "subject_vm_recall_input_width",
     "subject_vm_prediction_error_feedback_start",

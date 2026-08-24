@@ -350,6 +350,11 @@ VM 自身不得把 assessment、source-count、result label 或 observer utility
   one-hot；只有 retained parent identity 唯一匹配时置位，parentless/stale/dead/remapped/
   evicted/ambiguous 全零。stable item identity、Action、arguments、ordinal 与 provenance
   仍是 sidecar，不提供 ancestry priority、comparison、Goal 或 generic operator；
+- ObjectiveItem candidate context 的 slot binding：v0.252 的 default-off
+  candidate-context input 在 target/parent segment 后追加 bounded Action one-hot 与逐
+  argument coordinate one-hot/value；按 logical emission order 编码，越界或 invalid
+  sidecar 全零。stable identity、semantic role、ordinal、provenance 与 lifecycle 仍是
+  sidecar，不提供 candidate comparison、winner、value、priority、Goal 或 generic operator；
 - current-fact/Goal/candidate comparison 语义的 automatic selected-recall/multi-evidence working-set 求解，以及 ordinary Action generic target consumer；v0.225/v0.227/v0.230 仅提供显式 identity/provenance 的 bounded 逐事件接线；
 - addressed recall 的跨 tick 生命周期目前只有 default-off 的结构校验：consumer 会复核 carried entity/subject 与 relation-event 地址仍存在于 immutable working-set view；这不提供 Goal/candidate 求解或 relation inference owner；
 - `Action + target + bounded arguments` 的 pre-mask candidate prediction；

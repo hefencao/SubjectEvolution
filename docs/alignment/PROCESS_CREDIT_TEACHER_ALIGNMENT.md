@@ -221,3 +221,10 @@ v0.251 的 parent-slot one-hot 同样不是过程信用地址：它只让 graph 
 target 或 residual 符号奖励步骤。parent 不唯一或已失效时全零并保持 fail-closed；process
 assessment 仍须绑定真实 cognition identity、objective/world evidence 与时间/路径
 provenance。该组件不改变 teacher owner，不恢复自然 X/Y、OA0 live rerun 或轻量报告。
+
+v0.252 的 candidate-context one-hot/value 也不是 teacher 或 credit 信号：它只让 graph
+区分 ObjectiveItem 的 Action/argument 描述，不能按 Action id、coordinate、argument value、
+residual 或 emission slot 发放奖励、优先级或 completion。非法/失效候选全零，真实过程
+评价仍须绑定可核验的 cognition identity、objective/world evidence 与时间/路径 provenance。
+该输入组件不改变 process-credit owner、policy sampling 或 world settlement，不恢复自然
+X/Y、OA0 live rerun 或轻量报告。

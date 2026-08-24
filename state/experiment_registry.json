@@ -4160,6 +4160,48 @@
       "result_summary": "Focused ObjectiveItem progression/ancestry/schema/builder regression passes (39 tests); compileall and governance validation pass; shared-runtime core bounded FULL completes 58/58 batches across 269 core files with complete=true and passed=true (source_tree_sha256=0d185938c42e075dc067146a8f7b4f17508a0ae0efb0f458b325648631cfa685). The default-off route is supported only as neutral ancestry exposure; natural X/Y, OA0 live rerun and lightweight report stay HOLD.",
       "development_seeds": [],
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT",
+      "status": "COMPLETE_COMPONENT_SUPPORTED",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "source_doc": "docs/迭代/v0.252_实体ObjectiveItem候选上下文绑定治理.md",
+      "purpose": "Govern one default-off neutral ObjectiveItem candidate-context input route so the existing subject graph can distinguish bounded Action and argument descriptors for retained items without adding Goal, value, comparison or a candidate-specific operator.",
+      "stop_conditions": [
+        "Stop if correct Action/target/query, Goal, value/reward, priority, winner or experiment answers enter graph-visible floats.",
+        "Stop if a second owner, memory, selector, comparator, semantic stop or ASK/CONTEST/TRANSFER/REPRODUCE-specific operator is introduced.",
+        "Stop if Action/argument fields are guessed from dense rows, physical slots, ordinal, residual magnitude, stable identity or observer output, or if invalid/stale/ambiguous context does not fail closed.",
+        "Stop if old ObjectiveItem/feedback/target/ancestry/candidate-result/composite schemas, checkpoint/clone payloads, policy/world settlement, capacity, retention or emission order change, or if natural X/Y/OA0/report work resumes before validation completes."
+      ],
+      "support_conditions": [
+        "The new schema appends bounded Action one-hot and per-argument coordinate one-hot/value blocks after existing facts, target and parent segments in logical emission order.",
+        "The old neutral input remains identical when Action/argument sidecars change; the treatment segment distinguishes valid Action/argument changes and clips values to [-1,1].",
+        "Out-of-range Action/coordinate, invalid/stale/ambiguous sidecars and empty padding remain all-zero; existing owner, lifecycle, checkpoint/clone, public builder and legacy routes remain unchanged."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNITEMCANDIDATE-A-EXPOSURE",
+        "HYP-SUBNNITEMCANDIDATE-B-OWNER",
+        "HYP-SUBNNITEMCANDIDATE-C-VALUE",
+        "HYP-SUBNNITEMCANDIDATE-D-SELECTION",
+        "HYP-SUBNNITEMCANDIDATE-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "default-off shared-runtime ObjectiveItem candidate-context input exposure reusing SubjectVMEntityRelationWorkingSetOwner; no natural experiment",
+      "mechanism_admission": {
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT-AUDIT"
+        ],
+        "existing_mechanisms_inadequate_reason": "The existing owner stores Action and bounded argument coordinates/values only as structural sidecars; under the same facts, target, parent and residual, old graph input is identical across candidate changes, so candidate-context exposure cannot be separated from downstream network composition."
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT-AUDIT",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT-IMPLEMENTATION"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "Focused candidate-context/ObjectiveItem progression/legacy/composite/checkpoint/clone regression passes (45 tests), compileall and governance validation pass; shared-runtime bounded FULL completes 58/58 batches across 269 core files with complete=true and passed=true, source_tree_sha256=0c7420ef91da2395fc0d94cc8837de5c921beba89a91ea5c406c2b132184cfaf. The route is supported only as neutral candidate-context exposure; natural X/Y, OA0 live rerun and lightweight report stay HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": []
     }
   ]
 }

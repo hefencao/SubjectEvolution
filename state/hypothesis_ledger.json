@@ -3123,6 +3123,67 @@
         }
       ],
       "note": "v0.251 source-first parent ancestry review was limited to a reusable input-identifiability seam. The default-off ancestry route reuses the existing bounded owner and keeps stable identities, semantic fields and lifecycle sidecars out of neural floats; focused regression, compileall, governance and shared-runtime core FULL (269 files, 58/58 batches, complete=true, passed=true, source_tree_sha256=0d185938c42e075dc067146a8f7b4f17508a0ae0efb0f458b325648631cfa685) pass. Natural X/Y, OA0 live rerun and lightweight report remain HOLD."
+    },
+    {
+      "issue_id": "ISSUE-SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT",
+      "status": "RESOLVED_BOUNDED_COMPONENT",
+      "question": "Can an ObjectiveItem's existing Action and bounded argument sidecars become identifiable neutral candidate context without changing old schemas or adding candidate-selection semantics?",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBNNITEMCANDIDATE-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "RESOLVED_CANDIDATE_CONTEXT_EXPOSURE",
+          "statement": "Action identity and bounded argument coordinates/values exist in the ObjectiveItem owner sidecar but are absent from the old graph-visible item segment; a bounded neutral candidate-context segment is required before candidate-conditioned composition can be evaluated.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT-AUDIT",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMCANDIDATE-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "RESOLVED_REUSE_EXISTING_WORKING_SET_OWNER",
+          "statement": "No second candidate memory or owner is justified: the existing working-set view already stores Action, bounded arguments, item identity, target/parent addresses and lifecycle.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT-IMPLEMENTATION",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMCANDIDATE-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NOT_TESTED_NEUTRAL_CANDIDATE_CONTEXT_ONLY",
+          "statement": "Action/argument one-hot and clipped values describe a candidate structurally; they do not test residual relevance, Goal value, reward, usefulness or completion.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMCANDIDATE-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_COMPONENT_ONLY",
+          "statement": "The route changes neither graph emission order nor policy/world selection and adds no candidate comparison, priority, winner or semantic stop.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMCANDIDATE-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "RESOLVED_FAIL_CLOSED_CANDIDATE_FIELDS",
+          "statement": "Only bounded Action/argument fields with valid structural provenance are encoded; out-of-range, invalid, stale, remapped or ambiguous candidate context remains all-zero rather than being guessed from row, slot, ordinal or residual.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT-AUDIT",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        }
+      ],
+      "note": "v0.252 source-first review confirms that Action/argument candidate descriptors remained sidecar-only after target and parent slot exposure; the default-off candidate-context schema appends bounded Action one-hot and per-argument coordinate/value blocks in logical emission order. Focused candidate-context/ObjectiveItem progression/legacy/composite/checkpoint/clone regression passes (45 tests), compileall, governance and shared-runtime bounded FULL (269 files, 58/58 batches, complete=true, passed=true, source_tree_sha256=0c7420ef91da2395fc0d94cc8837de5c921beba89a91ea5c406c2b132184cfaf) pass. Natural X/Y, OA0 live rerun and lightweight report remain HOLD; this mechanism does not constitute Goal, comparison, solver, value or a dedicated operator."
     }
   ],
   "mechanism_proposals": [
@@ -3855,6 +3916,78 @@
         }
       ],
       "note": "v0.251 source-first review confirms that parent ancestry remained sidecar-only after target-slot exposure; the default-off ancestry schema appends only a logical retained-item parent slot one-hot. Focused progression/schema/builder regression, compileall, governance and shared-runtime core FULL (269 files, 58/58 batches, complete=true, passed=true, source_tree_sha256=0d185938c42e075dc067146a8f7b4f17508a0ae0efb0f458b325648631cfa685) pass. Natural X/Y, OA0 live rerun and lightweight report remain HOLD; this mechanism does not constitute Goal, comparison, solver, value or a dedicated operator."
+    },
+    {
+      "id": "MECH-SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "mechanism_kind": "substrate",
+      "statement": "Reuse the existing bounded ObjectiveItem and entity/relation working-set owners to expose neutral bounded Action and argument coordinate/value context per retained item, so candidate-conditioned composition is identifiable without converting stable identities into neural values.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT-AUDIT",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING-IMPLEMENTATION",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-TARGET-BINDING-IMPLEMENTATION"
+      ],
+      "existing_mechanisms_inadequate_reason": "The owner already stores Action and bounded argument descriptors, while target and parent slots are separately exposed; the old item neural segment nevertheless remains identical across candidate changes under the same facts, target, parent and residual. A second memory, selector or Goal owner would not explain this missing input binding.",
+      "next_experiment_id": null,
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT-IMPLEMENTATION"
+      ],
+      "question": "Can existing ObjectiveItem Action and argument sidecars become fail-closed neutral candidate context without changing old schemas or adding candidate-selection semantics?",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBNNITEMCANDIDATE-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "RESOLVED_CANDIDATE_CONTEXT_EXPOSURE",
+          "statement": "Action/argument candidate descriptors were absent from the old graph-visible item segment; the bounded candidate-context segment closes this signal exposure seam.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT-AUDIT",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMCANDIDATE-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "RESOLVED_REUSE_EXISTING_WORKING_SET_OWNER",
+          "statement": "The existing working-set owner already stores the candidate descriptors and lifecycle; no second owner or memory is admitted.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMCANDIDATE-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NOT_TESTED_NEUTRAL_CANDIDATE_CONTEXT_ONLY",
+          "statement": "The candidate segment is structural context only and does not assign value, reward, usefulness or Goal completion.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMCANDIDATE-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_COMPONENT_ONLY",
+          "statement": "Emission order and policy/world selection are unchanged; no candidate comparison, priority, winner or semantic stop is added.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMCANDIDATE-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "RESOLVED_FAIL_CLOSED_CANDIDATE_FIELDS",
+          "statement": "Only bounded valid Action/argument fields are encoded; out-of-range, invalid, stale, remapped or ambiguous context remains all-zero rather than being guessed.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT-AUDIT",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        }
+      ],
+      "note": "v0.252 candidate-context mechanism admission is limited to neutral input exposure and identifiability; it does not authorize Goal, comparison, solver, value or a dedicated operator, and natural X/Y, OA0 live rerun and lightweight report remain HOLD."
     }
   ],
   "mechanism_admission_rule": {

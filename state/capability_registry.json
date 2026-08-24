@@ -1010,6 +1010,27 @@
       ],
       "supports": "The default-off objective-item-ancestry input schema appends one-hot logical emission-order retained-item parent slots per ObjectiveItem. A unique exact parent identity makes continuation ancestry distinguishable while parentless, stale, dead, remapped, evicted or ambiguous parents remain all-zero; stable identities and semantic fields remain structural sidecars.",
       "does_not_support": "Goal persistence or completion, residual relevance/value/reward, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operators, natural X/Y→A→B, failure-conditioned recovery, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Old schemas, checkpoint/clone and narrow fallback/control paths remain unchanged; natural X/Y/OA0/report qualification remains HOLD."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "owner": "Existing SubjectVMEntityRelationWorkingSetOwner and ObjectiveItem input builder; no second memory, candidate selector, comparator or Goal owner",
+      "source_docs": [
+        "docs/迭代/v0.252_实体ObjectiveItem候选上下文绑定治理.md",
+        "docs/ARCHITECTURE.md",
+        "docs/PARTITIONED_SUBJECT_GRAPH_VM.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md",
+        "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
+        "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
+        "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
+        "docs/alignment/PROCESS_CREDIT_TEACHER_ALIGNMENT.md"
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT-AUDIT",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT-IMPLEMENTATION"
+      ],
+      "supports": "The default-off objective-item-candidate-context input schema appends bounded Action one-hot and per-argument coordinate one-hot/value blocks after the existing neutral facts, target-slot and parent-slot segments. Features follow retained logical emission order; invalid or out-of-range Action/argument fields remain all-zero, while stable identities and semantic provenance remain structural sidecars.",
+      "does_not_support": "Goal persistence or completion, residual relevance/value/reward, candidate comparison/ranking/priority, prediction/value learning, relation inference, generic request/contest/transfer/reproduction operators, natural X/Y→A→B, failure-conditioned recovery, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Old schemas, checkpoint/clone and narrow fallback/control paths remain unchanged; natural X/Y/OA0/report qualification remains HOLD."
     }
   ]
 }

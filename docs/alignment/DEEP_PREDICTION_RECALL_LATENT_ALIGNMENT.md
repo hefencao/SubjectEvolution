@@ -334,3 +334,11 @@ logical item-slot one-hot；它不是第二 memory、read-head、visited set、p
 candidate comparison。parent 无法唯一匹配时全零，旧 schema/legacy/fallback 保持等价；
 该组件仅关闭 ancestry exposure，不能外推 Goal relevance、multi-step solving 或 trajectory
 compression，报告继续 HOLD。
+
+v0.252 再沿该 carrier 检查 candidate context：Action identity 与 argument
+coordinate/value 若继续只在 sidecar，则相同 residual/target/parent 的候选无法被 latent
+prediction context 区分。candidate-context schema 复用现有 owner，在 target/parent 后
+追加 bounded Action one-hot 和 per-argument coordinate/value；它不增加 recall memory、
+read-head、semantic query、selector 或 comparison，非法/过期/歧义输入全零。该切片只解除
+候选描述的 graph exposure seam，不把 Action 语义或 residual 变成 value，也不证明深链召回、
+failure recovery 或浅映射压缩。

@@ -291,3 +291,10 @@ parentless/过期/驱逐/重映射/歧义全零。它不把 parent 变成 priori
 semantic stop，不改变低成本 cognition 下 request 的持续性，也不新增第二 memory、Goal
 owner 或 ASK/CONTEST/TRANSFER/REPRODUCE operator。该切片只治理中性 ancestry 可识别性，
 自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD。
+
+v0.252 的 candidate-context binding 同样不等于 Goal 结构：ObjectiveItem 的 Action 与
+bounded arguments 进入 default-off 中性输入后，图只能区分候选描述，不能知道哪个候选更好、
+是否完成 Goal、energy 是否有价值或是否应停止。Action one-hot、argument coordinate/value
+按 emission order 绑定，越界/失效全零；不新增 Goal owner、comparison、priority、selector、
+semantic stop 或专用 ASK/CONTEST/TRANSFER/REPRODUCE operator。它只为后续可检验的
+candidate→prediction/feasibility 组合补齐输入可识别性，不能把该组合或 X/Y→A→B 视为已实现。

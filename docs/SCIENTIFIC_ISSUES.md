@@ -121,9 +121,11 @@ v0.249 后沿 `SubjectVMEntityRelationWorkingSetView` 、`build_objective_input_
 focused invalid-target、legacy/composite/checkpoint/clone 回归、compileall、治理检查与 shared-runtime core FULL 已完成：269 个 core files 的 58/58 batches 均通过，报告 `complete=true`、`passed=true`，source fingerprint 为 `40cbe71fe40b1c554e523916ef8f66f7f336900c569e28db336f919f0fec5f36`。因此 SUBJECT-NN-13 按中性输入可识别性组件关闭；该结果只确认现有 owner 能以 fail-closed 方式把 target sidecar 暴露为当前 entity slot，不提升 Goal persistence、residual relevance、candidate comparison、failure recovery、relation inference、generic operator、solver 或深链压缩资格。自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD。
 
 ### 2.24 v0.251 ObjectiveItem parent ancestry 不可识别：先治理输入接缝，报告继续 HOLD
-
 v0.250 target-slot 暴露后，source-first 沿 `ObjectiveItem owner → normalized view → neural_objective_item_values() → build_objective_input_ports()` 发现 parent identity 仍只在 sidecar；不同 continuation chain 的相同 item facts 与 target slot 对 graph 完全相同，无法区分 ancestry exposure 缺失与网络未使用 ancestry。这是通用 signal binding/identifiability 缺口，不是 Goal、value、comparison 或 X/Y operator。
 治理复用同一 bounded owner，准入 default-off `objective-entity-relation-objective-item-ancestry-input-ports-v1`，在 target entity-slot one-hot 后追加 retained logical emission-order item capacity 的 parent-slot one-hot；唯一 exact parent 才置位，parentless/stale/dead/remapped/evicted/row-drift/ambiguous 全零，stable identity/Action/arguments/ordinal/provenance 与旧 schema、checkpoint/clone、disabled、emission order、same-tick view、生命周期不变。停止/支持合同见 `docs/迭代/v0.251_实体ObjectiveItem父项槽绑定治理.md`；focused builder/runtime、compileall、治理和 shared-runtime FULL 完成前不恢复自然 X/Y、OA0 live rerun 或轻量报告，即使通过也只关闭 ancestry 输入可识别性，不提供 Goal、comparison、failure recovery、solver 或实体求解资格。
+
+### 2.25 v0.252 ObjectiveItem 候选上下文不可识别：先治理输入接缝，报告继续 HOLD
+v0.251 后 source-first 复核确认同 facts/target/parent/residual 下改变 Action/argument 时旧 graph input 不变；default-off candidate-context schema 只追加 bounded Action/coordinate/value 中性段并对越界、invalid、stale、ambiguous 全零。合同见 `docs/迭代/v0.252_实体ObjectiveItem候选上下文绑定治理.md`；focused、compileall、治理与 shared-runtime FULL 已通过，仍不恢复自然 X/Y、OA0 live rerun 或轻量报告，也不提供 Goal、comparison、solver、value 或专用 operator。
 
 ## 3. X/Y→A→B 当前识别问题
 以下链是用于识别能力边界的观察锚点。当前只要出现其中可由稳定 provenance 支持的粗粒度 target-address 现象，就记录为最低限度的 `X/Y→A→B` 类 exposure；这不是要求网络预先生成固定步骤，也不把现象提升为 Goal、relation inference、比较或求解资格：

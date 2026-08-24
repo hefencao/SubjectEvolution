@@ -302,3 +302,12 @@ emission-order item slot 的 parent one-hot，并对 parentless/stale/dead/remap
 ambiguous identity fail-closed。它不新增 recall memory、read-head、Goal、priority、
 comparison、selector 或 operator，也不把 parent 命中解释为 prediction evidence 或正确
 步骤；旧 schema 与自然 X/Y/OA0 HOLD 边界保持不变。
+
+v0.252 继续审查 prediction context 的同一输入边界：ObjectiveItem 的 Action identity 与
+bounded argument coordinate/value 仍未进入 graph-visible segment，使同一 residual、target
+与 parent 下的候选置换不可识别。新增 candidate-context schema 只追加 bounded Action
+one-hot、逐 argument coordinate one-hot 与 clipped value；按 retained logical emission
+order 对齐，invalid/越界字段全零。该段描述候选上下文而不描述正确候选，不产生 comparison、
+winner、value、priority 或 failure recovery，也不改变 prediction owner、Action policy、
+request 生命周期或旧 schema。它只让后续 prediction/feasibility 组合具备可识别输入，不能
+外推网络已经学会该组合。

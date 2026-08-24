@@ -11,9 +11,14 @@ from se.subject_vm import (
     SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_FEEDBACK_INPUT_PORT_SCHEMA,
     SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_ADDRESS_INPUT_PORT_SCHEMA,
     SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_ANCESTRY_INPUT_PORT_SCHEMA,
+    SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CANDIDATE_CONTEXT_INPUT_PORT_SCHEMA,
     SUBJECT_VM_OBJECTIVE_ITEM_ARGUMENT_WIDTH,
     SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH,
     SUBJECT_VM_OBJECTIVE_ITEM_FEEDBACK_FEATURE_WIDTH,
+    SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ACTION_FEATURE_WIDTH,
+    SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURES_PER_SLOT,
+    SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURE_WIDTH,
+    SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_CONTEXT_FEATURE_WIDTH,
     SubjectVMCognitionOperationBatch,
     SubjectVMEntityRelationWorkingSetOwner,
     SubjectVMRuntime,
@@ -75,6 +80,8 @@ def _emit(
     item_id: int = 0,
     parent_id: int = 0,
     action_id: int = 6,
+    argument_coordinate: int = 0,
+    argument_value: float = 0.5,
     tick: int = 1,
     rows: np.ndarray = ROWS,
 ) -> None:
@@ -82,8 +89,9 @@ def _emit(
         (1, SUBJECT_VM_OBJECTIVE_ITEM_ARGUMENT_WIDTH), -1, dtype=np.int16
     )
     values = np.zeros_like(coordinates, dtype=np.float32)
-    coordinates[0, 0] = 0
-    values[0, 0] = 0.5
+    coordinates[0, 0] = argument_coordinate
+    if argument_coordinate >= 0:
+        values[0, 0] = argument_value
     owner.record_objective_items(
         rows=rows,
         item_ids=np.asarray([item_id], dtype=np.uint64),
@@ -490,6 +498,168 @@ def test_objective_item_ancestry_schema_exposes_neutral_parent_slot_binding() ->
     np.testing.assert_allclose(
         built[0, objective_start + item_width + 7 : objective_start + item_width + 10],
         [1.0, 0.0, 0.0],
+    )
+
+
+def test_objective_item_candidate_context_exposes_action_and_arguments_without_narrow_selection() -> None:
+    base = _r2_config()
+    activation = replace(
+        base.activation,
+        input_port_schema=SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CANDIDATE_CONTEXT_INPUT_PORT_SCHEMA,
+        objective_item_capacity=2,
+        objective_item_reference_token_ports=(4, 5),
+    )
+    cfg = replace(base, activation=activation)
+    validate_subject_vm_config(cfg)
+    item_width = (
+        SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH
+        + activation.entity_reference_capacity
+        + activation.objective_item_capacity
+        + SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_CONTEXT_FEATURE_WIDTH
+    )
+    assert subject_vm_input_port_width(activation) == 42 + activation.objective_item_capacity * item_width
+    names = subject_vm_input_port_names(activation)
+    assert len(names) == subject_vm_input_port_width(activation)
+    assert "objective-item-0-candidate-action-0" in names
+    assert "objective-item-1-candidate-argument-1-coordinate-2" in names
+    assert names[-1] == "objective-item-1-candidate-argument-7-value"
+    assert (
+        SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ACTION_FEATURE_WIDTH
+        + SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURE_WIDTH
+        == SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_CONTEXT_FEATURE_WIDTH
+    )
+
+    def candidate_values(
+        *, child_action: int, child_coordinate: int, child_value: float
+    ) -> tuple[np.ndarray, np.ndarray]:
+        owner = _owner(capacity=2)
+        for entity_id, subject_id in ((201, 1201), (301, 1301)):
+            owner.record_candidate_references(
+                rows=ROWS,
+                target_entity_ids=np.asarray([entity_id], dtype=np.uint64),
+                target_subject_ids=np.asarray([subject_id], dtype=np.uint64),
+                present=np.asarray([True], dtype=bool),
+                alive=ALIVE,
+                world_entity_ids=ENTITY_IDS,
+                world_subject_ids=SUBJECT_IDS,
+                tick=1,
+            )
+        _emit(
+            owner,
+            target=201,
+            target_subject=1201,
+            action_id=1,
+            argument_coordinate=0,
+            argument_value=0.25,
+            ordinal=1,
+        )
+        parent_id = int(owner.view(ROWS, tick=1).objective_item_identity[0, 0])
+        _emit(
+            owner,
+            target=301,
+            target_subject=1301,
+            parent_id=parent_id,
+            action_id=child_action,
+            argument_coordinate=child_coordinate,
+            argument_value=child_value,
+            ordinal=2,
+        )
+        view = owner.view(ROWS, tick=1).normalized()
+        neutral = view.neural_objective_item_values(
+            include_target_addresses=True,
+            include_parent_addresses=True,
+        ).reshape(1, 2, -1)
+        candidate = view.neural_objective_item_values(
+            include_target_addresses=True,
+            include_parent_addresses=True,
+            include_candidate_context=True,
+        ).reshape(1, 2, -1)
+        return neutral, candidate
+
+    neutral_a, candidate_a = candidate_values(
+        child_action=2, child_coordinate=1, child_value=0.4
+    )
+    neutral_b, candidate_b = candidate_values(
+        child_action=3, child_coordinate=2, child_value=-0.8
+    )
+    # Action/argument changes are invisible to the old neutral facts, while
+    # the new context segment makes the candidate records distinguishable.
+    np.testing.assert_allclose(neutral_a, neutral_b)
+    np.testing.assert_allclose(candidate_a[0, 0], candidate_b[0, 0])
+    candidate_start = (
+        SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH
+        + activation.entity_reference_capacity
+        + activation.objective_item_capacity
+    )
+    np.testing.assert_array_equal(
+        candidate_a[0, 1, candidate_start : candidate_start + 8],
+        np.eye(8, dtype=np.float32)[2],
+    )
+    np.testing.assert_array_equal(
+        candidate_b[0, 1, candidate_start : candidate_start + 8],
+        np.eye(8, dtype=np.float32)[3],
+    )
+    argument_start = candidate_start + SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ACTION_FEATURE_WIDTH
+    np.testing.assert_allclose(
+        candidate_a[
+            0,
+            1,
+            argument_start : argument_start + SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURES_PER_SLOT,
+        ],
+        [0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.4],
+    )
+    np.testing.assert_allclose(
+        candidate_b[
+            0,
+            1,
+            argument_start : argument_start + SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURES_PER_SLOT,
+        ],
+        [0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, -0.8],
+    )
+
+    # Invalid structural values are not coerced into an Action/argument or a
+    # dense-row fallback.  The candidate segment remains exact zero.
+    owner = _owner(capacity=2)
+    _emit(owner, target=201, target_subject=1201, ordinal=1)
+    parent_id = int(owner.view(ROWS, tick=1).objective_item_identity[0, 0])
+    _emit(owner, target=301, target_subject=1301, parent_id=parent_id, ordinal=2)
+    view = owner.view(ROWS, tick=1).normalized()
+    invalid_actions = view.objective_item_action_ids.copy()
+    invalid_coordinates = view.objective_item_argument_coordinates.copy()
+    invalid_values = view.objective_item_argument_values.copy()
+    invalid_actions[0, 1] = np.int16(99)
+    invalid_coordinates[0, 1, 0] = np.int16(99)
+    invalid_values[0, 1, 0] = np.float32(7.0)
+    invalid_view = replace(
+        view,
+        objective_item_action_ids=invalid_actions,
+        objective_item_argument_coordinates=invalid_coordinates,
+        objective_item_argument_values=invalid_values,
+    )
+    invalid = invalid_view.neural_objective_item_values(
+        include_target_addresses=True,
+        include_parent_addresses=True,
+        include_candidate_context=True,
+    ).reshape(1, 2, -1)
+    np.testing.assert_allclose(invalid[0, 1, candidate_start:], 0.0)
+
+    built = build_objective_input_ports(
+        energy=np.asarray([1.0], dtype=np.float32),
+        max_energy=10.0,
+        integrity=np.ones(1, dtype=np.float32),
+        fertility=np.ones(1, dtype=np.float32),
+        local_resources=np.zeros((1, 4), dtype=np.float32),
+        resource_capacity=np.ones(4, dtype=np.float32),
+        signals=np.zeros((1, 3), dtype=np.float32),
+        uncertainty=np.zeros((1, 3), dtype=np.float32),
+        retained_policy_state=np.zeros((1, 4), dtype=np.float32),
+        activation_config=activation,
+        entity_relation_working_set=invalid_view,
+    )
+    assert built.shape == (1, subject_vm_input_port_width(activation))
+    np.testing.assert_allclose(
+        built[0, -SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_CONTEXT_FEATURE_WIDTH :],
+        invalid[0, 1, -SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_CONTEXT_FEATURE_WIDTH :],
     )
 
 

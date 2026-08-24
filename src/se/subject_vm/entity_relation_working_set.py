@@ -17,6 +17,11 @@ from .config import (
     SUBJECT_VM_ENTITY_REFERENCE_FEATURE_WIDTH,
     SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH,
     SUBJECT_VM_OBJECTIVE_ITEM_FEEDBACK_FEATURE_WIDTH,
+    SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ACTION_FEATURE_WIDTH,
+    SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURE_WIDTH,
+    SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURES_PER_SLOT,
+    SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_SLOT_COUNT,
+    SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_CONTEXT_FEATURE_WIDTH,
     SubjectVMActivationConfig,
 )
 from .recall_request import SubjectVMCognitionOperationBatch
@@ -601,6 +606,7 @@ class SubjectVMEntityRelationWorkingSetView:
         include_world_feedback: bool = False,
         include_target_addresses: bool = False,
         include_parent_addresses: bool = False,
+        include_candidate_context: bool = False,
     ) -> np.ndarray:
         """Return bounded neutral ObjectiveItem features in emission order.
 
@@ -613,12 +619,24 @@ class SubjectVMEntityRelationWorkingSetView:
         bindings per item.  The optional parent-address extension adds one-hot
         bindings to another retained ObjectiveItem slot.  Both expose only a
         structural slot position, never a stable identity or semantic role;
-        unbound/invalid addresses remain zero.
+        unbound/invalid addresses remain zero.  The optional candidate-context
+        extension adds bounded Action one-hot and argument coordinate/value
+        blocks; invalid Action/argument fields remain zero.
         Empty capacity is represented by exact zero padding; no item is
         selected or compared.
         """
 
-        if include_world_feedback and include_target_addresses and include_parent_addresses:
+        if include_world_feedback and include_target_addresses and include_parent_addresses and include_candidate_context:
+            cache_name = "_neural_objective_item_target_parent_feedback_candidate_cache"
+        elif include_target_addresses and include_parent_addresses and include_candidate_context:
+            cache_name = "_neural_objective_item_target_parent_candidate_cache"
+        elif include_world_feedback and include_target_addresses and include_candidate_context:
+            cache_name = "_neural_objective_item_target_feedback_candidate_cache"
+        elif include_world_feedback and include_parent_addresses and include_candidate_context:
+            cache_name = "_neural_objective_item_parent_feedback_candidate_cache"
+        elif include_candidate_context:
+            cache_name = "_neural_objective_item_candidate_cache"
+        elif include_world_feedback and include_target_addresses and include_parent_addresses:
             cache_name = "_neural_objective_item_target_parent_feedback_cache"
         elif include_world_feedback and include_target_addresses:
             cache_name = "_neural_objective_item_target_feedback_cache"
@@ -641,12 +659,22 @@ class SubjectVMEntityRelationWorkingSetView:
             allow_parent_address_fail_closed=include_parent_addresses
         )
         capacity = int(view.objective_item_identity.shape[1])
+        if (
+            int(SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURES_PER_SLOT)
+            * int(SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_SLOT_COUNT)
+            != int(SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURE_WIDTH)
+        ):
+            raise RuntimeError("working-set candidate-context argument width drifted")
         feature_width = int(SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH) + (
             int(SUBJECT_VM_OBJECTIVE_ITEM_FEEDBACK_FEATURE_WIDTH)
             if include_world_feedback
             else 0
         ) + (int(view.entity_capacity) if include_target_addresses else 0) + (
             int(capacity) if include_parent_addresses else 0
+        ) + (
+            int(SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_CONTEXT_FEATURE_WIDTH)
+            if include_candidate_context
+            else 0
         )
         features = np.zeros(
             (view.row_count, capacity, feature_width),
@@ -770,6 +798,48 @@ class SubjectVMEntityRelationWorkingSetView:
                         item_index,
                         parent_start + logical_slot,
                     ] = 1.0
+            if include_candidate_context:
+                candidate_start = int(SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH) + (
+                    int(SUBJECT_VM_OBJECTIVE_ITEM_FEEDBACK_FEATURE_WIDTH)
+                    if include_world_feedback
+                    else 0
+                ) + (int(view.entity_capacity) if include_target_addresses else 0) + (
+                    int(capacity) if include_parent_addresses else 0
+                )
+                argument_start = (
+                    candidate_start
+                    + int(SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ACTION_FEATURE_WIDTH)
+                )
+                for item_index, physical_slot in enumerate(slots.tolist()):
+                    action_id = int(
+                        view.objective_item_action_ids[batch_index, physical_slot]
+                    )
+                    if 0 <= action_id < int(
+                        SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ACTION_FEATURE_WIDTH
+                    ):
+                        features[batch_index, item_index, candidate_start + action_id] = 1.0
+                    coordinates = view.objective_item_argument_coordinates[
+                        batch_index, physical_slot
+                    ]
+                    values = view.objective_item_argument_values[
+                        batch_index, physical_slot
+                    ]
+                    for argument_slot, coordinate_value in enumerate(coordinates.tolist()):
+                        coordinate = int(coordinate_value)
+                        if not 0 <= coordinate < int(
+                            SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_SLOT_COUNT
+                        ):
+                            continue
+                        block = argument_start + argument_slot * int(
+                            SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURES_PER_SLOT
+                        )
+                        features[batch_index, item_index, block + coordinate] = 1.0
+                        features[
+                            batch_index,
+                            item_index,
+                            block
+                            + int(SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_SLOT_COUNT),
+                        ] = np.clip(float(values[argument_slot]), -1.0, 1.0)
         result = features.reshape(view.row_count, -1)
         if np.any(~np.isfinite(result)):
             raise ValueError("working-set objective-item neural features must be finite")

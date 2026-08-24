@@ -3480,6 +3480,41 @@
       ],
       "result": "Focused ObjectiveItem progression/schema/builder regression passes (39 tests across the parent-binding, composite, working-set, neutral-persistence and version-consistency slices); compileall and governance validation pass; shared-runtime core bounded FULL completes 58/58 batches across 269 core files with complete=true and passed=true, source_tree_sha256=0d185938c42e075dc067146a8f7b4f17508a0ae0efb0f458b325648631cfa685. No natural X/Y, OA0 live rerun or lightweight report was resumed.",
       "claim_boundary": "Default-off neutral ancestry input exposure component only; no Goal persistence/completion, residual relevance/value, candidate comparison/priority, relation inference, generic operator, natural X/Y solving, solver/planning/Q, trajectory compression, selection, generalization or topology claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT-AUDIT",
+      "experiment_id": null,
+      "class": "CONTRACT_AUDIT",
+      "status": "P0_GAP_CONFIRMED",
+      "summary": "v0.252 source-first review shows that ObjectiveItem Action identity and bounded argument coordinates/values remain structural sidecars after target and parent slot exposure. With the same neutral facts, target, parent and residual, changing Action or arguments leaves the old graph input identical, so candidate-context exposure cannot be separated from downstream network composition.",
+      "artifacts": [
+        "src/se/subject_vm/entity_relation_working_set.py",
+        "src/se/subject_vm/ports.py",
+        "src/se/subject_vm/config.py",
+        "tests/test_subject_vm_objective_item_progression.py",
+        "docs/迭代/v0.252_实体ObjectiveItem候选上下文绑定治理.md",
+        "docs/SCIENTIFIC_ISSUES.md"
+      ],
+      "result": "A/B/C/D/E review selects a reusable neutral candidate-context exposure seam in the existing working-set owner; no natural experiment or report was resumed.",
+      "claim_boundary": "Architecture/input-identifiability gap only; no Goal, value, priority, selector, comparison, solver, natural X/Y, failure recovery or trajectory-compression claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT-IMPLEMENTATION",
+      "experiment_id": "SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT",
+      "class": "IMPLEMENTATION_TEST",
+      "status": "SUPPORTED_DEFAULT_OFF_FULL_VALIDATED",
+      "summary": "The default-off objective-item-candidate-context schema appends bounded Action one-hot and per-argument coordinate/value blocks after the existing facts, target-slot and parent-slot segments in logical emission order. Focused tests show old neutral inputs remain identical across Action/argument changes, valid candidate context is distinguishable, and invalid/out-of-range fields remain all-zero; old schemas remain unchanged. Shared-runtime bounded FULL completes 58/58 batches across 269 core files.",
+      "artifacts": [
+        "src/se/subject_vm/config.py",
+        "src/se/subject_vm/ports.py",
+        "src/se/subject_vm/entity_relation_working_set.py",
+        "src/se/subject_vm/__init__.py",
+        "tests/test_subject_vm_objective_item_progression.py",
+        "docs/迭代/v0.252_实体ObjectiveItem候选上下文绑定治理.md",
+        ".validation/FULL_TEST_REPORT.json"
+      ],
+      "result": "Focused candidate-context/ObjectiveItem progression/legacy/composite/checkpoint/clone regression passes (45 tests), compileall and governance validation pass; shared-runtime core bounded FULL completes 58/58 batches across 269 core files with complete=true and passed=true, source_tree_sha256=0c7420ef91da2395fc0d94cc8837de5c921beba89a91ea5c406c2b132184cfaf. No natural X/Y, OA0 live rerun or lightweight report was resumed; legacy schemas remain unchanged.",
+      "claim_boundary": "Default-off neutral candidate-context input exposure component only; no Goal persistence/completion, residual relevance/value, candidate comparison/priority, relation inference, generic operator, natural X/Y solving, solver/planning/Q, trajectory compression, selection, generalization or topology claim."
     }
   ]
 }

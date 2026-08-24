@@ -9,12 +9,17 @@ from .config import (
     SUBJECT_VM_CANDIDATE_RESULT_FEATURE_WIDTH,
     SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH,
     SUBJECT_VM_OBJECTIVE_ITEM_FEEDBACK_FEATURE_WIDTH,
+    SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ACTION_FEATURE_WIDTH,
+    SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURE_WIDTH,
+    SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURES_PER_SLOT,
+    SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_SLOT_COUNT,
     SUBJECT_VM_ENTITY_REFERENCE_FEATURE_WIDTH,
     SubjectVMActivationConfig,
     subject_vm_candidate_result_input_enabled,
     subject_vm_objective_item_input_enabled,
     subject_vm_objective_item_feedback_input_enabled,
     subject_vm_objective_item_parent_address_input_enabled,
+    subject_vm_objective_item_candidate_context_input_enabled,
     subject_vm_objective_item_target_address_input_enabled,
     subject_vm_entity_relation_working_set_enabled,
     subject_vm_input_port_width,
@@ -67,6 +72,21 @@ SUBJECT_VM_OBJECTIVE_ITEM_FEEDBACK_FEATURE_NAMES = (
     "world-feedback-success",
     "world-feedback-age-fraction",
 )
+SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ACTION_FEATURE_NAMES = tuple(
+    f"candidate-action-{action_id}"
+    for action_id in range(SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ACTION_FEATURE_WIDTH)
+)
+SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURE_NAMES = tuple(
+    feature_name
+    for argument_slot in range(SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_SLOT_COUNT)
+    for feature_name in (
+        *tuple(
+            f"candidate-argument-{argument_slot}-coordinate-{coordinate}"
+            for coordinate in range(SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_SLOT_COUNT)
+        ),
+        f"candidate-argument-{argument_slot}-value",
+    )
+)
 
 
 def subject_vm_input_port_names(
@@ -116,6 +136,13 @@ def subject_vm_input_port_names(
     if subject_vm_objective_item_input_enabled(cfg):
         if len(SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_NAMES) != SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH:
             raise RuntimeError("subject_vm objective item feature names drifted")
+        if len(SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ACTION_FEATURE_NAMES) != (
+            SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ACTION_FEATURE_WIDTH
+        ) or len(SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURE_NAMES) != (
+            SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_SLOT_COUNT
+            * SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURES_PER_SLOT
+        ):
+            raise RuntimeError("subject_vm candidate-context feature names drifted")
         objective_item_names_list: list[str] = []
         for slot in range(int(cfg.objective_item_capacity)):
             objective_item_names_list.extend(
@@ -136,6 +163,15 @@ def subject_vm_input_port_names(
                 objective_item_names_list.extend(
                     f"objective-item-{slot}-parent-reference-item-{parent_slot}"
                     for parent_slot in range(int(cfg.objective_item_capacity))
+                )
+            if subject_vm_objective_item_candidate_context_input_enabled(cfg):
+                objective_item_names_list.extend(
+                    f"objective-item-{slot}-{feature}"
+                    for feature in SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ACTION_FEATURE_NAMES
+                )
+                objective_item_names_list.extend(
+                    f"objective-item-{slot}-{feature}"
+                    for feature in SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURE_NAMES
                 )
         objective_item_names = tuple(objective_item_names_list)
         if subject_vm_objective_item_feedback_input_enabled(cfg):
@@ -251,6 +287,14 @@ def build_objective_input_ports(
                         )
                         else 0
                     )
+                    + (
+                        SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ACTION_FEATURE_WIDTH
+                        + SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURE_WIDTH
+                        if subject_vm_objective_item_candidate_context_input_enabled(
+                            activation_config
+                        )
+                        else 0
+                    )
                 )
             )
         if structural.shape != (count, expected_width):
@@ -268,6 +312,9 @@ def build_objective_input_ports(
                         activation_config
                     ),
                     include_parent_addresses=subject_vm_objective_item_parent_address_input_enabled(
+                        activation_config
+                    ),
+                    include_candidate_context=subject_vm_objective_item_candidate_context_input_enabled(
                         activation_config
                     ),
                 ),
@@ -294,6 +341,14 @@ def build_objective_input_ports(
                     )
                     else 0
                 )
+                + (
+                    SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ACTION_FEATURE_WIDTH
+                    + SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURE_WIDTH
+                    if subject_vm_objective_item_candidate_context_input_enabled(
+                        activation_config
+                    )
+                    else 0
+                )
             )
             if objective.shape != (count, expected_objective_width):
                 raise ValueError("subject_vm objective item neural width mismatch")
@@ -310,6 +365,8 @@ __all__ = [
     "SUBJECT_VM_CANDIDATE_RESULT_FEATURE_NAMES",
     "SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_NAMES",
     "SUBJECT_VM_OBJECTIVE_ITEM_FEEDBACK_FEATURE_NAMES",
+    "SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ACTION_FEATURE_NAMES",
+    "SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURE_NAMES",
     "SUBJECT_VM_OUTPUT_PORTS",
     "build_objective_input_ports",
     "subject_vm_input_port_names",
