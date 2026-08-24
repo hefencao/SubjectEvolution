@@ -161,6 +161,10 @@ SUBJECT_VM_FEEDBACK_PLASTICITY_EVOLUTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_FEEDBACK_PLASTICITY_EVOLUTION_SCHEMA = "bounded-heritable-feedback-plasticity-v1"
 SUBJECT_VM_FEEDBACK_PLASTICITY_PHYSICAL_COST_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_FEEDBACK_PLASTICITY_PHYSICAL_COST_SCHEMA = "feedback-plasticity-physical-energy-v1"
+SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_SCHEMA = (
+    "bounded-per-match-emission-credit-lifecycle-v1"
+)
 SUBJECT_VM_INTERACTION_EVENT_RECEPTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_INTERACTION_EVENT_RECEPTION_SCHEMA = "bounded-object-interaction-event-reception-v1"
 SUBJECT_VM_INTERACTION_EVENT_RECEPTION_LEGACY_CARRIER_SCHEMA = "carrier-side-object-interaction-event-v1"
@@ -1035,6 +1039,7 @@ class SubjectVMFeedbackPlasticityConfig:
     eligibility_source_schema: str = SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_LOCAL_SCHEMA
     emission_carrier_consumption_enabled: bool = False
     emission_credit_binding_enabled: bool = False
+    emission_carrier_lifecycle_schema: str = SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_DISABLED_SCHEMA
     evolution: SubjectVMFeedbackPlasticityEvolutionConfig = SubjectVMFeedbackPlasticityEvolutionConfig()
     physical_cost: SubjectVMFeedbackPlasticityPhysicalCostConfig = SubjectVMFeedbackPlasticityPhysicalCostConfig()
 
@@ -2080,7 +2085,8 @@ def _load_feedback_plasticity_config(raw: Any) -> SubjectVMFeedbackPlasticityCon
         "node_bias_delta_clip", "edge_forward_gate_delta_clip",
         "node_bias_bound", "edge_forward_gate_bound",
         "max_l1_delta_per_tick", "eligibility_source_schema",
-        "emission_carrier_consumption_enabled", "emission_credit_binding_enabled", "evolution", "physical_cost",
+        "emission_carrier_consumption_enabled", "emission_credit_binding_enabled",
+        "emission_carrier_lifecycle_schema", "evolution", "physical_cost",
     }
     unknown = sorted(set(raw) - allowed)
     if unknown:
@@ -2098,6 +2104,12 @@ def _load_feedback_plasticity_config(raw: Any) -> SubjectVMFeedbackPlasticityCon
         max_l1_delta_per_tick=float(raw.get("max_l1_delta_per_tick", 0.0)),
         emission_carrier_consumption_enabled=bool(raw.get("emission_carrier_consumption_enabled", False)),
         emission_credit_binding_enabled=bool(raw.get("emission_credit_binding_enabled", False)),
+        emission_carrier_lifecycle_schema=str(
+            raw.get(
+                "emission_carrier_lifecycle_schema",
+                SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_DISABLED_SCHEMA,
+            )
+        ),
         eligibility_source_schema=str(raw.get(
             "eligibility_source_schema",
             SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_LOCAL_SCHEMA,
@@ -3536,6 +3548,20 @@ def _validate_feedback_plasticity(cfg: SubjectVMFeedbackPlasticityConfig) -> Non
         SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_POLICY_DECISION_SCHEMA,
     }:
         raise ValueError("subject_vm feedback plasticity eligibility_source_schema is unsupported")
+    if cfg.emission_carrier_lifecycle_schema not in {
+        SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_DISABLED_SCHEMA,
+        SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_SCHEMA,
+    }:
+        raise ValueError("subject_vm emission carrier lifecycle schema is unsupported")
+    if cfg.emission_carrier_lifecycle_schema == SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_SCHEMA:
+        if not cfg.emission_credit_binding_enabled:
+            raise ValueError(
+                "emission carrier lifecycle requires emission credit binding"
+            )
+        if not cfg.emission_carrier_consumption_enabled:
+            raise ValueError(
+                "emission carrier lifecycle requires emission carrier consumption"
+            )
     evolution = cfg.evolution
     if evolution.enabled:
         if evolution.schema != SUBJECT_VM_FEEDBACK_PLASTICITY_EVOLUTION_SCHEMA:
@@ -4446,6 +4472,11 @@ def _disabled_feedback_plasticity_payload(value: Any) -> bool:
         and float(value.get("edge_forward_gate_bound", 0.0)) == 0.0
         and float(value.get("max_l1_delta_per_tick", 0.0)) == 0.0
         and value.get("eligibility_source_schema", SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_LOCAL_SCHEMA) == SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_LOCAL_SCHEMA
+        and value.get(
+            "emission_carrier_lifecycle_schema",
+            SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_DISABLED_SCHEMA,
+        )
+        == SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_DISABLED_SCHEMA
         and evolution_disabled
         and physical_disabled
     )
@@ -4760,6 +4791,11 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
             "emission_credit_binding_enabled", False
         ):
             plasticity_section.pop("emission_credit_binding_enabled", None)
+        if isinstance(plasticity_section, dict) and plasticity_section.get(
+            "emission_carrier_lifecycle_schema",
+            SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_DISABLED_SCHEMA,
+        ) == SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_DISABLED_SCHEMA:
+            plasticity_section.pop("emission_carrier_lifecycle_schema", None)
     if isinstance(section, dict) and _disabled_feedback_plasticity_payload(
         section.get("feedback_plasticity")
     ):
@@ -4819,6 +4855,8 @@ __all__ = [
     "SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_GRAPH_OWNED_SCHEMA",
     "SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_LOCAL_SCHEMA",
     "SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_POLICY_DECISION_SCHEMA",
+    "SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_DISABLED_SCHEMA",
+    "SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_SCHEMA",
     "SUBJECT_VM_TOPOLOGY_EVOLUTION_DISABLED_SCHEMA",
     "SUBJECT_VM_TOPOLOGY_EVOLUTION_SCHEMA",
     "SUBJECT_VM_TOPOLOGY_PHYSICAL_COST_DISABLED_SCHEMA",

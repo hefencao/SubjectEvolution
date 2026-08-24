@@ -4426,6 +4426,50 @@
       "formal_evidence": false,
       "result_summary": "The source audit confirms a P1 per-match lifetime/identifiability gap: _auto_bind_emission_credit stages the full snapshot batch after any match, stage_emission_carriers owns one overwriteable pending slot, and activate validates row equality but not snapshot tick or cognition ordinal. This is not natural E6 consumption or learning evidence; no runtime/schema change is admitted.",
       "development_seeds": [],
+      "next_experiment_ids": [
+        "SUBJECT-NN-E6-CARRIER-LIFETIME-IMPLEMENTATION"
+      ]
+    },
+    {
+      "id": "SUBJECT-NN-E6-CARRIER-LIFETIME-IMPLEMENTATION",
+      "status": "IMPLEMENTATION_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "source_doc": "docs/迭代/v0.261_E6发射信用per-match生命周期实现.md",
+      "purpose": "Implement a default-off neutral per-match E6 carrier lifecycle between the existing E3 snapshot, E4 exact settlement binding and E5 feedback-plasticity owners, preserving matched-subset identity and next-activation lifetime without adding a semantic consumer.",
+      "stop_conditions": [
+        "Stop if an unmatched snapshot row can reach E5 support, if a matched carrier crosses rows/entities/subjects/ticks, or if a failed stage partially applies settlement credit.",
+        "Stop if source event, serial, tick, cognition ordinal, owner identity, residual sign or support mask is interpreted as Goal, value, reward, priority, completion, winner or semantic stop.",
+        "Stop if lifecycle handling adds a second memory, selector/comparator, teacher/value/Q/planner, generic operator, parameterized world intent or topology owner.",
+        "Stop if legacy/disabled E3/E4/E5 behavior, neural ABI, checkpoint/clone identity or the natural matched=0 recording-only boundary changes."
+      ],
+      "support_conditions": [
+        "Only settlement-exact matched candidate indices are staged, with source event IDs, positive serial, staged tick and owner entity/subject sidecars; unmatched rows receive zero support.",
+        "Stage is atomic with respect to the matched bindings: a rejected or overflowing envelope applies no matched settlement credit and never overwrites an existing pending envelope.",
+        "Consumption is one-shot and requires staged_tick+1, exact rows, cognition ordinals and owner identities; same-tick, expiry, future/out-of-order, row drift, death/remap and invalid serial cases fail closed and are accounted.",
+        "Default-off/legacy schemas, config gates, checkpoint/restore/clone, v23 restore compatibility, compileall, governance/version checks and impact-required shared-runtime FULL remain green; natural E6 consumption, learning, selection and catalytic claims remain HOLD."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNE6PROBE-A-EXPOSURE",
+        "HYP-SUBNNE6PROBE-B-OWNER",
+        "HYP-SUBNNE6PROBE-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "default-off shared-runtime per-match structural carrier lifecycle route; no neural consumer, parameterized world-intent route or natural experiment",
+      "mechanism_admission": {
+        "mechanism_kind": "route",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-E6-CARRIER-STAGING-LIFETIME-AUDIT"
+        ],
+        "existing_mechanisms_inadequate_reason": "The v0.260 source audit reproduced whole-snapshot staging after one matched row, overwriteable single-slot pending state and row-only consumption without tick/ordinal lifetime checks. Existing E3/E4/E5 owners therefore cannot distinguish matched subset and carrier lifetime; a bounded structural envelope is required, while parameterized evaluation context remains a separate world-substrate gap."
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-CARRIER-STAGING-LIFETIME-AUDIT",
+        "EVID-SUBJECT-NN-E6-CARRIER-LIFETIME-IMPLEMENTATION"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "The default-off per-match lifecycle component is supported only as a neutral shared-runtime carrier boundary. The linked implementation evidence records 66 focused tests passed, compileall and 41 governance/version/documentation tests passed, plus impact-required bounded FULL complete=true/passed=true for 276 core test files and 60/60 batches with source fingerprint e7d433f2b86c28cd4df5807e5d66c8d5ccd9ab714fa73291d30685146d04f022. No natural E6 consumption, emission learning, Goal/value, candidate comparison/selection, natural X/Y, OA0 live rerun, lightweight report or catalytic qualification is authorized.",
+      "development_seeds": [],
       "next_experiment_ids": []
     }
   ]

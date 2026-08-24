@@ -1076,6 +1076,27 @@
       ],
       "supports": "A default-off shared-runtime generic provenance carrier returns owner-issued ObjectiveItem handles, preserves them through pending activation subset/merge, and after a successful exact same-row/entity/subject/tick internal or final ThoughtEventArena commit binds the returned event ID as structural source_event_id/source_event_tick/source_event_kind. Internal/final source kind, item/event lifecycle, stale/dead/remapped/evicted/ambiguous references, row drift, checkpoint/restore/clone and old snapshots are fail-closed; source sidecars are excluded from neural ObjectiveItem features and complete activation floats.",
       "does_not_support": "Goal persistence or completion, source-token semantics, residual relevance/value/reward, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operators, natural X/Y→A→B, failure-conditioned recovery, solver/planning/value/Q, trajectory compression, selection, generalization or topology. It does not make the Subject Graph consume source identity; existing narrow routes remain fallback/control/对照, and natural X/Y/OA0/report qualification remains HOLD."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-E6-CARRIER-LIFETIME",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "owner": "Existing E3 emission-credit snapshot, E4 settlement binding and E5 feedback-plasticity owners; bounded per-match lifecycle envelope only, with no neural consumer, selector or Goal owner",
+      "source_docs": [
+        "docs/迭代/v0.261_E6发射信用per-match生命周期实现.md",
+        "docs/ARCHITECTURE.md",
+        "docs/PARTITIONED_SUBJECT_GRAPH_VM.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md",
+        "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
+        "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
+        "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
+        "docs/alignment/PROCESS_CREDIT_TEACHER_ALIGNMENT.md"
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-CARRIER-STAGING-LIFETIME-AUDIT",
+        "EVID-SUBJECT-NN-E6-CARRIER-LIFETIME-IMPLEMENTATION"
+      ],
+      "supports": "The default-off E6 lifecycle envelope preserves only settlement-exact matched candidate indices, source ObjectiveEvent IDs, serial/staging tick and structural owner entity/subject identities. Stage failure does not apply credit; the next activation must be exactly staged_tick+1 with matching rows, cognition ordinals and owner identities; unmatched rows have zero support, while overflow, same-tick, expiry, out-of-order, row drift, death/remap, invalid serial and v23 restore cases fail closed with runtime-owned accounting. Checkpoint, restore and clone preserve the opt-in envelope without changing the neural ABI.",
+      "does_not_support": "Parameterized Objective-Fact evaluation context, natural E6 carrier consumption, emission learning, Goal persistence/completion, residual usefulness/value/reward, candidate comparison/ranking/selection, natural X/Y→A→B, failure recovery, solver/planning/value/Q, trajectory compression, lifecycle selection, generalization, topology or catalytic qualification. The legacy single-slot route, disabled/default-off schemas and existing narrow controls remain fallback/control."
     }
   ]
 }

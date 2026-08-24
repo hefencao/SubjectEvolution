@@ -250,3 +250,12 @@ objective/world evidence、时间与路径 provenance 仍是过程评价的必�
 增设第二 memory、Goal/selector/comparator 或专用 operator。后续若实现 carrier，必须遵守
 `docs/迭代/v0.255_实体ObjectiveItem来源身份generic-carrier准入治理.md`，并保持 legacy、
 policy/world settlement、持续 request 与自然 X/Y/OA0 HOLD 边界。
+
+## v0.261：E6 生命周期修复不产生 teacher 信号
+
+v0.261 只在既有 E3/E4/E5 owner 间实现 default-off per-match carrier lifetime：只有 settlement
+精确匹配的 candidate subset 才能被 stage，且下一 activation 必须通过 tick、row、ordinal
+与 owner identity 校验。source event、serial、support mask 和 drop accounting 都是结构/审计
+字段；它们不能被解释为 reward、teacher confidence、Goal completion、candidate winner 或
+selection pressure。该实现只关闭 carrier lifetime 的 B-owner/E-identifiability 子问题，
+不提供 natural Objective-Fact evaluation context、natural learning 或催化筛选资格。

@@ -335,3 +335,12 @@ item→source exact join；ordinary parent→final feedback 只覆盖 candidate 
 Goal、正确 query/target/Action、priority 或实验答案直接回灌 prediction ports。后续仅可按
 `v0.255` 设计 bounded structural carrier；旧 schema、checkpoint/clone、request lifecycle 与
 legacy/fallback/control 保持不变，报告继续 HOLD。
+
+## v0.261：E6 carrier lifetime 是 transport 合同，不是 prediction context
+
+v0.261 的 default-off per-match E6 envelope 只保留 settlement 已匹配的 E3 eligibility
+subset，并按 staged tick、ordinal、row 与 owner identity 在下一 activation fail-closed
+消费。它没有增加 current Objective-Fact channel、coordinate-local adapter、prediction
+comparison 或 candidate selector；source event ID 仍是 structural sidecar。因此该组件只让
+后续 prediction/credit 审查拥有可复用的 lifetime boundary，不能把 `matched=0` natural probe
+改写成 prediction exposure 或 learning 证据。

@@ -2375,17 +2375,18 @@
           ],
           "next_experiment_ids": []
         },
-        {
-          "id": "HYP-SUBNNE6PROBE-B-OWNER",
-          "class": "B_owner_missing",
-          "status": "P1_STAGING_LIFETIME_GAP_CONFIRMED_SOURCE_AUDIT",
-          "statement": "P0 accounting is now separated into runtime-owned matched/staged/consumed counters. v0.260 source-first audit confirms that E6 staging still accepts the whole snapshot after one match, keeps only one overwriteable pending batch, and does not prove per-match tick/ordinal expiry; a per-match staging/context owner is still missing.",
-          "evidence_ids": [
-            "EVID-SUBJECT-NN-E6-CONTINUOUS-PROBE",
-            "EVID-SUBJECT-NN-E6-COMPONENT",
-            "EVID-SUBJECT-NN-E6-CARRIER-STAGING-LIFETIME-AUDIT"
-          ],
-          "next_experiment_ids": []
+      {
+        "id": "HYP-SUBNNE6PROBE-B-OWNER",
+        "class": "B_owner_missing",
+        "status": "RESOLVED_BOUNDED_DEFAULT_OFF_LIFECYCLE_COMPONENT",
+        "statement": "P0 accounting is now separated into runtime-owned matched/staged/consumed counters. v0.260 identified the whole-snapshot/single-slot gap, and v0.261 supplies a default-off per-match lifecycle envelope in the existing E3/E4/E5 owners; parameterized evaluation context remains a separate owner gap.",
+        "evidence_ids": [
+          "EVID-SUBJECT-NN-E6-CONTINUOUS-PROBE",
+          "EVID-SUBJECT-NN-E6-COMPONENT",
+          "EVID-SUBJECT-NN-E6-CARRIER-STAGING-LIFETIME-AUDIT",
+          "EVID-SUBJECT-NN-E6-CARRIER-LIFETIME-IMPLEMENTATION"
+        ],
+        "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNE6PROBE-C-VALUE",
@@ -2407,20 +2408,21 @@
           ],
           "next_experiment_ids": []
         },
-        {
-          "id": "HYP-SUBNNE6PROBE-E-IDENTIFIABILITY",
-          "class": "E_task_not_identifiable",
-          "status": "P1_LIFETIME_CONTRACT_GAP_CONFIRMED_SOURCE_AUDIT",
-          "statement": "The former aggregate updated-target and shape-inferred row ambiguities are closed by explicit counters/schema-v2 bounds; v0.260 confirms that whole-snapshot staging, single-slot overwrite and row-only consumption leave unmatched/expired carrier lifetime unidentifiable until P1 matched-subset and lifecycle cuts are designed.",
-          "evidence_ids": [
-            "EVID-SUBJECT-NN-E6-CONTINUOUS-PROBE",
-            "EVID-SUBJECT-NN-E6-COMPONENT",
-            "EVID-SUBJECT-NN-E6-CARRIER-STAGING-LIFETIME-AUDIT"
-          ],
-          "next_experiment_ids": []
+      {
+        "id": "HYP-SUBNNE6PROBE-E-IDENTIFIABILITY",
+        "class": "E_task_not_identifiable",
+        "status": "RESOLVED_BOUNDED_FAIL_CLOSED_LIFECYCLE_COMPONENT",
+        "statement": "The former aggregate updated-target and shape-inferred row ambiguities are closed by explicit counters/schema-v2 bounds. v0.261 makes matched subset, serial, tick, ordinal, row and owner identity identifiable at the lifecycle boundary; natural evaluation-context exposure and learning remain untested.",
+        "evidence_ids": [
+          "EVID-SUBJECT-NN-E6-CONTINUOUS-PROBE",
+          "EVID-SUBJECT-NN-E6-COMPONENT",
+          "EVID-SUBJECT-NN-E6-CARRIER-STAGING-LIFETIME-AUDIT",
+          "EVID-SUBJECT-NN-E6-CARRIER-LIFETIME-IMPLEMENTATION"
+        ],
+        "next_experiment_ids": []
         }
       ],
-      "note": "Governance started at P0: keep the probe recording-only and preserve the matched=0 negative. P0 accounting/row integrity is closed; v0.260 source-first audit confirms the remaining P1 per-match staging/lifetime gap without admitting a new mechanism. Any implementation must first freeze matched-subset, serial, expiry/drop, owner/remap, checkpoint/clone and cost contracts; parameterized world intent remains separate."
+  "note": "Governance started at P0: keep the probe recording-only and preserve the matched=0 negative. P0 accounting/row integrity and the bounded shared-runtime per-match lifecycle component are now closed default-off; v0.261 does not provide parameterized evaluation context, natural E6 consumption, emission learning, Goal/value, candidate comparison/selection or catalytic qualification. Any natural follow-up still requires a separate parameterized world-intent/evaluation contract and independent exposure, learning and selection evidence."
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-NATURAL-TRAJECTORY",
@@ -4242,6 +4244,23 @@
       ],
       "question": "Does the current runtime already provide a persistent Goal/residual/evidence semantic owner, or is the observed coexistence gap an unresolved owner/exposure/identifiability boundary?",
       "note": "v0.258 is observer-only. The audit records a P1 Goal/residual/evidence owner and exposure gap but does not admit Goal persistence, completion, value, comparison, selector, semantic stop, second memory or a dedicated operator. Further progress must return to owner/exposure/identifiability review."
+    },
+    {
+      "id": "MECH-SUBJECT-NN-E6-CARRIER-LIFETIME",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "mechanism_kind": "route",
+      "statement": "Reuse the existing E3 emission-credit snapshot, E4 exact settlement binding and E5 feedback-plasticity owners to carry only an explicitly matched candidate subset across one next activation with strict lifecycle identity checks.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-E6-CARRIER-STAGING-LIFETIME-AUDIT"
+      ],
+      "existing_mechanisms_inadequate_reason": "The v0.260 source audit reproduced whole-snapshot staging after one match, overwriteable single-slot pending state and row-only consumption without snapshot tick/ordinal checks. Existing owners therefore cannot identify matched subset and carrier lifetime; a bounded structural envelope is required, while parameterized evaluation context remains separate.",
+      "next_experiment_id": null,
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-CARRIER-STAGING-LIFETIME-AUDIT",
+        "EVID-SUBJECT-NN-E6-CARRIER-LIFETIME-IMPLEMENTATION"
+      ],
+      "question": "Can the existing E3/E4/E5 owners expose a default-off matched-subset E6 carrier lifetime without adding a semantic consumer or changing the natural matched=0 boundary?",
+      "note": "v0.261 supports only the neutral shared-runtime lifecycle contract: matched indices, source event IDs, serial, tick, ordinal, row and owner identities remain structural/audit fields; invalid or ambiguous state fails closed. No natural E6 consumption, emission learning, Goal/value, comparison/selection, parameterized world intent or catalytic qualification is admitted."
     }
   ],
   "mechanism_admission_rule": {

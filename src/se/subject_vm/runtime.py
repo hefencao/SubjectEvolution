@@ -24,6 +24,7 @@ from .config import (
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA,
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA,
     SUBJECT_VM_BASE_INPUT_PORT_WIDTH,
+    SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_SCHEMA,
     SubjectVMConfig,
     subject_vm_candidate_residual_feedback_start,
     subject_vm_candidate_residual_ingress_enabled,
@@ -50,6 +51,7 @@ from .config import (
 )
 from .emission_credit import (
     SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_POSITIONAL,
+    SubjectVMEmissionCreditCarrierBatch,
     build_emission_credit_snapshot,
 )
 from .trajectory import (
@@ -165,7 +167,27 @@ RUNTIME_SCHEMA_V19 = "se-subject-vm-runtime-v19"
 RUNTIME_SCHEMA_V20 = "se-subject-vm-runtime-v20"
 RUNTIME_SCHEMA_V21 = "se-subject-vm-runtime-v21"
 RUNTIME_SCHEMA_V22 = "se-subject-vm-runtime-v22"
-RUNTIME_SCHEMA = "se-subject-vm-runtime-v23"
+RUNTIME_SCHEMA_V23 = "se-subject-vm-runtime-v23"
+RUNTIME_SCHEMA = "se-subject-vm-runtime-v24"
+
+_EMISSION_CARRIER_LIFECYCLE_ACCOUNTING_DEFAULTS = {
+    "staged_batches": 0,
+    "staged_rows": 0,
+    "consumed_batches": 0,
+    "consumed_rows": 0,
+    "overflow_drops": 0,
+    "same_tick_drops": 0,
+    "expired_drops": 0,
+    "out_of_order_drops": 0,
+    "row_drift_drops": 0,
+    "ordinal_drift_drops": 0,
+    "owner_drift_drops": 0,
+    "duplicate_source_event_drops": 0,
+    "duplicate_candidate_drops": 0,
+    "invalid_source_event_drops": 0,
+    "invalid_serial_drops": 0,
+    "remap_drops": 0,
+}
 
 
 @dataclass(frozen=True)
@@ -656,6 +678,9 @@ class SubjectVMRuntime:
         signal_projection_accounting: SubjectVMSignalProjectionAccounting | None = None,
         signal_target_projection_accounting: SubjectVMSignalTargetProjectionAccounting | None = None,
         prediction_accounting: SubjectVMPredictionAccounting | None = None,
+        emission_carrier_lifecycle_accounting: dict[str, int] | None = None,
+        emission_carrier_lifecycle_serial: int = 0,
+        staged_emission_carrier_lifecycle: SubjectVMEmissionCreditCarrierBatch | None = None,
     ) -> None:
         self.cfg = cfg
         self.entity_capacity = int(entity_capacity)
@@ -692,6 +717,15 @@ class SubjectVMRuntime:
             "consumed_batches": 0,
             "consumed_rows": 0,
         }
+        self.emission_carrier_lifecycle_accounting: dict[str, int] = {
+            key: int(
+                (emission_carrier_lifecycle_accounting or {}).get(key, default)
+            )
+            for key, default in _EMISSION_CARRIER_LIFECYCLE_ACCOUNTING_DEFAULTS.items()
+        }
+        self.emission_carrier_lifecycle_serial = int(emission_carrier_lifecycle_serial)
+        if self.emission_carrier_lifecycle_serial < 0:
+            raise ValueError("subject_vm emission carrier lifecycle serial must be non-negative")
         self.last_emitted_action_candidates: SubjectVMActionCandidateBatch | None = None
         self.last_candidate_route_accounting = None
         self.last_emission_credit_snapshots = None
@@ -700,6 +734,11 @@ class SubjectVMRuntime:
         self.trajectory_recorder: SubjectVMTrajectoryRecorder | None = None
         self.last_trajectory_steps: list[SubjectVMTrajectoryStep] = []
         self._staged_emission_carriers = None
+        self._staged_emission_carrier_lifecycle = (
+            None
+            if staged_emission_carrier_lifecycle is None
+            else staged_emission_carrier_lifecycle.normalized()
+        )
         self.activation_accounting = (
             activation_accounting or SubjectVMActivationAccounting()
         )
@@ -1059,12 +1098,141 @@ class SubjectVMRuntime:
     def stage_emission_carriers(self, batch) -> None:
         """Stage one E3 snapshot batch for gated consumption on the next activation."""
 
+        if self.emission_carrier_lifecycle_enabled:
+            raise ValueError(
+                "legacy emission carrier staging is incompatible with lifecycle schema"
+            )
         if not self.cfg.feedback_plasticity.emission_carrier_consumption_enabled:
             raise ValueError("staging emission carriers requires emission_carrier_consumption_enabled")
         normalized = batch.normalized()
         self._staged_emission_carriers = normalized
         self.emission_carrier_accounting["staged_batches"] += 1
         self.emission_carrier_accounting["staged_rows"] += int(normalized.size)
+
+    @property
+    def emission_carrier_lifecycle_enabled(self) -> bool:
+        return (
+            self.cfg.feedback_plasticity.emission_carrier_lifecycle_schema
+            == SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_SCHEMA
+        )
+
+    def _drop_emission_carrier_lifecycle(self, reason: str) -> None:
+        """Drop one pending lifecycle envelope without exposing its carriers."""
+
+        if self._staged_emission_carrier_lifecycle is None:
+            return
+        key = {
+            "same_tick": "same_tick_drops",
+            "expired": "expired_drops",
+            "out_of_order": "out_of_order_drops",
+            "row_drift": "row_drift_drops",
+            "ordinal_drift": "ordinal_drift_drops",
+            "owner_drift": "owner_drift_drops",
+            "remap": "remap_drops",
+        }.get(reason)
+        if key is not None:
+            self.emission_carrier_lifecycle_accounting[key] += 1
+        self._staged_emission_carrier_lifecycle = None
+
+    def stage_emission_carrier_lifecycle(
+        self,
+        carrier: SubjectVMEmissionCreditCarrierBatch,
+    ) -> bool:
+        """Stage one bounded, explicitly matched E6 carrier envelope.
+
+        Lifecycle staging is a default-off contract separate from the legacy
+        single-slot snapshot route.  A pending envelope is never overwritten;
+        callers must treat ``False`` as a fail-closed overflow and must not
+        apply a settlement credit for that envelope.
+        """
+
+        if not self.emission_carrier_lifecycle_enabled:
+            raise ValueError(
+                "staging emission carrier lifecycle requires its approved schema"
+            )
+        normalized = carrier.normalized()
+        if self._staged_emission_carrier_lifecycle is not None:
+            self.emission_carrier_lifecycle_accounting["overflow_drops"] += 1
+            return False
+        if int(normalized.serial) <= int(self.emission_carrier_lifecycle_serial):
+            self.emission_carrier_lifecycle_accounting["invalid_serial_drops"] += 1
+            return False
+        self._staged_emission_carrier_lifecycle = normalized
+        self.emission_carrier_lifecycle_serial = max(
+            self.emission_carrier_lifecycle_serial, int(normalized.serial)
+        )
+        self.emission_carrier_lifecycle_accounting["staged_batches"] += 1
+        self.emission_carrier_lifecycle_accounting["staged_rows"] += int(
+            normalized.matched_size
+        )
+        return True
+
+    def _pending_emission_carrier_lifecycle_support(
+        self,
+        *,
+        rows: np.ndarray,
+        tick: int,
+        cognition_ordinal: int,
+    ) -> tuple[np.ndarray | None, np.ndarray | None]:
+        """Validate and consume the new lifecycle envelope for one activation."""
+
+        pending = self._staged_emission_carrier_lifecycle
+        if pending is None:
+            return None, None
+        pending = pending.normalized()
+        current_rows = np.asarray(rows, dtype=np.int32)
+        if int(tick) == int(pending.staged_tick):
+            self._drop_emission_carrier_lifecycle("same_tick")
+            return None, None
+        if int(tick) > int(pending.staged_tick) + 1:
+            self._drop_emission_carrier_lifecycle("expired")
+            return None, None
+        if int(tick) < int(pending.staged_tick) + 1:
+            self._drop_emission_carrier_lifecycle("out_of_order")
+            return None, None
+        snapshot = pending.snapshots
+        if not np.array_equal(snapshot.rows, current_rows):
+            self._drop_emission_carrier_lifecycle("row_drift")
+            return None, None
+        if np.any(snapshot.cognition_ordinals != int(cognition_ordinal)):
+            self._drop_emission_carrier_lifecycle("ordinal_drift")
+            return None, None
+        if self.storage is None:
+            self._drop_emission_carrier_lifecycle("owner_drift")
+            return None, None
+        current_entity_ids = np.asarray(
+            self.storage.owner_entity_id[current_rows], dtype=np.uint64
+        )
+        current_subject_ids = np.asarray(
+            self.storage.owner_subject_id[current_rows], dtype=np.uint64
+        )
+        if not np.array_equal(current_entity_ids, pending.owner_entity_ids) or not np.array_equal(
+            current_subject_ids, pending.owner_subject_ids
+        ):
+            self._drop_emission_carrier_lifecycle("owner_drift")
+            return None, None
+        matched_mask = pending.support_mask()
+        node_support = (
+            (np.asarray(snapshot.net_node_eligibility, dtype=np.float32) != 0.0).astype(
+                np.float32
+            )
+            * matched_mask[:, None]
+        )
+        edge_support = None
+        if np.asarray(snapshot.net_edge_eligibility_gate).ndim == 2:
+            edge_support = (
+                (
+                    np.asarray(snapshot.net_edge_eligibility_gate, dtype=np.float32)
+                    != 0.0
+                ).astype(np.float32)
+                * matched_mask[:, None]
+            )
+        self._staged_emission_carrier_lifecycle = None
+        self.emission_carrier_lifecycle_accounting["consumed_batches"] += 1
+        self.emission_carrier_lifecycle_accounting["consumed_rows"] += int(
+            pending.matched_size
+        )
+        return node_support, edge_support
 
     def clear_staged_candidate_residuals(self) -> None:
         self._staged_candidate_residuals = None
@@ -2635,7 +2803,15 @@ class SubjectVMRuntime:
             }
         emission_support_node = None
         emission_support_edge = None
-        if (
+        if self.emission_carrier_lifecycle_enabled:
+            emission_support_node, emission_support_edge = (
+                self._pending_emission_carrier_lifecycle_support(
+                    rows=np.asarray(rows, dtype=np.int32),
+                    tick=int(tick),
+                    cognition_ordinal=int(cognition_ordinal),
+                )
+            )
+        elif (
             self.cfg.feedback_plasticity.emission_carrier_consumption_enabled
             and self._staged_emission_carriers is not None
         ):
@@ -2963,6 +3139,9 @@ class SubjectVMRuntime:
         Zero-match, ambiguous and non-comparable settlements are counted, not
         written. No thresholds, rates, discounts or reward participate.
         """
+        if self.emission_carrier_lifecycle_enabled:
+            self._auto_bind_emission_credit_lifecycle(batch)
+            return
         accounting = self.emission_credit_scheduling_accounting
         candidates = self.last_emitted_action_candidates
         snapshots = self.last_emission_credit_snapshots
@@ -3067,6 +3246,203 @@ class SubjectVMRuntime:
             matched_any = True
         if matched_any and self.cfg.feedback_plasticity.emission_carrier_consumption_enabled:
             self.stage_emission_carriers(snapshots)
+
+    def _auto_bind_emission_credit_lifecycle(
+        self, batch: SubjectVMObjectiveEventBatch
+    ) -> None:
+        """Bind and stage only one exact per-match E6 lifecycle envelope.
+
+        All joins are validated before either the envelope or the graph
+        eligibility is mutated.  This keeps a malformed multi-row settlement
+        from partially writing one candidate and leaving the rest unowned.
+        """
+
+        accounting = self.emission_credit_scheduling_accounting
+        lifecycle = self.emission_carrier_lifecycle_accounting
+        candidates = self.last_emitted_action_candidates
+        snapshots = self.last_emission_credit_snapshots
+        residuals = self.last_staged_candidate_residuals
+        if candidates is None or snapshots is None or residuals is None:
+            accounting["missing_context"] += 1
+            return
+        try:
+            candidates = candidates.normalized()
+            snapshots = snapshots.normalized()
+            residuals = residuals.normalized()
+        except (TypeError, ValueError):
+            accounting["missing_context"] += 1
+            lifecycle["invalid_source_event_drops"] += 1
+            return
+
+        candidate_rows = np.asarray(candidates.rows, dtype=np.int32)
+        snapshot_rows = np.asarray(snapshots.rows, dtype=np.int32)
+        if (
+            candidate_rows.size == 0
+            or not np.array_equal(candidate_rows, snapshot_rows)
+            or not np.array_equal(
+                np.asarray(candidates.cognition_ordinals, dtype=np.int32),
+                np.asarray(snapshots.cognition_ordinals, dtype=np.int32),
+            )
+        ):
+            lifecycle["row_drift_drops"] += 1
+            accounting["missing_context"] += 1
+            return
+        if self.storage is None or np.any(candidate_rows >= self.entity_capacity):
+            lifecycle["owner_drift_drops"] += 1
+            accounting["missing_target_provenance"] += 1
+            return
+
+        event_ids = np.asarray(batch.event_ids, dtype=np.uint64)
+        settlement_rows = np.asarray(batch.rows, dtype=np.int32)
+        deltas = np.asarray(batch.objective_delta, dtype=np.float32)
+        if (
+            event_ids.ndim != 1
+            or settlement_rows.shape != event_ids.shape
+            or deltas.ndim != 2
+            or deltas.shape[0] != event_ids.size
+            or deltas.shape[1] == 0
+            or np.any(event_ids == 0)
+        ):
+            lifecycle["invalid_source_event_drops"] += 1
+            accounting["missing_context"] += 1
+            return
+        if np.unique(event_ids).size != event_ids.size:
+            lifecycle["duplicate_source_event_drops"] += 1
+            return
+
+        target_entity_ids = getattr(batch, "target_entity_ids", None)
+        if target_entity_ids is None:
+            target_entity_ids = np.zeros(event_ids.size, dtype=np.uint64)
+        else:
+            target_entity_ids = np.asarray(target_entity_ids, dtype=np.uint64)
+        candidate_target_ids = getattr(candidates, "entity_reference_entity_ids", None)
+        if candidate_target_ids is None:
+            candidate_target_ids = np.zeros(candidate_rows.size, dtype=np.uint64)
+        else:
+            candidate_target_ids = np.asarray(candidate_target_ids, dtype=np.uint64)
+        if (
+            target_entity_ids.shape != event_ids.shape
+            or candidate_target_ids.shape != candidate_rows.shape
+        ):
+            accounting["missing_target_provenance"] += 1
+            lifecycle["owner_drift_drops"] += 1
+            return
+
+        residual_rows = np.asarray(residuals.rows, dtype=np.int32)
+        residual_values_all = np.asarray(residuals.residuals, dtype=np.float32)
+        if (
+            residual_values_all.shape != residual_rows.shape
+            or np.unique(residual_rows).size != residual_rows.size
+        ):
+            accounting["missing_context"] += 1
+            lifecycle["row_drift_drops"] += 1
+            return
+        residual_by_row = {
+            int(row): index for index, row in enumerate(residual_rows.tolist())
+        }
+        residual_values = np.zeros(candidate_rows.size, dtype=np.float32)
+        for candidate_index, candidate_row in enumerate(candidate_rows.tolist()):
+            residual_index = residual_by_row.get(int(candidate_row))
+            if residual_index is not None:
+                residual_values[candidate_index] = residual_values_all[residual_index]
+        args = np.asarray(candidates.argument_coordinates, dtype=np.int32)
+        if args.ndim != 2 or args.shape[0] != candidate_rows.size or args.shape[1] == 0:
+            accounting["missing_context"] += 1
+            lifecycle["row_drift_drops"] += 1
+            return
+
+        matched_indices: list[int] = []
+        matched_event_ids: list[int] = []
+        matched_bindings = []
+        seen_candidates: set[int] = set()
+        for index in range(int(event_ids.size)):
+            delta = float(deltas[index, 0])
+            if delta == 0.0 or not bool(np.isfinite(delta)):
+                accounting["not_comparable"] += 1
+                continue
+            row = int(settlement_rows[index])
+            row_candidates = np.flatnonzero(candidate_rows == row).astype(np.int32)
+            if row_candidates.size != 1:
+                accounting[
+                    "ambiguous_binding_matches"
+                    if row_candidates.size > 1
+                    else "missing_context"
+                ] += 1
+                continue
+            candidate_index = int(row_candidates[0])
+            if candidate_index in seen_candidates:
+                lifecycle["duplicate_candidate_drops"] += 1
+                return
+            target_entity_id = int(target_entity_ids[index])
+            if target_entity_id == 0:
+                accounting["missing_target_provenance"] += 1
+                continue
+            try:
+                fact = SubjectVMSettlementFact(
+                    row=row,
+                    target_entity_id=target_entity_id,
+                    argument_coordinate=int(args[candidate_index, 0]),
+                    signed_delta=delta,
+                )
+            except ValueError:
+                accounting["not_comparable"] += 1
+                continue
+            binding = bind_settlement_to_emission(
+                candidates=candidates,
+                settlement=fact,
+                row_world_entity_ids=candidate_target_ids.copy(),
+                emitted_residuals=residual_values,
+            )
+            if binding.matched_index < 0:
+                key = (
+                    "ambiguous_binding_matches"
+                    if binding.reason == "ambiguous_binding_matches"
+                    else "no_matching_emission"
+                )
+                accounting[key] += 1
+                continue
+            if int(binding.matched_index) in seen_candidates:
+                lifecycle["duplicate_candidate_drops"] += 1
+                return
+            seen_candidates.add(int(binding.matched_index))
+            matched_indices.append(int(binding.matched_index))
+            matched_event_ids.append(int(event_ids[index]))
+            matched_bindings.append((binding, delta))
+
+        if not matched_indices:
+            return
+        owner_entity_ids = np.asarray(
+            self.storage.owner_entity_id[snapshot_rows], dtype=np.uint64
+        )
+        owner_subject_ids = np.asarray(
+            self.storage.owner_subject_id[snapshot_rows], dtype=np.uint64
+        )
+        if np.any(owner_entity_ids == 0) or np.any(owner_subject_ids == 0):
+            lifecycle["owner_drift_drops"] += 1
+            return
+        serial = int(self.emission_carrier_lifecycle_serial) + 1
+        carrier = SubjectVMEmissionCreditCarrierBatch(
+            schema=SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_SCHEMA,
+            serial=serial,
+            staged_tick=int(batch.tick),
+            snapshots=snapshots,
+            matched_indices=np.asarray(matched_indices, dtype=np.int32),
+            source_event_ids=np.asarray(matched_event_ids, dtype=np.uint64),
+            owner_entity_ids=owner_entity_ids,
+            owner_subject_ids=owner_subject_ids,
+        ).normalized()
+        if not self.stage_emission_carrier_lifecycle(carrier):
+            return
+        for binding, delta in matched_bindings:
+            apply_matched_settlement_credit(
+                self.storage,
+                snapshots=snapshots,
+                candidates=candidates,
+                result=binding,
+                emitted_residuals=residual_values,
+                settled_signed_delta=delta,
+            )
+        accounting["matched"] += len(matched_indices)
 
     def commit_objective_events(
         self,
@@ -3635,6 +4011,11 @@ class SubjectVMRuntime:
         normalized = np.asarray(rows, dtype=np.int32)
         if self.storage is None or normalized.size == 0:
             return
+        pending = self._staged_emission_carrier_lifecycle
+        if pending is not None and np.intersect1d(
+            np.asarray(pending.snapshots.rows, dtype=np.int32), normalized
+        ).size:
+            self._drop_emission_carrier_lifecycle("remap")
         if self.trace_storage is not None:
             self.trace_storage.clear_rows(normalized)
         if self.thought_event_arena is not None:
@@ -3661,6 +4042,13 @@ class SubjectVMRuntime:
     ) -> None:
         if self.storage is None:
             return
+        pending = self._staged_emission_carrier_lifecycle
+        if pending is not None:
+            pending_rows = np.asarray(pending.snapshots.rows, dtype=np.int32)
+            if np.intersect1d(pending_rows, np.asarray(source_rows, dtype=np.int32)).size or np.intersect1d(
+                pending_rows, np.asarray(destination_rows, dtype=np.int32)
+            ).size:
+                self._drop_emission_carrier_lifecycle("remap")
         self.storage.move_rows(source_rows, destination_rows)
         if self.trace_storage is not None:
             self.trace_storage.move_rows(source_rows, destination_rows)
@@ -3685,6 +4073,20 @@ class SubjectVMRuntime:
     ) -> None:
         if self.storage is not None:
             self.storage.validate_owners(alive, entity_ids, subject_ids)
+        pending = self._staged_emission_carrier_lifecycle
+        if pending is not None:
+            pending_rows = np.asarray(pending.snapshots.rows, dtype=np.int32)
+            alive_arr = np.asarray(alive, dtype=bool)
+            entity_arr = np.asarray(entity_ids, dtype=np.uint64)
+            subject_arr = np.asarray(subject_ids, dtype=np.uint64)
+            if (
+                np.any(pending_rows < 0)
+                or np.any(pending_rows >= alive_arr.size)
+                or not np.all(alive_arr[pending_rows])
+                or not np.array_equal(entity_arr[pending_rows], pending.owner_entity_ids)
+                or not np.array_equal(subject_arr[pending_rows], pending.owner_subject_ids)
+            ):
+                self._drop_emission_carrier_lifecycle("owner_drift")
         if self.thought_event_arena is not None:
             self.thought_event_arena.validate_owners(alive, entity_ids, subject_ids)
         if self.prediction_owner is not None:
@@ -3715,6 +4117,12 @@ class SubjectVMRuntime:
             "topology_evolution_accounting": asdict(self.topology_evolution_accounting),
             "feedback_ingress_accounting": asdict(self.feedback_ingress_accounting),
             "feedback_plasticity_accounting": asdict(self.feedback_plasticity_accounting),
+            "emission_carrier_lifecycle_accounting": dict(
+                self.emission_carrier_lifecycle_accounting
+            ),
+            "emission_carrier_lifecycle_serial": int(
+                self.emission_carrier_lifecycle_serial
+            ),
             "signal_projection_accounting": asdict(self.signal_projection_accounting),
             "signal_target_projection_accounting": asdict(self.signal_target_projection_accounting),
             "prediction_accounting": asdict(self.prediction_accounting),
@@ -3759,6 +4167,10 @@ class SubjectVMRuntime:
             payload["live_write_ledger"] = self.live_write_ledger.snapshot_state()
         if self.evaluation_ledger is not None:
             payload["evaluation_ledger"] = self.evaluation_ledger.snapshot_state()
+        if self.emission_carrier_lifecycle_enabled and self._staged_emission_carrier_lifecycle is not None:
+            payload["emission_carrier_lifecycle_pending"] = (
+                self._staged_emission_carrier_lifecycle.snapshot_state()
+            )
         return payload
 
     @classmethod
@@ -3790,6 +4202,7 @@ class SubjectVMRuntime:
         schema = payload.get("schema")
         if schema not in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V23,
             RUNTIME_SCHEMA_V22,
             RUNTIME_SCHEMA_V21,
             RUNTIME_SCHEMA_V20,
@@ -3844,12 +4257,26 @@ class SubjectVMRuntime:
         )
         compatibility_empty_thought_event = (
             cfg.thought_event_enabled
-            and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V22, RUNTIME_SCHEMA_V21, RUNTIME_SCHEMA_V20, RUNTIME_SCHEMA_V17, RUNTIME_SCHEMA_V16, RUNTIME_SCHEMA_V12}
+            and schema not in {
+                RUNTIME_SCHEMA,
+                RUNTIME_SCHEMA_V23,
+                RUNTIME_SCHEMA_V22,
+                RUNTIME_SCHEMA_V21,
+                RUNTIME_SCHEMA_V20,
+                RUNTIME_SCHEMA_V17,
+                RUNTIME_SCHEMA_V16,
+                RUNTIME_SCHEMA_V12,
+            }
         )
-        compatibility_empty_prediction = cfg.prediction.enabled and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V22, RUNTIME_SCHEMA_V21}
+        compatibility_empty_prediction = cfg.prediction.enabled and schema not in {
+            RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V23,
+            RUNTIME_SCHEMA_V22,
+            RUNTIME_SCHEMA_V21,
+        }
         compatibility_empty_entity_relation_working_set = (
             cfg.entity_relation_working_set_enabled
-            and schema != RUNTIME_SCHEMA
+            and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V23}
         )
         if schema == RUNTIME_SCHEMA_V1:
             expected_contract = STAGE1_DEVICE_CONTRACT.schema
@@ -3945,6 +4372,33 @@ class SubjectVMRuntime:
                 for key, default in asdict(SubjectVMFeedbackPlasticityAccounting()).items()
             }
         )
+        lifecycle_raw = payload.get("emission_carrier_lifecycle_accounting", {})
+        lifecycle_accounting = {
+            key: int(
+                lifecycle_raw.get(key, default)
+                if isinstance(lifecycle_raw, dict)
+                else default
+            )
+            for key, default in _EMISSION_CARRIER_LIFECYCLE_ACCOUNTING_DEFAULTS.items()
+        }
+        lifecycle_serial = int(
+            payload.get("emission_carrier_lifecycle_serial", 0)
+        )
+        staged_lifecycle = None
+        if (
+            cfg.feedback_plasticity.emission_carrier_lifecycle_schema
+            == SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_SCHEMA
+            and schema == RUNTIME_SCHEMA
+        ):
+            pending_payload = payload.get("emission_carrier_lifecycle_pending")
+            if pending_payload is not None:
+                if not isinstance(pending_payload, dict):
+                    raise ValueError(
+                        "subject_vm emission carrier lifecycle checkpoint must be an object"
+                    )
+                staged_lifecycle = SubjectVMEmissionCreditCarrierBatch.from_snapshot(
+                    pending_payload
+                )
         signal_projection_raw = payload.get("signal_projection_accounting", {})
         signal_projection_accounting = SubjectVMSignalProjectionAccounting(
             **{
@@ -4020,7 +4474,16 @@ class SubjectVMRuntime:
                 )
             thought_event_arena.validate_owners(alive, entity_ids, subject_ids)
         thought_event_recall_accounting = SubjectVMThoughtEventRecallAccounting()
-        if cfg.thought_event_recall_enabled and schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V22, RUNTIME_SCHEMA_V17, RUNTIME_SCHEMA_V16, RUNTIME_SCHEMA_V15, RUNTIME_SCHEMA_V14, RUNTIME_SCHEMA_V13}:
+        if cfg.thought_event_recall_enabled and schema in {
+            RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V23,
+            RUNTIME_SCHEMA_V22,
+            RUNTIME_SCHEMA_V17,
+            RUNTIME_SCHEMA_V16,
+            RUNTIME_SCHEMA_V15,
+            RUNTIME_SCHEMA_V14,
+            RUNTIME_SCHEMA_V13,
+        }:
             recall_raw = payload.get("thought_event_recall_accounting", {})
             thought_event_recall_accounting = SubjectVMThoughtEventRecallAccounting(
                 **{
@@ -4220,7 +4683,12 @@ class SubjectVMRuntime:
             signal_projection_accounting=signal_projection_accounting,
             signal_target_projection_accounting=signal_target_projection_accounting,
             prediction_accounting=prediction_accounting,
+            emission_carrier_lifecycle_accounting=lifecycle_accounting,
+            emission_carrier_lifecycle_serial=lifecycle_serial,
+            staged_emission_carrier_lifecycle=staged_lifecycle,
         )
+        if result._staged_emission_carrier_lifecycle is not None:
+            result.validate_owners(alive, entity_ids, subject_ids)
         result._reconcile_objective_item_sources(rows)
         return result
 
@@ -4265,6 +4733,15 @@ class SubjectVMRuntime:
             "topology_evolution_accounting": asdict(self.topology_evolution_accounting),
             "feedback_ingress_accounting": asdict(self.feedback_ingress_accounting),
             "feedback_plasticity_accounting": asdict(self.feedback_plasticity_accounting),
+            "emission_carrier_lifecycle_enabled": self.emission_carrier_lifecycle_enabled,
+            "emission_carrier_lifecycle_serial": int(
+                self.emission_carrier_lifecycle_serial
+            ),
+            "emission_carrier_lifecycle_pending": self._staged_emission_carrier_lifecycle
+            is not None,
+            "emission_carrier_lifecycle_accounting": dict(
+                self.emission_carrier_lifecycle_accounting
+            ),
             "interaction_event_reception_enabled": self.interaction_event_reception_enabled,
             "interaction_event_reception": (None if self.interaction_event_reception_owner is None else self.interaction_event_reception_owner.diagnostics()),
             "entity_relation_working_set": (
@@ -4372,6 +4849,19 @@ class SubjectVMRuntime:
             prediction_accounting=SubjectVMPredictionAccounting(
                 **asdict(self.prediction_accounting)
             ),
+            emission_carrier_lifecycle_accounting=dict(
+                self.emission_carrier_lifecycle_accounting
+            ),
+            emission_carrier_lifecycle_serial=int(
+                self.emission_carrier_lifecycle_serial
+            ),
+            staged_emission_carrier_lifecycle=(
+                None
+                if self._staged_emission_carrier_lifecycle is None
+                else SubjectVMEmissionCreditCarrierBatch.from_snapshot(
+                    self._staged_emission_carrier_lifecycle.snapshot_state()
+                )
+            ),
         )
 
 
@@ -4399,6 +4889,7 @@ __all__ = [
     "RUNTIME_SCHEMA_V20",
     "RUNTIME_SCHEMA_V21",
     "RUNTIME_SCHEMA_V22",
+    "RUNTIME_SCHEMA_V23",
     "STAGE1_DEVICE_CONTRACT",
     "STAGE2_DEVICE_CONTRACT",
     "STAGE3_DEVICE_CONTRACT",

@@ -365,3 +365,13 @@ item。ordinary candidate feedback 只覆盖 parent item→final event，no-Acti
 emission sequence、row 或 residual 猜来源；后续只按 `v0.255` 设计 bounded structural
 provenance carrier。该审查不授权 Goal、selector、第二 memory、semantic stop 或 X/Y 专用
 operator。
+
+## v0.261：E6 per-match carrier lifetime 仍是中性 transport
+
+v0.261 在既有 E3/E4/E5 owner 之间加入 default-off 的 per-match emission-credit lifecycle
+envelope。它只保留 settlement 已精确匹配的 subset，并在下一 activation 以
+`staged_tick + 1`、row、`cognition_ordinal` 与 owner identity 做 fail-closed 校验；source
+event ID、serial 与 owner identity 仍是 structural sidecar。该 envelope 让跨 activation 的
+credit carrier 生命周期可审计，但不增加 recall memory、Goal channel、prediction
+comparison、candidate selector 或 current Objective-Fact evaluation context；`matched=0`
+natural probe 仍不能改写为 exposure 或 learning 证据。

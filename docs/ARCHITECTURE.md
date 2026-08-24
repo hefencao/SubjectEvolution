@@ -233,6 +233,12 @@ prior graph/action eligibility
 
 Objective-Fact 是测量值，不是 reward。各坐标保持分离，默认不形成标量价值。
 
+E6 的 default-off per-match emission-credit lifecycle envelope 复用 E3 snapshot、E4
+settlement binding 与 E5 plasticity owner，只让 settlement 已精确匹配的 carrier subset
+携带 structural serial、staged tick、`cognition_ordinal` 与 owner identity 到下一 activation；
+时间、row、ordinal 或 owner 校验失败即 fail-closed。该组件不拥有 natural evaluation
+context、Goal、value 或 selection 语义。
+
 ### 7.4 Local eligibility 与 delayed association
 
 短期 local eligibility 只能由实际发生的有界 node output 或 edge transmission 写入，并受 graph flag 与 gate 控制。其正负号是计算方向，不是事件效价。

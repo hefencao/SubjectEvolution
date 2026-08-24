@@ -12,6 +12,11 @@ from dataclasses import dataclass
 
 import numpy as np
 
+from .config import (
+    SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_DISABLED_SCHEMA,
+    SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_SCHEMA,
+)
+
 SUBJECT_VM_EMISSION_CREDIT_SCHEMA = "se-subject-vm-emission-credit-carrier-v2"
 
 # The carrier arrays are either already row-selected (``positional``) or are
@@ -93,6 +98,165 @@ class SubjectVMEmissionCreditSnapshotBatch:
             int(self.cognition_ordinals[index]),
             int(self.rows[index]),
         )
+
+    def snapshot_state(self) -> dict[str, object]:
+        """Return an immutable structural snapshot for lifecycle checkpoints."""
+
+        normalized = self.normalized()
+        return {
+            "schema": normalized.schema,
+            "row_convention": normalized.row_convention,
+            "tick": int(normalized.tick),
+            "rows": normalized.rows.copy(),
+            "cognition_ordinals": normalized.cognition_ordinals.copy(),
+            "net_node_eligibility": normalized.net_node_eligibility.copy(),
+            "net_node_eligibility_fast": normalized.net_node_eligibility_fast.copy(),
+            "net_edge_eligibility_gate": normalized.net_edge_eligibility_gate.copy(),
+            "structural_token_ports": normalized.structural_token_ports.copy(),
+        }
+
+    @classmethod
+    def from_snapshot(
+        cls, payload: dict[str, object]
+    ) -> "SubjectVMEmissionCreditSnapshotBatch":
+        if not isinstance(payload, dict):
+            raise ValueError("emission credit snapshot checkpoint must be an object")
+        return cls(
+            schema=str(payload.get("schema", "")),
+            row_convention=str(payload.get("row_convention", "")),
+            tick=int(payload.get("tick", -1)),
+            rows=np.asarray(payload.get("rows"), dtype=np.int32),
+            cognition_ordinals=np.asarray(
+                payload.get("cognition_ordinals"), dtype=np.int32
+            ),
+            net_node_eligibility=np.asarray(
+                payload.get("net_node_eligibility"), dtype=np.float32
+            ),
+            net_node_eligibility_fast=np.asarray(
+                payload.get("net_node_eligibility_fast"), dtype=np.float32
+            ),
+            net_edge_eligibility_gate=np.asarray(
+                payload.get("net_edge_eligibility_gate"), dtype=np.float32
+            ),
+            structural_token_ports=np.asarray(
+                payload.get("structural_token_ports"), dtype=np.int16
+            ),
+        ).normalized()
+
+
+@dataclass(frozen=True)
+class SubjectVMEmissionCreditCarrierBatch:
+    """Bounded E6 lifecycle envelope for an explicitly matched subset.
+
+    The underlying snapshot remains activation-aligned so the existing E5
+    execution ABI does not need a dense-row guess.  ``matched_indices`` is the
+    only support mask: rows outside it are structurally present but cannot
+    reach E5 plasticity.  Source event and owner identities are sidecars only.
+    """
+
+    schema: str
+    serial: int
+    staged_tick: int
+    snapshots: SubjectVMEmissionCreditSnapshotBatch
+    matched_indices: np.ndarray
+    source_event_ids: np.ndarray
+    owner_entity_ids: np.ndarray
+    owner_subject_ids: np.ndarray
+
+    @property
+    def matched_size(self) -> int:
+        return int(np.asarray(self.matched_indices).size)
+
+    def normalized(self) -> "SubjectVMEmissionCreditCarrierBatch":
+        snapshots = self.snapshots.normalized()
+        indices = np.asarray(self.matched_indices, dtype=np.int32)
+        source_event_ids = np.asarray(self.source_event_ids, dtype=np.uint64)
+        owner_entity_ids = np.asarray(self.owner_entity_ids, dtype=np.uint64)
+        owner_subject_ids = np.asarray(self.owner_subject_ids, dtype=np.uint64)
+        if self.schema != SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_SCHEMA:
+            raise ValueError("unsupported emission credit lifecycle schema")
+        if int(self.serial) <= 0:
+            raise ValueError("emission credit lifecycle serial must be positive")
+        if int(self.staged_tick) < int(snapshots.tick):
+            raise ValueError("emission credit lifecycle staged tick precedes snapshot")
+        if (
+            indices.ndim != 1
+            or indices.size == 0
+            or np.unique(indices).size != indices.size
+            or np.any(indices < 0)
+            or np.any(indices >= snapshots.size)
+        ):
+            raise ValueError("emission credit lifecycle matched indices are invalid")
+        if (
+            source_event_ids.shape != (indices.size,)
+            or np.any(source_event_ids == 0)
+            or np.unique(source_event_ids).size != source_event_ids.size
+        ):
+            raise ValueError("emission credit lifecycle source events are invalid")
+        if (
+            owner_entity_ids.shape != (snapshots.size,)
+            or owner_subject_ids.shape != (snapshots.size,)
+            or np.any(owner_entity_ids == 0)
+            or np.any(owner_subject_ids == 0)
+        ):
+            raise ValueError("emission credit lifecycle owner identities are invalid")
+        return SubjectVMEmissionCreditCarrierBatch(
+            schema=self.schema,
+            serial=int(self.serial),
+            staged_tick=int(self.staged_tick),
+            snapshots=snapshots,
+            matched_indices=indices.copy(),
+            source_event_ids=source_event_ids.copy(),
+            owner_entity_ids=owner_entity_ids.copy(),
+            owner_subject_ids=owner_subject_ids.copy(),
+        )
+
+    def support_mask(self) -> np.ndarray:
+        normalized = self.normalized()
+        mask = np.zeros(normalized.snapshots.size, dtype=np.float32)
+        mask[normalized.matched_indices] = np.float32(1.0)
+        return mask
+
+    def snapshot_state(self) -> dict[str, object]:
+        normalized = self.normalized()
+        return {
+            "schema": normalized.schema,
+            "serial": int(normalized.serial),
+            "staged_tick": int(normalized.staged_tick),
+            "snapshots": normalized.snapshots.snapshot_state(),
+            "matched_indices": normalized.matched_indices.copy(),
+            "source_event_ids": normalized.source_event_ids.copy(),
+            "owner_entity_ids": normalized.owner_entity_ids.copy(),
+            "owner_subject_ids": normalized.owner_subject_ids.copy(),
+        }
+
+    @classmethod
+    def from_snapshot(
+        cls, payload: dict[str, object]
+    ) -> "SubjectVMEmissionCreditCarrierBatch":
+        if not isinstance(payload, dict):
+            raise ValueError("emission credit lifecycle checkpoint must be an object")
+        snapshots = payload.get("snapshots")
+        if not isinstance(snapshots, dict):
+            raise ValueError("emission credit lifecycle snapshot is missing snapshots")
+        return cls(
+            schema=str(payload.get("schema", "")),
+            serial=int(payload.get("serial", 0)),
+            staged_tick=int(payload.get("staged_tick", -1)),
+            snapshots=SubjectVMEmissionCreditSnapshotBatch.from_snapshot(snapshots),
+            matched_indices=np.asarray(
+                payload.get("matched_indices"), dtype=np.int32
+            ),
+            source_event_ids=np.asarray(
+                payload.get("source_event_ids"), dtype=np.uint64
+            ),
+            owner_entity_ids=np.asarray(
+                payload.get("owner_entity_ids"), dtype=np.uint64
+            ),
+            owner_subject_ids=np.asarray(
+                payload.get("owner_subject_ids"), dtype=np.uint64
+            ),
+        ).normalized()
 
 
 def build_emission_credit_snapshot(
@@ -200,9 +364,12 @@ def apply_emission_credit(
 
 __all__ = [
     "SUBJECT_VM_EMISSION_CREDIT_SCHEMA",
+    "SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_DISABLED_SCHEMA",
+    "SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_SCHEMA",
     "SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_POSITIONAL",
     "SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_INDEXED",
     "SubjectVMEmissionCreditSnapshotBatch",
+    "SubjectVMEmissionCreditCarrierBatch",
     "apply_emission_credit",
     "build_emission_credit_snapshot",
 ]

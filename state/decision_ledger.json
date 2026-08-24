@@ -2443,6 +2443,17 @@
       ],
       "source_doc": "docs/迭代/v0.260_E6发射信用carrier逐匹配staging生命周期source-first审查.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E6-CARRIER-LIFETIME-IMPLEMENTATION",
+      "status": "P1_COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "decision": "接受 v0.261 E6 per-match lifecycle 作为 default-off shared-runtime 中性组件：复用既有 E3 snapshot、E4 exact settlement binding 与 E5 feedback-plasticity owners，只保存 settlement 已精确匹配的 candidate subset，并以 source event ID、positive serial、staged tick、cognition ordinal、row 与 owner entity/subject identity 做 structural lifecycle join。stage 失败或 pending overflow 不 apply/不覆盖；下一 activation 必须严格为 staged_tick+1 且所有 row/ordinal/owner identity 一致，same-tick、过期、future/out-of-order、row drift、death/remap、非法 serial 与 v23 restore pending 缺失均 fail-closed 并计入 runtime-owned accounting。66 项 focused、compileall、41 项治理/version/documentation 与 impact-required bounded FULL（276 core files、60/60 batches、source fingerprint e7d433f2b86c28cd4df5807e5d66c8d5ccd9ab714fa73291d30685146d04f022）通过后，该组件仅关闭 B-owner/E-identifiability 的 carrier lifetime 子问题；不得解释为 natural E6 consumption、emission learning、Goal/value、candidate comparison/selection、parameterized world intent 或催化筛选资格，v0.220 的 missing_context=60/matched=0 与所有自然报告 HOLD 边界保持不变。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-CARRIER-STAGING-LIFETIME-AUDIT",
+        "EVID-SUBJECT-NN-E6-CARRIER-LIFETIME-IMPLEMENTATION"
+      ],
+      "source_doc": "docs/迭代/v0.261_E6发射信用per-match生命周期实现.md",
+      "next_experiment_ids": []
     }
   ]
 }

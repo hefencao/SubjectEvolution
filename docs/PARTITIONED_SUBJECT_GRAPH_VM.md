@@ -320,6 +320,7 @@ VM 自身不得把 assessment、source-count、result label 或 observer utility
 - 有界 activation routing 与 action-potential output；
 - continuous token 与 objective-event trace；
 - local eligibility carrier；
+- default-off E6 per-match emission-credit lifecycle envelope：复用 E3 snapshot、E4 settlement binding 与 E5 plasticity owner，matched subset 以 structural sidecar 保留 serial/staged tick/ordinal/owner identity，下一 activation 的时间、row 与 owner 校验失败则 fail-closed；不提供 natural evaluation context、Goal/value 或 selection；
 - delayed candidate association；
 - 有界 modulation proposal；
 - shadow transaction；
