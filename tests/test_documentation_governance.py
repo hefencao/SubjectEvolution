@@ -243,6 +243,8 @@ def test_active_alignment_owners_are_iteration_neutral() -> None:
         re.compile(r"\b\d+/\d+\b"),
         re.compile(r"\b[0-9a-f]{16,}\b"),
         re.compile(r"(?m)^#{2,4}\s+(?:SG-\d+|ATTR-[A-Z0-9]|PRED-[A-Z0-9]|Post-)"),
+        # Current experiment/component labels are not durable alignment language.
+        re.compile(r"(?i)\b(?:E6|ObjectiveItem|PRED-OA0|SUBJECT-NN)\b"),
     )
     offenders = {}
     for relative in sorted(paths):

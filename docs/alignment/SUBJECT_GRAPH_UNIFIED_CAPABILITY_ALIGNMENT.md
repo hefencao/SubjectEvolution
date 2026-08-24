@@ -69,7 +69,7 @@ ordinary action consequence
 2. **Learning**：主体能在 ordinary consequence 下形成可重复、身份可识别且可由 cut 隔离的 lifetime learning；
 3. **Selection**：该学习结构在普通跨代 lifecycle consequence 下获得可重复的 heredity/fitness 差异，而不是由筛选器、固定比例、单一资源库存或人工 reward 制造。
 
-controlled fixture、recording-only observer、carrier staging/consumption、普通 feedback 更新或单一候选成功，都只能关闭相应的局部 owner/exposure/identifiability 问题。它们不能相互替代，也不能直接授权 catalytic screening。
+受控组件、recording-only observer、局部 transport/lifecycle 接缝、普通 feedback 更新或单次行为成功，都只能关闭各自明确覆盖的局部 owner/exposure/identifiability 问题；它们不能相互替代，也不能直接授权催化筛选。
 
 ## 6. Observer、probe 与受控组件
 
@@ -95,5 +95,5 @@ observer/oracle/select 可以用于验证主体之后的链路，或用于受控
 - designer reward、固定 value/Goal/Desire coordinate、semantic completion 或 stop channel；
 - selector、winner、A7、causal binder 或 current-field 代替主体选择要学习的 locus；
 - 用不断增加的 audit、seed、horizon、density、resource、threshold 或 response window 救既有 negative；
-- 用 natural target/address exposure、受控 E6 transport、ordinary feedback 更新或 observer trajectory 代替真实 entity-local solving、lifetime learning 或跨代 selection；
+- 用局部 target/address 暴露、受控 transport、ordinary feedback 更新或 observer trajectory 代替真实 entity-local solving、lifetime learning 或跨代 selection；
 - 在 exposure、learning、selection 三道门独立关闭前启动催化筛选。

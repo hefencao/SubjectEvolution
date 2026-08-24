@@ -42,7 +42,7 @@ prediction failure evidence 应保留 predicted、realized、error、commitment 
 
 ## 5. 与主体能力的边界
 
-Prediction transport、settlement join、candidate context、ObjectiveItem provenance 和 controlled evaluation context 都是可复用的 substrate 级问题。即使这些接缝全部可审计，也不能推出：
+Prediction transport、settlement join、candidate context、item provenance 和 controlled evaluation context 都是可复用的 substrate 级问题。即使这些接缝全部可审计，也不能推出：
 
 - 主体生成了正确 query、target 或 Action；
 - 主体比较了多个 candidate；

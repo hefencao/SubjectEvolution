@@ -47,11 +47,11 @@ Goal-driven experiment 必须让 early cue/constraint 在关键行动前不再�
 
 Desire 保持为待验证的跨任务偏好假设，不是当前实现目标。不得新增 dedicated Desire owner、semantic port、memory 或 qualification panel 来替代 Goal/solving 的证据。只有在 Goal-driven competence 已成立且出现无法由 task/Goal state 解释的稳定跨任务 preference residual 时，才重新审查。
 
-## 7. 当前阶段硬边界
+## 7. 长期硬边界
 
 - 不新增 semantic Goal/stop/controller/Q/planner/value owner；
 - 不将 request、silence、ordinal、slot、target、Action、residual sign 或 carrier support 预先赋予 Goal/priority/usefulness；
-- 不把 manual teacher、objective assessor、recording-only observer 或 controlled world context 当作主体 Goal；
-- 不把自然 producer 缺口、受控 E6 consumption、普通 feedback update 或单轮 candidate success 外推为 Goal persistence、lifetime learning 或催化筛选。
+- 不把 external teacher/assessor、recording-only observer 或 controlled world context 当作主体 Goal；
+- 不把局部 producer/exposure 缺口、受控 transport、普通 feedback update 或单次 candidate success 外推为 Goal persistence、lifetime learning 或催化筛选。
 
 具体当前状态、未解决问题、迭代设计和冻结结果分别回到各自 owner；本文不随每次迭代追加章节。

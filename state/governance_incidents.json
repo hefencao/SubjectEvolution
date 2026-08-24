@@ -140,14 +140,14 @@
     },
     {
       "id": "ERR-ALIGNMENT-ITERATION-DIARY",
-      "occurrences_at_least": 2,
+      "occurrences_at_least": 3,
       "automation": {
         "status": "IMPLEMENTED",
         "check_ids": [],
         "commands": [
           "PYTHONPATH=src python -m pytest -q tests/test_documentation_governance.py"
         ],
-        "note": "documentation-governance regression rejects versioned headings, concrete seed/panel/target identities, hashes and result-ratio diary content in active alignment owners"
+        "note": "documentation-governance regression rejects versioned headings, concrete seed/panel/target identities, hashes, result-ratio diary content and current experiment/component labels in active alignment owners; the third recurrence exposed that component labels needed an explicit guard"
       },
       "error_class": "iteration-local-diary-in-long-term-alignment"
     }

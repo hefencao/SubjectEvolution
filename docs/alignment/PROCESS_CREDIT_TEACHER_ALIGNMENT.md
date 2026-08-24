@@ -38,15 +38,15 @@ scorer、答案、正确 target/query/Action、Goal label 和 selector 不能进
 
 同一次 activation 不能直接产生 prediction，再以同一状态自评“正确”并立即强化自己；优先要求 later realized fact、独立 constraint path、alternate branch、历史 evidence 或其它 entity 的时间/路径分离。
 
-## 5. 当前可复用 substrate 的解释
+## 5. 可复用 substrate 的解释
 
 ThoughtEvent arena、ordered cognition identity、prediction settlement、ordinary feedback/plasticity 和 bounded process-credit carrier 可以共同提供结构性 transport substrate。它们各自的实现/资格状态以 registries 和 results 为准；本文只规定：
 
 - identity、row、serial、tick、owner 和 provenance 必须 exact；
 - stale、same-tick、future、remapped、ambiguous 或缺失 evidence 必须 fail closed；
-- carrier staging/consumption 是生命周期合同，不是 semantic consumer；
+- carrier lifecycle staging/consumption 是生命周期合同，不是 semantic consumer；
 - ordinary feedback update 不能单独命名为 process-credit learning；
-- controlled context 或 supplied scorer 不能外推为 natural assessor、Goal usefulness 或 entity solving。
+- controlled context 或 supplied scorer 不能外推为 autonomous assessor、Goal usefulness 或 entity solving。
 
 ## 6. 可接受的 process-credit 资格
 
@@ -62,7 +62,7 @@ ThoughtEvent arena、ordered cognition identity、prediction settlement、ordina
 
 ## 7. 与催化筛选的边界
 
-催化筛选需要 ordinary-consequence cross-generation selection。process credit 的存在、controlled E6 exposure、natural producer observation、carrier matched/staged/consumed 或普通 feedback 更新，都不能替代：
+催化筛选需要 ordinary-consequence cross-generation selection。process credit 的存在、controlled exposure、observer-side producer recording、transport/lifecycle accounting 或普通 feedback 更新，都不能替代：
 
 - 普通随机探索形成联合可审计 exposure；
 - 主体 lifetime learning 的 causal cut 证据；

@@ -46,13 +46,13 @@ prediction error、feasibility residual 和 world settlement 都是 ordinary evi
 3. candidate/result/recall provenance 能说明哪一个 cognition step 获得了证据；
 4. 学习变化和行为变化由主体路径产生，而不是由 selector、答案注入或 observer 回流产生。
 
-单轮 carrier consumption、controlled target/argument fixture、recording-only trajectory 或 objective assessor transport 都不能替代上述资格。
+单轮 transport/lifecycle 结果、受控输入 fixture、recording-only trajectory 或 assessor transport 都不能替代上述资格。
 
 ## 6. 长期推进边界
 
 先闭合通用 owner 的 producer、consumer、时序、生命周期和身份可识别性，再审查真实 ordered solving trajectory；有了可核验 trajectory 后，才审查 process credit、lifetime learning，最后才审查跨代 selection。
 
-催化筛选还需要独立的 ordinary-consequence cross-generation selection 证据。E6/credit carrier 的 staging、consumption 或普通 feedback 更新，不因具有“lifetime”字段就自动成为 lifetime learning，更不成为 catalytic selection。
+催化筛选还需要独立的 ordinary-consequence cross-generation selection 证据。任何 carrier/lifecycle 的 staging、consumption 或普通 feedback 更新，不因具有“lifetime”字段就自动成为 lifetime learning，更不成为催化筛选资格。
 
 具体的 active source、状态和结果只在 manifest、registry、`docs/PROJECT_STATUS.md`、`docs/迭代/` 与 `docs/results/` 中维护；本文件不记录每轮修改。
 
@@ -61,4 +61,4 @@ prediction error、feasibility residual 和 world settlement 都是 ordinary evi
 - 不新增 semantic Goal/stop owner、planner/Q/rollout、fixed goal coordinate 或第二 memory 来掩盖主体路径缺口；
 - 不用 `request=false`、silence、no-match、residual sign 或 capacity failure 解释成 solved/failed/selected；
 - 不用 operation order、entity slot、Action id 或 target address 预设正确解；
-- 不用 observer、probe、controlled context 或 assessor 运输替代自然 producer、真实 learning 或跨代 selection。
+- 不用 observer、probe、controlled context 或 assessor 运输替代主体自身的 evidence producer、真实 learning 或跨代 selection。

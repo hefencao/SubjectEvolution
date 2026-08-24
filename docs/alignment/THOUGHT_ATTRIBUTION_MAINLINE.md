@@ -37,8 +37,8 @@ ordinary physical consequence
 
 以下现象只能关闭局部底物或可识别性问题，不能替代主问题：
 
-- controlled carrier、selected-locus 后半链或 recording-only observer；
-- 单次或重复的 staging/consumption transport；
+- 受控 carrier、外部选定的后半链或 recording-only observer；
+- 局部 transport/lifecycle accounting；
 - 固定 value fixture、普通 feedback update 或单一物理结果；
 - 仅有执行 trace、sidecar provenance 或 component-level wiring。
 
