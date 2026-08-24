@@ -3411,6 +3411,40 @@
       ],
       "result": "Focused addressed/lifecycle/ordered/composite/ObjectiveItem/legacy regressions pass (56 tests), compileall and governance check pass; impact-required shared-runtime core FULL passes 57/57 batches (269 core files, 3 shards, 6 files/process, 90s batch deadline; source_tree_sha256=2bb7142b671fcf65e6fc42b049d572816794e4cdb71347620074d2d04d9401f6). Natural X/Y, OA0 live rerun and lightweight report remain HOLD.",
       "claim_boundary": "Default-off shared-runtime lifecycle/consumer implementation only; no Goal persistence or completion, residual-as-value/reward, candidate comparison/ranking/priority, relation inference, generic operator, natural X/Y solving, failure recovery, solver/planning/value/Q, trajectory compression, selection, generalization or topology claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-OBJECTIVE-ITEM-TARGET-BINDING-AUDIT",
+      "experiment_id": null,
+      "class": "CONTRACT_AUDIT",
+      "status": "P0_GAP_CONFIRMED",
+      "summary": "v0.250 source-first review shows that ObjectiveItem target entity/subject identities exist only in structural sidecars while neural_objective_item_values() exposes present/feasible/residual/age without a target binding. With two live entity slots, swapping the item target from A to B leaves entity, item and complete graph inputs identical; the sidecar is the only distinguisher.",
+      "artifacts": [
+        "src/se/subject_vm/entity_relation_working_set.py",
+        "src/se/subject_vm/ports.py",
+        "src/se/runtime/subject_vm_activation.py",
+        "tests/test_subject_vm_objective_item_progression.py",
+        "docs/迭代/v0.250_实体ObjectiveItem目标槽绑定治理.md",
+        "docs/SCIENTIFIC_ISSUES.md"
+      ],
+      "result": "A/B/C/D/E review selects a reusable target-slot exposure seam in the existing working-set owner; no natural experiment or report was resumed.",
+      "claim_boundary": "Architecture/input-identifiability gap only; no Goal, value, priority, selector, comparison, solver, natural X/Y, failure recovery or trajectory-compression claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-OBJECTIVE-ITEM-TARGET-BINDING-IMPLEMENTATION",
+      "experiment_id": null,
+      "class": "IMPLEMENTATION_TEST",
+      "status": "SUPPORTED_DEFAULT_OFF_FULL_VALIDATED",
+      "summary": "The default-off objective-item-address input schema appends a current entity-slot one-hot per retained ObjectiveItem. Unique (entity_id, subject_id) matches distinguish A/B target permutations; stable identities and semantic fields remain sidecars, while unbound or unavailable targets remain all-zero. Focused invalid-target, legacy/composite/checkpoint/clone regressions, compileall and governance validation pass; shared-runtime core bounded FULL completes 58/58 batches across 269 core files with complete=true and passed=true.",
+      "artifacts": [
+        "src/se/subject_vm/config.py",
+        "src/se/subject_vm/ports.py",
+        "src/se/subject_vm/entity_relation_working_set.py",
+        "src/se/subject_vm/__init__.py",
+        "tests/test_subject_vm_objective_item_progression.py",
+        "docs/迭代/v0.250_实体ObjectiveItem目标槽绑定治理.md"
+      ],
+      "result": "Focused ObjectiveItem progression/schema regression, invalid-target fail-closed cases, legacy/composite/checkpoint/clone equivalence, compileall and governance check pass. Shared-runtime core FULL completes 58/58 batches across 269 core files with source_tree_sha256=40cbe71fe40b1c554e523916ef8f66f7f336900c569e28db336f919f0fec5f36. No natural X/Y, OA0 live rerun or lightweight report was resumed; legacy schemas remain unchanged.",
+      "claim_boundary": "Default-off neutral input exposure component only; no Goal persistence/completion, residual relevance/value, candidate comparison/priority, relation inference, generic operator, natural X/Y solving, solver/planning/Q, trajectory compression, selection, generalization or topology claim."
     }
   ]
 }

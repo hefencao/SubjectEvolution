@@ -153,6 +153,15 @@ segments 的拼接和宽度合同，不新增 memory、selector、comparison 或
 identity、Action、target、arguments、parent、ordinal 与 provenance 仍留在 structural
 sidecar，旧 single-segment schema 的宽度和字节语义保持不变。
 
+v0.250 又识别出 ObjectiveItem target sidecar 与中性 item fact 之间的输入可识别性
+接缝：若 A/B 两个 entity slot 同时存在而 item 只暴露 residual，交换 item target
+不会改变 graph input。default-off `objective-entity-relation-objective-item-address-input-ports-v1`
+在既有 ObjectiveItem segment 后追加 entity-slot one-hot binding；它只编码当前 view
+中唯一 `(entity_id, subject_id)` 对应的 slot，unbound/stale/dead/remapped/ambiguous
+保持全零。stable identity、Action、parent、ordinal 与 provenance 仍是 sidecar，旧
+schema、checkpoint、disabled path 与 emission-order 语义不变；该 route 不是 Goal、
+comparison、priority 或 generic operator。
+
 对于 prediction/context，长期方向不是把 raw Objective-Fact 历史窗口直接堆入 prediction head，而是让 current fact、strict-prior ThoughtEvent recall、retained graph state 与可寻址关系状态在**同一 tick 的因果前置阶段**汇入统一图。current fact 若用于 recall query，必须先于本 tick 新 ThoughtEvent/Action/world result；不得通过等待下一 tick 的新 token 才让本 tick observation 的 recall 参与 prediction。该合同只规定时序与 owner 边界，具体 addressing 能力是否已实现由 `PARTITIONED_SUBJECT_GRAPH_VM.md` 和活动迭代文档说明。
 
 Objective-Fact 可以包含 source/target/entity-addressed 的客观 interaction facts，但不得因此预设 friend/enemy/trust 或固定价值。raw physical fact 继续作为审计权威；进入 graph/prediction 的数值尺度转换应由中立、coordinate-local、单调/有界的 fact adapter 负责，不得在 adapter 内混合坐标形成 utility。

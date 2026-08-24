@@ -2335,6 +2335,17 @@
       ],
       "source_doc": "docs/迭代/v0.249_地址化认知操作跨tick生命周期治理.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-OBJECTIVE-ITEM-TARGET-BINDING",
+      "status": "P0_COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "decision": "v0.250 source-first 复查确认 ObjectiveItem target entity/subject 只存在 structural sidecar 时，A/B target permutation 不改变旧 entity/item/full graph input，主体无法区分 residual 属于哪个实体。准入在既有 working-set owner 内新增 default-off target-address input schema，每个 item 追加当前 entity capacity 的 one-hot slot binding；仅在唯一 `(entity_id, subject_id)` 匹配时置位，unbound/stale/dead/remapped/ambiguous 全零。stable identity、Action、parent、ordinal、arguments、provenance、emission order 与生命周期保持 sidecar/旧 owner 语义；不得新增 Goal、priority、selector、comparison、second memory、semantic stop 或 ASK/CONTEST/TRANSFER/REPRODUCE operator。focused invalid-target、legacy/composite/checkpoint/clone 回归、compileall、governance 与 shared-runtime core FULL（269 files、58/58 batches，complete=true、passed=true，source fingerprint=40cbe71fe40b1c554e523916ef8f66f7f336900c569e28db336f919f0fec5f36）完成，问题按中性输入可识别性组件关闭；自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-TARGET-BINDING-AUDIT",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-TARGET-BINDING-IMPLEMENTATION"
+      ],
+      "source_doc": "docs/迭代/v0.250_实体ObjectiveItem目标槽绑定治理.md",
+      "next_experiment_ids": []
     }
   ]
 }

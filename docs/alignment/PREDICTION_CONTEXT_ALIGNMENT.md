@@ -285,3 +285,12 @@ subject remap、relation 清除/驱逐、row drift 或 view 缺失不再被当�
 保持 `address_invalid` 并产生零 recall。该复核复用既有 owner，不把 identity 转成 neural
 float，不新增 prediction memory、selector、Goal 或 semantic stop；legacy request/schema
 保持兼容，OA0 live rerun、自然 X/Y 与轻量报告继续 HOLD。
+
+v0.250 的 source-first 复查又发现，ObjectiveItem target sidecar 与 neutral residual
+segment 之间缺少 graph-visible binding：同一 row 的 entity A/B 置换可产生完全相同的
+输入。default-off target-address input 只追加当前 working-set entity slot one-hot，
+以 `(entity_id, subject_id)` 的唯一匹配为条件；stable identity、Action、parent、ordinal
+与 provenance 仍留在 sidecar，stale/dead/remap/ambiguous 全零。该机制只补 context
+identifiability，不提供 prediction comparison、Goal relevance、selector 或 operator。
+focused、治理检查与 shared-runtime core FULL 已通过；自然 X/Y、OA0 live rerun 与轻量
+报告仍 HOLD。

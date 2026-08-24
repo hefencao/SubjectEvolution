@@ -570,7 +570,10 @@ class SubjectVMEntityRelationWorkingSetView:
         return result
 
     def neural_objective_item_values(
-        self, *, include_world_feedback: bool = False
+        self,
+        *,
+        include_world_feedback: bool = False,
+        include_target_addresses: bool = False,
     ) -> np.ndarray:
         """Return bounded neutral ObjectiveItem features in emission order.
 
@@ -578,13 +581,20 @@ class SubjectVMEntityRelationWorkingSetView:
         structural sidecars.  The graph receives only the four neutral facts
         ``present``, ``feasible``, signed residual and age.  The optional
         world-feedback extension adds only exact feedback presence, success and
-        age; it does not expose event identity, failure labels or a score.
+        age; it does not expose event identity, failure labels or a score.  The
+        optional target-address extension adds one-hot working-set entity-slot
+        bindings per item.  It exposes only a structural slot position, never a
+        stable identity or semantic role; unbound/invalid targets remain zero.
         Empty capacity is represented by exact zero padding; no item is
         selected or compared.
         """
 
         cache_name = (
-            "_neural_objective_item_feedback_cache"
+            "_neural_objective_item_target_feedback_cache"
+            if include_world_feedback and include_target_addresses
+            else "_neural_objective_item_target_cache"
+            if include_target_addresses
+            else "_neural_objective_item_feedback_cache"
             if include_world_feedback
             else "_neural_objective_item_cache"
         )
@@ -597,7 +607,7 @@ class SubjectVMEntityRelationWorkingSetView:
             int(SUBJECT_VM_OBJECTIVE_ITEM_FEEDBACK_FEATURE_WIDTH)
             if include_world_feedback
             else 0
-        )
+        ) + (int(view.entity_capacity) if include_target_addresses else 0)
         features = np.zeros(
             (view.row_count, capacity, feature_width),
             dtype=np.float32,
@@ -656,6 +666,36 @@ class SubjectVMEntityRelationWorkingSetView:
                     & view.objective_item_feedback_success[batch_index, slots]
                 ).astype(np.float32)
                 features[batch_index, :active_count, start + 2] = feedback_age_fraction
+            if include_target_addresses:
+                target_start = int(SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH) + (
+                    int(SUBJECT_VM_OBJECTIVE_ITEM_FEEDBACK_FEATURE_WIDTH)
+                    if include_world_feedback
+                    else 0
+                )
+                target_ids = view.objective_item_target_entity_ids[
+                    batch_index, slots
+                ]
+                target_subjects = view.objective_item_target_subject_ids[
+                    batch_index, slots
+                ]
+                entity_ids = view.entity_ids[batch_index]
+                entity_subjects = view.subject_ids[batch_index]
+                for item_index, (target_id, target_subject) in enumerate(
+                    zip(target_ids.tolist(), target_subjects.tolist(), strict=True)
+                ):
+                    if int(target_id) == 0 or int(target_subject) == 0:
+                        continue
+                    matches = np.flatnonzero(
+                        (entity_ids == np.uint64(target_id))
+                        & (entity_subjects == np.uint64(target_subject))
+                        & (entity_ids != 0)
+                    )
+                    if matches.size == 1:
+                        features[
+                            batch_index,
+                            item_index,
+                            target_start + int(matches[0]),
+                        ] = 1.0
         result = features.reshape(view.row_count, -1)
         if np.any(~np.isfinite(result)):
             raise ValueError("working-set objective-item neural features must be finite")

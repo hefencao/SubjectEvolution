@@ -3001,6 +3001,67 @@
         }
       ],
       "note": "v0.249 source-first治理已在既有 activate/working-set/Shared Recall 边界补齐 carried structural address 的当前 view 复核。invalid/stale/dead/remapped/evicted/no-view 一律 address_invalid/零选择；旧 ABI 与 legacy 路径保持兼容。该问题按 P0 组件治理关闭，不授权 Goal、priority、selector、comparison、第二 memory 或 X/Y 专用 operator；自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD。"
+    },
+    {
+      "issue_id": "ISSUE-SUBJECT-NN-OBJECTIVE-ITEM-TARGET-BINDING",
+      "status": "RESOLVED_BOUNDED_COMPONENT",
+      "question": "Can an ObjectiveItem target sidecar become an identifiable neutral entity-slot binding without changing old schemas or adding target-selection semantics?",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBNNITEMADDR-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "RESOLVED_TARGET_SLOT_EXPOSURE",
+          "statement": "The target-bound residual exists in the ObjectiveItem owner sidecar but is absent from graph-visible input; a bounded target-slot exposure is required before composition can be evaluated.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-TARGET-BINDING-AUDIT",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-TARGET-BINDING-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMADDR-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "RESOLVED_REUSE_EXISTING_WORKING_SET_OWNER",
+          "statement": "No new memory or target owner is needed: the existing working-set view already provides the exact entity/subject-to-slot join and ObjectiveItem lifecycle.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-TARGET-BINDING-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMADDR-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NOT_TESTED_NEUTRAL_SLOT_ONLY",
+          "statement": "A slot one-hot exposes structural correspondence only; it does not test residual relevance, Goal value, reward or completion.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-TARGET-BINDING-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMADDR-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_COMPONENT_ONLY",
+          "statement": "The route changes neither emission order nor policy/world selection and does not add comparison, priority or semantic stop.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-TARGET-BINDING-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMADDR-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "RESOLVED_FAIL_CLOSED_MATCH",
+          "statement": "Only a unique current (entity_id, subject_id) match may set a slot; unbound, stale, dead, remapped or ambiguous targets remain all-zero rather than being guessed.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-TARGET-BINDING-AUDIT",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-TARGET-BINDING-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        }
+      ],
+      "note": "v0.250 source-first 置换复现确认旧 ObjectiveItem schema 对 target A/B 不可识别；default-off target-address schema 只追加当前 entity slot one-hot，stable identity/subject/Action/parent/ordinal/provenance 继续留 sidecar。focused invalid-target、legacy/composite/checkpoint/clone 回归、compileall、governance 与 shared-runtime core FULL（269 files、58/58 batches，complete=true、passed=true，source fingerprint=40cbe71fe40b1c554e523916ef8f66f7f336900c569e28db336f919f0fec5f36）完成，问题按中性输入可识别性组件关闭；自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD，不授权 Goal、comparison、solver、value 或专用 operator。"
     }
   ],
   "mechanism_proposals": [
@@ -3587,6 +3648,79 @@
         }
       ],
       "note": "v0.248 source-first治理已让已有 operation address 到达 Shared Recall consumer，再重新审查有限网络是否能组合中性 entity/relation evidence。default-off addressed schema 只复用既有 request/arena，旧路径保持兼容；focused、治理检查与 shared-runtime bounded FULL 已通过。自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD，既有窄能力保留为 fallback/control/对照。"
+    },
+    {
+      "id": "MECH-SUBJECT-NN-OBJECTIVE-ITEM-TARGET-BINDING",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "mechanism_kind": "route",
+      "statement": "Reuse the existing bounded ObjectiveItem and entity/relation working-set owners to expose a neutral one-hot target entity slot per item, so target-bound residual facts remain distinguishable without converting stable identities into neural values.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-TARGET-BINDING-AUDIT",
+        "EVID-SUBJECT-NN-COMPOSITE-NEUTRAL-INPUT",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION"
+      ],
+      "existing_mechanisms_inadequate_reason": "The ObjectiveItem owner already stores target entity/subject sidecars and the entity working set already exposes slot-local neutral facts, but the old item neural segment has no binding between them. A/B target permutation therefore produces identical entity, item and full graph inputs; adding a second memory, selector or semantic Goal owner would not explain this input exposure seam.",
+      "next_experiment_id": null,
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-TARGET-BINDING-IMPLEMENTATION"
+      ],
+      "question": "Can an ObjectiveItem's existing target sidecar become a fail-closed neutral entity-slot binding without changing old schemas or adding target selection semantics?",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBNNITEMADDR-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "RESOLVED_TARGET_SLOT_EXPOSURE",
+          "statement": "The target-bound residual is present in the owner sidecar but absent from graph-visible input; a bounded slot binding is required before graph composition can be evaluated.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-TARGET-BINDING-AUDIT",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-TARGET-BINDING-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMADDR-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "RESOLVED_REUSE_EXISTING_WORKING_SET_OWNER",
+          "statement": "No new memory or target owner is needed: the existing working-set view already provides the exact entity/subject-to-slot join and ObjectiveItem lifecycle.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-TARGET-BINDING-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMADDR-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NOT_TESTED_NEUTRAL_SLOT_ONLY",
+          "statement": "A slot one-hot exposes structural correspondence only; it does not test residual relevance, Goal value, reward or completion.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-TARGET-BINDING-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMADDR-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_COMPONENT_ONLY",
+          "statement": "The route changes neither emission order nor policy/world selection and does not add comparison, priority or semantic stop.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-TARGET-BINDING-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMADDR-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "RESOLVED_FAIL_CLOSED_MATCH",
+          "statement": "Only a unique current `(entity_id, subject_id)` match may set a slot; unbound, stale, dead, remapped or ambiguous targets must remain all-zero rather than being guessed.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-TARGET-BINDING-AUDIT",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-TARGET-BINDING-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        }
+      ],
+      "note": "v0.250 source-first 置换复现确认旧 ObjectiveItem schema 对 target A/B 不可识别；default-off target-address schema 只追加当前 entity slot one-hot，stable identity/subject/Action/parent/ordinal/provenance 继续留 sidecar。focused invalid-target、legacy/composite/checkpoint/clone 回归、compileall、governance 与 shared-runtime core FULL（269 files、58/58 batches，complete=true、passed=true，source fingerprint=40cbe71fe40b1c554e523916ef8f66f7f336900c569e28db336f919f0fec5f36）完成，组件状态为 supported；自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD，该机制不构成 Goal、comparison、solver、value 或专用 operator。"
     }
   ],
   "mechanism_admission_rule": {

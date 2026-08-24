@@ -9,6 +9,7 @@ from se.subject_vm import (
     SUBJECT_VM_COGNITION_OPERATION_SCHEMA,
     SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA,
     SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_FEEDBACK_INPUT_PORT_SCHEMA,
+    SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_ADDRESS_INPUT_PORT_SCHEMA,
     SUBJECT_VM_OBJECTIVE_ITEM_ARGUMENT_WIDTH,
     SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH,
     SUBJECT_VM_OBJECTIVE_ITEM_FEEDBACK_FEATURE_WIDTH,
@@ -220,6 +221,107 @@ def test_objective_item_feedback_schema_is_opt_in_and_width_is_schema_derived() 
     assert "objective-item-0-world-feedback-present" in names
     assert "objective-item-1-world-feedback-success" in names
     assert names[-1] == "objective-item-1-world-feedback-age-fraction"
+
+
+def test_objective_item_target_address_schema_exposes_neutral_slot_binding() -> None:
+    base = _r2_config()
+    activation = replace(
+        base.activation,
+        input_port_schema=SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_ADDRESS_INPUT_PORT_SCHEMA,
+        objective_item_capacity=2,
+        objective_item_reference_token_ports=(4, 5),
+    )
+    cfg = replace(base, activation=activation)
+    validate_subject_vm_config(cfg)
+    assert subject_vm_input_port_width(activation) == 42 + 2 * (4 + 3)
+    names = subject_vm_input_port_names(activation)
+    assert "objective-item-0-target-reference-slot-1" in names
+    assert names[-1] == "objective-item-1-target-reference-slot-2"
+
+    def addressed_values(target: int, target_subject: int) -> np.ndarray:
+        owner = _owner(capacity=2)
+        for entity_id, subject_id in ((201, 1201), (301, 1301)):
+            owner.record_candidate_references(
+                rows=ROWS,
+                target_entity_ids=np.asarray([entity_id], dtype=np.uint64),
+                target_subject_ids=np.asarray([subject_id], dtype=np.uint64),
+                present=np.asarray([True], dtype=bool),
+                alive=ALIVE,
+                world_entity_ids=ENTITY_IDS,
+                world_subject_ids=SUBJECT_IDS,
+                tick=1,
+            )
+        _emit(
+            owner,
+            target=target,
+            target_subject=target_subject,
+            residual=-0.2,
+        )
+        view = owner.view(ROWS, tick=1).normalized()
+        return view.neural_objective_item_values(include_target_addresses=True)
+
+    target_a = addressed_values(201, 1201).reshape(1, 2, -1)
+    target_b = addressed_values(301, 1301).reshape(1, 2, -1)
+    np.testing.assert_allclose(target_a[0, 0, :4], target_b[0, 0, :4])
+    np.testing.assert_allclose(target_a[0, 0, 4:], [0.0, 1.0, 0.0])
+    np.testing.assert_allclose(target_b[0, 0, 4:], [0.0, 0.0, 1.0])
+    np.testing.assert_allclose(target_a[0, 1], target_b[0, 1])
+
+
+def test_objective_item_target_address_invalid_identity_is_fail_closed() -> None:
+    owner = _owner(capacity=2)
+    for entity_id, subject_id in ((201, 1201), (301, 1301)):
+        owner.record_candidate_references(
+            rows=ROWS,
+            target_entity_ids=np.asarray([entity_id], dtype=np.uint64),
+            target_subject_ids=np.asarray([subject_id], dtype=np.uint64),
+            present=np.asarray([True], dtype=bool),
+            alive=ALIVE,
+            world_entity_ids=ENTITY_IDS,
+            world_subject_ids=SUBJECT_IDS,
+            tick=1,
+        )
+    _emit(owner, target=201, target_subject=1201)
+    view = owner.view(ROWS, tick=1).normalized()
+
+    def target_features(target_entity: int, target_subject: int) -> np.ndarray:
+        targets = view.objective_item_target_entity_ids.copy()
+        subjects = view.objective_item_target_subject_ids.copy()
+        targets[0, 0] = np.uint64(target_entity)
+        subjects[0, 0] = np.uint64(target_subject)
+        invalid_view = replace(
+            view,
+            objective_item_target_entity_ids=targets,
+            objective_item_target_subject_ids=subjects,
+        )
+        return invalid_view.neural_objective_item_values(
+            include_target_addresses=True
+        ).reshape(1, 2, -1)
+
+    # A live entity paired with a different subject is not a valid identity.
+    mismatch = target_features(201, 9999)
+    np.testing.assert_allclose(mismatch[0, 0, 4:], 0.0)
+
+    # An entity absent from the current view represents stale/dead target data;
+    # the sidecar is retained for diagnostics but cannot bind a neural slot.
+    stale_or_dead = target_features(9999, 9999)
+    np.testing.assert_allclose(stale_or_dead[0, 0, 4:], 0.0)
+
+    # Duplicate current slots make the address ambiguous.  No slot is chosen
+    # merely because one occurrence happens to be earlier in the row.
+    duplicate_ids = view.entity_ids.copy()
+    duplicate_subjects = view.subject_ids.copy()
+    duplicate_ids[0, 2] = duplicate_ids[0, 1]
+    duplicate_subjects[0, 2] = duplicate_subjects[0, 1]
+    ambiguous_view = replace(
+        view,
+        entity_ids=duplicate_ids,
+        subject_ids=duplicate_subjects,
+    )
+    ambiguous = ambiguous_view.neural_objective_item_values(
+        include_target_addresses=True
+    ).reshape(1, 2, -1)
+    np.testing.assert_allclose(ambiguous[0, 0, 4:], 0.0)
 
 
 def test_objective_item_eviction_is_oldest_emission_order_and_parent_is_fail_closed() -> None:

@@ -318,3 +318,11 @@ consumer 在 activation 边界复用 immutable view 重新校验 entity/subject 
 存在性；缺失、row drift 或不唯一匹配只生成 `address_invalid`，不回退 latest-prior、不
 猜测 target。该修复不增加 memory/read-head、process credit、priority、Goal 或 solver，
 只让 exposure/owner/identifiability controls 可解释；自然轨迹和轻量报告仍 HOLD。
+
+v0.250 在同一条 source-first 链上补充一个更前置的输入接缝：ObjectiveItem 的 neutral
+residual 若没有 target-slot binding，A/B target permutation 对 graph 是不可见的，不能
+判断后续 recall/operation 是否真正消费了对应实体。新增 route 只把当前 view 中唯一
+target entity 的 slot 以 one-hot 送入既有 item segment；不新增 memory/read-head、Goal、
+priority、comparison 或 deep-recall operator，失效地址保持全零。
+focused、治理检查与 shared-runtime core FULL 已通过；该结果只关闭中性输入可识别性接缝，
+不提升 Goal、solver 或自然 `X/Y→A→B` 资格。

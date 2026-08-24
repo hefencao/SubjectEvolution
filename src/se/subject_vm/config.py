@@ -41,6 +41,9 @@ SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_FEEDBACK_INPUT_PORT_SCHEMA = (
 SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CANDIDATE_RESULT_INPUT_PORT_SCHEMA = (
     "objective-entity-relation-objective-item-candidate-result-input-ports-v1"
 )
+SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_ADDRESS_INPUT_PORT_SCHEMA = (
+    "objective-entity-relation-objective-item-address-input-ports-v1"
+)
 SUBJECT_VM_OUTPUT_PORT_SCHEMA = "action-potential-output-ports-v1"
 SUBJECT_VM_TRACE_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_TRACE_SCHEMA = "continuous-internal-token-objective-event-v1"
@@ -283,6 +286,7 @@ def subject_vm_entity_relation_working_set_enabled(
             SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA,
             SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_FEEDBACK_INPUT_PORT_SCHEMA,
             SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CANDIDATE_RESULT_INPUT_PORT_SCHEMA,
+            SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_ADDRESS_INPUT_PORT_SCHEMA,
         }
     )
 
@@ -307,6 +311,7 @@ def subject_vm_objective_item_input_enabled(
         SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA,
         SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_FEEDBACK_INPUT_PORT_SCHEMA,
         SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CANDIDATE_RESULT_INPUT_PORT_SCHEMA,
+        SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_ADDRESS_INPUT_PORT_SCHEMA,
     }
 
 
@@ -321,6 +326,17 @@ def subject_vm_objective_item_feedback_input_enabled(
     )
 
 
+def subject_vm_objective_item_target_address_input_enabled(
+    cfg: SubjectVMActivationConfig,
+) -> bool:
+    """Return whether neutral ObjectiveItem-to-entity slot bindings are visible."""
+
+    return (
+        cfg.input_port_schema
+        == SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_ADDRESS_INPUT_PORT_SCHEMA
+    )
+
+
 def subject_vm_input_port_width(cfg: SubjectVMActivationConfig) -> int:
     """Return the exact graph-visible input width for one activation schema."""
 
@@ -329,6 +345,11 @@ def subject_vm_input_port_width(cfg: SubjectVMActivationConfig) -> int:
     entity_capacity = int(cfg.entity_reference_capacity)
     relation_capacity = int(cfg.relation_reference_capacity)
     relation_feature_width = 2 + 2 * entity_capacity
+    objective_item_target_address_width = (
+        entity_capacity
+        if subject_vm_objective_item_target_address_input_enabled(cfg)
+        else 0
+    )
     return (
         SUBJECT_VM_BASE_INPUT_PORT_WIDTH
         + entity_capacity * SUBJECT_VM_ENTITY_REFERENCE_FEATURE_WIDTH
@@ -347,6 +368,7 @@ def subject_vm_input_port_width(cfg: SubjectVMActivationConfig) -> int:
                     if subject_vm_objective_item_feedback_input_enabled(cfg)
                     else 0
                 )
+                + objective_item_target_address_width
             )
             if subject_vm_objective_item_input_enabled(cfg)
             else 0
@@ -2881,6 +2903,7 @@ def _validate_activation(cfg: SubjectVMActivationConfig) -> None:
         SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA,
         SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_FEEDBACK_INPUT_PORT_SCHEMA,
         SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CANDIDATE_RESULT_INPUT_PORT_SCHEMA,
+        SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_ADDRESS_INPUT_PORT_SCHEMA,
     }:
         raise ValueError(
             "active subject_vm requires input ports from an approved objective schema"
@@ -4462,6 +4485,7 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
                 SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA,
                 SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_FEEDBACK_INPUT_PORT_SCHEMA,
                 SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CANDIDATE_RESULT_INPUT_PORT_SCHEMA,
+                SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_ADDRESS_INPUT_PORT_SCHEMA,
             }
             and int(activation_section.get("entity_reference_capacity", 0)) == 0
             and int(activation_section.get("relation_reference_capacity", 0)) == 0
@@ -4734,6 +4758,7 @@ __all__ = [
     "SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA",
     "SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_FEEDBACK_INPUT_PORT_SCHEMA",
     "SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CANDIDATE_RESULT_INPUT_PORT_SCHEMA",
+    "SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_ADDRESS_INPUT_PORT_SCHEMA",
     "SUBJECT_VM_INPUT_PORT_SCHEMA",
     "SUBJECT_VM_MODULATION_DISABLED_SCHEMA",
     "SUBJECT_VM_MODULATION_FACT_WIDTH",
@@ -4827,6 +4852,7 @@ __all__ = [
     "subject_vm_candidate_result_input_enabled",
     "subject_vm_objective_item_input_enabled",
     "subject_vm_objective_item_feedback_input_enabled",
+    "subject_vm_objective_item_target_address_input_enabled",
     "subject_vm_input_port_width",
     "subject_vm_recall_input_width",
     "subject_vm_prediction_error_feedback_start",

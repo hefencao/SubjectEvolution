@@ -208,3 +208,10 @@ working-set view 中重新验证，死亡、重映射、relation 清除/驱逐�
 credit、teacher confidence、priority 或 Goal/stop 标签；process assessment 仍须绑定真正
 可核验的 cognition identity、world evidence 与时间/路径 provenance。自然 X/Y、OA0 live
 rerun 与轻量报告继续 HOLD。
+
+v0.250 的 target-slot binding 也不构成 process credit 地址：one-hot 只让 ObjectiveItem
+residual 与当前 entity slot 在输入上可区分，不能按 slot、target、ordinal 或 residual
+符号奖励某一步。stale/dead/remapped/ambiguous target 全零并保持 fail-closed；teacher
+仍须等待真实 cognition identity、objective/world evidence 与时间 provenance。
+该 default-off 输入组件的 focused、治理检查与 shared-runtime core FULL 已通过；它不改变
+process-credit owner，也不把 target-slot one-hot 解释为 teacher、reward 或 completion。

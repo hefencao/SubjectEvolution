@@ -4076,6 +4076,48 @@
       "result_summary": "Focused composite/legacy/checkpoint/clone regression passes; governance check passes; shared-runtime bounded core FULL completes 58/58 batches with complete=true and passed=true. The default-off route exposes only neutral segments and leaves natural X/Y and all reports on HOLD.",
       "development_seeds": [],
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-OBJECTIVE-ITEM-TARGET-BINDING",
+      "status": "COMPLETE_COMPONENT_SUPPORTED",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "source_doc": "docs/迭代/v0.250_实体ObjectiveItem目标槽绑定治理.md",
+      "purpose": "Govern one default-off neutral ObjectiveItem target-address input route so the existing subject graph can distinguish which current entity slot owns a retained item without adding Goal, value, comparison or a target-specific operator.",
+      "stop_conditions": [
+        "Stop if target identity, Goal, correct target/query/Action, value/reward, priority, winner or experiment answers enter graph-visible floats.",
+        "Stop if a second owner, memory, selector, comparator, semantic stop or ASK/CONTEST/TRANSFER/REPRODUCE-specific operator is introduced.",
+        "Stop if stale, dead, remapped, subject-mismatched or ambiguous target sidecars are guessed, rebound or mapped by dense-row/slot co-occurrence.",
+        "Stop if old ObjectiveItem/feedback/candidate-result/composite schemas, checkpoint/clone payloads or disabled behavior change, or if natural X/Y/OA0/report work resumes before validation completes."
+      ],
+      "support_conditions": [
+        "The new schema appends one current working-set entity-slot one-hot per retained ObjectiveItem and leaves stable identity, Action, parent, ordinal, arguments and provenance structural.",
+        "Only a unique (entity_id, subject_id) match binds a slot; unbound, stale, dead, remapped and ambiguous targets are all-zero fail-closed features.",
+        "Existing ObjectiveItem working-set owner, emission order, retention/eviction, lifecycle, checkpoint/clone and legacy routes remain unchanged."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNITEMADDR-A-EXPOSURE",
+        "HYP-SUBNNITEMADDR-B-OWNER",
+        "HYP-SUBNNITEMADDR-C-VALUE",
+        "HYP-SUBNNITEMADDR-D-SELECTION",
+        "HYP-SUBNNITEMADDR-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "default-off shared-runtime ObjectiveItem input exposure reusing SubjectVMEntityRelationWorkingSetOwner; no natural experiment",
+      "mechanism_admission": {
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-OBJECTIVE-ITEM-TARGET-BINDING-AUDIT"
+        ],
+        "existing_mechanisms_inadequate_reason": "ObjectiveItem target entity/subject identity was retained only as a structural sidecar, so permuting two live target entities left the old graph input identical and made target-bound residual ownership unidentifiable."
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-TARGET-BINDING-AUDIT",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-TARGET-BINDING-IMPLEMENTATION"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "Focused invalid-target, legacy/composite/checkpoint/clone regression, compileall and governance validation pass; shared-runtime core bounded FULL completes 58/58 batches across 269 core files with complete=true and passed=true (source_tree_sha256=40cbe71fe40b1c554e523916ef8f66f7f336900c569e28db336f919f0fec5f36). The default-off route is supported only as neutral target-slot exposure; natural X/Y, OA0 live rerun and lightweight report stay HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": []
     }
   ]
 }

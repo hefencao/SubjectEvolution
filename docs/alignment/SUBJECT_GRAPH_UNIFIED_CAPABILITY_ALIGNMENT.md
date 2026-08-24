@@ -395,3 +395,14 @@ memory、selector、priority、Goal、comparison 或 generic operator；legacy r
 schema、same-tick view immutability 与 `cognition_ordinal` 因果顺序保持不变。该治理只
 关闭跨 tick lifecycle/可识别性接缝，不提升 Goal/residual、failure recovery 或自然
 `X/Y→A→B` 资格，报告继续 HOLD。
+
+## 18. v0.250：ObjectiveItem target 与 fact 的中性 slot binding
+
+继续审查发现 ObjectiveItem 的 target identity 虽在 sidecar 保存，但旧 neural segment
+只给出 residual/fact/age；当 entity A/B 同时存在时，交换 item target 不改变 graph
+input，导致组合失败与 exposure 不可区分。新增的 default-off addressed ObjectiveItem
+input 只追加当前 entity slot 的 one-hot binding，并要求 `(entity_id, subject_id)` 唯一
+匹配；失效或歧义全零。它不把 identity 转成 float、不增加 Goal/comparison/priority/
+selector/operator，旧 schema 与自然报告 HOLD 边界保持不变。focused、治理检查与
+shared-runtime core FULL 已通过；该组件仍只提供中性输入可识别性，不提升 Goal、solver
+或自然 `X/Y→A→B` 资格。

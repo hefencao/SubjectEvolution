@@ -276,3 +276,10 @@ lifecycle 复核：target death、subject remap、relation 清除/驱逐、row d
 request/arena/view owner，不把失效解释成 Goal 完成、request stop、priority 变化或新的
 candidate solver；低成本 cognition 下 request 仍可持续，`cognition_ordinal` 仍是因果顺序。
 自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD。
+
+v0.250 进一步确认，Goal-like item 与 residual 即使已经持久化，若 target sidecar 不在
+graph-visible 输入中，A/B 置换仍无法被主体区分。新增 default-off target-slot one-hot
+只是 neutral entity binding：它不创建 Goal、completion、priority 或 winner，也不把
+target identity 变成语义值；当前 view 中失效/歧义目标全零，旧 schema 与窄 fallback
+保持等价。focused、治理检查与 shared-runtime core FULL 已通过（269 files、58/58
+batches），但该结果仍不得恢复自然 X/Y 或 OA0 报告。
