@@ -21,6 +21,7 @@
     "docs/PROJECT_STATUS.md",
     "docs/SCIENTIFIC_ISSUES.md",
     "docs/迭代/v0.246_PRED-OA0_冻结source快照复现治理.md",
+    "docs/迭代/v0.254_实体ObjectiveItem来源身份source-first治理.md",
     "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md"
   ],
   "required_machine_state": [
@@ -190,7 +191,8 @@
     "DEC-SUBJECT-NN-ADDRESSED-RECALL-LIFECYCLE",
     "DEC-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING",
     "DEC-SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT",
-    "DEC-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT"
+    "DEC-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT",
+    "DEC-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

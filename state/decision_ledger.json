@@ -2379,6 +2379,16 @@
       ],
       "source_doc": "docs/迭代/v0.253_实体ObjectiveItem关系上下文绑定治理.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY",
+      "status": "P1_SOURCE_REVIEW_ADMITTED",
+      "decision": "v0.254 source-first 审查发现 ObjectiveItem 由 `_record_objective_item_operations()` 写入既有 working-set owner，而 internal/final ThoughtEvent 由 `commit_internal_thought_events()` 与 `commit_objective_events()` 分别提交；当前没有通用 exact ObjectiveItem→ThoughtEvent/latent-operation identity。该观察暂按 P1 source-review 候选处理，因为已有 ThoughtEventArena、retained graph state、Shared Recall 与 operation provenance 可能仍足以解释重入，不得直接假定需要新 owner。先审计相同 facts/target/parent/Action/arguments/relation/residual、不同 token/event provenance 时的可观测区分度，以及 row/tick/lifecycle/checkpoint/clone/legacy 合同；若已有 owner 不能解释，再另立 generic bounded provenance carrier 机制准入。禁止 raw token 直接回灌、Goal/semantic role/priority、selector/comparator、second memory、semantic stop 或 ASK/CONTEST/TRANSFER/REPRODUCE 专用 operator。自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD，既有窄实现保留为 fallback/control/对照。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY-AUDIT"
+      ],
+      "source_doc": "docs/迭代/v0.254_实体ObjectiveItem来源身份source-first治理.md",
+      "next_experiment_ids": []
     }
   ]
 }

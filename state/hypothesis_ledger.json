@@ -2770,13 +2770,13 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-RECALL-EVIDENCE-LIFECYCLE",
-      "status": "ACTIVE_P0_GOVERNANCE",
+      "status": "RESOLVED_BOUNDED_COMPONENT",
       "question": "Can bounded multi-evidence recall preserve exact visited/excluded evidence across activations and world ticks so evidence can constrain a next operation and further recall without a second memory or X/Y-specific solver?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNRECALL-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "SUPPORTED_SINGLE_ACTIVATION_EXPOSURE_CROSS_ACTIVATION_OPEN",
+          "status": "RESOLVED_CROSS_ACTIVATION_CARRIER_EXPOSURE",
           "statement": "R4 can expose up to K distinct strict-prior token blocks in one activation, but the selected evidence set is not carried as a reusable bounded address into the next activation; current fact-to-next-operation evidence exposure is therefore incomplete.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R4-MULTI-EVIDENCE-ACTIVATION",
@@ -2788,7 +2788,7 @@
         {
           "id": "HYP-SUBNNRECALL-B-OWNER",
           "class": "B_owner_missing",
-          "status": "P0_OWNER_GAP_ADMITTED_PENDING_SOURCE_AUDIT",
+          "status": "RESOLVED_REUSE_EXISTING_REQUEST_CARRY_OWNER",
           "statement": "Request/carry rows currently retain one excluded/source event and SubjectVMRecallVisitedSet is not a runtime-owned, entity/subject-isolated lifecycle state. A bounded owner is missing; adding a second memory or semantic selector is not justified.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R4-MULTI-EVIDENCE-ACTIVATION",
@@ -2820,7 +2820,7 @@
         {
           "id": "HYP-SUBNNRECALL-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "P0_IDENTITY_TIMING_CAPACITY_CONTROLS_REQUIRED_NO_GENERATION_GATE",
+          "status": "RESOLVED_FAIL_CLOSED_LIFECYCLE_CONTROLS",
           "statement": "Without exact multi-event identity, strict-prior timing, same-tick immutability and explicit expiry/eviction/overflow/drop records, repeated recall cannot be distinguished from duplicate, future-leaking or row-rebound evidence. These are lifecycle controls, not X/Y support gates.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE",
@@ -2829,17 +2829,17 @@
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.244 P0–P2 source-first治理问题。自然 X/Y 实验与轻量报告保持 HOLD；先在现有 arena/request/carry 边界内择一 bounded default-off lifecycle owner，并冻结 strict-prior、same-tick、identity、capacity、cost 与 legacy schema-equivalence。不得新增 Goal、priority、selector、semantic stop、第二 memory 或 ASK/CONTEST/TRANSFER/REPRODUCE operator；既有窄实现保留为 fallback/control/对照。"
+      "note": "v0.245 已在既有 arena/request/carry 边界完成 bounded default-off lifecycle 组件治理：exact event-id history、strict-prior、same-tick、identity、capacity、expiry/eviction/drop、checkpoint/clone 与 cost 合同均保持 fail-closed。该 issue 只按 evidence lifecycle 可复用性组件关闭，不提升 Goal、priority、selector、第二 memory、failure recovery 或 X/Y 求解资格；自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD。"
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-COMPOSITE-NEUTRAL-INPUT",
-      "status": "ACTIVE_P0_GOVERNANCE",
+      "status": "RESOLVED_BOUNDED_COMPONENT",
       "question": "Can one bounded Subject Graph activation expose persistent neutral cognition items, candidate residual/result facts and entity/relation evidence together without adding a second memory, comparison or semantic solver?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNCOMPOSITE-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "P0_SCHEMA_EXPOSURE_GAP",
+          "status": "RESOLVED_COMPOSITE_SCHEMA_EXPOSURE",
           "statement": "The existing owner can retain each neutral segment separately, but mutually-exclusive input schemas prevent the graph from seeing item, candidate-result and entity/relation facts in one activation; a composite schema is needed to distinguish exposure from graph computation failure.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-COGNITION-ITEM-ROUTE-DECOUPLING",
@@ -2851,7 +2851,7 @@
         {
           "id": "HYP-SUBNNCOMPOSITE-B-OWNER",
           "class": "B_owner_missing",
-          "status": "NOT_TESTED_REUSE_EXISTING_OWNER",
+          "status": "RESOLVED_REUSE_EXISTING_OWNER",
           "statement": "No new owner is justified: the same bounded working-set owner already stores all three neutral segments; only the schema-gated input composition is missing.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-COGNITION-ITEM-ROUTE-DECOUPLING",
@@ -2882,7 +2882,7 @@
         {
           "id": "HYP-SUBNNCOMPOSITE-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "P0_WIDTH_ORDER_IDENTITY_CONTROLS_REQUIRED",
+          "status": "RESOLVED_FAIL_CLOSED_SCHEMA_CONTROLS",
           "statement": "Without a mechanically checked segment order/width and sidecar-only identity contract, composite input could silently drift feature positions or leak stable target semantics; old schema equivalence and stale/dead/remap/row-drift fail-closed controls are required.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-EMISSION-ADDRESS",
@@ -2891,17 +2891,17 @@
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.247 source-first治理：先补 default-off composite neutral ingress，再重新审查 Goal/residual/evidence 并存。该 issue 不授权第二 memory、GoalNetwork、priority、selector、comparison、semantic stop 或 ASK/CONTEST/TRANSFER/REPRODUCE operator；自然 X/Y 实验与轻量报告继续 HOLD，既有窄实现保留为 fallback/control/对照。"
+      "note": "v0.247 已在既有 working-set owner 内完成 default-off composite neutral ingress 组件治理，segment 顺序/宽度、sidecar identity 与旧 schema equivalence 均有验证。该 issue 只按同一 activation 的中性 exposure 可识别性组件关闭，不提升 Goal、residual relevance、comparison、selector、第二 memory 或 X/Y 求解资格；自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD。"
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER",
-      "status": "ACTIVE_P0_GOVERNANCE",
+      "status": "RESOLVED_BOUNDED_COMPONENT",
       "question": "Can an ordered graph operation's existing entity/relation structural address reach the shared ThoughtEvent recall owner without adding a semantic selector or narrow solver?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNADDRESSED-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "P0_CONSUMER_SEAM_GAP",
+          "status": "RESOLVED_ADDRESSED_CONSUMER_EXPOSURE",
           "statement": "The graph and working-set owner already emit/resolve an address, but the request adapter drops it before Shared Recall.",
           "evidence_ids": ["EVID-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER-AUDIT"],
           "next_experiment_ids": []
@@ -2909,7 +2909,7 @@
         {
           "id": "HYP-SUBNNADDRESSED-B-OWNER",
           "class": "B_owner_missing",
-          "status": "P0_REUSE_EXISTING_RECALL_OWNER",
+          "status": "RESOLVED_REUSE_EXISTING_RECALL_OWNER",
           "statement": "The existing ThoughtEvent arena already stores entity tags and relation event provenance; no new memory or selector owner is justified.",
           "evidence_ids": ["EVID-SUBJECT-NN-R4-CANDIDATE-RELATION-PROVENANCE-CARRIER"],
           "next_experiment_ids": []
@@ -2933,13 +2933,13 @@
         {
           "id": "HYP-SUBNNADDRESSED-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "P0_FAIL_CLOSED_IDENTITY_CONTROLS_REQUIRED",
+          "status": "RESOLVED_FAIL_CLOSED_IDENTITY_CONTROLS",
           "statement": "Without explicit provenance intersection and invalid-address fail-closed controls, recall could silently broaden to unrelated history.",
           "evidence_ids": ["EVID-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER-AUDIT"],
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.248 source-first治理：先让已有 operation address 到达 Shared Recall consumer，再重新审查有限网络是否能组合中性 entity/relation evidence。旧路径保持兼容；自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD，既有窄能力保留为 fallback/control/对照。"
+      "note": "v0.248–v0.249 已在既有 operation/request/ThoughtEvent arena 与 working-set view 边界完成 addressed consumer 及跨 tick lifecycle 组件治理；显式 entity/relation provenance 交集、当前 view 复核与 stale/dead/remap/eviction fail-closed 均保持旧 ABI 兼容。该 issue 只关闭 consumer exposure/identity seam，不提升 relation inference、Goal、comparison、selector、第二 memory 或 X/Y 求解资格；自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD。"
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-ADDRESSED-RECALL-LIFECYCLE",
@@ -3065,13 +3065,13 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING",
-      "status": "ACTIVE_P0_GOVERNANCE",
+      "status": "RESOLVED_BOUNDED_COMPONENT",
       "question": "Can an ObjectiveItem parent sidecar become an identifiable neutral logical retained-item slot without changing old schemas or adding ancestry-selection semantics?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNITEMANCESTRY-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "P0_PARENT_SLOT_EXPOSURE_GAP",
+          "status": "RESOLVED_PARENT_SLOT_EXPOSURE",
           "statement": "The continuation parent exists in the owner sidecar but is absent from graph-visible input; a bounded logical parent-slot exposure is required before ancestry-dependent composition can be evaluated.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING-AUDIT",
@@ -3082,7 +3082,7 @@
         {
           "id": "HYP-SUBNNITEMANCESTRY-B-OWNER",
           "class": "B_owner_missing",
-          "status": "P0_REUSE_EXISTING_WORKING_SET_OWNER",
+          "status": "RESOLVED_REUSE_EXISTING_WORKING_SET_OWNER",
           "statement": "No new memory or ancestry owner is justified: the existing working-set view already stores exact parent identity, retained item identity and lifecycle.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION",
@@ -3113,7 +3113,7 @@
         {
           "id": "HYP-SUBNNITEMANCESTRY-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "P0_FAIL_CLOSED_PARENT_MATCH_REQUIRED",
+          "status": "RESOLVED_FAIL_CLOSED_PARENT_MATCH",
           "statement": "Only a unique exact parent identity in the current retained logical view may set a slot; parentless, stale, dead, remapped, evicted, row-drifted or ambiguous parents must remain all-zero rather than being guessed.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING-AUDIT",
@@ -3122,7 +3122,7 @@
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.251 source-first parent ancestry review was limited to a reusable input-identifiability seam. The default-off ancestry route reuses the existing bounded owner and keeps stable identities, semantic fields and lifecycle sidecars out of neural floats; focused regression, compileall, governance and shared-runtime core FULL (269 files, 58/58 batches, complete=true, passed=true, source_tree_sha256=0d185938c42e075dc067146a8f7b4f17508a0ae0efb0f458b325648631cfa685) pass. Natural X/Y, OA0 live rerun and lightweight report remain HOLD."
+      "note": "v0.251 source-first parent ancestry review 已按可复用中性 input-identifiability seam 完成组件治理：default-off logical parent-slot route 复用既有 owner，stable identity、semantic fields 与 lifecycle 继续留 sidecar，focused regression、compileall、治理与 shared-runtime bounded FULL 均通过。该 issue 不提升 Goal、residual relevance、comparison、selector、第二 memory 或 X/Y 求解资格；自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD。"
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT",
@@ -3244,6 +3244,65 @@
         }
       ],
       "note": "v0.253 source-first relation-context review was limited to a reusable input-identifiability seam. The default-off route reuses the bounded entity/relation working-set owner, preserves structural event/endpoint provenance and clears item bindings on relation eviction/clear; focused regression, compileall, governance and shared-runtime bounded FULL pass. Relation slot order is structural position rather than priority. Natural X/Y, OA0 live rerun and lightweight report remain HOLD; this mechanism does not constitute relation inference, Goal, comparison, solver, value or a dedicated operator."
+    },
+    {
+      "issue_id": "ISSUE-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY",
+      "status": "ACTIVE_P1_SOURCE_REVIEW",
+      "question": "Can a retained ObjectiveItem remain generically identifiable with its source ThoughtEvent or latent operation state, without raw-token feedback, a second memory or a Goal-specific solver?",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBNNSOURCE-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "P1_SOURCE_JOIN_REVIEW_OPEN",
+          "statement": "The production route writes ObjectiveItem state from an emitted cognition operation before separate internal/final ThoughtEvent commit, while the item owner stores no source ThoughtEvent ID or latent-operation identity. Existing recall may expose the token independently, but a generic item-to-source join is not yet established.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY-AUDIT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNSOURCE-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "P1_REUSE_EXISTING_ARENA_AND_WORKING_SET_PENDING_AUDIT",
+          "statement": "ThoughtEventArena, SubjectVMRuntime and the bounded ObjectiveItem working-set owner already own the relevant state; first determine whether their existing event IDs, retained view and recall request can provide a join before admitting any new generic provenance carrier.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY-AUDIT",
+            "EVID-SUBJECT-NN-COGNITION-ITEM-PERSISTENCE"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNSOURCE-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NOT_TESTED_NEUTRAL_SOURCE_IDENTITY_ONLY",
+          "statement": "A source identity join would describe provenance only; it does not test Goal relevance, residual usefulness, reward, value or completion.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY-AUDIT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNSOURCE-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_SOURCE_REVIEW_ONLY",
+          "statement": "The source-identity audit does not add priority, comparison, selector, learning, selection or trajectory-compression pressure; graph emission order remains causal order only.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY-AUDIT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNSOURCE-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "P1_EXACT_SOURCE_JOIN_CONTROLS_REQUIRED",
+          "statement": "Two operations may carry different latent tokens or ThoughtEvent identities while presenting the same neutral ObjectiveItem facts, target, parent, Action, arguments and relation context. A source review must establish exact event/item identity, lifecycle, row and tick controls; it must not infer provenance from row, ordinal, emission sequence or residual.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY-AUDIT"
+          ],
+          "next_experiment_ids": []
+        }
+      ],
+      "note": "v0.254 仅启动 P1 source-first 治理：先审计已有 ThoughtEventArena、retained graph state、recall request 与 ObjectiveItem owner 是否足以解释 latent source 与 residual/continuation 的重入；不得直接把 raw token、Goal、semantic role、priority 或实验答案送入 neural float，不新增第二 memory、selector/comparator、semantic stop 或 ASK/CONTEST/TRANSFER/REPRODUCE 专用 operator。只有确认现有 owner 无法解释同字段不同 provenance 的可观测缺口后，才可另立 generic provenance carrier 机制准入；自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD，既有窄实现保留为 fallback/control/对照。"
     }
   ],
   "mechanism_proposals": [
@@ -4120,6 +4179,21 @@
         }
       ],
       "note": "v0.253 relation-context mechanism admission is limited to neutral input exposure and identifiability; it does not authorize relation inference, Goal, comparison, solver, value or a dedicated operator, and natural X/Y, OA0 live rerun and lightweight report remain HOLD."
+    },
+    {
+      "id": "MECH-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY",
+      "status": "HYPOTHESIS_ONLY",
+      "mechanism_kind": "route",
+      "statement": "Investigate whether one bounded, generic provenance carrier can join a retained ObjectiveItem with its source ThoughtEvent or latent operation identity through existing runtime owners, while keeping tokens, semantic labels and lifecycle fields out of neural floats.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY-AUDIT"
+      ],
+      "existing_mechanisms_inadequate_reason": "The ObjectiveItem route writes facts/target/parent/Action/arguments/relation through the working-set owner, while internal and final ThoughtEvents are committed through separate arena calls. No current field provides a generic exact item-to-source ThoughtEvent/latent-operation identity; row, cognition ordinal and emission sequence are order metadata rather than a source identity. Existing recall and retained state may still explain the observation, so implementation is not admitted until that source audit is completed.",
+      "next_experiment_id": null,
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY-AUDIT"
+      ],
+      "note": "P1 hypothesis only. Do not add raw-token feedback, GoalNetwork, semantic role, priority, selector, comparator, second memory, semantic stop or X/Y-specific operator. If the audit confirms a gap, reuse the existing ThoughtEvent/ObjectiveItem owners and require exact identity, tick/row/lifecycle, checkpoint/clone and legacy fail-closed controls; otherwise close the hypothesis without code changes. Natural X/Y, OA0 live rerun and lightweight report remain HOLD."
     }
   ],
   "mechanism_admission_rule": {

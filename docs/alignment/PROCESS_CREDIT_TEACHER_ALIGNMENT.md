@@ -241,3 +241,11 @@ relation 出现次数发放奖励、priority、winner、completion 或 stop。sl
 world settlement 或 request 持续性；真实 teacher/credit 仍须绑定可核验 cognition identity、
 objective/world evidence 与时间/路径 provenance。该切片不提升 Goal、relation inference、
 failure recovery、solver 或自然 `X/Y→A→B` 资格，OA0 live rerun 与轻量报告继续 HOLD。
+
+v0.254 的 ObjectiveItem 来源身份审查不是 teacher/credit carrier。item owner 与 ThoughtEvent
+arena 的提交路径当前缺少通用 exact source join；在未完成 source audit 前，不能按 token、event
+ID、ordinal、emission sequence、row 或 residual 给 item 发放过程信用、priority、completion
+或 stop。已有 cognition identity、objective/world evidence、时间与路径 provenance 仍是
+过程评价的必要绑定；不得 raw-token 回灌、增设第二 memory、Goal/selector/comparator 或
+专用 operator。若未来确认 generic provenance gap，必须单独准入 bounded carrier，并保持
+legacy、policy/world settlement、持续 request 与自然 X/Y/OA0 HOLD 边界。

@@ -362,6 +362,12 @@ VM 自身不得把 assessment、source-count、result label 或 observer utility
   位置，不是 priority、winner 或 relation 语义；event identity、endpoint、subject 与
   provenance 仍是 structural sidecar，不提供 relation inference、Goal、comparison 或
   generic operator；relation clear/eviction 同步清理绑定 item sidecar；
+- v0.254 source-first 审查暂不把 ObjectiveItem 与来源 ThoughtEvent/latent operation 直接
+  绑定为 neural float。当前 ObjectiveItem working-set 写入与 internal/final ThoughtEvent
+  commit 分属不同 owner seam；source identity 是否可由既有 arena、retained state、Shared
+  Recall 与 operation sidecar 解释仍待审计。不得从 row、ordinal、emission sequence 或
+  residual 猜来源，不得 raw-token 回灌、增加第二 memory、Goal/read-head/selector 或专用
+  operator；只有确认 generic exact join 缺口后才可另立 bounded provenance carrier；
 - current-fact/Goal/candidate comparison 语义的 automatic selected-recall/multi-evidence working-set 求解，以及 ordinary Action generic target consumer；v0.225/v0.227/v0.230 仅提供显式 identity/provenance 的 bounded 逐事件接线；
 - addressed recall 的跨 tick 生命周期目前只有 default-off 的结构校验：consumer 会复核 carried entity/subject 与 relation-event 地址仍存在于 immutable working-set view；这不提供 Goal/candidate 求解或 relation inference owner；
 - `Action + target + bounded arguments` 的 pre-mask candidate prediction；

@@ -326,3 +326,11 @@ consumer，也不把 relation endpoint 从共现推断出来。旧 schema、snap
 fallback/control 保持等价；本轮只治理 neutral relation-context 可识别性，不能据此宣称
 prediction composition、failure recovery、深链压缩或自然 `X/Y→A→B`，自然实验与轻量报告
 继续 HOLD。
+
+v0.254 source-first 复查暂不追加 prediction 输入。ObjectiveItem working-set 写入与
+ThoughtEventArena 的 internal/final commit 分属不同调用链，当前没有通用 exact item-source
+ThoughtEvent/latent-operation identity；相同 neutral item fields 可能对应不同 latent
+provenance。先审计已有 recall、retained state 与 operation sidecar 是否已经提供安全 join，
+不得把 raw token、Goal、正确 query/target/Action、priority 或实验答案直接回灌 prediction
+ports。只有确认 generic gap 才能另立 bounded provenance carrier；本审查不改变旧
+schema、checkpoint/clone、request lifecycle 或 legacy/fallback/control，报告继续 HOLD。

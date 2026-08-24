@@ -3552,6 +3552,27 @@
       ],
       "result": "Focused relation/ObjectiveItem/working-set/runtime regression passes (56 tests including version consistency), compileall, governance validation and version consistency pass; shared-runtime core bounded FULL completes 58/58 batches across 270 core files with complete=true and passed=true, source_tree_sha256=22eae4ede138084fbee384fffaf11bd4a089dd8444c893fa605b3fdcc7bc38f2. No natural X/Y, OA0 live rerun or lightweight report was resumed; legacy schemas remain unchanged.",
       "claim_boundary": "Default-off neutral relation-context input exposure component only; no relation inference, Goal persistence/completion, residual relevance/value, candidate comparison/priority, generic operator, natural X/Y solving, solver/planning/Q, failure recovery, trajectory compression, selection, generalization or topology claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY-AUDIT",
+      "experiment_id": null,
+      "class": "CONTRACT_AUDIT",
+      "status": "P1_SOURCE_REVIEW_OPEN",
+      "summary": "v0.254 source-first review follows the production path from graph operation to ObjectiveItem owner and compares it with the separate internal/final ThoughtEvent commit paths. ObjectiveItem retains neutral facts plus target/parent/Action/argument/relation sidecars, while ThoughtEventArena retains event IDs, tokens and ancestry; no generic ObjectiveItem-to-source ThoughtEvent or latent-operation identity is currently visible at the owner/input seam. This is a review candidate, not yet a proven主体能力失败: existing recall, retained graph state and operation provenance may still explain the observation.",
+      "artifacts": [
+        "src/se/runtime/subject_vm_activation.py",
+        "src/se/subject_vm/runtime.py",
+        "src/se/subject_vm/entity_relation_working_set.py",
+        "src/se/subject_vm/recall_request.py",
+        "src/se/subject_vm/thought_event.py",
+        "src/se/subject_vm/ports.py",
+        "tests/test_subject_vm_objective_item_progression.py",
+        "tests/test_subject_vm_pred_it0_intermediate_thought_event_persistence.py",
+        "docs/迭代/v0.254_实体ObjectiveItem来源身份source-first治理.md",
+        "docs/SCIENTIFIC_ISSUES.md"
+      ],
+      "result": "Source audit opened a P1 competing-explanations review: first determine whether existing ThoughtEvent arena identities, retained working-set view and Shared Recall request are sufficient for exact source re-entry; only a confirmed generic identity gap may justify a bounded provenance carrier. No runtime mechanism, raw-token feedback, natural X/Y experiment or report was resumed.",
+      "claim_boundary": "P1 source-review/governance candidate only; no claim of Goal persistence, latent-token semantics, value, priority, selector, comparison, relation inference, solver, failure recovery, natural X/Y, trajectory compression or new runtime owner."
     }
   ]
 }

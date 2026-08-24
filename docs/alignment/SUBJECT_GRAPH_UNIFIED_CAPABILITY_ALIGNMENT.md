@@ -463,3 +463,19 @@ neutral relation-context 的 exposure/identifiability 接缝，不提供 Goal pe
 relevance/value、candidate comparison、failure recovery、solver、generic operator 或自然
 `X/Y→A→B` 资格；自然轨迹、OA0 live rerun 与轻量报告继续 HOLD，已有窄能力继续作为
 fallback/control/对照。
+
+## 22. v0.254：ObjectiveItem 来源身份的 source-first 审查
+
+v0.253 后继续沿真实生产链检查来源身份：`_record_objective_item_operations()` 将 graph
+operation 写入 ObjectiveItem working-set，而 `commit_internal_thought_events()` 与
+`commit_objective_events()` 分别提交 ThoughtEventArena 的 internal/final event ID、token
+与 ancestry。当前没有通用 exact ObjectiveItem→ThoughtEvent/latent-operation identity；
+相同 facts/target/parent/Action/arguments/relation/residual 的 item 可能对应不同 latent
+provenance。
+
+该观察先按 P1 source review 处理，不是 Goal 或主体失败结论。已有 ThoughtEventArena、
+retained state、Shared Recall 与 operation sidecar 必须先被审计；不得把 raw token、semantic
+role、Goal、priority、正确 target/query/Action 或实验答案送入 neural float，不得新增第二
+memory、read-head、selector/comparator、semantic stop 或专用 operator。只有现有 owner 无法
+表达 exact join 时，才准入独立 bounded provenance carrier；自然 X/Y、OA0 live rerun 与轻量
+报告继续 HOLD。
