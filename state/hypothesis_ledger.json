@@ -3247,14 +3247,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY",
-      "status": "ACTIVE_P1_SOURCE_REVIEW",
+      "status": "ACTIVE_P1_GENERIC_CARRIER_DESIGN_REVIEW",
       "question": "Can a retained ObjectiveItem remain generically identifiable with its source ThoughtEvent or latent operation state, without raw-token feedback, a second memory or a Goal-specific solver?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSOURCE-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "P1_SOURCE_JOIN_REVIEW_OPEN",
-          "statement": "The production route writes ObjectiveItem state from an emitted cognition operation before separate internal/final ThoughtEvent commit, while the item owner stores no source ThoughtEvent ID or latent-operation identity. Existing recall may expose the token independently, but a generic item-to-source join is not yet established.",
+          "status": "P1_ITEM_TO_EVENT_JOIN_ABSENT_AFTER_AUDIT",
+          "statement": "Source-neutral comparison confirms that ObjectiveItem state is written before separate internal/final ThoughtEvent commit and that legacy/opt-in item inputs remain identical under different latent provenance. Existing recall exposes query/address independently, but no generic item-to-source join is established.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY-AUDIT"
           ],
@@ -3263,8 +3263,8 @@
         {
           "id": "HYP-SUBNNSOURCE-B-OWNER",
           "class": "B_owner_missing",
-          "status": "P1_REUSE_EXISTING_ARENA_AND_WORKING_SET_PENDING_AUDIT",
-          "statement": "ThoughtEventArena, SubjectVMRuntime and the bounded ObjectiveItem working-set owner already own the relevant state; first determine whether their existing event IDs, retained view and recall request can provide a join before admitting any new generic provenance carrier.",
+          "status": "P1_EXISTING_OWNERS_INSUFFICIENT_GENERIC_JOIN_CARRIER_REVIEW",
+          "statement": "ThoughtEventArena, SubjectVMRuntime and the bounded ObjectiveItem working-set owner each own relevant state, but source-neutral audit shows their existing event IDs, retained view and recall request do not provide a common exact item-to-source join. A bounded structural carrier design may be reviewed without adding a second memory.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY-AUDIT",
             "EVID-SUBJECT-NN-COGNITION-ITEM-PERSISTENCE"
@@ -3294,15 +3294,15 @@
         {
           "id": "HYP-SUBNNSOURCE-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "P1_EXACT_SOURCE_JOIN_CONTROLS_REQUIRED",
-          "statement": "Two operations may carry different latent tokens or ThoughtEvent identities while presenting the same neutral ObjectiveItem facts, target, parent, Action, arguments and relation context. A source review must establish exact event/item identity, lifecycle, row and tick controls; it must not infer provenance from row, ordinal, emission sequence or residual.",
+          "status": "P1_GENERIC_GAP_CONFIRMED_FAIL_CLOSED_CARRIER_REQUIRED",
+          "statement": "Two operations may carry different latent tokens or ThoughtEvent identities while presenting the same neutral ObjectiveItem facts, target, parent, Action, arguments and relation context. Source-neutral audit confirms the graph/input and Shared Recall ingress cannot exact-join them; any future carrier must preserve exact event/item identity and lifecycle/row/tick controls and fail closed rather than infer provenance from row, ordinal, emission sequence or residual.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY-AUDIT"
           ],
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.254 仅启动 P1 source-first 治理：先审计已有 ThoughtEventArena、retained graph state、recall request 与 ObjectiveItem owner 是否足以解释 latent source 与 residual/continuation 的重入；不得直接把 raw token、Goal、semantic role、priority 或实验答案送入 neural float，不新增第二 memory、selector/comparator、semantic stop 或 ASK/CONTEST/TRANSFER/REPRODUCE 专用 operator。只有确认现有 owner 无法解释同字段不同 provenance 的可观测缺口后，才可另立 generic provenance carrier 机制准入；自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD，既有窄实现保留为 fallback/control/对照。"
+      "note": "v0.254/v0.255 source-neutral audit 已确认 generic item-to-source identity gap：legacy 与 opt-in ObjectiveItem/full activation input、Shared Recall request 均不能区分仅 provenance 不同的 item；ordinary parent-item→final-event feedback 只覆盖 candidate 例外，no-Action/internal ThoughtEvent 仍开放。问题进入 P1 generic carrier design review，仅冻结 v0.255 的 bounded structural two-phase binding、lifecycle 与 fail-closed 合同；不直接实现 runtime，不把 raw token、Goal、semantic role、priority 或实验答案送入 neural float，不新增第二 memory、selector/comparator、semantic stop 或 ASK/CONTEST/TRANSFER/REPRODUCE 专用 operator；自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD，既有窄实现保留为 fallback/control/对照。"
     }
   ],
   "mechanism_proposals": [
@@ -4188,12 +4188,12 @@
       "unexplained_observation_evidence_ids": [
         "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY-AUDIT"
       ],
-      "existing_mechanisms_inadequate_reason": "The ObjectiveItem route writes facts/target/parent/Action/arguments/relation through the working-set owner, while internal and final ThoughtEvents are committed through separate arena calls. No current field provides a generic exact item-to-source ThoughtEvent/latent-operation identity; row, cognition ordinal and emission sequence are order metadata rather than a source identity. Existing recall and retained state may still explain the observation, so implementation is not admitted until that source audit is completed.",
+      "existing_mechanisms_inadequate_reason": "The ObjectiveItem route writes facts/target/parent/Action/arguments/relation through the working-set owner, while internal and final ThoughtEvents are committed through separate arena calls. Source-neutral audit confirms that no current field provides a generic exact item-to-source ThoughtEvent/latent-operation identity: legacy/opt-in item inputs and Shared Recall ingress remain identical when only provenance changes. Row, cognition ordinal and emission sequence are order metadata rather than a source identity; ordinary parent-item→final-event feedback is only a candidate exception. Runtime implementation remains gated by the v0.255 carrier contract and independent mechanism admission.",
       "next_experiment_id": null,
       "evidence_ids": [
         "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY-AUDIT"
       ],
-      "note": "P1 hypothesis only. Do not add raw-token feedback, GoalNetwork, semantic role, priority, selector, comparator, second memory, semantic stop or X/Y-specific operator. If the audit confirms a gap, reuse the existing ThoughtEvent/ObjectiveItem owners and require exact identity, tick/row/lifecycle, checkpoint/clone and legacy fail-closed controls; otherwise close the hypothesis without code changes. Natural X/Y, OA0 live rerun and lightweight report remain HOLD."
+      "note": "P1 design-only hypothesis after source-neutral gap confirmation. Follow docs/迭代/v0.255_实体ObjectiveItem来源身份generic-carrier准入治理.md: reuse the existing ThoughtEvent/ObjectiveItem owners, require exact two-phase identity, tick/row/lifecycle, checkpoint/clone and legacy fail-closed controls, and keep raw token out of neural floats. Do not add GoalNetwork, semantic role, priority, selector, comparator, second memory, semantic stop or X/Y-specific operator. No runtime implementation is admitted yet; natural X/Y, OA0 live rerun and lightweight report remain HOLD."
     }
   ],
   "mechanism_admission_rule": {

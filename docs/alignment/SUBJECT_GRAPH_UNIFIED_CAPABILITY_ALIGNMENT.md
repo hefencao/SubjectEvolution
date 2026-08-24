@@ -473,9 +473,12 @@ operation 写入 ObjectiveItem working-set，而 `commit_internal_thought_events
 相同 facts/target/parent/Action/arguments/relation/residual 的 item 可能对应不同 latent
 provenance。
 
-该观察先按 P1 source review 处理，不是 Goal 或主体失败结论。已有 ThoughtEventArena、
-retained state、Shared Recall 与 operation sidecar 必须先被审计；不得把 raw token、semantic
-role、Goal、priority、正确 target/query/Action 或实验答案送入 neural float，不得新增第二
-memory、read-head、selector/comparator、semantic stop 或专用 operator。只有现有 owner 无法
-表达 exact join 时，才准入独立 bounded provenance carrier；自然 X/Y、OA0 live rerun 与轻量
-报告继续 HOLD。
+source-neutral 对照已完成：legacy 与全部 opt-in ObjectiveItem features、完整 activation
+input 在不同 latent provenance 下保持相同；`as_recall_request()` 也不携带 ObjectiveItem
+identity。ThoughtEventArena 可独立按 query 召回，但不能 exact join 回 retained item；已有
+ordinary candidate feedback 只覆盖 parent item→final event，no-Action/internal ThoughtEvent
+仍无通用 join。因此 generic source identity gap 已确认，但这不是 Goal 或主体失败结论。不得
+把 raw token、semantic role、Goal、priority、正确 target/query/Action 或实验答案送入 neural
+float，不得新增第二 memory、read-head、selector/comparator、semantic stop 或专用 operator；
+bounded carrier 只进入独立设计审查。自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD，详见
+`docs/迭代/v0.255_实体ObjectiveItem来源身份generic-carrier准入治理.md`。

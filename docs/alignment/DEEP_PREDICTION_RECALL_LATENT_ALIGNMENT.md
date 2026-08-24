@@ -356,10 +356,12 @@ item binding，旧 schema、snapshot/clone、legacy recall 与 emission order �
 latent input 的 relation-context 可识别性接缝，不创造第二 memory、read-head、relation
 inference、Goal、comparison 或 solver；自然 `X/Y→A→B`、OA0 live rerun 与轻量报告继续 HOLD。
 
-v0.254 的 P1 source-first 审查只检查 latent provenance 是否能与 ObjectiveItem 重入对齐。
-`_record_objective_item_operations()` 先写 bounded item owner，ThoughtEvent 的 internal/final
-event ID、token、parent DAG 随后由既有 arena commit；两者当前没有共同的 generic exact
-identity。应先比较已有 ThoughtEvent recall、retained graph state、request/carry 与 operation
-sidecar 是否已足够，不能把 raw token 直接变成 ObjectiveItem neural feature，也不能从
-ordinal、emission sequence、row 或 residual 猜来源。若无现有解释，才另立 bounded provenance
-carrier；该审查不授权 Goal、selector、第二 memory、semantic stop 或 X/Y 专用 operator。
+v0.254/v0.255 的 P1 source-first 对照确认 latent provenance 与 ObjectiveItem 不能 generic
+重入对齐。`_record_objective_item_operations()` 先写 bounded item owner，ThoughtEvent 的
+internal/final event ID、token、parent DAG 随后由既有 arena commit；legacy 与全部 opt-in item
+features、完整 activation input 以及 Shared Recall request 都无法区分仅 provenance 不同的
+item。ordinary candidate feedback 只覆盖 parent item→final event，no-Action/internal 路径仍
+缺 exact join。不能把 raw token 直接变成 ObjectiveItem neural feature，也不能从 ordinal、
+emission sequence、row 或 residual 猜来源；后续只按 `v0.255` 设计 bounded structural
+provenance carrier。该审查不授权 Goal、selector、第二 memory、semantic stop 或 X/Y 专用
+operator。

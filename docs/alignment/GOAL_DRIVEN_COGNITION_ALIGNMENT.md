@@ -313,11 +313,11 @@ remapped/evicted、越界、空或 ambiguous sidecar 全零；clear/eviction 同
 feasibility 组合补齐中性输入接缝，不把 relation context 或持续 request 外推为 Goal persistence、
 failure recovery、solver 或自然 `X/Y→A→B`；自然实验与轻量报告继续 HOLD。
 
-v0.254 source-first 审查明确不把 ObjectiveItem 与来源 ThoughtEvent/latent operation 直接
-等同为 Goal state。当前 item owner 与 internal/final ThoughtEvent commit 没有共同的
-generic exact identity；相同 facts/target/parent/candidate/relation/residual 可能来自不同
-latent provenance。先审计现有 arena、retained state、Shared Recall 与 operation sidecar，
-不得把 raw token、Goal、semantic role、priority、正确 A/B 或 completion 写入 graph input，
-也不得以 source join 缺口为由新增 Goal memory、selector/comparator、semantic stop 或专用
-operator。只有确认 generic provenance gap 后才另立中性 carrier；持续 request、emission order
-与自然 X/Y/OA0 HOLD 边界不变。
+v0.254/v0.255 source-first 审查明确不把 ObjectiveItem 与来源 ThoughtEvent/latent operation
+直接等同为 Goal state。对照确认当前 item owner 与 internal/final ThoughtEvent commit 没有
+共同的 generic exact identity：相同 facts/target/parent/candidate/relation/residual 的不同
+latent provenance 在 graph input 与 Shared Recall request 中仍不可 join；ordinary candidate
+feedback 只覆盖 parent item→final event。不得把 raw token、Goal、semantic role、priority、
+正确 A/B 或 completion 写入 graph input，也不得以 source join 缺口为由新增 Goal memory、
+selector/comparator、semantic stop 或专用 operator。后续仅可按 v0.255 另立 bounded structural
+carrier 设计；持续 request、emission order 与自然 X/Y/OA0 HOLD 边界不变。

@@ -196,13 +196,14 @@ legacy path 保持不变。该 route 只关闭 neutral relation-context exposure
 接缝，不提供 relation inference、Goal、comparison、solver、failure recovery 或 X/Y 专用
 operator。
 
-v0.254 的 source-first 复查暂不新增输入或 owner。`_record_objective_item_operations()` 写入
-ObjectiveItem working-set 与 `commit_internal_thought_events()`/`commit_objective_events()`
-分别写入 ThoughtEventArena 的时序不同，当前没有通用 exact item→ThoughtEvent/latent-operation
-identity。该观察先由现有 arena、retained state、Shared Recall 与 operation sidecar 解释；
-不得把 raw token 直接回灌 ObjectiveItem neural ports，也不得从 row、ordinal、emission sequence
-或 residual 猜测来源。只有 source audit 证明现有 owner 无法表达该 join，才另立 bounded generic
-provenance carrier 机制准入；本审查不改变 ObjectiveItem schema、旧路径或 lifecycle。
+v0.254/v0.255 的 source-first 复查确认暂不新增 neural 输入或 Goal owner。对照显示
+`_record_objective_item_operations()` 写入 ObjectiveItem working-set 与
+`commit_internal_thought_events()`/`commit_objective_events()` 分别写入 ThoughtEventArena 的
+时序不同，现有 arena、retained state、Shared Recall 与 operation sidecar 无法提供通用 exact
+item→ThoughtEvent/latent-operation identity；ordinary candidate feedback 只覆盖 parent item→
+final event。不得把 raw token 直接回灌 ObjectiveItem neural ports，也不得从 row、ordinal、
+emission sequence 或 residual 猜测来源。后续若要实现 generic carrier，必须按 v0.255 单独准入并
+复用既有 owner，不能改变 ObjectiveItem schema、旧路径或 lifecycle。
 
 对于 prediction/context，长期方向不是把 raw Objective-Fact 历史窗口直接堆入 prediction head，而是让 current fact、strict-prior ThoughtEvent recall、retained graph state 与可寻址关系状态在**同一 tick 的因果前置阶段**汇入统一图。current fact 若用于 recall query，必须先于本 tick 新 ThoughtEvent/Action/world result；不得通过等待下一 tick 的新 token 才让本 tick observation 的 recall 参与 prediction。该合同只规定时序与 owner 边界，具体 addressing 能力是否已实现由 `PARTITIONED_SUBJECT_GRAPH_VM.md` 和活动迭代文档说明。
 

@@ -327,10 +327,11 @@ fallback/control 保持等价；本轮只治理 neutral relation-context 可识�
 prediction composition、failure recovery、深链压缩或自然 `X/Y→A→B`，自然实验与轻量报告
 继续 HOLD。
 
-v0.254 source-first 复查暂不追加 prediction 输入。ObjectiveItem working-set 写入与
-ThoughtEventArena 的 internal/final commit 分属不同调用链，当前没有通用 exact item-source
-ThoughtEvent/latent-operation identity；相同 neutral item fields 可能对应不同 latent
-provenance。先审计已有 recall、retained state 与 operation sidecar 是否已经提供安全 join，
-不得把 raw token、Goal、正确 query/target/Action、priority 或实验答案直接回灌 prediction
-ports。只有确认 generic gap 才能另立 bounded provenance carrier；本审查不改变旧
-schema、checkpoint/clone、request lifecycle 或 legacy/fallback/control，报告继续 HOLD。
+v0.254/v0.255 source-first 对照已完成：ObjectiveItem working-set 写入与 ThoughtEventArena 的
+internal/final commit 分属不同调用链；legacy、target/parent/candidate/relation opt-in 与完整
+prediction input 在不同 latent provenance 下均不变，Shared Recall request 也没有
+ObjectiveItem identity。已有 recall、retained state 与 operation sidecar 因而不能提供 generic
+item→source exact join；ordinary parent→final feedback 只覆盖 candidate 例外。不得把 raw token、
+Goal、正确 query/target/Action、priority 或实验答案直接回灌 prediction ports。后续仅可按
+`v0.255` 设计 bounded structural carrier；旧 schema、checkpoint/clone、request lifecycle 与
+legacy/fallback/control 保持不变，报告继续 HOLD。

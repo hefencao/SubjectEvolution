@@ -19,7 +19,7 @@
 | SUBJECT-NN-12 | graph operation 已发出 entity/relation address，但 Shared Recall consumer 是否丢弃 structural provenance，导致组合能力与 exposure 缺口不可识别 | v0.247 composite input 只保证同一 activation 同时暴露中性 facts；v0.248 已治理同 activation consumer，但跨 tick carried request 仍需按当前 working-set lifecycle 复核 | **P0 治理已完成：**default-off addressed-operation schema 已复用既有 request/ThoughtEvent arena，以 entity tag 与 relation event ID 的显式 strict-prior 交集消费地址；v0.249 又在 `SubjectVMRuntime.activate()` 复核当前 entity/subject 与 relation-event view，target death/remap、relation clear/eviction、row drift 或 view 缺失均 `address_invalid`/零选择。focused、shared-runtime bounded FULL 与治理检查通过；自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD，不新增 selector、priority、Goal、第二 memory 或专用 operator |
 | SUBJECT-NN-13 | ObjectiveItem target sidecar 与 neutral item facts 是否存在神经输入不可识别的断裂，导致同一 residual 绑定 A/B 时 graph input 完全相同 | owner 已保存 target entity/subject identity，但旧 `neural_objective_item_values()` 只输出 `present/feasible/residual/age`；source-first 置换复现显示 entity/item/完整输入不变，sidecar 只有在输出/observer seam 才可见 | **P0 组件治理已完成：**既有 working-set owner 内的 default-off target-slot one-hot input ABI 已实现；stable identity、subject、Action、parent、ordinal、provenance 仍留 sidecar，旧 schema 与 disabled/legacy 等价。stale/dead/remap/ambiguous 全零、width/name/checkpoint/clone、legacy/composite 回归、治理检查、compileall 与 shared-runtime core FULL（269 files、58/58 batches，`complete=true`、`passed=true`，source fingerprint `40cbe71f…`）通过；只关闭中性输入可识别性接缝，不提升 Goal/residual/value/comparison/solver 或自然实体求解资格。自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD，不新增 selector、priority、Goal、第二 memory 或专用 operator |
 | SUBJECT-NN-14 | ObjectiveItem parent ancestry 是否存在神经输入不可识别的断裂，导致不同 continuation chain 的相同 item facts 与 target binding 完全相同 | v0.250 只把 target sidecar 暴露为 entity-slot one-hot；parent identity、emission-order ancestry 与 item lifecycle 仍只在 structural sidecar，图无法区分“沿哪个 retained item 继续”与并列 item | **P0 组件治理已完成：**复用既有 ObjectiveItem/working-set owner，default-off ancestry schema 在 target segment 后追加 logical emission-order item-slot parent one-hot；唯一 exact parent 才置位，parentless/stale/dead/remapped/evicted/ambiguous 全零。该组件不提升 Goal/residual relevance、comparison、priority、solver 或自然 X/Y 资格，自然实验与轻量报告继续 HOLD |
-| SUBJECT-NN-15 | ObjectiveItem 与来源 ThoughtEvent/latent operation 是否缺少通用 exact identity，使相同 neutral item 字段的不同 latent provenance 无法安全重入 | `_record_objective_item_operations()` 与 internal/final ThoughtEvent commit 分属不同 owner 调用；ObjectiveItem 当前没有 source ThoughtEvent ID/token join。已有 recall、retained state 与 operation provenance 是否已足够仍未审计 | **P1 source-first 审查开始：**先按 `docs/迭代/v0.254_实体ObjectiveItem来源身份source-first治理.md` 复核现有 arena/working-set/recall 是否能解释该观察；确认缺口前不得直接实现 carrier、raw-token feedback、Goal/selector 或 X/Y 专用能力；自然实验与轻量报告继续 HOLD |
+| SUBJECT-NN-15 | ObjectiveItem 与来源 ThoughtEvent/latent operation 是否缺少通用 exact identity，使相同 neutral item 字段的不同 latent provenance 无法安全重入 | source-neutral 对照确认 `_record_objective_item_operations()` 与 internal/final ThoughtEvent commit 分属不同 owner；legacy/opt-in ObjectiveItem 输入与 Shared Recall request 均不含 item→source exact join。ordinary parent-item→final-event feedback 只覆盖 candidate 例外，no-Action/internal ThoughtEvent 仍有 generic gap | **P1 source audit 已完成，进入 generic carrier design review：**按 `docs/迭代/v0.255_实体ObjectiveItem来源身份generic-carrier准入治理.md` 冻结 bounded structural carrier 的两阶段绑定、生命周期与 fail-closed 合同；独立 mechanism admission/实现前不得回灌 raw token、Goal/selector、第二 memory 或 X/Y 专用能力；自然实验与轻量报告继续 HOLD |
 | ENGINEERING-FROZEN-SOURCE-PIN-01 | frozen experiment 的 `source_identity` 如何在共享 runtime 的 default-off 演进后保持可复验，而不改写历史 target/结果 | `PRED-OA0` target 仍绑定 `49ff7f6d` 时的 `src/se/subject_vm/runtime.py` SHA；v0.245 生命周期实现只在 disabled/default-off 路径外增加 carrier，但当前 `verify_target()` 已 fail-closed。该失败是冻结合同/可复验性问题，不是 OA0 机制结果或 X/Y negative | **P0 治理实现完成：**选择历史 source snapshot；`src/se/historical_target_provenance.py` 现在能按显式 commit 验证并物化无 `.git` 临时树，`scripts/run_pred_oa0_historical_reproduction.py` 仅从该树运行旧 runner/独立 assessor。严格 live guard、旧 target/报告/canonical identity 保持不变；历史复现不等于当前代码复验，OA0 与自然 X/Y 报告继续 HOLD，后续只可在新 target/新复验合同下重新评估 |
 | PRED-ASSESSOR-01 | objective/world evidence 能否替代 manual prediction scorer | OA0 bounded fresh panel 与 independent raw-only assessor 均 8/8 全门支持；只关闭一个 prediction-aspect transport 切片，其他 assessor 来源与 Goal/usefulness 仍开放 | 保留该窄能力为 fallback/control；不要把 objective residual 外推为 reward/value 或自然 Goal。后续主体工作继续审查可复用 Goal/residual/实体求解 owner，若新实验出现 stop condition 先搁置结果并治理，不调 gate 或新增窄能力 |
 | VALUE-01 | residual/candidate relevance 如何形成内生 value 而非 designer reward；resource0 符号之外的价值形态（上下文条件/多坐标）能否被催化筛选 | Objective-Fact 与 signed residual 只描述事实/误差；SG-57 只关闭 resource0 bounded composition；固定价值 fixture/受控解释属中间件许可层，不进内生主张 | 主线等 carrier/addressing/candidate chain 存在后再定位；候选分支见 PROJECT_STATUS `[CANDIDATE BRANCH]`，逐分支独立准入；禁止固定 energy value 或 correct-target reward |
@@ -44,14 +44,12 @@ focused lifecycle、legacy-equivalence、checkpoint/clone 与原有 QC0/R4/MS0/O
 candidate comparison、failure recovery、A/B solver 或 trajectory compression。自然
 X/Y 报告继续 HOLD，既有窄实现仅作为 fallback/control/对照。
 ### 2.19 `PRED-OA0` frozen source-pin 阻塞：先治理可复验性，报告 HOLD
-
 v0.245 的生命周期代码是共享 `runtime.py` 的 default-off 扩展。它没有把 Goal、正确
 对象或实验答案送入主体，但会使 v0.200/PRED-OA0 frozen target 中绑定的旧
 `source_identity` 与当前工作树不一致。`verify_target()` 已按冻结合同拒绝该状态；因此
 OA0 research rerun 的失败必须被视为持久的 P0 工程治理问题，而不是通过更新 target
 SHA、改写结果或放宽 verifier 来“修绿”。core bounded FULL 已将 OA0 移出，不能据此恢复
 OA0 或自然 X/Y 报告。
-
 治理顺序：
 
 1. 保留旧 target、诊断/开发报告和 canonical identity byte-exact；不把当前 runtime
@@ -60,7 +58,6 @@ OA0 或自然 X/Y 报告。
    OA0 的 disabled path 与冻结执行源等价，并让 verifier 能区分历史复现与当前代码；
 3. 只有 source-pin 合同完成且 OA0 research rerun 恢复后，才重新评估是否需要任何报告
    动作；自然 X/Y 轻量报告在此之前保持 HOLD。
-
 ### 2.20 source snapshot 治理实现：历史复现与 live rerun 分离
 
 本轮选择历史 source snapshot，而不是改变 `verify_target()` 的严格 live source guard。
@@ -76,7 +73,6 @@ study-local `verify_target()`，历史复现不刷新旧报告，当前 source m
 fail-closed。治理实现不增加 Goal、priority、selector、comparison、solver 或任何
 X/Y 专用 operator；OA0 与自然 X/Y panel/轻量报告继续 HOLD，下一步回到当前网络的
 可复用 owner 与能力边界审查。
-
 ### 2.21 v0.248 operation address consumer 缺口：先治理 exposure，报告 HOLD
 
 v0.247 的 composite input 解决了多个 neutral segment 不能同 activation 共存的问题，
@@ -110,9 +106,7 @@ address/lifecycle/ordered/composite/ObjectiveItem/legacy 回归、治理检查�
 只继续审查可复用的 Goal/residual/evidence 组合 owner，不按实验现象追加窄能力。
 
 ### 2.23 v0.250 ObjectiveItem 目标绑定不可识别：中性输入接缝已治理，报告继续 HOLD
-
 v0.249 后沿 `SubjectVMEntityRelationWorkingSetView` 、`build_objective_input_ports()` 与 `SubjectVMRuntime.activate()` 复核发现：ObjectiveItem owner 虽保存 `target_entity_id/target_subject_id`，旧神经输入却只暴露 `present/feasible/signed residual/age`。同一 owner row 中 A/B slot 仅交换 item target 时，entity/item/完整 graph input 逐项相同，只有 sidecar 能区分 A/B；这是通用 signal binding/identifiability 缺口，不是 Goal、value、comparison 或 X/Y operator。
-
 治理复用既有 bounded working-set owner，准入 default-off `objective-entity-relation-objective-item-address-input-ports-v1`：每个 item 追加 entity capacity 宽度的 target-slot one-hot，只在 `(entity_id, subject_id)` 当前唯一匹配时置位，unbound/stale/dead/remapped/slot-missing/ambiguous 全零。stable identity、subject、Action、parent、ordinal、arguments、provenance 仍是 sidecar；旧 schema、checkpoint/clone、disabled payload 与 emission-order/capacity/retention 不变。
 
 focused invalid-target、legacy/composite/checkpoint/clone 回归、compileall、治理检查与 shared-runtime core FULL 已完成：269 个 core files 的 58/58 batches 均通过，报告 `complete=true`、`passed=true`，source fingerprint 为 `40cbe71fe40b1c554e523916ef8f66f7f336900c569e28db336f919f0fec5f36`。因此 SUBJECT-NN-13 按中性输入可识别性组件关闭；该结果只确认现有 owner 能以 fail-closed 方式把 target sidecar 暴露为当前 entity slot，不提升 Goal persistence、residual relevance、candidate comparison、failure recovery、relation inference、generic operator、solver 或深链压缩资格。自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD。
