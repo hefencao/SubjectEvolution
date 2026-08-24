@@ -218,6 +218,15 @@ trace runtime 为 subject-time alignment 研究提供明确的 experiment-only a
 
 面向 prediction 的 recall 仍复用这一个 memory owner。目标时序是 `current fact -> bounded strict-prior recall -> current fact + recalled state -> same-tick graph/prediction`；不得为 prediction 另建专用 memory，也不得读取同 tick 尚未提交的新 ThoughtEvent。关系历史可通过 entity-addressed memory/局部关系状态参与 recall，但关系意义必须由图学习而非 adapter 预设。
 
+v0.248 source-first 复查补齐了 operation consumer 的一个通用接缝：graph operation 的
+entity/relation structural address 先由既有 working-set owner 解析，只有在
+`graph-token-ordered-addressed-cognition-operation-emission-v1`（default-off）下才随
+request sidecar 进入 Shared Recall。既有 ThoughtEvent arena 按显式 `event_entity_tags`
+与 `event_relation_ids` 对 strict-prior 候选做 provenance 交集；entity+relation 取交集，
+ambiguous/stale/unresolved address fail-closed。该 route 不改变 token/query similarity、
+`cognition_ordinal` 因果顺序或 legacy ABI，不新增 memory、selector、priority、Goal 或
+operator；旧 request 默认路径继续丢弃 structural sidecar 以保持兼容。
+
 communication 只通过物理 SignalEvent channel 与中立 adapter 接入统一 graph。当前兼容 receiver seam 是 `physical direct message → ReceivedSignalEventBatch → legacy 3-channel adapter`；sender/target projection 从普通 graph state 产生无预设语义 carrier/score。adapter 可以独立演化/计费，但不拥有对象词义、价值、语法或社会角色；candidate discovery 和 world transport 仍由各自普通 owner 负责。
 
 具体 language/communication 资格顺序属于 `docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md`；既有 Cx 结果只在 `docs/results/`。

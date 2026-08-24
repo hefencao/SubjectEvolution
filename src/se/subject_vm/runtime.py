@@ -1823,6 +1823,10 @@ class SubjectVMRuntime:
         query_tokens = np.zeros((count, self.thought_event_arena.token_width), dtype=np.float32)
         query_mask = np.zeros_like(query_tokens, dtype=bool)
         excluded = np.zeros(count, dtype=np.uint64)
+        address_entity_ids = np.zeros(count, dtype=np.uint64)
+        address_entity_subject_ids = np.zeros(count, dtype=np.uint64)
+        address_relation_event_ids = np.zeros(count, dtype=np.uint64)
+        address_invalid = np.zeros(count, dtype=bool)
         lifecycle = self.recall_evidence_lifecycle_enabled
         history_capacity = self._lifecycle_history_capacity()
         history = (
@@ -1858,6 +1862,10 @@ class SubjectVMRuntime:
             requested[target_index] = bool(normalized.request.requested[source_index])
             query_tokens[target_index] = normalized.request.query_tokens[source_index]
             query_mask[target_index] = normalized.request.query_coordinate_mask[source_index]
+            address_entity_ids[target_index] = normalized.request.address_entity_ids[source_index]
+            address_entity_subject_ids[target_index] = normalized.request.address_entity_subject_ids[source_index]
+            address_relation_event_ids[target_index] = normalized.request.address_relation_event_ids[source_index]
+            address_invalid[target_index] = normalized.request.address_invalid[source_index]
             if lifecycle:
                 source_history = normalized.request.excluded_event_id_history
                 if source_history is None or source_history.shape[1] not in {0, history_capacity}:
@@ -1889,6 +1897,10 @@ class SubjectVMRuntime:
             query_coordinate_mask=query_mask,
             excluded_event_ids=excluded,
             excluded_event_id_history=history,
+            address_entity_ids=address_entity_ids,
+            address_entity_subject_ids=address_entity_subject_ids,
+            address_relation_event_ids=address_relation_event_ids,
+            address_invalid=address_invalid,
         ).normalized(row_count=count, token_width=int(self.thought_event_arena.token_width))
         self.last_consumed_carried_recall_request = request
         return request
@@ -1973,6 +1985,10 @@ class SubjectVMRuntime:
                 query_coordinate_mask=normalized.query_coordinate_mask.copy(),
                 excluded_event_ids=np.zeros(emitted_rows.size, dtype=np.uint64),
                 excluded_event_id_history=history,
+                address_entity_ids=normalized.address_entity_ids.copy(),
+                address_entity_subject_ids=normalized.address_entity_subject_ids.copy(),
+                address_relation_event_ids=normalized.address_relation_event_ids.copy(),
+                address_invalid=normalized.address_invalid.copy(),
             ).normalized(
                 row_count=int(emitted_rows.size),
                 token_width=int(self.thought_event_arena.token_width),

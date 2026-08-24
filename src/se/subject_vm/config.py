@@ -93,6 +93,13 @@ SUBJECT_VM_RECALL_REQUEST_EMISSION_GRAPH_TOKEN_SCHEMA = (
 SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_OPERATION_SCHEMA = (
     "graph-token-ordered-cognition-operation-emission-v1"
 )
+# The operation carrier remains the same graph-produced structure; this opt-in
+# schema only authorizes the first Shared Recall consumer to retain the
+# already-resolved entity/relation provenance sidecars instead of dropping
+# them at the request boundary.
+SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_ADDRESSED_OPERATION_SCHEMA = (
+    "graph-token-ordered-addressed-cognition-operation-emission-v1"
+)
 SUBJECT_VM_RECALL_REQUEST_CARRY_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_RECALL_REQUEST_CARRY_NEXT_ACTIVATION_SCHEMA = (
     "owner-matched-next-activation-recall-request-carry-v1"
@@ -2533,6 +2540,7 @@ def _validate_recall_request_emission(
     if not cfg.enabled or cfg.schema not in {
         SUBJECT_VM_RECALL_REQUEST_EMISSION_GRAPH_TOKEN_SCHEMA,
         SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_OPERATION_SCHEMA,
+        SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_ADDRESSED_OPERATION_SCHEMA,
     }:
         raise ValueError(
             "enabled subject_vm recall request emission requires approved graph-token schema"
@@ -2544,7 +2552,10 @@ def _validate_recall_request_emission(
         raise ValueError(
             "graph-token recall request emission requires latent-token Shared Recall schema"
         )
-    ordered = cfg.schema == SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_OPERATION_SCHEMA
+    ordered = cfg.schema in {
+        SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_OPERATION_SCHEMA,
+        SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_ADDRESSED_OPERATION_SCHEMA,
+    }
     request_port = int(cfg.request_token_port)
     if ordered:
         if request_port != -1 or float(cfg.request_threshold) != 0.0:
@@ -2649,15 +2660,18 @@ def _validate_cognitive_microstep(
         SUBJECT_VM_COGNITIVE_MICROSTEP_ORDERED_BUDGET_SCHEMA,
     } or not cfg.enabled:
         raise ValueError("enabled subject_vm cognitive microstep requires approved bounded schema")
-    required_emission_schema = (
-        SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_OPERATION_SCHEMA
-        if cfg.schema == SUBJECT_VM_COGNITIVE_MICROSTEP_ORDERED_BUDGET_SCHEMA
-        else SUBJECT_VM_RECALL_REQUEST_EMISSION_GRAPH_TOKEN_SCHEMA
-    )
-    if (
-        not recall.request_emission.enabled
-        or recall.request_emission.schema != required_emission_schema
-    ):
+    ordered_emission = {
+        SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_OPERATION_SCHEMA,
+        SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_ADDRESSED_OPERATION_SCHEMA,
+    }
+    if cfg.schema == SUBJECT_VM_COGNITIVE_MICROSTEP_ORDERED_BUDGET_SCHEMA:
+        emission_matches = recall.request_emission.schema in ordered_emission
+    else:
+        emission_matches = (
+            recall.request_emission.schema
+            == SUBJECT_VM_RECALL_REQUEST_EMISSION_GRAPH_TOKEN_SCHEMA
+        )
+    if not recall.request_emission.enabled or not emission_matches:
         raise ValueError("cognitive microstep emission schema does not match scheduler schema")
     if recall.schema not in {
         SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA,
@@ -2953,7 +2967,10 @@ def _validate_entity_relation_working_set(cfg: SubjectVMConfig) -> None:
     if (
         not recall.request_emission.enabled
         or recall.request_emission.schema
-        != SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_OPERATION_SCHEMA
+        not in {
+            SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_OPERATION_SCHEMA,
+            SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_ADDRESSED_OPERATION_SCHEMA,
+        }
         or not recall.cognitive_microstep.enabled
         or recall.cognitive_microstep.schema
         != SUBJECT_VM_COGNITIVE_MICROSTEP_ORDERED_BUDGET_SCHEMA
@@ -4760,6 +4777,7 @@ __all__ = [
     "SUBJECT_VM_RECALL_REQUEST_EMISSION_DISABLED_SCHEMA",
     "SUBJECT_VM_RECALL_REQUEST_EMISSION_GRAPH_TOKEN_SCHEMA",
     "SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_OPERATION_SCHEMA",
+    "SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_ADDRESSED_OPERATION_SCHEMA",
     "SUBJECT_VM_RECALL_REQUEST_CARRY_DISABLED_SCHEMA",
     "SUBJECT_VM_RECALL_REQUEST_CARRY_NEXT_ACTIVATION_SCHEMA",
     "SUBJECT_VM_RECALL_REQUEST_CARRY_EVIDENCE_LIFECYCLE_SCHEMA",

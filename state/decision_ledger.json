@@ -2311,6 +2311,18 @@
       ],
       "source_doc": "docs/迭代/v0.247_实体中性复合输入共存治理.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER",
+      "status": "P0_COMPONENT_ADMITTED_DEFAULT_OFF",
+      "decision": "v0.248 source-first 审查确认 graph operation 已能发出并由 working-set owner 解析 entity/relation structural address，但旧 Shared Recall request adapter 丢弃 sidecar，使 exposure 缺口与网络组合失败不可区分。准入一个 default-off addressed-operation schema，仅复用既有 operation/request/ThoughtEvent arena，以 entity tag 与 relation event ID 对 strict-prior recall 做显式 provenance 交集；entity+relation 取交集，ambiguous/stale/unresolved fail-closed。不得新增 memory、selector、priority、Goal、comparison、semantic stop 或 ASK/CONTEST/TRANSFER/REPRODUCE operator；旧 schema/排序/ordinal/request ABI 保持等价。focused 通过前不做自然 X/Y、OA0 live rerun 或轻量报告，bounded FULL/治理检查完成前报告继续 HOLD。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER-AUDIT",
+        "EVID-SUBJECT-NN-COMPOSITE-NEUTRAL-INPUT",
+        "EVID-SUBJECT-NN-R4-CANDIDATE-RELATION-PROVENANCE-CARRIER"
+      ],
+      "source_doc": "docs/迭代/v0.248_中性地址化认知操作召回治理.md",
+      "next_experiment_ids": []
     }
   ]
 }

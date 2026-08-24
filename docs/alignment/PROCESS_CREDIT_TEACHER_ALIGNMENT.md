@@ -174,6 +174,13 @@ knowledge/social route 的边界同时收窄：`KnowledgeVerificationCreditAudit
 
 R1 已提供 ordinal-bearing operation carrier 与 intermediate/final ThoughtEvent identity 的调度基础；R2/v0.225 已让 operation 可引用 bounded entity/relation provenance，并把 selected event 的 explicit identity 经 exact lookup 写入 working set；v0.227 又让显式 relation sidecar 经 exact lookup 进入 relation working-set slot，v0.228 再复用同一 owner 保留 graph candidate target address，v0.229 的 opt-in schema 进一步保留中性 candidate result facts，v0.241 又让 explicit relation sidecar 沿 candidate/residual/intent/snapshot/event 保持，但不提供 relation inference、跨 chain visited/excluded 或多事件 prediction evidence join。v0.230 让最多 K 个 distinct strict-prior token block 真正进入同一 activation，0.223.0 又让 candidate-compatible proposal 的 target/argument/provenance 进入 ordinary settlement。首个 graph consumer 仍只有 Shared Recall，通用 Action operator、candidate comparison 或真实 multi-step result 仍不存在。上述 transport 不是“真实 ordered solving trajectory 已存在”的充分条件。process-credit 不得仅按 ordinal 或 A/B slot 奖励较早/较晚步骤，也不得把 emitted/silent 当正确 request/stop 标签；必须等待 candidate/residual owner 形成可核验 step content。
 
+v0.248 发现首个 consumer 的具体接缝仍不完整：operation 已有 entity/relation address，
+但旧 request adapter 丢掉了 structural sidecar。新增 addressed-operation schema 仅让既有
+Shared Recall 按 explicit tag/event provenance 做 strict-prior 交集并 fail-closed；不把
+地址、ordinal 或 recall 命中当 credit、teacher、priority、Goal 或正确步骤标签。process
+credit 仍需等待 candidate/residual/ObjectiveEvent 的可核验 owner 内容，且自然 X/Y 与
+报告保持 HOLD。
+
 v0.231 让已有 candidate/residual owner 在每个 ordered activation 边界 staging 到下一
 activation，并把中间 step content 以 observer trace 保存；这补的是 phase/lifecycle 暴露，
 不是 process-credit、winner、priority 或 Goal。任何训练/选择结论仍需独立的 ordinary

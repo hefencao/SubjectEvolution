@@ -37,6 +37,12 @@ MS0 的 `stopped_no_request` 只是旧 runtime termination branch，不是推荐
 
 R1 已按该合同实现新 schema：operation batch 不含 `requested`/priority/stop 字段，scheduler 对所有 active rows 消耗完整 fixed internal-step budget；silence 只在 Shared Recall consumer seam 转为该 row 不读取 memory，trace 仍为 budget/world-boundary yield。ordinal 由 successive graph activation 的实际顺序产生并做边界校验，不是图外评分器给出的 importance scalar。v0.230 的 R4 component 允许一次 activation 读取最多 K≤4 个 distinct strict-prior token block，但不把 K、相似度或 token slot 解释成 priority，也不因一次 no-match 将持续 request 归零。R1 尚未证明 Goal 的五项动力学角色，也未提供跨 activation 的通用多 item working set。
 
+v0.248 只补 operation structural address 的 Shared Recall consumer：在显式 opt-in schema
+下，entity/relation sidecar 作为 neutral provenance filter 进入既有 arena；entity 与
+relation 取同一事件交集，ambiguous/stale/unresolved 直接零选择。它不把 address 变成
+Goal、priority、correct target/query、completion 或 semantic stop，也不改变低成本
+request 持续与 `cognition_ordinal` 因果顺序。自然 X/Y、OA0 与轻量报告仍 HOLD。
+
 v0.231 只把已有 candidate/residual Objective-Fact 在 ordered activation 边界逐步 staging
 到下一 activation，并让 observer 按 ordinal 保留中间 candidate；它不增加 Goal owner、
 completion bit、comparison、priority 或 semantic stop。低成本 request 仍可持续，world

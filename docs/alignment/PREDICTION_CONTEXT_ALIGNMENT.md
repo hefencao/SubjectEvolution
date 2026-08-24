@@ -160,6 +160,13 @@ C_t + Action + target_entity_reference + bounded argument coordinates
 
 这些引用是 value-neutral objective addresses，不是 friend/enemy/trust 或 correct-target label。prediction 必须能评估尚被 ordinary executor 判为 infeasible 的 intent；最终 feasibility mask 与 sampling authority仍归 policy/world owner。
 
+v0.248 进一步治理 operation consumer seam：graph operation 已解析的 entity/relation
+structural address 在旧 request adapter 中会被丢弃，不能据此判定网络不会组合地址。新增
+default-off addressed-operation schema 只让 Shared Recall 复用已有 `event_entity_tags`
+与 `event_relation_ids` 做 strict-prior provenance 交集；entity/relation 同时存在时取交集，
+ambiguous/stale/unresolved fail-closed。该修正不增加 selector、priority、Goal、value
+或 operator，也不把 A/B 变成 correct target；自然 X/Y 与报告继续 HOLD。
+
 R1 保存 successive activation 的 operation 顺序，并让 cognition 在 fixed budget 内不因 no-request 终止。R2 已扩大 `C_t` 的中立结构部分：current masked partner identity/energy 与 provenance-resolved entity/relation reference 可进入 bounded working set，stable identity 只作 sidecar；operation 可从 graph structural emission 解析 exactly-one reference。v0.225 的 world/ThoughtEvent owner 已提供 exact selected-event identity-only ingestion 与 ordinary ObjectiveEvent target provenance sidecar；v0.227 又补齐 explicit relation sidecar 的 selected consumer，v0.228 则复用同一 bounded entity owner 保留 graph candidate target address，v0.229 的 opt-in schema 再保留中性 result facts，v0.230 再让最多 K 个 distinct strict-prior token block 进入同一 activation，但不从 tag 共现推断端点，也不把 target 变成 current fact。0.223.0 的 world owner 已提供最小 candidate transport；0.224.0 只增加 default-off pre-mask supply/demand residual 与 signed SHARE resource control。它不把 A/B 写成 correct target，也不提供 Action candidate consumer、relation inference、candidate comparison 或 Goal/residual persistence。因此下一 source-first 审查是让 prediction/solver 自然形成可比较的 candidate facts，而不是再造 relation/value owner。
 
 v0.231 的 phase 修复使 `candidate → ordinary residual → next activation` 在 ordered

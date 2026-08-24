@@ -244,6 +244,13 @@ QE0/MS0/IT0 证明了 request carrier、bounded microstep 与 ordered ThoughtEve
 
 其中第一项已由 R1 以 default-off component 关闭：每 activation 一条 operation，successive activation 以 checked ordinal 排序；全 active-row fixed budget 不由 operation silence 截断；Shared Recall 只在 consumer boundary 适配 request。R4 的 v0.225/v0.227 组件已能保留 selected event 的显式 entity/relation provenance，v0.228 又能保留 graph candidate target address，v0.229 可在 opt-in schema 保留 neutral result facts，v0.230 再让最多 K 个 distinct event token block 真正进入同一 activation，但不提供 relation meaning、candidate comparison、跨 chain visited/excluded 或通用 candidate consumer。后四项仍开放。尤其“R1 会继续 activation”或“R4 能读 K 个 event”都不等于 Goal/residual 已并存，也不等于同一 selected event 或 retained target/result 足以完成 A transfer 与 A—B relation 的求解。
 
+v0.248 的 source-first 复查确认，R2 operation address 虽已在 graph 后由 working-set owner
+解析，旧 `as_recall_request()` 却没有把该 sidecar 交给 Shared Recall；因此“组合未形成”与
+“address exposure 缺失”不可区分。default-off addressed-operation route 只复用同一
+ThoughtEvent arena，以 entity tag/relation event ID 做 strict-prior 交集并对无效地址
+fail-closed，不添加第二 memory、read head、selector 或 semantic priority。该 route 只关
+闭 consumer 可识别性，不提升 Goal/residual、candidate comparison 或自然 X/Y 资格。
+
 ## 14. v0.244：多证据 recall 的跨 activation 生命周期尚未闭合
 
 v0.230 的 R4 component 已能在一次 activation 读取最多 `K≤4` 个 distinct

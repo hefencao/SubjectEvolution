@@ -9,6 +9,7 @@ import numpy as np
 from .config import (
     SUBJECT_VM_RECALL_EXCLUSION_HISTORY_MAX_CAPACITY,
     SUBJECT_VM_RECALL_REQUEST_EMISSION_GRAPH_TOKEN_SCHEMA,
+    SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_ADDRESSED_OPERATION_SCHEMA,
     SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_OPERATION_SCHEMA,
 )
 
@@ -43,6 +44,12 @@ class SubjectVMThoughtEventRecallRequest:
     # carry.  A zero is padding; non-zero IDs are ordered oldest-to-newest.
     # Keeping the legacy one-dimensional field preserves the old request ABI.
     excluded_event_id_history: np.ndarray | None = None
+    # Optional structural addresses.  None/zero preserves the legacy request
+    # ABI; when present they are consumed only as strict provenance filters.
+    address_entity_ids: np.ndarray | None = None
+    address_entity_subject_ids: np.ndarray | None = None
+    address_relation_event_ids: np.ndarray | None = None
+    address_invalid: np.ndarray | None = None
 
     def normalized(
         self,
@@ -112,6 +119,36 @@ class SubjectVMThoughtEventRecallRequest:
                 raise ValueError(
                     "subject_vm ThoughtEvent recall legacy and history exclusions overlap"
                 )
+        address_entity_ids = (
+            np.zeros(int(row_count), dtype=np.uint64)
+            if self.address_entity_ids is None
+            else np.asarray(self.address_entity_ids, dtype=np.uint64)
+        )
+        address_entity_subject_ids = (
+            np.zeros(int(row_count), dtype=np.uint64)
+            if self.address_entity_subject_ids is None
+            else np.asarray(self.address_entity_subject_ids, dtype=np.uint64)
+        )
+        address_relation_event_ids = (
+            np.zeros(int(row_count), dtype=np.uint64)
+            if self.address_relation_event_ids is None
+            else np.asarray(self.address_relation_event_ids, dtype=np.uint64)
+        )
+        address_invalid = (
+            np.zeros(int(row_count), dtype=bool)
+            if self.address_invalid is None
+            else np.asarray(self.address_invalid, dtype=bool)
+        )
+        address_vectors = (
+            address_entity_ids,
+            address_entity_subject_ids,
+            address_relation_event_ids,
+            address_invalid,
+        )
+        if any(value.shape != (int(row_count),) for value in address_vectors):
+            raise ValueError("subject_vm ThoughtEvent recall address shape mismatch")
+        if np.any((address_entity_ids != 0) != (address_entity_subject_ids != 0)):
+            raise ValueError("subject_vm ThoughtEvent recall entity address is incomplete")
         return SubjectVMThoughtEventRecallRequest(
             query_schema=self.query_schema,
             request_source=source,
@@ -120,6 +157,10 @@ class SubjectVMThoughtEventRecallRequest:
             query_coordinate_mask=mask.copy(),
             excluded_event_ids=excluded.copy(),
             excluded_event_id_history=history.copy(),
+            address_entity_ids=address_entity_ids.copy(),
+            address_entity_subject_ids=address_entity_subject_ids.copy(),
+            address_relation_event_ids=address_relation_event_ids.copy(),
+            address_invalid=address_invalid.copy(),
         )
 
     def subset(self, positions: np.ndarray) -> "SubjectVMThoughtEventRecallRequest":
@@ -141,6 +182,10 @@ class SubjectVMThoughtEventRecallRequest:
             query_coordinate_mask=normalized.query_coordinate_mask[pos].copy(),
             excluded_event_ids=normalized.excluded_event_ids[pos].copy(),
             excluded_event_id_history=normalized.excluded_event_id_history[pos].copy(),
+            address_entity_ids=normalized.address_entity_ids[pos].copy(),
+            address_entity_subject_ids=normalized.address_entity_subject_ids[pos].copy(),
+            address_relation_event_ids=normalized.address_relation_event_ids[pos].copy(),
+            address_invalid=normalized.address_invalid[pos].copy(),
         )
 
 
@@ -185,6 +230,11 @@ class SubjectVMCognitionOperationBatch:
     # a live retained item.  This is an audit/fail-closed bit only; it never
     # becomes a neural value or a candidate preference.
     objective_item_reference_invalid: np.ndarray | None = None
+    # Emitted entity/relation references that are ambiguous, stale, or
+    # unresolved.  These bits are audit-only and force an addressed consumer
+    # to fail closed rather than silently broadening the query.
+    entity_reference_invalid: np.ndarray | None = None
+    relation_reference_invalid: np.ndarray | None = None
 
     def normalized(
         self,
@@ -294,6 +344,16 @@ class SubjectVMCognitionOperationBatch:
             if self.objective_item_reference_invalid is None
             else np.asarray(self.objective_item_reference_invalid, dtype=bool)
         )
+        entity_invalid = (
+            np.zeros(int(row_count), dtype=bool)
+            if self.entity_reference_invalid is None
+            else np.asarray(self.entity_reference_invalid, dtype=bool)
+        )
+        relation_invalid = (
+            np.zeros(int(row_count), dtype=bool)
+            if self.relation_reference_invalid is None
+            else np.asarray(self.relation_reference_invalid, dtype=bool)
+        )
         structural_vectors = (
             entity_slots,
             entity_ids,
@@ -309,6 +369,8 @@ class SubjectVMCognitionOperationBatch:
             objective_item_target_ids,
             objective_item_target_subjects,
             objective_item_invalid,
+            entity_invalid,
+            relation_invalid,
         )
         if any(value.shape != expected_rows for value in structural_vectors):
             raise ValueError(
@@ -323,6 +385,8 @@ class SubjectVMCognitionOperationBatch:
             raise ValueError(
                 "subject_vm cognition operation entity reference is incomplete"
             )
+        if np.any(entity_invalid & ~emitted) or np.any(entity_invalid & entity_selected):
+            raise ValueError("invalid cognition operation entity reference is not fail-closed")
         relation_selected = relation_slots >= 0
         if np.any(relation_slots < -1):
             raise ValueError("subject_vm cognition operation relation slot is invalid")
@@ -340,6 +404,8 @@ class SubjectVMCognitionOperationBatch:
             raise ValueError(
                 "subject_vm cognition operation relation endpoints must differ"
             )
+        if np.any(relation_invalid & ~emitted) or np.any(relation_invalid & relation_selected):
+            raise ValueError("invalid cognition operation relation reference is not fail-closed")
         objective_item_selected = objective_item_slots >= 0
         if np.any(objective_item_slots < -1):
             raise ValueError("subject_vm cognition operation ObjectiveItem slot is invalid")
@@ -386,10 +452,19 @@ class SubjectVMCognitionOperationBatch:
             objective_item_target_entity_ids=objective_item_target_ids.copy(),
             objective_item_target_subject_ids=objective_item_target_subjects.copy(),
             objective_item_reference_invalid=objective_item_invalid.copy(),
+            entity_reference_invalid=entity_invalid.copy(),
+            relation_reference_invalid=relation_invalid.copy(),
         )
 
-    def as_recall_request(self) -> SubjectVMThoughtEventRecallRequest:
-        """Adapt emitted rows to the existing Shared Recall consumer only."""
+    def as_recall_request(
+        self, *, include_structural_references: bool = False
+    ) -> SubjectVMThoughtEventRecallRequest:
+        """Adapt emitted rows to Shared Recall.
+
+        Structural provenance is opt-in so legacy graph-token requests remain
+        byte/shape compatible.  The addressed operation schema is the only
+        runtime path that enables it.
+        """
         normalized = self.normalized(
             row_count=int(np.asarray(self.rows).size),
             token_width=int(np.asarray(self.operation_tokens).shape[1]),
@@ -402,6 +477,29 @@ class SubjectVMCognitionOperationBatch:
             query_coordinate_mask=normalized.query_coordinate_mask.copy(),
             excluded_event_ids=None,
             excluded_event_id_history=None,
+            address_entity_ids=(
+                normalized.entity_reference_entity_ids.copy()
+                if include_structural_references
+                else None
+            ),
+            address_entity_subject_ids=(
+                normalized.entity_reference_subject_ids.copy()
+                if include_structural_references
+                else None
+            ),
+            address_relation_event_ids=(
+                normalized.relation_reference_event_ids.copy()
+                if include_structural_references
+                else None
+            ),
+            address_invalid=(
+                (
+                    normalized.entity_reference_invalid
+                    | normalized.relation_reference_invalid
+                ).copy()
+                if include_structural_references
+                else None
+            ),
         )
 
 
@@ -460,6 +558,13 @@ class SubjectVMCarriedRecallRequest:
         history = normalized.request.excluded_event_id_history
         if history is not None and history.shape[1]:
             payload["request"]["excluded_event_id_history"] = history.astype(np.uint64).tolist()
+        if np.any(normalized.request.address_entity_ids):
+            payload["request"]["address_entity_ids"] = normalized.request.address_entity_ids.astype(np.uint64).tolist()
+            payload["request"]["address_entity_subject_ids"] = normalized.request.address_entity_subject_ids.astype(np.uint64).tolist()
+        if np.any(normalized.request.address_relation_event_ids):
+            payload["request"]["address_relation_event_ids"] = normalized.request.address_relation_event_ids.astype(np.uint64).tolist()
+        if np.any(normalized.request.address_invalid):
+            payload["request"]["address_invalid"] = normalized.request.address_invalid.astype(bool).tolist()
         if int(normalized.carry_serial):
             payload["carry_serial"] = int(normalized.carry_serial)
         return payload
@@ -487,6 +592,26 @@ class SubjectVMCarriedRecallRequest:
                         request_payload.get("excluded_event_id_history", []),
                         dtype=np.uint64,
                     )
+                ),
+                address_entity_ids=(
+                    None
+                    if "address_entity_ids" not in request_payload
+                    else np.asarray(request_payload.get("address_entity_ids", []), dtype=np.uint64)
+                ),
+                address_entity_subject_ids=(
+                    None
+                    if "address_entity_subject_ids" not in request_payload
+                    else np.asarray(request_payload.get("address_entity_subject_ids", []), dtype=np.uint64)
+                ),
+                address_relation_event_ids=(
+                    None
+                    if "address_relation_event_ids" not in request_payload
+                    else np.asarray(request_payload.get("address_relation_event_ids", []), dtype=np.uint64)
+                ),
+                address_invalid=(
+                    None
+                    if "address_invalid" not in request_payload
+                    else np.asarray(request_payload.get("address_invalid", []), dtype=bool)
                 ),
             )
         return cls(
@@ -551,7 +676,10 @@ def emit_graph_token_cognition_operation(
     """Project a graph token into one ordered operation without stop/priority fields."""
     if not bool(cfg.enabled):
         return None
-    if cfg.schema != SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_OPERATION_SCHEMA:
+    if cfg.schema not in {
+        SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_OPERATION_SCHEMA,
+        SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_ADDRESSED_OPERATION_SCHEMA,
+    }:
         return None
     if tokens is None:
         return None

@@ -2892,6 +2892,54 @@
         }
       ],
       "note": "v0.247 source-first治理：先补 default-off composite neutral ingress，再重新审查 Goal/residual/evidence 并存。该 issue 不授权第二 memory、GoalNetwork、priority、selector、comparison、semantic stop 或 ASK/CONTEST/TRANSFER/REPRODUCE operator；自然 X/Y 实验与轻量报告继续 HOLD，既有窄实现保留为 fallback/control/对照。"
+    },
+    {
+      "issue_id": "ISSUE-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER",
+      "status": "ACTIVE_P0_GOVERNANCE",
+      "question": "Can an ordered graph operation's existing entity/relation structural address reach the shared ThoughtEvent recall owner without adding a semantic selector or narrow solver?",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBNNADDRESSED-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "P0_CONSUMER_SEAM_GAP",
+          "statement": "The graph and working-set owner already emit/resolve an address, but the request adapter drops it before Shared Recall.",
+          "evidence_ids": ["EVID-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER-AUDIT"],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNADDRESSED-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "P0_REUSE_EXISTING_RECALL_OWNER",
+          "statement": "The existing ThoughtEvent arena already stores entity tags and relation event provenance; no new memory or selector owner is justified.",
+          "evidence_ids": ["EVID-SUBJECT-NN-R4-CANDIDATE-RELATION-PROVENANCE-CARRIER"],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNADDRESSED-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NOT_TESTED_NEUTRAL_ADDRESS_ONLY",
+          "statement": "Address filtering is provenance exposure only and does not test Goal relevance, residual value, reward or completion.",
+          "evidence_ids": ["EVID-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER-IMPLEMENTATION"],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNADDRESSED-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_COMPONENT_ONLY",
+          "statement": "The route changes neither similarity ranking nor graph emission order and makes no lifetime-learning claim.",
+          "evidence_ids": ["EVID-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER-IMPLEMENTATION"],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNADDRESSED-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "P0_FAIL_CLOSED_IDENTITY_CONTROLS_REQUIRED",
+          "statement": "Without explicit provenance intersection and invalid-address fail-closed controls, recall could silently broaden to unrelated history.",
+          "evidence_ids": ["EVID-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER-AUDIT"],
+          "next_experiment_ids": []
+        }
+      ],
+      "note": "v0.248 source-first治理：先让已有 operation address 到达 Shared Recall consumer，再重新审查有限网络是否能组合中性 entity/relation evidence。旧路径保持兼容；自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD，既有窄能力保留为 fallback/control/对照。"
     }
   ],
   "mechanism_proposals": [
@@ -3405,6 +3453,79 @@
         "EVID-SUBJECT-NN-COMPOSITE-NEUTRAL-INPUT"
       ],
       "note": "Default-off route only. Graph floats remain neutral present/feasible/residual/age features; stable identity, Action, target, arguments, parent, ordinal and provenance stay in sidecar. Old schema widths/names/checkpoint bytes and disabled payloads remain unchanged; no Goal, comparison, priority, selector, second memory or generic operator is admitted. Natural X/Y report remains HOLD."
+    },
+    {
+      "id": "MECH-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "mechanism_kind": "route",
+      "statement": "Route an ordered graph operation's existing entity/relation structural address through the Shared Recall request into the existing ThoughtEvent arena, using only explicit provenance filtering and fail-closed invalid-address handling.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER-AUDIT",
+        "EVID-SUBJECT-NN-COMPOSITE-NEUTRAL-INPUT"
+      ],
+      "existing_mechanisms_inadequate_reason": "The graph operation and working-set owner already resolve structural addresses, but the legacy request adapter drops them before Shared Recall; adding a second memory or semantic selector would not explain this consumer seam.",
+      "next_experiment_id": null,
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER-IMPLEMENTATION"
+      ],
+      "question": "Can an ordered graph operation's existing entity/relation structural address reach the shared ThoughtEvent recall owner without adding a semantic selector or narrow solver?",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBNNADDRESSED-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "P0_CONSUMER_SEAM_GAP",
+          "statement": "The graph and working-set owner already emit/resolve an address, but the request adapter drops it before Shared Recall; address-aware consumption is required to separate exposure from graph computation failure.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER-AUDIT",
+            "EVID-SUBJECT-NN-R4-CANDIDATE-RELATION-PROVENANCE-CARRIER",
+            "EVID-SUBJECT-NN-COMPOSITE-NEUTRAL-INPUT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNADDRESSED-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "P0_REUSE_EXISTING_RECALL_OWNER",
+          "statement": "No new memory or selector owner is justified; the existing ThoughtEvent arena already stores entity tags and relation event provenance, so only the request consumer path is missing.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-R4-MULTI-EVIDENCE-ACTIVATION",
+            "EVID-SUBJECT-NN-R4-CANDIDATE-RELATION-PROVENANCE-CARRIER"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNADDRESSED-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NOT_TESTED_NEUTRAL_ADDRESS_ONLY",
+          "statement": "Address filtering is provenance exposure only and does not test Goal relevance, residual value, reward or completion.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNADDRESSED-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_COMPONENT_ONLY",
+          "statement": "The route changes neither similarity ranking nor graph emission order and makes no lifetime-learning or selection claim.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNADDRESSED-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "P0_FAIL_CLOSED_IDENTITY_CONTROLS_REQUIRED",
+          "statement": "Without explicit provenance intersection and invalid-address fail-closed controls, a request could silently broaden to latest or unrelated history; entity/relation/intersection and stale/ambiguous controls are required.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER-AUDIT",
+            "EVID-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        }
+      ],
+      "note": "v0.248 source-first治理已让已有 operation address 到达 Shared Recall consumer，再重新审查有限网络是否能组合中性 entity/relation evidence。default-off addressed schema 只复用既有 request/arena，旧路径保持兼容；focused、治理检查与 shared-runtime bounded FULL 已通过。自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD，既有窄能力保留为 fallback/control/对照。"
     }
   ],
   "mechanism_admission_rule": {

@@ -944,6 +944,24 @@
       ],
       "supports": "A default-off composite schema exposes existing entity/relation references, candidate-result neutral facts and ObjectiveItem neutral facts in one stable base→entity→relation→candidate-result→ObjectiveItem input order, while reusing the same bounded working-set owner and preserving structural sidecars.",
       "does_not_support": "Goal persistence or completion, residual-as-value/reward, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operators, natural X/Y→A→B, failure-conditioned recovery, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Legacy schemas, disabled payloads and narrow implementations remain fallback/control/对照."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "owner": "Existing ordered cognition operation, Shared Recall request and ThoughtEvent arena owners; no second memory, selector, comparison or Goal owner",
+      "source_docs": [
+        "docs/迭代/v0.248_中性地址化认知操作召回治理.md",
+        "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
+        "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
+        "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
+        "docs/alignment/PROCESS_CREDIT_TEACHER_ALIGNMENT.md"
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER-AUDIT",
+        "EVID-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER-IMPLEMENTATION"
+      ],
+      "supports": "A default-off addressed ordered-operation schema preserves existing entity/relation structural sidecars into the Shared Recall request and filters strict-prior latent recall by explicit entity-tag/relation-event provenance; entity+relation addresses intersect and invalid addresses fail closed.",
+      "does_not_support": "Goal persistence or completion, residual-as-value/reward, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operators, natural X/Y→A→B, failure-conditioned recovery, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Legacy request/schema behavior remains fallback/control/对照; natural X/Y/OA0/report qualification remains HOLD."
     }
   ]
 }

@@ -18,6 +18,7 @@ from ..subject_vm import (
     SubjectVMRuntime,
     SubjectVMCandidateResidualBatch,
     SubjectVMThoughtEventRecallRequest,
+    SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_ADDRESSED_OPERATION_SCHEMA,
     build_objective_input_ports,
     subject_vm_candidate_result_input_enabled,
     subject_vm_objective_item_input_enabled,
@@ -77,6 +78,10 @@ def _extend_lifecycle_request_history(
         query_coordinate_mask=normalized.query_coordinate_mask.copy(),
         excluded_event_ids=normalized.excluded_event_ids.copy(),
         excluded_event_id_history=history,
+        address_entity_ids=normalized.address_entity_ids.copy(),
+        address_entity_subject_ids=normalized.address_entity_subject_ids.copy(),
+        address_relation_event_ids=normalized.address_relation_event_ids.copy(),
+        address_invalid=normalized.address_invalid.copy(),
     ).normalized(
         row_count=int(np.asarray(target_rows).size),
         token_width=int(runtime.cfg.trace.token_width),
@@ -380,7 +385,12 @@ def subject_vm_action_potentials(
                 if np.any(normalized_operation.cognition_ordinals != expected_ordinal):
                     raise RuntimeError("subject_vm cognition operation ordinal drifted")
                 emitted_count = int(np.count_nonzero(normalized_operation.emitted))
-                continuing_request = normalized_operation.as_recall_request().normalized(
+                continuing_request = normalized_operation.as_recall_request(
+                    include_structural_references=(
+                        runtime.cfg.thought_event.recall.request_emission.schema
+                        == SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_ADDRESSED_OPERATION_SCHEMA
+                    )
+                ).normalized(
                     row_count=int(current_rows.size),
                     token_width=int(runtime.cfg.trace.token_width),
                 )
@@ -409,6 +419,10 @@ def subject_vm_action_potentials(
                         if not runtime.recall_evidence_lifecycle_enabled
                         else continuing_request.excluded_event_id_history.copy()
                     ),
+                    address_entity_ids=continuing_request.address_entity_ids.copy(),
+                    address_entity_subject_ids=continuing_request.address_entity_subject_ids.copy(),
+                    address_relation_event_ids=continuing_request.address_relation_event_ids.copy(),
+                    address_invalid=continuing_request.address_invalid.copy(),
                 ).normalized(
                     row_count=int(current_rows.size),
                     token_width=int(runtime.cfg.trace.token_width),
@@ -565,6 +579,10 @@ def subject_vm_action_potentials(
                     if not runtime.recall_evidence_lifecycle_enabled
                     else continuing_request.excluded_event_id_history.copy()
                 ),
+                address_entity_ids=continuing_request.address_entity_ids.copy(),
+                address_entity_subject_ids=continuing_request.address_entity_subject_ids.copy(),
+                address_relation_event_ids=continuing_request.address_relation_event_ids.copy(),
+                address_invalid=continuing_request.address_invalid.copy(),
             ).normalized(
                 row_count=int(continuing_rows.size),
                 token_width=int(runtime.cfg.trace.token_width),

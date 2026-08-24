@@ -2145,6 +2145,7 @@ def bind_operation_references(
     if accounting is not None:
         accounting.resolved_entity_operations += int(bound_entities.sum())
         accounting.ambiguous_entity_operations += int(entity_multi.sum())
+    entity_invalid = entity_multi | (entity_single & ~bound_entities)
 
     relation_positive = tokens[:, relation_ports] > 0.0
     relation_counts = relation_positive.sum(axis=1)
@@ -2180,6 +2181,7 @@ def bind_operation_references(
     if accounting is not None:
         accounting.resolved_relation_operations += int(bound_relations.sum())
         accounting.ambiguous_relation_operations += int(relation_multi.sum())
+    relation_invalid = relation_multi | (relation_single & ~bound_relations)
 
     item_slots = np.full(normalized_view.row_count, -1, dtype=np.int16)
     item_ids = np.zeros(normalized_view.row_count, dtype=np.uint64)
@@ -2290,6 +2292,8 @@ def bind_operation_references(
         objective_item_target_entity_ids=item_target_ids,
         objective_item_target_subject_ids=item_target_subjects,
         objective_item_reference_invalid=item_invalid,
+        entity_reference_invalid=entity_invalid,
+        relation_reference_invalid=relation_invalid,
     ).normalized(
         row_count=normalized_view.row_count,
         token_width=int(tokens.shape[1]),

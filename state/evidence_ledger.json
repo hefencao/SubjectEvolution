@@ -3330,6 +3330,43 @@
         ".validation/FULL_TEST_REPORT.json"
       ],
       "claim_boundary": "Governance/implementation evidence only: no Goal persistence or completion, residual-as-value/reward, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operator, natural X/Y→A→B, failure recovery, solver/planning/value/Q, trajectory compression, selection, generalization or topology claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER-AUDIT",
+      "experiment_id": null,
+      "class": "CONTRACT_AUDIT",
+      "status": "P0_GAP_CONFIRMED",
+      "summary": "v0.248 source-first review confirms that v0.247 graph operations and the bounded working-set owner can emit/resolve entity and relation structural addresses, but the legacy operation-to-Shared-Recall adapter drops those sidecars; address composition therefore cannot be distinguished from absent consumer exposure.",
+      "artifacts": [
+        "src/se/subject_vm/entity_relation_working_set.py",
+        "src/se/subject_vm/recall_request.py",
+        "src/se/subject_vm/thought_event.py",
+        "docs/迭代/v0.248_中性地址化认知操作召回治理.md"
+      ],
+      "result": "A/B/C/D/E review selects a reusable consumer seam as the next P0 governance target; no natural experiment or report was resumed.",
+      "claim_boundary": "Architecture/owner gap only; no Goal, value, priority, selector, solver, natural X/Y, failure recovery or trajectory-compression claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER-IMPLEMENTATION",
+      "experiment_id": null,
+      "class": "IMPLEMENTATION_TEST",
+      "status": "SUPPORTED_DEFAULT_OFF_FULL_VALIDATED",
+      "summary": "The default-off addressed operation schema preserves entity/relation address sidecars into Shared Recall, applies entity-tag and relation-event strict-prior intersection, and fails closed on invalid addresses while leaving legacy request adaptation unchanged.",
+      "artifacts": [
+        "src/se/subject_vm/config.py",
+        "src/se/subject_vm/recall_request.py",
+        "src/se/subject_vm/entity_relation_working_set.py",
+        "src/se/subject_vm/thought_event.py",
+        "src/se/runtime/subject_vm_activation.py",
+        "src/se/subject_vm/runtime.py",
+        "pyproject.toml",
+        "src/se/__init__.py",
+        "tests/test_subject_vm_addressed_recall_consumer.py",
+        "tests/test_version_consistency.py",
+        "docs/迭代/v0.248_中性地址化认知操作召回治理.md"
+      ],
+      "result": "Focused addressed-recall tests pass: legacy opt-out, entity-only, relation-only, entity+relation intersection and single/multi invalid-address fail-closed cases. Shared-runtime bounded core FULL completes 58/58 batches with complete=true and passed=true; governance check and version consistency pass. Natural X/Y/OA0/report paths remain HOLD.",
+      "claim_boundary": "Default-off shared-runtime consumer implementation only; no Goal persistence or completion, residual-as-value/reward, candidate comparison/ranking/priority, relation inference, generic operator, natural X/Y solving, failure recovery, solver/planning/value/Q, trajectory compression, selection, generalization or topology claim."
     }
   ]
 }

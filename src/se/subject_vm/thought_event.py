@@ -967,6 +967,22 @@ class SubjectVMThoughtEventArena:
             excluded_event_ids.discard(0)
             for excluded_event_id in excluded_event_ids:
                 valid &= self.event_id[row] != np.uint64(excluded_event_id)
+            # Structural addresses are an explicit provenance intersection,
+            # never a semantic selector.  Any unresolved/ambiguous address
+            # fails closed; a supplied entity and relation address must both
+            # be present on the same historical event.
+            if bool(normalized_request.address_invalid[index]):
+                continue
+            entity_address = int(normalized_request.address_entity_ids[index])
+            if entity_address:
+                valid &= (
+                    self.event_entity_tags[row] == np.uint64(entity_address)
+                ).any(axis=1)
+            relation_address = int(normalized_request.address_relation_event_ids[index])
+            if relation_address:
+                valid &= (
+                    self.event_relation_ids[row] == np.uint64(relation_address)
+                ).any(axis=1)
             if not np.any(valid):
                 continue
             ranked = rank_token_similarity_candidates(
@@ -1691,6 +1707,19 @@ class SubjectVMThoughtEventArena:
             excluded_event_ids.discard(0)
             for excluded in excluded_event_ids:
                 valid &= self.event_id[row] != np.uint64(excluded)
+            if bool(normalized_request.address_invalid[index]):
+                event_slots.append([])
+                continue
+            entity_address = int(normalized_request.address_entity_ids[index])
+            if entity_address:
+                valid &= (
+                    self.event_entity_tags[row] == np.uint64(entity_address)
+                ).any(axis=1)
+            relation_address = int(normalized_request.address_relation_event_ids[index])
+            if relation_address:
+                valid &= (
+                    self.event_relation_ids[row] == np.uint64(relation_address)
+                ).any(axis=1)
             ranked = rank_token_similarity_candidates(
                 query_token=normalized_request.query_tokens[index],
                 historical_tokens=self.token[row],
