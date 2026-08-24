@@ -904,11 +904,13 @@
       "owner": "Existing ThoughtEvent arena plus request/carry owner; bounded exact exclusion sidecar only, no second memory, Goal owner, selector or semantic stop",
       "source_docs": [
         "docs/迭代/v0.245_跨activation_recall证据生命周期实现.md",
+        "docs/迭代/v0.259_同tick严格先验recall时序source-first审查.md",
         "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
         "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md"
       ],
       "evidence_ids": [
-        "EVID-SUBJECT-NN-CROSS-ACTIVATION-RECALL-LIFECYCLE-IMPLEMENTATION"
+        "EVID-SUBJECT-NN-CROSS-ACTIVATION-RECALL-LIFECYCLE-IMPLEMENTATION",
+        "EVID-SUBJECT-NN-RECALL-TIMING-SOURCE-AUDIT"
       ],
       "supports": "The opt-in bounded-evidence-lifecycle carry preserves an oldest-to-newest bounded exact event-id history per stable entity/subject across the next activation, carries all selected R4 event IDs through ordered continuation, keeps strict-prior and same-tick immutability, and records serial, expiry, eviction/drop and cost lifecycle outcomes with fail-closed owner/remap/death/tick-gap/checkpoint handling.",
       "does_not_support": "Goal persistence or completion, residual/value usefulness, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operators, natural X/Y→A→B, failure-conditioned recovery, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Legacy single-exclusion, K=0, disabled routes and old snapshots remain fallback/control/对照."

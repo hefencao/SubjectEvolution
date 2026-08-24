@@ -2781,7 +2781,8 @@
           "evidence_ids": [
             "EVID-SUBJECT-NN-R4-MULTI-EVIDENCE-ACTIVATION",
             "EVID-SUBJECT-NN-COGNITION-ITEM-PERSISTENCE",
-            "EVID-SUBJECT-NN-CROSS-ACTIVATION-RECALL-LIFECYCLE-AUDIT"
+            "EVID-SUBJECT-NN-CROSS-ACTIVATION-RECALL-LIFECYCLE-AUDIT",
+            "EVID-SUBJECT-NN-RECALL-TIMING-SOURCE-AUDIT"
           ],
           "next_experiment_ids": []
         },
@@ -2824,12 +2825,13 @@
           "statement": "Without exact multi-event identity, strict-prior timing, same-tick immutability and explicit expiry/eviction/overflow/drop records, repeated recall cannot be distinguished from duplicate, future-leaking or row-rebound evidence. These are lifecycle controls, not X/Y support gates.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE",
-            "EVID-SUBJECT-NN-CROSS-ACTIVATION-RECALL-LIFECYCLE-AUDIT"
+            "EVID-SUBJECT-NN-CROSS-ACTIVATION-RECALL-LIFECYCLE-AUDIT",
+            "EVID-SUBJECT-NN-RECALL-TIMING-SOURCE-AUDIT"
           ],
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.245 已在既有 arena/request/carry 边界完成 bounded default-off lifecycle 组件治理：exact event-id history、strict-prior、same-tick、identity、capacity、expiry/eviction/drop、checkpoint/clone 与 cost 合同均保持 fail-closed。该 issue 只按 evidence lifecycle 可复用性组件关闭，不提升 Goal、priority、selector、第二 memory、failure recovery 或 X/Y 求解资格；自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD。"
+      "note": "v0.245 已在既有 arena/request/carry 边界完成 bounded default-off lifecycle 组件治理：exact event-id history、strict-prior、same-tick、identity、capacity、expiry/eviction/drop、checkpoint/clone 与 cost 合同均保持 fail-closed；v0.259 又沿真实 observation→carry consumption→strict-prior→feedback→graph activation→ThoughtEvent commit 链复核 same-tick internal event、age-one、commit-after-stage 与 source exclusion 时序，未发现 self-consumption 或 future leakage。该 issue 只按 evidence lifecycle 可复用性组件关闭，不提升 Goal、priority、selector、第二 memory、failure recovery 或 X/Y 求解资格；自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD。"
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-COMPOSITE-NEUTRAL-INPUT",

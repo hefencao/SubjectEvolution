@@ -3681,6 +3681,32 @@
       ],
       "result": "The focused source audit passes 4/4: neutral ObjectiveItem graph surface and sidecar boundary, one-shot residual clear with row-drift fail-closed, structural-only recall carry and Goal-owner AST absence. No runtime/schema change, natural X/Y panel, OA0 live rerun or lightweight report is authorized; Goal persistence/completion, residual value, comparison, selector and semantic consumer remain HOLD.",
       "claim_boundary": "Observer-only Goal/residual/evidence owner/exposure/identifiability audit; no Goal persistence or completion, residual value/usefulness, reward, comparison, selector, solver, failure recovery, natural X/Y, trajectory compression, selection, generalization, topology or dedicated operator claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-RECALL-TIMING-SOURCE-AUDIT",
+      "experiment_id": "SUBJECT-NN-RECALL-TIMING-AUDIT",
+      "class": "CONTRACT_AUDIT",
+      "status": "P1_TIMING_CONTRACT_REVALIDATED_OBSERVER_ONLY",
+      "summary": "v0.259 source-first audit follows current observation construction, carried recall consumption, SubjectVMRuntime.activate() strict-prior selection, feedback ingress, graph activation, ThoughtEvent commit and next-activation carry. Source order confirms observation input is built before carry consumption; recall selection precedes feedback and execute_activation; enabled min_age_ticks is frozen at 1 and selectors enforce event_tick <= current_tick - 1. A same-tick internal ThoughtEvent is rejected and becomes selectable at the next tick. Final ThoughtEvent append precedes carry staging, while age<=0 preserves carry, valid carry is one-shot, source event is excluded and owner identity remapping remains fail-closed.",
+      "artifacts": [
+        "src/se/runtime/subject_vm_activation.py",
+        "src/se/subject_vm/runtime.py",
+        "src/se/subject_vm/config.py",
+        "src/se/subject_vm/thought_event.py",
+        "tests/test_subject_vm_same_tick_recall_timing_source_audit.py",
+        "tests/test_subject_vm_pred_qc0_cross_tick_query_carry.py",
+        "docs/迭代/v0.259_同tick严格先验recall时序source-first审查.md",
+        "docs/PROJECT_STATUS.md",
+        "docs/SCIENTIFIC_ISSUES.md",
+        "state/governance_manifest.json",
+        "state/capability_registry.json",
+        "state/experiment_registry.json",
+        "state/hypothesis_ledger.json",
+        "state/decision_ledger.json",
+        "state/evidence_ledger.json"
+      ],
+      "result": "The new focused source-audit passes 5/5, including source-order checks, frozen min_age=1, same-tick internal-event rejection/next-tick selection, commit-after-stage ordering, one-shot age boundary and source exclusion/identity guards. No src/ or schema change was made; natural X/Y, OA0 live rerun and lightweight report remain HOLD.",
+      "claim_boundary": "Observer-only recall timing and lifecycle-contract audit; no claim of Goal persistence or completion, residual value/usefulness, reward, comparison, selector, solver, failure recovery, natural X/Y, trajectory compression, selection, generalization, topology or dedicated operator."
     }
   ]
 }

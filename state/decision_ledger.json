@@ -2423,6 +2423,16 @@
       ],
       "source_doc": "docs/迭代/v0.258_实体Goal-residual-evidence语义并存source-first审查.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-RECALL-TIMING-AUDIT",
+      "status": "P1_SOURCE_AUDIT_ONLY",
+      "decision": "v0.259 source-first 时序审查确认：`subject_vm_action_potentials()` 先构建 current observation，再消费上一 activation 的 carried recall，最后进入 `SubjectVMRuntime.activate()`；`activate()` 先执行 strict-prior recall selection，再读取 feedback，最后执行 graph activation。enabled recall 的 `min_age_ticks` 冻结为 1，因此同一 world tick 内刚提交的 internal/final ThoughtEvent 不会被下一 activation 或 internal microstep 读取；final ThoughtEvent append 后才 staging carry，carry 以 age、one-shot、(entity_id, subject_id) remap、source-event exclusion 与 fail-closed lifecycle 规则进入后续 activation。未发现 same-activation self-consumption 或 future leakage；不新增 Goal、value、comparison、selector、second memory、semantic stop 或专用 operator，自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-RECALL-TIMING-SOURCE-AUDIT"
+      ],
+      "source_doc": "docs/迭代/v0.259_同tick严格先验recall时序source-first审查.md",
+      "next_experiment_ids": []
     }
   ]
 }

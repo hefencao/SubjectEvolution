@@ -4359,6 +4359,41 @@
       "result_summary": "The source audit confirms a P1 Goal/residual/evidence owner and exposure gap: ObjectiveItem and residual transport are bounded neutral carriers, recall carry is identity/query/address structure, and no persistent Goal owner, Goal channel or semantic consumer exists. No runtime/schema change or Goal/value/comparison/selector mechanism is admitted.",
       "development_seeds": [],
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-RECALL-TIMING-AUDIT",
+      "status": "COMPLETE_SOURCE_AUDIT_TIMING_SAFE",
+      "evidence_class": "CONTRACT_AUDIT",
+      "source_doc": "docs/迭代/v0.259_同tick严格先验recall时序source-first审查.md",
+      "purpose": "Perform an observer-only source-first audit of current-observation, carried-recall, strict-prior, feedback, graph-activation and ThoughtEvent-commit ordering, with explicit same-tick internal-event and one-shot carry boundaries.",
+      "stop_conditions": [
+        "Stop if a request produced by the current activation is consumed by that activation or before the final ThoughtEvent commit.",
+        "Stop if a same-tick internal or final ThoughtEvent passes the frozen min_age_ticks=1 strict-prior boundary.",
+        "Stop if carry is rebound by dense row, residual, ordinal or source token, or survives source exclusion, death/remap, expiry or owner ambiguity.",
+        "Stop if timing remediation adds a Goal owner, semantic selector, priority/stop bit, second memory, teacher/value/Q/planner or experiment shortcut."
+      ],
+      "support_conditions": [
+        "The audit reproduces current observation input construction before carried-recall consumption and full activation.",
+        "The audit confirms recall selection precedes feedback and graph execution, and enabled recall remains strict-prior with min_age_ticks=1.",
+        "The audit confirms same-tick internal events are not selected, while a next-tick event is selectable.",
+        "The audit confirms final ThoughtEvent append precedes carry staging and carry consumption is age-bounded, one-shot, owner-matched and source-excluding.",
+        "Focused source audit, related carry regression, compileall and governance/version/documentation checks pass while natural X/Y, OA0 live rerun and lightweight reports remain HOLD."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNRECALL-A-EXPOSURE",
+        "HYP-SUBNNRECALL-B-OWNER",
+        "HYP-SUBNNRECALL-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "observer-only timing and lifecycle audit of existing ThoughtEvent arena, request/carry and SubjectVM activation owners; no runtime mechanism",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-RECALL-TIMING-SOURCE-AUDIT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "The source audit confirms a safe existing timing contract: current observation is built before carried recall is consumed, activate selects strict-prior recall before feedback and graph execution, min_age_ticks is frozen at one, same-tick internal events are rejected, and final-event commit stages carry only for a later one-shot identity-matched activation. No self-consumption, future leakage or source-exclusion failure was found; no runtime/schema change is admitted.",
+      "development_seeds": [],
+      "next_experiment_ids": []
     }
   ]
 }
