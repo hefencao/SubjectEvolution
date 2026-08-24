@@ -2454,6 +2454,16 @@
       ],
       "source_doc": "docs/迭代/v0.261_E6发射信用per-match生命周期实现.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E6-NATURAL-EXPOSURE",
+      "status": "P1_RECORDING_ONLY_NO_JOINT_CONTEXT",
+      "decision": "接受 v0.262 natural E6 exposure panel 作为 recording-only 边界证据：8 个独立 source（91001..91008）×64 ticks 在只开启既有 E6 binding/consumption/per-match lifecycle 配置时，共记录 5,770 条 candidate；471 条有 target、1,462 条有非负 argument，但 target+argument 联合为 0。由于既有 E4 exact binding 要求同一 row 同时具备 target_entity_id、非负 argument_coordinate 与非零 residual，当前自然 substrate 没有合法联合 evaluation context，E6 matched/staged/consumed 保持 0。该结果不构成 learning、value、Goal、candidate comparison、selection 或催化筛选 negative；不得放宽 E4 join、回流 observer accounting 或用 selector/Goal/reward 制造匹配。后续若要继续，必须另立 parameterized world-intent/evaluation contract，并分别验证 exposure、lifetime learning 与客观生命周期 selection。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-NATURAL-EXPOSURE"
+      ],
+      "source_doc": "docs/迭代/v0.262_E6自然evaluation_context暴露recording-only探针.md",
+      "next_experiment_ids": []
     }
   ]
 }

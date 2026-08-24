@@ -1,0 +1,55 @@
+{
+  "schema": "se-subject-vm-e6-natural-exposure-target-v1",
+  "study_id": "SUBJECT-NN-E6-NATURAL-EXPOSURE",
+  "evidence_class": "DEVELOPMENT_PROBE",
+  "base_study_id": "SUBJECT-NN-WORLD-INTENT-NATURAL-OBSERVATION",
+  "panel_seeds": [
+    91001,
+    91002,
+    91003,
+    91004,
+    91005,
+    91006,
+    91007,
+    91008
+  ],
+  "panel_ticks": 64,
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.262_E6自然evaluation_context暴露recording-only探针.md",
+      "sha256": "6337313a864b573bfbe47e7e2fb6653ec546d86d6ad3e7b9bed1ba0f1aacbf02"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_natural_exposure_v1/contract.py",
+      "sha256": "d8d3aef065af53ecb72834fa226fd78dad59b25ec38b256a33385fc67e525e2a"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_natural_exposure_v1/run_probe.py",
+      "sha256": "e1606ebfbbd22e7dcdc3d32030027167b54b5fc64e0832fea25191beef893ecf"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_natural_exposure_v1/study.json",
+      "sha256": "71a0c584a7688a525a4d2f9da985620f5fa07d1de43508bb6d75ffebf241e0c7"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/study.json",
+      "sha256": "10acaf359c36408049767e20c5ff027f8e98d0acde10f13e2a132528413765b3"
+    }
+  ],
+  "configuration_contract": {
+    "pre_mask_candidate_evaluation_enabled": true,
+    "entity_relation_working_set_enabled": true,
+    "emission_credit_capture_enabled": true,
+    "emission_credit_binding_enabled": true,
+    "emission_carrier_consumption_enabled": true,
+    "emission_carrier_lifecycle_schema": "bounded-per-match-emission-credit-lifecycle-v1",
+    "observer_accounting_feed_back": false,
+    "candidate_selection_or_ranking": false
+  },
+  "claim_boundary": "recording-only natural exposure/transport observation; no natural E6 learning, Goal/value, candidate comparison/selection, lifecycle selection or catalytic qualification",
+  "canonical_sha256": "1cfc14573b5940eca919b0df9969cb3d96728795763f987fbf9413c58f8f0bae"
+}

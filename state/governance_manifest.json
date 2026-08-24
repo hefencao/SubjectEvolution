@@ -29,6 +29,7 @@
     "docs/迭代/v0.259_同tick严格先验recall时序source-first审查.md",
     "docs/迭代/v0.260_E6发射信用carrier逐匹配staging生命周期source-first审查.md",
     "docs/迭代/v0.261_E6发射信用per-match生命周期实现.md",
+    "docs/迭代/v0.262_E6自然evaluation_context暴露recording-only探针.md",
     "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md"
   ],
   "required_machine_state": [
@@ -47,7 +48,7 @@
   },
   "active_experiment_id": "PRED-OA0",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.261_E6发射信用per-match生命周期实现.md",
+  "active_iteration_source": "docs/迭代/v0.262_E6自然evaluation_context暴露recording-only探针.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -205,7 +206,8 @@
     "DEC-SUBJECT-NN-GOAL-RESIDUAL-COEXISTENCE-AUDIT",
     "DEC-SUBJECT-NN-RECALL-TIMING-AUDIT",
     "DEC-SUBJECT-NN-E6-CARRIER-STAGING-LIFETIME-AUDIT",
-    "DEC-SUBJECT-NN-E6-CARRIER-LIFETIME-IMPLEMENTATION"
+    "DEC-SUBJECT-NN-E6-CARRIER-LIFETIME-IMPLEMENTATION",
+    "DEC-SUBJECT-NN-E6-NATURAL-EXPOSURE"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

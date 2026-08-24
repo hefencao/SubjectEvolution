@@ -3312,6 +3312,65 @@
         }
       ],
       "note": "v0.254/v0.255 source-neutral audit 已确认 generic item-to-source identity gap；v0.256 已按冻结合同复用既有 ThoughtEvent/ObjectiveItem owners，实现 bounded structural two-phase binding、pending handle、lifecycle/checkpoint/clone 与 legacy fail-closed，并通过 focused、compileall、治理/version 与 shared-runtime FULL。source identity 不进入 neural float，不新增第二 memory、Goal、selector/comparator、semantic stop 或 ASK/CONTEST/TRANSFER/REPRODUCE 专用 operator；该组件现收口为 resolved bounded component，自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD，既有窄实现保留为 fallback/control/对照。"
+    },
+    {
+      "issue_id": "ISSUE-SUBJECT-NN-E6-NATURAL-EVALUATION-CONTEXT",
+      "status": "ACTIVE_P1_JOINT_CONTEXT_MISSING",
+      "question": "在不注入答案、Goal/value/reward 或 selector 的前提下，ordinary world-intent 是否能自然产生同一 candidate 的 target+argument 联合 evaluation context，使既有 E4 exact binding 获得合法输入？",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBNNE6NATURAL-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "SUPPORTED_MISSING_JOINT_EVALUATION_CONTEXT",
+          "statement": "v0.262 的 8×64 recording-only panel 记录到 471 条 target-addressed candidate 与 1,462 条带非负 argument 的 candidate，但同一 candidate 的交集为 0；自然 producer 没有把 E4 所需的两类中性 context 联合暴露。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-E6-NATURAL-EXPOSURE"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNE6NATURAL-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "OPEN_PARAMETERIZED_WORLD_INTENT_EVALUATION_OWNER",
+          "statement": "v0.261 已关闭 E3/E4/E5 carrier lifetime owner，但当前 natural path 没有能从 ordinary world 生成并保持 target+argument 联合 evaluation context 的通用 producer/owner；不能用放宽 join 或 observer 回流替代。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-E6-CARRIER-LIFETIME-IMPLEMENTATION",
+            "EVID-SUBJECT-NN-E6-NATURAL-EXPOSURE"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNE6NATURAL-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NOT_TESTED_VALUE_NEUTRAL_PANEL",
+          "statement": "本 panel 只记录中性 target/argument exposure 与 transport accounting，不测试 residual relevance、Goal、value、reward、usefulness 或 completion。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-E6-NATURAL-EXPOSURE"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNE6NATURAL-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_RECORDING_ONLY",
+          "statement": "固定 8-source、64-tick recording-only panel 没有 lifetime learning、跨代 selection 或 candidate comparison；selection pressure 不在本观察范围内。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-E6-NATURAL-EXPOSURE"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNE6NATURAL-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "SUPPORTED_FAIL_CLOSED_NO_JOINT_CONTEXT",
+          "statement": "既有 E4 contract 对 target_entity_id、argument_coordinate 与 residual 的联合 exact match 保持 fail-closed；当前 0 个联合 candidate 不能被 row、ordinal、ordinary success/failure 或 residual 猜测为可匹配 context。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-E6-NATURAL-EXPOSURE"
+          ],
+          "next_experiment_ids": []
+        }
+      ],
+      "note": "v0.262 是 study-local recording-only exposure boundary，不是 learning/selection negative。后续若继续，只能另立 parameterized world-intent/evaluation contract，并在 exposure、lifetime learning 与客观 lifecycle selection 之间保持独立证据链；不得放宽 E4 join、回流 observer accounting、注入 Goal/value/reward 或新增 selector。"
     }
   ],
   "mechanism_proposals": [

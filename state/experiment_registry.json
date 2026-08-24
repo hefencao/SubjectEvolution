@@ -4471,6 +4471,68 @@
       "result_summary": "The default-off per-match lifecycle component is supported only as a neutral shared-runtime carrier boundary. The linked implementation evidence records 66 focused tests passed, compileall and 41 governance/version/documentation tests passed, plus impact-required bounded FULL complete=true/passed=true for 276 core test files and 60/60 batches with source fingerprint e7d433f2b86c28cd4df5807e5d66c8d5ccd9ab714fa73291d30685146d04f022. No natural E6 consumption, emission learning, Goal/value, candidate comparison/selection, natural X/Y, OA0 live rerun, lightweight report or catalytic qualification is authorized.",
       "development_seeds": [],
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-E6-NATURAL-EXPOSURE",
+      "status": "COMPLETE_RECORDING_ONLY_NO_JOINT_CONTEXT",
+      "evidence_class": "DEVELOPMENT_PROBE",
+      "source_doc": "docs/迭代/v0.262_E6自然evaluation_context暴露recording-only探针.md",
+      "purpose": "Run a study-local recording-only natural trajectory panel with the existing E6 per-match lifecycle enabled, to determine whether ordinary candidate transport naturally exposes a jointly identifiable target and argument evaluation context without injecting Goal, value, reward, selector or an experiment answer.",
+      "stop_conditions": [
+        "Stop if the runner selects, ranks, rewrites or filters candidates from observer counters, residuals, success/failure or target provenance.",
+        "Stop if X/Y/A/B, Goal, correct target/query/Action, value, reward, priority or semantic stop enters SubjectVM input.",
+        "Stop if observer accounting feeds graph, policy, world arbitration or learning, or if any panel rate changes runtime configuration, capacity, horizon, policy or learning.",
+        "Stop if matched, staged, consumed or ordinary feedback updates are interpreted as natural learning, candidate usefulness, selection or catalytic qualification."
+      ],
+      "support_conditions": [
+        "Reuse the frozen role-neutral natural observer, entity/relation working-set, pre-mask candidate evaluation and stable target/argument/provenance recording paths.",
+        "Enable only the already-supported E6 binding, consumption and bounded per-match lifecycle configuration; keep observer accounting sidecar-only and candidate selection/ranking disabled.",
+        "Verify the canonical target source identity before every source run and preserve all missing, unmatched, non-comparable and ordinary feedback records.",
+        "The 8-source, 64-tick panel is independently aggregated from raw observation reports; no natural capability, learning, value or selection claim is made."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNE6PROBE-A-EXPOSURE",
+        "HYP-SUBNNE6PROBE-B-OWNER",
+        "HYP-SUBNNE6PROBE-C-VALUE",
+        "HYP-SUBNNE6PROBE-D-SELECTION",
+        "HYP-SUBNNE6PROBE-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "study-local recording-only natural evaluation-context and E6 exposure observation; no shared-runtime mechanism, semantic consumer or parameterized world-intent implementation",
+      "protocol": {
+        "base_study_id": "SUBJECT-NN-WORLD-INTENT-NATURAL-OBSERVATION",
+        "development_seeds": [
+          91001,
+          91002,
+          91003,
+          91004,
+          91005,
+          91006,
+          91007,
+          91008
+        ],
+        "ticks_per_source": 64,
+        "target_path": "studies/d1z_subject_vm_e6_natural_exposure_v1/target.json",
+        "target_identity": "1cfc14573b5940eca919b0df9969cb3d96728795763f987fbf9413c58f8f0bae",
+        "result_root_policy": "project-external"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-NATURAL-EXPOSURE"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "The 8-source × 64-tick panel records 5,770 candidate emissions: 471 target-addressed, 1,462 with a non-negative argument coordinate, and zero with both on the same candidate. Existing E4 exact binding therefore receives no jointly identifiable natural evaluation context; E6 matched/staged/consumed are all zero. The result is a recording-only exposure boundary, not a learning, value, selection or catalytic negative.",
+      "development_seeds": [
+        91001,
+        91002,
+        91003,
+        91004,
+        91005,
+        91006,
+        91007,
+        91008
+      ],
+      "next_experiment_ids": []
     }
   ]
 }

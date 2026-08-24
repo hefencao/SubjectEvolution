@@ -1,0 +1,45 @@
+{
+  "schema": "se-subject-vm-e6-natural-exposure-study-v1",
+  "study_id": "SUBJECT-NN-E6-NATURAL-EXPOSURE",
+  "status": "RECORDING_ONLY_DESIGN",
+  "runner": "run_probe.py",
+  "base_study": "studies/d1z_subject_vm_natural_trajectory_observation_v1",
+  "purpose": "Expose the existing natural pre-mask Objective-Fact context to the admitted E6 per-match lifecycle and record exact runtime-owned scheduling/lifecycle accounting without adding a selector or semantic consumer.",
+  "production_runtime_modified": false,
+  "founder_wiring": false,
+  "semantic_roles_preinstalled": false,
+  "observer_selection_oracle": false,
+  "goal_value_solver_injected": false,
+  "panel": {
+    "backend": "cpu",
+    "seeds": [91001, 91002, 91003, 91004, 91005, 91006, 91007, 91008],
+    "ticks_per_seed": 64,
+    "initial_entities": 24,
+    "max_entities": 64
+  },
+  "configuration_contract": {
+    "reuse_existing_pre_mask_candidate_evaluation": true,
+    "reuse_existing_entity_relation_working_set": true,
+    "reuse_existing_candidate_target_argument_provenance": true,
+    "enable_existing_emission_credit_capture": true,
+    "enable_existing_emission_credit_binding": true,
+    "enable_existing_emission_carrier_consumption": true,
+    "enable_existing_per_match_lifecycle": true,
+    "emission_carrier_lifecycle_schema": "bounded-per-match-emission-credit-lifecycle-v1",
+    "observer_accounting_feed_back": false,
+    "candidate_selection_or_ranking": false
+  },
+  "stop_conditions": [
+    "Stop if observer fields or hit rates choose/rank/rewrite a candidate or target.",
+    "Stop if X/Y/A/B, Goal, correct target/query/Action, value, reward, priority or semantic stop enters SubjectVM input.",
+    "Stop if unmatched/stale/row/ordinal/owner-invalid lifecycle state reaches support or if observer accounting feeds back into graph, policy, world or learning.",
+    "Stop if matched/staged/consumed is interpreted as learning, usefulness, selection or catalytic qualification."
+  ],
+  "recording_conditions": [
+    "Record every seed and tick, including empty, silent, ambiguous, stale and failed rows.",
+    "Record existing candidate target/argument and intent/settlement provenance only from runtime owners.",
+    "Record scheduling, lifecycle, legacy carrier and ordinary feedback accounting separately with cumulative and per-tick deltas.",
+    "Write only to a fresh project-external output root."
+  ],
+  "claim_boundary": "Recording-only natural exposure/transport observation. No natural E6 learning, Goal/value, candidate comparison/selection, lifecycle selection, generalization, topology or catalytic qualification claim."
+}

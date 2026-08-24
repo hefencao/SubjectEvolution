@@ -3775,6 +3775,27 @@
       ],
     "result": "The E3/E4/E5/E6/R5/version focused slice is 66 passed; compileall and the governance/version/documentation focused suite (41 passed) are green. The impact-required bounded FULL is complete=true, passed=true for 276 core test files in 60/60 batches with no failed batch; source fingerprint is e7d433f2b86c28cd4df5807e5d66c8d5ccd9ab714fa73291d30685146d04f022. The component remains default-off and COMPONENT_SUPPORTED only. Natural E6 consumption, emission learning, Goal/value, candidate comparison/selection, parameterized world intent, natural X/Y, OA0 live rerun, lightweight reports and catalytic qualification remain unauthorized/HOLD.",
       "claim_boundary": "Default-off shared-runtime neutral E6 carrier lifecycle implementation only; no natural evaluation context, natural carrier consumption, emission learning, Goal persistence/completion, residual usefulness/value/reward, candidate comparison/selection, solver/planning/Q, failure recovery, trajectory compression, lifecycle selection, generalization, topology or catalytic qualification claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-E6-NATURAL-EXPOSURE",
+      "experiment_id": "SUBJECT-NN-E6-NATURAL-EXPOSURE",
+      "class": "RECORDING_ONLY_PANEL",
+      "status": "SUPPORTED_EXPOSURE_BOUNDARY_NO_JOINT_CONTEXT",
+      "summary": "The frozen 8-source × 64-tick natural panel records 5,770 candidate emissions, 471 target-addressed candidates and 1,462 candidates with a non-negative argument coordinate, but zero candidates with both target and argument. Existing E4 exact binding therefore receives no jointly identifiable natural evaluation context. Scheduling totals are matched=0, no_matching_emission=40, not_comparable=223, missing_context=7,601 and missing_target_provenance=4,141; E6 staged/consumed are both zero. Ordinary feedback still updates 510 nodes and 1,441 edges through its existing path, while observer accounting does not feed back and candidate selection/ranking is disabled.",
+      "artifacts": [
+        "docs/results/SUBJECT_NN_E6_NATURAL_EXPOSURE_OBSERVER.md",
+        "docs/迭代/v0.262_E6自然evaluation_context暴露recording-only探针.md",
+        "studies/d1z_subject_vm_e6_natural_exposure_v1/README.md",
+        "studies/d1z_subject_vm_e6_natural_exposure_v1/contract.py",
+        "studies/d1z_subject_vm_e6_natural_exposure_v1/run_probe.py",
+        "studies/d1z_subject_vm_e6_natural_exposure_v1/study.json",
+        "studies/d1z_subject_vm_e6_natural_exposure_v1/target.json",
+        "studies/d1z_subject_vm_e6_natural_exposure_v1/LOCAL_RUN_COMMANDS.md",
+        "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+        "src/se/subject_vm/settlement_credit_binding.py"
+      ],
+      "result": "The target identity is 1cfc14573b5940eca919b0df9969cb3d96728795763f987fbf9413c58f8f0bae. The panel is recording-only: natural_capability_qualification=false, observer_accounting_feed_back=false and candidate_selection_or_ranking=false. The target+argument joint exposure count is zero, so the result confirms an unresolved natural evaluation-context exposure boundary rather than a natural learning or selection negative.",
+      "claim_boundary": "No natural E6 carrier-consumption, emission-learning, Goal/value, candidate comparison/selection, lifecycle selection, catalytic qualification, natural X/Y, solver, planning, generalization or topology claim. Do not relax the exact E4 join or feed observer fields back into the network."
     }
   ]
 }
