@@ -1134,7 +1134,7 @@ def _record_objective_item_operations(
 
     if not rows_out:
         return
-    runtime.record_objective_items(
+    assigned_item_ids = runtime.record_objective_items(
         rows=np.asarray(rows_out, dtype=np.int32),
         item_ids=np.zeros(len(rows_out), dtype=np.uint64),
         parent_item_ids=np.asarray(parent_ids_out, dtype=np.uint64),
@@ -1156,6 +1156,10 @@ def _record_objective_item_operations(
         relation_reference_event_ids=np.asarray(
             relation_event_ids_out, dtype=np.uint64
         ),
+    )
+    runtime.attach_pending_objective_item_ids(
+        rows=np.asarray(rows_out, dtype=np.int32),
+        item_ids=np.asarray(assigned_item_ids, dtype=np.uint64),
     )
 
 

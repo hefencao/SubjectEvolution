@@ -1052,6 +1052,28 @@
       ],
       "supports": "The default-off objective-item-relation-context input schema appends a bounded relation-slot one-hot after the existing neutral facts, target-slot, parent-slot and candidate-context segments. Only an exact current (slot,event_id) match sets the segment; mismatch, stale/dead/remapped/evicted, out-of-range, empty or ambiguous relation sidecars remain all-zero, and relation clear/eviction clears the bound item sidecar.",
       "does_not_support": "Relation inference or endpoint choice, Goal persistence or completion, residual relevance/value/reward, candidate comparison/ranking/priority, prediction/value learning, generic request/contest/transfer/reproduction operators, natural X/Y→A→B, failure-conditioned recovery, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Relation slot order is structural position rather than priority; old schemas, checkpoint/clone and narrow fallback/control paths remain unchanged; natural X/Y/OA0/report qualification remains HOLD."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "owner": "Existing SubjectVMEntityRelationWorkingSetOwner, ObjectiveItem pending metadata and SubjectVMThoughtEventArena commit owners; structural provenance only, no neural consumer, selector or Goal owner",
+      "source_docs": [
+        "docs/迭代/v0.256_实体ObjectiveItem来源身份generic-carrier实现准入.md",
+        "docs/ARCHITECTURE.md",
+        "docs/PARTITIONED_SUBJECT_GRAPH_VM.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md",
+        "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
+        "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
+        "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
+        "docs/alignment/PROCESS_CREDIT_TEACHER_ALIGNMENT.md"
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY-AUDIT",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER-ADMISSION",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER-IMPLEMENTATION"
+      ],
+      "supports": "A default-off shared-runtime generic provenance carrier returns owner-issued ObjectiveItem handles, preserves them through pending activation subset/merge, and after a successful exact same-row/entity/subject/tick internal or final ThoughtEventArena commit binds the returned event ID as structural source_event_id/source_event_tick/source_event_kind. Internal/final source kind, item/event lifecycle, stale/dead/remapped/evicted/ambiguous references, row drift, checkpoint/restore/clone and old snapshots are fail-closed; source sidecars are excluded from neural ObjectiveItem features and complete activation floats.",
+      "does_not_support": "Goal persistence or completion, source-token semantics, residual relevance/value/reward, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operators, natural X/Y→A→B, failure-conditioned recovery, solver/planning/value/Q, trajectory compression, selection, generalization or topology. It does not make the Subject Graph consume source identity; existing narrow routes remain fallback/control/对照, and natural X/Y/OA0/report qualification remains HOLD."
     }
   ]
 }

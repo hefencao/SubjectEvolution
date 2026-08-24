@@ -2388,6 +2388,20 @@
         "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY-AUDIT"
       ],
     "source_doc": "docs/迭代/v0.255_实体ObjectiveItem来源身份generic-carrier准入治理.md",
+      "next_experiment_ids": [
+        "SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER"
+      ]
+    },
+  {
+    "id": "DEC-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER",
+    "status": "P1_COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+    "decision": "确认 v0.256 的最小 generic carrier 已实现并通过验证：复用既有 ObjectiveItem working-set owner 与 ThoughtEventArena；owner 返回实际 item identity，pending activation metadata 显式携带 item handle，并只在 `commit_internal_thought_events()` 或 `commit_objective_events()` 成功写入同一 row/entity/subject/tick 的 event 后，以 arena 返回的 exact event ID 写入 structural `source_event_id/source_event_tick/source_event_kind` sidecar。event/item 任一侧失效、row drift、subject remap、tick mismatch、重复或 ambiguous 均保持 unbound/fail-closed。focused 生命周期/兼容性、compileall、治理/版本检查与 shared-runtime bounded FULL（271 core files、59/59 batches、source fingerprint `350395356261babeb0064cec95887053d199360147c18dd9ac898cdf268bc316`）通过；FULL 以 `d3b63096` 隔离 main 中既有 commit-cohesion 历史违规。不得扩展 neural width，不得回灌 raw token，不得新增第二 memory、Goal/Teacher/Q/planner/rollout、selector/comparator、priority、semantic stop 或 ASK/CONTEST/TRANSFER/REPRODUCE 专用 operator；旧 schema、disabled、checkpoint/clone、policy/world/request 语义保持不变。自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY-AUDIT",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER-ADMISSION",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER-IMPLEMENTATION"
+      ],
+      "source_doc": "docs/迭代/v0.256_实体ObjectiveItem来源身份generic-carrier实现准入.md",
       "next_experiment_ids": []
     }
   ]

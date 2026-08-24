@@ -36,6 +36,9 @@ ENTITY_RELATION_WORKING_SET_SCHEMA = ENTITY_RELATION_WORKING_SET_SCHEMA_V1
 SUBJECT_VM_CANDIDATE_RESULT_ARGUMENT_WIDTH = 8
 SUBJECT_VM_OBJECTIVE_ITEM_ARGUMENT_WIDTH = SUBJECT_VM_CANDIDATE_RESULT_ARGUMENT_WIDTH
 SUBJECT_VM_OBJECTIVE_ITEM_ID_START = 1 << 48
+SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_KIND_NONE = np.int8(0)
+SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_KIND_INTERNAL = np.int8(1)
+SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_KIND_FINAL = np.int8(2)
 ENTITY_REFERENCE_FEATURE_NAMES = (
     "present",
     "observed-current",
@@ -73,6 +76,8 @@ class SubjectVMEntityRelationWorkingSetAccounting:
     objective_item_relation_drops: int = 0
     objective_item_feedback_writes: int = 0
     objective_item_feedback_drops: int = 0
+    objective_item_source_writes: int = 0
+    objective_item_source_drops: int = 0
     resolved_entity_operations: int = 0
     ambiguous_entity_operations: int = 0
     resolved_relation_operations: int = 0
@@ -123,6 +128,9 @@ class SubjectVMEntityRelationWorkingSetView:
     objective_item_argument_values: np.ndarray
     objective_item_cognition_ordinals: np.ndarray
     objective_item_emission_sequences: np.ndarray
+    objective_item_source_event_ids: np.ndarray
+    objective_item_source_event_ticks: np.ndarray
+    objective_item_source_kinds: np.ndarray
     objective_item_feedback_valid: np.ndarray
     objective_item_feedback_event_ids: np.ndarray
     objective_item_feedback_ticks: np.ndarray
@@ -224,6 +232,15 @@ class SubjectVMEntityRelationWorkingSetView:
         )
         item_sequences = np.asarray(
             self.objective_item_emission_sequences, dtype=np.uint64
+        )
+        item_source_event_ids = np.asarray(
+            self.objective_item_source_event_ids, dtype=np.uint64
+        )
+        item_source_event_ticks = np.asarray(
+            self.objective_item_source_event_ticks, dtype=np.int64
+        )
+        item_source_kinds = np.asarray(
+            self.objective_item_source_kinds, dtype=np.int8
         )
         item_feedback_valid = np.asarray(
             self.objective_item_feedback_valid, dtype=bool
@@ -331,6 +348,9 @@ class SubjectVMEntityRelationWorkingSetView:
             ("objective_item_action_ids", item_actions),
             ("objective_item_cognition_ordinals", item_ordinals),
             ("objective_item_emission_sequences", item_sequences),
+            ("objective_item_source_event_ids", item_source_event_ids),
+            ("objective_item_source_event_ticks", item_source_event_ticks),
+            ("objective_item_source_kinds", item_source_kinds),
             ("objective_item_feedback_valid", item_feedback_valid),
             ("objective_item_feedback_event_ids", item_feedback_event_ids),
             ("objective_item_feedback_ticks", item_feedback_ticks),
@@ -382,6 +402,31 @@ class SubjectVMEntityRelationWorkingSetView:
             raise ValueError("empty objective items require empty cognition ordinals")
         if np.any(item_sequences[item_present] == 0) or np.any(item_sequences[~item_present] != 0):
             raise ValueError("working-set objective-item emission sequence is invalid")
+        source_present = item_source_event_ids != 0
+        if np.any(source_present & ~item_present):
+            raise ValueError("working-set objective-item source cannot bind an empty item")
+        if np.any(item_source_event_ticks[source_present] < 0) or np.any(
+            item_source_event_ticks[~source_present] != -1
+        ):
+            raise ValueError("working-set objective-item source ticks do not match occupancy")
+        if np.any(item_source_event_ticks[source_present] > now):
+            raise ValueError("working-set objective-item source cannot come from the future")
+        if np.any(~source_present & (item_source_kinds != SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_KIND_NONE)):
+            raise ValueError("empty objective-item source requires no lifecycle kind")
+        if np.any(
+            source_present
+            & ~np.isin(
+                item_source_kinds,
+                np.asarray(
+                    [
+                        SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_KIND_INTERNAL,
+                        SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_KIND_FINAL,
+                    ],
+                    dtype=np.int8,
+                ),
+            )
+        ):
+            raise ValueError("working-set objective-item source lifecycle kind is invalid")
         feedback_present = item_feedback_event_ids != 0
         if np.any(item_feedback_valid != feedback_present):
             raise ValueError("working-set objective-item feedback validity does not match identity")
@@ -426,6 +471,12 @@ class SubjectVMEntityRelationWorkingSetView:
                             raise ValueError(
                                 "working-set objective-item parent must be retained in the same row"
                             )
+                source_ids = item_source_event_ids[batch_index, active_items]
+                source_ids = source_ids[source_ids != 0]
+                if np.unique(source_ids).size != source_ids.size:
+                    raise ValueError(
+                        "working-set objective-item source event identities must be unique"
+                    )
         if np.any(~np.isfinite(energy)) or np.any(energy < 0.0):
             raise ValueError("working-set objective fact values must be finite and non-negative")
         if np.any(energy[~fact_present] != 0.0):
@@ -531,6 +582,9 @@ class SubjectVMEntityRelationWorkingSetView:
             objective_item_argument_values=item_values.copy(),
             objective_item_cognition_ordinals=item_ordinals.copy(),
             objective_item_emission_sequences=item_sequences.copy(),
+            objective_item_source_event_ids=item_source_event_ids.copy(),
+            objective_item_source_event_ticks=item_source_event_ticks.copy(),
+            objective_item_source_kinds=item_source_kinds.copy(),
             objective_item_feedback_valid=item_feedback_valid.copy(),
             objective_item_feedback_event_ids=item_feedback_event_ids.copy(),
             objective_item_feedback_ticks=item_feedback_ticks.copy(),
@@ -1007,6 +1061,15 @@ class SubjectVMEntityRelationWorkingSetOwner:
         self.objective_item_emission_sequence = np.zeros(
             (r, item_capacity), dtype=np.uint64
         )
+        self.objective_item_source_event_id = np.zeros(
+            (r, item_capacity), dtype=np.uint64
+        )
+        self.objective_item_source_event_tick = np.full(
+            (r, item_capacity), -1, dtype=np.int64
+        )
+        self.objective_item_source_kind = np.zeros(
+            (r, item_capacity), dtype=np.int8
+        )
         self.objective_item_feedback_valid = np.zeros((r, item_capacity), dtype=bool)
         self.objective_item_feedback_event_id = np.zeros(
             (r, item_capacity), dtype=np.uint64
@@ -1059,6 +1122,9 @@ class SubjectVMEntityRelationWorkingSetOwner:
             "objective_item_argument_value",
             "objective_item_cognition_ordinal",
             "objective_item_emission_sequence",
+            "objective_item_source_event_id",
+            "objective_item_source_event_tick",
+            "objective_item_source_kind",
             "objective_item_feedback_valid",
             "objective_item_feedback_event_id",
             "objective_item_feedback_tick",
@@ -1146,6 +1212,13 @@ class SubjectVMEntityRelationWorkingSetOwner:
         self.candidate_result_argument_value[row, slot] = 0.0
         self.candidate_result_cognition_ordinal[row, slot] = 0
 
+    def _clear_objective_item_source_binding(self, row: int, slot: int) -> None:
+        self.objective_item_source_event_id[row, slot] = 0
+        self.objective_item_source_event_tick[row, slot] = -1
+        self.objective_item_source_kind[row, slot] = (
+            SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_KIND_NONE
+        )
+
     def _clear_objective_item_slot(self, row: int, slot: int) -> None:
         """Clear one ObjectiveItem and its structural continuation sidecars."""
 
@@ -1165,6 +1238,7 @@ class SubjectVMEntityRelationWorkingSetOwner:
         self.objective_item_argument_value[row, slot] = 0.0
         self.objective_item_cognition_ordinal[row, slot] = 0
         self.objective_item_emission_sequence[row, slot] = 0
+        self._clear_objective_item_source_binding(row, slot)
         self.objective_item_feedback_valid[row, slot] = False
         self.objective_item_feedback_event_id[row, slot] = 0
         self.objective_item_feedback_tick[row, slot] = -1
@@ -1263,6 +1337,7 @@ class SubjectVMEntityRelationWorkingSetOwner:
                 "objective_item_last_seen_tick",
                 "objective_item_relation_reference_slot",
                 "objective_item_feedback_tick",
+                "objective_item_source_event_tick",
             }:
                 array[normalized] = -1
             elif name in {
@@ -1766,7 +1841,7 @@ class SubjectVMEntityRelationWorkingSetOwner:
         tick: int,
         relation_reference_slots: np.ndarray | None = None,
         relation_reference_event_ids: np.ndarray | None = None,
-    ) -> None:
+    ) -> np.ndarray:
         """Append or update generic neutral ObjectiveItems in emission order.
 
         ``item_ids == 0`` requests a new owner-issued identity.  A non-zero
@@ -1779,6 +1854,7 @@ class SubjectVMEntityRelationWorkingSetOwner:
 
         normalized = self._rows(rows)
         count = int(normalized.size)
+        assigned_item_ids = np.zeros(count, dtype=np.uint64)
         item_values = np.asarray(item_ids, dtype=np.uint64)
         parent_values = np.asarray(parent_item_ids, dtype=np.uint64)
         kind_values = np.asarray(item_kinds, dtype=np.int16)
@@ -1839,7 +1915,7 @@ class SubjectVMEntityRelationWorkingSetOwner:
         self._expire_objective_items(normalized, tick=now, live=live)
         if self.objective_item_capacity == 0:
             self.accounting.objective_item_drops += int(np.count_nonzero(present_values))
-            return
+            return assigned_item_ids
 
         for index, row_value in enumerate(normalized.tolist()):
             row = int(row_value)
@@ -1934,9 +2010,19 @@ class SubjectVMEntityRelationWorkingSetOwner:
                 ):
                     self.accounting.objective_item_drops += 1
                     continue
+                if (
+                    int(self.objective_item_source_event_id[row, slot]) != 0
+                    and int(self.objective_item_source_event_tick[row, slot]) != now
+                ):
+                    # An exact source event belongs to the item write tick.  A
+                    # later continuation refresh must not leave the old event
+                    # looking like the source of the refreshed item.
+                    self._clear_objective_item_source_binding(row, slot)
+                    self.accounting.objective_item_source_drops += 1
                 self.objective_item_feasible[row, slot] = bool(feasible_values[index])
                 self.objective_item_residual[row, slot] = np.float32(residual_values[index])
                 self.objective_item_last_seen_tick[row, slot] = np.int64(now)
+                assigned_item_ids[index] = np.uint64(item_id)
                 self.accounting.objective_item_updates += 1
                 continue
 
@@ -1986,7 +2072,140 @@ class SubjectVMEntityRelationWorkingSetOwner:
             self.objective_item_argument_value[row, slot] = values[index]
             self.objective_item_cognition_ordinal[row, slot] = np.int32(ordinals[index])
             self.objective_item_emission_sequence[row, slot] = np.uint64(sequence)
+            assigned_item_ids[index] = np.uint64(new_id)
             self.accounting.objective_item_writes += 1
+
+        return assigned_item_ids
+
+    def bind_objective_item_sources(
+        self,
+        *,
+        rows: np.ndarray,
+        item_ids: np.ndarray,
+        event_ids: np.ndarray,
+        event_ticks: np.ndarray,
+        source_kinds: np.ndarray,
+    ) -> np.ndarray:
+        """Bind exact committed ThoughtEvent identities to owner-issued items.
+
+        This is the second phase of the generic source carrier.  The caller
+        must supply identities returned by the existing owners; this method
+        never creates an item, searches by ordinal, or chooses a nearby event.
+        """
+
+        normalized = self._rows(rows)
+        count = int(normalized.size)
+        item_values = np.asarray(item_ids, dtype=np.uint64)
+        event_values = np.asarray(event_ids, dtype=np.uint64)
+        tick_values = np.asarray(event_ticks, dtype=np.int64)
+        kind_values = np.asarray(source_kinds, dtype=np.int8)
+        if any(
+            value.shape != (count,)
+            for value in (item_values, event_values, tick_values, kind_values)
+        ):
+            raise ValueError("working-set objective-item source arrays must align")
+        bound = np.zeros(count, dtype=bool)
+        if self.objective_item_capacity == 0:
+            self.accounting.objective_item_source_drops += int(
+                np.count_nonzero(item_values | event_values)
+            )
+            return bound
+        valid_kinds = {
+            int(SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_KIND_INTERNAL),
+            int(SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_KIND_FINAL),
+        }
+        seen_item_ids: set[int] = set()
+        seen_event_ids: set[int] = set()
+        for index, row_value in enumerate(normalized.tolist()):
+            row = int(row_value)
+            item_id = int(item_values[index])
+            event_id = int(event_values[index])
+            source_tick = int(tick_values[index])
+            source_kind = int(kind_values[index])
+            if item_id == 0 and event_id == 0:
+                if source_tick != -1 or source_kind != int(
+                    SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_KIND_NONE
+                ):
+                    self.accounting.objective_item_source_drops += 1
+                continue
+            if item_id == 0 or event_id == 0 or source_tick < 0 or source_kind not in valid_kinds:
+                self.accounting.objective_item_source_drops += 1
+                continue
+            if item_id in seen_item_ids or event_id in seen_event_ids:
+                self.accounting.objective_item_source_drops += 1
+                continue
+            seen_item_ids.add(item_id)
+            seen_event_ids.add(event_id)
+            bound_event_slots = np.flatnonzero(
+                self.objective_item_valid[row]
+                & (self.objective_item_source_event_id[row] == np.uint64(event_id))
+            )
+            if bound_event_slots.size:
+                if bound_event_slots.size != 1 or int(
+                    self.objective_item_identity[row, int(bound_event_slots[0])]
+                ) != item_id:
+                    # An event identity is exact within its owner row.  Do not
+                    # let a second item alias it, even across separate calls.
+                    self.accounting.objective_item_source_drops += 1
+                    continue
+            locations = self._objective_item_locations(item_id)
+            if len(locations) != 1 or locations[0][0] != row:
+                self.accounting.objective_item_source_drops += 1
+                continue
+            slot = int(locations[0][1])
+            if int(self.objective_item_last_seen_tick[row, slot]) != source_tick:
+                self.accounting.objective_item_source_drops += 1
+                continue
+            existing_id = int(self.objective_item_source_event_id[row, slot])
+            existing_tick = int(self.objective_item_source_event_tick[row, slot])
+            existing_kind = int(self.objective_item_source_kind[row, slot])
+            if existing_id != 0:
+                if (
+                    existing_id == event_id
+                    and existing_tick == source_tick
+                    and existing_kind == source_kind
+                ):
+                    bound[index] = True
+                else:
+                    self.accounting.objective_item_source_drops += 1
+                continue
+            self.objective_item_source_event_id[row, slot] = np.uint64(event_id)
+            self.objective_item_source_event_tick[row, slot] = np.int64(source_tick)
+            self.objective_item_source_kind[row, slot] = np.int8(source_kind)
+            self.accounting.objective_item_source_writes += 1
+            bound[index] = True
+        return bound
+
+    def reconcile_objective_item_sources(
+        self,
+        rows: np.ndarray,
+        *,
+        valid_event_ids_by_row: dict[int, np.ndarray | set[int]],
+    ) -> int:
+        """Clear source sidecars whose exact event is no longer retained."""
+
+        normalized = self._rows(rows)
+        cleared = 0
+        if self.objective_item_capacity == 0:
+            return cleared
+        for row_value in normalized.tolist():
+            row = int(row_value)
+            valid_ids = {
+                int(value)
+                for value in valid_event_ids_by_row.get(row, ())
+                if int(value) != 0
+            }
+            source_slots = np.flatnonzero(
+                self.objective_item_valid[row]
+                & (self.objective_item_source_event_id[row] != 0)
+            )
+            for slot in source_slots.tolist():
+                if int(self.objective_item_source_event_id[row, slot]) in valid_ids:
+                    continue
+                self._clear_objective_item_source_binding(row, int(slot))
+                self.accounting.objective_item_source_drops += 1
+                cleared += 1
+        return cleared
 
     def record_objective_item_feedback(
         self,
@@ -2214,6 +2433,13 @@ class SubjectVMEntityRelationWorkingSetOwner:
             objective_item_emission_sequences=self.objective_item_emission_sequence[
                 normalized
             ].copy(),
+            objective_item_source_event_ids=self.objective_item_source_event_id[
+                normalized
+            ].copy(),
+            objective_item_source_event_ticks=self.objective_item_source_event_tick[
+                normalized
+            ].copy(),
+            objective_item_source_kinds=self.objective_item_source_kind[normalized].copy(),
             objective_item_feedback_valid=self.objective_item_feedback_valid[
                 normalized
             ].copy(),
@@ -2259,6 +2485,28 @@ class SubjectVMEntityRelationWorkingSetOwner:
                     ].tolist()
                 ):
                     raise ValueError("working-set objective-item parent identity is stale")
+                source_id = int(self.objective_item_source_event_id[row, slot])
+                source_tick = int(self.objective_item_source_event_tick[row, slot])
+                source_kind = int(self.objective_item_source_kind[row, slot])
+                if source_id == 0:
+                    if source_tick != -1 or source_kind != int(
+                        SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_KIND_NONE
+                    ):
+                        raise ValueError(
+                            "working-set objective-item source binding is not empty"
+                        )
+                elif (
+                    source_tick < 0
+                    or source_tick != int(self.objective_item_last_seen_tick[row, slot])
+                    or source_kind
+                    not in {
+                        int(SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_KIND_INTERNAL),
+                        int(SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_KIND_FINAL),
+                    }
+                ):
+                    raise ValueError(
+                        "working-set objective-item source binding is invalid"
+                    )
                 relation_slot = int(
                     self.objective_item_relation_reference_slot[row, slot]
                 )
@@ -2347,6 +2595,9 @@ class SubjectVMEntityRelationWorkingSetOwner:
         optional_objective_names = {
             "objective_item_relation_reference_slot",
             "objective_item_relation_event_id",
+            "objective_item_source_event_id",
+            "objective_item_source_event_tick",
+            "objective_item_source_kind",
         }
         required_objective_names = objective_names - optional_objective_names
         if owner.objective_item_capacity > 0 and not required_objective_names.issubset(arrays):
@@ -2407,6 +2658,9 @@ class SubjectVMEntityRelationWorkingSetOwner:
             ),
             "retained_objective_items": int(
                 np.count_nonzero(self.objective_item_valid)
+            ),
+            "retained_objective_item_sources": int(
+                np.count_nonzero(self.objective_item_source_event_id)
             ),
             "retained_objective_item_feedback": int(
                 np.count_nonzero(self.objective_item_feedback_valid)
@@ -2655,6 +2909,9 @@ __all__ = [
     "SUBJECT_VM_CANDIDATE_RESULT_ARGUMENT_WIDTH",
     "SUBJECT_VM_OBJECTIVE_ITEM_ARGUMENT_WIDTH",
     "SUBJECT_VM_OBJECTIVE_ITEM_ID_START",
+    "SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_KIND_NONE",
+    "SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_KIND_INTERNAL",
+    "SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_KIND_FINAL",
     "SubjectVMEntityRelationWorkingSetAccounting",
     "SubjectVMEntityRelationWorkingSetOwner",
     "SubjectVMEntityRelationWorkingSetView",

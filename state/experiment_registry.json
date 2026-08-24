@@ -1,7 +1,9 @@
 {
   "format_version": 1,
   "active_experiment_id": "PRED-OA0",
-  "next_experiment_ids": [],
+  "next_experiment_ids": [
+    "SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER"
+  ],
   "experiments": [
     {
       "id": "SG-55",
@@ -3144,7 +3146,7 @@
     },
     {
       "id": "SUBJECT-NN-E3",
-      "status": "ADMITTED_DESIGN_FROZEN_IMPLEMENTATION_PENDING",
+      "status": "IMPLEMENTATION_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
       "evidence_class": "ENGINEERING_COMPONENT",
       "source_doc": "docs/迭代/v0.207_E3_emission_credit_carrier.md",
       "purpose": "Capture a step-local eligibility snapshot keyed by (tick, cognition_ordinal, row) at candidate-emission time so later objective evidence can be written back through existing PC0 direct-supervision semantics to exactly one carrier.",
@@ -4242,6 +4244,49 @@
       "stop_first_enforced": true,
       "formal_evidence": false,
       "result_summary": "Focused relation/ObjectiveItem/working-set/runtime regression passes (56 tests including version consistency), compileall, governance validation and version consistency pass; shared-runtime bounded FULL completes 58/58 batches across 270 core files with complete=true and passed=true, source_tree_sha256=22eae4ede138084fbee384fffaf11bd4a089dd8444c893fa605b3fdcc7bc38f2. The route is supported only as neutral relation-context exposure; relation inference, Goal, comparison, solver, failure recovery and natural X/Y/OA0/report qualification remain HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER",
+      "status": "IMPLEMENTATION_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "source_doc": "docs/迭代/v0.256_实体ObjectiveItem来源身份generic-carrier实现准入.md",
+      "purpose": "Implement one default-off neutral structural provenance carrier that binds an owner-issued ObjectiveItem identity to the exact internal or final ThoughtEvent committed from the same pending activation, reusing the existing working-set owner and ThoughtEventArena without changing neural ABI or adding a semantic consumer.",
+      "stop_conditions": [
+        "Stop if raw token, correct query/target/Action, Goal, energy value, reward, priority, winner or experiment answers enter neural floats or determine binding.",
+        "Stop if source is inferred from row, slot, ordinal, emission sequence, residual, latest event or endpoint co-occurrence, or if stale/dead/remapped/evicted/ambiguous state is silently rebound.",
+        "Stop if a second memory, Goal/Teacher/Q/planner/rollout, selector/comparator, semantic stop or ASK/CONTEST/TRANSFER/REPRODUCE-specific operator is added.",
+        "Stop if legacy/disabled schemas, checkpoint/clone, retention/capacity, request persistence, emission order, policy/world settlement or neural widths change, or if natural X/Y/OA0/report work resumes before validation."
+      ],
+      "support_conditions": [
+        "Owner-issued item handles are returned explicitly and carried through pending metadata subset/merge; no positional reconstruction is used.",
+        "Only a successful exact ThoughtEventArena commit may bind item_id to event_id with same row/entity/subject/tick and lifecycle kind; all mismatches remain unbound.",
+        "Internal/final commit, event/item eviction, expiry, death/remap, row drift, checkpoint/restore/clone and old snapshot compatibility are covered by focused tests and preserve old neural inputs.",
+        "Compileall, governance/version consistency and shared-runtime bounded FULL pass while natural X/Y, OA0 live rerun and lightweight reports remain HOLD."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSOURCE-A-EXPOSURE",
+        "HYP-SUBNNSOURCE-B-OWNER",
+        "HYP-SUBNNSOURCE-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "default-off shared-runtime structural two-phase ObjectiveItem-to-ThoughtEvent provenance carrier; no neural consumer or natural experiment",
+      "mechanism_admission": {
+        "mechanism_kind": "route",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY-AUDIT"
+        ],
+        "existing_mechanisms_inadequate_reason": "The source-neutral audit confirmed that ObjectiveItem allocation and internal/final ThoughtEvent commits use separate existing owners, while request/query and all current neural item segments omit a generic exact join. A bounded item handle plus post-commit event binding is the smallest reusable explanation; row/ordinal/latest reconstruction is explicitly inadequate."
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY-AUDIT",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER-ADMISSION",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER-IMPLEMENTATION"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "Implementation supported as a default-off shared-runtime neutral provenance carrier: owner-issued item handles survive pending subset/merge and bind only after successful exact internal/final ThoughtEvent commit; lifecycle, checkpoint/clone, legacy and neural-ABI controls pass. The bounded FULL completes 59/59 core batches across 271 files with source fingerprint 350395356261babeb0064cec95887053d199360147c18dd9ac898cdf268bc316. The FULL used d3b63096 as the last governed baseline because main contains pre-existing commit-cohesion violations; no natural X/Y, OA0 live rerun or lightweight report is authorized.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

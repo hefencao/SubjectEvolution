@@ -3582,6 +3582,56 @@
       ],
       "result": "Observer-only source-neutral audit confirms a generic identity gap: ObjectiveItem neural features and complete activation inputs are invariant under latent provenance permutation; operation→Shared Recall ingress carries query/address but no ObjectiveItem identity; existing ordinary feedback joins only candidate parent items to final settlement events. The issue is advanced to P1 generic carrier design review under v0.255. No runtime mechanism, raw-token feedback, natural X/Y experiment or report was resumed.",
       "claim_boundary": "P1 source-join gap/design review only; no claim of Goal persistence, latent-token semantics, value, priority, selector, comparison, relation inference, solver, failure recovery, natural X/Y, trajectory compression or new runtime owner."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER-ADMISSION",
+      "experiment_id": "SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER",
+      "class": "MECHANISM_ADMISSION",
+      "status": "ADMITTED_DESIGN_FROZEN_IMPLEMENTATION_PENDING",
+      "summary": "v0.256 admits a bounded neutral structural two-phase carrier after the v0.254/v0.255 source-neutral gap audit. The existing ObjectiveItem owner returns an owner-issued item handle; pending activation metadata carries that handle through row subset/merge; only a successful same-row/entity/subject/tick internal or final ThoughtEventArena commit may attach the returned exact event ID. Source event ID/tick/kind remain sidecars and are absent from neural input.",
+      "artifacts": [
+        "docs/迭代/v0.256_实体ObjectiveItem来源身份generic-carrier实现准入.md",
+        "state/hypothesis_ledger.json",
+        "state/decision_ledger.json",
+        "state/experiment_registry.json",
+        "state/evidence_ledger.json",
+        "docs/PROJECT_STATUS.md",
+        "docs/SCIENTIFIC_ISSUES.md",
+        "docs/ARCHITECTURE.md",
+        "docs/PARTITIONED_SUBJECT_GRAPH_VM.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md",
+        "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
+        "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
+        "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
+        "docs/alignment/PROCESS_CREDIT_TEACHER_ALIGNMENT.md"
+      ],
+      "result": "Design admission only; implementation remains pending. No runtime/schema change, natural X/Y experiment, OA0 live rerun or lightweight report is authorized by this evidence.",
+      "claim_boundary": "Mechanism admission/contract only; no source identity neural exposure, Goal persistence, latent-token semantics, value, priority, selector, comparison, relation inference, solver, failure recovery, natural X/Y, trajectory compression, selection, generalization or topology claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER-IMPLEMENTATION",
+      "experiment_id": "SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER",
+      "class": "IMPLEMENTATION_TEST",
+      "status": "SUPPORTED_DEFAULT_OFF_FULL_VALIDATED",
+      "summary": "v0.256 implements the admitted default-off neutral structural two-phase carrier. ObjectiveItem allocation returns the actual owner-issued item identity; pending metadata carries explicit item handles through activation subset/merge; only successful exact internal/final ThoughtEventArena commits bind the returned event ID with same row/entity/subject/tick and source kind. Event/item expiry, eviction, death/remap, row drift, duplicate/ambiguous and old-snapshot cases remain unbound or fail-closed. Source event ID/tick/kind sidecars do not enter neural ObjectiveItem features or complete activation floats.",
+      "artifacts": [
+        "src/se/runtime/subject_vm_activation.py",
+        "src/se/subject_vm/entity_relation_working_set.py",
+        "src/se/subject_vm/runtime.py",
+        "src/se/subject_vm/__init__.py",
+        "src/se/__init__.py",
+        "tests/test_subject_vm_objective_item_source_identity.py",
+        "tests/test_subject_vm_objective_item_progression.py",
+        "tests/test_subject_vm_objective_item_relation_context.py",
+        "tests/test_subject_vm_neutral_cognition_item_persistence.py",
+        "tests/test_state_governance.py",
+        "tests/test_version_consistency.py",
+        "docs/迭代/v0.256_实体ObjectiveItem来源身份generic-carrier实现准入.md",
+        "docs/PROJECT_STATUS.md",
+        ".validation/FULL_TEST_REPORT.json"
+      ],
+      "result": "Source-identity focused regression passes (11 tests); the relevant SubjectVM focused slice passes (54 tests); compileall passes; governance/version/documentation validation passes (42 focused tests and STATE CHECK OK: 15 checks). The impact-required shared-runtime bounded FULL completes 59/59 batches across 271 core test files with complete=true and passed=true, 5 shards, 6 files/process, 90s batch deadline, and source_tree_sha256=350395356261babeb0064cec95887053d199360147c18dd9ac898cdf268bc316. The FULL used d3b63096 as baseline because main contains pre-existing commit-cohesion violations; no natural X/Y, OA0 live rerun or lightweight report was resumed.",
+      "claim_boundary": "Default-off shared-runtime neutral provenance carrier implementation only; no source-token neural exposure, Goal persistence or completion, residual/value usefulness, candidate comparison/ranking/priority, relation inference, generic operator, natural X/Y solving, failure recovery, solver/planning/value/Q, trajectory compression, selection, generalization or topology claim."
     }
   ]
 }

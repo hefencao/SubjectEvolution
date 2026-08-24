@@ -58,6 +58,9 @@ from .trajectory import (
     net_support_fingerprint,
 )
 from .entity_relation_working_set import (
+    SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_KIND_FINAL,
+    SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_KIND_INTERNAL,
+    SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_KIND_NONE,
     SubjectVMEntityRelationWorkingSetOwner,
     SubjectVMEntityRelationWorkingSetView,
     bind_operation_references,
@@ -177,6 +180,7 @@ class SubjectVMPendingActivationMetadata:
     """
 
     rows: np.ndarray
+    objective_item_ids: np.ndarray | None
     thought_tokens: SubjectVMThoughtTokenBatch | None
     address_keys: np.ndarray | None
     target_candidates: SubjectVMTargetCandidateBatch | None
@@ -248,7 +252,13 @@ def _slice_pending_metadata(
         output_clip_derivative=np.asarray(causal.output_clip_derivative)[pos].copy(),
     )
     return SubjectVMPendingActivationMetadata(
-        rows=wanted.copy(), thought_tokens=sliced_tokens,
+        rows=wanted.copy(),
+        objective_item_ids=(
+            None
+            if metadata.objective_item_ids is None
+            else np.asarray(metadata.objective_item_ids, dtype=np.uint64)[pos].copy()
+        ),
+        thought_tokens=sliced_tokens,
         address_keys=(None if metadata.address_keys is None else np.asarray(metadata.address_keys, dtype=np.float32)[pos].copy()),
         target_candidates=sliced_candidates, recall_selection=sliced_selection,
         recall_parent_weights=(None if metadata.recall_parent_weights is None else np.asarray(metadata.recall_parent_weights, dtype=np.float32)[pos].copy()),
@@ -397,7 +407,11 @@ def _merge_pending_metadata(
         )
 
     return SubjectVMPendingActivationMetadata(
-        rows=target_rows.copy(), thought_tokens=merged_tokens,
+        rows=target_rows.copy(),
+        objective_item_ids=_merge_optional_event_ids(
+            [part.objective_item_ids for part in parts], parts, order
+        ),
+        thought_tokens=merged_tokens,
         address_keys=_merge_optional_array([part.address_keys for part in parts], order),
         target_candidates=merged_candidates, recall_selection=merged_selection,
         recall_parent_weights=merged_weights,
@@ -728,6 +742,7 @@ class SubjectVMRuntime:
         self._pending_thought_event_recall: tuple[
             SubjectVMThoughtEventRecallSelectionBatch, np.ndarray
         ] | None = None
+        self._pending_objective_item_ids: np.ndarray | None = None
         self._pending_previous_internal_event_ids: np.ndarray | None = None
         self._pending_causal_evidence_event_ids: np.ndarray | None = None
         self.last_recall_physical_cost_batch: SubjectVMRecallPhysicalCostBatch | None = None
@@ -862,7 +877,7 @@ class SubjectVMRuntime:
             if cfg.trace_enabled
             else ("initialized-stage2-empty" if cfg.activation_enabled else "initialized-empty")
         )
-        return cls(
+        result = cls(
             cfg,
             entity_capacity,
             storage,
@@ -875,6 +890,7 @@ class SubjectVMRuntime:
             entity_relation_working_set_owner=entity_relation_working_set_owner,
             restore_mode=mode,
         )
+        return result
 
     @property
     def enabled(self) -> bool:
@@ -1245,7 +1261,7 @@ class SubjectVMRuntime:
         tick: int,
         relation_reference_slots: np.ndarray | None = None,
         relation_reference_event_ids: np.ndarray | None = None,
-    ) -> None:
+    ) -> np.ndarray:
         """Persist generic neutral ObjectiveItems in the opt-in owner."""
 
         owner = self.entity_relation_working_set_owner
@@ -1255,7 +1271,7 @@ class SubjectVMRuntime:
             raise RuntimeError(
                 "objective-item persistence requires the opt-in objective-item input schema"
             )
-        owner.record_objective_items(
+        return owner.record_objective_items(
             rows=rows,
             item_ids=item_ids,
             parent_item_ids=parent_item_ids,
@@ -1275,6 +1291,100 @@ class SubjectVMRuntime:
             tick=tick,
             relation_reference_slots=relation_reference_slots,
             relation_reference_event_ids=relation_reference_event_ids,
+        )
+
+    def attach_pending_objective_item_ids(
+        self, *, rows: np.ndarray, item_ids: np.ndarray
+    ) -> None:
+        """Attach owner-issued ObjectiveItem handles to the current pending activation."""
+
+        if self._pending_thought_tokens is None:
+            # Direct owner/adapter tests may exercise item persistence without
+            # enabling ThoughtEvent commit.  The item remains unbound rather
+            # than inventing a source event or retaining a partial handle.
+            return
+        normalized_rows = np.asarray(rows, dtype=np.int32)
+        pending_rows = np.asarray(self._pending_thought_tokens.rows, dtype=np.int32)
+        ids = np.asarray(item_ids, dtype=np.uint64)
+        if normalized_rows.ndim != 1 or ids.shape != normalized_rows.shape:
+            raise RuntimeError("subject_vm pending ObjectiveItem identities must align")
+        positions = _positions_for_rows(pending_rows, normalized_rows)
+        if self._pending_objective_item_ids is None:
+            merged = np.zeros(pending_rows.size, dtype=np.uint64)
+        else:
+            merged = np.asarray(self._pending_objective_item_ids, dtype=np.uint64).copy()
+            if merged.shape != pending_rows.shape:
+                raise RuntimeError("subject_vm pending ObjectiveItem identities drifted")
+        for position, item_id in zip(positions.tolist(), ids.tolist(), strict=True):
+            existing = int(merged[int(position)])
+            if existing != 0 and int(item_id) != 0 and existing != int(item_id):
+                raise RuntimeError("subject_vm pending ObjectiveItem identity was rebound")
+            if int(item_id) != 0:
+                merged[int(position)] = np.uint64(item_id)
+        self._pending_objective_item_ids = merged
+
+    def _bind_committed_objective_item_sources(
+        self,
+        *,
+        rows: np.ndarray,
+        item_ids: np.ndarray | None,
+        event_ids: np.ndarray,
+        tick: int,
+        source_kind: int,
+    ) -> np.ndarray:
+        """Bind pending item handles only after an exact arena commit."""
+
+        owner = self.entity_relation_working_set_owner
+        normalized = np.asarray(rows, dtype=np.int32)
+        events = np.asarray(event_ids, dtype=np.uint64)
+        if item_ids is None:
+            return np.zeros(normalized.size, dtype=bool)
+        items = np.asarray(item_ids, dtype=np.uint64)
+        if items.shape != normalized.shape or events.shape != normalized.shape:
+            raise RuntimeError(
+                "subject_vm ObjectiveItem source arrays must align with committed rows"
+            )
+        if owner is None:
+            return np.zeros(normalized.size, dtype=bool)
+
+        self._reconcile_objective_item_sources(normalized)
+        checked_events = events.copy()
+        checked_kinds = np.full(
+            normalized.size, np.int8(source_kind), dtype=np.int8
+        )
+        source_ticks = np.full(normalized.size, int(tick), dtype=np.int64)
+        # A zero item is a silent/no-item row, even when the objective batch
+        # carries a general event identity.  Do not turn that expected absence
+        # into a source-drop accounting event.
+        no_item = items == 0
+        checked_events[no_item] = 0
+        checked_kinds[no_item] = SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_KIND_NONE
+        arena = self.thought_event_arena
+        for index, row_value in enumerate(normalized.tolist()):
+            if no_item[index] or int(checked_events[index]) == 0:
+                continue
+            row = int(row_value)
+            event_id = int(checked_events[index])
+            slot = None if arena is None else arena.event_slot(row, event_id)
+            valid = slot is not None
+            if valid:
+                assert arena is not None
+                valid = (
+                    int(arena.event_tick[row, int(slot)]) == int(tick)
+                    and int(arena.entity_id[row, int(slot)])
+                    == int(self.storage.owner_entity_id[row])
+                    and int(arena.subject_id[row, int(slot)])
+                    == int(self.storage.owner_subject_id[row])
+                )
+            if not valid:
+                checked_events[index] = 0
+                checked_kinds[index] = SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_KIND_NONE
+        return owner.bind_objective_item_sources(
+            rows=normalized,
+            item_ids=items,
+            event_ids=checked_events,
+            event_ticks=source_ticks,
+            source_kinds=checked_kinds,
         )
 
     def record_objective_item_feedback(
@@ -1561,11 +1671,35 @@ class SubjectVMRuntime:
 
     def advance_thought_events(self, rows: np.ndarray, *, tick: int) -> None:
         if self.thought_event_arena is None:
+            self._reconcile_objective_item_sources(np.asarray(rows, dtype=np.int32))
             return
+        normalized = np.asarray(rows, dtype=np.int32)
         self.thought_event_arena.advance_rows(
-            np.asarray(rows, dtype=np.int32),
+            normalized,
             tick=int(tick),
             accounting=self.thought_event_accounting,
+        )
+        self._reconcile_objective_item_sources(normalized)
+
+    def _reconcile_objective_item_sources(self, rows: np.ndarray) -> int:
+        """Drop item source sidecars whose exact event is no longer retained."""
+
+        owner = self.entity_relation_working_set_owner
+        if owner is None:
+            return 0
+        normalized = np.asarray(rows, dtype=np.int32)
+        arena = self.thought_event_arena
+        valid_by_row: dict[int, np.ndarray] = {}
+        for row in normalized.tolist():
+            if arena is None:
+                valid_by_row[int(row)] = np.empty(0, dtype=np.uint64)
+                continue
+            valid_by_row[int(row)] = np.asarray(
+                arena.event_id[int(row), arena.event_valid[int(row)]],
+                dtype=np.uint64,
+            ).copy()
+        return owner.reconcile_objective_item_sources(
+            normalized, valid_event_ids_by_row=valid_by_row
         )
 
     def clear_recall_physical_cost_batch(self) -> None:
@@ -2123,6 +2257,7 @@ class SubjectVMRuntime:
         self.last_feedback_physical_cost_batch = None
         if (
             self._pending_thought_tokens is not None
+            or self._pending_objective_item_ids is not None
             or self._pending_thought_event_address_keys is not None
             or self._pending_target_candidates is not None
             or self._pending_thought_event_recall is not None
@@ -2757,6 +2892,7 @@ class SubjectVMRuntime:
             and bool(np.any(result.thought_tokens.emitted))
             else None
         )
+        self._pending_objective_item_ids = None
         self._pending_thought_event_address_keys = (
             np.asarray(input_values, dtype=np.float32)[
                 :, :SUBJECT_VM_BASE_INPUT_PORT_WIDTH
@@ -2961,6 +3097,7 @@ class SubjectVMRuntime:
         if self.evaluation_ledger is not None:
             self.evaluation_ledger.observe(batch)
         if self._pending_thought_tokens is None:
+            self._pending_objective_item_ids = None
             self._pending_thought_event_address_keys = None
             self._pending_thought_event_recall = None
             if (
@@ -3086,6 +3223,13 @@ class SubjectVMRuntime:
                 owner_subject_ids=self.storage.owner_subject_id,
                 accounting=self.thought_event_accounting,
             )
+            self._bind_committed_objective_item_sources(
+                rows=np.asarray(batch.rows, dtype=np.int32),
+                item_ids=self._pending_objective_item_ids,
+                event_ids=np.asarray(batch.event_ids, dtype=np.uint64),
+                tick=int(batch.tick),
+                source_kind=int(SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_KIND_FINAL),
+            )
             # Preserve explicit world target and relation provenance as bounded
             # recall addresses.  These are observer-neutral identity sidecars:
             # they do not expose target facts, select a future target, or infer
@@ -3185,6 +3329,7 @@ class SubjectVMRuntime:
                         )
         self._stage_carried_recall_request(batch)
         self._pending_thought_tokens = None
+        self._pending_objective_item_ids = None
         self._pending_thought_event_address_keys = None
         self._pending_target_candidates = None
         self._pending_thought_event_recall = None
@@ -3290,6 +3435,13 @@ class SubjectVMRuntime:
             owner_subject_ids=self.storage.owner_subject_id,
             accounting=self.thought_event_accounting,
         )
+        self._bind_committed_objective_item_sources(
+            rows=rows,
+            item_ids=metadata.objective_item_ids,
+            event_ids=event_ids,
+            tick=int(tick),
+            source_kind=int(SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_KIND_INTERNAL),
+        )
         return event_ids
 
     @staticmethod
@@ -3301,6 +3453,11 @@ class SubjectVMRuntime:
             raise ValueError("subject_vm internal ThoughtEvent IDs must align with pending rows")
         return SubjectVMPendingActivationMetadata(
             rows=np.asarray(metadata.rows, dtype=np.int32).copy(),
+            objective_item_ids=(
+                None
+                if metadata.objective_item_ids is None
+                else np.asarray(metadata.objective_item_ids, dtype=np.uint64).copy()
+            ),
             thought_tokens=metadata.thought_tokens, address_keys=metadata.address_keys,
             target_candidates=metadata.target_candidates, recall_selection=metadata.recall_selection,
             recall_parent_weights=metadata.recall_parent_weights,
@@ -3323,7 +3480,13 @@ class SubjectVMRuntime:
         if self._pending_thought_event_recall is not None:
             selection, weights = self._pending_thought_event_recall
         metadata = SubjectVMPendingActivationMetadata(
-            rows=rows, thought_tokens=self._pending_thought_tokens,
+            rows=rows,
+            objective_item_ids=(
+                None
+                if self._pending_objective_item_ids is None
+                else np.asarray(self._pending_objective_item_ids, dtype=np.uint64).copy()
+            ),
+            thought_tokens=self._pending_thought_tokens,
             address_keys=self._pending_thought_event_address_keys,
             target_candidates=self._pending_target_candidates,
             recall_selection=selection, recall_parent_weights=weights,
@@ -3339,6 +3502,7 @@ class SubjectVMRuntime:
     ) -> None:
         if (
             self._pending_thought_tokens is not None
+            or self._pending_objective_item_ids is not None
             or self._pending_thought_event_address_keys is not None
             or self._pending_target_candidates is not None
             or self._pending_thought_event_recall is not None
@@ -3348,6 +3512,11 @@ class SubjectVMRuntime:
         ):
             raise RuntimeError("subject_vm cannot restore pending metadata over an existing activation")
         self._pending_thought_tokens = metadata.thought_tokens
+        self._pending_objective_item_ids = (
+            None
+            if metadata.objective_item_ids is None
+            else np.asarray(metadata.objective_item_ids, dtype=np.uint64).copy()
+        )
         self._pending_thought_event_address_keys = metadata.address_keys
         self._pending_target_candidates = metadata.target_candidates
         self._pending_thought_event_recall = (
@@ -3379,6 +3548,7 @@ class SubjectVMRuntime:
 
     def discard_pending_thought_tokens(self) -> None:
         self._pending_thought_tokens = None
+        self._pending_objective_item_ids = None
         self._pending_thought_event_address_keys = None
         self._pending_target_candidates = None
         self._pending_thought_event_recall = None
@@ -3529,6 +3699,7 @@ class SubjectVMRuntime:
             return None
         if (
             self._pending_thought_tokens is not None
+            or self._pending_objective_item_ids is not None
             or self._pending_thought_event_address_keys is not None
             or self._pending_target_candidates is not None
             or self._pending_thought_event_recall is not None
@@ -4023,7 +4194,7 @@ class SubjectVMRuntime:
             and int(carried_recall_request.carry_serial) != int(recall_carry_serial)
         ):
             raise ValueError("subject_vm evidence lifecycle carry serial mismatch")
-        return cls(
+        result = cls(
             cfg,
             entity_capacity,
             storage,
@@ -4050,6 +4221,8 @@ class SubjectVMRuntime:
             signal_target_projection_accounting=signal_target_projection_accounting,
             prediction_accounting=prediction_accounting,
         )
+        result._reconcile_objective_item_sources(rows)
+        return result
 
     def region_usage(self) -> tuple[SubjectVMRegionUsage, ...]:
         return () if self.storage is None else self.storage.region_usage()
@@ -4121,6 +4294,7 @@ class SubjectVMRuntime:
     def clone(self) -> "SubjectVMRuntime":
         if (
             self._pending_thought_tokens is not None
+            or self._pending_objective_item_ids is not None
             or self._pending_thought_event_address_keys is not None
             or self._pending_target_candidates is not None
             or self._pending_thought_event_recall is not None
