@@ -3922,6 +3922,28 @@
       "result": "Target canonical SHA-256 is 7e536ba8845ba170e057b893146383f716c85987e9f323cfbe116034bced609f. The focused contract test passes 1/1 and the controlled runner passes with controlled_only=true and round_count=2. Ordinary feedback content is recorded independently: the cut arm has no ordinary plasticity update while retaining both E6 consumptions. This is controlled structural lifecycle evidence only; it does not establish E6 causal learning, natural lifetime learning, lifecycle selection or catalytic qualification.",
       "target_identity": "7e536ba8845ba170e057b893146383f716c85987e9f323cfbe116034bced609f",
       "claim_boundary": "Study-local controlled repeated E6 lifecycle consumption only; no natural producer/joint exposure, E6 causal learning, natural lifetime learning, ordinary-consequence cross-generation lifecycle selection, candidate comparison/selection, value/reward, Goal, selector, solver, generalization, topology or catalytic qualification claim. Do not feed supplied target sidecar, ordinary feedback-cut accounting or captured support back into the SubjectVM or world."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-E6-SUPPORT-CAUSAL-MEDIATION",
+      "experiment_id": "SUBJECT-NN-E6-SUPPORT-CAUSAL-MEDIATION",
+      "class": "CONTROLLED_STRUCTURAL_MEDIATION",
+      "status": "IDENTIFIED_STRUCTURAL_MEDIATION",
+      "summary": "A study-local wrapper-only support cut reuses the frozen v0.267 supplied-context fixture. All four arms match twice; intact, ordinary-feedback-cut and emission-support-cut each stage/consume two E6 rows, while lifecycle-disabled remains zero. The support cut preserves pre-cut carrier identity and passes zero support to the existing plasticity owner, yielding zero support-mediated node updates while E6 lifecycle accounting remains 2/2.",
+      "artifacts": [
+        "docs/results/SUBJECT_NN_E6_SUPPORT_CAUSAL_MEDIATION.md",
+        "docs/迭代/v0.268_E6_support因果cut中介受控合同.md",
+        "studies/d1z_subject_vm_e6_support_causal_mediation_v1/README.md",
+        "studies/d1z_subject_vm_e6_support_causal_mediation_v1/contract.py",
+        "studies/d1z_subject_vm_e6_support_causal_mediation_v1/run_controlled.py",
+        "studies/d1z_subject_vm_e6_support_causal_mediation_v1/study.json",
+        "studies/d1z_subject_vm_e6_support_causal_mediation_v1/target.json",
+        "studies/d1z_subject_vm_e6_support_causal_mediation_v1/test_contract.py",
+        "studies/d1z_subject_vm_e6_repeated_consumption_lifetime_v1/contract.py",
+        "studies/d1z_subject_vm_e6_repeated_consumption_lifetime_v1/target.json"
+      ],
+      "result": "Target canonical SHA-256 is c1eeb6022a68fbeb9ef202e1eec92cce170a7596adf73a1c1d6124625cf857d9; base v0.267 target is 7e536ba8845ba170e057b893146383f716c85987e9f323cfbe116034bced609f. The focused contract test, target verification and controlled runner pass. Intact and ordinary-feedback-cut retain ordinary structural lifecycle with E6 staged/consumed=2/2; emission-support-cut also retains 2/2 while passed support is zero and support-mediated plasticity updates are zero; lifecycle-disabled is 0/0. This identifies only controlled structural support mediation, not E6 causal learning, natural lifetime learning, lifecycle selection or catalytic qualification.",
+      "target_identity": "c1eeb6022a68fbeb9ef202e1eec92cce170a7596adf73a1c1d6124625cf857d9",
+      "claim_boundary": "Study-local controlled structural support mediation only; no natural target+argument producer/co-exposure, E6 causal learning, natural lifetime learning, ordinary-consequence cross-generation lifecycle selection, candidate comparison/selection, value/reward, Goal, selector, solver, generalization, topology or catalytic qualification claim. Do not feed supplied target sidecar, support capture/cut accounting or observer accounting back into SubjectVM or world."
     }
   ]
 }

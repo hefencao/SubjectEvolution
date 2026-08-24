@@ -3380,6 +3380,64 @@
         }
       ],
     "note": "v0.262 是 study-local recording-only exposure boundary，不是 learning/selection negative；v0.263 已验证 context 已提供时的窄 owner transport，v0.264 的 operation-level audit 进一步支持 natural producer/co-exposure gap 并排除 candidate key transport 丢失，v0.265 验证一次 controlled downstream staging/consumption，v0.267 验证两个连续 serial 的 controlled lifecycle consumption。natural joint exposure 仍未解决；natural lifetime learning 与客观 lifecycle selection 仍未测试；后续须保持三条独立证据链，不得放宽 E4 join、回流 observer accounting、注入 Goal/value/reward 或新增 selector。"
+    },
+    {
+      "issue_id": "ISSUE-SUBJECT-NN-E6-SUPPORT-MEDIATION",
+      "status": "RESOLVED_CONTROLLED_STRUCTURAL_MEDIATION",
+      "question": "在 supplied neutral context 下，E6 support mask 是否通过既有 graph-owned plasticity route 产生可由 wrapper-only cut 识别的结构性中介，而不改变 carrier lifecycle 或 ordinary settlement？",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBNNE6MEDIATION-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "SUPPORTED_SUPPLIED_CONTEXT_ONLY",
+          "statement": "在 supplied context 下，support 在 plasticity seam 前可被精确 capture；emission-support-cut 只将传入 support 置零，未改变 pending carrier 的原始 support 或身份。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-E6-SUPPORT-CAUSAL-MEDIATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNE6MEDIATION-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "DISFAVORED_EXISTING_PLASTICITY_OWNER_RESPONDS",
+          "statement": "intact 与 emission-support-cut 保持相同 E6 staging/consumption，而 support cut 使 support-mediated node update 归零，说明既有 graph-owned plasticity owner 能接收该 structural support；本结果不证明 natural producer 或新的 semantic owner。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-E6-SUPPORT-CAUSAL-MEDIATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNE6MEDIATION-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NOT_TESTED_VALUE_NEUTRAL_MEDIATION",
+          "statement": "support mask 的 structural mediation 不携带 reward、value、Goal、usefulness 或 completion 语义；本合同没有测试内生价值系统。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-E6-SUPPORT-CAUSAL-MEDIATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNE6MEDIATION-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_APPLICABLE_CONTROLLED_NON_EVOLUTIONARY",
+          "statement": "该 wrapper-only controlled contract 没有跨代生命周期、candidate comparison 或 ordinary-consequence selection，因此不测试 selection pressure。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-E6-SUPPORT-CAUSAL-MEDIATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNE6MEDIATION-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "SUPPORTED_CUT_AND_IDENTITY_CONTROLS",
+          "statement": "pre-cut support、passed zero support、serial、staged_tick+1、row、ordinal、source event 与 owner identity 均可逐字段核对；因此在 supplied context 下 mediation cut 可识别，但不能外推为 natural joint context 可识别。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-E6-SUPPORT-CAUSAL-MEDIATION"
+          ],
+          "next_experiment_ids": []
+        }
+      ],
+      "note": "v0.268 只关闭 supplied-context support-mask mediation 的结构性子问题：support cut 不删除 E6 carrier，仍保持 2/2 lifecycle consumption，但 support-mediated plasticity update 为零。该结果与 natural target+argument exposure、E6 causal/natural lifetime learning、跨代 selection 保持独立；催化筛选继续 HOLD。"
     }
   ],
   "mechanism_proposals": [

@@ -4809,6 +4809,61 @@
       "result_summary": "The focused contract test and frozen controlled runner pass. Intact and ordinary-feedback-cut each match, stage and consume two distinct carriers with serial 1→2 at staged_tick+1 and exact row/ordinal/owner identity; the feedback cut removes ordinary plasticity updates without changing E6 consumption. Lifecycle-disabled preserves ordinary settlement with zero lifecycle staging/consumption. This supports only a repeated controlled structural lifecycle contract; natural lifetime learning, lifecycle selection and catalytic qualification remain HOLD.",
       "development_seeds": [],
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-E6-SUPPORT-CAUSAL-MEDIATION",
+      "status": "COMPLETE_CONTROLLED_STRUCTURAL_MEDIATION_IDENTIFIED",
+      "evidence_class": "DEVELOPMENT_CONTROLLED_MEDIATION",
+      "source_doc": "docs/迭代/v0.268_E6_support因果cut中介受控合同.md",
+      "purpose": "Test, under the supplied-context repeated-lifecycle fixture, whether the existing E6 support mask structurally mediates the existing graph-owned plasticity route without changing settlement, carrier identity or shared runtime.",
+      "stop_conditions": [
+        "Stop if the wrapper changes graph Action/argument, target, residual, ordinary feedback payload, policy or world settlement, or bypasses ordinary E4/E6 seams.",
+        "Stop if the support cut changes the pending carrier or its exact row/ordinal/source-event/owner identity.",
+        "Stop if enabled arms lose E6 staging/consumption identity or lifecycle-disabled stages/consumes a carrier.",
+        "Stop if support-zero plasticity updates escape the existing support gate.",
+        "Stop if any result is interpreted as E6 causal learning, natural lifetime learning, lifecycle selection or catalytic qualification."
+      ],
+      "support_conditions": [
+        "Intact, ordinary-feedback-cut and emission-support-cut preserve the same ordinary supplied-context lifecycle contract.",
+        "Emission-support-cut passes exact zero support to the existing plasticity call while preserving pre-cut carrier support as observer evidence.",
+        "Ordinary feedback content and support-mediated update accounting remain separate.",
+        "The result reports structural mediation or non-identification without changing a gate after observation."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNE6MEDIATION-A-EXPOSURE",
+        "HYP-SUBNNE6MEDIATION-B-OWNER",
+        "HYP-SUBNNE6MEDIATION-C-VALUE",
+        "HYP-SUBNNE6MEDIATION-D-SELECTION",
+        "HYP-SUBNNE6MEDIATION-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "study-local wrapper-only structural mediation cut over existing graph, ordinary world, E4 and E6 owners; no shared-runtime mechanism, natural producer or semantic consumer",
+      "protocol": {
+        "target_path": "studies/d1z_subject_vm_e6_support_causal_mediation_v1/target.json",
+        "target_identity": "c1eeb6022a68fbeb9ef202e1eec92cce170a7596adf73a1c1d6124625cf857d9",
+        "base_target_identity": "7e536ba8845ba170e057b893146383f716c85987e9f323cfbe116034bced609f",
+        "conditions": [
+          "intact",
+          "ordinary_feedback_cut",
+          "emission_support_cut",
+          "lifecycle_disabled"
+        ],
+        "rounds": 2,
+        "settlement_ticks": [1, 2],
+        "consumption_ticks": [2, 3],
+        "cognition_ordinal": 1,
+        "wrapper_only_support_cut": true,
+        "result_root_policy": "project-external",
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-SUPPORT-CAUSAL-MEDIATION"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "The focused test, frozen target verification and controlled runner pass. All four arms match twice; intact, ordinary-feedback-cut and emission-support-cut each stage/consume 2/2 E6 rows, while lifecycle-disabled remains 0/0. The support cut preserves pre-cut carrier identity and passes zero support to plasticity, with zero support-mediated node updates; the result is identified only as controlled structural support mediation. E6 causal learning, natural lifetime learning, lifecycle selection and catalytic qualification remain HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": []
     }
   ]
 }

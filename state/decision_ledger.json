@@ -2514,6 +2514,16 @@
       ],
       "source_doc": "docs/迭代/v0.267_E6重复lifecycle消费受控合同.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E6-SUPPORT-CAUSAL-MEDIATION",
+      "status": "P1_CONTROLLED_STRUCTURAL_MEDIATION_IDENTIFIED",
+      "decision": "接受 v0.268 study-local wrapper-only support mediation cut：在 v0.267 supplied-context fixture 中，intact、ordinary-feedback-cut 与 emission-support-cut 都保持两次 exact E4 match、E6 staged/consumed=2/2，lifecycle-disabled 保持 ordinary settlement 且 lifecycle=0/0。emission-support-cut 保留原始 pending carrier 与 serial 1→2 的 row/ordinal/source-event/owner identity，但只向既有 plasticity owner 传入全零 support；support-mediated node update 为零，而 ordinary feedback content 与 E6 lifecycle accounting 分开记录。该结果只识别 supplied context 下的 controlled structural support mediation，不证明 E6 causal learning、natural lifetime learning、跨代 lifecycle selection 或催化筛选；催化筛选继续 HOLD。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-SUPPORT-CAUSAL-MEDIATION"
+      ],
+      "source_doc": "docs/迭代/v0.268_E6_support因果cut中介受控合同.md",
+      "next_experiment_ids": []
     }
   ]
 }

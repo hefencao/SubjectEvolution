@@ -1,0 +1,76 @@
+{
+  "schema": "se-subject-vm-e6-support-causal-mediation-target-v1",
+  "study_id": "SUBJECT-NN-E6-SUPPORT-CAUSAL-MEDIATION",
+  "evidence_class": "DEVELOPMENT_CONTROLLED_MEDIATION_CONTRACT",
+  "contract_schema": "se-subject-vm-e6-support-causal-mediation-contract-v1",
+  "conditions": [
+    "intact",
+    "ordinary_feedback_cut",
+    "emission_support_cut",
+    "lifecycle_disabled"
+  ],
+  "base_contract": {
+    "target_path": "studies/d1z_subject_vm_e6_repeated_consumption_lifetime_v1/target.json",
+    "target_sha256": "7e536ba8845ba170e057b893146383f716c85987e9f323cfbe116034bced609f"
+  },
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.268_E6_support因果cut中介受控合同.md",
+      "sha256": "730ec2e83a2c5a7a6857b733a16c967c9e3ecda5c3d6aee6b698ee18b825332b"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_support_causal_mediation_v1/README.md",
+      "sha256": "31466c4d83a02ceffd2520f8db7b61293bf360957d5fb739d3141ffdfd9b7a2a"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_support_causal_mediation_v1/contract.py",
+      "sha256": "36c9eb83ce5d3709d56d0a755880dbd738545f8f0b7252edfbb347a16fd86c03"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_support_causal_mediation_v1/run_controlled.py",
+      "sha256": "8ac0979fb87bdb2585f791039effb5b82f21d6952d7b103bf108b4fb2b2391ba"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_support_causal_mediation_v1/study.json",
+      "sha256": "87c3c1337b21b4a5e1f778fcab5173a3cd7a0a0b54a595ad45bfaa512d1ce050"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_support_causal_mediation_v1/test_contract.py",
+      "sha256": "f7eb28c3e7e5867cfb54a891ff88115c0b6349ca28882c7e7f45bc6d1d498e93"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_repeated_consumption_lifetime_v1/target.json",
+      "sha256": "235034ce41b5e2db20fd85f33384d753309bd57548e8f4c7c883c026faeea77b"
+    }
+  ],
+  "protocol": {
+    "rounds": 2,
+    "settlement_ticks": [
+      1,
+      2
+    ],
+    "consumption_ticks": [
+      2,
+      3
+    ],
+    "cognition_ordinal": 1,
+    "wrapper_only_support_cut": true,
+    "support_cut_value": 0.0,
+    "result_root_policy": "project-external"
+  },
+  "configuration_contract": {
+    "graph_operation_unchanged": true,
+    "ordinary_feedback_payload_unchanged_in_support_cut": true,
+    "ordinary_world_settlement_unchanged": true,
+    "e4_exact_binding_unchanged": true,
+    "e6_runtime_owned_staging_and_consumption": true,
+    "support_cut_before_existing_plasticity": true,
+    "support_cut_is_study_local": true,
+    "observer_accounting_feed_back": false,
+    "natural_lifetime_learning": false,
+    "lifecycle_selection_qualification": false,
+    "catalytic_qualification": false
+  },
+  "claim_boundary": "study-local controlled structural support mediation only; no E6 causal learning, natural lifetime learning, lifecycle selection or catalytic qualification",
+  "canonical_sha256": "c1eeb6022a68fbeb9ef202e1eec92cce170a7596adf73a1c1d6124625cf857d9"
+}

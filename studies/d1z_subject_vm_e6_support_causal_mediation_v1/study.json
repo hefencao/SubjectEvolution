@@ -1,0 +1,48 @@
+{
+  "schema": "se-subject-vm-e6-support-causal-mediation-study-v1",
+  "study_id": "SUBJECT-NN-E6-SUPPORT-CAUSAL-MEDIATION",
+  "status": "DESIGN_FROZEN_CONTROLLED_MEDIATION_CONTRACT",
+  "evidence_class": "DEVELOPMENT_CONTROLLED_MEDIATION_CONTRACT",
+  "purpose": "Test whether the existing E6 emission support mask structurally mediates the existing graph-owned plasticity route under the supplied-context repeated-lifecycle fixture.",
+  "stop_conditions": [
+    "Stop if the wrapper changes graph Action/argument, target, residual, ordinary feedback payload, policy or world settlement, or bypasses ordinary E4/E6 seams.",
+    "Stop if the support cut changes the pending carrier or its exact row/ordinal/source-event/owner identity.",
+    "Stop if enabled arms lose E6 staging/consumption identity or lifecycle-disabled stages/consumes a carrier.",
+    "Stop if support-zero plasticity updates escape the existing support gate.",
+    "Stop if any result is interpreted as E6 causal learning, natural lifetime learning, lifecycle selection or catalytic qualification."
+  ],
+  "support_conditions": [
+    "Intact, ordinary-feedback-cut and emission-support-cut preserve the same ordinary supplied-context lifecycle contract.",
+    "Emission-support-cut passes exact zero support to the existing plasticity call while preserving pre-cut carrier support as observer evidence.",
+    "Ordinary feedback content and support-mediated update accounting remain separate.",
+    "The result reports structural mediation or non-identification without changing a gate after observation."
+  ],
+  "protocol": {
+    "backend": "CPU",
+    "conditions": [
+      "intact",
+      "ordinary_feedback_cut",
+      "emission_support_cut",
+      "lifecycle_disabled"
+    ],
+    "rounds": 2,
+    "settlement_ticks": [1, 2],
+    "consumption_ticks": [2, 3],
+    "cognition_ordinal": 1,
+    "wrapper_only": true,
+    "result_root_policy": "project-external",
+    "shared_runtime_change": false
+  },
+  "interpretation": {
+    "identified": "Only structural mediation of the existing support mask on the existing plasticity route under supplied context.",
+    "not_identified": "Return to owner/identifiability review; do not tune thresholds or expand the panel.",
+    "all_outcomes": "No E6 causal learning, natural lifetime learning, lifecycle selection or catalytic qualification claim."
+  },
+  "new_mechanism": false,
+  "controlled_only": true,
+  "observer_accounting_feed_back": false,
+  "natural_lifetime_learning": false,
+  "lifecycle_selection_qualification": false,
+  "catalytic_qualification": false,
+  "result_root_policy": "project-external"
+}

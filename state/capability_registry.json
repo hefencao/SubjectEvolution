@@ -1141,6 +1141,20 @@
       ],
       "supports": "Under a supplied neutral target context, two consecutive real SubjectVMRuntime activation/ordinary-settlement/next-activation cycles preserve distinct E6 serials and consume each matched carrier exactly once at staged_tick+1 with exact row, cognition ordinal and owner identity; an ordinary-feedback-cut arm leaves this structural consumption intact, and lifecycle-disabled leaves lifecycle accounting at zero.",
       "does_not_support": "Natural target+argument producer/co-exposure, E6 causal learning, natural lifetime learning, ordinary-consequence cross-generation lifecycle selection, candidate comparison/ranking, value/reward, Goal, selector, natural X/Y→A→B, solver/planning, generalization, topology or catalytic qualification. Ordinary feedback updates and E6 support remain separate observer quantities; the supplied fixture does not feed observer accounting back."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-E6-SUPPORT-MEDIATION",
+      "status": "STUDY_SUPPORTED_CONTROLLED_MEDIATION",
+      "owner": "Existing E6 runtime-owned carrier lifecycle and graph-owned plasticity owners; study-local support capture/cut wrapper only",
+      "source_docs": [
+        "docs/results/SUBJECT_NN_E6_SUPPORT_CAUSAL_MEDIATION.md",
+        "docs/迭代/v0.268_E6_support因果cut中介受控合同.md"
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-SUPPORT-CAUSAL-MEDIATION"
+      ],
+      "supports": "Under the supplied neutral repeated-lifecycle context, intact and emission_support_cut preserve the same exact E4/E6 lifecycle identity and 2/2 staging/consumption. The wrapper-only support cut passes zero node/edge support to the existing plasticity owner while preserving the pre-cut carrier; support-mediated plasticity updates are zero, identifying a controlled structural mediation boundary.",
+      "does_not_support": "E6 causal learning, natural lifetime learning, natural target+argument producer/co-exposure, ordinary-consequence cross-generation lifecycle selection, candidate comparison/ranking/selection, value/reward, Goal, selector, natural X/Y→A→B, solver/planning, generalization, topology or catalytic qualification. This study does not add a runtime owner or feed observer accounting back into SubjectVM or world settlement."
     }
   ]
 }
