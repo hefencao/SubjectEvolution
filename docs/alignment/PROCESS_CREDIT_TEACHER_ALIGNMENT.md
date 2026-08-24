@@ -228,3 +228,16 @@ residual 或 emission slot 发放奖励、优先级或 completion。非法/失�
 评价仍须绑定可核验的 cognition identity、objective/world evidence 与时间/路径 provenance。
 该输入组件不改变 process-credit owner、policy sampling 或 world settlement，不恢复自然
 X/Y、OA0 live rerun 或轻量报告。
+
+v0.253 的 relation-context one-hot 同样不是 teacher、credit 或可靠性分数。它只让 graph 在
+相同 facts/target/parent/candidate context 下区分一个 ObjectiveItem 是否绑定当前某个
+explicit relation event；不能按 relation slot、endpoint、event ID、ordinal、residual 或
+relation 出现次数发放奖励、priority、winner、completion 或 stop。slot 顺序只是 emission
+结构地址，不是过程信用顺序。
+
+只有 `(slot,event_id)` 当前唯一精确匹配才可置位，mismatch、stale/dead/remapped/evicted、
+越界、空或 ambiguous sidecar 全零，relation clear/eviction 同步清理 item binding。该路由
+复用既有 working-set/ObjectiveItem owner，不改变 process-credit owner、policy sampling、
+world settlement 或 request 持续性；真实 teacher/credit 仍须绑定可核验 cognition identity、
+objective/world evidence 与时间/路径 provenance。该切片不提升 Goal、relation inference、
+failure recovery、solver 或自然 `X/Y→A→B` 资格，OA0 live rerun 与轻量报告继续 HOLD。

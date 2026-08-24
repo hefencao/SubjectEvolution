@@ -355,6 +355,13 @@ VM 自身不得把 assessment、source-count、result label 或 observer utility
   argument coordinate one-hot/value；按 logical emission order 编码，越界或 invalid
   sidecar 全零。stable identity、semantic role、ordinal、provenance 与 lifecycle 仍是
   sidecar，不提供 candidate comparison、winner、value、priority、Goal 或 generic operator；
+- ObjectiveItem relation context 的 slot binding：v0.253 的 default-off
+  relation-context input 在既有 target/parent/candidate 段后追加 bounded relation-slot
+  one-hot；只有当前 relation table 的 `(slot,event_id)` 精确匹配时置位，mismatch、stale、
+  dead、remapped、evicted、越界或 ambiguous sidecar 全零。relation slot 顺序只表示结构
+  位置，不是 priority、winner 或 relation 语义；event identity、endpoint、subject 与
+  provenance 仍是 structural sidecar，不提供 relation inference、Goal、comparison 或
+  generic operator；relation clear/eviction 同步清理绑定 item sidecar；
 - current-fact/Goal/candidate comparison 语义的 automatic selected-recall/multi-evidence working-set 求解，以及 ordinary Action generic target consumer；v0.225/v0.227/v0.230 仅提供显式 identity/provenance 的 bounded 逐事件接线；
 - addressed recall 的跨 tick 生命周期目前只有 default-off 的结构校验：consumer 会复核 carried entity/subject 与 relation-event 地址仍存在于 immutable working-set view；这不提供 Goal/candidate 求解或 relation inference owner；
 - `Action + target + bounded arguments` 的 pre-mask candidate prediction；

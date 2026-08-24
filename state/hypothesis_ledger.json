@@ -3184,6 +3184,66 @@
         }
       ],
       "note": "v0.252 source-first review confirms that Action/argument candidate descriptors remained sidecar-only after target and parent slot exposure; the default-off candidate-context schema appends bounded Action one-hot and per-argument coordinate/value blocks in logical emission order. Focused candidate-context/ObjectiveItem progression/legacy/composite/checkpoint/clone regression passes (45 tests), compileall, governance and shared-runtime bounded FULL (269 files, 58/58 batches, complete=true, passed=true, source_tree_sha256=0c7420ef91da2395fc0d94cc8837de5c921beba89a91ea5c406c2b132184cfaf) pass. Natural X/Y, OA0 live rerun and lightweight report remain HOLD; this mechanism does not constitute Goal, comparison, solver, value or a dedicated operator."
+    },
+    {
+      "issue_id": "ISSUE-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT",
+      "status": "RESOLVED_BOUNDED_COMPONENT",
+      "question": "Can an ObjectiveItem's explicit relation provenance become an identifiable neutral relation-slot context without changing old schemas or adding relation-inference or candidate-selection semantics?",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBNNITEMRELATION-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "RESOLVED_RELATION_SLOT_EXPOSURE",
+          "statement": "Explicit relation provenance exists in the existing carrier and item sidecar but is absent from the old graph-visible ObjectiveItem segment; a bounded relation-slot exposure is required before relation-conditioned composition can be evaluated.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT-AUDIT",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMRELATION-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "RESOLVED_REUSE_EXISTING_RELATION_WORKING_SET_OWNER",
+          "statement": "The existing entity/relation working-set owner already stores relation event identity, slot occupancy, ObjectiveItem binding and lifecycle; no second relation memory or inference owner is justified.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMRELATION-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NOT_TESTED_NEUTRAL_RELATION_CONTEXT_ONLY",
+          "statement": "A relation-slot one-hot exposes structural correspondence only; it does not test relation support, energy value, residual usefulness, Goal relevance, reward or completion.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMRELATION-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_COMPONENT_ONLY",
+          "statement": "The route changes neither relation arbitration nor graph emission order and adds no relation comparison, priority, winner, endpoint choice or semantic stop.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMRELATION-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "RESOLVED_FAIL_CLOSED_RELATION_MATCH",
+          "statement": "Only a unique exact current `(slot,event_id)` relation match may set a slot; mismatch, stale, dead, remapped, evicted, out-of-range, empty or ambiguous relation context remains all-zero rather than being guessed.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT-AUDIT",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        }
+      ],
+      "note": "v0.253 source-first relation-context review was limited to a reusable input-identifiability seam. The default-off route reuses the bounded entity/relation working-set owner, preserves structural event/endpoint provenance and clears item bindings on relation eviction/clear; focused regression, compileall, governance and shared-runtime bounded FULL pass. Relation slot order is structural position rather than priority. Natural X/Y, OA0 live rerun and lightweight report remain HOLD; this mechanism does not constitute relation inference, Goal, comparison, solver, value or a dedicated operator."
     }
   ],
   "mechanism_proposals": [
@@ -3988,6 +4048,78 @@
         }
       ],
       "note": "v0.252 candidate-context mechanism admission is limited to neutral input exposure and identifiability; it does not authorize Goal, comparison, solver, value or a dedicated operator, and natural X/Y, OA0 live rerun and lightweight report remain HOLD."
+    },
+    {
+      "id": "MECH-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "mechanism_kind": "route",
+      "statement": "Reuse the existing bounded entity/relation working-set and ObjectiveItem owners to expose neutral exact relation-slot context per retained item, so explicit relation-conditioned composition is identifiable without converting endpoint identity into semantic value or adding relation inference.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT-AUDIT",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT-IMPLEMENTATION",
+        "EVID-SUBJECT-NN-R4-CANDIDATE-RELATION-PROVENANCE-CARRIER"
+      ],
+      "existing_mechanisms_inadequate_reason": "The existing relation carrier and ObjectiveItem owner preserve explicit relation event identity only as structural sidecars; under the same facts, target, parent, Action, arguments and residual, different relation events produce identical old graph input. A second memory, endpoint selector, relation inference or Goal owner would not explain this missing input binding.",
+      "next_experiment_id": null,
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT-IMPLEMENTATION"
+      ],
+      "question": "Can existing ObjectiveItem relation sidecars become fail-closed neutral relation-slot context without changing old schemas or adding relation inference or candidate-selection semantics?",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBNNITEMRELATION-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "RESOLVED_RELATION_SLOT_EXPOSURE",
+          "statement": "Relation event provenance was absent from the old graph-visible ObjectiveItem segment; the bounded relation-context segment closes this signal exposure seam.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT-AUDIT",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMRELATION-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "RESOLVED_REUSE_EXISTING_RELATION_WORKING_SET_OWNER",
+          "statement": "The existing working-set owner already stores relation event identity, slot occupancy and item lifecycle; no second relation memory or inference owner is admitted.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMRELATION-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NOT_TESTED_NEUTRAL_RELATION_CONTEXT_ONLY",
+          "statement": "The relation segment is structural context only and does not assign relation support, energy value, reward, Goal usefulness or completion.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMRELATION-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_COMPONENT_ONLY",
+          "statement": "Emission order and policy/world arbitration are unchanged; no relation comparison, priority, endpoint selection, winner or semantic stop is added.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMRELATION-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "RESOLVED_FAIL_CLOSED_RELATION_MATCH",
+          "statement": "Only bounded valid exact `(slot,event_id)` relation fields are encoded; mismatch, stale, dead, remapped, evicted, out-of-range, empty or ambiguous context remains all-zero rather than being guessed.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT-AUDIT",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        }
+      ],
+      "note": "v0.253 relation-context mechanism admission is limited to neutral input exposure and identifiability; it does not authorize relation inference, Goal, comparison, solver, value or a dedicated operator, and natural X/Y, OA0 live rerun and lightweight report remain HOLD."
     }
   ],
   "mechanism_admission_rule": {

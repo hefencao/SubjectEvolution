@@ -298,3 +298,17 @@ bounded arguments 进入 default-off 中性输入后，图只能区分候选描�
 按 emission order 绑定，越界/失效全零；不新增 Goal owner、comparison、priority、selector、
 semantic stop 或专用 ASK/CONTEST/TRANSFER/REPRODUCE operator。它只为后续可检验的
 candidate→prediction/feasibility 组合补齐输入可识别性，不能把该组合或 X/Y→A→B 视为已实现。
+
+v0.253 的 relation-context binding 也不等于 Goal 或 relation inference。ObjectiveItem 的
+explicit relation provenance 进入 default-off 中性 relation-slot one-hot 后，图只能区分
+“这个 item 绑定了哪个当前 relation slot”，不能知道 relation 是否支持 Goal、energy 是否
+足够、A/B 哪个更好、是否应继续 request 或何时完成。slot 顺序只是结构位置，不是 priority、
+winner 或比较次序；不能按 slot、endpoint、event ID、ordinal 或 residual 符号发放奖励、停止
+或切换候选。
+
+只有当前 relation table 中 `(slot,event_id)` 唯一精确匹配才置位，mismatch、stale/dead/
+remapped/evicted、越界、空或 ambiguous sidecar 全零；clear/eviction 同步清理 item binding。
+该切片复用既有 owner，不新增 Goal memory、selector、comparator、semantic stop、第二 memory
+或 ASK/CONTEST/TRANSFER/REPRODUCE 专用 operator。它只为后续观察 relation→prediction/
+feasibility 组合补齐中性输入接缝，不把 relation context 或持续 request 外推为 Goal persistence、
+failure recovery、solver 或自然 `X/Y→A→B`；自然实验与轻量报告继续 HOLD。

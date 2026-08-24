@@ -1039,6 +1039,8 @@ def _record_objective_item_operations(
     argument_coordinates_out: list[np.ndarray] = []
     argument_values_out: list[np.ndarray] = []
     ordinals_out: list[int] = []
+    relation_slots_out: list[int] = []
+    relation_event_ids_out: list[int] = []
 
     def target_subject(target_id: int) -> int:
         if target_id == 0:
@@ -1076,6 +1078,12 @@ def _record_objective_item_operations(
                 continue
             rows_out.append(row)
             parent_ids_out.append(int(result.objective_item_parent_ids[result_index]))
+            relation_slots_out.append(
+                int(result.relation_reference_slots[result_index])
+            )
+            relation_event_ids_out.append(
+                int(result.relation_reference_event_ids[result_index])
+            )
             target_ids_out.append(target_id)
             target_subjects_out.append(target_subject_id)
             present_out.append(bool(result.present[result_index]))
@@ -1106,6 +1114,12 @@ def _record_objective_item_operations(
             continue
         rows_out.append(row)
         parent_ids_out.append(int(operation.objective_item_reference_ids[operation_index]))
+        relation_slots_out.append(
+            int(operation.relation_reference_slots[operation_index])
+        )
+        relation_event_ids_out.append(
+            int(operation.relation_reference_event_ids[operation_index])
+        )
         target_ids_out.append(target_id)
         target_subjects_out.append(target_subject_id)
         present_out.append(True)
@@ -1138,6 +1152,10 @@ def _record_objective_item_operations(
         world_entity_ids=world_ids,
         world_subject_ids=world_subject_ids,
         tick=int(simulation.tick),
+        relation_reference_slots=np.asarray(relation_slots_out, dtype=np.int16),
+        relation_reference_event_ids=np.asarray(
+            relation_event_ids_out, dtype=np.uint64
+        ),
     )
 
 

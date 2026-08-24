@@ -20,6 +20,7 @@ from .config import (
     subject_vm_objective_item_feedback_input_enabled,
     subject_vm_objective_item_parent_address_input_enabled,
     subject_vm_objective_item_candidate_context_input_enabled,
+    subject_vm_objective_item_relation_context_input_enabled,
     subject_vm_objective_item_target_address_input_enabled,
     subject_vm_entity_relation_working_set_enabled,
     subject_vm_input_port_width,
@@ -173,6 +174,11 @@ def subject_vm_input_port_names(
                     f"objective-item-{slot}-{feature}"
                     for feature in SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURE_NAMES
                 )
+            if subject_vm_objective_item_relation_context_input_enabled(cfg):
+                objective_item_names_list.extend(
+                    f"objective-item-{slot}-relation-reference-slot-{relation_slot}"
+                    for relation_slot in range(int(cfg.relation_reference_capacity))
+                )
         objective_item_names = tuple(objective_item_names_list)
         if subject_vm_objective_item_feedback_input_enabled(cfg):
             if (
@@ -295,6 +301,13 @@ def build_objective_input_ports(
                         )
                         else 0
                     )
+                    + (
+                        int(activation_config.relation_reference_capacity)
+                        if subject_vm_objective_item_relation_context_input_enabled(
+                            activation_config
+                        )
+                        else 0
+                    )
                 )
             )
         if structural.shape != (count, expected_width):
@@ -315,6 +328,9 @@ def build_objective_input_ports(
                         activation_config
                     ),
                     include_candidate_context=subject_vm_objective_item_candidate_context_input_enabled(
+                        activation_config
+                    ),
+                    include_relation_context=subject_vm_objective_item_relation_context_input_enabled(
                         activation_config
                     ),
                 ),
@@ -341,14 +357,21 @@ def build_objective_input_ports(
                     )
                     else 0
                 )
-                + (
-                    SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ACTION_FEATURE_WIDTH
-                    + SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURE_WIDTH
+                    + (
+                        SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ACTION_FEATURE_WIDTH
+                        + SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURE_WIDTH
                     if subject_vm_objective_item_candidate_context_input_enabled(
                         activation_config
                     )
-                    else 0
-                )
+                        else 0
+                    )
+                    + (
+                        int(activation_config.relation_reference_capacity)
+                        if subject_vm_objective_item_relation_context_input_enabled(
+                            activation_config
+                        )
+                        else 0
+                    )
             )
             if objective.shape != (count, expected_objective_width):
                 raise ValueError("subject_vm objective item neural width mismatch")

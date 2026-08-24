@@ -1243,6 +1243,8 @@ class SubjectVMRuntime:
         world_entity_ids: np.ndarray,
         world_subject_ids: np.ndarray,
         tick: int,
+        relation_reference_slots: np.ndarray | None = None,
+        relation_reference_event_ids: np.ndarray | None = None,
     ) -> None:
         """Persist generic neutral ObjectiveItems in the opt-in owner."""
 
@@ -1271,6 +1273,8 @@ class SubjectVMRuntime:
             world_entity_ids=world_entity_ids,
             world_subject_ids=world_subject_ids,
             tick=tick,
+            relation_reference_slots=relation_reference_slots,
+            relation_reference_event_ids=relation_reference_event_ids,
         )
 
     def record_objective_item_feedback(

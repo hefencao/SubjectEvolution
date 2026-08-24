@@ -3515,6 +3515,43 @@
       ],
       "result": "Focused candidate-context/ObjectiveItem progression/legacy/composite/checkpoint/clone regression passes (45 tests), compileall and governance validation pass; shared-runtime core bounded FULL completes 58/58 batches across 269 core files with complete=true and passed=true, source_tree_sha256=0c7420ef91da2395fc0d94cc8837de5c921beba89a91ea5c406c2b132184cfaf. No natural X/Y, OA0 live rerun or lightweight report was resumed; legacy schemas remain unchanged.",
       "claim_boundary": "Default-off neutral candidate-context input exposure component only; no Goal persistence/completion, residual relevance/value, candidate comparison/priority, relation inference, generic operator, natural X/Y solving, solver/planning/Q, trajectory compression, selection, generalization or topology claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT-AUDIT",
+      "experiment_id": null,
+      "class": "CONTRACT_AUDIT",
+      "status": "P0_GAP_CONFIRMED",
+      "summary": "v0.253 source-first review shows that explicit relation provenance remains a structural sidecar after target, parent and candidate-context exposure. With the same facts, target, parent, Action, arguments and residual, changing relation event leaves the old ObjectiveItem graph input identical, so relation-context exposure cannot be separated from downstream network composition.",
+      "artifacts": [
+        "src/se/subject_vm/entity_relation_working_set.py",
+        "src/se/subject_vm/ports.py",
+        "src/se/subject_vm/config.py",
+        "tests/test_subject_vm_objective_item_relation_context.py",
+        "docs/迭代/v0.253_实体ObjectiveItem关系上下文绑定治理.md",
+        "docs/SCIENTIFIC_ISSUES.md"
+      ],
+      "result": "A/B/C/D/E review selects a reusable neutral relation-context exposure seam in the existing working-set owner; no natural experiment or report was resumed.",
+      "claim_boundary": "Architecture/input-identifiability gap only; no relation inference, Goal, value, priority, selector, comparison, solver, natural X/Y, failure recovery or trajectory-compression claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT-IMPLEMENTATION",
+      "experiment_id": "SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT",
+      "class": "IMPLEMENTATION_TEST",
+      "status": "SUPPORTED_DEFAULT_OFF_FULL_VALIDATED",
+      "summary": "The default-off objective-item-relation-context schema appends a bounded relation-slot one-hot after the existing facts, target-slot, parent-slot and candidate-context segments in logical emission order. Focused tests show valid exact relation bindings are distinguishable, absent/mismatched/evicted bindings remain all-zero, sidecar lifecycle and snapshot/clone are preserved, and old schemas remain unchanged. Shared-runtime bounded FULL completes 58/58 batches across 270 core files with source_tree_sha256=22eae4ede138084fbee384fffaf11bd4a089dd8444c893fa605b3fdcc7bc38f2.",
+      "artifacts": [
+        "src/se/runtime/subject_vm_activation.py",
+        "src/se/subject_vm/config.py",
+        "src/se/subject_vm/entity_relation_working_set.py",
+        "src/se/subject_vm/ports.py",
+        "src/se/subject_vm/runtime.py",
+        "src/se/subject_vm/__init__.py",
+        "tests/test_subject_vm_objective_item_relation_context.py",
+        "docs/迭代/v0.253_实体ObjectiveItem关系上下文绑定治理.md",
+        ".validation/FULL_TEST_REPORT.json"
+      ],
+      "result": "Focused relation/ObjectiveItem/working-set/runtime regression passes (56 tests including version consistency), compileall, governance validation and version consistency pass; shared-runtime core bounded FULL completes 58/58 batches across 270 core files with complete=true and passed=true, source_tree_sha256=22eae4ede138084fbee384fffaf11bd4a089dd8444c893fa605b3fdcc7bc38f2. No natural X/Y, OA0 live rerun or lightweight report was resumed; legacy schemas remain unchanged.",
+      "claim_boundary": "Default-off neutral relation-context input exposure component only; no relation inference, Goal persistence/completion, residual relevance/value, candidate comparison/priority, generic operator, natural X/Y solving, solver/planning/Q, failure recovery, trajectory compression, selection, generalization or topology claim."
     }
   ]
 }

@@ -440,3 +440,26 @@ selector、solver 或 generic Action operator。stable identity、semantic role�
 provenance 与 lifecycle 仍留 structural sidecar；request 在低成本 cognition 下仍可持续，
 `cognition_ordinal`/graph emission order 仍只表达因果顺序。focused、治理检查与 shared
 runtime bounded FULL 完成前自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD。
+
+## 21. v0.253：ObjectiveItem relation context 的中性绑定
+
+v0.252 之后，ObjectiveItem 的 facts、target、parent、Action 与 bounded arguments 已可在
+opt-in schema 中进入图，但显式 relation provenance 仍只在 candidate/result/operation 与
+working-set sidecar 中。source-first 置换表明：只改变 relation event、保持其它 item 字段
+不变时，旧 graph input 仍相同，因而 relation-context exposure 缺口与网络未使用 relation
+无法区分。
+
+v0.253 在既有 `SubjectVMEntityRelationWorkingSetOwner` 内新增 default-off
+`objective-entity-relation-objective-item-relation-context-input-ports-v1`。它复用已有
+target/parent/candidate/fact segments，在其后追加 bounded relation-slot one-hot；仅当当前
+relation table 中 `(slot,event_id)` 精确匹配时置位，mismatch、stale/dead/remapped/evicted、
+越界、空或 ambiguous sidecar 全零。relation event、端点、subject、Action、arguments、
+ordinal、parent 与 provenance 仍为 structural sidecar；slot 顺序只表达结构位置，不是
+priority、winner、语义类别或 relation inference。
+
+relation clear/eviction 会同步清理绑定 item sidecar，snapshot/clone、旧 schema、disabled
+payload、retention、emission order、policy 与 world settlement 保持原语义。该切片只关闭
+neutral relation-context 的 exposure/identifiability 接缝，不提供 Goal persistence、residual
+relevance/value、candidate comparison、failure recovery、solver、generic operator 或自然
+`X/Y→A→B` 资格；自然轨迹、OA0 live rerun 与轻量报告继续 HOLD，已有窄能力继续作为
+fallback/control/对照。

@@ -4202,6 +4202,48 @@
       "result_summary": "Focused candidate-context/ObjectiveItem progression/legacy/composite/checkpoint/clone regression passes (45 tests), compileall and governance validation pass; shared-runtime bounded FULL completes 58/58 batches across 269 core files with complete=true and passed=true, source_tree_sha256=0c7420ef91da2395fc0d94cc8837de5c921beba89a91ea5c406c2b132184cfaf. The route is supported only as neutral candidate-context exposure; natural X/Y, OA0 live rerun and lightweight report stay HOLD.",
       "development_seeds": [],
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT",
+      "status": "COMPLETE_COMPONENT_SUPPORTED",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "source_doc": "docs/迭代/v0.253_实体ObjectiveItem关系上下文绑定治理.md",
+      "purpose": "Govern one default-off neutral ObjectiveItem relation-context input route so the existing subject graph can distinguish an exact explicit relation event binding without adding relation inference, Goal, value, comparison or a relation-specific operator.",
+      "stop_conditions": [
+        "Stop if relation endpoint, correct target/query/Action, Goal, energy value, reward, priority, winner or experiment answers enter graph-visible floats.",
+        "Stop if a second relation memory, relation inference owner, selector, comparator, semantic stop or ASK/CONTEST/TRANSFER/REPRODUCE-specific operator is introduced.",
+        "Stop if relation event or slot is guessed from dense rows, physical slots, ordinal, residual magnitude, stable identity, endpoint co-occurrence or observer output, or if mismatch/stale/dead/remapped/evicted/invalid/ambiguous context does not fail closed.",
+        "Stop if old ObjectiveItem/target/parent/candidate/composite schemas, checkpoint/clone payloads, relation lifecycle, capacity, retention, emission order, policy/world settlement or arbitration change, or if natural X/Y/OA0/report work resumes before validation completes."
+      ],
+      "support_conditions": [
+        "The new schema appends bounded relation-slot one-hot after the existing facts, target, parent and candidate-context segments in logical emission order.",
+        "With facts, target, parent, Action and arguments fixed, the old neutral input remains identical across relation changes while the new relation segment distinguishes valid exact relation bindings; no relation leaves that segment all-zero.",
+        "Event mismatch, stale/dead/remapped/evicted, out-of-range, empty or ambiguous relation sidecars remain all-zero; relation clear/eviction clears the item sidecar; owner, runtime candidate/no-Action route, view, snapshot/clone, public builder, legacy/composite/disabled paths remain unchanged."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNITEMRELATION-A-EXPOSURE",
+        "HYP-SUBNNITEMRELATION-B-OWNER",
+        "HYP-SUBNNITEMRELATION-C-VALUE",
+        "HYP-SUBNNITEMRELATION-D-SELECTION",
+        "HYP-SUBNNITEMRELATION-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "default-off shared-runtime ObjectiveItem relation-context input exposure reusing SubjectVMEntityRelationWorkingSetOwner; no natural experiment",
+      "mechanism_admission": {
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT-AUDIT"
+        ],
+        "existing_mechanisms_inadequate_reason": "The existing relation carrier stores explicit relation provenance as structural sidecars, but under the same facts, target, parent, Action, arguments and residual the old ObjectiveItem graph input is identical across relation events, so relation-context exposure cannot be separated from downstream network composition."
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT-AUDIT",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT-IMPLEMENTATION"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "Focused relation/ObjectiveItem/working-set/runtime regression passes (56 tests including version consistency), compileall, governance validation and version consistency pass; shared-runtime bounded FULL completes 58/58 batches across 270 core files with complete=true and passed=true, source_tree_sha256=22eae4ede138084fbee384fffaf11bd4a089dd8444c893fa605b3fdcc7bc38f2. The route is supported only as neutral relation-context exposure; relation inference, Goal, comparison, solver, failure recovery and natural X/Y/OA0/report qualification remain HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": []
     }
   ]
 }

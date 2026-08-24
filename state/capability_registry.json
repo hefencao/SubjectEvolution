@@ -1031,6 +1031,27 @@
       ],
       "supports": "The default-off objective-item-candidate-context input schema appends bounded Action one-hot and per-argument coordinate one-hot/value blocks after the existing neutral facts, target-slot and parent-slot segments. Features follow retained logical emission order; invalid or out-of-range Action/argument fields remain all-zero, while stable identities and semantic provenance remain structural sidecars.",
       "does_not_support": "Goal persistence or completion, residual relevance/value/reward, candidate comparison/ranking/priority, prediction/value learning, relation inference, generic request/contest/transfer/reproduction operators, natural X/Y→A→B, failure-conditioned recovery, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Old schemas, checkpoint/clone and narrow fallback/control paths remain unchanged; natural X/Y/OA0/report qualification remains HOLD."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "owner": "Existing SubjectVMEntityRelationWorkingSetOwner and ObjectiveItem input builder; no relation memory, relation inference, selector, comparator or Goal owner",
+      "source_docs": [
+        "docs/迭代/v0.253_实体ObjectiveItem关系上下文绑定治理.md",
+        "docs/ARCHITECTURE.md",
+        "docs/PARTITIONED_SUBJECT_GRAPH_VM.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md",
+        "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
+        "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
+        "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
+        "docs/alignment/PROCESS_CREDIT_TEACHER_ALIGNMENT.md"
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT-AUDIT",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT-IMPLEMENTATION"
+      ],
+      "supports": "The default-off objective-item-relation-context input schema appends a bounded relation-slot one-hot after the existing neutral facts, target-slot, parent-slot and candidate-context segments. Only an exact current (slot,event_id) match sets the segment; mismatch, stale/dead/remapped/evicted, out-of-range, empty or ambiguous relation sidecars remain all-zero, and relation clear/eviction clears the bound item sidecar.",
+      "does_not_support": "Relation inference or endpoint choice, Goal persistence or completion, residual relevance/value/reward, candidate comparison/ranking/priority, prediction/value learning, generic request/contest/transfer/reproduction operators, natural X/Y→A→B, failure-conditioned recovery, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Relation slot order is structural position rather than priority; old schemas, checkpoint/clone and narrow fallback/control paths remain unchanged; natural X/Y/OA0/report qualification remains HOLD."
     }
   ]
 }

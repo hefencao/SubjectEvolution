@@ -183,6 +183,19 @@ role、ordinal、provenance、lifecycle 仍不进入 neural float。该 route �
 context 的 signal exposure/identifiability 接缝，不提供 Goal、prediction comparison、
 priority、selector、failure recovery 或 generic operator。
 
+v0.253 沿同一 owner 继续检查 relation provenance 的输入接缝：candidate/result/operation 已
+携带 explicit relation event sidecar，但 ObjectiveItem facts、target、parent、Action 与
+arguments 相同而 relation event 不同时，旧图输入仍完全相同。新增 default-off
+`objective-entity-relation-objective-item-relation-context-input-ports-v1`，在既有
+target/parent/candidate 段之后追加 bounded relation-slot one-hot；只有当前 relation table
+中 `(slot,event_id)` 精确匹配时置位，mismatch、stale/dead/remapped/evicted/ambiguous 与
+越界全零。relation slot 顺序只表示结构位置，不是 relation priority、winner 或语义类别；
+event ID、端点 identity 与 provenance 继续留在 structural sidecar。relation eviction/clear
+同步清空绑定 item 的 sidecar，旧 schema、snapshot/clone、retention/emission order 与
+legacy path 保持不变。该 route 只关闭 neutral relation-context exposure/identifiability
+接缝，不提供 relation inference、Goal、comparison、solver、failure recovery 或 X/Y 专用
+operator。
+
 对于 prediction/context，长期方向不是把 raw Objective-Fact 历史窗口直接堆入 prediction head，而是让 current fact、strict-prior ThoughtEvent recall、retained graph state 与可寻址关系状态在**同一 tick 的因果前置阶段**汇入统一图。current fact 若用于 recall query，必须先于本 tick 新 ThoughtEvent/Action/world result；不得通过等待下一 tick 的新 token 才让本 tick observation 的 recall 参与 prediction。该合同只规定时序与 owner 边界，具体 addressing 能力是否已实现由 `PARTITIONED_SUBJECT_GRAPH_VM.md` 和活动迭代文档说明。
 
 Objective-Fact 可以包含 source/target/entity-addressed 的客观 interaction facts，但不得因此预设 friend/enemy/trust 或固定价值。raw physical fact 继续作为审计权威；进入 graph/prediction 的数值尺度转换应由中立、coordinate-local、单调/有界的 fact adapter 负责，不得在 adapter 内混合坐标形成 utility。

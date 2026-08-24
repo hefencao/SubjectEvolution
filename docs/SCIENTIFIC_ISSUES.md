@@ -28,11 +28,9 @@
 | LANG-01 | signal/communication 何时可称语言或认知 token | transport 与部分 communication substrate 已有，跨情境组合、指称与未见组合未资格 | 必须有符号置换、未见组合、因果使用与成本控制；不得把固定路标码叫词义 |
 | TOPO-T0 | 固定拓扑在何种观察下可解锁结构变异审查 | 所有 lifetime 学习目前限于固定拓扑参数级；cognition gap 本身不构成新增 topology owner 的理由 | 解锁判据（预先冻结）：固定拓扑下出现可复现的"参数学习不足以关闭的 cognition gap"，且 A/B/D/E 解释已逐项排除；此时才准入独立 mechanism-admission review。继续禁止以扩 audit、selector 或阈值代偿 |
 | SUBJECT-NN-R3-COMPONENT | 图何时能**自己形成并学习发射** candidate operation（而非 caller/study 构造） | source review 已冻结断点与 A-E 竞争解释（v0.205_candidate_emission_review）：固定 query_token_ports 投影无 candidate 字段契约、无 emission 端口族/credit 载体、未执行 emission 无 world 信号，R3 residual 是唯一内生评估证据 | E1 已支持 exposure；E2 已准入 default-off token→candidate 生产 route；仍禁止 harness 代答与 residual-as-value |
-
 历史 v0.221–v0.244 的逐轮治理记录已退出本活动 owner，详情保留在对应 `docs/迭代/`、`docs/results/` 与 machine ledgers；这里仅保留仍影响下一决策的活动问题与当前 source-pin 处置。
 
 ### 2.18 `v0.245` 方案 A 落地：只关闭 bounded evidence carrier
-
 v0.245 在既有 ThoughtEvent arena/request/carry 边界内落地
 `bounded-evidence-lifecycle-next-activation-recall-carry-v1`。carry 以 stable
 entity/subject 映射恢复 row，保存 oldest-to-newest exact event-id history；R4/ordered
@@ -40,12 +38,10 @@ continuation 把一个 activation 的全部 selected IDs 传入下一 request，
 中性地址过滤。容量满时 oldest-first eviction 有明确计数；future/same-tick、tick gap、
 owner mismatch、death/remap、expiry/ambiguous shape、serial mismatch 均 fail-closed，且
 runtime-owned lifecycle accounting 记录 drop/eviction/cost。
-
 focused lifecycle、legacy-equivalence、checkpoint/clone 与原有 QC0/R4/MS0/ObjectiveItem
 回归通过后，该问题只从“owner/ABI 缺口”降为“可选自然 exposure 评估”；它不证明 Goal、
 candidate comparison、failure recovery、A/B solver 或 trajectory compression。自然
 X/Y 报告继续 HOLD，既有窄实现仅作为 fallback/control/对照。
-
 ### 2.19 `PRED-OA0` frozen source-pin 阻塞：先治理可复验性，报告 HOLD
 
 v0.245 的生命周期代码是共享 `runtime.py` 的 default-off 扩展。它没有把 Goal、正确
@@ -126,6 +122,10 @@ v0.250 target-slot 暴露后，source-first 沿 `ObjectiveItem owner → normali
 
 ### 2.25 v0.252 ObjectiveItem 候选上下文不可识别：先治理输入接缝，报告继续 HOLD
 v0.251 后 source-first 复核确认同 facts/target/parent/residual 下改变 Action/argument 时旧 graph input 不变；default-off candidate-context schema 只追加 bounded Action/coordinate/value 中性段并对越界、invalid、stale、ambiguous 全零。合同见 `docs/迭代/v0.252_实体ObjectiveItem候选上下文绑定治理.md`；focused、compileall、治理与 shared-runtime FULL 已通过，仍不恢复自然 X/Y、OA0 live rerun 或轻量报告，也不提供 Goal、comparison、solver、value 或专用 operator。
+
+### 2.26 v0.253 ObjectiveItem relation context 不可识别：组件已治理，实验与报告继续 HOLD
+v0.252 后 source-first 置换确认同一 ObjectiveItem facts/target/parent/Action/arguments/residual 在不同 explicit relation event 下仍产生相同旧 graph input；这是通用 relation-context signal exposure/identifiability 缺口，不是 relation inference、Goal、energy value、comparison 或 X/Y 专用 operator。
+治理复用既有 `SubjectVMEntityRelationWorkingSetOwner`，新增 default-off `objective-entity-relation-objective-item-relation-context-input-ports-v1`，在既有中性段后追加 bounded relation-slot one-hot；仅当前 `(slot,event_id)` 精确匹配才置位，mismatch、stale/dead/remapped/evicted、越界、空或 ambiguous 全零，clear/eviction 同步清理 item sidecar。slot 顺序只表示结构位置而非 priority，event/endpoint/subject/provenance 仍留 structural sidecar；focused 56 项、compileall、治理检查、版本一致性与 shared-runtime FULL（270 core files、58/58 batches，`complete=true`、`passed=true`，source fingerprint `22eae4ede138084fbee384fffaf11bd4a089dd8444c893fa605b3fdcc7bc38f2`）通过。不新增 relation memory、selector、Goal、comparison、solver、failure recovery 或专用 operator，已有窄实现保留为 fallback/control/对照，自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD。
 
 ## 3. X/Y→A→B 当前识别问题
 以下链是用于识别能力边界的观察锚点。当前只要出现其中可由稳定 provenance 支持的粗粒度 target-address 现象，就记录为最低限度的 `X/Y→A→B` 类 exposure；这不是要求网络预先生成固定步骤，也不把现象提升为 Goal、relation inference、比较或求解资格：

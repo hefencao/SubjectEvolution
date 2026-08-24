@@ -2368,6 +2368,17 @@
       ],
       "source_doc": "docs/迭代/v0.252_实体ObjectiveItem候选上下文绑定治理.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT",
+      "status": "P0_COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "decision": "v0.253 source-first 复查确认 ObjectiveItem facts/target/parent/Action/arguments 已可见后，explicit relation provenance 仍只存在 structural sidecar；在相同 facts、target、parent、candidate context 与 residual 下改变 relation event 不改变旧 graph input，relation-context exposure 与后续网络组合不可区分。准入在既有 entity/relation working-set owner 内新增 default-off relation-context input schema，在 facts、target、parent、candidate 段后追加 bounded relation-slot one-hot；仅当前 relation table 中 `(slot,event_id)` 唯一精确匹配时置位，mismatch、stale/dead/remapped/evicted、越界、空或 ambiguous 全零，relation clear/eviction 同步清理绑定 item sidecar。relation event、endpoint、subject、Action、arguments、parent、ordinal、provenance、slot 顺序与 lifecycle 保持 structural/cause-order 语义，slot 顺序不是 priority。不得新增 relation memory、relation inference、Goal、priority、selector、comparison、second memory、semantic stop 或 ASK/CONTEST/TRANSFER/REPRODUCE operator。focused relation/ObjectiveItem/working-set/runtime 回归、compileall、治理与 shared-runtime bounded FULL 完成后，问题只按中性 relation-context 输入可识别性组件关闭；自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT-AUDIT",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT-IMPLEMENTATION"
+      ],
+      "source_doc": "docs/迭代/v0.253_实体ObjectiveItem关系上下文绑定治理.md",
+      "next_experiment_ids": []
     }
   ]
 }

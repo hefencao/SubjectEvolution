@@ -70,6 +70,7 @@ class SubjectVMEntityRelationWorkingSetAccounting:
     objective_item_expired: int = 0
     objective_item_evictions: int = 0
     objective_item_parent_drops: int = 0
+    objective_item_relation_drops: int = 0
     objective_item_feedback_writes: int = 0
     objective_item_feedback_drops: int = 0
     resolved_entity_operations: int = 0
@@ -110,6 +111,8 @@ class SubjectVMEntityRelationWorkingSetView:
     objective_item_identity: np.ndarray
     objective_item_parent_identity: np.ndarray
     objective_item_kind: np.ndarray
+    objective_item_relation_reference_slots: np.ndarray
+    objective_item_relation_event_ids: np.ndarray
     objective_item_target_entity_ids: np.ndarray
     objective_item_target_subject_ids: np.ndarray
     objective_item_feasible: np.ndarray
@@ -139,7 +142,10 @@ class SubjectVMEntityRelationWorkingSetView:
         return int(np.asarray(self.relation_event_ids).shape[1])
 
     def normalized(
-        self, *, allow_parent_address_fail_closed: bool = False
+        self,
+        *,
+        allow_parent_address_fail_closed: bool = False,
+        allow_relation_address_fail_closed: bool = False,
     ) -> "SubjectVMEntityRelationWorkingSetView":
         """Return a validated immutable view.
 
@@ -151,11 +157,14 @@ class SubjectVMEntityRelationWorkingSetView:
         or ``validate_owners()`` contracts.
         """
 
-        cache_name = (
-            "_normalized_parent_address_fail_closed_cache"
-            if allow_parent_address_fail_closed
-            else "_normalized_cache"
-        )
+        if allow_parent_address_fail_closed and allow_relation_address_fail_closed:
+            cache_name = "_normalized_parent_relation_address_fail_closed_cache"
+        elif allow_parent_address_fail_closed:
+            cache_name = "_normalized_parent_address_fail_closed_cache"
+        elif allow_relation_address_fail_closed:
+            cache_name = "_normalized_relation_address_fail_closed_cache"
+        else:
+            cache_name = "_normalized_cache"
         cached = getattr(self, cache_name, None)
         if cached is not None:
             return cached
@@ -190,6 +199,12 @@ class SubjectVMEntityRelationWorkingSetView:
         item_identity = np.asarray(self.objective_item_identity, dtype=np.uint64)
         item_parent = np.asarray(self.objective_item_parent_identity, dtype=np.uint64)
         item_kind = np.asarray(self.objective_item_kind, dtype=np.int16)
+        item_relation_slots = np.asarray(
+            self.objective_item_relation_reference_slots, dtype=np.int16
+        )
+        item_relation_ids = np.asarray(
+            self.objective_item_relation_event_ids, dtype=np.uint64
+        )
         item_targets = np.asarray(
             self.objective_item_target_entity_ids, dtype=np.uint64
         )
@@ -306,6 +321,8 @@ class SubjectVMEntityRelationWorkingSetView:
             ("objective_item_valid", item_valid),
             ("objective_item_parent_identity", item_parent),
             ("objective_item_kind", item_kind),
+            ("objective_item_relation_reference_slots", item_relation_slots),
+            ("objective_item_relation_event_ids", item_relation_ids),
             ("objective_item_target_entity_ids", item_targets),
             ("objective_item_target_subject_ids", item_target_subjects),
             ("objective_item_feasible", item_feasible),
@@ -338,6 +355,21 @@ class SubjectVMEntityRelationWorkingSetView:
             raise ValueError("working-set objective-item target identities must appear together")
         if np.any(item_kind[item_present] < 0) or np.any(item_kind[~item_present] != 0):
             raise ValueError("working-set objective-item kind is invalid")
+        relation_capacity = int(relation_ids.shape[1])
+        relation_item_present = item_relation_ids != 0
+        relation_item_slots_valid = (item_relation_slots >= 0) & (
+            item_relation_slots < relation_capacity
+        )
+        if np.any(item_relation_slots < -1) or np.any(
+            relation_item_present & ~relation_item_slots_valid
+        ) or np.any((item_relation_slots == -1) & relation_item_present):
+            if not allow_relation_address_fail_closed:
+                raise ValueError("working-set objective-item relation address is invalid")
+        if np.any(~item_present & relation_item_present) or np.any(
+            ~item_present & (item_relation_slots != -1)
+        ):
+            if not allow_relation_address_fail_closed:
+                raise ValueError("empty objective items require empty relation addresses")
         if np.any(~np.isfinite(item_residual)):
             raise ValueError("working-set objective-item residuals must be finite")
         if np.any(item_ticks[item_present] < 0) or np.any(item_ticks[~item_present] != -1):
@@ -442,6 +474,21 @@ class SubjectVMEntityRelationWorkingSetView:
                     ~present[batch_index, target_slots]
                 ):
                     raise ValueError("working-set relation references an empty entity slot")
+            active_items = np.flatnonzero(item_present[batch_index])
+            for item_slot in active_items.tolist():
+                relation_slot = int(item_relation_slots[batch_index, item_slot])
+                if relation_slot < 0:
+                    continue
+                relation_id = int(item_relation_ids[batch_index, item_slot])
+                matches_current = (
+                    relation_slot < relation_capacity
+                    and relation_id != 0
+                    and int(relation_ids[batch_index, relation_slot]) == relation_id
+                )
+                if not matches_current and not allow_relation_address_fail_closed:
+                    raise ValueError(
+                        "working-set objective-item relation address is stale"
+                    )
         retention = int(self.retention_ticks)
         if retention <= 0:
             raise ValueError("working-set retention must be positive")
@@ -472,6 +519,8 @@ class SubjectVMEntityRelationWorkingSetView:
             objective_item_identity=item_identity.copy(),
             objective_item_parent_identity=item_parent.copy(),
             objective_item_kind=item_kind.copy(),
+            objective_item_relation_reference_slots=item_relation_slots.copy(),
+            objective_item_relation_event_ids=item_relation_ids.copy(),
             objective_item_target_entity_ids=item_targets.copy(),
             objective_item_target_subject_ids=item_target_subjects.copy(),
             objective_item_feasible=item_feasible.copy(),
@@ -607,6 +656,7 @@ class SubjectVMEntityRelationWorkingSetView:
         include_target_addresses: bool = False,
         include_parent_addresses: bool = False,
         include_candidate_context: bool = False,
+        include_relation_context: bool = False,
     ) -> np.ndarray:
         """Return bounded neutral ObjectiveItem features in emission order.
 
@@ -621,42 +671,31 @@ class SubjectVMEntityRelationWorkingSetView:
         structural slot position, never a stable identity or semantic role;
         unbound/invalid addresses remain zero.  The optional candidate-context
         extension adds bounded Action one-hot and argument coordinate/value
-        blocks; invalid Action/argument fields remain zero.
+        blocks; invalid Action/argument fields remain zero.  The optional
+        relation-context extension adds one-hot bindings to retained relation
+        slots; stale, evicted or ambiguous relation sidecars remain zero.
         Empty capacity is represented by exact zero padding; no item is
         selected or compared.
         """
 
-        if include_world_feedback and include_target_addresses and include_parent_addresses and include_candidate_context:
-            cache_name = "_neural_objective_item_target_parent_feedback_candidate_cache"
-        elif include_target_addresses and include_parent_addresses and include_candidate_context:
-            cache_name = "_neural_objective_item_target_parent_candidate_cache"
-        elif include_world_feedback and include_target_addresses and include_candidate_context:
-            cache_name = "_neural_objective_item_target_feedback_candidate_cache"
-        elif include_world_feedback and include_parent_addresses and include_candidate_context:
-            cache_name = "_neural_objective_item_parent_feedback_candidate_cache"
-        elif include_candidate_context:
-            cache_name = "_neural_objective_item_candidate_cache"
-        elif include_world_feedback and include_target_addresses and include_parent_addresses:
-            cache_name = "_neural_objective_item_target_parent_feedback_cache"
-        elif include_world_feedback and include_target_addresses:
-            cache_name = "_neural_objective_item_target_feedback_cache"
-        elif include_world_feedback and include_parent_addresses:
-            cache_name = "_neural_objective_item_parent_feedback_cache"
-        elif include_target_addresses and include_parent_addresses:
-            cache_name = "_neural_objective_item_target_parent_cache"
-        elif include_target_addresses:
-            cache_name = "_neural_objective_item_target_cache"
-        elif include_parent_addresses:
-            cache_name = "_neural_objective_item_parent_cache"
-        elif include_world_feedback:
-            cache_name = "_neural_objective_item_feedback_cache"
-        else:
-            cache_name = "_neural_objective_item_cache"
+        cache_flags = "".join(
+            flag
+            for enabled, flag in (
+                (include_world_feedback, "f"),
+                (include_target_addresses, "t"),
+                (include_parent_addresses, "p"),
+                (include_candidate_context, "c"),
+                (include_relation_context, "r"),
+            )
+            if enabled
+        ) or "base"
+        cache_name = f"_neural_objective_item_cache_{cache_flags}"
         cached = getattr(self, cache_name, None)
         if cached is not None:
             return cached
         view = self.normalized(
-            allow_parent_address_fail_closed=include_parent_addresses
+            allow_parent_address_fail_closed=include_parent_addresses,
+            allow_relation_address_fail_closed=include_relation_context,
         )
         capacity = int(view.objective_item_identity.shape[1])
         if (
@@ -675,7 +714,7 @@ class SubjectVMEntityRelationWorkingSetView:
             int(SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_CONTEXT_FEATURE_WIDTH)
             if include_candidate_context
             else 0
-        )
+        ) + (int(view.relation_capacity) if include_relation_context else 0)
         features = np.zeros(
             (view.row_count, capacity, feature_width),
             dtype=np.float32,
@@ -840,6 +879,34 @@ class SubjectVMEntityRelationWorkingSetView:
                             block
                             + int(SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_SLOT_COUNT),
                         ] = np.clip(float(values[argument_slot]), -1.0, 1.0)
+            if include_relation_context:
+                relation_start = int(SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH) + (
+                    int(SUBJECT_VM_OBJECTIVE_ITEM_FEEDBACK_FEATURE_WIDTH)
+                    if include_world_feedback
+                    else 0
+                ) + (int(view.entity_capacity) if include_target_addresses else 0) + (
+                    int(capacity) if include_parent_addresses else 0
+                ) + (
+                    int(SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_CONTEXT_FEATURE_WIDTH)
+                    if include_candidate_context
+                    else 0
+                )
+                relation_slots = view.objective_item_relation_reference_slots[
+                    batch_index, slots
+                ]
+                relation_ids = view.objective_item_relation_event_ids[batch_index, slots]
+                for item_index, (relation_slot, relation_id) in enumerate(
+                    zip(relation_slots.tolist(), relation_ids.tolist(), strict=True)
+                ):
+                    relation_slot = int(relation_slot)
+                    relation_id = int(relation_id)
+                    if not 0 <= relation_slot < int(view.relation_capacity):
+                        continue
+                    if relation_id == 0 or int(
+                        view.relation_event_ids[batch_index, relation_slot]
+                    ) != relation_id:
+                        continue
+                    features[batch_index, item_index, relation_start + relation_slot] = 1.0
         result = features.reshape(view.row_count, -1)
         if np.any(~np.isfinite(result)):
             raise ValueError("working-set objective-item neural features must be finite")
@@ -907,6 +974,12 @@ class SubjectVMEntityRelationWorkingSetOwner:
             (r, item_capacity), dtype=np.uint64
         )
         self.objective_item_kind = np.zeros((r, item_capacity), dtype=np.int16)
+        self.objective_item_relation_reference_slot = np.full(
+            (r, item_capacity), -1, dtype=np.int16
+        )
+        self.objective_item_relation_event_id = np.zeros(
+            (r, item_capacity), dtype=np.uint64
+        )
         self.objective_item_target_entity_id = np.zeros(
             (r, item_capacity), dtype=np.uint64
         )
@@ -974,6 +1047,8 @@ class SubjectVMEntityRelationWorkingSetOwner:
             "objective_item_identity",
             "objective_item_parent_identity",
             "objective_item_kind",
+            "objective_item_relation_reference_slot",
+            "objective_item_relation_event_id",
             "objective_item_target_entity_id",
             "objective_item_target_subject_id",
             "objective_item_feasible",
@@ -1023,6 +1098,23 @@ class SubjectVMEntityRelationWorkingSetOwner:
     def _clear_relation_slots(self, row: int, slots: np.ndarray) -> None:
         if slots.size == 0:
             return
+        if self.objective_item_capacity:
+            for relation_slot in np.asarray(slots, dtype=np.int32).tolist():
+                bound_items = np.flatnonzero(
+                    self.objective_item_valid[row]
+                    & (
+                        self.objective_item_relation_reference_slot[row]
+                        == int(relation_slot)
+                    )
+                )
+                if bound_items.size:
+                    self.objective_item_relation_reference_slot[
+                        row, bound_items
+                    ] = -1
+                    self.objective_item_relation_event_id[row, bound_items] = 0
+                    self.accounting.objective_item_relation_drops += int(
+                        bound_items.size
+                    )
         self.relation_event_id[row, slots] = 0
         self.relation_event_tick[row, slots] = -1
         self.relation_source_slot[row, slots] = -1
@@ -1061,6 +1153,8 @@ class SubjectVMEntityRelationWorkingSetOwner:
         self.objective_item_identity[row, slot] = 0
         self.objective_item_parent_identity[row, slot] = 0
         self.objective_item_kind[row, slot] = 0
+        self.objective_item_relation_reference_slot[row, slot] = -1
+        self.objective_item_relation_event_id[row, slot] = 0
         self.objective_item_target_entity_id[row, slot] = 0
         self.objective_item_target_subject_id[row, slot] = 0
         self.objective_item_feasible[row, slot] = False
@@ -1167,6 +1261,7 @@ class SubjectVMEntityRelationWorkingSetOwner:
                 "relation_target_slot",
                 "candidate_result_last_seen_tick",
                 "objective_item_last_seen_tick",
+                "objective_item_relation_reference_slot",
                 "objective_item_feedback_tick",
             }:
                 array[normalized] = -1
@@ -1669,6 +1764,8 @@ class SubjectVMEntityRelationWorkingSetOwner:
         world_entity_ids: np.ndarray,
         world_subject_ids: np.ndarray,
         tick: int,
+        relation_reference_slots: np.ndarray | None = None,
+        relation_reference_event_ids: np.ndarray | None = None,
     ) -> None:
         """Append or update generic neutral ObjectiveItems in emission order.
 
@@ -1694,6 +1791,16 @@ class SubjectVMEntityRelationWorkingSetOwner:
         coordinates = np.asarray(argument_coordinates, dtype=np.int16)
         values = np.asarray(argument_values, dtype=np.float32)
         ordinals = np.asarray(cognition_ordinals, dtype=np.int32)
+        relation_slots = (
+            np.full(count, -1, dtype=np.int16)
+            if relation_reference_slots is None
+            else np.asarray(relation_reference_slots, dtype=np.int16)
+        )
+        relation_ids = (
+            np.zeros(count, dtype=np.uint64)
+            if relation_reference_event_ids is None
+            else np.asarray(relation_reference_event_ids, dtype=np.uint64)
+        )
         scalar_values = (
             item_values,
             parent_values,
@@ -1708,6 +1815,8 @@ class SubjectVMEntityRelationWorkingSetOwner:
         )
         if any(np.asarray(value).shape != (count,) for value in scalar_values):
             raise ValueError("working-set objective-item scalar arrays must align")
+        if relation_slots.shape != (count,) or relation_ids.shape != (count,):
+            raise ValueError("working-set objective-item relation addresses must align")
         expected_args = (count, SUBJECT_VM_OBJECTIVE_ITEM_ARGUMENT_WIDTH)
         if coordinates.shape != expected_args or values.shape != expected_args:
             raise ValueError("working-set objective-item arguments must use bounded width")
@@ -1754,6 +1863,8 @@ class SubjectVMEntityRelationWorkingSetOwner:
                         int(ordinals[index]) != 0,
                         bool(np.any(coordinates[index] >= 0)),
                         bool(np.any(values[index] != 0.0)),
+                        int(relation_slots[index]) != -1,
+                        int(relation_ids[index]) != 0,
                     )
                 ):
                     raise ValueError("masked objective-item emission must be structurally empty")
@@ -1763,6 +1874,18 @@ class SubjectVMEntityRelationWorkingSetOwner:
             parent_id = int(parent_values[index])
             target_id = int(target_values[index])
             target_subject = int(target_subject_values[index])
+            relation_slot = int(relation_slots[index])
+            relation_id = int(relation_ids[index])
+            relation_bound = (
+                0 <= relation_slot < self.relation_capacity
+                and relation_id != 0
+                and int(self.relation_event_id[row, relation_slot]) == relation_id
+            )
+            if not relation_bound:
+                if relation_slot != -1 or relation_id != 0:
+                    self.accounting.objective_item_relation_drops += 1
+                relation_slot = -1
+                relation_id = 0
             if target_id == 0 or target_subject == 0:
                 if target_id != 0 or target_subject != 0:
                     self.accounting.objective_item_drops += 1
@@ -1785,11 +1908,19 @@ class SubjectVMEntityRelationWorkingSetOwner:
                 existing_target_subject = int(
                     self.objective_item_target_subject_id[row, slot]
                 )
+                existing_relation_slot = int(
+                    self.objective_item_relation_reference_slot[row, slot]
+                )
+                existing_relation_id = int(
+                    self.objective_item_relation_event_id[row, slot]
+                )
                 existing_action = int(self.objective_item_action_id[row, slot])
                 existing_ordinal = int(self.objective_item_cognition_ordinal[row, slot])
                 if (
                     parent_id != existing_parent
                     or int(kind_values[index]) != existing_kind
+                    or relation_slot != existing_relation_slot
+                    or relation_id != existing_relation_id
                     or target_id != existing_target
                     or target_subject != existing_target_subject
                     or int(action_values[index]) != existing_action
@@ -1841,6 +1972,10 @@ class SubjectVMEntityRelationWorkingSetOwner:
             self.objective_item_identity[row, slot] = np.uint64(new_id)
             self.objective_item_parent_identity[row, slot] = np.uint64(parent_id)
             self.objective_item_kind[row, slot] = np.int16(kind_values[index])
+            self.objective_item_relation_reference_slot[row, slot] = np.int16(
+                relation_slot
+            )
+            self.objective_item_relation_event_id[row, slot] = np.uint64(relation_id)
             self.objective_item_target_entity_id[row, slot] = np.uint64(target_id)
             self.objective_item_target_subject_id[row, slot] = np.uint64(target_subject)
             self.objective_item_feasible[row, slot] = bool(feasible_values[index])
@@ -2001,6 +2136,7 @@ class SubjectVMEntityRelationWorkingSetOwner:
                     oldest_ids = self.relation_event_id[row, oldest]
                     slot = int(oldest[int(np.argmin(oldest_ids))])
                     self.accounting.relation_evictions += 1
+                    self._clear_relation_slots(row, np.asarray([slot], dtype=np.int32))
             self.relation_event_id[row, slot] = np.uint64(event_id)
             self.relation_event_tick[row, slot] = np.int64(event_tick)
             self.relation_source_slot[row, slot] = np.int16(source[0])
@@ -2048,6 +2184,12 @@ class SubjectVMEntityRelationWorkingSetOwner:
                 normalized
             ].copy(),
             objective_item_kind=self.objective_item_kind[normalized].copy(),
+            objective_item_relation_reference_slots=self.objective_item_relation_reference_slot[
+                normalized
+            ].copy(),
+            objective_item_relation_event_ids=self.objective_item_relation_event_id[
+                normalized
+            ].copy(),
             objective_item_target_entity_ids=self.objective_item_target_entity_id[
                 normalized
             ].copy(),
@@ -2117,6 +2259,23 @@ class SubjectVMEntityRelationWorkingSetOwner:
                     ].tolist()
                 ):
                     raise ValueError("working-set objective-item parent identity is stale")
+                relation_slot = int(
+                    self.objective_item_relation_reference_slot[row, slot]
+                )
+                relation_id = int(self.objective_item_relation_event_id[row, slot])
+                if relation_slot < 0:
+                    if relation_slot != -1 or relation_id != 0:
+                        raise ValueError(
+                            "working-set objective-item relation identity is invalid"
+                        )
+                elif (
+                    relation_slot >= self.relation_capacity
+                    or relation_id == 0
+                    or int(self.relation_event_id[row, relation_slot]) != relation_id
+                ):
+                    raise ValueError(
+                        "working-set objective-item relation identity is stale"
+                    )
                 feedback_valid = bool(self.objective_item_feedback_valid[row, slot])
                 feedback_event = int(self.objective_item_feedback_event_id[row, slot])
                 feedback_tick = int(self.objective_item_feedback_tick[row, slot])
@@ -2185,8 +2344,13 @@ class SubjectVMEntityRelationWorkingSetOwner:
             if name.startswith("objective_item_")
             and not name.startswith("objective_item_feedback_")
         }
-        if owner.objective_item_capacity > 0 and not objective_names.issubset(arrays):
-            missing = sorted(objective_names - set(arrays))
+        optional_objective_names = {
+            "objective_item_relation_reference_slot",
+            "objective_item_relation_event_id",
+        }
+        required_objective_names = objective_names - optional_objective_names
+        if owner.objective_item_capacity > 0 and not required_objective_names.issubset(arrays):
+            missing = sorted(required_objective_names - set(arrays))
             raise ValueError(
                 f"working-set snapshot missing objective-item arrays: {missing}"
             )

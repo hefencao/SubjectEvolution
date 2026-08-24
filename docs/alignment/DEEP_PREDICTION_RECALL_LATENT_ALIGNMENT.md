@@ -342,3 +342,16 @@ prediction context 区分。candidate-context schema 复用现有 owner，在 ta
 read-head、semantic query、selector 或 comparison，非法/过期/歧义输入全零。该切片只解除
 候选描述的 graph exposure seam，不把 Action 语义或 residual 变成 value，也不证明深链召回、
 failure recovery 或浅映射压缩。
+
+v0.253 继续检查 relation sidecar 是否真正能进入 ObjectiveItem 的 latent context。不同
+explicit relation event 在旧 schema 下产生相同 facts/target/parent/candidate input，因此
+还不能判断是 relation exposure 缺失还是后续网络没有组合 relation。治理复用既有 bounded
+entity/relation working-set owner，在 target/parent/candidate 段之后追加 default-off
+relation-slot one-hot；只接受当前 `(slot,event_id)` exact match，stale/dead/remapped/
+evicted、mismatch、越界、空或 ambiguous 绑定全零。
+
+该 one-hot 是结构地址，不是 relation priority、endpoint 类别、支持度或价值；relation event
+identity、endpoint、subject、ordinal 与 provenance 仍是 sidecar。clear/eviction 同步清理
+item binding，旧 schema、snapshot/clone、legacy recall 与 emission order 不变。它只关闭
+latent input 的 relation-context 可识别性接缝，不创造第二 memory、read-head、relation
+inference、Goal、comparison 或 solver；自然 `X/Y→A→B`、OA0 live rerun 与轻量报告继续 HOLD。

@@ -311,3 +311,18 @@ order 对齐，invalid/越界字段全零。该段描述候选上下文而不描
 winner、value、priority 或 failure recovery，也不改变 prediction owner、Action policy、
 request 生命周期或旧 schema。它只让后续 prediction/feasibility 组合具备可识别输入，不能
 外推网络已经学会该组合。
+
+v0.253 沿同一 prediction-context carrier 检查 relation provenance：candidate/result/operation
+已携带 explicit relation event，但在 facts、target、parent、Action 与 arguments 相同的
+情况下，旧 ObjectiveItem 输入无法区分不同 relation。新增 default-off relation-context
+segment，在既有 candidate-context 后追加 relation-slot one-hot；只有当前 relation table
+的 `(slot,event_id)` 精确匹配才置位，event mismatch、stale/dead/remapped/evicted、越界或
+ambiguous sidecar 全零。slot 顺序只表达结构地址，不是 priority、相似度、winner 或 relation
+语义；event/endpoint/subject/provenance 仍留在 structural sidecar。
+
+该 route 复用既有 working-set owner，并在 relation clear/eviction 时清理 item binding；它
+不新增 recall memory、read-head、query、selector、comparison、Goal、value 或通用 Action
+consumer，也不把 relation endpoint 从共现推断出来。旧 schema、snapshot/clone、legacy 与
+fallback/control 保持等价；本轮只治理 neutral relation-context 可识别性，不能据此宣称
+prediction composition、failure recovery、深链压缩或自然 `X/Y→A→B`，自然实验与轻量报告
+继续 HOLD。
