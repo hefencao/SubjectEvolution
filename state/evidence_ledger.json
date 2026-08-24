@@ -3865,6 +3865,29 @@
       "result": "Target identity is 5ccd2fdd97044306831af264e856e53c2f771e0f6d695f1a8ac2a28ed5e41272. The controlled report is controlled_only=true with observer accounting feed-back, candidate selection/ranking, natural capability qualification, lifecycle selection qualification and catalytic qualification all false. Intact records matched=1, staged_rows=1 and consumed_rows=1; target/argument cuts do not stage or consume; lifecycle-disabled does not stage.",
       "target_identity": "5ccd2fdd97044306831af264e856e53c2f771e0f6d695f1a8ac2a28ed5e41272",
       "claim_boundary": "Controlled downstream graph-operation to ordinary consequence to E4 exact bind to E6 next-activation consumption only; no natural producer/joint exposure, natural lifetime learning, candidate comparison, lifecycle selection, cross-generation competence or catalytic qualification claim. Do not feed controlled target sidecar or observer accounting back into the network."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-E6-NEUTRAL-ARGUMENT-PROPOSAL",
+      "experiment_id": "SUBJECT-NN-E6-NEUTRAL-ARGUMENT-PROPOSAL",
+      "class": "CONTROLLED_CONTRACT_VALIDATION",
+      "status": "SUPPORTED_CONTROLLED_ARGUMENT_SERIALIZATION",
+      "summary": "The frozen target, focused test and controlled runner pass. One operation row with one SHARE Action and two positive arguments yields two structural proposals in declared port order; each materializes one active candidate and independently matches the existing E4 exact binding, while wrong-argument, target, argument, policy Action, row and tick cuts fail closed.",
+      "artifacts": [
+        "docs/results/SUBJECT_NN_E6_NEUTRAL_ARGUMENT_PROPOSAL.md",
+        "docs/迭代/v0.266_E6中性argument_proposal序列化受控合同.md",
+        "studies/d1z_subject_vm_e6_neutral_argument_proposal_v1/README.md",
+        "studies/d1z_subject_vm_e6_neutral_argument_proposal_v1/contract.py",
+        "studies/d1z_subject_vm_e6_neutral_argument_proposal_v1/run_controlled.py",
+        "studies/d1z_subject_vm_e6_neutral_argument_proposal_v1/study.json",
+        "studies/d1z_subject_vm_e6_neutral_argument_proposal_v1/target.json",
+        "studies/d1z_subject_vm_e6_neutral_argument_proposal_v1/test_contract.py",
+        "src/se/intents.py",
+        "src/se/execution.py",
+        "src/se/subject_vm/settlement_credit_binding.py"
+      ],
+      "result": "Target identity is ea376c14c786ea41a3f5f8039afdd274886b197dad5b9e26277f5f9bbd3c2e84. Intact proposal_count=2, active_candidates_per_materialization=1, both exact E4 binds matched, and both legal wrong-argument cuts are no_matching_emission; target/argument/policy Action/row/tick cuts fail closed.",
+      "target_identity": "ea376c14c786ea41a3f5f8039afdd274886b197dad5b9e26277f5f9bbd3c2e84",
+      "claim_boundary": "Study-local controlled neutral proposal serialization only; no shared-runtime owner, natural producer/joint exposure, E6 lifetime learning, candidate comparison/selection, lifecycle selection, cross-generation competence or catalytic qualification claim. Do not feed controlled provenance or observer accounting back into the network."
     }
   ]
 }

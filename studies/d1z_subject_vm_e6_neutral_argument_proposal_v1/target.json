@@ -1,0 +1,84 @@
+{
+  "schema": "se-subject-vm-e6-neutral-argument-proposal-target-v1",
+  "study_id": "SUBJECT-NN-E6-NEUTRAL-ARGUMENT-PROPOSAL",
+  "evidence_class": "CONTROLLED_CONTRACT_VALIDATION",
+  "conditions": [
+    "intact",
+    "target_cut",
+    "argument_cut",
+    "policy_action_cut",
+    "row_drift",
+    "tick_drift"
+  ],
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.266_E6中性argument_proposal序列化受控合同.md",
+      "sha256": "894f3724f866ba050d4f52f13e8dbbfb5076d7067bcbffbaa79f0115c7f487f0"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_neutral_argument_proposal_v1/README.md",
+      "sha256": "fe75b7ae97187871c1cdd723283a790ee7ccf0304d58031512ee23f9a46d3028"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_neutral_argument_proposal_v1/contract.py",
+      "sha256": "fbf9ff679070e0bba3f9e3de901e3be1371f87e93d7e8887760be19ea2c09786"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_neutral_argument_proposal_v1/run_controlled.py",
+      "sha256": "7cb65d7582a2b9a4724d71da5108b319691a9ba7c3ff9d60828a2df110a16e24"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_neutral_argument_proposal_v1/study.json",
+      "sha256": "6be6676f11b3b94e76f9900c0416504e5479d45b05e50a4dd80a0e879114d408"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_neutral_argument_proposal_v1/test_contract.py",
+      "sha256": "0f28cf0a9966dfa80199e366bd14cac275a54a20dd3c3d829eaffd97b7c7ea84"
+    },
+    {
+      "path": "src/se/intents.py",
+      "sha256": "0d58ab40f85d98fc7a91b9a18bbbb47dbf1a627b8e9e3d22ac46472ab697095c"
+    },
+    {
+      "path": "src/se/execution.py",
+      "sha256": "048477e1b2c4fc886b2b8292b1087f939fe8324ae1471e94c79c4c4b69d64053"
+    },
+    {
+      "path": "src/se/subject_vm/settlement_credit_binding.py",
+      "sha256": "bef4ed950cb6cadb45134f8b59db7d662f28f9ab55f5fcf52dbd8998818dd45f"
+    }
+  ],
+  "fixture": {
+    "row": 1,
+    "tick": 7,
+    "cognition_ordinal": 1,
+    "target_entity_id": 1102,
+    "target_subject_id": 2102,
+    "action": "SHARE",
+    "action_port": 12,
+    "argument_ports": [
+      16,
+      18
+    ],
+    "argument_values": [
+      0.5,
+      0.25
+    ]
+  },
+  "configuration_contract": {
+    "proposal_order": "declared argument port order only",
+    "winner_selection": false,
+    "candidate_comparison": false,
+    "policy_action_override": false,
+    "cross_row_join": false,
+    "cross_tick_manufacture": false,
+    "e4_exact_join": true,
+    "shared_runtime_change": false,
+    "natural_capability_qualification": false,
+    "natural_lifetime_learning": false,
+    "lifecycle_selection_qualification": false,
+    "catalytic_qualification": false
+  },
+  "claim_boundary": "study-local controlled neutral proposal enumeration only; no shared runtime owner, natural producer, learning, selection, or catalytic claim",
+  "canonical_sha256": "ea376c14c786ea41a3f5f8039afdd274886b197dad5b9e26277f5f9bbd3c2e84"
+}

@@ -1,0 +1,52 @@
+{
+  "schema": "se-subject-vm-e6-neutral-argument-proposal-study-v1",
+  "study_id": "SUBJECT-NN-E6-NEUTRAL-ARGUMENT-PROPOSAL",
+  "status": "DESIGN_FROZEN_CONTROLLED_CONTRACT",
+  "evidence_class": "CONTROLLED_CONTRACT_VALIDATION",
+  "purpose": "Validate whether a same-row graph operation with multiple positive argument ports can be serialized into one-at-a-time exact proposals without a selector, policy override, cross-row join, or relaxed E4 binding.",
+  "stop_conditions": [
+    "Stop if proposal order uses residual, success, target, value, Goal, reward, policy outcome, or any semantic winner signal.",
+    "Stop if the route combines rows, ticks, activations, or separate operations to manufacture one proposal.",
+    "Stop if more than one candidate is active for the same world row at one E4 binding seam.",
+    "Stop if the route overrides ordinary policy Action arbitration or changes world settlement semantics.",
+    "Stop if target, Action, argument, residual, or answer labels are supplied by the fixture instead of explicit neutral provenance.",
+    "Stop if row, tick, cognition ordinal, target identity, or argument coordinate drift reaches E4.",
+    "Stop if any observer accounting or controlled result feeds SubjectVM, policy, world arbitration, plasticity, or lifecycle selection."
+  ],
+  "support_conditions": [
+    "One controlled emitted operation row contains exactly one Action port, two positive argument ports, and one supplied stable live target sidecar.",
+    "The route emits both argument alternatives in declared structural port order, without discarding either or ranking them.",
+    "Each materialized proposal has one unique row and one argument coordinate before ordinary policy admission.",
+    "Each proposal independently passes the existing E4 exact (row, target, argument, residual) binding; a wrong argument does not match.",
+    "Target, argument, policy Action, row, and tick cuts fail closed with explicit reasons.",
+    "The contract remains study-local and reports no natural capability, lifetime learning, lifecycle selection, or catalytic qualification."
+  ],
+  "protocol": {
+    "backend": "CPU",
+    "conditions": ["intact", "target_cut", "argument_cut", "policy_action_cut", "row_drift", "tick_drift"],
+    "source_row": 1,
+    "source_tick": 7,
+    "source_cognition_ordinal": 1,
+    "target_entity_id": 1102,
+    "action": "SHARE",
+    "positive_argument_coordinates": [0, 2],
+    "result_root_policy": "project-external",
+    "shared_runtime_change": false
+  },
+  "interpretation": {
+    "support": "A study-local serialization contract is mechanically identifiable and may be considered for a separate shared-runtime mechanism-admission review.",
+    "negative": "The route cannot preserve exact identity without a new owner, or an invariant fails; retain the natural producer negative and do not broaden E4.",
+    "all_outcomes": "No natural producer, lifetime learning, lifecycle selection, or catalytic claim is permitted from this study."
+  },
+  "new_mechanism": false,
+  "controlled_only": true,
+  "winner_selection": false,
+  "candidate_comparison": false,
+  "policy_action_override": false,
+  "observer_accounting_feed_back": false,
+  "natural_capability_qualification": false,
+  "natural_lifetime_learning": false,
+  "lifecycle_selection_qualification": false,
+  "catalytic_qualification": false,
+  "result_root_policy": "project-external"
+}

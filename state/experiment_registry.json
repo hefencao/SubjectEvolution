@@ -4697,6 +4697,63 @@
       "result_summary": "The focused study test passes and the frozen controlled runner passes: intact emits exactly-one SHARE+argument, ordinary resolution succeeds, E4 matched=1, E6 staged_rows=1 and next-activation consumed_rows=1 with support-confined update and no duplicate consumption. Target-cut and argument-cut are matched/staged/consumed zero; lifecycle-disabled preserves ordinary SHARE but stages/consumes zero. This is controlled downstream evidence only; natural producer, natural lifetime learning, lifecycle selection and catalytic qualification remain HOLD.",
       "development_seeds": [],
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-E6-NEUTRAL-ARGUMENT-PROPOSAL",
+      "status": "COMPLETE_CONTROLLED_ARGUMENT_SERIALIZATION_VALIDATED",
+      "evidence_class": "CONTROLLED_CONTRACT_VALIDATION",
+      "source_doc": "docs/迭代/v0.266_E6中性argument_proposal序列化受控合同.md",
+      "purpose": "Validate, in a study-local controlled fixture, that one emitted operation row with multiple positive argument ports can be serialized into one-at-a-time exact proposals without selecting a winner, overriding policy Action, joining rows or relaxing E4 binding.",
+      "stop_conditions": [
+        "Stop if proposal order reads residual, success, target, value, Goal, reward, policy outcome or any semantic winner signal.",
+        "Stop if rows, ticks, activations or separate operations are combined to manufacture one proposal.",
+        "Stop if more than one candidate is active for one materialization or ordinary policy Action arbitration is overridden.",
+        "Stop if target, argument, policy Action, row or tick drift reaches E4, or observer accounting feeds any subject/world/selection path."
+      ],
+      "support_conditions": [
+        "The intact row emits one Action and two positive arguments in declared structural port order.",
+        "Each proposal carries the same row, tick, cognition ordinal and target provenance with exactly one argument coordinate.",
+        "Each proposal independently passes the existing E4 exact binding, while a legal wrong-argument cut is exact-null.",
+        "Target, argument, policy Action, row and tick cuts fail closed with explicit reasons."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNE6NATURAL-A-EXPOSURE",
+        "HYP-SUBNNE6NATURAL-B-OWNER",
+        "HYP-SUBNNE6NATURAL-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "study-local controlled neutral proposal serialization using existing candidate and E4 owners; no shared-runtime mechanism, natural producer or semantic consumer",
+      "protocol": {
+        "target_path": "studies/d1z_subject_vm_e6_neutral_argument_proposal_v1/target.json",
+        "target_identity": "ea376c14c786ea41a3f5f8039afdd274886b197dad5b9e26277f5f9bbd3c2e84",
+        "conditions": [
+          "intact",
+          "target_cut",
+          "argument_cut",
+          "policy_action_cut",
+          "row_drift",
+          "tick_drift"
+        ],
+        "fixture": {
+          "row": 1,
+          "tick": 7,
+          "cognition_ordinal": 1,
+          "target_entity_id": 1102,
+          "target_subject_id": 2102,
+          "action": "SHARE",
+          "argument_ports": [16, 18],
+          "argument_values": [0.5, 0.25]
+        },
+        "result_root_policy": "project-external"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-NEUTRAL-ARGUMENT-PROPOSAL"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "The focused test, frozen target verification and controlled runner pass. The intact row yields two structural proposals; each materializes one active candidate and independently matches the existing E4 exact binding, while wrong-argument, target, argument, policy Action, row and tick cuts fail closed. This is controlled serialization evidence only; natural producer, natural joint exposure, lifetime learning, lifecycle selection and catalytic qualification remain HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": []
     }
   ]
 }

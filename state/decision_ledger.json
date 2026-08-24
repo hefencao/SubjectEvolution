@@ -2494,6 +2494,16 @@
       ],
       "source_doc": "docs/迭代/v0.265_E6受控联合暴露与消费合同.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E6-NEUTRAL-ARGUMENT-PROPOSAL",
+      "status": "P1_CONTROLLED_NEUTRAL_ARGUMENT_SERIALIZATION_VALIDATED",
+      "decision": "接受 v0.266 study-local controlled neutral argument proposal 合同：同一 operation row 的一个 SHARE Action 与两个正 argument 按声明的结构 port 顺序逐个序列化；每次 materialization 只有一个 active candidate，两个 proposal 均独立通过既有 E4 exact binding，合法错误 argument、target、argument、policy Action、row 与 tick cuts 均 fail-closed。该结果不新增 shared-runtime owner、selector、comparator 或 policy override，不证明 natural producer/joint exposure、E6 lifetime learning、candidate comparison、跨代 lifecycle selection 或催化筛选；不得把 controlled serialization 回写为主体能力。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-NEUTRAL-ARGUMENT-PROPOSAL"
+      ],
+      "source_doc": "docs/迭代/v0.266_E6中性argument_proposal序列化受控合同.md",
+      "next_experiment_ids": []
     }
   ]
 }
