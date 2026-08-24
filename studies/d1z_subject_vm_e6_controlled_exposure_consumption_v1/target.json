@@ -1,0 +1,113 @@
+{
+  "schema": "se-subject-vm-e6-controlled-exposure-consumption-target-v1",
+  "study_id": "SUBJECT-NN-E6-CONTROLLED-EXPOSURE-CONSUMPTION",
+  "evidence_class": "DEVELOPMENT_CONTROLLED_CONTRACT",
+  "contract_schema": "se-subject-vm-e6-controlled-exposure-consumption-contract-v1",
+  "conditions": [
+    "intact",
+    "target_cut",
+    "argument_cut",
+    "lifecycle_disabled"
+  ],
+  "fixture": {
+    "owner_row": 0,
+    "target_row": 1,
+    "owner_entity_id": 1101,
+    "target_entity_id": 1102,
+    "owner_subject_id": 2101,
+    "target_subject_id": 2102,
+    "tick": 1,
+    "consumption_tick": 2,
+    "action": "SHARE",
+    "argument_coordinate": 0,
+    "argument_value": 0.5,
+    "supply": 0.9,
+    "demand": 0.5
+  },
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.265_E6受控联合暴露与消费合同.md",
+      "sha256": "4bec6aadb1d9149ba988843c2af1be42189cc9017290e61fece1d9d025b95c59"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_controlled_exposure_consumption_v1/README.md",
+      "sha256": "fe77bbd5b85c5d34e75ee57ced91e68fb42f9791e36a7154652bf056ed38130d"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_controlled_exposure_consumption_v1/contract.py",
+      "sha256": "8095edd35a159734651cd921c8748da5b28a361040be6cf09e101c25e3c5dacb"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_controlled_exposure_consumption_v1/run_controlled.py",
+      "sha256": "a82121765cd6898e442fe52733d8bd1ff9952f2762e1a1c73daf74df8375bed6"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_controlled_exposure_consumption_v1/study.json",
+      "sha256": "8bc1490b6132899a5cdaa56c6b88b559fc46fce2385ff7bb9d4f8557c6f3e233"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_controlled_exposure_consumption_v1/test_contract.py",
+      "sha256": "d2a62915aea1dfed1b60c9705cb9035ac5b3164b0d684b4b2d9eaba99ef8033c"
+    },
+    {
+      "path": "src/se/policy.py",
+      "sha256": "42e73bb3dac8117e56158ef82534cd66e42c279c33137298413eeced0cd157c9"
+    },
+    {
+      "path": "src/se/intents.py",
+      "sha256": "0d58ab40f85d98fc7a91b9a18bbbb47dbf1a627b8e9e3d22ac46472ab697095c"
+    },
+    {
+      "path": "src/se/execution.py",
+      "sha256": "048477e1b2c4fc886b2b8292b1087f939fe8324ae1471e94c79c4c4b69d64053"
+    },
+    {
+      "path": "src/se/runtime/share_settlement.py",
+      "sha256": "e98f7df1f8d9e04772244c43d55d64bcef20823cb19e61feb0f70e12298be0dd"
+    },
+    {
+      "path": "src/se/runtime/subject_vm_trace.py",
+      "sha256": "b2402fce928a730089919f906225cff452b63e59ea54cf43bbe58e63a427829c"
+    },
+    {
+      "path": "src/se/subject_vm/action_candidate.py",
+      "sha256": "d99a09e6537473bc9cc1a3f7219c1ba66226aca44f0650a68c51a226832227b5"
+    },
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "9e9da6a9f32ad60b3fe26f3f39bac52ac602bf67aacdc2cf98d0648c13dc9156"
+    },
+    {
+      "path": "src/se/subject_vm/emission_credit.py",
+      "sha256": "8abba0016a86ea629672fccf66e8a40caa1a19df98b07ede5ce1c1212dc241a1"
+    },
+    {
+      "path": "src/se/subject_vm/feedback_plasticity.py",
+      "sha256": "b440d8318c357135c8d7567417435fca85ddd0a1d51f50d96a2a02c2556ccada"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "80286408b5309a74e687d88d6a2a553e52f48199ac5267d3b5a78bfb2b1ee7fa"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "40475695bc46ac6dd459a5db88669e01ffb123c65daea66badfd59f1adabbf04"
+    }
+  ],
+  "configuration_contract": {
+    "graph_emits_action_and_argument": true,
+    "controlled_target_sidecar_only": true,
+    "ordinary_world_resolution": true,
+    "ordinary_physical_settlement": true,
+    "e4_exact_binding": true,
+    "e6_runtime_owned_staging": true,
+    "e6_next_activation_consumption": true,
+    "observer_accounting_feed_back": false,
+    "candidate_selection_or_ranking": false,
+    "natural_capability_qualification": false,
+    "lifecycle_selection_qualification": false,
+    "catalytic_qualification": false
+  },
+  "claim_boundary": "controlled downstream E6 exposure/consumption contract only; no natural producer, natural learning, lifecycle selection or catalytic qualification",
+  "canonical_sha256": "5ccd2fdd97044306831af264e856e53c2f771e0f6d695f1a8ac2a28ed5e41272"
+}

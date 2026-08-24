@@ -1,0 +1,18 @@
+{
+  "schema": "se-subject-vm-e6-controlled-exposure-consumption-study-v1",
+  "study_id": "SUBJECT-NN-E6-CONTROLLED-EXPOSURE-CONSUMPTION",
+  "evidence_class": "DEVELOPMENT_CONTROLLED_CONTRACT",
+  "target_path": "studies/d1z_subject_vm_e6_controlled_exposure_consumption_v1/target.json",
+  "runner": "studies/d1z_subject_vm_e6_controlled_exposure_consumption_v1/run_controlled.py",
+  "conditions": [
+    "intact",
+    "target_cut",
+    "argument_cut",
+    "lifecycle_disabled"
+  ],
+  "panel": {
+    "backend": "cpu",
+    "controlled_fixture_repetitions": 1
+  },
+  "claim_boundary": "controlled downstream E6 exposure/consumption contract only; no natural producer, natural learning, lifecycle selection or catalytic qualification"
+}

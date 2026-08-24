@@ -4641,6 +4641,62 @@
         91008
       ],
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-E6-CONTROLLED-EXPOSURE-CONSUMPTION",
+      "status": "COMPLETE_CONTROLLED_DOWNSTREAM_E6_CONTRACT_VALIDATED",
+      "evidence_class": "DEVELOPMENT_CONTROLLED_CONTRACT",
+      "source_doc": "docs/迭代/v0.265_E6受控联合暴露与消费合同.md",
+      "purpose": "Validate the controlled downstream graph-operation to ordinary consequence to E4 exact binding to E6 next-activation consumption contract without changing shared runtime or claiming natural producer, learning or lifecycle selection.",
+      "stop_conditions": [
+        "Stop if the runner rewrites graph Action/argument/residual or supplies a correct target rather than a neutral target sidecar.",
+        "Stop if ordinary intent/materialization/resolution/physical settlement/ObjectiveEvent is bypassed or E4 exact binding is relaxed.",
+        "Stop if target-cut, argument-cut, row/tick/ordinal/owner drift or lifecycle-disabled controls can stage or consume a carrier.",
+        "Stop if observer accounting or controlled results feed SubjectVM, policy, world arbitration, plasticity input or candidate selection/ranking."
+      ],
+      "support_conditions": [
+        "The real SubjectVMRuntime activation emits exactly one SHARE Action and exactly one argument; the fixture supplies only a stable live target sidecar.",
+        "The intact arm completes ordinary SHARE resolution and records finite non-zero physical/objective consequence with one exact E4 match.",
+        "The intact arm records matched=1, staged_rows=1 and next-activation consumed_rows=1; support and changed targets are confined and the one-shot carrier is not consumed twice.",
+        "Target-cut, argument-cut and lifecycle-disabled controls remain fail-closed for lifecycle staging/consumption."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNE6NATURAL-A-EXPOSURE",
+        "HYP-SUBNNE6NATURAL-B-OWNER",
+        "HYP-SUBNNE6NATURAL-C-VALUE",
+        "HYP-SUBNNE6NATURAL-D-SELECTION",
+        "HYP-SUBNNE6NATURAL-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "study-local controlled downstream contract using existing graph, world, E4 and E6 owners; no shared-runtime mechanism, natural producer or semantic consumer",
+      "protocol": {
+        "target_path": "studies/d1z_subject_vm_e6_controlled_exposure_consumption_v1/target.json",
+        "target_identity": "5ccd2fdd97044306831af264e856e53c2f771e0f6d695f1a8ac2a28ed5e41272",
+        "conditions": [
+          "intact",
+          "target_cut",
+          "argument_cut",
+          "lifecycle_disabled"
+        ],
+        "fixture": {
+          "owner_entity_id": 1101,
+          "target_entity_id": 1102,
+          "tick": 1,
+          "consumption_tick": 2,
+          "action": "SHARE",
+          "argument_coordinate": 0,
+          "argument_value": 0.5
+        },
+        "result_root_policy": "project-external"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-CONTROLLED-EXPOSURE-CONSUMPTION"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "The focused study test passes and the frozen controlled runner passes: intact emits exactly-one SHARE+argument, ordinary resolution succeeds, E4 matched=1, E6 staged_rows=1 and next-activation consumed_rows=1 with support-confined update and no duplicate consumption. Target-cut and argument-cut are matched/staged/consumed zero; lifecycle-disabled preserves ordinary SHARE but stages/consumes zero. This is controlled downstream evidence only; natural producer, natural lifetime learning, lifecycle selection and catalytic qualification remain HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": []
     }
   ]
 }

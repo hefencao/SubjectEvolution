@@ -2484,6 +2484,16 @@
       ],
       "source_doc": "docs/迭代/v0.264_E6自然联合context_producer审计.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E6-CONTROLLED-EXPOSURE-CONSUMPTION",
+      "status": "P1_CONTROLLED_DOWNSTREAM_E6_CONTRACT_VALIDATED",
+      "decision": "接受 v0.265 study-local controlled downstream E6 contract：真实 SubjectVMRuntime graph operation 产生 exactly-one SHARE 与 exactly-one argument，fixture 仅提供 stable live target sidecar；ordinary intent/materialization/resolution/physical SHARE/ObjectiveEvent 链成功，E4 exact matched=1，runtime-owned E6 staged_rows=1 并在下一 activation consumed_rows=1，captured support 与 changed node target 一致且 one-shot 不重复消费。target-cut、argument-cut 与 lifecycle-disabled controls 均不 stage/consume。该结果只关闭 context 已 supplied 时的 downstream exposure/consumption 合同，不证明 natural producer、natural joint exposure、natural lifetime learning、跨代 lifecycle selection 或催化筛选；不得把 controlled sidecar、ordinary consequence 或 observer accounting 回写为 natural capability。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-CONTROLLED-EXPOSURE-CONSUMPTION"
+      ],
+      "source_doc": "docs/迭代/v0.265_E6受控联合暴露与消费合同.md",
+      "next_experiment_ids": []
     }
   ]
 }

@@ -32,6 +32,7 @@
     "docs/迭代/v0.262_E6自然evaluation_context暴露recording-only探针.md",
     "docs/迭代/v0.263_参数化evaluation_context与world_intent合同验证.md",
     "docs/迭代/v0.264_E6自然联合context_producer审计.md",
+    "docs/迭代/v0.265_E6受控联合暴露与消费合同.md",
     "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md"
   ],
   "required_machine_state": [
@@ -50,7 +51,7 @@
   },
   "active_experiment_id": "PRED-OA0",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.262_E6自然evaluation_context暴露recording-only探针.md",
+  "active_iteration_source": "docs/迭代/v0.265_E6受控联合暴露与消费合同.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
