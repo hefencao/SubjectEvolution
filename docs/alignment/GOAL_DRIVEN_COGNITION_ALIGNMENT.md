@@ -321,12 +321,3 @@ feedback 只覆盖 parent item→final event。不得把 raw token、Goal、sema
 正确 A/B 或 completion 写入 graph input，也不得以 source join 缺口为由新增 Goal memory、
 selector/comparator、semantic stop 或专用 operator。后续仅可按 v0.255 另立 bounded structural
 carrier 设计；持续 request、emission order 与自然 X/Y/OA0 HOLD 边界不变。
-
-## v0.261：carrier 生命周期不等于 Goal 持续性
-
-v0.261 的 default-off E6 envelope 只为已有 settlement credit 提供逐匹配、下一 activation
-的 structural lifetime 边界。matched subset、serial、tick、ordinal、row 与 owner identity
-均严格绑定；失效或 staging overflow 只 fail-closed，不产生 completion、priority、winner、
-semantic stop 或 residual usefulness。该组件不创建 persistent Goal owner、Goal graph channel、
-candidate comparison 或 value/reward 语义；natural E6 consumption、Goal 学习和催化筛选仍
-保持 HOLD。

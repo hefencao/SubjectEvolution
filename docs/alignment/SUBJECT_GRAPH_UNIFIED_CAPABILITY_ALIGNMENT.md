@@ -482,16 +482,3 @@ ordinary candidate feedback 只覆盖 parent item→final event，no-Action/inte
 float，不得新增第二 memory、read-head、selector/comparator、semantic stop 或专用 operator；
 bounded carrier 只进入独立设计审查。自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD，详见
 `docs/迭代/v0.255_实体ObjectiveItem来源身份generic-carrier准入治理.md`。
-
-## 23. v0.261：E6 per-match lifecycle 组件支持，不恢复催化筛选
-
-v0.261 在既有 E3/E4/E5 owner 之间实现 default-off 的 per-match emission-credit lifecycle
-envelope：只有 settlement 已精确匹配的 subset 才能形成 support，下一 activation 必须满足
-`staged_tick + 1`、完整 row、`cognition_ordinal` 与 owner identity 校验；overflow、过期、
-same-tick、remap 与 stale 引用 fail-closed。该切片只关闭共享 runtime 的 carrier lifetime
-owner/identifiability 子问题，不提供参数化 Objective-Fact evaluation context、natural E6
-consumption、emission learning 或 Goal/value/comparison/selection。
-
-因此 v0.220 的 natural `missing_context=60`、`matched=0` 仍是当前边界。催化主线要求的
-“普通世界客观后果下可识别的 retained feedback learning”与“长期 lifecycle selection
-能筛出有用学习结构”仍不能由该组件替代；`TOPO-T0` 与自然实体求解边界继续保持原状。
