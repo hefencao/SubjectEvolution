@@ -3657,6 +3657,30 @@
       ],
       "result": "Focused audit regression covers raw coordinate order/units, global fact_clip collision, ordinary 16D no-current-fact ingress and graph-owned prediction projection; no runtime/schema change is made. The result records a P1 source gap only. The impact-required shared-runtime bounded FULL completed with complete=true and passed=true across 272 core test files and 59/59 batches (5 shards, 6 files/process, 90s batch deadline), source_tree_sha256=66c38ea3857f7646df15a762b2d69d104c5f080d9bb0164d203ff17b98604546, using baseline-ref 3aab0e74. Adapter, value/Goal owner, prediction shortcut, natural X/Y, OA0 live rerun and lightweight report remain unauthorized/HOLD.",
       "claim_boundary": "Observer-only source/exposure/identifiability audit; no Objective-Fact value, reward, Goal persistence/completion, comparison, selector, solver, failure recovery, natural X/Y, trajectory compression, selection, generalization or topology claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-GOAL-RESIDUAL-COEXISTENCE-AUDIT",
+      "experiment_id": "SUBJECT-NN-GOAL-RESIDUAL-COEXISTENCE-AUDIT",
+      "class": "CONTRACT_AUDIT",
+      "status": "P1_OWNER_EXPOSURE_IDENTIFIABILITY_GAP_RECORDED_OBSERVER_ONLY",
+      "summary": "v0.258 observer-only source audit follows the existing ObjectiveItem neutral graph surface, candidate-residual staging, ThoughtEvent source sidecars and Shared Recall carry. ObjectiveItem exposes only present/feasible/signed residual/age plus optional feedback present/success/age; identity, target, parent, Action, ordinal, source and relation fields remain structural sidecars. Candidate residual is a one-shot next-activation carrier that is discarded on row/lifecycle drift, while recall carry contains identity/query/address structure without Goal or semantic completion state. No persistent Goal owner, Goal graph channel or generic Goal/residual/evidence consumer is declared.",
+      "artifacts": [
+        "src/se/subject_vm/entity_relation_working_set.py",
+        "src/se/subject_vm/runtime.py",
+        "src/se/subject_vm/recall_request.py",
+        "src/se/subject_vm/action_candidate.py",
+        "tests/test_subject_vm_goal_residual_coexistence_source_audit.py",
+        "docs/迭代/v0.258_实体Goal-residual-evidence语义并存source-first审查.md",
+        "docs/PROJECT_STATUS.md",
+        "docs/SCIENTIFIC_ISSUES.md",
+        "state/governance_manifest.json",
+        "state/experiment_registry.json",
+        "state/hypothesis_ledger.json",
+        "state/decision_ledger.json",
+        "state/evidence_ledger.json"
+      ],
+      "result": "The focused source audit passes 4/4: neutral ObjectiveItem graph surface and sidecar boundary, one-shot residual clear with row-drift fail-closed, structural-only recall carry and Goal-owner AST absence. No runtime/schema change, natural X/Y panel, OA0 live rerun or lightweight report is authorized; Goal persistence/completion, residual value, comparison, selector and semantic consumer remain HOLD.",
+      "claim_boundary": "Observer-only Goal/residual/evidence owner/exposure/identifiability audit; no Goal persistence or completion, residual value/usefulness, reward, comparison, selector, solver, failure recovery, natural X/Y, trajectory compression, selection, generalization, topology or dedicated operator claim."
     }
   ]
 }

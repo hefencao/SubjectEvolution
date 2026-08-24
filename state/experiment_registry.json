@@ -4323,6 +4323,42 @@
       "result_summary": "The source audit confirms a P1 exposure/identifiability gap: ordinary objective input has no current fact channel; objective_fact_vector preserves raw coordinates; latest feedback applies one global fact_clip that collapses distinct over-range magnitudes; prediction projection reads graph-owned prediction ports and not feedback fact sidecars. No adapter, normalizer, value, Goal or prediction shortcut is admitted.",
       "development_seeds": [],
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-GOAL-RESIDUAL-COEXISTENCE-AUDIT",
+      "status": "COMPLETE_SOURCE_AUDIT_NO_GOAL_OWNER",
+      "evidence_class": "CONTRACT_AUDIT",
+      "source_doc": "docs/迭代/v0.258_实体Goal-residual-evidence语义并存source-first审查.md",
+      "purpose": "Perform an observer-only source-first audit of whether existing ObjectiveItem, candidate-residual, ThoughtEvent and recall owners provide a persistent Goal/residual/evidence semantic coexistence contract, without implementing a Goal owner or semantic consumer.",
+      "stop_conditions": [
+        "Stop if Goal, completion, correct subgoal/query/target/Action, winner, reward or experiment answer enters a neural float, recall request or binding choice.",
+        "Stop if residual sign/magnitude, item slot, source event, ordinal, emission order or recall hit is used to infer Goal relevance, priority, completion or usefulness.",
+        "Stop if a Goal bit, semantic stop, second memory, selector/comparator, Q/planner/Teacher/value owner or ASK/CONTEST/TRANSFER/REPRODUCE-specific operator is added.",
+        "Stop if ordinary 16D input, ObjectiveItem neutral schema, one-shot staging, recall strict-prior/lifecycle, checkpoint/clone or policy/world settlement changes, or if natural X/Y/OA0/report work resumes."
+      ],
+      "support_conditions": [
+        "The audit reproduces the neutral ObjectiveItem graph surface and structural sidecar boundary without assigning Goal or value semantics.",
+        "The audit confirms candidate residual one-shot consume/clear and row-drift fail-closed behavior, and confirms recall carry contains identity/query/address structure only.",
+        "SubjectVM runtime, working-set, recall and action-candidate source declarations contain no persistent Goal owner or Goal semantic field.",
+        "Focused source audit, compileall and governance/version/documentation checks pass while natural X/Y, OA0 live rerun and lightweight reports remain HOLD."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNR0-A-EXPOSURE",
+        "HYP-SUBNNR0-B-OWNER",
+        "HYP-SUBNNR0-C-VALUE",
+        "HYP-SUBNNR0-D-SELECTION",
+        "HYP-SUBNNR0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "observer-only source audit of existing Goal/residual/evidence carriers; no runtime mechanism or semantic consumer",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GOAL-RESIDUAL-COEXISTENCE-AUDIT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "The source audit confirms a P1 Goal/residual/evidence owner and exposure gap: ObjectiveItem and residual transport are bounded neutral carriers, recall carry is identity/query/address structure, and no persistent Goal owner, Goal channel or semantic consumer exists. No runtime/schema change or Goal/value/comparison/selector mechanism is admitted.",
+      "development_seeds": [],
+      "next_experiment_ids": []
     }
   ]
 }

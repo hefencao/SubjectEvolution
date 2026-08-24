@@ -2413,6 +2413,16 @@
       ],
       "source_doc": "docs/迭代/v0.257_实体Objective-Fact适配器与prediction-ingress_source-first审查.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-GOAL-RESIDUAL-COEXISTENCE-AUDIT",
+      "status": "P1_SOURCE_AUDIT_ONLY",
+      "decision": "v0.258 source-first 审查确认：ObjectiveItem owner 已保留 bounded neutral item facts、target/parent/relation/source sidecar 与 ordinary feedback context；candidate residual 只作为下一 activation 的 one-shot carrier，row/lifecycle 漂移时 fail-closed 丢弃；Shared Recall carry 只保存 source/entity/subject/query/address/exclusion/serial 结构。上述 owner 之间没有 persistent Goal 字段、Goal graph channel、completion/usefulness 语义或 generic Goal/residual/evidence consumer，因此只能记录 P1 owner/exposure/identifiability gap，不准入 Goal owner、semantic channel、value、comparison、selector、second memory 或专用 operator；自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GOAL-RESIDUAL-COEXISTENCE-AUDIT"
+      ],
+      "source_doc": "docs/迭代/v0.258_实体Goal-residual-evidence语义并存source-first审查.md",
+      "next_experiment_ids": []
     }
   ]
 }
