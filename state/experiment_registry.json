@@ -4581,6 +4581,66 @@
       "formal_evidence": false,
       "result_summary": "The supplied bounded SHARE fixture passes the deterministic runner and 3 focused tests: stable target/argument provenance survives ordinary settlement into ObjectiveEvent, E4 exact binding matches once, stale/dead/remapped/ambiguous/row-drift controls fail closed, and legacy policy-only behavior is equivalent. This validates context-supplied transport only; natural joint exposure, E6 learning, lifecycle selection and catalytic qualification remain untested and HOLD.",
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-E6-NATURAL-PRODUCER-AUDIT",
+      "status": "COMPLETE_RECORDING_ONLY_PRODUCER_GAP_RECORDED",
+      "evidence_class": "DEVELOPMENT_PROBE",
+      "source_doc": "docs/迭代/v0.264_E6自然联合context_producer审计.md",
+      "purpose": "Distinguish a natural operation-level structural co-exposure gap from a missing candidate/world transport owner without changing the shared runtime.",
+      "stop_conditions": [
+        "Stop if any raw operation audit field changes SubjectVM, policy, world arbitration, plasticity, or lifecycle.",
+        "Stop if rows, ticks, activations, or candidates are combined to manufacture a joint context.",
+        "Stop if operation ports or entity sidecars are decoded as a correct target, value, Goal, reward, priority, or semantic stop.",
+        "Stop if the panel changes seed, horizon, capacity, graph randomization, or interpretation after observing a result."
+      ],
+      "support_conditions": [
+        "Reuse the frozen role-neutral natural observer and existing E6 lifecycle configuration without shared-runtime edits.",
+        "Every emitted candidate key (row, cognition ordinal) is a subset of the same tick's emitted operation keys.",
+        "The structural audit arrays have one exact row shape and all emitted operation rows are retained as observer records.",
+        "Observer accounting remains sidecar-only and candidate selection/ranking remains disabled."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNE6NATURAL-A-EXPOSURE",
+        "HYP-SUBNNE6NATURAL-B-OWNER",
+        "HYP-SUBNNE6NATURAL-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "study-local recording-only operation-level producer/exposure audit; no shared-runtime mechanism, semantic consumer, selector or parameterized world-intent implementation",
+      "protocol": {
+        "base_study_id": "SUBJECT-NN-E6-NATURAL-EXPOSURE",
+        "development_seeds": [
+          91001,
+          91002,
+          91003,
+          91004,
+          91005,
+          91006,
+          91007,
+          91008
+        ],
+        "ticks_per_source": 64,
+        "target_path": "studies/d1z_subject_vm_e6_natural_producer_audit_v1/target.json",
+        "target_identity": "d589427bef44eb2a9901566c0c32fe0daccb6efef67827d6a9a7990b1377fff2",
+        "result_root_policy": "project-external"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-NATURAL-PRODUCER-AUDIT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "The frozen 8-source × 64-tick recording-only audit observed 15,861 emitted operation rows: 2,097 with a bound stable entity sidecar, 597 with bound entity plus argument, 1,462 with exactly-one Action plus exactly-one argument, and zero with all three conditions. All 5,770 candidate keys reconciled to same-tick operation keys with zero failures. This records a natural operation-level producer/co-exposure gap rather than a transport-loss result; no natural E6 learning, lifecycle selection or catalytic qualification claim is made.",
+      "development_seeds": [
+        91001,
+        91002,
+        91003,
+        91004,
+        91005,
+        91006,
+        91007,
+        91008
+      ],
+      "next_experiment_ids": []
     }
   ]
 }

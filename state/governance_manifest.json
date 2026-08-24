@@ -31,6 +31,7 @@
     "docs/迭代/v0.261_E6发射信用per-match生命周期实现.md",
     "docs/迭代/v0.262_E6自然evaluation_context暴露recording-only探针.md",
     "docs/迭代/v0.263_参数化evaluation_context与world_intent合同验证.md",
+    "docs/迭代/v0.264_E6自然联合context_producer审计.md",
     "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md"
   ],
   "required_machine_state": [

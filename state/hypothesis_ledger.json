@@ -3321,22 +3321,24 @@
         {
           "id": "HYP-SUBNNE6NATURAL-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "SUPPORTED_MISSING_JOINT_EVALUATION_CONTEXT",
-          "statement": "v0.262 的 8×64 recording-only panel 记录到 471 条 target-addressed candidate 与 1,462 条带非负 argument 的 candidate，但同一 candidate 的交集为 0；自然 producer 没有把 E4 所需的两类中性 context 联合暴露。",
-          "evidence_ids": [
-            "EVID-SUBJECT-NN-E6-NATURAL-EXPOSURE"
-          ],
+      "status": "SUPPORTED_OPERATION_LEVEL_COEXPOSURE_GAP",
+      "statement": "v0.262 的 8×64 recording-only panel 记录到 471 条 target-addressed candidate 与 1,462 条带非负 argument 的 candidate，但同一 candidate 的交集为 0；v0.264 进一步在 15,861 个 emitted operation rows 中观察到 597 个 entity+argument、1,462 个 exact Action+argument，但 entity+exactly-one Action+exactly-one argument 仍为 0。自然 producer 没有把 E4 所需的三类中性结构在同一 operation row 联合暴露。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-NATURAL-EXPOSURE",
+        "EVID-SUBJECT-NN-E6-NATURAL-PRODUCER-AUDIT"
+      ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNE6NATURAL-B-OWNER",
           "class": "B_owner_missing",
-          "status": "NARROW_OWNER_VALIDATED_NATURAL_PRODUCER_OPEN",
-          "statement": "v0.263 的 supplied-fixture contract 已确认现有窄 SHARE world owner 能在 context 已提供时保持 target+argument 并进入 ObjectiveEvent/E4 exact binding；但当前 natural path 仍没有能自然产生并保持同一 candidate 联合 context 的 producer，不能把窄 owner contract 当作 natural exposure，也不能用放宽 join 或 observer 回流替代。",
+      "status": "NARROW_OWNER_VALIDATED_NATURAL_PRODUCER_GAP_RECORDED",
+      "statement": "v0.263 的 supplied-fixture contract 已确认现有窄 SHARE world owner 能在 context 已提供时保持 target+argument 并进入 ObjectiveEvent/E4 exact binding；v0.264 又确认每个 candidate key 都能回溯到同 tick emitted operation，未发现 row-local transport 丢失。当前 natural path 仍没有能自然产生并保持同一 operation row 联合 context 的 producer，不能把窄 owner contract 当作 natural exposure，也不能用放宽 join 或 observer 回流替代。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-E6-CARRIER-LIFETIME-IMPLEMENTATION",
-            "EVID-SUBJECT-NN-E6-NATURAL-EXPOSURE",
-            "EVID-SUBJECT-NN-PARAMETERIZED-EVALUATION-CONTEXT"
+        "EVID-SUBJECT-NN-E6-NATURAL-EXPOSURE",
+        "EVID-SUBJECT-NN-PARAMETERIZED-EVALUATION-CONTEXT",
+        "EVID-SUBJECT-NN-E6-NATURAL-PRODUCER-AUDIT"
           ],
           "next_experiment_ids": []
         },
@@ -3363,15 +3365,16 @@
         {
           "id": "HYP-SUBNNE6NATURAL-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "SUPPORTED_FAIL_CLOSED_NO_JOINT_CONTEXT",
-          "statement": "既有 E4 contract 对 target_entity_id、argument_coordinate 与 residual 的联合 exact match 保持 fail-closed；当前 0 个联合 candidate 不能被 row、ordinal、ordinary success/failure 或 residual 猜测为可匹配 context。",
+      "status": "SUPPORTED_ROW_LOCAL_RECONCILIATION_NO_JOINT_CONTEXT",
+      "statement": "既有 E4 contract 对 target_entity_id、argument_coordinate 与 residual 的联合 exact match 保持 fail-closed；v0.264 中所有 5,770 个 candidate key 都能回溯到同 tick emitted operation，但 entity+exactly-one Action+exactly-one argument 仍为 0，因此当前联合 context 不能被 row、ordinal、ordinary success/failure 或 residual 猜测出来。",
           "evidence_ids": [
-            "EVID-SUBJECT-NN-E6-NATURAL-EXPOSURE"
+        "EVID-SUBJECT-NN-E6-NATURAL-EXPOSURE",
+        "EVID-SUBJECT-NN-E6-NATURAL-PRODUCER-AUDIT"
           ],
           "next_experiment_ids": []
         }
       ],
-  "note": "v0.262 是 study-local recording-only exposure boundary，不是 learning/selection negative；v0.263 已验证 context 已提供时的窄 owner transport，但没有解决 natural producer/joint exposure。后续仍须在 natural exposure、lifetime learning 与客观 lifecycle selection 之间保持独立证据链；不得放宽 E4 join、回流 observer accounting、注入 Goal/value/reward 或新增 selector。"
+    "note": "v0.262 是 study-local recording-only exposure boundary，不是 learning/selection negative；v0.263 已验证 context 已提供时的窄 owner transport；v0.264 的 operation-level audit 进一步支持 natural producer/co-exposure gap 并排除 candidate key transport 丢失，但没有解决 natural joint exposure。后续仍须在 natural exposure、lifetime learning 与客观 lifecycle selection 之间保持独立证据链；不得放宽 E4 join、回流 observer accounting、注入 Goal/value/reward 或新增 selector。"
     }
   ],
   "mechanism_proposals": [
@@ -4321,6 +4324,22 @@
       ],
       "question": "Can the existing E3/E4/E5 owners expose a default-off matched-subset E6 carrier lifetime without adding a semantic consumer or changing the natural matched=0 boundary?",
       "note": "v0.261 supports only the neutral shared-runtime lifecycle contract: matched indices, source event IDs, serial, tick, ordinal, row and owner identities remain structural/audit fields; invalid or ambiguous state fails closed. No natural E6 consumption, emission learning, Goal/value, comparison/selection, parameterized world intent or catalytic qualification is admitted."
+    },
+    {
+      "id": "MECH-SUBJECT-NN-E6-NATURAL-PRODUCER-AUDIT",
+      "status": "HYPOTHESIS_ONLY",
+      "mechanism_kind": "observer-only-source-audit",
+      "statement": "Audit same-operation structural co-exposure of stable entity sidecar, exactly-one Action port and exactly-one argument port in the natural producer, without adding a producer, selector, semantic consumer or shared-runtime route.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-E6-NATURAL-PRODUCER-AUDIT"
+      ],
+      "existing_mechanisms_inadequate_reason": "The v0.262 panel exposed no candidate-level target+argument joint context, while v0.263 supplied-context transport and v0.264 candidate-key reconciliation show that the existing narrow transport is not the observed loss point. The remaining zero exact joint operation shape is therefore an exposure/producer observation, not evidence that a new shared-runtime owner is required.",
+      "next_experiment_id": null,
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-NATURAL-PRODUCER-AUDIT"
+      ],
+      "question": "Does the frozen natural producer ever emit a row-local structurally complete evaluation context, or must the next step remain a separate natural/controlled E6 exposure contract?",
+      "note": "v0.264 is recording-only. It does not admit a producer implementation, parameterized world-intent rewrite, E4 join relaxation, observer feedback, Goal/value, comparison, selector or catalytic screening. Any future owner proposal requires a new unexplained observation and separate mechanism-admission review."
     }
   ],
   "mechanism_admission_rule": {

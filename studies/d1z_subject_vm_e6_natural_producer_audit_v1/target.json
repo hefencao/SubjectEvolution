@@ -1,0 +1,99 @@
+{
+  "schema": "se-subject-vm-e6-natural-producer-audit-target-v1",
+  "study_id": "SUBJECT-NN-E6-NATURAL-PRODUCER-AUDIT",
+  "evidence_class": "DEVELOPMENT_PROBE",
+  "base_study_id": "SUBJECT-NN-E6-NATURAL-EXPOSURE",
+  "panel": {
+    "seeds": [
+      91001,
+      91002,
+      91003,
+      91004,
+      91005,
+      91006,
+      91007,
+      91008
+    ],
+    "ticks_per_source": 64,
+    "same_panel_as": "SUBJECT-NN-E6-NATURAL-EXPOSURE"
+  },
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.264_E6自然联合context_producer审计.md",
+      "sha256": "3f04271706377b5b8f71dcc1e71eacd6e3aede784aff7239bb6b3ece90822538"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_natural_producer_audit_v1/README.md",
+      "sha256": "8f54540aedbaf439e4155c5dce6573b52c1c8fd006a15cd1a3e9bad5dfcfd5a2"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_natural_producer_audit_v1/contract.py",
+      "sha256": "2250848a6d59c3909ac4628fb76ac17bddc8b6f7d921835f21b0ff596e966694"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_natural_producer_audit_v1/run_diagnostic.py",
+      "sha256": "5bb47f8f0aec8e2b4e2681830cff755ef5c726217a8a90039af5db444b7dcb63"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_natural_producer_audit_v1/study.json",
+      "sha256": "85b55c4b32b78284b6bf8623996f79b5601662a8e999e5c186ec9d0717c610d4"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_natural_producer_audit_v1/test_contract.py",
+      "sha256": "ad5feac0785236cabde7d28f3a2a2982e3d49e230ae2fc5bfbf184b2ac1f9254"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/study.json",
+      "sha256": "10acaf359c36408049767e20c5ff027f8e98d0acde10f13e2a132528413765b3"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_natural_exposure_v1/target.json",
+      "sha256": "25bd8367536f6a3c682c80e6b8b03f165420aace87af4a373e5f48a3854ca04c"
+    }
+  ],
+  "configuration_contract": {
+    "role_neutral_random_substrate": true,
+    "pre_mask_candidate_evaluation_enabled": true,
+    "entity_relation_working_set_enabled": true,
+    "emission_credit_capture_enabled": true,
+    "emission_credit_binding_enabled": true,
+    "emission_carrier_consumption_enabled": true,
+    "emission_carrier_lifecycle_schema": "bounded-per-match-emission-credit-lifecycle-v1",
+    "raw_operation_observer_only": true,
+    "observer_accounting_feed_back": false,
+    "candidate_selection_or_ranking": false,
+    "cross_operation_join": false,
+    "natural_capability_qualification": false,
+    "catalytic_qualification": false
+  },
+  "structural_groups": {
+    "entity_reference": "runtime-resolved stable entity sidecar, not a semantic label",
+    "action_ports": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "argument_ports": [
+      16,
+      17,
+      18
+    ],
+    "joint_definition": "one emitted operation row with a bound entity sidecar, exactly one positive Action port, and exactly one positive argument port"
+  },
+  "interpretation_contract": {
+    "joint_positive": "natural structural co-exposure exists; proceed only to a separate E6 exposure/consumption contract, not catalytic selection",
+    "joint_zero_with_entity_argument_positive": "natural producer/co-exposure boundary remains unresolved; supplied route support does not justify a new shared-runtime owner",
+    "joint_zero_with_exact_shape_positive": "review row-local transport/candidate reconciliation before interpreting the result as a producer gap"
+  },
+  "claim_boundary": "recording-only natural operation-level producer/exposure audit; no natural E6 learning, Goal/value, candidate comparison/selection, lifecycle selection or catalytic qualification",
+  "canonical_sha256": "d589427bef44eb2a9901566c0c32fe0daccb6efef67827d6a9a7990b1377fff2"
+}

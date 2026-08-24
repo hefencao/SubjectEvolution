@@ -1,0 +1,44 @@
+{
+  "schema": "se-subject-vm-e6-natural-producer-audit-study-v1",
+  "study_id": "SUBJECT-NN-E6-NATURAL-PRODUCER-AUDIT",
+  "status": "DESIGN_FROZEN_RECORDING_ONLY",
+  "evidence_class": "DEVELOPMENT_PROBE",
+  "base_study_id": "SUBJECT-NN-E6-NATURAL-EXPOSURE",
+  "purpose": "Distinguish a natural operation-level structural co-exposure gap from a missing candidate/world transport owner without changing the shared runtime.",
+  "panel": {
+    "seeds": [91001, 91002, 91003, 91004, 91005, 91006, 91007, 91008],
+    "ticks_per_source": 64,
+    "execution": "CPU; one source per process; result root project-external"
+  },
+  "observed_surface": {
+    "operation": "runtime-owned last_emitted_cognition_operation",
+    "entity_reference": "resolved stable sidecar within the same operation row",
+    "action_ports": [8, 9, 10, 11, 12, 13, 14, 15],
+    "argument_ports": [16, 17, 18],
+    "joint_row": "emitted + bound entity sidecar + exactly one positive Action port + exactly one positive argument port"
+  },
+  "stop_conditions": [
+    "Stop if any audit field changes SubjectVM, policy, world arbitration, plasticity, or lifecycle.",
+    "Stop if rows, ticks, activations, or candidates are combined to manufacture a joint context.",
+    "Stop if operation ports or entity sidecars are decoded as a correct target, value, Goal, reward, priority, or semantic stop.",
+    "Stop if the panel changes seed, horizon, capacity, graph randomization, or interpretation after observing a result."
+  ],
+  "support_conditions": [
+    "The frozen natural observer and existing E6 lifecycle configuration are reused without shared-runtime edits.",
+    "Every emitted candidate key (row, cognition ordinal) is a subset of the same tick's emitted operation keys.",
+    "The structural audit arrays have one exact row shape and all operation rows are retained as observer records.",
+    "Observer accounting remains sidecar-only and candidate selection/ranking remains disabled."
+  ],
+  "interpretation": {
+    "joint_positive": "Natural structural co-exposure is observed; authorize only a separate natural E6 exposure/consumption contract.",
+    "joint_zero_with_entity_argument_positive": "Natural producer/co-exposure remains unresolved; do not add a shared-runtime owner from this result alone.",
+    "joint_zero_with_exact_shape_positive": "Audit row-local reconciliation before interpreting a producer gap.",
+    "all_outcomes": "No outcome qualifies E6 learning, lifecycle selection, catalytic selection, or natural X/Y capability."
+  },
+  "new_mechanism": false,
+  "natural_capability_qualification": false,
+  "catalytic_qualification": false,
+  "observer_accounting_feed_back": false,
+  "candidate_selection_or_ranking": false,
+  "result_root_policy": "project-external"
+}

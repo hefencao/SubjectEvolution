@@ -2474,6 +2474,16 @@
       ],
       "source_doc": "docs/迭代/v0.263_参数化evaluation_context与world_intent合同验证.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E6-NATURAL-PRODUCER-AUDIT",
+      "status": "P1_RECORDING_ONLY_PRODUCER_GAP_NO_OWNER_ADMITTED",
+      "decision": "接受 v0.264 operation-level producer/co-exposure audit 作为 v0.262 natural joint-context 边界的细化证据：同一 8-source×64-tick panel 记录 15,861 个 emitted operation rows，其中 2,097 个有 stable entity sidecar、597 个 entity+argument、1,462 个 exactly-one Action+exactly-one argument，但 entity+exactly-one Action+exactly-one argument 为 0；5,770 个 candidate key 全部能回溯到同 tick operation，reconciliation failures=0。该结果支持 natural random substrate 的 row-local producer/co-exposure gap，而不是 world transport 丢字段；v0.263 supplied transport 仍与自然 producer 证据分离。不得放宽 E4 exact join、跨 operation 拼接、回流 observer accounting、加入 selector/Goal/reward 或直接准入 shared-runtime producer。下一步只能另立 natural/controlled E6 exposure and consumption contract，并独立验证 lifetime learning 与客观 lifecycle selection；催化筛选继续 HOLD。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-NATURAL-PRODUCER-AUDIT"
+      ],
+      "source_doc": "docs/迭代/v0.264_E6自然联合context_producer审计.md",
+      "next_experiment_ids": []
     }
   ]
 }
