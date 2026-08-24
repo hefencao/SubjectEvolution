@@ -3632,6 +3632,31 @@
       ],
       "result": "Source-identity focused regression passes (11 tests); the relevant SubjectVM focused slice passes (54 tests); compileall passes; governance/version/documentation validation passes (42 focused tests and STATE CHECK OK: 15 checks). The impact-required shared-runtime bounded FULL completes 59/59 batches across 271 core test files with complete=true and passed=true, 5 shards, 6 files/process, 90s batch deadline, and source_tree_sha256=350395356261babeb0064cec95887053d199360147c18dd9ac898cdf268bc316. The FULL used d3b63096 as baseline because main contains pre-existing commit-cohesion violations; no natural X/Y, OA0 live rerun or lightweight report was resumed.",
       "claim_boundary": "Default-off shared-runtime neutral provenance carrier implementation only; no source-token neural exposure, Goal persistence or completion, residual/value usefulness, candidate comparison/ranking/priority, relation inference, generic operator, natural X/Y solving, failure recovery, solver/planning/value/Q, trajectory compression, selection, generalization or topology claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-OBJECTIVE-FACT-ADAPTER-AUDIT",
+      "experiment_id": "SUBJECT-NN-OBJECTIVE-FACT-ADAPTER-AUDIT",
+      "class": "CONTRACT_AUDIT",
+      "status": "P1_EXPOSURE_IDENTIFIABILITY_GAP_RECORDED_OBSERVER_ONLY",
+      "summary": "v0.257 observer-only source audit follows ObjectiveEvent settlement through objective_fact_vector, feedback ingress and graph-owned prediction projection. The ordinary 16D objective input has no current Objective-Fact argument/channel; objective_fact_vector preserves raw 21D coordinate order and units; latest feedback uses one global fact_clip so distinct over-range raw magnitudes collide; prediction projection is invariant to feedback fact sidecar changes because it reads graph prediction ports. No adapter or value/Goal semantics is implemented.",
+      "artifacts": [
+        "src/se/subject_vm/ports.py",
+        "src/se/subject_vm/modulation.py",
+        "src/se/subject_vm/feedback_ingress.py",
+        "src/se/subject_vm/prediction.py",
+        "tests/test_subject_vm_objective_fact_adapter_source_audit.py",
+        "docs/迭代/v0.257_实体Objective-Fact适配器与prediction-ingress_source-first审查.md",
+        "docs/PROJECT_STATUS.md",
+        "docs/SCIENTIFIC_ISSUES.md",
+        "state/governance_manifest.json",
+        "state/experiment_registry.json",
+        "state/hypothesis_ledger.json",
+        "state/decision_ledger.json",
+        "state/evidence_ledger.json",
+        ".validation/FULL_TEST_REPORT.json"
+      ],
+      "result": "Focused audit regression covers raw coordinate order/units, global fact_clip collision, ordinary 16D no-current-fact ingress and graph-owned prediction projection; no runtime/schema change is made. The result records a P1 source gap only. The impact-required shared-runtime bounded FULL completed with complete=true and passed=true across 272 core test files and 59/59 batches (5 shards, 6 files/process, 90s batch deadline), source_tree_sha256=66c38ea3857f7646df15a762b2d69d104c5f080d9bb0164d203ff17b98604546, using baseline-ref 3aab0e74. Adapter, value/Goal owner, prediction shortcut, natural X/Y, OA0 live rerun and lightweight report remain unauthorized/HOLD.",
+      "claim_boundary": "Observer-only source/exposure/identifiability audit; no Objective-Fact value, reward, Goal persistence/completion, comparison, selector, solver, failure recovery, natural X/Y, trajectory compression, selection, generalization or topology claim."
     }
   ]
 }

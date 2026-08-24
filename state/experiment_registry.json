@@ -1,9 +1,7 @@
 {
   "format_version": 1,
   "active_experiment_id": "PRED-OA0",
-  "next_experiment_ids": [
-    "SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER"
-  ],
+  "next_experiment_ids": [],
   "experiments": [
     {
       "id": "SG-55",
@@ -4287,6 +4285,42 @@
       "stop_first_enforced": true,
       "formal_evidence": false,
       "result_summary": "Implementation supported as a default-off shared-runtime neutral provenance carrier: owner-issued item handles survive pending subset/merge and bind only after successful exact internal/final ThoughtEvent commit; lifecycle, checkpoint/clone, legacy and neural-ABI controls pass. The bounded FULL completes 59/59 core batches across 271 files with source fingerprint 350395356261babeb0064cec95887053d199360147c18dd9ac898cdf268bc316. The FULL used d3b63096 as the last governed baseline because main contains pre-existing commit-cohesion violations; no natural X/Y, OA0 live rerun or lightweight report is authorized.",
+      "development_seeds": [],
+      "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-OBJECTIVE-FACT-ADAPTER-AUDIT",
+      "status": "COMPLETE_SOURCE_AUDIT_NO_ADAPTER",
+      "evidence_class": "CONTRACT_AUDIT",
+      "source_doc": "docs/迭代/v0.257_实体Objective-Fact适配器与prediction-ingress_source-first审查.md",
+      "purpose": "Perform an observer-only source-first audit of current Objective-Fact coordinate exposure, latest feedback clipping and graph-owned prediction ingress without implementing an adapter, value semantics or a Goal owner.",
+      "stop_conditions": [
+        "Stop if correct target/query/Action, Goal, reward, value, winner, experiment answer or external oracle enters a neural float, prediction input or binding choice.",
+        "Stop if raw coordinate magnitude, sign, clip result, row/slot/ordinal/latest event or endpoint co-occurrence is treated as semantic value, priority or source identity.",
+        "Stop if a second memory, Goal/Teacher/Q/planner/rollout, selector/comparator, semantic stop, value head or Action-specific operator is added.",
+        "Stop if ordinary 16D input, feedback strict-prior/lifecycle, prediction owner, old schema, checkpoint/clone, policy/world settlement or neural widths change, or if natural X/Y/OA0/report work resumes."
+      ],
+      "support_conditions": [
+        "The audit reproduces raw 21D coordinate order/units and distinguishes raw facts before showing the global fact_clip collision.",
+        "The ordinary builder has no current Objective-Fact argument/channel, and graph prediction projection remains controlled by graph prediction ports rather than feedback fact sidecars.",
+        "The audit is observer-only, uses existing storage/runtime owners, preserves sidecar-only identities and does not authorize adapter/value/Goal implementation.",
+        "Focused tests, compileall, governance/version consistency and the impact-required shared-runtime bounded FULL pass while natural X/Y, OA0 live rerun and lightweight reports remain HOLD."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNR0-A-EXPOSURE",
+        "HYP-SUBNNR0-B-OWNER",
+        "HYP-SUBNNR0-C-VALUE",
+        "HYP-SUBNNR0-D-SELECTION",
+        "HYP-SUBNNR0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "observer-only source audit of existing Objective-Fact and prediction ingress; no runtime mechanism",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-FACT-ADAPTER-AUDIT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "The source audit confirms a P1 exposure/identifiability gap: ordinary objective input has no current fact channel; objective_fact_vector preserves raw coordinates; latest feedback applies one global fact_clip that collapses distinct over-range magnitudes; prediction projection reads graph-owned prediction ports and not feedback fact sidecars. No adapter, normalizer, value, Goal or prediction shortcut is admitted.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

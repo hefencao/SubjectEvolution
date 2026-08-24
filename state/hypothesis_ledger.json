@@ -4209,6 +4209,22 @@
       "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER-IMPLEMENTATION"
       ],
     "note": "v0.256 implementation supports only the neutral structural carrier: existing owners return exact item handles, pending subset/merge preserves them, and successful same-tick internal/final ThoughtEvent commits bind the exact event ID. Focused lifecycle/legacy regressions, compileall, governance/version checks and the shared-runtime bounded FULL pass; source identity remains sidecar-only and lifecycle/checkpoint/clone/legacy fail-closed controls hold. The FULL used d3b63096 to isolate pre-existing main commit-cohesion violations; natural X/Y, OA0 live rerun and lightweight report remain HOLD."
+    },
+    {
+      "id": "MECH-SUBJECT-NN-OBJECTIVE-FACT-ADAPTER-AUDIT",
+      "status": "HYPOTHESIS_ONLY",
+      "mechanism_kind": "observer-only-source-audit",
+      "statement": "Audit whether the existing Objective-Fact vector, feedback ingress and graph-owned prediction projection leave a reusable coordinate/exposure seam, without implementing an adapter or assigning value.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-FACT-ADAPTER-AUDIT"
+      ],
+      "existing_mechanisms_inadequate_reason": "The ordinary builder has no current Objective-Fact channel, objective_fact_vector preserves raw coordinates without coordinate-local normalization, and latest feedback uses one global fact_clip; prediction projection is owned by graph prediction ports. Existing routes therefore do not yet explain a reusable current-fact adapter contract.",
+      "next_experiment_id": null,
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-FACT-ADAPTER-AUDIT"
+      ],
+      "question": "Does the current runtime need a generic Objective-Fact exposure/normalization owner, or is the observed gap explainable by existing feedback/prediction owners without a new adapter?",
+      "note": "v0.257 is observer-only. The audit records a possible P1 exposure/identifiability gap but does not admit an adapter, value semantics, Goal owner, prediction shortcut or neural schema change. Further progress must return to owner/exposure/identifiability review."
     }
   ],
   "mechanism_admission_rule": {

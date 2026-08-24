@@ -24,6 +24,7 @@
     "docs/迭代/v0.254_实体ObjectiveItem来源身份source-first治理.md",
     "docs/迭代/v0.255_实体ObjectiveItem来源身份generic-carrier准入治理.md",
     "docs/迭代/v0.256_实体ObjectiveItem来源身份generic-carrier实现准入.md",
+    "docs/迭代/v0.257_实体Objective-Fact适配器与prediction-ingress_source-first审查.md",
     "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md"
   ],
   "required_machine_state": [
@@ -41,9 +42,8 @@
     "purpose": "PRED-OA0 completed the explicitly reprioritized Goal-line successor: an existing prediction cognition carrier received later Objective-Fact settlement process assessment through exact identity/serial/provenance/time joins. This remains a bounded assessor-transport result, not autonomous Goal or natural entity solving."
   },
   "active_experiment_id": "PRED-OA0",
-  "next_experiment_ids": [
-    "SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER"
-  ],
+  "next_experiment_ids": [],
+  "active_iteration_source": "docs/迭代/v0.257_实体Objective-Fact适配器与prediction-ingress_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -196,7 +196,8 @@
     "DEC-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING",
     "DEC-SUBJECT-NN-OBJECTIVE-ITEM-CANDIDATE-CONTEXT",
     "DEC-SUBJECT-NN-OBJECTIVE-ITEM-RELATION-CONTEXT",
-    "DEC-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY"
+    "DEC-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY",
+    "DEC-SUBJECT-NN-OBJECTIVE-FACT-ADAPTER-AUDIT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

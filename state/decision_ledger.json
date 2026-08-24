@@ -2403,6 +2403,16 @@
       ],
       "source_doc": "docs/迭代/v0.256_实体ObjectiveItem来源身份generic-carrier实现准入.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-OBJECTIVE-FACT-ADAPTER-AUDIT",
+      "status": "P1_SOURCE_AUDIT_ONLY",
+      "decision": "v0.257 source-first 审查确认：普通 `build_objective_input_ports()` 只有 16 个 base ports，没有 current Objective-Fact channel；`objective_fact_vector()` 按原始 coordinate order 保持 21D fact 与物理单位，不预设 value；`read_latest_objective_feedback()` 对 strictly-prior settled event 使用统一 `fact_clip`，不同 over-range raw magnitude 会在 graph feedback 上折叠；`SubjectVMPredictionOwner`/`project_predictions()` 只从 graph-owned prediction ports 形成 commitment，不直接消费 current Objective-Fact 或外部 target。该结果只登记 P1 exposure/identifiability audit，不实现 adapter、coordinate-local normalizer、value/Goal owner、prediction shortcut 或新 neural route；自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-FACT-ADAPTER-AUDIT"
+      ],
+      "source_doc": "docs/迭代/v0.257_实体Objective-Fact适配器与prediction-ingress_source-first审查.md",
+      "next_experiment_ids": []
     }
   ]
 }
