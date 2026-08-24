@@ -310,3 +310,11 @@ default-off composite schema 只复用同一 working-set owner 并拼接三段 n
 `persistent item + candidate residual + entity/relation evidence` 可被同一 graph activation
 同时看见，但不表示 graph 已比较 candidate、保持 Goal、推断 relation 或完成自然
 `X/Y→A→B`。旧 schema 与 fallback/control 继续保留。
+
+v0.249 的跨 tick source-first 复查进一步确认，address transport 的可识别性还依赖当前
+working-set 生命周期：carried request 若只按 owner row/subject remap，会在 target death、
+subject remap、relation endpoint 清除或 slot eviction 后继续读取旧 address。现在既有
+consumer 在 activation 边界复用 immutable view 重新校验 entity/subject 与 relation-event
+存在性；缺失、row drift 或不唯一匹配只生成 `address_invalid`，不回退 latest-prior、不
+猜测 target。该修复不增加 memory/read-head、process credit、priority、Goal 或 solver，
+只让 exposure/owner/identifiability controls 可解释；自然轨迹和轻量报告仍 HOLD。

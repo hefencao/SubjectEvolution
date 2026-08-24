@@ -278,3 +278,10 @@ activation 共同暴露。v0.247 只增加 default-off composite schema，按
 ordinal 与 provenance 仍是 sidecar；中性 residual 不变成 value，也不增加比较、winner、
 priority、selector、Goal、semantic stop 或 generic operator。旧 schema、checkpoint/clone、
 disabled payload 和 same-tick/fail-closed 生命周期语义保持等价；自然 X/Y 报告继续 HOLD。
+
+v0.249 又关闭 carried addressed request 的通用生命周期接缝：跨 tick consumer 在当前
+working-set view 中重新校验 entity/subject 与 relation-event address；target death、
+subject remap、relation 清除/驱逐、row drift 或 view 缺失不再被当作可寻址 evidence，而是
+保持 `address_invalid` 并产生零 recall。该复核复用既有 owner，不把 identity 转成 neural
+float，不新增 prediction memory、selector、Goal 或 semantic stop；legacy request/schema
+保持兼容，OA0 live rerun、自然 X/Y 与轻量报告继续 HOLD。

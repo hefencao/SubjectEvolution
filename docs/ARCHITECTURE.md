@@ -159,7 +159,7 @@ Objective-Fact 可以包含 source/target/entity-addressed 的客观 interaction
 
 action system 继续拥有最终 feasibility mask、categorical sampling、intent execution 与 world settlement。Subject Graph 不重采样 Action，也不能用未来 consequence 回流当前 sample。solver-facing prediction 与最终 execution mask 必须分层：前者若要形成 feasibility residual，需能读取尚不可执行的 `Action + target reference + bounded arguments`；后者只允许 viable candidate 进入真实 sample/world。当前 production candidate projection 尚未满足这一完整合同，不得把被 mask 删除的 intent 解释为 Goal 已解决。
 
-连续 cognition 已有 default-off 的第一版 ordered operation 调度：每个 activation 最多产生一条 row-aligned operation，跨 activation 的 checked `cognition_ordinal` 保存 graph causal order。adapter 不另算 priority/argmax；匹配 scheduler 对所有 active rows 执行固定 internal-step budget，carrier silence 只影响首个 Shared Recall consumer，不构成 row-gating 或 semantic completion。fixed cognition budget、world boundary 与普通成本负责截断；legacy `requested=false/stopped_no_request` 只解释旧 carrier/scheduler 状态。opt-in operation 可从 working set 解析 exactly-one graph-emitted entity/relation reference，多激活 fail closed；但当前仍无通用 consumer route，不能从结构引用外推 Prediction/Action candidate 分派或 entity solving。
+连续 cognition 已有 default-off 的第一版 ordered operation 调度：每个 activation 最多产生一条 row-aligned operation，跨 activation 的 checked `cognition_ordinal` 保存 graph causal order。adapter 不另算 priority/argmax；匹配 scheduler 对所有 active rows 执行固定 internal-step budget，carrier silence 只影响首个 Shared Recall consumer，不构成 row-gating 或 semantic completion。fixed cognition budget、world boundary 与普通成本负责截断；legacy `requested=false/stopped_no_request` 只解释旧 carrier/scheduler 状态。opt-in operation 可从 working set 解析 exactly-one graph-emitted entity/relation reference；addressed-operation schema 只把该结构 sidecar 作为显式 provenance 交集交给 Shared Recall，且在下一 activation 重新按当前 working-set view 校验，stale/dead/remapped/evicted/无 view 一律 fail-closed。该 consumer 仍不能从结构引用外推 Prediction/Action candidate 分派或 entity solving。
 
 反馈学习的当前结构是：
 
@@ -226,6 +226,15 @@ request sidecar 进入 Shared Recall。既有 ThoughtEvent arena 按显式 `even
 ambiguous/stale/unresolved address fail-closed。该 route 不改变 token/query similarity、
 `cognition_ordinal` 因果顺序或 legacy ABI，不新增 memory、selector、priority、Goal 或
 operator；旧 request 默认路径继续丢弃 structural sidecar 以保持兼容。
+
+v0.249 继续沿跨 tick 真实调用链复查，确认 carried request 不能只按 owner
+entity/subject 做 row remap；target death、subject remap、relation endpoint 清除或
+capacity eviction 后，旧 structural address 必须重新对照当前 immutable working-set
+view。现有 addressed-operation consumer 在 `SubjectVMRuntime.activate()` 边界复用该
+view 做 entity/subject 与 relation-event 存在性复核；view 缺失、row drift 或任一地址
+不再唯一匹配时只置 `address_invalid` 并让 Shared Recall 零选择。legacy request、旧
+schema、同 tick view immutability 与 request ABI 不变；这仍只是 lifecycle/可识别性
+修复，不增加 memory、selector、priority、Goal、comparison 或 operator。
 
 communication 只通过物理 SignalEvent channel 与中立 adapter 接入统一 graph。当前兼容 receiver seam 是 `physical direct message → ReceivedSignalEventBatch → legacy 3-channel adapter`；sender/target projection 从普通 graph state 产生无预设语义 carrier/score。adapter 可以独立演化/计费，但不拥有对象词义、价值、语法或社会角色；candidate discovery 和 world transport 仍由各自普通 owner 负责。
 

@@ -3367,6 +3367,50 @@
       ],
       "result": "Focused addressed-recall tests pass: legacy opt-out, entity-only, relation-only, entity+relation intersection and single/multi invalid-address fail-closed cases. Shared-runtime bounded core FULL completes 58/58 batches with complete=true and passed=true; governance check and version consistency pass. Natural X/Y/OA0/report paths remain HOLD.",
       "claim_boundary": "Default-off shared-runtime consumer implementation only; no Goal persistence or completion, residual-as-value/reward, candidate comparison/ranking/priority, relation inference, generic operator, natural X/Y solving, failure recovery, solver/planning/value/Q, trajectory compression, selection, generalization or topology claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-ADDRESSED-RECALL-LIFECYCLE-AUDIT",
+      "experiment_id": null,
+      "class": "CONTRACT_AUDIT",
+      "status": "P0_LIFECYCLE_GAP_CONFIRMED",
+      "summary": "v0.249 source-first review follows the addressed-operation request through consume_carried_recall_request() and SubjectVMRuntime.activate(). Owner entity/subject remapping alone does not invalidate a carried entity/relation address after target death, subject remap, relation endpoint clearing or relation-slot eviction; the stale address could therefore be consumed as if it were current exposure.",
+      "artifacts": [
+        "src/se/subject_vm/runtime.py",
+        "src/se/subject_vm/recall_request.py",
+        "src/se/subject_vm/entity_relation_working_set.py",
+        "src/se/runtime/subject_vm_activation.py",
+        "docs/迭代/v0.249_地址化认知操作跨tick生命周期治理.md",
+        "docs/SCIENTIFIC_ISSUES.md"
+      ],
+      "result": "A/B/C/D/E review selects current immutable working-set revalidation at the existing Shared Recall consumer boundary; no natural experiment or report was resumed.",
+      "claim_boundary": "Architecture/lifecycle owner gap only; no Goal, value, priority, selector, comparison, solver, natural X/Y, failure recovery or trajectory-compression claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-ADDRESSED-RECALL-LIFECYCLE-IMPLEMENTATION",
+      "experiment_id": null,
+      "class": "IMPLEMENTATION_TEST",
+      "status": "SUPPORTED_DEFAULT_OFF_FULL_VALIDATED",
+      "summary": "v0.249 revalidates carried addressed recall requests against the current immutable SubjectVMEntityRelationWorkingSetView at SubjectVMRuntime.activate(). Valid entity+relation addresses remain consumable; target death/remap, relation clearing/eviction, row drift, missing views and non-unique matches set address_invalid so Shared Recall returns zero, while legacy request/schema behavior remains unchanged.",
+      "artifacts": [
+        "src/se/subject_vm/runtime.py",
+        "tests/test_subject_vm_addressed_recall_consumer.py",
+        "docs/迭代/v0.249_地址化认知操作跨tick生命周期治理.md",
+        "docs/ARCHITECTURE.md",
+        "docs/PARTITIONED_SUBJECT_GRAPH_VM.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md",
+        "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
+        "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
+        "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
+        "docs/alignment/PROCESS_CREDIT_TEACHER_ALIGNMENT.md",
+        "docs/PROJECT_STATUS.md",
+        "docs/SCIENTIFIC_ISSUES.md",
+        "tests/test_version_consistency.py",
+        "pyproject.toml",
+        "src/se/__init__.py",
+        ".validation/FULL_TEST_REPORT.json"
+      ],
+      "result": "Focused addressed/lifecycle/ordered/composite/ObjectiveItem/legacy regressions pass (56 tests), compileall and governance check pass; impact-required shared-runtime core FULL passes 57/57 batches (269 core files, 3 shards, 6 files/process, 90s batch deadline; source_tree_sha256=2bb7142b671fcf65e6fc42b049d572816794e4cdb71347620074d2d04d9401f6). Natural X/Y, OA0 live rerun and lightweight report remain HOLD.",
+      "claim_boundary": "Default-off shared-runtime lifecycle/consumer implementation only; no Goal persistence or completion, residual-as-value/reward, candidate comparison/ranking/priority, relation inference, generic operator, natural X/Y solving, failure recovery, solver/planning/value/Q, trajectory compression, selection, generalization or topology claim."
     }
   ]
 }

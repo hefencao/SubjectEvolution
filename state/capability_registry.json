@@ -951,6 +951,10 @@
       "owner": "Existing ordered cognition operation, Shared Recall request and ThoughtEvent arena owners; no second memory, selector, comparison or Goal owner",
       "source_docs": [
         "docs/迭代/v0.248_中性地址化认知操作召回治理.md",
+        "docs/迭代/v0.249_地址化认知操作跨tick生命周期治理.md",
+        "docs/ARCHITECTURE.md",
+        "docs/PARTITIONED_SUBJECT_GRAPH_VM.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md",
         "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
         "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
         "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
@@ -958,9 +962,11 @@
       ],
       "evidence_ids": [
         "EVID-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER-AUDIT",
-        "EVID-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER-IMPLEMENTATION"
+        "EVID-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER-IMPLEMENTATION",
+        "EVID-SUBJECT-NN-ADDRESSED-RECALL-LIFECYCLE-AUDIT",
+        "EVID-SUBJECT-NN-ADDRESSED-RECALL-LIFECYCLE-IMPLEMENTATION"
       ],
-      "supports": "A default-off addressed ordered-operation schema preserves existing entity/relation structural sidecars into the Shared Recall request and filters strict-prior latent recall by explicit entity-tag/relation-event provenance; entity+relation addresses intersect and invalid addresses fail closed.",
+      "supports": "A default-off addressed ordered-operation schema preserves existing entity/relation structural sidecars into the Shared Recall request and filters strict-prior latent recall by explicit entity-tag/relation-event provenance; entity+relation addresses intersect and invalid addresses fail closed. Carried requests are revalidated against the current immutable working-set view so target death/remap, relation clearing/eviction, row drift or missing views cannot broaden recall.",
       "does_not_support": "Goal persistence or completion, residual-as-value/reward, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operators, natural X/Y→A→B, failure-conditioned recovery, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Legacy request/schema behavior remains fallback/control/对照; natural X/Y/OA0/report qualification remains HOLD."
     }
   ]

@@ -2323,6 +2323,18 @@
       ],
       "source_doc": "docs/迭代/v0.248_中性地址化认知操作召回治理.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-ADDRESSED-RECALL-LIFECYCLE",
+      "status": "P0_COMPONENT_SUPPORTED_DEFAULT_OFF",
+      "decision": "v0.249 source-first 跨 tick 复查确认 addressed operation 的 carried request 只按 owner entity/subject 做 row remap 时，target death、subject remap、relation endpoint 清除或 relation capacity eviction 后旧 structural address 仍可能进入 Shared Recall。接受在既有 SubjectVMRuntime.activate() consumer 边界复用当前 immutable SubjectVMEntityRelationWorkingSetView 的中性生命周期复核：entity address 必须仍匹配同一 entity/subject，relation address 必须仍存在于当前 relation event view；view 缺失、row drift、死亡、重映射、清除、驱逐或不唯一匹配只置 address_invalid 并零选择。不得新增 request 字段、memory、selector、priority、Goal、comparison、semantic stop 或 ASK/CONTEST/TRANSFER/REPRODUCE operator；legacy request/schema、same-tick view、cognition_ordinal 与旧 ABI 保持等价。focused、治理检查与 shared-runtime bounded FULL 完成前自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD，现有窄实现保留为 fallback/control/对照。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-ADDRESSED-RECALL-LIFECYCLE-AUDIT",
+        "EVID-SUBJECT-NN-ADDRESSED-RECALL-LIFECYCLE-IMPLEMENTATION",
+        "EVID-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER-IMPLEMENTATION"
+      ],
+      "source_doc": "docs/迭代/v0.249_地址化认知操作跨tick生命周期治理.md",
+      "next_experiment_ids": []
     }
   ]
 }

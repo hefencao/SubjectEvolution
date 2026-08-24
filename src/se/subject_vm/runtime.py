@@ -1775,6 +1775,77 @@ class SubjectVMRuntime:
             result[: len(kept)] = np.asarray(kept, dtype=np.uint64)
         return result
 
+    def _validate_structural_recall_addresses(
+        self,
+        request: SubjectVMThoughtEventRecallRequest,
+        *,
+        rows: np.ndarray,
+        working_set_view: SubjectVMEntityRelationWorkingSetView | None,
+    ) -> SubjectVMThoughtEventRecallRequest:
+        """Fail closed when a carried address no longer exists in the live view.
+
+        Operation addresses are structural sidecars, not semantic selectors.  A
+        request can outlive the activation that emitted it, so validating only
+        the owner identity is insufficient: an addressed entity may have died
+        or been remapped, and a relation may have been evicted when one of its
+        endpoints disappeared.  Reuse the immutable current working-set view
+        rather than adding another lifecycle owner.  Legacy requests with no
+        addresses remain byte/shape-equivalent.
+        """
+        normalized = request.normalized(
+            row_count=int(np.asarray(rows).size),
+            token_width=int(np.asarray(request.query_tokens).shape[1]),
+        )
+        entity_addresses = np.asarray(normalized.address_entity_ids, dtype=np.uint64)
+        relation_addresses = np.asarray(
+            normalized.address_relation_event_ids, dtype=np.uint64
+        )
+        addressed = (entity_addresses != 0) | (relation_addresses != 0)
+        if not bool(np.any(addressed)):
+            return normalized
+
+        invalid = np.asarray(normalized.address_invalid, dtype=bool).copy()
+        view = None if working_set_view is None else working_set_view.normalized()
+        row_values = np.asarray(rows, dtype=np.int32)
+        view_positions = (
+            {}
+            if view is None
+            else {
+                int(row): index
+                for index, row in enumerate(np.asarray(view.rows, dtype=np.int32).tolist())
+            }
+        )
+        for index, row_value in enumerate(row_values.tolist()):
+            if not bool(addressed[index]) or bool(invalid[index]):
+                continue
+            view_index = view_positions.get(int(row_value))
+            if view is None or view_index is None:
+                invalid[index] = True
+                continue
+            if int(entity_addresses[index]) != 0:
+                entity_match = (
+                    (view.entity_ids[view_index] == entity_addresses[index])
+                    & (
+                        view.subject_ids[view_index]
+                        == np.uint64(normalized.address_entity_subject_ids[index])
+                    )
+                    & (view.entity_ids[view_index] != 0)
+                )
+                if int(np.count_nonzero(entity_match)) != 1:
+                    invalid[index] = True
+                    continue
+            if int(relation_addresses[index]) != 0:
+                relation_match = (
+                    view.relation_event_ids[view_index]
+                    == relation_addresses[index]
+                ) & (view.relation_event_ids[view_index] != 0)
+                if int(np.count_nonzero(relation_match)) != 1:
+                    invalid[index] = True
+
+        if np.array_equal(invalid, normalized.address_invalid):
+            return normalized
+        return replace(normalized, address_invalid=invalid)
+
     def consume_carried_recall_request(
         self,
         *,
@@ -2169,6 +2240,11 @@ class SubjectVMRuntime:
                     normalized_request = thought_event_recall_request.normalized(
                         row_count=int(normalized_recall_rows.size),
                         token_width=int(self.thought_event_arena.token_width),
+                    )
+                    normalized_request = self._validate_structural_recall_addresses(
+                        normalized_request,
+                        rows=normalized_recall_rows,
+                        working_set_view=working_set_view,
                     )
                     query_requested_mask = np.asarray(normalized_request.requested, dtype=bool)
                 self.last_normalized_thought_event_recall_request = normalized_request

@@ -269,3 +269,10 @@ ObjectiveItem 的中性 `present/feasible/residual/age` features。它不赋予 
 candidate comparison/winner/priority/selector、不改变 request 持续性，也不新增第二
 memory 或 ASK/CONTEST/TRANSFER/REPRODUCE operator。完整实体求解链与自然 X/Y 报告仍
 保持 HOLD。
+
+v0.249 source-first 复查显示，跨 tick carried request 还必须接受当前 working-set
+lifecycle 复核：target death、subject remap、relation 清除/驱逐、row drift 或 view 缺失
+时，旧 address 只标记 `address_invalid` 并让 Shared Recall 零选择。该修复复用原有
+request/arena/view owner，不把失效解释成 Goal 完成、request stop、priority 变化或新的
+candidate solver；低成本 cognition 下 request 仍可持续，`cognition_ordinal` 仍是因果顺序。
+自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD。

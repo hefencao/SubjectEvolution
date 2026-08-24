@@ -201,3 +201,10 @@ v0.233 的 ObjectiveItem 只提供中性 step content 与 exact continuation sid
 Goal label、correct subgoal 或 winner。process credit 仍须绑定真实获得的 cognition identity
 与 objective/other-entity/self evidence，不能按 ordinal、A/B 槽位、item parent 或 residual
 符号直接奖励。
+
+v0.249 继续把生命周期完整性与过程信用严格分开：carried address 在当前 immutable
+working-set view 中重新验证，死亡、重映射、relation 清除/驱逐、row drift 或缺失 view
+只产生 `address_invalid` 与零 recall。该字段是 structural audit/fail-closed 状态，不是
+credit、teacher confidence、priority 或 Goal/stop 标签；process assessment 仍须绑定真正
+可核验的 cognition identity、world evidence 与时间/路径 provenance。自然 X/Y、OA0 live
+rerun 与轻量报告继续 HOLD。

@@ -2940,6 +2940,67 @@
         }
       ],
       "note": "v0.248 source-first治理：先让已有 operation address 到达 Shared Recall consumer，再重新审查有限网络是否能组合中性 entity/relation evidence。旧路径保持兼容；自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD，既有窄能力保留为 fallback/control/对照。"
+    },
+    {
+      "issue_id": "ISSUE-SUBJECT-NN-ADDRESSED-RECALL-LIFECYCLE",
+      "status": "RESOLVED_BOUNDED_COMPONENT",
+      "question": "Can a carried addressed recall request remain lifecycle-safe across world ticks without broadening to stale or remapped history?",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBNNADDRESSED-LIFECYCLE-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "RESOLVED_CURRENT_VIEW_REVALIDATION",
+          "statement": "The addressed request may appear composable only because its sidecar remains exposed after the target or relation has ceased to be live; current-view revalidation separates valid exposure from stale evidence.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-ADDRESSED-RECALL-LIFECYCLE-AUDIT",
+            "EVID-SUBJECT-NN-ADDRESSED-RECALL-LIFECYCLE-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNADDRESSED-LIFECYCLE-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "RESOLVED_REUSE_EXISTING_WORKING_SET_OWNER",
+          "statement": "No second lifecycle owner is required: the existing immutable working-set view already owns current entity/subject and relation-event occupancy, while SubjectVMRuntime owns the consumer boundary.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER-IMPLEMENTATION",
+            "EVID-SUBJECT-NN-ADDRESSED-RECALL-LIFECYCLE-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNADDRESSED-LIFECYCLE-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NOT_TESTED_NEUTRAL_LIFECYCLE_ONLY",
+          "statement": "Lifecycle invalidation is structural fail-closed handling only; it does not test Goal relevance, residual value, reward, completion or assessor semantics.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-ADDRESSED-RECALL-LIFECYCLE-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNADDRESSED-LIFECYCLE-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_COMPONENT_ONLY",
+          "statement": "The revalidation changes neither similarity ranking nor cognition emission order and makes no lifetime-learning, selection or trajectory-compression claim.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-ADDRESSED-RECALL-LIFECYCLE-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNADDRESSED-LIFECYCLE-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "RESOLVED_FAIL_CLOSED_LIFECYCLE_CONTROLS",
+          "statement": "Without current-view validation, a carried address could silently broaden across death, remap, relation clearing or eviction; explicit invalidation and zero-selection controls make that boundary identifiable.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-ADDRESSED-RECALL-LIFECYCLE-AUDIT",
+            "EVID-SUBJECT-NN-ADDRESSED-RECALL-LIFECYCLE-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        }
+      ],
+      "note": "v0.249 source-first治理已在既有 activate/working-set/Shared Recall 边界补齐 carried structural address 的当前 view 复核。invalid/stale/dead/remapped/evicted/no-view 一律 address_invalid/零选择；旧 ABI 与 legacy 路径保持兼容。该问题按 P0 组件治理关闭，不授权 Goal、priority、selector、comparison、第二 memory 或 X/Y 专用 operator；自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD。"
     }
   ],
   "mechanism_proposals": [

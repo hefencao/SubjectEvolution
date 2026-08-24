@@ -379,3 +379,19 @@ input schema 仍使 entity/relation evidence、candidate-result 与 ObjectiveIte
 stable identity、Action、target、arguments、parent、ordinal、provenance 的 sidecar 边界。
 这只是 signal exposure/可识别性机制，不是 Goal、comparison、priority、selector、第二
 memory、generic operator 或自然 `X/Y→A→B` 求解；旧 schema、窄实现与报告 HOLD 状态均保留。
+
+## 17. v0.249：addressed recall 跨 tick 生命周期复核
+
+v0.248 让 addressed-operation 的 entity/relation sidecar 到达既有 Shared Recall
+consumer，但 source-first 复查发现 carried request 仍只按 owner entity/subject 做 row
+remap。target death、subject remap、relation endpoint 清除或 capacity eviction 后，旧
+address 若继续参与 recall，会把生命周期失效误当作 signal exposure。
+
+v0.249 在 `SubjectVMRuntime.activate()` 边界复用 immutable
+`SubjectVMEntityRelationWorkingSetView` 做中性复核：entity address 必须仍与同一
+entity/subject 对匹配，relation address 必须仍有当前 relation event；view 缺失、row drift
+或不唯一匹配只置 `address_invalid`，随后 Shared Recall 零选择。没有新增 request 字段、
+memory、selector、priority、Goal、comparison 或 generic operator；legacy request、旧
+schema、same-tick view immutability 与 `cognition_ordinal` 因果顺序保持不变。该治理只
+关闭跨 tick lifecycle/可识别性接缝，不提升 Goal/residual、failure recovery 或自然
+`X/Y→A→B` 资格，报告继续 HOLD。
