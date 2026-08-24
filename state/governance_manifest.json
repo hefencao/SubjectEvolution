@@ -34,6 +34,7 @@
     "docs/迭代/v0.264_E6自然联合context_producer审计.md",
     "docs/迭代/v0.265_E6受控联合暴露与消费合同.md",
     "docs/迭代/v0.266_E6中性argument_proposal序列化受控合同.md",
+    "docs/迭代/v0.267_E6重复lifecycle消费受控合同.md",
     "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md"
   ],
   "required_machine_state": [
@@ -211,7 +212,8 @@
     "DEC-SUBJECT-NN-RECALL-TIMING-AUDIT",
     "DEC-SUBJECT-NN-E6-CARRIER-STAGING-LIFETIME-AUDIT",
     "DEC-SUBJECT-NN-E6-CARRIER-LIFETIME-IMPLEMENTATION",
-    "DEC-SUBJECT-NN-E6-NATURAL-EXPOSURE"
+    "DEC-SUBJECT-NN-E6-NATURAL-EXPOSURE",
+    "DEC-SUBJECT-NN-E6-REPEATED-CONSUMPTION-LIFETIME"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

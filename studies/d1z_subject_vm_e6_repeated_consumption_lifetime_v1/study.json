@@ -1,0 +1,43 @@
+{
+  "schema": "se-subject-vm-e6-repeated-consumption-lifetime-study-v1",
+  "study_id": "SUBJECT-NN-E6-REPEATED-CONSUMPTION-LIFETIME",
+  "status": "DESIGN_FROZEN_CONTROLLED_CONTRACT",
+  "evidence_class": "DEVELOPMENT_CONTROLLED_LIFECYCLE_CONTRACT",
+  "purpose": "Validate two consecutive real SubjectVMRuntime activation/ordinary-settlement/next-activation E6 lifecycle consumptions while separating structural E6 support from ordinary feedback plasticity.",
+  "stop_conditions": [
+    "Stop if the runner rewrites graph Action/argument or injects a target/value/Goal answer into the graph path.",
+    "Stop if ordinary intent, physical settlement, ObjectiveEvent or runtime-owned E4/E6 seams are bypassed.",
+    "Stop if serial, staged tick, row, cognition ordinal, matched index, source event or owner identity drifts into the next consumption.",
+    "Stop if the second carrier overwrites the first, is consumed more than once, or reaches a different row/owner.",
+    "Stop if ordinary feedback updates are not reported separately from the captured E6 support.",
+    "Stop if any result is interpreted as E6 causal learning, natural producer exposure, lifecycle selection or catalytic qualification."
+  ],
+  "support_conditions": [
+    "Two consecutive ordinary rounds each produce one exact E4 match and one runtime-owned E6 staged envelope.",
+    "Carrier serials are distinct and each is consumed exactly once at staged_tick+1 with exact structural identity.",
+    "The ordinary-feedback-cut arm preserves repeated E6 structural support while cutting ordinary objective feedback content.",
+    "The lifecycle-disabled arm produces no E6 lifecycle staging or consumption."
+  ],
+  "protocol": {
+    "backend": "CPU",
+    "conditions": ["intact", "ordinary_feedback_cut", "lifecycle_disabled"],
+    "rounds": 2,
+    "settlement_ticks": [1, 2],
+    "consumption_ticks": [2, 3],
+    "cognition_ordinal": 1,
+    "result_root_policy": "project-external",
+    "shared_runtime_change": false
+  },
+  "interpretation": {
+    "support": "Repeated structural E6 staging and next-activation consumption is supported under the controlled supplied-target fixture.",
+    "negative": "Any identity, one-shot, feedback-separation or lifecycle-disabled invariant failure retains the contract as unresolved and does not relax E4.",
+    "all_outcomes": "No natural producer, E6 causal learning, lifecycle selection or catalytic claim is permitted."
+  },
+  "new_mechanism": false,
+  "controlled_only": true,
+  "ordinary_feedback_and_e6_support_separate": true,
+  "natural_lifetime_learning": false,
+  "lifecycle_selection_qualification": false,
+  "catalytic_qualification": false,
+  "result_root_policy": "project-external"
+}

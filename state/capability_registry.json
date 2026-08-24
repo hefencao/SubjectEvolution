@@ -1127,6 +1127,20 @@
       ],
       "supports": "When a neutral bounded candidate-compatible SHARE proposal already supplies a stable target and argument, the existing ordinary intent/materialization/resolution/physical-settlement path preserves target/argument provenance into ObjectiveEvent and the existing E4 exact (row, target_entity_id, argument_coordinate) join matches one finite non-zero residual; stale/dead/remapped, ambiguous and row-drift cases fail closed, and legacy policy-only behavior remains equivalent.",
       "does_not_support": "Natural target+argument joint exposure, a natural evaluation-context producer, E6 carrier consumption, emission learning, Goal/value/reward, candidate comparison/ranking/selection, lifecycle selection, natural X/Y→A→B, solver/planning/value/Q, generalization, topology or catalytic qualification. The supplied fixture is not a natural-network result and does not feed observer accounting back."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-E6-REPEATED-LIFECYCLE-CONSUMPTION",
+      "status": "STUDY_SUPPORTED_CONTROLLED_CONTRACT",
+      "owner": "Existing SubjectVM graph activation, ordinary settlement, E4 exact binding and E6 lifecycle owners; study-local repeated-consumption observer only",
+      "source_docs": [
+        "docs/results/SUBJECT_NN_E6_REPEATED_CONSUMPTION_LIFETIME.md",
+        "docs/迭代/v0.267_E6重复lifecycle消费受控合同.md"
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-REPEATED-CONSUMPTION-LIFETIME"
+      ],
+      "supports": "Under a supplied neutral target context, two consecutive real SubjectVMRuntime activation/ordinary-settlement/next-activation cycles preserve distinct E6 serials and consume each matched carrier exactly once at staged_tick+1 with exact row, cognition ordinal and owner identity; an ordinary-feedback-cut arm leaves this structural consumption intact, and lifecycle-disabled leaves lifecycle accounting at zero.",
+      "does_not_support": "Natural target+argument producer/co-exposure, E6 causal learning, natural lifetime learning, ordinary-consequence cross-generation lifecycle selection, candidate comparison/ranking, value/reward, Goal, selector, natural X/Y→A→B, solver/planning, generalization, topology or catalytic qualification. Ordinary feedback updates and E6 support remain separate observer quantities; the supplied fixture does not feed observer accounting back."
     }
   ]
 }

@@ -2504,6 +2504,16 @@
       ],
       "source_doc": "docs/迭代/v0.266_E6中性argument_proposal序列化受控合同.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E6-REPEATED-CONSUMPTION-LIFETIME",
+      "status": "P1_CONTROLLED_REPEATED_LIFECYCLE_CONTRACT_VALIDATED",
+      "decision": "接受 v0.267 study-local controlled repeated E6 lifecycle contract：两个连续 ordinary round 都经真实 SubjectVMRuntime activation、ordinary intent/materialization/resolution/physical settlement、ObjectiveEvent 与 E4 exact binding，分别 stage serial 1 与 serial 2，并在下一 activation 以 staged_tick+1 精确消费；row、cognition ordinal、matched index、source event 与 owner identity 均保持一致且 one-shot。ordinary-feedback-cut 只切 ordinary feedback content，仍保留两次 E6 structural consumption；lifecycle-disabled 保留 ordinary settlement 但 stage/consume 为 0。该结果只支持 supplied context 下的重复结构 carrier lifecycle contract，不证明 E6 causal learning、natural producer/joint exposure、natural lifetime learning、跨代 lifecycle selection 或催化筛选；催化筛选继续 HOLD。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-REPEATED-CONSUMPTION-LIFETIME"
+      ],
+      "source_doc": "docs/迭代/v0.267_E6重复lifecycle消费受控合同.md",
+      "next_experiment_ids": []
     }
   ]
 }

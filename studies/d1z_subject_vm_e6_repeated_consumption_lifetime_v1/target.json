@@ -1,0 +1,123 @@
+{
+  "schema": "se-subject-vm-e6-repeated-consumption-lifetime-target-v1",
+  "study_id": "SUBJECT-NN-E6-REPEATED-CONSUMPTION-LIFETIME",
+  "evidence_class": "DEVELOPMENT_CONTROLLED_LIFECYCLE_CONTRACT",
+  "contract_schema": "se-subject-vm-e6-repeated-consumption-lifetime-contract-v1",
+  "conditions": [
+    "intact",
+    "ordinary_feedback_cut",
+    "lifecycle_disabled"
+  ],
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.267_E6重复lifecycle消费受控合同.md",
+      "sha256": "73553f01b2b24e3d61db7265b0dd48e64c39140c98e5c8a28895eb7fb3699771"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_repeated_consumption_lifetime_v1/README.md",
+      "sha256": "b79d1053e9af8046351ae9618a90a323bf12f3902d6a7ef7951646e99c162ea9"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_repeated_consumption_lifetime_v1/contract.py",
+      "sha256": "488e0695886df9fea36f609014f042a41d8dbd1530029eb3265f5004b3f2c5a2"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_repeated_consumption_lifetime_v1/run_controlled.py",
+      "sha256": "d6135731a2df39b70bdca4a06dc9da533c4e1215aa6197fe2aaf0b4087b59f6b"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_repeated_consumption_lifetime_v1/study.json",
+      "sha256": "8bedd79c275df1781f15c25e2217ad6ec81b7ae0e85037a471d4c7bd62197665"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_repeated_consumption_lifetime_v1/test_contract.py",
+      "sha256": "754a07befdfb580bdb1491a78605a3a24b6e72c5ea6626e64d16f0c391b1eeb6"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_controlled_exposure_consumption_v1/contract.py",
+      "sha256": "8095edd35a159734651cd921c8748da5b28a361040be6cf09e101c25e3c5dacb"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_controlled_exposure_consumption_v1/run_controlled.py",
+      "sha256": "a82121765cd6898e442fe52733d8bd1ff9952f2762e1a1c73daf74df8375bed6"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_controlled_exposure_consumption_v1/study.json",
+      "sha256": "8bc1490b6132899a5cdaa56c6b88b559fc46fce2385ff7bb9d4f8557c6f3e233"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_controlled_exposure_consumption_v1/target.json",
+      "sha256": "d0ea044edda88a42b0a106ca50e813afa3ee6d0e413526b7fd6725106c45a5a2"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "80286408b5309a74e687d88d6a2a553e52f48199ac5267d3b5a78bfb2b1ee7fa"
+    },
+    {
+      "path": "src/se/subject_vm/activation.py",
+      "sha256": "92f4e72ecac819bfaf7a72888420f2512fee648c4bc34358dc5952d1173d73e1"
+    },
+    {
+      "path": "src/se/subject_vm/feedback_plasticity.py",
+      "sha256": "b440d8318c357135c8d7567417435fca85ddd0a1d51f50d96a2a02c2556ccada"
+    },
+    {
+      "path": "src/se/subject_vm/emission_credit.py",
+      "sha256": "8abba0016a86ea629672fccf66e8a40caa1a19df98b07ede5ce1c1212dc241a1"
+    },
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "9e9da6a9f32ad60b3fe26f3f39bac52ac602bf67aacdc2cf98d0648c13dc9156"
+    },
+    {
+      "path": "src/se/runtime/subject_vm_trace.py",
+      "sha256": "b2402fce928a730089919f906225cff452b63e59ea54cf43bbe58e63a427829c"
+    },
+    {
+      "path": "src/se/runtime/share_settlement.py",
+      "sha256": "e98f7df1f8d9e04772244c43d55d64bcef20823cb19e61feb0f70e12298be0dd"
+    },
+    {
+      "path": "src/se/policy.py",
+      "sha256": "42e73bb3dac8117e56158ef82534cd66e42c279c33137298413eeced0cd157c9"
+    },
+    {
+      "path": "src/se/intents.py",
+      "sha256": "0d58ab40f85d98fc7a91b9a18bbbb47dbf1a627b8e9e3d22ac46472ab697095c"
+    },
+    {
+      "path": "src/se/execution.py",
+      "sha256": "048477e1b2c4fc886b2b8292b1087f939fe8324ae1471e94c79c4c4b69d64053"
+    }
+  ],
+  "protocol": {
+    "rounds": 2,
+    "settlement_ticks": [
+      1,
+      2
+    ],
+    "consumption_ticks": [
+      2,
+      3
+    ],
+    "cognition_ordinal": 1,
+    "real_subject_vm_runtime_activate": true,
+    "ordinary_world_settlement": true,
+    "ordinary_feedback_cut_is_study_local": true,
+    "result_root_policy": "project-external"
+  },
+  "configuration_contract": {
+    "e6_runtime_owned_staging_and_consumption": true,
+    "exact_serial_tick_row_ordinal_owner_checks": true,
+    "one_shot_consumption": true,
+    "support_capture_is_observer_only": true,
+    "ordinary_feedback_and_e6_support_reported_separately": true,
+    "shared_runtime_change": false,
+    "natural_producer_qualification": false,
+    "natural_lifetime_learning": false,
+    "lifecycle_selection_qualification": false,
+    "catalytic_qualification": false
+  },
+  "claim_boundary": "study-local controlled repeated E6 lifecycle consumption contract only; no causal E6 learning, natural producer, lifecycle selection or catalytic qualification",
+  "canonical_sha256": "7e536ba8845ba170e057b893146383f716c85987e9f323cfbe116034bced609f"
+}

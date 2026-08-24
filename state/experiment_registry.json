@@ -4754,6 +4754,61 @@
       "result_summary": "The focused test, frozen target verification and controlled runner pass. The intact row yields two structural proposals; each materializes one active candidate and independently matches the existing E4 exact binding, while wrong-argument, target, argument, policy Action, row and tick cuts fail closed. This is controlled serialization evidence only; natural producer, natural joint exposure, lifetime learning, lifecycle selection and catalytic qualification remain HOLD.",
       "development_seeds": [],
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-E6-REPEATED-CONSUMPTION-LIFETIME",
+      "status": "COMPLETE_CONTROLLED_REPEATED_LIFECYCLE_CONTRACT",
+      "evidence_class": "DEVELOPMENT_CONTROLLED_CONTRACT",
+      "source_doc": "docs/迭代/v0.267_E6重复lifecycle消费受控合同.md",
+      "purpose": "Validate two consecutive real SubjectVMRuntime activation/ordinary-settlement/next-activation E6 lifecycle consumptions while keeping ordinary feedback content separate from structural E6 support.",
+      "stop_conditions": [
+        "Stop if the runner rewrites graph Action/argument or injects a target, value, Goal or semantic answer into the graph path.",
+        "Stop if ordinary intent, physical settlement, ObjectiveEvent or runtime-owned E4/E6 seams are bypassed.",
+        "Stop if serial, staged tick, row, cognition ordinal, matched index, source event or owner identity drifts into the next consumption.",
+        "Stop if the second carrier overwrites the first, is consumed more than once, or reaches a different row or owner.",
+        "Stop if ordinary feedback content and captured E6 support are not reported separately.",
+        "Stop if any result is interpreted as E6 causal learning, natural producer exposure, lifecycle selection or catalytic qualification."
+      ],
+      "support_conditions": [
+        "Two consecutive ordinary rounds each produce one exact E4 match and one runtime-owned E6 staged envelope.",
+        "Carrier serials are distinct and each is consumed exactly once at staged_tick+1 with exact structural identity.",
+        "The ordinary-feedback-cut arm preserves repeated E6 structural support while cutting ordinary objective feedback content.",
+        "The lifecycle-disabled arm produces no E6 lifecycle staging or consumption."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNE6NATURAL-A-EXPOSURE",
+        "HYP-SUBNNE6NATURAL-B-OWNER",
+        "HYP-SUBNNE6NATURAL-C-VALUE",
+        "HYP-SUBNNE6NATURAL-D-SELECTION",
+        "HYP-SUBNNE6NATURAL-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "study-local controlled repeated E6 lifecycle contract using existing graph, ordinary world, E4 and E6 owners; no shared-runtime mechanism, natural producer or semantic consumer",
+      "resource_policy": {
+        "parallel_workers_required": false
+      },
+      "protocol": {
+        "target_path": "studies/d1z_subject_vm_e6_repeated_consumption_lifetime_v1/target.json",
+        "target_identity": "7e536ba8845ba170e057b893146383f716c85987e9f323cfbe116034bced609f",
+        "conditions": [
+          "intact",
+          "ordinary_feedback_cut",
+          "lifecycle_disabled"
+        ],
+        "rounds": 2,
+        "settlement_ticks": [1, 2],
+        "consumption_ticks": [2, 3],
+        "cognition_ordinal": 1,
+        "result_root_policy": "project-external"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-REPEATED-CONSUMPTION-LIFETIME"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "The focused contract test and frozen controlled runner pass. Intact and ordinary-feedback-cut each match, stage and consume two distinct carriers with serial 1→2 at staged_tick+1 and exact row/ordinal/owner identity; the feedback cut removes ordinary plasticity updates without changing E6 consumption. Lifecycle-disabled preserves ordinary settlement with zero lifecycle staging/consumption. This supports only a repeated controlled structural lifecycle contract; natural lifetime learning, lifecycle selection and catalytic qualification remain HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": []
     }
   ]
 }

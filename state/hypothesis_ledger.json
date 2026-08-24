@@ -3333,13 +3333,14 @@
           "id": "HYP-SUBNNE6NATURAL-B-OWNER",
           "class": "B_owner_missing",
       "status": "NARROW_OWNER_VALIDATED_NATURAL_PRODUCER_GAP_RECORDED",
-      "statement": "v0.263 的 supplied-fixture contract 已确认现有窄 SHARE world owner 能在 context 已提供时保持 target+argument 并进入 ObjectiveEvent/E4 exact binding；v0.264 又确认每个 candidate key 都能回溯到同 tick emitted operation，未发现 row-local transport 丢失；v0.265 controlled contract 进一步确认 supplied target sidecar 下既有 E4/E6 owner 可完成一次 downstream staging/consumption。当前 natural path 仍没有能自然产生并保持同一 operation row 联合 context 的 producer，不能把 controlled contract 当作 natural exposure，也不能用放宽 join 或 observer 回流替代。",
+      "statement": "v0.263 的 supplied-fixture contract 已确认现有窄 SHARE world owner 能在 context 已提供时保持 target+argument 并进入 ObjectiveEvent/E4 exact binding；v0.264 又确认每个 candidate key 都能回溯到同 tick emitted operation，未发现 row-local transport 丢失；v0.265 controlled contract 进一步确认 supplied target sidecar 下既有 E4/E6 owner 可完成一次 downstream staging/consumption；v0.267 又在相同 supplied-context 边界下确认两个连续 serial 的 E6 carrier 可分别在下一 activation 精确消费。当前 natural path 仍没有能自然产生并保持同一 operation row 联合 context 的 producer，不能把 controlled contract 当作 natural exposure，也不能用放宽 join 或 observer 回流替代。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-E6-CARRIER-LIFETIME-IMPLEMENTATION",
         "EVID-SUBJECT-NN-E6-NATURAL-EXPOSURE",
         "EVID-SUBJECT-NN-PARAMETERIZED-EVALUATION-CONTEXT",
         "EVID-SUBJECT-NN-E6-NATURAL-PRODUCER-AUDIT",
-        "EVID-SUBJECT-NN-E6-CONTROLLED-EXPOSURE-CONSUMPTION"
+        "EVID-SUBJECT-NN-E6-CONTROLLED-EXPOSURE-CONSUMPTION",
+        "EVID-SUBJECT-NN-E6-REPEATED-CONSUMPTION-LIFETIME"
           ],
           "next_experiment_ids": []
         },
@@ -3347,9 +3348,10 @@
           "id": "HYP-SUBNNE6NATURAL-C-VALUE",
           "class": "C_value_system_absent",
           "status": "NOT_TESTED_VALUE_NEUTRAL_PANEL",
-          "statement": "本 panel 只记录中性 target/argument exposure 与 transport accounting，不测试 residual relevance、Goal、value、reward、usefulness 或 completion。",
+          "statement": "现有 natural panel 与 v0.267 controlled repeated-lifecycle contract 都只处理/观察中性 context、transport 或 structural support，不测试 residual relevance、Goal、value、reward、usefulness 或 completion。",
           "evidence_ids": [
-            "EVID-SUBJECT-NN-E6-NATURAL-EXPOSURE"
+            "EVID-SUBJECT-NN-E6-NATURAL-EXPOSURE",
+            "EVID-SUBJECT-NN-E6-REPEATED-CONSUMPTION-LIFETIME"
           ],
           "next_experiment_ids": []
         },
@@ -3357,9 +3359,10 @@
           "id": "HYP-SUBNNE6NATURAL-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
           "status": "NOT_TESTED_RECORDING_ONLY",
-          "statement": "固定 8-source、64-tick recording-only panel 没有 lifetime learning、跨代 selection 或 candidate comparison；selection pressure 不在本观察范围内。",
+          "statement": "固定 natural recording-only panel 与 v0.267 controlled contract 都没有 lifetime learning、跨代 selection 或 candidate comparison；selection pressure 不在本证据范围内。",
           "evidence_ids": [
-            "EVID-SUBJECT-NN-E6-NATURAL-EXPOSURE"
+            "EVID-SUBJECT-NN-E6-NATURAL-EXPOSURE",
+            "EVID-SUBJECT-NN-E6-REPEATED-CONSUMPTION-LIFETIME"
           ],
           "next_experiment_ids": []
         },
@@ -3367,15 +3370,16 @@
           "id": "HYP-SUBNNE6NATURAL-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
       "status": "SUPPORTED_ROW_LOCAL_RECONCILIATION_NO_JOINT_CONTEXT",
-      "statement": "既有 E4 contract 对 target_entity_id、argument_coordinate 与 residual 的联合 exact match 保持 fail-closed；v0.264 中所有 5,770 个 candidate key 都能回溯到同 tick emitted operation，但 entity+exactly-one Action+exactly-one argument 仍为 0，因此当前联合 context 不能被 row、ordinal、ordinary success/failure 或 residual 猜测出来。",
+      "statement": "既有 E4 contract 对 target_entity_id、argument_coordinate 与 residual 的联合 exact match 保持 fail-closed；v0.264 中所有 5,770 个 candidate key 都能回溯到同 tick emitted operation，但 entity+exactly-one Action+exactly-one argument 仍为 0，因此当前 natural 联合 context 不能被 row、ordinal、ordinary success/failure 或 residual 猜测出来。v0.267 只证明 supplied context 下 carrier structural identity 可重复保留，不能替代 natural exposure。",
           "evidence_ids": [
         "EVID-SUBJECT-NN-E6-NATURAL-EXPOSURE",
-        "EVID-SUBJECT-NN-E6-NATURAL-PRODUCER-AUDIT"
+        "EVID-SUBJECT-NN-E6-NATURAL-PRODUCER-AUDIT",
+        "EVID-SUBJECT-NN-E6-REPEATED-CONSUMPTION-LIFETIME"
           ],
           "next_experiment_ids": []
         }
       ],
-    "note": "v0.262 是 study-local recording-only exposure boundary，不是 learning/selection negative；v0.263 已验证 context 已提供时的窄 owner transport，v0.264 的 operation-level audit 进一步支持 natural producer/co-exposure gap 并排除 candidate key transport 丢失，v0.265 只在 controlled target sidecar 下验证 downstream E6 staging/consumption。natural joint exposure 仍未解决；后续仍须在 natural exposure、lifetime learning 与客观 lifecycle selection 之间保持独立证据链；不得放宽 E4 join、回流 observer accounting、注入 Goal/value/reward 或新增 selector。"
+    "note": "v0.262 是 study-local recording-only exposure boundary，不是 learning/selection negative；v0.263 已验证 context 已提供时的窄 owner transport，v0.264 的 operation-level audit 进一步支持 natural producer/co-exposure gap 并排除 candidate key transport 丢失，v0.265 验证一次 controlled downstream staging/consumption，v0.267 验证两个连续 serial 的 controlled lifecycle consumption。natural joint exposure 仍未解决；natural lifetime learning 与客观 lifecycle selection 仍未测试；后续须保持三条独立证据链，不得放宽 E4 join、回流 observer accounting、注入 Goal/value/reward 或新增 selector。"
     }
   ],
   "mechanism_proposals": [
