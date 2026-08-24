@@ -3331,11 +3331,12 @@
         {
           "id": "HYP-SUBNNE6NATURAL-B-OWNER",
           "class": "B_owner_missing",
-          "status": "OPEN_PARAMETERIZED_WORLD_INTENT_EVALUATION_OWNER",
-          "statement": "v0.261 已关闭 E3/E4/E5 carrier lifetime owner，但当前 natural path 没有能从 ordinary world 生成并保持 target+argument 联合 evaluation context 的通用 producer/owner；不能用放宽 join 或 observer 回流替代。",
+          "status": "NARROW_OWNER_VALIDATED_NATURAL_PRODUCER_OPEN",
+          "statement": "v0.263 的 supplied-fixture contract 已确认现有窄 SHARE world owner 能在 context 已提供时保持 target+argument 并进入 ObjectiveEvent/E4 exact binding；但当前 natural path 仍没有能自然产生并保持同一 candidate 联合 context 的 producer，不能把窄 owner contract 当作 natural exposure，也不能用放宽 join 或 observer 回流替代。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-E6-CARRIER-LIFETIME-IMPLEMENTATION",
-            "EVID-SUBJECT-NN-E6-NATURAL-EXPOSURE"
+            "EVID-SUBJECT-NN-E6-NATURAL-EXPOSURE",
+            "EVID-SUBJECT-NN-PARAMETERIZED-EVALUATION-CONTEXT"
           ],
           "next_experiment_ids": []
         },
@@ -3370,7 +3371,7 @@
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.262 是 study-local recording-only exposure boundary，不是 learning/selection negative。后续若继续，只能另立 parameterized world-intent/evaluation contract，并在 exposure、lifetime learning 与客观 lifecycle selection 之间保持独立证据链；不得放宽 E4 join、回流 observer accounting、注入 Goal/value/reward 或新增 selector。"
+  "note": "v0.262 是 study-local recording-only exposure boundary，不是 learning/selection negative；v0.263 已验证 context 已提供时的窄 owner transport，但没有解决 natural producer/joint exposure。后续仍须在 natural exposure、lifetime learning 与客观 lifecycle selection 之间保持独立证据链；不得放宽 E4 join、回流 observer accounting、注入 Goal/value/reward 或新增 selector。"
     }
   ],
   "mechanism_proposals": [

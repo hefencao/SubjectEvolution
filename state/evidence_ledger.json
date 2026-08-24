@@ -3796,6 +3796,31 @@
       ],
       "result": "The target identity is 1cfc14573b5940eca919b0df9969cb3d96728795763f987fbf9413c58f8f0bae. The panel is recording-only: natural_capability_qualification=false, observer_accounting_feed_back=false and candidate_selection_or_ranking=false. The target+argument joint exposure count is zero, so the result confirms an unresolved natural evaluation-context exposure boundary rather than a natural learning or selection negative.",
       "claim_boundary": "No natural E6 carrier-consumption, emission-learning, Goal/value, candidate comparison/selection, lifecycle selection, catalytic qualification, natural X/Y, solver, planning, generalization or topology claim. Do not relax the exact E4 join or feed observer fields back into the network."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-PARAMETERIZED-EVALUATION-CONTEXT",
+      "experiment_id": "SUBJECT-NN-PARAMETERIZED-EVALUATION-CONTEXT",
+      "class": "CONTRACT_VALIDATION",
+      "status": "SUPPORTED_CONTEXT_SUPPLIED_ONLY",
+      "summary": "A supplied neutral bounded SHARE proposal passes the existing candidate→intent→immutable target materialization→ordinary resolution/physical settlement→ObjectiveEvent→E4 exact-binding chain. Target 1002, argument coordinate 0/value 1.0 and a +1.0 objective delta are retained; E4 matches exactly once. Stale/dead/remapped targets fail with INVALID_TARGET, ambiguous E4 matching returns ambiguous_binding_matches, row drift returns no_matching_emission, and legacy policy-only SHARE is equivalent to the padded no-argument form.",
+      "artifacts": [
+        "docs/results/SUBJECT_NN_PARAMETERIZED_EVALUATION_CONTEXT_CONTRACT.md",
+        "docs/迭代/v0.263_参数化evaluation_context与world_intent合同验证.md",
+        "studies/d1z_subject_vm_parameterized_evaluation_context_v1/README.md",
+        "studies/d1z_subject_vm_parameterized_evaluation_context_v1/LOCAL_RUN_COMMANDS.md",
+        "studies/d1z_subject_vm_parameterized_evaluation_context_v1/contract.py",
+        "studies/d1z_subject_vm_parameterized_evaluation_context_v1/run_contract.py",
+        "studies/d1z_subject_vm_parameterized_evaluation_context_v1/study.json",
+        "studies/d1z_subject_vm_parameterized_evaluation_context_v1/target.json",
+        "tests/test_subject_vm_parameterized_evaluation_context_contract.py",
+        "src/se/intents.py",
+        "src/se/execution.py",
+        "src/se/runtime/subject_vm_trace.py",
+        "src/se/runtime/share_settlement.py",
+        "src/se/subject_vm/settlement_credit_binding.py"
+      ],
+      "result": "Target identity is e1ddc72511fa8422a9ab522801c5e9f36b84de9dbc5b4b0b2c38b95a6a15bbc7; deterministic runner passes and focused contract tests pass 3/3. This is a study-local supplied-context owner/transport result only, with observer accounting feed-back, candidate selection/ranking, natural capability qualification, learning/selection evidence and catalytic qualification all false.",
+      "claim_boundary": "No natural target+argument joint exposure, natural E6 consumption or emission learning, Goal/value/reward, candidate comparison/selection, lifecycle selection, natural X/Y→A→B, solver, planning, generalization, topology or catalytic qualification claim."
     }
   ]
 }

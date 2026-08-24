@@ -4533,6 +4533,54 @@
         91008
       ],
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-PARAMETERIZED-EVALUATION-CONTEXT",
+      "status": "COMPLETE_CONTRACT_VALIDATED_CONTEXT_SUPPLIED_ONLY",
+      "evidence_class": "CONTRACT_VALIDATION",
+      "source_doc": "docs/迭代/v0.263_参数化evaluation_context与world_intent合同验证.md",
+      "purpose": "Validate, using a supplied neutral bounded fixture, that the existing candidate/intent/world/ObjectiveEvent/E4 owners can carry a target+argument evaluation context without adding a runtime owner, semantic consumer, selector or observer feedback.",
+      "stop_conditions": [
+        "Stop if the fixture changes the ordinary sampled Action, bypasses mask/conflict arbitration or adds a selector/ranker.",
+        "Stop if target identity is reconstructed from owner row/dense position or stale/dead/remapped target does not fail closed.",
+        "Stop if argument payload is interpreted as Goal, value, reward, correct target, priority or semantic stop.",
+        "Stop if observer accounting constructs residual/settlement, feeds SubjectVM or changes runtime behavior.",
+        "Stop if a supplied-fixture result is interpreted as natural exposure, learning, lifecycle selection or catalytic qualification."
+      ],
+      "support_conditions": [
+        "A candidate-compatible SHARE proposal reaches ordinary intent, immutable target materialization, conflict/resolution and physical settlement.",
+        "ObjectiveEvent retains stable target and bounded argument provenance and carries a finite non-zero objective delta.",
+        "E4 matches exactly one candidate on row, target entity identity and argument coordinate with a finite non-zero residual.",
+        "Stale/dead/remapped, ambiguous and row-drift controls fail closed; disabled legacy policy-only behavior remains equivalent."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNE6NATURAL-A-EXPOSURE",
+        "HYP-SUBNNE6NATURAL-B-OWNER",
+        "HYP-SUBNNE6NATURAL-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "study-local validation of existing narrow SHARE world-intent/evaluation transport; no shared-runtime mechanism or natural producer",
+      "protocol": {
+        "target_path": "studies/d1z_subject_vm_parameterized_evaluation_context_v1/target.json",
+        "target_identity": "e1ddc72511fa8422a9ab522801c5e9f36b84de9dbc5b4b0b2c38b95a6a15bbc7",
+        "fixture": {
+          "tick": 7,
+          "owner_entity_id": 1001,
+          "target_entity_id": 1002,
+          "action": "SHARE",
+          "argument_coordinate": 0,
+          "argument_value": 1.0,
+          "residual": 0.5
+        },
+        "result_root_policy": "project-external"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-PARAMETERIZED-EVALUATION-CONTEXT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "The supplied bounded SHARE fixture passes the deterministic runner and 3 focused tests: stable target/argument provenance survives ordinary settlement into ObjectiveEvent, E4 exact binding matches once, stale/dead/remapped/ambiguous/row-drift controls fail closed, and legacy policy-only behavior is equivalent. This validates context-supplied transport only; natural joint exposure, E6 learning, lifecycle selection and catalytic qualification remain untested and HOLD.",
+      "next_experiment_ids": []
     }
   ]
 }

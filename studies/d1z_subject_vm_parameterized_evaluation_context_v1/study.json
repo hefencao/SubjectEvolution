@@ -1,0 +1,51 @@
+{
+  "schema": "se-subject-vm-parameterized-evaluation-context-study-v1",
+  "study_id": "SUBJECT-NN-PARAMETERIZED-EVALUATION-CONTEXT",
+  "status": "CONTRACT_VALIDATION_DESIGN",
+  "runner": "run_contract.py",
+  "purpose": "Validate the existing bounded target+argument world-intent/evaluation transport and exact E4 binding when a parameterized proposal is supplied as a neutral fixture.",
+  "production_runtime_modified": false,
+  "shared_runtime_modified": false,
+  "neural_abi_modified": false,
+  "founder_wiring": false,
+  "semantic_roles_preinstalled": false,
+  "observer_selection_oracle": false,
+  "goal_value_solver_injected": false,
+  "panel": {
+    "backend": "cpu",
+    "ticks": 1,
+    "fixture_rows": [0],
+    "action": "SHARE",
+    "target_entity_id": 1002,
+    "argument_coordinate": 0
+  },
+  "contract_stages": [
+    "candidate -> build_intents",
+    "stable target -> immutable world materialization",
+    "ordinary conflict/resolution -> SHARE settlement",
+    "ObjectiveEvent target/argument provenance retention",
+    "same-row target+argument+finite-residual E4 exact binding"
+  ],
+  "controls": [
+    "stale target",
+    "dead target",
+    "remapped target",
+    "ambiguous E4 match",
+    "row drift",
+    "legacy policy-only and padded-argument equivalence"
+  ],
+  "stop_conditions": [
+    "Stop if the fixture changes the ordinary sampled Action, adds a selector/ranker or bypasses mask/conflict arbitration.",
+    "Stop if target identity is reconstructed from owner row or stale/dead/remapped identity does not fail closed.",
+    "Stop if argument payload is treated as Goal, value, reward, correct target, priority or semantic stop.",
+    "Stop if observer accounting constructs residual/settlement, feeds back into SubjectVM, or changes runtime behavior.",
+    "Stop if the result is interpreted as natural exposure, learning, lifecycle selection or catalytic qualification."
+  ],
+  "support_conditions": [
+    "A supplied candidate-compatible SHARE proposal reaches the existing ordinary resolver with stable target and bounded argument provenance.",
+    "The ordinary physical settlement produces a finite non-zero objective delta and the ObjectiveEvent retains target/argument sidecars.",
+    "E4 matches exactly one candidate only on (row, target_entity_id, argument_coordinate) with a finite non-zero residual.",
+    "Stale/dead/remapped/ambiguous/row-drift cases fail closed, and legacy policy-only behavior remains equivalent."
+  ],
+  "claim_boundary": "Study-local owner/transport contract validation only; it does not establish natural joint exposure, E6 learning, candidate comparison, lifecycle selection or catalytic qualification."
+}

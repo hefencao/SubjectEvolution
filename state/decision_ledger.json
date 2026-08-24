@@ -2464,6 +2464,16 @@
       ],
       "source_doc": "docs/迭代/v0.262_E6自然evaluation_context暴露recording-only探针.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-PARAMETERIZED-EVALUATION-CONTEXT",
+      "status": "P1_STUDY_CONTRACT_VALIDATED_CONTEXT_SUPPLIED_ONLY",
+      "decision": "接受 v0.263 study-local 参数化 evaluation-context/world-intent 合同验证：由 supplied neutral bounded SHARE fixture 提供 stable target 与 argument，既有 ordinary intent、immutable target materialization、SHARE physical settlement 与 ObjectiveEvent bridge 保留 target/argument provenance，E4 exact (row, target_entity_id, argument_coordinate) 对 finite non-zero residual 成功唯一匹配；stale/dead/remapped、ambiguous、row-drift 与 legacy controls fail-closed/等价。该结果只证明 context 已提供时的现有窄 owner transport，不证明 natural producer、natural joint exposure、E6 consumption、emission learning、candidate comparison、lifecycle selection 或催化筛选；不得把 fixture/observer accounting 回流主体，也不得放宽 E4 join。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-PARAMETERIZED-EVALUATION-CONTEXT"
+      ],
+      "source_doc": "docs/迭代/v0.263_参数化evaluation_context与world_intent合同验证.md",
+      "next_experiment_ids": []
     }
   ]
 }

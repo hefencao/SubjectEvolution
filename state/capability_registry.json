@@ -1111,6 +1111,22 @@
       ],
       "supports": "A frozen 8-source × 64-tick recording-only panel distinguishes target-only and argument-only candidate exposure and establishes that their same-candidate intersection is zero under the current natural substrate. This is an exposure/identifiability boundary for the existing exact E4 binding contract.",
       "does_not_support": "Natural Objective-Fact evaluation context, E6 carrier consumption, emission learning, Goal/value, residual usefulness, candidate comparison/ranking/selection, lifecycle selection, catalytic qualification, natural X/Y→A→B, solver, planning, generalization or topology. The zero joint-context count is not a learning or selection negative, and observer accounting remains non-feedback."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-PARAMETERIZED-EVALUATION-CONTEXT-CONTRACT",
+      "status": "STUDY_SUPPORTED_CONTEXT_SUPPLIED_ONLY",
+      "owner": "Existing SubjectVM candidate/intent owner, immutable world target resolver, ordinary SHARE resolver, ObjectiveEvent bridge and E4 exact binding; study fixture only, no new runtime owner",
+      "source_docs": [
+        "docs/results/SUBJECT_NN_PARAMETERIZED_EVALUATION_CONTEXT_CONTRACT.md",
+        "docs/迭代/v0.263_参数化evaluation_context与world_intent合同验证.md",
+        "docs/迭代/v0.223_参数化世界Intent最小transport实现.md",
+        "docs/迭代/v0.224_参数化世界Intent与pre-mask资源交换治理.md"
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-PARAMETERIZED-EVALUATION-CONTEXT"
+      ],
+      "supports": "When a neutral bounded candidate-compatible SHARE proposal already supplies a stable target and argument, the existing ordinary intent/materialization/resolution/physical-settlement path preserves target/argument provenance into ObjectiveEvent and the existing E4 exact (row, target_entity_id, argument_coordinate) join matches one finite non-zero residual; stale/dead/remapped, ambiguous and row-drift cases fail closed, and legacy policy-only behavior remains equivalent.",
+      "does_not_support": "Natural target+argument joint exposure, a natural evaluation-context producer, E6 carrier consumption, emission learning, Goal/value/reward, candidate comparison/ranking/selection, lifecycle selection, natural X/Y→A→B, solver/planning/value/Q, generalization, topology or catalytic qualification. The supplied fixture is not a natural-network result and does not feed observer accounting back."
     }
   ]
 }

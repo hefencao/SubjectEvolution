@@ -1,0 +1,52 @@
+{
+  "schema": "se-subject-vm-parameterized-evaluation-context-target-v1",
+  "study_id": "SUBJECT-NN-PARAMETERIZED-EVALUATION-CONTEXT",
+  "evidence_class": "CONTRACT_VALIDATION",
+  "contract_schema": "se-subject-vm-parameterized-evaluation-context-contract-v1",
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.263_参数化evaluation_context与world_intent合同验证.md",
+      "sha256": "2ac8dfbe34830c743a525d7984f87a381953e9f17d20969c4157c793ca4b0b3f"
+    },
+    {
+      "path": "studies/d1z_subject_vm_parameterized_evaluation_context_v1/contract.py",
+      "sha256": "5e25f3b8cf6e28088e22722db211a293c87cde92e28a1c7c41b9c06b8de2c4ec"
+    },
+    {
+      "path": "studies/d1z_subject_vm_parameterized_evaluation_context_v1/run_contract.py",
+      "sha256": "3d8e607b7e8649960215bc78262efaebd3b52286db2c766f2ff7c324048606e9"
+    },
+    {
+      "path": "studies/d1z_subject_vm_parameterized_evaluation_context_v1/study.json",
+      "sha256": "722589ec9aa9e4265d58f205900c560e6c66de3c384045484d105cf0080b4911"
+    },
+    {
+      "path": "tests/test_subject_vm_parameterized_evaluation_context_contract.py",
+      "sha256": "2a69b5392b097aa0f594278e0f11d4fcb50542475317ade3f31cd06f747bb30e"
+    }
+  ],
+  "fixture": {
+    "tick": 7,
+    "owner_entity_id": 1001,
+    "target_entity_id": 1002,
+    "owner_subject_id": 2001,
+    "target_subject_id": 2002,
+    "action": "SHARE",
+    "argument_coordinate": 0,
+    "argument_value": 1.0,
+    "residual": 0.5
+  },
+  "configuration_contract": {
+    "reuse_existing_candidate_route": true,
+    "reuse_existing_intent_owner": true,
+    "reuse_existing_share_resolver": true,
+    "reuse_existing_objective_event_bridge": true,
+    "reuse_existing_e4_exact_binding": true,
+    "observer_accounting_feed_back": false,
+    "candidate_selection_or_ranking": false,
+    "natural_capability_qualification": false,
+    "catalytic_qualification": false
+  },
+  "claim_boundary": "study-local parameterized owner/transport contract validation only; does not establish natural exposure, learning, lifecycle selection or catalytic qualification",
+  "canonical_sha256": "e1ddc72511fa8422a9ab522801c5e9f36b84de9dbc5b4b0b2c38b95a6a15bbc7"
+}
