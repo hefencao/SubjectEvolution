@@ -2378,11 +2378,12 @@
         {
           "id": "HYP-SUBNNE6PROBE-B-OWNER",
           "class": "B_owner_missing",
-          "status": "P0_ACCOUNTING_CLOSED_P1_STAGING_OWNER_OPEN",
-          "statement": "P0 accounting is now separated into runtime-owned matched/staged/consumed counters, but E6 staging still accepts a whole snapshot after one match and does not prove per-match lifetime/expiry; a per-match staging/context owner is still missing.",
+          "status": "P1_STAGING_LIFETIME_GAP_CONFIRMED_SOURCE_AUDIT",
+          "statement": "P0 accounting is now separated into runtime-owned matched/staged/consumed counters. v0.260 source-first audit confirms that E6 staging still accepts the whole snapshot after one match, keeps only one overwriteable pending batch, and does not prove per-match tick/ordinal expiry; a per-match staging/context owner is still missing.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-E6-CONTINUOUS-PROBE",
-            "EVID-SUBJECT-NN-E6-COMPONENT"
+            "EVID-SUBJECT-NN-E6-COMPONENT",
+            "EVID-SUBJECT-NN-E6-CARRIER-STAGING-LIFETIME-AUDIT"
           ],
           "next_experiment_ids": []
         },
@@ -2409,16 +2410,17 @@
         {
           "id": "HYP-SUBNNE6PROBE-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "P0_METRIC_ROW_CLOSED_P1_LIFETIME_OPEN",
-          "statement": "The former aggregate updated-target and shape-inferred row ambiguities are closed by explicit counters/schema-v2 bounds; stale residual sidecars, whole-snapshot staging and unmatched/expired carrier lifetime still confound a natural-consumption interpretation until P1 cuts are implemented.",
+          "status": "P1_LIFETIME_CONTRACT_GAP_CONFIRMED_SOURCE_AUDIT",
+          "statement": "The former aggregate updated-target and shape-inferred row ambiguities are closed by explicit counters/schema-v2 bounds; v0.260 confirms that whole-snapshot staging, single-slot overwrite and row-only consumption leave unmatched/expired carrier lifetime unidentifiable until P1 matched-subset and lifecycle cuts are designed.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-E6-CONTINUOUS-PROBE",
-            "EVID-SUBJECT-NN-E6-COMPONENT"
+            "EVID-SUBJECT-NN-E6-COMPONENT",
+            "EVID-SUBJECT-NN-E6-CARRIER-STAGING-LIFETIME-AUDIT"
           ],
           "next_experiment_ids": []
         }
       ],
-      "note": "Governance started at P0: keep the probe recording-only, preserve the matched=0 negative, repair carrier-specific observation and E3 row/staging contracts before any natural-consumption or learning claim. No new mechanism is admitted by this issue."
+      "note": "Governance started at P0: keep the probe recording-only and preserve the matched=0 negative. P0 accounting/row integrity is closed; v0.260 source-first audit confirms the remaining P1 per-match staging/lifetime gap without admitting a new mechanism. Any implementation must first freeze matched-subset, serial, expiry/drop, owner/remap, checkpoint/clone and cost contracts; parameterized world intent remains separate."
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-NATURAL-TRAJECTORY",

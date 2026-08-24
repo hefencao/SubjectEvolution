@@ -2433,6 +2433,16 @@
       ],
       "source_doc": "docs/迭代/v0.259_同tick严格先验recall时序source-first审查.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E6-CARRIER-STAGING-LIFETIME-AUDIT",
+      "status": "P1_SOURCE_AUDIT_ONLY",
+      "decision": "v0.260 E6 source-first 审查确认：`_auto_bind_emission_credit()` 在 settlement loop 中只维护 `matched_any`，任一匹配后将完整 E3 snapshot batch 交给 E5 staging，未匹配 snapshot 无法与 matched carrier 区分；`stage_emission_carriers()` 只有单一 pending slot，重复 staging 覆盖旧 batch；`activate()` 只校验 rows，不校验 snapshot tick/ordinal/source 或建立 stale/drop/expiry accounting。该结果确认 P1 per-match staging/lifetime owner/exposure/identifiability gap，不是 natural E6 consumption 或 learning negative；不得实现 Goal、value、comparison、selector、second memory、generic operator 或 parameterized world intent，自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-CARRIER-STAGING-LIFETIME-AUDIT"
+      ],
+      "source_doc": "docs/迭代/v0.260_E6发射信用carrier逐匹配staging生命周期source-first审查.md",
+      "next_experiment_ids": []
     }
   ]
 }

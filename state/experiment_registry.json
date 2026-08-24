@@ -4394,6 +4394,39 @@
       "result_summary": "The source audit confirms a safe existing timing contract: current observation is built before carried recall is consumed, activate selects strict-prior recall before feedback and graph execution, min_age_ticks is frozen at one, same-tick internal events are rejected, and final-event commit stages carry only for a later one-shot identity-matched activation. No self-consumption, future leakage or source-exclusion failure was found; no runtime/schema change is admitted.",
       "development_seeds": [],
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-E6-CARRIER-STAGING-LIFETIME-AUDIT",
+      "status": "COMPLETE_SOURCE_AUDIT_P1_LIFETIME_GAP",
+      "evidence_class": "CONTRACT_AUDIT",
+      "source_doc": "docs/迭代/v0.260_E6发射信用carrier逐匹配staging生命周期source-first审查.md",
+      "purpose": "Perform an observer-only source-first audit of E6 settlement-matched emission-credit staging, matched-subset preservation and pending carrier lifetime without implementing a new owner or parameterized world intent.",
+      "stop_conditions": [
+        "Stop if unmatched, expired, row-drifted, remapped or overwritten carriers can reach E5 plasticity or cross rows/entities/subjects/ticks.",
+        "Stop if residual sign, carrier slot, ordinal, tick, settlement success or unmatched status is interpreted as Goal, value, priority, completion, winner or semantic stop.",
+        "Stop if lifecycle remediation adds a second memory, selector/comparator, teacher/value/Q/planner, generic operator, natural-chain shortcut or topology owner.",
+        "Stop if E3/E4/E5 default-off/legacy behavior, checkpoint/clone identity, disabled equivalence or the recording-only matched=0 result is rewritten."
+      ],
+      "support_conditions": [
+        "The source audit identifies the settlement binding loop, matched_any whole-snapshot staging and the commit-before-final-event-append order.",
+        "A focused dynamic audit reproduces whole-batch staging when only one row matches, repeated single-slot overwrite and row-only pending consumption without snapshot tick/ordinal checks.",
+        "Focused audit, existing E3/E4/E5/E6/R5 regressions, compileall and governance/version/documentation checks pass while continuous probe, parameterized world intent, natural X/Y, OA0 live rerun and lightweight reports remain HOLD."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNE6PROBE-A-EXPOSURE",
+        "HYP-SUBNNE6PROBE-B-OWNER",
+        "HYP-SUBNNE6PROBE-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "observer-only source audit of existing E3/E4/E5/E6 carrier owners; no runtime mechanism or parameterized world-intent implementation",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-CARRIER-STAGING-LIFETIME-AUDIT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "The source audit confirms a P1 per-match lifetime/identifiability gap: _auto_bind_emission_credit stages the full snapshot batch after any match, stage_emission_carriers owns one overwriteable pending slot, and activate validates row equality but not snapshot tick or cognition ordinal. This is not natural E6 consumption or learning evidence; no runtime/schema change is admitted.",
+      "development_seeds": [],
+      "next_experiment_ids": []
     }
   ]
 }

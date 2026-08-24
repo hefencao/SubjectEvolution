@@ -3707,6 +3707,31 @@
       ],
       "result": "The new focused source-audit passes 5/5, including source-order checks, frozen min_age=1, same-tick internal-event rejection/next-tick selection, commit-after-stage ordering, one-shot age boundary and source exclusion/identity guards. No src/ or schema change was made; natural X/Y, OA0 live rerun and lightweight report remain HOLD.",
       "claim_boundary": "Observer-only recall timing and lifecycle-contract audit; no claim of Goal persistence or completion, residual value/usefulness, reward, comparison, selector, solver, failure recovery, natural X/Y, trajectory compression, selection, generalization, topology or dedicated operator."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-E6-CARRIER-STAGING-LIFETIME-AUDIT",
+      "experiment_id": "SUBJECT-NN-E6-CARRIER-STAGING-LIFETIME-AUDIT",
+      "class": "CONTRACT_AUDIT",
+      "status": "P1_PER_MATCH_LIFETIME_GAP_CONFIRMED_OBSERVER_ONLY",
+      "summary": "v0.260 source-first audit follows E6 settlement matching through E3 snapshot capture, E5 staging and next activation consumption. `_auto_bind_emission_credit()` keeps only matched_any and stages the whole snapshot batch after any match; `stage_emission_carriers()` writes one overwriteable pending slot; `activate()` checks only pending rows and does not validate snapshot tick or cognition ordinal. The audit confirms a per-match staging/lifetime owner and exposure/identifiability gap while preserving the continuous-probe missing_context=60/matched=0 boundary.",
+      "artifacts": [
+        "src/se/subject_vm/runtime.py",
+        "src/se/subject_vm/emission_credit.py",
+        "src/se/subject_vm/settlement_credit_binding.py",
+        "tests/test_subject_vm_e6_carrier_staging_lifetime_source_audit.py",
+        "tests/test_subject_vm_e5_consumption_gate.py",
+        "tests/test_subject_vm_e6_production_scheduling.py",
+        "docs/迭代/v0.260_E6发射信用carrier逐匹配staging生命周期source-first审查.md",
+        "docs/PROJECT_STATUS.md",
+        "docs/SCIENTIFIC_ISSUES.md",
+        "state/governance_manifest.json",
+        "state/experiment_registry.json",
+        "state/hypothesis_ledger.json",
+        "state/decision_ledger.json",
+        "state/evidence_ledger.json"
+      ],
+      "result": "Focused observer-only audit reproduces whole-snapshot staging after a single matched row, single-slot overwrite on repeated staging, row-only pending consumption without snapshot tick/ordinal checks, and E6 staging before final ThoughtEvent append. No src/ or schema change was made; no natural E6 consumption, parameterized world intent, Goal/value/comparison/selector, natural X/Y, OA0 live rerun or lightweight report is authorized.",
+      "claim_boundary": "Observer-only E6 carrier staging/lifetime owner and identifiability audit; no natural carrier-consumption or emission-learning claim, no Goal persistence/completion, residual/value usefulness, reward, comparison, selector, solver, failure recovery, natural X/Y, trajectory compression, selection, generalization, topology or dedicated operator claim."
     }
   ]
 }
