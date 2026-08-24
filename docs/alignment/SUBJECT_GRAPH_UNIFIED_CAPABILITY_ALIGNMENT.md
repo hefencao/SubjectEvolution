@@ -406,3 +406,21 @@ input 只追加当前 entity slot 的 one-hot binding，并要求 `(entity_id, s
 selector/operator，旧 schema 与自然报告 HOLD 边界保持不变。focused、治理检查与
 shared-runtime core FULL 已通过；该组件仍只提供中性输入可识别性，不提升 Goal、solver
 或自然 `X/Y→A→B` 资格。
+
+## 19. v0.251：ObjectiveItem parent ancestry 的中性 slot binding
+
+v0.250 关闭 target sidecar 与 neutral item fact 之间的 entity-slot 接缝后，source-first
+复查发现 parent ancestry 仍不可见：同一 `present/feasible/residual/age + target-slot`
+item 若来自不同 retained parent，graph input 仍完全相同。准入 default-off
+`objective-entity-relation-objective-item-ancestry-input-ports-v1`，复用既有 ObjectiveItem
+与 working-set owner，在 target segment 后追加逻辑 emission-order item slot 的 parent
+one-hot。只对当前 parent identity 的唯一 exact match 置位；parentless、过期、驱逐、死亡、
+重映射、row drift 或歧义保持全零。
+
+该 route 仍是结构可识别性，不把 item identity、parent identity、ordinal、Action 或
+provenance 转成语义值，也不创建 Goal、completion、priority、winner、comparison、第二
+memory 或 ASK/CONTEST/TRANSFER/REPRODUCE operator。旧 schema、checkpoint/clone、disabled
+payload、same-tick view、emission order 与生命周期语义保持不变。focused builder/runtime
+回归、治理检查与 bounded FULL 通过前，自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD；即使
+组件验证通过，也只说明 ancestry exposure，不说明 Goal persistence、candidate comparison、
+failure recovery、solver 或深链压缩。

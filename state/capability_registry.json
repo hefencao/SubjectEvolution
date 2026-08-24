@@ -989,6 +989,27 @@
       ],
       "supports": "The default-off objective-item-address input schema appends one-hot current working-set entity-slot bindings per retained ObjectiveItem. Unique (entity_id, subject_id) matches distinguish target-bound neutral residual facts; stable identities and semantic fields remain structural sidecars, and unbound/stale/dead/remapped/ambiguous targets remain all-zero.",
       "does_not_support": "Goal persistence or completion, residual relevance/value/reward, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operators, natural X/Y→A→B, failure-conditioned recovery, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Old schemas, checkpoint/clone and narrow fallback/control paths remain unchanged; natural X/Y/OA0/report qualification remains HOLD."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "owner": "Existing SubjectVMEntityRelationWorkingSetOwner and ObjectiveItem input builder; no second memory, ancestry selector, comparator or Goal owner",
+      "source_docs": [
+        "docs/迭代/v0.251_实体ObjectiveItem父项槽绑定治理.md",
+        "docs/ARCHITECTURE.md",
+        "docs/PARTITIONED_SUBJECT_GRAPH_VM.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md",
+        "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
+        "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
+        "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
+        "docs/alignment/PROCESS_CREDIT_TEACHER_ALIGNMENT.md"
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING-AUDIT",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING-IMPLEMENTATION"
+      ],
+      "supports": "The default-off objective-item-ancestry input schema appends one-hot logical emission-order retained-item parent slots per ObjectiveItem. A unique exact parent identity makes continuation ancestry distinguishable while parentless, stale, dead, remapped, evicted or ambiguous parents remain all-zero; stable identities and semantic fields remain structural sidecars.",
+      "does_not_support": "Goal persistence or completion, residual relevance/value/reward, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operators, natural X/Y→A→B, failure-conditioned recovery, solver/planning/value/Q, trajectory compression, selection, generalization or topology. Old schemas, checkpoint/clone and narrow fallback/control paths remain unchanged; natural X/Y/OA0/report qualification remains HOLD."
     }
   ]
 }

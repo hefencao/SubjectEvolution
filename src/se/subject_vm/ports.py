@@ -14,6 +14,7 @@ from .config import (
     subject_vm_candidate_result_input_enabled,
     subject_vm_objective_item_input_enabled,
     subject_vm_objective_item_feedback_input_enabled,
+    subject_vm_objective_item_parent_address_input_enabled,
     subject_vm_objective_item_target_address_input_enabled,
     subject_vm_entity_relation_working_set_enabled,
     subject_vm_input_port_width,
@@ -131,6 +132,11 @@ def subject_vm_input_port_names(
                     f"objective-item-{slot}-target-reference-slot-{entity_slot}"
                     for entity_slot in range(entity_capacity)
                 )
+            if subject_vm_objective_item_parent_address_input_enabled(cfg):
+                objective_item_names_list.extend(
+                    f"objective-item-{slot}-parent-reference-item-{parent_slot}"
+                    for parent_slot in range(int(cfg.objective_item_capacity))
+                )
         objective_item_names = tuple(objective_item_names_list)
         if subject_vm_objective_item_feedback_input_enabled(cfg):
             if (
@@ -238,6 +244,13 @@ def build_objective_input_ports(
                         )
                         else 0
                     )
+                    + (
+                        int(activation_config.objective_item_capacity)
+                        if subject_vm_objective_item_parent_address_input_enabled(
+                            activation_config
+                        )
+                        else 0
+                    )
                 )
             )
         if structural.shape != (count, expected_width):
@@ -254,6 +267,9 @@ def build_objective_input_ports(
                     include_target_addresses=subject_vm_objective_item_target_address_input_enabled(
                         activation_config
                     ),
+                    include_parent_addresses=subject_vm_objective_item_parent_address_input_enabled(
+                        activation_config
+                    ),
                 ),
                 dtype=np.float32,
             )
@@ -267,6 +283,13 @@ def build_objective_input_ports(
                 + (
                     int(activation_config.entity_reference_capacity)
                     if subject_vm_objective_item_target_address_input_enabled(
+                        activation_config
+                    )
+                    else 0
+                )
+                + (
+                    int(activation_config.objective_item_capacity)
+                    if subject_vm_objective_item_parent_address_input_enabled(
                         activation_config
                     )
                     else 0

@@ -3062,6 +3062,67 @@
         }
       ],
       "note": "v0.250 source-first 置换复现确认旧 ObjectiveItem schema 对 target A/B 不可识别；default-off target-address schema 只追加当前 entity slot one-hot，stable identity/subject/Action/parent/ordinal/provenance 继续留 sidecar。focused invalid-target、legacy/composite/checkpoint/clone 回归、compileall、governance 与 shared-runtime core FULL（269 files、58/58 batches，complete=true、passed=true，source fingerprint=40cbe71fe40b1c554e523916ef8f66f7f336900c569e28db336f919f0fec5f36）完成，问题按中性输入可识别性组件关闭；自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD，不授权 Goal、comparison、solver、value 或专用 operator。"
+    },
+    {
+      "issue_id": "ISSUE-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING",
+      "status": "ACTIVE_P0_GOVERNANCE",
+      "question": "Can an ObjectiveItem parent sidecar become an identifiable neutral logical retained-item slot without changing old schemas or adding ancestry-selection semantics?",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBNNITEMANCESTRY-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "P0_PARENT_SLOT_EXPOSURE_GAP",
+          "statement": "The continuation parent exists in the owner sidecar but is absent from graph-visible input; a bounded logical parent-slot exposure is required before ancestry-dependent composition can be evaluated.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING-AUDIT",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMANCESTRY-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "P0_REUSE_EXISTING_WORKING_SET_OWNER",
+          "statement": "No new memory or ancestry owner is justified: the existing working-set view already stores exact parent identity, retained item identity and lifecycle.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMANCESTRY-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NOT_TESTED_NEUTRAL_ANCESTRY_ONLY",
+          "statement": "Parent-slot exposure is structural correspondence only and does not test residual relevance, Goal value, reward or completion.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMANCESTRY-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_COMPONENT_ONLY",
+          "statement": "The route changes neither emission order nor policy/world selection and does not add ancestry comparison, priority or semantic stop.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMANCESTRY-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "P0_FAIL_CLOSED_PARENT_MATCH_REQUIRED",
+          "statement": "Only a unique exact parent identity in the current retained logical view may set a slot; parentless, stale, dead, remapped, evicted, row-drifted or ambiguous parents must remain all-zero rather than being guessed.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING-AUDIT",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        }
+      ],
+      "note": "v0.251 source-first parent ancestry review was limited to a reusable input-identifiability seam. The default-off ancestry route reuses the existing bounded owner and keeps stable identities, semantic fields and lifecycle sidecars out of neural floats; focused regression, compileall, governance and shared-runtime core FULL (269 files, 58/58 batches, complete=true, passed=true, source_tree_sha256=0d185938c42e075dc067146a8f7b4f17508a0ae0efb0f458b325648631cfa685) pass. Natural X/Y, OA0 live rerun and lightweight report remain HOLD."
     }
   ],
   "mechanism_proposals": [
@@ -3721,6 +3782,79 @@
         }
       ],
       "note": "v0.250 source-first 置换复现确认旧 ObjectiveItem schema 对 target A/B 不可识别；default-off target-address schema 只追加当前 entity slot one-hot，stable identity/subject/Action/parent/ordinal/provenance 继续留 sidecar。focused invalid-target、legacy/composite/checkpoint/clone 回归、compileall、governance 与 shared-runtime core FULL（269 files、58/58 batches，complete=true、passed=true，source fingerprint=40cbe71fe40b1c554e523916ef8f66f7f336900c569e28db336f919f0fec5f36）完成，组件状态为 supported；自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD，该机制不构成 Goal、comparison、solver、value 或专用 operator。"
+    },
+    {
+      "id": "MECH-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "mechanism_kind": "route",
+      "statement": "Reuse the existing bounded ObjectiveItem and entity/relation working-set owners to expose a neutral one-hot logical retained-item parent slot per item, so continuation ancestry remains distinguishable without converting stable identities into neural values.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING-AUDIT",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-TARGET-BINDING-IMPLEMENTATION",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION"
+      ],
+      "existing_mechanisms_inadequate_reason": "The ObjectiveItem owner already stores exact parent identities and v0.250 already exposes target entity-slot correspondence, but the old item neural segment has no parent-to-retained-item binding. Different continuation ancestry therefore produces identical graph input; adding a second memory, selector or semantic Goal owner would not explain this input exposure seam.",
+      "next_experiment_id": null,
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING-IMPLEMENTATION"
+      ],
+      "question": "Can an ObjectiveItem's existing parent sidecar become a fail-closed neutral logical item-slot binding without changing old schemas or adding ancestry selection semantics?",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBNNITEMANCESTRY-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "RESOLVED_PARENT_SLOT_EXPOSURE",
+          "statement": "The continuation parent is present in the owner sidecar but absent from graph-visible input; a bounded parent-slot binding is required before ancestry-dependent composition can be evaluated.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING-AUDIT",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMANCESTRY-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "RESOLVED_REUSE_EXISTING_WORKING_SET_OWNER",
+          "statement": "No new memory or ancestry owner is needed: the existing working-set view already provides exact parent identity, retained item identity and lifecycle.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-CONTINUATION",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMANCESTRY-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NOT_TESTED_NEUTRAL_ANCESTRY_ONLY",
+          "statement": "A parent slot one-hot exposes structural correspondence only; it does not test residual relevance, Goal value, reward or completion.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMANCESTRY-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_COMPONENT_ONLY",
+          "statement": "The route changes neither emission order nor policy/world selection and does not add ancestry comparison, priority or semantic stop.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNITEMANCESTRY-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "RESOLVED_FAIL_CLOSED_PARENT_MATCH",
+          "statement": "Only a unique exact parent identity in the current retained logical view may set a slot; parentless, stale, dead, remapped, evicted, row-drifted or ambiguous parents must remain all-zero rather than being guessed.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING-AUDIT",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
+        }
+      ],
+      "note": "v0.251 source-first review confirms that parent ancestry remained sidecar-only after target-slot exposure; the default-off ancestry schema appends only a logical retained-item parent slot one-hot. Focused progression/schema/builder regression, compileall, governance and shared-runtime core FULL (269 files, 58/58 batches, complete=true, passed=true, source_tree_sha256=0d185938c42e075dc067146a8f7b4f17508a0ae0efb0f458b325648631cfa685) pass. Natural X/Y, OA0 live rerun and lightweight report remain HOLD; this mechanism does not constitute Goal, comparison, solver, value or a dedicated operator."
     }
   ],
   "mechanism_admission_rule": {

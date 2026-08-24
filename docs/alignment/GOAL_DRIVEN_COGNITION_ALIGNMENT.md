@@ -283,3 +283,11 @@ graph-visible 输入中，A/B 置换仍无法被主体区分。新增 default-of
 target identity 变成语义值；当前 view 中失效/歧义目标全零，旧 schema 与窄 fallback
 保持等价。focused、治理检查与 shared-runtime core FULL 已通过（269 files、58/58
 batches），但该结果仍不得恢复自然 X/Y 或 OA0 报告。
+
+v0.251 进一步发现，Goal-like ObjectiveItem 即使已有 target-slot binding，若 parent
+ancestry 不进入 graph input，不同 continuation chain 仍无法区分。新增 default-off
+ancestry input 只追加 exact retained parent 的逻辑 emission-order item-slot one-hot；
+parentless/过期/驱逐/重映射/歧义全零。它不把 parent 变成 priority、completion、winner 或
+semantic stop，不改变低成本 cognition 下 request 的持续性，也不新增第二 memory、Goal
+owner 或 ASK/CONTEST/TRANSFER/REPRODUCE operator。该切片只治理中性 ancestry 可识别性，
+自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD。

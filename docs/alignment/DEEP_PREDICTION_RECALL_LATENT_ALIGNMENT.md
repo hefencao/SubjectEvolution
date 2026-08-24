@@ -326,3 +326,11 @@ target entity 的 slot 以 one-hot 送入既有 item segment；不新增 memory/
 priority、comparison 或 deep-recall operator，失效地址保持全零。
 focused、治理检查与 shared-runtime core FULL 已通过；该结果只关闭中性输入可识别性接缝，
 不提升 Goal、solver 或自然 `X/Y→A→B` 资格。
+
+v0.251 继续 source-first 检查同一 bounded item carrier：target slot 可见后，parent
+ancestry 仍只留在 sidecar，使同一 neutral residual 在不同 chain 上对 graph 不可识别。
+新增 default-off ancestry input 只在 target segment 后暴露 exact retained parent 的
+logical item-slot one-hot；它不是第二 memory、read-head、visited set、priority 或
+candidate comparison。parent 无法唯一匹配时全零，旧 schema/legacy/fallback 保持等价；
+该组件仅关闭 ancestry exposure，不能外推 Goal relevance、multi-step solving 或 trajectory
+compression，报告继续 HOLD。

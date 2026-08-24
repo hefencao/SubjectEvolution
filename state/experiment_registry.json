@@ -4118,6 +4118,48 @@
       "result_summary": "Focused invalid-target, legacy/composite/checkpoint/clone regression, compileall and governance validation pass; shared-runtime core bounded FULL completes 58/58 batches across 269 core files with complete=true and passed=true (source_tree_sha256=40cbe71fe40b1c554e523916ef8f66f7f336900c569e28db336f919f0fec5f36). The default-off route is supported only as neutral target-slot exposure; natural X/Y, OA0 live rerun and lightweight report stay HOLD.",
       "development_seeds": [],
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING",
+      "status": "COMPLETE_COMPONENT_SUPPORTED",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "source_doc": "docs/迭代/v0.251_实体ObjectiveItem父项槽绑定治理.md",
+      "purpose": "Govern one default-off neutral ObjectiveItem parent-ancestry input route so the existing subject graph can distinguish which retained logical item an ObjectiveItem continues from without adding Goal, value, comparison or an ancestry-specific operator.",
+      "stop_conditions": [
+        "Stop if parent identity, Goal, correct target/query/Action, value/reward, priority, winner or experiment answers enter graph-visible floats.",
+        "Stop if a second owner, memory, selector, comparator, semantic stop or ASK/CONTEST/TRANSFER/REPRODUCE-specific operator is introduced.",
+        "Stop if parent identity is guessed from dense rows, physical slots, newest order, residual magnitude or observer output, or if parentless/stale/dead/remapped/evicted/ambiguous parents do not fail closed.",
+        "Stop if old ObjectiveItem/feedback/target/composite schemas, checkpoint/clone payloads, policy/world settlement, capacity, retention or emission order change, or if natural X/Y/OA0/report work resumes before validation completes."
+      ],
+      "support_conditions": [
+        "The new schema appends one logical emission-order retained-item parent-slot one-hot per ObjectiveItem after the existing target-slot segment and leaves stable identities, Action, arguments, ordinal and provenance structural.",
+        "Only a unique exact parent identity match binds a slot; parentless, stale, dead, remapped, evicted, row-drifted and ambiguous parents remain all-zero fail-closed features.",
+        "Existing ObjectiveItem working-set owner, emission order, retention/eviction, lifecycle, checkpoint/clone, public builder and legacy routes remain unchanged."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNITEMANCESTRY-A-EXPOSURE",
+        "HYP-SUBNNITEMANCESTRY-B-OWNER",
+        "HYP-SUBNNITEMANCESTRY-C-VALUE",
+        "HYP-SUBNNITEMANCESTRY-D-SELECTION",
+        "HYP-SUBNNITEMANCESTRY-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "default-off shared-runtime ObjectiveItem ancestry input exposure reusing SubjectVMEntityRelationWorkingSetOwner; no natural experiment",
+      "mechanism_admission": {
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING-AUDIT"
+        ],
+        "existing_mechanisms_inadequate_reason": "The ObjectiveItem owner already stores exact parent identities and the target-slot route already exposes neutral target correspondence, but the old item neural segment has no parent-to-retained-item binding. Different continuation ancestry therefore produces identical graph input; a second memory, selector or semantic Goal owner would not explain this input seam."
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING-AUDIT",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING-IMPLEMENTATION"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "Focused ObjectiveItem progression/ancestry/schema/builder regression passes (39 tests); compileall and governance validation pass; shared-runtime core bounded FULL completes 58/58 batches across 269 core files with complete=true and passed=true (source_tree_sha256=0d185938c42e075dc067146a8f7b4f17508a0ae0efb0f458b325648631cfa685). The default-off route is supported only as neutral ancestry exposure; natural X/Y, OA0 live rerun and lightweight report stay HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": []
     }
   ]
 }

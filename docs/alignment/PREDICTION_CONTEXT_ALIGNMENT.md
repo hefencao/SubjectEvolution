@@ -294,3 +294,11 @@ segment 之间缺少 graph-visible binding：同一 row 的 entity A/B 置换可
 identifiability，不提供 prediction comparison、Goal relevance、selector 或 operator。
 focused、治理检查与 shared-runtime core FULL 已通过；自然 X/Y、OA0 live rerun 与轻量
 报告仍 HOLD。
+
+v0.251 沿同一 prediction-context seam 发现，ObjectiveItem parent identity 虽由 owner
+保存，却没有进入 graph-visible input；因此不同 cognition ancestry 的相同 neutral item
+facts 与 target slot 不能被区分。新增 ancestry schema 只追加当前 retained logical
+emission-order item slot 的 parent one-hot，并对 parentless/stale/dead/remapped/evicted/
+ambiguous identity fail-closed。它不新增 recall memory、read-head、Goal、priority、
+comparison、selector 或 operator，也不把 parent 命中解释为 prediction evidence 或正确
+步骤；旧 schema 与自然 X/Y/OA0 HOLD 边界保持不变。

@@ -215,3 +215,9 @@ residual 与当前 entity slot 在输入上可区分，不能按 slot、target�
 仍须等待真实 cognition identity、objective/world evidence 与时间 provenance。
 该 default-off 输入组件的 focused、治理检查与 shared-runtime core FULL 已通过；它不改变
 process-credit owner，也不把 target-slot one-hot 解释为 teacher、reward 或 completion。
+
+v0.251 的 parent-slot one-hot 同样不是过程信用地址：它只让 graph 区分一个 ObjectiveItem
+是否沿某个 retained item ancestry 进入当前 item，不能按 parent slot、item ordinal、
+target 或 residual 符号奖励步骤。parent 不唯一或已失效时全零并保持 fail-closed；process
+assessment 仍须绑定真实 cognition identity、objective/world evidence 与时间/路径
+provenance。该组件不改变 teacher owner，不恢复自然 X/Y、OA0 live rerun 或轻量报告。

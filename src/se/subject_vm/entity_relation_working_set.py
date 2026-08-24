@@ -133,8 +133,25 @@ class SubjectVMEntityRelationWorkingSetView:
     def relation_capacity(self) -> int:
         return int(np.asarray(self.relation_event_ids).shape[1])
 
-    def normalized(self) -> "SubjectVMEntityRelationWorkingSetView":
-        cached = getattr(self, "_normalized_cache", None)
+    def normalized(
+        self, *, allow_parent_address_fail_closed: bool = False
+    ) -> "SubjectVMEntityRelationWorkingSetView":
+        """Return a validated immutable view.
+
+        The ordinary path keeps the owner-side structural invariant that every
+        retained parent identity is live in the same row. Neural parent-slot
+        exposure uses the opt-in fail-closed path so a malformed/stale or
+        ambiguous sidecar resolves to an all-zero parent segment instead of
+        becoming an exception-driven signal. It does not weaken owner mutation
+        or ``validate_owners()`` contracts.
+        """
+
+        cache_name = (
+            "_normalized_parent_address_fail_closed_cache"
+            if allow_parent_address_fail_closed
+            else "_normalized_cache"
+        )
+        cached = getattr(self, cache_name, None)
         if cached is not None:
             return cached
         rows = np.asarray(self.rows, dtype=np.int32)
@@ -307,7 +324,10 @@ class SubjectVMEntityRelationWorkingSetView:
         item_present = item_identity != 0
         if np.any(item_valid != item_present):
             raise ValueError("working-set objective-item validity does not match identity")
-        if np.any(item_parent[item_present] == item_identity[item_present]):
+        if (
+            not allow_parent_address_fail_closed
+            and np.any(item_parent[item_present] == item_identity[item_present])
+        ):
             raise ValueError("working-set objective-item cannot parent itself")
         if np.any((item_targets != 0) != (item_target_subjects != 0)):
             raise ValueError("working-set objective-item target identities must appear together")
@@ -350,19 +370,25 @@ class SubjectVMEntityRelationWorkingSetView:
         for batch_index in range(count):
             active_items = np.flatnonzero(item_present[batch_index])
             if active_items.size:
-                if np.unique(item_identity[batch_index, active_items]).size != active_items.size:
+                if (
+                    not allow_parent_address_fail_closed
+                    and np.unique(item_identity[batch_index, active_items]).size
+                    != active_items.size
+                ):
                     raise ValueError("working-set objective-item identities must be unique")
                 if np.unique(item_sequences[batch_index, active_items]).size != active_items.size:
                     raise ValueError("working-set objective-item emission sequences must be unique")
-                active_ids = {
-                    int(value) for value in item_identity[batch_index, active_items].tolist()
-                }
-                for item_slot in active_items.tolist():
-                    parent_id = int(item_parent[batch_index, item_slot])
-                    if parent_id != 0 and parent_id not in active_ids:
-                        raise ValueError(
-                            "working-set objective-item parent must be retained in the same row"
-                        )
+                if not allow_parent_address_fail_closed:
+                    active_ids = {
+                        int(value)
+                        for value in item_identity[batch_index, active_items].tolist()
+                    }
+                    for item_slot in active_items.tolist():
+                        parent_id = int(item_parent[batch_index, item_slot])
+                        if parent_id != 0 and parent_id not in active_ids:
+                            raise ValueError(
+                                "working-set objective-item parent must be retained in the same row"
+                            )
         if np.any(~np.isfinite(energy)) or np.any(energy < 0.0):
             raise ValueError("working-set objective fact values must be finite and non-negative")
         if np.any(energy[~fact_present] != 0.0):
@@ -457,7 +483,7 @@ class SubjectVMEntityRelationWorkingSetView:
             objective_item_feedback_success=item_feedback_success.copy(),
             retention_ticks=retention,
         )
-        object.__setattr__(result, "_normalized_cache", result)
+        object.__setattr__(result, cache_name, result)
         return result
 
     def neural_input_values(
@@ -574,6 +600,7 @@ class SubjectVMEntityRelationWorkingSetView:
         *,
         include_world_feedback: bool = False,
         include_target_addresses: bool = False,
+        include_parent_addresses: bool = False,
     ) -> np.ndarray:
         """Return bounded neutral ObjectiveItem features in emission order.
 
@@ -583,31 +610,44 @@ class SubjectVMEntityRelationWorkingSetView:
         world-feedback extension adds only exact feedback presence, success and
         age; it does not expose event identity, failure labels or a score.  The
         optional target-address extension adds one-hot working-set entity-slot
-        bindings per item.  It exposes only a structural slot position, never a
-        stable identity or semantic role; unbound/invalid targets remain zero.
+        bindings per item.  The optional parent-address extension adds one-hot
+        bindings to another retained ObjectiveItem slot.  Both expose only a
+        structural slot position, never a stable identity or semantic role;
+        unbound/invalid addresses remain zero.
         Empty capacity is represented by exact zero padding; no item is
         selected or compared.
         """
 
-        cache_name = (
-            "_neural_objective_item_target_feedback_cache"
-            if include_world_feedback and include_target_addresses
-            else "_neural_objective_item_target_cache"
-            if include_target_addresses
-            else "_neural_objective_item_feedback_cache"
-            if include_world_feedback
-            else "_neural_objective_item_cache"
-        )
+        if include_world_feedback and include_target_addresses and include_parent_addresses:
+            cache_name = "_neural_objective_item_target_parent_feedback_cache"
+        elif include_world_feedback and include_target_addresses:
+            cache_name = "_neural_objective_item_target_feedback_cache"
+        elif include_world_feedback and include_parent_addresses:
+            cache_name = "_neural_objective_item_parent_feedback_cache"
+        elif include_target_addresses and include_parent_addresses:
+            cache_name = "_neural_objective_item_target_parent_cache"
+        elif include_target_addresses:
+            cache_name = "_neural_objective_item_target_cache"
+        elif include_parent_addresses:
+            cache_name = "_neural_objective_item_parent_cache"
+        elif include_world_feedback:
+            cache_name = "_neural_objective_item_feedback_cache"
+        else:
+            cache_name = "_neural_objective_item_cache"
         cached = getattr(self, cache_name, None)
         if cached is not None:
             return cached
-        view = self.normalized()
+        view = self.normalized(
+            allow_parent_address_fail_closed=include_parent_addresses
+        )
         capacity = int(view.objective_item_identity.shape[1])
         feature_width = int(SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH) + (
             int(SUBJECT_VM_OBJECTIVE_ITEM_FEEDBACK_FEATURE_WIDTH)
             if include_world_feedback
             else 0
-        ) + (int(view.entity_capacity) if include_target_addresses else 0)
+        ) + (int(view.entity_capacity) if include_target_addresses else 0) + (
+            int(capacity) if include_parent_addresses else 0
+        )
         features = np.zeros(
             (view.row_count, capacity, feature_width),
             dtype=np.float32,
@@ -696,6 +736,40 @@ class SubjectVMEntityRelationWorkingSetView:
                             item_index,
                             target_start + int(matches[0]),
                         ] = 1.0
+            if include_parent_addresses:
+                parent_start = int(SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH) + (
+                    int(SUBJECT_VM_OBJECTIVE_ITEM_FEEDBACK_FEATURE_WIDTH)
+                    if include_world_feedback
+                    else 0
+                ) + (int(view.entity_capacity) if include_target_addresses else 0)
+                parent_ids = view.objective_item_parent_identity[batch_index, slots]
+                item_ids = view.objective_item_identity[batch_index, slots]
+                for item_index, parent_id in enumerate(parent_ids.tolist()):
+                    if int(parent_id) == 0:
+                        continue
+                    if np.uint64(parent_id) == item_ids[item_index]:
+                        continue
+                    matches = np.flatnonzero(item_ids == np.uint64(parent_id))
+                    if matches.size != 1:
+                        continue
+                    # A stable item identity is owner-global.  Requiring the
+                    # exact match to be unique across the complete view also
+                    # prevents a malformed cross-row carry from rebinding to
+                    # a coincident local slot.
+                    global_matches = np.argwhere(
+                        view.objective_item_identity == np.uint64(parent_id)
+                    )
+                    logical_slot = int(matches[0])
+                    physical_slot = int(slots[logical_slot])
+                    if global_matches.shape != (1, 2) or tuple(
+                        global_matches[0].tolist()
+                    ) != (batch_index, physical_slot):
+                        continue
+                    features[
+                        batch_index,
+                        item_index,
+                        parent_start + logical_slot,
+                    ] = 1.0
         result = features.reshape(view.row_count, -1)
         if np.any(~np.isfinite(result)):
             raise ValueError("working-set objective-item neural features must be finite")

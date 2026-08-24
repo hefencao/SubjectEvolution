@@ -345,6 +345,11 @@ VM 自身不得把 assessment、source-count、result label 或 observer utility
   addressed input 只追加当前 entity slot 的 one-hot 结构位置；stable identity、subject、
   Action、parent、ordinal 与 provenance 仍是 sidecar，失效/歧义目标全零，不提供目标
   选择或语义 Goal；
+- ObjectiveItem parent ancestry 与 neutral item facts 的 slot binding：v0.251 的
+  default-off ancestry input 在 target segment 后追加 logical emission-order item-slot
+  one-hot；只有 retained parent identity 唯一匹配时置位，parentless/stale/dead/remapped/
+  evicted/ambiguous 全零。stable item identity、Action、arguments、ordinal 与 provenance
+  仍是 sidecar，不提供 ancestry priority、comparison、Goal 或 generic operator；
 - current-fact/Goal/candidate comparison 语义的 automatic selected-recall/multi-evidence working-set 求解，以及 ordinary Action generic target consumer；v0.225/v0.227/v0.230 仅提供显式 identity/provenance 的 bounded 逐事件接线；
 - addressed recall 的跨 tick 生命周期目前只有 default-off 的结构校验：consumer 会复核 carried entity/subject 与 relation-event 地址仍存在于 immutable working-set view；这不提供 Goal/candidate 求解或 relation inference owner；
 - `Action + target + bounded arguments` 的 pre-mask candidate prediction；

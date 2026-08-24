@@ -10,6 +10,7 @@ from se.subject_vm import (
     SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA,
     SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_FEEDBACK_INPUT_PORT_SCHEMA,
     SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_ADDRESS_INPUT_PORT_SCHEMA,
+    SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_ANCESTRY_INPUT_PORT_SCHEMA,
     SUBJECT_VM_OBJECTIVE_ITEM_ARGUMENT_WIDTH,
     SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH,
     SUBJECT_VM_OBJECTIVE_ITEM_FEEDBACK_FEATURE_WIDTH,
@@ -75,6 +76,7 @@ def _emit(
     parent_id: int = 0,
     action_id: int = 6,
     tick: int = 1,
+    rows: np.ndarray = ROWS,
 ) -> None:
     coordinates = np.full(
         (1, SUBJECT_VM_OBJECTIVE_ITEM_ARGUMENT_WIDTH), -1, dtype=np.int16
@@ -83,7 +85,7 @@ def _emit(
     coordinates[0, 0] = 0
     values[0, 0] = 0.5
     owner.record_objective_items(
-        rows=ROWS,
+        rows=rows,
         item_ids=np.asarray([item_id], dtype=np.uint64),
         parent_item_ids=np.asarray([parent_id], dtype=np.uint64),
         item_kinds=np.asarray([0], dtype=np.int16),
@@ -322,6 +324,173 @@ def test_objective_item_target_address_invalid_identity_is_fail_closed() -> None
         include_target_addresses=True
     ).reshape(1, 2, -1)
     np.testing.assert_allclose(ambiguous[0, 0, 4:], 0.0)
+
+
+def test_objective_item_ancestry_schema_exposes_neutral_parent_slot_binding() -> None:
+    base = _r2_config()
+    activation = replace(
+        base.activation,
+        input_port_schema=SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_ANCESTRY_INPUT_PORT_SCHEMA,
+        objective_item_capacity=3,
+        objective_item_reference_token_ports=(4, 5, 6),
+    )
+    cfg = replace(base, activation=activation)
+    validate_subject_vm_config(cfg)
+    assert subject_vm_input_port_width(activation) == 42 + 3 * (4 + 3 + 3)
+    names = subject_vm_input_port_names(activation)
+    assert "objective-item-0-target-reference-slot-1" in names
+    assert "objective-item-1-parent-reference-item-0" in names
+    assert names[-1] == "objective-item-2-parent-reference-item-2"
+
+    owner = _owner(capacity=3)
+    for entity_id, subject_id in ((201, 1201), (301, 1301)):
+        owner.record_candidate_references(
+            rows=ROWS,
+            target_entity_ids=np.asarray([entity_id], dtype=np.uint64),
+            target_subject_ids=np.asarray([subject_id], dtype=np.uint64),
+            present=np.asarray([True], dtype=bool),
+            alive=ALIVE,
+            world_entity_ids=ENTITY_IDS,
+            world_subject_ids=SUBJECT_IDS,
+            tick=1,
+        )
+    _emit(owner, target=201, target_subject=1201, ordinal=1)
+    parent_id = int(owner.view(ROWS, tick=1).objective_item_identity[0, 0])
+    _emit(
+        owner,
+        target=301,
+        target_subject=1301,
+        parent_id=parent_id,
+        ordinal=2,
+    )
+    view = owner.view(ROWS, tick=1).normalized()
+    values = view.neural_objective_item_values(
+        include_target_addresses=True,
+        include_parent_addresses=True,
+    ).reshape(1, 3, -1)
+
+    # Feature order is facts + target entity slots + parent item slots.  The
+    # parent binding follows logical emission order, not a reused physical slot.
+    np.testing.assert_allclose(values[0, 0, 4:7], [0.0, 1.0, 0.0])
+    np.testing.assert_allclose(values[0, 0, 7:], 0.0)
+    np.testing.assert_allclose(values[0, 1, 4:7], [0.0, 0.0, 1.0])
+    np.testing.assert_allclose(values[0, 1, 7:], [1.0, 0.0, 0.0])
+    np.testing.assert_allclose(values[0, 2], 0.0)
+
+    # A parentless item remains structurally empty in the parent segment; no
+    # item is selected merely because it is newest or has a larger residual.
+    _emit(owner, target=201, target_subject=1201, ordinal=3)
+    refreshed = owner.view(ROWS, tick=1).normalized().neural_objective_item_values(
+        include_target_addresses=True,
+        include_parent_addresses=True,
+    ).reshape(1, 3, -1)
+    np.testing.assert_allclose(refreshed[0, 2, 7:], 0.0)
+
+    # A malformed/stale parent sidecar is tolerated only by the neural
+    # fail-closed path: strict view normalization still rejects it, while the
+    # corresponding parent segment remains all zero rather than guessing.
+    refreshed_view = owner.view(ROWS, tick=1).normalized()
+    stale_parent = refreshed_view.objective_item_parent_identity.copy()
+    stale_parent[0, 1] = np.uint64(999999)
+    stale_view = replace(
+        refreshed_view,
+        objective_item_parent_identity=stale_parent,
+    )
+    with pytest.raises(ValueError, match="parent must be retained"):
+        stale_view.normalized()
+    stale_values = stale_view.neural_objective_item_values(
+        include_target_addresses=True,
+        include_parent_addresses=True,
+    ).reshape(1, 3, -1)
+    np.testing.assert_allclose(stale_values[0, 1, 7:], 0.0)
+
+    self_parent = refreshed_view.objective_item_parent_identity.copy()
+    self_parent[0, 0] = refreshed_view.objective_item_identity[0, 0]
+    self_parent_view = replace(
+        refreshed_view,
+        objective_item_parent_identity=self_parent,
+    )
+    self_parent_values = self_parent_view.neural_objective_item_values(
+        include_target_addresses=True,
+        include_parent_addresses=True,
+    ).reshape(1, 3, -1)
+    np.testing.assert_allclose(self_parent_values[0, 0, 7:], 0.0)
+
+    # Duplicate retained identities make an exact parent address ambiguous;
+    # the neural adapter must preserve the ambiguity as an all-zero segment.
+    ambiguous_ids = refreshed_view.objective_item_identity.copy()
+    ambiguous_ids[0, 0] = ambiguous_ids[0, 1]
+    ambiguous_parents = refreshed_view.objective_item_parent_identity.copy()
+    ambiguous_parents[0, 2] = ambiguous_ids[0, 1]
+    ambiguous_view = replace(
+        refreshed_view,
+        objective_item_identity=ambiguous_ids,
+        objective_item_parent_identity=ambiguous_parents,
+    )
+    ambiguous_values = ambiguous_view.neural_objective_item_values(
+        include_target_addresses=True,
+        include_parent_addresses=True,
+    ).reshape(1, 3, -1)
+    np.testing.assert_allclose(ambiguous_values[0, 2, 7:], 0.0)
+
+    # A parent identity carried from another row must not bind to a coincident
+    # local slot, even when malformed data duplicates the owner-global ID.
+    second_rows = np.asarray([1], dtype=np.int32)
+    owner.initialize_rows(second_rows, ENTITY_IDS[2:3], SUBJECT_IDS[2:3])
+    owner.refresh_observations(
+        rows=second_rows,
+        owner_entity_ids=ENTITY_IDS[2:3],
+        owner_subject_ids=SUBJECT_IDS[2:3],
+        owner_energy_ratio=np.asarray([0.2], dtype=np.float32),
+        observed_entity_ids=np.zeros((1, 1), dtype=np.uint64),
+        observed_energy_ratio=np.zeros((1, 1), dtype=np.float32),
+        observed_mask=np.zeros((1, 1), dtype=bool),
+        alive=ALIVE,
+        world_entity_ids=ENTITY_IDS,
+        world_subject_ids=SUBJECT_IDS,
+        tick=1,
+    )
+    _emit(owner, ordinal=9, rows=second_rows)
+    multi_view = owner.view(np.asarray([0, 1], dtype=np.int32), tick=1).normalized()
+    cross_row_id = int(multi_view.objective_item_identity[1, 0])
+    cross_row_ids = multi_view.objective_item_identity.copy()
+    cross_row_ids[0, 0] = np.uint64(cross_row_id)
+    cross_row_parents = multi_view.objective_item_parent_identity.copy()
+    cross_row_parents[0, 1] = np.uint64(cross_row_id)
+    cross_row_view = replace(
+        multi_view,
+        objective_item_identity=cross_row_ids,
+        objective_item_parent_identity=cross_row_parents,
+    )
+    cross_row_values = cross_row_view.neural_objective_item_values(
+        include_target_addresses=True,
+        include_parent_addresses=True,
+    ).reshape(2, 3, -1)
+    np.testing.assert_allclose(cross_row_values[0, 1, 7:], 0.0)
+
+    # The public builder must preserve the same segment order and parent
+    # binding; this guards the runtime adapter seam rather than only the view
+    # helper.
+    built = build_objective_input_ports(
+        energy=np.asarray([1.0], dtype=np.float32),
+        max_energy=10.0,
+        integrity=np.ones(1, dtype=np.float32),
+        fertility=np.ones(1, dtype=np.float32),
+        local_resources=np.zeros((1, 4), dtype=np.float32),
+        resource_capacity=np.ones(4, dtype=np.float32),
+        signals=np.zeros((1, 3), dtype=np.float32),
+        uncertainty=np.zeros((1, 3), dtype=np.float32),
+        retained_policy_state=np.zeros((1, 4), dtype=np.float32),
+        activation_config=activation,
+        entity_relation_working_set=owner.view(ROWS, tick=1).normalized(),
+    )
+    assert built.shape == (1, subject_vm_input_port_width(activation))
+    objective_start = 42
+    item_width = 4 + 3 + 3
+    np.testing.assert_allclose(
+        built[0, objective_start + item_width + 7 : objective_start + item_width + 10],
+        [1.0, 0.0, 0.0],
+    )
 
 
 def test_objective_item_eviction_is_oldest_emission_order_and_parent_is_fail_closed() -> None:

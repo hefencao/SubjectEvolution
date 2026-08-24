@@ -3445,6 +3445,41 @@
       ],
       "result": "Focused ObjectiveItem progression/schema regression, invalid-target fail-closed cases, legacy/composite/checkpoint/clone equivalence, compileall and governance check pass. Shared-runtime core FULL completes 58/58 batches across 269 core files with source_tree_sha256=40cbe71fe40b1c554e523916ef8f66f7f336900c569e28db336f919f0fec5f36. No natural X/Y, OA0 live rerun or lightweight report was resumed; legacy schemas remain unchanged.",
       "claim_boundary": "Default-off neutral input exposure component only; no Goal persistence/completion, residual relevance/value, candidate comparison/priority, relation inference, generic operator, natural X/Y solving, solver/planning/Q, trajectory compression, selection, generalization or topology claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING-AUDIT",
+      "experiment_id": null,
+      "class": "CONTRACT_AUDIT",
+      "status": "P0_GAP_CONFIRMED",
+      "summary": "v0.251 source-first review shows that ObjectiveItem parent identity and emission-order ancestry are retained only as structural sidecars. With the same neutral item facts and target slot, changing the retained parent leaves the old graph input identical, so continuation-chain exposure cannot be separated from graph computation.",
+      "artifacts": [
+        "src/se/subject_vm/entity_relation_working_set.py",
+        "src/se/subject_vm/ports.py",
+        "src/se/subject_vm/config.py",
+        "tests/test_subject_vm_objective_item_progression.py",
+        "docs/迭代/v0.251_实体ObjectiveItem父项槽绑定治理.md",
+        "docs/SCIENTIFIC_ISSUES.md"
+      ],
+      "result": "A/B/C/D/E review selects a reusable parent-slot exposure seam in the existing working-set owner; no natural experiment or report was resumed.",
+      "claim_boundary": "Architecture/input-identifiability gap only; no Goal, value, priority, selector, comparison, solver, natural X/Y, failure recovery or trajectory-compression claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING-IMPLEMENTATION",
+      "experiment_id": "SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING",
+      "class": "IMPLEMENTATION_TEST",
+      "status": "SUPPORTED_DEFAULT_OFF_FULL_VALIDATED",
+      "summary": "The default-off objective-item-ancestry schema appends a logical emission-order retained-item parent-slot one-hot after the existing target-slot segment. Focused progression, ancestry schema and public-builder seam tests pass; invalid parent handling remains all-zero and old schemas remain unchanged. Shared-runtime bounded FULL completes 58/58 batches across 269 core files.",
+      "artifacts": [
+        "src/se/subject_vm/config.py",
+        "src/se/subject_vm/ports.py",
+        "src/se/subject_vm/entity_relation_working_set.py",
+        "src/se/subject_vm/__init__.py",
+        "tests/test_subject_vm_objective_item_progression.py",
+        "docs/迭代/v0.251_实体ObjectiveItem父项槽绑定治理.md",
+        ".validation/FULL_TEST_REPORT.json"
+      ],
+      "result": "Focused ObjectiveItem progression/schema/builder regression passes (39 tests across the parent-binding, composite, working-set, neutral-persistence and version-consistency slices); compileall and governance validation pass; shared-runtime core bounded FULL completes 58/58 batches across 269 core files with complete=true and passed=true, source_tree_sha256=0d185938c42e075dc067146a8f7b4f17508a0ae0efb0f458b325648631cfa685. No natural X/Y, OA0 live rerun or lightweight report was resumed.",
+      "claim_boundary": "Default-off neutral ancestry input exposure component only; no Goal persistence/completion, residual relevance/value, candidate comparison/priority, relation inference, generic operator, natural X/Y solving, solver/planning/Q, trajectory compression, selection, generalization or topology claim."
     }
   ]
 }

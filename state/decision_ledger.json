@@ -2346,6 +2346,17 @@
       ],
       "source_doc": "docs/迭代/v0.250_实体ObjectiveItem目标槽绑定治理.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING",
+      "status": "P0_COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "decision": "v0.251 source-first 复查确认 ObjectiveItem parent identity 与 emission-order ancestry 只存在 structural sidecar 时，不同 continuation chain 的相同 item facts 与 target-slot 输入完全相同，主体无法区分是否沿哪个 retained item 继续。准入在既有 working-set owner 内新增 default-off ancestry input schema，在 target entity-slot one-hot 后追加 logical emission-order item-slot parent one-hot；仅在 parent identity 与当前 retained item identity 唯一匹配时置位，parentless/stale/dead/remapped/evicted/row-drift/ambiguous 全零。stable item identity、Action、arguments、ordinal、provenance、emission order 与生命周期保持 sidecar/旧 owner 语义；不得新增 Goal、priority、selector、comparison、second memory、semantic stop 或 ASK/CONTEST/TRANSFER/REPRODUCE operator。focused progression/ancestry/builder、legacy/composite/checkpoint/clone 回归、compileall、治理与 shared-runtime bounded FULL 完成后，问题只按中性 ancestry 输入可识别性组件关闭；自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING-AUDIT",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-PARENT-BINDING-IMPLEMENTATION"
+      ],
+      "source_doc": "docs/迭代/v0.251_实体ObjectiveItem父项槽绑定治理.md",
+      "next_experiment_ids": []
     }
   ]
 }
