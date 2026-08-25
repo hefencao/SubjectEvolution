@@ -2534,6 +2534,16 @@
       ],
       "source_doc": "docs/迭代/v0.269_自然lifetime_plasticity因果cut合同.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION",
+      "status": "P1_NATURAL_ORDINARY_PLASTICITY_CROSS_GENERATION_CONSEQUENCE_IDENTIFIED_SUBSET",
+      "decision": "接受 v0.270 paired natural ordinary-plasticity cross-generation audit 作为 study-local bounded evidence：8 个同源 source（91301..91308）各运行 intact 与 feedback_plasticity_cut 256 ticks；cross-generation opportunity、cut-zero-write、parent-child identity、structural inheritance 与 newborn learned-delta reset 均通过，intact ordinary update 为 7/8，5/8 source 同时出现 intact ordinary update 与 lineage-level birth/death outcome difference。该结果只支持部分自然 source 上已有 ordinary plasticity 的跨代 consequence signal，不证明 acquired learned-delta heredity、general lifetime learning、fitness 或 lifecycle selection；催化筛选继续 HOLD。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION"
+      ],
+      "source_doc": "docs/迭代/v0.270_自然ordinary-plasticity跨代heredity-fitness前置审计合同.md",
+      "next_experiment_ids": []
     }
   ]
 }

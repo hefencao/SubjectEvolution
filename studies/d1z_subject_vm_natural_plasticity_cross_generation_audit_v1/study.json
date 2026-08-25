@@ -1,0 +1,59 @@
+{
+  "schema": "se-subject-vm-natural-plasticity-cross-generation-audit-study-v1",
+  "study_id": "SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-AUDIT",
+  "status": "DESIGN_FROZEN_PAIRED_NATURAL_CROSS_GENERATION_AUDIT",
+  "evidence_class": "DEVELOPMENT_NATURAL_CROSS_GENERATION_AUDIT",
+  "base_study_id": "SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT",
+  "purpose": "Audit whether existing ordinary feedback plasticity has a paired natural cross-generation birth/death consequence while verifying structural heredity and learned-delta reset.",
+  "panel": {
+    "seeds": [91301, 91302, 91303, 91304, 91305, 91306, 91307, 91308],
+    "ticks_per_source": 256,
+    "conditions": ["intact", "feedback_plasticity_cut"],
+    "execution": "CPU; paired same-seed runs; result root project-external"
+  },
+  "intervention": {
+    "intact": "existing ordinary SubjectVM feedback-plasticity writes",
+    "feedback_plasticity_cut": "study-local execute_activation wrapper sets enable_feedback_plasticity_writes=false",
+    "shared_feedback_ingress": true,
+    "shared_graph_initializer": true,
+    "shared_world_seed": true,
+    "e6_lifecycle_enabled": false
+  },
+  "heredity_contract": {
+    "inherit_structure_on_birth": true,
+    "structural_array_names_are_parent_copied": true,
+    "learned_node_edge_deltas_reset_at_birth": true,
+    "observer_fields_feed_back": false
+  },
+  "observed_surface": [
+    "runtime feedback-plasticity accounting",
+    "accepted birth/death plans",
+    "parent-child stable entity identity",
+    "lineage and generation outcome",
+    "structural inheritance hash",
+    "newborn learned-delta reset"
+  ],
+  "stop_conditions": [
+    "Stop if the cut changes graph initialization, world seed, feedback ingress, policy, settlement or lifecycle.",
+    "Stop if observer or lineage outcome accounting is fed back into the runtime.",
+    "Stop if parent-child structural inheritance or newborn learned-delta reset cannot be checked.",
+    "Stop if a paired outcome difference is renamed lifetime learning, fitness qualification, selection qualification or catalytic qualification.",
+    "Do not change seeds, ticks, graph randomization or interpretation after panel results."
+  ],
+  "support_conditions": [
+    "Each pair has identical initial graph hash.",
+    "Every cut tick has zero feedback-plasticity writes and zero applied L1 delta.",
+    "Each recorded accepted birth has exact parent/child lineage and generation joins.",
+    "Structural inheritance and newborn learned-delta reset are checked for every accepted birth.",
+    "At least one source has actual cross-generation opportunity; otherwise report exposure/turnover insufficiency.",
+    "No effect-size floor or result-dependent panel rescue is used."
+  ],
+  "new_mechanism": false,
+  "natural_lifetime_learning": false,
+  "inherited_acquired_content": false,
+  "lifecycle_selection_qualification": false,
+  "catalytic_qualification": false,
+  "observer_accounting_feed_back": false,
+  "candidate_selection_or_ranking": false,
+  "result_root_policy": "project-external"
+}

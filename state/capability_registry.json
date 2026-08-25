@@ -1169,6 +1169,20 @@
       ],
       "supports": "Across 8 same-seed natural pairs, initial graph identity and cut-zero-write accounting pass in all pairs. In 4/8 pairs, intact ordinary graph plasticity writes and a later candidate or stable-entity trajectory divergence occur together, identifying a bounded ordinary-plasticity causal contribution in a natural subset.",
       "does_not_support": "E6 causal learning, natural target+argument producer/co-exposure, E6 carrier consumption, emission learning, Goal/value/reward, candidate comparison/ranking/selection, ordinary-consequence cross-generation lifecycle selection, natural X/Y→A→B, solver/planning, generalization, topology or catalytic qualification. The panel does not add a runtime owner or feed observer accounting back."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION",
+      "status": "STUDY_SUPPORTED_NATURAL_ORDINARY_PLASTICITY_CROSS_GENERATION_CONSEQUENCE",
+      "owner": "Existing graph-owned ordinary feedback-plasticity and birth/heredity owners; study-local same-seed write-cut and lineage audit only",
+      "source_docs": [
+        "docs/results/SUBJECT_NN_NATURAL_PLASTICITY_CROSS_GENERATION_AUDIT.md",
+        "docs/迭代/v0.270_自然ordinary-plasticity跨代heredity-fitness前置审计合同.md"
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION"
+      ],
+      "supports": "Across 8 same-seed natural pairs, cross-generation opportunity, cut-zero-write accounting, parent-child identity, structural inheritance and newborn learned-delta reset pass. In 5/8 pairs, intact ordinary plasticity update and a lineage-level birth/death outcome difference occur together, identifying a bounded ordinary-plasticity cross-generation consequence in a natural subset.",
+      "does_not_support": "Acquired learned-delta heredity, general lifetime learning, fitness, selection advantage, de-novo evolutionary enrichment, E6 causal learning, natural producer/co-exposure, candidate comparison/ranking/selection, Goal/value/reward, natural X/Y→A→B, solver/planning, generalization, topology or catalytic qualification. Birth/death and lineage accounting remain observer-only and no new runtime owner is added."
     }
   ]
 }
