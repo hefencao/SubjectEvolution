@@ -646,7 +646,7 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
         runtime = self.subject_vm
         candidates = runtime.last_emitted_action_candidates
         if candidates is None:
-            return
+            return runtime.clear_staged_candidate_residuals()
         normalized = candidates.normalized()
         intent_rows = np.asarray(intents.carrier_index, dtype=np.int32)
         candidate_rows = np.asarray(normalized.rows, dtype=np.int32)

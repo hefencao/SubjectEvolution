@@ -257,6 +257,25 @@ def test_world_feedback_context_does_not_require_candidate_residual_ingress() ->
     assert runtime.last_staged_candidate_residuals is None
 
 
+def test_absent_candidate_emission_clears_stale_residual_state() -> None:
+    class _Runtime:
+        def __init__(self) -> None:
+            self.last_emitted_action_candidates = None
+            self._staged_candidate_residuals = object()
+            self.last_staged_candidate_residuals = object()
+
+        def clear_staged_candidate_residuals(self) -> None:
+            self._staged_candidate_residuals = None
+            self.last_staged_candidate_residuals = None
+
+    runtime = _Runtime()
+    Simulation._stage_subject_vm_world_candidate_residuals(
+        SimpleNamespace(subject_vm=runtime), None, None
+    )
+    assert runtime._staged_candidate_residuals is None
+    assert runtime.last_staged_candidate_residuals is None
+
+
 def test_disabled_parameterization_keeps_legacy_sidecars_absent() -> None:
     intents = build_intents(
         np.asarray([0], dtype=np.int32),
