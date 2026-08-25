@@ -3944,6 +3944,27 @@
       "result": "Target canonical SHA-256 is c1eeb6022a68fbeb9ef202e1eec92cce170a7596adf73a1c1d6124625cf857d9; base v0.267 target is 7e536ba8845ba170e057b893146383f716c85987e9f323cfbe116034bced609f. The focused contract test, target verification and controlled runner pass. Intact and ordinary-feedback-cut retain ordinary structural lifecycle with E6 staged/consumed=2/2; emission-support-cut also retains 2/2 while passed support is zero and support-mediated plasticity updates are zero; lifecycle-disabled is 0/0. This identifies only controlled structural support mediation, not E6 causal learning, natural lifetime learning, lifecycle selection or catalytic qualification.",
       "target_identity": "c1eeb6022a68fbeb9ef202e1eec92cce170a7596adf73a1c1d6124625cf857d9",
       "claim_boundary": "Study-local controlled structural support mediation only; no natural target+argument producer/co-exposure, E6 causal learning, natural lifetime learning, ordinary-consequence cross-generation lifecycle selection, candidate comparison/selection, value/reward, Goal, selector, solver, generalization, topology or catalytic qualification claim. Do not feed supplied target sidecar, support capture/cut accounting or observer accounting back into SubjectVM or world."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT",
+      "experiment_id": "SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT",
+      "class": "DEVELOPMENT_NATURAL_CAUSAL_CUT",
+      "status": "SUPPORTED_BOUNDED_NATURAL_ORDINARY_PLASTICITY_CAUSAL_CUT_SUBSET",
+      "summary": "The frozen paired natural panel and independent raw-only recomputation pass under the corrected target identity. Across seeds 91201..91208 × 128 ticks, all 8 pairs preserve initial graph identity and cut-zero-write accounting; intact ordinary plasticity updates occur in 5/8 sources, and 4/8 same-source pairs show both an intact update and later candidate or stable-entity trajectory divergence.",
+      "artifacts": [
+        "docs/results/SUBJECT_NN_NATURAL_LIFETIME_PLASTICITY_CAUSAL_CUT.md",
+        "docs/迭代/v0.269_自然lifetime_plasticity因果cut合同.md",
+        "studies/d1z_subject_vm_natural_lifetime_plasticity_causal_cut_v1/README.md",
+        "studies/d1z_subject_vm_natural_lifetime_plasticity_causal_cut_v1/contract.py",
+        "studies/d1z_subject_vm_natural_lifetime_plasticity_causal_cut_v1/run_panel.py",
+        "studies/d1z_subject_vm_natural_lifetime_plasticity_causal_cut_v1/study.json",
+        "studies/d1z_subject_vm_natural_lifetime_plasticity_causal_cut_v1/target.json",
+        "studies/d1z_subject_vm_natural_lifetime_plasticity_causal_cut_v1/test_contract.py",
+        "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py"
+      ],
+      "result": "Target canonical SHA-256 is a76438456fb333923a342e90cc33b99649acf9e27f22f602364c873ca72dd377 and the canonical panel report SHA-256 is 9536e214d253551157a824d89194df5ed3c450bc0bacffebd3a8eb14b7125284. Focused contract tests pass 4/4; target verification, paired panel and raw-only field-for-field recomputation pass. The cut disables only existing execute_activation feedback-plasticity writes, keeps ordinary feedback ingress and shared configuration, and never feeds observer accounting back. This identifies a bounded ordinary-plasticity causal contribution in a natural subset, not E6 causal learning or natural lifetime learning.",
+      "target_identity": "a76438456fb333923a342e90cc33b99649acf9e27f22f602364c873ca72dd377",
+      "claim_boundary": "Study-local paired natural ordinary-plasticity causal-cut evidence only; no E6 causal learning, natural target+argument producer/co-exposure, E6 carrier consumption, emission learning, Goal/value/reward, candidate comparison/ranking/selection, ordinary-consequence cross-generation lifecycle selection, natural X/Y→A→B, solver, planning, generalization, topology or catalytic qualification claim. Do not feed observer accounting or trajectory signatures back into SubjectVM, policy, world settlement, plasticity or lifecycle."
     }
   ]
 }

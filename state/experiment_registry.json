@@ -4864,6 +4864,76 @@
       "result_summary": "The focused test, frozen target verification and controlled runner pass. All four arms match twice; intact, ordinary-feedback-cut and emission-support-cut each stage/consume 2/2 E6 rows, while lifecycle-disabled remains 0/0. The support cut preserves pre-cut carrier identity and passes zero support to plasticity, with zero support-mediated node updates; the result is identified only as controlled structural support mediation. E6 causal learning, natural lifetime learning, lifecycle selection and catalytic qualification remain HOLD.",
       "development_seeds": [],
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT",
+      "status": "COMPLETE_BOUNDED_NATURAL_ORDINARY_PLASTICITY_CAUSAL_CUT",
+      "evidence_class": "DEVELOPMENT_NATURAL_CAUSAL_CUT",
+      "source_doc": "docs/迭代/v0.269_自然lifetime_plasticity因果cut合同.md",
+      "purpose": "Identify whether existing ordinary graph-owned feedback plasticity contributes causally to later natural trajectory under a same-seed write cut, without changing the shared runtime.",
+      "stop_conditions": [
+        "Stop if the cut changes graph initialization, world seed, feedback ingress payload, candidate fields, policy, world settlement or lifecycle.",
+        "Stop if observer fields are fed back into SubjectVM, policy, world arbitration, plasticity or lifecycle.",
+        "Stop if a trajectory divergence is reported without intact write and exact same-seed initial graph identity.",
+        "Stop if the result is interpreted as E6 causal learning, natural producer qualification, lifecycle selection or catalytic qualification."
+      ],
+      "support_conditions": [
+        "Each pair has identical initial graph hash.",
+        "Every cut tick has zero feedback-plasticity writes and zero applied L1 delta.",
+        "At least one intact source has natural ordinary updates.",
+        "At least one same-source pair has a later candidate or stable-entity trajectory divergence.",
+        "No effect-size floor or panel rescue is used."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBJECT-NNLIFE-A-EXPOSURE",
+        "HYP-SUBJECT-NNLIFE-B-OWNER",
+        "HYP-SUBJECT-NNLIFE-C-VALUE",
+        "HYP-SUBJECT-NNLIFE-D-SELECTION",
+        "HYP-SUBJECT-NNLIFE-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "study-local paired causal cut over the existing ordinary feedback-plasticity owner; no shared-runtime mechanism or semantic consumer",
+      "resource_policy": {
+        "parallel_workers_required": false
+      },
+      "protocol": {
+        "target_path": "studies/d1z_subject_vm_natural_lifetime_plasticity_causal_cut_v1/target.json",
+        "target_identity": "a76438456fb333923a342e90cc33b99649acf9e27f22f602364c873ca72dd377",
+        "conditions": [
+          "intact",
+          "feedback_plasticity_cut"
+        ],
+        "seeds": [
+          91201,
+          91202,
+          91203,
+          91204,
+          91205,
+          91206,
+          91207,
+          91208
+        ],
+        "ticks_per_source": 128,
+        "result_root_policy": "project-external",
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "The focused contract test, target verification, paired panel and raw-only recomputation pass. All 8 pairs preserve initial graph identity and cut zero-write accounting; intact ordinary plasticity updates occur in 5/8 sources, and 4/8 same-source pairs show both intact updates and later candidate or stable-entity trajectory divergence. This supports only a bounded ordinary-plasticity causal contribution in a natural subset; E6 causal learning, natural producer/co-exposure, cross-generation lifecycle selection and catalytic qualification remain HOLD.",
+      "development_seeds": [
+        91201,
+        91202,
+        91203,
+        91204,
+        91205,
+        91206,
+        91207,
+        91208
+      ],
+      "next_experiment_ids": []
     }
   ]
 }

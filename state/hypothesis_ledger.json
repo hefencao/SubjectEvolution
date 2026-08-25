@@ -3438,6 +3438,64 @@
         }
       ],
       "note": "v0.268 只关闭 supplied-context support-mask mediation 的结构性子问题：support cut 不删除 E6 carrier，仍保持 2/2 lifecycle consumption，但 support-mediated plasticity update 为零。该结果与 natural target+argument exposure、E6 causal/natural lifetime learning、跨代 selection 保持独立；催化筛选继续 HOLD。"
+    },
+    {
+      "issue_id": "ISSUE-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY",
+      "status": "RESOLVED_BOUNDED_NATURAL_ORDINARY_PLASTICITY_CAUSAL_CUT_SUBSET",
+      "question": "在不把 ordinary feedback update 直接命名为 E6 causal learning 的前提下，已有 graph-owned ordinary feedback plasticity 是否对自然 source 的后续 candidate/stable-entity trajectory 产生可由同源 write-cut 识别的因果贡献？",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBJECT-NNLIFE-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "SUPPORTED_NATURAL_FEEDBACK_EXPOSURE_IN_SUBSET",
+          "statement": "同源 paired panel 保留 ordinary feedback ingress 与 enabled 配置；5/8 intact source 出现 ordinary graph-plasticity update，说明该普通 feedback 路径在部分自然 source 上有实际 exposure。该观察不等于 E6 target+argument joint exposure。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBJECT-NNLIFE-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "SUPPORTED_EXISTING_GRAPH_PLASTICITY_OWNER",
+          "statement": "在既有 execute_activation 边界只关闭 feedback-plasticity writes 后，cut arm 在 8/8 source 保持 zero-write，而 intact arm 的更新可被记录；这支持已有 graph-owned ordinary plasticity owner 是当前普通 feedback 写入的责任点，不准入新的 shared-runtime owner，也不证明 E6 semantic owner。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBJECT-NNLIFE-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NOT_TESTED_VALUE_NEUTRAL_ORDINARY_PLASTICITY",
+          "statement": "本 panel 没有注入或测量 Goal、value、reward、usefulness、comparison 或 completion；ordinary plasticity 的 causal cut 不能证明内生价值系统。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBJECT-NNLIFE-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_NON_EVOLUTIONARY_LIFETIME_PANEL",
+          "statement": "该 panel 只有同源 lifetime paired arms，没有 birth/death、跨代 heredity/fitness 差异或 ordinary-consequence lifecycle selection；selection pressure 仍是独立未测试门。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBJECT-NNLIFE-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "SUPPORTED_PAIRED_SAME_SEED_CUT_IDENTIFIABILITY",
+          "statement": "8/8 pair 保持相同 initial graph identity，cut 每个 tick 的 node/edge write 与 applied L1 delta 为零；4/8 source 同时出现 intact update 与后续 candidate 或 stable-entity trajectory divergence。因此普通 plasticity 的部分 causal contribution 在该记录层可识别，但不能把 observer signature 当作主体语义或 E6 学习。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT"
+          ],
+          "next_experiment_ids": []
+        }
+      ],
+      "note": "v0.269 只在 4/8 natural same-source pairs 识别已有 ordinary plasticity 对记录层后续轨迹的 bounded causal contribution；没有 update 的 source 与只有 parameter update 无 paired divergence 的 source 均不被改写为 negative 或全局 learning 结论。natural E6 producer/co-exposure、E6 causal learning、跨代 lifecycle selection 与催化筛选保持独立，催化筛选继续 HOLD。"
     }
   ],
   "mechanism_proposals": [
@@ -4403,6 +4461,22 @@
       ],
       "question": "Does the frozen natural producer ever emit a row-local structurally complete evaluation context, or must the next step remain a separate natural/controlled E6 exposure contract?",
       "note": "v0.264 is recording-only. It does not admit a producer implementation, parameterized world-intent rewrite, E4 join relaxation, observer feedback, Goal/value, comparison, selector or catalytic screening. Any future owner proposal requires a new unexplained observation and separate mechanism-admission review."
+    },
+    {
+      "id": "MECH-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT",
+      "status": "STUDY_SUPPORTED_EXISTING_OWNER_CAUSAL_CUT",
+      "mechanism_kind": "route",
+      "statement": "Use a study-local paired write-cut wrapper at the existing execute_activation boundary to isolate existing graph-owned ordinary feedback-plasticity writes while preserving feedback ingress, shared configuration, graph initialization and world seed.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT"
+      ],
+      "existing_mechanisms_inadequate_reason": "Natural observer accounting had already shown ordinary feedback-plasticity updates, but correlation alone did not identify their contribution to later trajectory. The existing runtime owner and same-seed pair structure provide the relevant mechanism; a study-local write cut is required to distinguish ordinary plasticity contribution from unchanged downstream exposure, without adding a new runtime owner or semantic consumer.",
+      "next_experiment_id": null,
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT"
+      ],
+      "question": "Can the existing ordinary feedback-plasticity owner be causally isolated in natural same-source pairs without observer feedback, E6 lifecycle activation or a new shared-runtime mechanism?",
+      "note": "Study-local causal-cut instrumentation only. It does not admit E6 causal learning, natural target+argument producer/co-exposure, Goal/value/reward, candidate comparison/selection, cross-generation lifecycle selection or catalytic qualification; any future shared-runtime owner proposal requires a separate unexplained observation and mechanism-admission review."
     }
   ],
   "mechanism_admission_rule": {

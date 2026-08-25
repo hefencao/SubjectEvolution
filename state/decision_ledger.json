@@ -2524,6 +2524,16 @@
       ],
       "source_doc": "docs/迭代/v0.268_E6_support因果cut中介受控合同.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT",
+      "status": "P1_NATURAL_ORDINARY_PLASTICITY_CAUSAL_CUT_IDENTIFIED_SUBSET",
+      "decision": "接受 v0.269 paired natural ordinary-plasticity causal-cut 作为 study-local bounded evidence：8 个同源 source（91201..91208）各运行 intact 与 feedback_plasticity_cut 128 ticks；相同 initial graph identity 与 cut zero-write 均 8/8 通过，intact ordinary plasticity update 出现在 5/8 source，4/8 同一 source 同时出现 update 与后续 candidate/stable-entity trajectory divergence。cut 只在已有 execute_activation 边界关闭 feedback-plasticity writes，保留 feedback ingress 与 shared config，不新增 runtime owner、不启用 E6 lifecycle、不注入 target/argument/Goal/value/reward、不做 candidate selection、不回流 observer accounting。该结果只支持部分自然 source 上已有 ordinary plasticity 的 causal contribution，不证明 E6 causal learning、natural producer/co-exposure、跨代 lifecycle selection 或催化资格；催化筛选继续 HOLD。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT"
+      ],
+      "source_doc": "docs/迭代/v0.269_自然lifetime_plasticity因果cut合同.md",
+      "next_experiment_ids": []
     }
   ]
 }

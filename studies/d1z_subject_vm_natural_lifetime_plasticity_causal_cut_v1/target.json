@@ -1,0 +1,86 @@
+{
+  "schema": "se-subject-vm-natural-lifetime-plasticity-causal-cut-target-v1",
+  "study_id": "SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT",
+  "evidence_class": "DEVELOPMENT_NATURAL_CAUSAL_CUT",
+  "base_study_id": "SUBJECT-NN-WORLD-INTENT-NATURAL-OBSERVATION",
+  "panel": {
+    "seeds": [
+      91201,
+      91202,
+      91203,
+      91204,
+      91205,
+      91206,
+      91207,
+      91208
+    ],
+    "ticks_per_source": 128,
+    "paired_conditions": [
+      "intact",
+      "feedback_plasticity_cut"
+    ],
+    "execution": "CPU; same seed and source structure per pair; result root project-external"
+  },
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.269_自然lifetime_plasticity因果cut合同.md",
+      "sha256": "ec004b7c906f524496e9b154a5ccd99f63849b5a3bc0a5665984d739020b6301"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_lifetime_plasticity_causal_cut_v1/README.md",
+      "sha256": "c1bee838dd3397e0bd799b47ec679bfdad57449c24baeefedfdc778bc3baebed"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_lifetime_plasticity_causal_cut_v1/contract.py",
+      "sha256": "50aa31f2b61d99879452534e50c48898142db6a2ff47fe36fa66f067cf98f936"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_lifetime_plasticity_causal_cut_v1/run_panel.py",
+      "sha256": "b1a756e3590207da2e5444821ac0a18c4b3fc99e44706fdd139b5d633eebf451"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_lifetime_plasticity_causal_cut_v1/study.json",
+      "sha256": "27f6739487efc4825de5151be6bf5c62216e8e17c4928917d0afd92b3fd2ca1e"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_lifetime_plasticity_causal_cut_v1/test_contract.py",
+      "sha256": "b089f6c38764607716a5b78e5a4a8bcfb779b254ca278d648e7969a9f1df2449"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    }
+  ],
+  "intervention": {
+    "intact": "existing ordinary SubjectVM feedback-plasticity writes",
+    "feedback_plasticity_cut": "study-local execute_activation wrapper sets enable_feedback_plasticity_writes=false",
+    "shared_config_enabled_in_both_arms": true,
+    "graph_initializer_and_world_seed_unchanged": true,
+    "ordinary_feedback_ingress_unchanged": true
+  },
+  "observed_surface": {
+    "lifetime_write_surface": "runtime feedback_plasticity_accounting plus learned node bias and edge gate state",
+    "paired_trajectory_surface": "active stable entity IDs and candidate emission signatures recorded by the base observer",
+    "observer_only": true
+  },
+  "support_conditions": {
+    "same_initial_graph_hash_per_pair": true,
+    "cut_has_zero_feedback_plasticity_writes": true,
+    "intact_has_natural_ordinary_update": true,
+    "at_least_one_paired_trajectory_difference": true,
+    "no_effect_size_floor": true,
+    "no_panel_rescue_or_parameter_change": true
+  },
+  "configuration_contract": {
+    "new_shared_runtime_owner": false,
+    "observer_accounting_feed_back": false,
+    "candidate_selection_or_ranking": false,
+    "goal_value_reward_inference": false,
+    "e6_lifecycle_enabled": false,
+    "natural_e6_learning": false,
+    "lifecycle_selection_qualification": false,
+    "catalytic_qualification": false
+  },
+  "claim_boundary": "paired natural ordinary-plasticity causal-cut evidence only; no E6 causal learning, natural target+argument producer qualification, cross-generation lifecycle selection or catalytic qualification",
+  "canonical_sha256": "a76438456fb333923a342e90cc33b99649acf9e27f22f602364c873ca72dd377"
+}

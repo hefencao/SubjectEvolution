@@ -1,0 +1,49 @@
+{
+  "schema": "se-subject-vm-natural-lifetime-plasticity-causal-cut-study-v1",
+  "study_id": "SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT",
+  "status": "DESIGN_FROZEN_PAIRED_CAUSAL_CUT",
+  "evidence_class": "DEVELOPMENT_NATURAL_CAUSAL_CUT",
+  "base_study_id": "SUBJECT-NN-WORLD-INTENT-NATURAL-OBSERVATION",
+  "purpose": "Identify whether existing ordinary graph plasticity contributes causally to later natural trajectory under a same-seed write cut, without changing the shared runtime.",
+  "panel": {
+    "seeds": [91201, 91202, 91203, 91204, 91205, 91206, 91207, 91208],
+    "ticks_per_source": 128,
+    "conditions": ["intact", "feedback_plasticity_cut"],
+    "execution": "CPU; paired same-seed runs; result root project-external"
+  },
+  "intervention": {
+    "intact": "existing ordinary SubjectVM feedback-plasticity writes",
+    "feedback_plasticity_cut": "study-local execute_activation wrapper sets enable_feedback_plasticity_writes=false",
+    "shared_feedback_ingress": true,
+    "shared_feedback_plasticity_config": true,
+    "shared_graph_initializer": true,
+    "shared_world_seed": true
+  },
+  "observed_surface": [
+    "runtime feedback_plasticity_accounting",
+    "learned node bias and edge forward-gate state",
+    "stable active entity IDs",
+    "candidate emission signatures"
+  ],
+  "stop_conditions": [
+    "Stop if the cut changes graph initialization, world seed, feedback ingress payload, candidate fields, policy, world settlement or lifecycle directly.",
+    "Stop if observer fields are fed back into SubjectVM, policy, world arbitration, plasticity or lifecycle.",
+    "Stop if a trajectory divergence is reported without an intact write and exact same-seed initial graph identity.",
+    "Stop if a subset causal contribution is renamed E6 causal learning, natural target+argument producer qualification, cross-generation selection or catalytic qualification.",
+    "Do not change seeds, ticks, graph randomization or interpretation after reading panel results."
+  ],
+  "support_conditions": [
+    "Each pair has identical initial graph hash.",
+    "Every cut tick has zero feedback-plasticity writes and zero applied L1 delta.",
+    "At least one intact source has natural ordinary updates.",
+    "At least one paired source has a later candidate or stable-entity trajectory divergence.",
+    "No effect-size floor or panel average is used."
+  ],
+  "new_mechanism": false,
+  "natural_lifetime_learning": false,
+  "lifecycle_selection_qualification": false,
+  "catalytic_qualification": false,
+  "observer_accounting_feed_back": false,
+  "candidate_selection_or_ranking": false,
+  "result_root_policy": "project-external"
+}
