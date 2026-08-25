@@ -6,9 +6,9 @@
 
 本文档防止 attribution 资格被静默扩展成 prediction、generalization 或 topology 资格。它只保留长期解释边界；冻结结果和具体合同由 `docs/results/`、`docs/迭代/` 与 machine registries 负责。
 
-## 2. 当前 attribution 阶段的目标
+## 2. Attribution 能力边界
 
-当前 ATTR 阶段的目标不是把网络改成某个 benchmark 的最优形态，而是测清现有 Subject Graph、ThoughtEvent、graph-owned modulation、eligibility 与 plasticity 能形成的归因能力边界。
+归因研究的稳定目标不是把网络改成某个 benchmark 的最优形态，而是测清现有 Subject Graph、ThoughtEvent、graph-owned modulation、eligibility 与 plasticity 能形成的归因能力边界。
 
 因此：
 
@@ -34,22 +34,22 @@
 
 ## 4. 架构扩展边界
 
-显式 prediction layer 暂不进入 ATTR-01。原因不是 prediction 不重要，而是 prediction、泛化学习 + 拓扑结构会分别引入 representation owner、target reuse、transfer、拓扑复用与身份生命周期问题，不能为了修补 attribution fixture 而提前合并。
+显式 prediction layer 与 attribution 是不同的研究阶段。prediction、泛化学习和拓扑结构会分别引入 representation owner、target reuse、transfer、拓扑复用与身份生命周期问题，不能为了修补 attribution fixture 而提前合并。
 
 已有通用 substrate 可以被后续阶段复用，但复用不等于资格迁移：bounded recall、neutral context、objective settlement、process assessment、controlled carrier 和 ordinary feedback 都必须保持各自 owner、时序和 claim boundary。
 
 如果 attribution negative 重复出现，先按 A/B/C/D/E 竞争解释复查 exposure、owner、value、selection 和 identifiability，再决定是否存在无法由已有机制解释的新观察；不得直接增加 audit、seed、horizon、density 或 selector。
 
-## 5. 阶段推进顺序
+## 5. 阶段之间的资格边界
 
-长期顺序是：
+资格不得从 attribution 自动跨越到 prediction、generalization 或 topology：
 
 ```text
 attribution boundary
-  → P0 ownership / storage / provenance
-  → P1 fixed-topology neutral consequence prediction
-  → G0 context-generalized transfer
-  → T0 topology variation
+  → ownership / storage / provenance
+  → fixed-topology neutral consequence prediction
+  → context-generalized transfer
+  → topology variation
 ```
 
 每一阶段都需要自己的 ordinary task/world consequence、主体路径变化、identity/permutation/cut controls 与独立重复。前一阶段的 component evidence 不自动打开后一阶段。

@@ -245,6 +245,10 @@ def test_active_alignment_owners_are_iteration_neutral() -> None:
         re.compile(r"(?m)^#{2,4}\s+(?:SG-\d+|ATTR-[A-Z0-9]|PRED-[A-Z0-9]|Post-)"),
         # Current experiment/component labels are not durable alignment language.
         re.compile(r"(?i)\b(?:E6|ObjectiveItem|PRED-OA0|SUBJECT-NN)\b"),
+        # Current phase labels and phase-specific plans are not durable alignment language.
+        re.compile(r"(?i)\b(?:ATTR|PRED|SUBJECT)-[A-Z0-9-]*\d[A-Z0-9-]*\b"),
+        re.compile(r"\b[PGT]\d+\b"),
+        re.compile(r"(?m)^##\s+\d+\.\s+当前[^\n]*(?:阶段|任务|目标)"),
     )
     offenders = {}
     for relative in sorted(paths):

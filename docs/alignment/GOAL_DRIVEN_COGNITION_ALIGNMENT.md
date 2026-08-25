@@ -45,7 +45,7 @@ Goal-driven experiment 必须让 early cue/constraint 在关键行动前不再�
 
 ## 6. Desire
 
-Desire 保持为待验证的跨任务偏好假设，不是当前实现目标。不得新增 dedicated Desire owner、semantic port、memory 或 qualification panel 来替代 Goal/solving 的证据。只有在 Goal-driven competence 已成立且出现无法由 task/Goal state 解释的稳定跨任务 preference residual 时，才重新审查。
+Desire 是待验证的跨任务偏好假设，不得被当作现有能力或实现先验。不得新增 dedicated Desire owner、semantic port、memory 或 qualification panel 来替代 Goal/solving 的证据。只有在 Goal-driven competence 已成立且出现无法由 task/Goal state 解释的稳定跨任务 preference residual 时，才重新审查其解释地位。
 
 ## 7. 长期硬边界
 
