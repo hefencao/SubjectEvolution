@@ -1,0 +1,92 @@
+{
+  "schema": "se-subject-vm-natural-structural-inheritance-lifecycle-leverage-target-v1",
+  "study_id": "SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-LIFECYCLE-LEVERAGE",
+  "evidence_class": "DEVELOPMENT_NATURAL_STRUCTURAL_INHERITANCE_AUDIT",
+  "base_study_id": "SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-AUDIT",
+  "panel": {
+    "seeds": [91401, 91402, 91403, 91404, 91405, 91406, 91407, 91408],
+    "ticks_per_source": 256,
+    "conditions": ["intact", "structural_inheritance_cut"],
+    "execution": "CPU; paired same-seed runs; result root project-external"
+  },
+  "intervention": {
+    "intact": "existing inherit_structure_on_birth=true path",
+    "structural_inheritance_cut": "study-local SubjectVMConfig inherit_structure_on_birth=false",
+    "shared_graph_initializer": true,
+    "shared_initial_entity_state": true,
+    "shared_world_seed": true,
+    "shared_policy_settlement_lifecycle": true,
+    "ordinary_feedback_ingress_unchanged": true,
+    "e6_lifecycle_enabled": false
+  },
+  "heredity_contract": {
+    "intact_structural_arrays_parent_copied": true,
+    "cut_newborn_uses_existing_initialize_rows": true,
+    "dynamic_state_not_inherited_claim": true,
+    "learned_node_edge_deltas_reset_at_birth": true,
+    "observer_fields_feed_back": false
+  },
+  "observed_surface": [
+    "accepted birth/death plans",
+    "parent-child stable entity identity",
+    "lineage and generation outcome",
+    "parent/child structural hash",
+    "newborn learned-delta reset",
+    "ordinary feedback-plasticity accounting"
+  ],
+  "support_conditions": {
+    "same_initial_graph_and_state_hash_per_pair": true,
+    "intact_parent_structural_hash_copied": true,
+    "cut_structural_hash_difference_observed": true,
+    "newborn_learned_delta_reset": true,
+    "accepted_birth_identity_join": true,
+    "cross_generation_opportunity_recorded": true,
+    "no_effect_size_floor": true,
+    "no_panel_rescue_or_parameter_change": true
+  },
+  "configuration_contract": {
+    "new_shared_runtime_owner": false,
+    "candidate_selection_or_ranking": false,
+    "goal_value_reward_inference": false,
+    "natural_e6_learning": false,
+    "fitness_qualification": false,
+    "lifecycle_selection_qualification": false,
+    "catalytic_qualification": false
+  },
+  "claim_boundary": "paired natural structural-inheritance cross-generation consequence audit only; no fitness, lifecycle selection, acquired learned-state heredity, lifetime learning or catalytic qualification",
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.271_自然结构继承跨代lifecycle-leverage前置审计合同.md",
+      "sha256": "cdf183a6effeca2a009b46f82d9590065e84fe31cb0308b405d28f768bcb6f35"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_structural_inheritance_lifecycle_leverage_v1/README.md",
+      "sha256": "e9c22bf74011180ea0c798c28639285406e3a6cd7f28ad04c2ba4256be32dd64"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_structural_inheritance_lifecycle_leverage_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "f940e576b5b052c9479967010dd8d0642fdd9e5a0339196b94eb26707862a957"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_structural_inheritance_lifecycle_leverage_v1/contract.py",
+      "sha256": "9b5fce6c0a91efd6861930d91b07eb347a877bedd78b6dbdb7c83b10e87f1ca4"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_structural_inheritance_lifecycle_leverage_v1/run_panel.py",
+      "sha256": "b23d13c7972a6c862941e7ed95140fa132c01ab49b51325868229a8c9031b7d6"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_structural_inheritance_lifecycle_leverage_v1/study.json",
+      "sha256": "97412efd37274e874e33d2d170b493b0c9231312e77cad7b714f98c63d1980e5"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_structural_inheritance_lifecycle_leverage_v1/test_contract.py",
+      "sha256": "3df5f969ec6db3e4d0e52b4e13030261865a96203c607ca935746d93cc74aff1"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    }
+  ],
+  "canonical_sha256": "0bfcc304e8a8d37c706f239b412e9793b7f254e5ab429b233637b4d38765e9f0"
+}

@@ -2544,6 +2544,16 @@
       ],
       "source_doc": "docs/迭代/v0.270_自然ordinary-plasticity跨代heredity-fitness前置审计合同.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION",
+      "status": "P1_NATURAL_STRUCTURAL_INHERITANCE_CROSS_GENERATION_CONSEQUENCE_IDENTIFIED",
+      "decision": "接受 v0.273 contract-corrected paired natural structural-inheritance audit 作为 study-local bounded evidence：8 个同源 source（91501..91508）各运行 intact 与 structural_inheritance_cut 256 ticks，ThoughtEvent capacity=64、retention=48 的 lifecycle-safe preflight、cross-generation opportunity、parent-child identity、结构 cut 与 newborn learned-delta reset 均通过；每个 source 有 29–39 个 cut changed births，并出现 lineage-level birth/death outcome difference。v0.272 的 all-vs-any 判定错误不作为结果。该结果只支持已有结构继承对普通跨代 outcome 的 bounded consequence，不证明 acquired heredity、general lifetime learning、fitness、lifecycle selection 或催化筛选；催化筛选继续 HOLD。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION"
+      ],
+      "source_doc": "docs/迭代/v0.273_自然结构继承cut可识别性合同修正.md",
+      "next_experiment_ids": []
     }
   ]
 }

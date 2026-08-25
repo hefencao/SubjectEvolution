@@ -3987,6 +3987,28 @@
       "result": "Target canonical SHA-256 is 3a4d934a181bfdb18bbe25b09e5ad207857143a200d857b8e23334178a5d859c and the canonical panel report SHA-256 is 739fce22b7601fd907b67e3a08cedc47b3330fbef44d93139d27d9dd2f50680a. Focused contract tests pass 4/4; target verification, paired panel and independent raw-only recomputation pass. The cut disables only existing execute_activation feedback-plasticity writes; E6 lifecycle, observer feedback and candidate selection/ranking remain disabled. This identifies a bounded ordinary-plasticity cross-generation consequence subset, not acquired heredity, lifetime learning, fitness, lifecycle selection or catalytic qualification.",
       "target_identity": "3a4d934a181bfdb18bbe25b09e5ad207857143a200d857b8e23334178a5d859c",
       "claim_boundary": "Study-local paired natural ordinary-plasticity cross-generation consequence evidence only; newborn learned-delta reset is verified and acquired learned-delta inheritance is not supported. No general lifetime learning, fitness, lifecycle selection, E6 causal learning, natural producer/co-exposure, candidate comparison/ranking/selection, Goal/value/reward, solver, planning, generalization, topology or catalytic qualification claim. Observer and lineage accounting do not feed back into SubjectVM or world."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION",
+      "experiment_id": "SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CUT-OBSERVABILITY",
+      "class": "DEVELOPMENT_NATURAL_CROSS_GENERATION_AUDIT",
+      "status": "SUPPORTED_BOUNDED_NATURAL_STRUCTURAL_INHERITANCE_CROSS_GENERATION_CONSEQUENCE_SUBSET",
+      "summary": "The v0.273 contract-corrected target, focused tests, lifecycle-safe paired panel and independent raw-only recomputation pass. Across seeds 91501..91508 × 256 ticks, all 8 pairs complete ThoughtEvent capacity=64/retention=48 lifecycle preflight, have cross-generation opportunity and effective structural cut; each source has 29–39 changed cut births and a lineage-level birth/death outcome difference. Parent-child identity and newborn learned-delta reset pass for 730 accepted births across both arms.",
+      "artifacts": [
+        "docs/results/SUBJECT_NN_NATURAL_STRUCTURAL_INHERITANCE_CROSS_GENERATION_CONSEQUENCE.md",
+        "docs/迭代/v0.273_自然结构继承cut可识别性合同修正.md",
+        "studies/d1z_subject_vm_natural_structural_inheritance_cut_observability_v1/README.md",
+        "studies/d1z_subject_vm_natural_structural_inheritance_cut_observability_v1/LOCAL_RUN_COMMANDS.md",
+        "studies/d1z_subject_vm_natural_structural_inheritance_cut_observability_v1/contract.py",
+        "studies/d1z_subject_vm_natural_structural_inheritance_cut_observability_v1/run_panel.py",
+        "studies/d1z_subject_vm_natural_structural_inheritance_cut_observability_v1/study.json",
+        "studies/d1z_subject_vm_natural_structural_inheritance_cut_observability_v1/target.json",
+        "studies/d1z_subject_vm_natural_structural_inheritance_cut_observability_v1/test_contract.py",
+        "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py"
+      ],
+      "result": "Target canonical SHA-256 is 07eec3fb5206c41bdd936d4ff71e6e5228ffe32f3acc493786a8a2b6101b0c3f and the canonical panel report SHA-256 is 5907a1e6ef50de70d51eb6525d5c660e61f34cb59f7433cd3454cfe0f3457c88; runner and raw-only enveloped recomputation match field-for-field. All qualification flags for fitness, lifecycle selection, acquired learned-state heredity, lifetime learning and catalytic qualification are false.",
+      "target_identity": "07eec3fb5206c41bdd936d4ff71e6e5228ffe32f3acc493786a8a2b6101b0c3f",
+      "claim_boundary": "Study-local paired natural structural-inheritance cross-generation consequence evidence only; no acquired learned-state heredity, general lifetime learning, fitness, lifecycle selection, E6 causal learning, natural producer/co-exposure, candidate comparison/ranking/selection, Goal/value/reward, solver, planning, generalization, topology or catalytic qualification claim. Observer and lineage accounting do not feed back into SubjectVM or world."
     }
   ]
 }

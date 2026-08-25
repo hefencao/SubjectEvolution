@@ -1183,6 +1183,20 @@
       ],
       "supports": "Across 8 same-seed natural pairs, cross-generation opportunity, cut-zero-write accounting, parent-child identity, structural inheritance and newborn learned-delta reset pass. In 5/8 pairs, intact ordinary plasticity update and a lineage-level birth/death outcome difference occur together, identifying a bounded ordinary-plasticity cross-generation consequence in a natural subset.",
       "does_not_support": "Acquired learned-delta heredity, general lifetime learning, fitness, selection advantage, de-novo evolutionary enrichment, E6 causal learning, natural producer/co-exposure, candidate comparison/ranking/selection, Goal/value/reward, natural X/Y→A→B, solver/planning, generalization, topology or catalytic qualification. Birth/death and lineage accounting remain observer-only and no new runtime owner is added."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION",
+      "status": "STUDY_SUPPORTED_NATURAL_STRUCTURAL_INHERITANCE_CROSS_GENERATION_CONSEQUENCE",
+      "owner": "Existing SubjectVM structural birth-inheritance and lifecycle owners; study-local same-seed inherit_structure_on_birth cut and lineage audit only",
+      "source_docs": [
+        "docs/results/SUBJECT_NN_NATURAL_STRUCTURAL_INHERITANCE_CROSS_GENERATION_CONSEQUENCE.md",
+        "docs/迭代/v0.273_自然结构继承cut可识别性合同修正.md"
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION"
+      ],
+      "supports": "Across 8 same-seed natural pairs, lifecycle-safe execution, cross-generation opportunity, parent-child identity, newborn learned-delta reset and structural cut effectiveness pass. Each source has at least one cut birth with a changed structural hash and a lineage-level birth/death outcome difference, identifying a bounded paired consequence of existing inherited SubjectVM structure.",
+      "does_not_support": "Acquired learned-state heredity, general lifetime learning, fitness, selection advantage, de-novo evolutionary enrichment, E6 causal learning, natural producer/co-exposure, candidate comparison/ranking/selection, Goal/value/reward, natural X/Y→A→B, solver/planning, generalization, topology or catalytic qualification. Birth/death and lineage accounting remain observer-only; no shared runtime owner is added."
     }
   ]
 }

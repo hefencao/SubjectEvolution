@@ -5007,6 +5007,82 @@
         91308
       ],
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CUT-OBSERVABILITY",
+      "status": "COMPLETE_BOUNDED_NATURAL_STRUCTURAL_INHERITANCE_CROSS_GENERATION_CONSEQUENCE",
+      "evidence_class": "DEVELOPMENT_NATURAL_CROSS_GENERATION_AUDIT",
+      "source_doc": "docs/迭代/v0.273_自然结构继承cut可识别性合同修正.md",
+      "purpose": "Audit whether existing SubjectVM structural inheritance has a paired natural cross-generation birth/death outcome consequence after correcting the study-local cut observability contract, without changing shared runtime or qualifying selection.",
+      "stop_conditions": [
+        "Stop if lifecycle preflight, ancestry validation, target/source identity or any arm execution fails.",
+        "Stop if the cut changes shared initial/world/policy/settlement/lifecycle behavior or observer accounting feeds back.",
+        "Stop if parent-child identity, per-birth structural comparison or newborn learned-delta reset cannot be checked.",
+        "Stop if a paired outcome difference is renamed fitness, selection, acquired heredity, lifetime learning or catalytic qualification.",
+        "Stop if target-frozen seeds, ticks, capacity, retention or graph randomization change."
+      ],
+      "support_conditions": [
+        "Each pair has identical initial graph and state identity.",
+        "ThoughtEvent capacity=64 and retention=48 lifecycle-safe execution completes for every source.",
+        "Every intact accepted birth passes structural parent-copy and identity checks.",
+        "Every cut source has structural_cut_changed_count > 0, with per-birth comparisons retained.",
+        "Newborn learned deltas reset and cross-generation opportunity are verified in both arms.",
+        "Each same-source pair has a lineage-level birth/death outcome difference.",
+        "No effect-size floor, result-dependent panel rescue or observer feedback is used."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBJECT-NN-STRUCTURAL-INHERITANCE-A-EXPOSURE",
+        "HYP-SUBJECT-NN-STRUCTURAL-INHERITANCE-B-OWNER",
+        "HYP-SUBJECT-NN-STRUCTURAL-INHERITANCE-C-VALUE",
+        "HYP-SUBJECT-NN-STRUCTURAL-INHERITANCE-D-SELECTION",
+        "HYP-SUBJECT-NN-STRUCTURAL-INHERITANCE-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "study-local paired natural structural-inheritance cut and lifecycle/lineage audit; no shared-runtime mechanism, semantic consumer, selector or lifecycle selection owner",
+      "resource_policy": {
+        "parallel_workers_required": false
+      },
+      "protocol": {
+        "target_path": "studies/d1z_subject_vm_natural_structural_inheritance_cut_observability_v1/target.json",
+        "target_identity": "07eec3fb5206c41bdd936d4ff71e6e5228ffe32f3acc493786a8a2b6101b0c3f",
+        "conditions": [
+          "intact",
+          "structural_inheritance_cut"
+        ],
+        "seeds": [
+          91501,
+          91502,
+          91503,
+          91504,
+          91505,
+          91506,
+          91507,
+          91508
+        ],
+        "ticks_per_source": 256,
+        "thought_event_capacity_per_subject": 64,
+        "thought_event_retention_ticks": 48,
+        "same_as_superseded_contract_panel": true,
+        "result_root_policy": "project-external",
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "The contract-corrected target, focused tests, lifecycle-safe paired panel and independent raw-only recomputation pass. All 8 pairs complete lifecycle preflight, have cross-generation opportunity and effective structural cut; each source has 29–39 changed cut births and a lineage-level birth/death outcome difference. This supports only a bounded natural structural-inheritance cross-generation consequence, not acquired heredity, lifetime learning, fitness, lifecycle selection or catalytic qualification.",
+      "development_seeds": [
+        91501,
+        91502,
+        91503,
+        91504,
+        91505,
+        91506,
+        91507,
+        91508
+      ],
+      "next_experiment_ids": []
     }
   ]
 }

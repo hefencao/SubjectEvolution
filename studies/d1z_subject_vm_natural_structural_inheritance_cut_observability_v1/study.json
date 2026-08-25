@@ -1,0 +1,56 @@
+{
+  "schema": "se-subject-vm-natural-structural-inheritance-cut-observability-study-v1",
+  "study_id": "SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CUT-OBSERVABILITY",
+  "status": "DESIGN_FROZEN_CONTRACT_CORRECTED_PAIRED_PANEL",
+  "evidence_class": "DEVELOPMENT_NATURAL_STRUCTURAL_INHERITANCE_AUDIT",
+  "supersedes_incomplete_panel": {
+    "study_id": "SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-LIFECYCLE-SAFE",
+    "target_sha256": "a37ded572d69ecca5c6bd65f7c418374f11a03c64314f57b29b9bedd3ba4469b",
+    "reason": "cut effectiveness was assessed with all() instead of the frozen any-birth condition"
+  },
+  "panel": {
+    "seeds": [91501, 91502, 91503, 91504, 91505, 91506, 91507, 91508],
+    "ticks_per_source": 256,
+    "initial_entities": 24,
+    "max_entities": 64,
+    "conditions": ["intact", "structural_inheritance_cut"],
+    "execution": "CPU; paired same-seed runs; result root project-external",
+    "same_as_superseded_panel": true
+  },
+  "lifecycle_preflight": {
+    "thought_event_capacity_per_subject": 64,
+    "thought_event_retention_ticks": 48,
+    "capacity_basis": "retention_ticks + 1 final event per world tick plus fixed headroom",
+    "reference": "docs/迭代/v0.232_有序面板ThoughtEvent容量治理.md",
+    "ancestry_or_capacity_failure_makes_panel_incomplete": true
+  },
+  "observability_contract": {
+    "cut_effective_condition": "structural_cut_changed_count > 0",
+    "all_changed_is_diagnostic_only": true,
+    "per_birth_hash_comparison_recorded": true
+  },
+  "intervention": {
+    "intact": "existing inherit_structure_on_birth=true path",
+    "structural_inheritance_cut": "study-local SubjectVMConfig inherit_structure_on_birth=false",
+    "shared_graph_initializer": true,
+    "shared_initial_entity_state": true,
+    "shared_world_seed": true,
+    "shared_policy_settlement_lifecycle": true,
+    "ordinary_feedback_ingress_unchanged": true,
+    "e6_lifecycle_enabled": false
+  },
+  "heredity_contract": {
+    "intact_structural_arrays_parent_copied": true,
+    "cut_newborn_uses_existing_initialize_rows": true,
+    "dynamic_state_not_inherited_claim": true,
+    "learned_node_edge_deltas_reset_at_birth": true,
+    "observer_fields_feed_back": false
+  },
+  "new_mechanism": false,
+  "fitness_qualification": false,
+  "lifecycle_selection_qualification": false,
+  "catalytic_qualification": false,
+  "observer_accounting_feed_back": false,
+  "candidate_selection_or_ranking": false,
+  "result_root_policy": "project-external"
+}

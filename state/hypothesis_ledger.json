@@ -3554,6 +3554,64 @@
         }
       ],
       "note": "v0.270 只在 5/8 natural same-source pairs 识别已有 ordinary plasticity 与 lineage-level birth/death outcome difference 的 bounded consequence；753 条 accepted births 的结构继承与 newborn learned-delta reset 均通过，说明本结果不是 acquired learned-delta heredity。没有 ordinary update 或没有 paired outcome difference 的 source 不被改写为 negative；natural E6 producer/co-exposure、E6 causal learning、fitness/lifecycle selection qualification 与催化筛选保持独立，催化筛选继续 HOLD。"
+    },
+    {
+      "issue_id": "ISSUE-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION",
+      "status": "RESOLVED_BOUNDED_NATURAL_STRUCTURAL_INHERITANCE_CROSS_GENERATION_CONSEQUENCE",
+      "question": "在不把结构继承的普通跨代 outcome difference 命名为 fitness、selection 或 acquired heredity 的前提下，已有 SubjectVM structural inheritance 是否能由同源 cut 识别其自然跨代后果？",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBJECT-NN-STRUCTURAL-INHERITANCE-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "SUPPORTED_LIFECYCLE_SAFE_STRUCTURAL_CUT_EXPOSURE",
+          "statement": "8/8 source 完成 capacity=64、retention=48 的 lifecycle-safe panel，8/8 cut source 都有 accepted birth 且至少一个 newborn structural hash 改变；v0.272 的 all-vs-any 判定错误不再被当作 exposure negative。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBJECT-NN-STRUCTURAL-INHERITANCE-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "SUPPORTED_EXISTING_STRUCTURAL_BIRTH_OWNER",
+          "statement": "既有 birth owner 在 intact 臂逐条复制 structural arrays，在 cut 臂走 initialize_rows；parent-child identity 与 newborn learned-delta reset 在两臂均可核验，不需要新的 shared-runtime owner。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBJECT-NN-STRUCTURAL-INHERITANCE-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NOT_TESTED_VALUE_NEUTRAL_STRUCTURAL_INHERITANCE",
+          "statement": "本 panel 不注入或测量 Goal、value、reward、usefulness、comparison 或 completion；结构继承 outcome 不是内生价值证据。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBJECT-NN-STRUCTURAL-INHERITANCE-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "PARTIAL_CROSS_GENERATION_OUTCOME_SIGNAL_NOT_SELECTION_QUALIFICATION",
+          "statement": "8/8 pair 出现结构 cut 与 lineage-level birth/death outcome difference，但本 panel 没有冻结 fitness、长期 selection coefficient、跨代 enrichment 或催化资格合同，因此 lifecycle selection 仍未资格化。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBJECT-NN-STRUCTURAL-INHERITANCE-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "SUPPORTED_PAIRED_STRUCTURAL_CUT_IDENTIFIABILITY",
+          "statement": "8/8 pair 保持 initial graph/state identity、lifecycle-safe execution、parent-child identity 与 learned-delta reset；每个 cut source 的 changed_count 为 29–39 且 outcome difference 可识别。因此结构继承的 bounded ordinary cross-generation consequence 在该观察层可识别，但不是 acquired heredity 或 selection qualification。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION"
+          ],
+          "next_experiment_ids": []
+        }
+      ],
+      "note": "v0.273 修正 v0.272 study-local all-vs-any contract error 后，8/8 natural same-source pairs 识别已有 structural inheritance 对普通跨代 lineage outcome 的 bounded consequence；730 条 accepted births 的 identity 与 newborn learned-delta reset 逐条通过。该结果不证明 acquired learned-state heredity、general lifetime learning、fitness、lifecycle selection 或催化筛选；催化筛选继续 HOLD。"
     }
   ],
   "mechanism_proposals": [

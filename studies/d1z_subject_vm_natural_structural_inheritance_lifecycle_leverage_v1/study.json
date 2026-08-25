@@ -1,0 +1,63 @@
+{
+  "schema": "se-subject-vm-natural-structural-inheritance-lifecycle-leverage-study-v1",
+  "study_id": "SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-LIFECYCLE-LEVERAGE",
+  "status": "DESIGN_FROZEN_PAIRED_NATURAL_STRUCTURAL_INHERITANCE_CUT",
+  "evidence_class": "DEVELOPMENT_NATURAL_STRUCTURAL_INHERITANCE_AUDIT",
+  "base_study_id": "SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-AUDIT",
+  "purpose": "Audit whether existing inherited SubjectVM structural state has a paired natural cross-generation birth/death outcome consequence under a config-only birth-inheritance cut.",
+  "panel": {
+    "seeds": [91401, 91402, 91403, 91404, 91405, 91406, 91407, 91408],
+    "ticks_per_source": 256,
+    "conditions": ["intact", "structural_inheritance_cut"],
+    "execution": "CPU; paired same-seed runs; result root project-external"
+  },
+  "intervention": {
+    "intact": "existing inherit_structure_on_birth=true path",
+    "structural_inheritance_cut": "study-local SubjectVMConfig inherit_structure_on_birth=false",
+    "shared_graph_initializer": true,
+    "shared_initial_entity_state": true,
+    "shared_world_seed": true,
+    "shared_policy_settlement_lifecycle": true,
+    "ordinary_feedback_ingress_unchanged": true,
+    "e6_lifecycle_enabled": false
+  },
+  "heredity_contract": {
+    "intact_structural_arrays_parent_copied": true,
+    "cut_newborn_uses_existing_initialize_rows": true,
+    "dynamic_state_not_inherited_claim": true,
+    "learned_node_edge_deltas_reset_at_birth": true,
+    "observer_fields_feed_back": false
+  },
+  "observed_surface": [
+    "accepted birth/death plans",
+    "parent-child stable entity identity",
+    "lineage and generation outcome",
+    "parent/child structural hash",
+    "newborn learned-delta reset",
+    "ordinary feedback-plasticity accounting"
+  ],
+  "stop_conditions": [
+    "cut changes any shared initial/world/policy/settlement/lifecycle path beyond birth structure inheritance",
+    "observer or lineage accounting feeds back",
+    "identity or structural copy/cut cannot be checked per accepted birth",
+    "newborn learned delta is nonzero",
+    "paired outcome difference is called fitness, selection or catalytic qualification",
+    "target-frozen seeds, ticks, graph randomization or interpretation are changed"
+  ],
+  "support_conditions": [
+    "same initial graph and full state hash per pair",
+    "intact parent structural hash copied for every accepted birth",
+    "cut changes at least one newborn structural hash",
+    "newborn learned deltas reset in both arms",
+    "accepted birth identity and generation joins pass",
+    "cross-generation opportunity and birth/death outcomes recorded",
+    "no effect-size floor or panel rescue"
+  ],
+  "new_mechanism": false,
+  "fitness_qualification": false,
+  "lifecycle_selection_qualification": false,
+  "catalytic_qualification": false,
+  "observer_accounting_feed_back": false,
+  "candidate_selection_or_ranking": false,
+  "result_root_policy": "project-external"
+}
