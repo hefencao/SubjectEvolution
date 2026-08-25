@@ -5160,6 +5160,83 @@
         91608
       ],
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT-REPLICATION",
+      "status": "COMPLETE_FRESH_SEED_CAUSAL_CUT_DIVERGENCE_REPLICATED_IN_SUBSET",
+      "evidence_class": "DEVELOPMENT_NATURAL_CAUSAL_CUT_REPLICATION_AUDIT",
+      "source_doc": "docs/迭代/v0.275_自然lifetime_plasticity因果cut新鲜种子复现合同.md",
+      "purpose": "Replicate the frozen v0.269 paired natural ordinary-plasticity causal-cut audit on unused fresh seeds to test whether its bounded trajectory-divergence signal reappears, without changing shared runtime, cut semantics or the base execution path.",
+      "stop_conditions": [
+        "Stop if target/source identity verification, any arm execution or tick coverage fails.",
+        "Stop if ThoughtEvent capacity/retention preflight mismatches or any ancestry/capacity fail-closed triggers.",
+        "Stop if the cut changes shared initial/world/policy/settlement behavior or observer accounting feeds back into the runtime.",
+        "Stop if a paired trajectory difference is renamed E6 causal learning, general lifetime learning, fitness, selection or catalytic qualification.",
+        "Do not add seeds, ticks or thresholds after target freeze, and do not rerun, replace or extend the panel after observing any pair result."
+      ],
+      "support_conditions": [
+        "Each pair has identical initial graph identity and complete 128-tick records under lifecycle-safe execution (capacity=64, retention=48 preflight).",
+        "Every complete cut tick keeps cumulative zero feedback-plasticity writes and zero applied L1 delta.",
+        "Pair identification reuses the frozen v0.269 conditions (cut zero-write + intact ordinary update + trajectory divergence) without new thresholds.",
+        "Replication counts are reported descriptively side-by-side with the frozen v0.269 observation as a non-gating reference.",
+        "No effect-size floor or result-dependent panel rescue is used."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBJECT-NNLIFE-A-EXPOSURE",
+        "HYP-SUBJECT-NNLIFE-B-OWNER",
+        "HYP-SUBJECT-NNLIFE-C-VALUE",
+        "HYP-SUBJECT-NNLIFE-D-SELECTION",
+        "HYP-SUBJECT-NNLIFE-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "study-local fresh-seed rerun of the existing paired natural ordinary-plasticity causal-cut wrapper over the same base observer execution path; no shared-runtime mechanism or semantic consumer",
+      "resource_policy": {
+        "parallel_workers_required": false
+      },
+      "protocol": {
+        "replicates_study_id": "SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT",
+        "target_path": "studies/d1z_subject_vm_natural_lifetime_plasticity_causal_cut_replication_v1/target.json",
+        "target_identity": "59d56a720e53a38bbcf02e8165d5fb28e8498805507435a6872e8b5fbbe7a306",
+        "conditions": [
+          "intact",
+          "feedback_plasticity_cut"
+        ],
+        "seeds": [
+          91701,
+          91702,
+          91703,
+          91704,
+          91705,
+          91706,
+          91707,
+          91708
+        ],
+        "ticks_per_source": 128,
+        "thought_event_capacity_per_subject": 64,
+        "thought_event_retention_ticks": 48,
+        "pre_execution_contract_correction": "first attempt under base default capacity=12 hit the documented v0.232 ancestry fail-closed before any arm report or pair assessment existed; lifecycle-safe preflight was preregistered before any result was observed",
+        "result_root_policy": "project-external",
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT",
+        "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT-REPLICATION"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "runbook": "studies/d1z_subject_vm_natural_lifetime_plasticity_causal_cut_replication_v1/LOCAL_RUN_COMMANDS.md",
+      "result_summary": "The refrozen target, focused contract tests (6), lifecycle-safe paired panel and independent raw-only recomputation pass. Across fresh seeds 91701..91708 × 128 ticks: all pairs preserve initial graph hash with cumulative cut zero-write; intact ordinary updates occur in 7/8 sources; per-tick candidate/stable-entity trajectory divergence occurs in 6/8 pairs and all six identify under the frozen v0.269 pair conditions; panel report SHA-256 863b2bd1f5451aeecb362c33f24e16b9e3266f665b337618a6379598f93355c6. The descriptive reference stays side-by-side only (v0.269: identified 4/8, update 5/8). This is preliminary repeatability support for the bounded causal trajectory signal in a fresh subset; Learning/Selection gates stay open and catalytic screening remains HOLD.",
+      "development_seeds": [
+        91701,
+        91702,
+        91703,
+        91704,
+        91705,
+        91706,
+        91707,
+        91708
+      ],
+      "next_experiment_ids": []
     }
   ]
 }

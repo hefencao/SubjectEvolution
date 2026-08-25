@@ -1,0 +1,120 @@
+{
+  "schema": "se-subject-vm-natural-lifetime-plasticity-causal-cut-replication-target-v1",
+  "study_id": "SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT-REPLICATION",
+  "evidence_class": "DEVELOPMENT_NATURAL_CAUSAL_CUT_REPLICATION_AUDIT",
+  "replicates_study_id": "SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT",
+  "replication_reference": {
+    "base_target_sha256": "a76438456fb333923a342e90cc33b99649acf9e27f22f602364c873ca72dd377",
+    "base_panel_seeds": [
+      91201,
+      91202,
+      91203,
+      91204,
+      91205,
+      91206,
+      91207,
+      91208
+    ],
+    "base_identified_source_count": 4,
+    "base_intact_update_source_count": 5,
+    "descriptive_only": true,
+    "not_a_gate": true,
+    "no_threshold_or_rescue_derived_from_reference": true
+  },
+  "panel": {
+    "seeds": [
+      91701,
+      91702,
+      91703,
+      91704,
+      91705,
+      91706,
+      91707,
+      91708
+    ],
+    "ticks_per_source": 128,
+    "conditions": [
+      "intact",
+      "feedback_plasticity_cut"
+    ],
+    "execution": "CPU; paired same-seed runs; result root project-external",
+    "seeds_are_fresh_and_unused": true,
+    "same_shape_as_base_panel_except_lifecycle_preflight": true
+  },
+  "lifecycle_preflight": {
+    "thought_event_capacity_per_subject": 64,
+    "thought_event_retention_ticks": 48,
+    "capacity_basis": "retention_ticks_plus_one_final_event_per_world_tick_plus_fixed_headroom",
+    "reference": "docs/迭代/v0.232_有序面板ThoughtEvent容量治理.md",
+    "fail_closed_on_ancestry_or_capacity_error": true,
+    "preregistered_before_any_pair_result_was_observed": true,
+    "base_default_capacity_per_subject": 12,
+    "first_attempt_blocked_by_known_ancestry_fail_closed": true
+  },
+  "replication_contract": {
+    "pair_identification_conditions_match_base_contract": true,
+    "no_effect_size_floor": true,
+    "no_result_dependent_rerun_extension_or_rescue": true,
+    "identified_count_reported_descriptively_against_reference": true,
+    "lifecycle_safe_capacity_override_preregistered_pre_execution": true
+  },
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.275_自然lifetime_plasticity因果cut新鲜种子复现合同.md",
+      "sha256": "58aa7c17501206b2988672ff1b95e7268e23295d5763ab16d911b50e0a2664b6"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_lifetime_plasticity_causal_cut_replication_v1/README.md",
+      "sha256": "8fa7880f9676cb1cccc98c0d45e39def70f4198140b60c32bbef9b5c2cb4cd88"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_lifetime_plasticity_causal_cut_replication_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "11f7e76bf5eff17eb3b160506ac8949831b21e32c7e4f6fc60b5266059761f42"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_lifetime_plasticity_causal_cut_replication_v1/contract.py",
+      "sha256": "c417ef11d14d50a5117c4a0d6312a358bce873f762898a61c16bbabe94b76c56"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_lifetime_plasticity_causal_cut_replication_v1/run_panel.py",
+      "sha256": "ae20b943e8fb885ba2cf1c09d575ee8cd4c90b4c3a3c3ba617f817b456c25f08"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_lifetime_plasticity_causal_cut_replication_v1/study.json",
+      "sha256": "e666de0815066964d937d82cb44a04aea4f11d1bda81b092ca931ee4446de90e"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_lifetime_plasticity_causal_cut_replication_v1/test_contract.py",
+      "sha256": "bfce43062e36a88eb373c13aee95a8c0788e1819cdf5f8c19913bb4c14590824"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    }
+  ],
+  "intervention": {
+    "intact": "existing ordinary SubjectVM feedback-plasticity writes",
+    "feedback_plasticity_cut": "study-local execute_activation wrapper sets enable_feedback_plasticity_writes=false",
+    "shared_config_enabled_in_both_arms": true,
+    "graph_initializer_and_world_seed_unchanged": true,
+    "ordinary_feedback_ingress_unchanged": true,
+    "e6_lifecycle_enabled": false
+  },
+  "observed_surface": {
+    "lifetime_write_surface": "runtime feedback_plasticity_accounting plus learned node bias and edge gate state",
+    "paired_trajectory_surface": "active stable entity IDs and candidate emission signatures recorded by the base observer",
+    "observer_only": true
+  },
+  "configuration_contract": {
+    "new_shared_runtime_owner": false,
+    "observer_accounting_feed_back": false,
+    "candidate_selection_or_ranking": false,
+    "goal_value_reward_inference": false,
+    "natural_e6_learning": false,
+    "lifetime_learning_qualification": false,
+    "lifecycle_selection_qualification": false,
+    "catalytic_qualification": false
+  },
+  "claim_boundary": "fresh-seed paired replication of the natural ordinary-plasticity causal-cut audit only; no E6 causal learning, natural lifetime learning qualification, target+argument producer closure, cross-generation lifecycle selection or catalytic qualification",
+  "canonical_sha256": "59d56a720e53a38bbcf02e8165d5fb28e8498805507435a6872e8b5fbbe7a306"
+}

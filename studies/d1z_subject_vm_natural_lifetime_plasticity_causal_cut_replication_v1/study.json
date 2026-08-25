@@ -1,0 +1,63 @@
+{
+  "schema": "se-subject-vm-natural-lifetime-plasticity-causal-cut-replication-study-v1",
+  "study_id": "SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT-REPLICATION",
+  "status": "DESIGN_FROZEN_FRESH_SEED_PAIRED_REPLICATION_PANEL",
+  "evidence_class": "DEVELOPMENT_NATURAL_CAUSAL_CUT_REPLICATION_AUDIT",
+  "replicates_study_id": "SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT",
+  "purpose": "Test on unused fresh seeds whether the bounded paired natural ordinary-plasticity causal-cut trajectory divergence identified by the v0.269 audit reappears, without changing shared runtime, cut semantics, execution path or interpretation gates.",
+  "panel": {
+    "seeds": [91701, 91702, 91703, 91704, 91705, 91706, 91707, 91708],
+    "ticks_per_source": 128,
+    "conditions": ["intact", "feedback_plasticity_cut"],
+    "execution": "CPU; paired same-seed runs; result root project-external"
+  },
+  "lifecycle_preflight": {
+    "thought_event_capacity_per_subject": 64,
+    "thought_event_retention_ticks": 48,
+    "reference": "docs/迭代/v0.232_有序面板ThoughtEvent容量治理.md",
+    "fail_closed_on_ancestry_or_capacity_error": true,
+    "preregistered_before_any_pair_result_was_observed": true,
+    "note": "base observer default capacity_per_subject=12 hit the documented ancestry fail-closed on seed 91701 before any arm report or pair assessment existed"
+  },
+  "intervention": {
+    "intact": "existing ordinary SubjectVM feedback-plasticity writes",
+    "feedback_plasticity_cut": "study-local execute_activation wrapper sets enable_feedback_plasticity_writes=false",
+    "shared_feedback_ingress": true,
+    "shared_graph_initializer": true,
+    "shared_world_seed": true,
+    "e6_lifecycle_enabled": false
+  },
+  "observed_surface": [
+    "runtime feedback-plasticity accounting and learned delta L1 state",
+    "active stable entity IDs per tick",
+    "candidate emission signature with proposer identity per tick"
+  ],
+  "replication_contract": {
+    "pair_identification_conditions_match_base_contract": true,
+    "no_effect_size_floor": true,
+    "no_result_dependent_rerun_extension_or_rescue": true,
+    "identified_count_reported_descriptively_against_frozen_reference": true,
+    "lifecycle_safe_capacity_override_preregistered_pre_execution": true
+  },
+  "stop_conditions": [
+    "Stop if target/source identity verification, any arm execution or tick coverage fails.",
+    "Stop if the cut changes shared initial/world/policy/settlement behavior or observer accounting feeds back into the runtime.",
+    "Stop if a same-seed pair has mismatched initial graph hash or an incomplete lifetime audit.",
+    "Stop if a paired trajectory difference is renamed E6 causal learning, general lifetime learning, fitness, selection or catalytic qualification.",
+    "Do not add seeds, ticks or thresholds after target freeze, and do not rerun, replace or extend the panel after observing any pair result."
+  ],
+  "support_conditions": [
+    "Each pair has identical initial graph identity and complete 128-tick records.",
+    "Every complete cut tick keeps cumulative zero feedback-plasticity writes and zero applied L1 delta.",
+    "Pair identification reuses the frozen v0.269 conditions (cut zero-write + intact ordinary update + trajectory divergence) without new thresholds.",
+    "Replication counts are reported descriptively side-by-side with the frozen v0.269 observation (identified 4/8, intact update 5/8) as a non-gating reference.",
+    "No effect-size floor or result-dependent panel rescue is used."
+  ],
+  "new_mechanism": false,
+  "natural_lifetime_learning_qualification": false,
+  "lifecycle_selection_qualification": false,
+  "catalytic_qualification": false,
+  "observer_accounting_feed_back": false,
+  "candidate_selection_or_ranking": false,
+  "result_root_policy": "project-external"
+}

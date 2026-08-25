@@ -1212,6 +1212,21 @@
       ],
       "supports": "On unused seeds 91601..91608 under the frozen v0.270 pair conditions with lifecycle-safe ThoughtEvent capacity 64/retention 48: 8/8 pairs preserve initial identity and cut zero-write, 7/8 intact sources show ordinary plasticity updates, and 4/8 pairs show a lineage-level birth/death outcome difference together with intact update. The bounded ordinary-plasticity cross-generation consequence signal therefore reappears in an independent fresh subset (descriptive side-by-side reference: v0.270 5/8).",
       "does_not_support": "Learning-gate or Selection-gate closure, acquired learned-delta heredity (newborn reset verified per birth), general lifetime learning, fitness, selection advantage, de-novo evolutionary enrichment, E6 causal learning, natural producer/co-exposure closure, candidate comparison/ranking/selection, Goal/value/reward, natural X/Y→A→B, solver/planning, generalization, topology or catalytic qualification. The reference count is descriptive only and no threshold, rerun or rescue is derived from it."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT-REPLICATION",
+      "status": "STUDY_SUPPORTED_FRESH_SEED_ORDINARY_PLASTICITY_CAUSAL_CUT_DIVERGENCE_REPLICATED_IN_SUBSET",
+      "owner": "Existing graph-owned ordinary feedback-plasticity owner; fresh-seed rerun of the same study-local execute_activation write-cut contract on the base natural observer execution path only",
+      "source_docs": [
+        "docs/results/SUBJECT_NN_NATURAL_LIFETIME_PLASTICITY_CAUSAL_CUT_REPLICATION.md",
+        "docs/迭代/v0.275_自然lifetime_plasticity因果cut新鲜种子复现合同.md"
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT",
+        "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT-REPLICATION"
+      ],
+      "supports": "On unused seeds 91701..91708 under the frozen v0.269 pair conditions with a preregistered lifecycle-safe ThoughtEvent capacity 64/retention 48 preflight: all pairs preserve initial graph identity with cumulative cut zero-write, 7/8 intact sources show ordinary plasticity updates, and 6/8 pairs show per-tick candidate/stable-entity trajectory divergence together with intact update. The bounded ordinary-plasticity causal trajectory signal therefore reappears in an independent fresh subset (descriptive side-by-side reference: v0.269 identified 4/8).",
+      "does_not_support": "Learning-gate closure, E6 causal learning, natural target+argument producer/co-exposure closure, natural lifetime learning qualification, fitness, lifecycle selection, candidate comparison/ranking/selection, Goal/value/reward, natural X/Y→A→B, solver/planning, generalization, topology or catalytic qualification. The reference count is descriptive only and no threshold, rerun or rescue is derived from it."
     }
   ]
 }

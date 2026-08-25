@@ -2565,6 +2565,17 @@
       ],
       "source_doc": "docs/迭代/v0.274_自然ordinary-plasticity跨代consequence新鲜种子复现合同.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT-REPLICATION",
+      "status": "P1_FRESH_SEED_ORDINARY_PLASTICITY_CAUSAL_CUT_DIVERGENCE_REPLICATED_IN_SUBSET",
+      "decision": "接受 v0.275 fresh-seed paired replication 作为 v0.269 ordinary-plasticity 因果轨迹信号的 preregistered 可重复性证据：在完全不改 shared runtime、cut 语义与执行路径的前提下，用未使用过的 seeds 91701..91708 × 128 ticks 重跑同一成对合同；首次尝试在 base 默认 capacity_per_subject=12 下触发 v0.232 已记录的 ancestry fail-closed（发生在任何 arm report 或 pair assessment 之前），据此在观察任何结果之前预注册 lifecycle-safe capacity=64/retention=48 preflight 并重新冻结 target。修正后面板 8/8 pair 保持 initial identity 与 cut zero-write，intact ordinary update 为 7/8，trajectory divergence 与 identified 均 6/8，与冻结 reference（v0.269 的 identified 4/8、update 5/8）只作描述性并列。该结果只是 bounded 因果轨迹信号在 fresh subset 上再次出现的初步可重复性支持，不关闭 Learning 门或 Selection 门，不证明 E6 causal learning、natural producer/co-exposure 关闭或催化筛选资格；催化筛选继续 HOLD。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT",
+        "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT-REPLICATION"
+      ],
+      "source_doc": "docs/迭代/v0.275_自然lifetime_plasticity因果cut新鲜种子复现合同.md",
+      "next_experiment_ids": []
     }
   ]
 }

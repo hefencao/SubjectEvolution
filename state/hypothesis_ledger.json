@@ -3670,6 +3670,64 @@
         }
       ],
       "note": "v0.274 在未使用过的 seeds 91601..91608 上以同一冻结合同复现 v0.270：4/8 fresh pairs 识别已有 ordinary plasticity 与 lineage-level birth/death outcome difference 的 bounded consequence（v0.270 为 5/8，只作描述性并列）；两臂 newborn learned-delta reset 逐条通过，结果仍不是 acquired heredity。该结果是初步可重复性支持，不关闭 Learning 门或 Selection 门；natural E6 producer/co-exposure、fitness/lifecycle selection qualification 与催化筛选保持独立，催化筛选继续 HOLD。任何后续 qualification 方向必须另立合同，不得合并或挑选两次 panel 的子集。"
+    },
+    {
+      "issue_id": "ISSUE-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT-REPLICATION",
+      "status": "RESOLVED_FRESH_SEED_ORDINARY_PLASTICITY_CAUSAL_CUT_DIVERGENCE_REPLICATED_IN_SUBSET",
+      "question": "在不改 shared runtime、cut 语义与执行路径的前提下，v0.269 在固定 seeds 上识别的 ordinary-plasticity 成对自然轨迹发散信号（4/8 subset）是否在未使用过的新鲜 seeds 上再次出现？",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBJECT-NNLIFE-REPL-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "SUPPORTED_FRESH_SUBSET_ORDINARY_UPDATE_EXPOSURE",
+          "statement": "fresh panel 保留 ordinary feedback ingress 与 enabled 配置；7/8 intact source 出现 ordinary graph-plasticity update，普通 feedback exposure 在新鲜样本上仍然常见；唯一无 update 的 source 不被改写为 negative。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT-REPLICATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBJECT-NNLIFE-REPL-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "SUPPORTED_EXISTING_OWNERS_WITHOUT_RUNTIME_CHANGE",
+          "statement": "复现只在既有 execute_activation 边界注入同一 write cut，执行路径、graph initializer、world、policy、settlement 均与 v0.269 相同；不需要也不准入任何新 shared-runtime owner。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT-REPLICATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBJECT-NNLIFE-REPL-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NOT_TESTED_VALUE_NEUTRAL_REPLICATION",
+          "statement": "复现不注入或测量 Goal、value、reward、usefulness、comparison 或 completion；轨迹发散的重复出现不是内生价值证据。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT-REPLICATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBJECT-NNLIFE-REPL-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_WITHIN_GENERATION_TRAJECTORY_ONLY",
+          "statement": "本 panel 只观察同一 generation 内的成对轨迹发散，不测量跨代 lineage outcome、fitness 或 selection coefficient；Selection 门由 v0.270/v0.273/v0.274 线独立评估。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT-REPLICATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBJECT-NNLIFE-REPL-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "SUPPORTED_FRESH_PAIRED_CUT_IDENTIFIABILITY_IN_SUBSET",
+          "statement": "8/8 fresh pair 保持 initial graph hash 与 lifecycle-safe execution（capacity=64/retention=48 preflight），cut 累计 zero-write 全部成立；6/8 pair 的 per-tick candidate/stable-entity 轨迹发散可由同一合同识别。首次尝试在 base 默认 capacity=12 下于任何结果前触发已知 ancestry fail-closed，preflight 为观察前预注册修正。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT-REPLICATION"
+          ],
+          "next_experiment_ids": []
+        }
+      ],
+      "note": "v0.275 在未使用过的 seeds 91701..91708 上以同一冻结合同与执行路径复现 v0.269：6/8 fresh pairs 识别已有 ordinary plasticity 的 bounded 因果轨迹贡献（v0.269 为 4/8，只作描述性并列）。该结果是 Learning 门证据链内 lifetime-learning causal-cut 单元的初步可重复性支持，不关闭 Learning 门或 Selection 门；E6 causal learning、natural producer/co-exposure、fitness/lifecycle selection qualification 与催化筛选保持独立，催化筛选继续 HOLD。任何后续 qualification 方向必须另立合同，不得合并或挑选两次 panel 的子集。"
     }
   ],
   "mechanism_proposals": [
