@@ -2290,22 +2290,22 @@
       "question": "Can the unified entity-local Subject Graph preserve a Goal through infeasible candidates, use ordered cognition operations plus bounded entity/relation references to traverse X/Y reproduction -> energy residual -> A insufficient -> B viable, and learn to compress the deep chain without oracle targets or designer value?",
       "competing_explanations": [
         {
-      "id": "HYP-SUBNNR0-A-EXPOSURE",
-      "class": "A_signal_exposure_insufficient",
-      "status": "NEUTRAL_PARTNER_FACT_INGRESS_COMPONENT_CLOSED_OTHER_EXPOSURE_GAPS_OPEN",
-      "statement": "R2 closes the bounded neutral ingress of current masked partner identity/energy and provenance-resolved identity/relation references into the unified graph. v0.225/v0.227 close selected explicit provenance ingestion, and v0.228 retains graph-emitted candidate target identity across activation refresh without writing current facts; complete candidate result/residual exposure and semantic comparison remain open, with no adapter or value label admitted.",
-      "evidence_ids": [
-        "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
-        "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
-        "EVID-SUBJECT-NN-CANDIDATE-RESULT-NEUTRAL-PERSISTENCE"
+          "id": "HYP-SUBNNR0-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "NEUTRAL_PARTNER_FACT_INGRESS_COMPONENT_CLOSED_OTHER_EXPOSURE_GAPS_OPEN",
+          "statement": "R2 closes the bounded neutral ingress of current masked partner identity/energy and provenance-resolved identity/relation references into the unified graph. v0.225/v0.227 close selected explicit provenance ingestion, and v0.228 retains graph-emitted candidate target identity across activation refresh without writing current facts; complete candidate result/residual exposure and semantic comparison remain open, with no adapter or value label admitted.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
+            "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
+            "EVID-SUBJECT-NN-CANDIDATE-RESULT-NEUTRAL-PERSISTENCE"
           ],
-      "next_experiment_ids": []
+          "next_experiment_ids": []
         },
-      {
-      "id": "HYP-SUBNNR0-B-OWNER",
-      "class": "B_owner_missing",
+        {
+          "id": "HYP-SUBNNR0-B-OWNER",
+          "class": "B_owner_missing",
           "status": "MINIMAL_TRANSPORT_PREMASK_EXCHANGE_CONTROL_SUPPORTED_GENERAL_OPERATOR_OPEN",
-      "statement": "R1 closes the graph-order-preserving operation/fixed-budget route and R2 closes the bounded neutral entity/relation reference owner and ingress. v0.223.0 closes the minimum candidate-compatible world transport carrying stable target identity, bounded arguments and provenance through ordinary settlement with stale/dead/lifecycle fail-closed behavior. v0.224.0 adds only a default-off factual pre-mask residual route and signed SHARE energy/raw-resource control with ordinary capacity arbitration; v0.228.0 reuses the R2 owner to retain graph candidate target identity without current-fact fabrication; v0.232.0 closes strict ordered ThoughtEvent ancestry eviction/validation; v0.241.0 carries complete explicit relation provenance through candidate/residual/intent/snapshot/event while preserving legacy half-pair unavailable semantics. v0.242 source review then finds a narrower generic owner gap: an emitted ordered operation with cognition content but no Action candidate receives no owner-issued ObjectiveItem identity and cannot continue at the next activation. These remain fallback/control seams. Automatic recall-to-working-set ingestion, generic operation routing beyond Shared Recall, candidate comparison, persistent Goal/residual ownership and request/contest/transfer semantics remain open generic owner gaps rather than evidence for a semantic solver network.",
+          "statement": "R1 closes the graph-order-preserving operation/fixed-budget route and R2 closes the bounded neutral entity/relation reference owner and ingress. v0.223.0 closes the minimum candidate-compatible world transport carrying stable target identity, bounded arguments and provenance through ordinary settlement with stale/dead/lifecycle fail-closed behavior. v0.224.0 adds only a default-off factual pre-mask residual route and signed SHARE energy/raw-resource control with ordinary capacity arbitration; v0.228.0 reuses the R2 owner to retain graph candidate target identity without current-fact fabrication; v0.232.0 closes strict ordered ThoughtEvent ancestry eviction/validation; v0.241.0 carries complete explicit relation provenance through candidate/residual/intent/snapshot/event while preserving legacy half-pair unavailable semantics. v0.242 source review then finds a narrower generic owner gap: an emitted ordered operation with cognition content but no Action candidate receives no owner-issued ObjectiveItem identity and cannot continue at the next activation. These remain fallback/control seams. Automatic recall-to-working-set ingestion, generic operation routing beyond Shared Recall, candidate comparison, persistent Goal/residual ownership and request/contest/transfer semantics remain open generic owner gaps rather than evidence for a semantic solver network.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2315,7 +2315,7 @@
             "EVID-SUBJECT-NN-CANDIDATE-RESULT-NEUTRAL-PERSISTENCE",
             "EVID-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE"
           ],
-        "next_experiment_ids": []
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNR0-C-VALUE",
@@ -2340,15 +2340,15 @@
           "next_experiment_ids": []
         },
         {
-      "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
-      "class": "E_task_not_identifiable",
-      "status": "R2_STRUCTURAL_CONTROLS_SUPPORTED_FULL_CHAIN_CONTROLS_REQUIRED",
-      "statement": "R2 component tests show entity/relation slot permutation, availability reversal, missing/stale identity, owner remap and ambiguous structural emissions do not let the adapter fix A/B. Full-chain memory/credit cuts, held outcome and cognition-depth controls remain required because current observation or a future candidate fixture could still reveal B.",
-      "evidence_ids": [
-        "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
-        "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT"
+          "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "R2_STRUCTURAL_CONTROLS_SUPPORTED_FULL_CHAIN_CONTROLS_REQUIRED",
+          "statement": "R2 component tests show entity/relation slot permutation, availability reversal, missing/stale identity, owner remap and ambiguous structural emissions do not let the adapter fix A/B. Full-chain memory/credit cuts, held outcome and cognition-depth controls remain required because current observation or a future candidate fixture could still reveal B.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
+            "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT"
           ],
-      "next_experiment_ids": []
+          "next_experiment_ids": []
         }
       ]
     },
@@ -2375,18 +2375,18 @@
           ],
           "next_experiment_ids": []
         },
-      {
-        "id": "HYP-SUBNNE6PROBE-B-OWNER",
-        "class": "B_owner_missing",
-        "status": "RESOLVED_BOUNDED_DEFAULT_OFF_LIFECYCLE_COMPONENT",
-        "statement": "P0 accounting is now separated into runtime-owned matched/staged/consumed counters. v0.260 identified the whole-snapshot/single-slot gap, and v0.261 supplies a default-off per-match lifecycle envelope in the existing E3/E4/E5 owners; parameterized evaluation context remains a separate owner gap.",
-        "evidence_ids": [
-          "EVID-SUBJECT-NN-E6-CONTINUOUS-PROBE",
-          "EVID-SUBJECT-NN-E6-COMPONENT",
-          "EVID-SUBJECT-NN-E6-CARRIER-STAGING-LIFETIME-AUDIT",
-          "EVID-SUBJECT-NN-E6-CARRIER-LIFETIME-IMPLEMENTATION"
-        ],
-        "next_experiment_ids": []
+        {
+          "id": "HYP-SUBNNE6PROBE-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "RESOLVED_BOUNDED_DEFAULT_OFF_LIFECYCLE_COMPONENT",
+          "statement": "P0 accounting is now separated into runtime-owned matched/staged/consumed counters. v0.260 identified the whole-snapshot/single-slot gap, and v0.261 supplies a default-off per-match lifecycle envelope in the existing E3/E4/E5 owners; parameterized evaluation context remains a separate owner gap.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-E6-CONTINUOUS-PROBE",
+            "EVID-SUBJECT-NN-E6-COMPONENT",
+            "EVID-SUBJECT-NN-E6-CARRIER-STAGING-LIFETIME-AUDIT",
+            "EVID-SUBJECT-NN-E6-CARRIER-LIFETIME-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNE6PROBE-C-VALUE",
@@ -2408,21 +2408,21 @@
           ],
           "next_experiment_ids": []
         },
-      {
-        "id": "HYP-SUBNNE6PROBE-E-IDENTIFIABILITY",
-        "class": "E_task_not_identifiable",
-        "status": "RESOLVED_BOUNDED_FAIL_CLOSED_LIFECYCLE_COMPONENT",
-        "statement": "The former aggregate updated-target and shape-inferred row ambiguities are closed by explicit counters/schema-v2 bounds. v0.261 makes matched subset, serial, tick, ordinal, row and owner identity identifiable at the lifecycle boundary; natural evaluation-context exposure and learning remain untested.",
-        "evidence_ids": [
-          "EVID-SUBJECT-NN-E6-CONTINUOUS-PROBE",
-          "EVID-SUBJECT-NN-E6-COMPONENT",
-          "EVID-SUBJECT-NN-E6-CARRIER-STAGING-LIFETIME-AUDIT",
-          "EVID-SUBJECT-NN-E6-CARRIER-LIFETIME-IMPLEMENTATION"
-        ],
-        "next_experiment_ids": []
+        {
+          "id": "HYP-SUBNNE6PROBE-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "RESOLVED_BOUNDED_FAIL_CLOSED_LIFECYCLE_COMPONENT",
+          "statement": "The former aggregate updated-target and shape-inferred row ambiguities are closed by explicit counters/schema-v2 bounds. v0.261 makes matched subset, serial, tick, ordinal, row and owner identity identifiable at the lifecycle boundary; natural evaluation-context exposure and learning remain untested.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-E6-CONTINUOUS-PROBE",
+            "EVID-SUBJECT-NN-E6-COMPONENT",
+            "EVID-SUBJECT-NN-E6-CARRIER-STAGING-LIFETIME-AUDIT",
+            "EVID-SUBJECT-NN-E6-CARRIER-LIFETIME-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": []
         }
       ],
-  "note": "Governance started at P0: keep the probe recording-only and preserve the matched=0 negative. P0 accounting/row integrity and the bounded shared-runtime per-match lifecycle component are now closed default-off; v0.261 does not provide parameterized evaluation context, natural E6 consumption, emission learning, Goal/value, candidate comparison/selection or catalytic qualification. Any natural follow-up still requires a separate parameterized world-intent/evaluation contract and independent exposure, learning and selection evidence."
+      "note": "Governance started at P0: keep the probe recording-only and preserve the matched=0 negative. P0 accounting/row integrity and the bounded shared-runtime per-match lifecycle component are now closed default-off; v0.261 does not provide parameterized evaluation context, natural E6 consumption, emission learning, Goal/value, candidate comparison/selection or catalytic qualification. Any natural follow-up still requires a separate parameterized world-intent/evaluation contract and independent exposure, learning and selection evidence."
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-NATURAL-TRAJECTORY",
@@ -2445,7 +2445,7 @@
           "id": "HYP-SUBNNNATURAL-B-OWNER",
           "class": "B_owner_missing",
           "status": "SUPPORTED_RECORDING_OWNER_GENERIC_OPERATOR_RELATION_GAPS_OPEN",
-      "statement": "正式 panel 已能通过 live working-set explicit event/source/target sidecar 记录 2,626 条 relation-bound candidate，但 relation bridge=0、relation context unavailable=15,675；v0.241 又将完整 relation sidecar 沿 candidate/residual/intent/snapshot/event 传播并对旧半配对 target 保持 unavailable 兼容。这关闭 recording/carrier seam，不关闭 relation inference/consumer、candidate comparison 或 request/contest/transfer operator。现有中性 target/argument transport 与窄 SHARE/pre-mask control 不能以 X/Y 专用 route 代替。",
+          "statement": "正式 panel 已能通过 live working-set explicit event/source/target sidecar 记录 2,626 条 relation-bound candidate，但 relation bridge=0、relation context unavailable=15,675；v0.241 又将完整 relation sidecar 沿 candidate/residual/intent/snapshot/event 传播并对旧半配对 target 保持 unavailable 兼容。这关闭 recording/carrier seam，不关闭 relation inference/consumer、candidate comparison 或 request/contest/transfer operator。现有中性 target/argument transport 与窄 SHARE/pre-mask control 不能以 X/Y 专用 route 代替。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-NATURAL-TRAJECTORY-OBSERVATION",
             "EVID-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
@@ -2637,7 +2637,7 @@
           "id": "HYP-SUBNNWORLD-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
           "status": "P1_FEEDBACK_CONTEXT_SUPPORTED_GENERIC_EXPOSURE_OPEN",
-            "statement": "The ordinary resolver and ObjectiveEvent contained target, argument, resolution and physical facts that were not exposed together with the pre-mask residual/item view at the next activation. v0.237 adds and validates a schema-gated exact parent-bound event/tick/success context; the v0.238 fixed panel and wider v0.239 observer expose limited target-address variation but no identifiable failure/residual-conditioned switch. v2 analysis shows every unavailable residual is a source-tick sidecar absence, with no exact-key missing, target-mismatch or duplicate-key evidence; producer/lifecycle exposure remains open rather than being inferred from either zero or nonzero transition counts.",
+          "statement": "The ordinary resolver and ObjectiveEvent contained target, argument, resolution and physical facts that were not exposed together with the pre-mask residual/item view at the next activation. v0.237 adds and validates a schema-gated exact parent-bound event/tick/success context; the v0.238 fixed panel and wider v0.239 observer expose limited target-address variation but no identifiable failure/residual-conditioned switch. v2 analysis shows every unavailable residual is a source-tick sidecar absence, with no exact-key missing, target-mismatch or duplicate-key evidence; producer/lifecycle exposure remains open rather than being inferred from either zero or nonzero transition counts.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-WORLD-INTENT-SOURCE-REVIEW",
             "EVID-SUBJECT-NN-WORLD-INTENT-PARENT-PROVENANCE",
@@ -2654,7 +2654,7 @@
           "id": "HYP-SUBNNWORLD-B-OWNER",
           "class": "B_owner_missing",
           "status": "P1_FEEDBACK_CONTEXT_OWNER_SUPPORTED_GENERIC_OPERATOR_OPEN",
-            "statement": "The fallback residual parent-provenance omission is closed by v0.236, and v0.237 admits only a reusable exact parent-bound feedback-context owner on existing ObjectiveItems. The v0.238 observer found 79 identity-bound failures but no later different-target emission; v0.239 finds only a small neutral transition trace with no failure/residual conditioning. v2 analysis narrows the incomplete residual sidecars to source-tick absence (exact-key missing, target-mismatch and duplicate-key evidence are zero), but does not identify the producer/lifecycle cause. This does not authorize a target-specific operator. No generic request/contest/transfer/reproduction operator is admitted; existing SHARE and inherited SubjectObjectIntentSystem remain narrow/control boundaries.",
+          "statement": "The fallback residual parent-provenance omission is closed by v0.236, and v0.237 admits only a reusable exact parent-bound feedback-context owner on existing ObjectiveItems. The v0.238 observer found 79 identity-bound failures but no later different-target emission; v0.239 finds only a small neutral transition trace with no failure/residual conditioning. v2 analysis narrows the incomplete residual sidecars to source-tick absence (exact-key missing, target-mismatch and duplicate-key evidence are zero), but does not identify the producer/lifecycle cause. This does not authorize a target-specific operator. No generic request/contest/transfer/reproduction operator is admitted; existing SHARE and inherited SubjectObjectIntentSystem remain narrow/control boundaries.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-WORLD-INTENT-SOURCE-REVIEW",
             "EVID-SUBJECT-NN-WORLD-INTENT-PARENT-PROVENANCE",
@@ -2694,7 +2694,7 @@
           "id": "HYP-SUBNNWORLD-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
           "status": "P1_TARGET_SWITCH_NOT_IDENTIFIED_NO_HARD_GATE",
-            "statement": "A candidate/feedback record can still be explained by current observation, inherited narrow SHARE semantics, harness-side target choice or target lifecycle changes. The v0.238 observer requires a unique stable proposer join and found zero target switches, while v0.239 finds 16 folded transitions but no identifiable failure/residual conditioning and 1,885 unavailable residual sidecars. v2 shows all unavailable entries are source-tick sidecar absence, without exact-key mismatch or ambiguity, but does not prove why the producer/lifecycle seam omitted them; these remain identifiability/exposure observations, not proof that the chain can or cannot occur. Exact item/target/argument/ordinal joins, stale/dead/row-drift/lifecycle fail-closed behavior and observer-only natural-chain notes remain required; X/Y→A→B is not a generation or qualification gate.",
+          "statement": "A candidate/feedback record can still be explained by current observation, inherited narrow SHARE semantics, harness-side target choice or target lifecycle changes. The v0.238 observer requires a unique stable proposer join and found zero target switches, while v0.239 finds 16 folded transitions but no identifiable failure/residual conditioning and 1,885 unavailable residual sidecars. v2 shows all unavailable entries are source-tick sidecar absence, without exact-key mismatch or ambiguity, but does not prove why the producer/lifecycle seam omitted them; these remain identifiability/exposure observations, not proof that the chain can or cannot occur. Exact item/target/argument/ordinal joins, stale/dead/row-drift/lifecycle fail-closed behavior and observer-only natural-chain notes remain required; X/Y→A→B is not a generation or qualification gate.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-WORLD-INTENT-SOURCE-REVIEW",
             "EVID-SUBJECT-NN-WORLD-INTENT-PARENT-PROVENANCE",
@@ -2909,7 +2909,9 @@
           "class": "A_signal_exposure_insufficient",
           "status": "RESOLVED_ADDRESSED_CONSUMER_EXPOSURE",
           "statement": "The graph and working-set owner already emit/resolve an address, but the request adapter drops it before Shared Recall.",
-          "evidence_ids": ["EVID-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER-AUDIT"],
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER-AUDIT"
+          ],
           "next_experiment_ids": []
         },
         {
@@ -2917,7 +2919,9 @@
           "class": "B_owner_missing",
           "status": "RESOLVED_REUSE_EXISTING_RECALL_OWNER",
           "statement": "The existing ThoughtEvent arena already stores entity tags and relation event provenance; no new memory or selector owner is justified.",
-          "evidence_ids": ["EVID-SUBJECT-NN-R4-CANDIDATE-RELATION-PROVENANCE-CARRIER"],
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-R4-CANDIDATE-RELATION-PROVENANCE-CARRIER"
+          ],
           "next_experiment_ids": []
         },
         {
@@ -2925,7 +2929,9 @@
           "class": "C_value_system_absent",
           "status": "NOT_TESTED_NEUTRAL_ADDRESS_ONLY",
           "statement": "Address filtering is provenance exposure only and does not test Goal relevance, residual value, reward or completion.",
-          "evidence_ids": ["EVID-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER-IMPLEMENTATION"],
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER-IMPLEMENTATION"
+          ],
           "next_experiment_ids": []
         },
         {
@@ -2933,7 +2939,9 @@
           "class": "D_selection_pressure_insufficient",
           "status": "NOT_TESTED_COMPONENT_ONLY",
           "statement": "The route changes neither similarity ranking nor graph emission order and makes no lifetime-learning claim.",
-          "evidence_ids": ["EVID-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER-IMPLEMENTATION"],
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER-IMPLEMENTATION"
+          ],
           "next_experiment_ids": []
         },
         {
@@ -2941,7 +2949,9 @@
           "class": "E_task_not_identifiable",
           "status": "RESOLVED_FAIL_CLOSED_IDENTITY_CONTROLS",
           "statement": "Without explicit provenance intersection and invalid-address fail-closed controls, recall could silently broaden to unrelated history.",
-          "evidence_ids": ["EVID-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER-AUDIT"],
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-ADDRESSED-RECALL-CONSUMER-AUDIT"
+          ],
           "next_experiment_ids": []
         }
       ],
@@ -3321,26 +3331,26 @@
         {
           "id": "HYP-SUBNNE6NATURAL-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-      "status": "SUPPORTED_OPERATION_LEVEL_COEXPOSURE_GAP",
-      "statement": "v0.262 的 8×64 recording-only panel 记录到 471 条 target-addressed candidate 与 1,462 条带非负 argument 的 candidate，但同一 candidate 的交集为 0；v0.264 进一步在 15,861 个 emitted operation rows 中观察到 597 个 entity+argument、1,462 个 exact Action+argument，但 entity+exactly-one Action+exactly-one argument 仍为 0。自然 producer 没有把 E4 所需的三类中性结构在同一 operation row 联合暴露。",
-      "evidence_ids": [
-        "EVID-SUBJECT-NN-E6-NATURAL-EXPOSURE",
-        "EVID-SUBJECT-NN-E6-NATURAL-PRODUCER-AUDIT"
-      ],
+          "status": "SUPPORTED_OPERATION_LEVEL_COEXPOSURE_GAP",
+          "statement": "v0.262 的 8×64 recording-only panel 记录到 471 条 target-addressed candidate 与 1,462 条带非负 argument 的 candidate，但同一 candidate 的交集为 0；v0.264 进一步在 15,861 个 emitted operation rows 中观察到 597 个 entity+argument、1,462 个 exact Action+argument，但 entity+exactly-one Action+exactly-one argument 仍为 0。自然 producer 没有把 E4 所需的三类中性结构在同一 operation row 联合暴露。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-E6-NATURAL-EXPOSURE",
+            "EVID-SUBJECT-NN-E6-NATURAL-PRODUCER-AUDIT"
+          ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNE6NATURAL-B-OWNER",
           "class": "B_owner_missing",
-      "status": "NARROW_OWNER_VALIDATED_NATURAL_PRODUCER_GAP_RECORDED",
-      "statement": "v0.263 的 supplied-fixture contract 已确认现有窄 SHARE world owner 能在 context 已提供时保持 target+argument 并进入 ObjectiveEvent/E4 exact binding；v0.264 又确认每个 candidate key 都能回溯到同 tick emitted operation，未发现 row-local transport 丢失；v0.265 controlled contract 进一步确认 supplied target sidecar 下既有 E4/E6 owner 可完成一次 downstream staging/consumption；v0.267 又在相同 supplied-context 边界下确认两个连续 serial 的 E6 carrier 可分别在下一 activation 精确消费。当前 natural path 仍没有能自然产生并保持同一 operation row 联合 context 的 producer，不能把 controlled contract 当作 natural exposure，也不能用放宽 join 或 observer 回流替代。",
+          "status": "NARROW_OWNER_VALIDATED_NATURAL_PRODUCER_GAP_RECORDED",
+          "statement": "v0.263 的 supplied-fixture contract 已确认现有窄 SHARE world owner 能在 context 已提供时保持 target+argument 并进入 ObjectiveEvent/E4 exact binding；v0.264 又确认每个 candidate key 都能回溯到同 tick emitted operation，未发现 row-local transport 丢失；v0.265 controlled contract 进一步确认 supplied target sidecar 下既有 E4/E6 owner 可完成一次 downstream staging/consumption；v0.267 又在相同 supplied-context 边界下确认两个连续 serial 的 E6 carrier 可分别在下一 activation 精确消费。当前 natural path 仍没有能自然产生并保持同一 operation row 联合 context 的 producer，不能把 controlled contract 当作 natural exposure，也不能用放宽 join 或 observer 回流替代。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-E6-CARRIER-LIFETIME-IMPLEMENTATION",
-        "EVID-SUBJECT-NN-E6-NATURAL-EXPOSURE",
-        "EVID-SUBJECT-NN-PARAMETERIZED-EVALUATION-CONTEXT",
-        "EVID-SUBJECT-NN-E6-NATURAL-PRODUCER-AUDIT",
-        "EVID-SUBJECT-NN-E6-CONTROLLED-EXPOSURE-CONSUMPTION",
-        "EVID-SUBJECT-NN-E6-REPEATED-CONSUMPTION-LIFETIME"
+            "EVID-SUBJECT-NN-E6-NATURAL-EXPOSURE",
+            "EVID-SUBJECT-NN-PARAMETERIZED-EVALUATION-CONTEXT",
+            "EVID-SUBJECT-NN-E6-NATURAL-PRODUCER-AUDIT",
+            "EVID-SUBJECT-NN-E6-CONTROLLED-EXPOSURE-CONSUMPTION",
+            "EVID-SUBJECT-NN-E6-REPEATED-CONSUMPTION-LIFETIME"
           ],
           "next_experiment_ids": []
         },
@@ -3369,17 +3379,17 @@
         {
           "id": "HYP-SUBNNE6NATURAL-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-      "status": "SUPPORTED_ROW_LOCAL_RECONCILIATION_NO_JOINT_CONTEXT",
-      "statement": "既有 E4 contract 对 target_entity_id、argument_coordinate 与 residual 的联合 exact match 保持 fail-closed；v0.264 中所有 5,770 个 candidate key 都能回溯到同 tick emitted operation，但 entity+exactly-one Action+exactly-one argument 仍为 0，因此当前 natural 联合 context 不能被 row、ordinal、ordinary success/failure 或 residual 猜测出来。v0.267 只证明 supplied context 下 carrier structural identity 可重复保留，不能替代 natural exposure。",
+          "status": "SUPPORTED_ROW_LOCAL_RECONCILIATION_NO_JOINT_CONTEXT",
+          "statement": "既有 E4 contract 对 target_entity_id、argument_coordinate 与 residual 的联合 exact match 保持 fail-closed；v0.264 中所有 5,770 个 candidate key 都能回溯到同 tick emitted operation，但 entity+exactly-one Action+exactly-one argument 仍为 0，因此当前 natural 联合 context 不能被 row、ordinal、ordinary success/failure 或 residual 猜测出来。v0.267 只证明 supplied context 下 carrier structural identity 可重复保留，不能替代 natural exposure。",
           "evidence_ids": [
-        "EVID-SUBJECT-NN-E6-NATURAL-EXPOSURE",
-        "EVID-SUBJECT-NN-E6-NATURAL-PRODUCER-AUDIT",
-        "EVID-SUBJECT-NN-E6-REPEATED-CONSUMPTION-LIFETIME"
+            "EVID-SUBJECT-NN-E6-NATURAL-EXPOSURE",
+            "EVID-SUBJECT-NN-E6-NATURAL-PRODUCER-AUDIT",
+            "EVID-SUBJECT-NN-E6-REPEATED-CONSUMPTION-LIFETIME"
           ],
           "next_experiment_ids": []
         }
       ],
-    "note": "v0.262 是 study-local recording-only exposure boundary，不是 learning/selection negative；v0.263 已验证 context 已提供时的窄 owner transport，v0.264 的 operation-level audit 进一步支持 natural producer/co-exposure gap 并排除 candidate key transport 丢失，v0.265 验证一次 controlled downstream staging/consumption，v0.267 验证两个连续 serial 的 controlled lifecycle consumption。natural joint exposure 仍未解决；natural lifetime learning 与客观 lifecycle selection 仍未测试；后续须保持三条独立证据链，不得放宽 E4 join、回流 observer accounting、注入 Goal/value/reward 或新增 selector。"
+      "note": "v0.262 是 study-local recording-only exposure boundary，不是 learning/selection negative；v0.263 已验证 context 已提供时的窄 owner transport，v0.264 的 operation-level audit 进一步支持 natural producer/co-exposure gap 并排除 candidate key transport 丢失，v0.265 验证一次 controlled downstream staging/consumption，v0.267 验证两个连续 serial 的 controlled lifecycle consumption。natural joint exposure 仍未解决；natural lifetime learning 与客观 lifecycle selection 仍未测试；后续须保持三条独立证据链，不得放宽 E4 join、回流 observer accounting、注入 Goal/value/reward 或新增 selector。"
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-E6-SUPPORT-MEDIATION",
@@ -3728,6 +3738,64 @@
         }
       ],
       "note": "v0.275 在未使用过的 seeds 91701..91708 上以同一冻结合同与执行路径复现 v0.269：6/8 fresh pairs 识别已有 ordinary plasticity 的 bounded 因果轨迹贡献（v0.269 为 4/8，只作描述性并列）。该结果是 Learning 门证据链内 lifetime-learning causal-cut 单元的初步可重复性支持，不关闭 Learning 门或 Selection 门；E6 causal learning、natural producer/co-exposure、fitness/lifecycle selection qualification 与催化筛选保持独立，催化筛选继续 HOLD。任何后续 qualification 方向必须另立合同，不得合并或挑选两次 panel 的子集。"
+    },
+    {
+      "issue_id": "ISSUE-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION-REPLICATION",
+      "status": "RESOLVED_FRESH_SEED_STRUCTURAL_INHERITANCE_CROSS_GENERATION_CONSEQUENCE_REPLICATED_IN_SUBSET",
+      "question": "在不改 shared runtime、cut 语义与解释门的前提下，v0.273 在固定 seeds 上识别的结构继承成对自然跨代 outcome consequence（8/8）是否在未使用过的新鲜 seeds 上再次出现？",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBJECT-NN-SI-REPL-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "SUPPORTED_LIFECYCLE_SAFE_STRUCTURAL_CUT_EXPOSURE_FRESH",
+          "statement": "8/8 fresh source 完成 capacity=64、retention=48 的 lifecycle-safe panel；8/8 cut source 都有 accepted birth 且至少一个 newborn structural hash 改变（每 source 30–36 个 changed births）。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION-REPLICATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBJECT-NN-SI-REPL-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "SUPPORTED_EXISTING_STRUCTURAL_BIRTH_OWNER",
+          "statement": "既有 birth owner 在 intact 臂逐条复制 structural arrays，在 cut 臂走 initialize_rows；parent-child identity 与 newborn learned-delta reset 在两臂均可核验，不需要新的 shared-runtime owner。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION-REPLICATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBJECT-NN-SI-REPL-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NOT_TESTED_VALUE_NEUTRAL_STRUCTURAL_REPLICATION",
+          "statement": "本 panel 不注入或测量 Goal、value、reward、usefulness、comparison 或 completion；结构继承 outcome difference 的重复出现不是内生价值证据。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION-REPLICATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBJECT-NN-SI-REPL-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "PARTIAL_REPEATABILITY_SIGNAL_NOT_SELECTION_QUALIFICATION",
+          "statement": "8/8 fresh pair 再次出现结构 cut 与 lineage-level birth/death outcome difference（reference v0.273 亦为 8/8，只作描述性并列）；但两次 panel 均未冻结 fitness、长期 selection coefficient、跨代 enrichment 或催化资格合同，Selection 门仍未关闭。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION-REPLICATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBJECT-NN-SI-REPL-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "SUPPORTED_FRESH_PAIRED_STRUCTURAL_CUT_IDENTIFIABILITY",
+          "statement": "8/8 fresh pair 保持 initial graph/state identity、lifecycle-safe execution、parent-child identity 与 learned-delta reset；每个 cut source 的 changed_count 为 30–36 且 outcome difference 可由同一合同识别。all_changed 只作诊断，不是准入门。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION-REPLICATION"
+          ],
+          "next_experiment_ids": []
+        }
+      ],
+      "note": "v0.276 在未使用过的 seeds 91801..91808 上以同一冻结合同复现 v0.273：8/8 fresh pairs 识别已有 structural inheritance 对普通跨代 lineage outcome 的 bounded consequence（与 v0.273 相同强度，只作描述性并列）；两臂 newborn learned-delta reset 逐条通过，结果仍不是 acquired heredity。该结果是 Selection 门证据链内结构继承单元的初步可重复性支持，不关闭 Selection 门；natural joint producer/co-exposure（Exposure 门）、fitness/lifecycle selection qualification 与催化筛选保持独立，催化筛选继续 HOLD。任何后续 qualification 方向必须另立合同，不得合并或挑选多次 panel 的子集。"
     }
   ],
   "mechanism_proposals": [
@@ -4605,9 +4673,9 @@
       ],
       "note": "v0.253 relation-context mechanism admission is limited to neutral input exposure and identifiability; it does not authorize relation inference, Goal, comparison, solver, value or a dedicated operator, and natural X/Y, OA0 live rerun and lightweight report remain HOLD."
     },
-  {
-    "id": "MECH-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY",
-    "status": "COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+    {
+      "id": "MECH-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
       "mechanism_kind": "route",
       "statement": "Investigate whether one bounded, generic provenance carrier can join a retained ObjectiveItem with its source ThoughtEvent or latent operation identity through existing runtime owners, while keeping tokens, semantic labels and lifecycle fields out of neural floats.",
       "unexplained_observation_evidence_ids": [
@@ -4622,12 +4690,12 @@
         "existing_mechanisms_inadequate_reason": "The existing ObjectiveItem and ThoughtEvent owners allocate identities on separate commit paths, and source-neutral audit confirms no current request, item input or retained generic field can exact-join them. The admitted route therefore carries the owner-issued item handle through pending metadata and binds only to the event ID returned by the successful same-tick arena commit."
       },
       "next_experiment_id": "SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER",
-    "evidence_ids": [
-      "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY-AUDIT",
-      "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER-ADMISSION",
-      "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER-IMPLEMENTATION"
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY-AUDIT",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER-ADMISSION",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER-IMPLEMENTATION"
       ],
-    "note": "v0.256 implementation supports only the neutral structural carrier: existing owners return exact item handles, pending subset/merge preserves them, and successful same-tick internal/final ThoughtEvent commits bind the exact event ID. Focused lifecycle/legacy regressions, compileall, governance/version checks and the shared-runtime bounded FULL pass; source identity remains sidecar-only and lifecycle/checkpoint/clone/legacy fail-closed controls hold. The FULL used d3b63096 to isolate pre-existing main commit-cohesion violations; natural X/Y, OA0 live rerun and lightweight report remain HOLD."
+      "note": "v0.256 implementation supports only the neutral structural carrier: existing owners return exact item handles, pending subset/merge preserves them, and successful same-tick internal/final ThoughtEvent commits bind the exact event ID. Focused lifecycle/legacy regressions, compileall, governance/version checks and the shared-runtime bounded FULL pass; source identity remains sidecar-only and lifecycle/checkpoint/clone/legacy fail-closed controls hold. The FULL used d3b63096 to isolate pre-existing main commit-cohesion violations; natural X/Y, OA0 live rerun and lightweight report remain HOLD."
     },
     {
       "id": "MECH-SUBJECT-NN-OBJECTIVE-FACT-ADAPTER-AUDIT",

@@ -1,0 +1,118 @@
+{
+  "schema": "se-subject-vm-natural-structural-inheritance-cut-replication-target-v1",
+  "study_id": "SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CUT-REPLICATION",
+  "evidence_class": "DEVELOPMENT_NATURAL_STRUCTURAL_INHERITANCE_REPLICATION_AUDIT",
+  "replicates_study_id": "SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CUT-OBSERVABILITY",
+  "replication_reference": {
+    "base_target_sha256": "07eec3fb5206c41bdd936d4ff71e6e5228ffe32f3acc493786a8a2b6101b0c3f",
+    "base_panel_seeds": [
+      91501,
+      91502,
+      91503,
+      91504,
+      91505,
+      91506,
+      91507,
+      91508
+    ],
+    "base_identified_source_count": 8,
+    "descriptive_only": true,
+    "not_a_gate": true,
+    "no_threshold_or_rescue_derived_from_reference": true
+  },
+  "panel": {
+    "seeds": [
+      91801,
+      91802,
+      91803,
+      91804,
+      91805,
+      91806,
+      91807,
+      91808
+    ],
+    "ticks_per_source": 256,
+    "conditions": [
+      "intact",
+      "structural_inheritance_cut"
+    ],
+    "execution": "CPU; paired same-seed runs; result root project-external",
+    "seeds_are_fresh_and_unused": true,
+    "same_as_base_contract_panel": true
+  },
+  "lifecycle_preflight": {
+    "thought_event_capacity_per_subject": 64,
+    "thought_event_retention_ticks": 48,
+    "capacity_basis": "retention_ticks_plus_one_final_event_per_world_tick_plus_fixed_headroom",
+    "reference": "docs/迭代/v0.232_有序面板ThoughtEvent容量治理.md",
+    "fail_closed_on_ancestry_or_capacity_error": true
+  },
+  "observability_contract": {
+    "cut_effective_condition": "structural_cut_changed_count > 0",
+    "all_changed_is_diagnostic_only": true,
+    "per_birth_hash_comparison_recorded": true,
+    "no_effect_size_floor": true
+  },
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.276_自然结构继承跨代consequence新鲜种子复现合同.md",
+      "sha256": "36156fe3a96aed9ae62e9a3122ffdfee11bafd27815146fed89d648ab982c706"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_structural_inheritance_cut_replication_v1/README.md",
+      "sha256": "41e89331b7096b14cf17c3f3ca0e85b93870b1fd6d6d029f5662a7084090d0c1"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_structural_inheritance_cut_replication_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "f583fb963df464d03429d3c151052d0121d88da0eb38cb20105bf66cdec49c74"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_structural_inheritance_cut_replication_v1/contract.py",
+      "sha256": "460665ac445fb9a8ead5494d94c6b619e9dc6f92c9380357180766a8c4f4c020"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_structural_inheritance_cut_replication_v1/run_panel.py",
+      "sha256": "d8610840923d27dea1af996da09ef7054a2f9b9cefdcac5e17d38d77b4562b8b"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_structural_inheritance_cut_replication_v1/study.json",
+      "sha256": "6a288a7658490103326eb2a9df018865ae9a6b153a0dbe542e827693c14d3c3b"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_structural_inheritance_cut_replication_v1/test_contract.py",
+      "sha256": "cbce680b5262aa699f0d168418b2037a5d589d103ac73278c4c561fab45e9e26"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    }
+  ],
+  "intervention": {
+    "intact": "existing inherit_structure_on_birth=true path",
+    "structural_inheritance_cut": "study-local SubjectVMConfig inherit_structure_on_birth=false",
+    "shared_graph_initializer": true,
+    "shared_initial_entity_state": true,
+    "shared_world_seed": true,
+    "shared_policy_settlement_lifecycle": true,
+    "ordinary_feedback_ingress_unchanged": true,
+    "e6_lifecycle_enabled": false
+  },
+  "heredity_contract": {
+    "intact_structural_arrays_parent_copied": true,
+    "cut_newborn_uses_existing_initialize_rows": true,
+    "dynamic_state_not_inherited_claim": true,
+    "learned_node_edge_deltas_reset_at_birth": true,
+    "observer_fields_feed_back": false
+  },
+  "configuration_contract": {
+    "new_shared_runtime_owner": false,
+    "candidate_selection_or_ranking": false,
+    "goal_value_reward_inference": false,
+    "natural_e6_learning": false,
+    "fitness_qualification": false,
+    "lifecycle_selection_qualification": false,
+    "catalytic_qualification": false
+  },
+  "claim_boundary": "fresh-seed paired replication of the natural structural-inheritance cross-generation consequence audit only; no fitness, lifecycle selection, acquired learned-state heredity, lifetime learning or catalytic qualification",
+  "canonical_sha256": "cfb9f0c60d84681e29a71a707d4f6b613ec0304f1a32da7302f6176a83506c56"
+}

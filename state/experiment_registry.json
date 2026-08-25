@@ -3613,19 +3613,19 @@
         "EVID-SUBJECT-NN-WORLD-INTENT-ACTIVE-ROW-PROVENANCE",
         "EVID-SUBJECT-NN-CANDIDATE-RESULT-NEUTRAL-PERSISTENCE",
         "EVID-SUBJECT-NN-CANDIDATE-RESULT-FACT-PERSISTENCE",
-    "EVID-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE",
+        "EVID-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE",
         "EVID-SUBJECT-NN-WORLD-INTENT-SOURCE-REVIEW",
         "EVID-SUBJECT-NN-WORLD-INTENT-PARENT-PROVENANCE",
         "EVID-SUBJECT-NN-WORLD-INTENT-OBSERVER-PROVENANCE",
-    "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FEEDBACK-CONTEXT",
-    "EVID-SUBJECT-NN-WORLD-INTENT-CANDIDATE-TRAJECTORY-OBSERVER",
-    "EVID-SUBJECT-NN-OBJECTIVE-ITEM-EMISSION-ADDRESS"
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FEEDBACK-CONTEXT",
+        "EVID-SUBJECT-NN-WORLD-INTENT-CANDIDATE-TRAJECTORY-OBSERVER",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-EMISSION-ADDRESS"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
       "next_experiment_ids": [],
-  "interpretation": "The v0.223.0 minimum transport, v0.224.0 pre-mask/resource-exchange control, v0.228.0 candidate target identity persistence and v0.229.0 opt-in candidate-result fact persistence remain default-off world/SubjectVM substrate; v0.236 closes fallback parent-provenance omission and adds observer provenance, v0.237 adds only a schema-gated exact parent-bound settlement feedback context, and v0.239 widens observer coverage without widening the SubjectVM control surface. Ordinary resolver, arbitration, settlement and ObjectiveEvent remain authoritative; generic request/contest/transfer/reproduction semantics, candidate comparison, natural E6 consumption, persistent Goal and SubjectVM solver remain open. Existing narrow fixtures and recording-only paths remain fallback/control, and no natural X/Y→A→B claim is made.",
-  "result_summary": "v0.239 observer-side analysis retains ordinary/non-ordinary candidates and exact stable provenance: 17,431 identity-bound targeted candidates, 6 unjoinable, 16 folded transitions from 4 sources, zero negative-residual or ordinary-failure transitions, and 1,885 unavailable residual sidecars. This supports only a neutral exposure/identifiability observation; no Goal, priority, semantic stop, selector, second memory, solver, generic operator or natural capability qualification is admitted."
+      "interpretation": "The v0.223.0 minimum transport, v0.224.0 pre-mask/resource-exchange control, v0.228.0 candidate target identity persistence and v0.229.0 opt-in candidate-result fact persistence remain default-off world/SubjectVM substrate; v0.236 closes fallback parent-provenance omission and adds observer provenance, v0.237 adds only a schema-gated exact parent-bound settlement feedback context, and v0.239 widens observer coverage without widening the SubjectVM control surface. Ordinary resolver, arbitration, settlement and ObjectiveEvent remain authoritative; generic request/contest/transfer/reproduction semantics, candidate comparison, natural E6 consumption, persistent Goal and SubjectVM solver remain open. Existing narrow fixtures and recording-only paths remain fallback/control, and no natural X/Y→A→B claim is made.",
+      "result_summary": "v0.239 observer-side analysis retains ordinary/non-ordinary candidates and exact stable provenance: 17,431 identity-bound targeted candidates, 6 unjoinable, 16 folded transitions from 4 sources, zero negative-residual or ordinary-failure transitions, and 1,885 unavailable residual sidecars. This supports only a neutral exposure/identifiability observation; no Goal, priority, semantic stop, selector, second memory, solver, generic operator or natural capability qualification is admitted."
     },
     {
       "id": "SUBJECT-NN-WORLD-INTENT-NATURAL-OBSERVATION",
@@ -3821,7 +3821,24 @@
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "development_seeds": [92001, 92002, 92003, 92004, 92005, 92006, 92007, 92008, 92009, 92010, 92011, 92012, 92013, 92014, 92015, 92016],
+      "development_seeds": [
+        92001,
+        92002,
+        92003,
+        92004,
+        92005,
+        92006,
+        92007,
+        92008,
+        92009,
+        92010,
+        92011,
+        92012,
+        92013,
+        92014,
+        92015,
+        92016
+      ],
       "next_experiment_ids": [],
       "interpretation": "The existing generic owner produced candidate parent provenance in 13/16 paired sources and residual parent provenance in 13/16, while other sources stayed empty or silent. This is recording-only exposure/lifecycle evidence, not Goal persistence, candidate comparison, generic operator, solver or natural X/Y→A→B qualification.",
       "result_summary": "16×256 fixed panel complete: 889 candidate parent rows, 754 residual parent rows, 219974 observer intent joins, 1173 ordinary targeted routes (1094 successes, 79 failures). Owner diagnostics retain empty/silent/ambiguous/stale/eviction/parent-drop records; no hit-rate adaptation or capability promotion. Focused regressions and the impact-required bounded core FULL (263 files, 58/58 batches) pass; the formal se-validate wrapper remains blocked only by eight pre-existing branch commit-cohesion violations."
@@ -4028,7 +4045,24 @@
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "development_seeds": [92101, 92102, 92103, 92104, 92105, 92106, 92107, 92108, 92109, 92110, 92111, 92112, 92113, 92114, 92115, 92116],
+      "development_seeds": [
+        92101,
+        92102,
+        92103,
+        92104,
+        92105,
+        92106,
+        92107,
+        92108,
+        92109,
+        92110,
+        92111,
+        92112,
+        92113,
+        92114,
+        92115,
+        92116
+      ],
       "runbook": "studies/d1z_subject_vm_xyab_natural_trajectory_v1/LOCAL_RUN_COMMANDS.md",
       "next_experiment_ids": [],
       "interpretation": "已执行、独立复核并完成 closeout。16 个 source 均完成 512 ticks；18,725 条 identity-bound targeted candidate 中出现 19 条 folded different-target transition（5/16 seeds），其中 3 条带 negative residual observer 字段，ordinary failure→different target=0，relation bridge=0，1,428 条 residual unavailable 均为 lifecycle-marked absence。按当前治理口径，这满足最低限度的粗粒度 X/Y→A→B 类 target-address exposure 观察条件；但不构成完整/语义 X/Y→A→B、failure recovery、relation inference、Goal、comparison、solver、value、selection、generalization 或 topology 资格。relation bridge=0 不是 relation negative；既有窄实现继续作为 fallback/control/对照。",
@@ -4741,8 +4775,14 @@
           "target_entity_id": 1102,
           "target_subject_id": 2102,
           "action": "SHARE",
-          "argument_ports": [16, 18],
-          "argument_values": [0.5, 0.25]
+          "argument_ports": [
+            16,
+            18
+          ],
+          "argument_values": [
+            0.5,
+            0.25
+          ]
         },
         "result_root_policy": "project-external"
       },
@@ -4796,8 +4836,14 @@
           "lifecycle_disabled"
         ],
         "rounds": 2,
-        "settlement_ticks": [1, 2],
-        "consumption_ticks": [2, 3],
+        "settlement_ticks": [
+          1,
+          2
+        ],
+        "consumption_ticks": [
+          2,
+          3
+        ],
         "cognition_ordinal": 1,
         "result_root_policy": "project-external"
       },
@@ -4849,8 +4895,14 @@
           "lifecycle_disabled"
         ],
         "rounds": 2,
-        "settlement_ticks": [1, 2],
-        "consumption_ticks": [2, 3],
+        "settlement_ticks": [
+          1,
+          2
+        ],
+        "consumption_ticks": [
+          2,
+          3
+        ],
         "cognition_ordinal": 1,
         "wrapper_only_support_cut": true,
         "result_root_policy": "project-external",
@@ -5235,6 +5287,83 @@
         91706,
         91707,
         91708
+      ],
+      "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CUT-REPLICATION",
+      "status": "COMPLETE_FRESH_SEED_SI_CONSEQUENCE_REPLICATED_8_OF_8",
+      "evidence_class": "DEVELOPMENT_NATURAL_CROSS_GENERATION_REPLICATION_AUDIT",
+      "source_doc": "docs/迭代/v0.276_自然结构继承跨代consequence新鲜种子复现合同.md",
+      "purpose": "Replicate the frozen v0.273 contract-corrected paired natural structural-inheritance audit on unused fresh seeds to test whether its bounded cross-generation signal reappears, without changing shared runtime or interpretation gates.",
+      "stop_conditions": [
+        "Stop if lifecycle preflight, ancestry validation, target/source identity or any arm execution fails.",
+        "Stop if the cut changes shared initial/world/policy/settlement/lifecycle behavior or observer accounting feeds back into the runtime.",
+        "Stop if parent-child identity, intact structural inheritance or newborn learned-delta reset cannot be checked per birth.",
+        "Stop if a paired outcome difference is renamed fitness, selection advantage, acquired heredity, general lifetime learning or catalytic qualification.",
+        "Do not add seeds, ticks, capacity, retention, graph randomization or thresholds after target freeze, and do not rerun, replace or extend the panel after observing any pair result."
+      ],
+      "support_conditions": [
+        "Each pair has identical initial graph/state identity and lifecycle-safe execution completes for every source.",
+        "Every intact accepted birth passes structural parent-copy and parent/child identity checks.",
+        "Every cut source keeps per-birth structural hash comparison with structural_cut_changed_count > 0; unchanged births are allowed and all_changed stays diagnostic only.",
+        "Newborn learned-delta reset is verified per birth in both arms and cross-generation opportunity is recorded.",
+        "Pair identification reuses the frozen v0.273 conditions without new thresholds; replication counts are reported descriptively side-by-side with the frozen v0.273 observation as a non-gating reference.",
+        "No effect-size floor or result-dependent panel rescue is used."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBJECT-NN-SI-REPL-A-EXPOSURE",
+        "HYP-SUBJECT-NN-SI-REPL-B-OWNER",
+        "HYP-SUBJECT-NN-SI-REPL-C-VALUE",
+        "HYP-SUBJECT-NN-SI-REPL-D-SELECTION",
+        "HYP-SUBJECT-NN-SI-REPL-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "study-local fresh-seed rerun of the existing inherit_structure_on_birth cut and lineage audit over the natural trajectory observer path; no shared-runtime mechanism or semantic consumer",
+      "resource_policy": {
+        "parallel_workers_required": false
+      },
+      "protocol": {
+        "replicates_study_id": "SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CUT-OBSERVABILITY",
+        "target_path": "studies/d1z_subject_vm_natural_structural_inheritance_cut_replication_v1/target.json",
+        "target_identity": "cfb9f0c60d84681e29a71a707d4f6b613ec0304f1a32da7302f6176a83506c56",
+        "conditions": [
+          "intact",
+          "structural_inheritance_cut"
+        ],
+        "seeds": [
+          91801,
+          91802,
+          91803,
+          91804,
+          91805,
+          91806,
+          91807,
+          91808
+        ],
+        "ticks_per_source": 256,
+        "thought_event_capacity_per_subject": 64,
+        "thought_event_retention_ticks": 48,
+        "result_root_policy": "project-external",
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION",
+        "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION-REPLICATION"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "runbook": "studies/d1z_subject_vm_natural_structural_inheritance_cut_replication_v1/LOCAL_RUN_COMMANDS.md",
+      "result_summary": "The frozen target, focused contract tests (6), lifecycle-safe paired panel and independent raw-only recomputation pass. Across fresh seeds 91801..91808 x 256 ticks: 8/8 pairs preserve initial identity with intact structural copy and newborn learned-delta reset verified per birth in both arms; structural cut is effective in 8/8 sources with 30-36 changed births each (261/359 accepted cut births changed); lineage-level birth/death outcome difference and identification are 8/8; panel report SHA-256 300bccf052f1c6e34426353cd0586a0a7fb42f7913013826edcc3c06ef0828f0. The descriptive reference stays side-by-side only (v0.273: 8/8). This is preliminary repeatability support at equal strength in a fresh subset; the Selection gate stays open and catalytic screening remains HOLD.",
+      "development_seeds": [
+        91801,
+        91802,
+        91803,
+        91804,
+        91805,
+        91806,
+        91807,
+        91808
       ],
       "next_experiment_ids": []
     }

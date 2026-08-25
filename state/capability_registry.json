@@ -1227,6 +1227,21 @@
       ],
       "supports": "On unused seeds 91701..91708 under the frozen v0.269 pair conditions with a preregistered lifecycle-safe ThoughtEvent capacity 64/retention 48 preflight: all pairs preserve initial graph identity with cumulative cut zero-write, 7/8 intact sources show ordinary plasticity updates, and 6/8 pairs show per-tick candidate/stable-entity trajectory divergence together with intact update. The bounded ordinary-plasticity causal trajectory signal therefore reappears in an independent fresh subset (descriptive side-by-side reference: v0.269 identified 4/8).",
       "does_not_support": "Learning-gate closure, E6 causal learning, natural target+argument producer/co-exposure closure, natural lifetime learning qualification, fitness, lifecycle selection, candidate comparison/ranking/selection, Goal/value/reward, natural X/Y→A→B, solver/planning, generalization, topology or catalytic qualification. The reference count is descriptive only and no threshold, rerun or rescue is derived from it."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION-REPLICATION",
+      "status": "STUDY_SUPPORTED_FRESH_SEED_STRUCTURAL_INHERITANCE_CROSS_GENERATION_CONSEQUENCE_REPLICATED_IN_SUBSET",
+      "owner": "Existing SubjectVM structural birth-inheritance and lifecycle owners; fresh-seed rerun of the same study-local inherit_structure_on_birth cut and lineage audit only",
+      "source_docs": [
+        "docs/results/SUBJECT_NN_NATURAL_STRUCTURAL_INHERITANCE_CROSS_GENERATION_REPLICATION.md",
+        "docs/迭代/v0.276_自然结构继承跨代consequence新鲜种子复现合同.md"
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION",
+        "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION-REPLICATION"
+      ],
+      "supports": "On unused seeds 91801..91808 under the frozen v0.273 observability conditions with lifecycle-safe ThoughtEvent capacity 64/retention 48: all pairs preserve initial graph/state identity, intact structural parent-copy and newborn learned-delta reset pass per birth in both arms, structural cut is effective in 8/8 sources (30-36 changed births each), and lineage-level birth/death outcome difference is observed in 8/8 pairs. The bounded structural-inheritance cross-generation consequence therefore reappears at equal strength in an independent fresh subset (descriptive side-by-side reference: v0.273 8/8).",
+      "does_not_support": "Selection-gate closure, acquired learned-state heredity (newborn reset verified per birth), general lifetime learning, fitness, selection advantage, de-novo evolutionary enrichment, E6 causal learning, natural producer/co-exposure closure, candidate comparison/ranking/selection, Goal/value/reward, natural X/Y→A→B, solver/planning, generalization, topology or catalytic qualification. The reference count is descriptive only and no threshold, rerun or rescue is derived from it."
     }
   ]
 }

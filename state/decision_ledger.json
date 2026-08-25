@@ -2382,20 +2382,20 @@
     },
     {
       "id": "DEC-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY",
-    "status": "P1_GENERIC_GAP_CONFIRMED_CARRIER_DESIGN_REVIEW",
-    "decision": "v0.254/v0.255 source-neutral 审查确认 ObjectiveItem 由 `_record_objective_item_operations()` 写入既有 working-set owner，而 internal/final ThoughtEvent 由 `commit_internal_thought_events()` 与 `commit_objective_events()` 分别提交；legacy 与全部 opt-in ObjectiveItem/full activation input 在不同 latent provenance 下相同，`as_recall_request()` 不携带 ObjectiveItem identity。ThoughtEventArena 可独立按 query 召回但不能 exact join 回 retained item；ordinary parent-item→final-event feedback 只覆盖 candidate 例外，no-Action/internal ThoughtEvent 仍有 generic gap。将问题推进为 P1 generic carrier design review：仅按 v0.255 冻结复用既有 owner 的 bounded structural two-phase binding、lifecycle/checkpoint/clone/legacy fail-closed 合同，未准入 runtime 实现。禁止 raw token 直接回灌、Goal/semantic role/priority、selector/comparator、second memory、semantic stop 或 ASK/CONTEST/TRANSFER/REPRODUCE 专用 operator。自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD，既有窄实现保留为 fallback/control/对照。",
+      "status": "P1_GENERIC_GAP_CONFIRMED_CARRIER_DESIGN_REVIEW",
+      "decision": "v0.254/v0.255 source-neutral 审查确认 ObjectiveItem 由 `_record_objective_item_operations()` 写入既有 working-set owner，而 internal/final ThoughtEvent 由 `commit_internal_thought_events()` 与 `commit_objective_events()` 分别提交；legacy 与全部 opt-in ObjectiveItem/full activation input 在不同 latent provenance 下相同，`as_recall_request()` 不携带 ObjectiveItem identity。ThoughtEventArena 可独立按 query 召回但不能 exact join 回 retained item；ordinary parent-item→final-event feedback 只覆盖 candidate 例外，no-Action/internal ThoughtEvent 仍有 generic gap。将问题推进为 P1 generic carrier design review：仅按 v0.255 冻结复用既有 owner 的 bounded structural two-phase binding、lifecycle/checkpoint/clone/legacy fail-closed 合同，未准入 runtime 实现。禁止 raw token 直接回灌、Goal/semantic role/priority、selector/comparator、second memory、semantic stop 或 ASK/CONTEST/TRANSFER/REPRODUCE 专用 operator。自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD，既有窄实现保留为 fallback/control/对照。",
       "evidence_ids": [
         "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY-AUDIT"
       ],
-    "source_doc": "docs/迭代/v0.255_实体ObjectiveItem来源身份generic-carrier准入治理.md",
+      "source_doc": "docs/迭代/v0.255_实体ObjectiveItem来源身份generic-carrier准入治理.md",
       "next_experiment_ids": [
         "SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER"
       ]
     },
-  {
-    "id": "DEC-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER",
-    "status": "P1_COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
-    "decision": "确认 v0.256 的最小 generic carrier 已实现并通过验证：复用既有 ObjectiveItem working-set owner 与 ThoughtEventArena；owner 返回实际 item identity，pending activation metadata 显式携带 item handle，并只在 `commit_internal_thought_events()` 或 `commit_objective_events()` 成功写入同一 row/entity/subject/tick 的 event 后，以 arena 返回的 exact event ID 写入 structural `source_event_id/source_event_tick/source_event_kind` sidecar。event/item 任一侧失效、row drift、subject remap、tick mismatch、重复或 ambiguous 均保持 unbound/fail-closed。focused 生命周期/兼容性、compileall、治理/版本检查与 shared-runtime bounded FULL（271 core files、59/59 batches、source fingerprint `350395356261babeb0064cec95887053d199360147c18dd9ac898cdf268bc316`）通过；FULL 以 `d3b63096` 隔离 main 中既有 commit-cohesion 历史违规。不得扩展 neural width，不得回灌 raw token，不得新增第二 memory、Goal/Teacher/Q/planner/rollout、selector/comparator、priority、semantic stop 或 ASK/CONTEST/TRANSFER/REPRODUCE 专用 operator；旧 schema、disabled、checkpoint/clone、policy/world/request 语义保持不变。自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD。",
+    {
+      "id": "DEC-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER",
+      "status": "P1_COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "decision": "确认 v0.256 的最小 generic carrier 已实现并通过验证：复用既有 ObjectiveItem working-set owner 与 ThoughtEventArena；owner 返回实际 item identity，pending activation metadata 显式携带 item handle，并只在 `commit_internal_thought_events()` 或 `commit_objective_events()` 成功写入同一 row/entity/subject/tick 的 event 后，以 arena 返回的 exact event ID 写入 structural `source_event_id/source_event_tick/source_event_kind` sidecar。event/item 任一侧失效、row drift、subject remap、tick mismatch、重复或 ambiguous 均保持 unbound/fail-closed。focused 生命周期/兼容性、compileall、治理/版本检查与 shared-runtime bounded FULL（271 core files、59/59 batches、source fingerprint `350395356261babeb0064cec95887053d199360147c18dd9ac898cdf268bc316`）通过；FULL 以 `d3b63096` 隔离 main 中既有 commit-cohesion 历史违规。不得扩展 neural width，不得回灌 raw token，不得新增第二 memory、Goal/Teacher/Q/planner/rollout、selector/comparator、priority、semantic stop 或 ASK/CONTEST/TRANSFER/REPRODUCE 专用 operator；旧 schema、disabled、checkpoint/clone、policy/world/request 语义保持不变。自然 X/Y、OA0 live rerun 与轻量报告继续 HOLD。",
       "evidence_ids": [
         "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-IDENTITY-AUDIT",
         "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER-ADMISSION",
@@ -2575,6 +2575,17 @@
         "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT-REPLICATION"
       ],
       "source_doc": "docs/迭代/v0.275_自然lifetime_plasticity因果cut新鲜种子复现合同.md",
+      "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION-REPLICATION",
+      "status": "P1_FRESH_SEED_STRUCTURAL_INHERITANCE_CROSS_GENERATION_CONSEQUENCE_REPLICATED_IN_SUBSET",
+      "decision": "接受 v0.276 fresh-seed paired replication 作为 v0.273 结构继承跨代 consequence 的 preregistered 可重复性证据：在完全不改 shared runtime、cut 语义与解释门的前提下，用未使用过的 seeds 91801..91808 × 256 ticks（ThoughtEvent capacity=64、retention=48 lifecycle-safe）重跑同一 contract-corrected 成对合同；observability 判定沿用 structural_cut_changed_count > 0 且 all_changed 只作诊断。8/8 fresh pair 保持 initial identity，intact 结构 copy 与两臂 newborn learned-delta reset 逐条通过，cut effective 为 8/8（每 source 30–36 个 changed births，合计 261/359），lineage-level outcome difference 与 identified 均 8/8，与冻结 reference（v0.273 的 8/8）只作描述性并列。该结果只是 bounded 结构继承信号在 fresh subset 上以相同强度再次出现的初步可重复性支持，不关闭 Selection 门，不证明 acquired learned-state heredity、general lifetime learning、fitness、lifecycle selection 或催化筛选；催化筛选继续 HOLD。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION",
+        "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION-REPLICATION"
+      ],
+      "source_doc": "docs/迭代/v0.276_自然结构继承跨代consequence新鲜种子复现合同.md",
       "next_experiment_ids": []
     }
   ]

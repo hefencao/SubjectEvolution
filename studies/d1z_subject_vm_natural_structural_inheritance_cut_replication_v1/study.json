@@ -1,0 +1,73 @@
+{
+  "schema": "se-subject-vm-natural-structural-inheritance-cut-replication-study-v1",
+  "study_id": "SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CUT-REPLICATION",
+  "status": "DESIGN_FROZEN_FRESH_SEED_PAIRED_REPLICATION_PANEL",
+  "evidence_class": "DEVELOPMENT_NATURAL_STRUCTURAL_INHERITANCE_REPLICATION_AUDIT",
+  "replicates_study_id": "SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CUT-OBSERVABILITY",
+  "purpose": "Test on unused fresh seeds whether the bounded paired natural structural-inheritance cross-generation consequence identified by the v0.273 contract-corrected audit reappears, without changing shared runtime, cut semantics or interpretation gates.",
+  "panel": {
+    "seeds": [91801, 91802, 91803, 91804, 91805, 91806, 91807, 91808],
+    "ticks_per_source": 256,
+    "conditions": ["intact", "structural_inheritance_cut"],
+    "execution": "CPU; paired same-seed runs; result root project-external"
+  },
+  "lifecycle_preflight": {
+    "thought_event_capacity_per_subject": 64,
+    "thought_event_retention_ticks": 48,
+    "reference": "docs/迭代/v0.232_有序面板ThoughtEvent容量治理.md",
+    "fail_closed_on_ancestry_or_capacity_error": true
+  },
+  "intervention": {
+    "intact": "existing inherit_structure_on_birth=true path",
+    "structural_inheritance_cut": "study-local SubjectVMConfig inherit_structure_on_birth=false",
+    "shared_graph_initializer": true,
+    "shared_initial_entity_state": true,
+    "shared_world_seed": true,
+    "shared_policy_settlement_lifecycle": true,
+    "ordinary_feedback_ingress_unchanged": true,
+    "e6_lifecycle_enabled": false
+  },
+  "heredity_contract": {
+    "intact_structural_arrays_parent_copied": true,
+    "cut_newborn_uses_existing_initialize_rows": true,
+    "dynamic_state_not_inherited_claim": true,
+    "learned_node_edge_deltas_reset_at_birth": true,
+    "observer_fields_feed_back": false
+  },
+  "observability_contract": {
+    "cut_effective_condition": "structural_cut_changed_count > 0",
+    "all_changed_is_diagnostic_only": true,
+    "per_birth_hash_comparison_recorded": true,
+    "no_effect_size_floor": true
+  },
+  "replication_contract": {
+    "pair_identification_conditions_match_base_contract": true,
+    "no_effect_size_floor": true,
+    "no_result_dependent_rerun_extension_or_rescue": true,
+    "identified_count_reported_descriptively_against_frozen_reference": true
+  },
+  "stop_conditions": [
+    "Stop if lifecycle preflight, ancestry validation, target/source identity or any arm execution fails.",
+    "Stop if the cut changes shared initial/world/policy/settlement/lifecycle behavior or observer accounting feeds back into the runtime.",
+    "Stop if parent-child identity, intact structural inheritance or newborn learned-delta reset cannot be checked per birth.",
+    "Stop if a paired outcome difference is renamed fitness, selection advantage, acquired heredity, general lifetime learning or catalytic qualification.",
+    "Do not add seeds, ticks, capacity, retention, graph randomization or thresholds after target freeze, and do not rerun, replace or extend the panel after observing any pair result."
+  ],
+  "support_conditions": [
+    "Each pair has identical initial graph/state identity and lifecycle-safe execution completes for every source.",
+    "Every intact accepted birth passes structural parent-copy and parent/child identity checks.",
+    "Every cut source keeps per-birth structural hash comparison with structural_cut_changed_count > 0; unchanged births are allowed and all_changed stays diagnostic only.",
+    "Newborn learned-delta reset is verified per birth in both arms and cross-generation opportunity is recorded.",
+    "Pair identification reuses the frozen v0.273 conditions without new thresholds; replication counts are reported descriptively side-by-side with the frozen v0.273 observation as a non-gating reference.",
+    "No effect-size floor or result-dependent panel rescue is used."
+  ],
+  "new_mechanism": false,
+  "natural_lifetime_learning_qualification": false,
+  "acquired_learned_state_heredity": false,
+  "fitness_qualification": false,
+  "lifecycle_selection_qualification": false,
+  "catalytic_qualification": false,
+  "observer_accounting_feed_back": false,
+  "candidate_selection_or_ranking": false,
+  "result_root_policy": "project-external"
+}
