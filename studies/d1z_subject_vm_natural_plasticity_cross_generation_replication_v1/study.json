@@ -1,0 +1,71 @@
+{
+  "schema": "se-subject-vm-natural-plasticity-cross-generation-replication-study-v1",
+  "study_id": "SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
+  "status": "DESIGN_FROZEN_FRESH_SEED_PAIRED_REPLICATION_PANEL",
+  "evidence_class": "DEVELOPMENT_NATURAL_CROSS_GENERATION_REPLICATION_AUDIT",
+  "replicates_study_id": "SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-AUDIT",
+  "purpose": "Test on unused fresh seeds whether the bounded paired natural ordinary-plasticity cross-generation consequence identified by the v0.270 audit reappears, without changing shared runtime, cut semantics or interpretation gates.",
+  "panel": {
+    "seeds": [91601, 91602, 91603, 91604, 91605, 91606, 91607, 91608],
+    "ticks_per_source": 256,
+    "conditions": ["intact", "feedback_plasticity_cut"],
+    "execution": "CPU; paired same-seed runs; result root project-external"
+  },
+  "lifecycle_preflight": {
+    "thought_event_capacity_per_subject": 64,
+    "thought_event_retention_ticks": 48,
+    "reference": "docs/迭代/v0.232_有序面板ThoughtEvent容量治理.md",
+    "fail_closed_on_ancestry_or_capacity_error": true
+  },
+  "intervention": {
+    "intact": "existing ordinary SubjectVM feedback-plasticity writes",
+    "feedback_plasticity_cut": "study-local execute_activation wrapper sets enable_feedback_plasticity_writes=false",
+    "shared_feedback_ingress": true,
+    "shared_graph_initializer": true,
+    "shared_world_seed": true,
+    "e6_lifecycle_enabled": false
+  },
+  "heredity_contract": {
+    "inherit_structure_on_birth": true,
+    "structural_array_names_are_parent_copied": true,
+    "learned_node_edge_deltas_reset_at_birth": true,
+    "observer_fields_feed_back": false
+  },
+  "replication_contract": {
+    "pair_identification_conditions_match_base_contract": true,
+    "no_effect_size_floor": true,
+    "no_result_dependent_rerun_extension_or_rescue": true,
+    "identified_count_reported_descriptively_against_frozen_reference": true
+  },
+  "observed_surface": [
+    "runtime feedback-plasticity accounting",
+    "accepted birth/death plans",
+    "parent-child stable entity identity",
+    "lineage and generation outcome",
+    "structural inheritance hash",
+    "newborn learned-delta reset"
+  ],
+  "stop_conditions": [
+    "Stop if lifecycle preflight, ancestry validation, target/source identity or any arm execution fails.",
+    "Stop if the cut changes shared initial/world/policy/settlement/lifecycle behavior or observer accounting feeds back into the runtime.",
+    "Stop if parent-child identity, intact structural inheritance or newborn learned-delta reset cannot be checked per birth.",
+    "Stop if a paired outcome difference is renamed fitness, selection advantage, acquired heredity, general lifetime learning or catalytic qualification.",
+    "Do not add seeds, ticks, capacity, retention, graph randomization or thresholds after target freeze, and do not rerun, replace or extend the panel after observing any pair result."
+  ],
+  "support_conditions": [
+    "Each pair has identical initial graph/state identity and lifecycle-safe execution completes for every source.",
+    "Every complete cut tick keeps zero feedback-plasticity writes and zero applied L1 delta.",
+    "Every intact accepted birth passes structural parent-copy and parent/child identity checks.",
+    "Newborn learned-delta reset is verified per birth in both arms and cross-generation opportunity is recorded.",
+    "Lineage-level birth/death outcome difference is recorded descriptively per pair under the frozen base pair conditions without new thresholds.",
+    "No effect-size floor or result-dependent panel rescue is used."
+  ],
+  "new_mechanism": false,
+  "natural_lifetime_learning_qualification": false,
+  "inherited_acquired_content": false,
+  "lifecycle_selection_qualification": false,
+  "catalytic_qualification": false,
+  "observer_accounting_feed_back": false,
+  "candidate_selection_or_ranking": false,
+  "result_root_policy": "project-external"
+}

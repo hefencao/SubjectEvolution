@@ -1,0 +1,115 @@
+{
+  "schema": "se-subject-vm-natural-plasticity-cross-generation-replication-target-v1",
+  "study_id": "SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
+  "evidence_class": "DEVELOPMENT_NATURAL_CROSS_GENERATION_REPLICATION_AUDIT",
+  "replicates_study_id": "SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-AUDIT",
+  "replication_reference": {
+    "base_target_sha256": "3a4d934a181bfdb18bbe25b09e5ad207857143a200d857b8e23334178a5d859c",
+    "base_panel_seeds": [
+      91301,
+      91302,
+      91303,
+      91304,
+      91305,
+      91306,
+      91307,
+      91308
+    ],
+    "base_identified_source_count": 5,
+    "descriptive_only": true,
+    "not_a_gate": true,
+    "no_threshold_or_rescue_derived_from_reference": true
+  },
+  "panel": {
+    "seeds": [
+      91601,
+      91602,
+      91603,
+      91604,
+      91605,
+      91606,
+      91607,
+      91608
+    ],
+    "ticks_per_source": 256,
+    "conditions": [
+      "intact",
+      "feedback_plasticity_cut"
+    ],
+    "execution": "CPU; paired same-seed runs; result root project-external",
+    "seeds_are_fresh_and_unused": true
+  },
+  "lifecycle_preflight": {
+    "thought_event_capacity_per_subject": 64,
+    "thought_event_retention_ticks": 48,
+    "capacity_basis": "retention_ticks_plus_one_final_event_per_world_tick_plus_fixed_headroom",
+    "reference": "docs/迭代/v0.232_有序面板ThoughtEvent容量治理.md",
+    "fail_closed_on_ancestry_or_capacity_error": true
+  },
+  "replication_contract": {
+    "pair_identification_conditions_match_base_contract": true,
+    "no_effect_size_floor": true,
+    "no_result_dependent_rerun_extension_or_rescue": true,
+    "identified_count_reported_descriptively_against_reference": true
+  },
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.274_自然ordinary-plasticity跨代consequence新鲜种子复现合同.md",
+      "sha256": "b45f113e38cef6984c7154c028b9ecff3f673a6195dee563c933bd1e768dd88a"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_plasticity_cross_generation_replication_v1/README.md",
+      "sha256": "ff8dce1d81e4def049428e6143caeac882e0df20e84563019200cde7e8ff1b5e"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_plasticity_cross_generation_replication_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "961beec4476c92a0f73d7ef80ce5b4b342f225653f7ac0c2842390f932ad8f5d"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_plasticity_cross_generation_replication_v1/contract.py",
+      "sha256": "aa432f5b04c10e780c8e950fdbc046456b611631c2f11fea57bb8524e69e8378"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_plasticity_cross_generation_replication_v1/run_panel.py",
+      "sha256": "bb2b6bba87b8b42f7b8f26b62080abc7a49efaba7ab34c81b8508ec54eadce94"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_plasticity_cross_generation_replication_v1/study.json",
+      "sha256": "8cc9634ff2ce98d6b787a34cc1211fc46ec666fcbb8f6368c0d9b3754a3e9c73"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_plasticity_cross_generation_replication_v1/test_contract.py",
+      "sha256": "1bed82c6268c8a10c1a12ccd374bb673f85ac8783ea6d3770a44d43b4c36ffad"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    }
+  ],
+  "intervention": {
+    "intact": "existing ordinary SubjectVM feedback-plasticity writes",
+    "feedback_plasticity_cut": "study-local execute_activation wrapper sets enable_feedback_plasticity_writes=false",
+    "shared_config_enabled_in_both_arms": true,
+    "graph_initializer_and_world_seed_unchanged": true,
+    "ordinary_feedback_ingress_unchanged": true,
+    "e6_lifecycle_enabled": false
+  },
+  "heredity_contract": {
+    "inherit_structure_on_birth": true,
+    "structural_array_names_parent_copied": true,
+    "dynamic_state_reset": true,
+    "learned_node_edge_deltas_reset": true,
+    "observer_accounting_feed_back": false
+  },
+  "configuration_contract": {
+    "new_shared_runtime_owner": false,
+    "candidate_selection_or_ranking": false,
+    "goal_value_reward_inference": false,
+    "natural_e6_learning": false,
+    "lifetime_learning_qualification": false,
+    "lifecycle_selection_qualification": false,
+    "catalytic_qualification": false
+  },
+  "claim_boundary": "paired fresh-seed replication of the natural ordinary-plasticity cross-generation consequence audit only; no acquired learned-delta inheritance, general lifetime learning, fitness qualification, lifecycle selection qualification or catalytic qualification",
+  "canonical_sha256": "eab73d1c2c7c3895eed81f8b18a43acea9c44ca736fd7ab9acf4f599eafbc522"
+}

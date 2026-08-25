@@ -5083,6 +5083,83 @@
         91508
       ],
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
+      "status": "COMPLETE_FRESH_SEED_REPLICATION_OBSERVED_IN_SUBSET",
+      "evidence_class": "DEVELOPMENT_NATURAL_CROSS_GENERATION_REPLICATION_AUDIT",
+      "source_doc": "docs/迭代/v0.274_自然ordinary-plasticity跨代consequence新鲜种子复现合同.md",
+      "purpose": "Replicate the frozen v0.270 paired natural ordinary-plasticity cross-generation audit on unused fresh seeds to test whether its bounded subset signal reappears, without changing shared runtime, cut semantics or interpretation gates.",
+      "stop_conditions": [
+        "Stop if lifecycle preflight, ancestry validation, target/source identity or any arm execution fails.",
+        "Stop if the cut changes shared initial/world/policy/settlement/lifecycle behavior or observer accounting feeds back into the runtime.",
+        "Stop if parent-child identity, intact structural inheritance or newborn learned-delta reset cannot be checked per birth.",
+        "Stop if a paired outcome difference is renamed fitness, selection advantage, acquired heredity, general lifetime learning or catalytic qualification.",
+        "Do not add seeds, ticks, capacity, retention, graph randomization or thresholds after target freeze, and do not rerun, replace or extend the panel after observing any pair result."
+      ],
+      "support_conditions": [
+        "Each pair has identical initial graph/state identity and lifecycle-safe execution completes for every source.",
+        "Every complete cut tick keeps zero feedback-plasticity writes and zero applied L1 delta.",
+        "Every intact accepted birth passes structural parent-copy and parent/child identity checks.",
+        "Newborn learned-delta reset is verified per birth in both arms and cross-generation opportunity is recorded.",
+        "Lineage-level birth/death outcome difference is recorded descriptively per pair under the frozen base pair conditions without new thresholds.",
+        "No effect-size floor or result-dependent panel rescue is used."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBJECT-NN-CROSSGEN-A-EXPOSURE",
+        "HYP-SUBJECT-NN-CROSSGEN-B-OWNER",
+        "HYP-SUBJECT-NN-CROSSGEN-C-VALUE",
+        "HYP-SUBJECT-NN-CROSSGEN-D-SELECTION",
+        "HYP-SUBJECT-NN-CROSSGEN-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "study-local fresh-seed rerun of the existing paired natural ordinary-plasticity write-cut audit; no shared-runtime mechanism, semantic consumer or selection owner",
+      "resource_policy": {
+        "parallel_workers_required": false
+      },
+      "protocol": {
+        "replicates_study_id": "SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-AUDIT",
+        "target_path": "studies/d1z_subject_vm_natural_plasticity_cross_generation_replication_v1/target.json",
+        "target_identity": "eab73d1c2c7c3895eed81f8b18a43acea9c44ca736fd7ab9acf4f599eafbc522",
+        "conditions": [
+          "intact",
+          "feedback_plasticity_cut"
+        ],
+        "seeds": [
+          91601,
+          91602,
+          91603,
+          91604,
+          91605,
+          91606,
+          91607,
+          91608
+        ],
+        "ticks_per_source": 256,
+        "thought_event_capacity_per_subject": 64,
+        "thought_event_retention_ticks": 48,
+        "result_root_policy": "project-external",
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION",
+        "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "runbook": "studies/d1z_subject_vm_natural_plasticity_cross_generation_replication_v1/LOCAL_RUN_COMMANDS.md",
+      "result_summary": "The frozen target, focused contract tests (6), lifecycle-safe paired panel and independent raw-only recomputation pass. Across fresh seeds 91601..91608 × 256 ticks: 8/8 pairs preserve initial identity with cut zero-write; intact ordinary plasticity updates occur in 7/8 sources; lineage-level birth/death outcome difference occurs in 4/8 pairs and all four identify under the frozen v0.270 pair conditions; panel report SHA-256 7f440aaebe9bfa7879e58be005ec504558d0a95ca3fefd72870c22225deadc1d. The descriptive reference count stays side-by-side only (v0.270: 5/8). This is preliminary repeatability support for the bounded signal in a fresh subset; Learning/Selection gates stay open and catalytic screening remains HOLD.",
+      "development_seeds": [
+        91601,
+        91602,
+        91603,
+        91604,
+        91605,
+        91606,
+        91607,
+        91608
+      ],
+      "next_experiment_ids": []
     }
   ]
 }

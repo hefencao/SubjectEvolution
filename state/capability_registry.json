@@ -1197,6 +1197,21 @@
       ],
       "supports": "Across 8 same-seed natural pairs, lifecycle-safe execution, cross-generation opportunity, parent-child identity, newborn learned-delta reset and structural cut effectiveness pass. Each source has at least one cut birth with a changed structural hash and a lineage-level birth/death outcome difference, identifying a bounded paired consequence of existing inherited SubjectVM structure.",
       "does_not_support": "Acquired learned-state heredity, general lifetime learning, fitness, selection advantage, de-novo evolutionary enrichment, E6 causal learning, natural producer/co-exposure, candidate comparison/ranking/selection, Goal/value/reward, natural X/Y→A→B, solver/planning, generalization, topology or catalytic qualification. Birth/death and lineage accounting remain observer-only; no shared runtime owner is added."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
+      "status": "STUDY_SUPPORTED_FRESH_SEED_ORDINARY_PLASTICITY_CROSS_GENERATION_CONSEQUENCE_REPLICATED_IN_SUBSET",
+      "owner": "Existing graph-owned ordinary feedback-plasticity and birth/heredity owners; fresh-seed rerun of the same study-local write-cut and lineage audit contract only",
+      "source_docs": [
+        "docs/results/SUBJECT_NN_NATURAL_PLASTICITY_CROSS_GENERATION_REPLICATION.md",
+        "docs/迭代/v0.274_自然ordinary-plasticity跨代consequence新鲜种子复现合同.md"
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION",
+        "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION"
+      ],
+      "supports": "On unused seeds 91601..91608 under the frozen v0.270 pair conditions with lifecycle-safe ThoughtEvent capacity 64/retention 48: 8/8 pairs preserve initial identity and cut zero-write, 7/8 intact sources show ordinary plasticity updates, and 4/8 pairs show a lineage-level birth/death outcome difference together with intact update. The bounded ordinary-plasticity cross-generation consequence signal therefore reappears in an independent fresh subset (descriptive side-by-side reference: v0.270 5/8).",
+      "does_not_support": "Learning-gate or Selection-gate closure, acquired learned-delta heredity (newborn reset verified per birth), general lifetime learning, fitness, selection advantage, de-novo evolutionary enrichment, E6 causal learning, natural producer/co-exposure closure, candidate comparison/ranking/selection, Goal/value/reward, natural X/Y→A→B, solver/planning, generalization, topology or catalytic qualification. The reference count is descriptive only and no threshold, rerun or rescue is derived from it."
     }
   ]
 }

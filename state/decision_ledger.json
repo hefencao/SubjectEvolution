@@ -2554,6 +2554,17 @@
       ],
       "source_doc": "docs/迭代/v0.273_自然结构继承cut可识别性合同修正.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
+      "status": "P1_FRESH_SEED_ORDINARY_PLASTICITY_CROSS_GENERATION_CONSEQUENCE_REPLICATED_IN_SUBSET",
+      "decision": "接受 v0.274 fresh-seed paired replication 作为 v0.270 ordinary-plasticity 跨代 consequence 的 preregistered 可重复性证据：在完全不改 shared runtime、cut 语义与解释门的前提下，用未使用过的 seeds 91601..91608 × 256 ticks（ThoughtEvent capacity=64、retention=48 lifecycle-safe）重跑同一成对合同；8/8 pair 保持 initial identity 与 cut zero-write，intact ordinary update 为 7/8，lineage-level birth/death outcome difference 为 4/8 且全部 identified，与冻结 reference（v0.270 的 5/8）只作描述性并列。该结果只是 bounded 信号在 fresh subset 上再次出现的初步可重复性支持，不关闭 Learning 门或 Selection 门，不证明 acquired learned-delta heredity（两臂 newborn reset 逐条成立）、general lifetime learning、fitness、lifecycle selection 或催化筛选；催化筛选继续 HOLD。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION",
+        "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION"
+      ],
+      "source_doc": "docs/迭代/v0.274_自然ordinary-plasticity跨代consequence新鲜种子复现合同.md",
+      "next_experiment_ids": []
     }
   ]
 }

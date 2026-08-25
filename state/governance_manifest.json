@@ -37,7 +37,7 @@
     "docs/迭代/v0.267_E6重复lifecycle消费受控合同.md",
     "docs/迭代/v0.268_E6_support因果cut中介受控合同.md",
     "docs/迭代/v0.269_自然lifetime_plasticity因果cut合同.md",
-    "docs/迭代/v0.273_自然结构继承cut可识别性合同修正.md",
+    "docs/迭代/v0.274_自然ordinary-plasticity跨代consequence新鲜种子复现合同.md",
     "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md"
   ],
   "required_machine_state": [
@@ -56,7 +56,7 @@
   },
   "active_experiment_id": "PRED-OA0",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.273_自然结构继承cut可识别性合同修正.md",
+  "active_iteration_source": "docs/迭代/v0.274_自然ordinary-plasticity跨代consequence新鲜种子复现合同.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -220,7 +220,8 @@
     "DEC-SUBJECT-NN-E6-SUPPORT-CAUSAL-MEDIATION",
     "DEC-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT",
     "DEC-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION",
-    "DEC-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION"
+    "DEC-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION",
+    "DEC-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

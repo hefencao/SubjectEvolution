@@ -3612,6 +3612,64 @@
         }
       ],
       "note": "v0.273 修正 v0.272 study-local all-vs-any contract error 后，8/8 natural same-source pairs 识别已有 structural inheritance 对普通跨代 lineage outcome 的 bounded consequence；730 条 accepted births 的 identity 与 newborn learned-delta reset 逐条通过。该结果不证明 acquired learned-state heredity、general lifetime learning、fitness、lifecycle selection 或催化筛选；催化筛选继续 HOLD。"
+    },
+    {
+      "issue_id": "ISSUE-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
+      "status": "RESOLVED_FRESH_SEED_ORDINARY_PLASTICITY_CROSS_GENERATION_CONSEQUENCE_REPLICATED_IN_SUBSET",
+      "question": "在不改 shared runtime、cut 语义与解释门的前提下，v0.270 在固定 seeds 上识别的 ordinary-plasticity 成对自然跨代 outcome consequence（5/8 subset 信号）是否在未使用过的新鲜 seeds 上再次出现？",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBJECT-NN-CROSSGEN-REPL-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "SUPPORTED_FRESH_SUBSET_ORDINARY_UPDATE_EXPOSURE",
+          "statement": "fresh panel 保留 ordinary feedback ingress 与 enabled 配置；7/8 intact source 出现 ordinary graph-plasticity update，说明普通 feedback exposure 在新鲜样本上仍然常见；唯一无 update 的 source 不被改写为 negative。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBJECT-NN-CROSSGEN-REPL-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "SUPPORTED_EXISTING_OWNERS_WITHOUT_RUNTIME_CHANGE",
+          "statement": "复现只在既有 execute_activation 边界注入同一 write cut，birth/heredity owner、graph initializer、world、policy、settlement 均不变；不需要也不准入任何新 shared-runtime owner。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBJECT-NN-CROSSGEN-REPL-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NOT_TESTED_VALUE_NEUTRAL_REPLICATION",
+          "statement": "复现不注入或测量 Goal、value、reward、usefulness、comparison 或 completion；outcome difference 的重复出现不是内生价值证据。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBJECT-NN-CROSSGEN-REPL-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "PARTIAL_REPEATABILITY_SIGNAL_NOT_SELECTION_QUALIFICATION",
+          "statement": "4/8 fresh pairs 再次同时出现 intact update 与 lineage-level outcome difference（reference 5/8 并列保留），说明该信号并非单批样本偶然；但两次 panel 均为 subset 级且没有冻结 fitness、长期 selection coefficient 或催化资格合同，Selection 门仍未关闭。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBJECT-NN-CROSSGEN-REPL-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "SUPPORTED_FRESH_PAIRED_CUT_IDENTIFIABILITY_IN_SUBSET",
+          "statement": "8/8 fresh pair 保持 initial graph/state identity、capacity=64/retention=48 lifecycle-safe execution、parent-child identity、structural parent-copy 与 newborn learned-delta reset；cut zero-write 全部成立。成对 consequence 在独立样本上仍可由同一合同识别，但 observer outcome 不是主体语义、acquired heredity 或 selection qualification。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION"
+          ],
+          "next_experiment_ids": []
+        }
+      ],
+      "note": "v0.274 在未使用过的 seeds 91601..91608 上以同一冻结合同复现 v0.270：4/8 fresh pairs 识别已有 ordinary plasticity 与 lineage-level birth/death outcome difference 的 bounded consequence（v0.270 为 5/8，只作描述性并列）；两臂 newborn learned-delta reset 逐条通过，结果仍不是 acquired heredity。该结果是初步可重复性支持，不关闭 Learning 门或 Selection 门；natural E6 producer/co-exposure、fitness/lifecycle selection qualification 与催化筛选保持独立，催化筛选继续 HOLD。任何后续 qualification 方向必须另立合同，不得合并或挑选两次 panel 的子集。"
     }
   ],
   "mechanism_proposals": [

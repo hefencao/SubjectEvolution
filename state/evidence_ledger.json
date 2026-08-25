@@ -4009,6 +4009,28 @@
       "result": "Target canonical SHA-256 is 07eec3fb5206c41bdd936d4ff71e6e5228ffe32f3acc493786a8a2b6101b0c3f and the canonical panel report SHA-256 is 5907a1e6ef50de70d51eb6525d5c660e61f34cb59f7433cd3454cfe0f3457c88; runner and raw-only enveloped recomputation match field-for-field. All qualification flags for fitness, lifecycle selection, acquired learned-state heredity, lifetime learning and catalytic qualification are false.",
       "target_identity": "07eec3fb5206c41bdd936d4ff71e6e5228ffe32f3acc493786a8a2b6101b0c3f",
       "claim_boundary": "Study-local paired natural structural-inheritance cross-generation consequence evidence only; no acquired learned-state heredity, general lifetime learning, fitness, lifecycle selection, E6 causal learning, natural producer/co-exposure, candidate comparison/ranking/selection, Goal/value/reward, solver, planning, generalization, topology or catalytic qualification claim. Observer and lineage accounting do not feed back into SubjectVM or world."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
+      "experiment_id": "SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
+      "class": "DEVELOPMENT_NATURAL_CROSS_GENERATION_REPLICATION_AUDIT",
+      "status": "SUPPORTED_FRESH_SEED_ORDINARY_PLASTICITY_CROSS_GENERATION_CONSEQUENCE_REPLICATED_IN_SUBSET",
+      "summary": "The frozen fresh-seed replication target, focused contract tests, lifecycle-safe paired panel and independent raw-only recomputation pass. Across unused seeds 91601..91608 × 256 ticks with ThoughtEvent capacity=64/retention=48, all 8 pairs preserve initial graph/state identity and cut zero-write; intact ordinary plasticity updates occur in 7/8 sources; a lineage-level birth/death outcome difference occurs in 4/8 pairs, and all four identified under the frozen v0.270 pair conditions.",
+      "artifacts": [
+        "docs/results/SUBJECT_NN_NATURAL_PLASTICITY_CROSS_GENERATION_REPLICATION.md",
+        "docs/迭代/v0.274_自然ordinary-plasticity跨代consequence新鲜种子复现合同.md",
+        "studies/d1z_subject_vm_natural_plasticity_cross_generation_replication_v1/README.md",
+        "studies/d1z_subject_vm_natural_plasticity_cross_generation_replication_v1/LOCAL_RUN_COMMANDS.md",
+        "studies/d1z_subject_vm_natural_plasticity_cross_generation_replication_v1/contract.py",
+        "studies/d1z_subject_vm_natural_plasticity_cross_generation_replication_v1/run_panel.py",
+        "studies/d1z_subject_vm_natural_plasticity_cross_generation_replication_v1/study.json",
+        "studies/d1z_subject_vm_natural_plasticity_cross_generation_replication_v1/target.json",
+        "studies/d1z_subject_vm_natural_plasticity_cross_generation_replication_v1/test_contract.py",
+        "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py"
+      ],
+      "result": "Target canonical SHA-256 is eab73d1c2c7c3895eed81f8b18a43acea9c44ca736fd7ab9acf4f599eafbc522 and the canonical panel report SHA-256 is 7f440aaebe9bfa7879e58be005ec504558d0a95ca3fefd72870c22225deadc1d; the raw arm envelope SHA-256 is 85dc7f53eee5a6520d7a63ff936d979b3fba8489d0f3a6641866841ac79b1fb6. Runner and independent raw-only recomputation match field-for-field on core report fields. The descriptive reference count stays side-by-side only (v0.270: 5/8 on seeds 91301..91308); no threshold, rerun or rescue is derived from it.",
+      "target_identity": "eab73d1c2c7c3895eed81f8b18a43acea9c44ca736fd7ab9acf4f599eafbc522",
+      "claim_boundary": "Fresh-seed replication of the bounded natural ordinary-plasticity cross-generation consequence audit only; preliminary repeatability support in a subset. No Learning-gate or Selection-gate closure, acquired learned-delta heredity (newborn reset verified per birth), general lifetime learning, fitness, lifecycle selection, E6 causal learning, natural producer/co-exposure closure, candidate comparison/ranking/selection, Goal/value/reward, solver, planning, generalization, topology or catalytic qualification claim. Observer and lineage accounting do not feed back into SubjectVM or world."
     }
   ]
 }
