@@ -43,6 +43,6 @@ def test_sg43_frozen_development_is_legacy_exclusivity_diagnostic_only() -> None
     assert 'authorization **暂停**' in review
     assert '不授权 SG-43 formal' in review
     stage = Path('docs/alignment/ATTRIBUTION_PREDICTION_STAGE_BOUNDARY.md').read_text(encoding='utf-8')
-    assert '当前 ATTR 阶段的目标不是把网络改成某个 benchmark 的最优形态' in stage
-    assert '显式 prediction layer 暂不进入 ATTR-01' in stage
+    assert '归因研究的稳定目标不是把网络改成某个 benchmark 的最优形态' in stage
+    assert '显式 prediction layer 与 attribution 是不同的研究阶段' in stage
     assert 'secondary cause 非零不自动等于串扰' in stage

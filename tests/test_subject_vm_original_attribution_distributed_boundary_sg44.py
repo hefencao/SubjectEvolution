@@ -36,8 +36,8 @@ def test_sg44_keeps_causal_floors_but_removes_exclusivity_requirement() -> None:
 
 def test_sg44_stage_authority_defers_prediction_layer() -> None:
     text=Path('docs/alignment/ATTRIBUTION_PREDICTION_STAGE_BOUNDARY.md').read_text(encoding='utf-8')
-    assert '显式 prediction layer 暂不进入 ATTR-01' in text
-    assert '泛化学习 + 拓扑结构' in text
+    assert '显式 prediction layer 与 attribution 是不同的研究阶段' in text
+    assert '资格不得从 attribution 自动跨越到 prediction、generalization 或 topology' in text
 
 
 def test_sg44_formal_runner_is_direct_full_rerun_and_no_pipe() -> None:
