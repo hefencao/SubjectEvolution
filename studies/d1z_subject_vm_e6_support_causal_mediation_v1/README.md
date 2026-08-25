@@ -14,16 +14,7 @@ updates, and E6 lifecycle accounting.  A difference between intact and the
 support cut is reported only as structural support mediation; it is not E6
 causal learning or natural lifetime learning.
 
-Run from the project root after verifying the frozen target:
-
-```bash
-PYTHONPATH=src pytest -q \
-  studies/d1z_subject_vm_e6_support_causal_mediation_v1/test_contract.py
-result_root=$(mktemp -d /tmp/se-subject-nn-e6-support-cut.XXXXXX)
-python studies/d1z_subject_vm_e6_support_causal_mediation_v1/run_controlled.py \
-  --target studies/d1z_subject_vm_e6_support_causal_mediation_v1/target.json \
-  --output-root "$result_root"
-```
+正式执行命令集中维护在 `LOCAL_RUN_COMMANDS.md`；README 不复制可执行命令。
 
 The result root is project-external and is not part of the committed study
 artifact.

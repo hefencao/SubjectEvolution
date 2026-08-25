@@ -12,9 +12,4 @@ ordinary policy Action, or join rows/ticks.  It does not modify `src/` and does
 not claim natural producer exposure, E6 lifetime learning, lifecycle selection,
 or catalytic readiness.
 
-Run the focused contract test with:
-
-```bash
-PYTHONPATH=src pytest -q \
-  studies/d1z_subject_vm_e6_neutral_argument_proposal_v1/test_contract.py
-```
+正式执行命令集中维护在 `LOCAL_RUN_COMMANDS.md`；README 不复制可执行命令。
