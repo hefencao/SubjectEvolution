@@ -4889,6 +4889,22 @@
       ],
       "question": "Can the existing ordinary feedback-plasticity owner be causally isolated in natural same-source pairs without observer feedback, E6 lifecycle activation or a new shared-runtime mechanism?",
       "note": "Study-local causal-cut instrumentation only. It does not admit E6 causal learning, natural target+argument producer/co-exposure, Goal/value/reward, candidate comparison/selection, cross-generation lifecycle selection or catalytic qualification; any future shared-runtime owner proposal requires a separate unexplained observation and mechanism-admission review."
+    },
+    {
+      "id": "MECH-SUBJECT-NN-E6-LIFECYCLE-PER-ROW-CONSUMPTION",
+      "status": "DESIGN_ADMITTED_IMPLEMENTATION_PENDING",
+      "mechanism_kind": "route",
+      "statement": "Modify the lifecycle consumption precondition from whole-batch row-set/scalar-ordinal identity to per-snapshot-row owner-subset identity: rows that survive into the next activation with identical owner entity/subject contribute their matched support through the existing plasticity owner; absent or dead owners receive explicit drop accounting; the envelope remains one-shot at exactly staged_tick+1 with serial monotonicity and non-overwrite preserved.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-E6-NATURAL-JOINT-EXPOSURE-RERUN-LIFECYCLE"
+      ],
+      "existing_mechanisms_inadequate_reason": "The frozen batch-set precondition dropped 100% of naturally staged envelopes (1956/1959 row_drift) despite real binding and staging traffic; no existing owner can consume them without violating either the fail-closed identity floor or the delayed-feedback boundary.",
+      "next_experiment_id": "SUBJECT-NN-E6-LIFECYCLE-PER-ROW-CONSUMPTION",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-LIFECYCLE-NATURAL-ADAPTATION-REVIEW"
+      ],
+      "question": "Can per-row owner-subset consumption close the natural staged->consumed gap while preserving one-shot timing, per-row identity, support-masked plasticity and all staging guarantees?",
+      "note": "Design admitted by the v0.282 review; implementation and effect measurement belong to the separate unit and its reruns. No capability, Exposure-gate or catalytic claim is authorized by this entry."
     }
   ],
   "mechanism_admission_rule": {

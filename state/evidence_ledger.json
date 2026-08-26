@@ -4163,6 +4163,20 @@
       "result": "Target canonical SHA-256 c67473abe44a32ebb16ada3127c4a22d0128cc882b4da3a1f6a0d435f9015a12; independent recomputation matches field-for-field. The staged->consumed block is a structural incompatibility between the frozen single-subject lifecycle identity contract and natural multi-entity worlds, not a runtime defect; relaxing it requires a separate mechanism-admission/design review at the same level as the v0.221 parameterized-intent freeze.",
       "target_identity": "c67473abe44a32ebb16ada3127c4a22d0128cc882b4da3a1f6a0d435f9015a12",
       "claim_boundary": "Recording-only instrumented rerun. First evidence that ordinary exploration naturally produces auditable joint behavioral contexts with real binding and staging traffic; no natural E5 consumption evidence exists. No Exposure-gate closure, E6 learning qualification, Goal/value, candidate selection, lifecycle selection or catalytic admission. Catalytic screening stays HOLD under every outcome."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-E6-LIFECYCLE-NATURAL-ADAPTATION-REVIEW",
+      "experiment_id": "SUBJECT-NN-E6-LIFECYCLE-NATURAL-ADAPTATION-REVIEW",
+      "class": "CONTRACT_REVIEW",
+      "status": "COMPLETE_DESIGN_ADMITTED_PER_ROW_OWNER_CONSUMPTION_PENDING_IMPLEMENTATION",
+      "summary": "Source-first design review of the natural E6 consumption block. Both frozen global preconditions are located and shown to fail in natural multi-entity worlds: whole-batch row-set equality (1956/1959 envelopes dropped as row_drift in v0.281) and scalar cognition-ordinal equality (top-level activation passes the default ordinal 1 while snapshots carry per-microstep per-row ordinals, so ordinal_drift would fire next). Four candidates evaluated; per-row owner-subset consumption (C1) admitted, deferred-window/requeue/identity-free variants rejected with reasons.",
+      "artifacts": [
+        "docs/迭代/v0.282_E6lifecycle自然消费适配design_review.md",
+        "docs/results/SUBJECT_NN_E6_NATURAL_JOINT_EXPOSURE_RERUN_LIFECYCLE.md",
+        "src/se/subject_vm/runtime.py"
+      ],
+      "result": "Admitted implementation contract (frozen for the next unit): evaluate each snapshot row independently - present-and-same-owner rows contribute support to one-shot consumption at exactly staged_tick+1; absent/dead owner rows get explicit drop counters (absent_owner_row_drops / dead_owner_row_drops / all_rows_absent_drops); the scalar ordinal gate is removed with per-row ordinals retained as structural sidecars. Staging-side checks, serial monotonicity, non-overwrite, checkpoint compatibility, disabled equivalence and the E4 binding path remain untouched.",
+      "claim_boundary": "Design admission only; no runtime change and no effect claim. Natural staged->consumed closure, support confinement and Exposure-gate implications are decided by the implementation unit and its instrumented rerun."
     }
   ]
 }

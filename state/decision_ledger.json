@@ -2637,6 +2637,18 @@
       ],
       "source_doc": "docs/迭代/v0.281_自然联合exposure重跑lifecycle记账合同.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E6-LIFECYCLE-NATURAL-ADAPTATION",
+      "status": "P1_DESIGN_REVIEW_COMPLETE_C1_PER_ROW_OWNER_CONSUMPTION_ADMITTED_IMPLEMENTATION_PENDING",
+      "decision": "接受 v0.282 设计评审：消费阻断由两道全局前置（整批行集一致 + 标量 ordinal 一致）在自然多实体世界结构性造成；候选 C1（逐快照行 owner 子集消费，缺席/死亡行显式丢弃计数，删除标量 ordinal 门并保留逐行 ordinal 为 sidecar）在保留 serial 一次性、tick+1 时序、逐行身份、E4 join 与全部 staging 保证的前提下被准入；C2 延迟窗/C3 重排队重绑/C4 放弃身份校验均拒绝并记录理由。实施冻结为下一独立单元 SUBJECT-NN-E6-LIFECYCLE-PER-ROW-CONSUMPTION 的字段级合同（含三个新增 accounting 键与五场景确定性回归）；效果判定与 Exposure 门更新归实施及其重跑面板。催化筛选继续 HOLD。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-LIFECYCLE-NATURAL-ADAPTATION-REVIEW"
+      ],
+      "source_doc": "docs/迭代/v0.282_E6lifecycle自然消费适配design_review.md",
+      "next_experiment_ids": [
+        "SUBJECT-NN-E6-LIFECYCLE-PER-ROW-CONSUMPTION"
+      ]
     }
   ]
 }

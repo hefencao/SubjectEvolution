@@ -5645,6 +5645,58 @@
         91908
       ],
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-E6-LIFECYCLE-NATURAL-ADAPTATION-REVIEW",
+      "status": "COMPLETE_CONTRACT_REVIEW_C1_DESIGN_ADMITTED_IMPLEMENTATION_PENDING",
+      "evidence_class": "CONTRACT_REVIEW",
+      "source_doc": "docs/迭代/v0.282_E6lifecycle自然消费适配design_review.md",
+      "purpose": "Review the natural E6 consumption block at v0.221-level governance: locate both failing global preconditions, enumerate adaptation candidates, admit at most one bounded design for a future implementation unit.",
+      "stop_conditions": [
+        "Stop if any shared runtime/config/schema file is modified during the review.",
+        "Stop if more than one design is admitted or the admitted design adds a semantic consumer, new learning surface, deferred window, requeue/rebind or an E4 join relaxation.",
+        "Stop if the review lacks the unexplained observation evidence from the v0.281 rerun."
+      ],
+      "support_conditions": [
+        "Both global preconditions located in source with their natural-world failure mechanisms stated.",
+        "Every candidate lists preserved versus abandoned guarantees; rejected candidates carry auditable reasons.",
+        "The admitted design is frozen to field-level implementation detail including new accounting keys and keeps all staging guarantees, serial semantics, fail-closed counters and disabled equivalence."
+      ],
+      "discriminates_explanations": [],
+      "new_mechanism": true,
+      "mechanism_scope": "design review only; the admitted route modifies only the lifecycle consumption precondition from batch-set identity to per-row owner identity inside existing owners",
+      "mechanism_admission": {
+        "mechanism_kind": "route",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-E6-NATURAL-JOINT-EXPOSURE-RERUN-LIFECYCLE"
+        ],
+        "existing_mechanisms_inadequate_reason": "The frozen whole-batch identity precondition (exact active row set plus scalar ordinal at staged_tick+1) is structurally unsatisfiable in natural multi-entity worlds where the alive set changes almost every tick; no existing owner can bridge it without either dropping every envelope (observed) or relaxing identity below the fail-closed floor."
+      },
+      "protocol": {
+        "review_targets": [
+          "_pending_emission_carrier_lifecycle_support",
+          "stage_emission_carrier_lifecycle",
+          "_drop_emission_carrier_lifecycle"
+        ],
+        "admitted_candidate": "C1 per-row owner-subset consumption",
+        "rejected_candidates": {
+          "C2": "deferred window blurs delayed-feedback boundary",
+          "C3": "requeue/rebind crosstalk risk",
+          "C4": "drops identity verification entirely"
+        },
+        "implementation_unit": "SUBJECT-NN-E6-LIFECYCLE-PER-ROW-CONSUMPTION",
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-LIFECYCLE-NATURAL-ADAPTATION-REVIEW"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "Review complete: C1 admitted with field-level implementation contract (three new accounting keys: absent_owner_row_drops, dead_owner_row_drops, all_rows_absent_drops; scalar ordinal gate removed with per-row ordinals as sidecars); five-scenario deterministic regression required at implementation; no code changed here.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "SUBJECT-NN-E6-LIFECYCLE-PER-ROW-CONSUMPTION"
+      ]
     }
   ]
 }

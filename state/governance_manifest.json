@@ -37,7 +37,7 @@
     "docs/迭代/v0.267_E6重复lifecycle消费受控合同.md",
     "docs/迭代/v0.268_E6_support因果cut中介受控合同.md",
     "docs/迭代/v0.269_自然lifetime_plasticity因果cut合同.md",
-    "docs/迭代/v0.281_自然联合exposure重跑lifecycle记账合同.md",
+    "docs/迭代/v0.282_E6lifecycle自然消费适配design_review.md",
     "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md"
   ],
   "required_machine_state": [
@@ -56,7 +56,7 @@
   },
   "active_experiment_id": "PRED-OA0",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.281_自然联合exposure重跑lifecycle记账合同.md",
+  "active_iteration_source": "docs/迭代/v0.282_E6lifecycle自然消费适配design_review.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -228,7 +228,8 @@
     "DEC-SUBJECT-NN-E6-CREDIT-WRITE-CLIP-FIX",
     "DEC-SUBJECT-NN-E6-ITEM-CONTINUATION-INVALID-ADDRESS-FIX",
     "DEC-SUBJECT-NN-E6-EXPOSURE-PROBE-ACCOUNTING-AUDIT",
-    "DEC-SUBJECT-NN-E6-NATURAL-JOINT-EXPOSURE-RERUN"
+    "DEC-SUBJECT-NN-E6-NATURAL-JOINT-EXPOSURE-RERUN",
+    "DEC-SUBJECT-NN-E6-LIFECYCLE-NATURAL-ADAPTATION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
