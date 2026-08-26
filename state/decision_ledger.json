@@ -2692,6 +2692,16 @@
       ],
       "source_doc": "docs/迭代/v0.286_Exposure门Q2修正恒等式重算合同.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
+      "status": "P1_PANEL_EXECUTED_L1_NOT_MET_4_OF_16_GATE_UNDECIDED_SUBSTANCE_RECORDED",
+      "decision": "接受 v0.287 执行结果：臂分离修正后（首次尝试因配置覆盖失效作废，数据未读），16 对新鲜种子中仅 4 对 identified（阈值 8）——L1 未过，Learning 门保持未决；按冻结合同不追加轮次、不放宽阈值。实质记录：4 个 identified 对全部伴随 ordinary successes 差异，即 E6 身份绑定信用通道产生世界层行为差异的首批直接因果证据；L2/L3/L4 通过。后续须先以观察者分析形成'何种 substrate 前提使通道生效'的可检验解释，再预注册新判据面板。Selection 与催化筛选状态不变。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL"
+      ],
+      "source_doc": "docs/迭代/v0.287_Learning门资格判定面板合同.md",
+      "next_experiment_ids": []
     }
   ]
 }

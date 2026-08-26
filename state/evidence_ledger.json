@@ -4248,6 +4248,27 @@
       ],
       "result": "Reassessment SHA-256 c813cd0ab008abfd86ae0e8d39d5174cadc13acee38370942ab82a05a674e0db computed from the same raw records as the v0.285 panel; zero resimulation, zero runtime change; identities applied mechanically per the frozen contract.",
       "claim_boundary": "Qualifies only the Exposure substance at development grade. Learning gate, Selection gate and catalytic screening remain open/HOLD; formal_evidence upgrade would require its own preregistered panel."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
+      "experiment_id": "SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION",
+      "class": "DEVELOPMENT_PROBE",
+      "status": "EXECUTED_L1_NOT_MET_4_OF_16_CHANNEL_SUBSTANCE_OBSERVED_WITH_BEHAVIOR_MANIFESTATION",
+      "summary": "Preregistered Learning-gate panel on 16 fresh paired seeds completes with properly separated arms (cut = emission_credit_binding_enabled=False + lifecycle schema fallback; verified via single-seed smoke before the frozen run). L1 repeatability fails: only 4/16 pairs are identified (94005/94010/94011/94012; threshold 8). All four identified pairs show behavior manifestation - a total ordinary-success count difference between arms after divergence. L2/L3/L4 pass within their scopes. A first run attempt was discarded before any interpretation because arm separation failed (identical matched counts across arms detected by the L2-style check); its data was never read.",
+      "artifacts": [
+        "docs/results/SUBJECT_NN_E6_LEARNING_GATE_QUALIFICATION_PANEL.md",
+        "docs/迭代/v0.287_Learning门资格判定面板合同.md",
+        "studies/d1z_subject_vm_e6_learning_gate_qualification_v1/README.md",
+        "studies/d1z_subject_vm_e6_learning_gate_qualification_v1/LOCAL_RUN_COMMANDS.md",
+        "studies/d1z_subject_vm_e6_learning_gate_qualification_v1/contract.py",
+        "studies/d1z_subject_vm_e6_learning_gate_qualification_v1/run_probe.py",
+        "studies/d1z_subject_vm_e6_learning_gate_qualification_v1/study.json",
+        "studies/d1z_subject_vm_e6_learning_gate_qualification_v1/target.json",
+        "studies/d1z_subject_vm_e6_learning_gate_qualification_v1/test_contract.py"
+      ],
+      "result": "Target canonical SHA-256 27992092e9f4cbddc7120d0b0ac26bb5c6becffa44b0cdae7cf0df4b825db7f1 (final); panel report SHA-256 41c91a0f9eb021d78427307665041c8f2434eedadce1a92f59f14064d970c0c7. Substance: first direct causal evidence that the E6 identity-bound credit channel produces world-level behavioral differences on distinct fresh substrates. Gate status: Learning remains undecided per the frozen threshold; no rescue rounds or post-hoc threshold changes are authorized.",
+      "target_identity": "27992092e9f4cbddc7120d0b0ac26bb5c6becffa44b0cdae7cf0df4b825db7f1",
+      "claim_boundary": "Learning gate stays undecided; no Selection progress and no catalytic authorization. Future preregistration requires a new testable explanation of which substrate preconditions enable the channel, not a threshold retry."
     }
   ]
 }

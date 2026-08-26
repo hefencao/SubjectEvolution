@@ -5926,6 +5926,86 @@
       "result_summary": "Corrected Q2 passes 16/16; with Q1/Q3/Q4 the Exposure-gate substance is declared qualified at development grade via DEC-SUBJECT-NN-E6-EXPOSURE-GATE-QUALIFIED. Learning/Selection gates and catalytic HOLD unchanged.",
       "development_seeds": [],
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION",
+      "status": "QUALIFICATION_PANEL_EXECUTED_L1_NOT_MET_4_OF_16_CHANNEL_SUBSTANCE_OBSERVED",
+      "evidence_class": "DEVELOPMENT_PROBE",
+      "source_doc": "docs/迭代/v0.287_Learning门资格判定面板合同.md",
+      "purpose": "Preregistered Learning-gate substance qualification: paired fresh seeds isolate the E6 identity-bound credit channel and require repeatable trajectory divergence with behavior-level manifestation.",
+      "stop_conditions": [
+        "Stop if any run/preflight fails or parameters change after observing results.",
+        "Stop if qualified is interpreted as Selection closure or catalytic screening start.",
+        "Stop if observer data feeds back.",
+        "Do not rerun observed sources."
+      ],
+      "support_conditions": [
+        "All runs complete lifecycle-safe execution.",
+        "Counter analysis uses finals plus deltas without summing cumulative values.",
+        "Pair identification is mechanical and reproducible raw-only."
+      ],
+      "discriminates_explanations": [],
+      "new_mechanism": false,
+      "mechanism_scope": "study-local recording-only qualification panel over the implemented runtime; no shared-runtime mechanism",
+      "protocol": {
+        "base_study_id": "SUBJECT-NN-NATURAL-JOINT-EXPOSURE-LONG-HORIZON-RERUN",
+        "target_path": "studies/d1z_subject_vm_e6_learning_gate_qualification_v1/target.json",
+        "target_identity": "27992092e9f4cbddc7120d0b0ac26bb5c6becffa44b0cdae7cf0df4b825db7f1",
+        "panel_report_sha256": "41c91a0f9eb021d78427307665041c8f2434eedadce1a92f59f14064d970c0c7",
+        "seeds": [
+          94001,
+          94002,
+          94003,
+          94004,
+          94005,
+          94006,
+          94007,
+          94008,
+          94009,
+          94010,
+          94011,
+          94012,
+          94013,
+          94014,
+          94015,
+          94016
+        ],
+        "conditions": [
+          "intact",
+          "e6_binding_cut"
+        ],
+        "ticks_per_source": 1024,
+        "preregistered_threshold_min_identified_pairs": 8,
+        "invalidated_first_attempt": "arm separation failed (config override overwritten inside runner); discarded before any data was read; fixed to parameter threading and re-frozen before the official run",
+        "result_root_policy": "project-external",
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "runbook": "studies/d1z_subject_vm_e6_learning_gate_qualification_v1/LOCAL_RUN_COMMANDS.md",
+      "result_summary": "Panel complete 32/32 runs with verified arm separation. Identified pairs: 4/16 (94005@158, 94010@99, 94011@165, 94012@723), all four with behavior manifestation; L1 threshold 8 not met so the Learning gate stays undecided per contract. First direct evidence that the E6 identity-bound credit channel produces world-level behavioral differences on fresh substrates. No rescue rounds authorized.",
+      "development_seeds": [
+        94001,
+        94002,
+        94003,
+        94004,
+        94005,
+        94006,
+        94007,
+        94008,
+        94009,
+        94010,
+        94011,
+        94012,
+        94013,
+        94014,
+        94015,
+        94016
+      ],
+      "next_experiment_ids": []
     }
   ]
 }
