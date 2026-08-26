@@ -5893,6 +5893,39 @@
       "next_experiment_ids": [
         "SUBJECT-NN-E6-EXPOSURE-GATE-Q2-CORRECTED-REASSESSMENT"
       ]
+    },
+    {
+      "id": "SUBJECT-NN-E6-EXPOSURE-GATE-Q2-CORRECTED-REASSESSMENT",
+      "status": "COMPLETE_CORRECTED_Q2_PASS_ALL_16_GATE_QUALIFIED_DEVELOPMENT_GRADE",
+      "evidence_class": "CONTRACT_AUDIT",
+      "source_doc": "docs/迭代/v0.286_Exposure门Q2修正恒等式重算合同.md",
+      "purpose": "Freeze the corrected two-level accounting identities and mechanically reapply them to the qualification panel raw records before any gate declaration.",
+      "stop_conditions": [
+        "Stop if any simulation is rerun or any raw record modified.",
+        "Stop if an identity fails on any source yet qualified is declared.",
+        "Stop if qualified is extended to Learning/Selection closure or catalytic authorization."
+      ],
+      "support_conditions": [
+        "Reassessment covers all 16 sources from the frozen result root.",
+        "Identities applied exactly as frozen; output hash-recorded.",
+        "Original Q1/Q3/Q4 results referenced unchanged."
+      ],
+      "discriminates_explanations": [],
+      "new_mechanism": false,
+      "mechanism_scope": "observer-only corrected reassessment over existing raw records",
+      "protocol": {
+        "base_panel": "SUBJECT-NN-E6-EXPOSURE-GATE-QUALIFICATION",
+        "reassessment_sha256": "c813cd0ab008abfd86ae0e8d39d5174cadc13acee38370942ab82a05a674e0db",
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-EXPOSURE-GATE-Q2-CORRECTED-REASSESSMENT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "Corrected Q2 passes 16/16; with Q1/Q3/Q4 the Exposure-gate substance is declared qualified at development grade via DEC-SUBJECT-NN-E6-EXPOSURE-GATE-QUALIFIED. Learning/Selection gates and catalytic HOLD unchanged.",
+      "development_seeds": [],
+      "next_experiment_ids": []
     }
   ]
 }

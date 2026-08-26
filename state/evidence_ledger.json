@@ -4234,6 +4234,20 @@
       "result": "Target canonical SHA-256 1ebd27c9136e656a08699dbca36d0a87cb18d2ce52d171dd29e929bae6bf8067; panel report SHA-256 b22e5e04ff5a44d08493a1d471de44fe31066813294e3ebb03c549175e6a6383. Corrected identities: envelope-level staged-consumed-remap_env-all_absent equals terminal-pending flag in {0,1} for 16/16; row-level residuals equal the terminal envelope's matched rows for the three flagged sources.",
       "target_identity": "1ebd27c9136e656a08699dbca36d0a87cb18d2ce52d171dd29e929bae6bf8067",
       "claim_boundary": "No gate declaration within this unit per its frozen interpretation contract; a separate reassessment unit must freeze the corrected Q2 identity and mechanically reapply it to the same raw records before any Exposure-gate decision. Learning/Selection gates unchanged; catalytic screening stays HOLD."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-E6-EXPOSURE-GATE-Q2-CORRECTED-REASSESSMENT",
+      "experiment_id": "SUBJECT-NN-E6-EXPOSURE-GATE-Q2-CORRECTED-REASSESSMENT",
+      "class": "CONTRACT_AUDIT",
+      "status": "COMPLETE_CORRECTED_Q2_PASS_ALL_16_EXPOSURE_GATE_QUALIFIED_DEVELOPMENT_GRADE",
+      "summary": "Mechanical reassessment of Q2 on the frozen qualification raw records under the corrected two-level identities: envelope-level staged_batches - consumed_batches - remap_env_drops - all_rows_absent_drops in {0,1} and non-negative row residuals (equal to the terminal envelope's matched rows) hold for all 16 sources. Combined with v0.285's Q1 PASS (7/16 full-chain), Q3 and Q4, the Exposure-gate substance is qualified at development grade.",
+      "artifacts": [
+        "docs/results/SUBJECT_NN_E6_EXPOSURE_GATE_QUALIFIED.md",
+        "docs/迭代/v0.286_Exposure门Q2修正恒等式重算合同.md",
+        "studies/d1z_subject_vm_e6_exposure_gate_qualification_v1/reassess_q2.py"
+      ],
+      "result": "Reassessment SHA-256 c813cd0ab008abfd86ae0e8d39d5174cadc13acee38370942ab82a05a674e0db computed from the same raw records as the v0.285 panel; zero resimulation, zero runtime change; identities applied mechanically per the frozen contract.",
+      "claim_boundary": "Qualifies only the Exposure substance at development grade. Learning gate, Selection gate and catalytic screening remain open/HOLD; formal_evidence upgrade would require its own preregistered panel."
     }
   ]
 }

@@ -2681,6 +2681,17 @@
       "next_experiment_ids": [
         "SUBJECT-NN-E6-EXPOSURE-GATE-Q2-CORRECTED-REASSESSMENT"
       ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E6-EXPOSURE-GATE-QUALIFIED",
+      "status": "EXPOSURE_GATE_SUBSTANCE_QUALIFIED_DEVELOPMENT_GRADE",
+      "decision": "依据 v0.285 预注册面板（Q1：7/16 全链 source，阈值 4 保守预注册；Q3/Q4 通过）与 v0.286 对同一 raw 记录的修正恒等式机械重算（Q2'：16/16 通过，重算 sha c813cd0a…），判定 **Exposure 门实质成立（development grade）**：普通随机探索可重复地产生联合、可审计、无答案注入且进入下游消费的有效行为上下文。Learning 门与 Selection 门保持开放；催化筛选整体继续 HOLD；formal 级升级需另立预注册面板。本判定不改任何 runtime/target。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-EXPOSURE-GATE-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-NN-E6-EXPOSURE-GATE-Q2-CORRECTED-REASSESSMENT"
+      ],
+      "source_doc": "docs/迭代/v0.286_Exposure门Q2修正恒等式重算合同.md",
+      "next_experiment_ids": []
     }
   ]
 }
