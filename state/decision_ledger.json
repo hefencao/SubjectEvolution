@@ -2663,7 +2663,7 @@
     {
       "id": "DEC-SUBJECT-NN-E6-PERROW-CONSUMPTION-NATURAL-EFFECT",
       "status": "P1_FIRST_NATURAL_STAGED_TO_CONSUMED_CLOSURE_OBSERVED_QUALIFICATION_PENDING",
-      "decision": "接受 v0.284 效果判定：实施 C1 后的自然长窗面板在 6/8 source 完成自然 E6 staged→consumed 闭环（502/343/360/125/1926 行），全部其它 drop 类别为零、仅少量 remap 属设计内 fail-closed；row_drift 全零证明结构阻断被逐行语义消除而非放宽。joint/matched 与 v0.281 的差异是消费生效改变轨迹的必然结果。Exposure 门状态更新的核心输入已具备；正式关闭仍需独立预注册 qualification 合同（跨种子可重复性 + support 受限验证 + cut 隔离的行为效果）。催化筛选继续 HOLD。",
+      "decision": "接受 v0.284 效果判定（含源数更正）：实施 C1 后的自然长窗面板在 5/8 source 完成自然 E6 staged→consumed 闭环（502/343/360/125/1926 行），全部其它 drop 类别为零、仅少量 remap 属设计内 fail-closed；row_drift 全零证明结构阻断被逐行语义消除而非放宽。joint/matched 与 v0.281 的差异是消费生效改变轨迹的必然结果。Exposure 门状态更新的核心输入已具备；正式关闭仍需独立预注册 qualification 合同（跨种子可重复性 + support 受限验证 + cut 隔离的行为效果）。催化筛选继续 HOLD。",
       "evidence_ids": [
         "EVID-SUBJECT-NN-E6-PERROW-CONSUMPTION-NATURAL-EFFECT"
       ],

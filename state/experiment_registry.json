@@ -5758,7 +5758,7 @@
     },
     {
       "id": "SUBJECT-NN-NATURAL-JOINT-EXPOSURE-PER-ROW-EFFECT",
-      "status": "COMPLETE_FIRST_NATURAL_STAGED_TO_CONSUMED_CLOSURE_6_OF_8",
+      "status": "COMPLETE_FIRST_NATURAL_STAGED_TO_CONSUMED_CLOSURE_5_OF_8",
       "evidence_class": "DEVELOPMENT_PROBE",
       "source_doc": "docs/迭代/v0.284_逐行owner消费自然效果判定面板.md",
       "purpose": "Measure whether the implemented per-row owner consumption produces natural staged->consumed closure in the same frozen long window.",
@@ -5803,7 +5803,7 @@
       "stop_first_enforced": true,
       "formal_evidence": false,
       "runbook": "studies/d1z_subject_vm_e6_natural_joint_exposure_perrow_effect_v1/LOCAL_RUN_COMMANDS.md",
-      "result_summary": "First natural E6 closed-loop observation: 6/8 sources complete staged->consumed (502/343/360/125/1926 rows); all non-remap drops zero; remap totals 3/2/3 match staged-minus-consumed exactly. Joint/matched deltas versus v0.281 reflect consumption feeding plasticity. Exposure-gate formal closure deferred to a separate qualification contract; catalytic screening stays HOLD.",
+      "result_summary": "First natural E6 closed-loop observation: 5/8 sources complete staged->consumed (502/343/360/125/1926 rows); all non-remap drops zero; remap totals 3/2/3 match staged-minus-consumed exactly. Joint/matched deltas versus v0.281 reflect consumption feeding plasticity. Exposure-gate formal closure deferred to a separate qualification contract; catalytic screening stays HOLD.",
       "development_seeds": [
         91901,
         91902,

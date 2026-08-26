@@ -1,8 +1,8 @@
 # SUBJECT-NN E6 per-row consumption natural effect panel
 
-状态：**COMPLETE_FIRST_NATURAL_STAGED_TO_CONSUMED_CLOSURE_IN_6_OF_8_SOURCES**。
+状态：**COMPLETE_FIRST_NATURAL_STAGED_TO_CONSUMED_CLOSURE_IN_5_OF_8_SOURCES**。
 在实施 C1 逐行 owner 子集消费（epoch 0.259.0）后的修复 runtime 上，普通随机探索
-首次完成自然 E6 闭环：联合上下文发射 → E4 exact binding → lifecycle staging →
+在 5/8 source（非 6）首次完成自然 E6 闭环：联合上下文发射 → E4 exact binding → lifecycle staging →
 下一 activation 消费 → support 受限可塑性。不构成 Exposure 门正式关闭、E6 学习
 资格或催化准入。
 

@@ -3857,7 +3857,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-E6-LIFECYCLE-NATURAL-CONSUMPTION-GAP",
-      "status": "RESOLVED_BY_ADMITTED_DESIGN_IMPLEMENTATION_NATURAL_CLOSURE_6_OF_8_QUALIFICATION_PENDING",
+      "status": "RESOLVED_BY_ADMITTED_DESIGN_IMPLEMENTATION_NATURAL_CLOSURE_5_OF_8_QUALIFICATION_PENDING",
       "question": "自然多实体世界中已真实发生的 E4 绑定与 lifecycle staging 流量为何从未到达 E5 消费？这是缺陷、时序约束还是冻结身份合同的结构性不可满足？",
       "competing_explanations": [
         {
@@ -3907,7 +3907,7 @@
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.282 准入 C1、v0.283 实施（epoch 0.259.0）、v0.284 效果面板判定：6/8 自然 source 完成 staged→consumed 闭环（502/343/360/125/1926 行），非 remap drop 全零，row_drift 结构阻断被逐行语义消除。Exposure 门资格更新需独立预注册 qualification 合同；催化筛选继续 HOLD。"
+      "note": "v0.282 准入 C1、v0.283 实施（epoch 0.259.0）、v0.284 效果面板判定：5/8 自然 source 完成（更正：初记 6 为计数错误） staged→consumed 闭环（502/343/360/125/1926 行），非 remap drop 全零，row_drift 结构阻断被逐行语义消除。Exposure 门资格更新需独立预注册 qualification 合同；催化筛选继续 HOLD。"
     }
   ],
   "mechanism_proposals": [
@@ -4892,7 +4892,7 @@
     },
     {
       "id": "MECH-SUBJECT-NN-E6-LIFECYCLE-PER-ROW-CONSUMPTION",
-      "status": "IMPLEMENTED_NATURAL_STAGED_TO_CONSUMED_CLOSURE_OBSERVED_6_OF_8_QUALIFICATION_PENDING",
+      "status": "IMPLEMENTED_NATURAL_STAGED_TO_CONSUMED_CLOSURE_OBSERVED_5_OF_8_QUALIFICATION_PENDING",
       "mechanism_kind": "route",
       "statement": "Modify the lifecycle consumption precondition from whole-batch row-set/scalar-ordinal identity to per-snapshot-row owner-subset identity: rows that survive into the next activation with identical owner entity/subject contribute their matched support through the existing plasticity owner; absent or dead owners receive explicit drop accounting; the envelope remains one-shot at exactly staged_tick+1 with serial monotonicity and non-overwrite preserved.",
       "unexplained_observation_evidence_ids": [

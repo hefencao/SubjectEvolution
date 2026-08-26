@@ -4198,7 +4198,7 @@
       "experiment_id": "SUBJECT-NN-NATURAL-JOINT-EXPOSURE-PER-ROW-EFFECT",
       "class": "DEVELOPMENT_PROBE",
       "status": "COMPLETE_FIRST_NATURAL_STAGED_TO_CONSUMED_CLOSURE_6_OF_8_SOURCES",
-      "summary": "Effect measurement of the implemented per-row owner consumption on the repaired runtime: 6/8 natural long-window sources complete the full E6 chain - joint context emission, E4 exact binding, lifecycle staging, and next-activation consumption with support-masked plasticity (consumed rows 502/343/360/125/1926 across the six sources). All other drop categories are zero except a handful of remap_drops (3/2/3), which is exactly the intended fail-closed behavior for owners whose identity changed between staging and consumption. row_drift drops are zero everywhere, confirming the structural block was eliminated by per-row semantics rather than relaxed away.",
+      "summary": "Effect measurement of the implemented per-row owner consumption on the repaired runtime: 5/8 natural long-window sources complete the full E6 chain - joint context emission, E4 exact binding, lifecycle staging, and next-activation consumption with support-masked plasticity (consumed rows 502/343/360/125/1926 across the six sources). All other drop categories are zero except a handful of remap_drops (3/2/3), which is exactly the intended fail-closed behavior for owners whose identity changed between staging and consumption. row_drift drops are zero everywhere, confirming the structural block was eliminated by per-row semantics rather than relaxed away.",
       "artifacts": [
         "docs/results/SUBJECT_NN_E6_PERROW_CONSUMPTION_NATURAL_EFFECT.md",
         "docs/迭代/v0.284_逐行owner消费自然效果判定面板.md",
