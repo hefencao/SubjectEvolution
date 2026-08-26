@@ -1,0 +1,119 @@
+{
+  "schema": "se-subject-vm-e6-exposure-gate-qualification-target-v1",
+  "study_id": "SUBJECT-NN-E6-EXPOSURE-GATE-QUALIFICATION",
+  "evidence_class": "DEVELOPMENT_PROBE",
+  "base_study_id": "SUBJECT-NN-NATURAL-JOINT-EXPOSURE-PER-ROW-EFFECT",
+  "qualification_criteria_preregistered": {
+    "Q1_min_full_chain_sources": 4,
+    "Q1_note": "conservative vs twice-replicated independent discovery rate (4/7 and 5/8) on non-overlapping seeds",
+    "Q2_accounting_self_consistency_per_qualifying_source": true,
+    "Q3_no_answer_injection_structural": true,
+    "Q4_reconciliation_failures_zero": true,
+    "frozen_before_any_fresh_seed_ran": true
+  },
+  "implementation_prerequisite": {
+    "design_review": "docs/迭代/v0.282_E6lifecycle自然消费适配design_review.md",
+    "implementation_unit": "SUBJECT-NN-E6-LIFECYCLE-PER-ROW-CONSUMPTION"
+  },
+  "runtime_prerequisites": {
+    "emission_credit_clip_fix": "epoch 0.257.0 (v0.278)",
+    "item_continuation_invalid_address_fix": "epoch 0.258.0 (v0.279)"
+  },
+  "panel": {
+    "seeds": [
+      93001,
+      93002,
+      93003,
+      93004,
+      93005,
+      93006,
+      93007,
+      93008,
+      93009,
+      93010,
+      93011,
+      93012,
+      93013,
+      93014,
+      93015,
+      93016
+    ],
+    "ticks_per_source": 1024,
+    "same_seeds_as_halted_panel": true,
+    "single_shot_no_rerun_after_results": true
+  },
+  "lifecycle_preflight": {
+    "thought_event_capacity_per_subject": 64,
+    "thought_event_retention_ticks": 48,
+    "reference": "docs/迭代/v0.232_有序面板ThoughtEvent容量治理.md",
+    "fail_closed_on_ancestry_or_capacity_error": true
+  },
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.285_Exposure门资格判定面板合同.md",
+      "sha256": "d33aee6b9ffdcdf40ff869660ca574b36745816419440b0d8cd4ff072999b9de"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_exposure_gate_qualification_v1/README.md",
+      "sha256": "6b99ab4e3bb16b8717d973cc2dd710bcb5215060f4df3b3ca86d978ba5e793d1"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_exposure_gate_qualification_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "94f381937d07f9f94b2ff9d0cd7109b41e6d84d0021d25658e12a34ca2468a9f"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_exposure_gate_qualification_v1/contract.py",
+      "sha256": "4463e8c0153058c1f176419fe092c1921c3be197f532ce09138f46faddbd8eb2"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_exposure_gate_qualification_v1/run_probe.py",
+      "sha256": "f9eff85b41c282db13174050c642d2376e53aae39f996e4d97bad5f0b279cebc"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_exposure_gate_qualification_v1/study.json",
+      "sha256": "f7473e11f954e29c99a0662a56ae2f6dcbc722511859d6123a5468c5798b82be"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_exposure_gate_qualification_v1/test_contract.py",
+      "sha256": "43c764bc2712a0625c7651b505d28d35b50d4dc1a759ff19ad1f34e89412fa65"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    }
+  ],
+  "configuration_contract": {
+    "role_neutral_random_substrate": true,
+    "pre_mask_candidate_evaluation_enabled": true,
+    "entity_relation_working_set_enabled": true,
+    "emission_credit_capture_enabled": true,
+    "emission_credit_binding_enabled": true,
+    "emission_carrier_consumption_enabled": true,
+    "emission_carrier_lifecycle_schema": "bounded-per-match-emission-credit-lifecycle-v1",
+    "raw_operation_observer_only": true,
+    "observer_accounting_feed_back": false,
+    "candidate_selection_or_ranking": false,
+    "cross_operation_join": false,
+    "e4_join_relaxation": false,
+    "cumulative_counters_are_never_summed": true,
+    "natural_capability_qualification": false,
+    "catalytic_qualification": false
+  },
+  "instrumentation_contract": {
+    "per_tick_snapshots": [
+      "emission_credit_scheduling_accounting",
+      "emission_carrier_lifecycle_accounting",
+      "emission_carrier_accounting"
+    ],
+    "analysis_mode": "final values plus consecutive-tick deltas and histograms",
+    "drop_reasons_captured": true
+  },
+  "interpretation_contract": {
+    "joint_positive_with_consumption": "natural E6 staged->consumed closure observed on ordinary exploration; report per-source counts as boundary-update candidates; Exposure-gate qualification still requires a separate preregistered contract",
+    "staged_without_consumption": "report dominating drop reasons; no consumption claim",
+    "no_binding": "report zero-binding boundary unchanged",
+    "any_outcome": "catalytic screening stays HOLD; no Goal/value/selection claims"
+  },
+  "claim_boundary": "recording-only instrumented rerun; no E6 learning qualification, Goal/value, candidate comparison/selection, lifecycle selection or catalytic qualification",
+  "canonical_sha256": "1ebd27c9136e656a08699dbca36d0a87cb18d2ce52d171dd29e929bae6bf8067"
+}

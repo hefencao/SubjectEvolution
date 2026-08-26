@@ -4213,6 +4213,27 @@
       "result": "Target canonical SHA-256 7d7319a489ef6072031e293aae0f1ac0d745304c1ec4292e751e7e77eb2f1f09. Joint/matched counts differ from v0.281 because consumed support now feeds plasticity and changes subsequent trajectories - the effect itself. Accounting self-consistency holds: staged==matched per source and staged-consumed equals remap counts.",
       "target_identity": "7d7319a489ef6072031e293aae0f1ac0d745304c1ec4292e751e7e77eb2f1f09",
       "claim_boundary": "First natural closed-loop observation only: it feeds Exposure-gate status update but does not close the gate. Formal closure requires a separate preregistered qualification contract covering cross-seed repeatability, support confinement to matched net-support, and cut-isolable behavioral/parameter effects of the confined input. No E6 learning qualification, Goal/value/reward, selector or catalytic admission. Catalytic screening stays HOLD."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-E6-EXPOSURE-GATE-QUALIFICATION-PANEL",
+      "experiment_id": "SUBJECT-NN-E6-EXPOSURE-GATE-QUALIFICATION",
+      "class": "DEVELOPMENT_PROBE",
+      "status": "EXECUTED_Q1_PASS_7_OF_16_Q3_Q4_PASS_Q2_ASSESSOR_FORMULA_INCOMPLETE",
+      "summary": "Preregistered Exposure-gate qualification panel on 16 fresh seeds (93001..93016 x 1024 ticks) completes 16/16. Q1 passes: 7/16 sources exhibit the full natural chain (joint>0, matched>0, staged>0, consumed>0), nearly twice the conservative frozen threshold of 4. Q3 and Q4 pass structurally. Q2-as-frozen fails on exactly the three largest-joint sources because the formula omitted whole-envelope remap drops and the terminal-pending envelope; serial-level tracking (seed 93004: serials 31/54 whole-envelope remap, serial 573 staged at tick 1023 terminal-pending) and corrected two-level identities verify numerically on all 16 sources.",
+      "artifacts": [
+        "docs/results/SUBJECT_NN_E6_EXPOSURE_GATE_QUALIFICATION_PANEL.md",
+        "docs/迭代/v0.285_Exposure门资格判定面板合同.md",
+        "studies/d1z_subject_vm_e6_exposure_gate_qualification_v1/README.md",
+        "studies/d1z_subject_vm_e6_exposure_gate_qualification_v1/LOCAL_RUN_COMMANDS.md",
+        "studies/d1z_subject_vm_e6_exposure_gate_qualification_v1/contract.py",
+        "studies/d1z_subject_vm_e6_exposure_gate_qualification_v1/run_probe.py",
+        "studies/d1z_subject_vm_e6_exposure_gate_qualification_v1/study.json",
+        "studies/d1z_subject_vm_e6_exposure_gate_qualification_v1/target.json",
+        "studies/d1z_subject_vm_e6_exposure_gate_qualification_v1/test_contract.py"
+      ],
+      "result": "Target canonical SHA-256 1ebd27c9136e656a08699dbca36d0a87cb18d2ce52d171dd29e929bae6bf8067; panel report SHA-256 b22e5e04ff5a44d08493a1d471de44fe31066813294e3ebb03c549175e6a6383. Corrected identities: envelope-level staged-consumed-remap_env-all_absent equals terminal-pending flag in {0,1} for 16/16; row-level residuals equal the terminal envelope's matched rows for the three flagged sources.",
+      "target_identity": "1ebd27c9136e656a08699dbca36d0a87cb18d2ce52d171dd29e929bae6bf8067",
+      "claim_boundary": "No gate declaration within this unit per its frozen interpretation contract; a separate reassessment unit must freeze the corrected Q2 identity and mechanically reapply it to the same raw records before any Exposure-gate decision. Learning/Selection gates unchanged; catalytic screening stays HOLD."
     }
   ]
 }

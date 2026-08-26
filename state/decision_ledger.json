@@ -2669,6 +2669,18 @@
       ],
       "source_doc": "docs/迭代/v0.284_逐行owner消费自然效果判定面板.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E6-EXPOSURE-GATE-QUALIFICATION-PANEL",
+      "status": "P1_PANEL_EXECUTED_Q1_PASS_7_OF_16_Q2_ASSESSOR_FORMULA_INCOMPLETE_DECLARATION_DEFERRED",
+      "decision": "接受 v0.285 执行结果：Q1 以 7/16 全链 source 通过保守阈值 4；Q3/Q4 通过；Q2 冻结公式在 3 个大 joint 源上失败，根因为评估式遗漏整封 remap 丢弃与终局 pending 信封两项（serial 追踪实证），修正后两级恒等式在全部 16 source 数值成立。按本合同解释条款，本单元不作出门关闭声明；下一微单元冻结修正 Q2' 恒等式并对同一 raw 数据机械重算，再由独立 DEC 判定 Exposure 门状态。Learning/Selection 不变，催化筛选继续 HOLD。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-EXPOSURE-GATE-QUALIFICATION-PANEL"
+      ],
+      "source_doc": "docs/迭代/v0.285_Exposure门资格判定面板合同.md",
+      "next_experiment_ids": [
+        "SUBJECT-NN-E6-EXPOSURE-GATE-Q2-CORRECTED-REASSESSMENT"
+      ]
     }
   ]
 }

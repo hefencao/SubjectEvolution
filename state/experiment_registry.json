@@ -5815,6 +5815,84 @@
         91908
       ],
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-E6-EXPOSURE-GATE-QUALIFICATION",
+      "status": "QUALIFICATION_PANEL_EXECUTED_Q1_PASS_Q2_ASSESSOR_FORMULA_INCOMPLETE",
+      "evidence_class": "DEVELOPMENT_PROBE",
+      "source_doc": "docs/迭代/v0.285_Exposure门资格判定面板合同.md",
+      "purpose": "Preregistered Exposure-gate substance qualification on 16 fresh seeds with mechanically applied frozen criteria.",
+      "stop_conditions": [
+        "Stop if any source execution or preflight fails.",
+        "Stop if thresholds, seeds or ticks are changed after observing results.",
+        "Stop if qualified is interpreted as Learning/Selection closure or catalytic screening authorization.",
+        "Stop if observer data feeds back."
+      ],
+      "support_conditions": [
+        "All 16 fresh sources complete lifecycle-safe execution.",
+        "Counter analysis uses finals plus consecutive-tick deltas without summing cumulative values.",
+        "Q1-Q4 applied mechanically and reproducible by raw-only recomputation."
+      ],
+      "discriminates_explanations": [],
+      "new_mechanism": false,
+      "mechanism_scope": "study-local recording-only qualification panel; no shared-runtime mechanism",
+      "protocol": {
+        "base_study_id": "SUBJECT-NN-NATURAL-JOINT-EXPOSURE-PER-ROW-EFFECT",
+        "target_path": "studies/d1z_subject_vm_e6_exposure_gate_qualification_v1/target.json",
+        "target_identity": "1ebd27c9136e656a08699dbca36d0a87cb18d2ce52d171dd29e929bae6bf8067",
+        "panel_report_sha256": "b22e5e04ff5a44d08493a1d471de44fe31066813294e3ebb03c549175e6a6383",
+        "seeds": [
+          93001,
+          93002,
+          93003,
+          93004,
+          93005,
+          93006,
+          93007,
+          93008,
+          93009,
+          93010,
+          93011,
+          93012,
+          93013,
+          93014,
+          93015,
+          93016
+        ],
+        "ticks_per_source": 1024,
+        "preregistered_threshold_min_full_chain_sources": 4,
+        "q2_assessor_defect": "formula omitted whole-envelope remap drops and terminal-pending envelope; corrected two-level identity verified numerically on all 16 sources from raw data",
+        "result_root_policy": "project-external",
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-EXPOSURE-GATE-QUALIFICATION-PANEL"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "runbook": "studies/d1z_subject_vm_e6_exposure_gate_qualification_v1/LOCAL_RUN_COMMANDS.md",
+      "result_summary": "Panel complete 16/16: Q1 PASS with 7/16 full-chain sources (threshold 4); Q3/Q4 PASS; Q2-as-frozen FAIL on three large-joint sources due to an assessor formula omission (whole-envelope remap drops and terminal-pending envelope not modeled); corrected identities verified numerically on all 16 sources. Gate declaration deferred to the corrected-reassessment unit; catalytic screening stays HOLD.",
+      "development_seeds": [
+        93001,
+        93002,
+        93003,
+        93004,
+        93005,
+        93006,
+        93007,
+        93008,
+        93009,
+        93010,
+        93011,
+        93012,
+        93013,
+        93014,
+        93015,
+        93016
+      ],
+      "next_experiment_ids": [
+        "SUBJECT-NN-E6-EXPOSURE-GATE-Q2-CORRECTED-REASSESSMENT"
+      ]
     }
   ]
 }
