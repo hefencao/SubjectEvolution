@@ -1,0 +1,100 @@
+{
+  "schema": "se-subject-vm-natural-joint-exposure-rerun-target-v1",
+  "study_id": "SUBJECT-NN-NATURAL-JOINT-EXPOSURE-LONG-HORIZON-RERUN",
+  "evidence_class": "DEVELOPMENT_PROBE",
+  "base_study_id": "SUBJECT-NN-NATURAL-JOINT-EXPOSURE-LONG-HORIZON",
+  "rerun_rationale": "complete the halted v0.277 measurement on the repaired runtime with corrected instrumentation: cumulative counters are diffed, never summed; emission_carrier_lifecycle_accounting is captured every tick",
+  "runtime_prerequisites": {
+    "emission_credit_clip_fix": "epoch 0.257.0 (v0.278)",
+    "item_continuation_invalid_address_fix": "epoch 0.258.0 (v0.279)"
+  },
+  "panel": {
+    "seeds": [
+      91901,
+      91902,
+      91903,
+      91904,
+      91905,
+      91906,
+      91907,
+      91908
+    ],
+    "ticks_per_source": 1024,
+    "same_seeds_as_halted_panel": true,
+    "single_shot_no_rerun_after_results": true
+  },
+  "lifecycle_preflight": {
+    "thought_event_capacity_per_subject": 64,
+    "thought_event_retention_ticks": 48,
+    "reference": "docs/迭代/v0.232_有序面板ThoughtEvent容量治理.md",
+    "fail_closed_on_ancestry_or_capacity_error": true
+  },
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.281_自然联合exposure重跑lifecycle记账合同.md",
+      "sha256": "ed1b7ba79397a186a247d426bd2420541a95774d77152a32ed3157aa3cd13dee"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_natural_joint_exposure_long_horizon_rerun_v1/README.md",
+      "sha256": "8cff038187eb9d16a05aa1c9b1c0ebb32b4b2383a89738b2a30c18a19beeb9af"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_natural_joint_exposure_long_horizon_rerun_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "b736d2ba5ebb3778594413195e32321050bef12695b35f4ceb7e54687bb75196"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_natural_joint_exposure_long_horizon_rerun_v1/contract.py",
+      "sha256": "7404f1b10bb55c60f805470f7490c4ea41fd653d8614487a9fc2db6f54d6fc00"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_natural_joint_exposure_long_horizon_rerun_v1/run_probe.py",
+      "sha256": "ff128b95ca139021d7d537a0e8efeec6c0deb8f1c978ff8e2f075cd065af7ac1"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_natural_joint_exposure_long_horizon_rerun_v1/study.json",
+      "sha256": "c0e1f43bb3bedce0f089e0ae8d3be318c1ad2b362816ee7708891352ce5ffff3"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_natural_joint_exposure_long_horizon_rerun_v1/test_contract.py",
+      "sha256": "43c764bc2712a0625c7651b505d28d35b50d4dc1a759ff19ad1f34e89412fa65"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    }
+  ],
+  "configuration_contract": {
+    "role_neutral_random_substrate": true,
+    "pre_mask_candidate_evaluation_enabled": true,
+    "entity_relation_working_set_enabled": true,
+    "emission_credit_capture_enabled": true,
+    "emission_credit_binding_enabled": true,
+    "emission_carrier_consumption_enabled": true,
+    "emission_carrier_lifecycle_schema": "bounded-per-match-emission-credit-lifecycle-v1",
+    "raw_operation_observer_only": true,
+    "observer_accounting_feed_back": false,
+    "candidate_selection_or_ranking": false,
+    "cross_operation_join": false,
+    "e4_join_relaxation": false,
+    "cumulative_counters_are_never_summed": true,
+    "natural_capability_qualification": false,
+    "catalytic_qualification": false
+  },
+  "instrumentation_contract": {
+    "per_tick_snapshots": [
+      "emission_credit_scheduling_accounting",
+      "emission_carrier_lifecycle_accounting",
+      "emission_carrier_accounting"
+    ],
+    "analysis_mode": "final values plus consecutive-tick deltas and histograms",
+    "drop_reasons_captured": true
+  },
+  "interpretation_contract": {
+    "joint_positive_with_consumption": "natural E6 staged->consumed closure observed on ordinary exploration; report per-source counts as boundary-update candidates; Exposure-gate qualification still requires a separate preregistered contract",
+    "staged_without_consumption": "report dominating drop reasons; no consumption claim",
+    "no_binding": "report zero-binding boundary unchanged",
+    "any_outcome": "catalytic screening stays HOLD; no Goal/value/selection claims"
+  },
+  "claim_boundary": "recording-only instrumented rerun; no E6 learning qualification, Goal/value, candidate comparison/selection, lifecycle selection or catalytic qualification",
+  "canonical_sha256": "c67473abe44a32ebb16ada3127c4a22d0128cc882b4da3a1f6a0d435f9015a12"
+}

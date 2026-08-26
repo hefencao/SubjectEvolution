@@ -3854,6 +3854,60 @@
         }
       ],
       "note": "v0.277 按停止条件中止于 source 91908（eligibility clip 违例）。边界记录仅登记自然结构联合 co-exposure 在部分长窗 source 出现的事实与三项记账异常；Exposure 门状态不变（未关闭），催化筛选继续 HOLD。修复缺陷并完成记账审计后另立完整 panel 合同；不合并挑选本次数据。"
+    },
+    {
+      "issue_id": "ISSUE-SUBJECT-NN-E6-LIFECYCLE-NATURAL-CONSUMPTION-GAP",
+      "status": "IDENTIFIED_FROZEN_IDENTITY_CONTRACT_STRUCTURALLY_UNSATISFIABLE_IN_NATURAL_MULTI_ENTITY_WORLDS",
+      "question": "自然多实体世界中已真实发生的 E4 绑定与 lifecycle staging 流量为何从未到达 E5 消费？这是缺陷、时序约束还是冻结身份合同的结构性不可满足？",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBNNE6CONSUME-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "NOT_THE_CAUSE",
+          "statement": "绑定与 staging 流量真实存在（matched=staged_rows 逐源精确），排除上游暴露缺失。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-E6-NATURAL-JOINT-EXPOSURE-RERUN-LIFECYCLE"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNE6CONSUME-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "FROZEN_CONTRACT_PRECONDITION_UNREACHABLE_NOT_A_MISSING_OWNER",
+          "statement": "消费要求 staged_tick+1 的 activation 具有与快照完全一致的 active row 集合、cognition ordinal 与 owner 身份；自然世界每 tick 因生死/迁移改变行集，1,956/1,959 信封在首次尝试即 row_drift。这是冻结合同前提在自然世界的结构性不可满足，不是缺 owner。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-E6-NATURAL-JOINT-EXPOSURE-RERUN-LIFECYCLE"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNE6CONSUME-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NOT_TESTED_VALUE_NEUTRAL",
+          "statement": "探针不注入或测量价值；消费缺失不是价值证据。",
+          "evidence_ids": [],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNE6CONSUME-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_RECORDING_ONLY",
+          "statement": "recording-only 无选择压力。",
+          "evidence_ids": [],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNE6CONSUME-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "RESOLVED_FULLY_IDENTIFIED_BY_DROP_ACCOUNTING",
+          "statement": "drop 原因逐键可见：row_drift 主导、remap 少量、其余全零；仪表修正后该边界完全可识别。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-E6-NATURAL-JOINT-EXPOSURE-RERUN-LIFECYCLE"
+          ],
+          "next_experiment_ids": []
+        }
+      ],
+      "note": "该合同对单主体 fixture 正确（stage-b formal 4/4）。自然适配（如按 owner 子集而非全集校验、或允许行集单调收缩等）属于 owner 合同变更，必须走独立 mechanism-admission/design review；不得在记录单元内放宽。Exposure 门资格更新亦需独立 qualification 合同。催化筛选继续 HOLD。"
     }
   ],
   "mechanism_proposals": [

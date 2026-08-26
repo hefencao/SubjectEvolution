@@ -4142,6 +4142,27 @@
       ],
       "result": "Core v0.277 boundary observation stands unchanged: first natural same-row structural joint co-exposure in this lineage on 4/7 completed long-window sources. New precise fact: real E4 bindings are hundreds-level and sparse relative to joints (normal producer->settlement sparsity). Remaining unknowns require an instrumented rerun capturing emission_carrier_lifecycle_accounting (staged/consumed/drop reasons): whether any natural envelope reached E5 consumption.",
       "claim_boundary": "Observer-only audit. No runtime/schema/target change; no capability qualification, Exposure-gate progress or catalytic admission. The halted panel rerun requires a separate new-target contract with corrected instrumentation."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-E6-NATURAL-JOINT-EXPOSURE-RERUN-LIFECYCLE",
+      "experiment_id": "SUBJECT-NN-NATURAL-JOINT-EXPOSURE-LONG-HORIZON-RERUN",
+      "class": "DEVELOPMENT_PROBE",
+      "status": "COMPLETE_NATURAL_STAGED_WITHOUT_CONSUMPTION_ROW_DRIFT_STRUCTURAL_BLOCK",
+      "summary": "Instrumented rerun of the halted v0.277 window on the repaired runtime completes 8/8 sources. Natural same-row structural joint co-exposure appears in 5/8 sources (4762/3333/3813/1746/8404; candidate-level equals operation-level; zero reconciliation failures), E4 exact binding produces hundreds-to-thousands of matches, and lifecycle staging works exactly (staged_rows == matched in every source). Consumption is zero everywhere: every envelope is dropped at its first consumption attempt, dominated by row_drift_drops (1956/1959 envelopes) plus rare remap_drops, because the frozen lifecycle contract requires the exact active row set, cognition ordinal and owner identity at exactly staged_tick+1 - a precondition natural multi-entity worlds violate almost every tick. same_tick/expired/overflow/invalid_serial drops are all zero.",
+      "artifacts": [
+        "docs/results/SUBJECT_NN_E6_NATURAL_JOINT_EXPOSURE_RERUN_LIFECYCLE.md",
+        "docs/迭代/v0.281_自然联合exposure重跑lifecycle记账合同.md",
+        "studies/d1z_subject_vm_e6_natural_joint_exposure_long_horizon_rerun_v1/README.md",
+        "studies/d1z_subject_vm_e6_natural_joint_exposure_long_horizon_rerun_v1/LOCAL_RUN_COMMANDS.md",
+        "studies/d1z_subject_vm_e6_natural_joint_exposure_long_horizon_rerun_v1/contract.py",
+        "studies/d1z_subject_vm_e6_natural_joint_exposure_long_horizon_rerun_v1/run_probe.py",
+        "studies/d1z_subject_vm_e6_natural_joint_exposure_long_horizon_rerun_v1/study.json",
+        "studies/d1z_subject_vm_e6_natural_joint_exposure_long_horizon_rerun_v1/target.json",
+        "studies/d1z_subject_vm_e6_natural_joint_exposure_long_horizon_rerun_v1/test_contract.py"
+      ],
+      "result": "Target canonical SHA-256 c67473abe44a32ebb16ada3127c4a22d0128cc882b4da3a1f6a0d435f9015a12; independent recomputation matches field-for-field. The staged->consumed block is a structural incompatibility between the frozen single-subject lifecycle identity contract and natural multi-entity worlds, not a runtime defect; relaxing it requires a separate mechanism-admission/design review at the same level as the v0.221 parameterized-intent freeze.",
+      "target_identity": "c67473abe44a32ebb16ada3127c4a22d0128cc882b4da3a1f6a0d435f9015a12",
+      "claim_boundary": "Recording-only instrumented rerun. First evidence that ordinary exploration naturally produces auditable joint behavioral contexts with real binding and staging traffic; no natural E5 consumption evidence exists. No Exposure-gate closure, E6 learning qualification, Goal/value, candidate selection, lifecycle selection or catalytic admission. Catalytic screening stays HOLD under every outcome."
     }
   ]
 }

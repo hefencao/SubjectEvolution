@@ -2627,6 +2627,16 @@
       ],
       "source_doc": "docs/迭代/v0.280_E6自然exposure探针记账语义审计.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E6-NATURAL-JOINT-EXPOSURE-RERUN",
+      "status": "P1_INSTRUMENTED_RERUN_COMPLETE_STAGED_WITHOUT_CONSUMPTION_STRUCTURAL_BOUNDARY_RECORDED",
+      "decision": "接受 v0.281 重跑定论：修复后 runtime 上 8/8 完成同窗重测。自然结构联合 co-exposure 扩展为 5/8 source（新增 91908=8404 为最大源）；E4 exact binding 与 lifecycle staging 真实发生流量且 staged_rows==matched 逐源精确成立；但 consumed 全零——1,959 个信封中 1,956 个在首次消费尝试即被 row_drift 丢弃，根因是冻结的 lifecycle 身份合同（exact row-set + cognition ordinal + owner identity @ staged_tick+1）与多实体自然世界逐 tick 变化的活体行集结构性不相容，而非时序/容量/缺陷问题。该合同对单主体 fixture 正确（stage-b formal 4/4 在其上取得）；其自然适配属 owner 合同变更，须独立 mechanism-admission/design review（v0.221 参数化 intent 同级处置），不得就地放宽。Exposure 门实质进展候选成立（联合上下文+绑定+staging 自然出现），门资格更新留待独立 qualification 合同；催化筛选继续 HOLD。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-NATURAL-JOINT-EXPOSURE-RERUN-LIFECYCLE"
+      ],
+      "source_doc": "docs/迭代/v0.281_自然联合exposure重跑lifecycle记账合同.md",
+      "next_experiment_ids": []
     }
   ]
 }

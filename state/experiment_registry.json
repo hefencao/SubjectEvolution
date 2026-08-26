@@ -5574,6 +5574,77 @@
       "result_summary": "Audit complete: anomalies A and B are probe instrumentation errors; anomaly C was a real defect fixed in epoch 0.257.0. Corrected finals show sparse, bounded producer->settlement reflow with no binding storm. Lifecycle staged/consumed/drop accounting remains uncaptured and is deferred to the instrumented rerun contract. Boundary unchanged; catalytic screening stays HOLD.",
       "development_seeds": [],
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-NATURAL-JOINT-EXPOSURE-LONG-HORIZON-RERUN",
+      "status": "COMPLETE_INSTRUMENTED_RERUN_NATURAL_STAGED_WITHOUT_CONSUMPTION",
+      "evidence_class": "DEVELOPMENT_PROBE",
+      "source_doc": "docs/迭代/v0.281_自然联合exposure重跑lifecycle记账合同.md",
+      "purpose": "Complete the halted v0.277 measurement on the repaired runtime with corrected instrumentation (diffed cumulative counters; full emission_carrier_lifecycle_accounting capture).",
+      "stop_conditions": [
+        "Stop if lifecycle preflight, ancestry validation, target/source identity or any source execution fails.",
+        "Stop if observer accounting feeds back or any hit-rate-driven adjustment is attempted.",
+        "Stop if rows are joined across operations to manufacture a joint context or the E4 exact join is relaxed.",
+        "Stop if staged/consumed outcomes are named emission learning qualification, Goal/value, selection or catalytic qualification.",
+        "Do not add seeds/ticks after target freeze and do not rerun after observing any result."
+      ],
+      "support_conditions": [
+        "All eight seeds complete lifecycle-safe execution for 1024 ticks.",
+        "Three counter families snapshotted per tick and analyzed as finals plus consecutive-tick delta histograms without ever summing cumulative values.",
+        "Candidate-key reconciliation failures remain zero.",
+        "Joint definitions reuse both frozen levels without new thresholds.",
+        "Drop reasons reported per key including zeros."
+      ],
+      "discriminates_explanations": [],
+      "new_mechanism": false,
+      "mechanism_scope": "study-local recording-only instrumented rerun over the frozen natural trajectory observer with governed E6 lifecycle configuration; no shared-runtime mechanism",
+      "protocol": {
+        "base_study_id": "SUBJECT-NN-NATURAL-JOINT-EXPOSURE-LONG-HORIZON",
+        "target_path": "studies/d1z_subject_vm_e6_natural_joint_exposure_long_horizon_rerun_v1/target.json",
+        "target_identity": "c67473abe44a32ebb16ada3127c4a22d0128cc882b4da3a1f6a0d435f9015a12",
+        "seeds": [
+          91901,
+          91902,
+          91903,
+          91904,
+          91905,
+          91906,
+          91907,
+          91908
+        ],
+        "ticks_per_source": 1024,
+        "thought_event_capacity_per_subject": 64,
+        "thought_event_retention_ticks": 48,
+        "runtime_prerequisites": [
+          "epoch 0.257.0 emission credit clip fix",
+          "epoch 0.258.0 item continuation invalid address fix"
+        ],
+        "instrumentation_fixes": [
+          "diffed cumulative counters",
+          "emission_carrier_lifecycle_accounting captured",
+          "drop reasons captured"
+        ],
+        "result_root_policy": "project-external",
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-NATURAL-JOINT-EXPOSURE-RERUN-LIFECYCLE"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "runbook": "studies/d1z_subject_vm_e6_natural_joint_exposure_long_horizon_rerun_v1/LOCAL_RUN_COMMANDS.md",
+      "result_summary": "Complete 8/8 on the repaired runtime. Natural joint co-exposure in 5/8 sources (4762/3333/3813/1746/8404); E4 matched equals lifecycle staged_rows exactly per source (559/343/401/127/1945 across joint sources); consumption zero everywhere with 1956/1959 envelopes dropped as row_drift at first consumption attempt plus 3 remap drops - the frozen exact-row-set/ordinal/owner identity contract at staged_tick+1 is structurally unsatisfiable in natural multi-entity worlds. Relaxation requires separate admission review. Independent recomputation matches field-for-field. No capability claim; catalytic screening stays HOLD.",
+      "development_seeds": [
+        91901,
+        91902,
+        91903,
+        91904,
+        91905,
+        91906,
+        91907,
+        91908
+      ],
+      "next_experiment_ids": []
     }
   ]
 }
