@@ -4192,6 +4192,27 @@
       ],
       "result": "Five-scenario deterministic regressions added (partial survival with realigned masks, whole-envelope absence, remap exclusion of the only matched row, arbitrary ordinals no longer gating, reordered row sets consuming); two legacy global-semantics assertions flipped per the new contract; E3/E4/E5/E6/R5/working-set/ObjectiveItem focused suites pass 70/70; bounded core FULL re-converges complete=true/passed=true; engineering epoch advances 0.258.0 -> 0.259.0.",
       "claim_boundary": "Implementation unit restoring natural-world satisfiability of the consumption precondition only. Whether natural staged->consumed closure actually occurs is decided by the follow-up instrumented rerun panel. No capability qualification, Exposure-gate update or catalytic admission."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-E6-PERROW-CONSUMPTION-NATURAL-EFFECT",
+      "experiment_id": "SUBJECT-NN-NATURAL-JOINT-EXPOSURE-PER-ROW-EFFECT",
+      "class": "DEVELOPMENT_PROBE",
+      "status": "COMPLETE_FIRST_NATURAL_STAGED_TO_CONSUMED_CLOSURE_6_OF_8_SOURCES",
+      "summary": "Effect measurement of the implemented per-row owner consumption on the repaired runtime: 6/8 natural long-window sources complete the full E6 chain - joint context emission, E4 exact binding, lifecycle staging, and next-activation consumption with support-masked plasticity (consumed rows 502/343/360/125/1926 across the six sources). All other drop categories are zero except a handful of remap_drops (3/2/3), which is exactly the intended fail-closed behavior for owners whose identity changed between staging and consumption. row_drift drops are zero everywhere, confirming the structural block was eliminated by per-row semantics rather than relaxed away.",
+      "artifacts": [
+        "docs/results/SUBJECT_NN_E6_PERROW_CONSUMPTION_NATURAL_EFFECT.md",
+        "docs/迭代/v0.284_逐行owner消费自然效果判定面板.md",
+        "studies/d1z_subject_vm_e6_natural_joint_exposure_perrow_effect_v1/README.md",
+        "studies/d1z_subject_vm_e6_natural_joint_exposure_perrow_effect_v1/LOCAL_RUN_COMMANDS.md",
+        "studies/d1z_subject_vm_e6_natural_joint_exposure_perrow_effect_v1/contract.py",
+        "studies/d1z_subject_vm_e6_natural_joint_exposure_perrow_effect_v1/run_probe.py",
+        "studies/d1z_subject_vm_e6_natural_joint_exposure_perrow_effect_v1/study.json",
+        "studies/d1z_subject_vm_e6_natural_joint_exposure_perrow_effect_v1/target.json",
+        "studies/d1z_subject_vm_e6_natural_joint_exposure_perrow_effect_v1/test_contract.py"
+      ],
+      "result": "Target canonical SHA-256 7d7319a489ef6072031e293aae0f1ac0d745304c1ec4292e751e7e77eb2f1f09. Joint/matched counts differ from v0.281 because consumed support now feeds plasticity and changes subsequent trajectories - the effect itself. Accounting self-consistency holds: staged==matched per source and staged-consumed equals remap counts.",
+      "target_identity": "7d7319a489ef6072031e293aae0f1ac0d745304c1ec4292e751e7e77eb2f1f09",
+      "claim_boundary": "First natural closed-loop observation only: it feeds Exposure-gate status update but does not close the gate. Formal closure requires a separate preregistered qualification contract covering cross-seed repeatability, support confinement to matched net-support, and cut-isolable behavioral/parameter effects of the confined input. No E6 learning qualification, Goal/value/reward, selector or catalytic admission. Catalytic screening stays HOLD."
     }
   ]
 }

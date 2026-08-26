@@ -5755,6 +5755,66 @@
       "result_summary": "Supported: guard-only per-row implementation, five-scenario regressions pass, two legacy assertions flipped per contract, focused suites 70/70, bounded core FULL re-converged complete=true/passed=true after epoch bump to 0.259.0. Natural staged->consumed effect measurement deferred to the instrumented rerun panel.",
       "development_seeds": [],
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-NATURAL-JOINT-EXPOSURE-PER-ROW-EFFECT",
+      "status": "COMPLETE_FIRST_NATURAL_STAGED_TO_CONSUMED_CLOSURE_6_OF_8",
+      "evidence_class": "DEVELOPMENT_PROBE",
+      "source_doc": "docs/迭代/v0.284_逐行owner消费自然效果判定面板.md",
+      "purpose": "Measure whether the implemented per-row owner consumption produces natural staged->consumed closure in the same frozen long window.",
+      "stop_conditions": [
+        "Stop if lifecycle preflight, ancestry validation, target/source identity or any source execution fails.",
+        "Stop if observer accounting feeds back or any hit-rate-driven adjustment is attempted.",
+        "Stop if rows are joined across operations or the E4 exact join is relaxed.",
+        "Stop if consumed>0 is named emission learning qualification, Goal/value, selection or catalytic qualification.",
+        "Do not add seeds/ticks after target freeze and do not rerun after observing results."
+      ],
+      "support_conditions": [
+        "All eight seeds complete lifecycle-safe execution for 1024 ticks.",
+        "Counter analysis uses finals plus consecutive-tick delta histograms without summing cumulative values.",
+        "Drop composition reported per key including zeros.",
+        "Joint definitions reuse both frozen levels."
+      ],
+      "discriminates_explanations": [],
+      "new_mechanism": false,
+      "mechanism_scope": "study-local recording-only effect panel over the implemented runtime; no shared-runtime mechanism",
+      "protocol": {
+        "base_study_id": "SUBJECT-NN-NATURAL-JOINT-EXPOSURE-LONG-HORIZON-RERUN",
+        "implementation_prerequisite": "epoch 0.259.0 per-row owner consumption",
+        "target_path": "studies/d1z_subject_vm_e6_natural_joint_exposure_perrow_effect_v1/target.json",
+        "target_identity": "7d7319a489ef6072031e293aae0f1ac0d745304c1ec4292e751e7e77eb2f1f09",
+        "seeds": [
+          91901,
+          91902,
+          91903,
+          91904,
+          91905,
+          91906,
+          91907,
+          91908
+        ],
+        "ticks_per_source": 1024,
+        "result_root_policy": "project-external",
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-PERROW-CONSUMPTION-NATURAL-EFFECT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "runbook": "studies/d1z_subject_vm_e6_natural_joint_exposure_perrow_effect_v1/LOCAL_RUN_COMMANDS.md",
+      "result_summary": "First natural E6 closed-loop observation: 6/8 sources complete staged->consumed (502/343/360/125/1926 rows); all non-remap drops zero; remap totals 3/2/3 match staged-minus-consumed exactly. Joint/matched deltas versus v0.281 reflect consumption feeding plasticity. Exposure-gate formal closure deferred to a separate qualification contract; catalytic screening stays HOLD.",
+      "development_seeds": [
+        91901,
+        91902,
+        91903,
+        91904,
+        91905,
+        91906,
+        91907,
+        91908
+      ],
+      "next_experiment_ids": []
     }
   ]
 }
