@@ -4127,6 +4127,21 @@
       ],
       "result": "Fix guards the continuation assignment with the existing entity_invalid flag: invalid rows keep the candidate address unbound while retaining the ObjectiveItem structural sidecar for audit, matching the branch's own declared fail-closed semantics. New deterministic regression first reproduces the pre-fix contradiction then asserts unbound address + retained invalid flag + sidecar; working-set and ObjectiveItem progression focused suites pass 28/28; bounded core FULL re-converges to complete=true/passed=true after the epoch; engineering epoch advances 0.257.0 -> 0.258.0.",
       "claim_boundary": "Engineering defect fix restoring the fail-closed invariant only. No capability qualification, no Exposure-gate progress, no E6 learning claim, no catalytic admission. The halted v0.277 panel rerun remains a separate future unit."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-E6-EXPOSURE-PROBE-ACCOUNTING-AUDIT",
+      "experiment_id": "SUBJECT-NN-NATURAL-JOINT-EXPOSURE-LONG-HORIZON",
+      "class": "CONTRACT_AUDIT",
+      "status": "COMPLETE_OBSERVER_ONLY_INSTRUMENTATION_ERRORS_IDENTIFIED_BOUNDARY_UNCHANGED",
+      "summary": "Observer-only per-tick differencing and source review of the halted v0.277 probe resolves all three recorded anomalies: (A) the 96k-252k 'matched' figures were cumulative counters summed as increments (per-tick deltas are 0-3 across 437 ticks; true finals 559/0/0/343/0/401/127, all within each source's joint count) and staged/consumed=0 reflects capturing legacy-named counters while lifecycle staging writes emission_carrier_lifecycle_accounting which was not captured; (B) ordinary_feedback_updated_targets_total summed a field absent from BASE observer records; (C) the eligibility clip violation was a real defect already fixed in epoch 0.257.0.",
+      "artifacts": [
+        "docs/results/SUBJECT_NN_E6_NATURAL_JOINT_EXPOSURE_PROBE_ACCOUNTING_AUDIT.md",
+        "docs/迭代/v0.280_E6自然exposure探针记账语义审计.md",
+        "studies/d1z_subject_vm_e6_natural_joint_exposure_long_horizon_v1/run_probe.py",
+        "src/se/subject_vm/runtime.py"
+      ],
+      "result": "Core v0.277 boundary observation stands unchanged: first natural same-row structural joint co-exposure in this lineage on 4/7 completed long-window sources. New precise fact: real E4 bindings are hundreds-level and sparse relative to joints (normal producer->settlement sparsity). Remaining unknowns require an instrumented rerun capturing emission_carrier_lifecycle_accounting (staged/consumed/drop reasons): whether any natural envelope reached E5 consumption.",
+      "claim_boundary": "Observer-only audit. No runtime/schema/target change; no capability qualification, Exposure-gate progress or catalytic admission. The halted panel rerun requires a separate new-target contract with corrected instrumentation."
     }
   ]
 }

@@ -5527,6 +5527,53 @@
       "result_summary": "Implemented and supported: guard-only fix, new deterministic conflict regression passes, focused suites 28/28, bounded core FULL re-converged complete=true/passed=true, version epoch 0.257.0 -> 0.258.0. No capability or Exposure-gate claim.",
       "development_seeds": [],
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-E6-EXPOSURE-PROBE-ACCOUNTING-AUDIT",
+      "status": "COMPLETE_CONTRACT_AUDIT_OBSERVER_ONLY",
+      "evidence_class": "CONTRACT_AUDIT",
+      "source_doc": "docs/迭代/v0.280_E6自然exposure探针记账语义审计.md",
+      "purpose": "Resolve the three accounting anomalies recorded by the halted v0.277 long-horizon probe via per-tick differencing of raw snapshots and runtime staging-path review, without any runtime change.",
+      "stop_conditions": [
+        "Stop if any shared runtime/config/target file is modified.",
+        "Stop if corrected readings are interpreted as E6 learning, consumption evidence or Exposure-gate progress.",
+        "Do not rerun or extend the halted panel within this audit."
+      ],
+      "support_conditions": [
+        "Per-tick counter deltas computed from raw records for every completed source.",
+        "Field-existence checks for every summed observer key.",
+        "Runtime staging-path review identifies which accounting dict each staging mode mutates.",
+        "Corrected readings stay within frozen claim boundaries."
+      ],
+      "discriminates_explanations": [],
+      "new_mechanism": false,
+      "mechanism_scope": "observer-only audit over existing raw records and committed sources; no runtime mechanism",
+      "protocol": {
+        "audited_study": "SUBJECT-NN-NATURAL-JOINT-EXPOSURE-LONG-HORIZON",
+        "corrected_final_matched": {
+          "91901": 559,
+          "91902": 0,
+          "91903": 0,
+          "91904": 343,
+          "91905": 0,
+          "91906": 401,
+          "91907": 127
+        },
+        "instrumentation_errors": [
+          "cumulative scheduling counters summed as increments",
+          "legacy-named carrier counters captured under lifecycle mode",
+          "nonexistent ordinary_feedback_updated_targets field defaulted to zero"
+        ],
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-EXPOSURE-PROBE-ACCOUNTING-AUDIT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "Audit complete: anomalies A and B are probe instrumentation errors; anomaly C was a real defect fixed in epoch 0.257.0. Corrected finals show sparse, bounded producer->settlement reflow with no binding storm. Lifecycle staged/consumed/drop accounting remains uncaptured and is deferred to the instrumented rerun contract. Boundary unchanged; catalytic screening stays HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": []
     }
   ]
 }

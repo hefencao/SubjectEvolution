@@ -60,3 +60,7 @@ source `91908` 在执行中途由共享运行时校验中止：
    impact-required FULL），修复后才能重跑完整 panel。
 2. 对 matched/staging/ordinary-feedback 三处记账做 observer-only 审计。
 3. 本 panel 不重跑、不扩 seed；任何后续 qualification 方向另立合同。
+
+## 更正附录（v0.280 审计后）
+
+本文件早先登记的"三项记账异常"经 v0.280 观察者审计修正：matched 96k–252k 是累计计数器被当增量求和的积分假象（真实终值 559/0/0/343/0/401/127，均 ≤ 各自 joint 数）；staged/consumed=0 因 lifecycle 模式写在未捕获的 `emission_carrier_lifecycle_accounting`；ordinary_feedback 字段在 BASE 记录中不存在。核心边界观察（4/7 长窗 source 自然联合 co-exposure）与中止事实、缺陷登记均不变。详见 `docs/results/SUBJECT_NN_E6_NATURAL_JOINT_EXPOSURE_PROBE_ACCOUNTING_AUDIT.md`。

@@ -2617,6 +2617,16 @@
       ],
       "source_doc": "docs/迭代/v0.279_ObjectiveItem延续地址与entity_invalid冲突缺陷修复合同.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E6-EXPOSURE-PROBE-ACCOUNTING-AUDIT",
+      "status": "P1_AUDIT_COMPLETE_INSTRUMENTATION_ERRORS_CORRECTED_BOUNDARY_STANDS",
+      "decision": "接受 v0.280 审计定论：v0.277 中止记录的三项反常中，(A)(B) 为探针仪表错误——累计计数器被当增量求和造成 matched 积分假象（真实终值 559/343/401/127，均不超过各自 joint 数，逐 tick 增量 0–3 无绑定风暴），ordinary_feedback 字段在 BASE 观察者中不存在；(C) eligibility clip 为已修复的真实缺陷。lifecycle staged/consumed/drop 未被捕获，自然信封是否到达 E5 消费仍未知；重跑合同必须捕获 lifecycle accounting 并对累计计数器差分。v0.277 核心边界观察（4/7 长窗 source 自然联合 co-exposure）不变；Exposure 门未关闭，催化筛选继续 HOLD。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-EXPOSURE-PROBE-ACCOUNTING-AUDIT"
+      ],
+      "source_doc": "docs/迭代/v0.280_E6自然exposure探针记账语义审计.md",
+      "next_experiment_ids": []
     }
   ]
 }
