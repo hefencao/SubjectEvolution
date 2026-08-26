@@ -5436,6 +5436,49 @@
         91906
       ],
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-E6-CREDIT-WRITE-CLIP-FIX",
+      "status": "IMPLEMENTATION_SUPPORTED_SHARED_RUNTIME_STORAGE_INVARIANT_RESTORED",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "source_doc": "docs/迭代/v0.278_E6发射信用资格写入clip缺陷修复合同.md",
+      "purpose": "Fix the shared-runtime defect that halted the v0.277 long-horizon probe: apply_emission_credit wrote emission credit into local eligibility arrays without the clip every other mark writer enforces.",
+      "stop_conditions": [
+        "Stop if the fix changes any semantics beyond the added clamp (score validation, support/net computation, matching, lifecycle, disabled-path behavior).",
+        "Stop if the new focused regression cannot reproduce the pre-fix overflow semantics first.",
+        "Stop if existing focused/legacy regressions or impact-required bounded FULL fail.",
+        "Stop if the defect fix is interpreted as any capability qualification or catalytic admission."
+      ],
+      "support_conditions": [
+        "Write-backs are clamped to +/-cfg.eligibility.clip after addition and stored as float32, matching _accumulate_policy_mark convention.",
+        "Deterministic regression reproduces pre-fix overflow semantics and asserts exact clamping plus validate_internal success.",
+        "Focused E3/E4/E5/E6/R5 regressions stay green.",
+        "Impact-required bounded core FULL reaches complete=true and passed=true relative to the pre-fix baseline.",
+        "Engineering epoch advances relative to the main baseline."
+      ],
+      "discriminates_explanations": [],
+      "new_mechanism": false,
+      "mechanism_scope": "shared-runtime defect fix restoring an existing storage invariant; no new owner, route or semantic consumer",
+      "protocol": {
+        "target_path": null,
+        "root_cause": "apply_emission_credit unclamped node_eligibility_value/fast_value writes; surfaced only when natural E4 matched became nonzero in the v0.277 long-horizon probe",
+        "violation_observed": {
+          "array": "node_eligibility_value",
+          "max_abs": 8.030920028686523,
+          "clip": 8.0
+        },
+        "focused_regressions": "tests/test_subject_vm_e3_emission_credit.py tests/test_subject_vm_e4_settlement_binding.py tests/test_subject_vm_e5_consumption_gate.py tests/test_subject_vm_e6_carrier_lifecycle.py tests/test_subject_vm_e6_production_scheduling.py tests/test_subject_vm_r5_stage_b_loop.py",
+        "full_report_fingerprint": "e7d433f2b86c28cd4df5807e5d66c8d5ccd9ab714fa73291d30685146d04f022",
+        "shared_runtime_change": true
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-CREDIT-WRITE-CLIP-FIX"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "Implemented and supported: clamp-only fix, 9/9 E3 file tests including the new overflow regression, 44/44 focused E-line/R5 set, bounded core FULL 60/60 batches complete=true/passed=true (fingerprint e7d433f2...), version epoch 0.256.0 -> 0.257.0. No capability or Exposure-gate claim; the halted panel rerun is a separate future unit.",
+      "development_seeds": [],
+      "next_experiment_ids": []
     }
   ]
 }

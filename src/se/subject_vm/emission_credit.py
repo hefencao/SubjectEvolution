@@ -350,16 +350,21 @@ def apply_emission_credit(
     if not 0 <= index < snapshot_batch.size:
         raise ValueError("emission credit batch_index out of range")
     row = int(snapshot_batch.rows[index])
+    clip = float(storage.cfg.eligibility.clip)
     net_node = snapshot_batch.net_node_eligibility[index]
     support = net_node != 0.0
     if bool(np.any(support)):
-        storage.node_eligibility_value[row][support] += np.float32(score) * net_node[support]
+        values = storage.node_eligibility_value[row][support]
+        storage.node_eligibility_value[row][support] = np.clip(
+            values + np.float32(score) * net_node[support], -clip, clip
+        ).astype(np.float32)
     net_fast = snapshot_batch.net_node_eligibility_fast[index]
     support_fast = net_fast != 0.0
     if bool(np.any(support_fast)):
-        storage.node_eligibility_fast_value[row][support_fast] += (
-            np.float32(score) * net_fast[support_fast]
-        )
+        fast_values = storage.node_eligibility_fast_value[row][support_fast]
+        storage.node_eligibility_fast_value[row][support_fast] = np.clip(
+            fast_values + np.float32(score) * net_fast[support_fast], -clip, clip
+        ).astype(np.float32)
 
 
 __all__ = [

@@ -221,3 +221,52 @@ def test_negative_rows_are_rejected_before_indexing() -> None:
             structural_token_ports_rows=[[9]],
             row_convention=SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_INDEXED,
         )
+
+
+def test_apply_emission_credit_clamps_to_configured_clip() -> None:
+    """v0.278: credit write-back must respect the storage eligibility clip.
+
+    The natural long-horizon probe accumulated unclamped additions past
+    cfg.eligibility.clip and failed validate_internal; the write is now clamped
+    with the same convention as every other eligibility mark.
+    """
+    from se.subject_vm import (
+        LOCAL_ELIGIBILITY_FLAG,
+        SUBJECT_VM_EMISSION_CREDIT_SCHEMA,
+        SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_INDEXED,
+        SubjectVMEmissionCreditSnapshotBatch,
+    )
+
+    runtime = _runtime_with_capture()
+    storage = runtime.storage
+    clip = float(storage.cfg.eligibility.clip)
+    node = 0
+    storage.node_plasticity_flags[0, node] |= LOCAL_ELIGIBILITY_FLAG
+    net_node = np.zeros((1, storage.node_capacity), dtype=np.float32)
+    net_node[0, node] = 0.5
+    net_fast = np.zeros((1, storage.node_capacity), dtype=np.float32)
+    net_fast[0, node] = -0.5
+    batch = SubjectVMEmissionCreditSnapshotBatch(
+        schema=SUBJECT_VM_EMISSION_CREDIT_SCHEMA,
+        row_convention=SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_INDEXED,
+        tick=3,
+        rows=np.asarray([0], dtype=np.int32),
+        cognition_ordinals=np.asarray([1], dtype=np.int32),
+        net_node_eligibility=net_node,
+        net_node_eligibility_fast=net_fast,
+        net_edge_eligibility_gate=np.zeros((1, storage.edge_capacity), dtype=np.float32),
+        structural_token_ports=np.asarray([[9]]),
+    )
+
+    storage.node_eligibility_value[0][node] = np.float32(clip - 0.01)
+    storage.node_eligibility_fast_value[0][node] = np.float32(-(clip - 0.01))
+    apply_emission_credit(storage, snapshot_batch=batch, batch_index=0, score=1.0)
+
+    assert storage.node_eligibility_value[0][node] == np.float32(clip)
+    assert storage.node_eligibility_fast_value[0][node] == np.float32(-clip)
+    storage.validate_internal()
+
+    apply_emission_credit(storage, snapshot_batch=batch, batch_index=0, score=-1.0)
+    assert abs(float(storage.node_eligibility_value[0][node])) <= clip
+    assert abs(float(storage.node_eligibility_fast_value[0][node])) <= clip
+    storage.validate_internal()

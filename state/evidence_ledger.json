@@ -4096,6 +4096,22 @@
       "result": "Target canonical SHA-256 a03d7dbec0ebc938c63884505fd827765621260d627935ed19301d8cc760a7fb. Panel halted by frozen stop condition at source 91908; no interpretation of any number is made. Two audits are prerequisites before any future interpretation: root-cause of the eligibility clip violation (shared runtime) and observer-only audit of matched/staging semantics plus the ordinary-feedback counter discrepancy.",
       "target_identity": "a03d7dbec0ebc938c63884505fd827765621260d627935ed19301d8cc760a7fb",
       "claim_boundary": "Halted probe record only. No Exposure-gate closure, natural joint co-exposure qualification, E6 learning/consumption claim, matched-counter interpretation, Goal/value, candidate selection, lifecycle selection or catalytic qualification. No rerun, seed extension or parameter change is authorized."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-E6-CREDIT-WRITE-CLIP-FIX",
+      "experiment_id": "SUBJECT-NN-E6-CREDIT-WRITE-CLIP-FIX",
+      "class": "ENGINEERING_COMPONENT",
+      "status": "IMPLEMENTED_SHARED_RUNTIME_STORAGE_INVARIANT_RESTORED",
+      "summary": "Root cause of the v0.277 halt confirmed by observer diagnostics and source review: apply_emission_credit wrote score*net into node_eligibility_value/fast_value without clamping, violating the storage invariant enforced by _validate_local_eligibility (all other mark writers clip to +/- cfg.eligibility.clip). Natural panels never exposed it because E4 matched stayed zero until joint contexts appeared. Fix clamps both write-backs to +/- cfg.eligibility.clip with float32 storage, identical to _accumulate_policy_mark convention.",
+      "artifacts": [
+        "docs/results/SUBJECT_NN_NATURAL_JOINT_EXPOSURE_LONG_HORIZON_HALTED.md",
+        "docs/迭代/v0.278_E6发射信用资格写入clip缺陷修复合同.md",
+        "src/se/subject_vm/emission_credit.py",
+        "tests/test_subject_vm_e3_emission_credit.py",
+        "tests/test_subject_vm_e4_settlement_binding.py"
+      ],
+      "result": "New focused regression reproduces the pre-fix overflow semantics and asserts exact clamping to +/-clip with validate_internal passing; E3/E4/E5/E6/R5 focused regressions pass 44/44; impact-required bounded core FULL completes 60/60 batches with complete=true and passed=true (source fingerprint e7d433f2b86c28cd4df5807e5d66c8d5ccd9ab714fa73291d30685146d04f022); engineering epoch advances 0.256.0 -> 0.257.0.",
+      "claim_boundary": "Engineering defect fix only: restores an existing storage invariant. No natural E6 learning claim, no Exposure-gate progress, no capability qualification and no catalytic admission. Rerunning the halted v0.277 panel requires a separate new-target contract."
     }
   ]
 }

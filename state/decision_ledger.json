@@ -2597,6 +2597,16 @@
       ],
       "source_doc": "docs/迭代/v0.277_自然联合exposure长horizon观察合同.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E6-CREDIT-WRITE-CLIP-FIX",
+      "status": "P1_SHARED_RUNTIME_DEFECT_FIXED_INVARIANT_RESTORED",
+      "decision": "接受 v0.278 缺陷修复：apply_emission_credit 的 node_eligibility_value/fast_value 写回补上与全库一致的 ±cfg.eligibility.clip 裁剪（float32 存储），恢复 _validate_local_eligibility 强制的 storage 不变量；不改 score 校验、support/net、匹配或 lifecycle 语义，disabled 路径不变。新增确定性回归先复现越界语义再断言精确 clamp；E3/E4/E5/E6/R5 focused 回归 44/44；impact-required bounded core FULL 60/60 batches complete=true/passed=true（指纹 e7d433f2…）；版本 epoch 0.256.0→0.257.0。该修复不构成能力资格或 Exposure 门进展；v0.277 中止面板须另立新 target 合同重跑。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-CREDIT-WRITE-CLIP-FIX"
+      ],
+      "source_doc": "docs/迭代/v0.278_E6发射信用资格写入clip缺陷修复合同.md",
+      "next_experiment_ids": []
     }
   ]
 }

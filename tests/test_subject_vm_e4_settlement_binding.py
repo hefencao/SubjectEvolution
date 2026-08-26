@@ -145,6 +145,10 @@ def test_end_to_end_write_through_snapshot_support() -> None:
         node_eligibility_value = storage_node
         node_eligibility_fast_value = storage_node_fast
 
+        class cfg:  # apply_emission_credit enforces the eligibility clip contract
+            class eligibility:
+                clip = 8.0
+
     cands = _candidates()
     result = bind_settlement_to_emission(
         candidates=cands,
