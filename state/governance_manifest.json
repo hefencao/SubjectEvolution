@@ -37,7 +37,7 @@
     "docs/迭代/v0.267_E6重复lifecycle消费受控合同.md",
     "docs/迭代/v0.268_E6_support因果cut中介受控合同.md",
     "docs/迭代/v0.269_自然lifetime_plasticity因果cut合同.md",
-    "docs/迭代/v0.278_E6发射信用资格写入clip缺陷修复合同.md",
+    "docs/迭代/v0.279_ObjectiveItem延续地址与entity_invalid冲突缺陷修复合同.md",
     "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md"
   ],
   "required_machine_state": [
@@ -56,7 +56,7 @@
   },
   "active_experiment_id": "PRED-OA0",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.278_E6发射信用资格写入clip缺陷修复合同.md",
+  "active_iteration_source": "docs/迭代/v0.279_ObjectiveItem延续地址与entity_invalid冲突缺陷修复合同.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -225,7 +225,8 @@
     "DEC-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT-REPLICATION",
     "DEC-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION-REPLICATION",
     "DEC-SUBJECT-NN-NATURAL-JOINT-EXPOSURE-LONG-HORIZON-HALTED",
-    "DEC-SUBJECT-NN-E6-CREDIT-WRITE-CLIP-FIX"
+    "DEC-SUBJECT-NN-E6-CREDIT-WRITE-CLIP-FIX",
+    "DEC-SUBJECT-NN-E6-ITEM-CONTINUATION-INVALID-ADDRESS-FIX"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

@@ -5479,6 +5479,54 @@
       "result_summary": "Implemented and supported: clamp-only fix, 9/9 E3 file tests including the new overflow regression, 44/44 focused E-line/R5 set, bounded core FULL 60/60 batches complete=true/passed=true (fingerprint e7d433f2...), version epoch 0.256.0 -> 0.257.0. No capability or Exposure-gate claim; the halted panel rerun is a separate future unit.",
       "development_seeds": [],
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-E6-ITEM-CONTINUATION-INVALID-ADDRESS-FIX",
+      "status": "IMPLEMENTATION_SUPPORTED_SHARED_RUNTIME_FAIL_CLOSED_INVARIANT_RESTORED",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "source_doc": "docs/迭代/v0.279_ObjectiveItem延续地址与entity_invalid冲突缺陷修复合同.md",
+      "purpose": "Fix the second shared-runtime regression surfaced by long-horizon natural replays: the ObjectiveItem continuation branch overwrote an already-invalid entity reference with an item-target address.",
+      "stop_conditions": [
+        "Stop if the fix changes any semantics beyond guarding the continuation write with the existing entity_invalid flag.",
+        "Stop if behavior changes for non-conflicting rows or disabled/default-off paths.",
+        "Stop if the new focused regression cannot reproduce the pre-fix contradiction first.",
+        "Stop if focused/legacy regressions or impact-required bounded FULL fail.",
+        "Stop if the fix is interpreted as any capability qualification or catalytic admission."
+      ],
+      "support_conditions": [
+        "Invalid rows keep the candidate entity address unbound while retaining the ObjectiveItem structural sidecar.",
+        "Deterministic regression reproduces the pre-fix contradiction and asserts the repaired fail-closed outcome.",
+        "Working-set and ObjectiveItem focused suites stay green.",
+        "Bounded core FULL reaches complete=true and passed=true relative to the pre-fix baseline.",
+        "Engineering epoch advances with all three version sources consistent."
+      ],
+      "discriminates_explanations": [],
+      "new_mechanism": false,
+      "mechanism_scope": "shared-runtime defect fix restoring the normalized() fail-closed invariant; no new owner, route or semantic consumer",
+      "protocol": {
+        "field_diagnostic": {
+          "seed": 91908,
+          "replay_seed": 92108,
+          "row": 25,
+          "entity_port_positives": [
+            4
+          ],
+          "item_port_positives": [
+            2
+          ]
+        },
+        "historical_control": "snapshot 4742485d replay reproduces aggregate sha fcdd76c9... byte-identically while HEAD raises",
+        "focused_regressions": "tests/test_subject_vm_entity_relation_working_set.py tests/test_subject_vm_objective_item_progression.py",
+        "shared_runtime_change": true
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-ITEM-CONTINUATION-INVALID-ADDRESS-FIX"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "Implemented and supported: guard-only fix, new deterministic conflict regression passes, focused suites 28/28, bounded core FULL re-converged complete=true/passed=true, version epoch 0.257.0 -> 0.258.0. No capability or Exposure-gate claim.",
+      "development_seeds": [],
+      "next_experiment_ids": []
     }
   ]
 }

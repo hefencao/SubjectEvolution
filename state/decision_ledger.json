@@ -2607,6 +2607,16 @@
       ],
       "source_doc": "docs/迭代/v0.278_E6发射信用资格写入clip缺陷修复合同.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E6-ITEM-CONTINUATION-INVALID-ADDRESS-FIX",
+      "status": "P1_SHARED_RUNTIME_DEFECT_FIXED_FAIL_CLOSED_RESTORED",
+      "decision": "接受 v0.279 缺陷修复：bind_operation_references 的 ObjectiveItem 延续分支在 entity_invalid[row] 已置位时跳过实体地址写入，保留 item structural sidecar 供审计；消除 'invalid 且已选择' 的矛盾态，恢复 normalized() 交叉检查所强制的 fail-closed 不变量。诊断链（seed 92108 现场 + 4742485d 历史快照逐字节对照）确认其为 HEAD 新回归面而非历史行为。新增确定性回归覆盖冲突场景；focused 回归 28/28；bounded core FULL 收敛 complete=true/passed=true；版本 epoch 0.257.0→0.258.0。不构成能力资格、Exposure 门进展或催化准入。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-ITEM-CONTINUATION-INVALID-ADDRESS-FIX"
+      ],
+      "source_doc": "docs/迭代/v0.279_ObjectiveItem延续地址与entity_invalid冲突缺陷修复合同.md",
+      "next_experiment_ids": []
     }
   ]
 }

@@ -4112,6 +4112,21 @@
       ],
       "result": "New focused regression reproduces the pre-fix overflow semantics and asserts exact clamping to +/-clip with validate_internal passing; E3/E4/E5/E6/R5 focused regressions pass 44/44; impact-required bounded core FULL completes 60/60 batches with complete=true and passed=true (source fingerprint e7d433f2b86c28cd4df5807e5d66c8d5ccd9ab714fa73291d30685146d04f022); engineering epoch advances 0.256.0 -> 0.257.0.",
       "claim_boundary": "Engineering defect fix only: restores an existing storage invariant. No natural E6 learning claim, no Exposure-gate progress, no capability qualification and no catalytic admission. Rerunning the halted v0.277 panel requires a separate new-target contract."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-E6-ITEM-CONTINUATION-INVALID-ADDRESS-FIX",
+      "experiment_id": "SUBJECT-NN-E6-ITEM-CONTINUATION-INVALID-ADDRESS-FIX",
+      "class": "ENGINEERING_COMPONENT",
+      "status": "IMPLEMENTED_SHARED_RUNTIME_FAIL_CLOSED_INVARIANT_RESTORED",
+      "summary": "Second shared-runtime regression surfaced by long-horizon natural replays at HEAD: bind_operation_references' ObjectiveItem continuation branch wrote an entity continuation address into rows already marked entity_reference_invalid (ambiguous or dead-slot emission), producing an 'invalid yet selected' state rejected by normalized()'s cross-check. Field diagnostic on XYAB replay seed 92108 (row 25) captured the exact sequence; the same replay reproduces byte-identically at historical snapshot 4742485d, proving a HEAD-only defect.",
+      "artifacts": [
+        "docs/迭代/v0.279_ObjectiveItem延续地址与entity_invalid冲突缺陷修复合同.md",
+        "src/se/subject_vm/entity_relation_working_set.py",
+        "tests/test_subject_vm_entity_relation_working_set.py",
+        "docs/results/SUBJECT_NN_NATURAL_JOINT_EXPOSURE_LONG_HORIZON_HALTED.md"
+      ],
+      "result": "Fix guards the continuation assignment with the existing entity_invalid flag: invalid rows keep the candidate address unbound while retaining the ObjectiveItem structural sidecar for audit, matching the branch's own declared fail-closed semantics. New deterministic regression first reproduces the pre-fix contradiction then asserts unbound address + retained invalid flag + sidecar; working-set and ObjectiveItem progression focused suites pass 28/28; bounded core FULL re-converges to complete=true/passed=true after the epoch; engineering epoch advances 0.257.0 -> 0.258.0.",
+      "claim_boundary": "Engineering defect fix restoring the fail-closed invariant only. No capability qualification, no Exposure-gate progress, no E6 learning claim, no catalytic admission. The halted v0.277 panel rerun remains a separate future unit."
     }
   ]
 }

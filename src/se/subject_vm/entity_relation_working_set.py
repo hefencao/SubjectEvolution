@@ -2844,6 +2844,13 @@ def bind_operation_references(
             # audit but leave the candidate address unbound so the consumer
             # fails closed.
             for operation_position in np.flatnonzero(bound_items).tolist():
+                if entity_invalid[operation_position]:
+                    # The row already carries a fail-closed entity reference
+                    # (ambiguous or dead-slot emission).  Writing an item
+                    # continuation address on top would produce an
+                    # "invalid yet selected" contradiction; keep the address
+                    # unbound and retain the item sidecar for audit.
+                    continue
                 target_id = int(item_target_ids[operation_position])
                 if target_id == 0:
                     continue

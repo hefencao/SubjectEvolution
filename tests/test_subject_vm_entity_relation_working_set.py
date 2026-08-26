@@ -885,3 +885,93 @@ def test_build_objective_ports_rejects_working_set_legacy_crossing() -> None:
             activation_config=legacy,
             entity_relation_working_set=view,
         )
+
+
+def test_item_continuation_keeps_address_unbound_on_invalid_entity_row() -> None:
+    """v0.279: an entity-invalid row must not gain an item-continuation address.
+
+    Sequence reproduced from the field diagnostic: the emitted entity port
+    points at a slot without a live entity (entity_invalid=True, address
+    unbound), while a retained ObjectiveItem whose target matches another live
+    slot would previously overwrite the address and trip the normalized()
+    fail-closed cross-check.
+    """
+    owner = SubjectVMEntityRelationWorkingSetOwner(
+        entity_capacity=3,
+        relation_capacity=1,
+        retention_ticks=4,
+        row_capacity=4,
+        objective_item_capacity=2,
+    )
+    alive = np.asarray([True, True, True, False], dtype=bool)
+    entity_ids = np.asarray([101, 201, 301, 0], dtype=np.uint64)
+    subject_ids = np.asarray([1101, 1201, 1301, 0], dtype=np.uint64)
+    rows = np.asarray([0], dtype=np.int32)
+    owner.initialize_rows(rows, entity_ids[:1], subject_ids[:1])
+    # Slot 1 holds live partner 201; slot 2 stays empty.
+    view_raw = owner.refresh_observations(
+        rows=rows,
+        owner_entity_ids=entity_ids[:1],
+        owner_subject_ids=subject_ids[:1],
+        owner_energy_ratio=np.asarray([0.3], dtype=np.float32),
+        observed_entity_ids=np.asarray([[201]], dtype=np.uint64),
+        observed_energy_ratio=np.asarray([[0.6]], dtype=np.float32),
+        observed_mask=np.asarray([[True]]),
+        alive=alive,
+        world_entity_ids=entity_ids,
+        world_subject_ids=subject_ids,
+        tick=2,
+    )
+    coordinates = np.full((1, 8), -1, dtype=np.int16)
+    assigned = owner.record_objective_items(
+        rows=rows,
+        item_ids=np.zeros(1, dtype=np.uint64),
+        parent_item_ids=np.zeros(1, dtype=np.uint64),
+        item_kinds=np.zeros(1, dtype=np.int16),
+        target_entity_ids=np.asarray([201], dtype=np.uint64),
+        target_subject_ids=np.asarray([1201], dtype=np.uint64),
+        present=np.asarray([True], dtype=bool),
+        feasible=np.asarray([False], dtype=bool),
+        residuals=np.asarray([-0.2], dtype=np.float32),
+        action_ids=np.asarray([6], dtype=np.int16),
+        argument_coordinates=coordinates,
+        argument_values=np.zeros((1, 8), dtype=np.float32),
+        cognition_ordinals=np.asarray([1], dtype=np.int32),
+        alive=alive,
+        world_entity_ids=entity_ids,
+        world_subject_ids=subject_ids,
+        tick=2,
+    )
+    view = owner.view(rows, tick=2).normalized()
+    activation_cfg = SubjectVMActivationConfig(
+        input_port_schema=SUBJECT_VM_ENTITY_RELATION_WORKING_SET_INPUT_PORT_SCHEMA,
+        entity_reference_capacity=3,
+        relation_reference_capacity=1,
+        reference_retention_ticks=4,
+        objective_item_capacity=2,
+        entity_reference_token_ports=(0, 1, 2),
+        relation_reference_token_ports=(3,),
+        objective_item_reference_token_ports=(4, 5),
+    )
+    tokens = np.zeros((1, 8), dtype=np.float32)
+    tokens[0, 2] = 1.0  # single positive entity port on the EMPTY slot 2
+    tokens[0, 4] = 1.0  # single positive ObjectiveItem logical port
+    operation = SubjectVMCognitionOperationBatch(
+        schema=SUBJECT_VM_COGNITION_OPERATION_SCHEMA,
+        operation_source="unit-graph-emission",
+        tick=2,
+        rows=rows.copy(),
+        cognition_ordinals=np.asarray([2], dtype=np.int64),
+        emitted=np.asarray([True], dtype=bool),
+        operation_tokens=tokens,
+        query_coordinate_mask=np.ones_like(tokens, dtype=bool),
+    )
+    bound = bind_operation_references(operation, view, activation_cfg=activation_cfg)
+
+    assert bound.entity_reference_invalid.tolist() == [True]
+    assert bound.entity_reference_slots.tolist() == [-1]
+    assert bound.entity_reference_entity_ids.tolist() == [0]
+    # Item sidecar is retained for audit even though the address stays unbound.
+    assert bound.objective_item_reference_ids.tolist() == [int(assigned[0])]
+    assert bound.objective_item_target_entity_ids.tolist() == [201]
+    bound.normalized(row_count=view.row_count, token_width=int(tokens.shape[1]))
