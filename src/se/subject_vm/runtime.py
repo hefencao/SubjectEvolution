@@ -187,6 +187,9 @@ _EMISSION_CARRIER_LIFECYCLE_ACCOUNTING_DEFAULTS = {
     "invalid_source_event_drops": 0,
     "invalid_serial_drops": 0,
     "remap_drops": 0,
+    "absent_owner_row_drops": 0,
+    "dead_owner_row_drops": 0,
+    "all_rows_absent_drops": 0,
 }
 
 
@@ -1191,46 +1194,70 @@ class SubjectVMRuntime:
             self._drop_emission_carrier_lifecycle("out_of_order")
             return None, None
         snapshot = pending.snapshots
-        if not np.array_equal(snapshot.rows, current_rows):
-            self._drop_emission_carrier_lifecycle("row_drift")
-            return None, None
-        if np.any(snapshot.cognition_ordinals != int(cognition_ordinal)):
-            self._drop_emission_carrier_lifecycle("ordinal_drift")
-            return None, None
         if self.storage is None:
             self._drop_emission_carrier_lifecycle("owner_drift")
             return None, None
-        current_entity_ids = np.asarray(
-            self.storage.owner_entity_id[current_rows], dtype=np.uint64
+        # v0.283 per-row owner-subset consumption: natural multi-entity worlds
+        # change the active row set almost every tick, so batch-set identity
+        # dropped every envelope.  Identity is now evaluated per snapshot row.
+        snap_rows = np.asarray(snapshot.rows, dtype=np.int32)
+        position_by_row = {
+            int(row): pos for pos, row in enumerate(current_rows.tolist())
+        }
+        node_capacity = int(np.asarray(snapshot.net_node_eligibility).shape[1])
+        edge_gate = np.asarray(snapshot.net_edge_eligibility_gate)
+        node_support = np.zeros(
+            (current_rows.size, node_capacity), dtype=np.float32
         )
-        current_subject_ids = np.asarray(
-            self.storage.owner_subject_id[current_rows], dtype=np.uint64
+        edge_support = (
+            np.zeros((current_rows.size, edge_gate.shape[1]), dtype=np.float32)
+            if edge_gate.ndim == 2
+            else None
         )
-        if not np.array_equal(current_entity_ids, pending.owner_entity_ids) or not np.array_equal(
-            current_subject_ids, pending.owner_subject_ids
-        ):
-            self._drop_emission_carrier_lifecycle("owner_drift")
-            return None, None
         matched_mask = pending.support_mask()
-        node_support = (
-            (np.asarray(snapshot.net_node_eligibility, dtype=np.float32) != 0.0).astype(
-                np.float32
+        consumed_rows = 0
+        for index, storage_row in enumerate(snap_rows.tolist()):
+            position = position_by_row.get(int(storage_row))
+            if position is None:
+                self.emission_carrier_lifecycle_accounting[
+                    "absent_owner_row_drops"
+                ] += 1
+                continue
+            owner_now = (
+                int(self.storage.owner_entity_id[storage_row]),
+                int(self.storage.owner_subject_id[storage_row]),
             )
-            * matched_mask[:, None]
-        )
-        edge_support = None
-        if np.asarray(snapshot.net_edge_eligibility_gate).ndim == 2:
-            edge_support = (
-                (
-                    np.asarray(snapshot.net_edge_eligibility_gate, dtype=np.float32)
+            owner_pending = (
+                int(pending.owner_entity_ids[index]),
+                int(pending.owner_subject_ids[index]),
+            )
+            if owner_now != owner_pending:
+                self.emission_carrier_lifecycle_accounting["remap_drops"] += 1
+                continue
+            mask = np.asarray(matched_mask[index], dtype=bool)
+            if not bool(np.any(mask)):
+                # Unmatched snapshot rows never carried settlement credit.
+                continue
+            consumed_rows += 1
+            node_support[position] += (
+                np.asarray(snapshot.net_node_eligibility, dtype=np.float32)[index]
+                != 0.0
+            ) * mask
+            if edge_support is not None:
+                edge_support[position] += (
+                    np.asarray(snapshot.net_edge_eligibility_gate, dtype=np.float32)[
+                        index
+                    ]
                     != 0.0
-                ).astype(np.float32)
-                * matched_mask[:, None]
-            )
+                ) * mask
+        if consumed_rows == 0:
+            self.emission_carrier_lifecycle_accounting["all_rows_absent_drops"] += 1
+            self._staged_emission_carrier_lifecycle = None
+            return None, None
         self._staged_emission_carrier_lifecycle = None
         self.emission_carrier_lifecycle_accounting["consumed_batches"] += 1
         self.emission_carrier_lifecycle_accounting["consumed_rows"] += int(
-            pending.matched_size
+            consumed_rows
         )
         return node_support, edge_support
 

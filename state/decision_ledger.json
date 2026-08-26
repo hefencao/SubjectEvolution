@@ -2649,6 +2649,16 @@
       "next_experiment_ids": [
         "SUBJECT-NN-E6-LIFECYCLE-PER-ROW-CONSUMPTION"
       ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E6-LIFECYCLE-PER-ROW-CONSUMPTION-IMPLEMENTED",
+      "status": "P1_IMPLEMENTED_PER_ROW_OWNER_CONSUMPTION_EFFECT_PENDING_RERUN",
+      "decision": "接受 v0.283 实施验收：C1 合同字段级落地——逐快照行 owner 身份裁决、掩码按当前 rows 顺序重建、absent/remap/all_rows_absent 三类显式计数、标量 ordinal 门移除且逐行 ordinal 转 sidecar；staging 侧、E4 绑定、E5 支持经既有 plasticity owner、serial/pending/checkpoint/disabled 保证全部不变。五场景确定性回归 + 两处旧断言按新合同翻转；focused 70/70；bounded core FULL 收敛；epoch 0.258.0→0.259.0。是否产生自然 staged→consumed 闭环由其后带正确仪表的重跑面板独立判定；催化筛选继续 HOLD。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-LIFECYCLE-PER-ROW-CONSUMPTION-IMPLEMENTATION"
+      ],
+      "source_doc": "docs/迭代/v0.283_E6lifecycle逐行owner子集消费实施合同.md",
+      "next_experiment_ids": []
     }
   ]
 }

@@ -219,7 +219,6 @@ def test_runtime_settlement_stages_exact_match_and_consumes_next_tick():
     [
         (4, 1, "same_tick_drops"),
         (6, 1, "expired_drops"),
-        (5, 2, "ordinal_drift_drops"),
     ],
 )
 def test_lifecycle_rejects_wrong_time_or_ordinal(tick, ordinal, accounting_key):
@@ -230,17 +229,27 @@ def test_lifecycle_rejects_wrong_time_or_ordinal(tick, ordinal, accounting_key):
     assert runtime.emission_carrier_lifecycle_accounting[accounting_key] == 1
 
 
-def test_lifecycle_rejects_row_and_owner_drift():
+def test_reordered_row_set_consumes_with_masks_realigned():
+    """v0.283: batch-set identity became per-row owner identity."""
     runtime = _runtime()
     runtime.stage_emission_carrier_lifecycle(_carrier(runtime))
-    _activate(runtime, tick=5, rows=(1, 0))
-    assert runtime.emission_carrier_lifecycle_accounting["row_drift_drops"] == 1
+    result = _activate(runtime, tick=5, rows=(1, 0))
+    assert runtime._staged_emission_carrier_lifecycle is None
+    assert runtime.emission_carrier_lifecycle_accounting["consumed_batches"] == 1
+    assert runtime.emission_carrier_lifecycle_accounting["consumed_rows"] == 1
+    assert result.feedback_plasticity is not None
 
+
+def test_remap_owner_row_is_dropped_and_unmatched_survivor_yields_nothing():
     runtime = _runtime()
-    runtime.stage_emission_carrier_lifecycle(_carrier(runtime))
+    runtime.stage_emission_carrier_lifecycle(_carrier(runtime, matched=(0,)))
     runtime.storage.owner_entity_id[0] = np.uint64(99)
-    _activate(runtime, tick=5)
-    assert runtime.emission_carrier_lifecycle_accounting["owner_drift_drops"] == 1
+    _activate(runtime, tick=5, rows=(0, 1))
+    assert runtime.emission_carrier_lifecycle_accounting["remap_drops"] == 1
+    # The only matched row remapped; nothing enters support and the envelope
+    # is discarded as a whole.
+    assert runtime.emission_carrier_lifecycle_accounting["all_rows_absent_drops"] == 1
+    assert runtime._staged_emission_carrier_lifecycle is None
 
 
 def test_repeated_staging_does_not_overwrite_and_counts_overflow():
@@ -302,3 +311,30 @@ def test_carrier_rejects_duplicate_source_or_candidate_identity():
             source_event_ids=np.asarray([900, 901], dtype=np.uint64),
             matched_indices=np.asarray([0, 0], dtype=np.int32),
         ).normalized()
+
+
+def test_partial_absence_consumes_only_surviving_matched_row(monkeypatch):
+    import importlib as _importlib
+
+    runtime = _runtime()
+    runtime.stage_emission_carrier_lifecycle(_carrier(runtime, matched=(0,)))
+    module = _importlib.import_module("se.subject_vm.runtime")
+    original = module.execute_activation
+    captured = {}
+
+    def wrapped(*args, **kwargs):
+        captured["node"] = np.asarray(kwargs["emission_support_node"]).copy()
+        return original(*args, **kwargs)
+
+    monkeypatch.setattr(module, "execute_activation", wrapped)
+    _activate(runtime, tick=5, rows=(0,))  # owner 12 absent
+    assert runtime.emission_carrier_lifecycle_accounting["absent_owner_row_drops"] == 1
+    assert runtime.emission_carrier_lifecycle_accounting["consumed_rows"] == 1
+    assert float(np.sum(captured["node"][0])) > 0.0
+
+
+def test_arbitrary_per_row_ordinals_no_longer_gate_consumption():
+    runtime = _runtime()
+    runtime.stage_emission_carrier_lifecycle(_carrier(runtime, matched=(0,)))
+    _activate(runtime, tick=5, cognition_ordinal=7)
+    assert runtime.emission_carrier_lifecycle_accounting["consumed_rows"] == 1

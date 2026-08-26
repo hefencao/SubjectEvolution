@@ -4892,7 +4892,7 @@
     },
     {
       "id": "MECH-SUBJECT-NN-E6-LIFECYCLE-PER-ROW-CONSUMPTION",
-      "status": "DESIGN_ADMITTED_IMPLEMENTATION_PENDING",
+      "status": "IMPLEMENTED_SHARED_RUNTIME_EFFECT_PENDING_INSTRUMENTED_RERUN",
       "mechanism_kind": "route",
       "statement": "Modify the lifecycle consumption precondition from whole-batch row-set/scalar-ordinal identity to per-snapshot-row owner-subset identity: rows that survive into the next activation with identical owner entity/subject contribute their matched support through the existing plasticity owner; absent or dead owners receive explicit drop accounting; the envelope remains one-shot at exactly staged_tick+1 with serial monotonicity and non-overwrite preserved.",
       "unexplained_observation_evidence_ids": [
@@ -4901,10 +4901,10 @@
       "existing_mechanisms_inadequate_reason": "The frozen batch-set precondition dropped 100% of naturally staged envelopes (1956/1959 row_drift) despite real binding and staging traffic; no existing owner can consume them without violating either the fail-closed identity floor or the delayed-feedback boundary.",
       "next_experiment_id": "SUBJECT-NN-E6-LIFECYCLE-PER-ROW-CONSUMPTION",
       "evidence_ids": [
-        "EVID-SUBJECT-NN-E6-LIFECYCLE-NATURAL-ADAPTATION-REVIEW"
+        "EVID-SUBJECT-NN-E6-LIFECYCLE-PER-ROW-CONSUMPTION-IMPLEMENTATION"
       ],
       "question": "Can per-row owner-subset consumption close the natural staged->consumed gap while preserving one-shot timing, per-row identity, support-masked plasticity and all staging guarantees?",
-      "note": "Design admitted by the v0.282 review; implementation and effect measurement belong to the separate unit and its reruns. No capability, Exposure-gate or catalytic claim is authorized by this entry."
+      "note": "Implemented in epoch 0.259.0 per the frozen C1 contract; whether natural staged->consumed closure occurs is decided by the follow-up instrumented rerun panel. No capability, Exposure-gate or catalytic claim authorized here."
     }
   ],
   "mechanism_admission_rule": {

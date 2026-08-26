@@ -4177,6 +4177,21 @@
       ],
       "result": "Admitted implementation contract (frozen for the next unit): evaluate each snapshot row independently - present-and-same-owner rows contribute support to one-shot consumption at exactly staged_tick+1; absent/dead owner rows get explicit drop counters (absent_owner_row_drops / dead_owner_row_drops / all_rows_absent_drops); the scalar ordinal gate is removed with per-row ordinals retained as structural sidecars. Staging-side checks, serial monotonicity, non-overwrite, checkpoint compatibility, disabled equivalence and the E4 binding path remain untouched.",
       "claim_boundary": "Design admission only; no runtime change and no effect claim. Natural staged->consumed closure, support confinement and Exposure-gate implications are decided by the implementation unit and its instrumented rerun."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-E6-LIFECYCLE-PER-ROW-CONSUMPTION-IMPLEMENTATION",
+      "experiment_id": "SUBJECT-NN-E6-LIFECYCLE-PER-ROW-CONSUMPTION",
+      "class": "ENGINEERING_COMPONENT",
+      "status": "IMPLEMENTATION_SUPPORTED_SHARED_RUNTIME_PER_ROW_OWNER_CONSUMPTION",
+      "summary": "Implemented the C1 design admitted by the v0.282 review: _pending_emission_carrier_lifecycle_support now evaluates each snapshot row independently - surviving same-owner matched rows contribute support masks rebuilt in current-row order, absent owners increment absent_owner_row_drops, remapped owners increment remap_drops, and envelopes with zero surviving matched rows are discarded via all_rows_absent_drops; the batch-set and scalar-ordinal gates are removed with per-row ordinals retained as structural sidecars.",
+      "artifacts": [
+        "docs/迭代/v0.283_E6lifecycle逐行owner子集消费实施合同.md",
+        "docs/迭代/v0.282_E6lifecycle自然消费适配design_review.md",
+        "src/se/subject_vm/runtime.py",
+        "tests/test_subject_vm_e6_carrier_lifecycle.py"
+      ],
+      "result": "Five-scenario deterministic regressions added (partial survival with realigned masks, whole-envelope absence, remap exclusion of the only matched row, arbitrary ordinals no longer gating, reordered row sets consuming); two legacy global-semantics assertions flipped per the new contract; E3/E4/E5/E6/R5/working-set/ObjectiveItem focused suites pass 70/70; bounded core FULL re-converges complete=true/passed=true; engineering epoch advances 0.258.0 -> 0.259.0.",
+      "claim_boundary": "Implementation unit restoring natural-world satisfiability of the consumption precondition only. Whether natural staged->consumed closure actually occurs is decided by the follow-up instrumented rerun panel. No capability qualification, Exposure-gate update or catalytic admission."
     }
   ]
 }

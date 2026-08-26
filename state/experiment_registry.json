@@ -5697,6 +5697,64 @@
       "next_experiment_ids": [
         "SUBJECT-NN-E6-LIFECYCLE-PER-ROW-CONSUMPTION"
       ]
+    },
+    {
+      "id": "SUBJECT-NN-E6-LIFECYCLE-PER-ROW-CONSUMPTION",
+      "status": "IMPLEMENTATION_SUPPORTED_SHARED_RUNTIME_PER_ROW_OWNER_CONSUMPTION",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "source_doc": "docs/迭代/v0.283_E6lifecycle逐行owner子集消费实施合同.md",
+      "purpose": "Implement the C1 per-row owner-subset lifecycle consumption admitted by the v0.282 design review so the precondition becomes satisfiable in natural multi-entity worlds.",
+      "stop_conditions": [
+        "Stop if any semantics outside the frozen per-row consumption block changes (staging side, E4 binding, support source, disabled bytes).",
+        "Stop if the five-scenario deterministic regressions are missing or fail.",
+        "Stop if existing focused regressions or impact-required bounded FULL fail.",
+        "Stop if version sources diverge or PROJECT_STATUS is not updated atomically.",
+        "Stop if the implementation claims any capability qualification or catalytic admission."
+      ],
+      "support_conditions": [
+        "Per-snapshot-row evaluation with absent_owner_row_drops / remap_drops / all_rows_absent_drops accounting and consumed counters restricted to rows entering support.",
+        "Batch-set and scalar-ordinal gates removed; per-row ordinals remain structural sidecars.",
+        "Five-scenario deterministic regressions pass; two legacy global-semantics assertions flipped with rationale.",
+        "Focused E3/E4/E5/E6/R5/working-set/ObjectiveItem suites green.",
+        "Bounded core FULL converges complete=true/passed=true; epoch advances with consistent version sources."
+      ],
+      "discriminates_explanations": [],
+      "new_mechanism": true,
+      "mechanism_scope": "shared-runtime route change inside the existing lifecycle consumption owner only; no new learning surface or semantic consumer",
+      "mechanism_admission": {
+        "mechanism_kind": "route",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-E6-NATURAL-JOINT-EXPOSURE-RERUN-LIFECYCLE"
+        ],
+        "existing_mechanisms_inadequate_reason": "Frozen batch-set identity dropped every naturally staged envelope; per-row owner identity is the smallest relaxation preserving fail-closed semantics."
+      },
+      "protocol": {
+        "implementation_contract": "docs/迭代/v0.282_E6lifecycle自然消费适配design_review.md (frozen field-level detail)",
+        "new_accounting_keys": [
+          "absent_owner_row_drops",
+          "dead_owner_row_drops",
+          "all_rows_absent_drops"
+        ],
+        "focused_suites": [
+          "tests/test_subject_vm_e6_carrier_lifecycle.py",
+          "tests/test_subject_vm_e3_emission_credit.py",
+          "tests/test_subject_vm_e4_settlement_binding.py",
+          "tests/test_subject_vm_e5_consumption_gate.py",
+          "tests/test_subject_vm_e6_production_scheduling.py",
+          "tests/test_subject_vm_r5_stage_b_loop.py",
+          "tests/test_subject_vm_entity_relation_working_set.py",
+          "tests/test_subject_vm_objective_item_progression.py"
+        ],
+        "shared_runtime_change": true
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-LIFECYCLE-PER-ROW-CONSUMPTION-IMPLEMENTATION"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "Supported: guard-only per-row implementation, five-scenario regressions pass, two legacy assertions flipped per contract, focused suites 70/70, bounded core FULL re-converged complete=true/passed=true after epoch bump to 0.259.0. Natural staged->consumed effect measurement deferred to the instrumented rerun panel.",
+      "development_seeds": [],
+      "next_experiment_ids": []
     }
   ]
 }
