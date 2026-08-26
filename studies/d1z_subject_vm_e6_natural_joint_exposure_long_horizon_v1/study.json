@@ -1,0 +1,55 @@
+{
+  "schema": "se-subject-vm-natural-joint-exposure-long-horizon-study-v1",
+  "study_id": "SUBJECT-NN-NATURAL-JOINT-EXPOSURE-LONG-HORIZON",
+  "status": "DESIGN_FROZEN_RECORDING_ONLY_LONG_HORIZON_PANEL",
+  "evidence_class": "DEVELOPMENT_PROBE",
+  "base_study_ids": ["SUBJECT-NN-E6-NATURAL-EXPOSURE", "SUBJECT-NN-E6-NATURAL-PRODUCER-AUDIT"],
+  "purpose": "Extend the natural joint target+argument co-exposure observation window from 64 to 1024 ticks per source across generations under the governed E6 lifecycle configuration, as one new preregistered single-shot question; not a rescue of the 64-tick positive-zero boundary records.",
+  "panel": {
+    "seeds": [91901, 91902, 91903, 91904, 91905, 91906, 91907, 91908],
+    "ticks_per_source": 1024,
+    "seeds_are_fresh_and_unused": true,
+    "single_shot_no_rerun_after_results": true
+  },
+  "lifecycle_preflight": {
+    "thought_event_capacity_per_subject": 64,
+    "thought_event_retention_ticks": 48,
+    "reference": "docs/迭代/v0.232_有序面板ThoughtEvent容量治理.md",
+    "fail_closed_on_ancestry_or_capacity_error": true
+  },
+  "configuration_contract": {
+    "role_neutral_random_substrate": true,
+    "pre_mask_candidate_evaluation_enabled": true,
+    "entity_relation_working_set_enabled": true,
+    "emission_credit_capture_enabled": true,
+    "emission_credit_binding_enabled": true,
+    "emission_carrier_consumption_enabled": true,
+    "emission_carrier_lifecycle_schema": "bounded-per-match-emission-credit-lifecycle-v1",
+    "raw_operation_observer_only": true,
+    "observer_accounting_feed_back": false,
+    "candidate_selection_or_ranking": false,
+    "cross_operation_join": false,
+    "e4_join_relaxation": false,
+    "natural_capability_qualification": false,
+    "catalytic_qualification": false
+  },
+  "stop_conditions": [
+    "Stop if lifecycle preflight, ancestry validation, target/source identity or any source execution fails.",
+    "Stop if observer accounting feeds back into SubjectVM/world/policy/settlement or any hit-rate-driven adjustment of seeds/ticks/capacity/ports/graph is attempted.",
+    "Stop if fields are joined across operation/candidate rows to manufacture a joint context or the E4 exact join is relaxed.",
+    "Stop if a joint occurrence is named Goal/value/usefulness, emission learning qualification, selection or catalytic qualification.",
+    "Do not add seeds/ticks after target freeze and do not rerun, replace or extend the panel after observing any result."
+  ],
+  "support_conditions": [
+    "All eight fresh seeds complete lifecycle-safe execution for 1024 ticks.",
+    "Per-tick producer audit and candidate records keep full histograms with exact candidate-key reconciliation accounting.",
+    "Runtime-owned E6 scheduling/carrier accounting is reported separately from ordinary feedback updates.",
+    "Joint definitions reuse both frozen levels: candidate-level (target_entity_id != 0 and at least one non-negative argument coordinate) and operation-level (bound entity sidecar plus exactly-one Action port plus exactly-one argument port on the same emitted row); no new thresholds.",
+    "First-joint-tick and half-by-half counts are descriptive endpoints only; no effect-size floor and no result-dependent panel rescue."
+  ],
+  "interpretation_contract": {
+    "joint_positive": "natural structural co-exposure exists in the long window; report first occurrence context; proceed only to a separate E6 exposure/consumption contract; no Exposure-gate closure or catalytic admission.",
+    "joint_zero": "no natural joint co-exposure across 8x1024 source-ticks; producer gap observation base widens from 64 to 1024 ticks/source; not a subject capability negative and no rescue rounds."
+  },
+  "result_root_policy": "project-external"
+}

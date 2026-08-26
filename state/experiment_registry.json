@@ -5366,6 +5366,76 @@
         91808
       ],
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-NATURAL-JOINT-EXPOSURE-LONG-HORIZON",
+      "status": "EXECUTION_STOPPED_AT_SOURCE_91908_RUNTIME_VALIDATION_DEFECT_RECORDED",
+      "evidence_class": "DEVELOPMENT_PROBE",
+      "source_doc": "docs/迭代/v0.277_自然联合exposure长horizon观察合同.md",
+      "purpose": "Extend the natural joint target+argument co-exposure observation window from 64 to 1024 ticks per source under the governed E6 lifecycle configuration as one preregistered single-shot question about the temporal extent of the producer/co-exposure gap.",
+      "stop_conditions": [
+        "Stop if lifecycle preflight, ancestry validation, target/source identity or any source execution fails.",
+        "Stop if observer accounting feeds back or any hit-rate-driven adjustment is attempted.",
+        "Stop if fields are joined across rows to manufacture a joint context or the E4 exact join is relaxed.",
+        "Stop if a joint occurrence is named Goal/value/usefulness, emission learning qualification, selection or catalytic qualification.",
+        "Do not add seeds/ticks after target freeze and do not rerun after observing any result."
+      ],
+      "support_conditions": [
+        "All eight fresh seeds complete lifecycle-safe execution for 1024 ticks (not met: source 91908 aborted).",
+        "Per-tick producer audit keeps full histograms with zero candidate-key reconciliation failures (met on completed sources).",
+        "Runtime-owned E6 scheduling/carrier accounting reported separately from ordinary feedback updates (captured, semantics unaudited).",
+        "Joint definitions reuse both frozen levels without new thresholds (met).",
+        "Descriptive trend endpoints only; no effect-size floor or rescue (met)."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNJOINT-A-EXPOSURE",
+        "HYP-SUBNNJOINT-B-OWNER",
+        "HYP-SUBNNJOINT-C-VALUE",
+        "HYP-SUBNNJOINT-D-SELECTION",
+        "HYP-SUBNNJOINT-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "study-local recording-only long-horizon probe over the frozen natural trajectory observer with governed E6 lifecycle configuration; no shared-runtime mechanism",
+      "protocol": {
+        "base_study_ids": [
+          "SUBJECT-NN-E6-NATURAL-EXPOSURE",
+          "SUBJECT-NN-E6-NATURAL-PRODUCER-AUDIT"
+        ],
+        "target_path": "studies/d1z_subject_vm_e6_natural_joint_exposure_long_horizon_v1/target.json",
+        "target_identity": "a03d7dbec0ebc938c63884505fd827765621260d627935ed19301d8cc760a7fb",
+        "seeds": [
+          91901,
+          91902,
+          91903,
+          91904,
+          91905,
+          91906,
+          91907,
+          91908
+        ],
+        "ticks_per_source": 1024,
+        "thought_event_capacity_per_subject": 64,
+        "thought_event_retention_ticks": 48,
+        "halt": "source 91908 aborted mid-run by storage.validate_internal ValueError: subject_vm local eligibility exceeds configured clip",
+        "result_root_policy": "project-external",
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-NATURAL-JOINT-EXPOSURE-LONG-HORIZON-HALTED"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "runbook": "studies/d1z_subject_vm_e6_natural_joint_exposure_long_horizon_v1/LOCAL_RUN_COMMANDS.md",
+      "result_summary": "Panel halted by the frozen stop condition: source 91908 hit a shared-runtime validation defect (local eligibility exceeds configured clip). Preliminary boundary records on 7/8 completed sources (not support results): first-ever natural structural joint co-exposure in this lineage on 4/7 sources (candidate-level equals operation-level: 4762/3333/3813/1746; first ticks 0/175/54/81; reconciliation failures 0; exact histogram buckets verified), while three sources remain zero. Three accounting anomalies require audit before any interpretation: E4 scheduling matched 96k-252k far exceeding joint counts with staged/consumed = 0 and lifecycle accounting not captured; ordinary_feedback_updated_targets_total = 0 contradicting earlier panels; and the eligibility clip violation itself. No rerun, seed extension or parameter change authorized.",
+      "development_seeds": [
+        91901,
+        91902,
+        91903,
+        91904,
+        91905,
+        91906
+      ],
+      "next_experiment_ids": []
     }
   ]
 }

@@ -3796,6 +3796,64 @@
         }
       ],
       "note": "v0.276 在未使用过的 seeds 91801..91808 上以同一冻结合同复现 v0.273：8/8 fresh pairs 识别已有 structural inheritance 对普通跨代 lineage outcome 的 bounded consequence（与 v0.273 相同强度，只作描述性并列）；两臂 newborn learned-delta reset 逐条通过，结果仍不是 acquired heredity。该结果是 Selection 门证据链内结构继承单元的初步可重复性支持，不关闭 Selection 门；natural joint producer/co-exposure（Exposure 门）、fitness/lifecycle selection qualification 与催化筛选保持独立，催化筛选继续 HOLD。任何后续 qualification 方向必须另立合同，不得合并或挑选多次 panel 的子集。"
+    },
+    {
+      "issue_id": "ISSUE-SUBJECT-NN-NATURAL-JOINT-EXPOSURE-LONG-HORIZON",
+      "status": "HALTED_EXECUTION_DEFECT_AND_ACCOUNTING_AUDIT_REQUIRED_BOUNDARY_RECORDED",
+      "question": "把自然联合 target+argument co-exposure 观察窗扩大到 1024 ticks 并跨世代后，producer/co-exposure gap 是否仍然成立？出现时 E4/E6 下游是否真实闭合？",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBNNJOINT-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "BOUNDARY_REVISED_PENDING_COMPLETE_PANEL",
+          "statement": "中止前 4/7 完成 source 出现大量同发射行结构联合 co-exposure（64-tick 面板为全零）；因 panel 不完整且记账未审计，只能记录为边界修订候选，不得写成 Exposure 门进展。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-JOINT-EXPOSURE-LONG-HORIZON-HALTED"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNJOINT-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "SHARED_RUNTIME_ELIGIBILITY_CLIP_DEFECT_RECORDED",
+          "statement": "长 horizon 自然运行触发 local eligibility 超过配置 clip 的共享运行时校验违例；这是新的 unexplained observation，须独立 root-cause 并走 admission+FULL 后才可修复重跑。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-JOINT-EXPOSURE-LONG-HORIZON-HALTED"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNJOINT-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NOT_TESTED_VALUE_NEUTRAL_PROBE",
+          "statement": "探针不注入或测量 Goal/value/reward；joint 行的结构共存不是价值证据。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-JOINT-EXPOSURE-LONG-HORIZON-HALTED"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNJOINT-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_RECORDING_ONLY",
+          "statement": "recording-only 探针无选择压力；halves 计数只是描述性趋势端点。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-JOINT-EXPOSURE-LONG-HORIZON-HALTED"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNJOINT-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "ACCOUNTING_SEMANTICS_AUDIT_REQUIRED",
+          "statement": "matched(96k-252k)≫joint、staged/consumed=0、lifecycle accounting 未捕获、ordinary-feedback 计数与既往矛盾：在这些记账语义审计完成前，本 panel 对下游消费不可识别。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-NATURAL-JOINT-EXPOSURE-LONG-HORIZON-HALTED"
+          ],
+          "next_experiment_ids": []
+        }
+      ],
+      "note": "v0.277 按停止条件中止于 source 91908（eligibility clip 违例）。边界记录仅登记自然结构联合 co-exposure 在部分长窗 source 出现的事实与三项记账异常；Exposure 门状态不变（未关闭），催化筛选继续 HOLD。修复缺陷并完成记账审计后另立完整 panel 合同；不合并挑选本次数据。"
     }
   ],
   "mechanism_proposals": [

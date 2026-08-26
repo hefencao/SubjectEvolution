@@ -1,0 +1,119 @@
+{
+  "schema": "se-subject-vm-natural-joint-exposure-long-horizon-target-v1",
+  "study_id": "SUBJECT-NN-NATURAL-JOINT-EXPOSURE-LONG-HORIZON",
+  "evidence_class": "DEVELOPMENT_PROBE",
+  "base_study_ids": [
+    "SUBJECT-NN-E6-NATURAL-EXPOSURE",
+    "SUBJECT-NN-E6-NATURAL-PRODUCER-AUDIT"
+  ],
+  "new_preregistered_question": "extend the natural joint co-exposure observation window 16x to 1024 ticks per source across generations; single frozen run, not a rescue of the 64-tick positive-zero boundary records",
+  "panel": {
+    "seeds": [
+      91901,
+      91902,
+      91903,
+      91904,
+      91905,
+      91906,
+      91907,
+      91908
+    ],
+    "ticks_per_source": 1024,
+    "seeds_are_fresh_and_unused": true,
+    "single_shot_no_rerun_after_results": true
+  },
+  "lifecycle_preflight": {
+    "thought_event_capacity_per_subject": 64,
+    "thought_event_retention_ticks": 48,
+    "capacity_basis": "retention_ticks_plus_one_final_event_per_world_tick_plus_fixed_headroom",
+    "reference": "docs/迭代/v0.232_有序面板ThoughtEvent容量治理.md",
+    "fail_closed_on_ancestry_or_capacity_error": true
+  },
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.277_自然联合exposure长horizon观察合同.md",
+      "sha256": "43e244eba57aabc5c2b55ba79d16ae8eed7f1d83dec73f7e934830094429513f"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_natural_joint_exposure_long_horizon_v1/README.md",
+      "sha256": "8d6dcc9ecbf44345ffb53f88dc3c8ff4b3e5b727b2aa391d5ce82aa244aef19e"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_natural_joint_exposure_long_horizon_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "f654eed6c93fe9dc8290b15c696834dadef41a822564629638ca76ed63850f7f"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_natural_joint_exposure_long_horizon_v1/contract.py",
+      "sha256": "2c0377efd7f7acb4f0ebe52ceddd6beaaea5017ca9cd490983dd78a8236dc0ea"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_natural_joint_exposure_long_horizon_v1/run_probe.py",
+      "sha256": "a5a212a6188e0c8bbe4f55ad7f6aa038f1b226cbb0327b157aa336001bd500dc"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_natural_joint_exposure_long_horizon_v1/study.json",
+      "sha256": "9318bc791289e1459adb3b07596813eaa4133f0b1d9285c25a6182dd9aef354a"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_natural_joint_exposure_long_horizon_v1/test_contract.py",
+      "sha256": "4478350bacf2e8bf071344afb62b1d7ca059078960be889ecdd6d869498ae10f"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_natural_producer_audit_v1/target.json",
+      "sha256": "3047a31f287a51b968a475049dec5d7ddbe317c70938261745cda9255e339717"
+    }
+  ],
+  "configuration_contract": {
+    "role_neutral_random_substrate": true,
+    "pre_mask_candidate_evaluation_enabled": true,
+    "entity_relation_working_set_enabled": true,
+    "emission_credit_capture_enabled": true,
+    "emission_credit_binding_enabled": true,
+    "emission_carrier_consumption_enabled": true,
+    "emission_carrier_lifecycle_schema": "bounded-per-match-emission-credit-lifecycle-v1",
+    "raw_operation_observer_only": true,
+    "observer_accounting_feed_back": false,
+    "candidate_selection_or_ranking": false,
+    "cross_operation_join": false,
+    "e4_join_relaxation": false,
+    "natural_capability_qualification": false,
+    "catalytic_qualification": false
+  },
+  "structural_groups": {
+    "entity_reference": "runtime-resolved stable entity sidecar, not a semantic label",
+    "action_ports": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "argument_ports": [
+      16,
+      17,
+      18
+    ],
+    "candidate_joint_definition": "one emitted candidate with target_entity_id != 0 and at least one non-negative argument coordinate",
+    "operation_joint_definition": "one emitted operation row with a bound entity sidecar, exactly one positive Action port, and exactly one positive argument port"
+  },
+  "descriptive_trend_endpoints": {
+    "first_joint_candidate_tick_per_source": true,
+    "first_joint_operation_tick_per_source": true,
+    "first_half_vs_second_half_counts": true,
+    "max_generation_per_source": true,
+    "trends_are_descriptive_only_not_gates": true
+  },
+  "interpretation_contract": {
+    "joint_positive": "natural structural co-exposure exists in the long window; report first occurrence context and proceed only to a separate E6 exposure/consumption contract; still no Exposure-gate closure or catalytic admission",
+    "joint_zero": "no natural joint co-exposure across 8x1024 source-ticks; producer gap observation base widens from 64 to 1024 ticks/source; not a subject capability negative and no rescue rounds"
+  },
+  "claim_boundary": "recording-only long-horizon natural joint-exposure probe; no E6 learning, Goal/value, candidate comparison/selection, lifecycle selection or catalytic qualification",
+  "canonical_sha256": "a03d7dbec0ebc938c63884505fd827765621260d627935ed19301d8cc760a7fb"
+}

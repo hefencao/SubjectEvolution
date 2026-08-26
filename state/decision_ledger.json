@@ -2587,6 +2587,16 @@
       ],
       "source_doc": "docs/迭代/v0.276_自然结构继承跨代consequence新鲜种子复现合同.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-NATURAL-JOINT-EXPOSURE-LONG-HORIZON-HALTED",
+      "status": "P1_EXECUTION_HALTED_RUNTIME_DEFECT_AND_ACCOUNTING_AUDIT_REQUIRED",
+      "decision": "接受 v0.277 长 horizon 自然联合 exposure 探针按冻结停止条件中止：source 91908 由共享运行时 storage.validate_internal 的 'local eligibility exceeds configured clip' 中止，panel 不完整，任何数字不作解释。中止前边界记录（非支持结果）：capacity=64/retention=48 且 1024 ticks 下 4/7 完成 source 出现大量同发射行结构联合 co-exposure（4762/3333/3813/1746，candidate 与 operation 级相等，直方图精确桶核验、回溯零失败），与 64-tick 前序全零边界形成对照；同时暴露三项必须先审计的记账异常——E4 matched(96k-252k)≫joint 而 staged/consumed=0 且 lifecycle accounting 未捕获、ordinary_feedback_updated_targets_total 全为 0 与既往面板矛盾、以及 eligibility clip 违例本身。后续合法动作：独立迭代修复 clip 缺陷（admission+FULL）后重跑完整 panel；observer-only 审计 matched/staging/ordinary-feedback 语义；不重跑、不扩 seed、不改参数。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-NATURAL-JOINT-EXPOSURE-LONG-HORIZON-HALTED"
+      ],
+      "source_doc": "docs/迭代/v0.277_自然联合exposure长horizon观察合同.md",
+      "next_experiment_ids": []
     }
   ]
 }
