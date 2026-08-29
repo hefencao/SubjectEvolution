@@ -525,7 +525,6 @@ def test_general_lifetime_learning_qualification_redesign_is_distinct_from_faile
     exp = experiments[exp_id]
     assert exp["source_doc"] == source
     assert manifest["active_experiment_id"] == experiments_doc["active_experiment_id"]
-    assert manifest["active_experiment_id"] == "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION"
     assert exp["status"] == (
         "COMPLETE_SOURCE_REVIEW_DISTINCT_FRESH_GENERAL_LEARNING_QUALIFICATION_PREREGISTRATION_ALLOWED"
     )
@@ -623,7 +622,7 @@ def test_general_lifetime_learning_qualification_preregistration_remains_frozen_
     assert decisions[prereg_dec]["status"] == "PREREGISTRATION_COMPLETE_FROZEN_FRESH_EXECUTION_SEPARATE_UNIT"
 
 
-def test_general_lifetime_learning_qualification_result_is_active_and_development_qualified() -> None:
+def test_general_lifetime_learning_qualification_result_remains_development_qualified_parent() -> None:
     manifest = _json("state/governance_manifest.json")
     experiments_doc = _json("state/experiment_registry.json")
     decisions_doc = _json("state/decision_ledger.json")
@@ -638,10 +637,8 @@ def test_general_lifetime_learning_qualification_result_is_active_and_developmen
     exp_id = "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION"
     source = "docs/迭代/v0.304_general_lifetime_Learning资格结果.md"
     exp = experiments[exp_id]
-    assert manifest["active_experiment_id"] == exp_id == experiments_doc["active_experiment_id"]
-    assert manifest["active_task"]["id"] == exp_id
-    assert manifest["active_task"]["status"] == exp["status"]
-    assert manifest["active_iteration_source"] == source == exp["source_doc"]
+    assert exp["source_doc"] == source
+    assert exp["next_experiment_ids"] == ["SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW"]
     assert exp["status"] == "COMPLETE_GENERAL_ORDINARY_LIFETIME_LEARNING_DEVELOPMENT_QUALIFIED_REPEATABLE_ACROSS_FRESH_COHORTS"
     assert exp["evidence_class"] == "DEVELOPMENT_PROBE"
     assert exp["new_mechanism"] is False
@@ -701,6 +698,78 @@ def test_general_lifetime_learning_qualification_result_is_active_and_developmen
     assert by_id["HYP-SUBNNGENLEARN-B-OWNER"]["status"] == "EXISTING_WRITER_READ_OWNER_CAUSAL_LEARNING_QUALIFIED_5_IDENTIFIED_ACROSS_COHORTS"
     assert by_id["HYP-SUBNNGENLEARN-D-SELECTION"]["status"] == "NOT_TESTED_SELECTION_REMAINS_HOLD_NEXT_SOURCE_REVIEW"
     assert by_id["HYP-SUBNNGENLEARN-E-IDENTIFIABILITY"]["status"] == "STRICT_Q1_Q5_IDENTIFIABILITY_QUALIFIED_0_INVALID_RAW_RECOMPUTE_MATCH"
+
+def test_selection_qualification_source_review_is_active_and_keeps_selection_natural() -> None:
+    manifest = _json("state/governance_manifest.json")
+    experiments_doc = _json("state/experiment_registry.json")
+    decisions_doc = _json("state/decision_ledger.json")
+    evidence_doc = _json("state/evidence_ledger.json")
+    hypotheses_doc = _json("state/hypothesis_ledger.json")
+    experiments = {item["id"]: item for item in experiments_doc["experiments"]}
+    decisions = {item["id"]: item for item in decisions_doc["decisions"]}
+    evidence = {item["id"]: item for item in evidence_doc["evidence"]}
+
+    exp_id = "SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW"
+    source = "docs/迭代/v0.305_Selection资格source-first审查.md"
+    exp = experiments[exp_id]
+    assert manifest["active_experiment_id"] == exp_id == experiments_doc["active_experiment_id"]
+    assert manifest["active_task"]["id"] == exp_id
+    assert manifest["active_task"]["status"] == exp["status"]
+    assert manifest["active_iteration_source"] == source == exp["source_doc"]
+    assert exp["status"] == "COMPLETE_SOURCE_REVIEW_EXISTING_SELECTION_OWNER_ADEQUATE_FRESH_SHARED_WORLD_PREREGISTRATION_ALLOWED"
+    assert exp["evidence_class"] == "CONTRACT_REVIEW"
+    assert exp["new_mechanism"] is False
+    protocol = exp["protocol"]
+    assert protocol["simulation_runs_authorized"] == 0
+    assert protocol["shared_runtime_change"] is False
+    assert protocol["general_lifetime_learning_status"] == "DEVELOPMENT_QUALIFIED_REPEATABLE_ACROSS_FRESH_COHORTS"
+    assert protocol["existing_selection_owner_adequate"] is True
+    assert protocol["new_selection_owner_authorized"] is False
+    assert protocol["acquired_learned_state_heredity_required"] is False
+    assert protocol["newborn_learned_state_reset_required"] is True
+    history = protocol["historical_evidence_boundary"]
+    assert history["v0270_v0274"] == "ORDINARY_PLASTICITY_TO_CROSS_GENERATION_OUTCOME_DEVELOPMENT_CAUSAL_EVIDENCE_ONLY"
+    assert history["v0273_v0276"] == "HERITABLE_SUBJECTVM_STRUCTURE_TO_CROSS_GENERATION_OUTCOME_DEVELOPMENT_CAUSAL_EVIDENCE_ONLY"
+    assert history["logical_addition_to_selection_forbidden"] is True
+    assert protocol["admitted_future_estimand"] == "SHARED_WORLD_HERITABLE_LEARNING_STRUCTURE_RELATIVE_FITNESS"
+    assert protocol["future_preregistration_allowed"] is True
+    ident = protocol["future_identifiability_contract"]
+    assert ident["shared_world_relative_lineage_contribution_required"] is True
+    assert ident["observer_lineage_labels_feed_back"] is False
+    assert ident["ordinary_reproduction_death_owner_unchanged"] is True
+    assert ident["role_neutral_natural_founder_structures"] is True
+    assert ident["feedback_plasticity_write_cut_required"] is True
+    assert ident["structural_inheritance_cut_required"] is True
+    assert ident["founder_structure_bijection_recoding_required"] is True
+    assert ident["recoding_surface"] == "SubjectVMStorage.structural_array_names only"
+    assert ident["owner_world_genotype_dynamic_state_recoding_forbidden"] is True
+    assert ident["global_population_total_difference_alone_insufficient"] is True
+    rejected = protocol["rejected_candidates"]
+    assert rejected["C3_FIXED_PROPORTION_SURVIVOR_PARENT_SELECTOR"].startswith("REJECTED_")
+    assert rejected["C4_DESIGNER_FITNESS_OR_LINEAGE_RESOURCE_TUNING"].startswith("REJECTED_")
+    assert rejected["C5_CONTROLLED_AB_NEURAL_FIXTURE_AS_FINAL_QUALIFICATION"].startswith("REJECTED_")
+    assert rejected["C6_ACQUIRED_LEARNED_DELTA_HEREDITY"].startswith("REJECTED_")
+    assert protocol["future_numeric_gate_status"] == "UNFROZEN_SOURCE_REVIEW_MUST_NOT_FIT_HISTORICAL_OUTCOMES"
+    assert protocol["selection_gate_status"] == "HOLD_FRESH_QUALIFICATION_NOT_YET_PREREGISTERED_OR_RUN"
+    assert protocol["catalytic_screening_status"] == "HOLD_SELECTION_GATE_OPEN"
+    assert protocol["next_p0"] == "PREREGISTER_FRESH_SHARED_WORLD_SELECTION_QUALIFICATION"
+
+    evid = "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW"
+    dec = "DEC-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW"
+    assert evidence[evid]["status"] == "COMPLETE_SOURCE_REVIEW_EXISTING_SELECTION_OWNER_ADEQUATE_FRESH_SHARED_WORLD_PREREGISTRATION_ALLOWED"
+    assert evidence[evid]["simulation_runs"] == 0
+    assert decisions[dec]["status"] == "SOURCE_REVIEW_COMPLETE_EXISTING_SELECTION_OWNER_ADEQUATE_FRESH_PREREGISTRATION_AUTHORIZED"
+    assert dec in manifest["active_decision_ids"]
+
+    issue = next(item for item in hypotheses_doc["issues"] if item["issue_id"] == "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
+    assert issue["status"] == "ACTIVE_EXISTING_SELECTION_OWNER_ADEQUATE_FRESH_SHARED_WORLD_PREREGISTRATION_ALLOWED"
+    classes = {item["class"] for item in issue["competing_explanations"]}
+    assert classes == set(CANONICAL_FAILURE_CLASSES)
+    by_id = {item["id"]: item for item in issue["competing_explanations"]}
+    assert by_id["HYP-SUBNNSELECT-B-OWNER"]["status"] == "EXISTING_ORDINARY_REPRODUCTION_DEATH_HEREDITY_OWNER_ADEQUATE_NO_NEW_SELECTOR"
+    assert by_id["HYP-SUBNNSELECT-D-SELECTION"]["status"] == "GLOBAL_CROSS_GENERATION_CONSEQUENCE_SUPPORTED_SHARED_WORLD_RELATIVE_FITNESS_QUALIFICATION_PENDING"
+    assert by_id["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"] == "FUTURE_STRUCTURE_RECODING_LEARNING_CUT_INHERITANCE_CUT_STABLE_PARENTAGE_REQUIRED"
+
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:
     ledger = _json("state/hypothesis_ledger.json")

@@ -2907,6 +2907,19 @@
       ],
       "source_doc": "docs/迭代/v0.304_general_lifetime_Learning资格结果.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
+      "status": "SOURCE_REVIEW_COMPLETE_EXISTING_SELECTION_OWNER_ADEQUATE_FRESH_PREREGISTRATION_AUTHORIZED",
+      "decision": "Selection 不需要新增 selector/fitness owner。下一独立单元可预注册 fresh shared-world heritable-learning-structure relative-fitness qualification：自然 role-neutral founder SubjectVM structures 在同一 ordinary world 中竞争，observer-only stable lineage/structure identity 不回流；必须以 founder structure bijection/recoding、feedback-plasticity write cut 与 structural-inheritance cut 区分 structure、Learning 与 heredity。v0.270/v0.274、v0.273/v0.276 只作 development 支持，不直接组成 Selection PASS；learned delta 新生重置保持不变。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
+        "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION-REPLICATION"
+      ],
+      "source_doc": "docs/迭代/v0.305_Selection资格source-first审查.md",
+      "next_experiment_ids": []
     }
   ]
 }

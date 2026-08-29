@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -7624,7 +7624,9 @@
         95615,
         95616
       ],
-      "next_experiment_ids": [],
+      "next_experiment_ids": [
+        "SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW"
+      ],
       "fresh_seeds": [
         95601,
         95602,
@@ -7643,6 +7645,88 @@
         95615,
         95616
       ]
+    },
+    {
+      "id": "SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
+      "status": "COMPLETE_SOURCE_REVIEW_EXISTING_SELECTION_OWNER_ADEQUATE_FRESH_SHARED_WORLD_PREREGISTRATION_ALLOWED",
+      "evidence_class": "CONTRACT_REVIEW",
+      "source_doc": "docs/迭代/v0.305_Selection资格source-first审查.md",
+      "purpose": "Source-first review after v0.304 to determine whether the ordinary reproduction/death/heredity substrate is sufficient for a scientifically valid Selection qualification and to freeze the identifiable shared-world heritable-learning-structure relative-fitness direction without simulation or runtime change.",
+      "stop_conditions": [
+        "No simulation, historical raw reassessment, shared-runtime change or old-seed rerun in this review.",
+        "Do not combine v0.270/v0.274 plasticity cross-generation consequence and v0.273/v0.276 structural-inheritance consequence as if they already prove Selection.",
+        "Do not feed alive/population/lineage/outcome observers into Subject Graph, policy, world, reproduction or mutation.",
+        "Do not add fixed-proportion survivor/parent selection, designer fitness/reward, target-lineage resource tuning, correct-Action route or experiment-specific neural capability.",
+        "Do not require acquired learned-delta heredity; newborn learned-state reset remains the correct lifetime/heredity boundary.",
+        "Do not derive future seed count, horizon, demographic threshold or effect-size gate from historical outcome rates."
+      ],
+      "support_conditions": [
+        "Ordinary REPRODUCE is subject-owned and succeeds only through existing energy/fertility/capacity world rules; deaths are ordinary energy/integrity/age consequences.",
+        "Founder lineage identity and genotype heredity are stable parent-child runtime facts, with ordinary genotype mutation.",
+        "SubjectVM structural_array_names are heritable while owner IDs, dynamic state, eligibility and lifetime learned deltas are excluded/reset at birth.",
+        "v0.270/v0.274 reproducibly show ordinary lifetime plasticity can change cross-generation outcomes.",
+        "v0.273/v0.276 reproducibly show SubjectVM structural inheritance can change cross-generation outcomes.",
+        "Study-local complete structural-array bijection can recode founder neural structure without swapping stable owners, world state, genotype or acquired state."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "protocol": {
+        "mode": "selection-qualification-source-first-review-only",
+        "parent_experiment_id": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION",
+        "runtime_baseline_version": "0.262.0",
+        "simulation_runs_authorized": 0,
+        "shared_runtime_change": false,
+        "general_lifetime_learning_status": "DEVELOPMENT_QUALIFIED_REPEATABLE_ACROSS_FRESH_COHORTS",
+        "existing_selection_owner_adequate": true,
+        "new_selection_owner_authorized": false,
+        "acquired_learned_state_heredity_required": false,
+        "newborn_learned_state_reset_required": true,
+        "historical_evidence_boundary": {
+          "v0270_v0274": "ORDINARY_PLASTICITY_TO_CROSS_GENERATION_OUTCOME_DEVELOPMENT_CAUSAL_EVIDENCE_ONLY",
+          "v0273_v0276": "HERITABLE_SUBJECTVM_STRUCTURE_TO_CROSS_GENERATION_OUTCOME_DEVELOPMENT_CAUSAL_EVIDENCE_ONLY",
+          "logical_addition_to_selection_forbidden": true
+        },
+        "admitted_future_estimand": "SHARED_WORLD_HERITABLE_LEARNING_STRUCTURE_RELATIVE_FITNESS",
+        "future_preregistration_allowed": true,
+        "future_identifiability_contract": {
+          "shared_world_relative_lineage_contribution_required": true,
+          "observer_lineage_labels_feed_back": false,
+          "ordinary_reproduction_death_owner_unchanged": true,
+          "role_neutral_natural_founder_structures": true,
+          "intact_required": true,
+          "feedback_plasticity_write_cut_required": true,
+          "structural_inheritance_cut_required": true,
+          "founder_structure_bijection_recoding_required": true,
+          "recoding_surface": "SubjectVMStorage.structural_array_names only",
+          "owner_world_genotype_dynamic_state_recoding_forbidden": true,
+          "global_population_total_difference_alone_insufficient": true
+        },
+        "rejected_candidates": {
+          "C2_GLOBAL_BIRTH_DEATH_TOTAL_DIFFERENCE": "REJECTED_INSUFFICIENT_RELATIVE_FITNESS_IDENTIFIABILITY",
+          "C3_FIXED_PROPORTION_SURVIVOR_PARENT_SELECTOR": "REJECTED_EXPERIMENT_OWNS_SELECTION",
+          "C4_DESIGNER_FITNESS_OR_LINEAGE_RESOURCE_TUNING": "REJECTED_ORACLE_SELECTION_PRESSURE",
+          "C5_CONTROLLED_AB_NEURAL_FIXTURE_AS_FINAL_QUALIFICATION": "REJECTED_NATURAL_MAINLINE_REQUIRES_ROLE_NEUTRAL_STRUCTURES",
+          "C6_ACQUIRED_LEARNED_DELTA_HEREDITY": "REJECTED_WRONG_LAMARCKIAN_ESTIMAND"
+        },
+        "future_numeric_gate_status": "UNFROZEN_SOURCE_REVIEW_MUST_NOT_FIT_HISTORICAL_OUTCOMES",
+        "selection_gate_status": "HOLD_FRESH_QUALIFICATION_NOT_YET_PREREGISTERED_OR_RUN",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "PREREGISTER_FRESH_SHARED_WORLD_SELECTION_QUALIFICATION"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "Existing ordinary reproduction/death/heredity owners are sufficient substrate for Selection testing; no new selector is admitted. Historical v0.270/v0.274 and v0.273/v0.276 remain complementary development causal evidence but do not jointly qualify Selection. A future fresh shared-world role-neutral heritable-learning-structure relative-fitness target is allowed only with structure bijection/recoding, feedback-plasticity write cut, structural-inheritance cut, stable parentage and observer nonfeedback. Selection and catalytic screening remain HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": []
     }
   ]
 }

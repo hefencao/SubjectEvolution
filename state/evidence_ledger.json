@@ -4661,6 +4661,30 @@
       "result": "REPEATABLE_ACROSS_FRESH_COHORTS; evaluable=14/16; identified=5/14; cohort_A=3/7; cohort_B=2/7; invalid=0; no_write_censor=2; no_same_owner_action_manifestation=7; first_action_divergence_unwritten_owner=2; Q4 persistence/read failure=0; raw-only recompute exact.",
       "claim_boundary": "Development-grade general ordinary lifetime Learning qualification using existing graph-owned feedback plasticity only. Does not alter v0.287 E6 historical FAIL and does not establish Goal/value, correct Action, fitness, Selection, acquired learned-state heredity, cross-generation enrichment or catalytic qualification.",
       "simulation_runs": 32
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
+      "experiment_id": "SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
+      "class": "CONTRACT_REVIEW",
+      "status": "COMPLETE_SOURCE_REVIEW_EXISTING_SELECTION_OWNER_ADEQUATE_FRESH_SHARED_WORLD_PREREGISTRATION_ALLOWED",
+      "summary": "Source review confirms existing ordinary reproduction/death and heritable neural-structure owners are adequate; the missing qualification is a single identifiable shared-world causal contract tying role-neutral heritable SubjectVM structure and qualified lifetime Learning to relative lineage fitness. Historical plasticity and structural-inheritance cross-generation panels are complementary development evidence only.",
+      "artifacts": [
+        "docs/迭代/v0.305_Selection资格source-first审查.md",
+        "state/hypothesis_ledger.json",
+        "state/decision_ledger.json",
+        "state/experiment_registry.json",
+        "docs/PROJECT_STATUS.md"
+      ],
+      "result": "simulation=0; no shared-runtime change; future shared-world Selection preregistration allowed with structure recoding + learning cut + inheritance cut; Selection/catalytic remain HOLD.",
+      "claim_boundary": "Source/design review only. No Selection qualification result, no de-novo evolutionary enrichment, no catalytic start, no designer fitness/value/reward and no new selection owner.",
+      "simulation_runs": 0,
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION",
+        "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
+        "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION",
+        "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION-REPLICATION"
+      ]
     }
   ]
 }

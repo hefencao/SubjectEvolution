@@ -62,14 +62,14 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION",
+    "id": "SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
     "type": "EXPERIMENT",
-    "status": "COMPLETE_GENERAL_ORDINARY_LIFETIME_LEARNING_DEVELOPMENT_QUALIFIED_REPEATABLE_ACROSS_FRESH_COHORTS",
-    "purpose": "v0.304 exact frozen result closes development-grade general ordinary lifetime Learning: 5/14 evaluable Q1-Q5 identified with recurrence in both predeclared fresh cohorts and 0 invalid. Historical E6 gate remains failed. Selection is the remaining catalytic prerequisite and must receive a separate source-first qualification review before any screening."
+    "status": "COMPLETE_SOURCE_REVIEW_EXISTING_SELECTION_OWNER_ADEQUATE_FRESH_SHARED_WORLD_PREREGISTRATION_ALLOWED",
+    "purpose": "v0.305 completes a zero-simulation source-first Selection review: existing ordinary reproduction/death/heredity owners are adequate; historical global cross-generation consequences do not yet qualify Selection. Next P0 preregisters a fresh shared-world role-neutral heritable-learning-structure relative-fitness contract with structure recoding, learning cut and inheritance cut; catalytic remains HOLD."
   },
-  "active_experiment_id": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.304_general_lifetime_Learning资格结果.md",
+  "active_iteration_source": "docs/迭代/v0.305_Selection资格source-first审查.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -264,7 +264,8 @@
     "DEC-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW",
     "DEC-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
     "DEC-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PREREGISTRATION",
-    "DEC-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
+    "DEC-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
+    "DEC-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
