@@ -4938,6 +4938,33 @@
       "parent_evidence_ids": [
         "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL",
+      "experiment_id": "SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION",
+      "class": "DEVELOPMENT_PANEL",
+      "status": "COMPLETE_INVALID_FAIL_CLOSED_FIRST_DIVERGENCE_OWNER_MISMATCH",
+      "summary": "Exact fresh stable-owner panel completed with 16/16 evaluable pairs and 5 complete M0-M4 witnesses, but 6/16 pairs hit the preregistered FIRST_DIVERGENCE_OWNER_MISMATCH fail-closed invalid state; both cohorts therefore unsupported.",
+      "artifacts": [
+        "docs/迭代/v0.316_Learning_to_fitness_stable_owner资格结果.md",
+        "docs/results/SUBJECT_NN_LEARNING_TO_FITNESS_OWNER_MEDIATION_QUALIFICATION.md",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_learning_fitness_owner_mediation_v1/panel_report.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_learning_fitness_owner_mediation_v1/artifact_manifest.json"
+      ],
+      "target_identity": "8863209ded043d10bddce1e9669931bb6902123957d810367e6f499bfbd1be83",
+      "panel_canonical_sha256": "16fccb1fc35bdfa2a87cbcea9cf0a61ae3c3c6475e9340dd8ce18a5b864552b3",
+      "panel_file_sha256": "5eb57cf73fbc52fb19224f7b701c2fa97f906b4d6908fcef110946156cbc2971",
+      "artifact_manifest_canonical_sha256": "a7aeb3ff584e555fc5c6e16d04ffe4e6502a85d89c4a58af4bb0a225124b1b30",
+      "artifact_manifest_file_sha256": "efccffff7560076e209f83df0d9c117df190387707ba86e4f3c4ecc7647e67ae",
+      "artifact_count": 32,
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_learning_fitness_owner_mediation_v1",
+      "result": "INVALID_FAIL_CLOSED; evaluable=16/16; identified=5/16; invalid FIRST_DIVERGENCE_OWNER_MISMATCH=6/16; cohort A identified 2/8 invalid 4/8; cohort B identified 3/8 invalid 2/8.",
+      "claim_boundary": "Development owner-mediation result only. Five witnesses do not override preregistered invalidity. No Selection/catalytic qualification, no 978xx reassessment/rerun, no gate relaxation and no new neural/fitness mechanism.",
+      "simulation_runs": 32,
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW"
+      ]
     }
   ]
 }

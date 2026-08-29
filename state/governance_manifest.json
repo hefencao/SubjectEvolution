@@ -66,12 +66,12 @@
   "active_task": {
     "id": "SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION",
     "type": "EXPERIMENT",
-    "status": "PREREGISTERED_FRESH_STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION_NO_EXECUTION",
-    "purpose": "v0.315 frozen fresh stable-owner M0-M4 Learning-to-fitness mediation target; simulation=0; execution separate unit; Selection/catalytic HOLD."
+    "status": "COMPLETE_INVALID_FAIL_CLOSED_FIRST_DIVERGENCE_OWNER_MISMATCH_SOURCE_REVIEW_REQUIRED",
+    "purpose": "Record the exact v0.315 stable-owner M0-M4 panel as INVALID_FAIL_CLOSED because six preregistered first-divergence owner mismatches prevent qualification despite five complete witnesses; preserve Selection/catalytic HOLD and require zero-simulation identifiability review."
   },
   "active_experiment_id": "SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.315_Learning_to_fitness_stable_owner资格预注册.md",
+  "active_iteration_source": "docs/迭代/v0.316_Learning_to_fitness_stable_owner资格结果.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -277,7 +277,8 @@
     "DEC-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PREREGISTRATION",
     "DEC-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL",
     "DEC-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
-    "DEC-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION"
+    "DEC-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION",
+    "DEC-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

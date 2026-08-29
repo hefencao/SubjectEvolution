@@ -8801,10 +8801,10 @@
     },
     {
       "id": "SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION",
-      "status": "PREREGISTERED_FRESH_STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION_NO_EXECUTION",
-      "evidence_class": "PREREGISTRATION_TARGET",
-      "source_doc": "docs/迭代/v0.315_Learning_to_fitness_stable_owner资格预注册.md",
-      "purpose": "Freeze a fresh stable-owner M0-M4 Learning-to-fitness mediation qualification target using paired intact/write-cut histories and read-only per-owner policy/body/birth observation; no simulation in this preregistration unit.",
+      "status": "COMPLETE_INVALID_FAIL_CLOSED_FIRST_DIVERGENCE_OWNER_MISMATCH_SOURCE_REVIEW_REQUIRED",
+      "evidence_class": "DEVELOPMENT_PROBE",
+      "source_doc": "docs/迭代/v0.316_Learning_to_fitness_stable_owner资格结果.md",
+      "purpose": "Execute the exact v0.315 fresh stable-owner M0-M4 Learning-to-fitness mediation target and determine whether same-owner write/read/ordinary divergence/reproduction-state/accepted-birth mediation is repeatable across two fresh cohorts without cross-owner stitching.",
       "stop_conditions": [
         "No simulation in this preregistration commit and no execution of fresh 97801..97816 arms.",
         "Do not use v0.313 raw, pair identities or effect magnitudes to choose seeds, 256-tick horizon, cohort size, witness rule or threshold.",
@@ -8918,16 +8918,86 @@
         "observer_feedback_to_subject": false,
         "designer_fitness_or_reward": false,
         "acquired_learned_state_heredity": false,
-        "selection_gate_status": "HOLD_OWNER_MEDIATION_EXECUTION_PENDING",
+        "selection_gate_status": "HOLD_OWNER_MEDIATION_PANEL_INVALID_FIRST_DIVERGENCE_OWNER_MISMATCH",
         "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
-        "next_p0": "EXECUTE_FROZEN_STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION_QUALIFICATION"
+        "next_p0": "SELECTION_FIRST_DIVERGENCE_OWNER_IDENTIFIABILITY_SOURCE_FIRST_REVIEW",
+        "execution_result": {
+          "status": "INVALID_FAIL_CLOSED",
+          "source_commit": "2cf766db4c83",
+          "requested_max_workers": 16,
+          "resolved_max_workers": 16,
+          "pair_process_isolation": true,
+          "completed_pair_count": 16,
+          "arm_report_count": 32,
+          "tick_record_count": 8192,
+          "partial_pair_count": 0,
+          "child_error_count": 0,
+          "paired_initial_identity_count": 16,
+          "write_cut_zero_pair_count": 16,
+          "owner_unique_report_count": 32,
+          "mechanical_error_count": 0,
+          "evaluable_pair_count": 16,
+          "identified_pair_count": 5,
+          "invalid_pair_count": 6,
+          "valid_nonidentified_pair_count": 5,
+          "identified_seeds": [
+            97801,
+            97802,
+            97813,
+            97815,
+            97816
+          ],
+          "invalid_first_divergence_owner_mismatch_seeds": [
+            97803,
+            97805,
+            97806,
+            97807,
+            97809,
+            97810
+          ],
+          "valid_nonidentified_seeds": [
+            97804,
+            97808,
+            97811,
+            97812,
+            97814
+          ],
+          "cohorts": {
+            "A": {
+              "pair_count": 8,
+              "evaluable_pair_count": 8,
+              "identified_pair_count": 2,
+              "invalid_pair_count": 4,
+              "supported": false
+            },
+            "B": {
+              "pair_count": 8,
+              "evaluable_pair_count": 8,
+              "identified_pair_count": 3,
+              "invalid_pair_count": 2,
+              "supported": false
+            }
+          },
+          "repeatable_across_fresh_cohorts": false,
+          "panel_canonical_sha256": "16fccb1fc35bdfa2a87cbcea9cf0a61ae3c3c6475e9340dd8ce18a5b864552b3",
+          "panel_file_sha256": "5eb57cf73fbc52fb19224f7b701c2fa97f906b4d6908fcef110946156cbc2971",
+          "artifact_manifest_canonical_sha256": "a7aeb3ff584e555fc5c6e16d04ffe4e6502a85d89c4a58af4bb0a225124b1b30",
+          "artifact_manifest_file_sha256": "efccffff7560076e209f83df0d9c117df190387707ba86e4f3c4ecc7647e67ae",
+          "artifact_count": 32,
+          "historical_rate_threshold_applied": false,
+          "observer_feedback_to_subject": false,
+          "designer_fitness_or_reward": false,
+          "assessor_single_use_artifacts_present": true,
+          "scientific_reassessment_performed": false
+        }
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION"
+        "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION",
+        "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "result_summary": "Preregistered only: exact source-pinned 32-arm fresh stable-owner M0-M4 Learning-to-fitness mediation target; simulation=0. Selection/catalytic remain HOLD; execution is a separate governed unit.",
+      "result_summary": "Exact 16-pair/32-arm stable-owner M0-M4 panel completed mechanically clean. Five fresh pairs contain complete same-owner Learning→fitness witnesses, but six pairs hit the preregistered FIRST_DIVERGENCE_OWNER_MISMATCH fail-closed invalid state; panel status INVALID_FAIL_CLOSED and both cohorts unsupported. Selection/catalytic remain HOLD; next zero-simulation review must examine first-divergence owner identifiability without reassessing 978xx.",
       "development_seeds": [],
       "fresh_seeds": [
         97801,

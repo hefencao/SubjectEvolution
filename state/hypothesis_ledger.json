@@ -4124,14 +4124,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_FRESH_STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION_PREREGISTERED_EXECUTION_PENDING",
+      "status": "ACTIVE_OWNER_MEDIATION_PANEL_INVALID_FIRST_DIVERGENCE_OWNER_MISMATCH_SOURCE_REVIEW_REQUIRED",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "FRESH_OWNER_MEDIATION_PANEL_FROZEN_NO_WRITE_AND_NO_REENTRY_CENSOR_RULE_PREDECLARED",
-          "statement": "Fresh owner-level mediation panel predeclares no-write/no-owner-reentry as opportunity censors while retaining full reporting.",
+          "status": "OWNER_MEDIATION_ALL_16_EVALUABLE_NO_EXPOSURE_CENSOR",
+          "statement": "All 16 fresh pairs contain a first write and strict-later written-owner reentry, so this panel is not limited by no-write/no-reentry opportunity censoring.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
@@ -4145,15 +4145,16 @@
             "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
-            "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION"
+            "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION",
+            "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_OWNERS_REUSED_STABLE_OWNER_OBSERVER_FROZEN_NO_NEW_RUNTIME_MECHANISM",
-          "statement": "Existing Learning/policy/resource/reproduction owners are reused; only study-local read-only observer composition is added.",
+          "status": "EXISTING_OWNERS_FORM_COMPLETE_M0_M4_WITNESSES_IN_5_PAIRS_NO_NEW_RUNTIME_OWNER",
+          "statement": "Five fresh pairs close the same-stable-owner M0-M4 chain using existing Learning/policy/resource/reproduction owners; no new runtime owner is justified by this result.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4165,15 +4166,16 @@
             "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
-            "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION"
+            "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION",
+            "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "NO_DESIGNER_FITNESS_REWARD_OWNER_MEDIATION_TARGET_FROZEN",
-          "statement": "Frozen target observes ordinary energy/fertility/policy/birth only; no designer value or fitness selector enters Subject/world.",
+          "status": "NO_DESIGNER_FITNESS_REWARD_OWNER_MEDIATION_PANEL_NONFEEDBACK",
+          "statement": "Panel remains observer-only with ordinary body/policy/birth state; no designer value, reward or fitness selector entered Subject/world.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4185,15 +4187,16 @@
             "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
-            "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION"
+            "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION",
+            "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION_EXECUTION_PENDING_SELECTION_HOLD",
-          "statement": "Selection remains HOLD pending fresh execution of the stable-owner M0-M4 mediation component and any later integrated hereditary-structure co-localization.",
+          "status": "SELECTION_HOLD_OWNER_MEDIATION_PANEL_INVALID_DESPITE_5_WITNESSES",
+          "statement": "Selection remains HOLD because 6/16 preregistered fail-closed invalid pairs prevent cohort-level owner-mediation qualification despite five complete witnesses.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4208,15 +4211,16 @@
             "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
-            "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION"
+            "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION",
+            "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "STABLE_OWNER_M0_M4_PREFIX_CAUSAL_TARGET_FROZEN_EXECUTION_PENDING",
-          "statement": "Owner-level write/read/first ordinary divergence/reproduction trajectory/accepted-birth identities are frozen in one source-pinned target; execution pending.",
+          "status": "GLOBAL_FIRST_DIVERGENCE_OWNER_RULE_INVALIDATES_6_OF_16_SOURCE_REVIEW_REQUIRED",
+          "statement": "Frozen M2 uses the first post-write global ordinary divergence; six pairs diverge first on an owner outside the written/reentered M1 set, forcing fail-closed invalidity. Source-first review is required before any revised owner-local/interference rule.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4228,7 +4232,8 @@
             "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
-            "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION"
+            "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION",
+            "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL"
           ],
           "next_experiment_ids": []
         }

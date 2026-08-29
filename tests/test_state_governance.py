@@ -1173,23 +1173,16 @@ def test_learning_to_fitness_mediation_review_remains_frozen_parent() -> None:
     assert dec in manifest["active_decision_ids"]
 
 
-def test_stable_owner_learning_fitness_mediation_preregistration_is_active_and_frozen() -> None:
+def test_stable_owner_learning_fitness_mediation_preregistration_remains_frozen_parent() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
     evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
     decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
-    hypotheses=_json("state/hypothesis_ledger.json")
     exp_id="SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION"
-    source="docs/迭代/v0.315_Learning_to_fitness_stable_owner资格预注册.md"
     target_path="studies/d1z_subject_vm_learning_fitness_owner_mediation_v1/target.json"
     target_sha="8863209ded043d10bddce1e9669931bb6902123957d810367e6f499bfbd1be83"
     exp=experiments[exp_id]
-    assert manifest["active_experiment_id"]==exp_id==experiments_doc["active_experiment_id"]
-    assert manifest["active_task"]["id"]==exp_id and manifest["active_task"]["status"]==exp["status"]
-    assert manifest["active_iteration_source"]==source==exp["source_doc"]
-    assert exp["status"]=="PREREGISTERED_FRESH_STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION_NO_EXECUTION"
-    assert exp["new_mechanism"] is False
     p=exp["protocol"]
     assert p["target_path"]==target_path and p["target_identity"]==target_sha
     assert p["fresh_seeds"]==list(range(97801,97817))
@@ -1199,24 +1192,11 @@ def test_stable_owner_learning_fitness_mediation_preregistration_is_active_and_f
     assert p["owner_key"]=="stable entity_id + subject_id"
     m=p["mediation_contract"]
     assert set(m)=={"M0","M1","M2","M3","M4"}
-    assert "first-write record inclusive" in m["M0"] and "write-cut zero" in m["M0"]
-    assert "same owner present both arms" in m["M1"]
-    assert "any ordinary Action allowed" in m["M2"] and "controller provenance" in m["M2"]
-    assert "eligibility" in m["M3"] and "REPRODUCE" in m["M3"] and "body state" in m["M3"]
-    assert "last_birth_allocation" in m["M4"] and "same-owner accepted-parent" in m["M4"]
-    pc=p["panel_contract"]
-    assert pc["no_write_or_no_owner_reentry"]=="CENSOR_OPPORTUNITY_NOT_NEGATIVE"
-    assert pc["invalid_first_divergence_owner_mismatch"]=="FAIL_CLOSED"
-    assert pc["each_cohort_requires_evaluable_pair"] is True and pc["each_cohort_requires_identified_pair"] is True
-    assert pc["success_label"]=="REPEATABLE_STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION" and pc["historical_threshold"] is None
+    assert "any ordinary Action allowed" in m["M2"]
+    assert p["panel_contract"]["invalid_first_divergence_owner_mismatch"]=="FAIL_CLOSED"
     ex=p["execution_contract"]
     assert ex["pair_process_isolation"] is True and ex["max_workers_allowed"]==[0,16]
-    assert ex["worker_count_scientific_identity"] is False and ex["runner_assesses_science"] is False
-    assert ex["independent_raw_only_assessment"] is True and ex["partial_resume_or_rerun"] is False
-    assert p["observer_feedback_to_subject"] is False and p["designer_fitness_or_reward"] is False and p["acquired_learned_state_heredity"] is False
-    assert p["selection_gate_status"]=="HOLD_OWNER_MEDIATION_EXECUTION_PENDING"
-    assert p["catalytic_screening_status"]=="HOLD_SELECTION_GATE_OPEN"
-    assert p["next_p0"]=="EXECUTE_FROZEN_STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION_QUALIFICATION"
+    assert ex["worker_count_scientific_identity"] is False and ex["partial_resume_or_rerun"] is False
     target=_json(target_path)
     assert target["canonical_sha256"]==target_sha
     assert target["panel"]["seeds"]==list(range(97801,97817)) and target["panel"]["planned_arm_runs"]==32
@@ -1229,12 +1209,64 @@ def test_stable_owner_learning_fitness_mediation_preregistration_is_active_and_f
     assert evidence[evid]["simulation_runs"]==0 and evidence[evid]["target_identity"]==target_sha
     assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION_EXECUTION_SEPARATE_UNIT"
     assert dec in manifest["active_decision_ids"]
+
+
+def test_stable_owner_learning_fitness_mediation_result_is_active_and_invalid_fail_closed() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    exp_id="SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION"
+    source="docs/迭代/v0.316_Learning_to_fitness_stable_owner资格结果.md"
+    target_sha="8863209ded043d10bddce1e9669931bb6902123957d810367e6f499bfbd1be83"
+    exp=experiments[exp_id]
+    assert manifest["active_experiment_id"]==exp_id==experiments_doc["active_experiment_id"]
+    assert manifest["active_task"]["id"]==exp_id and manifest["active_task"]["status"]==exp["status"]
+    assert manifest["active_iteration_source"]==source==exp["source_doc"]
+    assert exp["status"]=="COMPLETE_INVALID_FAIL_CLOSED_FIRST_DIVERGENCE_OWNER_MISMATCH_SOURCE_REVIEW_REQUIRED"
+    assert exp["evidence_class"]=="DEVELOPMENT_PROBE" and exp["new_mechanism"] is False
+    p=exp["protocol"]; result=p["execution_result"]
+    assert p["target_identity"]==target_sha
+    assert result["status"]=="INVALID_FAIL_CLOSED" and result["source_commit"]=="2cf766db4c83"
+    assert result["requested_max_workers"]==result["resolved_max_workers"]==16
+    assert result["completed_pair_count"]==16 and result["arm_report_count"]==32 and result["tick_record_count"]==8192
+    assert result["partial_pair_count"]==result["child_error_count"]==result["mechanical_error_count"]==0
+    assert result["paired_initial_identity_count"]==16 and result["write_cut_zero_pair_count"]==16 and result["owner_unique_report_count"]==32
+    assert result["evaluable_pair_count"]==16 and result["identified_pair_count"]==5 and result["invalid_pair_count"]==6 and result["valid_nonidentified_pair_count"]==5
+    assert result["identified_seeds"]==[97801,97802,97813,97815,97816]
+    assert result["invalid_first_divergence_owner_mismatch_seeds"]==[97803,97805,97806,97807,97809,97810]
+    assert result["valid_nonidentified_seeds"]==[97804,97808,97811,97812,97814]
+    assert result["cohorts"]=={
+        "A":{"pair_count":8,"evaluable_pair_count":8,"identified_pair_count":2,"invalid_pair_count":4,"supported":False},
+        "B":{"pair_count":8,"evaluable_pair_count":8,"identified_pair_count":3,"invalid_pair_count":2,"supported":False},
+    }
+    assert result["repeatable_across_fresh_cohorts"] is False
+    assert result["panel_canonical_sha256"]=="16fccb1fc35bdfa2a87cbcea9cf0a61ae3c3c6475e9340dd8ce18a5b864552b3"
+    assert result["panel_file_sha256"]=="5eb57cf73fbc52fb19224f7b701c2fa97f906b4d6908fcef110946156cbc2971"
+    assert result["artifact_manifest_canonical_sha256"]=="a7aeb3ff584e555fc5c6e16d04ffe4e6502a85d89c4a58af4bb0a225124b1b30"
+    assert result["artifact_manifest_file_sha256"]=="efccffff7560076e209f83df0d9c117df190387707ba86e4f3c4ecc7647e67ae"
+    assert result["artifact_count"]==32 and result["historical_rate_threshold_applied"] is False
+    assert result["observer_feedback_to_subject"] is False and result["designer_fitness_or_reward"] is False
+    assert result["assessor_single_use_artifacts_present"] is True and result["scientific_reassessment_performed"] is False
+    assert p["panel_contract"]["invalid_first_divergence_owner_mismatch"]=="FAIL_CLOSED"
+    assert p["selection_gate_status"]=="HOLD_OWNER_MEDIATION_PANEL_INVALID_FIRST_DIVERGENCE_OWNER_MISMATCH"
+    assert p["catalytic_screening_status"]=="HOLD_SELECTION_GATE_OPEN"
+    assert p["next_p0"]=="SELECTION_FIRST_DIVERGENCE_OWNER_IDENTIFIABILITY_SOURCE_FIRST_REVIEW"
+    evid="EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL"
+    dec="DEC-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL"
+    assert evidence[evid]["status"]=="COMPLETE_INVALID_FAIL_CLOSED_FIRST_DIVERGENCE_OWNER_MISMATCH"
+    assert evidence[evid]["simulation_runs"]==32 and evidence[evid]["panel_canonical_sha256"]==result["panel_canonical_sha256"]
+    assert decisions[dec]["status"]=="SELECTION_HOLD_OWNER_MEDIATION_PANEL_INVALID_SOURCE_REVIEW_REQUIRED"
+    assert dec in manifest["active_decision_ids"]
     issue=next(x for x in hypotheses["issues"] if x["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_FRESH_STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION_PREREGISTERED_EXECUTION_PENDING"
+    assert issue["status"]=="ACTIVE_OWNER_MEDIATION_PANEL_INVALID_FIRST_DIVERGENCE_OWNER_MISMATCH_SOURCE_REVIEW_REQUIRED"
     by={x["id"]:x for x in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_OWNERS_REUSED_STABLE_OWNER_OBSERVER_FROZEN_NO_NEW_RUNTIME_MECHANISM"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION_EXECUTION_PENDING_SELECTION_HOLD"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="STABLE_OWNER_M0_M4_PREFIX_CAUSAL_TARGET_FROZEN_EXECUTION_PENDING"
+    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="OWNER_MEDIATION_ALL_16_EVALUABLE_NO_EXPOSURE_CENSOR"
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_OWNERS_FORM_COMPLETE_M0_M4_WITNESSES_IN_5_PAIRS_NO_NEW_RUNTIME_OWNER"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_OWNER_MEDIATION_PANEL_INVALID_DESPITE_5_WITNESSES"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="GLOBAL_FIRST_DIVERGENCE_OWNER_RULE_INVALIDATES_6_OF_16_SOURCE_REVIEW_REQUIRED"
 
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:

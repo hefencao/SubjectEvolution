@@ -3033,6 +3033,17 @@
       ],
       "source_doc": "docs/迭代/v0.315_Learning_to_fitness_stable_owner资格预注册.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL",
+      "status": "SELECTION_HOLD_OWNER_MEDIATION_PANEL_INVALID_SOURCE_REVIEW_REQUIRED",
+      "decision": "v0.316 exact stable-owner panel mechanically completes and exposes five complete same-owner M0-M4 Learning→fitness witnesses, but six pairs hit the frozen FIRST_DIVERGENCE_OWNER_MISMATCH fail-closed condition. Therefore the panel is INVALID_FAIL_CLOSED and cannot qualify mediation/Selection. Do not downgrade invalid pairs, select witnesses, extend horizon or rerun 978xx. Return to zero-simulation source-first review of whether global-first-divergence ownership is the correct identifiable causal boundary in a multi-subject shared world; any revised rule requires a fresh target.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION"
+      ],
+      "source_doc": "docs/迭代/v0.316_Learning_to_fitness_stable_owner资格结果.md",
+      "next_experiment_ids": []
     }
   ]
 }
