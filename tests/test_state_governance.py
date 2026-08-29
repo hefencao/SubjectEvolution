@@ -971,7 +971,7 @@ def test_randomized_replicated_selection_acf_preregistration_remains_frozen_pare
     assert dec in manifest["active_decision_ids"]
     assert exp["protocol"]["target_identity"]==target_sha
 
-def test_randomized_replicated_selection_acf_result_is_active_and_joint_mediation_failure_is_frozen() -> None:
+def test_randomized_replicated_selection_acf_result_remains_frozen_parent() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
@@ -981,10 +981,8 @@ def test_randomized_replicated_selection_acf_result_is_active_and_joint_mediatio
     exp_id="SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION"
     source="docs/迭代/v0.310_randomized_replicated_Selection_ACF资格结果.md"
     exp=experiments[exp_id]
-    assert manifest["active_experiment_id"]==exp_id==experiments_doc["active_experiment_id"]
-    assert manifest["active_task"]["id"]==exp_id
-    assert manifest["active_task"]["status"]==exp["status"]
-    assert manifest["active_iteration_source"]==source==exp["source_doc"]
+    assert manifest["active_experiment_id"]==experiments_doc["active_experiment_id"]
+    assert exp["source_doc"]==source
     assert exp["status"]=="COMPLETE_NOT_QUALIFIED_JOINT_LEARNING_HEREDITY_MEDIATION_NOT_COLOCALIZED_SOURCE_REVIEW_REQUIRED"
     protocol=exp["protocol"];result=protocol["execution_result"]
     assert result["status"]=="NOT_QUALIFIED_OR_INCONCLUSIVE"
@@ -1016,12 +1014,75 @@ def test_randomized_replicated_selection_acf_result_is_active_and_joint_mediatio
     assert evidence[evid]["panel_canonical_sha256"]==result["panel_canonical_sha256"]
     assert decisions[dec]["status"]=="SELECTION_HOLD_RANDOMIZED_ACF_COMPONENT_PRESENT_JOINT_MEDIATION_REVIEW_REQUIRED"
     assert dec in manifest["active_decision_ids"]
+def test_selection_joint_mediation_owner_review_is_active_and_freezes_2x2_identifiability() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    exp_id="SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW"
+    source="docs/迭代/v0.311_Selection_joint_mediation_owner_source-first审查.md"
+    exp=experiments[exp_id]
+    assert manifest["active_experiment_id"]==exp_id==experiments_doc["active_experiment_id"]
+    assert manifest["active_task"]["id"]==exp_id
+    assert manifest["active_task"]["status"]==exp["status"]
+    assert manifest["active_iteration_source"]==source==exp["source_doc"]
+    assert exp["status"]=="COMPLETE_SOURCE_REVIEW_EXISTING_OWNERS_ADEQUATE_2X2_JOINT_MEDIATION_PREREGISTRATION_ALLOWED"
+    assert exp["evidence_class"]=="CONTRACT_REVIEW" and exp["new_mechanism"] is False
+    protocol=exp["protocol"]
+    assert protocol["simulation_runs_authorized"]==0
+    assert protocol["shared_runtime_change"] is False
+    assert protocol["existing_learning_owner_adequate"] is True
+    assert protocol["existing_exact_structure_heredity_owner_adequate"] is True
+    assert protocol["existing_reproduction_selection_owner_adequate"] is True
+    assert protocol["new_runtime_mechanism_authorized"] is False
+    assert protocol["v0309_three_cell_joint_interaction_identifiable"] is False
+    assert protocol["missing_cell"]=="LEARNING_OFF_X_PARENT_STRUCTURE_IDENTITY_HEREDITY_OFF"
+    assert protocol["current_H_cut_final_qualification_status"]=="DIAGNOSTIC_ONLY_BROAD_DESCENDANT_NEURAL_FUNCTION_ABLATION"
+    assert protocol["admitted_future_design"]=="2X2_LEARNING_WRITES_X_PARENT_STRUCTURE_IDENTITY_HEREDITY_WITH_FUNCTIONAL_NEUTRAL_REPLACEMENT"
+    routes=protocol["source_route_map"]
+    assert "survives Learning write cut" in routes["R1_static_structure_direct"]
+    assert "lifetime-only" in routes["R2_lifetime_learning"]
+    assert "structural_array_names only" in routes["R3_exact_structural_heredity"]
+    assert "clear/zero" in routes["R4_current_H_cut"]
+    assert "lineage/genotype" in routes["R5_non_neural_carryover"]
+    hoff=protocol["future_H_off_contract"]
+    assert hoff["when"]=="after birth commit and before newborn first SubjectVM activation"
+    assert hoff["surface"]=="SubjectVMStorage.structural_array_names only"
+    assert hoff["donor_family"]=="same frozen role-neutral natural structure panel"
+    assert hoff["exact_parent_structure_identity_preserved"] is False
+    assert hoff["general_natural_neural_function_preserved"] is True
+    assert hoff["owner_genotype_resource_position_dynamic_eligibility_acquired_state_changed"] is False
+    assert hoff["outcome_or_fitness_read"] is False
+    inter=protocol["future_interaction_estimand"]
+    assert inter["J"]=="(C11-C01)-(C10-C00)"
+    assert inter["primary_sample"]=="all preregistered world blocks ITT-style"
+    assert inter["zero_descendant_reproduction_denominator"]=="contrast=0, not censor"
+    assert inter["world_block_independent_unit"] is True
+    assert inter["within_world_pairs_clustered"] is True
+    assert "never primary sample censor" in inter["temporal_mediation"]
+    verdicts=protocol["candidate_verdicts"]
+    assert verdicts["C1_MORE_WORLDS_SAME_THREE_ARMS"]=="REJECTED_STRUCTURAL_UNDERIDENTIFICATION"
+    assert verdicts["C2_2X2_WITH_BLANK_GRAPH_H_CUT"]=="DIAGNOSTIC_ONLY_CONFOUNDS_IDENTITY_WITH_GENERAL_DESCENDANT_NEURAL_FUNCTION"
+    assert verdicts["C3_2X2_WITH_FUNCTIONAL_NEUTRAL_REPLACEMENT"]=="ADMITTED_NEXT_DESIGN_FAMILY"
+    assert verdicts["C5_DROP_LEARNING_OR_HEREDITY_REQUIREMENT"]=="REJECTED_WRONG_SELECTION_ESTIMAND"
+    assert protocol["future_numeric_contract_status"]=="UNFROZEN_PREREGISTRATION_MUST_NOT_USE_V0310_EFFECT_RATES"
+    assert protocol["selection_gate_status"]=="HOLD_JOINT_MEDIATION_IDENTIFIABILITY_REDESIGN_REQUIRED"
+    assert protocol["catalytic_screening_status"]=="HOLD_SELECTION_GATE_OPEN"
+    assert protocol["next_p0"]=="PREREGISTER_FRESH_2X2_SELECTION_JOINT_MEDIATION_QUALIFICATION"
+    evid="EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW"
+    dec="DEC-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW"
+    assert evidence[evid]["status"]=="COMPLETE_SOURCE_REVIEW_EXISTING_OWNERS_ADEQUATE_2X2_JOINT_MEDIATION_PREREGISTRATION_ALLOWED"
+    assert evidence[evid]["simulation_runs"]==0
+    assert decisions[dec]["status"]=="SOURCE_REVIEW_COMPLETE_2X2_JOINT_MEDIATION_PREREGISTRATION_AUTHORIZED"
+    assert dec in manifest["active_decision_ids"]
     issue=next(x for x in hypotheses["issues"] if x["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_RANDOMIZED_ACF_COMPONENT_PRESENT_ZERO_JOINT_IDENTIFIED_MEDIATION_REVIEW_REQUIRED"
+    assert issue["status"]=="ACTIVE_JOINT_MEDIATION_IDENTIFIABILITY_REVIEW_COMPLETE_FRESH_2X2_PREREGISTRATION_ALLOWED"
     by={x["id"]:x for x in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_SELECTION_OWNER_INTEGRITY_VALID_8_OF_8_NO_NEW_SELECTOR"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="PRIMARY_ACF_RECURRENT_4_OF_24_ZERO_FULL_IDENTIFIED_JOINT_CAUSAL_DEPENDENCE_OPEN"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="RANDOMIZED_ACF_IDENTIFIABILITY_VALID_JOINT_MEDIATION_OWNER_COLOCALIZATION_REVIEW_REQUIRED"
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_LEARNING_HEREDITY_REPRODUCTION_OWNERS_ADEQUATE_NO_RUNTIME_MECHANISM"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="JOINT_MEDIATION_UNDERIDENTIFIED_THREE_CELL_2X2_INTERACTION_REQUIRED"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="H_BROAD_ABLATION_CONFOUNDS_IDENTITY_WITH_DESCENDANT_NEURAL_FUNCTION_NEUTRAL_REPLACEMENT_REQUIRED"
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:
     ledger = _json("state/hypothesis_ledger.json")

@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -8305,6 +8305,101 @@
         97307,
         97308
       ],
+      "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW",
+      "status": "COMPLETE_SOURCE_REVIEW_EXISTING_OWNERS_ADEQUATE_2X2_JOINT_MEDIATION_PREREGISTRATION_ALLOWED",
+      "evidence_class": "CONTRACT_REVIEW",
+      "source_doc": "docs/迭代/v0.311_Selection_joint_mediation_owner_source-first审查.md",
+      "purpose": "Source-first review after v0.310 to localize why randomized structure ACF, Learning dependence and structural-heredity dependence do not co-localize, distinguish real founder/world/genotype carryover from neural heredity, and freeze an identifiable fresh 2x2 Learning x parent-structure-identity-heredity interaction design without simulation or runtime changes.",
+      "stop_conditions": [
+        "No simulation, no v0.309 raw reassessment, no old-seed rerun and no use of v0.310 pair magnitudes to choose future thresholds/horizon/panel size.",
+        "Do not modify shared runtime or implement pair/seed/structure-specific neural capability in this review.",
+        "Do not remove Learning or heredity controls, combine evidence across different structure pairs, or interpret static structure ACF alone as heritable-learning Selection.",
+        "Do not feed lineage/alive/population observers into Subject/world and do not add designer fitness/reward/fixed selector.",
+        "Preserve newborn acquired learned-delta reset; acquired-state heredity is not a rescue.",
+        "Future primary estimator must remain all-block ITT-style; temporal/structural mediation may gate claims but may not censor primary samples."
+      ],
+      "support_conditions": [
+        "v0.310 randomized ACF identifiability is mechanically valid with 8/8 blocks and zero invalid blocks, while joint causal dependencies fail to co-localize.",
+        "Static SubjectVM structure remains active under the feedback-plasticity write cut, so Learning-independent structure fitness is an ordinary direct path rather than proof of a broken Learning owner.",
+        "inherit_structure_on_birth=false initializes a structurally blank newborn SubjectVM row while lineage/genotype/energy/position/shared-world carryover remains, so the current H cut is a broad descendant-neural-function ablation rather than an identity-specific heredity control.",
+        "Exact parent structure heredity, ordinary feedback-plasticity writer/read, ordinary reproduction/death and stable parentage owners already exist.",
+        "Birth occurs after current-tick SubjectVM activation; a study-local structural replacement applied after birth can precede the newborn first activation without a new runtime seam."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "protocol": {
+        "mode": "selection-joint-mediation-owner-source-first-review-only",
+        "parent_experiment_id": "SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION",
+        "runtime_baseline_version": "0.262.0",
+        "simulation_runs_authorized": 0,
+        "shared_runtime_change": false,
+        "existing_learning_owner_adequate": true,
+        "existing_exact_structure_heredity_owner_adequate": true,
+        "existing_reproduction_selection_owner_adequate": true,
+        "new_runtime_mechanism_authorized": false,
+        "source_route_map": {
+          "R1_static_structure_direct": "static SubjectVM structure -> ordinary activation/policy -> world/lifecycle -> descendant reproduction; survives Learning write cut",
+          "R2_lifetime_learning": "feedback plasticity learned deltas are lifetime-only, read by later activation and reset in newborns",
+          "R3_exact_structural_heredity": "inherit_structure copies structural_array_names only; dynamic/eligibility/learned state reset",
+          "R4_current_H_cut": "inherit_structure_on_birth=false initializes owner/template rows with natural graph structural fields clear/zero; topology evolution is disabled",
+          "R5_non_neural_carryover": "lineage/genotype mutation and parent-genotype offspring energy endowment, parent-near birth position and founder-modified shared world survive H cut"
+        },
+        "v0309_three_cell_joint_interaction_identifiable": false,
+        "missing_cell": "LEARNING_OFF_X_PARENT_STRUCTURE_IDENTITY_HEREDITY_OFF",
+        "current_H_cut_final_qualification_status": "DIAGNOSTIC_ONLY_BROAD_DESCENDANT_NEURAL_FUNCTION_ABLATION",
+        "admitted_future_design": "2X2_LEARNING_WRITES_X_PARENT_STRUCTURE_IDENTITY_HEREDITY_WITH_FUNCTIONAL_NEUTRAL_REPLACEMENT",
+        "future_H_off_contract": {
+          "when": "after birth commit and before newborn first SubjectVM activation",
+          "surface": "SubjectVMStorage.structural_array_names only",
+          "donor_family": "same frozen role-neutral natural structure panel",
+          "assignment_owner": "preregistered stateless rule from stable child entity ID plus independent replacement seed",
+          "exact_parent_structure_identity_preserved": false,
+          "general_natural_neural_function_preserved": true,
+          "owner_genotype_resource_position_dynamic_eligibility_acquired_state_changed": false,
+          "outcome_or_fitness_read": false
+        },
+        "future_interaction_estimand": {
+          "C11": "Learning on / parent structure identity heredity on",
+          "C01": "Learning off / parent structure identity heredity on",
+          "C10": "Learning on / parent structure identity heredity off-neutral-replacement",
+          "C00": "Learning off / parent structure identity heredity off-neutral-replacement",
+          "DeltaL_H": "C11-C01",
+          "DeltaL_noH": "C10-C00",
+          "J": "(C11-C01)-(C10-C00)",
+          "primary_sample": "all preregistered world blocks ITT-style",
+          "zero_descendant_reproduction_denominator": "contrast=0, not censor",
+          "world_block_independent_unit": true,
+          "within_world_pairs_clustered": true,
+          "temporal_mediation": "claim gate/sidecar on complete block set; never primary sample censor"
+        },
+        "candidate_verdicts": {
+          "C1_MORE_WORLDS_SAME_THREE_ARMS": "REJECTED_STRUCTURAL_UNDERIDENTIFICATION",
+          "C2_2X2_WITH_BLANK_GRAPH_H_CUT": "DIAGNOSTIC_ONLY_CONFOUNDS_IDENTITY_WITH_GENERAL_DESCENDANT_NEURAL_FUNCTION",
+          "C3_2X2_WITH_FUNCTIONAL_NEUTRAL_REPLACEMENT": "ADMITTED_NEXT_DESIGN_FAMILY",
+          "C4_GENERATION_OR_HORIZON_EXTENSION": "NOT_ADMITTED_POSTHOC_FIX_NO_CAUSAL_SEPARATION",
+          "C5_DROP_LEARNING_OR_HEREDITY_REQUIREMENT": "REJECTED_WRONG_SELECTION_ESTIMAND"
+        },
+        "future_numeric_contract_status": "UNFROZEN_PREREGISTRATION_MUST_NOT_USE_V0310_EFFECT_RATES",
+        "selection_gate_status": "HOLD_JOINT_MEDIATION_IDENTIFIABILITY_REDESIGN_REQUIRED",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "PREREGISTER_FRESH_2X2_SELECTION_JOINT_MEDIATION_QUALIFICATION"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "Source review finds no missing neural/lifecycle mechanism: static structure direct behavior, lifetime Learning, exact structural heredity and ordinary reproduction owners all exist. v0.309 is underidentified for joint mediation because it lacks the double-control cell and uses a broad blank-descendant-graph H cut. A fresh 2x2 Learning x parent-structure-identity heredity design with study-local functional neutral replacement is admitted for preregistration; no simulation or runtime change in this unit.",
+      "development_seeds": [],
       "next_experiment_ids": []
     }
   ]

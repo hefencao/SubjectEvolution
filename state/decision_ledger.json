@@ -2977,6 +2977,17 @@
       ],
       "source_doc": "docs/迭代/v0.310_randomized_replicated_Selection_ACF资格结果.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW",
+      "status": "SOURCE_REVIEW_COMPLETE_2X2_JOINT_MEDIATION_PREREGISTRATION_AUTHORIZED",
+      "decision": "v0.310 不需要新增 neural/lifecycle owner。当前三臂缺少 L-off×H-off cell，且 inherit_structure_on_birth=false 同时切断 parent structure identity 与 descendant general natural graph，不能精确识别 Learning×parent-structure-identity heredity interaction。下一独立单元可预注册 fresh 2×2：Learning writes on/off × exact identity heredity on / study-local functional neutral structure replacement off；以 J=(C11-C01)-(C10-C00) 为 joint interaction candidate，all-block ITT，temporal mediation 只作 claim gate。Selection/catalytic 继续 HOLD。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW",
+        "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PANEL"
+      ],
+      "source_doc": "docs/迭代/v0.311_Selection_joint_mediation_owner_source-first审查.md",
+      "next_experiment_ids": []
     }
   ]
 }

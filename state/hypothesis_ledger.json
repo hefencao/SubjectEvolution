@@ -4124,14 +4124,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_RANDOMIZED_ACF_COMPONENT_PRESENT_ZERO_JOINT_IDENTIFIED_MEDIATION_REVIEW_REQUIRED",
+      "status": "ACTIVE_JOINT_MEDIATION_IDENTIFIABILITY_REVIEW_COMPLETE_FRESH_2X2_PREREGISTRATION_ALLOWED",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "PRIMARY_ACF_ALL_BLOCKS_VALID_TEMPORAL_MEDIATION_PARTIAL_NOT_PRIMARY_CENSOR",
-          "statement": "All eight randomized world blocks are retained in the primary ACF. Temporal Learning-before-descendant support appears for some P2 pairs but does not co-localize with all causal requirements; it remains mediation evidence, not a sample selector.",
+          "status": "ALL_BLOCK_ITT_RETAIN_TEMPORAL_MEDIATION_CLAIM_GATE_NOT_SAMPLE_FILTER",
+          "statement": "Future joint mediation design must retain all preregistered blocks in the primary estimator; temporal Learning-before-descendant evidence may gate the mediation claim but cannot select the sample.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
@@ -4140,29 +4140,31 @@
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW",
             "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PREREGISTRATION",
-            "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PANEL"
+            "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PANEL",
+            "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_SELECTION_OWNER_INTEGRITY_VALID_8_OF_8_NO_NEW_SELECTOR",
-          "statement": "Existing ordinary reproduction/death/heredity/learning owners remain adequate. Structure seed, world seed and assignment seed can be decoupled study-locally and exact structural arrays replayed across worlds; no new selector or runtime fitness owner is admitted.",
+          "status": "EXISTING_LEARNING_HEREDITY_REPRODUCTION_OWNERS_ADEQUATE_NO_RUNTIME_MECHANISM",
+          "statement": "Lifetime Learning writer/read, exact structural inheritance and ordinary reproduction/death owners all exist. No new runtime owner is admitted; missing identifiability is study-factorial/control composition.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW",
             "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PREREGISTRATION",
-            "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PANEL"
+            "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PANEL",
+            "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "OBJECTIVE_LIFECYCLE_ONLY_NO_DESIGNER_FITNESS_RESULT_VALID",
+          "status": "OBJECTIVE_LIFECYCLE_ONLY_NO_DESIGNER_FITNESS_SOURCE_REVIEW_COMPLETE",
           "statement": "Randomized reciprocal assignment uses only categorical structure identity and ordinary descendant reproduction; no structure is labeled good/bad and no designer reward, fitness coordinate or value sign enters subject/world.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4170,15 +4172,16 @@
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW",
             "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PREREGISTRATION",
-            "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PANEL"
+            "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PANEL",
+            "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "PRIMARY_ACF_RECURRENT_4_OF_24_ZERO_FULL_IDENTIFIED_JOINT_CAUSAL_DEPENDENCE_OPEN",
-          "statement": "Randomized context-average reproductive structure effects recur for 4/24 pairs across both natural structure panels, but 0/24 pairs jointly satisfy Learning dependence, heredity dependence and temporal mediation. Selection gate remains open at joint causal composition.",
+          "status": "JOINT_MEDIATION_UNDERIDENTIFIED_THREE_CELL_2X2_INTERACTION_REQUIRED",
+          "statement": "Three-cell v0.309 cannot identify whether the Learning fitness increment depends on parent-specific structure identity heredity. A fresh four-cell interaction is required before Selection qualification can be revisited.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4188,27 +4191,29 @@
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW",
             "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PREREGISTRATION",
-            "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PANEL"
+            "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PANEL",
+            "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "RANDOMIZED_ACF_IDENTIFIABILITY_VALID_JOINT_MEDIATION_OWNER_COLOCALIZATION_REVIEW_REQUIRED",
-          "statement": "Randomization/reciprocal assignment/world-block integrity is valid with zero invalid blocks. The unresolved question is now causal owner co-localization: why some primary ACF is Learning-independent and other primary ACF is heredity-independent.",
+          "status": "H_BROAD_ABLATION_CONFOUNDS_IDENTITY_WITH_DESCENDANT_NEURAL_FUNCTION_NEUTRAL_REPLACEMENT_REQUIRED",
+          "statement": "Current H cut initializes structurally blank descendants while parent/world/genotype carryover remains. Final identity-specific heredity testing needs functional neutral structure replacement rather than blank-descendant ablation.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW",
             "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PREREGISTRATION",
-            "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PANEL"
+            "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PANEL",
+            "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW"
           ],
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.310 exact target result: primary randomized structure ACF component observed on 4/24 pairs, but 0/24 full identified because Learning and structural-heredity dependencies do not co-localize on the same pair. Selection/catalytic HOLD; next source-first review must inspect joint mediation owners without rescue."
+      "note": "v0.311 simulation=0 source review: existing owners adequate; current H cut is broad blank-descendant neural ablation and three-cell factorial lacks the double-control cell. Fresh 2x2 L x parent-structure-identity heredity design with functional neutral replacement is allowed for preregistration; Selection/catalytic HOLD."
     }
   ],
   "mechanism_proposals": [

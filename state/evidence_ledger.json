@@ -4815,6 +4815,26 @@
       "result": "NOT_QUALIFIED_OR_INCONCLUSIVE; 48/48 arms; invalid_blocks=0; primary_acf_recurrent_pairs=4/24; identified_pairs=0/24; P1 primary pairs 0-1 and 8-9 lack joint Learning/heredity dependence; P2 2-3 lacks Learning dependence and 18-19 lacks heredity dependence.",
       "claim_boundary": "Development evidence that natural structure identity can have randomized context-average descendant-reproductive effects, but no qualification of heritable-learning Selection because causal dependencies do not co-localize on the same pair. No catalytic, designer fitness/reward, de-novo enrichment or acquired-state heredity claim.",
       "simulation_runs": 48
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW",
+      "experiment_id": "SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW",
+      "class": "CONTRACT_REVIEW",
+      "status": "COMPLETE_SOURCE_REVIEW_EXISTING_OWNERS_ADEQUATE_2X2_JOINT_MEDIATION_PREREGISTRATION_ALLOWED",
+      "summary": "Source review localizes v0.310 joint mediation failure to causal identifiability rather than a missing neural/lifecycle owner. Static structure remains causal under Learning cut; current inheritance cut creates structurally blank descendants while non-neural parent/world/genotype carryover remains; three cells cannot identify Learning x heredity interaction.",
+      "artifacts": [
+        "docs/迭代/v0.311_Selection_joint_mediation_owner_source-first审查.md",
+        "state/hypothesis_ledger.json",
+        "state/decision_ledger.json",
+        "state/experiment_registry.json",
+        "docs/PROJECT_STATUS.md"
+      ],
+      "result": "simulation=0; no shared-runtime change; fresh 2x2 Learning x parent-structure-identity heredity preregistration allowed with functional neutral structure replacement; Selection/catalytic remain HOLD.",
+      "claim_boundary": "Source/design review only. No Selection qualification, no catalytic start, no v0.309 raw reassessment, no new runtime mechanism and no pair-specific rescue.",
+      "simulation_runs": 0,
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PANEL"
+      ]
     }
   ]
 }
