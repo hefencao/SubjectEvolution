@@ -4544,6 +4544,22 @@
       "simulation_runs": 0,
       "result": "SOURCE_GAP_IDENTIFIED: CANONICAL_DECISION_CREDIT_OWNER_SPLIT; C1 general canonical decision-credit carrier allowed for separate admission review only.",
       "claim_boundary": "Owner/source review only. No shared-runtime mechanism admitted or implemented; no Learning qualification, Goal/value, Selection, fitness or catalytic claim. Experiment-specific special cases, observer selectors and second solvers remain forbidden."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION",
+      "experiment_id": "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION",
+      "class": "CONTRACT_REVIEW",
+      "status": "COMPLETE_DESIGN_ADMISSION_DEFAULT_OFF_GENERAL_PROVENANCE_COMPONENT",
+      "summary": "Admission first closes current-E6 necessity: v0.297 frozen config has no policy eligibility/association/live-write/evaluation/plasticity-cost alternative, so E6 binding effects reach later behavior through existing feedback-plasticity learned deltas. Separately, a general event-keyed final-Action causal ancestry carrier is missing because policy causal marks are pre-arbitration/cumulative and canonical intent identity is post-arbitration. C1 is admitted only as neutral default-off provenance infrastructure.",
+      "artifacts": [
+        "docs/迭代/v0.299_canonical_decision_causal_ancestry_carrier准入审查.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW"
+      ],
+      "simulation_runs": 0,
+      "result": "C1 ADMITTED_DEFAULT_OFF_GENERAL_PROVENANCE_COMPONENT_ONLY; current_E6_rescue=false; consequence_consumer=false; learned_writer=false.",
+      "claim_boundary": "Admission is independent of current Learning evidence. It adds no reward/value, target/argument semantics, Action selector or second solver. Implementation requires separate engineering version/FULL."
     }
   ]
 }

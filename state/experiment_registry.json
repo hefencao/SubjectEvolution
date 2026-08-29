@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -7130,6 +7130,93 @@
       "stop_first_enforced": true,
       "formal_evidence": false,
       "result_summary": "Existing Subject Graph persistent write/read/context/world-learning substrates are present. The remaining source-level gap is a split owner: E6 delayed event/sign credits emission-local eligibility; sampled-policy causal ancestry is separate and pre-arbitration; canonical world event identity is post-arbitration intent_id. A general canonical decision-credit carrier may enter a separate admission review, but no implementation is authorized here.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION"
+      ]
+    },
+    {
+      "id": "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION",
+      "status": "COMPLETE_DESIGN_ADMISSION_DEFAULT_OFF_GENERAL_CARRIER_IMPLEMENTATION_AUTHORIZED_NOT_E6_RESCUE",
+      "evidence_class": "CONTRACT_REVIEW",
+      "source_doc": "docs/迭代/v0.299_canonical_decision_causal_ancestry_carrier准入审查.md",
+      "purpose": "审查 v0.298 C1：确认当前 v0.297 E6 lifetime effect 已能由 existing learned-delta path 解释，C1 不得 rescue 当前 Learning line；同时为缺失的 post-arbitration canonical Action causal ancestry event carrier 准入一个独立 default-off、value-neutral provenance component。",
+      "stop_conditions": [
+        "Do not run simulation or modify shared runtime in this admission review.",
+        "Do not use C1 to reinterpret or rerun v0.287/v0.297 Learning evidence.",
+        "Do not admit target/argument/fixture semantics, observer truth, reward/value, Q/critic or a second optimizer.",
+        "Do not move or replace existing policy-eligibility ownership as the sole implementation strategy.",
+        "Implementation must be a separate engineering unit with version advancement and bounded FULL; positive component tests do not qualify Learning."
+      ],
+      "support_conditions": [
+        "Frozen v0.297 config has policy-decision eligibility, association, target binding, live write, evaluation and plasticity physical cost disabled; its E6 local eligibility difference can persist to behavior only through existing feedback-plasticity learned deltas.",
+        "v0.298 source review identifies a separate general owner gap: policy causal ancestry is pre-arbitration/cumulative while canonical intent/ObjectiveEvent identity is post-arbitration and event-keyed.",
+        "Existing sampled-policy causal ancestry already supplies the Jacobian/mark computation; C1 can capture net contribution rather than create a second causal solver.",
+        "ActionIntentBatch.intent_id is the single canonical world-event identity and parameterized candidate routing preserves it.",
+        "Control arbitration provenance allows fail-closed rejection when final Action is not causally owned by the body policy."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNE6LEARN-B-OWNER",
+        "HYP-SUBNNE6LEARN-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "default-off general post-arbitration canonical Action causal-ancestry provenance carrier only; no consequence interpretation, no learned write, no E6 rescue",
+      "mechanism_admission": {
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW"
+        ],
+        "existing_mechanisms_inadequate_reason": "Existing policy eligibility is cumulative and committed before control arbitration, while canonical world-event intent_id exists only after arbitration. Training process supervision is not an ordinary production owner. No current component exposes an event-keyed final-Action Subject Graph causal ancestry carrier."
+      },
+      "protocol": {
+        "mode": "mechanism-admission-review-only",
+        "parent_experiment_id": "SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW",
+        "runtime_baseline_version": "0.261.0",
+        "simulation_runs_authorized": 0,
+        "shared_runtime_change": false,
+        "current_e6_existing_mechanisms_adequate_for_lifetime_mediation": true,
+        "current_e6_rescue_authorized": false,
+        "admitted_component": "CANONICAL_DECISION_CAUSAL_ANCESTRY_CARRIER",
+        "admission_status": "ADMITTED_DEFAULT_OFF_GENERAL_PROVENANCE_COMPONENT_ONLY",
+        "component_contract": {
+          "reuse_existing_policy_causal_ancestry": true,
+          "capture_net_policy_mark_contribution": true,
+          "bind_event_identity_post_arbitration": true,
+          "canonical_event_id_owner": "ActionIntentBatch.intent_id",
+          "body_policy_ownership_required": true,
+          "final_action_must_match_sampled_body_action": true,
+          "controller_replacement_fail_closed": true,
+          "reads_consequence": false,
+          "writes_learned_delta": false,
+          "knows_target_or_argument_semantics": false,
+          "changes_action_or_world": false,
+          "default_off": true
+        },
+        "rejected_designs": {
+          "MOVE_EXISTING_POLICY_COMMIT_AFTER_ARBITRATION_AS_SOLE_DESIGN": "REJECTED_SEMANTIC_BREAK_AND_FALSE_BODY_LOGIT_ANCESTRY_RISK",
+          "RECOMPUTE_BODY_SCORE_FOR_REPLACED_FINAL_ACTION": "REJECTED_FALSE_CAUSAL_ANCESTRY",
+          "DIRECT_CONSEQUENCE_OR_E6_SCORE_CONSUMER": "REJECTED_NOT_IN_THIS_ADMISSION",
+          "PROCESS_SUPERVISION_AS_PRODUCTION_OWNER": "REJECTED_ASSESSOR_AUTHORITY",
+          "FIXTURE_SPECIAL_CASE_OR_SECOND_SOLVER": "REJECTED"
+        },
+        "implementation_requirements": [
+          "default-off config/schema",
+          "net node+edge policy mark snapshot without reimplementing Jacobian",
+          "post-arbitration exact ownership check",
+          "attach only ordinary canonical intent_id; never generate second event identity",
+          "immutable row/entity/subject/action/controller provenance",
+          "autonomy/controller replacement rejection",
+          "no learned/world mutation from carrier",
+          "checkpoint/clone ephemeral lifecycle explicit",
+          "focused disabled-exact/body-bind/replacement-reject/event-id/node+edge-mark tests",
+          "engineering version advancement and bounded FULL"
+        ]
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "C1 is admitted only as an independent default-off general provenance component for event-keyed post-arbitration canonical Action causal ancestry. It is explicitly not required to explain v0.297 E6 lifetime behavior, cannot rescue/reinterpret that Learning line, and has no consequence/value/write authority.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

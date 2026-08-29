@@ -265,8 +265,10 @@ def test_post_consumption_credit_owner_review_identifies_general_owner_split() -
     review_id = "SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW"
     source_doc = "docs/迭代/v0.298_post-consumption_canonical_decision_credit_owner_source-first审查.md"
     review = experiments[review_id]
-    assert manifest["active_experiment_id"] == review_id == experiments_doc["active_experiment_id"]
-    assert manifest["active_iteration_source"] == source_doc == review["source_doc"]
+    assert review["source_doc"] == source_doc
+    assert review["next_experiment_ids"] == [
+        "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION"
+    ]
     assert review["status"] == (
         "COMPLETE_SOURCE_REVIEW_CANONICAL_DECISION_CREDIT_OWNER_GAP_IDENTIFIED_ADMISSION_REQUIRED"
     )
@@ -311,13 +313,70 @@ def test_post_consumption_credit_owner_review_identifies_general_owner_split() -
         if item["issue_id"] == "ISSUE-SUBJECT-NN-E6-LEARNING-SUBSTRATE-IDENTIFIABILITY"
     )
     by_hyp = {item["id"]: item for item in issue["competing_explanations"]}
-    assert issue["status"] == "ACTIVE_CANONICAL_DECISION_CREDIT_OWNER_GAP_IDENTIFIED_ADMISSION_REQUIRED"
-    assert by_hyp["HYP-SUBNNE6LEARN-B-OWNER"]["status"] == (
-        "CANONICAL_DECISION_CREDIT_OWNER_SPLIT_IDENTIFIED_ADMISSION_REQUIRED"
+    # v0.298 is historical after v0.299 admission; preserve its evidence link
+    # rather than freezing the current issue status at the older review stage.
+    assert evid in by_hyp["HYP-SUBNNE6LEARN-B-OWNER"]["evidence_ids"]
+    assert evid in by_hyp["HYP-SUBNNE6LEARN-E-IDENTIFIABILITY"]["evidence_ids"]
+
+
+
+def test_canonical_decision_causal_ancestry_carrier_admission_is_general_and_not_e6_rescue() -> None:
+    manifest = _json("state/governance_manifest.json")
+    experiments_doc = _json("state/experiment_registry.json")
+    decisions_doc = _json("state/decision_ledger.json")
+    evidence_doc = _json("state/evidence_ledger.json")
+    hypotheses_doc = _json("state/hypothesis_ledger.json")
+    experiments = {item["id"]: item for item in experiments_doc["experiments"]}
+    decisions = {item["id"]: item for item in decisions_doc["decisions"]}
+    evidence = {item["id"]: item for item in evidence_doc["evidence"]}
+    exp_id = "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION"
+    source = "docs/迭代/v0.299_canonical_decision_causal_ancestry_carrier准入审查.md"
+    exp = experiments[exp_id]
+    assert manifest["active_experiment_id"] == exp_id == experiments_doc["active_experiment_id"]
+    assert manifest["active_iteration_source"] == source == exp["source_doc"]
+    assert exp["status"] == (
+        "COMPLETE_DESIGN_ADMISSION_DEFAULT_OFF_GENERAL_CARRIER_IMPLEMENTATION_AUTHORIZED_NOT_E6_RESCUE"
     )
-    assert by_hyp["HYP-SUBNNE6LEARN-E-IDENTIFIABILITY"]["status"] == (
-        "V0297_PANEL_IDENTIFIABLE_CREDIT_TARGET_OWNER_SPLIT_OPEN"
+    assert exp["new_mechanism"] is True
+    admission = exp["mechanism_admission"]
+    assert admission["unexplained_observation_evidence_ids"] == [
+        "EVID-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW"
+    ]
+    protocol = exp["protocol"]
+    assert protocol["simulation_runs_authorized"] == 0
+    assert protocol["shared_runtime_change"] is False
+    assert protocol["current_e6_existing_mechanisms_adequate_for_lifetime_mediation"] is True
+    assert protocol["current_e6_rescue_authorized"] is False
+    assert protocol["admitted_component"] == "CANONICAL_DECISION_CAUSAL_ANCESTRY_CARRIER"
+    assert protocol["admission_status"] == "ADMITTED_DEFAULT_OFF_GENERAL_PROVENANCE_COMPONENT_ONLY"
+    c = protocol["component_contract"]
+    assert c["reuse_existing_policy_causal_ancestry"] is True
+    assert c["capture_net_policy_mark_contribution"] is True
+    assert c["bind_event_identity_post_arbitration"] is True
+    assert c["canonical_event_id_owner"] == "ActionIntentBatch.intent_id"
+    assert c["body_policy_ownership_required"] is True
+    assert c["controller_replacement_fail_closed"] is True
+    assert c["reads_consequence"] is False
+    assert c["writes_learned_delta"] is False
+    assert c["knows_target_or_argument_semantics"] is False
+    assert c["changes_action_or_world"] is False
+    assert c["default_off"] is True
+    assert all(str(v).startswith("REJECTED") for v in protocol["rejected_designs"].values())
+
+    evid = "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION"
+    dec = "DEC-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION"
+    assert evidence[evid]["status"] == "COMPLETE_DESIGN_ADMISSION_DEFAULT_OFF_GENERAL_PROVENANCE_COMPONENT"
+    assert evidence[evid]["simulation_runs"] == 0
+    assert decisions[dec]["status"] == (
+        "GENERAL_CANONICAL_DECISION_ANCESTRY_CARRIER_ADMITTED_IMPLEMENTATION_AUTHORIZED_NOT_E6_RESCUE"
     )
+    assert dec in manifest["active_decision_ids"]
+    proposals = {item["id"]: item for item in hypotheses_doc["mechanism_proposals"]}
+    mech = proposals["MECH-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER"]
+    assert mech["status"] == "ADMITTED_DEFAULT_OFF_GENERAL_PROVENANCE_COMPONENT_ONLY"
+    assert mech["mechanism_kind"] == "causal-provenance-carrier"
+    assert mech["unexplained_observation_evidence_ids"]
+    assert "Current E6 emission-learning path remains unchanged" in mech["note"]
 
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:

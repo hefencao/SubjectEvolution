@@ -2833,6 +2833,18 @@
         "EVID-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW"
       ],
       "source_doc": "docs/迭代/v0.298_post-consumption_canonical_decision_credit_owner_source-first审查.md",
+      "next_experiment_ids": [
+        "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION"
+      ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION",
+      "status": "GENERAL_CANONICAL_DECISION_ANCESTRY_CARRIER_ADMITTED_IMPLEMENTATION_AUTHORIZED_NOT_E6_RESCUE",
+      "decision": "接受 v0.299 admission：当前 E6/v0.297 lifetime effect 已由 existing feedback-plasticity learned-delta path 足以解释，C1 不得作为 Learning rescue。另因 production 缺少 post-arbitration canonical intent/event-keyed Subject Graph Action causal ancestry provenance，准入 C1 default-off neutral carrier component。它只复用 existing policy causal marks、在 exact body ownership 下绑定 canonical intent_id；不读 consequence、不写 learned delta、不编码 target/argument/value、不改变 Action/world。下一独立 engineering 单元仅实现 component + invariants + FULL。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION"
+      ],
+      "source_doc": "docs/迭代/v0.299_canonical_decision_causal_ancestry_carrier准入审查.md",
       "next_experiment_ids": []
     }
   ]

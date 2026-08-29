@@ -3911,7 +3911,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-E6-LEARNING-SUBSTRATE-IDENTIFIABILITY",
-      "status": "ACTIVE_CANONICAL_DECISION_CREDIT_OWNER_GAP_IDENTIFIED_ADMISSION_REQUIRED",
+      "status": "ACTIVE_GENERAL_CANONICAL_DECISION_CARRIER_ADMITTED_NOT_E6_RESCUE_IMPLEMENTATION_PENDING",
       "question": "在 v0.297 已确认 pre-divergence exposure/lifecycle prerequisite 与 observed divergence 相容后，identity-bound delayed world evidence 是否被精确归到产生最终 canonical decision 的 neural causal ancestry，并通过唯一 lifetime writer 形成可复用学习？",
       "competing_explanations": [
         {
@@ -3931,15 +3931,16 @@
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PREREGISTRATION",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
-            "EVID-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW"
+            "EVID-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW",
+            "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNE6LEARN-B-OWNER",
           "class": "B_owner_missing",
-          "status": "CANONICAL_DECISION_CREDIT_OWNER_SPLIT_IDENTIFIED_ADMISSION_REQUIRED",
-          "statement": "v0.298 source review 确认 persistent write/read 与 lifecycle owner 存在，但 E6 delayed identity/sign、emission-local eligibility、pre-arbitration sampled-policy ancestry、post-arbitration canonical intent/world-event identity 分属不同 owner；production exact join 尚未闭合。",
+          "status": "CURRENT_E6_LIFETIME_OWNER_MEDIATION_SOURCE_CLOSED_GENERAL_FINAL_DECISION_CARRIER_SEPARATELY_ADMITTED",
+          "statement": "v0.299 确认 v0.297 E6 effect 在冻结配置下只能经 existing feedback-plasticity learned delta 传播，因此当前 E6 lifetime owner 不需要 C1 rescue。独立 general final-Action event-keyed causal ancestry seam 另行准入 C1 default-off provenance component。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER",
@@ -3952,7 +3953,8 @@
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PREREGISTRATION",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
-            "EVID-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW"
+            "EVID-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW",
+            "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION"
           ],
           "next_experiment_ids": []
         },
@@ -3972,7 +3974,8 @@
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PREREGISTRATION",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
-            "EVID-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW"
+            "EVID-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW",
+            "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION"
           ],
           "next_experiment_ids": []
         },
@@ -3992,15 +3995,16 @@
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PREREGISTRATION",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
-            "EVID-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW"
+            "EVID-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW",
+            "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNE6LEARN-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "V0297_PANEL_IDENTIFIABLE_CREDIT_TARGET_OWNER_SPLIT_OPEN",
-          "statement": "v0.297 raw/manifest/panel 已完整可识别；当前 E 类开放项缩小为 learned write 到底归属于哪个 post-arbitration canonical decision event 的 causal ancestry，而不是 raw completeness。",
+          "status": "CURRENT_PANEL_IDENTIFIABLE_GENERAL_FINAL_DECISION_PROVENANCE_COMPONENT_ADMITTED",
+          "statement": "v0.297 panel identity 已闭合；v0.299 只为 future general final-decision event attribution 准入 neutral C1 carrier，不改变旧 panel 解释。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER",
@@ -4013,12 +4017,13 @@
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PREREGISTRATION",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
-            "EVID-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW"
+            "EVID-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW",
+            "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION"
           ],
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.298 零 simulation source review：已有 lifetime writer/read/context/world consequence substrate 全部 source/历史 evidence 闭合；主缺口收敛为 canonical decision credit owner split。下一步只允许通用 post-arbitration event-keyed decision-credit admission review，不直接 implementation，不得为 panel 造窄能力。Learning undecided、Selection/catalytic HOLD。"
+      "note": "v0.299 admission 区分两件事：当前 E6 lifetime behavior effect 已由 existing learned-delta mediation 足够解释；general post-arbitration canonical Action event ancestry 仍缺 production carrier。C1 仅作为 default-off provenance component 准入，绝非 Learning rescue。Learning formal claim仍不变。"
     }
   ],
   "mechanism_proposals": [
@@ -5016,6 +5021,18 @@
       ],
       "question": "Can per-row owner-subset consumption close the natural staged->consumed gap while preserving one-shot timing, per-row identity, support-masked plasticity and all staging guarantees?",
       "note": "Implemented in epoch 0.259.0 per the frozen C1 contract; whether natural staged->consumed closure occurs is decided by the follow-up instrumented rerun panel. No capability, Exposure-gate or catalytic claim authorized here."
+    },
+    {
+      "id": "MECH-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER",
+      "status": "ADMITTED_DEFAULT_OFF_GENERAL_PROVENANCE_COMPONENT_ONLY",
+      "mechanism_kind": "causal-provenance-carrier",
+      "statement": "Capture the net contribution of the existing sampled-policy causal ancestry for a body-owned Action, then after control arbitration bind that immutable node/edge mark snapshot to the single canonical ActionIntent intent_id only when final Action ownership remains exact; expose provenance only, with no consequence interpretation, learned write, target semantics or Action routing.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW"
+      ],
+      "existing_mechanisms_inadequate_reason": "Existing sampled-policy eligibility is cumulative and committed before control arbitration; canonical world-event intent_id is post-arbitration. No production owner exposes exact event-keyed final-Action Subject Graph causal ancestry, while training process supervision is not eligible as ordinary production authority.",
+      "next_experiment_id": null,
+      "note": "Admitted as an independent general component, not as E6/Learning rescue. Current E6 emission-learning path remains unchanged. Any delayed evidence consumer requires a later separate admission."
     }
   ],
   "mechanism_admission_rule": {

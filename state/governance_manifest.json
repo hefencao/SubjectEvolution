@@ -47,6 +47,7 @@
     "docs/迭代/v0.296_Learning_substrate_temporal_prefix_fresh诊断预注册.md",
     "docs/迭代/v0.297_Learning_substrate_temporal_prefix诊断结果与下游机制边界.md",
     "docs/迭代/v0.298_post-consumption_canonical_decision_credit_owner_source-first审查.md",
+    "docs/迭代/v0.299_canonical_decision_causal_ancestry_carrier准入审查.md",
     "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md"
   ],
   "required_machine_state": [
@@ -56,16 +57,16 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW",
+  "active_research_line": "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION",
   "active_task": {
-    "id": "SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW",
+    "id": "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION",
     "type": "EXPERIMENT",
-    "status": "COMPLETE_SOURCE_REVIEW_CANONICAL_DECISION_CREDIT_OWNER_GAP_IDENTIFIED_ADMISSION_REQUIRED",
-    "purpose": "v0.298 source review 已定位通用 canonical decision credit owner split；下一步只做 post-arbitration event-keyed causal-credit mechanism admission/design review，不直接实现，不为实验造窄能力。"
+    "status": "COMPLETE_DESIGN_ADMISSION_DEFAULT_OFF_GENERAL_CARRIER_IMPLEMENTATION_AUTHORIZED_NOT_E6_RESCUE",
+    "purpose": "C1 已准入为独立 default-off canonical decision causal-ancestry provenance component；当前 E6 不需要也不得用它 rescue。下一单元只做 shared-runtime component implementation + version/FULL，不跑 scientific panel。"
   },
-  "active_experiment_id": "SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.298_post-consumption_canonical_decision_credit_owner_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.299_canonical_decision_causal_ancestry_carrier准入审查.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -254,7 +255,8 @@
     "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW",
     "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PREREGISTRATION",
     "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
-    "DEC-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW"
+    "DEC-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW",
+    "DEC-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
