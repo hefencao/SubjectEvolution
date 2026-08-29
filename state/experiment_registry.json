@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -9018,6 +9018,73 @@
         97816
       ],
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW",
+      "type": "CONTRACT_REVIEW",
+      "status": "COMPLETE_SOURCE_REVIEW_EXACT_FIRST_WRITE_BRANCH_PREREGISTRATION_ALLOWED",
+      "evidence_class": "CONTRACT_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Source-first review of whether first-write-owner plus first global Action/world divergence is an identifiable Learning-to-fitness mediation owner in a multi-subject shared world, and whether an exact first-write full-world branch gives a stronger causal boundary without new runtime capability.",
+      "parent_experiment_id": "SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION",
+      "source_doc": "docs/迭代/v0.317_first_divergence_owner_identifiability_source-first审查.md",
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "shared_runtime_change": false,
+        "historical_978xx_raw_reassessment": false,
+        "v0316_result_boundary": "INVALID_FAIL_CLOSED_PRESERVED_NO_REINTERPRETATION",
+        "source_findings": {
+          "first_write_owner_set_semantics": "ONLY_OWNERS_CHANGED_ON_EARLIEST_WRITE_RECORD",
+          "later_written_owners_in_old_M2_set": false,
+          "old_M2_global_signature_includes_resolution": true,
+          "feedback_plasticity_write_after_same_tick_action_potentials": true,
+          "simulation_clone_exact_semantic_branch_available": true,
+          "current_v0315_observer_complete_owner_local_causal_preimage": false
+        },
+        "candidate_verdicts": {
+          "C1_T0_GLOBAL_WRITE_CUT_GLOBAL_FIRST": "HISTORICAL_VALID_BUT_NOT_NEXT_OWNER_MEDIATION_DESIGN",
+          "C2_OWNER_LOCAL_FIRST_ON_ALREADY_DIVERGED_TRAJECTORIES": "REJECT_SHARED_WORLD_INTERFERENCE",
+          "C3_COMPLETE_LOCAL_CAUSAL_PREFIX_FINGERPRINT": "DIAGNOSTIC_ONLY_NOT_PRIMARY",
+          "C4_EXACT_FIRST_WRITE_FULL_WORLD_BRANCH": "ADMITTED_NEXT_DESIGN_FAMILY"
+        },
+        "admitted_future_design": "EXACT_FIRST_WRITE_FULL_WORLD_BRANCH_LEARNING_TO_FITNESS_MEDIATION",
+        "branch_boundary": {
+          "anchor": "END_OF_FIRST_FEEDBACK_PLASTICITY_WRITE_TICK",
+          "why_pre_outcome": "FEEDBACK_WRITE_OCCURS_AFTER_CURRENT_ACTION_POTENTIALS_AND_CURRENT_TICK_ACTION_CANNOT_BE_CAUSED_BY_WRITE",
+          "clone_owner": "TRUSTED_SIMULATION_CLONE",
+          "treatment_owner_set": "ALL_STABLE_OWNERS_WRITTEN_ON_FIRST_WRITE_RECORD",
+          "neutral_intervention": "RESTORE_ONLY_NODE_AND_EDGE_LEARNED_DELTAS_FOR_TREATMENT_OWNER_SET_TO_PRE_WRITE_ZERO",
+          "other_state_changed": false,
+          "future_learning_enabled_both_branches": true
+        },
+        "future_branch_contract": {
+          "B0": "exact branch boundary and all-state equality except treatment learned arrays",
+          "B1": "neutral branch restores only treated first-write learned arrays; all other state exact; future Learning enabled",
+          "B2": "first post-branch GLOBAL CANONICAL INTENT divergence; no resolution-only manifestation; divergence owner must be treated",
+          "B3": "same B2 owner later differs in ordinary reproduction-relevant body/policy state; indirect HARVEST/MOVE routes allowed",
+          "B4": "same B2 owner differs in exact accepted reproduction via last_birth_allocation; cross-owner stitching forbidden",
+          "B5": "fresh independent cohort recurrence; no historical effect/rate threshold"
+        },
+        "first_manifestation_excludes_resolution_only": true,
+        "different_owner_stitching_forbidden": true,
+        "designer_reward_or_fitness_selector": false,
+        "new_neural_capability_authorized": false,
+        "future_numeric_contract_status": "UNFROZEN_FRESH_PREREGISTRATION_NO_V0316_RATE_OR_IDENTITY_FITTING",
+        "selection_gate_status": "HOLD_EXACT_BRANCH_LEARNING_TO_FITNESS_MEDIATION_UNQUALIFIED",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "PREREGISTER_FRESH_EXACT_FIRST_WRITE_BRANCH_LEARNING_TO_FITNESS_MEDIATION"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW"
+      ],
+      "result_summary": "Source review preserves v0.316 invalidity but rejects owner-local reinterpretation on already-diverged worlds. Because feedback writes happen after current action potentials and Simulation.clone provides exact semantic branching, the next identifiable design is an exact branch at the end of first-write tick with only first-write owners learned deltas neutralized in one branch; first causal manifestation must be a treated-owner canonical intent divergence, not resolution-only."
     }
   ]
 }

@@ -64,14 +64,14 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION",
+    "id": "SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW",
     "type": "EXPERIMENT",
-    "status": "COMPLETE_INVALID_FAIL_CLOSED_FIRST_DIVERGENCE_OWNER_MISMATCH_SOURCE_REVIEW_REQUIRED",
-    "purpose": "Record the exact v0.315 stable-owner M0-M4 panel as INVALID_FAIL_CLOSED because six preregistered first-divergence owner mismatches prevent qualification despite five complete witnesses; preserve Selection/catalytic HOLD and require zero-simulation identifiability review."
+    "status": "COMPLETE_SOURCE_REVIEW_EXACT_FIRST_WRITE_BRANCH_PREREGISTRATION_ALLOWED",
+    "purpose": "Zero-simulation source review preserves v0.316 invalidity, rejects owner-local reinterpretation on already-diverged worlds, and admits a fresh exact first-write full-world branch design using trusted Simulation.clone and value-neutral learned-delta neutralization."
   },
-  "active_experiment_id": "SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.316_Learning_to_fitness_stable_owner资格结果.md",
+  "active_iteration_source": "docs/迭代/v0.317_first_divergence_owner_identifiability_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -278,7 +278,8 @@
     "DEC-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL",
     "DEC-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
     "DEC-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION",
-    "DEC-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL"
+    "DEC-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL",
+    "DEC-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

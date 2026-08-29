@@ -3044,6 +3044,17 @@
       ],
       "source_doc": "docs/迭代/v0.316_Learning_to_fitness_stable_owner资格结果.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW",
+      "status": "SOURCE_REVIEW_COMPLETE_EXACT_FIRST_WRITE_BRANCH_PREREGISTRATION_AUTHORIZED",
+      "decision": "Preserve v0.315/v0.316 global-first invalid result unchanged. Do not reinterpret 978xx using owner-local-first because shared-world interference can cause later target-owner divergence. For a fresh target, branch the exact intact Simulation at the end of the first-write tick, neutralize only first-write owners learned deltas in one clone, keep all other semantic state and future Learning enabled, and require the first post-branch global canonical-intent divergence to be carried by a treated owner; resolution/body/birth differences are downstream only. No shared-runtime or new neural capability is authorized.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW",
+        "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL"
+      ],
+      "source_doc": "docs/迭代/v0.317_first_divergence_owner_identifiability_source-first审查.md",
+      "next_experiment_ids": []
     }
   ]
 }

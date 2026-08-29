@@ -4124,14 +4124,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_OWNER_MEDIATION_PANEL_INVALID_FIRST_DIVERGENCE_OWNER_MISMATCH_SOURCE_REVIEW_REQUIRED",
+      "status": "ACTIVE_EXACT_FIRST_WRITE_BRANCH_IDENTIFIABILITY_REVIEW_COMPLETE_FRESH_PREREGISTRATION_ALLOWED",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "OWNER_MEDIATION_ALL_16_EVALUABLE_NO_EXPOSURE_CENSOR",
-          "statement": "All 16 fresh pairs contain a first write and strict-later written-owner reentry, so this panel is not limited by no-write/no-reentry opportunity censoring.",
+          "status": "FIRST_WRITE_IS_OUTCOME_INDEPENDENT_BRANCH_OPPORTUNITY_NO_HISTORICAL_RATE_THRESHOLD",
+          "statement": "Future exact branch uses the first naturally occurring feedback-plasticity write as a pre-outcome treatment opportunity; no-write can be opportunity-censored in the mediation study without using historical rates.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
@@ -4146,15 +4146,16 @@
             "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
             "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION",
-            "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL"
+            "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL",
+            "EVID-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_OWNERS_FORM_COMPLETE_M0_M4_WITNESSES_IN_5_PAIRS_NO_NEW_RUNTIME_OWNER",
-          "statement": "Five fresh pairs close the same-stable-owner M0-M4 chain using existing Learning/policy/resource/reproduction owners; no new runtime owner is justified by this result.",
+          "status": "EXISTING_SIMULATION_CLONE_AND_LEARNED_STATE_OWNERS_ADEQUATE_NO_NEW_RUNTIME_OWNER",
+          "statement": "Trusted Simulation.clone plus existing learned-delta storage are sufficient to create an exact post-first-write counterfactual branch; no new runtime owner or neural route is required.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4167,15 +4168,16 @@
             "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
             "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION",
-            "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL"
+            "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL",
+            "EVID-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "NO_DESIGNER_FITNESS_REWARD_OWNER_MEDIATION_PANEL_NONFEEDBACK",
-          "statement": "Panel remains observer-only with ordinary body/policy/birth state; no designer value, reward or fitness selector entered Subject/world.",
+          "status": "EXACT_BRANCH_INTERVENTION_VALUE_NEUTRAL_NO_DESIGNER_FITNESS",
+          "statement": "The admitted branch intervention only restores learned arrays to their pre-write value; it reads no future reward, correct action, fitness or lineage success and never feeds branch diagnosis into Subject/world.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4188,15 +4190,16 @@
             "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
             "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION",
-            "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL"
+            "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL",
+            "EVID-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_HOLD_OWNER_MEDIATION_PANEL_INVALID_DESPITE_5_WITNESSES",
-          "statement": "Selection remains HOLD because 6/16 preregistered fail-closed invalid pairs prevent cohort-level owner-mediation qualification despite five complete witnesses.",
+          "status": "SELECTION_HOLD_EXACT_BRANCH_LEARNING_TO_FITNESS_MEDIATION_NOT_YET_QUALIFIED",
+          "statement": "Selection remains HOLD until a fresh exact-branch mediation panel demonstrates recurrent treated-owner intent→reproduction consequence and is later integrated with heredity/fitness evidence under its own frozen contract.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4212,15 +4215,16 @@
             "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
             "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION",
-            "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL"
+            "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL",
+            "EVID-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "GLOBAL_FIRST_DIVERGENCE_OWNER_RULE_INVALIDATES_6_OF_16_SOURCE_REVIEW_REQUIRED",
-          "statement": "Frozen M2 uses the first post-write global ordinary divergence; six pairs diverge first on an owner outside the written/reentered M1 set, forcing fail-closed invalidity. Source-first review is required before any revised owner-local/interference rule.",
+          "status": "EXACT_FIRST_WRITE_BRANCH_ADMITTED_OWNER_LOCAL_REINTERPRETATION_REJECTED",
+          "statement": "Old owner-local reinterpretation is confounded after unrelated shared-world divergence. Exact branching immediately after first write restores a common causal origin; first manifestation is canonical-intent divergence by a treated owner, while resolution-only differences are downstream, not M2.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4233,7 +4237,8 @@
             "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
             "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION",
-            "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL"
+            "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL",
+            "EVID-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW"
           ],
           "next_experiment_ids": []
         }

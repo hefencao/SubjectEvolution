@@ -4965,6 +4965,22 @@
         "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION",
         "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW",
+      "experiment_id": "SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW",
+      "class": "CONTRACT_REVIEW",
+      "status": "COMPLETE_SOURCE_REVIEW",
+      "summary": "Source review shows v0.315 first-write owner set contains only earliest-record writers and M2 conflates intent with resolution. Owner-local reinterpretation on already-diverged shared worlds is not causal. Feedback writes occur after current action potentials, and trusted Simulation.clone gives an exact post-first-write branch boundary; exact learned-delta neutralization branch is admitted for fresh preregistration.",
+      "artifacts": [
+        "docs/迭代/v0.317_first_divergence_owner_identifiability_source-first审查.md"
+      ],
+      "result": "C4 exact first-write full-world branch admitted; C2 owner-local reinterpretation rejected; C3 local causal-prefix fingerprint diagnostic only.",
+      "claim_boundary": "Zero-simulation contract review only. v0.316 remains INVALID_FAIL_CLOSED; 978xx are not reassessed; no new neural/reward/fitness mechanism and no Selection/catalytic qualification.",
+      "simulation_runs": 0,
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL"
+      ]
     }
   ]
 }
