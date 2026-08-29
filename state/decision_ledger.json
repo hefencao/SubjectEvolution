@@ -2883,6 +2883,17 @@
       ],
       "source_doc": "docs/迭代/v0.302_Learning资格source-first重设计审查.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PREREGISTRATION",
+      "status": "PREREGISTRATION_COMPLETE_FROZEN_FRESH_EXECUTION_SEPARATE_UNIT",
+      "decision": "冻结 v0.303 general ordinary lifetime Learning qualification target dd1299d3ddc3880b28d9bea0ae64603807431b736f36cbea7760644d766d5723。仅下一独立 governed execution unit 可运行 95601..95616；执行必须保持两 cohort、128 ticks、64/48 lifecycle preflight、write-cut-only intervention、process isolation 与独立 raw-only assessor。v0.287 E6 4/16<8/16 FAIL 不变，历史 rate 不参与本 gate。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PREREGISTRATION",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW"
+      ],
+      "source_doc": "docs/迭代/v0.303_general_lifetime_Learning资格预注册.md",
+      "next_experiment_ids": []
     }
   ]
 }

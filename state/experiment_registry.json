@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -7434,6 +7434,177 @@
       "result_summary": "A new fresh qualification is scientifically allowed only as a distinct general ordinary-lifetime-learning estimand, not as a v0.287 retry. It must strengthen causal timing and stable-owner ordinary Action manifestation while separating no-write/no-reentry opportunity from Learning. No historical rate may set the new gate; no new neural mechanism/consumer is authorized.",
       "development_seeds": [],
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION",
+      "status": "PREREGISTERED_FRESH_TWO_COHORT_GENERAL_LIFETIME_LEARNING_QUALIFICATION_NO_EXECUTION",
+      "evidence_class": "DEVELOPMENT_PROBE",
+      "source_doc": "docs/迭代/v0.303_general_lifetime_Learning资格预注册.md",
+      "purpose": "Preregister a scientifically distinct general ordinary lifetime Learning qualification using only existing feedback-plasticity. Test strict first-write -> stable-owner persistent learned-state read -> first same-owner ordinary canonical Action divergence across two predeclared fresh cohorts, while preserving v0.287 E6 gate FAIL unchanged.",
+      "stop_conditions": [
+        "This preregistration unit runs zero simulations; 95601..95616 may execute only in a later governed unit after target verification.",
+        "Do not rerun or reassess 940xx/953xx/954xx/955xx and do not reinterpret v0.287 4/16<8/16 as anything but historical FAIL.",
+        "Do not derive threshold, cohort success rate, horizon or rescue seed count from historical outcome rates or divergence ticks.",
+        "Do not modify shared runtime or add E6 lifecycle, delayed consumer, PRED-PC0 direct supervision, reward/value/Q/critic/planner or correct-Action authority.",
+        "Any target/source/config/seed/cohort/initial-graph mismatch or partial seed directory fails closed; no resume, seed rescue or horizon extension."
+      ],
+      "support_conditions": [
+        "Q1 requires same initial graph/world, lifecycle-safe full coverage, zero write-cut updates/L1 and observer nonfeedback.",
+        "Q2 anchors opportunity at first intact write and censors no-write/no-owner-reentry rather than treating them as negative Learning.",
+        "Q3 requires ordinary canonical intent and world-resolution structural signatures to match through the first-write record.",
+        "Q4 requires a written stable owner to carry an intact-vs-cut learned-state difference into a strict-later pre-step ordinary read/re-entry.",
+        "Q5 requires the first post-write ordinary Action divergence to be a Q4 written owner; candidate-only/parameter-only or earlier unwritten-owner divergence cannot qualify.",
+        "Each predeclared fresh cohort must contain at least one evaluable and at least one identified pair; identified/evaluable rates are descriptive only."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNGENLEARN-A-EXPOSURE",
+        "HYP-SUBNNGENLEARN-B-OWNER",
+        "HYP-SUBNNGENLEARN-C-VALUE",
+        "HYP-SUBNNGENLEARN-D-SELECTION",
+        "HYP-SUBNNGENLEARN-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "protocol": {
+        "mode": "fresh-general-lifetime-learning-qualification-preregistration",
+        "parent_experiment_id": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
+        "runtime_baseline_version": "0.262.0",
+        "target_path": "studies/d1z_subject_vm_general_lifetime_learning_qualification_v1/target.json",
+        "target_identity": "dd1299d3ddc3880b28d9bea0ae64603807431b736f36cbea7760644d766d5723",
+        "simulation_runs_authorized_in_preregistration": 0,
+        "shared_runtime_change": false,
+        "historical_e6_gate_status": "FAIL_L1_4_OF_16_BELOW_FROZEN_8_OF_16_UNCHANGED",
+        "estimand": "GENERAL_ORDINARY_LIFETIME_LEARNING_CAPABILITY",
+        "conditions": [
+          "intact",
+          "feedback_plasticity_write_cut"
+        ],
+        "ticks_per_arm": 128,
+        "fresh_seeds": [
+          95601,
+          95602,
+          95603,
+          95604,
+          95605,
+          95606,
+          95607,
+          95608,
+          95609,
+          95610,
+          95611,
+          95612,
+          95613,
+          95614,
+          95615,
+          95616
+        ],
+        "cohorts": {
+          "A": [
+            95601,
+            95602,
+            95603,
+            95604,
+            95605,
+            95606,
+            95607,
+            95608
+          ],
+          "B": [
+            95609,
+            95610,
+            95611,
+            95612,
+            95613,
+            95614,
+            95615,
+            95616
+          ]
+        },
+        "cohort_size_rationale": "16 pair tasks fit one explicit max-workers=16 execution wave; two equal 8-pair cohorts are frozen before execution for recurrence, independent of historical outcome rates",
+        "thought_event_capacity_per_subject": 64,
+        "thought_event_retention_ticks": 48,
+        "pair_contract": {
+          "Q1": "identity/intervention integrity and cut zero-write",
+          "Q2": "outcome-independent first-write opportunity; no-write/no-owner-reentry censored",
+          "Q3": "ordinary intent/world-resolution signatures equal through w",
+          "Q4": "written stable owner pre-step learned-state difference on strict later ordinary read/re-entry",
+          "Q5": "first post-write ordinary Action divergence belongs to Q4 written owner",
+          "identified_label": "GENERAL_LIFETIME_LEARNING_IDENTIFIED"
+        },
+        "panel_repeatability": {
+          "rule": "PREDECLARED_DISJOINT_FRESH_COHORT_RECURRENCE",
+          "each_cohort_requires_evaluable_pair": true,
+          "each_cohort_requires_identified_pair": true,
+          "identified_over_evaluable_rate": "DESCRIPTIVE_ONLY",
+          "historical_rate_threshold_applied": false
+        },
+        "fresh_seed_audit": {
+          "collisions": [],
+          "all_candidate_seeds_unused": true,
+          "sources_scanned": 221,
+          "seed_fields_scanned": 2125
+        },
+        "execution_contract": {
+          "pair_process_isolation": true,
+          "max_workers_allowed": [
+            0,
+            16
+          ],
+          "max_workers_0": "auto=min(16,cpu_count,pair_count)",
+          "max_workers_16": "explicit cap=min(16,pair_count)",
+          "worker_count_scientific_identity": false,
+          "runner_assesses_science": false,
+          "independent_raw_only_assessment": true,
+          "result_subdir": "subject_vm_general_lifetime_learning_qualification_v1",
+          "result_root_policy": "project-external-single-use"
+        },
+        "e6_lifecycle_required": false,
+        "v0300_carrier_consumer_required": false,
+        "pred_pc0_direct_supervision_required": false,
+        "next_p0": "EXECUTE_FROZEN_GENERAL_LIFETIME_LEARNING_QUALIFICATION"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PREREGISTRATION"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "Preregistration only: target dd1299d3ddc3880b28d9bea0ae64603807431b736f36cbea7760644d766d5723 freezes unused seeds 95601..95616 into two disjoint cohorts with Q1-Q5 strict stable-owner causal Learning assessment. No simulation was run. v0.287 E6 4/16<8/16 remains historical FAIL; Selection/catalytic remain HOLD.",
+      "development_seeds": [
+        95601,
+        95602,
+        95603,
+        95604,
+        95605,
+        95606,
+        95607,
+        95608,
+        95609,
+        95610,
+        95611,
+        95612,
+        95613,
+        95614,
+        95615,
+        95616
+      ],
+      "next_experiment_ids": [],
+      "fresh_seeds": [
+        95601,
+        95602,
+        95603,
+        95604,
+        95605,
+        95606,
+        95607,
+        95608,
+        95609,
+        95610,
+        95611,
+        95612,
+        95613,
+        95614,
+        95615,
+        95616
+      ]
     }
   ]
 }

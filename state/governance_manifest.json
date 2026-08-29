@@ -62,14 +62,14 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
+    "id": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION",
     "type": "EXPERIMENT",
-    "status": "COMPLETE_SOURCE_REVIEW_DISTINCT_FRESH_GENERAL_LEARNING_QUALIFICATION_PREREGISTRATION_ALLOWED",
-    "purpose": "v0.302 preserves the failed v0.287 E6 gate and authorizes only a distinct future fresh general ordinary-lifetime-learning preregistration using existing neural mechanisms. Next P0 freezes study-local strict write→persistent stable-owner read→later canonical Action qualification, opportunity censoring and disjoint fresh cohort recurrence; no simulation in this unit."
+    "status": "PREREGISTERED_FRESH_TWO_COHORT_GENERAL_LIFETIME_LEARNING_QUALIFICATION_NO_EXECUTION",
+    "purpose": "v0.303 freezes exact target dd1299d3ddc3880b28d9bea0ae64603807431b736f36cbea7760644d766d5723 with fresh 95601..95616, two disjoint cohorts and strict Q1-Q5 stable-owner Learning causality. This unit runs zero simulations. Next P0 is exact frozen execution using process-isolated --max-workers 0 or 16 and independent raw-only assessment; no target or gate changes are allowed."
   },
-  "active_experiment_id": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.302_Learning资格source-first重设计审查.md",
+  "active_iteration_source": "docs/迭代/v0.303_general_lifetime_Learning资格预注册.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -262,7 +262,8 @@
     "DEC-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION",
     "DEC-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION",
     "DEC-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW",
-    "DEC-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW"
+    "DEC-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
+    "DEC-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PREREGISTRATION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

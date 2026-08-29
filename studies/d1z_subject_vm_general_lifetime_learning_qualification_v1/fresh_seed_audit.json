@@ -1,0 +1,49 @@
+{
+  "schema": "se-subject-vm-general-lifetime-learning-fresh-seed-audit-v1",
+  "candidate_seeds": [
+    95601,
+    95602,
+    95603,
+    95604,
+    95605,
+    95606,
+    95607,
+    95608,
+    95609,
+    95610,
+    95611,
+    95612,
+    95613,
+    95614,
+    95615,
+    95616
+  ],
+  "cohorts": {
+    "A": [
+      95601,
+      95602,
+      95603,
+      95604,
+      95605,
+      95606,
+      95607,
+      95608
+    ],
+    "B": [
+      95609,
+      95610,
+      95611,
+      95612,
+      95613,
+      95614,
+      95615,
+      95616
+    ]
+  },
+  "scan_scope": "state/*.json plus all pre-existing studies/**/target.json and studies/**/study.json; only fields whose key contains seed are inspected",
+  "sources_scanned": 221,
+  "seed_fields_scanned": 2125,
+  "collisions": [],
+  "all_candidate_seeds_unused": true,
+  "note": "Audit generated before v0.303 target/study registration. Numeric constants outside seed-labelled JSON fields are intentionally not treated as seed ownership."
+}

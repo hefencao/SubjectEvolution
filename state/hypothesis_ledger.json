@@ -4031,13 +4031,13 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION",
-      "status": "ACTIVE_DISTINCT_FRESH_GENERAL_LEARNING_QUALIFICATION_PREREGISTRATION_ALLOWED",
+      "status": "ACTIVE_FRESH_GENERAL_LIFETIME_LEARNING_QUALIFICATION_PREREGISTERED_EXECUTION_PENDING",
       "question": "现有 ordinary feedback-plasticity 是否能在自然机会出现时形成严格 write-before-persistent-read-before-same-owner canonical Action change，并在预注册 disjoint fresh cohorts 中重复，而不把 exposure prevalence 或 designer reward混入 Learning？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNGENLEARN-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "OPPORTUNITY_SEPARATED_BY_OUTCOME_INDEPENDENT_CENSOR",
+          "status": "FROZEN_OUTCOME_INDEPENDENT_OPPORTUNITY_CENSOR_EXECUTION_PENDING",
           "statement": "No-write or no-owner-reentry sources must be censored as opportunity-limited, not counted as negative Learning; Exposure remains a separate qualified gate.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
@@ -4045,14 +4045,17 @@
             "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT-REPLICATION",
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
-            "EVID-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW"
+            "EVID-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW",
+            "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PREREGISTRATION"
           ],
-          "next_experiment_ids": []
+          "next_experiment_ids": [
+            "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION"
+          ]
         },
         {
           "id": "HYP-SUBNNGENLEARN-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_WRITER_READ_OWNER_SUPPORTED_STRICT_PERSISTENCE_QUALIFICATION_PENDING",
+          "status": "FROZEN_STABLE_OWNER_PERSISTENCE_READ_QUALIFICATION_EXECUTION_PENDING",
           "statement": "Existing feedback-plasticity writes learned node/edge deltas and ordinary activation reads them; future qualification must prove stable-owner persistence from write to later Action rather than add a new owner.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
@@ -4060,14 +4063,17 @@
             "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT-REPLICATION",
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
-            "EVID-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW"
+            "EVID-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW",
+            "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PREREGISTRATION"
           ],
-          "next_experiment_ids": []
+          "next_experiment_ids": [
+            "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION"
+          ]
         },
         {
           "id": "HYP-SUBNNGENLEARN-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "VALUE_NEUTRAL_EXISTING_GRAPH_MODULATION_REQUIRED_NO_REWARD_OWNER",
+          "status": "VALUE_NEUTRAL_EXISTING_GRAPH_MODULATION_TARGET_FROZEN",
           "statement": "General Learning qualification uses ordinary graph-owned modulation and must not add designer reward/value/correct-Action authority.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
@@ -4075,9 +4081,12 @@
             "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT-REPLICATION",
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
-            "EVID-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW"
+            "EVID-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW",
+            "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PREREGISTRATION"
           ],
-          "next_experiment_ids": []
+          "next_experiment_ids": [
+            "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION"
+          ]
         },
         {
           "id": "HYP-SUBNNGENLEARN-D-SELECTION",
@@ -4090,14 +4099,17 @@
             "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT-REPLICATION",
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
-            "EVID-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW"
+            "EVID-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW",
+            "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PREREGISTRATION"
           ],
-          "next_experiment_ids": []
+          "next_experiment_ids": [
+            "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION"
+          ]
         },
         {
           "id": "HYP-SUBNNGENLEARN-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "STRICT_WRITE_BEFORE_STABLE_OWNER_ACTION_IDENTIFIABILITY_REQUIRED",
+          "status": "STRICT_Q1_Q5_STABLE_OWNER_ACTION_TARGET_FROZEN_EXECUTION_PENDING",
           "statement": "v0.269/v0.275 causal trajectory signal lacks strict first-write-before-same-owner ordinary Action manifestation; future fresh qualification must close this with stable-owner and record-order sidecars.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
@@ -4105,12 +4117,15 @@
             "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT-REPLICATION",
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
-            "EVID-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW"
+            "EVID-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW",
+            "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PREREGISTRATION"
           ],
-          "next_experiment_ids": []
+          "next_experiment_ids": [
+            "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION"
+          ]
         }
       ],
-      "note": "v0.302 opens only a distinct fresh general Learning qualification preregistration. v0.287 E6 8/16 gate remains historical FAIL. Future panel must use existing mechanisms, strict owner/time causality and cohort recurrence; Selection/catalytic remain HOLD."
+      "note": "v0.303 target dd1299d3ddc3880b28d9bea0ae64603807431b736f36cbea7760644d766d5723 preregisters unused 95601..95616 as two disjoint fresh cohorts. Q1-Q5 and process-isolated max-workers 0/16 execution are frozen; simulation=0 in preregistration. Next legal action is execute exact target in a separate governed unit. v0.287 E6 gate remains historical FAIL; Selection/catalytic HOLD."
     }
   ],
   "mechanism_proposals": [

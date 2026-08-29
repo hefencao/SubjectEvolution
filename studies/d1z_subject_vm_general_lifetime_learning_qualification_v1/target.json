@@ -1,0 +1,190 @@
+{
+  "schema": "se-subject-vm-general-lifetime-learning-qualification-target-v1",
+  "study_id": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION",
+  "evidence_class": "QUALIFICATION",
+  "parent_experiment_id": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
+  "question": "Can existing ordinary feedback-plasticity produce a strict first-write -> stable-owner persistent learned-state read -> same-owner ordinary canonical Action change, recurrent across two predeclared fresh cohorts?",
+  "historical_boundary": {
+    "v0287_e6_gate": "FAIL_L1_4_OF_16_BELOW_FROZEN_8_OF_16_UNCHANGED",
+    "not_an_e6_retry": true,
+    "historical_rates_do_not_set_threshold": true,
+    "no_old_seed_rerun_or_reassessment": true
+  },
+  "panel": {
+    "cohorts": {
+      "A": [
+        95601,
+        95602,
+        95603,
+        95604,
+        95605,
+        95606,
+        95607,
+        95608
+      ],
+      "B": [
+        95609,
+        95610,
+        95611,
+        95612,
+        95613,
+        95614,
+        95615,
+        95616
+      ]
+    },
+    "seeds": [
+      95601,
+      95602,
+      95603,
+      95604,
+      95605,
+      95606,
+      95607,
+      95608,
+      95609,
+      95610,
+      95611,
+      95612,
+      95613,
+      95614,
+      95615,
+      95616
+    ],
+    "ticks_per_arm": 128,
+    "conditions": [
+      "intact",
+      "feedback_plasticity_write_cut"
+    ],
+    "cohort_size_rationale": "16 pair tasks fit one explicit max-workers=16 execution wave; two equal 8-pair cohorts are frozen before execution for recurrence and are not derived from historical outcome rates",
+    "identified_rate_use": "DESCRIPTIVE_ONLY"
+  },
+  "lifecycle_preflight": {
+    "thought_event_capacity_per_subject": 64,
+    "thought_event_retention_ticks": 48,
+    "basis": "reused unchanged from the independently exercised v0.275 lineage contract"
+  },
+  "pair_contract": {
+    "Q1": "same initial graph/world; lifecycle safe; write-cut cumulative updated targets and L1 stay zero; observer nonfeedback",
+    "Q2": "first intact write is outcome-independent opportunity anchor; no-write/no-owner-reentry are censors",
+    "Q3": "ordinary canonical intent + world-resolution signature identical through first-write record",
+    "Q4": "a written stable owner has strict-later pre-step intact-vs-cut learned-state difference and ordinary read/re-entry",
+    "Q5": "first post-write ordinary Action divergence is carried by a Q4 written stable owner whose learned-state difference already exists pre-step",
+    "identified_label": "GENERAL_LIFETIME_LEARNING_IDENTIFIED",
+    "candidate_only_or_parameter_only_is_insufficient": true
+  },
+  "panel_contract": {
+    "each_cohort_requires_evaluable_pair": true,
+    "each_cohort_requires_identified_pair": true,
+    "success_label": "REPEATABLE_ACROSS_FRESH_COHORTS",
+    "no_result_dependent_seed_rescue": true,
+    "no_historical_rate_threshold": true
+  },
+  "configuration_contract": {
+    "existing_feedback_plasticity_only": true,
+    "feedback_plasticity_write_cut_only": true,
+    "e6_lifecycle_required": false,
+    "canonical_ancestry_consumer_required": false,
+    "pred_pc0_direct_supervision_required": false,
+    "designer_reward_or_correct_action": false,
+    "shared_runtime_change": false
+  },
+  "execution_contract": {
+    "pair_process_isolation": true,
+    "max_workers_allowed": [
+      0,
+      16
+    ],
+    "max_workers_zero_semantics": "auto=min(16,cpu_count,pair_count)",
+    "max_workers_sixteen_semantics": "explicit cap=min(16,pair_count)",
+    "worker_count_scientific_identity": false,
+    "single_use_result_root": true,
+    "first_child_failure_terminates_active_children": true,
+    "runner_scientific_assessment": false
+  },
+  "artifact_contract": {
+    "result_subdir": "subject_vm_general_lifetime_learning_qualification_v1",
+    "result_root_policy": "project-external",
+    "partial_prefix": "_partial_seed_",
+    "final_pair_dir": "seed_<seed>",
+    "arm_report": "observation_report.json",
+    "panel_report": "panel_report.json"
+  },
+  "fresh_seed_audit": {
+    "schema": "se-subject-vm-general-lifetime-learning-fresh-seed-audit-v1",
+    "candidate_seeds": [
+      95601,
+      95602,
+      95603,
+      95604,
+      95605,
+      95606,
+      95607,
+      95608,
+      95609,
+      95610,
+      95611,
+      95612,
+      95613,
+      95614,
+      95615,
+      95616
+    ],
+    "collisions": [],
+    "all_candidate_seeds_unused": true,
+    "sources_scanned": 221,
+    "seed_fields_scanned": 2125
+  },
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.302_Learning资格source-first重设计审查.md",
+      "sha256": "c0333032c6666dd8c258ad9cb8583d3bb4eb605893e2ef6787f24400f06529bd"
+    },
+    {
+      "path": "docs/迭代/v0.303_general_lifetime_Learning资格预注册.md",
+      "sha256": "f94233788b181ceed896896a59be27d6e8a5e10d9c39f9c29c3a828dc0bee347"
+    },
+    {
+      "path": "studies/d1z_subject_vm_general_lifetime_learning_qualification_v1/README.md",
+      "sha256": "98592fd05029179515be58ffa56c71adcc1d271f159dc060605e9cff5bea591c"
+    },
+    {
+      "path": "studies/d1z_subject_vm_general_lifetime_learning_qualification_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "b9619a448ab538d6ac80b7d2acfdb4c40a66e36162bb046482fbb63e57f5ce22"
+    },
+    {
+      "path": "studies/d1z_subject_vm_general_lifetime_learning_qualification_v1/contract.py",
+      "sha256": "b83322469d58db32dfb77d8eee18b7a00ff50b81df7710ba0c69fb030d714d3d"
+    },
+    {
+      "path": "studies/d1z_subject_vm_general_lifetime_learning_qualification_v1/run_probe.py",
+      "sha256": "e11a91e84fec1188c469bda28df155bbdcf400cd34f39cadeb355752d6da6cbd"
+    },
+    {
+      "path": "studies/d1z_subject_vm_general_lifetime_learning_qualification_v1/run_panel.py",
+      "sha256": "d43bc8621dc29a126e6fa2d08af4804122e0e43e044edf1191c0815ae5476781"
+    },
+    {
+      "path": "studies/d1z_subject_vm_general_lifetime_learning_qualification_v1/independent_assessment.py",
+      "sha256": "9b87166fbf21c49c9049ad9c1a2ffefcb50dc441a3bc4cb9e07d4e4d012f2451"
+    },
+    {
+      "path": "studies/d1z_subject_vm_general_lifetime_learning_qualification_v1/study.json",
+      "sha256": "18404edefe08fdf5d1b69ce920fa7950b1f4c84ed95a5a7d602e6dc5d381b876"
+    },
+    {
+      "path": "studies/d1z_subject_vm_general_lifetime_learning_qualification_v1/fresh_seed_audit.json",
+      "sha256": "9245d61e9937bdeacaaf7985681e70cd89f1ee224d45913413d11cc91bca25b6"
+    },
+    {
+      "path": "studies/d1z_subject_vm_general_lifetime_learning_qualification_v1/test_contract.py",
+      "sha256": "29ee45c50efac76a6ad82fbb9c38a6917251f581cde3e33bbf02901d320d25a3"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    }
+  ],
+  "claim_boundary": "General ordinary lifetime Learning qualification only. Historical E6 gate remains failed; Goal/value/fitness/Selection/catalytic claims are not authorized.",
+  "canonical_sha256": "dd1299d3ddc3880b28d9bea0ae64603807431b736f36cbea7760644d766d5723"
+}

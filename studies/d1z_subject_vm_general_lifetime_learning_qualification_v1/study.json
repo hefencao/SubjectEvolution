@@ -1,0 +1,20 @@
+{
+  "schema": "se-subject-vm-general-lifetime-learning-qualification-study-v1",
+  "study_id": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION",
+  "parent_experiment_id": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
+  "evidence_class": "QUALIFICATION_PREREGISTRATION",
+  "conditions": ["intact", "feedback_plasticity_write_cut"],
+  "ticks_per_arm": 128,
+  "cohorts": {
+    "A": [95601, 95602, 95603, 95604, 95605, 95606, 95607, 95608],
+    "B": [95609, 95610, 95611, 95612, 95613, 95614, 95615, 95616]
+  },
+  "execution": {
+    "pair_process_isolation": true,
+    "max_workers_allowed": [0, 16],
+    "worker_count_scientific_identity": false,
+    "result_root_policy": "project-external-single-use"
+  },
+  "simulation_runs_in_preregistration": 0,
+  "claim_boundary": "General ordinary lifetime Learning qualification only; historical E6 gate remains failed and Selection/catalytic remain HOLD."
+}

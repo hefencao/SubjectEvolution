@@ -4618,6 +4618,25 @@
       "result": "Fresh preregistration allowed; no target/seeds/simulation in v0.302. v0.269 remains development, v0.275 replication, v0.287 historical qualification FAIL, v0.297 diagnostic only. Selection/catalytic remain HOLD.",
       "claim_boundary": "Source/design review only; no Learning qualification result, no E6 gate reinterpretation, no new mechanism/value/selection claim.",
       "simulation_runs": 0
+    },
+    {
+      "id": "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION",
+      "class": "PREREGISTRATION_TARGET",
+      "status": "FROZEN_FRESH_TARGET_NO_EXECUTION",
+      "summary": "v0.303 freezes a fresh general ordinary lifetime Learning qualification target with two disjoint cohorts, strict Q1-Q5 first-write/stable-owner Action causality, process-isolated max-workers 0/16 execution semantics and independent raw-only assessment.",
+      "artifacts": [
+        "docs/迭代/v0.303_general_lifetime_Learning资格预注册.md",
+        "studies/d1z_subject_vm_general_lifetime_learning_qualification_v1/target.json",
+        "studies/d1z_subject_vm_general_lifetime_learning_qualification_v1/fresh_seed_audit.json",
+        "studies/d1z_subject_vm_general_lifetime_learning_qualification_v1/contract.py",
+        "studies/d1z_subject_vm_general_lifetime_learning_qualification_v1/run_probe.py",
+        "studies/d1z_subject_vm_general_lifetime_learning_qualification_v1/run_panel.py",
+        "studies/d1z_subject_vm_general_lifetime_learning_qualification_v1/independent_assessment.py"
+      ],
+      "result": "Canonical target dd1299d3ddc3880b28d9bea0ae64603807431b736f36cbea7760644d766d5723 verifies. Fresh seed audit found zero collisions for 95601..95616. Cohorts A/B are 95601..95608 and 95609..95616. Synthetic contract suite passes 11 tests. simulation_runs=0.",
+      "claim_boundary": "Preregistration only; no Learning result, no v0.287 reinterpretation, no new mechanism/value/Selection/catalytic claim.",
+      "simulation_runs": 0
     }
   ]
 }
