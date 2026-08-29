@@ -381,7 +381,7 @@ def test_canonical_decision_causal_ancestry_carrier_admission_is_general_and_not
     assert "Current E6 emission-learning path remains unchanged" in mech["note"]
 
 
-def test_canonical_decision_causal_ancestry_carrier_implementation_is_active_and_neutral() -> None:
+def test_canonical_decision_causal_ancestry_carrier_implementation_is_supported_and_neutral() -> None:
     manifest = _json("state/governance_manifest.json")
     experiments_doc = _json("state/experiment_registry.json")
     decisions_doc = _json("state/decision_ledger.json")
@@ -396,8 +396,8 @@ def test_canonical_decision_causal_ancestry_carrier_implementation_is_active_and
     exp_id = "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION"
     source = "docs/迭代/v0.300_canonical_decision_causal_ancestry_carrier实现.md"
     exp = experiments[exp_id]
-    assert manifest["active_experiment_id"] == exp_id == experiments_doc["active_experiment_id"]
-    assert manifest["active_iteration_source"] == source == exp["source_doc"]
+    assert exp["source_doc"] == source
+    assert exp["next_experiment_ids"] == ["SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW"]
     assert exp["evidence_class"] == "ENGINEERING_COMPONENT"
     assert exp["new_mechanism"] is True
     protocol = exp["protocol"]
@@ -440,6 +440,73 @@ def test_canonical_decision_causal_ancestry_carrier_implementation_is_active_and
         assert len(protocol["full_source_tree_sha256"]) == 64
     assert dec in manifest["active_decision_ids"]
     assert "no delayed evidence consumer" in mech["note"].lower()
+
+
+def test_delayed_evidence_consumer_necessity_review_keeps_new_consumer_unadmitted() -> None:
+    manifest = _json("state/governance_manifest.json")
+    experiments_doc = _json("state/experiment_registry.json")
+    decisions_doc = _json("state/decision_ledger.json")
+    evidence_doc = _json("state/evidence_ledger.json")
+    hypotheses_doc = _json("state/hypothesis_ledger.json")
+    experiments = {item["id"]: item for item in experiments_doc["experiments"]}
+    decisions = {item["id"]: item for item in decisions_doc["decisions"]}
+    evidence = {item["id"]: item for item in evidence_doc["evidence"]}
+    proposals = {item["id"]: item for item in hypotheses_doc["mechanism_proposals"]}
+
+    exp_id = "SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW"
+    source = "docs/迭代/v0.301_delayed_evidence_consumer必要性source-first审查.md"
+    exp = experiments[exp_id]
+    assert manifest["active_experiment_id"] == exp_id == experiments_doc["active_experiment_id"]
+    assert manifest["active_iteration_source"] == source == exp["source_doc"]
+    assert exp["status"] == "COMPLETE_SOURCE_REVIEW_NO_NEW_CONSUMER_ADMISSION_CURRENT_MECHANISMS_ADEQUATE"
+    assert exp["new_mechanism"] is False
+    protocol = exp["protocol"]
+    assert protocol["simulation_runs_authorized"] == 0
+    assert protocol["shared_runtime_change"] is False
+    assert protocol["carrier_component_supported"] is True
+    assert protocol["current_e6_existing_mechanisms_adequate"] is True
+    assert protocol["generic_consumer_independent_demand_established"] is False
+    assert protocol["new_consumer_admission_authorized"] is False
+    assert protocol["current_e6_rescue_authorized"] is False
+    candidates = protocol["candidate_review"]
+    assert candidates["C0_PROVENANCE_ONLY_EXISTING_FEEDBACK"] == "CURRENT_DECISION"
+    assert candidates["C2_EVENT_ID_JOIN_GRAPH_MODULATION_EXISTING_WRITER"] == "HYPOTHESIS_ONLY_INDEPENDENT_DEMAND_REQUIRED"
+    for key in (
+        "C1_DIRECT_OBJECTIVE_DELTA_TIMES_ACTION_ANCESTRY",
+        "C3_PROMOTE_PC0_DIRECT_SUPERVISION_TO_PRODUCTION",
+        "C4_E6_SCORE_TO_CANONICAL_ACTION_CARRIER",
+        "C5_OBSERVER_CAUSAL_TRUTH_SELECTOR",
+    ):
+        assert candidates[key].startswith("NOT_AUTHORIZED_")
+    assert protocol["next_p0"] == "LEARNING_QUALIFICATION_SOURCE_FIRST_REDESIGN_REVIEW"
+
+    evid = "EVID-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW"
+    dec = "DEC-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW"
+    assert evidence[evid]["status"] == "COMPLETE_SOURCE_REVIEW_NO_NEW_CONSUMER_ADMISSION"
+    assert evidence[evid]["simulation_runs"] == 0
+    assert decisions[dec]["status"] == "SOURCE_REVIEW_COMPLETE_EXISTING_MECHANISMS_ADEQUATE_CONSUMER_NOT_ADMITTED"
+    assert dec in manifest["active_decision_ids"]
+
+    future = proposals["MECH-SUBJECT-NN-EVENT-KEYED-DELAYED-ACTION-EVIDENCE-CONSUMER"]
+    assert future["status"] == "HYPOTHESIS_ONLY"
+    assert future["unexplained_observation_evidence_ids"] == []
+    assert "Not established" in future["existing_mechanisms_inadequate_reason"]
+
+    issue = next(
+        item for item in hypotheses_doc["issues"]
+        if item["issue_id"] == "ISSUE-SUBJECT-NN-E6-LEARNING-SUBSTRATE-IDENTIFIABILITY"
+    )
+    assert issue["status"] == (
+        "ACTIVE_EXISTING_LEARNING_MEDIATION_ADEQUATE_NEW_DELAYED_CONSUMER_NOT_ADMITTED_"
+        "LEARNING_REQUALIFICATION_REVIEW_REQUIRED"
+    )
+    by_hyp = {item["id"]: item for item in issue["competing_explanations"]}
+    assert by_hyp["HYP-SUBNNE6LEARN-B-OWNER"]["status"] == (
+        "CURRENT_E6_AND_MINIMUM_GENERAL_LEARNING_OWNER_ADEQUATE_NEW_DELAYED_CONSUMER_NOT_ADMITTED"
+    )
+    assert by_hyp["HYP-SUBNNE6LEARN-E-IDENTIFIABILITY"]["status"] == (
+        "CURRENT_PANEL_IDENTIFIABLE_CARRIER_SUPPORTED_CONSUMER_DEMAND_UNESTABLISHED"
+    )
 
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:

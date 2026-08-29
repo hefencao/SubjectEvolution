@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION",
+  "active_experiment_id": "SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -7285,6 +7285,70 @@
       "stop_first_enforced": true,
       "formal_evidence": false,
       "result_summary": "Default-off canonical decision causal-ancestry carrier implementation is supported: focused/integration 42/42; governance/version focused suite passed; bounded core FULL completed 60/60 batches across 277 core files with complete=true/passed=true and source_tree_sha256=1bff82ea86d3bc83e086827f1cc677bf42b7e72f0b5eadc21362fee2822654bf. No scientific panel or prior Learning evidence was rerun/reinterpreted.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW"
+      ]
+    },
+    {
+      "id": "SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW",
+      "status": "COMPLETE_SOURCE_REVIEW_NO_NEW_CONSUMER_ADMISSION_CURRENT_MECHANISMS_ADEQUATE",
+      "evidence_class": "CONTRACT_REVIEW",
+      "source_doc": "docs/迭代/v0.301_delayed_evidence_consumer必要性source-first审查.md",
+      "purpose": "Source-first review after v0.300 to determine whether a new production delayed-evidence consumer is independently required. Existing ordinary feedback/plasticity, E6 emission-local delayed credit, training-only PRED-PC0 process credit, and the provenance-only v0.300 carrier are compared without simulation or runtime change.",
+      "stop_conditions": [
+        "Do not run simulation or modify shared runtime in this review.",
+        "Do not infer consumer necessity from carrier existence alone.",
+        "Do not use E6/955xx or prior Learning-gate difficulty as rescue evidence for a new Action-credit consumer.",
+        "Do not admit direct ObjectiveEvent/reward/assessor truth, target/argument semantics, correct Action, Q/critic/planner or second solver authority.",
+        "A future mechanism requires independent unexplained capability demand plus existing-mechanism inadequacy."
+      ],
+      "support_conditions": [
+        "Existing feedback-plasticity already provides graph-owned ordinary consequence to lifetime learned-delta writes.",
+        "Current E6 delayed settlement is exact emission-local credit and v0.297 frozen behavior mediation is explainable through existing learned deltas.",
+        "v0.300 carrier is provenance-only and has no production consequence/write consumer by design.",
+        "PRED-PC0 direct process supervision is training-only and PRED-OA0 objective settlement composition did not require a new shared-runtime owner.",
+        "No fresh independent observation currently demonstrates a generic event-identity ambiguity failure of existing ordinary feedback/plasticity."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNE6LEARN-B-OWNER",
+        "HYP-SUBNNE6LEARN-C-VALUE",
+        "HYP-SUBNNE6LEARN-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "protocol": {
+        "mode": "source-first-consumer-necessity-review-only",
+        "parent_experiment_id": "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION",
+        "runtime_baseline_version": "0.262.0",
+        "simulation_runs_authorized": 0,
+        "shared_runtime_change": false,
+        "carrier_component_supported": true,
+        "current_e6_existing_mechanisms_adequate": true,
+        "generic_consumer_independent_demand_established": false,
+        "new_consumer_admission_authorized": false,
+        "current_e6_rescue_authorized": false,
+        "candidate_review": {
+          "C0_PROVENANCE_ONLY_EXISTING_FEEDBACK": "CURRENT_DECISION",
+          "C1_DIRECT_OBJECTIVE_DELTA_TIMES_ACTION_ANCESTRY": "NOT_AUTHORIZED_DIRECT_FACT_TO_PARAMETER_DIRECTION",
+          "C2_EVENT_ID_JOIN_GRAPH_MODULATION_EXISTING_WRITER": "HYPOTHESIS_ONLY_INDEPENDENT_DEMAND_REQUIRED",
+          "C3_PROMOTE_PC0_DIRECT_SUPERVISION_TO_PRODUCTION": "NOT_AUTHORIZED_TRAINING_ASSessor_AUTHORITY",
+          "C4_E6_SCORE_TO_CANONICAL_ACTION_CARRIER": "NOT_AUTHORIZED_E6_RESCUE_AND_OWNER_REPLACEMENT",
+          "C5_OBSERVER_CAUSAL_TRUTH_SELECTOR": "NOT_AUTHORIZED_ORACLE_FEEDBACK"
+        },
+        "future_admission_reopen_requires": [
+          "fresh independent generic event-identity ambiguity observation",
+          "existing aggregate feedback/plasticity producer/write/read observability complete",
+          "identity-shuffle or event-credit-cut discrimination without answer injection",
+          "cross-task semantic neutrality rather than E6 target/argument special case"
+        ],
+        "next_p0": "LEARNING_QUALIFICATION_SOURCE_FIRST_REDESIGN_REVIEW"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "No new production delayed-evidence consumer is admitted. Existing ordinary feedback/plasticity is adequate for the minimum general learning loop and current E6 lifetime mediation; PRED-PC0 remains training-only. v0.300 stays provenance-only. A future event-keyed graph-modulated consumer remains hypothesis-only until independent generic event-identity ambiguity evidence exists.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

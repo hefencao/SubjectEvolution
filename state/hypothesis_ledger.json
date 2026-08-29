@@ -3911,7 +3911,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-E6-LEARNING-SUBSTRATE-IDENTIFIABILITY",
-      "status": "ACTIVE_GENERAL_CANONICAL_DECISION_CARRIER_SUPPORTED_NOT_E6_RESCUE_DOWNSTREAM_CONSUMER_UNADMITTED",
+      "status": "ACTIVE_EXISTING_LEARNING_MEDIATION_ADEQUATE_NEW_DELAYED_CONSUMER_NOT_ADMITTED_LEARNING_REQUALIFICATION_REVIEW_REQUIRED",
       "question": "在 v0.297 已确认 pre-divergence exposure/lifecycle prerequisite 与 observed divergence 相容后，identity-bound delayed world evidence 是否被精确归到产生最终 canonical decision 的 neural causal ancestry，并通过唯一 lifetime writer 形成可复用学习？",
       "competing_explanations": [
         {
@@ -3939,8 +3939,8 @@
         {
           "id": "HYP-SUBNNE6LEARN-B-OWNER",
           "class": "B_owner_missing",
-          "status": "CURRENT_E6_LIFETIME_OWNER_MEDIATION_SOURCE_CLOSED_GENERAL_FINAL_DECISION_CARRIER_SEPARATELY_ADMITTED",
-          "statement": "v0.299 确认 v0.297 E6 effect 在冻结配置下只能经 existing feedback-plasticity learned delta 传播，因此当前 E6 lifetime owner 不需要 C1 rescue。独立 general final-Action event-keyed causal ancestry seam 另行准入 C1 default-off provenance component。",
+          "status": "CURRENT_E6_AND_MINIMUM_GENERAL_LEARNING_OWNER_ADEQUATE_NEW_DELAYED_CONSUMER_NOT_ADMITTED",
+          "statement": "v0.301 confirms existing ordinary feedback/plasticity plus E6 emission-local delayed credit are adequate to explain current lifetime mediation; v0.300 carrier adds generic provenance only. No new delayed Action-evidence consumer is admitted or needed as E6 rescue.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER",
@@ -3955,7 +3955,8 @@
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
             "EVID-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW",
             "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION",
-            "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION"
+            "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION",
+            "EVID-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW"
           ],
           "next_experiment_ids": []
         },
@@ -4004,8 +4005,8 @@
         {
           "id": "HYP-SUBNNE6LEARN-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "CURRENT_PANEL_IDENTIFIABLE_GENERAL_FINAL_DECISION_PROVENANCE_COMPONENT_ADMITTED",
-          "statement": "v0.297 panel identity 已闭合；v0.299 只为 future general final-decision event attribution 准入 neutral C1 carrier，不改变旧 panel 解释。",
+          "status": "CURRENT_PANEL_IDENTIFIABLE_CARRIER_SUPPORTED_CONSUMER_DEMAND_UNESTABLISHED",
+          "statement": "Current E6 panels and v0.300 carrier provenance are identifiable, but no fresh independent generic event-identity ambiguity observation establishes a need for a production delayed Action-evidence consumer.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER",
@@ -4020,7 +4021,8 @@
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
             "EVID-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW",
             "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION",
-            "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION"
+            "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION",
+            "EVID-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW"
           ],
           "next_experiment_ids": []
         }
@@ -5038,6 +5040,16 @@
       "evidence_ids": [
         "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION"
       ]
+    },
+    {
+      "id": "MECH-SUBJECT-NN-EVENT-KEYED-DELAYED-ACTION-EVIDENCE-CONSUMER",
+      "status": "HYPOTHESIS_ONLY",
+      "mechanism_kind": "route",
+      "statement": "If a future independent generic event-identity ambiguity is demonstrated, exact-join a persisted canonical decision ancestry carrier to its later ordinary evidence, retain graph-owned modulation, and reuse the existing bounded learned-delta writer; no direct event sign/reward authority.",
+      "unexplained_observation_evidence_ids": [],
+      "existing_mechanisms_inadequate_reason": "Not established. Current aggregate feedback/plasticity is adequate for the minimum ordinary learning loop and current E6 mediation; admission requires a future independent ambiguity observation.",
+      "next_experiment_id": null,
+      "note": "Hypothesis only after v0.301. Do not implement from carrier existence, E6/955xx, or prior Learning-gate difficulty."
     }
   ],
   "mechanism_admission_rule": {

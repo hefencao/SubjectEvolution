@@ -2858,6 +2858,16 @@
       ],
       "source_doc": "docs/迭代/v0.300_canonical_decision_causal_ancestry_carrier实现.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW",
+      "status": "SOURCE_REVIEW_COMPLETE_EXISTING_MECHANISMS_ADEQUATE_CONSUMER_NOT_ADMITTED",
+      "decision": "v0.301 不准入新的 production delayed Action-evidence consumer。carrier existence 不是 mechanism demand；existing feedback-plasticity 已满足最低 ordinary learning loop，当前 E6 lifetime mediation 也不需要 C2 rescue。PRED-PC0 保持 training-only。event-id join + graph-owned modulation + existing writer 只保留为 future hypothesis，必须先有独立通用 event-identity ambiguity evidence。下一 P0 回到 Learning qualification source-first redesign/review。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW"
+      ],
+      "source_doc": "docs/迭代/v0.301_delayed_evidence_consumer必要性source-first审查.md",
+      "next_experiment_ids": []
     }
   ]
 }

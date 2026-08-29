@@ -4583,6 +4583,24 @@
       ],
       "result": "Focused/integration carrier slice 42 passed; governance/version focused validation passed; bounded core FULL completed 60/60 batches across 277 core test files with complete=true, passed=true, source_tree_sha256=1bff82ea86d3bc83e086827f1cc677bf42b7e72f0b5eadc21362fee2822654bf. Two architecture guards discovered during convergence were fixed rather than relaxed: runtime/sim.py remains below the module-size limit, and SubjectVM does not import the legacy se.subjects controller domain.",
       "claim_boundary": "Engineering provenance component only; no consequence interpretation, delayed evidence consumer, learned write, E6/Learning rescue, Goal/value, Selection, fitness or catalytic claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW",
+      "experiment_id": "SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW",
+      "class": "CONTRACT_REVIEW",
+      "status": "COMPLETE_SOURCE_REVIEW_NO_NEW_CONSUMER_ADMISSION",
+      "summary": "Source review finds no current independent generic demand for a production delayed Action-evidence consumer. Existing graph-owned ordinary feedback/plasticity already closes the minimum consequence→lifetime-write loop; E6 exact delayed credit remains emission-local; v0.300 remains provenance-only; PRED-PC0 is training-only.",
+      "artifacts": [
+        "docs/迭代/v0.301_delayed_evidence_consumer必要性source-first审查.md",
+        "state/hypothesis_ledger.json",
+        "state/decision_ledger.json",
+        "state/experiment_registry.json",
+        "state/evidence_ledger.json",
+        "docs/PROJECT_STATUS.md"
+      ],
+      "result": "C0 existing feedback plus provenance-only carrier retained. Direct ObjectiveEvent-to-mark, production promotion of PRED-PC0, E6-score-to-Action-carrier, and observer truth routes are not authorized. Event-ID join plus graph-owned modulation is hypothesis-only pending independent demand.",
+      "claim_boundary": "Source/necessity review only; no new consumer, no runtime change, no Learning qualification, no value/reward/Goal/Selection/catalytic claim and no prior panel reinterpretation.",
+      "simulation_runs": 0
     }
   ]
 }

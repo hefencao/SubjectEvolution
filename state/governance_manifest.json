@@ -49,7 +49,8 @@
     "docs/迭代/v0.298_post-consumption_canonical_decision_credit_owner_source-first审查.md",
     "docs/迭代/v0.299_canonical_decision_causal_ancestry_carrier准入审查.md",
     "docs/迭代/v0.300_canonical_decision_causal_ancestry_carrier实现.md",
-    "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md"
+    "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md",
+    "docs/迭代/v0.301_delayed_evidence_consumer必要性source-first审查.md"
   ],
   "required_machine_state": [
     "state/capability_registry.json",
@@ -58,16 +59,16 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION",
+  "active_research_line": "SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW",
   "active_task": {
-    "id": "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION",
+    "id": "SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW",
     "type": "EXPERIMENT",
-    "status": "IMPLEMENTATION_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
-    "purpose": "v0.300 default-off canonical decision causal-ancestry provenance carrier 已完成 shared-runtime implementation 与 bounded FULL；277 core files / 60/60 batches / complete=true / passed=true。它仍只提供 generic provenance，不是 E6 rescue；下一 P0 回到 source-first，审查是否存在独立、通用的 delayed evidence consumer capability demand，未重新 admission 前禁止连接 consequence/value/learned write。"
+    "status": "COMPLETE_SOURCE_REVIEW_NO_NEW_CONSUMER_ADMISSION_CURRENT_MECHANISMS_ADEQUATE",
+    "purpose": "v0.301 source-first review concludes that v0.300 carrier does not justify a new consumer: existing ordinary feedback/plasticity and current E6 mediation are adequate; PRED-PC0 remains training-only. Next P0 is Learning qualification source-first redesign/review without new consumer, old-seed reruns, or posthoc threshold/window rescue."
   },
-  "active_experiment_id": "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION",
+  "active_experiment_id": "SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.300_canonical_decision_causal_ancestry_carrier实现.md",
+  "active_iteration_source": "docs/迭代/v0.301_delayed_evidence_consumer必要性source-first审查.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -258,7 +259,8 @@
     "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
     "DEC-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW",
     "DEC-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION",
-    "DEC-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION"
+    "DEC-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION",
+    "DEC-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
