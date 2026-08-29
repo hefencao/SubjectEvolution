@@ -2797,7 +2797,21 @@
         "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW"
       ],
       "source_doc": "docs/迭代/v0.295_Learning_substrate时序prefix可观测性source-first审查.md",
-      "next_experiment_ids": []
+      "next_experiment_ids": [
+        "SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC"
+      ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PREREGISTRATION",
+      "status": "TEMPORAL_FRESH_DIAGNOSTIC_TARGET_FROZEN_EXECUTION_AUTHORIZED_NOT_RUN",
+      "decision": "接受 v0.296 fresh temporal diagnostic 预注册：target e5ec20f5… 冻结 95501..95516、intact/e6_binding_cut、1024 ticks、strict pre-divergence `records[:d]` A/B precursor、nondivergent censoring、raw SHA persistence 与 process-isolated --max-workers 0/16 runner。本单元 simulation=0；不得从 v0.294 outcome 拟合 window/lookback/threshold。未来结果只用于选择通用 neural mechanism/owner/identifiability 调整；禁止为通过实验增加 seed/target/action/argument/window 专用特判、oracle route 或第二套 solver。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PREREGISTRATION"
+      ],
+      "source_doc": "docs/迭代/v0.296_Learning_substrate_temporal_prefix_fresh诊断预注册.md",
+      "next_experiment_ids": [
+        "SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC"
+      ]
     }
   ]
 }

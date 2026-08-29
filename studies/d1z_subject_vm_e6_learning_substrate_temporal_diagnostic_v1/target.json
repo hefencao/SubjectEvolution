@@ -1,0 +1,157 @@
+{
+  "schema": "se-subject-vm-e6-learning-substrate-temporal-diagnostic-target-v1",
+  "study_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC",
+  "evidence_class": "DEVELOPMENT_PROBE",
+  "parent_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW",
+  "scientific_parent_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW",
+  "engineering_prerequisite_experiment_id": "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR",
+  "question": "For fresh intact/cut pairs that causally diverge, are unchanged exposure/lifecycle readiness predicates already true on the strict intact historical prefix before the first divergent record?",
+  "panel": {
+    "seeds": [
+      95501,
+      95502,
+      95503,
+      95504,
+      95505,
+      95506,
+      95507,
+      95508,
+      95509,
+      95510,
+      95511,
+      95512,
+      95513,
+      95514,
+      95515,
+      95516
+    ],
+    "conditions": [
+      "intact",
+      "e6_binding_cut"
+    ],
+    "ticks_per_arm": 1024,
+    "fresh_against_v0287_v0290_v0294": true,
+    "single_use_per_seed_pair": true,
+    "no_pool_with_prior_panels": true,
+    "fixed_numeric_early_window": null,
+    "fixed_numeric_divergence_lookback": null
+  },
+  "temporal_predicate_contract": {
+    "canonical_temporal_index": "zero-based tick_records record_index",
+    "first_divergence": "first record index where intact/cut candidate+ordinary-success tick_signature differs",
+    "strict_prefix": "if first divergence index is d, evaluate intact records[:d] and exclude record d",
+    "A1_JOINT_OPPORTUNITY": "strict prefix contains >=1 candidate row with nonzero target and exactly one argument coordinate; every prefix candidate-operation reconciliation passes",
+    "A2_BINDING_OPPORTUNITY": "strict-prefix matched cumulative counter has positive total consecutive-record increment and no negative increment",
+    "B1_STAGE_CONVERSION": "strict-prefix staged_rows cumulative counter has positive total consecutive-record increment and no negative increment",
+    "B2_CONSUMPTION_CONVERSION": "strict-prefix consumed_rows cumulative counter has positive total consecutive-record increment and no negative increment; drop composition retained",
+    "A_READY": "A1 and A2 on the complete strict prefix",
+    "B_READY": "B1 and B2 on the complete strict prefix",
+    "first_ready_indices": "audit sidecars only; never replace the complete prefix state",
+    "nondivergent_pairs": "censored; no sufficiency/discriminating-support claim from full-horizon readiness",
+    "thresholds": "none"
+  },
+  "outcome_contract": {
+    "pair_identity": "same seed, same initial graph, exact target/config/tick identities",
+    "cut_isolation": "e6_binding_cut has zero matched/staged/consumed E6 counters while ordinary feedback remains enabled",
+    "causal_divergence": "first full-horizon record index where tick signatures differ",
+    "behavior_manifestation": "full-horizon total ordinary-success count differs after a causal divergence",
+    "no_learning_gate_threshold": true,
+    "prior_threshold_reuse_forbidden": true
+  },
+  "interpretation_contract": {
+    "A_predivergence_necessary": "compatible iff at least one divergent pair exists and every divergent pair is A-ready on records[:d]",
+    "B_predivergence_necessary": "compatible iff at least one divergent pair exists and every divergent pair is B-ready on records[:d]",
+    "missing_precondition": "reject only that temporal-necessity explanation; not a Learning negative",
+    "no_divergence": "diagnostic inconclusive; no sample rescue or seed extension",
+    "nondivergent": "censored for necessity; no sufficiency/discriminating-support claim",
+    "mechanism_followup": "use result to choose general neural mechanism/owner/identifiability review; never add experiment-specific narrow capability",
+    "any_result": "Learning remains separate from v0.287 qualification; Goal/value untested; Selection/catalytic HOLD"
+  },
+  "configuration_contract": {
+    "intact_vs_cut_only_difference": "emission_credit_binding_enabled plus required lifecycle-schema fallback",
+    "ordinary_feedback_enabled_both_arms": true,
+    "emission_carrier_consumption_enabled_both_arms": true,
+    "thought_event_capacity_per_subject": 64,
+    "thought_event_retention_ticks": 48,
+    "observer_accounting_feed_back": false,
+    "candidate_selection_or_ranking": false,
+    "runtime_baseline_version": "0.261.0",
+    "world_event_identity_owner": "single canonical ordinary policy intent_id; parameterized provenance remains in explicit sidecars",
+    "shared_runtime_change": false,
+    "experiment_specific_neural_special_cases_forbidden": true
+  },
+  "execution_contract": {
+    "runner": "run_panel.py launches one isolated run_probe.py subprocess per seed",
+    "max_workers_allowed": [
+      0,
+      16
+    ],
+    "max_workers_zero_semantics": "auto=min(16, os.cpu_count() or 1, panel_seed_count), at least 1",
+    "selected_worker_count_is_execution_metadata_only": true,
+    "first_child_failure": "terminate active children; preserve all partial artifacts; target is fail-closed",
+    "successful_runner_exit": "16 final pairs, zero partial pairs and 32 arm reports; assessment is still a separate command"
+  },
+  "artifact_contract": {
+    "result_root_resolver": "se-workspace path result",
+    "relative_subdir": "subject_vm_e6_learning_substrate_temporal_diagnostic_v1",
+    "pair_output": "seed_<seed>/<condition>/observation_report.json",
+    "partial_pair_prefix": "_partial_seed_<seed>",
+    "completed_pair_never_rerun": true,
+    "partial_pair_fail_closed_no_resume": true,
+    "assessment_requires_all_32_identity-valid_arm_reports": true,
+    "manifest": "artifact_manifest.json with per-arm SHA-256 before panel outcome report",
+    "panel": "panel_report.json with canonical SHA-256 and manifest SHA-256"
+  },
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.292_ThoughtEvent_ID单一事件身份owner修复.md",
+      "sha256": "a265b51bb5679d3e9c7f3f1d682f540325eb34b77c966b3b7bbd110463fbc36b"
+    },
+    {
+      "path": "docs/迭代/v0.294_Learning_substrate_repaired_fresh诊断结果与时序边界.md",
+      "sha256": "212b81a3ff20ae8dafc07c3b8d1c61366539cbcb23e9c2c417d55d779cbcb4d2"
+    },
+    {
+      "path": "docs/迭代/v0.295_Learning_substrate时序prefix可观测性source-first审查.md",
+      "sha256": "2b2dcfe31ecf02e2f506fc1b4f0fd21e1e2f3ebc8ba69e52f1cbc9acc3c2f6bf"
+    },
+    {
+      "path": "docs/迭代/v0.296_Learning_substrate_temporal_prefix_fresh诊断预注册.md",
+      "sha256": "80a1e369fa0697fa480880de1611f5497ce47dc3f282bc815be9b9d030a47c7b"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_learning_substrate_temporal_diagnostic_v1/README.md",
+      "sha256": "ca8e2e3081f8086adad957d94968c1a6810ee181fd0e2a35f4aa59954de07be5"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_learning_substrate_temporal_diagnostic_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "2da44e14d8855fe42ebf9f2f5325accf70b2fa3ea625283fe9a82793c434a18f"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_learning_substrate_temporal_diagnostic_v1/contract.py",
+      "sha256": "00a2bb086a2fe99cfa649b9470537ced75f50688fcef8cd030f3af58ddc45653"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_learning_substrate_temporal_diagnostic_v1/run_probe.py",
+      "sha256": "811fa12e7d06c1351dd272a72912df91f1d19a2a4d8355ab5eb269163adaf30f"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_learning_substrate_temporal_diagnostic_v1/run_panel.py",
+      "sha256": "b67c55e590129313ed4386a230f5b69a0e1cfaddccfc6bef7ef3eddb9a70bcf9"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_learning_substrate_temporal_diagnostic_v1/study.json",
+      "sha256": "85a23471abe446ec17e818ae8d5c93da2d7f2bd167af80f01d73079b1f1ece6c"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_learning_substrate_temporal_diagnostic_v1/test_contract.py",
+      "sha256": "cb0ffaa9e8d027bbee8ac81023978de4d389721cec6d863284ca820cd77e9804"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    }
+  ],
+  "claim_boundary": "Fresh temporal precursor development diagnostic only. It diagnoses general neural substrate/owner readiness and may guide later general mechanism changes; it cannot authorize task-specific neural special cases, a Learning gate retry, Goal/value, Selection, fitness or catalytic claims.",
+  "canonical_sha256": "e5ec20f54c51eec43b386f3837a7293132cfebe4066791011289bc9f85b05e7e"
+}

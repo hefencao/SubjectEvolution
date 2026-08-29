@@ -4466,6 +4466,30 @@
       ],
       "simulation_runs": 0,
       "claim_boundary": "Contract/source review only. It makes the later-time A/B explanation identifiable for a future fresh diagnostic but does not show that the explanation is true; no Learning/Goal/value/Selection/catalytic claim and no result rescue."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC",
+      "class": "CONTRACT_REVIEW",
+      "status": "TARGET_FROZEN_NOT_EXECUTED",
+      "summary": "Fresh temporal diagnostic target e5ec20f5… is frozen before outcomes: 95501..95516, intact/e6_binding_cut, 1024 ticks/arm, strict pre-divergence records[:d] A/B predicates, nondivergent censoring, no numeric early window/lookback or Learning threshold. Study synthetic tests pass 9/9; process-isolated runner accepts only --max-workers 0(auto) or 16. simulation=0 and external result root is absent.",
+      "artifacts": [
+        "docs/迭代/v0.296_Learning_substrate_temporal_prefix_fresh诊断预注册.md",
+        "studies/d1z_subject_vm_e6_learning_substrate_temporal_diagnostic_v1/README.md",
+        "studies/d1z_subject_vm_e6_learning_substrate_temporal_diagnostic_v1/LOCAL_RUN_COMMANDS.md",
+        "studies/d1z_subject_vm_e6_learning_substrate_temporal_diagnostic_v1/contract.py",
+        "studies/d1z_subject_vm_e6_learning_substrate_temporal_diagnostic_v1/run_probe.py",
+        "studies/d1z_subject_vm_e6_learning_substrate_temporal_diagnostic_v1/run_panel.py",
+        "studies/d1z_subject_vm_e6_learning_substrate_temporal_diagnostic_v1/study.json",
+        "studies/d1z_subject_vm_e6_learning_substrate_temporal_diagnostic_v1/target.json",
+        "studies/d1z_subject_vm_e6_learning_substrate_temporal_diagnostic_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW"
+      ],
+      "target_identity": "e5ec20f54c51eec43b386f3837a7293132cfebe4066791011289bc9f85b05e7e",
+      "result": "PREREGISTERED_NOT_EXECUTED; simulation_runs=0; planned future arm runs=32 under frozen temporal target only.",
+      "claim_boundary": "Preregistration evidence only. The experiment diagnoses general neural substrate/owner timing and may guide later general mechanism changes; it authorizes no experiment-specific neural special case, Learning gate result, Goal/value, Selection or catalytic claim."
     }
   ]
 }

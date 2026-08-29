@@ -1,0 +1,20 @@
+{
+  "study_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC",
+  "status": "PREREGISTERED_NOT_EXECUTED",
+  "evidence_class": "DEVELOPMENT_PROBE",
+  "parent_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW",
+  "engineering_prerequisite_experiment_id": "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR",
+  "panel": {
+    "seeds": [95501,95502,95503,95504,95505,95506,95507,95508,95509,95510,95511,95512,95513,95514,95515,95516],
+    "conditions": ["intact", "e6_binding_cut"],
+    "ticks_per_arm": 1024,
+    "fixed_numeric_early_window": null,
+    "fixed_numeric_divergence_lookback": null,
+    "panel_gate_threshold": null
+  },
+  "temporal_owner": "PREFIX_CAUSAL_PRE_DIVERGENCE_STATE",
+  "nondivergent_policy": "censored_no_sufficiency_claim",
+  "runner": {"max_workers_allowed": [0,16], "process_isolated": true, "assessment_separate": true},
+  "shared_runtime_change": false,
+  "simulation_runs_in_preregistration": 0
+}

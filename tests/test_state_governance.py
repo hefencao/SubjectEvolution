@@ -78,11 +78,6 @@ def test_repaired_learning_substrate_panel_closes_first64_necessity_only() -> No
     repair = experiments[repair_id]
 
     assert active["source_doc"] == source_doc
-    assert manifest["active_experiment_id"] == (
-        "SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW"
-    )
-    assert experiments_doc["active_experiment_id"] == manifest["active_experiment_id"]
-    assert manifest["next_experiment_ids"] == [] == experiments_doc["next_experiment_ids"]
     assert active["status"] == (
         "COMPLETE_FIRST64_A_B_NECESSITY_REJECTED_TEMPORAL_REVIEW_REQUIRED"
     )
@@ -143,20 +138,20 @@ def test_temporal_substrate_observability_review_freezes_prefix_owner() -> None:
     decisions = {item["id"]: item for item in decisions_doc["decisions"]}
     evidence = {item["id"]: item for item in evidence_doc["evidence"]}
 
-    active_id = "SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW"
+    review_id = "SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW"
     source_doc = "docs/迭代/v0.295_Learning_substrate时序prefix可观测性source-first审查.md"
-    active = experiments[active_id]
-    assert manifest["active_experiment_id"] == active_id == experiments_doc["active_experiment_id"]
-    assert manifest["active_iteration_source"] == source_doc == active["source_doc"]
-    assert active["status"] == "COMPLETE_SOURCE_REVIEW_PREFIX_CAUSAL_TEMPORAL_OWNER_FROZEN_PREREGISTRATION_REQUIRED"
-    assert active["protocol"]["simulation_runs_authorized"] == 0
-    assert active["protocol"]["fresh_target_created"] is False
-    assert active["protocol"]["admitted_candidate"] == "PREFIX_CAUSAL_PRE_DIVERGENCE_STATE"
-    assert active["protocol"]["canonical_temporal_index"] == "zero-based tick_records record_index"
-    assert active["protocol"]["pre_divergence_prefix_rule"].endswith("excluding record d")
-    assert "POSTHOC_LONGER_FIXED_WINDOW_128_256_768" in active["protocol"]["rejected_candidates"]
-    assert active["protocol"]["shared_runtime_instrumentation_required"] is False
-    worker = active["protocol"]["future_runner"]
+    review = experiments[review_id]
+    assert review["source_doc"] == source_doc
+    assert review["status"] == "COMPLETE_SOURCE_REVIEW_PREFIX_CAUSAL_TEMPORAL_OWNER_FROZEN_PREREGISTRATION_REQUIRED"
+    assert review["next_experiment_ids"] == ["SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC"]
+    assert review["protocol"]["simulation_runs_authorized"] == 0
+    assert review["protocol"]["fresh_target_created"] is False
+    assert review["protocol"]["admitted_candidate"] == "PREFIX_CAUSAL_PRE_DIVERGENCE_STATE"
+    assert review["protocol"]["canonical_temporal_index"] == "zero-based tick_records record_index"
+    assert review["protocol"]["pre_divergence_prefix_rule"].endswith("excluding record d")
+    assert "POSTHOC_LONGER_FIXED_WINDOW_128_256_768" in review["protocol"]["rejected_candidates"]
+    assert review["protocol"]["shared_runtime_instrumentation_required"] is False
+    worker = review["protocol"]["future_runner"]
     assert worker["required_worker_flag"] == "--max-workers"
     assert worker["zero_semantics"] == "runner-defined auto mode"
     assert worker["explicit_cap_example"] == 16
@@ -168,6 +163,58 @@ def test_temporal_substrate_observability_review_freezes_prefix_owner() -> None:
     assert evidence[evid]["status"] == "COMPLETE_SOURCE_REVIEW_PREFIX_CAUSAL_TEMPORAL_OWNER_FROZEN"
     assert evidence[evid]["simulation_runs"] == 0
     assert decisions[dec]["status"] == "SOURCE_REVIEW_COMPLETE_PREFIX_CAUSAL_PREREGISTRATION_REQUIRED"
+    assert dec in manifest["active_decision_ids"]
+
+
+
+def test_temporal_diagnostic_is_fresh_frozen_and_general_mechanism_only() -> None:
+    manifest = _json("state/governance_manifest.json")
+    experiments_doc = _json("state/experiment_registry.json")
+    decisions_doc = _json("state/decision_ledger.json")
+    evidence_doc = _json("state/evidence_ledger.json")
+    experiments = {item["id"]: item for item in experiments_doc["experiments"]}
+    decisions = {item["id"]: item for item in decisions_doc["decisions"]}
+    evidence = {item["id"]: item for item in evidence_doc["evidence"]}
+
+    active_id = "SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC"
+    source_doc = "docs/迭代/v0.296_Learning_substrate_temporal_prefix_fresh诊断预注册.md"
+    target_sha = "e5ec20f54c51eec43b386f3837a7293132cfebe4066791011289bc9f85b05e7e"
+    active = experiments[active_id]
+    assert manifest["active_experiment_id"] == active_id == experiments_doc["active_experiment_id"]
+    assert manifest["active_iteration_source"] == source_doc == active["source_doc"]
+    assert manifest["active_task"]["status"] == "PREREGISTERED_TARGET_FROZEN_NOT_EXECUTED"
+    assert active["status"] == "PREREGISTERED_TARGET_FROZEN_NOT_EXECUTED"
+    protocol = active["protocol"]
+    assert protocol["target_identity"] == target_sha
+    assert protocol["seeds"] == list(range(95501, 95517))
+    assert not (set(protocol["seeds"]) & set(protocol["frozen_prior_seeds"]))
+    assert protocol["ticks_per_arm"] == 1024
+    assert protocol["temporal_owner"] == "PREFIX_CAUSAL_PRE_DIVERGENCE_STATE"
+    assert protocol["fixed_numeric_early_window"] is None
+    assert protocol["fixed_numeric_divergence_lookback"] is None
+    assert protocol["nondivergent_policy"] == "censored_no_sufficiency_or_discriminating_support_claim"
+    assert protocol["preregistration_simulation_runs"] == 0
+    assert protocol["panel_gate_threshold"] is None
+    assert protocol["experiment_specific_neural_special_cases_forbidden"] is True
+    runner = protocol["runner"]
+    assert runner["max_workers_allowed"] == [0, 16]
+    assert runner["selected_worker_count_execution_metadata_only"] is True
+    assert runner["seed_process_isolation"] is True
+    assert runner["assessment_separate"] is True
+
+    target = _json("studies/d1z_subject_vm_e6_learning_substrate_temporal_diagnostic_v1/target.json")
+    assert target["canonical_sha256"] == target_sha
+    assert target["panel"]["fixed_numeric_early_window"] is None
+    assert target["panel"]["fixed_numeric_divergence_lookback"] is None
+    assert target["configuration_contract"]["experiment_specific_neural_special_cases_forbidden"] is True
+    assert target["execution_contract"]["max_workers_allowed"] == [0, 16]
+    assert target["execution_contract"]["selected_worker_count_is_execution_metadata_only"] is True
+
+    evid = "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PREREGISTRATION"
+    dec = "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PREREGISTRATION"
+    assert evidence[evid]["status"] == "TARGET_FROZEN_NOT_EXECUTED"
+    assert evidence[evid]["target_identity"] == target_sha
+    assert decisions[dec]["status"] == "TEMPORAL_FRESH_DIAGNOSTIC_TARGET_FROZEN_EXECUTION_AUTHORIZED_NOT_RUN"
     assert dec in manifest["active_decision_ids"]
 
 
