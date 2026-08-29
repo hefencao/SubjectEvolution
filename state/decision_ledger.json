@@ -2999,6 +2999,17 @@
       ],
       "source_doc": "docs/迭代/v0.312_Selection_joint_mediation_2x2资格预注册.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL",
+      "status": "SELECTION_HOLD_LEARNING_TO_FITNESS_CONTRIBUTION_NOT_RECURRENT_SOURCE_REVIEW_REQUIRED",
+      "decision": "v0.313 exact 64-arm 2×2 panel mechanically valid but does not qualify Selection. Intact structure ACF recurs for 6/24 pairs and identity-specific heredity contribution for 4/24, yet frozen dual-cohort Learning contribution ΔL_H is 0/24; only one pair has recurrent J and none satisfy the full gate. Do not drop Learning/heredity/J/temporal requirements, select favorable pairs or extend the horizon posthoc. Keep Selection/catalytic HOLD and return to zero-simulation source-first review of how already-qualified lifetime Learning reaches reproduction-relevant Action/energy/fertility/accepted-reproduction trajectories.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PREREGISTRATION"
+      ],
+      "source_doc": "docs/迭代/v0.313_Selection_joint_mediation_2x2资格结果.md",
+      "next_experiment_ids": []
     }
   ]
 }

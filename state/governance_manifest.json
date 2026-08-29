@@ -66,12 +66,12 @@
   "active_task": {
     "id": "SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION",
     "type": "EXPERIMENT",
-    "status": "PREREGISTERED_FRESH_2X2_SELECTION_JOINT_MEDIATION_NO_EXECUTION",
-    "purpose": "v0.312 preregisters the fresh complete 2x2 Learning×parent-structure-identity-heredity Selection joint-mediation target with functional neutral newborn replacement; 64 arms frozen, simulation=0, Selection/catalytic HOLD."
+    "status": "COMPLETE_NOT_QUALIFIED_LEARNING_TO_FITNESS_CONTRIBUTION_NOT_RECURRENT_SOURCE_REVIEW_REQUIRED",
+    "purpose": "v0.313 exact 64-arm 2×2 result: mechanically valid but not qualified because recurrent Learning-to-fitness contribution DeltaL_H is 0/24 despite primary structure ACF in 6/24; Selection/catalytic HOLD and source-first mediation review required."
   },
   "active_experiment_id": "SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.312_Selection_joint_mediation_2x2资格预注册.md",
+  "active_iteration_source": "docs/迭代/v0.313_Selection_joint_mediation_2x2资格结果.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -274,7 +274,8 @@
     "DEC-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PREREGISTRATION",
     "DEC-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PANEL",
     "DEC-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW",
-    "DEC-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PREREGISTRATION"
+    "DEC-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PREREGISTRATION",
+    "DEC-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

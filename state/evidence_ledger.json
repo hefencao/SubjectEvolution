@@ -4863,6 +4863,33 @@
         "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW",
         "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PANEL"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL",
+      "experiment_id": "SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION",
+      "class": "DEVELOPMENT_PANEL",
+      "status": "COMPLETE_NOT_QUALIFIED_LEARNING_TO_FITNESS_CONTRIBUTION_NOT_RECURRENT",
+      "summary": "Frozen 64-arm complete 2x2 panel passed all mechanical integrity checks. Primary C11 recurrence appeared in 6/24 natural structure pairs and identity-heredity contribution in 4/24, but dual-cohort aligned Learning contribution DeltaL_H was 0/24; J was 1/24 and full identified 0/24.",
+      "artifacts": [
+        "docs/迭代/v0.313_Selection_joint_mediation_2x2资格结果.md",
+        "docs/results/SUBJECT_NN_SELECTION_JOINT_MEDIATION_2X2_QUALIFICATION.md",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_selection_joint_mediation_2x2_v1/panel_report.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_selection_joint_mediation_2x2_v1/artifact_manifest.json"
+      ],
+      "target_identity": "b136f08303ac5e1635c1fe38fda93838c30b5296001a403dc36562e0bc9869c7",
+      "panel_canonical_sha256": "909d3b51dfd8b790af7b1d785deedeba7fa08253f1b9aa37ff73ca975d1b05c4",
+      "panel_file_sha256": "51da91c0c3ced1f31f0cc8793bfa6632672661c51ad658661885dc54dd621ddc",
+      "artifact_manifest_canonical_sha256": "7b4361c185194e7c50605c5793525974cb09f1df187d0ec48b087fc601360d28",
+      "artifact_manifest_file_sha256": "839fa298e941d0249e010ce134247aeeefbd46ce7ddf034d9369cdccc82bd0b2",
+      "artifact_count": 64,
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_selection_joint_mediation_2x2_v1",
+      "result": "NOT_QUALIFIED_OR_INCONCLUSIVE; 6/24 primary C11 recurrent; 0/24 DeltaL_H recurrent; 4/24 DeltaH_L; 1/24 J; 2/24 temporal; 0 identified.",
+      "claim_boundary": "Development Selection joint-mediation negative under the exact frozen 2x2 contract. Does not negate general lifetime Learning or all structure fitness effects; does not qualify Selection/catalytic and does not authorize gate relaxation or narrow mechanism rescue.",
+      "simulation_runs": 64,
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW"
+      ]
     }
   ]
 }

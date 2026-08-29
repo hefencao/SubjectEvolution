@@ -8404,10 +8404,10 @@
     },
     {
       "id": "SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION",
-      "status": "PREREGISTERED_FRESH_2X2_SELECTION_JOINT_MEDIATION_NO_EXECUTION",
+      "status": "COMPLETE_NOT_QUALIFIED_LEARNING_TO_FITNESS_CONTRIBUTION_NOT_RECURRENT_SOURCE_REVIEW_REQUIRED",
       "evidence_class": "PREREGISTRATION",
-      "source_doc": "docs/迭代/v0.312_Selection_joint_mediation_2x2资格预注册.md",
-      "purpose": "Freeze a fresh complete 2x2 Learning-writes x parent-structure-identity-heredity Selection joint-mediation qualification with functional neutral newborn structure replacement, all-block ITT structure ACF and a double-difference interaction J, without simulation or shared-runtime changes.",
+      "source_doc": "docs/迭代/v0.313_Selection_joint_mediation_2x2资格结果.md",
+      "purpose": "Execute the exact v0.312 complete 2x2 Learning-writes x parent-structure-identity-heredity target and determine whether randomized natural structure fitness recurrence contains co-localized Learning, identity-heredity and joint-interaction contributions with temporal mediation.",
       "stop_conditions": [
         "No simulation in this preregistration commit and no historical 970xx/971xx rerun or reassessment.",
         "Do not use v0.310 4/24, pair identities, contrast magnitudes or cut outcomes to choose seeds, world count, horizon, effect floor or qualification threshold.",
@@ -8608,16 +8608,87 @@
         "observer_feedback_to_subject": false,
         "designer_fitness_or_reward": false,
         "acquired_learned_state_heredity": false,
-        "selection_gate_status": "PREREGISTERED_EXECUTION_PENDING",
-        "catalytic_screening_status": "HOLD_SELECTION_RESULT_PENDING",
-        "next_p0": "EXECUTE_FROZEN_2X2_SELECTION_JOINT_MEDIATION_QUALIFICATION"
+        "selection_gate_status": "HOLD_NOT_QUALIFIED_LEARNING_TO_FITNESS_CONTRIBUTION_NOT_RECURRENT",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "SELECTION_LEARNING_TO_FITNESS_MEDIATION_SOURCE_FIRST_REVIEW",
+        "execution_result": {
+          "status": "NOT_QUALIFIED_OR_INCONCLUSIVE",
+          "source_commit": "5ae8c9c01678",
+          "requested_max_workers": 16,
+          "resolved_max_workers": 16,
+          "arm_process_isolation": true,
+          "completed_arm_count": 64,
+          "arm_report_count": 64,
+          "partial_arm_count": 0,
+          "child_error_count": 0,
+          "mechanical_integrity_valid_block_count": 8,
+          "invalid_block_count": 0,
+          "primary_C11_recurrent_pair_count": 6,
+          "learning_contribution_DeltaL_H_pair_count": 0,
+          "identity_heredity_contribution_DeltaH_L_pair_count": 4,
+          "joint_interaction_J_pair_count": 1,
+          "temporal_mediation_pair_count": 2,
+          "identified_pair_count": 0,
+          "repeatable_across_fresh_structure_panels": false,
+          "panel_gate_counts": {
+            "P1": {
+              "primary_C11": 4,
+              "DeltaL_H": 0,
+              "DeltaH_L": 2,
+              "J": 0,
+              "temporal": 2,
+              "identified": 0
+            },
+            "P2": {
+              "primary_C11": 2,
+              "DeltaL_H": 0,
+              "DeltaH_L": 2,
+              "J": 1,
+              "temporal": 0,
+              "identified": 0
+            }
+          },
+          "closest_joint_pair": {
+            "panel": "P2",
+            "structures": [
+              14,
+              15
+            ],
+            "primary_C11_recurrence": true,
+            "identity_heredity_contribution": true,
+            "joint_interaction": true,
+            "learning_contribution": false,
+            "temporal_mediation": false,
+            "cohort_A": {
+              "C11": -0.65,
+              "DeltaL_H": 0.09999999999999998,
+              "DeltaH_L": -0.65,
+              "J": -0.15000000000000002
+            },
+            "cohort_B": {
+              "C11": -0.875,
+              "DeltaL_H": -0.29166666666666674,
+              "DeltaH_L": -0.625,
+              "J": -0.20833333333333343
+            }
+          },
+          "panel_canonical_sha256": "909d3b51dfd8b790af7b1d785deedeba7fa08253f1b9aa37ff73ca975d1b05c4",
+          "panel_file_sha256": "51da91c0c3ced1f31f0cc8793bfa6632672661c51ad658661885dc54dd621ddc",
+          "artifact_manifest_canonical_sha256": "7b4361c185194e7c50605c5793525974cb09f1df187d0ec48b087fc601360d28",
+          "artifact_manifest_file_sha256": "839fa298e941d0249e010ce134247aeeefbd46ce7ddf034d9369cdccc82bd0b2",
+          "artifact_count": 64,
+          "historical_effect_threshold_applied": false,
+          "observer_feedback_to_subject": false,
+          "designer_fitness_or_reward": false
+        }
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PREREGISTRATION"
+        "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "result_summary": "Fresh 64-arm 2x2 target frozen only; simulation=0. The design retains randomized structure ACF and completes Learning x parent-structure-identity heredity with a functional neutral newborn replacement control and preregistered double-difference J. Selection/catalytic remain HOLD until separate execution.",
+      "result_summary": "Exact 64-arm complete 2x2 target completed with 0 invalid blocks. Intact randomized structure ACF recurred for 6/24 pairs and identity-specific heredity contribution for 4/24, but preregistered Learning contribution under exact heredity recurred for 0/24; only one pair had recurrent J and none were fully identified. Selection/catalytic remain HOLD; next source-first review must inspect Learning-to-reproductive-fitness mediation/exposure without changing the frozen gate or adding narrow capabilities.",
       "development_seeds": [],
       "fresh_seeds": [
         97401,

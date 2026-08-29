@@ -1053,24 +1053,17 @@ def test_selection_joint_mediation_owner_review_remains_frozen_parent() -> None:
     assert dec in manifest["active_decision_ids"]
 
 
-def test_selection_joint_mediation_2x2_preregistration_is_active_and_frozen() -> None:
+def test_selection_joint_mediation_2x2_preregistration_remains_frozen_parent() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
     evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
     decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
-    hypotheses=_json("state/hypothesis_ledger.json")
     exp_id="SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION"
-    source="docs/迭代/v0.312_Selection_joint_mediation_2x2资格预注册.md"
     target_path="studies/d1z_subject_vm_selection_joint_mediation_2x2_v1/target.json"
     target_sha="b136f08303ac5e1635c1fe38fda93838c30b5296001a403dc36562e0bc9869c7"
     exp=experiments[exp_id]
     assert manifest["active_experiment_id"]==exp_id==experiments_doc["active_experiment_id"]
-    assert manifest["active_task"]["id"]==exp_id
-    assert manifest["active_task"]["status"]==exp["status"]
-    assert manifest["active_iteration_source"]==source==exp["source_doc"]
-    assert exp["status"]=="PREREGISTERED_FRESH_2X2_SELECTION_JOINT_MEDIATION_NO_EXECUTION"
-    assert exp["new_mechanism"] is False
     protocol=exp["protocol"]
     assert protocol["target_path"]==target_path and protocol["target_identity"]==target_sha
     assert protocol["structure_panels"]=={"P1":97401,"P2":97402}
@@ -1100,22 +1093,6 @@ def test_selection_joint_mediation_2x2_preregistration_is_active_and_frozen() ->
     assert primary["J"]=="(C11-C01)-(C10-C00)"
     assert primary["all_predeclared_blocks_included"] is True and primary["realized_opportunity_primary_censor"] is False
     assert primary["world_block_independent_unit"] is True and primary["within_world_pairs_clustered"] is True
-    q=protocol["qualification"]
-    assert q["historical_magnitude_floor"] is None
-    assert q["intact_acf_recurrence"]=="cohort A/B C11 both nonzero and same sign"
-    assert "DeltaL_H" in q["learning_contribution"] and "C11" in q["learning_contribution"]
-    assert "DeltaH_L" in q["identity_heredity_contribution"] and "C11" in q["identity_heredity_contribution"]
-    assert "J" in q["joint_interaction"] and "C11" in q["joint_interaction"]
-    assert q["panel_support"]=="at least one identified pair per structure panel" and q["overall"]=="both P1 and P2 supported"
-    ex=protocol["execution_contract"]
-    assert ex["arm_process_isolation"] is True and ex["max_workers_allowed"]==[0,16]
-    assert ex["worker_count_scientific_identity"] is False and ex["runner_assesses_science"] is False
-    assert ex["partial_resume_or_rerun"] is False
-    assert protocol["observer_feedback_to_subject"] is False and protocol["designer_fitness_or_reward"] is False
-    assert protocol["acquired_learned_state_heredity"] is False
-    assert protocol["selection_gate_status"]=="PREREGISTERED_EXECUTION_PENDING"
-    assert protocol["catalytic_screening_status"]=="HOLD_SELECTION_RESULT_PENDING"
-    assert protocol["next_p0"]=="EXECUTE_FROZEN_2X2_SELECTION_JOINT_MEDIATION_QUALIFICATION"
     target=_json(target_path)
     assert target["canonical_sha256"]==target_sha and target["panel"]["arm_count"]==64 and len(target["blocks"])==8
     assert target["heredity_off_contract"]["general_natural_neural_function_preserved"] is True
@@ -1127,12 +1104,68 @@ def test_selection_joint_mediation_2x2_preregistration_is_active_and_frozen() ->
     assert evidence[evid]["simulation_runs"]==0 and evidence[evid]["target_identity"]==target_sha
     assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_2X2_SELECTION_JOINT_MEDIATION_EXECUTION_SEPARATE_UNIT"
     assert dec in manifest["active_decision_ids"]
+
+
+def test_selection_joint_mediation_2x2_result_is_active_and_learning_fitness_failure_is_frozen() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    exp_id="SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION"
+    source="docs/迭代/v0.313_Selection_joint_mediation_2x2资格结果.md"
+    exp=experiments[exp_id]
+    assert manifest["active_experiment_id"]==exp_id==experiments_doc["active_experiment_id"]
+    assert manifest["active_task"]["id"]==exp_id
+    assert manifest["active_task"]["status"]==exp["status"]
+    assert manifest["active_iteration_source"]==source==exp["source_doc"]
+    assert exp["status"]=="COMPLETE_NOT_QUALIFIED_LEARNING_TO_FITNESS_CONTRIBUTION_NOT_RECURRENT_SOURCE_REVIEW_REQUIRED"
+    protocol=exp["protocol"];result=protocol["execution_result"]
+    assert result["status"]=="NOT_QUALIFIED_OR_INCONCLUSIVE"
+    assert result["source_commit"]=="5ae8c9c01678"
+    assert result["requested_max_workers"]==result["resolved_max_workers"]==16
+    assert result["completed_arm_count"]==result["arm_report_count"]==64
+    assert result["partial_arm_count"]==result["child_error_count"]==0
+    assert result["mechanical_integrity_valid_block_count"]==8 and result["invalid_block_count"]==0
+    assert result["primary_C11_recurrent_pair_count"]==6
+    assert result["learning_contribution_DeltaL_H_pair_count"]==0
+    assert result["identity_heredity_contribution_DeltaH_L_pair_count"]==4
+    assert result["joint_interaction_J_pair_count"]==1
+    assert result["temporal_mediation_pair_count"]==2
+    assert result["identified_pair_count"]==0
+    assert result["repeatable_across_fresh_structure_panels"] is False
+    assert result["panel_gate_counts"]=={
+        "P1":{"primary_C11":4,"DeltaL_H":0,"DeltaH_L":2,"J":0,"temporal":2,"identified":0},
+        "P2":{"primary_C11":2,"DeltaL_H":0,"DeltaH_L":2,"J":1,"temporal":0,"identified":0},
+    }
+    closest=result["closest_joint_pair"]
+    assert closest["panel"]=="P2" and closest["structures"]==[14,15]
+    assert closest["primary_C11_recurrence"] is True and closest["identity_heredity_contribution"] is True and closest["joint_interaction"] is True
+    assert closest["learning_contribution"] is False and closest["temporal_mediation"] is False
+    assert result["panel_canonical_sha256"]=="909d3b51dfd8b790af7b1d785deedeba7fa08253f1b9aa37ff73ca975d1b05c4"
+    assert result["panel_file_sha256"]=="51da91c0c3ced1f31f0cc8793bfa6632672661c51ad658661885dc54dd621ddc"
+    assert result["artifact_manifest_canonical_sha256"]=="7b4361c185194e7c50605c5793525974cb09f1df187d0ec48b087fc601360d28"
+    assert result["artifact_manifest_file_sha256"]=="839fa298e941d0249e010ce134247aeeefbd46ce7ddf034d9369cdccc82bd0b2"
+    assert result["artifact_count"]==64 and result["historical_effect_threshold_applied"] is False
+    assert result["observer_feedback_to_subject"] is False and result["designer_fitness_or_reward"] is False
+    assert protocol["selection_gate_status"]=="HOLD_NOT_QUALIFIED_LEARNING_TO_FITNESS_CONTRIBUTION_NOT_RECURRENT"
+    assert protocol["catalytic_screening_status"]=="HOLD_SELECTION_GATE_OPEN"
+    assert protocol["next_p0"]=="SELECTION_LEARNING_TO_FITNESS_MEDIATION_SOURCE_FIRST_REVIEW"
+    evid="EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL"
+    dec="DEC-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL"
+    assert evidence[evid]["status"]=="COMPLETE_NOT_QUALIFIED_LEARNING_TO_FITNESS_CONTRIBUTION_NOT_RECURRENT"
+    assert evidence[evid]["simulation_runs"]==64
+    assert evidence[evid]["panel_canonical_sha256"]==result["panel_canonical_sha256"]
+    assert decisions[dec]["status"]=="SELECTION_HOLD_LEARNING_TO_FITNESS_CONTRIBUTION_NOT_RECURRENT_SOURCE_REVIEW_REQUIRED"
+    assert dec in manifest["active_decision_ids"]
     issue=next(x for x in hypotheses["issues"] if x["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_FRESH_2X2_SELECTION_JOINT_MEDIATION_PREREGISTERED_EXECUTION_PENDING"
+    assert issue["status"]=="ACTIVE_2X2_IDENTIFIABILITY_VALID_LEARNING_TO_FITNESS_MEDIATION_NOT_RECURRENT_SOURCE_REVIEW_REQUIRED"
     by={x["id"]:x for x in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_OWNERS_PLUS_STUDY_LOCAL_NEUTRAL_REPLACEMENT_FROZEN_NO_NEW_RUNTIME_MECHANISM"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="FROZEN_2X2_JOINT_INTERACTION_EXECUTION_PENDING"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="FUNCTIONAL_NEUTRAL_HEREDITY_CONTROL_AND_DOUBLE_CONTROL_FROZEN_EXECUTION_PENDING"
+    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="LEARNING_TO_REPRODUCTION_TEMPORAL_EXPOSURE_SPARSE_SOURCE_REVIEW_REQUIRED"
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_OWNERS_AND_NEUTRAL_HEREDITY_CONTROL_MECHANICALLY_VALID_NO_NEW_RUNTIME_OWNER"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="PRIMARY_STRUCTURE_ACF_PRESENT_LEARNING_FITNESS_CONTRIBUTION_ZERO_OF_24_FULL_SELECTION_HOLD"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="COMPLETE_2X2_IDENTITY_HEREDITY_IDENTIFIABILITY_VALID_MEDIATION_ROUTE_SOURCE_REVIEW_REQUIRED"
 
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:
