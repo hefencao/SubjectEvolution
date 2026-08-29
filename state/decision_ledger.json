@@ -2988,6 +2988,17 @@
       ],
       "source_doc": "docs/迭代/v0.311_Selection_joint_mediation_owner_source-first审查.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PREREGISTRATION",
+      "status": "PREREGISTRATION_COMPLETE_2X2_SELECTION_JOINT_MEDIATION_EXECUTION_SEPARATE_UNIT",
+      "decision": "冻结 v0.312 fresh 2×2 Selection joint-mediation target：P1/P2 natural structure panels、8 independent world blocks、reciprocal A/B assignments × L1H1/L0H1/L1H0/L0H0 共 64 arms。H-off 保留 runtime exact birth copy 后，在 newborn 下一 activation 前按 stable child ID + independent replacement seed 从同一 frozen natural panel 选择非 parent donor，仅替换 structural_array_names。primary all-block ITT 计算 C11/C01/C10/C00、ΔL_H、ΔL_noH、ΔH_L 与 J；temporal evidence 只作 claim gate。simulation=0；Selection/catalytic HOLD，执行另立单元。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW"
+      ],
+      "source_doc": "docs/迭代/v0.312_Selection_joint_mediation_2x2资格预注册.md",
+      "next_experiment_ids": []
     }
   ]
 }

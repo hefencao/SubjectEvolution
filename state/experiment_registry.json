@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -8400,6 +8400,253 @@
       "formal_evidence": false,
       "result_summary": "Source review finds no missing neural/lifecycle mechanism: static structure direct behavior, lifetime Learning, exact structural heredity and ordinary reproduction owners all exist. v0.309 is underidentified for joint mediation because it lacks the double-control cell and uses a broad blank-descendant-graph H cut. A fresh 2x2 Learning x parent-structure-identity heredity design with study-local functional neutral replacement is admitted for preregistration; no simulation or runtime change in this unit.",
       "development_seeds": [],
+      "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION",
+      "status": "PREREGISTERED_FRESH_2X2_SELECTION_JOINT_MEDIATION_NO_EXECUTION",
+      "evidence_class": "PREREGISTRATION",
+      "source_doc": "docs/迭代/v0.312_Selection_joint_mediation_2x2资格预注册.md",
+      "purpose": "Freeze a fresh complete 2x2 Learning-writes x parent-structure-identity-heredity Selection joint-mediation qualification with functional neutral newborn structure replacement, all-block ITT structure ACF and a double-difference interaction J, without simulation or shared-runtime changes.",
+      "stop_conditions": [
+        "No simulation in this preregistration commit and no historical 970xx/971xx rerun or reassessment.",
+        "Do not use v0.310 4/24, pair identities, contrast magnitudes or cut outcomes to choose seeds, world count, horizon, effect floor or qualification threshold.",
+        "Do not modify shared runtime or add selector, reward/value, fitness owner, acquired-state heredity or pair/seed/structure-specific neural capability.",
+        "H-off may replace only SubjectVMStorage.structural_array_names after birth and before newborn next activation, using stable child entity ID plus frozen replacement seed and no outcome/fitness read.",
+        "All predeclared world blocks remain in the primary ITT estimator; zero descendant-reproduction denominator maps to zero contrast and realized opportunity never censors primary samples.",
+        "Any target/source, reciprocal assignment, parentage, reset, L-cut, H-on exact-copy, H-off neutral-replacement or raw completeness mismatch fails closed with no partial resume/rerun."
+      ],
+      "support_conditions": [
+        "v0.311 source review found existing Learning, exact structural heredity and reproduction/death owners adequate; the remaining gap is factorial/control identifiability.",
+        "The prior three-cell design lacks L-off x H-off and the old inherit_structure_on_birth=false H-cut is a broad blank-descendant-graph ablation.",
+        "Birth occurs after current-tick SubjectVM activation, so study-local neutral structure replacement can occur after birth and before newborn first activation without a runtime seam.",
+        "Fresh structure seeds 97401/97402, world seeds 97501..97508, assignment seeds 97601..97608 and replacement seeds 97701..97708 had zero exact-token collisions before target freeze.",
+        "64 arms are the complete four-cell extension of the prior fixed two-panel/four-world/two-assignment design; 256 ticks and ThoughtEvent 64/48 reuse lifecycle-safe contracts independent of outcomes."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "protocol": {
+        "mode": "fresh-selection-joint-mediation-2x2-preregistration",
+        "parent_experiment_id": "SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW",
+        "runtime_baseline_version": "0.262.0",
+        "target_path": "studies/d1z_subject_vm_selection_joint_mediation_2x2_v1/target.json",
+        "target_identity": "b136f08303ac5e1635c1fe38fda93838c30b5296001a403dc36562e0bc9869c7",
+        "structure_panels": {
+          "P1": 97401,
+          "P2": 97402
+        },
+        "blocks": [
+          {
+            "id": "P1A1",
+            "panel": "P1",
+            "cohort": "A",
+            "world_seed": 97501,
+            "assignment_seed": 97601,
+            "replacement_seed": 97701
+          },
+          {
+            "id": "P1A2",
+            "panel": "P1",
+            "cohort": "A",
+            "world_seed": 97502,
+            "assignment_seed": 97602,
+            "replacement_seed": 97702
+          },
+          {
+            "id": "P1B1",
+            "panel": "P1",
+            "cohort": "B",
+            "world_seed": 97503,
+            "assignment_seed": 97603,
+            "replacement_seed": 97703
+          },
+          {
+            "id": "P1B2",
+            "panel": "P1",
+            "cohort": "B",
+            "world_seed": 97504,
+            "assignment_seed": 97604,
+            "replacement_seed": 97704
+          },
+          {
+            "id": "P2A1",
+            "panel": "P2",
+            "cohort": "A",
+            "world_seed": 97505,
+            "assignment_seed": 97605,
+            "replacement_seed": 97705
+          },
+          {
+            "id": "P2A2",
+            "panel": "P2",
+            "cohort": "A",
+            "world_seed": 97506,
+            "assignment_seed": 97606,
+            "replacement_seed": 97706
+          },
+          {
+            "id": "P2B1",
+            "panel": "P2",
+            "cohort": "B",
+            "world_seed": 97507,
+            "assignment_seed": 97607,
+            "replacement_seed": 97707
+          },
+          {
+            "id": "P2B2",
+            "panel": "P2",
+            "cohort": "B",
+            "world_seed": 97508,
+            "assignment_seed": 97608,
+            "replacement_seed": 97708
+          }
+        ],
+        "fresh_seeds": [
+          97401,
+          97402,
+          97501,
+          97502,
+          97503,
+          97504,
+          97505,
+          97506,
+          97507,
+          97508,
+          97601,
+          97602,
+          97603,
+          97604,
+          97605,
+          97606,
+          97607,
+          97608,
+          97701,
+          97702,
+          97703,
+          97704,
+          97705,
+          97706,
+          97707,
+          97708
+        ],
+        "ticks_per_arm": 256,
+        "initial_entities": 24,
+        "max_entities": 64,
+        "thought_event_capacity_per_subject": 64,
+        "thought_event_retention_ticks": 48,
+        "assignments": [
+          "A",
+          "B"
+        ],
+        "cells": [
+          "L1H1",
+          "L0H1",
+          "L1H0",
+          "L0H0"
+        ],
+        "planned_arm_runs": 64,
+        "preregistration_simulation_runs": 0,
+        "heredity_off_contract": {
+          "runtime_inherit_structure_on_birth": true,
+          "when": "after birth commit and before newborn next SubjectVM activation",
+          "surface": "SubjectVMStorage.structural_array_names only",
+          "donor_family": "same frozen natural structure panel",
+          "assignment_owner": "stable child entity ID plus independent block replacement seed; exclude parent current structure index",
+          "parent_exact_structure_identity_preserved": false,
+          "general_natural_neural_function_preserved": true,
+          "owner_genotype_resource_position_dynamic_eligibility_acquired_state_changed": false,
+          "outcome_or_fitness_read": false
+        },
+        "primary_estimand": {
+          "endpoint": "generation>=1 parent accepted reproduction by randomized founder treatment structure lineage",
+          "D": "(W(S1)-W(S2))/(W(S1)+W(S2)); zero denominator -> 0",
+          "C": "(D_A+D_B)/2",
+          "I": "(D_A-D_B)/2",
+          "C11": "L1H1",
+          "C01": "L0H1",
+          "C10": "L1H0",
+          "C00": "L0H0",
+          "DeltaL_H": "C11-C01",
+          "DeltaL_noH": "C10-C00",
+          "DeltaH_L": "C11-C10",
+          "J": "(C11-C01)-(C10-C00)",
+          "all_predeclared_blocks_included": true,
+          "realized_opportunity_primary_censor": false,
+          "world_block_independent_unit": true,
+          "within_world_pairs_clustered": true
+        },
+        "qualification": {
+          "intact_acf_recurrence": "cohort A/B C11 both nonzero and same sign",
+          "learning_contribution": "cohort A/B DeltaL_H nonzero and aligned with corresponding C11",
+          "identity_heredity_contribution": "cohort A/B DeltaH_L nonzero and aligned with corresponding C11",
+          "joint_interaction": "cohort A/B J nonzero and aligned with corresponding C11",
+          "temporal_mediation": "each cohort >=1 L1H1 block with learned state strictly before descendant-parent reproduction",
+          "historical_magnitude_floor": null,
+          "panel_support": "at least one identified pair per structure panel",
+          "overall": "both P1 and P2 supported",
+          "identified_rate": "DESCRIPTIVE_ONLY"
+        },
+        "execution_contract": {
+          "arm_process_isolation": true,
+          "max_workers_allowed": [
+            0,
+            16
+          ],
+          "max_workers_zero_semantics": "auto bounded by 16 and job count",
+          "worker_count_scientific_identity": false,
+          "runner_assesses_science": false,
+          "independent_raw_only_assessment": true,
+          "partial_resume_or_rerun": false,
+          "result_subdir": "subject_vm_selection_joint_mediation_2x2_v1"
+        },
+        "observer_feedback_to_subject": false,
+        "designer_fitness_or_reward": false,
+        "acquired_learned_state_heredity": false,
+        "selection_gate_status": "PREREGISTERED_EXECUTION_PENDING",
+        "catalytic_screening_status": "HOLD_SELECTION_RESULT_PENDING",
+        "next_p0": "EXECUTE_FROZEN_2X2_SELECTION_JOINT_MEDIATION_QUALIFICATION"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PREREGISTRATION"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "Fresh 64-arm 2x2 target frozen only; simulation=0. The design retains randomized structure ACF and completes Learning x parent-structure-identity heredity with a functional neutral newborn replacement control and preregistered double-difference J. Selection/catalytic remain HOLD until separate execution.",
+      "development_seeds": [],
+      "fresh_seeds": [
+        97401,
+        97402,
+        97501,
+        97502,
+        97503,
+        97504,
+        97505,
+        97506,
+        97507,
+        97508,
+        97601,
+        97602,
+        97603,
+        97604,
+        97605,
+        97606,
+        97607,
+        97608,
+        97701,
+        97702,
+        97703,
+        97704,
+        97705,
+        97706,
+        97707,
+        97708
+      ],
       "next_experiment_ids": []
     }
   ]

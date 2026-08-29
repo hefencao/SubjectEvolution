@@ -1,0 +1,20 @@
+{
+  "study_id": "SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION",
+  "status": "PREREGISTERED_NO_EXECUTION",
+  "source_doc": "docs/迭代/v0.312_Selection_joint_mediation_2x2资格预注册.md",
+  "target": "target.json",
+  "result_subdir": "subject_vm_selection_joint_mediation_2x2_v1",
+  "simulation_runs_in_preregistration": 0,
+  "arm_count": 64,
+  "cells": [
+    "L1H1",
+    "L0H1",
+    "L1H0",
+    "L0H0"
+  ],
+  "max_workers_allowed": [
+    0,
+    16
+  ],
+  "shared_runtime_changed": false
+}

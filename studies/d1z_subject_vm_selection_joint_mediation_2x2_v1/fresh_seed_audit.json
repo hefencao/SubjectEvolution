@@ -1,0 +1,40 @@
+{
+  "status": "FRESH_EXACT_TOKEN_AUDIT_PASS",
+  "method": "repository-wide rg -w before target freeze",
+  "structure_seeds": [
+    97401,
+    97402
+  ],
+  "world_seeds": [
+    97501,
+    97502,
+    97503,
+    97504,
+    97505,
+    97506,
+    97507,
+    97508
+  ],
+  "assignment_seeds": [
+    97601,
+    97602,
+    97603,
+    97604,
+    97605,
+    97606,
+    97607,
+    97608
+  ],
+  "replacement_seeds": [
+    97701,
+    97702,
+    97703,
+    97704,
+    97705,
+    97706,
+    97707,
+    97708
+  ],
+  "historical_raw_read_for_seed_selection": false,
+  "simulation_runs": 0
+}

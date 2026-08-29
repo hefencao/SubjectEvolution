@@ -4124,14 +4124,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_JOINT_MEDIATION_IDENTIFIABILITY_REVIEW_COMPLETE_FRESH_2X2_PREREGISTRATION_ALLOWED",
+      "status": "ACTIVE_FRESH_2X2_SELECTION_JOINT_MEDIATION_PREREGISTERED_EXECUTION_PENDING",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "ALL_BLOCK_ITT_RETAIN_TEMPORAL_MEDIATION_CLAIM_GATE_NOT_SAMPLE_FILTER",
-          "statement": "Future joint mediation design must retain all preregistered blocks in the primary estimator; temporal Learning-before-descendant evidence may gate the mediation claim but cannot select the sample.",
+          "status": "ALL_BLOCK_ITT_TEMPORAL_MEDIATION_GATE_FROZEN_EXECUTION_PENDING",
+          "statement": "All preregistered blocks remain in primary ITT; L1H1 learning-before-descendant evidence is a claim gate, never a primary sample filter.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
@@ -4141,15 +4141,16 @@
             "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW",
             "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PANEL",
-            "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW",
+            "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_LEARNING_HEREDITY_REPRODUCTION_OWNERS_ADEQUATE_NO_RUNTIME_MECHANISM",
-          "statement": "Lifetime Learning writer/read, exact structural inheritance and ordinary reproduction/death owners all exist. No new runtime owner is admitted; missing identifiability is study-factorial/control composition.",
+          "status": "EXISTING_OWNERS_PLUS_STUDY_LOCAL_NEUTRAL_REPLACEMENT_FROZEN_NO_NEW_RUNTIME_MECHANISM",
+          "statement": "Learning, exact structural heredity and reproduction owners remain unchanged; H-off uses only a study-local post-birth structural-array replacement and adds no runtime selector or neural owner.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4157,15 +4158,16 @@
             "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW",
             "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PANEL",
-            "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW",
+            "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "OBJECTIVE_LIFECYCLE_ONLY_NO_DESIGNER_FITNESS_SOURCE_REVIEW_COMPLETE",
-          "statement": "Randomized reciprocal assignment uses only categorical structure identity and ordinary descendant reproduction; no structure is labeled good/bad and no designer reward, fitness coordinate or value sign enters subject/world.",
+          "status": "OBJECTIVE_LIFECYCLE_ONLY_NO_DESIGNER_FITNESS_2X2_FROZEN",
+          "statement": "The 2x2 uses categorical structure identity and ordinary descendant reproduction only; replacement and assessment read no reward/value/fitness coordinate and feed nothing back.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4173,15 +4175,16 @@
             "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW",
             "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PANEL",
-            "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW",
+            "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "JOINT_MEDIATION_UNDERIDENTIFIED_THREE_CELL_2X2_INTERACTION_REQUIRED",
-          "statement": "Three-cell v0.309 cannot identify whether the Learning fitness increment depends on parent-specific structure identity heredity. A fresh four-cell interaction is required before Selection qualification can be revisited.",
+          "status": "FROZEN_2X2_JOINT_INTERACTION_EXECUTION_PENDING",
+          "statement": "The fresh target will test whether intact randomized structure ACF contains Learning and identity-heredity contributions plus a co-localized double-difference J across independent cohorts/panels.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4192,15 +4195,16 @@
             "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW",
             "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PANEL",
-            "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW",
+            "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "H_BROAD_ABLATION_CONFOUNDS_IDENTITY_WITH_DESCENDANT_NEURAL_FUNCTION_NEUTRAL_REPLACEMENT_REQUIRED",
-          "statement": "Current H cut initializes structurally blank descendants while parent/world/genotype carryover remains. Final identity-specific heredity testing needs functional neutral structure replacement rather than blank-descendant ablation.",
+          "status": "FUNCTIONAL_NEUTRAL_HEREDITY_CONTROL_AND_DOUBLE_CONTROL_FROZEN_EXECUTION_PENDING",
+          "statement": "The missing double-control cell and broad blank-graph H ablation are replaced by a complete factorial and parent-identity-specific functional neutral replacement with all-block ITT.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4208,12 +4212,13 @@
             "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW",
             "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PANEL",
-            "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW",
+            "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.311 simulation=0 source review: existing owners adequate; current H cut is broad blank-descendant neural ablation and three-cell factorial lacks the double-control cell. Fresh 2x2 L x parent-structure-identity heredity design with functional neutral replacement is allowed for preregistration; Selection/catalytic HOLD."
+      "note": "v0.312 freezes a fresh complete 2x2 Learning x parent-structure-identity heredity target with functional neutral newborn structure replacement, all-block ITT and J interaction; simulation=0; Selection/catalytic HOLD until separate execution."
     }
   ],
   "mechanism_proposals": [

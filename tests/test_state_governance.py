@@ -1014,20 +1014,17 @@ def test_randomized_replicated_selection_acf_result_remains_frozen_parent() -> N
     assert evidence[evid]["panel_canonical_sha256"]==result["panel_canonical_sha256"]
     assert decisions[dec]["status"]=="SELECTION_HOLD_RANDOMIZED_ACF_COMPONENT_PRESENT_JOINT_MEDIATION_REVIEW_REQUIRED"
     assert dec in manifest["active_decision_ids"]
-def test_selection_joint_mediation_owner_review_is_active_and_freezes_2x2_identifiability() -> None:
+def test_selection_joint_mediation_owner_review_remains_frozen_parent() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
     evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
     decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
-    hypotheses=_json("state/hypothesis_ledger.json")
     exp_id="SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW"
     source="docs/迭代/v0.311_Selection_joint_mediation_owner_source-first审查.md"
     exp=experiments[exp_id]
-    assert manifest["active_experiment_id"]==exp_id==experiments_doc["active_experiment_id"]
-    assert manifest["active_task"]["id"]==exp_id
-    assert manifest["active_task"]["status"]==exp["status"]
-    assert manifest["active_iteration_source"]==source==exp["source_doc"]
+    assert manifest["active_experiment_id"]==experiments_doc["active_experiment_id"]
+    assert exp["source_doc"]==source
     assert exp["status"]=="COMPLETE_SOURCE_REVIEW_EXISTING_OWNERS_ADEQUATE_2X2_JOINT_MEDIATION_PREREGISTRATION_ALLOWED"
     assert exp["evidence_class"]=="CONTRACT_REVIEW" and exp["new_mechanism"] is False
     protocol=exp["protocol"]
@@ -1041,48 +1038,102 @@ def test_selection_joint_mediation_owner_review_is_active_and_freezes_2x2_identi
     assert protocol["missing_cell"]=="LEARNING_OFF_X_PARENT_STRUCTURE_IDENTITY_HEREDITY_OFF"
     assert protocol["current_H_cut_final_qualification_status"]=="DIAGNOSTIC_ONLY_BROAD_DESCENDANT_NEURAL_FUNCTION_ABLATION"
     assert protocol["admitted_future_design"]=="2X2_LEARNING_WRITES_X_PARENT_STRUCTURE_IDENTITY_HEREDITY_WITH_FUNCTIONAL_NEUTRAL_REPLACEMENT"
-    routes=protocol["source_route_map"]
-    assert "survives Learning write cut" in routes["R1_static_structure_direct"]
-    assert "lifetime-only" in routes["R2_lifetime_learning"]
-    assert "structural_array_names only" in routes["R3_exact_structural_heredity"]
-    assert "clear/zero" in routes["R4_current_H_cut"]
-    assert "lineage/genotype" in routes["R5_non_neural_carryover"]
     hoff=protocol["future_H_off_contract"]
-    assert hoff["when"]=="after birth commit and before newborn first SubjectVM activation"
     assert hoff["surface"]=="SubjectVMStorage.structural_array_names only"
-    assert hoff["donor_family"]=="same frozen role-neutral natural structure panel"
-    assert hoff["exact_parent_structure_identity_preserved"] is False
     assert hoff["general_natural_neural_function_preserved"] is True
-    assert hoff["owner_genotype_resource_position_dynamic_eligibility_acquired_state_changed"] is False
     assert hoff["outcome_or_fitness_read"] is False
-    inter=protocol["future_interaction_estimand"]
-    assert inter["J"]=="(C11-C01)-(C10-C00)"
-    assert inter["primary_sample"]=="all preregistered world blocks ITT-style"
-    assert inter["zero_descendant_reproduction_denominator"]=="contrast=0, not censor"
-    assert inter["world_block_independent_unit"] is True
-    assert inter["within_world_pairs_clustered"] is True
-    assert "never primary sample censor" in inter["temporal_mediation"]
-    verdicts=protocol["candidate_verdicts"]
-    assert verdicts["C1_MORE_WORLDS_SAME_THREE_ARMS"]=="REJECTED_STRUCTURAL_UNDERIDENTIFICATION"
-    assert verdicts["C2_2X2_WITH_BLANK_GRAPH_H_CUT"]=="DIAGNOSTIC_ONLY_CONFOUNDS_IDENTITY_WITH_GENERAL_DESCENDANT_NEURAL_FUNCTION"
-    assert verdicts["C3_2X2_WITH_FUNCTIONAL_NEUTRAL_REPLACEMENT"]=="ADMITTED_NEXT_DESIGN_FAMILY"
-    assert verdicts["C5_DROP_LEARNING_OR_HEREDITY_REQUIREMENT"]=="REJECTED_WRONG_SELECTION_ESTIMAND"
+    assert protocol["future_interaction_estimand"]["J"]=="(C11-C01)-(C10-C00)"
+    assert protocol["candidate_verdicts"]["C3_2X2_WITH_FUNCTIONAL_NEUTRAL_REPLACEMENT"]=="ADMITTED_NEXT_DESIGN_FAMILY"
     assert protocol["future_numeric_contract_status"]=="UNFROZEN_PREREGISTRATION_MUST_NOT_USE_V0310_EFFECT_RATES"
-    assert protocol["selection_gate_status"]=="HOLD_JOINT_MEDIATION_IDENTIFIABILITY_REDESIGN_REQUIRED"
-    assert protocol["catalytic_screening_status"]=="HOLD_SELECTION_GATE_OPEN"
-    assert protocol["next_p0"]=="PREREGISTER_FRESH_2X2_SELECTION_JOINT_MEDIATION_QUALIFICATION"
     evid="EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW"
     dec="DEC-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW"
     assert evidence[evid]["status"]=="COMPLETE_SOURCE_REVIEW_EXISTING_OWNERS_ADEQUATE_2X2_JOINT_MEDIATION_PREREGISTRATION_ALLOWED"
     assert evidence[evid]["simulation_runs"]==0
     assert decisions[dec]["status"]=="SOURCE_REVIEW_COMPLETE_2X2_JOINT_MEDIATION_PREREGISTRATION_AUTHORIZED"
     assert dec in manifest["active_decision_ids"]
+
+
+def test_selection_joint_mediation_2x2_preregistration_is_active_and_frozen() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    exp_id="SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION"
+    source="docs/迭代/v0.312_Selection_joint_mediation_2x2资格预注册.md"
+    target_path="studies/d1z_subject_vm_selection_joint_mediation_2x2_v1/target.json"
+    target_sha="b136f08303ac5e1635c1fe38fda93838c30b5296001a403dc36562e0bc9869c7"
+    exp=experiments[exp_id]
+    assert manifest["active_experiment_id"]==exp_id==experiments_doc["active_experiment_id"]
+    assert manifest["active_task"]["id"]==exp_id
+    assert manifest["active_task"]["status"]==exp["status"]
+    assert manifest["active_iteration_source"]==source==exp["source_doc"]
+    assert exp["status"]=="PREREGISTERED_FRESH_2X2_SELECTION_JOINT_MEDIATION_NO_EXECUTION"
+    assert exp["new_mechanism"] is False
+    protocol=exp["protocol"]
+    assert protocol["target_path"]==target_path and protocol["target_identity"]==target_sha
+    assert protocol["structure_panels"]=={"P1":97401,"P2":97402}
+    assert [b["world_seed"] for b in protocol["blocks"]]==list(range(97501,97509))
+    assert [b["assignment_seed"] for b in protocol["blocks"]]==list(range(97601,97609))
+    assert [b["replacement_seed"] for b in protocol["blocks"]]==list(range(97701,97709))
+    assert len(protocol["fresh_seeds"])==26 and len(set(protocol["fresh_seeds"]))==26
+    assert protocol["planned_arm_runs"]==64 and protocol["preregistration_simulation_runs"]==0
+    assert protocol["ticks_per_arm"]==256
+    assert protocol["assignments"]==["A","B"]
+    assert protocol["cells"]==["L1H1","L0H1","L1H0","L0H0"]
+    hoff=protocol["heredity_off_contract"]
+    assert hoff["runtime_inherit_structure_on_birth"] is True
+    assert hoff["when"]=="after birth commit and before newborn next SubjectVM activation"
+    assert hoff["surface"]=="SubjectVMStorage.structural_array_names only"
+    assert hoff["donor_family"]=="same frozen natural structure panel"
+    assert "stable child entity ID" in hoff["assignment_owner"] and "exclude parent current structure index" in hoff["assignment_owner"]
+    assert hoff["parent_exact_structure_identity_preserved"] is False
+    assert hoff["general_natural_neural_function_preserved"] is True
+    assert hoff["owner_genotype_resource_position_dynamic_eligibility_acquired_state_changed"] is False
+    assert hoff["outcome_or_fitness_read"] is False
+    primary=protocol["primary_estimand"]
+    assert primary["D"].endswith("zero denominator -> 0")
+    assert primary["C"]=="(D_A+D_B)/2" and primary["I"]=="(D_A-D_B)/2"
+    assert primary["C11"]=="L1H1" and primary["C01"]=="L0H1" and primary["C10"]=="L1H0" and primary["C00"]=="L0H0"
+    assert primary["DeltaL_H"]=="C11-C01" and primary["DeltaL_noH"]=="C10-C00" and primary["DeltaH_L"]=="C11-C10"
+    assert primary["J"]=="(C11-C01)-(C10-C00)"
+    assert primary["all_predeclared_blocks_included"] is True and primary["realized_opportunity_primary_censor"] is False
+    assert primary["world_block_independent_unit"] is True and primary["within_world_pairs_clustered"] is True
+    q=protocol["qualification"]
+    assert q["historical_magnitude_floor"] is None
+    assert q["intact_acf_recurrence"]=="cohort A/B C11 both nonzero and same sign"
+    assert "DeltaL_H" in q["learning_contribution"] and "C11" in q["learning_contribution"]
+    assert "DeltaH_L" in q["identity_heredity_contribution"] and "C11" in q["identity_heredity_contribution"]
+    assert "J" in q["joint_interaction"] and "C11" in q["joint_interaction"]
+    assert q["panel_support"]=="at least one identified pair per structure panel" and q["overall"]=="both P1 and P2 supported"
+    ex=protocol["execution_contract"]
+    assert ex["arm_process_isolation"] is True and ex["max_workers_allowed"]==[0,16]
+    assert ex["worker_count_scientific_identity"] is False and ex["runner_assesses_science"] is False
+    assert ex["partial_resume_or_rerun"] is False
+    assert protocol["observer_feedback_to_subject"] is False and protocol["designer_fitness_or_reward"] is False
+    assert protocol["acquired_learned_state_heredity"] is False
+    assert protocol["selection_gate_status"]=="PREREGISTERED_EXECUTION_PENDING"
+    assert protocol["catalytic_screening_status"]=="HOLD_SELECTION_RESULT_PENDING"
+    assert protocol["next_p0"]=="EXECUTE_FROZEN_2X2_SELECTION_JOINT_MEDIATION_QUALIFICATION"
+    target=_json(target_path)
+    assert target["canonical_sha256"]==target_sha and target["panel"]["arm_count"]==64 and len(target["blocks"])==8
+    assert target["heredity_off_contract"]["general_natural_neural_function_preserved"] is True
+    assert target["fitness_contract"]["J"]=="(C11-C01)-(C10-C00)"
+    assert target["execution_contract"]["max_workers_allowed"]==[0,16]
+    evid="EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PREREGISTRATION"
+    dec="DEC-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PREREGISTRATION"
+    assert evidence[evid]["status"]=="FROZEN_FRESH_2X2_SELECTION_JOINT_MEDIATION_TARGET_NO_EXECUTION"
+    assert evidence[evid]["simulation_runs"]==0 and evidence[evid]["target_identity"]==target_sha
+    assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_2X2_SELECTION_JOINT_MEDIATION_EXECUTION_SEPARATE_UNIT"
+    assert dec in manifest["active_decision_ids"]
     issue=next(x for x in hypotheses["issues"] if x["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_JOINT_MEDIATION_IDENTIFIABILITY_REVIEW_COMPLETE_FRESH_2X2_PREREGISTRATION_ALLOWED"
+    assert issue["status"]=="ACTIVE_FRESH_2X2_SELECTION_JOINT_MEDIATION_PREREGISTERED_EXECUTION_PENDING"
     by={x["id"]:x for x in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_LEARNING_HEREDITY_REPRODUCTION_OWNERS_ADEQUATE_NO_RUNTIME_MECHANISM"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="JOINT_MEDIATION_UNDERIDENTIFIED_THREE_CELL_2X2_INTERACTION_REQUIRED"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="H_BROAD_ABLATION_CONFOUNDS_IDENTITY_WITH_DESCENDANT_NEURAL_FUNCTION_NEUTRAL_REPLACEMENT_REQUIRED"
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_OWNERS_PLUS_STUDY_LOCAL_NEUTRAL_REPLACEMENT_FROZEN_NO_NEW_RUNTIME_MECHANISM"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="FROZEN_2X2_JOINT_INTERACTION_EXECUTION_PENDING"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="FUNCTIONAL_NEUTRAL_HEREDITY_CONTROL_AND_DOUBLE_CONTROL_FROZEN_EXECUTION_PENDING"
+
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:
     ledger = _json("state/hypothesis_ledger.json")

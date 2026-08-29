@@ -64,14 +64,14 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW",
+    "id": "SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION",
     "type": "EXPERIMENT",
-    "status": "COMPLETE_SOURCE_REVIEW_EXISTING_OWNERS_ADEQUATE_2X2_JOINT_MEDIATION_PREREGISTRATION_ALLOWED",
-    "purpose": "v0.311 source review finds existing Selection/Learning/heredity owners adequate and localizes the gap to three-cell joint-mediation underidentification plus a broad blank-descendant H cut. Fresh 2x2 functional-neutral-replacement preregistration is next; simulation=0; Selection/catalytic HOLD."
+    "status": "PREREGISTERED_FRESH_2X2_SELECTION_JOINT_MEDIATION_NO_EXECUTION",
+    "purpose": "v0.312 preregisters the fresh complete 2x2 Learning×parent-structure-identity-heredity Selection joint-mediation target with functional neutral newborn replacement; 64 arms frozen, simulation=0, Selection/catalytic HOLD."
   },
-  "active_experiment_id": "SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.311_Selection_joint_mediation_owner_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.312_Selection_joint_mediation_2x2资格预注册.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -273,7 +273,8 @@
     "DEC-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW",
     "DEC-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PREREGISTRATION",
     "DEC-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PANEL",
-    "DEC-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW"
+    "DEC-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW",
+    "DEC-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PREREGISTRATION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
