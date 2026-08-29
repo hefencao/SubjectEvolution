@@ -2812,6 +2812,16 @@
       "next_experiment_ids": [
         "SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC"
       ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
+      "status": "PRE_DIVERGENCE_A_B_NECESSITY_COMPATIBLE_DOWNSTREAM_GENERAL_MECHANISM_REVIEW_REQUIRED",
+      "decision": "接受 v0.297 frozen assessor：95501..95516 全部完成且 identity-valid；7 个 causal-divergent pair 在 strict pre-divergence intact prefix 上全部 A-ready/B-ready，故 A/B temporal precursor 与必要前提解释相容。9 个 nondivergent pair 按预注册 censored，不作 sufficiency/discriminating-support；4/7 divergence 有 behavior manifestation。Learning 仍 undecided。下一 P0 转向 consumed identity-bound experience→persistent neural update→later policy read 的通用 mechanism/owner source-first review；禁止继续调 window/threshold/seed 或为实验通过加入窄 neural special case/oracle/第二 solver。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL"
+      ],
+      "source_doc": "docs/迭代/v0.297_Learning_substrate_temporal_prefix诊断结果与下游机制边界.md",
+      "next_experiment_ids": []
     }
   ]
 }

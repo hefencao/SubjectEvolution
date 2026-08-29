@@ -45,6 +45,7 @@
     "docs/迭代/v0.294_Learning_substrate_repaired_fresh诊断结果与时序边界.md",
     "docs/迭代/v0.295_Learning_substrate时序prefix可观测性source-first审查.md",
     "docs/迭代/v0.296_Learning_substrate_temporal_prefix_fresh诊断预注册.md",
+    "docs/迭代/v0.297_Learning_substrate_temporal_prefix诊断结果与下游机制边界.md",
     "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md"
   ],
   "required_machine_state": [
@@ -58,12 +59,12 @@
   "active_task": {
     "id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC",
     "type": "EXPERIMENT",
-    "status": "PREREGISTERED_TARGET_FROZEN_NOT_EXECUTED",
-    "purpose": "fresh temporal target e5ec20f5… 已冻结；95501..95516 strict pre-divergence prefix diagnostic，本提交 simulation=0，下一独立单元才执行。"
+    "status": "COMPLETE_PRE_DIVERGENCE_A_B_NECESSITY_COMPATIBLE_DOWNSTREAM_GENERAL_MECHANISM_REVIEW_REQUIRED",
+    "purpose": "fresh temporal panel 已完成：7/7 observed divergence 前 A/B-ready；nondivergent censored。下一 P0 转向 post-consumption 通用 neural learning owner source-first review，不再调窗口或为实验实现窄能力。"
   },
   "active_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.296_Learning_substrate_temporal_prefix_fresh诊断预注册.md",
+  "active_iteration_source": "docs/迭代/v0.297_Learning_substrate_temporal_prefix诊断结果与下游机制边界.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -250,7 +251,8 @@
     "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PREREGISTRATION",
     "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PANEL",
     "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW",
-    "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PREREGISTRATION"
+    "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PREREGISTRATION",
+    "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

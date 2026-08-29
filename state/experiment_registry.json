@@ -6774,10 +6774,10 @@
     },
     {
       "id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC",
-      "status": "PREREGISTERED_TARGET_FROZEN_NOT_EXECUTED",
+      "status": "COMPLETE_PRE_DIVERGENCE_A_B_NECESSITY_COMPATIBLE_DOWNSTREAM_GENERAL_MECHANISM_REVIEW_REQUIRED",
       "evidence_class": "DEVELOPMENT_PROBE",
-      "source_doc": "docs/迭代/v0.296_Learning_substrate_temporal_prefix_fresh诊断预注册.md",
-      "purpose": "以 fresh 95501..95516 检验 v0.295 `PREFIX_CAUSAL_PRE_DIVERGENCE_STATE`：只对 causal-divergent pair 的 strict pre-divergence intact prefix 判定 A/B readiness；nondivergent censored。本单元只预注册，simulation=0。",
+      "source_doc": "docs/迭代/v0.297_Learning_substrate_temporal_prefix诊断结果与下游机制边界.md",
+      "purpose": "fresh temporal diagnostic 已完成：7/7 causal-divergent pair 在 strict pre-divergence prefix 中均 A/B-ready，故 A/B temporal precursor 与必要前提解释相容；nondivergent 9 对 censored，不作 sufficiency。下一步转向 post-consumption 通用 neural update/read owner source-first review。",
       "stop_conditions": [
         "Do not execute any simulation until this preregistration commit is accepted and target/source identity verifies exactly.",
         "Do not use, rerun or pool seeds from 940xx, 953xx or 954xx; use only frozen fresh 95501..95516 once.",
@@ -6916,14 +6916,105 @@
           "assessment_separate": true
         },
         "experiment_specific_neural_special_cases_forbidden": true,
-        "shared_runtime_change": false
+        "shared_runtime_change": false,
+        "execution": {
+          "status": "COMPLETE_16_OF_16_PAIRS_32_OF_32_ARMS_ASSESSED",
+          "requested_max_workers": 16,
+          "resolved_max_workers": 16,
+          "worker_count_execution_metadata_only": true,
+          "completed_pairs": [
+            95501,
+            95502,
+            95503,
+            95504,
+            95505,
+            95506,
+            95507,
+            95508,
+            95509,
+            95510,
+            95511,
+            95512,
+            95513,
+            95514,
+            95515,
+            95516
+          ],
+          "completed_arm_reports": 32,
+          "partial_pairs": [],
+          "identity_errors": 0,
+          "artifact_manifest_sha256": "3e2ecacacee9d956083043d528571cdc67eb184a7c6cdd37c219cc7e0218abfc",
+          "panel_sha256": "8439ae0bdffcd48aedd568c165e040cafcd1b477eb4f6431feee01a39b8ea419",
+          "causal_divergence_pair_count": 7,
+          "nondivergent_censored_pair_count": 9,
+          "behavior_manifestation_pair_count": 4,
+          "A_predivergence_necessary_compatible": true,
+          "B_predivergence_necessary_compatible": true,
+          "divergent_without_A_precondition_seeds": [],
+          "divergent_without_B_precondition_seeds": [],
+          "nondivergent_sufficiency_claim": false,
+          "learning_gate_threshold_applied": false,
+          "divergent_pairs": [
+            {
+              "seed": 95502,
+              "first_A_ready_index": 31,
+              "first_B_ready_index": 32,
+              "first_divergent_record_index": 144,
+              "behavior_manifestation": false
+            },
+            {
+              "seed": 95505,
+              "first_A_ready_index": 28,
+              "first_B_ready_index": 29,
+              "first_divergent_record_index": 36,
+              "behavior_manifestation": false
+            },
+            {
+              "seed": 95507,
+              "first_A_ready_index": 99,
+              "first_B_ready_index": 100,
+              "first_divergent_record_index": 106,
+              "behavior_manifestation": true
+            },
+            {
+              "seed": 95508,
+              "first_A_ready_index": 134,
+              "first_B_ready_index": 135,
+              "first_divergent_record_index": 338,
+              "behavior_manifestation": true
+            },
+            {
+              "seed": 95509,
+              "first_A_ready_index": 68,
+              "first_B_ready_index": 69,
+              "first_divergent_record_index": 122,
+              "behavior_manifestation": false
+            },
+            {
+              "seed": 95511,
+              "first_A_ready_index": 43,
+              "first_B_ready_index": 44,
+              "first_divergent_record_index": 144,
+              "behavior_manifestation": true
+            },
+            {
+              "seed": 95516,
+              "first_A_ready_index": 2,
+              "first_B_ready_index": 3,
+              "first_divergent_record_index": 9,
+              "behavior_manifestation": true
+            }
+          ],
+          "scientific_interpretation": "A/B strict pre-divergence readiness is necessary-compatible for all 7 observed causal divergences; nondivergent pairs are censored, so no sufficiency/discriminating-support or Learning claim."
+        }
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PREREGISTRATION"
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PREREGISTRATION",
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "result_summary": "Fresh temporal target e5ec20f5… preregistered with seeds 95501..95516, 1024 ticks/arm, no numeric early window/lookback, strict records[:d] precursor owner, nondivergent censoring, process-isolated 0/16 worker runner and no gate threshold. No simulation run.",
+      "result_summary": "Panel complete: 16/16 pairs, 32/32 arms, 0 partial; 7 causal divergences, 9 censored nondivergent, 4 behavior manifestations. All 7 divergent pairs were A/B-ready strictly before divergence, so A/B temporal necessity is compatible in this fresh panel. Nondivergent sufficiency is not assessed; Learning remains undecided. Next P0 is general post-consumption neural update/read owner review, not window tuning or narrow special cases.",
       "development_seeds": [
         95501,
         95502,

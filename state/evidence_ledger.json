@@ -4490,6 +4490,29 @@
       "target_identity": "e5ec20f54c51eec43b386f3837a7293132cfebe4066791011289bc9f85b05e7e",
       "result": "PREREGISTERED_NOT_EXECUTED; simulation_runs=0; planned future arm runs=32 under frozen temporal target only.",
       "claim_boundary": "Preregistration evidence only. The experiment diagnoses general neural substrate/owner timing and may guide later general mechanism changes; it authorizes no experiment-specific neural special case, Learning gate result, Goal/value, Selection or catalytic claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
+      "experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC",
+      "class": "DEVELOPMENT_PROBE",
+      "status": "COMPLETE_PRE_DIVERGENCE_A_B_NECESSITY_COMPATIBLE",
+      "summary": "Fresh temporal panel completed 16/16 pairs with 32 identity-valid arms and zero partials. Seven pairs causally diverged; all 7 were A-ready and B-ready on intact records[:d] strictly before the first divergent record. Four of seven divergences also manifested as full-horizon ordinary-success total differences. Nine nondivergent pairs are censored and provide no sufficiency/discriminating-support claim.",
+      "artifacts": [
+        "docs/迭代/v0.297_Learning_substrate_temporal_prefix诊断结果与下游机制边界.md",
+        "docs/results/SUBJECT_NN_E6_LEARNING_SUBSTRATE_TEMPORAL_DIAGNOSTIC_PANEL.md",
+        "studies/d1z_subject_vm_e6_learning_substrate_temporal_diagnostic_v1/target.json"
+      ],
+      "external_result": {
+        "relative_subdir": "subject_vm_e6_learning_substrate_temporal_diagnostic_v1",
+        "artifact_manifest_sha256": "3e2ecacacee9d956083043d528571cdc67eb184a7c6cdd37c219cc7e0218abfc",
+        "panel_sha256": "8439ae0bdffcd48aedd568c165e040cafcd1b477eb4f6431feee01a39b8ea419"
+      },
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PREREGISTRATION"
+      ],
+      "target_identity": "e5ec20f54c51eec43b386f3837a7293132cfebe4066791011289bc9f85b05e7e",
+      "result": "COMPLETE_IDENTIFIED; causal_divergence=7/16; censored_nondivergent=9/16; behavior_manifestation=4/16; A_predivergence_necessary=true; B_predivergence_necessary=true; divergent_without_A/B=[]; no sufficiency claim.",
+      "claim_boundary": "Necessary compatibility of strict pre-divergence A/B readiness only. Does not prove sufficiency or Learning; no Goal/value, Selection, fitness or catalytic claim. Follow-up must review general post-consumption neural mechanism/owner, not add experiment-specific neural special cases."
     }
   ]
 }

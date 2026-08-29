@@ -177,13 +177,15 @@ def test_temporal_diagnostic_is_fresh_frozen_and_general_mechanism_only() -> Non
     evidence = {item["id"]: item for item in evidence_doc["evidence"]}
 
     active_id = "SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC"
-    source_doc = "docs/迭代/v0.296_Learning_substrate_temporal_prefix_fresh诊断预注册.md"
+    result_source = "docs/迭代/v0.297_Learning_substrate_temporal_prefix诊断结果与下游机制边界.md"
     target_sha = "e5ec20f54c51eec43b386f3837a7293132cfebe4066791011289bc9f85b05e7e"
     active = experiments[active_id]
     assert manifest["active_experiment_id"] == active_id == experiments_doc["active_experiment_id"]
-    assert manifest["active_iteration_source"] == source_doc == active["source_doc"]
-    assert manifest["active_task"]["status"] == "PREREGISTERED_TARGET_FROZEN_NOT_EXECUTED"
-    assert active["status"] == "PREREGISTERED_TARGET_FROZEN_NOT_EXECUTED"
+    assert manifest["active_iteration_source"] == result_source == active["source_doc"]
+    assert manifest["active_task"]["status"] == (
+        "COMPLETE_PRE_DIVERGENCE_A_B_NECESSITY_COMPATIBLE_DOWNSTREAM_GENERAL_MECHANISM_REVIEW_REQUIRED"
+    )
+    assert active["status"] == manifest["active_task"]["status"]
     protocol = active["protocol"]
     assert protocol["target_identity"] == target_sha
     assert protocol["seeds"] == list(range(95501, 95517))
@@ -202,6 +204,29 @@ def test_temporal_diagnostic_is_fresh_frozen_and_general_mechanism_only() -> Non
     assert runner["seed_process_isolation"] is True
     assert runner["assessment_separate"] is True
 
+    execution = protocol["execution"]
+    assert execution["requested_max_workers"] == 16 == execution["resolved_max_workers"]
+    assert execution["worker_count_execution_metadata_only"] is True
+    assert execution["completed_pairs"] == list(range(95501, 95517))
+    assert execution["completed_arm_reports"] == 32
+    assert execution["partial_pairs"] == []
+    assert execution["identity_errors"] == 0
+    assert execution["causal_divergence_pair_count"] == 7
+    assert execution["nondivergent_censored_pair_count"] == 9
+    assert execution["behavior_manifestation_pair_count"] == 4
+    assert execution["A_predivergence_necessary_compatible"] is True
+    assert execution["B_predivergence_necessary_compatible"] is True
+    assert execution["divergent_without_A_precondition_seeds"] == []
+    assert execution["divergent_without_B_precondition_seeds"] == []
+    assert execution["nondivergent_sufficiency_claim"] is False
+    assert execution["learning_gate_threshold_applied"] is False
+    assert execution["artifact_manifest_sha256"] == (
+        "3e2ecacacee9d956083043d528571cdc67eb184a7c6cdd37c219cc7e0218abfc"
+    )
+    assert execution["panel_sha256"] == (
+        "8439ae0bdffcd48aedd568c165e040cafcd1b477eb4f6431feee01a39b8ea419"
+    )
+
     target = _json("studies/d1z_subject_vm_e6_learning_substrate_temporal_diagnostic_v1/target.json")
     assert target["canonical_sha256"] == target_sha
     assert target["panel"]["fixed_numeric_early_window"] is None
@@ -210,12 +235,19 @@ def test_temporal_diagnostic_is_fresh_frozen_and_general_mechanism_only() -> Non
     assert target["execution_contract"]["max_workers_allowed"] == [0, 16]
     assert target["execution_contract"]["selected_worker_count_is_execution_metadata_only"] is True
 
-    evid = "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PREREGISTRATION"
-    dec = "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PREREGISTRATION"
-    assert evidence[evid]["status"] == "TARGET_FROZEN_NOT_EXECUTED"
-    assert evidence[evid]["target_identity"] == target_sha
-    assert decisions[dec]["status"] == "TEMPORAL_FRESH_DIAGNOSTIC_TARGET_FROZEN_EXECUTION_AUTHORIZED_NOT_RUN"
-    assert dec in manifest["active_decision_ids"]
+    prereg_evid = "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PREREGISTRATION"
+    prereg_dec = "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PREREGISTRATION"
+    panel_evid = "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL"
+    panel_dec = "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL"
+    assert evidence[prereg_evid]["status"] == "TARGET_FROZEN_NOT_EXECUTED"
+    assert evidence[prereg_evid]["target_identity"] == target_sha
+    assert decisions[prereg_dec]["status"] == "TEMPORAL_FRESH_DIAGNOSTIC_TARGET_FROZEN_EXECUTION_AUTHORIZED_NOT_RUN"
+    assert evidence[panel_evid]["status"] == "COMPLETE_PRE_DIVERGENCE_A_B_NECESSITY_COMPATIBLE"
+    assert decisions[panel_dec]["status"] == (
+        "PRE_DIVERGENCE_A_B_NECESSITY_COMPATIBLE_DOWNSTREAM_GENERAL_MECHANISM_REVIEW_REQUIRED"
+    )
+    assert panel_dec in manifest["active_decision_ids"]
+
 
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:
