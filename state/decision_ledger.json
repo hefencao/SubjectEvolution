@@ -2778,6 +2778,16 @@
       "next_experiment_ids": [
         "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED"
       ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PANEL",
+      "status": "FIRST64_A_B_NECESSITY_FALSE_TEMPORAL_REVIEW_REQUIRED",
+      "decision": "接受 v0.294 frozen assessor 结果：repaired-fresh panel 16/16 完成、32/32 identity-valid、0 partial；4 个 causal-divergent pair 中仅 1 个 first-64 EARLY_LIFECYCLE_READY，另 3 个为 NO_EARLY_EXPOSURE，因此 A/B first-64 readiness 作为必要前提不相容，且 3 个 ready/non-divergent pair 同时否定充分性。该结论不得外推为 Exposure/owner-lifecycle 整体不必要，因为三个 no-early-exposure divergence 均发生在 tick64 之后。下一步回到 temporal observability/identifiability source-first review，不得就地延长窗口、追加 seed 或救结果。Learning undecided；Selection/catalytic HOLD。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PANEL"
+      ],
+      "source_doc": "docs/迭代/v0.294_Learning_substrate_repaired_fresh诊断结果与时序边界.md",
+      "next_experiment_ids": []
     }
   ]
 }

@@ -57,11 +57,12 @@ def test_current_sequence_matches_registry_and_preserves_frozen_prediction_progr
     assert by_id["PRED-G0"]["new_mechanism"] is False
 
 
-def test_repaired_learning_substrate_diagnostic_is_fresh_and_preregistered() -> None:
+def test_repaired_learning_substrate_panel_closes_first64_necessity_only() -> None:
     manifest = _json("state/governance_manifest.json")
     experiments_doc = _json("state/experiment_registry.json")
     decisions_doc = _json("state/decision_ledger.json")
     evidence_doc = _json("state/evidence_ledger.json")
+    hypotheses_doc = _json("state/hypothesis_ledger.json")
     experiments = {item["id"]: item for item in experiments_doc["experiments"]}
     decisions = {item["id"]: item for item in decisions_doc["decisions"]}
     evidence = {item["id"]: item for item in evidence_doc["evidence"]}
@@ -69,7 +70,9 @@ def test_repaired_learning_substrate_diagnostic_is_fresh_and_preregistered() -> 
     halted_id = "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC"
     repair_id = "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR"
     active_id = "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED"
-    source_doc = "docs/迭代/v0.293_Learning_substrate_repaired_fresh诊断预注册.md"
+    source_doc = "docs/迭代/v0.294_Learning_substrate_repaired_fresh诊断结果与时序边界.md"
+    panel_decision_id = "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PANEL"
+    panel_evidence_id = "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PANEL"
     active = experiments[active_id]
     halted = experiments[halted_id]
     repair = experiments[repair_id]
@@ -77,34 +80,68 @@ def test_repaired_learning_substrate_diagnostic_is_fresh_and_preregistered() -> 
     assert manifest["active_experiment_id"] == active_id == experiments_doc["active_experiment_id"]
     assert manifest["active_iteration_source"] == source_doc == active["source_doc"]
     assert manifest["active_research_line"] == active_id
-    assert manifest["active_task"]["status"] == "PREREGISTERED_TARGET_FROZEN_NOT_EXECUTED"
+    assert manifest["active_task"]["status"] == (
+        "COMPLETE_FIRST64_A_B_NECESSITY_REJECTED_TEMPORAL_REVIEW_REQUIRED"
+    )
     assert manifest["next_experiment_ids"] == [] == experiments_doc["next_experiment_ids"]
-    assert active["status"] == "PREREGISTERED_TARGET_FROZEN_NOT_EXECUTED"
-    assert active["protocol"]["target_identity"] == "0e8d7704c509419974ac282bf551324e869cdd52d9a3e8a40b4cfcf9fa3ceee0"
+    assert active["status"] == (
+        "COMPLETE_FIRST64_A_B_NECESSITY_REJECTED_TEMPORAL_REVIEW_REQUIRED"
+    )
+    assert active["protocol"]["target_identity"] == (
+        "0e8d7704c509419974ac282bf551324e869cdd52d9a3e8a40b4cfcf9fa3ceee0"
+    )
     assert active["protocol"]["seeds"] == list(range(95401, 95417))
-    assert not (set(active["protocol"]["seeds"]) & set(range(94001, 94017)))
-    assert not (set(active["protocol"]["seeds"]) & set(range(95301, 95317)))
     assert active["protocol"]["pool_with_v0287_forbidden"] is True
     assert active["protocol"]["pool_with_v0290_forbidden"] is True
-    assert active["protocol"]["panel_gate_threshold"] is None
-    assert active["protocol"]["preregistration_simulation_runs"] == 0
-    assert active["protocol"]["runtime_baseline_version"] == "0.261.0"
-    assert active["protocol"]["result_root_locator"]["relative_subdir"] == "subject_vm_e6_learning_substrate_diagnostic_v2"
+    execution = active["protocol"]["execution"]
+    assert execution["completed_pairs"] == list(range(95401, 95417))
+    assert execution["completed_arm_reports"] == 32
+    assert execution["partial_pairs"] == []
+    assert execution["identity_errors"] == 0
+    assert execution["causal_divergence_pair_count"] == 4
+    assert execution["behavior_manifestation_pair_count"] == 3
+    assert execution["A_ready_necessary_compatible"] is False
+    assert execution["A_ready_discriminating_support"] is False
+    assert execution["B_ready_necessary_compatible"] is False
+    assert execution["B_ready_discriminating_support"] is False
+    assert execution["ready_nondivergent_seeds"] == [95404, 95408, 95409]
+    assert [item["seed"] for item in execution["divergent_pairs"]] == [95403, 95407, 95411, 95414]
+    assert execution["artifact_manifest_sha256"] == (
+        "cf86ba22eb92661348aa6edad065b47c249726a3872bc8ee3c738ddf3c9a633c"
+    )
+    assert execution["panel_sha256"] == (
+        "36d4163273ef761d643c297b170e35a04c0e1cc5eb9a00f4e0a9ce92038f1ee1"
+    )
+    assert execution["all_cut_channel_isolated"] is True
+    assert execution["all_same_initial_graph"] is True
+    assert execution["learning_gate_threshold_applied"] is False
 
     assert repair["status"] == "COMPLETE_IDENTITY_OWNER_REPAIR_FULL_VALIDATED"
-    assert repair["next_experiment_ids"] == [active_id]
     assert halted["status"] == "EXECUTION_HALTED_PARTIAL_RUNTIME_ID_COLLISION_NO_ASSESSMENT"
     assert halted["protocol"]["execution"]["partial_seed"] == 95312
-    assert halted["protocol"]["execution"]["panel_assessment_run"] is False
     assert halted["protocol"]["execution"]["scientific_outcomes_interpreted"] is False
 
-    decision_id = "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PREREGISTRATION"
-    evidence_id = "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PREREGISTRATION"
-    assert decisions[decision_id]["status"] == "REPAIRED_FRESH_DIAGNOSTIC_TARGET_FROZEN_EXECUTION_AUTHORIZED_NOT_RUN"
-    assert evidence[evidence_id]["status"] == "TARGET_FROZEN_NOT_EXECUTED"
-    assert evidence[evidence_id]["target_identity"] == active["protocol"]["target_identity"]
-    assert evidence[evidence_id]["result"].startswith("PREREGISTERED_NOT_EXECUTED")
-
+    assert decisions[panel_decision_id]["status"] == (
+        "FIRST64_A_B_NECESSITY_FALSE_TEMPORAL_REVIEW_REQUIRED"
+    )
+    assert evidence[panel_evidence_id]["status"] == "COMPLETE_FIRST64_A_B_NECESSITY_REJECTED"
+    issue = next(
+        item for item in hypotheses_doc["issues"]
+        if item["issue_id"] == "ISSUE-SUBJECT-NN-E6-LEARNING-SUBSTRATE-IDENTIFIABILITY"
+    )
+    by_hyp = {item["id"]: item for item in issue["competing_explanations"]}
+    assert issue["status"] == (
+        "ACTIVE_FIRST64_A_B_NECESSITY_REJECTED_TEMPORAL_IDENTIFIABILITY_REVIEW_REQUIRED"
+    )
+    assert by_hyp["HYP-SUBNNE6LEARN-A-EXPOSURE"]["status"] == (
+        "FIRST64_NECESSITY_REJECTED_3_OF_4_DIVERGENT_NOT_A_READY"
+    )
+    assert by_hyp["HYP-SUBNNE6LEARN-B-OWNER"]["status"] == (
+        "FIRST64_NECESSITY_REJECTED_3_OF_4_DIVERGENT_NOT_B_READY"
+    )
+    assert by_hyp["HYP-SUBNNE6LEARN-E-IDENTIFIABILITY"]["status"] == (
+        "REPAIRED_PANEL_E1_E4_COMPLETE_TEMPORAL_EXPLANATION_OPEN"
+    )
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:
     ledger = _json("state/hypothesis_ledger.json")

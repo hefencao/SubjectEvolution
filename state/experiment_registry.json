@@ -6446,10 +6446,10 @@
     },
     {
       "id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED",
-      "status": "PREREGISTERED_TARGET_FROZEN_NOT_EXECUTED",
+      "status": "COMPLETE_FIRST64_A_B_NECESSITY_REJECTED_TEMPORAL_REVIEW_REQUIRED",
       "evidence_class": "DEVELOPMENT_PROBE",
-      "source_doc": "docs/迭代/v0.293_Learning_substrate_repaired_fresh诊断预注册.md",
-      "purpose": "在 v0.261.0 world-event identity-owner repair 完成后，以全新且不与 v0.287/v0.290 重叠的 pairs 复用冻结 A/B/E predicates，诊断 early exposure/lifecycle readiness 是否区分后续 E6-binding causal divergence；本单元只冻结新 target，不执行 simulation。",
+      "source_doc": "docs/迭代/v0.294_Learning_substrate_repaired_fresh诊断结果与时序边界.md",
+      "purpose": "完成 repaired-fresh Learning-substrate diagnostic：冻结 first-64 A/B readiness 对后续 causal divergence 的必要性不成立；结果只关闭该时窗解释，不外推到更晚 exposure/lifecycle，下一步回到 temporal observability/identifiability source-first review。",
       "stop_conditions": [
         "Do not execute until this preregistration commit is accepted and target/source identity verifies exactly.",
         "Do not use or rerun v0.287 seeds 94001..94016 or v0.290 seeds 95301..95316; do not pool with either prior panel.",
@@ -6578,14 +6578,97 @@
         "partial_pair_resume_forbidden": true,
         "assessment_requires_all_32_valid_reports": true,
         "shared_runtime_change": false,
-        "preregistration_source_doc": "docs/迭代/v0.293_Learning_substrate_repaired_fresh诊断预注册.md"
+        "preregistration_source_doc": "docs/迭代/v0.293_Learning_substrate_repaired_fresh诊断预注册.md",
+        "execution": {
+          "status": "COMPLETE_16_OF_16_PAIRS_32_OF_32_ARMS_ASSESSED",
+          "completed_pairs": [
+            95401,
+            95402,
+            95403,
+            95404,
+            95405,
+            95406,
+            95407,
+            95408,
+            95409,
+            95410,
+            95411,
+            95412,
+            95413,
+            95414,
+            95415,
+            95416
+          ],
+          "completed_arm_reports": 32,
+          "partial_pairs": [],
+          "identity_errors": 0,
+          "artifact_manifest_sha256": "cf86ba22eb92661348aa6edad065b47c249726a3872bc8ee3c738ddf3c9a633c",
+          "panel_sha256": "36d4163273ef761d643c297b170e35a04c0e1cc5eb9a00f4e0a9ce92038f1ee1",
+          "causal_divergence_pair_count": 4,
+          "behavior_manifestation_pair_count": 3,
+          "divergent_pairs": [
+            {
+              "seed": 95403,
+              "substrate_category": "EARLY_LIFECYCLE_READY",
+              "first_divergent_tick": 122,
+              "behavior_manifestation": true
+            },
+            {
+              "seed": 95407,
+              "substrate_category": "NO_EARLY_EXPOSURE",
+              "first_divergent_tick": 93,
+              "behavior_manifestation": true
+            },
+            {
+              "seed": 95411,
+              "substrate_category": "NO_EARLY_EXPOSURE",
+              "first_divergent_tick": 674,
+              "behavior_manifestation": false
+            },
+            {
+              "seed": 95414,
+              "substrate_category": "NO_EARLY_EXPOSURE",
+              "first_divergent_tick": 205,
+              "behavior_manifestation": true
+            }
+          ],
+          "ready_nondivergent_seeds": [
+            95404,
+            95408,
+            95409
+          ],
+          "category_cross_tab": {
+            "EARLY_EXPOSURE_NO_LIFECYCLE": {
+              "divergent": 0,
+              "nondivergent": 0
+            },
+            "EARLY_LIFECYCLE_READY": {
+              "divergent": 1,
+              "nondivergent": 3
+            },
+            "NO_EARLY_EXPOSURE": {
+              "divergent": 3,
+              "nondivergent": 9
+            }
+          },
+          "A_ready_necessary_compatible": false,
+          "A_ready_discriminating_support": false,
+          "B_ready_necessary_compatible": false,
+          "B_ready_discriminating_support": false,
+          "AB_ready_nondivergent_counterexample_count": 3,
+          "all_cut_channel_isolated": true,
+          "all_same_initial_graph": true,
+          "learning_gate_threshold_applied": false,
+          "scientific_interpretation": "first-64 A/B readiness is neither necessary nor sufficient for later causal divergence; later-time substrate remains open"
+        }
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PREREGISTRATION"
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PREREGISTRATION",
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PANEL"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "result_summary": "Fresh repaired-baseline target 0e8d7704… preregistered with seeds 95401..95416, fixed first-64 A/B predicates, E1-E4 identity/raw persistence and independent project-external v2 result root. No simulation run; v0.290 remains halted/unassessed.",
+      "result_summary": "Panel complete: 16/16 pairs, 32/32 arms, 0 partial; panel 36d41632… reports 4/16 causal divergences and 3 behavior manifestations. Three divergent pairs are NO_EARLY_EXPOSURE in frozen first-64 and only one is EARLY_LIFECYCLE_READY; three ready pairs are non-divergent. Frozen A/B necessary compatibility and discriminating support are false. This rejects first-64 A/B necessity/sufficiency only; Learning remains undecided and later temporal substrate is open.",
       "development_seeds": [
         95401,
         95402,

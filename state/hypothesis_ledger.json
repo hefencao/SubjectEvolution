@@ -3911,14 +3911,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-E6-LEARNING-SUBSTRATE-IDENTIFIABILITY",
-      "status": "ACTIVE_REPAIRED_FRESH_DIAGNOSTIC_PREREGISTERED_NOT_EXECUTED",
+      "status": "ACTIVE_FIRST64_A_B_NECESSITY_REJECTED_TEMPORAL_IDENTIFIABILITY_REVIEW_REQUIRED",
       "question": "v0.287 的 4 个 identified pair 与 12 个 non-identified pair 由哪些 observer-visible substrate 前提区分，且能否在不重跑已观察 source 的前提下从冻结 raw 机械恢复并判别？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNE6LEARN-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "REPAIRED_FRESH_DIAGNOSTIC_PREREGISTERED_A1_A2_NOT_EXECUTED",
-          "statement": "v0.293 在 repaired runtime baseline 上原样冻结 A1 joint opportunity 与 A2 binding opportunity：只读 intact first 64 ticks；所有 divergent pair 都 A-ready 才与必要前提相容，且至少一个 non-divergent/non-A-ready pair 才构成 discriminating support。尚未执行，无结果。",
+          "status": "FIRST64_NECESSITY_REJECTED_3_OF_4_DIVERGENT_NOT_A_READY",
+          "statement": "v0.294 frozen panel 中 4 个 causal-divergent pair 仅 95403 first-64 A-ready；95407/95411/95414 均 NO_EARLY_EXPOSURE，因此“first-64 A1/A2 readiness 是 divergence 必要前提”被拒绝，A discriminating support=false。该结果不排除 tick64 之后、divergence 之前的 exposure prerequisite。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER",
@@ -3926,17 +3926,16 @@
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED",
             "EVID-SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR",
-            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PREREGISTRATION"
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PREREGISTRATION",
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PANEL"
           ],
-          "next_experiment_ids": [
-            "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNE6LEARN-B-OWNER",
           "class": "B_owner_missing",
-          "status": "REPAIRED_FRESH_DIAGNOSTIC_PREREGISTERED_B1_B2_NOT_EXECUTED",
-          "statement": "v0.293 原样冻结 B1 staged conversion 与 B2 consumed conversion/drop composition：只读 intact first 64 ticks；所有 divergent pair 都 B-ready 才与必要前提相容，另需 A-ready/non-divergent/B-not-ready 对才构成 discriminating support。尚未执行，无结果。",
+          "status": "FIRST64_NECESSITY_REJECTED_3_OF_4_DIVERGENT_NOT_B_READY",
+          "statement": "v0.294 frozen panel 中 4 个 causal-divergent pair 仅 95403 first-64 B-ready；95407/95411/95414 均 B-not-ready，且 95404/95408/95409 ready 但 non-divergent。因此 first-64 lifecycle readiness 既非必要也非充分；更晚的 owner/lifecycle precursor 尚未测试。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER",
@@ -3944,24 +3943,24 @@
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED",
             "EVID-SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR",
-            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PREREGISTRATION"
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PREREGISTRATION",
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PANEL"
           ],
-          "next_experiment_ids": [
-            "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNE6LEARN-C-VALUE",
           "class": "C_value_system_absent",
           "status": "NOT_TESTED_VALUE_NEUTRAL_REPAIRED_FRESH_DIAGNOSTIC",
-          "statement": "v0.293 不建立 Goal/reward/utility/usefulness/semantic value owner；A/B readiness 与 causal divergence 仍不能解释为 value。",
+          "statement": "v0.294 panel 不建立或测量 Goal/reward/utility/usefulness/semantic value；A/B first-64 必要性失败与 causal divergence 均不能解释为 value evidence。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED",
             "EVID-SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR",
-            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PREREGISTRATION"
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PREREGISTRATION",
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PANEL"
           ],
           "next_experiment_ids": []
         },
@@ -3969,22 +3968,23 @@
           "id": "HYP-SUBNNE6LEARN-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
           "status": "NOT_TESTED_NON_SELECTION_REPAIRED_FRESH_DIAGNOSTIC",
-          "statement": "v0.293 不测 fitness、selection coefficient、跨代 enrichment 或 catalytic qualification；Selection/catalytic 继续 HOLD。",
+          "statement": "v0.294 panel 不测 fitness、selection coefficient、跨代 enrichment 或 catalytic qualification；Selection/catalytic 继续 HOLD。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED",
             "EVID-SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR",
-            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PREREGISTRATION"
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PREREGISTRATION",
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PANEL"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNE6LEARN-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "REPAIRED_FRESH_DIAGNOSTIC_E1_E4_PREREGISTERED_NOT_EXECUTED",
-          "statement": "v0.293 在独立 v2 result root 上重新冻结 E1 pair identity、E2 all-32 raw completeness、E3 SHA manifest 与 E4 outcome separation；旧 v0.290 partial 不进入本 target。尚未执行。",
+          "status": "REPAIRED_PANEL_E1_E4_COMPLETE_TEMPORAL_EXPLANATION_OPEN",
+          "statement": "v0.294 repaired panel 满足 E1 pair identity、E2 32/32 raw completeness、E3 SHA manifest 与 E4 outcome separation；本 target 可识别且 assessor 完成。当前开放的是 first-64 之后的 temporal substrate 解释可识别性，而不是 raw 完整性。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER",
@@ -3992,14 +3992,13 @@
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED",
             "EVID-SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR",
-            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PREREGISTRATION"
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PREREGISTRATION",
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PANEL"
           ],
-          "next_experiment_ids": [
-            "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED"
-          ]
+          "next_experiment_ids": []
         }
       ],
-      "note": "v0.290 永久 halted/unassessed；v0.292/epoch 0.261.0 已关闭 ThoughtEvent identity blocker。v0.293 现以 95401..95416、独立 v2 target/result root 原样复用 A/B/E predicates，940xx/953xx 全禁用且不 pooling；本预注册 simulation=0。Learning undecided、Exposure development-qualified、Selection/catalytic HOLD。"
+      "note": "v0.294 repaired-fresh panel 完整识别：4/16 causal divergence、3/16 behavior manifestation；first-64 A/B necessity 与 discriminating support 均 false，且 3 个 ready/non-divergent。三个 NO_EARLY_EXPOSURE divergent pair 的 first divergence 为 93/674/205，均晚于 tick64，因此只拒绝固定 early-window 必要性，不外推到 later-time substrate。下一步必须先做 temporal observability/identifiability source-first review；不得 post-hoc 延长窗口或追加样本。Learning undecided、Exposure development-qualified、Selection/catalytic HOLD。"
     }
   ],
   "mechanism_proposals": [

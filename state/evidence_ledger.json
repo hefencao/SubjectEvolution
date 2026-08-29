@@ -4423,6 +4423,29 @@
       "target_identity": "0e8d7704c509419974ac282bf551324e869cdd52d9a3e8a40b4cfcf9fa3ceee0",
       "result": "PREREGISTERED_NOT_EXECUTED; simulation_runs=0; planned future arm runs=32 under the new frozen v2 target only.",
       "claim_boundary": "Preregistration evidence only. v0.290 remains halted/unassessed; no v0.287 result change, no Learning qualification/negative, no Goal/value, no Selection progress and no catalytic authorization."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PANEL",
+      "experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED",
+      "class": "DEVELOPMENT_PROBE",
+      "status": "COMPLETE_FIRST64_A_B_NECESSITY_REJECTED",
+      "summary": "Fresh repaired panel completed 16/16 pairs with 32 identity-valid arm reports and 0 partial. Frozen assessor found 4 causal-divergent pairs: only 1 EARLY_LIFECYCLE_READY and 3 NO_EARLY_EXPOSURE; 3 additional ready pairs were non-divergent. Thus first-64 A/B readiness is neither necessary nor sufficient under the preregistered diagnostic. The three no-early-exposure divergences occur after tick 64, so later-time substrate remains open.",
+      "artifacts": [
+        "docs/迭代/v0.294_Learning_substrate_repaired_fresh诊断结果与时序边界.md",
+        "docs/results/SUBJECT_NN_E6_LEARNING_SUBSTRATE_DIAGNOSTIC_REPAIRED_PANEL.md",
+        "studies/d1z_subject_vm_e6_learning_substrate_diagnostic_v2/target.json"
+      ],
+      "external_result": {
+        "relative_subdir": "subject_vm_e6_learning_substrate_diagnostic_v2",
+        "artifact_manifest_sha256": "cf86ba22eb92661348aa6edad065b47c249726a3872bc8ee3c738ddf3c9a633c",
+        "panel_sha256": "36d4163273ef761d643c297b170e35a04c0e1cc5eb9a00f4e0a9ce92038f1ee1"
+      },
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PREREGISTRATION"
+      ],
+      "target_identity": "0e8d7704c509419974ac282bf551324e869cdd52d9a3e8a40b4cfcf9fa3ceee0",
+      "result": "COMPLETE_IDENTIFIED. causal_divergence=4/16; behavior_manifestation=3/16; A_ready_necessary=false; B_ready_necessary=false; A/B discriminating_support=false; ready_nondivergent=3.",
+      "claim_boundary": "Rejects only frozen first-64 A/B necessity/sufficiency for later divergence. Does not reject later exposure/lifecycle prerequisites and does not change Learning gate, Goal/value, Selection or catalytic status."
     }
   ]
 }
