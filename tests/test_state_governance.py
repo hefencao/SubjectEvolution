@@ -57,6 +57,44 @@ def test_current_sequence_matches_registry_and_preserves_frozen_prediction_progr
     assert by_id["PRED-G0"]["new_mechanism"] is False
 
 
+def test_learning_recovery_is_current_and_cannot_rerun_frozen_panel() -> None:
+    manifest = _json("state/governance_manifest.json")
+    experiments_doc = _json("state/experiment_registry.json")
+    decisions_doc = _json("state/decision_ledger.json")
+    evidence_doc = _json("state/evidence_ledger.json")
+    experiments = {item["id"]: item for item in experiments_doc["experiments"]}
+    decisions = {item["id"]: item for item in decisions_doc["decisions"]}
+    evidence = {item["id"]: item for item in evidence_doc["evidence"]}
+
+    active_id = "SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY"
+    source_doc = "docs/迭代/v0.288_Learning_substrate证据恢复与可识别性治理.md"
+    frozen_parent = experiments["SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION"]
+    active = experiments[active_id]
+
+    assert manifest["active_experiment_id"] == active_id
+    assert experiments_doc["active_experiment_id"] == active_id
+    assert manifest["active_iteration_source"] == source_doc == active["source_doc"]
+    assert manifest["active_research_line"] == "SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY"
+    assert frozen_parent["next_experiment_ids"] == [active_id]
+    assert decisions["DEC-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL"]["next_experiment_ids"] == [active_id]
+    assert decisions["DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY"]["status"] == (
+        "ACTIVE_RECOVERY_BLOCKED_RAW_UNAVAILABLE"
+    )
+    assert evidence["EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER"]["status"] == (
+        "CURRENT_MACHINE_RAW_NOT_RECOVERED_ANALYSIS_BLOCKED"
+    )
+
+    protocol = active["protocol"]
+    frozen_seeds = list(range(94001, 94017))
+    assert active["status"] == "BLOCKED_RAW_EVIDENCE_UNAVAILABLE"
+    assert protocol["mode"] == "existing-artifact-recovery-only"
+    assert protocol["simulation_runs_authorized"] == 0
+    assert protocol["frozen_seeds"] == frozen_seeds
+    assert protocol["observed_sources_forbidden_to_rerun"] == frozen_seeds
+    assert protocol["observer_analysis_authorized_before_identity_verification"] is False
+    assert protocol["fresh_diagnostic_requires_separate_preregistration"] is True
+
+
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:
     ledger = _json("state/hypothesis_ledger.json")
     manifest = _json("state/governance_manifest.json")

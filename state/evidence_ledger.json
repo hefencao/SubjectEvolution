@@ -4270,6 +4270,24 @@
       "result": "Target canonical SHA-256 27992092e9f4cbddc7120d0b0ac26bb5c6becffa44b0cdae7cf0df4b825db7f1 (final); panel report SHA-256 41c91a0f9eb021d78427307665041c8f2434eedadce1a92f59f14064d970c0c7. Substance: first direct causal evidence that the E6 identity-bound credit channel produces world-level behavioral differences on distinct fresh substrates. Gate status: Learning remains undecided per the frozen threshold; no rescue rounds or post-hoc threshold changes are authorized.",
       "target_identity": "27992092e9f4cbddc7120d0b0ac26bb5c6becffa44b0cdae7cf0df4b825db7f1",
       "claim_boundary": "Learning gate stays undecided; no Selection progress and no catalytic authorization. Future preregistration requires a new testable explanation of which substrate preconditions enable the channel, not a threshold retry."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER",
+      "experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY",
+      "class": "CONTRACT_AUDIT",
+      "status": "CURRENT_MACHINE_RAW_NOT_RECOVERED_ANALYSIS_BLOCKED",
+      "summary": "After restoring the governed v0.287 state, a targeted current-machine recovery audit did not locate the per-seed raw/panel output in the configured SubjectEvolution-results root, /tmp, or relevant shell-history records. Repository authority still retains the frozen target identity, panel SHA, study/contract and compact result. This is a machine-local recoverability observation only: it does not prove global data destruction, does not change the 4/16 Learning result, and does not authorize rerunning observed sources.",
+      "artifacts": [
+        "docs/迭代/v0.288_Learning_substrate证据恢复与可识别性治理.md",
+        "docs/results/SUBJECT_NN_E6_LEARNING_GATE_QUALIFICATION_PANEL.md",
+        "docs/迭代/v0.287_Learning门资格判定面板合同.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL"
+      ],
+      "frozen_target_sha256": "27992092e9f4cbddc7120d0b0ac26bb5c6becffa44b0cdae7cf0df4b825db7f1",
+      "frozen_panel_sha256": "41c91a0f9eb021d78427307665041c8f2434eedadce1a92f59f14064d970c0c7",
+      "claim_boundary": "Governance/recovery blocker only. No substrate mechanism claim, no Learning negative/qualification update, no seed rerun, no Selection progress and no catalytic authorization. Recovery success would only permit a separate observer-side analysis unit."
     }
   ]
 }

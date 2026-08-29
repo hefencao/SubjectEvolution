@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PRED-OA0",
+  "active_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -6005,6 +6005,98 @@
         94015,
         94016
       ],
+      "next_experiment_ids": [
+        "SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY"
+      ]
+    },
+    {
+      "id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY",
+      "status": "BLOCKED_RAW_EVIDENCE_UNAVAILABLE",
+      "evidence_class": "CONTRACT_AUDIT",
+      "source_doc": "docs/迭代/v0.288_Learning_substrate证据恢复与可识别性治理.md",
+      "purpose": "恢复并验证 v0.287 已有 per-seed raw，随后才允许 observer-side identified/non-identified substrate comparison；当前机器未恢复 raw，因此分析阻塞且不得重跑已观察 source。",
+      "stop_conditions": [
+        "Do not rerun observed v0.287 sources 94001..94016 or synthesize replacement raw.",
+        "Do not infer a substrate mechanism from aggregate 4/16 results, identified seed IDs, or summary success differences.",
+        "Do not change v0.287 threshold, seeds, horizon, capacity, graph, ports, policy, world, or learning configuration.",
+        "Stop consuming any recovered artifact before outcome analysis if frozen target/seed/condition/tick/configuration identity does not match.",
+        "Do not interpret recovery success/failure as Learning qualification/negative, Selection progress, or catalytic authorization."
+      ],
+      "support_conditions": [
+        "Recovery is read-only over existing project-external artifacts; zero simulation runs are authorized.",
+        "Recovered records bind target SHA 27992092e9f4cbddc7120d0b0ac26bb5c6becffa44b0cdae7cf0df4b825db7f1, exact seeds 94001..94016, both frozen conditions and 1024 ticks per arm.",
+        "Frozen panel SHA 41c91a0f9eb021d78427307665041c8f2434eedadce1a92f59f14064d970c0c7 is mechanically reproduced, or per-seed identities are verified before panel reconstruction.",
+        "Only identity-verified raw may feed a later observer-only substrate comparison; all zero/failure/nonidentified sources remain in scope.",
+        "If sufficient raw is not recovered, status remains BLOCKED_RAW_EVIDENCE_UNAVAILABLE without a scientific negative claim."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNE6LEARN-A-EXPOSURE",
+        "HYP-SUBNNE6LEARN-B-OWNER",
+        "HYP-SUBNNE6LEARN-C-VALUE",
+        "HYP-SUBNNE6LEARN-D-SELECTION",
+        "HYP-SUBNNE6LEARN-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "state/evidence recovery and observer identifiability audit only; no shared-runtime mechanism",
+      "protocol": {
+        "mode": "existing-artifact-recovery-only",
+        "parent_experiment_id": "SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION",
+        "frozen_target_sha256": "27992092e9f4cbddc7120d0b0ac26bb5c6becffa44b0cdae7cf0df4b825db7f1",
+        "frozen_panel_sha256": "41c91a0f9eb021d78427307665041c8f2434eedadce1a92f59f14064d970c0c7",
+        "frozen_seeds": [
+          94001,
+          94002,
+          94003,
+          94004,
+          94005,
+          94006,
+          94007,
+          94008,
+          94009,
+          94010,
+          94011,
+          94012,
+          94013,
+          94014,
+          94015,
+          94016
+        ],
+        "conditions": [
+          "intact",
+          "e6_binding_cut"
+        ],
+        "ticks_per_arm": 1024,
+        "simulation_runs_authorized": 0,
+        "observed_sources_forbidden_to_rerun": [
+          94001,
+          94002,
+          94003,
+          94004,
+          94005,
+          94006,
+          94007,
+          94008,
+          94009,
+          94010,
+          94011,
+          94012,
+          94013,
+          94014,
+          94015,
+          94016
+        ],
+        "result_root_policy": "project-external-read-only",
+        "observer_analysis_authorized_before_identity_verification": false,
+        "fresh_diagnostic_requires_separate_preregistration": true
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "Current-machine recovery audit has not recovered the v0.287 per-seed raw panel from the configured external result root, /tmp, or targeted shell-history records. This blocks reproducible substrate comparison only; it is not a scientific negative and does not authorize rerunning 94001..94016.",
+      "development_seeds": [],
       "next_experiment_ids": []
     }
   ]

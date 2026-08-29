@@ -2701,6 +2701,19 @@
         "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL"
       ],
       "source_doc": "docs/迭代/v0.287_Learning门资格判定面板合同.md",
+      "next_experiment_ids": [
+        "SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY"
+      ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY",
+      "status": "ACTIVE_RECOVERY_BLOCKED_RAW_UNAVAILABLE",
+      "decision": "将 v0.287 后继切换为只读 evidence recovery/source-audit：当前机器未恢复 per-seed raw，故 identified/non-identified substrate comparison 暂停。禁止重跑 94001..94016，禁止从 aggregate 4/16 或 seed ID 反推机制。若恢复出身份完整 raw，只解除恢复 blocker并另立 observer-only analysis；若不能恢复，维持 blocker。任何 fresh diagnostic 必须另行预注册、解释判别优先，且不得作为 v0.287 Learning gate rescue。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER"
+      ],
+      "source_doc": "docs/迭代/v0.288_Learning_substrate证据恢复与可识别性治理.md",
       "next_experiment_ids": []
     }
   ]

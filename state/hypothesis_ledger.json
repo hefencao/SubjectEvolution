@@ -3908,6 +3908,73 @@
         }
       ],
       "note": "v0.282 准入 C1、v0.283 实施（epoch 0.259.0）、v0.284 效果面板判定：5/8 自然 source 完成（更正：初记 6 为计数错误） staged→consumed 闭环（502/343/360/125/1926 行），非 remap drop 全零，row_drift 结构阻断被逐行语义消除。Exposure 门资格更新需独立预注册 qualification 合同；催化筛选继续 HOLD。"
+    },
+    {
+      "issue_id": "ISSUE-SUBJECT-NN-E6-LEARNING-SUBSTRATE-IDENTIFIABILITY",
+      "status": "ACTIVE",
+      "question": "v0.287 的 4 个 identified pair 与 12 个 non-identified pair 由哪些 observer-visible substrate 前提区分，且能否在不重跑已观察 source 的前提下从冻结 raw 机械恢复并判别？",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBNNE6LEARN-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "RAW_REQUIRED_NOT_INFERABLE_FROM_AGGREGATE",
+          "statement": "identified/non-identified 可能在 natural joint context、E4 matched、lifecycle staged/consumed 的时机、持续性或有效机会量上不同；v0.287 compact summary 不足以判别，必须恢复 per-seed raw。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER"
+          ],
+          "next_experiment_ids": [
+            "SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY"
+          ]
+        },
+        {
+          "id": "HYP-SUBNNE6LEARN-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "GLOBAL_OWNER_PRESENT_PER_SUBSTRATE_AVAILABILITY_UNRESOLVED",
+          "statement": "4 个 identified pair 排除 E6 owner 在全部 substrate 上全局缺失，但不同 source 的 carrier survival、owner identity continuity 与 matched→staged→consumed 可用性仍可能不同；需 per-seed lifecycle raw 判别。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER"
+          ],
+          "next_experiment_ids": [
+            "SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY"
+          ]
+        },
+        {
+          "id": "HYP-SUBNNE6LEARN-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NOT_TESTED_AND_NOT_A_POSTHOC_SUBSTRATE_EXPLANATION",
+          "statement": "v0.287 只隔离身份绑定信用通道与 ordinary-success 行为显化，没有建立 Goal/reward/utility/usefulness/semantic value owner；本 recovery audit 不允许用 value 缺口对 4/16 作 post-hoc substrate 解释。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNE6LEARN-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_LIFETIME_QUALIFICATION_ONLY",
+          "statement": "v0.287 是 lifetime paired Learning qualification，不是 fitness/selection qualification；Selection pressure 不能解释 L1 failure，也不能由 identified behavior difference 推导，Selection/catalytic 继续独立 HOLD。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNE6LEARN-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "ACTIVE_RAW_EVIDENCE_RECOVERY_BLOCKER",
+          "statement": "当前机器没有恢复身份可复验的 v0.287 per-seed raw，因此无法对同一冻结 panel 的 identified/non-identified substrate 做机械可重建比较；compact result 足以保留门结论，但不足以形成新的 substrate explanation。",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER"
+          ],
+          "next_experiment_ids": [
+            "SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY"
+          ]
+        }
+      ],
+      "note": "v0.288 把 current-machine raw recovery 状态登记为分析可识别性 blocker，不改变 v0.287 Learning undecided 结论。禁止重跑 94001..94016、禁止 aggregate-only 机制推断；恢复成功只授权另立 observer-only analysis，恢复失败不构成科学 negative。"
     }
   ],
   "mechanism_proposals": [

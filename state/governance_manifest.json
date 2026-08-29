@@ -38,6 +38,7 @@
     "docs/迭代/v0.268_E6_support因果cut中介受控合同.md",
     "docs/迭代/v0.269_自然lifetime_plasticity因果cut合同.md",
     "docs/迭代/v0.287_Learning门资格判定面板合同.md",
+    "docs/迭代/v0.288_Learning_substrate证据恢复与可识别性治理.md",
     "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md"
   ],
   "required_machine_state": [
@@ -47,16 +48,16 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "SUBJECT-NN-R3-PRE-MASK-CANDIDATE-RESIDUAL",
+  "active_research_line": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY",
   "active_task": {
-    "id": "PRED-OA0",
+    "id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY",
     "type": "EXPERIMENT",
-    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "PRED-OA0 completed the explicitly reprioritized Goal-line successor: an existing prediction cognition carrier received later Objective-Fact settlement process assessment through exact identity/serial/provenance/time joins. This remains a bounded assessor-transport result, not autonomous Goal or natural entity solving."
+    "status": "BLOCKED_RAW_EVIDENCE_UNAVAILABLE",
+    "purpose": "恢复并验证 v0.287 已有 raw 后再做 observer-side substrate comparison；当前机器 raw 未恢复，禁止重跑 observed seeds 与 aggregate-only 机制推断。"
   },
-  "active_experiment_id": "PRED-OA0",
+  "active_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.287_Learning门资格判定面板合同.md",
+  "active_iteration_source": "docs/迭代/v0.288_Learning_substrate证据恢复与可识别性治理.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -234,7 +235,8 @@
     "DEC-SUBJECT-NN-E6-PERROW-CONSUMPTION-NATURAL-EFFECT",
     "DEC-SUBJECT-NN-E6-EXPOSURE-GATE-QUALIFICATION-PANEL",
     "DEC-SUBJECT-NN-E6-EXPOSURE-GATE-QUALIFIED",
-    "DEC-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL"
+    "DEC-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
+    "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
