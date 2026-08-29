@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -8718,6 +8718,85 @@
         97707,
         97708
       ],
+      "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
+      "status": "COMPLETE_SOURCE_REVIEW_EXISTING_CHAIN_ADEQUATE_OWNER_COLOCALIZED_MEDIATION_PREREGISTRATION_ALLOWED",
+      "evidence_class": "CONTRACT_REVIEW",
+      "source_doc": "docs/迭代/v0.314_Learning_to_fitness_owner_mediation_source-first审查.md",
+      "purpose": "Source-first review after v0.313 to determine whether qualified lifetime Learning already has a generic observable path through ordinary Action/world consequences into reproduction-relevant energy/fertility/policy state and same-owner accepted reproduction, and to freeze a stable-owner prefix-causal mediation design without simulation or runtime changes.",
+      "stop_conditions": [
+        "No simulation, no v0.313 raw reassessment, no old-seed rerun and no use of v0.313 pair identities/magnitudes to choose future thresholds, horizon or budget.",
+        "Do not modify shared runtime or add pair/seed/action-specific neural capability in this review.",
+        "Do not delete Learning/heredity/joint gates or combine write/action/birth evidence from different stable owners.",
+        "Do not feed lineage/alive/population/reproduction observers into Subject/world and do not add designer fitness/reward/selector.",
+        "Preserve lifetime-only learned state and newborn acquired-state reset.",
+        "Future Selection primary estimator remains all-block ITT; owner mediation may gate a claim but may not censor primary blocks."
+      ],
+      "support_conditions": [
+        "General ordinary lifetime Learning already qualifies first-write -> persistent learned-state read -> same-owner later ordinary canonical Action change.",
+        "Learned node/edge deltas are directly read by ordinary SubjectVM activation and SubjectVM potentials enter ordinary policy logits.",
+        "Ordinary HARVEST and other world actions change resource/body trajectories including energy/fertility; REPRODUCE policy eligibility is authoritative energy/fertility state.",
+        "REPRODUCE resolution and last_birth_allocation expose exact accepted parent/offspring identity without an observer selector.",
+        "Existing read-only observers demonstrate per-owner learned-state/action/world and exact reproduction eligibility/probability/final-intent observability."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "protocol": {
+        "mode": "selection-learning-to-fitness-owner-mediation-source-first-review-only",
+        "parent_experiment_id": "SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION",
+        "runtime_baseline_version": "0.262.0",
+        "simulation_runs_authorized": 0,
+        "shared_runtime_change": false,
+        "existing_learning_writer_read_owner_adequate": true,
+        "existing_policy_world_owner_adequate": true,
+        "existing_resource_fertility_reproduction_owner_adequate": true,
+        "existing_observer_surfaces_adequate": true,
+        "new_runtime_mechanism_authorized": false,
+        "v0312_structure_index_temporal_owner_colocalized": false,
+        "source_route_map": {
+          "R1_learned_read": "node/edge learned deltas -> ordinary SubjectVM activation -> subject_vm action potentials -> ordinary policy logits",
+          "R2_canonical_action": "final controller-owned canonical intent -> ordinary resolution/world commit",
+          "R3_body_state": "HARVEST/MOVE/SHARE/maintenance/context routes -> energy/fertility/resource trajectory; HARVEST directly changes energy/fertility in natural baseline",
+          "R4_reproduction_opportunity": "energy requirement + fertility >= 0.5 -> authoritative REPRODUCE mask/probability/final intent",
+          "R5_fitness_consequence": "resolved REPRODUCE -> exact last_birth_allocation accepted parent/offspring -> ordinary parent energy/fertility cost"
+        },
+        "v0312_temporal_sidecar_boundary": "TREATMENT_STRUCTURE_INDEX_AGGREGATE_NOT_SAME_STABLE_OWNER",
+        "admitted_future_design": "STABLE_OWNER_PREFIX_CAUSAL_LEARNING_TO_FITNESS_MEDIATION",
+        "future_owner_key": "stable entity_id + subject_id; controller provenance audited on final intent",
+        "future_mediation_stages": {
+          "M0": "paired histories ordinary-canonical/world identical through first-write record; intact owner writes, write-cut remains zero",
+          "M1": "strict-later pre-step same owner exists in both arms with intact-vs-cut learned-state difference on existing read path",
+          "M2": "first post-write ordinary canonical Action/world-resolution divergence is carried by the M1 owner; any ordinary Action allowed",
+          "M3": "same owner reproduction-relevant trajectory records energy, requirement, fertility, eligibility, reproduction probability, final intent/resolution and post-step body state; direct or indirect ordinary route allowed",
+          "M4": "last_birth_allocation confirms same stable owner accepted reproduction; owner loss/remap before witness prevents mediation claim but never removes primary Selection block"
+        },
+        "candidate_verdicts": {
+          "C1_MORE_WORLDS_AGGREGATE_DELTAL_H": "NOT_ADMITTED_ENDPOINT_ONLY_NO_OWNER_MEDIATION",
+          "C2_STRUCTURE_INDEX_FIRST_LEARN_BEFORE_BIRTH": "DIAGNOSTIC_ONLY_NOT_STABLE_OWNER_COLOCALIZED",
+          "C3_DIRECT_REPRODUCE_LOGIT_ONLY": "NOT_ADMITTED_TOO_NARROW_EXCLUDES_ORDINARY_MULTISTEP_PATHS",
+          "C4_STABLE_OWNER_PREFIX_CAUSAL_FITNESS_BRIDGE": "ADMITTED_NEXT_DESIGN_FAMILY"
+        },
+        "primary_selection_sample_policy": "ALL_PREDECLARED_BLOCKS_ITT_NO_POST_TREATMENT_CENSOR",
+        "future_numeric_contract_status": "UNFROZEN_PREREGISTRATION_MUST_NOT_USE_V0313_OUTCOME_IDENTITIES_OR_MAGNITUDES",
+        "selection_gate_status": "HOLD_LEARNING_TO_FITNESS_OWNER_MEDIATION_UNQUALIFIED",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "PREREGISTER_FRESH_STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION_QUALIFICATION"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "Source review finds no missing neural/policy/fitness actuator. Existing learned-state, ordinary Action/world, energy/fertility/reproduction and accepted-birth owners form a complete generic path, but v0.312 temporal evidence is aggregated by treatment structure index rather than one stable owner. A fresh stable-owner prefix-causal mediation qualification is allowed; simulation=0 and Selection/catalytic remain HOLD.",
+      "development_seeds": [],
       "next_experiment_ids": []
     }
   ]

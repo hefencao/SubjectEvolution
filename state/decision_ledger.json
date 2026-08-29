@@ -3010,6 +3010,18 @@
       ],
       "source_doc": "docs/迭代/v0.313_Selection_joint_mediation_2x2资格结果.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
+      "status": "SOURCE_REVIEW_COMPLETE_OWNER_COLOCALIZED_MEDIATION_PREREGISTRATION_AUTHORIZED",
+      "decision": "v0.313 不支持新增 neural/runtime fitness bridge。existing lifetime Learning writer/read、ordinary canonical Action/world consequence、energy/fertility/reproduction opportunity 与 accepted-birth owner 已形成完整通用链；当前缺口是 v0.312 temporal sidecar按 treatment structure index 聚合，未把 write/read/first ordinary divergence/reproduction state/accepted birth锁到同一 stable entity+subject。下一独立单元可预注册 fresh M0–M4 stable-owner prefix-causal Learning→fitness mediation qualification；允许 HARVEST/MOVE 等间接 ordinary 路径，不限定直接 REPRODUCE logit。Selection/catalytic 继续 HOLD。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
+        "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
+      ],
+      "source_doc": "docs/迭代/v0.314_Learning_to_fitness_owner_mediation_source-first审查.md",
+      "next_experiment_ids": []
     }
   ]
 }

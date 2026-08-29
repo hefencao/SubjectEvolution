@@ -64,14 +64,14 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION",
+    "id": "SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
     "type": "EXPERIMENT",
-    "status": "COMPLETE_NOT_QUALIFIED_LEARNING_TO_FITNESS_CONTRIBUTION_NOT_RECURRENT_SOURCE_REVIEW_REQUIRED",
-    "purpose": "v0.313 exact 64-arm 2×2 result: mechanically valid but not qualified because recurrent Learning-to-fitness contribution DeltaL_H is 0/24 despite primary structure ACF in 6/24; Selection/catalytic HOLD and source-first mediation review required."
+    "status": "COMPLETE_SOURCE_REVIEW_EXISTING_CHAIN_ADEQUATE_OWNER_COLOCALIZED_MEDIATION_PREREGISTRATION_ALLOWED",
+    "purpose": "v0.314 source-first review: existing Learning→policy→resource/fertility→reproduction owners adequate; freeze stable-owner prefix-causal mediation design, simulation=0, Selection/catalytic HOLD."
   },
-  "active_experiment_id": "SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.313_Selection_joint_mediation_2x2资格结果.md",
+  "active_iteration_source": "docs/迭代/v0.314_Learning_to_fitness_owner_mediation_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -275,7 +275,8 @@
     "DEC-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PANEL",
     "DEC-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW",
     "DEC-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PREREGISTRATION",
-    "DEC-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL"
+    "DEC-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL",
+    "DEC-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

@@ -4890,6 +4890,27 @@
         "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PREREGISTRATION",
         "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
+      "experiment_id": "SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
+      "class": "CONTRACT_REVIEW",
+      "status": "COMPLETE_SOURCE_REVIEW_EXISTING_CHAIN_ADEQUATE_OWNER_COLOCALIZED_MEDIATION_PREREGISTRATION_ALLOWED",
+      "summary": "Source review confirms the existing generic Learning→policy→world→energy/fertility→reproduction chain and identifies the remaining observability gap: v0.312 temporal evidence is treatment-structure aggregated rather than same-stable-owner prefix-causal mediation.",
+      "artifacts": [
+        "docs/迭代/v0.314_Learning_to_fitness_owner_mediation_source-first审查.md",
+        "state/hypothesis_ledger.json",
+        "state/decision_ledger.json",
+        "state/experiment_registry.json",
+        "docs/PROJECT_STATUS.md"
+      ],
+      "result": "simulation=0; no shared-runtime change; fresh stable-owner Learning-to-fitness mediation preregistration allowed; Selection/catalytic HOLD.",
+      "claim_boundary": "Source/design review only. No Selection qualification, no catalytic start, no v0.313 raw reassessment and no new neural/reward/selector mechanism.",
+      "simulation_runs": 0,
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
+      ]
     }
   ]
 }

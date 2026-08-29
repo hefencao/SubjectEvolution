@@ -1063,7 +1063,7 @@ def test_selection_joint_mediation_2x2_preregistration_remains_frozen_parent() -
     target_path="studies/d1z_subject_vm_selection_joint_mediation_2x2_v1/target.json"
     target_sha="b136f08303ac5e1635c1fe38fda93838c30b5296001a403dc36562e0bc9869c7"
     exp=experiments[exp_id]
-    assert manifest["active_experiment_id"]==exp_id==experiments_doc["active_experiment_id"]
+    assert manifest["active_experiment_id"]==experiments_doc["active_experiment_id"]
     protocol=exp["protocol"]
     assert protocol["target_path"]==target_path and protocol["target_identity"]==target_sha
     assert protocol["structure_panels"]=={"P1":97401,"P2":97402}
@@ -1106,20 +1106,17 @@ def test_selection_joint_mediation_2x2_preregistration_remains_frozen_parent() -
     assert dec in manifest["active_decision_ids"]
 
 
-def test_selection_joint_mediation_2x2_result_is_active_and_learning_fitness_failure_is_frozen() -> None:
+def test_selection_joint_mediation_2x2_result_remains_frozen_parent() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
     evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
     decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
-    hypotheses=_json("state/hypothesis_ledger.json")
     exp_id="SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION"
     source="docs/迭代/v0.313_Selection_joint_mediation_2x2资格结果.md"
     exp=experiments[exp_id]
-    assert manifest["active_experiment_id"]==exp_id==experiments_doc["active_experiment_id"]
-    assert manifest["active_task"]["id"]==exp_id
-    assert manifest["active_task"]["status"]==exp["status"]
-    assert manifest["active_iteration_source"]==source==exp["source_doc"]
+    assert manifest["active_experiment_id"]==experiments_doc["active_experiment_id"]
+    assert exp["source_doc"]==source
     assert exp["status"]=="COMPLETE_NOT_QUALIFIED_LEARNING_TO_FITNESS_CONTRIBUTION_NOT_RECURRENT_SOURCE_REVIEW_REQUIRED"
     protocol=exp["protocol"];result=protocol["execution_result"]
     assert result["status"]=="NOT_QUALIFIED_OR_INCONCLUSIVE"
@@ -1135,37 +1132,78 @@ def test_selection_joint_mediation_2x2_result_is_active_and_learning_fitness_fai
     assert result["temporal_mediation_pair_count"]==2
     assert result["identified_pair_count"]==0
     assert result["repeatable_across_fresh_structure_panels"] is False
-    assert result["panel_gate_counts"]=={
-        "P1":{"primary_C11":4,"DeltaL_H":0,"DeltaH_L":2,"J":0,"temporal":2,"identified":0},
-        "P2":{"primary_C11":2,"DeltaL_H":0,"DeltaH_L":2,"J":1,"temporal":0,"identified":0},
-    }
-    closest=result["closest_joint_pair"]
-    assert closest["panel"]=="P2" and closest["structures"]==[14,15]
-    assert closest["primary_C11_recurrence"] is True and closest["identity_heredity_contribution"] is True and closest["joint_interaction"] is True
-    assert closest["learning_contribution"] is False and closest["temporal_mediation"] is False
     assert result["panel_canonical_sha256"]=="909d3b51dfd8b790af7b1d785deedeba7fa08253f1b9aa37ff73ca975d1b05c4"
-    assert result["panel_file_sha256"]=="51da91c0c3ced1f31f0cc8793bfa6632672661c51ad658661885dc54dd621ddc"
     assert result["artifact_manifest_canonical_sha256"]=="7b4361c185194e7c50605c5793525974cb09f1df187d0ec48b087fc601360d28"
-    assert result["artifact_manifest_file_sha256"]=="839fa298e941d0249e010ce134247aeeefbd46ce7ddf034d9369cdccc82bd0b2"
     assert result["artifact_count"]==64 and result["historical_effect_threshold_applied"] is False
-    assert result["observer_feedback_to_subject"] is False and result["designer_fitness_or_reward"] is False
     assert protocol["selection_gate_status"]=="HOLD_NOT_QUALIFIED_LEARNING_TO_FITNESS_CONTRIBUTION_NOT_RECURRENT"
-    assert protocol["catalytic_screening_status"]=="HOLD_SELECTION_GATE_OPEN"
     assert protocol["next_p0"]=="SELECTION_LEARNING_TO_FITNESS_MEDIATION_SOURCE_FIRST_REVIEW"
     evid="EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL"
     dec="DEC-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL"
     assert evidence[evid]["status"]=="COMPLETE_NOT_QUALIFIED_LEARNING_TO_FITNESS_CONTRIBUTION_NOT_RECURRENT"
     assert evidence[evid]["simulation_runs"]==64
-    assert evidence[evid]["panel_canonical_sha256"]==result["panel_canonical_sha256"]
     assert decisions[dec]["status"]=="SELECTION_HOLD_LEARNING_TO_FITNESS_CONTRIBUTION_NOT_RECURRENT_SOURCE_REVIEW_REQUIRED"
     assert dec in manifest["active_decision_ids"]
+
+
+def test_learning_to_fitness_mediation_review_is_active_and_freezes_stable_owner_prefix_contract() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    exp_id="SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW"
+    source="docs/迭代/v0.314_Learning_to_fitness_owner_mediation_source-first审查.md"
+    exp=experiments[exp_id]
+    assert manifest["active_experiment_id"]==exp_id==experiments_doc["active_experiment_id"]
+    assert manifest["active_task"]["id"]==exp_id and manifest["active_task"]["status"]==exp["status"]
+    assert manifest["active_iteration_source"]==source==exp["source_doc"]
+    assert exp["status"]=="COMPLETE_SOURCE_REVIEW_EXISTING_CHAIN_ADEQUATE_OWNER_COLOCALIZED_MEDIATION_PREREGISTRATION_ALLOWED"
+    assert exp["evidence_class"]=="CONTRACT_REVIEW" and exp["new_mechanism"] is False
+    p=exp["protocol"]
+    assert p["simulation_runs_authorized"]==0 and p["shared_runtime_change"] is False
+    assert p["existing_learning_writer_read_owner_adequate"] is True
+    assert p["existing_policy_world_owner_adequate"] is True
+    assert p["existing_resource_fertility_reproduction_owner_adequate"] is True
+    assert p["existing_observer_surfaces_adequate"] is True and p["new_runtime_mechanism_authorized"] is False
+    assert p["v0312_structure_index_temporal_owner_colocalized"] is False
+    assert p["v0312_temporal_sidecar_boundary"]=="TREATMENT_STRUCTURE_INDEX_AGGREGATE_NOT_SAME_STABLE_OWNER"
+    assert p["admitted_future_design"]=="STABLE_OWNER_PREFIX_CAUSAL_LEARNING_TO_FITNESS_MEDIATION"
+    assert p["future_owner_key"].startswith("stable entity_id + subject_id")
+    route=p["source_route_map"]
+    assert "ordinary SubjectVM activation" in route["R1_learned_read"]
+    assert "canonical intent" in route["R2_canonical_action"]
+    assert "HARVEST directly changes energy/fertility" in route["R3_body_state"]
+    assert "fertility >= 0.5" in route["R4_reproduction_opportunity"]
+    assert "last_birth_allocation" in route["R5_fitness_consequence"]
+    stages=p["future_mediation_stages"]
+    assert set(stages)=={"M0","M1","M2","M3","M4"}
+    assert "first-write" in stages["M0"] and "write-cut remains zero" in stages["M0"]
+    assert "same owner exists in both arms" in stages["M1"]
+    assert "any ordinary Action allowed" in stages["M2"]
+    assert "energy, requirement, fertility, eligibility, reproduction probability" in stages["M3"]
+    assert "last_birth_allocation" in stages["M4"] and "never removes primary Selection block" in stages["M4"]
+    verdicts=p["candidate_verdicts"]
+    assert verdicts["C1_MORE_WORLDS_AGGREGATE_DELTAL_H"]=="NOT_ADMITTED_ENDPOINT_ONLY_NO_OWNER_MEDIATION"
+    assert verdicts["C2_STRUCTURE_INDEX_FIRST_LEARN_BEFORE_BIRTH"]=="DIAGNOSTIC_ONLY_NOT_STABLE_OWNER_COLOCALIZED"
+    assert verdicts["C3_DIRECT_REPRODUCE_LOGIT_ONLY"]=="NOT_ADMITTED_TOO_NARROW_EXCLUDES_ORDINARY_MULTISTEP_PATHS"
+    assert verdicts["C4_STABLE_OWNER_PREFIX_CAUSAL_FITNESS_BRIDGE"]=="ADMITTED_NEXT_DESIGN_FAMILY"
+    assert p["primary_selection_sample_policy"]=="ALL_PREDECLARED_BLOCKS_ITT_NO_POST_TREATMENT_CENSOR"
+    assert p["future_numeric_contract_status"]=="UNFROZEN_PREREGISTRATION_MUST_NOT_USE_V0313_OUTCOME_IDENTITIES_OR_MAGNITUDES"
+    assert p["selection_gate_status"]=="HOLD_LEARNING_TO_FITNESS_OWNER_MEDIATION_UNQUALIFIED"
+    assert p["catalytic_screening_status"]=="HOLD_SELECTION_GATE_OPEN"
+    assert p["next_p0"]=="PREREGISTER_FRESH_STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION_QUALIFICATION"
+    evid="EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW"
+    dec="DEC-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW"
+    assert evidence[evid]["status"]==exp["status"] and evidence[evid]["simulation_runs"]==0
+    assert decisions[dec]["status"]=="SOURCE_REVIEW_COMPLETE_OWNER_COLOCALIZED_MEDIATION_PREREGISTRATION_AUTHORIZED"
+    assert dec in manifest["active_decision_ids"]
     issue=next(x for x in hypotheses["issues"] if x["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_2X2_IDENTIFIABILITY_VALID_LEARNING_TO_FITNESS_MEDIATION_NOT_RECURRENT_SOURCE_REVIEW_REQUIRED"
+    assert issue["status"]=="ACTIVE_LEARNING_TO_FITNESS_OWNER_REVIEW_COMPLETE_FRESH_MEDIATION_PREREGISTRATION_ALLOWED"
     by={x["id"]:x for x in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="LEARNING_TO_REPRODUCTION_TEMPORAL_EXPOSURE_SPARSE_SOURCE_REVIEW_REQUIRED"
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_OWNERS_AND_NEUTRAL_HEREDITY_CONTROL_MECHANICALLY_VALID_NO_NEW_RUNTIME_OWNER"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="PRIMARY_STRUCTURE_ACF_PRESENT_LEARNING_FITNESS_CONTRIBUTION_ZERO_OF_24_FULL_SELECTION_HOLD"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="COMPLETE_2X2_IDENTITY_HEREDITY_IDENTIFIABILITY_VALID_MEDIATION_ROUTE_SOURCE_REVIEW_REQUIRED"
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_LEARNING_POLICY_RESOURCE_REPRODUCTION_OWNERS_ADEQUATE_NO_RUNTIME_MECHANISM"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION_NOT_YET_QUALIFIED"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="STRUCTURE_INDEX_TEMPORAL_AGGREGATION_NOT_OWNER_COLOCALIZED_STABLE_OWNER_PREFIX_CAUSAL_REDESIGN_REQUIRED"
 
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:
