@@ -54,12 +54,14 @@
   "active_task": {
     "id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC",
     "type": "EXPERIMENT",
-    "status": "PREREGISTERED_TARGET_FROZEN_NOT_EXECUTED",
-    "purpose": "按 target b5a4518e… 冻结 fresh Learning-substrate explanation-discriminating diagnostic；本预注册零 simulation，下一单元才执行。"
+    "status": "EXECUTION_HALTED_PARTIAL_RUNTIME_ID_COLLISION_NO_ASSESSMENT",
+    "purpose": "v0.290 frozen fresh diagnostic 在 seed 95312 intact arm 触发 ThoughtEvent ID 唯一性运行时违例后按合同 fail-closed；禁止 resume/rerun/partial assessment，下一独立单元先修 shared-runtime blocker。"
   },
   "active_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC",
-  "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.290_Learning_substrate解释判别fresh诊断预注册.md",
+  "next_experiment_ids": [
+    "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR"
+  ],
+  "active_iteration_source": "docs/迭代/v0.291_Learning_substrate诊断执行中止与ThoughtEvent_ID阻塞.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -240,7 +242,8 @@
     "DEC-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
     "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY",
     "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
-    "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION"
+    "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION",
+    "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

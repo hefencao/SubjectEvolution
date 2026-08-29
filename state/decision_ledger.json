@@ -2733,14 +2733,26 @@
     },
     {
       "id": "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION",
-      "status": "FRESH_DIAGNOSTIC_TARGET_FROZEN_EXECUTION_AUTHORIZED_NOT_RUN",
+      "status": "FRESH_DIAGNOSTIC_TARGET_FROZEN_EXECUTION_HALTED_FAIL_CLOSED",
       "decision": "接受 v0.290 fresh Learning-substrate diagnostic 预注册：target b5a4518e… 冻结 seeds 95301..95316、两臂 1024 ticks、first-64 outcome-independent A1/A2/B1/B2、E1-E4 identity/raw persistence、single-use fail-closed pair execution 与 raw-only panel assessor。该 panel 无 Learning gate threshold，不与 v0.287 合并；本提交零 simulation。提交后才授权按 frozen runbook 执行；Selection/catalytic HOLD。",
       "evidence_ids": [
         "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION"
       ],
       "source_doc": "docs/迭代/v0.290_Learning_substrate解释判别fresh诊断预注册.md",
       "next_experiment_ids": [
-        "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC"
+        "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR"
+      ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED",
+      "status": "EXECUTION_HALTED_RUNTIME_ID_COLLISION_ENGINEERING_REPAIR_REQUIRED",
+      "decision": "接受 v0.290 frozen fresh diagnostic 的 fail-closed 执行记录：95301..95311 完成两臂 raw；95312 intact arm 在 shared runtime 触发 ThoughtEvent ID 必须 unique/non-zero 的 ValueError，partial 原样保留；95313..95316 未启动。按冻结合同禁止 resume/rerun/补样，32-arm raw 不齐故 assessor、artifact manifest、panel report 均不得运行；不读取 completed raw outcome 作科学解释。该事件只建立 shared-runtime blocker，不改变 v0.287 Learning=undecided、Exposure development-qualified、Selection/catalytic HOLD。下一独立单元先 source-first 修复 ThoughtEvent ID collision，并用合成 unit regression + impact-required FULL 验证；之后任何 diagnostic 必须重新预注册 fresh non-overlapping panel。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED"
+      ],
+      "source_doc": "docs/迭代/v0.291_Learning_substrate诊断执行中止与ThoughtEvent_ID阻塞.md",
+      "next_experiment_ids": [
+        "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR"
       ]
     }
   ]

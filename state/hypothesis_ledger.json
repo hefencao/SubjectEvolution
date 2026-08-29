@@ -3911,80 +3911,85 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-E6-LEARNING-SUBSTRATE-IDENTIFIABILITY",
-      "status": "ACTIVE_FRESH_DIAGNOSTIC_PREREGISTERED_NOT_EXECUTED",
+      "status": "ACTIVE_FRESH_DIAGNOSTIC_HALTED_RUNTIME_ID_COLLISION_REPAIR_REQUIRED",
       "question": "v0.287 的 4 个 identified pair 与 12 个 non-identified pair 由哪些 observer-visible substrate 前提区分，且能否在不重跑已观察 source 的前提下从冻结 raw 机械恢复并判别？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNE6LEARN-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "FRESH_DIAGNOSTIC_PREREGISTERED_A1_A2_NOT_EXECUTED",
-          "statement": "v0.290 已在 outcome 前冻结 A1 joint opportunity 与 A2 binding opportunity：只读 intact first 64 ticks；所有 divergent pair 都 A-ready 才与必要前提相容，且至少一个 non-divergent/non-A-ready pair 才构成 discriminating support。尚未执行，无结果。",
+          "status": "DIAGNOSTIC_HALTED_UNASSESSED_A1_A2_NOT_INTERPRETED",
+          "statement": "v0.290 target 在 95312 runtime partial 后 fail-closed；虽然 11 对完整 raw 已存在，但按冻结合同未运行 panel assessor，也不读取 A1/A2 结果。Exposure explanation 因此既未支持也未证伪；先修 ThoughtEvent ID blocker，再另立 fresh diagnostic。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
-            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION"
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION",
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED"
           ],
           "next_experiment_ids": [
-            "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC"
+            "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR"
           ]
         },
         {
           "id": "HYP-SUBNNE6LEARN-B-OWNER",
           "class": "B_owner_missing",
-          "status": "FRESH_DIAGNOSTIC_PREREGISTERED_B1_B2_NOT_EXECUTED",
-          "statement": "v0.290 已冻结 B1 staged conversion 与 B2 consumed conversion/drop composition：只读 intact first 64 ticks；所有 divergent pair 都 B-ready 才与必要前提相容，另需 A-ready/non-divergent/B-not-ready 对才构成 discriminating support。尚未执行，无结果。",
+          "status": "DIAGNOSTIC_HALTED_UNASSESSED_B1_B2_NOT_INTERPRETED",
+          "statement": "v0.290 target 在 95312 runtime partial 后 fail-closed；B1/B2 不从 11 个 completed pair 做 partial-panel 解释。Owner/lifecycle explanation 既未支持也未证伪；先修 ThoughtEvent ID blocker，再另立 fresh diagnostic。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
-            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION"
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION",
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED"
           ],
           "next_experiment_ids": [
-            "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC"
+            "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR"
           ]
         },
         {
           "id": "HYP-SUBNNE6LEARN-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "NOT_TESTED_VALUE_NEUTRAL_FRESH_DIAGNOSTIC",
+          "status": "NOT_TESTED_VALUE_NEUTRAL_HALTED_DIAGNOSTIC",
           "statement": "v0.290 仍不建立 Goal/reward/utility/usefulness/semantic value owner；A/B readiness 与 causal divergence 不能解释为 value。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
-            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION"
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION",
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNE6LEARN-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "NOT_TESTED_NON_SELECTION_FRESH_DIAGNOSTIC",
+          "status": "NOT_TESTED_NON_SELECTION_HALTED_DIAGNOSTIC",
           "statement": "v0.290 不测 fitness、selection coefficient、跨代 enrichment 或 catalytic qualification；Selection/catalytic 继续 HOLD。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
-            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION"
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION",
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNE6LEARN-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "FRESH_DIAGNOSTIC_E1_E4_PREREGISTERED_NOT_EXECUTED",
-          "statement": "retrospective v0.287 raw blocker 保留；v0.290 通过 same-graph/config identity、完整 1024 raw、SHA artifact manifest 与固定 first-64 predicates/full-window outcome separation 冻结 future identifiability。任一 E 失败即停止；尚未执行。",
+          "status": "FAIL_CLOSED_E2_RAW_INCOMPLETE_RUNTIME_ABORT_NO_OUTCOME_INTERPRETATION",
+          "statement": "v0.290 的 E1–E4 合同按设计 fail-closed：95312 runtime abort 使 E2 all-32 raw completeness 不成立，因此 E3 manifest 与 E4 outcome separation 均未执行。该 identifiability failure 是执行完整性 blocker，不是 Learning/substrate scientific negative。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
-            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION"
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION",
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED"
           ],
           "next_experiment_ids": [
-            "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC"
+            "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR"
           ]
         }
       ],
-      "note": "v0.290 target b5a4518e… 已冻结，fresh seeds 95301..95316、1024 ticks/arm、first-64 early window 与 A/B/E assessor 均先于 outcome 固定；本单元 0 simulation。下一合法动作是按 frozen runbook 单次执行该 diagnostic，不得改 target、pool v0.287、复用 8/16 threshold 或 rescue。Learning 仍 undecided，Selection/catalytic HOLD。"
+      "note": "v0.290 target b5a4518e… 已按预注册停止条件在 95312 intact runtime ID collision 处永久 fail-closed：95301..95311 complete，95312 partial，95313..95316 unstarted；禁止 resume/rerun/补样/partial assessment。当前 P0 是独立 shared-runtime ThoughtEvent ID source-first engineering repair；修复后若继续 Learning-substrate diagnostic，必须另立 fresh non-overlapping target。Learning 仍 undecided，Selection/catalytic HOLD。"
     }
   ],
   "mechanism_proposals": [

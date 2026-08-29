@@ -4332,6 +4332,54 @@
       "target_identity": "b5a4518ecd070065b457ef8b2e5cf9424076e44b8e7e0f5dcfeb2be67857604f",
       "result": "PREREGISTERED_NOT_EXECUTED; simulation_runs=0; planned future arm runs=32 under frozen target only.",
       "claim_boundary": "Preregistration evidence only. No v0.287 result change, no Learning qualification/negative, no Goal/value, no Selection progress, no catalytic authorization."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED",
+      "experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC",
+      "class": "DEVELOPMENT_PROBE_HALTED",
+      "status": "EXECUTION_HALTED_PARTIAL_RUNTIME_ID_COLLISION_NO_ASSESSMENT",
+      "summary": "The preregistered v0.290 fresh diagnostic halted at seed 95312 intact arm when shared runtime raised a ThoughtEvent ID uniqueness ValueError. Seeds 95301..95311 have both raw arm reports; _partial_seed_95312 is preserved; 95313..95316 were never started. The frozen all-32-arm precondition was not met, so artifact manifest/panel assessor were not run and completed raw outcomes were not interpreted.",
+      "artifacts": [
+        "docs/results/SUBJECT_NN_E6_LEARNING_SUBSTRATE_DIAGNOSTIC_HALTED.md",
+        "docs/迭代/v0.291_Learning_substrate诊断执行中止与ThoughtEvent_ID阻塞.md",
+        "studies/d1z_subject_vm_e6_learning_substrate_diagnostic_v1/target.json",
+        "studies/d1z_subject_vm_e6_learning_substrate_diagnostic_v1/run_probe.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION"
+      ],
+      "target_identity": "b5a4518ecd070065b457ef8b2e5cf9424076e44b8e7e0f5dcfeb2be67857604f",
+      "execution": {
+        "completed_pairs": [
+          95301,
+          95302,
+          95303,
+          95304,
+          95305,
+          95306,
+          95307,
+          95308,
+          95309,
+          95310,
+          95311
+        ],
+        "completed_arm_reports": 22,
+        "partial_seed": 95312,
+        "partial_condition": "intact",
+        "unstarted_seeds": [
+          95313,
+          95314,
+          95315,
+          95316
+        ],
+        "arm_invocations_started": 23,
+        "failure": "ValueError: subject_vm ThoughtEvent IDs must be unique and non-zero",
+        "panel_assessment_run": false,
+        "artifact_manifest_written": false,
+        "panel_report_written": false
+      },
+      "result": "HALTED_UNASSESSED. E2 raw completeness did not hold because execution stopped before all 32 arm reports existed. No A/B substrate category or causal-divergence result is published from this target.",
+      "claim_boundary": "Execution blocker only. No Learning negative/qualification, no support or falsification of A/B substrate explanations, no Goal/value, no Selection progress and no catalytic authorization. No rerun/resume/sample rescue is authorized."
     }
   ]
 }

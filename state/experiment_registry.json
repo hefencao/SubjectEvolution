@@ -1,7 +1,9 @@
 {
   "format_version": 1,
   "active_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC",
-  "next_experiment_ids": [],
+  "next_experiment_ids": [
+    "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR"
+  ],
   "experiments": [
     {
       "id": "SG-55",
@@ -6202,10 +6204,10 @@
     },
     {
       "id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC",
-      "status": "PREREGISTERED_TARGET_FROZEN_NOT_EXECUTED",
+      "status": "EXECUTION_HALTED_PARTIAL_RUNTIME_ID_COLLISION_NO_ASSESSMENT",
       "evidence_class": "DEVELOPMENT_PROBE",
-      "source_doc": "docs/迭代/v0.290_Learning_substrate解释判别fresh诊断预注册.md",
-      "purpose": "在不复用 v0.287 threshold/raw/outcome 的前提下，以 fresh pairs 诊断固定 early exposure/lifecycle readiness 是否区分后续 E6-binding causal divergence；本单元只预注册并冻结 target，不执行 simulation。",
+      "source_doc": "docs/迭代/v0.291_Learning_substrate诊断执行中止与ThoughtEvent_ID阻塞.md",
+      "purpose": "记录 v0.290 frozen explanation-discriminating diagnostic 的单次执行停止事实：95312 intact arm 触发 ThoughtEvent ID 唯一性 runtime blocker；按预注册禁止 resume/rerun/补样/partial assessment，本单元不解释科学 outcome。",
       "stop_conditions": [
         "Do not execute until the preregistration commit is accepted and target/source identity verifies.",
         "Do not use or rerun v0.287 seeds 94001..94016 and do not pool this diagnostic with v0.287.",
@@ -6294,14 +6296,49 @@
         "completed_pair_rerun_forbidden": true,
         "partial_pair_resume_forbidden": true,
         "assessment_requires_all_32_valid_reports": true,
-        "shared_runtime_change": false
+        "shared_runtime_change": false,
+        "preregistration_source_doc": "docs/迭代/v0.290_Learning_substrate解释判别fresh诊断预注册.md",
+        "execution": {
+          "status": "HALTED_AT_SEED_95312_INTACT_RUNTIME_ID_COLLISION",
+          "completed_pairs": [
+            95301,
+            95302,
+            95303,
+            95304,
+            95305,
+            95306,
+            95307,
+            95308,
+            95309,
+            95310,
+            95311
+          ],
+          "completed_arm_reports": 22,
+          "partial_seed": 95312,
+          "partial_condition": "intact",
+          "unstarted_seeds": [
+            95313,
+            95314,
+            95315,
+            95316
+          ],
+          "arm_invocations_started": 23,
+          "failure": "ValueError: subject_vm ThoughtEvent IDs must be unique and non-zero",
+          "partial_artifact_preserved": true,
+          "panel_assessment_run": false,
+          "artifact_manifest_written": false,
+          "panel_report_written": false,
+          "scientific_outcomes_interpreted": false,
+          "execution_closed_fail_closed": true
+        }
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION"
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION",
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "result_summary": "Fresh diagnostic target frozen at b5a4518e… with seeds 95301..95316, 1024 ticks/arm and a fixed first-64 early window. No simulation or outcome has been observed in this preregistration unit; no Learning gate threshold exists.",
+      "result_summary": "Frozen target b5a4518e… halted fail-closed at seed 95312 intact arm on ThoughtEvent ID uniqueness ValueError. 95301..95311 completed; 95312 partial preserved; 95313..95316 unstarted. No assessor/artifact manifest/panel report and no scientific outcome interpretation. Engineering repair is prerequisite to any separately preregistered future diagnostic.",
       "development_seeds": [
         95301,
         95302,
@@ -6320,6 +6357,62 @@
         95315,
         95316
       ],
+      "next_experiment_ids": [
+        "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR"
+      ]
+    },
+    {
+      "id": "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR",
+      "status": "PLANNED_SOURCE_FIRST_ROOT_CAUSE_NOT_STARTED",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "source_doc": "docs/迭代/v0.291_Learning_substrate诊断执行中止与ThoughtEvent_ID阻塞.md",
+      "purpose": "Source-first root-cause and repair of the shared-runtime ThoughtEvent ID uniqueness collision exposed by the halted v0.290 diagnostic, using deterministic synthetic regression coverage rather than scientific-seed reruns.",
+      "stop_conditions": [
+        "Do not rerun seeds 95301..95312 or resume _partial_seed_95312.",
+        "Do not continue 95313..95316 under the halted v0.290 target.",
+        "Reproduce at unit level from source semantics before changing shared runtime; do not use a full scientific seed rerun as the regression fixture.",
+        "Any shared-runtime src change requires engineering version progression and impact-required FULL validation.",
+        "Do not interpret the runtime repair as Learning, exposure, owner/lifecycle, value, Selection or catalytic evidence."
+      ],
+      "support_conditions": [
+        "Root cause identifies how a duplicate or zero ThoughtEvent ID can reach ThoughtEventArena.append.",
+        "A deterministic synthetic regression fails before the fix and passes after it while preserving existing append/lifecycle invariants.",
+        "Focused tests and impact-required FULL validation pass under docs/TESTING.md.",
+        "No consumed scientific seed is rerun during diagnosis or validation."
+      ],
+      "discriminates_explanations": [],
+      "new_mechanism": false,
+      "mechanism_scope": "shared-runtime invariant repair only; no scientific mechanism admission",
+      "protocol": {
+        "blocked_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC",
+        "failure": "ValueError: subject_vm ThoughtEvent IDs must be unique and non-zero",
+        "consumed_seeds": [
+          95301,
+          95302,
+          95303,
+          95304,
+          95305,
+          95306,
+          95307,
+          95308,
+          95309,
+          95310,
+          95311,
+          95312
+        ],
+        "halted_target_identity": "b5a4518ecd070065b457ef8b2e5cf9424076e44b8e7e0f5dcfeb2be67857604f",
+        "scientific_seed_rerun_forbidden": true,
+        "synthetic_unit_reproduction_required": true,
+        "shared_runtime_change_expected": true,
+        "full_validation_required_if_src_changes": true
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "Planned only. No engineering source change or reproduction has been performed in the halted-execution registration unit.",
+      "development_seeds": [],
       "next_experiment_ids": []
     }
   ]
