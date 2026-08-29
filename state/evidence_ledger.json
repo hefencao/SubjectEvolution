@@ -4637,6 +4637,30 @@
       "result": "Canonical target dd1299d3ddc3880b28d9bea0ae64603807431b736f36cbea7760644d766d5723 verifies. Fresh seed audit found zero collisions for 95601..95616. Cohorts A/B are 95601..95608 and 95609..95616. Synthetic contract suite passes 11 tests. simulation_runs=0.",
       "claim_boundary": "Preregistration only; no Learning result, no v0.287 reinterpretation, no new mechanism/value/Selection/catalytic claim.",
       "simulation_runs": 0
+    },
+    {
+      "id": "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
+      "experiment_id": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION",
+      "class": "DEVELOPMENT_PROBE",
+      "status": "GENERAL_ORDINARY_LIFETIME_LEARNING_DEVELOPMENT_QUALIFIED_REPEATABLE_ACROSS_FRESH_COHORTS",
+      "summary": "Exact v0.303 target completed with 16/16 same-initial-graph pairs, 32 raw arms, 0 partial/invalid. Q1-Q5 raw-only assessment found 14 evaluable and 5 identified pairs; cohort A=3/7 and B=2/7 both recur. Every evaluable pair has strict-later written-owner learned-state persistence/read evidence; identified pairs additionally show first post-write ordinary Action divergence on that written stable owner.",
+      "artifacts": [
+        "docs/迭代/v0.304_general_lifetime_Learning资格结果.md",
+        "docs/results/SUBJECT_NN_GENERAL_LIFETIME_LEARNING_QUALIFICATION.md",
+        "studies/d1z_subject_vm_general_lifetime_learning_qualification_v1/target.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_general_lifetime_learning_qualification_v1/panel_report.json"
+      ],
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_general_lifetime_learning_qualification_v1",
+      "target_identity": "dd1299d3ddc3880b28d9bea0ae64603807431b736f36cbea7760644d766d5723",
+      "panel_canonical_sha256": "a44c5b7a95d3298ef4746b8df2aec9907a04283e47b925d0187c213c933b0389",
+      "panel_report_file_sha256": "87fe142025d6f2edfbb6e744e7cbb61dcf16b35c8a6b2727f879209683995a57",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PREREGISTRATION",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW"
+      ],
+      "result": "REPEATABLE_ACROSS_FRESH_COHORTS; evaluable=14/16; identified=5/14; cohort_A=3/7; cohort_B=2/7; invalid=0; no_write_censor=2; no_same_owner_action_manifestation=7; first_action_divergence_unwritten_owner=2; Q4 persistence/read failure=0; raw-only recompute exact.",
+      "claim_boundary": "Development-grade general ordinary lifetime Learning qualification using existing graph-owned feedback plasticity only. Does not alter v0.287 E6 historical FAIL and does not establish Goal/value, correct Action, fitness, Selection, acquired learned-state heredity, cross-generation enrichment or catalytic qualification.",
+      "simulation_runs": 32
     }
   ]
 }

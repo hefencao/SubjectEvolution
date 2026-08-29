@@ -64,12 +64,12 @@
   "active_task": {
     "id": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION",
     "type": "EXPERIMENT",
-    "status": "PREREGISTERED_FRESH_TWO_COHORT_GENERAL_LIFETIME_LEARNING_QUALIFICATION_NO_EXECUTION",
-    "purpose": "v0.303 freezes exact target dd1299d3ddc3880b28d9bea0ae64603807431b736f36cbea7760644d766d5723 with fresh 95601..95616, two disjoint cohorts and strict Q1-Q5 stable-owner Learning causality. This unit runs zero simulations. Next P0 is exact frozen execution using process-isolated --max-workers 0 or 16 and independent raw-only assessment; no target or gate changes are allowed."
+    "status": "COMPLETE_GENERAL_ORDINARY_LIFETIME_LEARNING_DEVELOPMENT_QUALIFIED_REPEATABLE_ACROSS_FRESH_COHORTS",
+    "purpose": "v0.304 exact frozen result closes development-grade general ordinary lifetime Learning: 5/14 evaluable Q1-Q5 identified with recurrence in both predeclared fresh cohorts and 0 invalid. Historical E6 gate remains failed. Selection is the remaining catalytic prerequisite and must receive a separate source-first qualification review before any screening."
   },
   "active_experiment_id": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.303_general_lifetime_Learning资格预注册.md",
+  "active_iteration_source": "docs/迭代/v0.304_general_lifetime_Learning资格结果.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -263,7 +263,8 @@
     "DEC-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION",
     "DEC-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW",
     "DEC-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
-    "DEC-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PREREGISTRATION"
+    "DEC-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PREREGISTRATION",
+    "DEC-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

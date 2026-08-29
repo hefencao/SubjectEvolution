@@ -2894,6 +2894,19 @@
       ],
       "source_doc": "docs/迭代/v0.303_general_lifetime_Learning资格预注册.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
+      "status": "GENERAL_ORDINARY_LIFETIME_LEARNING_DEVELOPMENT_QUALIFIED_SELECTION_HOLD",
+      "decision": "按 v0.303 frozen Q1-Q5 与 disjoint fresh cohort recurrence，general ordinary lifetime Learning development qualification 通过：A cohort 3/7 evaluable identified，B cohort 2/7，合计 5/14 evaluable，0 invalid；2 个 no-write source 按预注册 censor。该结论只属于 existing ordinary feedback-plasticity 的 general Learning estimand。v0.287 E6 gate 4/16<8/16 historical FAIL 不变。Selection 未测试，catalytic screening 继续 HOLD；下一 P0 为 Selection qualification source-first review。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PREREGISTRATION",
+        "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT",
+        "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT-REPLICATION"
+      ],
+      "source_doc": "docs/迭代/v0.304_general_lifetime_Learning资格结果.md",
+      "next_experiment_ids": []
     }
   ]
 }

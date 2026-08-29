@@ -7437,9 +7437,9 @@
     },
     {
       "id": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION",
-      "status": "PREREGISTERED_FRESH_TWO_COHORT_GENERAL_LIFETIME_LEARNING_QUALIFICATION_NO_EXECUTION",
+      "status": "COMPLETE_GENERAL_ORDINARY_LIFETIME_LEARNING_DEVELOPMENT_QUALIFIED_REPEATABLE_ACROSS_FRESH_COHORTS",
       "evidence_class": "DEVELOPMENT_PROBE",
-      "source_doc": "docs/迭代/v0.303_general_lifetime_Learning资格预注册.md",
+      "source_doc": "docs/迭代/v0.304_general_lifetime_Learning资格结果.md",
       "purpose": "Preregister a scientifically distinct general ordinary lifetime Learning qualification using only existing feedback-plasticity. Test strict first-write -> stable-owner persistent learned-state read -> first same-owner ordinary canonical Action divergence across two predeclared fresh cohorts, while preserving v0.287 E6 gate FAIL unchanged.",
       "stop_conditions": [
         "This preregistration unit runs zero simulations; 95601..95616 may execute only in a later governed unit after target verification.",
@@ -7560,14 +7560,52 @@
         "e6_lifecycle_required": false,
         "v0300_carrier_consumer_required": false,
         "pred_pc0_direct_supervision_required": false,
-        "next_p0": "EXECUTE_FROZEN_GENERAL_LIFETIME_LEARNING_QUALIFICATION"
+        "next_p0": "SELECTION_QUALIFICATION_SOURCE_FIRST_REVIEW",
+        "execution_result": {
+          "requested_max_workers": 16,
+          "resolved_max_workers": 16,
+          "pair_process_isolation": true,
+          "pair_count": 16,
+          "arm_report_count": 32,
+          "tick_record_count": 4096,
+          "partial_pair_count": 0,
+          "same_initial_graph_pair_count": 16,
+          "invalid_pair_count": 0,
+          "evaluable_pair_count": 14,
+          "identified_pair_count": 5,
+          "status_counts": {
+            "GENERAL_LIFETIME_LEARNING_IDENTIFIED": 5,
+            "NOT_IDENTIFIED_NO_SAME_OWNER_ACTION_MANIFESTATION": 7,
+            "NOT_EVALUABLE_NO_WRITE_OPPORTUNITY": 2,
+            "NOT_IDENTIFIED_FIRST_ACTION_DIVERGENCE_NOT_WRITTEN_OWNER": 2
+          },
+          "cohorts": {
+            "A": {
+              "evaluable_pair_count": 7,
+              "identified_pair_count": 3,
+              "recurrence_supported": true
+            },
+            "B": {
+              "evaluable_pair_count": 7,
+              "identified_pair_count": 2,
+              "recurrence_supported": true
+            }
+          },
+          "repeatable_across_fresh_cohorts": true,
+          "panel_canonical_sha256": "a44c5b7a95d3298ef4746b8df2aec9907a04283e47b925d0187c213c933b0389",
+          "panel_file_sha256": "87fe142025d6f2edfbb6e744e7cbb61dcf16b35c8a6b2727f879209683995a57",
+          "independent_raw_recompute_exact_core": true,
+          "historical_rate_threshold_applied": false,
+          "historical_e6_gate_status": "FAIL_L1_4_OF_16_BELOW_FROZEN_8_OF_16_UNCHANGED"
+        }
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PREREGISTRATION"
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PREREGISTRATION",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "result_summary": "Preregistration only: target dd1299d3ddc3880b28d9bea0ae64603807431b736f36cbea7760644d766d5723 freezes unused seeds 95601..95616 into two disjoint cohorts with Q1-Q5 strict stable-owner causal Learning assessment. No simulation was run. v0.287 E6 4/16<8/16 remains historical FAIL; Selection/catalytic remain HOLD.",
+      "result_summary": "Frozen target completed 16/16 pairs, 32/32 arms, 4096 tick records, 0 partial and 0 invalid. Independent raw-only Q1-Q5 assessment found 14 evaluable pairs and 5 GENERAL_LIFETIME_LEARNING_IDENTIFIED: cohort A 3/7 evaluable, cohort B 2/7; both predeclared cohorts satisfy recurrence, so general ordinary lifetime Learning is development-qualified. Two no-write sources are censored. v0.287 E6 4/16<8/16 remains historical FAIL; Selection/catalytic remain HOLD.",
       "development_seeds": [
         95601,
         95602,

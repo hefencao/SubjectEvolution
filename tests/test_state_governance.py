@@ -586,91 +586,121 @@ def test_general_lifetime_learning_qualification_redesign_is_distinct_from_faile
     assert classes == set(CANONICAL_FAILURE_CLASSES)
 
 
-def test_general_lifetime_learning_qualification_preregistration_is_active_and_frozen() -> None:
-    manifest = _json("state/governance_manifest.json")
+def test_general_lifetime_learning_qualification_preregistration_remains_frozen_history() -> None:
     experiments_doc = _json("state/experiment_registry.json")
     decisions_doc = _json("state/decision_ledger.json")
     evidence_doc = _json("state/evidence_ledger.json")
-    hypotheses_doc = _json("state/hypothesis_ledger.json")
     experiments = {item["id"]: item for item in experiments_doc["experiments"]}
     decisions = {item["id"]: item for item in decisions_doc["decisions"]}
     evidence = {item["id"]: item for item in evidence_doc["evidence"]}
 
     exp_id = "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION"
-    source = "docs/迭代/v0.303_general_lifetime_Learning资格预注册.md"
     target_path = "studies/d1z_subject_vm_general_lifetime_learning_qualification_v1/target.json"
     target_sha = "dd1299d3ddc3880b28d9bea0ae64603807431b736f36cbea7760644d766d5723"
+    exp = experiments[exp_id]
+    protocol = exp["protocol"]
+    assert protocol["target_path"] == target_path
+    assert protocol["target_identity"] == target_sha
+    assert protocol["fresh_seeds"] == list(range(95601, 95617))
+    assert protocol["cohorts"] == {
+        "A": list(range(95601, 95609)),
+        "B": list(range(95609, 95617)),
+    }
+    assert protocol["historical_e6_gate_status"] == "FAIL_L1_4_OF_16_BELOW_FROZEN_8_OF_16_UNCHANGED"
+    assert protocol["panel_repeatability"]["historical_rate_threshold_applied"] is False
+    execution = protocol["execution_contract"]
+    assert execution["pair_process_isolation"] is True
+    assert execution["max_workers_allowed"] == [0, 16]
+    assert execution["worker_count_scientific_identity"] is False
+    target = _json(target_path)
+    assert target["canonical_sha256"] == target_sha
+    assert target["panel"]["seeds"] == list(range(95601, 95617))
+
+    prereg_evid = "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PREREGISTRATION"
+    prereg_dec = "DEC-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PREREGISTRATION"
+    assert evidence[prereg_evid]["status"] == "FROZEN_FRESH_TARGET_NO_EXECUTION"
+    assert evidence[prereg_evid]["simulation_runs"] == 0
+    assert decisions[prereg_dec]["status"] == "PREREGISTRATION_COMPLETE_FROZEN_FRESH_EXECUTION_SEPARATE_UNIT"
+
+
+def test_general_lifetime_learning_qualification_result_is_active_and_development_qualified() -> None:
+    manifest = _json("state/governance_manifest.json")
+    experiments_doc = _json("state/experiment_registry.json")
+    decisions_doc = _json("state/decision_ledger.json")
+    evidence_doc = _json("state/evidence_ledger.json")
+    hypotheses_doc = _json("state/hypothesis_ledger.json")
+    capabilities_doc = _json("state/capability_registry.json")
+    experiments = {item["id"]: item for item in experiments_doc["experiments"]}
+    decisions = {item["id"]: item for item in decisions_doc["decisions"]}
+    evidence = {item["id"]: item for item in evidence_doc["evidence"]}
+    capabilities = {item["id"]: item for item in capabilities_doc["capabilities"]}
+
+    exp_id = "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION"
+    source = "docs/迭代/v0.304_general_lifetime_Learning资格结果.md"
     exp = experiments[exp_id]
     assert manifest["active_experiment_id"] == exp_id == experiments_doc["active_experiment_id"]
     assert manifest["active_task"]["id"] == exp_id
     assert manifest["active_task"]["status"] == exp["status"]
     assert manifest["active_iteration_source"] == source == exp["source_doc"]
-    assert exp["status"] == "PREREGISTERED_FRESH_TWO_COHORT_GENERAL_LIFETIME_LEARNING_QUALIFICATION_NO_EXECUTION"
-    protocol = exp["protocol"]
-    assert protocol["target_path"] == target_path
-    assert protocol["target_identity"] == target_sha
-    assert exp["fresh_seeds"] == list(range(95601, 95617))
+    assert exp["status"] == "COMPLETE_GENERAL_ORDINARY_LIFETIME_LEARNING_DEVELOPMENT_QUALIFIED_REPEATABLE_ACROSS_FRESH_COHORTS"
+    assert exp["evidence_class"] == "DEVELOPMENT_PROBE"
     assert exp["new_mechanism"] is False
-    assert protocol["simulation_runs_authorized_in_preregistration"] == 0
-    assert protocol["shared_runtime_change"] is False
-    assert protocol["historical_e6_gate_status"] == "FAIL_L1_4_OF_16_BELOW_FROZEN_8_OF_16_UNCHANGED"
-    assert protocol["estimand"] == "GENERAL_ORDINARY_LIFETIME_LEARNING_CAPABILITY"
-    assert protocol["ticks_per_arm"] == 128
-    assert protocol["thought_event_capacity_per_subject"] == 64
-    assert protocol["thought_event_retention_ticks"] == 48
-    assert protocol["cohorts"] == {
-        "A": list(range(95601, 95609)),
-        "B": list(range(95609, 95617)),
+    result = exp["protocol"]["execution_result"]
+    assert result["requested_max_workers"] == 16
+    assert result["resolved_max_workers"] == 16
+    assert result["pair_process_isolation"] is True
+    assert result["pair_count"] == 16
+    assert result["arm_report_count"] == 32
+    assert result["tick_record_count"] == 4096
+    assert result["partial_pair_count"] == 0
+    assert result["same_initial_graph_pair_count"] == 16
+    assert result["invalid_pair_count"] == 0
+    assert result["evaluable_pair_count"] == 14
+    assert result["identified_pair_count"] == 5
+    assert result["status_counts"] == {
+        "GENERAL_LIFETIME_LEARNING_IDENTIFIED": 5,
+        "NOT_IDENTIFIED_NO_SAME_OWNER_ACTION_MANIFESTATION": 7,
+        "NOT_EVALUABLE_NO_WRITE_OPPORTUNITY": 2,
+        "NOT_IDENTIFIED_FIRST_ACTION_DIVERGENCE_NOT_WRITTEN_OWNER": 2,
     }
-    assert protocol["fresh_seed_audit"]["all_candidate_seeds_unused"] is True
-    assert protocol["fresh_seed_audit"]["collisions"] == []
-    pair = protocol["pair_contract"]
-    assert pair["identified_label"] == "GENERAL_LIFETIME_LEARNING_IDENTIFIED"
-    assert "first-write" in pair["Q2"]
-    assert "pre-step learned-state difference" in pair["Q4"]
-    assert "first post-write ordinary Action divergence" in pair["Q5"]
-    repeat = protocol["panel_repeatability"]
-    assert repeat["rule"] == "PREDECLARED_DISJOINT_FRESH_COHORT_RECURRENCE"
-    assert repeat["each_cohort_requires_evaluable_pair"] is True
-    assert repeat["each_cohort_requires_identified_pair"] is True
-    assert repeat["historical_rate_threshold_applied"] is False
-    execution = protocol["execution_contract"]
-    assert execution["pair_process_isolation"] is True
-    assert execution["max_workers_allowed"] == [0, 16]
-    assert execution["worker_count_scientific_identity"] is False
-    assert execution["runner_assesses_science"] is False
-    assert execution["independent_raw_only_assessment"] is True
-    assert protocol["e6_lifecycle_required"] is False
-    assert protocol["v0300_carrier_consumer_required"] is False
-    assert protocol["pred_pc0_direct_supervision_required"] is False
-    assert protocol["next_p0"] == "EXECUTE_FROZEN_GENERAL_LIFETIME_LEARNING_QUALIFICATION"
+    assert result["cohorts"] == {
+        "A": {"evaluable_pair_count": 7, "identified_pair_count": 3, "recurrence_supported": True},
+        "B": {"evaluable_pair_count": 7, "identified_pair_count": 2, "recurrence_supported": True},
+    }
+    assert result["repeatable_across_fresh_cohorts"] is True
+    assert result["independent_raw_recompute_exact_core"] is True
+    assert result["historical_rate_threshold_applied"] is False
+    assert result["historical_e6_gate_status"] == "FAIL_L1_4_OF_16_BELOW_FROZEN_8_OF_16_UNCHANGED"
+    assert result["panel_canonical_sha256"] == "a44c5b7a95d3298ef4746b8df2aec9907a04283e47b925d0187c213c933b0389"
+    assert result["panel_file_sha256"] == "87fe142025d6f2edfbb6e744e7cbb61dcf16b35c8a6b2727f879209683995a57"
+    assert exp["protocol"]["next_p0"] == "SELECTION_QUALIFICATION_SOURCE_FIRST_REVIEW"
 
-    target = _json(target_path)
-    assert target["canonical_sha256"] == target_sha
-    assert target["panel"]["seeds"] == list(range(95601, 95617))
-    assert target["historical_boundary"]["v0287_e6_gate"] == "FAIL_L1_4_OF_16_BELOW_FROZEN_8_OF_16_UNCHANGED"
-    assert target["panel_contract"]["no_historical_rate_threshold"] is True
-    assert target["execution_contract"]["max_workers_allowed"] == [0, 16]
-    assert target["execution_contract"]["worker_count_scientific_identity"] is False
-
-    evid = "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PREREGISTRATION"
-    dec = "DEC-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PREREGISTRATION"
-    assert evidence[evid]["status"] == "FROZEN_FRESH_TARGET_NO_EXECUTION"
-    assert evidence[evid]["simulation_runs"] == 0
-    assert decisions[dec]["status"] == "PREREGISTRATION_COMPLETE_FROZEN_FRESH_EXECUTION_SEPARATE_UNIT"
+    evid = "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
+    dec = "DEC-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
+    assert evidence[evid]["status"] == "GENERAL_ORDINARY_LIFETIME_LEARNING_DEVELOPMENT_QUALIFIED_REPEATABLE_ACROSS_FRESH_COHORTS"
+    assert evidence[evid]["simulation_runs"] == 32
+    assert evidence[evid]["panel_canonical_sha256"] == result["panel_canonical_sha256"]
+    assert evidence[evid]["panel_report_file_sha256"] == result["panel_file_sha256"]
+    assert decisions[dec]["status"] == "GENERAL_ORDINARY_LIFETIME_LEARNING_DEVELOPMENT_QUALIFIED_SELECTION_HOLD"
     assert dec in manifest["active_decision_ids"]
+
+    cap = capabilities["CAP-SUBJECT-NN-GENERAL-ORDINARY-LIFETIME-LEARNING"]
+    assert cap["status"] == "DEVELOPMENT_QUALIFIED_REPEATABLE_ACROSS_FRESH_COHORTS"
+    assert evid in cap["evidence_ids"]
+    assert "v0.287 E6-specific gate qualification" in cap["does_not_support"]
+    assert "Selection advantage" in cap["does_not_support"]
 
     issue = next(
         item for item in hypotheses_doc["issues"]
         if item["issue_id"] == "ISSUE-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION"
     )
-    assert issue["status"] == "ACTIVE_FRESH_GENERAL_LIFETIME_LEARNING_QUALIFICATION_PREREGISTERED_EXECUTION_PENDING"
+    assert issue["status"] == "RESOLVED_GENERAL_ORDINARY_LIFETIME_LEARNING_DEVELOPMENT_QUALIFIED_SELECTION_HOLD"
     classes = {item["class"] for item in issue["competing_explanations"]}
     assert classes == set(CANONICAL_FAILURE_CLASSES)
     by_id = {item["id"]: item for item in issue["competing_explanations"]}
-    assert by_id["HYP-SUBNNGENLEARN-A-EXPOSURE"]["status"] == "FROZEN_OUTCOME_INDEPENDENT_OPPORTUNITY_CENSOR_EXECUTION_PENDING"
-    assert by_id["HYP-SUBNNGENLEARN-B-OWNER"]["status"] == "FROZEN_STABLE_OWNER_PERSISTENCE_READ_QUALIFICATION_EXECUTION_PENDING"
-    assert by_id["HYP-SUBNNGENLEARN-E-IDENTIFIABILITY"]["status"] == "STRICT_Q1_Q5_STABLE_OWNER_ACTION_TARGET_FROZEN_EXECUTION_PENDING"
+    assert by_id["HYP-SUBNNGENLEARN-B-OWNER"]["status"] == "EXISTING_WRITER_READ_OWNER_CAUSAL_LEARNING_QUALIFIED_5_IDENTIFIED_ACROSS_COHORTS"
+    assert by_id["HYP-SUBNNGENLEARN-D-SELECTION"]["status"] == "NOT_TESTED_SELECTION_REMAINS_HOLD_NEXT_SOURCE_REVIEW"
+    assert by_id["HYP-SUBNNGENLEARN-E-IDENTIFIABILITY"]["status"] == "STRICT_Q1_Q5_IDENTIFIABILITY_QUALIFIED_0_INVALID_RAW_RECOMPUTE_MATCH"
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:
     ledger = _json("state/hypothesis_ledger.json")

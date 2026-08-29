@@ -1257,6 +1257,23 @@
       ],
       "supports": "Default-off capture of the exact net slow/fast node+edge marks from one existing body-policy causal-ancestry commit and fail-closed binding to the single canonical final Action intent_id only under exact owner/action/BODY-controller provenance.",
       "does_not_support": "Consequence/value/reward interpretation, delayed evidence consumption, learned writes, Action routing, target/argument semantics, E6/Learning rescue, Goal, Selection, fitness, catalytic qualification, second solver/Q/critic/planner."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-GENERAL-ORDINARY-LIFETIME-LEARNING",
+      "status": "DEVELOPMENT_QUALIFIED_REPEATABLE_ACROSS_FRESH_COHORTS",
+      "owner": "Existing SubjectVM ordinary graph-owned feedback-plasticity writer and existing learned node-bias/edge-gate read path; study-local same-seed write-cut and stable-owner observer only",
+      "source_docs": [
+        "docs/results/SUBJECT_NN_GENERAL_LIFETIME_LEARNING_QUALIFICATION.md",
+        "docs/迭代/v0.304_general_lifetime_Learning资格结果.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md"
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT",
+        "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT-REPLICATION"
+      ],
+      "supports": "Under a frozen two-cohort fresh qualification, existing ordinary feedback-plasticity produces strict first-write-before-stable-owner-persistent-read-before-later-same-owner canonical Action divergence in 5 evaluable pairs, with recurrence in both predeclared cohorts (A 3/7, B 2/7). 14/16 pairs are evaluable; two no-write sources are opportunity censors. All 14 evaluable pairs preserve a strict-later written-owner learned-state difference/read path, and independent raw-only recomputation exactly matches the panel.",
+      "does_not_support": "Universal per-source Learning prevalence, v0.287 E6-specific gate qualification, designer reward/value/Goal/correct Action, fitness or Selection advantage, acquired learned-state heredity, cross-generation enrichment, solver/planner/Q/topology or catalytic qualification. Identified/evaluable 5/14 is descriptive only and is not a threshold."
     }
   ]
 }
