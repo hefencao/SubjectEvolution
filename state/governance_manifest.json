@@ -50,7 +50,8 @@
     "docs/迭代/v0.299_canonical_decision_causal_ancestry_carrier准入审查.md",
     "docs/迭代/v0.300_canonical_decision_causal_ancestry_carrier实现.md",
     "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md",
-    "docs/迭代/v0.301_delayed_evidence_consumer必要性source-first审查.md"
+    "docs/迭代/v0.301_delayed_evidence_consumer必要性source-first审查.md",
+    "docs/迭代/v0.302_Learning资格source-first重设计审查.md"
   ],
   "required_machine_state": [
     "state/capability_registry.json",
@@ -59,16 +60,16 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW",
+  "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW",
+    "id": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
     "type": "EXPERIMENT",
-    "status": "COMPLETE_SOURCE_REVIEW_NO_NEW_CONSUMER_ADMISSION_CURRENT_MECHANISMS_ADEQUATE",
-    "purpose": "v0.301 source-first review concludes that v0.300 carrier does not justify a new consumer: existing ordinary feedback/plasticity and current E6 mediation are adequate; PRED-PC0 remains training-only. Next P0 is Learning qualification source-first redesign/review without new consumer, old-seed reruns, or posthoc threshold/window rescue."
+    "status": "COMPLETE_SOURCE_REVIEW_DISTINCT_FRESH_GENERAL_LEARNING_QUALIFICATION_PREREGISTRATION_ALLOWED",
+    "purpose": "v0.302 preserves the failed v0.287 E6 gate and authorizes only a distinct future fresh general ordinary-lifetime-learning preregistration using existing neural mechanisms. Next P0 freezes study-local strict write→persistent stable-owner read→later canonical Action qualification, opportunity censoring and disjoint fresh cohort recurrence; no simulation in this unit."
   },
-  "active_experiment_id": "SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.301_delayed_evidence_consumer必要性source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.302_Learning资格source-first重设计审查.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -260,7 +261,8 @@
     "DEC-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW",
     "DEC-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION",
     "DEC-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION",
-    "DEC-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW"
+    "DEC-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW",
+    "DEC-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

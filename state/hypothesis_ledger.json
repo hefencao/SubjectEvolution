@@ -4028,6 +4028,89 @@
         }
       ],
       "note": "v0.299 admission 区分两件事：当前 E6 lifetime behavior effect 已由 existing learned-delta mediation 足够解释；general post-arbitration canonical Action event ancestry 仍缺 production carrier。C1 仅作为 default-off provenance component 准入，绝非 Learning rescue。Learning formal claim仍不变。"
+    },
+    {
+      "issue_id": "ISSUE-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION",
+      "status": "ACTIVE_DISTINCT_FRESH_GENERAL_LEARNING_QUALIFICATION_PREREGISTRATION_ALLOWED",
+      "question": "现有 ordinary feedback-plasticity 是否能在自然机会出现时形成严格 write-before-persistent-read-before-same-owner canonical Action change，并在预注册 disjoint fresh cohorts 中重复，而不把 exposure prevalence 或 designer reward混入 Learning？",
+      "competing_explanations": [
+        {
+          "id": "HYP-SUBNNGENLEARN-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "OPPORTUNITY_SEPARATED_BY_OUTCOME_INDEPENDENT_CENSOR",
+          "statement": "No-write or no-owner-reentry sources must be censored as opportunity-limited, not counted as negative Learning; Exposure remains a separate qualified gate.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
+            "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT",
+            "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT-REPLICATION",
+            "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
+            "EVID-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNGENLEARN-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "EXISTING_WRITER_READ_OWNER_SUPPORTED_STRICT_PERSISTENCE_QUALIFICATION_PENDING",
+          "statement": "Existing feedback-plasticity writes learned node/edge deltas and ordinary activation reads them; future qualification must prove stable-owner persistence from write to later Action rather than add a new owner.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
+            "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT",
+            "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT-REPLICATION",
+            "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
+            "EVID-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNGENLEARN-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "VALUE_NEUTRAL_EXISTING_GRAPH_MODULATION_REQUIRED_NO_REWARD_OWNER",
+          "statement": "General Learning qualification uses ordinary graph-owned modulation and must not add designer reward/value/correct-Action authority.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
+            "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT",
+            "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT-REPLICATION",
+            "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
+            "EVID-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNGENLEARN-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_SELECTION_REMAINS_HOLD",
+          "statement": "Learning qualification does not test heredity/fitness/selection; Selection and catalytic screening remain HOLD.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
+            "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT",
+            "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT-REPLICATION",
+            "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
+            "EVID-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-SUBNNGENLEARN-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "STRICT_WRITE_BEFORE_STABLE_OWNER_ACTION_IDENTIFIABILITY_REQUIRED",
+          "statement": "v0.269/v0.275 causal trajectory signal lacks strict first-write-before-same-owner ordinary Action manifestation; future fresh qualification must close this with stable-owner and record-order sidecars.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
+            "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT",
+            "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT-REPLICATION",
+            "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
+            "EVID-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW"
+          ],
+          "next_experiment_ids": []
+        }
+      ],
+      "note": "v0.302 opens only a distinct fresh general Learning qualification preregistration. v0.287 E6 8/16 gate remains historical FAIL. Future panel must use existing mechanisms, strict owner/time causality and cohort recurrence; Selection/catalytic remain HOLD."
     }
   ],
   "mechanism_proposals": [

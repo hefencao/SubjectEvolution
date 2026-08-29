@@ -2868,6 +2868,21 @@
       ],
       "source_doc": "docs/迭代/v0.301_delayed_evidence_consumer必要性source-first审查.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
+      "status": "SOURCE_REVIEW_COMPLETE_DISTINCT_FRESH_GENERAL_LEARNING_PREREGISTRATION_AUTHORIZED",
+      "decision": "允许下一独立单元预注册 general ordinary lifetime Learning qualification，但它不是 v0.287 E6 gate retry。旧 8/16 gate 永久保持 4/16 FAIL。新 estimand 必须使用 existing feedback-plasticity learned-delta mechanism，以 outcome-independent first write 为 anchor，严格证明 stable owner 的 write→persistence/read→later canonical Action，并将 no-write/no-reentry 作为 opportunity censor；repeatability 用事前 disjoint fresh cohort recurrence，不从历史 rate 调 threshold。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
+        "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT",
+        "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT-REPLICATION",
+        "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
+        "EVID-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW"
+      ],
+      "source_doc": "docs/迭代/v0.302_Learning资格source-first重设计审查.md",
+      "next_experiment_ids": []
     }
   ]
 }

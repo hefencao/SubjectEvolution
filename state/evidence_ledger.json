@@ -4601,6 +4601,23 @@
       "result": "C0 existing feedback plus provenance-only carrier retained. Direct ObjectiveEvent-to-mark, production promotion of PRED-PC0, E6-score-to-Action-carrier, and observer truth routes are not authorized. Event-ID join plus graph-owned modulation is hypothesis-only pending independent demand.",
       "claim_boundary": "Source/necessity review only; no new consumer, no runtime change, no Learning qualification, no value/reward/Goal/Selection/catalytic claim and no prior panel reinterpretation.",
       "simulation_runs": 0
+    },
+    {
+      "id": "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
+      "experiment_id": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
+      "class": "CONTRACT_REVIEW",
+      "status": "COMPLETE_SOURCE_REVIEW_DISTINCT_FRESH_GENERAL_LEARNING_QUALIFICATION_ALLOWED",
+      "summary": "v0.302 preserves v0.287 E6 qualification FAIL while authorizing a scientifically distinct future fresh general ordinary-lifetime-learning qualification using existing feedback-plasticity. The future contract must enforce first-write-before-same-stable-owner ordinary Action manifestation and opportunity censoring, not historical-rate threshold rescue.",
+      "artifacts": [
+        "docs/迭代/v0.302_Learning资格source-first重设计审查.md",
+        "state/hypothesis_ledger.json",
+        "state/decision_ledger.json",
+        "state/experiment_registry.json",
+        "docs/PROJECT_STATUS.md"
+      ],
+      "result": "Fresh preregistration allowed; no target/seeds/simulation in v0.302. v0.269 remains development, v0.275 replication, v0.287 historical qualification FAIL, v0.297 diagnostic only. Selection/catalytic remain HOLD.",
+      "claim_boundary": "Source/design review only; no Learning qualification result, no E6 gate reinterpretation, no new mechanism/value/selection claim.",
+      "simulation_runs": 0
     }
   ]
 }

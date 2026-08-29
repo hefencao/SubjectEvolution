@@ -456,8 +456,8 @@ def test_delayed_evidence_consumer_necessity_review_keeps_new_consumer_unadmitte
     exp_id = "SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW"
     source = "docs/迭代/v0.301_delayed_evidence_consumer必要性source-first审查.md"
     exp = experiments[exp_id]
-    assert manifest["active_experiment_id"] == exp_id == experiments_doc["active_experiment_id"]
-    assert manifest["active_iteration_source"] == source == exp["source_doc"]
+    assert exp["source_doc"] == source
+    assert exp["next_experiment_ids"] == ["SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW"]
     assert exp["status"] == "COMPLETE_SOURCE_REVIEW_NO_NEW_CONSUMER_ADMISSION_CURRENT_MECHANISMS_ADEQUATE"
     assert exp["new_mechanism"] is False
     protocol = exp["protocol"]
@@ -508,6 +508,82 @@ def test_delayed_evidence_consumer_necessity_review_keeps_new_consumer_unadmitte
         "CURRENT_PANEL_IDENTIFIABLE_CARRIER_SUPPORTED_CONSUMER_DEMAND_UNESTABLISHED"
     )
 
+
+
+def test_general_lifetime_learning_qualification_redesign_is_distinct_from_failed_e6_gate() -> None:
+    manifest = _json("state/governance_manifest.json")
+    experiments_doc = _json("state/experiment_registry.json")
+    decisions_doc = _json("state/decision_ledger.json")
+    evidence_doc = _json("state/evidence_ledger.json")
+    hypotheses_doc = _json("state/hypothesis_ledger.json")
+    experiments = {item["id"]: item for item in experiments_doc["experiments"]}
+    decisions = {item["id"]: item for item in decisions_doc["decisions"]}
+    evidence = {item["id"]: item for item in evidence_doc["evidence"]}
+
+    exp_id = "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW"
+    source = "docs/迭代/v0.302_Learning资格source-first重设计审查.md"
+    exp = experiments[exp_id]
+    assert manifest["active_experiment_id"] == exp_id == experiments_doc["active_experiment_id"]
+    assert manifest["active_iteration_source"] == source == exp["source_doc"]
+    assert exp["status"] == (
+        "COMPLETE_SOURCE_REVIEW_DISTINCT_FRESH_GENERAL_LEARNING_QUALIFICATION_PREREGISTRATION_ALLOWED"
+    )
+    assert exp["new_mechanism"] is False
+    protocol = exp["protocol"]
+    assert protocol["simulation_runs_authorized"] == 0
+    assert protocol["shared_runtime_change"] is False
+    assert protocol["historical_e6_gate_status"] == "FAIL_L1_4_OF_16_BELOW_FROZEN_8_OF_16_UNCHANGED"
+    assert protocol["new_estimand"] == "GENERAL_ORDINARY_LIFETIME_LEARNING_CAPABILITY"
+    assert protocol["distinct_from_e6_channel_prevalence"] is True
+    assert protocol["fresh_qualification_preregistration_allowed"] is True
+    assert protocol["new_mechanism_authorized"] is False
+    assert protocol["new_consumer_authorized"] is False
+    pair = protocol["future_pair_contract"]
+    assert "first intact write" in pair["Q2"]
+    assert "prewrite divergence invalid" in pair["Q3"]
+    assert "stable owner" in pair["Q4"]
+    assert "same written stable owner" in pair["Q5"]
+    assert pair["identified_label"] == "GENERAL_LIFETIME_LEARNING_IDENTIFIED"
+    repeat = protocol["future_panel_repeatability"]
+    assert repeat["rule"] == "PREDECLARED_DISJOINT_FRESH_COHORT_RECURRENCE"
+    assert repeat["each_cohort_requires_evaluable_pair"] is True
+    assert repeat["each_cohort_requires_identified_pair"] is True
+    assert repeat["identified_over_evaluable_rate"] == "DESCRIPTIVE_ONLY"
+    assert repeat["historical_rate_based_threshold_forbidden"] is True
+    assert protocol["lineage_defaults"] == {
+        "ticks_if_reused": 128,
+        "thought_event_capacity_if_reused": 64,
+        "thought_event_retention_if_reused": 48,
+        "different_horizon_requires_independent_preexecution_rationale": True,
+    }
+    assert protocol["e6_lifecycle_required"] is False
+    assert protocol["v0300_carrier_consumer_required"] is False
+    assert protocol["pred_pc0_direct_supervision_required"] is False
+    assert protocol["next_p0"] == "PREREGISTER_FRESH_GENERAL_LIFETIME_LEARNING_QUALIFICATION"
+
+    evid = "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW"
+    dec = "DEC-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW"
+    assert evidence[evid]["status"] == (
+        "COMPLETE_SOURCE_REVIEW_DISTINCT_FRESH_GENERAL_LEARNING_QUALIFICATION_ALLOWED"
+    )
+    assert evidence[evid]["simulation_runs"] == 0
+    assert decisions[dec]["status"] == (
+        "SOURCE_REVIEW_COMPLETE_DISTINCT_FRESH_GENERAL_LEARNING_PREREGISTRATION_AUTHORIZED"
+    )
+    assert dec in manifest["active_decision_ids"]
+
+    old = experiments["SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION"]
+    assert old["status"] == "QUALIFICATION_PANEL_EXECUTED_L1_NOT_MET_4_OF_16_CHANNEL_SUBSTANCE_OBSERVED"
+    assert "4/16" in old["result_summary"]
+    assert "threshold 8 not met" in old["result_summary"]
+
+    issue = next(
+        item for item in hypotheses_doc["issues"]
+        if item["issue_id"] == "ISSUE-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION"
+    )
+    assert issue["status"] == "ACTIVE_DISTINCT_FRESH_GENERAL_LEARNING_QUALIFICATION_PREREGISTRATION_ALLOWED"
+    classes = {item["class"] for item in issue["competing_explanations"]}
+    assert classes == set(CANONICAL_FAILURE_CLASSES)
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:
     ledger = _json("state/hypothesis_ledger.json")

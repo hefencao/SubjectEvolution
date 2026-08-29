@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -7349,6 +7349,89 @@
       "stop_first_enforced": true,
       "formal_evidence": false,
       "result_summary": "No new production delayed-evidence consumer is admitted. Existing ordinary feedback/plasticity is adequate for the minimum general learning loop and current E6 lifetime mediation; PRED-PC0 remains training-only. v0.300 stays provenance-only. A future event-keyed graph-modulated consumer remains hypothesis-only until independent generic event-identity ambiguity evidence exists.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW"
+      ]
+    },
+    {
+      "id": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
+      "status": "COMPLETE_SOURCE_REVIEW_DISTINCT_FRESH_GENERAL_LEARNING_QUALIFICATION_PREREGISTRATION_ALLOWED",
+      "evidence_class": "CONTRACT_REVIEW",
+      "source_doc": "docs/迭代/v0.302_Learning资格source-first重设计审查.md",
+      "purpose": "Source-first redesign of Learning qualification after generic ordinary-plasticity causal-cut replication and E6-specific gate diagnostics. Preserve v0.287 as historical FAIL while deciding whether a scientifically distinct fresh general lifetime-learning qualification can test existing neural mechanisms with strict write→persistence/read→same-owner ordinary Action causality.",
+      "stop_conditions": [
+        "No simulation, raw reassessment, shared-runtime change or old-seed rerun in this review.",
+        "The v0.287 E6 8/16 gate remains historical FAIL; do not lower its threshold, alter denominator or append rescue seeds.",
+        "Do not derive future seed count, threshold, window, lag or horizon from observed historical rates/ticks.",
+        "Do not add a delayed consumer, reward/value owner, Q/critic/planner, correct-Action route or experiment-specific neural special case.",
+        "Future qualification must use existing general feedback-plasticity/learned-delta mechanisms and strict stable-owner ordinary-Action manifestation."
+      ],
+      "support_conditions": [
+        "v0.269 and v0.275 independently reproduce ordinary feedback-plasticity causal trajectory contribution under the same write-cut semantics.",
+        "v0.287 remains a distinct E6-channel all-source prevalence qualification and its 4/16 result stays failed.",
+        "v0.294/v0.297 separate opportunity timing from causal Learning assessment.",
+        "v0.298-v0.301 support existing persistent writer/read mediation and reject automatic new-consumer admission.",
+        "Existing study-local observer surfaces can record stable owner, learned deltas, canonical Action and resolution without runtime instrumentation."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNGENLEARN-A-EXPOSURE",
+        "HYP-SUBNNGENLEARN-B-OWNER",
+        "HYP-SUBNNGENLEARN-C-VALUE",
+        "HYP-SUBNNGENLEARN-D-SELECTION",
+        "HYP-SUBNNGENLEARN-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "protocol": {
+        "mode": "learning-qualification-source-first-redesign-only",
+        "parent_experiment_id": "SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW",
+        "runtime_baseline_version": "0.262.0",
+        "simulation_runs_authorized": 0,
+        "shared_runtime_change": false,
+        "historical_e6_gate_status": "FAIL_L1_4_OF_16_BELOW_FROZEN_8_OF_16_UNCHANGED",
+        "new_estimand": "GENERAL_ORDINARY_LIFETIME_LEARNING_CAPABILITY",
+        "distinct_from_e6_channel_prevalence": true,
+        "fresh_qualification_preregistration_allowed": true,
+        "new_mechanism_authorized": false,
+        "new_consumer_authorized": false,
+        "future_pair_contract": {
+          "Q1": "same initial graph/world + lifecycle safe + cut zero writes + observer nonfeedback",
+          "Q2": "first intact write defines outcome-independent opportunity; no-write/no-owner-reentry censored",
+          "Q3": "ordinary Action/world signature identical through first-write record; any prewrite divergence invalid",
+          "Q4": "written stable owner retains learned-delta difference on strict later activation using existing read path",
+          "Q5": "same written stable owner has first ordinary canonical Action divergence strictly after write",
+          "identified_label": "GENERAL_LIFETIME_LEARNING_IDENTIFIED"
+        },
+        "future_panel_repeatability": {
+          "rule": "PREDECLARED_DISJOINT_FRESH_COHORT_RECURRENCE",
+          "each_cohort_requires_evaluable_pair": true,
+          "each_cohort_requires_identified_pair": true,
+          "identified_over_evaluable_rate": "DESCRIPTIVE_ONLY",
+          "historical_rate_based_threshold_forbidden": true
+        },
+        "lineage_defaults": {
+          "ticks_if_reused": 128,
+          "thought_event_capacity_if_reused": 64,
+          "thought_event_retention_if_reused": 48,
+          "different_horizon_requires_independent_preexecution_rationale": true
+        },
+        "study_local_observer_only": true,
+        "e6_lifecycle_required": false,
+        "v0300_carrier_consumer_required": false,
+        "pred_pc0_direct_supervision_required": false,
+        "next_p0": "PREREGISTER_FRESH_GENERAL_LIFETIME_LEARNING_QUALIFICATION"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
+        "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT",
+        "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT-REPLICATION",
+        "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
+        "EVID-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "A new fresh qualification is scientifically allowed only as a distinct general ordinary-lifetime-learning estimand, not as a v0.287 retry. It must strengthen causal timing and stable-owner ordinary Action manifestation while separating no-write/no-reentry opportunity from Learning. No historical rate may set the new gate; no new neural mechanism/consumer is authorized.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
