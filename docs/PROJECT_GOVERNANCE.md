@@ -194,7 +194,7 @@ legacy QE0/QC0/MS0/MR0/IT0 路径在 ordered carrier 达到以下条件前不得
 
 ## 8. 冻结结果与工作区边界
 
-生成的 analysis、checkpoint、result bundle、patch、operator workspace 配置默认在项目树外。进入 Git 的正式 evidence 应紧凑、checksum/lineage 绑定，并包含失败/零结果和足够重建 assessment 的元数据。
+生成的 analysis、checkpoint、result bundle、patch、operator workspace 配置默认在项目树外。进入 Git 的正式 evidence 应紧凑、checksum/lineage 绑定，并包含失败/零结果和足够重建 assessment 的元数据。`evidence_ledger` 中的项目相对 artifact 属于持久 authority，治理检查必须确认其在 checkout 中存在；绝对路径 artifact 只表示 project-external result lineage，必须位于登记的绝对 `result_root` 下并有 SHA-256 绑定，但不得要求历史外部文件在每台机器或重启后永久存活。若历史条目只留下了不可复验的旧 checksum 字符串且原始工件已不可恢复，只能显式标记 `LEGACY_RECORDED_CHECKSUM_UNVERIFIABLE` 保留其历史 lineage，不得伪造/补猜 SHA-256，也不得因此提升该 evidence 的证据等级；新条目不得使用此兼容标记。
 
 `se-workspace` 管理本地 result/patch 目录；study runner 只消费其路径，不拥有用户工作区配置。
 

@@ -39,6 +39,7 @@ IMPLEMENTED_CHECK_IDS = {
 _FORMAL_CLASSES = {"FORMAL", "FORMAL_DIAGNOSTIC"}
 _PREREG_STATUSES = {"PREREGISTERED", "FORMAL_READY", "RUNNING", "COMPLETE", "FORMAL_QUALIFIED", "FORMAL_NEGATIVE"}
 _DUPLICATE_SUFFIX = re.compile(r"\(\d+\)(?=\.[^.]+$|$)")
+_LEGACY_UNVERIFIABLE_EXTERNAL_EVIDENCE = frozenset({"EVID-PRED-OA0-DEVELOPMENT"})
 
 
 def _git(project: Path, *args: str, check: bool = True) -> subprocess.CompletedProcess[str]:
@@ -91,6 +92,71 @@ def _file_sha256(path: Path) -> str:
         for block in iter(lambda: handle.read(1024 * 1024), b""):
             digest.update(block)
     return digest.hexdigest()
+
+
+def _evidence_artifact_errors(
+    project: Path, evidence_id: str, evidence: dict[str, Any]
+) -> list[str]:
+    """Validate durable evidence references without owning external result storage.
+
+    Repository-relative artifacts are durable project authority and therefore must
+    exist in the current checkout. Absolute artifacts intentionally point into a
+    project-external result root; those files may be garbage-collected after their
+    compact evidence has been frozen, so G006 validates root lineage plus stored
+    SHA-256 identity instead of requiring the historical external file to remain
+    live on every machine forever.
+    """
+    errors: list[str] = []
+    checksum_bound = any(
+        key.endswith("_sha256")
+        and isinstance(value, str)
+        and re.fullmatch(r"[0-9a-fA-F]{64}", value)
+        for key, value in evidence.items()
+    )
+    legacy_identity_acknowledged = (
+        evidence_id in _LEGACY_UNVERIFIABLE_EXTERNAL_EVIDENCE
+        and evidence.get("external_artifact_identity_status")
+        == "LEGACY_RECORDED_CHECKSUM_UNVERIFIABLE"
+        and any(
+            key.endswith("_sha256") and isinstance(value, str) and bool(value.strip())
+            for key, value in evidence.items()
+        )
+    )
+    raw_root = evidence.get("result_root")
+    external_root = Path(str(raw_root)).expanduser() if raw_root else None
+    saw_external = False
+
+    for raw_artifact in evidence.get("artifacts", []):
+        artifact = Path(str(raw_artifact)).expanduser()
+        if not artifact.is_absolute():
+            if ".." in artifact.parts:
+                errors.append(
+                    f"G006 {evidence_id}: relative artifact escapes project: {raw_artifact}"
+                )
+            elif not (project / artifact).is_file():
+                errors.append(f"G006 {evidence_id}: missing artifact {raw_artifact}")
+            continue
+
+        saw_external = True
+        if external_root is None or not external_root.is_absolute():
+            errors.append(
+                f"G006 {evidence_id}: external artifact requires absolute result_root: {raw_artifact}"
+            )
+            continue
+        artifact_resolved = artifact.resolve(strict=False)
+        root_resolved = external_root.resolve(strict=False)
+        try:
+            artifact_resolved.relative_to(root_resolved)
+        except ValueError:
+            errors.append(
+                f"G006 {evidence_id}: external artifact is outside result_root: {raw_artifact}"
+            )
+
+    if saw_external and not (checksum_bound or legacy_identity_acknowledged):
+        errors.append(
+            f"G006 {evidence_id}: external artifact requires checksum-bound evidence metadata"
+        )
+    return errors
 
 
 def delivery_name_error(path: Path) -> str | None:
@@ -293,9 +359,7 @@ def governance_check(
             errors.append(f"G006 {ev_id}: unknown experiment {exp_id}")
         if ev.get("class") in _FORMAL_CLASSES and not ev.get("preregistration_commit"):
             errors.append(f"G006 {ev_id}: formal evidence lacks preregistration_commit")
-        for artifact in ev.get("artifacts", []):
-            if not (project / str(artifact)).is_file():
-                errors.append(f"G006 {ev_id}: missing artifact {artifact}")
+        errors.extend(_evidence_artifact_errors(project, ev_id, ev))
     for exp_id, exp in experiments.items():
         target_path = exp.get("target_path")
         target_identity = exp.get("target_identity")

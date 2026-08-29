@@ -3179,6 +3179,7 @@
       ],
       "result_root": "/tmp/pred_oa0_development_49ff7f6d",
       "report_sha256": "9e99f28067a05b2920556df7c9b37213d10cc1c92ed413eea0a876fe8c827",
+      "external_artifact_identity_status": "LEGACY_RECORDED_CHECKSUM_UNVERIFIABLE",
       "claim_boundary": "Bounded objective prediction settlement→identity-bound process-credit composition only; no autonomous assessor authority, Goal semantics, request usefulness, natural entity solving, value/reward, planner/Q, Desire or topology claim."
     },
     {

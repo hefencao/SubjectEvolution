@@ -9,6 +9,7 @@ from se.cmd import workspace as workspace_cmd
 from se.state_governance import (
     CANONICAL_FAILURE_CLASSES,
     REQUIRED_REGISTRIES,
+    _evidence_artifact_errors,
     delivery_name_error,
     governance_check,
     load_state,
@@ -187,6 +188,58 @@ def test_governance_check_passes_on_repository_authority() -> None:
     report = governance_check(ROOT)
     assert report["status"] == "ok", report["errors"]
     assert set(report["checks"]) == {f"G{index:03d}" for index in range(1, 16)}
+
+
+def test_external_evidence_artifact_is_checksum_bound_reference_not_live_dependency(
+    tmp_path: Path,
+) -> None:
+    project = tmp_path / "project"
+    project.mkdir()
+    external_root = tmp_path / "external-results"
+    missing_report = external_root / "historical" / "report.json"
+    evidence = {
+        "artifacts": [str(missing_report)],
+        "result_root": str(external_root),
+        "report_sha256": "a" * 64,
+    }
+    assert _evidence_artifact_errors(project, "EVID-EXTERNAL", evidence) == []
+
+    no_checksum = dict(evidence)
+    no_checksum.pop("report_sha256")
+    assert any(
+        "checksum-bound evidence metadata" in error
+        for error in _evidence_artifact_errors(project, "EVID-EXTERNAL", no_checksum)
+    )
+
+    legacy_record = dict(evidence)
+    legacy_record["report_sha256"] = "b" * 61
+    legacy_record["external_artifact_identity_status"] = (
+        "LEGACY_RECORDED_CHECKSUM_UNVERIFIABLE"
+    )
+    assert _evidence_artifact_errors(project, "EVID-PRED-OA0-DEVELOPMENT", legacy_record) == []
+    assert any(
+        "checksum-bound evidence metadata" in error
+        for error in _evidence_artifact_errors(project, "EVID-NEW", legacy_record)
+    )
+
+    outside_root = dict(evidence, artifacts=[str(tmp_path / "other" / "report.json")])
+    assert any(
+        "outside result_root" in error
+        for error in _evidence_artifact_errors(project, "EVID-EXTERNAL", outside_root)
+    )
+
+
+def test_repository_relative_evidence_artifact_still_must_exist(tmp_path: Path) -> None:
+    project = tmp_path / "project"
+    project.mkdir()
+    evidence = {"artifacts": ["docs/results/frozen.md"]}
+    errors = _evidence_artifact_errors(project, "EVID-LOCAL", evidence)
+    assert errors == ["G006 EVID-LOCAL: missing artifact docs/results/frozen.md"]
+
+    target = project / "docs/results/frozen.md"
+    target.parent.mkdir(parents=True)
+    target.write_text("frozen evidence\n", encoding="utf-8")
+    assert _evidence_artifact_errors(project, "EVID-LOCAL", evidence) == []
 
 
 def test_replay_summary_is_concise_and_json_remains_available(
