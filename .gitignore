@@ -28,3 +28,6 @@ state/*
 
 # Formal experiment runtime scratch is reproducible and not frozen evidence.
 studies/**/final/*_runtime/
+
+# Local code intelligence index
+.codegraph/
