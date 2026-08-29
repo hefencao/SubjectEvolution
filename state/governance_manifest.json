@@ -52,7 +52,8 @@
     "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md",
     "docs/迭代/v0.301_delayed_evidence_consumer必要性source-first审查.md",
     "docs/迭代/v0.302_Learning资格source-first重设计审查.md",
-    "docs/迭代/v0.307_shared_world_Selection资格结果.md"
+    "docs/迭代/v0.307_shared_world_Selection资格结果.md",
+    "docs/迭代/v0.308_Selection_estimand随机化context可识别性source-first审查.md"
   ],
   "required_machine_state": [
     "state/capability_registry.json",
@@ -63,14 +64,14 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION",
+    "id": "SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW",
     "type": "EXPERIMENT",
-    "status": "COMPLETE_NOT_QUALIFIED_S4_STRUCTURE_RECODING_FAILURE_SOURCE_REVIEW_REQUIRED",
-    "purpose": "v0.307 records the exact frozen shared-world Selection panel: 48/48 raw and 8/8 integrity valid, but 9/9 S3-evaluable founder pairs fail S4 structure-following under pair-swap; Selection/catalytic remain HOLD. Next P0 is simulation=0 Selection estimand/identifiability source-first review; no 970xx rerun/rescue."
+    "status": "COMPLETE_SOURCE_REVIEW_RANDOMIZED_REPLICATED_STRUCTURE_ACF_ESTIMAND_ADMITTED_FRESH_PREREGISTRATION_REQUIRED",
+    "purpose": "v0.308 source-first review keeps the v0.307 placement-invariant S4 negative frozen and admits a fresh randomized replicated structure average-causal-fitness design family with independent structure/world contexts, reciprocal assignment averaging, ITT-style all-block inclusion and required Learning/heredity cuts. simulation=0; Selection/catalytic HOLD."
   },
-  "active_experiment_id": "SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.307_shared_world_Selection资格结果.md",
+  "active_iteration_source": "docs/迭代/v0.308_Selection_estimand随机化context可识别性source-first审查.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -268,7 +269,8 @@
     "DEC-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
     "DEC-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
     "DEC-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
-    "DEC-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL"
+    "DEC-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL",
+    "DEC-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

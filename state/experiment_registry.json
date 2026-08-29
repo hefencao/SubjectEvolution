@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -7930,6 +7930,126 @@
         97007,
         97008
       ],
+      "next_experiment_ids": [
+        "SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW"
+      ]
+    },
+    {
+      "id": "SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW",
+      "status": "COMPLETE_SOURCE_REVIEW_RANDOMIZED_REPLICATED_STRUCTURE_ACF_ESTIMAND_ADMITTED_FRESH_PREREGISTRATION_REQUIRED",
+      "evidence_class": "CONTRACT_REVIEW",
+      "source_doc": "docs/迭代/v0.308_Selection_estimand随机化context可识别性source-first审查.md",
+      "purpose": "Source-first review after the v0.307 S4 negative to separate a narrow placement-invariant pairwise-rank estimand from context-dependent structure×environment Selection and to admit an outcome-independent randomized replicated structure average-causal-fitness design family without simulation or runtime change.",
+      "stop_conditions": [
+        "No simulation, 970xx rerun/reassessment, historical raw re-scoring or relaxed-S4 reanalysis in this review.",
+        "Do not derive future effect floors, horizon, world-block count, structure-panel count, prevalence gate or qualification threshold from v0.307 contrast magnitudes or 9/96 opportunity rate.",
+        "Do not modify shared runtime or add a selector, fitness owner, reward/value coordinate, fixed parent/survivor fraction or acquired learned-state heredity.",
+        "Do not use realized post-treatment context or realized learning/reproduction opportunity to select the primary causal-analysis sample.",
+        "Do not treat lineage-frequency, covariance/variance, observer-side selection differential or controlled rare-invasion ordering as general natural Selection qualification.",
+        "Keep Learning cut, structural-inheritance cut, stable parentage and newborn acquired-delta reset in any future qualification."
+      ],
+      "support_conditions": [
+        "v0.307 completed 48/48 arms with 8/8 S1/S2 mechanical integrity valid, so the frozen negative is not a runtime owner or recoding-integrity failure.",
+        "v0.307 validly rejects the narrow placement-invariant pairwise same-sign property but does not identify or exclude an average effect over randomized ecological contexts.",
+        "randomize_graph_structure has an independent seed argument; coupling it to cfg.run.seed in v0.306 was study-local, so exact hereditary structures can be replayed across independent world seeds without runtime changes.",
+        "SubjectVMStorage.structural_array_names is the exact hereditary neural surface and excludes owner IDs, dynamic state, eligibility and acquired learned deltas.",
+        "SG21/SG34 and T19-T21 provide precedent for observer-only shared-world random assignment/multi-placement accounting while explicitly separating controlled demographic responses from general natural Selection claims."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "protocol": {
+        "mode": "selection-estimand-identifiability-source-first-review-only",
+        "parent_experiment_id": "SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION",
+        "runtime_baseline_version": "0.262.0",
+        "simulation_runs_authorized": 0,
+        "historical_raw_reassessment_authorized": false,
+        "shared_runtime_change": false,
+        "v0307_frozen_boundary": {
+          "target_identity": "73325a4dce862e07f0aceb153d23efd5e807628511c51d2d0cf0175f23d87441",
+          "s3_evaluable_pair_count": 9,
+          "s4_structure_following_pair_count": 0,
+          "interpretation": "PLACEMENT_INVARIANT_PAIRWISE_DIRECTION_NOT_IDENTIFIED_ONLY",
+          "raw_reuse_for_new_estimand_forbidden": true
+        },
+        "source_findings": {
+          "structure_seed_world_seed_decouplable_study_local": true,
+          "structure_replay_surface": "SubjectVMStorage.structural_array_names only",
+          "structure_replay_excludes_owner_dynamic_eligibility_acquired_state": true,
+          "new_runtime_owner_required": false,
+          "world_context_block_is_independent_unit": true,
+          "within_world_founder_pairs_are_clustered_repeated_outcomes": true
+        },
+        "candidate_estimands": {
+          "C1_PLACEMENT_INVARIANT_PAIRWISE_SAME_SIGN": "OPTIONAL_STRONG_SUBCLAIM_NOT_GENERAL_GATE",
+          "C2_REALIZED_CONTEXT_STRATIFICATION": "NOT_ADMITTED_POST_TREATMENT_SELECTION",
+          "C3_UNDIRECTED_STRUCTURE_FITNESS_COVARIANCE_VARIANCE": "DESCRIPTIVE_ONLY_NO_GENERIC_CAUSAL_DIRECTION",
+          "C4_RANDOMIZED_REPLICATED_RECIPROCAL_ASSIGNMENT_AVERAGE_CAUSAL_FITNESS": "ADMITTED_NEXT_DESIGN_FAMILY",
+          "C5_PREDECLARED_STRUCTURAL_TRAIT_COVARIANCE": "HOLD_REQUIRES_INDEPENDENT_TRAIT_OWNER",
+          "C6_RARE_INVASION_CLONED_NATURAL_STRUCTURE": "HOLD_CONTROLLED_DIAGNOSTIC_ONLY",
+          "C7_DE_NOVO_MUTATION_ENRICHMENT": "NOT_ADMITTED_CURRENT_LEVEL_SKIP"
+        },
+        "admitted_estimand": "RANDOMIZED_REPLICATED_STRUCTURE_AVERAGE_CAUSAL_FITNESS_EFFECT",
+        "estimand_contract": {
+          "structure_seed_independent_from_world_seed": true,
+          "same_exact_structure_pair_replayed_across_independent_world_context_blocks": true,
+          "reciprocal_assignments_per_block": true,
+          "pair_orientation_outcome_independent": "frozen structure identity/hash/order",
+          "primary_endpoint": "generation>=1 descendant-parent accepted reproduction by stable founder lineage",
+          "arm_contrast": "D=(W(S1)-W(S2))/(W(S1)+W(S2)); D=0 when denominator=0",
+          "block_average_causal_contrast": "C=(D_assignment_A+D_assignment_B)/2",
+          "placement_interaction_sidecar": "I=(D_assignment_A-D_assignment_B)/2",
+          "individual_reciprocal_same_sign_required": false,
+          "all_predeclared_world_blocks_enter_primary_estimand": true,
+          "realized_s3_learning_opportunity_primary_sample_censor": false,
+          "realized_demographic_or_learning_support_reported_as_sidecar": true
+        },
+        "future_replication_contract": {
+          "multiple_independent_structure_seed_panels_required": true,
+          "multiple_independent_world_seed_blocks_per_exact_structure_panel_required": true,
+          "predeclared_reciprocal_assignment_permutation_required": true,
+          "disjoint_world_context_replication_cohorts_required": true,
+          "pair_specific_average_direction_recurrence_required": true,
+          "within_world_pair_pseudoreplication_forbidden": true,
+          "exact_numeric_budget_and_gate_deferred_to_fresh_preregistration": true,
+          "v0307_rate_or_effect_fitting_forbidden": true
+        },
+        "causal_controls": {
+          "feedback_plasticity_write_cut_required": true,
+          "structural_inheritance_cut_required": true,
+          "same_full_world_block_list_for_intact_and_cuts": true,
+          "stable_parentage_required": true,
+          "newborn_acquired_learned_delta_reset_required": true,
+          "acquired_learned_state_heredity_forbidden": true,
+          "learning_before_descendant_consequence_required_for_mediation_claim": true,
+          "learning_temporal_support_is_not_primary_sample_censor": true
+        },
+        "execution_boundary": {
+          "process_isolation_required": true,
+          "max_workers_allowed": [
+            0,
+            16
+          ],
+          "max_workers_zero_semantics": "auto bounded by 16 and job count",
+          "worker_count_scientific_identity": false
+        },
+        "selection_gate_status": "HOLD_NEW_ESTIMAND_PREREGISTRATION_NOT_YET_FROZEN_OR_RUN",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "PREREGISTER_FRESH_RANDOMIZED_REPLICATED_STRUCTURE_AVERAGE_CAUSAL_FITNESS_QUALIFICATION"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "v0.307 remains a valid negative for placement-invariant pairwise direction only. Source review admits a fresh design family that independently freezes structure/world/assignment seeds, replays exact hereditary structures across independent world-context blocks, averages reciprocal assignments into a pair-specific causal fitness contrast, treats placement interaction as sidecar, includes all predeclared blocks in the primary ITT-style estimand, and retains Learning/inheritance cuts without post-treatment opportunity censoring. Selection/catalytic remain HOLD.",
+      "development_seeds": [],
+      "fresh_seeds": [],
       "next_experiment_ids": []
     }
   ]

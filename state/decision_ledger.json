@@ -2943,6 +2943,17 @@
       ],
       "source_doc": "docs/迭代/v0.307_shared_world_Selection资格结果.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW",
+      "status": "SOURCE_REVIEW_COMPLETE_RANDOMIZED_REPLICATED_STRUCTURE_ACF_PREREGISTRATION_AUTHORIZED",
+      "decision": "v0.307 的 0/9 S4 继续只作为 placement-invariant pairwise direction negative，不重评 970xx。下一 fresh Selection design family 改为 randomized replicated structure average-causal-fitness：structure_seed 与 world_seed 独立，exact natural structures 跨独立 world-context blocks 重放；每 block reciprocal assignment 的 structure-oriented contrasts 取平均 C，placement interaction I 单独报告，不要求两个 placement 个别同号。所有预注册 blocks 进入 primary estimand，realized learning/reproduction opportunity 不再作为 post-treatment sample censor；Learning cut、inheritance cut、stable parentage 与 newborn learned-delta reset 保留。只授权独立 preregistration，Selection/catalytic 继续 HOLD。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW",
+        "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL"
+      ],
+      "source_doc": "docs/迭代/v0.308_Selection_estimand随机化context可识别性source-first审查.md",
+      "next_experiment_ids": []
     }
   ]
 }

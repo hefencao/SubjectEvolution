@@ -4124,76 +4124,81 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_S4_STRUCTURE_RECODING_FAILURE_ESTIMAND_REVIEW_REQUIRED",
+      "status": "ACTIVE_RANDOMIZED_REPLICATED_STRUCTURE_ACF_ESTIMAND_FROZEN_FRESH_PREREGISTRATION_ALLOWED",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "S3_OPPORTUNITY_SPARSE_6_OF_8_SEEDS_9_OF_96_PAIRS_EVALUABLE",
-          "statement": "Strict learning-before-descendant-reproduction opportunity exists in both cohorts but is sparse: 6/8 seeds and 9/96 founder pairs are evaluable; 97003/97007 are opportunity-inconclusive. Sparse opportunity cannot explain away the 9/9 S4 failures and cannot be rescued by extending this target.",
+          "status": "V0307_S3_SPARSE_FUTURE_PRIMARY_ACF_NO_POSTTREATMENT_CENSOR",
+          "statement": "v0.307 strict learning-before-descendant opportunity was sparse, but future primary structure ACF must include every predeclared world block rather than conditioning on realized learning/reproduction opportunity. Demographic and temporal support remain explicit sidecars and mediation requirements, not sample rescue.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
             "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION-REPLICATION",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL"
+            "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL",
+            "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_SELECTION_OWNER_INTEGRITY_VALID_8_OF_8_NO_NEW_SELECTOR",
-          "statement": "Existing ordinary reproduction/death/heredity owner executed with 8/8 S1/S2 integrity valid, exact recoding and no observer feedback/designer fitness. No evidence from this negative authorizes a new selector, fitness owner or acquired-state heredity.",
+          "status": "EXISTING_OWNER_STRUCTURE_WORLD_SEED_DECOUPLING_STUDY_LOCAL_NO_NEW_SELECTOR",
+          "statement": "Existing ordinary reproduction/death/heredity/learning owners remain adequate. Structure seed, world seed and assignment seed can be decoupled study-locally and exact structural arrays replayed across worlds; no new selector or runtime fitness owner is admitted.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL"
+            "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL",
+            "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "OBJECTIVE_LIFECYCLE_CONSEQUENCE_NO_DESIGNER_FITNESS_INTEGRITY_CONFIRMED",
-          "statement": "All 48 arms keep designer_fitness_or_reward=false; objective lifecycle consequence remains the only pressure. The S4 failure does not authorize adding a reward/value coordinate.",
+          "status": "OBJECTIVE_LIFECYCLE_ONLY_NO_DESIGNER_FITNESS",
+          "statement": "Randomized reciprocal assignment uses only categorical structure identity and ordinary descendant reproduction; no structure is labeled good/bad and no designer reward, fitness coordinate or value sign enters subject/world.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL"
+            "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL",
+            "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "S4_STRUCTURE_FOLLOWING_NOT_IDENTIFIED_0_OF_9_EVALUABLE_PAIRS",
-          "statement": "The frozen primary Selection estimand is negative: among 9 S3-evaluable pairs, 0 retain the same nonzero structure-oriented descendant reproductive direction after pair-swap. Current random learning-capable structures therefore lack an identified placement-invariant relative fitness effect under this target.",
+          "status": "PLACEMENT_INVARIANT_MAIN_EFFECT_NOT_IDENTIFIED_RANDOMIZED_CONTEXT_AVERAGE_EFFECT_OPEN",
+          "statement": "v0.307 validly rejects placement-invariant pairwise same-sign fitness under its target. It does not answer whether exact structures have a reproducible average causal descendant-reproduction effect over independently randomized world contexts; this remains the next fresh Selection estimand.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
             "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION-REPLICATION",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL"
+            "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL",
+            "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "PAIR_SWAP_INTEGRITY_VALID_PLACEMENT_INVARIANT_ESTIMAND_SOURCE_REVIEW_REQUIRED",
-          "statement": "Exact pair-swap/identity integrity is valid, so the task can reject the frozen placement-invariant estimand. However ecological Selection may be context/placement dependent; source-first review must decide whether S4 is too strong and compare independently motivated context-dependent or covariance-based estimands before any fresh target.",
+          "status": "RANDOMIZED_REPLICATED_CONTEXT_ACF_ESTIMAND_SOURCE_REVIEW_COMPLETE",
+          "statement": "Independent structure/world seeds, exact structure replay, reciprocal assignments, block-level averaging, explicit interaction sidecar, world-block independence and ITT-style inclusion provide an outcome-independent identifiable design family. Exact budgets/gates must be frozen in a separate fresh preregistration.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL"
+            "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL",
+            "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW"
           ],
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.307 executes target 73325a... exactly: 48/48 raw, 8/8 S1/S2 integrity, 6/8 evaluable seeds, 9/96 S3-evaluable pairs, and 0/9 S4 structure-following. Selection remains HOLD. Current raw/seeds must not be rerun or reassessed under a relaxed estimand; next unit is simulation=0 Selection estimand/identifiability source-first review."
+      "note": "v0.308 source-first review runs zero simulation and does not reassess 970xx. It preserves v0.307 as a placement-invariant S4 negative while admitting randomized replicated structure average-causal-fitness as the next fresh design family. Selection/catalytic remain HOLD until separate preregistration and execution."
     }
   ],
   "mechanism_proposals": [

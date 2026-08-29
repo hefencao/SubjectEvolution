@@ -4740,6 +4740,27 @@
       "result": "NOT_QUALIFIED_OR_INCONCLUSIVE; integrity=8/8 seeds; evaluable=6/8 seeds; S3-evaluable=9/96 pairs; S4 structure-following=0/9; identified=0; cohort_A=3 evaluable/0 identified; cohort_B=3/0; recurrence=false; no historical threshold.",
       "claim_boundary": "Frozen placement-invariant pair-swap Selection qualification did not pass. This does not establish general absence of ordinary or context-dependent Selection and does not authorize interpreting isolated S5/S6 sidecars after S4 failure. No de-novo enrichment, value evolution or catalytic qualification.",
       "simulation_runs": 48
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW",
+      "experiment_id": "SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW",
+      "class": "CONTRACT_REVIEW",
+      "status": "COMPLETE_SOURCE_REVIEW_RANDOMIZED_REPLICATED_STRUCTURE_ACF_ESTIMAND_ADMITTED",
+      "summary": "Source review separates the v0.307 placement-invariant S4 negative from a more general context-distributed causal Selection estimand. Existing study-local graph randomization and structural-array replay can decouple structure/world/assignment seeds; reciprocal assignments can be averaged within independent world blocks while preserving placement interaction and observer nonfeedback. Realized S3 opportunity is removed as a primary post-treatment sample censor; Learning/heredity cuts remain required controls.",
+      "artifacts": [
+        "docs/迭代/v0.308_Selection_estimand随机化context可识别性source-first审查.md",
+        "state/hypothesis_ledger.json",
+        "state/decision_ledger.json",
+        "state/experiment_registry.json",
+        "docs/PROJECT_STATUS.md"
+      ],
+      "result": "simulation=0; no 970xx reassessment; no shared-runtime change; randomized replicated structure average-causal-fitness design family admitted for separate fresh preregistration; Selection/catalytic remain HOLD.",
+      "claim_boundary": "Source/design review only. Does not qualify Selection, does not reinterpret v0.307 raw, does not prove context-dependent Selection exists, and does not authorize de-novo enrichment, designer fitness/value/reward, new selector or acquired-state heredity.",
+      "simulation_runs": 0,
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW"
+      ]
     }
   ]
 }

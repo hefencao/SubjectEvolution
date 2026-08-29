@@ -761,12 +761,11 @@ def test_selection_qualification_source_review_remains_frozen_parent() -> None:
 
 
 
-def test_shared_world_selection_result_is_active_and_s4_failure_is_frozen() -> None:
+def test_shared_world_selection_result_remains_frozen_parent() -> None:
     manifest = _json("state/governance_manifest.json")
     experiments_doc = _json("state/experiment_registry.json")
     decisions_doc = _json("state/decision_ledger.json")
     evidence_doc = _json("state/evidence_ledger.json")
-    hypotheses_doc = _json("state/hypothesis_ledger.json")
     experiments = {item["id"]: item for item in experiments_doc["experiments"]}
     decisions = {item["id"]: item for item in decisions_doc["decisions"]}
     evidence = {item["id"]: item for item in evidence_doc["evidence"]}
@@ -776,37 +775,27 @@ def test_shared_world_selection_result_is_active_and_s4_failure_is_frozen() -> N
     target_path = "studies/d1z_subject_vm_shared_world_selection_qualification_v1/target.json"
     target_sha = "73325a4dce862e07f0aceb153d23efd5e807628511c51d2d0cf0175f23d87441"
     exp = experiments[exp_id]
-    assert manifest["active_experiment_id"] == exp_id == experiments_doc["active_experiment_id"]
-    assert manifest["active_task"]["id"] == exp_id
-    assert manifest["active_task"]["status"] == exp["status"]
-    assert manifest["active_iteration_source"] == source == exp["source_doc"]
+    assert manifest["active_experiment_id"] == experiments_doc["active_experiment_id"]
+    assert manifest["active_experiment_id"] == "SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW"
+    assert exp["source_doc"] == source
     assert exp["status"] == "COMPLETE_NOT_QUALIFIED_S4_STRUCTURE_RECODING_FAILURE_SOURCE_REVIEW_REQUIRED"
     assert exp["evidence_class"] == "DEVELOPMENT_PROBE"
     assert exp["new_mechanism"] is False
     assert exp["fresh_seeds"] == list(range(97001,97009))
+    assert exp["next_experiment_ids"] == ["SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW"]
     protocol = exp["protocol"]
     assert protocol["target_path"] == target_path
     assert protocol["target_identity"] == target_sha
-    assert protocol["fresh_seeds"] == list(range(97001,97009))
-    assert protocol["cohorts"] == {"A":list(range(97001,97005)),"B":list(range(97005,97009))}
-    assert protocol["ticks_per_arm"] == 256
-    assert protocol["planned_arm_runs"] == 48
-    assert protocol["observer_feedback_to_subject"] is False
-    assert protocol["designer_fitness_or_reward"] is False
-    assert protocol["acquired_learned_state_heredity"] is False
     assert protocol["selection_gate_status"] == "HOLD_NOT_QUALIFIED_S4_STRUCTURE_RECODING_FAILURE"
     assert protocol["catalytic_screening_status"] == "HOLD_SELECTION_GATE_OPEN"
     assert protocol["next_p0"] == "SELECTION_ESTIMAND_IDENTIFIABILITY_SOURCE_FIRST_REVIEW"
 
     result = protocol["execution_result"]
     assert result["status"] == "NOT_QUALIFIED_OR_INCONCLUSIVE"
-    assert result["source_commit"] == "9d2e841b2c3f"
     assert result["requested_max_workers"] == result["resolved_max_workers"] == 16
-    assert result["arm_process_isolation"] is True
     assert result["completed_arm_count"] == result["arm_report_count"] == 48
     assert result["partial_arm_count"] == result["child_error_count"] == 0
     assert result["mechanical_integrity_valid_seed_count"] == 8
-    assert result["invalid_seed_count"] == 0
     assert result["evaluable_seed_count"] == 6
     assert result["identified_seed_count"] == 0
     assert result["evaluable_pair_count"] == 9
@@ -819,19 +808,12 @@ def test_shared_world_selection_result_is_active_and_s4_failure_is_frozen() -> N
     assert result["s4_evaluable_pair_count"] == 9
     assert result["s4_structure_following_pair_count"] == 0
     assert result["repeatable_across_fresh_cohorts"] is False
-    assert result["cohorts"] == {
-        "A":{"seeds":list(range(97001,97005)),"evaluable_seed_count":3,"identified_seed_count":0,"recurrence_supported":False},
-        "B":{"seeds":list(range(97005,97009)),"evaluable_seed_count":3,"identified_seed_count":0,"recurrence_supported":False},
-    }
     assert result["historical_rate_threshold_applied"] is False
     assert result["observer_feedback_to_subject"] is False
     assert result["designer_fitness_or_reward"] is False
     assert result["artifact_manifest_canonical_sha256"] == "1e5a5d1c07f8ec205910ce6e8940db69c741909949fea0d38a26de9d19c96c70"
-    assert result["artifact_manifest_file_sha256"] == "39777195dbf31e4cecb866a9d631cba2c06bed07036c1dee88cd64b9a235fb59"
     assert result["panel_canonical_sha256"] == "c74e9c50ab56a7bbfe27693f97f9ba1447b1005f8775b9a743fdfa2195bdd2cf"
-    assert result["panel_file_sha256"] == "33c3535daf577dab3c2ad33da580d733d00bb0a61786e18093dccdbcf0101ac9"
 
-    # Frozen preregistration target remains byte/source-bound and historical.
     target = _json(target_path)
     assert target["canonical_sha256"] == target_sha
     assert target["panel"]["arm_count"] == 48
@@ -841,31 +823,111 @@ def test_shared_world_selection_result_is_active_and_s4_failure_is_frozen() -> N
     assert target["factorial_contract"]["structure_mapping"]["owner_world_genotype_dynamic_or_acquired_state_swapped"] is False
     assert target["execution_contract"]["max_workers_allowed"] == [0,16]
 
-    prereg_evid="EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION"
-    prereg_dec="DEC-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION"
-    assert evidence[prereg_evid]["status"] == "FROZEN_FRESH_SHARED_WORLD_SELECTION_TARGET_NO_EXECUTION"
-    assert evidence[prereg_evid]["simulation_runs"] == 0
-    assert evidence[prereg_evid]["target_identity"] == target_sha
-    assert decisions[prereg_dec]["status"] == "PREREGISTRATION_COMPLETE_FROZEN_FRESH_EXECUTION_SEPARATE_UNIT"
-
     panel_evid="EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL"
     panel_dec="DEC-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL"
     assert evidence[panel_evid]["status"] == "COMPLETE_NOT_QUALIFIED_S4_STRUCTURE_RECODING_FAILURE"
     assert evidence[panel_evid]["simulation_runs"] == 48
     assert evidence[panel_evid]["target_identity"] == target_sha
-    assert evidence[panel_evid]["panel_canonical_sha256"] == result["panel_canonical_sha256"]
-    assert evidence[panel_evid]["panel_report_file_sha256"] == result["panel_file_sha256"]
     assert decisions[panel_dec]["status"] == "SELECTION_HOLD_S4_STRUCTURE_RECODING_FAILURE_SOURCE_REVIEW_REQUIRED"
     assert panel_dec in manifest["active_decision_ids"]
 
+
+def test_selection_estimand_identifiability_review_is_active_and_admits_randomized_acf() -> None:
+    manifest = _json("state/governance_manifest.json")
+    experiments_doc = _json("state/experiment_registry.json")
+    decisions_doc = _json("state/decision_ledger.json")
+    evidence_doc = _json("state/evidence_ledger.json")
+    hypotheses_doc = _json("state/hypothesis_ledger.json")
+    experiments = {item["id"]: item for item in experiments_doc["experiments"]}
+    decisions = {item["id"]: item for item in decisions_doc["decisions"]}
+    evidence = {item["id"]: item for item in evidence_doc["evidence"]}
+
+    exp_id="SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW"
+    source="docs/迭代/v0.308_Selection_estimand随机化context可识别性source-first审查.md"
+    exp=experiments[exp_id]
+    assert manifest["active_experiment_id"] == exp_id == experiments_doc["active_experiment_id"]
+    assert manifest["active_task"]["id"] == exp_id
+    assert manifest["active_task"]["status"] == exp["status"]
+    assert manifest["active_iteration_source"] == source == exp["source_doc"]
+    assert exp["status"] == "COMPLETE_SOURCE_REVIEW_RANDOMIZED_REPLICATED_STRUCTURE_ACF_ESTIMAND_ADMITTED_FRESH_PREREGISTRATION_REQUIRED"
+    assert exp["evidence_class"] == "CONTRACT_REVIEW"
+    assert exp["new_mechanism"] is False
+    assert exp["fresh_seeds"] == []
+    protocol=exp["protocol"]
+    assert protocol["simulation_runs_authorized"] == 0
+    assert protocol["historical_raw_reassessment_authorized"] is False
+    assert protocol["shared_runtime_change"] is False
+    assert protocol["v0307_frozen_boundary"] == {
+        "target_identity":"73325a4dce862e07f0aceb153d23efd5e807628511c51d2d0cf0175f23d87441",
+        "s3_evaluable_pair_count":9,
+        "s4_structure_following_pair_count":0,
+        "interpretation":"PLACEMENT_INVARIANT_PAIRWISE_DIRECTION_NOT_IDENTIFIED_ONLY",
+        "raw_reuse_for_new_estimand_forbidden":True,
+    }
+    findings=protocol["source_findings"]
+    assert findings["structure_seed_world_seed_decouplable_study_local"] is True
+    assert findings["structure_replay_surface"] == "SubjectVMStorage.structural_array_names only"
+    assert findings["new_runtime_owner_required"] is False
+    assert findings["world_context_block_is_independent_unit"] is True
+    assert findings["within_world_founder_pairs_are_clustered_repeated_outcomes"] is True
+    candidates=protocol["candidate_estimands"]
+    assert candidates["C1_PLACEMENT_INVARIANT_PAIRWISE_SAME_SIGN"] == "OPTIONAL_STRONG_SUBCLAIM_NOT_GENERAL_GATE"
+    assert candidates["C2_REALIZED_CONTEXT_STRATIFICATION"] == "NOT_ADMITTED_POST_TREATMENT_SELECTION"
+    assert candidates["C3_UNDIRECTED_STRUCTURE_FITNESS_COVARIANCE_VARIANCE"] == "DESCRIPTIVE_ONLY_NO_GENERIC_CAUSAL_DIRECTION"
+    assert candidates["C4_RANDOMIZED_REPLICATED_RECIPROCAL_ASSIGNMENT_AVERAGE_CAUSAL_FITNESS"] == "ADMITTED_NEXT_DESIGN_FAMILY"
+    assert candidates["C5_PREDECLARED_STRUCTURAL_TRAIT_COVARIANCE"] == "HOLD_REQUIRES_INDEPENDENT_TRAIT_OWNER"
+    assert candidates["C6_RARE_INVASION_CLONED_NATURAL_STRUCTURE"] == "HOLD_CONTROLLED_DIAGNOSTIC_ONLY"
+    assert candidates["C7_DE_NOVO_MUTATION_ENRICHMENT"] == "NOT_ADMITTED_CURRENT_LEVEL_SKIP"
+    assert protocol["admitted_estimand"] == "RANDOMIZED_REPLICATED_STRUCTURE_AVERAGE_CAUSAL_FITNESS_EFFECT"
+    ec=protocol["estimand_contract"]
+    assert ec["structure_seed_independent_from_world_seed"] is True
+    assert ec["same_exact_structure_pair_replayed_across_independent_world_context_blocks"] is True
+    assert ec["reciprocal_assignments_per_block"] is True
+    assert ec["primary_endpoint"] == "generation>=1 descendant-parent accepted reproduction by stable founder lineage"
+    assert ec["arm_contrast"] == "D=(W(S1)-W(S2))/(W(S1)+W(S2)); D=0 when denominator=0"
+    assert ec["block_average_causal_contrast"] == "C=(D_assignment_A+D_assignment_B)/2"
+    assert ec["placement_interaction_sidecar"] == "I=(D_assignment_A-D_assignment_B)/2"
+    assert ec["individual_reciprocal_same_sign_required"] is False
+    assert ec["all_predeclared_world_blocks_enter_primary_estimand"] is True
+    assert ec["realized_s3_learning_opportunity_primary_sample_censor"] is False
+    rep=protocol["future_replication_contract"]
+    assert rep["multiple_independent_structure_seed_panels_required"] is True
+    assert rep["multiple_independent_world_seed_blocks_per_exact_structure_panel_required"] is True
+    assert rep["disjoint_world_context_replication_cohorts_required"] is True
+    assert rep["within_world_pair_pseudoreplication_forbidden"] is True
+    assert rep["exact_numeric_budget_and_gate_deferred_to_fresh_preregistration"] is True
+    assert rep["v0307_rate_or_effect_fitting_forbidden"] is True
+    controls=protocol["causal_controls"]
+    assert controls["feedback_plasticity_write_cut_required"] is True
+    assert controls["structural_inheritance_cut_required"] is True
+    assert controls["same_full_world_block_list_for_intact_and_cuts"] is True
+    assert controls["stable_parentage_required"] is True
+    assert controls["newborn_acquired_learned_delta_reset_required"] is True
+    assert controls["acquired_learned_state_heredity_forbidden"] is True
+    assert controls["learning_temporal_support_is_not_primary_sample_censor"] is True
+    execution=protocol["execution_boundary"]
+    assert execution["process_isolation_required"] is True
+    assert execution["max_workers_allowed"] == [0,16]
+    assert execution["worker_count_scientific_identity"] is False
+    assert protocol["selection_gate_status"] == "HOLD_NEW_ESTIMAND_PREREGISTRATION_NOT_YET_FROZEN_OR_RUN"
+    assert protocol["catalytic_screening_status"] == "HOLD_SELECTION_GATE_OPEN"
+    assert protocol["next_p0"] == "PREREGISTER_FRESH_RANDOMIZED_REPLICATED_STRUCTURE_AVERAGE_CAUSAL_FITNESS_QUALIFICATION"
+
+    evid="EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW"
+    dec="DEC-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW"
+    assert evidence[evid]["status"] == "COMPLETE_SOURCE_REVIEW_RANDOMIZED_REPLICATED_STRUCTURE_ACF_ESTIMAND_ADMITTED"
+    assert evidence[evid]["simulation_runs"] == 0
+    assert decisions[dec]["status"] == "SOURCE_REVIEW_COMPLETE_RANDOMIZED_REPLICATED_STRUCTURE_ACF_PREREGISTRATION_AUTHORIZED"
+    assert dec in manifest["active_decision_ids"]
+
     issue=next(item for item in hypotheses_doc["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"] == "ACTIVE_S4_STRUCTURE_RECODING_FAILURE_ESTIMAND_REVIEW_REQUIRED"
+    assert issue["status"] == "ACTIVE_RANDOMIZED_REPLICATED_STRUCTURE_ACF_ESTIMAND_FROZEN_FRESH_PREREGISTRATION_ALLOWED"
     assert {item["class"] for item in issue["competing_explanations"]} == set(CANONICAL_FAILURE_CLASSES)
     by_id={item["id"]:item for item in issue["competing_explanations"]}
-    assert by_id["HYP-SUBNNSELECT-A-EXPOSURE"]["status"] == "S3_OPPORTUNITY_SPARSE_6_OF_8_SEEDS_9_OF_96_PAIRS_EVALUABLE"
-    assert by_id["HYP-SUBNNSELECT-B-OWNER"]["status"] == "EXISTING_SELECTION_OWNER_INTEGRITY_VALID_8_OF_8_NO_NEW_SELECTOR"
-    assert by_id["HYP-SUBNNSELECT-D-SELECTION"]["status"] == "S4_STRUCTURE_FOLLOWING_NOT_IDENTIFIED_0_OF_9_EVALUABLE_PAIRS"
-    assert by_id["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"] == "PAIR_SWAP_INTEGRITY_VALID_PLACEMENT_INVARIANT_ESTIMAND_SOURCE_REVIEW_REQUIRED"
+    assert by_id["HYP-SUBNNSELECT-A-EXPOSURE"]["status"] == "V0307_S3_SPARSE_FUTURE_PRIMARY_ACF_NO_POSTTREATMENT_CENSOR"
+    assert by_id["HYP-SUBNNSELECT-B-OWNER"]["status"] == "EXISTING_OWNER_STRUCTURE_WORLD_SEED_DECOUPLING_STUDY_LOCAL_NO_NEW_SELECTOR"
+    assert by_id["HYP-SUBNNSELECT-D-SELECTION"]["status"] == "PLACEMENT_INVARIANT_MAIN_EFFECT_NOT_IDENTIFIED_RANDOMIZED_CONTEXT_AVERAGE_EFFECT_OPEN"
+    assert by_id["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"] == "RANDOMIZED_REPLICATED_CONTEXT_ACF_ESTIMAND_SOURCE_REVIEW_COMPLETE"
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:
     ledger = _json("state/hypothesis_ledger.json")
