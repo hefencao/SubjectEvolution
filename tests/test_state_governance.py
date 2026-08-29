@@ -332,8 +332,10 @@ def test_canonical_decision_causal_ancestry_carrier_admission_is_general_and_not
     exp_id = "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION"
     source = "docs/迭代/v0.299_canonical_decision_causal_ancestry_carrier准入审查.md"
     exp = experiments[exp_id]
-    assert manifest["active_experiment_id"] == exp_id == experiments_doc["active_experiment_id"]
-    assert manifest["active_iteration_source"] == source == exp["source_doc"]
+    assert exp["source_doc"] == source
+    assert exp["next_experiment_ids"] == [
+        "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION"
+    ]
     assert exp["status"] == (
         "COMPLETE_DESIGN_ADMISSION_DEFAULT_OFF_GENERAL_CARRIER_IMPLEMENTATION_AUTHORIZED_NOT_E6_RESCUE"
     )
@@ -373,10 +375,71 @@ def test_canonical_decision_causal_ancestry_carrier_admission_is_general_and_not
     assert dec in manifest["active_decision_ids"]
     proposals = {item["id"]: item for item in hypotheses_doc["mechanism_proposals"]}
     mech = proposals["MECH-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER"]
-    assert mech["status"] == "ADMITTED_DEFAULT_OFF_GENERAL_PROVENANCE_COMPONENT_ONLY"
+    assert mech["status"] == "COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME"
     assert mech["mechanism_kind"] == "causal-provenance-carrier"
     assert mech["unexplained_observation_evidence_ids"]
     assert "Current E6 emission-learning path remains unchanged" in mech["note"]
+
+
+def test_canonical_decision_causal_ancestry_carrier_implementation_is_active_and_neutral() -> None:
+    manifest = _json("state/governance_manifest.json")
+    experiments_doc = _json("state/experiment_registry.json")
+    decisions_doc = _json("state/decision_ledger.json")
+    evidence_doc = _json("state/evidence_ledger.json")
+    capabilities_doc = _json("state/capability_registry.json")
+    hypotheses_doc = _json("state/hypothesis_ledger.json")
+    experiments = {item["id"]: item for item in experiments_doc["experiments"]}
+    decisions = {item["id"]: item for item in decisions_doc["decisions"]}
+    evidence = {item["id"]: item for item in evidence_doc["evidence"]}
+    capabilities = {item["id"]: item for item in capabilities_doc["capabilities"]}
+
+    exp_id = "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION"
+    source = "docs/迭代/v0.300_canonical_decision_causal_ancestry_carrier实现.md"
+    exp = experiments[exp_id]
+    assert manifest["active_experiment_id"] == exp_id == experiments_doc["active_experiment_id"]
+    assert manifest["active_iteration_source"] == source == exp["source_doc"]
+    assert exp["evidence_class"] == "ENGINEERING_COMPONENT"
+    assert exp["new_mechanism"] is True
+    protocol = exp["protocol"]
+    assert protocol["runtime_baseline_version"] == "0.261.0"
+    assert protocol["engineering_version"] == "0.262.0"
+    assert protocol["simulation_runs_authorized"] == 0
+    assert protocol["scientific_panel_runs"] == 0
+    assert protocol["shared_runtime_change"] is True
+    assert protocol["default_off"] is True
+    assert protocol["canonical_event_id_owner"] == "ActionIntentBatch.intent_id"
+    assert protocol["existing_policy_commit_timing_preserved"] is True
+    assert protocol["reuse_existing_policy_causal_ancestry"] is True
+    assert protocol["controller_replacement_fail_closed"] is True
+    assert protocol["reads_consequence"] is False
+    assert protocol["writes_learned_delta"] is False
+    assert protocol["changes_action_or_world"] is False
+    assert protocol["current_e6_rescue_authorized"] is False
+    assert protocol["focused_integration_passed"] == 42
+
+    evid = "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION"
+    dec = "DEC-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION"
+    cap = "CAP-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER"
+    proposals = {item["id"]: item for item in hypotheses_doc["mechanism_proposals"]}
+    mech = proposals["MECH-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER"]
+    if protocol["full_validation_status"] == "PENDING":
+        assert exp["status"] == "IMPLEMENTATION_COMPLETE_DEFAULT_OFF_SHARED_RUNTIME_FULL_VALIDATION_PENDING"
+        assert evidence[evid]["status"] == "IMPLEMENTATION_FOCUSED_SUPPORTED_FULL_VALIDATION_PENDING"
+        assert decisions[dec]["status"] == "ENGINEERING_IMPLEMENTATION_COMPLETE_FULL_VALIDATION_PENDING_NOT_E6_RESCUE"
+        assert capabilities[cap]["status"] == "IMPLEMENTATION_FOCUSED_SUPPORTED_FULL_VALIDATION_PENDING"
+        assert mech["status"] == "IMPLEMENTATION_FOCUSED_SUPPORTED_FULL_VALIDATION_PENDING"
+    else:
+        assert protocol["full_validation_status"] == "COMPLETE_PASSED"
+        assert exp["status"] == "IMPLEMENTATION_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME"
+        assert evidence[evid]["status"] == "SUPPORTED_DEFAULT_OFF_FULL_VALIDATED"
+        assert decisions[dec]["status"] == "ENGINEERING_IMPLEMENTATION_SUPPORTED_FULL_VALIDATED_NOT_E6_RESCUE"
+        assert capabilities[cap]["status"] == "COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME"
+        assert mech["status"] == "COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME"
+        assert protocol["full_core_test_files"] == 277
+        assert protocol["full_completed_batches"] == 60 == protocol["full_planned_batches"]
+        assert len(protocol["full_source_tree_sha256"]) == 64
+    assert dec in manifest["active_decision_ids"]
+    assert "no delayed evidence consumer" in mech["note"].lower()
 
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:

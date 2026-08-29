@@ -64,6 +64,8 @@ SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA = "dual-exponential-role-neutr
 SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA = "sampled-categorical-output-score-v1"
 SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA = "sampled-categorical-causal-ancestry-score-v1"
+SUBJECT_VM_CANONICAL_DECISION_ANCESTRY_CARRIER_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_CANONICAL_DECISION_ANCESTRY_CARRIER_SCHEMA = "canonical-decision-causal-ancestry-carrier-v1"
 SUBJECT_VM_ASSOCIATION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_ASSOCIATION_SCHEMA = "bounded-delayed-token-similarity-candidate-v1"
 SUBJECT_VM_ASSOCIATION_FACT_COST_DISABLED_SCHEMA = "disabled"
@@ -514,6 +516,9 @@ class SubjectVMEligibilityConfig:
     temporal_basis_schema: str = SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_SCALAR_SCHEMA
     temporal_mix_clip: float = 0.0
     policy_decision_schema: str = SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_DISABLED_SCHEMA
+    canonical_decision_ancestry_carrier_schema: str = (
+        SUBJECT_VM_CANONICAL_DECISION_ANCESTRY_CARRIER_DISABLED_SCHEMA
+    )
 
 
 @dataclass(frozen=True)
@@ -1285,6 +1290,14 @@ class SubjectVMConfig:
         }
 
     @property
+    def canonical_decision_ancestry_carrier_enabled(self) -> bool:
+        return bool(
+            self.eligibility_enabled
+            and self.eligibility.canonical_decision_ancestry_carrier_schema
+            == SUBJECT_VM_CANONICAL_DECISION_ANCESTRY_CARRIER_SCHEMA
+        )
+
+    @property
     def association_enabled(self) -> bool:
         return self.schema in {
             SUBJECT_VM_STAGE3B2_SCHEMA,
@@ -1472,6 +1485,7 @@ def _load_eligibility_config(raw: Any) -> SubjectVMEligibilityConfig:
     allowed = {
         "schema", "decay", "clip", "max_age_ticks", "temporal_basis_schema",
         "temporal_mix_clip", "policy_decision_schema",
+        "canonical_decision_ancestry_carrier_schema",
     }
     unknown = sorted(set(raw) - allowed)
     if unknown:
@@ -1484,6 +1498,12 @@ def _load_eligibility_config(raw: Any) -> SubjectVMEligibilityConfig:
         temporal_basis_schema=str(raw.get("temporal_basis_schema", SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_SCALAR_SCHEMA)),
         temporal_mix_clip=float(raw.get("temporal_mix_clip", 0.0)),
         policy_decision_schema=str(raw.get("policy_decision_schema", SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_DISABLED_SCHEMA)),
+        canonical_decision_ancestry_carrier_schema=str(
+            raw.get(
+                "canonical_decision_ancestry_carrier_schema",
+                SUBJECT_VM_CANONICAL_DECISION_ANCESTRY_CARRIER_DISABLED_SCHEMA,
+            )
+        ),
     )
 
 
@@ -3155,6 +3175,20 @@ def _validate_eligibility(cfg: SubjectVMEligibilityConfig) -> None:
         SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA,
     }:
         raise ValueError("subject_vm policy-decision eligibility schema is unsupported")
+    if cfg.canonical_decision_ancestry_carrier_schema not in {
+        SUBJECT_VM_CANONICAL_DECISION_ANCESTRY_CARRIER_DISABLED_SCHEMA,
+        SUBJECT_VM_CANONICAL_DECISION_ANCESTRY_CARRIER_SCHEMA,
+    }:
+        raise ValueError("subject_vm canonical decision ancestry carrier schema is unsupported")
+    if (
+        cfg.canonical_decision_ancestry_carrier_schema
+        == SUBJECT_VM_CANONICAL_DECISION_ANCESTRY_CARRIER_SCHEMA
+        and cfg.policy_decision_schema
+        != SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA
+    ):
+        raise ValueError(
+            "canonical decision ancestry carrier requires sampled-policy causal ancestry"
+        )
 
 
 def _validate_association(
@@ -4034,6 +4068,10 @@ def _disabled_eligibility_payload(value: Any) -> bool:
         and value.get("temporal_basis_schema", SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_SCALAR_SCHEMA) == SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_SCALAR_SCHEMA
         and float(value.get("temporal_mix_clip", 0.0)) == 0.0
         and value.get("policy_decision_schema", SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_DISABLED_SCHEMA) == SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_DISABLED_SCHEMA
+        and value.get(
+            "canonical_decision_ancestry_carrier_schema",
+            SUBJECT_VM_CANONICAL_DECISION_ANCESTRY_CARRIER_DISABLED_SCHEMA,
+        ) == SUBJECT_VM_CANONICAL_DECISION_ANCESTRY_CARRIER_DISABLED_SCHEMA
     )
 
 
@@ -4653,6 +4691,11 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
             "policy_decision_schema", SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_DISABLED_SCHEMA
         ) == SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_DISABLED_SCHEMA:
             eligibility_section.pop("policy_decision_schema", None)
+        if isinstance(eligibility_section, dict) and eligibility_section.get(
+            "canonical_decision_ancestry_carrier_schema",
+            SUBJECT_VM_CANONICAL_DECISION_ANCESTRY_CARRIER_DISABLED_SCHEMA,
+        ) == SUBJECT_VM_CANONICAL_DECISION_ANCESTRY_CARRIER_DISABLED_SCHEMA:
+            eligibility_section.pop("canonical_decision_ancestry_carrier_schema", None)
     if isinstance(section, dict) and _disabled_eligibility_payload(
         section.get("eligibility")
     ):
@@ -4850,6 +4893,8 @@ __all__ = [
     "SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_DISABLED_SCHEMA",
     "SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA",
     "SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA",
+    "SUBJECT_VM_CANONICAL_DECISION_ANCESTRY_CARRIER_DISABLED_SCHEMA",
+    "SUBJECT_VM_CANONICAL_DECISION_ANCESTRY_CARRIER_SCHEMA",
     "SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_MEAN_EXPRESSED_SCHEMA",
     "SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_FACT_CAUSAL_SCHEMA",
     "SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_GRAPH_OWNED_SCHEMA",

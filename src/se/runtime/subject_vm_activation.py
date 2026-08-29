@@ -8,6 +8,7 @@ import numpy as np
 
 from ..backend import backend_from_array
 from ..policy import Action, PolicyDecision
+from ..subjects.control import ControllerKind
 from ..runtime.reproduction import reproduction_energy_requirement
 from se.env.niches import RESOURCE_CHANNELS
 from ..subject_vm import (
@@ -18,6 +19,9 @@ from ..subject_vm import (
     SubjectVMRuntime,
     SubjectVMCandidateResidualBatch,
     SubjectVMThoughtEventRecallRequest,
+    SubjectVMCanonicalDecisionCausalAncestryPendingBatch,
+    bind_canonical_decision_causal_ancestry,
+    capture_canonical_decision_causal_ancestry,
     SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_ADDRESSED_OPERATION_SCHEMA,
     build_objective_input_ports,
     subject_vm_candidate_result_input_enabled,
@@ -1360,31 +1364,77 @@ def commit_subject_vm_policy_decision_eligibility(
     simulation: "Simulation",
     active: np.ndarray,
     decision: PolicyDecision,
-) -> None:
-    """Commit the already-sampled canonical Action into Subject VM eligibility."""
+) -> SubjectVMCanonicalDecisionCausalAncestryPendingBatch | None:
+    """Commit existing policy eligibility and optionally capture its net ancestry marks."""
     runtime = simulation.subject_vm
     if not runtime.policy_decision_eligibility_enabled:
-        return
+        return None
     if decision.action_mask is None:
         raise RuntimeError(
             "sampled-policy Subject VM eligibility requires the ordinary Action mask"
         )
+    rows = np.asarray(active, dtype=np.int32)
     logits = backend_from_array(decision.logits).to_numpy(decision.logits)
     action = backend_from_array(decision.action).to_numpy(decision.action)
     action_mask = backend_from_array(decision.action_mask).to_numpy(decision.action_mask)
+    capture = bool(runtime.cfg.canonical_decision_ancestry_carrier_enabled)
+    if capture:
+        if runtime.storage is None:
+            raise RuntimeError("canonical decision ancestry carrier requires Subject VM storage")
+        before_node = runtime.storage.node_policy_eligibility_value[rows].copy()
+        before_node_fast = runtime.storage.node_policy_eligibility_fast_value[rows].copy()
+        before_edge = runtime.storage.edge_policy_eligibility_value[rows].copy()
+        before_edge_fast = runtime.storage.edge_policy_eligibility_fast_value[rows].copy()
+
     runtime.commit_policy_decision_eligibility(
-        rows=np.asarray(active, dtype=np.int32),
+        rows=rows,
         sampled_actions=np.asarray(action, dtype=np.int16),
         logits=np.asarray(logits, dtype=np.float32),
         action_mask=np.asarray(action_mask, dtype=bool),
         temperature=float(simulation.cfg.policy.temperature),
         tick=int(simulation.tick),
     )
+    if not capture:
+        return None
+    assert runtime.storage is not None
+    return capture_canonical_decision_causal_ancestry(
+        tick=int(simulation.tick),
+        rows=rows,
+        owner_entity_ids=runtime.storage.owner_entity_id[rows],
+        owner_subject_ids=runtime.storage.owner_subject_id[rows],
+        sampled_actions=np.asarray(action, dtype=np.int16),
+        before_node=before_node,
+        after_node=runtime.storage.node_policy_eligibility_value[rows],
+        before_node_fast=before_node_fast,
+        after_node_fast=runtime.storage.node_policy_eligibility_fast_value[rows],
+        before_edge=before_edge,
+        after_edge=runtime.storage.edge_policy_eligibility_value[rows],
+        before_edge_fast=before_edge_fast,
+        after_edge_fast=runtime.storage.edge_policy_eligibility_fast_value[rows],
+    )
+
+
+def bind_subject_vm_canonical_decision_causal_ancestry(
+    simulation: "Simulation",
+    intents: object,
+    pending: SubjectVMCanonicalDecisionCausalAncestryPendingBatch | None,
+) -> None:
+    """Bind step-local policy marks to exact post-arbitration canonical intent IDs."""
+    runtime = simulation.subject_vm
+    runtime.last_canonical_decision_causal_ancestry_batch = None
+    if pending is None:
+        return
+    runtime.last_canonical_decision_causal_ancestry_batch = (
+        bind_canonical_decision_causal_ancestry(
+            pending, intents, body_controller_kind=int(ControllerKind.BODY)
+        )
+    )
 
 
 __all__ = [
     "commit_subject_vm_prediction",
     "commit_subject_vm_policy_decision_eligibility",
+    "bind_subject_vm_canonical_decision_causal_ancestry",
     "initialize_subject_vm_runtime",
     "subject_vm_action_potentials",
 ]

@@ -3911,7 +3911,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-E6-LEARNING-SUBSTRATE-IDENTIFIABILITY",
-      "status": "ACTIVE_GENERAL_CANONICAL_DECISION_CARRIER_ADMITTED_NOT_E6_RESCUE_IMPLEMENTATION_PENDING",
+      "status": "ACTIVE_GENERAL_CANONICAL_DECISION_CARRIER_SUPPORTED_NOT_E6_RESCUE_DOWNSTREAM_CONSUMER_UNADMITTED",
       "question": "在 v0.297 已确认 pre-divergence exposure/lifecycle prerequisite 与 observed divergence 相容后，identity-bound delayed world evidence 是否被精确归到产生最终 canonical decision 的 neural causal ancestry，并通过唯一 lifetime writer 形成可复用学习？",
       "competing_explanations": [
         {
@@ -3954,7 +3954,8 @@
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PREREGISTRATION",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
             "EVID-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW",
-            "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION"
+            "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION",
+            "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION"
           ],
           "next_experiment_ids": []
         },
@@ -4018,7 +4019,8 @@
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PREREGISTRATION",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
             "EVID-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW",
-            "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION"
+            "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION",
+            "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION"
           ],
           "next_experiment_ids": []
         }
@@ -5024,7 +5026,7 @@
     },
     {
       "id": "MECH-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER",
-      "status": "ADMITTED_DEFAULT_OFF_GENERAL_PROVENANCE_COMPONENT_ONLY",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
       "mechanism_kind": "causal-provenance-carrier",
       "statement": "Capture the net contribution of the existing sampled-policy causal ancestry for a body-owned Action, then after control arbitration bind that immutable node/edge mark snapshot to the single canonical ActionIntent intent_id only when final Action ownership remains exact; expose provenance only, with no consequence interpretation, learned write, target semantics or Action routing.",
       "unexplained_observation_evidence_ids": [
@@ -5032,7 +5034,10 @@
       ],
       "existing_mechanisms_inadequate_reason": "Existing sampled-policy eligibility is cumulative and committed before control arbitration; canonical world-event intent_id is post-arbitration. No production owner exposes exact event-keyed final-Action Subject Graph causal ancestry, while training process supervision is not eligible as ordinary production authority.",
       "next_experiment_id": null,
-      "note": "Admitted as an independent general component, not as E6/Learning rescue. Current E6 emission-learning path remains unchanged. Any delayed evidence consumer requires a later separate admission."
+      "note": "Independent general component supported by focused/integration and bounded FULL. Current E6 emission-learning path remains unchanged; no delayed evidence consumer is admitted and no prior Learning panel is reinterpreted.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION"
+      ]
     }
   ],
   "mechanism_admission_rule": {

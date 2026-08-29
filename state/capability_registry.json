@@ -1242,6 +1242,21 @@
       ],
       "supports": "On unused seeds 91801..91808 under the frozen v0.273 observability conditions with lifecycle-safe ThoughtEvent capacity 64/retention 48: all pairs preserve initial graph/state identity, intact structural parent-copy and newborn learned-delta reset pass per birth in both arms, structural cut is effective in 8/8 sources (30-36 changed births each), and lineage-level birth/death outcome difference is observed in 8/8 pairs. The bounded structural-inheritance cross-generation consequence therefore reappears at equal strength in an independent fresh subset (descriptive side-by-side reference: v0.273 8/8).",
       "does_not_support": "Selection-gate closure, acquired learned-state heredity (newborn reset verified per birth), general lifetime learning, fitness, selection advantage, de-novo evolutionary enrichment, E6 causal learning, natural producer/co-exposure closure, candidate comparison/ranking/selection, Goal/value/reward, natural X/Y→A→B, solver/planning, generalization, topology or catalytic qualification. The reference count is descriptive only and no threshold, rerun or rescue is derived from it."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "owner": "Existing sampled-policy causal ancestry eligibility owner plus post-arbitration ordinary ActionIntent identity/controller provenance; diagnostic provenance only",
+      "source_docs": [
+        "docs/迭代/v0.300_canonical_decision_causal_ancestry_carrier实现.md",
+        "docs/迭代/v0.299_canonical_decision_causal_ancestry_carrier准入审查.md"
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION",
+        "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION"
+      ],
+      "supports": "Default-off capture of the exact net slow/fast node+edge marks from one existing body-policy causal-ancestry commit and fail-closed binding to the single canonical final Action intent_id only under exact owner/action/BODY-controller provenance.",
+      "does_not_support": "Consequence/value/reward interpretation, delayed evidence consumption, learned writes, Action routing, target/argument semantics, E6/Learning rescue, Goal, Selection, fitness, catalytic qualification, second solver/Q/critic/planner."
     }
   ]
 }

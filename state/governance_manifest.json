@@ -48,6 +48,7 @@
     "docs/迭代/v0.297_Learning_substrate_temporal_prefix诊断结果与下游机制边界.md",
     "docs/迭代/v0.298_post-consumption_canonical_decision_credit_owner_source-first审查.md",
     "docs/迭代/v0.299_canonical_decision_causal_ancestry_carrier准入审查.md",
+    "docs/迭代/v0.300_canonical_decision_causal_ancestry_carrier实现.md",
     "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md"
   ],
   "required_machine_state": [
@@ -57,16 +58,16 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION",
+  "active_research_line": "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION",
   "active_task": {
-    "id": "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION",
+    "id": "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION",
     "type": "EXPERIMENT",
-    "status": "COMPLETE_DESIGN_ADMISSION_DEFAULT_OFF_GENERAL_CARRIER_IMPLEMENTATION_AUTHORIZED_NOT_E6_RESCUE",
-    "purpose": "C1 已准入为独立 default-off canonical decision causal-ancestry provenance component；当前 E6 不需要也不得用它 rescue。下一单元只做 shared-runtime component implementation + version/FULL，不跑 scientific panel。"
+    "status": "IMPLEMENTATION_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+    "purpose": "v0.300 default-off canonical decision causal-ancestry provenance carrier 已完成 shared-runtime implementation 与 bounded FULL；277 core files / 60/60 batches / complete=true / passed=true。它仍只提供 generic provenance，不是 E6 rescue；下一 P0 回到 source-first，审查是否存在独立、通用的 delayed evidence consumer capability demand，未重新 admission 前禁止连接 consequence/value/learned write。"
   },
-  "active_experiment_id": "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION",
+  "active_experiment_id": "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.299_canonical_decision_causal_ancestry_carrier准入审查.md",
+  "active_iteration_source": "docs/迭代/v0.300_canonical_decision_causal_ancestry_carrier实现.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -256,7 +257,8 @@
     "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PREREGISTRATION",
     "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
     "DEC-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW",
-    "DEC-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION"
+    "DEC-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION",
+    "DEC-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

@@ -4560,6 +4560,29 @@
       "simulation_runs": 0,
       "result": "C1 ADMITTED_DEFAULT_OFF_GENERAL_PROVENANCE_COMPONENT_ONLY; current_E6_rescue=false; consequence_consumer=false; learned_writer=false.",
       "claim_boundary": "Admission is independent of current Learning evidence. It adds no reward/value, target/argument semantics, Action selector or second solver. Implementation requires separate engineering version/FULL."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION",
+      "experiment_id": "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION",
+      "class": "IMPLEMENTATION_TEST",
+      "status": "SUPPORTED_DEFAULT_OFF_FULL_VALIDATED",
+      "summary": "v0.300 implements the admitted default-off canonical decision causal-ancestry carrier. Existing policy causal ancestry/Jacobian owner is reused; actual policy eligibility after-before deltas are captured step-locally and only exact post-arbitration BODY-owned unchanged Actions bind to the ordinary canonical intent_id. Replacement/ownership ambiguity is omitted fail-closed.",
+      "artifacts": [
+        "docs/迭代/v0.300_canonical_decision_causal_ancestry_carrier实现.md",
+        "src/se/subject_vm/canonical_decision_ancestry.py",
+        "src/se/subject_vm/config.py",
+        "src/se/subject_vm/runtime.py",
+        "src/se/runtime/subject_vm_activation.py",
+        "src/se/runtime/sim.py",
+        "src/se/subject_vm/__init__.py",
+        "src/se/__init__.py",
+        "tests/test_subject_vm_policy_decision_eligibility.py",
+        "tests/test_version_consistency.py",
+        "docs/PROJECT_STATUS.md",
+        ".validation/FULL_TEST_REPORT.json"
+      ],
+      "result": "Focused/integration carrier slice 42 passed; governance/version focused validation passed; bounded core FULL completed 60/60 batches across 277 core test files with complete=true, passed=true, source_tree_sha256=1bff82ea86d3bc83e086827f1cc677bf42b7e72f0b5eadc21362fee2822654bf. Two architecture guards discovered during convergence were fixed rather than relaxed: runtime/sim.py remains below the module-size limit, and SubjectVM does not import the legacy se.subjects controller domain.",
+      "claim_boundary": "Engineering provenance component only; no consequence interpretation, delayed evidence consumer, learned write, E6/Learning rescue, Goal/value, Selection, fitness or catalytic claim."
     }
   ]
 }

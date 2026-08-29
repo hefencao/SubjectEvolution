@@ -1,6 +1,7 @@
 from __future__ import annotations
 
-from dataclasses import replace
+from dataclasses import asdict, replace
+from types import SimpleNamespace
 
 import numpy as np
 import pytest
@@ -18,6 +19,7 @@ from se.subject_vm.config import (
     SUBJECT_VM_OUTPUT_PORT_SCHEMA,
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA,
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA,
+    SUBJECT_VM_CANONICAL_DECISION_ANCESTRY_CARRIER_SCHEMA,
     SUBJECT_VM_REGION_NAMES,
     SUBJECT_VM_STAGE3B_SCHEMA,
     SUBJECT_VM_TRACE_SCHEMA,
@@ -29,9 +31,17 @@ from se.subject_vm.config import (
     SubjectVMRegionConfig,
     SubjectVMTraceConfig,
     subject_vm_feedback_event_width,
+    strip_disabled_subject_vm_section,
     validate_subject_vm_config,
 )
 from se.subject_vm.policy_decision_eligibility import commit_sampled_policy_eligibility
+from se.intents import build_intents
+from se.policy import PolicyDecision
+from se.subjects.control import ControllerKind
+from se.runtime.subject_vm_activation import (
+    bind_subject_vm_canonical_decision_causal_ancestry,
+    commit_subject_vm_policy_decision_eligibility,
+)
 from se.subject_vm.runtime import SubjectVMRuntime
 from se.subject_vm.storage import (
     LOCAL_ELIGIBILITY_FLAG,
@@ -41,7 +51,13 @@ from se.subject_vm.storage import (
 )
 
 
-def _cfg(*, decision: bool = True, read_decision: bool = True, ancestry: bool = False) -> SubjectVMConfig:
+def _cfg(
+    *,
+    decision: bool = True,
+    read_decision: bool = True,
+    ancestry: bool = False,
+    carrier: bool = False,
+) -> SubjectVMConfig:
     regions = tuple(
         SubjectVMRegionConfig(name=name, node_capacity=2, edge_capacity=1, update_period=1)
         for name in SUBJECT_VM_REGION_NAMES
@@ -78,6 +94,11 @@ def _cfg(*, decision: bool = True, read_decision: bool = True, ancestry: bool = 
                 if decision and ancestry
                 else SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA
                 if decision
+                else "disabled"
+            ),
+            canonical_decision_ancestry_carrier_schema=(
+                SUBJECT_VM_CANONICAL_DECISION_ANCESTRY_CARRIER_SCHEMA
+                if carrier
                 else "disabled"
             ),
         ),
@@ -262,8 +283,8 @@ def test_policy_decision_dynamic_trace_does_not_inherit_on_birth() -> None:
     assert not np.any(storage.node_policy_eligibility_age[1])
 
 
-def _ancestry_storage() -> SubjectVMStorage:
-    storage = _storage(_cfg(ancestry=True))
+def _ancestry_storage(*, carrier: bool = False) -> SubjectVMStorage:
+    storage = _storage(_cfg(ancestry=True, carrier=carrier))
     storage.node_activation_phase[0, 0] = np.uint16(0)
     storage.node_activation_phase[0, 1] = np.uint16(1)
     storage.edge_expressed[0, 0] = True
@@ -556,3 +577,151 @@ def test_sampled_policy_ancestry_bandwidth_clipping_fails_closed_for_edge_and_so
     assert batch.marked_causal_edges.tolist() == [0]
     assert storage.edge_policy_eligibility_value[0, 0] == 0.0
     assert storage.node_policy_eligibility_value[0, 0] == 0.0
+
+
+
+def _policy_decision_for_ancestry(logits: np.ndarray, *, action: int = 1) -> PolicyDecision:
+    return PolicyDecision(
+        action=np.asarray([action], dtype=np.int16),
+        probability=np.asarray([0.25], dtype=np.float32),
+        entropy=np.asarray([1.0], dtype=np.float32),
+        direction_x=np.asarray([0.0], dtype=np.float32),
+        direction_y=np.asarray([0.0], dtype=np.float32),
+        selected_partner=np.asarray([-1], dtype=np.int32),
+        logits=np.asarray(logits, dtype=np.float32),
+        action_mask=np.ones((1, 8), dtype=bool),
+    )
+
+
+def _body_intents(decision: PolicyDecision, *, controller: ControllerKind = ControllerKind.BODY):
+    return build_intents(
+        np.asarray([0], dtype=np.int32),
+        np.asarray([11], dtype=np.uint64),
+        decision,
+        0,
+        proposer_subject_id=np.asarray([101], dtype=np.uint64),
+        controller_kind=np.asarray([int(controller)], dtype=np.uint8),
+        contributor_subject_ids=np.asarray([[101]], dtype=np.uint64),
+        contributor_controller_kinds=np.asarray([[int(controller)]], dtype=np.uint8),
+        contribution_weights=np.asarray([[1.0]], dtype=np.float32),
+        heuristic_control=np.asarray([False], dtype=bool),
+        autonomy_control=np.asarray([controller == ControllerKind.AUTONOMY], dtype=bool),
+    )
+
+
+def test_canonical_decision_ancestry_carrier_disabled_serialization_is_legacy_exact() -> None:
+    disabled = strip_disabled_subject_vm_section({"subject_vm": asdict(_cfg(ancestry=True))})
+    assert "canonical_decision_ancestry_carrier_schema" not in disabled["subject_vm"]["eligibility"]
+    enabled = strip_disabled_subject_vm_section(
+        {"subject_vm": asdict(_cfg(ancestry=True, carrier=True))}
+    )
+    assert enabled["subject_vm"]["eligibility"][
+        "canonical_decision_ancestry_carrier_schema"
+    ] == SUBJECT_VM_CANONICAL_DECISION_ANCESTRY_CARRIER_SCHEMA
+
+
+def test_canonical_decision_ancestry_carrier_requires_existing_causal_ancestry() -> None:
+    with pytest.raises(ValueError, match="requires sampled-policy causal ancestry"):
+        validate_subject_vm_config(_cfg(ancestry=False, carrier=True))
+    cfg = _cfg(ancestry=True, carrier=True)
+    validate_subject_vm_config(cfg)
+    assert cfg.canonical_decision_ancestry_carrier_enabled is True
+    assert _cfg(ancestry=True).canonical_decision_ancestry_carrier_enabled is False
+
+
+def test_canonical_decision_ancestry_binds_existing_net_marks_to_ordinary_intent_id() -> None:
+    cfg = _cfg(ancestry=True, carrier=True)
+    runtime = SubjectVMRuntime.initialize(
+        cfg,
+        entity_capacity=1,
+        active_rows=np.asarray([0], dtype=np.int32),
+        entity_ids=np.asarray([11], dtype=np.uint64),
+        subject_ids=np.asarray([101], dtype=np.uint64),
+    )
+    runtime.storage = _ancestry_storage(carrier=True)
+    result = runtime.activate(
+        rows=np.asarray([0], dtype=np.int32),
+        input_values=np.zeros((1, 16), dtype=np.float32),
+        tick=0,
+        output_width=8,
+    )
+    decision = _policy_decision_for_ancestry(result.action_potentials, action=1)
+    before_node = runtime.storage.node_policy_eligibility_value.copy()
+    before_edge = runtime.storage.edge_policy_eligibility_value.copy()
+    before_learned_node = runtime.storage.node_learned_bias_delta.copy()
+    before_learned_edge = runtime.storage.edge_learned_forward_gate_delta.copy()
+    simulation = SimpleNamespace(
+        subject_vm=runtime,
+        tick=0,
+        cfg=SimpleNamespace(policy=SimpleNamespace(temperature=1.0)),
+    )
+    pending = commit_subject_vm_policy_decision_eligibility(
+        simulation, np.asarray([0], dtype=np.int32), decision
+    )
+    assert pending is not None
+    assert pending.owner_entity_ids.tolist() == [11]
+    assert pending.owner_subject_ids.tolist() == [101]
+    assert np.any(pending.node_marks != 0.0)
+    assert np.any(pending.edge_marks != 0.0)
+    assert np.array_equal(
+        pending.node_marks,
+        runtime.storage.node_policy_eligibility_value - before_node,
+    )
+    assert np.array_equal(
+        pending.edge_marks,
+        runtime.storage.edge_policy_eligibility_value - before_edge,
+    )
+    assert pending.node_marks.flags.writeable is False
+    assert pending.edge_marks.flags.writeable is False
+
+    intents = _body_intents(decision)
+    bind_subject_vm_canonical_decision_causal_ancestry(simulation, intents, pending)
+    carrier = runtime.last_canonical_decision_causal_ancestry_batch
+    assert carrier is not None and carrier.size == 1
+    assert carrier.event_ids.tolist() == intents.intent_id.astype(np.uint64).tolist()
+    assert carrier.owner_entity_ids.tolist() == [11]
+    assert carrier.owner_subject_ids.tolist() == [101]
+    assert carrier.sampled_actions.tolist() == [1] == carrier.final_actions.tolist()
+    assert carrier.controller_kinds.tolist() == [int(ControllerKind.BODY)]
+    assert np.array_equal(carrier.node_marks, pending.node_marks)
+    assert np.array_equal(carrier.edge_marks, pending.edge_marks)
+    assert carrier.event_ids.flags.writeable is False
+    assert np.array_equal(runtime.storage.node_learned_bias_delta, before_learned_node)
+    assert np.array_equal(runtime.storage.edge_learned_forward_gate_delta, before_learned_edge)
+    assert runtime.snapshot_state() is not None
+    cloned = runtime.clone()
+    assert cloned.last_canonical_decision_causal_ancestry_batch is None
+
+
+def test_canonical_decision_ancestry_rejects_controller_replacement_fail_closed() -> None:
+    cfg = _cfg(ancestry=True, carrier=True)
+    runtime = SubjectVMRuntime.initialize(
+        cfg,
+        entity_capacity=1,
+        active_rows=np.asarray([0], dtype=np.int32),
+        entity_ids=np.asarray([11], dtype=np.uint64),
+        subject_ids=np.asarray([101], dtype=np.uint64),
+    )
+    runtime.storage = _ancestry_storage(carrier=True)
+    result = runtime.activate(
+        rows=np.asarray([0], dtype=np.int32),
+        input_values=np.zeros((1, 16), dtype=np.float32),
+        tick=0,
+        output_width=8,
+    )
+    body_decision = _policy_decision_for_ancestry(result.action_potentials, action=1)
+    simulation = SimpleNamespace(
+        subject_vm=runtime,
+        tick=0,
+        cfg=SimpleNamespace(policy=SimpleNamespace(temperature=1.0)),
+    )
+    pending = commit_subject_vm_policy_decision_eligibility(
+        simulation, np.asarray([0], dtype=np.int32), body_decision
+    )
+    assert pending is not None
+    final_decision = _policy_decision_for_ancestry(result.action_potentials, action=2)
+    intents = _body_intents(final_decision, controller=ControllerKind.AUTONOMY)
+    bind_subject_vm_canonical_decision_causal_ancestry(simulation, intents, pending)
+    carrier = runtime.last_canonical_decision_causal_ancestry_batch
+    assert carrier is not None
+    assert carrier.size == 0

@@ -7,6 +7,7 @@ from typing import Any
 import numpy as np
 
 from .binding import SubjectVMTargetCandidateBatch
+from .canonical_decision_ancestry import SubjectVMCanonicalDecisionCausalAncestryBatch
 from .candidate_interpretation import (
     SubjectVMCandidateInterpretationBatch,
     interpret_candidate_consequences,
@@ -801,6 +802,9 @@ class SubjectVMRuntime:
         self.last_feedback_plasticity_batch: SubjectVMFeedbackPlasticityBatch | None = None
         self.last_policy_decision_eligibility_batch: (
             SubjectVMPolicyDecisionEligibilityBatch | None
+        ) = None
+        self.last_canonical_decision_causal_ancestry_batch: (
+            SubjectVMCanonicalDecisionCausalAncestryBatch | None
         ) = None
         self._pending_policy_causal_trace: SubjectVMPolicyCausalTraceBatch | None = None
         self.last_association_physical_cost_batch: (

@@ -145,10 +145,8 @@ from .reporting import SimulationReportingMixin
 from .run_orchestration import SimulationRunOrchestrationMixin
 from .state import EntityState, StepStats, _wrap_periodic_float32
 from .subject_vm_activation import (
-    commit_subject_vm_prediction,
-    commit_subject_vm_policy_decision_eligibility,
-    initialize_subject_vm_runtime,
-    subject_vm_action_potentials,
+    bind_subject_vm_canonical_decision_causal_ancestry, commit_subject_vm_policy_decision_eligibility,
+    commit_subject_vm_prediction, initialize_subject_vm_runtime, subject_vm_action_potentials,
 )
 from .subject_vm_trace import capture_subject_vm_objective_snapshot, commit_subject_vm_objective_events
 from ..subject_vm.action_candidate import (
@@ -1286,7 +1284,7 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
         decision = self._mediate_subject_object_movement(
             info=info, active=active, decision=decision
         )
-        commit_subject_vm_policy_decision_eligibility(self, active, decision)
+        pending_canonical_decision_ancestry = commit_subject_vm_policy_decision_eligibility(self, active, decision)
         self._settle_endogenous_subject_object_intents(info=info, active=active)
         if effective_resource_affinity_q is None:
             raise RuntimeError("effective resource affinity was not prepared")
@@ -1528,6 +1526,7 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
             autonomy_control=arbitration.autonomy_applied,
             parameterized_candidates=self.subject_vm.last_emitted_action_candidates,
         )
+        bind_subject_vm_canonical_decision_causal_ancestry(self, intents, pending_canonical_decision_ancestry)
         self._record_policy_observation_traces(active=active, entities=ent, intents=intents, decision=decision)
         active_raw_harvest_room = raw_harvest_room(
             ent,

@@ -2845,6 +2845,18 @@
         "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION"
       ],
       "source_doc": "docs/迭代/v0.299_canonical_decision_causal_ancestry_carrier准入审查.md",
+      "next_experiment_ids": [
+        "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION"
+      ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION",
+      "status": "ENGINEERING_IMPLEMENTATION_SUPPORTED_FULL_VALIDATED_NOT_E6_RESCUE",
+      "decision": "v0.300 engineering implementation is supported. It preserves existing pre-arbitration policy eligibility ownership, captures only the single-commit net node/edge marks, and binds them after arbitration only under exact owner/action/BODY-controller provenance to the ordinary intent_id. Bounded core FULL passed 60/60 over 277 files at source fingerprint 1bff82ea86d3bc83e086827f1cc677bf42b7e72f0b5eadc21362fee2822654bf. The carrier remains default-off, consequence/value-neutral, does not write learned delta or change Action/world, and is not an E6/955xx rescue.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION"
+      ],
+      "source_doc": "docs/迭代/v0.300_canonical_decision_causal_ancestry_carrier实现.md",
       "next_experiment_ids": []
     }
   ]

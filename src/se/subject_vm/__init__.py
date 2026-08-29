@@ -58,6 +58,12 @@ from .association_cost import (
     build_association_physical_cost_batch,
 )
 """Partitioned unified Subject Graph VM public boundary."""
+from .canonical_decision_ancestry import (
+    SubjectVMCanonicalDecisionCausalAncestryPendingBatch,
+    SubjectVMCanonicalDecisionCausalAncestryBatch,
+    capture_canonical_decision_causal_ancestry,
+    bind_canonical_decision_causal_ancestry,
+)
 from .activation_contribution import (
     SUBJECT_VM_ACTIVATION_CONTRIBUTION_SCHEMA,
     SubjectVMActivationContributionBatch,
@@ -88,6 +94,8 @@ from .config import (
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_DISABLED_SCHEMA,
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA,
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA,
+    SUBJECT_VM_CANONICAL_DECISION_ANCESTRY_CARRIER_DISABLED_SCHEMA,
+    SUBJECT_VM_CANONICAL_DECISION_ANCESTRY_CARRIER_SCHEMA,
     SUBJECT_VM_PREDICTION_DISABLED_SCHEMA,
     SUBJECT_VM_PREDICTION_SCHEMA,
     SUBJECT_VM_FEEDBACK_INGRESS_DISABLED_SCHEMA,
@@ -903,6 +911,10 @@ __all__ = [
     "SubjectVMAssociationConfig",
     "SubjectVMAssociationFactReadPhysicalCostConfig",
     "SubjectVMAssociationPhysicalCostBatch",
+    "SubjectVMCanonicalDecisionCausalAncestryPendingBatch",
+    "SubjectVMCanonicalDecisionCausalAncestryBatch",
+    "capture_canonical_decision_causal_ancestry",
+    "bind_canonical_decision_causal_ancestry",
     "SubjectVMActivationResult",
     "SubjectVMActivationUsage",
     "SubjectVMPolicyCausalTraceBatch",

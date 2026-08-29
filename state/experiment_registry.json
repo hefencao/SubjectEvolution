@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION",
+  "active_experiment_id": "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -7217,6 +7217,74 @@
       "stop_first_enforced": true,
       "formal_evidence": false,
       "result_summary": "C1 is admitted only as an independent default-off general provenance component for event-keyed post-arbitration canonical Action causal ancestry. It is explicitly not required to explain v0.297 E6 lifetime behavior, cannot rescue/reinterpret that Learning line, and has no consequence/value/write authority.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION"
+      ]
+    },
+    {
+      "id": "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION",
+      "status": "IMPLEMENTATION_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "source_doc": "docs/迭代/v0.300_canonical_decision_causal_ancestry_carrier实现.md",
+      "purpose": "Implement the v0.299-admitted default-off general canonical decision causal-ancestry provenance carrier by reusing existing sampled-policy causal ancestry net marks and binding them only after control arbitration to the ordinary canonical intent_id under exact body ownership; no consequence/value/write authority.",
+      "stop_conditions": [
+        "Stop if existing policy eligibility timing/Jacobian semantics are replaced rather than reused.",
+        "Stop if controller-replaced, heuristic/autonomy-influenced, owner-drifted, Action-mismatched or ambiguous event rows receive a carrier.",
+        "Stop if consequence/value/reward/Goal/target/argument semantics enter the carrier or if the carrier writes learned parameters or changes Action/world.",
+        "Do not run or reinterpret 940xx/953xx/954xx/955xx; component validation is engineering-only."
+      ],
+      "support_conditions": [
+        "Default-off config requires the existing sampled-categorical-causal-ancestry-score-v1 policy eligibility schema.",
+        "Net slow/fast node+edge marks are captured as actual after-before deltas around the existing commit; no second causal solver is implemented.",
+        "Post-build_intents binding requires exact pre/post owner entity+subject, unchanged Action, BODY controller, one 1.0 BODY contributor and unique nonzero canonical intent_id.",
+        "Pending capture is step-local; bound arrays are copy-owned/read-only; clone does not inherit the last diagnostic batch.",
+        "Focused/integration, governance/version and impact-required bounded FULL must pass before COMPONENT_SUPPORTED."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNE6LEARN-B-OWNER",
+        "HYP-SUBNNE6LEARN-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "default-off shared-runtime canonical final-Action causal-neural provenance carrier only; no delayed evidence consumer, E6 rescue, value or learned write",
+      "mechanism_admission": {
+        "mechanism_kind": "causal-provenance-carrier",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW"
+        ],
+        "existing_mechanisms_inadequate_reason": "Existing sampled-policy causal ancestry is cumulative/pre-arbitration while canonical intent identity is post-arbitration; v0.299 separately admitted a neutral event-keyed provenance join without changing the current E6 learning path."
+      },
+      "protocol": {
+        "parent_experiment_id": "SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION",
+        "runtime_baseline_version": "0.261.0",
+        "engineering_version": "0.262.0",
+        "simulation_runs_authorized": 0,
+        "scientific_panel_runs": 0,
+        "shared_runtime_change": true,
+        "default_off": true,
+        "canonical_event_id_owner": "ActionIntentBatch.intent_id",
+        "existing_policy_commit_timing_preserved": true,
+        "reuse_existing_policy_causal_ancestry": true,
+        "pending_lifecycle": "same-Simulation.step local only; never checkpointed",
+        "controller_replacement_fail_closed": true,
+        "reads_consequence": false,
+        "writes_learned_delta": false,
+        "changes_action_or_world": false,
+        "current_e6_rescue_authorized": false,
+        "focused_integration_passed": 42,
+        "full_validation_status": "COMPLETE_PASSED",
+        "full_core_test_files": 277,
+        "full_completed_batches": 60,
+        "full_planned_batches": 60,
+        "full_source_tree_sha256": "1bff82ea86d3bc83e086827f1cc677bf42b7e72f0b5eadc21362fee2822654bf"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-ADMISSION",
+        "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "Default-off canonical decision causal-ancestry carrier implementation is supported: focused/integration 42/42; governance/version focused suite passed; bounded core FULL completed 60/60 batches across 277 core files with complete=true/passed=true and source_tree_sha256=1bff82ea86d3bc83e086827f1cc677bf42b7e72f0b5eadc21362fee2822654bf. No scientific panel or prior Learning evidence was rerun/reinterpreted.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
