@@ -4124,66 +4124,71 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_EXISTING_SELECTION_OWNER_ADEQUATE_FRESH_SHARED_WORLD_PREREGISTRATION_ALLOWED",
+      "status": "ACTIVE_FRESH_SHARED_WORLD_SELECTION_QUALIFICATION_PREREGISTERED_EXECUTION_PENDING",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "HISTORICAL_CROSS_GENERATION_OPPORTUNITY_SUPPORTED_FUTURE_FRESH_DEMOGRAPHIC_PREFLIGHT_REQUIRED",
+          "status": "FROZEN_DEMOGRAPHIC_OPPORTUNITY_CENSOR_EXECUTION_PENDING",
           "statement": "历史 256-tick 跨代 panels 证明 ordinary turnover 可发生，但 future fresh target 必须事前冻结 demographic opportunity；不足只能 censor/inconclusive，不得事后延长 horizon。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
-            "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION-REPLICATION"
+            "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION-REPLICATION",
+            "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_ORDINARY_REPRODUCTION_DEATH_HEREDITY_OWNER_ADEQUATE_NO_NEW_SELECTOR",
+          "status": "EXISTING_SELECTION_OWNER_FROZEN_NO_NEW_SELECTOR_EXECUTION_PENDING",
           "statement": "REPRODUCE、energy/fertility eligibility、stateless-random capacity arbitration、objective death、genotype/lineage heredity 与 SubjectVM structural heredity/mutation 已构成普通 selection substrate；不需要 observer fitness selector。",
           "evidence_ids": [
-            "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
+            "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "DESIGNER_VALUE_NOT_REQUIRED_OBJECTIVE_LIFECYCLE_CONSEQUENCE_ONLY",
+          "status": "OBJECTIVE_LIFECYCLE_CONSEQUENCE_ONLY_NO_DESIGNER_FITNESS_EXECUTION_PENDING",
           "statement": "Selection 压力必须来自 ordinary resource/survival/reproduction/death consequence，不要求 designer value/reward；环境不得读取 lineage/outcome 定向调参。",
           "evidence_ids": [
-            "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
+            "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "GLOBAL_CROSS_GENERATION_CONSEQUENCE_SUPPORTED_SHARED_WORLD_RELATIVE_FITNESS_QUALIFICATION_PENDING",
+          "status": "FROZEN_SHARED_WORLD_STRUCTURE_FITNESS_S1_S6_EXECUTION_PENDING",
           "statement": "v0.270/v0.274 与 v0.273/v0.276 证明两类 cross-generation causal consequence，但尚无单一 shared-world 合同证明 learning-capable heritable neural structure 获得相对 lineage fitness；这是下一 fresh qualification 的主要 estimand。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
-            "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION-REPLICATION"
+            "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION-REPLICATION",
+            "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "FUTURE_STRUCTURE_RECODING_LEARNING_CUT_INHERITANCE_CUT_STABLE_PARENTAGE_REQUIRED",
+          "status": "FROZEN_PAIR_SWAP_LEARNING_CUT_INHERITANCE_CUT_IDENTIFIABILITY_EXECUTION_PENDING",
           "statement": "global population/birth/death total difference不足以归因 Selection；future target 需 stable parentage、shared-world relative lineage contribution、完整 structural-array bijection/recoding、Learning cut 与 inheritance cut，且 observer identity 绝不回流。",
           "evidence_ids": [
-            "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
+            "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.305 source review only. Existing selection substrate is adequate and no new selector is admitted. Fresh shared-world Selection preregistration is allowed; no numeric gate, seeds or horizon are chosen here. Selection/catalytic remain HOLD."
+      "note": "v0.306 freezes the fresh 2x3 shared-world Selection qualification target at 73325a4dce862e07f0aceb153d23efd5e807628511c51d2d0cf0175f23d87441; simulation=0. Selection and catalytic screening remain HOLD until separate execution and raw-only assessment."
     }
   ],
   "mechanism_proposals": [

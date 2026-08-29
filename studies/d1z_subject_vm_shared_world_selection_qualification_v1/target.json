@@ -1,0 +1,212 @@
+{
+  "schema": "se-subject-vm-shared-world-selection-qualification-target-v1",
+  "study_id": "SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION",
+  "evidence_class": "PREREGISTRATION_TARGET",
+  "parent_experiment_id": "SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
+  "question": "Do role-neutral heritable SubjectVM structures obtain repeatable learning-dependent and heredity-dependent relative descendant reproductive contribution in an ordinary shared world?",
+  "panel": {
+    "seeds": [
+      97001,
+      97002,
+      97003,
+      97004,
+      97005,
+      97006,
+      97007,
+      97008
+    ],
+    "cohorts": {
+      "A": [
+        97001,
+        97002,
+        97003,
+        97004
+      ],
+      "B": [
+        97005,
+        97006,
+        97007,
+        97008
+      ]
+    },
+    "ticks_per_arm": 256,
+    "initial_entities": 24,
+    "max_entities": 64,
+    "mappings": [
+      "original",
+      "pair_swap"
+    ],
+    "mechanisms": [
+      "intact",
+      "feedback_plasticity_write_cut",
+      "structural_inheritance_cut"
+    ],
+    "conditions": [
+      "original__intact",
+      "original__feedback_plasticity_write_cut",
+      "original__structural_inheritance_cut",
+      "pair_swap__intact",
+      "pair_swap__feedback_plasticity_write_cut",
+      "pair_swap__structural_inheritance_cut"
+    ],
+    "arm_count": 48,
+    "budget_basis": "8 fresh seeds x 6 factorial arms = 48 arms; two 4-seed cohorts; independent of historical outcome rates"
+  },
+  "lifecycle_preflight": {
+    "thought_event_capacity_per_subject": 64,
+    "thought_event_retention_ticks": 48,
+    "basis": "reuse of established cross-generation lifecycle-safe contract"
+  },
+  "factorial_contract": {
+    "structure_mapping": {
+      "original": "natural role-neutral founder structures unchanged",
+      "pair_swap": "stable founder lineage IDs sorted and paired adjacently; complete SubjectVMStorage.structural_array_names are swapped within each pair",
+      "owner_world_genotype_dynamic_or_acquired_state_swapped": false
+    },
+    "mechanisms": {
+      "intact": "ordinary feedback-plasticity writes and inherit_structure_on_birth=true",
+      "feedback_plasticity_write_cut": "only enable_feedback_plasticity_writes=false at existing activation seam",
+      "structural_inheritance_cut": "only SubjectVMConfig inherit_structure_on_birth=false"
+    }
+  },
+  "fitness_contract": {
+    "primary_endpoint": "descendant_parent_births",
+    "definition": "accepted reproduction events whose real parent generation is >=1, grouped by stable founder lineage",
+    "global_population_total_alone_is_selection": false,
+    "observer_fields_feed_back": false,
+    "designer_fitness_scalar": false
+  },
+  "pair_contract": {
+    "S1": "same world/genotype identity; exact original/swap structure mapping; parent-child identity; newborn acquired learned deltas zero",
+    "S2": "learning cut zero writes; intact/learning-cut exact structural inheritance; inheritance cut exercised when births exist",
+    "S3": "original/swap intact descendant reproduction opportunity and at least one pair-member learned-state exposure strictly before first descendant-parent birth in each mapping",
+    "S4": "original/swap intact structure-oriented descendant-parent-birth contrasts are both nonzero and same sign",
+    "S5": "learning cut removes opportunity, flips sign, or strictly reduces absolute mean structure-oriented contrast",
+    "S6": "inheritance cut removes opportunity, flips sign, or strictly reduces absolute mean structure-oriented contrast",
+    "identified_label": "HERITABLE_LEARNING_STRUCTURE_SELECTION_IDENTIFIED"
+  },
+  "panel_repeatability": {
+    "rule": "PREDECLARED_DISJOINT_FRESH_COHORT_RECURRENCE",
+    "each_cohort_requires_evaluable_seed": true,
+    "each_cohort_requires_identified_seed": true,
+    "identified_rates": "DESCRIPTIVE_ONLY",
+    "historical_rate_threshold_applied": false
+  },
+  "execution_contract": {
+    "arm_process_isolation": true,
+    "max_workers_allowed": [
+      0,
+      16
+    ],
+    "max_workers_zero_semantics": "auto bounded by 16 and job count",
+    "worker_count_scientific_identity": false,
+    "first_child_failure_fail_closed": true,
+    "partial_resume_or_rerun": false,
+    "runner_assesses_science": false,
+    "independent_raw_only_assessment": true,
+    "result_subdir": "subject_vm_shared_world_selection_qualification_v1"
+  },
+  "historical_boundary": {
+    "v0270_v0274": "development cross-generation consequence only",
+    "v0273_v0276": "development structural-inheritance consequence only",
+    "general_lifetime_learning": "development-qualified at v0.304",
+    "selection_before_this_target": "HOLD",
+    "catalytic": "HOLD"
+  },
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.305_Selection资格source-first审查.md",
+      "sha256": "5e16552abacf2647dce2a28a76ebe96eafbd0abde50f1a48b382d056abb6dc5c"
+    },
+    {
+      "path": "docs/迭代/v0.306_shared_world_Selection资格预注册.md",
+      "sha256": "37758607b592e92322b61be674656bc332b7ea611805d9b684bbec23041c1b84"
+    },
+    {
+      "path": "studies/d1z_subject_vm_shared_world_selection_qualification_v1/README.md",
+      "sha256": "a3997dbba2a94ebffcb6f2a9612c130579cbff44c64ab6e4b62d3125cf7a24b6"
+    },
+    {
+      "path": "studies/d1z_subject_vm_shared_world_selection_qualification_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "56304b8a759b242823601338146a7e24a377a825b2b01e349d2b41eccb23e504"
+    },
+    {
+      "path": "studies/d1z_subject_vm_shared_world_selection_qualification_v1/contract.py",
+      "sha256": "33c13129264ef6af5762e28b763be4036d9068174516e2577255ff8d1367c67c"
+    },
+    {
+      "path": "studies/d1z_subject_vm_shared_world_selection_qualification_v1/run_probe.py",
+      "sha256": "a6f6e3f4de49a73ee8708145b187800e87d1f6b0649f62119897db517ced2522"
+    },
+    {
+      "path": "studies/d1z_subject_vm_shared_world_selection_qualification_v1/run_panel.py",
+      "sha256": "9867a99a07f6e00eb092c64f41476556b34d9fb4c1817e5cbf08fcfbf2a6b552"
+    },
+    {
+      "path": "studies/d1z_subject_vm_shared_world_selection_qualification_v1/independent_assessment.py",
+      "sha256": "d52360f47e821ee4106392821652f51194f151f53581d946328ee5dd6bebcbaf"
+    },
+    {
+      "path": "studies/d1z_subject_vm_shared_world_selection_qualification_v1/study.json",
+      "sha256": "76ea5dd3c2377df1a6827f2581de5a43e1ce79836544468f9c696f49464ebd9e"
+    },
+    {
+      "path": "studies/d1z_subject_vm_shared_world_selection_qualification_v1/fresh_seed_audit.json",
+      "sha256": "3657c9d02a559bde5b0a5547889f5fa00860fa54aaadee0a1486fdfa43a7fa38"
+    },
+    {
+      "path": "studies/d1z_subject_vm_shared_world_selection_qualification_v1/test_contract.py",
+      "sha256": "7359788a39ed27a786a1b1efd49fb42746f0e68532c4f507c86c66d523c86bb3"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    },
+    {
+      "path": "configs/mvp_small.json",
+      "sha256": "89bba7e45ab9d33390aa5e38f795282b2fcce60ec06c7d3b157b10b606e236a0"
+    },
+    {
+      "path": "src/se/cfg.py",
+      "sha256": "5f58d11c1208842a683c6252a315944979130f78831d8ad73937cb16b527391d"
+    },
+    {
+      "path": "src/se/policy.py",
+      "sha256": "42e73bb3dac8117e56158ef82534cd66e42c279c33137298413eeced0cd157c9"
+    },
+    {
+      "path": "src/se/execution.py",
+      "sha256": "048477e1b2c4fc886b2b8292b1087f939fe8324ae1471e94c79c4c4b69d64053"
+    },
+    {
+      "path": "src/se/runtime/reproduction.py",
+      "sha256": "34f69982ed0fba347e2b4a8b4d9c9bd34ff0915daa72429cee632ff6b539d16e"
+    },
+    {
+      "path": "src/se/runtime/state.py",
+      "sha256": "d7f13cd9fb6b82cac78893a498c70b132fb87cb8b2094c7d6ab74d96c4d55644"
+    },
+    {
+      "path": "src/se/runtime/sim.py",
+      "sha256": "d515bcb677c387b27081544924786d3973bacb5db1c67981004581e1e3ee5973"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "40475695bc46ac6dd459a5db88669e01ffb123c65daea66badfd59f1adabbf04"
+    },
+    {
+      "path": "src/se/subject_vm/lifecycle.py",
+      "sha256": "0d87ee4cd4d71619f2e92993fa1b51ddcd0c39713f151dd515fed4bb22ce22b9"
+    },
+    {
+      "path": "src/se/subject_vm/activation.py",
+      "sha256": "92f4e72ecac819bfaf7a72888420f2512fee648c4bc34358dc5952d1173d73e1"
+    },
+    {
+      "path": "src/se/subject_vm/feedback_plasticity.py",
+      "sha256": "b440d8318c357135c8d7567417435fca85ddd0a1d51f50d96a2a02c2556ccada"
+    }
+  ],
+  "claim_boundary": "Selection qualification only; no designer reward/value, no acquired learned-state heredity, no de-novo enrichment or catalytic qualification.",
+  "canonical_sha256": "73325a4dce862e07f0aceb153d23efd5e807628511c51d2d0cf0175f23d87441"
+}

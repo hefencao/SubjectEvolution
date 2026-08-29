@@ -2920,6 +2920,17 @@
       ],
       "source_doc": "docs/迭代/v0.305_Selection资格source-first审查.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
+      "status": "PREREGISTRATION_COMPLETE_FROZEN_FRESH_EXECUTION_SEPARATE_UNIT",
+      "decision": "冻结 v0.306 fresh shared-world Selection target：97001..97008 两个 fresh cohort，original/pair-swap × intact/feedback-plasticity-write-cut/structural-inheritance-cut 共 48 arms，256 ticks，ThoughtEvent 64/48。primary fitness endpoint 是 generation>=1 descendant parent 的真实 accepted reproduction；S1-S6 必须同时证明 structure recoding follow、Learning dependence 与 structural heredity dependence。prereg commit simulation=0；执行另立单元；Selection/catalytic 继续 HOLD。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW"
+      ],
+      "source_doc": "docs/迭代/v0.306_shared_world_Selection资格预注册.md",
+      "next_experiment_ids": []
     }
   ]
 }

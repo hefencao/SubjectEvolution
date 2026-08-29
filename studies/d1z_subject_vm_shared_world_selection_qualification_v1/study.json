@@ -1,0 +1,19 @@
+{
+  "study_id": "SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION",
+  "evidence_class": "PREREGISTRATION",
+  "estimand": "SHARED_WORLD_HERITABLE_LEARNING_STRUCTURE_RELATIVE_FITNESS",
+  "panel": {
+    "seeds": [97001, 97002, 97003, 97004, 97005, 97006, 97007, 97008],
+    "cohorts": {"A": [97001, 97002, 97003, 97004], "B": [97005, 97006, 97007, 97008]},
+    "ticks_per_arm": 256,
+    "founders": 24,
+    "max_entities": 64,
+    "mappings": ["original", "pair_swap"],
+    "mechanisms": ["intact", "feedback_plasticity_write_cut", "structural_inheritance_cut"],
+    "arm_count": 48
+  },
+  "primary_endpoint": "accepted reproduction events with real parent generation >= 1, grouped by stable founder lineage",
+  "simulation_runs_in_preregistration": 0,
+  "selection_feedback_to_subject": false,
+  "catalytic_qualification": false
+}

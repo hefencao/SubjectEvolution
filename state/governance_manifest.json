@@ -62,14 +62,14 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
+    "id": "SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION",
     "type": "EXPERIMENT",
-    "status": "COMPLETE_SOURCE_REVIEW_EXISTING_SELECTION_OWNER_ADEQUATE_FRESH_SHARED_WORLD_PREREGISTRATION_ALLOWED",
-    "purpose": "v0.305 completes a zero-simulation source-first Selection review: existing ordinary reproduction/death/heredity owners are adequate; historical global cross-generation consequences do not yet qualify Selection. Next P0 preregisters a fresh shared-world role-neutral heritable-learning-structure relative-fitness contract with structure recoding, learning cut and inheritance cut; catalytic remains HOLD."
+    "status": "PREREGISTERED_FRESH_SHARED_WORLD_SELECTION_QUALIFICATION_NO_EXECUTION",
+    "purpose": "v0.306 freezes the fresh 48-arm shared-world Selection qualification target on 97001..97008 with role-neutral structure recoding, learning cut, inheritance cut and generation>=1 descendant-parent reproduction as the primary fitness endpoint. This commit runs zero simulation; exact execution is next P0 and catalytic remains HOLD."
   },
-  "active_experiment_id": "SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.305_Selection资格source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.306_shared_world_Selection资格预注册.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -265,7 +265,8 @@
     "DEC-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
     "DEC-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PREREGISTRATION",
     "DEC-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
-    "DEC-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW"
+    "DEC-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
+    "DEC-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

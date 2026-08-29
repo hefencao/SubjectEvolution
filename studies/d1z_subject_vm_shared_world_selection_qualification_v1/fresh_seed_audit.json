@@ -1,0 +1,32 @@
+{
+  "schema": "se-fresh-seed-audit-v1",
+  "candidate_seeds": [
+    97001,
+    97002,
+    97003,
+    97004,
+    97005,
+    97006,
+    97007,
+    97008
+  ],
+  "cohorts": {
+    "A": [
+      97001,
+      97002,
+      97003,
+      97004
+    ],
+    "B": [
+      97005,
+      97006,
+      97007,
+      97008
+    ]
+  },
+  "sources_scanned": "state/**/*.json + studies/**/*.json seed-labelled integer fields",
+  "seed_fields_scanned": 11415,
+  "collisions": [],
+  "all_candidate_seeds_unused": true,
+  "audit_boundary": "Mechanical pre-target scan only; no historical outcome data read."
+}

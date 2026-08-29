@@ -699,7 +699,7 @@ def test_general_lifetime_learning_qualification_result_remains_development_qual
     assert by_id["HYP-SUBNNGENLEARN-D-SELECTION"]["status"] == "NOT_TESTED_SELECTION_REMAINS_HOLD_NEXT_SOURCE_REVIEW"
     assert by_id["HYP-SUBNNGENLEARN-E-IDENTIFIABILITY"]["status"] == "STRICT_Q1_Q5_IDENTIFIABILITY_QUALIFIED_0_INVALID_RAW_RECOMPUTE_MATCH"
 
-def test_selection_qualification_source_review_is_active_and_keeps_selection_natural() -> None:
+def test_selection_qualification_source_review_remains_frozen_parent() -> None:
     manifest = _json("state/governance_manifest.json")
     experiments_doc = _json("state/experiment_registry.json")
     decisions_doc = _json("state/decision_ledger.json")
@@ -712,10 +712,8 @@ def test_selection_qualification_source_review_is_active_and_keeps_selection_nat
     exp_id = "SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW"
     source = "docs/迭代/v0.305_Selection资格source-first审查.md"
     exp = experiments[exp_id]
-    assert manifest["active_experiment_id"] == exp_id == experiments_doc["active_experiment_id"]
-    assert manifest["active_task"]["id"] == exp_id
-    assert manifest["active_task"]["status"] == exp["status"]
-    assert manifest["active_iteration_source"] == source == exp["source_doc"]
+    assert exp["source_doc"] == source
+    assert exp["next_experiment_ids"] == ["SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION"]
     assert exp["status"] == "COMPLETE_SOURCE_REVIEW_EXISTING_SELECTION_OWNER_ADEQUATE_FRESH_SHARED_WORLD_PREREGISTRATION_ALLOWED"
     assert exp["evidence_class"] == "CONTRACT_REVIEW"
     assert exp["new_mechanism"] is False
@@ -761,14 +759,94 @@ def test_selection_qualification_source_review_is_active_and_keeps_selection_nat
     assert decisions[dec]["status"] == "SOURCE_REVIEW_COMPLETE_EXISTING_SELECTION_OWNER_ADEQUATE_FRESH_PREREGISTRATION_AUTHORIZED"
     assert dec in manifest["active_decision_ids"]
 
-    issue = next(item for item in hypotheses_doc["issues"] if item["issue_id"] == "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"] == "ACTIVE_EXISTING_SELECTION_OWNER_ADEQUATE_FRESH_SHARED_WORLD_PREREGISTRATION_ALLOWED"
-    classes = {item["class"] for item in issue["competing_explanations"]}
-    assert classes == set(CANONICAL_FAILURE_CLASSES)
-    by_id = {item["id"]: item for item in issue["competing_explanations"]}
-    assert by_id["HYP-SUBNNSELECT-B-OWNER"]["status"] == "EXISTING_ORDINARY_REPRODUCTION_DEATH_HEREDITY_OWNER_ADEQUATE_NO_NEW_SELECTOR"
-    assert by_id["HYP-SUBNNSELECT-D-SELECTION"]["status"] == "GLOBAL_CROSS_GENERATION_CONSEQUENCE_SUPPORTED_SHARED_WORLD_RELATIVE_FITNESS_QUALIFICATION_PENDING"
-    assert by_id["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"] == "FUTURE_STRUCTURE_RECODING_LEARNING_CUT_INHERITANCE_CUT_STABLE_PARENTAGE_REQUIRED"
+
+
+def test_shared_world_selection_preregistration_is_active_and_frozen() -> None:
+    manifest = _json("state/governance_manifest.json")
+    experiments_doc = _json("state/experiment_registry.json")
+    decisions_doc = _json("state/decision_ledger.json")
+    evidence_doc = _json("state/evidence_ledger.json")
+    hypotheses_doc = _json("state/hypothesis_ledger.json")
+    experiments = {item["id"]: item for item in experiments_doc["experiments"]}
+    decisions = {item["id"]: item for item in decisions_doc["decisions"]}
+    evidence = {item["id"]: item for item in evidence_doc["evidence"]}
+
+    exp_id = "SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION"
+    source = "docs/迭代/v0.306_shared_world_Selection资格预注册.md"
+    target_path = "studies/d1z_subject_vm_shared_world_selection_qualification_v1/target.json"
+    target_sha = "73325a4dce862e07f0aceb153d23efd5e807628511c51d2d0cf0175f23d87441"
+    exp = experiments[exp_id]
+    assert manifest["active_experiment_id"] == exp_id == experiments_doc["active_experiment_id"]
+    assert manifest["active_task"]["id"] == exp_id
+    assert manifest["active_task"]["status"] == exp["status"]
+    assert manifest["active_iteration_source"] == source == exp["source_doc"]
+    assert exp["status"] == "PREREGISTERED_FRESH_SHARED_WORLD_SELECTION_QUALIFICATION_NO_EXECUTION"
+    assert exp["new_mechanism"] is False
+    assert exp["fresh_seeds"] == list(range(97001,97009))
+    protocol = exp["protocol"]
+    assert protocol["target_path"] == target_path
+    assert protocol["target_identity"] == target_sha
+    assert protocol["fresh_seeds"] == list(range(97001,97009))
+    assert protocol["cohorts"] == {"A":list(range(97001,97005)),"B":list(range(97005,97009))}
+    assert protocol["ticks_per_arm"] == 256
+    assert protocol["thought_event_capacity_per_subject"] == 64
+    assert protocol["thought_event_retention_ticks"] == 48
+    assert protocol["planned_arm_runs"] == 48
+    assert len(protocol["conditions"]) == 6
+    assert protocol["factorial"] == {
+        "mappings":["original","pair_swap"],
+        "mechanisms":["intact","feedback_plasticity_write_cut","structural_inheritance_cut"],
+        "founder_pairing":"adjacent sorted stable lineage IDs",
+        "founder_pair_count":12,
+    }
+    assert protocol["primary_fitness_endpoint"] == "accepted reproduction events whose real parent generation >=1, grouped by stable founder lineage"
+    pair=protocol["pair_contract"]
+    assert pair["identified_label"] == "HERITABLE_LEARNING_STRUCTURE_SELECTION_IDENTIFIED"
+    assert "strictly precedes" in pair["S3"]
+    assert "structure-oriented" in pair["S4"]
+    assert "learning cut" in pair["S5"]
+    assert "inheritance cut" in pair["S6"]
+    repeat=protocol["panel_repeatability"]
+    assert repeat["rule"] == "PREDECLARED_DISJOINT_FRESH_COHORT_RECURRENCE"
+    assert repeat["historical_rate_threshold_applied"] is False
+    execution=protocol["execution_contract"]
+    assert execution["arm_process_isolation"] is True
+    assert execution["max_workers_allowed"] == [0,16]
+    assert execution["worker_count_scientific_identity"] is False
+    assert execution["runner_assesses_science"] is False
+    assert execution["independent_raw_only_assessment"] is True
+    assert execution["partial_resume_or_rerun"] is False
+    assert protocol["observer_feedback_to_subject"] is False
+    assert protocol["designer_fitness_or_reward"] is False
+    assert protocol["acquired_learned_state_heredity"] is False
+    assert protocol["selection_gate_status"] == "PREREGISTERED_EXECUTION_PENDING"
+    assert protocol["catalytic_screening_status"] == "HOLD_SELECTION_RESULT_PENDING"
+    assert protocol["next_p0"] == "EXECUTE_FROZEN_SHARED_WORLD_SELECTION_QUALIFICATION"
+
+    target = _json(target_path)
+    assert target["canonical_sha256"] == target_sha
+    assert target["panel"]["arm_count"] == 48
+    assert target["panel"]["seeds"] == list(range(97001,97009))
+    assert target["fitness_contract"]["primary_endpoint"] == "descendant_parent_births"
+    assert target["fitness_contract"]["observer_fields_feed_back"] is False
+    assert target["factorial_contract"]["structure_mapping"]["owner_world_genotype_dynamic_or_acquired_state_swapped"] is False
+    assert target["execution_contract"]["max_workers_allowed"] == [0,16]
+
+    evid="EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION"
+    dec="DEC-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION"
+    assert evidence[evid]["status"] == "FROZEN_FRESH_SHARED_WORLD_SELECTION_TARGET_NO_EXECUTION"
+    assert evidence[evid]["simulation_runs"] == 0
+    assert evidence[evid]["target_identity"] == target_sha
+    assert decisions[dec]["status"] == "PREREGISTRATION_COMPLETE_FROZEN_FRESH_EXECUTION_SEPARATE_UNIT"
+    assert dec in manifest["active_decision_ids"]
+
+    issue=next(item for item in hypotheses_doc["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
+    assert issue["status"] == "ACTIVE_FRESH_SHARED_WORLD_SELECTION_QUALIFICATION_PREREGISTERED_EXECUTION_PENDING"
+    assert {item["class"] for item in issue["competing_explanations"]} == set(CANONICAL_FAILURE_CLASSES)
+    by_id={item["id"]:item for item in issue["competing_explanations"]}
+    assert by_id["HYP-SUBNNSELECT-B-OWNER"]["status"] == "EXISTING_SELECTION_OWNER_FROZEN_NO_NEW_SELECTOR_EXECUTION_PENDING"
+    assert by_id["HYP-SUBNNSELECT-D-SELECTION"]["status"] == "FROZEN_SHARED_WORLD_STRUCTURE_FITNESS_S1_S6_EXECUTION_PENDING"
+    assert by_id["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"] == "FROZEN_PAIR_SWAP_LEARNING_CUT_INHERITANCE_CUT_IDENTIFIABILITY_EXECUTION_PENDING"
 
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:
