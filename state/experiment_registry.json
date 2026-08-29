@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY",
+  "active_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -6096,6 +6096,105 @@
       "stop_first_enforced": true,
       "formal_evidence": false,
       "result_summary": "Current-machine recovery audit has not recovered the v0.287 per-seed raw panel from the configured external result root, /tmp, or targeted shell-history records. This blocks reproducible substrate comparison only; it is not a scientific negative and does not authorize rerunning 94001..94016.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW"
+      ]
+    },
+    {
+      "id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
+      "status": "COMPLETE_SOURCE_REVIEW_PREDICATES_FROZEN_FRESH_DIAGNOSTIC_NOT_YET_PREREGISTERED",
+      "evidence_class": "CONTRACT_REVIEW",
+      "source_doc": "docs/迭代/v0.289_Learning_substrate可观测前提source-first审查.md",
+      "purpose": "在 v0.287 raw 当前机器不可恢复且禁止重跑 observed seeds 的前提下，只从冻结 runner/observer source 定义未来 fresh diagnostic 可预注册的 A/B/E substrate observability predicates；不创建 target、不运行 simulation。",
+      "stop_conditions": [
+        "Do not rerun or execute observed v0.287 sources 94001..94016; simulation runs authorized in this unit are zero.",
+        "Do not use v0.287 identified seed IDs, first-divergent ticks, success differences or the aggregate 4/16 result to choose predicates/windows/thresholds.",
+        "Do not freeze fresh seeds, horizon, sample size or a new Learning threshold in this source-review unit.",
+        "Do not change shared runtime, E4/E5/E6, world, policy, graph initializer, capacity/retention or ordinary feedback.",
+        "Do not interpret A/B/E observability as C-value, D-selection, Learning qualification, Selection progress or catalytic authorization."
+      ],
+      "support_conditions": [
+        "Frozen base observer records candidate rows and ordinary successes per tick without feedback.",
+        "Learning runner adds operation audit plus E6 scheduling/carrier/lifecycle accounting snapshots per tick.",
+        "Frozen summarizer uses final values plus consecutive-tick deltas/histograms and preserves joint opportunity and lifecycle counters.",
+        "Frozen pair assessor verifies same initial graph, cut-zero isolation, intact binding, tick-signature divergence and behavior manifestation mechanically.",
+        "A later fresh diagnostic must separately preregister fixed windows, seeds/horizon and project-external raw identity/persistence before any outcome is observed."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNE6LEARN-A-EXPOSURE",
+        "HYP-SUBNNE6LEARN-B-OWNER",
+        "HYP-SUBNNE6LEARN-C-VALUE",
+        "HYP-SUBNNE6LEARN-D-SELECTION",
+        "HYP-SUBNNE6LEARN-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "source-first contract review and observer identifiability only; no shared-runtime mechanism or experiment execution",
+      "protocol": {
+        "mode": "source-first-observability-review-only",
+        "parent_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY",
+        "review_sources": [
+          "docs/迭代/v0.288_Learning_substrate证据恢复与可识别性治理.md",
+          "studies/d1z_subject_vm_e6_learning_gate_qualification_v1/contract.py",
+          "studies/d1z_subject_vm_e6_learning_gate_qualification_v1/run_probe.py",
+          "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py"
+        ],
+        "simulation_runs_authorized": 0,
+        "observed_sources_forbidden_to_rerun": [
+          94001,
+          94002,
+          94003,
+          94004,
+          94005,
+          94006,
+          94007,
+          94008,
+          94009,
+          94010,
+          94011,
+          94012,
+          94013,
+          94014,
+          94015,
+          94016
+        ],
+        "fresh_target_created": false,
+        "fresh_seeds_frozen": false,
+        "fresh_horizon_frozen": false,
+        "learning_gate_retry_authorized": false,
+        "fresh_diagnostic_preregistration_authorized": true,
+        "predicate_families": {
+          "A_exposure": [
+            "A1_JOINT_OPPORTUNITY",
+            "A2_BINDING_OPPORTUNITY"
+          ],
+          "B_owner_lifecycle": [
+            "B1_STAGE_CONVERSION",
+            "B2_CONSUMPTION_CONVERSION"
+          ],
+          "E_identifiability": [
+            "E1_PAIR_IDENTITY",
+            "E2_RAW_COMPLETENESS",
+            "E3_RECOVERY_MANIFEST",
+            "E4_OUTCOME_SEPARATION"
+          ]
+        },
+        "next_preregistration_must_freeze": [
+          "fresh non-overlapping seeds",
+          "fixed horizon and outcome-independent early window(s)",
+          "mechanical A/B/E assessor and stop-first rules",
+          "intact versus e6_binding_cut as the only arm difference",
+          "project-external output locator plus per-arm raw identity and panel SHA persistence",
+          "diagnostic-only interpretation with no v0.287 8/16 threshold reuse or sample rescue"
+        ]
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER",
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "Current-machine raw recovery remains unavailable after a bounded final sweep, so retrospective v0.287 substrate comparison stays blocked. Source-first review confirms the existing recording-only observer is sufficient to preregister A exposure-opportunity, B lifecycle-conversion and E identity/raw-persistence predicates without runtime changes. A separate fresh diagnostic may now be designed, but no fresh target or run is authorized here.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

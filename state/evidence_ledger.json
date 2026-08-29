@@ -4288,6 +4288,27 @@
       "frozen_target_sha256": "27992092e9f4cbddc7120d0b0ac26bb5c6becffa44b0cdae7cf0df4b825db7f1",
       "frozen_panel_sha256": "41c91a0f9eb021d78427307665041c8f2434eedadce1a92f59f14064d970c0c7",
       "claim_boundary": "Governance/recovery blocker only. No substrate mechanism claim, no Learning negative/qualification update, no seed rerun, no Selection progress and no catalytic authorization. Recovery success would only permit a separate observer-side analysis unit."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
+      "experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
+      "class": "CONTRACT_REVIEW",
+      "status": "COMPLETE_SOURCE_REVIEW_OBSERVABILITY_PREDICATES_FROZEN",
+      "summary": "A bounded final recovery sweep found no v0.287 learning-gate raw/report candidate in the configured external result root, /tmp, /var/tmp, AgentDock records or shell history; no simulation was run and this is not a scientific negative. Source audit of the frozen base observer, learning runner and assessor establishes that existing recording-only fields are sufficient to preregister A1/A2 exposure opportunity, B1/B2 lifecycle conversion, and E1-E4 pair identity/raw completeness/recovery-manifest/outcome-separation predicates without shared-runtime changes.",
+      "artifacts": [
+        "docs/迭代/v0.289_Learning_substrate可观测前提source-first审查.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER",
+        "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL"
+      ],
+      "reviewed_sources": [
+        "studies/d1z_subject_vm_e6_learning_gate_qualification_v1/contract.py",
+        "studies/d1z_subject_vm_e6_learning_gate_qualification_v1/run_probe.py",
+        "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py"
+      ],
+      "simulation_runs": 0,
+      "claim_boundary": "Contract/source review only. Retrospective v0.287 raw remains unavailable; no substrate mechanism is selected, no Learning result changes, no fresh diagnostic is executed, no Selection progress and no catalytic authorization. The only promotion is permission to preregister a separate fresh explanation-discriminating diagnostic with persistent raw identity."
     }
   ]
 }

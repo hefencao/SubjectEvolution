@@ -2714,6 +2714,19 @@
         "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER"
       ],
       "source_doc": "docs/迭代/v0.288_Learning_substrate证据恢复与可识别性治理.md",
+      "next_experiment_ids": [
+        "SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW"
+      ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
+      "status": "SOURCE_REVIEW_COMPLETE_FRESH_DIAGNOSTIC_PREREGISTRATION_AUTHORIZED",
+      "decision": "接受 v0.289 source-first observability review：current-machine v0.287 raw recovery 仍 unavailable，故 retrospective substrate comparison 不恢复；但冻结 runner/observer 已足够预先判别 A1/A2 exposure opportunity、B1/B2 lifecycle conversion 与 E1-E4 identity/raw persistence。据此允许下一独立单元 preregister fresh explanation-discriminating diagnostic；本单元不创建 target、不选 fresh seeds/ticks、不运行 simulation，不得复用 v0.287 8/16 Learning threshold。Learning 保持 undecided，Selection/catalytic HOLD。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER",
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW"
+      ],
+      "source_doc": "docs/迭代/v0.289_Learning_substrate可观测前提source-first审查.md",
       "next_experiment_ids": []
     }
   ]

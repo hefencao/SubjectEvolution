@@ -57,7 +57,7 @@ def test_current_sequence_matches_registry_and_preserves_frozen_prediction_progr
     assert by_id["PRED-G0"]["new_mechanism"] is False
 
 
-def test_learning_recovery_is_current_and_cannot_rerun_frozen_panel() -> None:
+def test_learning_observability_review_is_current_and_preserves_no_rerun_contract() -> None:
     manifest = _json("state/governance_manifest.json")
     experiments_doc = _json("state/experiment_registry.json")
     decisions_doc = _json("state/decision_ledger.json")
@@ -66,33 +66,56 @@ def test_learning_recovery_is_current_and_cannot_rerun_frozen_panel() -> None:
     decisions = {item["id"]: item for item in decisions_doc["decisions"]}
     evidence = {item["id"]: item for item in evidence_doc["evidence"]}
 
-    active_id = "SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY"
-    source_doc = "docs/迭代/v0.288_Learning_substrate证据恢复与可识别性治理.md"
-    frozen_parent = experiments["SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION"]
+    recovery_id = "SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY"
+    active_id = "SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW"
+    source_doc = "docs/迭代/v0.289_Learning_substrate可观测前提source-first审查.md"
+    recovery = experiments[recovery_id]
     active = experiments[active_id]
 
     assert manifest["active_experiment_id"] == active_id
     assert experiments_doc["active_experiment_id"] == active_id
     assert manifest["active_iteration_source"] == source_doc == active["source_doc"]
-    assert manifest["active_research_line"] == "SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY"
-    assert frozen_parent["next_experiment_ids"] == [active_id]
-    assert decisions["DEC-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL"]["next_experiment_ids"] == [active_id]
-    assert decisions["DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY"]["status"] == (
-        "ACTIVE_RECOVERY_BLOCKED_RAW_UNAVAILABLE"
+    assert manifest["active_research_line"] == "SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW"
+    assert recovery["next_experiment_ids"] == [active_id]
+    assert decisions["DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY"]["next_experiment_ids"] == [active_id]
+    assert decisions["DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW"]["status"] == (
+        "SOURCE_REVIEW_COMPLETE_FRESH_DIAGNOSTIC_PREREGISTRATION_AUTHORIZED"
     )
     assert evidence["EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER"]["status"] == (
         "CURRENT_MACHINE_RAW_NOT_RECOVERED_ANALYSIS_BLOCKED"
     )
+    assert evidence["EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW"]["status"] == (
+        "COMPLETE_SOURCE_REVIEW_OBSERVABILITY_PREDICATES_FROZEN"
+    )
+
+    frozen_seeds = list(range(94001, 94017))
+    recovery_protocol = recovery["protocol"]
+    assert recovery["status"] == "BLOCKED_RAW_EVIDENCE_UNAVAILABLE"
+    assert recovery_protocol["simulation_runs_authorized"] == 0
+    assert recovery_protocol["observed_sources_forbidden_to_rerun"] == frozen_seeds
 
     protocol = active["protocol"]
-    frozen_seeds = list(range(94001, 94017))
-    assert active["status"] == "BLOCKED_RAW_EVIDENCE_UNAVAILABLE"
-    assert protocol["mode"] == "existing-artifact-recovery-only"
+    assert active["status"] == (
+        "COMPLETE_SOURCE_REVIEW_PREDICATES_FROZEN_FRESH_DIAGNOSTIC_NOT_YET_PREREGISTERED"
+    )
+    assert protocol["mode"] == "source-first-observability-review-only"
     assert protocol["simulation_runs_authorized"] == 0
-    assert protocol["frozen_seeds"] == frozen_seeds
     assert protocol["observed_sources_forbidden_to_rerun"] == frozen_seeds
-    assert protocol["observer_analysis_authorized_before_identity_verification"] is False
-    assert protocol["fresh_diagnostic_requires_separate_preregistration"] is True
+    assert protocol["fresh_target_created"] is False
+    assert protocol["fresh_seeds_frozen"] is False
+    assert protocol["fresh_horizon_frozen"] is False
+    assert protocol["learning_gate_retry_authorized"] is False
+    assert protocol["fresh_diagnostic_preregistration_authorized"] is True
+    assert protocol["predicate_families"] == {
+        "A_exposure": ["A1_JOINT_OPPORTUNITY", "A2_BINDING_OPPORTUNITY"],
+        "B_owner_lifecycle": ["B1_STAGE_CONVERSION", "B2_CONSUMPTION_CONVERSION"],
+        "E_identifiability": [
+            "E1_PAIR_IDENTITY",
+            "E2_RAW_COMPLETENESS",
+            "E3_RECOVERY_MANIFEST",
+            "E4_OUTCOME_SEPARATION",
+        ],
+    }
 
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:

@@ -39,6 +39,7 @@
     "docs/迭代/v0.269_自然lifetime_plasticity因果cut合同.md",
     "docs/迭代/v0.287_Learning门资格判定面板合同.md",
     "docs/迭代/v0.288_Learning_substrate证据恢复与可识别性治理.md",
+    "docs/迭代/v0.289_Learning_substrate可观测前提source-first审查.md",
     "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md"
   ],
   "required_machine_state": [
@@ -48,16 +49,16 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY",
+  "active_research_line": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
   "active_task": {
-    "id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY",
+    "id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
     "type": "EXPERIMENT",
-    "status": "BLOCKED_RAW_EVIDENCE_UNAVAILABLE",
-    "purpose": "恢复并验证 v0.287 已有 raw 后再做 observer-side substrate comparison；当前机器 raw 未恢复，禁止重跑 observed seeds 与 aggregate-only 机制推断。"
+    "status": "COMPLETE_SOURCE_REVIEW_PREDICATES_FROZEN_FRESH_DIAGNOSTIC_NOT_YET_PREREGISTERED",
+    "purpose": "冻结未来 fresh Learning substrate diagnostic 的 A/B/E observability predicates 与 raw identity contract；v0.287 retrospective raw 仍 unavailable，本单元零 simulation。"
   },
-  "active_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY",
+  "active_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.288_Learning_substrate证据恢复与可识别性治理.md",
+  "active_iteration_source": "docs/迭代/v0.289_Learning_substrate可观测前提source-first审查.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -236,7 +237,8 @@
     "DEC-SUBJECT-NN-E6-EXPOSURE-GATE-QUALIFICATION-PANEL",
     "DEC-SUBJECT-NN-E6-EXPOSURE-GATE-QUALIFIED",
     "DEC-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
-    "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY"
+    "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY",
+    "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

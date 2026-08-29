@@ -3911,70 +3911,69 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-E6-LEARNING-SUBSTRATE-IDENTIFIABILITY",
-      "status": "ACTIVE",
+      "status": "ACTIVE_RETROSPECTIVE_RAW_BLOCKED_FRESH_DIAGNOSTIC_PREDICATES_FROZEN",
       "question": "v0.287 的 4 个 identified pair 与 12 个 non-identified pair 由哪些 observer-visible substrate 前提区分，且能否在不重跑已观察 source 的前提下从冻结 raw 机械恢复并判别？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNE6LEARN-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "RAW_REQUIRED_NOT_INFERABLE_FROM_AGGREGATE",
-          "statement": "identified/non-identified 可能在 natural joint context、E4 matched、lifecycle staged/consumed 的时机、持续性或有效机会量上不同；v0.287 compact summary 不足以判别，必须恢复 per-seed raw。",
+          "status": "SOURCE_FIRST_PREDICATES_FROZEN_FRESH_DIAGNOSTIC_PREREGISTRATION_ALLOWED",
+          "statement": "source-first review 冻结 A1_JOINT_OPPORTUNITY 与 A2_BINDING_OPPORTUNITY：下一 fresh diagnostic 必须在 outcome-independent 固定早期窗口内机械记录 same-row joint opportunity 与 intact matched 正增量/first-positive window；若 causal-divergence 与 non-divergence pair 在这些预注册 opportunity 谓词上不分离，则 exposure-opportunity 主解释不获支持。当前不设阈值、不读 v0.287 raw、不据 4/16 选变量。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
-            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER"
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER",
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW"
           ],
-          "next_experiment_ids": [
-            "SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNE6LEARN-B-OWNER",
           "class": "B_owner_missing",
-          "status": "GLOBAL_OWNER_PRESENT_PER_SUBSTRATE_AVAILABILITY_UNRESOLVED",
-          "statement": "4 个 identified pair 排除 E6 owner 在全部 substrate 上全局缺失，但不同 source 的 carrier survival、owner identity continuity 与 matched→staged→consumed 可用性仍可能不同；需 per-seed lifecycle raw 判别。",
+          "status": "SOURCE_FIRST_LIFECYCLE_PREDICATES_FROZEN_FRESH_DIAGNOSTIC_PREREGISTRATION_ALLOWED",
+          "statement": "source-first review 冻结 B1_STAGE_CONVERSION 与 B2_CONSUMPTION_CONVERSION：下一 fresh diagnostic 在相同固定窗口记录 matched→staged、staged→consumed 增量及 remap/absent/dead/all-absent drop composition；只有 exposure opportunity 相当而 lifecycle 谓词随 causal outcome 分离时，owner/lifecycle availability 才获得 diagnostic support，不自动准入机制修改。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
-            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER"
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER",
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW"
           ],
-          "next_experiment_ids": [
-            "SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNE6LEARN-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "NOT_TESTED_AND_NOT_A_POSTHOC_SUBSTRATE_EXPLANATION",
-          "statement": "v0.287 只隔离身份绑定信用通道与 ordinary-success 行为显化，没有建立 Goal/reward/utility/usefulness/semantic value owner；本 recovery audit 不允许用 value 缺口对 4/16 作 post-hoc substrate 解释。",
+          "status": "NOT_TESTED_VALUE_NEUTRAL_SOURCE_REVIEW",
+          "statement": "本 source review 只冻结 opportunity/lifecycle/identity observer predicates，不建立 Goal/reward/utility/usefulness/semantic value owner；C-value 不能作为 v0.287 4/16 的 post-hoc substrate explanation，也不在下一 fresh Learning diagnostic 中自动测试。",
           "evidence_ids": [
-            "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL"
+            "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNE6LEARN-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "NOT_TESTED_LIFETIME_QUALIFICATION_ONLY",
-          "statement": "v0.287 是 lifetime paired Learning qualification，不是 fitness/selection qualification；Selection pressure 不能解释 L1 failure，也不能由 identified behavior difference 推导，Selection/catalytic 继续独立 HOLD。",
+          "status": "NOT_TESTED_NON_SELECTION_SOURCE_REVIEW",
+          "statement": "本 source review 与允许设计的 fresh Learning diagnostic 都不冻结 fitness、selection coefficient、跨代 enrichment 或 catalytic qualification；D-selection 与 Learning substrate identifiability 保持独立。",
           "evidence_ids": [
-            "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL"
+            "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNE6LEARN-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "ACTIVE_RAW_EVIDENCE_RECOVERY_BLOCKER",
-          "statement": "当前机器没有恢复身份可复验的 v0.287 per-seed raw，因此无法对同一冻结 panel 的 identified/non-identified substrate 做机械可重建比较；compact result 足以保留门结论，但不足以形成新的 substrate explanation。",
+          "status": "RETROSPECTIVE_RAW_BLOCKED_FUTURE_IDENTIFIABILITY_PREDICATES_FROZEN",
+          "statement": "v0.287 retrospective per-seed raw 在当前机器仍不可恢复，因此旧 panel 的 identified/non-identified substrate comparison 继续不可复验；但 source-first review 已冻结 E1_PAIR_IDENTITY、E2_RAW_COMPLETENESS、E3_RECOVERY_MANIFEST、E4_OUTCOME_SEPARATION，足以让下一独立 fresh diagnostic 在运行前做到身份完整、raw 可恢复且 predicate/outcome 分离。满足 E 只表示可分析，不支持 A/B 本身。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
-            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER"
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER",
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW"
           ],
-          "next_experiment_ids": [
-            "SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY"
-          ]
+          "next_experiment_ids": []
         }
       ],
-      "note": "v0.288 把 current-machine raw recovery 状态登记为分析可识别性 blocker，不改变 v0.287 Learning undecided 结论。禁止重跑 94001..94016、禁止 aggregate-only 机制推断；恢复成功只授权另立 observer-only analysis，恢复失败不构成科学 negative。"
+      "note": "v0.289 bounded final recovery sweep 仍未恢复 v0.287 raw，因此旧 panel 的 retrospective substrate comparison 保持 blocked；同时 source-first review 在不读取 outcome、不运行 simulation 的前提下冻结 A1/A2、B1/B2、E1-E4。下一合法动作是独立 preregistration 一个与 94001..94016 不重叠的 fresh explanation-discriminating diagnostic；不得复用 v0.287 8/16 threshold 或追加样本救结果。Learning undecided，Selection/catalytic HOLD。"
     }
   ],
   "mechanism_proposals": [
