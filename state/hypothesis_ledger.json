@@ -4124,14 +4124,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_EXACT_FIRST_WRITE_BRANCH_IDENTIFIABILITY_REVIEW_COMPLETE_FRESH_PREREGISTRATION_ALLOWED",
+      "status": "ACTIVE_EXACT_FIRST_WRITE_BRANCH_TARGET_FROZEN_EXECUTION_PENDING",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "FIRST_WRITE_IS_OUTCOME_INDEPENDENT_BRANCH_OPPORTUNITY_NO_HISTORICAL_RATE_THRESHOLD",
-          "statement": "Future exact branch uses the first naturally occurring feedback-plasticity write as a pre-outcome treatment opportunity; no-write can be opportunity-censored in the mediation study without using historical rates.",
+          "status": "FRESH_FIRST_WRITE_OPPORTUNITY_TARGET_FROZEN_NO_HISTORICAL_RATE_THRESHOLD",
+          "statement": "The frozen fresh target uses the first naturally occurring feedback-plasticity write within an independently justified 128-tick search horizon; no-write is opportunity-censored and no v0.316 rate/identity is used.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
@@ -4147,15 +4147,16 @@
             "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
             "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL",
-            "EVID-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW",
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_SIMULATION_CLONE_AND_LEARNED_STATE_OWNERS_ADEQUATE_NO_NEW_RUNTIME_OWNER",
-          "statement": "Trusted Simulation.clone plus existing learned-delta storage are sufficient to create an exact post-first-write counterfactual branch; no new runtime owner or neural route is required.",
+          "status": "EXACT_CLONE_LEARNED_DELTA_OWNER_CONTRACT_FROZEN_NO_NEW_RUNTIME_OWNER",
+          "statement": "Trusted Simulation.clone and existing learned-delta storage are frozen as the exact branch/treatment owners; no new runtime owner or neural route is added.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4169,15 +4170,16 @@
             "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
             "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL",
-            "EVID-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW",
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "EXACT_BRANCH_INTERVENTION_VALUE_NEUTRAL_NO_DESIGNER_FITNESS",
-          "statement": "The admitted branch intervention only restores learned arrays to their pre-write value; it reads no future reward, correct action, fitness or lineage success and never feeds branch diagnosis into Subject/world.",
+          "status": "VALUE_NEUTRAL_EXACT_BRANCH_TARGET_FROZEN_NO_DESIGNER_FITNESS",
+          "statement": "Neutral restores only treated learned arrays to their exact pre-write values and reads no future reward/correct Action/fitness; branch observations never feed Subject/world.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4191,15 +4193,16 @@
             "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
             "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL",
-            "EVID-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW",
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_HOLD_EXACT_BRANCH_LEARNING_TO_FITNESS_MEDIATION_NOT_YET_QUALIFIED",
-          "statement": "Selection remains HOLD until a fresh exact-branch mediation panel demonstrates recurrent treated-owner intent→reproduction consequence and is later integrated with heredity/fitness evidence under its own frozen contract.",
+          "status": "SELECTION_HOLD_EXACT_BRANCH_MEDIATION_EXECUTION_PENDING",
+          "statement": "Selection remains HOLD while the fresh exact-branch mediation target awaits independent execution; even a positive panel would require later integration with heredity/fitness evidence.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4216,15 +4219,16 @@
             "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
             "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL",
-            "EVID-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW",
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "EXACT_FIRST_WRITE_BRANCH_ADMITTED_OWNER_LOCAL_REINTERPRETATION_REJECTED",
-          "statement": "Old owner-local reinterpretation is confounded after unrelated shared-world divergence. Exact branching immediately after first write restores a common causal origin; first manifestation is canonical-intent divergence by a treated owner, while resolution-only differences are downstream, not M2.",
+          "status": "EXACT_FIRST_WRITE_BRANCH_IDENTIFIABILITY_TARGET_FROZEN_EXECUTION_PENDING",
+          "statement": "The frozen design starts both branches from one exact post-first-write world state and admits only treated-owner canonical-intent first divergence; resolution-only and cross-owner stitching are excluded by contract.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4238,12 +4242,13 @@
             "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
             "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL",
-            "EVID-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW",
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.315 preregistration: fresh stable-owner M0–M4 Learning→fitness mediation target frozen, simulation=0; Selection/catalytic HOLD pending separate execution."
+      "note": "v0.318 preregistration: exact first-write full-world Learning→fitness branch target frozen at 97d9bf1a…dbbc96b; fresh 97901..97916, 128/256 horizons, synthetic 14/14, simulation=0; Selection/catalytic HOLD pending separate execution."
     }
   ],
   "mechanism_proposals": [

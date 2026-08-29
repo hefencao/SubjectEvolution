@@ -3055,6 +3055,17 @@
       ],
       "source_doc": "docs/迭代/v0.317_first_divergence_owner_identifiability_source-first审查.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-PREREGISTRATION",
+      "status": "PREREGISTRATION_COMPLETE_EXACT_FIRST_WRITE_BRANCH_EXECUTION_SEPARATE_UNIT",
+      "decision": "Freeze v0.318 exact first-write full-world branch target at canonical SHA 97d9bf1ad5f24db2ae5a9cc4658489bc8943fd0a463a9d2c2c7419b96dbbc96b: fresh 97901..97916, two eight-seed cohorts, natural first-write search <=128 ticks, trusted learned/neutral Simulation.clone boundary at write-tick end, neutral learned-delta-only rollback, 256-tick follow-up, canonical-intent-only B2 and same-owner B3/B4. Synthetic contract 14/14, simulation=0. Do not alter frozen source identities or execute in this commit; Selection/catalytic remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW"
+      ],
+      "source_doc": "docs/迭代/v0.318_exact_first_write_branch_Learning_to_fitness资格预注册.md",
+      "next_experiment_ids": []
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -9085,6 +9085,148 @@
         "EVID-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW"
       ],
       "result_summary": "Source review preserves v0.316 invalidity but rejects owner-local reinterpretation on already-diverged worlds. Because feedback writes happen after current action potentials and Simulation.clone provides exact semantic branching, the next identifiable design is an exact branch at the end of first-write tick with only first-write owners learned deltas neutralized in one branch; first causal manifestation must be a treated-owner canonical intent divergence, not resolution-only."
+    },
+    {
+      "id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION",
+      "type": "PREREGISTRATION",
+      "status": "PREREGISTERED_FRESH_EXACT_FIRST_WRITE_BRANCH_NO_EXECUTION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze a fresh exact post-first-write full-world branch qualification for ordinary lifetime Learning→fitness mediation, using trusted Simulation.clone and value-neutral learned-delta rollback without reinterpreting 978xx or adding runtime/neural/fitness mechanisms.",
+      "parent_experiment_id": "SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW",
+      "source_doc": "docs/迭代/v0.318_exact_first_write_branch_Learning_to_fitness资格预注册.md",
+      "stop_conditions": [
+        "Preregistration commit runs zero simulations and does not execute 97901..97916.",
+        "Do not read, rerun or reassess 978xx and do not use v0.316 witness/invalid rates, identities or timings to choose seeds, horizons, thresholds or witness rules.",
+        "First-write branch boundary is fixed at end of first natural feedback-plasticity write tick; do not move the boundary after observing later Action/body/birth outcomes.",
+        "Neutral branch may restore only first-write treated owners node/edge learned deltas to exact pre-write arrays; all other semantic state and future Learning remain unchanged/enabled.",
+        "B2 is first post-branch global canonical-intent divergence only; resolution-only is downstream; first divergent owners must be a nonempty subset of treated owners.",
+        "B3/B4 must remain same-owner, partial/failed seeds cannot resume/rerun, assessor is single-use raw-only, Selection/catalytic remain HOLD."
+      ],
+      "support_conditions": [
+        "v0.317 source review admits exact first-write full-world branching and rejects owner-local reinterpretation on already-diverged shared worlds.",
+        "Feedback-plasticity write occurs after current action-potential computation and physical cost is disabled in this study, so the first-write tick outcome is pre-treatment for the learned delta.",
+        "Trusted Simulation.clone captures exact continuation semantic state and existing SubjectVM storage exposes the two lifetime learned-delta arrays for value-neutral rollback.",
+        "Fresh seeds 97901..97916 have zero exact-integer collision; two fixed eight-seed cohorts are frozen independently of v0.316 outcomes.",
+        "Source first-write search 128 reuses the qualified general Learning horizon; branch follow-up 256 reuses established cross-generation horizon.",
+        "Pure synthetic contract tests pass 14/14 without instantiating Simulation, including resolution exclusion, owner mismatch fail-close, cross-owner stitching rejection and intervention-scope checks."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "protocol": {
+        "mode": "fresh-exact-first-write-learning-fitness-branch-preregistration",
+        "parent_experiment_id": "SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW",
+        "runtime_baseline_version": "0.262.0",
+        "target_path": "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v1/target.json",
+        "target_identity": "97d9bf1ad5f24db2ae5a9cc4658489bc8943fd0a463a9d2c2c7419b96dbbc96b",
+        "target_file_sha256": "0203e7dd1b53a54198142b89098a46bf318b3312634771644342ad436517a969",
+        "source_identity_count": 26,
+        "fresh_seeds": [
+          97901,
+          97902,
+          97903,
+          97904,
+          97905,
+          97906,
+          97907,
+          97908,
+          97909,
+          97910,
+          97911,
+          97912,
+          97913,
+          97914,
+          97915,
+          97916
+        ],
+        "cohorts": {
+          "A": [
+            97901,
+            97902,
+            97903,
+            97904,
+            97905,
+            97906,
+            97907,
+            97908
+          ],
+          "B": [
+            97909,
+            97910,
+            97911,
+            97912,
+            97913,
+            97914,
+            97915,
+            97916
+          ]
+        },
+        "source_search_ticks": 128,
+        "branch_followup_ticks": 256,
+        "initial_entities": 24,
+        "max_entities": 64,
+        "thought_event_capacity_per_subject": 64,
+        "thought_event_retention_ticks": 48,
+        "preregistration_simulation_runs": 0,
+        "historical_978xx_raw_reassessment": false,
+        "synthetic_contract_tests_passed": 14,
+        "first_write_contract": {
+          "definition": "first source feedback-plasticity batch with updated node/edge or positive applied L1 delta",
+          "boundary": "END_OF_FIRST_WRITE_TICK_AFTER_WORLD_SETTLEMENT",
+          "treatment_owner_set": "ALL_STABLE_OWNERS_WRITTEN_ON_FIRST_WRITE_RECORD",
+          "nonbranchable_written_owner": "CENSOR_NO_SURVIVOR_SUBSETTING"
+        },
+        "branch_contract": {
+          "clone_api": "TRUSTED_SIMULATION_CLONE",
+          "branches": [
+            "learned",
+            "neutral"
+          ],
+          "neutral_intervention": "RESTORE_ONLY_TREATED_NODE_AND_EDGE_LEARNED_DELTAS_TO_EXACT_PREWRITE_ARRAYS",
+          "all_other_semantic_state_exact": true,
+          "future_learning_enabled_both_branches": true,
+          "observer_or_branch_feedback_to_source": false
+        },
+        "qualification_contract": {
+          "B0": "exact branch boundary and treatment owner integrity",
+          "B1": "exact clones; neutral learned-array-only rollback; future Learning enabled",
+          "B2": "first post-branch GLOBAL CANONICAL INTENT divergence; resolution-only excluded; divergent owners subset treated owners",
+          "B3": "same B2 owner reproduction-relevant energy/fertility/REPRODUCE eligibility/probability difference; indirect ordinary Action routes allowed",
+          "B4": "same B2 owner exact accepted-parent difference via last_birth_allocation; cross-owner stitching forbidden",
+          "B5": "both fresh cohorts require >=1 evaluable and >=1 identified; any invalid seed fails closed panel"
+        },
+        "resolution_fields_downstream_only": true,
+        "different_owner_stitching_forbidden": true,
+        "execution_contract": {
+          "seed_process_isolation": true,
+          "max_workers_allowed": [
+            0,
+            16
+          ],
+          "max_workers_zero_semantics": "auto=min(16,cpu_count,seed_count)",
+          "worker_count_scientific_identity": false,
+          "partial_resume_or_rerun": false,
+          "runner_assesses_science": false,
+          "independent_raw_only_assessment": true,
+          "single_use_result_root": true,
+          "result_subdir": "subject_vm_exact_first_write_learning_fitness_branch_v1"
+        },
+        "observer_feedback_to_subject": false,
+        "designer_fitness_or_reward": false,
+        "new_neural_capability": false,
+        "selection_gate_status": "HOLD_EXACT_BRANCH_MEDIATION_EXECUTION_PENDING",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "EXECUTE_FRESH_EXACT_FIRST_WRITE_BRANCH_LEARNING_FITNESS_MEDIATION"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-PREREGISTRATION"
+      ],
+      "result_summary": "PREREGISTERED_ONLY; simulation=0; exact target frozen; execution and single-use assessment are separate governed units."
     }
   ]
 }

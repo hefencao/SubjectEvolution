@@ -64,14 +64,14 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW",
+    "id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION",
     "type": "EXPERIMENT",
-    "status": "COMPLETE_SOURCE_REVIEW_EXACT_FIRST_WRITE_BRANCH_PREREGISTRATION_ALLOWED",
-    "purpose": "Zero-simulation source review preserves v0.316 invalidity, rejects owner-local reinterpretation on already-diverged worlds, and admits a fresh exact first-write full-world branch design using trusted Simulation.clone and value-neutral learned-delta neutralization."
+    "status": "PREREGISTERED_FRESH_EXACT_FIRST_WRITE_BRANCH_NO_EXECUTION",
+    "purpose": "Frozen v0.318 fresh exact first-write full-world Learning→fitness branch target; simulation=0. Next legal action is a separate governed execution of the exact target, with process isolation/max-workers 0 or 16 and single-use raw-only assessment."
   },
-  "active_experiment_id": "SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.317_first_divergence_owner_identifiability_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.318_exact_first_write_branch_Learning_to_fitness资格预注册.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -279,7 +279,8 @@
     "DEC-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
     "DEC-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION",
     "DEC-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL",
-    "DEC-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW"
+    "DEC-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW",
+    "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-PREREGISTRATION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

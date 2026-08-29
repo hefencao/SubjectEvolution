@@ -1,0 +1,279 @@
+{
+  "schema": "se-subject-vm-exact-first-write-learning-fitness-target-v1",
+  "study_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION",
+  "evidence_class": "QUALIFICATION",
+  "parent_experiment_id": "SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW",
+  "question": "Does a naturally produced first lifetime learned-state update, isolated at an exact same-world branch boundary, causally change a treated stable owner's canonical intent and later accepted reproductive contribution, recurrent across fresh cohorts?",
+  "panel": {
+    "cohorts": {
+      "A": [
+        97901,
+        97902,
+        97903,
+        97904,
+        97905,
+        97906,
+        97907,
+        97908
+      ],
+      "B": [
+        97909,
+        97910,
+        97911,
+        97912,
+        97913,
+        97914,
+        97915,
+        97916
+      ]
+    },
+    "seeds": [
+      97901,
+      97902,
+      97903,
+      97904,
+      97905,
+      97906,
+      97907,
+      97908,
+      97909,
+      97910,
+      97911,
+      97912,
+      97913,
+      97914,
+      97915,
+      97916
+    ],
+    "source_search_ticks": 128,
+    "branch_followup_ticks": 256,
+    "initial_entities": 24,
+    "max_entities": 64,
+    "seed_task_count": 16,
+    "budget_basis": "16 fresh source tasks fit one explicit max-workers=16 process wave; two equal 8-seed cohorts are frozen for recurrence. Source search 128 reuses the qualified general Learning horizon; branch follow-up 256 reuses established cross-generation horizon. None derives from v0.316 witness/invalid rates or identities."
+  },
+  "lifecycle_preflight": {
+    "thought_event_capacity_per_subject": 64,
+    "thought_event_retention_ticks": 48
+  },
+  "source_contract": {
+    "ordinary_natural_feedback_plasticity": true,
+    "e6_binding_or_consumption": false,
+    "feedback_plasticity_physical_cost_enabled": false,
+    "first_write_definition": "first source step whose SubjectVM feedback-plasticity batch updates >=1 node/edge or applies positive L1 delta",
+    "first_write_is_pre_outcome_branch_anchor": true,
+    "no_write_within_search_horizon": "CENSOR_NO_FIRST_WRITE_OPPORTUNITY",
+    "written_owner_not_branchable_at_boundary": "CENSOR_FIRST_WRITE_OWNER_NOT_BRANCHABLE_NO_SURVIVOR_SUBSETTING"
+  },
+  "branch_contract": {
+    "boundary": "end of first-write tick after world settlement",
+    "clone_api": "Simulation.clone trusted semantic paired-counterfactual clone",
+    "branches": [
+      "learned",
+      "neutral"
+    ],
+    "treated_owner_set": "all stable owners written on first-write record",
+    "neutral_intervention": "restore only treated owners node_learned_bias_delta and edge_learned_forward_gate_delta to exact pre-write arrays",
+    "all_other_semantic_state_exact_before_intervention": true,
+    "intervention_changes_only_learned_arrays": true,
+    "future_feedback_plasticity_enabled_both_branches": true,
+    "branch_result_feedback_to_source": false
+  },
+  "qualification_contract": {
+    "B0": "exact branch boundary and treatment owner integrity",
+    "B1": "learned/neutral clones exact before intervention; neutral changes only treated learned arrays to pre-write state; future Learning remains enabled",
+    "B2": "first post-branch GLOBAL CANONICAL INTENT divergence only; resolution-only is not manifestation; first divergent owner set must be nonempty subset of treated owners",
+    "B3": "same B2 owner differs in reproduction-relevant body/policy state; indirect ordinary HARVEST/MOVE routes allowed",
+    "B4": "same B2 owner differs in exact accepted reproduction via last_birth_allocation; cross-owner stitching forbidden",
+    "B5": "each fresh cohort requires >=1 evaluable and >=1 identified seed; invalid seeds fail-close panel",
+    "effect_floor": "ZERO_ONLY_NO_HISTORICAL_RATE_OR_MAGNITUDE_THRESHOLD"
+  },
+  "canonical_intent_signature": [
+    "owner_entity_id",
+    "owner_subject_id",
+    "final_action",
+    "controller_kind",
+    "target_index",
+    "target_entity_id",
+    "direction_x",
+    "direction_y",
+    "argument_coordinates",
+    "argument_values"
+  ],
+  "resolution_fields_are_downstream_only": true,
+  "pre_intent_world_body_equality_required": true,
+  "different_owner_stitching_forbidden": true,
+  "panel_contract": {
+    "censors": [
+      "CENSOR_NO_FIRST_WRITE_OPPORTUNITY",
+      "CENSOR_FIRST_WRITE_OWNER_NOT_BRANCHABLE"
+    ],
+    "invalids": [
+      "INVALID_EMPTY_OR_DUPLICATE_TREATMENT_OWNER_SET",
+      "INVALID_TREATMENT_OWNER_COUNT",
+      "INVALID_TREATMENT_WRITE_SET_MISMATCH",
+      "INVALID_BRANCH_CLONE_IDENTITY",
+      "INVALID_INTERVENTION_SCOPE",
+      "INVALID_FUTURE_LEARNING_DISABLED",
+      "INVALID_PREINTENT_WORLD_DIVERGENCE",
+      "FIRST_INTENT_DIVERGENCE_OWNER_MISMATCH"
+    ],
+    "each_cohort_requires_evaluable_seed": true,
+    "each_cohort_requires_identified_seed": true,
+    "identified_rate": "DESCRIPTIVE_ONLY",
+    "success_label": "REPEATABLE_EXACT_FIRST_WRITE_LEARNING_TO_FITNESS_BRANCH"
+  },
+  "execution_contract": {
+    "seed_process_isolation": true,
+    "max_workers_allowed": [
+      0,
+      16
+    ],
+    "max_workers_zero_semantics": "auto=min(16,cpu_count,seed_count)",
+    "worker_count_scientific_identity": false,
+    "single_use_result_root": true,
+    "first_child_failure_terminates_active_children": true,
+    "partial_resume_or_rerun": false,
+    "runner_scientific_assessment": false,
+    "independent_raw_only_assessment": true,
+    "result_subdir": "subject_vm_exact_first_write_learning_fitness_branch_v1"
+  },
+  "historical_boundary": {
+    "v0316": "frozen INVALID_FAIL_CLOSED; no 978xx raw reassessment or rule rescue",
+    "selection": "HOLD",
+    "catalytic": "HOLD"
+  },
+  "fresh_seed_audit": {
+    "schema": "se-fresh-seed-audit-v1",
+    "candidate_seeds": [
+      97901,
+      97902,
+      97903,
+      97904,
+      97905,
+      97906,
+      97907,
+      97908,
+      97909,
+      97910,
+      97911,
+      97912,
+      97913,
+      97914,
+      97915,
+      97916
+    ],
+    "collisions": [],
+    "all_candidate_seeds_unused": true,
+    "audit_method": "PCRE2 exact integer-token scan over state/docs/studies/tests/configs/src/scripts/pyproject.toml before v0.318 files were created",
+    "historical_outcome_used": false
+  },
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.317_first_divergence_owner_identifiability_source-first审查.md",
+      "sha256": "a515cbe78d8a3775f6accc52aa1aa89bba714525571b52588247a0fab75b82c9"
+    },
+    {
+      "path": "docs/迭代/v0.318_exact_first_write_branch_Learning_to_fitness资格预注册.md",
+      "sha256": "15568464b1e4f6f05302442de29eb9bf7d25abfe7a8fa0c61d03e5b8853501ac"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v1/README.md",
+      "sha256": "404f67264bf78372183f58ec011295fa194b60af208bdbeccee7e2a55be17138"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "e8203cfc4f43e798cf3a6dcca2b9d00467edb9acffa7e14c4ec9702e0b03d2a8"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v1/contract.py",
+      "sha256": "26d9d32c5aec7ba19030dd0b1f043c78b043ca83f2723ac92428df21742e54a7"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v1/run_probe.py",
+      "sha256": "50c6f3ed91fbdd2cb528fec495ac6fcd9ff2827330c08f9bc40b9bdaf1545ffc"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v1/run_panel.py",
+      "sha256": "0291795c7909da8ccbabb4df8fac27601bcd8589351b3d468da4945021d49f75"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v1/independent_assessment.py",
+      "sha256": "0edd0c47ae219ca141bd03ff0614e044c98416faefd76b58086b9ff54735decb"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v1/study.json",
+      "sha256": "5b79d2f9e6c20bab8ea724fdb1e75b6856719341bd0b8713499dc276de7675ac"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v1/fresh_seed_audit.json",
+      "sha256": "179b3ea7f3c02ab25c299ede541db1c51405a729fbb661bb79a4971fce7c7919"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v1/test_contract.py",
+      "sha256": "ca6ace102ca58f021acb6d1e4b4cccc0a2e7469dec225df2e61fda1039d026ed"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    },
+    {
+      "path": "configs/mvp_small.json",
+      "sha256": "89bba7e45ab9d33390aa5e38f795282b2fcce60ec06c7d3b157b10b606e236a0"
+    },
+    {
+      "path": "src/se/cfg.py",
+      "sha256": "5f58d11c1208842a683c6252a315944979130f78831d8ad73937cb16b527391d"
+    },
+    {
+      "path": "src/se/policy.py",
+      "sha256": "42e73bb3dac8117e56158ef82534cd66e42c279c33137298413eeced0cd157c9"
+    },
+    {
+      "path": "src/se/execution.py",
+      "sha256": "048477e1b2c4fc886b2b8292b1087f939fe8324ae1471e94c79c4c4b69d64053"
+    },
+    {
+      "path": "src/se/runtime/reproduction.py",
+      "sha256": "34f69982ed0fba347e2b4a8b4d9c9bd34ff0915daa72429cee632ff6b539d16e"
+    },
+    {
+      "path": "src/se/runtime/state.py",
+      "sha256": "d7f13cd9fb6b82cac78893a498c70b132fb87cb8b2094c7d6ab74d96c4d55644"
+    },
+    {
+      "path": "src/se/runtime/sim.py",
+      "sha256": "d515bcb677c387b27081544924786d3973bacb5db1c67981004581e1e3ee5973"
+    },
+    {
+      "path": "src/se/runtime/checkpointing.py",
+      "sha256": "3db5e584c16f53e0779276030658d25397647907b0156776741df9e345a39656"
+    },
+    {
+      "path": "src/se/runtime/harvest_commit.py",
+      "sha256": "0d3adddc0fe0d228ff3ce69cf220486aa654e37002463905485e9d910acf2fc4"
+    },
+    {
+      "path": "src/se/runtime/subject_vm_activation.py",
+      "sha256": "70e6a05f2c5ed46aed10279f1d6244f63b5dfe748c800e8b8f4cddec40fa845d"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "d281c4091bb078ef0765a2aadd8d2f8a30735208dc151023599274c0bffd257b"
+    },
+    {
+      "path": "src/se/subject_vm/activation.py",
+      "sha256": "92f4e72ecac819bfaf7a72888420f2512fee648c4bc34358dc5952d1173d73e1"
+    },
+    {
+      "path": "src/se/subject_vm/feedback_plasticity.py",
+      "sha256": "b440d8318c357135c8d7567417435fca85ddd0a1d51f50d96a2a02c2556ccada"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "40475695bc46ac6dd459a5db88669e01ffb123c65daea66badfd59f1adabbf04"
+    }
+  ],
+  "claim_boundary": "Passing qualifies only exact-branch Learning-to-fitness owner mediation. It does not alone qualify Selection or catalytic screening and introduces no new neural/reward/fitness mechanism.",
+  "canonical_sha256": "97d9bf1ad5f24db2ae5a9cc4658489bc8943fd0a463a9d2c2c7419b96dbbc96b"
+}

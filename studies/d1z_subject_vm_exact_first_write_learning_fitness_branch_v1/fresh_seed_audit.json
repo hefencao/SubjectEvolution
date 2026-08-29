@@ -1,0 +1,8 @@
+{
+  "schema": "se-fresh-seed-audit-v1",
+  "candidate_seeds": [97901,97902,97903,97904,97905,97906,97907,97908,97909,97910,97911,97912,97913,97914,97915,97916],
+  "collisions": [],
+  "all_candidate_seeds_unused": true,
+  "audit_method": "PCRE2 exact integer-token scan over state/docs/studies/tests/configs/src/scripts/pyproject.toml before v0.318 files were created",
+  "historical_outcome_used": false
+}
