@@ -1,0 +1,276 @@
+{
+  "schema": "se-subject-vm-learning-fitness-owner-mediation-target-v1",
+  "study_id": "SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION",
+  "evidence_class": "QUALIFICATION",
+  "parent_experiment_id": "SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
+  "question": "Can existing ordinary lifetime Learning causally reach same-stable-owner accepted reproductive contribution through an auditable M0-M4 prefix-causal path, recurrent across two fresh cohorts?",
+  "panel": {
+    "cohorts": {
+      "A": [
+        97801,
+        97802,
+        97803,
+        97804,
+        97805,
+        97806,
+        97807,
+        97808
+      ],
+      "B": [
+        97809,
+        97810,
+        97811,
+        97812,
+        97813,
+        97814,
+        97815,
+        97816
+      ]
+    },
+    "seeds": [
+      97801,
+      97802,
+      97803,
+      97804,
+      97805,
+      97806,
+      97807,
+      97808,
+      97809,
+      97810,
+      97811,
+      97812,
+      97813,
+      97814,
+      97815,
+      97816
+    ],
+    "conditions": [
+      "intact",
+      "feedback_plasticity_write_cut"
+    ],
+    "ticks_per_arm": 256,
+    "initial_entities": 24,
+    "max_entities": 64,
+    "planned_arm_runs": 32,
+    "budget_basis": "16 fresh pair tasks fit explicit max-workers=16 scheduling; two equal 8-pair cohorts are frozen for recurrence; 256 ticks reuses established cross-generation horizon; none derives from v0.313 outcomes"
+  },
+  "lifecycle_preflight": {
+    "thought_event_capacity_per_subject": 64,
+    "thought_event_retention_ticks": 48,
+    "basis": "reuse established lifecycle-safe 64/48 contract"
+  },
+  "configuration_contract": {
+    "existing_feedback_plasticity_only": true,
+    "feedback_plasticity_write_cut_only": true,
+    "e6_binding_or_consumption_required": false,
+    "designer_reward_or_correct_action": false,
+    "shared_runtime_change": false
+  },
+  "owner_contract": {
+    "key": "stable entity_id + subject_id",
+    "M0": "first intact write; paired canonical Action/world signatures identical through write record inclusive; cut zero",
+    "M1": "strict-later same owner present both arms with learned-state difference",
+    "M2": "first post-write canonical Action/world-resolution divergence carried by M1 owner; policy-selected Action equals final intent; any ordinary Action allowed",
+    "M3": "same owner reproduction-specific trajectory diverges in eligibility, eligible probability, REPRODUCE final intent/resolution, or accepted-birth state; body state fully recorded",
+    "M4": "same owner accepted-parent state differs via exact last_birth_allocation; owner remains aligned through witness",
+    "owner_loss_before_M4": "no mediation claim; never removes a primary Selection block in later integrated studies",
+    "different_owner_stitching_forbidden": true
+  },
+  "observer_contract": {
+    "per_tick_pre_owner": [
+      "entity_id",
+      "subject_id",
+      "lineage_id",
+      "generation",
+      "learned_state_sha256",
+      "learned_l1",
+      "energy",
+      "fertility",
+      "reproduction_requirement"
+    ],
+    "policy": [
+      "energy_feature",
+      "fertility_feature",
+      "reproduction_eligible",
+      "reproduction_probability",
+      "policy_selected_action"
+    ],
+    "canonical": [
+      "intent_id",
+      "final_action",
+      "controller_kind",
+      "resolution_success",
+      "failure_reason",
+      "resource_delta",
+      "internal_resource_delta",
+      "energy_cost"
+    ],
+    "post_owner": [
+      "learned_state_sha256",
+      "learned_l1",
+      "energy",
+      "fertility"
+    ],
+    "fitness": [
+      "accepted_parent_entity_id",
+      "accepted_parent_subject_id"
+    ],
+    "observer_feedback_to_subject": false
+  },
+  "panel_contract": {
+    "no_write_or_no_owner_reentry": "CENSOR_OPPORTUNITY_NOT_NEGATIVE",
+    "evaluable_without_complete_bridge": "NOT_IDENTIFIED",
+    "invalid_first_divergence_owner_mismatch": "FAIL_CLOSED",
+    "each_cohort_requires_evaluable_pair": true,
+    "each_cohort_requires_identified_pair": true,
+    "success_label": "REPEATABLE_STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION",
+    "identified_rate": "DESCRIPTIVE_ONLY",
+    "no_historical_rate_or_magnitude_threshold": true
+  },
+  "execution_contract": {
+    "pair_process_isolation": true,
+    "max_workers_allowed": [
+      0,
+      16
+    ],
+    "max_workers_zero_semantics": "auto=min(16,cpu_count,pair_count)",
+    "worker_count_scientific_identity": false,
+    "single_use_result_root": true,
+    "first_child_failure_terminates_active_children": true,
+    "partial_resume_or_rerun": false,
+    "runner_scientific_assessment": false,
+    "independent_raw_only_assessment": true,
+    "result_subdir": "subject_vm_learning_fitness_owner_mediation_v1"
+  },
+  "historical_boundary": {
+    "v0313": "frozen 64-arm 2x2 result with recurrent DeltaL_H 0/24; no raw reassessment or threshold fitting",
+    "selection": "HOLD",
+    "catalytic": "HOLD"
+  },
+  "fresh_seed_audit": {
+    "schema": "se-fresh-seed-audit-v1",
+    "candidate_seeds": [
+      97801,
+      97802,
+      97803,
+      97804,
+      97805,
+      97806,
+      97807,
+      97808,
+      97809,
+      97810,
+      97811,
+      97812,
+      97813,
+      97814,
+      97815,
+      97816
+    ],
+    "collisions": [],
+    "all_candidate_seeds_unused": true,
+    "audit_method": "PCRE2 exact integer token scan over state/docs/studies/tests/src/configs/pyproject before freeze; substring-only 279780215 was explicitly excluded as non-token",
+    "historical_outcomes_used": false
+  },
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.314_Learning_to_fitness_owner_mediation_source-first审查.md",
+      "sha256": "4daea8565a8a61509dbf9b23b26cfa32f81f0cde6f66d57ac8e526404ca3de8a"
+    },
+    {
+      "path": "docs/迭代/v0.315_Learning_to_fitness_stable_owner资格预注册.md",
+      "sha256": "476b199f576211559352fbc6c84234248f2aa2d97a653f5204f739291b8d16e9"
+    },
+    {
+      "path": "studies/d1z_subject_vm_learning_fitness_owner_mediation_v1/README.md",
+      "sha256": "97ecb7dcf979cf97ee8b6ced7081b2f9d8839c2759126e0de92e2aaad919abfe"
+    },
+    {
+      "path": "studies/d1z_subject_vm_learning_fitness_owner_mediation_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "cdafeb5117098ad33d736e126ee1512a6a0ac2f9bfc26415ca43f97f96c00674"
+    },
+    {
+      "path": "studies/d1z_subject_vm_learning_fitness_owner_mediation_v1/contract.py",
+      "sha256": "cf7573f6f4d92ab65936e7b8b945e89ed5036e25224b3ee29c822e40c3f67bef"
+    },
+    {
+      "path": "studies/d1z_subject_vm_learning_fitness_owner_mediation_v1/run_probe.py",
+      "sha256": "50f36c460c36299a96a0557476c323e4da6891ce4400000e3ac36999c1d13a33"
+    },
+    {
+      "path": "studies/d1z_subject_vm_learning_fitness_owner_mediation_v1/run_panel.py",
+      "sha256": "beb2fd10af3ad428b22e93989c1ade4fa06ca2e39e0a18884222764f1b459d83"
+    },
+    {
+      "path": "studies/d1z_subject_vm_learning_fitness_owner_mediation_v1/independent_assessment.py",
+      "sha256": "9e872e93faa66d424c195de814e0f779c6cae97c55a21d33549c1ef25f584a60"
+    },
+    {
+      "path": "studies/d1z_subject_vm_learning_fitness_owner_mediation_v1/study.json",
+      "sha256": "0842cfbd7f752606903b89473df01e74fe0ea9f73ff98cfd7315d8016c4e3ed4"
+    },
+    {
+      "path": "studies/d1z_subject_vm_learning_fitness_owner_mediation_v1/fresh_seed_audit.json",
+      "sha256": "1cdba56095c17d5a0723ccbbe4bdad6a9bcac7e8a3bfcc62a7246169884cb24b"
+    },
+    {
+      "path": "studies/d1z_subject_vm_learning_fitness_owner_mediation_v1/test_contract.py",
+      "sha256": "008906aa49a8fadf07407a78d89d48c025859c140d2f561412f4ce9706ff4c74"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    },
+    {
+      "path": "configs/mvp_small.json",
+      "sha256": "89bba7e45ab9d33390aa5e38f795282b2fcce60ec06c7d3b157b10b606e236a0"
+    },
+    {
+      "path": "src/se/cfg.py",
+      "sha256": "5f58d11c1208842a683c6252a315944979130f78831d8ad73937cb16b527391d"
+    },
+    {
+      "path": "src/se/policy.py",
+      "sha256": "42e73bb3dac8117e56158ef82534cd66e42c279c33137298413eeced0cd157c9"
+    },
+    {
+      "path": "src/se/execution.py",
+      "sha256": "048477e1b2c4fc886b2b8292b1087f939fe8324ae1471e94c79c4c4b69d64053"
+    },
+    {
+      "path": "src/se/runtime/reproduction.py",
+      "sha256": "34f69982ed0fba347e2b4a8b4d9c9bd34ff0915daa72429cee632ff6b539d16e"
+    },
+    {
+      "path": "src/se/runtime/state.py",
+      "sha256": "d7f13cd9fb6b82cac78893a498c70b132fb87cb8b2094c7d6ab74d96c4d55644"
+    },
+    {
+      "path": "src/se/runtime/sim.py",
+      "sha256": "d515bcb677c387b27081544924786d3973bacb5db1c67981004581e1e3ee5973"
+    },
+    {
+      "path": "src/se/runtime/harvest_commit.py",
+      "sha256": "0d3adddc0fe0d228ff3ce69cf220486aa654e37002463905485e9d910acf2fc4"
+    },
+    {
+      "path": "src/se/runtime/subject_vm_activation.py",
+      "sha256": "70e6a05f2c5ed46aed10279f1d6244f63b5dfe748c800e8b8f4cddec40fa845d"
+    },
+    {
+      "path": "src/se/subject_vm/activation.py",
+      "sha256": "92f4e72ecac819bfaf7a72888420f2512fee648c4bc34358dc5952d1173d73e1"
+    },
+    {
+      "path": "src/se/subject_vm/feedback_plasticity.py",
+      "sha256": "b440d8318c357135c8d7567417435fca85ddd0a1d51f50d96a2a02c2556ccada"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "40475695bc46ac6dd459a5db88669e01ffb123c65daea66badfd59f1adabbf04"
+    }
+  ],
+  "claim_boundary": "Learning-to-fitness owner mediation component only. Passing does not by itself qualify Selection or catalytic screening.",
+  "canonical_sha256": "8863209ded043d10bddce1e9669931bb6902123957d810367e6f499bfbd1be83"
+}

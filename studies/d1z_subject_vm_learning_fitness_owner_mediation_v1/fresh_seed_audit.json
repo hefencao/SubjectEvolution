@@ -1,0 +1,8 @@
+{
+  "schema": "se-fresh-seed-audit-v1",
+  "candidate_seeds": [97801,97802,97803,97804,97805,97806,97807,97808,97809,97810,97811,97812,97813,97814,97815,97816],
+  "collisions": [],
+  "all_candidate_seeds_unused": true,
+  "audit_method": "PCRE2 exact integer token scan over state/docs/studies/tests/src/configs/pyproject before freeze; substring-only 279780215 was explicitly excluded as non-token",
+  "historical_outcomes_used": false
+}

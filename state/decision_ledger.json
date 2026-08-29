@@ -3022,6 +3022,17 @@
       ],
       "source_doc": "docs/迭代/v0.314_Learning_to_fitness_owner_mediation_source-first审查.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION",
+      "status": "PREREGISTRATION_COMPLETE_STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION_EXECUTION_SEPARATE_UNIT",
+      "decision": "冻结 v0.315 fresh stable-owner Learning→fitness mediation target：97801..97816 两个 8-seed cohort，intact/write-cut 共32 arms×256 ticks；M0–M4 全部锁同 stable entity+subject，M2 允许任意 ordinary Action，M4 以 exact last_birth_allocation accepted parent为终点；observer nonfeedback，--max-workers 0/16，simulation=0。Selection/catalytic HOLD，执行另立单元。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW"
+      ],
+      "source_doc": "docs/迭代/v0.315_Learning_to_fitness_stable_owner资格预注册.md",
+      "next_experiment_ids": []
     }
   ]
 }

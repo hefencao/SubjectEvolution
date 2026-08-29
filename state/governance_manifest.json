@@ -64,14 +64,14 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
+    "id": "SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION",
     "type": "EXPERIMENT",
-    "status": "COMPLETE_SOURCE_REVIEW_EXISTING_CHAIN_ADEQUATE_OWNER_COLOCALIZED_MEDIATION_PREREGISTRATION_ALLOWED",
-    "purpose": "v0.314 source-first review: existing Learning→policy→resource/fertility→reproduction owners adequate; freeze stable-owner prefix-causal mediation design, simulation=0, Selection/catalytic HOLD."
+    "status": "PREREGISTERED_FRESH_STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION_NO_EXECUTION",
+    "purpose": "v0.315 frozen fresh stable-owner M0-M4 Learning-to-fitness mediation target; simulation=0; execution separate unit; Selection/catalytic HOLD."
   },
-  "active_experiment_id": "SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.314_Learning_to_fitness_owner_mediation_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.315_Learning_to_fitness_stable_owner资格预注册.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -276,7 +276,8 @@
     "DEC-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW",
     "DEC-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PREREGISTRATION",
     "DEC-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL",
-    "DEC-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW"
+    "DEC-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
+    "DEC-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

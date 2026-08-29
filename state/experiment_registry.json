@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -8797,6 +8797,156 @@
       "formal_evidence": false,
       "result_summary": "Source review finds no missing neural/policy/fitness actuator. Existing learned-state, ordinary Action/world, energy/fertility/reproduction and accepted-birth owners form a complete generic path, but v0.312 temporal evidence is aggregated by treatment structure index rather than one stable owner. A fresh stable-owner prefix-causal mediation qualification is allowed; simulation=0 and Selection/catalytic remain HOLD.",
       "development_seeds": [],
+      "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION",
+      "status": "PREREGISTERED_FRESH_STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION_NO_EXECUTION",
+      "evidence_class": "PREREGISTRATION_TARGET",
+      "source_doc": "docs/迭代/v0.315_Learning_to_fitness_stable_owner资格预注册.md",
+      "purpose": "Freeze a fresh stable-owner M0-M4 Learning-to-fitness mediation qualification target using paired intact/write-cut histories and read-only per-owner policy/body/birth observation; no simulation in this preregistration unit.",
+      "stop_conditions": [
+        "No simulation in this preregistration commit and no execution of fresh 97801..97816 arms.",
+        "Do not use v0.313 raw, pair identities or effect magnitudes to choose seeds, 256-tick horizon, cohort size, witness rule or threshold.",
+        "Do not modify shared runtime or add a neural/reward/fitness selector mechanism.",
+        "M0-M4 must use one stable entity_id+subject_id; no cross-owner stitching and no correct-Action requirement.",
+        "Write-cut must remain zero; owner/alignment/controller/source mismatch is fail-closed.",
+        "Future runner is process-isolated, max-workers 0/16 only, partial no-resume/rerun and assessor single-use."
+      ],
+      "support_conditions": [
+        "v0.314 source review confirms existing Learning->policy->world->energy/fertility->reproduction owners and observer surfaces are adequate.",
+        "Fresh seeds 97801..97816 have zero exact-integer collisions before freeze.",
+        "16 paired tasks, two fixed 8-seed cohorts and 256 ticks are frozen for execution/recurrence reasons independent of historical outcomes.",
+        "Synthetic M0-M4 contract passes 14/14 including indirect ordinary Action mediation and owner-stitching rejection.",
+        "Canonical target is source-pinned and live-verifies before any simulation."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "protocol": {
+        "mode": "fresh-stable-owner-learning-to-fitness-mediation-preregistration",
+        "parent_experiment_id": "SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
+        "runtime_baseline_version": "0.262.0",
+        "target_path": "studies/d1z_subject_vm_learning_fitness_owner_mediation_v1/target.json",
+        "target_identity": "8863209ded043d10bddce1e9669931bb6902123957d810367e6f499bfbd1be83",
+        "fresh_seeds": [
+          97801,
+          97802,
+          97803,
+          97804,
+          97805,
+          97806,
+          97807,
+          97808,
+          97809,
+          97810,
+          97811,
+          97812,
+          97813,
+          97814,
+          97815,
+          97816
+        ],
+        "cohorts": {
+          "A": [
+            97801,
+            97802,
+            97803,
+            97804,
+            97805,
+            97806,
+            97807,
+            97808
+          ],
+          "B": [
+            97809,
+            97810,
+            97811,
+            97812,
+            97813,
+            97814,
+            97815,
+            97816
+          ]
+        },
+        "conditions": [
+          "intact",
+          "feedback_plasticity_write_cut"
+        ],
+        "ticks_per_arm": 256,
+        "initial_entities": 24,
+        "max_entities": 64,
+        "thought_event_capacity_per_subject": 64,
+        "thought_event_retention_ticks": 48,
+        "planned_arm_runs": 32,
+        "preregistration_simulation_runs": 0,
+        "owner_key": "stable entity_id + subject_id",
+        "mediation_contract": {
+          "M0": "first intact write; paired ordinary canonical/world signature identical through first-write record inclusive; write-cut zero",
+          "M1": "strict-later same owner present both arms with intact-vs-cut learned-state difference",
+          "M2": "first post-write ordinary canonical Action/world-resolution divergence carried by M1 owner; any ordinary Action allowed; policy-selected matches final intent/controller provenance audited",
+          "M3": "same owner reproduction trajectory differs in eligibility, eligible probability, REPRODUCE final intent/resolution, or accepted-birth state; body state recorded",
+          "M4": "exact last_birth_allocation same-owner accepted-parent state differs while owner remains aligned"
+        },
+        "panel_contract": {
+          "no_write_or_no_owner_reentry": "CENSOR_OPPORTUNITY_NOT_NEGATIVE",
+          "invalid_first_divergence_owner_mismatch": "FAIL_CLOSED",
+          "each_cohort_requires_evaluable_pair": true,
+          "each_cohort_requires_identified_pair": true,
+          "success_label": "REPEATABLE_STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION",
+          "identified_rate": "DESCRIPTIVE_ONLY",
+          "historical_threshold": null
+        },
+        "execution_contract": {
+          "pair_process_isolation": true,
+          "max_workers_allowed": [
+            0,
+            16
+          ],
+          "max_workers_zero_semantics": "auto=min(16,cpu_count,pair_count)",
+          "worker_count_scientific_identity": false,
+          "runner_assesses_science": false,
+          "independent_raw_only_assessment": true,
+          "partial_resume_or_rerun": false,
+          "result_subdir": "subject_vm_learning_fitness_owner_mediation_v1"
+        },
+        "observer_feedback_to_subject": false,
+        "designer_fitness_or_reward": false,
+        "acquired_learned_state_heredity": false,
+        "selection_gate_status": "HOLD_OWNER_MEDIATION_EXECUTION_PENDING",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "EXECUTE_FROZEN_STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION_QUALIFICATION"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "Preregistered only: exact source-pinned 32-arm fresh stable-owner M0-M4 Learning-to-fitness mediation target; simulation=0. Selection/catalytic remain HOLD; execution is a separate governed unit.",
+      "development_seeds": [],
+      "fresh_seeds": [
+        97801,
+        97802,
+        97803,
+        97804,
+        97805,
+        97806,
+        97807,
+        97808,
+        97809,
+        97810,
+        97811,
+        97812,
+        97813,
+        97814,
+        97815,
+        97816
+      ],
       "next_experiment_ids": []
     }
   ]

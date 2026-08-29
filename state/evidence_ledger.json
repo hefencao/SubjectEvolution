@@ -4911,6 +4911,33 @@
         "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL",
         "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION",
+      "class": "PREREGISTRATION_TARGET",
+      "status": "FROZEN_FRESH_STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION_TARGET_NO_EXECUTION",
+      "summary": "Frozen fresh 16-pair/32-arm stable-owner M0-M4 Learning-to-fitness mediation target with paired intact/write-cut histories, exact owner/policy/body/birth observer and two predeclared cohorts.",
+      "artifacts": [
+        "docs/迭代/v0.315_Learning_to_fitness_stable_owner资格预注册.md",
+        "studies/d1z_subject_vm_learning_fitness_owner_mediation_v1/target.json",
+        "studies/d1z_subject_vm_learning_fitness_owner_mediation_v1/README.md",
+        "studies/d1z_subject_vm_learning_fitness_owner_mediation_v1/LOCAL_RUN_COMMANDS.md",
+        "studies/d1z_subject_vm_learning_fitness_owner_mediation_v1/contract.py",
+        "studies/d1z_subject_vm_learning_fitness_owner_mediation_v1/run_probe.py",
+        "studies/d1z_subject_vm_learning_fitness_owner_mediation_v1/run_panel.py",
+        "studies/d1z_subject_vm_learning_fitness_owner_mediation_v1/independent_assessment.py",
+        "studies/d1z_subject_vm_learning_fitness_owner_mediation_v1/study.json",
+        "studies/d1z_subject_vm_learning_fitness_owner_mediation_v1/fresh_seed_audit.json",
+        "studies/d1z_subject_vm_learning_fitness_owner_mediation_v1/test_contract.py"
+      ],
+      "target_identity": "8863209ded043d10bddce1e9669931bb6902123957d810367e6f499bfbd1be83",
+      "result": "PREREGISTERED_ONLY; simulation_runs=0; execution separate unit.",
+      "claim_boundary": "Mediation preregistration only; no Selection/catalytic qualification and no new runtime mechanism.",
+      "simulation_runs": 0,
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW"
+      ]
     }
   ]
 }

@@ -1145,65 +1145,96 @@ def test_selection_joint_mediation_2x2_result_remains_frozen_parent() -> None:
     assert dec in manifest["active_decision_ids"]
 
 
-def test_learning_to_fitness_mediation_review_is_active_and_freezes_stable_owner_prefix_contract() -> None:
+def test_learning_to_fitness_mediation_review_remains_frozen_parent() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    exp_id="SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW"
+    source="docs/迭代/v0.314_Learning_to_fitness_owner_mediation_source-first审查.md"
+    exp=experiments[exp_id]
+    assert manifest["active_experiment_id"]==experiments_doc["active_experiment_id"]
+    assert exp["source_doc"]==source
+    assert exp["status"]=="COMPLETE_SOURCE_REVIEW_EXISTING_CHAIN_ADEQUATE_OWNER_COLOCALIZED_MEDIATION_PREREGISTRATION_ALLOWED"
+    p=exp["protocol"]
+    assert p["simulation_runs_authorized"]==0 and p["shared_runtime_change"] is False
+    assert p["existing_learning_writer_read_owner_adequate"] is True
+    assert p["existing_policy_world_owner_adequate"] is True
+    assert p["existing_resource_fertility_reproduction_owner_adequate"] is True
+    assert p["v0312_structure_index_temporal_owner_colocalized"] is False
+    assert p["admitted_future_design"]=="STABLE_OWNER_PREFIX_CAUSAL_LEARNING_TO_FITNESS_MEDIATION"
+    assert set(p["future_mediation_stages"])=={"M0","M1","M2","M3","M4"}
+    assert p["candidate_verdicts"]["C3_DIRECT_REPRODUCE_LOGIT_ONLY"]=="NOT_ADMITTED_TOO_NARROW_EXCLUDES_ORDINARY_MULTISTEP_PATHS"
+    evid="EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW"
+    dec="DEC-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW"
+    assert evidence[evid]["simulation_runs"]==0
+    assert decisions[dec]["status"]=="SOURCE_REVIEW_COMPLETE_OWNER_COLOCALIZED_MEDIATION_PREREGISTRATION_AUTHORIZED"
+    assert dec in manifest["active_decision_ids"]
+
+
+def test_stable_owner_learning_fitness_mediation_preregistration_is_active_and_frozen() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
     evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
     decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
     hypotheses=_json("state/hypothesis_ledger.json")
-    exp_id="SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW"
-    source="docs/迭代/v0.314_Learning_to_fitness_owner_mediation_source-first审查.md"
+    exp_id="SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION"
+    source="docs/迭代/v0.315_Learning_to_fitness_stable_owner资格预注册.md"
+    target_path="studies/d1z_subject_vm_learning_fitness_owner_mediation_v1/target.json"
+    target_sha="8863209ded043d10bddce1e9669931bb6902123957d810367e6f499bfbd1be83"
     exp=experiments[exp_id]
     assert manifest["active_experiment_id"]==exp_id==experiments_doc["active_experiment_id"]
     assert manifest["active_task"]["id"]==exp_id and manifest["active_task"]["status"]==exp["status"]
     assert manifest["active_iteration_source"]==source==exp["source_doc"]
-    assert exp["status"]=="COMPLETE_SOURCE_REVIEW_EXISTING_CHAIN_ADEQUATE_OWNER_COLOCALIZED_MEDIATION_PREREGISTRATION_ALLOWED"
-    assert exp["evidence_class"]=="CONTRACT_REVIEW" and exp["new_mechanism"] is False
+    assert exp["status"]=="PREREGISTERED_FRESH_STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION_NO_EXECUTION"
+    assert exp["new_mechanism"] is False
     p=exp["protocol"]
-    assert p["simulation_runs_authorized"]==0 and p["shared_runtime_change"] is False
-    assert p["existing_learning_writer_read_owner_adequate"] is True
-    assert p["existing_policy_world_owner_adequate"] is True
-    assert p["existing_resource_fertility_reproduction_owner_adequate"] is True
-    assert p["existing_observer_surfaces_adequate"] is True and p["new_runtime_mechanism_authorized"] is False
-    assert p["v0312_structure_index_temporal_owner_colocalized"] is False
-    assert p["v0312_temporal_sidecar_boundary"]=="TREATMENT_STRUCTURE_INDEX_AGGREGATE_NOT_SAME_STABLE_OWNER"
-    assert p["admitted_future_design"]=="STABLE_OWNER_PREFIX_CAUSAL_LEARNING_TO_FITNESS_MEDIATION"
-    assert p["future_owner_key"].startswith("stable entity_id + subject_id")
-    route=p["source_route_map"]
-    assert "ordinary SubjectVM activation" in route["R1_learned_read"]
-    assert "canonical intent" in route["R2_canonical_action"]
-    assert "HARVEST directly changes energy/fertility" in route["R3_body_state"]
-    assert "fertility >= 0.5" in route["R4_reproduction_opportunity"]
-    assert "last_birth_allocation" in route["R5_fitness_consequence"]
-    stages=p["future_mediation_stages"]
-    assert set(stages)=={"M0","M1","M2","M3","M4"}
-    assert "first-write" in stages["M0"] and "write-cut remains zero" in stages["M0"]
-    assert "same owner exists in both arms" in stages["M1"]
-    assert "any ordinary Action allowed" in stages["M2"]
-    assert "energy, requirement, fertility, eligibility, reproduction probability" in stages["M3"]
-    assert "last_birth_allocation" in stages["M4"] and "never removes primary Selection block" in stages["M4"]
-    verdicts=p["candidate_verdicts"]
-    assert verdicts["C1_MORE_WORLDS_AGGREGATE_DELTAL_H"]=="NOT_ADMITTED_ENDPOINT_ONLY_NO_OWNER_MEDIATION"
-    assert verdicts["C2_STRUCTURE_INDEX_FIRST_LEARN_BEFORE_BIRTH"]=="DIAGNOSTIC_ONLY_NOT_STABLE_OWNER_COLOCALIZED"
-    assert verdicts["C3_DIRECT_REPRODUCE_LOGIT_ONLY"]=="NOT_ADMITTED_TOO_NARROW_EXCLUDES_ORDINARY_MULTISTEP_PATHS"
-    assert verdicts["C4_STABLE_OWNER_PREFIX_CAUSAL_FITNESS_BRIDGE"]=="ADMITTED_NEXT_DESIGN_FAMILY"
-    assert p["primary_selection_sample_policy"]=="ALL_PREDECLARED_BLOCKS_ITT_NO_POST_TREATMENT_CENSOR"
-    assert p["future_numeric_contract_status"]=="UNFROZEN_PREREGISTRATION_MUST_NOT_USE_V0313_OUTCOME_IDENTITIES_OR_MAGNITUDES"
-    assert p["selection_gate_status"]=="HOLD_LEARNING_TO_FITNESS_OWNER_MEDIATION_UNQUALIFIED"
+    assert p["target_path"]==target_path and p["target_identity"]==target_sha
+    assert p["fresh_seeds"]==list(range(97801,97817))
+    assert p["cohorts"]=={"A":list(range(97801,97809)),"B":list(range(97809,97817))}
+    assert p["conditions"]==["intact","feedback_plasticity_write_cut"]
+    assert p["ticks_per_arm"]==256 and p["planned_arm_runs"]==32 and p["preregistration_simulation_runs"]==0
+    assert p["owner_key"]=="stable entity_id + subject_id"
+    m=p["mediation_contract"]
+    assert set(m)=={"M0","M1","M2","M3","M4"}
+    assert "first-write record inclusive" in m["M0"] and "write-cut zero" in m["M0"]
+    assert "same owner present both arms" in m["M1"]
+    assert "any ordinary Action allowed" in m["M2"] and "controller provenance" in m["M2"]
+    assert "eligibility" in m["M3"] and "REPRODUCE" in m["M3"] and "body state" in m["M3"]
+    assert "last_birth_allocation" in m["M4"] and "same-owner accepted-parent" in m["M4"]
+    pc=p["panel_contract"]
+    assert pc["no_write_or_no_owner_reentry"]=="CENSOR_OPPORTUNITY_NOT_NEGATIVE"
+    assert pc["invalid_first_divergence_owner_mismatch"]=="FAIL_CLOSED"
+    assert pc["each_cohort_requires_evaluable_pair"] is True and pc["each_cohort_requires_identified_pair"] is True
+    assert pc["success_label"]=="REPEATABLE_STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION" and pc["historical_threshold"] is None
+    ex=p["execution_contract"]
+    assert ex["pair_process_isolation"] is True and ex["max_workers_allowed"]==[0,16]
+    assert ex["worker_count_scientific_identity"] is False and ex["runner_assesses_science"] is False
+    assert ex["independent_raw_only_assessment"] is True and ex["partial_resume_or_rerun"] is False
+    assert p["observer_feedback_to_subject"] is False and p["designer_fitness_or_reward"] is False and p["acquired_learned_state_heredity"] is False
+    assert p["selection_gate_status"]=="HOLD_OWNER_MEDIATION_EXECUTION_PENDING"
     assert p["catalytic_screening_status"]=="HOLD_SELECTION_GATE_OPEN"
-    assert p["next_p0"]=="PREREGISTER_FRESH_STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION_QUALIFICATION"
-    evid="EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW"
-    dec="DEC-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW"
-    assert evidence[evid]["status"]==exp["status"] and evidence[evid]["simulation_runs"]==0
-    assert decisions[dec]["status"]=="SOURCE_REVIEW_COMPLETE_OWNER_COLOCALIZED_MEDIATION_PREREGISTRATION_AUTHORIZED"
+    assert p["next_p0"]=="EXECUTE_FROZEN_STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION_QUALIFICATION"
+    target=_json(target_path)
+    assert target["canonical_sha256"]==target_sha
+    assert target["panel"]["seeds"]==list(range(97801,97817)) and target["panel"]["planned_arm_runs"]==32
+    assert target["owner_contract"]["different_owner_stitching_forbidden"] is True
+    assert target["owner_contract"]["M2"].endswith("any ordinary Action allowed")
+    assert target["execution_contract"]["max_workers_allowed"]==[0,16]
+    evid="EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION"
+    dec="DEC-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION"
+    assert evidence[evid]["status"]=="FROZEN_FRESH_STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION_TARGET_NO_EXECUTION"
+    assert evidence[evid]["simulation_runs"]==0 and evidence[evid]["target_identity"]==target_sha
+    assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION_EXECUTION_SEPARATE_UNIT"
     assert dec in manifest["active_decision_ids"]
     issue=next(x for x in hypotheses["issues"] if x["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_LEARNING_TO_FITNESS_OWNER_REVIEW_COMPLETE_FRESH_MEDIATION_PREREGISTRATION_ALLOWED"
+    assert issue["status"]=="ACTIVE_FRESH_STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION_PREREGISTERED_EXECUTION_PENDING"
     by={x["id"]:x for x in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_LEARNING_POLICY_RESOURCE_REPRODUCTION_OWNERS_ADEQUATE_NO_RUNTIME_MECHANISM"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION_NOT_YET_QUALIFIED"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="STRUCTURE_INDEX_TEMPORAL_AGGREGATION_NOT_OWNER_COLOCALIZED_STABLE_OWNER_PREFIX_CAUSAL_REDESIGN_REQUIRED"
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_OWNERS_REUSED_STABLE_OWNER_OBSERVER_FROZEN_NO_NEW_RUNTIME_MECHANISM"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION_EXECUTION_PENDING_SELECTION_HOLD"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="STABLE_OWNER_M0_M4_PREFIX_CAUSAL_TARGET_FROZEN_EXECUTION_PENDING"
 
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:

@@ -4124,14 +4124,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_LEARNING_TO_FITNESS_OWNER_REVIEW_COMPLETE_FRESH_MEDIATION_PREREGISTRATION_ALLOWED",
+      "status": "ACTIVE_FRESH_STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION_PREREGISTERED_EXECUTION_PENDING",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "OWNER_LEVEL_WRITE_REENTRY_AND_REPRODUCTION_OPPORTUNITY_MUST_BE_REPORTED_NO_PRIMARY_CENSOR",
-          "statement": "Future mediation must report owner-level write/reentry/reproduction opportunity, but absence may not filter the primary Selection block sample.",
+          "status": "FRESH_OWNER_MEDIATION_PANEL_FROZEN_NO_WRITE_AND_NO_REENTRY_CENSOR_RULE_PREDECLARED",
+          "statement": "Fresh owner-level mediation panel predeclares no-write/no-owner-reentry as opportunity censors while retaining full reporting.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
@@ -4144,15 +4144,16 @@
             "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW",
             "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL",
-            "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
+            "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_LEARNING_POLICY_RESOURCE_REPRODUCTION_OWNERS_ADEQUATE_NO_RUNTIME_MECHANISM",
-          "statement": "Existing learned-state writer/read, ordinary policy/world, resource/fertility and accepted-reproduction owners are adequate; the gap is observer co-localization, not a new runtime owner.",
+          "status": "EXISTING_OWNERS_REUSED_STABLE_OWNER_OBSERVER_FROZEN_NO_NEW_RUNTIME_MECHANISM",
+          "statement": "Existing Learning/policy/resource/reproduction owners are reused; only study-local read-only observer composition is added.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4163,15 +4164,16 @@
             "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW",
             "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL",
-            "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
+            "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "ORDINARY_RESOURCE_FERTILITY_REPRODUCTION_ONLY_NO_DESIGNER_FITNESS_OWNER",
-          "statement": "Learning-to-fitness mediation is defined only through ordinary body/resource/reproduction state and accepted birth; no designer fitness/value sign enters Subject/world.",
+          "status": "NO_DESIGNER_FITNESS_REWARD_OWNER_MEDIATION_TARGET_FROZEN",
+          "statement": "Frozen target observes ordinary energy/fertility/policy/birth only; no designer value or fitness selector enters Subject/world.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4182,15 +4184,16 @@
             "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW",
             "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL",
-            "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
+            "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_HOLD_STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION_NOT_YET_QUALIFIED",
-          "statement": "Selection remains HOLD until fresh evidence shows qualified Learning can causally reach same-owner reproductive contribution and later co-localizes with heritable structure fitness.",
+          "status": "STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION_EXECUTION_PENDING_SELECTION_HOLD",
+          "statement": "Selection remains HOLD pending fresh execution of the stable-owner M0-M4 mediation component and any later integrated hereditary-structure co-localization.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4204,15 +4207,16 @@
             "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW",
             "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL",
-            "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
+            "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "STRUCTURE_INDEX_TEMPORAL_AGGREGATION_NOT_OWNER_COLOCALIZED_STABLE_OWNER_PREFIX_CAUSAL_REDESIGN_REQUIRED",
-          "statement": "v0.312 learn-before-birth timing is treatment-structure aggregated. Final mediation identifiability requires M0–M4 on one stable entity+subject, with final canonical intent/controller provenance and exact accepted parent identity.",
+          "status": "STABLE_OWNER_M0_M4_PREFIX_CAUSAL_TARGET_FROZEN_EXECUTION_PENDING",
+          "statement": "Owner-level write/read/first ordinary divergence/reproduction trajectory/accepted-birth identities are frozen in one source-pinned target; execution pending.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4223,12 +4227,13 @@
             "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW",
             "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL",
-            "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
+            "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.314 simulation=0 source review: existing generic Learning→policy→body/reproduction chain is adequate. Remaining gap is stable-owner prefix-causal mediation observability; fresh M0–M4 preregistration allowed. Selection/catalytic HOLD."
+      "note": "v0.315 preregistration: fresh stable-owner M0–M4 Learning→fitness mediation target frozen, simulation=0; Selection/catalytic HOLD pending separate execution."
     }
   ],
   "mechanism_proposals": [
