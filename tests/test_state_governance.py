@@ -57,7 +57,7 @@ def test_current_sequence_matches_registry_and_preserves_frozen_prediction_progr
     assert by_id["PRED-G0"]["new_mechanism"] is False
 
 
-def test_learning_substrate_diagnostic_halts_fail_closed_on_partial_runtime_abort() -> None:
+def test_learning_substrate_halt_is_preserved_while_id_repair_is_active() -> None:
     manifest = _json("state/governance_manifest.json")
     experiments_doc = _json("state/experiment_registry.json")
     decisions_doc = _json("state/decision_ledger.json")
@@ -66,64 +66,60 @@ def test_learning_substrate_diagnostic_halts_fail_closed_on_partial_runtime_abor
     decisions = {item["id"]: item for item in decisions_doc["decisions"]}
     evidence = {item["id"]: item for item in evidence_doc["evidence"]}
 
-    active_id = "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC"
+    halted_id = "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC"
     repair_id = "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR"
-    source_doc = "docs/迭代/v0.291_Learning_substrate诊断执行中止与ThoughtEvent_ID阻塞.md"
-    active = experiments[active_id]
+    source_doc = "docs/迭代/v0.292_ThoughtEvent_ID单一事件身份owner修复.md"
+    halted = experiments[halted_id]
     repair = experiments[repair_id]
 
-    assert manifest["active_experiment_id"] == active_id
-    assert experiments_doc["active_experiment_id"] == active_id
-    assert manifest["active_iteration_source"] == source_doc == active["source_doc"]
-    assert manifest["active_research_line"] == active_id
-    assert manifest["active_task"]["status"] == "EXECUTION_HALTED_PARTIAL_RUNTIME_ID_COLLISION_NO_ASSESSMENT"
-    assert manifest["next_experiment_ids"] == [repair_id] == experiments_doc["next_experiment_ids"]
-    assert active["next_experiment_ids"] == [repair_id]
-    assert repair["status"] == "PLANNED_SOURCE_FIRST_ROOT_CAUSE_NOT_STARTED"
+    assert manifest["active_experiment_id"] == repair_id
+    assert experiments_doc["active_experiment_id"] == repair_id
+    assert manifest["active_iteration_source"] == source_doc == repair["source_doc"]
+    assert manifest["active_research_line"] == repair_id
+    assert manifest["active_task"]["status"] == "COMPLETE_IDENTITY_OWNER_REPAIR_FULL_VALIDATED"
+    assert manifest["next_experiment_ids"] == [] == experiments_doc["next_experiment_ids"]
+    assert repair["status"] == "COMPLETE_IDENTITY_OWNER_REPAIR_FULL_VALIDATED"
     assert repair["protocol"]["scientific_seed_rerun_forbidden"] is True
     assert repair["protocol"]["synthetic_unit_reproduction_required"] is True
-    assert decisions["DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION"]["status"] == (
-        "FRESH_DIAGNOSTIC_TARGET_FROZEN_EXECUTION_HALTED_FAIL_CLOSED"
+    identity = repair["protocol"]["identity_contract"]
+    assert identity["canonical_event_owner"] == "ordinary policy world event"
+    assert identity["parameterized_identity"] == (
+        "reuse policy_intent_id; no secondary provenance-hash event ID"
     )
-    assert decisions["DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED"]["status"] == (
-        "EXECUTION_HALTED_RUNTIME_ID_COLLISION_ENGINEERING_REPAIR_REQUIRED"
-    )
-    assert evidence["EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION"]["status"] == (
-        "TARGET_FROZEN_NOT_EXECUTED"
-    )
-    halted = evidence["EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED"]
-    assert halted["status"] == "EXECUTION_HALTED_PARTIAL_RUNTIME_ID_COLLISION_NO_ASSESSMENT"
+    assert identity["producer_invariants"] == [
+        "positive unique carrier IDs",
+        "non-zero unique same-batch intent IDs",
+    ]
+    assert repair["protocol"]["focused_tests_passed"] == 94
+    assert repair["protocol"]["full_validation_status"] == "COMPLETE_PASSED"
+    assert repair["protocol"]["engineering_version"] == "0.261.0"
 
-    frozen_v0287 = set(range(94001, 94017))
-    fresh = list(range(95301, 95317))
-    protocol = active["protocol"]
-    execution = protocol["execution"]
-    assert active["status"] == "EXECUTION_HALTED_PARTIAL_RUNTIME_ID_COLLISION_NO_ASSESSMENT"
-    assert protocol["target_identity"] == "b5a4518ecd070065b457ef8b2e5cf9424076e44b8e7e0f5dcfeb2be67857604f"
-    assert protocol["seeds"] == fresh
-    assert not (frozen_v0287 & set(fresh))
-    assert protocol["conditions"] == ["intact", "e6_binding_cut"]
-    assert protocol["ticks_per_arm"] == 1024
-    assert protocol["early_window_ticks"] == 64
-    assert protocol["panel_gate_threshold"] is None
-    assert protocol["v0287_threshold_reuse_forbidden"] is True
-    assert protocol["pool_with_v0287_forbidden"] is True
-    assert protocol["partial_pair_resume_forbidden"] is True
-    assert protocol["assessment_requires_all_32_valid_reports"] is True
+    assert halted["status"] == "EXECUTION_HALTED_PARTIAL_RUNTIME_ID_COLLISION_NO_ASSESSMENT"
+    execution = halted["protocol"]["execution"]
     assert execution["completed_pairs"] == list(range(95301, 95312))
     assert execution["completed_arm_reports"] == 22
     assert execution["partial_seed"] == 95312
     assert execution["partial_condition"] == "intact"
     assert execution["unstarted_seeds"] == list(range(95313, 95317))
-    assert execution["arm_invocations_started"] == 23
     assert execution["partial_artifact_preserved"] is True
     assert execution["panel_assessment_run"] is False
     assert execution["artifact_manifest_written"] is False
     assert execution["panel_report_written"] is False
     assert execution["scientific_outcomes_interpreted"] is False
     assert execution["execution_closed_fail_closed"] is True
-    assert halted["execution"]["partial_seed"] == 95312
-    assert halted["execution"]["panel_assessment_run"] is False
+
+    assert decisions["DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED"]["status"] == (
+        "EXECUTION_HALTED_RUNTIME_ID_COLLISION_ENGINEERING_REPAIR_REQUIRED"
+    )
+    assert decisions["DEC-SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR"]["status"] == (
+        "IDENTITY_OWNER_REPAIR_ACCEPTED_FULL_VALIDATED"
+    )
+    assert evidence["EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED"]["status"] == (
+        "EXECUTION_HALTED_PARTIAL_RUNTIME_ID_COLLISION_NO_ASSESSMENT"
+    )
+    assert evidence["EVID-SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR"]["status"] == (
+        "COMPLETE_ENGINEERING_FULL_VALIDATED"
+    )
 
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:
@@ -137,7 +133,7 @@ def test_active_or_incomplete_issue_carries_all_five_competing_explanation_class
         issue for issue in ledger["issues"]
         if active_hypotheses & {item["id"] for item in issue["competing_explanations"]}
     ]
-    if not str(manifest["active_task"]["status"]).startswith("COMPLETE_"):
+    if active_hypotheses and not str(manifest["active_task"]["status"]).startswith("COMPLETE_"):
         assert len(matching) == 1
         classes = {item["class"] for item in matching[0]["competing_explanations"]}
         assert classes == set(CANONICAL_FAILURE_CLASSES)

@@ -63,6 +63,80 @@ def _candidate(
     )
 
 
+def test_parameterized_route_reuses_policy_event_identity_without_hash_collision() -> None:
+    # Regression vector for the former provenance-hash namespace: row 0's old
+    # parameterized hash exactly equaled row 1's ordinary carrier^tick ID.
+    tick = 7
+    former_colliding_carrier = 17585515330469843242
+    active = np.asarray([0, 1], dtype=np.int32)
+    stable_ids = np.asarray([101, former_colliding_carrier], dtype=np.uint64)
+    count = active.size
+    decision = PolicyDecision(
+        action=np.full(count, int(Action.SHARE), dtype=np.int16),
+        probability=np.ones(count, dtype=np.float32),
+        entropy=np.zeros(count, dtype=np.float32),
+        direction_x=np.zeros(count, dtype=np.float32),
+        direction_y=np.zeros(count, dtype=np.float32),
+        selected_partner=np.full(count, -1, dtype=np.int32),
+        logits=np.zeros((count, len(Action)), dtype=np.float32),
+    )
+    intents = build_intents(
+        active,
+        stable_ids,
+        decision,
+        tick,
+        parameterized_candidates=_candidate(
+            action=Action.SHARE, target_id=0, ordinal=4
+        ),
+    )
+
+    assert intents.policy_intent_id is not None
+    assert bool(intents.candidate_route[0])
+    assert not bool(intents.candidate_route[1])
+    assert np.all(intents.intent_id == intents.policy_intent_id)
+    assert np.all(intents.intent_id != 0)
+    assert np.unique(intents.intent_id).size == intents.intent_id.size
+
+
+def test_action_intent_identity_fails_closed_before_zero_reaches_event_owner() -> None:
+    import pytest
+
+    tick = 7
+    stable_ids = np.asarray([tick << 32], dtype=np.uint64)
+    with pytest.raises(RuntimeError, match="unique and non-zero"):
+        build_intents(
+            np.asarray([0], dtype=np.int32),
+            stable_ids,
+            _decision(action=Action.REST),
+            tick,
+        )
+
+
+def test_parameterized_route_preserves_canonical_policy_identity() -> None:
+    intents = build_intents(
+        np.asarray([0, 1], dtype=np.int32),
+        np.asarray([101, 202], dtype=np.uint64),
+        PolicyDecision(
+            action=np.full(2, int(Action.SHARE), dtype=np.int16),
+            probability=np.ones(2, dtype=np.float32),
+            entropy=np.zeros(2, dtype=np.float32),
+            direction_x=np.zeros(2, dtype=np.float32),
+            direction_y=np.zeros(2, dtype=np.float32),
+            selected_partner=np.full(2, -1, dtype=np.int32),
+            logits=np.zeros((2, len(Action)), dtype=np.float32),
+        ),
+        7,
+        parameterized_candidates=_candidate(
+            action=Action.SHARE, target_id=0, ordinal=4
+        ),
+    )
+
+    assert intents.policy_intent_id is not None
+    assert np.array_equal(intents.intent_id, intents.policy_intent_id)
+    assert np.unique(intents.intent_id).size == 2
+    assert np.all(intents.intent_id != 0)
+
+
 def test_parameterized_candidate_preserves_target_argument_and_ordinal() -> None:
     active = np.asarray([0], dtype=np.int32)
     stable_ids = np.asarray([101, 202, 303], dtype=np.uint64)
@@ -83,7 +157,7 @@ def test_parameterized_candidate_preserves_target_argument_and_ordinal() -> None
     assert intents.argument_coordinates.tolist() == [[0]]
     assert intents.argument_values.tolist() == [[0.25]]
     assert int(intents.cognition_ordinal[0]) == 4
-    assert int(intents.intent_id[0]) != int(intents.policy_intent_id[0])
+    assert int(intents.intent_id[0]) == int(intents.policy_intent_id[0])
 
 
 def test_parameterized_candidate_preserves_relation_identity_and_endpoint_subjects() -> None:

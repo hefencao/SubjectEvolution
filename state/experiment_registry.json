@@ -1,9 +1,7 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC",
-  "next_experiment_ids": [
-    "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR"
-  ],
+  "active_experiment_id": "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR",
+  "next_experiment_ids": [],
   "experiments": [
     {
       "id": "SG-55",
@@ -6363,10 +6361,10 @@
     },
     {
       "id": "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR",
-      "status": "PLANNED_SOURCE_FIRST_ROOT_CAUSE_NOT_STARTED",
+      "status": "COMPLETE_IDENTITY_OWNER_REPAIR_FULL_VALIDATED",
       "evidence_class": "ENGINEERING_COMPONENT",
-      "source_doc": "docs/迭代/v0.291_Learning_substrate诊断执行中止与ThoughtEvent_ID阻塞.md",
-      "purpose": "Source-first root-cause and repair of the shared-runtime ThoughtEvent ID uniqueness collision exposed by the halted v0.290 diagnostic, using deterministic synthetic regression coverage rather than scientific-seed reruns.",
+      "source_doc": "docs/迭代/v0.292_ThoughtEvent_ID单一事件身份owner修复.md",
+      "purpose": "修复 v0.290 暴露的 world-intent→ThoughtEvent identity producer 缺陷：parameterized proposal 复用其 ordinary policy world-event identity，完整 provenance 由既有 sidecars 保留；不在 arena 去重，不重跑 scientific seeds。",
       "stop_conditions": [
         "Do not rerun seeds 95301..95312 or resume _partial_seed_95312.",
         "Do not continue 95313..95316 under the halted v0.290 target.",
@@ -6404,14 +6402,43 @@
         "scientific_seed_rerun_forbidden": true,
         "synthetic_unit_reproduction_required": true,
         "shared_runtime_change_expected": true,
-        "full_validation_required_if_src_changes": true
+        "full_validation_required_if_src_changes": true,
+        "root_cause": "parameterized provenance hash created a second non-injective uint64 event identity namespace beside ordinary carrier^tick IDs; deterministic producer fixture constructs an exact same-batch collision and the old hash can also enter reserved internal bit63",
+        "synthetic_collision_parameterized_id": "0xf40c4d0260d7512a",
+        "synthetic_collision_carrier": "0xf40c4d0560d7512a",
+        "identity_contract": {
+          "canonical_event_owner": "ordinary policy world event",
+          "ordinary_identity": "carrier_id ^ ((tick << 32) & 0xffffffffffffffff), unchanged",
+          "parameterized_identity": "reuse policy_intent_id; no secondary provenance-hash event ID",
+          "producer_invariants": [
+            "positive unique carrier IDs",
+            "non-zero unique same-batch intent IDs"
+          ],
+          "provenance_storage": "explicit target/argument/cognition/relation/objective-item sidecars",
+          "internal_domain_guard": "existing SubjectVM runtime bit63 guard unchanged when intermediate persistence is enabled"
+        },
+        "focused_tests_passed": 94,
+        "full_validation_status": "COMPLETE_PASSED",
+        "engineering_version": "0.261.0",
+        "full_validation": {
+          "suite": "core",
+          "test_file_count": 277,
+          "planned_batch_count": 60,
+          "completed_batch_count": 60,
+          "complete": true,
+          "passed": true,
+          "baseline_ref": "23637d28",
+          "engineering_version": "0.261.0",
+          "source_tree_sha256": "c37891b904a5c0330b4303695693b6fa367b6bd764b53706c183dd2a891a2a25"
+        }
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED"
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED",
+        "EVID-SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "result_summary": "Planned only. No engineering source change or reproduction has been performed in the halted-execution registration unit.",
+      "result_summary": "Deterministic producer-only red regression reproduced the old same-batch duplicate. v0.261.0 removes the secondary parameterized provenance-hash event namespace, reuses the canonical ordinary policy intent ID, validates producer IDs non-zero/unique, and retains explicit provenance sidecars. Focused 94 passed and bounded core FULL completed 60/60 with passed=true; v0.290 remains permanently halted/unassessed.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

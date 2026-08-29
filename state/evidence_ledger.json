@@ -4380,6 +4380,24 @@
       },
       "result": "HALTED_UNASSESSED. E2 raw completeness did not hold because execution stopped before all 32 arm reports existed. No A/B substrate category or causal-divergence result is published from this target.",
       "claim_boundary": "Execution blocker only. No Learning negative/qualification, no support or falsification of A/B substrate explanations, no Goal/value, no Selection progress and no catalytic authorization. No rerun/resume/sample rescue is authorized."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR",
+      "experiment_id": "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR",
+      "class": "ENGINEERING_COMPONENT",
+      "status": "COMPLETE_ENGINEERING_FULL_VALIDATED",
+      "summary": "Source-first deterministic producer fixture reproduced an exact same-batch collision between the old parameterized provenance hash and another row ordinary carrier^tick ID; an additional audit showed the old hash could enter reserved bit63. v0.261.0 removes that secondary event-ID namespace: parameterized routes retain explicit provenance sidecars but reuse canonical policy_intent_id, with producer-level positive/unique carrier and non-zero/unique intent validation. Focused 94 passed; bounded core FULL completed 60/60 with complete=true and passed=true.",
+      "artifacts": [
+        "docs/迭代/v0.292_ThoughtEvent_ID单一事件身份owner修复.md",
+        "docs/results/SUBJECT_NN_THOUGHT_EVENT_ID_COLLISION_REPAIR.md",
+        "src/se/intents.py",
+        "tests/test_subject_vm_world_intent_owner.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED"
+      ],
+      "result": "COMPLETE / FULL VALIDATED. Pre-fix duplicate identity is reproduced without scientific execution; post-fix parameterized routes use one canonical world-event identity owner and keep provenance in sidecars. Core FULL: 277 files, 60/60 batches, complete=true, passed=true, source_tree_sha256=c37891b904a5c0330b4303695693b6fa367b6bd764b53706c183dd2a891a2a25.",
+      "claim_boundary": "Shared-runtime identity invariant only. Does not assess or revive v0.290 and does not update Exposure/Learning/Selection/catalytic claims."
     }
   ]
 }

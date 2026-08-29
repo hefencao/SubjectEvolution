@@ -50,18 +50,16 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC",
+  "active_research_line": "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR",
   "active_task": {
-    "id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC",
-    "type": "EXPERIMENT",
-    "status": "EXECUTION_HALTED_PARTIAL_RUNTIME_ID_COLLISION_NO_ASSESSMENT",
-    "purpose": "v0.290 frozen fresh diagnostic 在 seed 95312 intact arm 触发 ThoughtEvent ID 唯一性运行时违例后按合同 fail-closed；禁止 resume/rerun/partial assessment，下一独立单元先修 shared-runtime blocker。"
+    "id": "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR",
+    "type": "ENGINEERING",
+    "status": "COMPLETE_IDENTITY_OWNER_REPAIR_FULL_VALIDATED",
+    "purpose": "完成 ThoughtEvent/world-intent 单一 canonical event identity owner 修复；synthetic red、focused 与 impact-required bounded FULL 均已通过，下一科学动作必须另立 fresh diagnostic 预注册。"
   },
-  "active_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC",
-  "next_experiment_ids": [
-    "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR"
-  ],
-  "active_iteration_source": "docs/迭代/v0.291_Learning_substrate诊断执行中止与ThoughtEvent_ID阻塞.md",
+  "active_experiment_id": "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR",
+  "next_experiment_ids": [],
+  "active_iteration_source": "docs/迭代/v0.292_ThoughtEvent_ID单一事件身份owner修复.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -243,7 +241,8 @@
     "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY",
     "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
     "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION",
-    "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED"
+    "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED",
+    "DEC-SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

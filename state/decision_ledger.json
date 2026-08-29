@@ -2754,6 +2754,16 @@
       "next_experiment_ids": [
         "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR"
       ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR",
+      "status": "IDENTITY_OWNER_REPAIR_ACCEPTED_FULL_VALIDATED",
+      "decision": "接受 v0.261.0 最小 single-event-owner 修复并完成工程闭环：旧 parameterized provenance hash 与 ordinary carrier^tick event ID 共用 uint64 namespace，可由 deterministic producer fixture 构造 same-batch exact collision，且 hash 可侵入 internal bit63。修复不建立第二 world-event namespace、不改 legacy ordinary high-tick identity；parameterized proposal 继续附着 ordinary sampled Action，canonical intent_id 复用 policy_intent_id，target/argument/cognition/relation/objective-item provenance 仍由显式 sidecars 承担。producer 在 settlement 前验证 carrier positive/unique 与 event ID non-zero/unique；arena 不做 silent dedupe/remap。focused 94 passed，impact-required bounded core FULL 60/60 complete=true/passed=true。该工程闭环不复活 v0.290；后续科学诊断必须另立 fresh non-overlapping preregistration。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR"
+      ],
+      "source_doc": "docs/迭代/v0.292_ThoughtEvent_ID单一事件身份owner修复.md",
+      "next_experiment_ids": []
     }
   ]
 }

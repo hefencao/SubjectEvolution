@@ -95,7 +95,16 @@ def build_intents(
     """
     carriers = np.asarray(active, dtype=np.int32)
     carrier_id = stable_ids[carriers].astype(np.uint64, copy=True)
-    tick_bits = np.uint64((int(tick) << 32) & 0xFFFFFFFFFFFFFFFF)
+    now = int(tick)
+    if now < 0:
+        raise ValueError("action intent tick must be non-negative")
+    if (
+        carrier_id.ndim != 1
+        or np.any(carrier_id == 0)
+        or np.unique(carrier_id).size != carrier_id.size
+    ):
+        raise ValueError("action intent carrier IDs must be positive and unique")
+    tick_bits = np.uint64((now << 32) & 0xFFFFFFFFFFFFFFFF)
     proposer = (
         np.asarray(proposer_subject_id, dtype=np.uint64)
         if proposer_subject_id is not None
@@ -149,6 +158,8 @@ def build_intents(
             stable_ids[target_indices[valid_target_indices]], dtype=np.uint64
         )
     intent_ids = carrier_id ^ tick_bits
+    if np.any(intent_ids == 0) or np.unique(intent_ids).size != intent_ids.size:
+        raise RuntimeError("ordinary action intent IDs must be unique and non-zero")
     batch = ActionIntentBatch(
         intent_id=intent_ids,
         carrier_index=carriers,
@@ -172,47 +183,6 @@ def build_intents(
     if parameterized_candidates is None:
         return batch
     return merge_parameterized_candidates(batch, parameterized_candidates, stable_ids=stable_ids, tick=tick)
-
-
-def _mix_u64(value: int) -> int:
-    """Stable, non-random 64-bit mixing for parameterized intent identity."""
-
-    value = (int(value) + 0x9E3779B97F4A7C15) & 0xFFFFFFFFFFFFFFFF
-    value = ((value ^ (value >> 30)) * 0xBF58476D1CE4E5B9) & 0xFFFFFFFFFFFFFFFF
-    value = ((value ^ (value >> 27)) * 0x94D049BB133111EB) & 0xFFFFFFFFFFFFFFFF
-    return (value ^ (value >> 31)) & 0xFFFFFFFFFFFFFFFF
-
-
-def _parameterized_intent_id(
-    *,
-    carrier_id: int,
-    tick: int,
-    action_id: int,
-    target_entity_id: int,
-    cognition_ordinal: int,
-    argument_coordinates: np.ndarray,
-    argument_values: np.ndarray,
-) -> np.uint64:
-    """Build a stable identity from neutral proposal provenance."""
-
-    value = _mix_u64(int(carrier_id) ^ ((int(tick) & 0xFFFFFFFF) << 32))
-    for component in (
-        int(action_id),
-        int(target_entity_id),
-        int(cognition_ordinal),
-    ):
-        value = _mix_u64(value ^ _mix_u64(component))
-    for coordinate, argument_value in zip(
-        np.asarray(argument_coordinates, dtype=np.int16).tolist(),
-        np.asarray(argument_values, dtype=np.float32).tolist(),
-        strict=True,
-    ):
-        value = _mix_u64(value ^ _mix_u64(int(coordinate) & 0xFFFF))
-        value_bits = int(np.asarray(np.float32(argument_value)).view(np.uint32).item())
-        value = _mix_u64(value ^ _mix_u64(value_bits))
-    if value == 0:
-        value = 1
-    return np.uint64(value)
 
 
 def merge_parameterized_candidates(
@@ -273,6 +243,14 @@ def merge_parameterized_candidates(
         ).copy()
     target_indices = np.asarray(policy_intents.target_index, dtype=np.int32).copy()
     intent_ids = np.asarray(policy_intents.intent_id, dtype=np.uint64).copy()
+    if (
+        intent_ids.shape != (count,)
+        or np.any(intent_ids == 0)
+        or np.unique(intent_ids).size != intent_ids.size
+    ):
+        raise ValueError(
+            "parameterized candidates require unique non-zero policy intent identities"
+        )
     candidate_action_array = np.asarray(normalized.action_ids, dtype=np.int16)
     if np.any(candidate_action_array < 0) or np.any(candidate_action_array >= len(Action)):
         raise ValueError("parameterized candidates must map to canonical Action ids")
@@ -326,15 +304,8 @@ def merge_parameterized_candidates(
         relation_target_subject_ids[position] = np.asarray(
             normalized.relation_target_subject_ids, dtype=np.uint64
         )[candidate_index]
-        intent_ids[position] = _parameterized_intent_id(
-            carrier_id=int(policy_intents.carrier_id[position]),
-            tick=int(tick),
-            action_id=candidate_action,
-            target_entity_id=target_id,
-            cognition_ordinal=int(candidate_ordinals[candidate_index]),
-            argument_coordinates=candidate_args[candidate_index],
-            argument_values=candidate_values[candidate_index],
-        )
+    if np.any(intent_ids == 0) or np.unique(intent_ids).size != intent_ids.size:
+        raise RuntimeError("parameterized action intent identities must remain unique and non-zero")
     return ActionIntentBatch(
         intent_id=intent_ids,
         carrier_index=policy_intents.carrier_index.copy(),

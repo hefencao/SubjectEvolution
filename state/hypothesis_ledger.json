@@ -3911,40 +3911,38 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-E6-LEARNING-SUBSTRATE-IDENTIFIABILITY",
-      "status": "ACTIVE_FRESH_DIAGNOSTIC_HALTED_RUNTIME_ID_COLLISION_REPAIR_REQUIRED",
+      "status": "ACTIVE_RUNTIME_IDENTITY_REPAIR_COMPLETE_FRESH_DIAGNOSTIC_NOT_PREREGISTERED",
       "question": "v0.287 的 4 个 identified pair 与 12 个 non-identified pair 由哪些 observer-visible substrate 前提区分，且能否在不重跑已观察 source 的前提下从冻结 raw 机械恢复并判别？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNE6LEARN-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
           "status": "DIAGNOSTIC_HALTED_UNASSESSED_A1_A2_NOT_INTERPRETED",
-          "statement": "v0.290 target 在 95312 runtime partial 后 fail-closed；虽然 11 对完整 raw 已存在，但按冻结合同未运行 panel assessor，也不读取 A1/A2 结果。Exposure explanation 因此既未支持也未证伪；先修 ThoughtEvent ID blocker，再另立 fresh diagnostic。",
+          "statement": "v0.290 target 在 95312 runtime partial 后永久 fail-closed；11 对完整 raw 仍不作 A1/A2 partial-panel 解释。ThoughtEvent ID blocker 已由 v0.261.0 工程修复并 FULL 验证，但 Exposure explanation 仍既未支持也未证伪；下一步必须另立 fresh diagnostic 预注册。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION",
-            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED"
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED",
+            "EVID-SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR"
           ],
-          "next_experiment_ids": [
-            "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNE6LEARN-B-OWNER",
           "class": "B_owner_missing",
           "status": "DIAGNOSTIC_HALTED_UNASSESSED_B1_B2_NOT_INTERPRETED",
-          "statement": "v0.290 target 在 95312 runtime partial 后 fail-closed；B1/B2 不从 11 个 completed pair 做 partial-panel 解释。Owner/lifecycle explanation 既未支持也未证伪；先修 ThoughtEvent ID blocker，再另立 fresh diagnostic。",
+          "statement": "v0.290 target 在 95312 runtime partial 后永久 fail-closed；B1/B2 不从 11 个 completed pair 做 partial-panel 解释。ThoughtEvent ID blocker 已由 v0.261.0 工程修复并 FULL 验证；Owner/lifecycle explanation 仍既未支持也未证伪，下一步必须另立 fresh diagnostic 预注册。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION",
-            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED"
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED",
+            "EVID-SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR"
           ],
-          "next_experiment_ids": [
-            "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNE6LEARN-C-VALUE",
@@ -3955,7 +3953,8 @@
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION",
-            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED"
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED",
+            "EVID-SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR"
           ],
           "next_experiment_ids": []
         },
@@ -3968,7 +3967,8 @@
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION",
-            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED"
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED",
+            "EVID-SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR"
           ],
           "next_experiment_ids": []
         },
@@ -3976,20 +3976,19 @@
           "id": "HYP-SUBNNE6LEARN-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
           "status": "FAIL_CLOSED_E2_RAW_INCOMPLETE_RUNTIME_ABORT_NO_OUTCOME_INTERPRETATION",
-          "statement": "v0.290 的 E1–E4 合同按设计 fail-closed：95312 runtime abort 使 E2 all-32 raw completeness 不成立，因此 E3 manifest 与 E4 outcome separation 均未执行。该 identifiability failure 是执行完整性 blocker，不是 Learning/substrate scientific negative。",
+          "statement": "v0.290 的 E1–E4 合同按设计 fail-closed：95312 runtime abort 使 E2 all-32 raw completeness 不成立，因此 E3 manifest 与 E4 outcome separation 均未执行。触发 abort 的 shared-runtime identity producer blocker 已在 v0.261.0 工程修复并 FULL 验证，但旧 target 仍不可复活；新的 E identifiability 只能由另立 fresh diagnostic 检验。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION",
-            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED"
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED",
+            "EVID-SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR"
           ],
-          "next_experiment_ids": [
-            "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR"
-          ]
+          "next_experiment_ids": []
         }
       ],
-      "note": "v0.290 target b5a4518e… 已按预注册停止条件在 95312 intact runtime ID collision 处永久 fail-closed：95301..95311 complete，95312 partial，95313..95316 unstarted；禁止 resume/rerun/补样/partial assessment。当前 P0 是独立 shared-runtime ThoughtEvent ID source-first engineering repair；修复后若继续 Learning-substrate diagnostic，必须另立 fresh non-overlapping target。Learning 仍 undecided，Selection/catalytic HOLD。"
+      "note": "v0.290 永久 fail-closed/unassessed。独立工程单元用 synthetic producer fixture 复现旧 parameterized provenance-hash event namespace 与 ordinary identity 的 exact collision，并在 v0.261.0 改为 single canonical world-event owner：parameterized route 复用 policy_intent_id，完整 provenance 留在显式 sidecars，producer fail-closed 验证 non-zero/unique。focused 94 passed，bounded core FULL 60/60 complete=true/passed=true；工程 blocker 已关闭，但 A/B raw 仍不作 partial-panel 解释。下一合法科学动作是另立 fresh non-overlapping diagnostic 预注册；Learning undecided、Selection/catalytic HOLD。"
     }
   ],
   "mechanism_proposals": [
