@@ -46,6 +46,7 @@
     "docs/迭代/v0.295_Learning_substrate时序prefix可观测性source-first审查.md",
     "docs/迭代/v0.296_Learning_substrate_temporal_prefix_fresh诊断预注册.md",
     "docs/迭代/v0.297_Learning_substrate_temporal_prefix诊断结果与下游机制边界.md",
+    "docs/迭代/v0.298_post-consumption_canonical_decision_credit_owner_source-first审查.md",
     "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md"
   ],
   "required_machine_state": [
@@ -55,16 +56,16 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC",
+  "active_research_line": "SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW",
   "active_task": {
-    "id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC",
+    "id": "SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW",
     "type": "EXPERIMENT",
-    "status": "COMPLETE_PRE_DIVERGENCE_A_B_NECESSITY_COMPATIBLE_DOWNSTREAM_GENERAL_MECHANISM_REVIEW_REQUIRED",
-    "purpose": "fresh temporal panel 已完成：7/7 observed divergence 前 A/B-ready；nondivergent censored。下一 P0 转向 post-consumption 通用 neural learning owner source-first review，不再调窗口或为实验实现窄能力。"
+    "status": "COMPLETE_SOURCE_REVIEW_CANONICAL_DECISION_CREDIT_OWNER_GAP_IDENTIFIED_ADMISSION_REQUIRED",
+    "purpose": "v0.298 source review 已定位通用 canonical decision credit owner split；下一步只做 post-arbitration event-keyed causal-credit mechanism admission/design review，不直接实现，不为实验造窄能力。"
   },
-  "active_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC",
+  "active_experiment_id": "SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.297_Learning_substrate_temporal_prefix诊断结果与下游机制边界.md",
+  "active_iteration_source": "docs/迭代/v0.298_post-consumption_canonical_decision_credit_owner_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -252,7 +253,8 @@
     "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PANEL",
     "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW",
     "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PREREGISTRATION",
-    "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL"
+    "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
+    "DEC-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

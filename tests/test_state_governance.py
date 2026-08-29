@@ -180,12 +180,13 @@ def test_temporal_diagnostic_is_fresh_frozen_and_general_mechanism_only() -> Non
     result_source = "docs/迭代/v0.297_Learning_substrate_temporal_prefix诊断结果与下游机制边界.md"
     target_sha = "e5ec20f54c51eec43b386f3837a7293132cfebe4066791011289bc9f85b05e7e"
     active = experiments[active_id]
-    assert manifest["active_experiment_id"] == active_id == experiments_doc["active_experiment_id"]
-    assert manifest["active_iteration_source"] == result_source == active["source_doc"]
-    assert manifest["active_task"]["status"] == (
+    assert active["source_doc"] == result_source
+    assert active["status"] == (
         "COMPLETE_PRE_DIVERGENCE_A_B_NECESSITY_COMPATIBLE_DOWNSTREAM_GENERAL_MECHANISM_REVIEW_REQUIRED"
     )
-    assert active["status"] == manifest["active_task"]["status"]
+    assert active["next_experiment_ids"] == [
+        "SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW"
+    ]
     protocol = active["protocol"]
     assert protocol["target_identity"] == target_sha
     assert protocol["seeds"] == list(range(95501, 95517))
@@ -248,6 +249,75 @@ def test_temporal_diagnostic_is_fresh_frozen_and_general_mechanism_only() -> Non
     )
     assert panel_dec in manifest["active_decision_ids"]
 
+
+
+
+def test_post_consumption_credit_owner_review_identifies_general_owner_split() -> None:
+    manifest = _json("state/governance_manifest.json")
+    experiments_doc = _json("state/experiment_registry.json")
+    decisions_doc = _json("state/decision_ledger.json")
+    evidence_doc = _json("state/evidence_ledger.json")
+    hypotheses_doc = _json("state/hypothesis_ledger.json")
+    experiments = {item["id"]: item for item in experiments_doc["experiments"]}
+    decisions = {item["id"]: item for item in decisions_doc["decisions"]}
+    evidence = {item["id"]: item for item in evidence_doc["evidence"]}
+
+    review_id = "SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW"
+    source_doc = "docs/迭代/v0.298_post-consumption_canonical_decision_credit_owner_source-first审查.md"
+    review = experiments[review_id]
+    assert manifest["active_experiment_id"] == review_id == experiments_doc["active_experiment_id"]
+    assert manifest["active_iteration_source"] == source_doc == review["source_doc"]
+    assert review["status"] == (
+        "COMPLETE_SOURCE_REVIEW_CANONICAL_DECISION_CREDIT_OWNER_GAP_IDENTIFIED_ADMISSION_REQUIRED"
+    )
+    assert review["protocol"]["simulation_runs_authorized"] == 0
+    assert review["protocol"]["shared_runtime_change"] is False
+    assert review["protocol"]["primary_open_explanation"] == "CANONICAL_DECISION_CREDIT_OWNER_SPLIT"
+    closed = review["protocol"]["closed_explanations"]
+    assert closed["PERSISTENT_WRITE_MISSING"].startswith("REJECTED_")
+    assert closed["LATER_NEURAL_READ_MISSING"].startswith("REJECTED_")
+    assert closed["GLOBAL_CONTEXT_GENERALIZATION_MISSING"].startswith("REJECTED_")
+    assert closed["POLICY_WORLD_CONSEQUENCE_PATH_MISSING"].startswith("REJECTED_")
+    assert closed["V0297_RAW_IDENTIFIABILITY_MISSING"].startswith("REJECTED_")
+    owners = review["protocol"]["owner_findings"]
+    assert "node_learned_bias_delta" in owners["persistent_write_owner"]
+    assert owners["policy_eligibility_timing"] == "currently committed before control arbitration"
+    assert "post-arbitration" in owners["canonical_world_event_identity"]
+    assert owners["production_exact_join_present"] is False
+    candidates = review["protocol"]["candidate_review"]
+    assert candidates["C1_CANONICAL_DECISION_CREDIT_CARRIER"] == "ADMISSION_REVIEW_ALLOWED_NOT_IMPLEMENTED"
+    for key in (
+        "C2_CONFIG_ONLY_POLICY_ELIGIBILITY_SWITCH",
+        "C3_WIDEN_LOCAL_ELIGIBILITY_WINDOW",
+        "C4_TRAINING_PROCESS_SUPERVISION_IN_PRODUCTION",
+        "C5_OBSERVER_OR_PANEL_AWARE_SELECTOR",
+        "C6_SECOND_Q_CRITIC_OPTIMIZER",
+    ):
+        assert candidates[key].startswith("REJECTED_")
+
+    evid = "EVID-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW"
+    dec = "DEC-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW"
+    assert evidence[evid]["status"] == (
+        "COMPLETE_SOURCE_REVIEW_CANONICAL_DECISION_CREDIT_OWNER_GAP_IDENTIFIED"
+    )
+    assert evidence[evid]["simulation_runs"] == 0
+    assert decisions[dec]["status"] == (
+        "SOURCE_REVIEW_COMPLETE_CANONICAL_DECISION_CREDIT_OWNER_ADMISSION_REQUIRED"
+    )
+    assert dec in manifest["active_decision_ids"]
+
+    issue = next(
+        item for item in hypotheses_doc["issues"]
+        if item["issue_id"] == "ISSUE-SUBJECT-NN-E6-LEARNING-SUBSTRATE-IDENTIFIABILITY"
+    )
+    by_hyp = {item["id"]: item for item in issue["competing_explanations"]}
+    assert issue["status"] == "ACTIVE_CANONICAL_DECISION_CREDIT_OWNER_GAP_IDENTIFIED_ADMISSION_REQUIRED"
+    assert by_hyp["HYP-SUBNNE6LEARN-B-OWNER"]["status"] == (
+        "CANONICAL_DECISION_CREDIT_OWNER_SPLIT_IDENTIFIED_ADMISSION_REQUIRED"
+    )
+    assert by_hyp["HYP-SUBNNE6LEARN-E-IDENTIFIABILITY"]["status"] == (
+        "V0297_PANEL_IDENTIFIABLE_CREDIT_TARGET_OWNER_SPLIT_OPEN"
+    )
 
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:

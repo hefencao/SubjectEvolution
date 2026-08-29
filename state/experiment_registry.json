@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC",
+  "active_experiment_id": "SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -7033,6 +7033,104 @@
         95515,
         95516
       ],
+      "next_experiment_ids": [
+        "SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW"
+      ]
+    },
+    {
+      "id": "SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW",
+      "status": "COMPLETE_SOURCE_REVIEW_CANONICAL_DECISION_CREDIT_OWNER_GAP_IDENTIFIED_ADMISSION_REQUIRED",
+      "evidence_class": "CONTRACT_REVIEW",
+      "source_doc": "docs/迭代/v0.298_post-consumption_canonical_decision_credit_owner_source-first审查.md",
+      "purpose": "在 v0.297 pre-divergence A/B necessity-compatible 后，零 simulation 审查 consumed identity-bound experience 到 persistent neural write/read/world consequence 的真实 owner；关闭已有 substrate 缺失解释，并定位 delayed evidence 与 post-arbitration canonical decision causal ancestry 未统一的通用 credit-owner seam。",
+      "stop_conditions": [
+        "Do not run simulation or use v0.297 raw outcomes to fit a mechanism, window, Action, target, argument or threshold.",
+        "Do not add a duplicate learning surface, optimizer, critic, Q, selector or second solver when existing feedback plasticity already owns lifetime writes.",
+        "Do not encode E6 seed/Action/target/argument/fixture semantics or observer causal truth into shared neural ABI.",
+        "Do not modify shared runtime in this review; any admitted mechanism requires a separate engineering unit, version advancement and bounded FULL.",
+        "Do not interpret this owner review as Learning qualification, Goal/value, Selection, fitness or catalytic authorization."
+      ],
+      "support_conditions": [
+        "v0.297 raw/identity is complete: 32/32 arms, zero partial, SHA manifest and canonical panel.",
+        "Existing feedback plasticity writes persistent node/edge learned deltas and ordinary activation/prediction reads them later.",
+        "SG-11G0 qualifies controlled sampled-policy delayed learning and SG-18/SG-29 qualify context-conditioned graph learning without a second solver.",
+        "Parameterized candidate routing preserves the ordinary post-arbitration intent_id; ObjectiveEvent event_ids copy that canonical identity exactly.",
+        "Current E6 delayed score modifies emission-local node eligibility, while sampled-policy causal ancestry is a separate pre-arbitration owner."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNE6LEARN-A-EXPOSURE",
+        "HYP-SUBNNE6LEARN-B-OWNER",
+        "HYP-SUBNNE6LEARN-C-VALUE",
+        "HYP-SUBNNE6LEARN-D-SELECTION",
+        "HYP-SUBNNE6LEARN-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "source-first owner/identifiability review only; no runtime change, no experiment-specific neural capability",
+      "protocol": {
+        "mode": "source-first-post-consumption-owner-review-only",
+        "parent_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC",
+        "runtime_baseline_version": "0.261.0",
+        "simulation_runs_authorized": 0,
+        "shared_runtime_change": false,
+        "review_sources": [
+          "src/se/subject_vm/runtime.py",
+          "src/se/subject_vm/activation.py",
+          "src/se/subject_vm/feedback_plasticity.py",
+          "src/se/subject_vm/emission_credit.py",
+          "src/se/subject_vm/settlement_credit_binding.py",
+          "src/se/subject_vm/policy_decision_eligibility.py",
+          "src/se/intents.py",
+          "src/se/runtime/sim.py",
+          "src/se/runtime/subject_vm_trace.py",
+          "src/se/subjects/control.py",
+          "src/se/subject_vm/process_supervision.py",
+          "docs/迭代/v0.193_SG11G0_主体图原生延迟学习前置.md",
+          "docs/results/THOUGHT_EVENT_RESULTS.md"
+        ],
+        "closed_explanations": {
+          "PERSISTENT_WRITE_MISSING": "REJECTED_SOURCE_CONFIRMED_EXISTING_FEEDBACK_PLASTICITY_WRITE",
+          "LATER_NEURAL_READ_MISSING": "REJECTED_SOURCE_CONFIRMED_LEARNED_DELTA_READ",
+          "GLOBAL_CONTEXT_GENERALIZATION_MISSING": "REJECTED_BY_SG18_SG29_CONTROLLED_EVIDENCE",
+          "POLICY_WORLD_CONSEQUENCE_PATH_MISSING": "REJECTED_BY_SG11G0_SG30_AND_V0297_BEHAVIOR_MANIFESTATION",
+          "V0297_RAW_IDENTIFIABILITY_MISSING": "REJECTED_32_OF_32_SHA_BOUND_PANEL"
+        },
+        "primary_open_explanation": "CANONICAL_DECISION_CREDIT_OWNER_SPLIT",
+        "owner_findings": {
+          "e6_consumption_role": "one-shot owner-valid support gate; not the persistent learned-parameter writer",
+          "persistent_write_owner": "apply_distributed_feedback_plasticity -> node_learned_bias_delta / edge_learned_forward_gate_delta",
+          "later_read_owner": "ordinary Subject Graph activation/prediction reads learned deltas",
+          "e6_delayed_score_target": "emission-local node eligibility slow/fast; edge receives support gating but not the same score write",
+          "policy_causal_ancestry_owner": "sampled-categorical-causal-ancestry-score-v1; separate policy eligibility arrays",
+          "policy_eligibility_timing": "currently committed before control arbitration",
+          "canonical_world_event_identity": "post-arbitration build_intents intent_id; parameterized route preserves it; ObjectiveEvent event_ids copy it",
+          "production_exact_join_present": false
+        },
+        "candidate_review": {
+          "C1_CANONICAL_DECISION_CREDIT_CARRIER": "ADMISSION_REVIEW_ALLOWED_NOT_IMPLEMENTED",
+          "C2_CONFIG_ONLY_POLICY_ELIGIBILITY_SWITCH": "REJECTED_LOSES_E6_DELAYED_SCORE_IDENTITY_SEMANTICS",
+          "C3_WIDEN_LOCAL_ELIGIBILITY_WINDOW": "REJECTED_NO_FINAL_DECISION_CAUSAL_OWNER",
+          "C4_TRAINING_PROCESS_SUPERVISION_IN_PRODUCTION": "REJECTED_ASSESSOR_AUTHORITY_NOT_ORDINARY_WORLD_OWNER",
+          "C5_OBSERVER_OR_PANEL_AWARE_SELECTOR": "REJECTED_ANSWER_LEAKAGE_NARROW_CAPABILITY",
+          "C6_SECOND_Q_CRITIC_OPTIMIZER": "REJECTED_DUPLICATE_LEARNING_OWNER"
+        },
+        "next_admission_requirements": [
+          "post-arbitration final decision identity",
+          "controller provenance and fail-closed ownership",
+          "canonical intent/world event id",
+          "Subject Graph causal ancestry only when causally owned by final decision",
+          "delayed ObjectiveEvent exact-id join",
+          "reuse existing feedback-plasticity writer",
+          "no reward/value or fixture semantics in ABI",
+          "disabled/default exactness and no arbitration bypass"
+        ]
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "Existing Subject Graph persistent write/read/context/world-learning substrates are present. The remaining source-level gap is a split owner: E6 delayed event/sign credits emission-local eligibility; sampled-policy causal ancestry is separate and pre-arbitration; canonical world event identity is post-arbitration intent_id. A general canonical decision-credit carrier may enter a separate admission review, but no implementation is authorized here.",
+      "development_seeds": [],
       "next_experiment_ids": []
     }
   ]

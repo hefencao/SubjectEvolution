@@ -2821,6 +2821,18 @@
         "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL"
       ],
       "source_doc": "docs/迭代/v0.297_Learning_substrate_temporal_prefix诊断结果与下游机制边界.md",
+      "next_experiment_ids": [
+        "SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW"
+      ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW",
+      "status": "SOURCE_REVIEW_COMPLETE_CANONICAL_DECISION_CREDIT_OWNER_ADMISSION_REQUIRED",
+      "decision": "接受 v0.298 source-first owner review：现有 persistent learned-delta 写入、later read、context-conditioned learning 与 ordinary world consequence substrate 均存在，不得重复造学习器。当前唯一保留的主缺口是 canonical decision credit owner split：E6 delayed event/sign、emission-local eligibility、pre-arbitration sampled-policy causal ancestry 与 post-arbitration canonical intent_id/ObjectiveEvent identity 尚未统一为 production exact join。下一独立单元只允许审查通用 C1 canonical decision-credit carrier；不得 config-only 丢失 delayed score，不得扩大 eligibility 窗口，不得把 training assessor/observer 答案或第二 Q/critic/solver 接入 production。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW"
+      ],
+      "source_doc": "docs/迭代/v0.298_post-consumption_canonical_decision_credit_owner_source-first审查.md",
       "next_experiment_ids": []
     }
   ]

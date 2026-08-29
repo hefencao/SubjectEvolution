@@ -3911,14 +3911,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-E6-LEARNING-SUBSTRATE-IDENTIFIABILITY",
-      "status": "ACTIVE_PRE_DIVERGENCE_A_B_NECESSITY_COMPATIBLE_DOWNSTREAM_GENERAL_MECHANISM_REVIEW_REQUIRED",
-      "question": "v0.287 的 4 个 identified pair 与 12 个 non-identified pair 由哪些 observer-visible substrate 前提区分，且能否在不重跑已观察 source 的前提下从冻结 raw 机械恢复并判别？",
+      "status": "ACTIVE_CANONICAL_DECISION_CREDIT_OWNER_GAP_IDENTIFIED_ADMISSION_REQUIRED",
+      "question": "在 v0.297 已确认 pre-divergence exposure/lifecycle prerequisite 与 observed divergence 相容后，identity-bound delayed world evidence 是否被精确归到产生最终 canonical decision 的 neural causal ancestry，并通过唯一 lifetime writer 形成可复用学习？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNE6LEARN-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "PRE_DIVERGENCE_NECESSITY_COMPATIBLE_7_OF_7_DIVERGENT",
-          "statement": "v0.297 fresh temporal panel 中 7/7 causal-divergent pair 在 first divergence 之前均满足 strict-prefix A1/A2，故 exposure temporal precursor 与必要前提解释相容。nondivergent censored，不能据此声称 A sufficient。",
+          "status": "TEMPORAL_PRECONDITION_SUPPORTED_DOWNSTREAM_CREDIT_OWNER_OPEN",
+          "statement": "v0.297 7/7 divergent pair 在 strict pre-divergence prefix A-ready；exposure 不再是当前首要缺口。下一步不得继续调 exposure window，而应审查 delayed evidence 的 exact neural credit owner。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER",
@@ -3930,15 +3930,16 @@
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PREREGISTRATION",
-            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL"
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
+            "EVID-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNE6LEARN-B-OWNER",
           "class": "B_owner_missing",
-          "status": "PRE_DIVERGENCE_NECESSITY_COMPATIBLE_7_OF_7_DIVERGENT",
-          "statement": "v0.297 7/7 divergent pair 在 strict pre-divergence prefix 上均 B1 staged/B2 consumed ready，故 lifecycle owner temporal precursor 与必要前提解释相容。nondivergent censored，不能声称 B sufficient。",
+          "status": "CANONICAL_DECISION_CREDIT_OWNER_SPLIT_IDENTIFIED_ADMISSION_REQUIRED",
+          "statement": "v0.298 source review 确认 persistent write/read 与 lifecycle owner 存在，但 E6 delayed identity/sign、emission-local eligibility、pre-arbitration sampled-policy ancestry、post-arbitration canonical intent/world-event identity 分属不同 owner；production exact join 尚未闭合。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER",
@@ -3950,15 +3951,16 @@
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PREREGISTRATION",
-            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL"
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
+            "EVID-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNE6LEARN-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "NOT_TESTED_VALUE_NEUTRAL_TEMPORAL_PANEL",
-          "statement": "v0.297 不建立 semantic Goal/reward/utility/usefulness/value；A/B necessary compatibility 和 ordinary-success divergence 不能解释为 value owner。",
+          "status": "NOT_TESTED_VALUE_NEUTRAL_CANONICAL_CREDIT_OWNER_REVIEW",
+          "statement": "v0.298 不建立 reward/Goal/utility；E4 sign-consistency 与 ObjectiveEvent 都是普通证据。任何 C1 设计都不得把 value 或 correct Action 编码进 ABI。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
@@ -3969,15 +3971,16 @@
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PREREGISTRATION",
-            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL"
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
+            "EVID-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNE6LEARN-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "NOT_TESTED_NON_SELECTION_TEMPORAL_PANEL",
-          "statement": "v0.297 不测试 fitness、selection coefficient、跨代 enrichment 或 catalytic qualification；Selection/catalytic HOLD。",
+          "status": "NOT_TESTED_NON_SELECTION_CANONICAL_CREDIT_OWNER_REVIEW",
+          "statement": "v0.298 不测试 fitness、selection coefficient、跨代 enrichment 或 catalytic qualification；Selection/catalytic HOLD。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
@@ -3988,15 +3991,16 @@
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PREREGISTRATION",
-            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL"
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
+            "EVID-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNE6LEARN-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "TEMPORAL_PANEL_E1_E4_COMPLETE_IDENTIFIABLE",
-          "statement": "v0.297 fresh temporal target 16/16 pairs、32/32 raw、0 partial、SHA manifest/panel 完成；strict pre-divergence temporal explanation 在本 target 可识别。当前开放问题已转向 B 之后的通用 neural update/read owner，而非 raw/temporal identifiability。",
+          "status": "V0297_PANEL_IDENTIFIABLE_CREDIT_TARGET_OWNER_SPLIT_OPEN",
+          "statement": "v0.297 raw/manifest/panel 已完整可识别；当前 E 类开放项缩小为 learned write 到底归属于哪个 post-arbitration canonical decision event 的 causal ancestry，而不是 raw completeness。",
           "evidence_ids": [
             "EVID-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER",
@@ -4008,12 +4012,13 @@
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PANEL",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW",
             "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PREREGISTRATION",
-            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL"
+            "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL",
+            "EVID-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW"
           ],
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.297 fresh temporal panel：7/16 causal divergence、4 behavior manifestation；7/7 divergent 在 strict records[:d] 中 A/B-ready，故 A/B temporal necessity compatible。9 nondivergent 按合同 censored，不作 sufficiency。下一步必须转向 consumed identity-bound experience→persistent neural update→later policy read 的通用 mechanism/owner source-first review；实验只用于定位网络缺口，不允许为通过实验实现窄能力。Learning undecided、Exposure development-qualified、Selection/catalytic HOLD。"
+      "note": "v0.298 零 simulation source review：已有 lifetime writer/read/context/world consequence substrate 全部 source/历史 evidence 闭合；主缺口收敛为 canonical decision credit owner split。下一步只允许通用 post-arbitration event-keyed decision-credit admission review，不直接 implementation，不得为 panel 造窄能力。Learning undecided、Selection/catalytic HOLD。"
     }
   ],
   "mechanism_proposals": [

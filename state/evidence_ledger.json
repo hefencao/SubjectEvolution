@@ -4513,6 +4513,37 @@
       "target_identity": "e5ec20f54c51eec43b386f3837a7293132cfebe4066791011289bc9f85b05e7e",
       "result": "COMPLETE_IDENTIFIED; causal_divergence=7/16; censored_nondivergent=9/16; behavior_manifestation=4/16; A_predivergence_necessary=true; B_predivergence_necessary=true; divergent_without_A/B=[]; no sufficiency claim.",
       "claim_boundary": "Necessary compatibility of strict pre-divergence A/B readiness only. Does not prove sufficiency or Learning; no Goal/value, Selection, fitness or catalytic claim. Follow-up must review general post-consumption neural mechanism/owner, not add experiment-specific neural special cases."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW",
+      "experiment_id": "SUBJECT-NN-E6-POST-CONSUMPTION-POLICY-CREDIT-OWNER-REVIEW",
+      "class": "CONTRACT_REVIEW",
+      "status": "COMPLETE_SOURCE_REVIEW_CANONICAL_DECISION_CREDIT_OWNER_GAP_IDENTIFIED",
+      "summary": "Source audit confirms existing persistent feedback-plasticity writes, later learned-delta reads, controlled delayed learning, context-conditioned learning and ordinary world manifestation. The unresolved production seam is exact credit-target ownership: E6 delayed identity/sign updates emission-local eligibility while sampled-policy causal ancestry is a separate pre-arbitration owner; final canonical intent/ObjectiveEvent identity is created after arbitration.",
+      "artifacts": [
+        "docs/迭代/v0.298_post-consumption_canonical_decision_credit_owner_source-first审查.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-DIAGNOSTIC-PANEL"
+      ],
+      "reviewed_sources": [
+        "src/se/subject_vm/runtime.py",
+        "src/se/subject_vm/activation.py",
+        "src/se/subject_vm/feedback_plasticity.py",
+        "src/se/subject_vm/emission_credit.py",
+        "src/se/subject_vm/settlement_credit_binding.py",
+        "src/se/subject_vm/policy_decision_eligibility.py",
+        "src/se/intents.py",
+        "src/se/runtime/sim.py",
+        "src/se/runtime/subject_vm_trace.py",
+        "src/se/subjects/control.py",
+        "src/se/subject_vm/process_supervision.py",
+        "docs/迭代/v0.193_SG11G0_主体图原生延迟学习前置.md",
+        "docs/results/THOUGHT_EVENT_RESULTS.md"
+      ],
+      "simulation_runs": 0,
+      "result": "SOURCE_GAP_IDENTIFIED: CANONICAL_DECISION_CREDIT_OWNER_SPLIT; C1 general canonical decision-credit carrier allowed for separate admission review only.",
+      "claim_boundary": "Owner/source review only. No shared-runtime mechanism admitted or implemented; no Learning qualification, Goal/value, Selection, fitness or catalytic claim. Experiment-specific special cases, observer selectors and second solvers remain forbidden."
     }
   ]
 }
