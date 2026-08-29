@@ -2931,6 +2931,18 @@
       ],
       "source_doc": "docs/迭代/v0.306_shared_world_Selection资格预注册.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL",
+      "status": "SELECTION_HOLD_S4_STRUCTURE_RECODING_FAILURE_SOURCE_REVIEW_REQUIRED",
+      "decision": "按 v0.306 frozen S1–S6，shared-world Selection qualification 未通过：48/48 arms 与 8/8 S1/S2 integrity 完整；6/8 seeds 有 S3 opportunity，合计 9/96 founder pairs 可评估，但 9/9 均在 S4 失败，structure-oriented descendant reproductive direction 不随 pair-swap 后的 neural structure identity 保持同号；0 identified、两个 fresh cohort 均无 recurrence。不得以 S5/S6 sidecar、追加 seed、延长 horizon 或改 S4 rescue。Selection/catalytic 继续 HOLD；下一 P0 为 simulation=0 的 Selection estimand/identifiability source-first review，区分真实 selection signal 不足与 placement-invariant estimand 过强。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW"
+      ],
+      "source_doc": "docs/迭代/v0.307_shared_world_Selection资格结果.md",
+      "next_experiment_ids": []
     }
   ]
 }

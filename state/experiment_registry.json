@@ -7732,10 +7732,10 @@
     },
     {
       "id": "SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION",
-      "status": "PREREGISTERED_FRESH_SHARED_WORLD_SELECTION_QUALIFICATION_NO_EXECUTION",
-      "evidence_class": "CONTRACT_REVIEW",
-      "source_doc": "docs/迭代/v0.306_shared_world_Selection资格预注册.md",
-      "purpose": "Preregister the fresh 2x3 shared-world Selection qualification that tests whether role-neutral heritable SubjectVM structures obtain learning-dependent and heredity-dependent relative descendant reproductive contribution, using only existing ordinary reproduction/death/learning/heredity owners and observer-only lineage/structure identity.",
+      "status": "COMPLETE_NOT_QUALIFIED_S4_STRUCTURE_RECODING_FAILURE_SOURCE_REVIEW_REQUIRED",
+      "evidence_class": "DEVELOPMENT_PROBE",
+      "source_doc": "docs/迭代/v0.307_shared_world_Selection资格结果.md",
+      "purpose": "Execute the frozen v0.306 2x3 shared-world Selection qualification and determine whether learning-capable heritable SubjectVM structure obtains placement-invariant, structure-following, learning-dependent and heredity-dependent relative descendant reproductive contribution under ordinary lifecycle consequence.",
       "stop_conditions": [
         "No arm execution in the preregistration commit; execution is a separate governed unit.",
         "Do not change target source identity, seeds, cohorts, 256-tick horizon, 2x3 arms, founder pairings, primary descendant-parent reproduction endpoint or S1-S6 after any outcome is observed.",
@@ -7851,16 +7851,74 @@
         "observer_feedback_to_subject": false,
         "designer_fitness_or_reward": false,
         "acquired_learned_state_heredity": false,
-        "selection_gate_status": "PREREGISTERED_EXECUTION_PENDING",
-        "catalytic_screening_status": "HOLD_SELECTION_RESULT_PENDING",
-        "next_p0": "EXECUTE_FROZEN_SHARED_WORLD_SELECTION_QUALIFICATION"
+        "selection_gate_status": "HOLD_NOT_QUALIFIED_S4_STRUCTURE_RECODING_FAILURE",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "SELECTION_ESTIMAND_IDENTIFIABILITY_SOURCE_FIRST_REVIEW",
+        "execution_result": {
+          "status": "NOT_QUALIFIED_OR_INCONCLUSIVE",
+          "source_commit": "9d2e841b2c3f",
+          "requested_max_workers": 16,
+          "resolved_max_workers": 16,
+          "arm_process_isolation": true,
+          "completed_arm_count": 48,
+          "arm_report_count": 48,
+          "partial_arm_count": 0,
+          "child_error_count": 0,
+          "mechanical_integrity_valid_seed_count": 8,
+          "invalid_seed_count": 0,
+          "evaluable_seed_count": 6,
+          "identified_seed_count": 0,
+          "evaluable_pair_count": 9,
+          "identified_pair_count": 0,
+          "total_founder_pair_count": 96,
+          "pair_status_counts": {
+            "NOT_EVALUABLE_LEARNING_OR_DESCENDANT_OPPORTUNITY": 87,
+            "NOT_IDENTIFIED_FITNESS_DOES_NOT_FOLLOW_STRUCTURE_RECODING": 9
+          },
+          "cohorts": {
+            "A": {
+              "seeds": [
+                97001,
+                97002,
+                97003,
+                97004
+              ],
+              "evaluable_seed_count": 3,
+              "identified_seed_count": 0,
+              "recurrence_supported": false
+            },
+            "B": {
+              "seeds": [
+                97005,
+                97006,
+                97007,
+                97008
+              ],
+              "evaluable_seed_count": 3,
+              "identified_seed_count": 0,
+              "recurrence_supported": false
+            }
+          },
+          "repeatable_across_fresh_cohorts": false,
+          "s4_evaluable_pair_count": 9,
+          "s4_structure_following_pair_count": 0,
+          "historical_rate_threshold_applied": false,
+          "observer_feedback_to_subject": false,
+          "designer_fitness_or_reward": false,
+          "artifact_manifest_canonical_sha256": "1e5a5d1c07f8ec205910ce6e8940db69c741909949fea0d38a26de9d19c96c70",
+          "artifact_manifest_file_sha256": "39777195dbf31e4cecb866a9d631cba2c06bed07036c1dee88cd64b9a235fb59",
+          "panel_canonical_sha256": "c74e9c50ab56a7bbfe27693f97f9ba1447b1005f8775b9a743fdfa2195bdd2cf",
+          "panel_file_sha256": "33c3535daf577dab3c2ad33da580d733d00bb0a61786e18093dccdbcf0101ac9",
+          "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_shared_world_selection_qualification_v1"
+        }
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION"
+        "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "result_summary": "Fresh 97001..97008 Selection target is frozen but unexecuted: 48 arms from original/pair-swap x intact/learning-write-cut/inheritance-cut; primary endpoint is generation>=1 descendant-parent accepted reproduction; S1-S6 require structure-following, learning-dependent and heredity-dependent shared-world relative lineage fitness. Selection/catalytic remain HOLD until separate execution.",
+      "result_summary": "Frozen 48-arm panel completed with 8/8 S1/S2 integrity valid, 6/8 evaluable seeds, 9/96 S3-evaluable founder pairs and 0 identified. All 9 evaluable pairs fail S4 because relative descendant reproductive direction does not follow structure under pair-swap. Selection is not qualified under this estimand; no rescue/rerun; next P0 is source-first Selection estimand/identifiability review. Catalytic remains HOLD.",
       "development_seeds": [],
       "fresh_seeds": [
         97001,

@@ -4712,6 +4712,34 @@
       "parent_evidence_ids": [
         "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL",
+      "experiment_id": "SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION",
+      "class": "DEVELOPMENT_PROBE",
+      "status": "COMPLETE_NOT_QUALIFIED_S4_STRUCTURE_RECODING_FAILURE",
+      "summary": "Exact v0.306 target completed 48/48 arms with 0 partial and 8/8 S1/S2 mechanical integrity valid. Raw-only S1-S6 assessment found 6/8 evaluable seeds and 9/96 S3-evaluable founder pairs, but all 9 fail S4 structure-following under pair-swap; 0 identified pairs/seeds and no fresh-cohort recurrence.",
+      "artifacts": [
+        "docs/迭代/v0.307_shared_world_Selection资格结果.md",
+        "docs/results/SUBJECT_NN_SHARED_WORLD_SELECTION_QUALIFICATION.md",
+        "studies/d1z_subject_vm_shared_world_selection_qualification_v1/target.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_shared_world_selection_qualification_v1/panel_report.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_shared_world_selection_qualification_v1/artifact_manifest.json"
+      ],
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_shared_world_selection_qualification_v1",
+      "target_identity": "73325a4dce862e07f0aceb153d23efd5e807628511c51d2d0cf0175f23d87441",
+      "artifact_manifest_canonical_sha256": "1e5a5d1c07f8ec205910ce6e8940db69c741909949fea0d38a26de9d19c96c70",
+      "artifact_manifest_file_sha256": "39777195dbf31e4cecb866a9d631cba2c06bed07036c1dee88cd64b9a235fb59",
+      "panel_canonical_sha256": "c74e9c50ab56a7bbfe27693f97f9ba1447b1005f8775b9a743fdfa2195bdd2cf",
+      "panel_report_file_sha256": "33c3535daf577dab3c2ad33da580d733d00bb0a61786e18093dccdbcf0101ac9",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
+      ],
+      "result": "NOT_QUALIFIED_OR_INCONCLUSIVE; integrity=8/8 seeds; evaluable=6/8 seeds; S3-evaluable=9/96 pairs; S4 structure-following=0/9; identified=0; cohort_A=3 evaluable/0 identified; cohort_B=3/0; recurrence=false; no historical threshold.",
+      "claim_boundary": "Frozen placement-invariant pair-swap Selection qualification did not pass. This does not establish general absence of ordinary or context-dependent Selection and does not authorize interpreting isolated S5/S6 sidecars after S4 failure. No de-novo enrichment, value evolution or catalytic qualification.",
+      "simulation_runs": 48
     }
   ]
 }
