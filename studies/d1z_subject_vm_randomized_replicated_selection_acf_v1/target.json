@@ -1,0 +1,237 @@
+{
+  "schema": "se-subject-vm-randomized-replicated-selection-acf-target-v1",
+  "study_id": "SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION",
+  "evidence_class": "PREREGISTRATION_TARGET",
+  "parent_experiment_id": "SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW",
+  "question": "Do exact natural heritable SubjectVM structures show repeatable randomized reciprocal-assignment average causal fitness effects across independent world contexts, with Learning and structural-heredity dependence?",
+  "structure_panels": {
+    "P1": 97101,
+    "P2": 97102
+  },
+  "blocks": [
+    {
+      "id": "P1A1",
+      "panel": "P1",
+      "cohort": "A",
+      "world_seed": 97201,
+      "assignment_seed": 97301
+    },
+    {
+      "id": "P1A2",
+      "panel": "P1",
+      "cohort": "A",
+      "world_seed": 97202,
+      "assignment_seed": 97302
+    },
+    {
+      "id": "P1B1",
+      "panel": "P1",
+      "cohort": "B",
+      "world_seed": 97203,
+      "assignment_seed": 97303
+    },
+    {
+      "id": "P1B2",
+      "panel": "P1",
+      "cohort": "B",
+      "world_seed": 97204,
+      "assignment_seed": 97304
+    },
+    {
+      "id": "P2A1",
+      "panel": "P2",
+      "cohort": "A",
+      "world_seed": 97205,
+      "assignment_seed": 97305
+    },
+    {
+      "id": "P2A2",
+      "panel": "P2",
+      "cohort": "A",
+      "world_seed": 97206,
+      "assignment_seed": 97306
+    },
+    {
+      "id": "P2B1",
+      "panel": "P2",
+      "cohort": "B",
+      "world_seed": 97207,
+      "assignment_seed": 97307
+    },
+    {
+      "id": "P2B2",
+      "panel": "P2",
+      "cohort": "B",
+      "world_seed": 97208,
+      "assignment_seed": 97308
+    }
+  ],
+  "panel": {
+    "ticks_per_arm": 256,
+    "initial_entities": 24,
+    "max_entities": 64,
+    "assignments": [
+      "A",
+      "B"
+    ],
+    "mechanisms": [
+      "intact",
+      "feedback_plasticity_write_cut",
+      "structural_inheritance_cut"
+    ],
+    "arm_count": 48,
+    "budget_basis": "reuse fixed 48-arm execution budget as 2 structure panels x 4 independent world blocks x 2 reciprocal assignments x 3 mechanisms; independent of v0.307 outcomes"
+  },
+  "lifecycle_preflight": {
+    "thought_event_capacity_per_subject": 64,
+    "thought_event_retention_ticks": 48,
+    "basis": "reuse established cross-generation lifecycle-safe contract"
+  },
+  "randomization_contract": {
+    "structure_seed_owner": "natural graph structure only",
+    "world_seed_owner": "world initial state and ordinary run randomness",
+    "assignment_seed_owner": "study-local structure-to-founder placement only",
+    "seeds_decoupled": true,
+    "reciprocal_B": "swap holders within frozen structure-index pairs after assignment-A permutation",
+    "owner_world_genotype_dynamic_or_acquired_state_swapped": false
+  },
+  "fitness_contract": {
+    "primary_endpoint": "descendant_parent_births",
+    "zero_denominator_contrast": 0.0,
+    "D": "(W(S1)-W(S2))/(W(S1)+W(S2))",
+    "C": "(D_A+D_B)/2",
+    "I": "(D_A-D_B)/2 placement/context interaction sidecar",
+    "all_predeclared_blocks_in_primary_estimand": true,
+    "realized_learning_or_reproduction_opportunity_is_primary_censor": false,
+    "world_block_independent_unit": true,
+    "within_world_pairs_clustered": true,
+    "observer_fields_feed_back": false,
+    "designer_fitness_scalar": false
+  },
+  "qualification_contract": {
+    "pair_primary_recurrence": "cohort-A and cohort-B intact mean C both nonzero and same sign",
+    "effect_floor": "ZERO_ONLY_NO_HISTORICAL_MAGNITUDE_THRESHOLD",
+    "learning_dependence": "in each cohort learning-cut mean C changes sign or strictly reduces abs versus intact",
+    "heredity_dependence": "in each cohort inheritance-cut mean C changes sign or strictly reduces abs versus intact",
+    "temporal_mediation": "each cohort has >=1 intact block with learned state strictly before descendant-parent reproduction for a pair holder",
+    "panel_support": "at least one identified pair per structure panel",
+    "overall": "both independent structure panels supported",
+    "identified_label": "RANDOMIZED_HERITABLE_LEARNING_STRUCTURE_SELECTION_ACF_IDENTIFIED",
+    "identified_rate": "DESCRIPTIVE_ONLY"
+  },
+  "execution_contract": {
+    "arm_process_isolation": true,
+    "max_workers_allowed": [
+      0,
+      16
+    ],
+    "max_workers_zero_semantics": "auto bounded by 16 and job count",
+    "worker_count_scientific_identity": false,
+    "first_child_failure_fail_closed": true,
+    "partial_resume_or_rerun": false,
+    "runner_assesses_science": false,
+    "independent_raw_only_assessment": true,
+    "result_subdir": "subject_vm_randomized_replicated_selection_acf_v1"
+  },
+  "historical_boundary": {
+    "v0307": "frozen placement-invariant S4 negative; no raw reassessment",
+    "selection_before_this_target": "HOLD",
+    "catalytic": "HOLD"
+  },
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.308_Selection_estimand随机化context可识别性source-first审查.md",
+      "sha256": "198e51ffb04b2c129cb8fe2f910970d0de7bafc077d995430740c17aa63f7492"
+    },
+    {
+      "path": "docs/迭代/v0.309_randomized_replicated_Selection_ACF资格预注册.md",
+      "sha256": "465267bf0c41d3b3d9d33e327573f60003e8db8e0f598c001c27d953b7e04dc3"
+    },
+    {
+      "path": "studies/d1z_subject_vm_randomized_replicated_selection_acf_v1/README.md",
+      "sha256": "c8ee9ce870e301bc35ea3e96b030a438534447d1824b6cc75fca58f57297ac9b"
+    },
+    {
+      "path": "studies/d1z_subject_vm_randomized_replicated_selection_acf_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "8565ae5e245ef88793291fa5e14152c13c7174d677fa4e75cb08d7a969150688"
+    },
+    {
+      "path": "studies/d1z_subject_vm_randomized_replicated_selection_acf_v1/contract.py",
+      "sha256": "6e00a7b3dc60709bfca515a8a6f3454897df560abefd817eb0bac97497480951"
+    },
+    {
+      "path": "studies/d1z_subject_vm_randomized_replicated_selection_acf_v1/run_probe.py",
+      "sha256": "a46194a5cbc6d1b8758042f7995a6de67946c2fd2b5c644c66285b3dce79f07f"
+    },
+    {
+      "path": "studies/d1z_subject_vm_randomized_replicated_selection_acf_v1/run_panel.py",
+      "sha256": "5249326075a1c4bb225c0e87aa6921fadd25b5c0c1a6b85b46f40d48243c23f3"
+    },
+    {
+      "path": "studies/d1z_subject_vm_randomized_replicated_selection_acf_v1/independent_assessment.py",
+      "sha256": "b1687579474e154056f729c8d1b8756d7e482adc8ca87b3b865f40d4049dfe96"
+    },
+    {
+      "path": "studies/d1z_subject_vm_randomized_replicated_selection_acf_v1/study.json",
+      "sha256": "c509256936538e923356d653f6bcf6d7afb832ff2bd6d4564c1fb255dec2e5d2"
+    },
+    {
+      "path": "studies/d1z_subject_vm_randomized_replicated_selection_acf_v1/fresh_seed_audit.json",
+      "sha256": "2b6587225bc0900d17606c3a57fc5c411b8f07262114aed45e234b27f26a0af4"
+    },
+    {
+      "path": "studies/d1z_subject_vm_randomized_replicated_selection_acf_v1/test_contract.py",
+      "sha256": "d8a69eeb64cfbe6e6dee74cc255289b1ce276e9c07e6b1ca51a1751c93511009"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    },
+    {
+      "path": "configs/mvp_small.json",
+      "sha256": "89bba7e45ab9d33390aa5e38f795282b2fcce60ec06c7d3b157b10b606e236a0"
+    },
+    {
+      "path": "src/se/cfg.py",
+      "sha256": "5f58d11c1208842a683c6252a315944979130f78831d8ad73937cb16b527391d"
+    },
+    {
+      "path": "src/se/policy.py",
+      "sha256": "42e73bb3dac8117e56158ef82534cd66e42c279c33137298413eeced0cd157c9"
+    },
+    {
+      "path": "src/se/execution.py",
+      "sha256": "048477e1b2c4fc886b2b8292b1087f939fe8324ae1471e94c79c4c4b69d64053"
+    },
+    {
+      "path": "src/se/runtime/reproduction.py",
+      "sha256": "34f69982ed0fba347e2b4a8b4d9c9bd34ff0915daa72429cee632ff6b539d16e"
+    },
+    {
+      "path": "src/se/runtime/state.py",
+      "sha256": "d7f13cd9fb6b82cac78893a498c70b132fb87cb8b2094c7d6ab74d96c4d55644"
+    },
+    {
+      "path": "src/se/runtime/sim.py",
+      "sha256": "d515bcb677c387b27081544924786d3973bacb5db1c67981004581e1e3ee5973"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "40475695bc46ac6dd459a5db88669e01ffb123c65daea66badfd59f1adabbf04"
+    },
+    {
+      "path": "src/se/subject_vm/lifecycle.py",
+      "sha256": "0d87ee4cd4d71619f2e92993fa1b51ddcd0c39713f151dd515fed4bb22ce22b9"
+    },
+    {
+      "path": "src/se/subject_vm/activation.py",
+      "sha256": "92f4e72ecac819bfaf7a72888420f2512fee648c4bc34358dc5952d1173d73e1"
+    },
+    {
+      "path": "src/se/subject_vm/feedback_plasticity.py",
+      "sha256": "b440d8318c357135c8d7567417435fca85ddd0a1d51f50d96a2a02c2556ccada"
+    }
+  ],
+  "claim_boundary": "Development Selection ACF only; no designer reward/value, no acquired learned-state heredity, no de-novo enrichment or catalytic qualification.",
+  "canonical_sha256": "3501eb8d1c596fd1ed9dd7b84e61ae207b8d9233286cb27a1e37fd6848b92afc"
+}

@@ -64,14 +64,14 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW",
+    "id": "SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION",
     "type": "EXPERIMENT",
-    "status": "COMPLETE_SOURCE_REVIEW_RANDOMIZED_REPLICATED_STRUCTURE_ACF_ESTIMAND_ADMITTED_FRESH_PREREGISTRATION_REQUIRED",
-    "purpose": "v0.308 source-first review keeps the v0.307 placement-invariant S4 negative frozen and admits a fresh randomized replicated structure average-causal-fitness design family with independent structure/world contexts, reciprocal assignment averaging, ITT-style all-block inclusion and required Learning/heredity cuts. simulation=0; Selection/catalytic HOLD."
+    "status": "PREREGISTERED_FRESH_RANDOMIZED_REPLICATED_SELECTION_ACF_NO_EXECUTION",
+    "purpose": "v0.309 freezes the fresh 48-arm randomized replicated structure ACF Selection target with independent structure/world/assignment seeds, reciprocal block averaging, all-block ITT inclusion and required Learning/heredity controls. simulation=0; execution next; Selection/catalytic HOLD."
   },
-  "active_experiment_id": "SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.308_Selection_estimand随机化context可识别性source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.309_randomized_replicated_Selection_ACF资格预注册.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -270,7 +270,8 @@
     "DEC-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
     "DEC-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
     "DEC-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL",
-    "DEC-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW"
+    "DEC-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW",
+    "DEC-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PREREGISTRATION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

@@ -2954,6 +2954,17 @@
       ],
       "source_doc": "docs/迭代/v0.308_Selection_estimand随机化context可识别性source-first审查.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PREREGISTRATION",
+      "status": "PREREGISTRATION_COMPLETE_RANDOMIZED_REPLICATED_SELECTION_ACF_EXECUTION_SEPARATE_UNIT",
+      "decision": "冻结 v0.309 fresh randomized replicated Selection ACF target：P1/P2 两个 natural structure panels，8 个 independent world blocks，reciprocal A/B assignment × intact/write-cut/inheritance-cut 共 48 arms。primary C 对所有 blocks ITT-style 计算，world block 是 independent unit，同-world pairs clustered；Learning/heredity dependence 与 temporal mediation 预注册，observer 不回流。simulation=0；Selection/catalytic HOLD，执行另立单元。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW"
+      ],
+      "source_doc": "docs/迭代/v0.309_randomized_replicated_Selection_ACF资格预注册.md",
+      "next_experiment_ids": []
     }
   ]
 }

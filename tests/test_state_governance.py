@@ -776,7 +776,6 @@ def test_shared_world_selection_result_remains_frozen_parent() -> None:
     target_sha = "73325a4dce862e07f0aceb153d23efd5e807628511c51d2d0cf0175f23d87441"
     exp = experiments[exp_id]
     assert manifest["active_experiment_id"] == experiments_doc["active_experiment_id"]
-    assert manifest["active_experiment_id"] == "SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW"
     assert exp["source_doc"] == source
     assert exp["status"] == "COMPLETE_NOT_QUALIFIED_S4_STRUCTURE_RECODING_FAILURE_SOURCE_REVIEW_REQUIRED"
     assert exp["evidence_class"] == "DEVELOPMENT_PROBE"
@@ -832,7 +831,7 @@ def test_shared_world_selection_result_remains_frozen_parent() -> None:
     assert panel_dec in manifest["active_decision_ids"]
 
 
-def test_selection_estimand_identifiability_review_is_active_and_admits_randomized_acf() -> None:
+def test_selection_estimand_identifiability_review_remains_frozen_parent() -> None:
     manifest = _json("state/governance_manifest.json")
     experiments_doc = _json("state/experiment_registry.json")
     decisions_doc = _json("state/decision_ledger.json")
@@ -845,10 +844,6 @@ def test_selection_estimand_identifiability_review_is_active_and_admits_randomiz
     exp_id="SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW"
     source="docs/迭代/v0.308_Selection_estimand随机化context可识别性source-first审查.md"
     exp=experiments[exp_id]
-    assert manifest["active_experiment_id"] == exp_id == experiments_doc["active_experiment_id"]
-    assert manifest["active_task"]["id"] == exp_id
-    assert manifest["active_task"]["status"] == exp["status"]
-    assert manifest["active_iteration_source"] == source == exp["source_doc"]
     assert exp["status"] == "COMPLETE_SOURCE_REVIEW_RANDOMIZED_REPLICATED_STRUCTURE_ACF_ESTIMAND_ADMITTED_FRESH_PREREGISTRATION_REQUIRED"
     assert exp["evidence_class"] == "CONTRACT_REVIEW"
     assert exp["new_mechanism"] is False
@@ -920,14 +915,74 @@ def test_selection_estimand_identifiability_review_is_active_and_admits_randomiz
     assert decisions[dec]["status"] == "SOURCE_REVIEW_COMPLETE_RANDOMIZED_REPLICATED_STRUCTURE_ACF_PREREGISTRATION_AUTHORIZED"
     assert dec in manifest["active_decision_ids"]
 
-    issue=next(item for item in hypotheses_doc["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"] == "ACTIVE_RANDOMIZED_REPLICATED_STRUCTURE_ACF_ESTIMAND_FROZEN_FRESH_PREREGISTRATION_ALLOWED"
-    assert {item["class"] for item in issue["competing_explanations"]} == set(CANONICAL_FAILURE_CLASSES)
-    by_id={item["id"]:item for item in issue["competing_explanations"]}
-    assert by_id["HYP-SUBNNSELECT-A-EXPOSURE"]["status"] == "V0307_S3_SPARSE_FUTURE_PRIMARY_ACF_NO_POSTTREATMENT_CENSOR"
-    assert by_id["HYP-SUBNNSELECT-B-OWNER"]["status"] == "EXISTING_OWNER_STRUCTURE_WORLD_SEED_DECOUPLING_STUDY_LOCAL_NO_NEW_SELECTOR"
-    assert by_id["HYP-SUBNNSELECT-D-SELECTION"]["status"] == "PLACEMENT_INVARIANT_MAIN_EFFECT_NOT_IDENTIFIED_RANDOMIZED_CONTEXT_AVERAGE_EFFECT_OPEN"
-    assert by_id["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"] == "RANDOMIZED_REPLICATED_CONTEXT_ACF_ESTIMAND_SOURCE_REVIEW_COMPLETE"
+    assert exp["source_doc"] == source
+
+def test_randomized_replicated_selection_acf_preregistration_is_active_and_frozen() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    exp_id="SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION"
+    source="docs/迭代/v0.309_randomized_replicated_Selection_ACF资格预注册.md"
+    target_path="studies/d1z_subject_vm_randomized_replicated_selection_acf_v1/target.json"
+    target_sha="3501eb8d1c596fd1ed9dd7b84e61ae207b8d9233286cb27a1e37fd6848b92afc"
+    exp=experiments[exp_id]
+    assert manifest["active_experiment_id"]==exp_id==experiments_doc["active_experiment_id"]
+    assert manifest["active_task"]["id"]==exp_id
+    assert manifest["active_task"]["status"]==exp["status"]
+    assert manifest["active_iteration_source"]==source==exp["source_doc"]
+    assert exp["status"]=="PREREGISTERED_FRESH_RANDOMIZED_REPLICATED_SELECTION_ACF_NO_EXECUTION"
+    assert exp["new_mechanism"] is False
+    protocol=exp["protocol"]
+    assert protocol["target_path"]==target_path and protocol["target_identity"]==target_sha
+    assert protocol["structure_panels"]=={"P1":97101,"P2":97102}
+    assert [b["world_seed"] for b in protocol["blocks"]]==list(range(97201,97209))
+    assert [b["assignment_seed"] for b in protocol["blocks"]]==list(range(97301,97309))
+    assert protocol["planned_arm_runs"]==48 and protocol["preregistration_simulation_runs"]==0
+    assert protocol["ticks_per_arm"]==256
+    assert protocol["assignments"]==["A","B"]
+    assert protocol["mechanisms"]==["intact","feedback_plasticity_write_cut","structural_inheritance_cut"]
+    primary=protocol["primary_estimand"]
+    assert primary["D"].endswith("zero denominator -> 0")
+    assert primary["C"]=="(D_A+D_B)/2" and primary["I"]=="(D_A-D_B)/2"
+    assert primary["all_predeclared_blocks_included"] is True
+    assert primary["realized_opportunity_primary_censor"] is False
+    assert primary["world_block_independent_unit"] is True and primary["within_world_pairs_clustered"] is True
+    q=protocol["qualification"]
+    assert q["historical_magnitude_floor"] is None
+    assert q["panel_support"]=="at least one identified pair per structure panel"
+    assert q["overall"]=="both P1 and P2 supported"
+    ex=protocol["execution_contract"]
+    assert ex["arm_process_isolation"] is True and ex["max_workers_allowed"]==[0,16]
+    assert ex["worker_count_scientific_identity"] is False and ex["runner_assesses_science"] is False
+    assert ex["partial_resume_or_rerun"] is False
+    assert protocol["observer_feedback_to_subject"] is False
+    assert protocol["designer_fitness_or_reward"] is False
+    assert protocol["acquired_learned_state_heredity"] is False
+    assert protocol["selection_gate_status"]=="PREREGISTERED_EXECUTION_PENDING"
+    assert protocol["catalytic_screening_status"]=="HOLD_SELECTION_RESULT_PENDING"
+    assert protocol["next_p0"]=="EXECUTE_FROZEN_RANDOMIZED_REPLICATED_SELECTION_ACF_QUALIFICATION"
+    target=_json(target_path)
+    assert target["canonical_sha256"]==target_sha
+    assert target["panel"]["arm_count"]==48 and len(target["blocks"])==8
+    assert target["fitness_contract"]["all_predeclared_blocks_in_primary_estimand"] is True
+    assert target["fitness_contract"]["realized_learning_or_reproduction_opportunity_is_primary_censor"] is False
+    assert target["fitness_contract"]["within_world_pairs_clustered"] is True
+    assert target["execution_contract"]["max_workers_allowed"]==[0,16]
+    evid="EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PREREGISTRATION"
+    dec="DEC-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PREREGISTRATION"
+    assert evidence[evid]["status"]=="FROZEN_FRESH_RANDOMIZED_REPLICATED_SELECTION_ACF_TARGET_NO_EXECUTION"
+    assert evidence[evid]["simulation_runs"]==0 and evidence[evid]["target_identity"]==target_sha
+    assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_RANDOMIZED_REPLICATED_SELECTION_ACF_EXECUTION_SEPARATE_UNIT"
+    assert dec in manifest["active_decision_ids"]
+    issue=next(x for x in hypotheses["issues"] if x["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
+    assert issue["status"]=="ACTIVE_FRESH_RANDOMIZED_REPLICATED_SELECTION_ACF_PREREGISTERED_EXECUTION_PENDING"
+    by={x["id"]:x for x in issue["competing_explanations"]}
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_OWNER_DECOUPLED_STRUCTURE_WORLD_ASSIGNMENT_SEEDS_FROZEN_NO_NEW_SELECTOR"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="FROZEN_RANDOMIZED_REPLICATED_STRUCTURE_ACF_EXECUTION_PENDING"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="FROZEN_WORLD_BLOCK_RANDOMIZATION_CLUSTERING_ITT_ACF_EXECUTION_PENDING"
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:
     ledger = _json("state/hypothesis_ledger.json")

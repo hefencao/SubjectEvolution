@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -8050,6 +8050,209 @@
       "result_summary": "v0.307 remains a valid negative for placement-invariant pairwise direction only. Source review admits a fresh design family that independently freezes structure/world/assignment seeds, replays exact hereditary structures across independent world-context blocks, averages reciprocal assignments into a pair-specific causal fitness contrast, treats placement interaction as sidecar, includes all predeclared blocks in the primary ITT-style estimand, and retains Learning/inheritance cuts without post-treatment opportunity censoring. Selection/catalytic remain HOLD.",
       "development_seeds": [],
       "fresh_seeds": [],
+      "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION",
+      "status": "PREREGISTERED_FRESH_RANDOMIZED_REPLICATED_SELECTION_ACF_NO_EXECUTION",
+      "evidence_class": "CONTRACT_REVIEW",
+      "source_doc": "docs/迭代/v0.309_randomized_replicated_Selection_ACF资格预注册.md",
+      "purpose": "Preregister a fresh randomized replicated reciprocal-assignment structure average-causal-fitness Selection qualification with independently frozen structure/world/assignment seeds, all-block ITT inclusion, world-block replication, Learning/heredity cuts and observer-only lineage accounting.",
+      "stop_conditions": [
+        "No simulation in this preregistration commit; execution is a separate governed unit.",
+        "Do not read/reassess 970xx raw to choose structure/world counts, horizon, effect floor or qualification threshold.",
+        "Do not change frozen 48-arm block list, seeds, 256-tick horizon, reciprocal assignment, C/I formulas, cuts or qualification rule after any outcome is observed.",
+        "Do not condition the primary ACF sample on realized learning/reproduction opportunity; all predeclared blocks remain in the primary estimand.",
+        "Do not add selector/designer fitness/reward, observer feedback, correct-Action route or acquired learned-state heredity.",
+        "Any child failure, partial arm, structure replay/assignment/parentage/cut mismatch is fail-closed with no resume/rerun/seed rescue."
+      ],
+      "support_conditions": [
+        "v0.308 source review admits randomized replicated structure average-causal-fitness as the next fresh design family while freezing v0.307 as a placement-invariant S4 negative only.",
+        "structure_seed, world_seed and assignment_seed are source-separable and exact structural_array_names panels can be replayed study-locally without runtime changes.",
+        "Fresh structure seeds 97101/97102, world seeds 97201..97208 and assignment seeds 97301..97308 had zero exact-token collisions before preregistration.",
+        "48 arms reuse an outcome-independent execution budget: 2 structure panels x 4 independent world blocks x 2 reciprocal assignments x 3 mechanisms.",
+        "256 ticks and ThoughtEvent 64/48 reuse existing cross-generation lifecycle-safe contracts.",
+        "Primary endpoint remains generation>=1 descendant-parent accepted reproduction with zero denominator mapped to zero contrast."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "protocol": {
+        "mode": "fresh-randomized-replicated-selection-acf-preregistration",
+        "parent_experiment_id": "SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW",
+        "runtime_baseline_version": "0.262.0",
+        "target_path": "studies/d1z_subject_vm_randomized_replicated_selection_acf_v1/target.json",
+        "target_identity": "3501eb8d1c596fd1ed9dd7b84e61ae207b8d9233286cb27a1e37fd6848b92afc",
+        "structure_panels": {
+          "P1": 97101,
+          "P2": 97102
+        },
+        "blocks": [
+          {
+            "id": "P1A1",
+            "panel": "P1",
+            "cohort": "A",
+            "world_seed": 97201,
+            "assignment_seed": 97301
+          },
+          {
+            "id": "P1A2",
+            "panel": "P1",
+            "cohort": "A",
+            "world_seed": 97202,
+            "assignment_seed": 97302
+          },
+          {
+            "id": "P1B1",
+            "panel": "P1",
+            "cohort": "B",
+            "world_seed": 97203,
+            "assignment_seed": 97303
+          },
+          {
+            "id": "P1B2",
+            "panel": "P1",
+            "cohort": "B",
+            "world_seed": 97204,
+            "assignment_seed": 97304
+          },
+          {
+            "id": "P2A1",
+            "panel": "P2",
+            "cohort": "A",
+            "world_seed": 97205,
+            "assignment_seed": 97305
+          },
+          {
+            "id": "P2A2",
+            "panel": "P2",
+            "cohort": "A",
+            "world_seed": 97206,
+            "assignment_seed": 97306
+          },
+          {
+            "id": "P2B1",
+            "panel": "P2",
+            "cohort": "B",
+            "world_seed": 97207,
+            "assignment_seed": 97307
+          },
+          {
+            "id": "P2B2",
+            "panel": "P2",
+            "cohort": "B",
+            "world_seed": 97208,
+            "assignment_seed": 97308
+          }
+        ],
+        "fresh_seeds": [
+          97101,
+          97102,
+          97201,
+          97202,
+          97203,
+          97204,
+          97205,
+          97206,
+          97207,
+          97208,
+          97301,
+          97302,
+          97303,
+          97304,
+          97305,
+          97306,
+          97307,
+          97308
+        ],
+        "ticks_per_arm": 256,
+        "initial_entities": 24,
+        "max_entities": 64,
+        "thought_event_capacity_per_subject": 64,
+        "thought_event_retention_ticks": 48,
+        "assignments": [
+          "A",
+          "B"
+        ],
+        "mechanisms": [
+          "intact",
+          "feedback_plasticity_write_cut",
+          "structural_inheritance_cut"
+        ],
+        "planned_arm_runs": 48,
+        "preregistration_simulation_runs": 0,
+        "primary_estimand": {
+          "endpoint": "generation>=1 descendant-parent accepted reproduction by assigned founder structure",
+          "D": "(W(S1)-W(S2))/(W(S1)+W(S2)); zero denominator -> 0",
+          "C": "(D_A+D_B)/2",
+          "I": "(D_A-D_B)/2",
+          "all_predeclared_blocks_included": true,
+          "realized_opportunity_primary_censor": false,
+          "world_block_independent_unit": true,
+          "within_world_pairs_clustered": true
+        },
+        "qualification": {
+          "pair_primary_recurrence": "cohort A/B intact mean C both nonzero and same sign",
+          "historical_magnitude_floor": null,
+          "learning_dependence": "both cohorts sign change or strict abs reduction under write cut",
+          "heredity_dependence": "both cohorts sign change or strict abs reduction under inheritance cut",
+          "temporal_mediation": "each cohort >=1 intact block with learned state strictly before descendant-parent reproduction",
+          "panel_support": "at least one identified pair per structure panel",
+          "overall": "both P1 and P2 supported",
+          "identified_rate": "DESCRIPTIVE_ONLY"
+        },
+        "execution_contract": {
+          "arm_process_isolation": true,
+          "max_workers_allowed": [
+            0,
+            16
+          ],
+          "max_workers_zero_semantics": "auto bounded by 16 and job count",
+          "worker_count_scientific_identity": false,
+          "runner_assesses_science": false,
+          "independent_raw_only_assessment": true,
+          "partial_resume_or_rerun": false,
+          "result_subdir": "subject_vm_randomized_replicated_selection_acf_v1"
+        },
+        "observer_feedback_to_subject": false,
+        "designer_fitness_or_reward": false,
+        "acquired_learned_state_heredity": false,
+        "selection_gate_status": "PREREGISTERED_EXECUTION_PENDING",
+        "catalytic_screening_status": "HOLD_SELECTION_RESULT_PENDING",
+        "next_p0": "EXECUTE_FROZEN_RANDOMIZED_REPLICATED_SELECTION_ACF_QUALIFICATION"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PREREGISTRATION"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "Fresh target frozen but unexecuted: 2 natural structure panels, 8 independent world blocks, reciprocal randomized assignment, intact/write-cut/inheritance-cut, all-block ITT ACF with block-level replication. Selection/catalytic remain HOLD until separate execution.",
+      "development_seeds": [],
+      "fresh_seeds": [
+        97101,
+        97102,
+        97201,
+        97202,
+        97203,
+        97204,
+        97205,
+        97206,
+        97207,
+        97208,
+        97301,
+        97302,
+        97303,
+        97304,
+        97305,
+        97306,
+        97307,
+        97308
+      ],
       "next_experiment_ids": []
     }
   ]

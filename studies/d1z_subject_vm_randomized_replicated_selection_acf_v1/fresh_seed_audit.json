@@ -1,0 +1,8 @@
+{
+  "structure_seeds": [97101, 97102],
+  "world_seeds": [97201, 97202, 97203, 97204, 97205, 97206, 97207, 97208],
+  "assignment_seeds": [97301, 97302, 97303, 97304, 97305, 97306, 97307, 97308],
+  "audit": "exact integer token search over state/docs/studies/tests/configs/src/protocols before v0.309 write",
+  "collisions": {},
+  "all_unused_before_preregistration": true
+}

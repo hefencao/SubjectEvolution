@@ -1,0 +1,7 @@
+{
+  "study_id": "SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION",
+  "mode": "preregistration-only",
+  "simulation_runs_in_preregistration": 0,
+  "planned_arms": 48,
+  "result_subdir": "subject_vm_randomized_replicated_selection_acf_v1"
+}

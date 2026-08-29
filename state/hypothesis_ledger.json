@@ -4124,54 +4124,57 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_RANDOMIZED_REPLICATED_STRUCTURE_ACF_ESTIMAND_FROZEN_FRESH_PREREGISTRATION_ALLOWED",
+      "status": "ACTIVE_FRESH_RANDOMIZED_REPLICATED_SELECTION_ACF_PREREGISTERED_EXECUTION_PENDING",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "V0307_S3_SPARSE_FUTURE_PRIMARY_ACF_NO_POSTTREATMENT_CENSOR",
-          "statement": "v0.307 strict learning-before-descendant opportunity was sparse, but future primary structure ACF must include every predeclared world block rather than conditioning on realized learning/reproduction opportunity. Demographic and temporal support remain explicit sidecars and mediation requirements, not sample rescue.",
+          "status": "PRIMARY_ACF_ALL_BLOCKS_FROZEN_TEMPORAL_SUPPORT_MEDIATION_ONLY_EXECUTION_PENDING",
+          "statement": "Primary ACF includes all frozen blocks with zero-denominator contrast=0; realized learning/reproduction opportunity cannot censor the primary sample. Temporal learning-before-reproduction remains a preregistered mediation requirement.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
             "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION-REPLICATION",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL",
-            "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW",
+            "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_OWNER_STRUCTURE_WORLD_SEED_DECOUPLING_STUDY_LOCAL_NO_NEW_SELECTOR",
+          "status": "EXISTING_OWNER_DECOUPLED_STRUCTURE_WORLD_ASSIGNMENT_SEEDS_FROZEN_NO_NEW_SELECTOR",
           "statement": "Existing ordinary reproduction/death/heredity/learning owners remain adequate. Structure seed, world seed and assignment seed can be decoupled study-locally and exact structural arrays replayed across worlds; no new selector or runtime fitness owner is admitted.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL",
-            "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW",
+            "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "OBJECTIVE_LIFECYCLE_ONLY_NO_DESIGNER_FITNESS",
+          "status": "OBJECTIVE_LIFECYCLE_ONLY_NO_DESIGNER_FITNESS_EXECUTION_PENDING",
           "statement": "Randomized reciprocal assignment uses only categorical structure identity and ordinary descendant reproduction; no structure is labeled good/bad and no designer reward, fitness coordinate or value sign enters subject/world.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL",
-            "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW",
+            "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "PLACEMENT_INVARIANT_MAIN_EFFECT_NOT_IDENTIFIED_RANDOMIZED_CONTEXT_AVERAGE_EFFECT_OPEN",
+          "status": "FROZEN_RANDOMIZED_REPLICATED_STRUCTURE_ACF_EXECUTION_PENDING",
           "statement": "v0.307 validly rejects placement-invariant pairwise same-sign fitness under its target. It does not answer whether exact structures have a reproducible average causal descendant-reproduction effect over independently randomized world contexts; this remains the next fresh Selection estimand.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4180,25 +4183,27 @@
             "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION-REPLICATION",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL",
-            "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW",
+            "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "RANDOMIZED_REPLICATED_CONTEXT_ACF_ESTIMAND_SOURCE_REVIEW_COMPLETE",
+          "status": "FROZEN_WORLD_BLOCK_RANDOMIZATION_CLUSTERING_ITT_ACF_EXECUTION_PENDING",
           "statement": "Independent structure/world seeds, exact structure replay, reciprocal assignments, block-level averaging, explicit interaction sidecar, world-block independence and ITT-style inclusion provide an outcome-independent identifiable design family. Exact budgets/gates must be frozen in a separate fresh preregistration.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL",
-            "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW",
+            "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.308 source-first review runs zero simulation and does not reassess 970xx. It preserves v0.307 as a placement-invariant S4 negative while admitting randomized replicated structure average-causal-fitness as the next fresh design family. Selection/catalytic remain HOLD until separate preregistration and execution."
+      "note": "v0.309 freezes fresh randomized replicated structure ACF target 3501eb8d1c596fd1ed9dd7b84e61ae207b8d9233286cb27a1e37fd6848b92afc; simulation=0. v0.307 remains historical placement-invariant negative and is not reassessed. Selection/catalytic remain HOLD until exact execution."
     }
   ],
   "mechanism_proposals": [
