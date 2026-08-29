@@ -917,7 +917,7 @@ def test_selection_estimand_identifiability_review_remains_frozen_parent() -> No
 
     assert exp["source_doc"] == source
 
-def test_randomized_replicated_selection_acf_preregistration_is_active_and_frozen() -> None:
+def test_randomized_replicated_selection_acf_preregistration_remains_frozen_parent() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
@@ -929,11 +929,6 @@ def test_randomized_replicated_selection_acf_preregistration_is_active_and_froze
     target_path="studies/d1z_subject_vm_randomized_replicated_selection_acf_v1/target.json"
     target_sha="3501eb8d1c596fd1ed9dd7b84e61ae207b8d9233286cb27a1e37fd6848b92afc"
     exp=experiments[exp_id]
-    assert manifest["active_experiment_id"]==exp_id==experiments_doc["active_experiment_id"]
-    assert manifest["active_task"]["id"]==exp_id
-    assert manifest["active_task"]["status"]==exp["status"]
-    assert manifest["active_iteration_source"]==source==exp["source_doc"]
-    assert exp["status"]=="PREREGISTERED_FRESH_RANDOMIZED_REPLICATED_SELECTION_ACF_NO_EXECUTION"
     assert exp["new_mechanism"] is False
     protocol=exp["protocol"]
     assert protocol["target_path"]==target_path and protocol["target_identity"]==target_sha
@@ -961,9 +956,6 @@ def test_randomized_replicated_selection_acf_preregistration_is_active_and_froze
     assert protocol["observer_feedback_to_subject"] is False
     assert protocol["designer_fitness_or_reward"] is False
     assert protocol["acquired_learned_state_heredity"] is False
-    assert protocol["selection_gate_status"]=="PREREGISTERED_EXECUTION_PENDING"
-    assert protocol["catalytic_screening_status"]=="HOLD_SELECTION_RESULT_PENDING"
-    assert protocol["next_p0"]=="EXECUTE_FROZEN_RANDOMIZED_REPLICATED_SELECTION_ACF_QUALIFICATION"
     target=_json(target_path)
     assert target["canonical_sha256"]==target_sha
     assert target["panel"]["arm_count"]==48 and len(target["blocks"])==8
@@ -977,12 +969,59 @@ def test_randomized_replicated_selection_acf_preregistration_is_active_and_froze
     assert evidence[evid]["simulation_runs"]==0 and evidence[evid]["target_identity"]==target_sha
     assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_RANDOMIZED_REPLICATED_SELECTION_ACF_EXECUTION_SEPARATE_UNIT"
     assert dec in manifest["active_decision_ids"]
+    assert exp["protocol"]["target_identity"]==target_sha
+
+def test_randomized_replicated_selection_acf_result_is_active_and_joint_mediation_failure_is_frozen() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    exp_id="SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION"
+    source="docs/迭代/v0.310_randomized_replicated_Selection_ACF资格结果.md"
+    exp=experiments[exp_id]
+    assert manifest["active_experiment_id"]==exp_id==experiments_doc["active_experiment_id"]
+    assert manifest["active_task"]["id"]==exp_id
+    assert manifest["active_task"]["status"]==exp["status"]
+    assert manifest["active_iteration_source"]==source==exp["source_doc"]
+    assert exp["status"]=="COMPLETE_NOT_QUALIFIED_JOINT_LEARNING_HEREDITY_MEDIATION_NOT_COLOCALIZED_SOURCE_REVIEW_REQUIRED"
+    protocol=exp["protocol"];result=protocol["execution_result"]
+    assert result["status"]=="NOT_QUALIFIED_OR_INCONCLUSIVE"
+    assert result["source_commit"]=="3f89c418d48e"
+    assert result["requested_max_workers"]==result["resolved_max_workers"]==16
+    assert result["completed_arm_count"]==result["arm_report_count"]==48
+    assert result["partial_arm_count"]==result["child_error_count"]==0
+    assert result["mechanical_integrity_valid_block_count"]==8 and result["invalid_block_count"]==0
+    assert result["primary_acf_recurrent_pair_count"]==4
+    assert result["identified_pair_count"]==0
+    assert result["repeatable_across_fresh_structure_panels"] is False
+    assert result["primary_recurrent_pairs"]=={"P1":[[0,1],[8,9]],"P2":[[2,3],[18,19]]}
+    assert result["joint_causal_boundary"]["P2_2_3"].endswith("NO_LEARNING_DEPENDENCE")
+    assert result["joint_causal_boundary"]["P2_18_19"].endswith("NO_HEREDITY_DEPENDENCE")
+    assert result["panel_canonical_sha256"]=="0e8982375c2d4d18b47a752fd4dc855332ba8745f96d9838e5f17c536870ad56"
+    assert result["panel_file_sha256"]=="747d812c46bce4cfec1ed6ca1931eae05e5a5add8c32157341383953c76543bb"
+    assert result["artifact_manifest_canonical_sha256"]=="67f5d9ce9918307cb36cf0cf93836be67bae855d1957f27ce38835944ae011f8"
+    assert result["artifact_manifest_file_sha256"]=="e7d9e0971e7c37e8052bce887571236a736c0bd5e4c7899a87e9aeab7523247e"
+    assert result["artifact_count"]==48
+    assert result["historical_effect_threshold_applied"] is False
+    assert result["observer_feedback_to_subject"] is False and result["designer_fitness_or_reward"] is False
+    assert protocol["selection_gate_status"]=="HOLD_NOT_QUALIFIED_JOINT_MEDIATION_COLOCALIZATION_FAILURE"
+    assert protocol["catalytic_screening_status"]=="HOLD_SELECTION_GATE_OPEN"
+    assert protocol["next_p0"]=="SELECTION_JOINT_MEDIATION_OWNER_SOURCE_FIRST_REVIEW"
+    evid="EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PANEL"
+    dec="DEC-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PANEL"
+    assert evidence[evid]["status"]=="COMPLETE_NOT_QUALIFIED_JOINT_LEARNING_HEREDITY_MEDIATION_NOT_COLOCALIZED"
+    assert evidence[evid]["simulation_runs"]==48
+    assert evidence[evid]["panel_canonical_sha256"]==result["panel_canonical_sha256"]
+    assert decisions[dec]["status"]=="SELECTION_HOLD_RANDOMIZED_ACF_COMPONENT_PRESENT_JOINT_MEDIATION_REVIEW_REQUIRED"
+    assert dec in manifest["active_decision_ids"]
     issue=next(x for x in hypotheses["issues"] if x["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_FRESH_RANDOMIZED_REPLICATED_SELECTION_ACF_PREREGISTERED_EXECUTION_PENDING"
+    assert issue["status"]=="ACTIVE_RANDOMIZED_ACF_COMPONENT_PRESENT_ZERO_JOINT_IDENTIFIED_MEDIATION_REVIEW_REQUIRED"
     by={x["id"]:x for x in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_OWNER_DECOUPLED_STRUCTURE_WORLD_ASSIGNMENT_SEEDS_FROZEN_NO_NEW_SELECTOR"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="FROZEN_RANDOMIZED_REPLICATED_STRUCTURE_ACF_EXECUTION_PENDING"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="FROZEN_WORLD_BLOCK_RANDOMIZATION_CLUSTERING_ITT_ACF_EXECUTION_PENDING"
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_SELECTION_OWNER_INTEGRITY_VALID_8_OF_8_NO_NEW_SELECTOR"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="PRIMARY_ACF_RECURRENT_4_OF_24_ZERO_FULL_IDENTIFIED_JOINT_CAUSAL_DEPENDENCE_OPEN"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="RANDOMIZED_ACF_IDENTIFIABILITY_VALID_JOINT_MEDIATION_OWNER_COLOCALIZATION_REVIEW_REQUIRED"
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:
     ledger = _json("state/hypothesis_ledger.json")

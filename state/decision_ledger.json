@@ -2965,6 +2965,18 @@
       ],
       "source_doc": "docs/迭代/v0.309_randomized_replicated_Selection_ACF资格预注册.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PANEL",
+      "status": "SELECTION_HOLD_RANDOMIZED_ACF_COMPONENT_PRESENT_JOINT_MEDIATION_REVIEW_REQUIRED",
+      "decision": "v0.309 frozen randomized ACF execution is NOT QUALIFIED under the full contract. Four exact natural structure pairs show cohort-recurrent context-average reproductive ACF, but no same pair simultaneously has Learning dependence, structural-heredity dependence and dual-cohort temporal mediation. Do not combine evidence across pairs, remove cuts, add worlds or relax thresholds. Selection/catalytic remain HOLD; next P0 is zero-simulation joint mediation/owner co-localization source-first review.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW"
+      ],
+      "source_doc": "docs/迭代/v0.310_randomized_replicated_Selection_ACF资格结果.md",
+      "next_experiment_ids": []
     }
   ]
 }

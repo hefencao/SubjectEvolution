@@ -66,12 +66,12 @@
   "active_task": {
     "id": "SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION",
     "type": "EXPERIMENT",
-    "status": "PREREGISTERED_FRESH_RANDOMIZED_REPLICATED_SELECTION_ACF_NO_EXECUTION",
-    "purpose": "v0.309 freezes the fresh 48-arm randomized replicated structure ACF Selection target with independent structure/world/assignment seeds, reciprocal block averaging, all-block ITT inclusion and required Learning/heredity controls. simulation=0; execution next; Selection/catalytic HOLD."
+    "status": "COMPLETE_NOT_QUALIFIED_JOINT_LEARNING_HEREDITY_MEDIATION_NOT_COLOCALIZED_SOURCE_REVIEW_REQUIRED",
+    "purpose": "v0.310 records the exact randomized ACF result: 4/24 primary recurrent structure pairs but 0 full identified because Learning/heredity/temporal causal requirements do not co-localize. Selection/catalytic HOLD; next P0 is joint mediation owner source-first review."
   },
   "active_experiment_id": "SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.309_randomized_replicated_Selection_ACF资格预注册.md",
+  "active_iteration_source": "docs/迭代/v0.310_randomized_replicated_Selection_ACF资格结果.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -271,7 +271,8 @@
     "DEC-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
     "DEC-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PANEL",
     "DEC-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW",
-    "DEC-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PREREGISTRATION"
+    "DEC-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PREREGISTRATION",
+    "DEC-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PANEL"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

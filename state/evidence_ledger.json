@@ -4788,6 +4788,33 @@
       "parent_evidence_ids": [
         "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PANEL",
+      "experiment_id": "SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION",
+      "class": "DEVELOPMENT_PROBE",
+      "status": "COMPLETE_NOT_QUALIFIED_JOINT_LEARNING_HEREDITY_MEDIATION_NOT_COLOCALIZED",
+      "summary": "Exact v0.309 48-arm randomized replicated ACF panel completed with 8/8 block integrity and 0 invalid. Four of 24 exact structure pairs showed primary ACF recurrence across fresh world cohorts, including pairs in both P1 and P2, but zero pairs co-localized primary recurrence with both Learning and structural-heredity dependence plus dual-cohort temporal mediation.",
+      "artifacts": [
+        "docs/迭代/v0.310_randomized_replicated_Selection_ACF资格结果.md",
+        "docs/results/SUBJECT_NN_RANDOMIZED_REPLICATED_SELECTION_ACF_QUALIFICATION.md",
+        "studies/d1z_subject_vm_randomized_replicated_selection_acf_v1/target.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_randomized_replicated_selection_acf_v1/panel_report.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_randomized_replicated_selection_acf_v1/artifact_manifest.json"
+      ],
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_randomized_replicated_selection_acf_v1",
+      "target_identity": "3501eb8d1c596fd1ed9dd7b84e61ae207b8d9233286cb27a1e37fd6848b92afc",
+      "panel_canonical_sha256": "0e8982375c2d4d18b47a752fd4dc855332ba8745f96d9838e5f17c536870ad56",
+      "panel_report_file_sha256": "747d812c46bce4cfec1ed6ca1931eae05e5a5add8c32157341383953c76543bb",
+      "artifact_manifest_canonical_sha256": "67f5d9ce9918307cb36cf0cf93836be67bae855d1957f27ce38835944ae011f8",
+      "artifact_manifest_file_sha256": "e7d9e0971e7c37e8052bce887571236a736c0bd5e4c7899a87e9aeab7523247e",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SELECTION-ESTIMAND-IDENTIFIABILITY-REVIEW"
+      ],
+      "result": "NOT_QUALIFIED_OR_INCONCLUSIVE; 48/48 arms; invalid_blocks=0; primary_acf_recurrent_pairs=4/24; identified_pairs=0/24; P1 primary pairs 0-1 and 8-9 lack joint Learning/heredity dependence; P2 2-3 lacks Learning dependence and 18-19 lacks heredity dependence.",
+      "claim_boundary": "Development evidence that natural structure identity can have randomized context-average descendant-reproductive effects, but no qualification of heritable-learning Selection because causal dependencies do not co-localize on the same pair. No catalytic, designer fitness/reward, de-novo enrichment or acquired-state heredity claim.",
+      "simulation_runs": 48
     }
   ]
 }

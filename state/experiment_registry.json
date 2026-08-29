@@ -8054,10 +8054,10 @@
     },
     {
       "id": "SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION",
-      "status": "PREREGISTERED_FRESH_RANDOMIZED_REPLICATED_SELECTION_ACF_NO_EXECUTION",
-      "evidence_class": "CONTRACT_REVIEW",
-      "source_doc": "docs/迭代/v0.309_randomized_replicated_Selection_ACF资格预注册.md",
-      "purpose": "Preregister a fresh randomized replicated reciprocal-assignment structure average-causal-fitness Selection qualification with independently frozen structure/world/assignment seeds, all-block ITT inclusion, world-block replication, Learning/heredity cuts and observer-only lineage accounting.",
+      "status": "COMPLETE_NOT_QUALIFIED_JOINT_LEARNING_HEREDITY_MEDIATION_NOT_COLOCALIZED_SOURCE_REVIEW_REQUIRED",
+      "evidence_class": "DEVELOPMENT_PROBE",
+      "source_doc": "docs/迭代/v0.310_randomized_replicated_Selection_ACF资格结果.md",
+      "purpose": "Execute the exact v0.309 randomized replicated structure ACF target and determine whether primary context-average structure fitness recurrence co-localizes on the same exact natural structure pair with Learning dependence, structural-heredity dependence and temporal mediation.",
       "stop_conditions": [
         "No simulation in this preregistration commit; execution is a separate governed unit.",
         "Do not read/reassess 970xx raw to choose structure/world counts, horizon, effect floor or qualification threshold.",
@@ -8222,16 +8222,68 @@
         "observer_feedback_to_subject": false,
         "designer_fitness_or_reward": false,
         "acquired_learned_state_heredity": false,
-        "selection_gate_status": "PREREGISTERED_EXECUTION_PENDING",
-        "catalytic_screening_status": "HOLD_SELECTION_RESULT_PENDING",
-        "next_p0": "EXECUTE_FROZEN_RANDOMIZED_REPLICATED_SELECTION_ACF_QUALIFICATION"
+        "selection_gate_status": "HOLD_NOT_QUALIFIED_JOINT_MEDIATION_COLOCALIZATION_FAILURE",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "SELECTION_JOINT_MEDIATION_OWNER_SOURCE_FIRST_REVIEW",
+        "execution_result": {
+          "status": "NOT_QUALIFIED_OR_INCONCLUSIVE",
+          "source_commit": "3f89c418d48e",
+          "requested_max_workers": 16,
+          "resolved_max_workers": 16,
+          "arm_process_isolation": true,
+          "completed_arm_count": 48,
+          "arm_report_count": 48,
+          "partial_arm_count": 0,
+          "child_error_count": 0,
+          "mechanical_integrity_valid_block_count": 8,
+          "invalid_block_count": 0,
+          "primary_acf_recurrent_pair_count": 4,
+          "identified_pair_count": 0,
+          "repeatable_across_fresh_structure_panels": false,
+          "primary_recurrent_pairs": {
+            "P1": [
+              [
+                0,
+                1
+              ],
+              [
+                8,
+                9
+              ]
+            ],
+            "P2": [
+              [
+                2,
+                3
+              ],
+              [
+                18,
+                19
+              ]
+            ]
+          },
+          "joint_causal_boundary": {
+            "P2_2_3": "PRIMARY_PLUS_HEREDITY_PLUS_TEMPORAL_NO_LEARNING_DEPENDENCE",
+            "P2_18_19": "PRIMARY_PLUS_LEARNING_PLUS_TEMPORAL_NO_HEREDITY_DEPENDENCE",
+            "P1_primary_pairs": "PRIMARY_ONLY_NO_DUAL_COHORT_LEARNING_OR_HEREDITY_DEPENDENCE"
+          },
+          "panel_canonical_sha256": "0e8982375c2d4d18b47a752fd4dc855332ba8745f96d9838e5f17c536870ad56",
+          "panel_file_sha256": "747d812c46bce4cfec1ed6ca1931eae05e5a5add8c32157341383953c76543bb",
+          "artifact_manifest_canonical_sha256": "67f5d9ce9918307cb36cf0cf93836be67bae855d1957f27ce38835944ae011f8",
+          "artifact_manifest_file_sha256": "e7d9e0971e7c37e8052bce887571236a736c0bd5e4c7899a87e9aeab7523247e",
+          "artifact_count": 48,
+          "historical_effect_threshold_applied": false,
+          "observer_feedback_to_subject": false,
+          "designer_fitness_or_reward": false
+        }
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PREREGISTRATION"
+        "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PREREGISTRATION",
+        "EVID-SUBJECT-NN-RANDOMIZED-REPLICATED-SELECTION-ACF-QUALIFICATION-PANEL"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "result_summary": "Fresh target frozen but unexecuted: 2 natural structure panels, 8 independent world blocks, reciprocal randomized assignment, intact/write-cut/inheritance-cut, all-block ITT ACF with block-level replication. Selection/catalytic remain HOLD until separate execution.",
+      "result_summary": "Exact 48-arm randomized ACF panel completed with 0 invalid blocks. Primary context-average structure ACF recurred for 4/24 pairs across independent cohorts, but no pair simultaneously satisfied Learning dependence, structural-heredity dependence and dual-cohort temporal mediation; identified=0/24. Selection/catalytic remain HOLD; next source-first review must diagnose joint mediation/owner co-localization without relaxing cuts or selecting favorable pairs.",
       "development_seeds": [],
       "fresh_seeds": [
         97101,
