@@ -40,6 +40,7 @@
     "docs/迭代/v0.287_Learning门资格判定面板合同.md",
     "docs/迭代/v0.288_Learning_substrate证据恢复与可识别性治理.md",
     "docs/迭代/v0.289_Learning_substrate可观测前提source-first审查.md",
+    "docs/迭代/v0.290_Learning_substrate解释判别fresh诊断预注册.md",
     "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md"
   ],
   "required_machine_state": [
@@ -49,16 +50,16 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
+  "active_research_line": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC",
   "active_task": {
-    "id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
+    "id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC",
     "type": "EXPERIMENT",
-    "status": "COMPLETE_SOURCE_REVIEW_PREDICATES_FROZEN_FRESH_DIAGNOSTIC_NOT_YET_PREREGISTERED",
-    "purpose": "冻结未来 fresh Learning substrate diagnostic 的 A/B/E observability predicates 与 raw identity contract；v0.287 retrospective raw 仍 unavailable，本单元零 simulation。"
+    "status": "PREREGISTERED_TARGET_FROZEN_NOT_EXECUTED",
+    "purpose": "按 target b5a4518e… 冻结 fresh Learning-substrate explanation-discriminating diagnostic；本预注册零 simulation，下一单元才执行。"
   },
-  "active_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.289_Learning_substrate可观测前提source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.290_Learning_substrate解释判别fresh诊断预注册.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -238,7 +239,8 @@
     "DEC-SUBJECT-NN-E6-EXPOSURE-GATE-QUALIFIED",
     "DEC-SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION-PANEL",
     "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY",
-    "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW"
+    "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
+    "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

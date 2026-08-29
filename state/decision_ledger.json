@@ -2727,7 +2727,21 @@
         "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW"
       ],
       "source_doc": "docs/迭代/v0.289_Learning_substrate可观测前提source-first审查.md",
-      "next_experiment_ids": []
+      "next_experiment_ids": [
+        "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC"
+      ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION",
+      "status": "FRESH_DIAGNOSTIC_TARGET_FROZEN_EXECUTION_AUTHORIZED_NOT_RUN",
+      "decision": "接受 v0.290 fresh Learning-substrate diagnostic 预注册：target b5a4518e… 冻结 seeds 95301..95316、两臂 1024 ticks、first-64 outcome-independent A1/A2/B1/B2、E1-E4 identity/raw persistence、single-use fail-closed pair execution 与 raw-only panel assessor。该 panel 无 Learning gate threshold，不与 v0.287 合并；本提交零 simulation。提交后才授权按 frozen runbook 执行；Selection/catalytic HOLD。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION"
+      ],
+      "source_doc": "docs/迭代/v0.290_Learning_substrate解释判别fresh诊断预注册.md",
+      "next_experiment_ids": [
+        "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC"
+      ]
     }
   ]
 }

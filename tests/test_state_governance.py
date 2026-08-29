@@ -57,7 +57,7 @@ def test_current_sequence_matches_registry_and_preserves_frozen_prediction_progr
     assert by_id["PRED-G0"]["new_mechanism"] is False
 
 
-def test_learning_observability_review_is_current_and_preserves_no_rerun_contract() -> None:
+def test_learning_substrate_diagnostic_is_preregistered_without_retrying_v0287() -> None:
     manifest = _json("state/governance_manifest.json")
     experiments_doc = _json("state/experiment_registry.json")
     decisions_doc = _json("state/decision_ledger.json")
@@ -67,45 +67,47 @@ def test_learning_observability_review_is_current_and_preserves_no_rerun_contrac
     evidence = {item["id"]: item for item in evidence_doc["evidence"]}
 
     recovery_id = "SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY"
-    active_id = "SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW"
-    source_doc = "docs/迭代/v0.289_Learning_substrate可观测前提source-first审查.md"
+    review_id = "SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW"
+    active_id = "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC"
+    source_doc = "docs/迭代/v0.290_Learning_substrate解释判别fresh诊断预注册.md"
     recovery = experiments[recovery_id]
+    review = experiments[review_id]
     active = experiments[active_id]
 
     assert manifest["active_experiment_id"] == active_id
     assert experiments_doc["active_experiment_id"] == active_id
     assert manifest["active_iteration_source"] == source_doc == active["source_doc"]
-    assert manifest["active_research_line"] == "SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW"
-    assert recovery["next_experiment_ids"] == [active_id]
-    assert decisions["DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY"]["next_experiment_ids"] == [active_id]
-    assert decisions["DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW"]["status"] == (
-        "SOURCE_REVIEW_COMPLETE_FRESH_DIAGNOSTIC_PREREGISTRATION_AUTHORIZED"
-    )
-    assert evidence["EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-RECOVERY-BLOCKER"]["status"] == (
-        "CURRENT_MACHINE_RAW_NOT_RECOVERED_ANALYSIS_BLOCKED"
-    )
-    assert evidence["EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW"]["status"] == (
-        "COMPLETE_SOURCE_REVIEW_OBSERVABILITY_PREDICATES_FROZEN"
-    )
-
-    frozen_seeds = list(range(94001, 94017))
-    recovery_protocol = recovery["protocol"]
+    assert manifest["active_research_line"] == active_id
     assert recovery["status"] == "BLOCKED_RAW_EVIDENCE_UNAVAILABLE"
-    assert recovery_protocol["simulation_runs_authorized"] == 0
-    assert recovery_protocol["observed_sources_forbidden_to_rerun"] == frozen_seeds
-
-    protocol = active["protocol"]
-    assert active["status"] == (
-        "COMPLETE_SOURCE_REVIEW_PREDICATES_FROZEN_FRESH_DIAGNOSTIC_NOT_YET_PREREGISTERED"
+    assert review["next_experiment_ids"] == [active_id]
+    assert decisions["DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW"]["next_experiment_ids"] == [active_id]
+    assert decisions["DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION"]["status"] == (
+        "FRESH_DIAGNOSTIC_TARGET_FROZEN_EXECUTION_AUTHORIZED_NOT_RUN"
     )
-    assert protocol["mode"] == "source-first-observability-review-only"
-    assert protocol["simulation_runs_authorized"] == 0
-    assert protocol["observed_sources_forbidden_to_rerun"] == frozen_seeds
-    assert protocol["fresh_target_created"] is False
-    assert protocol["fresh_seeds_frozen"] is False
-    assert protocol["fresh_horizon_frozen"] is False
-    assert protocol["learning_gate_retry_authorized"] is False
-    assert protocol["fresh_diagnostic_preregistration_authorized"] is True
+    assert evidence["EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION"]["status"] == (
+        "TARGET_FROZEN_NOT_EXECUTED"
+    )
+
+    frozen = set(range(94001, 94017))
+    fresh = list(range(95301, 95317))
+    protocol = active["protocol"]
+    assert active["status"] == "PREREGISTERED_TARGET_FROZEN_NOT_EXECUTED"
+    assert protocol["target_identity"] == "b5a4518ecd070065b457ef8b2e5cf9424076e44b8e7e0f5dcfeb2be67857604f"
+    assert protocol["seeds"] == fresh
+    assert not (frozen & set(fresh))
+    assert protocol["conditions"] == ["intact", "e6_binding_cut"]
+    assert protocol["ticks_per_arm"] == 1024
+    assert protocol["early_window_ticks"] == 64
+    assert protocol["panel_gate_threshold"] is None
+    assert protocol["v0287_threshold_reuse_forbidden"] is True
+    assert protocol["pool_with_v0287_forbidden"] is True
+    assert protocol["preregistration_simulation_runs"] == 0
+    assert protocol["planned_arm_runs"] == 32
+    assert protocol["partial_pair_resume_forbidden"] is True
+    assert protocol["assessment_requires_all_32_valid_reports"] is True
+    assert protocol["result_root_locator"]["relative_subdir"] == (
+        "subject_vm_e6_learning_substrate_diagnostic_v1"
+    )
     assert protocol["predicate_families"] == {
         "A_exposure": ["A1_JOINT_OPPORTUNITY", "A2_BINDING_OPPORTUNITY"],
         "B_owner_lifecycle": ["B1_STAGE_CONVERSION", "B2_CONSUMPTION_CONVERSION"],

@@ -1,0 +1,124 @@
+{
+  "schema": "se-subject-vm-e6-learning-substrate-diagnostic-target-v1",
+  "study_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC",
+  "evidence_class": "DEVELOPMENT_PROBE",
+  "parent_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
+  "question": "Do outcome-independent early exposure/lifecycle readiness predicates discriminate fresh substrate pairs that later show an E6-binding causal trajectory divergence?",
+  "panel": {
+    "seeds": [
+      95301,
+      95302,
+      95303,
+      95304,
+      95305,
+      95306,
+      95307,
+      95308,
+      95309,
+      95310,
+      95311,
+      95312,
+      95313,
+      95314,
+      95315,
+      95316
+    ],
+    "conditions": [
+      "intact",
+      "e6_binding_cut"
+    ],
+    "ticks_per_arm": 1024,
+    "early_window_ticks": 64,
+    "fresh_against_v0287": true,
+    "single_use_per_seed_pair": true,
+    "no_pool_with_v0287": true
+  },
+  "predicate_contract": {
+    "A1_JOINT_OPPORTUNITY": "intact first-64 ticks contain >=1 candidate row with target and exactly one argument; all candidate-operation key reconciliations pass",
+    "A2_BINDING_OPPORTUNITY": "intact first-64 matched cumulative counter has positive total consecutive-tick increment and no negative increment",
+    "B1_STAGE_CONVERSION": "intact first-64 staged_rows cumulative counter has positive total consecutive-tick increment and no negative increment",
+    "B2_CONSUMPTION_CONVERSION": "intact first-64 consumed_rows cumulative counter has positive total consecutive-tick increment and no negative increment; lifecycle drop composition is retained",
+    "categories": [
+      "NO_EARLY_EXPOSURE",
+      "EARLY_EXPOSURE_NO_LIFECYCLE",
+      "EARLY_LIFECYCLE_READY"
+    ],
+    "thresholds": "none; predicates are binary structural/readiness facts and the panel is diagnostic, not a gate retry"
+  },
+  "outcome_contract": {
+    "pair_identity": "same seed, same initial graph, exact target/config/tick identities",
+    "cut_isolation": "e6_binding_cut has zero matched/staged/consumed E6 counters while ordinary feedback remains enabled",
+    "causal_divergence": "first full-window tick where candidate+ordinary-success signature differs between arms",
+    "behavior_manifestation": "full-window total ordinary-success count differs after a causal divergence",
+    "no_learning_gate_threshold": true,
+    "v0287_threshold_reuse_forbidden": true
+  },
+  "interpretation_contract": {
+    "no_divergence": "diagnostic inconclusive; no Learning negative and no sample rescue",
+    "A_ready_necessary": "compatible only if every divergent pair is A-ready; discriminating support additionally requires at least one non-divergent non-A-ready pair",
+    "B_ready_necessary": "compatible only if every divergent pair is B-ready; discriminating support additionally requires at least one A-ready non-divergent B-not-ready pair",
+    "AB_ready_nondivergent": "counterexample to A/B sufficiency; does not imply value or selection",
+    "any_result": "Learning remains separate from v0.287 qualification; Selection and catalytic screening remain HOLD"
+  },
+  "configuration_contract": {
+    "intact_vs_cut_only_difference": "emission_credit_binding_enabled plus required lifecycle-schema fallback",
+    "ordinary_feedback_enabled_both_arms": true,
+    "emission_carrier_consumption_enabled_both_arms": true,
+    "thought_event_capacity_per_subject": 64,
+    "thought_event_retention_ticks": 48,
+    "observer_accounting_feed_back": false,
+    "candidate_selection_or_ranking": false,
+    "shared_runtime_change": false
+  },
+  "artifact_contract": {
+    "result_root_resolver": "se-workspace path result",
+    "relative_subdir": "subject_vm_e6_learning_substrate_diagnostic_v1",
+    "pair_output": "seed_<seed>/<condition>/observation_report.json",
+    "partial_pair_prefix": "_partial_seed_<seed>",
+    "completed_pair_never_rerun": true,
+    "partial_pair_fail_closed_no_resume": true,
+    "assessment_requires_all_32_identity-valid_arm_reports": true,
+    "manifest": "artifact_manifest.json with per-arm SHA-256 before panel outcome report",
+    "panel": "panel_report.json with canonical SHA-256 and manifest SHA-256"
+  },
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.289_Learning_substrate可观测前提source-first审查.md",
+      "sha256": "09bb1e47bb60bae1f8fb1595cd2612734b23873f26543644c44d85fee6c318bd"
+    },
+    {
+      "path": "docs/迭代/v0.290_Learning_substrate解释判别fresh诊断预注册.md",
+      "sha256": "3cf28b39f8ebb66a8334cb5d31fc3de3a9d16ccf9300784b80475b0227f710bf"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_learning_substrate_diagnostic_v1/README.md",
+      "sha256": "6e1c1e8251c706cc7476b0f31093800e3a611eba1a0c87a5209e1ea77a8800c8"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_learning_substrate_diagnostic_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "2275c3259243cb3de1aa122a6b9c04816938045fe2bed94abd191ee56980f726"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_learning_substrate_diagnostic_v1/contract.py",
+      "sha256": "0eb589d06327669eb07e85195c7c518afb153ede74a47d77f40b22a0119919f2"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_learning_substrate_diagnostic_v1/run_probe.py",
+      "sha256": "120c1e470dbe518d226e9d4b8e6169310d6cfe40cb3c27226017274eb1faafbb"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_learning_substrate_diagnostic_v1/study.json",
+      "sha256": "d9765d5e73446205cbf24db271c70c0652026899dae28316c9e695836618e461"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_learning_substrate_diagnostic_v1/test_contract.py",
+      "sha256": "d28d8929599454aeded317d38920de9a21aa50756c2b52999dfd0ced11fd7c2f"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    }
+  ],
+  "claim_boundary": "Fresh explanation-discriminating development diagnostic only. It is not a retry, extension or rescue of the v0.287 Learning gate panel and makes no Goal/value, Selection, fitness or catalytic claim.",
+  "canonical_sha256": "b5a4518ecd070065b457ef8b2e5cf9424076e44b8e7e0f5dcfeb2be67857604f"
+}

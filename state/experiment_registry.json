@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -6196,6 +6196,130 @@
       "formal_evidence": false,
       "result_summary": "Current-machine raw recovery remains unavailable after a bounded final sweep, so retrospective v0.287 substrate comparison stays blocked. Source-first review confirms the existing recording-only observer is sufficient to preregister A exposure-opportunity, B lifecycle-conversion and E identity/raw-persistence predicates without runtime changes. A separate fresh diagnostic may now be designed, but no fresh target or run is authorized here.",
       "development_seeds": [],
+      "next_experiment_ids": [
+        "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC"
+      ]
+    },
+    {
+      "id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC",
+      "status": "PREREGISTERED_TARGET_FROZEN_NOT_EXECUTED",
+      "evidence_class": "DEVELOPMENT_PROBE",
+      "source_doc": "docs/迭代/v0.290_Learning_substrate解释判别fresh诊断预注册.md",
+      "purpose": "在不复用 v0.287 threshold/raw/outcome 的前提下，以 fresh pairs 诊断固定 early exposure/lifecycle readiness 是否区分后续 E6-binding causal divergence；本单元只预注册并冻结 target，不执行 simulation。",
+      "stop_conditions": [
+        "Do not execute until the preregistration commit is accepted and target/source identity verifies.",
+        "Do not use or rerun v0.287 seeds 94001..94016 and do not pool this diagnostic with v0.287.",
+        "Do not change seeds, 1024-tick horizon, first-64 early window, predicates or interpretation after any outcome is observed.",
+        "Stop and preserve any _partial_seed_<seed> artifact; do not resume or rerun that seed under this target.",
+        "Do not assess until all 32 arm reports are present and identity-valid; stop on any graph/config/target/tick mismatch.",
+        "Do not add a Learning gate threshold, sample rescue, Goal/value, Selection, fitness or catalytic interpretation."
+      ],
+      "support_conditions": [
+        "Fresh seeds 95301..95316 are disjoint from v0.287 and were unused as experiment seeds before freeze.",
+        "First 64 ticks are frozen from a pre-v0.287 natural-observer convention, not chosen from v0.287 divergence outcomes.",
+        "A1/A2 and B1/B2 use only intact first-64 recording-only observer data; full-window causal divergence is assessed separately.",
+        "Intact versus e6_binding_cut configuration differs only in emission_credit_binding_enabled and required lifecycle-schema fallback.",
+        "Artifact manifest SHA-binds every arm report before the canonical panel report is emitted; no partial panel assessment is allowed."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNE6LEARN-A-EXPOSURE",
+        "HYP-SUBNNE6LEARN-B-OWNER",
+        "HYP-SUBNNE6LEARN-C-VALUE",
+        "HYP-SUBNNE6LEARN-D-SELECTION",
+        "HYP-SUBNNE6LEARN-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "study-local recording-only fresh diagnostic and raw-only assessor; no shared-runtime mechanism",
+      "protocol": {
+        "parent_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
+        "target_path": "studies/d1z_subject_vm_e6_learning_substrate_diagnostic_v1/target.json",
+        "target_identity": "b5a4518ecd070065b457ef8b2e5cf9424076e44b8e7e0f5dcfeb2be67857604f",
+        "seeds": [
+          95301,
+          95302,
+          95303,
+          95304,
+          95305,
+          95306,
+          95307,
+          95308,
+          95309,
+          95310,
+          95311,
+          95312,
+          95313,
+          95314,
+          95315,
+          95316
+        ],
+        "conditions": [
+          "intact",
+          "e6_binding_cut"
+        ],
+        "ticks_per_arm": 1024,
+        "early_window_ticks": 64,
+        "predicate_families": {
+          "A_exposure": [
+            "A1_JOINT_OPPORTUNITY",
+            "A2_BINDING_OPPORTUNITY"
+          ],
+          "B_owner_lifecycle": [
+            "B1_STAGE_CONVERSION",
+            "B2_CONSUMPTION_CONVERSION"
+          ],
+          "E_identifiability": [
+            "E1_PAIR_IDENTITY",
+            "E2_RAW_COMPLETENESS",
+            "E3_RECOVERY_MANIFEST",
+            "E4_OUTCOME_SEPARATION"
+          ]
+        },
+        "substrate_categories": [
+          "NO_EARLY_EXPOSURE",
+          "EARLY_EXPOSURE_NO_LIFECYCLE",
+          "EARLY_LIFECYCLE_READY"
+        ],
+        "panel_gate_threshold": null,
+        "v0287_threshold_reuse_forbidden": true,
+        "pool_with_v0287_forbidden": true,
+        "result_root_policy": "project-external",
+        "result_root_locator": {
+          "resolver": "se-workspace path result",
+          "relative_subdir": "subject_vm_e6_learning_substrate_diagnostic_v1",
+          "current_resolved_path": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_e6_learning_substrate_diagnostic_v1"
+        },
+        "planned_arm_runs": 32,
+        "preregistration_simulation_runs": 0,
+        "execution_authorized_after_preregistration_commit": true,
+        "completed_pair_rerun_forbidden": true,
+        "partial_pair_resume_forbidden": true,
+        "assessment_requires_all_32_valid_reports": true,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-PREREGISTRATION"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "Fresh diagnostic target frozen at b5a4518e… with seeds 95301..95316, 1024 ticks/arm and a fixed first-64 early window. No simulation or outcome has been observed in this preregistration unit; no Learning gate threshold exists.",
+      "development_seeds": [
+        95301,
+        95302,
+        95303,
+        95304,
+        95305,
+        95306,
+        95307,
+        95308,
+        95309,
+        95310,
+        95311,
+        95312,
+        95313,
+        95314,
+        95315,
+        95316
+      ],
       "next_experiment_ids": []
     }
   ]
