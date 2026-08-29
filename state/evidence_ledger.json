@@ -4446,6 +4446,26 @@
       "target_identity": "0e8d7704c509419974ac282bf551324e869cdd52d9a3e8a40b4cfcf9fa3ceee0",
       "result": "COMPLETE_IDENTIFIED. causal_divergence=4/16; behavior_manifestation=3/16; A_ready_necessary=false; B_ready_necessary=false; A/B discriminating_support=false; ready_nondivergent=3.",
       "claim_boundary": "Rejects only frozen first-64 A/B necessity/sufficiency for later divergence. Does not reject later exposure/lifecycle prerequisites and does not change Learning gate, Goal/value, Selection or catalytic status."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW",
+      "experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW",
+      "class": "CONTRACT_REVIEW",
+      "status": "COMPLETE_SOURCE_REVIEW_PREFIX_CAUSAL_TEMPORAL_OWNER_FROZEN",
+      "summary": "Zero-simulation source audit shows existing per-record observer fields are sufficient to evaluate unchanged A1/A2/B1/B2 on the intact historical prefix strictly before first causal divergence. It admits PREFIX_CAUSAL_PRE_DIVERGENCE_STATE and rejects post-hoc longer fixed windows, ungrounded fixed lookbacks and horizon-ever-ready necessity. Canonical time is zero-based tick_records record_index.",
+      "artifacts": [
+        "docs/迭代/v0.295_Learning_substrate时序prefix可观测性source-first审查.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PANEL"
+      ],
+      "reviewed_sources": [
+        "studies/d1z_subject_vm_e6_learning_substrate_diagnostic_v2/contract.py",
+        "studies/d1z_subject_vm_e6_learning_substrate_diagnostic_v2/run_probe.py",
+        "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py"
+      ],
+      "simulation_runs": 0,
+      "claim_boundary": "Contract/source review only. It makes the later-time A/B explanation identifiable for a future fresh diagnostic but does not show that the explanation is true; no Learning/Goal/value/Selection/catalytic claim and no result rescue."
     }
   ]
 }

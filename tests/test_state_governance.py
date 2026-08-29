@@ -77,12 +77,11 @@ def test_repaired_learning_substrate_panel_closes_first64_necessity_only() -> No
     halted = experiments[halted_id]
     repair = experiments[repair_id]
 
-    assert manifest["active_experiment_id"] == active_id == experiments_doc["active_experiment_id"]
-    assert manifest["active_iteration_source"] == source_doc == active["source_doc"]
-    assert manifest["active_research_line"] == active_id
-    assert manifest["active_task"]["status"] == (
-        "COMPLETE_FIRST64_A_B_NECESSITY_REJECTED_TEMPORAL_REVIEW_REQUIRED"
+    assert active["source_doc"] == source_doc
+    assert manifest["active_experiment_id"] == (
+        "SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW"
     )
+    assert experiments_doc["active_experiment_id"] == manifest["active_experiment_id"]
     assert manifest["next_experiment_ids"] == [] == experiments_doc["next_experiment_ids"]
     assert active["status"] == (
         "COMPLETE_FIRST64_A_B_NECESSITY_REJECTED_TEMPORAL_REVIEW_REQUIRED"
@@ -130,18 +129,47 @@ def test_repaired_learning_substrate_panel_closes_first64_necessity_only() -> No
         if item["issue_id"] == "ISSUE-SUBJECT-NN-E6-LEARNING-SUBSTRATE-IDENTIFIABILITY"
     )
     by_hyp = {item["id"]: item for item in issue["competing_explanations"]}
-    assert issue["status"] == (
-        "ACTIVE_FIRST64_A_B_NECESSITY_REJECTED_TEMPORAL_IDENTIFIABILITY_REVIEW_REQUIRED"
-    )
-    assert by_hyp["HYP-SUBNNE6LEARN-A-EXPOSURE"]["status"] == (
-        "FIRST64_NECESSITY_REJECTED_3_OF_4_DIVERGENT_NOT_A_READY"
-    )
-    assert by_hyp["HYP-SUBNNE6LEARN-B-OWNER"]["status"] == (
-        "FIRST64_NECESSITY_REJECTED_3_OF_4_DIVERGENT_NOT_B_READY"
-    )
-    assert by_hyp["HYP-SUBNNE6LEARN-E-IDENTIFIABILITY"]["status"] == (
-        "REPAIRED_PANEL_E1_E4_COMPLETE_TEMPORAL_EXPLANATION_OPEN"
-    )
+    assert panel_evidence_id in by_hyp["HYP-SUBNNE6LEARN-A-EXPOSURE"]["evidence_ids"]
+    assert panel_evidence_id in by_hyp["HYP-SUBNNE6LEARN-B-OWNER"]["evidence_ids"]
+    assert panel_evidence_id in by_hyp["HYP-SUBNNE6LEARN-E-IDENTIFIABILITY"]["evidence_ids"]
+
+
+def test_temporal_substrate_observability_review_freezes_prefix_owner() -> None:
+    manifest = _json("state/governance_manifest.json")
+    experiments_doc = _json("state/experiment_registry.json")
+    decisions_doc = _json("state/decision_ledger.json")
+    evidence_doc = _json("state/evidence_ledger.json")
+    experiments = {item["id"]: item for item in experiments_doc["experiments"]}
+    decisions = {item["id"]: item for item in decisions_doc["decisions"]}
+    evidence = {item["id"]: item for item in evidence_doc["evidence"]}
+
+    active_id = "SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW"
+    source_doc = "docs/迭代/v0.295_Learning_substrate时序prefix可观测性source-first审查.md"
+    active = experiments[active_id]
+    assert manifest["active_experiment_id"] == active_id == experiments_doc["active_experiment_id"]
+    assert manifest["active_iteration_source"] == source_doc == active["source_doc"]
+    assert active["status"] == "COMPLETE_SOURCE_REVIEW_PREFIX_CAUSAL_TEMPORAL_OWNER_FROZEN_PREREGISTRATION_REQUIRED"
+    assert active["protocol"]["simulation_runs_authorized"] == 0
+    assert active["protocol"]["fresh_target_created"] is False
+    assert active["protocol"]["admitted_candidate"] == "PREFIX_CAUSAL_PRE_DIVERGENCE_STATE"
+    assert active["protocol"]["canonical_temporal_index"] == "zero-based tick_records record_index"
+    assert active["protocol"]["pre_divergence_prefix_rule"].endswith("excluding record d")
+    assert "POSTHOC_LONGER_FIXED_WINDOW_128_256_768" in active["protocol"]["rejected_candidates"]
+    assert active["protocol"]["shared_runtime_instrumentation_required"] is False
+    worker = active["protocol"]["future_runner"]
+    assert worker["required_worker_flag"] == "--max-workers"
+    assert worker["zero_semantics"] == "runner-defined auto mode"
+    assert worker["explicit_cap_example"] == 16
+    assert worker["execution_metadata_only"] is True
+    assert "subprocess/process" in worker["parallelism_isolation"]
+
+    evid = "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW"
+    dec = "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW"
+    assert evidence[evid]["status"] == "COMPLETE_SOURCE_REVIEW_PREFIX_CAUSAL_TEMPORAL_OWNER_FROZEN"
+    assert evidence[evid]["simulation_runs"] == 0
+    assert decisions[dec]["status"] == "SOURCE_REVIEW_COMPLETE_PREFIX_CAUSAL_PREREGISTRATION_REQUIRED"
+    assert dec in manifest["active_decision_ids"]
+
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:
     ledger = _json("state/hypothesis_ledger.json")

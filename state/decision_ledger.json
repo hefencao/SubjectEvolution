@@ -2788,6 +2788,16 @@
       ],
       "source_doc": "docs/迭代/v0.294_Learning_substrate_repaired_fresh诊断结果与时序边界.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW",
+      "status": "SOURCE_REVIEW_COMPLETE_PREFIX_CAUSAL_PREREGISTRATION_REQUIRED",
+      "decision": "接受 v0.295 temporal source-first review：下一 temporal diagnostic 只允许用 `PREFIX_CAUSAL_PRE_DIVERGENCE_STATE`——first divergent record index=d 时，仅对 intact `tick_records[:d]` 机械计算原 A1/A2/B1/B2，并严格排除 divergent record。禁止根据 v0.294 已观察 93/122/205/674 事后选 128/256/768 窗口、无独立依据的 fixed-N lookback 或 horizon-ever-ready necessity。现有 observer raw 足够，无需 shared-runtime instrumentation；本轮 simulation=0、target=none。下一单元必须 fresh preregistration。未来长 runner 的 --max-workers 0/16 必须由该 runner 明确定义且只作 execution metadata，并用 subprocess/process 隔离 seed。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW"
+      ],
+      "source_doc": "docs/迭代/v0.295_Learning_substrate时序prefix可观测性source-first审查.md",
+      "next_experiment_ids": []
     }
   ]
 }

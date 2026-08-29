@@ -43,6 +43,7 @@
     "docs/迭代/v0.290_Learning_substrate解释判别fresh诊断预注册.md",
     "docs/迭代/v0.293_Learning_substrate_repaired_fresh诊断预注册.md",
     "docs/迭代/v0.294_Learning_substrate_repaired_fresh诊断结果与时序边界.md",
+    "docs/迭代/v0.295_Learning_substrate时序prefix可观测性source-first审查.md",
     "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md"
   ],
   "required_machine_state": [
@@ -52,16 +53,16 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED",
+  "active_research_line": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW",
   "active_task": {
-    "id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED",
+    "id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW",
     "type": "EXPERIMENT",
-    "status": "COMPLETE_FIRST64_A_B_NECESSITY_REJECTED_TEMPORAL_REVIEW_REQUIRED",
-    "purpose": "repaired-fresh panel 已完成并拒绝 first-64 A/B readiness 的必要性/充分性；下一 P0 回到 temporal observability/identifiability source-first review，不直接延长窗口或追加样本。"
+    "status": "COMPLETE_SOURCE_REVIEW_PREFIX_CAUSAL_TEMPORAL_OWNER_FROZEN_PREREGISTRATION_REQUIRED",
+    "purpose": "zero-simulation temporal source review 已冻结 pre-divergence historical-prefix owner；下一 P0 是 fresh temporal diagnostic preregistration，禁止 post-hoc window/lookback rescue。"
   },
-  "active_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED",
+  "active_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.294_Learning_substrate_repaired_fresh诊断结果与时序边界.md",
+  "active_iteration_source": "docs/迭代/v0.295_Learning_substrate时序prefix可观测性source-first审查.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -246,7 +247,8 @@
     "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-HALTED",
     "DEC-SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR",
     "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PREREGISTRATION",
-    "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PANEL"
+    "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PANEL",
+    "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

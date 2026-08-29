@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED",
+  "active_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -6687,6 +6687,87 @@
         95415,
         95416
       ],
+      "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW",
+      "status": "COMPLETE_SOURCE_REVIEW_PREFIX_CAUSAL_TEMPORAL_OWNER_FROZEN_PREREGISTRATION_REQUIRED",
+      "evidence_class": "CONTRACT_REVIEW",
+      "source_doc": "docs/迭代/v0.295_Learning_substrate时序prefix可观测性source-first审查.md",
+      "purpose": "在 v0.294 拒绝 fixed first-64 A/B necessity 后，以零 simulation 的 source-first 审查冻结 pre-divergence historical-prefix temporal owner；拒绝 post-hoc 延长窗口，不创建 target。",
+      "stop_conditions": [
+        "Do not run, rerun, resume or reassess any simulation in this source-review unit.",
+        "Do not use v0.294 raw or observed divergence indices to select a numeric window, lookback or threshold.",
+        "Do not feed assessor outcomes, divergence timing or oracle answers into the subject network.",
+        "Do not change shared runtime or scientific target configuration in this unit.",
+        "Do not interpret temporal observability as Goal/value, Learning qualification, Selection or catalytic evidence."
+      ],
+      "support_conditions": [
+        "Existing tick_records capture candidate emissions, ordinary successes, producer reconciliation and E6 cumulative accounting every record without observer feedback.",
+        "Unchanged A1/A2/B1/B2 can be mechanically evaluated on any intact historical prefix without new runtime instrumentation.",
+        "Pair divergence is mechanically located by first tick-signature mismatch, allowing the precursor prefix to exclude the divergent record.",
+        "Canonical temporal coordinate is the zero-based tick_records record_index; record[\"tick\"] is post-step public time and is not the assessor coordinate.",
+        "A future fresh temporal diagnostic must preregister all seeds/horizon/identity/persistence and C1 mechanics before any new outcome."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNE6LEARN-A-EXPOSURE",
+        "HYP-SUBNNE6LEARN-B-OWNER",
+        "HYP-SUBNNE6LEARN-C-VALUE",
+        "HYP-SUBNNE6LEARN-D-SELECTION",
+        "HYP-SUBNNE6LEARN-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "source-first temporal observability/identifiability review only; no shared-runtime mechanism and no experiment execution",
+      "protocol": {
+        "mode": "source-first-temporal-observability-review-only",
+        "parent_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED",
+        "review_sources": [
+          "docs/迭代/v0.294_Learning_substrate_repaired_fresh诊断结果与时序边界.md",
+          "studies/d1z_subject_vm_e6_learning_substrate_diagnostic_v2/contract.py",
+          "studies/d1z_subject_vm_e6_learning_substrate_diagnostic_v2/run_probe.py",
+          "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py"
+        ],
+        "simulation_runs_authorized": 0,
+        "fresh_target_created": false,
+        "fresh_seeds_frozen": false,
+        "fresh_horizon_frozen": false,
+        "canonical_temporal_index": "zero-based tick_records record_index",
+        "admitted_candidate": "PREFIX_CAUSAL_PRE_DIVERGENCE_STATE",
+        "pre_divergence_prefix_rule": "for first divergent record index d, evaluate unchanged A1/A2/B1/B2 on intact tick_records[:d], excluding record d",
+        "audit_only_fields": [
+          "first_A_ready_index",
+          "first_B_ready_index"
+        ],
+        "rejected_candidates": [
+          "POSTHOC_LONGER_FIXED_WINDOW_128_256_768",
+          "UNGROUNDED_FIXED_N_TICK_LOOKBACK",
+          "HORIZON_EVER_READY_AS_NECESSITY"
+        ],
+        "shared_runtime_instrumentation_required": false,
+        "future_runner": {
+          "required_worker_flag": "--max-workers",
+          "zero_semantics": "runner-defined auto mode",
+          "explicit_cap_example": 16,
+          "execution_metadata_only": true,
+          "parallelism_isolation": "independent subprocess/process per seed; no same-process ThreadPool around v2 monkeypatch runner"
+        },
+        "next_preregistration_must_freeze": [
+          "fresh non-overlapping seeds and horizon",
+          "C1 prefix-causal assessor before outcomes",
+          "pair/cut identity and all-arm completeness",
+          "project-external raw persistence plus SHA manifest",
+          "no threshold/window/sample rescue",
+          "worker semantics as execution-only metadata"
+        ]
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PANEL",
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-TEMPORAL-OBSERVABILITY-REVIEW"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "Source-only audit freezes PREFIX_CAUSAL_PRE_DIVERGENCE_STATE as the only admitted temporal owner: for divergence index d, unchanged A/B predicates are computed on intact records[:d]. No new simulation/target/seed/window is created; post-hoc longer windows, ungrounded lookbacks and horizon-ever-ready necessity are rejected. Existing raw schema is sufficient; fresh preregistration is required before testing.",
+      "development_seeds": [],
       "next_experiment_ids": []
     }
   ]
