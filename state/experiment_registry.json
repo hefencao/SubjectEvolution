@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR",
+  "active_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -6440,6 +6440,170 @@
       "formal_evidence": false,
       "result_summary": "Deterministic producer-only red regression reproduced the old same-batch duplicate. v0.261.0 removes the secondary parameterized provenance-hash event namespace, reuses the canonical ordinary policy intent ID, validates producer IDs non-zero/unique, and retains explicit provenance sidecars. Focused 94 passed and bounded core FULL completed 60/60 with passed=true; v0.290 remains permanently halted/unassessed.",
       "development_seeds": [],
+      "next_experiment_ids": [
+        "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED"
+      ]
+    },
+    {
+      "id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED",
+      "status": "PREREGISTERED_TARGET_FROZEN_NOT_EXECUTED",
+      "evidence_class": "DEVELOPMENT_PROBE",
+      "source_doc": "docs/迭代/v0.293_Learning_substrate_repaired_fresh诊断预注册.md",
+      "purpose": "在 v0.261.0 world-event identity-owner repair 完成后，以全新且不与 v0.287/v0.290 重叠的 pairs 复用冻结 A/B/E predicates，诊断 early exposure/lifecycle readiness 是否区分后续 E6-binding causal divergence；本单元只冻结新 target，不执行 simulation。",
+      "stop_conditions": [
+        "Do not execute until this preregistration commit is accepted and target/source identity verifies exactly.",
+        "Do not use or rerun v0.287 seeds 94001..94016 or v0.290 seeds 95301..95316; do not pool with either prior panel.",
+        "Do not change seeds, 1024-tick horizon, first-64 early window, A/B/E predicates or interpretation after any outcome is observed.",
+        "Stop and preserve any _partial_seed_<seed> artifact; do not resume or rerun that seed under this target.",
+        "Do not assess until all 32 arm reports are present and identity-valid; stop on any graph/config/target/tick mismatch.",
+        "Do not add a Learning gate threshold, sample rescue, Goal/value, Selection, fitness or catalytic interpretation."
+      ],
+      "support_conditions": [
+        "v0.261.0 repair is FULL validated and the new target binds it as an engineering prerequisite without changing A/B/E predicate semantics.",
+        "Fresh seeds 95401..95416 were unreferenced before freeze and are disjoint from both 94001..94016 and 95301..95316.",
+        "A1 reconciliation remains (row,cognition_ordinal)-based; A2/B1/B2 remain first-64 cumulative-counter delta predicates.",
+        "Intact versus e6_binding_cut configuration differs only in emission_credit_binding_enabled and required lifecycle-schema fallback.",
+        "Artifact manifest SHA-binds every arm report before canonical panel output; no partial panel assessment is allowed."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNE6LEARN-A-EXPOSURE",
+        "HYP-SUBNNE6LEARN-B-OWNER",
+        "HYP-SUBNNE6LEARN-C-VALUE",
+        "HYP-SUBNNE6LEARN-D-SELECTION",
+        "HYP-SUBNNE6LEARN-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "study-local recording-only repaired-baseline fresh diagnostic and raw-only assessor; no shared-runtime mechanism",
+      "protocol": {
+        "parent_experiment_id": "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR",
+        "scientific_parent_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
+        "engineering_prerequisite_experiment_id": "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR",
+        "runtime_baseline_version": "0.261.0",
+        "world_event_identity_owner": "single canonical ordinary policy intent_id; parameterized provenance remains in explicit sidecars",
+        "target_path": "studies/d1z_subject_vm_e6_learning_substrate_diagnostic_v2/target.json",
+        "target_identity": "0e8d7704c509419974ac282bf551324e869cdd52d9a3e8a40b4cfcf9fa3ceee0",
+        "seeds": [
+          95401,
+          95402,
+          95403,
+          95404,
+          95405,
+          95406,
+          95407,
+          95408,
+          95409,
+          95410,
+          95411,
+          95412,
+          95413,
+          95414,
+          95415,
+          95416
+        ],
+        "frozen_prior_seeds": [
+          94001,
+          94002,
+          94003,
+          94004,
+          94005,
+          94006,
+          94007,
+          94008,
+          94009,
+          94010,
+          94011,
+          94012,
+          94013,
+          94014,
+          94015,
+          94016,
+          95301,
+          95302,
+          95303,
+          95304,
+          95305,
+          95306,
+          95307,
+          95308,
+          95309,
+          95310,
+          95311,
+          95312,
+          95313,
+          95314,
+          95315,
+          95316
+        ],
+        "conditions": [
+          "intact",
+          "e6_binding_cut"
+        ],
+        "ticks_per_arm": 1024,
+        "early_window_ticks": 64,
+        "predicate_families": {
+          "A_exposure": [
+            "A1_JOINT_OPPORTUNITY",
+            "A2_BINDING_OPPORTUNITY"
+          ],
+          "B_owner_lifecycle": [
+            "B1_STAGE_CONVERSION",
+            "B2_CONSUMPTION_CONVERSION"
+          ],
+          "E_identifiability": [
+            "E1_PAIR_IDENTITY",
+            "E2_RAW_COMPLETENESS",
+            "E3_RECOVERY_MANIFEST",
+            "E4_OUTCOME_SEPARATION"
+          ]
+        },
+        "substrate_categories": [
+          "NO_EARLY_EXPOSURE",
+          "EARLY_EXPOSURE_NO_LIFECYCLE",
+          "EARLY_LIFECYCLE_READY"
+        ],
+        "panel_gate_threshold": null,
+        "v0287_threshold_reuse_forbidden": true,
+        "pool_with_v0287_forbidden": true,
+        "pool_with_v0290_forbidden": true,
+        "result_root_policy": "project-external",
+        "result_root_locator": {
+          "resolver": "se-workspace path result",
+          "relative_subdir": "subject_vm_e6_learning_substrate_diagnostic_v2",
+          "current_resolved_path": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_e6_learning_substrate_diagnostic_v2"
+        },
+        "planned_arm_runs": 32,
+        "preregistration_simulation_runs": 0,
+        "execution_authorized_after_preregistration_commit": true,
+        "completed_pair_rerun_forbidden": true,
+        "partial_pair_resume_forbidden": true,
+        "assessment_requires_all_32_valid_reports": true,
+        "shared_runtime_change": false,
+        "preregistration_source_doc": "docs/迭代/v0.293_Learning_substrate_repaired_fresh诊断预注册.md"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PREREGISTRATION"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "result_summary": "Fresh repaired-baseline target 0e8d7704… preregistered with seeds 95401..95416, fixed first-64 A/B predicates, E1-E4 identity/raw persistence and independent project-external v2 result root. No simulation run; v0.290 remains halted/unassessed.",
+      "development_seeds": [
+        95401,
+        95402,
+        95403,
+        95404,
+        95405,
+        95406,
+        95407,
+        95408,
+        95409,
+        95410,
+        95411,
+        95412,
+        95413,
+        95414,
+        95415,
+        95416
+      ],
       "next_experiment_ids": []
     }
   ]

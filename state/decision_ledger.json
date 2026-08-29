@@ -2763,7 +2763,21 @@
         "EVID-SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR"
       ],
       "source_doc": "docs/迭代/v0.292_ThoughtEvent_ID单一事件身份owner修复.md",
-      "next_experiment_ids": []
+      "next_experiment_ids": [
+        "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED"
+      ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PREREGISTRATION",
+      "status": "REPAIRED_FRESH_DIAGNOSTIC_TARGET_FROZEN_EXECUTION_AUTHORIZED_NOT_RUN",
+      "decision": "接受 v0.293 repaired-fresh Learning-substrate diagnostic 预注册：target 0e8d7704… 冻结 seeds 95401..95416、intact/e6_binding_cut 两臂 1024 ticks、first-64 outcome-independent A1/A2/B1/B2、E1-E4 identity/raw persistence、single-use fail-closed pair execution 与 raw-only assessor。v0.261.0 identity-owner repair 仅作为工程 prerequisite，不改科学 predicate；940xx 与 953xx 全部禁用且不 pooling。本提交 simulation=0，无 Learning gate threshold；提交后才授权 frozen runbook。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED-PREREGISTRATION"
+      ],
+      "source_doc": "docs/迭代/v0.293_Learning_substrate_repaired_fresh诊断预注册.md",
+      "next_experiment_ids": [
+        "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED"
+      ]
     }
   ]
 }

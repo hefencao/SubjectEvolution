@@ -1,0 +1,139 @@
+{
+  "schema": "se-subject-vm-e6-learning-substrate-diagnostic-target-v2",
+  "study_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED",
+  "evidence_class": "DEVELOPMENT_PROBE",
+  "parent_experiment_id": "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR",
+  "scientific_parent_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
+  "engineering_prerequisite_experiment_id": "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR",
+  "question": "Do outcome-independent early exposure/lifecycle readiness predicates discriminate fresh substrate pairs that later show an E6-binding causal trajectory divergence?",
+  "panel": {
+    "seeds": [
+      95401,
+      95402,
+      95403,
+      95404,
+      95405,
+      95406,
+      95407,
+      95408,
+      95409,
+      95410,
+      95411,
+      95412,
+      95413,
+      95414,
+      95415,
+      95416
+    ],
+    "conditions": [
+      "intact",
+      "e6_binding_cut"
+    ],
+    "ticks_per_arm": 1024,
+    "early_window_ticks": 64,
+    "fresh_against_v0287": true,
+    "fresh_against_v0290": true,
+    "single_use_per_seed_pair": true,
+    "no_pool_with_v0287": true,
+    "no_pool_with_v0290": true
+  },
+  "predicate_contract": {
+    "A1_JOINT_OPPORTUNITY": "intact first-64 ticks contain >=1 candidate row with target and exactly one argument; all candidate-operation key reconciliations pass",
+    "A2_BINDING_OPPORTUNITY": "intact first-64 matched cumulative counter has positive total consecutive-tick increment and no negative increment",
+    "B1_STAGE_CONVERSION": "intact first-64 staged_rows cumulative counter has positive total consecutive-tick increment and no negative increment",
+    "B2_CONSUMPTION_CONVERSION": "intact first-64 consumed_rows cumulative counter has positive total consecutive-tick increment and no negative increment; lifecycle drop composition is retained",
+    "categories": [
+      "NO_EARLY_EXPOSURE",
+      "EARLY_EXPOSURE_NO_LIFECYCLE",
+      "EARLY_LIFECYCLE_READY"
+    ],
+    "thresholds": "none; predicates are binary structural/readiness facts and the panel is diagnostic, not a gate retry"
+  },
+  "outcome_contract": {
+    "pair_identity": "same seed, same initial graph, exact target/config/tick identities",
+    "cut_isolation": "e6_binding_cut has zero matched/staged/consumed E6 counters while ordinary feedback remains enabled",
+    "causal_divergence": "first full-window tick where candidate+ordinary-success signature differs between arms",
+    "behavior_manifestation": "full-window total ordinary-success count differs after a causal divergence",
+    "no_learning_gate_threshold": true,
+    "v0287_threshold_reuse_forbidden": true,
+    "v0290_partial_pooling_forbidden": true
+  },
+  "interpretation_contract": {
+    "no_divergence": "diagnostic inconclusive; no Learning negative and no sample rescue",
+    "A_ready_necessary": "compatible only if every divergent pair is A-ready; discriminating support additionally requires at least one non-divergent non-A-ready pair",
+    "B_ready_necessary": "compatible only if every divergent pair is B-ready; discriminating support additionally requires at least one A-ready non-divergent B-not-ready pair",
+    "AB_ready_nondivergent": "counterexample to A/B sufficiency; does not imply value or selection",
+    "any_result": "Learning remains separate from v0.287 qualification; Selection and catalytic screening remain HOLD"
+  },
+  "configuration_contract": {
+    "intact_vs_cut_only_difference": "emission_credit_binding_enabled plus required lifecycle-schema fallback",
+    "ordinary_feedback_enabled_both_arms": true,
+    "emission_carrier_consumption_enabled_both_arms": true,
+    "thought_event_capacity_per_subject": 64,
+    "thought_event_retention_ticks": 48,
+    "observer_accounting_feed_back": false,
+    "candidate_selection_or_ranking": false,
+    "runtime_baseline_version": "0.261.0",
+    "world_event_identity_owner": "single canonical ordinary policy intent_id; parameterized provenance remains in explicit sidecars",
+    "shared_runtime_change": false
+  },
+  "artifact_contract": {
+    "result_root_resolver": "se-workspace path result",
+    "relative_subdir": "subject_vm_e6_learning_substrate_diagnostic_v2",
+    "pair_output": "seed_<seed>/<condition>/observation_report.json",
+    "partial_pair_prefix": "_partial_seed_<seed>",
+    "completed_pair_never_rerun": true,
+    "partial_pair_fail_closed_no_resume": true,
+    "assessment_requires_all_32_identity-valid_arm_reports": true,
+    "manifest": "artifact_manifest.json with per-arm SHA-256 before panel outcome report",
+    "panel": "panel_report.json with canonical SHA-256 and manifest SHA-256"
+  },
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.289_Learning_substrate可观测前提source-first审查.md",
+      "sha256": "09bb1e47bb60bae1f8fb1595cd2612734b23873f26543644c44d85fee6c318bd"
+    },
+    {
+      "path": "docs/迭代/v0.290_Learning_substrate解释判别fresh诊断预注册.md",
+      "sha256": "3cf28b39f8ebb66a8334cb5d31fc3de3a9d16ccf9300784b80475b0227f710bf"
+    },
+    {
+      "path": "docs/迭代/v0.292_ThoughtEvent_ID单一事件身份owner修复.md",
+      "sha256": "a265b51bb5679d3e9c7f3f1d682f540325eb34b77c966b3b7bbd110463fbc36b"
+    },
+    {
+      "path": "docs/迭代/v0.293_Learning_substrate_repaired_fresh诊断预注册.md",
+      "sha256": "cb65a0d2ff511d036b554dd650a7702dfe457aa020df33b1ef4524b81d9b2716"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_learning_substrate_diagnostic_v2/README.md",
+      "sha256": "5c447459fc473c526d33c085978bb3338c613a9486ec14e8563733d14f5ab0b1"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_learning_substrate_diagnostic_v2/LOCAL_RUN_COMMANDS.md",
+      "sha256": "2fe8255163730fea1b6a97d8b8d9b4bd6f5fb69bd4d131939e73b7e1025bf1e2"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_learning_substrate_diagnostic_v2/contract.py",
+      "sha256": "afb07d23c697daac6cb5ae3fc2ad0172d3d4d97a081d8abe9618bcf8837924a5"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_learning_substrate_diagnostic_v2/run_probe.py",
+      "sha256": "87c489626a5d49c0af2fe7817cff43bf41efd6e9a6eb8ec52589a7fcb4bd3420"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_learning_substrate_diagnostic_v2/study.json",
+      "sha256": "37299c553c132818296bb1a7832c795ce7754b063f385d19d41d0fd817c8bcd7"
+    },
+    {
+      "path": "studies/d1z_subject_vm_e6_learning_substrate_diagnostic_v2/test_contract.py",
+      "sha256": "d04d37933e072d4e8d5587e7c833e387d5077685eeed735148ea711f726f1b03"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    }
+  ],
+  "claim_boundary": "Fresh repaired-baseline explanation-discriminating development diagnostic only. It is not a retry, extension or rescue of either the v0.287 Learning gate panel or the halted v0.290 diagnostic, and makes no Goal/value, Selection, fitness or catalytic claim.",
+  "canonical_sha256": "0e8d7704c509419974ac282bf551324e869cdd52d9a3e8a40b4cfcf9fa3ceee0"
+}

@@ -1,0 +1,69 @@
+{
+  "study_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-DIAGNOSTIC-REPAIRED",
+  "status": "PREREGISTERED_NOT_EXECUTED",
+  "evidence_class": "DEVELOPMENT_PROBE",
+  "parent_experiment_id": "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR",
+  "scientific_parent_experiment_id": "SUBJECT-NN-E6-LEARNING-SUBSTRATE-OBSERVABILITY-REVIEW",
+  "engineering_prerequisite_experiment_id": "SUBJECT-NN-THOUGHT-EVENT-ID-COLLISION-REPAIR",
+  "panel": {
+    "seeds": [
+      95401,
+      95402,
+      95403,
+      95404,
+      95405,
+      95406,
+      95407,
+      95408,
+      95409,
+      95410,
+      95411,
+      95412,
+      95413,
+      95414,
+      95415,
+      95416
+    ],
+    "conditions": [
+      "intact",
+      "e6_binding_cut"
+    ],
+    "ticks_per_arm": 1024,
+    "early_window_ticks": 64,
+    "v0287_threshold_reuse": false,
+    "v0290_partial_pooling": false,
+    "panel_gate_threshold": null
+  },
+  "predicate_families": {
+    "A": [
+      "A1_JOINT_OPPORTUNITY",
+      "A2_BINDING_OPPORTUNITY"
+    ],
+    "B": [
+      "B1_STAGE_CONVERSION",
+      "B2_CONSUMPTION_CONVERSION"
+    ],
+    "E": [
+      "E1_PAIR_IDENTITY",
+      "E2_RAW_COMPLETENESS",
+      "E3_RECOVERY_MANIFEST",
+      "E4_OUTCOME_SEPARATION"
+    ]
+  },
+  "stop_conditions": [
+    "Stop on any target/source/config/seed/tick/graph identity mismatch.",
+    "Stop on any partial pair; preserve the partial directory and do not resume or rerun that seed under this target.",
+    "Do not assess until all 32 arm reports exist and pass identity checks.",
+    "Do not change predicates, early window, seeds, horizon or interpretation after observing any outcome.",
+    "Do not use 94001..94016 or 95301..95316; do not pool with v0.287 or halted v0.290, reuse the 8/16 threshold, add seeds or rescue a null diagnostic.",
+    "Do not infer Goal/value, fitness, Selection or catalytic qualification."
+  ],
+  "result_root_policy": "project-external",
+  "result_root_locator": {
+    "resolver": "se-workspace path result",
+    "relative_subdir": "subject_vm_e6_learning_substrate_diagnostic_v2"
+  },
+  "runtime_baseline_version": "0.261.0",
+  "shared_runtime_change": false,
+  "simulation_runs_in_preregistration": 0
+}
