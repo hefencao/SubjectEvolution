@@ -1,0 +1,13 @@
+# Layered persistent-first-write integrated randomized-structure Selection qualification
+
+This V3 study implements only the observer-semantics repair admitted by `v0.338`. It does not reinterpret the halted V1/V2 targets, the historical v0.313 chronic whole-life Learning-cut negative, or V5 parent evidence.
+
+The primary layer is unchanged: 2 independent natural-structure panels, 4 world blocks per panel, reciprocal A/B assignments, H1 exact parent-structure identity heredity versus H0 functional-neutral replacement, ordinary lifetime Learning enabled in both cells, and a fixed generation>=1 accepted-reproduction endpoint at T=256. Every preregistered block remains in the primary ITT regardless of mediation opportunity.
+
+Only B0 observation semantics change from V2. During each H1 `source.step()`, a study-local scoped wrapper around `se.subject_vm.runtime.execute_activation` captures the ordinary returned feedback-plasticity batch and exact stable-owner learned-array pre/post state before later birth/death settlement can release a writer row. Returned batch rows must align exactly, internal microsteps must return no feedback-plasticity batch, and the whole-tick cumulative accounting delta must match the ordinary returned batch aggregate.
+
+Returned batch/accounting records mathematically nonzero bounded updates before `float32` storage. The causal write treatment is therefore defined separately: an owner is a persistent writer only when its learned arrays actually change bitwise across the ordinary activation. Persistent changed node/edge counts may not exceed the corresponding batch counts, but count/L1 equality is deliberately not required. A batch-positive row with no bitwise persistent change is recorded as `QUANTIZED_NONPERSISTENT_UPDATE`; it does not consume lifetime first-persistent-write identity and cannot create a neutral rollback branch.
+
+For each sampled structure side, B0 is the earliest generation>=1 owner's lifetime-first persistent learned-state write while that owner carries the exact inherited treatment structure. If that first persistent writer dies later in the same world tick, the event remains first and becomes a nonbranchable censor after settlement; no later survivor may replace it. Branch creation remains at end-of-world-tick settlement. Neutral rollback restores only actual persistent treated writers' exact pre-write learned arrays. Future Learning, phase-correct pre-intent projection, B2-B4, structure-oriented M and qualification logic are otherwise unchanged.
+
+No observer signal, structure label, fitness value, reproduction target, historical outcome, or branch result is fed to the Subject/world.

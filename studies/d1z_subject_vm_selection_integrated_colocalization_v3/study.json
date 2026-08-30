@@ -1,0 +1,21 @@
+{
+  "study_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3",
+  "evidence_class": "QUALIFICATION",
+  "parent_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
+  "runtime_baseline_version": "0.263.0",
+  "simulation_runs_in_preregistration": 0,
+  "shared_runtime_change": false,
+  "new_neural_mechanism": false,
+  "primary_arm_count": 32,
+  "panel_ticks": 256,
+  "mediation_pairs_per_panel": 2,
+  "mediation_pair_sampling": "independent outcome-blind preregistered RNG without replacement from 12 role-neutral pairs",
+  "selection_gate_before_execution": "HOLD",
+  "catalytic_gate_before_execution": "HOLD",
+  "observer_repair": "layered study-local pre-death ordinary execute_activation batch/accounting provenance plus exact persistent float32 learned-state mutation",
+  "post_step_persistent_writer_recovery": false,
+  "synthetic_and_finalization_tests_passed": 28,
+  "halted_v1_identity_family_reuse_authorized": false,
+  "first_write_semantics": "first persistent float32 learned-state mutation; batch-positive bitwise-nonpersistent updates are observer-only quantized no-ops",
+  "halted_v2_identity_family_reuse_authorized": false
+}

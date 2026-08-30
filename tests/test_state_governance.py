@@ -1951,22 +1951,19 @@ def test_repaired_integrated_selection_v2_execution_halt_remains_frozen_parent()
     assert halt_dec in manifest["active_decision_ids"]
 
 
-def test_integrated_batch_quantization_observer_review_is_active() -> None:
+def test_integrated_batch_quantization_observer_review_remains_frozen_parent() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
     evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
     decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
-    hypotheses=_json("state/hypothesis_ledger.json")
     exp_id="SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW"
     evid_id=f"EVID-{exp_id}"
     dec_id=f"DEC-{exp_id}"
     source="docs/迭代/v0.338_integrated_Selection_batch_quantization_observer_source-first审查.md"
     next_p0="PREREGISTER_FRESH_INTEGRATED_SELECTION_WITH_LAYERED_PREDEATH_PERSISTENT_FIRST_WRITE_OBSERVER"
     exp=experiments[exp_id]; pr=exp["protocol"]
-    assert experiments_doc["active_experiment_id"]==exp_id==manifest["active_experiment_id"]
-    assert manifest["active_task"]["id"]==exp_id and manifest["active_task"]["status"]==exp["status"]
-    assert manifest["active_iteration_source"]==source==exp["source_doc"]
+    assert exp["source_doc"]==source
     assert exp["type"]=="CONTRACT_AUDIT" and exp["evidence_class"]=="CONTRACT_REVIEW" and exp["new_mechanism"] is False
     assert exp["status"]=="COMPLETE_SOURCE_REVIEW_LAYERED_PREDEATH_PERSISTENT_FIRST_WRITE_FRESH_PREREGISTRATION_ALLOWED"
     assert pr["runtime_baseline_version"]=="0.263.0" and pr["simulation_runs_authorized"]==0
@@ -2027,14 +2024,105 @@ def test_integrated_batch_quantization_observer_review_is_active() -> None:
     assert evidence[evid_id]["v2_target_reuse_authorized"] is False
     assert decisions[dec_id]["status"]=="SOURCE_REVIEW_COMPLETE_LAYERED_PERSISTENT_FIRST_WRITE_FRESH_PREREGISTRATION_AUTHORIZED"
     assert decisions[dec_id]["source_doc"]==source and dec_id in manifest["active_decision_ids"]
+def test_layered_persistent_write_integrated_selection_v3_preregistration_is_active_and_frozen() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    exp_id="SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3"
+    evid_id=f"EVID-{exp_id}-PREREGISTRATION"
+    dec_id=f"DEC-{exp_id}-PREREGISTRATION"
+    source="docs/迭代/v0.339_layered_persistent_first_write_integrated_Selection资格预注册.md"
+    target_path="studies/d1z_subject_vm_selection_integrated_colocalization_v3/target.json"
+    audit_path="studies/d1z_subject_vm_selection_integrated_colocalization_v3/fresh_seed_audit.json"
+    target_sha="ef47cf2a6d082080d847df1ad572c0c2c9a42bc308330229ce20cf2ddb0ad25b"
+    target_file_sha="6fc41aed4998fd0a58a760f18aac89cabaae4d017b974e2c38965b783795e4e2"
+    next_p0="EXECUTE_FRESH_LAYERED_PERSISTENT_WRITE_INTEGRATED_SELECTION_V3"
+    exp=experiments[exp_id]; pr=exp["protocol"]
+    assert experiments_doc["active_experiment_id"]==exp_id==manifest["active_experiment_id"]
+    assert manifest["active_task"]["id"]==exp_id and manifest["active_task"]["status"]==exp["status"]
+    assert manifest["active_iteration_source"]==source==exp["source_doc"]
+    assert exp["type"]=="EXPERIMENT" and exp["evidence_class"]=="PREREGISTRATION" and exp["new_mechanism"] is False
+    assert exp["status"]=="PREREGISTERED_LAYERED_PREDEATH_PERSISTENT_FIRST_WRITE_FRESH_TARGET_NO_EXECUTION"
+    assert pr["target_path"]==target_path and pr["target_identity"]==target_sha and pr["target_file_sha256"]==target_file_sha
+    assert pr["source_identity_count"]==62 and pr["fresh_seed_count"]==28 and pr["fresh_seed_collisions"]==0
+    assert pr["fresh_seed_groups"]=={
+        "structure":[90101,90102],
+        "world":list(range(90201,90209)),
+        "assignment":list(range(90301,90309)),
+        "replacement":list(range(90401,90409)),
+        "mediation_pair_sample":[90051,90052],
+    }
+    assert pr["mediation_pair_ordinals"]=={"P1":[7,9],"P2":[0,8]}
+    assert pr["mediation_pairs"]=={"P1":[[14,15],[18,19]],"P2":[[0,1],[16,17]]}
+    assert pr["panel_ticks"]==256 and pr["primary_arm_count"]==32 and pr["max_neutral_branches_per_H1_arm"]==4
+    assert pr["preregistration_simulation_runs"]==0 and pr["synthetic_and_finalization_tests_passed"]==28
+    assert pr["shared_runtime_change"] is False and pr["new_neural_capability"] is False
+    assert pr["observer_feedback_to_subject"] is False and pr["designer_fitness_or_reward"] is False
+    assert pr["scientific_assessor_ast_exact_equal_to_v2"] is True and pr["contract_scientific_functions_ast_exact_equal_to_v2"] is True
+    assert pr["run_probe_shared_function_ast_exact_equal_count"]=="37/39" and pr["B0_changed_only_to_first_persistent_write_per_v0338"] is True
+    primary=pr["primary_selection_contract"]
+    assert primary["ordinary_learning_enabled_both_cells"] is True and primary["all_predeclared_blocks_in_primary_ITT"] is True
+    assert primary["mediation_opportunity_primary_censor"] is False and primary["H1_H0_definition_changed_from_v2"] is False
+    obs=pr["layered_predeath_observer"]
+    assert obs["surface"]=="study-local scoped se.subject_vm.runtime.execute_activation wrapper during H1 source.step only"
+    assert obs["bound_source_storage_only"] is True and obs["original_execute_called_once_and_returned_unchanged"] is True
+    a=obs["layer_A_batch_accounting"]
+    assert a["batch_rows_exact_activation_rows"] is True and a["internal_microstep_feedback_plasticity_batch_allowed"] is False
+    assert a["whole_tick_accounting_matches_returned_ordinary_batch"] is True
+    b=obs["layer_B_persistent_state"]
+    assert b["persistent_write_truth"]=="exact pre/post float32 learned-array bit-pattern mutation"
+    assert b["persistent_writer_requires_same_row_batch_positive"] is True
+    assert b["persistent_node_changed_count_le_batch_updated_nodes"] is True and b["persistent_edge_changed_count_le_batch_updated_edges"] is True
+    assert b["batch_count_equals_persistent_count_required"] is False and b["batch_l1_equals_persistent_l1_required"] is False
+    assert b["quantized_nonpersistent_status"]=="QUANTIZED_NONPERSISTENT_UPDATE"
+    assert obs["post_step_survivor_recovery_forbidden"] is True and obs["wrapper_restored_before_neutral_steps"] is True
+    fw=pr["first_persistent_write_contract"]
+    assert fw["owner_ever_written_surface"]=="owner_ever_persistently_written" and fw["generation_min"]==1
+    assert fw["quantized_nonpersistent_consumes_first_persistent_write"] is False
+    assert fw["same_tick_same_side_first_persistent_writers_all_treated"] is True
+    assert fw["write_then_death_status"]=="CENSOR_FIRST_WRITE_OWNER_NOT_BRANCHABLE"
+    assert fw["survivor_subsetting"] is False and fw["later_event_search_after_censor"] is False
+    same=pr["unchanged_science"]
+    assert same["branch_boundary"]=="END_OF_FIRST_PERSISTENT_WRITE_WORLD_TICK_AFTER_SETTLEMENT"
+    assert same["B2_B4_changed"] is False and same["phase_correct_preintent_changed"] is False and same["structure_oriented_M_changed"] is False
+    assert same["primary_all_block_ITT"] is True and same["historical_v0313_chronic_negative_reinterpreted"] is False
+    execution=pr["execution_contract"]
+    assert execution["max_workers_allowed"]==[0,16] and execution["partial_resume_or_rerun"] is False
+    assert execution["runner_assesses_science"] is False and execution["independent_raw_only_assessment"] is True and execution["single_use_assessment"] is True
+    assert execution["mechanical_completeness_before_assessment"]=={"final_arms":32,"observation_reports":32,"arm_manifests":32,"partials":0}
+    assert pr["result_root"].endswith("subject_vm_selection_integrated_colocalization_v3") and pr["result_root_absent_at_preregistration"] is True
+    assert pr["future_runner_log_dir"]=="/tmp/subjectevolution_v0340_execution" and pr["future_runner_log_dir_absent_at_preregistration"] is True
+    assert pr["selection_gate_status"]=="HOLD_LAYERED_PERSISTENT_WRITE_TARGET_FROZEN_EXECUTION_PENDING"
+    assert pr["catalytic_screening_status"]=="HOLD_SELECTION_GATE_OPEN" and pr["next_p0"]==next_p0
+    target=_json(target_path)
+    assert target["canonical_sha256"]==target_sha and len(target["source_identity"])==62
+    assert target["panel"]["primary_arm_count"]==32 and target["mediation_pairs_by_panel"]=={"P1":[[14,15],[18,19]],"P2":[[0,1],[16,17]]}
+    assert target["mechanical_preflight"]["preregistration_simulation_runs"]==0 and target["mechanical_preflight"]["synthetic_and_finalization_tests_passed"]==28
+    assert target["mechanical_preflight"]["B0_changed_only_to_first_persistent_write_per_v0338"] is True
+    for item in target["source_identity"]:
+        path=ROOT/item["path"]
+        assert path.is_file() and hashlib.sha256(path.read_bytes()).hexdigest()==item["sha256"]
+    assert hashlib.sha256((ROOT/target_path).read_bytes()).hexdigest()==target_file_sha
+    audit=_json(audit_path)
+    assert audit["audit_head"]=="4c530d90e44b34e9e3b8b733a607504d08908644"
+    assert len(audit["candidate_seeds"])==28 and len(set(audit["candidate_seeds"]))==28
+    assert audit["collisions"]==[] and audit["all_candidate_seeds_unused"] is True
+    assert audit["halted_v1_identity_family_reuse_forbidden"] is True and audit["halted_v2_identity_family_reuse_forbidden"] is True
+    assert evidence[evid_id]["status"]=="FROZEN_LAYERED_PREDEATH_PERSISTENT_FIRST_WRITE_FRESH_TARGET_NO_EXECUTION"
+    assert evidence[evid_id]["simulation_runs"]==0 and evidence[evid_id]["target_identity"]==target_sha and evidence[evid_id]["source_identity_count"]==62
+    assert decisions[dec_id]["status"]=="PREREGISTRATION_COMPLETE_LAYERED_PERSISTENT_FIRST_WRITE_EXECUTION_SEPARATE_UNIT"
+    assert decisions[dec_id]["source_doc"]==source and dec_id in manifest["active_decision_ids"]
     issue=next(x for x in hypotheses["issues"] if x["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_LAYERED_PREDEATH_PERSISTENT_FIRST_WRITE_FRESH_PREREGISTRATION_REQUIRED"
+    assert issue["status"]=="ACTIVE_LAYERED_PERSISTENT_WRITE_V3_TARGET_FROZEN_EXECUTION_PENDING"
     by={x["id"]:x for x in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="V0337_HALTED_OBSERVER_QUANTIZATION_NOT_EXPOSURE_VERDICT"
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="LAYERED_PREDEATH_BATCH_ACCOUNTING_AND_PERSISTENT_WRITE_OWNER_IDENTIFIED"
-    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="VALUE_NEUTRAL_LAYERED_OBSERVER_NO_REWARD_OR_FITNESS_DIRECTION"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_FRESH_LAYERED_PERSISTENT_WRITE_TARGET_REQUIRED"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="BATCH_QUANTIZATION_IDENTIFIABILITY_SOURCE_REPAIRED_FRESH_PREREGISTRATION_REQUIRED"
+    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="FRESH_V3_ALL_BLOCK_PRIMARY_PERSISTENT_WRITE_MEDIATION_NONCENSORING_FROZEN"
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="FRESH_V3_LAYERED_PREDEATH_PERSISTENT_WRITE_OWNER_FROZEN_NO_SHARED_RUNTIME_CHANGE"
+    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="VALUE_NEUTRAL_V3_LAYERED_PERSISTENT_WRITE_TARGET_FROZEN_NO_DESIGNER_FITNESS_DIRECTION"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_V3_LAYERED_PERSISTENT_WRITE_EXECUTION_PENDING"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="LAYERED_PERSISTENT_WRITE_IDENTIFIABILITY_TARGET_FROZEN_62_SOURCE_28_OF_28_PREFLIGHT"
 
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:

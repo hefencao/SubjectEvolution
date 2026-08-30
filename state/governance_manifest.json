@@ -66,14 +66,14 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
-    "type": "CONTRACT_AUDIT",
-    "status": "COMPLETE_SOURCE_REVIEW_LAYERED_PREDEATH_PERSISTENT_FIRST_WRITE_FRESH_PREREGISTRATION_ALLOWED",
-    "purpose": "Zero-simulation source review admits layered pre-death batch/accounting + persistent learned-state observer; fresh integrated Selection preregistration is the next legal action. Selection/catalytic HOLD."
+    "id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3",
+    "type": "EXPERIMENT",
+    "status": "PREREGISTERED_LAYERED_PREDEATH_PERSISTENT_FIRST_WRITE_FRESH_TARGET_NO_EXECUTION",
+    "purpose": "Fresh V3 integrated Selection target frozen with layered pre-death batch/accounting provenance + first-persistent float32 learned-state B0; formal execution is a separate governed unit. Selection/catalytic HOLD."
   },
-  "active_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.338_integrated_Selection_batch_quantization_observer_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.339_layered_persistent_first_write_integrated_Selection资格预注册.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -302,7 +302,8 @@
     "DEC-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW",
     "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION",
     "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-EXECUTION-HALTED",
-    "DEC-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW"
+    "DEC-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
+    "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PREREGISTRATION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

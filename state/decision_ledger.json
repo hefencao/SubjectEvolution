@@ -3292,6 +3292,17 @@
       ],
       "source_doc": "docs/迭代/v0.338_integrated_Selection_batch_quantization_observer_source-first审查.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PREREGISTRATION",
+      "status": "PREREGISTRATION_COMPLETE_LAYERED_PERSISTENT_FIRST_WRITE_EXECUTION_SEPARATE_UNIT",
+      "decision": "Freeze fresh V3 integrated Selection target ef47cf2a… with collision-free 901/902/903/904/90051 seed families. Keep returned ordinary batch↔whole-tick accounting exact as provenance, define causal B0 only by actual persistent float32 learned-state mutation, and classify batch-positive bitwise-unchanged events as QUANTIZED_NONPERSISTENT_UPDATE without consuming first-persistent-write. Preserve 32-arm all-block ITT, H1/H0, T=256, end-of-world-tick branch, phase-correct preintent, B2-B4 and structure-oriented M. No Simulation in preregistration; formal execution only from the clean freeze commit with max-workers 0/16 and no V1/V2 identity reuse.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW"
+      ],
+      "source_doc": "docs/迭代/v0.339_layered_persistent_first_write_integrated_Selection资格预注册.md",
+      "next_experiment_ids": []
     }
   ]
 }

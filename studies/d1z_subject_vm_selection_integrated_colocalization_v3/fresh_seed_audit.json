@@ -1,0 +1,89 @@
+{
+  "schema": "se-fresh-seed-audit-v3",
+  "audit_head": "4c530d90e44b34e9e3b8b733a607504d08908644",
+  "method": "Exact standalone 5-digit alphanumeric-token inventory over all Git-tracked files plus project-external SubjectEvolution-results text surfaces; choose the first free distinct hundred groups in ascending 900..999 order matching 2/8/8/8/2 ownership geometry. No scientific outcome consulted.",
+  "selection_order": "ascending first-free distinct-hundred groups",
+  "families": {
+    "structure": [
+      90101,
+      90102
+    ],
+    "world": [
+      90201,
+      90202,
+      90203,
+      90204,
+      90205,
+      90206,
+      90207,
+      90208
+    ],
+    "assignment": [
+      90301,
+      90302,
+      90303,
+      90304,
+      90305,
+      90306,
+      90307,
+      90308
+    ],
+    "replacement": [
+      90401,
+      90402,
+      90403,
+      90404,
+      90405,
+      90406,
+      90407,
+      90408
+    ],
+    "mediation_pair_sample": [
+      90051,
+      90052
+    ]
+  },
+  "candidate_seeds": [
+    90101,
+    90102,
+    90201,
+    90202,
+    90203,
+    90204,
+    90205,
+    90206,
+    90207,
+    90208,
+    90301,
+    90302,
+    90303,
+    90304,
+    90305,
+    90306,
+    90307,
+    90308,
+    90401,
+    90402,
+    90403,
+    90404,
+    90405,
+    90406,
+    90407,
+    90408,
+    90051,
+    90052
+  ],
+  "candidate_seed_count": 28,
+  "collisions": [],
+  "all_candidate_seeds_unused": true,
+  "used_5digit_token_count_at_audit": 11875,
+  "false_positive_hash_substrings_excluded": true,
+  "halted_v1_identity_family_reuse_forbidden": true,
+  "halted_v2_identity_family_reuse_forbidden": true,
+  "v1_target_identity": "1fad7f2bbbd1af5cdd7ec7c3e77616c65eddb21f3dc32df5f88392b73394789f",
+  "v2_target_identity": "6861a48762a7d5ce8bc1eda9e6fe1ad23680ffa7398f4bb752ca58cf838f157d",
+  "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_selection_integrated_colocalization_v3",
+  "result_root_absent_at_audit": true,
+  "future_log_dir": "/tmp/subjectevolution_v0340_execution",
+  "future_log_dir_absent_at_audit": true
+}

@@ -1,0 +1,523 @@
+{
+  "schema": "se-subject-vm-selection-integrated-colocalization-target-v3",
+  "study_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3",
+  "evidence_class": "QUALIFICATION",
+  "parent_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
+  "runtime_baseline_version": "0.263.0",
+  "question": "Does a randomized exact-heritable natural SubjectVM structure descendant-fitness effect contain a recurrent same-pair, same-lineage, endpoint-aligned first persistent learned-state write causal contribution?",
+  "structure_panels": {
+    "P1": 90101,
+    "P2": 90102
+  },
+  "mediation_pair_sample_seeds": {
+    "P1": 90051,
+    "P2": 90052
+  },
+  "mediation_pair_ordinals_by_panel": {
+    "P1": [
+      7,
+      9
+    ],
+    "P2": [
+      0,
+      8
+    ]
+  },
+  "mediation_pairs_by_panel": {
+    "P1": [
+      [
+        14,
+        15
+      ],
+      [
+        18,
+        19
+      ]
+    ],
+    "P2": [
+      [
+        0,
+        1
+      ],
+      [
+        16,
+        17
+      ]
+    ]
+  },
+  "blocks": [
+    {
+      "id": "P1A1",
+      "panel": "P1",
+      "cohort": "A",
+      "world_seed": 90201,
+      "assignment_seed": 90301,
+      "replacement_seed": 90401
+    },
+    {
+      "id": "P1A2",
+      "panel": "P1",
+      "cohort": "A",
+      "world_seed": 90202,
+      "assignment_seed": 90302,
+      "replacement_seed": 90402
+    },
+    {
+      "id": "P1B1",
+      "panel": "P1",
+      "cohort": "B",
+      "world_seed": 90203,
+      "assignment_seed": 90303,
+      "replacement_seed": 90403
+    },
+    {
+      "id": "P1B2",
+      "panel": "P1",
+      "cohort": "B",
+      "world_seed": 90204,
+      "assignment_seed": 90304,
+      "replacement_seed": 90404
+    },
+    {
+      "id": "P2A1",
+      "panel": "P2",
+      "cohort": "A",
+      "world_seed": 90205,
+      "assignment_seed": 90305,
+      "replacement_seed": 90405
+    },
+    {
+      "id": "P2A2",
+      "panel": "P2",
+      "cohort": "A",
+      "world_seed": 90206,
+      "assignment_seed": 90306,
+      "replacement_seed": 90406
+    },
+    {
+      "id": "P2B1",
+      "panel": "P2",
+      "cohort": "B",
+      "world_seed": 90207,
+      "assignment_seed": 90307,
+      "replacement_seed": 90407
+    },
+    {
+      "id": "P2B2",
+      "panel": "P2",
+      "cohort": "B",
+      "world_seed": 90208,
+      "assignment_seed": 90308,
+      "replacement_seed": 90408
+    }
+  ],
+  "panel": {
+    "ticks_per_arm": 256,
+    "initial_entities": 24,
+    "max_entities": 64,
+    "assignments": [
+      "A",
+      "B"
+    ],
+    "cells": [
+      "H1",
+      "H0"
+    ],
+    "primary_arm_count": 32,
+    "mediation_pairs_per_panel": 2,
+    "max_neutral_branches_per_H1_arm": 4,
+    "budget_basis": "Primary geometry reuses the pre-existing Selection identifiability contract: 2 independent structure panels x 4 world blocks x reciprocal A/B x H1/H0 = 32 primary arms, T=256, 24 founders. Mediation cost is bounded prospectively by independently sampling exactly 2 of 12 role-neutral pairs per panel and monitoring both sides; H1 source is the learned path and creates at most four neutral continuation clones. No historical ACF pair, V5 witness, rate or timing selects the budget."
+  },
+  "lifecycle_preflight": {
+    "thought_event_capacity_per_subject": 64,
+    "thought_event_retention_ticks": 48
+  },
+  "randomization_contract": {
+    "structure_seed_owner": "natural graph structure only",
+    "world_seed_owner": "world initial state and ordinary run randomness",
+    "assignment_seed_owner": "founder structure-to-lineage placement only",
+    "replacement_seed_owner": "newborn H0 donor rank only",
+    "mediation_pair_sample_seed_owner": "outcome-independent selection of two role-neutral structure pairs per panel only",
+    "all_seed_owners_decoupled": true,
+    "reciprocal_B": "swap holders within frozen structure-index pairs after assignment-A permutation",
+    "historical_pair_or_witness_selection": false
+  },
+  "primary_selection_contract": {
+    "cells": [
+      "H1 exact parent structure identity heredity, ordinary Learning enabled",
+      "H0 functional-neutral parent identity replacement, ordinary Learning enabled"
+    ],
+    "fitness_endpoint": "generation>=1 parent accepted reproduction by randomized founder treatment structure lineage within ticks 1..256",
+    "D": "(W(S1)-W(S2))/(W(S1)+W(S2)); zero denominator contributes 0",
+    "C_H1": "(D_A_H1+D_B_H1)/2",
+    "C_H0": "(D_A_H0+D_B_H0)/2",
+    "DeltaH": "C_H1-C_H0",
+    "all_predeclared_blocks_in_primary_ITT": true,
+    "realized_learning_or_mediation_opportunity_primary_censor": false,
+    "world_block_independent_unit": true,
+    "within_world_pairs_clustered": true
+  },
+  "heredity_off_contract": {
+    "runtime_inherit_structure_on_birth": true,
+    "timing": "after birth commit and before newborn next SubjectVM activation",
+    "surface": "SubjectVMStorage.structural_array_names only",
+    "donor_family": "same frozen natural structure panel",
+    "donor_rule": "stable child entity ID plus block replacement seed selects among 23 structure indices excluding parent current structure index",
+    "parent_exact_identity_preserved": false,
+    "general_natural_neural_function_preserved": true,
+    "nonstructural_subjectvm_and_entity_state_byte_exact": true,
+    "outcome_fitness_lineage_success_read": false
+  },
+  "mediation_contract": {
+    "scope": "exactly two independently preregistered role-neutral pairs per structure panel; both structure sides monitored in every H1 world/assignment trajectory",
+    "owner_key": "stable entity_id + subject_id",
+    "generation_requirement": "generation>=1",
+    "structure_identity_requirement": "current structural hash equals exact inherited H1 treatment structure identity",
+    "anchor": "earliest owner-lifetime first persistent float32 learned-state write for the preregistered structure side, identified from study-local pre-death ordinary execute_activation capture",
+    "writer_observer": "layered study-local scoped se.subject_vm.runtime.execute_activation wrapper bound only to H1 source storage during source.step",
+    "ordinary_batch_capture_timing": "immediately around ordinary execute_activation before later world birth/death release",
+    "internal_microstep_feedback_plasticity_batch_allowed": false,
+    "batch_rows_exact_activation_rows": true,
+    "batch_accounting_semantics": "returned batch records mathematically nonzero bounded updates before float32 store; cumulative accounting must match returned ordinary batch aggregate",
+    "persistent_write_semantics": "exact pre/post float32 learned-array bit-pattern mutation",
+    "persistent_changed_counts_must_not_exceed_batch_counts": true,
+    "batch_count_equals_persistent_changed_count_required": false,
+    "batch_l1_equals_persistent_array_l1_required": false,
+    "quantized_nonpersistent_status": "QUANTIZED_NONPERSISTENT_UPDATE",
+    "quantized_nonpersistent_consumes_first_persistent_write": false,
+    "batch_accounting_l1_match_rtol": 1e-05,
+    "batch_accounting_l1_match_atol": 1e-07,
+    "whole_tick_cumulative_accounting_matches_returned_ordinary_batch": true,
+    "write_then_same_tick_death": "first persistent event remains observed; if treated owner is not branchable after settlement, censor without later-event search",
+    "post_step_persistent_survivor_recovery_as_writer_observer": false,
+    "last_feedback_plasticity_batch_as_post_step_writer_observer": false,
+    "no_skip_unbranchable_first_event": true,
+    "same_side_same_tick_treated_set": "all qualifying same-side owners whose lifetime-first persistent write occurs on the anchor tick",
+    "outside_side_same_tick_writes_neutralized": false,
+    "neutral_intervention": "restore treated owners node_learned_bias_delta and edge_learned_forward_gate_delta to exact pre-write arrays only",
+    "learned_path": "the unchanged H1 primary source trajectory",
+    "neutral_path": "trusted exact clone at anchor with scoped learned-array rollback",
+    "future_feedback_plasticity_enabled_both_paths": true,
+    "preintent_projection_schema": "se-exact-branch-preintent-physical-world-body-v1",
+    "preintent_positive_allowlist": true,
+    "B2": "first global canonical-intent divergence must be a nonempty subset of treated owners",
+    "B3": "same B2 owner reproduction-relevant body/policy state differs",
+    "B4": "same B2 owner exact accepted reproduction differs via last_birth_allocation before or at T=256",
+    "opportunity_or_no_witness_never_censors_primary_block": true
+  },
+  "structure_oriented_mediation": {
+    "pair_orientation": "frozen structure index order S1<S2",
+    "owner_orientation": "S1=+1; S2=-1",
+    "branch_B4_direction": "learned accepted/neutral not=+1; neutral accepted/learned not=-1",
+    "M": "owner_orientation * branch_B4_direction",
+    "witness_alignment": "sign(M)==sign(C_H1 for owner cohort)",
+    "designer_positive_fitness_direction_assumed": false
+  },
+  "qualification_contract": {
+    "same_exact_pair_across_all_gates": true,
+    "primary_acf_recurrence": "cohort A/B C_H1 both nonzero and same sign",
+    "identity_heredity_contribution": "cohort A/B DeltaH both nonzero and aligned with corresponding C_H1",
+    "exact_learning_fitness_colocalization": "each cohort has >=1 valid generation>=1 B0-B4 witness for the same selected pair, within T=256, with structure-oriented M aligned with cohort C_H1",
+    "branch_invalidity": "any selected-side branch mechanical invalidity fails closed integrated panel; primary ACF remains reportable but cannot qualify integrated Selection",
+    "mediation_no_opportunity_or_no_witness": "valid non-support; never primary sample censor",
+    "panel_support": "at least one fully integrated identified sampled pair per independent structure panel",
+    "overall": "both P1 and P2 supported and zero invalid blocks/branches",
+    "effect_floor": "ZERO_ONLY_NO_HISTORICAL_RATE_OR_MAGNITUDE_THRESHOLD",
+    "identified_rate": "DESCRIPTIVE_ONLY"
+  },
+  "mechanical_preflight": {
+    "preregistration_simulation_runs": 0,
+    "synthetic_contract_required": true,
+    "synthetic_and_finalization_tests_passed": 28,
+    "pair_sampling_outcome_independent": true,
+    "all_block_primary_non_censoring_regression": true,
+    "structure_oriented_mediation_regression": true,
+    "branch_fail_closed_regression": true,
+    "predeath_layered_persistent_writer_regressions": 11,
+    "write_then_same_tick_death_no_skip_regression": true,
+    "internal_microstep_feedback_batch_fail_closed_regression": true,
+    "batch_accounting_integrity_regressions": true,
+    "quantized_nonpersistent_no_first_write_regression": true,
+    "persistent_count_le_batch_count_regression": true,
+    "scientific_assessor_ast_exact_equal_to_v2": true,
+    "primary_and_B2_B4_science_ast_exact_equal_to_v2": true,
+    "B0_changed_only_to_first_persistent_write_per_v0338": true
+  },
+  "execution_contract": {
+    "primary_arm_process_isolation": true,
+    "max_workers_allowed": [
+      0,
+      16
+    ],
+    "max_workers_zero_semantics": "auto bounded by 16 and job count",
+    "worker_count_scientific_identity": false,
+    "first_child_failure_fail_closed": true,
+    "partial_resume_or_rerun": false,
+    "runner_assesses_science": false,
+    "independent_raw_only_assessment": true,
+    "result_subdir": "subject_vm_selection_integrated_colocalization_v3"
+  },
+  "historical_boundary": {
+    "v0313_chronic_DeltaL_H": "frozen 0-of-24 recurrence negative; not reassessed or substituted by this event-anchored estimand",
+    "v0331_exact_first_write_mediation": "development-qualified parent evidence only; no historical witness/pair/seed reused",
+    "v0334_integrated_v1_execution": "halted mechanically at observer lifecycle gate with 0 final/16 partial/0 raw reports and no assessor; no scientific verdict; 986xx..990xx identity family retired",
+    "v0335_observer_lifecycle_review": "study-local pre-death ordinary execute_activation capture admitted; branch timing and science unchanged",
+    "v0337_integrated_v2_execution": "halted mechanically at over-strong batch-count versus persistent float32 changed-coordinate equality; 0 final/16 partial/0 raw reports and no assessor; full V2 identity family retired",
+    "v0338_batch_quantization_review": "layered batch/accounting provenance plus exact persistent float32 write semantics admitted; quantized nonpersistent updates are not causal B0 treatments",
+    "acquired_learned_state_heredity": false,
+    "selection_before_execution": "HOLD",
+    "catalytic": "HOLD"
+  },
+  "claim_boundary": "A pass supports a randomized exact-heritable natural-structure descendant-fitness ACF containing recurrent same-pair, same-lineage, endpoint-aligned first-persistent-learned-write causal contribution. It does not support chronic whole-life Learning necessity, acquired-state heredity, context-universal ranking, de-novo enrichment/fixation, Value/Goal/general solver or catalytic end-state.",
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.308_Selection_estimand随机化context可识别性source-first审查.md",
+      "sha256": "198e51ffb04b2c129cb8fe2f910970d0de7bafc077d995430740c17aa63f7492"
+    },
+    {
+      "path": "docs/迭代/v0.311_Selection_joint_mediation_owner_source-first审查.md",
+      "sha256": "30224e332735b7350d2275bde28de118987e9e32d1d92383a1bc400551541c0b"
+    },
+    {
+      "path": "docs/迭代/v0.312_Selection_joint_mediation_2x2资格预注册.md",
+      "sha256": "6af02a713fd9455ff1319eb72da00ed9c3d09c3c598aa1a60a7d95a72e8a9025"
+    },
+    {
+      "path": "docs/迭代/v0.313_Selection_joint_mediation_2x2资格结果.md",
+      "sha256": "3ff05ee38d4aba5dfe9a7658a989dca2c92af2c2c762a7baf03f2eec6b748c1d"
+    },
+    {
+      "path": "docs/迭代/v0.314_Learning_to_fitness_owner_mediation_source-first审查.md",
+      "sha256": "4daea8565a8a61509dbf9b23b26cfa32f81f0cde6f66d57ac8e526404ca3de8a"
+    },
+    {
+      "path": "docs/迭代/v0.330_phase_correct_preintent_projection与fresh_exact_branch预注册.md",
+      "sha256": "2551a692d65f895b2b8f486a80bec1e58fb6f7df0938a7ad2f9c41372494beab"
+    },
+    {
+      "path": "docs/迭代/v0.331_exact_first_write_branch_v5_Learning_to_fitness资格结果.md",
+      "sha256": "ac9a04418053f360c5e7519b1c9af089405d64087baa7bfde7159b6b95720ce3"
+    },
+    {
+      "path": "docs/迭代/v0.332_Selection_integrated_colocalization_source-first审查.md",
+      "sha256": "e7b0f5cd8e41ec144c7304ab12affc27d82dcc86a05c54c621cd58356222c570"
+    },
+    {
+      "path": "docs/迭代/v0.333_integrated_Selection_colocalization资格预注册.md",
+      "sha256": "92e54627b98c6ae52d410f8a2899fff7e36b24cd1b5b61fae54f023836f5692f"
+    },
+    {
+      "path": "docs/迭代/v0.334_integrated_Selection_colocalization执行中止与write-death观察边界.md",
+      "sha256": "9a4bfba0075315c987f965516e9c0285944c1eb0eee225c56b316fbb0b30978d"
+    },
+    {
+      "path": "docs/迭代/v0.335_integrated_Selection_first_write_observer_lifecycle_source-first审查.md",
+      "sha256": "8dd9e5c2ce7e21739ab9ab586e963458f1f7bf3d4021dc495cf203e3e9c60557"
+    },
+    {
+      "path": "docs/迭代/v0.336_predeath_first_write_capture_repaired_integrated_Selection资格预注册.md",
+      "sha256": "5de726f31830ca93376051dbf9bc1504370a77f752b12e8b1832e9b53487df07"
+    },
+    {
+      "path": "docs/迭代/v0.337_repaired_integrated_Selection执行中止与batch_quantization观察边界.md",
+      "sha256": "e6ebea661102e7361d072ae6ab3ee3a3edb0add4b13642ea8ea09c32fe9b1bec"
+    },
+    {
+      "path": "docs/迭代/v0.338_integrated_Selection_batch_quantization_observer_source-first审查.md",
+      "sha256": "bfa3ddbc40ab79a2f37581c3e0c2220dd5477ed59de5516021f9e7cae2befe3d"
+    },
+    {
+      "path": "docs/迭代/v0.339_layered_persistent_first_write_integrated_Selection资格预注册.md",
+      "sha256": "3aa7b7d985389c7f8408fc78089725e03a76ecfa4fa6e7939fc26258a06cdbe6"
+    },
+    {
+      "path": "docs/results/SUBJECT_NN_SELECTION_INTEGRATED_COLOCALIZATION_EXECUTION_HALTED.md",
+      "sha256": "faf08bf956a37797a9cf9514dd2fadf837c8a4505e76ec419a2626d658fbdb20"
+    },
+    {
+      "path": "docs/results/SUBJECT_NN_SELECTION_INTEGRATED_COLOCALIZATION_V2_EXECUTION_HALTED.md",
+      "sha256": "3eb22c0713351b233f6fd91c0d87796a9749a0e9fcf1b96841841576def6ab5e"
+    },
+    {
+      "path": "docs/results/SUBJECT_NN_SELECTION_JOINT_MEDIATION_2X2_QUALIFICATION.md",
+      "sha256": "3f9d22a56f3f2b01244bd26001cf346101ad54ee49624740123ab3bfbae6aeef"
+    },
+    {
+      "path": "docs/results/SUBJECT_NN_EXACT_FIRST_WRITE_BRANCH_LEARNING_FITNESS_V5_QUALIFIED.md",
+      "sha256": "16f221b7081f51e872588cb20b122cf592eca92745cee00744f34ba630a37e96"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_joint_mediation_2x2_v1/target.json",
+      "sha256": "6fec894277ea950fdfd7399b62be1da7ec73fd68c8c8c0a5c59d316c843120a2"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_joint_mediation_2x2_v1/contract.py",
+      "sha256": "216227e658531e530c38982c4962df7f2346bfbf7ee11400a389fdd009c1e1a4"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_joint_mediation_2x2_v1/run_probe.py",
+      "sha256": "0df0c07f94014a6c8eec68bc76420816aab119a09e8bf23e0ac45e379a644a7f"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v5/target.json",
+      "sha256": "f8b64fcea26d3ec09f14aa44ec9182838a8eb22fba528af2ceaa2f96b1d1d754"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v5/contract.py",
+      "sha256": "a4c546156dd76bdbb42dc6b60615d073bc9c1e046d0dc267cd29af5ee35a475c"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v5/run_probe.py",
+      "sha256": "467a50e0a6db340cb7df41dda01c04e905cbf2b04679a6fbb866b520e3c8c7fc"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_integrated_colocalization_v1/target.json",
+      "sha256": "983c661b90efe14d923de376f66bb5c7b85b1baf42f74beb8dfb134105cbabcc"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_integrated_colocalization_v1/contract.py",
+      "sha256": "85fb484d299a54974804be772d34d4e91e5aed7fd38c6144deda15fc0f713d65"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_integrated_colocalization_v1/run_probe.py",
+      "sha256": "9e0eaa17a8f9d0cae47b5a909af183db728d254d7a436703b09539b346c22f60"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_integrated_colocalization_v1/independent_assessment.py",
+      "sha256": "e0d27588861991af27a52bd4f0c7191c85c2567c209adc48843d761fed549497"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_integrated_colocalization_v1/test_contract.py",
+      "sha256": "eb40e41351c3df98453262fd57879506bbb51dccb71b2b0109479f48dc43bb1b"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_integrated_colocalization_v2/target.json",
+      "sha256": "a81098b57b74f5376ccb8bcc7ac9f7dba5c755ef9e2b5a091264d12270163922"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_integrated_colocalization_v2/contract.py",
+      "sha256": "985eff1ed743a3992293cc63e96c348239f054cd9d8413e88ecc81f1a3484120"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_integrated_colocalization_v2/run_probe.py",
+      "sha256": "66cc645efa592822afaa40be70a2234ca90c53307a83107cd56324f47393e9fc"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_integrated_colocalization_v2/independent_assessment.py",
+      "sha256": "e0d27588861991af27a52bd4f0c7191c85c2567c209adc48843d761fed549497"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_integrated_colocalization_v2/test_contract.py",
+      "sha256": "e4b0d4279557e1cdba54010a8e3fd6756f8a235053a037bcafba1b23162f64fd"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_integrated_colocalization_v3/README.md",
+      "sha256": "8659e269ea5a080e7f6f0a4baeac66593b53c44ca9d07c72e6f81904061f7bad"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_integrated_colocalization_v3/LOCAL_RUN_COMMANDS.md",
+      "sha256": "33bdcdb87ff1006c4200a7bdec13c366bfd16186218888c6f2baa201f3a06c51"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_integrated_colocalization_v3/contract.py",
+      "sha256": "865fda3e7733b9eb144dec677e03c4105ebc36e736408dec9b70d29560a7b348"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_integrated_colocalization_v3/run_probe.py",
+      "sha256": "15d20a52ad4fd40436c23cd91341568ba69dbe4b97f691074d446040277ded5b"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_integrated_colocalization_v3/run_panel.py",
+      "sha256": "8bfd66277b739787cf7e773514f188baded7db06134dbeb009232b595d658298"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_integrated_colocalization_v3/independent_assessment.py",
+      "sha256": "e0d27588861991af27a52bd4f0c7191c85c2567c209adc48843d761fed549497"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_integrated_colocalization_v3/study.json",
+      "sha256": "cc056f75d63fd99937dc290cbdaf6c4ea23ad7632a6404f6f9227f110c0aa08e"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_integrated_colocalization_v3/fresh_seed_audit.json",
+      "sha256": "26284f3e1a0f4fa359391f5eba5fef05dea233fa686fec4b94b6a8bcb8f4844d"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_integrated_colocalization_v3/test_contract.py",
+      "sha256": "95a638b4fdf5d0ce35c19a5f28cff8fff85ba9238a46b2fd25369fda97ba13b3"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "d935b6accbb335ace104e4fcd7f3ca4955cce5ef3b424efd2414ed7fe6230094"
+    },
+    {
+      "path": "src/se/__init__.py",
+      "sha256": "c96e92de1bac43784d778bb73b002c18908da978993893bca8c873953b14e60e"
+    },
+    {
+      "path": "configs/mvp_small.json",
+      "sha256": "89bba7e45ab9d33390aa5e38f795282b2fcce60ec06c7d3b157b10b606e236a0"
+    },
+    {
+      "path": "src/se/cfg.py",
+      "sha256": "5f58d11c1208842a683c6252a315944979130f78831d8ad73937cb16b527391d"
+    },
+    {
+      "path": "src/se/policy.py",
+      "sha256": "42e73bb3dac8117e56158ef82534cd66e42c279c33137298413eeced0cd157c9"
+    },
+    {
+      "path": "src/se/execution.py",
+      "sha256": "048477e1b2c4fc886b2b8292b1087f939fe8324ae1471e94c79c4c4b69d64053"
+    },
+    {
+      "path": "src/se/runtime/reproduction.py",
+      "sha256": "34f69982ed0fba347e2b4a8b4d9c9bd34ff0915daa72429cee632ff6b539d16e"
+    },
+    {
+      "path": "src/se/runtime/state.py",
+      "sha256": "d7f13cd9fb6b82cac78893a498c70b132fb87cb8b2094c7d6ab74d96c4d55644"
+    },
+    {
+      "path": "src/se/runtime/sim.py",
+      "sha256": "d515bcb677c387b27081544924786d3973bacb5db1c67981004581e1e3ee5973"
+    },
+    {
+      "path": "src/se/runtime/checkpointing.py",
+      "sha256": "0b3ca707646a342e8c3fc716f8278ecd97f12a3e51f5909d175527758dd2e852"
+    },
+    {
+      "path": "src/se/runtime/harvest_commit.py",
+      "sha256": "0d3adddc0fe0d228ff3ce69cf220486aa654e37002463905485e9d910acf2fc4"
+    },
+    {
+      "path": "src/se/runtime/subject_vm_activation.py",
+      "sha256": "70e6a05f2c5ed46aed10279f1d6244f63b5dfe748c800e8b8f4cddec40fa845d"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "d281c4091bb078ef0765a2aadd8d2f8a30735208dc151023599274c0bffd257b"
+    },
+    {
+      "path": "src/se/subject_vm/activation.py",
+      "sha256": "92f4e72ecac819bfaf7a72888420f2512fee648c4bc34358dc5952d1173d73e1"
+    },
+    {
+      "path": "src/se/subject_vm/feedback_plasticity.py",
+      "sha256": "b440d8318c357135c8d7567417435fca85ddd0a1d51f50d96a2a02c2556ccada"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "40475695bc46ac6dd459a5db88669e01ffb123c65daea66badfd59f1adabbf04"
+    },
+    {
+      "path": "src/se/subject_vm/lifecycle.py",
+      "sha256": "0d87ee4cd4d71619f2e92993fa1b51ddcd0c39713f151dd515fed4bb22ce22b9"
+    }
+  ],
+  "canonical_sha256": "ef47cf2a6d082080d847df1ad572c0c2c9a42bc308330229ce20cf2ddb0ad25b"
+}

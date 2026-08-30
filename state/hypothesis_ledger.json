@@ -4124,14 +4124,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_LAYERED_PREDEATH_PERSISTENT_FIRST_WRITE_FRESH_PREREGISTRATION_REQUIRED",
+      "status": "ACTIVE_LAYERED_PERSISTENT_WRITE_V3_TARGET_FROZEN_EXECUTION_PENDING",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "V0337_HALTED_OBSERVER_QUANTIZATION_NOT_EXPOSURE_VERDICT",
-          "statement": "V2 produced no final panel; quantized nonpersistent events are observer semantics, not exposure or mediation opportunity evidence.",
+          "status": "FRESH_V3_ALL_BLOCK_PRIMARY_PERSISTENT_WRITE_MEDIATION_NONCENSORING_FROZEN",
+          "statement": "Fresh V3 preserves all randomized primary blocks; quantized nonpersistent updates and lack of persistent-write opportunity affect mediation support only, never primary ITT inclusion.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
@@ -4168,15 +4168,16 @@
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-EXECUTION-HALTED",
-            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "LAYERED_PREDEATH_BATCH_ACCOUNTING_AND_PERSISTENT_WRITE_OWNER_IDENTIFIED",
-          "statement": "Existing execute_activation batch/accounting supplies runtime event provenance while exact pre/post float32 learned arrays supply persistent treatment identity; no shared runtime owner is needed.",
+          "status": "FRESH_V3_LAYERED_PREDEATH_PERSISTENT_WRITE_OWNER_FROZEN_NO_SHARED_RUNTIME_CHANGE",
+          "statement": "Existing ordinary execute_activation batch/accounting plus exact pre/post float32 arrays provide provenance and persistent treatment identity without a new production owner.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4211,15 +4212,16 @@
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-EXECUTION-HALTED",
-            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "VALUE_NEUTRAL_LAYERED_OBSERVER_NO_REWARD_OR_FITNESS_DIRECTION",
-          "statement": "Layered observer only distinguishes persistence and adds no reward, correct Action, reproduction target or positive fitness direction.",
+          "status": "VALUE_NEUTRAL_V3_LAYERED_PERSISTENT_WRITE_TARGET_FROZEN_NO_DESIGNER_FITNESS_DIRECTION",
+          "statement": "V3 observer records persistence/provenance only and introduces no reward, correct Action, reproduction target or positive fitness direction.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4254,15 +4256,16 @@
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-EXECUTION-HALTED",
-            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_HOLD_FRESH_LAYERED_PERSISTENT_WRITE_TARGET_REQUIRED",
-          "statement": "Selection remains unqualified until a separately frozen fresh integrated panel tests the layered first-persistent-write contract.",
+          "status": "SELECTION_HOLD_V3_LAYERED_PERSISTENT_WRITE_EXECUTION_PENDING",
+          "statement": "Selection remains unqualified until the frozen V3 32-arm panel and single-use assessor satisfy the preregistered same-pair integrated gate.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4300,15 +4303,16 @@
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-EXECUTION-HALTED",
-            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "BATCH_QUANTIZATION_IDENTIFIABILITY_SOURCE_REPAIRED_FRESH_PREREGISTRATION_REQUIRED",
-          "statement": "The float32 quantization ambiguity is source-identified: exact batch/accounting and exact persistent-state semantics are separated, but formal evidence requires a fresh target.",
+          "status": "LAYERED_PERSISTENT_WRITE_IDENTIFIABILITY_TARGET_FROZEN_62_SOURCE_28_OF_28_PREFLIGHT",
+          "statement": "The V2 quantization ambiguity is mechanically separated in frozen V3: batch/accounting provenance versus exact persistent float32 B0 treatment; formal execution remains pending.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4343,12 +4347,13 @@
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-EXECUTION-HALTED",
-            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.338 zero-simulation source review resolves the V2 observer numerical semantics without shared runtime change: batch/accounting records mathematical update events; exact pre/post float32 learned arrays define causal persistent writes. Quantized nonpersistent batch events do not consume first-persistent-write identity. No V2 partial science or V5 raw was reassessed. Fresh target required; Selection/catalytic remain HOLD."
+      "note": "v0.339 freezes a fresh layered observer target after v0.338 source review: batch/accounting remains exact runtime provenance; only actual float32 persistent learned-state mutation consumes B0 first-write identity. 62 source identities, 28 fresh seeds, 28/28 zero-Simulation preflight. V1/V2 halted targets remain unreassessed. Selection/catalytic HOLD pending separate V3 execution."
     }
   ],
   "mechanism_proposals": [

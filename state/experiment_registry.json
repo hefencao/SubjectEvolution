@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -11508,6 +11508,236 @@
         "EVID-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW"
       ],
       "result_summary": "Zero-simulation source review separates runtime mathematical batch/accounting updates from actual float32 persistent learned-state mutation. Admit only a study-local layered observer: batch↔accounting remains exact; causal B0 is first persistent learned-state write; quantized nonpersistent updates are recorded but do not consume first-persistent-write identity. Fresh target/seeds/root required; Selection/catalytic remain HOLD."
+    },
+    {
+      "id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3",
+      "type": "EXPERIMENT",
+      "status": "PREREGISTERED_LAYERED_PREDEATH_PERSISTENT_FIRST_WRITE_FRESH_TARGET_NO_EXECUTION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze a fresh V3 integrated Selection target using v0.338-admitted layered pre-death observation: returned ordinary feedback-plasticity batch/accounting remains exact runtime provenance while B0 causal treatment is the first actual persistent float32 learned-state mutation. Primary 32-arm Selection science and B2-B4 remain unchanged; formal execution is a separate governed unit.",
+      "parent_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
+      "source_doc": "docs/迭代/v0.339_layered_persistent_first_write_integrated_Selection资格预注册.md",
+      "stop_conditions": [
+        "Preregistration Simulation runs=0; do not execute any of the 32 formal primary arms in this commit.",
+        "Do not reuse, resume, rerun, assess or scientifically reinterpret halted V1/V2 partial artifacts or their executed identity families.",
+        "Do not modify any of the 62 frozen source identities or target after freeze.",
+        "Do not change primary 32-arm all-block ITT, H1/H0, T=256, B2-B4, phase-correct preintent or structure-oriented M after outcomes.",
+        "B0 is first persistent float32 learned-state mutation; batch-positive bitwise-nonpersistent updates must not consume first-persistent-write identity or create neutral rollback branches.",
+        "Formal execution must start only from the clean preregistration commit with fresh result root/log-dir absent and max-workers 0 or 16; no partial resume/rerun, seed rescue, horizon extension, pair replacement or second assessment."
+      ],
+      "support_conditions": [
+        "v0.338 zero-Simulation source review admits layered batch/accounting provenance plus persistent float32 learned-state mutation and rejects exact batch-count/L1 equality to persistent state.",
+        "Fresh 28-seed identity family is collision-free under exact standalone 5-digit token audit over clean 4c530d90 Git authority plus external result text surfaces; selection used ascending first-free distinct-hundred groups without scientific outcomes.",
+        "V3 synthetic/mechanical suite passes 28/28 without Simulation, including quantized-nonpersistent no-first-write, persistent-count<=batch-count, batch-accounting drift fail-closed and write→same-tick-death no-skip.",
+        "V2→V3 independent assessor and contract scientific functions are AST exact-equal; run_probe shared helpers remain 37/39 exact-equal and changes are confined to layered observer/B0 bookkeeping inside the two differing functions.",
+        "New V3 result root and future runner log-dir were absent before target freeze."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "protocol": {
+        "mode": "fresh-layered-predeath-persistent-first-write-integrated-selection-v3-preregistration",
+        "runtime_baseline_version": "0.263.0",
+        "target_path": "studies/d1z_subject_vm_selection_integrated_colocalization_v3/target.json",
+        "target_identity": "ef47cf2a6d082080d847df1ad572c0c2c9a42bc308330229ce20cf2ddb0ad25b",
+        "target_file_sha256": "6fc41aed4998fd0a58a760f18aac89cabaae4d017b974e2c38965b783795e4e2",
+        "source_identity_count": 62,
+        "fresh_seed_groups": {
+          "structure": [
+            90101,
+            90102
+          ],
+          "world": [
+            90201,
+            90202,
+            90203,
+            90204,
+            90205,
+            90206,
+            90207,
+            90208
+          ],
+          "assignment": [
+            90301,
+            90302,
+            90303,
+            90304,
+            90305,
+            90306,
+            90307,
+            90308
+          ],
+          "replacement": [
+            90401,
+            90402,
+            90403,
+            90404,
+            90405,
+            90406,
+            90407,
+            90408
+          ],
+          "mediation_pair_sample": [
+            90051,
+            90052
+          ]
+        },
+        "fresh_seed_count": 28,
+        "fresh_seed_collisions": 0,
+        "fresh_seed_selection_rule": "ascending first-free distinct-hundred groups over exact standalone 5-digit tokens; no scientific outcome consulted",
+        "structure_panels": {
+          "P1": 90101,
+          "P2": 90102
+        },
+        "mediation_pair_sample_seeds": {
+          "P1": 90051,
+          "P2": 90052
+        },
+        "mediation_pair_ordinals": {
+          "P1": [
+            7,
+            9
+          ],
+          "P2": [
+            0,
+            8
+          ]
+        },
+        "mediation_pairs": {
+          "P1": [
+            [
+              14,
+              15
+            ],
+            [
+              18,
+              19
+            ]
+          ],
+          "P2": [
+            [
+              0,
+              1
+            ],
+            [
+              16,
+              17
+            ]
+          ]
+        },
+        "panel_ticks": 256,
+        "primary_arm_count": 32,
+        "max_neutral_branches_per_H1_arm": 4,
+        "preregistration_simulation_runs": 0,
+        "synthetic_and_finalization_tests_passed": 28,
+        "shared_runtime_change": false,
+        "new_neural_capability": false,
+        "observer_feedback_to_subject": false,
+        "designer_fitness_or_reward": false,
+        "scientific_assessor_ast_exact_equal_to_v2": true,
+        "contract_scientific_functions_ast_exact_equal_to_v2": true,
+        "run_probe_shared_function_ast_exact_equal_count": "37/39",
+        "B0_changed_only_to_first_persistent_write_per_v0338": true,
+        "primary_selection_contract": {
+          "cells": [
+            "H1",
+            "H0"
+          ],
+          "ordinary_learning_enabled_both_cells": true,
+          "all_predeclared_blocks_in_primary_ITT": true,
+          "mediation_opportunity_primary_censor": false,
+          "fitness_endpoint": "generation>=1 parent accepted reproduction within T=256",
+          "H1_H0_definition_changed_from_v2": false
+        },
+        "layered_predeath_observer": {
+          "surface": "study-local scoped se.subject_vm.runtime.execute_activation wrapper during H1 source.step only",
+          "bound_source_storage_only": true,
+          "original_execute_called_once_and_returned_unchanged": true,
+          "capture_timing": "immediately before/after ordinary execute_activation, before later birth/death release",
+          "layer_A_batch_accounting": {
+            "batch_rows_exact_activation_rows": true,
+            "internal_microstep_feedback_plasticity_batch_allowed": false,
+            "whole_tick_accounting_matches_returned_ordinary_batch": true,
+            "l1_rtol": 1e-05,
+            "l1_atol": 1e-07
+          },
+          "layer_B_persistent_state": {
+            "persistent_write_truth": "exact pre/post float32 learned-array bit-pattern mutation",
+            "persistent_writer_requires_same_row_batch_positive": true,
+            "persistent_node_changed_count_le_batch_updated_nodes": true,
+            "persistent_edge_changed_count_le_batch_updated_edges": true,
+            "batch_count_equals_persistent_count_required": false,
+            "batch_l1_equals_persistent_l1_required": false,
+            "quantized_nonpersistent_status": "QUANTIZED_NONPERSISTENT_UPDATE"
+          },
+          "post_step_survivor_recovery_forbidden": true,
+          "last_feedback_plasticity_batch_as_post_step_writer_observer_forbidden": true,
+          "wrapper_restored_before_neutral_steps": true
+        },
+        "first_persistent_write_contract": {
+          "owner_ever_written_surface": "owner_ever_persistently_written",
+          "generation_min": 1,
+          "structure_identity_checked_at_capture": true,
+          "quantized_nonpersistent_consumes_first_persistent_write": false,
+          "same_tick_same_side_first_persistent_writers_all_treated": true,
+          "write_then_death_status": "CENSOR_FIRST_WRITE_OWNER_NOT_BRANCHABLE",
+          "survivor_subsetting": false,
+          "later_event_search_after_censor": false,
+          "neutral_rollback_scope": "exact pre-write learned arrays of actual persistent treated writers only"
+        },
+        "unchanged_science": {
+          "branch_boundary": "END_OF_FIRST_PERSISTENT_WRITE_WORLD_TICK_AFTER_SETTLEMENT",
+          "B2_B4_changed": false,
+          "phase_correct_preintent_changed": false,
+          "structure_oriented_M_changed": false,
+          "panel_ticks": 256,
+          "primary_all_block_ITT": true,
+          "historical_v0313_chronic_negative_reinterpreted": false,
+          "V5_parent_evidence_pooled": false
+        },
+        "execution_contract": {
+          "primary_arm_process_isolation": true,
+          "max_workers_allowed": [
+            0,
+            16
+          ],
+          "worker_count_scientific_identity": false,
+          "partial_resume_or_rerun": false,
+          "runner_assesses_science": false,
+          "independent_raw_only_assessment": true,
+          "single_use_assessment": true,
+          "first_child_failure_fail_closed": true,
+          "mechanical_completeness_before_assessment": {
+            "final_arms": 32,
+            "observation_reports": 32,
+            "arm_manifests": 32,
+            "partials": 0
+          },
+          "result_subdir": "subject_vm_selection_integrated_colocalization_v3"
+        },
+        "historical_boundary": {
+          "v1_integrated_target": "HALTED_MECHANICAL_OBSERVER_LIFECYCLE_NO_PANEL_NO_REUSE_986XX_990XX",
+          "v2_integrated_target": "HALTED_MECHANICAL_BATCH_PERSISTENT_QUANTIZATION_GATE_NO_PANEL_FULL_IDENTITY_RETIRED",
+          "v0313_chronic_DeltaL_H": "FROZEN_NEGATIVE_0_OF_24_NO_REASSESSMENT",
+          "v0331_V5": "DEVELOPMENT_QUALIFIED_PARENT_EVIDENCE_NO_POOLING"
+        },
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_selection_integrated_colocalization_v3",
+        "result_root_absent_at_preregistration": true,
+        "future_runner_log_dir": "/tmp/subjectevolution_v0340_execution",
+        "future_runner_log_dir_absent_at_preregistration": true,
+        "selection_gate_status": "HOLD_LAYERED_PERSISTENT_WRITE_TARGET_FROZEN_EXECUTION_PENDING",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "EXECUTE_FRESH_LAYERED_PERSISTENT_WRITE_INTEGRATED_SELECTION_V3"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PREREGISTRATION"
+      ],
+      "result_summary": "Fresh V3 integrated Selection target frozen with layered pre-death batch/accounting provenance and first-persistent float32 learned-state B0. 62 source identities, 28 fresh seeds, 28/28 synthetic tests, Simulation=0. Selection/catalytic remain HOLD pending separate formal execution."
     }
   ]
 }

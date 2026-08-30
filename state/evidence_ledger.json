@@ -5730,6 +5730,37 @@
         "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-EXECUTION-HALTED",
         "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PANEL"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3",
+      "class": "PREREGISTRATION",
+      "status": "FROZEN_LAYERED_PREDEATH_PERSISTENT_FIRST_WRITE_FRESH_TARGET_NO_EXECUTION",
+      "summary": "Fresh V3 target freezes the v0.338 layered observer: returned ordinary batch/accounting is exact provenance, while causal B0 is exact persistent float32 learned-state mutation. Quantized nonpersistent updates are observer-only no-ops. Primary Selection science and B2-B4 remain unchanged.",
+      "artifacts": [
+        "docs/迭代/v0.339_layered_persistent_first_write_integrated_Selection资格预注册.md",
+        "studies/d1z_subject_vm_selection_integrated_colocalization_v3/target.json",
+        "docs/迭代/v0.338_integrated_Selection_batch_quantization_observer_source-first审查.md",
+        "docs/迭代/v0.337_repaired_integrated_Selection执行中止与batch_quantization观察边界.md"
+      ],
+      "target_identity": "ef47cf2a6d082080d847df1ad572c0c2c9a42bc308330229ce20cf2ddb0ad25b",
+      "target_file_sha256": "6fc41aed4998fd0a58a760f18aac89cabaae4d017b974e2c38965b783795e4e2",
+      "source_identity_count": 62,
+      "runtime_baseline_version": "0.263.0",
+      "simulation_runs": 0,
+      "synthetic_and_finalization_tests_passed": 28,
+      "fresh_seed_count": 28,
+      "fresh_seed_collisions": 0,
+      "shared_runtime_change": false,
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_selection_integrated_colocalization_v3",
+      "result_root_absent_at_preregistration": true,
+      "selection_qualification": false,
+      "catalytic_qualification": false,
+      "claim_boundary": "Preregistration only. No ACF/heredity/mediation/Selection outcome, no chronic Learning reinterpretation, no V1/V2 rescue, and no catalytic qualification.",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-EXECUTION-HALTED"
+      ]
     }
   ]
 }
