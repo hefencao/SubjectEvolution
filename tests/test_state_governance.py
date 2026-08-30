@@ -3706,61 +3706,96 @@ def test_v0365_bounded_multi_tick_action_trace_preregistration_is_frozen_history
         assert hashlib.sha256(path.read_bytes()).hexdigest()==item["sha256"],item["path"]
 
 
-def test_v0366_bounded_action_trace_transport_halt_is_active_and_science_unassessed() -> None:
+def test_v0366_bounded_action_trace_transport_halt_is_frozen_and_science_unassessed() -> None:
+    experiments={item["id"]:item for item in _json("state/experiment_registry.json")["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    rid="SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2"
+    evid=f"EVID-{rid}-EXECUTION-HALTED"; dec=f"DEC-{rid}-EXECUTION-HALTED"
+    x=experiments[rid]; pr=x["protocol"]; er=pr["execution_result"]
+    assert x["status"]=="EXECUTION_HALTED_EXTERNAL_CONTROLLER_TRANSPORT_NO_ASSESSMENT_FRESH_TARGET_REQUIRED"
+    assert er["source_commit"]=="b7325f784402b0e07371286237272ed2248b3526" and er["requested_max_workers"]==16
+    assert er["final_world_count"]==0 and er["partial_world_count"]==16
+    assert er["final_raw_report_count"]==0 and er["final_world_manifest_count"]==0
+    assert er["child_stdout_log_count"]==16 and er["child_stderr_log_count"]==16
+    assert er["nonempty_child_stdout_count"]==0 and er["nonempty_child_stderr_count"]==0
+    assert er["controller_pid_sentinel_present"] is True and er["controller_rc_sentinel_present"] is False
+    assert er["panel_report_exists"] is False and er["artifact_manifest_exists"] is False and er["independent_assessment_runs"]==0
+    assert er["scientific_verdict"]=="NONE_EXECUTION_HALTED_BEFORE_PANEL" and er["partial_science_read"] is False
+    assert er["resume_or_rerun_authorized"] is False and er["reassessment_authorized"] is False and er["horizon_extension_authorized"] is False
+    assert er["target_identity_family_retired"] is True and er["same_owner_B2_changed"] is False
+    ev=evidence[evid]
+    assert ev["status"]=="HALTED_EXTERNAL_CONTROLLER_TRANSPORT_ASSESSMENT_FORBIDDEN_NO_SCIENTIFIC_VERDICT"
+    assert ev["final_worlds"]==0 and ev["partial_worlds"]==16 and ev["independent_assessment_runs"]==0
+    assert ev["partial_science_read"] is False and ev["resume_or_rerun_authorized"] is False and ev["target_identity_family_retired"] is True
+    assert decisions[dec]["status"]=="EXECUTION_HALTED_EXTERNAL_CONTROLLER_TRANSPORT_REVIEW_REQUIRED_FRESH_TARGET_ONLY"
+    target=ROOT/"studies/d1z_subject_vm_sampled_policy_cross_owner_policy_phase_trace_v2/target.json"
+    assert hashlib.sha256(target.read_bytes()).hexdigest()=="acdf96d90fc8a9cb17817d21a37f09051d4afe557eda1b4052e2e810511d1b77"
+
+
+def test_v0367_full_fd_detached_controller_transport_review_is_active_and_science_neutral() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
     evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
     decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
     hypotheses=_json("state/hypothesis_ledger.json")
-    rid="SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2"
-    source="docs/迭代/v0.366_bounded_action_trace执行中止与transport边界.md"
-    evid=f"EVID-{rid}-EXECUTION-HALTED"; dec=f"DEC-{rid}-EXECUTION-HALTED"
-    next_p0="SAMPLED_POLICY_BOUNDED_ACTION_TRACE_CONTROLLER_TRANSPORT_SOURCE_FIRST_REVIEW"
+    rid="SUBJECT-NN-SAMPLED-POLICY-BOUNDED-ACTION-TRACE-CONTROLLER-TRANSPORT-REVIEW"
+    source="docs/迭代/v0.367_bounded_action_trace_controller_transport_source-first审查.md"
+    evid=f"EVID-{rid}"; dec=f"DEC-{rid}"
+    next_p0="PREREGISTER_FRESH_BOUNDED_MULTI_TICK_SAMPLED_ACTION_DIVERGENCE_TRACE_V3"
     assert experiments_doc["active_experiment_id"]==rid
     assert manifest["active_experiment_id"]==rid and manifest["active_iteration_source"]==source
     assert manifest["active_task"]=={
         "id":rid,
-        "status":"EXECUTION_HALTED_EXTERNAL_CONTROLLER_TRANSPORT_NO_ASSESSMENT_FRESH_TARGET_REQUIRED",
-        "purpose":"Review the external controller lifecycle failure that halted the fresh 317xxx bounded Action trace before any final world; preserve science unchanged and require a fresh target for any replacement.",
+        "status":"COMPLETE_FULL_FD_DETACHED_CONTROLLER_TRANSPORT_ADMITTED_FRESH_TARGET_REQUIRED",
+        "purpose":"Preregister a fresh protocol-exact 16-tick bounded Action-trace replacement using the mechanically verified full-FD detached controller transport; 317xxx remains retired.",
         "next_p0":next_p0,
     }
     x=experiments[rid]; pr=x["protocol"]
-    assert x["status"]=="EXECUTION_HALTED_EXTERNAL_CONTROLLER_TRANSPORT_NO_ASSESSMENT_FRESH_TARGET_REQUIRED"
-    assert x["evidence_class"]=="DEVELOPMENT_PROBE" and x["source_doc"]==source and x["new_mechanism"] is False
-    er=pr["execution_result"]
-    assert er["source_commit"]=="b7325f784402b0e07371286237272ed2248b3526"
-    assert er["target_identity"]=="23b781ae439bffa251ca024779f6f110bf2c5274779476d58846c1f9f7fab19e"
-    assert er["requested_max_workers"]==16
-    assert er["final_world_count"]==0 and er["partial_world_count"]==16
-    assert er["final_raw_report_count"]==0 and er["final_world_manifest_count"]==0
-    assert er["child_stdout_log_count"]==16 and er["child_stderr_log_count"]==16
-    assert er["nonempty_child_stdout_count"]==0 and er["nonempty_child_stderr_count"]==0
-    assert er["controller_pid_sentinel_present"] is True and er["controller_rc_sentinel_present"] is False
-    assert er["controller_process_still_alive"] is False and er["runner_process_still_alive"] is False and er["worker_processes_still_alive"] is False
-    assert er["panel_report_exists"] is False and er["artifact_manifest_exists"] is False and er["independent_assessment_runs"]==0
-    assert er["scientific_verdict"]=="NONE_EXECUTION_HALTED_BEFORE_PANEL" and er["partial_science_read"] is False
-    assert er["resume_or_rerun_authorized"] is False and er["reassessment_authorized"] is False and er["horizon_extension_authorized"] is False
-    assert er["target_identity_family_retired"] is True and er["same_owner_B2_changed"] is False
-    assert pr["selection_gate_status"]=="HOLD_EXECUTION_TRANSPORT_HALTED_NO_ACTION_TRACE_PANEL" and pr["next_p0"]==next_p0
+    assert x["type"]=="CONTRACT_AUDIT" and x["status"]=="COMPLETE_FULL_FD_DETACHED_CONTROLLER_TRANSPORT_ADMITTED_FRESH_TARGET_REQUIRED"
+    assert x["evidence_class"]=="CONTRACT_REVIEW" and x["new_mechanism"] is False and x["source_doc"]==source
+    assert x["parent_experiment_id"]=="SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2"
+    assert pr["simulation_runs_authorized"]==0 and pr["shared_runtime_change"] is False and pr["study_science_change"] is False
+    assert pr["historical_317xxx_partial_science_read"] is False and pr["v0366_target_reuse_authorized"] is False and pr["v0366_assessment_authorized"] is False
+    sf=pr["source_finding"]
+    assert sf["v0359_contract_required_stdin_devnull"] is True and sf["v0359_contract_required_outer_stdout_stderr_detach"] is True
+    assert sf["v0366_outer_stdin_detached"] is False and sf["v0366_outer_stdout_stderr_detached"] is False and sf["v0366_inner_python_only_redirected"] is True
+    assert sf["verdict"]=="OPERATIONAL_TRANSPORT_CONTRACT_DEVIATION_FULL_FD_DETACH_MISSING" and sf["setsid_intrinsically_insufficient"] is False
+    sd=pr["systemd_review"]
+    assert sd["pid1_systemd"] is True and sd["system_scope_running"] is True
+    assert sd["user_bus_available_in_agentdock_env"] is False and sd["user_machine_transport_authorized"] is False and sd["system_transient_unit_authorized"] is False
+    assert sd["systemd_required_for_recovery"] is False
+    sm=pr["zero_sim_full_fd_smoke"]
+    assert sm["smoke_A_launch_ms"]==2 and sm["smoke_A_rc"]==0
+    assert sm["smoke_B_launch_ms"]==1 and sm["smoke_B_independent_poll_alive"] is True and sm["smoke_B_independent_poll_rc_pending"] is True and sm["smoke_B_final_rc"]==0
+    assert sm["smoke_A_stdout_bytes"]==sm["smoke_A_stderr_bytes"]==sm["smoke_B_stdout_bytes"]==sm["smoke_B_stderr_bytes"]==0
+    tr=pr["admitted_transport"]
+    assert tr["launcher"]=="setsid -f bash -lc" and tr["outer_stdin"]=="/dev/null"
+    assert tr["outer_stdout_redirect_required"] is True and tr["outer_stderr_redirect_required"] is True
+    assert tr["controller_pid_sentinel"] is True and tr["controller_rc_sentinel"] is True and tr["launcher_must_return_immediately"] is True
+    assert tr["independent_short_polling_only"] is True and tr["session_observe_for_controller_forbidden"] is True
+    assert tr["scientific_runner_cli_unchanged"] is True and tr["max_workers"]==16 and tr["transport_scientific_identity"] is False
+    rr=pr["replacement_contract"]
+    assert rr["fresh_target_required"] is True and rr["fresh_result_root_required"] is True and rr["fresh_runner_log_dir_required"] is True and rr["fresh_controller_paths_required"] is True
+    assert rr["fresh_structure_world_assignment_identities_required"] is True and rr["v0365_science_protocol_exact"] is True and rr["fixed_post_intervention_ticks"]==16
+    assert rr["same_owner_B2_preserved"] is True and rr["v0366_317xxx_reuse"] is False
+    assert pr["selection_gate_status"]=="HOLD_TRANSPORT_REVIEW_COMPLETE_FRESH_BOUNDED_ACTION_TRACE_REPLACEMENT_PREREG_REQUIRED" and pr["next_p0"]==next_p0
     ev=evidence[evid]
-    assert ev["status"]=="HALTED_EXTERNAL_CONTROLLER_TRANSPORT_ASSESSMENT_FORBIDDEN_NO_SCIENTIFIC_VERDICT"
-    assert ev["final_worlds"]==0 and ev["partial_worlds"]==16 and ev["independent_assessment_runs"]==0
-    assert ev["partial_science_read"] is False and ev["scientific_verdict"]=="NONE_EXECUTION_HALTED_BEFORE_PANEL"
-    assert ev["resume_or_rerun_authorized"] is False and ev["target_identity_family_retired"] is True and ev["same_owner_B2_preserved"] is True
+    assert ev["status"]=="FULL_FD_DETACHED_CONTROLLER_TRANSPORT_MECHANICALLY_ADMITTED_ZERO_SIM" and ev["simulation_runs"]==0
+    assert ev["v0366_operational_transport_contract_deviation_identified"] is True and ev["v0366_partial_science_read"] is False and ev["v0366_target_reuse_authorized"] is False
+    assert ev["full_fd_smoke_independent_poll_alive"] is True and ev["full_fd_smoke_final_rc"]==0 and ev["fresh_target_required"] is True
     de=decisions[dec]
-    assert de["status"]=="EXECUTION_HALTED_EXTERNAL_CONTROLLER_TRANSPORT_REVIEW_REQUIRED_FRESH_TARGET_ONLY" and de["next_p0"]==next_p0
+    assert de["status"]=="SOURCE_REVIEW_COMPLETE_FULL_FD_DETACHED_TRANSPORT_FRESH_REPLACEMENT_AUTHORIZED" and de["next_p0"]==next_p0
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_BOUNDED_ACTION_TRACE_EXECUTION_TRANSPORT_HALTED_FRESH_TARGET_REQUIRED"
+    assert issue["status"]=="ACTIVE_TRANSPORT_REVIEW_COMPLETE_BOUNDED_ACTION_TRACE_REPLACEMENT_PREREG_REQUIRED"
     by={item["id"]:item for item in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="B0_EXPOSURE_AND_TREATED_OWNER_LOGIT_EFFECT_SUPPORTED_ACTION_TRACE_UNASSESSED_TRANSPORT_HALT"
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_SAMPLED_POLICY_OWNER_RETAINED_ACTION_FIRST_OWNER_UNASSESSED_TRANSPORT_HALT"
-    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="VALUE_NEUTRAL_ACTION_TRACE_EXECUTION_HALTED_NO_SCIENCE"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_ACTION_TRACE_EXECUTION_TRANSPORT_HALTED"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="BOUNDED_ACTION_IDENTIFIABILITY_UNASSESSED_TRANSPORT_REVIEW_REQUIRED"
+    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="B0_EXPOSURE_AND_TREATED_OWNER_LOGIT_EFFECT_SUPPORTED_FRESH_ACTION_TRACE_REPLACEMENT_REQUIRED"
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_SAMPLED_POLICY_OWNER_RETAINED_ACTION_FIRST_OWNER_FRESH_REPLACEMENT_PENDING"
+    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="VALUE_NEUTRAL_TRANSPORT_REVIEW_ZERO_SIM_NO_VALUE_CHANGE"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_FRESH_ACTION_TRACE_REPLACEMENT_PREREG_REQUIRED"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="BOUNDED_ACTION_IDENTIFIABILITY_FRESH_REPLACEMENT_REQUIRED_AFTER_TRANSPORT_FIX"
     proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}
     assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY"
     assert proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"]=="HYPOTHESIS_ONLY"
-    target=ROOT/"studies/d1z_subject_vm_sampled_policy_cross_owner_policy_phase_trace_v2/target.json"
-    assert hashlib.sha256(target.read_bytes()).hexdigest()=="acdf96d90fc8a9cb17817d21a37f09051d4afe557eda1b4052e2e810511d1b77"

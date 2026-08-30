@@ -3618,6 +3618,18 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-PREREGISTRATION"
       ],
       "next_p0": "SAMPLED_POLICY_BOUNDED_ACTION_TRACE_CONTROLLER_TRANSPORT_SOURCE_FIRST_REVIEW"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SAMPLED-POLICY-BOUNDED-ACTION-TRACE-CONTROLLER-TRANSPORT-REVIEW",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-BOUNDED-ACTION-TRACE-CONTROLLER-TRANSPORT-REVIEW",
+      "status": "SOURCE_REVIEW_COMPLETE_FULL_FD_DETACHED_TRANSPORT_FRESH_REPLACEMENT_AUTHORIZED",
+      "source_doc": "docs/迭代/v0.367_bounded_action_trace_controller_transport_source-first审查.md",
+      "decision": "The v0.366 halt is attributed to an operational deviation from the already-admitted detached transport: the outer setsid shell retained AgentDock stdio. Re-admit only the complete full-FD form (`</dev/null`, outer stdout/stderr redirected at the setsid invocation) validated by zero-Simulation cross-tool-call smoke. Do not reuse/assess 317xxx. Any new formal must first freeze a fresh protocol-exact 16-tick Action-trace target/root/log/controller paths. No science, Selection gate or owner mechanism changes.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BOUNDED-ACTION-TRACE-CONTROLLER-TRANSPORT-REVIEW",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-EXECUTION-HALTED"
+      ],
+      "next_p0": "PREREGISTER_FRESH_BOUNDED_MULTI_TICK_SAMPLED_ACTION_DIVERGENCE_TRACE_V3"
     }
   ]
 }

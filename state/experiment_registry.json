@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2",
+  "active_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-BOUNDED-ACTION-TRACE-CONTROLLER-TRANSPORT-REVIEW",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -15587,6 +15587,88 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-EXECUTION-HALTED"
       ],
       "result_summary": "The sole 317xxx formal execution was externally halted before any world finalized: 0 final / 16 partial, no reports/manifests, all child/controller stderr empty, no rc sentinel and no assessment. No Action-trace scientific verdict; 317xxx retired. Next is zero-Simulation controller-transport source review; v0.364 remains the latest science."
+    },
+    {
+      "id": "SUBJECT-NN-SAMPLED-POLICY-BOUNDED-ACTION-TRACE-CONTROLLER-TRANSPORT-REVIEW",
+      "type": "CONTRACT_AUDIT",
+      "status": "COMPLETE_FULL_FD_DETACHED_CONTROLLER_TRANSPORT_ADMITTED_FRESH_TARGET_REQUIRED",
+      "evidence_class": "CONTRACT_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Resolve the v0.366 bounded Action-trace execution halt by auditing the detached-controller implementation against the previously admitted full-FD transport contract, without changing study science.",
+      "parent_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2",
+      "source_doc": "docs/迭代/v0.367_bounded_action_trace_controller_transport_source-first审查.md",
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "shared_runtime_change": false,
+        "study_science_change": false,
+        "historical_317xxx_partial_science_read": false,
+        "v0366_target_reuse_authorized": false,
+        "v0366_assessment_authorized": false,
+        "source_finding": {
+          "v0359_contract_required_stdin_devnull": true,
+          "v0359_contract_required_outer_stdout_stderr_detach": true,
+          "v0366_outer_stdin_detached": false,
+          "v0366_outer_stdout_stderr_detached": false,
+          "v0366_inner_python_only_redirected": true,
+          "verdict": "OPERATIONAL_TRANSPORT_CONTRACT_DEVIATION_FULL_FD_DETACH_MISSING",
+          "setsid_intrinsically_insufficient": false
+        },
+        "systemd_review": {
+          "pid1_systemd": true,
+          "system_scope_running": true,
+          "user_bus_available_in_agentdock_env": false,
+          "user_machine_transport_authorized": false,
+          "system_transient_unit_authorized": false,
+          "passwordless_sudo": false,
+          "systemd_required_for_recovery": false
+        },
+        "zero_sim_full_fd_smoke": {
+          "smoke_A_launch_ms": 2,
+          "smoke_A_rc": 0,
+          "smoke_A_stdout_bytes": 0,
+          "smoke_A_stderr_bytes": 0,
+          "smoke_B_launch_ms": 1,
+          "smoke_B_pid": 770654,
+          "smoke_B_independent_poll_alive": true,
+          "smoke_B_independent_poll_rc_pending": true,
+          "smoke_B_final_rc": 0,
+          "smoke_B_stdout_bytes": 0,
+          "smoke_B_stderr_bytes": 0,
+          "smoke_simulation_runs": 0
+        },
+        "admitted_transport": {
+          "launcher": "setsid -f bash -lc",
+          "outer_stdin": "/dev/null",
+          "outer_stdout_redirect_required": true,
+          "outer_stderr_redirect_required": true,
+          "controller_pid_sentinel": true,
+          "controller_rc_sentinel": true,
+          "launcher_must_return_immediately": true,
+          "independent_short_polling_only": true,
+          "session_observe_for_controller_forbidden": true,
+          "runner_log_dir_precreation_forbidden": true,
+          "scientific_runner_cli_unchanged": true,
+          "max_workers": 16,
+          "transport_scientific_identity": false
+        },
+        "replacement_contract": {
+          "fresh_target_required": true,
+          "fresh_result_root_required": true,
+          "fresh_runner_log_dir_required": true,
+          "fresh_controller_paths_required": true,
+          "fresh_structure_world_assignment_identities_required": true,
+          "v0365_science_protocol_exact": true,
+          "fixed_post_intervention_ticks": 16,
+          "same_owner_B2_preserved": true,
+          "v0366_317xxx_reuse": false
+        },
+        "selection_gate_status": "HOLD_TRANSPORT_REVIEW_COMPLETE_FRESH_BOUNDED_ACTION_TRACE_REPLACEMENT_PREREG_REQUIRED",
+        "next_p0": "PREREGISTER_FRESH_BOUNDED_MULTI_TICK_SAMPLED_ACTION_DIVERGENCE_TRACE_V3"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BOUNDED-ACTION-TRACE-CONTROLLER-TRANSPORT-REVIEW"
+      ],
+      "result_summary": "Zero-Simulation source review found v0.366 omitted outer detached-shell FD redirection required by the admitted v0.359 transport. Full-FD setsid smoke returned immediately, stayed alive across an independent tool call and completed with rc=0. Re-admit full-FD detached transport operationally; 317xxx remains retired and fresh protocol-exact V3 target is required."
     }
   ]
 }

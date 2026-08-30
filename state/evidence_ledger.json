@@ -6690,6 +6690,36 @@
       "parent_evidence_ids": [
         "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-PREREGISTRATION"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SAMPLED-POLICY-BOUNDED-ACTION-TRACE-CONTROLLER-TRANSPORT-REVIEW",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-BOUNDED-ACTION-TRACE-CONTROLLER-TRANSPORT-REVIEW",
+      "evidence_class": "CONTRACT_REVIEW",
+      "status": "FULL_FD_DETACHED_CONTROLLER_TRANSPORT_MECHANICALLY_ADMITTED_ZERO_SIM",
+      "source_doc": "docs/迭代/v0.367_bounded_action_trace_controller_transport_source-first审查.md",
+      "simulation_runs": 0,
+      "shared_runtime_change": false,
+      "study_science_change": false,
+      "v0366_operational_transport_contract_deviation_identified": true,
+      "v0366_partial_science_read": false,
+      "v0366_target_reuse_authorized": false,
+      "full_fd_smoke_launch_ms": [
+        2,
+        1
+      ],
+      "full_fd_smoke_independent_poll_alive": true,
+      "full_fd_smoke_final_rc": 0,
+      "systemd_available_as_automated_supervisor": false,
+      "fresh_target_required": true,
+      "same_owner_B2_preserved": true,
+      "latent_ownership_implementation_authorized": false,
+      "correlated_mutation_implementation_authorized": false,
+      "artifacts": [
+        "docs/迭代/v0.367_bounded_action_trace_controller_transport_source-first审查.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-EXECUTION-HALTED"
+      ]
     }
   ]
 }
