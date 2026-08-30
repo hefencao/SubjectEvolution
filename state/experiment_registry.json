@@ -12514,12 +12514,12 @@
     {
       "id": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-DIAGNOSTIC",
       "type": "EXPERIMENT",
-      "status": "PREREGISTERED_CAPABILITY_QUALIFIED_PRIMARY_SELECTION_LEVERAGE_FRESH_TARGET_NO_EXECUTION",
+      "status": "COMPLETE_SUPPORTED_CAPABILITY_QUALIFIED_PRIMARY_SELECTION_LEVERAGE_INTEGRATED_SOURCE_REVIEW_REQUIRED",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Fresh primary-only failure-discrimination diagnostic: after generation>=1 Learning reacquisition is supported, test whether outcome-independent static-positive hereditary SubjectVM standing variation exhibits recurrent descendant-reproductive ACF whose contribution depends on exact parent structure identity, without exact-write mediation or new neural mechanisms.",
       "parent_experiment_id": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-REVIEW",
-      "source_doc": "docs/迭代/v0.345_capability_qualified_standing_variation_Selection_leverage资格预注册.md",
+      "source_doc": "docs/迭代/v0.346_capability_qualified_standing_variation_Selection_leverage资格结果.md",
       "stop_conditions": [
         "Preregistration Simulation runs=0; formal execution must be a separate governed unit from the clean target-freeze commit.",
         "Do not reuse v0.342/v0.343 structures/worlds/raw or select structures/pairs from realized Learning, birth or fitness outcomes.",
@@ -12719,14 +12719,85 @@
         "new_neural_capability": false,
         "correlated_mutation_mechanism_authorized": false,
         "de_novo_enrichment_authorized": false,
-        "selection_gate_status": "HOLD_CAPABILITY_QUALIFIED_PRIMARY_SELECTION_LEVERAGE_EXECUTION_PENDING",
+        "selection_gate_status": "HOLD_PRIMARY_LEVERAGE_SUPPORTED_INTEGRATED_MEDIATION_SOURCE_REVIEW_REQUIRED",
         "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
-        "next_p0": "EXECUTE_FRESH_CAPABILITY_QUALIFIED_STANDING_VARIATION_SELECTION_LEVERAGE_DIAGNOSTIC"
+        "next_p0": "CAPABILITY_QUALIFIED_INTEGRATED_SELECTION_COLOCALIZATION_SOURCE_FIRST_REVIEW",
+        "execution_result": {
+          "status": "REPEATABLE_CAPABILITY_QUALIFIED_STRUCTURE_SELECTION_LEVERAGE",
+          "source_commit": "4ba6e1528921b463252d2aea3517262ef9450394",
+          "source_branch": "evolve-subject/selection-integrated-v3",
+          "target_identity": "4981c5b3e9392b3674ce646235b50f6476f7fd3ae586221dbea582a60d787183",
+          "requested_max_workers": 16,
+          "resolved_max_workers": 16,
+          "runner_rc": 0,
+          "final_arm_count": 32,
+          "partial_arm_count": 0,
+          "raw_report_count": 32,
+          "arm_manifest_count": 32,
+          "nonempty_child_stderr_count": 0,
+          "independent_assessment_runs": 1,
+          "assessor_rc": 0,
+          "invalid_block_count": 0,
+          "repeatable_across_fresh_structure_panels": true,
+          "capability_qualified_selection_leverage_supported": true,
+          "selection_qualification": false,
+          "P1": {
+            "primary_recurrence_count": 3,
+            "identity_heredity_count": 2,
+            "identified_pair_count": 2,
+            "identified_pairs": [
+              [
+                12,
+                13
+              ],
+              [
+                14,
+                15
+              ]
+            ]
+          },
+          "P2": {
+            "primary_recurrence_count": 3,
+            "identity_heredity_count": 2,
+            "identified_pair_count": 2,
+            "identified_pairs": [
+              [
+                0,
+                1
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          "identified_pair_count": 4,
+          "historical_effect_threshold_applied": false,
+          "static_affordance_positive_fitness_sign_assumed": false,
+          "correlated_mutation_mechanism_admitted": false,
+          "de_novo_enrichment_qualification": false,
+          "selection_feedback_to_subject": false,
+          "designer_fitness_or_reward": false,
+          "catalytic_qualification": false,
+          "panel_canonical_sha256": "6433e81db9e56e08169e9e1ac8a4e0a5a206a0e0b5eb6e5e302e4247f9c602ba",
+          "panel_file_sha256": "e3fa4c1e04b516fefc18eecbff35f34a66e0a6e02cbe977a8d818018c71e9356",
+          "artifact_manifest_canonical_sha256": "787779f97c6a73779b572a12bda2eb740a2b0b94d1746d188d1e9f4430f11fdd",
+          "artifact_manifest_file_sha256": "c7dd98678f85dde367b3185f510895e27484f4725228e32211e7937a5c3faa20",
+          "controller_stdout_sha256": "21c9a8a30cc745a68b80adaed2f6d4143e9638128e38e7ed9a77081e47d23cbd",
+          "controller_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "assessor_stdout_sha256": "c256a5606ecd1b030cfef52dd70bd82be15c29a74319afbf78a82fc92d7f8559",
+          "assessor_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "resume_or_rerun_authorized": false,
+          "reassessment_authorized": false,
+          "scientific_verdict": "CAPABILITY_QUALIFIED_PRIMARY_SELECTION_LEVERAGE_SUPPORTED_INTEGRATED_MEDIATION_NOT_TESTED",
+          "next_p0": "CAPABILITY_QUALIFIED_INTEGRATED_SELECTION_COLOCALIZATION_SOURCE_FIRST_REVIEW"
+        }
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-DIAGNOSTIC-PREREGISTRATION"
+        "EVID-SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-DIAGNOSTIC-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-DIAGNOSTIC-PANEL"
       ],
-      "result_summary": "Fresh capability-qualified primary Selection-leverage target frozen with 32 arms and no execution. It isolates D primary ACF/exact-heredity leverage after v0.343 closed the main Learning-reacquisition prerequisite; Selection remains HOLD."
+      "result_summary": "Fresh capability-qualified standing variation supports recurrent primary descendant-reproductive ACF with exact-heredity contribution in both independent panels (2 identified pairs per panel, 0 invalid blocks). This closes D primary leverage as the main blocker; integrated Learning→fitness co-localization remains required before Selection qualification."
     }
   ]
 }

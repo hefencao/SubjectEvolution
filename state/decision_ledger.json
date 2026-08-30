@@ -3366,6 +3366,14 @@
       "source_doc": "docs/迭代/v0.345_capability_qualified_standing_variation_Selection_leverage资格预注册.md",
       "decision": "Freeze fresh capability-qualified standing-variation primary ACF + exact-heredity diagnostic. Execute only from this clean target-freeze commit; do not add B0-B4 branch mediation or new mutation mechanisms in this diagnostic.",
       "next_p0": "EXECUTE_FRESH_CAPABILITY_QUALIFIED_STANDING_VARIATION_SELECTION_LEVERAGE_DIAGNOSTIC"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-DIAGNOSTIC-PANEL",
+      "experiment_id": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-DIAGNOSTIC",
+      "status": "CAPABILITY_QUALIFIED_PRIMARY_SELECTION_LEVERAGE_SUPPORTED_INTEGRATED_SOURCE_REVIEW_REQUIRED",
+      "source_doc": "docs/迭代/v0.346_capability_qualified_standing_variation_Selection_leverage资格结果.md",
+      "decision": "Primary randomized descendant-reproductive leverage and exact-heredity contribution recur in both fresh capability-qualified structure panels. Do not upgrade to Selection; next isolate fresh integrated Learning→fitness co-localization without outcome-adaptive pair reuse.",
+      "next_p0": "CAPABILITY_QUALIFIED_INTEGRATED_SELECTION_COLOCALIZATION_SOURCE_FIRST_REVIEW"
     }
   ]
 }

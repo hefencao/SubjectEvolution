@@ -5941,6 +5941,32 @@
         "studies/d1z_subject_vm_selection_capability_qualified_leverage_v1/target.json",
         "studies/d1z_subject_vm_selection_capability_qualified_leverage_v1/fresh_seed_audit.json"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-DIAGNOSTIC-PANEL",
+      "experiment_id": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-DIAGNOSTIC",
+      "evidence_class": "DEVELOPMENT_PROBE",
+      "status": "REPEATABLE_CAPABILITY_QUALIFIED_PRIMARY_SELECTION_LEVERAGE_SUPPORTED",
+      "source_doc": "docs/迭代/v0.346_capability_qualified_standing_variation_Selection_leverage资格结果.md",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_selection_capability_qualified_leverage_v1",
+      "simulation_runs": 32,
+      "complete_final_arm_artifacts": 32,
+      "partial_arm_artifacts": 0,
+      "independent_assessment_runs": 1,
+      "invalid_block_count": 0,
+      "identified_pair_count": 4,
+      "P1_primary_recurrence_count": 3,
+      "P1_identity_heredity_count": 2,
+      "P1_identified_pair_count": 2,
+      "P2_primary_recurrence_count": 3,
+      "P2_identity_heredity_count": 2,
+      "P2_identified_pair_count": 2,
+      "selection_qualification": false,
+      "correlated_mutation_mechanism_admitted": false,
+      "artifacts": [
+        "docs/迭代/v0.346_capability_qualified_standing_variation_Selection_leverage资格结果.md",
+        "docs/results/SUBJECT_NN_CAPABILITY_QUALIFIED_SELECTION_LEVERAGE_SUPPORTED.md"
+      ]
     }
   ]
 }
