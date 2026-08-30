@@ -11095,12 +11095,12 @@
     {
       "id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2",
       "type": "EXPERIMENT",
-      "status": "PREREGISTERED_REPAIRED_PRE_DEATH_FIRST_WRITE_FRESH_TARGET_NO_EXECUTION",
-      "evidence_class": "PREREGISTRATION",
+      "status": "HALTED_MECHANICAL_BATCH_PERSISTENT_QUANTIZATION_GATE_ASSESSMENT_FORBIDDEN_FRESH_TARGET_REQUIRED",
+      "evidence_class": "DEVELOPMENT_PROBE",
       "new_mechanism": false,
       "purpose": "Freeze a fresh repaired integrated Selection target that preserves the v0.333 all-block randomized H1/H0 Selection estimand and B0-B4 science while replacing only the invalid post-step persistent-writer observer with v0.335-admitted study-local pre-death ordinary execute_activation capture. Formal execution is a separate governed unit.",
       "parent_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW",
-      "source_doc": "docs/迭代/v0.336_predeath_first_write_capture_repaired_integrated_Selection资格预注册.md",
+      "source_doc": "docs/迭代/v0.337_repaired_integrated_Selection执行中止与batch_quantization观察边界.md",
       "stop_conditions": [
         "Preregistration Simulation runs=0; do not execute the 32 formal primary arms in this commit.",
         "Do not reuse, resume, rerun, assess or scientifically reinterpret halted V1 986xx..990xx artifacts.",
@@ -11305,14 +11305,75 @@
           "v0313_chronic_DeltaL_H": "FROZEN_NEGATIVE_0_OF_24_NO_REASSESSMENT",
           "v0331_V5": "DEVELOPMENT_QUALIFIED_PARENT_EVIDENCE_NO_POOLING"
         },
-        "selection_gate_status": "HOLD_INTEGRATED_REPAIRED_TARGET_FROZEN_EXECUTION_PENDING",
+        "selection_gate_status": "HOLD_EXECUTION_HALTED_MECHANICAL_NO_PANEL",
         "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
-        "next_p0": "EXECUTE_FRESH_REPAIRED_INTEGRATED_SELECTION_COLOCALIZATION_V2"
+        "next_p0": "INTEGRATED_SELECTION_PREDEATH_BATCH_QUANTIZATION_SOURCE_FIRST_REVIEW",
+        "execution_result": {
+          "status": "HALTED_MECHANICAL_BATCH_PERSISTENT_QUANTIZATION_GATE_ASSESSMENT_FORBIDDEN",
+          "source_commit": "43f4d6b4b780bed9d1964b06da7ffb2a9a52b34c",
+          "source_branch": "evolve-subject/selection-integrated-v2-execution",
+          "target_identity": "6861a48762a7d5ce8bc1eda9e6fe1ad23680ffa7398f4bb752ca58cf838f157d",
+          "target_file_sha256": "a81098b57b74f5376ccb8bcc7ac9f7dba5c755ef9e2b5a091264d12270163922",
+          "requested_max_workers": 16,
+          "resolved_max_workers": 16,
+          "primary_arm_process_isolation": true,
+          "runner_rc": 1,
+          "child_processes_started": 16,
+          "final_arm_artifact_count": 0,
+          "partial_arm_count": 16,
+          "partial_arms": [
+            "P1A1__A__H1",
+            "P1A1__A__H0",
+            "P1A1__B__H1",
+            "P1A1__B__H0",
+            "P1A2__A__H1",
+            "P1A2__A__H0",
+            "P1A2__B__H1",
+            "P1A2__B__H0",
+            "P1B1__A__H1",
+            "P1B1__A__H0",
+            "P1B1__B__H1",
+            "P1B1__B__H0",
+            "P1B2__A__H1",
+            "P1B2__A__H0",
+            "P1B2__B__H1",
+            "P1B2__B__H0"
+          ],
+          "final_raw_report_count": 0,
+          "final_arm_manifest_count": 0,
+          "panel_report_present": false,
+          "artifact_manifest_present": false,
+          "independent_assessor_invoked": false,
+          "independent_assessment_runs": 0,
+          "nonempty_child_stderr_count": 1,
+          "failing_children": [
+            "P1A1__B__H1"
+          ],
+          "failure_exception": "RuntimeError: ordinary feedback-plasticity batch update counts do not match learned-array changes",
+          "failure_phase": "H1_PREDEATH_RETURNED_BATCH_VS_PERSISTENT_FLOAT32_ARRAY_COUNT_GATE",
+          "controller_stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "controller_stderr_sha256": "69873021d298a23f2027a3df740430e3ad13d76a0b91f3a56a335b52e86a005a",
+          "failure_stderr_sha256": "eceb3eb49658c0b56ce9e10e68a3c8214bf36449dd60cb1fcc2a16d78c1e8207",
+          "scientific_raw_fields_read_for_halt_record": false,
+          "partial_scientific_outcomes_read": false,
+          "scientific_panel_available": false,
+          "scientific_verdict": "NONE_EXECUTION_HALTED_BEFORE_PANEL",
+          "source_diagnosis": "feedback_plasticity updated_nodes/updated_edges count mathematically nonzero bounded deltas before np.float32 learned-array storage; sub-ULP deltas can be counted in returned batch/accounting while persistent learned arrays remain bitwise unchanged, so exact batch-count == persistent changed-coordinate count is not a valid observer invariant",
+          "predeath_observer_seam_reached": true,
+          "same_tick_death_visibility_failure_recurred": false,
+          "candidate_future_review": "zero-simulation batch/accounting versus float32 persistent-state quantization semantics; no repair admitted in this halted unit",
+          "resume_or_rerun_authorized": false,
+          "reassessment_authorized": false,
+          "fresh_target_required": true,
+          "target_seed_identity_family_retired": true,
+          "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_selection_integrated_colocalization_v2"
+        }
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION"
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-EXECUTION-HALTED"
       ],
-      "result_summary": "Fresh repaired V2 integrated Selection target frozen with pre-death ordinary writer capture, 53 source identities, 28 fresh seeds, 25/25 synthetic tests and preregistration Simulation=0. Selection/catalytic remain HOLD pending separate formal execution."
+      "result_summary": "The sole V2 formal execution halted mechanically in the first 16-worker wave: 0 final, 16 partial, 0 raw reports/manifests and no assessor. P1A1__B__H1 reached the repaired pre-death observer then failed the frozen batch-count versus persistent float32 changed-coordinate equality gate. Source semantics show batch counts mathematical nonzero deltas before float32 storage, so quantization can make that equality false without runtime corruption. No scientific verdict; full V2 identity family retired; zero-simulation batch/quantization observer review required."
     }
   ]
 }

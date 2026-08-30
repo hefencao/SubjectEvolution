@@ -5680,6 +5680,32 @@
         "EVID-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW",
         "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-EXECUTION-HALTED"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-EXECUTION-HALTED",
+      "experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2",
+      "class": "EXECUTION_HALT",
+      "status": "HALTED_MECHANICAL_BATCH_PERSISTENT_QUANTIZATION_GATE_ASSESSMENT_FORBIDDEN",
+      "summary": "Sole frozen V2 execution launched 16 first-wave primary children and fail-fast halted with 0 final/16 partial. One H1 child reached the pre-death ordinary writer capture and hit the frozen batch-count versus persistent float32 changed-coordinate equality gate. No final raw reports/manifests and no assessor.",
+      "artifacts": [
+        "docs/迭代/v0.337_repaired_integrated_Selection执行中止与batch_quantization观察边界.md",
+        "docs/results/SUBJECT_NN_SELECTION_INTEGRATED_COLOCALIZATION_V2_EXECUTION_HALTED.md",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_selection_integrated_colocalization_v2"
+      ],
+      "target_identity": "6861a48762a7d5ce8bc1eda9e6fe1ad23680ffa7398f4bb752ca58cf838f157d",
+      "target_file_sha256": "a81098b57b74f5376ccb8bcc7ac9f7dba5c755ef9e2b5a091264d12270163922",
+      "result": "EXECUTION_HALTED_MECHANICAL; runner_rc=1; started=16; final=0; partial=16; raw/manifests=0/0; assessor=0; scientific verdict=NONE.",
+      "claim_boundary": "Mechanical halt provenance and source-semantics diagnosis only. No partial raw interpretation, no ACF/DeltaH/mediation/cohort/Selection verdict, no catalytic qualification, no resume/rerun/reassessment.",
+      "simulation_runs": 16,
+      "complete_final_arm_artifacts": 0,
+      "partial_arm_artifacts": 16,
+      "independent_assessment_runs": 0,
+      "controller_stderr_sha256": "69873021d298a23f2027a3df740430e3ad13d76a0b91f3a56a335b52e86a005a",
+      "failure_stderr_sha256": "eceb3eb49658c0b56ce9e10e68a3c8214bf36449dd60cb1fcc2a16d78c1e8207",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION"
+      ],
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_selection_integrated_colocalization_v2"
     }
   ]
 }

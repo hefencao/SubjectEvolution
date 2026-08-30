@@ -68,12 +68,12 @@
   "active_task": {
     "id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2",
     "type": "EXPERIMENT",
-    "status": "PREREGISTERED_REPAIRED_PRE_DEATH_FIRST_WRITE_FRESH_TARGET_NO_EXECUTION",
-    "purpose": "Fresh V2 integrated Selection target frozen with study-local pre-death writer capture; formal execution is a separate governed unit. Selection/catalytic HOLD."
+    "status": "HALTED_MECHANICAL_BATCH_PERSISTENT_QUANTIZATION_GATE_ASSESSMENT_FORBIDDEN_FRESH_TARGET_REQUIRED",
+    "purpose": "V2 formal execution halted mechanically at batch-vs-persistent float32 quantization integrity gate before any final arm or assessor. No scientific verdict; fresh observer-contract review required."
   },
   "active_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.336_predeath_first_write_capture_repaired_integrated_Selection资格预注册.md",
+  "active_iteration_source": "docs/迭代/v0.337_repaired_integrated_Selection执行中止与batch_quantization观察边界.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -300,7 +300,8 @@
     "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-PREREGISTRATION",
     "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-EXECUTION-HALTED",
     "DEC-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW",
-    "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION"
+    "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION",
+    "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-EXECUTION-HALTED"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

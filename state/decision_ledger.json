@@ -3270,6 +3270,17 @@
       ],
       "source_doc": "docs/迭代/v0.336_predeath_first_write_capture_repaired_integrated_Selection资格预注册.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-EXECUTION-HALTED",
+      "status": "EXECUTION_HALTED_MECHANICAL_BATCH_QUANTIZATION_OBSERVER_REVIEW_REQUIRED_FRESH_TARGET_ONLY",
+      "decision": "The sole V2 integrated Selection run halted before any final arm/report after the repaired pre-death ordinary writer seam was reached. The frozen observer incorrectly required returned batch update counts to equal exact persistent float32 changed-coordinate counts; runtime counts mathematical nonzero deltas before float32 storage, so quantization can violate that equality. Do not assess, resume, rerun, inspect partial science or relax this target. Retire the full V2 seed family. Next unit is zero-simulation batch/persistent-quantization source review; any repair requires a fresh target/result root. Selection/catalytic remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-EXECUTION-HALTED",
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION"
+      ],
+      "source_doc": "docs/迭代/v0.337_repaired_integrated_Selection执行中止与batch_quantization观察边界.md",
+      "next_experiment_ids": []
     }
   ]
 }

@@ -4124,14 +4124,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_REPAIRED_INTEGRATED_SELECTION_TARGET_FROZEN_EXECUTION_PENDING",
+      "status": "ACTIVE_V2_EXECUTION_HALTED_BATCH_QUANTIZATION_OBSERVER_REVIEW_REQUIRED",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "FRESH_V2_TARGET_ALL_BLOCK_PRIMARY_PREDEATH_MEDIATION_OPPORTUNITY_NONCENSORING_FROZEN",
-          "statement": "Fresh repaired V2 preserves every primary randomized block and observes selected-side first writes before same-tick death; opportunity remains a mediation gate only, never primary censor.",
+          "status": "V2_HALTED_OBSERVER_INTEGRITY_NOT_EXPOSURE_VERDICT",
+          "statement": "No final primary arm exists, so V2 provides no new exposure/opportunity verdict; mediation opportunity remains unassessed.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
@@ -4166,15 +4166,16 @@
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW",
-            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION"
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION",
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-EXECUTION-HALTED"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "FRESH_V2_STUDY_LOCAL_PREDEATH_WRITER_CAPTURE_FROZEN_NO_SHARED_RUNTIME_OWNER_CHANGE",
-          "statement": "Existing execute_activation batch + stable owner/storage identity is frozen as the observer seam; no production owner or neural mechanism was added.",
+          "status": "PREDEATH_OWNER_SEAM_REACHED_BATCH_VS_FLOAT32_PERSISTENCE_SEMANTICS_UNRESOLVED",
+          "statement": "Study-local pre-death owner capture is reached, but the observer conflated runtime batch mathematical-update counts with bitwise persistent float32 mutation counts; source review must separate these semantics.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4207,15 +4208,16 @@
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW",
-            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION"
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION",
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-EXECUTION-HALTED"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "VALUE_NEUTRAL_REPAIRED_INTEGRATED_TARGET_FROZEN_NO_DESIGNER_FITNESS_DIRECTION",
-          "statement": "V2 preserves structure-oriented M and mixed raw Learning directions; capture records provenance only and adds no reward/correct Action/reproduction target.",
+          "status": "VALUE_NEUTRAL_V2_MECHANICAL_HALT_NO_REWARD_OR_FITNESS_DIRECTION",
+          "statement": "The halted observer adds no reward/correct action/reproduction target and no scientific outcome was assessed.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4248,15 +4250,16 @@
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW",
-            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION"
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION",
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-EXECUTION-HALTED"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_HOLD_REPAIRED_INTEGRATED_TARGET_EXECUTION_PENDING",
-          "statement": "Selection remains unqualified until the fresh V2 32-arm panel and single-use assessor satisfy the frozen same-pair ACF/heredity/mediation gate.",
+          "status": "SELECTION_HOLD_V2_EXECUTION_HALTED_NO_PANEL",
+          "statement": "Selection remains unqualified because V2 produced zero final arms and no assessor panel.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4292,15 +4295,16 @@
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW",
-            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION"
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION",
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-EXECUTION-HALTED"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "REPAIRED_PREDEATH_FIRST_WRITE_TARGET_FROZEN_53_SOURCE_IDENTITIES_25_OF_25_PREFLIGHT",
-          "statement": "The observer lifecycle blocker is source-identified and mechanically frozen in V2 with 53 source identities and 25/25 zero-Simulation regressions; formal execution remains pending.",
+          "status": "FIRST_WRITE_IDENTIFIABILITY_REQUIRES_BATCH_QUANTIZATION_SOURCE_REVIEW_FRESH_TARGET",
+          "statement": "Same-tick death visibility was repaired, but batch/accounting versus float32 persistence semantics were overconstrained; the halted target cannot be repaired in place.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4333,12 +4337,13 @@
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW",
-            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION"
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION",
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-EXECUTION-HALTED"
           ],
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.336 fresh repaired integrated Selection V2 target is frozen after v0.335 source-first observer lifecycle repair: study-local pre-death ordinary execute_activation capture replaces only the invalid post-step survivor recovery. Preregistration Simulation=0; 53 source identities; 25/25 pure synthetic/mechanical tests; 28 fresh seeds; formal execution is a separate governed unit. Selection/catalytic remain HOLD pending the frozen V2 panel."
+      "note": "v0.337 V2 formal execution halted mechanically before any final arm/assessor. The pre-death seam was reached; failure is an over-strong equality between returned batch mathematical-update counts and bitwise float32 learned-array changed-coordinate counts. No partial science read. Full V2 identity family retired. Next P0 is zero-simulation batch/persistent-quantization observer-contract source review; Selection/catalytic remain HOLD."
     }
   ],
   "mechanism_proposals": [
