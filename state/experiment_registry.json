@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-SELECTION-RETURN-AFTER-ACTION-OWNER-LOCALIZATION-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -16163,6 +16163,278 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-SELECTION-RETURN-AFTER-ACTION-OWNER-LOCALIZATION-REVIEW"
       ],
       "result_summary": "Zero-Simulation review admits one minimal return path: protocol-exact v0.360 integrated Selection science with same-owner B2 unchanged, a compact fail-closed policy/RNG sidecar based on stateless recomputation, and the proven full-FD controller transport. Fresh-family preregistration is required before any Simulation."
+    },
+    {
+      "id": "SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3",
+      "type": "EXPERIMENT",
+      "status": "PREREGISTERED_FRESH_INTEGRATED_B2_B4_V3_COMPACT_POLICY_SIDECAR_NO_EXECUTION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Execute a fully fresh sampled-policy integrated B2-B4 Selection panel with v0.360 science exact, same-owner B2 unchanged, compact stateless policy sidecar, and full-FD detached transport; formal execution is a separate single-use governed unit.",
+      "parent_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-SELECTION-RETURN-AFTER-ACTION-OWNER-LOCALIZATION-REVIEW",
+      "source_doc": "docs/迭代/v0.371_fresh_integrated_B2_B4_v3_compact_policy_sidecar预注册.md",
+      "stop_conditions": [
+        "Preregistration Simulation=0; formal execution is a separate governed unit from a clean preregistration commit.",
+        "Do not modify the frozen target or any of its 51 source identities after target freeze.",
+        "Do not rerun/reassess historical 152xxx or 318xxx, and do not reuse either family as a selector.",
+        "Do not relax same-owner B2, replace B2 with sampled Action, change H1/H0/ITT/T=256/pair schedule, or admit distributed mediation from sidecar diagnostics.",
+        "No resume, arm rerun, seed substitution, pair rescheduling, target edit, horizon extension, or reassessment after formal execution begins."
+      ],
+      "support_conditions": [
+        "320xxx is the first clean independent-token family after formal 318xxx; 319xxx is rejected by tracked independent token 319515.",
+        "P1 static-positive supply=64 and P2 supply=55; ascending first24 in both panels are 24/24 unique.",
+        "36/36 V3 synthetic/static/sidecar/source/transport tests and 32/32 frozen integrated V2 parent tests pass before target freeze.",
+        "Integrated Selection estimator and same-owner B2-B4 science are AST exact to V2; the only observability delta is a compact stateless fail-closed policy sidecar.",
+        "v0.369 fresh bounded Action trace observed 5/5 Action crossings treated-owner first, supporting preservation of same-owner B2."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "protocol": {
+        "mode": "fresh-sampled-policy-balanced-integrated-b2-b4-v3-compact-policy-sidecar-preregistration",
+        "runtime_baseline_version": "0.263.0",
+        "target_path": "studies/d1z_subject_vm_sampled_policy_selection_integrated_v3/target.json",
+        "target_identity": "26178b0db84cc57bd701f34a48f60ee4648de5388234d88f20ff8aac74da0015",
+        "target_file_sha256": "eb90ce747286c25bd379caa9b99df9ea1a0da98b90eac413acc2421d2cab97ca",
+        "source_identity_count": 51,
+        "fresh_seed_family": "320xxx",
+        "fresh_seed_collisions": 0,
+        "fresh_seed_groups": {
+          "P1_structure_candidate_seeds": [
+            320101,
+            320102,
+            320103,
+            320104,
+            320105,
+            320106,
+            320107,
+            320108,
+            320109,
+            320110,
+            320111,
+            320112,
+            320113,
+            320114,
+            320115,
+            320116,
+            320117,
+            320118,
+            320119,
+            320120,
+            320121,
+            320122,
+            320123,
+            320124
+          ],
+          "P2_structure_candidate_seeds": [
+            320125,
+            320126,
+            320127,
+            320128,
+            320129,
+            320130,
+            320131,
+            320132,
+            320133,
+            320134,
+            320135,
+            320136,
+            320137,
+            320138,
+            320139,
+            320140,
+            320141,
+            320142,
+            320143,
+            320144,
+            320145,
+            320146,
+            320147,
+            320148
+          ],
+          "world_seeds": [
+            320201,
+            320202,
+            320203,
+            320204,
+            320205,
+            320206,
+            320207,
+            320208
+          ],
+          "assignment_seeds": [
+            320301,
+            320302,
+            320303,
+            320304,
+            320305,
+            320306,
+            320307,
+            320308
+          ],
+          "replacement_seeds": [
+            320401,
+            320402,
+            320403,
+            320404,
+            320405,
+            320406,
+            320407,
+            320408
+          ],
+          "branch_schedule_seeds": [
+            320501,
+            320502,
+            320503,
+            320504
+          ]
+        },
+        "rejected_fresh_family": {
+          "family": "319xxx",
+          "tracked_independent_token": 319515,
+          "path": "docs/迭代/v0.70/D3L_GPU_MEMORY_FAILURE_ANALYSIS.json"
+        },
+        "structure_panels": {
+          "P1": {
+            "static_positive_supply": 64,
+            "selected_count": 24,
+            "selected_unique_hashes": 24,
+            "selected_panel_sha256": "3362aa6477ef73893902d742ca5912ea71e17bce92d47a49ebbbee40249709e7"
+          },
+          "P2": {
+            "static_positive_supply": 55,
+            "selected_count": 24,
+            "selected_unique_hashes": 24,
+            "selected_panel_sha256": "ca9ab96c4ccd4d7ab082db50c3e0116b515d4f516b9598dacdc1e1d38126ff82"
+          }
+        },
+        "integrated_science_contract": {
+          "panel_count": 2,
+          "structures_per_panel": 24,
+          "pairs_per_panel": 12,
+          "world_blocks_per_panel": 4,
+          "assignments": [
+            "A",
+            "B"
+          ],
+          "cells": [
+            "H1",
+            "H0"
+          ],
+          "ticks": 256,
+          "all_blocks_ITT": true,
+          "sampled_policy_causal_eligibility": true,
+          "ordinary_feedback_modulation_unchanged": true,
+          "E6_binding_consumption_enabled": false,
+          "mutation_evolution_enabled": false,
+          "balanced_mediation": {
+            "H1_arms_per_panel_cohort": 4,
+            "pairs_per_designated_arm": 3,
+            "designated_arms_per_pair_per_cohort": 1,
+            "both_structure_sides_monitored": true,
+            "pair_schedule_outcome_independent": true,
+            "no_reassignment_after_no_opportunity": true
+          },
+          "B0": "generation>=1 owner-lifetime first persistent float32 learned-state write with pre-death capture",
+          "B2": "first canonical-intent divergence belongs to treated owner set",
+          "sampled_action_replaces_B2": false,
+          "B3_B4": "same stable owner; B4 accepted reproduction within T",
+          "same_owner_B2_B3_B4": true,
+          "integrated_selection_support_definition_unchanged": true
+        },
+        "compact_policy_sidecar": {
+          "study_local_observation_only": true,
+          "persistent_categorical_trace_writer_enabled": false,
+          "stateless_rng_recomputation": true,
+          "random_context": "run_seed + tick + phase=50 + POLICY_ACTION + stable entity id + draw_index=0",
+          "draw_index": 0,
+          "stable_entity_ids_used": true,
+          "recomputed_action_must_equal_runtime_action": true,
+          "mismatch_status": "INVALID_OBSERVER_RECOMPUTED_ACTION_MISMATCH",
+          "earliest_policy_difference_recorded": true,
+          "B2_candidate_policy_snapshot_recorded": true,
+          "sidecar_raw_inconsistency_fail_closed": true,
+          "sidecar_changes_selection_support_definition": false
+        },
+        "lineage_regressions": {
+          "v3_integrated_science_ast_exact_to_v2": true,
+          "same_owner_assess_branch_ast_exact": true,
+          "block_panel_estimator_ast_exact": true,
+          "runner_32_arm_semantics_ast_exact": true,
+          "shared_runtime_change": false
+        },
+        "mechanical_preflight": {
+          "preregistration_simulation_runs": 0,
+          "synthetic_and_static_tests_passed": 36,
+          "parent_v2_regression_tests_passed": 32,
+          "P1_static_positive_supply": 64,
+          "P2_static_positive_supply": 55,
+          "source_identity_count": 51,
+          "shared_runtime_change": false
+        },
+        "execution_contract": {
+          "arm_process_isolation": true,
+          "arm_count": 32,
+          "max_workers_allowed": [
+            0,
+            16
+          ],
+          "formal_max_workers": 16,
+          "worker_count_scientific_identity": false,
+          "single_use_result_root": true,
+          "runner_scientific_assessment": false,
+          "independent_raw_only_assessment": true,
+          "single_use_assessment": true,
+          "mechanical_completeness_before_assessment": {
+            "final_arms": 32,
+            "observation_reports": 32,
+            "arm_manifests": 32,
+            "partials": 0
+          },
+          "resume_or_rerun": false,
+          "reassessment": false
+        },
+        "operational_transport_contract": {
+          "launcher": "setsid -f bash -lc",
+          "outer_stdin": "/dev/null",
+          "outer_stdout_redirect_required": true,
+          "outer_stderr_redirect_required": true,
+          "controller_pid_sentinel": true,
+          "controller_rc_sentinel": true,
+          "independent_short_polling_only": true,
+          "session_observe_for_controller_forbidden": true,
+          "formal_max_workers": 16,
+          "transport_scientific_identity": false
+        },
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_sampled_policy_selection_integrated_v3",
+        "result_root_absent_at_preregistration": true,
+        "future_runner_log_dir": "/tmp/subjectevolution_v0372_integrated_selection_v3_execution",
+        "future_runner_log_dir_absent_at_preregistration": true,
+        "future_controller_paths": {
+          "pid": "/tmp/subjectevolution_v0372_integrated_selection_v3_controller.pid",
+          "rc": "/tmp/subjectevolution_v0372_integrated_selection_v3_controller.rc",
+          "stdout": "/tmp/subjectevolution_v0372_integrated_selection_v3_controller.stdout.log",
+          "stderr": "/tmp/subjectevolution_v0372_integrated_selection_v3_controller.stderr.log"
+        },
+        "future_controller_paths_absent_at_preregistration": true,
+        "historical_152xxx_reuse": false,
+        "historical_318xxx_reuse": false,
+        "same_owner_B2_preserved": true,
+        "cross_owner_mediation_admitted": false,
+        "selection_qualification": false,
+        "baseline_promotion_authorized": false,
+        "shared_runtime_change": false,
+        "new_neural_capability": false,
+        "latent_ownership_mechanism_authorized": false,
+        "correlated_mutation_mechanism_authorized": false,
+        "selection_gate_status": "HOLD_FRESH_INTEGRATED_V3_EXECUTION_PENDING",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "EXECUTE_FRESH_SAMPLED_POLICY_INTEGRATED_B2_B4_V3_COMPACT_POLICY_SIDECAR"
+      }
     }
   ]
 }

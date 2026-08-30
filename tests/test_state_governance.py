@@ -3803,7 +3803,7 @@ def test_v0369_v3_bounded_action_trace_result_is_frozen_history() -> None:
     assert hashlib.sha256(target.read_bytes()).hexdigest()=="a5adf9ad680f52a89bbd812c2c9444362e76f0cb4581514499808d65caeebe91"
 
 
-def test_v0370_integrated_selection_return_review_is_active_and_zero_sim() -> None:
+def test_v0370_integrated_selection_return_review_is_frozen_history_and_zero_sim() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
@@ -3814,13 +3814,6 @@ def test_v0370_integrated_selection_return_review_is_active_and_zero_sim() -> No
     source="docs/迭代/v0.370_fresh_integrated_Selection_return_after_Action_owner_localization_source-first审查.md"
     evid=f"EVID-{rid}"; dec=f"DEC-{rid}"
     next_p0="PREREGISTER_FRESH_SAMPLED_POLICY_INTEGRATED_B2_B4_V3_COMPACT_POLICY_SIDECAR"
-    assert experiments_doc["active_experiment_id"]==rid and manifest["active_experiment_id"]==rid and manifest["active_iteration_source"]==source
-    assert manifest["active_task"]=={
-        "id":rid,
-        "status":"COMPLETE_SOURCE_REVIEW_INTEGRATED_V3_COMPACT_POLICY_SIDECAR_PREREGISTRATION_ALLOWED",
-        "purpose":"Preregister a fresh sampled-policy integrated B2-B4 V3 with v0.360 science exact, same-owner B2 unchanged, compact stateless policy sidecar, and full-FD transport; run no Simulation until target freeze and clean prereg commit.",
-        "next_p0":next_p0,
-    }
     x=experiments[rid]; pr=x["protocol"]
     assert x["type"]=="CONTRACT_AUDIT" and x["status"]=="COMPLETE_SOURCE_REVIEW_INTEGRATED_V3_COMPACT_POLICY_SIDECAR_PREREGISTRATION_ALLOWED"
     assert x["evidence_class"]=="CONTRACT_REVIEW" and x["new_mechanism"] is False
@@ -3856,12 +3849,95 @@ def test_v0370_integrated_selection_return_review_is_active_and_zero_sim() -> No
     assert decisions[dec]["status"]=="SOURCE_REVIEW_COMPLETE_PROTOCOL_EXACT_INTEGRATED_V3_COMPACT_SIDECAR_PREREGISTRATION_NEXT" and decisions[dec]["next_p0"]==next_p0
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_FRESH_INTEGRATED_V3_COMPACT_POLICY_SIDECAR_PREREGISTRATION_REQUIRED"
     by={item["id"]:item for item in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_SAMPLED_POLICY_OWNER_PRESERVED_SAME_OWNER_B2_INTEGRATED_RETURN_ADMITTED"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_FRESH_INTEGRATED_V3_PREREGISTRATION_REQUIRED"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="INTEGRATED_RETURN_DESIGN_IDENTIFIABLE_COMPACT_POLICY_SIDECAR_PREREGISTRATION_NEXT"
     for item in by.values(): assert evid in item["evidence_ids"]
     proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}
     assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY"
     assert proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"]=="HYPOTHESIS_ONLY"
+
+
+
+def test_v0371_fresh_integrated_v3_preregistration_is_active_and_target_exact() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3"
+    source="docs/迭代/v0.371_fresh_integrated_B2_B4_v3_compact_policy_sidecar预注册.md"
+    target_rel="studies/d1z_subject_vm_sampled_policy_selection_integrated_v3/target.json"
+    target_identity="26178b0db84cc57bd701f34a48f60ee4648de5388234d88f20ff8aac74da0015"
+    target_file_sha="eb90ce747286c25bd379caa9b99df9ea1a0da98b90eac413acc2421d2cab97ca"
+    evid=f"EVID-{rid}-PREREGISTRATION"; dec=f"DEC-{rid}-PREREGISTRATION"
+    next_p0="EXECUTE_FRESH_SAMPLED_POLICY_INTEGRATED_B2_B4_V3_COMPACT_POLICY_SIDECAR"
+    assert experiments_doc["active_experiment_id"]==rid
+    assert manifest["active_experiment_id"]==rid and manifest["active_iteration_source"]==source
+    assert manifest["active_task"]=={
+        "id":rid,
+        "status":"PREREGISTERED_FRESH_INTEGRATED_B2_B4_V3_COMPACT_POLICY_SIDECAR_NO_EXECUTION",
+        "purpose":"Execute the frozen fresh 320xxx integrated B2-B4 V3 from a clean prereg commit using v0.360 science, same-owner B2, compact stateless policy sidecar, full-FD transport, and --max-workers 16; no formal Simulation belongs to the preregistration unit.",
+        "next_p0":next_p0,
+    }
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["type"]=="EXPERIMENT" and x["status"]=="PREREGISTERED_FRESH_INTEGRATED_B2_B4_V3_COMPACT_POLICY_SIDECAR_NO_EXECUTION"
+    assert x["evidence_class"]=="PREREGISTRATION" and x["new_mechanism"] is False and x["source_doc"]==source
+    assert x["parent_experiment_id"]=="SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-SELECTION-RETURN-AFTER-ACTION-OWNER-LOCALIZATION-REVIEW"
+    assert pr["target_path"]==target_rel and pr["target_identity"]==target_identity and pr["target_file_sha256"]==target_file_sha and pr["source_identity_count"]==51
+    assert pr["runtime_baseline_version"]=="0.263.0" and pr["fresh_seed_family"]=="320xxx" and pr["fresh_seed_collisions"]==0
+    assert pr["fresh_seed_groups"]["P1_structure_candidate_seeds"]==list(range(320101,320125))
+    assert pr["fresh_seed_groups"]["P2_structure_candidate_seeds"]==list(range(320125,320149))
+    assert pr["fresh_seed_groups"]["world_seeds"]==list(range(320201,320209))
+    assert pr["fresh_seed_groups"]["assignment_seeds"]==list(range(320301,320309))
+    assert pr["fresh_seed_groups"]["replacement_seeds"]==list(range(320401,320409))
+    assert pr["fresh_seed_groups"]["branch_schedule_seeds"]==list(range(320501,320505))
+    assert pr["rejected_fresh_family"]=={"family":"319xxx","tracked_independent_token":319515,"path":"docs/迭代/v0.70/D3L_GPU_MEMORY_FAILURE_ANALYSIS.json"}
+    assert pr["structure_panels"]["P1"]=={"static_positive_supply":64,"selected_count":24,"selected_unique_hashes":24,"selected_panel_sha256":"3362aa6477ef73893902d742ca5912ea71e17bce92d47a49ebbbee40249709e7"}
+    assert pr["structure_panels"]["P2"]=={"static_positive_supply":55,"selected_count":24,"selected_unique_hashes":24,"selected_panel_sha256":"ca9ab96c4ccd4d7ab082db50c3e0116b515d4f516b9598dacdc1e1d38126ff82"}
+    sc=pr["integrated_science_contract"]
+    assert sc["panel_count"]==2 and sc["structures_per_panel"]==24 and sc["pairs_per_panel"]==12 and sc["world_blocks_per_panel"]==4 and sc["ticks"]==256
+    assert sc["all_blocks_ITT"] is True and sc["same_owner_B2_B3_B4"] is True and sc["sampled_action_replaces_B2"] is False
+    assert sc["B2"]=="first canonical-intent divergence belongs to treated owner set" and sc["integrated_selection_support_definition_unchanged"] is True
+    side=pr["compact_policy_sidecar"]
+    assert side["study_local_observation_only"] is True and side["persistent_categorical_trace_writer_enabled"] is False and side["stateless_rng_recomputation"] is True
+    assert side["draw_index"]==0 and side["stable_entity_ids_used"] is True and side["recomputed_action_must_equal_runtime_action"] is True
+    assert side["mismatch_status"]=="INVALID_OBSERVER_RECOMPUTED_ACTION_MISMATCH" and side["sidecar_raw_inconsistency_fail_closed"] is True and side["sidecar_changes_selection_support_definition"] is False
+    assert pr["mechanical_preflight"]=={"preregistration_simulation_runs":0,"synthetic_and_static_tests_passed":36,"parent_v2_regression_tests_passed":32,"P1_static_positive_supply":64,"P2_static_positive_supply":55,"source_identity_count":51,"shared_runtime_change":False}
+    ec=pr["execution_contract"]
+    assert ec["arm_count"]==32 and ec["max_workers_allowed"]==[0,16] and ec["formal_max_workers"]==16 and ec["single_use_result_root"] is True
+    assert ec["runner_scientific_assessment"] is False and ec["independent_raw_only_assessment"] is True and ec["single_use_assessment"] is True and ec["resume_or_rerun"] is False and ec["reassessment"] is False
+    tr=pr["operational_transport_contract"]
+    assert tr["launcher"]=="setsid -f bash -lc" and tr["outer_stdin"]=="/dev/null" and tr["outer_stdout_redirect_required"] is True and tr["outer_stderr_redirect_required"] is True
+    assert tr["independent_short_polling_only"] is True and tr["session_observe_for_controller_forbidden"] is True and tr["formal_max_workers"]==16 and tr["transport_scientific_identity"] is False
+    assert pr["result_root_absent_at_preregistration"] is True and pr["future_runner_log_dir_absent_at_preregistration"] is True and pr["future_controller_paths_absent_at_preregistration"] is True
+    assert pr["historical_152xxx_reuse"] is False and pr["historical_318xxx_reuse"] is False and pr["same_owner_B2_preserved"] is True and pr["cross_owner_mediation_admitted"] is False
+    assert pr["selection_qualification"] is False and pr["baseline_promotion_authorized"] is False and pr["shared_runtime_change"] is False and pr["new_neural_capability"] is False
+    assert pr["latent_ownership_mechanism_authorized"] is False and pr["correlated_mutation_mechanism_authorized"] is False
+    assert pr["selection_gate_status"]=="HOLD_FRESH_INTEGRATED_V3_EXECUTION_PENDING" and pr["next_p0"]==next_p0
+    ev=evidence[evid]
+    assert ev["status"]=="FROZEN_FRESH_INTEGRATED_B2_B4_V3_COMPACT_POLICY_SIDECAR_NO_EXECUTION" and ev["simulation_runs"]==0
+    assert ev["target_identity"]==target_identity and ev["target_file_sha256"]==target_file_sha and ev["source_identity_count"]==51
+    assert ev["P1_static_positive_supply"]==64 and ev["P2_static_positive_supply"]==55 and ev["synthetic_and_static_tests_passed"]==36 and ev["parent_v2_regression_tests_passed"]==32
+    assert ev["same_owner_B2_preserved"] is True and ev["stateless_rng_sidecar_admitted"] is True and ev["persistent_categorical_trace_writer_admitted"] is False and ev["recomputed_action_exact_match_required"] is True
+    assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_FRESH_INTEGRATED_B2_B4_V3_EXECUTION_SEPARATE_UNIT" and decisions[dec]["next_p0"]==next_p0
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
+    assert issue["status"]=="ACTIVE_FRESH_INTEGRATED_V3_TARGET_FROZEN_EXECUTION_PENDING"
+    by={item["id"]:item for item in issue["competing_explanations"]}
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_SAMPLED_POLICY_OWNER_PRESERVED_SAME_OWNER_B2_INTEGRATED_V3_TARGET_FROZEN"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_FRESH_INTEGRATED_V3_EXECUTION_PENDING"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="INTEGRATED_V3_IDENTIFIABILITY_TARGET_FROZEN_COMPACT_SIDECAR_EXECUTION_PENDING"
+    for item in by.values(): assert evid in item["evidence_ids"]
+    proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}
+    assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY"
+    assert proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"]=="HYPOTHESIS_ONLY"
+    target=ROOT/target_rel
+    assert hashlib.sha256(target.read_bytes()).hexdigest()==target_file_sha
+    payload=json.loads(target.read_text(encoding="utf-8"))
+    assert payload["canonical_sha256"]==target_identity and len(payload["source_identity"])==51
+    assert payload["mediation_contract"]["B2"]=="first canonical-intent divergence belongs to treated owner set" and payload["mediation_contract"]["B2_B4_same_owner"] is True
+    assert payload["compact_policy_sidecar_contract"]["persistent_categorical_trace_writer_enabled"] is False and payload["compact_policy_sidecar_contract"]["recomputed_action_must_equal_runtime_action"] is True
+    for item in payload["source_identity"]:
+        path=ROOT/item["path"]
+        assert path.is_file(),item["path"]
+        assert hashlib.sha256(path.read_bytes()).hexdigest()==item["sha256"],item["path"]

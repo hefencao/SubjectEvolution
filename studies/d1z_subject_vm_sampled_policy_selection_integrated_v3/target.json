@@ -1,0 +1,1259 @@
+{
+  "schema": "se-subject-vm-sampled-policy-balanced-integrated-target-v3",
+  "study_id": "SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3",
+  "evidence_class": "PREREGISTRATION",
+  "parent_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-SELECTION-RETURN-AFTER-ACTION-OWNER-LOCALIZATION-REVIEW",
+  "runtime_baseline_version": "0.263.0",
+  "question": "With the existing sampled-policy causal-ancestry eligibility source, does a fresh recurrent exact-heredity-dependent structure pair contain same-direction first-persistent-write B0-to-B4 Learning-to-fitness causal contribution under prospective balanced all-pair mediation?",
+  "frozen_boundaries": {
+    "v0355_repeatable_sampled_policy_B0_colocalization": "SUPPORTED",
+    "historical_152xxx_reused": false,
+    "historical_318xxx_reused": false,
+    "v0369_action_owner_localization": "5/5 treated-owner first among Action crossings",
+    "same_owner_B2_preserved": true,
+    "sampled_action_replaces_B2": false,
+    "static_affordance_positive_fitness_sign_assumed": false,
+    "sampled_policy_existing_owner_only": true,
+    "correlated_mutation_mechanism_admitted": false,
+    "latent_ownership_mechanism_admitted": false,
+    "de_novo_enrichment_admitted": false
+  },
+  "structure_panels": {
+    "P1": {
+      "candidate_seeds": [
+        320101,
+        320102,
+        320103,
+        320104,
+        320105,
+        320106,
+        320107,
+        320108,
+        320109,
+        320110,
+        320111,
+        320112,
+        320113,
+        320114,
+        320115,
+        320116,
+        320117,
+        320118,
+        320119,
+        320120,
+        320121,
+        320122,
+        320123,
+        320124
+      ],
+      "candidate_positive_count": 64,
+      "candidate_positive_count_by_seed": {
+        "320101": 5,
+        "320102": 2,
+        "320103": 1,
+        "320104": 5,
+        "320105": 4,
+        "320106": 3,
+        "320107": 3,
+        "320108": 1,
+        "320109": 1,
+        "320110": 5,
+        "320111": 1,
+        "320112": 4,
+        "320113": 3,
+        "320114": 2,
+        "320115": 2,
+        "320116": 0,
+        "320117": 3,
+        "320118": 4,
+        "320119": 5,
+        "320120": 0,
+        "320121": 4,
+        "320122": 3,
+        "320123": 2,
+        "320124": 1
+      },
+      "selected_descriptors": [
+        {
+          "candidate_seed": 320101,
+          "source_row": 3,
+          "structural_sha256": "c3a5f9cbcc6e0c2163a09a652dd3cfa7bf8c70c0d41e715c9533ad45cce09081",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320101,
+          "source_row": 8,
+          "structural_sha256": "08a42bee213f4e7f7a8ce3f2a560278412a44499fed826efbffe56823ddc13ec",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320101,
+          "source_row": 14,
+          "structural_sha256": "5c8d7f24fabdcd81991eb895f3aa2e3d47eec4a402f0e07faee4674dc7a5f098",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320101,
+          "source_row": 16,
+          "structural_sha256": "8470334d03bdb46dc4bc76d17bdf901dc8409738c86935a28062b88848f7b0ea",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320101,
+          "source_row": 23,
+          "structural_sha256": "c508a54ffe736a4c288f1c2b4aac9f41780d2d48d2773b210996064fcfe50a49",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320102,
+          "source_row": 1,
+          "structural_sha256": "ae54e69a69072b8f47898f21427d5dda53040585035bf2102d2742a85c313943",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320102,
+          "source_row": 19,
+          "structural_sha256": "f2bd5126ecf51202f6e3de0bf70693749d6b010f8e3fd54c3f1216858cdc2ffa",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320103,
+          "source_row": 0,
+          "structural_sha256": "b5419995eb244e19961ce2fb68f6bc7314f6334d72fed37e56b07896e2ca4701",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320104,
+          "source_row": 0,
+          "structural_sha256": "f2b4b041246b9beb54da7e827e543855b4dda06923e1c6920089d0b39308c3a6",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320104,
+          "source_row": 4,
+          "structural_sha256": "d0e57f1789f1cf6dcaf9046be8d1d93e5e20d08184ab958b020a73a48cad3274",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320104,
+          "source_row": 8,
+          "structural_sha256": "df424cfeb270cc0d4afc4446a1cbb647e551530ce191e6a9fabb0de5d6511d98",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320104,
+          "source_row": 20,
+          "structural_sha256": "84c0aa632fccf258c339939f36e6d57217db67b6b24515fc09f860345f3a99db",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320104,
+          "source_row": 23,
+          "structural_sha256": "0735762565318c75c7b1d10cc43e3b393dcf88a2623955f8bbd6e497af3ffc27",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320105,
+          "source_row": 3,
+          "structural_sha256": "269366f99fcf014364058c20149e65043b90c8622895672ee57c5fd51382e8be",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320105,
+          "source_row": 11,
+          "structural_sha256": "841f033104b4a9f32d0cf1b4b5f65df03c258f7d7db1335b8c4824cb154b3f60",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320105,
+          "source_row": 12,
+          "structural_sha256": "93de0d621c0f0d70203c36bdf210e9667e3e6785a6cce796d1bab38148591c6e",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320105,
+          "source_row": 20,
+          "structural_sha256": "5a749895379043aecea5ab20073ffd0eede18a7b5c915cb2daa35252d3478b45",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320106,
+          "source_row": 4,
+          "structural_sha256": "1275c76cbdad787a7815386ff986dc65556be5387876219e5b415a5e9118f9b4",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320106,
+          "source_row": 19,
+          "structural_sha256": "756186fdb445c96033ace8631d1d438a53f52741df85eb9426ee431e961e6c16",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320106,
+          "source_row": 23,
+          "structural_sha256": "96140410bb52645c4cf818f8e155df24df9687d51029a5e7be83de3b86ebda3a",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320107,
+          "source_row": 14,
+          "structural_sha256": "90745066020ab3249cd3dd94df8f2b7fef5c00a9c3ea8dab45c1171f207f81de",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320107,
+          "source_row": 17,
+          "structural_sha256": "ecfa84aebc656a813bb8dc0b1426706f0a47a08648afef20db2e59dcec77f162",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320107,
+          "source_row": 22,
+          "structural_sha256": "bf450ad85d2e8b31a979cf90a1661d9e3c24aeef8a5ec28b9a37a54f0dbf438c",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320108,
+          "source_row": 23,
+          "structural_sha256": "7f7ff25505b049c50fb85037eabe7758ecf05544482bfdca6ac90476b4a0f653",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        }
+      ],
+      "selected_panel_sha256": "3362aa6477ef73893902d742ca5912ea71e17bce92d47a49ebbbee40249709e7",
+      "selected_structure_hashes": [
+        "c3a5f9cbcc6e0c2163a09a652dd3cfa7bf8c70c0d41e715c9533ad45cce09081",
+        "08a42bee213f4e7f7a8ce3f2a560278412a44499fed826efbffe56823ddc13ec",
+        "5c8d7f24fabdcd81991eb895f3aa2e3d47eec4a402f0e07faee4674dc7a5f098",
+        "8470334d03bdb46dc4bc76d17bdf901dc8409738c86935a28062b88848f7b0ea",
+        "c508a54ffe736a4c288f1c2b4aac9f41780d2d48d2773b210996064fcfe50a49",
+        "ae54e69a69072b8f47898f21427d5dda53040585035bf2102d2742a85c313943",
+        "f2bd5126ecf51202f6e3de0bf70693749d6b010f8e3fd54c3f1216858cdc2ffa",
+        "b5419995eb244e19961ce2fb68f6bc7314f6334d72fed37e56b07896e2ca4701",
+        "f2b4b041246b9beb54da7e827e543855b4dda06923e1c6920089d0b39308c3a6",
+        "d0e57f1789f1cf6dcaf9046be8d1d93e5e20d08184ab958b020a73a48cad3274",
+        "df424cfeb270cc0d4afc4446a1cbb647e551530ce191e6a9fabb0de5d6511d98",
+        "84c0aa632fccf258c339939f36e6d57217db67b6b24515fc09f860345f3a99db",
+        "0735762565318c75c7b1d10cc43e3b393dcf88a2623955f8bbd6e497af3ffc27",
+        "269366f99fcf014364058c20149e65043b90c8622895672ee57c5fd51382e8be",
+        "841f033104b4a9f32d0cf1b4b5f65df03c258f7d7db1335b8c4824cb154b3f60",
+        "93de0d621c0f0d70203c36bdf210e9667e3e6785a6cce796d1bab38148591c6e",
+        "5a749895379043aecea5ab20073ffd0eede18a7b5c915cb2daa35252d3478b45",
+        "1275c76cbdad787a7815386ff986dc65556be5387876219e5b415a5e9118f9b4",
+        "756186fdb445c96033ace8631d1d438a53f52741df85eb9426ee431e961e6c16",
+        "96140410bb52645c4cf818f8e155df24df9687d51029a5e7be83de3b86ebda3a",
+        "90745066020ab3249cd3dd94df8f2b7fef5c00a9c3ea8dab45c1171f207f81de",
+        "ecfa84aebc656a813bb8dc0b1426706f0a47a08648afef20db2e59dcec77f162",
+        "bf450ad85d2e8b31a979cf90a1661d9e3c24aeef8a5ec28b9a37a54f0dbf438c",
+        "7f7ff25505b049c50fb85037eabe7758ecf05544482bfdca6ac90476b4a0f653"
+      ],
+      "selected_count": 24,
+      "all_static_positive": true,
+      "arrays_materialized_for_verification_only": [
+        "node_expressed",
+        "node_region",
+        "node_operator_id",
+        "node_activation_period",
+        "node_activation_phase",
+        "node_bias",
+        "node_retention",
+        "node_input_port",
+        "node_input_gate",
+        "node_output_port",
+        "node_output_gate",
+        "node_modulation_gate",
+        "node_trace_port",
+        "node_trace_gate",
+        "node_signal_port",
+        "node_signal_gate",
+        "node_target_port",
+        "node_target_gate",
+        "node_prediction_port",
+        "node_prediction_gate",
+        "node_recall_port",
+        "node_recall_gate",
+        "node_feedback_port",
+        "node_feedback_gate",
+        "node_eligibility_gate",
+        "node_eligibility_temporal_mix",
+        "node_plasticity_flags",
+        "edge_expressed",
+        "edge_region",
+        "edge_source",
+        "edge_target",
+        "edge_forward_gate",
+        "edge_delay",
+        "edge_bandwidth",
+        "edge_phase_mask",
+        "edge_eligibility_gate",
+        "edge_eligibility_temporal_mix",
+        "plasticity_flags"
+      ]
+    },
+    "P2": {
+      "candidate_seeds": [
+        320125,
+        320126,
+        320127,
+        320128,
+        320129,
+        320130,
+        320131,
+        320132,
+        320133,
+        320134,
+        320135,
+        320136,
+        320137,
+        320138,
+        320139,
+        320140,
+        320141,
+        320142,
+        320143,
+        320144,
+        320145,
+        320146,
+        320147,
+        320148
+      ],
+      "candidate_positive_count": 55,
+      "candidate_positive_count_by_seed": {
+        "320125": 3,
+        "320126": 4,
+        "320127": 1,
+        "320128": 3,
+        "320129": 0,
+        "320130": 1,
+        "320131": 2,
+        "320132": 1,
+        "320133": 4,
+        "320134": 2,
+        "320135": 0,
+        "320136": 3,
+        "320137": 3,
+        "320138": 2,
+        "320139": 0,
+        "320140": 1,
+        "320141": 2,
+        "320142": 3,
+        "320143": 4,
+        "320144": 4,
+        "320145": 3,
+        "320146": 3,
+        "320147": 3,
+        "320148": 3
+      },
+      "selected_descriptors": [
+        {
+          "candidate_seed": 320125,
+          "source_row": 0,
+          "structural_sha256": "047fed3f3a6c8f57ecee3c0d0281eae7b5e6fce54d0f2aeab1d607e29a90e09a",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320125,
+          "source_row": 13,
+          "structural_sha256": "58cc6fafb4794c316cb3a1fe108ccaa55101ea0f23034e00ac424d6c86822bba",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320125,
+          "source_row": 15,
+          "structural_sha256": "30dc339acf7a4058436b0f14ff468039686ad419b195bc0211c34b45a79de7a5",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320126,
+          "source_row": 4,
+          "structural_sha256": "d1d70989e11716e1415dbd124c877640bb9cb0a014015cd885cff87f0aad32ed",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320126,
+          "source_row": 7,
+          "structural_sha256": "9582d18714a5beeee04ad74748dd3f2c1f9736d908ca754147ef2c816db457d1",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320126,
+          "source_row": 12,
+          "structural_sha256": "f33a773df08c3e2219083a079e565487163c5fff3940d1d9d66a9419cc16b1a6",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320126,
+          "source_row": 20,
+          "structural_sha256": "ad614f17eabefd933e68d3e966b21d44977a0f286082960a7a4cc4439a62d502",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320127,
+          "source_row": 18,
+          "structural_sha256": "c3900f5a5fba458fb7e4094f032c26ddc2b35e9c9714b8c0bf0d01fcd073a201",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320128,
+          "source_row": 2,
+          "structural_sha256": "a6bdde2ed86e44af06bb200c73eae6708c95d27bf48fb8e531c6e2df96c3a511",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320128,
+          "source_row": 4,
+          "structural_sha256": "a63d52b3ac7b87b98aa9f67b345d1b28e8dfc35c6ae8b53941359c77b35d043b",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320128,
+          "source_row": 12,
+          "structural_sha256": "821feb12e73372f53eebd9ff46b97038c0010d85c2cdf76200f38621021961d8",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320130,
+          "source_row": 2,
+          "structural_sha256": "918310c6d12607aeb992802ca2b03efc4aab92249e3d64f7e123e430ef7daa3a",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320131,
+          "source_row": 5,
+          "structural_sha256": "02cdd1efaab1303a12ae521609334a767a18b74886f7bdd36333ce56684cb884",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320131,
+          "source_row": 6,
+          "structural_sha256": "844c4a9f74a0c9f138d309f0a06a24fc1b09cb1522cf2697a1ed1c06786dd4f6",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320132,
+          "source_row": 12,
+          "structural_sha256": "d4853a5512260ea19295e2c8128207e0b8bdf532aeaafe163f13ae7c24e86d45",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320133,
+          "source_row": 3,
+          "structural_sha256": "cb41f2b8374ce72225f0b54b3b9d0c78e4a2a8b16ca4dd339ebb9f582be9f365",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320133,
+          "source_row": 11,
+          "structural_sha256": "0fede434f30f7daed718698beaf8c6ff520adb74fd29d32cb47dc4e2d827a8db",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320133,
+          "source_row": 18,
+          "structural_sha256": "dd5bfe99625e4d7755f10def325f4725f15d3e9823148538ced10367b56e7b81",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320133,
+          "source_row": 19,
+          "structural_sha256": "c538a318b299c72865c678e747b0ac506a2a07b473e347941834480cc9ac7b8b",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320134,
+          "source_row": 1,
+          "structural_sha256": "847171b5bb617f200bf83ec75dbb12bd3404f31b25b29328c041840836cee861",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320134,
+          "source_row": 21,
+          "structural_sha256": "6a59b76c6adc46b6897860f7f499a5af8072223ec06c63b337000e348ea5e26d",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320136,
+          "source_row": 2,
+          "structural_sha256": "27b9e00ea3c27e44d232cec318bbb7690f740a74c47e46eebf853cedb150dae5",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320136,
+          "source_row": 15,
+          "structural_sha256": "cd123c4ca5cf0d057bad7e038bb628fccd9850dbd76ade99ab382ec726f7522f",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 320136,
+          "source_row": 19,
+          "structural_sha256": "f84ecd9af77f29168bf84949ea60a8b1c66eb57369031dc1cb864a29b42c5ea3",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        }
+      ],
+      "selected_panel_sha256": "ca9ab96c4ccd4d7ab082db50c3e0116b515d4f516b9598dacdc1e1d38126ff82",
+      "selected_structure_hashes": [
+        "047fed3f3a6c8f57ecee3c0d0281eae7b5e6fce54d0f2aeab1d607e29a90e09a",
+        "58cc6fafb4794c316cb3a1fe108ccaa55101ea0f23034e00ac424d6c86822bba",
+        "30dc339acf7a4058436b0f14ff468039686ad419b195bc0211c34b45a79de7a5",
+        "d1d70989e11716e1415dbd124c877640bb9cb0a014015cd885cff87f0aad32ed",
+        "9582d18714a5beeee04ad74748dd3f2c1f9736d908ca754147ef2c816db457d1",
+        "f33a773df08c3e2219083a079e565487163c5fff3940d1d9d66a9419cc16b1a6",
+        "ad614f17eabefd933e68d3e966b21d44977a0f286082960a7a4cc4439a62d502",
+        "c3900f5a5fba458fb7e4094f032c26ddc2b35e9c9714b8c0bf0d01fcd073a201",
+        "a6bdde2ed86e44af06bb200c73eae6708c95d27bf48fb8e531c6e2df96c3a511",
+        "a63d52b3ac7b87b98aa9f67b345d1b28e8dfc35c6ae8b53941359c77b35d043b",
+        "821feb12e73372f53eebd9ff46b97038c0010d85c2cdf76200f38621021961d8",
+        "918310c6d12607aeb992802ca2b03efc4aab92249e3d64f7e123e430ef7daa3a",
+        "02cdd1efaab1303a12ae521609334a767a18b74886f7bdd36333ce56684cb884",
+        "844c4a9f74a0c9f138d309f0a06a24fc1b09cb1522cf2697a1ed1c06786dd4f6",
+        "d4853a5512260ea19295e2c8128207e0b8bdf532aeaafe163f13ae7c24e86d45",
+        "cb41f2b8374ce72225f0b54b3b9d0c78e4a2a8b16ca4dd339ebb9f582be9f365",
+        "0fede434f30f7daed718698beaf8c6ff520adb74fd29d32cb47dc4e2d827a8db",
+        "dd5bfe99625e4d7755f10def325f4725f15d3e9823148538ced10367b56e7b81",
+        "c538a318b299c72865c678e747b0ac506a2a07b473e347941834480cc9ac7b8b",
+        "847171b5bb617f200bf83ec75dbb12bd3404f31b25b29328c041840836cee861",
+        "6a59b76c6adc46b6897860f7f499a5af8072223ec06c63b337000e348ea5e26d",
+        "27b9e00ea3c27e44d232cec318bbb7690f740a74c47e46eebf853cedb150dae5",
+        "cd123c4ca5cf0d057bad7e038bb628fccd9850dbd76ade99ab382ec726f7522f",
+        "f84ecd9af77f29168bf84949ea60a8b1c66eb57369031dc1cb864a29b42c5ea3"
+      ],
+      "selected_count": 24,
+      "all_static_positive": true,
+      "arrays_materialized_for_verification_only": [
+        "node_expressed",
+        "node_region",
+        "node_operator_id",
+        "node_activation_period",
+        "node_activation_phase",
+        "node_bias",
+        "node_retention",
+        "node_input_port",
+        "node_input_gate",
+        "node_output_port",
+        "node_output_gate",
+        "node_modulation_gate",
+        "node_trace_port",
+        "node_trace_gate",
+        "node_signal_port",
+        "node_signal_gate",
+        "node_target_port",
+        "node_target_gate",
+        "node_prediction_port",
+        "node_prediction_gate",
+        "node_recall_port",
+        "node_recall_gate",
+        "node_feedback_port",
+        "node_feedback_gate",
+        "node_eligibility_gate",
+        "node_eligibility_temporal_mix",
+        "node_plasticity_flags",
+        "edge_expressed",
+        "edge_region",
+        "edge_source",
+        "edge_target",
+        "edge_forward_gate",
+        "edge_delay",
+        "edge_bandwidth",
+        "edge_phase_mask",
+        "edge_eligibility_gate",
+        "edge_eligibility_temporal_mix",
+        "plasticity_flags"
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "id": "P1A1",
+      "panel": "P1",
+      "cohort": "A",
+      "world_seed": 320201,
+      "assignment_seed": 320301,
+      "replacement_seed": 320401
+    },
+    {
+      "id": "P1A2",
+      "panel": "P1",
+      "cohort": "A",
+      "world_seed": 320202,
+      "assignment_seed": 320302,
+      "replacement_seed": 320402
+    },
+    {
+      "id": "P1B1",
+      "panel": "P1",
+      "cohort": "B",
+      "world_seed": 320203,
+      "assignment_seed": 320303,
+      "replacement_seed": 320403
+    },
+    {
+      "id": "P1B2",
+      "panel": "P1",
+      "cohort": "B",
+      "world_seed": 320204,
+      "assignment_seed": 320304,
+      "replacement_seed": 320404
+    },
+    {
+      "id": "P2A1",
+      "panel": "P2",
+      "cohort": "A",
+      "world_seed": 320205,
+      "assignment_seed": 320305,
+      "replacement_seed": 320405
+    },
+    {
+      "id": "P2A2",
+      "panel": "P2",
+      "cohort": "A",
+      "world_seed": 320206,
+      "assignment_seed": 320306,
+      "replacement_seed": 320406
+    },
+    {
+      "id": "P2B1",
+      "panel": "P2",
+      "cohort": "B",
+      "world_seed": 320207,
+      "assignment_seed": 320307,
+      "replacement_seed": 320407
+    },
+    {
+      "id": "P2B2",
+      "panel": "P2",
+      "cohort": "B",
+      "world_seed": 320208,
+      "assignment_seed": 320308,
+      "replacement_seed": 320408
+    }
+  ],
+  "balanced_mediation_schedules": {
+    "P1_A": {
+      "seed": 320501,
+      "arms": {
+        "P1A1/A": [
+          1,
+          0,
+          9
+        ],
+        "P1A1/B": [
+          8,
+          10,
+          3
+        ],
+        "P1A2/A": [
+          11,
+          4,
+          2
+        ],
+        "P1A2/B": [
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    "P1_B": {
+      "seed": 320502,
+      "arms": {
+        "P1B1/A": [
+          11,
+          7,
+          5
+        ],
+        "P1B1/B": [
+          9,
+          0,
+          10
+        ],
+        "P1B2/A": [
+          6,
+          2,
+          4
+        ],
+        "P1B2/B": [
+          8,
+          1,
+          3
+        ]
+      }
+    },
+    "P2_A": {
+      "seed": 320503,
+      "arms": {
+        "P2A1/A": [
+          7,
+          11,
+          3
+        ],
+        "P2A1/B": [
+          9,
+          0,
+          10
+        ],
+        "P2A2/A": [
+          1,
+          6,
+          8
+        ],
+        "P2A2/B": [
+          5,
+          4,
+          2
+        ]
+      }
+    },
+    "P2_B": {
+      "seed": 320504,
+      "arms": {
+        "P2B1/A": [
+          5,
+          7,
+          10
+        ],
+        "P2B1/B": [
+          3,
+          0,
+          6
+        ],
+        "P2B2/A": [
+          8,
+          1,
+          4
+        ],
+        "P2B2/B": [
+          2,
+          9,
+          11
+        ]
+      }
+    }
+  },
+  "primary_contract": {
+    "pairs": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        16,
+        17
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        22,
+        23
+      ]
+    ],
+    "assignments": [
+      "A",
+      "B"
+    ],
+    "cells": [
+      "H1",
+      "H0"
+    ],
+    "ticks": 256,
+    "H0_replacement_donor_from_same_static_positive_panel": true,
+    "H0_replacement_excludes_parent_structure_identity": true,
+    "all_predeclared_blocks_in_ITT": true,
+    "pair_primary_recurrence": "A/B cohort C_H1 both nonzero same sign",
+    "pair_identity_heredity_contribution": "A/B cohort DeltaH nonzero and aligned with C_H1"
+  },
+  "credit_source_contract": {
+    "policy_decision_schema": "sampled-categorical-causal-ancestry-score-v1",
+    "feedback_plasticity_eligibility_source_schema": "sampled-policy-decision-v1",
+    "ordinary_feedback_plasticity_modulation_unchanged": true,
+    "E6_binding_consumption_enabled": false,
+    "shared_runtime_change": false,
+    "new_mechanism": false
+  },
+  "mediation_contract": {
+    "all_pair_ordinals_prospectively_covered": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "designated_H1_arms_per_pair_per_cohort": 1,
+    "pairs_per_H1_arm": 3,
+    "both_structure_sides_monitored": true,
+    "side_tasks_total": 96,
+    "pair_schedule_outcome_independent": true,
+    "no_reassignment_after_no_opportunity": true,
+    "generation_requirement": 1,
+    "anchor": "owner-lifetime first persistent learned-array write",
+    "quantized_nonpersistent_is_not_write": true,
+    "predeath_capture": true,
+    "no_survivor_skip": true,
+    "trusted_clone_exact": true,
+    "scoped_neutralization": true,
+    "future_learning_enabled_both_branches": true,
+    "preintent_projection_schema": "se-exact-branch-preintent-physical-world-body-v1",
+    "B2": "first canonical-intent divergence belongs to treated owner set",
+    "B2_B4_same_owner": true,
+    "B4_within_T": true,
+    "structure_oriented_M_must_align_with_C_H1": true
+  },
+  "compact_policy_sidecar_contract": {
+    "study_local_observation_only": true,
+    "persistent_categorical_trace_writer_enabled": false,
+    "stateless_rng_recomputation": true,
+    "policy_random_phase": 50,
+    "policy_random_stream": "POLICY_ACTION",
+    "draw_index": 0,
+    "stable_entity_ids_used": true,
+    "recomputed_action_must_equal_runtime_action": true,
+    "recomputed_action_mismatch_status": "INVALID_OBSERVER_RECOMPUTED_ACTION_MISMATCH",
+    "earliest_policy_difference_recorded": true,
+    "B2_candidate_policy_snapshot_recorded": true,
+    "sidecar_changes_selection_support_definition": false,
+    "sidecar_inconsistency_fails_before_scientific_assessment": true
+  },
+  "integrated_gate": {
+    "primary_ACF_recurrence": true,
+    "identity_heredity_contribution": true,
+    "A_B_designated_arm_mediation_recurrence": true,
+    "panel_support": "at least one pair passes all three layers",
+    "overall_support": "both independent panels supported",
+    "selection_qualification_if_supported": "SAMPLED_POLICY_CONFIGURATION_DEVELOPMENT_GRADE_ONLY_BASELINE_PROMOTION_SEPARATE"
+  },
+  "lifecycle_contract": {
+    "initial_entities": 24,
+    "max_entities": 64,
+    "thought_event_capacity": 64,
+    "thought_event_retention_ticks": 48,
+    "ordinary_learning_enabled_both_cells": true,
+    "exact_structural_inheritance_H1": true,
+    "newborn_acquired_delta_reset": true,
+    "mutation_evolution_enabled": false
+  },
+  "lineage_regressions": {
+    "v3_integrated_science_ast_exact_to_v2": true,
+    "same_owner_assess_branch_ast_exact": true,
+    "block_panel_estimator_ast_exact": true,
+    "runner_32_arm_semantics_ast_exact": true,
+    "shared_runtime_change": false
+  },
+  "execution_contract": {
+    "arm_process_isolation": true,
+    "arm_count": 32,
+    "max_workers_allowed": [
+      0,
+      16
+    ],
+    "formal_max_workers": 16,
+    "worker_count_scientific_identity": false,
+    "single_use_result_root": true,
+    "first_child_failure_terminates_active_children": true,
+    "runner_scientific_assessment": false,
+    "independent_raw_only_assessment": true,
+    "single_use_assessment": true,
+    "mechanical_completeness_before_assessment": {
+      "final_arms": 32,
+      "observation_reports": 32,
+      "arm_manifests": 32,
+      "partials": 0
+    }
+  },
+  "operational_transport_contract": {
+    "launcher": "setsid -f bash -lc",
+    "outer_stdin": "/dev/null",
+    "outer_stdout_redirect_required": true,
+    "outer_stderr_redirect_required": true,
+    "independent_short_polling_only": true,
+    "session_observe_for_controller_forbidden": true,
+    "transport_scientific_identity": false
+  },
+  "artifact_contract": {
+    "result_subdir": "subject_vm_sampled_policy_selection_integrated_v3",
+    "result_root_policy": "project-external",
+    "partial_prefix": "_partial_",
+    "panel_report": "panel_report.json",
+    "artifact_manifest": "artifact_manifest.json",
+    "persistent_categorical_jsonl_per_branch": false
+  },
+  "fresh_seed_audit": {
+    "schema": "se-fresh-seed-audit-v1",
+    "study_id": "SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3",
+    "selected_family": "320xxx",
+    "candidate_seeds": [
+      320101,
+      320102,
+      320103,
+      320104,
+      320105,
+      320106,
+      320107,
+      320108,
+      320109,
+      320110,
+      320111,
+      320112,
+      320113,
+      320114,
+      320115,
+      320116,
+      320117,
+      320118,
+      320119,
+      320120,
+      320121,
+      320122,
+      320123,
+      320124,
+      320125,
+      320126,
+      320127,
+      320128,
+      320129,
+      320130,
+      320131,
+      320132,
+      320133,
+      320134,
+      320135,
+      320136,
+      320137,
+      320138,
+      320139,
+      320140,
+      320141,
+      320142,
+      320143,
+      320144,
+      320145,
+      320146,
+      320147,
+      320148,
+      320201,
+      320202,
+      320203,
+      320204,
+      320205,
+      320206,
+      320207,
+      320208,
+      320301,
+      320302,
+      320303,
+      320304,
+      320305,
+      320306,
+      320307,
+      320308,
+      320401,
+      320402,
+      320403,
+      320404,
+      320405,
+      320406,
+      320407,
+      320408,
+      320501,
+      320502,
+      320503,
+      320504
+    ],
+    "all_candidate_seeds_unused": true,
+    "collisions": [],
+    "git_independent_selected_family_hits": 0,
+    "external_shallow_selected_family_hits": 0,
+    "external_scan_scope": "Git-tracked independent six-digit alphanumeric-delimited tokens plus result paths and JSON/MD/TXT <=2MiB to depth 4; historical scientific outcomes are not used for family selection",
+    "structure_candidate_seeds_per_panel": 24,
+    "world_seed_count": 8,
+    "assignment_seed_count": 8,
+    "replacement_seed_count": 8,
+    "branch_schedule_seed_count": 4,
+    "selection_rule": "first complete independent-token Git+bounded-external collision-free family above formal 318xxx; 319xxx rejected by tracked independent token 319515; no structure/world outcome used",
+    "rejected_families": [
+      {
+        "family": "319xxx",
+        "reason": "tracked independent six-digit token collision",
+        "example_token": 319515,
+        "example_path": "docs/迭代/v0.70/D3L_GPU_MEMORY_FAILURE_ANALYSIS.json"
+      }
+    ],
+    "historical_152xxx_reuse": false,
+    "historical_318xxx_reuse": false,
+    "prior_formal_seed_reuse": false,
+    "historical_science_used_for_seed_selection": false,
+    "world_simulation_runs_during_audit": 0,
+    "status": "PASS",
+    "audit_baseline_commit": "caf1b550f9d60f7fa375055a1e1f5a8ee3f1abce",
+    "independent_token_boundary": "six decimal digits with neither adjacent byte ASCII alphanumeric; hash/long-identifier numeric substrings are excluded",
+    "static_panel_supply": {
+      "P1": {
+        "candidate_positive_count": 64,
+        "selected_count": 24,
+        "selected_unique_hashes": 24,
+        "selected_panel_sha256": "3362aa6477ef73893902d742ca5912ea71e17bce92d47a49ebbbee40249709e7"
+      },
+      "P2": {
+        "candidate_positive_count": 55,
+        "selected_count": 24,
+        "selected_unique_hashes": 24,
+        "selected_panel_sha256": "ca9ab96c4ccd4d7ab082db50c3e0116b515d4f516b9598dacdc1e1d38126ff82"
+      }
+    }
+  },
+  "mechanical_preflight": {
+    "preregistration_simulation_runs": 0,
+    "synthetic_and_static_tests_passed": 36,
+    "parent_v2_regression_tests_passed": 32,
+    "shared_runtime_change": false,
+    "protocol_exact_to_v0360_science": true,
+    "compact_policy_sidecar_only_delta": true,
+    "full_fd_detached_controller_required": true
+  },
+  "source_identity": [
+    {
+      "path": "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
+      "sha256": "a646fbe5037e5d1174c1d8bee26714c6149ffb0d94efa48a741ac59d5471466e"
+    },
+    {
+      "path": "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
+      "sha256": "28e9e1712f30bb7c8ac35d61d0d93428ac0b933c508d9da86ebeb642629c3e90"
+    },
+    {
+      "path": "docs/迭代/v0.308_Selection_estimand随机化context可识别性source-first审查.md",
+      "sha256": "198e51ffb04b2c129cb8fe2f910970d0de7bafc077d995430740c17aa63f7492"
+    },
+    {
+      "path": "docs/迭代/v0.331_exact_first_write_branch_v5_Learning_to_fitness资格结果.md",
+      "sha256": "ac9a04418053f360c5e7519b1c9af089405d64087baa7bfde7159b6b95720ce3"
+    },
+    {
+      "path": "docs/迭代/v0.356_sampled_policy_repeatable_B0_to_B4_source-first审查.md",
+      "sha256": "aec966c928ec4b5029103fc0270a91682618dd7566605f5b0260c080e0258032"
+    },
+    {
+      "path": "docs/迭代/v0.357_fresh_sampled_policy_balanced_all_pair_B2_B4资格预注册.md",
+      "sha256": "2c3b9b59bf37d863c616517b07e5e1d1eda9753935e9a9fbf67f4d0f7e9caad3"
+    },
+    {
+      "path": "docs/迭代/v0.360_fresh_sampled_policy_integrated_B2_B4_v2资格预注册.md",
+      "sha256": "c3ed95f25d7a78b16028bb80a5989e9a25c19db0e18bae5bbce36782e1441a35"
+    },
+    {
+      "path": "docs/迭代/v0.361_sampled_policy_integrated_B2_B4_v2_cross_owner_first_intent_fail_closed.md",
+      "sha256": "5d6f6bd1812b427965fe906915a2235d971c204e85af7c1ce7dcc1713e7cf961"
+    },
+    {
+      "path": "docs/迭代/v0.362_cross_owner_first_intent_policy_phase_source-first审查.md",
+      "sha256": "e82a62141401ef5f1f200f704c0af14a7aa989df29b3afd135d43be7a34496e0"
+    },
+    {
+      "path": "docs/迭代/v0.369_full_fd_bounded_action_trace_v3结果与下一步.md",
+      "sha256": "d2203b68b3d331d7585bf15a2d67f26bb3cd01e966fe91a4926e265c1c7ace6a"
+    },
+    {
+      "path": "docs/results/SUBJECT_NN_SAMPLED_POLICY_BOUNDED_ACTION_TRACE_V3.md",
+      "sha256": "54cdbabec984888e528d1b71fdcc763dd190a48025197dffe08d39a9cd1cc454"
+    },
+    {
+      "path": "docs/迭代/v0.370_fresh_integrated_Selection_return_after_Action_owner_localization_source-first审查.md",
+      "sha256": "0bcf7943b63f3550889531825560a3c6320390138f785410c992e2730a0d5a65"
+    },
+    {
+      "path": "docs/迭代/v0.371_fresh_integrated_B2_B4_v3_compact_policy_sidecar预注册.md",
+      "sha256": "ebb5cc961d7d8b8c7d3d38aa2997f6102d1ceb72c25504d2429732dc6bc8cf06"
+    },
+    {
+      "path": "docs/results/SUBJECT_NN_EXACT_FIRST_WRITE_BRANCH_LEARNING_FITNESS_V5_QUALIFIED.md",
+      "sha256": "16f221b7081f51e872588cb20b122cf592eca92745cee00744f34ba630a37e96"
+    },
+    {
+      "path": "docs/results/SUBJECT_NN_GENERATION1_STRUCTURAL_LEARNING_AFFORDANCE_REACQUISITION_SUPPORTED.md",
+      "sha256": "8d41b8d07a81da2824b3eafb6155ddf262954c066644dd6d20121f3b8ee89bb3"
+    },
+    {
+      "path": "docs/results/SUBJECT_NN_CAPABILITY_QUALIFIED_SELECTION_LEVERAGE_SUPPORTED.md",
+      "sha256": "d4c1ed05d43d772ce0dc8f95f0ffb7ba0350a14aab5055c14101a4515e587280"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generation1_structural_learning_affordance_reacquisition_v1/contract.py",
+      "sha256": "75db848d524fbb1647e9f6b6cfc426386d1f47dcd19f99d431cc946adea42341"
+    },
+    {
+      "path": "studies/d1z_subject_vm_sampled_policy_selection_write_colocalization_v2/contract.py",
+      "sha256": "54f052748f930985af92dec293b048e01c7833002c70a0f95e9104cc3ad0565c"
+    },
+    {
+      "path": "studies/d1z_subject_vm_sampled_policy_selection_write_colocalization_v2/run_probe.py",
+      "sha256": "b66ac9f6d0ad3a848aa8f1896aa3ea850d5afe5ad7f14b41cc23a8401a734697"
+    },
+    {
+      "path": "studies/d1z_subject_vm_sampled_policy_selection_write_colocalization_v2/target.json",
+      "sha256": "322084c11a85c12a30544b3a6ff33272ed9c7425bf1520344c896633d24ee161"
+    },
+    {
+      "path": "studies/d1z_subject_vm_sampled_policy_selection_integrated_v2/contract.py",
+      "sha256": "ce88636c5e06e0c7da42b4d541208ab6e522406cae37f3802ac5e0f11828b92d"
+    },
+    {
+      "path": "studies/d1z_subject_vm_sampled_policy_selection_integrated_v2/run_probe.py",
+      "sha256": "eeafb374b43c2271c47b1942ce6292ca32bf7a06c2d85b03797a530591130d08"
+    },
+    {
+      "path": "studies/d1z_subject_vm_sampled_policy_selection_integrated_v2/run_panel.py",
+      "sha256": "8bfd66277b739787cf7e773514f188baded7db06134dbeb009232b595d658298"
+    },
+    {
+      "path": "studies/d1z_subject_vm_sampled_policy_selection_integrated_v2/independent_assessment.py",
+      "sha256": "1132ab9602a25a688b5da67992878b9803d49dace0e34b3038d47446bd29a9b1"
+    },
+    {
+      "path": "studies/d1z_subject_vm_sampled_policy_selection_integrated_v2/target.json",
+      "sha256": "a100f909fe77c84cec893f3e1ace0e5085fc8174eb93c48b13258722cbc06be8"
+    },
+    {
+      "path": "studies/d1z_subject_vm_sampled_policy_selection_integrated_v2/test_contract.py",
+      "sha256": "cc2ae8789c30e5274c5bba333838a1c5019dfed43c785c157b0bff607a45454b"
+    },
+    {
+      "path": "studies/d1z_subject_vm_sampled_policy_cross_owner_policy_phase_trace_v3/contract.py",
+      "sha256": "169cf517b66d59208d6807993fc63113b7630b355e318edb414deb96f649f643"
+    },
+    {
+      "path": "studies/d1z_subject_vm_sampled_policy_cross_owner_policy_phase_trace_v3/run_probe.py",
+      "sha256": "de2d9931402c9123ba21f1a9238a55d4a6d84dfcc456ebd85e2eaab7e40a8569"
+    },
+    {
+      "path": "studies/d1z_subject_vm_sampled_policy_cross_owner_policy_phase_trace_v3/target.json",
+      "sha256": "a5adf9ad680f52a89bbd812c2c9444362e76f0cb4581514499808d65caeebe91"
+    },
+    {
+      "path": "studies/d1z_subject_vm_sampled_policy_selection_integrated_v3/README.md",
+      "sha256": "a0f61ccd4f53e663be5436ea1fd9c49b2b7b6c2de4c5e88e7a9e9d1b56dd6172"
+    },
+    {
+      "path": "studies/d1z_subject_vm_sampled_policy_selection_integrated_v3/LOCAL_RUN_COMMANDS.md",
+      "sha256": "611ca2ba3ce788b1956722d3fbd148c5b02430f02cc3550199d75c9804549aa9"
+    },
+    {
+      "path": "studies/d1z_subject_vm_sampled_policy_selection_integrated_v3/contract.py",
+      "sha256": "ff308bc4cff835655b663fdae98427f380be3934c2fc9f4be9adf864a8fc6d8a"
+    },
+    {
+      "path": "studies/d1z_subject_vm_sampled_policy_selection_integrated_v3/fresh_seed_audit.json",
+      "sha256": "54a66cbd4eb7ab3a8eea09cadc5966e0ea9ef13229e20636ed1889b64a1340af"
+    },
+    {
+      "path": "studies/d1z_subject_vm_sampled_policy_selection_integrated_v3/run_probe.py",
+      "sha256": "e76ca6223cd4eacafe6dcced328d34e92ed5c97514d99f4411dc4e0b4cb8f02b"
+    },
+    {
+      "path": "studies/d1z_subject_vm_sampled_policy_selection_integrated_v3/run_panel.py",
+      "sha256": "8bfd66277b739787cf7e773514f188baded7db06134dbeb009232b595d658298"
+    },
+    {
+      "path": "studies/d1z_subject_vm_sampled_policy_selection_integrated_v3/independent_assessment.py",
+      "sha256": "05ce101b579ba0d48b9cd9c676c21b1473786fccb48445fe8fab02e33e2bca9d"
+    },
+    {
+      "path": "studies/d1z_subject_vm_sampled_policy_selection_integrated_v3/study.json",
+      "sha256": "0deadde135bf6059a9b08fda3cb4b8fb8469052adee19735afe33bf75966aa14"
+    },
+    {
+      "path": "studies/d1z_subject_vm_sampled_policy_selection_integrated_v3/test_contract.py",
+      "sha256": "705da6e6afec406de493f19b088a236315b37843d7478ad346c2d53a36688e6a"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    },
+    {
+      "path": "configs/mvp_small.json",
+      "sha256": "89bba7e45ab9d33390aa5e38f795282b2fcce60ec06c7d3b157b10b606e236a0"
+    },
+    {
+      "path": "src/se/policy.py",
+      "sha256": "42e73bb3dac8117e56158ef82534cd66e42c279c33137298413eeced0cd157c9"
+    },
+    {
+      "path": "src/se/random_api.py",
+      "sha256": "e62525a7a2201707bd30a6edc6e8aa7c0a37aba269c8520e81a32521eef391ba"
+    },
+    {
+      "path": "src/se/runtime/reproduction.py",
+      "sha256": "34f69982ed0fba347e2b4a8b4d9c9bd34ff0915daa72429cee632ff6b539d16e"
+    },
+    {
+      "path": "src/se/runtime/sim.py",
+      "sha256": "d515bcb677c387b27081544924786d3973bacb5db1c67981004581e1e3ee5973"
+    },
+    {
+      "path": "src/se/runtime/checkpointing.py",
+      "sha256": "0b3ca707646a342e8c3fc716f8278ecd97f12a3e51f5909d175527758dd2e852"
+    },
+    {
+      "path": "src/se/runtime/subject_vm_activation.py",
+      "sha256": "70e6a05f2c5ed46aed10279f1d6244f63b5dfe748c800e8b8f4cddec40fa845d"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "d281c4091bb078ef0765a2aadd8d2f8a30735208dc151023599274c0bffd257b"
+    },
+    {
+      "path": "src/se/subject_vm/activation.py",
+      "sha256": "92f4e72ecac819bfaf7a72888420f2512fee648c4bc34358dc5952d1173d73e1"
+    },
+    {
+      "path": "src/se/subject_vm/feedback_plasticity.py",
+      "sha256": "b440d8318c357135c8d7567417435fca85ddd0a1d51f50d96a2a02c2556ccada"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "40475695bc46ac6dd459a5db88669e01ffb123c65daea66badfd59f1adabbf04"
+    },
+    {
+      "path": "src/se/subject_vm/lifecycle.py",
+      "sha256": "0d87ee4cd4d71619f2e92993fa1b51ddcd0c39713f151dd515fed4bb22ce22b9"
+    }
+  ],
+  "claim_boundary": "Fresh sampled-policy balanced all-pair exact B2-B4 mediation only. The compact policy sidecar is observation-only and cannot create Selection support. Support is configuration-specific development-grade integrated Selection evidence; it does not establish sampled-policy generic superiority, automatic baseline promotion, learned-state inheritance, latent ownership necessity, correlated mutation, de-novo enrichment or catalytic qualification.",
+  "canonical_sha256": "26178b0db84cc57bd701f34a48f60ee4648de5388234d88f20ff8aac74da0015"
+}

@@ -3669,6 +3669,19 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PANEL"
       ],
       "next_p0": "PREREGISTER_FRESH_SAMPLED_POLICY_INTEGRATED_B2_B4_V3_COMPACT_POLICY_SIDECAR"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3",
+      "status": "PREREGISTRATION_COMPLETE_FRESH_INTEGRATED_B2_B4_V3_EXECUTION_SEPARATE_UNIT",
+      "source_doc": "docs/迭代/v0.371_fresh_integrated_B2_B4_v3_compact_policy_sidecar预注册.md",
+      "decision": "Freeze a fresh 320xxx sampled-policy integrated B2-B4 V3 target with v0.360 science exact and same-owner B2/B3/B4 unchanged. The only observability delta is a compact study-local policy/RNG sidecar using stateless categorical recomputation that fails closed before scientific assessment on mismatch; persistent categorical JSONL is forbidden. Use the proven full-FD detached transport with --max-workers 16 operationally. Formal execution is a separate single-use governed unit from the clean preregistration commit; do not reuse 152xxx/318xxx or admit latent ownership/correlated mutation.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-SELECTION-RETURN-AFTER-ACTION-OWNER-LOCALIZATION-REVIEW",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PANEL"
+      ],
+      "next_p0": "EXECUTE_FRESH_SAMPLED_POLICY_INTEGRATED_B2_B4_V3_COMPACT_POLICY_SIDECAR"
     }
   ]
 }
