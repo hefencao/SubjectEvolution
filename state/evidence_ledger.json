@@ -6720,6 +6720,45 @@
       "parent_evidence_ids": [
         "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-EXECUTION-HALTED"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3",
+      "evidence_class": "PREREGISTRATION",
+      "status": "FROZEN_FRESH_BOUNDED_ACTION_TRACE_V3_NO_EXECUTION",
+      "source_doc": "docs/迭代/v0.368_full_fd_bounded_action_trace_v3预注册.md",
+      "simulation_runs": 0,
+      "target_path": "studies/d1z_subject_vm_sampled_policy_cross_owner_policy_phase_trace_v3/target.json",
+      "target_identity": "38239dd1eee2f839d65b1d8a937cf2ae2c6ab1902f8a7a670654f82e6f484640",
+      "target_file_sha256": "a5adf9ad680f52a89bbd812c2c9444362e76f0cb4581514499808d65caeebe91",
+      "source_identity_count": 43,
+      "fresh_seed_family": "318xxx",
+      "world_count": 16,
+      "source_search_ticks_max": 256,
+      "post_intervention_ticks": 16,
+      "static_positive_supply": 59,
+      "selected_panel_sha256": "6cc50e2a3180156540fed9385932b808f82fd7663b0f25ed2d7129b3f691073b",
+      "synthetic_and_static_tests_passed": 27,
+      "v3_key_helper_ast_exact_to_v2_count": 14,
+      "full_fd_detached_controller_required": true,
+      "transport_scientific_identity": false,
+      "same_owner_B2_preserved": true,
+      "cross_owner_mediation_admitted": false,
+      "selection_qualification": false,
+      "baseline_promotion_authorized": false,
+      "shared_runtime_change": false,
+      "latent_ownership_implementation_authorized": false,
+      "correlated_mutation_implementation_authorized": false,
+      "artifacts": [
+        "docs/迭代/v0.368_full_fd_bounded_action_trace_v3预注册.md",
+        "studies/d1z_subject_vm_sampled_policy_cross_owner_policy_phase_trace_v3/target.json",
+        "studies/d1z_subject_vm_sampled_policy_cross_owner_policy_phase_trace_v3/fresh_seed_audit.json",
+        "studies/d1z_subject_vm_sampled_policy_cross_owner_policy_phase_trace_v3/LOCAL_RUN_COMMANDS.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BOUNDED-ACTION-TRACE-CONTROLLER-TRANSPORT-REVIEW",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-PREREGISTRATION"
+      ]
     }
   ]
 }

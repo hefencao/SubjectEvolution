@@ -3630,6 +3630,19 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-EXECUTION-HALTED"
       ],
       "next_p0": "PREREGISTER_FRESH_BOUNDED_MULTI_TICK_SAMPLED_ACTION_DIVERGENCE_TRACE_V3"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3",
+      "status": "PREREGISTRATION_COMPLETE_FRESH_BOUNDED_ACTION_TRACE_V3_EXECUTION_SEPARATE_UNIT",
+      "source_doc": "docs/迭代/v0.368_full_fd_bounded_action_trace_v3预注册.md",
+      "decision": "Freeze a fully fresh 318xxx V3 sampled-policy bounded Action trace with the V2 scientific contract unchanged: generation>=1 first persistent write, one treated owner, exact learned-state neutralization, future Learning enabled, fixed 16 ticks, first sampled Action/canonical-intent stop, pre-intent physical fail-closed and same-owner B2 preserved. Keep full-FD detach strictly operational; do not reuse 317xxx or admit Selection/latent ownership/correlated mutation. Formal execution is a separate single-use unit from the clean preregistration commit.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BOUNDED-ACTION-TRACE-CONTROLLER-TRANSPORT-REVIEW",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-PREREGISTRATION"
+      ],
+      "next_p0": "EXECUTE_FRESH_BOUNDED_MULTI_TICK_SAMPLED_ACTION_DIVERGENCE_TRACE_V3"
     }
   ]
 }

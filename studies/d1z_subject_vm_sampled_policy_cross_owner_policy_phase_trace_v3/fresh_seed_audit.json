@@ -1,0 +1,21 @@
+{
+  "schema": "se-fresh-seed-audit-v1",
+  "study_id": "SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3",
+  "selected_numeric_family": "318xxx",
+  "selected_blocks": {
+    "structure_candidate_seeds": [318101,318102,318103,318104,318105,318106,318107,318108,318109,318110,318111,318112,318113,318114,318115,318116,318117,318118,318119,318120,318121,318122,318123,318124],
+    "world_seeds": [318201,318202,318203,318204,318205,318206,318207,318208,318209,318210,318211,318212,318213,318214,318215,318216],
+    "assignment_seeds": [318301,318302,318303,318304,318305,318306,318307,318308,318309,318310,318311,318312,318313,318314,318315,318316]
+  },
+  "tracked_exact_selected_family_hits": 0,
+  "external_shallow_selected_family_hits": 0,
+  "external_scan_scope": "Git-tracked independent six-digit tokens plus result paths and JSON/MD/TXT <=2MiB to bounded depth; historical scientific outcomes are not used for family selection",
+  "rejected_families": [
+    {"family":"317xxx","reason":"prior formal bounded Action-trace target entered execution and is permanently retired"}
+  ],
+  "selection_rule": "choose the numerically first six-digit family above retired 317xxx absent from both Git-tracked independent six-digit tokens and bounded external shallow audit; never reinterpret a collision by field semantics",
+  "historical_science_used_for_seed_selection": false,
+  "prior_formal_seed_reuse": false,
+  "v0366_317xxx_reused": false,
+  "status": "PASS"
+}

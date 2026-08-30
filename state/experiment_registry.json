@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-BOUNDED-ACTION-TRACE-CONTROLLER-TRANSPORT-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -15669,6 +15669,262 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-BOUNDED-ACTION-TRACE-CONTROLLER-TRANSPORT-REVIEW"
       ],
       "result_summary": "Zero-Simulation source review found v0.366 omitted outer detached-shell FD redirection required by the admitted v0.359 transport. Full-FD setsid smoke returned immediately, stayed alive across an independent tool call and completed with rc=0. Re-admit full-FD detached transport operationally; 317xxx remains retired and fresh protocol-exact V3 target is required."
+    },
+    {
+      "id": "SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3",
+      "type": "EXPERIMENT",
+      "status": "PREREGISTERED_FRESH_BOUNDED_ACTION_TRACE_V3_NO_EXECUTION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Execute a fresh fixed 16-tick sampled-policy Action/intent divergence trace to locate treated versus cross-owner first action manifestation after the treated-owner logit effect, using the full-FD detached operational transport without changing science.",
+      "parent_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-BOUNDED-ACTION-TRACE-CONTROLLER-TRANSPORT-REVIEW",
+      "source_doc": "docs/迭代/v0.368_full_fd_bounded_action_trace_v3预注册.md",
+      "stop_conditions": [
+        "Preregistration Simulation=0; formal execution is a separate governed unit from a clean prereg commit.",
+        "Do not modify target or any of its 43 source identities after freeze.",
+        "Do not extend the frozen 16-tick horizon after formal execution begins.",
+        "No resume, rerun, seed substitution, target edit, or reassessment."
+      ],
+      "support_conditions": [
+        "v0.367 zero-Simulation review mechanically admitted only the complete full-FD detached controller transport.",
+        "318xxx is the first complete clean family after retired 317xxx under the tracked plus bounded-external fresh-family audit.",
+        "59 static-positive rows provide the frozen fixed-first24 panel with 24/24 unique structure hashes.",
+        "27/27 V3 pure/static/transport tests pass; 14 identity-independent science helpers are AST exact to V2."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "protocol": {
+        "mode": "fresh-bounded-multi-tick-sampled-action-divergence-trace-v3-preregistration",
+        "runtime_baseline_version": "0.263.0",
+        "target_path": "studies/d1z_subject_vm_sampled_policy_cross_owner_policy_phase_trace_v3/target.json",
+        "target_identity": "38239dd1eee2f839d65b1d8a937cf2ae2c6ab1902f8a7a670654f82e6f484640",
+        "target_file_sha256": "a5adf9ad680f52a89bbd812c2c9444362e76f0cb4581514499808d65caeebe91",
+        "source_identity_count": 43,
+        "fresh_seed_family": "318xxx",
+        "fresh_seed_collisions": 0,
+        "fresh_seed_groups": {
+          "structure_candidate_seeds": [
+            318101,
+            318102,
+            318103,
+            318104,
+            318105,
+            318106,
+            318107,
+            318108,
+            318109,
+            318110,
+            318111,
+            318112,
+            318113,
+            318114,
+            318115,
+            318116,
+            318117,
+            318118,
+            318119,
+            318120,
+            318121,
+            318122,
+            318123,
+            318124
+          ],
+          "world_seeds": [
+            318201,
+            318202,
+            318203,
+            318204,
+            318205,
+            318206,
+            318207,
+            318208,
+            318209,
+            318210,
+            318211,
+            318212,
+            318213,
+            318214,
+            318215,
+            318216
+          ],
+          "assignment_seeds": [
+            318301,
+            318302,
+            318303,
+            318304,
+            318305,
+            318306,
+            318307,
+            318308,
+            318309,
+            318310,
+            318311,
+            318312,
+            318313,
+            318314,
+            318315,
+            318316
+          ]
+        },
+        "structure_panel": {
+          "static_positive_supply": 59,
+          "selected_count": 24,
+          "selected_unique_hashes": 24,
+          "selected_panel_sha256": "6cc50e2a3180156540fed9385932b808f82fd7663b0f25ed2d7129b3f691073b"
+        },
+        "source_search_contract": {
+          "ticks_max": 256,
+          "initial_entities": 24,
+          "max_entities": 64,
+          "thought_event_capacity": 64,
+          "thought_event_retention_ticks": 48,
+          "inherit_structure_on_birth": true,
+          "mutation_evolution_enabled": false,
+          "sampled_policy_decision_eligibility_schema": "sampled-categorical-causal-ancestry-score-v1",
+          "feedback_plasticity_eligibility_source_schema": "sampled-policy-decision-v1",
+          "first_write_observer": "layered pre-death ordinary execute_activation returned-batch/accounting provenance plus pre/post float32 persistent learned-state mutation",
+          "generation_requirement": 1,
+          "anchor_tie_break": "earliest world tick, then lexicographic numeric (entity_id, subject_id) among generation>=1 branchable owner-lifetime first persistent writers",
+          "owner_lifetime_first_persistent_write_only": true,
+          "quantized_nonpersistent_is_not_write": true,
+          "predeath_capture": true,
+          "no_survivor_skip": true
+        },
+        "branch_contract": {
+          "treated_owner_count": 1,
+          "trusted_clone_exact": true,
+          "scoped_neutralization": true,
+          "future_learning_enabled_both_branches": true,
+          "preintent_projection_schema": "se-exact-branch-preintent-physical-world-body-v1",
+          "post_intervention_ticks": 16,
+          "fixed_horizon_not_outcome_tuned": true,
+          "stop_on_first_sampled_action_or_canonical_intent_divergence": true,
+          "no_horizon_extension_after_no_action": true,
+          "categorical_sampling_trace_exact_runtime_kernel": true,
+          "categorical_sampling_trace_observation_only": true,
+          "policy_trace_layer_order": [
+            "policy_features",
+            "genetic_logits",
+            "subject_vm_logits",
+            "combined_logits",
+            "action_mask",
+            "masked_logits",
+            "probabilities",
+            "cumulative_probabilities",
+            "random_context",
+            "random_key_uint64",
+            "uniform_draw",
+            "draw_index",
+            "sampled_action",
+            "canonical_intent"
+          ],
+          "microstep_candidate_identity_summary_observation_only": true,
+          "same_owner_B2_preserved_for_future_selection": true
+        },
+        "diagnostic_contract": {
+          "primary_endpoint": "first sampled Action or canonical intent divergence within 16 post-intervention ticks",
+          "first_policy_layer_retained_as_upstream_context": true,
+          "treated_vs_cross_owner_action_first_reported": true,
+          "bounded_no_action_status": "COMPLETE_NO_ACTION_DIVERGENCE_WITHIN_HORIZON",
+          "bounded_no_action_is_not_selection_negative": true,
+          "no_selection_gate": true,
+          "no_fitness_or_reproduction_endpoint": true,
+          "no_cross_owner_divergence_auto_mediation": true,
+          "fail_closed_invalid_statuses": [
+            "OWNER_COHORT_DIVERGENCE",
+            "PROBABILITY_DIVERGENCE_WITHOUT_LOGIT_OR_MASK_DIVERGENCE",
+            "SAMPLING_IDENTITY_DIVERGENCE_WITHOUT_SAMPLING_INPUT_DIVERGENCE",
+            "SAMPLED_ACTION_DIVERGENCE_WITHOUT_UPSTREAM_TRACE",
+            "CANONICAL_INTENT_DIVERGENCE_WITHOUT_UPSTREAM_POLICY_TRACE",
+            "PREINTENT_WORLD_DIVERGENCE_BEFORE_ACTION_DIVERGENCE",
+            "TRACE_TICK_OFFSET_DRIFT",
+            "TRACE_WINDOW_ENDED_BEFORE_HORIZON_WITHOUT_ACTION_DIVERGENCE"
+          ],
+          "no_opportunity_is_censor_not_negative": true
+        },
+        "lineage_regressions": {
+          "v3_key_helper_ast_exact_to_v2_count": 14,
+          "v2_science_protocol_exact": true,
+          "shared_runtime_change": false
+        },
+        "mechanical_preflight": {
+          "preregistration_simulation_runs": 0,
+          "synthetic_and_static_tests_passed": 27,
+          "static_candidate_positive_total": 59,
+          "selected_static_unique_count": 24,
+          "shared_runtime_change": false,
+          "source_identity_count": 43
+        },
+        "execution_contract": {
+          "world_process_isolation": true,
+          "world_count": 16,
+          "max_workers_allowed": [
+            0,
+            16
+          ],
+          "worker_count_scientific_identity": false,
+          "single_use_result_root": true,
+          "runner_scientific_assessment": false,
+          "independent_raw_only_assessment": true,
+          "single_use_assessment": true,
+          "mechanical_completeness_before_assessment": {
+            "final_worlds": 16,
+            "observation_reports": 16,
+            "world_manifests": 16,
+            "partials": 0
+          },
+          "formal_max_workers": 16,
+          "resume_or_rerun": false,
+          "horizon_extension": false
+        },
+        "operational_transport_contract": {
+          "launcher": "setsid -f bash -lc",
+          "outer_stdin": "/dev/null",
+          "outer_stdout_redirect_required": true,
+          "outer_stderr_redirect_required": true,
+          "controller_pid_sentinel": true,
+          "controller_rc_sentinel": true,
+          "independent_short_polling_only": true,
+          "session_observe_for_controller_forbidden": true,
+          "transport_scientific_identity": false
+        },
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_sampled_policy_cross_owner_policy_phase_trace_v3",
+        "result_root_absent_at_preregistration": true,
+        "future_runner_log_dir": "/tmp/subjectevolution_v0369_bounded_action_trace_v3_execution",
+        "future_runner_log_dir_absent_at_preregistration": true,
+        "future_controller_paths": {
+          "pid": "/tmp/subjectevolution_v0369_bounded_action_trace_v3_controller.pid",
+          "rc": "/tmp/subjectevolution_v0369_bounded_action_trace_v3_controller.rc",
+          "stdout": "/tmp/subjectevolution_v0369_bounded_action_trace_v3_controller.stdout.log",
+          "stderr": "/tmp/subjectevolution_v0369_bounded_action_trace_v3_controller.stderr.log"
+        },
+        "future_controller_paths_absent_at_preregistration": true,
+        "historical_317xxx_reuse": false,
+        "historical_317xxx_partial_science_read": false,
+        "historical_317xxx_reassessment": false,
+        "same_owner_B2_preserved": true,
+        "cross_owner_mediation_admitted": false,
+        "selection_qualification": false,
+        "baseline_promotion_authorized": false,
+        "shared_runtime_change": false,
+        "new_neural_capability": false,
+        "transport_scientific_identity": false,
+        "full_fd_detached_controller_required": true,
+        "latent_ownership_mechanism_authorized": false,
+        "correlated_mutation_mechanism_authorized": false,
+        "selection_gate_status": "HOLD_FRESH_BOUNDED_ACTION_TRACE_V3_EXECUTION_PENDING",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "EXECUTE_FRESH_BOUNDED_MULTI_TICK_SAMPLED_ACTION_DIVERGENCE_TRACE_V3"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PREREGISTRATION"
+      ],
+      "result_summary": "Fresh 318xxx V3 target is frozen with the V2 science contract unchanged and full-FD detach isolated as operational transport; no Simulation or assessment has run. Selection and new owner mechanisms remain HOLD."
     }
   ]
 }
