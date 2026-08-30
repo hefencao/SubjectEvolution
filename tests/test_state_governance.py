@@ -3185,8 +3185,14 @@ def test_subject_genome_and_graph_ownership_alignment_is_authoritative_but_not_i
         assert relative in manifest["authority_order"]
         assert (ROOT / relative).is_file()
 
-    # The long-term architecture remains authority but does not replace the active sampled-policy scientific line.
-    assert manifest["active_experiment_id"].startswith("SUBJECT-NN-SAMPLED-POLICY")
+    # The long-term architecture remains authority but does not replace the sampled-policy scientific line.
+    # A zero-Simulation engineering blocker audit may temporarily become active only as a child of that line.
+    active_id=manifest["active_experiment_id"]
+    if not active_id.startswith("SUBJECT-NN-SAMPLED-POLICY"):
+        assert active_id=="SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-AUDIT"
+        experiments={item["id"]:item for item in _json("state/experiment_registry.json")["experiments"]}
+        audit=experiments[active_id]
+        assert audit["parent_experiment_id"].startswith("SUBJECT-NN-SAMPLED-POLICY") and audit["new_mechanism"] is False
     assert manifest["active_iteration_source"].startswith("docs/迭代/v0.3")
     assert manifest["active_iteration_source"] not in {genome, graph}
     assert "LATENT" not in manifest["active_experiment_id"]
@@ -3930,12 +3936,13 @@ def test_v0371_fresh_integrated_v3_preregistration_is_frozen_history_and_target_
 
 
 
-def test_v0372_integrated_v3_repeated_cross_owner_fail_closed_is_active() -> None:
+def test_v0372_integrated_v3_repeated_cross_owner_fail_closed_is_frozen_history_after_v0373_audit() -> None:
     manifest=_json("state/governance_manifest.json"); experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}; evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}; decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}; hypotheses=_json("state/hypothesis_ledger.json")
     rid="SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3"; source="docs/迭代/v0.372_fresh_integrated_B2_B4_v3_repeated_cross_owner_fail_closed.md"; result_doc="docs/results/SUBJECT_NN_SAMPLED_POLICY_INTEGRATED_B2_B4_V3_FAIL_CLOSED.md"; evid=f"EVID-{rid}-PANEL"; dec=f"DEC-{rid}-PANEL"; next_p0="REVIEW_REPEATED_CROSS_OWNER_CAUSAL_RESPONSIBILITY_AFTER_INTEGRATED_V3_FAIL_CLOSED"
-    assert experiments_doc["active_experiment_id"]==rid and manifest["active_experiment_id"]==rid and manifest["active_iteration_source"]==source
-    assert manifest["active_task"]=={"id":rid,"status":"INVALID_FAIL_CLOSED_REPEATED_FIRST_INTENT_DIVERGENCE_OWNER_MISMATCH_CAUSAL_RESPONSIBILITY_REVIEW_REQUIRED","purpose":"Perform a zero-Simulation repeated-failure source review of how a treated-owner SubjectVM effect can propagate to another owner before canonical behavior divergence, and decide whether same-owner B2 is an overly narrow proxy or a true causal-responsibility estimand without posthoc relaxing it.","next_p0":next_p0}
+    assert experiments_doc["active_experiment_id"]=="SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-AUDIT"
+    assert manifest["active_experiment_id"]=="SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-AUDIT"
+    assert manifest["active_iteration_source"]=="docs/迭代/v0.373_repeated_cross_owner_candidate_residual_clone_parity_source-first审查.md"
     x=experiments[rid]; pr=x["protocol"]; er=pr["execution_result"]
     assert x["status"]=="INVALID_FAIL_CLOSED_REPEATED_FIRST_INTENT_DIVERGENCE_OWNER_MISMATCH_CAUSAL_RESPONSIBILITY_REVIEW_REQUIRED" and x["evidence_class"]=="DEVELOPMENT_PROBE" and x["source_doc"]==source
     assert er["source_commit"]=="b673975f2edb590ca360a2442ee80de3ea0550de" and er["controller_rc"]==0 and er["assessor_rc"]==0 and er["requested_max_workers"]==er["resolved_max_workers"]==16 and er["outer_full_fd_detach"] is True
@@ -3952,6 +3959,79 @@ def test_v0372_integrated_v3_repeated_cross_owner_fail_closed_is_active() -> Non
     assert er["selection_qualification"] is False and er["baseline_promotion_authorized"] is False and er["same_owner_B2_changed"] is False and er["cross_owner_mediation_admitted"] is False and er["resume_or_rerun_authorized"] is False and er["reassessment_authorized"] is False and er["target_identity_family_retired"] is True and er["next_p0"]==next_p0
     ev=evidence[evid]; assert ev["status"]=="INVALID_FAIL_CLOSED_REPEATED_FIRST_INTENT_DIVERGENCE_OWNER_MISMATCH_NO_SELECTION_VERDICT" and ev["simulation_runs"]==32 and ev["invalid_branch_count"]==4 and ev["compact_policy_sidecar_integrity"]=="PASS" and source in ev["artifacts"] and result_doc in ev["artifacts"]
     assert decisions[dec]["status"]=="INVALID_PANEL_REPEATED_CROSS_OWNER_FIRST_INTENT_CAUSAL_RESPONSIBILITY_SOURCE_REVIEW_NEXT" and decisions[dec]["next_p0"]==next_p0 and dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
-    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION"); assert issue["status"]=="ACTIVE_REPEATED_CROSS_OWNER_FIRST_INTENT_CAUSAL_RESPONSIBILITY_SOURCE_REVIEW_REQUIRED"; by={item["id"]:item for item in issue["competing_explanations"]}; assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="TREATED_OWNER_LOGIT_ORIGIN_SUPPORTED_CROSS_OWNER_BEHAVIOR_PROPAGATION_REPEATED_REVIEW" and by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_PANEL_INVALID_REPEATED_OWNER_MISMATCH_NO_VERDICT" and by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="REPEATED_CROSS_OWNER_FIRST_INTENT_IDENTIFIABILITY_FAILURE_SOURCE_REVIEW_REQUIRED"; [(_ for _ in ()).throw(AssertionError()) for item in by.values() if evid not in item["evidence_ids"]]
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION"); assert issue["status"]=="ACTIVE_TRUSTED_CLONE_CANDIDATE_RESIDUAL_EXACT_CONTINUATION_REPAIR_REQUIRED"; by={item["id"]:item for item in issue["competing_explanations"]}; [(_ for _ in ()).throw(AssertionError()) for item in by.values() if evid not in item["evidence_ids"]]
     proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}; assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY" and proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"]=="HYPOTHESIS_ONLY"
     target=ROOT/"studies/d1z_subject_vm_sampled_policy_selection_integrated_v3/target.json"; assert hashlib.sha256(target.read_bytes()).hexdigest()=="eb90ce747286c25bd379caa9b99df9ea1a0da98b90eac413acc2421d2cab97ca"
+
+
+
+def test_v0373_candidate_residual_clone_checkpoint_parity_audit_is_active_and_zero_sim() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-AUDIT"
+    source="docs/迭代/v0.373_repeated_cross_owner_candidate_residual_clone_parity_source-first审查.md"
+    evid=f"EVID-{rid}"; dec=f"DEC-{rid}"; next_p0="REPAIR_SUBJECT_VM_CANDIDATE_RESIDUAL_CLONE_CHECKPOINT_PARITY"
+    assert experiments_doc["active_experiment_id"]==rid and manifest["active_experiment_id"]==rid and manifest["active_iteration_source"]==source
+    assert manifest["active_task"]=={
+        "id":rid,
+        "status":"COMPLETE_SOURCE_AUDIT_CANDIDATE_RESIDUAL_CLONE_CHECKPOINT_PARITY_GAP_REPAIR_REQUIRED",
+        "purpose":"Repair a confirmed shared-runtime exact-continuation defect before any further Selection science: candidate residual one-shot state is consumed by future SubjectVM activation but is not preserved by snapshot/restore/clone.",
+        "next_p0":next_p0,
+    }
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["type"]=="CONTRACT_AUDIT" and x["status"]=="COMPLETE_SOURCE_AUDIT_CANDIDATE_RESIDUAL_CLONE_CHECKPOINT_PARITY_GAP_REPAIR_REQUIRED"
+    assert x["evidence_class"]=="CONTRACT_REVIEW" and x["new_mechanism"] is False and x["source_doc"]==source
+    assert x["parent_experiment_id"]=="SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3"
+    assert pr["simulation_runs_authorized"]==0 and pr["simulation_step_calls"]==0 and pr["historical_320xxx_rerun_or_reassessment_authorized"] is False
+    assert pr["shared_runtime_change"] is False and pr["new_runtime_mechanism_authorized"] is False
+    assert pr["same_owner_B2_preserved"] is True and pr["cross_owner_mediation_admitted"] is False
+    assert pr["latent_ownership_mechanism_authorized"] is False and pr["correlated_mutation_mechanism_authorized"] is False
+    core=pr["core_two_row_noninterference"]
+    assert core=={"cases":12,"ticks_per_case":8,"passed":12,"perturbed_row_manifested":12,"other_row_byte_exact_cases":12,"production_config":True}
+    adapter=pr["adapter_ordered_cognition_noninterference"]
+    assert adapter["cases"]==adapter["passed"]==12 and adapter["ticks_per_case"]==8 and adapter["other_row_byte_exact_cases"]==12
+    assert adapter["ordered_microsteps_per_tick"]==2 and adapter["candidate_feedback_exposures_per_tick"]==3 and adapter["production_subject_vm_action_potentials"] is True
+    gap=pr["clone_parity_gap"]
+    assert gap["causal_pending_field"]=="_staged_candidate_residuals" and gap["diagnostic_or_binding_companion_field"]=="last_staged_candidate_residuals"
+    assert gap["next_activation_reads_pending_field"] is True and gap["one_shot_consumed_before_activation_execution"] is True
+    assert gap["snapshot_state_preserves_pending"] is False and gap["restore_preserves_pending"] is False and gap["clone_preserves_pending"] is False
+    assert gap["snapshot_false_equal_sweep_cases"]==gap["snapshot_false_equal_cases"]==12 and gap["source_pending_nonempty_cases"]==9 and gap["full_checkpoint_hash_can_false_pass"] is True
+    reach=pr["structure12_reachability"]
+    assert reach["candidate_feedback_segment"]==[29,32] and reach["feedback_node"]==1 and reach["feedback_port"]==29
+    assert abs(reach["feedback_gate"]-0.7137380242347717)<1e-12
+    assert reach["source_feedback_segment"]==[1.0,1.0,1.0,0.0] and reach["clone_feedback_segment"]==[0.0,0.0,0.0,0.0]
+    assert abs(reach["source_node1_after_tick2"]-0.7253737449645996)<1e-12 and abs(reach["clone_node1_after_tick2"]-0.011635750532150269)<1e-12
+    assert reach["output_path"]==[1,3,15] and reach["first_action_potential_divergence_tick"]==3 and abs(reach["max_abs_action_potential_difference"]-0.2780373990535736)<1e-12
+    formal=pr["formal_overlap"]
+    assert formal["invalid_branch_count"]==4 and formal["first_divergent_structure_indices"]==[12,12,12,12] and formal["all_first_divergent_are_structure12"] is True
+    assert formal["treated_structure_indices"]==[9,8,9,19] and formal["treated_structures_read_candidate_residual_segment"] is False
+    assert formal["formal_anchor_candidate_residual_payload_persisted"] is False and formal["branch_specific_residual_causation_claimed"] is False
+    cv=pr["candidate_verdicts"]
+    assert cv["C2_SHARED_RUNTIME_CLONE_CHECKPOINT_PARITY_REPAIR"]=="ADMITTED_NEXT_ENGINEERING_UNIT"
+    assert cv["C0_IGNORE_PENDING_CANDIDATE_RESIDUAL"].startswith("REJECTED") and cv["C1_STUDY_LOCAL_HASH_PATCH"].startswith("REJECTED") and cv["C3_FRESH_INTEGRATED_TARGET_BEFORE_REPAIR"]=="REJECTED" and cv["C4_RELAX_B2_OR_IMPLEMENT_LATENT_OWNER"].startswith("REJECTED")
+    repair=pr["repair_contract"]
+    assert repair["preserve_pending_candidate_residual_in_current_runtime_schema"] is True and repair["restore_pending_candidate_residual"] is True and repair["clone_pending_candidate_residual"] is True
+    assert repair["preserve_last_staged_candidate_residual"] is True and repair["legacy_missing_payload_restores_none"] is True and repair["copy_shared_mutable_arrays_forbidden"] is True
+    assert repair["immediate_clone_exact_continuation_regression_required"] is True and repair["checkpoint_restore_before_consumption_regression_required"] is True and repair["one_shot_consumption_parity_regression_required"] is True
+    assert repair["shared_runtime_full_validation_required"] is True and repair["engineering_version_epoch_required"] is True and repair["study_or_B2_change_authorized"] is False
+    assert pr["selection_gate_status"]=="HOLD_PANEL_INVALID_TRUSTED_CLONE_EXACT_CONTINUATION_DEFECT" and pr["next_p0"]==next_p0
+    ev=evidence[evid]
+    assert ev["status"]=="CANDIDATE_RESIDUAL_CLONE_CHECKPOINT_EXACT_CONTINUATION_GAP_CONFIRMED_ZERO_SIM" and ev["simulation_runs"]==0 and ev["simulation_step_calls"]==0
+    assert ev["snapshot_false_equal_cases"]==12 and ev["source_pending_nonempty_cases"]==9 and ev["formal_first_divergent_structure12_count"]==4
+    assert ev["formal_anchor_residual_payload_persisted"] is False and ev["branch_specific_causation_claimed"] is False and ev["same_owner_B2_preserved"] is True
+    assert decisions[dec]["status"]=="SOURCE_AUDIT_COMPLETE_CANDIDATE_RESIDUAL_CLONE_CHECKPOINT_PARITY_REPAIR_NEXT" and decisions[dec]["next_p0"]==next_p0
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
+    assert issue["status"]=="ACTIVE_TRUSTED_CLONE_CANDIDATE_RESIDUAL_EXACT_CONTINUATION_REPAIR_REQUIRED"
+    by={item["id"]:item for item in issue["competing_explanations"]}
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="SAME_OWNER_B2_UNCHANGED_CROSS_OWNER_MISMATCH_CONTAMINATED_BY_CLONE_PARITY_GAP"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_PANEL_INVALID_TRUSTED_CLONE_EXACT_CONTINUATION_DEFECT"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="TRUSTED_CLONE_CANDIDATE_RESIDUAL_PARITY_DEFECT_IDENTIFIED_REPAIR_REQUIRED"
+    for item in by.values(): assert evid in item["evidence_ids"]
+    proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}
+    assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY"
+    assert proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"]=="HYPOTHESIS_ONLY"

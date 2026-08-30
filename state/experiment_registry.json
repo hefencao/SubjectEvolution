@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3",
+  "active_experiment_id": "SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-AUDIT",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -16619,6 +16619,173 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PANEL"
       ],
       "result_summary": "Formal fresh 320xxx V3 completed mechanically and compact sidecar passed, but independent assessment returned INVALID_FAIL_CLOSED: 4/34 anchored branches had FIRST_INTENT_DIVERGENCE_OWNER_MISMATCH. All anchored branches first differed at treated-containing subject_vm_logits; 4 of 13 later canonical divergences were cross-owner first. No Selection verdict; 320xxx retired; repeated-failure causal-responsibility source review next."
+    },
+    {
+      "id": "SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-AUDIT",
+      "type": "CONTRACT_AUDIT",
+      "status": "COMPLETE_SOURCE_AUDIT_CANDIDATE_RESIDUAL_CLONE_CHECKPOINT_PARITY_GAP_REPAIR_REQUIRED",
+      "evidence_class": "CONTRACT_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Zero-Simulation repeated-failure source audit of the v0.372 cross-owner first-intent mismatch. Test row noninterference and trusted-clone exact-continuation semantics before changing same-owner B2 or admitting distributed ownership.",
+      "parent_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3",
+      "source_doc": "docs/迭代/v0.373_repeated_cross_owner_candidate_residual_clone_parity_source-first审查.md",
+      "stop_conditions": [
+        "Simulation runs=0 and Simulation.step calls=0 in this audit; no fresh target is created or executed.",
+        "Do not rerun, resume or reassess frozen 320xxx artifacts and do not reconstruct unrecorded anchor residual values.",
+        "Do not relax same-owner B2, reinterpret the invalid panel as a Selection negative, or admit latent/distributed ownership.",
+        "Do not modify shared runtime in the source-audit commit; any repair is a separate engineering governed unit."
+      ],
+      "support_conditions": [
+        "Two independent production-config row-noninterference synthetics pass 12/12 cases over 8 ticks, including ordered cognition and candidate-feedback exposure.",
+        "SubjectVMRuntime next-activation _staged_candidate_residuals is consumed by ordinary feedback ingress but omitted from snapshot_state, restore and clone.",
+        "Zero-Simulation direct reproduction shows source/clone snapshot equality despite source pending residual and clone None.",
+        "P2 structure12 reads candidate-residual port29 and a direct production-ABI pulse propagates from node1 to output node15 and Action potential on the next tick.",
+        "All four frozen v0.372 first-divergent cross owners independently carry P2 structure12; formal raw does not retain anchor residual payload, so branch-specific causation is not retrospectively claimed."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "protocol": {
+        "mode": "zero-simulation-repeated-cross-owner-trusted-clone-exact-continuation-audit",
+        "simulation_runs_authorized": 0,
+        "simulation_step_calls": 0,
+        "historical_320xxx_rerun_or_reassessment_authorized": false,
+        "shared_runtime_change": false,
+        "new_runtime_mechanism_authorized": false,
+        "same_owner_B2_preserved": true,
+        "cross_owner_mediation_admitted": false,
+        "latent_ownership_mechanism_authorized": false,
+        "correlated_mutation_mechanism_authorized": false,
+        "source_exclusions": {
+          "direct_cross_row_subject_vm_write": "NOT_FOUND",
+          "sampled_policy_eligibility_row_join": "ROW_EXACT",
+          "objective_feedback_owner_join": "ROW_EXACT",
+          "working_set_candidate_result_dense_fallback": "NOT_FOUND",
+          "thought_event_cross_row_recall": "NOT_FOUND",
+          "global_thought_event_incrementing_allocator": "NOT_USED",
+          "lifecycle_row_mapping": "STABLE_OWNER_EXACT",
+          "descendant_or_same_lineage_responsibility": "REJECTED_4_OF_4_DIFFERENT_LINEAGE",
+          "mutable_policy_rng_or_recomputed_action_drift": "REJECTED",
+          "entities_memory_cross_row_source": "NOT_FOUND",
+          "downstream_resolution_precedes_B2": "REJECTED",
+          "sampled_probability_runtime_feedback": "TRACE_ONLY"
+        },
+        "core_two_row_noninterference": {
+          "cases": 12,
+          "ticks_per_case": 8,
+          "passed": 12,
+          "perturbed_row_manifested": 12,
+          "other_row_byte_exact_cases": 12,
+          "production_config": true
+        },
+        "adapter_ordered_cognition_noninterference": {
+          "cases": 12,
+          "ticks_per_case": 8,
+          "passed": 12,
+          "perturbed_row_manifested": 12,
+          "other_row_byte_exact_cases": 12,
+          "ordered_microsteps_per_tick": 2,
+          "candidate_feedback_exposures_per_tick": 3,
+          "production_subject_vm_action_potentials": true
+        },
+        "clone_parity_gap": {
+          "causal_pending_field": "_staged_candidate_residuals",
+          "diagnostic_or_binding_companion_field": "last_staged_candidate_residuals",
+          "next_activation_reads_pending_field": true,
+          "one_shot_consumed_before_activation_execution": true,
+          "snapshot_state_preserves_pending": false,
+          "restore_preserves_pending": false,
+          "clone_preserves_pending": false,
+          "snapshot_false_equal_sweep_cases": 12,
+          "snapshot_false_equal_cases": 12,
+          "source_pending_nonempty_cases": 9,
+          "full_checkpoint_hash_can_false_pass": true,
+          "last_staged_has_runtime_consumers_when_e6_binding_enabled": true
+        },
+        "structure12_reachability": {
+          "candidate_feedback_segment": [
+            29,
+            32
+          ],
+          "feedback_node": 1,
+          "feedback_port": 29,
+          "feedback_gate": 0.7137380242347717,
+          "source_feedback_segment": [
+            1.0,
+            1.0,
+            1.0,
+            0.0
+          ],
+          "clone_feedback_segment": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "source_node1_after_tick2": 0.7253737449645996,
+          "clone_node1_after_tick2": 0.011635750532150269,
+          "output_path": [
+            1,
+            3,
+            15
+          ],
+          "first_action_potential_divergence_tick": 3,
+          "max_abs_action_potential_difference": 0.2780373990535736,
+          "difference_persisted_through_tick_at_least": 24
+        },
+        "formal_overlap": {
+          "invalid_branch_count": 4,
+          "first_divergent_structure_indices": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "all_first_divergent_are_structure12": true,
+          "treated_structure_indices": [
+            9,
+            8,
+            9,
+            19
+          ],
+          "treated_structures_read_candidate_residual_segment": false,
+          "formal_anchor_candidate_residual_payload_persisted": false,
+          "branch_specific_residual_causation_claimed": false,
+          "interpretation": "The trusted-clone boundary is mechanically invalid independent of whether the unrecorded residual explains each frozen mismatch."
+        },
+        "candidate_verdicts": {
+          "C0_IGNORE_PENDING_CANDIDATE_RESIDUAL": "REJECTED_FUTURE_ACTIVATION_CAUSAL_STATE",
+          "C1_STUDY_LOCAL_HASH_PATCH": "REJECTED_SHARED_RUNTIME_EXACT_CONTINUATION_DEFECT_REMAINS",
+          "C2_SHARED_RUNTIME_CLONE_CHECKPOINT_PARITY_REPAIR": "ADMITTED_NEXT_ENGINEERING_UNIT",
+          "C3_FRESH_INTEGRATED_TARGET_BEFORE_REPAIR": "REJECTED",
+          "C4_RELAX_B2_OR_IMPLEMENT_LATENT_OWNER": "REJECTED_NO_INDEPENDENT_NECESSITY_EVIDENCE"
+        },
+        "repair_contract": {
+          "preserve_pending_candidate_residual_in_current_runtime_schema": true,
+          "restore_pending_candidate_residual": true,
+          "clone_pending_candidate_residual": true,
+          "preserve_last_staged_candidate_residual": true,
+          "legacy_missing_payload_restores_none": true,
+          "copy_shared_mutable_arrays_forbidden": true,
+          "immediate_clone_exact_continuation_regression_required": true,
+          "checkpoint_restore_before_consumption_regression_required": true,
+          "one_shot_consumption_parity_regression_required": true,
+          "shared_runtime_full_validation_required": true,
+          "engineering_version_epoch_required": true,
+          "study_or_B2_change_authorized": false
+        },
+        "selection_gate_status": "HOLD_PANEL_INVALID_TRUSTED_CLONE_EXACT_CONTINUATION_DEFECT",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "REPAIR_SUBJECT_VM_CANDIDATE_RESIDUAL_CLONE_CHECKPOINT_PARITY"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-AUDIT"
+      ],
+      "result_summary": "Zero-Simulation audit finds a shared-runtime exact-continuation defect: candidate residual one-shot state is consumed by the next SubjectVM activation but omitted from snapshot/restore/clone, so v0.372 trusted-clone hashes can false-pass. Production-ABI synthetic proves P2 structure12 can propagate the omitted port29 carrier to Action output; all 4 frozen cross-owner first-divergent owners are structure12, but anchor residual payloads were not persisted, so no retrospective branch-specific causation is claimed. Same-owner B2 remains unchanged; repair clone/checkpoint parity before any fresh Selection target."
     }
   ]
 }

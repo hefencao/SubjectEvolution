@@ -3695,6 +3695,19 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PANEL"
       ],
       "next_p0": "REVIEW_REPEATED_CROSS_OWNER_CAUSAL_RESPONSIBILITY_AFTER_INTEGRATED_V3_FAIL_CLOSED"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-AUDIT",
+      "experiment_id": "SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-AUDIT",
+      "status": "SOURCE_AUDIT_COMPLETE_CANDIDATE_RESIDUAL_CLONE_CHECKPOINT_PARITY_REPAIR_NEXT",
+      "source_doc": "docs/迭代/v0.373_repeated_cross_owner_candidate_residual_clone_parity_source-first审查.md",
+      "decision": "Treat v0.372 as mechanically invalid at the trusted-clone causal boundary, not as evidence that same-owner B2 is too narrow. _staged_candidate_residuals is next-activation causal state but is absent from SubjectVMRuntime snapshot/restore/clone; production-ABI synthetic proves the omission can alter P2 structure12 persistent state and next-tick Action potential. Admit only a separate shared-runtime exact-continuation repair that preserves pending and last-staged candidate residual batches across checkpoint/restore/clone with immediate parity and one-shot consumption regressions. Do not rerun/reassess 320xxx, patch the study-local hash, relax B2, or implement latent ownership.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-AUDIT",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PANEL",
+        "EVID-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT"
+      ],
+      "next_p0": "REPAIR_SUBJECT_VM_CANDIDATE_RESIDUAL_CLONE_CHECKPOINT_PARITY"
     }
   ]
 }

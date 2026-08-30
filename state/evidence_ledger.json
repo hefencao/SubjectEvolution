@@ -7052,6 +7052,47 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PANEL",
         "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PANEL"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-AUDIT",
+      "experiment_id": "SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-AUDIT",
+      "evidence_class": "CONTRACT_REVIEW",
+      "status": "CANDIDATE_RESIDUAL_CLONE_CHECKPOINT_EXACT_CONTINUATION_GAP_CONFIRMED_ZERO_SIM",
+      "source_doc": "docs/迭代/v0.373_repeated_cross_owner_candidate_residual_clone_parity_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "core_noninterference_cases": 12,
+      "core_noninterference_passed": 12,
+      "adapter_noninterference_cases": 12,
+      "adapter_noninterference_passed": 12,
+      "snapshot_false_equal_cases": 12,
+      "source_pending_nonempty_cases": 9,
+      "pending_field": "_staged_candidate_residuals",
+      "snapshot_preserves_pending": false,
+      "restore_preserves_pending": false,
+      "clone_preserves_pending": false,
+      "formal_invalid_branches": 4,
+      "formal_first_divergent_structure12_count": 4,
+      "formal_anchor_residual_payload_persisted": false,
+      "branch_specific_causation_claimed": false,
+      "structure12_feedback_port": 29,
+      "structure12_feedback_gate": 0.7137380242347717,
+      "structure12_node1_source_after_tick2": 0.7253737449645996,
+      "structure12_node1_clone_after_tick2": 0.011635750532150269,
+      "structure12_first_action_potential_divergence_tick": 3,
+      "structure12_max_abs_action_potential_difference": 0.2780373990535736,
+      "same_owner_B2_preserved": true,
+      "selection_qualification": false,
+      "cross_owner_mediation_admitted": false,
+      "latent_ownership_implementation_authorized": false,
+      "correlated_mutation_implementation_authorized": false,
+      "artifacts": [
+        "docs/迭代/v0.373_repeated_cross_owner_candidate_residual_clone_parity_source-first审查.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PANEL",
+        "EVID-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT"
+      ]
     }
   ]
 }
