@@ -1,0 +1,31 @@
+{
+  "schema": "se-fresh-seed-audit-v4",
+  "candidate_seeds": [
+    98201,
+    98202,
+    98203,
+    98204,
+    98205,
+    98206,
+    98207,
+    98208,
+    98209,
+    98210,
+    98211,
+    98212,
+    98213,
+    98214,
+    98215,
+    98216
+  ],
+  "collisions": [],
+  "all_candidate_seeds_unused": true,
+  "audit_method": "exact alphanumeric-token scan over Git-tracked authority at clean HEAD d38e31d9 plus project-external SubjectEvolution-results paths and small JSON/MD/TXT manifests; SHA-hex substrings are not integer-token collisions",
+  "git_tracked_token_collisions": 0,
+  "external_result_path_collisions": 0,
+  "external_small_text_collisions": 0,
+  "false_positive_hash_substrings_excluded": true,
+  "v1_979xx_reuse_forbidden": true,
+  "v2_980xx_reuse_forbidden": true,
+  "v3_981xx_reuse_forbidden": true
+}

@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3",
+  "active_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -9786,6 +9786,162 @@
         "EVID-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR"
       ],
       "result_summary": "v0.326 implements only the v0.325-admitted trusted-clone parity repair: last_knowledge_policy_plan is deep-copied and an immediate pre-next-step full-state regression passes; checkpoint replay focused suite is 4/4. Engineering epoch advances to 0.263.0. Impact-required bounded core FULL passes 60/60 batches across 277 core files (complete=true, passed=true, source c2b051c4ed9a...). v3/981xx remain invalid/retired; next legal action is a separate fresh replacement preregistration, not reuse or reassessment."
+    },
+    {
+      "id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4",
+      "type": "PREREGISTRATION",
+      "status": "PREREGISTERED_V4_REPAIRED_CLONE_FRESH_TARGET_NO_EXECUTION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze a fresh v4 exact first-write Learning→fitness target on the independently FULL-validated 0.263.0 trusted-clone runtime repair. Scientific B0-B5, 128/256 horizons and value-neutral contract are unchanged from v3; only study/schema, fresh seeds/result root and repaired runtime source identity change. Preregistration runs zero simulations.",
+      "parent_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3",
+      "source_doc": "docs/迭代/v0.327_clone_parity修复后fresh_exact_branch预注册.md",
+      "stop_conditions": [
+        "Do not modify, resume, rerun or reassess frozen v1/v2/v3 studies or any 979xx/980xx/981xx artifact.",
+        "Do not change shared runtime, SubjectVM neural/Learning/value/reward/fitness semantics, B0-B5 or 128/256 horizons in this preregistration unit.",
+        "Use only fresh 98201..98216 in two fixed 8-seed cohorts; preregistration runs zero simulations and the v4 project-external result root must remain absent.",
+        "The frozen target binds 45 exact source identities including v0.324-v0.326 clone invalid/audit/repair authority and the 0.263.0 repaired checkpointing source; any post-freeze source drift fails closed.",
+        "Formal execution and single-use raw-only assessment require a separate governed round from the target-freeze commit with explicit --max-workers 0 or 16."
+      ],
+      "support_conditions": [
+        "v0.326 independently repaired only Simulation.clone last_knowledge_policy_plan snapshot parity and passed checkpoint replay 4/4 plus bounded core FULL 60/60 over 277 files at source fingerprint c2b051c4ed9a48898b8f039c35ccebb25ac0f00c08729b7de4bd48e943304057.",
+        "v4 scientific assessor functions owner_key/_intent_tuple/intent_map/owner_map/differing_intent_owners/_reproduction_state_diff/assess_seed/assemble_panel are AST exact-equal to v3; scientific constants and 128/256 horizons are exact-equal.",
+        "v4 synthetic/mechanical test_contract passes 21/21 without Simulation instantiation, retaining cumulative-tick detector and close-before-rename regressions.",
+        "98201..98216 exact alphanumeric-token audit is zero across clean Git authority plus external result paths/small manifests, and the v4 result root is absent.",
+        "Frozen target canonical identity 9bb66ddc45b7833238ffcaadce95347ce5a55f6f58de2edeb4c2b2f161b3abcc binds 45 unique source identities and runtime baseline version 0.263.0."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "protocol": {
+        "mode": "fresh-exact-first-write-learning-fitness-branch-v4-preregistration-after-clone-parity-repair",
+        "parent_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3",
+        "runtime_baseline_version": "0.263.0",
+        "target_path": "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v4/target.json",
+        "target_identity": "9bb66ddc45b7833238ffcaadce95347ce5a55f6f58de2edeb4c2b2f161b3abcc",
+        "target_file_sha256": "ca8ab44f12124c095737509243ecf8b569f6ab79a664c817b7629024a22d8ffd",
+        "source_identity_count": 45,
+        "fresh_seeds": [
+          98201,
+          98202,
+          98203,
+          98204,
+          98205,
+          98206,
+          98207,
+          98208,
+          98209,
+          98210,
+          98211,
+          98212,
+          98213,
+          98214,
+          98215,
+          98216
+        ],
+        "cohorts": {
+          "A": [
+            98201,
+            98202,
+            98203,
+            98204,
+            98205,
+            98206,
+            98207,
+            98208
+          ],
+          "B": [
+            98209,
+            98210,
+            98211,
+            98212,
+            98213,
+            98214,
+            98215,
+            98216
+          ]
+        },
+        "source_search_ticks": 128,
+        "branch_followup_ticks": 256,
+        "initial_entities": 24,
+        "max_entities": 64,
+        "thought_event_capacity_per_subject": 64,
+        "thought_event_retention_ticks": 48,
+        "preregistration_simulation_runs": 0,
+        "synthetic_and_finalization_tests_passed": 21,
+        "scientific_assessor_ast_exact_equal_to_v3": true,
+        "scientific_contract_changed_from_v3": false,
+        "shared_runtime_change": false,
+        "observer_feedback_to_subject": false,
+        "designer_fitness_or_reward": false,
+        "new_neural_capability": false,
+        "v1_979xx_reuse_authorized": false,
+        "v2_980xx_reuse_authorized": false,
+        "v3_981xx_reuse_authorized": false,
+        "fresh_seed_audit": {
+          "git_tracked_token_collisions": 0,
+          "external_result_path_collisions": 0,
+          "external_small_text_collisions": 0,
+          "all_candidate_seeds_unused": true
+        },
+        "clone_parity_baseline": {
+          "engineering_version": "0.263.0",
+          "repair_evidence_id": "EVID-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR",
+          "field": "last_knowledge_policy_plan",
+          "repair": "Simulation.clone deep-copy of existing immutable diagnostic policy-plan snapshot",
+          "checkpoint_replay_passed": 4,
+          "full_validation_status": "COMPLETE_PASSED",
+          "full_validation_source_tree_sha256": "c2b051c4ed9a48898b8f039c35ccebb25ac0f00c08729b7de4bd48e943304057",
+          "full_validation_core_test_file_count": 277,
+          "full_validation_batches": "60/60",
+          "checkpoint_schema_changed": false,
+          "neural_or_learning_semantics_changed": false,
+          "v3_981xx_reassessment_authorized": false
+        },
+        "first_write_observer": {
+          "surface": "whole-world-tick cumulative feedback-plasticity accounting delta + exact pre/post stable-owner learned-state difference",
+          "last_feedback_plasticity_batch_forbidden": true,
+          "accounting_regression_fails_closed": true,
+          "accounting_write_without_recoverable_owner_fails_closed": true,
+          "unaccounted_learned_state_change_is_not_first_write": true
+        },
+        "qualification_contract": {
+          "B0": "exact branch boundary and treatment owner integrity; first-write world tick detected from cumulative accounting and treated owner set recovered from exact persistent learned-state change",
+          "B1": "source/learned/neutral clones exact before intervention; neutral changes only treated learned arrays to pre-write state; future Learning remains enabled",
+          "B2": "first post-branch GLOBAL CANONICAL INTENT divergence only; resolution-only excluded; divergent owners nonempty subset of treated owners",
+          "B3": "same B2 owner reproduction-relevant body/policy difference; indirect ordinary Action routes allowed",
+          "B4": "same B2 owner exact accepted-parent difference; cross-owner stitching forbidden",
+          "B5": "both fresh cohorts require >=1 evaluable and >=1 identified; any invalid seed fails closed panel"
+        },
+        "execution_contract": {
+          "seed_process_isolation": true,
+          "max_workers_allowed": [
+            0,
+            16
+          ],
+          "max_workers_zero_semantics": "auto=min(16,cpu_count,seed_count)",
+          "worker_count_scientific_identity": false,
+          "partial_resume_or_rerun": false,
+          "runner_assesses_science": false,
+          "independent_raw_only_assessment": true,
+          "single_use_result_root": true,
+          "first_child_failure_terminates_active_children": true,
+          "finalization_order": "close-all-simulation-writers-before-atomic-partial-to-final-rename",
+          "close_failure_keeps_partial_and_forbids_final": true,
+          "result_subdir": "subject_vm_exact_first_write_learning_fitness_branch_v4"
+        },
+        "selection_gate_status": "HOLD_V4_EXACT_BRANCH_EXECUTION_PENDING",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "EXECUTE_FRESH_EXACT_FIRST_WRITE_BRANCH_LEARNING_FITNESS_MEDIATION_V4"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PREREGISTRATION"
+      ],
+      "result_summary": "PREREGISTERED_ONLY; V4 freezes fresh 98201..98216 on repaired runtime 0.263.0, target 4935cfcbd773..., 45 source identities, synthetic/mechanical 21/21, scientific assessor AST exact-equal to v3, simulation=0. No Learning→fitness/Selection/catalytic result exists before separate execution."
     }
   ]
 }

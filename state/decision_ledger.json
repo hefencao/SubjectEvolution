@@ -3156,6 +3156,17 @@
       ],
       "source_doc": "docs/迭代/v0.326_Simulation_clone_last_knowledge_policy_plan_parity修复.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PREREGISTRATION",
+      "status": "PREREGISTRATION_COMPLETE_V4_REPAIRED_CLONE_EXECUTION_SEPARATE_UNIT",
+      "decision": "Freeze V4 with fresh 98201..98216, new project-external result root and exact target 9bb66ddc45b7833238ffcaadce95347ce5a55f6f58de2edeb4c2b2f161b3abcc. Reuse the 0.263.0 FULL-validated trusted-clone repair while keeping B0-B5, 128/256 and value-neutral science unchanged from v3. No Simulation in preregistration; no 979xx/980xx/981xx reuse or reassessment. Formal execution may occur only from this freeze commit in a separate governed round with explicit --max-workers 0 or 16.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR"
+      ],
+      "source_doc": "docs/迭代/v0.327_clone_parity修复后fresh_exact_branch预注册.md",
+      "next_experiment_ids": []
     }
   ]
 }

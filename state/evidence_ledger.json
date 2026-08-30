@@ -5276,6 +5276,52 @@
       "full_validation_completed_batch_count": 60,
       "full_validation_nonzero_batch_count": 0,
       "full_validation_timeout_count": 0
+    },
+    {
+      "id": "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4",
+      "class": "PREREGISTRATION",
+      "status": "FROZEN_V4_REPAIRED_CLONE_FRESH_TARGET_NO_EXECUTION",
+      "summary": "Fresh v4 target binds the FULL-validated 0.263.0 trusted-clone repair without changing B0-B5/horizons. Scientific assessor AST is exact-equal to v3, synthetic/mechanical contract passes 21/21 without Simulation, fresh 98201..98216 collision audit is zero, result root absent, preregistration simulation=0.",
+      "artifacts": [
+        "docs/迭代/v0.327_clone_parity修复后fresh_exact_branch预注册.md",
+        "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v4/target.json",
+        "docs/迭代/v0.326_Simulation_clone_last_knowledge_policy_plan_parity修复.md",
+        "docs/results/SUBJECT_NN_EXACT_FIRST_WRITE_BRANCH_V3_INVALID_CLONE_IDENTITY.md"
+      ],
+      "target_identity": "9bb66ddc45b7833238ffcaadce95347ce5a55f6f58de2edeb4c2b2f161b3abcc",
+      "target_file_sha256": "ca8ab44f12124c095737509243ecf8b569f6ab79a664c817b7629024a22d8ffd",
+      "source_identity_count": 45,
+      "runtime_baseline_version": "0.263.0",
+      "simulation_runs": 0,
+      "synthetic_and_finalization_tests_passed": 21,
+      "scientific_assessor_ast_exact_equal_to_v3": true,
+      "fresh_seeds": [
+        98201,
+        98202,
+        98203,
+        98204,
+        98205,
+        98206,
+        98207,
+        98208,
+        98209,
+        98210,
+        98211,
+        98212,
+        98213,
+        98214,
+        98215,
+        98216
+      ],
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_exact_first_write_learning_fitness_branch_v4",
+      "result_root_absent_at_preregistration": true,
+      "full_validated_clone_repair_source_tree_sha256": "c2b051c4ed9a48898b8f039c35ccebb25ac0f00c08729b7de4bd48e943304057",
+      "claim_boundary": "Preregistration only. Does not reinterpret v3/981xx, assert first-write opportunity prevalence, pass B2-B4, qualify Learning-to-fitness mediation, Selection or catalytic screening, or authorize execution outside a separate governed unit.",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR",
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PANEL"
+      ]
     }
   ]
 }

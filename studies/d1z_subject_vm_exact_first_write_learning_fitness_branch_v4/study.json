@@ -1,0 +1,16 @@
+{
+  "study_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4",
+  "kind": "fresh exact first-write paired counterfactual branch qualification on repaired trusted-clone runtime",
+  "source_search_ticks": 128,
+  "branch_followup_ticks": 256,
+  "seed_count": 16,
+  "simulation_runs_in_preregistration": 0,
+  "runtime_baseline_version": "0.263.0",
+  "shared_runtime_change_in_preregistration": false,
+  "shared_runtime_repair_already_full_validated": true,
+  "scientific_contract_changed_from_v3": false,
+  "finalization_mechanics_changed_from_v3": false,
+  "selection_qualification": false,
+  "catalytic_qualification": false,
+  "v3_981xx_reuse_or_reassessment_authorized": false
+}

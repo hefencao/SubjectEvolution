@@ -1,0 +1,377 @@
+{
+  "schema": "se-subject-vm-exact-first-write-learning-fitness-target-v4",
+  "study_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4",
+  "evidence_class": "QUALIFICATION",
+  "parent_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3",
+  "runtime_baseline_version": "0.263.0",
+  "question": "Does a naturally produced first lifetime learned-state update, isolated at an exact same-world branch boundary, causally change a treated stable owner's canonical intent and later accepted reproductive contribution, recurrent across fresh cohorts?",
+  "panel": {
+    "cohorts": {
+      "A": [
+        98201,
+        98202,
+        98203,
+        98204,
+        98205,
+        98206,
+        98207,
+        98208
+      ],
+      "B": [
+        98209,
+        98210,
+        98211,
+        98212,
+        98213,
+        98214,
+        98215,
+        98216
+      ]
+    },
+    "seeds": [
+      98201,
+      98202,
+      98203,
+      98204,
+      98205,
+      98206,
+      98207,
+      98208,
+      98209,
+      98210,
+      98211,
+      98212,
+      98213,
+      98214,
+      98215,
+      98216
+    ],
+    "source_search_ticks": 128,
+    "branch_followup_ticks": 256,
+    "initial_entities": 24,
+    "max_entities": 64,
+    "seed_task_count": 16,
+    "budget_basis": "16 fresh source tasks fit one explicit max-workers=16 process wave; two equal 8-seed cohorts are frozen for recurrence. Source search 128 and branch follow-up 256 are unchanged from v1/v2/v3 and were not adjusted from v3 outcomes. v3 was clone-identity invalid, so its 13 invalid / 3 censor labels are not used to tune budget."
+  },
+  "lifecycle_preflight": {
+    "thought_event_capacity_per_subject": 64,
+    "thought_event_retention_ticks": 48
+  },
+  "mechanical_preflight": {
+    "preregistration_simulation_runs": 0,
+    "synthetic_and_finalization_tests_passed": 21,
+    "close_before_rename_fake_regression": true,
+    "tick_cumulative_first_write_detector_regression": true,
+    "trusted_clone_parity_repair_full_validated": true,
+    "trusted_clone_parity_engineering_version": "0.263.0"
+  },
+  "source_contract": {
+    "ordinary_natural_feedback_plasticity": true,
+    "e6_binding_or_consumption": false,
+    "feedback_plasticity_physical_cost_enabled": false,
+    "first_write_definition": "first world tick whose cumulative feedback-plasticity accounting increases; treated stable owners recovered only from exact pre/post learned-array changes",
+    "first_write_observer": "world-tick cumulative accounting delta + pre/post stable-owner learned state; activation-local last_feedback_plasticity_batch forbidden",
+    "first_write_is_pre_outcome_branch_anchor": true,
+    "no_write_within_search_horizon": "CENSOR_NO_FIRST_WRITE_OPPORTUNITY",
+    "written_owner_not_branchable_at_boundary": "CENSOR_FIRST_WRITE_OWNER_NOT_BRANCHABLE_NO_SURVIVOR_SUBSETTING"
+  },
+  "branch_contract": {
+    "boundary": "end of first-write tick after world settlement",
+    "clone_api": "Simulation.clone trusted semantic paired-counterfactual clone",
+    "branches": [
+      "learned",
+      "neutral"
+    ],
+    "treated_owner_set": "all stable owners written on first-write record",
+    "neutral_intervention": "restore only treated owners node_learned_bias_delta and edge_learned_forward_gate_delta to exact pre-write arrays",
+    "all_other_semantic_state_exact_before_intervention": true,
+    "intervention_changes_only_learned_arrays": true,
+    "future_feedback_plasticity_enabled_both_branches": true,
+    "branch_result_feedback_to_source": false
+  },
+  "qualification_contract": {
+    "B0": "exact branch boundary and treatment owner integrity",
+    "B1": "learned/neutral clones exact before intervention; neutral changes only treated learned arrays to pre-write state; future Learning remains enabled",
+    "B2": "first post-branch GLOBAL CANONICAL INTENT divergence only; resolution-only is not manifestation; first divergent owner set must be nonempty subset of treated owners",
+    "B3": "same B2 owner differs in reproduction-relevant body/policy state; indirect ordinary HARVEST/MOVE routes allowed",
+    "B4": "same B2 owner differs in exact accepted reproduction via last_birth_allocation; cross-owner stitching forbidden",
+    "B5": "each fresh cohort requires >=1 evaluable and >=1 identified seed; invalid seeds fail-close panel",
+    "effect_floor": "ZERO_ONLY_NO_HISTORICAL_RATE_OR_MAGNITUDE_THRESHOLD"
+  },
+  "canonical_intent_signature": [
+    "owner_entity_id",
+    "owner_subject_id",
+    "final_action",
+    "controller_kind",
+    "target_index",
+    "target_entity_id",
+    "direction_x",
+    "direction_y",
+    "argument_coordinates",
+    "argument_values"
+  ],
+  "resolution_fields_are_downstream_only": true,
+  "pre_intent_world_body_equality_required": true,
+  "different_owner_stitching_forbidden": true,
+  "panel_contract": {
+    "censors": [
+      "CENSOR_NO_FIRST_WRITE_OPPORTUNITY",
+      "CENSOR_FIRST_WRITE_OWNER_NOT_BRANCHABLE"
+    ],
+    "invalids": [
+      "INVALID_EMPTY_OR_DUPLICATE_TREATMENT_OWNER_SET",
+      "INVALID_TREATMENT_OWNER_COUNT",
+      "INVALID_TREATMENT_WRITE_SET_MISMATCH",
+      "INVALID_BRANCH_CLONE_IDENTITY",
+      "INVALID_INTERVENTION_SCOPE",
+      "INVALID_FUTURE_LEARNING_DISABLED",
+      "INVALID_PREINTENT_WORLD_DIVERGENCE",
+      "FIRST_INTENT_DIVERGENCE_OWNER_MISMATCH"
+    ],
+    "each_cohort_requires_evaluable_seed": true,
+    "each_cohort_requires_identified_seed": true,
+    "identified_rate": "DESCRIPTIVE_ONLY",
+    "success_label": "REPEATABLE_EXACT_FIRST_WRITE_LEARNING_TO_FITNESS_BRANCH"
+  },
+  "execution_contract": {
+    "seed_process_isolation": true,
+    "max_workers_allowed": [
+      0,
+      16
+    ],
+    "max_workers_zero_semantics": "auto=min(16,cpu_count,seed_count)",
+    "worker_count_scientific_identity": false,
+    "single_use_result_root": true,
+    "first_child_failure_terminates_active_children": true,
+    "partial_resume_or_rerun": false,
+    "runner_scientific_assessment": false,
+    "independent_raw_only_assessment": true,
+    "result_subdir": "subject_vm_exact_first_write_learning_fitness_branch_v4",
+    "finalization_order": "close-all-simulation-writers-before-atomic-partial-to-final-rename",
+    "close_failure_keeps_partial_and_forbids_final": true
+  },
+  "historical_boundary": {
+    "v0316": "frozen INVALID_FAIL_CLOSED; no 978xx raw reassessment or rule rescue",
+    "v0319": "v1 execution halted mechanically; 979xx retired",
+    "v0321_v0322": "v2 completed mechanically but B0 first-write observer was posthoc INVALID_OBSERVER_AUDIT; 980xx retired and not reassessed",
+    "v0324_v0326": "v3 completed mechanically but failed closed on branch clone identity; 981xx retired. v0.325 identified last_knowledge_policy_plan omission and v0.326 repaired trusted clone parity at 0.263.0 with focused 4/4 plus bounded core FULL 60/60; historical 981xx remain invalid and are not reassessed",
+    "replacement_scope": "fresh target on repaired trusted-clone runtime; B0-B5, network, value-neutral contract and 128/256 horizons unchanged",
+    "selection": "HOLD",
+    "catalytic": "HOLD"
+  },
+  "fresh_seed_audit": {
+    "schema": "se-fresh-seed-audit-v4",
+    "candidate_seeds": [
+      98201,
+      98202,
+      98203,
+      98204,
+      98205,
+      98206,
+      98207,
+      98208,
+      98209,
+      98210,
+      98211,
+      98212,
+      98213,
+      98214,
+      98215,
+      98216
+    ],
+    "collisions": [],
+    "all_candidate_seeds_unused": true,
+    "audit_method": "exact alphanumeric-token scan over Git-tracked authority at clean HEAD d38e31d9 plus project-external SubjectEvolution-results paths and small JSON/MD/TXT manifests; SHA-hex substrings are not integer-token collisions",
+    "git_tracked_token_collisions": 0,
+    "external_result_path_collisions": 0,
+    "external_small_text_collisions": 0,
+    "false_positive_hash_substrings_excluded": true,
+    "v1_979xx_reuse_forbidden": true,
+    "v2_980xx_reuse_forbidden": true,
+    "v3_981xx_reuse_forbidden": true
+  },
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.317_first_divergence_owner_identifiability_source-first审查.md",
+      "sha256": "a515cbe78d8a3775f6accc52aa1aa89bba714525571b52588247a0fab75b82c9"
+    },
+    {
+      "path": "docs/迭代/v0.318_exact_first_write_branch_Learning_to_fitness资格预注册.md",
+      "sha256": "15568464b1e4f6f05302442de29eb9bf7d25abfe7a8fa0c61d03e5b8853501ac"
+    },
+    {
+      "path": "docs/迭代/v0.319_exact_first_write_branch_Learning_to_fitness执行中止.md",
+      "sha256": "49fc757e9e9a55d03534c56aee91644f39dab77370a6a148f784cfb2891e92b4"
+    },
+    {
+      "path": "docs/迭代/v0.320_exact_first_write_branch_finalization修复与fresh资格预注册.md",
+      "sha256": "b76696c612f4d73e50b5746572d0bd8433c2844b5e0f1dec1f0c2fee3a96d45f"
+    },
+    {
+      "path": "docs/迭代/v0.321_exact_first_write_branch_no_write_opportunity边界.md",
+      "sha256": "9f00738e89bc6dec299bc7087afca5d1785038f6d7e47ac57c6efde20453b409"
+    },
+    {
+      "path": "docs/迭代/v0.322_exact_first_write_detector_lifecycle_source-first审查.md",
+      "sha256": "8594dd2d066c93f7ed9110b1465776959ed9d83b3e492127632a3eae1ffbc491"
+    },
+    {
+      "path": "docs/迭代/v0.323_first_write_detector_repair与fresh_exact_branch预注册.md",
+      "sha256": "a0a7be9ea353d22c98e56e9186aefded8f7456a04b919a63887bbe33949c49b1"
+    },
+    {
+      "path": "docs/迭代/v0.324_exact_first_write_branch_v3_clone_identity_fail_closed.md",
+      "sha256": "71a56c718a215dd6d955cd70c9f2f89155cbc7e89a9bb797d887f70e3ecd2427"
+    },
+    {
+      "path": "docs/迭代/v0.325_Simulation_clone_semantic_identity_source-first审查.md",
+      "sha256": "e1483a22e3068285e7af600d257b440815e44cdacdce713be567a434417f40b8"
+    },
+    {
+      "path": "docs/迭代/v0.326_Simulation_clone_last_knowledge_policy_plan_parity修复.md",
+      "sha256": "f33f65f0a169099d261289a838f3626d83044c20acb73fd7161c1e094ed2bfe2"
+    },
+    {
+      "path": "docs/迭代/v0.327_clone_parity修复后fresh_exact_branch预注册.md",
+      "sha256": "010bf6f8b7edbfe25caaeee615fa19f41215cfe459da8c05cee6c11c2af301c3"
+    },
+    {
+      "path": "docs/results/SUBJECT_NN_EXACT_FIRST_WRITE_BRANCH_V2_DETECTOR_INVALID_AUDIT.md",
+      "sha256": "3d861f3c1dea732e2826942df0023ba863d058e09c1db3ff9e61957a83c272b2"
+    },
+    {
+      "path": "docs/results/SUBJECT_NN_EXACT_FIRST_WRITE_BRANCH_V3_INVALID_CLONE_IDENTITY.md",
+      "sha256": "aae57bc4f0029e4056ace8c589286b0c7429c6fedbc1a0c6a64a9ec116394dd3"
+    },
+    {
+      "path": "studies/d1z_subject_vm_general_lifetime_learning_qualification_v1/target.json",
+      "sha256": "8f5d5d97dceda707c7fa248541a7f342e314a78b61e7e4d848558c7b950f9f3c"
+    },
+    {
+      "path": "studies/d1z_subject_vm_general_lifetime_learning_qualification_v1/run_probe.py",
+      "sha256": "e11a91e84fec1188c469bda28df155bbdcf400cd34f39cadeb355752d6da6cbd"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v2/target.json",
+      "sha256": "7444ba7eb3c0326cd10ed52ce508dd808df3f8da941da349e5c8cb5bb3322f3e"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v2/run_probe.py",
+      "sha256": "ad74c7e6efc8dd6378445ecb02c73dbf3de25048e0d24a2f1e68af9cf2d36852"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v3/target.json",
+      "sha256": "fd645200f7b0200c3bc77b14d0eca6757681b4efb6b69b42a19b3832391d66a6"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v3/run_probe.py",
+      "sha256": "6a2125cf1c3d467e07fd13d2fbf68d3d3e55dbb7a65f8e7273a766b6bf532e4b"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v4/README.md",
+      "sha256": "55ed8e3364d2a19ba3856a8c544542e43774245444667782f691f6bb52544129"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v4/LOCAL_RUN_COMMANDS.md",
+      "sha256": "e3f7077c09bf4b3b4f055b55da4f562e60b177a8334733f5317758fc570d8e82"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v4/contract.py",
+      "sha256": "f3b986b6e798b5ae7922912837dc465e69cbfd09ad4835f09ff4ec0ed994d94f"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v4/run_probe.py",
+      "sha256": "6a2125cf1c3d467e07fd13d2fbf68d3d3e55dbb7a65f8e7273a766b6bf532e4b"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v4/run_panel.py",
+      "sha256": "0291795c7909da8ccbabb4df8fac27601bcd8589351b3d468da4945021d49f75"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v4/independent_assessment.py",
+      "sha256": "739849ab901653facded1eba116aac9fff53db8dca13d05906eb80239148b34d"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v4/study.json",
+      "sha256": "b20246f29908097a18aa9f18533678be599135e551273f3ce2ddc707a305a397"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v4/fresh_seed_audit.json",
+      "sha256": "f2ca302974bd77fa2a65066efdc380fc2b1246100a145431b64867e170e97dac"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v4/test_contract.py",
+      "sha256": "5f9dcd090cde851361ef3a2bfc61eba46c9c9a1d04845c242c61cc2015b7fdd7"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "d935b6accbb335ace104e4fcd7f3ca4955cce5ef3b424efd2414ed7fe6230094"
+    },
+    {
+      "path": "src/se/__init__.py",
+      "sha256": "c96e92de1bac43784d778bb73b002c18908da978993893bca8c873953b14e60e"
+    },
+    {
+      "path": "configs/mvp_small.json",
+      "sha256": "89bba7e45ab9d33390aa5e38f795282b2fcce60ec06c7d3b157b10b606e236a0"
+    },
+    {
+      "path": "src/se/cfg.py",
+      "sha256": "5f58d11c1208842a683c6252a315944979130f78831d8ad73937cb16b527391d"
+    },
+    {
+      "path": "src/se/policy.py",
+      "sha256": "42e73bb3dac8117e56158ef82534cd66e42c279c33137298413eeced0cd157c9"
+    },
+    {
+      "path": "src/se/execution.py",
+      "sha256": "048477e1b2c4fc886b2b8292b1087f939fe8324ae1471e94c79c4c4b69d64053"
+    },
+    {
+      "path": "src/se/runtime/reproduction.py",
+      "sha256": "34f69982ed0fba347e2b4a8b4d9c9bd34ff0915daa72429cee632ff6b539d16e"
+    },
+    {
+      "path": "src/se/runtime/state.py",
+      "sha256": "d7f13cd9fb6b82cac78893a498c70b132fb87cb8b2094c7d6ab74d96c4d55644"
+    },
+    {
+      "path": "src/se/runtime/sim.py",
+      "sha256": "d515bcb677c387b27081544924786d3973bacb5db1c67981004581e1e3ee5973"
+    },
+    {
+      "path": "src/se/runtime/checkpointing.py",
+      "sha256": "0b3ca707646a342e8c3fc716f8278ecd97f12a3e51f5909d175527758dd2e852"
+    },
+    {
+      "path": "src/se/runtime/harvest_commit.py",
+      "sha256": "0d3adddc0fe0d228ff3ce69cf220486aa654e37002463905485e9d910acf2fc4"
+    },
+    {
+      "path": "src/se/runtime/subject_vm_activation.py",
+      "sha256": "70e6a05f2c5ed46aed10279f1d6244f63b5dfe748c800e8b8f4cddec40fa845d"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "d281c4091bb078ef0765a2aadd8d2f8a30735208dc151023599274c0bffd257b"
+    },
+    {
+      "path": "src/se/subject_vm/activation.py",
+      "sha256": "92f4e72ecac819bfaf7a72888420f2512fee648c4bc34358dc5952d1173d73e1"
+    },
+    {
+      "path": "src/se/subject_vm/feedback_plasticity.py",
+      "sha256": "b440d8318c357135c8d7567417435fca85ddd0a1d51f50d96a2a02c2556ccada"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "40475695bc46ac6dd459a5db88669e01ffb123c65daea66badfd59f1adabbf04"
+    }
+  ],
+  "claim_boundary": "Passing qualifies only exact-branch Learning-to-fitness owner mediation. It does not alone qualify Selection or catalytic screening and introduces no new neural/reward/fitness mechanism.",
+  "canonical_sha256": "9bb66ddc45b7833238ffcaadce95347ce5a55f6f58de2edeb4c2b2f161b3abcc"
+}

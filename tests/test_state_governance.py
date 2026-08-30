@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import hashlib
 import json
 from pathlib import Path
 
@@ -1504,104 +1505,140 @@ def test_exact_first_write_learning_fitness_v2_observer_audit_remains_frozen_par
     }
 
 
-def test_exact_first_write_learning_fitness_v3_panel_remains_invalid_after_clone_parity_repair() -> None:
+def test_exact_first_write_learning_fitness_v3_history_remains_invalid_after_clone_parity_repair() -> None:
+    experiments={item["id"]:item for item in _json("state/experiment_registry.json")["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    exp_id="SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3"
+    exp=experiments[exp_id]
+    assert exp["status"]=="COMPLETE_SHARED_RUNTIME_CLONE_PARITY_REPAIR"
+    assert exp["parent_experiment_id"]=="SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2"
+    assert exp["source_doc"]=="docs/迭代/v0.326_Simulation_clone_last_knowledge_policy_plan_parity修复.md"
+    p=exp["protocol"]
+    # Frozen V3 target/result stays byte-bound to its historical 0.262 target.
+    assert p["runtime_baseline_version"]=="0.262.0"
+    assert p["target_identity"]=="0779f4b52820e9c4d11493a19d7c99d504e2cba6bc25260661a21f821f9f1559"
+    assert p["target_file_sha256"]=="fd645200f7b0200c3bc77b14d0eca6757681b4efb6b69b42a19b3832391d66a6"
+    assert p["source_identity_count"]==36 and p["fresh_seeds"]==list(range(98101,98117))
+    assert p["source_search_ticks"]==128 and p["branch_followup_ticks"]==256
+    r=p["execution_result"]
+    assert r["status"]=="INVALID_FAIL_CLOSED_BRANCH_CLONE_IDENTITY"
+    assert r["source_commit"]=="7b1ee85dd1038f97c4af424ff179f7e16a9c0675"
+    assert r["final_seed_artifact_count"]==16 and r["partial_seed_count"]==0
+    assert r["panel_status"]=="INVALID_FAIL_CLOSED" and r["invalid_seed_count"]==13
+    assert r["branch_created_seed_count"]==13 and r["no_first_write_opportunity_count"]==3
+    assert r["status_counts"]=={"INVALID_BRANCH_CLONE_IDENTITY":13,"CENSOR_NO_FIRST_WRITE_OPPORTUNITY":3}
+    assert r["resume_or_rerun_authorized"] is False and r["reassessment_authorized"] is False
+    assert r["scientific_verdict"]=="NONE_INVALID_FAIL_CLOSED_BEFORE_B2_B4"
+    audit=p["clone_semantic_identity_audit"]
+    assert audit["gap_status"]=="CONFIRMED_LAST_KNOWLEDGE_POLICY_PLAN_CLONE_OMISSION"
+    assert audit["field"]=="last_knowledge_policy_plan" and audit["clone_copies_snapshot"] is False
+    assert audit["preferred_repair"]=="clone-deepcopy-last_knowledge_policy_plan"
+    repair=p["clone_semantic_identity_repair"]
+    assert repair["status"]=="SUPPORTED_FULL_VALIDATED"
+    assert repair["engineering_version"]=="0.263.0"
+    assert repair["immediate_clone_full_state_regression_present"] is True
+    assert repair["focused_checkpoint_replay_passed"]==4
+    assert repair["full_validation_status"]=="COMPLETE_PASSED"
+    assert repair["full_validation_source_tree_sha256"]=="c2b051c4ed9a48898b8f039c35ccebb25ac0f00c08729b7de4bd48e943304057"
+    assert repair["full_validation_completed_batch_count"]==repair["full_validation_planned_batch_count"]==60
+    assert repair["v3_981xx_reuse_or_reassessment_authorized"] is False
+    panel_evid="EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PANEL"
+    audit_evid="EVID-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT"
+    repair_evid="EVID-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR"
+    assert evidence[panel_evid]["status"]=="COMPLETE_INVALID_FAIL_CLOSED_BRANCH_CLONE_IDENTITY"
+    assert evidence[audit_evid]["status"]=="COMPLETE_CLONE_LAST_KNOWLEDGE_POLICY_PLAN_PARITY_GAP_CONFIRMED_REPAIR_REQUIRED"
+    assert evidence[repair_evid]["status"]=="COMPLETE_SHARED_RUNTIME_FULL_VALIDATED"
+    assert decisions["DEC-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT"]["status"]=="SOURCE_AUDIT_COMPLETE_CLONE_PARITY_REPAIR_ENGINEERING_UNIT_REQUIRED"
+    assert decisions["DEC-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR"]["status"]=="ENGINEERING_REPAIR_SUPPORTED_FULL_VALIDATED_FRESH_TARGET_REQUIRED"
+
+
+def test_exact_first_write_learning_fitness_v4_preregistration_is_active_fresh_and_frozen() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
     evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
     decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
     hypotheses=_json("state/hypothesis_ledger.json")
-    exp_id="SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3"
-    parent="SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2"
-    source="docs/迭代/v0.326_Simulation_clone_last_knowledge_policy_plan_parity修复.md"
-    audit_source="docs/迭代/v0.325_Simulation_clone_semantic_identity_source-first审查.md"
-    panel_source="docs/迭代/v0.324_exact_first_write_branch_v3_clone_identity_fail_closed.md"
-    prereg_source="docs/迭代/v0.323_first_write_detector_repair与fresh_exact_branch预注册.md"
-    result_doc="docs/results/SUBJECT_NN_EXACT_FIRST_WRITE_BRANCH_V3_INVALID_CLONE_IDENTITY.md"
-    target_path="studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v3/target.json"
-    target_sha="0779f4b52820e9c4d11493a19d7c99d504e2cba6bc25260661a21f821f9f1559"
-    target_file_sha="fd645200f7b0200c3bc77b14d0eca6757681b4efb6b69b42a19b3832391d66a6"
+    exp_id="SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4"
+    parent="SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3"
+    source="docs/迭代/v0.327_clone_parity修复后fresh_exact_branch预注册.md"
+    target_path="studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v4/target.json"
+    target_sha="9bb66ddc45b7833238ffcaadce95347ce5a55f6f58de2edeb4c2b2f161b3abcc"
+    target_file_sha="ca8ab44f12124c095737509243ecf8b569f6ab79a664c817b7629024a22d8ffd"
     exp=experiments[exp_id]
     assert manifest["active_experiment_id"]==exp_id==experiments_doc["active_experiment_id"]
     assert manifest["active_task"]["id"]==exp_id and manifest["active_task"]["status"]==exp["status"]
     assert manifest["active_iteration_source"]==source==exp["source_doc"]
-    assert exp["status"]=="COMPLETE_SHARED_RUNTIME_CLONE_PARITY_REPAIR"
+    assert exp["status"]=="PREREGISTERED_V4_REPAIRED_CLONE_FRESH_TARGET_NO_EXECUTION"
+    assert exp["type"]=="PREREGISTRATION" and exp["evidence_class"]=="PREREGISTRATION"
     assert exp["new_mechanism"] is False and exp["parent_experiment_id"]==parent
     p=exp["protocol"]
-    # Frozen v3 scientific identity/result stays byte-bound to the old 0.262 target.
-    assert p["runtime_baseline_version"]=="0.262.0"
+    assert p["runtime_baseline_version"]=="0.263.0"
     assert p["target_path"]==target_path and p["target_identity"]==target_sha and p["target_file_sha256"]==target_file_sha
-    assert p["source_identity_count"]==36 and p["fresh_seeds"]==list(range(98101,98117))
-    assert p["cohorts"]=={"A":list(range(98101,98109)),"B":list(range(98109,98117))}
+    assert p["source_identity_count"]==45
+    assert p["fresh_seeds"]==list(range(98201,98217))
+    assert p["cohorts"]=={"A":list(range(98201,98209)),"B":list(range(98209,98217))}
     assert p["source_search_ticks"]==128 and p["branch_followup_ticks"]==256
+    assert p["initial_entities"]==24 and p["max_entities"]==64
+    assert p["thought_event_capacity_per_subject"]==64 and p["thought_event_retention_ticks"]==48
     assert p["preregistration_simulation_runs"]==0 and p["synthetic_and_finalization_tests_passed"]==21
-    assert p["v1_979xx_reuse_authorized"] is False and p["v2_980xx_reuse_authorized"] is False
+    assert p["scientific_assessor_ast_exact_equal_to_v3"] is True and p["scientific_contract_changed_from_v3"] is False
+    assert p["shared_runtime_change"] is False and p["new_neural_capability"] is False
+    assert p["v1_979xx_reuse_authorized"] is False and p["v2_980xx_reuse_authorized"] is False and p["v3_981xx_reuse_authorized"] is False
+    assert p["fresh_seed_audit"]=={"git_tracked_token_collisions":0,"external_result_path_collisions":0,"external_small_text_collisions":0,"all_candidate_seeds_unused":True}
+    clone=p["clone_parity_baseline"]
+    assert clone["engineering_version"]=="0.263.0" and clone["field"]=="last_knowledge_policy_plan"
+    assert clone["checkpoint_replay_passed"]==4 and clone["full_validation_status"]=="COMPLETE_PASSED"
+    assert clone["full_validation_source_tree_sha256"]=="c2b051c4ed9a48898b8f039c35ccebb25ac0f00c08729b7de4bd48e943304057"
+    assert clone["full_validation_core_test_file_count"]==277 and clone["full_validation_batches"]=="60/60"
+    assert clone["checkpoint_schema_changed"] is False and clone["neural_or_learning_semantics_changed"] is False
+    assert clone["v3_981xx_reassessment_authorized"] is False
+    observer=p["first_write_observer"]
+    assert observer["last_feedback_plasticity_batch_forbidden"] is True
+    assert observer["accounting_regression_fails_closed"] is True and observer["accounting_write_without_recoverable_owner_fails_closed"] is True
     q=p["qualification_contract"]
-    assert set(q)=={"B0","B1","B2","B3","B4","B5"} and "GLOBAL CANONICAL INTENT" in q["B2"]
-    target=_json(target_path)
-    assert target["canonical_sha256"]==target_sha and target["study_id"]==exp_id and len(target["source_identity"])==36
-    assert target["panel"]["seeds"]==list(range(98101,98117))
-    # Historical source audit remains immutable history: it diagnosed the omission before repair.
-    audit=p["clone_semantic_identity_audit"]
-    assert audit["gap_status"]=="CONFIRMED_LAST_KNOWLEDGE_POLICY_PLAN_CLONE_OMISSION"
-    assert audit["field"]=="last_knowledge_policy_plan" and audit["clone_copies_snapshot"] is False
-    assert audit["immediate_clone_full_state_regression_present"] is False
-    assert audit["preferred_repair"]=="clone-deepcopy-last_knowledge_policy_plan"
-    assert audit["reject_experiment_hash_exclusion"] is True and audit["reject_checkpoint_parity_field_removal"] is True
-    # New engineering record owns the post-audit repair without rewriting the frozen audit.
-    repair=p["clone_semantic_identity_repair"]
-    assert repair["baseline_commit"]=="3c019a3f" and repair["baseline_engineering_version"]=="0.262.0"
-    assert repair["engineering_version"]=="0.263.0" and repair["field"]=="last_knowledge_policy_plan"
-    assert repair["immediate_clone_full_state_regression_present"] is True
-    assert repair["focused_checkpoint_replay_passed"]==4 and repair["focused_checkpoint_replay_failed"]==0
-    assert repair["shared_runtime_change"] is True and repair["checkpoint_schema_changed"] is False
-    assert repair["neural_or_learning_semantics_changed"] is False and repair["B0_B5_changed"] is False and repair["horizons_changed"] is False
-    assert repair["scientific_panel_runs"]==0 and repair["v3_981xx_reuse_or_reassessment_authorized"] is False
-    assert repair["full_validation_status"] in {"PENDING","COMPLETE_PASSED"}
-    if repair["full_validation_status"]=="PENDING":
-        assert repair["status"]=="IMPLEMENTED_FULL_VALIDATION_PENDING"
-        assert p["next_p0"]=="COMPLETE_IMPACT_REQUIRED_FULL_THEN_PREREGISTER_FRESH_EXACT_BRANCH"
-        assert p["selection_gate_status"]=="HOLD_CLONE_PARITY_REPAIR_FULL_VALIDATION_PENDING"
-    else:
-        assert repair["status"]=="SUPPORTED_FULL_VALIDATED"
-        assert p["next_p0"]=="PREREGISTER_FRESH_EXACT_FIRST_WRITE_BRANCH_AFTER_CLONE_PARITY_REPAIR"
-        assert p["selection_gate_status"]=="HOLD_V3_INVALID_FRESH_REPLACEMENT_TARGET_REQUIRED"
+    assert set(q)=={"B0","B1","B2","B3","B4","B5"}
+    assert "cumulative accounting" in q["B0"] and "GLOBAL CANONICAL INTENT" in q["B2"]
+    assert "same B2 owner" in q["B3"] and "same B2 owner" in q["B4"]
+    ex=p["execution_contract"]
+    assert ex["max_workers_allowed"]==[0,16] and ex["seed_process_isolation"] is True
+    assert ex["partial_resume_or_rerun"] is False and ex["independent_raw_only_assessment"] is True
+    assert ex["finalization_order"]=="close-all-simulation-writers-before-atomic-partial-to-final-rename"
+    assert ex["result_subdir"]=="subject_vm_exact_first_write_learning_fitness_branch_v4"
+    assert p["selection_gate_status"]=="HOLD_V4_EXACT_BRANCH_EXECUTION_PENDING"
     assert p["catalytic_screening_status"]=="HOLD_SELECTION_GATE_OPEN"
-    # v3 execution/assessment is still exactly the invalid single-use history.
-    r=p["execution_result"]
-    assert r["status"]=="INVALID_FAIL_CLOSED_BRANCH_CLONE_IDENTITY" and r["source_commit"]=="7b1ee85dd1038f97c4af424ff179f7e16a9c0675"
-    assert r["final_seed_artifact_count"]==16 and r["partial_seed_count"]==0
-    assert r["independent_assessment_runs"]==1 and r["assessor_rc"]==0 and r["panel_status"]=="INVALID_FAIL_CLOSED"
-    assert r["evaluable_seed_count"]==0 and r["identified_seed_count"]==0 and r["invalid_seed_count"]==13
-    assert r["branch_created_seed_count"]==13 and r["no_first_write_opportunity_count"]==3
-    assert r["status_counts"]=={"INVALID_BRANCH_CLONE_IDENTITY":13,"CENSOR_NO_FIRST_WRITE_OPPORTUNITY":3}
-    assert r["panel_canonical_sha256"]=="aeca5ae76cccc2a7d70d0358de535b2b83d98575e4cd26120258b41afe24f757"
-    assert r["artifact_manifest_canonical_sha256"]=="caf61272a50203ba0619da64424ee2bafa042de7960b7627711e0bc7b00f95a2"
-    assert r["resume_or_rerun_authorized"] is False and r["reassessment_authorized"] is False
-    assert r["scientific_verdict"]=="NONE_INVALID_FAIL_CLOSED_BEFORE_B2_B4"
-    prereg_evid="EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION"
-    panel_evid="EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PANEL"
-    audit_evid="EVID-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT"
-    repair_evid="EVID-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR"
-    repair_dec="DEC-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR"
-    assert evidence[prereg_evid]["status"]=="FROZEN_V3_CUMULATIVE_TICK_FIRST_WRITE_FRESH_TARGET_NO_EXECUTION"
-    assert evidence[panel_evid]["status"]=="COMPLETE_INVALID_FAIL_CLOSED_BRANCH_CLONE_IDENTITY" and result_doc in evidence[panel_evid]["artifacts"]
-    assert evidence[audit_evid]["status"]=="COMPLETE_CLONE_LAST_KNOWLEDGE_POLICY_PLAN_PARITY_GAP_CONFIRMED_REPAIR_REQUIRED"
-    assert panel_source in evidence[audit_evid]["artifacts"] and decisions["DEC-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT"]["source_doc"]==audit_source
-    assert evidence[repair_evid]["class"]=="IMPLEMENTATION_TEST" and evidence[repair_evid]["simulation_runs"]==0
-    assert evidence[repair_evid]["engineering_version"]=="0.263.0" and evidence[repair_evid]["focused_checkpoint_replay_passed"]==4
-    assert evidence[repair_evid]["full_validation_status"] in {"PENDING","COMPLETE_PASSED"}
-    assert decisions[repair_dec]["source_doc"]==source and repair_dec in manifest["active_decision_ids"]
-    assert decisions[repair_dec]["status"] in {"ENGINEERING_REPAIR_IMPLEMENTED_FULL_VALIDATION_PENDING","ENGINEERING_REPAIR_SUPPORTED_FULL_VALIDATED_FRESH_TARGET_REQUIRED"}
-    assert decisions["DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION"]["source_doc"]==prereg_source
+    assert p["next_p0"]=="EXECUTE_FRESH_EXACT_FIRST_WRITE_BRANCH_LEARNING_FITNESS_MEDIATION_V4"
+    target=_json(target_path)
+    assert target["canonical_sha256"]==target_sha and target["study_id"]==exp_id and target["parent_experiment_id"]==parent
+    assert target["runtime_baseline_version"]=="0.263.0" and len(target["source_identity"])==45
+    assert target["panel"]["seeds"]==list(range(98201,98217))
+    assert target["panel"]["source_search_ticks"]==128 and target["panel"]["branch_followup_ticks"]==256
+    assert target["mechanical_preflight"]["preregistration_simulation_runs"]==0
+    assert target["mechanical_preflight"]["synthetic_and_finalization_tests_passed"]==21
+    assert target["mechanical_preflight"]["trusted_clone_parity_repair_full_validated"] is True
+    assert target["fresh_seed_audit"]["candidate_seeds"]==list(range(98201,98217))
+    assert target["fresh_seed_audit"]["collisions"]==[] and target["fresh_seed_audit"]["all_candidate_seeds_unused"] is True
+    for item in target["source_identity"]:
+        path=ROOT/item["path"]
+        assert path.is_file() and hashlib.sha256(path.read_bytes()).hexdigest()==item["sha256"]
+    assert hashlib.sha256((ROOT/target_path).read_bytes()).hexdigest()==target_file_sha
+    evid="EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PREREGISTRATION"
+    dec="DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PREREGISTRATION"
+    assert evidence[evid]["status"]=="FROZEN_V4_REPAIRED_CLONE_FRESH_TARGET_NO_EXECUTION"
+    assert evidence[evid]["simulation_runs"]==0 and evidence[evid]["target_identity"]==target_sha and evidence[evid]["target_file_sha256"]==target_file_sha
+    assert evidence[evid]["source_identity_count"]==45 and evidence[evid]["runtime_baseline_version"]=="0.263.0"
+    assert evidence[evid]["result_root_absent_at_preregistration"] is True
+    assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_V4_REPAIRED_CLONE_EXECUTION_SEPARATE_UNIT"
+    assert decisions[dec]["source_doc"]==source and dec in manifest["active_decision_ids"]
     issue=next(x for x in hypotheses["issues"] if x["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"] in {"ACTIVE_V3_CLONE_PARITY_REPAIRED_FULL_VALIDATION_PENDING","ACTIVE_V3_CLONE_PARITY_REPAIRED_FRESH_TARGET_REQUIRED"}
+    assert issue["status"]=="ACTIVE_V4_REPAIRED_CLONE_FRESH_TARGET_FROZEN_EXECUTION_PENDING"
     by={x["id"]:x for x in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="V3_INVALID_REPAIR_DOES_NOT_CREATE_EXPOSURE_VERDICT"
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="SHARED_RUNTIME_CLONE_PARITY_GAP_REPAIRED_NO_NEURAL_OWNER_CHANGE"
-    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="VALUE_NEUTRAL_CLONE_PARITY_REPAIR_NO_VALUE_CHANGE"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"] in {"SELECTION_HOLD_CLONE_PARITY_REPAIR_FULL_AND_FRESH_TARGET_REQUIRED","SELECTION_HOLD_FRESH_EXACT_BRANCH_REQUIRED"}
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"] in {"CLONE_IMMEDIATE_FULL_STATE_PARITY_REPAIRED_FULL_PENDING","CLONE_IMMEDIATE_FULL_STATE_PARITY_REPAIRED_FRESH_TARGET_REQUIRED"}
+    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="FRESH_V4_REPAIRED_CLONE_TARGET_FROZEN_NO_EXPOSURE_VERDICT"
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="V4_EXISTING_LEARNING_OWNER_REPAIRED_CLONE_RUNTIME_NO_NEW_NEURAL_OWNER"
+    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="VALUE_NEUTRAL_V4_TARGET_FROZEN_NO_DESIGNER_FITNESS"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_V4_EXACT_BRANCH_EXECUTION_PENDING"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="V4_B0_B1_IDENTIFIABILITY_FROZEN_FRESH_EXECUTION_PENDING"
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:
     ledger = _json("state/hypothesis_ledger.json")
