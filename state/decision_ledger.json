@@ -3643,6 +3643,19 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-PREREGISTRATION"
       ],
       "next_p0": "EXECUTE_FRESH_BOUNDED_MULTI_TICK_SAMPLED_ACTION_DIVERGENCE_TRACE_V3"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PANEL",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3",
+      "status": "DIAGNOSTIC_COMPLETE_TREATED_OWNER_ACTION_MANIFESTATION_FRESH_INTEGRATED_SELECTION_RETURN_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.369_full_fd_bounded_action_trace_v3结果与下一步.md",
+      "decision": "Freeze V3 as successful bounded Action-owner localization: 5/16 fresh worlds crossed sampled Action/canonical intent within the predeclared 16-tick horizon, and all 5 first Action owners were the treated owner with 0 cross-owner/mixed first. Keep 11 bounded no-Action worlds as non-Selection results, preserve same-owner B2, and do not infer distributed mediation from intermediate cross-owner logit differences. The cheapest next step is a zero-Simulation source-first review for returning this observability boundary to a fresh integrated B2-B4 Selection target; latent ownership/correlated mutation remain unadmitted.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PANEL",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-V1-PANEL"
+      ],
+      "next_p0": "REVIEW_FRESH_INTEGRATED_SAMPLED_POLICY_SELECTION_RETURN_AFTER_ACTION_OWNER_LOCALIZATION"
     }
   ]
 }

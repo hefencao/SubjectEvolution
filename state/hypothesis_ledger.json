@@ -4124,14 +4124,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_FRESH_BOUNDED_ACTION_TRACE_V3_TARGET_FROZEN_EXECUTION_PENDING",
+      "status": "ACTIVE_ACTION_OWNER_IDENTIFIED_FRESH_INTEGRATED_SELECTION_RETURN_REVIEW_REQUIRED",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "B0_EXPOSURE_AND_TREATED_OWNER_LOGIT_EFFECT_SUPPORTED_BOUNDED_ACTION_TRACE_V3_PENDING",
-          "statement": "All 16 fresh worlds produced generation>=1 first-persistent-write opportunities; 11/16 showed an immediate treated-owner SubjectVM-logit effect, so write opportunity is not the present blocker.",
+          "status": "B0_EXPOSURE_AND_TREATED_OWNER_ACTION_MANIFESTATION_SUPPORTED_5_OF_16",
+          "statement": "All 16 fresh V3 worlds produced generation>=1 first-persistent-write opportunities; 5/16 crossed the sampled Action/canonical-intent boundary within the frozen horizon, so exposure/write opportunity is not the present integrated-Selection blocker.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
@@ -4190,15 +4190,16 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-PREREGISTRATION",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BOUNDED-ACTION-TRACE-CONTROLLER-TRANSPORT-REVIEW",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PREREGISTRATION"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PREREGISTRATION",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PANEL"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_SAMPLED_POLICY_OWNER_RETAINED_ACTION_FIRST_OWNER_V3_PENDING",
-          "statement": "In all 11 one-tick effects, the earliest divergent stable owner was exactly the treated owner at SubjectVM logits; no fresh cross-owner-first event was observed, but Action-level ownership remains untested because no sample crossed.",
+          "status": "EXISTING_SAMPLED_POLICY_OWNER_SUPPORTED_AT_ACTION_BOUNDARY_5_OF_5_NO_CROSS_OWNER_FIRST",
+          "statement": "All 5 V3 Action/intent crossings first manifested at the treated stable owner, with 0 cross-owner or mixed first. Intermediate cross-owner SubjectVM-logit differences can coexist, but current fresh evidence does not require a distributed or latent owner and same-owner B2 remains the scientific estimand.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4255,15 +4256,16 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-PREREGISTRATION",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BOUNDED-ACTION-TRACE-CONTROLLER-TRANSPORT-REVIEW",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PREREGISTRATION"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PREREGISTRATION",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PANEL"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "VALUE_NEUTRAL_BOUNDED_ACTION_TRACE_V3_TARGET_FROZEN",
-          "statement": "The completed trace remained read-only/value-neutral and introduced no designer reward, fitness feedback or semantic owner labels.",
+          "status": "VALUE_NEUTRAL_BOUNDED_ACTION_TRACE_COMPLETE_NO_VALUE_CHANGE",
+          "statement": "The completed V3 trace remained value-neutral and introduced no designer reward, fitness endpoint, semantic owner label or policy intervention.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4320,15 +4322,16 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-PREREGISTRATION",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BOUNDED-ACTION-TRACE-CONTROLLER-TRANSPORT-REVIEW",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PREREGISTRATION"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PREREGISTRATION",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PANEL"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_HOLD_BOUNDED_ACTION_TRACE_V3_EXECUTION_PENDING",
-          "statement": "Selection remains on hold: the one-tick trace deliberately contains no fitness/reproduction endpoint and has not yet observed an Action-level divergence.",
+          "status": "SELECTION_HOLD_ACTION_OWNER_IDENTIFIED_FITNESS_REPRODUCTION_NOT_TESTED",
+          "statement": "Selection remains HOLD: V3 resolved a bounded Action-owner identifiability prerequisite but deliberately contained no fitness/reproduction endpoint and therefore did not evaluate B3/B4 or lineage fitness.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4388,15 +4391,16 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-PREREGISTRATION",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BOUNDED-ACTION-TRACE-CONTROLLER-TRANSPORT-REVIEW",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PREREGISTRATION"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PREREGISTRATION",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PANEL"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "BOUNDED_MULTI_TICK_ACTION_IDENTIFIABILITY_V3_TARGET_FROZEN_EXECUTION_PENDING",
-          "statement": "One-tick causal localization is now coherent through SubjectVM→combined logits→probability/CDF; the remaining identifiability question is the first sampled Action/canonical-intent owner over a fixed short multi-tick horizon.",
+          "status": "BOUNDED_ACTION_OWNER_IDENTIFIED_FRESH_INTEGRATED_SELECTION_RETURN_REVIEW_NEXT",
+          "statement": "The previously blocking first-Action owner surface is now interpretable in fresh data: 5/5 crossings are treated-owner first, while per-owner policy sidecars expose intermediate cross-owner logits without conflating them with Action ownership. The next identifiability task is integrating this fail-closed observer into a fresh B2-B4 design.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4453,12 +4457,13 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-PREREGISTRATION",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BOUNDED-ACTION-TRACE-CONTROLLER-TRANSPORT-REVIEW",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PREREGISTRATION"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PREREGISTRATION",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PANEL"
           ],
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.364 closes the fresh one-tick policy-phase trace with 11/16 treated-owner SubjectVM-logit first effects, 0 cross-owner first and 0 Action/intent divergence. Next is a fresh fixed-horizon multi-tick Action-divergence trace, not a full Selection rerun."
+      "note": "v0.369 closes the fresh bounded Action-owner diagnostic: 5/16 Action/intent crossings, all 5 treated-owner first, 0 cross-owner/mixed first; 11 bounded no-Action worlds are not Selection negatives. Same-owner B2 stays unchanged. Next is zero-Simulation review for a fresh integrated Selection return, not another short trace or a latent-owner implementation."
     }
   ],
   "mechanism_proposals": [

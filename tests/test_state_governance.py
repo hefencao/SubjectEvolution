@@ -3752,7 +3752,38 @@ def test_v0367_full_fd_detached_controller_transport_review_is_frozen_and_scienc
     assert decisions[f"DEC-{rid}"]["status"]=="SOURCE_REVIEW_COMPLETE_FULL_FD_DETACHED_TRANSPORT_FRESH_REPLACEMENT_AUTHORIZED"
 
 
-def test_v0368_fresh_v3_bounded_action_trace_preregistration_is_active_and_target_exact() -> None:
+def test_v0368_fresh_v3_bounded_action_trace_preregistration_is_frozen_history_and_target_exact() -> None:
+    experiments={item["id"]:item for item in _json("state/experiment_registry.json")["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    rid="SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3"
+    target_rel="studies/d1z_subject_vm_sampled_policy_cross_owner_policy_phase_trace_v3/target.json"
+    target_identity="38239dd1eee2f839d65b1d8a937cf2ae2c6ab1902f8a7a670654f82e6f484640"
+    target_file_sha="a5adf9ad680f52a89bbd812c2c9444362e76f0cb4581514499808d65caeebe91"
+    evid=f"EVID-{rid}-PREREGISTRATION"; dec=f"DEC-{rid}-PREREGISTRATION"
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["type"]=="EXPERIMENT" and x["new_mechanism"] is False
+    assert x["parent_experiment_id"]=="SUBJECT-NN-SAMPLED-POLICY-BOUNDED-ACTION-TRACE-CONTROLLER-TRANSPORT-REVIEW"
+    assert pr["target_path"]==target_rel and pr["target_identity"]==target_identity and pr["target_file_sha256"]==target_file_sha
+    assert pr["runtime_baseline_version"]=="0.263.0" and pr["source_identity_count"]==43
+    assert pr["fresh_seed_family"]=="318xxx" and pr["fresh_seed_collisions"]==0
+    assert pr["structure_panel"]=={"static_positive_supply":59,"selected_count":24,"selected_unique_hashes":24,"selected_panel_sha256":"6cc50e2a3180156540fed9385932b808f82fd7663b0f25ed2d7129b3f691073b"}
+    assert pr["lineage_regressions"]=={"v3_key_helper_ast_exact_to_v2_count":14,"v2_science_protocol_exact":True,"shared_runtime_change":False}
+    ev=evidence[evid]
+    assert ev["status"]=="FROZEN_FRESH_BOUNDED_ACTION_TRACE_V3_NO_EXECUTION" and ev["simulation_runs"]==0
+    assert ev["target_identity"]==target_identity and ev["target_file_sha256"]==target_file_sha and ev["source_identity_count"]==43
+    assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_FRESH_BOUNDED_ACTION_TRACE_V3_EXECUTION_SEPARATE_UNIT"
+    target=ROOT/target_rel
+    assert hashlib.sha256(target.read_bytes()).hexdigest()==target_file_sha
+    payload=json.loads(target.read_text(encoding="utf-8"))
+    assert payload["canonical_sha256"]==target_identity and len(payload["source_identity"])==43
+    for item in payload["source_identity"]:
+        path=ROOT/item["path"]
+        assert path.is_file(),item["path"]
+        assert hashlib.sha256(path.read_bytes()).hexdigest()==item["sha256"],item["path"]
+
+
+def test_v0369_v3_bounded_action_trace_result_is_active_and_returns_to_integrated_review() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
@@ -3760,84 +3791,64 @@ def test_v0368_fresh_v3_bounded_action_trace_preregistration_is_active_and_targe
     decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
     hypotheses=_json("state/hypothesis_ledger.json")
     rid="SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3"
-    source="docs/迭代/v0.368_full_fd_bounded_action_trace_v3预注册.md"
-    target_rel="studies/d1z_subject_vm_sampled_policy_cross_owner_policy_phase_trace_v3/target.json"
-    target_identity="38239dd1eee2f839d65b1d8a937cf2ae2c6ab1902f8a7a670654f82e6f484640"
-    target_file_sha="a5adf9ad680f52a89bbd812c2c9444362e76f0cb4581514499808d65caeebe91"
-    next_p0="EXECUTE_FRESH_BOUNDED_MULTI_TICK_SAMPLED_ACTION_DIVERGENCE_TRACE_V3"
-    evid=f"EVID-{rid}-PREREGISTRATION"; dec=f"DEC-{rid}-PREREGISTRATION"
+    source="docs/迭代/v0.369_full_fd_bounded_action_trace_v3结果与下一步.md"
+    result_doc="docs/results/SUBJECT_NN_SAMPLED_POLICY_BOUNDED_ACTION_TRACE_V3.md"
+    evid=f"EVID-{rid}-PANEL"; dec=f"DEC-{rid}-PANEL"
+    next_p0="REVIEW_FRESH_INTEGRATED_SAMPLED_POLICY_SELECTION_RETURN_AFTER_ACTION_OWNER_LOCALIZATION"
     assert experiments_doc["active_experiment_id"]==rid
     assert manifest["active_experiment_id"]==rid and manifest["active_iteration_source"]==source
     assert manifest["active_task"]=={
         "id":rid,
-        "status":"PREREGISTERED_FRESH_BOUNDED_ACTION_TRACE_V3_NO_EXECUTION",
-        "purpose":"Execute the frozen fresh 318xxx fixed 16-tick Action/intent trace from a clean prereg commit using full-FD detached transport; locate treated versus cross-owner first Action manifestation without reopening Selection.",
+        "status":"COMPLETE_DIAGNOSTIC_TREATED_OWNER_ACTION_MANIFESTATION_NO_CROSS_OWNER_FIRST",
+        "purpose":"Review how the now-identified treated-owner Action boundary should return to a fresh integrated sampled-policy B2-B4 Selection target without changing same-owner B2 or admitting new owner mechanisms.",
         "next_p0":next_p0,
     }
-    x=experiments[rid]; pr=x["protocol"]
-    assert x["type"]=="EXPERIMENT" and x["status"]=="PREREGISTERED_FRESH_BOUNDED_ACTION_TRACE_V3_NO_EXECUTION"
-    assert x["evidence_class"]=="PREREGISTRATION" and x["new_mechanism"] is False and x["source_doc"]==source
-    assert x["parent_experiment_id"]=="SUBJECT-NN-SAMPLED-POLICY-BOUNDED-ACTION-TRACE-CONTROLLER-TRANSPORT-REVIEW"
-    assert pr["target_path"]==target_rel and pr["target_identity"]==target_identity and pr["target_file_sha256"]==target_file_sha
-    assert pr["runtime_baseline_version"]=="0.263.0" and pr["source_identity_count"]==43
-    assert pr["fresh_seed_family"]=="318xxx" and pr["fresh_seed_collisions"]==0
-    assert pr["fresh_seed_groups"]["structure_candidate_seeds"]==list(range(318101,318125))
-    assert pr["fresh_seed_groups"]["world_seeds"]==list(range(318201,318217))
-    assert pr["fresh_seed_groups"]["assignment_seeds"]==list(range(318301,318317))
-    assert pr["structure_panel"]=={
-        "static_positive_supply":59,"selected_count":24,"selected_unique_hashes":24,
-        "selected_panel_sha256":"6cc50e2a3180156540fed9385932b808f82fd7663b0f25ed2d7129b3f691073b",
-    }
-    assert pr["source_search_contract"]["ticks_max"]==256
-    bc=pr["branch_contract"]
-    assert bc["treated_owner_count"]==1 and bc["trusted_clone_exact"] is True and bc["scoped_neutralization"] is True
-    assert bc["future_learning_enabled_both_branches"] is True and bc["post_intervention_ticks"]==16
-    assert bc["stop_on_first_sampled_action_or_canonical_intent_divergence"] is True and bc["no_horizon_extension_after_no_action"] is True
-    assert bc["same_owner_B2_preserved_for_future_selection"] is True
-    dc=pr["diagnostic_contract"]
-    assert dc["primary_endpoint"]=="first sampled Action or canonical intent divergence within 16 post-intervention ticks"
-    assert dc["bounded_no_action_status"]=="COMPLETE_NO_ACTION_DIVERGENCE_WITHIN_HORIZON" and dc["bounded_no_action_is_not_selection_negative"] is True
-    assert dc["no_selection_gate"] is True and dc["no_fitness_or_reproduction_endpoint"] is True and dc["no_cross_owner_divergence_auto_mediation"] is True
-    assert pr["lineage_regressions"]=={"v3_key_helper_ast_exact_to_v2_count":14,"v2_science_protocol_exact":True,"shared_runtime_change":False}
-    assert pr["mechanical_preflight"]=={"preregistration_simulation_runs":0,"synthetic_and_static_tests_passed":27,"static_candidate_positive_total":59,"selected_static_unique_count":24,"shared_runtime_change":False,"source_identity_count":43}
-    ec=pr["execution_contract"]
-    assert ec["world_count"]==16 and ec["max_workers_allowed"]==[0,16] and ec["formal_max_workers"]==16
-    assert ec["single_use_result_root"] is True and ec["single_use_assessment"] is True and ec["resume_or_rerun"] is False and ec["horizon_extension"] is False
-    tr=pr["operational_transport_contract"]
-    assert tr["launcher"]=="setsid -f bash -lc" and tr["outer_stdin"]=="/dev/null"
-    assert tr["outer_stdout_redirect_required"] is True and tr["outer_stderr_redirect_required"] is True
-    assert tr["independent_short_polling_only"] is True and tr["session_observe_for_controller_forbidden"] is True and tr["transport_scientific_identity"] is False
-    assert pr["result_root_absent_at_preregistration"] is True and pr["future_runner_log_dir_absent_at_preregistration"] is True and pr["future_controller_paths_absent_at_preregistration"] is True
-    assert pr["historical_317xxx_reuse"] is False and pr["historical_317xxx_partial_science_read"] is False and pr["historical_317xxx_reassessment"] is False
-    assert pr["same_owner_B2_preserved"] is True and pr["cross_owner_mediation_admitted"] is False
-    assert pr["selection_qualification"] is False and pr["baseline_promotion_authorized"] is False
-    assert pr["latent_ownership_mechanism_authorized"] is False and pr["correlated_mutation_mechanism_authorized"] is False
-    assert pr["selection_gate_status"]=="HOLD_FRESH_BOUNDED_ACTION_TRACE_V3_EXECUTION_PENDING" and pr["next_p0"]==next_p0
+    x=experiments[rid]; pr=x["protocol"]; er=pr["execution_result"]
+    assert x["status"]=="COMPLETE_DIAGNOSTIC_TREATED_OWNER_ACTION_MANIFESTATION_NO_CROSS_OWNER_FIRST"
+    assert x["evidence_class"]=="DEVELOPMENT_PROBE" and x["source_doc"]==source
+    assert er["status"]=="COMPLETE_DIAGNOSTIC" and er["source_commit"]=="a887bcccbc0aeebf8c3771b92ef90def15d9fab2"
+    assert er["requested_max_workers"]==er["resolved_max_workers"]==16 and er["outer_full_fd_detach"] is True
+    assert er["controller_rc"]==0 and er["controller_stderr_bytes"]==0 and er["assessor_rc"]==0
+    assert er["final_world_count"]==16 and er["partial_world_count"]==0 and er["observation_report_count"]==16 and er["world_manifest_count"]==16
+    assert er["child_stdout_log_count"]==16 and er["child_stderr_log_count"]==16 and er["nonempty_child_stderr_count"]==0
+    assert er["independent_assessment_runs"]==1 and er["complete_diagnostic_worlds"]==16 and er["censored_no_opportunity_worlds"]==0 and er["invalid_worlds"]==0
+    assert er["action_divergence_worlds"]==5 and er["bounded_no_action_divergence_worlds"]==11
+    assert er["action_divergence_layer_counts"]=={"canonical_intent":3,"sampled_action":2}
+    assert er["action_divergence_tick_offset_counts"]=={"0":1,"1":2,"2":1,"4":1}
+    assert er["treated_owner_action_first_worlds"]==5 and er["cross_owner_action_first_worlds"]==0 and er["mixed_owner_action_first_worlds"]==0
+    assert er["first_policy_layer_counts"]=={"subject_vm_logits":16}
+    assert er["first_policy_contains_treated_worlds"]==15 and er["first_policy_contains_cross_owner_worlds"]==6 and er["first_policy_cross_only_worlds"]==1
+    assert er["action_crossing_worlds_with_cross_owner_in_first_policy_set"]==3
+    assert er["panel_canonical_sha256"]=="ded2c87c4b7da233e78cfb49b6b881cc411631d9e568aa33844eabd64f45aa8a"
+    assert er["panel_file_sha256"]=="3a6fdca96faeeedb59a9e9f07d39f110f5ecad0fd179f5e63c928966ebca7eaf"
+    assert er["artifact_manifest_canonical_sha256"]=="a5a8d0d1c8f5a8602d0806f20bbf2a5ee3fbacad3c737c197646e8471dd13a0e"
+    assert er["artifact_manifest_file_sha256"]=="9a7dac56aa236b18bc252736d6a1315d3446960953feb6fbdbd4cda2ae221142"
+    assert er["controller_stdout_sha256"]=="d8eb1fac61e5cd61fe230e42a760b9e7f43d3760763038aa1ea61c891bb42da6"
+    assert er["controller_stderr_sha256"]=="e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    assert er["selection_qualification"] is False and er["baseline_promotion_authorized"] is False and er["distributed_mediation_claimed"] is False
+    assert er["same_owner_B2_changed"] is False and er["resume_or_rerun_authorized"] is False and er["reassessment_authorized"] is False and er["horizon_extension_authorized"] is False
+    assert pr["selection_gate_status"]=="HOLD_ACTION_OWNER_IDENTIFIED_FITNESS_REPRODUCTION_NOT_TESTED" and pr["next_p0"]==next_p0
     ev=evidence[evid]
-    assert ev["status"]=="FROZEN_FRESH_BOUNDED_ACTION_TRACE_V3_NO_EXECUTION" and ev["simulation_runs"]==0
-    assert ev["target_identity"]==target_identity and ev["target_file_sha256"]==target_file_sha and ev["source_identity_count"]==43
-    assert ev["fresh_seed_family"]=="318xxx" and ev["world_count"]==16 and ev["post_intervention_ticks"]==16
-    assert ev["static_positive_supply"]==59 and ev["synthetic_and_static_tests_passed"]==27 and ev["v3_key_helper_ast_exact_to_v2_count"]==14
-    assert ev["full_fd_detached_controller_required"] is True and ev["transport_scientific_identity"] is False
+    assert ev["status"]=="COMPLETE_DIAGNOSTIC_TREATED_OWNER_ACTION_MANIFESTATION_NO_CROSS_OWNER_FIRST"
+    assert ev["simulation_runs"]==16 and ev["complete_final_world_artifacts"]==16 and ev["partial_world_artifacts"]==0 and ev["independent_assessment_runs"]==1
+    assert ev["action_divergence_worlds"]==5 and ev["bounded_no_action_divergence_worlds"]==11
+    assert ev["treated_owner_action_first_worlds"]==5 and ev["cross_owner_action_first_worlds"]==0 and ev["mixed_owner_action_first_worlds"]==0
+    assert source in ev["artifacts"] and result_doc in ev["artifacts"]
     de=decisions[dec]
-    assert de["status"]=="PREREGISTRATION_COMPLETE_FRESH_BOUNDED_ACTION_TRACE_V3_EXECUTION_SEPARATE_UNIT" and de["next_p0"]==next_p0
+    assert de["status"]=="DIAGNOSTIC_COMPLETE_TREATED_OWNER_ACTION_MANIFESTATION_FRESH_INTEGRATED_SELECTION_RETURN_REVIEW_NEXT" and de["next_p0"]==next_p0
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_FRESH_BOUNDED_ACTION_TRACE_V3_TARGET_FROZEN_EXECUTION_PENDING"
+    assert issue["status"]=="ACTIVE_ACTION_OWNER_IDENTIFIED_FRESH_INTEGRATED_SELECTION_RETURN_REVIEW_REQUIRED"
     by={item["id"]:item for item in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_SAMPLED_POLICY_OWNER_RETAINED_ACTION_FIRST_OWNER_V3_PENDING"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_BOUNDED_ACTION_TRACE_V3_EXECUTION_PENDING"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="BOUNDED_MULTI_TICK_ACTION_IDENTIFIABILITY_V3_TARGET_FROZEN_EXECUTION_PENDING"
+    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="B0_EXPOSURE_AND_TREATED_OWNER_ACTION_MANIFESTATION_SUPPORTED_5_OF_16"
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_SAMPLED_POLICY_OWNER_SUPPORTED_AT_ACTION_BOUNDARY_5_OF_5_NO_CROSS_OWNER_FIRST"
+    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="VALUE_NEUTRAL_BOUNDED_ACTION_TRACE_COMPLETE_NO_VALUE_CHANGE"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_ACTION_OWNER_IDENTIFIED_FITNESS_REPRODUCTION_NOT_TESTED"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="BOUNDED_ACTION_OWNER_IDENTIFIED_FRESH_INTEGRATED_SELECTION_RETURN_REVIEW_NEXT"
     for item in by.values(): assert evid in item["evidence_ids"]
     proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}
     assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY"
     assert proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"]=="HYPOTHESIS_ONLY"
-    target=ROOT/target_rel
-    assert hashlib.sha256(target.read_bytes()).hexdigest()==target_file_sha
-    payload=json.loads(target.read_text(encoding="utf-8"))
-    assert payload["canonical_sha256"]==target_identity and len(payload["source_identity"])==43
-    assert payload["structure_panel"]["selected_panel_sha256"]=="6cc50e2a3180156540fed9385932b808f82fd7663b0f25ed2d7129b3f691073b"
-    for item in payload["source_identity"]:
-        path=ROOT/item["path"]
-        assert path.is_file(),item["path"]
-        assert hashlib.sha256(path.read_bytes()).hexdigest()==item["sha256"],item["path"]
+    # Frozen V3 science/target remains exact after result closeout.
+    target=ROOT/"studies/d1z_subject_vm_sampled_policy_cross_owner_policy_phase_trace_v3/target.json"
+    assert hashlib.sha256(target.read_bytes()).hexdigest()=="a5adf9ad680f52a89bbd812c2c9444362e76f0cb4581514499808d65caeebe91"

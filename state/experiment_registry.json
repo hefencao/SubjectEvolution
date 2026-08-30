@@ -15673,12 +15673,12 @@
     {
       "id": "SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3",
       "type": "EXPERIMENT",
-      "status": "PREREGISTERED_FRESH_BOUNDED_ACTION_TRACE_V3_NO_EXECUTION",
-      "evidence_class": "PREREGISTRATION",
+      "status": "COMPLETE_DIAGNOSTIC_TREATED_OWNER_ACTION_MANIFESTATION_NO_CROSS_OWNER_FIRST",
+      "evidence_class": "DEVELOPMENT_PROBE",
       "new_mechanism": false,
       "purpose": "Execute a fresh fixed 16-tick sampled-policy Action/intent divergence trace to locate treated versus cross-owner first action manifestation after the treated-owner logit effect, using the full-FD detached operational transport without changing science.",
       "parent_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-BOUNDED-ACTION-TRACE-CONTROLLER-TRANSPORT-REVIEW",
-      "source_doc": "docs/迭代/v0.368_full_fd_bounded_action_trace_v3预注册.md",
+      "source_doc": "docs/迭代/v0.369_full_fd_bounded_action_trace_v3结果与下一步.md",
       "stop_conditions": [
         "Preregistration Simulation=0; formal execution is a separate governed unit from a clean prereg commit.",
         "Do not modify target or any of its 43 source identities after freeze.",
@@ -15917,14 +15917,79 @@
         "full_fd_detached_controller_required": true,
         "latent_ownership_mechanism_authorized": false,
         "correlated_mutation_mechanism_authorized": false,
-        "selection_gate_status": "HOLD_FRESH_BOUNDED_ACTION_TRACE_V3_EXECUTION_PENDING",
+        "selection_gate_status": "HOLD_ACTION_OWNER_IDENTIFIED_FITNESS_REPRODUCTION_NOT_TESTED",
         "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
-        "next_p0": "EXECUTE_FRESH_BOUNDED_MULTI_TICK_SAMPLED_ACTION_DIVERGENCE_TRACE_V3"
+        "next_p0": "REVIEW_FRESH_INTEGRATED_SAMPLED_POLICY_SELECTION_RETURN_AFTER_ACTION_OWNER_LOCALIZATION",
+        "execution_result": {
+          "status": "COMPLETE_DIAGNOSTIC",
+          "source_commit": "a887bcccbc0aeebf8c3771b92ef90def15d9fab2",
+          "requested_max_workers": 16,
+          "resolved_max_workers": 16,
+          "outer_full_fd_detach": true,
+          "launcher_return_ms": 1,
+          "controller_rc": 0,
+          "controller_stdout_bytes": 199,
+          "controller_stderr_bytes": 0,
+          "final_world_count": 16,
+          "partial_world_count": 0,
+          "observation_report_count": 16,
+          "world_manifest_count": 16,
+          "child_stdout_log_count": 16,
+          "child_stderr_log_count": 16,
+          "nonempty_child_stderr_count": 0,
+          "independent_assessment_runs": 1,
+          "assessor_rc": 0,
+          "complete_diagnostic_worlds": 16,
+          "censored_no_opportunity_worlds": 0,
+          "invalid_worlds": 0,
+          "action_divergence_worlds": 5,
+          "bounded_no_action_divergence_worlds": 11,
+          "action_divergence_layer_counts": {
+            "canonical_intent": 3,
+            "sampled_action": 2
+          },
+          "action_divergence_tick_offset_counts": {
+            "0": 1,
+            "1": 2,
+            "2": 1,
+            "4": 1
+          },
+          "treated_owner_action_first_worlds": 5,
+          "cross_owner_action_first_worlds": 0,
+          "mixed_owner_action_first_worlds": 0,
+          "first_policy_layer_counts": {
+            "subject_vm_logits": 16
+          },
+          "first_policy_contains_treated_worlds": 15,
+          "first_policy_contains_cross_owner_worlds": 6,
+          "first_policy_cross_only_worlds": 1,
+          "action_crossing_worlds_with_cross_owner_in_first_policy_set": 3,
+          "panel_canonical_sha256": "ded2c87c4b7da233e78cfb49b6b881cc411631d9e568aa33844eabd64f45aa8a",
+          "panel_file_sha256": "3a6fdca96faeeedb59a9e9f07d39f110f5ecad0fd179f5e63c928966ebca7eaf",
+          "artifact_manifest_canonical_sha256": "a5a8d0d1c8f5a8602d0806f20bbf2a5ee3fbacad3c737c197646e8471dd13a0e",
+          "artifact_manifest_file_sha256": "9a7dac56aa236b18bc252736d6a1315d3446960953feb6fbdbd4cda2ae221142",
+          "controller_stdout_sha256": "d8eb1fac61e5cd61fe230e42a760b9e7f43d3760763038aa1ea61c891bb42da6",
+          "controller_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "all_manifest_entries_verified": true,
+          "all_branch_boundary_integrity_verified": true,
+          "selection_qualification": false,
+          "baseline_promotion_authorized": false,
+          "distributed_mediation_claimed": false,
+          "latent_ownership_mechanism_admitted": false,
+          "correlated_mutation_mechanism_admitted": false,
+          "same_owner_B2_changed": false,
+          "resume_or_rerun_authorized": false,
+          "reassessment_authorized": false,
+          "horizon_extension_authorized": false,
+          "scientific_interpretation": "Fresh bounded Action trace produced 5/16 Action/intent crossings, all 5 first at the treated owner and 0 cross-owner first. Eleven worlds completed the frozen horizon without Action divergence and are not Selection negatives. Intermediate cross-owner subject_vm_logits can coexist, but do not establish cross-owner causal ownership.",
+          "next_p0": "REVIEW_FRESH_INTEGRATED_SAMPLED_POLICY_SELECTION_RETURN_AFTER_ACTION_OWNER_LOCALIZATION"
+        }
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PREREGISTRATION"
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PANEL"
       ],
-      "result_summary": "Fresh 318xxx V3 target is frozen with the V2 science contract unchanged and full-FD detach isolated as operational transport; no Simulation or assessment has run. Selection and new owner mechanisms remain HOLD."
+      "result_summary": "Formal fresh 318xxx V3 completed 16/16 with one-shot raw-only assessment: 5/16 crossed sampled Action/canonical intent within the frozen 16-tick horizon, all 5 first Action owners were the treated owner, 0 cross-owner/mixed first, and 11/16 completed with bounded no-Action status. Action-owner identifiability is now sufficient to return to a zero-Simulation fresh integrated Selection source review; Selection itself remains HOLD."
     }
   ]
 }
