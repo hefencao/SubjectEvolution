@@ -11512,12 +11512,12 @@
     {
       "id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3",
       "type": "EXPERIMENT",
-      "status": "PREREGISTERED_LAYERED_PREDEATH_PERSISTENT_FIRST_WRITE_FRESH_TARGET_NO_EXECUTION",
-      "evidence_class": "PREREGISTRATION",
+      "status": "COMPLETE_NOT_QUALIFIED_VALID_INTEGRATED_PANEL_ZERO_IDENTIFIED_PAIRS_SOURCE_REVIEW_REQUIRED",
+      "evidence_class": "DEVELOPMENT_PROBE",
       "new_mechanism": false,
       "purpose": "Freeze a fresh V3 integrated Selection target using v0.338-admitted layered pre-death observation: returned ordinary feedback-plasticity batch/accounting remains exact runtime provenance while B0 causal treatment is the first actual persistent float32 learned-state mutation. Primary 32-arm Selection science and B2-B4 remain unchanged; formal execution is a separate governed unit.",
       "parent_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
-      "source_doc": "docs/迭代/v0.339_layered_persistent_first_write_integrated_Selection资格预注册.md",
+      "source_doc": "docs/迭代/v0.340_layered_persistent_write_integrated_Selection资格结果.md",
       "stop_conditions": [
         "Preregistration Simulation runs=0; do not execute any of the 32 formal primary arms in this commit.",
         "Do not reuse, resume, rerun, assess or scientifically reinterpret halted V1/V2 partial artifacts or their executed identity families.",
@@ -11730,14 +11730,109 @@
         "result_root_absent_at_preregistration": true,
         "future_runner_log_dir": "/tmp/subjectevolution_v0340_execution",
         "future_runner_log_dir_absent_at_preregistration": true,
-        "selection_gate_status": "HOLD_LAYERED_PERSISTENT_WRITE_TARGET_FROZEN_EXECUTION_PENDING",
+        "selection_gate_status": "HOLD_NOT_QUALIFIED_VALID_INTEGRATED_PANEL_SOURCE_REVIEW_REQUIRED",
         "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
-        "next_p0": "EXECUTE_FRESH_LAYERED_PERSISTENT_WRITE_INTEGRATED_SELECTION_V3"
+        "next_p0": "INTEGRATED_SELECTION_VALID_NON_SUPPORT_SOURCE_FIRST_REVIEW",
+        "execution_result": {
+          "status": "NOT_QUALIFIED_OR_INCONCLUSIVE",
+          "source_commit": "e87767c3cfc8775e6a62430ea6c7c1f93e72444b",
+          "source_branch": "evolve-subject/selection-integrated-v3",
+          "target_identity": "ef47cf2a6d082080d847df1ad572c0c2c9a42bc308330229ce20cf2ddb0ad25b",
+          "target_file_sha256": "6fc41aed4998fd0a58a760f18aac89cabaae4d017b974e2c38965b783795e4e2",
+          "requested_max_workers": 16,
+          "resolved_max_workers": 16,
+          "runner_rc": 0,
+          "final_arm_artifact_count": 32,
+          "partial_arm_count": 0,
+          "final_raw_report_count": 32,
+          "final_arm_manifest_count": 32,
+          "controller_stdout_sha256": "c87f73cc5e9103731a50e70f7132a4740db7e8ee539daa54a906d563affc204a",
+          "controller_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "independent_assessor_invoked": true,
+          "independent_assessment_runs": 1,
+          "assessor_rc": 0,
+          "assessor_stdout_sha256": "98f51a906b0b7964cb7468a8ea3ebaccb28dadf5861a5249bbac7d344fcf0bc6",
+          "assessor_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "panel_status": "NOT_QUALIFIED_OR_INCONCLUSIVE",
+          "repeatable_across_fresh_structure_panels": false,
+          "selection_qualification": false,
+          "identified_pair_count": 0,
+          "invalid_block_count": 0,
+          "invalid_branch_count": 0,
+          "P1_supported": false,
+          "P2_supported": false,
+          "sampled_pair_gate_summary": {
+            "P1_14_15": {
+              "primary_C_H1_recurrence": false,
+              "identity_heredity_contribution": true,
+              "exact_persistent_write_colocalization": true,
+              "cohort_A_C_H1": 0.25,
+              "cohort_B_C_H1": -0.25,
+              "A_branch_evaluable": 3,
+              "B_branch_evaluable": 2,
+              "A_branch_identified": 1,
+              "B_branch_identified": 1
+            },
+            "P1_18_19": {
+              "primary_C_H1_recurrence": true,
+              "identity_heredity_contribution": false,
+              "exact_persistent_write_colocalization": false,
+              "cohort_A_C_H1": -0.75,
+              "cohort_B_C_H1": -0.25,
+              "cohort_A_DeltaH": -0.4166666666666667,
+              "cohort_B_DeltaH": 0.0
+            },
+            "P2_0_1": {
+              "primary_C_H1_recurrence": false,
+              "identity_heredity_contribution": false,
+              "exact_persistent_write_colocalization": false,
+              "cohort_A_C_H1": 0.16666666666666669,
+              "cohort_B_C_H1": -0.25
+            },
+            "P2_16_17": {
+              "primary_C_H1_recurrence": false,
+              "identity_heredity_contribution": false,
+              "exact_persistent_write_colocalization": false,
+              "cohort_A_C_H1": 0.0,
+              "cohort_B_C_H1": -0.04166666666666667
+            }
+          },
+          "selected_side_branch_status_counts": {
+            "CENSOR_NO_GENERATION1_FIRST_WRITE_OPPORTUNITY": 59,
+            "BRANCH_COMPLETE_ASSESSMENT_NOT_RUN": 5
+          },
+          "selected_side_branch_record_count": 64,
+          "branch_complete_count": 5,
+          "no_generation1_first_persistent_write_opportunity_count": 59,
+          "anchor_tick_min": 33,
+          "anchor_tick_max": 108,
+          "all_complete_branches_panel_pair_side": "P1 pair (14,15) structure side 14",
+          "panel_canonical_sha256": "9a5dc7a5e04c408e42850c33925b682476f5b842afd0040a90daa98856d88f88",
+          "panel_file_sha256": "7fbb0b4b1e64716e329eb17524c594ccfb3b7e98ae1752aecc60656f1bc0b01f",
+          "artifact_manifest_canonical_sha256": "3898f498284616c6d0ad3c9516dd402bd22551c0de5d3be126e7b5c92a60f879",
+          "artifact_manifest_file_sha256": "2f79b37ca03ad4e426c9095ba98ea10e9b00730c8a53f9ad232520dc7577befe",
+          "historical_effect_threshold_applied": false,
+          "all_predeclared_blocks_used": true,
+          "mediation_opportunity_primary_censor": false,
+          "observer_feedback_to_subject": false,
+          "designer_fitness_or_reward": false,
+          "catalytic_qualification": false,
+          "quantized_nonpersistent_full_panel_rate_reconstructable": false,
+          "resume_or_rerun_authorized": false,
+          "reassessment_authorized": false,
+          "horizon_extension_authorized": false,
+          "rescue_seed_authorized": false,
+          "pair_replacement_authorized": false,
+          "scientific_verdict": "VALID_INTEGRATED_SELECTION_NOT_QUALIFIED_ZERO_IDENTIFIED_PAIRS",
+          "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_selection_integrated_colocalization_v3",
+          "next_p0": "INTEGRATED_SELECTION_VALID_NON_SUPPORT_SOURCE_FIRST_REVIEW"
+        }
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PREREGISTRATION"
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL"
       ],
-      "result_summary": "Fresh V3 integrated Selection target frozen with layered pre-death batch/accounting provenance and first-persistent float32 learned-state B0. 62 source identities, 28 fresh seeds, 28/28 synthetic tests, Simulation=0. Selection/catalytic remain HOLD pending separate formal execution."
+      "result_summary": "Fresh V3 completed mechanically with 32/32 final arms, zero partial/invalid blocks/invalid branches and one independent assessment. Panel is NOT_QUALIFIED_OR_INCONCLUSIVE with 0/4 identified sampled pairs: P1 (14,15) has aligned heredity + persistent-write mediation but opposite-sign primary recurrence; P1 (18,19) has primary recurrence but no recurrent heredity/mediation; P2 sampled pairs lack primary recurrence. 59/64 selected-side branch records have no generation>=1 first-persistent-write opportunity. No rerun/rescue; source-first result review required."
     }
   ]
 }

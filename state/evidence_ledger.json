@@ -5761,6 +5761,39 @@
         "EVID-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
         "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-EXECUTION-HALTED"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL",
+      "experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3",
+      "class": "DEVELOPMENT_PROBE",
+      "status": "VALID_PANEL_NOT_QUALIFIED_ZERO_IDENTIFIED_PAIRS",
+      "summary": "Fresh layered V3 formal panel completed 32/32 with zero invalid blocks/branches. Independent assessor finds 0/4 identified sampled pairs and no repeatability across P1/P2. P1 (14,15) has aligned heredity + persistent-write mediation but opposite primary directions; P1 (18,19) has primary recurrence without recurrent heredity/mediation; P2 sampled pairs lack primary recurrence.",
+      "artifacts": [
+        "docs/迭代/v0.340_layered_persistent_write_integrated_Selection资格结果.md",
+        "docs/results/SUBJECT_NN_SELECTION_INTEGRATED_COLOCALIZATION_V3_NOT_QUALIFIED.md",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_selection_integrated_colocalization_v3"
+      ],
+      "target_identity": "ef47cf2a6d082080d847df1ad572c0c2c9a42bc308330229ce20cf2ddb0ad25b",
+      "panel_canonical_sha256": "9a5dc7a5e04c408e42850c33925b682476f5b842afd0040a90daa98856d88f88",
+      "panel_file_sha256": "7fbb0b4b1e64716e329eb17524c594ccfb3b7e98ae1752aecc60656f1bc0b01f",
+      "artifact_manifest_canonical_sha256": "3898f498284616c6d0ad3c9516dd402bd22551c0de5d3be126e7b5c92a60f879",
+      "artifact_manifest_file_sha256": "2f79b37ca03ad4e426c9095ba98ea10e9b00730c8a53f9ad232520dc7577befe",
+      "simulation_runs": 32,
+      "complete_final_arm_artifacts": 32,
+      "partial_arm_artifacts": 0,
+      "independent_assessment_runs": 1,
+      "invalid_block_count": 0,
+      "invalid_branch_count": 0,
+      "identified_pair_count": 0,
+      "selection_qualification": false,
+      "catalytic_qualification": false,
+      "result": "VALID_NOT_QUALIFIED; 32 final/0 partial; 0 invalid blocks/branches; 0/4 identified pairs; selected-side persistent-write opportunity sparse 5/64 complete branches.",
+      "claim_boundary": "Valid fresh integrated Selection non-support. No target rescue/rerun, no posthoc pair selection, no chronic Learning reinterpretation, no catalytic qualification.",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW"
+      ],
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_selection_integrated_colocalization_v3"
     }
   ]
 }

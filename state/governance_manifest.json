@@ -68,12 +68,12 @@
   "active_task": {
     "id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3",
     "type": "EXPERIMENT",
-    "status": "PREREGISTERED_LAYERED_PREDEATH_PERSISTENT_FIRST_WRITE_FRESH_TARGET_NO_EXECUTION",
-    "purpose": "Fresh V3 integrated Selection target frozen with layered pre-death batch/accounting provenance + first-persistent float32 learned-state B0; formal execution is a separate governed unit. Selection/catalytic HOLD."
+    "status": "COMPLETE_NOT_QUALIFIED_VALID_INTEGRATED_PANEL_ZERO_IDENTIFIED_PAIRS_SOURCE_REVIEW_REQUIRED",
+    "purpose": "Fresh V3 integrated Selection panel is mechanically valid but not qualified: 0/4 identified pairs, zero invalid blocks/branches. Next legal action is zero-Simulation valid-non-support source review; rerun/rescue forbidden. Selection/catalytic HOLD."
   },
   "active_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.339_layered_persistent_first_write_integrated_Selection资格预注册.md",
+  "active_iteration_source": "docs/迭代/v0.340_layered_persistent_write_integrated_Selection资格结果.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -303,7 +303,8 @@
     "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION",
     "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-EXECUTION-HALTED",
     "DEC-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
-    "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PREREGISTRATION"
+    "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PREREGISTRATION",
+    "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

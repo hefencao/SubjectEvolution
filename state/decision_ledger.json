@@ -3303,6 +3303,17 @@
       ],
       "source_doc": "docs/迭代/v0.339_layered_persistent_first_write_integrated_Selection资格预注册.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL",
+      "status": "VALID_INTEGRATED_SELECTION_PANEL_NOT_QUALIFIED_SOURCE_REVIEW_REQUIRED",
+      "decision": "Accept the frozen V3 result as valid scientific non-support: zero mechanical invalidity, but no prospectively sampled pair co-localizes recurrent primary structure fitness effect, identity-heredity contribution and aligned first-persistent-write Learning→fitness mediation across cohorts/panels. Do not rerun/rescue/extend/select pairs from this panel. Observer identifiability is no longer the main blocker. Next unit is zero-Simulation source-first review comparing selection-pressure/direction stability against sparse generation>=1 persistent-write exposure while keeping designer value/reproduction-specific reward forbidden. Selection/catalytic remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL",
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PREREGISTRATION"
+      ],
+      "source_doc": "docs/迭代/v0.340_layered_persistent_write_integrated_Selection资格结果.md",
+      "next_experiment_ids": []
     }
   ]
 }
