@@ -6214,6 +6214,46 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PANEL",
         "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2",
+      "evidence_class": "PREREGISTRATION",
+      "status": "FROZEN_PROTOCOL_EXACT_SAMPLED_POLICY_REPLICATION_V2_NO_EXECUTION",
+      "source_doc": "docs/迭代/v0.354_sampled_policy_write_colocalization_fresh_replication_v2资格预注册.md",
+      "simulation_runs": 0,
+      "target_path": "studies/d1z_subject_vm_sampled_policy_selection_write_colocalization_v2/target.json",
+      "target_identity": "f4634300fd1c464f25ec886c1c151c11dc5afdf10609a92a5178160d1b4c2e78",
+      "target_file_sha256": "322084c11a85c12a30544b3a6ff33272ed9c7425bf1520344c896633d24ee161",
+      "source_identity_count": 39,
+      "fresh_seed_count": 72,
+      "fresh_seed_collisions": 0,
+      "static_positive_supply": {
+        "P1": 65,
+        "P2": 59
+      },
+      "selected_panel_sha256": {
+        "P1": "b7fb7c2c2ff5249f45f9197e6ba3a954118ec382607078649693e3cd06a011a6",
+        "P2": "ca9bd6431d725fcf125006b855c2f169bc9e34fd9b8ae7e69eec6a4f2c2fbb76"
+      },
+      "synthetic_and_static_tests_passed": 29,
+      "protocol_exact_replication": true,
+      "shared_runtime_change": false,
+      "B2_B4_branch_included": false,
+      "selection_qualification": false,
+      "correlated_mutation_implementation_authorized": false,
+      "latent_ownership_implementation_authorized": false,
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_sampled_policy_selection_write_colocalization_v2",
+      "result_root_absent_at_preregistration": true,
+      "artifacts": [
+        "docs/迭代/v0.354_sampled_policy_write_colocalization_fresh_replication_v2资格预注册.md",
+        "studies/d1z_subject_vm_sampled_policy_selection_write_colocalization_v2/target.json",
+        "studies/d1z_subject_vm_sampled_policy_selection_write_colocalization_v2/fresh_seed_audit.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-WRITE-COLOCALIZATION-REPEATABILITY-REVIEW",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PANEL"
+      ]
     }
   ]
 }

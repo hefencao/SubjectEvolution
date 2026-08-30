@@ -3461,6 +3461,18 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PANEL"
       ],
       "next_p0": "PREREGISTER_FRESH_SAMPLED_POLICY_WRITE_COLOCALIZATION_REPLICATION_V2"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2",
+      "status": "PREREGISTRATION_COMPLETE_PROTOCOL_EXACT_REPLICATION_V2_EXECUTION_SEPARATE_UNIT",
+      "source_doc": "docs/迭代/v0.354_sampled_policy_write_colocalization_fresh_replication_v2资格预注册.md",
+      "decision": "Freeze protocol-exact sampled-policy replication v2 target f4634300… using fresh 135xxx identities only. Preserve v0.351 science, 24-structure panels, T=256 and the two-panel three-layer gate. Do not reuse v0.352 success identities, add B2-B4/local control, enlarge budget or admit correlated/latent-ownership mechanisms. Formal 32-arm execution is a separate governed unit.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-WRITE-COLOCALIZATION-REPEATABILITY-REVIEW"
+      ],
+      "next_p0": "EXECUTE_FRESH_SAMPLED_POLICY_WRITE_COLOCALIZATION_REPLICATION_V2"
     }
   ]
 }

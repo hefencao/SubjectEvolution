@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-WRITE-COLOCALIZATION-REPEATABILITY-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -13857,6 +13857,217 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-WRITE-COLOCALIZATION-REPEATABILITY-REVIEW"
       ],
       "result_summary": "Zero-simulation review treats v0.352 as mixed evidence: one fresh P2 three-layer co-localization counterexample but no two-panel repeatability because P1 lacks an upstream primary+heredity pair. Authorize one fresh same-protocol two-panel replication only; no pair reuse, B2-B4, source-superiority claim, correlated mutation or latent ownership."
+    },
+    {
+      "id": "SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2",
+      "type": "EXPERIMENT",
+      "status": "PREREGISTERED_PROTOCOL_EXACT_SAMPLED_POLICY_REPLICATION_V2_NO_EXECUTION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Protocol-exact fresh replication of v0.351/v0.352 sampled-policy primary+exact-heredity+generation1 first-persistent-write co-localization after the v0.353 mixed-result review; change identities only and require both new panels to support before any B2-B4 branch review.",
+      "parent_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-WRITE-COLOCALIZATION-REPEATABILITY-REVIEW",
+      "source_doc": "docs/迭代/v0.354_sampled_policy_write_colocalization_fresh_replication_v2资格预注册.md",
+      "stop_conditions": [
+        "Preregistration Simulation=0; formal 32-arm execution is a separate governed unit.",
+        "Do not modify target or any of its 39 source identities after freeze.",
+        "Do not reuse 133xxx identities or v0.352 pair (16,17); do not enlarge panel/horizon or add local-vs-sampled control.",
+        "Do not create B2-B4 branches, correlated mutation, latent ownership, de-novo enrichment, designer reward/value or Selection upgrade.",
+        "No formal partial resume/rerun/rescue/second assessment."
+      ],
+      "support_conditions": [
+        "135xxx is the first complete collision-free family after rejecting 134xxx exact-token collisions.",
+        "P1/P2 protocol-exact 24-candidate-seed static supply is 65/59 with first24 unique frozen structures.",
+        "v2 assess_block/assemble_panel/_subject_config are AST exact to v1; inherited primary/observer regressions remain exact; 29/29 prefreeze tests pass.",
+        "Target f4634300… freezes 39 source identities and 72 fresh identities with Simulation=0."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "protocol": {
+        "mode": "protocol-exact-fresh-sampled-policy-write-colocalization-replication-v2-preregistration",
+        "runtime_baseline_version": "0.263.0",
+        "target_path": "studies/d1z_subject_vm_sampled_policy_selection_write_colocalization_v2/target.json",
+        "target_identity": "f4634300fd1c464f25ec886c1c151c11dc5afdf10609a92a5178160d1b4c2e78",
+        "target_file_sha256": "322084c11a85c12a30544b3a6ff33272ed9c7425bf1520344c896633d24ee161",
+        "source_identity_count": 39,
+        "fresh_seed_count": 72,
+        "fresh_seed_collisions": 0,
+        "rejected_fresh_family": {
+          "family": "134xxx",
+          "exact_token_collision_examples": [
+            134114,
+            134128,
+            134144,
+            134307
+          ]
+        },
+        "fresh_seed_groups": {
+          "structure_candidates_P1": [
+            135101,
+            135102,
+            135103,
+            135104,
+            135105,
+            135106,
+            135107,
+            135108,
+            135109,
+            135110,
+            135111,
+            135112,
+            135113,
+            135114,
+            135115,
+            135116,
+            135117,
+            135118,
+            135119,
+            135120,
+            135121,
+            135122,
+            135123,
+            135124
+          ],
+          "structure_candidates_P2": [
+            135125,
+            135126,
+            135127,
+            135128,
+            135129,
+            135130,
+            135131,
+            135132,
+            135133,
+            135134,
+            135135,
+            135136,
+            135137,
+            135138,
+            135139,
+            135140,
+            135141,
+            135142,
+            135143,
+            135144,
+            135145,
+            135146,
+            135147,
+            135148
+          ],
+          "world": [
+            135201,
+            135202,
+            135203,
+            135204,
+            135205,
+            135206,
+            135207,
+            135208
+          ],
+          "assignment": [
+            135301,
+            135302,
+            135303,
+            135304,
+            135305,
+            135306,
+            135307,
+            135308
+          ],
+          "replacement": [
+            135401,
+            135402,
+            135403,
+            135404,
+            135405,
+            135406,
+            135407,
+            135408
+          ]
+        },
+        "structure_panels": {
+          "P1": {
+            "static_positive_supply": 65,
+            "selected_count": 24,
+            "selected_unique_hashes": 24,
+            "panel_sha256": "b7fb7c2c2ff5249f45f9197e6ba3a954118ec382607078649693e3cd06a011a6"
+          },
+          "P2": {
+            "static_positive_supply": 59,
+            "selected_count": 24,
+            "selected_unique_hashes": 24,
+            "panel_sha256": "ca9bd6431d725fcf125006b855c2f169bc9e34fd9b8ae7e69eec6a4f2c2fbb76"
+          }
+        },
+        "replication_contract": {
+          "protocol_exact_to_v0351": true,
+          "science_functions_ast_exact_to_v1": true,
+          "panel_count": 2,
+          "structures_per_panel": 24,
+          "world_blocks_per_panel": 4,
+          "assignments": [
+            "A",
+            "B"
+          ],
+          "cells": [
+            "H1",
+            "H0"
+          ],
+          "ticks": 256,
+          "sampled_policy_credit_source": true,
+          "B2_B4_branch": false,
+          "local_activity_control": false,
+          "successful_pair_reuse": false,
+          "overall_support": "both independent fresh panels each have at least one exact pair satisfying primary recurrence + exact heredity + A/B generation>=1 first-write opportunity"
+        },
+        "mechanical_preflight": {
+          "preregistration_simulation_runs": 0,
+          "synthetic_and_static_tests_passed": 29,
+          "source_identity_count": 39,
+          "shared_runtime_change": false
+        },
+        "execution_contract": {
+          "arm_count": 32,
+          "process_isolation": true,
+          "max_workers_allowed": [
+            0,
+            16
+          ],
+          "worker_count_scientific_identity": false,
+          "single_use_result_root": true,
+          "runner_scientific_assessment": false,
+          "independent_raw_only_assessment": true,
+          "single_use_assessment": true,
+          "resume_or_rerun": false,
+          "mechanical_completeness_before_assessment": {
+            "final_arms": 32,
+            "observation_reports": 32,
+            "arm_manifests": 32,
+            "partials": 0
+          }
+        },
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_sampled_policy_selection_write_colocalization_v2",
+        "result_root_absent_at_preregistration": true,
+        "future_runner_log_dir": "/tmp/subjectevolution_v0355_execution",
+        "future_runner_log_dir_absent_at_preregistration": true,
+        "shared_runtime_change": false,
+        "new_neural_capability": false,
+        "selection_qualification": false,
+        "sampled_policy_credit_superiority_assumed": false,
+        "correlated_mutation_mechanism_authorized": false,
+        "latent_ownership_mechanism_authorized": false,
+        "selection_gate_status": "HOLD_SAMPLED_POLICY_REPLICATION_V2_EXECUTION_PENDING",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "EXECUTE_FRESH_SAMPLED_POLICY_WRITE_COLOCALIZATION_REPLICATION_V2"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PREREGISTRATION"
+      ],
+      "result_summary": "Protocol-exact v2 target frozen only: 135xxx fresh family, P1/P2 static-positive supply 65/59, 24 unique selected structures each, 39 source identities, 72 fresh identities, 29/29 prefreeze tests, Simulation=0. Formal 32-arm execution remains separate; no B2-B4 or Selection result."
     }
   ]
 }

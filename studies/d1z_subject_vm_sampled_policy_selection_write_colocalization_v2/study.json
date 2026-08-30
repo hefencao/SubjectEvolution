@@ -1,0 +1,15 @@
+{
+  "study_id": "SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2",
+  "evidence_class": "PREREGISTRATION",
+  "parent_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-WRITE-COLOCALIZATION-REPEATABILITY-REVIEW",
+  "shared_runtime_change": false,
+  "sampled_policy_existing_owner_only": true,
+  "selection_qualification": false,
+  "exact_B0_B4_branch": false,
+  "correlated_mutation_mechanism": false,
+  "latent_ownership_mechanism": false,
+  "de_novo_enrichment": false,
+  "designer_fitness_or_reward": false,
+  "preregistration_simulation_runs": 0,
+  "protocol_exact_replication_of_v1": true
+}
