@@ -4124,14 +4124,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_EXACT_BRANCH_V2_OBSERVER_INVALID_FRESH_DETECTOR_REPLACEMENT_REQUIRED",
+      "status": "ACTIVE_V3_CUMULATIVE_TICK_FIRST_WRITE_TARGET_FROZEN_EXECUTION_PENDING",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "V2_NO_WRITE_CENSOR_INVALID_OBSERVER_NO_EXPOSURE_VERDICT",
-          "statement": "v2 16/16 no-write labels are not usable exposure evidence: the first-write detector reads a transient activation-local batch after two ordered internal activations have overwritten it. Actual 980xx first-write prevalence is unknown and cannot be reconstructed from frozen censor raws.",
+          "status": "FRESH_V3_CUMULATIVE_TICK_FIRST_WRITE_TARGET_FROZEN_NO_EXPOSURE_VERDICT",
+          "statement": "Fresh v3 restores valid whole-tick first-write observability but has not executed. No exposure/opportunity prevalence or mediation verdict exists before the fresh panel.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
@@ -4152,15 +4152,16 @@
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PANEL",
-            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT"
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT",
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "STUDY_LOCAL_FIRST_WRITE_OBSERVER_OWNER_GAP_IDENTIFIED_FRESH_TARGET_REQUIRED",
-          "statement": "B0 observer owner gap is localized: world-tick write occurrence must use cumulative feedback-plasticity accounting, while treated stable owners must be recovered from pre/post learned arrays. No SubjectVM owner/runtime mechanism is missing for this repair.",
+          "status": "V3_STUDY_LOCAL_FIRST_WRITE_OBSERVER_REPAIRED_NO_RUNTIME_OWNER_CHANGE",
+          "statement": "The identified gap was measurement ownership, not a SubjectVM learning owner. v3 uses cumulative accounting plus persistent stable-owner learned arrays and does not change shared runtime or neural mechanisms.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4179,15 +4180,16 @@
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PANEL",
-            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT"
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT",
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "NO_NEW_VALUE_VERDICT_OBSERVER_INVALID",
-          "statement": "Observer invalidation occurs before branch mediation and does not change the value-neutral contract or establish any value-system result.",
+          "status": "VALUE_NEUTRAL_V3_TARGET_FROZEN_NO_DESIGNER_FITNESS",
+          "statement": "v3 retains the value-neutral exact-branch contract with no designer fitness/reward or correct-Action feedback.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4206,15 +4208,16 @@
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PANEL",
-            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT"
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT",
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_HOLD_V2_OBSERVER_INVALID_FRESH_TARGET_REQUIRED",
-          "statement": "Selection remains HOLD because the exact Learning→fitness mediation target has not yet produced valid B0 opportunities under a correct observer.",
+          "status": "SELECTION_HOLD_V3_EXACT_BRANCH_EXECUTION_PENDING",
+          "statement": "Selection remains HOLD until the fresh v3 exact-branch panel validly tests Learning→fitness owner mediation.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4236,15 +4239,16 @@
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PANEL",
-            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT"
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT",
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "FIRST_WRITE_OBSERVER_IDENTIFIABILITY_DEFECT_CONFIRMED_REPAIR_STUDY_LOCAL",
-          "statement": "Identifiability defect confirmed: activation-local last_feedback_plasticity_batch cannot represent whole-world-tick write history when ordered internal microsteps overwrite it. The qualified cumulative-accounting + stable-owner state observer provides the replacement path.",
+          "status": "V3_B0_OBSERVER_IDENTIFIABILITY_REPAIRED_TARGET_FROZEN",
+          "statement": "The B0 observer defect is repaired preregistration-side: whole-tick accounting detects write occurrence and persistent owner-state differences recover the treated set; B2-B5 identifiability contract is unchanged.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4263,12 +4267,13 @@
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PANEL",
-            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT"
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT",
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.322 zero-simulation source audit: v2 no-write censors are observer-invalid, not exposure negative. Relevant runtime/base sources are identical to v0.303; ordered microstep=2 overwrites last_feedback_plasticity_batch with None after the ordinary activation. Next P0 is study-local detector repair + fresh preregistration only, using cumulative accounting + pre/post stable-owner learned deltas; no 979xx/980xx rerun, no B2-B5/horizon/runtime change."
+      "note": "v0.323 preregisters fresh v3 after repairing only the B0 observer lifecycle defect. Fresh 98101..98116, 128/256, 21/21 synthetic, simulation=0; B2-B5/runtime/network unchanged. Next legal action is separate v3 execution; 979xx/980xx remain retired; Selection/catalytic HOLD."
     }
   ],
   "mechanism_proposals": [

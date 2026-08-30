@@ -3112,6 +3112,17 @@
       ],
       "source_doc": "docs/迭代/v0.322_exact_first_write_detector_lifecycle_source-first审查.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION",
+      "status": "PREREGISTRATION_COMPLETE_V3_CUMULATIVE_TICK_FIRST_WRITE_EXECUTION_SEPARATE_UNIT",
+      "decision": "Freeze v3 with fresh 98101..98116 and the study-local cumulative-tick first-write detector repair. No Simulation in preregistration; no 979xx/980xx reuse; B2-B5, 128/256 and shared runtime/network remain unchanged. Formal execution may occur only from this target-freeze commit in a separate governed round with explicit --max-workers 0 or 16.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION",
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT"
+      ],
+      "source_doc": "docs/迭代/v0.323_first_write_detector_repair与fresh_exact_branch预注册.md",
+      "next_experiment_ids": []
     }
   ]
 }

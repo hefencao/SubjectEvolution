@@ -1,0 +1,27 @@
+{
+  "schema": "se-fresh-seed-audit-v3",
+  "candidate_seeds": [
+    98101,
+    98102,
+    98103,
+    98104,
+    98105,
+    98106,
+    98107,
+    98108,
+    98109,
+    98110,
+    98111,
+    98112,
+    98113,
+    98114,
+    98115,
+    98116
+  ],
+  "collisions": [],
+  "all_candidate_seeds_unused": true,
+  "audit_method": "exact alphanumeric-token scan over Git-tracked authority at clean HEAD a59a834af31e; SHA-hex substrings are not integer-token collisions",
+  "false_positive_hash_substrings_excluded": true,
+  "v1_979xx_reuse_forbidden": true,
+  "v2_980xx_reuse_forbidden": true
+}

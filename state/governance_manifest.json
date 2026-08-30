@@ -64,14 +64,14 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2",
+    "id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3",
     "type": "EXPERIMENT",
-    "status": "COMPLETE_INVALID_OBSERVER_AUDIT_FIRST_WRITE_DETECTOR_FRESH_TARGET_REQUIRED",
-    "purpose": "v2 posthoc source audit proves the first-write observer is lifecycle-invalid under ordered microsteps. 980xx artifacts stay frozen but have no scientific authority for opportunity/mediation; next legal unit is study-local detector repair plus fresh preregistration."
+    "status": "PREREGISTERED_V3_CUMULATIVE_TICK_FIRST_WRITE_FRESH_TARGET_NO_EXECUTION",
+    "purpose": "Fresh v3 exact first-write Learning→fitness target frozen after study-local B0 observer repair to cumulative whole-tick accounting + persistent stable-owner state recovery. B2-B5/runtime/horizons unchanged; execution is a separate governed round."
   },
-  "active_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2",
+  "active_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.322_exact_first_write_detector_lifecycle_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.323_first_write_detector_repair与fresh_exact_branch预注册.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -284,7 +284,8 @@
     "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-EXECUTION-HALTED",
     "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION",
     "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PANEL",
-    "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT"
+    "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT",
+    "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

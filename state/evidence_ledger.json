@@ -5142,6 +5142,48 @@
         "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PANEL",
         "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3",
+      "class": "PREREGISTRATION",
+      "status": "FROZEN_V3_CUMULATIVE_TICK_FIRST_WRITE_FRESH_TARGET_NO_EXECUTION",
+      "summary": "Fresh v3 target freezes only the B0 observer repair: cumulative whole-world-tick feedback-plasticity accounting determines write occurrence and exact pre/post stable-owner learned arrays recover treated owners. 21/21 pure synthetic/mechanical tests pass, v2→v3 scientific assessor AST and constants remain unchanged, fresh 98101..98116 collision audit is zero, result root absent, preregistration simulation=0.",
+      "artifacts": [
+        "docs/迭代/v0.323_first_write_detector_repair与fresh_exact_branch预注册.md",
+        "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v3/target.json",
+        "docs/迭代/v0.322_exact_first_write_detector_lifecycle_source-first审查.md",
+        "docs/results/SUBJECT_NN_EXACT_FIRST_WRITE_BRANCH_V2_DETECTOR_INVALID_AUDIT.md"
+      ],
+      "target_identity": "0779f4b52820e9c4d11493a19d7c99d504e2cba6bc25260661a21f821f9f1559",
+      "target_file_sha256": "fd645200f7b0200c3bc77b14d0eca6757681b4efb6b69b42a19b3832391d66a6",
+      "source_identity_count": 36,
+      "simulation_runs": 0,
+      "synthetic_and_finalization_tests_passed": 21,
+      "fresh_seeds": [
+        98101,
+        98102,
+        98103,
+        98104,
+        98105,
+        98106,
+        98107,
+        98108,
+        98109,
+        98110,
+        98111,
+        98112,
+        98113,
+        98114,
+        98115,
+        98116
+      ],
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_exact_first_write_learning_fitness_branch_v3",
+      "claim_boundary": "Preregistration only. Repairs measurement of B0 first-write opportunity without adding neural learning capability or changing B2-B5/horizons/runtime. Does not qualify Learning→fitness mediation, Selection, or catalytic screening until fresh execution.",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2",
+  "active_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -9519,6 +9519,154 @@
         "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT"
       ],
       "result_summary": "Posthoc source audit invalidates only the v2 first-write observer: current ordered microstep=2 executes two internal activations with feedback-plasticity writes disabled, and each activation overwrites last_feedback_plasticity_batch, so the field is None when Simulation.step returns even if the ordinary activation wrote. Relevant runtime/base sources are byte-identical to v0.303, whose cumulative-accounting + pre/post owner-state detector yielded 14/16 evaluable. v2 980xx raw/panel remain frozen historical provenance but are unusable for opportunity or mediation qualification; 16/16 final still validates v0.320 finalization. Fresh target required with study-local detector repair only; B0-B5/128+256/runtime/network unchanged."
+    },
+    {
+      "id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3",
+      "type": "PREREGISTRATION",
+      "status": "PREREGISTERED_V3_CUMULATIVE_TICK_FIRST_WRITE_FRESH_TARGET_NO_EXECUTION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze a fresh v3 exact first-write Learning→fitness target after repairing only the study-local B0 first-write observer from activation-local last batch to whole-world-tick cumulative feedback-plasticity accounting plus pre/post stable-owner learned-state recovery. B2-B5, runtime/network and 128/256 horizons remain unchanged; preregistration simulation=0.",
+      "parent_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2",
+      "source_doc": "docs/迭代/v0.323_first_write_detector_repair与fresh_exact_branch预注册.md",
+      "stop_conditions": [
+        "Do not modify or reassess frozen v1/v2 studies or reuse/resume/rerun any 979xx/980xx artifact.",
+        "v3 repair is B0 observer mechanics only: detect a whole-world-tick write from cumulative feedback-plasticity accounting delta and recover treated stable owners from exact pre/post learned arrays; activation-local last_feedback_plasticity_batch is forbidden.",
+        "Do not alter B2-B5, canonical-intent owner rules, Selection/catalytic gates, shared runtime/neural/value/reward/fitness semantics or 128/256 horizons.",
+        "Use only fresh 98101..98116 in two fixed 8-seed cohorts; preregistration runs zero simulations.",
+        "Accounting regression or accounting increment without an exactly recoverable nonempty pre-existing stable-owner learned-state change fails closed; do not guess row/owner.",
+        "Execution and single-use raw-only assessment require a separate governed round; worker count remains execution metadata only."
+      ],
+      "support_conditions": [
+        "v0.322 proved the v2 observer lifecycle defect and excluded runtime/config epoch drift against the v0.303 qualified cumulative-accounting reference.",
+        "v3 scientific assessor AST functions and scientific constants are exact-equal to v2; only B0 study-local observer/source identities/seeds/result root change.",
+        "v3 synthetic/mechanical test_contract passes 21/21 without Simulation instantiation, including four cumulative-tick detector regressions and retained close-before-rename finalization tests.",
+        "98101..98116 exact alphanumeric-token collision audit is zero at clean a59a834a and the v3 result root is absent.",
+        "Frozen target binds 36 source identities including v0.303 detector reference, v2 invalid parent/audit, v0.323 repair source, v3 study, and unchanged shared runtime authority."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "protocol": {
+        "mode": "fresh-exact-first-write-learning-fitness-branch-v3-preregistration",
+        "parent_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2",
+        "runtime_baseline_version": "0.262.0",
+        "target_path": "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v3/target.json",
+        "target_identity": "0779f4b52820e9c4d11493a19d7c99d504e2cba6bc25260661a21f821f9f1559",
+        "target_file_sha256": "fd645200f7b0200c3bc77b14d0eca6757681b4efb6b69b42a19b3832391d66a6",
+        "source_identity_count": 36,
+        "fresh_seeds": [
+          98101,
+          98102,
+          98103,
+          98104,
+          98105,
+          98106,
+          98107,
+          98108,
+          98109,
+          98110,
+          98111,
+          98112,
+          98113,
+          98114,
+          98115,
+          98116
+        ],
+        "cohorts": {
+          "A": [
+            98101,
+            98102,
+            98103,
+            98104,
+            98105,
+            98106,
+            98107,
+            98108
+          ],
+          "B": [
+            98109,
+            98110,
+            98111,
+            98112,
+            98113,
+            98114,
+            98115,
+            98116
+          ]
+        },
+        "source_search_ticks": 128,
+        "branch_followup_ticks": 256,
+        "initial_entities": 24,
+        "max_entities": 64,
+        "thought_event_capacity_per_subject": 64,
+        "thought_event_retention_ticks": 48,
+        "preregistration_simulation_runs": 0,
+        "synthetic_and_finalization_tests_passed": 21,
+        "v1_979xx_reuse_authorized": false,
+        "v1_target_modified": false,
+        "shared_runtime_change": false,
+        "scientific_contract_changed_from_v1": false,
+        "finalization_repair": {
+          "old_order": "atomic partial->final rename before Simulation close",
+          "new_order": "close/flush all Simulation owners while partial exists, then atomic partial->final rename",
+          "close_failure_keeps_partial": true,
+          "close_failure_forbids_final": true,
+          "successful_close_exactly_once_per_owner": true,
+          "raw_work_failure_best_effort_close_preserves_original_exception": true,
+          "shared_runtime_change": false
+        },
+        "qualification_contract": {
+          "B0": "exact branch boundary and treatment owner integrity; first-write world tick detected from cumulative accounting and treated owner set recovered from exact persistent learned-state change",
+          "B1": "learned/neutral clones exact before intervention; neutral changes only treated learned arrays to pre-write state; future Learning remains enabled",
+          "B2": "first post-branch GLOBAL CANONICAL INTENT divergence only; resolution-only excluded; divergent owners nonempty subset of treated owners",
+          "B3": "same B2 owner reproduction-relevant body/policy difference; indirect ordinary Action routes allowed",
+          "B4": "same B2 owner exact accepted-parent difference; cross-owner stitching forbidden",
+          "B5": "both fresh cohorts require >=1 evaluable and >=1 identified; any invalid seed fails closed panel"
+        },
+        "execution_contract": {
+          "seed_process_isolation": true,
+          "max_workers_allowed": [
+            0,
+            16
+          ],
+          "max_workers_zero_semantics": "auto=min(16,cpu_count,seed_count)",
+          "worker_count_scientific_identity": false,
+          "partial_resume_or_rerun": false,
+          "runner_assesses_science": false,
+          "independent_raw_only_assessment": true,
+          "single_use_result_root": true,
+          "finalization_order": "close-all-simulation-writers-before-atomic-partial-to-final-rename",
+          "result_subdir": "subject_vm_exact_first_write_learning_fitness_branch_v3"
+        },
+        "observer_feedback_to_subject": false,
+        "designer_fitness_or_reward": false,
+        "new_neural_capability": false,
+        "selection_gate_status": "HOLD_V3_EXACT_BRANCH_EXECUTION_PENDING",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "EXECUTE_FRESH_EXACT_FIRST_WRITE_BRANCH_LEARNING_FITNESS_MEDIATION_V3",
+        "v2_980xx_reuse_authorized": false,
+        "first_write_observer_repair": {
+          "invalid_parent_target_identity": "b4393b260a916655d7aada328b5d70db8c077b53fd425b0b04c01a18d3e01f2a",
+          "old_surface": "activation-local last_feedback_plasticity_batch after Simulation.step",
+          "new_surface": "whole-world-tick cumulative feedback-plasticity accounting delta + exact pre/post stable-owner learned-state difference",
+          "last_feedback_plasticity_batch_forbidden": true,
+          "accounting_regression_fails_closed": true,
+          "accounting_write_without_recoverable_owner_fails_closed": true,
+          "unaccounted_learned_state_change_is_not_first_write": true,
+          "shared_runtime_change": false,
+          "B2_B5_changed": false,
+          "horizons_changed": false
+        }
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION"
+      ],
+      "result_summary": "PREREGISTERED_ONLY; v3 repairs only the B0 first-write observer to cumulative whole-tick accounting + persistent stable-owner state recovery; scientific B2-B5/runtime/network/horizons unchanged; synthetic/mechanical 21/21; simulation=0; execution separate unit."
     }
   ]
 }
