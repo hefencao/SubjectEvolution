@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V1",
+  "active_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-CONTROLLER-TRANSPORT-REVIEW",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -14549,6 +14549,55 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V1-PREREGISTRATION"
       ],
       "result_summary": "The sole v0.357 formal execution was externally terminated by the command-session transport before controller rc write-back: 0 final, 16 partial, no nonempty child stderr, no assessment and no scientific raw interpretation. 149xxx retired. v0.355 repeatable B0 support remains; exact B2-B4 unanswered. Next unit is zero-Simulation controller-transport review and any future execution requires a fresh target/root/log-dir."
+    },
+    {
+      "id": "SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-CONTROLLER-TRANSPORT-REVIEW",
+      "type": "CONTRACT_AUDIT",
+      "status": "COMPLETE_DETACHED_CONTROLLER_TRANSPORT_ADMITTED_FRESH_TARGET_REQUIRED",
+      "evidence_class": "CONTRACT_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Resolve the v0.358 external command-session execution halt using an OS-detached controller transport without changing any scientific protocol or runtime mechanism.",
+      "parent_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V1",
+      "source_doc": "docs/迭代/v0.359_detached_controller_transport_source-first审查.md",
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "shared_runtime_change": false,
+        "study_science_change": false,
+        "historical_partial_science_read": false,
+        "v0358_target_reuse_authorized": false,
+        "v0358_assessment_authorized": false,
+        "zero_sim_transport_smoke": {
+          "nohup_setsid_independent_poll_rc": 0,
+          "setsid_f_immediate_return": true,
+          "async_pid_sentinel": true,
+          "async_rc_sentinel": true,
+          "smoke_simulation_runs": 0
+        },
+        "admitted_transport": {
+          "launcher": "setsid -f bash -lc",
+          "stdin": "/dev/null",
+          "controller_pid_sentinel": true,
+          "controller_rc_sentinel": true,
+          "independent_short_polling_only": true,
+          "session_observe_for_controller_forbidden": true,
+          "controller_logs_outside_runner_log_dir": true,
+          "runner_log_dir_precreation_forbidden": true,
+          "scientific_command_unchanged": true,
+          "max_workers": 16,
+          "transport_scientific_identity": false
+        },
+        "replacement_contract": {
+          "fresh_target_required": true,
+          "fresh_result_root_required": true,
+          "fresh_runner_log_dir_required": true,
+          "fresh_structure_world_assignment_replacement_schedule_identities_required": true,
+          "v0357_science_protocol_exact": true,
+          "success_pair_reuse": false
+        },
+        "selection_gate_status": "HOLD_TRANSPORT_REVIEW_COMPLETE_FRESH_REPLACEMENT_PREREG_REQUIRED",
+        "next_p0": "PREREGISTER_FRESH_SAMPLED_POLICY_BALANCED_ALL_PAIR_INTEGRATED_B2_B4_SELECTION_V2"
+      },
+      "result_summary": "Zero-Simulation detached-controller review: setsid -f fire-and-detach with asynchronous PID/rc sentinels and independent polling is admitted as operational transport only. No science/runtime change; 149xxx remains retired; fresh protocol-exact replacement target required."
     }
   ]
 }

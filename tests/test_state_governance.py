@@ -3284,7 +3284,7 @@ def test_v0357_sampled_policy_balanced_exact_mediation_preregistration_is_frozen
 
 
 
-def test_v0358_sampled_policy_integrated_execution_halt_is_transport_only_and_unassessed() -> None:
+def test_v0358_sampled_policy_integrated_execution_halt_is_frozen_transport_only_and_unassessed() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments={item["id"]:item for item in _json("state/experiment_registry.json")["experiments"]}
     evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
@@ -3295,8 +3295,6 @@ def test_v0358_sampled_policy_integrated_execution_halt_is_transport_only_and_un
     result_doc="docs/results/SUBJECT_NN_SAMPLED_POLICY_INTEGRATED_B2_B4_EXECUTION_HALTED.md"
     next_p0="SAMPLED_POLICY_INTEGRATED_CONTROLLER_TRANSPORT_SOURCE_FIRST_REVIEW"
     evid=f"EVID-{exp_id}-EXECUTION-HALTED"; dec=f"DEC-{exp_id}-EXECUTION-HALTED"
-    assert manifest["active_experiment_id"]==exp_id and manifest["active_iteration_source"]==source
-    assert manifest["active_task"]=={"id":exp_id,"status":"EXECUTION_HALTED_EXTERNAL_CONTROLLER_TRANSPORT_NO_ASSESSMENT_FRESH_TARGET_REQUIRED","purpose":"Review the external command-session controller termination without reading partial science; admit a detached formal execution transport only if it preserves the frozen scientific protocol and requires a fresh target.","next_p0":next_p0}
     x=experiments[exp_id]; r=x["protocol"]["execution_result"]
     assert x["status"]=="EXECUTION_HALTED_EXTERNAL_CONTROLLER_TRANSPORT_NO_ASSESSMENT_FRESH_TARGET_REQUIRED"
     assert x["source_doc"]==source and x["evidence_class"]=="DEVELOPMENT_PROBE" and x["new_mechanism"] is False
@@ -3320,13 +3318,50 @@ def test_v0358_sampled_policy_integrated_execution_halt_is_transport_only_and_un
     assert ev["target_reuse_authorized"] is False and ev["resume_or_rerun_authorized"] is False and result_doc in ev["artifacts"]
     de=decisions[dec]
     assert de["status"]=="EXECUTION_HALTED_EXTERNAL_CONTROLLER_TRANSPORT_REVIEW_REQUIRED_FRESH_TARGET_ONLY" and de["next_p0"]==next_p0
-    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_SAMPLED_POLICY_B2_B4_EXECUTION_TRANSPORT_HALTED_NO_SCIENTIFIC_VERDICT"
-    by={item["id"]:item for item in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="B0_EXPOSURE_REPEATABLE_B2_B4_UNOBSERVED_DUE_TRANSPORT_HALT"
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_SAMPLED_POLICY_OWNER_B2_B4_UNOBSERVED_NO_NEW_OWNER"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="PRIMARY_HEREDITY_B0_REPEATABLE_B2_B4_UNOBSERVED_DUE_TRANSPORT_HALT"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="SCIENTIFIC_CONTRACT_UNASSESSED_EXTERNAL_EXECUTION_TRANSPORT_FAILURE"
     proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}
     assert proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"]=="HYPOTHESIS_ONLY"
     assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY"
+
+
+
+def test_v0359_detached_controller_transport_review_is_active_and_science_neutral() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments={item["id"]:item for item in _json("state/experiment_registry.json")["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-CONTROLLER-TRANSPORT-REVIEW"
+    source="docs/迭代/v0.359_detached_controller_transport_source-first审查.md"
+    next_p0="PREREGISTER_FRESH_SAMPLED_POLICY_BALANCED_ALL_PAIR_INTEGRATED_B2_B4_SELECTION_V2"
+    evid=f"EVID-{rid}"; dec=f"DEC-{rid}"
+    assert manifest["active_experiment_id"]==rid and manifest["active_iteration_source"]==source
+    assert manifest["active_task"]=={"id":rid,"status":"COMPLETE_DETACHED_CONTROLLER_TRANSPORT_ADMITTED_FRESH_TARGET_REQUIRED","purpose":"Preregister a fresh protocol-exact sampled-policy integrated B2-B4 replacement target using the admitted detached controller transport only at formal execution time.","next_p0":next_p0}
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["type"]=="CONTRACT_AUDIT" and x["evidence_class"]=="CONTRACT_REVIEW" and x["new_mechanism"] is False and x["source_doc"]==source
+    assert pr["simulation_runs_authorized"]==0 and pr["shared_runtime_change"] is False and pr["study_science_change"] is False
+    assert pr["historical_partial_science_read"] is False and pr["v0358_target_reuse_authorized"] is False and pr["v0358_assessment_authorized"] is False
+    smoke=pr["zero_sim_transport_smoke"]
+    assert smoke=={"nohup_setsid_independent_poll_rc":0,"setsid_f_immediate_return":True,"async_pid_sentinel":True,"async_rc_sentinel":True,"smoke_simulation_runs":0}
+    tr=pr["admitted_transport"]
+    assert tr["launcher"]=="setsid -f bash -lc" and tr["stdin"]=="/dev/null"
+    assert tr["controller_pid_sentinel"] is True and tr["controller_rc_sentinel"] is True
+    assert tr["independent_short_polling_only"] is True and tr["session_observe_for_controller_forbidden"] is True
+    assert tr["controller_logs_outside_runner_log_dir"] is True and tr["runner_log_dir_precreation_forbidden"] is True
+    assert tr["scientific_command_unchanged"] is True and tr["max_workers"]==16 and tr["transport_scientific_identity"] is False
+    rc=pr["replacement_contract"]
+    assert rc=={"fresh_target_required":True,"fresh_result_root_required":True,"fresh_runner_log_dir_required":True,"fresh_structure_world_assignment_replacement_schedule_identities_required":True,"v0357_science_protocol_exact":True,"success_pair_reuse":False}
+    assert pr["selection_gate_status"]=="HOLD_TRANSPORT_REVIEW_COMPLETE_FRESH_REPLACEMENT_PREREG_REQUIRED" and pr["next_p0"]==next_p0
+    ev=evidence[evid]
+    assert ev["status"]=="DETACHED_CONTROLLER_TRANSPORT_MECHANICALLY_ADMITTED_ZERO_SIM" and ev["simulation_runs"]==0
+    assert ev["async_sentinel_contract_verified"] is True and ev["scientific_protocol_changed"] is False and ev["v0358_target_reuse_authorized"] is False and ev["fresh_target_required"] is True
+    de=decisions[dec]
+    assert de["status"]=="SOURCE_REVIEW_COMPLETE_DETACHED_CONTROLLER_TRANSPORT_FRESH_REPLACEMENT_AUTHORIZED" and de["next_p0"]==next_p0
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
+    assert issue["status"]=="ACTIVE_DETACHED_TRANSPORT_REVIEW_COMPLETE_FRESH_SAMPLED_POLICY_B2_B4_REPLACEMENT_PREREG_REQUIRED"
+    by={item["id"]:item for item in issue["competing_explanations"]}
+    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="B0_EXPOSURE_REPEATABLE_FRESH_REPLACEMENT_B2_B4_REQUIRED"
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_SAMPLED_POLICY_OWNER_FRESH_REPLACEMENT_EXACT_MEDIATION_REQUIRED_NO_NEW_OWNER"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="SCIENTIFIC_CONTRACT_PRESERVED_EXECUTION_TRANSPORT_RECOVERY_ADMITTED"
+    proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}
+    assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY"
+    assert proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"]=="HYPOTHESIS_ONLY"
