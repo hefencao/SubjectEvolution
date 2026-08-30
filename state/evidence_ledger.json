@@ -6254,6 +6254,54 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-WRITE-COLOCALIZATION-REPEATABILITY-REVIEW",
         "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PANEL"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PANEL",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2",
+      "evidence_class": "DEVELOPMENT_PROBE",
+      "status": "VALID_REPEATABLE_SAMPLED_POLICY_WRITE_COLOCALIZATION_SUPPORTED",
+      "source_doc": "docs/迭代/v0.355_sampled_policy_write_colocalization_replication_v2资格结果.md",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_sampled_policy_selection_write_colocalization_v2",
+      "simulation_runs": 32,
+      "complete_final_arm_artifacts": 32,
+      "partial_arm_artifacts": 0,
+      "independent_assessment_runs": 1,
+      "invalid_block_count": 0,
+      "identified_pair_count": 2,
+      "primary_and_heredity_pair_count": 2,
+      "repeatable_across_fresh_structure_panels": true,
+      "sampled_policy_write_colocalization_supported": true,
+      "selection_qualification": false,
+      "P1_identified_pairs": [
+        [
+          14,
+          15
+        ]
+      ],
+      "P2_identified_pairs": [
+        [
+          16,
+          17
+        ]
+      ],
+      "B2_B4_mediation_tested": false,
+      "panel_canonical_sha256": "a327d77f29c4df80abffd2ab200406e23eb9a954a1dea1a2eab861eebaca580d",
+      "panel_file_sha256": "54c61adc9e0ca63617afdb891fc2966fb480626e9c5b7a65fd13c438a89c900e",
+      "artifact_manifest_canonical_sha256": "906ddab05d6c81be0f153d67126541d3dd93d5b3afa2199d14c6c031ac079693",
+      "artifact_manifest_file_sha256": "ef3871f4ed7a2a7a5ed6d0718c56bc6248f03b33e7d8ee7793198b194b699246",
+      "correlated_mutation_implementation_authorized": false,
+      "latent_ownership_implementation_authorized": false,
+      "artifacts": [
+        "docs/迭代/v0.355_sampled_policy_write_colocalization_replication_v2资格结果.md",
+        "docs/results/SUBJECT_NN_SAMPLED_POLICY_WRITE_COLOCALIZATION_REPLICATION_SUPPORTED.md",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_sampled_policy_selection_write_colocalization_v2/panel_report.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_sampled_policy_selection_write_colocalization_v2/artifact_manifest.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PANEL",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-WRITE-COLOCALIZATION-REPEATABILITY-REVIEW"
+      ]
     }
   ]
 }

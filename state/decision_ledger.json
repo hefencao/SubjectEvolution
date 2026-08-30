@@ -3473,6 +3473,19 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-WRITE-COLOCALIZATION-REPEATABILITY-REVIEW"
       ],
       "next_p0": "EXECUTE_FRESH_SAMPLED_POLICY_WRITE_COLOCALIZATION_REPLICATION_V2"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PANEL",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2",
+      "status": "VALID_REPEATABLE_SAMPLED_POLICY_B0_COLOCALIZATION_B2_B4_SOURCE_REVIEW_REQUIRED",
+      "source_doc": "docs/迭代/v0.355_sampled_policy_write_colocalization_replication_v2资格结果.md",
+      "decision": "Accept the protocol-exact fresh replication as repeatable support for the sampled-policy B0 write-opportunity co-localization prerequisite: both independent fresh panels contain an exact pair with recurrent primary direction, aligned exact-heredity contribution and A/B generation>=1 first-persistent-write opportunity. Do not reuse successful pairs, rerun the target, or upgrade Selection. Next perform zero-simulation source review for a fresh prospective B2-B4 exact mediation design; latent ownership and correlated mutation remain unadmitted.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PANEL",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PANEL"
+      ],
+      "next_p0": "SAMPLED_POLICY_REPEATABLE_B0_COLOCALIZATION_B2_B4_SOURCE_FIRST_REVIEW"
     }
   ]
 }

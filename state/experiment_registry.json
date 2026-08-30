@@ -13861,12 +13861,12 @@
     {
       "id": "SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2",
       "type": "EXPERIMENT",
-      "status": "PREREGISTERED_PROTOCOL_EXACT_SAMPLED_POLICY_REPLICATION_V2_NO_EXECUTION",
-      "evidence_class": "PREREGISTRATION",
+      "status": "COMPLETE_VALID_REPEATABLE_SAMPLED_POLICY_WRITE_COLOCALIZATION_B2_B4_SOURCE_REVIEW_REQUIRED",
+      "evidence_class": "DEVELOPMENT_PROBE",
       "new_mechanism": false,
       "purpose": "Protocol-exact fresh replication of v0.351/v0.352 sampled-policy primary+exact-heredity+generation1 first-persistent-write co-localization after the v0.353 mixed-result review; change identities only and require both new panels to support before any B2-B4 branch review.",
       "parent_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-WRITE-COLOCALIZATION-REPEATABILITY-REVIEW",
-      "source_doc": "docs/迭代/v0.354_sampled_policy_write_colocalization_fresh_replication_v2资格预注册.md",
+      "source_doc": "docs/迭代/v0.355_sampled_policy_write_colocalization_replication_v2资格结果.md",
       "stop_conditions": [
         "Preregistration Simulation=0; formal 32-arm execution is a separate governed unit.",
         "Do not modify target or any of its 39 source identities after freeze.",
@@ -14060,14 +14060,102 @@
         "sampled_policy_credit_superiority_assumed": false,
         "correlated_mutation_mechanism_authorized": false,
         "latent_ownership_mechanism_authorized": false,
-        "selection_gate_status": "HOLD_SAMPLED_POLICY_REPLICATION_V2_EXECUTION_PENDING",
+        "selection_gate_status": "HOLD_REPEATABLE_SAMPLED_POLICY_B0_COLOCALIZATION_B2_B4_SOURCE_REVIEW_REQUIRED",
         "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
-        "next_p0": "EXECUTE_FRESH_SAMPLED_POLICY_WRITE_COLOCALIZATION_REPLICATION_V2"
+        "next_p0": "SAMPLED_POLICY_REPEATABLE_B0_COLOCALIZATION_B2_B4_SOURCE_FIRST_REVIEW",
+        "execution_result": {
+          "status": "REPEATABLE_SAMPLED_POLICY_CAUSAL_ELIGIBILITY_WRITE_COLOCALIZATION",
+          "source_commit": "5b79c4293d004bdff502d44363214a04a390d4ed",
+          "source_branch": "evolve-subject/selection-integrated-v4",
+          "target_identity": "f4634300fd1c464f25ec886c1c151c11dc5afdf10609a92a5178160d1b4c2e78",
+          "target_file_sha256": "322084c11a85c12a30544b3a6ff33272ed9c7425bf1520344c896633d24ee161",
+          "requested_max_workers": 16,
+          "resolved_max_workers": 16,
+          "runner_rc": 0,
+          "final_arm_count": 32,
+          "partial_arm_count": 0,
+          "raw_report_count": 32,
+          "arm_manifest_count": 32,
+          "nonempty_child_stderr_count": 0,
+          "independent_assessment_runs": 1,
+          "assessor_rc": 0,
+          "invalid_block_count": 0,
+          "repeatable_across_fresh_structure_panels": true,
+          "sampled_policy_write_colocalization_supported": true,
+          "selection_qualification": false,
+          "identified_pair_count": 2,
+          "primary_and_heredity_pair_count": 2,
+          "P1": {
+            "primary_recurrence_count": 4,
+            "identity_heredity_count": 3,
+            "A_B_write_recurrence_count": 10,
+            "primary_and_heredity_count": 1,
+            "identified_pair_count": 1,
+            "identified_pairs": [
+              [
+                14,
+                15
+              ]
+            ],
+            "identified_pair_cohorts": {
+              "A": {
+                "C_H1": -0.25,
+                "C_H0": 0.0,
+                "DeltaH": -0.25
+              },
+              "B": {
+                "C_H1": -0.3333333333333333,
+                "C_H0": -0.08333333333333333,
+                "DeltaH": -0.25
+              }
+            }
+          },
+          "P2": {
+            "primary_recurrence_count": 2,
+            "identity_heredity_count": 1,
+            "A_B_write_recurrence_count": 8,
+            "primary_and_heredity_count": 1,
+            "identified_pair_count": 1,
+            "identified_pairs": [
+              [
+                16,
+                17
+              ]
+            ],
+            "identified_pair_cohorts": {
+              "A": {
+                "C_H1": 0.5,
+                "C_H0": 0.0,
+                "DeltaH": 0.5
+              },
+              "B": {
+                "C_H1": 0.125,
+                "C_H0": 0.0,
+                "DeltaH": 0.125
+              }
+            }
+          },
+          "panel_canonical_sha256": "a327d77f29c4df80abffd2ab200406e23eb9a954a1dea1a2eab861eebaca580d",
+          "panel_file_sha256": "54c61adc9e0ca63617afdb891fc2966fb480626e9c5b7a65fd13c438a89c900e",
+          "artifact_manifest_canonical_sha256": "906ddab05d6c81be0f153d67126541d3dd93d5b3afa2199d14c6c031ac079693",
+          "artifact_manifest_file_sha256": "ef3871f4ed7a2a7a5ed6d0718c56bc6248f03b33e7d8ee7793198b194b699246",
+          "controller_stdout_sha256": "21c9a8a30cc745a68b80adaed2f6d4143e9638128e38e7ed9a77081e47d23cbd",
+          "controller_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "assessor_stdout_sha256": "1b518dd11218c3d491ab50a79ef67d9957629cd6751a60d2df21faa96e55ecbd",
+          "assessor_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "resume_or_rerun_authorized": false,
+          "reassessment_authorized": false,
+          "successful_pair_reuse_for_future_selector": false,
+          "B2_B4_mediation_tested": false,
+          "scientific_verdict": "REPEATABLE_SAMPLED_POLICY_B0_WRITE_COLOCALIZATION_SUPPORTED_B2_B4_NOT_TESTED",
+          "next_p0": "SAMPLED_POLICY_REPEATABLE_B0_COLOCALIZATION_B2_B4_SOURCE_FIRST_REVIEW"
+        }
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PREREGISTRATION"
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PANEL"
       ],
-      "result_summary": "Protocol-exact v2 target frozen only: 135xxx fresh family, P1/P2 static-positive supply 65/59, 24 unique selected structures each, 39 source identities, 72 fresh identities, 29/29 prefreeze tests, Simulation=0. Formal 32-arm execution remains separate; no B2-B4 or Selection result."
+      "result_summary": "Protocol-exact fresh replication supports sampled-policy primary+exact-heredity+generation1 first-persistent-write co-localization in both independent panels (one identified exact pair per panel, zero invalid blocks). This closes only the B0 opportunity prerequisite; no B2-B4 mediation or Selection qualification. Next is zero-simulation fresh B2-B4 source review; successful pairs cannot be reused."
     }
   ]
 }
