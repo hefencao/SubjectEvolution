@@ -3382,6 +3382,14 @@
       "source_doc": "docs/迭代/v0.347_capability_qualified_integrated_Selection_colocalization_source-first审查.md",
       "decision": "Use fresh static-positive standing variation and unchanged primary ACF/H1-H0 estimator; cover all 12 pairs prospectively by assigning each pair to one frozen H1 arm per cohort and observing both sides. Do not reuse v0.346 success pairs or add new neural mechanisms.",
       "next_p0": "PREREGISTER_FRESH_BALANCED_ALL_PAIR_CAPABILITY_QUALIFIED_INTEGRATED_SELECTION_COLOCALIZATION"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1",
+      "status": "PREREGISTRATION_COMPLETE_BALANCED_ALL_PAIR_CAPABILITY_QUALIFIED_INTEGRATED_EXECUTION_SEPARATE_UNIT",
+      "source_doc": "docs/迭代/v0.348_balanced_all_pair_capability_qualified_integrated_Selection资格预注册.md",
+      "decision": "Freeze fresh capability-qualified integrated conjunction target with all 12 pairs prospectively covered once per cohort by balanced designated H1 arms. Execute only from the clean preregistration commit; no pair reuse/reassignment or new neural mechanism.",
+      "next_p0": "EXECUTE_FRESH_BALANCED_ALL_PAIR_CAPABILITY_QUALIFIED_INTEGRATED_SELECTION_COLOCALIZATION"
     }
   ]
 }

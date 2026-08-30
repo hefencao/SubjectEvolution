@@ -1,0 +1,14 @@
+{
+  "schema": "se-fresh-seed-audit-balanced-capability-integrated-v1",
+  "audit_head": "a1aed6d6cd5806872c33e3eaba15187e2d5e6c87",
+  "candidate_seeds": [132101,132102,132103,132104,132105,132106,132107,132108,132109,132110,132111,132112,132113,132114,132115,132116,132117,132118,132119,132120,132121,132122,132123,132124,132125,132126,132127,132128,132129,132130,132131,132132,132201,132202,132203,132204,132205,132206,132207,132208,132301,132302,132303,132304,132305,132306,132307,132308,132401,132402,132403,132404,132405,132406,132407,132408,132501,132502,132503,132504],
+  "collisions": [],
+  "all_candidate_seeds_unused": true,
+  "sources_scanned": ["git-tracked authority exact alphanumeric tokens", "external result paths and shallow small manifests"],
+  "structure_candidate_seed_count": 32,
+  "world_seed_count": 8,
+  "assignment_seed_count": 8,
+  "replacement_seed_count": 8,
+  "branch_schedule_seed_count": 4,
+  "v0342_v0343_v0345_v0346_identity_reuse_forbidden": true
+}

@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -12915,6 +12915,264 @@
         "EVID-SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-REVIEW"
       ],
       "result_summary": "Zero-simulation review admits fresh capability-qualified integrated Selection co-localization with balanced all-pair designated-arm mediation. All 12 pairs remain prospectively eligible while branch cost is bounded; no v0.346 success pair is reused and no new neural mechanism is admitted."
+    },
+    {
+      "id": "SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1",
+      "type": "EXPERIMENT",
+      "status": "PREREGISTERED_BALANCED_ALL_PAIR_CAPABILITY_QUALIFIED_INTEGRATED_FRESH_TARGET_NO_EXECUTION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Fresh conjunction qualification: over capability-qualified hereditary standing variation, test whether recurrent exact-heredity descendant-reproductive leverage contains same-pair, same-direction natural first-persistent-write Learning-to-fitness causal contribution under a prospective balanced all-pair designated-arm schedule.",
+      "parent_experiment_id": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-REVIEW",
+      "source_doc": "docs/迭代/v0.348_balanced_all_pair_capability_qualified_integrated_Selection资格预注册.md",
+      "stop_conditions": [
+        "Simulation=0 in preregistration; formal execution separate from clean commit.",
+        "Do not reuse v0.346 identified pairs or any prior structure/world identity as selector.",
+        "Do not reassign a pair after designated-arm no-opportunity or no-witness.",
+        "Do not alter V3 branch science, v0.346 primary estimand, T=256, static capability floor, or H0 same-panel replacement after target freeze.",
+        "No mutation/reward/de-novo mechanism, rerun/resume/rescue or second assessment."
+      ],
+      "support_conditions": [
+        "Fresh 60-identity audit collision-free.",
+        "P1/P2 first24 static-positive frozen panels have 24 unique hashes.",
+        "All 12 pairs receive exactly one designated H1 arm per cohort; each arm has 3 pairs and both sides.",
+        "V3 branch runtime/assessor science and v0.346 primary estimator remain AST-exact; 27/27 synthetic/static tests pass."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "protocol": {
+        "mode": "balanced-all-pair-capability-qualified-integrated-selection-preregistration",
+        "runtime_baseline_version": "0.263.0",
+        "target_path": "studies/d1z_subject_vm_selection_integrated_capability_qualified_v1/target.json",
+        "target_identity": "c7651b8306cd28b856dc6e8b8cdd487040f136bc097a51129aa32f70f4f333a3",
+        "target_file_sha256": "5088ff53c7b535b34add47af23bdf7d148b7af511b120349fb862427598c3e84",
+        "source_identity_count": 42,
+        "parent_review": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-REVIEW",
+        "fresh_seed_audit_path": "studies/d1z_subject_vm_selection_integrated_capability_qualified_v1/fresh_seed_audit.json",
+        "fresh_seed_count": 60,
+        "fresh_seed_collisions": 0,
+        "fresh_seed_groups": {
+          "structure_candidates": [
+            132101,
+            132102,
+            132103,
+            132104,
+            132105,
+            132106,
+            132107,
+            132108,
+            132109,
+            132110,
+            132111,
+            132112,
+            132113,
+            132114,
+            132115,
+            132116,
+            132117,
+            132118,
+            132119,
+            132120,
+            132121,
+            132122,
+            132123,
+            132124,
+            132125,
+            132126,
+            132127,
+            132128,
+            132129,
+            132130,
+            132131,
+            132132
+          ],
+          "world": [
+            132201,
+            132202,
+            132203,
+            132204,
+            132205,
+            132206,
+            132207,
+            132208
+          ],
+          "assignment": [
+            132301,
+            132302,
+            132303,
+            132304,
+            132305,
+            132306,
+            132307,
+            132308
+          ],
+          "replacement": [
+            132401,
+            132402,
+            132403,
+            132404,
+            132405,
+            132406,
+            132407,
+            132408
+          ],
+          "branch_schedule": [
+            132501,
+            132502,
+            132503,
+            132504
+          ]
+        },
+        "structure_panels": {
+          "P1": {
+            "candidate_seed_range": [
+              132101,
+              132116
+            ],
+            "static_positive_supply": 26,
+            "selected_count": 24,
+            "selected_unique_hashes": 24,
+            "panel_sha256": "c95b29d24ee9cff667f094cd45a8d93dec2cc2639a0e01a3e8ef070c76c7603f"
+          },
+          "P2": {
+            "candidate_seed_range": [
+              132117,
+              132132
+            ],
+            "static_positive_supply": 36,
+            "selected_count": 24,
+            "selected_unique_hashes": 24,
+            "panel_sha256": "fc06d19785f0d9a337a0d8765e03d75db06a80cbddf06604533fb7cf272ff1db"
+          }
+        },
+        "evidence_prerequisites": {
+          "generation1_learning_reacquisition": "SUPPORTED_V0343",
+          "capability_qualified_primary_selection_leverage": "SUPPORTED_V0346",
+          "v0346_identified_pair_reuse": false
+        },
+        "primary_contract": {
+          "panel_count": 2,
+          "structure_pair_count_per_panel": 12,
+          "world_blocks_per_panel": 4,
+          "cohorts": [
+            "A",
+            "B"
+          ],
+          "assignments": [
+            "A",
+            "B"
+          ],
+          "cells": [
+            "H1",
+            "H0"
+          ],
+          "ticks": 256,
+          "ordinary_learning_enabled_both_cells": true,
+          "H1_exact_parent_structure_identity_heredity": true,
+          "H0_replacement_donor_from_same_static_positive_panel": true,
+          "H0_replacement_excludes_parent_structure_identity": true,
+          "all_predeclared_blocks_in_ITT": true,
+          "realized_mediation_opportunity_primary_censor": false
+        },
+        "balanced_mediation_schedule": {
+          "schedule_seeds": {
+            "P1_A": 132501,
+            "P1_B": 132502,
+            "P2_A": 132503,
+            "P2_B": 132504
+          },
+          "all_pair_ordinals_prospectively_covered": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "H1_arms_per_cohort": 4,
+          "pairs_per_designated_H1_arm": 3,
+          "designated_H1_arms_per_pair_per_cohort": 1,
+          "both_structure_sides_monitored": true,
+          "side_tasks_total": 96,
+          "pair_schedule_outcome_independent": true,
+          "no_reassignment_after_no_opportunity": true
+        },
+        "mediation_contract": {
+          "generation_min": 1,
+          "anchor": "owner-lifetime first persistent float32 learned-state write",
+          "quantized_nonpersistent_is_write": false,
+          "predeath_capture": true,
+          "no_survivor_skip": true,
+          "trusted_clone_exact": true,
+          "scoped_learned_state_neutralization": true,
+          "future_learning_enabled_both_branches": true,
+          "phase_correct_preintent_projection": true,
+          "same_owner_B2_B4": true,
+          "B4_within_primary_T": true,
+          "structure_oriented_M_alignment_required": true,
+          "V3_layered_runtime_helpers_ast_exact": "12/12",
+          "V3_branch_assessor_helpers_ast_exact": "7/7"
+        },
+        "integrated_gate": {
+          "primary_ACF_recurrence": true,
+          "identity_heredity_contribution": true,
+          "A_B_designated_arm_mediation_recurrence": true,
+          "panel_support": "at least one exact pair passes all three layers",
+          "overall_support": "both independent panels supported",
+          "selection_qualification_if_supported": "DEVELOPMENT_GRADE_ONLY"
+        },
+        "mechanical_preflight": {
+          "preregistration_simulation_runs": 0,
+          "synthetic_and_static_tests_passed": 27,
+          "source_identity_count": 42
+        },
+        "execution_contract": {
+          "arm_count": 32,
+          "process_isolation": true,
+          "max_workers_allowed": [
+            0,
+            16
+          ],
+          "worker_count_scientific_identity": false,
+          "single_use_result_root": true,
+          "runner_scientific_assessment": false,
+          "independent_raw_only_assessment": true,
+          "single_use_assessment": true,
+          "mechanical_completeness_before_assessment": {
+            "final_arms": 32,
+            "observation_reports": 32,
+            "arm_manifests": 32,
+            "partials": 0
+          },
+          "resume_or_rerun": false
+        },
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_selection_integrated_capability_qualified_v1",
+        "result_root_absent_at_preregistration": true,
+        "future_runner_log_dir": "/tmp/subjectevolution_v0349_execution",
+        "future_runner_log_dir_absent_at_preregistration": true,
+        "shared_runtime_change": false,
+        "new_neural_capability": false,
+        "static_affordance_positive_fitness_sign_assumed": false,
+        "correlated_mutation_mechanism_authorized": false,
+        "de_novo_enrichment_authorized": false,
+        "selection_gate_status": "HOLD_BALANCED_ALL_PAIR_INTEGRATED_EXECUTION_PENDING",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "EXECUTE_FRESH_BALANCED_ALL_PAIR_CAPABILITY_QUALIFIED_INTEGRATED_SELECTION_COLOCALIZATION"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1-PREREGISTRATION"
+      ]
     }
   ]
 }

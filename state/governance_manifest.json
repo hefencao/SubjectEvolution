@@ -66,14 +66,14 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-REVIEW",
-    "type": "CONTRACT_AUDIT",
-    "status": "COMPLETE_SOURCE_REVIEW_BALANCED_ALL_PAIR_CAPABILITY_QUALIFIED_INTEGRATED_PREREGISTRATION_ALLOWED",
-    "purpose": "Design fresh capability-qualified integrated Selection qualification with balanced prospective all-pair mediation after separate Learning and primary leverage prerequisites are supported."
+    "id": "SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1",
+    "type": "EXPERIMENT",
+    "status": "PREREGISTERED_BALANCED_ALL_PAIR_CAPABILITY_QUALIFIED_INTEGRATED_FRESH_TARGET_NO_EXECUTION",
+    "purpose": "Execute frozen fresh balanced all-pair capability-qualified integrated Selection conjunction after clean preregistration commit."
   },
-  "active_experiment_id": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.347_capability_qualified_integrated_Selection_colocalization_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.348_balanced_all_pair_capability_qualified_integrated_Selection资格预注册.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -311,7 +311,8 @@
     "DEC-SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-REVIEW",
     "DEC-SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-DIAGNOSTIC-PREREGISTRATION",
     "DEC-SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-DIAGNOSTIC-PANEL",
-    "DEC-SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-REVIEW"
+    "DEC-SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-REVIEW",
+    "DEC-SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1-PREREGISTRATION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

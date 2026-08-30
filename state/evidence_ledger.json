@@ -5983,6 +5983,45 @@
       "balanced_all_pair_design_admitted": true,
       "correlated_mutation_implementation_authorized": false,
       "selection_qualification": false
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1",
+      "evidence_class": "PREREGISTRATION",
+      "status": "FROZEN_BALANCED_ALL_PAIR_CAPABILITY_QUALIFIED_INTEGRATED_FRESH_TARGET_NO_EXECUTION",
+      "source_doc": "docs/迭代/v0.348_balanced_all_pair_capability_qualified_integrated_Selection资格预注册.md",
+      "simulation_runs": 0,
+      "target_path": "studies/d1z_subject_vm_selection_integrated_capability_qualified_v1/target.json",
+      "target_identity": "c7651b8306cd28b856dc6e8b8cdd487040f136bc097a51129aa32f70f4f333a3",
+      "target_file_sha256": "5088ff53c7b535b34add47af23bdf7d148b7af511b120349fb862427598c3e84",
+      "source_identity_count": 42,
+      "fresh_seed_count": 60,
+      "fresh_seed_collisions": 0,
+      "static_positive_supply": {
+        "P1": 26,
+        "P2": 36
+      },
+      "selected_panel_sha256": {
+        "P1": "c95b29d24ee9cff667f094cd45a8d93dec2cc2639a0e01a3e8ef070c76c7603f",
+        "P2": "fc06d19785f0d9a337a0d8765e03d75db06a80cbddf06604533fb7cf272ff1db"
+      },
+      "primary_arm_count": 32,
+      "balanced_side_task_count": 96,
+      "synthetic_and_static_tests_passed": 27,
+      "v0346_identified_pair_reuse": false,
+      "selection_qualification": false,
+      "shared_runtime_change": false,
+      "correlated_mutation_implementation_authorized": false,
+      "artifacts": [
+        "docs/迭代/v0.348_balanced_all_pair_capability_qualified_integrated_Selection资格预注册.md",
+        "studies/d1z_subject_vm_selection_integrated_capability_qualified_v1/target.json",
+        "studies/d1z_subject_vm_selection_integrated_capability_qualified_v1/fresh_seed_audit.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-REVIEW",
+        "EVID-SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-DIAGNOSTIC-PANEL",
+        "EVID-SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC-PANEL"
+      ]
     }
   ]
 }

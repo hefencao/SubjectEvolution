@@ -1,0 +1,208 @@
+from __future__ import annotations
+
+import ast
+import copy
+import importlib.util
+import json
+from pathlib import Path
+import sys
+
+import pytest
+
+STUDY=Path(__file__).resolve().parent
+PROJECT=STUDY.parents[1]
+sys.path.insert(0,str(STUDY))
+from contract import (
+    ASSIGNMENTS,BLOCKS,BRANCH_SCHEMA,BRANCH_SCHEDULE_SEEDS,CELLS,D,IDENTIFIED_LABEL,
+    PANEL_TICKS,SUCCESS_LABEL,aligned_nonzero,assemble_panel,assess_block,assess_branch,
+    designated_arm_for_pair,h1_arms,mediation_pair_ordinals_for_arm,mediation_pair_schedule,
+    panel_descriptor_sha,selected_panel_descriptors,sign,structure_pairs,target_source_paths,
+)
+
+
+def _funcs(path:Path):
+    tree=ast.parse(path.read_text()); return {n.name:n for n in tree.body if isinstance(n,ast.FunctionDef)}
+def _eq(a,b): return ast.dump(a,include_attributes=False)==ast.dump(b,include_attributes=False)
+
+def _intent(entity=1,subject=11,action=0):
+    return {'entity_id':entity,'subject_id':subject,'intent_id':7,'final_action':action,'controller_kind':1,'target_index':-1,'target_entity_id':0,'direction_x':0,'direction_y':0,'argument_coordinates':None,'argument_values':None}
+def _owner(entity=1,subject=11,accepted=False,energy=10.0):
+    return {'entity_id':entity,'subject_id':subject,'lineage_id':5,'generation':1,'pre_energy':energy,'pre_fertility':1.0,'reproduction_requirement':4.0,'reproduction_eligible':True,'reproduction_probability':0.25,'post_energy':energy,'post_fertility':1.0,'accepted_reproduction':accepted}
+def _identified(pi,pair,side,learned_accepts=True):
+    return {'schema':BRANCH_SCHEMA,'pair_ordinal':pi,'structures':list(pair),'structure_side':side,'side_orientation':1 if side==pair[0] else -1,'raw_status':'BRANCH_COMPLETE_ASSESSMENT_NOT_RUN','anchor_tick':20,'boundary':{'treated_owner_keys':['1:11'],'treated_owner_count':1,'write_rows':[{'owner_key':'1:11','entity_id':1,'subject_id':11,'generation':1,'treatment_structure_index':side,'current_structure_index':side}],'neutral_clone_exact_before_intervention':True,'neutral_intervention_scope_exact':True,'neutral_masked_post_intervention_matches_source':True,'future_learning_enabled_both_branches':True,'owner_generation_requirement':1,'structure_identity_exact':True},'branch_records':[{'record_index':0,'world_tick':21,'learned':{'pre_world_body_sha256':'same','canonical_intents':[_intent(action=1)],'owners':[_owner(accepted=learned_accepts)]},'neutral':{'pre_world_body_sha256':'same','canonical_intents':[_intent(action=2)],'owners':[_owner(accepted=not learned_accepts)]}}]}
+def _censor(pi,pair,side):
+    return {'schema':BRANCH_SCHEMA,'pair_ordinal':pi,'structures':list(pair),'structure_side':side,'side_orientation':1 if side==pair[0] else -1,'raw_status':'CENSOR_NO_GENERATION1_FIRST_WRITE_OPPORTUNITY','anchor_tick':None,'branch_records':[]}
+
+def _arm(block,assignment,cell,support_pair=None,identified=True):
+    counts={}
+    if support_pair is not None:
+        s1,s2=structure_pairs()[support_pair]
+        counts={str(s1):2,str(s2):0} if cell=='H1' else {str(s1):1,str(s2):1}
+    branches=[]
+    if cell=='H1':
+        for pi in mediation_pair_ordinals_for_arm(block['id'],assignment):
+            pair=structure_pairs()[pi]
+            for side in pair:
+                if identified and pi==support_pair and side==pair[0]: branches.append(_identified(pi,pair,side,True))
+                else: branches.append(_censor(pi,pair,side))
+    return {'block_id':block['id'],'panel':block['panel'],'cohort':block['cohort'],'world_seed':block['world_seed'],'assignment_seed':block['assignment_seed'],'replacement_seed':block['replacement_seed'],'assignment':assignment,'cell':cell,'ticks_recorded':PANEL_TICKS,'world_identity_sha256':f"world-{block['id']}",'structure_panel_sha256':f"panel-{block['panel']}",'structure_panel_descriptor_sha256':f"descriptor-{block['panel']}",'initial_static_policy_learning_affordance_all':True,'treatment_structure_index_by_lineage':{'1':0},'reciprocal_assignment_integrity':True,'descendant_parent_births_by_treatment_structure_index':counts,'parent_child_identity_all':True,'newborn_acquired_delta_zero_all':True,'inherit_structure_on_birth':True,'parent_copy_pre_replacement_all':True,'neutral_replacement_count':1 if cell=='H0' else 0,'birth_count':1,'neutral_replacement_parent_identity_different_all':True,'neutral_replacement_source_panel_all':True,'neutral_replacement_static_positive_all':True,'neutral_replacement_nonstructural_unchanged_all':True,'neutral_replacement_before_next_activation_all':True,'observer_lineage_or_structure_feedback':False,'designer_fitness_or_reward':False,'mediation_branches':branches}
+
+
+def test_fresh_static_panel_supply_and_sha():
+    p1,_,n1=selected_panel_descriptors('P1'); p2,_,n2=selected_panel_descriptors('P2')
+    assert n1==26 and n2==36 and len(p1)==len(p2)==24
+    assert len({x['structural_sha256'] for x in p1})==24 and len({x['structural_sha256'] for x in p2})==24
+    assert panel_descriptor_sha('P1')=='c95b29d24ee9cff667f094cd45a8d93dec2cc2639a0e01a3e8ef070c76c7603f'
+    assert panel_descriptor_sha('P2')=='fc06d19785f0d9a337a0d8765e03d75db06a80cbddf06604533fb7cf272ff1db'
+
+def test_balanced_schedule_seeds_are_frozen():
+    assert BRANCH_SCHEDULE_SEEDS=={('P1','A'):132501,('P1','B'):132502,('P2','A'):132503,('P2','B'):132504}
+
+def test_every_panel_cohort_covers_all_pairs_exactly_once():
+    for panel in ('P1','P2'):
+        for cohort in ('A','B'):
+            sched=mediation_pair_schedule(panel,cohort)
+            assert list(sched)==h1_arms(panel,cohort)
+            assert all(len(v)==3 for v in sched.values())
+            flat=[x for v in sched.values() for x in v]
+            assert sorted(flat)==list(range(12)) and len(flat)==len(set(flat))==12
+
+def test_each_pair_has_one_designated_arm_per_cohort():
+    for panel in ('P1','P2'):
+        for cohort in ('A','B'):
+            for pi in range(12):
+                arm=designated_arm_for_pair(panel,cohort,pi)
+                assert pi in mediation_pair_schedule(panel,cohort)[arm]
+
+def test_each_h1_arm_has_three_pairs_and_six_side_tasks():
+    for b in BLOCKS:
+        for a in ASSIGNMENTS:
+            assert len(mediation_pair_ordinals_for_arm(b['id'],a))==3
+
+def test_primary_contrast_contract():
+    assert D(0,0)==0.0 and D(2,0)==1.0 and D(0,2)==-1.0
+    assert sign(0)==0 and sign(.1)==1 and sign(-.1)==-1
+    assert aligned_nonzero(.2,1) and not aligned_nonzero(-.2,1)
+
+def test_v0345_primary_estimand_functions_are_ast_exact():
+    new=_funcs(STUDY/'contract.py'); old=_funcs(PROJECT/'studies/d1z_subject_vm_selection_capability_qualified_leverage_v1/contract.py')
+    for name in ('structure_pairs','heredity_on','sign','D','C','I','aligned_nonzero','assignment_indices','reciprocal_ok','replacement_index'):
+        assert _eq(new[name],old[name]),name
+
+def test_v3_branch_assessor_functions_are_ast_exact():
+    new=_funcs(STUDY/'contract.py'); old=_funcs(PROJECT/'studies/d1z_subject_vm_selection_integrated_colocalization_v3/contract.py')
+    for name in ('owner_key','_intent_tuple','intent_map','owner_map','differing_intent_owners','_reproduction_state_diff','assess_branch'):
+        assert _eq(new[name],old[name]),name
+
+def test_v3_layered_branch_runtime_functions_are_ast_exact():
+    new=_funcs(STUDY/'run_probe.py'); old=_funcs(PROJECT/'studies/d1z_subject_vm_selection_integrated_colocalization_v3/run_probe.py')
+    for name in ('_feedback_plasticity_accounting_snapshot','_feedback_plasticity_accounting_delta','_capture_activation_prestate','_capture_persistent_writers_from_returned_batch','batch_accounting_coverage_exact','step_with_predeath_write_capture','neutralize_treated_learned_state','intervention_scope_exact','preintent_world_body_projection','_preintent_world_body_sha','_branch_record','_all_written_owners_branchable'):
+        assert _eq(new[name],old[name]),name
+
+def test_branch_censor_is_valid_non_evaluable():
+    r=assess_branch(_censor(1,(2,3),2)); assert r['valid'] and not r['evaluable'] and not r['identified']
+def test_branch_identifies_structure_oriented_direction():
+    assert assess_branch(_identified(1,(2,3),2,True))['witnesses'][0]['structure_oriented_M']==1
+    assert assess_branch(_identified(1,(2,3),3,False))['witnesses'][0]['structure_oriented_M']==1
+
+def test_branch_preintent_mismatch_fails_closed():
+    x=_identified(1,(2,3),2);x['branch_records'][0]['neutral']['pre_world_body_sha256']='bad';r=assess_branch(x);assert not r['valid'] and r['status']=='INVALID_PREINTENT_WORLD_DIVERGENCE'
+def test_branch_clone_mismatch_fails_closed():
+    x=_identified(1,(2,3),2);x['boundary']['neutral_clone_exact_before_intervention']=False;r=assess_branch(x);assert not r['valid'] and r['status']=='INVALID_BRANCH_CLONE_IDENTITY'
+
+def test_block_rejects_unexpected_non_designated_branch():
+    b=BLOCKS[0]; reports={(a,c):_arm(b,a,c) for a in ASSIGNMENTS for c in CELLS}
+    pi=next(x for x in range(12) if x not in mediation_pair_ordinals_for_arm(b['id'],'A'))
+    pair=structure_pairs()[pi]; reports[('A','H1')]['mediation_branches'].append(_censor(pi,pair,pair[0]))
+    with pytest.raises(ValueError,match='unexpected mediation branch'): assess_block(reports,b['id'])
+
+def test_block_rejects_missing_designated_side():
+    b=BLOCKS[0]; reports={(a,c):_arm(b,a,c) for a in ASSIGNMENTS for c in CELLS}
+    reports[('A','H1')]['mediation_branches'].pop()
+    with pytest.raises(ValueError,match='missing designated mediation sides'): assess_block(reports,b['id'])
+
+def test_primary_counts_survive_all_mediation_censors():
+    b=BLOCKS[0]; pi=0; reports={(a,c):_arm(b,a,c,support_pair=pi,identified=False) for a in ASSIGNMENTS for c in CELLS}; out=assess_block(reports,b['id'])
+    assert out['integrity_ok'] and out['pair_results'][pi]['C_H1']==1.0 and out['pair_results'][pi]['C_H0']==0.0
+
+def test_full_synthetic_panel_can_identify_one_pair_per_panel():
+    blocks=[]
+    for b in BLOCKS:
+        pi=0
+        reports={(a,c):_arm(b,a,c,support_pair=pi,identified=True) for a in ASSIGNMENTS for c in CELLS}
+        blocks.append(assess_block(reports,b['id']))
+    panel=assemble_panel(blocks)
+    assert panel['status']==SUCCESS_LABEL and panel['selection_qualification'] is True and panel['identified_pair_count']==2
+    assert all(x['supported'] for x in panel['structure_panels'].values())
+
+def test_no_mediation_witness_keeps_valid_panel_but_not_qualified():
+    blocks=[]
+    for b in BLOCKS:
+        reports={(a,c):_arm(b,a,c,support_pair=0,identified=False) for a in ASSIGNMENTS for c in CELLS};blocks.append(assess_block(reports,b['id']))
+    panel=assemble_panel(blocks);assert panel['status']=='NOT_QUALIFIED_OR_INCONCLUSIVE' and panel['invalid_block_count']==0 and panel['invalid_branch_count']==0
+
+def test_wrong_mediation_direction_does_not_identify():
+    blocks=[]
+    for b in BLOCKS:
+        reports={(a,c):_arm(b,a,c,support_pair=0,identified=False) for a in ASSIGNMENTS for c in CELLS}
+        # only if pair0 is designated here, set S1 witness opposite positive primary direction
+        for a in ASSIGNMENTS:
+            if 0 in mediation_pair_ordinals_for_arm(b['id'],a):
+                pair=structure_pairs()[0]; arr=reports[(a,'H1')]['mediation_branches']; reports[(a,'H1')]['mediation_branches']=[_identified(0,pair,pair[0],False) if x['pair_ordinal']==0 and x['structure_side']==pair[0] else x for x in arr]
+        blocks.append(assess_block(reports,b['id']))
+    assert assemble_panel(blocks)['selection_qualification'] is False
+
+def test_mechanical_branch_invalidity_fails_panel_closed():
+    blocks=[]; damaged=False
+    for b in BLOCKS:
+        reports={(a,c):_arm(b,a,c,support_pair=0,identified=True) for a in ASSIGNMENTS for c in CELLS}
+        if not damaged:
+            for a in ASSIGNMENTS:
+                for branch in reports[(a,'H1')]['mediation_branches']:
+                    if branch.get('raw_status')=='BRANCH_COMPLETE_ASSESSMENT_NOT_RUN':
+                        branch['boundary']['neutral_clone_exact_before_intervention']=False
+                        damaged=True
+                        break
+                if damaged:
+                    break
+        blocks.append(assess_block(reports,b['id']))
+    assert damaged is True
+    p=assemble_panel(blocks);assert p['status']=='INVALID_FAIL_CLOSED' and p['selection_qualification'] is False and p['invalid_branch_count']>=1
+
+def test_static_positive_h0_integrity_is_required():
+    b=BLOCKS[0];reports={(a,c):_arm(b,a,c) for a in ASSIGNMENTS for c in CELLS};reports[('A','H0')]['neutral_replacement_static_positive_all']=False
+    assert assess_block(reports,b['id'])['integrity_ok'] is False
+
+def test_runner_worker_contract():
+    spec=importlib.util.spec_from_file_location('panel',STUDY/'run_panel.py');assert spec and spec.loader;m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
+    assert len(m.jobs())==32 and m.resolve_max_workers(16,32)==16 and 1<=m.resolve_max_workers(0,32)<=16
+    with pytest.raises(ValueError):m.resolve_max_workers(8,32)
+
+def test_probe_declares_designated_schedule_and_no_old_pair_sample():
+    s=(STUDY/'run_probe.py').read_text(); assert 'mediation_pair_ordinals_for_arm' in s and 'MEDIATION_PAIR_SAMPLE_SEEDS' not in s and 'STRUCTURE_PANELS' not in s
+
+def test_probe_static_panel_and_h0_capability_floor_are_explicit():
+    s=(STUDY/'run_probe.py').read_text();assert 'selected_panel_descriptors' in s and 'neutral_replacement_static_positive_all' in s and 'initial_static_policy_learning_affordance_all' in s
+
+def test_source_paths_unique_and_include_current_authority():
+    paths=target_source_paths();assert len(paths)==len(set(paths));assert 'docs/迭代/v0.348_balanced_all_pair_capability_qualified_integrated_Selection资格预注册.md' in paths
+
+def test_fresh_audit_is_clean_and_old_identity_reuse_forbidden():
+    a=json.loads((STUDY/'fresh_seed_audit.json').read_text());assert a['all_candidate_seeds_unused'] is True and a['collisions']==[] and len(a['candidate_seeds'])==60 and a['v0342_v0343_v0345_v0346_identity_reuse_forbidden'] is True
+
+def test_close_before_rename_finalization():
+    # mechanical fake: finalize must call close before rename
+    spec=importlib.util.spec_from_file_location('probe',STUDY/'run_probe.py');assert spec and spec.loader;m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
+    events=[]
+    class P:
+        def is_dir(self): return True
+        def rename(self,other): events.append('rename')
+    class F:
+        def exists(self): return False
+    class Sim: pass
+    old=m.close_simulations
+    try:
+        m.close_simulations=lambda sims:events.append('close')
+        m.finalize_arm_directory(partial=P(),final=F(),simulations=(Sim(),))
+    finally:m.close_simulations=old
+    assert events==['close','rename']
