@@ -6825,6 +6825,40 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PREREGISTRATION",
         "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-V1-PANEL"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-SELECTION-RETURN-AFTER-ACTION-OWNER-LOCALIZATION-REVIEW",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-SELECTION-RETURN-AFTER-ACTION-OWNER-LOCALIZATION-REVIEW",
+      "evidence_class": "CONTRACT_REVIEW",
+      "status": "COMPLETE_SOURCE_REVIEW_INTEGRATED_V3_COMPACT_POLICY_SIDECAR_PREREGISTRATION_ALLOWED",
+      "source_doc": "docs/迭代/v0.370_fresh_integrated_Selection_return_after_Action_owner_localization_source-first审查.md",
+      "simulation_runs": 0,
+      "v3_action_crossings": 5,
+      "v3_treated_owner_first": 5,
+      "v3_cross_owner_first": 0,
+      "v3_bounded_no_action": 11,
+      "historical_integrated_raw_report_total_bytes": 856779784,
+      "historical_integrated_branch_records": 4238,
+      "same_owner_B2_preserved": true,
+      "persistent_categorical_trace_writer_admitted": false,
+      "stateless_rng_sidecar_admitted": true,
+      "recomputed_action_exact_match_required": true,
+      "full_fd_transport_required": true,
+      "formal_max_workers": 16,
+      "shared_runtime_change": false,
+      "selection_qualification": false,
+      "baseline_promotion_authorized": false,
+      "cross_owner_mediation_admitted": false,
+      "latent_ownership_implementation_authorized": false,
+      "correlated_mutation_implementation_authorized": false,
+      "artifacts": [
+        "docs/迭代/v0.370_fresh_integrated_Selection_return_after_Action_owner_localization_source-first审查.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PANEL",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PANEL",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-REVIEW"
+      ]
     }
   ]
 }

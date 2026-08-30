@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3",
+  "active_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-SELECTION-RETURN-AFTER-ACTION-OWNER-LOCALIZATION-REVIEW",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -15990,6 +15990,179 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PANEL"
       ],
       "result_summary": "Formal fresh 318xxx V3 completed 16/16 with one-shot raw-only assessment: 5/16 crossed sampled Action/canonical intent within the frozen 16-tick horizon, all 5 first Action owners were the treated owner, 0 cross-owner/mixed first, and 11/16 completed with bounded no-Action status. Action-owner identifiability is now sufficient to return to a zero-Simulation fresh integrated Selection source review; Selection itself remains HOLD."
+    },
+    {
+      "id": "SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-SELECTION-RETURN-AFTER-ACTION-OWNER-LOCALIZATION-REVIEW",
+      "type": "CONTRACT_AUDIT",
+      "status": "COMPLETE_SOURCE_REVIEW_INTEGRATED_V3_COMPACT_POLICY_SIDECAR_PREREGISTRATION_ALLOWED",
+      "evidence_class": "CONTRACT_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Zero-Simulation source-first review after fresh Action-owner localization. Preserve the v0.360 sampled-policy integrated B2-B4 estimand and admit only a compact observation sidecar plus proven full-FD transport before a new fresh integrated preregistration.",
+      "parent_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3",
+      "source_doc": "docs/迭代/v0.370_fresh_integrated_Selection_return_after_Action_owner_localization_source-first审查.md",
+      "stop_conditions": [
+        "Simulation runs=0 in this review; no target or execution is created here.",
+        "Do not rerun/reassess 152xxx or 318xxx and do not reuse either family as a fresh selector.",
+        "Do not relax same-owner B2, replace B2 with sampled Action, or infer distributed mediation from intermediate cross-owner logits.",
+        "Do not enable persistent full categorical trace writing in the future integrated panel merely for diagnostics.",
+        "Do not admit latent ownership, correlated mutation, baseline promotion or catalytic screening."
+      ],
+      "support_conditions": [
+        "v0.369 fresh V3 localized 5/5 Action/intent crossings to the treated owner with 0 cross-owner/mixed first.",
+        "v0.360 integrated v2 already contains the intended balanced H1/H0 B2-B4 scientific estimand; v0.361 failed closed on owner identifiability rather than producing a Selection verdict.",
+        "Policy Action sampling is counter-based and can be observation-only recomputed from run_seed/tick/stable_id/draw_index without mutable RNG consumption.",
+        "Historical integrated raw is already large (~819 MB root, 4238 branch records), so persistent categorical JSONL is unnecessary observer cost."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "protocol": {
+        "mode": "zero-simulation-fresh-integrated-selection-return-after-action-owner-localization-review",
+        "simulation_runs_authorized": 0,
+        "historical_152xxx_reassessment_authorized": false,
+        "historical_318xxx_rerun_or_reassessment_authorized": false,
+        "shared_runtime_change": false,
+        "new_runtime_mechanism_authorized": false,
+        "same_owner_B2_preserved": true,
+        "sampled_action_replaces_B2": false,
+        "cross_owner_mediation_admitted": false,
+        "latent_ownership_mechanism_authorized": false,
+        "correlated_mutation_mechanism_authorized": false,
+        "parent_diagnostic": {
+          "v3_action_divergence_worlds": 5,
+          "v3_bounded_no_action_worlds": 11,
+          "v3_treated_owner_action_first_worlds": 5,
+          "v3_cross_owner_action_first_worlds": 0,
+          "v3_mixed_owner_action_first_worlds": 0,
+          "v3_first_policy_cross_owner_cooccurrence_worlds": 6,
+          "v3_action_positive_with_cross_owner_first_policy_cooccurrence_worlds": 3,
+          "interpretation": "Action-owner localization supports retaining the existing same-owner B2 while treating intermediate cross-owner policy differences as diagnostic context only."
+        },
+        "integrated_science_preserved": {
+          "parent_study": "studies/d1z_subject_vm_sampled_policy_selection_integrated_v2",
+          "panel_count": 2,
+          "structures_per_panel": 24,
+          "pairs_per_panel": 12,
+          "world_blocks_per_panel": 4,
+          "reciprocal_assignments": true,
+          "cells": [
+            "H1_EXACT_HEREDITY",
+            "H0_SAME_PANEL_STATIC_POSITIVE_IDENTITY_REPLACEMENT"
+          ],
+          "ticks": 256,
+          "all_blocks_ITT": true,
+          "sampled_policy_eligibility": true,
+          "ordinary_feedback_modulation_unchanged": true,
+          "E6_binding_consumption_enabled": false,
+          "mutation_evolution_enabled": false,
+          "H1_arms_per_cohort": 4,
+          "pairs_per_designated_arm": 3,
+          "designated_arms_per_pair_per_cohort": 1,
+          "both_structure_sides_monitored": true,
+          "pair_schedule_outcome_independent": true,
+          "B0": "generation>=1 owner-lifetime first persistent float32 learned-state write with pre-death capture",
+          "B2": "first canonical-intent divergence belongs to treated owner set",
+          "B3_B4": "same stable owner; B4 accepted reproduction within T",
+          "direction_alignment": "structure-oriented M aligned with cohort C_H1",
+          "panel_support": "at least one exact pair passes primary + heredity + A/B designated-arm aligned B0-B4",
+          "overall_support": "both independent fresh panels supported"
+        },
+        "compact_policy_sidecar": {
+          "study_local_observation_only": true,
+          "persistent_categorical_trace_writer_enabled": false,
+          "stateless_rng_recomputation": true,
+          "random_context": "RandomContext(run_seed, tick, phase=50, stream=Stream.POLICY_ACTION)",
+          "draw_index": 0,
+          "stable_entity_ids_used": true,
+          "recomputed_action_must_equal_runtime_action": true,
+          "mismatch_status": "INVALID_OBSERVER_RECOMPUTED_ACTION_MISMATCH",
+          "earliest_policy_difference_fields": [
+            "record_index",
+            "layer",
+            "owner_keys",
+            "treated_owner_overlap"
+          ],
+          "B2_candidate_policy_snapshot_fields": [
+            "divergent_owner_keys",
+            "treated_owner_keys",
+            "genetic_logits",
+            "subject_vm_logits",
+            "combined_logits",
+            "action_mask",
+            "probabilities",
+            "cdf",
+            "random_key",
+            "uniform_draw",
+            "sampled_action",
+            "canonical_intent"
+          ],
+          "sidecar_raw_inconsistency_fail_closed": true,
+          "sidecar_changes_selection_support_definition": false
+        },
+        "artifact_cost_audit": {
+          "historical_integrated_result_root_approx_mb": 819,
+          "historical_raw_report_count": 32,
+          "historical_raw_report_total_bytes": 856779784,
+          "historical_raw_report_average_bytes": 26774368,
+          "historical_mediation_branches": 96,
+          "historical_anchored_branches": 23,
+          "historical_branch_records": 4238,
+          "historical_max_records_per_branch": 227,
+          "persistent_full_categorical_trace_rejected": true,
+          "raw_schema_compression_deferred": true
+        },
+        "required_lineage_regressions": [
+          "pair_arm_balanced_schedule",
+          "H1_H0_heredity_and_replacement_mapping",
+          "sampled_policy_subject_config",
+          "first_persistent_write_predeath_capture",
+          "clone_neutralization_intervention_scope_preintent_projection",
+          "canonical_intent_and_reproduction_state_helpers",
+          "assess_branch_same_owner_B2_B4_science",
+          "block_panel_integrated_selection_estimator_and_gate",
+          "runner_32_arm_isolation_and_first_child_failure"
+        ],
+        "allowed_future_source_deltas": [
+          "fresh_identity",
+          "artifact_schema_identity",
+          "compact_observer_helpers",
+          "full_fd_transport",
+          "source_identity_list"
+        ],
+        "operational_transport_contract": {
+          "launcher": "setsid -f bash -lc",
+          "outer_stdin": "/dev/null",
+          "outer_stdout_redirect_required": true,
+          "outer_stderr_redirect_required": true,
+          "controller_pid_sentinel": true,
+          "controller_rc_sentinel": true,
+          "independent_short_polling_only": true,
+          "session_observe_for_controller_forbidden": true,
+          "formal_max_workers": 16,
+          "transport_scientific_identity": false
+        },
+        "candidate_verdicts": {
+          "C0_RESTORE_OR_REASSESS_152XXX": "REJECTED_SINGLE_USE_FAIL_CLOSED_HISTORY",
+          "C1_RELAX_B2_TO_ANY_CROSS_OWNER_FIRST_INTENT": "REJECTED_V3_DOES_NOT_SUPPORT_NECESSITY",
+          "C2_IMPLEMENT_LATENT_OR_DISTRIBUTED_OWNER_NOW": "REJECTED_HYPOTHESIS_ONLY_NOT_ADMITTED",
+          "C3_COPY_V3_PERSISTENT_CATEGORICAL_TRACE_TO_INTEGRATED": "REJECTED_UNNECESSARY_IO_AND_OBSERVER_SURFACE",
+          "C4_PROTOCOL_EXACT_INTEGRATED_SCIENCE_COMPACT_POLICY_SIDECAR_FULL_FD": "ADMITTED_NEXT_PREREGISTRATION",
+          "C5_REWRITE_OR_COMPRESS_INTEGRATED_RAW_SCHEMA_NOW": "DEFERRED_SEPARATE_ZERO_SIM_REVIEW_IF_NEEDED"
+        },
+        "fresh_family_required": true,
+        "fresh_result_transport_identity_required": true,
+        "selection_gate_status": "HOLD_FRESH_INTEGRATED_V3_PREREGISTRATION_REQUIRED",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "PREREGISTER_FRESH_SAMPLED_POLICY_INTEGRATED_B2_B4_V3_COMPACT_POLICY_SIDECAR"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-SELECTION-RETURN-AFTER-ACTION-OWNER-LOCALIZATION-REVIEW"
+      ],
+      "result_summary": "Zero-Simulation review admits one minimal return path: protocol-exact v0.360 integrated Selection science with same-owner B2 unchanged, a compact fail-closed policy/RNG sidecar based on stateless recomputation, and the proven full-FD controller transport. Fresh-family preregistration is required before any Simulation."
     }
   ]
 }

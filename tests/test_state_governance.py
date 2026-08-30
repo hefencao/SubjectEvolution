@@ -3783,72 +3783,85 @@ def test_v0368_fresh_v3_bounded_action_trace_preregistration_is_frozen_history_a
         assert hashlib.sha256(path.read_bytes()).hexdigest()==item["sha256"],item["path"]
 
 
-def test_v0369_v3_bounded_action_trace_result_is_active_and_returns_to_integrated_review() -> None:
+def test_v0369_v3_bounded_action_trace_result_is_frozen_history() -> None:
+    experiments={item["id"]:item for item in _json("state/experiment_registry.json")["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    rid="SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3"
+    x=experiments[rid]; er=x["protocol"]["execution_result"]
+    assert x["status"]=="COMPLETE_DIAGNOSTIC_TREATED_OWNER_ACTION_MANIFESTATION_NO_CROSS_OWNER_FIRST"
+    assert er["source_commit"]=="a887bcccbc0aeebf8c3771b92ef90def15d9fab2" and er["controller_rc"]==0 and er["assessor_rc"]==0
+    assert er["final_world_count"]==16 and er["partial_world_count"]==0 and er["independent_assessment_runs"]==1
+    assert er["action_divergence_worlds"]==5 and er["bounded_no_action_divergence_worlds"]==11
+    assert er["treated_owner_action_first_worlds"]==5 and er["cross_owner_action_first_worlds"]==0 and er["mixed_owner_action_first_worlds"]==0
+    assert er["first_policy_contains_cross_owner_worlds"]==6 and er["action_crossing_worlds_with_cross_owner_in_first_policy_set"]==3
+    assert er["selection_qualification"] is False and er["same_owner_B2_changed"] is False
+    ev=evidence[f"EVID-{rid}-PANEL"]
+    assert ev["simulation_runs"]==16 and ev["action_divergence_worlds"]==5 and ev["treated_owner_action_first_worlds"]==5 and ev["cross_owner_action_first_worlds"]==0
+    assert decisions[f"DEC-{rid}-PANEL"]["status"]=="DIAGNOSTIC_COMPLETE_TREATED_OWNER_ACTION_MANIFESTATION_FRESH_INTEGRATED_SELECTION_RETURN_REVIEW_NEXT"
+    target=ROOT/"studies/d1z_subject_vm_sampled_policy_cross_owner_policy_phase_trace_v3/target.json"
+    assert hashlib.sha256(target.read_bytes()).hexdigest()=="a5adf9ad680f52a89bbd812c2c9444362e76f0cb4581514499808d65caeebe91"
+
+
+def test_v0370_integrated_selection_return_review_is_active_and_zero_sim() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
     evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
     decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
     hypotheses=_json("state/hypothesis_ledger.json")
-    rid="SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3"
-    source="docs/迭代/v0.369_full_fd_bounded_action_trace_v3结果与下一步.md"
-    result_doc="docs/results/SUBJECT_NN_SAMPLED_POLICY_BOUNDED_ACTION_TRACE_V3.md"
-    evid=f"EVID-{rid}-PANEL"; dec=f"DEC-{rid}-PANEL"
-    next_p0="REVIEW_FRESH_INTEGRATED_SAMPLED_POLICY_SELECTION_RETURN_AFTER_ACTION_OWNER_LOCALIZATION"
-    assert experiments_doc["active_experiment_id"]==rid
-    assert manifest["active_experiment_id"]==rid and manifest["active_iteration_source"]==source
+    rid="SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-SELECTION-RETURN-AFTER-ACTION-OWNER-LOCALIZATION-REVIEW"
+    source="docs/迭代/v0.370_fresh_integrated_Selection_return_after_Action_owner_localization_source-first审查.md"
+    evid=f"EVID-{rid}"; dec=f"DEC-{rid}"
+    next_p0="PREREGISTER_FRESH_SAMPLED_POLICY_INTEGRATED_B2_B4_V3_COMPACT_POLICY_SIDECAR"
+    assert experiments_doc["active_experiment_id"]==rid and manifest["active_experiment_id"]==rid and manifest["active_iteration_source"]==source
     assert manifest["active_task"]=={
         "id":rid,
-        "status":"COMPLETE_DIAGNOSTIC_TREATED_OWNER_ACTION_MANIFESTATION_NO_CROSS_OWNER_FIRST",
-        "purpose":"Review how the now-identified treated-owner Action boundary should return to a fresh integrated sampled-policy B2-B4 Selection target without changing same-owner B2 or admitting new owner mechanisms.",
+        "status":"COMPLETE_SOURCE_REVIEW_INTEGRATED_V3_COMPACT_POLICY_SIDECAR_PREREGISTRATION_ALLOWED",
+        "purpose":"Preregister a fresh sampled-policy integrated B2-B4 V3 with v0.360 science exact, same-owner B2 unchanged, compact stateless policy sidecar, and full-FD transport; run no Simulation until target freeze and clean prereg commit.",
         "next_p0":next_p0,
     }
-    x=experiments[rid]; pr=x["protocol"]; er=pr["execution_result"]
-    assert x["status"]=="COMPLETE_DIAGNOSTIC_TREATED_OWNER_ACTION_MANIFESTATION_NO_CROSS_OWNER_FIRST"
-    assert x["evidence_class"]=="DEVELOPMENT_PROBE" and x["source_doc"]==source
-    assert er["status"]=="COMPLETE_DIAGNOSTIC" and er["source_commit"]=="a887bcccbc0aeebf8c3771b92ef90def15d9fab2"
-    assert er["requested_max_workers"]==er["resolved_max_workers"]==16 and er["outer_full_fd_detach"] is True
-    assert er["controller_rc"]==0 and er["controller_stderr_bytes"]==0 and er["assessor_rc"]==0
-    assert er["final_world_count"]==16 and er["partial_world_count"]==0 and er["observation_report_count"]==16 and er["world_manifest_count"]==16
-    assert er["child_stdout_log_count"]==16 and er["child_stderr_log_count"]==16 and er["nonempty_child_stderr_count"]==0
-    assert er["independent_assessment_runs"]==1 and er["complete_diagnostic_worlds"]==16 and er["censored_no_opportunity_worlds"]==0 and er["invalid_worlds"]==0
-    assert er["action_divergence_worlds"]==5 and er["bounded_no_action_divergence_worlds"]==11
-    assert er["action_divergence_layer_counts"]=={"canonical_intent":3,"sampled_action":2}
-    assert er["action_divergence_tick_offset_counts"]=={"0":1,"1":2,"2":1,"4":1}
-    assert er["treated_owner_action_first_worlds"]==5 and er["cross_owner_action_first_worlds"]==0 and er["mixed_owner_action_first_worlds"]==0
-    assert er["first_policy_layer_counts"]=={"subject_vm_logits":16}
-    assert er["first_policy_contains_treated_worlds"]==15 and er["first_policy_contains_cross_owner_worlds"]==6 and er["first_policy_cross_only_worlds"]==1
-    assert er["action_crossing_worlds_with_cross_owner_in_first_policy_set"]==3
-    assert er["panel_canonical_sha256"]=="ded2c87c4b7da233e78cfb49b6b881cc411631d9e568aa33844eabd64f45aa8a"
-    assert er["panel_file_sha256"]=="3a6fdca96faeeedb59a9e9f07d39f110f5ecad0fd179f5e63c928966ebca7eaf"
-    assert er["artifact_manifest_canonical_sha256"]=="a5a8d0d1c8f5a8602d0806f20bbf2a5ee3fbacad3c737c197646e8471dd13a0e"
-    assert er["artifact_manifest_file_sha256"]=="9a7dac56aa236b18bc252736d6a1315d3446960953feb6fbdbd4cda2ae221142"
-    assert er["controller_stdout_sha256"]=="d8eb1fac61e5cd61fe230e42a760b9e7f43d3760763038aa1ea61c891bb42da6"
-    assert er["controller_stderr_sha256"]=="e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    assert er["selection_qualification"] is False and er["baseline_promotion_authorized"] is False and er["distributed_mediation_claimed"] is False
-    assert er["same_owner_B2_changed"] is False and er["resume_or_rerun_authorized"] is False and er["reassessment_authorized"] is False and er["horizon_extension_authorized"] is False
-    assert pr["selection_gate_status"]=="HOLD_ACTION_OWNER_IDENTIFIED_FITNESS_REPRODUCTION_NOT_TESTED" and pr["next_p0"]==next_p0
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["type"]=="CONTRACT_AUDIT" and x["status"]=="COMPLETE_SOURCE_REVIEW_INTEGRATED_V3_COMPACT_POLICY_SIDECAR_PREREGISTRATION_ALLOWED"
+    assert x["evidence_class"]=="CONTRACT_REVIEW" and x["new_mechanism"] is False
+    assert x["parent_experiment_id"]=="SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3" and x["source_doc"]==source
+    assert pr["simulation_runs_authorized"]==0 and pr["historical_152xxx_reassessment_authorized"] is False and pr["historical_318xxx_rerun_or_reassessment_authorized"] is False
+    assert pr["shared_runtime_change"] is False and pr["new_runtime_mechanism_authorized"] is False
+    assert pr["same_owner_B2_preserved"] is True and pr["sampled_action_replaces_B2"] is False and pr["cross_owner_mediation_admitted"] is False
+    assert pr["latent_ownership_mechanism_authorized"] is False and pr["correlated_mutation_mechanism_authorized"] is False
+    pd=pr["parent_diagnostic"]
+    assert pd["v3_action_divergence_worlds"]==5 and pd["v3_bounded_no_action_worlds"]==11 and pd["v3_treated_owner_action_first_worlds"]==5 and pd["v3_cross_owner_action_first_worlds"]==0
+    sc=pr["integrated_science_preserved"]
+    assert sc["panel_count"]==2 and sc["structures_per_panel"]==24 and sc["pairs_per_panel"]==12 and sc["world_blocks_per_panel"]==4 and sc["ticks"]==256
+    assert sc["all_blocks_ITT"] is True and sc["reciprocal_assignments"] is True and sc["sampled_policy_eligibility"] is True
+    assert sc["B2"]=="first canonical-intent divergence belongs to treated owner set" and sc["B3_B4"]=="same stable owner; B4 accepted reproduction within T"
+    side=pr["compact_policy_sidecar"]
+    assert side["study_local_observation_only"] is True and side["persistent_categorical_trace_writer_enabled"] is False and side["stateless_rng_recomputation"] is True
+    assert side["draw_index"]==0 and side["stable_entity_ids_used"] is True and side["recomputed_action_must_equal_runtime_action"] is True
+    assert side["mismatch_status"]=="INVALID_OBSERVER_RECOMPUTED_ACTION_MISMATCH" and side["sidecar_raw_inconsistency_fail_closed"] is True and side["sidecar_changes_selection_support_definition"] is False
+    cost=pr["artifact_cost_audit"]
+    assert cost["historical_integrated_result_root_approx_mb"]==819 and cost["historical_raw_report_count"]==32 and cost["historical_mediation_branches"]==96 and cost["historical_anchored_branches"]==23 and cost["historical_branch_records"]==4238 and cost["historical_max_records_per_branch"]==227
+    assert cost["persistent_full_categorical_trace_rejected"] is True and cost["raw_schema_compression_deferred"] is True
+    assert len(pr["required_lineage_regressions"])==9
+    tr=pr["operational_transport_contract"]
+    assert tr["launcher"]=="setsid -f bash -lc" and tr["outer_stdin"]=="/dev/null" and tr["outer_stdout_redirect_required"] is True and tr["outer_stderr_redirect_required"] is True
+    assert tr["independent_short_polling_only"] is True and tr["session_observe_for_controller_forbidden"] is True and tr["formal_max_workers"]==16 and tr["transport_scientific_identity"] is False
+    cv=pr["candidate_verdicts"]
+    assert cv["C4_PROTOCOL_EXACT_INTEGRATED_SCIENCE_COMPACT_POLICY_SIDECAR_FULL_FD"]=="ADMITTED_NEXT_PREREGISTRATION"
+    assert cv["C0_RESTORE_OR_REASSESS_152XXX"].startswith("REJECTED") and cv["C1_RELAX_B2_TO_ANY_CROSS_OWNER_FIRST_INTENT"].startswith("REJECTED") and cv["C2_IMPLEMENT_LATENT_OR_DISTRIBUTED_OWNER_NOW"].startswith("REJECTED") and cv["C3_COPY_V3_PERSISTENT_CATEGORICAL_TRACE_TO_INTEGRATED"].startswith("REJECTED")
+    assert pr["fresh_family_required"] is True and pr["selection_gate_status"]=="HOLD_FRESH_INTEGRATED_V3_PREREGISTRATION_REQUIRED" and pr["next_p0"]==next_p0
     ev=evidence[evid]
-    assert ev["status"]=="COMPLETE_DIAGNOSTIC_TREATED_OWNER_ACTION_MANIFESTATION_NO_CROSS_OWNER_FIRST"
-    assert ev["simulation_runs"]==16 and ev["complete_final_world_artifacts"]==16 and ev["partial_world_artifacts"]==0 and ev["independent_assessment_runs"]==1
-    assert ev["action_divergence_worlds"]==5 and ev["bounded_no_action_divergence_worlds"]==11
-    assert ev["treated_owner_action_first_worlds"]==5 and ev["cross_owner_action_first_worlds"]==0 and ev["mixed_owner_action_first_worlds"]==0
-    assert source in ev["artifacts"] and result_doc in ev["artifacts"]
-    de=decisions[dec]
-    assert de["status"]=="DIAGNOSTIC_COMPLETE_TREATED_OWNER_ACTION_MANIFESTATION_FRESH_INTEGRATED_SELECTION_RETURN_REVIEW_NEXT" and de["next_p0"]==next_p0
+    assert ev["status"]=="COMPLETE_SOURCE_REVIEW_INTEGRATED_V3_COMPACT_POLICY_SIDECAR_PREREGISTRATION_ALLOWED" and ev["simulation_runs"]==0
+    assert ev["same_owner_B2_preserved"] is True and ev["persistent_categorical_trace_writer_admitted"] is False and ev["stateless_rng_sidecar_admitted"] is True and ev["recomputed_action_exact_match_required"] is True
+    assert decisions[dec]["status"]=="SOURCE_REVIEW_COMPLETE_PROTOCOL_EXACT_INTEGRATED_V3_COMPACT_SIDECAR_PREREGISTRATION_NEXT" and decisions[dec]["next_p0"]==next_p0
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_ACTION_OWNER_IDENTIFIED_FRESH_INTEGRATED_SELECTION_RETURN_REVIEW_REQUIRED"
+    assert issue["status"]=="ACTIVE_FRESH_INTEGRATED_V3_COMPACT_POLICY_SIDECAR_PREREGISTRATION_REQUIRED"
     by={item["id"]:item for item in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="B0_EXPOSURE_AND_TREATED_OWNER_ACTION_MANIFESTATION_SUPPORTED_5_OF_16"
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_SAMPLED_POLICY_OWNER_SUPPORTED_AT_ACTION_BOUNDARY_5_OF_5_NO_CROSS_OWNER_FIRST"
-    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="VALUE_NEUTRAL_BOUNDED_ACTION_TRACE_COMPLETE_NO_VALUE_CHANGE"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_ACTION_OWNER_IDENTIFIED_FITNESS_REPRODUCTION_NOT_TESTED"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="BOUNDED_ACTION_OWNER_IDENTIFIED_FRESH_INTEGRATED_SELECTION_RETURN_REVIEW_NEXT"
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_SAMPLED_POLICY_OWNER_PRESERVED_SAME_OWNER_B2_INTEGRATED_RETURN_ADMITTED"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_FRESH_INTEGRATED_V3_PREREGISTRATION_REQUIRED"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="INTEGRATED_RETURN_DESIGN_IDENTIFIABLE_COMPACT_POLICY_SIDECAR_PREREGISTRATION_NEXT"
     for item in by.values(): assert evid in item["evidence_ids"]
     proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}
     assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY"
     assert proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"]=="HYPOTHESIS_ONLY"
-    # Frozen V3 science/target remains exact after result closeout.
-    target=ROOT/"studies/d1z_subject_vm_sampled_policy_cross_owner_policy_phase_trace_v3/target.json"
-    assert hashlib.sha256(target.read_bytes()).hexdigest()=="a5adf9ad680f52a89bbd812c2c9444362e76f0cb4581514499808d65caeebe91"
