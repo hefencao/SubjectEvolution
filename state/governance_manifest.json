@@ -68,12 +68,12 @@
   "active_task": {
     "id": "SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC",
     "type": "EXPERIMENT",
-    "status": "PREREGISTERED_GENERATION1_STRUCTURAL_LEARNING_AFFORDANCE_REACQUISITION_FRESH_TARGET_NO_EXECUTION",
-    "purpose": "Freeze fresh generation>=1 structural Learning-affordance reacquisition diagnostic target; formal execution separate, Selection/catalytic/correlated mutation remain HOLD."
+    "status": "COMPLETE_SUPPORTED_GENERATION1_STRUCTURAL_LEARNING_AFFORDANCE_REACQUISITION_SELECTION_SOURCE_REVIEW_REQUIRED",
+    "purpose": "Record supported generation>=1 structural Learning-affordance reacquisition prerequisite; Selection/catalytic/correlated mutation remain HOLD; next is zero-simulation Selection source review."
   },
   "active_experiment_id": "SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.342_generation1_structural_learning_affordance_reacquisition资格预注册.md",
+  "active_iteration_source": "docs/迭代/v0.343_generation1_structural_learning_affordance_reacquisition资格结果.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -306,7 +306,8 @@
     "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PREREGISTRATION",
     "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL",
     "DEC-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW",
-    "DEC-SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC-PREREGISTRATION"
+    "DEC-SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC-PREREGISTRATION",
+    "DEC-SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC-PANEL"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

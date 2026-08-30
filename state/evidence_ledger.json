@@ -5854,6 +5854,39 @@
         "EVID-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW",
         "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC-PANEL",
+      "experiment_id": "SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC",
+      "class": "DEVELOPMENT_PROBE",
+      "status": "REPEATABLE_GENERATION1_STRUCTURAL_LEARNING_AFFORDANCE_REACQUISITION_SUPPORTED",
+      "summary": "16/16 valid fresh runs; P1 recurrent exact structures 13/24, P2 17/24 across disjoint A/B cohorts. Static-positive hereditary structures repeatedly reacquire persistent Learning after generation>=1 newborn reset. Selection was not tested.",
+      "artifacts": [
+        "docs/迭代/v0.343_generation1_structural_learning_affordance_reacquisition资格结果.md",
+        "docs/results/SUBJECT_NN_GENERATION1_STRUCTURAL_LEARNING_AFFORDANCE_REACQUISITION_SUPPORTED.md",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generation1_structural_learning_affordance_reacquisition_v1/panel_report.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generation1_structural_learning_affordance_reacquisition_v1/artifact_manifest.json"
+      ],
+      "result": "supported prerequisite; Selection/correlated mutation/de-novo/catalytic remain HOLD",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generation1_structural_learning_affordance_reacquisition_v1",
+      "simulation_runs": 16,
+      "complete_final_run_artifacts": 16,
+      "partial_run_artifacts": 0,
+      "independent_assessment_runs": 1,
+      "pre_assessment_cli_rejections": 1,
+      "invalid_run_count": 0,
+      "P1_recurrent_structure_count": 13,
+      "P2_recurrent_structure_count": 17,
+      "panel_canonical_sha256": "f597c37337fb4c94388052c770e92a47ac5d836f6da8e5c4277f6f7f1738edfa",
+      "selection_qualification": false,
+      "correlated_mutation_mechanism_admitted": false,
+      "de_novo_enrichment_qualification": false,
+      "catalytic_qualification": false,
+      "claim_boundary": "Generation>=1 structural Learning-affordance reacquisition prerequisite only; no fitness value, Selection qualification or mutation enrichment claim.",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW"
+      ]
     }
   ]
 }

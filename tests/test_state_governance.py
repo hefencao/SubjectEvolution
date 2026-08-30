@@ -2255,7 +2255,7 @@ def test_structural_learning_affordance_source_review_remains_frozen_parent_and_
     assert decisions[dec_id]["source_doc"]==source and dec_id in manifest["active_decision_ids"]
 
 
-def test_generation1_structural_learning_affordance_reacquisition_preregistration_is_active_and_frozen() -> None:
+def test_generation1_structural_learning_affordance_reacquisition_preregistration_remains_frozen_parent() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
@@ -2273,11 +2273,7 @@ def test_generation1_structural_learning_affordance_reacquisition_preregistratio
     panel_sha={"P1":"d36dee2a6dc5c776fd1726071b08506f1636dbf288e4deeee902c70530b2a4b9","P2":"f902c7957fca4a55c47436c71a2a3793ccb1664ef358de90b37efe63a484cb82"}
     next_p0="EXECUTE_FRESH_GENERATION1_STRUCTURAL_LEARNING_AFFORDANCE_REACQUISITION_DIAGNOSTIC"
     exp=experiments[exp_id]; pr=exp["protocol"]
-    assert experiments_doc["active_experiment_id"]==exp_id==manifest["active_experiment_id"]
-    assert manifest["active_task"]["id"]==exp_id and manifest["active_task"]["status"]==exp["status"]
-    assert manifest["active_iteration_source"]==source==exp["source_doc"]
-    assert exp["type"]=="EXPERIMENT" and exp["evidence_class"]=="PREREGISTRATION" and exp["new_mechanism"] is False
-    assert exp["status"]=="PREREGISTERED_GENERATION1_STRUCTURAL_LEARNING_AFFORDANCE_REACQUISITION_FRESH_TARGET_NO_EXECUTION"
+    assert exp["type"]=="EXPERIMENT" and exp["new_mechanism"] is False
     assert pr["target_path"]==target_path and pr["target_identity"]==target_sha and pr["target_file_sha256"]==target_file_sha
     assert pr["source_identity_count"]==27 and pr["fresh_seed_count"]==48 and pr["fresh_seed_collisions"]==0
     assert pr["fresh_seed_groups"]=={"structure_candidates":list(range(130101,130133)),"world":list(range(130201,130217))}
@@ -2313,8 +2309,6 @@ def test_generation1_structural_learning_affordance_reacquisition_preregistratio
     assert pr["future_runner_log_dir"]=="/tmp/subjectevolution_v0343_execution" and pr["future_runner_log_dir_absent_at_preregistration"] is True
     assert pr["shared_runtime_change"] is False and pr["new_neural_capability"] is False
     assert pr["correlated_mutation_mechanism_authorized"] is False and pr["de_novo_enrichment_authorized"] is False
-    assert pr["selection_gate_status"]=="HOLD_REACQUISITION_PREREQUISITE_EXECUTION_PENDING"
-    assert pr["catalytic_screening_status"]=="HOLD_SELECTION_GATE_OPEN" and pr["next_p0"]==next_p0
     target=_json(target_path)
     assert target["canonical_sha256"]==target_sha and len(target["source_identity"])==27
     assert target["execution_contract"]["run_count"]==16 and target["panel_contract"]["ticks_per_run"]==256
@@ -2334,14 +2328,75 @@ def test_generation1_structural_learning_affordance_reacquisition_preregistratio
     assert decisions[dec_id]["source_doc"]==source and dec_id in manifest["active_decision_ids"]
     proposal={x["id"]:x for x in hypotheses["mechanism_proposals"]}["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]
     assert proposal["status"]=="HYPOTHESIS_ONLY"
+def test_generation1_structural_learning_affordance_reacquisition_panel_is_active_supported() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    exp_id="SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC"
+    evid_id=f"EVID-{exp_id}-PANEL"; dec_id=f"DEC-{exp_id}-PANEL"
+    source="docs/迭代/v0.343_generation1_structural_learning_affordance_reacquisition资格结果.md"
+    result_doc="docs/results/SUBJECT_NN_GENERATION1_STRUCTURAL_LEARNING_AFFORDANCE_REACQUISITION_SUPPORTED.md"
+    next_p0="SELECTION_CAPABILITY_QUALIFIED_STANDING_VARIATION_SOURCE_FIRST_REVIEW"
+    exp=experiments[exp_id]; pr=exp["protocol"]; r=pr["execution_result"]
+    assert experiments_doc["active_experiment_id"]==exp_id==manifest["active_experiment_id"]
+    assert manifest["active_task"]["id"]==exp_id and manifest["active_task"]["status"]==exp["status"]
+    assert manifest["active_iteration_source"]==source==exp["source_doc"]
+    assert exp["status"]=="COMPLETE_SUPPORTED_GENERATION1_STRUCTURAL_LEARNING_AFFORDANCE_REACQUISITION_SELECTION_SOURCE_REVIEW_REQUIRED"
+    assert exp["evidence_class"]=="DEVELOPMENT_PROBE" and exp["new_mechanism"] is False
+    assert r["source_commit"]=="ec58065618240c73c76e38d9d081021cd0b469d8" and r["source_branch"]=="evolve-subject/selection-integrated-v3"
+    assert r["target_identity"]=="b6efea76e3ec81feaf375b9095e4fe780bf4ab9b3677075ea9eedb619f0b005c"
+    assert r["target_file_sha256"]=="fc2b588708cb277e1d7085b466ef6374be88000d5fb4840ce111093a097402cf"
+    assert r["requested_max_workers"]==r["resolved_max_workers"]==16 and r["runner_rc"]==0
+    assert r["final_run_artifact_count"]==16 and r["partial_run_count"]==0 and r["final_raw_report_count"]==16 and r["final_run_manifest_count"]==16
+    assert r["nonempty_child_stderr_count"]==0
+    assert r["pre_assessment_operator_cli_rejection_count"]==1 and r["pre_assessment_operator_cli_rejection_rc"]==2
+    assert r["pre_assessment_artifacts_created"] is False and "--result-root" in r["pre_assessment_operator_error"]
+    assert r["independent_assessor_invoked"] is True and r["independent_assessment_runs"]==1 and r["assessor_rc"]==0
+    assert r["panel_status"]=="REPEATABLE_GENERATION1_STRUCTURAL_LEARNING_AFFORDANCE_REACQUISITION"
+    assert r["repeatable_across_fresh_structure_panels"] is True and r["generation1_structural_learning_affordance_reacquisition_supported"] is True and r["invalid_run_count"]==0
+    p1=r["structure_panel_summary"]["P1"]; p2=r["structure_panel_summary"]["P2"]
+    assert p1["A_reacquired_structure_count"]==13 and p1["B_reacquired_structure_count"]==13 and p1["recurrent_structure_count"]==13 and p1["supported"] is True
+    assert p1["recurrent_structure_indices"]==[0,2,3,4,6,7,8,10,11,14,15,16,20]
+    assert p1["A_generation1_persistent_writer_event_count"]==8019 and p1["B_generation1_persistent_writer_event_count"]==7014
+    assert p2["A_reacquired_structure_count"]==19 and p2["B_reacquired_structure_count"]==17 and p2["recurrent_structure_count"]==17 and p2["supported"] is True
+    assert p2["recurrent_structure_indices"]==[0,3,4,6,7,8,9,10,11,12,14,16,17,20,21,22,23]
+    assert p2["A_generation1_persistent_writer_event_count"]==16833 and p2["B_generation1_persistent_writer_event_count"]==13071
+    assert r["historical_rate_threshold_applied"] is False and r["static_affordance_positive_fitness_sign_assumed"] is False
+    assert r["selection_qualification"] is False and r["correlated_mutation_mechanism_admitted"] is False and r["de_novo_enrichment_qualification"] is False and r["catalytic_qualification"] is False
+    assert r["observer_feedback_to_subject"] is False and r["designer_fitness_or_reward"] is False
+    assert r["panel_canonical_sha256"]=="f597c37337fb4c94388052c770e92a47ac5d836f6da8e5c4277f6f7f1738edfa"
+    assert r["panel_file_sha256"]=="65e292c0715c8dd1baedeb06435b31ea2d686054b56cdf58490cbfdbbcdceb05"
+    assert r["artifact_manifest_canonical_sha256"]=="b9588ce7be4c1c9e4d1fc4f80221235d68ca32dff73c4a12f95659539e9738a5"
+    assert r["artifact_manifest_file_sha256"]=="ecab06e8df7e3942c019d797211fd28894284225f3ee810e0ebd14c7a1bfe007"
+    assert r["controller_stdout_sha256"]=="aaa3540fa0c9409a3104050d39996c025351eb89c139acaf8260244bbdc65567"
+    assert r["controller_stderr_sha256"]==r["scientific_assessor_stderr_sha256"]=="e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    assert r["pre_assessment_cli_stderr_sha256"]=="104ece4816859691710a164a752bb1a6fdc527363192ddd912abe8b1df9d427f"
+    assert r["scientific_assessor_stdout_sha256"]=="f6bcce28817260a1813434eeb2aa5aff7de6127b731106a493a86b13d1374075"
+    assert r["resume_or_rerun_authorized"] is False and r["reassessment_authorized"] is False and r["world_extension_authorized"] is False and r["donor_replacement_authorized"] is False
+    assert r["scientific_verdict"]=="GENERATION1_STRUCTURAL_LEARNING_AFFORDANCE_REACQUISITION_SUPPORTED_SELECTION_NOT_TESTED" and r["next_p0"]==next_p0
+    assert pr["selection_gate_status"]=="HOLD_REACQUISITION_PREREQUISITE_SUPPORTED_SOURCE_REVIEW_REQUIRED"
+    assert pr["catalytic_screening_status"]=="HOLD_SELECTION_GATE_OPEN" and pr["next_p0"]==next_p0
+    assert evidence[evid_id]["status"]=="REPEATABLE_GENERATION1_STRUCTURAL_LEARNING_AFFORDANCE_REACQUISITION_SUPPORTED"
+    assert evidence[evid_id]["simulation_runs"]==16 and evidence[evid_id]["complete_final_run_artifacts"]==16 and evidence[evid_id]["partial_run_artifacts"]==0
+    assert evidence[evid_id]["independent_assessment_runs"]==1 and evidence[evid_id]["pre_assessment_cli_rejections"]==1 and evidence[evid_id]["invalid_run_count"]==0
+    assert evidence[evid_id]["P1_recurrent_structure_count"]==13 and evidence[evid_id]["P2_recurrent_structure_count"]==17
+    assert evidence[evid_id]["selection_qualification"] is False and evidence[evid_id]["correlated_mutation_mechanism_admitted"] is False
+    assert source in evidence[evid_id]["artifacts"] and result_doc in evidence[evid_id]["artifacts"]
+    assert decisions[dec_id]["status"]=="REACQUISITION_PREREQUISITE_SUPPORTED_SELECTION_SOURCE_REVIEW_REQUIRED"
+    assert decisions[dec_id]["source_doc"]==source and dec_id in manifest["active_decision_ids"]
+    proposal={x["id"]:x for x in hypotheses["mechanism_proposals"]}["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]
+    assert proposal["status"]=="HYPOTHESIS_ONLY"
     issue=next(x for x in hypotheses["issues"] if x["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_GENERATION1_STRUCTURAL_LEARNING_AFFORDANCE_REACQUISITION_TARGET_FROZEN_EXECUTION_PENDING"
+    assert issue["status"]=="ACTIVE_REACQUISITION_PREREQUISITE_SUPPORTED_SELECTION_SOURCE_REVIEW_REQUIRED"
     by={x["id"]:x for x in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="STATIC_POSITIVE_STANDING_VARIATION_TARGET_FROZEN_REACQUISITION_EXECUTION_PENDING"
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="V3_LAYERED_OWNER_REUSED_AST_EXACT_REACQUISITION_TARGET_FROZEN"
-    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="VALUE_NEUTRAL_STATIC_AFFORDANCE_FIXTURE_NO_POSITIVE_FITNESS_SIGN"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_DIRECTION_STABILITY_HOLD_PENDING_REACQUISITION_PREREQUISITE"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="STATIC_POSITIVE_TARGET_POPULATION_FROZEN_REACQUISITION_EXECUTION_PENDING"
+    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="STATIC_POSITIVE_GENERATION1_REACQUISITION_SUPPORTED_P1_13_OF_24_P2_17_OF_24_RECURRENT"
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="LAYERED_OWNER_VALID_16_OF_16_REACQUISITION_RUNS_ZERO_INVALID"
+    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="VALUE_NEUTRAL_REACQUISITION_SUPPORTED_WITHOUT_POSITIVE_FITNESS_SIGN"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_DIRECTION_STABILITY_PRIMARY_LIVE_COMPETITOR_AFTER_REACQUISITION_PREREQUISITE"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="STATIC_POSITIVE_TARGET_POPULATION_REACQUISITION_IDENTIFIABILITY_SUPPORTED"
 
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:

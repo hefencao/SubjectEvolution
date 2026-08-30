@@ -3336,6 +3336,17 @@
       ],
       "source_doc": "docs/迭代/v0.342_generation1_structural_learning_affordance_reacquisition资格预注册.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC-PANEL",
+      "status": "REACQUISITION_PREREQUISITE_SUPPORTED_SELECTION_SOURCE_REVIEW_REQUIRED",
+      "decision": "Accept the frozen fresh diagnostic as development-grade support that minimum static policy-learning-affordance-positive hereditary structures can reacquire persistent Learning after generation>=1 newborn reset across disjoint world cohorts. Do not reinterpret it as positive fitness of learnability, Selection qualification, correlated mutation admission or de-novo enrichment. Return to zero-simulation Selection source review before any next panel or mechanism change.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC-PANEL",
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL"
+      ],
+      "source_doc": "docs/迭代/v0.343_generation1_structural_learning_affordance_reacquisition资格结果.md",
+      "next_experiment_ids": []
     }
   ]
 }
