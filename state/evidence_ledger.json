@@ -6464,6 +6464,54 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-CONTROLLER-TRANSPORT-REVIEW",
         "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PANEL"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PANEL",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2",
+      "evidence_class": "DEVELOPMENT_PROBE",
+      "status": "INVALID_FAIL_CLOSED_FIRST_INTENT_DIVERGENCE_OWNER_MISMATCH_NO_SELECTION_VERDICT",
+      "source_doc": "docs/迭代/v0.361_sampled_policy_integrated_B2_B4_v2_cross_owner_first_intent_fail_closed.md",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_sampled_policy_selection_integrated_v2",
+      "simulation_runs": 32,
+      "complete_final_arm_artifacts": 32,
+      "partial_arm_artifacts": 0,
+      "independent_assessment_runs": 1,
+      "controller_rc": 0,
+      "assessor_rc": 0,
+      "invalid_block_count": 0,
+      "invalid_branch_count": 1,
+      "identified_pair_count": 0,
+      "invalid_branch_status": "FIRST_INTENT_DIVERGENCE_OWNER_MISMATCH",
+      "invalid_branch_panel": "P2",
+      "invalid_branch_pair_ordinal": 11,
+      "invalid_branch_structures": [
+        22,
+        23
+      ],
+      "invalid_branch_treated_owner": "65:1000000088",
+      "invalid_branch_first_divergent_owner": "9:1000000016",
+      "invalid_branch_first_divergence_record": 0,
+      "trusted_clone_and_intervention_valid": true,
+      "selection_qualification": false,
+      "scientific_verdict": "NONE_PANEL_INVALID",
+      "panel_canonical_sha256": "99f649733a0dfb0e94088d9be8832d37edb9ba9e450c878ebf879151d8de9417",
+      "panel_file_sha256": "958827144d8a7ff93928059fefcaf67be031d8820eaf0561080694baaf1aa621",
+      "artifact_manifest_canonical_sha256": "8405a4579d873f865e67ecf820686a3bf044ffabe2a6c6fe479dc76a3eba411d",
+      "artifact_manifest_file_sha256": "00dd094c3a5616cfa8c246b6d0693562d11fc2186d550a7b001be1757666c466",
+      "resume_or_rerun_authorized": false,
+      "reassessment_authorized": false,
+      "latent_ownership_implementation_authorized": false,
+      "correlated_mutation_implementation_authorized": false,
+      "artifacts": [
+        "docs/迭代/v0.361_sampled_policy_integrated_B2_B4_v2_cross_owner_first_intent_fail_closed.md",
+        "docs/results/SUBJECT_NN_SAMPLED_POLICY_INTEGRATED_B2_B4_V2_INVALID_CROSS_OWNER_FIRST_INTENT.md",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_sampled_policy_selection_integrated_v2/panel_report.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_sampled_policy_selection_integrated_v2/artifact_manifest.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PANEL"
+      ]
     }
   ]
 }

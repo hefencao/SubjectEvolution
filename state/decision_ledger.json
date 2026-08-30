@@ -3546,6 +3546,18 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-CONTROLLER-TRANSPORT-REVIEW"
       ],
       "next_p0": "EXECUTE_FRESH_SAMPLED_POLICY_BALANCED_ALL_PAIR_INTEGRATED_B2_B4_SELECTION_V2"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PANEL",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2",
+      "status": "PANEL_INVALID_CROSS_OWNER_FIRST_INTENT_DIVERGENCE_SOURCE_REVIEW_REQUIRED_NO_RERUN",
+      "source_doc": "docs/迭代/v0.361_sampled_policy_integrated_B2_B4_v2_cross_owner_first_intent_fail_closed.md",
+      "decision": "Freeze the completed 152xxx panel as invalid before Selection qualification. One branch validly treated owner 65:1000000088 but the first canonical-intent divergence occurred at record 0 in owner 9:1000000016. Do not relax same-owner B2 posthoc, skip the first divergence, rescue the other 95 branches, rerun/reassess 152xxx, or admit a new owner mechanism. Next is a zero-Simulation source-first audit of cross-owner same-tick causal propagation, categorical RNG identity, execution ordering and observer phase.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PANEL",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PREREGISTRATION"
+      ],
+      "next_p0": "SAMPLED_POLICY_CROSS_OWNER_FIRST_INTENT_DIVERGENCE_SOURCE_FIRST_REVIEW"
     }
   ]
 }
