@@ -4124,14 +4124,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_CROSS_OWNER_FIRST_INTENT_DIVERGENCE_INVALID_SOURCE_REVIEW_REQUIRED",
+      "status": "ACTIVE_POLICY_PHASE_CAUSAL_TRACE_DIAGNOSTIC_PREREG_REQUIRED",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "B0_EXPOSURE_REPEATABLE_B2_B4_PANEL_INVALID_CROSS_OWNER_REVIEW_REQUIRED",
-          "statement": "Repeatable sampled-policy B0 exposure remains supported, but the completed exact-mediation panel is invalid before a Selection verdict because first intent divergence can manifest in another owner.",
+          "status": "B0_EXPOSURE_REPEATABLE_POLICY_PHASE_TRACE_REQUIRED_BEFORE_B2_B4_RETRY",
+          "statement": "Sampled-policy B0 exposure remains repeatable; the next blocker is locating the unexplained cross-owner policy-phase divergence, not reacquiring write opportunity.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
@@ -4183,15 +4183,16 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V1-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-CONTROLLER-TRANSPORT-REVIEW",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PANEL"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PANEL",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_SAMPLED_POLICY_OWNER_CROSS_OWNER_CAUSAL_MANIFESTATION_REVIEW_REQUIRED_NO_NEW_OWNER",
-          "statement": "The existing sampled-policy credit owner remains in place. The new issue is causal manifestation across stable owners, not evidence that a new latent owner mechanism is already required.",
+          "status": "EXISTING_SAMPLED_POLICY_OWNER_RETAINED_CROSS_OWNER_MEDIATION_NOT_ADMITTED",
+          "statement": "Existing sampled-policy causal eligibility remains the credit owner. One unexplained cross-owner final Action divergence does not admit a new owner model or cross-owner mediation claim.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4241,15 +4242,16 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V1-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-CONTROLLER-TRANSPORT-REVIEW",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PANEL"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PANEL",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "VALUE_NEUTRAL_PANEL_INVALID_NO_VALUE_SYSTEM_CHANGE",
-          "statement": "The invalidity does not alter the value-neutral contract and supplies no reason to add designer fitness, reward or semantic owner labels.",
+          "status": "VALUE_NEUTRAL_POLICY_PHASE_TRACE_ONLY_NO_VALUE_CHANGE",
+          "statement": "The admitted diagnostic is read-only and value-neutral; no designer reward, fitness feedback or semantic owner labels are authorized.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4299,15 +4301,16 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V1-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-CONTROLLER-TRANSPORT-REVIEW",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PANEL"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PANEL",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "PRIMARY_HEREDITY_STANDING_VARIATION_PRESENT_PANEL_INVALID_NO_SELECTION_VERDICT",
-          "statement": "Descriptive primary/heredity signals remain present, but the fail-closed branch prevents any integrated Selection verdict.",
+          "status": "SELECTION_HOLD_POLICY_PHASE_IDENTIFIABILITY_BEFORE_FRESH_INTEGRATED_RETRY",
+          "statement": "Primary/heredity standing variation remains descriptively present, but Selection cannot be retried until first-divergence ownership/phase is identifiable.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4360,15 +4363,16 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V1-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-CONTROLLER-TRANSPORT-REVIEW",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PANEL"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PANEL",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "CROSS_OWNER_FIRST_INTENT_DIVERGENCE_INVALIDATES_CURRENT_SAME_OWNER_B2_ESTIMAND_SOURCE_REVIEW_REQUIRED",
-          "statement": "A learned-state intervention on treated owner X produced the first canonical-intent divergence in owner Y at record 0. The current same-owner B2 contract cannot identify that path and must be source-audited before any new target.",
+          "status": "POLICY_PHASE_CAUSAL_SURFACE_MISSING_FRESH_TRACE_DIAGNOSTIC_REQUIRED",
+          "statement": "Source audit finds no supported simple cross-row mechanism for the v0.361 Y divergence. Frozen raw lacks SubjectVM/policy/mask/sample per-owner layers, so a fresh trace diagnostic is required while same-owner B2 remains unchanged.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4418,7 +4422,8 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V1-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-CONTROLLER-TRANSPORT-REVIEW",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PANEL"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PANEL",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-REVIEW"
           ],
           "next_experiment_ids": []
         }

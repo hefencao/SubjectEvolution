@@ -3188,7 +3188,7 @@ def test_subject_genome_and_graph_ownership_alignment_is_authoritative_but_not_i
     # The long-term architecture remains authority but does not replace the active sampled-policy scientific line.
     assert manifest["active_experiment_id"].startswith("SUBJECT-NN-SAMPLED-POLICY")
     assert manifest["active_iteration_source"].startswith("docs/迭代/v0.3")
-    assert "sampled_policy" in manifest["active_iteration_source"]
+    assert manifest["active_iteration_source"] not in {genome, graph}
     assert "LATENT" not in manifest["active_experiment_id"]
 
     proposal = next(item for item in hypotheses["mechanism_proposals"] if item["id"] == proposal_id)
@@ -3418,7 +3418,7 @@ def test_v0360_fresh_detached_sampled_policy_exact_mediation_v2_preregistration_
     assert proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"]=="HYPOTHESIS_ONLY"
 
 
-def test_v0361_sampled_policy_integrated_v2_cross_owner_first_intent_is_active_invalid_and_frozen() -> None:
+def test_v0361_sampled_policy_integrated_v2_cross_owner_first_intent_is_frozen() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
@@ -3430,9 +3430,6 @@ def test_v0361_sampled_policy_integrated_v2_cross_owner_first_intent_is_active_i
     result_doc="docs/results/SUBJECT_NN_SAMPLED_POLICY_INTEGRATED_B2_B4_V2_INVALID_CROSS_OWNER_FIRST_INTENT.md"
     next_p0="SAMPLED_POLICY_CROSS_OWNER_FIRST_INTENT_DIVERGENCE_SOURCE_FIRST_REVIEW"
     evid=f"EVID-{exp_id}-PANEL"; dec=f"DEC-{exp_id}-PANEL"
-    assert experiments_doc["active_experiment_id"]==exp_id
-    assert manifest["active_experiment_id"]==exp_id and manifest["active_iteration_source"]==source
-    assert manifest["active_task"]=={"id":exp_id,"status":"INVALID_FAIL_CLOSED_FIRST_INTENT_DIVERGENCE_OWNER_MISMATCH_SOURCE_REVIEW_REQUIRED","purpose":"Audit the unique cross-owner first canonical-intent divergence before any new target or owner mechanism; preserve the completed 152xxx panel as invalid with no Selection verdict.","next_p0":next_p0}
     x=experiments[exp_id]; pr=x["protocol"]; r=pr["execution_result"]
     assert x["status"]=="INVALID_FAIL_CLOSED_FIRST_INTENT_DIVERGENCE_OWNER_MISMATCH_SOURCE_REVIEW_REQUIRED"
     assert x["evidence_class"]=="DEVELOPMENT_PROBE" and x["new_mechanism"] is False and x["source_doc"]==source
@@ -3467,16 +3464,68 @@ def test_v0361_sampled_policy_integrated_v2_cross_owner_first_intent_is_active_i
     de=decisions[dec]
     assert de["status"]=="PANEL_INVALID_CROSS_OWNER_FIRST_INTENT_DIVERGENCE_SOURCE_REVIEW_REQUIRED_NO_RERUN" and de["next_p0"]==next_p0
     assert dec in manifest["active_decision_ids"]
-    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_CROSS_OWNER_FIRST_INTENT_DIVERGENCE_INVALID_SOURCE_REVIEW_REQUIRED"
-    by={item["id"]:item for item in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="B0_EXPOSURE_REPEATABLE_B2_B4_PANEL_INVALID_CROSS_OWNER_REVIEW_REQUIRED"
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_SAMPLED_POLICY_OWNER_CROSS_OWNER_CAUSAL_MANIFESTATION_REVIEW_REQUIRED_NO_NEW_OWNER"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="PRIMARY_HEREDITY_STANDING_VARIATION_PRESENT_PANEL_INVALID_NO_SELECTION_VERDICT"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="CROSS_OWNER_FIRST_INTENT_DIVERGENCE_INVALIDATES_CURRENT_SAME_OWNER_B2_ESTIMAND_SOURCE_REVIEW_REQUIRED"
     proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}
     assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY"
     assert proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"]=="HYPOTHESIS_ONLY"
     # Frozen prereg target remains exact despite the invalid panel.
     target=ROOT/"studies/d1z_subject_vm_sampled_policy_selection_integrated_v2/target.json"
     assert hashlib.sha256(target.read_bytes()).hexdigest()=="a100f909fe77c84cec893f3e1ace0e5085fc8174eb93c48b13258722cbc06be8"
+
+
+def test_v0362_cross_owner_policy_phase_source_review_is_active_and_preserves_same_owner_b2() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-REVIEW"
+    source="docs/迭代/v0.362_cross_owner_first_intent_policy_phase_source-first审查.md"
+    next_p0="PREREGISTER_FRESH_SAMPLED_POLICY_CROSS_OWNER_POLICY_PHASE_CAUSAL_TRACE_DIAGNOSTIC"
+    evid=f"EVID-{rid}"; dec=f"DEC-{rid}"
+    assert experiments_doc["active_experiment_id"]==rid
+    assert manifest["active_experiment_id"]==rid and manifest["active_iteration_source"]==source
+    assert manifest["active_task"]=={"id":rid,"status":"COMPLETE_POLICY_PHASE_CAUSAL_TRACE_DIAGNOSTIC_ADMITTED_FRESH_TARGET_REQUIRED","purpose":"Preregister a fresh short read-only per-owner policy-phase causal trace diagnostic to locate the v0.361 cross-owner divergence layer while preserving same-owner B2 and all current science.","next_p0":next_p0}
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["type"]=="CONTRACT_AUDIT" and x["status"]=="COMPLETE_POLICY_PHASE_CAUSAL_TRACE_DIAGNOSTIC_ADMITTED_FRESH_TARGET_REQUIRED"
+    assert x["evidence_class"]=="CONTRACT_REVIEW" and x["new_mechanism"] is False and x["source_doc"]==source
+    assert pr["simulation_runs_authorized"]==0 and pr["shared_runtime_change"] is False and pr["study_science_change"] is False
+    assert pr["historical_152xxx_reassessment"] is False and pr["same_owner_B2_preserved"] is True and pr["cross_owner_mediation_admitted"] is False
+    assert pr["latent_ownership_mechanism_authorized"] is False and pr["correlated_mutation_mechanism_authorized"] is False
+    sf=pr["source_findings"]
+    assert sf["same_tick_world_action_to_other_owner_policy_ruled_out"] is True
+    assert sf["categorical_rng_stable_id_counter_local"] is True
+    assert sf["core_subject_vm_activation_row_local"] is True
+    assert sf["thought_event_content_mode"]=="identity" and sf["thought_event_recall_row_local"] is True
+    assert sf["ordered_cognitive_microsteps_enabled"] is True and sf["ordered_cognitive_microstep_budget"]==2
+    assert sf["entity_relation_working_set_owner_row_local"] is True and sf["candidate_residual_explicit_row_mapping"] is True
+    assert sf["heuristic_social_guidance_enabled"] is False and sf["autonomy_recovery_enabled_by_default"] is False
+    assert sf["clone_deep_owner_copy_path_present"] is True and sf["masked_full_sha_only_masks_learned_arrays"] is True
+    assert sf["objective_item_global_allocator_present"] is True and sf["objective_item_absolute_identity_or_sequence_exposed_as_neural_value"] is False
+    assert sf["frozen_invalid_treated_owner"]=="65:1000000088" and sf["frozen_invalid_first_divergent_owner"]=="9:1000000016" and sf["frozen_invalid_first_divergence_record"]==0
+    assert sf["frozen_invalid_Y_action_learned"]==2 and sf["frozen_invalid_Y_action_neutral"]==3 and sf["frozen_invalid_X_action_both"]==7
+    assert pr["candidate_verdicts"]=={"C0_same_target_rerun":"REJECT","C1_skip_unrelated_owner_first_divergence":"REJECT","C2_cross_owner_any_divergence_is_mediation":"HYPOTHESIS_ONLY_NOT_ADMITTED","C3_objective_item_allocator_repair":"NOT_ADMITTED_INSUFFICIENT_CAUSAL_EVIDENCE","C4_disable_microsteps_workingset_candidate_route":"REJECT_BROAD_SCIENCE_CHANGE","C5_fresh_policy_phase_causal_trace":"ADMIT"}
+    ft=pr["fresh_trace_contract"]
+    assert ft["study_local_observer_only"] is True and ft["sampled_policy_credit_unchanged"] is True and ft["first_persistent_write_anchor_unchanged"] is True and ft["same_owner_B2_unchanged"] is True
+    assert ft["full_selection_panel_required"] is False and ft["full_B3_B4_continuation_required"] is False and ft["fresh_target_required"] is True
+    for field in ["subject_vm_action_potentials","genetic_logits","subject_vm_logits","combined_logits","action_mask","categorical_probabilities","rng_key_components_and_uniform","sampled_action","canonical_intent","per_row_cognitive_selection_summary","per_row_candidate_route_summary"]:
+        assert field in ft["capture_fields"]
+    assert set(ft["classifications"])=={"SUBJECT_VM_POTENTIAL_DIVERGENCE","GENETIC_OR_OTHER_POLICY_LOGIT_DIVERGENCE","COMBINED_LOGIT_OR_MASK_DIVERGENCE","SAMPLING_IDENTITY_OR_VALUE_DIVERGENCE","SAMPLED_ACTION_DIVERGENCE","POST_POLICY_INTENT_DIVERGENCE","NO_POLICY_PHASE_DIVERGENCE"}
+    assert pr["selection_gate_status"]=="HOLD_IDENTIFIABILITY_POLICY_PHASE_TRACE_REQUIRED" and pr["next_p0"]==next_p0
+    ev=evidence[evid]
+    assert ev["status"]=="POLICY_PHASE_CAUSAL_TRACE_DIAGNOSTIC_ADMITTED_ZERO_SIM" and ev["simulation_runs"]==0
+    assert ev["same_owner_B2_preserved"] is True and ev["cross_owner_mediation_admitted"] is False and ev["fresh_trace_diagnostic_admitted"] is True and ev["historical_152xxx_reassessment"] is False
+    assert ev["latent_ownership_implementation_authorized"] is False and ev["correlated_mutation_implementation_authorized"] is False
+    de=decisions[dec]
+    assert de["status"]=="SOURCE_REVIEW_COMPLETE_FRESH_POLICY_PHASE_CAUSAL_TRACE_DIAGNOSTIC_AUTHORIZED" and de["next_p0"]==next_p0
+    assert dec in manifest["active_decision_ids"]
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
+    assert issue["status"]=="ACTIVE_POLICY_PHASE_CAUSAL_TRACE_DIAGNOSTIC_PREREG_REQUIRED"
+    by={item["id"]:item for item in issue["competing_explanations"]}
+    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="B0_EXPOSURE_REPEATABLE_POLICY_PHASE_TRACE_REQUIRED_BEFORE_B2_B4_RETRY"
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_SAMPLED_POLICY_OWNER_RETAINED_CROSS_OWNER_MEDIATION_NOT_ADMITTED"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_POLICY_PHASE_IDENTIFIABILITY_BEFORE_FRESH_INTEGRATED_RETRY"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="POLICY_PHASE_CAUSAL_SURFACE_MISSING_FRESH_TRACE_DIAGNOSTIC_REQUIRED"
+    proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}
+    assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY"
+    assert proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"]=="HYPOTHESIS_ONLY"

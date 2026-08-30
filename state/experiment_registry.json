@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2",
+  "active_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-REVIEW",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -14985,6 +14985,117 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PANEL"
       ],
       "result_summary": "Formal detached v2 completed 32/32 with one-shot assessor, but the panel is INVALID_FAIL_CLOSED because one branch first diverged in owner 9:1000000016 after treating owner 65:1000000088. Clone/intervention/pre-intent prerequisites were valid. No Selection verdict; 152xxx retired; next is zero-Simulation cross-owner first-intent source review."
+    },
+    {
+      "id": "SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-REVIEW",
+      "type": "CONTRACT_AUDIT",
+      "status": "COMPLETE_POLICY_PHASE_CAUSAL_TRACE_DIAGNOSTIC_ADMITTED_FRESH_TARGET_REQUIRED",
+      "evidence_class": "CONTRACT_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Source-first audit of the v0.361 cross-owner first canonical-intent divergence and admission of a fresh study-local per-owner policy-phase causal trace diagnostic without relaxing same-owner B2.",
+      "parent_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2",
+      "source_doc": "docs/迭代/v0.362_cross_owner_first_intent_policy_phase_source-first审查.md",
+      "stop_conditions": [
+        "Simulation=0 in this source review.",
+        "Do not reassess/rerun 152xxx.",
+        "Do not relax or skip same-owner B2 posthoc.",
+        "Do not admit cross-owner causal mediation or latent ownership from one unexplained mismatch."
+      ],
+      "support_conditions": [
+        "World action ordering, categorical RNG sharing, core SubjectVM row coupling, cross-subject recall control, controller arbitration and obvious clone aliasing are not supported as explanations by source audit.",
+        "Current raw lacks per-owner policy-phase causal surface needed to locate the first divergence layer.",
+        "Fresh trace observer must be read-only and shorter/cheaper than full B2-B4 continuation."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "protocol": {
+        "mode": "zero-simulation-cross-owner-first-intent-policy-phase-source-review",
+        "simulation_runs_authorized": 0,
+        "shared_runtime_change": false,
+        "study_science_change": false,
+        "historical_152xxx_reassessment": false,
+        "same_owner_B2_preserved": true,
+        "cross_owner_mediation_admitted": false,
+        "latent_ownership_mechanism_authorized": false,
+        "correlated_mutation_mechanism_authorized": false,
+        "source_findings": {
+          "same_tick_world_action_to_other_owner_policy_ruled_out": true,
+          "categorical_rng_stable_id_counter_local": true,
+          "core_subject_vm_activation_row_local": true,
+          "thought_event_content_mode": "identity",
+          "thought_event_recall_row_local": true,
+          "ordered_cognitive_microsteps_enabled": true,
+          "ordered_cognitive_microstep_budget": 2,
+          "entity_relation_working_set_owner_row_local": true,
+          "candidate_residual_explicit_row_mapping": true,
+          "heuristic_social_guidance_enabled": false,
+          "autonomy_recovery_enabled_by_default": false,
+          "clone_deep_owner_copy_path_present": true,
+          "masked_full_sha_only_masks_learned_arrays": true,
+          "objective_item_global_allocator_present": true,
+          "objective_item_absolute_identity_or_sequence_exposed_as_neural_value": false,
+          "frozen_invalid_treated_owner": "65:1000000088",
+          "frozen_invalid_first_divergent_owner": "9:1000000016",
+          "frozen_invalid_first_divergence_record": 0,
+          "frozen_invalid_Y_action_learned": 2,
+          "frozen_invalid_Y_action_neutral": 3,
+          "frozen_invalid_X_action_both": 7
+        },
+        "candidate_verdicts": {
+          "C0_same_target_rerun": "REJECT",
+          "C1_skip_unrelated_owner_first_divergence": "REJECT",
+          "C2_cross_owner_any_divergence_is_mediation": "HYPOTHESIS_ONLY_NOT_ADMITTED",
+          "C3_objective_item_allocator_repair": "NOT_ADMITTED_INSUFFICIENT_CAUSAL_EVIDENCE",
+          "C4_disable_microsteps_workingset_candidate_route": "REJECT_BROAD_SCIENCE_CHANGE",
+          "C5_fresh_policy_phase_causal_trace": "ADMIT"
+        },
+        "fresh_trace_contract": {
+          "study_local_observer_only": true,
+          "sampled_policy_credit_unchanged": true,
+          "first_persistent_write_anchor_unchanged": true,
+          "same_owner_B2_unchanged": true,
+          "capture_fields": [
+            "stable_entity_subject_row",
+            "subject_vm_action_potentials",
+            "genetic_logits",
+            "subject_vm_logits",
+            "combined_logits",
+            "action_mask",
+            "categorical_probabilities",
+            "rng_key_components_and_uniform",
+            "sampled_action",
+            "canonical_intent",
+            "per_row_cognitive_selection_summary",
+            "per_row_candidate_route_summary",
+            "pre_policy_physical_hash",
+            "clone_intervention_flags"
+          ],
+          "classifications": [
+            "SUBJECT_VM_POTENTIAL_DIVERGENCE",
+            "GENETIC_OR_OTHER_POLICY_LOGIT_DIVERGENCE",
+            "COMBINED_LOGIT_OR_MASK_DIVERGENCE",
+            "SAMPLING_IDENTITY_OR_VALUE_DIVERGENCE",
+            "SAMPLED_ACTION_DIVERGENCE",
+            "POST_POLICY_INTENT_DIVERGENCE",
+            "NO_POLICY_PHASE_DIVERGENCE"
+          ],
+          "full_selection_panel_required": false,
+          "full_B3_B4_continuation_required": false,
+          "fresh_target_required": true
+        },
+        "selection_gate_status": "HOLD_IDENTIFIABILITY_POLICY_PHASE_TRACE_REQUIRED",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "PREREGISTER_FRESH_SAMPLED_POLICY_CROSS_OWNER_POLICY_PHASE_CAUSAL_TRACE_DIAGNOSTIC"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-REVIEW"
+      ],
+      "result_summary": "Zero-Simulation source review preserves same-owner B2. No source evidence supports legitimate same-tick X→Y world/RNG/core-row propagation; current 152xxx raw lacks policy-phase traces, so a fresh read-only per-owner trace diagnostic is admitted before any new integrated Selection target."
     }
   ]
 }

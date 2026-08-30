@@ -3558,6 +3558,18 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PREREGISTRATION"
       ],
       "next_p0": "SAMPLED_POLICY_CROSS_OWNER_FIRST_INTENT_DIVERGENCE_SOURCE_FIRST_REVIEW"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-REVIEW",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-REVIEW",
+      "status": "SOURCE_REVIEW_COMPLETE_FRESH_POLICY_PHASE_CAUSAL_TRACE_DIAGNOSTIC_AUTHORIZED",
+      "source_doc": "docs/迭代/v0.362_cross_owner_first_intent_policy_phase_source-first审查.md",
+      "decision": "Preserve the current same-owner B2 estimand and freeze v0.361 as invalid. Source audit rules out simple same-tick world ordering, shared mutable categorical RNG, core SubjectVM cross-row execution, enabled alternate controllers and obvious clone aliasing as supported explanations. Do not infer legitimate cross-owner mediation from the mismatch. Preregister a fresh read-only per-owner policy-phase causal trace diagnostic that locates the earliest divergence layer before any new integrated B2-B4 target.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-REVIEW",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PANEL"
+      ],
+      "next_p0": "PREREGISTER_FRESH_SAMPLED_POLICY_CROSS_OWNER_POLICY_PHASE_CAUSAL_TRACE_DIAGNOSTIC"
     }
   ]
 }
