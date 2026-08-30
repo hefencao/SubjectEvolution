@@ -1,0 +1,5 @@
+# Sampled-policy causal-eligibility Selection write co-localization diagnostic v1
+
+Fresh failure-discrimination prerequisite after v0.350. The study keeps the v0.345 capability-qualified primary randomized H1/H0 Selection geometry, but switches only the existing feedback-plasticity eligibility source from diffuse local activity to the already implemented sampled-policy causal ancestry. It records generation>=1 owner-lifetime first persistent float32 learned-state writes with the v0.348/V3 pre-death observer and asks whether recurrent primary+exact-heredity pairs also obtain write opportunity in both fresh cohorts.
+
+This is not a Selection qualification and does not run B2-B4 branches. Static-positive standing variation remains an outcome-independent capability floor; H0 uses a different static-positive donor from the same fresh panel. No shared-runtime change, E6 binding/consumption, correlated mutation, latent ownership, de-novo enrichment, designer value/reward, rerun/resume or post-outcome pair selection is allowed.

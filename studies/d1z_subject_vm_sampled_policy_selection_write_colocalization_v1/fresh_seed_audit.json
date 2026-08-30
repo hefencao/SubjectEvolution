@@ -1,0 +1,37 @@
+{
+  "schema": "se-fresh-seed-audit-v1",
+  "study_id": "SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC",
+  "audit_head": "cb45ef4c70c144a7af9e430229953b2767b95819",
+  "candidate_seeds": [
+    133101, 133102, 133103, 133104, 133105, 133106, 133107, 133108,
+    133109, 133110, 133111, 133112, 133113, 133114, 133115, 133116,
+    133117, 133118, 133119, 133120, 133121, 133122, 133123, 133124,
+    133125, 133126, 133127, 133128, 133129, 133130, 133131, 133132,
+    133133, 133134, 133135, 133136, 133137, 133138, 133139, 133140,
+    133141, 133142, 133143, 133144, 133145, 133146, 133147, 133148,
+    133201, 133202, 133203, 133204, 133205, 133206, 133207, 133208,
+    133301, 133302, 133303, 133304, 133305, 133306, 133307, 133308,
+    133401, 133402, 133403, 133404, 133405, 133406, 133407, 133408
+  ],
+  "structure_candidate_groups": {
+    "P1": [133101, 133124],
+    "P2": [133125, 133148]
+  },
+  "world_seeds": [133201, 133202, 133203, 133204, 133205, 133206, 133207, 133208],
+  "assignment_seeds": [133301, 133302, 133303, 133304, 133305, 133306, 133307, 133308],
+  "replacement_seeds": [133401, 133402, 133403, 133404, 133405, 133406, 133407, 133408],
+  "exact_token_boundary": "(?<![A-Za-z0-9_])TOKEN(?![A-Za-z0-9_])",
+  "git_exact_token_hits": 0,
+  "external_result_text_exact_token_hits": 0,
+  "external_result_text_surface": "/home/unkloser/projects/SubjectEvolution-results/**/*.{json,md,txt,log} with files <= 3MB",
+  "initial_symmetric_16_seed_supply_preflight": {
+    "simulation_runs": 0,
+    "P1_static_positive_supply": 27,
+    "P2_supply_sufficient": false,
+    "world_or_fitness_outcomes_read": false,
+    "resolution": "Before any world Simulation, replace the asymmetric insufficient supply attempt with a symmetric fixed 24 candidate-seed capacity per panel; no outcome-dependent structure selection."
+  },
+  "collisions": [],
+  "all_candidate_seeds_unused": true,
+  "world_simulation_runs_during_audit": 0
+}

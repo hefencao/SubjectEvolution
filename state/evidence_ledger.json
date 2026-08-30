@@ -6084,6 +6084,50 @@
       "parent_evidence_ids": [
         "EVID-SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1-PANEL"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC",
+      "evidence_class": "PREREGISTRATION",
+      "class": "PREREGISTRATION",
+      "status": "FROZEN_SAMPLED_POLICY_WRITE_COLOCALIZATION_FRESH_TARGET_NO_EXECUTION",
+      "source_doc": "docs/迭代/v0.351_sampled_policy_causal_eligibility_write_colocalization资格预注册.md",
+      "simulation_runs": 0,
+      "target_path": "studies/d1z_subject_vm_sampled_policy_selection_write_colocalization_v1/target.json",
+      "target_identity": "8a49349357f5a7bd1881159f657e3c6b8875b33b5dcbd20ee7c0dd7e103accf4",
+      "target_file_sha256": "925de86f25ff0327e14354091184a6da194acce20077572b3022b2d132840db6",
+      "source_identity_count": 35,
+      "fresh_seed_count": 72,
+      "fresh_seed_collisions": 0,
+      "static_positive_supply": {
+        "P1": 47,
+        "P2": 62
+      },
+      "selected_panel_sha256": {
+        "P1": "b3846a340d56d141ca105e56f4176615f2eb2971aa11e2de62874473b8d6350f",
+        "P2": "78cb18c92f2d93d835c58b85bbad4ae701f25b808526d6de473514c0864fc497"
+      },
+      "synthetic_and_static_tests_passed": 28,
+      "primary_arm_count": 32,
+      "shared_runtime_change": false,
+      "sampled_policy_existing_owner_only": true,
+      "exact_B0_B4_branch_included": false,
+      "selection_qualification": false,
+      "correlated_mutation_implementation_authorized": false,
+      "latent_ownership_implementation_authorized": false,
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_sampled_policy_selection_write_colocalization_v1",
+      "result_root_absent_at_preregistration": true,
+      "artifacts": [
+        "docs/迭代/v0.351_sampled_policy_causal_eligibility_write_colocalization资格预注册.md",
+        "studies/d1z_subject_vm_sampled_policy_selection_write_colocalization_v1/target.json",
+        "studies/d1z_subject_vm_sampled_policy_selection_write_colocalization_v1/fresh_seed_audit.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW",
+        "EVID-SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1-PANEL",
+        "EVID-SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-DIAGNOSTIC-PANEL"
+      ],
+      "claim_boundary": "Preregistration only. No sampled-policy write co-localization result, B2-B4 mediation, Selection qualification, generic sampled-policy superiority, latent ownership necessity, correlated mutation, de-novo enrichment, value or catalytic qualification."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -13360,6 +13360,318 @@
         "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW"
       ],
       "result_summary": "Zero-simulation review localizes the v0.349 valid non-support to diffuse local-activity credit as the next discriminating layer. Static eligible→policy reachability is diagnostic-only. The already implemented sampled-policy causal-ancestry eligibility source is admitted only as a fresh study-local failure-discrimination configuration, first testing primary+heredity+persistent-write co-localization without B2-B4 branches. No new mechanism or Selection qualification."
+    },
+    {
+      "id": "SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC",
+      "type": "EXPERIMENT",
+      "status": "PREREGISTERED_SAMPLED_POLICY_WRITE_COLOCALIZATION_FRESH_TARGET_NO_EXECUTION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Fresh failure-discrimination prerequisite testing whether the already implemented sampled-policy causal-ancestry eligibility source co-localizes generation>=1 owner-lifetime first persistent writes with recurrent primary+exact-heredity structure pairs before any B2-B4 branch cost.",
+      "parent_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW",
+      "source_doc": "docs/迭代/v0.351_sampled_policy_causal_eligibility_write_colocalization资格预注册.md",
+      "stop_conditions": [
+        "Preregistration Simulation runs=0; formal 32-arm execution is a separate governed unit from this target-freeze commit.",
+        "Do not modify any of the 35 frozen target source identities or target after freeze.",
+        "Do not reuse/rerun/reassess v0.349 132xxx raw or pair identities as selectors; do not replace fresh pairs/structures after outcomes.",
+        "Do not add clone/neutral branch/B2-B4 continuation, horizon extension, rescue seeds, partial resume/rerun or second assessment.",
+        "Do not enable correlated motif mutation, latent ownership, de-novo enrichment or designer reward/value/fitness."
+      ],
+      "support_conditions": [
+        "v0.350 admits only the existing sampled-policy causal-eligibility source as the next cheaper failure discriminator after valid v0.349 non-support.",
+        "Fresh 72-identity exact-token audit is collision-free in Git and bounded external result text surfaces.",
+        "Two fresh role-neutral static-positive panels are selected outcome-independently from symmetric 24-candidate-seed supply with 24 unique structures each.",
+        "v0.345 primary estimator functions and v0.348 pre-death persistent-write observer functions are AST exact-equal; 28/28 synthetic/static tests pass without world Simulation."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "protocol": {
+        "mode": "fresh-sampled-policy-causal-eligibility-primary-heredity-first-write-colocalization-preregistration",
+        "runtime_baseline_version": "0.263.0",
+        "target_path": "studies/d1z_subject_vm_sampled_policy_selection_write_colocalization_v1/target.json",
+        "target_identity": "8a49349357f5a7bd1881159f657e3c6b8875b33b5dcbd20ee7c0dd7e103accf4",
+        "target_file_sha256": "925de86f25ff0327e14354091184a6da194acce20077572b3022b2d132840db6",
+        "source_identity_count": 35,
+        "fresh_seed_count": 72,
+        "fresh_seed_collisions": 0,
+        "fresh_seed_groups": {
+          "structure_candidates_P1": [
+            133101,
+            133102,
+            133103,
+            133104,
+            133105,
+            133106,
+            133107,
+            133108,
+            133109,
+            133110,
+            133111,
+            133112,
+            133113,
+            133114,
+            133115,
+            133116,
+            133117,
+            133118,
+            133119,
+            133120,
+            133121,
+            133122,
+            133123,
+            133124
+          ],
+          "structure_candidates_P2": [
+            133125,
+            133126,
+            133127,
+            133128,
+            133129,
+            133130,
+            133131,
+            133132,
+            133133,
+            133134,
+            133135,
+            133136,
+            133137,
+            133138,
+            133139,
+            133140,
+            133141,
+            133142,
+            133143,
+            133144,
+            133145,
+            133146,
+            133147,
+            133148
+          ],
+          "world": [
+            133201,
+            133202,
+            133203,
+            133204,
+            133205,
+            133206,
+            133207,
+            133208
+          ],
+          "assignment": [
+            133301,
+            133302,
+            133303,
+            133304,
+            133305,
+            133306,
+            133307,
+            133308
+          ],
+          "replacement": [
+            133401,
+            133402,
+            133403,
+            133404,
+            133405,
+            133406,
+            133407,
+            133408
+          ]
+        },
+        "structure_panels": {
+          "P1": {
+            "candidate_seed_range": [
+              133101,
+              133124
+            ],
+            "static_positive_supply": 47,
+            "selected_count": 24,
+            "selected_unique_hashes": 24,
+            "panel_sha256": "b3846a340d56d141ca105e56f4176615f2eb2971aa11e2de62874473b8d6350f"
+          },
+          "P2": {
+            "candidate_seed_range": [
+              133125,
+              133148
+            ],
+            "static_positive_supply": 62,
+            "selected_count": 24,
+            "selected_unique_hashes": 24,
+            "panel_sha256": "78cb18c92f2d93d835c58b85bbad4ae701f25b808526d6de473514c0864fc497"
+          }
+        },
+        "structure_supply_contract": {
+          "classifier": "static-policy-learning-affordance-v1",
+          "candidate_seeds_per_panel": 24,
+          "selection_rule": "ascending candidate seed then source row; take first 24 static-positive unique structures",
+          "supply_capacity_changed_after_world_outcome": false,
+          "outcome_or_fitness_used_for_structure_selection": false
+        },
+        "credit_source_contract": {
+          "policy_decision_schema": "sampled-categorical-causal-ancestry-score-v1",
+          "feedback_plasticity_eligibility_source_schema": "sampled-policy-decision-v1",
+          "ordinary_feedback_plasticity_modulation_unchanged": true,
+          "E6_binding_consumption_enabled": false,
+          "canonical_decision_causal_carrier_required": false,
+          "shared_runtime_change": false,
+          "new_mechanism": false
+        },
+        "persistent_write_observer_contract": {
+          "surface": "study-local scoped se.subject_vm.runtime.execute_activation wrapper",
+          "capture_timing": "ordinary activation pre/post learned arrays before later birth/death release",
+          "persistent_write_truth": "exact float32 learned-array bit-pattern mutation",
+          "batch_accounting_provenance_required": true,
+          "quantized_nonpersistent_update_is_write": false,
+          "owner_lifetime_first_write_only_for_opportunity": true,
+          "generation_min": 1,
+          "H1_exact_treatment_structure_identity_required_for_gate": true,
+          "same_tick_death_write_remains_observable": true,
+          "branchability_required": false,
+          "neutral_branch_created": false
+        },
+        "primary_contract": {
+          "pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              11
+            ],
+            [
+              12,
+              13
+            ],
+            [
+              14,
+              15
+            ],
+            [
+              16,
+              17
+            ],
+            [
+              18,
+              19
+            ],
+            [
+              20,
+              21
+            ],
+            [
+              22,
+              23
+            ]
+          ],
+          "assignments": [
+            "A",
+            "B"
+          ],
+          "cells": [
+            "H1",
+            "H0"
+          ],
+          "ticks": 256,
+          "H0_replacement_donor_from_same_static_positive_panel": true,
+          "H0_replacement_excludes_parent_structure_identity": true,
+          "all_predeclared_blocks_in_ITT": true,
+          "pair_primary_recurrence": "A/B cohort C_H1 both nonzero same sign",
+          "pair_identity_heredity_contribution": "A/B cohort DeltaH nonzero and aligned with C_H1",
+          "pair_write_colocalization": "A/B each has at least one H1 generation>=1 owner-lifetime first persistent-write opportunity on either structure side",
+          "panel_support": "at least one exact pair satisfies all three gates",
+          "overall_support": "both independent panels supported",
+          "write_opportunity_never_censors_primary": true
+        },
+        "lifecycle_contract": {
+          "initial_entities": 24,
+          "max_entities": 64,
+          "thought_event_capacity": 64,
+          "thought_event_retention_ticks": 48,
+          "ordinary_learning_enabled_both_cells": true,
+          "exact_structural_inheritance_H1": true,
+          "newborn_acquired_delta_reset": true,
+          "mutation_evolution_enabled": false
+        },
+        "mechanical_preflight": {
+          "preregistration_simulation_runs": 0,
+          "synthetic_and_static_tests_passed": 28,
+          "source_identity_count": 35,
+          "shared_runtime_change": false
+        },
+        "primary_arm_count": 32,
+        "shared_runtime_change": false,
+        "new_neural_capability": false,
+        "exact_B0_B4_branch_included": false,
+        "sampled_policy_credit_superiority_assumed": false,
+        "correlated_mutation_mechanism_authorized": false,
+        "latent_ownership_mechanism_authorized": false,
+        "de_novo_enrichment_authorized": false,
+        "selection_qualification": false,
+        "execution_contract": {
+          "arm_process_isolation": true,
+          "arm_count": 32,
+          "max_workers_allowed": [
+            0,
+            16
+          ],
+          "worker_count_scientific_identity": false,
+          "single_use_result_root": true,
+          "first_child_failure_terminates_active_children": true,
+          "runner_scientific_assessment": false,
+          "independent_raw_only_assessment": true,
+          "single_use_assessment": true,
+          "partial_resume_or_rerun": false,
+          "mechanical_completeness_before_assessment": {
+            "final_arms": 32,
+            "observation_reports": 32,
+            "arm_manifests": 32,
+            "partials": 0
+          }
+        },
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_sampled_policy_selection_write_colocalization_v1",
+        "result_root_absent_at_preregistration": true,
+        "future_runner_log_dir": "/tmp/subjectevolution_v0352_execution",
+        "future_runner_log_dir_absent_at_preregistration": true,
+        "selection_gate_status": "HOLD_SAMPLED_POLICY_WRITE_COLOCALIZATION_EXECUTION_PENDING",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "EXECUTE_FRESH_SAMPLED_POLICY_CAUSAL_ELIGIBILITY_SELECTION_WRITE_COLOCALIZATION_DIAGNOSTIC"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PREREGISTRATION"
+      ],
+      "result_summary": "Fresh sampled-policy causal-eligibility primary+heredity+first-write target frozen only. 72 fresh identities; P1/P2 static-positive supply 47/62 with 24 unique selected structures each; 35 source identities; 28/28 tests; Simulation=0. No B2-B4 branch and no Selection result until separate execution.",
+      "fresh_seeds": [
+        133201,
+        133202,
+        133203,
+        133204,
+        133205,
+        133206,
+        133207,
+        133208
+      ]
     }
   ]
 }

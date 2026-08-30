@@ -3425,6 +3425,18 @@
         "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_ALIGNMENT.md",
         "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_ALIGNMENT.md"
       ]
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC",
+      "status": "PREREGISTRATION_COMPLETE_SAMPLED_POLICY_WRITE_COLOCALIZATION_EXECUTION_SEPARATE_UNIT",
+      "source_doc": "docs/迭代/v0.351_sampled_policy_causal_eligibility_write_colocalization资格预注册.md",
+      "decision": "Freeze fresh sampled-policy causal-eligibility failure-discrimination target 8a493493…: preserve the v0.345 primary H1/H0 estimator and static-positive floor, reuse the v0.348 pre-death actual-float32 writer observer, and ask only whether recurrent primary+exact-heredity pairs gain A/B generation>=1 first persistent-write opportunity. Do not add B2-B4 branches or interpret support as Selection. Formal 32-arm execution is a separate governed unit; correlated mutation and latent ownership remain unadmitted.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW"
+      ],
+      "next_p0": "EXECUTE_FRESH_SAMPLED_POLICY_CAUSAL_ELIGIBILITY_SELECTION_WRITE_COLOCALIZATION_DIAGNOSTIC"
     }
   ]
 }
