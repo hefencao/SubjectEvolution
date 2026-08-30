@@ -1513,7 +1513,8 @@ def test_exact_first_write_learning_fitness_v3_panel_is_invalid_clone_identity_a
     hypotheses=_json("state/hypothesis_ledger.json")
     exp_id="SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3"
     parent="SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2"
-    source="docs/迭代/v0.324_exact_first_write_branch_v3_clone_identity_fail_closed.md"
+    source="docs/迭代/v0.325_Simulation_clone_semantic_identity_source-first审查.md"
+    panel_source="docs/迭代/v0.324_exact_first_write_branch_v3_clone_identity_fail_closed.md"
     prereg_source="docs/迭代/v0.323_first_write_detector_repair与fresh_exact_branch预注册.md"
     result_doc="docs/results/SUBJECT_NN_EXACT_FIRST_WRITE_BRANCH_V3_INVALID_CLONE_IDENTITY.md"
     target_path="studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v3/target.json"
@@ -1523,7 +1524,7 @@ def test_exact_first_write_learning_fitness_v3_panel_is_invalid_clone_identity_a
     assert manifest["active_experiment_id"]==exp_id==experiments_doc["active_experiment_id"]
     assert manifest["active_task"]["id"]==exp_id and manifest["active_task"]["status"]==exp["status"]
     assert manifest["active_iteration_source"]==source==exp["source_doc"]
-    assert exp["status"]=="COMPLETE_INVALID_FAIL_CLOSED_BRANCH_CLONE_IDENTITY_SOURCE_AUDIT_REQUIRED"
+    assert exp["status"]=="COMPLETE_SOURCE_AUDIT_CLONE_LAST_KNOWLEDGE_POLICY_PLAN_PARITY_GAP_REPAIR_REQUIRED"
     assert exp["new_mechanism"] is False and exp["parent_experiment_id"]==parent
     p=exp["protocol"]
     assert p["runtime_baseline_version"]=="0.262.0"
@@ -1545,9 +1546,20 @@ def test_exact_first_write_learning_fitness_v3_panel_is_invalid_clone_identity_a
     ex=p["execution_contract"]
     assert ex["max_workers_allowed"]==[0,16] and ex["seed_process_isolation"] is True
     assert ex["partial_resume_or_rerun"] is False and ex["result_subdir"]=="subject_vm_exact_first_write_learning_fitness_branch_v3"
-    assert p["selection_gate_status"]=="HOLD_V3_INVALID_BRANCH_CLONE_IDENTITY"
+    audit=p["clone_semantic_identity_audit"]
+    assert audit["simulation_runs"]==0 and audit["gap_status"]=="CONFIRMED_LAST_KNOWLEDGE_POLICY_PLAN_CLONE_OMISSION"
+    assert audit["field"]=="last_knowledge_policy_plan"
+    assert audit["full_checkpoint_includes"] is True and audit["restore_includes"] is True and audit["backend_parity_compares"] is True
+    assert audit["world_step_reads_previous_snapshot"] is False and audit["world_step_overwrites_snapshot_each_tick"] is True
+    assert audit["clone_copies_snapshot"] is False and audit["knowledge_policy_plan_frozen_dataclass"] is True
+    assert audit["existing_clone_continuation_test_masks_immediate_gap_by_stepping_before_compare"] is True
+    assert audit["immediate_clone_full_state_regression_present"] is False
+    assert audit["preferred_repair"]=="clone-deepcopy-last_knowledge_policy_plan" and audit["shared_runtime_repair_required"] is True
+    assert audit["reject_experiment_hash_exclusion"] is True and audit["reject_checkpoint_parity_field_removal"] is True and audit["reject_empty_plan_reconstruction"] is True
+    assert audit["v3_reuse_or_reassessment_authorized"] is False
+    assert p["selection_gate_status"]=="HOLD_V3_CLONE_PARITY_GAP_REPAIR_REQUIRED"
     assert p["catalytic_screening_status"]=="HOLD_SELECTION_GATE_OPEN"
-    assert p["next_p0"]=="AUDIT_SIMULATION_CLONE_SEMANTIC_IDENTITY_GAP"
+    assert p["next_p0"]=="REPAIR_SIMULATION_CLONE_LAST_KNOWLEDGE_POLICY_PLAN_PARITY"
     target=_json(target_path)
     assert target["canonical_sha256"]==target_sha and target["study_id"]==exp_id and len(target["source_identity"])==36
     assert target["panel"]["seeds"]==list(range(98101,98117))
@@ -1590,17 +1602,24 @@ def test_exact_first_write_learning_fitness_v3_panel_is_invalid_clone_identity_a
     assert evidence[evid]["status"]=="COMPLETE_INVALID_FAIL_CLOSED_BRANCH_CLONE_IDENTITY"
     assert evidence[evid]["complete_final_seed_artifacts"]==16 and evidence[evid]["partial_seed_artifacts"]==0
     assert evidence[evid]["invalid_seed_count"]==13 and evidence[evid]["branch_created_seed_count"]==13 and evidence[evid]["no_first_write_opportunity_count"]==3
-    assert source in evidence[evid]["artifacts"] and result_doc in evidence[evid]["artifacts"]
+    assert panel_source in evidence[evid]["artifacts"] and result_doc in evidence[evid]["artifacts"]
     assert decisions[dec]["status"]=="V3_INVALID_FAIL_CLOSED_BRANCH_CLONE_IDENTITY_SOURCE_AUDIT_REQUIRED"
-    assert decisions[dec]["source_doc"]==source and dec in manifest["active_decision_ids"]
+    assert decisions[dec]["source_doc"]==panel_source and dec in manifest["active_decision_ids"]
+    audit_evid="EVID-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT"
+    audit_dec="DEC-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT"
+    assert evidence[audit_evid]["class"]=="CONTRACT_AUDIT"
+    assert evidence[audit_evid]["status"]=="COMPLETE_CLONE_LAST_KNOWLEDGE_POLICY_PLAN_PARITY_GAP_CONFIRMED_REPAIR_REQUIRED"
+    assert evidence[audit_evid]["simulation_runs"]==0 and panel_source in evidence[audit_evid]["artifacts"]
+    assert decisions[audit_dec]["status"]=="SOURCE_AUDIT_COMPLETE_CLONE_PARITY_REPAIR_ENGINEERING_UNIT_REQUIRED"
+    assert decisions[audit_dec]["source_doc"]==source and audit_dec in manifest["active_decision_ids"]
     issue=next(x for x in hypotheses["issues"] if x["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_V3_INVALID_BRANCH_CLONE_IDENTITY_SOURCE_AUDIT_REQUIRED"
+    assert issue["status"]=="ACTIVE_V3_CLONE_PARITY_GAP_CONFIRMED_ENGINEERING_REPAIR_REQUIRED"
     by={x["id"]:x for x in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="V3_BRANCH_CREATED_13_BUT_PANEL_INVALID_NO_EXPOSURE_PREVALENCE_VERDICT"
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="V3_FIRST_WRITE_OWNER_RECOVERY_EXERCISED_CLONE_IDENTITY_GATE_FAILED"
-    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="NO_NEW_VALUE_VERDICT_V3_INVALID_BEFORE_MEDIATION"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_V3_INVALID_BRANCH_CLONE_IDENTITY"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="V3_BRANCH_CLONE_IDENTITY_FAIL_CLOSED_SOURCE_AUDIT_REQUIRED"
+    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="V3_PANEL_INVALID_CLONE_PARITY_NO_EXPOSURE_PREVALENCE_VERDICT"
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="SHARED_RUNTIME_CLONE_LAST_KNOWLEDGE_POLICY_PLAN_PARITY_GAP_CONFIRMED"
+    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="NO_NEW_VALUE_VERDICT_CLONE_PARITY_DEFECT_ONLY"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_CLONE_PARITY_ENGINEERING_REPAIR_REQUIRED"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="CLONE_IMMEDIATE_FULL_STATE_IDENTIFIABILITY_DEFECT_CONFIRMED_C1_REPAIR_ADMITTED"
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:
     ledger = _json("state/hypothesis_ledger.json")

@@ -3134,6 +3134,17 @@
       ],
       "source_doc": "docs/迭代/v0.324_exact_first_write_branch_v3_clone_identity_fail_closed.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT",
+      "status": "SOURCE_AUDIT_COMPLETE_CLONE_PARITY_REPAIR_ENGINEERING_UNIT_REQUIRED",
+      "decision": "Confirm last_knowledge_policy_plan as the source-level owner of the v3 immediate clone identity failure. Admit only the narrow shared-runtime C1 repair: Simulation.clone deep-copies the existing immutable diagnostic policy-plan snapshot and gains an immediate source-vs-clone full-state regression. Do not weaken the frozen v3 hash, remove the field from checkpoint/restore/parity, reconstruct an empty plan, or reuse/reassess 981xx. Because checkpointing.py is shared runtime, implementation must be a separate engineering governed unit with focused/impact FULL and version governance; only after that may a separate fresh preregistration be considered.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT",
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PANEL"
+      ],
+      "source_doc": "docs/迭代/v0.325_Simulation_clone_semantic_identity_source-first审查.md",
+      "next_experiment_ids": []
     }
   ]
 }

@@ -9523,12 +9523,12 @@
     {
       "id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3",
       "type": "PREREGISTRATION",
-      "status": "COMPLETE_INVALID_FAIL_CLOSED_BRANCH_CLONE_IDENTITY_SOURCE_AUDIT_REQUIRED",
+      "status": "COMPLETE_SOURCE_AUDIT_CLONE_LAST_KNOWLEDGE_POLICY_PLAN_PARITY_GAP_REPAIR_REQUIRED",
       "evidence_class": "DEVELOPMENT_PROBE",
       "new_mechanism": false,
-      "purpose": "Record the single-use frozen v3 formal panel exactly as observed: mechanically complete 16/16, but 13 branch-created seeds fail the pre-intervention exact Simulation.clone identity gate and 3 are no-write censors. No B2-B4 mediation verdict is valid; next action is a zero-simulation clone semantic-identity source audit.",
+      "purpose": "Freeze the zero-simulation source audit of the v3 pre-intervention clone identity failure. The trusted Simulation.clone immediate full-checkpoint/parity snapshot omits last_knowledge_policy_plan; authorize only a separate shared-runtime clone parity repair, never 981xx reuse or a scientific-gate change.",
       "parent_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2",
-      "source_doc": "docs/迭代/v0.324_exact_first_write_branch_v3_clone_identity_fail_closed.md",
+      "source_doc": "docs/迭代/v0.325_Simulation_clone_semantic_identity_source-first审查.md",
       "stop_conditions": [
         "Do not modify or reassess frozen v1/v2 studies or reuse/resume/rerun any 979xx/980xx artifact.",
         "v3 repair is B0 observer mechanics only: detect a whole-world-tick write from cumulative feedback-plasticity accounting delta and recover treated stable owners from exact pre/post learned arrays; activation-local last_feedback_plasticity_batch is forbidden.",
@@ -9646,9 +9646,9 @@
         "observer_feedback_to_subject": false,
         "designer_fitness_or_reward": false,
         "new_neural_capability": false,
-        "selection_gate_status": "HOLD_V3_INVALID_BRANCH_CLONE_IDENTITY",
+        "selection_gate_status": "HOLD_V3_CLONE_PARITY_GAP_REPAIR_REQUIRED",
         "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
-        "next_p0": "AUDIT_SIMULATION_CLONE_SEMANTIC_IDENTITY_GAP",
+        "next_p0": "REPAIR_SIMULATION_CLONE_LAST_KNOWLEDGE_POLICY_PLAN_PARITY",
         "v2_980xx_reuse_authorized": false,
         "first_write_observer_repair": {
           "invalid_parent_target_identity": "b4393b260a916655d7aada328b5d70db8c077b53fd425b0b04c01a18d3e01f2a",
@@ -9726,13 +9726,35 @@
           "rescue_seed_authorized": false,
           "scientific_verdict": "NONE_INVALID_FAIL_CLOSED_BEFORE_B2_B4",
           "source_audit_clue": "_full_checkpoint_state and restore include last_knowledge_policy_plan, Simulation.step updates it each tick, but Simulation.clone does not copy it; independent zero-simulation audit required before repair."
+        },
+        "clone_semantic_identity_audit": {
+          "simulation_runs": 0,
+          "gap_status": "CONFIRMED_LAST_KNOWLEDGE_POLICY_PLAN_CLONE_OMISSION",
+          "field": "last_knowledge_policy_plan",
+          "full_checkpoint_includes": true,
+          "restore_includes": true,
+          "backend_parity_compares": true,
+          "world_step_reads_previous_snapshot": false,
+          "world_step_overwrites_snapshot_each_tick": true,
+          "clone_copies_snapshot": false,
+          "knowledge_policy_plan_frozen_dataclass": true,
+          "deepcopy_existing_checkpoint_semantics": true,
+          "existing_clone_continuation_test_masks_immediate_gap_by_stepping_before_compare": true,
+          "immediate_clone_full_state_regression_present": false,
+          "preferred_repair": "clone-deepcopy-last_knowledge_policy_plan",
+          "reject_experiment_hash_exclusion": true,
+          "reject_checkpoint_parity_field_removal": true,
+          "reject_empty_plan_reconstruction": true,
+          "shared_runtime_repair_required": true,
+          "v3_reuse_or_reassessment_authorized": false
         }
       },
       "evidence_ids": [
         "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION",
-        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PANEL"
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PANEL",
+        "EVID-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT"
       ],
-      "result_summary": "Formal v3 execution completed mechanically 16/16 final, 0 partial, runner rc=0; single-use assessor returned INVALID_FAIL_CLOSED with 13 INVALID_BRANCH_CLONE_IDENTITY and 3 CENSOR_NO_FIRST_WRITE_OPPORTUNITY, hence 0 evaluable/identified. All 13 branch seeds failed clone exactness before intervention while scope/masked-state/future-learning checks passed. 981xx retired; next P0 is zero-simulation Simulation.clone semantic identity audit. Selection/catalytic HOLD."
+      "result_summary": "v0.325 zero-simulation source audit confirms the v3 clone-identity invalid owner: _full_checkpoint_state, restore and backend parity include last_knowledge_policy_plan, Simulation.step overwrites it each tick, but Simulation.clone omits it and leaves constructor empty(0). Existing clone continuation regression steps before comparing, masking the immediate gap. Only C1 clone deepcopy repair is admitted in a separate shared-runtime engineering unit; 981xx remain retired and Selection/catalytic HOLD."
     }
   ]
 }

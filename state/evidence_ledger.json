@@ -5221,6 +5221,28 @@
         "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION",
         "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT",
+      "experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3",
+      "class": "CONTRACT_AUDIT",
+      "status": "COMPLETE_CLONE_LAST_KNOWLEDGE_POLICY_PLAN_PARITY_GAP_CONFIRMED_REPAIR_REQUIRED",
+      "summary": "Zero-simulation source/history audit confirms a deterministic trusted-clone immediate parity gap. Full checkpoint, restore and backend parity all preserve/compare last_knowledge_policy_plan; each world tick overwrites the immutable plan snapshot; Simulation.clone copies neighboring last_* diagnostics but omits this field, leaving KnowledgePolicyPlan.empty(0). Existing clone-vs-checkpoint regression compares only after additional steps and therefore masks the immediate omission.",
+      "artifacts": [
+        "docs/迭代/v0.325_Simulation_clone_semantic_identity_source-first审查.md",
+        "src/se/runtime/checkpointing.py",
+        "src/se/runtime/sim.py",
+        "src/se/knowledge/policy.py",
+        "src/se/analysis/parity.py",
+        "tests/test_checkpoint_replay.py",
+        "docs/迭代/v0.324_exact_first_write_branch_v3_clone_identity_fail_closed.md"
+      ],
+      "simulation_runs": 0,
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PANEL"
+      ],
+      "result": "C1 admitted only: deep-copy source.last_knowledge_policy_plan into clone and add an immediate pre-next-step full-state regression in a separate shared-runtime engineering unit. C2 experiment-hash exclusion, C3 checkpoint/parity field deletion and C4 empty-plan reconstruction are rejected.",
+      "claim_boundary": "Shared-runtime clone diagnostic/replay parity defect only. Does not change B0-B5, neural/Learning/value/reward/fitness semantics, reinterpret 981xx, qualify Selection/catalytic screening, or authorize a new exact-branch target before the engineering repair is independently validated."
     }
   ]
 }
