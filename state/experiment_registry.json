@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -12047,6 +12047,234 @@
       "development_seeds": [],
       "fresh_seeds": [],
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC",
+      "type": "EXPERIMENT",
+      "status": "PREREGISTERED_GENERATION1_STRUCTURAL_LEARNING_AFFORDANCE_REACQUISITION_FRESH_TARGET_NO_EXECUTION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Fresh failure-discrimination diagnostic: test whether role-neutral hereditary SubjectVM structures that satisfy a frozen minimum static policy-learning affordance reacquire exact persistent learned-state writes after generation>=1 newborn reset across disjoint ordinary world cohorts, without assigning value or changing Selection mechanisms.",
+      "parent_experiment_id": "SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW",
+      "source_doc": "docs/迭代/v0.342_generation1_structural_learning_affordance_reacquisition资格预注册.md",
+      "stop_conditions": [
+        "Preregistration Simulation runs=0; formal execution must be a separate governed unit from the clean preregistration commit.",
+        "Do not reuse V3 900xx identities/result root/raw or reassess the frozen v0.340 Selection result.",
+        "Do not treat static learnability as positive value/fitness, do not feed the classifier to Subject/world, and do not select donors from realized world/write/reproduction outcomes.",
+        "Do not enable topology, feedback-ingress or feedback-plasticity evolution; correlated plasticity motif mutation remains HYPOTHESIS_ONLY and de-novo enrichment remains unadmitted.",
+        "Do not alter the layered V3 persistent-write observer; the ten frozen observer functions must remain AST-exact.",
+        "No formal resume/rerun/rescue, donor replacement, added world, horizon extension or second assessor invocation."
+      ],
+      "support_conditions": [
+        "Fresh tracked-authority identity audit is 48/48 collision-free for structure candidates 130101..130132 and worlds 130201..130216.",
+        "Outcome-independent static classifier yields P1 37 and P2 39 static-positive candidate descriptors; the first 24 by frozen candidate_seed/source_row order are unique in each panel.",
+        "V3 layered pre-death persistent-write capture is reused AST-exact 10/10 and pure/static/finalization contract tests pass 20/20 without Simulation.",
+        "Two exact 24-structure panels are replayed across disjoint A/B world cohorts, T=256, ordinary feedback plasticity on, production newborn reset/inheritance semantics unchanged."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "protocol": {
+        "mode": "generation1-structural-learning-affordance-reacquisition-preregistration",
+        "runtime_baseline_version": "0.263.0",
+        "target_path": "studies/d1z_subject_vm_generation1_structural_learning_affordance_reacquisition_v1/target.json",
+        "target_identity": "b6efea76e3ec81feaf375b9095e4fe780bf4ab9b3677075ea9eedb619f0b005c",
+        "target_file_sha256": "fc2b588708cb277e1d7085b466ef6374be88000d5fb4840ce111093a097402cf",
+        "source_identity_count": 27,
+        "parent_review": "SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW",
+        "fresh_seed_audit_path": "studies/d1z_subject_vm_generation1_structural_learning_affordance_reacquisition_v1/fresh_seed_audit.json",
+        "fresh_seed_count": 48,
+        "fresh_seed_collisions": 0,
+        "fresh_seed_groups": {
+          "structure_candidates": [
+            130101,
+            130102,
+            130103,
+            130104,
+            130105,
+            130106,
+            130107,
+            130108,
+            130109,
+            130110,
+            130111,
+            130112,
+            130113,
+            130114,
+            130115,
+            130116,
+            130117,
+            130118,
+            130119,
+            130120,
+            130121,
+            130122,
+            130123,
+            130124,
+            130125,
+            130126,
+            130127,
+            130128,
+            130129,
+            130130,
+            130131,
+            130132
+          ],
+          "world": [
+            130201,
+            130202,
+            130203,
+            130204,
+            130205,
+            130206,
+            130207,
+            130208,
+            130209,
+            130210,
+            130211,
+            130212,
+            130213,
+            130214,
+            130215,
+            130216
+          ]
+        },
+        "structure_panels": {
+          "P1": {
+            "candidate_seed_range": [
+              130101,
+              130116
+            ],
+            "static_positive_supply": 37,
+            "selected_count": 24,
+            "selected_unique_hashes": 24,
+            "panel_sha256": "d36dee2a6dc5c776fd1726071b08506f1636dbf288e4deeee902c70530b2a4b9"
+          },
+          "P2": {
+            "candidate_seed_range": [
+              130117,
+              130132
+            ],
+            "static_positive_supply": 39,
+            "selected_count": 24,
+            "selected_unique_hashes": 24,
+            "panel_sha256": "f902c7957fca4a55c47436c71a2a3793ccb1664ef358de90b37efe63a484cb82"
+          }
+        },
+        "static_affordance": {
+          "schema": "static-policy-learning-affordance-v1",
+          "structural_arrays_only": true,
+          "world_or_fitness_outcome_used": false,
+          "necessary_not_sufficient": true,
+          "positive_fitness_trait": false,
+          "first24_by_candidate_seed_source_row": true
+        },
+        "run_contract": {
+          "run_count": 16,
+          "ticks_per_run": 256,
+          "initial_entities": 24,
+          "max_entities": 64,
+          "cohorts": {
+            "P1_A": [
+              130201,
+              130202,
+              130203,
+              130204
+            ],
+            "P1_B": [
+              130205,
+              130206,
+              130207,
+              130208
+            ],
+            "P2_A": [
+              130209,
+              130210,
+              130211,
+              130212
+            ],
+            "P2_B": [
+              130213,
+              130214,
+              130215,
+              130216
+            ]
+          },
+          "thought_event_capacity_per_subject": 64,
+          "thought_event_retention_ticks": 48
+        },
+        "diagnostic_endpoint": {
+          "generation_min": 1,
+          "exact_hereditary_structure_identity_required": true,
+          "persistent_write_truth": "exact pre/post float32 learned-array bit-pattern mutation with same-row returned-batch provenance",
+          "cohort_reacquired_structure_set": "union across four disjoint worlds",
+          "panel_recurrence": "A and B reacquired structure sets have nonempty exact-structure intersection",
+          "overall_support": "P1 and P2 panel recurrence with zero invalid runs",
+          "reacquisition_rate": "DESCRIPTIVE_ONLY_NO_HISTORICAL_THRESHOLD"
+        },
+        "lifecycle_contract": {
+          "exact_structural_inheritance": true,
+          "newborn_acquired_learned_delta_reset": true,
+          "newborn_dynamic_eligibility_reset": true,
+          "mutation_evolution_enabled": false,
+          "zero_birth_run_is_valid_no_opportunity": true
+        },
+        "observer_contract": {
+          "source": "V3 layered pre-death persistent-write observer",
+          "V3_core_functions_ast_exact": "10/10",
+          "returned_batch_to_cumulative_accounting_exact": true,
+          "persistent_write_truth_bitwise": true,
+          "quantized_nonpersistent_is_write": false,
+          "capture_before_death_release": true,
+          "observer_feedback_to_subject": false,
+          "designer_fitness_or_reward": false,
+          "B2_B4_reproduction_mediation_required": false
+        },
+        "mechanical_preflight": {
+          "preregistration_simulation_runs": 0,
+          "synthetic_and_static_tests_passed": 20,
+          "V3_layered_observer_ast_exact_count": "10/10",
+          "source_identity_count": 27
+        },
+        "execution_contract": {
+          "process_isolation": true,
+          "max_workers_allowed": [
+            0,
+            16
+          ],
+          "worker_count_scientific_identity": false,
+          "single_use_result_root": true,
+          "runner_scientific_assessment": false,
+          "independent_raw_only_assessment": true,
+          "single_use_assessment": true,
+          "mechanical_completeness_before_assessment": {
+            "final_runs": 16,
+            "observation_reports": 16,
+            "run_manifests": 16,
+            "partials": 0
+          },
+          "resume_or_rerun": false
+        },
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generation1_structural_learning_affordance_reacquisition_v1",
+        "result_root_absent_at_preregistration": true,
+        "future_runner_log_dir": "/tmp/subjectevolution_v0343_execution",
+        "future_runner_log_dir_absent_at_preregistration": true,
+        "shared_runtime_change": false,
+        "new_neural_capability": false,
+        "correlated_mutation_mechanism_authorized": false,
+        "de_novo_enrichment_authorized": false,
+        "selection_gate_status": "HOLD_REACQUISITION_PREREQUISITE_EXECUTION_PENDING",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "EXECUTE_FRESH_GENERATION1_STRUCTURAL_LEARNING_AFFORDANCE_REACQUISITION_DIAGNOSTIC"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC-PREREGISTRATION"
+      ],
+      "result_summary": "Fresh target frozen with two role-neutral static-positive hereditary structure panels and 16 disjoint-world runs. Preregistration contains no Simulation and does not test Selection qualification; formal reacquisition diagnostic is a separate governed execution."
     }
   ]
 }

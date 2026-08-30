@@ -66,14 +66,14 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW",
-    "type": "CONTRACT_AUDIT",
-    "status": "COMPLETE_SOURCE_REVIEW_STATIC_LEARNING_AFFORDANCE_REACQUISITION_DIAGNOSTIC_PREREGISTRATION_ALLOWED_MECHANISM_HOLD",
-    "purpose": "Zero-simulation failure review freezes V3 non-support, identifies sparse hereditary-structure minimum learning affordance, keeps correlated mutation hypothesis-only, and admits only fresh generation>=1 reacquisition diagnostic preregistration. Selection/catalytic HOLD."
+    "id": "SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC",
+    "type": "EXPERIMENT",
+    "status": "PREREGISTERED_GENERATION1_STRUCTURAL_LEARNING_AFFORDANCE_REACQUISITION_FRESH_TARGET_NO_EXECUTION",
+    "purpose": "Freeze fresh generation>=1 structural Learning-affordance reacquisition diagnostic target; formal execution separate, Selection/catalytic/correlated mutation remain HOLD."
   },
-  "active_experiment_id": "SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.341_integrated_Selection_valid_non_support_structural_learnability_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.342_generation1_structural_learning_affordance_reacquisition资格预注册.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -305,7 +305,8 @@
     "DEC-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
     "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PREREGISTRATION",
     "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL",
-    "DEC-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW"
+    "DEC-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW",
+    "DEC-SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC-PREREGISTRATION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

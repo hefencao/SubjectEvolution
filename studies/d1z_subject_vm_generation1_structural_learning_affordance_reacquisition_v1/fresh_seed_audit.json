@@ -1,0 +1,29 @@
+{
+  "schema": "se-fresh-seed-audit-generation1-structural-learning-affordance-v1",
+  "audit_head": "561897980de314b73366f1db7e8314c063780951",
+  "candidate_seeds": [
+    130101, 130102, 130103, 130104, 130105, 130106, 130107, 130108,
+    130109, 130110, 130111, 130112, 130113, 130114, 130115, 130116,
+    130117, 130118, 130119, 130120, 130121, 130122, 130123, 130124,
+    130125, 130126, 130127, 130128, 130129, 130130, 130131, 130132,
+    130201, 130202, 130203, 130204, 130205, 130206, 130207, 130208,
+    130209, 130210, 130211, 130212, 130213, 130214, 130215, 130216
+  ],
+  "structure_candidate_seeds": {
+    "P1": [130101, 130102, 130103, 130104, 130105, 130106, 130107, 130108, 130109, 130110, 130111, 130112, 130113, 130114, 130115, 130116],
+    "P2": [130117, 130118, 130119, 130120, 130121, 130122, 130123, 130124, 130125, 130126, 130127, 130128, 130129, 130130, 130131, 130132]
+  },
+  "world_seeds": [130201, 130202, 130203, 130204, 130205, 130206, 130207, 130208, 130209, 130210, 130211, 130212, 130213, 130214, 130215, 130216],
+  "collisions": [],
+  "all_candidate_seeds_unused": true,
+  "method": "exact integer-token scan over all Git-tracked authority at clean HEAD 561897980de314b73366f1db7e8314c063780951; candidate family accepted only after the complete 48-seed family had zero matches",
+  "false_positive_decimal_prefixes_excluded": true,
+  "rejected_candidate_families": [
+    "99101..99132 + 99201..99216: rejected because 99101 already existed as an actual historical/test seed",
+    "99601..99632 + 99701..99716: rejected because 99602 and 99701..99708 were frozen V2 identities",
+    "120101..120132 + 120201..120216: rejected because exact integer token 120204 existed in tracked authority"
+  ],
+  "v3_900xx_identity_reuse_forbidden": true,
+  "result_root_absent_at_audit": true,
+  "future_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generation1_structural_learning_affordance_reacquisition_v1"
+}

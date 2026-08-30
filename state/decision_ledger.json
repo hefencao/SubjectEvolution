@@ -3325,6 +3325,17 @@
       ],
       "source_doc": "docs/迭代/v0.341_integrated_Selection_valid_non_support_structural_learnability_source-first审查.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC-PREREGISTRATION",
+      "status": "PREREGISTRATION_COMPLETE_GENERATION1_STRUCTURAL_LEARNING_AFFORDANCE_REACQUISITION_EXECUTION_SEPARATE_UNIT",
+      "decision": "Freeze a fresh 16-run T=256 diagnostic over two outcome-independent 24-structure static-positive standing-variation panels. Persistent-write truth remains the V3 layered pre-death observer. This preregistration does not assign fitness/value to learnability, does not admit correlated mutation or de-novo evolution, and does not test Selection qualification. Formal execution may occur only from the clean preregistration commit with no rerun/rescue.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW"
+      ],
+      "source_doc": "docs/迭代/v0.342_generation1_structural_learning_affordance_reacquisition资格预注册.md",
+      "next_experiment_ids": []
     }
   ]
 }

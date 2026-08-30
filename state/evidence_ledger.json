@@ -5824,6 +5824,36 @@
         "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL",
         "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC",
+      "class": "PREREGISTRATION",
+      "status": "FROZEN_GENERATION1_STRUCTURAL_LEARNING_AFFORDANCE_REACQUISITION_FRESH_TARGET_NO_EXECUTION",
+      "summary": "Fresh static-positive standing-variation reacquisition target frozen: 27 source identities, 48 fresh identities, two 24-structure panels, 16 runs at T=256, V3 observer 10/10 AST-exact, 20/20 prefreeze tests, Simulation=0.",
+      "artifacts": [
+        "docs/迭代/v0.342_generation1_structural_learning_affordance_reacquisition资格预注册.md",
+        "studies/d1z_subject_vm_generation1_structural_learning_affordance_reacquisition_v1/target.json",
+        "studies/d1z_subject_vm_generation1_structural_learning_affordance_reacquisition_v1/fresh_seed_audit.json"
+      ],
+      "result": "preregistration only; formal execution separate",
+      "simulation_runs": 0,
+      "target_identity": "b6efea76e3ec81feaf375b9095e4fe780bf4ab9b3677075ea9eedb619f0b005c",
+      "target_file_sha256": "fc2b588708cb277e1d7085b466ef6374be88000d5fb4840ce111093a097402cf",
+      "source_identity_count": 27,
+      "fresh_seed_count": 48,
+      "structure_panel_sha256": {
+        "P1": "d36dee2a6dc5c776fd1726071b08506f1636dbf288e4deeee902c70530b2a4b9",
+        "P2": "f902c7957fca4a55c47436c71a2a3793ccb1664ef358de90b37efe63a484cb82"
+      },
+      "shared_runtime_change": false,
+      "correlated_mutation_implementation_authorized": false,
+      "selection_qualification_performed": false,
+      "claim_boundary": "Generation>=1 structural Learning-affordance reacquisition prerequisite only; no positive learnability value, Selection qualification, correlated mutation admission or de-novo enrichment.",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW",
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL"
+      ]
     }
   ]
 }

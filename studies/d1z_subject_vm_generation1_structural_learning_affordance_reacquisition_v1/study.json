@@ -1,0 +1,12 @@
+{
+  "study_id": "SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC",
+  "version": "v1",
+  "status": "PREREGISTRATION_IN_PROGRESS_NO_EXECUTION",
+  "parent_experiment_id": "SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW",
+  "purpose": "Test whether role-neutral hereditary SubjectVM structures satisfying a predeclared minimum static policy-learning affordance can reacquire exact persistent Learning after generation>=1 newborn reset across disjoint ordinary world cohorts.",
+  "selection_qualification": false,
+  "correlated_mutation_mechanism_admitted": false,
+  "de_novo_enrichment": false,
+  "shared_runtime_change": false,
+  "preregistration_simulation_runs": 0
+}
