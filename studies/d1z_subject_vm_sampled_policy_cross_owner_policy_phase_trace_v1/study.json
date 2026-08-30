@@ -1,0 +1,18 @@
+{
+  "study_id":"SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-V1",
+  "evidence_class":"PREREGISTRATION",
+  "parent_experiment_id":"SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-REVIEW",
+  "runtime_baseline_version":"0.263.0",
+  "simulation_runs_in_preregistration":0,
+  "shared_runtime_change":false,
+  "new_neural_mechanism":false,
+  "world_count":16,
+  "source_search_ticks_max":256,
+  "post_intervention_ticks":1,
+  "treated_owner_count_per_world_max":1,
+  "same_owner_B2_changed":false,
+  "selection_qualification":false,
+  "baseline_promotion_authorized":false,
+  "latent_ownership_mechanism_admitted":false,
+  "correlated_mutation_mechanism_admitted":false
+}

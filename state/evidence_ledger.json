@@ -6533,6 +6533,41 @@
       "parent_evidence_ids": [
         "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PANEL"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-V1-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-V1",
+      "evidence_class": "PREREGISTRATION",
+      "status": "FROZEN_FRESH_POLICY_PHASE_TRACE_V1_NO_EXECUTION",
+      "source_doc": "docs/迭代/v0.363_sampled_policy_cross_owner_policy_phase_trace预注册.md",
+      "simulation_runs": 0,
+      "target_path": "studies/d1z_subject_vm_sampled_policy_cross_owner_policy_phase_trace_v1/target.json",
+      "target_identity": "14048a11ccf03cac8140b78426fac22a16e170ba46d6635042ed0755a376e2f0",
+      "target_file_sha256": "ece89b889c8b9035efa3f198dc182a61769b86002f706d6e95a00c9e14c3da94",
+      "source_identity_count": 32,
+      "fresh_seed_family": "287xxx",
+      "static_positive_supply": 55,
+      "selected_static_unique_count": 24,
+      "world_count": 16,
+      "source_search_ticks_max": 256,
+      "post_intervention_ticks": 1,
+      "synthetic_and_static_tests_passed": 16,
+      "same_owner_B2_preserved": true,
+      "cross_owner_mediation_admitted": false,
+      "selection_qualification": false,
+      "baseline_promotion_authorized": false,
+      "shared_runtime_change": false,
+      "latent_ownership_implementation_authorized": false,
+      "correlated_mutation_implementation_authorized": false,
+      "artifacts": [
+        "docs/迭代/v0.363_sampled_policy_cross_owner_policy_phase_trace预注册.md",
+        "studies/d1z_subject_vm_sampled_policy_cross_owner_policy_phase_trace_v1/target.json",
+        "studies/d1z_subject_vm_sampled_policy_cross_owner_policy_phase_trace_v1/fresh_seed_audit.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-REVIEW",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PANEL"
+      ]
     }
   ]
 }

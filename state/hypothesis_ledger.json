@@ -4124,14 +4124,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_POLICY_PHASE_CAUSAL_TRACE_DIAGNOSTIC_PREREG_REQUIRED",
+      "status": "ACTIVE_FRESH_POLICY_PHASE_TRACE_TARGET_FROZEN_EXECUTION_PENDING",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "B0_EXPOSURE_REPEATABLE_POLICY_PHASE_TRACE_REQUIRED_BEFORE_B2_B4_RETRY",
-          "statement": "Sampled-policy B0 exposure remains repeatable; the next blocker is locating the unexplained cross-owner policy-phase divergence, not reacquiring write opportunity.",
+          "status": "B0_EXPOSURE_REPEATABLE_FRESH_POLICY_PHASE_TRACE_TARGET_FROZEN",
+          "statement": "Sampled-policy B0 exposure remains repeatable; a fresh 287xxx target is frozen to locate the first post-cut policy manifestation without reacquiring integrated Selection endpoints.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
@@ -4184,15 +4184,16 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-CONTROLLER-TRANSPORT-REVIEW",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PREREGISTRATION",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PANEL",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-REVIEW"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-REVIEW",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-V1-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_SAMPLED_POLICY_OWNER_RETAINED_CROSS_OWNER_MEDIATION_NOT_ADMITTED",
-          "statement": "Existing sampled-policy causal eligibility remains the credit owner. One unexplained cross-owner final Action divergence does not admit a new owner model or cross-owner mediation claim.",
+          "status": "EXISTING_SAMPLED_POLICY_OWNER_RETAINED_TRACE_EXECUTION_PENDING",
+          "statement": "Existing sampled-policy causal eligibility remains the credit owner; the fresh trace may locate cross-owner divergence but cannot itself admit distributed mediation or a new owner mechanism.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4243,15 +4244,16 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-CONTROLLER-TRANSPORT-REVIEW",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PREREGISTRATION",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PANEL",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-REVIEW"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-REVIEW",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-V1-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "VALUE_NEUTRAL_POLICY_PHASE_TRACE_ONLY_NO_VALUE_CHANGE",
-          "statement": "The admitted diagnostic is read-only and value-neutral; no designer reward, fitness feedback or semantic owner labels are authorized.",
+          "status": "VALUE_NEUTRAL_TRACE_TARGET_FROZEN_NO_VALUE_CHANGE",
+          "statement": "The frozen trace is read-only and value-neutral; no designer reward, fitness feedback, semantic owner label or policy intervention is added.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4302,15 +4304,16 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-CONTROLLER-TRANSPORT-REVIEW",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PREREGISTRATION",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PANEL",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-REVIEW"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-REVIEW",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-V1-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_HOLD_POLICY_PHASE_IDENTIFIABILITY_BEFORE_FRESH_INTEGRATED_RETRY",
-          "statement": "Primary/heredity standing variation remains descriptively present, but Selection cannot be retried until first-divergence ownership/phase is identifiable.",
+          "status": "SELECTION_HOLD_FRESH_POLICY_PHASE_TRACE_EXECUTION_PENDING",
+          "statement": "Selection remains on hold until the fresh policy-phase trace resolves identifiability; no B3/B4 or fitness endpoint is in this target.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4364,15 +4367,16 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-CONTROLLER-TRANSPORT-REVIEW",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PREREGISTRATION",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PANEL",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-REVIEW"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-REVIEW",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-V1-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "POLICY_PHASE_CAUSAL_SURFACE_MISSING_FRESH_TRACE_DIAGNOSTIC_REQUIRED",
-          "statement": "Source audit finds no supported simple cross-row mechanism for the v0.361 Y divergence. Frozen raw lacks SubjectVM/policy/mask/sample per-owner layers, so a fresh trace diagnostic is required while same-owner B2 remains unchanged.",
+          "status": "FRESH_POLICY_PHASE_CAUSAL_SURFACE_TARGET_FROZEN_EXECUTION_PENDING",
+          "statement": "The fresh 287xxx target now exposes SubjectVM, logits/mask/probability, exact categorical RNG/sample and final intent by stable owner for one post-intervention tick.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4423,12 +4427,13 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-CONTROLLER-TRANSPORT-REVIEW",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PREREGISTRATION",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PANEL",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-REVIEW"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-REVIEW",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-V1-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.360 freezes a fresh 152xxx protocol-exact replacement after the external transport halt. Science is unchanged from v0.357; v0.359 detached transport is operational-only. Selection/catalytic and baseline promotion remain HOLD."
+      "note": "v0.363 freezes a fresh short policy-phase causal trace target after the v0.362 source review. Same-owner B2, Selection HOLD, value neutrality, latent-ownership HYPOTHESIS_ONLY and correlated-motif HYPOTHESIS_ONLY remain unchanged."
     }
   ],
   "mechanism_proposals": [
