@@ -1,0 +1,13 @@
+{
+  "study_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2",
+  "kind": "fresh exact first-write paired counterfactual branch qualification with close-before-rename finalization repair",
+  "source_search_ticks": 128,
+  "branch_followup_ticks": 256,
+  "seed_count": 16,
+  "simulation_runs_in_preregistration": 0,
+  "shared_runtime_change": false,
+  "scientific_contract_changed_from_v1": false,
+  "finalization_mechanics_changed_from_v1": true,
+  "selection_qualification": false,
+  "catalytic_qualification": false
+}

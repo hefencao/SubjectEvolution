@@ -4124,14 +4124,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_EXACT_BRANCH_EXECUTION_HALTED_MECHANICAL_CLEANUP_REPAIR_FRESH_TARGET_REQUIRED",
+      "status": "ACTIVE_V2_CLOSE_BEFORE_RENAME_TARGET_FROZEN_EXECUTION_PENDING",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "NO_PANEL_EXECUTION_HALTED_NO_SCIENTIFIC_EXPOSURE_VERDICT",
-          "statement": "The frozen execution halted mechanically before a complete panel; no 979xx exposure/opportunity scientific rate may be inferred from final/partial artifacts.",
+          "status": "FRESH_V2_FIRST_WRITE_OPPORTUNITY_TARGET_FROZEN_NO_HISTORICAL_RATE_THRESHOLD",
+          "statement": "v2 uses fresh 98001..98016 and unchanged 128-tick natural first-write search; no v1 halt artifact or historical rate selects exposure budget.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
@@ -4149,15 +4149,16 @@
             "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-PREREGISTRATION",
-            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-EXECUTION-HALTED"
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-EXECUTION-HALTED",
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "STUDY_LOCAL_POSTFINALIZE_CLOSE_PATH_DEFECT_FRESH_TARGET_REQUIRED",
-          "statement": "The blocker is a study-local finalization/close-path owner defect: the partial directory is renamed before Simulation writers close. Existing neural/runtime owners are not reclassified from this halt.",
+          "status": "V2_FINALIZATION_OWNER_REPAIRED_STUDY_LOCAL_NO_RUNTIME_OWNER_CHANGE",
+          "statement": "The identified blocker owner was study-local finalization. v2 closes all Simulation writers before rename; no neural/runtime owner changes.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4173,15 +4174,16 @@
             "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-PREREGISTRATION",
-            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-EXECUTION-HALTED"
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-EXECUTION-HALTED",
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "NO_ASSESSMENT_VALUE_NEUTRAL_CONTRACT_UNCHANGED",
-          "statement": "No assessor was called and no designer fitness/reward was introduced; the frozen value-neutral exact-branch scientific contract remains unchanged but unexecuted as a panel.",
+          "status": "VALUE_NEUTRAL_V2_TARGET_FROZEN_NO_DESIGNER_FITNESS",
+          "statement": "v2 preserves exact learned-delta-only neutralization and no designer reward/fitness/correct Action; finalization repair is value-free.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4197,15 +4199,16 @@
             "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-PREREGISTRATION",
-            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-EXECUTION-HALTED"
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-EXECUTION-HALTED",
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_HOLD_EXECUTION_HALTED_NO_PANEL",
-          "statement": "Selection remains HOLD because there is no complete exact-branch mediation panel; a mechanical halt supplies no Selection evidence.",
+          "status": "SELECTION_HOLD_V2_EXACT_BRANCH_EXECUTION_PENDING",
+          "statement": "Selection remains HOLD pending a complete fresh v2 exact-branch mediation panel.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4224,15 +4227,16 @@
             "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-PREREGISTRATION",
-            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-EXECUTION-HALTED"
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-EXECUTION-HALTED",
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "EXECUTION_INCOMPLETE_ASSESSOR_FORBIDDEN_FRESH_TARGET_REQUIRED",
-          "statement": "One final and fifteen partial seed directories fail the frozen raw completeness gate, so the scientific task is not assessable. Fresh target/seeds are required after cleanup repair.",
+          "status": "V2_FINALIZATION_MECHANICS_REPAIRED_IDENTIFIABILITY_CONTRACT_UNCHANGED",
+          "statement": "v2 repairs only close-before-rename execution mechanics; canonical-intent B2, same-owner B3/B4 and fail-closed panel identifiability are unchanged from v1.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4248,12 +4252,13 @@
             "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL",
             "EVID-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-PREREGISTRATION",
-            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-EXECUTION-HALTED"
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-EXECUTION-HALTED",
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.319 execution halt: target 97d9bf1a…dbbc96b started once at max-workers=16, but study-local post-finalize metrics close used a stale renamed partial path. 1 final + 15 partial, no assessor/panel, 979xx retired; fresh target required."
+      "note": "v0.320 v2 preregistration: close-before-rename study-local repair; scientific assessor AST unchanged; fresh 98001..98016, 128/256, synthetic/mechanical 17/17, simulation=0; target b4393b26…e01f2a; Selection/catalytic HOLD."
     }
   ],
   "mechanism_proposals": [

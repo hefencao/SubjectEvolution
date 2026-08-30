@@ -1342,7 +1342,7 @@ def test_exact_first_write_learning_fitness_branch_preregistration_remains_froze
     assert dec in manifest["active_decision_ids"]
 
 
-def test_exact_first_write_learning_fitness_execution_halt_is_active_and_mechanical_only() -> None:
+def test_exact_first_write_learning_fitness_execution_halt_remains_frozen_parent() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
@@ -1354,9 +1354,7 @@ def test_exact_first_write_learning_fitness_execution_halt_is_active_and_mechani
     target_sha="97d9bf1ad5f24db2ae5a9cc4658489bc8943fd0a463a9d2c2c7419b96dbbc96b"
     target_file_sha="0203e7dd1b53a54198142b89098a46bf318b3312634771644342ad436517a969"
     exp=experiments[exp_id]
-    assert manifest["active_experiment_id"]==exp_id==experiments_doc["active_experiment_id"]
-    assert manifest["active_task"]["id"]==exp_id and manifest["active_task"]["status"]==exp["status"]
-    assert manifest["active_iteration_source"]==source==exp["source_doc"]
+    assert exp["source_doc"]==source
     assert exp["status"]=="HALTED_MECHANICAL_POSTFINALIZE_CLOSE_PATH_ASSESSMENT_FORBIDDEN_FRESH_TARGET_REQUIRED"
     assert exp["new_mechanism"] is False
     p=exp["protocol"]
@@ -1390,14 +1388,73 @@ def test_exact_first_write_learning_fitness_execution_halt_is_active_and_mechani
     assert evidence[evid]["complete_final_seed_artifacts"]==1 and evidence[evid]["partial_seed_artifacts"]==15
     assert evidence[evid]["independent_assessment_runs"]==0
     assert decisions[dec]["status"]=="EXECUTION_HALTED_MECHANICAL_FRESH_TARGET_REQUIRED" and dec in manifest["active_decision_ids"]
+
+
+def test_exact_first_write_learning_fitness_v2_preregistration_is_active_and_frozen() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    exp_id="SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2"
+    source="docs/迭代/v0.320_exact_first_write_branch_finalization修复与fresh资格预注册.md"
+    target_path="studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v2/target.json"
+    target_sha="b4393b260a916655d7aada328b5d70db8c077b53fd425b0b04c01a18d3e01f2a"
+    target_file_sha="7444ba7eb3c0326cd10ed52ce508dd808df3f8da941da349e5c8cb5bb3322f3e"
+    exp=experiments[exp_id]
+    assert manifest["active_experiment_id"]==exp_id==experiments_doc["active_experiment_id"]
+    assert manifest["active_task"]["id"]==exp_id and manifest["active_task"]["status"]==exp["status"]
+    assert manifest["active_iteration_source"]==source==exp["source_doc"]
+    assert exp["status"]=="PREREGISTERED_V2_CLOSE_BEFORE_RENAME_FRESH_TARGET_NO_EXECUTION"
+    assert exp["new_mechanism"] is False and exp["parent_experiment_id"]=="SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION"
+    p=exp["protocol"]
+    assert p["runtime_baseline_version"]=="0.262.0"
+    assert p["target_path"]==target_path and p["target_identity"]==target_sha and p["target_file_sha256"]==target_file_sha
+    assert p["source_identity_count"]==30
+    assert p["fresh_seeds"]==list(range(98001,98017))
+    assert p["cohorts"]=={"A":list(range(98001,98009)),"B":list(range(98009,98017))}
+    assert p["source_search_ticks"]==128 and p["branch_followup_ticks"]==256
+    assert p["preregistration_simulation_runs"]==0 and p["synthetic_and_finalization_tests_passed"]==17
+    assert p["v1_979xx_reuse_authorized"] is False and p["v1_target_modified"] is False
+    assert p["shared_runtime_change"] is False and p["scientific_contract_changed_from_v1"] is False
+    repair=p["finalization_repair"]
+    assert repair["new_order"]=="close/flush all Simulation owners while partial exists, then atomic partial->final rename"
+    assert repair["close_failure_keeps_partial"] is True and repair["close_failure_forbids_final"] is True
+    assert repair["successful_close_exactly_once_per_owner"] is True and repair["shared_runtime_change"] is False
+    q=p["qualification_contract"]
+    assert set(q)=={"B0","B1","B2","B3","B4","B5"}
+    assert "GLOBAL CANONICAL INTENT" in q["B2"] and "resolution-only excluded" in q["B2"]
+    assert "same B2 owner" in q["B3"] and "same B2 owner" in q["B4"]
+    ex=p["execution_contract"]
+    assert ex["max_workers_allowed"]==[0,16] and ex["seed_process_isolation"] is True
+    assert ex["worker_count_scientific_identity"] is False and ex["partial_resume_or_rerun"] is False
+    assert ex["finalization_order"]=="close-all-simulation-writers-before-atomic-partial-to-final-rename"
+    assert p["selection_gate_status"]=="HOLD_V2_EXACT_BRANCH_EXECUTION_PENDING" and p["catalytic_screening_status"]=="HOLD_SELECTION_GATE_OPEN"
+    assert p["next_p0"]=="EXECUTE_FRESH_EXACT_FIRST_WRITE_BRANCH_LEARNING_FITNESS_MEDIATION_V2"
+    target=_json(target_path)
+    assert target["canonical_sha256"]==target_sha and len(target["source_identity"])==30
+    assert target["study_id"]==exp_id and target["panel"]["seeds"]==list(range(98001,98017))
+    assert target["panel"]["source_search_ticks"]==128 and target["panel"]["branch_followup_ticks"]==256
+    assert target["mechanical_preflight"]=={"preregistration_simulation_runs":0,"synthetic_and_finalization_tests_passed":17,"close_before_rename_fake_regression":True}
+    assert target["execution_contract"]["finalization_order"]=="close-all-simulation-writers-before-atomic-partial-to-final-rename"
+    assert target["execution_contract"]["close_failure_keeps_partial_and_forbids_final"] is True
+    assert target["resolution_fields_are_downstream_only"] is True and target["different_owner_stitching_forbidden"] is True
+    assert target["fresh_seed_audit"]["all_candidate_seeds_unused"] is True and target["fresh_seed_audit"]["collisions"]==[]
+    evid="EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION"
+    dec="DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION"
+    assert evidence[evid]["status"]=="FROZEN_V2_CLOSE_BEFORE_RENAME_FRESH_TARGET_NO_EXECUTION"
+    assert evidence[evid]["simulation_runs"]==0 and evidence[evid]["target_identity"]==target_sha and evidence[evid]["target_file_sha256"]==target_file_sha
+    assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_V2_CLOSE_BEFORE_RENAME_EXECUTION_SEPARATE_UNIT" and decisions[dec]["source_doc"]==source
+    assert dec in manifest["active_decision_ids"]
     issue=next(x for x in hypotheses["issues"] if x["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_EXACT_BRANCH_EXECUTION_HALTED_MECHANICAL_CLEANUP_REPAIR_FRESH_TARGET_REQUIRED"
+    assert issue["status"]=="ACTIVE_V2_CLOSE_BEFORE_RENAME_TARGET_FROZEN_EXECUTION_PENDING"
     by={x["id"]:x for x in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="NO_PANEL_EXECUTION_HALTED_NO_SCIENTIFIC_EXPOSURE_VERDICT"
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="STUDY_LOCAL_POSTFINALIZE_CLOSE_PATH_DEFECT_FRESH_TARGET_REQUIRED"
-    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="NO_ASSESSMENT_VALUE_NEUTRAL_CONTRACT_UNCHANGED"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_EXECUTION_HALTED_NO_PANEL"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="EXECUTION_INCOMPLETE_ASSESSOR_FORBIDDEN_FRESH_TARGET_REQUIRED"
+    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="FRESH_V2_FIRST_WRITE_OPPORTUNITY_TARGET_FROZEN_NO_HISTORICAL_RATE_THRESHOLD"
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="V2_FINALIZATION_OWNER_REPAIRED_STUDY_LOCAL_NO_RUNTIME_OWNER_CHANGE"
+    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="VALUE_NEUTRAL_V2_TARGET_FROZEN_NO_DESIGNER_FITNESS"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_V2_EXACT_BRANCH_EXECUTION_PENDING"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="V2_FINALIZATION_MECHANICS_REPAIRED_IDENTIFIABILITY_CONTRACT_UNCHANGED"
 
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:

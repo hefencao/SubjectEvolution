@@ -5040,6 +5040,36 @@
       "failure_stderr_sha256": "fc30d32a15217acb27cc1852ca14514c3590b7dde6222ad879ed3f1212317b5c",
       "start_sentinel_sha256": "d5c6629e10c8c277dc57bfb5c9de74d602c151acc6f83bde0580ac0bf5421002",
       "runner_rc_file_sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2",
+      "class": "PREREGISTRATION_TARGET",
+      "status": "FROZEN_V2_CLOSE_BEFORE_RENAME_FRESH_TARGET_NO_EXECUTION",
+      "summary": "v2 fresh exact first-write Learning→fitness branch target freezes the unchanged v1 B0-B5 scientific contract with only study-local close-before-rename finalization repair. 98001..98016, 2x8 cohorts, 128/256 horizons; synthetic/mechanical 17/17; simulation=0.",
+      "artifacts": [
+        "docs/迭代/v0.320_exact_first_write_branch_finalization修复与fresh资格预注册.md",
+        "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v2/target.json",
+        "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v2/README.md",
+        "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v2/LOCAL_RUN_COMMANDS.md",
+        "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v2/contract.py",
+        "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v2/run_probe.py",
+        "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v2/run_panel.py",
+        "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v2/independent_assessment.py",
+        "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v2/study.json",
+        "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v2/fresh_seed_audit.json",
+        "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v2/test_contract.py"
+      ],
+      "target_identity": "b4393b260a916655d7aada328b5d70db8c077b53fd425b0b04c01a18d3e01f2a",
+      "target_file_sha256": "7444ba7eb3c0326cd10ed52ce508dd808df3f8da941da349e5c8cb5bb3322f3e",
+      "source_identity_count": 30,
+      "result": "PREREGISTERED_ONLY; finalization fake regression + B0-B5 synthetic=17/17; simulation_runs=0; v2 result root absent.",
+      "claim_boundary": "Fresh v2 exact-branch mediation preregistration only. No 979xx reuse/assessment, no scientific result, no Selection/catalytic qualification, no shared runtime/neural/value/reward/fitness change.",
+      "simulation_runs": 0,
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-EXECUTION-HALTED",
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-PREREGISTRATION"
+      ]
     }
   ]
 }

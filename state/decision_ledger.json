@@ -3077,6 +3077,17 @@
       ],
       "source_doc": "docs/迭代/v0.319_exact_first_write_branch_Learning_to_fitness执行中止.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION",
+      "status": "PREREGISTRATION_COMPLETE_V2_CLOSE_BEFORE_RENAME_EXECUTION_SEPARATE_UNIT",
+      "decision": "Freeze v2 target b4393b260a916655d7aada328b5d70db8c077b53fd425b0b04c01a18d3e01f2a after repairing only study-local finalization order: all Simulation owners close/flush while partial exists, then atomic rename; close failure leaves partial/no final. Scientific B0-B5 and 128/256 budgets are unchanged from v1. Fresh 98001..98016 only, synthetic/mechanical 17/17, simulation=0. v1/979xx remain immutable and unassessed; next execution is separate; Selection/catalytic HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION",
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-EXECUTION-HALTED"
+      ],
+      "source_doc": "docs/迭代/v0.320_exact_first_write_branch_finalization修复与fresh资格预注册.md",
+      "next_experiment_ids": []
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION",
+  "active_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -9280,6 +9280,142 @@
         "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-EXECUTION-HALTED"
       ],
       "result_summary": "Formal execution halted mechanically after seed_97901 finalized but child cleanup returned rc=1; 15 other seeds are partial, assessor forbidden, no scientific B0–B5/cohort verdict. 979xx retired; fresh target required after study-local cleanup repair."
+    },
+    {
+      "id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2",
+      "type": "PREREGISTRATION",
+      "status": "PREREGISTERED_V2_CLOSE_BEFORE_RENAME_FRESH_TARGET_NO_EXECUTION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze a fresh v2 exact first-write Learning→fitness branch target after repairing only the v1 study-local finalization order. Scientific B0-B5, runtime/neural/value/reward/fitness semantics and non-outcome horizons remain unchanged; preregistration simulation=0.",
+      "parent_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION",
+      "source_doc": "docs/迭代/v0.320_exact_first_write_branch_finalization修复与fresh资格预注册.md",
+      "stop_conditions": [
+        "Do not modify or assess the frozen v1 study/target or resume/rerun any 979xx artifact.",
+        "v2 repair is finalization mechanics only: all Simulation owners close while partial path exists; any close failure keeps partial and forbids final.",
+        "Do not alter B0-B5, canonical-intent owner rules, Selection/catalytic gates, neural/runtime/value/reward/fitness semantics or horizons based on historical outcomes.",
+        "Use only fresh 98001..98016, two fixed 8-seed cohorts, 128 source search and 256 branch follow-up.",
+        "Preregistration runs zero simulations; target freezes only after fake finalization and synthetic contract tests pass.",
+        "Execution and single-use raw-only assessment require a separate governed round; worker count is execution metadata only."
+      ],
+      "support_conditions": [
+        "v0.319 mechanically identified v1 rename-before-close as the execution halt owner without scientific panel interpretation.",
+        "v2 scientific assessor AST and core scientific constants are exact-equal to v1; only study-local finalization/source identities/seeds/result root change.",
+        "v2 fake finalization tests prove close-before-rename success, close-failure partial preservation and fail-closed path guards.",
+        "v2 synthetic/mechanical test_contract passes 17/17 without Simulation instantiation.",
+        "98001..98016 exact alphanumeric-token collision audit is zero and the v2 result root is absent.",
+        "Frozen target source identity binds v1 parent target/run_probe, v0.319 halt source, v0.320 repair source, v2 study and shared runtime authority."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "protocol": {
+        "mode": "fresh-exact-first-write-learning-fitness-branch-v2-preregistration",
+        "parent_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION",
+        "runtime_baseline_version": "0.262.0",
+        "target_path": "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v2/target.json",
+        "target_identity": "b4393b260a916655d7aada328b5d70db8c077b53fd425b0b04c01a18d3e01f2a",
+        "target_file_sha256": "7444ba7eb3c0326cd10ed52ce508dd808df3f8da941da349e5c8cb5bb3322f3e",
+        "source_identity_count": 30,
+        "fresh_seeds": [
+          98001,
+          98002,
+          98003,
+          98004,
+          98005,
+          98006,
+          98007,
+          98008,
+          98009,
+          98010,
+          98011,
+          98012,
+          98013,
+          98014,
+          98015,
+          98016
+        ],
+        "cohorts": {
+          "A": [
+            98001,
+            98002,
+            98003,
+            98004,
+            98005,
+            98006,
+            98007,
+            98008
+          ],
+          "B": [
+            98009,
+            98010,
+            98011,
+            98012,
+            98013,
+            98014,
+            98015,
+            98016
+          ]
+        },
+        "source_search_ticks": 128,
+        "branch_followup_ticks": 256,
+        "initial_entities": 24,
+        "max_entities": 64,
+        "thought_event_capacity_per_subject": 64,
+        "thought_event_retention_ticks": 48,
+        "preregistration_simulation_runs": 0,
+        "synthetic_and_finalization_tests_passed": 17,
+        "v1_979xx_reuse_authorized": false,
+        "v1_target_modified": false,
+        "shared_runtime_change": false,
+        "scientific_contract_changed_from_v1": false,
+        "finalization_repair": {
+          "old_order": "atomic partial->final rename before Simulation close",
+          "new_order": "close/flush all Simulation owners while partial exists, then atomic partial->final rename",
+          "close_failure_keeps_partial": true,
+          "close_failure_forbids_final": true,
+          "successful_close_exactly_once_per_owner": true,
+          "raw_work_failure_best_effort_close_preserves_original_exception": true,
+          "shared_runtime_change": false
+        },
+        "qualification_contract": {
+          "B0": "exact branch boundary and treatment owner integrity",
+          "B1": "learned/neutral clones exact before intervention; neutral changes only treated learned arrays to pre-write state; future Learning remains enabled",
+          "B2": "first post-branch GLOBAL CANONICAL INTENT divergence only; resolution-only excluded; divergent owners nonempty subset of treated owners",
+          "B3": "same B2 owner reproduction-relevant body/policy difference; indirect ordinary Action routes allowed",
+          "B4": "same B2 owner exact accepted-parent difference; cross-owner stitching forbidden",
+          "B5": "both fresh cohorts require >=1 evaluable and >=1 identified; any invalid seed fails closed panel"
+        },
+        "execution_contract": {
+          "seed_process_isolation": true,
+          "max_workers_allowed": [
+            0,
+            16
+          ],
+          "max_workers_zero_semantics": "auto=min(16,cpu_count,seed_count)",
+          "worker_count_scientific_identity": false,
+          "partial_resume_or_rerun": false,
+          "runner_assesses_science": false,
+          "independent_raw_only_assessment": true,
+          "single_use_result_root": true,
+          "finalization_order": "close-all-simulation-writers-before-atomic-partial-to-final-rename",
+          "result_subdir": "subject_vm_exact_first_write_learning_fitness_branch_v2"
+        },
+        "observer_feedback_to_subject": false,
+        "designer_fitness_or_reward": false,
+        "new_neural_capability": false,
+        "selection_gate_status": "HOLD_V2_EXACT_BRANCH_EXECUTION_PENDING",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "EXECUTE_FRESH_EXACT_FIRST_WRITE_BRANCH_LEARNING_FITNESS_MEDIATION_V2"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION"
+      ],
+      "result_summary": "PREREGISTERED_ONLY; v2 finalization repaired study-locally; scientific contract unchanged; synthetic/mechanical 17/17; simulation=0; execution separate unit."
     }
   ]
 }
