@@ -4124,14 +4124,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_SAMPLED_POLICY_WRITE_COLOCALIZATION_TARGET_FROZEN_EXECUTION_PENDING",
+      "status": "ACTIVE_SAMPLED_POLICY_ONE_PANEL_COLOCALIZATION_OVERALL_NOT_REPEATABLE_SOURCE_REVIEW_REQUIRED",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "SAMPLED_POLICY_CAUSAL_ELIGIBILITY_WRITE_COLOCALIZATION_EXECUTION_PENDING",
-          "statement": "Fresh target now directly tests whether existing sampled-policy causal eligibility places generation>=1 first persistent writes on the same recurrent primary+exact-heredity structure pairs; no result exists before execution.",
+          "status": "SAMPLED_POLICY_WRITES_BROAD_ONE_PANEL_COLOCALIZATION_SUPPORTED_REPEATABILITY_OPEN",
+          "statement": "Sampled-policy causal eligibility yields generation>=1 persistent writes in all 32 arms and recurrent pair-level write opportunity in both panels. P2 demonstrates full primary+heredity+write co-localization; P1 lacks an upstream primary+heredity pair, so exposure/credit is no longer a pure global blocker but repeatable co-localization remains open.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
@@ -4173,15 +4173,16 @@
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL",
             "EVID-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PREREGISTRATION"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PREREGISTRATION",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PANEL"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_SAMPLED_POLICY_OWNER_REUSED_NO_NEW_MECHANISM",
-          "statement": "The target reuses existing sampled-policy causal ancestry and existing pre-death write observation only. No new credit, mutation or latent-ownership owner is admitted.",
+          "status": "EXISTING_SAMPLED_POLICY_OWNER_PARTIAL_COLOCALIZATION_NO_NEW_OWNER_ADMITTED",
+          "statement": "The existing sampled-policy causal owner is sufficient for one fresh exact pair to co-localize with heritable reproductive leverage. This weakens a categorical missing-owner explanation but does not establish repeatability or authorize latent ownership/correlated mutation.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4221,15 +4222,16 @@
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL",
             "EVID-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PREREGISTRATION"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PREREGISTRATION",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PANEL"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "VALUE_NEUTRAL_SAMPLED_POLICY_CREDIT_TARGET_FROZEN_NO_FITNESS_SIGN",
-          "statement": "Sampled-policy ancestry remains value-neutral and post-sample; the frozen target contains no positive fitness sign, reward, correct Action or designer value.",
+          "status": "VALUE_NEUTRAL_SAMPLED_POLICY_MIXED_RESULT_NO_REWARD_OR_FITNESS_DIRECTION",
+          "statement": "The sampled-policy configuration remains value-neutral and produces one-panel co-localization without reward/fitness labels. The mixed result neither requires nor authorizes designer value.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4269,15 +4271,16 @@
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL",
             "EVID-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PREREGISTRATION"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PREREGISTRATION",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PANEL"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "PRIMARY_EXACT_HEREDITY_LEVERAGE_RETAKEN_FRESH_WRITE_COLOCALIZATION_PENDING",
-          "statement": "Primary randomized C_H1/DeltaH geometry is retested fresh, but Selection remains HOLD until exact Learning-to-fitness causal mediation is separately established.",
+          "status": "PRIMARY_HEREDITY_LEVERAGE_PRESENT_ACROSS_HISTORY_BUT_SPARSE_P1_ZERO_P2_ONE",
+          "statement": "Primary exact-heredity leverage remains a recurrent property across prior fresh panels, but v0.352 P1 has no primary+heredity pair while P2 has one. Standing-variation sparsity/variance is now material to interpreting repeatability and must be reviewed before more branch cost.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4320,15 +4323,16 @@
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL",
             "EVID-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PREREGISTRATION"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PREREGISTRATION",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PANEL"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "FRESH_PRIMARY_HEREDITY_PREDEATH_FIRST_WRITE_TARGET_FROZEN",
-          "statement": "The target prospectively combines all-block primary/H0 estimation with the already formal-valid pre-death first-persistent-write observer, without using write opportunity to censor primary blocks.",
+          "status": "VALID_ONE_PANEL_IDENTIFIED_OVERALL_REPEATABILITY_UNRESOLVED",
+          "statement": "The v0.352 observer and assessor are valid and identify one fresh three-layer pair without B2-B4. The unresolved question is scientific repeatability across fresh standing variation, not mechanical identifiability.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4368,12 +4372,13 @@
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL",
             "EVID-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PREREGISTRATION"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PREREGISTRATION",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PANEL"
           ],
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.351 freezes a fresh 32-arm sampled-policy causal-eligibility failure-discrimination target after v0.350. The target asks only whether recurrent primary+exact-heredity pairs acquire A/B generation>=1 first persistent-write opportunity using the existing sampled-policy owner and formal-valid pre-death observer. Selection/catalytic remain HOLD; latent ownership and correlated mutation remain HYPOTHESIS_ONLY."
+      "note": "v0.352 is valid mixed evidence: sampled-policy causal eligibility produces broad persistent writes and one fresh P2 primary+exact-heredity+write co-localization pair, but P1 contains no primary+heredity pair. Overall repeatability remains open; no B2-B4, sampled-policy superiority, correlated mutation, latent ownership or catalytic qualification is authorized before zero-simulation review."
     }
   ],
   "mechanism_proposals": [

@@ -13364,12 +13364,12 @@
     {
       "id": "SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC",
       "type": "EXPERIMENT",
-      "status": "PREREGISTERED_SAMPLED_POLICY_WRITE_COLOCALIZATION_FRESH_TARGET_NO_EXECUTION",
-      "evidence_class": "PREREGISTRATION",
+      "status": "COMPLETE_VALID_ONE_PANEL_SAMPLED_POLICY_COLOCALIZATION_OVERALL_NOT_REPEATABLE_SOURCE_REVIEW_REQUIRED",
+      "evidence_class": "DEVELOPMENT_PROBE",
       "new_mechanism": false,
       "purpose": "Fresh failure-discrimination prerequisite testing whether the already implemented sampled-policy causal-ancestry eligibility source co-localizes generation>=1 owner-lifetime first persistent writes with recurrent primary+exact-heredity structure pairs before any B2-B4 branch cost.",
       "parent_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW",
-      "source_doc": "docs/迭代/v0.351_sampled_policy_causal_eligibility_write_colocalization资格预注册.md",
+      "source_doc": "docs/迭代/v0.352_sampled_policy_causal_eligibility_write_colocalization资格结果.md",
       "stop_conditions": [
         "Preregistration Simulation runs=0; formal 32-arm execution is a separate governed unit from this target-freeze commit.",
         "Do not modify any of the 35 frozen target source identities or target after freeze.",
@@ -13654,14 +13654,102 @@
         "result_root_absent_at_preregistration": true,
         "future_runner_log_dir": "/tmp/subjectevolution_v0352_execution",
         "future_runner_log_dir_absent_at_preregistration": true,
-        "selection_gate_status": "HOLD_SAMPLED_POLICY_WRITE_COLOCALIZATION_EXECUTION_PENDING",
+        "selection_gate_status": "HOLD_VALID_ONE_PANEL_SAMPLED_POLICY_COLOCALIZATION_SOURCE_REVIEW_REQUIRED",
         "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
-        "next_p0": "EXECUTE_FRESH_SAMPLED_POLICY_CAUSAL_ELIGIBILITY_SELECTION_WRITE_COLOCALIZATION_DIAGNOSTIC"
+        "next_p0": "SAMPLED_POLICY_WRITE_COLOCALIZATION_MIXED_RESULT_SOURCE_FIRST_REVIEW",
+        "execution_result": {
+          "status": "NOT_SUPPORTED_OR_INCONCLUSIVE",
+          "source_commit": "f99ea35085136f814017b5c857648289fffaea6d",
+          "source_branch": "evolve-subject/selection-integrated-v4",
+          "target_identity": "8a49349357f5a7bd1881159f657e3c6b8875b33b5dcbd20ee7c0dd7e103accf4",
+          "target_file_sha256": "925de86f25ff0327e14354091184a6da194acce20077572b3022b2d132840db6",
+          "requested_max_workers": 16,
+          "resolved_max_workers": 16,
+          "runner_rc": 0,
+          "final_arm_count": 32,
+          "partial_arm_count": 0,
+          "raw_report_count": 32,
+          "arm_manifest_count": 32,
+          "nonempty_child_stderr_count": 0,
+          "independent_assessment_runs": 1,
+          "assessor_rc": 0,
+          "invalid_block_count": 0,
+          "identified_pair_count": 1,
+          "primary_and_heredity_pair_count": 1,
+          "repeatable_across_fresh_structure_panels": false,
+          "sampled_policy_write_colocalization_supported": false,
+          "selection_qualification": false,
+          "persistent_write_summary": {
+            "generation1_first_write_owner_count": 584,
+            "owner_lifetime_first_write_owner_count": 877,
+            "arms_with_generation1_write": 32,
+            "H1_arms_with_generation1_write": 16,
+            "H0_arms_with_generation1_write": 16
+          },
+          "panel_layer_summary": {
+            "P1": {
+              "primary_recurrence_count": 2,
+              "identity_heredity_count": 1,
+              "A_B_write_recurrence_count": 7,
+              "primary_and_heredity_count": 0,
+              "identified_pair_count": 0
+            },
+            "P2": {
+              "primary_recurrence_count": 2,
+              "identity_heredity_count": 2,
+              "A_B_write_recurrence_count": 9,
+              "primary_and_heredity_count": 1,
+              "identified_pair_count": 1,
+              "identified_pairs": [
+                [
+                  16,
+                  17
+                ]
+              ]
+            }
+          },
+          "P2_identified_pair_16_17": {
+            "A": {
+              "C_H1": 0.5833333333333333,
+              "C_H0": 0.55,
+              "DeltaH": 0.033333333333333215,
+              "H1_generation1_first_persistent_write_opportunity": true
+            },
+            "B": {
+              "C_H1": 0.75,
+              "C_H0": 0.0,
+              "DeltaH": 0.75,
+              "H1_generation1_first_persistent_write_opportunity": true
+            }
+          },
+          "P1_upstream_failure": "NO_PAIR_WITH_BOTH_PRIMARY_RECURRENCE_AND_EXACT_HEREDITY_CONTRIBUTION_DESPITE_7_OF_12_WRITE_RECURRENT_PAIRS",
+          "policy_decision_eligibility_schema": "sampled-categorical-causal-ancestry-score-v1",
+          "feedback_plasticity_eligibility_source_schema": "sampled-policy-decision-v1",
+          "E6_binding_consumption_enabled": false,
+          "panel_canonical_sha256": "aef71d13929cbbbdea86c2079e3ea57856f0014ebe27fa8bbeabbdd620c0aca3",
+          "panel_file_sha256": "b6e50c703b9da8ccbfb0e565a483b69172ac7eb735fdcaa4971891c6747254c6",
+          "artifact_manifest_canonical_sha256": "f74853978ed4463ee1e95d205f68ffff939416566b7d1e51f635f620eb5640ba",
+          "artifact_manifest_file_sha256": "0408f9a0c2553ce55763dccb6cf1acba3c3e8469780cad5513e9e876114a2a1d",
+          "controller_stdout_sha256": "21c9a8a30cc745a68b80adaed2f6d4143e9638128e38e7ed9a77081e47d23cbd",
+          "controller_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "assessor_stdout_sha256": "8567fbd10fd456bc3908b99607d646f0f532d76658ac06d271355cd95e2000d6",
+          "assessor_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "resume_or_rerun_authorized": false,
+          "reassessment_authorized": false,
+          "world_extension_authorized": false,
+          "sampled_policy_credit_superiority_claimed": false,
+          "correlated_mutation_mechanism_admitted": false,
+          "latent_ownership_mechanism_admitted": false,
+          "catalytic_qualification": false,
+          "scientific_verdict": "ONE_FRESH_PANEL_SHOWS_PRIMARY_HEREDITY_WRITE_COLOCALIZATION_BUT_TWO_PANEL_REPEATABILITY_NOT_ESTABLISHED",
+          "next_p0": "SAMPLED_POLICY_WRITE_COLOCALIZATION_MIXED_RESULT_SOURCE_FIRST_REVIEW"
+        }
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PREREGISTRATION"
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PANEL"
       ],
-      "result_summary": "Fresh sampled-policy causal-eligibility primary+heredity+first-write target frozen only. 72 fresh identities; P1/P2 static-positive supply 47/62 with 24 unique selected structures each; 35 source identities; 28/28 tests; Simulation=0. No B2-B4 branch and no Selection result until separate execution.",
+      "result_summary": "Valid mixed result: P2 has one fresh exact pair (16,17) with recurrent primary+exact-heredity leverage and A/B generation>=1 sampled-policy first-write opportunity; P1 has no primary+heredity pair despite substantial write recurrence. Overall two-panel support is not repeatable, Selection remains unqualified, and the 133xxx target is frozen against rerun/reassessment pending zero-simulation source review.",
       "fresh_seeds": [
         133201,
         133202,

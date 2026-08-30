@@ -2915,111 +2915,83 @@ def test_v0350_credit_source_mismatch_review_is_frozen_and_mechanism_safe() -> N
     assert proposal["status"] == "HYPOTHESIS_ONLY"
 
 
-def test_v0351_sampled_policy_write_colocalization_preregistration_is_active_and_frozen() -> None:
-    manifest = _json("state/governance_manifest.json")
+def test_v0351_sampled_policy_write_colocalization_preregistration_is_frozen_history() -> None:
     experiments_doc = _json("state/experiment_registry.json")
     evidence_doc = _json("state/evidence_ledger.json")
     decisions_doc = _json("state/decision_ledger.json")
-    hypotheses = _json("state/hypothesis_ledger.json")
-
     exp_id = "SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC"
     evid_id = f"EVID-{exp_id}-PREREGISTRATION"
     dec_id = f"DEC-{exp_id}-PREREGISTRATION"
-    source = "docs/迭代/v0.351_sampled_policy_causal_eligibility_write_colocalization资格预注册.md"
     target_rel = "studies/d1z_subject_vm_sampled_policy_selection_write_colocalization_v1/target.json"
-    next_p0 = "EXECUTE_FRESH_SAMPLED_POLICY_CAUSAL_ELIGIBILITY_SELECTION_WRITE_COLOCALIZATION_DIAGNOSTIC"
     target_sha = "8a49349357f5a7bd1881159f657e3c6b8875b33b5dcbd20ee7c0dd7e103accf4"
     target_file_sha = "925de86f25ff0327e14354091184a6da194acce20077572b3022b2d132840db6"
-
-    assert experiments_doc["active_experiment_id"] == exp_id == manifest["active_experiment_id"]
-    assert manifest["active_iteration_source"] == source
-    assert manifest["active_task"] == {
-        "id": exp_id,
-        "status": "PREREGISTERED_SAMPLED_POLICY_WRITE_COLOCALIZATION_FRESH_TARGET_NO_EXECUTION",
-        "purpose": "Execute the frozen fresh sampled-policy causal-eligibility primary+exact-heredity+generation1 first-persistent-write co-localization diagnostic as a separate formal unit; no B2-B4 branch or Selection upgrade.",
-        "next_p0": next_p0,
-    }
-
     experiments = {item["id"]: item for item in experiments_doc["experiments"]}
-    exp = experiments[exp_id]
-    pr = exp["protocol"]
-    assert exp["status"] == "PREREGISTERED_SAMPLED_POLICY_WRITE_COLOCALIZATION_FRESH_TARGET_NO_EXECUTION"
-    assert exp["type"] == "EXPERIMENT" and exp["evidence_class"] == "PREREGISTRATION" and exp["new_mechanism"] is False
-    assert exp["parent_experiment_id"] == "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW"
-    assert exp["source_doc"] == source
-    assert pr["runtime_baseline_version"] == "0.263.0"
+    exp = experiments[exp_id]; pr = exp["protocol"]
     assert pr["target_path"] == target_rel and pr["target_identity"] == target_sha and pr["target_file_sha256"] == target_file_sha
     assert pr["source_identity_count"] == 35 and pr["fresh_seed_count"] == 72 and pr["fresh_seed_collisions"] == 0
-    assert pr["fresh_seed_groups"]["structure_candidates_P1"] == list(range(133101,133125))
-    assert pr["fresh_seed_groups"]["structure_candidates_P2"] == list(range(133125,133149))
-    assert pr["fresh_seed_groups"]["world"] == list(range(133201,133209))
-    assert pr["fresh_seed_groups"]["assignment"] == list(range(133301,133309))
-    assert pr["fresh_seed_groups"]["replacement"] == list(range(133401,133409))
-    assert pr["structure_panels"]["P1"] == {"candidate_seed_range":[133101,133124],"static_positive_supply":47,"selected_count":24,"selected_unique_hashes":24,"panel_sha256":"b3846a340d56d141ca105e56f4176615f2eb2971aa11e2de62874473b8d6350f"}
-    assert pr["structure_panels"]["P2"] == {"candidate_seed_range":[133125,133148],"static_positive_supply":62,"selected_count":24,"selected_unique_hashes":24,"panel_sha256":"78cb18c92f2d93d835c58b85bbad4ae701f25b808526d6de473514c0864fc497"}
+    assert pr["structure_panels"]["P1"]["panel_sha256"] == "b3846a340d56d141ca105e56f4176615f2eb2971aa11e2de62874473b8d6350f"
+    assert pr["structure_panels"]["P2"]["panel_sha256"] == "78cb18c92f2d93d835c58b85bbad4ae701f25b808526d6de473514c0864fc497"
     assert pr["mechanical_preflight"] == {"preregistration_simulation_runs":0,"synthetic_and_static_tests_passed":28,"source_identity_count":35,"shared_runtime_change":False}
-    assert pr["primary_arm_count"] == 32 and pr["shared_runtime_change"] is False and pr["new_neural_capability"] is False
-
-    credit = pr["credit_source_contract"]
-    assert credit["policy_decision_schema"] == "sampled-categorical-causal-ancestry-score-v1"
-    assert credit["feedback_plasticity_eligibility_source_schema"] == "sampled-policy-decision-v1"
-    assert credit["ordinary_feedback_plasticity_modulation_unchanged"] is True
-    assert credit["E6_binding_consumption_enabled"] is False and credit["shared_runtime_change"] is False and credit["new_mechanism"] is False
-    obs = pr["persistent_write_observer_contract"]
-    assert obs["persistent_write_truth"] == "exact float32 learned-array bit-pattern mutation"
-    assert obs["quantized_nonpersistent_update_is_write"] is False and obs["generation_min"] == 1
-    assert obs["H1_exact_treatment_structure_identity_required_for_gate"] is True and obs["same_tick_death_write_remains_observable"] is True
-    assert obs["branchability_required"] is False and obs["neutral_branch_created"] is False
-    primary = pr["primary_contract"]
-    assert primary["all_predeclared_blocks_in_ITT"] is True and primary["write_opportunity_never_censors_primary"] is True
-    assert "A/B cohort C_H1" in primary["pair_primary_recurrence"]
-    assert "DeltaH" in primary["pair_identity_heredity_contribution"]
-    assert "first persistent-write opportunity" in primary["pair_write_colocalization"]
-    assert pr["exact_B0_B4_branch_included"] is False and pr["selection_qualification"] is False
-    assert pr["sampled_policy_credit_superiority_assumed"] is False
-    assert pr["correlated_mutation_mechanism_authorized"] is False and pr["latent_ownership_mechanism_authorized"] is False
-    assert pr["execution_contract"]["arm_count"] == 32 and pr["execution_contract"]["max_workers_allowed"] == [0,16]
-    assert pr["execution_contract"]["partial_resume_or_rerun"] is False and pr["execution_contract"]["single_use_assessment"] is True
-    assert pr["result_root_absent_at_preregistration"] is True and pr["future_runner_log_dir_absent_at_preregistration"] is True
-    assert pr["selection_gate_status"] == "HOLD_SAMPLED_POLICY_WRITE_COLOCALIZATION_EXECUTION_PENDING"
-    assert pr["catalytic_screening_status"] == "HOLD_SELECTION_GATE_OPEN" and pr["next_p0"] == next_p0
-
-    target_path = ROOT / target_rel
-    target = json.loads(target_path.read_text(encoding="utf-8"))
-    assert target["canonical_sha256"] == target_sha
-    assert hashlib.sha256(target_path.read_bytes()).hexdigest() == target_file_sha
+    assert pr["credit_source_contract"]["policy_decision_schema"] == "sampled-categorical-causal-ancestry-score-v1"
+    assert pr["credit_source_contract"]["feedback_plasticity_eligibility_source_schema"] == "sampled-policy-decision-v1"
+    assert pr["persistent_write_observer_contract"]["persistent_write_truth"] == "exact float32 learned-array bit-pattern mutation"
+    assert pr["exact_B0_B4_branch_included"] is False and pr["sampled_policy_credit_superiority_assumed"] is False
+    target_path = ROOT / target_rel; target = json.loads(target_path.read_text(encoding="utf-8"))
+    assert target["canonical_sha256"] == target_sha and hashlib.sha256(target_path.read_bytes()).hexdigest() == target_file_sha
     assert len(target["source_identity"]) == 35
-    assert target["mechanical_preflight"]["preregistration_simulation_runs"] == 0
-    assert target["mechanical_preflight"]["synthetic_and_static_tests_passed"] == 28
     for item in target["source_identity"]:
-        path = ROOT / item["path"]
-        assert path.is_file(), item["path"]
-        assert hashlib.sha256(path.read_bytes()).hexdigest() == item["sha256"], item["path"]
-
+        path = ROOT / item["path"]; assert path.is_file(), item["path"]; assert hashlib.sha256(path.read_bytes()).hexdigest() == item["sha256"], item["path"]
     evidence = {item["id"]: item for item in evidence_doc["evidence"]}[evid_id]
-    assert evidence["status"] == "FROZEN_SAMPLED_POLICY_WRITE_COLOCALIZATION_FRESH_TARGET_NO_EXECUTION"
-    assert evidence["simulation_runs"] == 0 and evidence["target_identity"] == target_sha and evidence["source_identity_count"] == 35
-    assert evidence["fresh_seed_count"] == 72 and evidence["synthetic_and_static_tests_passed"] == 28
-    assert evidence["exact_B0_B4_branch_included"] is False and evidence["selection_qualification"] is False
-    assert evidence["correlated_mutation_implementation_authorized"] is False and evidence["latent_ownership_implementation_authorized"] is False
-
+    assert evidence["status"] == "FROZEN_SAMPLED_POLICY_WRITE_COLOCALIZATION_FRESH_TARGET_NO_EXECUTION" and evidence["simulation_runs"] == 0
     decision = {item["id"]: item for item in decisions_doc["decisions"]}[dec_id]
     assert decision["status"] == "PREREGISTRATION_COMPLETE_SAMPLED_POLICY_WRITE_COLOCALIZATION_EXECUTION_SEPARATE_UNIT"
-    assert decision["source_doc"] == source and decision["next_p0"] == next_p0
-    assert dec_id in manifest["active_decision_ids"] and dec_id in manifest["recent_decision_ids"]
 
+
+def test_v0352_sampled_policy_write_colocalization_result_is_active_valid_mixed() -> None:
+    manifest = _json("state/governance_manifest.json")
+    experiments = {item["id"]: item for item in _json("state/experiment_registry.json")["experiments"]}
+    evidence = {item["id"]: item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions = {item["id"]: item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses = _json("state/hypothesis_ledger.json")
+    exp_id = "SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC"
+    evid_id = f"EVID-{exp_id}-PANEL"; dec_id = f"DEC-{exp_id}-PANEL"
+    source = "docs/迭代/v0.352_sampled_policy_causal_eligibility_write_colocalization资格结果.md"
+    next_p0 = "SAMPLED_POLICY_WRITE_COLOCALIZATION_MIXED_RESULT_SOURCE_FIRST_REVIEW"
+    assert manifest["active_experiment_id"] == exp_id and manifest["active_iteration_source"] == source
+    assert manifest["active_task"]["status"] == "COMPLETE_VALID_ONE_PANEL_SAMPLED_POLICY_COLOCALIZATION_OVERALL_NOT_REPEATABLE_SOURCE_REVIEW_REQUIRED"
+    assert manifest["active_task"]["next_p0"] == next_p0
+    exp = experiments[exp_id]; r = exp["protocol"]["execution_result"]
+    assert exp["status"] == "COMPLETE_VALID_ONE_PANEL_SAMPLED_POLICY_COLOCALIZATION_OVERALL_NOT_REPEATABLE_SOURCE_REVIEW_REQUIRED"
+    assert exp["source_doc"] == source and exp["evidence_class"] == "DEVELOPMENT_PROBE"
+    assert r["status"] == "NOT_SUPPORTED_OR_INCONCLUSIVE" and r["source_commit"] == "f99ea35085136f814017b5c857648289fffaea6d"
+    assert r["runner_rc"] == 0 and r["final_arm_count"] == 32 and r["partial_arm_count"] == 0 and r["nonempty_child_stderr_count"] == 0
+    assert r["independent_assessment_runs"] == 1 and r["assessor_rc"] == 0 and r["invalid_block_count"] == 0
+    assert r["identified_pair_count"] == 1 and r["primary_and_heredity_pair_count"] == 1 and r["repeatable_across_fresh_structure_panels"] is False
+    assert r["selection_qualification"] is False and r["sampled_policy_write_colocalization_supported"] is False
+    assert r["persistent_write_summary"] == {"generation1_first_write_owner_count":584,"owner_lifetime_first_write_owner_count":877,"arms_with_generation1_write":32,"H1_arms_with_generation1_write":16,"H0_arms_with_generation1_write":16}
+    assert r["panel_layer_summary"]["P1"] == {"primary_recurrence_count":2,"identity_heredity_count":1,"A_B_write_recurrence_count":7,"primary_and_heredity_count":0,"identified_pair_count":0}
+    assert r["panel_layer_summary"]["P2"] == {"primary_recurrence_count":2,"identity_heredity_count":2,"A_B_write_recurrence_count":9,"primary_and_heredity_count":1,"identified_pair_count":1,"identified_pairs":[[16,17]]}
+    assert r["P2_identified_pair_16_17"]["A"]["H1_generation1_first_persistent_write_opportunity"] is True
+    assert r["P2_identified_pair_16_17"]["B"]["H1_generation1_first_persistent_write_opportunity"] is True
+    assert r["panel_canonical_sha256"] == "aef71d13929cbbbdea86c2079e3ea57856f0014ebe27fa8bbeabbdd620c0aca3"
+    assert r["panel_file_sha256"] == "b6e50c703b9da8ccbfb0e565a483b69172ac7eb735fdcaa4971891c6747254c6"
+    assert r["artifact_manifest_canonical_sha256"] == "f74853978ed4463ee1e95d205f68ffff939416566b7d1e51f635f620eb5640ba"
+    assert r["resume_or_rerun_authorized"] is False and r["reassessment_authorized"] is False and r["sampled_policy_credit_superiority_claimed"] is False
+    assert r["correlated_mutation_mechanism_admitted"] is False and r["latent_ownership_mechanism_admitted"] is False
+    assert r["next_p0"] == next_p0 and exp["protocol"]["next_p0"] == next_p0
+    ev = evidence[evid_id]
+    assert ev["status"] == "VALID_ONE_PANEL_SAMPLED_POLICY_WRITE_COLOCALIZATION_OVERALL_NOT_REPEATABLE" and ev["identified_pair_count"] == 1
+    assert ev["P1"]["primary_and_heredity_count"] == 0 and ev["P2"]["identified_pairs"] == [[16,17]]
+    de = decisions[dec_id]
+    assert de["status"] == "VALID_MIXED_ONE_PANEL_COLOCALIZATION_OVERALL_REPEATABILITY_SOURCE_REVIEW_REQUIRED" and de["next_p0"] == next_p0
     issue = next(item for item in hypotheses["issues"] if item["issue_id"] == "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"] == "ACTIVE_SAMPLED_POLICY_WRITE_COLOCALIZATION_TARGET_FROZEN_EXECUTION_PENDING"
-    by = {item["id"]: item for item in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"] == "SAMPLED_POLICY_CAUSAL_ELIGIBILITY_WRITE_COLOCALIZATION_EXECUTION_PENDING"
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"] == "EXISTING_SAMPLED_POLICY_OWNER_REUSED_NO_NEW_MECHANISM"
-    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"] == "VALUE_NEUTRAL_SAMPLED_POLICY_CREDIT_TARGET_FROZEN_NO_FITNESS_SIGN"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"] == "PRIMARY_EXACT_HEREDITY_LEVERAGE_RETAKEN_FRESH_WRITE_COLOCALIZATION_PENDING"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"] == "FRESH_PRIMARY_HEREDITY_PREDEATH_FIRST_WRITE_TARGET_FROZEN"
-    assert all(evid_id in by[k]["evidence_ids"] for k in by)
-    proposals = {item["id"]: item for item in hypotheses["mechanism_proposals"]}
-    assert proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"] == "HYPOTHESIS_ONLY"
+    assert issue["status"] == "ACTIVE_SAMPLED_POLICY_ONE_PANEL_COLOCALIZATION_OVERALL_NOT_REPEATABLE_SOURCE_REVIEW_REQUIRED"
+    by = {item["id"]:item for item in issue["competing_explanations"]}
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"] == "EXISTING_SAMPLED_POLICY_OWNER_PARTIAL_COLOCALIZATION_NO_NEW_OWNER_ADMITTED"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"] == "PRIMARY_HEREDITY_LEVERAGE_PRESENT_ACROSS_HISTORY_BUT_SPARSE_P1_ZERO_P2_ONE"
+    proposals = {item["id"]:item for item in hypotheses["mechanism_proposals"]}
     assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"] == "HYPOTHESIS_ONLY"
+    assert proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"] == "HYPOTHESIS_ONLY"
 
 
 def test_subject_genome_and_graph_ownership_alignment_is_authoritative_but_not_implemented() -> None:
@@ -3042,8 +3014,8 @@ def test_subject_genome_and_graph_ownership_alignment_is_authoritative_but_not_i
 
     # The long-term architecture remains authority but does not replace the now-frozen sampled-policy experiment.
     assert manifest["active_experiment_id"] == "SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC"
-    assert manifest["active_iteration_source"] == "docs/迭代/v0.351_sampled_policy_causal_eligibility_write_colocalization资格预注册.md"
-    assert manifest["active_task"]["next_p0"] == "EXECUTE_FRESH_SAMPLED_POLICY_CAUSAL_ELIGIBILITY_SELECTION_WRITE_COLOCALIZATION_DIAGNOSTIC"
+    assert manifest["active_iteration_source"] == "docs/迭代/v0.352_sampled_policy_causal_eligibility_write_colocalization资格结果.md"
+    assert manifest["active_task"]["next_p0"] == "SAMPLED_POLICY_WRITE_COLOCALIZATION_MIXED_RESULT_SOURCE_FIRST_REVIEW"
 
     proposal = next(item for item in hypotheses["mechanism_proposals"] if item["id"] == proposal_id)
     assert proposal["status"] == "HYPOTHESIS_ONLY"

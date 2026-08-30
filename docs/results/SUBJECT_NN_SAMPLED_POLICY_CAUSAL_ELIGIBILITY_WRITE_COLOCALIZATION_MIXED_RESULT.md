@@ -1,0 +1,7 @@
+# Sampled-policy causal eligibility write co-localization: one-panel support, overall not repeatable
+
+The fresh 32-arm sampled-policy causal-eligibility diagnostic is mechanically valid and produces a mixed scientific result. P2 contains one exact pair `(16,17)` that simultaneously satisfies recurrent primary `C_H1`, aligned exact-heredity `DeltaH`, and A/B generation>=1 first-persistent-write opportunity. This establishes that the existing sampled-policy causal-ancestry credit owner can naturally co-localize with a heritable reproductive-leverage path in fresh standing variation.
+
+The preregistered overall gate nevertheless fails because P1 contains no pair that simultaneously satisfies primary recurrence and exact-heredity contribution. P1 still has substantial persistent-write coverage, so its failure is upstream of the write-opportunity gate rather than evidence that sampled-policy learning disappeared. Across all 32 arms, generation>=1 persistent writes occur in every arm.
+
+The result therefore does not establish repeatable sampled-policy write co-localization, B2-B4 Learning-to-fitness mediation, Selection qualification, or generic superiority over local-activity eligibility. It also does not admit correlated mutation or heritable latent ownership. The 133xxx target is frozen against rerun/reassessment; the next action is a zero-simulation source review of the mixed P2-positive/P1-upstream-sparse result.

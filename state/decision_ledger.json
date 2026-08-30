@@ -3437,6 +3437,18 @@
         "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW"
       ],
       "next_p0": "EXECUTE_FRESH_SAMPLED_POLICY_CAUSAL_ELIGIBILITY_SELECTION_WRITE_COLOCALIZATION_DIAGNOSTIC"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PANEL",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC",
+      "status": "VALID_MIXED_ONE_PANEL_COLOCALIZATION_OVERALL_REPEATABILITY_SOURCE_REVIEW_REQUIRED",
+      "source_doc": "docs/迭代/v0.352_sampled_policy_causal_eligibility_write_colocalization资格结果.md",
+      "decision": "Accept v0.352 as valid mixed evidence. Sampled-policy causal eligibility can naturally co-localize persistent Learning with a recurrent exact-heredity reproductive-leverage pair in fresh P2, but the preregistered two-panel gate is not met because P1 has no primary+heredity pair. Do not rerun 133xxx, do not declare sampled-policy generally superior, and do not open B2-B4 or admit correlated/latent-ownership mechanisms before a zero-simulation review of this mixed upstream-sparsity result.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PANEL",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PREREGISTRATION"
+      ],
+      "next_p0": "SAMPLED_POLICY_WRITE_COLOCALIZATION_MIXED_RESULT_SOURCE_FIRST_REVIEW"
     }
   ]
 }
