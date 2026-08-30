@@ -15358,12 +15358,12 @@
     {
       "id": "SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2",
       "type": "EXPERIMENT",
-      "status": "PREREGISTERED_FRESH_BOUNDED_ACTION_TRACE_V2_NO_EXECUTION",
-      "evidence_class": "PREREGISTRATION",
+      "status": "EXECUTION_HALTED_EXTERNAL_CONTROLLER_TRANSPORT_NO_ASSESSMENT_FRESH_TARGET_REQUIRED",
+      "evidence_class": "DEVELOPMENT_PROBE",
       "new_mechanism": false,
       "purpose": "Execute a fresh fixed 16-tick sampled-policy Action/intent divergence trace to locate the first action-level owner after the treated-owner logit effect, without reopening Selection.",
       "parent_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-V1",
-      "source_doc": "docs/迭代/v0.365_bounded_multi_tick_sampled_action_divergence_trace预注册.md",
+      "source_doc": "docs/迭代/v0.366_bounded_action_trace执行中止与transport边界.md",
       "stop_conditions": [
         "Preregistration Simulation=0; formal execution separate.",
         "Do not modify target or its 36 source identities after freeze.",
@@ -15541,14 +15541,52 @@
         "new_neural_capability": false,
         "latent_ownership_mechanism_authorized": false,
         "correlated_mutation_mechanism_authorized": false,
-        "selection_gate_status": "HOLD_FRESH_BOUNDED_ACTION_TRACE_EXECUTION_PENDING",
+        "selection_gate_status": "HOLD_EXECUTION_TRANSPORT_HALTED_NO_ACTION_TRACE_PANEL",
         "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
-        "next_p0": "EXECUTE_FRESH_BOUNDED_MULTI_TICK_SAMPLED_ACTION_DIVERGENCE_TRACE_V2"
+        "next_p0": "SAMPLED_POLICY_BOUNDED_ACTION_TRACE_CONTROLLER_TRANSPORT_SOURCE_FIRST_REVIEW",
+        "execution_result": {
+          "status": "HALTED_EXTERNAL_CONTROLLER_TRANSPORT_ASSESSMENT_FORBIDDEN",
+          "source_commit": "b7325f784402b0e07371286237272ed2248b3526",
+          "target_identity": "23b781ae439bffa251ca024779f6f110bf2c5274779476d58846c1f9f7fab19e",
+          "target_file_sha256": "acdf96d90fc8a9cb17817d21a37f09051d4afe557eda1b4052e2e810511d1b77",
+          "requested_max_workers": 16,
+          "controller_transport": "setsid-f-detached-shell-operational-wrapper",
+          "controller_pid_sentinel_present": true,
+          "controller_pid": 724086,
+          "controller_process_still_alive": false,
+          "controller_rc_sentinel_present": false,
+          "runner_process_still_alive": false,
+          "worker_processes_still_alive": false,
+          "final_world_count": 0,
+          "partial_world_count": 16,
+          "final_raw_report_count": 0,
+          "final_world_manifest_count": 0,
+          "child_stdout_log_count": 16,
+          "child_stderr_log_count": 16,
+          "nonempty_child_stdout_count": 0,
+          "nonempty_child_stderr_count": 0,
+          "controller_stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "controller_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "panel_report_exists": false,
+          "artifact_manifest_exists": false,
+          "independent_assessment_runs": 0,
+          "scientific_verdict": "NONE_EXECUTION_HALTED_BEFORE_PANEL",
+          "partial_science_read": false,
+          "resume_or_rerun_authorized": false,
+          "reassessment_authorized": false,
+          "horizon_extension_authorized": false,
+          "target_identity_family_retired": true,
+          "selection_qualification": false,
+          "baseline_promotion_authorized": false,
+          "same_owner_B2_changed": false,
+          "next_p0": "SAMPLED_POLICY_BOUNDED_ACTION_TRACE_CONTROLLER_TRANSPORT_SOURCE_FIRST_REVIEW"
+        }
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-PREREGISTRATION"
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-EXECUTION-HALTED"
       ],
-      "result_summary": "Fresh 317xxx V2 target frozen with a fixed 16-tick post-intervention horizon; no execution yet. It tests first sampled Action/canonical-intent manifestation owner only; Selection and new owner mechanisms remain HOLD."
+      "result_summary": "The sole 317xxx formal execution was externally halted before any world finalized: 0 final / 16 partial, no reports/manifests, all child/controller stderr empty, no rc sentinel and no assessment. No Action-trace scientific verdict; 317xxx retired. Next is zero-Simulation controller-transport source review; v0.364 remains the latest science."
     }
   ]
 }

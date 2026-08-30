@@ -3606,6 +3606,18 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-V1-PANEL"
       ],
       "next_p0": "EXECUTE_FRESH_BOUNDED_MULTI_TICK_SAMPLED_ACTION_DIVERGENCE_TRACE_V2"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-EXECUTION-HALTED",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2",
+      "status": "EXECUTION_HALTED_EXTERNAL_CONTROLLER_TRANSPORT_REVIEW_REQUIRED_FRESH_TARGET_ONLY",
+      "source_doc": "docs/迭代/v0.366_bounded_action_trace执行中止与transport边界.md",
+      "decision": "Retire the sole 317xxx bounded Action-trace target after external controller transport halted the formal process tree before any final world or rc sentinel. Do not assess, resume, rerun, inspect partial science, extend the horizon or reuse 317xxx. Preserve v0.364 one-tick science and the frozen 16-tick scientific contract unchanged. Next unit is zero-Simulation controller-transport source review; any later formal execution requires a separately preregistered fresh target/root/log-dir. Selection and new owner mechanisms remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-EXECUTION-HALTED",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-PREREGISTRATION"
+      ],
+      "next_p0": "SAMPLED_POLICY_BOUNDED_ACTION_TRACE_CONTROLLER_TRANSPORT_SOURCE_FIRST_REVIEW"
     }
   ]
 }

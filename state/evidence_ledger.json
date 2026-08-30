@@ -6649,6 +6649,47 @@
       "parent_evidence_ids": [
         "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-V1-PANEL"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-EXECUTION-HALTED",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2",
+      "evidence_class": "DEVELOPMENT_PROBE",
+      "status": "HALTED_EXTERNAL_CONTROLLER_TRANSPORT_ASSESSMENT_FORBIDDEN_NO_SCIENTIFIC_VERDICT",
+      "source_doc": "docs/迭代/v0.366_bounded_action_trace执行中止与transport边界.md",
+      "source_commit": "b7325f784402b0e07371286237272ed2248b3526",
+      "target_identity": "23b781ae439bffa251ca024779f6f110bf2c5274779476d58846c1f9f7fab19e",
+      "target_file_sha256": "acdf96d90fc8a9cb17817d21a37f09051d4afe557eda1b4052e2e810511d1b77",
+      "requested_max_workers": 16,
+      "final_worlds": 0,
+      "partial_worlds": 16,
+      "observation_reports": 0,
+      "world_manifests": 0,
+      "child_stdout_logs": 16,
+      "child_stderr_logs": 16,
+      "nonempty_child_stdout_logs": 0,
+      "nonempty_child_stderr_logs": 0,
+      "controller_stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "controller_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "controller_rc_sentinel_present": false,
+      "panel_report_exists": false,
+      "artifact_manifest_exists": false,
+      "independent_assessment_runs": 0,
+      "partial_science_read": false,
+      "scientific_verdict": "NONE_EXECUTION_HALTED_BEFORE_PANEL",
+      "resume_or_rerun_authorized": false,
+      "reassessment_authorized": false,
+      "horizon_extension_authorized": false,
+      "target_identity_family_retired": true,
+      "same_owner_B2_preserved": true,
+      "selection_qualification": false,
+      "latent_ownership_implementation_authorized": false,
+      "correlated_mutation_implementation_authorized": false,
+      "artifacts": [
+        "docs/迭代/v0.366_bounded_action_trace执行中止与transport边界.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-PREREGISTRATION"
+      ]
     }
   ]
 }
