@@ -9523,12 +9523,12 @@
     {
       "id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3",
       "type": "PREREGISTRATION",
-      "status": "PREREGISTERED_V3_CUMULATIVE_TICK_FIRST_WRITE_FRESH_TARGET_NO_EXECUTION",
-      "evidence_class": "PREREGISTRATION",
+      "status": "COMPLETE_INVALID_FAIL_CLOSED_BRANCH_CLONE_IDENTITY_SOURCE_AUDIT_REQUIRED",
+      "evidence_class": "DEVELOPMENT_PROBE",
       "new_mechanism": false,
-      "purpose": "Freeze a fresh v3 exact first-write Learning→fitness target after repairing only the study-local B0 first-write observer from activation-local last batch to whole-world-tick cumulative feedback-plasticity accounting plus pre/post stable-owner learned-state recovery. B2-B5, runtime/network and 128/256 horizons remain unchanged; preregistration simulation=0.",
+      "purpose": "Record the single-use frozen v3 formal panel exactly as observed: mechanically complete 16/16, but 13 branch-created seeds fail the pre-intervention exact Simulation.clone identity gate and 3 are no-write censors. No B2-B4 mediation verdict is valid; next action is a zero-simulation clone semantic-identity source audit.",
       "parent_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2",
-      "source_doc": "docs/迭代/v0.323_first_write_detector_repair与fresh_exact_branch预注册.md",
+      "source_doc": "docs/迭代/v0.324_exact_first_write_branch_v3_clone_identity_fail_closed.md",
       "stop_conditions": [
         "Do not modify or reassess frozen v1/v2 studies or reuse/resume/rerun any 979xx/980xx artifact.",
         "v3 repair is B0 observer mechanics only: detect a whole-world-tick write from cumulative feedback-plasticity accounting delta and recover treated stable owners from exact pre/post learned arrays; activation-local last_feedback_plasticity_batch is forbidden.",
@@ -9646,9 +9646,9 @@
         "observer_feedback_to_subject": false,
         "designer_fitness_or_reward": false,
         "new_neural_capability": false,
-        "selection_gate_status": "HOLD_V3_EXACT_BRANCH_EXECUTION_PENDING",
+        "selection_gate_status": "HOLD_V3_INVALID_BRANCH_CLONE_IDENTITY",
         "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
-        "next_p0": "EXECUTE_FRESH_EXACT_FIRST_WRITE_BRANCH_LEARNING_FITNESS_MEDIATION_V3",
+        "next_p0": "AUDIT_SIMULATION_CLONE_SEMANTIC_IDENTITY_GAP",
         "v2_980xx_reuse_authorized": false,
         "first_write_observer_repair": {
           "invalid_parent_target_identity": "b4393b260a916655d7aada328b5d70db8c077b53fd425b0b04c01a18d3e01f2a",
@@ -9661,12 +9661,78 @@
           "shared_runtime_change": false,
           "B2_B5_changed": false,
           "horizons_changed": false
+        },
+        "execution_result": {
+          "status": "INVALID_FAIL_CLOSED_BRANCH_CLONE_IDENTITY",
+          "source_commit": "7b1ee85dd1038f97c4af424ff179f7e16a9c0675",
+          "target_identity": "0779f4b52820e9c4d11493a19d7c99d504e2cba6bc25260661a21f821f9f1559",
+          "target_file_sha256": "fd645200f7b0200c3bc77b14d0eca6757681b4efb6b69b42a19b3832391d66a6",
+          "requested_max_workers": 16,
+          "resolved_max_workers": 16,
+          "seed_process_isolation": true,
+          "runner_rc": 0,
+          "seed_processes_started": 16,
+          "final_seed_artifact_count": 16,
+          "partial_seed_count": 0,
+          "raw_report_count": 16,
+          "seed_manifest_count": 16,
+          "nonempty_seed_stderr_count": 0,
+          "independent_assessor_invoked": true,
+          "independent_assessment_runs": 1,
+          "assessor_rc": 0,
+          "panel_status": "INVALID_FAIL_CLOSED",
+          "repeatable_across_fresh_cohorts": false,
+          "evaluable_seed_count": 0,
+          "identified_seed_count": 0,
+          "invalid_seed_count": 13,
+          "branch_created_seed_count": 13,
+          "no_first_write_opportunity_count": 3,
+          "status_counts": {
+            "INVALID_BRANCH_CLONE_IDENTITY": 13,
+            "CENSOR_NO_FIRST_WRITE_OPPORTUNITY": 3
+          },
+          "cohorts": {
+            "A": {
+              "seed_count": 8,
+              "evaluable_seed_count": 0,
+              "identified_seed_count": 0,
+              "invalid_seed_count": 7,
+              "supported": false
+            },
+            "B": {
+              "seed_count": 8,
+              "evaluable_seed_count": 0,
+              "identified_seed_count": 0,
+              "invalid_seed_count": 6,
+              "supported": false
+            }
+          },
+          "panel_canonical_sha256": "aeca5ae76cccc2a7d70d0358de535b2b83d98575e4cd26120258b41afe24f757",
+          "panel_file_sha256": "9369bb19ca082028465cad8706d2cbaed1467b91a3f224d20c362b22f5cfcc3d",
+          "artifact_manifest_canonical_sha256": "caf61272a50203ba0619da64424ee2bafa042de7960b7627711e0bc7b00f95a2",
+          "artifact_manifest_file_sha256": "20e436a7f33dcd8a0dd30a7773be7c5f800c84f3fa86de27a99eabed7ed7be31",
+          "branch_identity_flags": {
+            "branch_seed_count": 13,
+            "source_clone_exact_false": 13,
+            "learned_clone_exact_false": 13,
+            "neutral_clone_exact_before_intervention_false": 13,
+            "neutral_intervention_scope_exact_true": 13,
+            "neutral_masked_post_intervention_matches_learned_true": 13,
+            "future_learning_enabled_both_branches_true": 13
+          },
+          "resume_or_rerun_authorized": false,
+          "reassessment_authorized": false,
+          "horizon_extension_authorized": false,
+          "rescue_seed_authorized": false,
+          "scientific_verdict": "NONE_INVALID_FAIL_CLOSED_BEFORE_B2_B4",
+          "source_audit_clue": "_full_checkpoint_state and restore include last_knowledge_policy_plan, Simulation.step updates it each tick, but Simulation.clone does not copy it; independent zero-simulation audit required before repair."
         }
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION"
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION",
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PANEL"
       ],
-      "result_summary": "PREREGISTERED_ONLY; v3 repairs only the B0 first-write observer to cumulative whole-tick accounting + persistent stable-owner state recovery; scientific B2-B5/runtime/network/horizons unchanged; synthetic/mechanical 21/21; simulation=0; execution separate unit."
+      "result_summary": "Formal v3 execution completed mechanically 16/16 final, 0 partial, runner rc=0; single-use assessor returned INVALID_FAIL_CLOSED with 13 INVALID_BRANCH_CLONE_IDENTITY and 3 CENSOR_NO_FIRST_WRITE_OPPORTUNITY, hence 0 evaluable/identified. All 13 branch seeds failed clone exactness before intervention while scope/masked-state/future-learning checks passed. 981xx retired; next P0 is zero-simulation Simulation.clone semantic identity audit. Selection/catalytic HOLD."
     }
   ]
 }

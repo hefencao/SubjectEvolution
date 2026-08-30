@@ -4124,14 +4124,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_V3_CUMULATIVE_TICK_FIRST_WRITE_TARGET_FROZEN_EXECUTION_PENDING",
+      "status": "ACTIVE_V3_INVALID_BRANCH_CLONE_IDENTITY_SOURCE_AUDIT_REQUIRED",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "FRESH_V3_CUMULATIVE_TICK_FIRST_WRITE_TARGET_FROZEN_NO_EXPOSURE_VERDICT",
-          "statement": "Fresh v3 restores valid whole-tick first-write observability but has not executed. No exposure/opportunity prevalence or mediation verdict exists before the fresh panel.",
+          "status": "V3_BRANCH_CREATED_13_BUT_PANEL_INVALID_NO_EXPOSURE_PREVALENCE_VERDICT",
+          "statement": "v3 mechanically created branches for 13 seeds and censored 3 for no write, but the panel is invalid at clone identity, so these counts are not qualification exposure prevalence.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
@@ -4153,15 +4153,16 @@
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PANEL",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT",
-            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION"
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION",
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PANEL"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "V3_STUDY_LOCAL_FIRST_WRITE_OBSERVER_REPAIRED_NO_RUNTIME_OWNER_CHANGE",
-          "statement": "The identified gap was measurement ownership, not a SubjectVM learning owner. v3 uses cumulative accounting plus persistent stable-owner learned arrays and does not change shared runtime or neural mechanisms.",
+          "status": "V3_FIRST_WRITE_OWNER_RECOVERY_EXERCISED_CLONE_IDENTITY_GATE_FAILED",
+          "statement": "Cumulative B0 owner recovery produced nonempty treated owner sets in all 13 branch-created seeds; the next failure is pre-intervention Simulation.clone identity, not treatment-owner selection.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4181,15 +4182,16 @@
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PANEL",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT",
-            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION"
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION",
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PANEL"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "VALUE_NEUTRAL_V3_TARGET_FROZEN_NO_DESIGNER_FITNESS",
-          "statement": "v3 retains the value-neutral exact-branch contract with no designer fitness/reward or correct-Action feedback.",
+          "status": "NO_NEW_VALUE_VERDICT_V3_INVALID_BEFORE_MEDIATION",
+          "statement": "The v3 panel fails before valid branch mediation; no value/reward explanation is promoted.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4209,15 +4211,16 @@
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PANEL",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT",
-            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION"
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION",
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PANEL"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_HOLD_V3_EXACT_BRANCH_EXECUTION_PENDING",
-          "statement": "Selection remains HOLD until the fresh v3 exact-branch panel validly tests Learning→fitness owner mediation.",
+          "status": "SELECTION_HOLD_V3_INVALID_BRANCH_CLONE_IDENTITY",
+          "statement": "Selection remains HOLD because the v3 exact-branch panel is invalid before B2-B4.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4240,15 +4243,16 @@
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PANEL",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT",
-            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION"
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION",
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PANEL"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "V3_B0_OBSERVER_IDENTIFIABILITY_REPAIRED_TARGET_FROZEN",
-          "statement": "The B0 observer defect is repaired preregistration-side: whole-tick accounting detects write occurrence and persistent owner-state differences recover the treated set; B2-B5 identifiability contract is unchanged.",
+          "status": "V3_BRANCH_CLONE_IDENTITY_FAIL_CLOSED_SOURCE_AUDIT_REQUIRED",
+          "statement": "B0 write observability was exercised, but exact paired-branch identifiability fails at the frozen clone identity gate. Source audit of trusted clone semantics is required before any fresh target.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4268,12 +4272,13 @@
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PANEL",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT",
-            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION"
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION",
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PANEL"
           ],
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.323 preregisters fresh v3 after repairing only the B0 observer lifecycle defect. Fresh 98101..98116, 128/256, 21/21 synthetic, simulation=0; B2-B5/runtime/network unchanged. Next legal action is separate v3 execution; 979xx/980xx remain retired; Selection/catalytic HOLD."
+      "note": "v0.324 freezes single-use v3 INVALID_FAIL_CLOSED: 16/16 final, 13 clone-identity invalid, 3 no-write censor, 0 evaluable/identified. 981xx retired. Next P0 is zero-simulation Simulation.clone semantic identity source audit; Selection/catalytic HOLD."
     }
   ],
   "mechanism_proposals": [

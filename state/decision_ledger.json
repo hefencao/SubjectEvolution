@@ -3123,6 +3123,17 @@
       ],
       "source_doc": "docs/迭代/v0.323_first_write_detector_repair与fresh_exact_branch预注册.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PANEL",
+      "status": "V3_INVALID_FAIL_CLOSED_BRANCH_CLONE_IDENTITY_SOURCE_AUDIT_REQUIRED",
+      "decision": "Freeze the single-use v3 result exactly as observed: 16/16 mechanically final but 13/16 branch-created seeds fail the preregistered pre-intervention clone identity gate, 3/16 are no-write censors, and no seed is evaluable. Retire 981xx without rerun/reassessment. Before any repair or new target, perform a zero-simulation source audit of Simulation.clone versus _full_checkpoint_state exact-continuation semantics; the observed last_knowledge_policy_plan omission is a candidate, not yet an authorized repair. Selection/catalytic remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PANEL",
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION"
+      ],
+      "source_doc": "docs/迭代/v0.324_exact_first_write_branch_v3_clone_identity_fail_closed.md",
+      "next_experiment_ids": []
     }
   ]
 }

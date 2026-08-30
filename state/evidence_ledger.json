@@ -5184,6 +5184,43 @@
         "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT",
         "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PANEL",
+      "experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3",
+      "class": "DEVELOPMENT_PROBE",
+      "status": "COMPLETE_INVALID_FAIL_CLOSED_BRANCH_CLONE_IDENTITY",
+      "summary": "Frozen v3 target completed 16/16 fresh seed subprocesses with 16 finals, 0 partial, zero seed stderr and runner rc=0. Single-use raw-only assessment returned INVALID_FAIL_CLOSED: 13 branch-created seeds are INVALID_BRANCH_CLONE_IDENTITY, 3 are CENSOR_NO_FIRST_WRITE_OPPORTUNITY, 0 evaluable/identified. Clone identity failed before intervention in all 13 branch seeds.",
+      "artifacts": [
+        "docs/迭代/v0.324_exact_first_write_branch_v3_clone_identity_fail_closed.md",
+        "docs/results/SUBJECT_NN_EXACT_FIRST_WRITE_BRANCH_V3_INVALID_CLONE_IDENTITY.md",
+        "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v3/target.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_exact_first_write_learning_fitness_branch_v3/artifact_manifest.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_exact_first_write_learning_fitness_branch_v3/panel_report.json"
+      ],
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_exact_first_write_learning_fitness_branch_v3",
+      "target_identity": "0779f4b52820e9c4d11493a19d7c99d504e2cba6bc25260661a21f821f9f1559",
+      "target_file_sha256": "fd645200f7b0200c3bc77b14d0eca6757681b4efb6b69b42a19b3832391d66a6",
+      "source_commit": "7b1ee85dd1038f97c4af424ff179f7e16a9c0675",
+      "artifact_manifest_canonical_sha256": "caf61272a50203ba0619da64424ee2bafa042de7960b7627711e0bc7b00f95a2",
+      "artifact_manifest_file_sha256": "20e436a7f33dcd8a0dd30a7773be7c5f800c84f3fa86de27a99eabed7ed7be31",
+      "panel_canonical_sha256": "aeca5ae76cccc2a7d70d0358de535b2b83d98575e4cd26120258b41afe24f757",
+      "panel_report_file_sha256": "9369bb19ca082028465cad8706d2cbaed1467b91a3f224d20c362b22f5cfcc3d",
+      "simulation_runs": 16,
+      "independent_assessment_runs": 1,
+      "complete_final_seed_artifacts": 16,
+      "partial_seed_artifacts": 0,
+      "evaluable_seed_count": 0,
+      "identified_seed_count": 0,
+      "invalid_seed_count": 13,
+      "branch_created_seed_count": 13,
+      "no_first_write_opportunity_count": 3,
+      "result": "INVALID_FAIL_CLOSED; final=16/16; partial=0; invalid=13/16 clone identity; no-write censor=3/16; evaluable=0/16; identified=0/16; raw-only single-use assessor complete.",
+      "claim_boundary": "Invalid before B2-B4. Does not support positive/negative Learning-to-fitness mediation, qualification exposure prevalence, Selection/catalytic qualification, horizon extension, seed rescue, or 981xx reuse/reassessment.",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION",
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT"
+      ]
     }
   ]
 }

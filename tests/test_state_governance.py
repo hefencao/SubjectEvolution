@@ -1504,7 +1504,7 @@ def test_exact_first_write_learning_fitness_v2_observer_audit_remains_frozen_par
     }
 
 
-def test_exact_first_write_learning_fitness_v3_preregistration_is_active_and_frozen() -> None:
+def test_exact_first_write_learning_fitness_v3_panel_is_invalid_clone_identity_and_frozen() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
@@ -1513,7 +1513,9 @@ def test_exact_first_write_learning_fitness_v3_preregistration_is_active_and_fro
     hypotheses=_json("state/hypothesis_ledger.json")
     exp_id="SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3"
     parent="SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2"
-    source="docs/迭代/v0.323_first_write_detector_repair与fresh_exact_branch预注册.md"
+    source="docs/迭代/v0.324_exact_first_write_branch_v3_clone_identity_fail_closed.md"
+    prereg_source="docs/迭代/v0.323_first_write_detector_repair与fresh_exact_branch预注册.md"
+    result_doc="docs/results/SUBJECT_NN_EXACT_FIRST_WRITE_BRANCH_V3_INVALID_CLONE_IDENTITY.md"
     target_path="studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v3/target.json"
     target_sha="0779f4b52820e9c4d11493a19d7c99d504e2cba6bc25260661a21f821f9f1559"
     target_file_sha="fd645200f7b0200c3bc77b14d0eca6757681b4efb6b69b42a19b3832391d66a6"
@@ -1521,7 +1523,7 @@ def test_exact_first_write_learning_fitness_v3_preregistration_is_active_and_fro
     assert manifest["active_experiment_id"]==exp_id==experiments_doc["active_experiment_id"]
     assert manifest["active_task"]["id"]==exp_id and manifest["active_task"]["status"]==exp["status"]
     assert manifest["active_iteration_source"]==source==exp["source_doc"]
-    assert exp["status"]=="PREREGISTERED_V3_CUMULATIVE_TICK_FIRST_WRITE_FRESH_TARGET_NO_EXECUTION"
+    assert exp["status"]=="COMPLETE_INVALID_FAIL_CLOSED_BRANCH_CLONE_IDENTITY_SOURCE_AUDIT_REQUIRED"
     assert exp["new_mechanism"] is False and exp["parent_experiment_id"]==parent
     p=exp["protocol"]
     assert p["runtime_baseline_version"]=="0.262.0"
@@ -1536,47 +1538,69 @@ def test_exact_first_write_learning_fitness_v3_preregistration_is_active_and_fro
     repair=p["first_write_observer_repair"]
     assert repair["last_feedback_plasticity_batch_forbidden"] is True
     assert "whole-world-tick cumulative feedback-plasticity accounting" in repair["new_surface"]
-    assert repair["accounting_regression_fails_closed"] is True
-    assert repair["accounting_write_without_recoverable_owner_fails_closed"] is True
-    assert repair["unaccounted_learned_state_change_is_not_first_write"] is True
     assert repair["shared_runtime_change"] is False and repair["B2_B5_changed"] is False and repair["horizons_changed"] is False
     q=p["qualification_contract"]
     assert set(q)=={"B0","B1","B2","B3","B4","B5"}
     assert "cumulative accounting" in q["B0"] and "GLOBAL CANONICAL INTENT" in q["B2"]
-    assert "same B2 owner" in q["B3"] and "same B2 owner" in q["B4"]
     ex=p["execution_contract"]
     assert ex["max_workers_allowed"]==[0,16] and ex["seed_process_isolation"] is True
-    assert ex["worker_count_scientific_identity"] is False and ex["partial_resume_or_rerun"] is False
-    assert ex["finalization_order"]=="close-all-simulation-writers-before-atomic-partial-to-final-rename"
-    assert ex["result_subdir"]=="subject_vm_exact_first_write_learning_fitness_branch_v3"
-    assert p["selection_gate_status"]=="HOLD_V3_EXACT_BRANCH_EXECUTION_PENDING"
+    assert ex["partial_resume_or_rerun"] is False and ex["result_subdir"]=="subject_vm_exact_first_write_learning_fitness_branch_v3"
+    assert p["selection_gate_status"]=="HOLD_V3_INVALID_BRANCH_CLONE_IDENTITY"
     assert p["catalytic_screening_status"]=="HOLD_SELECTION_GATE_OPEN"
-    assert p["next_p0"]=="EXECUTE_FRESH_EXACT_FIRST_WRITE_BRANCH_LEARNING_FITNESS_MEDIATION_V3"
+    assert p["next_p0"]=="AUDIT_SIMULATION_CLONE_SEMANTIC_IDENTITY_GAP"
     target=_json(target_path)
-    assert target["canonical_sha256"]==target_sha and target["study_id"]==exp_id
-    assert len(target["source_identity"])==36
+    assert target["canonical_sha256"]==target_sha and target["study_id"]==exp_id and len(target["source_identity"])==36
     assert target["panel"]["seeds"]==list(range(98101,98117))
     assert target["panel"]["source_search_ticks"]==128 and target["panel"]["branch_followup_ticks"]==256
     assert target["mechanical_preflight"]=={"preregistration_simulation_runs":0,"synthetic_and_finalization_tests_passed":21,"close_before_rename_fake_regression":True,"tick_cumulative_first_write_detector_regression":True}
     assert "last_feedback_plasticity_batch forbidden" in target["source_contract"]["first_write_observer"]
-    assert target["execution_contract"]["finalization_order"]=="close-all-simulation-writers-before-atomic-partial-to-final-rename"
-    assert target["fresh_seed_audit"]["candidate_seeds"]==list(range(98101,98117))
-    assert target["fresh_seed_audit"]["collisions"]==[] and target["fresh_seed_audit"]["all_candidate_seeds_unused"] is True
-    evid="EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION"
-    dec="DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION"
-    assert evidence[evid]["status"]=="FROZEN_V3_CUMULATIVE_TICK_FIRST_WRITE_FRESH_TARGET_NO_EXECUTION"
-    assert evidence[evid]["simulation_runs"]==0 and evidence[evid]["target_identity"]==target_sha and evidence[evid]["target_file_sha256"]==target_file_sha
-    assert evidence[evid]["source_identity_count"]==36 and evidence[evid]["synthetic_and_finalization_tests_passed"]==21
-    assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_V3_CUMULATIVE_TICK_FIRST_WRITE_EXECUTION_SEPARATE_UNIT"
+    prereg_evid="EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION"
+    prereg_dec="DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION"
+    assert evidence[prereg_evid]["status"]=="FROZEN_V3_CUMULATIVE_TICK_FIRST_WRITE_FRESH_TARGET_NO_EXECUTION"
+    assert evidence[prereg_evid]["simulation_runs"]==0 and evidence[prereg_evid]["target_identity"]==target_sha
+    assert decisions[prereg_dec]["status"]=="PREREGISTRATION_COMPLETE_V3_CUMULATIVE_TICK_FIRST_WRITE_EXECUTION_SEPARATE_UNIT"
+    assert decisions[prereg_dec]["source_doc"]==prereg_source and prereg_dec in manifest["active_decision_ids"]
+    r=p["execution_result"]
+    assert r["status"]=="INVALID_FAIL_CLOSED_BRANCH_CLONE_IDENTITY"
+    assert r["source_commit"]=="7b1ee85dd1038f97c4af424ff179f7e16a9c0675"
+    assert r["requested_max_workers"]==r["resolved_max_workers"]==16 and r["runner_rc"]==0
+    assert r["final_seed_artifact_count"]==16 and r["partial_seed_count"]==0
+    assert r["raw_report_count"]==r["seed_manifest_count"]==16 and r["nonempty_seed_stderr_count"]==0
+    assert r["independent_assessment_runs"]==1 and r["assessor_rc"]==0
+    assert r["panel_status"]=="INVALID_FAIL_CLOSED" and r["repeatable_across_fresh_cohorts"] is False
+    assert r["evaluable_seed_count"]==0 and r["identified_seed_count"]==0 and r["invalid_seed_count"]==13
+    assert r["branch_created_seed_count"]==13 and r["no_first_write_opportunity_count"]==3
+    assert r["status_counts"]=={"INVALID_BRANCH_CLONE_IDENTITY":13,"CENSOR_NO_FIRST_WRITE_OPPORTUNITY":3}
+    assert r["cohorts"]=={
+        "A":{"seed_count":8,"evaluable_seed_count":0,"identified_seed_count":0,"invalid_seed_count":7,"supported":False},
+        "B":{"seed_count":8,"evaluable_seed_count":0,"identified_seed_count":0,"invalid_seed_count":6,"supported":False},
+    }
+    assert r["panel_canonical_sha256"]=="aeca5ae76cccc2a7d70d0358de535b2b83d98575e4cd26120258b41afe24f757"
+    assert r["panel_file_sha256"]=="9369bb19ca082028465cad8706d2cbaed1467b91a3f224d20c362b22f5cfcc3d"
+    assert r["artifact_manifest_canonical_sha256"]=="caf61272a50203ba0619da64424ee2bafa042de7960b7627711e0bc7b00f95a2"
+    assert r["artifact_manifest_file_sha256"]=="20e436a7f33dcd8a0dd30a7773be7c5f800c84f3fa86de27a99eabed7ed7be31"
+    flags=r["branch_identity_flags"]
+    assert flags["branch_seed_count"]==13
+    assert flags["source_clone_exact_false"]==flags["learned_clone_exact_false"]==flags["neutral_clone_exact_before_intervention_false"]==13
+    assert flags["neutral_intervention_scope_exact_true"]==flags["neutral_masked_post_intervention_matches_learned_true"]==flags["future_learning_enabled_both_branches_true"]==13
+    assert r["resume_or_rerun_authorized"] is False and r["reassessment_authorized"] is False
+    assert r["scientific_verdict"]=="NONE_INVALID_FAIL_CLOSED_BEFORE_B2_B4"
+    evid="EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PANEL"
+    dec="DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PANEL"
+    assert evidence[evid]["status"]=="COMPLETE_INVALID_FAIL_CLOSED_BRANCH_CLONE_IDENTITY"
+    assert evidence[evid]["complete_final_seed_artifacts"]==16 and evidence[evid]["partial_seed_artifacts"]==0
+    assert evidence[evid]["invalid_seed_count"]==13 and evidence[evid]["branch_created_seed_count"]==13 and evidence[evid]["no_first_write_opportunity_count"]==3
+    assert source in evidence[evid]["artifacts"] and result_doc in evidence[evid]["artifacts"]
+    assert decisions[dec]["status"]=="V3_INVALID_FAIL_CLOSED_BRANCH_CLONE_IDENTITY_SOURCE_AUDIT_REQUIRED"
     assert decisions[dec]["source_doc"]==source and dec in manifest["active_decision_ids"]
     issue=next(x for x in hypotheses["issues"] if x["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_V3_CUMULATIVE_TICK_FIRST_WRITE_TARGET_FROZEN_EXECUTION_PENDING"
+    assert issue["status"]=="ACTIVE_V3_INVALID_BRANCH_CLONE_IDENTITY_SOURCE_AUDIT_REQUIRED"
     by={x["id"]:x for x in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="FRESH_V3_CUMULATIVE_TICK_FIRST_WRITE_TARGET_FROZEN_NO_EXPOSURE_VERDICT"
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="V3_STUDY_LOCAL_FIRST_WRITE_OBSERVER_REPAIRED_NO_RUNTIME_OWNER_CHANGE"
-    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="VALUE_NEUTRAL_V3_TARGET_FROZEN_NO_DESIGNER_FITNESS"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_V3_EXACT_BRANCH_EXECUTION_PENDING"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="V3_B0_OBSERVER_IDENTIFIABILITY_REPAIRED_TARGET_FROZEN"
+    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="V3_BRANCH_CREATED_13_BUT_PANEL_INVALID_NO_EXPOSURE_PREVALENCE_VERDICT"
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="V3_FIRST_WRITE_OWNER_RECOVERY_EXERCISED_CLONE_IDENTITY_GATE_FAILED"
+    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="NO_NEW_VALUE_VERDICT_V3_INVALID_BEFORE_MEDIATION"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_V3_INVALID_BRANCH_CLONE_IDENTITY"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="V3_BRANCH_CLONE_IDENTITY_FAIL_CLOSED_SOURCE_AUDIT_REQUIRED"
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:
     ledger = _json("state/hypothesis_ledger.json")

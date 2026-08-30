@@ -66,12 +66,12 @@
   "active_task": {
     "id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3",
     "type": "EXPERIMENT",
-    "status": "PREREGISTERED_V3_CUMULATIVE_TICK_FIRST_WRITE_FRESH_TARGET_NO_EXECUTION",
-    "purpose": "Fresh v3 exact first-write Learning→fitness target frozen after study-local B0 observer repair to cumulative whole-tick accounting + persistent stable-owner state recovery. B2-B5/runtime/horizons unchanged; execution is a separate governed round."
+    "status": "COMPLETE_INVALID_FAIL_CLOSED_BRANCH_CLONE_IDENTITY_SOURCE_AUDIT_REQUIRED",
+    "purpose": "Frozen v3 formal panel is mechanically complete but invalid fail-closed at pre-intervention Simulation.clone identity in 13 branch-created seeds; 981xx retired. Next legal action is zero-simulation clone semantic identity source audit."
   },
   "active_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.323_first_write_detector_repair与fresh_exact_branch预注册.md",
+  "active_iteration_source": "docs/迭代/v0.324_exact_first_write_branch_v3_clone_identity_fail_closed.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -285,7 +285,8 @@
     "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION",
     "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PANEL",
     "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT",
-    "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION"
+    "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION",
+    "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PANEL"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
