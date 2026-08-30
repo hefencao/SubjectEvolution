@@ -3178,6 +3178,17 @@
       ],
       "source_doc": "docs/迭代/v0.328_exact_first_write_branch_v4_preintent_world_divergence_fail_closed.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V4-PREINTENT-HASH-SURFACE-AUDIT",
+      "status": "V4_PREINTENT_HASH_SURFACE_INVALID_FRESH_REPLACEMENT_PREREGISTRATION_ALLOWED",
+      "decision": "Confirm the V4 pre-intent observer as structurally invalid: full-checkpoint-minus-SubjectVM is not a phase-correct physical world/body projection because it includes latent policy and diagnostic snapshots that may differ before frozen B2 canonical-intent manifestation. Preserve checkpoint/parity integrity and frozen 982xx. Admit only a fresh study-local positive allowlist projection with synthetic phase/sensitivity regressions, fresh target/seeds/result root, and zero simulations in preregistration.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V4-PREINTENT-HASH-SURFACE-AUDIT",
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PANEL"
+      ],
+      "source_doc": "docs/迭代/v0.329_preintent_world_hash_surface_source-first审查.md",
+      "next_experiment_ids": []
     }
   ]
 }

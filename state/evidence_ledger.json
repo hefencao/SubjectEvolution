@@ -5358,6 +5358,44 @@
       "parent_evidence_ids": [
         "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PREREGISTRATION",
         "EVID-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR"
+      ],
+      "posthoc_audit_status": "INVALID_OBSERVER_AUDIT_PREINTENT_HASH_SURFACE",
+      "scientific_qualification_usable": false,
+      "superseded_interpretation_by_evidence_id": "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V4-PREINTENT-HASH-SURFACE-AUDIT",
+      "v4_raw_panel_reassessment_authorized": false
+    },
+    {
+      "id": "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V4-PREINTENT-HASH-SURFACE-AUDIT",
+      "experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4",
+      "class": "INVALID_DEVELOPMENT_OBSERVER_AUDIT",
+      "status": "COMPLETE_SOURCE_AUDIT_PREINTENT_HASH_SURFACE_STRUCTURALLY_INVALID_FRESH_TARGET_REQUIRED",
+      "summary": "Zero-simulation source audit proves V4 _world_body_sha hashes the full checkpoint and removes only SubjectVM. The surface includes latent PolicyDecision and other last_*/diagnostic/accounting state. SubjectVM learned state can change subject_vm_logits/combined logits while the counter-based sampler keeps the same canonical Action, contradicting B2 which recognizes only canonical-intent manifestation.",
+      "artifacts": [
+        "docs/迭代/v0.329_preintent_world_hash_surface_source-first审查.md",
+        "docs/results/SUBJECT_NN_EXACT_FIRST_WRITE_BRANCH_V4_PREINTENT_HASH_SURFACE_INVALID_AUDIT.md",
+        "docs/迭代/v0.328_exact_first_write_branch_v4_preintent_world_divergence_fail_closed.md",
+        "docs/results/SUBJECT_NN_EXACT_FIRST_WRITE_BRANCH_V4_INVALID_PREINTENT_WORLD_DIVERGENCE.md",
+        "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v4/run_probe.py",
+        "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v4/target.json",
+        "src/se/runtime/checkpointing.py",
+        "src/se/runtime/sim.py",
+        "src/se/runtime/subject_vm_activation.py",
+        "src/se/policy.py"
+      ],
+      "simulation_runs": 0,
+      "invalid_target_identity": "9bb66ddc45b7833238ffcaadce95347ce5a55f6f58de2edeb4c2b2f161b3abcc",
+      "full_checkpoint_literal_top_level_key_count": 105,
+      "last_snapshot_key_count": 13,
+      "explicit_diagnostic_key_count": 5,
+      "historical_v4_raw_panel_preserved": true,
+      "v4_raw_panel_reassessment_authorized": false,
+      "historical_exact_checkpoint_key_attribution_reconstructible_from_raw": false,
+      "admitted_repair": "fresh study-local positive allowlist phase-correct pre-intent physical/world-body projection",
+      "shared_runtime_change_required": false,
+      "claim_boundary": "Observer/identifiability audit only. Does not reinterpret V4 invalid raw as mediation evidence, does not change B0-B5/horizons/neural/value/reward/fitness semantics, and does not qualify Selection or catalytic screening.",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PANEL",
+        "EVID-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR"
       ]
     }
   ]

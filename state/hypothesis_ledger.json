@@ -4124,13 +4124,13 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_V4_PREINTENT_WORLD_DIVERGENCE_INVALID_SOURCE_AUDIT_REQUIRED",
+      "status": "ACTIVE_V4_PREINTENT_HASH_SURFACE_INVALID_FRESH_TARGET_REQUIRED",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "V4_INVALID_PREINTENT_WORLD_DIVERGENCE_NO_EXPOSURE_OR_MEDIATION_VERDICT",
+          "status": "V4_PANEL_OBSERVER_INVALID_NO_EXPOSURE_OR_MEDIATION_VERDICT",
           "statement": "V4 has 12 branch-created first-write opportunities, but 8 fail a pre-intent world-hash identifiability gate and the panel is invalid. Do not infer exposure prevalence or mediation from the invalid panel.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4158,14 +4158,15 @@
             "EVID-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT",
             "EVID-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PREREGISTRATION",
-            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PANEL"
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PANEL",
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V4-PREINTENT-HASH-SURFACE-AUDIT"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "V4_B1_CLONE_EXACT_REPAIRED_NO_NEW_NEURAL_OWNER",
+          "status": "V4_B1_CLONE_REPAIR_STANDS_HASH_AUDIT_NO_NEURAL_OWNER_CHANGE",
           "statement": "The existing Learning owner remains unchanged; all 12 branch-created seeds clear repaired trusted-clone/intervention B1, so the prior clone owner defect is not the active blocker.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4191,14 +4192,15 @@
             "EVID-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT",
             "EVID-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PREREGISTRATION",
-            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PANEL"
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PANEL",
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V4-PREINTENT-HASH-SURFACE-AUDIT"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "VALUE_NEUTRAL_V4_INVALID_PANEL_NO_DESIGNER_FITNESS",
+          "status": "VALUE_NEUTRAL_HASH_OBSERVER_AUDIT_NO_VALUE_CHANGE",
           "statement": "V4 remained value-neutral with no designer fitness/reward/correct-Action input; the invalidity is pre-intent hash identifiability, not a value mechanism result.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4224,14 +4226,15 @@
             "EVID-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT",
             "EVID-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PREREGISTRATION",
-            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PANEL"
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PANEL",
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V4-PREINTENT-HASH-SURFACE-AUDIT"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_HOLD_V4_PREINTENT_WORLD_HASH_AUDIT_REQUIRED",
+          "status": "SELECTION_HOLD_FRESH_PHASE_CORRECT_EXACT_BRANCH_REQUIRED",
           "statement": "Selection remains HOLD because V4 is invalid before same-owner Learning→fitness mediation can be assessed; source audit must precede any fresh replacement target.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4260,14 +4263,15 @@
             "EVID-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT",
             "EVID-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PREREGISTRATION",
-            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PANEL"
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PANEL",
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V4-PREINTENT-HASH-SURFACE-AUDIT"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "V4_PREINTENT_WORLD_HASH_SURFACE_CONFOUNDED_SOURCE_AUDIT_REQUIRED",
+          "status": "PREINTENT_FULL_CHECKPOINT_HASH_STRUCTURALLY_INVALID_PHASE_CORRECT_PROJECTION_REQUIRED",
           "statement": "Eight branch seeds have equal preceding recorded canonical intents/resolutions/owner projection but unequal next pre_world_body hash. Audit _world_body_sha checkpoint-field scope and causal timing before changing any contract.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4293,7 +4297,8 @@
             "EVID-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT",
             "EVID-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PREREGISTRATION",
-            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PANEL"
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PANEL",
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V4-PREINTENT-HASH-SURFACE-AUDIT"
           ],
           "next_experiment_ids": []
         }

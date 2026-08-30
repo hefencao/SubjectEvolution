@@ -9789,13 +9789,13 @@
     },
     {
       "id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4",
-      "type": "EXPERIMENT",
-      "status": "COMPLETE_INVALID_FAIL_CLOSED_PREINTENT_WORLD_DIVERGENCE_SOURCE_AUDIT_REQUIRED",
-      "evidence_class": "DEVELOPMENT_PROBE",
+      "type": "CONTRACT_AUDIT",
+      "status": "COMPLETE_PREINTENT_HASH_SURFACE_STRUCTURALLY_INVALID_FRESH_TARGET_REQUIRED",
+      "evidence_class": "CONTRACT_AUDIT",
       "new_mechanism": false,
-      "purpose": "Freeze the single-use fresh V4 execution exactly as assessed. The 0.263.0 clone-parity repair clears B1 clone identity in all 12 branch-created seeds, but 8/16 seeds fail closed at INVALID_PREINTENT_WORLD_DIVERGENCE before a valid B2 canonical-intent manifestation. 982xx are retired; a zero-simulation hash-surface source audit is required before any new target.",
+      "purpose": "Zero-simulation source audit confirms V4 _world_body_sha is an over-broad full-checkpoint-minus-SubjectVM observer that includes latent policy/diagnostic snapshots before the frozen B2 canonical-intent manifestation. Historical 982xx remain invalid and unreassessed; only a fresh study-local positive physical/world-body projection is admitted for a new target.",
       "parent_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3",
-      "source_doc": "docs/迭代/v0.328_exact_first_write_branch_v4_preintent_world_divergence_fail_closed.md",
+      "source_doc": "docs/迭代/v0.329_preintent_world_hash_surface_source-first审查.md",
       "stop_conditions": [
         "Do not modify, resume, rerun or reassess frozen v1/v2/v3 studies or any 979xx/980xx/981xx artifact.",
         "Do not change shared runtime, SubjectVM neural/Learning/value/reward/fitness semantics, B0-B5 or 128/256 horizons in this preregistration unit.",
@@ -9934,9 +9934,9 @@
           "close_failure_keeps_partial_and_forbids_final": true,
           "result_subdir": "subject_vm_exact_first_write_learning_fitness_branch_v4"
         },
-        "selection_gate_status": "HOLD_V4_INVALID_PREINTENT_WORLD_DIVERGENCE_SOURCE_AUDIT_REQUIRED",
+        "selection_gate_status": "HOLD_V4_INVALID_FRESH_REPLACEMENT_TARGET_REQUIRED",
         "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
-        "next_p0": "AUDIT_V4_PREINTENT_WORLD_DIVERGENCE_HASH_SURFACE_ZERO_SIMULATION",
+        "next_p0": "PREREGISTER_FRESH_EXACT_BRANCH_WITH_PHASE_CORRECT_PREINTENT_WORLD_PROJECTION",
         "execution_result": {
           "status": "INVALID_FAIL_CLOSED_PREINTENT_WORLD_DIVERGENCE",
           "source_commit": "a6b24adb338b9228c1d6d2fdc025acc7084812f0",
@@ -10029,13 +10029,52 @@
           "scientific_verdict": "NONE_INVALID_FAIL_CLOSED_BEFORE_B2",
           "source_audit_required": true,
           "source_audit_question": "Which _full_checkpoint_state fields outside subject_vm are included by _world_body_sha, and can learned-state intervention legitimately alter latent/diagnostic continuation fields before any canonical-intent/world-body manifestation?"
+        },
+        "preintent_hash_surface_audit": {
+          "simulation_runs": 0,
+          "status": "CONFIRMED_STRUCTURALLY_OVERBROAD_FULL_CHECKPOINT_MINUS_SUBJECT_VM",
+          "v4_world_body_implementation": "_full_checkpoint_state then pop subject_vm only",
+          "full_checkpoint_literal_top_level_key_count": 105,
+          "full_checkpoint_last_snapshot_key_count": 13,
+          "full_checkpoint_explicit_diagnostic_key_count": 5,
+          "policy_decision_in_checkpoint": true,
+          "policy_decision_categorical_trace_stripped_only": true,
+          "policy_decision_latent_fields_preserved": [
+            "logits",
+            "probability",
+            "entropy",
+            "features",
+            "action_mask",
+            "genetic_logits",
+            "knowledge_logits",
+            "subject_vm_logits"
+          ],
+          "subject_vm_to_policy_path": "learned arrays -> subject_vm_action_potentials -> subject_vm_logits -> combined logits -> counter-based categorical Action",
+          "same_canonical_action_with_different_latent_policy_state_possible": true,
+          "last_policy_decision_next_tick_world_causal_read": false,
+          "last_knowledge_policy_plan_next_tick_world_causal_read": false,
+          "legacy_knowledge_enabled": false,
+          "legacy_knowledge_learning_enabled": false,
+          "legacy_knowledge_policy_influence_enabled": false,
+          "historical_exact_checkpoint_key_attribution_reconstructible_from_raw": false,
+          "v4_982xx_reassessment_authorized": false,
+          "admitted_repair": "study-local positive allowlist phase-correct pre-intent physical/world-body projection with synthetic diagnostic-insensitivity and physical-sensitivity regressions",
+          "reject_pop_single_diagnostic_field": true,
+          "reject_checkpoint_or_parity_weakening": true,
+          "reject_remove_preintent_equality_gate": true,
+          "reject_v4_raw_rescoring": true,
+          "shared_runtime_change_required": false,
+          "B0_B5_changed": false,
+          "horizons_changed": false,
+          "new_neural_or_value_mechanism": false
         }
       },
       "evidence_ids": [
         "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PREREGISTRATION",
-        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PANEL"
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PANEL",
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V4-PREINTENT-HASH-SURFACE-AUDIT"
       ],
-      "result_summary": "V4 single-use execution is mechanically complete (16 final/0 partial; assessor once) but canonical panel is INVALID_FAIL_CLOSED: 8 pre-intent world-hash invalid, 4 no-write censors, 4 evaluable with no canonical-intent divergence; 12 branch seeds all clear repaired clone/intervention B1. No mediation verdict; 982xx retired; zero-simulation _world_body_sha source audit required."
+      "result_summary": "v0.329 zero-simulation audit confirms the V4 pre-intent observer is structurally over-broad: full checkpoint minus only SubjectVM includes latent PolicyDecision/last_* diagnostics that may differ before canonical Action manifestation. V4 stays invalid; 982xx stay retired. C1 fresh study-local positive physical projection is admitted; no shared-runtime or science-contract change."
     }
   ]
 }

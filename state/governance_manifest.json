@@ -67,13 +67,13 @@
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
     "id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4",
-    "type": "EXPERIMENT",
-    "status": "COMPLETE_INVALID_FAIL_CLOSED_PREINTENT_WORLD_DIVERGENCE_SOURCE_AUDIT_REQUIRED",
-    "purpose": "V4 fresh execution is mechanically complete and clears repaired B1 clone identity for 12/12 branch seeds, but 8/16 fail closed on pre-intent world hash before valid B2 manifestation. 982xx are retired; next legal action is zero-simulation _world_body_sha/_full_checkpoint_state source audit. Selection/catalytic remain HOLD."
+    "type": "CONTRACT_AUDIT",
+    "status": "COMPLETE_PREINTENT_HASH_SURFACE_STRUCTURALLY_INVALID_FRESH_TARGET_REQUIRED",
+    "purpose": "v0.329 zero-simulation audit confirms V4 full-checkpoint-minus-SubjectVM pre-intent hash is phase-overbroad: latent policy/diagnostic snapshots can differ before frozen B2 canonical-intent manifestation. V4/982xx remain invalid/retired; next legal action is fresh preregistration with a study-local positive physical/world-body projection. Selection/catalytic HOLD."
   },
   "active_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.328_exact_first_write_branch_v4_preintent_world_divergence_fail_closed.md",
+  "active_iteration_source": "docs/迭代/v0.329_preintent_world_hash_surface_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -292,7 +292,8 @@
     "DEC-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT",
     "DEC-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR",
     "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PREREGISTRATION",
-    "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PANEL"
+    "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PANEL",
+    "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V4-PREINTENT-HASH-SURFACE-AUDIT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
