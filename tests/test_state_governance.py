@@ -1553,7 +1553,7 @@ def test_exact_first_write_learning_fitness_v3_history_remains_invalid_after_clo
     assert decisions["DEC-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR"]["status"]=="ENGINEERING_REPAIR_SUPPORTED_FULL_VALIDATED_FRESH_TARGET_REQUIRED"
 
 
-def test_exact_first_write_learning_fitness_v4_preintent_hash_audit_is_active() -> None:
+def test_exact_first_write_learning_fitness_v4_preintent_hash_audit_remains_frozen_parent() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
@@ -1571,9 +1571,6 @@ def test_exact_first_write_learning_fitness_v4_preintent_hash_audit_is_active() 
     target_sha="9bb66ddc45b7833238ffcaadce95347ce5a55f6f58de2edeb4c2b2f161b3abcc"
     target_file_sha="ca8ab44f12124c095737509243ecf8b569f6ab79a664c817b7629024a22d8ffd"
     exp=experiments[exp_id]
-    assert manifest["active_experiment_id"]==exp_id==experiments_doc["active_experiment_id"]
-    assert manifest["active_task"]["id"]==exp_id and manifest["active_task"]["status"]==exp["status"]
-    assert manifest["active_iteration_source"]==source==exp["source_doc"]
     assert exp["status"]=="COMPLETE_PREINTENT_HASH_SURFACE_STRUCTURALLY_INVALID_FRESH_TARGET_REQUIRED"
     assert exp["type"]=="CONTRACT_AUDIT" and exp["evidence_class"]=="CONTRACT_AUDIT"
     assert exp["new_mechanism"] is False and exp["parent_experiment_id"]==parent
@@ -1654,14 +1651,105 @@ def test_exact_first_write_learning_fitness_v4_preintent_hash_audit_is_active() 
     assert source in evidence[audit_evid]["artifacts"] and audit_result_doc in evidence[audit_evid]["artifacts"]
     assert decisions[audit_dec]["status"]=="V4_PREINTENT_HASH_SURFACE_INVALID_FRESH_REPLACEMENT_PREREGISTRATION_ALLOWED"
     assert decisions[audit_dec]["source_doc"]==source and audit_dec in manifest["active_decision_ids"]
+
+
+def test_exact_first_write_learning_fitness_v5_preregistration_is_active_and_frozen() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    exp_id="SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5"
+    parent="SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4"
+    source="docs/迭代/v0.330_phase_correct_preintent_projection与fresh_exact_branch预注册.md"
+    target_path="studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v5/target.json"
+    audit_path="studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v5/fresh_seed_audit.json"
+    target_sha="060056ce3c61597f9ca60d6abc1e1cc6017942c7fc4848f58bd99ff6e34b58df"
+    target_file_sha="f8b64fcea26d3ec09f14aa44ec9182838a8eb22fba528af2ceaa2f96b1d1d754"
+    evid_id=f"EVID-{exp_id}-PREREGISTRATION"
+    dec_id=f"DEC-{exp_id}-PREREGISTRATION"
+    exp=experiments[exp_id]
+    assert manifest["active_experiment_id"]==exp_id==experiments_doc["active_experiment_id"]
+    assert manifest["active_task"]["id"]==exp_id and manifest["active_task"]["status"]==exp["status"]
+    assert manifest["active_iteration_source"]==source==exp["source_doc"]
+    assert exp["status"]=="PREREGISTERED_V5_PHASE_CORRECT_PREINTENT_FRESH_TARGET_NO_EXECUTION"
+    assert exp["type"]=="PREREGISTRATION" and exp["evidence_class"]=="PREREGISTRATION"
+    assert exp["new_mechanism"] is False and exp["parent_experiment_id"]==parent
+    pr=exp["protocol"]
+    assert pr["runtime_baseline_version"]=="0.263.0"
+    assert pr["target_path"]==target_path and pr["target_identity"]==target_sha and pr["target_file_sha256"]==target_file_sha
+    assert pr["source_identity_count"]==52 and pr["fresh_seeds"]==list(range(98501,98517))
+    assert pr["cohorts"]=={"A":list(range(98501,98509)),"B":list(range(98509,98517))}
+    assert pr["source_search_ticks"]==128 and pr["branch_followup_ticks"]==256
+    assert pr["preregistration_simulation_runs"]==0 and pr["synthetic_and_finalization_tests_passed"]==25
+    assert pr["positive_preintent_projection_regressions_passed"]==4
+    assert pr["scientific_assessor_ast_exact_equal_to_v4"] is True
+    assert pr["branch_science_helpers_ast_exact_equal_to_v4"] is True
+    assert pr["scientific_contract_changed_from_v4"] is False and pr["shared_runtime_change"] is False
+    assert pr["observer_feedback_to_subject"] is False and pr["designer_fitness_or_reward"] is False and pr["new_neural_capability"] is False
+    assert pr["v1_979xx_reuse_authorized"] is False and pr["v2_980xx_reuse_authorized"] is False
+    assert pr["v3_981xx_reuse_authorized"] is False and pr["v4_982xx_reuse_authorized"] is False
+    assert pr["fresh_seed_audit"]["git_tracked_token_collisions"]==0
+    assert pr["fresh_seed_audit"]["external_result_path_collisions"]==0
+    assert pr["fresh_seed_audit"]["external_small_text_collisions"]==0
+    assert pr["fresh_seed_audit"]["all_candidate_seeds_unused"] is True
+    obs=pr["preintent_world_body_projection"]
+    assert obs["schema"]=="se-exact-branch-preintent-physical-world-body-v1"
+    assert obs["positive_allowlist"] is True and obs["full_checkpoint_subtraction_forbidden"] is True
+    assert obs["top_level_owners"]==["tick","entities","environment","information","signal_scheduler","spatial","social","subjects"]
+    assert obs["entity_cognitive_fields_excluded"]==["memory","working_memory_q","working_memory_previous_observation_q"]
+    assert {"entity_id","alive","energy","integrity","genotype","primary_subject_id"}.issubset(obs["entity_array_fields"])
+    assert obs["optional_entity_array_fields"]==["resource_store"]
+    assert obs["entity_scalar_fields"]==["next_entity_id","free_slots","free_slot_version"]
+    assert set(obs["whole_owner_snapshots"])=={"environment","information","signal_scheduler","subjects"}
+    assert "subject_vm" in obs["forbidden_surfaces"] and "last_*" in obs["forbidden_surfaces"]
+    assert obs["trusted_checkpoint_semantics_changed"] is False and obs["B2_manifestation_definition_changed"] is False
+    q=pr["qualification_contract"]
+    assert set(q)=={"B0","B1","B2","B3","B4","B5"} and "GLOBAL CANONICAL INTENT" in q["B2"]
+    ex=pr["execution_contract"]
+    assert ex["max_workers_allowed"]==[0,16] and ex["partial_resume_or_rerun"] is False
+    assert ex["independent_raw_only_assessment"] is True and ex["result_subdir"]=="subject_vm_exact_first_write_learning_fitness_branch_v5"
+    assert pr["selection_gate_status"]=="HOLD_V5_EXACT_BRANCH_EXECUTION_PENDING"
+    assert pr["catalytic_screening_status"]=="HOLD_SELECTION_GATE_OPEN"
+    assert pr["next_p0"]=="EXECUTE_FRESH_EXACT_FIRST_WRITE_BRANCH_LEARNING_FITNESS_MEDIATION_V5"
+    target=_json(target_path)
+    assert target["canonical_sha256"]==target_sha and target["study_id"]==exp_id and target["parent_experiment_id"]==parent
+    assert target["runtime_baseline_version"]=="0.263.0" and len(target["source_identity"])==52
+    assert target["panel"]["seeds"]==list(range(98501,98517)) and target["panel"]["source_search_ticks"]==128 and target["panel"]["branch_followup_ticks"]==256
+    mech=target["mechanical_preflight"]
+    assert mech["preregistration_simulation_runs"]==0 and mech["synthetic_and_finalization_tests_passed"]==25
+    assert mech["positive_preintent_projection_regressions_passed"]==4
+    assert mech["scientific_assessor_ast_exact_equal_to_v4"] is True and mech["branch_science_helpers_ast_exact_equal_to_v4"] is True
+    sc=target["source_contract"]
+    assert sc["pre_intent_projection_schema"]==obs["schema"]
+    assert sc["pre_intent_top_level_owners"]==obs["top_level_owners"]
+    assert sc["pre_intent_entity_array_fields"]==obs["entity_array_fields"]
+    assert sc["pre_intent_entity_cognitive_fields_excluded"]==obs["entity_cognitive_fields_excluded"]
+    assert sc["pre_intent_forbidden_surfaces"]==obs["forbidden_surfaces"]
+    for item in target["source_identity"]:
+        path=ROOT/item["path"]
+        assert path.is_file() and hashlib.sha256(path.read_bytes()).hexdigest()==item["sha256"]
+    assert hashlib.sha256((ROOT/target_path).read_bytes()).hexdigest()==target_file_sha
+    audit=_json(audit_path)
+    assert audit["schema"]=="se-fresh-seed-audit-v5" and audit["candidate_seeds"]==list(range(98501,98517))
+    assert audit["collisions"]==[] and audit["all_candidate_seeds_unused"] is True
+    assert audit["external_result_path_hits"]==0 and audit["external_small_manifest_hits"]==0
+    assert audit["v1_979xx_reuse_forbidden"] is True and audit["v2_980xx_reuse_forbidden"] is True
+    assert audit["v3_981xx_reuse_forbidden"] is True and audit["v4_982xx_reuse_forbidden"] is True
+    assert evidence[evid_id]["status"]=="FROZEN_V5_PHASE_CORRECT_PREINTENT_FRESH_TARGET_NO_EXECUTION"
+    assert evidence[evid_id]["simulation_runs"]==0 and evidence[evid_id]["target_identity"]==target_sha
+    assert evidence[evid_id]["source_identity_count"]==52 and evidence[evid_id]["synthetic_and_finalization_tests_passed"]==25
+    assert decisions[dec_id]["status"]=="PREREGISTRATION_COMPLETE_V5_PHASE_CORRECT_PREINTENT_EXECUTION_SEPARATE_UNIT"
+    assert decisions[dec_id]["source_doc"]==source and dec_id in manifest["active_decision_ids"]
     issue=next(x for x in hypotheses["issues"] if x["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_V4_PREINTENT_HASH_SURFACE_INVALID_FRESH_TARGET_REQUIRED"
+    assert issue["status"]=="ACTIVE_V5_PHASE_CORRECT_PREINTENT_TARGET_FROZEN_EXECUTION_PENDING"
     by={x["id"]:x for x in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="V4_PANEL_OBSERVER_INVALID_NO_EXPOSURE_OR_MEDIATION_VERDICT"
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="V4_B1_CLONE_REPAIR_STANDS_HASH_AUDIT_NO_NEURAL_OWNER_CHANGE"
-    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="VALUE_NEUTRAL_HASH_OBSERVER_AUDIT_NO_VALUE_CHANGE"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_FRESH_PHASE_CORRECT_EXACT_BRANCH_REQUIRED"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="PREINTENT_FULL_CHECKPOINT_HASH_STRUCTURALLY_INVALID_PHASE_CORRECT_PROJECTION_REQUIRED"
+    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="FRESH_V5_PHASE_CORRECT_TARGET_FROZEN_NO_EXPOSURE_VERDICT"
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="V5_EXISTING_LEARNING_OWNER_PHASE_CORRECT_OBSERVER_NO_NEW_NEURAL_OWNER"
+    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="VALUE_NEUTRAL_V5_TARGET_FROZEN_NO_DESIGNER_FITNESS"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_V5_EXACT_BRANCH_EXECUTION_PENDING"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="V5_B0_B1_PREINTENT_IDENTIFIABILITY_FROZEN_EXECUTION_PENDING"
 
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:

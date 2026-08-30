@@ -5397,6 +5397,53 @@
         "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PANEL",
         "EVID-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5",
+      "class": "PREREGISTRATION",
+      "status": "FROZEN_V5_PHASE_CORRECT_PREINTENT_FRESH_TARGET_NO_EXECUTION",
+      "summary": "Fresh V5 target freezes the v0.329-admitted positive allowlist pre-intent physical/world-body observer without changing shared runtime or B0-B5 science. V4→V5 scientific assessor and branch helpers are AST exact-equal, synthetic/mechanical contract passes 25/25 without Simulation, fresh 98501..98516 collision audit is zero, result root absent, preregistration simulation=0.",
+      "artifacts": [
+        "docs/迭代/v0.330_phase_correct_preintent_projection与fresh_exact_branch预注册.md",
+        "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v5/target.json",
+        "docs/迭代/v0.329_preintent_world_hash_surface_source-first审查.md",
+        "docs/results/SUBJECT_NN_EXACT_FIRST_WRITE_BRANCH_V4_PREINTENT_HASH_SURFACE_INVALID_AUDIT.md"
+      ],
+      "target_identity": "060056ce3c61597f9ca60d6abc1e1cc6017942c7fc4848f58bd99ff6e34b58df",
+      "target_file_sha256": "f8b64fcea26d3ec09f14aa44ec9182838a8eb22fba528af2ceaa2f96b1d1d754",
+      "source_identity_count": 52,
+      "runtime_baseline_version": "0.263.0",
+      "simulation_runs": 0,
+      "synthetic_and_finalization_tests_passed": 25,
+      "positive_preintent_projection_regressions_passed": 4,
+      "scientific_assessor_ast_exact_equal_to_v4": true,
+      "branch_science_helpers_ast_exact_equal_to_v4": true,
+      "fresh_seeds": [
+        98501,
+        98502,
+        98503,
+        98504,
+        98505,
+        98506,
+        98507,
+        98508,
+        98509,
+        98510,
+        98511,
+        98512,
+        98513,
+        98514,
+        98515,
+        98516
+      ],
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_exact_first_write_learning_fitness_branch_v5",
+      "result_root_absent_at_preregistration": true,
+      "claim_boundary": "Preregistration only. Does not reinterpret V4/982xx, assert first-write opportunity prevalence, pass B2-B4, qualify Learning-to-fitness mediation, Selection or catalytic screening, or authorize execution outside a separate governed unit.",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V4-PREINTENT-HASH-SURFACE-AUDIT",
+        "EVID-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR"
+      ]
     }
   ]
 }

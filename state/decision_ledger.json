@@ -3189,6 +3189,17 @@
       ],
       "source_doc": "docs/迭代/v0.329_preintent_world_hash_surface_source-first审查.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PREREGISTRATION",
+      "status": "PREREGISTRATION_COMPLETE_V5_PHASE_CORRECT_PREINTENT_EXECUTION_SEPARATE_UNIT",
+      "decision": "Freeze V5 with fresh 98501..98516, new project-external result root and exact target 060056ce3c61597f9ca60d6abc1e1cc6017942c7fc4848f58bd99ff6e34b58df. Replace only the V4 over-broad pre-intent observer with the target-bound positive physical/world-body allowlist admitted by v0.329. Keep trusted checkpoint/runtime, B0-B5, canonical intent, 128/256 and value-neutral science unchanged. No Simulation in preregistration; no historical seed reuse or reassessment. Formal execution may occur only from this freeze commit in a separate governed round with explicit --max-workers 0 or 16.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PREREGISTRATION",
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V4-PREINTENT-HASH-SURFACE-AUDIT"
+      ],
+      "source_doc": "docs/迭代/v0.330_phase_correct_preintent_projection与fresh_exact_branch预注册.md",
+      "next_experiment_ids": []
     }
   ]
 }

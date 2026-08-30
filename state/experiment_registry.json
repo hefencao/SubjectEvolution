@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4",
+  "active_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -10075,6 +10075,284 @@
         "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V4-PREINTENT-HASH-SURFACE-AUDIT"
       ],
       "result_summary": "v0.329 zero-simulation audit confirms the V4 pre-intent observer is structurally over-broad: full checkpoint minus only SubjectVM includes latent PolicyDecision/last_* diagnostics that may differ before canonical Action manifestation. V4 stays invalid; 982xx stay retired. C1 fresh study-local positive physical projection is admitted; no shared-runtime or science-contract change."
+    },
+    {
+      "id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5",
+      "type": "PREREGISTRATION",
+      "status": "PREREGISTERED_V5_PHASE_CORRECT_PREINTENT_FRESH_TARGET_NO_EXECUTION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze a fresh V5 exact first-write Learning→fitness target after the v0.329 identifiability audit, changing only the study-local pre-intent equality observer from over-broad full-checkpoint subtraction to a target-bound positive physical/world-body allowlist. B0-B5, neural/Learning/value semantics and 128/256 horizons remain unchanged; preregistration runs zero simulations.",
+      "parent_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4",
+      "source_doc": "docs/迭代/v0.330_phase_correct_preintent_projection与fresh_exact_branch预注册.md",
+      "stop_conditions": [
+        "Do not modify, resume, rerun or reassess frozen v1/v2/v3/v4 studies or any 979xx/980xx/981xx/982xx artifact.",
+        "Do not change shared runtime, SubjectVM neural/Learning/value/reward/fitness semantics, trusted clone behavior, B0-B5, canonical intent signature or 128/256 horizons in this preregistration unit.",
+        "Use only fresh 98501..98516 in two fixed 8-seed cohorts; preregistration runs zero simulations and the V5 project-external result root must remain absent.",
+        "The frozen target binds 52 exact source identities, including the exact positive pre-intent allowlist; any post-freeze source drift fails closed.",
+        "Formal execution and single-use raw-only assessment require a separate governed round from the target-freeze commit with explicit --max-workers 0 or 16."
+      ],
+      "support_conditions": [
+        "v0.329 zero-simulation source audit identified the V4 full-checkpoint-minus-SubjectVM pre-intent observer as structurally phase-overbroad and admitted only a fresh study-local positive allowlist replacement; historical 982xx remain invalid and unreassessed.",
+        "V5 scientific assessor functions and first-write/branch science helpers are AST exact-equal to V4; scientific constants, B0-B5 and 128/256 horizons are exact-equal.",
+        "V5 synthetic/mechanical test_contract passes 25/25 without Simulation instantiation, including four positive-projection phase/sensitivity regressions plus cumulative-tick detector and close-before-rename regressions.",
+        "98501..98516 fresh-token/path/bounded-manifest audit is zero and the V5 result root is absent; rejected 983xx/984xx candidates are not part of the frozen panel.",
+        "Frozen target canonical identity 060056ce3c61597f9ca60d6abc1e1cc6017942c7fc4848f58bd99ff6e34b58df binds 52 unique source identities and runtime baseline version 0.263.0."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "protocol": {
+        "mode": "fresh-exact-first-write-learning-fitness-branch-v5-phase-correct-preintent-preregistration",
+        "parent_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4",
+        "runtime_baseline_version": "0.263.0",
+        "target_path": "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v5/target.json",
+        "target_identity": "060056ce3c61597f9ca60d6abc1e1cc6017942c7fc4848f58bd99ff6e34b58df",
+        "target_file_sha256": "f8b64fcea26d3ec09f14aa44ec9182838a8eb22fba528af2ceaa2f96b1d1d754",
+        "source_identity_count": 52,
+        "fresh_seeds": [
+          98501,
+          98502,
+          98503,
+          98504,
+          98505,
+          98506,
+          98507,
+          98508,
+          98509,
+          98510,
+          98511,
+          98512,
+          98513,
+          98514,
+          98515,
+          98516
+        ],
+        "cohorts": {
+          "A": [
+            98501,
+            98502,
+            98503,
+            98504,
+            98505,
+            98506,
+            98507,
+            98508
+          ],
+          "B": [
+            98509,
+            98510,
+            98511,
+            98512,
+            98513,
+            98514,
+            98515,
+            98516
+          ]
+        },
+        "source_search_ticks": 128,
+        "branch_followup_ticks": 256,
+        "initial_entities": 24,
+        "max_entities": 64,
+        "thought_event_capacity_per_subject": 64,
+        "thought_event_retention_ticks": 48,
+        "preregistration_simulation_runs": 0,
+        "synthetic_and_finalization_tests_passed": 25,
+        "positive_preintent_projection_regressions_passed": 4,
+        "scientific_assessor_ast_exact_equal_to_v4": true,
+        "branch_science_helpers_ast_exact_equal_to_v4": true,
+        "scientific_contract_changed_from_v4": false,
+        "shared_runtime_change": false,
+        "observer_feedback_to_subject": false,
+        "designer_fitness_or_reward": false,
+        "new_neural_capability": false,
+        "v1_979xx_reuse_authorized": false,
+        "v2_980xx_reuse_authorized": false,
+        "v3_981xx_reuse_authorized": false,
+        "v4_982xx_reuse_authorized": false,
+        "fresh_seed_audit": {
+          "git_tracked_token_collisions": 0,
+          "external_result_path_collisions": 0,
+          "external_small_text_collisions": 0,
+          "all_candidate_seeds_unused": true,
+          "rejected_candidate_ranges": [
+            "98301..98316: tracked token collision at 98303",
+            "98401..98416: tracked token collision at 98404"
+          ]
+        },
+        "clone_parity_baseline": {
+          "engineering_version": "0.263.0",
+          "repair_evidence_id": "EVID-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR",
+          "checkpoint_replay_passed": 4,
+          "full_validation_status": "COMPLETE_PASSED",
+          "full_validation_source_tree_sha256": "c2b051c4ed9a48898b8f039c35ccebb25ac0f00c08729b7de4bd48e943304057",
+          "full_validation_core_test_file_count": 277,
+          "full_validation_batches": "60/60",
+          "checkpoint_schema_changed": false,
+          "neural_or_learning_semantics_changed": false,
+          "v3_981xx_reassessment_authorized": false,
+          "v4_982xx_reassessment_authorized": false
+        },
+        "first_write_observer": {
+          "surface": "whole-world-tick cumulative feedback-plasticity accounting delta + exact pre/post stable-owner learned-state difference",
+          "last_feedback_plasticity_batch_forbidden": true,
+          "accounting_regression_fails_closed": true,
+          "accounting_write_without_recoverable_owner_fails_closed": true,
+          "unaccounted_learned_state_change_is_not_first_write": true
+        },
+        "preintent_world_body_projection": {
+          "schema": "se-exact-branch-preintent-physical-world-body-v1",
+          "positive_allowlist": true,
+          "full_checkpoint_subtraction_forbidden": true,
+          "top_level_owners": [
+            "tick",
+            "entities",
+            "environment",
+            "information",
+            "signal_scheduler",
+            "spatial",
+            "social",
+            "subjects"
+          ],
+          "entity_array_fields": [
+            "entity_id",
+            "alive",
+            "x",
+            "y",
+            "vx",
+            "vy",
+            "energy",
+            "integrity",
+            "oxygenation",
+            "tissue_condition",
+            "structure_condition",
+            "metabolic_fatigue",
+            "mobilization_messenger",
+            "maintenance_messenger",
+            "messenger_precursor",
+            "physiology_sensor_multiplier",
+            "material",
+            "information_store",
+            "fertility",
+            "age",
+            "generation",
+            "lineage_id",
+            "primary_subject_id",
+            "lineage_subject_id",
+            "genotype",
+            "working_memory_capacity",
+            "knowledge_capacity_bytes",
+            "relation_capacity",
+            "knowledge_attention_capacity",
+            "harvested_energy_total",
+            "shared_energy_received_total",
+            "recent_contest_pressure"
+          ],
+          "optional_entity_array_fields": [
+            "resource_store"
+          ],
+          "entity_scalar_fields": [
+            "next_entity_id",
+            "free_slots",
+            "free_slot_version"
+          ],
+          "entity_cognitive_fields_excluded": [
+            "memory",
+            "working_memory_q",
+            "working_memory_previous_observation_q"
+          ],
+          "spatial_fields": [
+            "grid_x",
+            "grid_y",
+            "width",
+            "height",
+            "periodic",
+            "sorted_entity_indices",
+            "cell_starts",
+            "cell_sizes",
+            "entity_cells"
+          ],
+          "social_array_fields": [
+            "target",
+            "effective_capacity",
+            "trust",
+            "familiarity",
+            "last_interaction",
+            "last_decay_tick",
+            "interest_given",
+            "interest_received",
+            "interest_window_start",
+            "interest_knowledge_value",
+            "interest_knowledge_evidence",
+            "interest_knowledge_window_start",
+            "group_id",
+            "group_age",
+            "group_dir_x",
+            "group_dir_y"
+          ],
+          "social_scalar_fields": [
+            "group_labels_dirty",
+            "last_group_update_tick",
+            "next_group_decay_due_tick",
+            "last_group_update_reason",
+            "last_group_dirty_reason"
+          ],
+          "whole_owner_snapshots": [
+            "environment",
+            "information",
+            "signal_scheduler",
+            "subjects"
+          ],
+          "forbidden_surfaces": [
+            "subject_vm",
+            "knowledge",
+            "last_*",
+            "control_arbiter",
+            "group_label_planner",
+            "evolution_progress",
+            "diagnostics",
+            "accounting/counters"
+          ],
+          "trusted_checkpoint_semantics_changed": false,
+          "B2_manifestation_definition_changed": false
+        },
+        "qualification_contract": {
+          "B0": "exact branch boundary and treatment owner integrity; first-write world tick detected from cumulative accounting and treated owner set recovered from exact persistent learned-state change",
+          "B1": "source/learned/neutral clones exact before intervention; neutral changes only treated learned arrays to pre-write state; future Learning remains enabled",
+          "B2": "first post-branch GLOBAL CANONICAL INTENT divergence only; resolution-only excluded; divergent owners nonempty subset of treated owners",
+          "B3": "same B2 owner reproduction-relevant body/policy difference; indirect ordinary Action routes allowed",
+          "B4": "same B2 owner exact accepted-parent difference; cross-owner stitching forbidden",
+          "B5": "both fresh cohorts require >=1 evaluable and >=1 identified; any invalid seed fails closed panel"
+        },
+        "execution_contract": {
+          "seed_process_isolation": true,
+          "max_workers_allowed": [
+            0,
+            16
+          ],
+          "max_workers_zero_semantics": "auto=min(16,cpu_count,seed_count)",
+          "worker_count_scientific_identity": false,
+          "partial_resume_or_rerun": false,
+          "runner_assesses_science": false,
+          "independent_raw_only_assessment": true,
+          "single_use_result_root": true,
+          "first_child_failure_terminates_active_children": true,
+          "finalization_order": "close-all-simulation-writers-before-atomic-partial-to-final-rename",
+          "close_failure_keeps_partial_and_forbids_final": true,
+          "result_subdir": "subject_vm_exact_first_write_learning_fitness_branch_v5"
+        },
+        "selection_gate_status": "HOLD_V5_EXACT_BRANCH_EXECUTION_PENDING",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "EXECUTE_FRESH_EXACT_FIRST_WRITE_BRANCH_LEARNING_FITNESS_MEDIATION_V5"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PREREGISTRATION"
+      ],
+      "result_summary": "PREREGISTERED_ONLY; V5 freezes fresh 98501..98516 with target-bound phase-correct positive pre-intent projection, 52 source identities, synthetic/mechanical 25/25 and simulation=0. No Learning→fitness/Selection/catalytic result exists before separate execution."
     }
   ]
 }

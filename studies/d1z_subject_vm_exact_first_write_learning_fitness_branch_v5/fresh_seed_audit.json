@@ -1,0 +1,36 @@
+{
+  "schema": "se-fresh-seed-audit-v5",
+  "candidate_seeds": [
+    98501,
+    98502,
+    98503,
+    98504,
+    98505,
+    98506,
+    98507,
+    98508,
+    98509,
+    98510,
+    98511,
+    98512,
+    98513,
+    98514,
+    98515,
+    98516
+  ],
+  "collisions": [],
+  "all_candidate_seeds_unused": true,
+  "audit_method": "exact independent five-digit token scan over Git-tracked authority at clean HEAD 09e2ad9e plus bounded external result path / shallow small-manifest scan; SHA-hex substrings are not integer-token collisions",
+  "external_result_path_hits": 0,
+  "external_small_manifest_hits": 0,
+  "rejected_candidate_history": [
+    {
+      "range": "98301..98316",
+      "reason": "98303 already appears as a real Git-tracked numeric token in docs/迭代/v0.60/D3F_SUPPLIED_RESULTS.json; entire candidate block abandoned before study creation"
+    }
+  ],
+  "v1_979xx_reuse_forbidden": true,
+  "v2_980xx_reuse_forbidden": true,
+  "v3_981xx_reuse_forbidden": true,
+  "v4_982xx_reuse_forbidden": true
+}
