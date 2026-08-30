@@ -1653,7 +1653,7 @@ def test_exact_first_write_learning_fitness_v4_preintent_hash_audit_remains_froz
     assert decisions[audit_dec]["source_doc"]==source and audit_dec in manifest["active_decision_ids"]
 
 
-def test_exact_first_write_learning_fitness_v5_panel_is_active_and_qualified() -> None:
+def test_exact_first_write_learning_fitness_v5_panel_remains_frozen_qualified_parent() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
@@ -1675,9 +1675,6 @@ def test_exact_first_write_learning_fitness_v5_panel_is_active_and_qualified() -
     panel_dec=f"DEC-{exp_id}-PANEL"
     next_p0="SELECTION_INTEGRATED_COLOCALIZATION_SOURCE_FIRST_REVIEW_AFTER_LEARNING_FITNESS_QUALIFICATION"
     exp=experiments[exp_id]
-    assert manifest["active_experiment_id"]==exp_id==experiments_doc["active_experiment_id"]
-    assert manifest["active_task"]["id"]==exp_id and manifest["active_task"]["status"]==exp["status"]
-    assert manifest["active_iteration_source"]==source==exp["source_doc"]
     assert exp["status"]=="COMPLETE_EXACT_FIRST_WRITE_LEARNING_TO_FITNESS_DEVELOPMENT_QUALIFIED_REPEATABLE_ACROSS_FRESH_COHORTS"
     assert exp["type"]=="EXPERIMENT" and exp["evidence_class"]=="DEVELOPMENT_PROBE"
     assert exp["new_mechanism"] is False and exp["parent_experiment_id"]==parent
@@ -1757,15 +1754,86 @@ def test_exact_first_write_learning_fitness_v5_panel_is_active_and_qualified() -
     assert result_doc in evidence[panel_evid]["artifacts"]
     assert decisions[panel_dec]["status"]=="EXACT_FIRST_WRITE_LEARNING_TO_FITNESS_DEVELOPMENT_QUALIFIED_SELECTION_INTEGRATED_COLOCALIZATION_REVIEW_REQUIRED"
     assert decisions[panel_dec]["source_doc"]==source and panel_dec in manifest["active_decision_ids"]
-    issue=next(x for x in hypotheses["issues"] if x["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_LEARNING_TO_FITNESS_MEDIATION_QUALIFIED_SELECTION_INTEGRATED_COLOCALIZATION_REVIEW_REQUIRED"
-    by={x["id"]:x for x in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="V5_FIRST_WRITE_OPPORTUNITY_14_OF_16_MEDIATION_RECURRENT"
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="V5_SAME_OWNER_LEARNING_TO_FITNESS_MEDIATION_QUALIFIED_NO_NEW_NEURAL_OWNER"
-    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="VALUE_NEUTRAL_V5_MEDIATION_QUALIFIED_NO_DIRECTIONAL_FITNESS_REWARD"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_INTEGRATED_HERITABLE_STRUCTURE_COLOCALIZATION_REQUIRED"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="V5_EXACT_BRANCH_IDENTIFIABILITY_QUALIFIED_ZERO_INVALID"
 
+
+
+def test_selection_integrated_colocalization_source_review_is_active() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    exp_id="SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW"
+    evid_id="EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW"
+    dec_id="DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW"
+    source="docs/迭代/v0.332_Selection_integrated_colocalization_source-first审查.md"
+    next_p0="PREREGISTER_FRESH_RANDOMIZED_STRUCTURE_HEREDITY_EXACT_FIRST_WRITE_SELECTION_COLOCALIZATION"
+    exp=experiments[exp_id]
+    assert experiments_doc["active_experiment_id"]==exp_id==manifest["active_experiment_id"]
+    assert manifest["active_task"]["id"]==exp_id and manifest["active_task"]["status"]==exp["status"]
+    assert manifest["active_iteration_source"]==source==exp["source_doc"]
+    assert exp["type"]=="CONTRACT_AUDIT" and exp["evidence_class"]=="CONTRACT_REVIEW"
+    assert exp["status"]=="COMPLETE_SOURCE_REVIEW_HIERARCHICAL_STRUCTURE_ACF_EXACT_FIRST_WRITE_COLOCALIZATION_PREREGISTRATION_ALLOWED"
+    assert exp["new_mechanism"] is False
+    pr=exp["protocol"]
+    assert pr["runtime_baseline_version"]=="0.263.0" and pr["simulation_runs_authorized"]==0
+    assert pr["historical_raw_reassessment_authorized"] is False and pr["shared_runtime_change"] is False and pr["new_runtime_mechanism_authorized"] is False
+    hb=pr["historical_boundaries"]
+    assert hb["v0313_chronic_learning_necessity"].startswith("FROZEN_NOT_QUALIFIED_0_OF_24_DELTAL_H")
+    assert hb["v0331_event_anchored_owner_mediation"].startswith("DEVELOPMENT_QUALIFIED_14_EVALUABLE_2_IDENTIFIED_0_INVALID")
+    assert hb["treatment_equivalence"] is False
+    cv=pr["candidate_verdicts"]
+    assert cv["C0_STITCH_V5_WITH_HISTORICAL_ACF"].startswith("REJECTED")
+    assert cv["C2_CENSOR_PRIMARY_ACF_BY_MEDIATION_OPPORTUNITY"]=="REJECTED_POST_TREATMENT_SELECTION"
+    assert cv["C3_SELECT_HISTORICAL_FAVORABLE_PAIRS_OR_V5_WITNESSES"]=="REJECTED_OUTCOME_ADAPTIVE_SELECTION"
+    assert cv["C4_ACQUIRED_STATE_HEREDITY_OR_REPRODUCTION_SPECIFIC_MECHANISM"].startswith("REJECTED")
+    assert cv["C5_HIERARCHICAL_ACF_HEREDITY_PLUS_EXACT_FIRST_WRITE_COLOCALIZATION"]=="ADMITTED_NEXT_DESIGN_FAMILY"
+    assert pr["admitted_future_design"]=="RANDOMIZED_STRUCTURE_HEREDITY_EXACT_FIRST_WRITE_SELECTION_COLOCALIZATION"
+    primary=pr["primary_selection_layer"]
+    assert primary["cells"]==["H1_EXACT_PARENT_STRUCTURE_IDENTITY_HEREDITY","H0_FUNCTIONAL_NEUTRAL_REPLACEMENT"]
+    assert primary["ordinary_learning_enabled_both_cells"] is True
+    assert primary["fitness_endpoint"]=="generation>=1 parent accepted reproduction by randomized founder treatment structure lineage"
+    assert primary["all_predeclared_blocks_in_primary_ITT"] is True
+    assert primary["realized_learning_or_mediation_opportunity_primary_censor"] is False
+    assert primary["world_block_independent_unit"] is True and primary["within_world_pairs_clustered"] is True
+    med=pr["mediation_layer"]
+    assert med["owner_key"]=="stable entity_id + subject_id"
+    assert med["owner_generation_requirement"].startswith("generation>=1")
+    assert "owner-lifetime first learned-write" in med["anchor"]
+    assert med["no_skip_unbranchable_first_event"] is True
+    assert med["outside_side_same_tick_writes_neutralized"] is False
+    assert med["future_learning_enabled_both_branches"] is True and med["trusted_clone_required"] is True
+    assert med["phase_correct_preintent_projection_required"] is True and med["B4_must_be_within_primary_endpoint"] is True
+    assert med["opportunity_or_no_witness_never_censors_primary_block"] is True
+    orient=pr["structure_oriented_mediation"]
+    assert orient["owner_orientation"]=="S1=+1; S2=-1"
+    assert orient["M"]=="owner_orientation * branch_B4_direction"
+    assert orient["witness_alignment"]=="sign(M)==sign(C_H1 for the owner cohort)"
+    assert orient["designer_positive_fitness_direction_assumed"] is False
+    gate=pr["minimum_future_qualification_logic"]
+    assert gate["same_exact_pair_required_across_all_gates"] is True
+    assert gate["primary_ACF_recurrence_both_cohorts"] is True and gate["identity_heredity_contribution_both_cohorts"] is True
+    assert "each cohort has >=1 valid generation>=1 B0-B4 witness" in gate["exact_learning_fitness_colocalization"]
+    assert gate["mediation_opportunity_rate"]=="DESCRIPTIVE_ONLY_NO_PRIMARY_CENSOR" and gate["historical_effect_magnitude_threshold"] is None
+    claim=pr["claim_boundary"]
+    assert "whole-life Learning write cut necessarily reduces or eliminates ACF" in claim["does_not_support"]
+    assert "acquired learned-state heredity" in claim["does_not_support"]
+    assert pr["selection_gate_status"]=="HOLD_FRESH_INTEGRATED_COLOCALIZATION_PREREGISTRATION_REQUIRED"
+    assert pr["catalytic_screening_status"]=="HOLD_SELECTION_GATE_OPEN" and pr["next_p0"]==next_p0
+    assert evidence[evid_id]["status"]=="COMPLETE_SOURCE_REVIEW_HIERARCHICAL_STRUCTURE_ACF_EXACT_FIRST_WRITE_COLOCALIZATION_ADMITTED"
+    assert evidence[evid_id]["simulation_runs"]==0 and evidence[evid_id]["historical_raw_reassessment"] is False and evidence[evid_id]["new_mechanism"] is False
+    assert evidence[evid_id]["historical_chronic_DeltaL_H_negative_reinterpreted"] is False
+    assert decisions[dec_id]["status"]=="SOURCE_REVIEW_COMPLETE_FRESH_HIERARCHICAL_SELECTION_COLOCALIZATION_PREREGISTRATION_AUTHORIZED"
+    assert decisions[dec_id]["source_doc"]==source and dec_id in manifest["active_decision_ids"]
+    issue=next(x for x in hypotheses["issues"] if x["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
+    assert issue["status"]=="ACTIVE_INTEGRATED_STRUCTURE_ACF_EXACT_FIRST_WRITE_COLOCALIZATION_PREREGISTRATION_REQUIRED"
+    by={x["id"]:x for x in issue["competing_explanations"]}
+    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="INTEGRATED_DESIGN_ADMITTED_ALL_BLOCK_PRIMARY_MEDIATION_OPPORTUNITY_NONCENSORING"
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_STRUCTURE_HEREDITY_AND_LEARNING_FITNESS_OWNERS_ADEQUATE_FOR_INTEGRATED_DESIGN"
+    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="VALUE_NEUTRAL_STRUCTURE_ORIENTED_MEDIATION_NO_DESIGNER_POSITIVE_FITNESS_DIRECTION"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_FRESH_SAME_PAIR_ACF_HEREDITY_LEARNING_COLOCALIZATION_REQUIRED"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="INTEGRATED_COLOCALIZATION_ESTIMAND_SOURCE_IDENTIFIED_PREREGISTRATION_REQUIRED"
 
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:

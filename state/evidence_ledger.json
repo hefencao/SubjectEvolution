@@ -5543,6 +5543,33 @@
         "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL",
         "EVID-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW",
+      "experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW",
+      "class": "CONTRACT_REVIEW",
+      "status": "COMPLETE_SOURCE_REVIEW_HIERARCHICAL_STRUCTURE_ACF_EXACT_FIRST_WRITE_COLOCALIZATION_ADMITTED",
+      "summary": "Source review distinguishes the frozen historical whole-life Learning-cut necessity estimand from V5 event-anchored same-owner causal contribution and admits a fresh integrated design that keeps randomized structure ACF all-block ITT primary while nesting prespecified generation>=1 treatment-lineage exact first-write branches as non-censoring, structure-oriented mediation gates.",
+      "artifacts": [
+        "docs/迭代/v0.332_Selection_integrated_colocalization_source-first审查.md",
+        "docs/迭代/v0.331_exact_first_write_branch_v5_Learning_to_fitness资格结果.md",
+        "docs/迭代/v0.314_Learning_to_fitness_owner_mediation_source-first审查.md",
+        "docs/迭代/v0.313_Selection_joint_mediation_2x2资格结果.md",
+        "docs/迭代/v0.311_Selection_joint_mediation_owner_source-first审查.md"
+      ],
+      "result": "simulation=0; no historical raw reassessment; no shared-runtime change; fresh randomized-structure-heredity exact-first-write Selection co-localization preregistration allowed; Selection/catalytic remain HOLD.",
+      "simulation_runs": 0,
+      "historical_raw_reassessment": false,
+      "shared_runtime_change": false,
+      "new_mechanism": false,
+      "historical_chronic_DeltaL_H_negative_reinterpreted": false,
+      "claim_boundary": "Contract/source review only. No Selection qualification, no catalytic start, no historical panel rescue, no whole-life Learning necessity claim and no new neural/reward/fitness mechanism.",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PANEL",
+        "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
+        "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW"
+      ]
     }
   ]
 }

@@ -66,14 +66,14 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5",
-    "type": "EXPERIMENT",
-    "status": "COMPLETE_EXACT_FIRST_WRITE_LEARNING_TO_FITNESS_DEVELOPMENT_QUALIFIED_REPEATABLE_ACROSS_FRESH_COHORTS",
-    "purpose": "V5 exact first-write same-owner Learning→fitness mediation is development-qualified across both fresh cohorts (14 evaluable, 2 identified, 0 invalid) with no directional fitness benefit claim. Selection remains HOLD until a new fresh integrated co-localization contract connects this bridge to randomized heritable natural-structure fitness effects; catalytic remains HOLD."
+    "id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW",
+    "type": "CONTRACT_AUDIT",
+    "status": "COMPLETE_SOURCE_REVIEW_HIERARCHICAL_STRUCTURE_ACF_EXACT_FIRST_WRITE_COLOCALIZATION_PREREGISTRATION_ALLOWED",
+    "purpose": "Zero-simulation source review preserves the frozen v0.313 chronic-Learning necessity negative and admits a distinct fresh hierarchical Selection estimand: all-block randomized structure ACF with H1/H0 identity heredity plus same-pair generation>=1 structure-oriented exact first-write Learning→fitness mediation gates. No new mechanism; Selection/catalytic HOLD."
   },
-  "active_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.331_exact_first_write_branch_v5_Learning_to_fitness资格结果.md",
+  "active_iteration_source": "docs/迭代/v0.332_Selection_integrated_colocalization_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -295,7 +295,8 @@
     "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PANEL",
     "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V4-PREINTENT-HASH-SURFACE-AUDIT",
     "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PREREGISTRATION",
-    "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PANEL"
+    "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PANEL",
+    "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

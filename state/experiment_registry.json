@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -10463,6 +10463,151 @@
         "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PANEL"
       ],
       "result_summary": "V5 exact single-use panel is development-qualified for same-owner Learning→fitness mediation: 16/16 final, 14 evaluable, 2 identified, 0 invalid; A=1/6 and B=1/8 identified/evaluable, both cohorts supported. Witness B4 directions are opposite, so the claim is causal reproductive-contribution change rather than designer-aligned benefit. Selection/catalytic remain HOLD pending fresh integrated heritable-structure co-localization source review."
+    },
+    {
+      "id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW",
+      "type": "CONTRACT_AUDIT",
+      "status": "COMPLETE_SOURCE_REVIEW_HIERARCHICAL_STRUCTURE_ACF_EXACT_FIRST_WRITE_COLOCALIZATION_PREREGISTRATION_ALLOWED",
+      "evidence_class": "CONTRACT_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Source-first review after V5 exact first-write Learning→fitness qualification to define a fresh integrated Selection estimand that co-localizes randomized heritable natural-structure descendant-reproductive ACF with same-treatment-lineage exact first-write Learning causal contribution, without post-treatment censoring, historical evidence stitching or new neural/value/fitness mechanisms.",
+      "parent_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5",
+      "source_doc": "docs/迭代/v0.332_Selection_integrated_colocalization_source-first审查.md",
+      "stop_conditions": [
+        "Simulation runs=0; do not run or reassess v0.313 974xx..977xx or V5 985xx raw in this review.",
+        "Do not substitute V5 positive evidence into historical chronic whole-life DeltaL_H; v0.313 0/24 Learning-contribution recurrence remains frozen unchanged.",
+        "Do not select future structure pairs, sides, worlds, seeds, horizon, effect floor or panel size from historical ACF pairs, J pair, V5 witnesses, rates or timing.",
+        "Do not use realized Learning/mediation/reproduction opportunity to censor primary randomized ACF blocks.",
+        "Do not introduce acquired learned-state heredity, reproduction-specific reward/value/selector, pair-specific neural capability or shared-runtime mechanism.",
+        "Selection and catalytic remain HOLD until a separately frozen fresh integrated target is executed and qualified."
+      ],
+      "support_conditions": [
+        "v0.308-v0.313 already provide outcome-independent structure/world/assignment randomization, all-block ACF, stable founder treatment-lineage fitness accounting and identity-specific functional-neutral H-off control.",
+        "v0.331 independently development-qualifies exact first-write same-owner Learning→accepted-reproductive-contribution mediation across two fresh cohorts with 0 invalid seeds and no directional reward claim.",
+        "v0.314 predeclared that owner mediation may gate Selection claims but cannot censor primary blocks and cannot alone close Selection; it must co-localize with randomized heritable natural-structure fitness effect in a fresh integrated contract.",
+        "V5 exact branch treatment is event-anchored and leaves future Learning enabled; historical L0 is chronic whole-life write cut, so the two are distinct estimands rather than contradictory results.",
+        "Existing runtime owners are sufficient: stable SubjectVM structure heredity, newborn learned-state reset, cumulative write accounting, stable owner identity, trusted clone, scoped learned-array intervention, ordinary policy/world/reproduction and exact last_birth_allocation."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "protocol": {
+        "mode": "selection-integrated-colocalization-source-first-review-only",
+        "parent_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5",
+        "runtime_baseline_version": "0.263.0",
+        "simulation_runs_authorized": 0,
+        "historical_raw_reassessment_authorized": false,
+        "shared_runtime_change": false,
+        "new_runtime_mechanism_authorized": false,
+        "historical_boundaries": {
+          "v0313_chronic_learning_necessity": "FROZEN_NOT_QUALIFIED_0_OF_24_DELTAL_H_RECURRENCE_NO_REASSESSMENT",
+          "v0331_event_anchored_owner_mediation": "DEVELOPMENT_QUALIFIED_14_EVALUABLE_2_IDENTIFIED_0_INVALID_BOTH_COHORTS",
+          "treatment_equivalence": false,
+          "old_L0": "feedback-plasticity writes disabled for entire 256-tick arm",
+          "V5_neutral": "restore only exact first natural learned write; future Learning enabled in both branches"
+        },
+        "candidate_verdicts": {
+          "C0_STITCH_V5_WITH_HISTORICAL_ACF": "REJECTED_NOT_FRESH_INTEGRATED_TREATMENT_IDENTITY",
+          "C1_RERUN_OLD_2X2_PLUS_SEPARATE_V5": "REJECTED_AS_NEXT_P0_STILL_NOT_COLOCALIZED_AND_TREATMENTS_DIFFER",
+          "C2_CENSOR_PRIMARY_ACF_BY_MEDIATION_OPPORTUNITY": "REJECTED_POST_TREATMENT_SELECTION",
+          "C3_SELECT_HISTORICAL_FAVORABLE_PAIRS_OR_V5_WITNESSES": "REJECTED_OUTCOME_ADAPTIVE_SELECTION",
+          "C4_ACQUIRED_STATE_HEREDITY_OR_REPRODUCTION_SPECIFIC_MECHANISM": "REJECTED_WRONG_MECHANISM_AND_CLAIM",
+          "C5_HIERARCHICAL_ACF_HEREDITY_PLUS_EXACT_FIRST_WRITE_COLOCALIZATION": "ADMITTED_NEXT_DESIGN_FAMILY",
+          "C6_BRANCH_MEDIATION_IN_BOTH_H1_AND_H0": "HOLD_STRONGER_OPTIONAL_FOLLOWUP_NOT_MINIMUM_CURRENT_BLOCKER",
+          "C7_CHRONIC_L0_AS_REQUIRED_NEW_PRIMARY_GATE": "HOLD_HISTORICAL_STRONGER_SUBCLAIM_NOT_REQUIRED_FOR_NEW_EVENT_ANCHORED_CLAIM"
+        },
+        "admitted_future_design": "RANDOMIZED_STRUCTURE_HEREDITY_EXACT_FIRST_WRITE_SELECTION_COLOCALIZATION",
+        "primary_selection_layer": {
+          "structure_panel": "fresh role-neutral natural SubjectVM structures with exact structural_array_names replay",
+          "world_contexts": "fresh independent world blocks with reciprocal A/B structure assignment",
+          "cells": [
+            "H1_EXACT_PARENT_STRUCTURE_IDENTITY_HEREDITY",
+            "H0_FUNCTIONAL_NEUTRAL_REPLACEMENT"
+          ],
+          "ordinary_learning_enabled_both_cells": true,
+          "fitness_endpoint": "generation>=1 parent accepted reproduction by randomized founder treatment structure lineage",
+          "D": "(W(S1)-W(S2))/(W(S1)+W(S2)); zero denominator contributes 0",
+          "C_H1": "reciprocal-assignment average structure fitness contrast under exact identity heredity",
+          "C_H0": "reciprocal-assignment average structure fitness contrast under functional-neutral identity replacement",
+          "DeltaH": "C_H1-C_H0",
+          "primary_acf_recurrence": "cohort A/B C_H1 both nonzero same sign",
+          "identity_heredity_contribution": "cohort A/B DeltaH nonzero and aligned with corresponding C_H1",
+          "all_predeclared_blocks_in_primary_ITT": true,
+          "realized_learning_or_mediation_opportunity_primary_censor": false,
+          "world_block_independent_unit": true,
+          "within_world_pairs_clustered": true
+        },
+        "mediation_layer": {
+          "scope": "all preregistered focal structure pairs and both structure sides in H1 trajectories; subset only if prereg rule is outcome-independent and claim is correspondingly narrowed",
+          "owner_key": "stable entity_id + subject_id",
+          "owner_generation_requirement": "generation>=1 to match primary accepted-parent fitness endpoint",
+          "structure_identity_requirement": "current owner structural hash equals exact inherited H1 treatment structure identity",
+          "anchor": "earliest generation>=1 owner-lifetime first learned-write event for the preregistered structure side",
+          "no_skip_unbranchable_first_event": true,
+          "same_side_multiowner_event_treatment": "all same-side owners having their lifetime-first write on the anchor tick",
+          "outside_side_same_tick_writes_neutralized": false,
+          "neutral_intervention": "restore treated same-side owners learned arrays to exact pre-write arrays only",
+          "future_learning_enabled_both_branches": true,
+          "trusted_clone_required": true,
+          "phase_correct_preintent_projection_required": true,
+          "B2": "first global canonical-intent divergence is a nonempty subset of treated owners",
+          "B3": "same stable owner reproduction-relevant trajectory differs",
+          "B4": "same stable owner exact accepted reproduction differs via last_birth_allocation",
+          "B4_must_be_within_primary_endpoint": true,
+          "opportunity_or_no_witness_never_censors_primary_block": true
+        },
+        "structure_oriented_mediation": {
+          "pair_orientation": "frozen structure identity/hash/index order, never outcome-selected",
+          "owner_orientation": "S1=+1; S2=-1",
+          "branch_B4_direction": "learned accepted/neutral not=+1; neutral accepted/learned not=-1",
+          "M": "owner_orientation * branch_B4_direction",
+          "witness_alignment": "sign(M)==sign(C_H1 for the owner cohort)",
+          "designer_positive_fitness_direction_assumed": false
+        },
+        "minimum_future_qualification_logic": {
+          "same_exact_pair_required_across_all_gates": true,
+          "primary_ACF_recurrence_both_cohorts": true,
+          "identity_heredity_contribution_both_cohorts": true,
+          "exact_learning_fitness_colocalization": "each cohort has >=1 valid generation>=1 B0-B4 witness for same pair within endpoint and structure-oriented M aligned with cohort C_H1",
+          "mediation_opportunity_rate": "DESCRIPTIVE_ONLY_NO_PRIMARY_CENSOR",
+          "historical_effect_magnitude_threshold": null,
+          "panel_recurrence": "each independent fresh natural structure panel must contain >=1 fully integrated identified pair; exact numeric panel count deferred to preregistration"
+        },
+        "claim_boundary": {
+          "future_pass_supports": "heritable natural structure randomized descendant-fitness ACF with exact identity-heredity dependence that contains recurrent same-pair/same-lineage/endpoint-aligned exact first-write Learning causal contribution",
+          "does_not_support": [
+            "whole-life Learning write cut necessarily reduces or eliminates ACF",
+            "acquired learned-state heredity",
+            "context-universal structure ranking",
+            "de-novo mutation enrichment or fixation",
+            "Value/Goal/general solver",
+            "catalytic end-state"
+          ]
+        },
+        "future_numeric_contract_status": "UNFROZEN_FRESH_PREREGISTRATION_MUST_USE_INDEPENDENT_IDENTIFIABILITY_AND_EXECUTION_RATIONALE_NOT_HISTORICAL_OUTCOMES",
+        "execution_boundary": {
+          "process_isolation_required": true,
+          "max_workers_allowed": [
+            0,
+            16
+          ],
+          "worker_count_scientific_identity": false
+        },
+        "selection_gate_status": "HOLD_FRESH_INTEGRATED_COLOCALIZATION_PREREGISTRATION_REQUIRED",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "PREREGISTER_FRESH_RANDOMIZED_STRUCTURE_HEREDITY_EXACT_FIRST_WRITE_SELECTION_COLOCALIZATION"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW"
+      ],
+      "result_summary": "Zero-simulation source review keeps v0.313 chronic-Learning necessity negative frozen and treats V5 exact-first-write mediation as a distinct event-level contribution. A fresh hierarchical Selection family is admitted: all-block randomized natural-structure ACF under H1/H0 identity heredity plus prespecified generation>=1 treatment-lineage owner-lifetime-first-write exact branches; same exact pair must show ACF recurrence, heredity contribution and structure-oriented B4 mediation recurrence across fresh cohorts. Selection/catalytic remain HOLD.",
+      "development_seeds": [],
+      "fresh_seeds": [],
+      "next_experiment_ids": []
     }
   ]
 }
