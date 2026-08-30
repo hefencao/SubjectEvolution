@@ -1,0 +1,626 @@
+# Subject Graph / Heritable Ownership Architecture Alignment
+
+> 状态：**长期架构 authority / 当前重点设计 / 不构成实现准入**
+> 语言权威：zh-CN
+> 关联 Genome owner：`SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md`
+
+## 0. 这份文件解决什么问题
+
+当前 SubjectVM 已经是一张统一、固定容量、实体本地的 node/edge graph。节点/边结构可遗传，lifetime learned delta 不遗传；generic topology、feedback ingress、modulation、eligibility 又分别有自己的结构字段与演化 owner。
+
+近期 Selection 证据链进一步暴露了一个架构问题：
+
+- ordinary lifetime Learning 可以成立；
+- capability-qualified exact-heredity reproductive leverage 也可以成立；
+- all-pair prospective integrated panel仍显示 **Learning-active structure 与 Selection-active structure 不稳定共位**；
+- local-activity credit 会产生大量 persistent writes，但其中很多不改变 canonical policy intent。
+
+这不是本文件用来“证明新机制必须实现”的证据；近期科学链始终应优先使用更便宜的 existing-owner diagnostics。这里仅说明长期架构不应继续默认：
+
+> “多个相互独立的结构字段随机拼起来，最终自然会形成稳定的执行/写入责任共同体。”
+
+因此这里记录一个更一般的候选自由度：**heritable ownership organization**。
+
+核心原则不是预定义模块，而是：
+
+> **让演化决定哪些稳定 node/edge genes 在一个实体中形成责任共同体；owner assignment 是遗传发育产生的图表型，而 owner 的语义不是设计者提供的答案。**
+
+---
+
+## 1. Stable graph identity 与 owner interpretation 必须分离
+
+### 1.1 Stable identity 是第一身份层
+
+node / edge 的稳定结构身份负责：
+
+- graph connectivity；
+- persistent node state / edge state 的语义归属；
+- checkpoint / clone / replay；
+- causal ancestry / probe；
+- inherited structural correspondence。
+
+owner assignment 不能替代 stable node/edge identity。
+
+### 1.2 owner 是第二解释层
+
+owner 表示某组稳定结构在当前 phenotype 中共享的**执行/读取/写入责任关系**。它不是物理数组位置，也不是节点本身的永久身份。
+
+```text
+stable node / edge identity
+        ↓
+heritable developmental ownership rule
+        ↓
+compiled owner handle / access plan
+```
+
+因此：
+
+```text
+stable gene identity != owner slot != runtime execution index
+```
+
+owner label 本身是 exchangeable 的；`owner 0` 没有比 `owner 3` 更高的语义地位。
+
+---
+
+## 2. 明确禁止语义化 owner
+
+第一原则：不得新增如下 ABI：
+
+```text
+LearningOwner
+MemoryOwner
+SelectionOwner
+ReproductionOwner
+PlannerOwner
+GoodOwner
+SharedExpertOwner
+PrivateExpertOwner
+```
+
+owner 不能读取 experiment claim，也不能由 benchmark role 命名。
+
+长期可以有多个**责任平面**：
+
+- execute exposure；
+- read exposure；
+- plasticity write exposure；
+- future resource allocation exposure。
+
+但这些是通用 access semantics，不是认知功能标签。是否最后涌现类似 shared/private、state-heavy/compute-heavy、feedback-specialized 等结构，应由遗传和自然 consequence 决定。
+
+---
+
+## 3. 近期优先设计：birth-compiled、lifetime-immutable owner
+
+### 3.1 所谓“动态”只发生在跨代
+
+当前优先方向定义为：
+
+```text
+generation g phenotype
+    ↓ reproduction
+inherit + mutation / recombination
+    ↓
+generation g+1 genotype
+    ↓ birth-time development / owner compilation
+immutable lifetime owner map
+    ↓
+all entity-lifetime ticks
+    ↓ death
+```
+
+也就是说，同一个实体出生后：
+
+```text
+node_owner_map(t_birth) == node_owner_map(t) == node_owner_map(t_death)
+edge_owner_map(t_birth) == edge_owner_map(t) == edge_owner_map(t_death)
+```
+
+现阶段**不允许实体生命周期内 owner refresh**。
+
+### 3.2 为什么先选 lifetime immutable
+
+#### Probe / causal attribution
+
+所有 lifetime observer 都可以绑定：
+
+```text
+stable entity/subject id
+stable node/edge id
+birth-compiled owner manifest
+```
+
+first persistent write、same-owner B2→B4、sampled-policy causal ancestry、clone、checkpoint 不需要解释 owner drift。
+
+#### Delayed credit
+
+ordinary feedback 到达时 owner map 与 Action/eligibility 形成时相同，不需要额外 responsibility snapshot migration。
+
+#### 并行执行
+
+latent assignment / graph organization 可以在出生时做一次 preprocessing，后续热路径只读 compact metadata。
+
+#### Persistent state
+
+node state、learned delta、eligibility 继续绑定 node/edge stable identity；第一版完全不需要 owner-level recurrent state split/merge。
+
+---
+
+## 4. Ownership genotype 到 graph phenotype
+
+### 4.1 第一实现应当简单
+
+若未来机制独立准入，第一版优先考虑低自由度、确定性的 latent geometry，而不是复杂 graph clustering：
+
+```text
+node / edge gene latent key q_i
+owner gene prototype p_k
+active-owner mask
+        ↓
+score(q_i, p_k, inherited structural context)
+        ↓
+owner_handle(i)
+```
+
+最简单可以是 bounded dot-product / distance + deterministic tie-break。
+
+禁止第一版直接使用：
+
+- lifetime activity cluster；
+- fitness-conditioned partition；
+- reproduction result；
+- assessor labels；
+- correct Action；
+- hidden benchmark role；
+- historical experiment-specific “哪些结构成功”名单。
+
+### 4.2 K_max 与 K_effective
+
+`K_max` 可以固定为物理上界；`K_effective` 由 genotype 中 active owner slots 与实际成员决定。
+
+自然演化可以得到：
+
+- K=1 的无分工系统；
+- 多 owner 系统；
+- 空 owner；
+- owner duplication / retirement；
+- 近似 shared/private 或其它不预定义组织。
+
+owner slot permutation 不应改变 phenotype语义；compiler / checkpoint 必须做 permutation-safe identity 处理。
+
+---
+
+## 5. 并行计算：owner 动态语义不得变成动态内存布局
+
+这是未来实现的硬约束。
+
+### 5.1 保留当前 SoA 物理布局
+
+SubjectVM 继续以固定容量数组作为 host/runtime semantic storage：
+
+```text
+[entity, node]
+[entity, edge]
+[entity, node, state_dim]
+```
+
+不得因为 owner 不同而在出生后把 stable node/edge 状态搬到 owner-specific Python objects。
+
+### 5.2 Birth-time 编排预处理
+
+出生时可以生成 `CompiledOwnershipManifest / OwnerExecutionPlan`：
+
+```text
+node_owner_handle[entity,node]
+edge_owner_handle[entity,edge]
+active_owner_mask[entity,Kmax]
+
+optional:
+node_indices_by_execution_bucket
+edge_indices_by_execution_bucket
+owner_segment_offsets
+execute_mask / read_mask / write_mask
+plan_schema / compiler_version
+```
+
+latent keys/prototypes可以保留在 genotype/analysis plane；**hot path不必每tick重新算 latent affinity**。
+
+### 5.3 morphology / operator bucket 优先，owner 不制造 kernel 碎片
+
+GPU / vectorized backend 的 primary bucket 应仍由真实 execution morphology 决定，例如：
+
+- operator；
+- activation phase；
+- delay；
+- tensor shape / backend shape。
+
+owner 只是 bucket 内的 handle/mask，不应变成：
+
+```text
+kernel_for_owner_0
+kernel_for_owner_1
+...
+```
+
+否则演化出来的 owner 数会直接变成 kernel fragmentation。
+
+### 5.4 第一 backend：dense masked semantics
+
+最早实现不必承诺 owner 能省算力。先保证：
+
+```text
+current dense graph execution
++ owner execute/read/write masks
+```
+
+与 default-off / single-owner reference 有 exact parity。
+
+### 5.5 后续 backend：compiled sparse worklist
+
+如果 owner organization 后来真的产生低 occupancy，可增加纯 backend optimization：
+
+```text
+stable semantic arrays
+   ↓ compiled index list / segment offsets
+vectorized gather → kernel → scatter
+```
+
+`dense masked` 与 `compiled sparse` 必须语义等价；backend crossover 是机械性能问题，不是 evolution fitness shortcut。
+
+### 5.6 birth/death 的局部编译
+
+birth 只编译新 child row；death 只释放对应 row；不应为一个 newborn 重编整个 population。实体 compaction 时 stable owner manifest必须与 stable node/edge identity一起搬移或由 stable identity重新解释，禁止 positional fallback。
+
+---
+
+## 6. Probe / analysis contract
+
+birth-compiled immutable owner 的另一个主要目的，是让科研分析保持可解释。
+
+未来若实现，每个实体必须能导出 observer-only：
+
+```text
+CompiledOwnershipManifest
+  entity_id / subject_id
+  genotype identity/hash
+  compiler schema/version
+  effective K
+  owner slot lineage ids / prototypes hash
+  node stable id -> owner handle
+  edge stable id -> owner handle
+  execute/read/write plane hashes
+```
+
+这个 manifest：
+
+- 不回流给 policy/world；
+- 可参与 clone/checkpoint identity；
+- 可用于 exact branch / causal probe；
+- 不包含“哪个 owner 更好”或实验解释标签。
+
+分析时可以说：
+
+> “stable node 17 在该实体出生时被编译到 owner lineage X。”
+
+不应说：
+
+> “owner 2 就是 Learning module。”
+
+---
+
+## 7. Lifetime Learning 与 ownership 的第一边界
+
+第一版不增加 `owner_memory[k]`、`owner_recurrent_state[k]` 或 owner-level learned parameter pool。
+
+继续保持：
+
+```text
+persistent neural state -> stable node/edge
+learned delta            -> stable node/edge
+eligibility              -> stable node/edge / causal event
+owner                     -> access/responsibility interpretation
+```
+
+如果 owner write plane 未来被开放，它只能决定**哪些稳定参数当前属于可写责任集合**；写入结果仍落在稳定 node/edge learned arrays。
+
+这样即使子代 owner partition改变，亲代 acquired learned delta仍不会借 owner container偷渡进遗传。
+
+---
+
+## 8. 与当前 Selection / credit 证据的关系
+
+近期 co-localization / sampled-policy diagnostics 只提供设计动机，不构成 owner mechanism admission。
+
+当前已经知道：
+
+- all-pair integrated panel有 primary exact-heredity leverage；
+- local-activity persistent write也大量存在；
+- 两者没有稳定共位；
+- sampled-policy causal eligibility 是已有、更靠近实际 sampled Action 的 failure-discrimination owner。
+
+因此近期科学动作仍由 active machine state 指定，并优先完成 existing sampled-policy / current-owner diagnostics。
+
+**Heritable latent ownership 的长期价值假设**是：演化也许需要一个比“独立随机字段 + 独立 mutation”更一般的组织自由度，让结构共同承担 execute/write responsibility；但是否需要它、是否改善 `write→policy→fitness` 共位，仍需要独立 evidence/admission。
+
+`CORRELATED-PLASTICITY-MOTIF-MUTATION` 因而可以被视为更窄的子假设/可能 phenotype：若 latent ownership以后成立，相关 motif 可能自然从 organization evolution 中产生，而不必由设计者硬编码一组字段必须一起突变。
+
+---
+
+# Part II — Fully Dynamic Lifetime Ownership（长期完整设计，当前不实现）
+
+## 9. 为什么仍然要记录 fully dynamic 方案
+
+当前选择 birth-only immutable owner 是阶段性实现策略，不应让文档把更一般的动态 ownership可能性遗忘。未来如果证据表明：
+
+- 同一实体长期发育需要重新组织 responsibility；
+- world phase / learned internal regime 使固定 birth partition成为明确 blocker；
+- owner organization 本身需要 lifetime adaptation；
+
+则可以重新打开 fully dynamic owner。
+
+**但本节只定义未来 contract，不是当前 mechanism admission。**
+
+---
+
+## 10. Fully dynamic 也必须 stable identity first
+
+即使 owner 在 lifetime 中刷新：
+
+```text
+stable node/edge identity     NEVER changes merely because owner changes
+owner interpretation          may refresh
+runtime execution plan        may be recompiled
+```
+
+不得通过 owner refresh隐式重编号 semantic node/edge。
+
+建议未来保留：
+
+```text
+OwnerExecutionPlan generation = g
+node_owner_handle_g
+edge_owner_handle_g
+compiled masks/worklists_g
+```
+
+refresh 成功后发布 `generation=g+1`。热路径只消费一个完整、原子发布的 generation，不读半更新 plan。
+
+---
+
+## 11. Fully dynamic 的两个时间尺度
+
+即使以后开放，也不建议“每个神经原语任意重新聚类”。应该至少区分：
+
+### membership / responsibility refresh（慢）
+
+改变 node/edge → owner mapping；需要 transaction / compiler / safety check。
+
+### owner activation / exposure（快）
+
+在固定 membership generation内，可以每tick改变哪个owner active、gate强度或执行暴露；这可用 `[batch,K]` dense mask实现，不需要搬图。
+
+因此：
+
+```text
+owner membership dynamic != physical topology migration
+owner activation dynamic  != owner membership refresh
+```
+
+---
+
+## 12. Fully dynamic 并行编排
+
+未来 owner resolver 可以用 batched tensor：
+
+```text
+node keys      [B,N,D]
+owner keys     [B,K,D]
+score          [B,N,K]
+argmax/top-k   [B,N]
+```
+
+但 score 结果不能直接在 Python hot path中逐节点执行。refresh boundary 应编译：
+
+1. owner handles；
+2. changed mask；
+3. affected rows；
+4. morphology buckets中的 new masks / segment plans；
+5. plan generation hash；
+6. atomic publish。
+
+只重编 affected entity rows；不要因少量owner变化重建全population topology。
+
+---
+
+## 13. Delayed credit 的硬约束：responsibility snapshot 必须冻结
+
+fully dynamic 模式最危险的错误是：
+
+```text
+t0 Action由owner A责任结构产生
+↓
+t1 owner refresh，相关参数改归owner B
+↓
+t2 world consequence到达
+↓
+错误：用当前owner B解释t0 credit
+```
+
+这会把 owner refresh 变成 post-hoc credit selector。
+
+未来 contract 必须是：
+
+```text
+Action / eligibility / causal event formation
+        ↓
+freeze responsibility snapshot
+  - stable entity/subject id
+  - stable node/edge ids or support mask
+  - owner-plan generation
+  - owner responsibility handles
+        ↓
+world feedback later
+        ↓
+apply against frozen event-time responsibility
+```
+
+所以 fully dynamic owner 不能替代已有 sampled-policy/canonical causal ancestry identity；它只能成为被 causal event引用的一个版本化责任解释层。
+
+---
+
+## 14. Transient / persistent state 的 transaction boundary
+
+未来 refresh 必须区分至少三类 payload：
+
+### stable-identity-bound
+
+只保存 stable node/edge/entity/event identity。可在新 owner plan 下 late-bind重新解释。
+
+### owner-bound transient
+
+已经把 owner handle写进payload。refresh时必须：
+
+- block；或
+- 有显式转换；或
+- 明确 discard并记账。
+
+禁止 silent reinterpretation。
+
+### owner-level persistent state
+
+如果未来真的引入 `owner_memory / owner_recurrent_state / owner_optimizer_state`，owner split/merge就会变成真正的 state migration 问题。它必须另立独立 transaction mechanism；**不能作为 fully dynamic owner第一实现的附带功能。**
+
+当前 birth-only design 正是为了暂时避免这个高风险层。
+
+---
+
+## 15. Fully dynamic refresh 的安全 transaction
+
+长期候选流程：
+
+```text
+observe endogenous pre-refresh state
+  ↓
+propose owner mapping
+  ↓
+validate stable-id / live-payload obligations
+  ↓
+compile candidate OwnerExecutionPlan
+  ↓
+verify candidate plan internal consistency
+  ↓
+atomic publish generation+1
+  ↓
+old generation retained until no frozen causal/transient reference needs it
+```
+
+refresh policy本身不得读取：
+
+- assessor结果；
+- fitness label；
+- correct Action；
+- hidden task role；
+- reproduction success as an explicit oracle selector。
+
+若以后让 lifetime neural state驱动 refresh，必须先证明它是内生、通用的organization signal，而不是 task failure oracle。
+
+---
+
+## 16. Fully dynamic checkpoint / clone / replay
+
+若将来开放，checkpoint 至少要明确：
+
+- stable genotype；
+- stable graph phenotype identity；
+- current owner-plan generation；
+- current compiled owner manifest或其可确定性重建输入；
+- still-live frozen causal responsibility snapshots；
+- pending owner-bound payload obligations。
+
+restore必须验证：
+
+```text
+stable ids exact
+plan generation exact / deterministically recompilable
+no missing owner lineage
+no positional fallback
+```
+
+clone parity也必须覆盖 owner plan与pending responsibility，而不是只比graph arrays。
+
+---
+
+## 17. Fully dynamic 的启用门
+
+在任何代码实现前，至少需要独立证据回答：
+
+1. birth-compiled immutable owner 是否已经不足；
+2. lifetime owner refresh 的 unexplained observation 是什么；
+3. existing topology/plasticity/causal-credit owners为什么不足；
+4. refresh signal为何不是 task oracle；
+5. owner-bound transient/state如何处理；
+6. parallel compile成本是否可接受；
+7. probe/causal identity是否仍可精确复验。
+
+没有这些证据，fully dynamic owner保持：
+
+**LONG-TERM DESIGN / NOT ADMITTED / NOT IMPLEMENTED。**
+
+---
+
+## 18. 与 HeteroSpikingStateNet 的关系
+
+HSSN 是独立项目，只提供工程设计启发，不作为本项目science evidence。可借原则：
+
+- persistent stable identity 与 runtime dense handle 分离；
+- role / execution exposure 与 morphology 分离；
+- ownership metadata变化不应自动搬参数/topology；
+- stable-id transient可late-bind，owner-bound payload需fail-closed/transaction；
+- static semantics可编译成device-resident dense tables / selected worklists。
+
+明确不迁移：
+
+- FunctionalDomain 作为固定owner语义；
+- shared/routed expert label；
+- fixed K；
+- HSSN当前任务定义/训练目标；
+- HSSN实验状态和证据结论。
+
+SubjectEvolution 若形成类似的组织形态，应由本项目自己的遗传和 ordinary lifecycle consequence筛选出来。
+
+---
+
+## 19. 当前实现/研究优先级
+
+### 已实现事实
+
+- fixed-capacity SubjectVM node/edge graph；
+- stable entity/subject owner identity；
+- structural inheritance + newborn dynamic/learned reset；
+- generic topology / feedback ingress / eligibility等独立结构owner；
+- current runtime没有latent owner map、owner prototype或lifetime owner refresh。
+
+### 当前科学动作边界
+
+继续遵循 active machine state：先完成更便宜的 fresh existing-owner causal / policy diagnostics，再决定是否需要新的 owner mechanism。
+
+### 长期 graph architecture 起始实现边界（未授权实现）
+
+如果未来正式打开 heritable ownership，应先做：
+
+1. default-off genotype + birth compiler；
+2. lifetime immutable owner manifest；
+3. single-owner/default-off exact parity；
+4. dense-mask parallel mechanics；
+5. checkpoint/clone/probe identity；
+6. 只验证 owner organization 是否形成非平凡、可遗传、行为可辨识表型；
+7. 再问它是否改善 `persistent write → policy → fitness` 共位。
+
+不要第一步就以 Selection PASS 作为工程验收目标。
+
+---
+
+## 20. 一句话边界
+
+> **近期：让 owner assignment 成为出生时由遗传结构编译出的、实体一生不变的逻辑责任图；物理node/edge身份和并行布局保持稳定。长期：允许版本化 owner refresh，但必须通过 stable identity、原子编译计划、event-time credit snapshot和显式 state/transaction safety 保证它既不成为性能灾难，也不成为后验因果 selector。**

@@ -220,7 +220,7 @@ def test_alignment_directory_is_explicit_cross_iteration_direction_owner() -> No
     assert "docs/迭代" in readme
     assert "frozen" in readme.lower() or "冻结" in readme
     for relative in (
-        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
         "docs/alignment/THOUGHT_ATTRIBUTION_MAINLINE.md",
         "docs/alignment/ATTRIBUTION_PREDICTION_STAGE_BOUNDARY.md",
     ):

@@ -13,9 +13,9 @@
     "docs/PROJECT_GOVERNANCE.md",
     "docs/ARCHITECTURE.md",
     "docs/PARTITIONED_SUBJECT_GRAPH_VM.md",
-    "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md",
-    "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_ALIGNMENT.md",
-    "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_ALIGNMENT.md",
+    "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
+    "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
+    "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
     "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
     "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
     "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
@@ -121,11 +121,11 @@
   "repeated_error_policy": "On the second occurrence of the same error class, record an automation assessment. A third manual recurrence is a governance failure unless automation is infeasible and reasoned.",
   "alignment_authority": {
     "always_read": [
-      "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md"
+      "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md"
     ],
     "active_read": [
-      "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_ALIGNMENT.md",
-      "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_ALIGNMENT.md",
+      "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
+      "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
       "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
       "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
       "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
@@ -143,8 +143,8 @@
         "docs/alignment/PROCESS_CREDIT_TEACHER_ALIGNMENT.md"
       ],
       "SUBJECT": [
-        "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_ALIGNMENT.md",
-        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_ALIGNMENT.md",
+        "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
+        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
         "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
         "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
         "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",

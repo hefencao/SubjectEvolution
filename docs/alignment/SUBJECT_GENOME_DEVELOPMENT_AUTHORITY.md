@@ -1,0 +1,206 @@
+# Subject Genome / Development Alignment
+
+> 状态：**长期架构对齐 / 当前实现前置约束 / 不构成机制准入**
+> 语言权威：zh-CN
+> 当前重点：本文件只定义“遗传什么、出生时如何形成图表型”的边界；图与 ownership 的详细架构由 `SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md` 负责。
+
+## 1. 为什么把 Genome 与 Graph 分开
+
+SubjectEvolution 当前的 SubjectVM 已经有可遗传的节点、边、端口、门、retention、feedback ingress、eligibility 等结构字段，但“当前存储里的结构数组”仍接近**直接表型**。未来若要让网络组织方式本身进入演化，必须把以下两件事分开：
+
+1. **Genome / development**：描述可遗传材料、关系和发育规则；
+2. **Graph phenotype**：一个实体出生后真正执行、学习、被 probe 和被 world consequence 作用的网络。
+
+这不是为了把网络拆成设计者预定义的功能模块。相反，分层的目的正是避免把“某个 gene 是 memory / Learning / reproduction / planner”这类语义写进基因型。
+
+项目长期原则是：
+
+> **基因描述局部结构材料、结构关系和组织自由度；基因的实际功能由整个图、连接、运行状态、环境交互和 lifetime Learning 共同产生，而不是由 gene type 名称预定义。**
+
+## 2. 不采用 biosim4 式固定能力词表
+
+`biosim4` 可作为一个有限的编码思想参考：genome 描述局部单元及其连接，个体再由 genome 形成运行时神经网络。但 SubjectEvolution 不迁移其固定 sensor / neuron / action 等语义词表，也不把有限 hard-coded capability 视为本项目 gene ABI。
+
+原因是 SubjectVM 的节点功能具有强组合性和上下文依赖：一个节点最终表现为 retained-state carrier、feedback processor、policy contributor、oscillatory element 或其它角色，取决于：
+
+- 自身 operator / bias / retention / ports / gates；
+- incoming / outgoing graph；
+- activation phase / delay；
+- 与其它节点共同形成的 dynamical regime；
+- lifetime learned deltas；
+- world / feedback / policy context。
+
+因此不得设计：
+
+```text
+GeneType = Memory
+GeneType = Learning
+GeneType = Selection
+GeneType = Reproduction
+GeneType = Planner
+```
+
+也不得因为某个实验当前缺某种能力，就新增一个以该能力命名的 gene type。
+
+## 3. Genome 的候选分层
+
+以下只是长期 representation boundary，不是已准入字段表。
+
+### 3.1 Structural gene
+
+节点与边继续是最基本的结构材料。长期可把当前 structural arrays 视为 node/edge gene 的 expressed fields，例如：
+
+```text
+NodeGene
+  stable structural identity
+  operator / phase / period
+  bias / retention
+  input / output / feedback / signal / target / recall ports and gates
+  modulation / eligibility structural parameters
+  latent organization key        # future candidate
+
+EdgeGene
+  stable structural identity
+  source / target identity
+  delay / bandwidth / forward gate / phase mask
+  eligibility structural parameters
+  latent organization key        # future candidate
+```
+
+这些字段仍然是**通用神经材料**，不声明节点“应该做什么”。
+
+### 3.2 Ownership-development gene
+
+长期候选可再增加 role-neutral 的 organization genotype，例如：
+
+```text
+OwnerGene
+  stable owner-gene lineage identity
+  latent prototype / key
+  active-or-dormant structural state
+  organization/development parameters
+```
+
+Owner slot 名称无语义。`owner 0`、`owner 1` 不对应 shared/private、Learning/memory、Action/reproduction 等固定角色。
+
+### 3.3 固定的是物理上界，不是有效角色数
+
+工程上可以固定 `K_max` 作为 bounded storage / compilation 上限，但有效 owner 数 `K_effective` 应由遗传状态决定：
+
+- dormant owner 不参与当前 phenotype；
+- owner 可以在遗传中复制、失活、漂移或被后代淘汰；
+- owner label 必须 permutation-exchangeable；
+- 跨代分析不得假设 `parent.owner_2 == child.owner_2`，只能依赖稳定 gene lineage / prototype ancestry / structural correspondence。
+
+固定 `K_max` 是资源边界，不是预定义功能模块数量。
+
+## 4. 出生/遗传边界：当前优先方向
+
+当前优先设计不是实体生命周期内动态 owner，而是：
+
+```text
+parent genotype
+    ↓ inheritance / mutation / recombination
+child genotype
+    ↓ developmental graph decode
+    ↓ birth-time ownership compilation
+child graph phenotype + immutable lifetime owner map
+    ↓ dynamic neural execution / lifetime Learning
+entity death
+```
+
+即：**owner assignment 只在遗传/出生时重新形成；同一实体生命周期内保持不变。**
+
+这个选择不是说 fully dynamic owner 永远不需要，而是当前阶段有三项直接优势：
+
+1. **因果分析简单**：first-write、same-owner、policy divergence、fitness consequence 不需要再追踪中途 owner drift；
+2. **并行编译稳定**：昂贵 latent assignment / worklist preparation 可放在 birth preprocessing，一生复用；
+3. **状态语义稳定**：node/edge recurrent state、learned delta、eligibility 继续绑定稳定结构身份，不需要 owner split/merge migration。
+
+## 5. 遗传什么，明确不遗传什么
+
+若未来实现 birth-compiled ownership，长期原则应保持：
+
+### 可遗传
+
+- 通用节点/边结构；
+- topology / port / gate / retention 等已授权 structural variation；
+- latent ownership keys / prototypes / active owner slots（若该机制以后独立准入）；
+- owner assignment **生成规则的遗传参数**。
+
+### 不直接遗传
+
+- lifetime learned deltas；
+- local / sampled-policy eligibility values；
+- runtime node states；
+- 当前 world observation；
+- experiment probe labels；
+- fitness / reward / “成功 owner”标签；
+- fully dynamic 模式下的瞬时 runtime owner assignment，除非未来另有明确 developmental heredity contract。
+
+newborn 必须从 genotype 重新形成 phenotype；不得把亲代运行时的“哪个 owner 最近更成功”作为隐式 Lamarckian sidecar复制给后代。
+
+## 6. Birth compiler 的职责边界
+
+未来 `BirthGraphCompiler / BirthOwnerCompiler` 如果实现，只允许读取：
+
+- child genotype；
+- genotype 内的 stable structural relationships；
+- bounded resource constants / compiler schema。
+
+它不得读取：
+
+- 亲代或历史 lifetime fitness；
+- reproduction outcome；
+- assessor / probe 结果；
+- correct Action；
+- experiment pair label；
+- hidden task role。
+
+最简单、最可审计的初代 assignment 可以只是 latent key 与 owner prototype 的 deterministic affinity / nearest assignment。复杂 graph clustering、learned partitioner 或 outcome-conditioned developmental program 不应作为第一实现，因为它们会把“什么是好组织”重新硬编码进 compiler。
+
+## 7. 与当前 SubjectVM inheritance 的关系
+
+当前生产机制仍以 `SubjectVMStorage.structural_array_names()` 为结构继承边界，dynamic state / eligibility / learned deltas 在 newborn reset；本文件不改变该实现事实。
+
+未来 genome abstraction 若进入代码，必须先证明：
+
+1. **default-off exact parity**：禁用新 genotype/development schema 时，当前 structural inheritance 字节/语义不变；
+2. **genotype→phenotype deterministic identity**：同 genotype / compiler version 得到可复验 graph/owner manifest；
+3. **clone/checkpoint 可审计**：genotype 与已编译 phenotype 的身份关系清楚，禁止 positional silent fallback；
+4. **不把 acquired learned state 误归入 genotype**。
+
+## 8. 与图架构文件的分工
+
+本文件回答：
+
+> “哪些信息可以成为遗传材料，以及出生时怎样从遗传材料形成实体网络？”
+
+`SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md` 回答：
+
+> “形成后的图如何表达 owner、如何保持 stable identity、如何并行执行、如何被 probe，以及 fully dynamic owner 若未来开放需要哪些 transaction/credit 约束？”
+
+当前研发重点在后者。Genome representation 在 graph architecture 未形成可辨识价值之前不应过早固化成复杂编码格式。
+
+## 9. 参考项目边界
+
+### biosim4
+
+只借鉴“genotype 描述局部结构/连接，个体从 genotype 构造 neural phenotype”的思想。明确不迁移：
+
+- 固定 sensor/action/neuron gene capability 词表；
+- benchmark/world-specific gene semantics；
+- 把有限 hard-coded behavior primitives 当作本项目进化空间。
+
+参考：`https://github.com/davidrmiller/biosim4`
+
+### HeteroSpikingStateNet
+
+只作为本地独立项目的工程思想参考，不作为 SubjectEvolution 科学证据，也不共享其项目状态。可借原则只有 stable identity / runtime handle 分离、role / morphology 正交和 compiled execution；FunctionalDomain、shared/routed、固定 K 等概念不得直接成为 SubjectEvolution genotype 语义。
+
+## 10. 当前治理状态
+
+- Genome / developmental ownership：**ARCHITECTURE HYPOTHESIS / NOT IMPLEMENTED**；
+- birth-time latent ownership：只进入长期 graph architecture 对齐，**尚未 mechanism-admitted**；
+- fully dynamic lifetime ownership：在 graph alignment 中保留完整长期设计，**当前明确不实现**；
+- Selection 的近期 scientific next action 只由 active machine state 与 fresh evidence 决定；本架构文件不能替代实验准入、结果或下一实验决策。

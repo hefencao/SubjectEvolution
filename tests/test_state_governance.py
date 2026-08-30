@@ -2683,7 +2683,7 @@ def test_second_occurrence_incidents_have_machine_automation_assessment() -> Non
 def test_alignment_authority_and_active_decisions_are_machine_resolved() -> None:
     manifest = _json("state/governance_manifest.json")
     alignment = manifest["alignment_authority"]
-    assert alignment["always_read"] == ["docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md"]
+    assert alignment["always_read"] == ["docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md"]
     line_key = manifest["active_research_line"].split("-", 1)[0]
     assert alignment["active_read"] == alignment["research_line_map"][line_key]
     for relative in [*alignment["always_read"], *alignment["active_read"]]:
@@ -3172,8 +3172,8 @@ def test_subject_genome_and_graph_ownership_alignment_is_authoritative_but_not_i
     hypotheses = _json("state/hypothesis_ledger.json")
     decisions = {item["id"]: item for item in _json("state/decision_ledger.json")["decisions"]}
 
-    genome = "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_ALIGNMENT.md"
-    graph = "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_ALIGNMENT.md"
+    genome = "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md"
+    graph = "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md"
     decision_id = "DEC-SUBJECT-NN-GENOME-GRAPH-OWNERSHIP-ARCHITECTURE-ALIGNMENT"
     proposal_id = "MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"
     next_p0 = "PREREGISTER_SAMPLED_POLICY_CAUSAL_ELIGIBILITY_SELECTION_WRITE_COLOCALIZATION_DIAGNOSTIC"
@@ -3209,7 +3209,7 @@ def test_subject_genome_and_graph_ownership_alignment_is_authoritative_but_not_i
 
     decision = decisions[decision_id]
     assert decision["status"] == "LONG_TERM_ARCHITECTURE_SPLIT_BIRTH_COMPILED_OWNER_PRIORITY_FULL_DYNAMIC_DOCUMENTED_HOLD"
-    assert decision["source_doc"] == graph
+    assert decision["source_doc"] == "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_ALIGNMENT.md"
     assert decision["next_p0"] == next_p0
     assert decision_id in manifest["active_decision_ids"]
 
