@@ -5794,6 +5794,36 @@
         "EVID-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW"
       ],
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_selection_integrated_colocalization_v3"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW",
+      "experiment_id": "SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW",
+      "class": "CONTRACT_REVIEW",
+      "status": "COMPLETE_STRUCTURAL_LEARNING_AFFORDANCE_SOURCE_REVIEW_MECHANISM_HOLD",
+      "summary": "V3 valid non-support is not global Learning absence: all H1 arms update, but frozen hereditary structures rarely satisfy the minimum source-derived policy-learning structural affordance (P1 3/24, P2 3/24). Correlated motif mutation is not admitted; fresh generation>=1 reacquisition diagnostic is the next allowed family.",
+      "artifacts": [
+        "docs/迭代/v0.341_integrated_Selection_valid_non_support_structural_learnability_source-first审查.md",
+        "docs/迭代/v0.340_layered_persistent_write_integrated_Selection资格结果.md",
+        "docs/results/SUBJECT_NN_SELECTION_INTEGRATED_COLOCALIZATION_V3_NOT_QUALIFIED.md",
+        "docs/results/FEEDBACK_INGRESS_RESULTS.md"
+      ],
+      "result": "simulation=0; V3 verdict frozen; static structure audit only plus post-assessment descriptive failure decomposition; no shared-runtime change; mechanism C4 hypothesis-only; C7 reacquisition diagnostic admitted.",
+      "simulation_runs": 0,
+      "v3_scientific_reassessment": false,
+      "v3_postassessment_descriptive_diagnostics": true,
+      "shared_runtime_change": false,
+      "new_mechanism": false,
+      "v3_static_policy_learning_affordance_counts": {
+        "P1": "3/24",
+        "P2": "3/24"
+      },
+      "v3_H1_updated_targets_total": 14399,
+      "correlated_mutation_implementation_authorized": false,
+      "claim_boundary": "Failure-decomposition and future diagnostic admission only; no Selection/catalytic qualification and no positive value assigned to learnability.",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL",
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW"
+      ]
     }
   ]
 }

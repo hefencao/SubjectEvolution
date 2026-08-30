@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -11833,6 +11833,220 @@
         "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL"
       ],
       "result_summary": "Fresh V3 completed mechanically with 32/32 final arms, zero partial/invalid blocks/invalid branches and one independent assessment. Panel is NOT_QUALIFIED_OR_INCONCLUSIVE with 0/4 identified sampled pairs: P1 (14,15) has aligned heredity + persistent-write mediation but opposite-sign primary recurrence; P1 (18,19) has primary recurrence but no recurrent heredity/mediation; P2 sampled pairs lack primary recurrence. 59/64 selected-side branch records have no generation>=1 first-persistent-write opportunity. No rerun/rescue; source-first result review required."
+    },
+    {
+      "id": "SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW",
+      "type": "CONTRACT_AUDIT",
+      "status": "COMPLETE_SOURCE_REVIEW_STATIC_LEARNING_AFFORDANCE_REACQUISITION_DIAGNOSTIC_PREREGISTRATION_ALLOWED_MECHANISM_HOLD",
+      "evidence_class": "CONTRACT_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Zero-simulation source-first review after the valid V3 integrated Selection non-support. Separate sparse hereditary-structure learning affordance from global Learning availability and Selection-direction stability; keep correlated plasticity-motif mutation hypothesis-only and admit only a fresh generation>=1 structural-learning-affordance reacquisition diagnostic preregistration.",
+      "parent_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3",
+      "source_doc": "docs/迭代/v0.341_integrated_Selection_valid_non_support_structural_learnability_source-first审查.md",
+      "stop_conditions": [
+        "Simulation runs=0; keep the V3 target/panel/raw verdict frozen with no rerun, rescue, horizon extension, pair replacement or gate relaxation.",
+        "Do not censor primary Selection blocks by realized write/reproduction opportunity and do not use post-panel fitness outcomes to choose future structures.",
+        "Do not assign positive fitness/value/reward to static learnability or feed the observer trait into Subject/world/birth/death/feedback.",
+        "Do not force every random founder to be learnable and do not implement correlated topology/feedback/eligibility mutation without an admitted mechanism.",
+        "Do not enter de-novo mutation enrichment/fixation while level-5 lifecycle Selection leverage remains open.",
+        "Do not reopen observer repair: V3 completed with zero invalid blocks and zero invalid branches."
+      ],
+      "support_conditions": [
+        "V3 is a mechanically valid panel with 32/32 final arms, 0 partial, one independent assessment, 0 invalid blocks/branches and 0/4 sampled identified pairs.",
+        "V3 ordinary feedback plasticity is globally active: all 16 H1 arms have positive cumulative updates and total updated targets=14399, so the sparse branch opportunity is not global Learning absence.",
+        "Current fact-causal-node-gated-readout-v1 feedback plasticity requires a fact-causal graph-owned modulation route plus local eligibility; policy manifestation additionally requires ordinary graph Action output.",
+        "Newborns inherit structural_array_names but acquired learned deltas/dynamic eligibility reset, so generation>=1 descendants must reacquire Learning through inherited structural affordances.",
+        "Zero-simulation replay of frozen V3 structures gives minimum static policy-learning affordance P1=3/24 and P2=3/24; all five formal complete branches occur on P1 side 14, one of the P1 affordance-positive structures.",
+        "Existing independent generic topology, feedback-ingress and plasticity-eligibility mutation owners already exist; prior role-free feedback-mixing evidence shows independent feedback mutation can form joint Action-family+Fact-family ancestry, so correlated mutation inadequacy is not established."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "protocol": {
+        "mode": "integrated-selection-valid-non-support-structural-learnability-source-first-review-only",
+        "runtime_baseline_version": "0.263.0",
+        "parent_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3",
+        "simulation_runs_authorized": 0,
+        "v3_scientific_verdict_reassessment_authorized": false,
+        "v3_postassessment_descriptive_diagnostics": true,
+        "shared_runtime_change": false,
+        "new_runtime_mechanism_authorized": false,
+        "v3_frozen_boundary": {
+          "source_commit": "e87767c3cfc8775e6a62430ea6c7c1f93e72444b",
+          "target_identity": "ef47cf2a6d082080d847df1ad572c0c2c9a42bc308330229ce20cf2ddb0ad25b",
+          "panel_canonical_sha256": "9a5dc7a5e04c408e42850c33925b682476f5b842afd0040a90daa98856d88f88",
+          "panel_status": "NOT_QUALIFIED_OR_INCONCLUSIVE",
+          "final_arm_count": 32,
+          "partial_arm_count": 0,
+          "independent_assessment_runs": 1,
+          "invalid_block_count": 0,
+          "invalid_branch_count": 0,
+          "identified_sampled_pair_count": 0,
+          "selected_side_branch_record_count": 64,
+          "branch_complete_count": 5,
+          "no_generation1_first_persistent_write_opportunity_count": 59,
+          "rerun_or_rescue_authorized": false
+        },
+        "descriptive_all_pair_boundary": {
+          "scientific_gate_reassessment": false,
+          "P1": {
+            "pair_count": 12,
+            "primary_recurrence_count": 5,
+            "heredity_contribution_count": 4,
+            "primary_and_heredity_count": 3
+          },
+          "P2": {
+            "pair_count": 12,
+            "primary_recurrence_count": 2,
+            "heredity_contribution_count": 0,
+            "primary_and_heredity_count": 0
+          },
+          "total": {
+            "pair_count": 24,
+            "primary_recurrence_count": 7,
+            "heredity_contribution_count": 4,
+            "primary_and_heredity_count": 3,
+            "both_cohort_C_H1_nonzero_count": 9
+          }
+        },
+        "global_learning_boundary": {
+          "H1_arm_count": 16,
+          "all_H1_cumulative_updated_targets_positive": true,
+          "H1_cumulative_updated_targets_total": 14399,
+          "interpretation": "ordinary Learning globally present; sparse integrated mediation opportunity is treatment-structure-specific"
+        },
+        "source_semantics": {
+          "feedback_plasticity_enabled": true,
+          "modulation_readout_schema": "fact-causal-node-gated-readout-v1",
+          "eligibility_source_schema": "local-activity-v1",
+          "inherit_structure_on_birth": true,
+          "newborn_acquired_learned_delta_reset": true,
+          "newborn_dynamic_eligibility_reset": true,
+          "natural_config_topology_evolution_enabled": false,
+          "natural_config_feedback_ingress_evolution_enabled": false,
+          "natural_config_feedback_plasticity_evolution_enabled": false,
+          "subject_vm_policy_potentials_add_to_genetic_logits": true
+        },
+        "static_learning_affordance_contract": {
+          "observer_only": true,
+          "outcome_independent": true,
+          "enters_subject_or_world": false,
+          "positive_fitness_sign_assumed": false,
+          "fact_causal_modulation_potential": "expressed non-Action feedback ingress with nonzero gate has legal current-tick causal reachability to a node_modulation_gate!=0 readout owner",
+          "local_eligibility_potential": "at least one expressed node/edge has LOCAL_ELIGIBILITY_FLAG and nonzero eligibility gate",
+          "policy_output_potential": "at least one expressed node has node_output_port>=0 and nonzero output gate",
+          "STATIC_WRITE_AFFORDANCE": "FACT_CAUSAL_MODULATION_POTENTIAL && LOCAL_ELIGIBILITY_POTENTIAL",
+          "STATIC_POLICY_LEARNING_AFFORDANCE": "STATIC_WRITE_AFFORDANCE && POLICY_OUTPUT_POTENTIAL",
+          "necessary_not_sufficient": true,
+          "realized_write_or_fitness_not_used": true
+        },
+        "v3_static_audit": {
+          "method": "SubjectVMRuntime.initialize + frozen randomize_graph_structure only; no Simulation/world tick",
+          "P1": {
+            "structure_seed": 90101,
+            "structure_count": 24,
+            "policy_output_potential_count": 20,
+            "static_write_affordance_count": 4,
+            "static_policy_learning_affordance_count": 3,
+            "static_write_rows": [
+              0,
+              9,
+              14,
+              16
+            ],
+            "static_policy_learning_rows": [
+              9,
+              14,
+              16
+            ]
+          },
+          "P2": {
+            "structure_seed": 90102,
+            "structure_count": 24,
+            "policy_output_potential_count": 16,
+            "static_write_affordance_count": 3,
+            "static_policy_learning_affordance_count": 3,
+            "static_write_rows": [
+              6,
+              16,
+              21
+            ],
+            "static_policy_learning_rows": [
+              6,
+              16,
+              21
+            ]
+          },
+          "formal_complete_branch_structure_side": "P1:14 only",
+          "P2_side16_static_positive_but_realized_complete_branch_count": 0,
+          "interpretation": "minimum structural affordance is sparse and necessary-only, not a posthoc success selector"
+        },
+        "candidate_verdicts": {
+          "C0_RERUN_V3_MORE_WORLD_LONGER_T_OR_REPLACE_PAIRS": "REJECTED_VALID_PANEL_NO_NEW_CONTRACT",
+          "C1_PRIMARY_CENSOR_BY_REALIZED_WRITE_OPPORTUNITY": "REJECTED_POST_TREATMENT_SELECTION",
+          "C2_STATIC_LEARNABILITY_AS_POSITIVE_FITNESS_VALUE": "REJECTED_NO_FIXED_VALUE_SIGN",
+          "C3_FORCE_EVERY_RANDOM_FOUNDER_TO_BE_LEARNABLE": "REJECTED_CURRENT_MECHANISM_NOT_ADMITTED_AND_ERASES_STANDING_VARIATION",
+          "C4_CORRELATED_PLASTICITY_MOTIF_BLOCK_MUTATION": "HYPOTHESIS_ONLY_MECHANISM_ADMISSION_NOT_MET",
+          "C5_DE_NOVO_MUTATION_ENRICHMENT": "REJECTED_LEVEL6_SKIP",
+          "C6_DIRECT_SELECTION_QUALIFICATION_WITH_STATIC_AFFORDANCE_SAMPLE_CENSOR": "HOLD_UNTIL_GENERATION1_REACQUISITION_PREREQUISITE_SUPPORTED",
+          "C7_GENERATION1_STRUCTURAL_LEARNING_AFFORDANCE_REACQUISITION_DIAGNOSTIC": "ADMITTED_NEXT_DESIGN_FAMILY"
+        },
+        "correlated_mutation_mechanism_gate": {
+          "proposal_id": "MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION",
+          "status": "HYPOTHESIS_ONLY",
+          "mechanism_kind": "topology_mutation",
+          "existing_mechanisms_inadequate": false,
+          "reason": "V3 used mutation-disabled standing variation and does not test mutation supply; independent topology/feedback/plasticity mutation owners exist and prior role-free feedback mixing demonstrates joint ancestry reachability.",
+          "implementation_authorized": false
+        },
+        "admitted_future_design": "GENERATION1_STRUCTURAL_LEARNING_AFFORDANCE_REACQUISITION_DIAGNOSTIC",
+        "future_diagnostic_contract": {
+          "fresh_structure_and_world_identities_required": true,
+          "result_blind_static_classifier_frozen_before_simulation": true,
+          "controlled_standing_variation_static_positive_fixture": true,
+          "fixture_is_positive_fitness_trait": false,
+          "exact_structure_inheritance_required": true,
+          "acquired_learned_state_inheritance_forbidden": true,
+          "mutation_evolution_enabled": false,
+          "primary_endpoint": "generation>=1 stable owner exact persistent learned-array write while retaining frozen treatment structure identity",
+          "layered_predeath_persistent_write_observer_reused": true,
+          "quantized_nonpersistent_is_not_write": true,
+          "B2_B4_reproduction_mediation_required": false,
+          "multiple_disjoint_fresh_cohorts_required": true,
+          "historical_5_of_64_rate_used_for_threshold": false,
+          "process_isolation_required": true,
+          "max_workers_allowed": [
+            0,
+            16
+          ],
+          "formal_execution_separate_governed_unit": true
+        },
+        "claim_boundary": {
+          "future_diagnostic_positive_supports": "role-neutral hereditary SubjectVM structures satisfying a predeclared minimum static policy-learning affordance can repeatedly reacquire ordinary persistent Learning after generation>=1 newborn reset",
+          "does_not_support": [
+            "positive fitness of learnability",
+            "Selection qualification",
+            "correlated mutation necessity",
+            "de-novo evolutionary enrichment",
+            "designer value/reward",
+            "catalytic screening"
+          ]
+        },
+        "selection_gate_status": "HOLD_STRUCTURAL_LEARNING_AFFORDANCE_REACQUISITION_PREREQUISITE",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "PREREGISTER_FRESH_GENERATION1_STRUCTURAL_LEARNING_AFFORDANCE_REACQUISITION_DIAGNOSTIC"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW"
+      ],
+      "result_summary": "Zero-simulation review keeps V3 valid non-support frozen and localizes a new prerequisite: global Learning is active, but minimum static policy-learning affordance is sparse in the exact hereditary treatment structures (P1 3/24, P2 3/24). Static learnability is value-neutral and cannot be a fitness selector. Correlated motif mutation remains HYPOTHESIS_ONLY because existing independent mutation owners have not been shown inadequate. Admit only a fresh generation>=1 structural-learning-affordance reacquisition diagnostic preregistration before any further Selection qualification.",
+      "development_seeds": [],
+      "fresh_seeds": [],
+      "next_experiment_ids": []
     }
   ]
 }

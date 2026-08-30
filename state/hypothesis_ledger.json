@@ -4124,14 +4124,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_VALID_INTEGRATED_PANEL_NOT_QUALIFIED_SOURCE_REVIEW_REQUIRED",
+      "status": "ACTIVE_GENERATION1_STRUCTURAL_LEARNING_AFFORDANCE_REACQUISITION_PREREGISTRATION_REQUIRED",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "VALID_V3_PANEL_GENERATION1_PERSISTENT_WRITE_OPPORTUNITY_SPARSE_5_OF_64_COMPLETE",
-          "statement": "The valid V3 panel has only 5/64 selected-side branch records reaching a generation>=1 first-persistent-write branch; sparse mediation exposure is now a live explanatory competitor, without censoring primary ITT.",
+          "status": "STATIC_POLICY_LEARNING_AFFORDANCE_SPARSE_P1_3_OF_24_P2_3_OF_24_REACQUISITION_DIAGNOSTIC_REQUIRED",
+          "statement": "V3 global ordinary Learning is active (14399 H1 updated targets), but exact hereditary treatment structures rarely satisfy the minimum source-derived static policy-learning affordance (P1 3/24, P2 3/24), and static-positive does not guarantee realized generation>=1 persistent write. This structure-specific opportunity boundary is now the immediate prerequisite.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
@@ -4170,15 +4170,16 @@
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL"
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL",
+            "EVID-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "V3_LAYERED_OWNER_AND_OBSERVER_VALID_ZERO_INVALID_BLOCKS_OR_BRANCHES",
-          "statement": "V3 completed with zero invalid blocks/branches, so missing owner/observer integrity is not the main explanation for the non-qualification.",
+          "status": "V3_ZERO_INVALID_EXISTING_POLICY_FEEDBACK_PLASTICITY_HEREDITY_OWNERS_ADEQUATE",
+          "statement": "V3 has zero invalid blocks/branches and source review finds the existing policy, feedback-plasticity and structure-heredity owners present; correlated mutation inadequacy is not established.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4215,15 +4216,16 @@
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL"
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL",
+            "EVID-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "VALUE_NEUTRAL_VALID_NON_SUPPORT_NO_REWARD_OR_REPRODUCTION_TARGET_AUTHORIZED",
-          "statement": "The valid non-support does not authorize adding designer fitness direction, reward, correct Action or reproduction-specific target.",
+          "status": "VALUE_NEUTRAL_STATIC_LEARNABILITY_HAS_NO_FIXED_POSITIVE_FITNESS_SIGN",
+          "statement": "Static learnability is only a role-neutral structural prerequisite; V3 descriptive outcomes do not show a consistent positive reproductive direction and no reward/value owner is admitted.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4260,15 +4262,16 @@
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL"
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL",
+            "EVID-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "VALID_V3_SELECTION_NOT_QUALIFIED_PRIMARY_DIRECTION_NOT_REPEATABLE_OR_NOT_COLOCALIZED",
-          "statement": "No sampled pair satisfies the integrated gate. One pair has aligned heredity+mediation but opposite primary directions; another has primary recurrence without heredity/mediation. Selection-pressure/direction stability is a primary review target.",
+          "status": "SELECTION_DIRECTION_STABILITY_LIVE_AFTER_STRUCTURAL_LEARNABILITY_PREREQUISITE",
+          "statement": "V3 still shows some primary/heredity signal (7/24 primary recurrence, 3/24 primary+heredity) but cross-panel stability is weak. Selection-pressure/direction stability remains live only after the hereditary-structure learning-affordance prerequisite is independently resolved.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4308,15 +4311,16 @@
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL"
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL",
+            "EVID-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "V3_INTEGRATED_ESTIMAND_IDENTIFIABLE_ZERO_INVALID_VALID_NON_SUPPORT",
-          "statement": "The layered observer and assessor produced a mechanically valid full panel with zero invalidity; task identifiability is sufficient to interpret the result as non-support rather than observer failure.",
+          "status": "V3_OBSERVER_VALID_STATIC_LEARNING_AFFORDANCE_TARGET_POPULATION_REDESIGN_ADMITTED",
+          "statement": "Observer identifiability is valid in V3; the new issue is scientific target-population identifiability: a claim about Learning-capable heritable structure was tested over many structures that are structurally incapable of the minimum current learning route. A separate reacquisition diagnostic is admitted before any conditional Selection qualification.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4353,7 +4357,8 @@
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL"
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL",
+            "EVID-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW"
           ],
           "next_experiment_ids": []
         }
@@ -5381,6 +5386,19 @@
       "existing_mechanisms_inadequate_reason": "Not established. Current aggregate feedback/plasticity is adequate for the minimum ordinary learning loop and current E6 mediation; admission requires a future independent ambiguity observation.",
       "next_experiment_id": null,
       "note": "Hypothesis only after v0.301. Do not implement from carrier existence, E6/955xx, or prior Learning-gate difficulty."
+    },
+    {
+      "id": "MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION",
+      "status": "HYPOTHESIS_ONLY",
+      "mechanism_kind": "topology_mutation",
+      "statement": "Candidate role-neutral birth-time correlated mutation unit that could jointly vary generic policy-output, feedback-ingress, graph-owned modulation and local-eligibility affordances without assigning semantic roles or fitness direction.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL",
+        "EVID-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW"
+      ],
+      "existing_mechanisms_inadequate_reason": "NOT_ESTABLISHED. V3 used mutation-disabled standing variation and only shows sparse minimum affordance in frozen random structures. Independent generic topology, feedback-ingress and plasticity-eligibility mutation owners already exist, and prior role-free feedback-mixing evidence demonstrates joint ancestry reachability. Fresh outcome-independent reacquisition/supply evidence is required before implementation admission.",
+      "next_experiment_id": null,
+      "note": "Do not implement from V3 59/64 opportunity sparsity. Level-6 de-novo enrichment remains blocked until level-5 Selection leverage and an independent mechanism-admission case are established."
     }
   ],
   "mechanism_admission_rule": {

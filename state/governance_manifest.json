@@ -66,14 +66,14 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3",
-    "type": "EXPERIMENT",
-    "status": "COMPLETE_NOT_QUALIFIED_VALID_INTEGRATED_PANEL_ZERO_IDENTIFIED_PAIRS_SOURCE_REVIEW_REQUIRED",
-    "purpose": "Fresh V3 integrated Selection panel is mechanically valid but not qualified: 0/4 identified pairs, zero invalid blocks/branches. Next legal action is zero-Simulation valid-non-support source review; rerun/rescue forbidden. Selection/catalytic HOLD."
+    "id": "SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW",
+    "type": "CONTRACT_AUDIT",
+    "status": "COMPLETE_SOURCE_REVIEW_STATIC_LEARNING_AFFORDANCE_REACQUISITION_DIAGNOSTIC_PREREGISTRATION_ALLOWED_MECHANISM_HOLD",
+    "purpose": "Zero-simulation failure review freezes V3 non-support, identifies sparse hereditary-structure minimum learning affordance, keeps correlated mutation hypothesis-only, and admits only fresh generation>=1 reacquisition diagnostic preregistration. Selection/catalytic HOLD."
   },
-  "active_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.340_layered_persistent_write_integrated_Selection资格结果.md",
+  "active_iteration_source": "docs/迭代/v0.341_integrated_Selection_valid_non_support_structural_learnability_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -304,7 +304,8 @@
     "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-EXECUTION-HALTED",
     "DEC-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
     "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PREREGISTRATION",
-    "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL"
+    "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL",
+    "DEC-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

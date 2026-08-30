@@ -3314,6 +3314,17 @@
       ],
       "source_doc": "docs/迭代/v0.340_layered_persistent_write_integrated_Selection资格结果.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW",
+      "status": "SOURCE_REVIEW_COMPLETE_GENERATION1_STRUCTURAL_LEARNING_AFFORDANCE_REACQUISITION_DIAGNOSTIC_PREREGISTRATION_AUTHORIZED_MECHANISM_HOLD",
+      "decision": "Keep the V3 0-identified valid panel frozen. Treat the 59/64 mediation no-opportunity boundary as treatment-structure-specific rather than global Learning absence: all V3 H1 arms update, while frozen natural structure replay shows minimum static policy-learning affordance only P1=3/24 and P2=3/24. Static learnability is an observer-only, outcome-independent prerequisite and has no fixed positive fitness sign. Do not rerun V3, do not use realized writes as ITT censor, do not force founders to be learnable, and do not admit correlated motif mutation or de-novo enrichment. The next legal family is a fresh generation>=1 structural-learning-affordance reacquisition diagnostic preregistration; only after that prerequisite is resolved may Selection design be reconsidered.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW",
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL"
+      ],
+      "source_doc": "docs/迭代/v0.341_integrated_Selection_valid_non_support_structural_learnability_source-first审查.md",
+      "next_experiment_ids": []
     }
   ]
 }
