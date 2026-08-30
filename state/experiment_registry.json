@@ -9284,12 +9284,12 @@
     {
       "id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2",
       "type": "PREREGISTRATION",
-      "status": "PREREGISTERED_V2_CLOSE_BEFORE_RENAME_FRESH_TARGET_NO_EXECUTION",
-      "evidence_class": "PREREGISTRATION",
+      "status": "COMPLETE_NOT_QUALIFIED_INCONCLUSIVE_NO_FIRST_WRITE_OPPORTUNITY",
+      "evidence_class": "DEVELOPMENT_PROBE",
       "new_mechanism": false,
-      "purpose": "Freeze a fresh v2 exact first-write Learning→fitness branch target after repairing only the v1 study-local finalization order. Scientific B0-B5, runtime/neural/value/reward/fitness semantics and non-outcome horizons remain unchanged; preregistration simulation=0.",
+      "purpose": "Execute the frozen v2 exact first-write Learning→fitness branch target once after close-before-rename repair. The complete fresh panel has zero first-write opportunities, so mediation remains unassessed and the next legal action is a source-first opportunity-discrepancy audit rather than horizon/seed rescue.",
       "parent_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION",
-      "source_doc": "docs/迭代/v0.320_exact_first_write_branch_finalization修复与fresh资格预注册.md",
+      "source_doc": "docs/迭代/v0.321_exact_first_write_branch_no_write_opportunity边界.md",
       "stop_conditions": [
         "Do not modify or assess the frozen v1 study/target or resume/rerun any 979xx artifact.",
         "v2 repair is finalization mechanics only: all Simulation owners close while partial path exists; any close failure keeps partial and forbids final.",
@@ -9408,14 +9408,74 @@
         "observer_feedback_to_subject": false,
         "designer_fitness_or_reward": false,
         "new_neural_capability": false,
-        "selection_gate_status": "HOLD_V2_EXACT_BRANCH_EXECUTION_PENDING",
+        "selection_gate_status": "HOLD_V2_EXACT_BRANCH_INCONCLUSIVE_NO_FIRST_WRITE_OPPORTUNITY",
         "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
-        "next_p0": "EXECUTE_FRESH_EXACT_FIRST_WRITE_BRANCH_LEARNING_FITNESS_MEDIATION_V2"
+        "next_p0": "AUDIT_EXACT_BRANCH_FIRST_WRITE_OPPORTUNITY_SOURCE_DISCREPANCY",
+        "execution_result": {
+          "status": "NOT_QUALIFIED_OR_INCONCLUSIVE_NO_FIRST_WRITE_OPPORTUNITY",
+          "source_commit": "7b00dd991742f3e531340cbc1009afbcd9f8f115",
+          "target_identity": "b4393b260a916655d7aada328b5d70db8c077b53fd425b0b04c01a18d3e01f2a",
+          "target_file_sha256": "7444ba7eb3c0326cd10ed52ce508dd808df3f8da941da349e5c8cb5bb3322f3e",
+          "requested_max_workers": 16,
+          "resolved_max_workers": 16,
+          "seed_process_isolation": true,
+          "runner_rc": 0,
+          "seed_processes_started": 16,
+          "final_seed_artifact_count": 16,
+          "partial_seed_count": 0,
+          "raw_report_count": 16,
+          "seed_manifest_count": 16,
+          "nonempty_seed_stderr_count": 0,
+          "independent_assessor_invoked": true,
+          "independent_assessment_runs": 1,
+          "assessor_rc": 0,
+          "panel_status": "NOT_QUALIFIED_OR_INCONCLUSIVE",
+          "repeatable_across_fresh_cohorts": false,
+          "evaluable_seed_count": 0,
+          "identified_seed_count": 0,
+          "invalid_seed_count": 0,
+          "no_first_write_opportunity_count": 16,
+          "status_counts": {
+            "CENSOR_NO_FIRST_WRITE_OPPORTUNITY": 16
+          },
+          "cohorts": {
+            "A": {
+              "seed_count": 8,
+              "evaluable_seed_count": 0,
+              "identified_seed_count": 0,
+              "invalid_seed_count": 0,
+              "supported": false
+            },
+            "B": {
+              "seed_count": 8,
+              "evaluable_seed_count": 0,
+              "identified_seed_count": 0,
+              "invalid_seed_count": 0,
+              "supported": false
+            }
+          },
+          "panel_canonical_sha256": "98c7ae1d796879d832dab5842928eacd89c6a4bb8d2baa35e056b114c0c5b63c",
+          "panel_file_sha256": "37465c0f2c866b1ec3d6f34c3e2bce1a04554965a1c191bd12ece2eaf937277f",
+          "artifact_manifest_canonical_sha256": "aa74db8d4dc3c0ae5b033ae31a5c78b4c1c3950a253ac1f073da89dcef78f02f",
+          "artifact_manifest_file_sha256": "041b0b0181e18be787f89d76dda10c00bbb7731c9cc25e19950dcd9037a4179c",
+          "historical_rate_threshold_applied": false,
+          "observer_feedback_to_subject": false,
+          "designer_fitness_or_reward": false,
+          "selection_qualification": false,
+          "catalytic_qualification": false,
+          "resume_or_rerun_authorized": false,
+          "horizon_extension_authorized": false,
+          "rescue_seed_authorized": false,
+          "next_fresh_target_authorized_before_source_audit": false,
+          "scientific_verdict": "INCONCLUSIVE_ZERO_EVALUABLE_FIRST_WRITE_OPPORTUNITY",
+          "opportunity_discrepancy_reference": "v0.304 general lifetime Learning used the same 128-tick lineage horizon and had 14/16 evaluable, only 2/16 no-write; source/config audit required before attributing v2 zero-write to horizon"
+        }
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION"
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION",
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PANEL"
       ],
-      "result_summary": "PREREGISTERED_ONLY; v2 finalization repaired study-locally; scientific contract unchanged; synthetic/mechanical 17/17; simulation=0; execution separate unit."
+      "result_summary": "Frozen v2 execution completed mechanically 16/16 final, 0 partial, runner rc=0; single-use raw-only assessor found 0 invalid but 0 evaluable/0 identified because all 16 seeds are CENSOR_NO_FIRST_WRITE_OPPORTUNITY after the full 128-tick source search. Exact-branch Learning→fitness mediation is therefore NOT_QUALIFIED_OR_INCONCLUSIVE, not negative. No rerun/horizon/seed rescue; next P0 is source-first comparison against the v0.304 general Learning source, which had 14/16 evaluable under the same 128-tick lineage horizon. Selection/catalytic HOLD."
     }
   ]
 }

@@ -66,12 +66,12 @@
   "active_task": {
     "id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2",
     "type": "EXPERIMENT",
-    "status": "PREREGISTERED_V2_CLOSE_BEFORE_RENAME_FRESH_TARGET_NO_EXECUTION",
-    "purpose": "v2 exact first-write Learning→fitness target frozen after study-local close-before-rename repair; scientific B0-B5 unchanged. Next legal action is separate fresh 980xx execution with process isolation/max-workers 0 or 16."
+    "status": "COMPLETE_NOT_QUALIFIED_INCONCLUSIVE_NO_FIRST_WRITE_OPPORTUNITY",
+    "purpose": "Frozen v2 exact first-write Learning→fitness execution is mechanically complete but scientifically inconclusive: 16/16 fresh sources have no first-write opportunity at the fixed 128-tick search. Next legal action is source-first comparison with general Learning before any new target or mechanism."
   },
   "active_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.320_exact_first_write_branch_finalization修复与fresh资格预注册.md",
+  "active_iteration_source": "docs/迭代/v0.321_exact_first_write_branch_no_write_opportunity边界.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -282,7 +282,8 @@
     "DEC-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW",
     "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-PREREGISTRATION",
     "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-EXECUTION-HALTED",
-    "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION"
+    "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION",
+    "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PANEL"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

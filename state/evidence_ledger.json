@@ -5070,6 +5070,42 @@
         "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-EXECUTION-HALTED",
         "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-PREREGISTRATION"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PANEL",
+      "experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2",
+      "class": "DEVELOPMENT_PROBE",
+      "status": "COMPLETE_NOT_QUALIFIED_INCONCLUSIVE_NO_FIRST_WRITE_OPPORTUNITY",
+      "summary": "Frozen v2 target completed 16/16 fresh seed subprocesses with 16 finals, 0 partial and zero seed stderr errors. Single-use independent raw-only assessment found 0 invalid but 0 evaluable: every 98001..98016 seed ran the full 128-tick source search and was CENSOR_NO_FIRST_WRITE_OPPORTUNITY, so no exact branch or B0-B5 mediation evaluation occurred.",
+      "artifacts": [
+        "docs/迭代/v0.321_exact_first_write_branch_no_write_opportunity边界.md",
+        "docs/results/SUBJECT_NN_EXACT_FIRST_WRITE_BRANCH_LEARNING_FITNESS_V2_NO_WRITE_OPPORTUNITY.md",
+        "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v2/target.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_exact_first_write_learning_fitness_branch_v2/artifact_manifest.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_exact_first_write_learning_fitness_branch_v2/panel_report.json"
+      ],
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_exact_first_write_learning_fitness_branch_v2",
+      "target_identity": "b4393b260a916655d7aada328b5d70db8c077b53fd425b0b04c01a18d3e01f2a",
+      "target_file_sha256": "7444ba7eb3c0326cd10ed52ce508dd808df3f8da941da349e5c8cb5bb3322f3e",
+      "source_commit": "7b00dd991742f3e531340cbc1009afbcd9f8f115",
+      "artifact_manifest_canonical_sha256": "aa74db8d4dc3c0ae5b033ae31a5c78b4c1c3950a253ac1f073da89dcef78f02f",
+      "artifact_manifest_file_sha256": "041b0b0181e18be787f89d76dda10c00bbb7731c9cc25e19950dcd9037a4179c",
+      "panel_canonical_sha256": "98c7ae1d796879d832dab5842928eacd89c6a4bb8d2baa35e056b114c0c5b63c",
+      "panel_report_file_sha256": "37465c0f2c866b1ec3d6f34c3e2bce1a04554965a1c191bd12ece2eaf937277f",
+      "result": "NOT_QUALIFIED_OR_INCONCLUSIVE; final=16/16; partial=0; invalid=0; evaluable=0/16; identified=0/16; no_first_write_opportunity=16/16; cohort_A=0 evaluable/0 identified; cohort_B=0/0; raw-only single-use assessor complete.",
+      "claim_boundary": "Opportunity boundary only. Does not show a negative post-write Learning→fitness mediation effect because no seed entered the exact branch. Does not overturn v0.304 general lifetime Learning qualification, qualify Selection/catalytic screening, or authorize horizon/seed rescue or an experiment-specific neural mechanism.",
+      "simulation_runs": 16,
+      "independent_assessment_runs": 1,
+      "complete_final_seed_artifacts": 16,
+      "partial_seed_artifacts": 0,
+      "evaluable_seed_count": 0,
+      "identified_seed_count": 0,
+      "invalid_seed_count": 0,
+      "no_first_write_opportunity_count": 16,
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
+      ]
     }
   ]
 }

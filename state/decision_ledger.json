@@ -3088,6 +3088,18 @@
       ],
       "source_doc": "docs/迭代/v0.320_exact_first_write_branch_finalization修复与fresh资格预注册.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PANEL",
+      "status": "EXACT_BRANCH_V2_INCONCLUSIVE_NO_FIRST_WRITE_OPPORTUNITY_SOURCE_AUDIT_REQUIRED",
+      "decision": "Freeze the single-use v2 result exactly as observed: 16/16 final seeds, 0 partial/invalid, but all 16 fresh sources are CENSOR_NO_FIRST_WRITE_OPPORTUNITY after the preregistered 128-tick search, hence 0 evaluable and no B0-B5 mediation verdict. Do not rerun, add seeds, extend horizon or weaken gates. Because v0.304 general lifetime Learning had 14/16 evaluable under the same 128-tick lineage horizon, the next legal unit is a zero-simulation source-first comparison of the two real source/config/write paths before any new target or mechanism admission. Selection/catalytic remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PANEL",
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
+      ],
+      "source_doc": "docs/迭代/v0.321_exact_first_write_branch_no_write_opportunity边界.md",
+      "next_experiment_ids": []
     }
   ]
 }
