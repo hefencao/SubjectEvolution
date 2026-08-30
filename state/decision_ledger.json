@@ -3390,6 +3390,14 @@
       "source_doc": "docs/迭代/v0.348_balanced_all_pair_capability_qualified_integrated_Selection资格预注册.md",
       "decision": "Freeze fresh capability-qualified integrated conjunction target with all 12 pairs prospectively covered once per cohort by balanced designated H1 arms. Execute only from the clean preregistration commit; no pair reuse/reassignment or new neural mechanism.",
       "next_p0": "EXECUTE_FRESH_BALANCED_ALL_PAIR_CAPABILITY_QUALIFIED_INTEGRATED_SELECTION_COLOCALIZATION"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1-PANEL",
+      "experiment_id": "SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1",
+      "status": "VALID_ALL_PAIR_NON_SUPPORT_COLOCALIZATION_MISMATCH_SOURCE_REVIEW_REQUIRED",
+      "source_doc": "docs/迭代/v0.349_balanced_all_pair_capability_qualified_integrated_Selection资格结果.md",
+      "decision": "Accept the fresh all-pair panel as valid scientific non-support. Capability-qualified primary exact-heredity leverage recurs, and mediation is broadly observable, but no exact pair co-localizes both across A/B. Do not rerun/reschedule or add a mechanism; next perform zero-simulation structure-level co-localization mismatch source review.",
+      "next_p0": "BALANCED_ALL_PAIR_INTEGRATED_COLOCALIZATION_MISMATCH_SOURCE_FIRST_REVIEW"
     }
   ]
 }

@@ -4124,13 +4124,13 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_BALANCED_ALL_PAIR_CAPABILITY_QUALIFIED_INTEGRATED_TARGET_FROZEN_EXECUTION_PENDING",
+      "status": "ACTIVE_VALID_ALL_PAIR_COLOCALIZATION_MISMATCH_SOURCE_REVIEW_REQUIRED",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "GENERATION1_REACQUISITION_SUPPORTED_CAPABILITY_QUALIFIED_TARGET_FROZEN",
+          "status": "GLOBAL_MEDIATION_OPPORTUNITY_PRESENT_BUT_SELECTION_ACTIVE_PAIRS_LACK_REALIZED_PERSISTENT_WRITE_PATH",
           "statement": "V3 global ordinary Learning is active (14399 H1 updated targets), but exact hereditary treatment structures rarely satisfy the minimum source-derived static policy-learning affordance (P1 3/24, P2 3/24), and static-positive does not guarantee realized generation>=1 persistent write. This structure-specific opportunity boundary is now the immediate prerequisite.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4178,7 +4178,7 @@
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "PRIMARY_ACF_HEREDITY_AND_V3_BRANCH_OWNERS_REUSED_NO_NEW_RUNTIME_MECHANISM",
+          "status": "V3_BRANCH_AND_PRIMARY_OWNERS_VALID_ZERO_MECHANICAL_INVALIDS",
           "statement": "V3 has zero invalid blocks/branches and source review finds the existing policy, feedback-plasticity and structure-heredity owners present; correlated mutation inadequacy is not established.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4224,7 +4224,7 @@
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "VALUE_NEUTRAL_STATIC_POSITIVE_FIXTURE_TARGET_FROZEN",
+          "status": "VALUE_NEUTRAL_STATIC_POSITIVE_FIXTURE_NO_POSITIVE_FITNESS_SIGN",
           "statement": "Static learnability is only a role-neutral structural prerequisite; V3 descriptive outcomes do not show a consistent positive reproductive direction and no reward/value owner is admitted.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4270,7 +4270,7 @@
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "PRIMARY_SELECTION_LEVERAGE_SUPPORTED_INTEGRATED_CONJUNCTION_EXECUTION_PENDING",
+          "status": "PRIMARY_EXACT_HEREDITY_LEVERAGE_RECURS_NOT_PRIMARY_BLOCKER",
           "statement": "V3 still shows some primary/heredity signal (7/24 primary recurrence, 3/24 primary+heredity) but cross-panel stability is weak. Selection-pressure/direction stability remains live only after the hereditary-structure learning-affordance prerequisite is independently resolved.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4319,7 +4319,7 @@
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "BALANCED_ALL_PAIR_INTEGRATED_TARGET_FROZEN_IDENTIFIABLE",
+          "status": "ALL_PAIR_OBSERVATION_VALID_COLOCALIZATION_MISMATCH_IDENTIFIED",
           "statement": "Observer identifiability is valid in V3; the new issue is scientific target-population identifiability: a claim about Learning-capable heritable structure was tested over many structures that are structurally incapable of the minimum current learning route. A separate reacquisition diagnostic is admitted before any conditional Selection qualification.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4363,7 +4363,7 @@
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.343 supports generation>=1 Learning reacquisition and v0.346 supports capability-qualified primary exact-heredity reproductive leverage. v0.348 now freezes a fresh all-pair prospective conjunction target; remaining question is same-pair directional Learning→fitness co-localization, not basic capability or primary leverage. Selection/catalytic remain HOLD until formal result."
+      "note": "v0.349 valid all-pair panel removes pair-undercoverage as an explanation. P1 and P2 each contain a fresh primary+exact-heredity pair, while 35/96 designated side tasks complete branches, yet no pair has A/B aligned Learning→fitness mediation. The main open problem is structure-level co-localization of persistent Learning routes with reproductive leverage; no rerun or mechanism admission is authorized."
     }
   ],
   "mechanism_proposals": [

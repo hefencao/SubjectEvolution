@@ -12919,12 +12919,12 @@
     {
       "id": "SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1",
       "type": "EXPERIMENT",
-      "status": "PREREGISTERED_BALANCED_ALL_PAIR_CAPABILITY_QUALIFIED_INTEGRATED_FRESH_TARGET_NO_EXECUTION",
-      "evidence_class": "PREREGISTRATION",
+      "status": "COMPLETE_VALID_NOT_QUALIFIED_BALANCED_ALL_PAIR_INTEGRATED_ZERO_IDENTIFIED_COLOCALIZATION_SOURCE_REVIEW_REQUIRED",
+      "evidence_class": "DEVELOPMENT_PROBE",
       "new_mechanism": false,
       "purpose": "Fresh conjunction qualification: over capability-qualified hereditary standing variation, test whether recurrent exact-heredity descendant-reproductive leverage contains same-pair, same-direction natural first-persistent-write Learning-to-fitness causal contribution under a prospective balanced all-pair designated-arm schedule.",
       "parent_experiment_id": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-REVIEW",
-      "source_doc": "docs/迭代/v0.348_balanced_all_pair_capability_qualified_integrated_Selection资格预注册.md",
+      "source_doc": "docs/迭代/v0.349_balanced_all_pair_capability_qualified_integrated_Selection资格结果.md",
       "stop_conditions": [
         "Simulation=0 in preregistration; formal execution separate from clean commit.",
         "Do not reuse v0.346 identified pairs or any prior structure/world identity as selector.",
@@ -13166,12 +13166,112 @@
         "static_affordance_positive_fitness_sign_assumed": false,
         "correlated_mutation_mechanism_authorized": false,
         "de_novo_enrichment_authorized": false,
-        "selection_gate_status": "HOLD_BALANCED_ALL_PAIR_INTEGRATED_EXECUTION_PENDING",
+        "selection_gate_status": "HOLD_VALID_ALL_PAIR_NON_SUPPORT_COLOCALIZATION_SOURCE_REVIEW_REQUIRED",
         "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
-        "next_p0": "EXECUTE_FRESH_BALANCED_ALL_PAIR_CAPABILITY_QUALIFIED_INTEGRATED_SELECTION_COLOCALIZATION"
+        "next_p0": "BALANCED_ALL_PAIR_INTEGRATED_COLOCALIZATION_MISMATCH_SOURCE_FIRST_REVIEW",
+        "execution_result": {
+          "status": "NOT_QUALIFIED_OR_INCONCLUSIVE",
+          "source_commit": "10b23f4c581b457a71f88bef15244c0b29e6f3bf",
+          "source_branch": "evolve-subject/selection-integrated-v4",
+          "target_identity": "c7651b8306cd28b856dc6e8b8cdd487040f136bc097a51129aa32f70f4f333a3",
+          "target_file_sha256": "5088ff53c7b535b34add47af23bdf7d148b7af511b120349fb862427598c3e84",
+          "requested_max_workers": 16,
+          "resolved_max_workers": 16,
+          "runner_rc": 0,
+          "final_arm_count": 32,
+          "partial_arm_count": 0,
+          "raw_report_count": 32,
+          "arm_manifest_count": 32,
+          "nonempty_child_stderr_count": 0,
+          "independent_assessment_runs": 1,
+          "assessor_rc": 0,
+          "invalid_block_count": 0,
+          "invalid_branch_count": 0,
+          "identified_pair_count": 0,
+          "repeatable_across_fresh_structure_panels": false,
+          "selection_qualification": false,
+          "primary_heredity_summary": {
+            "P1": {
+              "primary_recurrence_count": 2,
+              "identity_heredity_count": 3,
+              "primary_and_heredity_count": 1,
+              "primary_and_heredity_pairs": [
+                [
+                  2,
+                  3
+                ]
+              ]
+            },
+            "P2": {
+              "primary_recurrence_count": 1,
+              "identity_heredity_count": 1,
+              "primary_and_heredity_count": 1,
+              "primary_and_heredity_pairs": [
+                [
+                  8,
+                  9
+                ]
+              ]
+            }
+          },
+          "balanced_branch_summary": {
+            "side_task_count": 96,
+            "no_generation1_first_persistent_write_opportunity": 61,
+            "branch_complete_count": 35,
+            "evaluable_no_canonical_intent_divergence": 27,
+            "evaluable_no_complete_B0_B4_bridge": 7,
+            "complete_B0_B4_identified_branch_count": 1,
+            "aligned_integrated_pair_count": 0
+          },
+          "primary_heredity_pair_mediation": {
+            "P1_pair_2_3": {
+              "A_evaluable_side_count": 0,
+              "B_evaluable_side_count": 1,
+              "A_aligned_witnesses": 0,
+              "B_aligned_witnesses": 0
+            },
+            "P2_pair_8_9": {
+              "A_evaluable_side_count": 0,
+              "B_evaluable_side_count": 0,
+              "A_aligned_witnesses": 0,
+              "B_aligned_witnesses": 0
+            }
+          },
+          "sole_complete_B0_B4_witness": {
+            "panel": "P1",
+            "cohort": "A",
+            "pair": [
+              8,
+              9
+            ],
+            "structure_side": 9,
+            "anchor_tick": 26,
+            "C_H1": 0.0,
+            "selection_alignment": false
+          },
+          "panel_canonical_sha256": "2fc8c3391263870470b7e3ac54bc51e20c33f0b5706319089984233797c61cc1",
+          "panel_file_sha256": "d7681e313c3d3e5e59a512225970a794c5ac3353e6981fcbaf3af8fcbf496a14",
+          "artifact_manifest_canonical_sha256": "a411acde98236333c9766c1bc11e41f551d4d1ac5c0331fe2e431468d4115920",
+          "artifact_manifest_file_sha256": "2975ea8d0debd1f8326216e0a23efb81da8c2d129bde3a4ab7eb9d918651d7be",
+          "controller_stdout_sha256": "c87f73cc5e9103731a50e70f7132a4740db7e8ee539daa54a906d563affc204a",
+          "controller_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "assessor_stdout_sha256": "88cd57c6d6dcf48b0d0ff651e708575b84d223403c02803fb093b9b98fa78424",
+          "assessor_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "resume_or_rerun_authorized": false,
+          "reassessment_authorized": false,
+          "world_extension_authorized": false,
+          "pair_reschedule_authorized": false,
+          "correlated_mutation_mechanism_admitted": false,
+          "de_novo_enrichment_qualification": false,
+          "designer_fitness_or_reward": false,
+          "catalytic_qualification": false,
+          "scientific_verdict": "PRIMARY_EXACT_HEREDITY_LEVERAGE_RECURS_BUT_LEARNING_FITNESS_COLOCALIZATION_NOT_SUPPORTED",
+          "next_p0": "BALANCED_ALL_PAIR_INTEGRATED_COLOCALIZATION_MISMATCH_SOURCE_FIRST_REVIEW"
+        }
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1-PREREGISTRATION"
+        "EVID-SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1-PANEL"
       ]
     }
   ]
