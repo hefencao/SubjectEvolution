@@ -5009,6 +5009,37 @@
       "parent_evidence_ids": [
         "EVID-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-EXECUTION-HALTED",
+      "experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION",
+      "class": "EXECUTION_HALT",
+      "status": "HALTED_MECHANICAL_POSTFINALIZE_CLOSE_PATH_ASSESSMENT_FORBIDDEN",
+      "summary": "The sole v0.318 target execution started all 16 frozen seed subprocesses with max-workers=16. seed_97901 finalized raw artifacts, then child cleanup failed because Simulation metrics still pointed at the renamed _partial directory; runner correctly terminated all other active children. One final + fifteen partial directories remain, no panel/manifest and no assessor.",
+      "artifacts": [
+        "docs/迭代/v0.319_exact_first_write_branch_Learning_to_fitness执行中止.md",
+        "docs/results/SUBJECT_NN_EXACT_FIRST_WRITE_BRANCH_LEARNING_FITNESS_EXECUTION_HALTED.md",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_exact_first_write_learning_fitness_branch_v1/seed_97901/observation_report.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_exact_first_write_learning_fitness_branch_v1/seed_97901/seed_manifest.json"
+      ],
+      "target_identity": "97d9bf1ad5f24db2ae5a9cc4658489bc8943fd0a463a9d2c2c7419b96dbbc96b",
+      "target_file_sha256": "0203e7dd1b53a54198142b89098a46bf318b3312634771644342ad436517a969",
+      "result": "EXECUTION_HALTED_MECHANICAL; runner_rc=1; final seed artifacts=1; partial seeds=15; panel/manifest absent; assessor not invoked; no scientific verdict.",
+      "claim_boundary": "Mechanical execution-halt provenance only. No 979xx scientific raw interpretation, no B0–B5 or cohort verdict, no Selection/catalytic qualification and no authorization to rerun/resume any 979xx.",
+      "simulation_runs": 16,
+      "complete_final_seed_artifacts": 1,
+      "partial_seed_artifacts": 15,
+      "independent_assessment_runs": 0,
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-PREREGISTRATION"
+      ],
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_exact_first_write_learning_fitness_branch_v1",
+      "final_raw_report_sha256": "f065c8e17eaf65f4229dedbe604761234ec941279d2cd46baaa656e20ef7d30f",
+      "final_seed_manifest_sha256": "8d29fb76b745dadcda4fc0c498172c79d1b87790b166fa3ab971c9ff0f27b07a",
+      "controller_log_sha256": "c799efc83ca459710732d8ee9df86bc5caf6e16642535df40a2f4bf54c9770b8",
+      "failure_stderr_sha256": "fc30d32a15217acb27cc1852ca14514c3590b7dde6222ad879ed3f1212317b5c",
+      "start_sentinel_sha256": "d5c6629e10c8c277dc57bfb5c9de74d602c151acc6f83bde0580ac0bf5421002",
+      "runner_rc_file_sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
     }
   ]
 }

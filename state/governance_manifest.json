@@ -66,12 +66,12 @@
   "active_task": {
     "id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION",
     "type": "EXPERIMENT",
-    "status": "PREREGISTERED_FRESH_EXACT_FIRST_WRITE_BRANCH_NO_EXECUTION",
-    "purpose": "Frozen v0.318 fresh exact first-write full-world Learning→fitness branch target; simulation=0. Next legal action is a separate governed execution of the exact target, with process isolation/max-workers 0 or 16 and single-use raw-only assessment."
+    "status": "HALTED_MECHANICAL_POSTFINALIZE_CLOSE_PATH_ASSESSMENT_FORBIDDEN_FRESH_TARGET_REQUIRED",
+    "purpose": "Formal v0.318 target execution halted on a study-local post-finalize close-path defect. No scientific panel/assessor; 979xx retired. Next legal action is study-local cleanup-order repair followed by a new fresh preregistration."
   },
   "active_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.318_exact_first_write_branch_Learning_to_fitness资格预注册.md",
+  "active_iteration_source": "docs/迭代/v0.319_exact_first_write_branch_Learning_to_fitness执行中止.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -280,7 +280,8 @@
     "DEC-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PREREGISTRATION",
     "DEC-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL",
     "DEC-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW",
-    "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-PREREGISTRATION"
+    "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-PREREGISTRATION",
+    "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-EXECUTION-HALTED"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

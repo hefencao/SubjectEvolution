@@ -3066,6 +3066,17 @@
       ],
       "source_doc": "docs/迭代/v0.318_exact_first_write_branch_Learning_to_fitness资格预注册.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-EXECUTION-HALTED",
+      "status": "EXECUTION_HALTED_MECHANICAL_FRESH_TARGET_REQUIRED",
+      "decision": "v0.318 frozen exact-branch execution does not yield a scientific panel. The first completed child finalized seed_97901 then failed during finally cleanup because metrics.close wrote to the stale pre-rename partial path; run_panel fail-closed and terminated the other 15 active children. Do not assessor, resume, rerun or pool 979xx. Preserve target/B0–B5 unchanged. Next unit may repair only study-local close-before-rename/finalization mechanics, then must freeze a new target with fresh seeds. Selection/catalytic remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-EXECUTION-HALTED",
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-PREREGISTRATION"
+      ],
+      "source_doc": "docs/迭代/v0.319_exact_first_write_branch_Learning_to_fitness执行中止.md",
+      "next_experiment_ids": []
     }
   ]
 }

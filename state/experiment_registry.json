@@ -9089,12 +9089,12 @@
     {
       "id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION",
       "type": "PREREGISTRATION",
-      "status": "PREREGISTERED_FRESH_EXACT_FIRST_WRITE_BRANCH_NO_EXECUTION",
-      "evidence_class": "PREREGISTRATION",
+      "status": "HALTED_MECHANICAL_POSTFINALIZE_CLOSE_PATH_ASSESSMENT_FORBIDDEN_FRESH_TARGET_REQUIRED",
+      "evidence_class": "DEVELOPMENT_PROBE",
       "new_mechanism": false,
-      "purpose": "Freeze a fresh exact post-first-write full-world branch qualification for ordinary lifetime Learning→fitness mediation, using trusted Simulation.clone and value-neutral learned-delta rollback without reinterpreting 978xx or adding runtime/neural/fitness mechanisms.",
+      "purpose": "Record the only formal execution attempt of the v0.318 exact first-write branch target, which fail-closed on a study-local post-finalize cleanup-path defect after one seed directory finalized; no scientific panel or assessment is permitted and all 979xx are retired from reuse.",
       "parent_experiment_id": "SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW",
-      "source_doc": "docs/迭代/v0.318_exact_first_write_branch_Learning_to_fitness资格预注册.md",
+      "source_doc": "docs/迭代/v0.319_exact_first_write_branch_Learning_to_fitness执行中止.md",
       "stop_conditions": [
         "Preregistration commit runs zero simulations and does not execute 97901..97916.",
         "Do not read, rerun or reassess 978xx and do not use v0.316 witness/invalid rates, identities or timings to choose seeds, horizons, thresholds or witness rules.",
@@ -9219,14 +9219,67 @@
         "observer_feedback_to_subject": false,
         "designer_fitness_or_reward": false,
         "new_neural_capability": false,
-        "selection_gate_status": "HOLD_EXACT_BRANCH_MEDIATION_EXECUTION_PENDING",
+        "selection_gate_status": "HOLD_EXECUTION_HALTED_MECHANICAL_NO_PANEL",
         "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
-        "next_p0": "EXECUTE_FRESH_EXACT_FIRST_WRITE_BRANCH_LEARNING_FITNESS_MEDIATION"
+        "next_p0": "REPAIR_EXACT_FIRST_WRITE_BRANCH_POSTFINALIZE_CLOSE_AND_PREREGISTER_FRESH_TARGET",
+        "execution_result": {
+          "status": "HALTED_MECHANICAL_POSTFINALIZE_CLOSE_PATH_ASSESSMENT_FORBIDDEN",
+          "source_commit": "9072f8d19e37",
+          "target_identity": "97d9bf1ad5f24db2ae5a9cc4658489bc8943fd0a463a9d2c2c7419b96dbbc96b",
+          "target_file_sha256": "0203e7dd1b53a54198142b89098a46bf318b3312634771644342ad436517a969",
+          "requested_max_workers": 16,
+          "resolved_max_workers": 16,
+          "seed_process_isolation": true,
+          "runner_rc": 1,
+          "seed_processes_started": 16,
+          "final_seed_artifact_count": 1,
+          "final_seeds": [
+            97901
+          ],
+          "partial_seed_count": 15,
+          "partial_seeds": [
+            97902,
+            97903,
+            97904,
+            97905,
+            97906,
+            97907,
+            97908,
+            97909,
+            97910,
+            97911,
+            97912,
+            97913,
+            97914,
+            97915,
+            97916
+          ],
+          "panel_report_present": false,
+          "artifact_manifest_present": false,
+          "independent_assessor_invoked": false,
+          "scientific_panel_available": false,
+          "scientific_raw_fields_read_for_halt_record": false,
+          "partial_scientific_outcomes_read": false,
+          "root_cause": "run_seed renamed _partial_seed_97901 to seed_97901 before finally closing Simulation; metrics.close retained the stale _partial_seed_97901/source_run path and raised FileNotFoundError writing summary.json",
+          "failure_seed": 97901,
+          "failure_phase": "POST_FINALIZE_SIMULATION_CLOSE",
+          "failure_exception": "FileNotFoundError",
+          "final_raw_report_sha256": "f065c8e17eaf65f4229dedbe604761234ec941279d2cd46baaa656e20ef7d30f",
+          "final_seed_manifest_sha256": "8d29fb76b745dadcda4fc0c498172c79d1b87790b166fa3ab971c9ff0f27b07a",
+          "controller_log_sha256": "c799efc83ca459710732d8ee9df86bc5caf6e16642535df40a2f4bf54c9770b8",
+          "failure_stderr_sha256": "fc30d32a15217acb27cc1852ca14514c3590b7dde6222ad879ed3f1212317b5c",
+          "start_sentinel_sha256": "d5c6629e10c8c277dc57bfb5c9de74d602c151acc6f83bde0580ac0bf5421002",
+          "runner_rc_file_sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+          "resume_or_rerun_authorized": false,
+          "fresh_target_required": true,
+          "scientific_verdict": "NONE_EXECUTION_HALTED_BEFORE_PANEL"
+        }
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-PREREGISTRATION"
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-PREREGISTRATION",
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-EXECUTION-HALTED"
       ],
-      "result_summary": "PREREGISTERED_ONLY; simulation=0; exact target frozen; execution and single-use assessment are separate governed units."
+      "result_summary": "Formal execution halted mechanically after seed_97901 finalized but child cleanup returned rc=1; 15 other seeds are partial, assessor forbidden, no scientific B0–B5/cohort verdict. 979xx retired; fresh target required after study-local cleanup repair."
     }
   ]
 }
