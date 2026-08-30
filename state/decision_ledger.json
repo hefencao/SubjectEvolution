@@ -3374,6 +3374,14 @@
       "source_doc": "docs/迭代/v0.346_capability_qualified_standing_variation_Selection_leverage资格结果.md",
       "decision": "Primary randomized descendant-reproductive leverage and exact-heredity contribution recur in both fresh capability-qualified structure panels. Do not upgrade to Selection; next isolate fresh integrated Learning→fitness co-localization without outcome-adaptive pair reuse.",
       "next_p0": "CAPABILITY_QUALIFIED_INTEGRATED_SELECTION_COLOCALIZATION_SOURCE_FIRST_REVIEW"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-REVIEW",
+      "experiment_id": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-REVIEW",
+      "status": "SOURCE_REVIEW_COMPLETE_BALANCED_ALL_PAIR_CAPABILITY_QUALIFIED_INTEGRATED_PREREGISTRATION_AUTHORIZED",
+      "source_doc": "docs/迭代/v0.347_capability_qualified_integrated_Selection_colocalization_source-first审查.md",
+      "decision": "Use fresh static-positive standing variation and unchanged primary ACF/H1-H0 estimator; cover all 12 pairs prospectively by assigning each pair to one frozen H1 arm per cohort and observing both sides. Do not reuse v0.346 success pairs or add new neural mechanisms.",
+      "next_p0": "PREREGISTER_FRESH_BALANCED_ALL_PAIR_CAPABILITY_QUALIFIED_INTEGRATED_SELECTION_COLOCALIZATION"
     }
   ]
 }

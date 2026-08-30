@@ -5967,6 +5967,22 @@
         "docs/迭代/v0.346_capability_qualified_standing_variation_Selection_leverage资格结果.md",
         "docs/results/SUBJECT_NN_CAPABILITY_QUALIFIED_SELECTION_LEVERAGE_SUPPORTED.md"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-REVIEW",
+      "experiment_id": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-REVIEW",
+      "evidence_class": "CONTRACT_REVIEW",
+      "status": "COMPLETE_BALANCED_ALL_PAIR_CAPABILITY_QUALIFIED_INTEGRATED_SOURCE_REVIEW",
+      "source_doc": "docs/迭代/v0.347_capability_qualified_integrated_Selection_colocalization_source-first审查.md",
+      "simulation_runs": 0,
+      "historical_raw_reassessment": false,
+      "shared_runtime_change": false,
+      "v0343_reacquisition_supported": true,
+      "v0346_primary_leverage_supported": true,
+      "v0346_identified_pair_reuse_authorized": false,
+      "balanced_all_pair_design_admitted": true,
+      "correlated_mutation_implementation_authorized": false,
+      "selection_qualification": false
     }
   ]
 }

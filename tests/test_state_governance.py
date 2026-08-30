@@ -2498,7 +2498,7 @@ def test_capability_qualified_primary_selection_leverage_preregistration_remains
     assert evidence[evid_id]["target_identity"]==target_sha and evidence[evid_id]["primary_arm_count"]==32 and evidence[evid_id]["selection_qualification"] is False
     assert decisions[dec_id]["status"]=="PREREGISTRATION_COMPLETE_CAPABILITY_QUALIFIED_PRIMARY_SELECTION_LEVERAGE_EXECUTION_SEPARATE_UNIT" and decisions[dec_id]["source_doc"]==source and dec_id in manifest["active_decision_ids"]
 
-def test_capability_qualified_primary_selection_leverage_result_is_active_and_supported() -> None:
+def test_capability_qualified_primary_selection_leverage_result_remains_frozen_parent() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
@@ -2511,9 +2511,7 @@ def test_capability_qualified_primary_selection_leverage_result_is_active_and_su
     result_doc="docs/results/SUBJECT_NN_CAPABILITY_QUALIFIED_SELECTION_LEVERAGE_SUPPORTED.md"
     next_p0="CAPABILITY_QUALIFIED_INTEGRATED_SELECTION_COLOCALIZATION_SOURCE_FIRST_REVIEW"
     exp=experiments[exp_id]; pr=exp["protocol"]; r=pr["execution_result"]
-    assert experiments_doc["active_experiment_id"]==exp_id==manifest["active_experiment_id"]
-    assert manifest["active_task"]["id"]==exp_id and manifest["active_task"]["status"]==exp["status"]
-    assert manifest["active_iteration_source"]==source==exp["source_doc"]
+    assert exp_id in experiments and exp["source_doc"]==source
     assert exp["status"]=="COMPLETE_SUPPORTED_CAPABILITY_QUALIFIED_PRIMARY_SELECTION_LEVERAGE_INTEGRATED_SOURCE_REVIEW_REQUIRED"
     assert r["status"]=="REPEATABLE_CAPABILITY_QUALIFIED_STRUCTURE_SELECTION_LEVERAGE"
     assert r["source_commit"]=="4ba6e1528921b463252d2aea3517262ef9450394" and r["target_identity"]=="4981c5b3e9392b3674ce646235b50f6476f7fd3ae586221dbea582a60d787183"
@@ -2530,22 +2528,73 @@ def test_capability_qualified_primary_selection_leverage_result_is_active_and_su
     assert r["artifact_manifest_file_sha256"]=="c7dd98678f85dde367b3185f510895e27484f4725228e32211e7937a5c3faa20"
     assert r["resume_or_rerun_authorized"] is False and r["reassessment_authorized"] is False
     assert r["scientific_verdict"]=="CAPABILITY_QUALIFIED_PRIMARY_SELECTION_LEVERAGE_SUPPORTED_INTEGRATED_MEDIATION_NOT_TESTED" and r["next_p0"]==next_p0
-    assert pr["selection_gate_status"]=="HOLD_PRIMARY_LEVERAGE_SUPPORTED_INTEGRATED_MEDIATION_SOURCE_REVIEW_REQUIRED" and pr["catalytic_screening_status"]=="HOLD_SELECTION_GATE_OPEN" and pr["next_p0"]==next_p0
     assert evidence[evid_id]["status"]=="REPEATABLE_CAPABILITY_QUALIFIED_PRIMARY_SELECTION_LEVERAGE_SUPPORTED"
     assert evidence[evid_id]["simulation_runs"]==32 and evidence[evid_id]["complete_final_arm_artifacts"]==32 and evidence[evid_id]["partial_arm_artifacts"]==0 and evidence[evid_id]["independent_assessment_runs"]==1
     assert evidence[evid_id]["invalid_block_count"]==0 and evidence[evid_id]["identified_pair_count"]==4 and evidence[evid_id]["selection_qualification"] is False
     assert source in evidence[evid_id]["artifacts"] and result_doc in evidence[evid_id]["artifacts"]
     assert decisions[dec_id]["status"]=="CAPABILITY_QUALIFIED_PRIMARY_SELECTION_LEVERAGE_SUPPORTED_INTEGRATED_SOURCE_REVIEW_REQUIRED" and decisions[dec_id]["source_doc"]==source and dec_id in manifest["active_decision_ids"]
+
+def test_capability_qualified_integrated_colocalization_review_is_active() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    exp_id="SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-REVIEW"
+    evid_id=f"EVID-{exp_id}"; dec_id=f"DEC-{exp_id}"
+    source="docs/迭代/v0.347_capability_qualified_integrated_Selection_colocalization_source-first审查.md"
+    next_p0="PREREGISTER_FRESH_BALANCED_ALL_PAIR_CAPABILITY_QUALIFIED_INTEGRATED_SELECTION_COLOCALIZATION"
+    exp=experiments[exp_id]; pr=exp["protocol"]
+    assert experiments_doc["active_experiment_id"]==exp_id==manifest["active_experiment_id"]
+    assert manifest["active_task"]["id"]==exp_id and manifest["active_task"]["status"]==exp["status"]
+    assert manifest["active_iteration_source"]==source==exp["source_doc"]
+    assert exp["type"]=="CONTRACT_AUDIT" and exp["evidence_class"]=="CONTRACT_REVIEW" and exp["new_mechanism"] is False
+    assert exp["status"]=="COMPLETE_SOURCE_REVIEW_BALANCED_ALL_PAIR_CAPABILITY_QUALIFIED_INTEGRATED_PREREGISTRATION_ALLOWED"
+    assert pr["simulation_runs_authorized"]==0 and pr["historical_raw_reassessment_authorized"] is False and pr["shared_runtime_change"] is False and pr["new_runtime_mechanism_authorized"] is False
+    eb=pr["evidence_boundary"]
+    assert eb["generation1_learning_reacquisition"]=="SUPPORTED_V0343" and eb["capability_qualified_primary_selection_leverage"]=="SUPPORTED_V0346"
+    assert eb["v0346_identified_pair_count"]==4 and eb["v0346_pair_reuse_for_future_selector"] is False and eb["V3_branch_observer_valid_panel"] is True
+    cv=pr["candidate_verdicts"]
+    assert cv["C0_UPGRADE_V0346_TO_SELECTION"].startswith("REJECTED") and cv["C1_REUSE_V0346_IDENTIFIED_PAIRS"].startswith("REJECTED")
+    assert cv["C2_V3_STYLE_TWO_PAIR_SUBSET"].startswith("HOLD") and cv["C3_ALL_PAIRS_ALL_H1_ARMS"].startswith("REJECTED")
+    assert cv["C4_BALANCED_ALL_PAIR_DESIGNATED_ARM_MEDIATION"]=="ADMITTED_NEXT_DESIGN_FAMILY"
+    assert cv["C5_PRIMARY_THEN_ADAPT_BRANCH_WITHIN_SAME_TARGET"].startswith("REJECTED") and cv["C7_MUTATION_OR_REWARD_MECHANISM"].startswith("REJECTED")
+    primary=pr["primary_contract"]
+    assert primary["static_positive_panels"] is True and primary["panel_count"]==2 and primary["founders_per_panel"]==24 and primary["world_blocks_per_panel"]==4
+    assert primary["cohorts"]==["A","B"] and primary["reciprocal_assignments"] is True and primary["ordinary_learning_enabled_both_cells"] is True
+    assert primary["all_blocks_ITT"] is True and primary["ticks"]==256
+    sched=pr["balanced_mediation_schedule"]
+    assert sched["pair_count_per_panel"]==12 and sched["H1_arms_per_cohort"]==4 and sched["pairs_per_designated_arm"]==3
+    assert sched["designated_arms_per_pair_per_cohort"]==1 and sched["structure_sides_per_pair"]==2
+    assert sched["side_tasks_per_panel"]==48 and sched["side_tasks_total"]==96 and sched["fresh_schedule_seed_per_panel_cohort"] is True
+    assert sched["pair_schedule_outcome_independent"] is True and sched["no_reassignment_after_no_opportunity"] is True
+    branch=pr["branch_contract"]
+    assert branch["generation_min"]==1 and branch["first_persistent_write_per_owner_lifetime"] is True and branch["quantized_nonpersistent_is_not_write"] is True
+    assert branch["predeath_capture"] is True and branch["no_survivor_skip"] is True and branch["trusted_clone_exact"] is True
+    assert branch["scoped_learned_state_neutralization"] is True and branch["future_learning_enabled_both_branches"] is True and branch["phase_correct_preintent_world_projection"] is True
+    assert branch["same_owner_B2_B4"] is True and branch["B4_within_primary_T"] is True and branch["structure_oriented_M_aligned_with_C_H1"] is True
+    gate=pr["integrated_gate"]
+    assert gate["primary_ACF_recurrence"] is True and gate["identity_heredity_contribution"] is True and gate["A_B_designated_arm_mediation_recurrence"] is True
+    assert gate["panel_support"]=="at least one pair passes all three layers" and gate["overall_support"]=="both independent panels supported"
+    assert gate["selection_qualification_if_supported"]=="DEVELOPMENT_GRADE_ONLY" and gate["primary_censor_by_mediation_opportunity"] is False
+    assert pr["correlated_mutation_status"]=="HYPOTHESIS_ONLY_NOT_ADMITTED"
+    assert pr["selection_gate_status"]=="HOLD_BALANCED_ALL_PAIR_INTEGRATED_PREREGISTRATION_REQUIRED" and pr["catalytic_screening_status"]=="HOLD_SELECTION_GATE_OPEN" and pr["next_p0"]==next_p0
+    assert evidence[evid_id]["status"]=="COMPLETE_BALANCED_ALL_PAIR_CAPABILITY_QUALIFIED_INTEGRATED_SOURCE_REVIEW"
+    assert evidence[evid_id]["simulation_runs"]==0 and evidence[evid_id]["historical_raw_reassessment"] is False and evidence[evid_id]["shared_runtime_change"] is False
+    assert evidence[evid_id]["v0343_reacquisition_supported"] is True and evidence[evid_id]["v0346_primary_leverage_supported"] is True and evidence[evid_id]["v0346_identified_pair_reuse_authorized"] is False
+    assert evidence[evid_id]["balanced_all_pair_design_admitted"] is True and evidence[evid_id]["correlated_mutation_implementation_authorized"] is False and evidence[evid_id]["selection_qualification"] is False
+    assert decisions[dec_id]["status"]=="SOURCE_REVIEW_COMPLETE_BALANCED_ALL_PAIR_CAPABILITY_QUALIFIED_INTEGRATED_PREREGISTRATION_AUTHORIZED" and decisions[dec_id]["source_doc"]==source and dec_id in manifest["active_decision_ids"]
     proposal={x["id"]:x for x in hypotheses["mechanism_proposals"]}["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]
     assert proposal["status"]=="HYPOTHESIS_ONLY"
     issue=next(x for x in hypotheses["issues"] if x["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_CAPABILITY_QUALIFIED_INTEGRATED_SELECTION_COLOCALIZATION_SOURCE_REVIEW_REQUIRED"
+    assert issue["status"]=="ACTIVE_BALANCED_ALL_PAIR_CAPABILITY_QUALIFIED_INTEGRATED_PREREGISTRATION_REQUIRED"
     by={x["id"]:x for x in issue["competing_explanations"]}
     assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="GENERATION1_REACQUISITION_SUPPORTED_NOT_PRIMARY_BLOCKER"
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="PRIMARY_ACF_EXACT_HEREDITY_OWNER_SUPPORTED_CAPABILITY_QUALIFIED"
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="PRIMARY_ACF_HEREDITY_AND_EXACT_BRANCH_OWNERS_AVAILABLE"
     assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="VALUE_NEUTRAL_CAPABILITY_FIXTURE_NO_POSITIVE_FITNESS_SIGN"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="CAPABILITY_QUALIFIED_PRIMARY_SELECTION_LEVERAGE_SUPPORTED_NOT_PRIMARY_BLOCKER"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="INTEGRATED_LEARNING_FITNESS_COLOCALIZATION_REMAINS_OPEN_AFTER_PRIMARY_SUPPORT"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="PRIMARY_SELECTION_LEVERAGE_SUPPORTED_INTEGRATED_MEDIATION_REMAINS"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="BALANCED_ALL_PAIR_MEDIATION_OBSERVATION_DESIGN_ADMITTED"
 
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:

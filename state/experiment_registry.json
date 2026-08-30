@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-DIAGNOSTIC",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-REVIEW",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -12798,6 +12798,123 @@
         "EVID-SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-DIAGNOSTIC-PANEL"
       ],
       "result_summary": "Fresh capability-qualified standing variation supports recurrent primary descendant-reproductive ACF with exact-heredity contribution in both independent panels (2 identified pairs per panel, 0 invalid blocks). This closes D primary leverage as the main blocker; integrated Learning→fitness co-localization remains required before Selection qualification."
+    },
+    {
+      "id": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-REVIEW",
+      "type": "CONTRACT_AUDIT",
+      "status": "COMPLETE_SOURCE_REVIEW_BALANCED_ALL_PAIR_CAPABILITY_QUALIFIED_INTEGRATED_PREREGISTRATION_ALLOWED",
+      "evidence_class": "CONTRACT_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Zero-simulation conjunction review after supported generation1 Learning reacquisition and capability-qualified primary Selection leverage. Admit fresh balanced all-pair designated-arm exact Learning→fitness co-localization without outcome-adaptive pair selection or new neural mechanisms.",
+      "parent_experiment_id": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-DIAGNOSTIC",
+      "source_doc": "docs/迭代/v0.347_capability_qualified_integrated_Selection_colocalization_source-first审查.md",
+      "stop_conditions": [
+        "Simulation runs=0; do not rerun or reassess v0.343/v0.346 raw.",
+        "Do not reuse v0.346 identified pair identities or structures as future selectors.",
+        "Do not alter primary ACF/H1-H0 estimand, assign positive value to static affordance, or censor primary blocks by mediation opportunity.",
+        "Do not enable correlated motif mutation, reproduction-specific reward or de-novo enrichment.",
+        "Do not allocate mediation tasks after seeing primary outcome; pair-to-arm schedule must be frozen prospectively."
+      ],
+      "support_conditions": [
+        "v0.343 supports repeatable generation>=1 persistent Learning reacquisition in two fresh static-positive panels.",
+        "v0.346 supports recurrent primary ACF plus exact-heredity contribution in two fresh capability-qualified panels.",
+        "V3 exact branch machinery completed a valid 32-arm panel with zero invalid blocks/branches, so existing study-local observer/clone/intervention owners are adequate.",
+        "Balanced designated-arm schedule can cover all 12 pairs prospectively while bounding branch continuation cost."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "protocol": {
+        "mode": "capability-qualified-balanced-all-pair-integrated-colocalization-source-review-only",
+        "simulation_runs_authorized": 0,
+        "historical_raw_reassessment_authorized": false,
+        "shared_runtime_change": false,
+        "new_runtime_mechanism_authorized": false,
+        "evidence_boundary": {
+          "generation1_learning_reacquisition": "SUPPORTED_V0343",
+          "capability_qualified_primary_selection_leverage": "SUPPORTED_V0346",
+          "v0346_identified_pair_count": 4,
+          "v0346_pair_reuse_for_future_selector": false,
+          "V3_branch_observer_valid_panel": true
+        },
+        "candidate_verdicts": {
+          "C0_UPGRADE_V0346_TO_SELECTION": "REJECTED_NO_LEARNING_FITNESS_MEDIATION",
+          "C1_REUSE_V0346_IDENTIFIED_PAIRS": "REJECTED_OUTCOME_ADAPTIVE_SELECTOR",
+          "C2_V3_STYLE_TWO_PAIR_SUBSET": "HOLD_LEGAL_BUT_UNNECESSARILY_NARROW",
+          "C3_ALL_PAIRS_ALL_H1_ARMS": "REJECTED_UNNECESSARY_BRANCH_COST",
+          "C4_BALANCED_ALL_PAIR_DESIGNATED_ARM_MEDIATION": "ADMITTED_NEXT_DESIGN_FAMILY",
+          "C5_PRIMARY_THEN_ADAPT_BRANCH_WITHIN_SAME_TARGET": "REJECTED_POST_OUTCOME_ALLOCATION",
+          "C6_CHRONIC_L0_NECESSITY": "HOLD_HISTORICAL_DIFFERENT_ESTIMAND",
+          "C7_MUTATION_OR_REWARD_MECHANISM": "REJECTED_MECHANISM_ADMISSION_NOT_MET"
+        },
+        "primary_contract": {
+          "static_positive_panels": true,
+          "panel_count": 2,
+          "founders_per_panel": 24,
+          "world_blocks_per_panel": 4,
+          "cohorts": [
+            "A",
+            "B"
+          ],
+          "reciprocal_assignments": true,
+          "cells": [
+            "H1_EXACT_HEREDITY",
+            "H0_SAME_PANEL_STATIC_POSITIVE_IDENTITY_REPLACEMENT"
+          ],
+          "ordinary_learning_enabled_both_cells": true,
+          "all_blocks_ITT": true,
+          "ticks": 256,
+          "pair_primary_recurrence": "A/B C_H1 nonzero same sign",
+          "pair_identity_heredity": "A/B DeltaH nonzero aligned with C_H1"
+        },
+        "balanced_mediation_schedule": {
+          "pair_count_per_panel": 12,
+          "H1_arms_per_cohort": 4,
+          "pairs_per_designated_arm": 3,
+          "designated_arms_per_pair_per_cohort": 1,
+          "structure_sides_per_pair": 2,
+          "side_tasks_per_panel": 48,
+          "side_tasks_total": 96,
+          "fresh_schedule_seed_per_panel_cohort": true,
+          "pair_schedule_outcome_independent": true,
+          "no_reassignment_after_no_opportunity": true
+        },
+        "branch_contract": {
+          "generation_min": 1,
+          "first_persistent_write_per_owner_lifetime": true,
+          "quantized_nonpersistent_is_not_write": true,
+          "predeath_capture": true,
+          "no_survivor_skip": true,
+          "trusted_clone_exact": true,
+          "scoped_learned_state_neutralization": true,
+          "future_learning_enabled_both_branches": true,
+          "phase_correct_preintent_world_projection": true,
+          "same_owner_B2_B4": true,
+          "B4_within_primary_T": true,
+          "structure_oriented_M_aligned_with_C_H1": true
+        },
+        "integrated_gate": {
+          "primary_ACF_recurrence": true,
+          "identity_heredity_contribution": true,
+          "A_B_designated_arm_mediation_recurrence": true,
+          "panel_support": "at least one pair passes all three layers",
+          "overall_support": "both independent panels supported",
+          "selection_qualification_if_supported": "DEVELOPMENT_GRADE_ONLY",
+          "primary_censor_by_mediation_opportunity": false
+        },
+        "correlated_mutation_status": "HYPOTHESIS_ONLY_NOT_ADMITTED",
+        "selection_gate_status": "HOLD_BALANCED_ALL_PAIR_INTEGRATED_PREREGISTRATION_REQUIRED",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "PREREGISTER_FRESH_BALANCED_ALL_PAIR_CAPABILITY_QUALIFIED_INTEGRATED_SELECTION_COLOCALIZATION"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-REVIEW"
+      ],
+      "result_summary": "Zero-simulation review admits fresh capability-qualified integrated Selection co-localization with balanced all-pair designated-arm mediation. All 12 pairs remain prospectively eligible while branch cost is bounded; no v0.346 success pair is reused and no new neural mechanism is admitted."
     }
   ]
 }
