@@ -1,0 +1,10 @@
+{
+  "study_id": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-DIAGNOSTIC",
+  "evidence_class": "PREREGISTRATION",
+  "shared_runtime_change": false,
+  "selection_qualification": false,
+  "correlated_mutation_mechanism": false,
+  "de_novo_enrichment": false,
+  "designer_fitness_or_reward": false,
+  "preregistration_simulation_runs": 0
+}

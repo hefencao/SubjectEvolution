@@ -66,14 +66,14 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-REVIEW",
-    "type": "CONTRACT_AUDIT",
-    "status": "COMPLETE_SOURCE_REVIEW_CAPABILITY_QUALIFIED_PRIMARY_SELECTION_LEVERAGE_DIAGNOSTIC_PREREGISTRATION_ALLOWED",
-    "purpose": "Isolate D selection leverage after Learning reacquisition prerequisite support; admit fresh capability-qualified primary ACF+heredity diagnostic only."
+    "id": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-DIAGNOSTIC",
+    "type": "EXPERIMENT",
+    "status": "PREREGISTERED_CAPABILITY_QUALIFIED_PRIMARY_SELECTION_LEVERAGE_FRESH_TARGET_NO_EXECUTION",
+    "purpose": "Fresh primary-only capability-qualified standing-variation Selection leverage diagnostic; isolate D ACF/exact-heredity leverage before restoring integrated mediation."
   },
-  "active_experiment_id": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-DIAGNOSTIC",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.344_capability_qualified_standing_variation_Selection_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.345_capability_qualified_standing_variation_Selection_leverage资格预注册.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -308,7 +308,8 @@
     "DEC-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW",
     "DEC-SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC-PREREGISTRATION",
     "DEC-SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC-PANEL",
-    "DEC-SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-REVIEW"
+    "DEC-SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-REVIEW",
+    "DEC-SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-DIAGNOSTIC-PREREGISTRATION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

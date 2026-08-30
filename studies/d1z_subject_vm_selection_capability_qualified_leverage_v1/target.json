@@ -1,0 +1,893 @@
+{
+  "schema": "se-subject-vm-selection-capability-qualified-leverage-target-v1",
+  "study_id": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-DIAGNOSTIC",
+  "evidence_class": "PREREGISTRATION",
+  "parent_experiment_id": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-REVIEW",
+  "question": "Within fresh role-neutral static-positive standing variation, does exact hereditary SubjectVM structure identity produce recurrent descendant-reproductive leverage under randomized reciprocal world placement, relative to a static-positive functional-neutral identity replacement?",
+  "frozen_boundaries": {
+    "v0343_reacquisition_prerequisite": "SUPPORTED",
+    "selection_qualification_under_test": false,
+    "exact_B0_B4_branch_included": false,
+    "static_affordance_positive_fitness_sign_assumed": false,
+    "correlated_mutation_mechanism_admitted": false,
+    "de_novo_enrichment_admitted": false
+  },
+  "structure_panels": {
+    "P1": {
+      "candidate_seeds": [
+        131101,
+        131102,
+        131103,
+        131104,
+        131105,
+        131106,
+        131107,
+        131108,
+        131109,
+        131110,
+        131111,
+        131112,
+        131113,
+        131114,
+        131115,
+        131116
+      ],
+      "candidate_positive_count": 38,
+      "candidate_positive_count_by_seed": {
+        "131101": 4,
+        "131102": 3,
+        "131103": 0,
+        "131104": 0,
+        "131105": 1,
+        "131106": 1,
+        "131107": 1,
+        "131108": 0,
+        "131109": 3,
+        "131110": 2,
+        "131111": 5,
+        "131112": 3,
+        "131113": 6,
+        "131114": 4,
+        "131115": 3,
+        "131116": 2
+      },
+      "selected_descriptors": [
+        {
+          "candidate_seed": 131101,
+          "source_row": 20,
+          "structural_sha256": "a036caf66e3f8f8528e718a5b6839671560e7eef6e963f4e33c6c5b37c0e92b0",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131101,
+          "source_row": 21,
+          "structural_sha256": "c87375fc792e927df095b28578488d3478639da3b84e3e26704c6e85be40eb8c",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131101,
+          "source_row": 22,
+          "structural_sha256": "128bd1042ef11c11f6707539d01a5dcb4692d48bbcf8170322ff67111ac8bc59",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131101,
+          "source_row": 23,
+          "structural_sha256": "971523fa897f3ec64bc1c68c9e5227ff0154d7915f450ac07cc943b0eddaf4a3",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131102,
+          "source_row": 11,
+          "structural_sha256": "7b4f68036e95c5d784cf90af7c3c1f011b148f74ed868665f9a14d2858ddffcb",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131102,
+          "source_row": 15,
+          "structural_sha256": "e3f4383ddb77e41a8f0501f83f0e419b14ae564e4cec64c9b9f48007db61fbfa",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131102,
+          "source_row": 16,
+          "structural_sha256": "777a57ab105089303fced6d4b97f9237c0f523ce8a75bba89541e9f5cfb049a0",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131105,
+          "source_row": 3,
+          "structural_sha256": "7e3185ad024535fe6360c29519700693f7385ccb3374fbe2485d9f538a332556",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131106,
+          "source_row": 0,
+          "structural_sha256": "84067898f251ec5ab68190cb8048a59bca4f0a27c15cef429efd2d3c71095ac4",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131107,
+          "source_row": 9,
+          "structural_sha256": "510316d45cb5b337a44edc6a708da2c490e58f21e425ebcd94f5bcfdcc2b2d31",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131109,
+          "source_row": 8,
+          "structural_sha256": "bd8a6098f086fbbd59da53923394e30f24fea034486279c41bdebdc4fe71ebfd",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131109,
+          "source_row": 16,
+          "structural_sha256": "e119676a67eb89997519d94a52764675c8b797e396996c1828195ef84ab0eb3e",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131109,
+          "source_row": 17,
+          "structural_sha256": "68f5169b4ba5db6163402e3d288029ffd77820f506f841b717436641c10ffeed",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131110,
+          "source_row": 5,
+          "structural_sha256": "5452640692058c7d9a131dc161a373daffb76332898ff3c1bd479747ab4c2ab6",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131110,
+          "source_row": 22,
+          "structural_sha256": "aa0d72a090ca916589820a0c2a88e53399daf7c49a2420fcd37106d554e0f6e0",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131111,
+          "source_row": 1,
+          "structural_sha256": "503549837ac3171edc7e96a8e498f8394302d1ff7dae6aa679456aca7c938839",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131111,
+          "source_row": 2,
+          "structural_sha256": "d2468642ff380b88a4611fc2f0b507aa02ec5d8969482e63a497ee1e4a5b394b",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131111,
+          "source_row": 7,
+          "structural_sha256": "9a146ac8c2674b23abe00c8036738693e026e98dc4b302805367b330ba3a1ded",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131111,
+          "source_row": 15,
+          "structural_sha256": "66b21e194569810c73bc5e00ad208c5ce95d847af19719ceef28722d20398655",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131111,
+          "source_row": 23,
+          "structural_sha256": "d1c1fbfb8247cb26bfb6b6b8be92815493166e13a064525e0281a33e95372473",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131112,
+          "source_row": 19,
+          "structural_sha256": "69ca832df47f39aac5bb5274519489b2db19de668f0cb07dc63cf8c82ebee6ef",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131112,
+          "source_row": 20,
+          "structural_sha256": "0a0101913c2fb1314fde4ac276481320fc2b7ef464bb3db16f48ea1022ecaf4c",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131112,
+          "source_row": 21,
+          "structural_sha256": "573a0d650c9421b19e4136f37d98be258084753f4ab634f4ad97199ae871e0a7",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131113,
+          "source_row": 9,
+          "structural_sha256": "61bf53af1f1dc370223c28fae835fb12401471c7a9988f64ebc6fc9ab295fffb",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        }
+      ],
+      "selected_panel_sha256": "155e89da912fe302b28f227949c4039c49f174672c0f784faa8b40cec31c54f2",
+      "selected_structure_hashes": [
+        "a036caf66e3f8f8528e718a5b6839671560e7eef6e963f4e33c6c5b37c0e92b0",
+        "c87375fc792e927df095b28578488d3478639da3b84e3e26704c6e85be40eb8c",
+        "128bd1042ef11c11f6707539d01a5dcb4692d48bbcf8170322ff67111ac8bc59",
+        "971523fa897f3ec64bc1c68c9e5227ff0154d7915f450ac07cc943b0eddaf4a3",
+        "7b4f68036e95c5d784cf90af7c3c1f011b148f74ed868665f9a14d2858ddffcb",
+        "e3f4383ddb77e41a8f0501f83f0e419b14ae564e4cec64c9b9f48007db61fbfa",
+        "777a57ab105089303fced6d4b97f9237c0f523ce8a75bba89541e9f5cfb049a0",
+        "7e3185ad024535fe6360c29519700693f7385ccb3374fbe2485d9f538a332556",
+        "84067898f251ec5ab68190cb8048a59bca4f0a27c15cef429efd2d3c71095ac4",
+        "510316d45cb5b337a44edc6a708da2c490e58f21e425ebcd94f5bcfdcc2b2d31",
+        "bd8a6098f086fbbd59da53923394e30f24fea034486279c41bdebdc4fe71ebfd",
+        "e119676a67eb89997519d94a52764675c8b797e396996c1828195ef84ab0eb3e",
+        "68f5169b4ba5db6163402e3d288029ffd77820f506f841b717436641c10ffeed",
+        "5452640692058c7d9a131dc161a373daffb76332898ff3c1bd479747ab4c2ab6",
+        "aa0d72a090ca916589820a0c2a88e53399daf7c49a2420fcd37106d554e0f6e0",
+        "503549837ac3171edc7e96a8e498f8394302d1ff7dae6aa679456aca7c938839",
+        "d2468642ff380b88a4611fc2f0b507aa02ec5d8969482e63a497ee1e4a5b394b",
+        "9a146ac8c2674b23abe00c8036738693e026e98dc4b302805367b330ba3a1ded",
+        "66b21e194569810c73bc5e00ad208c5ce95d847af19719ceef28722d20398655",
+        "d1c1fbfb8247cb26bfb6b6b8be92815493166e13a064525e0281a33e95372473",
+        "69ca832df47f39aac5bb5274519489b2db19de668f0cb07dc63cf8c82ebee6ef",
+        "0a0101913c2fb1314fde4ac276481320fc2b7ef464bb3db16f48ea1022ecaf4c",
+        "573a0d650c9421b19e4136f37d98be258084753f4ab634f4ad97199ae871e0a7",
+        "61bf53af1f1dc370223c28fae835fb12401471c7a9988f64ebc6fc9ab295fffb"
+      ],
+      "selected_count": 24,
+      "all_static_positive": true,
+      "arrays_materialized_for_verification_only": [
+        "node_expressed",
+        "node_region",
+        "node_operator_id",
+        "node_activation_period",
+        "node_activation_phase",
+        "node_bias",
+        "node_retention",
+        "node_input_port",
+        "node_input_gate",
+        "node_output_port",
+        "node_output_gate",
+        "node_modulation_gate",
+        "node_trace_port",
+        "node_trace_gate",
+        "node_signal_port",
+        "node_signal_gate",
+        "node_target_port",
+        "node_target_gate",
+        "node_prediction_port",
+        "node_prediction_gate",
+        "node_recall_port",
+        "node_recall_gate",
+        "node_feedback_port",
+        "node_feedback_gate",
+        "node_eligibility_gate",
+        "node_eligibility_temporal_mix",
+        "node_plasticity_flags",
+        "edge_expressed",
+        "edge_region",
+        "edge_source",
+        "edge_target",
+        "edge_forward_gate",
+        "edge_delay",
+        "edge_bandwidth",
+        "edge_phase_mask",
+        "edge_eligibility_gate",
+        "edge_eligibility_temporal_mix",
+        "plasticity_flags"
+      ]
+    },
+    "P2": {
+      "candidate_seeds": [
+        131117,
+        131118,
+        131119,
+        131120,
+        131121,
+        131122,
+        131123,
+        131124,
+        131125,
+        131126,
+        131127,
+        131128,
+        131129,
+        131130,
+        131131,
+        131132
+      ],
+      "candidate_positive_count": 34,
+      "candidate_positive_count_by_seed": {
+        "131117": 2,
+        "131118": 4,
+        "131119": 4,
+        "131120": 0,
+        "131121": 0,
+        "131122": 2,
+        "131123": 1,
+        "131124": 4,
+        "131125": 3,
+        "131126": 2,
+        "131127": 1,
+        "131128": 0,
+        "131129": 1,
+        "131130": 3,
+        "131131": 4,
+        "131132": 3
+      },
+      "selected_descriptors": [
+        {
+          "candidate_seed": 131117,
+          "source_row": 6,
+          "structural_sha256": "b1932b19746c32217c980d2d34b3a442e0a4c37fdf5dfc4f37cbae2a41b9fddb",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131117,
+          "source_row": 8,
+          "structural_sha256": "fa8232ce715fdab12479d2fd55e9c9704b9a63de456fc7e7b8bbabbd5af51a94",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131118,
+          "source_row": 0,
+          "structural_sha256": "fa1bdccbc2dbda9fbcf88456a42aafd88b9d8a9ed1be3939607843ce77a01025",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131118,
+          "source_row": 2,
+          "structural_sha256": "bdd28d5cfc528dc189000af7efa96d82f37e339eed4e66dd1a58a5fcb1973375",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131118,
+          "source_row": 15,
+          "structural_sha256": "907332d9ce62db22dd5290c44b3e106ac48a5ca2c361b6e7c9a473c3fcea48cd",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131118,
+          "source_row": 19,
+          "structural_sha256": "b87153b0cbd04fef7e55b01fb2235ed4e15290b77d9435a746008cc93f7592e6",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131119,
+          "source_row": 2,
+          "structural_sha256": "a3a9d0399dd744fc267e0ed80750b0503989d3947416f7e567df31a0ea162596",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131119,
+          "source_row": 8,
+          "structural_sha256": "696f9f07de96e78e820c4d5999abe209bd1c8373e75357a5faf526978997bbcf",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131119,
+          "source_row": 17,
+          "structural_sha256": "ce8b667194066f009f675bfea4b866eefdd12be05b71435c21ba2859ca37edbf",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131119,
+          "source_row": 22,
+          "structural_sha256": "c5f2e1cc5850f711af0ae487539a519d7161c15fdfeccdf30bfb2b0deb56f03b",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131122,
+          "source_row": 13,
+          "structural_sha256": "60f03d5b61e1ac0b22df824064f8602cc42a1e5307c7d25a2203fffe39accfd6",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131122,
+          "source_row": 18,
+          "structural_sha256": "04982fb23de4ef81353cd09c2a65fed5d3f5845b427231e117c12c1f4fb63e68",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131123,
+          "source_row": 13,
+          "structural_sha256": "46b5f7dbbf07a5be14f160e94fe2d396aeeb68e3e46cd87d6bef1a02f7302a16",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131124,
+          "source_row": 3,
+          "structural_sha256": "a5fa18f56e9b2bd69910caf31502c404fe908e02a2a1bce8e088c245117e6c29",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131124,
+          "source_row": 8,
+          "structural_sha256": "2d463ae1e425777e09a86bd414ecc778d74d6bdd8861c0b9b084d61266d217d8",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131124,
+          "source_row": 9,
+          "structural_sha256": "2bee66ada45cff7e504025e88e720f7f6a5eb3747c9ed801be28102bdab45eae",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131124,
+          "source_row": 12,
+          "structural_sha256": "890ca931262e693d7bce6d5b8b50710af86de34364ae71e6d9c5413491bbe470",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131125,
+          "source_row": 2,
+          "structural_sha256": "7e9f4e68ffb625ac2a8dacea673cdef40b4a8abe18c61af5481f8b10fd07cacc",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131125,
+          "source_row": 7,
+          "structural_sha256": "a6a0cff1b88761b05d2b44b9a17c8e51d6e205e8dccf81db4851dc0892aa5820",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131125,
+          "source_row": 20,
+          "structural_sha256": "bf6bd4bafdb2c08d55fa3acd058753d8310cbd84bed7ebbaddc19bf828e862c3",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131126,
+          "source_row": 19,
+          "structural_sha256": "c8eb00ecf4539475eec445b123bf39626985ec83f290f42a68b880cb58271162",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131126,
+          "source_row": 20,
+          "structural_sha256": "0d1b14aec25d160bb8f3cafe01b6fc48781112f70f47ce5ec370409c94b27d09",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131127,
+          "source_row": 15,
+          "structural_sha256": "2627cc269a9fd45f531329bbd9efd7e794270df964eb59671ba69dd433514b2a",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        },
+        {
+          "candidate_seed": 131129,
+          "source_row": 6,
+          "structural_sha256": "fb7070e0bbf39a5e9b170ef89f530344c594b165f83b76e817991d8dfaef11fb",
+          "affordance_schema": "static-policy-learning-affordance-v1"
+        }
+      ],
+      "selected_panel_sha256": "248edf1956c700bafe3b766ba4938ca72052fecb312eb43d6ecdbf94d0e4547b",
+      "selected_structure_hashes": [
+        "b1932b19746c32217c980d2d34b3a442e0a4c37fdf5dfc4f37cbae2a41b9fddb",
+        "fa8232ce715fdab12479d2fd55e9c9704b9a63de456fc7e7b8bbabbd5af51a94",
+        "fa1bdccbc2dbda9fbcf88456a42aafd88b9d8a9ed1be3939607843ce77a01025",
+        "bdd28d5cfc528dc189000af7efa96d82f37e339eed4e66dd1a58a5fcb1973375",
+        "907332d9ce62db22dd5290c44b3e106ac48a5ca2c361b6e7c9a473c3fcea48cd",
+        "b87153b0cbd04fef7e55b01fb2235ed4e15290b77d9435a746008cc93f7592e6",
+        "a3a9d0399dd744fc267e0ed80750b0503989d3947416f7e567df31a0ea162596",
+        "696f9f07de96e78e820c4d5999abe209bd1c8373e75357a5faf526978997bbcf",
+        "ce8b667194066f009f675bfea4b866eefdd12be05b71435c21ba2859ca37edbf",
+        "c5f2e1cc5850f711af0ae487539a519d7161c15fdfeccdf30bfb2b0deb56f03b",
+        "60f03d5b61e1ac0b22df824064f8602cc42a1e5307c7d25a2203fffe39accfd6",
+        "04982fb23de4ef81353cd09c2a65fed5d3f5845b427231e117c12c1f4fb63e68",
+        "46b5f7dbbf07a5be14f160e94fe2d396aeeb68e3e46cd87d6bef1a02f7302a16",
+        "a5fa18f56e9b2bd69910caf31502c404fe908e02a2a1bce8e088c245117e6c29",
+        "2d463ae1e425777e09a86bd414ecc778d74d6bdd8861c0b9b084d61266d217d8",
+        "2bee66ada45cff7e504025e88e720f7f6a5eb3747c9ed801be28102bdab45eae",
+        "890ca931262e693d7bce6d5b8b50710af86de34364ae71e6d9c5413491bbe470",
+        "7e9f4e68ffb625ac2a8dacea673cdef40b4a8abe18c61af5481f8b10fd07cacc",
+        "a6a0cff1b88761b05d2b44b9a17c8e51d6e205e8dccf81db4851dc0892aa5820",
+        "bf6bd4bafdb2c08d55fa3acd058753d8310cbd84bed7ebbaddc19bf828e862c3",
+        "c8eb00ecf4539475eec445b123bf39626985ec83f290f42a68b880cb58271162",
+        "0d1b14aec25d160bb8f3cafe01b6fc48781112f70f47ce5ec370409c94b27d09",
+        "2627cc269a9fd45f531329bbd9efd7e794270df964eb59671ba69dd433514b2a",
+        "fb7070e0bbf39a5e9b170ef89f530344c594b165f83b76e817991d8dfaef11fb"
+      ],
+      "selected_count": 24,
+      "all_static_positive": true,
+      "arrays_materialized_for_verification_only": [
+        "node_expressed",
+        "node_region",
+        "node_operator_id",
+        "node_activation_period",
+        "node_activation_phase",
+        "node_bias",
+        "node_retention",
+        "node_input_port",
+        "node_input_gate",
+        "node_output_port",
+        "node_output_gate",
+        "node_modulation_gate",
+        "node_trace_port",
+        "node_trace_gate",
+        "node_signal_port",
+        "node_signal_gate",
+        "node_target_port",
+        "node_target_gate",
+        "node_prediction_port",
+        "node_prediction_gate",
+        "node_recall_port",
+        "node_recall_gate",
+        "node_feedback_port",
+        "node_feedback_gate",
+        "node_eligibility_gate",
+        "node_eligibility_temporal_mix",
+        "node_plasticity_flags",
+        "edge_expressed",
+        "edge_region",
+        "edge_source",
+        "edge_target",
+        "edge_forward_gate",
+        "edge_delay",
+        "edge_bandwidth",
+        "edge_phase_mask",
+        "edge_eligibility_gate",
+        "edge_eligibility_temporal_mix",
+        "plasticity_flags"
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "id": "P1A1",
+      "panel": "P1",
+      "cohort": "A",
+      "world_seed": 131201,
+      "assignment_seed": 131301,
+      "replacement_seed": 131401
+    },
+    {
+      "id": "P1A2",
+      "panel": "P1",
+      "cohort": "A",
+      "world_seed": 131202,
+      "assignment_seed": 131302,
+      "replacement_seed": 131402
+    },
+    {
+      "id": "P1B1",
+      "panel": "P1",
+      "cohort": "B",
+      "world_seed": 131203,
+      "assignment_seed": 131303,
+      "replacement_seed": 131403
+    },
+    {
+      "id": "P1B2",
+      "panel": "P1",
+      "cohort": "B",
+      "world_seed": 131204,
+      "assignment_seed": 131304,
+      "replacement_seed": 131404
+    },
+    {
+      "id": "P2A1",
+      "panel": "P2",
+      "cohort": "A",
+      "world_seed": 131205,
+      "assignment_seed": 131305,
+      "replacement_seed": 131405
+    },
+    {
+      "id": "P2A2",
+      "panel": "P2",
+      "cohort": "A",
+      "world_seed": 131206,
+      "assignment_seed": 131306,
+      "replacement_seed": 131406
+    },
+    {
+      "id": "P2B1",
+      "panel": "P2",
+      "cohort": "B",
+      "world_seed": 131207,
+      "assignment_seed": 131307,
+      "replacement_seed": 131407
+    },
+    {
+      "id": "P2B2",
+      "panel": "P2",
+      "cohort": "B",
+      "world_seed": 131208,
+      "assignment_seed": 131308,
+      "replacement_seed": 131408
+    }
+  ],
+  "primary_contract": {
+    "pairs": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        16,
+        17
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        22,
+        23
+      ]
+    ],
+    "assignments": [
+      "A",
+      "B"
+    ],
+    "cells": [
+      "H1",
+      "H0"
+    ],
+    "ticks": 256,
+    "H0_replacement_donor_from_same_static_positive_panel": true,
+    "H0_replacement_excludes_parent_structure_identity": true,
+    "all_predeclared_blocks_in_ITT": true,
+    "pair_primary_recurrence": "A/B cohort C_H1 both nonzero same sign",
+    "pair_identity_heredity_contribution": "A/B cohort DeltaH nonzero and aligned with C_H1",
+    "panel_support": "at least one pair satisfies both gates",
+    "overall_support": "both independent panels supported"
+  },
+  "lifecycle_contract": {
+    "initial_entities": 24,
+    "max_entities": 64,
+    "thought_event_capacity": 64,
+    "thought_event_retention_ticks": 48,
+    "ordinary_learning_enabled_both_cells": true,
+    "exact_structural_inheritance_H1": true,
+    "newborn_acquired_delta_reset": true,
+    "mutation_evolution_enabled": false
+  },
+  "execution_contract": {
+    "arm_process_isolation": true,
+    "arm_count": 32,
+    "max_workers_allowed": [
+      0,
+      16
+    ],
+    "worker_count_scientific_identity": false,
+    "single_use_result_root": true,
+    "first_child_failure_terminates_active_children": true,
+    "runner_scientific_assessment": false,
+    "independent_raw_only_assessment": true,
+    "single_use_assessment": true,
+    "mechanical_completeness_before_assessment": {
+      "final_arms": 32,
+      "observation_reports": 32,
+      "arm_manifests": 32,
+      "partials": 0
+    }
+  },
+  "artifact_contract": {
+    "result_subdir": "subject_vm_selection_capability_qualified_leverage_v1",
+    "result_root_policy": "project-external",
+    "partial_prefix": "_partial_",
+    "panel_report": "panel_report.json",
+    "artifact_manifest": "artifact_manifest.json"
+  },
+  "fresh_seed_audit": {
+    "schema": "se-fresh-seed-audit-capability-qualified-selection-v1",
+    "audit_head": "014775dea96eefb091186cdf13387928aff295db",
+    "candidate_seeds": [
+      131101,
+      131102,
+      131103,
+      131104,
+      131105,
+      131106,
+      131107,
+      131108,
+      131109,
+      131110,
+      131111,
+      131112,
+      131113,
+      131114,
+      131115,
+      131116,
+      131117,
+      131118,
+      131119,
+      131120,
+      131121,
+      131122,
+      131123,
+      131124,
+      131125,
+      131126,
+      131127,
+      131128,
+      131129,
+      131130,
+      131131,
+      131132,
+      131201,
+      131202,
+      131203,
+      131204,
+      131205,
+      131206,
+      131207,
+      131208,
+      131301,
+      131302,
+      131303,
+      131304,
+      131305,
+      131306,
+      131307,
+      131308,
+      131401,
+      131402,
+      131403,
+      131404,
+      131405,
+      131406,
+      131407,
+      131408
+    ],
+    "collisions": [],
+    "all_candidate_seeds_unused": true,
+    "sources_scanned": [
+      "git-tracked authority exact integer tokens",
+      "external result paths and shallow small manifests"
+    ],
+    "structure_candidate_seed_count": 32,
+    "world_seed_count": 8,
+    "assignment_seed_count": 8,
+    "replacement_seed_count": 8,
+    "v0342_v0343_identity_reuse_forbidden": true
+  },
+  "mechanical_preflight": {
+    "preregistration_simulation_runs": 0,
+    "synthetic_and_static_tests_passed": 22
+  },
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.308_Selection_estimand随机化context可识别性source-first审查.md",
+      "sha256": "198e51ffb04b2c129cb8fe2f910970d0de7bafc077d995430740c17aa63f7492"
+    },
+    {
+      "path": "docs/迭代/v0.332_Selection_integrated_colocalization_source-first审查.md",
+      "sha256": "e7b0f5cd8e41ec144c7304ab12affc27d82dcc86a05c54c621cd58356222c570"
+    },
+    {
+      "path": "docs/迭代/v0.340_layered_persistent_write_integrated_Selection资格结果.md",
+      "sha256": "76742d22d8768fabf574bcdf09a76522b5660c9f7f5cd8506c6efe63edf2f4c6"
+    },
+    {
+      "path": "docs/迭代/v0.341_integrated_Selection_valid_non_support_structural_learnability_source-first审查.md",
+      "sha256": "f7db0ad7febeee05efacdf61b48b68647e7cbfb176c2aba84b96adcd51f9fe8a"
+    },
+    {
+      "path": "docs/迭代/v0.342_generation1_structural_learning_affordance_reacquisition资格预注册.md",
+      "sha256": "d080545fd67485efda88145d4f3cbc70cf41d169101c2867130566e7a5c88cc3"
+    },
+    {
+      "path": "docs/迭代/v0.343_generation1_structural_learning_affordance_reacquisition资格结果.md",
+      "sha256": "1134063406ca97ab71ef430c01135189eee854629eea8dc350d804965e60602d"
+    },
+    {
+      "path": "docs/迭代/v0.344_capability_qualified_standing_variation_Selection_source-first审查.md",
+      "sha256": "11bc7737eddba6937eddeee1b447789bd14317de36e45ff8b3fa629dafd27ab5"
+    },
+    {
+      "path": "docs/迭代/v0.345_capability_qualified_standing_variation_Selection_leverage资格预注册.md",
+      "sha256": "6e85a24f93266a5b97535817dc9e38561313a9d779fa48ed6e5b71151df1c4b3"
+    },
+    {
+      "path": "docs/results/SUBJECT_NN_GENERATION1_STRUCTURAL_LEARNING_AFFORDANCE_REACQUISITION_SUPPORTED.md",
+      "sha256": "8d41b8d07a81da2824b3eafb6155ddf262954c066644dd6d20121f3b8ee89bb3"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generation1_structural_learning_affordance_reacquisition_v1/contract.py",
+      "sha256": "75db848d524fbb1647e9f6b6cfc426386d1f47dcd19f99d431cc946adea42341"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generation1_structural_learning_affordance_reacquisition_v1/target.json",
+      "sha256": "fc2b588708cb277e1d7085b466ef6374be88000d5fb4840ce111093a097402cf"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_integrated_colocalization_v3/contract.py",
+      "sha256": "865fda3e7733b9eb144dec677e03c4105ebc36e736408dec9b70d29560a7b348"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_integrated_colocalization_v3/run_probe.py",
+      "sha256": "15d20a52ad4fd40436c23cd91341568ba69dbe4b97f691074d446040277ded5b"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_capability_qualified_leverage_v1/README.md",
+      "sha256": "d1e45d351c02a2799c981560738d28d12df5de293726e8d067ccaea860499948"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_capability_qualified_leverage_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "7d91332467b1f5727a6fc5feea3790d0d56e2059585585f1b379541aee590b35"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_capability_qualified_leverage_v1/contract.py",
+      "sha256": "1209234ac7fe5a574724c86d2081a7450b857a64b8402f3c6418ebbc1bdbc39c"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_capability_qualified_leverage_v1/fresh_seed_audit.json",
+      "sha256": "3f68c449a11bd433b73c85b3a49d4bcd717f4111292972a5758a5e5a916a3101"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_capability_qualified_leverage_v1/run_probe.py",
+      "sha256": "3b1dacc2bc5bda21d30b7665d56f4fe13e6da3dc90373c47e887557535ddf174"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_capability_qualified_leverage_v1/run_panel.py",
+      "sha256": "57da7e11e0d05c1c4dc649066595c06431809a1d4cad4cda16ecba22e3f2c921"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_capability_qualified_leverage_v1/independent_assessment.py",
+      "sha256": "c029bb7f0f0c5a6919b8027139d479954e9a9ab3311d0f01f8aca8a02b8f3bad"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_capability_qualified_leverage_v1/study.json",
+      "sha256": "8edc3657cbbc7145dc940f414b92f2da9577945dc1cb987c49d2d703a180023b"
+    },
+    {
+      "path": "studies/d1z_subject_vm_selection_capability_qualified_leverage_v1/test_contract.py",
+      "sha256": "3bf31b16d2aea1d0049ede39edf5471448ab9a396b9ad10b9763e87733a14cce"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    },
+    {
+      "path": "configs/mvp_small.json",
+      "sha256": "89bba7e45ab9d33390aa5e38f795282b2fcce60ec06c7d3b157b10b606e236a0"
+    },
+    {
+      "path": "src/se/runtime/sim.py",
+      "sha256": "d515bcb677c387b27081544924786d3973bacb5db1c67981004581e1e3ee5973"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "d281c4091bb078ef0765a2aadd8d2f8a30735208dc151023599274c0bffd257b"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "40475695bc46ac6dd459a5db88669e01ffb123c65daea66badfd59f1adabbf04"
+    },
+    {
+      "path": "src/se/subject_vm/activation.py",
+      "sha256": "92f4e72ecac819bfaf7a72888420f2512fee648c4bc34358dc5952d1173d73e1"
+    },
+    {
+      "path": "src/se/runtime/reproduction.py",
+      "sha256": "34f69982ed0fba347e2b4a8b4d9c9bd34ff0915daa72429cee632ff6b539d16e"
+    }
+  ],
+  "claim_boundary": "Primary capability-qualified standing-variation Selection-leverage diagnostic only. A positive result does not by itself qualify integrated Learning-mediated Selection, correlated mutation, de-novo enrichment, value or catalytic screening.",
+  "canonical_sha256": "4981c5b3e9392b3674ce646235b50f6476f7fd3ae586221dbea582a60d787183"
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "se-fresh-seed-audit-capability-qualified-selection-v1",
+  "audit_head": "014775dea96eefb091186cdf13387928aff295db",
+  "candidate_seeds": [131101,131102,131103,131104,131105,131106,131107,131108,131109,131110,131111,131112,131113,131114,131115,131116,131117,131118,131119,131120,131121,131122,131123,131124,131125,131126,131127,131128,131129,131130,131131,131132,131201,131202,131203,131204,131205,131206,131207,131208,131301,131302,131303,131304,131305,131306,131307,131308,131401,131402,131403,131404,131405,131406,131407,131408],
+  "collisions": [],
+  "all_candidate_seeds_unused": true,
+  "sources_scanned": ["git-tracked authority exact integer tokens", "external result paths and shallow small manifests"],
+  "structure_candidate_seed_count": 32,
+  "world_seed_count": 8,
+  "assignment_seed_count": 8,
+  "replacement_seed_count": 8,
+  "v0342_v0343_identity_reuse_forbidden": true
+}

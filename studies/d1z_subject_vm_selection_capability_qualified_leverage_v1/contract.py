@@ -1,0 +1,210 @@
+"""Frozen contract for capability-qualified standing-variation Selection leverage diagnostic v1."""
+from __future__ import annotations
+
+import hashlib
+import importlib.util
+import json
+from pathlib import Path
+from typing import Any
+
+import numpy as np
+
+STUDY=Path(__file__).resolve().parent
+PROJECT=STUDY.parents[1]
+STUDY_ID="SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-DIAGNOSTIC"
+TARGET_SCHEMA="se-subject-vm-selection-capability-qualified-leverage-target-v1"
+ARM_SCHEMA="se-subject-vm-selection-capability-qualified-leverage-arm-v1"
+PANEL_SCHEMA="se-subject-vm-selection-capability-qualified-leverage-panel-v1"
+RESULT_SUBDIR="subject_vm_selection_capability_qualified_leverage_v1"
+STATIC_AFFORDANCE_SCHEMA="static-policy-learning-affordance-v1"
+INITIAL_ENTITIES=24
+MAX_ENTITIES=64
+PANEL_TICKS=256
+THOUGHT_EVENT_CAPACITY=64
+THOUGHT_EVENT_RETENTION_TICKS=48
+ASSIGNMENTS=("A","B")
+CELLS=("H1","H0")
+EPS=1e-12
+STRUCTURE_CANDIDATE_SEEDS={"P1":tuple(range(131101,131117)),"P2":tuple(range(131117,131133))}
+BLOCKS=(
+ {"id":"P1A1","panel":"P1","cohort":"A","world_seed":131201,"assignment_seed":131301,"replacement_seed":131401},
+ {"id":"P1A2","panel":"P1","cohort":"A","world_seed":131202,"assignment_seed":131302,"replacement_seed":131402},
+ {"id":"P1B1","panel":"P1","cohort":"B","world_seed":131203,"assignment_seed":131303,"replacement_seed":131403},
+ {"id":"P1B2","panel":"P1","cohort":"B","world_seed":131204,"assignment_seed":131304,"replacement_seed":131404},
+ {"id":"P2A1","panel":"P2","cohort":"A","world_seed":131205,"assignment_seed":131305,"replacement_seed":131405},
+ {"id":"P2A2","panel":"P2","cohort":"A","world_seed":131206,"assignment_seed":131306,"replacement_seed":131406},
+ {"id":"P2B1","panel":"P2","cohort":"B","world_seed":131207,"assignment_seed":131307,"replacement_seed":131407},
+ {"id":"P2B2","panel":"P2","cohort":"B","world_seed":131208,"assignment_seed":131308,"replacement_seed":131408},
+)
+
+STATIC_PATH=PROJECT/'studies/d1z_subject_vm_generation1_structural_learning_affordance_reacquisition_v1/contract.py'
+_spec=importlib.util.spec_from_file_location('capability_qualified_static_owner',STATIC_PATH)
+if _spec is None or _spec.loader is None: raise RuntimeError('could not load static affordance owner')
+STATIC=importlib.util.module_from_spec(_spec); _spec.loader.exec_module(STATIC)
+
+
+def canonical_sha256(value: Any)->str:
+ return hashlib.sha256(json.dumps(value,ensure_ascii=False,sort_keys=True,separators=(",",":")).encode()).hexdigest()
+
+def file_sha256(path: Path)->str:
+ h=hashlib.sha256()
+ with path.open('rb') as f:
+  for b in iter(lambda:f.read(1<<20),b''): h.update(b)
+ return h.hexdigest()
+
+def structure_pairs()->list[tuple[int,int]]: return [(i,i+1) for i in range(0,INITIAL_ENTITIES,2)]
+def block_by_id(block_id:str)->dict[str,Any]:
+ for b in BLOCKS:
+  if b['id']==block_id:return dict(b)
+ raise ValueError(block_id)
+def heredity_on(cell:str)->bool:
+ if cell not in CELLS: raise ValueError(cell)
+ return cell=='H1'
+def sign(value:float)->int: return 1 if value>EPS else -1 if value < -EPS else 0
+def D(a:int,b:int)->float:
+ total=int(a)+int(b); return 0.0 if total<=0 else float((int(a)-int(b))/total)
+def C(da:float,db:float)->float:return float((da+db)/2.0)
+def I(da:float,db:float)->float:return float((da-db)/2.0)
+def aligned_nonzero(effect:float,reference:float)->bool:return sign(effect)!=0 and sign(effect)==sign(reference)
+
+def candidate_positive_descriptors(panel:str)->tuple[list[dict[str,Any]],dict[str,int]]:
+ if panel not in STRUCTURE_CANDIDATE_SEEDS: raise KeyError(panel)
+ positives=[]; counts={}
+ for seed in STRUCTURE_CANDIDATE_SEEDS[panel]:
+  runtime=STATIC._candidate_runtime(seed); storage=runtime.storage
+  if storage is None: raise RuntimeError('candidate storage missing')
+  n=0
+  for row in range(INITIAL_ENTITIES):
+   rec=STATIC.static_affordance_record(storage,row)
+   if rec['static_policy_learning_affordance'] is not True: continue
+   n+=1; positives.append({'candidate_seed':int(seed),'source_row':int(row),'structural_sha256':STATIC.structural_hash(storage,row),'affordance_schema':STATIC_AFFORDANCE_SCHEMA})
+  counts[str(int(seed))]=n
+ return positives,counts
+
+def selected_panel_descriptors(panel:str)->tuple[list[dict[str,Any]],dict[str,int],int]:
+ positives,counts=candidate_positive_descriptors(panel)
+ if len(positives)<INITIAL_ENTITIES: raise RuntimeError('static-positive candidate supply insufficient')
+ selected=[dict(x) for x in positives[:INITIAL_ENTITIES]]
+ if len({x['structural_sha256'] for x in selected})!=INITIAL_ENTITIES: raise RuntimeError('selected structure hashes not unique')
+ return selected,counts,len(positives)
+
+def materialize_panel_arrays(panel:str,descriptors:list[dict[str,Any]])->tuple[dict[str,np.ndarray],list[str]]:
+ if len(descriptors)!=INITIAL_ENTITIES: raise ValueError('descriptor count')
+ cache={}; selected=[]; hashes=[]
+ for item in descriptors:
+  seed=int(item['candidate_seed']); row=int(item['source_row'])
+  if seed not in STRUCTURE_CANDIDATE_SEEDS[panel]: raise ValueError('seed outside panel')
+  runtime=cache.setdefault(seed,STATIC._candidate_runtime(seed)); storage=runtime.storage
+  if storage is None: raise RuntimeError('candidate storage missing')
+  if STATIC.static_affordance_record(storage,row)['static_policy_learning_affordance'] is not True: raise ValueError('descriptor not static-positive')
+  digest=STATIC.structural_hash(storage,row)
+  if digest!=item['structural_sha256']: raise ValueError('descriptor hash drift')
+  selected.append((storage,row)); hashes.append(digest)
+ names=selected[0][0].structural_array_names()
+ arrays={name:np.stack([np.asarray(getattr(st,name)[row]).copy() for st,row in selected],axis=0) for name in names}
+ return arrays,hashes
+
+def panel_descriptor_sha(panel:str)->str:
+ d,_,_=selected_panel_descriptors(panel); return canonical_sha256(d)
+
+def assignment_indices(seed:int,assignment:str)->list[int]:
+ if assignment not in ASSIGNMENTS: raise ValueError(assignment)
+ p=np.random.default_rng(int(seed)).permutation(INITIAL_ENTITIES).astype(np.int32).tolist()
+ if assignment=='A': return [int(x) for x in p]
+ q=list(map(int,p)); pos={s:i for i,s in enumerate(q)}
+ for a,b in structure_pairs():
+  ia,ib=pos[a],pos[b]; q[ia],q[ib]=q[ib],q[ia]; pos[a],pos[b]=ib,ia
+ return q
+
+def reciprocal_ok(a: list[int], b: list[int]) -> bool:
+    if sorted(a) != list(range(INITIAL_ENTITIES)) or sorted(b) != list(range(INITIAL_ENTITIES)):
+        return False
+    posa = {s: i for i, s in enumerate(a)}; posb = {s: i for i, s in enumerate(b)}
+    return all(posb[x] == posa[y] and posb[y] == posa[x] for x, y in structure_pairs())
+def replacement_index(*,child_entity_id:int,replacement_seed:int,parent_structure_index:int)->int:
+ if not 0<=parent_structure_index<INITIAL_ENTITIES: raise ValueError('parent structure index')
+ digest=hashlib.sha256(f"{int(replacement_seed)}:{int(child_entity_id)}".encode()).digest(); rank=int.from_bytes(digest[:8],'little')%(INITIAL_ENTITIES-1)
+ return int(rank if rank<parent_structure_index else rank+1)
+
+def assess_block(reports:dict[tuple[str,str],dict[str,Any]],block_id:str)->dict[str,Any]:
+ block=block_by_id(block_id); missing=[(a,c) for a in ASSIGNMENTS for c in CELLS if (a,c) not in reports]
+ if missing: raise ValueError(f'missing arms {missing}')
+ first=reports[('A','H1')]
+ same_world=all(r.get('world_identity_sha256')==first.get('world_identity_sha256') and int(r.get('world_seed',-1))==int(block['world_seed']) for r in reports.values())
+ same_panel=all(r.get('structure_panel_sha256')==first.get('structure_panel_sha256') and r.get('structure_panel_descriptor_sha256')==first.get('structure_panel_descriptor_sha256') for r in reports.values())
+ assignment_ok=all(reports[(a,c)].get('treatment_structure_index_by_lineage')==reports[(a,'H1')].get('treatment_structure_index_by_lineage') for a in ASSIGNMENTS for c in CELLS) and all(bool(reports[(a,c)].get('reciprocal_assignment_integrity',False)) for a in ASSIGNMENTS for c in CELLS)
+ common=all(int(r.get('ticks_recorded',-1))==PANEL_TICKS and bool(r.get('initial_static_policy_learning_affordance_all',False)) and bool(r.get('parent_child_identity_all',False)) and bool(r.get('newborn_acquired_delta_zero_all',False)) and bool(r.get('inherit_structure_on_birth',False)) and not bool(r.get('observer_lineage_or_structure_feedback',True)) and not bool(r.get('designer_fitness_or_reward',True)) for r in reports.values())
+ h1_exact=all(bool(reports[(a,'H1')].get('parent_copy_pre_replacement_all',False)) and int(reports[(a,'H1')].get('neutral_replacement_count',-1))==0 for a in ASSIGNMENTS)
+ h0_neutral=all(bool(reports[(a,'H0')].get('parent_copy_pre_replacement_all',False)) and int(reports[(a,'H0')].get('neutral_replacement_count',-1))==int(reports[(a,'H0')].get('birth_count',-2)) and bool(reports[(a,'H0')].get('neutral_replacement_parent_identity_different_all',False)) and bool(reports[(a,'H0')].get('neutral_replacement_source_panel_all',False)) and bool(reports[(a,'H0')].get('neutral_replacement_static_positive_all',False)) and bool(reports[(a,'H0')].get('neutral_replacement_nonstructural_unchanged_all',False)) and bool(reports[(a,'H0')].get('neutral_replacement_before_next_activation_all',False)) for a in ASSIGNMENTS)
+ integrity=bool(same_world and same_panel and assignment_ok and common and h1_exact and h0_neutral)
+ pairs=[]
+ for pi,(s1,s2) in enumerate(structure_pairs()):
+  row={'pair_ordinal':pi,'structures':[s1,s2]}
+  for cell in CELLS:
+   ds=[]
+   for assignment in ASSIGNMENTS:
+    counts=reports[(assignment,cell)].get('descendant_parent_births_by_treatment_structure_index',{})
+    ds.append(D(counts.get(str(s1),0),counts.get(str(s2),0)))
+   row[f'D_{cell}']=ds; row[f'C_{cell}']=C(*ds); row[f'I_{cell}']=I(*ds)
+  pairs.append(row)
+ return {'block_id':block_id,'panel':block['panel'],'cohort':block['cohort'],'world_seed':block['world_seed'],'assignment_seed':block['assignment_seed'],'replacement_seed':block['replacement_seed'],'integrity_ok':integrity,'same_world':same_world,'same_structure_panel':same_panel,'assignment_ok':assignment_ok,'H1_exact_copy_valid':h1_exact,'H0_static_positive_neutral_replacement_valid':h0_neutral,'pair_results':pairs}
+
+def assemble_panel(block_results:list[dict[str,Any]])->dict[str,Any]:
+ by={x['block_id']:x for x in block_results}
+ if set(by)!={x['id'] for x in BLOCKS}: raise ValueError('block set mismatch')
+ invalid=sum(not bool(x['integrity_ok']) for x in block_results); panels={}; identified_total=0; overall=invalid==0
+ for panel in ('P1','P2'):
+  blocks=[by[x['id']] for x in BLOCKS if x['panel']==panel]; integ=all(x['integrity_ok'] for x in blocks); pair_out=[]
+  for pi,(s1,s2) in enumerate(structure_pairs()):
+   cohorts={}
+   for cohort in ('A','B'):
+    bs=[x for x in blocks if x['cohort']==cohort]; h1=float(sum(x['pair_results'][pi]['C_H1'] for x in bs)/len(bs)); h0=float(sum(x['pair_results'][pi]['C_H0'] for x in bs)/len(bs)); dh=h1-h0
+    cohorts[cohort]={'C_H1':h1,'C_H0':h0,'DeltaH':dh}
+   primary=sign(cohorts['A']['C_H1'])!=0 and sign(cohorts['A']['C_H1'])==sign(cohorts['B']['C_H1'])
+   hdep=all(aligned_nonzero(cohorts[c]['DeltaH'],cohorts[c]['C_H1']) for c in ('A','B'))
+   identified=bool(integ and primary and hdep); identified_total+=int(identified)
+   pair_out.append({'pair_ordinal':pi,'structures':[s1,s2],'cohorts':cohorts,'primary_C_H1_recurrence':primary,'identity_heredity_contribution':hdep,'identified':identified,'status':'CAPABILITY_QUALIFIED_STRUCTURE_SELECTION_LEVERAGE_IDENTIFIED' if identified else 'NOT_IDENTIFIED'})
+  supported=bool(integ and any(x['identified'] for x in pair_out)); overall=bool(overall and supported)
+  panels[panel]={'integrity_ok':integ,'supported':supported,'identified_pair_count':sum(bool(x['identified']) for x in pair_out),'pairs':pair_out}
+ status='INVALID_FAIL_CLOSED' if invalid else ('REPEATABLE_CAPABILITY_QUALIFIED_STRUCTURE_SELECTION_LEVERAGE' if overall else 'NOT_SUPPORTED_OR_INCONCLUSIVE')
+ result={'schema':PANEL_SCHEMA,'study_id':STUDY_ID,'status':status,'repeatable_across_fresh_structure_panels':overall,'capability_qualified_selection_leverage_supported':bool(overall),'selection_qualification':False,'identified_pair_count':identified_total,'invalid_block_count':invalid,'structure_panels':panels,'world_block_independent_unit':True,'within_world_pairs_clustered':True,'all_predeclared_blocks_used':True,'realized_learning_or_reproduction_opportunity_primary_censor':False,'historical_effect_threshold_applied':False,'static_affordance_positive_fitness_sign_assumed':False,'correlated_mutation_mechanism_admitted':False,'de_novo_enrichment_qualification':False,'selection_feedback_to_subject':False,'designer_fitness_or_reward':False,'catalytic_qualification':False}
+ result['panel_report_sha256']=canonical_sha256(result); return result
+
+def target_source_paths()->tuple[str,...]:
+ base='studies/d1z_subject_vm_selection_capability_qualified_leverage_v1'
+ return (
+  'docs/迭代/v0.308_Selection_estimand随机化context可识别性source-first审查.md',
+  'docs/迭代/v0.332_Selection_integrated_colocalization_source-first审查.md',
+  'docs/迭代/v0.340_layered_persistent_write_integrated_Selection资格结果.md',
+  'docs/迭代/v0.341_integrated_Selection_valid_non_support_structural_learnability_source-first审查.md',
+  'docs/迭代/v0.342_generation1_structural_learning_affordance_reacquisition资格预注册.md',
+  'docs/迭代/v0.343_generation1_structural_learning_affordance_reacquisition资格结果.md',
+  'docs/迭代/v0.344_capability_qualified_standing_variation_Selection_source-first审查.md',
+  'docs/迭代/v0.345_capability_qualified_standing_variation_Selection_leverage资格预注册.md',
+  'docs/results/SUBJECT_NN_GENERATION1_STRUCTURAL_LEARNING_AFFORDANCE_REACQUISITION_SUPPORTED.md',
+  'studies/d1z_subject_vm_generation1_structural_learning_affordance_reacquisition_v1/contract.py',
+  'studies/d1z_subject_vm_generation1_structural_learning_affordance_reacquisition_v1/target.json',
+  'studies/d1z_subject_vm_selection_integrated_colocalization_v3/contract.py',
+  'studies/d1z_subject_vm_selection_integrated_colocalization_v3/run_probe.py',
+  f'{base}/README.md',f'{base}/LOCAL_RUN_COMMANDS.md',f'{base}/contract.py',f'{base}/fresh_seed_audit.json',f'{base}/run_probe.py',f'{base}/run_panel.py',f'{base}/independent_assessment.py',f'{base}/study.json',f'{base}/test_contract.py',
+  'studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py','configs/mvp_small.json','src/se/runtime/sim.py','src/se/subject_vm/runtime.py','src/se/subject_vm/storage.py','src/se/subject_vm/activation.py','src/se/runtime/reproduction.py',
+ )
+
+def build_target(*,project:Path=PROJECT)->dict[str,Any]:
+ audit=json.loads((project/'studies/d1z_subject_vm_selection_capability_qualified_leverage_v1/fresh_seed_audit.json').read_text())
+ if audit.get('all_candidate_seeds_unused') is not True or audit.get('collisions')!=[]: raise ValueError('fresh audit')
+ panels={}
+ for panel in ('P1','P2'):
+  selected,counts,total=selected_panel_descriptors(panel); arrays,hashes=materialize_panel_arrays(panel,selected)
+  panels[panel]={'candidate_seeds':list(STRUCTURE_CANDIDATE_SEEDS[panel]),'candidate_positive_count':total,'candidate_positive_count_by_seed':counts,'selected_descriptors':selected,'selected_panel_sha256':canonical_sha256(selected),'selected_structure_hashes':hashes,'selected_count':len(selected),'all_static_positive':True,'arrays_materialized_for_verification_only':list(arrays)}
+ unsigned={'schema':TARGET_SCHEMA,'study_id':STUDY_ID,'evidence_class':'PREREGISTRATION','parent_experiment_id':'SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-REVIEW','question':'Within fresh role-neutral static-positive standing variation, does exact hereditary SubjectVM structure identity produce recurrent descendant-reproductive leverage under randomized reciprocal world placement, relative to a static-positive functional-neutral identity replacement?','frozen_boundaries':{'v0343_reacquisition_prerequisite':'SUPPORTED','selection_qualification_under_test':False,'exact_B0_B4_branch_included':False,'static_affordance_positive_fitness_sign_assumed':False,'correlated_mutation_mechanism_admitted':False,'de_novo_enrichment_admitted':False},'structure_panels':panels,'blocks':[dict(x) for x in BLOCKS],'primary_contract':{'pairs':[list(x) for x in structure_pairs()],'assignments':list(ASSIGNMENTS),'cells':list(CELLS),'ticks':PANEL_TICKS,'H0_replacement_donor_from_same_static_positive_panel':True,'H0_replacement_excludes_parent_structure_identity':True,'all_predeclared_blocks_in_ITT':True,'pair_primary_recurrence':'A/B cohort C_H1 both nonzero same sign','pair_identity_heredity_contribution':'A/B cohort DeltaH nonzero and aligned with C_H1','panel_support':'at least one pair satisfies both gates','overall_support':'both independent panels supported'},'lifecycle_contract':{'initial_entities':INITIAL_ENTITIES,'max_entities':MAX_ENTITIES,'thought_event_capacity':THOUGHT_EVENT_CAPACITY,'thought_event_retention_ticks':THOUGHT_EVENT_RETENTION_TICKS,'ordinary_learning_enabled_both_cells':True,'exact_structural_inheritance_H1':True,'newborn_acquired_delta_reset':True,'mutation_evolution_enabled':False},'execution_contract':{'arm_process_isolation':True,'arm_count':32,'max_workers_allowed':[0,16],'worker_count_scientific_identity':False,'single_use_result_root':True,'first_child_failure_terminates_active_children':True,'runner_scientific_assessment':False,'independent_raw_only_assessment':True,'single_use_assessment':True,'mechanical_completeness_before_assessment':{'final_arms':32,'observation_reports':32,'arm_manifests':32,'partials':0}},'artifact_contract':{'result_subdir':RESULT_SUBDIR,'result_root_policy':'project-external','partial_prefix':'_partial_','panel_report':'panel_report.json','artifact_manifest':'artifact_manifest.json'},'fresh_seed_audit':audit,'mechanical_preflight':{'preregistration_simulation_runs':0,'synthetic_and_static_tests_passed':22},'source_identity':[{'path':p,'sha256':file_sha256(project/p)} for p in target_source_paths()],'claim_boundary':'Primary capability-qualified standing-variation Selection-leverage diagnostic only. A positive result does not by itself qualify integrated Learning-mediated Selection, correlated mutation, de-novo enrichment, value or catalytic screening.'}
+ return {**unsigned,'canonical_sha256':canonical_sha256(unsigned)}
+def verify_target(*,project:Path,target:Path)->dict[str,Any]:
+ d=json.loads(target.read_text()); can=d.get('canonical_sha256'); unsigned={k:v for k,v in d.items() if k!='canonical_sha256'}
+ if d.get('schema')!=TARGET_SCHEMA or d.get('study_id')!=STUDY_ID or canonical_sha256(unsigned)!=can: raise ValueError('target identity')
+ if d.get('execution_contract',{}).get('arm_count')!=32 or d.get('execution_contract',{}).get('max_workers_allowed')!=[0,16]: raise ValueError('execution drift')
+ if d.get('mechanical_preflight',{}).get('preregistration_simulation_runs')!=0: raise ValueError('simulation preflight')
+ for e in d.get('source_identity',[]):
+  p=project/e['path']
+  if not p.is_file() or file_sha256(p)!=e['sha256']: raise ValueError(f"source drift {e['path']}")
+ return {'target_sha256':can,'source_identity_count':len(d['source_identity']),'arm_count':32,'panel_sha256':{p:d['structure_panels'][p]['selected_panel_sha256'] for p in ('P1','P2')}}

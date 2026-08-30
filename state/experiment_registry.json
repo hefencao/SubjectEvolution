@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-DIAGNOSTIC",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -12510,6 +12510,223 @@
         "EVID-SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-REVIEW"
       ],
       "result_summary": "Zero-simulation review admits a fresh primary-only Selection leverage diagnostic over outcome-independent static-positive standing variation, with static-positive H0 replacement preserving capability while cutting exact identity. No new mechanism or Selection qualification."
+    },
+    {
+      "id": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-DIAGNOSTIC",
+      "type": "EXPERIMENT",
+      "status": "PREREGISTERED_CAPABILITY_QUALIFIED_PRIMARY_SELECTION_LEVERAGE_FRESH_TARGET_NO_EXECUTION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Fresh primary-only failure-discrimination diagnostic: after generation>=1 Learning reacquisition is supported, test whether outcome-independent static-positive hereditary SubjectVM standing variation exhibits recurrent descendant-reproductive ACF whose contribution depends on exact parent structure identity, without exact-write mediation or new neural mechanisms.",
+      "parent_experiment_id": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-REVIEW",
+      "source_doc": "docs/迭代/v0.345_capability_qualified_standing_variation_Selection_leverage资格预注册.md",
+      "stop_conditions": [
+        "Preregistration Simulation runs=0; formal execution must be a separate governed unit from the clean target-freeze commit.",
+        "Do not reuse v0.342/v0.343 structures/worlds/raw or select structures/pairs from realized Learning, birth or fitness outcomes.",
+        "Do not treat static affordance as positive value/fitness; it is only a capability floor and never enters Subject/world feedback.",
+        "Do not add exact B0-B4 branches in this diagnostic; isolate primary randomized ACF + H1/H0 identity-heredity leverage first.",
+        "H0 replacement donor must come from the same frozen static-positive panel and must differ from the parent current structure identity.",
+        "Do not enable topology/plasticity mutation evolution, correlated motif mutation, de-novo enrichment, resume/rerun/rescue or second assessment."
+      ],
+      "support_conditions": [
+        "Fresh identity audit is 56/56 collision-free across tracked authority and external result path/shallow manifest audit.",
+        "Outcome-independent static classifier yields P1 38 and P2 34 candidates; first 24 static-positive unique descriptors form each frozen panel.",
+        "Primary structure pairs, D/C/DeltaH, reciprocal assignment and replacement mapping remain V3-equivalent; pure/static/finalization tests pass 22/22.",
+        "Two independent panels each use four fresh world blocks split into disjoint A/B cohorts, reciprocal assignments, H1 exact identity heredity and H0 static-positive functional-neutral replacement, T=256."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "protocol": {
+        "mode": "capability-qualified-standing-variation-primary-selection-leverage-preregistration",
+        "runtime_baseline_version": "0.263.0",
+        "target_path": "studies/d1z_subject_vm_selection_capability_qualified_leverage_v1/target.json",
+        "target_identity": "4981c5b3e9392b3674ce646235b50f6476f7fd3ae586221dbea582a60d787183",
+        "target_file_sha256": "1b6bbaf2c0a30f26e869b725e460968bfc1d33040d94dc95648bb3f2bde7de68",
+        "source_identity_count": 29,
+        "parent_review": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-REVIEW",
+        "fresh_seed_audit_path": "studies/d1z_subject_vm_selection_capability_qualified_leverage_v1/fresh_seed_audit.json",
+        "fresh_seed_count": 56,
+        "fresh_seed_collisions": 0,
+        "fresh_seed_groups": {
+          "structure_candidates": [
+            131101,
+            131102,
+            131103,
+            131104,
+            131105,
+            131106,
+            131107,
+            131108,
+            131109,
+            131110,
+            131111,
+            131112,
+            131113,
+            131114,
+            131115,
+            131116,
+            131117,
+            131118,
+            131119,
+            131120,
+            131121,
+            131122,
+            131123,
+            131124,
+            131125,
+            131126,
+            131127,
+            131128,
+            131129,
+            131130,
+            131131,
+            131132
+          ],
+          "world": [
+            131201,
+            131202,
+            131203,
+            131204,
+            131205,
+            131206,
+            131207,
+            131208
+          ],
+          "assignment": [
+            131301,
+            131302,
+            131303,
+            131304,
+            131305,
+            131306,
+            131307,
+            131308
+          ],
+          "replacement": [
+            131401,
+            131402,
+            131403,
+            131404,
+            131405,
+            131406,
+            131407,
+            131408
+          ]
+        },
+        "structure_panels": {
+          "P1": {
+            "candidate_seed_range": [
+              131101,
+              131116
+            ],
+            "static_positive_supply": 38,
+            "selected_count": 24,
+            "selected_unique_hashes": 24,
+            "panel_sha256": "155e89da912fe302b28f227949c4039c49f174672c0f784faa8b40cec31c54f2"
+          },
+          "P2": {
+            "candidate_seed_range": [
+              131117,
+              131132
+            ],
+            "static_positive_supply": 34,
+            "selected_count": 24,
+            "selected_unique_hashes": 24,
+            "panel_sha256": "248edf1956c700bafe3b766ba4938ca72052fecb312eb43d6ecdbf94d0e4547b"
+          }
+        },
+        "static_fixture_contract": {
+          "schema": "static-policy-learning-affordance-v1",
+          "structural_arrays_only": true,
+          "world_or_fitness_outcome_used": false,
+          "positive_fitness_trait": false,
+          "necessary_not_sufficient": true,
+          "first24_by_candidate_seed_source_row": true
+        },
+        "primary_selection_contract": {
+          "structure_pair_count": 12,
+          "panel_count": 2,
+          "world_blocks_per_panel": 4,
+          "disjoint_cohorts": [
+            "A",
+            "B"
+          ],
+          "assignments": [
+            "A",
+            "B"
+          ],
+          "cells": [
+            "H1",
+            "H0"
+          ],
+          "ticks": 256,
+          "initial_entities": 24,
+          "max_entities": 64,
+          "ordinary_learning_enabled_both_cells": true,
+          "H1_exact_parent_structure_identity_heredity": true,
+          "H0_replacement_donor_from_same_static_positive_panel": true,
+          "H0_replacement_excludes_parent_structure_identity": true,
+          "all_predeclared_blocks_in_ITT": true,
+          "realized_learning_or_reproduction_opportunity_primary_censor": false,
+          "pair_primary_recurrence": "A/B cohort C_H1 both nonzero same sign",
+          "pair_identity_heredity_contribution": "A/B cohort DeltaH nonzero and aligned with C_H1",
+          "panel_support": "at least one pair satisfies both gates",
+          "overall_support": "both independent panels supported"
+        },
+        "scientific_scope": {
+          "selection_qualification_under_test": false,
+          "exact_B0_B4_branch_included": false,
+          "v0343_reacquisition_prerequisite": "SUPPORTED",
+          "positive_if_supported": "capability-qualified standing variation has recurrent ordinary descendant-reproductive leverage dependent on exact hereditary SubjectVM identity",
+          "negative_if_not_supported": "D ordinary lifecycle selection-direction stability or exact-heredity leverage remains the primary blocker"
+        },
+        "mechanical_preflight": {
+          "preregistration_simulation_runs": 0,
+          "synthetic_and_static_tests_passed": 22,
+          "source_identity_count": 29,
+          "V3_primary_estimand_equivalence_locked": true
+        },
+        "execution_contract": {
+          "process_isolation": true,
+          "arm_count": 32,
+          "max_workers_allowed": [
+            0,
+            16
+          ],
+          "worker_count_scientific_identity": false,
+          "single_use_result_root": true,
+          "runner_scientific_assessment": false,
+          "independent_raw_only_assessment": true,
+          "single_use_assessment": true,
+          "mechanical_completeness_before_assessment": {
+            "final_arms": 32,
+            "observation_reports": 32,
+            "arm_manifests": 32,
+            "partials": 0
+          },
+          "resume_or_rerun": false
+        },
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_selection_capability_qualified_leverage_v1",
+        "result_root_absent_at_preregistration": true,
+        "future_runner_log_dir": "/tmp/subjectevolution_v0346_execution",
+        "future_runner_log_dir_absent_at_preregistration": true,
+        "shared_runtime_change": false,
+        "new_neural_capability": false,
+        "correlated_mutation_mechanism_authorized": false,
+        "de_novo_enrichment_authorized": false,
+        "selection_gate_status": "HOLD_CAPABILITY_QUALIFIED_PRIMARY_SELECTION_LEVERAGE_EXECUTION_PENDING",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "EXECUTE_FRESH_CAPABILITY_QUALIFIED_STANDING_VARIATION_SELECTION_LEVERAGE_DIAGNOSTIC"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-DIAGNOSTIC-PREREGISTRATION"
+      ],
+      "result_summary": "Fresh capability-qualified primary Selection-leverage target frozen with 32 arms and no execution. It isolates D primary ACF/exact-heredity leverage after v0.343 closed the main Learning-reacquisition prerequisite; Selection remains HOLD."
     }
   ]
 }

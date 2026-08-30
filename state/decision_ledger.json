@@ -3358,6 +3358,14 @@
       ],
       "source_doc": "docs/迭代/v0.344_capability_qualified_standing_variation_Selection_source-first审查.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-DIAGNOSTIC-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-DIAGNOSTIC",
+      "status": "PREREGISTRATION_COMPLETE_CAPABILITY_QUALIFIED_PRIMARY_SELECTION_LEVERAGE_EXECUTION_SEPARATE_UNIT",
+      "source_doc": "docs/迭代/v0.345_capability_qualified_standing_variation_Selection_leverage资格预注册.md",
+      "decision": "Freeze fresh capability-qualified standing-variation primary ACF + exact-heredity diagnostic. Execute only from this clean target-freeze commit; do not add B0-B4 branch mediation or new mutation mechanisms in this diagnostic.",
+      "next_p0": "EXECUTE_FRESH_CAPABILITY_QUALIFIED_STANDING_VARIATION_SELECTION_LEVERAGE_DIAGNOSTIC"
     }
   ]
 }

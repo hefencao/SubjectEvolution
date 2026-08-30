@@ -2386,7 +2386,7 @@ def test_generation1_structural_learning_affordance_reacquisition_panel_remains_
     assert decisions[dec_id]["source_doc"]==source and dec_id in manifest["active_decision_ids"]
     proposal={x["id"]:x for x in hypotheses["mechanism_proposals"]}["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]
     assert proposal["status"]=="HYPOTHESIS_ONLY"
-def test_capability_qualified_standing_variation_selection_review_is_active() -> None:
+def test_capability_qualified_standing_variation_selection_review_remains_frozen_parent() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
@@ -2398,9 +2398,7 @@ def test_capability_qualified_standing_variation_selection_review_is_active() ->
     source="docs/迭代/v0.344_capability_qualified_standing_variation_Selection_source-first审查.md"
     next_p0="PREREGISTER_FRESH_CAPABILITY_QUALIFIED_STANDING_VARIATION_SELECTION_LEVERAGE_DIAGNOSTIC"
     exp=experiments[exp_id]; pr=exp["protocol"]
-    assert experiments_doc["active_experiment_id"]==exp_id==manifest["active_experiment_id"]
-    assert manifest["active_task"]["id"]==exp_id and manifest["active_task"]["status"]==exp["status"]
-    assert manifest["active_iteration_source"]==source==exp["source_doc"]
+    assert exp_id in experiments and exp["source_doc"]==source
     assert exp["type"]=="CONTRACT_AUDIT" and exp["evidence_class"]=="CONTRACT_REVIEW" and exp["new_mechanism"] is False
     assert exp["status"]=="COMPLETE_SOURCE_REVIEW_CAPABILITY_QUALIFIED_PRIMARY_SELECTION_LEVERAGE_DIAGNOSTIC_PREREGISTRATION_ALLOWED"
     assert pr["simulation_runs_authorized"]==0 and pr["historical_raw_reassessment_authorized"] is False and pr["shared_runtime_change"] is False and pr["new_runtime_mechanism_authorized"] is False
@@ -2445,14 +2443,74 @@ def test_capability_qualified_standing_variation_selection_review_is_active() ->
     assert decisions[dec_id]["source_doc"]==source and dec_id in manifest["active_decision_ids"]
     proposal={x["id"]:x for x in hypotheses["mechanism_proposals"]}["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]
     assert proposal["status"]=="HYPOTHESIS_ONLY"
+
+def test_capability_qualified_primary_selection_leverage_preregistration_is_active_and_frozen() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    exp_id="SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-DIAGNOSTIC"
+    evid_id=f"EVID-{exp_id}-PREREGISTRATION"
+    dec_id=f"DEC-{exp_id}-PREREGISTRATION"
+    source="docs/迭代/v0.345_capability_qualified_standing_variation_Selection_leverage资格预注册.md"
+    target_path="studies/d1z_subject_vm_selection_capability_qualified_leverage_v1/target.json"
+    target_sha="4981c5b3e9392b3674ce646235b50f6476f7fd3ae586221dbea582a60d787183"
+    target_file_sha="1b6bbaf2c0a30f26e869b725e460968bfc1d33040d94dc95648bb3f2bde7de68"
+    next_p0="EXECUTE_FRESH_CAPABILITY_QUALIFIED_STANDING_VARIATION_SELECTION_LEVERAGE_DIAGNOSTIC"
+    exp=experiments[exp_id]; pr=exp["protocol"]
+    assert experiments_doc["active_experiment_id"]==exp_id==manifest["active_experiment_id"]
+    assert manifest["active_task"]["id"]==exp_id and manifest["active_task"]["status"]==exp["status"]
+    assert manifest["active_iteration_source"]==source==exp["source_doc"]
+    assert exp["status"]=="PREREGISTERED_CAPABILITY_QUALIFIED_PRIMARY_SELECTION_LEVERAGE_FRESH_TARGET_NO_EXECUTION"
+    assert exp["type"]=="EXPERIMENT" and exp["evidence_class"]=="PREREGISTRATION" and exp["new_mechanism"] is False
+    assert pr["target_path"]==target_path and pr["target_identity"]==target_sha and pr["target_file_sha256"]==target_file_sha
+    assert pr["source_identity_count"]==29 and pr["fresh_seed_count"]==56 and pr["fresh_seed_collisions"]==0
+    assert pr["fresh_seed_groups"]["structure_candidates"]==list(range(131101,131133))
+    assert pr["fresh_seed_groups"]["world"]==list(range(131201,131209))
+    assert pr["fresh_seed_groups"]["assignment"]==list(range(131301,131309))
+    assert pr["fresh_seed_groups"]["replacement"]==list(range(131401,131409))
+    panels=pr["structure_panels"]
+    assert panels["P1"]=={"candidate_seed_range":[131101,131116],"static_positive_supply":38,"selected_count":24,"selected_unique_hashes":24,"panel_sha256":"155e89da912fe302b28f227949c4039c49f174672c0f784faa8b40cec31c54f2"}
+    assert panels["P2"]=={"candidate_seed_range":[131117,131132],"static_positive_supply":34,"selected_count":24,"selected_unique_hashes":24,"panel_sha256":"248edf1956c700bafe3b766ba4938ca72052fecb312eb43d6ecdbf94d0e4547b"}
+    sf=pr["static_fixture_contract"]
+    assert sf["schema"]=="static-policy-learning-affordance-v1" and sf["structural_arrays_only"] is True and sf["world_or_fitness_outcome_used"] is False
+    assert sf["positive_fitness_trait"] is False and sf["necessary_not_sufficient"] is True
+    primary=pr["primary_selection_contract"]
+    assert primary["structure_pair_count"]==12 and primary["panel_count"]==2 and primary["world_blocks_per_panel"]==4
+    assert primary["assignments"]==["A","B"] and primary["cells"]==["H1","H0"] and primary["ticks"]==256
+    assert primary["ordinary_learning_enabled_both_cells"] is True and primary["H1_exact_parent_structure_identity_heredity"] is True
+    assert primary["H0_replacement_donor_from_same_static_positive_panel"] is True and primary["H0_replacement_excludes_parent_structure_identity"] is True
+    assert primary["all_predeclared_blocks_in_ITT"] is True and primary["realized_learning_or_reproduction_opportunity_primary_censor"] is False
+    sci=pr["scientific_scope"]
+    assert sci["selection_qualification_under_test"] is False and sci["exact_B0_B4_branch_included"] is False and sci["v0343_reacquisition_prerequisite"]=="SUPPORTED"
+    mech=pr["mechanical_preflight"]
+    assert mech=={"preregistration_simulation_runs":0,"synthetic_and_static_tests_passed":22,"source_identity_count":29,"V3_primary_estimand_equivalence_locked":True}
+    ex=pr["execution_contract"]
+    assert ex["arm_count"]==32 and ex["max_workers_allowed"]==[0,16] and ex["single_use_result_root"] is True
+    assert ex["runner_scientific_assessment"] is False and ex["independent_raw_only_assessment"] is True and ex["single_use_assessment"] is True and ex["resume_or_rerun"] is False
+    assert ex["mechanical_completeness_before_assessment"]=={"final_arms":32,"observation_reports":32,"arm_manifests":32,"partials":0}
+    assert pr["shared_runtime_change"] is False and pr["new_neural_capability"] is False and pr["correlated_mutation_mechanism_authorized"] is False and pr["de_novo_enrichment_authorized"] is False
+    assert pr["selection_gate_status"]=="HOLD_CAPABILITY_QUALIFIED_PRIMARY_SELECTION_LEVERAGE_EXECUTION_PENDING" and pr["catalytic_screening_status"]=="HOLD_SELECTION_GATE_OPEN" and pr["next_p0"]==next_p0
+    target=_json(target_path)
+    assert target["canonical_sha256"]==target_sha and len(target["source_identity"])==29
+    assert target["mechanical_preflight"]=={"preregistration_simulation_runs":0,"synthetic_and_static_tests_passed":22}
+    assert target["frozen_boundaries"]["selection_qualification_under_test"] is False and target["frozen_boundaries"]["exact_B0_B4_branch_included"] is False
+    assert hashlib.sha256((ROOT/target_path).read_bytes()).hexdigest()==target_file_sha
+    assert evidence[evid_id]["status"]=="FROZEN_CAPABILITY_QUALIFIED_PRIMARY_SELECTION_LEVERAGE_FRESH_TARGET_NO_EXECUTION" and evidence[evid_id]["simulation_runs"]==0
+    assert evidence[evid_id]["target_identity"]==target_sha and evidence[evid_id]["primary_arm_count"]==32 and evidence[evid_id]["selection_qualification"] is False
+    assert decisions[dec_id]["status"]=="PREREGISTRATION_COMPLETE_CAPABILITY_QUALIFIED_PRIMARY_SELECTION_LEVERAGE_EXECUTION_SEPARATE_UNIT" and decisions[dec_id]["source_doc"]==source and dec_id in manifest["active_decision_ids"]
+    proposal={x["id"]:x for x in hypotheses["mechanism_proposals"]}["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]
+    assert proposal["status"]=="HYPOTHESIS_ONLY"
     issue=next(x for x in hypotheses["issues"] if x["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_CAPABILITY_QUALIFIED_PRIMARY_SELECTION_LEVERAGE_PREREGISTRATION_REQUIRED"
+    assert issue["status"]=="ACTIVE_CAPABILITY_QUALIFIED_PRIMARY_SELECTION_LEVERAGE_TARGET_FROZEN_EXECUTION_PENDING"
     by={x["id"]:x for x in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="GENERATION1_REACQUISITION_PREREQUISITE_SUPPORTED_NOT_PRIMARY_BLOCKER"
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_PRIMARY_ACF_HEREDITY_AND_LEARNING_OWNERS_ADEQUATE"
-    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="VALUE_NEUTRAL_CAPABILITY_FIXTURE_NO_POSITIVE_FITNESS_SIGN"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="PRIMARY_DISCRIMINATOR_CAPABILITY_QUALIFIED_SELECTION_LEVERAGE_DIAGNOSTIC_REQUIRED"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="CAPABILITY_QUALIFIED_TARGET_POPULATION_AND_H0_CONTROL_IDENTIFIABLE_PREREGISTRATION_REQUIRED"
+    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="GENERATION1_REACQUISITION_SUPPORTED_CAPABILITY_QUALIFIED_TARGET_FROZEN"
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_PRIMARY_ACF_HEREDITY_OWNERS_REUSED_NO_NEW_RUNTIME_MECHANISM"
+    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="VALUE_NEUTRAL_STATIC_POSITIVE_FIXTURE_TARGET_FROZEN"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="PRIMARY_SELECTION_LEVERAGE_DIAGNOSTIC_TARGET_FROZEN_EXECUTION_PENDING"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="CAPABILITY_QUALIFIED_TARGET_AND_STATIC_POSITIVE_H0_CONTROL_FROZEN"
 
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:
