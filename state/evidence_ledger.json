@@ -6179,6 +6179,41 @@
         "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW",
         "EVID-SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1-PANEL"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SAMPLED-POLICY-WRITE-COLOCALIZATION-REPEATABILITY-REVIEW",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-WRITE-COLOCALIZATION-REPEATABILITY-REVIEW",
+      "evidence_class": "CONTRACT_REVIEW",
+      "status": "COMPLETE_MIXED_RESULT_REPEATABILITY_SOURCE_REVIEW_ONE_FRESH_REPLICATION_ALLOWED",
+      "source_doc": "docs/迭代/v0.353_sampled_policy_write_colocalization_repeatability_source-first审查.md",
+      "simulation_runs": 0,
+      "historical_raw_reassessment": false,
+      "shared_runtime_change": false,
+      "v0352_one_panel_identified": true,
+      "v0352_overall_repeatable": false,
+      "v0352_P1_primary_and_heredity_count": 0,
+      "v0352_P2_identified_pairs": [
+        [
+          16,
+          17
+        ]
+      ],
+      "historical_fresh_panels_with_primary_heredity": 5,
+      "historical_fresh_panel_count": 6,
+      "same_protocol_replication_admitted": true,
+      "B2_B4_admitted": false,
+      "paired_credit_source_contrast_admitted": false,
+      "correlated_mutation_implementation_authorized": false,
+      "latent_ownership_implementation_authorized": false,
+      "selection_qualification": false,
+      "artifacts": [
+        "docs/迭代/v0.353_sampled_policy_write_colocalization_repeatability_source-first审查.md",
+        "docs/迭代/v0.352_sampled_policy_causal_eligibility_write_colocalization资格结果.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PANEL",
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW"
+      ]
     }
   ]
 }

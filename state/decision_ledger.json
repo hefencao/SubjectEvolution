@@ -3449,6 +3449,18 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PREREGISTRATION"
       ],
       "next_p0": "SAMPLED_POLICY_WRITE_COLOCALIZATION_MIXED_RESULT_SOURCE_FIRST_REVIEW"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SAMPLED-POLICY-WRITE-COLOCALIZATION-REPEATABILITY-REVIEW",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-WRITE-COLOCALIZATION-REPEATABILITY-REVIEW",
+      "status": "SOURCE_REVIEW_COMPLETE_ONE_FRESH_SAMPLED_POLICY_REPLICATION_AUTHORIZED",
+      "source_doc": "docs/迭代/v0.353_sampled_policy_write_colocalization_repeatability_source-first审查.md",
+      "decision": "Treat v0.352 as valid mixed evidence rather than a sampled-policy pass/fail. One fresh P2 pair proves current sampled-policy credit can co-localize with exact-heredity reproductive leverage, while P1 lacks the upstream primary+heredity conjunction. Authorize exactly one fresh same-protocol two-panel replication without reusing 133xxx identities or changing panel/T/gates. Keep B2-B4, paired generic superiority contrast, correlated mutation and latent ownership on HOLD. If replication is again mixed/non-support, stop same-class replication and return to graph/standing-variation organization review.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-WRITE-COLOCALIZATION-REPEATABILITY-REVIEW",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PANEL"
+      ],
+      "next_p0": "PREREGISTER_FRESH_SAMPLED_POLICY_WRITE_COLOCALIZATION_REPLICATION_V2"
     }
   ]
 }

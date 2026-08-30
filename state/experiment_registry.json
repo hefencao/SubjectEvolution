@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC",
+  "active_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-WRITE-COLOCALIZATION-REPEATABILITY-REVIEW",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -13760,6 +13760,103 @@
         133207,
         133208
       ]
+    },
+    {
+      "id": "SUBJECT-NN-SAMPLED-POLICY-WRITE-COLOCALIZATION-REPEATABILITY-REVIEW",
+      "type": "CONTRACT_AUDIT",
+      "status": "COMPLETE_SOURCE_REVIEW_ONE_FRESH_SAME_PROTOCOL_REPLICATION_ALLOWED",
+      "evidence_class": "CONTRACT_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Zero-simulation review of the v0.352 mixed result. Distinguish one fresh sampled-policy three-layer co-localization panel from non-repeatability caused by a second panel lacking any upstream primary+exact-heredity pair, and authorize only one fresh same-protocol replication before any B2-B4 branch or mechanism admission.",
+      "parent_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC",
+      "source_doc": "docs/迭代/v0.353_sampled_policy_write_colocalization_repeatability_source-first审查.md",
+      "stop_conditions": [
+        "Simulation runs=0; do not rerun/reassess 133xxx or reuse P2 pair (16,17) as selector.",
+        "Do not change 24 structures/panel, 4 world blocks/panel, T=256, H1/H0 estimator, sampled-policy eligibility source or first-write observer in the replication.",
+        "Do not add local-vs-sampled paired source contrast, B2-B4 branch, horizon/panel enlargement, correlated mutation or latent ownership in the next P0.",
+        "If the fresh v2 replication is again mixed/non-support, stop same-class replication and return to zero-simulation graph/standing-variation organization review."
+      ],
+      "support_conditions": [
+        "v0.352 is mechanically valid and P2 contains one fresh exact pair satisfying primary+exact-heredity+A/B first-write co-localization.",
+        "v0.352 P1 has substantial write recurrence but no pair satisfying both primary recurrence and exact-heredity contribution, so the overall negative is not a pure credit-source failure.",
+        "Prior fresh capability-qualified panels show primary+heredity leverage is sparse but recurrent; 5/6 historical fresh panels through v0.352 contain at least one such pair.",
+        "A same-protocol fresh replication is cheaper and more directly discriminating than a 64-arm source-superiority contrast or B2-B4 branch."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "protocol": {
+        "mode": "sampled-policy-write-colocalization-mixed-result-source-review-only",
+        "simulation_runs_authorized": 0,
+        "historical_raw_reassessment_authorized": false,
+        "shared_runtime_change": false,
+        "new_runtime_mechanism_authorized": false,
+        "frozen_parent_boundary": {
+          "v0352_valid_panel": true,
+          "v0352_rerun_or_reassessment": false,
+          "P1_primary_and_heredity_count": 0,
+          "P1_write_recurrence_count": 7,
+          "P2_primary_and_heredity_count": 1,
+          "P2_identified_pair_count": 1,
+          "P2_identified_pair": [
+            16,
+            17
+          ],
+          "overall_repeatable": false
+        },
+        "historical_primary_heredity_density": {
+          "v0346": [
+            2,
+            2
+          ],
+          "v0349": [
+            1,
+            1
+          ],
+          "v0352": [
+            0,
+            1
+          ],
+          "fresh_panels_with_at_least_one_primary_heredity_pair": 5,
+          "fresh_panel_count": 6
+        },
+        "candidate_verdicts": {
+          "C0_DECLARE_V0352_SUPPORT": "REJECTED_OVERALL_GATE_1_OF_2",
+          "C1_DECLARE_SAMPLED_POLICY_FAILURE_AND_REVERT_LOCAL": "REJECTED_FRESH_P2_THREE_LAYER_COUNTEREXAMPLE",
+          "C2_REUSE_P2_PAIR_FOR_B2_B4": "REJECTED_OUTCOME_ADAPTIVE_SELECTOR",
+          "C3_ONE_FRESH_SAME_PROTOCOL_TWO_PANEL_REPLICATION": "ADMITTED_NEXT_P0",
+          "C4_EXPAND_PANEL_OR_HORIZON": "REJECTED_ESTIMAND_AND_BUDGET_DRIFT",
+          "C5_PAIRED_LOCAL_VS_SAMPLED_CREDIT_SOURCE": "HOLD_NOT_NEXT_P0",
+          "C6_CORRELATED_PLASTICITY_MOTIF_MUTATION": "HYPOTHESIS_ONLY_NOT_ADMITTED",
+          "C7_HERITABLE_LATENT_OWNERSHIP_GEOMETRY": "HYPOTHESIS_ONLY_NOT_ADMITTED"
+        },
+        "replication_contract": {
+          "same_scientific_protocol_as_v0351": true,
+          "fresh_structures_worlds_assignments_replacements": true,
+          "panel_count": 2,
+          "structures_per_panel": 24,
+          "world_blocks_per_panel": 4,
+          "ticks": 256,
+          "sampled_policy_credit_source": true,
+          "B2_B4_branch": false,
+          "local_activity_control": false,
+          "overall_support": "both fresh panels each contain at least one exact pair satisfying primary recurrence + exact-heredity contribution + A/B generation>=1 first persistent-write opportunity",
+          "successful_pair_reuse": false
+        },
+        "if_replication_supported": "ALLOW_SEPARATE_SOURCE_REVIEW_TO_CONSIDER_FRESH_B2_B4_BRANCH_NOT_SELECTION_UPGRADE",
+        "if_replication_not_supported": "STOP_SAME_CLASS_REPLICATION_AND_REVIEW_GRAPH_ORGANIZATION_STANDING_VARIATION_AND_OPTIONAL_PAIRED_CREDIT_CONTROL",
+        "selection_gate_status": "HOLD_ONE_FRESH_SAMPLED_POLICY_REPLICATION_REQUIRED",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "PREREGISTER_FRESH_SAMPLED_POLICY_WRITE_COLOCALIZATION_REPLICATION_V2"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-WRITE-COLOCALIZATION-REPEATABILITY-REVIEW"
+      ],
+      "result_summary": "Zero-simulation review treats v0.352 as mixed evidence: one fresh P2 three-layer co-localization counterexample but no two-panel repeatability because P1 lacks an upstream primary+heredity pair. Authorize one fresh same-protocol two-panel replication only; no pair reuse, B2-B4, source-superiority claim, correlated mutation or latent ownership."
     }
   ]
 }
