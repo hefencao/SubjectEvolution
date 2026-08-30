@@ -14256,12 +14256,12 @@
     {
       "id": "SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V1",
       "type": "EXPERIMENT",
-      "status": "PREREGISTERED_FRESH_SAMPLED_POLICY_BALANCED_ALL_PAIR_B2_B4_TARGET_NO_EXECUTION",
-      "evidence_class": "PREREGISTRATION",
+      "status": "EXECUTION_HALTED_EXTERNAL_CONTROLLER_TRANSPORT_NO_ASSESSMENT_FRESH_TARGET_REQUIRED",
+      "evidence_class": "DEVELOPMENT_PROBE",
       "new_mechanism": false,
       "purpose": "Fresh integrated Selection mediation target testing whether repeatably co-localized sampled-policy first persistent writes causally propagate through same-owner B2-B4 to direction-aligned reproduction consequence under prospective balanced all-pair coverage.",
       "parent_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-REPEATABLE-B0-TO-B4-SOURCE-REVIEW",
-      "source_doc": "docs/迭代/v0.357_fresh_sampled_policy_balanced_all_pair_B2_B4资格预注册.md",
+      "source_doc": "docs/迭代/v0.358_sampled_policy_integrated_B2_B4执行中止与controller_transport边界.md",
       "stop_conditions": [
         "Preregistration Simulation=0; formal 32-arm execution is a separate governed unit.",
         "Do not modify target or any of its 56 frozen source identities after freeze.",
@@ -14511,14 +14511,44 @@
         "correlated_mutation_mechanism_authorized": false,
         "latent_ownership_mechanism_authorized": false,
         "de_novo_enrichment_authorized": false,
-        "selection_gate_status": "HOLD_FRESH_SAMPLED_POLICY_BALANCED_B2_B4_EXECUTION_PENDING",
+        "selection_gate_status": "HOLD_EXECUTION_TRANSPORT_HALTED_NO_PANEL",
         "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
-        "next_p0": "EXECUTE_FRESH_SAMPLED_POLICY_BALANCED_ALL_PAIR_INTEGRATED_B2_B4_SELECTION"
+        "next_p0": "SAMPLED_POLICY_INTEGRATED_CONTROLLER_TRANSPORT_SOURCE_FIRST_REVIEW",
+        "execution_result": {
+          "status": "HALTED_EXTERNAL_CONTROLLER_TRANSPORT_ASSESSMENT_FORBIDDEN",
+          "source_commit": "ec6ff0bff8654c68c3e10fe3e6e711f5ca951978",
+          "target_identity": "0ca52a96686c0a99413804c3c391c315b3e6404ea46f00eec019c882062e849d",
+          "target_file_sha256": "efb86f115f686e37a5388efddab7751bc779601c0531f6f7d4e9ad0fc2222cde",
+          "requested_max_workers": 16,
+          "controller_process_exit_observed": false,
+          "controller_rc_sentinel_present": false,
+          "external_session_observation_status": "TIMEOUT_SIGNAL_KILLED",
+          "final_arm_count": 0,
+          "partial_arm_count": 16,
+          "final_raw_report_count": 0,
+          "final_arm_manifest_count": 0,
+          "child_stdout_log_count": 16,
+          "child_stderr_log_count": 16,
+          "nonempty_child_stderr_count": 0,
+          "controller_stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "controller_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "panel_report_exists": false,
+          "artifact_manifest_exists": false,
+          "independent_assessment_runs": 0,
+          "scientific_verdict": "NONE_EXECUTION_HALTED_BEFORE_PANEL",
+          "partial_science_read": false,
+          "resume_or_rerun_authorized": false,
+          "reassessment_authorized": false,
+          "target_identity_family_retired": true,
+          "selection_qualification": false,
+          "baseline_promotion_authorized": false,
+          "next_p0": "SAMPLED_POLICY_INTEGRATED_CONTROLLER_TRANSPORT_SOURCE_FIRST_REVIEW"
+        }
       },
       "evidence_ids": [
         "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V1-PREREGISTRATION"
       ],
-      "result_summary": "Fresh sampled-policy balanced all-pair exact B2-B4 target frozen only. 149xxx 76 fresh identities, P1/P2 supply 62/53, 24 unique structures each, all 12 pairs prospectively covered once per cohort, 56 source identities, 30/30 tests, Simulation=0. Formal execution separate; Selection and baseline promotion remain HOLD."
+      "result_summary": "The sole v0.357 formal execution was externally terminated by the command-session transport before controller rc write-back: 0 final, 16 partial, no nonempty child stderr, no assessment and no scientific raw interpretation. 149xxx retired. v0.355 repeatable B0 support remains; exact B2-B4 unanswered. Next unit is zero-Simulation controller-transport review and any future execution requires a fresh target/root/log-dir."
     }
   ]
 }
