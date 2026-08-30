@@ -66,14 +66,14 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2",
-    "type": "EXPERIMENT",
-    "status": "HALTED_MECHANICAL_BATCH_PERSISTENT_QUANTIZATION_GATE_ASSESSMENT_FORBIDDEN_FRESH_TARGET_REQUIRED",
-    "purpose": "V2 formal execution halted mechanically at batch-vs-persistent float32 quantization integrity gate before any final arm or assessor. No scientific verdict; fresh observer-contract review required."
+    "id": "SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
+    "type": "CONTRACT_AUDIT",
+    "status": "COMPLETE_SOURCE_REVIEW_LAYERED_PREDEATH_PERSISTENT_FIRST_WRITE_FRESH_PREREGISTRATION_ALLOWED",
+    "purpose": "Zero-simulation source review admits layered pre-death batch/accounting + persistent learned-state observer; fresh integrated Selection preregistration is the next legal action. Selection/catalytic HOLD."
   },
-  "active_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.337_repaired_integrated_Selection执行中止与batch_quantization观察边界.md",
+  "active_iteration_source": "docs/迭代/v0.338_integrated_Selection_batch_quantization_observer_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -301,7 +301,8 @@
     "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-EXECUTION-HALTED",
     "DEC-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW",
     "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION",
-    "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-EXECUTION-HALTED"
+    "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-EXECUTION-HALTED",
+    "DEC-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

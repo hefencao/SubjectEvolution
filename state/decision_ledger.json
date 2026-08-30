@@ -3281,6 +3281,17 @@
       ],
       "source_doc": "docs/迭代/v0.337_repaired_integrated_Selection执行中止与batch_quantization观察边界.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
+      "status": "SOURCE_REVIEW_COMPLETE_LAYERED_PERSISTENT_FIRST_WRITE_FRESH_PREREGISTRATION_AUTHORIZED",
+      "decision": "Treat v0.337 as an over-strong observer-integrity halt, not Selection evidence. Keep returned ordinary batch to cumulative accounting identity exact, but define causal B0 treatment by actual pre/post float32 persistent learned-state mutation. Batch-positive bitwise-nonpersistent sub-ULP events are QUANTIZED_NONPERSISTENT_UPDATE observations and do not consume lifetime first-persistent-write identity. Persistent changes require same-row batch-positive support and changed counts no greater than batch counts, without count/L1 exact equality. Preserve end-of-world-tick branch, write-death no-skip, all-block ITT, H1/H0, B2-B4 and structure-oriented M. Any execution requires a separately frozen fresh target/seeds/root.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-EXECUTION-HALTED"
+      ],
+      "source_doc": "docs/迭代/v0.338_integrated_Selection_batch_quantization_observer_source-first审查.md",
+      "next_experiment_ids": []
     }
   ]
 }

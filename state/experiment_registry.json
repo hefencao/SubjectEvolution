@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -11374,6 +11374,140 @@
         "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-EXECUTION-HALTED"
       ],
       "result_summary": "The sole V2 formal execution halted mechanically in the first 16-worker wave: 0 final, 16 partial, 0 raw reports/manifests and no assessor. P1A1__B__H1 reached the repaired pre-death observer then failed the frozen batch-count versus persistent float32 changed-coordinate equality gate. Source semantics show batch counts mathematical nonzero deltas before float32 storage, so quantization can make that equality false without runtime corruption. No scientific verdict; full V2 identity family retired; zero-simulation batch/quantization observer review required."
+    },
+    {
+      "id": "SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
+      "type": "CONTRACT_AUDIT",
+      "status": "COMPLETE_SOURCE_REVIEW_LAYERED_PREDEATH_PERSISTENT_FIRST_WRITE_FRESH_PREREGISTRATION_ALLOWED",
+      "evidence_class": "CONTRACT_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Zero-simulation source-first review of the V2 batch-vs-persistent quantization halt. Separate returned feedback-plasticity batch/accounting mathematical-update semantics from actual float32 persistent learned-state mutation, and freeze the minimum study-local layered observer required for a causal rollback-able first-persistent-write B0 without changing shared runtime or integrated Selection science.",
+      "parent_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2",
+      "source_doc": "docs/迭代/v0.338_integrated_Selection_batch_quantization_observer_source-first审查.md",
+      "stop_conditions": [
+        "Simulation runs=0; do not read, reassess, resume or rerun any V2 partial scientific artifact.",
+        "Do not modify the frozen V2 study/target or reuse its executed seed/result identity family.",
+        "Do not retain V2 exact batch-count/L1 == persistent-array count/L1 equality; source semantics disprove it.",
+        "Do not treat batch-positive but bitwise-nonpersistent quantized updates as causal learned-state treatment or consume first-persistent-write identity.",
+        "Do not modify shared runtime accounting semantics when study-local layered observation is sufficient.",
+        "Do not alter primary 32-arm all-block ITT, H1/H0, T=256, end-of-world-tick branch, B2-B4, phase-correct preintent or structure-oriented M."
+      ],
+      "support_conditions": [
+        "Runtime feedback plasticity increments batch updated counts for mathematically nonzero bounded deltas before casting the learned state to float32, so sub-ULP updates can be batch/accounting-positive yet bitwise nonpersistent.",
+        "SubjectVMRuntime records cumulative feedback-plasticity accounting directly from the returned ordinary batch, so batch-to-accounting aggregate identity remains a valid mechanical integrity gate.",
+        "Current natural config has prediction writes disabled, live write disabled/unconfigured, evaluation disabled, and no ordinary runtime process-supervision caller; persistent learned-array mutation inside the execute_activation seam is feedback-plasticity-owned.",
+        "Frozen V5 already distinguished accounting-positive first-tick detection from exact persistent learned-array owner recovery; it did not require exact batch-count == persistent changed-coordinate count.",
+        "A causal neutral rollback requires a real persistent learned-state difference; a quantized nonpersistent batch event has no state to roll back."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "protocol": {
+        "mode": "integrated-selection-batch-quantization-observer-source-first-review-only",
+        "runtime_baseline_version": "0.263.0",
+        "simulation_runs_authorized": 0,
+        "historical_raw_reassessment_authorized": false,
+        "v2_partial_scientific_read_authorized": false,
+        "shared_runtime_change": false,
+        "new_runtime_mechanism_authorized": false,
+        "v0337_halt": {
+          "target_identity": "6861a48762a7d5ce8bc1eda9e6fe1ad23680ffa7398f4bb752ca58cf838f157d",
+          "runner_rc": 1,
+          "final_arm_count": 0,
+          "partial_arm_count": 16,
+          "raw_report_count": 0,
+          "arm_manifest_count": 0,
+          "independent_assessment_runs": 0,
+          "scientific_verdict": "NONE_EXECUTION_HALTED_BEFORE_PANEL",
+          "identity_family_reuse_authorized": false,
+          "predeath_observer_seam_reached": true
+        },
+        "source_semantics": {
+          "batch_updated_count_semantics": "mathematically nonzero bounded delta before np.float32 learned-state store",
+          "persistent_write_semantics": "exact pre/post float32 learned-array bit-pattern mutation",
+          "sub_ulp_batch_positive_nonpersistent_possible": true,
+          "batch_accounting_direct_recording": true,
+          "batch_accounting_aggregate_identity_valid": true,
+          "batch_count_equals_persistent_changed_count_valid": false,
+          "batch_l1_equals_persistent_array_l1_valid": false,
+          "current_prediction_write_enabled": false,
+          "current_live_write_configured": false,
+          "current_evaluation_enabled": false,
+          "ordinary_runtime_process_supervision_caller": false
+        },
+        "candidate_verdicts": {
+          "C0_KEEP_EXACT_BATCH_COUNT_EQUALS_PERSISTENT_COUNT": "REJECTED_SOURCE_INCONSISTENT_FLOAT32_QUANTIZATION",
+          "C1_LAYERED_PREDEATH_BATCH_ACCOUNTING_PLUS_PERSISTENT_WRITE": "ADMITTED_MINIMUM_GENERIC_REPAIR",
+          "C2_FIRST_BATCH_POSITIVE_NONPERSISTENT_CONSUMES_FIRST_WRITE_AND_CENSORS": "REJECTED_QUANTIZATION_DEPENDENT_FALSE_CENSOR",
+          "C3_TREAT_ALL_BATCH_POSITIVE_AS_CAUSAL_LEARNED_WRITE": "REJECTED_NO_PERSISTENT_TREATMENT_TO_ROLL_BACK",
+          "C4_CHANGE_SHARED_RUNTIME_ACCOUNTING_TO_POSTCAST_MUTATIONS": "REJECTED_UNNECESSARY_PRODUCTION_SEMANTICS_CHANGE",
+          "C5_FIXED_EPSILON_OR_ULP_THRESHOLD_INFER_PERSISTENCE": "REJECTED_APPROXIMATE_DUPLICATE_OF_STORAGE_TRUTH"
+        },
+        "admitted_layered_observer_contract": {
+          "patch_surface": "study-local scoped wrapper of se.subject_vm.runtime.execute_activation during H1 source.step only",
+          "bound_source_storage_only": true,
+          "original_called_exactly_once": true,
+          "return_value_unchanged": true,
+          "wrapper_restored_before_neutral_steps": true,
+          "layer_A_batch_accounting": {
+            "ordinary_batch_required": true,
+            "batch_rows_exact_activation_rows": true,
+            "internal_microstep_batch_must_be_none": true,
+            "whole_tick_accounting_exactly_matches_ordinary_batch_aggregate": true
+          },
+          "layer_B_persistent_state": {
+            "pre_post_float32_bitwise_mutation_is_write_truth": true,
+            "persistent_writer_requires_same_row_batch_positive": true,
+            "persistent_node_changed_count_le_batch_updated_nodes": true,
+            "persistent_edge_changed_count_le_batch_updated_edges": true,
+            "batch_count_or_l1_exact_equality_to_persistent_forbidden": true,
+            "batch_positive_bitwise_unchanged_status": "QUANTIZED_NONPERSISTENT_UPDATE"
+          },
+          "observer_feedback_to_subject": false
+        },
+        "first_persistent_write_contract": {
+          "owner_ever_written_surface": "owner_ever_persistently_written",
+          "generation_min": 1,
+          "structure_identity_checked_at_capture_time": true,
+          "quantized_nonpersistent_update_consumes_first_persistent_write": false,
+          "same_tick_same_side_first_persistent_writers_all_treated": true,
+          "any_first_persistent_writer_nonbranchable_after_world_settlement": "CENSOR_FIRST_WRITE_OWNER_NOT_BRANCHABLE_NO_SURVIVOR_SUBSETTING",
+          "later_persistent_event_search_after_censor": false,
+          "neutral_rollback_scope": "exact pre-write learned arrays of persistent treated writers only",
+          "future_learning_enabled_both_branches": true
+        },
+        "unchanged_science": {
+          "primary_all_predeclared_blocks_ITT": true,
+          "H1_H0_definition_changed": false,
+          "panel_ticks": 256,
+          "branch_boundary": "END_OF_FIRST_PERSISTENT_WRITE_WORLD_TICK_AFTER_SETTLEMENT",
+          "phase_correct_preintent_changed": false,
+          "B2_B4_changed": false,
+          "structure_oriented_M_changed": false,
+          "historical_v0313_chronic_negative_reinterpreted": false,
+          "V5_raw_reassessed": false
+        },
+        "fresh_preregistration_requirements": {
+          "fresh_study_target": true,
+          "fresh_seed_families": true,
+          "fresh_external_result_root": true,
+          "v2_identity_reuse": false,
+          "preregistration_simulation_runs": 0,
+          "pure_synthetic_quantization_regressions_required": true,
+          "formal_execution_separate_governed_unit": true
+        },
+        "selection_gate_status": "HOLD_FRESH_LAYERED_PERSISTENT_WRITE_TARGET_REQUIRED",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "PREREGISTER_FRESH_INTEGRATED_SELECTION_WITH_LAYERED_PREDEATH_PERSISTENT_FIRST_WRITE_OBSERVER"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW"
+      ],
+      "result_summary": "Zero-simulation source review separates runtime mathematical batch/accounting updates from actual float32 persistent learned-state mutation. Admit only a study-local layered observer: batch↔accounting remains exact; causal B0 is first persistent learned-state write; quantized nonpersistent updates are recorded but do not consume first-persistent-write identity. Fresh target/seeds/root required; Selection/catalytic remain HOLD."
     }
   ]
 }

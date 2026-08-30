@@ -1924,63 +1924,117 @@ def test_repaired_integrated_selection_v2_preregistration_remains_frozen_parent(
     assert dec_id in manifest["active_decision_ids"]
 
 
-def test_repaired_integrated_selection_v2_execution_halt_is_active() -> None:
+def test_repaired_integrated_selection_v2_execution_halt_remains_frozen_parent() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments={item["id"]:item for item in _json("state/experiment_registry.json")["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    exp_id="SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2"
+    halt_evid=f"EVID-{exp_id}-EXECUTION-HALTED"
+    halt_dec=f"DEC-{exp_id}-EXECUTION-HALTED"
+    source="docs/迭代/v0.337_repaired_integrated_Selection执行中止与batch_quantization观察边界.md"
+    result_doc="docs/results/SUBJECT_NN_SELECTION_INTEGRATED_COLOCALIZATION_V2_EXECUTION_HALTED.md"
+    exp=experiments[exp_id]; r=exp["protocol"]["execution_result"]
+    assert exp["source_doc"]==source
+    assert exp["status"]=="HALTED_MECHANICAL_BATCH_PERSISTENT_QUANTIZATION_GATE_ASSESSMENT_FORBIDDEN_FRESH_TARGET_REQUIRED"
+    assert r["source_commit"]=="43f4d6b4b780bed9d1964b06da7ffb2a9a52b34c"
+    assert r["runner_rc"]==1 and r["child_processes_started"]==16
+    assert r["final_arm_artifact_count"]==0 and r["partial_arm_count"]==16
+    assert r["final_raw_report_count"]==0 and r["final_arm_manifest_count"]==0
+    assert r["independent_assessment_runs"]==0 and r["scientific_verdict"]=="NONE_EXECUTION_HALTED_BEFORE_PANEL"
+    assert r["failure_exception"]=="RuntimeError: ordinary feedback-plasticity batch update counts do not match learned-array changes"
+    assert r["predeath_observer_seam_reached"] is True and r["same_tick_death_visibility_failure_recurred"] is False
+    assert r["resume_or_rerun_authorized"] is False and r["target_seed_identity_family_retired"] is True
+    assert evidence[halt_evid]["status"]=="HALTED_MECHANICAL_BATCH_PERSISTENT_QUANTIZATION_GATE_ASSESSMENT_FORBIDDEN"
+    assert evidence[halt_evid]["independent_assessment_runs"]==0 and result_doc in evidence[halt_evid]["artifacts"]
+    assert decisions[halt_dec]["status"]=="EXECUTION_HALTED_MECHANICAL_BATCH_QUANTIZATION_OBSERVER_REVIEW_REQUIRED_FRESH_TARGET_ONLY"
+    assert halt_dec in manifest["active_decision_ids"]
+
+
+def test_integrated_batch_quantization_observer_review_is_active() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
     evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
     decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
     hypotheses=_json("state/hypothesis_ledger.json")
-    exp_id="SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2"
-    halt_evid=f"EVID-{exp_id}-EXECUTION-HALTED"
-    halt_dec=f"DEC-{exp_id}-EXECUTION-HALTED"
-    source="docs/迭代/v0.337_repaired_integrated_Selection执行中止与batch_quantization观察边界.md"
-    result_doc="docs/results/SUBJECT_NN_SELECTION_INTEGRATED_COLOCALIZATION_V2_EXECUTION_HALTED.md"
-    next_p0="INTEGRATED_SELECTION_PREDEATH_BATCH_QUANTIZATION_SOURCE_FIRST_REVIEW"
+    exp_id="SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW"
+    evid_id=f"EVID-{exp_id}"
+    dec_id=f"DEC-{exp_id}"
+    source="docs/迭代/v0.338_integrated_Selection_batch_quantization_observer_source-first审查.md"
+    next_p0="PREREGISTER_FRESH_INTEGRATED_SELECTION_WITH_LAYERED_PREDEATH_PERSISTENT_FIRST_WRITE_OBSERVER"
     exp=experiments[exp_id]; pr=exp["protocol"]
     assert experiments_doc["active_experiment_id"]==exp_id==manifest["active_experiment_id"]
     assert manifest["active_task"]["id"]==exp_id and manifest["active_task"]["status"]==exp["status"]
     assert manifest["active_iteration_source"]==source==exp["source_doc"]
-    assert exp["status"]=="HALTED_MECHANICAL_BATCH_PERSISTENT_QUANTIZATION_GATE_ASSESSMENT_FORBIDDEN_FRESH_TARGET_REQUIRED"
-    assert exp["evidence_class"]=="DEVELOPMENT_PROBE"
-    r=pr["execution_result"]
-    assert r["status"]=="HALTED_MECHANICAL_BATCH_PERSISTENT_QUANTIZATION_GATE_ASSESSMENT_FORBIDDEN"
-    assert r["source_commit"]=="43f4d6b4b780bed9d1964b06da7ffb2a9a52b34c"
-    assert r["source_branch"]=="evolve-subject/selection-integrated-v2-execution"
-    assert r["target_identity"]=="6861a48762a7d5ce8bc1eda9e6fe1ad23680ffa7398f4bb752ca58cf838f157d"
-    assert r["requested_max_workers"]==r["resolved_max_workers"]==16 and r["runner_rc"]==1
-    assert r["child_processes_started"]==16 and r["final_arm_artifact_count"]==0 and r["partial_arm_count"]==16
-    assert r["final_raw_report_count"]==0 and r["final_arm_manifest_count"]==0
-    assert r["panel_report_present"] is False and r["artifact_manifest_present"] is False
-    assert r["independent_assessor_invoked"] is False and r["independent_assessment_runs"]==0
-    assert r["nonempty_child_stderr_count"]==1 and r["failing_children"]==["P1A1__B__H1"]
-    assert r["failure_exception"]=="RuntimeError: ordinary feedback-plasticity batch update counts do not match learned-array changes"
-    assert r["failure_phase"]=="H1_PREDEATH_RETURNED_BATCH_VS_PERSISTENT_FLOAT32_ARRAY_COUNT_GATE"
-    assert r["controller_stdout_sha256"]=="e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    assert r["controller_stderr_sha256"]=="69873021d298a23f2027a3df740430e3ad13d76a0b91f3a56a335b52e86a005a"
-    assert r["failure_stderr_sha256"]=="eceb3eb49658c0b56ce9e10e68a3c8214bf36449dd60cb1fcc2a16d78c1e8207"
-    assert r["scientific_raw_fields_read_for_halt_record"] is False and r["partial_scientific_outcomes_read"] is False
-    assert r["scientific_panel_available"] is False and r["scientific_verdict"]=="NONE_EXECUTION_HALTED_BEFORE_PANEL"
-    assert "count mathematically nonzero bounded deltas before np.float32" in r["source_diagnosis"]
-    assert r["predeath_observer_seam_reached"] is True and r["same_tick_death_visibility_failure_recurred"] is False
-    assert r["resume_or_rerun_authorized"] is False and r["reassessment_authorized"] is False and r["fresh_target_required"] is True
-    assert r["target_seed_identity_family_retired"] is True
-    assert pr["selection_gate_status"]=="HOLD_EXECUTION_HALTED_MECHANICAL_NO_PANEL"
+    assert exp["type"]=="CONTRACT_AUDIT" and exp["evidence_class"]=="CONTRACT_REVIEW" and exp["new_mechanism"] is False
+    assert exp["status"]=="COMPLETE_SOURCE_REVIEW_LAYERED_PREDEATH_PERSISTENT_FIRST_WRITE_FRESH_PREREGISTRATION_ALLOWED"
+    assert pr["runtime_baseline_version"]=="0.263.0" and pr["simulation_runs_authorized"]==0
+    assert pr["historical_raw_reassessment_authorized"] is False and pr["v2_partial_scientific_read_authorized"] is False
+    assert pr["shared_runtime_change"] is False and pr["new_runtime_mechanism_authorized"] is False
+    halt=pr["v0337_halt"]
+    assert halt["target_identity"]=="6861a48762a7d5ce8bc1eda9e6fe1ad23680ffa7398f4bb752ca58cf838f157d"
+    assert halt["runner_rc"]==1 and halt["final_arm_count"]==0 and halt["partial_arm_count"]==16
+    assert halt["raw_report_count"]==0 and halt["arm_manifest_count"]==0 and halt["independent_assessment_runs"]==0
+    assert halt["identity_family_reuse_authorized"] is False and halt["predeath_observer_seam_reached"] is True
+    sem=pr["source_semantics"]
+    assert sem["batch_updated_count_semantics"]=="mathematically nonzero bounded delta before np.float32 learned-state store"
+    assert sem["persistent_write_semantics"]=="exact pre/post float32 learned-array bit-pattern mutation"
+    assert sem["sub_ulp_batch_positive_nonpersistent_possible"] is True
+    assert sem["batch_accounting_direct_recording"] is True and sem["batch_accounting_aggregate_identity_valid"] is True
+    assert sem["batch_count_equals_persistent_changed_count_valid"] is False and sem["batch_l1_equals_persistent_array_l1_valid"] is False
+    assert sem["current_prediction_write_enabled"] is False and sem["current_live_write_configured"] is False and sem["current_evaluation_enabled"] is False
+    assert sem["ordinary_runtime_process_supervision_caller"] is False
+    cv=pr["candidate_verdicts"]
+    assert cv["C0_KEEP_EXACT_BATCH_COUNT_EQUALS_PERSISTENT_COUNT"].startswith("REJECTED")
+    assert cv["C1_LAYERED_PREDEATH_BATCH_ACCOUNTING_PLUS_PERSISTENT_WRITE"]=="ADMITTED_MINIMUM_GENERIC_REPAIR"
+    assert cv["C2_FIRST_BATCH_POSITIVE_NONPERSISTENT_CONSUMES_FIRST_WRITE_AND_CENSORS"].startswith("REJECTED")
+    assert cv["C3_TREAT_ALL_BATCH_POSITIVE_AS_CAUSAL_LEARNED_WRITE"].startswith("REJECTED")
+    assert cv["C4_CHANGE_SHARED_RUNTIME_ACCOUNTING_TO_POSTCAST_MUTATIONS"].startswith("REJECTED")
+    assert cv["C5_FIXED_EPSILON_OR_ULP_THRESHOLD_INFER_PERSISTENCE"].startswith("REJECTED")
+    cap=pr["admitted_layered_observer_contract"]
+    assert cap["patch_surface"]=="study-local scoped wrapper of se.subject_vm.runtime.execute_activation during H1 source.step only"
+    assert cap["bound_source_storage_only"] is True and cap["original_called_exactly_once"] is True and cap["return_value_unchanged"] is True
+    assert cap["wrapper_restored_before_neutral_steps"] is True and cap["observer_feedback_to_subject"] is False
+    a=cap["layer_A_batch_accounting"]
+    assert a["ordinary_batch_required"] is True and a["batch_rows_exact_activation_rows"] is True
+    assert a["internal_microstep_batch_must_be_none"] is True and a["whole_tick_accounting_exactly_matches_ordinary_batch_aggregate"] is True
+    b=cap["layer_B_persistent_state"]
+    assert b["pre_post_float32_bitwise_mutation_is_write_truth"] is True and b["persistent_writer_requires_same_row_batch_positive"] is True
+    assert b["persistent_node_changed_count_le_batch_updated_nodes"] is True and b["persistent_edge_changed_count_le_batch_updated_edges"] is True
+    assert b["batch_count_or_l1_exact_equality_to_persistent_forbidden"] is True
+    assert b["batch_positive_bitwise_unchanged_status"]=="QUANTIZED_NONPERSISTENT_UPDATE"
+    fw=pr["first_persistent_write_contract"]
+    assert fw["owner_ever_written_surface"]=="owner_ever_persistently_written" and fw["generation_min"]==1
+    assert fw["quantized_nonpersistent_update_consumes_first_persistent_write"] is False
+    assert fw["same_tick_same_side_first_persistent_writers_all_treated"] is True
+    assert fw["any_first_persistent_writer_nonbranchable_after_world_settlement"]=="CENSOR_FIRST_WRITE_OWNER_NOT_BRANCHABLE_NO_SURVIVOR_SUBSETTING"
+    assert fw["later_persistent_event_search_after_censor"] is False
+    assert fw["neutral_rollback_scope"]=="exact pre-write learned arrays of persistent treated writers only" and fw["future_learning_enabled_both_branches"] is True
+    same=pr["unchanged_science"]
+    assert same["primary_all_predeclared_blocks_ITT"] is True and same["H1_H0_definition_changed"] is False and same["panel_ticks"]==256
+    assert same["branch_boundary"]=="END_OF_FIRST_PERSISTENT_WRITE_WORLD_TICK_AFTER_SETTLEMENT"
+    assert same["phase_correct_preintent_changed"] is False and same["B2_B4_changed"] is False and same["structure_oriented_M_changed"] is False
+    assert same["historical_v0313_chronic_negative_reinterpreted"] is False and same["V5_raw_reassessed"] is False
+    fresh=pr["fresh_preregistration_requirements"]
+    assert fresh["fresh_study_target"] is True and fresh["fresh_seed_families"] is True and fresh["fresh_external_result_root"] is True
+    assert fresh["v2_identity_reuse"] is False and fresh["preregistration_simulation_runs"]==0
+    assert fresh["pure_synthetic_quantization_regressions_required"] is True and fresh["formal_execution_separate_governed_unit"] is True
+    assert pr["selection_gate_status"]=="HOLD_FRESH_LAYERED_PERSISTENT_WRITE_TARGET_REQUIRED"
     assert pr["catalytic_screening_status"]=="HOLD_SELECTION_GATE_OPEN" and pr["next_p0"]==next_p0
-    assert evidence[halt_evid]["class"]=="EXECUTION_HALT"
-    assert evidence[halt_evid]["status"]=="HALTED_MECHANICAL_BATCH_PERSISTENT_QUANTIZATION_GATE_ASSESSMENT_FORBIDDEN"
-    assert evidence[halt_evid]["simulation_runs"]==16 and evidence[halt_evid]["complete_final_arm_artifacts"]==0 and evidence[halt_evid]["partial_arm_artifacts"]==16
-    assert evidence[halt_evid]["independent_assessment_runs"]==0 and result_doc in evidence[halt_evid]["artifacts"]
-    assert decisions[halt_dec]["status"]=="EXECUTION_HALTED_MECHANICAL_BATCH_QUANTIZATION_OBSERVER_REVIEW_REQUIRED_FRESH_TARGET_ONLY"
-    assert decisions[halt_dec]["source_doc"]==source and halt_dec in manifest["active_decision_ids"]
+    assert evidence[evid_id]["status"]=="COMPLETE_LAYERED_PREDEATH_PERSISTENT_WRITE_OBSERVER_SOURCE_REVIEW"
+    assert evidence[evid_id]["simulation_runs"]==0 and evidence[evid_id]["v2_partial_scientific_read"] is False and evidence[evid_id]["shared_runtime_change"] is False
+    assert evidence[evid_id]["v2_target_reuse_authorized"] is False
+    assert decisions[dec_id]["status"]=="SOURCE_REVIEW_COMPLETE_LAYERED_PERSISTENT_FIRST_WRITE_FRESH_PREREGISTRATION_AUTHORIZED"
+    assert decisions[dec_id]["source_doc"]==source and dec_id in manifest["active_decision_ids"]
     issue=next(x for x in hypotheses["issues"] if x["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_V2_EXECUTION_HALTED_BATCH_QUANTIZATION_OBSERVER_REVIEW_REQUIRED"
+    assert issue["status"]=="ACTIVE_LAYERED_PREDEATH_PERSISTENT_FIRST_WRITE_FRESH_PREREGISTRATION_REQUIRED"
     by={x["id"]:x for x in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="V2_HALTED_OBSERVER_INTEGRITY_NOT_EXPOSURE_VERDICT"
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="PREDEATH_OWNER_SEAM_REACHED_BATCH_VS_FLOAT32_PERSISTENCE_SEMANTICS_UNRESOLVED"
-    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="VALUE_NEUTRAL_V2_MECHANICAL_HALT_NO_REWARD_OR_FITNESS_DIRECTION"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_V2_EXECUTION_HALTED_NO_PANEL"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="FIRST_WRITE_IDENTIFIABILITY_REQUIRES_BATCH_QUANTIZATION_SOURCE_REVIEW_FRESH_TARGET"
+    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="V0337_HALTED_OBSERVER_QUANTIZATION_NOT_EXPOSURE_VERDICT"
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="LAYERED_PREDEATH_BATCH_ACCOUNTING_AND_PERSISTENT_WRITE_OWNER_IDENTIFIED"
+    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="VALUE_NEUTRAL_LAYERED_OBSERVER_NO_REWARD_OR_FITNESS_DIRECTION"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_FRESH_LAYERED_PERSISTENT_WRITE_TARGET_REQUIRED"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="BATCH_QUANTIZATION_IDENTIFIABILITY_SOURCE_REPAIRED_FRESH_PREREGISTRATION_REQUIRED"
 
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:

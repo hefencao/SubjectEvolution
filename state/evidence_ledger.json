@@ -5706,6 +5706,30 @@
         "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION"
       ],
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_selection_integrated_colocalization_v2"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
+      "experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
+      "class": "CONTRACT_REVIEW",
+      "status": "COMPLETE_LAYERED_PREDEATH_PERSISTENT_WRITE_OBSERVER_SOURCE_REVIEW",
+      "summary": "Zero-simulation source audit shows V2 conflated mathematical batch update counts with float32 persistent mutations. C1 layered observer is admitted: exact batch/accounting provenance plus exact persistent bitwise learned-state treatment, with quantized nonpersistent updates recorded as no-op observations rather than first writes.",
+      "artifacts": [
+        "docs/迭代/v0.338_integrated_Selection_batch_quantization_observer_source-first审查.md",
+        "docs/迭代/v0.337_repaired_integrated_Selection执行中止与batch_quantization观察边界.md",
+        "docs/results/SUBJECT_NN_SELECTION_INTEGRATED_COLOCALIZATION_V2_EXECUTION_HALTED.md"
+      ],
+      "result": "simulation=0; no V2 partial raw reassessment; no shared-runtime change; C1 layered pre-death persistent-write observer admitted; fresh preregistration required.",
+      "simulation_runs": 0,
+      "historical_raw_reassessment": false,
+      "v2_partial_scientific_read": false,
+      "shared_runtime_change": false,
+      "new_mechanism": false,
+      "v2_target_reuse_authorized": false,
+      "claim_boundary": "Observer numerical semantics/source review only. No ACF/heredity/mediation/Selection scientific verdict and no catalytic qualification.",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-EXECUTION-HALTED",
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PANEL"
+      ]
     }
   ]
 }
