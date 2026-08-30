@@ -2925,3 +2925,61 @@ def test_v0350_credit_source_mismatch_review_is_active_and_mechanism_safe() -> N
     assert explanations["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"] == "ALL_PAIR_AND_BRANCH_OBSERVATION_VALID_CREDIT_SOURCE_MISMATCH_IDENTIFIED"
     proposal = next(item for item in hypotheses["mechanism_proposals"] if item["id"] == "MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION")
     assert proposal["status"] == "HYPOTHESIS_ONLY"
+
+
+def test_subject_genome_and_graph_ownership_alignment_is_authoritative_but_not_implemented() -> None:
+    manifest = _json("state/governance_manifest.json")
+    hypotheses = _json("state/hypothesis_ledger.json")
+    decisions = {item["id"]: item for item in _json("state/decision_ledger.json")["decisions"]}
+
+    genome = "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_ALIGNMENT.md"
+    graph = "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_ALIGNMENT.md"
+    decision_id = "DEC-SUBJECT-NN-GENOME-GRAPH-OWNERSHIP-ARCHITECTURE-ALIGNMENT"
+    proposal_id = "MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"
+    next_p0 = "PREREGISTER_SAMPLED_POLICY_CAUSAL_ELIGIBILITY_SELECTION_WRITE_COLOCALIZATION_DIAGNOSTIC"
+
+    subject_alignment = manifest["alignment_authority"]["research_line_map"]["SUBJECT"]
+    assert subject_alignment[:2] == [genome, graph]
+    assert manifest["alignment_authority"]["active_read"] == subject_alignment
+    for relative in (genome, graph):
+        assert relative in manifest["authority_order"]
+        assert (ROOT / relative).is_file()
+
+    # Long-term architecture documentation must not replace the current scientific task.
+    assert manifest["active_experiment_id"] == "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW"
+    assert manifest["active_iteration_source"] == "docs/迭代/v0.350_integrated_Selection_colocalization_mismatch_credit_source-first审查.md"
+    assert manifest["active_task"]["next_p0"] == next_p0
+
+    proposal = next(item for item in hypotheses["mechanism_proposals"] if item["id"] == proposal_id)
+    assert proposal["status"] == "HYPOTHESIS_ONLY"
+    assert proposal["mechanism_kind"] == "owner"
+    assert proposal["next_experiment_id"] is None
+    assert proposal["unexplained_observation_evidence_ids"]
+    assert "NOT_ESTABLISHED" in proposal["existing_mechanisms_inadequate_reason"]
+    assert "birth" in proposal["statement"].lower()
+    assert "fully dynamic" in proposal["statement"].lower()
+
+    correlated = next(
+        item for item in hypotheses["mechanism_proposals"]
+        if item["id"] == "MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"
+    )
+    assert correlated["status"] == "HYPOTHESIS_ONLY"
+    assert "narrower" in correlated["note"].lower()
+
+    decision = decisions[decision_id]
+    assert decision["status"] == "LONG_TERM_ARCHITECTURE_SPLIT_BIRTH_COMPILED_OWNER_PRIORITY_FULL_DYNAMIC_DOCUMENTED_HOLD"
+    assert decision["source_doc"] == graph
+    assert decision["next_p0"] == next_p0
+    assert decision_id in manifest["active_decision_ids"]
+    assert decision_id in manifest["recent_decision_ids"]
+
+    genome_text = (ROOT / genome).read_text(encoding="utf-8")
+    graph_text = (ROOT / graph).read_text(encoding="utf-8")
+    assert "GeneType = Memory" in genome_text
+    assert "birth-time ownership compilation" in genome_text
+    assert "不构成机制准入" in genome_text
+    assert "birth-compiled、lifetime-immutable owner" in graph_text
+    assert "owner 动态语义不得变成动态内存布局" in graph_text
+    assert "Fully Dynamic Lifetime Ownership" in graph_text
+    assert "responsibility snapshot" in graph_text
+    assert "LONG-TERM DESIGN / NOT ADMITTED / NOT IMPLEMENTED" in graph_text

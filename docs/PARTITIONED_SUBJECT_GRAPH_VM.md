@@ -281,6 +281,8 @@ VM 必须通过机械约束或测试保证：
 
 默认关闭的 role-neutral generic graph birth-evolution substrate允许 node expression/operator/activation-phase/generic input/Action output、`node_retention`、graph-owned `node_modulation_gate` 与 ordinary edge expression/routing/gate/delay/bandwidth 按 stable parent/child identity 做有界 mutation。`node_retention` 仍使用既有 `[0,1]` runtime 合法区间；其 mutation 默认概率为 `0`，只有显式 opt-in 才产生 standing variation。节点删除必须 neutralize incident edge 与该 node 的 specialized ingress；recall/feedback/signal/target 端口仍由各自 mutation owner 管理。`max_expressed_nodes/edges` 是 checkpoint/storage 硬边界，expressed node/edge 按数量承担 content-independent maintenance debit。region capacity migration/duplication 与更一般 addressing evolution 仍不属于当前通用机制。
 
+**未来架构边界（非当前 VM 机制）**：Genome/development 与 heritable graph ownership 已拆到 `docs/alignment/SUBJECT_GENOME_DEVELOPMENT_ALIGNMENT.md`、`docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_ALIGNMENT.md`。当前 `SubjectVMStorage.structural_array_names()` 仍是实际结构继承权威，newborn 的 dynamic node state、eligibility 与 lifetime learned delta 仍按现有 lifecycle reset；代码中不存在 latent owner gene、birth owner compiler 或 lifetime owner refresh。未来若独立准入，第一候选也是在出生时把遗传 ownership geometry 编译为实体一生固定的逻辑 owner manifest，而不是在本合同中偷偷改变 storage/layout。fully dynamic owner refresh 的 stable-id、credit snapshot、transaction 与 state migration 方案只记录为长期设计，当前明确未实现。
+
 ## 11. 机制证据接口
 
 VM 只提供可被外部 study 审计的 identity、trace、cost、checkpoint、intervention 与 observer seam；**如何构造独立 source、paired arms、qualification gate 和 frozen assessment 不由 VM 文档定义**。科学证据规则见 `docs/PROJECT_GOVERNANCE.md`，冻结结果见 `docs/results/`。
@@ -385,6 +387,8 @@ VM 自身不得把 assessment、source-count、result label 或 observer utility
 ## 14. 相关权威入口
 
 - 当前系统级依赖：`docs/ARCHITECTURE.md`；
+- Genome / developmental architecture alignment：`docs/alignment/SUBJECT_GENOME_DEVELOPMENT_ALIGNMENT.md`；
+- heritable graph ownership / fully dynamic future architecture：`docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_ALIGNMENT.md`；
 - machine-readable VM decisions：`protocols/decisions/subject_graph_vm_*.json`；
 - 冻结机制/实验结果：`docs/results/SUBJECT_VM_STAGE3C_RESULTS.md`、`docs/results/THOUGHT_EVENT_RESULTS.md`；
 - 当前科学前沿：`docs/PROJECT_STATUS.md`、`docs/SCIENTIFIC_ISSUES.md`。

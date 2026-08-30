@@ -5403,7 +5403,24 @@
       ],
       "existing_mechanisms_inadequate_reason": "NOT_ESTABLISHED. V3 used mutation-disabled standing variation and only shows sparse minimum affordance in frozen random structures. Independent generic topology, feedback-ingress and plasticity-eligibility mutation owners already exist, and prior role-free feedback-mixing evidence demonstrates joint ancestry reachability. Fresh outcome-independent reacquisition/supply evidence is required before implementation admission.",
       "next_experiment_id": null,
-      "note": "Do not implement from V3 59/64 opportunity sparsity. Level-6 de-novo enrichment remains blocked until level-5 Selection leverage and an independent mechanism-admission case are established."
+      "note": "Do not implement from V3 59/64 opportunity sparsity. Level-6 de-novo enrichment remains blocked until level-5 Selection leverage and an independent mechanism-admission case are established. It is now explicitly treated as a narrower hypothesis than heritable latent ownership geometry: correlated motifs could be one evolved phenotype of a future role-neutral ownership substrate, not a reason to hard-code a motif or bypass mechanism admission."
+    },
+    {
+      "id": "MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY",
+      "status": "HYPOTHESIS_ONLY",
+      "mechanism_kind": "owner",
+      "statement": "Candidate role-neutral heritable developmental ownership geometry: stable node/edge genes carry exchangeable latent organization coordinates and birth-time compilation may assign them to bounded owner slots that control generic execute/read/write responsibility without semantic module labels. First implementation priority, if separately admitted, is birth-compiled lifetime-immutable ownership; fully dynamic lifetime refresh is documented only as a long-term versioned transaction design.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1-PANEL",
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW"
+      ],
+      "existing_mechanisms_inadequate_reason": "NOT_ESTABLISHED. v0.349/v0.350 show that current capability-qualified standing variation and local-activity credit can leave persistent Learning routes misaligned with exact-heredity reproductive leverage, but v0.350 has already admitted a cheaper existing sampled-policy causal-eligibility failure-discrimination diagnostic that has not yet run. Independent topology, feedback-ingress and eligibility mutation owners also already exist. These observations motivate a broader organization hypothesis but do not establish that current mechanisms are inadequate or authorize latent-owner implementation.",
+      "next_experiment_id": null,
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1-PANEL",
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW"
+      ],
+      "note": "Architecture-only hypothesis. Genome/development and graph/ownership authority are split across the two SUBJECT alignment documents. If later admitted, start with default-off birth compilation, lifetime-immutable owner manifests, stable node/edge identity, dense-mask parallel parity and probe/checkpoint identity. Fully dynamic owner refresh, owner-level persistent state and state migration remain long-term HOLD. MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION remains a narrower HYPOTHESIS_ONLY possibility / possible emergent phenotype, not an implementation prerequisite."
     }
   ],
   "mechanism_admission_rule": {

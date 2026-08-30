@@ -140,6 +140,8 @@ Subject VM 是一个由稳定主体拥有的、内部带分区的统一 node/edg
 
 当前图使用固定容量和有限状态；已有 opt-in、bounded、birth-time generic topology evolution，可对普通 node/edge structure 形成可遗传 standing variation，并可对既有结构字段 `node_retention` 产生 role-neutral 有界 standing variation。region-capacity evolution、developmental migration 与 transaction 意义上的永久 retention 仍未获授权。
 
+当前 runtime **没有** latent owner prototype、node/edge→latent-owner map、owner refresh 或 owner-level persistent state；现有 `owner` 仍指稳定 entity/subject 身份与明确的组件责任边界。未来若研究“遗传组织方式本身”，Genome/development 与 Graph/ownership 的长期 authority 分别见 `docs/alignment/SUBJECT_GENOME_DEVELOPMENT_ALIGNMENT.md` 与 `docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_ALIGNMENT.md`。其中近期优先设计是假设性的 **birth-time 编译、实体一生 immutable owner map**；fully dynamic lifetime owner 只作为长期设计记录，均不属于本文所述当前机制，也不构成实现准入。
+
 ### 7.2 Activation 边界
 
 Subject Graph activation 只消费获准的普通输入：objective/body-state ports、retained node state、bounded ThoughtEvent recall、ordinary feedback ingress、graph edges，以及 opt-in 的 bounded entity/relation structural view。它们汇入同一 node accumulator；Thought token 与 Action potentials 只是同一图的不同 readout。

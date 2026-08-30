@@ -97,3 +97,16 @@ observer/oracle/select 可以用于验证主体之后的链路，或用于受控
 - 用不断增加的 audit、seed、horizon、density、resource、threshold 或 response window 救既有 negative；
 - 用局部 target/address 暴露、受控 transport、ordinary feedback 更新或 observer trajectory 代替真实 entity-local solving、lifetime learning 或跨代 selection；
 - 在 exposure、learning、selection 三道门独立关闭前启动催化筛选。
+
+## 9. Genome / Graph ownership 的长期架构分层
+
+统一 capability 主线现在把“遗传表示”和“运行时图组织”拆成两个长期 authority：
+
+- `SUBJECT_GENOME_DEVELOPMENT_ALIGNMENT.md` 负责可遗传材料、gene relation 与 birth-time development 边界；
+- `SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_ALIGNMENT.md` 负责 stable graph identity、heritable ownership organization、并行编译、probe/credit identity，以及 fully dynamic lifetime ownership 的长期 transaction 设计。
+
+该拆分不改变本文件的 Exposure / Learning / Selection 三道门，也不把任何 owner 设计自动升级为 capability evidence。当前优先架构候选若以后独立准入，是 **出生时由 genotype 编译 owner map、实体一生 immutable**；fully dynamic lifetime owner 虽完整保留为未来设计，但当前明确 `NOT IMPLEMENTED / NOT ADMITTED`。
+
+`biosim4` 只提供“genotype 描述局部结构与连接、个体再形成 neural phenotype”的编码启发；不得迁移固定 sensor/action/neuron capability 词表。HeteroSpikingStateNet 只提供 stable identity / dense handle、role / morphology 正交和 compiled ownership transaction 等工程启发，不是本项目 science evidence，也不得把 FunctionalDomain、shared/routed 或固定 K 变成本项目语义。
+
+最重要的治理边界是：**v0.349/v0.350 的 co-localization mismatch 只能作为长期架构动机，不能证明 latent ownership 已经必要。** 当前科学 P0 仍是 v0.350 冻结的 existing sampled-policy causal-eligibility failure-discrimination diagnostic；只有更便宜的既有 owner 诊断仍不足，并出现独立 unexplained evidence 后，heritable ownership 才能进入正式 mechanism-admission。

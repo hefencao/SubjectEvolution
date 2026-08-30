@@ -3410,6 +3410,21 @@
         "EVID-SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1-PANEL"
       ],
       "next_p0": "PREREGISTER_SAMPLED_POLICY_CAUSAL_ELIGIBILITY_SELECTION_WRITE_COLOCALIZATION_DIAGNOSTIC"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-GENOME-GRAPH-OWNERSHIP-ARCHITECTURE-ALIGNMENT",
+      "status": "LONG_TERM_ARCHITECTURE_SPLIT_BIRTH_COMPILED_OWNER_PRIORITY_FULL_DYNAMIC_DOCUMENTED_HOLD",
+      "source_doc": "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_ALIGNMENT.md",
+      "decision": "Split long-term Subject architecture authority into Genome/development and Graph/ownership. Preserve current fixed-capacity stable node/edge identity and current runtime semantics. If heritable ownership is later admitted, prioritize a deterministic birth-time compiler that produces an entity-lifetime-immutable owner map and parallel execution metadata; do not predefine Learning/Memory/Selection/Reproduction/shared/private owner semantics. Record fully dynamic lifetime ownership as a future design only, requiring versioned owner-plan transactions, stable-id late binding, event-time frozen credit responsibility, explicit owner-bound transient/state migration safety and parallel recompilation. This documentation does not admit implementation and does not change the v0.350 sampled-policy diagnostic P0.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1-PANEL",
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW"
+      ],
+      "next_p0": "PREREGISTER_SAMPLED_POLICY_CAUSAL_ELIGIBILITY_SELECTION_WRITE_COLOCALIZATION_DIAGNOSTIC",
+      "related_alignment_docs": [
+        "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_ALIGNMENT.md",
+        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_ALIGNMENT.md"
+      ]
     }
   ]
 }
