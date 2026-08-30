@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-REVIEW",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -12377,6 +12377,139 @@
         "EVID-SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC-PANEL"
       ],
       "result_summary": "Fresh 16-run diagnostic supports repeatable generation>=1 persistent Learning reacquisition in both independent static-positive hereditary structure panels with 0 invalid runs. This closes the main structural-impossibility prerequisite only; Selection/catalytic and correlated-mutation admission remain HOLD."
+    },
+    {
+      "id": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-REVIEW",
+      "type": "CONTRACT_AUDIT",
+      "status": "COMPLETE_SOURCE_REVIEW_CAPABILITY_QUALIFIED_PRIMARY_SELECTION_LEVERAGE_DIAGNOSTIC_PREREGISTRATION_ALLOWED",
+      "evidence_class": "CONTRACT_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Zero-simulation source review after supported generation>=1 Learning-affordance reacquisition. Isolate D selection leverage by admitting a fresh primary-only randomized ACF + exact heredity diagnostic over capability-qualified static-positive standing variation before paying integrated B0-B4 branch cost.",
+      "parent_experiment_id": "SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC",
+      "source_doc": "docs/迭代/v0.344_capability_qualified_standing_variation_Selection_source-first审查.md",
+      "stop_conditions": [
+        "Simulation runs=0; do not rerun/reassess v0.343 or V3 raw.",
+        "Do not interpret v0.343 Learning reacquisition support as Selection support.",
+        "Do not reuse v0.343 donors/worlds or select future structures/pairs from realized writes, births, fitness or recurrent indices.",
+        "Do not assign static learnability positive value/fitness or use it as Subject/world feedback.",
+        "Do not run integrated B0-B4 branches in the next P0; first isolate primary structure ACF + exact heredity leverage.",
+        "Do not enable mutation evolution, correlated motif mutation or level-6 de-novo enrichment."
+      ],
+      "support_conditions": [
+        "v0.343 supports cross-cohort generation>=1 persistent Learning reacquisition in both independent static-positive structure panels with 0 invalid runs.",
+        "V3 valid non-support therefore cannot primarily be attributed to static-positive hereditary structures lacking post-reset Learning capability.",
+        "v0.308/v0.332 already provide outcome-independent randomized structure/world reciprocal ACF and H1/H0 exact heredity owners.",
+        "Using static-positive donors for both H1 founders and H0 functional-neutral replacement preserves the capability floor while cutting exact structure identity."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "protocol": {
+        "mode": "capability-qualified-standing-variation-selection-leverage-source-review-only",
+        "simulation_runs_authorized": 0,
+        "historical_raw_reassessment_authorized": false,
+        "shared_runtime_change": false,
+        "new_runtime_mechanism_authorized": false,
+        "v0343_boundary": {
+          "target_identity": "b6efea76e3ec81feaf375b9095e4fe780bf4ab9b3677075ea9eedb619f0b005c",
+          "panel_canonical_sha256": "f597c37337fb4c94388052c770e92a47ac5d836f6da8e5c4277f6f7f1738edfa",
+          "status": "REPEATABLE_GENERATION1_STRUCTURAL_LEARNING_AFFORDANCE_REACQUISITION",
+          "P1_recurrent_structure_count": 13,
+          "P2_recurrent_structure_count": 17,
+          "invalid_run_count": 0,
+          "selection_qualification": false
+        },
+        "candidate_verdicts": {
+          "C0_UPGRADE_V0343_TO_SELECTION": "REJECTED_NO_ACF_OR_HEREDITY_FITNESS_ESTIMATOR",
+          "C1_DIRECT_FULL_INTEGRATED_V4_WITH_STATIC_POSITIVE": "REJECTED_AS_NEXT_P0_DOES_NOT_ISOLATE_D_AND_PAYS_BRANCH_COST",
+          "C2_FRESH_CAPABILITY_QUALIFIED_PRIMARY_ACF_HEREDITY": "ADMITTED_NEXT_DESIGN_FAMILY",
+          "C3_REUSE_V0343_DONOR_PANELS": "REJECTED_AS_NEXT_P0_FRESH_STRUCTURE_IDENTITY_REQUIRED",
+          "C4_RERUN_ALL_RANDOM_NATURAL_STRUCTURES": "REJECTED_REINTRODUCES_KNOWN_STRUCTURAL_IMPOSSIBILITY_MIXTURE",
+          "C5_SELECT_PAIRS_BY_OBSERVED_FITNESS": "REJECTED_OUTCOME_ADAPTIVE_SELECTION",
+          "C6_STATIC_AFFORDANCE_AS_POSITIVE_FITNESS": "REJECTED_VALUE_SEMANTICS_NOT_AUTHORIZED",
+          "C7_ENABLE_MUTATION_OR_CORRELATED_MOTIF": "REJECTED_LEVEL_SKIP_MECHANISM_HYPOTHESIS_ONLY"
+        },
+        "admitted_future_design": "CAPABILITY_QUALIFIED_STANDING_VARIATION_SELECTION_LEVERAGE_DIAGNOSTIC",
+        "static_fixture_contract": {
+          "schema": "static-policy-learning-affordance-v1",
+          "fresh_structure_identity_required": true,
+          "classifier_structural_arrays_only": true,
+          "world_or_fitness_outcome_used": false,
+          "positive_fitness_trait": false,
+          "candidate_stream_and_selection_frozen_before_simulation": true
+        },
+        "primary_selection_contract": {
+          "structure_panels": 2,
+          "founders_per_panel": 24,
+          "world_blocks_per_panel": 4,
+          "disjoint_cohorts": [
+            "A",
+            "B"
+          ],
+          "reciprocal_assignments": true,
+          "cells": [
+            "H1_EXACT_PARENT_STRUCTURE_IDENTITY_HEREDITY",
+            "H0_STATIC_POSITIVE_FUNCTIONAL_NEUTRAL_REPLACEMENT"
+          ],
+          "ordinary_learning_enabled_both_cells": true,
+          "H0_replacement_donor_from_same_static_positive_panel": true,
+          "H0_replacement_excludes_parent_structure_identity": true,
+          "fitness_endpoint": "generation>=1 parent accepted reproduction by frozen founder treatment lineage",
+          "D": "(W(S1)-W(S2))/(W(S1)+W(S2)); zero denominator contributes 0",
+          "C_H1_C_H0": "reciprocal-assignment average within cohort",
+          "DeltaH": "C_H1-C_H0",
+          "all_predeclared_blocks_in_primary_ITT": true,
+          "realized_learning_or_reproduction_opportunity_primary_censor": false,
+          "panel_ticks": 256,
+          "exact_B0_B4_branch_in_next_diagnostic": false
+        },
+        "diagnostic_gate": {
+          "pair_primary_recurrence": "A/B C_H1 both strictly nonzero and same sign",
+          "pair_identity_heredity_contribution": "A/B DeltaH strictly nonzero and aligned with corresponding C_H1",
+          "panel_support": "each independent structure panel has >=1 pair satisfying both gates",
+          "overall_support": "all independent panels supported",
+          "claim_if_supported": "capability-qualified standing variation has recurrent ordinary descendant-reproductive leverage dependent on exact hereditary SubjectVM structure identity",
+          "selection_qualification": false
+        },
+        "interpretation": {
+          "if_not_supported": "D ordinary lifecycle selection-direction stability / exact heredity leverage is the primary blocker; return to generic policy-leverage/lifecycle consequence review",
+          "if_supported": "allow fresh integrated review to restore exact persistent-write B0-B4 co-localization over capability-qualified standing variation",
+          "does_not_authorize": [
+            "positive fitness of learnability",
+            "correlated mutation",
+            "de-novo enrichment",
+            "catalytic screening"
+          ]
+        },
+        "execution_geometry_guidance": {
+          "structure_panels": 2,
+          "world_blocks_per_panel": 4,
+          "cohorts_per_panel": 2,
+          "reciprocal_assignments": 2,
+          "cells": 2,
+          "primary_arm_count": 32,
+          "panel_ticks": 256,
+          "initial_entities": 24,
+          "max_entities": 64,
+          "max_workers_allowed": [
+            0,
+            16
+          ],
+          "numbers_inherited_for_comparability_not_fit_to_v0343_rates": true
+        },
+        "correlated_mutation_status": "HYPOTHESIS_ONLY_NOT_ADMITTED",
+        "selection_gate_status": "HOLD_CAPABILITY_QUALIFIED_PRIMARY_SELECTION_DIAGNOSTIC_PREREGISTRATION_REQUIRED",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "PREREGISTER_FRESH_CAPABILITY_QUALIFIED_STANDING_VARIATION_SELECTION_LEVERAGE_DIAGNOSTIC"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-REVIEW"
+      ],
+      "result_summary": "Zero-simulation review admits a fresh primary-only Selection leverage diagnostic over outcome-independent static-positive standing variation, with static-positive H0 replacement preserving capability while cutting exact identity. No new mechanism or Selection qualification."
     }
   ]
 }

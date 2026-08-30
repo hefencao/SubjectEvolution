@@ -5887,6 +5887,28 @@
         "EVID-SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC-PREREGISTRATION",
         "EVID-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-REVIEW",
+      "experiment_id": "SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-REVIEW",
+      "class": "CONTRACT_REVIEW",
+      "status": "COMPLETE_CAPABILITY_QUALIFIED_PRIMARY_SELECTION_LEVERAGE_SOURCE_REVIEW",
+      "summary": "After v0.343 closes generation>=1 Learning reacquisition prerequisite, admit only a fresh primary ACF+H1/H0 diagnostic over static-positive standing variation to isolate D selection leverage before any integrated B0-B4 follow-up.",
+      "artifacts": [
+        "docs/迭代/v0.344_capability_qualified_standing_variation_Selection_source-first审查.md",
+        "docs/迭代/v0.343_generation1_structural_learning_affordance_reacquisition资格结果.md"
+      ],
+      "result": "simulation=0; C2 primary-only diagnostic admitted; correlated mutation/de-novo/integrated branch remain HOLD",
+      "simulation_runs": 0,
+      "historical_raw_reassessment": false,
+      "shared_runtime_change": false,
+      "selection_qualification": false,
+      "correlated_mutation_implementation_authorized": false,
+      "claim_boundary": "Contract review only; no Selection, mutation enrichment, value or catalytic result.",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC-PANEL",
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL"
+      ]
     }
   ]
 }

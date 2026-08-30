@@ -3347,6 +3347,17 @@
       ],
       "source_doc": "docs/迭代/v0.343_generation1_structural_learning_affordance_reacquisition资格结果.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-REVIEW",
+      "status": "SOURCE_REVIEW_COMPLETE_CAPABILITY_QUALIFIED_PRIMARY_SELECTION_DIAGNOSTIC_PREREGISTRATION_AUTHORIZED",
+      "decision": "Do not rerun full integrated Selection yet. First preregister a fresh primary-only randomized ACF + exact heredity diagnostic over role-neutral static-positive standing variation. H0 replacement must use a different donor from the same static-positive panel so the cut removes exact hereditary identity without removing the capability floor. All blocks remain ITT; Selection/catalytic and correlated mutation remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-REVIEW",
+        "EVID-SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC-PANEL"
+      ],
+      "source_doc": "docs/迭代/v0.344_capability_qualified_standing_variation_Selection_source-first审查.md",
+      "next_experiment_ids": []
     }
   ]
 }
