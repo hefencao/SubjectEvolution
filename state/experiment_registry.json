@@ -9523,12 +9523,12 @@
     {
       "id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3",
       "type": "PREREGISTRATION",
-      "status": "COMPLETE_SOURCE_AUDIT_CLONE_LAST_KNOWLEDGE_POLICY_PLAN_PARITY_GAP_REPAIR_REQUIRED",
+      "status": "COMPLETE_SHARED_RUNTIME_CLONE_PARITY_REPAIR",
       "evidence_class": "DEVELOPMENT_PROBE",
       "new_mechanism": false,
-      "purpose": "Freeze the zero-simulation source audit of the v3 pre-intervention clone identity failure. The trusted Simulation.clone immediate full-checkpoint/parity snapshot omits last_knowledge_policy_plan; authorize only a separate shared-runtime clone parity repair, never 981xx reuse or a scientific-gate change.",
+      "purpose": "Record the independently implemented shared-runtime trusted-clone parity repair admitted by v0.325. The repair deep-copies last_knowledge_policy_plan and adds an immediate exact-state regression; v3/981xx remain frozen invalid, and a fresh target stays blocked until impact-required FULL completes.",
       "parent_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2",
-      "source_doc": "docs/迭代/v0.325_Simulation_clone_semantic_identity_source-first审查.md",
+      "source_doc": "docs/迭代/v0.326_Simulation_clone_last_knowledge_policy_plan_parity修复.md",
       "stop_conditions": [
         "Do not modify or reassess frozen v1/v2 studies or reuse/resume/rerun any 979xx/980xx artifact.",
         "v3 repair is B0 observer mechanics only: detect a whole-world-tick write from cumulative feedback-plasticity accounting delta and recover treated stable owners from exact pre/post learned arrays; activation-local last_feedback_plasticity_batch is forbidden.",
@@ -9646,9 +9646,9 @@
         "observer_feedback_to_subject": false,
         "designer_fitness_or_reward": false,
         "new_neural_capability": false,
-        "selection_gate_status": "HOLD_V3_CLONE_PARITY_GAP_REPAIR_REQUIRED",
+        "selection_gate_status": "HOLD_V3_INVALID_FRESH_REPLACEMENT_TARGET_REQUIRED",
         "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
-        "next_p0": "REPAIR_SIMULATION_CLONE_LAST_KNOWLEDGE_POLICY_PLAN_PARITY",
+        "next_p0": "PREREGISTER_FRESH_EXACT_FIRST_WRITE_BRANCH_AFTER_CLONE_PARITY_REPAIR",
         "v2_980xx_reuse_authorized": false,
         "first_write_observer_repair": {
           "invalid_parent_target_identity": "b4393b260a916655d7aada328b5d70db8c077b53fd425b0b04c01a18d3e01f2a",
@@ -9747,14 +9747,45 @@
           "reject_empty_plan_reconstruction": true,
           "shared_runtime_repair_required": true,
           "v3_reuse_or_reassessment_authorized": false
+        },
+        "clone_semantic_identity_repair": {
+          "status": "SUPPORTED_FULL_VALIDATED",
+          "source_audit_evidence_id": "EVID-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT",
+          "baseline_commit": "3c019a3f",
+          "baseline_engineering_version": "0.262.0",
+          "engineering_version": "0.263.0",
+          "field": "last_knowledge_policy_plan",
+          "implementation": "Simulation.clone deep-copies the existing immutable knowledge-policy diagnostic snapshot before any branch step",
+          "immediate_clone_full_state_regression_present": true,
+          "pre_repair_regression_first_difference": "last_knowledge_policy_plan.tick source=2 clone=0",
+          "focused_checkpoint_replay_passed": 4,
+          "focused_checkpoint_replay_failed": 0,
+          "full_validation_status": "COMPLETE_PASSED",
+          "shared_runtime_change": true,
+          "checkpoint_schema_changed": false,
+          "restore_semantics_changed": false,
+          "neural_or_learning_semantics_changed": false,
+          "B0_B5_changed": false,
+          "horizons_changed": false,
+          "scientific_panel_runs": 0,
+          "v3_981xx_reuse_or_reassessment_authorized": false,
+          "fresh_replacement_preregistration_required": true,
+          "full_validation_source_tree_sha256": "c2b051c4ed9a48898b8f039c35ccebb25ac0f00c08729b7de4bd48e943304057",
+          "full_validation_core_test_file_count": 277,
+          "full_validation_planned_batch_count": 60,
+          "full_validation_completed_batch_count": 60,
+          "full_validation_shard_count": 5,
+          "full_validation_nonzero_batch_count": 0,
+          "full_validation_timeout_count": 0
         }
       },
       "evidence_ids": [
         "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION",
         "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PANEL",
-        "EVID-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT"
+        "EVID-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT",
+        "EVID-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR"
       ],
-      "result_summary": "v0.325 zero-simulation source audit confirms the v3 clone-identity invalid owner: _full_checkpoint_state, restore and backend parity include last_knowledge_policy_plan, Simulation.step overwrites it each tick, but Simulation.clone omits it and leaves constructor empty(0). Existing clone continuation regression steps before comparing, masking the immediate gap. Only C1 clone deepcopy repair is admitted in a separate shared-runtime engineering unit; 981xx remain retired and Selection/catalytic HOLD."
+      "result_summary": "v0.326 implements only the v0.325-admitted trusted-clone parity repair: last_knowledge_policy_plan is deep-copied and an immediate pre-next-step full-state regression passes; checkpoint replay focused suite is 4/4. Engineering epoch advances to 0.263.0. Impact-required bounded core FULL passes 60/60 batches across 277 core files (complete=true, passed=true, source c2b051c4ed9a...). v3/981xx remain invalid/retired; next legal action is a separate fresh replacement preregistration, not reuse or reassessment."
     }
   ]
 }

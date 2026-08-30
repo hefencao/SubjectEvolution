@@ -3145,6 +3145,17 @@
       ],
       "source_doc": "docs/迭代/v0.325_Simulation_clone_semantic_identity_source-first审查.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR",
+      "status": "ENGINEERING_REPAIR_SUPPORTED_FULL_VALIDATED_FRESH_TARGET_REQUIRED",
+      "decision": "Accept the narrow C1 shared-runtime repair at engineering epoch 0.263.0: Simulation.clone deep-copies last_knowledge_policy_plan and the immediate exact-state regression plus checkpoint replay pass. Impact-required bounded core FULL is complete=true/passed=true, 60/60 batches over 277 core files, source fingerprint c2b051c4ed9a48898b8f039c35ccebb25ac0f00c08729b7de4bd48e943304057. The historical v3/981xx panel remains invalid and retired. The next legal action is a separate fresh exact-first-write branch preregistration with new target/seeds/result root; Selection/catalytic remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR",
+        "EVID-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT"
+      ],
+      "source_doc": "docs/迭代/v0.326_Simulation_clone_last_knowledge_policy_plan_parity修复.md",
+      "next_experiment_ids": []
     }
   ]
 }

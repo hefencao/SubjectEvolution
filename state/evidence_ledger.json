@@ -5243,6 +5243,39 @@
       ],
       "result": "C1 admitted only: deep-copy source.last_knowledge_policy_plan into clone and add an immediate pre-next-step full-state regression in a separate shared-runtime engineering unit. C2 experiment-hash exclusion, C3 checkpoint/parity field deletion and C4 empty-plan reconstruction are rejected.",
       "claim_boundary": "Shared-runtime clone diagnostic/replay parity defect only. Does not change B0-B5, neural/Learning/value/reward/fitness semantics, reinterpret 981xx, qualify Selection/catalytic screening, or authorize a new exact-branch target before the engineering repair is independently validated."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR",
+      "experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3",
+      "class": "IMPLEMENTATION_TEST",
+      "status": "COMPLETE_SHARED_RUNTIME_FULL_VALIDATED",
+      "summary": "v0.326 implements the v0.325-admitted C1 trusted-clone parity repair. A pre-repair immediate regression failed at last_knowledge_policy_plan.tick (source=2, clone=0); after one deepcopy assignment, checkpoint replay passes 4/4 including immediate full-state equality.",
+      "artifacts": [
+        "docs/迭代/v0.326_Simulation_clone_last_knowledge_policy_plan_parity修复.md",
+        "src/se/runtime/checkpointing.py",
+        "tests/test_checkpoint_replay.py",
+        "pyproject.toml",
+        "src/se/__init__.py",
+        "docs/PROJECT_STATUS.md"
+      ],
+      "simulation_runs": 0,
+      "baseline_commit": "3c019a3f",
+      "baseline_engineering_version": "0.262.0",
+      "engineering_version": "0.263.0",
+      "focused_checkpoint_replay_passed": 4,
+      "full_validation_status": "COMPLETE_PASSED",
+      "result": "SUPPORTED ENGINEERING REPAIR: pre-repair immediate regression reproduced the clone gap; post-repair checkpoint replay 4/4; bounded core FULL 60/60 batches over 277 files complete=true/passed=true with source fingerprint c2b051c4ed9a48898b8f039c35ccebb25ac0f00c08729b7de4bd48e943304057. Fresh scientific target still required.",
+      "claim_boundary": "Engineering trusted clone/checkpoint/parity identity repair only. Does not reinterpret v3/981xx, change B0-B5 or horizons, add neural/Learning/value/reward/fitness semantics, qualify Selection/catalytic screening, or authorize fresh execution before a separately frozen replacement target.",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT",
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PANEL"
+      ],
+      "full_validation_source_tree_sha256": "c2b051c4ed9a48898b8f039c35ccebb25ac0f00c08729b7de4bd48e943304057",
+      "full_validation_core_test_file_count": 277,
+      "full_validation_planned_batch_count": 60,
+      "full_validation_completed_batch_count": 60,
+      "full_validation_nonzero_batch_count": 0,
+      "full_validation_timeout_count": 0
     }
   ]
 }

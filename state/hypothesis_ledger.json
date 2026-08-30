@@ -4124,14 +4124,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_V3_CLONE_PARITY_GAP_CONFIRMED_ENGINEERING_REPAIR_REQUIRED",
+      "status": "ACTIVE_V3_CLONE_PARITY_REPAIRED_FRESH_TARGET_REQUIRED",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "V3_PANEL_INVALID_CLONE_PARITY_NO_EXPOSURE_PREVALENCE_VERDICT",
-          "statement": "v3 branch/no-write counts remain non-promotable because the frozen panel is invalid before mediation; source audit does not change exposure evidence.",
+          "status": "V3_INVALID_REPAIR_DOES_NOT_CREATE_EXPOSURE_VERDICT",
+          "statement": "Repairing trusted clone parity does not retrospectively create a valid v3 exposure/opportunity or mediation verdict; fresh target remains required.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
@@ -4155,15 +4155,16 @@
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PANEL",
-            "EVID-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT"
+            "EVID-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT",
+            "EVID-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "SHARED_RUNTIME_CLONE_LAST_KNOWLEDGE_POLICY_PLAN_PARITY_GAP_CONFIRMED",
-          "statement": "Treatment owner recovery was exercised; the current owner gap is trusted Simulation.clone immediate parity for last_knowledge_policy_plan, not a new neural owner.",
+          "status": "SHARED_RUNTIME_CLONE_PARITY_GAP_REPAIRED_NO_NEURAL_OWNER_CHANGE",
+          "statement": "The confirmed trusted-clone snapshot omission is repaired by deepcopy; no SubjectVM neural/Learning owner is added or replaced.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4185,15 +4186,16 @@
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PANEL",
-            "EVID-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT"
+            "EVID-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT",
+            "EVID-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "NO_NEW_VALUE_VERDICT_CLONE_PARITY_DEFECT_ONLY",
-          "statement": "Clone parity source audit is diagnostic/replay infrastructure only and adds no value/reward interpretation.",
+          "status": "VALUE_NEUTRAL_CLONE_PARITY_REPAIR_NO_VALUE_CHANGE",
+          "statement": "The clone parity repair copies an existing diagnostic snapshot only and adds no value/reward/fitness interpretation.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4215,15 +4217,16 @@
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PANEL",
-            "EVID-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT"
+            "EVID-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT",
+            "EVID-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_HOLD_CLONE_PARITY_ENGINEERING_REPAIR_REQUIRED",
-          "statement": "Selection remains HOLD until clone parity is independently repaired/validated and a later fresh mediation target closes.",
+          "status": "SELECTION_HOLD_FRESH_EXACT_BRANCH_REQUIRED",
+          "statement": "Selection remains HOLD: clone parity engineering is FULL-validated, but the historical v3 panel is invalid and only a separately frozen fresh exact-branch target can test the mediation question.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4248,15 +4251,16 @@
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PANEL",
-            "EVID-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT"
+            "EVID-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT",
+            "EVID-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "CLONE_IMMEDIATE_FULL_STATE_IDENTIFIABILITY_DEFECT_CONFIRMED_C1_REPAIR_ADMITTED",
-          "statement": "Immediate exact paired-branch identifiability defect is confirmed: last_knowledge_policy_plan is in checkpoint/restore/parity but omitted from clone. Narrow C1 shared-runtime repair is admitted.",
+          "status": "CLONE_IMMEDIATE_FULL_STATE_PARITY_REPAIRED_FRESH_TARGET_REQUIRED",
+          "statement": "Trusted Simulation.clone immediate full-state parity is repaired and FULL-validated. Scientific identifiability still requires a new frozen target because the old 981xx panel is permanently invalid/retired.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4278,12 +4282,13 @@
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PANEL",
-            "EVID-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT"
+            "EVID-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT",
+            "EVID-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR"
           ],
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.325 zero-simulation source audit confirms last_knowledge_policy_plan clone parity omission. C1 clone deepcopy + immediate full-state regression is the only admitted repair and must occur in a separate shared-runtime engineering unit with FULL/version governance. 981xx stay retired; Selection/catalytic HOLD."
+      "note": "v0.326 C1 repair is complete: immediate clone exact-state regression + checkpoint replay 4/4 and bounded core FULL 60/60 over 277 files, source c2b051c4ed9a.... Engineering epoch 0.263.0. Next P0 is separate fresh exact-branch preregistration; 981xx remain retired; Selection/catalytic HOLD."
     }
   ],
   "mechanism_proposals": [

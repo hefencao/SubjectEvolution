@@ -113,6 +113,34 @@ class FullCheckpointReplayTests(unittest.TestCase):
             restored.evolution_progress.close()
             restored.metrics.close()
 
+    def test_in_memory_clone_matches_source_full_state_immediately(self) -> None:
+        cfg = self.config(ticks=6)
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            source = Simulation(cfg, root / "source", backend="cpu")
+            for _ in range(3):
+                source.step()
+            branch = source.clone(root / "branch")
+
+            # Exact causal branching requires equality at the clone boundary,
+            # before a later world tick can overwrite diagnostic snapshots.
+            assert_state_equal(
+                self,
+                source.last_knowledge_policy_plan,
+                branch.last_knowledge_policy_plan,
+                "last_knowledge_policy_plan",
+            )
+            assert_state_equal(
+                self,
+                source._full_checkpoint_state(),
+                branch._full_checkpoint_state(),
+                "immediate_clone",
+            )
+            for simulation in (source, branch):
+                simulation.knowledge.close()
+                simulation.evolution_progress.close()
+                simulation.metrics.close()
+
     def test_checkpoint_branch_matches_in_memory_branch(self) -> None:
         cfg = self.config(ticks=10)
         with tempfile.TemporaryDirectory() as tmp:

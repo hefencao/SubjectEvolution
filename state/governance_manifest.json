@@ -53,7 +53,8 @@
     "docs/迭代/v0.301_delayed_evidence_consumer必要性source-first审查.md",
     "docs/迭代/v0.302_Learning资格source-first重设计审查.md",
     "docs/迭代/v0.307_shared_world_Selection资格结果.md",
-    "docs/迭代/v0.308_Selection_estimand随机化context可识别性source-first审查.md"
+    "docs/迭代/v0.308_Selection_estimand随机化context可识别性source-first审查.md",
+    "docs/迭代/v0.326_Simulation_clone_last_knowledge_policy_plan_parity修复.md"
   ],
   "required_machine_state": [
     "state/capability_registry.json",
@@ -66,12 +67,12 @@
   "active_task": {
     "id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3",
     "type": "EXPERIMENT",
-    "status": "COMPLETE_SOURCE_AUDIT_CLONE_LAST_KNOWLEDGE_POLICY_PLAN_PARITY_GAP_REPAIR_REQUIRED",
-    "purpose": "Zero-simulation source audit confirms trusted Simulation.clone immediate parity omission of last_knowledge_policy_plan. Next legal action is a separate shared-runtime engineering repair; v3/981xx remain frozen and invalid."
+    "status": "COMPLETE_SHARED_RUNTIME_CLONE_PARITY_REPAIR",
+    "purpose": "v0.326 trusted Simulation.clone last_knowledge_policy_plan parity repair is focused- and FULL-validated at epoch 0.263.0 (60/60 bounded core batches, 277 files, source c2b051c4ed9a...). v3/981xx remain frozen invalid; next legal action is a separate fresh exact-branch preregistration, with Selection/catalytic still HOLD."
   },
   "active_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.325_Simulation_clone_semantic_identity_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.326_Simulation_clone_last_knowledge_policy_plan_parity修复.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -287,7 +288,8 @@
     "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT",
     "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PREREGISTRATION",
     "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PANEL",
-    "DEC-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT"
+    "DEC-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT",
+    "DEC-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

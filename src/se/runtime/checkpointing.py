@@ -1387,6 +1387,7 @@ class SimulationCheckpointMixin:
         branch.last_local_resources = self.last_local_resources.copy()
         branch.last_information = copy.deepcopy(self.last_information)
         branch.last_policy_decision = self._checkpoint_policy_decision()
+        branch.last_knowledge_policy_plan = copy.deepcopy(self.last_knowledge_policy_plan)
         branch.last_intents = copy.deepcopy(self.last_intents)
         branch.last_resolutions = copy.deepcopy(self.last_resolutions)
         branch.heuristic_guidance_actions = self.heuristic_guidance_actions
