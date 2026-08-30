@@ -3248,6 +3248,17 @@
       ],
       "source_doc": "docs/迭代/v0.334_integrated_Selection_colocalization执行中止与write-death观察边界.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW",
+      "status": "SOURCE_REVIEW_COMPLETE_PRE_DEATH_WRITER_CAPTURE_FRESH_PREREGISTRATION_AUTHORIZED",
+      "decision": "Treat v0.334 as observer-lifecycle mechanical halt, not Selection evidence. Reject post-step survivor-only recovery, last_feedback_plasticity_batch, activation-time branching and a new shared-runtime ledger. Authorize only a separate fresh preregistration whose study-local scoped execute_activation wrapper captures ordinary feedback-plasticity writers before death release, validates batch-vs-array and whole-tick accounting exactness, marks same-tick dead first writers as no-skip nonbranchable censors, and otherwise preserves all-block ITT, end-of-tick branch timing, B0-B4 and structure-oriented mediation.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW",
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-EXECUTION-HALTED"
+      ],
+      "source_doc": "docs/迭代/v0.335_integrated_Selection_first_write_observer_lifecycle_source-first审查.md",
+      "next_experiment_ids": []
     }
   ]
 }

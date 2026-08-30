@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -10964,6 +10964,133 @@
         98707,
         98708
       ]
+    },
+    {
+      "id": "SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW",
+      "type": "CONTRACT_AUDIT",
+      "status": "COMPLETE_SOURCE_REVIEW_PRE_DEATH_ORDINARY_WRITE_CAPTURE_FRESH_PREREGISTRATION_ALLOWED",
+      "evidence_class": "CONTRACT_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Zero-simulation source-first review of the v0.334 integrated Selection first-write observer lifecycle halt. Distinguish legitimate ordinary feedback-plasticity write followed by same-tick death from observer corruption and freeze the minimum study-local pre-death writer-capture repair without changing shared runtime, primary all-block ITT, end-of-world-tick branch timing or B0-B4 science.",
+      "parent_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION",
+      "source_doc": "docs/迭代/v0.335_integrated_Selection_first_write_observer_lifecycle_source-first审查.md",
+      "stop_conditions": [
+        "Simulation runs=0; do not rerun, resume, assess or scientifically reinterpret any halted 986xx..990xx target artifact.",
+        "Do not remove the writer-coverage integrity requirement by silently survivor-subsetting after Simulation.step.",
+        "Do not use post-step last_feedback_plasticity_batch; v0.322 already proved ordered internal microsteps overwrite that surface.",
+        "Do not move the branch boundary into SubjectVM activation; branch remains after the first-write world tick settles.",
+        "Do not add a shared-runtime writer ledger or neural/value/reproduction mechanism when study-local observation is sufficient.",
+        "Selection and catalytic remain HOLD until a separately frozen fresh repaired integrated target is executed and qualified."
+      ],
+      "support_conditions": [
+        "SubjectVMRuntime.activate has explicit internal_microstep=False/True identity; only ordinary activation passes enable_feedback_plasticity_writes=True to execute_activation.",
+        "execute_activation applies feedback plasticity after graph action potentials, returns row-aligned SubjectVMFeedbackPlasticityBatch, and runtime records cumulative accounting before returning.",
+        "Simulation.step commits world/birth/death later; death releases SubjectVM rows before step returns, so post-step persistent recovery can legitimately miss an accounted writer.",
+        "Current baseline has live_write_configured=false and evaluation_enabled=false, eliminating a pre-execute temporary learned-write rollback ambiguity.",
+        "Study-local scoped wrapping of runtime-module execute_activation can copy exact pre/post learned arrays and stable owner identity without changing the returned result, RNG, world or runtime code."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "protocol": {
+        "mode": "integrated-selection-first-write-observer-lifecycle-source-first-review-only",
+        "runtime_baseline_version": "0.263.0",
+        "simulation_runs_authorized": 0,
+        "historical_raw_reassessment_authorized": false,
+        "shared_runtime_change": false,
+        "new_runtime_mechanism_authorized": false,
+        "v0334_halt": {
+          "target_identity": "1fad7f2bbbd1af5cdd7ec7c3e77616c65eddb21f3dc32df5f88392b73394789f",
+          "runner_rc": 1,
+          "final_arm_count": 0,
+          "partial_arm_count": 16,
+          "raw_report_count": 0,
+          "arm_manifest_count": 0,
+          "independent_assessment_runs": 0,
+          "scientific_verdict": "NONE_EXECUTION_HALTED_BEFORE_PANEL",
+          "identity_family_reuse_authorized": false
+        },
+        "source_timing": {
+          "ordinary_runtime_activate_internal_microstep": false,
+          "ordinary_enable_feedback_plasticity_writes": true,
+          "internal_microstep_enable_feedback_plasticity_writes": false,
+          "feedback_batch_returned_before_world_settlement": true,
+          "death_release_occurs_before_step_return": true,
+          "live_write_configured": false,
+          "evaluation_enabled": false
+        },
+        "candidate_verdicts": {
+          "C0_DROP_COVERAGE_USE_POSTSTEP_SURVIVORS": "REJECTED_SILENT_FIRST_EVENT_SKIP_RISK",
+          "C1_STUDY_LOCAL_EXECUTE_ACTIVATION_PREDEATH_CAPTURE": "ADMITTED_MINIMUM_REPAIR",
+          "C2_WRAP_RUNTIME_ACTIVATE_OUTER_BOUNDARY": "NOT_PREFERRED_PRESTATE_SEAM_TOO_EARLY_FOR_GENERIC_LIFECYCLE",
+          "C3_POSTSTEP_LAST_FEEDBACK_PLASTICITY_BATCH": "REJECTED_KNOWN_INTERNAL_MICROSTEP_OVERWRITE",
+          "C4_SHARED_RUNTIME_WRITER_LEDGER": "REJECTED_UNNECESSARY_NEW_PRODUCTION_OWNER",
+          "C5_BRANCH_INSIDE_ACTIVATION": "REJECTED_CHANGES_END_OF_WORLD_TICK_ESTIMAND"
+        },
+        "admitted_capture_contract": {
+          "patch_surface": "study-local scoped wrapper of se.subject_vm.runtime.execute_activation during source.step only",
+          "bound_storage_only": true,
+          "original_called_exactly_once": true,
+          "return_value_unchanged": true,
+          "ordinary_pre_capture": [
+            "activation rows",
+            "occupied",
+            "owner_entity_id",
+            "owner_subject_id",
+            "node_learned_bias_delta",
+            "edge_learned_forward_gate_delta",
+            "generation",
+            "lineage",
+            "treatment structure index/hash"
+          ],
+          "ordinary_post_capture": "returned row-aligned SubjectVMFeedbackPlasticityBatch plus exact learned-array post-state before birth/death",
+          "batch_rows_exact": true,
+          "per_row_updated_counts_and_l1_match_arrays": true,
+          "internal_microstep_feedback_plasticity_must_be_none": true,
+          "whole_tick_cumulative_accounting_must_equal_immediate_ordinary_capture_aggregate": true,
+          "wrapper_restored_before_neutral_steps": true,
+          "observer_feedback_to_subject": false
+        },
+        "no_skip_contract": {
+          "owner_ever_written_uses_immediate_capture_including_same_tick_deaths": true,
+          "eligible_anchor_generation_min": 1,
+          "structure_identity_checked_at_capture_time": true,
+          "same_tick_same_side_first_writers_all_treated": true,
+          "any_anchor_owner_nonbranchable_after_world_settlement": "CENSOR_FIRST_WRITE_OWNER_NOT_BRANCHABLE_NO_SURVIVOR_SUBSETTING",
+          "later_event_search_after_censor": false
+        },
+        "unchanged_science": {
+          "primary_all_predeclared_blocks_ITT": true,
+          "H1_H0_definition_changed": false,
+          "branch_boundary": "END_OF_FIRST_WRITE_WORLD_TICK_AFTER_SETTLEMENT",
+          "B0_B4_changed": false,
+          "phase_correct_preintent_changed": false,
+          "panel_ticks": 256,
+          "structure_oriented_M_changed": false,
+          "historical_v0313_chronic_negative_reinterpreted": false,
+          "V5_parent_evidence_reused_as_current_panel": false
+        },
+        "fresh_preregistration_requirements": {
+          "fresh_target": true,
+          "fresh_seed_families": true,
+          "fresh_external_result_root": true,
+          "halted_986xx_990xx_reuse": false,
+          "preregistration_simulation_runs": 0,
+          "pure_synthetic_capture_regressions_required": true,
+          "formal_execution_separate_governed_unit": true
+        },
+        "selection_gate_status": "HOLD_FRESH_REPAIRED_INTEGRATED_TARGET_REQUIRED",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "PREREGISTER_FRESH_INTEGRATED_SELECTION_WITH_PRE_DEATH_FIRST_WRITE_CAPTURE"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW"
+      ],
+      "result_summary": "Zero-simulation source audit proves v0.334 was a study-observer lifecycle halt: ordinary feedback-plasticity accounting can include a writer that is later released by same-tick death before Simulation.step returns. Admit only study-local pre-death execute_activation writer capture; keep end-of-tick branch, primary all-block ITT and B0-B4 unchanged. Fresh target/seeds/root required; Selection/catalytic HOLD."
     }
   ]
 }

@@ -5627,6 +5627,28 @@
         "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-PREREGISTRATION"
       ],
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_selection_integrated_colocalization_v1"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW",
+      "experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW",
+      "class": "CONTRACT_REVIEW",
+      "status": "COMPLETE_PRE_DEATH_ORDINARY_WRITE_CAPTURE_SOURCE_REVIEW",
+      "summary": "Zero-simulation source audit identifies write→same-tick-death as the v0.334 post-step persistent-owner coverage failure and admits a study-local execute_activation wrapper that captures the ordinary row-aligned feedback-plasticity batch and exact writer pre/post state before death release.",
+      "artifacts": [
+        "docs/迭代/v0.335_integrated_Selection_first_write_observer_lifecycle_source-first审查.md",
+        "docs/迭代/v0.334_integrated_Selection_colocalization执行中止与write-death观察边界.md",
+        "docs/results/SUBJECT_NN_SELECTION_INTEGRATED_COLOCALIZATION_EXECUTION_HALTED.md"
+      ],
+      "result": "simulation=0; no partial raw reassessment; no shared-runtime change; C1 study-local pre-death capture admitted; fresh preregistration required.",
+      "simulation_runs": 0,
+      "historical_raw_reassessment": false,
+      "shared_runtime_change": false,
+      "new_mechanism": false,
+      "halted_target_reuse_authorized": false,
+      "claim_boundary": "Observer lifecycle/source review only. No ACF/heredity/mediation/Selection scientific verdict and no catalytic qualification.",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-EXECUTION-HALTED"
+      ]
     }
   ]
 }
