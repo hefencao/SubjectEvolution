@@ -6614,6 +6614,41 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-V1-PREREGISTRATION",
         "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-REVIEW"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2",
+      "evidence_class": "PREREGISTRATION",
+      "status": "FROZEN_FRESH_BOUNDED_ACTION_TRACE_V2_NO_EXECUTION",
+      "source_doc": "docs/迭代/v0.365_bounded_multi_tick_sampled_action_divergence_trace预注册.md",
+      "simulation_runs": 0,
+      "target_path": "studies/d1z_subject_vm_sampled_policy_cross_owner_policy_phase_trace_v2/target.json",
+      "target_identity": "23b781ae439bffa251ca024779f6f110bf2c5274779476d58846c1f9f7fab19e",
+      "target_file_sha256": "acdf96d90fc8a9cb17817d21a37f09051d4afe557eda1b4052e2e810511d1b77",
+      "source_identity_count": 36,
+      "fresh_seed_family": "317xxx",
+      "world_count": 16,
+      "source_search_ticks_max": 256,
+      "post_intervention_ticks": 16,
+      "static_positive_supply": 65,
+      "selected_panel_sha256": "499496bcefcf95dc4c97d4e6f01db86774601a2a316b0ad4df059c7ed8a86af2",
+      "synthetic_and_static_tests_passed": 25,
+      "v2_key_helper_ast_exact_to_v1_count": 14,
+      "same_owner_B2_preserved": true,
+      "cross_owner_mediation_admitted": false,
+      "selection_qualification": false,
+      "baseline_promotion_authorized": false,
+      "shared_runtime_change": false,
+      "latent_ownership_implementation_authorized": false,
+      "correlated_mutation_implementation_authorized": false,
+      "artifacts": [
+        "docs/迭代/v0.365_bounded_multi_tick_sampled_action_divergence_trace预注册.md",
+        "studies/d1z_subject_vm_sampled_policy_cross_owner_policy_phase_trace_v2/target.json",
+        "studies/d1z_subject_vm_sampled_policy_cross_owner_policy_phase_trace_v2/fresh_seed_audit.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-V1-PANEL"
+      ]
     }
   ]
 }

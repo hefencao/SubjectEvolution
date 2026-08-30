@@ -3594,6 +3594,18 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-V1-PREREGISTRATION"
       ],
       "next_p0": "PREREGISTER_FRESH_BOUNDED_MULTI_TICK_SAMPLED_ACTION_DIVERGENCE_TRACE_DIAGNOSTIC"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2",
+      "status": "PREREGISTRATION_COMPLETE_FRESH_BOUNDED_ACTION_TRACE_V2_EXECUTION_SEPARATE_UNIT",
+      "source_doc": "docs/迭代/v0.365_bounded_multi_tick_sampled_action_divergence_trace预注册.md",
+      "decision": "Freeze a fully fresh 317xxx sampled-policy trace that changes only the observation horizon to 16 ticks and stops at the first sampled Action/canonical-intent divergence. Keep first-write anchoring, neutralization, future Learning, same-owner B2 and all Selection/new-mechanism gates unchanged. Formal execution is a separate single-use unit.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-V1-PANEL"
+      ],
+      "next_p0": "EXECUTE_FRESH_BOUNDED_MULTI_TICK_SAMPLED_ACTION_DIVERGENCE_TRACE_V2"
     }
   ]
 }

@@ -3606,7 +3606,7 @@ def test_v0363_fresh_policy_phase_trace_preregistration_target_is_preserved_hist
 
 
 
-def test_v0364_policy_phase_trace_result_is_active_and_requires_bounded_multi_tick_action_trace() -> None:
+def test_v0364_policy_phase_trace_result_is_frozen_history() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
@@ -3618,14 +3618,6 @@ def test_v0364_policy_phase_trace_result_is_active_and_requires_bounded_multi_ti
     result_doc="docs/results/SUBJECT_NN_SAMPLED_POLICY_CROSS_OWNER_POLICY_PHASE_TRACE_V1.md"
     evid=f"EVID-{rid}-PANEL"; dec=f"DEC-{rid}-PANEL"
     next_p0="PREREGISTER_FRESH_BOUNDED_MULTI_TICK_SAMPLED_ACTION_DIVERGENCE_TRACE_DIAGNOSTIC"
-    assert experiments_doc["active_experiment_id"]==rid
-    assert manifest["active_experiment_id"]==rid and manifest["active_iteration_source"]==source
-    assert manifest["active_task"]=={
-        "id":rid,
-        "status":"COMPLETE_DIAGNOSTIC_TREATED_OWNER_SUBJECT_VM_LOGIT_LOCALIZED_NO_CROSS_OWNER_FIRST",
-        "purpose":"Preregister a fresh fixed-horizon multi-tick policy-phase trace to locate the first sampled Action/canonical-intent divergence owner after the treated-owner logit effect, before returning to full Selection.",
-        "next_p0":next_p0,
-    }
     x=experiments[rid]; pr=x["protocol"]; er=pr["execution_result"]
     assert x["status"]=="COMPLETE_DIAGNOSTIC_TREATED_OWNER_SUBJECT_VM_LOGIT_LOCALIZED_NO_CROSS_OWNER_FIRST"
     assert x["evidence_class"]=="DEVELOPMENT_PROBE" and x["source_doc"]==source
@@ -3653,18 +3645,106 @@ def test_v0364_policy_phase_trace_result_is_active_and_requires_bounded_multi_ti
     de=decisions[dec]
     assert de["status"]=="DIAGNOSTIC_COMPLETE_TREATED_OWNER_LOGIT_LOCALIZED_BOUNDED_MULTI_TICK_ACTION_TRACE_NEXT" and de["next_p0"]==next_p0
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
-    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_BOUNDED_MULTI_TICK_ACTION_DIVERGENCE_TRACE_PREREG_REQUIRED"
-    by={item["id"]:item for item in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="B0_EXPOSURE_AND_TREATED_OWNER_LOGIT_EFFECT_FRESHLY_SUPPORTED"
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_SAMPLED_POLICY_OWNER_SUPPORTED_AT_EARLIEST_LOGIT_LAYER_CROSS_OWNER_NOT_OBSERVED"
-    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="VALUE_NEUTRAL_TRACE_COMPLETE_NO_VALUE_CHANGE"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_ACTION_DIVERGENCE_PHASE_NOT_YET_OBSERVED"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="ONE_TICK_CAUSAL_SURFACE_IDENTIFIED_MULTI_TICK_ACTION_DIVERGENCE_REQUIRED"
-    for item in by.values(): assert evid in item["evidence_ids"]
     proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}
     assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY"
     assert proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"]=="HYPOTHESIS_ONLY"
     # The frozen v0.363 target remains byte-exact after execution/result closeout.
     target=ROOT/"studies/d1z_subject_vm_sampled_policy_cross_owner_policy_phase_trace_v1/target.json"
     assert hashlib.sha256(target.read_bytes()).hexdigest()=="ece89b889c8b9035efa3f198dc182a61769b86002f706d6e95a00c9e14c3da94"
+
+
+
+def test_v0365_bounded_multi_tick_action_trace_preregistration_is_active_and_target_exact() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2"
+    source="docs/迭代/v0.365_bounded_multi_tick_sampled_action_divergence_trace预注册.md"
+    target_rel="studies/d1z_subject_vm_sampled_policy_cross_owner_policy_phase_trace_v2/target.json"
+    target_identity="23b781ae439bffa251ca024779f6f110bf2c5274779476d58846c1f9f7fab19e"
+    target_file_sha="acdf96d90fc8a9cb17817d21a37f09051d4afe557eda1b4052e2e810511d1b77"
+    next_p0="EXECUTE_FRESH_BOUNDED_MULTI_TICK_SAMPLED_ACTION_DIVERGENCE_TRACE_V2"
+    evid=f"EVID-{rid}-PREREGISTRATION"; dec=f"DEC-{rid}-PREREGISTRATION"
+    assert experiments_doc["active_experiment_id"]==rid
+    assert manifest["active_experiment_id"]==rid and manifest["active_iteration_source"]==source
+    assert manifest["active_task"]=={
+        "id":rid,
+        "status":"PREREGISTERED_FRESH_BOUNDED_ACTION_TRACE_V2_NO_EXECUTION",
+        "purpose":"Execute the frozen fresh 317xxx fixed 16-tick sampled-policy Action/intent divergence trace; locate treated versus cross-owner first action manifestation without reopening Selection.",
+        "next_p0":next_p0,
+    }
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["type"]=="EXPERIMENT" and x["status"]=="PREREGISTERED_FRESH_BOUNDED_ACTION_TRACE_V2_NO_EXECUTION"
+    assert x["evidence_class"]=="PREREGISTRATION" and x["new_mechanism"] is False and x["source_doc"]==source
+    assert x["parent_experiment_id"]=="SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-V1"
+    assert pr["target_path"]==target_rel and pr["target_identity"]==target_identity and pr["target_file_sha256"]==target_file_sha
+    assert pr["runtime_baseline_version"]=="0.263.0" and pr["source_identity_count"]==36
+    assert pr["fresh_seed_family"]=="317xxx" and pr["fresh_seed_collisions"]==0
+    assert pr["fresh_seed_groups"]["structure_candidate_seeds"]==list(range(317101,317125))
+    assert pr["fresh_seed_groups"]["world_seeds"]==list(range(317201,317217))
+    assert pr["fresh_seed_groups"]["assignment_seeds"]==list(range(317301,317317))
+    assert pr["structure_panel"]=={
+        "static_positive_supply":65,
+        "selected_count":24,
+        "selected_unique_hashes":24,
+        "selected_panel_sha256":"499496bcefcf95dc4c97d4e6f01db86774601a2a316b0ad4df059c7ed8a86af2",
+    }
+    sc=pr["source_search_contract"]
+    assert sc["ticks_max"]==256 and sc["generation_requirement"]==1
+    assert sc["owner_lifetime_first_persistent_write_only"] is True and sc["quantized_nonpersistent_is_not_write"] is True
+    assert sc["predeath_capture"] is True and sc["no_survivor_skip"] is True
+    bc=pr["branch_contract"]
+    assert bc["treated_owner_count"]==1 and bc["trusted_clone_exact"] is True and bc["scoped_neutralization"] is True
+    assert bc["future_learning_enabled_both_branches"] is True and bc["post_intervention_ticks"]==16
+    assert bc["fixed_horizon_not_outcome_tuned"] is True and bc["stop_on_first_sampled_action_or_canonical_intent_divergence"] is True and bc["no_horizon_extension_after_no_action"] is True
+    assert bc["same_owner_B2_preserved_for_future_selection"] is True
+    dc=pr["diagnostic_contract"]
+    assert dc["primary_endpoint"]=="first sampled Action or canonical intent divergence within 16 post-intervention ticks"
+    assert dc["bounded_no_action_status"]=="COMPLETE_NO_ACTION_DIVERGENCE_WITHIN_HORIZON" and dc["bounded_no_action_is_not_selection_negative"] is True
+    assert dc["no_selection_gate"] is True and dc["no_fitness_or_reproduction_endpoint"] is True and dc["no_cross_owner_divergence_auto_mediation"] is True
+    lr=pr["lineage_regressions"]
+    assert lr["v2_key_helper_ast_exact_to_v1_count"]==14 and lr["v1_one_tick_result_parent"] is True and lr["shared_runtime_change"] is False
+    mp=pr["mechanical_preflight"]
+    assert mp=={"preregistration_simulation_runs":0,"synthetic_and_static_tests_passed":25,"static_candidate_positive_total":65,"selected_static_unique_count":24,"source_identity_count":36,"shared_runtime_change":False}
+    ec=pr["execution_contract"]
+    assert ec["world_count"]==16 and ec["max_workers_allowed"]==[0,16] and ec["formal_max_workers"]==16
+    assert ec["single_use_result_root"] is True and ec["single_use_assessment"] is True and ec["resume_or_rerun"] is False and ec["horizon_extension"] is False
+    assert ec["mechanical_completeness_before_assessment"]=={"final_worlds":16,"observation_reports":16,"world_manifests":16,"partials":0}
+    assert pr["historical_287xxx_reassessment"] is False and pr["historical_152xxx_reassessment"] is False
+    assert pr["same_owner_B2_preserved"] is True and pr["cross_owner_mediation_admitted"] is False
+    assert pr["selection_qualification"] is False and pr["baseline_promotion_authorized"] is False
+    assert pr["latent_ownership_mechanism_authorized"] is False and pr["correlated_mutation_mechanism_authorized"] is False
+    assert pr["selection_gate_status"]=="HOLD_FRESH_BOUNDED_ACTION_TRACE_EXECUTION_PENDING" and pr["next_p0"]==next_p0
+    ev=evidence[evid]
+    assert ev["status"]=="FROZEN_FRESH_BOUNDED_ACTION_TRACE_V2_NO_EXECUTION" and ev["simulation_runs"]==0
+    assert ev["target_identity"]==target_identity and ev["target_file_sha256"]==target_file_sha and ev["source_identity_count"]==36
+    assert ev["fresh_seed_family"]=="317xxx" and ev["world_count"]==16 and ev["post_intervention_ticks"]==16
+    assert ev["static_positive_supply"]==65 and ev["synthetic_and_static_tests_passed"]==25 and ev["v2_key_helper_ast_exact_to_v1_count"]==14
+    de=decisions[dec]
+    assert de["status"]=="PREREGISTRATION_COMPLETE_FRESH_BOUNDED_ACTION_TRACE_V2_EXECUTION_SEPARATE_UNIT" and de["next_p0"]==next_p0
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
+    assert issue["status"]=="ACTIVE_FRESH_BOUNDED_ACTION_TRACE_TARGET_FROZEN_EXECUTION_PENDING"
+    by={item["id"]:item for item in issue["competing_explanations"]}
+    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="B0_EXPOSURE_AND_TREATED_OWNER_LOGIT_EFFECT_SUPPORTED_BOUNDED_ACTION_TRACE_PENDING"
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_SAMPLED_POLICY_OWNER_RETAINED_ACTION_FIRST_OWNER_PENDING"
+    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="VALUE_NEUTRAL_BOUNDED_ACTION_TRACE_TARGET_FROZEN"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_BOUNDED_ACTION_TRACE_EXECUTION_PENDING"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="BOUNDED_MULTI_TICK_ACTION_IDENTIFIABILITY_TARGET_FROZEN_EXECUTION_PENDING"
+    for item in by.values(): assert evid in item["evidence_ids"]
+    proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}
+    assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY"
+    assert proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"]=="HYPOTHESIS_ONLY"
+    target=ROOT/target_rel
+    assert hashlib.sha256(target.read_bytes()).hexdigest()==target_file_sha
+    payload=json.loads(target.read_text(encoding="utf-8"))
+    assert payload["canonical_sha256"]==target_identity and len(payload["source_identity"])==36
+    assert payload["branch_contract"]["post_intervention_ticks"]==16
+    assert payload["mechanical_preflight"]["preregistration_simulation_runs"]==0
+    for item in payload["source_identity"]:
+        path=ROOT/item["path"]
+        assert path.is_file(),item["path"]
+        assert hashlib.sha256(path.read_bytes()).hexdigest()==item["sha256"],item["path"]

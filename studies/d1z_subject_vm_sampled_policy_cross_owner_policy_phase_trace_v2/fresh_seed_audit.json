@@ -1,0 +1,22 @@
+{
+  "schema": "se-fresh-seed-audit-v1",
+  "study_id": "SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2",
+  "selected_numeric_family": "317xxx",
+  "selected_blocks": {
+    "structure_candidate_seeds": [317101,317102,317103,317104,317105,317106,317107,317108,317109,317110,317111,317112,317113,317114,317115,317116,317117,317118,317119,317120,317121,317122,317123,317124],
+    "world_seeds": [317201,317202,317203,317204,317205,317206,317207,317208,317209,317210,317211,317212,317213,317214,317215,317216],
+    "assignment_seeds": [317301,317302,317303,317304,317305,317306,317307,317308,317309,317310,317311,317312,317313,317314,317315,317316]
+  },
+  "tracked_exact_selected_family_hits": 0,
+  "external_shallow_selected_family_hits": 0,
+  "external_scan_scope": "Git-tracked independent six-digit tokens plus result paths and JSON/MD/TXT <=2MiB to bounded depth; historical scientific outcomes are not used for family selection",
+  "rejected_families": [
+    {"family":"288xxx..316xxx","reason":"at least one Git-tracked or bounded external-shallow six-digit token occupies each family; collisions are not reinterpreted by field semantics"},
+    {"family":"292xxx","reason":"Git-tracked family was clean but bounded external history contains independent token 292594 inside an artifact hash; frozen collision policy still rejects the family"}
+  ],
+  "selection_rule": "choose the numerically first six-digit family above the prior 287xxx formal family absent from both Git-tracked independent six-digit tokens and bounded external shallow audit; never reinterpret a collision by field semantics",
+  "historical_science_used_for_seed_selection": false,
+  "prior_formal_seed_reuse": false,
+  "v0364_287xxx_reused": false,
+  "status": "PASS"
+}

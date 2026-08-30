@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-V1",
+  "active_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -15354,6 +15354,201 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-V1-PANEL"
       ],
       "result_summary": "Formal 287xxx trace completed 16/16 with one-shot assessor: 11/16 first diverged at treated-owner subject_vm_logits, 5/16 no one-tick policy divergence, 0 cross-owner first, 0 sampled-Action/canonical-intent divergence. Observer identifiability improved; Selection remains HOLD pending a fresh bounded multi-tick Action-divergence trace."
+    },
+    {
+      "id": "SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2",
+      "type": "EXPERIMENT",
+      "status": "PREREGISTERED_FRESH_BOUNDED_ACTION_TRACE_V2_NO_EXECUTION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Execute a fresh fixed 16-tick sampled-policy Action/intent divergence trace to locate the first action-level owner after the treated-owner logit effect, without reopening Selection.",
+      "parent_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-V1",
+      "source_doc": "docs/迭代/v0.365_bounded_multi_tick_sampled_action_divergence_trace预注册.md",
+      "stop_conditions": [
+        "Preregistration Simulation=0; formal execution separate.",
+        "Do not modify target or its 36 source identities after freeze.",
+        "Do not extend the 16-tick horizon after formal execution begins.",
+        "No resume/rerun/reassessment."
+      ],
+      "support_conditions": [
+        "v0.364 fresh V1 localized 11/16 first policy differences to treated-owner subject_vm_logits with 0 cross-owner first.",
+        "317xxx is fresh under tracked+bounded-external family audit.",
+        "65 static-positive rows provide a fixed first24 unique structure panel.",
+        "25/25 pure/static tests and 14 key helper AST lineage checks pass."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "protocol": {
+        "mode": "fresh-bounded-multi-tick-sampled-action-divergence-trace-v2-preregistration",
+        "runtime_baseline_version": "0.263.0",
+        "target_path": "studies/d1z_subject_vm_sampled_policy_cross_owner_policy_phase_trace_v2/target.json",
+        "target_identity": "23b781ae439bffa251ca024779f6f110bf2c5274779476d58846c1f9f7fab19e",
+        "target_file_sha256": "acdf96d90fc8a9cb17817d21a37f09051d4afe557eda1b4052e2e810511d1b77",
+        "source_identity_count": 36,
+        "fresh_seed_family": "317xxx",
+        "fresh_seed_collisions": 0,
+        "fresh_seed_groups": {
+          "structure_candidate_seeds": [
+            317101,
+            317102,
+            317103,
+            317104,
+            317105,
+            317106,
+            317107,
+            317108,
+            317109,
+            317110,
+            317111,
+            317112,
+            317113,
+            317114,
+            317115,
+            317116,
+            317117,
+            317118,
+            317119,
+            317120,
+            317121,
+            317122,
+            317123,
+            317124
+          ],
+          "world_seeds": [
+            317201,
+            317202,
+            317203,
+            317204,
+            317205,
+            317206,
+            317207,
+            317208,
+            317209,
+            317210,
+            317211,
+            317212,
+            317213,
+            317214,
+            317215,
+            317216
+          ],
+          "assignment_seeds": [
+            317301,
+            317302,
+            317303,
+            317304,
+            317305,
+            317306,
+            317307,
+            317308,
+            317309,
+            317310,
+            317311,
+            317312,
+            317313,
+            317314,
+            317315,
+            317316
+          ]
+        },
+        "structure_panel": {
+          "static_positive_supply": 65,
+          "selected_count": 24,
+          "selected_unique_hashes": 24,
+          "selected_panel_sha256": "499496bcefcf95dc4c97d4e6f01db86774601a2a316b0ad4df059c7ed8a86af2"
+        },
+        "source_search_contract": {
+          "ticks_max": 256,
+          "generation_requirement": 1,
+          "owner_lifetime_first_persistent_write_only": true,
+          "quantized_nonpersistent_is_not_write": true,
+          "predeath_capture": true,
+          "no_survivor_skip": true,
+          "anchor_tie_break": "earliest world tick, then lexicographic numeric (entity_id, subject_id) among generation>=1 branchable owner-lifetime first persistent writers"
+        },
+        "branch_contract": {
+          "treated_owner_count": 1,
+          "trusted_clone_exact": true,
+          "scoped_neutralization": true,
+          "future_learning_enabled_both_branches": true,
+          "post_intervention_ticks": 16,
+          "fixed_horizon_not_outcome_tuned": true,
+          "stop_on_first_sampled_action_or_canonical_intent_divergence": true,
+          "no_horizon_extension_after_no_action": true,
+          "same_owner_B2_preserved_for_future_selection": true
+        },
+        "diagnostic_contract": {
+          "primary_endpoint": "first sampled Action or canonical intent divergence within 16 post-intervention ticks",
+          "first_policy_layer_retained_as_upstream_context": true,
+          "treated_vs_cross_owner_action_first_reported": true,
+          "bounded_no_action_status": "COMPLETE_NO_ACTION_DIVERGENCE_WITHIN_HORIZON",
+          "bounded_no_action_is_not_selection_negative": true,
+          "no_selection_gate": true,
+          "no_fitness_or_reproduction_endpoint": true,
+          "no_cross_owner_divergence_auto_mediation": true
+        },
+        "lineage_regressions": {
+          "v2_key_helper_ast_exact_to_v1_count": 14,
+          "v1_one_tick_result_parent": true,
+          "shared_runtime_change": false
+        },
+        "mechanical_preflight": {
+          "preregistration_simulation_runs": 0,
+          "synthetic_and_static_tests_passed": 25,
+          "static_candidate_positive_total": 65,
+          "selected_static_unique_count": 24,
+          "source_identity_count": 36,
+          "shared_runtime_change": false
+        },
+        "execution_contract": {
+          "world_count": 16,
+          "world_process_isolation": true,
+          "max_workers_allowed": [
+            0,
+            16
+          ],
+          "formal_max_workers": 16,
+          "worker_count_scientific_identity": false,
+          "single_use_result_root": true,
+          "runner_scientific_assessment": false,
+          "independent_raw_only_assessment": true,
+          "single_use_assessment": true,
+          "resume_or_rerun": false,
+          "horizon_extension": false,
+          "mechanical_completeness_before_assessment": {
+            "final_worlds": 16,
+            "observation_reports": 16,
+            "world_manifests": 16,
+            "partials": 0
+          }
+        },
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_sampled_policy_cross_owner_policy_phase_trace_v2",
+        "result_root_absent_at_preregistration": true,
+        "future_runner_log_dir": "/tmp/subjectevolution_v0366_bounded_action_trace_execution",
+        "future_runner_log_dir_absent_at_preregistration": true,
+        "historical_287xxx_reassessment": false,
+        "historical_152xxx_reassessment": false,
+        "same_owner_B2_preserved": true,
+        "cross_owner_mediation_admitted": false,
+        "selection_qualification": false,
+        "baseline_promotion_authorized": false,
+        "shared_runtime_change": false,
+        "new_neural_capability": false,
+        "latent_ownership_mechanism_authorized": false,
+        "correlated_mutation_mechanism_authorized": false,
+        "selection_gate_status": "HOLD_FRESH_BOUNDED_ACTION_TRACE_EXECUTION_PENDING",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "EXECUTE_FRESH_BOUNDED_MULTI_TICK_SAMPLED_ACTION_DIVERGENCE_TRACE_V2"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V2-PREREGISTRATION"
+      ],
+      "result_summary": "Fresh 317xxx V2 target frozen with a fixed 16-tick post-intervention horizon; no execution yet. It tests first sampled Action/canonical-intent manifestation owner only; Selection and new owner mechanisms remain HOLD."
     }
   ]
 }
