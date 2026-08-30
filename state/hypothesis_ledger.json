@@ -4124,14 +4124,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_REPEATABLE_SAMPLED_POLICY_B0_SUPPORTED_FRESH_B2_B4_PREREGISTRATION_REQUIRED",
+      "status": "ACTIVE_FRESH_SAMPLED_POLICY_BALANCED_B2_B4_TARGET_FROZEN_EXECUTION_PENDING",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "REPEATABLE_B0_EXPOSURE_SUPPORTED_B2_B4_CONSEQUENCE_NEXT",
-          "statement": "B0 write opportunity is now repeatably co-localized; exposure is no longer the main unresolved layer. The next discriminator is whether the write propagates to B2-B4 consequence.",
+          "status": "B0_EXPOSURE_REPEATABLE_FRESH_B2_B4_EXECUTION_PENDING",
+          "statement": "Repeatable sampled-policy B0 opportunity is supported; the frozen fresh target now tests whether those writes propagate to B2-B4 consequence.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
@@ -4178,15 +4178,16 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-WRITE-COLOCALIZATION-REPEATABILITY-REVIEW",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PREREGISTRATION",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PANEL",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-REPEATABLE-B0-TO-B4-SOURCE-REVIEW"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-REPEATABLE-B0-TO-B4-SOURCE-REVIEW",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V1-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_SAMPLED_POLICY_OWNER_SUFFICIENT_FOR_B0_FRESH_B2_B4_REQUIRED",
-          "statement": "The existing sampled-policy owner is sufficient for repeatable B0 co-localization. No new owner is admitted; exact mediation tests whether the same owner provides lifecycle consequence.",
+          "status": "EXISTING_SAMPLED_POLICY_OWNER_FRESH_EXACT_MEDIATION_PENDING_NO_NEW_OWNER",
+          "statement": "The existing sampled-policy causal owner remains the only credit owner change. Fresh exact mediation is pending; no latent/correlated owner is admitted.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4231,15 +4232,16 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-WRITE-COLOCALIZATION-REPEATABILITY-REVIEW",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PREREGISTRATION",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PANEL",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-REPEATABLE-B0-TO-B4-SOURCE-REVIEW"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-REPEATABLE-B0-TO-B4-SOURCE-REVIEW",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V1-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "VALUE_NEUTRAL_SAMPLED_POLICY_B2_B4_DESIGN_ADMITTED_NO_REWARD",
-          "statement": "The future branch design preserves value-neutral sampled-policy credit and ordinary feedback; no reward/fitness sign is injected.",
+          "status": "VALUE_NEUTRAL_FRESH_SAMPLED_POLICY_B2_B4_TARGET_FROZEN",
+          "statement": "The frozen target injects no reward, desired Action or fitness sign; sampled-policy provenance is fail-closed.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4284,15 +4286,16 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-WRITE-COLOCALIZATION-REPEATABILITY-REVIEW",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PREREGISTRATION",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PANEL",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-REPEATABLE-B0-TO-B4-SOURCE-REVIEW"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-REPEATABLE-B0-TO-B4-SOURCE-REVIEW",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V1-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "PRIMARY_HEREDITY_B0_REPEATABLE_DIRECTION_ALIGNED_B2_B4_NEXT",
-          "statement": "Primary exact-heredity leverage and B0 opportunity repeatably co-localize. Remaining Selection evidence requires direction-aligned same-owner B2-B4 in fresh panels.",
+          "status": "PRIMARY_HEREDITY_B0_REPEATABLE_FRESH_DIRECTION_ALIGNED_B2_B4_PENDING",
+          "statement": "Primary exact-heredity leverage and B0 co-localization are supported prerequisites; fresh direction-aligned B2-B4 is the remaining integrated discriminator.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4340,15 +4343,16 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-WRITE-COLOCALIZATION-REPEATABILITY-REVIEW",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PREREGISTRATION",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PANEL",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-REPEATABLE-B0-TO-B4-SOURCE-REVIEW"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-REPEATABLE-B0-TO-B4-SOURCE-REVIEW",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V1-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "VALID_BRANCH_MACHINERY_AVAILABLE_FRESH_ALL_PAIR_B2_B4_PREREG_REQUIRED",
-          "statement": "V3/v0.349 established mechanically valid exact branch machinery and v0.348 established all-pair scheduling. A fresh sampled-policy exact mediation target is identifiable without outcome-adaptive pair selection.",
+          "status": "FRESH_ALL_PAIR_EXACT_BRANCH_TARGET_FROZEN_PROSPECTIVE_AND_FAIL_CLOSED",
+          "statement": "All 12 pairs are prospectively covered once per cohort with validated branch machinery and sampled-policy provenance gates; execution remains separate.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4393,7 +4397,8 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-WRITE-COLOCALIZATION-REPEATABILITY-REVIEW",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PREREGISTRATION",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PANEL",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-REPEATABLE-B0-TO-B4-SOURCE-REVIEW"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-REPEATABLE-B0-TO-B4-SOURCE-REVIEW",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V1-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         }

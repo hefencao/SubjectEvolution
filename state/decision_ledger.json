@@ -3498,6 +3498,18 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PANEL"
       ],
       "next_p0": "PREREGISTER_FRESH_SAMPLED_POLICY_BALANCED_ALL_PAIR_INTEGRATED_B2_B4_SELECTION"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V1-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V1",
+      "status": "PREREGISTRATION_COMPLETE_FRESH_SAMPLED_POLICY_BALANCED_B2_B4_EXECUTION_SEPARATE_UNIT",
+      "source_doc": "docs/迭代/v0.357_fresh_sampled_policy_balanced_all_pair_B2_B4资格预注册.md",
+      "decision": "Freeze the fully fresh sampled-policy balanced all-pair exact B2-B4 target. Reuse v0.345 primary estimand, V3 exact branch science, v0.348 all-pair schedule geometry and v0.354 sampled-policy credit configuration; additionally fail-close raw sampled-policy provenance. No success-pair reuse or new mechanism. Formal 32-arm execution is separate. Even a positive panel is configuration-specific development-grade evidence; baseline promotion remains separate.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V1-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-REPEATABLE-B0-TO-B4-SOURCE-REVIEW"
+      ],
+      "next_p0": "EXECUTE_FRESH_SAMPLED_POLICY_BALANCED_ALL_PAIR_INTEGRATED_B2_B4_SELECTION"
     }
   ]
 }

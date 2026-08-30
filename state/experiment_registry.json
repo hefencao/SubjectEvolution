@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-REPEATABLE-B0-TO-B4-SOURCE-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V1",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -14252,6 +14252,273 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-REPEATABLE-B0-TO-B4-SOURCE-REVIEW"
       ],
       "result_summary": "Zero-simulation review admits a fresh sampled-policy balanced all-pair exact B2-B4 mediation design after repeatable B0 co-localization. All future pair/branch assignment must be prospective and fresh; no success pair reuse or new mechanism. Support would be configuration-specific development-grade integrated evidence, not automatic baseline promotion."
+    },
+    {
+      "id": "SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V1",
+      "type": "EXPERIMENT",
+      "status": "PREREGISTERED_FRESH_SAMPLED_POLICY_BALANCED_ALL_PAIR_B2_B4_TARGET_NO_EXECUTION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Fresh integrated Selection mediation target testing whether repeatably co-localized sampled-policy first persistent writes causally propagate through same-owner B2-B4 to direction-aligned reproduction consequence under prospective balanced all-pair coverage.",
+      "parent_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-REPEATABLE-B0-TO-B4-SOURCE-REVIEW",
+      "source_doc": "docs/迭代/v0.357_fresh_sampled_policy_balanced_all_pair_B2_B4资格预注册.md",
+      "stop_conditions": [
+        "Preregistration Simulation=0; formal 32-arm execution is a separate governed unit.",
+        "Do not modify target or any of its 56 frozen source identities after freeze.",
+        "Do not reuse 133xxx/135xxx success structures, pair hashes, worlds or outcomes as selectors.",
+        "Do not reassign designated pair contexts after no-opportunity/no-witness and do not extend T=256.",
+        "Do not enable correlated mutation, latent ownership, de-novo enrichment, designer reward/value or catalytic screening.",
+        "No partial resume/rerun/rescue/second assessment."
+      ],
+      "support_conditions": [
+        "v0.355 supports repeatable sampled-policy primary+exact-heredity+first-write co-localization in two fresh panels.",
+        "149xxx is the first complete Git+bounded-external collision-free 76-identity family after 138xxx-148xxx rejections.",
+        "P1/P2 static-positive supply 62/53 yields 24 unique frozen structures each without outcome-based selection.",
+        "v0.345 primary estimator 10/10 AST exact, V3 branch assessor 7/7 and runtime helper 12/12 AST exact, sampled-policy _subject_config AST exact to v0.354; 30/30 tests pass."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "protocol": {
+        "mode": "fresh-sampled-policy-balanced-all-pair-integrated-B2-B4-preregistration",
+        "runtime_baseline_version": "0.263.0",
+        "target_path": "studies/d1z_subject_vm_sampled_policy_selection_integrated_v1/target.json",
+        "target_identity": "0ca52a96686c0a99413804c3c391c315b3e6404ea46f00eec019c882062e849d",
+        "target_file_sha256": "efb86f115f686e37a5388efddab7751bc779601c0531f6f7d4e9ad0fc2222cde",
+        "source_identity_count": 56,
+        "fresh_seed_count": 76,
+        "fresh_seed_collisions": 0,
+        "fresh_seed_groups": {
+          "structure_candidates_P1": [
+            149101,
+            149102,
+            149103,
+            149104,
+            149105,
+            149106,
+            149107,
+            149108,
+            149109,
+            149110,
+            149111,
+            149112,
+            149113,
+            149114,
+            149115,
+            149116,
+            149117,
+            149118,
+            149119,
+            149120,
+            149121,
+            149122,
+            149123,
+            149124
+          ],
+          "structure_candidates_P2": [
+            149125,
+            149126,
+            149127,
+            149128,
+            149129,
+            149130,
+            149131,
+            149132,
+            149133,
+            149134,
+            149135,
+            149136,
+            149137,
+            149138,
+            149139,
+            149140,
+            149141,
+            149142,
+            149143,
+            149144,
+            149145,
+            149146,
+            149147,
+            149148
+          ],
+          "world": [
+            149201,
+            149202,
+            149203,
+            149204,
+            149205,
+            149206,
+            149207,
+            149208
+          ],
+          "assignment": [
+            149301,
+            149302,
+            149303,
+            149304,
+            149305,
+            149306,
+            149307,
+            149308
+          ],
+          "replacement": [
+            149401,
+            149402,
+            149403,
+            149404,
+            149405,
+            149406,
+            149407,
+            149408
+          ],
+          "branch_schedule": [
+            149501,
+            149502,
+            149503,
+            149504
+          ]
+        },
+        "structure_panels": {
+          "P1": {
+            "static_positive_supply": 62,
+            "selected_count": 24,
+            "selected_unique_hashes": 24,
+            "panel_sha256": "af161d2cb563aa104a101a36449a851100452e40b24213bbb4156d9a658d1af1"
+          },
+          "P2": {
+            "static_positive_supply": 53,
+            "selected_count": 24,
+            "selected_unique_hashes": 24,
+            "panel_sha256": "976b3b316be8813828862088587b27adf7217f8d22d9217db3ead2d71e8da278"
+          }
+        },
+        "credit_source_contract": {
+          "policy_decision_schema": "sampled-categorical-causal-ancestry-score-v1",
+          "feedback_plasticity_eligibility_source_schema": "sampled-policy-decision-v1",
+          "ordinary_feedback_plasticity_modulation_unchanged": true,
+          "E6_binding_consumption_enabled": false,
+          "shared_runtime_change": false,
+          "new_mechanism": false,
+          "raw_provenance_fail_closed": true
+        },
+        "primary_contract": {
+          "panel_count": 2,
+          "structures_per_panel": 24,
+          "pairs_per_panel": 12,
+          "world_blocks_per_panel": 4,
+          "cohorts": [
+            "A",
+            "B"
+          ],
+          "assignments": [
+            "A",
+            "B"
+          ],
+          "cells": [
+            "H1",
+            "H0"
+          ],
+          "ticks": 256,
+          "all_blocks_ITT": true,
+          "H1_exact_heredity": true,
+          "H0_same_panel_static_positive_replacement": true,
+          "write_or_branch_opportunity_primary_censor": false
+        },
+        "balanced_branch_schedule": {
+          "schedule_seeds": {
+            "P1_A": 149501,
+            "P1_B": 149502,
+            "P2_A": 149503,
+            "P2_B": 149504
+          },
+          "H1_arms_per_cohort": 4,
+          "pairs_per_designated_arm": 3,
+          "designated_arms_per_pair_per_cohort": 1,
+          "both_structure_sides_monitored": true,
+          "side_tasks_total": 96,
+          "all_pairs_prospectively_covered": true,
+          "pair_schedule_outcome_independent": true,
+          "no_reassignment_after_no_opportunity": true
+        },
+        "mediation_contract": {
+          "generation_min": 1,
+          "anchor": "owner-lifetime first persistent float32 learned-state write",
+          "quantized_nonpersistent_is_write": false,
+          "predeath_capture": true,
+          "no_survivor_skip": true,
+          "trusted_clone_exact": true,
+          "scoped_learned_state_neutralization": true,
+          "future_learning_enabled_both_branches": true,
+          "phase_correct_preintent_projection": true,
+          "B2_first_canonical_intent_divergence_treated_owner": true,
+          "B3_B4_same_stable_owner": true,
+          "B4_accepted_reproduction_within_T": true,
+          "structure_oriented_M_aligned_with_C_H1": true
+        },
+        "integrated_gate": {
+          "primary_ACF_recurrence": true,
+          "identity_heredity_contribution": true,
+          "A_B_designated_arm_aligned_B0_B4": true,
+          "panel_support": "at least one exact pair passes all layers",
+          "overall_support": "both independent fresh panels supported",
+          "selection_qualification_if_supported": "SAMPLED_POLICY_CONFIGURATION_DEVELOPMENT_GRADE_ONLY",
+          "baseline_promotion_if_supported": false
+        },
+        "lineage_regressions": {
+          "primary_estimand_ast_exact": "10/10",
+          "V3_branch_assessor_ast_exact": "7/7",
+          "V3_branch_runtime_ast_exact": "12/12",
+          "sampled_policy_subject_config_ast_exact": true
+        },
+        "mechanical_preflight": {
+          "preregistration_simulation_runs": 0,
+          "synthetic_and_static_tests_passed": 30,
+          "source_identity_count": 56,
+          "shared_runtime_change": false
+        },
+        "execution_contract": {
+          "arm_count": 32,
+          "process_isolation": true,
+          "max_workers_allowed": [
+            0,
+            16
+          ],
+          "worker_count_scientific_identity": false,
+          "single_use_result_root": true,
+          "runner_scientific_assessment": false,
+          "independent_raw_only_assessment": true,
+          "single_use_assessment": true,
+          "resume_or_rerun": false,
+          "mechanical_completeness_before_assessment": {
+            "final_arms": 32,
+            "observation_reports": 32,
+            "arm_manifests": 32,
+            "partials": 0
+          }
+        },
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_sampled_policy_selection_integrated_v1",
+        "result_root_absent_at_preregistration": true,
+        "future_runner_log_dir": "/tmp/subjectevolution_v0358_execution",
+        "future_runner_log_dir_absent_at_preregistration": true,
+        "shared_runtime_change": false,
+        "new_neural_capability": false,
+        "sampled_policy_credit_superiority_assumed": false,
+        "baseline_promotion_authorized": false,
+        "correlated_mutation_mechanism_authorized": false,
+        "latent_ownership_mechanism_authorized": false,
+        "de_novo_enrichment_authorized": false,
+        "selection_gate_status": "HOLD_FRESH_SAMPLED_POLICY_BALANCED_B2_B4_EXECUTION_PENDING",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "EXECUTE_FRESH_SAMPLED_POLICY_BALANCED_ALL_PAIR_INTEGRATED_B2_B4_SELECTION"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V1-PREREGISTRATION"
+      ],
+      "result_summary": "Fresh sampled-policy balanced all-pair exact B2-B4 target frozen only. 149xxx 76 fresh identities, P1/P2 supply 62/53, 24 unique structures each, all 12 pairs prospectively covered once per cohort, 56 source identities, 30/30 tests, Simulation=0. Formal execution separate; Selection and baseline promotion remain HOLD."
     }
   ]
 }

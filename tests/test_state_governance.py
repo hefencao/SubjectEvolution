@@ -3132,7 +3132,7 @@ def test_v0355_sampled_policy_replication_v2_result_is_repeatable_prerequisite_s
     assert x["protocol"]["next_p0"]==next_p0
 
 
-def test_v0356_sampled_policy_repeatable_B0_to_B4_review_is_active_and_mechanism_safe() -> None:
+def test_v0356_sampled_policy_repeatable_B0_to_B4_review_is_frozen_and_mechanism_safe() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments={item["id"]:item for item in _json("state/experiment_registry.json")["experiments"]}
     evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
@@ -3143,8 +3143,6 @@ def test_v0356_sampled_policy_repeatable_B0_to_B4_review_is_active_and_mechanism
     source="docs/迭代/v0.356_sampled_policy_repeatable_B0_to_B4_source-first审查.md"
     next_p0="PREREGISTER_FRESH_SAMPLED_POLICY_BALANCED_ALL_PAIR_INTEGRATED_B2_B4_SELECTION"
     x=experiments[rid]; pr=x["protocol"]
-    assert manifest["active_experiment_id"]==rid and manifest["active_iteration_source"]==source
-    assert manifest["active_task"]=={"id":rid,"status":"COMPLETE_SOURCE_REVIEW_FRESH_SAMPLED_POLICY_BALANCED_ALL_PAIR_B2_B4_PREREGISTRATION_ALLOWED","purpose":"Preregister a fully fresh sampled-policy balanced all-pair exact B2-B4 mediation target using repeatably supported B0 credit and existing valid branch machinery; no success-pair reuse or new mechanism.","next_p0":next_p0}
     assert x["type"]=="CONTRACT_AUDIT" and x["new_mechanism"] is False and x["source_doc"]==source
     assert pr["simulation_runs_authorized"]==0 and pr["historical_raw_reassessment_authorized"] is False and pr["shared_runtime_change"] is False
     assert pr["frozen_parent_boundary"]=={"v0355_repeatable_B0_colocalization":True,"v0355_rerun_or_reassessment":False,"v0355_identified_pair_count":2,"successful_pair_reuse":False,"selection_qualification":False}
@@ -3164,12 +3162,6 @@ def test_v0356_sampled_policy_repeatable_B0_to_B4_review_is_active_and_mechanism
     assert ev["success_pair_reuse_authorized"] is False and ev["latent_ownership_implementation_authorized"] is False
     de=decisions[dec]
     assert de["status"]=="SOURCE_REVIEW_COMPLETE_FRESH_SAMPLED_POLICY_BALANCED_ALL_PAIR_B2_B4_PREREGISTRATION_AUTHORIZED" and de["next_p0"]==next_p0
-    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_REPEATABLE_SAMPLED_POLICY_B0_SUPPORTED_FRESH_B2_B4_PREREGISTRATION_REQUIRED"
-    by={item["id"]:item for item in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="REPEATABLE_B0_EXPOSURE_SUPPORTED_B2_B4_CONSEQUENCE_NEXT"
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_SAMPLED_POLICY_OWNER_SUFFICIENT_FOR_B0_FRESH_B2_B4_REQUIRED"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="PRIMARY_HEREDITY_B0_REPEATABLE_DIRECTION_ALIGNED_B2_B4_NEXT"
     proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}
     assert proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"]=="HYPOTHESIS_ONLY"
     assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY"
@@ -3192,10 +3184,10 @@ def test_subject_genome_and_graph_ownership_alignment_is_authoritative_but_not_i
         assert relative in manifest["authority_order"]
         assert (ROOT / relative).is_file()
 
-    # The long-term architecture remains authority but does not replace the now-frozen sampled-policy experiment.
-    assert manifest["active_experiment_id"] == "SUBJECT-NN-SAMPLED-POLICY-REPEATABLE-B0-TO-B4-SOURCE-REVIEW"
-    assert manifest["active_iteration_source"] == "docs/迭代/v0.356_sampled_policy_repeatable_B0_to_B4_source-first审查.md"
-    assert manifest["active_task"]["next_p0"] == "PREREGISTER_FRESH_SAMPLED_POLICY_BALANCED_ALL_PAIR_INTEGRATED_B2_B4_SELECTION"
+    # The long-term architecture remains authority but does not replace the active sampled-policy scientific line.
+    assert manifest["active_experiment_id"].startswith("SUBJECT-NN-SAMPLED-POLICY")
+    assert manifest["active_iteration_source"].startswith("docs/迭代/v0.35")
+    assert "LATENT" not in manifest["active_experiment_id"]
 
     proposal = next(item for item in hypotheses["mechanism_proposals"] if item["id"] == proposal_id)
     assert proposal["status"] == "HYPOTHESIS_ONLY"
@@ -3229,3 +3221,74 @@ def test_subject_genome_and_graph_ownership_alignment_is_authoritative_but_not_i
     assert "Fully Dynamic Lifetime Ownership" in graph_text
     assert "responsibility snapshot" in graph_text
     assert "LONG-TERM DESIGN / NOT ADMITTED / NOT IMPLEMENTED" in graph_text
+
+
+
+def test_v0357_sampled_policy_balanced_exact_mediation_preregistration_is_active_and_frozen() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments={item["id"]:item for item in _json("state/experiment_registry.json")["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    exp_id="SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V1"
+    evid=f"EVID-{exp_id}-PREREGISTRATION"; dec=f"DEC-{exp_id}-PREREGISTRATION"
+    source="docs/迭代/v0.357_fresh_sampled_policy_balanced_all_pair_B2_B4资格预注册.md"
+    target_rel="studies/d1z_subject_vm_sampled_policy_selection_integrated_v1/target.json"
+    next_p0="EXECUTE_FRESH_SAMPLED_POLICY_BALANCED_ALL_PAIR_INTEGRATED_B2_B4_SELECTION"
+    target_sha="0ca52a96686c0a99413804c3c391c315b3e6404ea46f00eec019c882062e849d"
+    target_file_sha="efb86f115f686e37a5388efddab7751bc779601c0531f6f7d4e9ad0fc2222cde"
+    assert manifest["active_experiment_id"]==exp_id and manifest["active_iteration_source"]==source
+    assert manifest["active_task"]=={"id":exp_id,"status":"PREREGISTERED_FRESH_SAMPLED_POLICY_BALANCED_ALL_PAIR_B2_B4_TARGET_NO_EXECUTION","purpose":"Execute the frozen fully fresh sampled-policy balanced all-pair exact B2-B4 mediation target as a separate formal unit; all pair allocation is prospective and no new mechanism or baseline promotion is authorized.","next_p0":next_p0}
+    x=experiments[exp_id]; pr=x["protocol"]
+    assert x["status"]=="PREREGISTERED_FRESH_SAMPLED_POLICY_BALANCED_ALL_PAIR_B2_B4_TARGET_NO_EXECUTION"
+    assert x["evidence_class"]=="PREREGISTRATION" and x["new_mechanism"] is False and x["source_doc"]==source
+    assert pr["target_path"]==target_rel and pr["target_identity"]==target_sha and pr["target_file_sha256"]==target_file_sha
+    assert pr["source_identity_count"]==56 and pr["fresh_seed_count"]==76 and pr["fresh_seed_collisions"]==0
+    assert pr["fresh_seed_groups"]["structure_candidates_P1"]==list(range(149101,149125))
+    assert pr["fresh_seed_groups"]["structure_candidates_P2"]==list(range(149125,149149))
+    assert pr["fresh_seed_groups"]["world"]==list(range(149201,149209))
+    assert pr["fresh_seed_groups"]["assignment"]==list(range(149301,149309))
+    assert pr["fresh_seed_groups"]["replacement"]==list(range(149401,149409))
+    assert pr["fresh_seed_groups"]["branch_schedule"]==list(range(149501,149505))
+    assert pr["structure_panels"]["P1"]=={"static_positive_supply":62,"selected_count":24,"selected_unique_hashes":24,"panel_sha256":"af161d2cb563aa104a101a36449a851100452e40b24213bbb4156d9a658d1af1"}
+    assert pr["structure_panels"]["P2"]=={"static_positive_supply":53,"selected_count":24,"selected_unique_hashes":24,"panel_sha256":"976b3b316be8813828862088587b27adf7217f8d22d9217db3ead2d71e8da278"}
+    cr=pr["credit_source_contract"]
+    assert cr["policy_decision_schema"]=="sampled-categorical-causal-ancestry-score-v1"
+    assert cr["feedback_plasticity_eligibility_source_schema"]=="sampled-policy-decision-v1"
+    assert cr["ordinary_feedback_plasticity_modulation_unchanged"] is True and cr["raw_provenance_fail_closed"] is True
+    br=pr["balanced_branch_schedule"]
+    assert br["H1_arms_per_cohort"]==4 and br["pairs_per_designated_arm"]==3 and br["designated_arms_per_pair_per_cohort"]==1
+    assert br["side_tasks_total"]==96 and br["all_pairs_prospectively_covered"] is True and br["no_reassignment_after_no_opportunity"] is True
+    med=pr["mediation_contract"]
+    assert med["generation_min"]==1 and med["trusted_clone_exact"] is True and med["scoped_learned_state_neutralization"] is True
+    assert med["B2_first_canonical_intent_divergence_treated_owner"] is True and med["B3_B4_same_stable_owner"] is True and med["B4_accepted_reproduction_within_T"] is True
+    assert pr["lineage_regressions"]=={"primary_estimand_ast_exact":"10/10","V3_branch_assessor_ast_exact":"7/7","V3_branch_runtime_ast_exact":"12/12","sampled_policy_subject_config_ast_exact":True}
+    assert pr["mechanical_preflight"]=={"preregistration_simulation_runs":0,"synthetic_and_static_tests_passed":30,"source_identity_count":56,"shared_runtime_change":False}
+    assert pr["execution_contract"]["arm_count"]==32 and pr["execution_contract"]["max_workers_allowed"]==[0,16] and pr["execution_contract"]["resume_or_rerun"] is False
+    assert pr["integrated_gate"]["overall_support"]=="both independent fresh panels supported"
+    assert pr["integrated_gate"]["selection_qualification_if_supported"]=="SAMPLED_POLICY_CONFIGURATION_DEVELOPMENT_GRADE_ONLY"
+    assert pr["integrated_gate"]["baseline_promotion_if_supported"] is False
+    assert pr["sampled_policy_credit_superiority_assumed"] is False and pr["baseline_promotion_authorized"] is False
+    assert pr["latent_ownership_mechanism_authorized"] is False and pr["correlated_mutation_mechanism_authorized"] is False and pr["de_novo_enrichment_authorized"] is False
+    assert pr["selection_gate_status"]=="HOLD_FRESH_SAMPLED_POLICY_BALANCED_B2_B4_EXECUTION_PENDING" and pr["next_p0"]==next_p0
+    target=ROOT/target_rel; payload=json.loads(target.read_text(encoding="utf-8"))
+    assert payload["canonical_sha256"]==target_sha and hashlib.sha256(target.read_bytes()).hexdigest()==target_file_sha
+    assert len(payload["source_identity"])==56 and payload["mechanical_preflight"]=={"preregistration_simulation_runs":0,"synthetic_and_static_tests_passed":30,"shared_runtime_change":False}
+    for item in payload["source_identity"]:
+        path=ROOT/item["path"]; assert path.is_file(),item["path"]; assert hashlib.sha256(path.read_bytes()).hexdigest()==item["sha256"],item["path"]
+    ev=evidence[evid]
+    assert ev["status"]=="FROZEN_FRESH_SAMPLED_POLICY_BALANCED_ALL_PAIR_B2_B4_TARGET_NO_EXECUTION" and ev["simulation_runs"]==0
+    assert ev["source_identity_count"]==56 and ev["fresh_seed_count"]==76 and ev["balanced_side_task_count"]==96
+    assert ev["B2_B4_branch_included"] is True and ev["baseline_promotion_authorized"] is False and ev["latent_ownership_implementation_authorized"] is False
+    de=decisions[dec]
+    assert de["status"]=="PREREGISTRATION_COMPLETE_FRESH_SAMPLED_POLICY_BALANCED_B2_B4_EXECUTION_SEPARATE_UNIT" and de["next_p0"]==next_p0
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
+    assert issue["status"]=="ACTIVE_FRESH_SAMPLED_POLICY_BALANCED_B2_B4_TARGET_FROZEN_EXECUTION_PENDING"
+    by={item["id"]:item for item in issue["competing_explanations"]}
+    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="B0_EXPOSURE_REPEATABLE_FRESH_B2_B4_EXECUTION_PENDING"
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_SAMPLED_POLICY_OWNER_FRESH_EXACT_MEDIATION_PENDING_NO_NEW_OWNER"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="PRIMARY_HEREDITY_B0_REPEATABLE_FRESH_DIRECTION_ALIGNED_B2_B4_PENDING"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="FRESH_ALL_PAIR_EXACT_BRANCH_TARGET_FROZEN_PROSPECTIVE_AND_FAIL_CLOSED"
+    proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}
+    assert proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"]=="HYPOTHESIS_ONLY"
+    assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY"
