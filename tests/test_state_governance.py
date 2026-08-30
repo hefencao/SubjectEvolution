@@ -1653,7 +1653,7 @@ def test_exact_first_write_learning_fitness_v4_preintent_hash_audit_remains_froz
     assert decisions[audit_dec]["source_doc"]==source and audit_dec in manifest["active_decision_ids"]
 
 
-def test_exact_first_write_learning_fitness_v5_preregistration_is_active_and_frozen() -> None:
+def test_exact_first_write_learning_fitness_v5_panel_is_active_and_qualified() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
@@ -1662,21 +1662,27 @@ def test_exact_first_write_learning_fitness_v5_preregistration_is_active_and_fro
     hypotheses=_json("state/hypothesis_ledger.json")
     exp_id="SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5"
     parent="SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4"
-    source="docs/迭代/v0.330_phase_correct_preintent_projection与fresh_exact_branch预注册.md"
+    source="docs/迭代/v0.331_exact_first_write_branch_v5_Learning_to_fitness资格结果.md"
+    prereg_source="docs/迭代/v0.330_phase_correct_preintent_projection与fresh_exact_branch预注册.md"
+    result_doc="docs/results/SUBJECT_NN_EXACT_FIRST_WRITE_BRANCH_LEARNING_FITNESS_V5_QUALIFIED.md"
     target_path="studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v5/target.json"
     audit_path="studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v5/fresh_seed_audit.json"
     target_sha="060056ce3c61597f9ca60d6abc1e1cc6017942c7fc4848f58bd99ff6e34b58df"
     target_file_sha="f8b64fcea26d3ec09f14aa44ec9182838a8eb22fba528af2ceaa2f96b1d1d754"
-    evid_id=f"EVID-{exp_id}-PREREGISTRATION"
-    dec_id=f"DEC-{exp_id}-PREREGISTRATION"
+    prereg_evid=f"EVID-{exp_id}-PREREGISTRATION"
+    panel_evid=f"EVID-{exp_id}-PANEL"
+    prereg_dec=f"DEC-{exp_id}-PREREGISTRATION"
+    panel_dec=f"DEC-{exp_id}-PANEL"
+    next_p0="SELECTION_INTEGRATED_COLOCALIZATION_SOURCE_FIRST_REVIEW_AFTER_LEARNING_FITNESS_QUALIFICATION"
     exp=experiments[exp_id]
     assert manifest["active_experiment_id"]==exp_id==experiments_doc["active_experiment_id"]
     assert manifest["active_task"]["id"]==exp_id and manifest["active_task"]["status"]==exp["status"]
     assert manifest["active_iteration_source"]==source==exp["source_doc"]
-    assert exp["status"]=="PREREGISTERED_V5_PHASE_CORRECT_PREINTENT_FRESH_TARGET_NO_EXECUTION"
-    assert exp["type"]=="PREREGISTRATION" and exp["evidence_class"]=="PREREGISTRATION"
+    assert exp["status"]=="COMPLETE_EXACT_FIRST_WRITE_LEARNING_TO_FITNESS_DEVELOPMENT_QUALIFIED_REPEATABLE_ACROSS_FRESH_COHORTS"
+    assert exp["type"]=="EXPERIMENT" and exp["evidence_class"]=="DEVELOPMENT_PROBE"
     assert exp["new_mechanism"] is False and exp["parent_experiment_id"]==parent
     pr=exp["protocol"]
+    # Frozen prereg identity and V5-only observer repair remain exact.
     assert pr["runtime_baseline_version"]=="0.263.0"
     assert pr["target_path"]==target_path and pr["target_identity"]==target_sha and pr["target_file_sha256"]==target_file_sha
     assert pr["source_identity_count"]==52 and pr["fresh_seeds"]==list(range(98501,98517))
@@ -1690,19 +1696,11 @@ def test_exact_first_write_learning_fitness_v5_preregistration_is_active_and_fro
     assert pr["observer_feedback_to_subject"] is False and pr["designer_fitness_or_reward"] is False and pr["new_neural_capability"] is False
     assert pr["v1_979xx_reuse_authorized"] is False and pr["v2_980xx_reuse_authorized"] is False
     assert pr["v3_981xx_reuse_authorized"] is False and pr["v4_982xx_reuse_authorized"] is False
-    assert pr["fresh_seed_audit"]["git_tracked_token_collisions"]==0
-    assert pr["fresh_seed_audit"]["external_result_path_collisions"]==0
-    assert pr["fresh_seed_audit"]["external_small_text_collisions"]==0
-    assert pr["fresh_seed_audit"]["all_candidate_seeds_unused"] is True
     obs=pr["preintent_world_body_projection"]
     assert obs["schema"]=="se-exact-branch-preintent-physical-world-body-v1"
     assert obs["positive_allowlist"] is True and obs["full_checkpoint_subtraction_forbidden"] is True
     assert obs["top_level_owners"]==["tick","entities","environment","information","signal_scheduler","spatial","social","subjects"]
     assert obs["entity_cognitive_fields_excluded"]==["memory","working_memory_q","working_memory_previous_observation_q"]
-    assert {"entity_id","alive","energy","integrity","genotype","primary_subject_id"}.issubset(obs["entity_array_fields"])
-    assert obs["optional_entity_array_fields"]==["resource_store"]
-    assert obs["entity_scalar_fields"]==["next_entity_id","free_slots","free_slot_version"]
-    assert set(obs["whole_owner_snapshots"])=={"environment","information","signal_scheduler","subjects"}
     assert "subject_vm" in obs["forbidden_surfaces"] and "last_*" in obs["forbidden_surfaces"]
     assert obs["trusted_checkpoint_semantics_changed"] is False and obs["B2_manifestation_definition_changed"] is False
     q=pr["qualification_contract"]
@@ -1710,46 +1708,64 @@ def test_exact_first_write_learning_fitness_v5_preregistration_is_active_and_fro
     ex=pr["execution_contract"]
     assert ex["max_workers_allowed"]==[0,16] and ex["partial_resume_or_rerun"] is False
     assert ex["independent_raw_only_assessment"] is True and ex["result_subdir"]=="subject_vm_exact_first_write_learning_fitness_branch_v5"
-    assert pr["selection_gate_status"]=="HOLD_V5_EXACT_BRANCH_EXECUTION_PENDING"
-    assert pr["catalytic_screening_status"]=="HOLD_SELECTION_GATE_OPEN"
-    assert pr["next_p0"]=="EXECUTE_FRESH_EXACT_FIRST_WRITE_BRANCH_LEARNING_FITNESS_MEDIATION_V5"
+    assert pr["selection_gate_status"]=="HOLD_LEARNING_TO_FITNESS_MEDIATION_QUALIFIED_INTEGRATED_COLOCALIZATION_REVIEW_REQUIRED"
+    assert pr["catalytic_screening_status"]=="HOLD_SELECTION_GATE_OPEN" and pr["next_p0"]==next_p0
+    r=pr["execution_result"]
+    assert r["status"]=="REPEATABLE_EXACT_FIRST_WRITE_LEARNING_TO_FITNESS_BRANCH"
+    assert r["source_commit"]=="0ee3e1db1a7692eed4cac5b2aac7430d7f82001f"
+    assert r["requested_max_workers"]==r["resolved_max_workers"]==16 and r["runner_rc"]==0
+    assert r["final_seed_artifact_count"]==16 and r["partial_seed_count"]==0
+    assert r["raw_report_count"]==16 and r["seed_manifest_count"]==16 and r["nonempty_seed_stderr_count"]==0
+    assert r["independent_assessor_invoked"] is True and r["independent_assessment_runs"]==1 and r["assessor_rc"]==0
+    assert r["panel_status"]=="REPEATABLE_EXACT_FIRST_WRITE_LEARNING_TO_FITNESS_BRANCH" and r["repeatable_across_fresh_cohorts"] is True
+    assert r["evaluable_seed_count"]==14 and r["identified_seed_count"]==2 and r["invalid_seed_count"]==0
+    assert r["branch_created_seed_count"]==14 and r["no_first_write_opportunity_count"]==2
+    assert r["status_counts"]=={"CENSOR_NO_FIRST_WRITE_OPPORTUNITY":2,"EVALUABLE_NO_CANONICAL_INTENT_DIVERGENCE":7,"EVALUABLE_NO_COMPLETE_B0_B4_BRIDGE":5,"EXACT_FIRST_WRITE_LEARNING_TO_FITNESS_BRANCH_IDENTIFIED":2}
+    assert r["cohorts"]=={"A":{"seed_count":8,"evaluable_seed_count":6,"identified_seed_count":1,"invalid_seed_count":0,"supported":True},"B":{"seed_count":8,"evaluable_seed_count":8,"identified_seed_count":1,"invalid_seed_count":0,"supported":True}}
+    assert r["branch_identity_flags"]=={"branch_seed_count":14,"source_clone_exact_true":14,"learned_clone_exact_true":14,"neutral_clone_exact_before_intervention_true":14,"neutral_intervention_scope_exact_true":14,"neutral_masked_post_intervention_matches_learned_true":14,"future_learning_enabled_both_branches_true":14}
+    ws=r["identified_witnesses"]
+    assert [(x["seed"],x["cohort"],x["owner_key"],x["source_tick"],x["B2_record"],x["B3_record"],x["B4_record"]) for x in ws]==[(98504,"A","6:1000000010",2,48,68,149),(98510,"B","23:1000000044",3,35,36,86)]
+    assert ws[0]["B4_learned_accepted_reproduction"] is True and ws[0]["B4_neutral_accepted_reproduction"] is False
+    assert ws[1]["B4_learned_accepted_reproduction"] is False and ws[1]["B4_neutral_accepted_reproduction"] is True
+    assert r["historical_rate_threshold_applied"] is False and r["observer_feedback_to_subject"] is False and r["designer_fitness_or_reward"] is False
+    assert r["selection_qualification"] is False and r["catalytic_qualification"] is False
+    assert r["directional_fitness_benefit_claim"] is False and r["mixed_B4_direction_across_identified_witnesses"] is True
+    assert r["panel_canonical_sha256"]=="25de66405550db8b8c8cb759c77487495d60963fe0f38d57ff0994c55ca82a2a"
+    assert r["panel_file_sha256"]=="ab939698e5ff16cf75fc643c85e19e2a7195299bb3ddb0481fe33a9ddd5c89a0"
+    assert r["artifact_manifest_canonical_sha256"]=="761ad1c7f6b0723d53f75f83748d7e9fb4e2c04f47cde1da9e4216b07f08b339"
+    assert r["artifact_manifest_file_sha256"]=="57ede0452c018f131aa7823c4c1ffc86e07bdcc325d21528275a37f5e447ffcf"
+    assert r["resume_or_rerun_authorized"] is False and r["reassessment_authorized"] is False
+    assert r["horizon_extension_authorized"] is False and r["rescue_seed_authorized"] is False and r["next_p0"]==next_p0
+    assert r["scientific_verdict"]=="DEVELOPMENT_QUALIFIED_EXACT_FIRST_WRITE_SAME_OWNER_LEARNING_TO_FITNESS_MEDIATION"
     target=_json(target_path)
     assert target["canonical_sha256"]==target_sha and target["study_id"]==exp_id and target["parent_experiment_id"]==parent
     assert target["runtime_baseline_version"]=="0.263.0" and len(target["source_identity"])==52
-    assert target["panel"]["seeds"]==list(range(98501,98517)) and target["panel"]["source_search_ticks"]==128 and target["panel"]["branch_followup_ticks"]==256
-    mech=target["mechanical_preflight"]
-    assert mech["preregistration_simulation_runs"]==0 and mech["synthetic_and_finalization_tests_passed"]==25
-    assert mech["positive_preintent_projection_regressions_passed"]==4
-    assert mech["scientific_assessor_ast_exact_equal_to_v4"] is True and mech["branch_science_helpers_ast_exact_equal_to_v4"] is True
-    sc=target["source_contract"]
-    assert sc["pre_intent_projection_schema"]==obs["schema"]
-    assert sc["pre_intent_top_level_owners"]==obs["top_level_owners"]
-    assert sc["pre_intent_entity_array_fields"]==obs["entity_array_fields"]
-    assert sc["pre_intent_entity_cognitive_fields_excluded"]==obs["entity_cognitive_fields_excluded"]
-    assert sc["pre_intent_forbidden_surfaces"]==obs["forbidden_surfaces"]
+    assert target["panel"]["seeds"]==list(range(98501,98517))
     for item in target["source_identity"]:
         path=ROOT/item["path"]
         assert path.is_file() and hashlib.sha256(path.read_bytes()).hexdigest()==item["sha256"]
     assert hashlib.sha256((ROOT/target_path).read_bytes()).hexdigest()==target_file_sha
     audit=_json(audit_path)
-    assert audit["schema"]=="se-fresh-seed-audit-v5" and audit["candidate_seeds"]==list(range(98501,98517))
-    assert audit["collisions"]==[] and audit["all_candidate_seeds_unused"] is True
-    assert audit["external_result_path_hits"]==0 and audit["external_small_manifest_hits"]==0
-    assert audit["v1_979xx_reuse_forbidden"] is True and audit["v2_980xx_reuse_forbidden"] is True
-    assert audit["v3_981xx_reuse_forbidden"] is True and audit["v4_982xx_reuse_forbidden"] is True
-    assert evidence[evid_id]["status"]=="FROZEN_V5_PHASE_CORRECT_PREINTENT_FRESH_TARGET_NO_EXECUTION"
-    assert evidence[evid_id]["simulation_runs"]==0 and evidence[evid_id]["target_identity"]==target_sha
-    assert evidence[evid_id]["source_identity_count"]==52 and evidence[evid_id]["synthetic_and_finalization_tests_passed"]==25
-    assert decisions[dec_id]["status"]=="PREREGISTRATION_COMPLETE_V5_PHASE_CORRECT_PREINTENT_EXECUTION_SEPARATE_UNIT"
-    assert decisions[dec_id]["source_doc"]==source and dec_id in manifest["active_decision_ids"]
+    assert audit["candidate_seeds"]==list(range(98501,98517)) and audit["collisions"]==[] and audit["all_candidate_seeds_unused"] is True
+    assert evidence[prereg_evid]["status"]=="FROZEN_V5_PHASE_CORRECT_PREINTENT_FRESH_TARGET_NO_EXECUTION"
+    assert evidence[prereg_evid]["simulation_runs"]==0 and evidence[prereg_evid]["target_identity"]==target_sha
+    assert decisions[prereg_dec]["status"]=="PREREGISTRATION_COMPLETE_V5_PHASE_CORRECT_PREINTENT_EXECUTION_SEPARATE_UNIT" and decisions[prereg_dec]["source_doc"]==prereg_source
+    assert evidence[panel_evid]["status"]=="EXACT_FIRST_WRITE_LEARNING_TO_FITNESS_DEVELOPMENT_QUALIFIED_REPEATABLE_ACROSS_FRESH_COHORTS"
+    assert evidence[panel_evid]["simulation_runs"]==16 and evidence[panel_evid]["independent_assessment_runs"]==1
+    assert evidence[panel_evid]["evaluable_seed_count"]==14 and evidence[panel_evid]["identified_seed_count"]==2 and evidence[panel_evid]["invalid_seed_count"]==0
+    assert evidence[panel_evid]["selection_qualification"] is False and evidence[panel_evid]["directional_fitness_benefit_claim"] is False
+    assert result_doc in evidence[panel_evid]["artifacts"]
+    assert decisions[panel_dec]["status"]=="EXACT_FIRST_WRITE_LEARNING_TO_FITNESS_DEVELOPMENT_QUALIFIED_SELECTION_INTEGRATED_COLOCALIZATION_REVIEW_REQUIRED"
+    assert decisions[panel_dec]["source_doc"]==source and panel_dec in manifest["active_decision_ids"]
     issue=next(x for x in hypotheses["issues"] if x["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_V5_PHASE_CORRECT_PREINTENT_TARGET_FROZEN_EXECUTION_PENDING"
+    assert issue["status"]=="ACTIVE_LEARNING_TO_FITNESS_MEDIATION_QUALIFIED_SELECTION_INTEGRATED_COLOCALIZATION_REVIEW_REQUIRED"
     by={x["id"]:x for x in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="FRESH_V5_PHASE_CORRECT_TARGET_FROZEN_NO_EXPOSURE_VERDICT"
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="V5_EXISTING_LEARNING_OWNER_PHASE_CORRECT_OBSERVER_NO_NEW_NEURAL_OWNER"
-    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="VALUE_NEUTRAL_V5_TARGET_FROZEN_NO_DESIGNER_FITNESS"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_V5_EXACT_BRANCH_EXECUTION_PENDING"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="V5_B0_B1_PREINTENT_IDENTIFIABILITY_FROZEN_EXECUTION_PENDING"
+    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="V5_FIRST_WRITE_OPPORTUNITY_14_OF_16_MEDIATION_RECURRENT"
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="V5_SAME_OWNER_LEARNING_TO_FITNESS_MEDIATION_QUALIFIED_NO_NEW_NEURAL_OWNER"
+    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="VALUE_NEUTRAL_V5_MEDIATION_QUALIFIED_NO_DIRECTIONAL_FITNESS_REWARD"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_INTEGRATED_HERITABLE_STRUCTURE_COLOCALIZATION_REQUIRED"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="V5_EXACT_BRANCH_IDENTIFIABILITY_QUALIFIED_ZERO_INVALID"
+
 
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:

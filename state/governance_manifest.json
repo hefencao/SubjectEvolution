@@ -68,12 +68,12 @@
   "active_task": {
     "id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5",
     "type": "EXPERIMENT",
-    "status": "PREREGISTERED_V5_PHASE_CORRECT_PREINTENT_FRESH_TARGET_NO_EXECUTION",
-    "purpose": "Fresh V5 exact-first-write Learning→fitness target is frozen with the v0.329-admitted phase-correct positive pre-intent physical/world-body projection. 98501..98516, 128/256, 52 source identities, simulation=0; B0-B5/value-neutral science and shared runtime unchanged. Execution must be a separate governed unit; historical 979xx/980xx/981xx/982xx remain retired."
+    "status": "COMPLETE_EXACT_FIRST_WRITE_LEARNING_TO_FITNESS_DEVELOPMENT_QUALIFIED_REPEATABLE_ACROSS_FRESH_COHORTS",
+    "purpose": "V5 exact first-write same-owner Learning→fitness mediation is development-qualified across both fresh cohorts (14 evaluable, 2 identified, 0 invalid) with no directional fitness benefit claim. Selection remains HOLD until a new fresh integrated co-localization contract connects this bridge to randomized heritable natural-structure fitness effects; catalytic remains HOLD."
   },
   "active_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.330_phase_correct_preintent_projection与fresh_exact_branch预注册.md",
+  "active_iteration_source": "docs/迭代/v0.331_exact_first_write_branch_v5_Learning_to_fitness资格结果.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -294,7 +294,8 @@
     "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PREREGISTRATION",
     "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PANEL",
     "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V4-PREINTENT-HASH-SURFACE-AUDIT",
-    "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PREREGISTRATION"
+    "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PREREGISTRATION",
+    "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PANEL"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

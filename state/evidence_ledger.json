@@ -5444,6 +5444,105 @@
         "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V4-PREINTENT-HASH-SURFACE-AUDIT",
         "EVID-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PANEL",
+      "experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5",
+      "class": "DEVELOPMENT_PROBE",
+      "status": "EXACT_FIRST_WRITE_LEARNING_TO_FITNESS_DEVELOPMENT_QUALIFIED_REPEATABLE_ACROSS_FRESH_COHORTS",
+      "summary": "Frozen V5 single-use execution completed 16/16 seeds with 0 partial/invalid. Independent raw-only B0-B5 assessment found 14 evaluable and 2 exact same-owner B0→B4 witnesses, one in each predeclared fresh cohort, so exact first-write Learning→fitness mediation is development-qualified. The two B4 accepted-reproduction directions are opposite; no directional fitness benefit/reward claim is made.",
+      "artifacts": [
+        "docs/迭代/v0.331_exact_first_write_branch_v5_Learning_to_fitness资格结果.md",
+        "docs/results/SUBJECT_NN_EXACT_FIRST_WRITE_BRANCH_LEARNING_FITNESS_V5_QUALIFIED.md",
+        "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v5/target.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_exact_first_write_learning_fitness_branch_v5/panel_report.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_exact_first_write_learning_fitness_branch_v5/artifact_manifest.json"
+      ],
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_exact_first_write_learning_fitness_branch_v5",
+      "target_identity": "060056ce3c61597f9ca60d6abc1e1cc6017942c7fc4848f58bd99ff6e34b58df",
+      "target_file_sha256": "f8b64fcea26d3ec09f14aa44ec9182838a8eb22fba528af2ceaa2f96b1d1d754",
+      "source_commit": "0ee3e1db1a7692eed4cac5b2aac7430d7f82001f",
+      "simulation_runs": 16,
+      "independent_assessment_runs": 1,
+      "complete_final_seed_artifacts": 16,
+      "partial_seed_artifacts": 0,
+      "raw_report_count": 16,
+      "seed_manifest_count": 16,
+      "nonempty_seed_stderr_count": 0,
+      "evaluable_seed_count": 14,
+      "identified_seed_count": 2,
+      "invalid_seed_count": 0,
+      "no_first_write_opportunity_count": 2,
+      "cohorts": {
+        "A": {
+          "seed_count": 8,
+          "evaluable_seed_count": 6,
+          "identified_seed_count": 1,
+          "invalid_seed_count": 0,
+          "supported": true
+        },
+        "B": {
+          "seed_count": 8,
+          "evaluable_seed_count": 8,
+          "identified_seed_count": 1,
+          "invalid_seed_count": 0,
+          "supported": true
+        }
+      },
+      "status_counts": {
+        "CENSOR_NO_FIRST_WRITE_OPPORTUNITY": 2,
+        "EVALUABLE_NO_CANONICAL_INTENT_DIVERGENCE": 7,
+        "EVALUABLE_NO_COMPLETE_B0_B4_BRIDGE": 5,
+        "EXACT_FIRST_WRITE_LEARNING_TO_FITNESS_BRANCH_IDENTIFIED": 2
+      },
+      "identified_witnesses": [
+        {
+          "seed": 98504,
+          "cohort": "A",
+          "owner_key": "6:1000000010",
+          "source_tick": 2,
+          "first_write_accounting_delta": {
+            "updated_nodes": 3,
+            "updated_edges": 8,
+            "applied_l1_delta": 0.4123935401439667
+          },
+          "B2_record": 48,
+          "B3_record": 68,
+          "B4_record": 149,
+          "B4_learned_accepted_reproduction": true,
+          "B4_neutral_accepted_reproduction": false
+        },
+        {
+          "seed": 98510,
+          "cohort": "B",
+          "owner_key": "23:1000000044",
+          "source_tick": 3,
+          "first_write_accounting_delta": {
+            "updated_nodes": 2,
+            "updated_edges": 7,
+            "applied_l1_delta": 0.1008274108171463
+          },
+          "B2_record": 35,
+          "B3_record": 36,
+          "B4_record": 86,
+          "B4_learned_accepted_reproduction": false,
+          "B4_neutral_accepted_reproduction": true
+        }
+      ],
+      "panel_canonical_sha256": "25de66405550db8b8c8cb759c77487495d60963fe0f38d57ff0994c55ca82a2a",
+      "panel_report_file_sha256": "ab939698e5ff16cf75fc643c85e19e2a7195299bb3ddb0481fe33a9ddd5c89a0",
+      "artifact_manifest_canonical_sha256": "761ad1c7f6b0723d53f75f83748d7e9fb4e2c04f47cde1da9e4216b07f08b339",
+      "artifact_manifest_file_sha256": "57ede0452c018f131aa7823c4c1ffc86e07bdcc325d21528275a37f5e447ffcf",
+      "selection_qualification": false,
+      "catalytic_qualification": false,
+      "historical_rate_threshold_applied": false,
+      "directional_fitness_benefit_claim": false,
+      "claim_boundary": "Development-grade exact same-owner first-write Learning→reproductive-contribution mediation only. Does not establish acquired learned-state heredity, directional fitness benefit, integrated Selection, or catalytic qualification. Future Selection requires fresh integrated co-localization with randomized heritable natural-structure fitness effect.",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PREREGISTRATION",
+        "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW"
+      ]
     }
   ]
 }

@@ -4124,14 +4124,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_V5_PHASE_CORRECT_PREINTENT_TARGET_FROZEN_EXECUTION_PENDING",
+      "status": "ACTIVE_LEARNING_TO_FITNESS_MEDIATION_QUALIFIED_SELECTION_INTEGRATED_COLOCALIZATION_REVIEW_REQUIRED",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "FRESH_V5_PHASE_CORRECT_TARGET_FROZEN_NO_EXPOSURE_VERDICT",
-          "statement": "V5 is preregistered only. The phase-correct pre-intent observer repairs the identified observer confound but no 985xx execution exists yet, so there is no first-write opportunity prevalence or mediation verdict.",
+          "status": "V5_FIRST_WRITE_OPPORTUNITY_14_OF_16_MEDIATION_RECURRENT",
+          "statement": "V5 supplies an outcome-independent natural first-write opportunity in 14/16 fresh seeds and exact B0→B4 mediation in one seed per cohort. Exposure is sufficient for this mediation estimand, but integrated Selection exposure across randomized heritable structures remains to be designed.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
@@ -4160,15 +4160,16 @@
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PREREGISTRATION",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PANEL",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V4-PREINTENT-HASH-SURFACE-AUDIT",
-            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PREREGISTRATION"
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PREREGISTRATION",
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PANEL"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "V5_EXISTING_LEARNING_OWNER_PHASE_CORRECT_OBSERVER_NO_NEW_NEURAL_OWNER",
-          "statement": "V5 reuses the existing qualified lifetime Learning owner and the repaired trusted clone. The only V4→V5 change is a study-local observer projection; no neural/Learning owner or mechanism is added.",
+          "status": "V5_SAME_OWNER_LEARNING_TO_FITNESS_MEDIATION_QUALIFIED_NO_NEW_NEURAL_OWNER",
+          "statement": "Two fresh-cohort witnesses keep the same treated stable owner from first learned-state update through canonical-intent divergence, reproduction-relevant trajectory and accepted-reproduction difference. Existing Learning/policy/world/reproduction owners are sufficient for this bridge; no new neural owner is indicated.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4195,15 +4196,16 @@
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PREREGISTRATION",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PANEL",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V4-PREINTENT-HASH-SURFACE-AUDIT",
-            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PREREGISTRATION"
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PREREGISTRATION",
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PANEL"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "VALUE_NEUTRAL_V5_TARGET_FROZEN_NO_DESIGNER_FITNESS",
-          "statement": "V5 retains the exact-branch value-neutral contract with no designer fitness/reward/correct-Action input.",
+          "status": "VALUE_NEUTRAL_V5_MEDIATION_QUALIFIED_NO_DIRECTIONAL_FITNESS_REWARD",
+          "statement": "V5 uses no designer fitness/reward and the two identified B4 directions are opposite, supporting a causal reproductive-contribution effect without a hard-coded positive fitness direction.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4230,15 +4232,16 @@
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PREREGISTRATION",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PANEL",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V4-PREINTENT-HASH-SURFACE-AUDIT",
-            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PREREGISTRATION"
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PREREGISTRATION",
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PANEL"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_HOLD_V5_EXACT_BRANCH_EXECUTION_PENDING",
-          "statement": "Selection remains HOLD until the frozen fresh V5 exact-branch panel validly tests same-owner Learning→fitness mediation.",
+          "status": "SELECTION_HOLD_INTEGRATED_HERITABLE_STRUCTURE_COLOCALIZATION_REQUIRED",
+          "statement": "Owner-level Learning→fitness mediation is now development-qualified, but Selection still requires a fresh integrated contract co-localizing this bridge with randomized heritable natural-structure fitness effect under all-predeclared-block ITT.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4268,15 +4271,16 @@
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PREREGISTRATION",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PANEL",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V4-PREINTENT-HASH-SURFACE-AUDIT",
-            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PREREGISTRATION"
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PREREGISTRATION",
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PANEL"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "V5_B0_B1_PREINTENT_IDENTIFIABILITY_FROZEN_EXECUTION_PENDING",
-          "statement": "V5 freezes cumulative-tick B0, repaired trusted-clone B1, and an explicit positive pre-intent physical/world-body projection aligned with B2 canonical-intent timing. B2-B5 remain untested until 985xx execution.",
+          "status": "V5_EXACT_BRANCH_IDENTIFIABILITY_QUALIFIED_ZERO_INVALID",
+          "statement": "The phase-correct exact first-write design completed with 0 invalid seeds and 14/14 branch integrity flags, resolving the prior V3/V4 observer/clone blockers for this estimand. The remaining Selection question is integrated co-localization, not this branch observer.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4303,12 +4307,13 @@
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PREREGISTRATION",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PANEL",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V4-PREINTENT-HASH-SURFACE-AUDIT",
-            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PREREGISTRATION"
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PREREGISTRATION",
+            "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PANEL"
           ],
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.330 freezes V5 target 060056ce3c61... with 52 exact source identities, fresh 98501..98516, 128/256, phase-correct positive pre-intent allowlist, synthetic/mechanical 25/25 and simulation=0. Next legal action is separate V5 execution; 979xx/980xx/981xx/982xx remain retired; Selection/catalytic HOLD."
+      "note": "v0.331 V5 exact first-write panel is development-qualified for same-owner Learning→fitness mediation: 14/16 evaluable, 2 identified, 0 invalid, one witness in each fresh cohort; panel canonical 25de66405550.... B4 direction is mixed, so no directional reward/fitness claim. Selection/catalytic remain HOLD. Next P0 is zero-simulation fresh integrated co-localization source-first review joining this qualified bridge with randomized heritable natural-structure fitness effects without post-treatment selection or historical panel rescue."
     }
   ],
   "mechanism_proposals": [

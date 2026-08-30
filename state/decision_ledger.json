@@ -3200,6 +3200,19 @@
       ],
       "source_doc": "docs/迭代/v0.330_phase_correct_preintent_projection与fresh_exact_branch预注册.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PANEL",
+      "status": "EXACT_FIRST_WRITE_LEARNING_TO_FITNESS_DEVELOPMENT_QUALIFIED_SELECTION_INTEGRATED_COLOCALIZATION_REVIEW_REQUIRED",
+      "decision": "Accept the frozen V5 result as development qualification that a natural first learned-state update can causally change the same stable owner’s later accepted reproductive contribution across both fresh cohorts (14 evaluable, 2 identified, 0 invalid). Do not interpret this as directional fitness improvement or Selection: the two B4 directions are opposite, and v0.314 already required co-localization with randomized heritable natural-structure fitness effect in a fresh integrated contract. Keep Selection/catalytic HOLD and return to zero-simulation integrated co-localization source-first review; do not rerun V5 or rescue/reassess historical panels.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PANEL",
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL"
+      ],
+      "source_doc": "docs/迭代/v0.331_exact_first_write_branch_v5_Learning_to_fitness资格结果.md",
+      "next_experiment_ids": []
     }
   ]
 }
