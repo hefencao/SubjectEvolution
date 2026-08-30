@@ -1,0 +1,108 @@
+{
+  "schema": "se-fresh-seed-audit-integrated-selection-colocalization-v2",
+  "audit_source_head": "f590ad09ac1bd3df98274bbe0d50486b80d87828",
+  "candidate_seed_groups": {
+    "structure": [
+      99801,
+      99802
+    ],
+    "world": [
+      99701,
+      99702,
+      99703,
+      99704,
+      99705,
+      99706,
+      99707,
+      99708
+    ],
+    "assignment": [
+      99501,
+      99502,
+      99503,
+      99504,
+      99505,
+      99506,
+      99507,
+      99508
+    ],
+    "replacement": [
+      99301,
+      99302,
+      99303,
+      99304,
+      99305,
+      99306,
+      99307,
+      99308
+    ],
+    "mediation_pair_sample": [
+      99851,
+      99852
+    ]
+  },
+  "candidate_seeds": [
+    99801,
+    99802,
+    99701,
+    99702,
+    99703,
+    99704,
+    99705,
+    99706,
+    99707,
+    99708,
+    99501,
+    99502,
+    99503,
+    99504,
+    99505,
+    99506,
+    99507,
+    99508,
+    99301,
+    99302,
+    99303,
+    99304,
+    99305,
+    99306,
+    99307,
+    99308,
+    99851,
+    99852
+  ],
+  "collisions": [],
+  "all_candidate_seeds_unused": true,
+  "method": "single-pass exact independent five-digit numeric-token scan over Git-tracked <=8MB text plus project-external result paths and JSON/MD/TXT/LOG <=8MB before v2 study creation",
+  "rejected_candidate_families": [
+    {
+      "description": "991xx..995xx initial layout",
+      "collisions": [
+        99101,
+        99406
+      ]
+    },
+    {
+      "description": "996xx..999xx second layout",
+      "collisions": [
+        99602,
+        99901,
+        99902,
+        99903,
+        99905
+      ]
+    }
+  ],
+  "halted_v1_identity_family_reuse_forbidden": true,
+  "halted_v1_seed_ranges": [
+    "986xx structure",
+    "987xx world",
+    "988xx assignment",
+    "989xx replacement",
+    "990xx pair sampling"
+  ],
+  "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_selection_integrated_colocalization_v2",
+  "result_root_absent_at_audit": true,
+  "future_runner_log_dir": "/tmp/subjectevolution_v0337_execution",
+  "future_runner_log_dir_absent_at_audit": true
+}

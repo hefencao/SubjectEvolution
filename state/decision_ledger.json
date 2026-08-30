@@ -3259,6 +3259,17 @@
       ],
       "source_doc": "docs/迭代/v0.335_integrated_Selection_first_write_observer_lifecycle_source-first审查.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION",
+      "status": "PREREGISTRATION_COMPLETE_REPAIRED_PRE_DEATH_CAPTURE_EXECUTION_SEPARATE_UNIT",
+      "decision": "Freeze fresh V2 integrated Selection target with collision-free 998/997/995/993 seed families and target 6861a487…. Replace only the V1 post-step persistent writer recovery with v0.335-admitted study-local pre-death ordinary execute_activation capture. Preserve 32-arm all-block ITT, H1/H0, T=256, end-of-world-tick branch, B0-B4, phase-correct preintent and structure-oriented M. No Simulation in preregistration. Formal execution only from this clean freeze commit with max-workers 0/16; no reuse of 986xx..990xx.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW"
+      ],
+      "source_doc": "docs/迭代/v0.336_predeath_first_write_capture_repaired_integrated_Selection资格预注册.md",
+      "next_experiment_ids": []
     }
   ]
 }

@@ -4124,14 +4124,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_PRE_DEATH_FIRST_WRITE_CAPTURE_FRESH_INTEGRATED_PREREGISTRATION_REQUIRED",
+      "status": "ACTIVE_REPAIRED_INTEGRATED_SELECTION_TARGET_FROZEN_EXECUTION_PENDING",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "V0334_HALTED_OBSERVER_LIFECYCLE_NOT_EXPOSURE_VERDICT",
-          "statement": "v0.334 has no final raw panel; write→same-tick-death observer loss is not a Learning/mediation opportunity verdict. Fresh repaired integrated panel must preserve all primary blocks.",
+          "status": "FRESH_V2_TARGET_ALL_BLOCK_PRIMARY_PREDEATH_MEDIATION_OPPORTUNITY_NONCENSORING_FROZEN",
+          "statement": "Fresh repaired V2 preserves every primary randomized block and observes selected-side first writes before same-tick death; opportunity remains a mediation gate only, never primary censor.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
@@ -4165,15 +4165,16 @@
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-EXECUTION-HALTED",
-            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW",
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "STUDY_LOCAL_PRE_DEATH_WRITER_CAPTURE_OWNER_IDENTIFIED_NO_SHARED_RUNTIME_CHANGE",
-          "statement": "Existing execute_activation returned feedback batch plus stable storage/entity identity is sufficient to observe writers before death release; no production owner is missing.",
+          "status": "FRESH_V2_STUDY_LOCAL_PREDEATH_WRITER_CAPTURE_FROZEN_NO_SHARED_RUNTIME_OWNER_CHANGE",
+          "statement": "Existing execute_activation batch + stable owner/storage identity is frozen as the observer seam; no production owner or neural mechanism was added.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4205,15 +4206,16 @@
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-EXECUTION-HALTED",
-            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW",
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "VALUE_NEUTRAL_OBSERVER_LIFECYCLE_REPAIR_NO_REWARD_OR_FITNESS_DIRECTION",
-          "statement": "Repair only copies causal writer provenance and learned arrays; no reward, correct Action, pair preference or positive reproduction direction is introduced.",
+          "status": "VALUE_NEUTRAL_REPAIRED_INTEGRATED_TARGET_FROZEN_NO_DESIGNER_FITNESS_DIRECTION",
+          "statement": "V2 preserves structure-oriented M and mixed raw Learning directions; capture records provenance only and adds no reward/correct Action/reproduction target.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4245,15 +4247,16 @@
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-EXECUTION-HALTED",
-            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW",
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_HOLD_FRESH_REPAIRED_INTEGRATED_TARGET_REQUIRED",
-          "statement": "No Selection panel exists for v0.334. Fresh repaired integrated target must still co-localize randomized ACF, heredity dependence and aligned exact first-write mediation.",
+          "status": "SELECTION_HOLD_REPAIRED_INTEGRATED_TARGET_EXECUTION_PENDING",
+          "statement": "Selection remains unqualified until the fresh V2 32-arm panel and single-use assessor satisfy the frozen same-pair ACF/heredity/mediation gate.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4288,15 +4291,16 @@
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-EXECUTION-HALTED",
-            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW",
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "FIRST_WRITE_LIFECYCLE_IDENTIFIABILITY_SOURCE_REPAIRED_PREREGISTRATION_REQUIRED",
-          "statement": "Source timing identifies the exact pre-death execute_activation observation seam; implementation and synthetic regressions must be frozen in a fresh preregistration before execution.",
+          "status": "REPAIRED_PREDEATH_FIRST_WRITE_TARGET_FROZEN_53_SOURCE_IDENTITIES_25_OF_25_PREFLIGHT",
+          "statement": "The observer lifecycle blocker is source-identified and mechanically frozen in V2 with 53 source identities and 25/25 zero-Simulation regressions; formal execution remains pending.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4328,12 +4332,13 @@
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-PREREGISTRATION",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-EXECUTION-HALTED",
-            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW",
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.334 formal integrated run halted mechanically before any final arm or assessor. Source order identifies a study-observer lifecycle flaw: feedback-plasticity accounting precedes later same-tick death row clearing, so post-step persistent-owner recovery cannot cover all writes. No Selection science was assessed. Next P0 is zero-simulation observer-lifecycle review; fresh target required."
+      "note": "v0.336 fresh repaired integrated Selection V2 target is frozen after v0.335 source-first observer lifecycle repair: study-local pre-death ordinary execute_activation capture replaces only the invalid post-step survivor recovery. Preregistration Simulation=0; 53 source identities; 25/25 pure synthetic/mechanical tests; 28 fresh seeds; formal execution is a separate governed unit. Selection/catalytic remain HOLD pending the frozen V2 panel."
     }
   ],
   "mechanism_proposals": [

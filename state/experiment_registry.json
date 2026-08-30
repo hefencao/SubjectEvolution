@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -11091,6 +11091,228 @@
         "EVID-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW"
       ],
       "result_summary": "Zero-simulation source audit proves v0.334 was a study-observer lifecycle halt: ordinary feedback-plasticity accounting can include a writer that is later released by same-tick death before Simulation.step returns. Admit only study-local pre-death execute_activation writer capture; keep end-of-tick branch, primary all-block ITT and B0-B4 unchanged. Fresh target/seeds/root required; Selection/catalytic HOLD."
+    },
+    {
+      "id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2",
+      "type": "EXPERIMENT",
+      "status": "PREREGISTERED_REPAIRED_PRE_DEATH_FIRST_WRITE_FRESH_TARGET_NO_EXECUTION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze a fresh repaired integrated Selection target that preserves the v0.333 all-block randomized H1/H0 Selection estimand and B0-B4 science while replacing only the invalid post-step persistent-writer observer with v0.335-admitted study-local pre-death ordinary execute_activation capture. Formal execution is a separate governed unit.",
+      "parent_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW",
+      "source_doc": "docs/迭代/v0.336_predeath_first_write_capture_repaired_integrated_Selection资格预注册.md",
+      "stop_conditions": [
+        "Preregistration Simulation runs=0; do not execute the 32 formal primary arms in this commit.",
+        "Do not reuse, resume, rerun, assess or scientifically reinterpret halted V1 986xx..990xx artifacts.",
+        "Do not modify any of the 53 frozen source identities or target after freeze.",
+        "Do not alter primary 32-arm all-block ITT, H1/H0, T=256, end-of-world-tick branch, B0-B4 or structure-oriented M after any outcome.",
+        "Formal execution must start only from the clean preregistration commit with fresh result root/log-dir absent and max-workers 0 or 16.",
+        "No partial resume/rerun, seed rescue, horizon extension, pair replacement or second assessment."
+      ],
+      "support_conditions": [
+        "v0.335 zero-simulation source review admits study-local execute_activation pre-death ordinary writer capture and rejects post-step survivor-only recovery, last_feedback_plasticity_batch, activation-time branching and a new shared-runtime ledger.",
+        "Fresh 28-seed identity family is collision-free after two collided candidate families were discarded without scientific interpretation.",
+        "V2 synthetic/mechanical suite passes 25/25 without Simulation, including write→same-tick-death no-skip observability and batch/array/accounting fail-closed integrity.",
+        "V1→V2 assessor, primary estimator/H0 replacement, phase-correct pre-intent projection and B0-B4 scientific functions are AST exact-equal.",
+        "New result root and future runner log-dir were absent before target freeze."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "protocol": {
+        "mode": "fresh-repaired-integrated-selection-colocalization-v2-predeath-writer-capture-preregistration",
+        "runtime_baseline_version": "0.263.0",
+        "target_path": "studies/d1z_subject_vm_selection_integrated_colocalization_v2/target.json",
+        "target_identity": "6861a48762a7d5ce8bc1eda9e6fe1ad23680ffa7398f4bb752ca58cf838f157d",
+        "target_file_sha256": "a81098b57b74f5376ccb8bcc7ac9f7dba5c755ef9e2b5a091264d12270163922",
+        "source_identity_count": 53,
+        "fresh_seed_groups": {
+          "structure": [
+            99801,
+            99802
+          ],
+          "world": [
+            99701,
+            99702,
+            99703,
+            99704,
+            99705,
+            99706,
+            99707,
+            99708
+          ],
+          "assignment": [
+            99501,
+            99502,
+            99503,
+            99504,
+            99505,
+            99506,
+            99507,
+            99508
+          ],
+          "replacement": [
+            99301,
+            99302,
+            99303,
+            99304,
+            99305,
+            99306,
+            99307,
+            99308
+          ],
+          "mediation_pair_sample": [
+            99851,
+            99852
+          ]
+        },
+        "fresh_seed_count": 28,
+        "fresh_seed_collisions": 0,
+        "rejected_candidate_collisions": [
+          99101,
+          99406,
+          99602,
+          99901,
+          99902,
+          99903,
+          99905
+        ],
+        "structure_panels": {
+          "P1": 99801,
+          "P2": 99802
+        },
+        "mediation_pair_sample_seeds": {
+          "P1": 99851,
+          "P2": 99852
+        },
+        "mediation_pair_ordinals": {
+          "P1": [
+            1,
+            9
+          ],
+          "P2": [
+            10,
+            11
+          ]
+        },
+        "mediation_pairs": {
+          "P1": [
+            [
+              2,
+              3
+            ],
+            [
+              18,
+              19
+            ]
+          ],
+          "P2": [
+            [
+              20,
+              21
+            ],
+            [
+              22,
+              23
+            ]
+          ]
+        },
+        "panel_ticks": 256,
+        "primary_arm_count": 32,
+        "max_neutral_branches_per_H1_arm": 4,
+        "preregistration_simulation_runs": 0,
+        "synthetic_and_finalization_tests_passed": 25,
+        "shared_runtime_change": false,
+        "new_neural_capability": false,
+        "observer_feedback_to_subject": false,
+        "designer_fitness_or_reward": false,
+        "scientific_assessor_ast_exact_equal_to_v1": true,
+        "primary_and_B0_B4_science_ast_exact_equal_to_v1": true,
+        "primary_selection_contract": {
+          "cells": [
+            "H1",
+            "H0"
+          ],
+          "ordinary_learning_enabled_both_cells": true,
+          "all_predeclared_blocks_in_primary_ITT": true,
+          "mediation_opportunity_primary_censor": false,
+          "fitness_endpoint": "generation>=1 parent accepted reproduction within T=256",
+          "H1_H0_definition_changed_from_v1": false
+        },
+        "predeath_writer_observer": {
+          "surface": "study-local scoped se.subject_vm.runtime.execute_activation wrapper during H1 source.step only",
+          "bound_source_storage_only": true,
+          "original_execute_called_once_and_returned_unchanged": true,
+          "ordinary_feedback_plasticity_writes_enabled": true,
+          "internal_microstep_feedback_plasticity_batch_allowed": false,
+          "capture_timing": "immediately before/after ordinary execute_activation, before later birth/death release",
+          "captured_metadata": [
+            "stable owner entity_id+subject_id",
+            "pre learned arrays",
+            "generation",
+            "lineage",
+            "treatment/current structure index",
+            "structure hash"
+          ],
+          "batch_rows_exact_activation_rows": true,
+          "batch_update_counts_match_persistent_array_change": true,
+          "batch_l1_rtol": 1e-05,
+          "batch_l1_atol": 1e-07,
+          "whole_tick_accounting_matches_immediate_capture": true,
+          "post_step_survivor_recovery_forbidden": true,
+          "last_feedback_plasticity_batch_forbidden": true,
+          "wrapper_restored_before_neutral_steps": true
+        },
+        "no_skip_contract": {
+          "owner_ever_written_from_immediate_capture_including_same_tick_death": true,
+          "generation_min": 1,
+          "structure_identity_checked_at_capture": true,
+          "same_tick_same_side_first_writers_all_treated": true,
+          "write_then_death_status": "CENSOR_FIRST_WRITE_OWNER_NOT_BRANCHABLE",
+          "survivor_subsetting": false,
+          "later_event_search_after_censor": false
+        },
+        "unchanged_science": {
+          "branch_boundary": "END_OF_FIRST_WRITE_WORLD_TICK_AFTER_SETTLEMENT",
+          "B0_B4_changed": false,
+          "phase_correct_preintent_changed": false,
+          "structure_oriented_M_changed": false,
+          "panel_ticks": 256,
+          "primary_all_block_ITT": true,
+          "historical_v0313_chronic_negative_reinterpreted": false,
+          "V5_parent_evidence_pooled": false
+        },
+        "execution_contract": {
+          "primary_arm_process_isolation": true,
+          "max_workers_allowed": [
+            0,
+            16
+          ],
+          "worker_count_scientific_identity": false,
+          "partial_resume_or_rerun": false,
+          "runner_assesses_science": false,
+          "independent_raw_only_assessment": true,
+          "single_use_assessment": true,
+          "first_child_failure_fail_closed": true,
+          "result_subdir": "subject_vm_selection_integrated_colocalization_v2"
+        },
+        "historical_boundary": {
+          "v1_integrated_target": "HALTED_MECHANICAL_OBSERVER_LIFECYCLE_NO_PANEL_NO_REUSE_986XX_990XX",
+          "v0313_chronic_DeltaL_H": "FROZEN_NEGATIVE_0_OF_24_NO_REASSESSMENT",
+          "v0331_V5": "DEVELOPMENT_QUALIFIED_PARENT_EVIDENCE_NO_POOLING"
+        },
+        "selection_gate_status": "HOLD_INTEGRATED_REPAIRED_TARGET_FROZEN_EXECUTION_PENDING",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "EXECUTE_FRESH_REPAIRED_INTEGRATED_SELECTION_COLOCALIZATION_V2"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION"
+      ],
+      "result_summary": "Fresh repaired V2 integrated Selection target frozen with pre-death ordinary writer capture, 53 source identities, 28 fresh seeds, 25/25 synthetic tests and preregistration Simulation=0. Selection/catalytic remain HOLD pending separate formal execution."
     }
   ]
 }

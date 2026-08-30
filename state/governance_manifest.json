@@ -66,14 +66,14 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW",
-    "type": "CONTRACT_AUDIT",
-    "status": "COMPLETE_SOURCE_REVIEW_PRE_DEATH_ORDINARY_WRITE_CAPTURE_FRESH_PREREGISTRATION_ALLOWED",
-    "purpose": "Zero-simulation source review admits study-local pre-death ordinary feedback-plasticity writer capture; fresh integrated preregistration required. Selection/catalytic HOLD."
+    "id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2",
+    "type": "EXPERIMENT",
+    "status": "PREREGISTERED_REPAIRED_PRE_DEATH_FIRST_WRITE_FRESH_TARGET_NO_EXECUTION",
+    "purpose": "Fresh V2 integrated Selection target frozen with study-local pre-death writer capture; formal execution is a separate governed unit. Selection/catalytic HOLD."
   },
-  "active_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.335_integrated_Selection_first_write_observer_lifecycle_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.336_predeath_first_write_capture_repaired_integrated_Selection资格预注册.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -299,7 +299,8 @@
     "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW",
     "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-PREREGISTRATION",
     "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-EXECUTION-HALTED",
-    "DEC-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW"
+    "DEC-SUBJECT-NN-SELECTION-INTEGRATED-FIRST-WRITE-OBSERVER-LIFECYCLE-REVIEW",
+    "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V2-PREREGISTRATION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
