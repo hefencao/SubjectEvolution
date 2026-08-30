@@ -2592,9 +2592,9 @@ def test_balanced_all_pair_integrated_result_is_active_valid_non_support() -> No
     result_doc="docs/results/SUBJECT_NN_BALANCED_CAPABILITY_QUALIFIED_INTEGRATED_SELECTION_NOT_QUALIFIED.md"
     next_p0="BALANCED_ALL_PAIR_INTEGRATED_COLOCALIZATION_MISMATCH_SOURCE_FIRST_REVIEW"
     exp=experiments[exp_id]; pr=exp["protocol"]; r=pr["execution_result"]
-    assert experiments_doc["active_experiment_id"]==exp_id==manifest["active_experiment_id"]
-    assert manifest["active_task"]["id"]==exp_id and manifest["active_task"]["status"]==exp["status"]
-    assert manifest["active_iteration_source"]==source==exp["source_doc"]
+    assert exp_id in experiments
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]=="SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW"
+    assert exp["source_doc"]==source
     assert exp["status"]=="COMPLETE_VALID_NOT_QUALIFIED_BALANCED_ALL_PAIR_INTEGRATED_ZERO_IDENTIFIED_COLOCALIZATION_SOURCE_REVIEW_REQUIRED"
     assert r["status"]=="NOT_QUALIFIED_OR_INCONCLUSIVE" and r["source_commit"]=="10b23f4c581b457a71f88bef15244c0b29e6f3bf"
     assert r["runner_rc"]==0 and r["final_arm_count"]==32 and r["partial_arm_count"]==0 and r["raw_report_count"]==32 and r["arm_manifest_count"]==32 and r["nonempty_child_stderr_count"]==0
@@ -2622,17 +2622,9 @@ def test_balanced_all_pair_integrated_result_is_active_valid_non_support() -> No
     assert ev["invalid_block_count"]==0 and ev["invalid_branch_count"]==0 and ev["identified_pair_count"]==0 and ev["primary_and_heredity_pair_count"]==2
     assert ev["branch_complete_count"]==35 and ev["no_first_persistent_write_opportunity_count"]==61 and ev["complete_B0_B4_branch_count"]==1 and ev["aligned_integrated_pair_count"]==0
     assert source in ev["artifacts"] and result_doc in ev["artifacts"]
-    assert decisions[dec_id]["status"]=="VALID_ALL_PAIR_NON_SUPPORT_COLOCALIZATION_MISMATCH_SOURCE_REVIEW_REQUIRED" and decisions[dec_id]["source_doc"]==source and dec_id in manifest["active_decision_ids"]
+    assert decisions[dec_id]["status"]=="VALID_ALL_PAIR_NON_SUPPORT_COLOCALIZATION_MISMATCH_SOURCE_REVIEW_REQUIRED" and decisions[dec_id]["source_doc"]==source
     proposal={x["id"]:x for x in hypotheses["mechanism_proposals"]}["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]
     assert proposal["status"]=="HYPOTHESIS_ONLY"
-    issue=next(x for x in hypotheses["issues"] if x["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_VALID_ALL_PAIR_COLOCALIZATION_MISMATCH_SOURCE_REVIEW_REQUIRED"
-    by={x["id"]:x for x in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="GLOBAL_MEDIATION_OPPORTUNITY_PRESENT_BUT_SELECTION_ACTIVE_PAIRS_LACK_REALIZED_PERSISTENT_WRITE_PATH"
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="V3_BRANCH_AND_PRIMARY_OWNERS_VALID_ZERO_MECHANICAL_INVALIDS"
-    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="VALUE_NEUTRAL_STATIC_POSITIVE_FIXTURE_NO_POSITIVE_FITNESS_SIGN"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="PRIMARY_EXACT_HEREDITY_LEVERAGE_RECURS_NOT_PRIMARY_BLOCKER"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="ALL_PAIR_OBSERVATION_VALID_COLOCALIZATION_MISMATCH_IDENTIFIED"
 
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:
@@ -2857,3 +2849,79 @@ def test_replay_summary_is_concise_and_json_remains_available(
     workspace_cmd.main(["patch", "replay", "--project", ".", "--json"])
     parsed = json.loads(capsys.readouterr().out)
     assert parsed == actual_payload
+
+
+def test_v0350_credit_source_mismatch_review_is_active_and_mechanism_safe() -> None:
+    manifest = _json("state/governance_manifest.json")
+    experiments = _json("state/experiment_registry.json")
+    evidence = _json("state/evidence_ledger.json")
+    decisions = _json("state/decision_ledger.json")
+    hypotheses = _json("state/hypothesis_ledger.json")
+
+    active = "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW"
+    source = "docs/迭代/v0.350_integrated_Selection_colocalization_mismatch_credit_source-first审查.md"
+    evid = "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW"
+    dec = "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW"
+    next_p0 = "PREREGISTER_SAMPLED_POLICY_CAUSAL_ELIGIBILITY_SELECTION_WRITE_COLOCALIZATION_DIAGNOSTIC"
+
+    assert manifest["active_experiment_id"] == active
+    assert manifest["active_iteration_source"] == source
+    assert manifest["active_task"]["id"] == active
+    assert manifest["active_task"]["status"] == "COMPLETE_SOURCE_REVIEW_LOCAL_ACTIVITY_CREDIT_MISMATCH_SAMPLED_POLICY_DIAGNOSTIC_PREREGISTRATION_ALLOWED"
+    assert manifest["active_task"]["next_p0"] == next_p0
+
+    exp = next(item for item in experiments["experiments"] if item["id"] == active)
+    assert exp["type"] == "CONTRACT_AUDIT"
+    assert exp["new_mechanism"] is False
+    assert exp["source_doc"] == source
+    assert exp["protocol"]["simulation_runs_authorized"] == 0
+    assert exp["protocol"]["historical_raw_reassessment_authorized"] is False
+    assert exp["protocol"]["shared_runtime_change"] is False
+    assert exp["protocol"]["new_runtime_mechanism_authorized"] is False
+    assert exp["protocol"]["frozen_parent_boundary"]["v0349_valid_panel"] is True
+    assert exp["protocol"]["frozen_parent_boundary"]["v0349_rerun_or_reassessment"] is False
+    assert exp["protocol"]["frozen_parent_boundary"]["completed_branch_count"] == 35
+    assert exp["protocol"]["frozen_parent_boundary"]["behaviorally_inert_completed_branch_count"] == 27
+    credit = exp["protocol"]["credit_source_diagnosis"]
+    assert credit["current_eligibility_source"] == "local-activity-v1"
+    assert credit["current_policy_decision_eligibility"] == "disabled"
+    assert credit["failure_mode"].startswith("role-neutral local activity carriers")
+    assert credit["static_reachability_status"] == "DIAGNOSTIC_NECESSARY_NOT_SUFFICIENT"
+    assert credit["sampled_policy_owner_existing"] is True
+    assert credit["sampled_policy_policy_schema"] == "sampled-categorical-causal-ancestry-score-v1"
+    assert credit["sampled_policy_feedback_source_schema"] == "sampled-policy-decision-v1"
+    verdicts = exp["protocol"]["candidate_verdicts"]
+    assert verdicts["C3_EXISTING_SAMPLED_POLICY_CAUSAL_ANCESTRY_ELIGIBILITY"] == "ADMITTED_NEXT_FAILURE_DISCRIMINATION_DESIGN"
+    assert verdicts["C1_STATIC_REACHABILITY_PRODUCTION_SELECTOR"].startswith("REJECTED")
+    assert verdicts["C2_LONGER_LOCAL_ELIGIBILITY_WINDOW"].startswith("REJECTED")
+    assert verdicts["C6_CORRELATED_PLASTICITY_MOTIF_MUTATION"] == "HYPOTHESIS_ONLY_NOT_ADMITTED"
+    future = exp["protocol"]["admitted_future_design"]
+    assert future["sampled_policy_eligibility_enabled"] is True
+    assert future["ordinary_feedback_plasticity_unchanged"] is True
+    assert future["neutral_branch_created"] is False
+    assert future["selection_qualification_if_supported"] is False
+    assert future["full_exact_branch_followup_only_if_supported"] is True
+    assert exp["protocol"]["selection_gate_status"].startswith("HOLD_")
+    assert exp["protocol"]["catalytic_screening_status"] == "HOLD_SELECTION_GATE_OPEN"
+    assert exp["protocol"]["next_p0"] == next_p0
+
+    ev = next(item for item in evidence["evidence"] if item["id"] == evid)
+    assert ev["simulation_runs"] == 0
+    assert ev["existing_sampled_policy_causal_eligibility"] is True
+    assert ev["new_mechanism"] is False
+    assert ev["full_integrated_branch_rerun_admitted"] is False
+    assert ev["correlated_mutation_implementation_authorized"] is False
+    assert ev["selection_qualification"] is False
+
+    de = next(item for item in decisions["decisions"] if item["id"] == dec)
+    assert de["source_doc"] == source
+    assert de["next_p0"] == next_p0
+
+    issue = next(item for item in hypotheses["issues"] if item["issue_id"] == "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
+    assert issue["status"] == "ACTIVE_LOCAL_ACTIVITY_CREDIT_MISMATCH_SAMPLED_POLICY_DIAGNOSTIC_PREREGISTRATION_REQUIRED"
+    explanations = {item["id"]: item for item in issue["competing_explanations"]}
+    assert explanations["HYP-SUBNNSELECT-B-OWNER"]["status"] == "EXISTING_SAMPLED_POLICY_CAUSAL_ELIGIBILITY_OWNER_AVAILABLE_NO_NEW_OWNER_ADMITTED"
+    assert explanations["HYP-SUBNNSELECT-D-SELECTION"]["status"] == "PRIMARY_EXACT_HEREDITY_LEVERAGE_RECURS_NOT_PRIMARY_BLOCKER"
+    assert explanations["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"] == "ALL_PAIR_AND_BRANCH_OBSERVATION_VALID_CREDIT_SOURCE_MISMATCH_IDENTIFIED"
+    proposal = next(item for item in hypotheses["mechanism_proposals"] if item["id"] == "MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION")
+    assert proposal["status"] == "HYPOTHESIS_ONLY"

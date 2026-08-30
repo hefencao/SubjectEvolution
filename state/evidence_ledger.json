@@ -6057,6 +6057,33 @@
         "EVID-SUBJECT-NN-SELECTION-CAPABILITY-QUALIFIED-STANDING-VARIATION-LEVERAGE-DIAGNOSTIC-PANEL",
         "EVID-SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC-PANEL"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW",
+      "experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW",
+      "evidence_class": "CONTRACT_REVIEW",
+      "status": "COMPLETE_LOCAL_ACTIVITY_CREDIT_MISMATCH_SAMPLED_POLICY_DIAGNOSTIC_SOURCE_REVIEW",
+      "source_doc": "docs/迭代/v0.350_integrated_Selection_colocalization_mismatch_credit_source-first审查.md",
+      "simulation_runs": 0,
+      "historical_raw_reassessment": false,
+      "shared_runtime_change": false,
+      "v0349_valid_panel": true,
+      "v0349_completed_branches": 35,
+      "v0349_no_intent_divergence_completed_branches": 27,
+      "static_eligible_to_policy_reachability": "DIAGNOSTIC_ONLY_NECESSARY_NOT_SUFFICIENT",
+      "existing_sampled_policy_causal_eligibility": true,
+      "new_mechanism": false,
+      "sampled_policy_diagnostic_admitted": true,
+      "full_integrated_branch_rerun_admitted": false,
+      "correlated_mutation_implementation_authorized": false,
+      "selection_qualification": false,
+      "artifacts": [
+        "docs/迭代/v0.350_integrated_Selection_colocalization_mismatch_credit_source-first审查.md",
+        "docs/迭代/v0.349_balanced_all_pair_capability_qualified_integrated_Selection资格结果.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1-PANEL"
+      ]
     }
   ]
 }

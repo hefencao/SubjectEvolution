@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -13273,6 +13273,93 @@
         "EVID-SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1-PREREGISTRATION",
         "EVID-SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1-PANEL"
       ]
+    },
+    {
+      "id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW",
+      "type": "CONTRACT_AUDIT",
+      "status": "COMPLETE_SOURCE_REVIEW_LOCAL_ACTIVITY_CREDIT_MISMATCH_SAMPLED_POLICY_DIAGNOSTIC_PREREGISTRATION_ALLOWED",
+      "evidence_class": "CONTRACT_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Zero-simulation review after valid balanced all-pair integrated non-support. Localize the remaining mismatch to credit assignment and admit only a fresh failure-discrimination diagnostic using the already implemented sampled-policy causal-ancestry eligibility source, without changing ordinary feedback modulation, policy, world, reproduction or Selection claim.",
+      "parent_experiment_id": "SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1",
+      "source_doc": "docs/迭代/v0.350_integrated_Selection_colocalization_mismatch_credit_source-first审查.md",
+      "stop_conditions": [
+        "Simulation runs=0; do not rerun/reassess the frozen 132xxx integrated target or reuse its successful/failed pair identities as selectors.",
+        "Do not convert static eligible-to-policy reachability into a production writer selector or assign positive fitness/value to that structural property.",
+        "Do not lengthen local-activity eligibility merely to increase write opportunity, and do not enable correlated motif mutation or de-novo enrichment.",
+        "Do not interpret sampled-policy causal eligibility as Selection-qualified or superior before a separately frozen fresh diagnostic.",
+        "Do not start a full B0-B4 integrated branch panel before the cheaper primary+heredity+persistent-write co-localization prerequisite is supported."
+      ],
+      "support_conditions": [
+        "v0.349 is mechanically valid with all 12 pairs prospectively covered per panel and zero invalid blocks/branches, so pair undercoverage and observer failure are no longer primary explanations.",
+        "v0.349 retains fresh primary+exact-heredity leverage while 27/35 completed local-activity branches have no canonical-intent divergence, directly exposing behaviorally inert persistent credit.",
+        "Static eligible-target to policy-output reachability is necessary for observed intent divergence in the frozen panel but not sufficient for persistent-write opportunity, so it remains diagnostic-only.",
+        "The runtime already implements sampled-categorical causal ancestry and feedback-plasticity source sampled-policy-decision-v1 as value-neutral existing owners; no shared-runtime mechanism is required.",
+        "Historical F1 evidence shows sampled-policy causal ancestry can mediate Action without automatically qualifying Selection, preserving falsifiability."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "protocol": {
+        "mode": "integrated-selection-colocalization-mismatch-credit-source-review-only",
+        "simulation_runs_authorized": 0,
+        "historical_raw_reassessment_authorized": false,
+        "shared_runtime_change": false,
+        "new_runtime_mechanism_authorized": false,
+        "frozen_parent_boundary": {
+          "v0349_valid_panel": true,
+          "v0349_rerun_or_reassessment": false,
+          "primary_exact_heredity_leverage_present": true,
+          "balanced_all_pair_undercoverage_excluded": true,
+          "completed_branch_count": 35,
+          "behaviorally_inert_completed_branch_count": 27,
+          "integrated_identified_pair_count": 0
+        },
+        "credit_source_diagnosis": {
+          "current_eligibility_source": "local-activity-v1",
+          "current_policy_decision_eligibility": "disabled",
+          "local_activity_max_age_ticks": 24,
+          "failure_mode": "role-neutral local activity carriers can receive ordinary feedback-plasticity credit without sampled-Action causal contribution",
+          "static_reachability_status": "DIAGNOSTIC_NECESSARY_NOT_SUFFICIENT",
+          "sampled_policy_owner_existing": true,
+          "sampled_policy_policy_schema": "sampled-categorical-causal-ancestry-score-v1",
+          "sampled_policy_feedback_source_schema": "sampled-policy-decision-v1"
+        },
+        "candidate_verdicts": {
+          "C0_RERUN_LOCAL_ACTIVITY_ALL_PAIR": "REJECTED_ALREADY_VALID_ALL_PAIR_PANEL",
+          "C1_STATIC_REACHABILITY_PRODUCTION_SELECTOR": "REJECTED_NEW_TARGET_SELECTOR_AND_NOT_SUFFICIENT",
+          "C2_LONGER_LOCAL_ELIGIBILITY_WINDOW": "REJECTED_MORE_DIFFUSE_CREDIT_WITHOUT_CAUSAL_OWNERSHIP_EVIDENCE",
+          "C3_EXISTING_SAMPLED_POLICY_CAUSAL_ANCESTRY_ELIGIBILITY": "ADMITTED_NEXT_FAILURE_DISCRIMINATION_DESIGN",
+          "C4_IMMEDIATE_FULL_B0_B4_INTEGRATED": "REJECTED_AS_NEXT_P0_CHEAPER_B0_OPPORTUNITY_GATE_FIRST",
+          "C5_CANONICAL_DECISION_CAUSAL_CARRIER": "HOLD_NOT_NEEDED_FOR_NEXT_DIAGNOSTIC",
+          "C6_CORRELATED_PLASTICITY_MOTIF_MUTATION": "HYPOTHESIS_ONLY_NOT_ADMITTED"
+        },
+        "admitted_future_design": {
+          "id": "SAMPLED_POLICY_CAUSAL_ELIGIBILITY_SELECTION_WRITE_COLOCALIZATION_DIAGNOSTIC",
+          "sampled_policy_eligibility_enabled": true,
+          "ordinary_feedback_plasticity_unchanged": true,
+          "E6_binding_consumption_enabled": false,
+          "neutral_branch_created": false,
+          "primary_ACF_H1_H0_retained": true,
+          "all_blocks_ITT": true,
+          "ticks": 256,
+          "pair_gate": "same exact pair has A/B primary C_H1 recurrence + A/B exact-heredity DeltaH contribution + at least one generation>=1 persistent-write opportunity in each cohort",
+          "selection_qualification_if_supported": false,
+          "full_exact_branch_followup_only_if_supported": true
+        },
+        "correlated_mutation_status": "HYPOTHESIS_ONLY_NOT_ADMITTED",
+        "selection_gate_status": "HOLD_SAMPLED_POLICY_FAILURE_DISCRIMINATION_PREREGISTRATION_REQUIRED",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "PREREGISTER_SAMPLED_POLICY_CAUSAL_ELIGIBILITY_SELECTION_WRITE_COLOCALIZATION_DIAGNOSTIC"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW"
+      ],
+      "result_summary": "Zero-simulation review localizes the v0.349 valid non-support to diffuse local-activity credit as the next discriminating layer. Static eligible→policy reachability is diagnostic-only. The already implemented sampled-policy causal-ancestry eligibility source is admitted only as a fresh study-local failure-discrimination configuration, first testing primary+heredity+persistent-write co-localization without B2-B4 branches. No new mechanism or Selection qualification."
     }
   ]
 }

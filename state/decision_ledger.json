@@ -3398,6 +3398,18 @@
       "source_doc": "docs/迭代/v0.349_balanced_all_pair_capability_qualified_integrated_Selection资格结果.md",
       "decision": "Accept the fresh all-pair panel as valid scientific non-support. Capability-qualified primary exact-heredity leverage recurs, and mediation is broadly observable, but no exact pair co-localizes both across A/B. Do not rerun/reschedule or add a mechanism; next perform zero-simulation structure-level co-localization mismatch source review.",
       "next_p0": "BALANCED_ALL_PAIR_INTEGRATED_COLOCALIZATION_MISMATCH_SOURCE_FIRST_REVIEW"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW",
+      "experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW",
+      "status": "SOURCE_REVIEW_COMPLETE_SAMPLED_POLICY_CAUSAL_ELIGIBILITY_FAILURE_DISCRIMINATION_PREREGISTRATION_AUTHORIZED",
+      "source_doc": "docs/迭代/v0.350_integrated_Selection_colocalization_mismatch_credit_source-first审查.md",
+      "decision": "Treat v0.349 as valid evidence that basic Learning capability, primary exact-heredity leverage and all-pair branch observability exist but do not co-localize under local-activity credit. Do not rerun local activity, turn static reachability into a writer selector, lengthen the diffuse local window, or admit correlated mutation. Reuse the already implemented value-neutral sampled-policy causal-ancestry eligibility only as a fresh study-local failure-discrimination configuration. First test whether primary+heredity pairs gain A/B generation>=1 persistent-write opportunity; only a supported prerequisite may reopen exact B0-B4 branch cost. Selection/catalytic remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW",
+        "EVID-SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1-PANEL"
+      ],
+      "next_p0": "PREREGISTER_SAMPLED_POLICY_CAUSAL_ELIGIBILITY_SELECTION_WRITE_COLOCALIZATION_DIAGNOSTIC"
     }
   ]
 }

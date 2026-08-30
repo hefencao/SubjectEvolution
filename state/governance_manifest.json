@@ -66,14 +66,14 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1",
-    "type": "EXPERIMENT",
-    "status": "COMPLETE_VALID_NOT_QUALIFIED_BALANCED_ALL_PAIR_INTEGRATED_ZERO_IDENTIFIED_COLOCALIZATION_SOURCE_REVIEW_REQUIRED",
-    "purpose": "Review valid all-pair integrated non-support: primary exact-heredity leverage recurs but Learning-to-fitness mediation does not co-localize on the same fresh pairs."
+    "id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW",
+    "status": "COMPLETE_SOURCE_REVIEW_LOCAL_ACTIVITY_CREDIT_MISMATCH_SAMPLED_POLICY_DIAGNOSTIC_PREREGISTRATION_ALLOWED",
+    "purpose": "Freeze the zero-simulation credit-source diagnosis after v0.349 and authorize only a fresh sampled-policy causal-eligibility primary+heredity+persistent-write co-localization diagnostic; no new mechanism or Selection upgrade.",
+    "next_p0": "PREREGISTER_SAMPLED_POLICY_CAUSAL_ELIGIBILITY_SELECTION_WRITE_COLOCALIZATION_DIAGNOSTIC"
   },
-  "active_experiment_id": "SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.349_balanced_all_pair_capability_qualified_integrated_Selection资格结果.md",
+  "active_iteration_source": "docs/迭代/v0.350_integrated_Selection_colocalization_mismatch_credit_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -324,5 +324,8 @@
       "active_experiment.source_doc"
     ],
     "minimum_han_characters": 80
-  }
+  },
+  "recent_decision_ids": [
+    "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW"
+  ]
 }

@@ -4124,14 +4124,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_VALID_ALL_PAIR_COLOCALIZATION_MISMATCH_SOURCE_REVIEW_REQUIRED",
+      "status": "ACTIVE_LOCAL_ACTIVITY_CREDIT_MISMATCH_SAMPLED_POLICY_DIAGNOSTIC_PREREGISTRATION_REQUIRED",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "GLOBAL_MEDIATION_OPPORTUNITY_PRESENT_BUT_SELECTION_ACTIVE_PAIRS_LACK_REALIZED_PERSISTENT_WRITE_PATH",
-          "statement": "V3 global ordinary Learning is active (14399 H1 updated targets), but exact hereditary treatment structures rarely satisfy the minimum source-derived static policy-learning affordance (P1 3/24, P2 3/24), and static-positive does not guarantee realized generation>=1 persistent write. This structure-specific opportunity boundary is now the immediate prerequisite.",
+          "status": "LOCAL_ACTIVITY_PERSISTENT_WRITES_PRESENT_BUT_CAUSAL_POLICY_CREDIT_DIFFUSE",
+          "statement": "v0.349 shows ample completed persistent-write branches but 27/35 do not change canonical intent; static eligible→policy reachability is necessary for observed divergence yet does not guarantee write opportunity. The next exposure discriminator is whether existing sampled-policy causal ancestry moves persistent write onto Selection-active structure identities.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
@@ -4171,15 +4171,16 @@
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PREREGISTRATION",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL",
-            "EVID-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW",
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "V3_BRANCH_AND_PRIMARY_OWNERS_VALID_ZERO_MECHANICAL_INVALIDS",
-          "statement": "V3 has zero invalid blocks/branches and source review finds the existing policy, feedback-plasticity and structure-heredity owners present; correlated mutation inadequacy is not established.",
+          "status": "EXISTING_SAMPLED_POLICY_CAUSAL_ELIGIBILITY_OWNER_AVAILABLE_NO_NEW_OWNER_ADMITTED",
+          "statement": "The runtime already has sampled-policy causal ancestry and feedback-plasticity consumption of policy eligibility. The next test is an existing-owner configuration contrast, not evidence for a missing owner or correlated-mutation implementation.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4217,15 +4218,16 @@
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PREREGISTRATION",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL",
-            "EVID-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW",
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "VALUE_NEUTRAL_STATIC_POSITIVE_FIXTURE_NO_POSITIVE_FITNESS_SIGN",
-          "statement": "Static learnability is only a role-neutral structural prerequisite; V3 descriptive outcomes do not show a consistent positive reproductive direction and no reward/value owner is admitted.",
+          "status": "VALUE_NEUTRAL_CREDIT_SOURCE_CONTRAST_NO_REWARD_OR_FITNESS_DIRECTION",
+          "statement": "Both local-activity and sampled-policy eligibility are value-neutral credit substrates; sampled-policy ancestry reads sampled-Action causal contribution, not reward, fitness, world outcome or correct Action.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4263,7 +4265,8 @@
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PREREGISTRATION",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL",
-            "EVID-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW",
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW"
           ],
           "next_experiment_ids": []
         },
@@ -4271,7 +4274,7 @@
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
           "status": "PRIMARY_EXACT_HEREDITY_LEVERAGE_RECURS_NOT_PRIMARY_BLOCKER",
-          "statement": "V3 still shows some primary/heredity signal (7/24 primary recurrence, 3/24 primary+heredity) but cross-panel stability is weak. Selection-pressure/direction stability remains live only after the hereditary-structure learning-affordance prerequisite is independently resolved.",
+          "statement": "Fresh primary+exact-heredity leverage recurs in v0.349, so ordinary reproductive leverage remains present. The unresolved issue is whether Learning credit reaches those same structure identities.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4312,15 +4315,16 @@
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PREREGISTRATION",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL",
-            "EVID-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW",
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "ALL_PAIR_OBSERVATION_VALID_COLOCALIZATION_MISMATCH_IDENTIFIED",
-          "statement": "Observer identifiability is valid in V3; the new issue is scientific target-population identifiability: a claim about Learning-capable heritable structure was tested over many structures that are structurally incapable of the minimum current learning route. A separate reacquisition diagnostic is admitted before any conditional Selection qualification.",
+          "status": "ALL_PAIR_AND_BRANCH_OBSERVATION_VALID_CREDIT_SOURCE_MISMATCH_IDENTIFIED",
+          "statement": "Balanced all-pair observation and branch mechanics are valid. The next identifiable intervention is upstream of B2-B4: change only the existing eligibility source and ask whether primary+heredity pairs acquire A/B persistent-write opportunity before paying exact-branch cost.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4358,12 +4362,13 @@
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-BATCH-QUANTIZATION-OBSERVER-REVIEW",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PREREGISTRATION",
             "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL",
-            "EVID-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW",
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW"
           ],
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.349 valid all-pair panel removes pair-undercoverage as an explanation. P1 and P2 each contain a fresh primary+exact-heredity pair, while 35/96 designated side tasks complete branches, yet no pair has A/B aligned Learning→fitness mediation. The main open problem is structure-level co-localization of persistent Learning routes with reproductive leverage; no rerun or mechanism admission is authorized."
+      "note": "v0.350 zero-Simulation source review identifies diffuse local-activity credit as the next discriminating layer after v0.349 valid all-pair non-support. Static eligible→policy reachability remains diagnostic-only. Existing sampled-policy causal ancestry is admitted only as a fresh study-local eligibility-source diagnostic; no new mechanism, Selection qualification, rerun or correlated mutation is authorized."
     }
   ],
   "mechanism_proposals": [
