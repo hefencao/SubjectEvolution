@@ -1,0 +1,20 @@
+{
+  "schema": "se-fresh-seed-audit-v1",
+  "audit_head": "d1b570192edc057294b459a3811c9f1d1f9848c5",
+  "structure_seeds": [98601, 98602],
+  "world_seeds": [98701, 98702, 98703, 98704, 98705, 98706, 98707, 98708],
+  "assignment_seeds": [98801, 98802, 98803, 98804, 98805, 98806, 98807, 98808],
+  "replacement_seeds": [98901, 98902, 98903, 98904, 98905, 98906, 98907, 98908],
+  "mediation_pair_sample_seeds": [99001, 99002],
+  "candidate_seeds": [98601, 98602, 98701, 98702, 98703, 98704, 98705, 98706, 98707, 98708, 98801, 98802, 98803, 98804, 98805, 98806, 98807, 98808, 98901, 98902, 98903, 98904, 98905, 98906, 98907, 98908, 99001, 99002],
+  "collisions": [],
+  "all_candidate_seeds_unused": true,
+  "method": "Single-pass exact alphanumeric-token scan over all Git-tracked authority at clean d1b57019 plus project-external SubjectEvolution-results JSON/MD/TXT/LOG files <=8MB; path existence checked separately.",
+  "false_positive_hash_substrings_excluded": true,
+  "new_study_absent_before_creation": true,
+  "new_result_root_absent": true,
+  "future_runner_log_dir_absent": true,
+  "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_selection_integrated_colocalization_v1",
+  "future_runner_log_dir": "/tmp/subjectevolution_v0334_execution",
+  "historical_seed_reuse_authorized": false
+}

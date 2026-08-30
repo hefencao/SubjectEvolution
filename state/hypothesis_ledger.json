@@ -4124,13 +4124,13 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_INTEGRATED_STRUCTURE_ACF_EXACT_FIRST_WRITE_COLOCALIZATION_PREREGISTRATION_REQUIRED",
+      "status": "ACTIVE_INTEGRATED_SELECTION_COLOCALIZATION_TARGET_FROZEN_EXECUTION_PENDING",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "INTEGRATED_DESIGN_ADMITTED_ALL_BLOCK_PRIMARY_MEDIATION_OPPORTUNITY_NONCENSORING",
+          "status": "FRESH_INTEGRATED_TARGET_ALL_BLOCK_PRIMARY_MEDIATION_OPPORTUNITY_NONCENSORING_FROZEN",
           "statement": "V5 shows natural first-write mediation opportunities recur, while v0.332 preserves all randomized world blocks in primary ACF and treats generation>=1 structure-lineage branch opportunity only as a claim gate/sidecar. Remaining exposure question belongs to the fresh integrated panel, not post-treatment sample selection.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4162,14 +4162,15 @@
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V4-PREINTENT-HASH-SURFACE-AUDIT",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PREREGISTRATION",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PANEL",
-            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW",
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_STRUCTURE_HEREDITY_AND_LEARNING_FITNESS_OWNERS_ADEQUATE_FOR_INTEGRATED_DESIGN",
+          "status": "FRESH_INTEGRATED_TARGET_EXISTING_STRUCTURE_HEREDITY_AND_EXACT_BRANCH_OWNERS_FROZEN_NO_NEW_RUNTIME_MECHANISM",
           "statement": "Source audit finds no missing runtime owner: natural structure replay/heredity/H0 replacement, stable treatment lineage, owner-lifetime learned writes, trusted clone, policy/world and accepted reproduction are already present. Integration is study-level causal instrumentation.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4199,14 +4200,15 @@
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V4-PREINTENT-HASH-SURFACE-AUDIT",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PREREGISTRATION",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PANEL",
-            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW",
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "VALUE_NEUTRAL_STRUCTURE_ORIENTED_MEDIATION_NO_DESIGNER_POSITIVE_FITNESS_DIRECTION",
+          "status": "VALUE_NEUTRAL_STRUCTURE_ORIENTED_INTEGRATED_TARGET_FROZEN_NO_DESIGNER_FITNESS_DIRECTION",
           "statement": "Integrated witness direction is oriented only by frozen structure pair identity and randomized ACF sign; V5 mixed B4 directions are preserved. No correct Action, reward or positive reproduction target is introduced.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4236,14 +4238,15 @@
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V4-PREINTENT-HASH-SURFACE-AUDIT",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PREREGISTRATION",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PANEL",
-            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW",
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_HOLD_FRESH_SAME_PAIR_ACF_HEREDITY_LEARNING_COLOCALIZATION_REQUIRED",
+          "status": "SELECTION_HOLD_INTEGRATED_TARGET_EXECUTION_PENDING",
           "statement": "Selection is not yet qualified. A fresh same-pair integrated panel must jointly establish randomized structure ACF recurrence, exact identity-heredity contribution and structure-oriented exact first-write Learning→fitness recurrence across independent cohorts/panels.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4276,14 +4279,15 @@
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V4-PREINTENT-HASH-SURFACE-AUDIT",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PREREGISTRATION",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PANEL",
-            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW",
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "INTEGRATED_COLOCALIZATION_ESTIMAND_SOURCE_IDENTIFIED_PREREGISTRATION_REQUIRED",
+          "status": "INTEGRATED_COLOCALIZATION_TARGET_FROZEN_44_SOURCE_IDENTITIES_17_OF_17_PREFLIGHT",
           "statement": "The identifiable next estimand separates primary all-block randomized ACF from non-censoring exact first-write mediation and forbids historical evidence stitching. Numeric budget/horizon/pair scope remain to be frozen prospectively in a fresh preregistration.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4313,12 +4317,13 @@
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V4-PREINTENT-HASH-SURFACE-AUDIT",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PREREGISTRATION",
             "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PANEL",
-            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW"
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW",
+            "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.332 simulation=0 source review admits a fresh hierarchical Selection co-localization family. Historical v0.313 whole-life Learning-cut DeltaL_H negative remains frozen; V5 event-level mediation is a distinct qualified causal contribution. Next target must keep all randomized ACF blocks ITT, compare H1 exact identity vs H0 functional-neutral heredity, and predeclare generation>=1 per-pair/per-side owner-lifetime-first-write exact branches. Same exact pair must co-localize ACF, heredity and structure-oriented B4 mediation across fresh cohorts. Selection/catalytic HOLD."
+      "note": "v0.333 freezes the fresh integrated target prospectively: 32 all-block H1/H0 primary arms at T=256, two RNG-sampled role-neutral pairs per panel with both H1 sides monitored, exact generation>=1 owner-lifetime first-write branch, structure-oriented B4 alignment, 17/17 no-Simulation preflight. Selection/catalytic remain HOLD until separate execution."
     }
   ],
   "mechanism_proposals": [

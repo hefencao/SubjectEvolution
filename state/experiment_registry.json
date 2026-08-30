@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -10608,6 +10608,303 @@
       "development_seeds": [],
       "fresh_seeds": [],
       "next_experiment_ids": []
+    },
+    {
+      "id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION",
+      "type": "EXPERIMENT",
+      "status": "PREREGISTERED_FRESH_INTEGRATED_SELECTION_COLOCALIZATION_TARGET_NO_EXECUTION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze a fresh hierarchical Selection qualification that keeps randomized natural-structure descendant-fitness ACF all-block ITT primary, compares exact identity heredity H1 against functional-neutral H0, and nests prospectively sampled generation>=1 exact first-write same-owner Learning→fitness branches on the same randomized structure pairs without historical evidence stitching or post-treatment censoring.",
+      "parent_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW",
+      "source_doc": "docs/迭代/v0.333_integrated_Selection_colocalization资格预注册.md",
+      "stop_conditions": [
+        "Preregistration Simulation runs=0; formal 32-arm execution is a separate governed unit from the target-freeze commit.",
+        "Do not modify any of the 44 target source identities after freeze; target/source drift fails closed.",
+        "Do not reuse or reassess v0.313 974xx..977xx or V5 985xx raw, pair identities, witness directions, rates or timing.",
+        "All eight predeclared world blocks remain in primary ACF ITT; mediation opportunity/no-witness never censors primary blocks.",
+        "Do not replace the prospectively sampled two pairs per panel, skip an unbranchable earliest side event, extend T=256, add rescue seeds or relax gate after outcomes.",
+        "Do not introduce acquired learned-state heredity, reproduction-specific reward/value/selector or shared-runtime neural mechanism."
+      ],
+      "support_conditions": [
+        "Fresh 28-seed exact-token audit at clean d1b57019 has zero Git/external-results collisions; result root and future runner log-dir were absent.",
+        "Primary geometry is inherited from pre-existing Selection identifiability design: two independent structure panels, four world blocks each, A/B reciprocal assignments, T=256, 24 founders, H1/H0 only, yielding 32 primary arms.",
+        "Independent pair-sampling seeds prospectively select exactly two of twelve role-neutral pairs per panel: P1 (2,3)/(18,19), P2 (2,3)/(20,21); both sides are monitored.",
+        "H1 source itself is the learned path; at most four scoped neutral continuations per H1 arm bound branch cost without duplicating learned trajectories.",
+        "Study-local synthetic/mechanical suite passes 17/17 without Simulation, including all-block non-censoring, whole-tick recovered-write coverage, structure-oriented direction and fail-closed mechanics."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "protocol": {
+        "mode": "fresh-randomized-structure-heredity-exact-first-write-selection-colocalization-preregistration",
+        "parent_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW",
+        "runtime_baseline_version": "0.263.0",
+        "target_path": "studies/d1z_subject_vm_selection_integrated_colocalization_v1/target.json",
+        "target_identity": "1fad7f2bbbd1af5cdd7ec7c3e77616c65eddb21f3dc32df5f88392b73394789f",
+        "target_file_sha256": "983c661b90efe14d923de376f66bb5c7b85b1baf42f74beb8dfb134105cbabcc",
+        "source_identity_count": 44,
+        "fresh_seed_groups": {
+          "structure": [
+            98601,
+            98602
+          ],
+          "world": [
+            98701,
+            98702,
+            98703,
+            98704,
+            98705,
+            98706,
+            98707,
+            98708
+          ],
+          "assignment": [
+            98801,
+            98802,
+            98803,
+            98804,
+            98805,
+            98806,
+            98807,
+            98808
+          ],
+          "replacement": [
+            98901,
+            98902,
+            98903,
+            98904,
+            98905,
+            98906,
+            98907,
+            98908
+          ],
+          "mediation_pair_sample": [
+            99001,
+            99002
+          ]
+        },
+        "fresh_seed_count": 28,
+        "fresh_seed_collisions": 0,
+        "structure_panels": {
+          "P1": 98601,
+          "P2": 98602
+        },
+        "blocks": [
+          {
+            "id": "P1A1",
+            "panel": "P1",
+            "cohort": "A",
+            "world_seed": 98701,
+            "assignment_seed": 98801,
+            "replacement_seed": 98901
+          },
+          {
+            "id": "P1A2",
+            "panel": "P1",
+            "cohort": "A",
+            "world_seed": 98702,
+            "assignment_seed": 98802,
+            "replacement_seed": 98902
+          },
+          {
+            "id": "P1B1",
+            "panel": "P1",
+            "cohort": "B",
+            "world_seed": 98703,
+            "assignment_seed": 98803,
+            "replacement_seed": 98903
+          },
+          {
+            "id": "P1B2",
+            "panel": "P1",
+            "cohort": "B",
+            "world_seed": 98704,
+            "assignment_seed": 98804,
+            "replacement_seed": 98904
+          },
+          {
+            "id": "P2A1",
+            "panel": "P2",
+            "cohort": "A",
+            "world_seed": 98705,
+            "assignment_seed": 98805,
+            "replacement_seed": 98905
+          },
+          {
+            "id": "P2A2",
+            "panel": "P2",
+            "cohort": "A",
+            "world_seed": 98706,
+            "assignment_seed": 98806,
+            "replacement_seed": 98906
+          },
+          {
+            "id": "P2B1",
+            "panel": "P2",
+            "cohort": "B",
+            "world_seed": 98707,
+            "assignment_seed": 98807,
+            "replacement_seed": 98907
+          },
+          {
+            "id": "P2B2",
+            "panel": "P2",
+            "cohort": "B",
+            "world_seed": 98708,
+            "assignment_seed": 98808,
+            "replacement_seed": 98908
+          }
+        ],
+        "mediation_pair_sample_seeds": {
+          "P1": 99001,
+          "P2": 99002
+        },
+        "mediation_pair_ordinals": {
+          "P1": [
+            1,
+            9
+          ],
+          "P2": [
+            1,
+            10
+          ]
+        },
+        "mediation_pairs": {
+          "P1": [
+            [
+              2,
+              3
+            ],
+            [
+              18,
+              19
+            ]
+          ],
+          "P2": [
+            [
+              2,
+              3
+            ],
+            [
+              20,
+              21
+            ]
+          ]
+        },
+        "panel_ticks": 256,
+        "initial_entities": 24,
+        "max_entities": 64,
+        "thought_event_capacity_per_subject": 64,
+        "thought_event_retention_ticks": 48,
+        "primary_arm_count": 32,
+        "max_neutral_branches_per_H1_arm": 4,
+        "preregistration_simulation_runs": 0,
+        "synthetic_and_finalization_tests_passed": 17,
+        "shared_runtime_change": false,
+        "new_neural_capability": false,
+        "observer_feedback_to_subject": false,
+        "designer_fitness_or_reward": false,
+        "primary_selection_contract": {
+          "cells": [
+            "H1",
+            "H0"
+          ],
+          "ordinary_learning_enabled_both_cells": true,
+          "fitness_endpoint": "generation>=1 parent accepted reproduction within ticks 1..256 by randomized founder treatment structure lineage",
+          "C_H1": "reciprocal-assignment average structure contrast under exact identity heredity",
+          "C_H0": "reciprocal-assignment average under functional-neutral identity replacement",
+          "DeltaH": "C_H1-C_H0",
+          "all_predeclared_blocks_in_primary_ITT": true,
+          "mediation_opportunity_primary_censor": false,
+          "world_block_independent_unit": true,
+          "within_world_pairs_clustered": true
+        },
+        "mediation_contract": {
+          "pair_scope": "exactly two prospectively RNG-sampled role-neutral pairs per panel; both sides in every H1 trajectory",
+          "owner_key": "stable entity_id + subject_id",
+          "owner_generation_min": 1,
+          "anchor": "earliest selected-side owner-lifetime first learned write with exact inherited H1 structure identity",
+          "no_skip_unbranchable_first_event": true,
+          "same_tick_treated_set": "all qualifying same-side lifetime-first-write owners",
+          "outside_side_same_tick_writes_neutralized": false,
+          "whole_tick_accounting_recovered_owner_coverage_required": true,
+          "learned_path": "unchanged H1 primary source",
+          "neutral_path": "trusted clone plus treated learned-array rollback only",
+          "future_learning_enabled_both_paths": true,
+          "phase_correct_positive_allowlist_preintent": true,
+          "B2": "first global canonical-intent divergence subset of treated owners",
+          "B3": "same B2 owner reproduction-relevant state difference",
+          "B4": "same B2 owner exact accepted reproduction difference within T=256",
+          "opportunity_or_no_witness_never_censors_primary": true
+        },
+        "structure_oriented_mediation": {
+          "pair_orientation": "S1<S2 frozen index order",
+          "owner_orientation": "S1=+1; S2=-1",
+          "branch_B4_direction": "learned accepted/neutral not=+1; neutral accepted/learned not=-1",
+          "M": "owner_orientation * branch_B4_direction",
+          "witness_alignment": "sign(M)==sign(C_H1 cohort)",
+          "designer_positive_fitness_direction_assumed": false
+        },
+        "qualification_contract": {
+          "same_exact_pair_across_all_gates": true,
+          "primary_acf_recurrence": "A/B C_H1 nonzero same sign",
+          "identity_heredity_contribution": "A/B DeltaH nonzero aligned with C_H1",
+          "exact_learning_fitness_colocalization": "A/B each have >=1 valid aligned generation>=1 B0-B4 witness for same sampled pair",
+          "branch_mechanical_invalidity": "INVALID_FAIL_CLOSED integrated panel",
+          "mediation_no_opportunity_or_no_witness": "VALID_NON_SUPPORT_NO_PRIMARY_CENSOR",
+          "panel_support": "each independent structure panel has >=1 fully integrated identified sampled pair",
+          "overall": "P1 and P2 supported with zero invalid blocks/branches",
+          "historical_effect_threshold": null
+        },
+        "historical_boundary": {
+          "v0313_chronic_DeltaL_H": "FROZEN_NEGATIVE_0_OF_24_NO_REASSESSMENT",
+          "v0331_V5": "PARENT_EVIDENCE_ONLY_NO_RAW_OR_WITNESS_REUSE",
+          "treatment_equivalence": false,
+          "acquired_learned_state_heredity": false
+        },
+        "execution_contract": {
+          "primary_arm_process_isolation": true,
+          "max_workers_allowed": [
+            0,
+            16
+          ],
+          "max_workers_zero_semantics": "auto bounded by 16 and job count",
+          "worker_count_scientific_identity": false,
+          "first_child_failure_fail_closed": true,
+          "partial_resume_or_rerun": false,
+          "runner_assesses_science": false,
+          "independent_raw_only_assessment": true,
+          "single_use_assessment": true,
+          "result_subdir": "subject_vm_selection_integrated_colocalization_v1"
+        },
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_selection_integrated_colocalization_v1",
+        "result_root_absent_at_preregistration": true,
+        "future_runner_log_dir": "/tmp/subjectevolution_v0334_execution",
+        "future_runner_log_dir_absent_at_preregistration": true,
+        "selection_gate_status": "HOLD_INTEGRATED_TARGET_FROZEN_EXECUTION_PENDING",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "EXECUTE_FRESH_INTEGRATED_SELECTION_COLOCALIZATION_QUALIFICATION"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-PREREGISTRATION"
+      ],
+      "result_summary": "Fresh integrated Selection co-localization target frozen with 44 source identities, 28 collision-free seed owners, 32 all-block H1/H0 primary arms at T=256 and prospectively sampled 2/12-pair mediation sidecars per panel. Synthetic/mechanical 17/17, Simulation=0. Selection/catalytic remain HOLD pending separate formal execution.",
+      "development_seeds": [],
+      "fresh_seeds": [
+        98701,
+        98702,
+        98703,
+        98704,
+        98705,
+        98706,
+        98707,
+        98708
+      ]
     }
   ]
 }

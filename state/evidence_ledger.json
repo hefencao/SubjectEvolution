@@ -5570,6 +5570,37 @@
         "EVID-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW",
         "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-OWNER-REVIEW"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION",
+      "class": "PREREGISTRATION",
+      "status": "FROZEN_FRESH_INTEGRATED_SELECTION_COLOCALIZATION_TARGET_NO_EXECUTION",
+      "summary": "Fresh target freezes all-block randomized H1/H0 structure fitness plus prospectively sampled same-pair generation>=1 exact-first-write mediation. 44 source identities, 28 unused seed owners, 32 primary arms, T=256, 17/17 synthetic/mechanical, Simulation=0.",
+      "artifacts": [
+        "docs/迭代/v0.333_integrated_Selection_colocalization资格预注册.md",
+        "studies/d1z_subject_vm_selection_integrated_colocalization_v1/target.json",
+        "studies/d1z_subject_vm_selection_integrated_colocalization_v1/README.md",
+        "studies/d1z_subject_vm_selection_integrated_colocalization_v1/fresh_seed_audit.json"
+      ],
+      "target_identity": "1fad7f2bbbd1af5cdd7ec7c3e77616c65eddb21f3dc32df5f88392b73394789f",
+      "target_file_sha256": "983c661b90efe14d923de376f66bb5c7b85b1baf42f74beb8dfb134105cbabcc",
+      "source_identity_count": 44,
+      "simulation_runs": 0,
+      "synthetic_and_finalization_tests_passed": 17,
+      "fresh_seed_count": 28,
+      "primary_arm_count": 32,
+      "mediation_pairs_per_panel": 2,
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_selection_integrated_colocalization_v1",
+      "result_root_absent_at_preregistration": true,
+      "selection_qualification": false,
+      "catalytic_qualification": false,
+      "claim_boundary": "Preregistration only; no Selection result before separate execution/assessment, no reinterpretation of v0.313 chronic DeltaL_H, no V5 raw reuse, no acquired-state heredity or designer reward/fitness.",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW",
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PANEL",
+        "EVID-SUBJECT-NN-SELECTION-JOINT-MEDIATION-2X2-QUALIFICATION-PANEL"
+      ]
     }
   ]
 }

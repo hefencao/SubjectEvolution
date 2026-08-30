@@ -1,0 +1,15 @@
+{
+  "study_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION",
+  "evidence_class": "QUALIFICATION",
+  "parent_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW",
+  "runtime_baseline_version": "0.263.0",
+  "simulation_runs_in_preregistration": 0,
+  "shared_runtime_change": false,
+  "new_neural_mechanism": false,
+  "primary_arm_count": 32,
+  "panel_ticks": 256,
+  "mediation_pairs_per_panel": 2,
+  "mediation_pair_sampling": "independent outcome-blind preregistered RNG without replacement from 12 role-neutral pairs",
+  "selection_gate_before_execution": "HOLD",
+  "catalytic_gate_before_execution": "HOLD"
+}

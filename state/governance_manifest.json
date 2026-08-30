@@ -66,14 +66,14 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW",
-    "type": "CONTRACT_AUDIT",
-    "status": "COMPLETE_SOURCE_REVIEW_HIERARCHICAL_STRUCTURE_ACF_EXACT_FIRST_WRITE_COLOCALIZATION_PREREGISTRATION_ALLOWED",
-    "purpose": "Zero-simulation source review preserves the frozen v0.313 chronic-Learning necessity negative and admits a distinct fresh hierarchical Selection estimand: all-block randomized structure ACF with H1/H0 identity heredity plus same-pair generation>=1 structure-oriented exact first-write Learning→fitness mediation gates. No new mechanism; Selection/catalytic HOLD."
+    "id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION",
+    "type": "EXPERIMENT",
+    "status": "PREREGISTERED_FRESH_INTEGRATED_SELECTION_COLOCALIZATION_TARGET_NO_EXECUTION",
+    "purpose": "Fresh target frozen for all-block randomized H1/H0 structure fitness plus same-pair generation>=1 exact-first-write Learning→fitness co-localization; formal execution is a separate governed unit. Selection/catalytic HOLD."
   },
-  "active_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.332_Selection_integrated_colocalization_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.333_integrated_Selection_colocalization资格预注册.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -296,7 +296,8 @@
     "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V4-PREINTENT-HASH-SURFACE-AUDIT",
     "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PREREGISTRATION",
     "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PANEL",
-    "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW"
+    "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW",
+    "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-PREREGISTRATION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

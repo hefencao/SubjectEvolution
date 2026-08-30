@@ -3226,6 +3226,17 @@
       ],
       "source_doc": "docs/迭代/v0.332_Selection_integrated_colocalization_source-first审查.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-PREREGISTRATION",
+      "status": "PREREGISTRATION_COMPLETE_INTEGRATED_SELECTION_COLOCALIZATION_EXECUTION_SEPARATE_UNIT",
+      "decision": "Freeze fresh integrated target 1fad7f2bbbd1af5cdd7ec7c3e77616c65eddb21f3dc32df5f88392b73394789f: 2 structure panels, 8 independent world blocks, reciprocal A/B, H1/H0 ordinary-Learning cells, 32 primary arms at T=256; independently sample two role-neutral pairs per panel and monitor both H1 sides for generation>=1 owner-lifetime first-write exact branches. Keep all primary blocks ITT, no skip of earliest side event, no historical pair/witness selection, no chronic DeltaL_H reinterpretation. Simulation=0. Formal execution only from this freeze commit with --max-workers 0 or 16, no partial resume/rerun and one raw-only assessment after mechanical completeness. Selection/catalytic remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW"
+      ],
+      "source_doc": "docs/迭代/v0.333_integrated_Selection_colocalization资格预注册.md",
+      "next_experiment_ids": []
     }
   ]
 }
