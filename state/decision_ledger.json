@@ -3237,6 +3237,17 @@
       ],
       "source_doc": "docs/迭代/v0.333_integrated_Selection_colocalization资格预注册.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-EXECUTION-HALTED",
+      "status": "EXECUTION_HALTED_MECHANICAL_OBSERVER_LIFECYCLE_REVIEW_REQUIRED_FRESH_TARGET_ONLY",
+      "decision": "The sole v0.333 integrated Selection run halted before any final arm/report because the preregistered H1 whole-tick recovered-writer coverage gate rejects legitimate write->same-tick-death lifecycle: accounting is recorded during ordinary activation, then death clears the written SubjectVM row before step-return recovery. Do not assessor, resume, rerun, inspect partial science or relax this target. Retire 986xx-990xx. Next unit is zero-simulation observer-lifecycle source review; any repair requires a fresh target/result root. Selection/catalytic remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-EXECUTION-HALTED",
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-PREREGISTRATION"
+      ],
+      "source_doc": "docs/迭代/v0.334_integrated_Selection_colocalization执行中止与write-death观察边界.md",
+      "next_experiment_ids": []
     }
   ]
 }

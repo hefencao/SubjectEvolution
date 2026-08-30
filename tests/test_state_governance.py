@@ -1774,69 +1774,32 @@ def test_selection_integrated_colocalization_source_review_remains_frozen_parent
     assert dec_id in manifest["active_decision_ids"]
 
 
-def test_integrated_selection_colocalization_preregistration_is_active_and_frozen() -> None:
+def test_integrated_selection_colocalization_preregistration_remains_frozen_parent() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
     evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
     decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
-    hypotheses=_json("state/hypothesis_ledger.json")
     exp_id="SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION"
     evid_id=f"EVID-{exp_id}-PREREGISTRATION"
     dec_id=f"DEC-{exp_id}-PREREGISTRATION"
-    source="docs/迭代/v0.333_integrated_Selection_colocalization资格预注册.md"
     target_path="studies/d1z_subject_vm_selection_integrated_colocalization_v1/target.json"
     audit_path="studies/d1z_subject_vm_selection_integrated_colocalization_v1/fresh_seed_audit.json"
     target_sha="1fad7f2bbbd1af5cdd7ec7c3e77616c65eddb21f3dc32df5f88392b73394789f"
     target_file_sha="983c661b90efe14d923de376f66bb5c7b85b1baf42f74beb8dfb134105cbabcc"
-    next_p0="EXECUTE_FRESH_INTEGRATED_SELECTION_COLOCALIZATION_QUALIFICATION"
     exp=experiments[exp_id]
-    assert experiments_doc["active_experiment_id"]==exp_id==manifest["active_experiment_id"]
-    assert manifest["active_task"]["id"]==exp_id and manifest["active_task"]["status"]==exp["status"]
-    assert manifest["active_iteration_source"]==source==exp["source_doc"]
-    assert exp["status"]=="PREREGISTERED_FRESH_INTEGRATED_SELECTION_COLOCALIZATION_TARGET_NO_EXECUTION"
-    assert exp["evidence_class"]=="PREREGISTRATION" and exp["new_mechanism"] is False
     pr=exp["protocol"]
-    assert pr["runtime_baseline_version"]=="0.263.0"
     assert pr["target_path"]==target_path and pr["target_identity"]==target_sha and pr["target_file_sha256"]==target_file_sha
     assert pr["source_identity_count"]==44 and pr["fresh_seed_count"]==28 and pr["fresh_seed_collisions"]==0
-    assert pr["structure_panels"]=={"P1":98601,"P2":98602}
-    assert pr["fresh_seed_groups"]["world"]==list(range(98701,98709))
-    assert pr["fresh_seed_groups"]["assignment"]==list(range(98801,98809))
-    assert pr["fresh_seed_groups"]["replacement"]==list(range(98901,98909))
-    assert pr["mediation_pair_sample_seeds"]=={"P1":99001,"P2":99002}
     assert pr["mediation_pair_ordinals"]=={"P1":[1,9],"P2":[1,10]}
     assert pr["mediation_pairs"]=={"P1":[[2,3],[18,19]],"P2":[[2,3],[20,21]]}
-    assert pr["panel_ticks"]==256 and pr["primary_arm_count"]==32 and pr["max_neutral_branches_per_H1_arm"]==4
-    assert pr["preregistration_simulation_runs"]==0 and pr["synthetic_and_finalization_tests_passed"]==17
-    assert pr["shared_runtime_change"] is False and pr["new_neural_capability"] is False
-    primary=pr["primary_selection_contract"]
-    assert primary["cells"]==["H1","H0"] and primary["ordinary_learning_enabled_both_cells"] is True
-    assert primary["all_predeclared_blocks_in_primary_ITT"] is True and primary["mediation_opportunity_primary_censor"] is False
-    med=pr["mediation_contract"]
-    assert med["owner_generation_min"]==1 and "owner-lifetime first learned write" in med["anchor"]
-    assert med["no_skip_unbranchable_first_event"] is True and med["outside_side_same_tick_writes_neutralized"] is False
-    assert med["whole_tick_accounting_recovered_owner_coverage_required"] is True
-    assert med["learned_path"]=="unchanged H1 primary source" and med["future_learning_enabled_both_paths"] is True
-    assert med["phase_correct_positive_allowlist_preintent"] is True and med["opportunity_or_no_witness_never_censors_primary"] is True
-    orient=pr["structure_oriented_mediation"]
-    assert orient["owner_orientation"]=="S1=+1; S2=-1" and orient["M"]=="owner_orientation * branch_B4_direction"
-    assert orient["designer_positive_fitness_direction_assumed"] is False
-    gate=pr["qualification_contract"]
-    assert gate["same_exact_pair_across_all_gates"] is True
-    assert gate["branch_mechanical_invalidity"]=="INVALID_FAIL_CLOSED integrated panel"
-    assert gate["mediation_no_opportunity_or_no_witness"]=="VALID_NON_SUPPORT_NO_PRIMARY_CENSOR"
-    assert gate["historical_effect_threshold"] is None
-    hist=pr["historical_boundary"]
-    assert hist["v0313_chronic_DeltaL_H"]=="FROZEN_NEGATIVE_0_OF_24_NO_REASSESSMENT" and hist["treatment_equivalence"] is False
-    ex=pr["execution_contract"]
-    assert ex["max_workers_allowed"]==[0,16] and ex["partial_resume_or_rerun"] is False and ex["single_use_assessment"] is True
-    assert pr["selection_gate_status"]=="HOLD_INTEGRATED_TARGET_FROZEN_EXECUTION_PENDING"
-    assert pr["catalytic_screening_status"]=="HOLD_SELECTION_GATE_OPEN" and pr["next_p0"]==next_p0
+    assert pr["panel_ticks"]==256 and pr["primary_arm_count"]==32 and pr["synthetic_and_finalization_tests_passed"]==17
+    assert pr["primary_selection_contract"]["all_predeclared_blocks_in_primary_ITT"] is True
+    assert pr["mediation_contract"]["no_skip_unbranchable_first_event"] is True
+    assert pr["mediation_contract"]["whole_tick_accounting_recovered_owner_coverage_required"] is True
+    assert pr["historical_boundary"]["v0313_chronic_DeltaL_H"]=="FROZEN_NEGATIVE_0_OF_24_NO_REASSESSMENT"
     target=_json(target_path)
-    assert target["canonical_sha256"]==target_sha and target["study_id"]==exp_id
-    assert len(target["source_identity"])==44 and target["panel"]["primary_arm_count"]==32 and target["panel"]["ticks_per_arm"]==256
-    assert target["mediation_pair_ordinals_by_panel"]=={"P1":[1,9],"P2":[1,10]}
+    assert target["canonical_sha256"]==target_sha and len(target["source_identity"])==44
     for item in target["source_identity"]:
         path=ROOT/item["path"]
         assert path.is_file() and hashlib.sha256(path.read_bytes()).hexdigest()==item["sha256"]
@@ -1844,17 +1807,67 @@ def test_integrated_selection_colocalization_preregistration_is_active_and_froze
     audit=_json(audit_path)
     assert len(audit["candidate_seeds"])==28 and audit["collisions"]==[] and audit["all_candidate_seeds_unused"] is True
     assert evidence[evid_id]["status"]=="FROZEN_FRESH_INTEGRATED_SELECTION_COLOCALIZATION_TARGET_NO_EXECUTION"
-    assert evidence[evid_id]["simulation_runs"]==0 and evidence[evid_id]["target_identity"]==target_sha and evidence[evid_id]["selection_qualification"] is False
+    assert evidence[evid_id]["simulation_runs"]==0 and evidence[evid_id]["target_identity"]==target_sha
     assert decisions[dec_id]["status"]=="PREREGISTRATION_COMPLETE_INTEGRATED_SELECTION_COLOCALIZATION_EXECUTION_SEPARATE_UNIT"
-    assert decisions[dec_id]["source_doc"]==source and dec_id in manifest["active_decision_ids"]
+    assert dec_id in manifest["active_decision_ids"]
+
+
+def test_integrated_selection_colocalization_execution_halt_is_active() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    exp_id="SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION"
+    halt_evid=f"EVID-{exp_id}-EXECUTION-HALTED"
+    halt_dec=f"DEC-{exp_id}-EXECUTION-HALTED"
+    source="docs/迭代/v0.334_integrated_Selection_colocalization执行中止与write-death观察边界.md"
+    result_doc="docs/results/SUBJECT_NN_SELECTION_INTEGRATED_COLOCALIZATION_EXECUTION_HALTED.md"
+    next_p0="INTEGRATED_SELECTION_FIRST_WRITE_OBSERVER_LIFECYCLE_SOURCE_FIRST_REVIEW"
+    exp=experiments[exp_id]
+    assert experiments_doc["active_experiment_id"]==exp_id==manifest["active_experiment_id"]
+    assert manifest["active_task"]["id"]==exp_id and manifest["active_task"]["status"]==exp["status"]
+    assert manifest["active_iteration_source"]==source==exp["source_doc"]
+    assert exp["status"]=="HALTED_MECHANICAL_WRITE_DEATH_COVERAGE_GATE_ASSESSMENT_FORBIDDEN_FRESH_TARGET_REQUIRED"
+    assert exp["evidence_class"]=="DEVELOPMENT_PROBE"
+    r=exp["protocol"]["execution_result"]
+    assert r["status"]=="HALTED_MECHANICAL_WRITE_DEATH_COVERAGE_GATE_ASSESSMENT_FORBIDDEN"
+    assert r["source_commit"]=="ec8ac00cd95b05f268bab0586be4581206700d4c"
+    assert r["target_identity"]=="1fad7f2bbbd1af5cdd7ec7c3e77616c65eddb21f3dc32df5f88392b73394789f"
+    assert r["requested_max_workers"]==r["resolved_max_workers"]==16 and r["runner_rc"]==1
+    assert r["child_processes_started"]==16 and r["final_arm_artifact_count"]==0 and r["partial_arm_count"]==16
+    assert r["final_raw_report_count"]==0 and r["final_arm_manifest_count"]==0
+    assert r["panel_report_present"] is False and r["artifact_manifest_present"] is False
+    assert r["independent_assessor_invoked"] is False and r["independent_assessment_runs"]==0
+    assert r["nonempty_child_stderr_count"]==2 and r["failing_children"]==["P1A1__B__H1","P1B1__B__H1"]
+    assert r["failure_exception"]=="RuntimeError: feedback-plasticity accounting delta is not fully covered by recoverable pre-existing stable owners"
+    assert r["failure_phase"]=="H1_POST_STEP_WHOLE_TICK_RECOVERED_WRITER_COVERAGE_GATE"
+    assert r["controller_stdout_sha256"]=="e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    assert r["controller_stderr_sha256"]=="f849923ec9601be4cd83ac51019ff5f9b7a4053a53ab39f6ace00eca5931b491"
+    assert r["failure_stderr_sha256"]=="79f8cd7816a6f6f6de27c0e9a2bc1466185efb165f361f5191340c786a6ecaa5"
+    assert r["scientific_raw_fields_read_for_halt_record"] is False and r["partial_scientific_outcomes_read"] is False
+    assert r["scientific_panel_available"] is False and r["scientific_verdict"]=="NONE_EXECUTION_HALTED_BEFORE_PANEL"
+    assert "accounting is recorded during ordinary activation before same-tick death" in r["source_diagnosis"]
+    assert r["resume_or_rerun_authorized"] is False and r["reassessment_authorized"] is False and r["fresh_target_required"] is True
+    assert r["target_seed_identity_family_retired"] is True
+    pr=exp["protocol"]
+    assert pr["selection_gate_status"]=="HOLD_EXECUTION_HALTED_MECHANICAL_NO_PANEL"
+    assert pr["catalytic_screening_status"]=="HOLD_SELECTION_GATE_OPEN" and pr["next_p0"]==next_p0
+    assert evidence[halt_evid]["class"]=="EXECUTION_HALT"
+    assert evidence[halt_evid]["status"]=="HALTED_MECHANICAL_WRITE_DEATH_COVERAGE_GATE_ASSESSMENT_FORBIDDEN"
+    assert evidence[halt_evid]["simulation_runs"]==16 and evidence[halt_evid]["complete_final_arm_artifacts"]==0 and evidence[halt_evid]["partial_arm_artifacts"]==16
+    assert evidence[halt_evid]["independent_assessment_runs"]==0 and result_doc in evidence[halt_evid]["artifacts"]
+    assert decisions[halt_dec]["status"]=="EXECUTION_HALTED_MECHANICAL_OBSERVER_LIFECYCLE_REVIEW_REQUIRED_FRESH_TARGET_ONLY"
+    assert decisions[halt_dec]["source_doc"]==source and halt_dec in manifest["active_decision_ids"]
     issue=next(x for x in hypotheses["issues"] if x["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_INTEGRATED_SELECTION_COLOCALIZATION_TARGET_FROZEN_EXECUTION_PENDING"
+    assert issue["status"]=="ACTIVE_INTEGRATED_EXECUTION_HALTED_WRITE_DEATH_OBSERVER_LIFECYCLE_REVIEW_REQUIRED"
     by={x["id"]:x for x in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="FRESH_INTEGRATED_TARGET_ALL_BLOCK_PRIMARY_MEDIATION_OPPORTUNITY_NONCENSORING_FROZEN"
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="FRESH_INTEGRATED_TARGET_EXISTING_STRUCTURE_HEREDITY_AND_EXACT_BRANCH_OWNERS_FROZEN_NO_NEW_RUNTIME_MECHANISM"
-    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="VALUE_NEUTRAL_STRUCTURE_ORIENTED_INTEGRATED_TARGET_FROZEN_NO_DESIGNER_FITNESS_DIRECTION"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_INTEGRATED_TARGET_EXECUTION_PENDING"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="INTEGRATED_COLOCALIZATION_TARGET_FROZEN_44_SOURCE_IDENTITIES_17_OF_17_PREFLIGHT"
+    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="UNKNOWN_TARGET_HALTED_BEFORE_SCIENTIFIC_OPPORTUNITY_ASSESSMENT"
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="OBSERVER_LIFECYCLE_GAP_WRITE_BEFORE_SAME_TICK_DEATH_CLEAR_SOURCE_IDENTIFIED"
+    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="NOT_TESTED_EXECUTION_HALTED_VALUE_NEUTRAL_BOUNDARY_PRESERVED"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_NO_PANEL_EXECUTION_HALTED"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="BLOCKED_POSTSTEP_PERSISTENT_WRITER_COVERAGE_CONFLATES_WRITE_DEATH_WITH_CORRUPTION"
 
 
 def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:

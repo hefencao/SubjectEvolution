@@ -68,12 +68,12 @@
   "active_task": {
     "id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION",
     "type": "EXPERIMENT",
-    "status": "PREREGISTERED_FRESH_INTEGRATED_SELECTION_COLOCALIZATION_TARGET_NO_EXECUTION",
-    "purpose": "Fresh target frozen for all-block randomized H1/H0 structure fitness plus same-pair generation>=1 exact-first-write Learning→fitness co-localization; formal execution is a separate governed unit. Selection/catalytic HOLD."
+    "status": "HALTED_MECHANICAL_WRITE_DEATH_COVERAGE_GATE_ASSESSMENT_FORBIDDEN_FRESH_TARGET_REQUIRED",
+    "purpose": "Record the sole integrated formal run halted before any final arm/assessment by an H1 observer lifecycle gate that conflates legitimate write->same-tick-death with missing writer coverage. No scientific verdict; source-first observer lifecycle review required."
   },
   "active_experiment_id": "SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.333_integrated_Selection_colocalization资格预注册.md",
+  "active_iteration_source": "docs/迭代/v0.334_integrated_Selection_colocalization执行中止与write-death观察边界.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -297,7 +297,8 @@
     "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PREREGISTRATION",
     "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V5-PANEL",
     "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-REVIEW",
-    "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-PREREGISTRATION"
+    "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-PREREGISTRATION",
+    "DEC-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-EXECUTION-HALTED"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
