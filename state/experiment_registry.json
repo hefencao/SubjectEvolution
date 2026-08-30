@@ -9789,13 +9789,13 @@
     },
     {
       "id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4",
-      "type": "PREREGISTRATION",
-      "status": "PREREGISTERED_V4_REPAIRED_CLONE_FRESH_TARGET_NO_EXECUTION",
-      "evidence_class": "PREREGISTRATION",
+      "type": "EXPERIMENT",
+      "status": "COMPLETE_INVALID_FAIL_CLOSED_PREINTENT_WORLD_DIVERGENCE_SOURCE_AUDIT_REQUIRED",
+      "evidence_class": "DEVELOPMENT_PROBE",
       "new_mechanism": false,
-      "purpose": "Freeze a fresh v4 exact first-write Learning→fitness target on the independently FULL-validated 0.263.0 trusted-clone runtime repair. Scientific B0-B5, 128/256 horizons and value-neutral contract are unchanged from v3; only study/schema, fresh seeds/result root and repaired runtime source identity change. Preregistration runs zero simulations.",
+      "purpose": "Freeze the single-use fresh V4 execution exactly as assessed. The 0.263.0 clone-parity repair clears B1 clone identity in all 12 branch-created seeds, but 8/16 seeds fail closed at INVALID_PREINTENT_WORLD_DIVERGENCE before a valid B2 canonical-intent manifestation. 982xx are retired; a zero-simulation hash-surface source audit is required before any new target.",
       "parent_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3",
-      "source_doc": "docs/迭代/v0.327_clone_parity修复后fresh_exact_branch预注册.md",
+      "source_doc": "docs/迭代/v0.328_exact_first_write_branch_v4_preintent_world_divergence_fail_closed.md",
       "stop_conditions": [
         "Do not modify, resume, rerun or reassess frozen v1/v2/v3 studies or any 979xx/980xx/981xx artifact.",
         "Do not change shared runtime, SubjectVM neural/Learning/value/reward/fitness semantics, B0-B5 or 128/256 horizons in this preregistration unit.",
@@ -9934,14 +9934,108 @@
           "close_failure_keeps_partial_and_forbids_final": true,
           "result_subdir": "subject_vm_exact_first_write_learning_fitness_branch_v4"
         },
-        "selection_gate_status": "HOLD_V4_EXACT_BRANCH_EXECUTION_PENDING",
+        "selection_gate_status": "HOLD_V4_INVALID_PREINTENT_WORLD_DIVERGENCE_SOURCE_AUDIT_REQUIRED",
         "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
-        "next_p0": "EXECUTE_FRESH_EXACT_FIRST_WRITE_BRANCH_LEARNING_FITNESS_MEDIATION_V4"
+        "next_p0": "AUDIT_V4_PREINTENT_WORLD_DIVERGENCE_HASH_SURFACE_ZERO_SIMULATION",
+        "execution_result": {
+          "status": "INVALID_FAIL_CLOSED_PREINTENT_WORLD_DIVERGENCE",
+          "source_commit": "a6b24adb338b9228c1d6d2fdc025acc7084812f0",
+          "target_identity": "9bb66ddc45b7833238ffcaadce95347ce5a55f6f58de2edeb4c2b2f161b3abcc",
+          "target_file_sha256": "ca8ab44f12124c095737509243ecf8b569f6ab79a664c817b7629024a22d8ffd",
+          "requested_max_workers": 16,
+          "resolved_max_workers": 16,
+          "seed_process_isolation": true,
+          "runner_rc": 0,
+          "seed_processes_started": 16,
+          "final_seed_artifact_count": 16,
+          "partial_seed_count": 0,
+          "raw_report_count": 16,
+          "seed_manifest_count": 16,
+          "nonempty_seed_stderr_count": 0,
+          "independent_assessor_invoked": true,
+          "independent_assessment_runs": 1,
+          "assessor_rc": 0,
+          "panel_status": "INVALID_FAIL_CLOSED",
+          "repeatable_across_fresh_cohorts": false,
+          "evaluable_seed_count": 12,
+          "identified_seed_count": 0,
+          "invalid_seed_count": 8,
+          "branch_created_seed_count": 12,
+          "no_first_write_opportunity_count": 4,
+          "status_counts": {
+            "INVALID_PREINTENT_WORLD_DIVERGENCE": 8,
+            "CENSOR_NO_FIRST_WRITE_OPPORTUNITY": 4,
+            "EVALUABLE_NO_CANONICAL_INTENT_DIVERGENCE": 4
+          },
+          "cohorts": {
+            "A": {
+              "seed_count": 8,
+              "evaluable_seed_count": 5,
+              "identified_seed_count": 0,
+              "invalid_seed_count": 4,
+              "supported": false
+            },
+            "B": {
+              "seed_count": 8,
+              "evaluable_seed_count": 7,
+              "identified_seed_count": 0,
+              "invalid_seed_count": 4,
+              "supported": false
+            }
+          },
+          "panel_canonical_sha256": "c033fac928d11d1f95cd61d57b8e371640758041da8147f7bd7e97a5fd7f4012",
+          "panel_file_sha256": "db5e146bcfab4e8be643bbfaf5b14ac5d158afa58e000cbdedd2b583fb757224",
+          "artifact_manifest_canonical_sha256": "b6ceaefa9fb54b45759398f6e5679085b877e8aceb0c334bf77d9c67f78d6414",
+          "artifact_manifest_file_sha256": "4f4e2843ab19a2c33282ed760405f3b5a8a15593a4c1105a69e8159a0fc20bb7",
+          "branch_identity_flags": {
+            "branch_seed_count": 12,
+            "source_clone_exact_true": 12,
+            "learned_clone_exact_true": 12,
+            "neutral_clone_exact_before_intervention_true": 12,
+            "neutral_intervention_scope_exact_true": 12,
+            "neutral_masked_post_intervention_matches_learned_true": 12,
+            "future_learning_enabled_both_branches_true": 12
+          },
+          "preintent_invalid_seeds": [
+            98202,
+            98203,
+            98206,
+            98207,
+            98210,
+            98211,
+            98214,
+            98215
+          ],
+          "preintent_invalid_records": {
+            "98202": 32,
+            "98203": 1,
+            "98206": 1,
+            "98207": 1,
+            "98210": 2,
+            "98211": 1,
+            "98214": 2,
+            "98215": 2
+          },
+          "preceding_raw_projection_equal_for_all_invalid": true,
+          "preceding_projection_fields": [
+            "canonical_intents",
+            "downstream_resolutions",
+            "owners"
+          ],
+          "resume_or_rerun_authorized": false,
+          "reassessment_authorized": false,
+          "horizon_extension_authorized": false,
+          "rescue_seed_authorized": false,
+          "scientific_verdict": "NONE_INVALID_FAIL_CLOSED_BEFORE_B2",
+          "source_audit_required": true,
+          "source_audit_question": "Which _full_checkpoint_state fields outside subject_vm are included by _world_body_sha, and can learned-state intervention legitimately alter latent/diagnostic continuation fields before any canonical-intent/world-body manifestation?"
+        }
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PREREGISTRATION"
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PREREGISTRATION",
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PANEL"
       ],
-      "result_summary": "PREREGISTERED_ONLY; V4 freezes fresh 98201..98216 on repaired runtime 0.263.0, target 4935cfcbd773..., 45 source identities, synthetic/mechanical 21/21, scientific assessor AST exact-equal to v3, simulation=0. No Learning→fitness/Selection/catalytic result exists before separate execution."
+      "result_summary": "V4 single-use execution is mechanically complete (16 final/0 partial; assessor once) but canonical panel is INVALID_FAIL_CLOSED: 8 pre-intent world-hash invalid, 4 no-write censors, 4 evaluable with no canonical-intent divergence; 12 branch seeds all clear repaired clone/intervention B1. No mediation verdict; 982xx retired; zero-simulation _world_body_sha source audit required."
     }
   ]
 }

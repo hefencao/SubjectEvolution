@@ -3167,6 +3167,17 @@
       ],
       "source_doc": "docs/迭代/v0.327_clone_parity修复后fresh_exact_branch预注册.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PANEL",
+      "status": "V4_INVALID_FAIL_CLOSED_PREINTENT_WORLD_DIVERGENCE_SOURCE_AUDIT_REQUIRED",
+      "decision": "Freeze the single-use V4 result exactly as observed: 16/16 mechanically final, repaired clone/intervention B1 true for all 12 branch-created seeds, but 8 seeds fail the preregistered pre-intent world-body equality gate before valid B2 manifestation. Retire 982xx without rerun/reassessment. Next perform a zero-simulation source audit of _world_body_sha/_full_checkpoint_state field ownership and causal timing; do not weaken the frozen gate or exclude fields posthoc. Selection/catalytic remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PANEL",
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PREREGISTRATION"
+      ],
+      "source_doc": "docs/迭代/v0.328_exact_first_write_branch_v4_preintent_world_divergence_fail_closed.md",
+      "next_experiment_ids": []
     }
   ]
 }

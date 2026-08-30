@@ -5322,6 +5322,43 @@
         "EVID-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR",
         "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V3-PANEL"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PANEL",
+      "experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4",
+      "class": "DEVELOPMENT_PROBE",
+      "status": "COMPLETE_INVALID_FAIL_CLOSED_PREINTENT_WORLD_DIVERGENCE",
+      "summary": "Frozen V4 completed 16/16 fresh seed subprocesses with 16 finals, 0 partials, zero seed stderr and runner rc=0. Single-use raw-only assessment returned INVALID_FAIL_CLOSED: 8 INVALID_PREINTENT_WORLD_DIVERGENCE, 4 no-write censors, 4 evaluable/no canonical-intent divergence, 0 identified. All 12 branch-created seeds pass repaired clone/intervention B1 flags.",
+      "artifacts": [
+        "docs/迭代/v0.328_exact_first_write_branch_v4_preintent_world_divergence_fail_closed.md",
+        "docs/results/SUBJECT_NN_EXACT_FIRST_WRITE_BRANCH_V4_INVALID_PREINTENT_WORLD_DIVERGENCE.md",
+        "studies/d1z_subject_vm_exact_first_write_learning_fitness_branch_v4/target.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_exact_first_write_learning_fitness_branch_v4/artifact_manifest.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_exact_first_write_learning_fitness_branch_v4/panel_report.json"
+      ],
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_exact_first_write_learning_fitness_branch_v4",
+      "target_identity": "9bb66ddc45b7833238ffcaadce95347ce5a55f6f58de2edeb4c2b2f161b3abcc",
+      "target_file_sha256": "ca8ab44f12124c095737509243ecf8b569f6ab79a664c817b7629024a22d8ffd",
+      "source_commit": "a6b24adb338b9228c1d6d2fdc025acc7084812f0",
+      "artifact_manifest_canonical_sha256": "b6ceaefa9fb54b45759398f6e5679085b877e8aceb0c334bf77d9c67f78d6414",
+      "artifact_manifest_file_sha256": "4f4e2843ab19a2c33282ed760405f3b5a8a15593a4c1105a69e8159a0fc20bb7",
+      "panel_canonical_sha256": "c033fac928d11d1f95cd61d57b8e371640758041da8147f7bd7e97a5fd7f4012",
+      "panel_report_file_sha256": "db5e146bcfab4e8be643bbfaf5b14ac5d158afa58e000cbdedd2b583fb757224",
+      "simulation_runs": 16,
+      "independent_assessment_runs": 1,
+      "complete_final_seed_artifacts": 16,
+      "partial_seed_artifacts": 0,
+      "evaluable_seed_count": 12,
+      "identified_seed_count": 0,
+      "invalid_seed_count": 8,
+      "branch_created_seed_count": 12,
+      "no_first_write_opportunity_count": 4,
+      "result": "INVALID_FAIL_CLOSED; final=16/16; partial=0; clone/intervention B1 true=12/12 branch seeds; pre-intent world divergence invalid=8/16; no-write censor=4/16; evaluable/no-intent-divergence=4/16; identified=0/16.",
+      "claim_boundary": "Invalid before a valid B2 manifestation. Does not support positive/negative Learning-to-fitness mediation, Selection/catalytic qualification, horizon extension, seed rescue, or 982xx reuse/reassessment. Requires zero-simulation hash-surface source audit.",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SIMULATION-CLONE-LAST-KNOWLEDGE-POLICY-PLAN-PARITY-REPAIR"
+      ]
     }
   ]
 }
