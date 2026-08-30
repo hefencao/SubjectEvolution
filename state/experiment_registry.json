@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2",
+  "active_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-REPEATABLE-B0-TO-B4-SOURCE-REVIEW",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -14156,6 +14156,102 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PANEL"
       ],
       "result_summary": "Protocol-exact fresh replication supports sampled-policy primary+exact-heredity+generation1 first-persistent-write co-localization in both independent panels (one identified exact pair per panel, zero invalid blocks). This closes only the B0 opportunity prerequisite; no B2-B4 mediation or Selection qualification. Next is zero-simulation fresh B2-B4 source review; successful pairs cannot be reused."
+    },
+    {
+      "id": "SUBJECT-NN-SAMPLED-POLICY-REPEATABLE-B0-TO-B4-SOURCE-REVIEW",
+      "type": "CONTRACT_AUDIT",
+      "status": "COMPLETE_SOURCE_REVIEW_FRESH_SAMPLED_POLICY_BALANCED_ALL_PAIR_B2_B4_PREREGISTRATION_ALLOWED",
+      "evidence_class": "CONTRACT_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Zero-simulation review after repeatable sampled-policy B0 co-localization. Admit a fresh prospective balanced all-pair exact B2-B4 mediation design using the existing sampled-policy causal eligibility owner, without reusing success pairs or adding neural mechanisms.",
+      "parent_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2",
+      "source_doc": "docs/迭代/v0.356_sampled_policy_repeatable_B0_to_B4_source-first审查.md",
+      "stop_conditions": [
+        "Simulation runs=0; do not rerun/reassess 133xxx or 135xxx sampled-policy prerequisite raw.",
+        "Do not reuse v0.352/v0.355 identified pair identities, structure hashes or world identities as future selectors.",
+        "Do not alter primary H1/H0 estimand, T=256, static-positive fixture, sampled-policy credit semantics or V3/v0.348 branch science.",
+        "Do not assign branch tasks after observing primary outcome; pair-to-arm schedule must freeze prospectively.",
+        "Do not enable correlated motif mutation, latent ownership, designer reward/value, de-novo enrichment or catalytic screening."
+      ],
+      "support_conditions": [
+        "v0.355 protocol-exact replication supports sampled-policy B0 write co-localization in both independent fresh panels with zero invalid blocks.",
+        "v0.348 balanced all-pair schedule prospectively covers all 12 pairs while bounding branch cost.",
+        "V3/v0.349 branch observer/clone/intervention/B2-B4 machinery completed a mechanically valid panel and remains the branch-science parent.",
+        "No new shared-runtime owner is needed: only the existing sampled-policy causal-eligibility configuration differs from the old local-activity integrated panel."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "protocol": {
+        "mode": "repeatable-sampled-policy-B0-to-B4-source-review-only",
+        "simulation_runs_authorized": 0,
+        "historical_raw_reassessment_authorized": false,
+        "shared_runtime_change": false,
+        "new_runtime_mechanism_authorized": false,
+        "frozen_parent_boundary": {
+          "v0355_repeatable_B0_colocalization": true,
+          "v0355_rerun_or_reassessment": false,
+          "v0355_identified_pair_count": 2,
+          "successful_pair_reuse": false,
+          "selection_qualification": false
+        },
+        "candidate_verdicts": {
+          "C0_UPGRADE_V0355_TO_SELECTION": "REJECTED_NO_B2_B4_MEDIATION",
+          "C1_REUSE_V0355_SUCCESS_PAIRS": "REJECTED_OUTCOME_ADAPTIVE_SELECTOR",
+          "C2_THIRD_B0_ONLY_REPLICATION": "REJECTED_PREREG_STOP_AND_PREREQUISITE_ALREADY_REPEATABLE",
+          "C3_LOCAL_VS_SAMPLED_COMPARATOR": "HOLD_NOT_NEXT_P0",
+          "C4_FRESH_SAMPLED_POLICY_BALANCED_ALL_PAIR_B2_B4": "ADMITTED_NEXT_P0",
+          "C5_ALL_PAIRS_ALL_H1_ARMS": "REJECTED_UNNECESSARY_BRANCH_COST",
+          "C6_POST_PRIMARY_BRANCH_ALLOCATION": "REJECTED_POST_OUTCOME_ALLOCATION",
+          "C7_CORRELATED_OR_LATENT_OWNER_MECHANISM": "HYPOTHESIS_ONLY_NOT_ADMITTED"
+        },
+        "admitted_future_design": {
+          "panel_count": 2,
+          "structures_per_panel": 24,
+          "world_blocks_per_panel": 4,
+          "cohorts": [
+            "A",
+            "B"
+          ],
+          "reciprocal_assignments": true,
+          "cells": [
+            "H1_EXACT_HEREDITY",
+            "H0_SAME_PANEL_STATIC_POSITIVE_IDENTITY_REPLACEMENT"
+          ],
+          "ticks": 256,
+          "all_blocks_ITT": true,
+          "sampled_policy_eligibility": true,
+          "ordinary_feedback_modulation_unchanged": true,
+          "E6_binding_consumption_enabled": false,
+          "pair_count_per_panel": 12,
+          "H1_arms_per_cohort": 4,
+          "pairs_per_designated_arm": 3,
+          "designated_arms_per_pair_per_cohort": 1,
+          "both_structure_sides_monitored": true,
+          "pair_schedule_outcome_independent": true,
+          "no_reassignment_after_no_opportunity": true,
+          "B0": "generation>=1 owner-lifetime first persistent float32 learned-state write with pre-death capture",
+          "B2": "first canonical-intent divergence belongs to treated owner set",
+          "B3_B4": "same stable owner; B4 accepted reproduction within T",
+          "direction_alignment": "structure-oriented M aligned with cohort C_H1",
+          "panel_support": "at least one exact pair passes primary + heredity + A/B designated-arm aligned B0-B4",
+          "overall_support": "both independent fresh panels supported",
+          "selection_interpretation_if_supported": "SAMPLED_POLICY_CONFIGURATION_DEVELOPMENT_GRADE_INTEGRATED_EVIDENCE_ONLY_BASELINE_PROMOTION_SEPARATE"
+        },
+        "correlated_mutation_status": "HYPOTHESIS_ONLY_NOT_ADMITTED",
+        "latent_ownership_status": "HYPOTHESIS_ONLY_NOT_ADMITTED",
+        "selection_gate_status": "HOLD_FRESH_SAMPLED_POLICY_B2_B4_PREREGISTRATION_REQUIRED",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "PREREGISTER_FRESH_SAMPLED_POLICY_BALANCED_ALL_PAIR_INTEGRATED_B2_B4_SELECTION"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-REPEATABLE-B0-TO-B4-SOURCE-REVIEW"
+      ],
+      "result_summary": "Zero-simulation review admits a fresh sampled-policy balanced all-pair exact B2-B4 mediation design after repeatable B0 co-localization. All future pair/branch assignment must be prospective and fresh; no success pair reuse or new mechanism. Support would be configuration-specific development-grade integrated evidence, not automatic baseline promotion."
     }
   ]
 }

@@ -4124,14 +4124,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_REPEATABLE_SAMPLED_POLICY_B0_COLOCALIZATION_B2_B4_SOURCE_REVIEW_REQUIRED",
+      "status": "ACTIVE_REPEATABLE_SAMPLED_POLICY_B0_SUPPORTED_FRESH_B2_B4_PREREGISTRATION_REQUIRED",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "SAMPLED_POLICY_FIRST_WRITE_EXPOSURE_COLOCALIZATION_REPEATABLE_TWO_FRESH_PANELS",
-          "statement": "Sampled-policy generation>=1 first-persistent-write opportunity now co-localizes with exact primary+heredity pairs in both independent fresh replication panels; B2-B4 consequence remains untested.",
+          "status": "REPEATABLE_B0_EXPOSURE_SUPPORTED_B2_B4_CONSEQUENCE_NEXT",
+          "statement": "B0 write opportunity is now repeatably co-localized; exposure is no longer the main unresolved layer. The next discriminator is whether the write propagates to B2-B4 consequence.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
@@ -4177,15 +4177,16 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PANEL",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-WRITE-COLOCALIZATION-REPEATABILITY-REVIEW",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PANEL"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PANEL",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-REPEATABLE-B0-TO-B4-SOURCE-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_SAMPLED_POLICY_CAUSAL_OWNER_REPEATABLE_B0_COLOCALIZATION_SUPPORTED",
-          "statement": "The already implemented sampled-policy causal-ancestry owner is sufficient to repeatedly realize the B0 co-localization prerequisite. No new owner mechanism is admitted; exact mediation is the next discriminator.",
+          "status": "EXISTING_SAMPLED_POLICY_OWNER_SUFFICIENT_FOR_B0_FRESH_B2_B4_REQUIRED",
+          "statement": "The existing sampled-policy owner is sufficient for repeatable B0 co-localization. No new owner is admitted; exact mediation tests whether the same owner provides lifecycle consequence.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4229,15 +4230,16 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PANEL",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-WRITE-COLOCALIZATION-REPEATABILITY-REVIEW",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PANEL"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PANEL",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-REPEATABLE-B0-TO-B4-SOURCE-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "VALUE_NEUTRAL_REPEATABLE_B0_COLOCALIZATION_NO_SELECTION_UPGRADE",
-          "statement": "Repeatable B0 co-localization was obtained without designer fitness/value/reward. Value-system absence is not resolved by this prerequisite and Selection remains HOLD.",
+          "status": "VALUE_NEUTRAL_SAMPLED_POLICY_B2_B4_DESIGN_ADMITTED_NO_REWARD",
+          "statement": "The future branch design preserves value-neutral sampled-policy credit and ordinary feedback; no reward/fitness sign is injected.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4281,15 +4283,16 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PANEL",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-WRITE-COLOCALIZATION-REPEATABILITY-REVIEW",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PANEL"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PANEL",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-REPEATABLE-B0-TO-B4-SOURCE-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "PRIMARY_EXACT_HEREDITY_PLUS_WRITE_COLOCALIZATION_REPEATABLE_B2_B4_PENDING",
-          "statement": "Both fresh panels contain sparse but recurrent exact-heredity structure leverage co-localized with sampled-policy persistent-write opportunity. The unresolved question is whether the write causally propagates to direction-aligned lifecycle consequence.",
+          "status": "PRIMARY_HEREDITY_B0_REPEATABLE_DIRECTION_ALIGNED_B2_B4_NEXT",
+          "statement": "Primary exact-heredity leverage and B0 opportunity repeatably co-localize. Remaining Selection evidence requires direction-aligned same-owner B2-B4 in fresh panels.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4336,15 +4339,16 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PANEL",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-WRITE-COLOCALIZATION-REPEATABILITY-REVIEW",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PANEL"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PANEL",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-REPEATABLE-B0-TO-B4-SOURCE-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "B0_PREREQUISITE_IDENTIFIABLE_REPEATABLE_B2_B4_NOT_YET_TESTED",
-          "statement": "The cheaper B0 opportunity prerequisite is now repeatably identifiable. Exact B2-B4 mediation remains a separate fresh prospective test and cannot reuse success pairs.",
+          "status": "VALID_BRANCH_MACHINERY_AVAILABLE_FRESH_ALL_PAIR_B2_B4_PREREG_REQUIRED",
+          "statement": "V3/v0.349 established mechanically valid exact branch machinery and v0.348 established all-pair scheduling. A fresh sampled-policy exact mediation target is identifiable without outcome-adaptive pair selection.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4388,7 +4392,8 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PANEL",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-WRITE-COLOCALIZATION-REPEATABILITY-REVIEW",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PANEL"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PANEL",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-REPEATABLE-B0-TO-B4-SOURCE-REVIEW"
           ],
           "next_experiment_ids": []
         }

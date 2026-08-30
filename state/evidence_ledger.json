@@ -6302,6 +6302,30 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PANEL",
         "EVID-SUBJECT-NN-SAMPLED-POLICY-WRITE-COLOCALIZATION-REPEATABILITY-REVIEW"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SAMPLED-POLICY-REPEATABLE-B0-TO-B4-SOURCE-REVIEW",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-REPEATABLE-B0-TO-B4-SOURCE-REVIEW",
+      "evidence_class": "CONTRACT_REVIEW",
+      "status": "COMPLETE_REPEATABLE_B0_TO_FRESH_B2_B4_SOURCE_REVIEW",
+      "source_doc": "docs/迭代/v0.356_sampled_policy_repeatable_B0_to_B4_source-first审查.md",
+      "simulation_runs": 0,
+      "historical_raw_reassessment": false,
+      "shared_runtime_change": false,
+      "repeatable_sampled_policy_B0_supported": true,
+      "fresh_balanced_all_pair_B2_B4_admitted": true,
+      "success_pair_reuse_authorized": false,
+      "new_mechanism": false,
+      "latent_ownership_implementation_authorized": false,
+      "correlated_mutation_implementation_authorized": false,
+      "selection_qualification": false,
+      "artifacts": [
+        "docs/迭代/v0.356_sampled_policy_repeatable_B0_to_B4_source-first审查.md",
+        "docs/迭代/v0.355_sampled_policy_write_colocalization_replication_v2资格结果.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PANEL"
+      ]
     }
   ]
 }

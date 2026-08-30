@@ -3486,6 +3486,18 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-PANEL"
       ],
       "next_p0": "SAMPLED_POLICY_REPEATABLE_B0_COLOCALIZATION_B2_B4_SOURCE_FIRST_REVIEW"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SAMPLED-POLICY-REPEATABLE-B0-TO-B4-SOURCE-REVIEW",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-REPEATABLE-B0-TO-B4-SOURCE-REVIEW",
+      "status": "SOURCE_REVIEW_COMPLETE_FRESH_SAMPLED_POLICY_BALANCED_ALL_PAIR_B2_B4_PREREGISTRATION_AUTHORIZED",
+      "source_doc": "docs/迭代/v0.356_sampled_policy_repeatable_B0_to_B4_source-first审查.md",
+      "decision": "Treat v0.355 as repeatable support for the sampled-policy B0 opportunity prerequisite, not as Selection. Reject success-pair reuse and further B0-only replication. Next preregister a fully fresh balanced all-pair exact B2-B4 mediation panel using the existing sampled-policy causal eligibility owner and V3/v0.348 branch science. Any supported result is configuration-specific development-grade integrated evidence; default promotion remains separate. No new owner mechanism is admitted.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-REPEATABLE-B0-TO-B4-SOURCE-REVIEW",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PANEL"
+      ],
+      "next_p0": "PREREGISTER_FRESH_SAMPLED_POLICY_BALANCED_ALL_PAIR_INTEGRATED_B2_B4_SELECTION"
     }
   ]
 }

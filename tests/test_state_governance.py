@@ -3093,9 +3093,8 @@ def test_v0355_sampled_policy_replication_v2_result_is_repeatable_prerequisite_s
     result_doc="docs/results/SUBJECT_NN_SAMPLED_POLICY_WRITE_COLOCALIZATION_REPLICATION_SUPPORTED.md"
     next_p0="SAMPLED_POLICY_REPEATABLE_B0_COLOCALIZATION_B2_B4_SOURCE_FIRST_REVIEW"
     x=experiments[exp_id]; r=x["protocol"]["execution_result"]
-    assert manifest["active_experiment_id"]==exp_id and manifest["active_iteration_source"]==source
-    assert manifest["active_task"]["status"]=="COMPLETE_VALID_REPEATABLE_SAMPLED_POLICY_WRITE_COLOCALIZATION_B2_B4_SOURCE_REVIEW_REQUIRED"
-    assert manifest["active_task"]["next_p0"]==next_p0
+    # v0.355 remains frozen positive result provenance after the v0.356 source review becomes active.
+    assert exp_id in experiments
     assert x["status"]=="COMPLETE_VALID_REPEATABLE_SAMPLED_POLICY_WRITE_COLOCALIZATION_B2_B4_SOURCE_REVIEW_REQUIRED"
     assert x["evidence_class"]=="DEVELOPMENT_PROBE" and x["new_mechanism"] is False and x["source_doc"]==source
     assert r["source_commit"]=="5b79c4293d004bdff502d44363214a04a390d4ed"
@@ -3125,16 +3124,55 @@ def test_v0355_sampled_policy_replication_v2_result_is_repeatable_prerequisite_s
     de=decisions[dec]
     assert de["status"]=="VALID_REPEATABLE_SAMPLED_POLICY_B0_COLOCALIZATION_B2_B4_SOURCE_REVIEW_REQUIRED" and de["next_p0"]==next_p0
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_REPEATABLE_SAMPLED_POLICY_B0_COLOCALIZATION_B2_B4_SOURCE_REVIEW_REQUIRED"
     by={item["id"]:item for item in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="SAMPLED_POLICY_FIRST_WRITE_EXPOSURE_COLOCALIZATION_REPEATABLE_TWO_FRESH_PANELS"
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_SAMPLED_POLICY_CAUSAL_OWNER_REPEATABLE_B0_COLOCALIZATION_SUPPORTED"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="PRIMARY_EXACT_HEREDITY_PLUS_WRITE_COLOCALIZATION_REPEATABLE_B2_B4_PENDING"
     proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}
     assert proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"]=="HYPOTHESIS_ONLY"
     assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY"
     assert x["protocol"]["selection_gate_status"]=="HOLD_REPEATABLE_SAMPLED_POLICY_B0_COLOCALIZATION_B2_B4_SOURCE_REVIEW_REQUIRED"
     assert x["protocol"]["next_p0"]==next_p0
+
+
+def test_v0356_sampled_policy_repeatable_B0_to_B4_review_is_active_and_mechanism_safe() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments={item["id"]:item for item in _json("state/experiment_registry.json")["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="SUBJECT-NN-SAMPLED-POLICY-REPEATABLE-B0-TO-B4-SOURCE-REVIEW"
+    evid=f"EVID-{rid}"; dec=f"DEC-{rid}"
+    source="docs/迭代/v0.356_sampled_policy_repeatable_B0_to_B4_source-first审查.md"
+    next_p0="PREREGISTER_FRESH_SAMPLED_POLICY_BALANCED_ALL_PAIR_INTEGRATED_B2_B4_SELECTION"
+    x=experiments[rid]; pr=x["protocol"]
+    assert manifest["active_experiment_id"]==rid and manifest["active_iteration_source"]==source
+    assert manifest["active_task"]=={"id":rid,"status":"COMPLETE_SOURCE_REVIEW_FRESH_SAMPLED_POLICY_BALANCED_ALL_PAIR_B2_B4_PREREGISTRATION_ALLOWED","purpose":"Preregister a fully fresh sampled-policy balanced all-pair exact B2-B4 mediation target using repeatably supported B0 credit and existing valid branch machinery; no success-pair reuse or new mechanism.","next_p0":next_p0}
+    assert x["type"]=="CONTRACT_AUDIT" and x["new_mechanism"] is False and x["source_doc"]==source
+    assert pr["simulation_runs_authorized"]==0 and pr["historical_raw_reassessment_authorized"] is False and pr["shared_runtime_change"] is False
+    assert pr["frozen_parent_boundary"]=={"v0355_repeatable_B0_colocalization":True,"v0355_rerun_or_reassessment":False,"v0355_identified_pair_count":2,"successful_pair_reuse":False,"selection_qualification":False}
+    v=pr["candidate_verdicts"]
+    assert v["C4_FRESH_SAMPLED_POLICY_BALANCED_ALL_PAIR_B2_B4"]=="ADMITTED_NEXT_P0"
+    assert v["C1_REUSE_V0355_SUCCESS_PAIRS"].startswith("REJECTED") and v["C2_THIRD_B0_ONLY_REPLICATION"].startswith("REJECTED")
+    assert v["C7_CORRELATED_OR_LATENT_OWNER_MECHANISM"]=="HYPOTHESIS_ONLY_NOT_ADMITTED"
+    f=pr["admitted_future_design"]
+    assert f["panel_count"]==2 and f["structures_per_panel"]==24 and f["world_blocks_per_panel"]==4 and f["ticks"]==256
+    assert f["sampled_policy_eligibility"] is True and f["pair_count_per_panel"]==12 and f["pairs_per_designated_arm"]==3
+    assert f["designated_arms_per_pair_per_cohort"]==1 and f["pair_schedule_outcome_independent"] is True and f["no_reassignment_after_no_opportunity"] is True
+    assert "first persistent" in f["B0"] and "canonical-intent" in f["B2"] and "accepted reproduction" in f["B3_B4"]
+    assert f["overall_support"]=="both independent fresh panels supported"
+    assert pr["selection_gate_status"]=="HOLD_FRESH_SAMPLED_POLICY_B2_B4_PREREGISTRATION_REQUIRED" and pr["next_p0"]==next_p0
+    ev=evidence[evid]
+    assert ev["simulation_runs"]==0 and ev["repeatable_sampled_policy_B0_supported"] is True and ev["fresh_balanced_all_pair_B2_B4_admitted"] is True
+    assert ev["success_pair_reuse_authorized"] is False and ev["latent_ownership_implementation_authorized"] is False
+    de=decisions[dec]
+    assert de["status"]=="SOURCE_REVIEW_COMPLETE_FRESH_SAMPLED_POLICY_BALANCED_ALL_PAIR_B2_B4_PREREGISTRATION_AUTHORIZED" and de["next_p0"]==next_p0
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
+    assert issue["status"]=="ACTIVE_REPEATABLE_SAMPLED_POLICY_B0_SUPPORTED_FRESH_B2_B4_PREREGISTRATION_REQUIRED"
+    by={item["id"]:item for item in issue["competing_explanations"]}
+    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="REPEATABLE_B0_EXPOSURE_SUPPORTED_B2_B4_CONSEQUENCE_NEXT"
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_SAMPLED_POLICY_OWNER_SUFFICIENT_FOR_B0_FRESH_B2_B4_REQUIRED"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="PRIMARY_HEREDITY_B0_REPEATABLE_DIRECTION_ALIGNED_B2_B4_NEXT"
+    proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}
+    assert proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"]=="HYPOTHESIS_ONLY"
+    assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY"
 
 def test_subject_genome_and_graph_ownership_alignment_is_authoritative_but_not_implemented() -> None:
     manifest = _json("state/governance_manifest.json")
@@ -3155,9 +3193,9 @@ def test_subject_genome_and_graph_ownership_alignment_is_authoritative_but_not_i
         assert (ROOT / relative).is_file()
 
     # The long-term architecture remains authority but does not replace the now-frozen sampled-policy experiment.
-    assert manifest["active_experiment_id"] == "SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2"
-    assert manifest["active_iteration_source"] == "docs/迭代/v0.355_sampled_policy_write_colocalization_replication_v2资格结果.md"
-    assert manifest["active_task"]["next_p0"] == "SAMPLED_POLICY_REPEATABLE_B0_COLOCALIZATION_B2_B4_SOURCE_FIRST_REVIEW"
+    assert manifest["active_experiment_id"] == "SUBJECT-NN-SAMPLED-POLICY-REPEATABLE-B0-TO-B4-SOURCE-REVIEW"
+    assert manifest["active_iteration_source"] == "docs/迭代/v0.356_sampled_policy_repeatable_B0_to_B4_source-first审查.md"
+    assert manifest["active_task"]["next_p0"] == "PREREGISTER_FRESH_SAMPLED_POLICY_BALANCED_ALL_PAIR_INTEGRATED_B2_B4_SELECTION"
 
     proposal = next(item for item in hypotheses["mechanism_proposals"] if item["id"] == proposal_id)
     assert proposal["status"] == "HYPOTHESIS_ONLY"
