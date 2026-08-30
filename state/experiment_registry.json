@@ -9284,12 +9284,12 @@
     {
       "id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2",
       "type": "PREREGISTRATION",
-      "status": "COMPLETE_NOT_QUALIFIED_INCONCLUSIVE_NO_FIRST_WRITE_OPPORTUNITY",
-      "evidence_class": "DEVELOPMENT_PROBE",
+      "status": "COMPLETE_INVALID_OBSERVER_AUDIT_FIRST_WRITE_DETECTOR_FRESH_TARGET_REQUIRED",
+      "evidence_class": "INVALID_DEVELOPMENT_OBSERVER_AUDIT",
       "new_mechanism": false,
-      "purpose": "Execute the frozen v2 exact first-write Learning→fitness branch target once after close-before-rename repair. The complete fresh panel has zero first-write opportunities, so mediation remains unassessed and the next legal action is a source-first opportunity-discrepancy audit rather than horizon/seed rescue.",
+      "purpose": "Posthoc source-first audit of the frozen v2 exact-branch first-write observer. The target used activation-local last_feedback_plasticity_batch after a world step, but ordered internal microsteps deterministically overwrite that field with None. v2 no-write censors are observer-invalid; B0-B5 remain scientifically frozen for a fresh replacement target with only study-local detector repair.",
       "parent_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION",
-      "source_doc": "docs/迭代/v0.321_exact_first_write_branch_no_write_opportunity边界.md",
+      "source_doc": "docs/迭代/v0.322_exact_first_write_detector_lifecycle_source-first审查.md",
       "stop_conditions": [
         "Do not modify or assess the frozen v1 study/target or resume/rerun any 979xx artifact.",
         "v2 repair is finalization mechanics only: all Simulation owners close while partial path exists; any close failure keeps partial and forbids final.",
@@ -9408,9 +9408,9 @@
         "observer_feedback_to_subject": false,
         "designer_fitness_or_reward": false,
         "new_neural_capability": false,
-        "selection_gate_status": "HOLD_V2_EXACT_BRANCH_INCONCLUSIVE_NO_FIRST_WRITE_OPPORTUNITY",
+        "selection_gate_status": "HOLD_V2_OBSERVER_INVALID_FRESH_TARGET_REQUIRED",
         "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
-        "next_p0": "AUDIT_EXACT_BRANCH_FIRST_WRITE_OPPORTUNITY_SOURCE_DISCREPANCY",
+        "next_p0": "REPAIR_EXACT_BRANCH_FIRST_WRITE_DETECTOR_AND_PREREGISTER_FRESH_TARGET",
         "execution_result": {
           "status": "NOT_QUALIFIED_OR_INCONCLUSIVE_NO_FIRST_WRITE_OPPORTUNITY",
           "source_commit": "7b00dd991742f3e531340cbc1009afbcd9f8f115",
@@ -9469,13 +9469,56 @@
           "next_fresh_target_authorized_before_source_audit": false,
           "scientific_verdict": "INCONCLUSIVE_ZERO_EVALUABLE_FIRST_WRITE_OPPORTUNITY",
           "opportunity_discrepancy_reference": "v0.304 general lifetime Learning used the same 128-tick lineage horizon and had 14/16 evaluable, only 2/16 no-write; source/config audit required before attributing v2 zero-write to horizon"
+        },
+        "replacement_target_required": true,
+        "invalid_target_identity": "b4393b260a916655d7aada328b5d70db8c077b53fd425b0b04c01a18d3e01f2a",
+        "v2_980xx_reuse_authorized": false,
+        "posthoc_detector_audit": {
+          "status": "INVALID_OBSERVER_AUDIT_FIRST_WRITE_DETECTOR",
+          "simulation_runs": 0,
+          "runtime_epoch_difference_excluded": true,
+          "general_prereg_source_commit": "70b0d80f212ae12ca2c63b4499ec9bc7285bd889",
+          "exact_source_commit": "7b00dd991742f3e531340cbc1009afbcd9f8f115",
+          "identical_runtime_source_sha256": {
+            "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20",
+            "src/se/subject_vm/runtime.py": "d281c4091bb078ef0765a2aadd8d2f8a30735208dc151023599274c0bffd257b",
+            "src/se/subject_vm/activation.py": "92f4e72ecac819bfaf7a72888420f2512fee648c4bc34358dc5952d1173d73e1",
+            "src/se/runtime/subject_vm_activation.py": "70e6a05f2c5ed46aed10279f1d6244f63b5dfe748c800e8b8f4cddec40fa845d",
+            "configs/mvp_small.json": "89bba7e45ab9d33390aa5e38f795282b2fcce60ec06c7d3b157b10b606e236a0"
+          },
+          "ordered_microstep_enabled": true,
+          "ordered_microstep_max_steps": 2,
+          "ordinary_feedback_plasticity_writes_enabled": true,
+          "internal_feedback_plasticity_writes_enabled": false,
+          "runtime_last_batch_overwritten_each_activation": true,
+          "v2_detector_surface": "last_feedback_plasticity_batch after Simulation.step",
+          "intended_estimand": "first world tick with any ordinary feedback-plasticity write plus exact stable written-owner set",
+          "qualified_reference_detector": "v0.303 cumulative feedback-plasticity accounting delta + pre/post stable-owner learned-state SHA",
+          "root_cause": "ordered internal activations overwrite activation-local last_feedback_plasticity_batch with None before Simulation.step returns",
+          "v2_no_write_labels_scientifically_usable": false,
+          "v2_execution_integrity_still_valid": true,
+          "v0320_finalization_repair_still_valid": true,
+          "retrospective_980xx_reassessment_possible": false,
+          "shared_runtime_change_required": false,
+          "replacement_detector_contract": [
+            "snapshot cumulative feedback-plasticity accounting and stable-owner learned arrays before each source step",
+            "detect first-write tick only from cumulative accounting increment across the whole world tick",
+            "recover nonempty treated stable-owner set from exact pre/post learned-array differences",
+            "fail closed when accounting increments but owner set cannot be recovered exactly",
+            "never use activation-local last_feedback_plasticity_batch for world-tick first-write detection"
+          ],
+          "scientific_contract_changed": false,
+          "horizons_changed": false,
+          "B2_B5_changed": false,
+          "fresh_replacement_preregistration_required": true
         }
       },
       "evidence_ids": [
         "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION",
-        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PANEL"
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PANEL",
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT"
       ],
-      "result_summary": "Frozen v2 execution completed mechanically 16/16 final, 0 partial, runner rc=0; single-use raw-only assessor found 0 invalid but 0 evaluable/0 identified because all 16 seeds are CENSOR_NO_FIRST_WRITE_OPPORTUNITY after the full 128-tick source search. Exact-branch Learning→fitness mediation is therefore NOT_QUALIFIED_OR_INCONCLUSIVE, not negative. No rerun/horizon/seed rescue; next P0 is source-first comparison against the v0.304 general Learning source, which had 14/16 evaluable under the same 128-tick lineage horizon. Selection/catalytic HOLD."
+      "result_summary": "Posthoc source audit invalidates only the v2 first-write observer: current ordered microstep=2 executes two internal activations with feedback-plasticity writes disabled, and each activation overwrites last_feedback_plasticity_batch, so the field is None when Simulation.step returns even if the ordinary activation wrote. Relevant runtime/base sources are byte-identical to v0.303, whose cumulative-accounting + pre/post owner-state detector yielded 14/16 evaluable. v2 980xx raw/panel remain frozen historical provenance but are unusable for opportunity or mediation qualification; 16/16 final still validates v0.320 finalization. Fresh target required with study-local detector repair only; B0-B5/128+256/runtime/network unchanged."
     }
   ]
 }

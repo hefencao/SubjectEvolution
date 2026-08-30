@@ -66,12 +66,12 @@
   "active_task": {
     "id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2",
     "type": "EXPERIMENT",
-    "status": "COMPLETE_NOT_QUALIFIED_INCONCLUSIVE_NO_FIRST_WRITE_OPPORTUNITY",
-    "purpose": "Frozen v2 exact first-write Learning→fitness execution is mechanically complete but scientifically inconclusive: 16/16 fresh sources have no first-write opportunity at the fixed 128-tick search. Next legal action is source-first comparison with general Learning before any new target or mechanism."
+    "status": "COMPLETE_INVALID_OBSERVER_AUDIT_FIRST_WRITE_DETECTOR_FRESH_TARGET_REQUIRED",
+    "purpose": "v2 posthoc source audit proves the first-write observer is lifecycle-invalid under ordered microsteps. 980xx artifacts stay frozen but have no scientific authority for opportunity/mediation; next legal unit is study-local detector repair plus fresh preregistration."
   },
   "active_experiment_id": "SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.321_exact_first_write_branch_no_write_opportunity边界.md",
+  "active_iteration_source": "docs/迭代/v0.322_exact_first_write_detector_lifecycle_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -283,7 +283,8 @@
     "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-PREREGISTRATION",
     "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-EXECUTION-HALTED",
     "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION",
-    "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PANEL"
+    "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PANEL",
+    "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

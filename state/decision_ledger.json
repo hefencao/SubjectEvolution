@@ -3100,6 +3100,18 @@
       ],
       "source_doc": "docs/迭代/v0.321_exact_first_write_branch_no_write_opportunity边界.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT",
+      "status": "V2_FIRST_WRITE_OBSERVER_INVALID_FRESH_REPLACEMENT_PREREGISTRATION_ALLOWED",
+      "decision": "Freeze v2 980xx raw/panel unchanged but remove their scientific authority for first-write opportunity or mediation qualification. The exact study used activation-local last_feedback_plasticity_batch after a world step; ordered internal microsteps deterministically overwrite it with None. Relevant runtime sources are byte-identical to v0.303, whose cumulative-accounting/pre-post-owner detector is the qualified reference. Next unit may repair only this study-local detector and preregister a fresh target with fresh seeds/result root; B0 scientific timing, B2-B5, 128/256, runtime/network, Selection/catalytic boundaries remain unchanged.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-V2-DETECTOR-LIFECYCLE-AUDIT",
+        "EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PANEL",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
+      ],
+      "source_doc": "docs/迭代/v0.322_exact_first_write_detector_lifecycle_source-first审查.md",
+      "next_experiment_ids": []
     }
   ]
 }
