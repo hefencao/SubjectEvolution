@@ -4124,14 +4124,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_FRESH_INTEGRATED_V3_TARGET_FROZEN_EXECUTION_PENDING",
+      "status": "ACTIVE_REPEATED_CROSS_OWNER_FIRST_INTENT_CAUSAL_RESPONSIBILITY_SOURCE_REVIEW_REQUIRED",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "B0_EXPOSURE_AND_TREATED_OWNER_ACTION_MANIFESTATION_SUPPORTED_INTEGRATED_V3_TARGET_FROZEN",
-          "statement": "Fresh integrated V3 keeps the existing generation>=1 first-persistent-write B0 and freezes two static-positive panels without exposure rescue; formal Selection evidence remains pending.",
+          "status": "B0_OPPORTUNITY_34_ANCHORED_NOT_CURRENT_BLOCKER",
+          "statement": "Fresh V3 produced 34 anchored branches versus 62 no-write censors; opportunity exists at materially higher count than prior integrated V2 and is not the immediate invalidity source.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
@@ -4193,15 +4193,16 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PREREGISTRATION",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PANEL",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-SELECTION-RETURN-AFTER-ACTION-OWNER-LOCALIZATION-REVIEW",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PREREGISTRATION"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PREREGISTRATION",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PANEL"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_SAMPLED_POLICY_OWNER_PRESERVED_SAME_OWNER_B2_INTEGRATED_V3_TARGET_FROZEN",
-          "statement": "The frozen V3 preserves existing sampled-policy ownership and same-owner B2/B3/B4. The compact sidecar diagnoses policy/RNG phase only and cannot promote cross-owner intermediate logits into causal ownership.",
+          "status": "TREATED_OWNER_LOGIT_ORIGIN_SUPPORTED_CROSS_OWNER_BEHAVIOR_PROPAGATION_REPEATED_REVIEW",
+          "statement": "34/34 anchored branches first differed at treated-containing subject_vm_logits, but 4/13 canonical divergences were cross-owner first. Existing owner is valid at perturbation origin; causal responsibility across later propagation is unresolved and same-owner B2 may be an overly narrow proxy.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4261,15 +4262,16 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PREREGISTRATION",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PANEL",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-SELECTION-RETURN-AFTER-ACTION-OWNER-LOCALIZATION-REVIEW",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PREREGISTRATION"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PREREGISTRATION",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PANEL"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "VALUE_NEUTRAL_INTEGRATED_V3_PREREGISTRATION_NO_VALUE_CHANGE",
-          "statement": "The frozen preregistration adds no reward/value/semantic owner or neural mechanism; sidecar is read-only and Selection science remains value-neutral.",
+          "status": "VALUE_NEUTRAL_INVALID_PANEL_NO_VALUE_CHANGE",
+          "statement": "V3 introduced no reward/value or owner mechanism; compact sidecar is observation-only and the repeated mismatch is not evidence for a missing designer value system.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4329,15 +4331,16 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PREREGISTRATION",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PANEL",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-SELECTION-RETURN-AFTER-ACTION-OWNER-LOCALIZATION-REVIEW",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PREREGISTRATION"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PREREGISTRATION",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PANEL"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_HOLD_FRESH_INTEGRATED_V3_EXECUTION_PENDING",
-          "statement": "Selection remains HOLD because v0.371 contains Simulation=0 and no B3/B4/fitness/reproduction result; the frozen 32-arm V3 must execute in a separate governed unit.",
+          "status": "SELECTION_HOLD_PANEL_INVALID_REPEATED_OWNER_MISMATCH_NO_VERDICT",
+          "statement": "Selection remains HOLD because four owner-mismatch branches invalidate the panel before the Selection gate. Descriptive primary/heredity overlap cannot rescue or define a negative verdict.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4400,15 +4403,16 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PREREGISTRATION",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PANEL",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-SELECTION-RETURN-AFTER-ACTION-OWNER-LOCALIZATION-REVIEW",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PREREGISTRATION"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PREREGISTRATION",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PANEL"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "INTEGRATED_V3_IDENTIFIABILITY_TARGET_FROZEN_COMPACT_SIDECAR_EXECUTION_PENDING",
-          "statement": "The fresh integrated target is now frozen with old same-owner science plus a compact fail-closed stateless policy sidecar; execution can test Selection without reopening the owner definition.",
+          "status": "REPEATED_CROSS_OWNER_FIRST_INTENT_IDENTIFIABILITY_FAILURE_SOURCE_REVIEW_REQUIRED",
+          "statement": "The compact sidecar eliminated RNG/observer ambiguity and localized the repeated failure to cross-tick propagation from treated-owner logit origin to other-owner behavior manifestation; a causal-responsibility/source review is required before any new target.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4468,12 +4472,13 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PREREGISTRATION",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PANEL",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-SELECTION-RETURN-AFTER-ACTION-OWNER-LOCALIZATION-REVIEW",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PREREGISTRATION"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PREREGISTRATION",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PANEL"
           ],
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.371 freezes fresh 320xxx integrated V3 at Simulation=0: P1/P2 static supply 64/55, both selected 24/24 unique; target 26178b0d…0015 / eb90ce74…97ca; V3 36/36 and parent V2 32/32. Same-owner B2/B3/B4 and v0.360 Selection estimator remain unchanged; compact stateless policy sidecar is fail-closed observation only. Next is single-use formal execution from a clean prereg commit with full-FD detach and --max-workers 16."
+      "note": "v0.372 fresh 320xxx integrated V3 is single-use INVALID_FAIL_CLOSED: controller/assessor mechanically complete, sidecar PASS 34/34; earliest policy difference 34/34 subject_vm_logits with treated owner, but 4/13 later canonical divergences cross-owner first at records 3/9/16/19. Paired policy RNG and recomputed Action are exact. This repeats v0.361 owner mismatch and triggers zero-Simulation causal-responsibility/ownership architecture review; no B2 relaxation, rerun or mechanism admission."
     }
   ],
   "mechanism_proposals": [

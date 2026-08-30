@@ -6906,6 +6906,152 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PANEL",
         "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PREREGISTRATION"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PANEL",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3",
+      "evidence_class": "DEVELOPMENT_PROBE",
+      "status": "INVALID_FAIL_CLOSED_REPEATED_FIRST_INTENT_DIVERGENCE_OWNER_MISMATCH_NO_SELECTION_VERDICT",
+      "source_doc": "docs/迭代/v0.372_fresh_integrated_B2_B4_v3_repeated_cross_owner_fail_closed.md",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_sampled_policy_selection_integrated_v3",
+      "simulation_runs": 32,
+      "complete_final_arm_artifacts": 32,
+      "partial_arm_artifacts": 0,
+      "observation_report_count": 32,
+      "arm_manifest_count": 32,
+      "controller_rc": 0,
+      "assessor_rc": 0,
+      "independent_assessment_runs": 1,
+      "compact_policy_sidecar_integrity": "PASS",
+      "sidecar_branches_checked": 34,
+      "branch_status_counts": {
+        "CENSOR_NO_GENERATION1_FIRST_WRITE_OPPORTUNITY": 62,
+        "EVALUABLE_NO_CANONICAL_INTENT_DIVERGENCE": 21,
+        "EVALUABLE_NO_COMPLETE_B0_B4_BRIDGE": 9,
+        "FIRST_INTENT_DIVERGENCE_OWNER_MISMATCH": 4
+      },
+      "invalid_branch_count": 4,
+      "invalid_branches": [
+        {
+          "arm": "P2A2__B__H1",
+          "pair_ordinal": 4,
+          "structures": [
+            8,
+            9
+          ],
+          "structure_side": 9,
+          "treated_owner": "46:1000000069",
+          "first_divergent_owner": "37:1000000060",
+          "first_divergence_record": 3,
+          "earliest_policy_record": 0,
+          "earliest_policy_layer": "subject_vm_logits",
+          "earliest_policy_owner_keys": [
+            "46:1000000069"
+          ],
+          "manifestation": "SAMPLED_ACTION_1_TO_2",
+          "paired_policy_rng_exact": true,
+          "recomputed_action_exact": true
+        },
+        {
+          "arm": "P2B2__A__H1",
+          "pair_ordinal": 4,
+          "structures": [
+            8,
+            9
+          ],
+          "structure_side": 8,
+          "treated_owner": "28:1000000051",
+          "first_divergent_owner": "18:1000000034",
+          "first_divergence_record": 9,
+          "earliest_policy_record": 0,
+          "earliest_policy_layer": "subject_vm_logits",
+          "earliest_policy_owner_keys": [
+            "28:1000000051"
+          ],
+          "manifestation": "SAME_SAMPLED_ACTION_1_CANONICAL_TARGET_NONE_TO_ENTITY_26",
+          "paired_policy_rng_exact": true,
+          "recomputed_action_exact": true
+        },
+        {
+          "arm": "P2B2__A__H1",
+          "pair_ordinal": 4,
+          "structures": [
+            8,
+            9
+          ],
+          "structure_side": 9,
+          "treated_owner": "57:1000000080",
+          "first_divergent_owner": "59:1000000082",
+          "first_divergence_record": 16,
+          "earliest_policy_record": 0,
+          "earliest_policy_layer": "subject_vm_logits",
+          "earliest_policy_owner_keys": [
+            "57:1000000080",
+            "59:1000000082"
+          ],
+          "manifestation": "SAMPLED_ACTION_3_TO_2",
+          "paired_policy_rng_exact": true,
+          "recomputed_action_exact": true
+        },
+        {
+          "arm": "P2B2__B__H1",
+          "pair_ordinal": 9,
+          "structures": [
+            18,
+            19
+          ],
+          "structure_side": 19,
+          "treated_owner": "37:1000000060",
+          "first_divergent_owner": "20:1000000038",
+          "first_divergence_record": 19,
+          "earliest_policy_record": 0,
+          "earliest_policy_layer": "subject_vm_logits",
+          "earliest_policy_owner_keys": [
+            "37:1000000060"
+          ],
+          "manifestation": "SAMPLED_ACTION_0_TO_1",
+          "paired_policy_rng_exact": true,
+          "recomputed_action_exact": true
+        }
+      ],
+      "earliest_policy_layer_counts": {
+        "subject_vm_logits": 34
+      },
+      "earliest_policy_contains_treated_count": 34,
+      "earliest_policy_contains_cross_owner_count": 1,
+      "canonical_intent_divergent_branch_count": 13,
+      "same_owner_first_intent_branch_count": 9,
+      "cross_owner_first_intent_branch_count": 4,
+      "P1_primary_and_heredity_pair_ordinals": [
+        3
+      ],
+      "P2_primary_and_heredity_pair_ordinals": [
+        10
+      ],
+      "mediation_aligned_pair_count": 0,
+      "panel_canonical_sha256": "5019b827b796a9021bd7a4ec893d4b2d87273187e2427210fcda9d8537985717",
+      "panel_file_sha256": "9240a42787d4e39a4f69985728f23a464d837fb1a42445a352948a7fedc2dae5",
+      "artifact_manifest_canonical_sha256": "730caf9267613f45a10a1f2c25ee279b4354422affc669d510476f28692a497e",
+      "artifact_manifest_file_sha256": "c43dfbe17e0015e649eef6ef48357229cf44a41e97f52f630e639a8031dcb5d7",
+      "selection_qualification": false,
+      "baseline_promotion_authorized": false,
+      "same_owner_B2_changed": false,
+      "cross_owner_mediation_admitted": false,
+      "resume_or_rerun_authorized": false,
+      "reassessment_authorized": false,
+      "latent_ownership_implementation_authorized": false,
+      "correlated_mutation_implementation_authorized": false,
+      "artifacts": [
+        "docs/迭代/v0.372_fresh_integrated_B2_B4_v3_repeated_cross_owner_fail_closed.md",
+        "docs/results/SUBJECT_NN_SAMPLED_POLICY_INTEGRATED_B2_B4_V3_FAIL_CLOSED.md",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_sampled_policy_selection_integrated_v3/panel_report.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_sampled_policy_selection_integrated_v3/artifact_manifest.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PANEL",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PANEL"
+      ]
     }
   ]
 }

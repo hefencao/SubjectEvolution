@@ -16167,12 +16167,12 @@
     {
       "id": "SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3",
       "type": "EXPERIMENT",
-      "status": "PREREGISTERED_FRESH_INTEGRATED_B2_B4_V3_COMPACT_POLICY_SIDECAR_NO_EXECUTION",
-      "evidence_class": "PREREGISTRATION",
+      "status": "INVALID_FAIL_CLOSED_REPEATED_FIRST_INTENT_DIVERGENCE_OWNER_MISMATCH_CAUSAL_RESPONSIBILITY_REVIEW_REQUIRED",
+      "evidence_class": "DEVELOPMENT_PROBE",
       "new_mechanism": false,
       "purpose": "Execute a fully fresh sampled-policy integrated B2-B4 Selection panel with v0.360 science exact, same-owner B2 unchanged, compact stateless policy sidecar, and full-FD detached transport; formal execution is a separate single-use governed unit.",
       "parent_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-INTEGRATED-SELECTION-RETURN-AFTER-ACTION-OWNER-LOCALIZATION-REVIEW",
-      "source_doc": "docs/迭代/v0.371_fresh_integrated_B2_B4_v3_compact_policy_sidecar预注册.md",
+      "source_doc": "docs/迭代/v0.372_fresh_integrated_B2_B4_v3_repeated_cross_owner_fail_closed.md",
       "stop_conditions": [
         "Preregistration Simulation=0; formal execution is a separate governed unit from a clean preregistration commit.",
         "Do not modify the frozen target or any of its 51 source identities after target freeze.",
@@ -16431,10 +16431,194 @@
         "new_neural_capability": false,
         "latent_ownership_mechanism_authorized": false,
         "correlated_mutation_mechanism_authorized": false,
-        "selection_gate_status": "HOLD_FRESH_INTEGRATED_V3_EXECUTION_PENDING",
+        "selection_gate_status": "HOLD_PANEL_INVALID_REPEATED_CROSS_OWNER_FIRST_INTENT",
         "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
-        "next_p0": "EXECUTE_FRESH_SAMPLED_POLICY_INTEGRATED_B2_B4_V3_COMPACT_POLICY_SIDECAR"
-      }
+        "next_p0": "REVIEW_REPEATED_CROSS_OWNER_CAUSAL_RESPONSIBILITY_AFTER_INTEGRATED_V3_FAIL_CLOSED",
+        "execution_result": {
+          "status": "INVALID_FAIL_CLOSED_REPEATED_FIRST_INTENT_DIVERGENCE_OWNER_MISMATCH_NO_SELECTION_VERDICT",
+          "source_commit": "b673975f2edb590ca360a2442ee80de3ea0550de",
+          "target_identity": "26178b0db84cc57bd701f34a48f60ee4648de5388234d88f20ff8aac74da0015",
+          "target_file_sha256": "eb90ce747286c25bd379caa9b99df9ea1a0da98b90eac413acc2421d2cab97ca",
+          "requested_max_workers": 16,
+          "resolved_max_workers": 16,
+          "outer_full_fd_detach": true,
+          "controller_rc": 0,
+          "final_arm_count": 32,
+          "partial_arm_count": 0,
+          "final_raw_report_count": 32,
+          "final_arm_manifest_count": 32,
+          "child_stdout_log_count": 32,
+          "child_stderr_log_count": 32,
+          "nonempty_child_stderr_count": 0,
+          "independent_assessment_runs": 1,
+          "assessor_rc": 0,
+          "panel_status": "INVALID_FAIL_CLOSED",
+          "invalid_block_count": 0,
+          "invalid_branch_count": 4,
+          "identified_pair_count": 0,
+          "compact_policy_sidecar_integrity": "PASS",
+          "sidecar_branches_checked": 34,
+          "branch_status_counts": {
+            "CENSOR_NO_GENERATION1_FIRST_WRITE_OPPORTUNITY": 62,
+            "EVALUABLE_NO_CANONICAL_INTENT_DIVERGENCE": 21,
+            "EVALUABLE_NO_COMPLETE_B0_B4_BRIDGE": 9,
+            "FIRST_INTENT_DIVERGENCE_OWNER_MISMATCH": 4
+          },
+          "anchored_branch_count": 34,
+          "earliest_policy_layer_counts": {
+            "subject_vm_logits": 34
+          },
+          "earliest_policy_contains_treated_count": 34,
+          "earliest_policy_contains_cross_owner_count": 1,
+          "earliest_policy_cross_only_count": 0,
+          "canonical_intent_divergent_branch_count": 13,
+          "same_owner_first_intent_branch_count": 9,
+          "cross_owner_first_intent_branch_count": 4,
+          "cross_owner_first_intent_records": [
+            3,
+            9,
+            16,
+            19
+          ],
+          "invalid_branches": [
+            {
+              "arm": "P2A2__B__H1",
+              "pair_ordinal": 4,
+              "structures": [
+                8,
+                9
+              ],
+              "structure_side": 9,
+              "treated_owner": "46:1000000069",
+              "first_divergent_owner": "37:1000000060",
+              "first_divergence_record": 3,
+              "earliest_policy_record": 0,
+              "earliest_policy_layer": "subject_vm_logits",
+              "earliest_policy_owner_keys": [
+                "46:1000000069"
+              ],
+              "manifestation": "SAMPLED_ACTION_1_TO_2",
+              "paired_policy_rng_exact": true,
+              "recomputed_action_exact": true
+            },
+            {
+              "arm": "P2B2__A__H1",
+              "pair_ordinal": 4,
+              "structures": [
+                8,
+                9
+              ],
+              "structure_side": 8,
+              "treated_owner": "28:1000000051",
+              "first_divergent_owner": "18:1000000034",
+              "first_divergence_record": 9,
+              "earliest_policy_record": 0,
+              "earliest_policy_layer": "subject_vm_logits",
+              "earliest_policy_owner_keys": [
+                "28:1000000051"
+              ],
+              "manifestation": "SAME_SAMPLED_ACTION_1_CANONICAL_TARGET_NONE_TO_ENTITY_26",
+              "paired_policy_rng_exact": true,
+              "recomputed_action_exact": true
+            },
+            {
+              "arm": "P2B2__A__H1",
+              "pair_ordinal": 4,
+              "structures": [
+                8,
+                9
+              ],
+              "structure_side": 9,
+              "treated_owner": "57:1000000080",
+              "first_divergent_owner": "59:1000000082",
+              "first_divergence_record": 16,
+              "earliest_policy_record": 0,
+              "earliest_policy_layer": "subject_vm_logits",
+              "earliest_policy_owner_keys": [
+                "57:1000000080",
+                "59:1000000082"
+              ],
+              "manifestation": "SAMPLED_ACTION_3_TO_2",
+              "paired_policy_rng_exact": true,
+              "recomputed_action_exact": true
+            },
+            {
+              "arm": "P2B2__B__H1",
+              "pair_ordinal": 9,
+              "structures": [
+                18,
+                19
+              ],
+              "structure_side": 19,
+              "treated_owner": "37:1000000060",
+              "first_divergent_owner": "20:1000000038",
+              "first_divergence_record": 19,
+              "earliest_policy_record": 0,
+              "earliest_policy_layer": "subject_vm_logits",
+              "earliest_policy_owner_keys": [
+                "37:1000000060"
+              ],
+              "manifestation": "SAMPLED_ACTION_0_TO_1",
+              "paired_policy_rng_exact": true,
+              "recomputed_action_exact": true
+            }
+          ],
+          "P1_descriptive": {
+            "primary_recurrence_pair_ordinals": [
+              0,
+              3,
+              6,
+              9
+            ],
+            "heredity_contribution_pair_ordinals": [
+              3,
+              10
+            ],
+            "primary_and_heredity_pair_ordinals": [
+              3
+            ],
+            "mediation_aligned_pair_ordinals": []
+          },
+          "P2_descriptive": {
+            "primary_recurrence_pair_ordinals": [
+              0,
+              3,
+              10
+            ],
+            "heredity_contribution_pair_ordinals": [
+              10
+            ],
+            "primary_and_heredity_pair_ordinals": [
+              10
+            ],
+            "mediation_aligned_pair_ordinals": []
+          },
+          "panel_canonical_sha256": "5019b827b796a9021bd7a4ec893d4b2d87273187e2427210fcda9d8537985717",
+          "panel_file_sha256": "9240a42787d4e39a4f69985728f23a464d837fb1a42445a352948a7fedc2dae5",
+          "artifact_manifest_canonical_sha256": "730caf9267613f45a10a1f2c25ee279b4354422affc669d510476f28692a497e",
+          "artifact_manifest_file_sha256": "c43dfbe17e0015e649eef6ef48357229cf44a41e97f52f630e639a8031dcb5d7",
+          "controller_stdout_sha256": "c87f73cc5e9103731a50e70f7132a4740db7e8ee539daa54a906d563affc204a",
+          "controller_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "assessor_stdout_sha256": "0779f63bb74f9b1a267bb8e93f8362817b022615989442ead475261f4ce7ddac",
+          "assessor_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "scientific_verdict": "NONE_PANEL_INVALID_BEFORE_SELECTION_GATE",
+          "selection_qualification": false,
+          "baseline_promotion_authorized": false,
+          "same_owner_B2_changed": false,
+          "cross_owner_mediation_admitted": false,
+          "resume_or_rerun_authorized": false,
+          "reassessment_authorized": false,
+          "target_identity_family_retired": true,
+          "latent_ownership_mechanism_admitted": false,
+          "correlated_mutation_mechanism_admitted": false,
+          "scientific_interpretation": "All 34 anchored branches first differed at subject_vm_logits and included the treated owner, but 4 of 13 later canonical-intent divergences manifested first at another owner (records 3/9/16/19). Sidecar integrity and paired policy RNG were exact, so the repeated fail-close now points to cross-tick causal-responsibility/owner-identifiability rather than RNG or observer drift.",
+          "next_p0": "REVIEW_REPEATED_CROSS_OWNER_CAUSAL_RESPONSIBILITY_AFTER_INTEGRATED_V3_FAIL_CLOSED"
+        }
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PANEL"
+      ],
+      "result_summary": "Formal fresh 320xxx V3 completed mechanically and compact sidecar passed, but independent assessment returned INVALID_FAIL_CLOSED: 4/34 anchored branches had FIRST_INTENT_DIVERGENCE_OWNER_MISMATCH. All anchored branches first differed at treated-containing subject_vm_logits; 4 of 13 later canonical divergences were cross-owner first. No Selection verdict; 320xxx retired; repeated-failure causal-responsibility source review next."
     }
   ]
 }

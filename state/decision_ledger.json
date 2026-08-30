@@ -3682,6 +3682,19 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PANEL"
       ],
       "next_p0": "EXECUTE_FRESH_SAMPLED_POLICY_INTEGRATED_B2_B4_V3_COMPACT_POLICY_SIDECAR"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PANEL",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3",
+      "status": "INVALID_PANEL_REPEATED_CROSS_OWNER_FIRST_INTENT_CAUSAL_RESPONSIBILITY_SOURCE_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.372_fresh_integrated_B2_B4_v3_repeated_cross_owner_fail_closed.md",
+      "decision": "Freeze 320xxx V3 as single-use INVALID_FAIL_CLOSED, not a Selection negative. Compact sidecar passed all 34 anchored branches and showed treated-containing subject_vm_logits as the first policy difference in 34/34, while 4/13 later canonical-intent divergences manifested first at another owner with exact paired RNG/recomputed Action. Because the same owner-mismatch failure recurred after v0.361, do not fresh-target churn or relax B2 posthoc; perform a zero-Simulation causal-responsibility/ownership architecture source review before any further integrated target.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PANEL",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PANEL"
+      ],
+      "next_p0": "REVIEW_REPEATED_CROSS_OWNER_CAUSAL_RESPONSIBILITY_AFTER_INTEGRATED_V3_FAIL_CLOSED"
     }
   ]
 }
