@@ -3582,6 +3582,18 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-REVIEW"
       ],
       "next_p0": "EXECUTE_FRESH_SAMPLED_POLICY_CROSS_OWNER_POLICY_PHASE_CAUSAL_TRACE_V1"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-V1-PANEL",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-V1",
+      "status": "DIAGNOSTIC_COMPLETE_TREATED_OWNER_LOGIT_LOCALIZED_BOUNDED_MULTI_TICK_ACTION_TRACE_NEXT",
+      "source_doc": "docs/迭代/v0.364_sampled_policy_cross_owner_policy_phase_trace结果与下一步.md",
+      "decision": "Freeze V1 as a successful one-tick causal-surface localization: 11/16 worlds first diverge only at the treated owner SubjectVM-logit layer and 0 worlds first diverge cross-owner; however no sampled Action/canonical intent changes in one tick. Do not pay full B3/B4 yet and do not repeat the same one-tick panel. Next preregister a fresh bounded multi-tick trace that stops at the first sampled Action/canonical intent divergence or a fixed short horizon, preserving the same first-write cut and same-owner B2.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-V1-PANEL",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-V1-PREREGISTRATION"
+      ],
+      "next_p0": "PREREGISTER_FRESH_BOUNDED_MULTI_TICK_SAMPLED_ACTION_DIVERGENCE_TRACE_DIAGNOSTIC"
     }
   ]
 }

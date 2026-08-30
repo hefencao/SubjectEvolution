@@ -6568,6 +6568,52 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-REVIEW",
         "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V2-PANEL"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-V1-PANEL",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-V1",
+      "evidence_class": "DEVELOPMENT_PROBE",
+      "status": "COMPLETE_DIAGNOSTIC_TREATED_OWNER_SUBJECT_VM_LOGIT_LOCALIZED_NO_CROSS_OWNER_FIRST",
+      "source_doc": "docs/迭代/v0.364_sampled_policy_cross_owner_policy_phase_trace结果与下一步.md",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_sampled_policy_cross_owner_policy_phase_trace_v1",
+      "simulation_runs": 16,
+      "complete_final_world_artifacts": 16,
+      "partial_world_artifacts": 0,
+      "independent_assessment_runs": 1,
+      "controller_rc": 0,
+      "assessor_rc": 0,
+      "complete_diagnostic_worlds": 16,
+      "censored_no_opportunity_worlds": 0,
+      "invalid_worlds": 0,
+      "first_layer_counts": {
+        "subject_vm_logits": 11,
+        "none": 5
+      },
+      "treated_owner_first_worlds": 11,
+      "cross_owner_first_worlds": 0,
+      "sampled_action_divergence_worlds": 0,
+      "canonical_intent_divergence_worlds": 0,
+      "panel_canonical_sha256": "eb20ebe03c61871ba0e99465178c59ba209dc0aca1e62a14cdead3702a9eef4d",
+      "panel_file_sha256": "5583af0f8c28f30e648889093dda0712ca48f01bd6cbe28afeeb8af5104b23ba",
+      "artifact_manifest_canonical_sha256": "4431ce959182635751763b58b8715cb0a9721f8d862993defc02abe9430399a2",
+      "artifact_manifest_file_sha256": "70605f787ed48cf5da8c4ff2972e19a15f599ec7f8cfc80cc7de3c1c5e264918",
+      "selection_qualification": false,
+      "baseline_promotion_authorized": false,
+      "distributed_mediation_claimed": false,
+      "resume_or_rerun_authorized": false,
+      "reassessment_authorized": false,
+      "latent_ownership_implementation_authorized": false,
+      "correlated_mutation_implementation_authorized": false,
+      "artifacts": [
+        "docs/迭代/v0.364_sampled_policy_cross_owner_policy_phase_trace结果与下一步.md",
+        "docs/results/SUBJECT_NN_SAMPLED_POLICY_CROSS_OWNER_POLICY_PHASE_TRACE_V1.md",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_sampled_policy_cross_owner_policy_phase_trace_v1/panel_report.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_sampled_policy_cross_owner_policy_phase_trace_v1/artifact_manifest.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-V1-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-POLICY-PHASE-CAUSAL-TRACE-REVIEW"
+      ]
     }
   ]
 }
