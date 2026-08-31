@@ -4081,6 +4081,18 @@
         "EVID-SG14-GRAPH-OWNED-VALUE-READOUT"
       ],
       "next_p0": "PREREGISTER_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR",
+      "status": "INTRINSIC_PLASTICITY_ALIGNMENT_TARGET_FROZEN_EXECUTION_SEPARATE_NO_V7",
+      "source_doc": "docs/迭代/v0.405_generic_node_intrinsic_plasticity_selection_alignment资格预注册.md",
+      "decision": "Freeze the matched-precursor period/bias alignment discriminator before any world execution. Execute only the eight frozen 64x64 F1 shared-world records after a clean prereg commit and assess once. The primary gate is repeatable per-label Learning-specific birth difference-of-differences in both independent standing panels; no mean-positive fitness or Selection claim is authorized.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PREREGISTRATION",
+        "EVID-SUBJECT-NN-INTRINSIC-EVOLVABILITY-POST-SOURCE-HEALTH-SELECTION-ALIGNMENT-REVIEW"
+      ],
+      "next_p0": "EXECUTE_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR"
     }
   ]
 }

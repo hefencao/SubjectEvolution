@@ -5373,9 +5373,8 @@ def test_v0404_post_source_health_review_admits_alignment_discriminator_not_v7()
     source="docs/迭代/v0.404_intrinsic_evolvability_source_health后plasticity_selection_alignment_source-first审查.md"
     evid="EVID-SUBJECT-NN-INTRINSIC-EVOLVABILITY-POST-SOURCE-HEALTH-SELECTION-ALIGNMENT-REVIEW"
     dec="DEC-SUBJECT-NN-INTRINSIC-EVOLVABILITY-POST-SOURCE-HEALTH-SELECTION-ALIGNMENT-REVIEW"
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==[next_id]
-    assert manifest["active_iteration_source"]==source and manifest["active_task"]["id"]==rid and manifest["active_task"]["next_p0"]==next_id
+    assert experiments_doc["active_experiment_id"] != rid and manifest["active_experiment_id"] != rid
+    assert experiments[rid]["next_experiment_ids"] == [next_id]
     x=experiments[rid]; pr=x["protocol"]
     assert x["status"]=="COMPLETE_ZERO_SIM_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR_ADMITTED_NO_V7" and x["source_doc"]==source
     assert pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["fresh_target_created"] is False and pr["shared_runtime_change"] is False
@@ -5397,22 +5396,84 @@ def test_v0404_post_source_health_review_admits_alignment_discriminator_not_v7()
     assert ad["same_variants_copied_across_learning_pair"] is True and ad["ecological_structure_mutation_enabled"] is False and ad["ordinary_f1_world_lifecycle_reused"] is True
     assert ad["outcome_derived_structure_selection"] is False and ad["good_period_or_bias_direction_predeclared"] is False
     assert ad["claim_boundary"]=="INTRINSIC_STRUCTURE_X_LIFETIME_LEARNING_ECOLOGICAL_ALIGNMENT_ONLY_NOT_SELECTION_QUALIFICATION"
-    pending=experiments[next_id]
-    assert pending["status"]=="PENDING_SOURCE_FIRST_PREREG_INTRINSIC_STANDING_VARIATION_WRITE_CUT_ALIGNMENT"
-    assert pending["protocol"]["simulation_runs"]==pending["protocol"]["simulation_step_calls"]==0 and pending["protocol"]["target_created"] is False
-    assert pending["protocol"]["standing_intrinsic_mutation_only"] is True and pending["protocol"]["ecological_structure_mutation_enabled"] is False
-    assert pending["protocol"]["same_variants_paired_intact_write_cut"] is True and pending["protocol"]["template_control_required"] is True
-    assert pending["protocol"]["selection_qualification"] is False and pending["protocol"]["V7_authorized"] is False and pending["protocol"]["outcome_derived_selector"] is False
+    assert next_id in experiments
     ev=evidence[evid]
     assert ev["status"]=="ZERO_SIM_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR_ADMITTED_NO_V7" and ev["simulation_runs"]==ev["simulation_step_calls"]==0
     assert ev["existing_selection_auto_enables_intrinsic_mutation"] is False and ev["alignment_discriminator_admitted"] is True and ev["selection_qualification"] is False and ev["V7_authorized"] is False
     de=decisions[dec]
     assert de["status"]=="INTRINSIC_STANDING_VARIATION_WRITE_CUT_ALIGNMENT_DISCRIMINATOR_NEXT_NO_V7" and de["next_p0"]==next_id
+    assert dec in manifest["active_decision_ids"]
+    assert (ROOT/source).is_file()
+
+def test_v0405_intrinsic_plasticity_alignment_target_is_frozen_before_execution() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="PREREGISTER_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR"
+    execute="EXECUTE_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR"
+    source="docs/迭代/v0.405_generic_node_intrinsic_plasticity_selection_alignment资格预注册.md"
+    evid="EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PREREGISTRATION"
+    dec="DEC-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PREREGISTRATION"
+    target_rel="studies/d1z_subject_vm_node_intrinsic_plasticity_selection_alignment_v1/target.json"
+    bank_rel="studies/d1z_subject_vm_node_intrinsic_plasticity_selection_alignment_v1/variant_bank.json"
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==[execute]
+    assert manifest["active_iteration_source"]==source
+    assert manifest["active_task"]["id"]==rid and manifest["active_task"]["next_p0"]==execute
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="PREREGISTRATION_COMPLETE_TARGET_FROZEN_EXECUTION_SEPARATE_SINGLE_USE_UNIT" and x["source_doc"]==source
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==0
+    assert pr["target_identity"]=="c8b7e8f2868ce2f72456bcdb2729393a6008c2a9b9dac6b287c55a5aef0ea249"
+    assert pr["target_file_sha256"]=="e2dd17bc8c8cf5e6f539a52f747be030a89a156dab5ae4914b81bfff534403df"
+    assert pr["source_identity_count"]==22
+    assert pr["variant_bank_identity"]=="03ce7d42862d22a52935eae897f336c6d9f456ba6b97eedbbfdacff16896536f"
+    assert pr["variant_bank_file_sha256"]=="c02b5c6c0de00b33a87309b925f4147caaef3afb7d75185e67167bbfb659d03f"
+    assert pr["standing_seeds"]==[1933233881,1479905375]
+    assert pr["ecology_seeds"]==[590518939,2001654133,2139589432,848685031]
+    assert pr["founders"]==64 and pr["pairs"]==32 and pr["cycles"]==64 and pr["experience_density_multiplier"]==2
+    assert pr["formal_record_count"]==8 and pr["formal_record_execution_count"]==0 and pr["formal_assessment_execution_count"]==0
+    assert pr["matched_precursor_design"] is True and pr["raw_f1_scaffold_learning_substrate_zero_source_audit"] is True
+    assert pr["all_32_labels_retained_per_panel"] is True and pr["structure_selected_by_result"] is False
+    assert pr["panel_learning_capable_precursor_count"]==[28,24]
+    assert pr["panel_unique_intrinsic_delta_signature_count"]==[32,32]
+    assert pr["panel_intrinsic_period_mutations"]==pr["panel_intrinsic_bias_mutations"]==[32,32]
+    assert pr["intrinsic_stage_other_mutation_zero"] is True and pr["ecological_structure_mutation_enabled"] is False
+    assert pr["inherited_linear_policy_mutation_enabled"] is False
+    assert pr["minimum_nonzero_effect_labels_each_replicate"]==8 and pr["minimum_distinct_effect_values_each_replicate"]==4
+    assert pr["both_panels_must_independently_pass"] is True
+    assert pr["selection_qualification"] is False and pr["V7_authorized"] is False and pr["integrated_B0_B4_qualification"] is False
+    assert pr["overall_positive_fitness_direction_claimed"] is False and pr["shared_runtime_change"] is False
+    assert pr["next_p0"]==execute
+    target=_json(target_rel)
+    assert target["canonical_sha256"]==pr["target_identity"]
+    assert hashlib.sha256((ROOT/target_rel).read_bytes()).hexdigest()==pr["target_file_sha256"]
+    assert len(target["source_identity"])==22
+    for item in target["source_identity"]:
+        _assert_frozen_source_identity(item)
+    bank=_json(bank_rel)
+    assert bank["canonical_sha256"]==pr["variant_bank_identity"]
+    assert hashlib.sha256((ROOT/bank_rel).read_bytes()).hexdigest()==pr["variant_bank_file_sha256"]
+    exec_unit=experiments[execute]
+    assert exec_unit["status"]=="PENDING_CLEAN_PREREG_COMMIT_SINGLE_USE_8_RECORD_EXECUTION"
+    assert exec_unit["protocol"]["formal_record_execution_count"]==0 and exec_unit["protocol"]["assessment_execution_count"]==0
+    assert exec_unit["protocol"]["selection_qualification"] is False and exec_unit["protocol"]["V7_authorized"] is False
+    ev=evidence[evid]
+    assert ev["status"]=="TARGET_FROZEN_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_EXECUTION_PENDING_NO_V7"
+    assert ev["formal_record_count"]==8 and ev["formal_record_execution_count"]==ev["formal_assessment_execution_count"]==0
+    assert ev["panel_learning_capable_precursor_count"]==[28,24] and ev["panel_unique_intrinsic_delta_signature_count"]==[32,32]
+    assert ev["selection_qualification"] is False and ev["V7_authorized"] is False and ev["result_root_present_at_freeze"] is False
+    de=decisions[dec]
+    assert de["status"]=="INTRINSIC_PLASTICITY_ALIGNMENT_TARGET_FROZEN_EXECUTION_SEPARATE_NO_V7" and de["next_p0"]==execute
     assert dec in manifest["active_decision_ids"] and manifest["recent_decision_ids"][-1]==dec
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
     by={item["id"]:item for item in issue["competing_explanations"]}
-    assert issue["status"]=="ACTIVE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR_REQUIRED_NO_V7" and issue["next_experiment_ids"]==[next_id]
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="V7_BLOCKED_INTRINSIC_STANDING_VARIATION_WRITE_CUT_ALIGNMENT_FIRST"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="INTRINSIC_EVOLVABILITY_SOURCE_HEALTH_QUALIFIED_SELECTION_ALIGNMENT_UNTESTED"
+    assert issue["status"]=="ACTIVE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_TARGET_FROZEN_EXECUTION_PENDING_NO_V7" and issue["next_experiment_ids"]==[execute]
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="V7_BLOCKED_INTRINSIC_ALIGNMENT_TARGET_FROZEN_EXECUTION_PENDING"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="INTRINSIC_PLASTICITY_ALIGNMENT_TARGET_FROZEN_EXECUTION_PENDING"
     assert evid in by["HYP-SUBNNSELECT-D-SELECTION"]["evidence_ids"] and evid in by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["evidence_ids"]
     assert (ROOT/source).is_file()
+    assert sum(1 for _ in (ROOT/"docs/PROJECT_STATUS.md").open(encoding="utf-8")) < 160
+    assert execute in (ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")

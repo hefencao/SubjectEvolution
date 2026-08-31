@@ -1,0 +1,263 @@
+{
+  "canonical_sha256": "c8b7e8f2868ce2f72456bcdb2729393a6008c2a9b9dac6b287c55a5aef0ea249",
+  "claim_boundary": "Can qualify only repeatable variant-specific interaction between frozen intrinsic period/base-bias standing structure and retained lifetime Learning under ordinary F1 ecology. It does not qualify an overall fitness advantage, Selection, integrated B0-B4 mediation, V7, RL, scalar value, policy-task performance, latent ownership, correlated motif mutation or parameter tuning.",
+  "ecology_seeds": [
+    590518939,
+    2001654133,
+    2139589432,
+    848685031
+  ],
+  "engineering_version": "0.266.0",
+  "evidence_class": "PREREGISTRATION",
+  "execution_contract": {
+    "assessment_after_all_records_only": true,
+    "assessment_single_use": true,
+    "cycles_per_world": 64,
+    "formal_execution_after_clean_prereg_commit_only": true,
+    "formal_max_workers": 16,
+    "founders_per_world": 64,
+    "result_root_policy": "project-external",
+    "result_subdir": "subject_vm_node_intrinsic_plasticity_selection_alignment_v1",
+    "shared_world_intact_write_cut_pairing": true,
+    "simulation_records": 8,
+    "single_use_result_root": true,
+    "world_ticks_per_world": 192,
+    "worlds_per_record": 1
+  },
+  "factorial_estimand": {
+    "directional_fitness_claim": false,
+    "matched_template_difference": "E(label,replicate) = delta_births_intrinsic_period_bias - delta_births_matched_preintrinsic_template",
+    "primary_repeatability": "Spearman rank correlation of E(label,replicate_1) versus E(label,replicate_2) across all 32 labels, evaluated independently in both standing panels",
+    "secondary": "same difference-of-differences for final alive; descriptive only",
+    "within_shared_world": "delta_births = cumulative_births_intact - cumulative_births_write_cut"
+  },
+  "fresh_seed_exact_token_audit": {
+    "audit_before_target_freeze": true,
+    "external_SubjectEvolution_results": "NONE",
+    "tracked_repository": "NONE"
+  },
+  "mechanical_preflight": {
+    "formal_ecology_records_executed_before_target_freeze": 0,
+    "formal_result_root_exists_before_freeze": false,
+    "preregistration_simulation_runs": 0,
+    "preregistration_simulation_step_calls": 0,
+    "variant_bank_generated_with_direct_SubjectVMRuntime_only": true
+  },
+  "not_authorized_even_if_qualified": [
+    "Selection V7",
+    "integrated B0-B4 target",
+    "overall positive fitness/Selection claim",
+    "step_scale or policy-temperature tuning",
+    "same-owner B2 relaxation",
+    "static/dynamic gain selector",
+    "latent ownership",
+    "correlated motif mutation"
+  ],
+  "panel_ecology": [
+    [
+      590518939,
+      2001654133
+    ],
+    [
+      2139589432,
+      848685031
+    ]
+  ],
+  "parameters": {
+    "base_standing_generations": 3,
+    "bias_max": 1.0,
+    "bias_min": -1.0,
+    "bias_mutation_std": 0.25,
+    "cycles": 64,
+    "experience_density_multiplier": 2,
+    "founders": 64,
+    "intrinsic_field_probability": 1.0,
+    "intrinsic_generations": 1,
+    "material_per_channel_per_object": 0.0125,
+    "max_activation_period": 4,
+    "max_entities": 192,
+    "minimum_distinct_effect_values": 4,
+    "minimum_learning_capable_base_labels": 8,
+    "minimum_nonzero_effect_labels": 8,
+    "minimum_unique_intrinsic_delta_signatures": 24,
+    "objects_per_cycle": 32,
+    "pairs": 32,
+    "permutation_count": 4096,
+    "permutation_p_max": 0.05
+  },
+  "permutation_test": {
+    "null": "replicate-2 E values are exchangeable across variant labels under no repeatable structure identity effect",
+    "p_value": "(1 + exceedance_count) / (1 + 4096)",
+    "permutation_generation": "for each panel and permutation index, sort labels by sha256(STUDY_ID|repeatability-null|standing_seed|permutation_index|label); outcome values never enter permutation construction",
+    "tail": "one-sided rho_permuted >= rho_observed"
+  },
+  "preregistration_simulation_runs": 0,
+  "qualification_gate": {
+    "all_8_records_mechanically_valid": true,
+    "all_eight_actions_observed": true,
+    "both_cohorts_pay_plasticity_cost_and_receive_updates": true,
+    "both_panels_must_independently_pass": true,
+    "each_record_exact_32_pairs": true,
+    "ecological_structural_feedback_plasticity_mutation_zero": true,
+    "independent_result_blind_label_permutation_between_ecology_replicates": true,
+    "inherited_linear_policy_mutation_zero": true,
+    "intrinsic_and_template_use_same_label_to_pair_placement_within_replicate": true,
+    "minimum_distinct_E_values_each_replicate": 4,
+    "minimum_nonzero_E_labels_each_replicate": 8,
+    "panel_0_spearman_positive_and_permutation_p_le": 0.05,
+    "panel_1_spearman_positive_and_permutation_p_le": 0.05,
+    "permutation_count_each_panel": 4096,
+    "same_label_structure_exact_within_intact_write_cut_pair": true,
+    "write_cut_acquired_state_zero_after_each_step_and_final": true
+  },
+  "question": "Does outcome-free period/base-bias standing variation create repeatable, variant-specific Learning-dependent reproductive consequences in ordinary F1 shared-world ecology beyond each variant's exact pre-intrinsic template background?",
+  "record_identities": [
+    {
+      "ecology_seed": 590518939,
+      "panel_index": 0,
+      "structure_arm": "matched-preintrinsic-template"
+    },
+    {
+      "ecology_seed": 590518939,
+      "panel_index": 0,
+      "structure_arm": "intrinsic-period-bias"
+    },
+    {
+      "ecology_seed": 2001654133,
+      "panel_index": 0,
+      "structure_arm": "matched-preintrinsic-template"
+    },
+    {
+      "ecology_seed": 2001654133,
+      "panel_index": 0,
+      "structure_arm": "intrinsic-period-bias"
+    },
+    {
+      "ecology_seed": 2139589432,
+      "panel_index": 1,
+      "structure_arm": "matched-preintrinsic-template"
+    },
+    {
+      "ecology_seed": 2139589432,
+      "panel_index": 1,
+      "structure_arm": "intrinsic-period-bias"
+    },
+    {
+      "ecology_seed": 848685031,
+      "panel_index": 1,
+      "structure_arm": "matched-preintrinsic-template"
+    },
+    {
+      "ecology_seed": 848685031,
+      "panel_index": 1,
+      "structure_arm": "intrinsic-period-bias"
+    }
+  ],
+  "review_commit": "0c38f12b4f9af8845cbd944294349e4c400f4f4e",
+  "runtime_schema": "se-subject-vm-runtime-v26",
+  "schema": "se-subject-vm-node-intrinsic-plasticity-selection-alignment-target-v1",
+  "seed_derivation": "sha256(review commit | v0.405 | generic-node-intrinsic-plasticity-selection-alignment | family | index), first31bits",
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.404_intrinsic_evolvability_source_health后plasticity_selection_alignment_source-first审查.md",
+      "sha256": "6eae3a1504f55f981bb6b679dd078fbed21c7bb7003de08498809c3be70b900b"
+    },
+    {
+      "path": "docs/迭代/v0.405_generic_node_intrinsic_plasticity_selection_alignment资格预注册.md",
+      "sha256": "4e2a852e34f6333c03179ec648e602e484f8b376d8f7e26af93e0d41a8802e0f"
+    },
+    {
+      "path": "studies/d1z_subject_vm_node_intrinsic_plasticity_selection_alignment_v1/README.md",
+      "sha256": "9eac727b1f86784dbe6527024e4a7cba3c0959c5aa27d29ce74ff681cfd7d00a"
+    },
+    {
+      "path": "studies/d1z_subject_vm_node_intrinsic_plasticity_selection_alignment_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "85d4196a80f258c9d7998443873da8d03547d5fcd160e1cc12b365b985bf1fc2"
+    },
+    {
+      "path": "studies/d1z_subject_vm_node_intrinsic_plasticity_selection_alignment_v1/contract.py",
+      "sha256": "850c697381804bb67b2ebf3d7eaae5464b661b34ba432186519a1c2fa908fdcf"
+    },
+    {
+      "path": "studies/d1z_subject_vm_node_intrinsic_plasticity_selection_alignment_v1/bank.py",
+      "sha256": "4a194d8617ad8576c845447a5e15a452457b076e31ddeaf985b6427a1d2bd850"
+    },
+    {
+      "path": "studies/d1z_subject_vm_node_intrinsic_plasticity_selection_alignment_v1/run_probe.py",
+      "sha256": "8ccda6b65b0a15889fc3d3d35a2479f805247a900426fd8c16e4e0b39315da1d"
+    },
+    {
+      "path": "studies/d1z_subject_vm_node_intrinsic_plasticity_selection_alignment_v1/assess.py",
+      "sha256": "f6c641f80f7a9c40f4e272b7793e86f80f48ae4d239f8e2aeb7d98ec24a21acf"
+    },
+    {
+      "path": "studies/d1z_subject_vm_node_intrinsic_plasticity_selection_alignment_v1/test_contract.py",
+      "sha256": "b6a257985e08daa1c572a779464acb67211861f3c87a6d325b100eeecb28f148"
+    },
+    {
+      "path": "studies/d1z_subject_vm_node_intrinsic_plasticity_selection_alignment_v1/variant_bank.json",
+      "sha256": "c02b5c6c0de00b33a87309b925f4147caaef3afb7d75185e67167bbfb659d03f"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "df27e92f1274f4d13969a081c6da3d185fe4e2165c59d0f174c58e378ac11785"
+    },
+    {
+      "path": "src/se/__init__.py",
+      "sha256": "a27dafe51139b63edb1aa0a143669b8a3288aebb7e6499d7c08010b533a8b716"
+    },
+    {
+      "path": "src/se/experiments/catalytic_feedback_network_incubation_f1.py",
+      "sha256": "09d52c9a7011f42824e752cfe90a623bb3d6ff2da134fe232e28fbe98f9450e4"
+    },
+    {
+      "path": "src/se/experiments/catalytic_feedback_network_incubation_f1_within_world_selection.py",
+      "sha256": "df9aeb37cb121c1ae9b50449473140f2356def8d67f2d1c297e956f6f8121518"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_feedback_mixing_standing_variation.py",
+      "sha256": "c251e11da99e4622d83311724700ecc4a78bde9a8ab1ec91ba7fff35e152c386"
+    },
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "6b6f85eeef5fc79ea9f29bc5a4f27f59e1328dfd21cec631d8fa8d1dea268283"
+    },
+    {
+      "path": "src/se/subject_vm/lifecycle.py",
+      "sha256": "8b06e459b8a599ffa0887de0ddfeb78e4a74ae4a49952ce80ef3e4add3bcb8f9"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "ff5f296b0468c9a92cd6f44eb2f7527dfc4180117abc37ac9a164a1640a39f24"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "40475695bc46ac6dd459a5db88669e01ffb123c65daea66badfd59f1adabbf04"
+    },
+    {
+      "path": "src/se/subject_vm/topology_evolution.py",
+      "sha256": "2775944b10baaa5bd5120691712a83283fbf2983635efed32556dc0b627ce300"
+    },
+    {
+      "path": "tests/test_catalytic_feedback_network_incubation_f1.py",
+      "sha256": "e55af3e924afce541f6a191d24e688e8ddec13d26a4e0acf5f53d8b45c199a0e"
+    },
+    {
+      "path": "tests/test_subject_vm_node_intrinsic_evolvability_v0401.py",
+      "sha256": "7eb4eb343efa8c7856fe51a51deee11aef2c334d8b93f2a6194eca53e9d001c5"
+    }
+  ],
+  "standing_seeds": [
+    1933233881,
+    1479905375
+  ],
+  "study_id": "SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-V1",
+  "variant_bank": {
+    "canonical_sha256": "03ce7d42862d22a52935eae897f336c6d9f456ba6b97eedbbfdacff16896536f",
+    "file_sha256": "c02b5c6c0de00b33a87309b925f4147caaef3afb7d75185e67167bbfb659d03f",
+    "panel_count": 2,
+    "variant_count": 64,
+    "verified": true
+  },
+  "variant_bank_role": "Frozen before world execution. Each label has an outcome-free broad F1 learning-structure precursor and an exact one-birth period/bias-only descendant. Formal worlds load these exact structures; they do not generate or select structures from ecological outcomes."
+}

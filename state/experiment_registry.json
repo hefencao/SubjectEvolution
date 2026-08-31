@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_QUALIFIED_GENERIC_NODE_INTRINSIC_EVOLVABILITY_BEFORE_SELECTION_RETEST",
+  "active_experiment_id": "PREREGISTER_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR",
   "next_experiment_ids": [
-    "PREREGISTER_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR"
+    "EXECUTE_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR"
   ],
   "experiments": [
     {
@@ -20812,42 +20812,156 @@
     {
       "id": "PREREGISTER_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR",
       "type": "PREREGISTRATION_UNIT",
-      "status": "PENDING_SOURCE_FIRST_PREREG_INTRINSIC_STANDING_VARIATION_WRITE_CUT_ALIGNMENT",
+      "status": "PREREGISTRATION_COMPLETE_TARGET_FROZEN_EXECUTION_SEPARATE_SINGLE_USE_UNIT",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Preregister a bounded, outcome-independent period/bias-only standing-variation × lifetime write-cut ecological alignment discriminator before any integrated Selection retest.",
       "parent_experiment_id": "REVIEW_QUALIFIED_GENERIC_NODE_INTRINSIC_EVOLVABILITY_BEFORE_SELECTION_RETEST",
-      "source_doc": "docs/迭代/v0.404_intrinsic_evolvability_source_health后plasticity_selection_alignment_source-first审查.md",
+      "source_doc": "docs/迭代/v0.405_generic_node_intrinsic_plasticity_selection_alignment资格预注册.md",
       "stop_conditions": [
-        "Do not create V7 or reuse integrated V6 target/identities.",
-        "Generate intrinsic standing variation before ecology without world/outcome/fitness access; do not preselect high-gain or historically successful structures.",
-        "Copy the same standing variants into intact/write-cut arms and include template intact/write-cut control.",
-        "Disable ongoing topology/feedback/plasticity mutation during ecological measurement so the manipulated hereditary factor is standing period/bias structure only.",
-        "Reuse ordinary F1 world/lifecycle and write-cut semantics; no reward/value/fitness owner or policy/B2 tuning.",
-        "Freeze fresh seeds, scale, lineage metrics and qualification rule before any execution."
+        "Do not modify the frozen target, variant bank, v0.405 authority or any of the 22 target source identities after freeze.",
+        "Do not execute any formal shared-world record before the clean preregistration commit.",
+        "Do not regenerate, filter or select the frozen 32-label standing panels from ecological outcomes.",
+        "During ecology keep topology, feedback-structure, plasticity-structure and inherited linear-policy mutation exactly zero.",
+        "Do not change seeds, 64x64 scale, difference-of-differences estimand, support gates or 4096-permutation rule after observing formal records.",
+        "Even a qualified alignment result does not qualify Selection, integrated B0-B4 or V7."
       ],
       "protocol": {
+        "mode": "generic-node-intrinsic-plasticity-selection-alignment-v1-preregistration",
         "simulation_runs": 0,
         "simulation_step_calls": 0,
-        "target_created": false,
+        "runtime_baseline_version": "0.266.0",
+        "runtime_schema": "se-subject-vm-runtime-v26",
+        "review_commit": "0c38f12b4f9af8845cbd944294349e4c400f4f4e",
+        "target_path": "studies/d1z_subject_vm_node_intrinsic_plasticity_selection_alignment_v1/target.json",
+        "target_identity": "c8b7e8f2868ce2f72456bcdb2729393a6008c2a9b9dac6b287c55a5aef0ea249",
+        "target_file_sha256": "e2dd17bc8c8cf5e6f539a52f747be030a89a156dab5ae4914b81bfff534403df",
+        "source_identity_count": 22,
+        "variant_bank_path": "studies/d1z_subject_vm_node_intrinsic_plasticity_selection_alignment_v1/variant_bank.json",
+        "variant_bank_identity": "03ce7d42862d22a52935eae897f336c6d9f456ba6b97eedbbfdacff16896536f",
+        "variant_bank_file_sha256": "c02b5c6c0de00b33a87309b925f4147caaef3afb7d75185e67167bbfb659d03f",
+        "standing_seeds": [
+          1933233881,
+          1479905375
+        ],
+        "ecology_seeds": [
+          590518939,
+          2001654133,
+          2139589432,
+          848685031
+        ],
+        "fresh_seed_exact_token_audit": {
+          "tracked_repository": "NONE",
+          "external_SubjectEvolution_results": "NONE"
+        },
+        "founders": 64,
+        "pairs": 32,
+        "max_entities": 192,
+        "cycles": 64,
+        "experience_density_multiplier": 2,
+        "formal_record_count": 8,
+        "formal_record_execution_count": 0,
+        "formal_assessment_execution_count": 0,
+        "matched_precursor_design": true,
+        "raw_f1_scaffold_learning_substrate_zero_source_audit": true,
+        "all_32_labels_retained_per_panel": true,
+        "structure_selected_by_result": false,
+        "panel_learning_capable_precursor_count": [
+          28,
+          24
+        ],
+        "panel_unique_intrinsic_delta_signature_count": [
+          32,
+          32
+        ],
+        "panel_intrinsic_period_mutations": [
+          32,
+          32
+        ],
+        "panel_intrinsic_bias_mutations": [
+          32,
+          32
+        ],
+        "intrinsic_stage_other_mutation_zero": true,
+        "ecological_structure_mutation_enabled": false,
+        "inherited_linear_policy_mutation_enabled": false,
+        "primary_estimand": "E(label,replicate)=(births_intact-births_write_cut)_intrinsic-(births_intact-births_write_cut)_matched_preintrinsic_template",
+        "primary_repeatability": "per-panel Spearman across 32 labels, positive, deterministic 4096-label-permutation one-sided p<=0.05",
+        "minimum_nonzero_effect_labels_each_replicate": 8,
+        "minimum_distinct_effect_values_each_replicate": 4,
+        "both_panels_must_independently_pass": true,
+        "prefreeze": {
+          "contract_tests_passed": 11,
+          "variant_bank_direct_runtime_only": true,
+          "formal_ecology_record_execution_count": 0,
+          "formal_result_root_absent": true,
+          "target_verify_passed": true,
+          "frozen_source_identity_recheck_passed": true
+        },
         "shared_runtime_change": false,
         "selection_qualification": false,
         "V7_authorized": false,
-        "outcome_derived_selector": false,
-        "standing_intrinsic_mutation_only": true,
-        "ecological_structure_mutation_enabled": false,
-        "same_variants_paired_intact_write_cut": true,
-        "template_control_required": true,
-        "ordinary_f1_ecology_reused": true,
-        "fresh_seed_audit_required": true
+        "integrated_B0_B4_qualification": false,
+        "overall_positive_fitness_direction_claimed": false,
+        "same_owner_B2_changed": false,
+        "step_scale_temperature_temporal_tuning_authorized": false,
+        "latent_ownership_mechanism_authorized": false,
+        "correlated_mutation_mechanism_authorized": false,
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_node_intrinsic_plasticity_selection_alignment_v1",
+        "formal_max_workers": 16,
+        "next_p0": "EXECUTE_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR"
       },
       "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PREREGISTRATION",
         "EVID-SUBJECT-NN-INTRINSIC-EVOLVABILITY-POST-SOURCE-HEALTH-SELECTION-ALIGNMENT-REVIEW",
         "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-SOURCE-HEALTH-PANEL",
         "EVID-SG14-GRAPH-OWNED-VALUE-READOUT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first preregistration only; no target, seed panel or Simulation has been created.",
+      "result_summary": "v0.405 freezes two 32-label matched-precursor standing panels and an 8-record 64-founder x64-cycle F1 shared-world discriminator. Bank source health passed on fixed fresh seeds; 11/11 prereg tests and target verification pass. Formal ecology has not run; Selection/V7 remain false.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR"
+      ]
+    },
+    {
+      "id": "EXECUTE_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR",
+      "type": "EXECUTION_UNIT",
+      "status": "PENDING_CLEAN_PREREG_COMMIT_SINGLE_USE_8_RECORD_EXECUTION",
+      "evidence_class": "FORMAL_PANEL",
+      "new_mechanism": false,
+      "purpose": "Execute the frozen v0.405 eight-record shared-world intrinsic structure × lifetime-Learning alignment discriminator, then assess exactly once from raw records.",
+      "parent_experiment_id": "PREREGISTER_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR",
+      "source_doc": "docs/迭代/v0.405_generic_node_intrinsic_plasticity_selection_alignment资格预注册.md",
+      "stop_conditions": [
+        "Require a clean preregistration commit with frozen target verification before any record.",
+        "Execute exactly the eight frozen panel/ecology/structure identities; never rerun a completed record.",
+        "Do not inspect or assess scientific direction until all eight records are mechanically complete.",
+        "Invoke the raw-only assessor exactly once after the mechanical gate.",
+        "No result can directly authorize V7 or Selection qualification."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "formal_record_count": 8,
+        "formal_record_execution_count": 0,
+        "assessment_execution_count": 0,
+        "target_path": "studies/d1z_subject_vm_node_intrinsic_plasticity_selection_alignment_v1/target.json",
+        "target_identity": "c8b7e8f2868ce2f72456bcdb2729393a6008c2a9b9dac6b287c55a5aef0ea249",
+        "target_file_sha256": "e2dd17bc8c8cf5e6f539a52f747be030a89a156dab5ae4914b81bfff534403df",
+        "variant_bank_file_sha256": "c02b5c6c0de00b33a87309b925f4147caaef3afb7d75185e67167bbfb659d03f",
+        "formal_max_workers": 16,
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_node_intrinsic_plasticity_selection_alignment_v1",
+        "single_use_result_root": true,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "fresh_target_created": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending clean-prereg-commit execution only; zero formal records and zero assessments have run.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

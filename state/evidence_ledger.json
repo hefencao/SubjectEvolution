@@ -8242,6 +8242,61 @@
         "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-SOURCE-HEALTH-PANEL",
         "EVID-SG14-GRAPH-OWNED-VALUE-READOUT"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR",
+      "evidence_class": "PREREGISTRATION",
+      "status": "TARGET_FROZEN_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_EXECUTION_PENDING_NO_V7",
+      "source_doc": "docs/迭代/v0.405_generic_node_intrinsic_plasticity_selection_alignment资格预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "review_commit": "0c38f12b4f9af8845cbd944294349e4c400f4f4e",
+      "target_identity": "c8b7e8f2868ce2f72456bcdb2729393a6008c2a9b9dac6b287c55a5aef0ea249",
+      "target_file_sha256": "e2dd17bc8c8cf5e6f539a52f747be030a89a156dab5ae4914b81bfff534403df",
+      "source_identity_count": 22,
+      "variant_bank_identity": "03ce7d42862d22a52935eae897f336c6d9f456ba6b97eedbbfdacff16896536f",
+      "variant_bank_file_sha256": "c02b5c6c0de00b33a87309b925f4147caaef3afb7d75185e67167bbfb659d03f",
+      "standing_seeds": [
+        1933233881,
+        1479905375
+      ],
+      "ecology_seeds": [
+        590518939,
+        2001654133,
+        2139589432,
+        848685031
+      ],
+      "formal_record_count": 8,
+      "formal_record_execution_count": 0,
+      "formal_assessment_execution_count": 0,
+      "panel_learning_capable_precursor_count": [
+        28,
+        24
+      ],
+      "panel_unique_intrinsic_delta_signature_count": [
+        32,
+        32
+      ],
+      "selection_qualification": false,
+      "V7_authorized": false,
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_node_intrinsic_plasticity_selection_alignment_v1",
+      "result_root_present_at_freeze": false,
+      "artifacts": [
+        "docs/迭代/v0.405_generic_node_intrinsic_plasticity_selection_alignment资格预注册.md",
+        "studies/d1z_subject_vm_node_intrinsic_plasticity_selection_alignment_v1/target.json",
+        "studies/d1z_subject_vm_node_intrinsic_plasticity_selection_alignment_v1/variant_bank.json",
+        "studies/d1z_subject_vm_node_intrinsic_plasticity_selection_alignment_v1/contract.py",
+        "studies/d1z_subject_vm_node_intrinsic_plasticity_selection_alignment_v1/bank.py",
+        "studies/d1z_subject_vm_node_intrinsic_plasticity_selection_alignment_v1/run_probe.py",
+        "studies/d1z_subject_vm_node_intrinsic_plasticity_selection_alignment_v1/assess.py",
+        "studies/d1z_subject_vm_node_intrinsic_plasticity_selection_alignment_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-INTRINSIC-EVOLVABILITY-POST-SOURCE-HEALTH-SELECTION-ALIGNMENT-REVIEW",
+        "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-SOURCE-HEALTH-PANEL",
+        "EVID-SG14-GRAPH-OWNED-VALUE-READOUT"
+      ]
     }
   ]
 }
