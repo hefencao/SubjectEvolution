@@ -4124,14 +4124,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_V2_CAPABILITY_B0_COLOCALIZATION_PREREGISTERED_EXECUTION_REQUIRED",
+      "status": "ACTIVE_V2_B0_COLOCALIZATION_REPEATABLE_POLICY_MANIFESTATION_REVIEW_REQUIRED",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "V2_CAPABILITY_B0_COLOCALIZATION_PREREGISTERED_EXECUTION_REQUIRED",
-          "statement": "The stale v1 capability false-positive is corrected, but the remaining question is pair-level organization: under fresh v2-qualified structure panels, do recurrent primary+exact-heredity pairs naturally receive generation>=1 first persistent Learning writes in both cohorts? A valid non-support would implicate structural/lifecycle co-localization rather than a globally weak writer.",
+          "status": "V2_B0_COLOCALIZATION_REPEATABLE_BOTH_PANELS_EXPOSURE_PREREQUISITE_CLOSED",
+          "statement": "Corrected v2 capability panels now repeatably co-localize recurrent primary+exact-heredity leverage with A/B generation>=1 first persistent writes: one identified pair in each fresh 344xxx panel, 0 invalid. B0 opportunity is no longer the next blocker; the remaining non-write primary+heredity pairs preserve dynamic-context sparsity rather than a structural false-positive.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
@@ -4205,7 +4205,8 @@
             "EVID-SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW",
             "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-PREREGISTRATION",
             "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-RESULT",
-            "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PREREGISTRATION"
+            "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PREREGISTRATION",
+            "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PANEL"
           ],
           "next_experiment_ids": []
         },
@@ -4285,14 +4286,15 @@
             "EVID-SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW",
             "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-PREREGISTRATION",
             "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-RESULT",
-            "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PREREGISTRATION"
+            "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PREREGISTRATION",
+            "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PANEL"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "B2_TO_B3_INTACT_7_OF_7_B3_TO_B4_ECOLOGICALLY_SPARSE_ONE_OF_SEVEN",
+          "status": "B0_COLOCALIZATION_CLOSED_B0_TO_CATEGORICAL_POLICY_MANIFESTATION_NEXT_OPEN_LAYER",
           "statement": "All 7 B2 branches already differ in reproduction state at B3; only one reaches accepted reproduction B4. Two of three direct REPRODUCE divergences are rejected by ordinary stateless capacity arbitration. This is sparse ecological consequence, not evidence for a missing semantic value/reward or reproduction-specific learned owner.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4365,14 +4367,15 @@
             "EVID-SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW",
             "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-PREREGISTRATION",
             "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-RESULT",
-            "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PREREGISTRATION"
+            "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PREREGISTRATION",
+            "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PANEL"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "V2_CAPABILITY_B0_PREREQUISITE_FROZEN_SELECTION_HOLD",
+          "status": "B0_PREREQUISITE_REPEATABLE_SELECTION_HOLD_PENDING_POLICY_AND_REPRODUCTION_MEDIATION",
           "statement": "V4 remains valid-not-qualified. Its three primary+heredity pairs fail at different gates (B0, B2, B4), so no single production optimizer tweak is source-justified. Selection stays HOLD while the sampled-policy capability contract is corrected and independently audited.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4448,14 +4451,15 @@
             "EVID-SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW",
             "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-PREREGISTRATION",
             "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-RESULT",
-            "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PREREGISTRATION"
+            "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PREREGISTRATION",
+            "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PANEL"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "STATIC_V2_SCHEMA_QUALIFIED_B0_COLOCALIZATION_PREREGISTERED",
+          "status": "V2_CAPABILITY_AND_B0_COLOCALIZATION_IDENTIFIED_NEXT_POLICY_MARGIN_OBSERVABILITY",
           "statement": "Mechanical branch/clone/owner identifiability is closed, but the experimental capability label is stale: local-activity-era static-policy-learning-affordance-v1 was retained during the sampled-policy credit-source transition and does not require eligible-parameter/policy-causal overlap. Versioned v2 static identifiability is required before another capability-qualified Selection design.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4528,7 +4532,8 @@
             "EVID-SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW",
             "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-PREREGISTRATION",
             "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-RESULT",
-            "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PREREGISTRATION"
+            "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PREREGISTRATION",
+            "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PANEL"
           ],
           "next_experiment_ids": []
         }

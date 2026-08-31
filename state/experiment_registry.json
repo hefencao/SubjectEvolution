@@ -18055,12 +18055,12 @@
     {
       "id": "SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3",
       "type": "EXPERIMENT",
-      "status": "TARGET_FROZEN_FRESH_V2_CAPABILITY_B0_COLOCALIZATION_PREREGISTRATION",
-      "evidence_class": "PREREGISTRATION",
+      "status": "COMPLETE_VALID_REPEATABLE_V2_CAPABILITY_B0_COLOCALIZATION_SUPPORTED_POLICY_MANIFESTATION_REVIEW_NEXT",
+      "evidence_class": "DEVELOPMENT_PROBE",
       "new_mechanism": false,
       "purpose": "Test the cheaper co-localization prerequisite under the corrected sampled-policy causal-affordance v2 panel floor before paying any new B2-B4 integrated Selection cost.",
       "parent_experiment_id": "SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT",
-      "source_doc": "docs/迭代/v0.383_v2_capability_sampled_policy_B0_colocalization资格预注册.md",
+      "source_doc": "docs/迭代/v0.384_v2_capability_sampled_policy_B0_colocalization资格结果.md",
       "stop_conditions": [
         "344xxx target/source identities are immutable after freeze; no seed/pair/horizon rescue.",
         "No historical successful pair or structure hash may be reused as a selector.",
@@ -18298,7 +18298,125 @@
         "selection_qualification": false,
         "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
         "direct_integrated_V5_authorized": false,
-        "next_p0": "EXECUTE_FRESH_V2_CAPABILITY_QUALIFIED_SAMPLED_POLICY_B0_COLOCALIZATION"
+        "next_p0": "REVIEW_V2_CAPABILITY_B0_TO_POLICY_MANIFESTATION_BEFORE_B2_B4",
+        "execution_result": {
+          "source_commit": "932c8cb02f241fc36f186e870c5d7b5705f404a2",
+          "target_identity": "7a80873d947dc1fdcc435fd7af1203175553a26314ca80934dd80b626e7d9419",
+          "target_file_sha256": "4d4992035b612e070302cd17141152a23d51fe2d6b55cfd1a015bee03d33ee92",
+          "requested_max_workers": 16,
+          "resolved_max_workers": 16,
+          "outer_full_fd_detach": true,
+          "controller_rc": 0,
+          "final_arm_count": 32,
+          "partial_arm_count": 0,
+          "final_raw_report_count": 32,
+          "final_arm_manifest_count": 32,
+          "nonempty_child_stderr_count": 0,
+          "controller_stderr_bytes": 0,
+          "independent_assessment_runs": 1,
+          "assessor_rc": 0,
+          "assessor_stderr_bytes": 0,
+          "panel_status": "REPEATABLE_SAMPLED_POLICY_CAUSAL_ELIGIBILITY_WRITE_COLOCALIZATION",
+          "invalid_block_count": 0,
+          "repeatable_across_fresh_structure_panels": true,
+          "sampled_policy_write_colocalization_supported": true,
+          "selection_qualification": false,
+          "identified_pair_count": 2,
+          "primary_and_heredity_pair_count": 4,
+          "panel_pair_density": {
+            "P1": {
+              "primary": 4,
+              "heredity": 3,
+              "primary_and_heredity": 2,
+              "B0_recurrence": 10,
+              "identified": 1
+            },
+            "P2": {
+              "primary": 4,
+              "heredity": 3,
+              "primary_and_heredity": 2,
+              "B0_recurrence": 9,
+              "identified": 1
+            }
+          },
+          "identified_pairs": [
+            {
+              "panel": "P1",
+              "pair_ordinal": 0,
+              "structures": [
+                0,
+                1
+              ],
+              "A_C_H1": -0.5,
+              "A_DeltaH": -0.5,
+              "B_C_H1": -0.25,
+              "B_DeltaH": -0.25,
+              "A_B_B0_recurrence": true
+            },
+            {
+              "panel": "P2",
+              "pair_ordinal": 11,
+              "structures": [
+                22,
+                23
+              ],
+              "A_C_H1": 0.25,
+              "A_DeltaH": 0.25,
+              "B_C_H1": 0.25,
+              "B_DeltaH": 0.5,
+              "A_B_B0_recurrence": true
+            }
+          ],
+          "primary_heredity_without_B0": [
+            {
+              "panel": "P1",
+              "pair_ordinal": 9,
+              "structures": [
+                18,
+                19
+              ],
+              "A_C_H1": 0.75,
+              "A_DeltaH": 0.3,
+              "B_C_H1": 0.75,
+              "B_DeltaH": 0.25,
+              "A_descendant_parent_births": 10,
+              "B_descendant_parent_births": 3,
+              "A_first_writers": 0,
+              "B_first_writers": 0
+            },
+            {
+              "panel": "P2",
+              "pair_ordinal": 4,
+              "structures": [
+                8,
+                9
+              ],
+              "A_C_H1": 0.25,
+              "A_DeltaH": 0.25,
+              "B_C_H1": 0.5,
+              "B_DeltaH": 0.25,
+              "A_descendant_parent_births": 6,
+              "B_descendant_parent_births": 3,
+              "A_first_writers": 0,
+              "B_first_writers": 0
+            }
+          ],
+          "panel_report_canonical_sha256": "9614c549764a4f790f0b592177ef98dc4c0d44714704800c7522bc83842a7963",
+          "panel_report_file_sha256": "05e512c6af9e71c040a5be56336a613d29a8ee4efd6601d788d8e348c3a4f0f1",
+          "artifact_manifest_canonical_sha256": "c11367e00038a422bd998167901d6e15fcf2b0d29350b0769d5193ecc1b86881",
+          "artifact_manifest_file_sha256": "105170550a8276d837a138251e7f839c3d2a268c702c9932530236a963d989d0",
+          "controller_stdout_sha256": "21c9a8a30cc745a68b80adaed2f6d4143e9638128e38e7ed9a77081e47d23cbd",
+          "controller_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "assessor_stdout_sha256": "66ce50e860ca63c990994a6bf3039a717f3639289a3816623705c354d8eab1b2",
+          "assessor_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "target_family_retired": true,
+          "rerun_or_reassessment_authorized": false,
+          "direct_integrated_B2_B4_authorized": false,
+          "policy_manifestation_source_review_required": true,
+          "same_owner_B2_changed": false,
+          "production_runtime_change": false
+        },
+        "selection_gate_status": "HOLD_B0_COLOCALIZATION_SUPPORTED_POLICY_MANIFESTATION_REVIEW_REQUIRED"
       }
     }
   ]

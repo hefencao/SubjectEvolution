@@ -3829,6 +3829,18 @@
         "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-RESULT"
       ],
       "next_p0": "EXECUTE_FRESH_V2_CAPABILITY_QUALIFIED_SAMPLED_POLICY_B0_COLOCALIZATION"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PANEL",
+      "experiment_id": "SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3",
+      "status": "VALID_REPEATABLE_V2_CAPABILITY_B0_COLOCALIZATION_POLICY_MANIFESTATION_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.384_v2_capability_sampled_policy_B0_colocalization资格结果.md",
+      "decision": "Accept fresh 344xxx as a valid two-panel repeatable B0 co-localization prerequisite under the corrected v2 structural capability floor. Do not reuse the identified pair identities, do not rerun/reassess 344xxx, and do not jump directly to full B2-B4 integrated Selection. The next uncertainty is B0-to-policy categorical manifestation: use a zero-Simulation source-first review to decide the cheapest fresh prospective observer, preferably covering all B0 anchors/policy margins rather than only successful crossings.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PANEL",
+        "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-RESULT"
+      ],
+      "next_p0": "REVIEW_V2_CAPABILITY_B0_TO_POLICY_MANIFESTATION_BEFORE_B2_B4"
     }
   ]
 }
