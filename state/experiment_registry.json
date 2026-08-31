@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-AUDIT",
+  "active_experiment_id": "SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -16786,6 +16786,78 @@
         "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-AUDIT"
       ],
       "result_summary": "Zero-Simulation audit finds a shared-runtime exact-continuation defect: candidate residual one-shot state is consumed by the next SubjectVM activation but omitted from snapshot/restore/clone, so v0.372 trusted-clone hashes can false-pass. Production-ABI synthetic proves P2 structure12 can propagate the omitted port29 carrier to Action output; all 4 frozen cross-owner first-divergent owners are structure12, but anchor residual payloads were not persisted, so no retrospective branch-specific causation is claimed. Same-owner B2 remains unchanged; repair clone/checkpoint parity before any fresh Selection target."
+    },
+    {
+      "id": "SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR",
+      "status": "COMPLETE_SHARED_RUNTIME_CANDIDATE_RESIDUAL_CLONE_CHECKPOINT_PARITY_FULL_VALIDATED",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "new_mechanism": false,
+      "purpose": "Implement only the v0.373-admitted shared-runtime exact-continuation repair for candidate-residual pending/last-staged state across SubjectVM checkpoint restore and clone.",
+      "parent_experiment_id": "SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-AUDIT",
+      "source_doc": "docs/迭代/v0.374_candidate_residual_clone_checkpoint_parity修复.md",
+      "stop_conditions": [
+        "Do not modify candidate residual computation, graph ports/gates, Learning, B2, Selection, value/reward/fitness or ownership architecture.",
+        "Do not rerun/reassess 320xxx.",
+        "Do not declare COMPLETE until bounded core FULL is complete=true and passed=true."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "scientific_panel_runs": 0,
+        "baseline_commit": "1f699dec",
+        "baseline_engineering_version": "0.263.0",
+        "engineering_version": "0.264.0",
+        "subject_vm_runtime_schema_before": "se-subject-vm-runtime-v24",
+        "subject_vm_runtime_schema_after": "se-subject-vm-runtime-v25",
+        "current_checkpoint_fields": [
+          "candidate_residual_pending",
+          "candidate_residual_last_staged"
+        ],
+        "pending_field": "_staged_candidate_residuals",
+        "last_staged_field": "last_staged_candidate_residuals",
+        "clone_copies_owned_arrays": true,
+        "restore_copies_owned_arrays": true,
+        "v24_and_older_missing_candidate_payload_restore_none": true,
+        "v24_emission_carrier_lifecycle_pending_compatibility_preserved": true,
+        "pre_repair_direct_regression": {
+          "passed": 0,
+          "failed": 2
+        },
+        "post_repair_direct_regression": {
+          "passed": 3,
+          "failed": 0
+        },
+        "focused_suite": {
+          "passed": 30,
+          "failed": 0,
+          "files": [
+            "tests/test_subject_vm_action_candidate_r3.py",
+            "tests/test_subject_vm_e6_carrier_lifecycle.py",
+            "tests/test_checkpoint_replay.py"
+          ]
+        },
+        "full_validation_status": "COMPLETE_PASSED",
+        "full_validation_required": true,
+        "shared_runtime_change": true,
+        "checkpoint_schema_changed": true,
+        "candidate_residual_semantics_changed": false,
+        "same_owner_B2_changed": false,
+        "selection_qualification": false,
+        "cross_owner_mediation_admitted": false,
+        "latent_ownership_mechanism_authorized": false,
+        "correlated_mutation_mechanism_authorized": false,
+        "next_p0": "REVIEW_FRESH_INTEGRATED_SELECTION_AFTER_CANDIDATE_RESIDUAL_CLONE_PARITY_REPAIR",
+        "full_validation_source_tree_sha256": "3135938a47aa1f85c9ea065818447cdb2318371a63887d23811cb05381e8a9d7",
+        "full_validation_core_test_file_count": 277,
+        "full_validation_planned_batch_count": 60,
+        "full_validation_completed_batch_count": 60,
+        "full_validation_shard_count": 5,
+        "full_validation_nonzero_batch_count": 0,
+        "full_validation_timeout_count": 0
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR"
+      ],
+      "result_summary": "v0.374 implements and FULL-validates the v0.373-admitted candidate-residual exact-continuation repair. SubjectVM runtime schema v25 persists/restores/clones pending and last-staged residual batches with owned arrays; v24 legacy absence restores None while v24 E6 lifecycle pending remains compatible. Pre-repair direct regressions fail 2/2; post-repair direct 3/3 and focused suite 30/30 pass. Impact-required bounded core FULL passes 60/60 batches across 277 core files, 5 shards, with 0 nonzero batches and 0 timeouts (source fingerprint 3135938a...). No candidate semantics/B2/Selection/ownership change; next is a separate zero-Simulation fresh integrated Selection source review."
     }
   ]
 }

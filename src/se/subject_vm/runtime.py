@@ -169,7 +169,8 @@ RUNTIME_SCHEMA_V20 = "se-subject-vm-runtime-v20"
 RUNTIME_SCHEMA_V21 = "se-subject-vm-runtime-v21"
 RUNTIME_SCHEMA_V22 = "se-subject-vm-runtime-v22"
 RUNTIME_SCHEMA_V23 = "se-subject-vm-runtime-v23"
-RUNTIME_SCHEMA = "se-subject-vm-runtime-v24"
+RUNTIME_SCHEMA_V24 = "se-subject-vm-runtime-v24"
+RUNTIME_SCHEMA = "se-subject-vm-runtime-v25"
 
 _EMISSION_CARRIER_LIFECYCLE_ACCOUNTING_DEFAULTS = {
     "staged_batches": 0,
@@ -192,6 +193,29 @@ _EMISSION_CARRIER_LIFECYCLE_ACCOUNTING_DEFAULTS = {
     "dead_owner_row_drops": 0,
     "all_rows_absent_drops": 0,
 }
+
+
+def _candidate_residual_snapshot(
+    batch: SubjectVMCandidateResidualBatch | None,
+) -> dict[str, Any] | None:
+    """Return an owned checkpoint representation for one residual batch."""
+
+    return None if batch is None else asdict(batch.normalized())
+
+
+def _candidate_residual_from_snapshot(
+    payload: Any, *, field_name: str
+) -> SubjectVMCandidateResidualBatch | None:
+    """Restore one candidate-residual batch without retaining payload aliases."""
+
+    if payload is None:
+        return None
+    if not isinstance(payload, dict):
+        raise ValueError(f"subject_vm {field_name} checkpoint must be an object or null")
+    try:
+        return SubjectVMCandidateResidualBatch(**payload).normalized()
+    except (TypeError, ValueError) as exc:
+        raise ValueError(f"subject_vm {field_name} checkpoint is invalid") from exc
 
 
 @dataclass(frozen=True)
@@ -682,6 +706,8 @@ class SubjectVMRuntime:
         signal_projection_accounting: SubjectVMSignalProjectionAccounting | None = None,
         signal_target_projection_accounting: SubjectVMSignalTargetProjectionAccounting | None = None,
         prediction_accounting: SubjectVMPredictionAccounting | None = None,
+        staged_candidate_residuals: SubjectVMCandidateResidualBatch | None = None,
+        last_staged_candidate_residuals: SubjectVMCandidateResidualBatch | None = None,
         emission_carrier_lifecycle_accounting: dict[str, int] | None = None,
         emission_carrier_lifecycle_serial: int = 0,
         staged_emission_carrier_lifecycle: SubjectVMEmissionCreditCarrierBatch | None = None,
@@ -701,8 +727,14 @@ class SubjectVMRuntime:
             raise ValueError("subject_vm recall carry serial must be non-negative")
         self.entity_relation_working_set_owner = entity_relation_working_set_owner
         self.restore_mode = str(restore_mode)
-        self._staged_candidate_residuals: SubjectVMCandidateResidualBatch | None = None
-        self.last_staged_candidate_residuals: SubjectVMCandidateResidualBatch | None = None
+        self._staged_candidate_residuals = (
+            None if staged_candidate_residuals is None else staged_candidate_residuals.normalized()
+        )
+        self.last_staged_candidate_residuals = (
+            None
+            if last_staged_candidate_residuals is None
+            else last_staged_candidate_residuals.normalized()
+        )
         self.emission_credit_scheduling_accounting: dict[str, int] = {
             "matched": 0,
             "no_matching_emission": 0,
@@ -4158,6 +4190,12 @@ class SubjectVMRuntime:
             "signal_target_projection_accounting": asdict(self.signal_target_projection_accounting),
             "prediction_accounting": asdict(self.prediction_accounting),
             "carried_recall_request_pending": self.carried_recall_request is not None,
+            "candidate_residual_pending": _candidate_residual_snapshot(
+                self._staged_candidate_residuals
+            ),
+            "candidate_residual_last_staged": _candidate_residual_snapshot(
+                self.last_staged_candidate_residuals
+            ),
             "storage": self.storage.snapshot_state(),
         }
         if self.prediction_owner is not None:
@@ -4233,6 +4271,7 @@ class SubjectVMRuntime:
         schema = payload.get("schema")
         if schema not in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V24,
             RUNTIME_SCHEMA_V23,
             RUNTIME_SCHEMA_V22,
             RUNTIME_SCHEMA_V21,
@@ -4290,6 +4329,7 @@ class SubjectVMRuntime:
             cfg.thought_event_enabled
             and schema not in {
                 RUNTIME_SCHEMA,
+                RUNTIME_SCHEMA_V24,
                 RUNTIME_SCHEMA_V23,
                 RUNTIME_SCHEMA_V22,
                 RUNTIME_SCHEMA_V21,
@@ -4301,13 +4341,14 @@ class SubjectVMRuntime:
         )
         compatibility_empty_prediction = cfg.prediction.enabled and schema not in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V24,
             RUNTIME_SCHEMA_V23,
             RUNTIME_SCHEMA_V22,
             RUNTIME_SCHEMA_V21,
         }
         compatibility_empty_entity_relation_working_set = (
             cfg.entity_relation_working_set_enabled
-            and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V23}
+            and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V24, RUNTIME_SCHEMA_V23}
         )
         if schema == RUNTIME_SCHEMA_V1:
             expected_contract = STAGE1_DEVICE_CONTRACT.schema
@@ -4419,7 +4460,7 @@ class SubjectVMRuntime:
         if (
             cfg.feedback_plasticity.emission_carrier_lifecycle_schema
             == SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_SCHEMA
-            and schema == RUNTIME_SCHEMA
+            and schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V24}
         ):
             pending_payload = payload.get("emission_carrier_lifecycle_pending")
             if pending_payload is not None:
@@ -4430,6 +4471,26 @@ class SubjectVMRuntime:
                 staged_lifecycle = SubjectVMEmissionCreditCarrierBatch.from_snapshot(
                     pending_payload
                 )
+        staged_candidate_residuals = None
+        last_staged_candidate_residuals = None
+        if schema == RUNTIME_SCHEMA:
+            for field_name in (
+                "candidate_residual_pending",
+                "candidate_residual_last_staged",
+            ):
+                if field_name not in payload:
+                    raise ValueError(
+                        f"current subject_vm runtime checkpoint is missing {field_name}"
+                    )
+            staged_candidate_residuals = _candidate_residual_from_snapshot(
+                payload["candidate_residual_pending"],
+                field_name="candidate residual pending",
+            )
+            last_staged_candidate_residuals = _candidate_residual_from_snapshot(
+                payload["candidate_residual_last_staged"],
+                field_name="candidate residual last-staged",
+            )
+
         signal_projection_raw = payload.get("signal_projection_accounting", {})
         signal_projection_accounting = SubjectVMSignalProjectionAccounting(
             **{
@@ -4507,6 +4568,7 @@ class SubjectVMRuntime:
         thought_event_recall_accounting = SubjectVMThoughtEventRecallAccounting()
         if cfg.thought_event_recall_enabled and schema in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V24,
             RUNTIME_SCHEMA_V23,
             RUNTIME_SCHEMA_V22,
             RUNTIME_SCHEMA_V17,
@@ -4714,6 +4776,8 @@ class SubjectVMRuntime:
             signal_projection_accounting=signal_projection_accounting,
             signal_target_projection_accounting=signal_target_projection_accounting,
             prediction_accounting=prediction_accounting,
+            staged_candidate_residuals=staged_candidate_residuals,
+            last_staged_candidate_residuals=last_staged_candidate_residuals,
             emission_carrier_lifecycle_accounting=lifecycle_accounting,
             emission_carrier_lifecycle_serial=lifecycle_serial,
             staged_emission_carrier_lifecycle=staged_lifecycle,
@@ -4880,6 +4944,16 @@ class SubjectVMRuntime:
             prediction_accounting=SubjectVMPredictionAccounting(
                 **asdict(self.prediction_accounting)
             ),
+            staged_candidate_residuals=(
+                None
+                if self._staged_candidate_residuals is None
+                else self._staged_candidate_residuals.normalized()
+            ),
+            last_staged_candidate_residuals=(
+                None
+                if self.last_staged_candidate_residuals is None
+                else self.last_staged_candidate_residuals.normalized()
+            ),
             emission_carrier_lifecycle_accounting=dict(
                 self.emission_carrier_lifecycle_accounting
             ),
@@ -4921,6 +4995,7 @@ __all__ = [
     "RUNTIME_SCHEMA_V21",
     "RUNTIME_SCHEMA_V22",
     "RUNTIME_SCHEMA_V23",
+    "RUNTIME_SCHEMA_V24",
     "STAGE1_DEVICE_CONTRACT",
     "STAGE2_DEVICE_CONTRACT",
     "STAGE3_DEVICE_CONTRACT",

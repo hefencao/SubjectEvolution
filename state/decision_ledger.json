@@ -3708,6 +3708,18 @@
         "EVID-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT"
       ],
       "next_p0": "REPAIR_SUBJECT_VM_CANDIDATE_RESIDUAL_CLONE_CHECKPOINT_PARITY"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR",
+      "experiment_id": "SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR",
+      "status": "ENGINEERING_COMPLETE_CANDIDATE_RESIDUAL_CLONE_CHECKPOINT_PARITY_FULL_VALIDATED_FRESH_SELECTION_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.374_candidate_residual_clone_checkpoint_parity修复.md",
+      "decision": "The v0.373-admitted shared-runtime repair is complete and impact-required FULL validated: SubjectVM runtime v25 persists/restores/clones pending and last-staged candidate residual batches with owned arrays, v24 missing payload restores None, and v24 E6 lifecycle pending semantics remain compatible. Engineering epoch is 0.264.0; bounded core FULL passes 60/60 across 277 files with 0 nonzero batches/timeouts at source fingerprint 3135938a.... No scientific rerun, B2 relaxation, Selection verdict, latent ownership or correlated mutation is authorized. The next legal action is a separate zero-Simulation review of the minimum-cost fresh integrated Selection design on the repaired clone boundary.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR",
+        "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-AUDIT"
+      ],
+      "next_p0": "REVIEW_FRESH_INTEGRATED_SELECTION_AFTER_CANDIDATE_RESIDUAL_CLONE_PARITY_REPAIR"
     }
   ]
 }

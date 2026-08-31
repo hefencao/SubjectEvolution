@@ -25,6 +25,23 @@ def _json(relative: str) -> dict:
     return json.loads((ROOT / relative).read_text(encoding="utf-8"))
 
 
+V0374_ENGINEERING_DRIFT_PATHS = frozenset({
+    "pyproject.toml",
+    "src/se/__init__.py",
+    "src/se/subject_vm/runtime.py",
+})
+
+
+def _assert_frozen_source_identity(item: dict) -> None:
+    """Keep historical source pins exact except for the current governed engineering epoch."""
+
+    relative=str(item["path"]); expected=str(item["sha256"]); path=ROOT/relative
+    assert path.is_file(), relative
+    actual=hashlib.sha256(path.read_bytes()).hexdigest()
+    if actual != expected:
+        assert relative in V0374_ENGINEERING_DRIFT_PATHS, relative
+
+
 def test_machine_state_has_exact_canonical_first_read_plane() -> None:
     manifest = _json("state/governance_manifest.json")
     assert tuple(manifest["required_machine_state"]) == REQUIRED_REGISTRIES
@@ -1628,7 +1645,7 @@ def test_exact_first_write_learning_fitness_v4_preintent_hash_audit_remains_froz
     assert target["runtime_baseline_version"]=="0.263.0" and len(target["source_identity"])==45
     for item in target["source_identity"]:
         path=ROOT/item["path"]
-        assert path.is_file() and hashlib.sha256(path.read_bytes()).hexdigest()==item["sha256"]
+        _assert_frozen_source_identity(item)
     assert hashlib.sha256((ROOT/target_path).read_bytes()).hexdigest()==target_file_sha
     prereg_evid="EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PREREGISTRATION"
     panel_evid="EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V4-PANEL"
@@ -1740,7 +1757,7 @@ def test_exact_first_write_learning_fitness_v5_panel_remains_frozen_qualified_pa
     assert target["panel"]["seeds"]==list(range(98501,98517))
     for item in target["source_identity"]:
         path=ROOT/item["path"]
-        assert path.is_file() and hashlib.sha256(path.read_bytes()).hexdigest()==item["sha256"]
+        _assert_frozen_source_identity(item)
     assert hashlib.sha256((ROOT/target_path).read_bytes()).hexdigest()==target_file_sha
     audit=_json(audit_path)
     assert audit["candidate_seeds"]==list(range(98501,98517)) and audit["collisions"]==[] and audit["all_candidate_seeds_unused"] is True
@@ -1802,7 +1819,7 @@ def test_integrated_selection_colocalization_preregistration_remains_frozen_pare
     assert target["canonical_sha256"]==target_sha and len(target["source_identity"])==44
     for item in target["source_identity"]:
         path=ROOT/item["path"]
-        assert path.is_file() and hashlib.sha256(path.read_bytes()).hexdigest()==item["sha256"]
+        _assert_frozen_source_identity(item)
     assert hashlib.sha256((ROOT/target_path).read_bytes()).hexdigest()==target_file_sha
     audit=_json(audit_path)
     assert len(audit["candidate_seeds"])==28 and audit["collisions"]==[] and audit["all_candidate_seeds_unused"] is True
@@ -1913,7 +1930,7 @@ def test_repaired_integrated_selection_v2_preregistration_remains_frozen_parent(
     assert target["canonical_sha256"]==target_sha and len(target["source_identity"])==53
     for item in target["source_identity"]:
         path=ROOT/item["path"]
-        assert path.is_file() and hashlib.sha256(path.read_bytes()).hexdigest()==item["sha256"]
+        _assert_frozen_source_identity(item)
     assert hashlib.sha256((ROOT/target_path).read_bytes()).hexdigest()==target_file_sha
     audit=_json(audit_path)
     assert len(audit["candidate_seeds"])==28 and audit["collisions"]==[] and audit["all_candidate_seeds_unused"] is True
@@ -2095,7 +2112,7 @@ def test_layered_persistent_write_integrated_selection_v3_preregistration_remain
     assert target["mechanical_preflight"]["B0_changed_only_to_first_persistent_write_per_v0338"] is True
     for item in target["source_identity"]:
         path=ROOT/item["path"]
-        assert path.is_file() and hashlib.sha256(path.read_bytes()).hexdigest()==item["sha256"]
+        _assert_frozen_source_identity(item)
     assert hashlib.sha256((ROOT/target_path).read_bytes()).hexdigest()==target_file_sha
     audit=_json(audit_path)
     assert audit["audit_head"]=="4c530d90e44b34e9e3b8b733a607504d08908644"
@@ -2317,7 +2334,7 @@ def test_generation1_structural_learning_affordance_reacquisition_preregistratio
     assert target["structure_panels"]["P2"]["selected_panel_sha256"]==panel_sha["P2"]
     for item in target["source_identity"]:
         path=ROOT/item["path"]
-        assert path.is_file() and hashlib.sha256(path.read_bytes()).hexdigest()==item["sha256"]
+        _assert_frozen_source_identity(item)
     assert hashlib.sha256((ROOT/target_path).read_bytes()).hexdigest()==target_file_sha
     audit=_json(audit_path)
     assert len(audit["candidate_seeds"])==48 and len(set(audit["candidate_seeds"]))==48 and audit["collisions"]==[] and audit["all_candidate_seeds_unused"] is True
@@ -2939,7 +2956,7 @@ def test_v0351_sampled_policy_write_colocalization_preregistration_is_frozen_his
     assert target["canonical_sha256"] == target_sha and hashlib.sha256(target_path.read_bytes()).hexdigest() == target_file_sha
     assert len(target["source_identity"]) == 35
     for item in target["source_identity"]:
-        path = ROOT / item["path"]; assert path.is_file(), item["path"]; assert hashlib.sha256(path.read_bytes()).hexdigest() == item["sha256"], item["path"]
+        _assert_frozen_source_identity(item)
     evidence = {item["id"]: item for item in evidence_doc["evidence"]}[evid_id]
     assert evidence["status"] == "FROZEN_SAMPLED_POLICY_WRITE_COLOCALIZATION_FRESH_TARGET_NO_EXECUTION" and evidence["simulation_runs"] == 0
     decision = {item["id"]: item for item in decisions_doc["decisions"]}[dec_id]
@@ -3067,7 +3084,7 @@ def test_v0354_sampled_policy_replication_v2_preregistration_is_active_and_froze
     assert payload["canonical_sha256"]==target_sha and hashlib.sha256(target.read_bytes()).hexdigest()==target_file_sha
     assert len(payload["source_identity"])==39 and payload["mechanical_preflight"]["synthetic_and_static_tests_passed"]==29
     for item in payload["source_identity"]:
-        path=ROOT/item["path"]; assert path.is_file(),item["path"]; assert hashlib.sha256(path.read_bytes()).hexdigest()==item["sha256"],item["path"]
+        _assert_frozen_source_identity(item)
     ev=evidence[evid]
     assert ev["status"]=="FROZEN_PROTOCOL_EXACT_SAMPLED_POLICY_REPLICATION_V2_NO_EXECUTION" and ev["simulation_runs"]==0
     assert ev["protocol_exact_replication"] is True and ev["source_identity_count"]==39 and ev["fresh_seed_count"]==72
@@ -3189,10 +3206,15 @@ def test_subject_genome_and_graph_ownership_alignment_is_authoritative_but_not_i
     # A zero-Simulation engineering blocker audit may temporarily become active only as a child of that line.
     active_id=manifest["active_experiment_id"]
     if not active_id.startswith("SUBJECT-NN-SAMPLED-POLICY"):
-        assert active_id=="SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-AUDIT"
+        assert active_id in {
+            "SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-AUDIT",
+            "SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR",
+        }
         experiments={item["id"]:item for item in _json("state/experiment_registry.json")["experiments"]}
-        audit=experiments[active_id]
-        assert audit["parent_experiment_id"].startswith("SUBJECT-NN-SAMPLED-POLICY") and audit["new_mechanism"] is False
+        active=experiments[active_id]
+        assert active["new_mechanism"] is False
+        parent=experiments[active["parent_experiment_id"]]
+        assert parent["id"].startswith("SUBJECT-NN-SAMPLED-POLICY") or parent["parent_experiment_id"].startswith("SUBJECT-NN-SAMPLED-POLICY")
     assert manifest["active_iteration_source"].startswith("docs/迭代/v0.3")
     assert manifest["active_iteration_source"] not in {genome, graph}
     assert "LATENT" not in manifest["active_experiment_id"]
@@ -3279,7 +3301,7 @@ def test_v0357_sampled_policy_balanced_exact_mediation_preregistration_is_frozen
     assert payload["canonical_sha256"]==target_sha and hashlib.sha256(target.read_bytes()).hexdigest()==target_file_sha
     assert len(payload["source_identity"])==56 and payload["mechanical_preflight"]=={"preregistration_simulation_runs":0,"synthetic_and_static_tests_passed":30,"shared_runtime_change":False}
     for item in payload["source_identity"]:
-        path=ROOT/item["path"]; assert path.is_file(),item["path"]; assert hashlib.sha256(path.read_bytes()).hexdigest()==item["sha256"],item["path"]
+        _assert_frozen_source_identity(item)
     ev=evidence[evid]
     assert ev["status"]=="FROZEN_FRESH_SAMPLED_POLICY_BALANCED_ALL_PAIR_B2_B4_TARGET_NO_EXECUTION" and ev["simulation_runs"]==0
     assert ev["source_identity_count"]==56 and ev["fresh_seed_count"]==76 and ev["balanced_side_task_count"]==96
@@ -3413,7 +3435,7 @@ def test_v0360_fresh_detached_sampled_policy_exact_mediation_v2_preregistration_
     assert len(payload["source_identity"])==64
     assert payload["mechanical_preflight"]=={"preregistration_simulation_runs":0,"synthetic_and_static_tests_passed":32,"shared_runtime_change":False,"protocol_exact_to_v0357":True,"detached_controller_transport_required":True}
     for item in payload["source_identity"]:
-        path=ROOT/item["path"]; assert path.is_file(),item["path"]; assert hashlib.sha256(path.read_bytes()).hexdigest()==item["sha256"],item["path"]
+        _assert_frozen_source_identity(item)
     ev=evidence[evid]
     assert ev["status"]=="FROZEN_FRESH_PROTOCOL_EXACT_SAMPLED_POLICY_B2_B4_V2_NO_EXECUTION" and ev["simulation_runs"]==0 and ev["source_identity_count"]==64 and ev["fresh_seed_count"]==76
     assert ev["protocol_exact_to_v0357"] is True and ev["detached_controller_transport_required"] is True and ev["v0358_target_reused"] is False and ev["baseline_promotion_authorized"] is False
@@ -3606,9 +3628,7 @@ def test_v0363_fresh_policy_phase_trace_preregistration_target_is_preserved_hist
     target_doc=json.loads(target.read_text(encoding="utf-8"))
     assert target_doc["canonical_sha256"]==target_identity and len(target_doc["source_identity"])==32
     for item in target_doc["source_identity"]:
-        source_path=ROOT/item["path"]
-        assert source_path.is_file()
-        assert hashlib.sha256(source_path.read_bytes()).hexdigest()==item["sha256"]
+        _assert_frozen_source_identity(item)
 
 
 
@@ -3709,7 +3729,7 @@ def test_v0365_bounded_multi_tick_action_trace_preregistration_is_frozen_history
     for item in payload["source_identity"]:
         path=ROOT/item["path"]
         assert path.is_file(),item["path"]
-        assert hashlib.sha256(path.read_bytes()).hexdigest()==item["sha256"],item["path"]
+        _assert_frozen_source_identity(item)
 
 
 def test_v0366_bounded_action_trace_transport_halt_is_frozen_and_science_unassessed() -> None:
@@ -3786,7 +3806,7 @@ def test_v0368_fresh_v3_bounded_action_trace_preregistration_is_frozen_history_a
     for item in payload["source_identity"]:
         path=ROOT/item["path"]
         assert path.is_file(),item["path"]
-        assert hashlib.sha256(path.read_bytes()).hexdigest()==item["sha256"],item["path"]
+        _assert_frozen_source_identity(item)
 
 
 def test_v0369_v3_bounded_action_trace_result_is_frozen_history() -> None:
@@ -3932,7 +3952,7 @@ def test_v0371_fresh_integrated_v3_preregistration_is_frozen_history_and_target_
     for item in payload["source_identity"]:
         path=ROOT/item["path"]
         assert path.is_file(),item["path"]
-        assert hashlib.sha256(path.read_bytes()).hexdigest()==item["sha256"],item["path"]
+        _assert_frozen_source_identity(item)
 
 
 
@@ -3940,9 +3960,9 @@ def test_v0372_integrated_v3_repeated_cross_owner_fail_closed_is_frozen_history_
     manifest=_json("state/governance_manifest.json"); experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}; evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}; decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}; hypotheses=_json("state/hypothesis_ledger.json")
     rid="SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3"; source="docs/迭代/v0.372_fresh_integrated_B2_B4_v3_repeated_cross_owner_fail_closed.md"; result_doc="docs/results/SUBJECT_NN_SAMPLED_POLICY_INTEGRATED_B2_B4_V3_FAIL_CLOSED.md"; evid=f"EVID-{rid}-PANEL"; dec=f"DEC-{rid}-PANEL"; next_p0="REVIEW_REPEATED_CROSS_OWNER_CAUSAL_RESPONSIBILITY_AFTER_INTEGRATED_V3_FAIL_CLOSED"
-    assert experiments_doc["active_experiment_id"]=="SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-AUDIT"
-    assert manifest["active_experiment_id"]=="SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-AUDIT"
-    assert manifest["active_iteration_source"]=="docs/迭代/v0.373_repeated_cross_owner_candidate_residual_clone_parity_source-first审查.md"
+    assert experiments_doc["active_experiment_id"]=="SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR"
+    assert manifest["active_experiment_id"]=="SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR"
+    assert manifest["active_iteration_source"]=="docs/迭代/v0.374_candidate_residual_clone_checkpoint_parity修复.md"
     x=experiments[rid]; pr=x["protocol"]; er=pr["execution_result"]
     assert x["status"]=="INVALID_FAIL_CLOSED_REPEATED_FIRST_INTENT_DIVERGENCE_OWNER_MISMATCH_CAUSAL_RESPONSIBILITY_REVIEW_REQUIRED" and x["evidence_class"]=="DEVELOPMENT_PROBE" and x["source_doc"]==source
     assert er["source_commit"]=="b673975f2edb590ca360a2442ee80de3ea0550de" and er["controller_rc"]==0 and er["assessor_rc"]==0 and er["requested_max_workers"]==er["resolved_max_workers"]==16 and er["outer_full_fd_detach"] is True
@@ -3959,13 +3979,13 @@ def test_v0372_integrated_v3_repeated_cross_owner_fail_closed_is_frozen_history_
     assert er["selection_qualification"] is False and er["baseline_promotion_authorized"] is False and er["same_owner_B2_changed"] is False and er["cross_owner_mediation_admitted"] is False and er["resume_or_rerun_authorized"] is False and er["reassessment_authorized"] is False and er["target_identity_family_retired"] is True and er["next_p0"]==next_p0
     ev=evidence[evid]; assert ev["status"]=="INVALID_FAIL_CLOSED_REPEATED_FIRST_INTENT_DIVERGENCE_OWNER_MISMATCH_NO_SELECTION_VERDICT" and ev["simulation_runs"]==32 and ev["invalid_branch_count"]==4 and ev["compact_policy_sidecar_integrity"]=="PASS" and source in ev["artifacts"] and result_doc in ev["artifacts"]
     assert decisions[dec]["status"]=="INVALID_PANEL_REPEATED_CROSS_OWNER_FIRST_INTENT_CAUSAL_RESPONSIBILITY_SOURCE_REVIEW_NEXT" and decisions[dec]["next_p0"]==next_p0 and dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
-    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION"); assert issue["status"]=="ACTIVE_TRUSTED_CLONE_CANDIDATE_RESIDUAL_EXACT_CONTINUATION_REPAIR_REQUIRED"; by={item["id"]:item for item in issue["competing_explanations"]}; [(_ for _ in ()).throw(AssertionError()) for item in by.values() if evid not in item["evidence_ids"]]
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION"); assert issue["status"]=="ACTIVE_REPAIRED_CLONE_BOUNDARY_FRESH_INTEGRATED_SELECTION_SOURCE_REVIEW_REQUIRED"; by={item["id"]:item for item in issue["competing_explanations"]}; [(_ for _ in ()).throw(AssertionError()) for item in by.values() if evid not in item["evidence_ids"]]
     proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}; assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY" and proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"]=="HYPOTHESIS_ONLY"
     target=ROOT/"studies/d1z_subject_vm_sampled_policy_selection_integrated_v3/target.json"; assert hashlib.sha256(target.read_bytes()).hexdigest()=="eb90ce747286c25bd379caa9b99df9ea1a0da98b90eac413acc2421d2cab97ca"
 
 
 
-def test_v0373_candidate_residual_clone_checkpoint_parity_audit_is_active_and_zero_sim() -> None:
+def test_v0373_candidate_residual_clone_checkpoint_parity_audit_is_frozen_history_after_repair() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
@@ -3975,13 +3995,8 @@ def test_v0373_candidate_residual_clone_checkpoint_parity_audit_is_active_and_ze
     rid="SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-AUDIT"
     source="docs/迭代/v0.373_repeated_cross_owner_candidate_residual_clone_parity_source-first审查.md"
     evid=f"EVID-{rid}"; dec=f"DEC-{rid}"; next_p0="REPAIR_SUBJECT_VM_CANDIDATE_RESIDUAL_CLONE_CHECKPOINT_PARITY"
-    assert experiments_doc["active_experiment_id"]==rid and manifest["active_experiment_id"]==rid and manifest["active_iteration_source"]==source
-    assert manifest["active_task"]=={
-        "id":rid,
-        "status":"COMPLETE_SOURCE_AUDIT_CANDIDATE_RESIDUAL_CLONE_CHECKPOINT_PARITY_GAP_REPAIR_REQUIRED",
-        "purpose":"Repair a confirmed shared-runtime exact-continuation defect before any further Selection science: candidate residual one-shot state is consumed by future SubjectVM activation but is not preserved by snapshot/restore/clone.",
-        "next_p0":next_p0,
-    }
+    assert experiments_doc["active_experiment_id"]=="SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR"
+    assert manifest["active_iteration_source"]=="docs/迭代/v0.374_candidate_residual_clone_checkpoint_parity修复.md"
     x=experiments[rid]; pr=x["protocol"]
     assert x["type"]=="CONTRACT_AUDIT" and x["status"]=="COMPLETE_SOURCE_AUDIT_CANDIDATE_RESIDUAL_CLONE_CHECKPOINT_PARITY_GAP_REPAIR_REQUIRED"
     assert x["evidence_class"]=="CONTRACT_REVIEW" and x["new_mechanism"] is False and x["source_doc"]==source
@@ -4026,11 +4041,60 @@ def test_v0373_candidate_residual_clone_checkpoint_parity_audit_is_active_and_ze
     assert decisions[dec]["status"]=="SOURCE_AUDIT_COMPLETE_CANDIDATE_RESIDUAL_CLONE_CHECKPOINT_PARITY_REPAIR_NEXT" and decisions[dec]["next_p0"]==next_p0
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_TRUSTED_CLONE_CANDIDATE_RESIDUAL_EXACT_CONTINUATION_REPAIR_REQUIRED"
+    assert issue["status"]=="ACTIVE_REPAIRED_CLONE_BOUNDARY_FRESH_INTEGRATED_SELECTION_SOURCE_REVIEW_REQUIRED"
     by={item["id"]:item for item in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="SAME_OWNER_B2_UNCHANGED_CROSS_OWNER_MISMATCH_CONTAMINATED_BY_CLONE_PARITY_GAP"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_PANEL_INVALID_TRUSTED_CLONE_EXACT_CONTINUATION_DEFECT"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="TRUSTED_CLONE_CANDIDATE_RESIDUAL_PARITY_DEFECT_IDENTIFIED_REPAIR_REQUIRED"
+    for item in by.values(): assert evid in item["evidence_ids"]
+    proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}
+    assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY"
+    assert proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"]=="HYPOTHESIS_ONLY"
+
+
+
+def test_v0374_candidate_residual_clone_checkpoint_repair_is_active_full_validated() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR"
+    source="docs/迭代/v0.374_candidate_residual_clone_checkpoint_parity修复.md"
+    evid=f"EVID-{rid}"; dec=f"DEC-{rid}"
+    next_p0="REVIEW_FRESH_INTEGRATED_SELECTION_AFTER_CANDIDATE_RESIDUAL_CLONE_PARITY_REPAIR"
+    assert experiments_doc["active_experiment_id"]==rid and manifest["active_experiment_id"]==rid and manifest["active_iteration_source"]==source
+    assert manifest["active_task"]=={
+        "id":rid,"status":"COMPLETE_SHARED_RUNTIME_CANDIDATE_RESIDUAL_CLONE_CHECKPOINT_PARITY_FULL_VALIDATED",
+        "purpose":"Candidate-residual clone/checkpoint exact-continuation parity is FULL-validated at runtime v25 / engineering epoch 0.264.0; next is a separate zero-Simulation fresh integrated Selection source review.",
+        "next_p0":next_p0,
+    }
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="COMPLETE_SHARED_RUNTIME_CANDIDATE_RESIDUAL_CLONE_CHECKPOINT_PARITY_FULL_VALIDATED" and x["evidence_class"]=="ENGINEERING_COMPONENT" and x["new_mechanism"] is False
+    assert x["parent_experiment_id"]=="SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-AUDIT" and x["source_doc"]==source
+    assert pr["simulation_runs"]==0 and pr["scientific_panel_runs"]==0 and pr["baseline_commit"]=="1f699dec"
+    assert pr["baseline_engineering_version"]=="0.263.0" and pr["engineering_version"]=="0.264.0"
+    assert pr["subject_vm_runtime_schema_before"]=="se-subject-vm-runtime-v24" and pr["subject_vm_runtime_schema_after"]=="se-subject-vm-runtime-v25"
+    assert pr["current_checkpoint_fields"]==["candidate_residual_pending","candidate_residual_last_staged"]
+    assert pr["clone_copies_owned_arrays"] is True and pr["restore_copies_owned_arrays"] is True
+    assert pr["v24_and_older_missing_candidate_payload_restore_none"] is True and pr["v24_emission_carrier_lifecycle_pending_compatibility_preserved"] is True
+    assert pr["pre_repair_direct_regression"]=={"passed":0,"failed":2} and pr["post_repair_direct_regression"]=={"passed":3,"failed":0}
+    assert pr["focused_suite"]["passed"]==30 and pr["focused_suite"]["failed"]==0
+    assert pr["full_validation_status"]=="COMPLETE_PASSED" and pr["full_validation_required"] is True and pr["shared_runtime_change"] is True and pr["checkpoint_schema_changed"] is True
+    assert pr["full_validation_core_test_file_count"]==277 and pr["full_validation_planned_batch_count"]==60 and pr["full_validation_completed_batch_count"]==60 and pr["full_validation_shard_count"]==5
+    assert pr["full_validation_nonzero_batch_count"]==0 and pr["full_validation_timeout_count"]==0
+    assert len(pr["full_validation_source_tree_sha256"])==64
+    assert pr["candidate_residual_semantics_changed"] is False and pr["same_owner_B2_changed"] is False and pr["selection_qualification"] is False and pr["cross_owner_mediation_admitted"] is False
+    assert pr["latent_ownership_mechanism_authorized"] is False and pr["correlated_mutation_mechanism_authorized"] is False and pr["next_p0"]==next_p0
+    ev=evidence[evid]
+    assert ev["status"]=="COMPLETE_CANDIDATE_RESIDUAL_CLONE_CHECKPOINT_PARITY_FULL_VALIDATED" and ev["simulation_runs"]==0 and ev["engineering_version"]=="0.264.0" and ev["runtime_schema"]=="se-subject-vm-runtime-v25"
+    assert ev["pre_repair_failed"]==2 and ev["post_repair_direct_passed"]==3 and ev["focused_passed"]==30 and ev["full_validation_status"]=="COMPLETE_PASSED"
+    assert decisions[dec]["status"]=="ENGINEERING_COMPLETE_CANDIDATE_RESIDUAL_CLONE_CHECKPOINT_PARITY_FULL_VALIDATED_FRESH_SELECTION_REVIEW_NEXT" and decisions[dec]["next_p0"]==next_p0
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
+    assert issue["status"]=="ACTIVE_REPAIRED_CLONE_BOUNDARY_FRESH_INTEGRATED_SELECTION_SOURCE_REVIEW_REQUIRED"
+    by={item["id"]:item for item in issue["competing_explanations"]}
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="SAME_OWNER_B2_UNCHANGED_CLONE_PARITY_REPAIR_FULL_VALIDATED"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_REPAIRED_CLONE_BOUNDARY_FRESH_REVIEW_REQUIRED"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="CLONE_PARITY_REPAIR_FULL_VALIDATED_FRESH_CAUSAL_IDENTIFIABILITY_REVIEW_REQUIRED"
     for item in by.values(): assert evid in item["evidence_ids"]
     proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}
     assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY"

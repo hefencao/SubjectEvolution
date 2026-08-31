@@ -7093,6 +7093,39 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PANEL",
         "EVID-SUBJECT-NN-SIMULATION-CLONE-SEMANTIC-IDENTITY-AUDIT"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR",
+      "experiment_id": "SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "status": "COMPLETE_CANDIDATE_RESIDUAL_CLONE_CHECKPOINT_PARITY_FULL_VALIDATED",
+      "source_doc": "docs/迭代/v0.374_candidate_residual_clone_checkpoint_parity修复.md",
+      "simulation_runs": 0,
+      "baseline_commit": "1f699dec",
+      "engineering_version": "0.264.0",
+      "runtime_schema": "se-subject-vm-runtime-v25",
+      "pre_repair_failed": 2,
+      "post_repair_direct_passed": 3,
+      "focused_passed": 30,
+      "full_validation_status": "COMPLETE_PASSED",
+      "shared_runtime_change": true,
+      "same_owner_B2_changed": false,
+      "selection_qualification": false,
+      "artifacts": [
+        "docs/迭代/v0.374_candidate_residual_clone_checkpoint_parity修复.md",
+        "src/se/subject_vm/runtime.py",
+        "tests/test_subject_vm_action_candidate_r3.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-AUDIT"
+      ],
+      "full_validation_source_tree_sha256": "3135938a47aa1f85c9ea065818447cdb2318371a63887d23811cb05381e8a9d7",
+      "full_validation_core_test_file_count": 277,
+      "full_validation_planned_batch_count": 60,
+      "full_validation_completed_batch_count": 60,
+      "full_validation_shard_count": 5,
+      "full_validation_nonzero_batch_count": 0,
+      "full_validation_timeout_count": 0
     }
   ]
 }
