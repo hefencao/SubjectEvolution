@@ -3949,6 +3949,18 @@
         "EVID-SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1-PREREGISTRATION"
       ],
       "next_p0": "SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW",
+      "experiment_id": "SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW",
+      "status": "EXISTING_TRANSFER_OWNER_CONFIRMED_FRESH_V2_INTEGRATED_SELECTION_PREREG_NEXT",
+      "source_doc": "docs/迭代/v0.394_learned_locus_to_valid_action_transfer_path_source-first审查.md",
+      "decision": "Do not add a learned→policy transfer mechanism, second Jacobian solver, dynamic-gain structure selector, step/temperature/temporal tuning, event consumer or B2 relaxation. Existing activation causal tape already implements the needed dynamic Jacobian and matches zero-Simulation finite differences. Fresh360 gain heterogeneity is ordinary heritable graph phenotype. Return to a prospectively fresh v2-positive integrated Selection preregistration while preserving exact first-write and same-owner B2→B3→B4.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW",
+        "EVID-SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1-PANEL"
+      ],
+      "next_p0": "PREREGISTER_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5"
     }
   ]
 }

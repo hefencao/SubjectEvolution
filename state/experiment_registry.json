@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1",
+  "active_experiment_id": "SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW",
   "next_experiment_ids": [
-    "SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW"
+    "PREREGISTER_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5"
   ],
   "experiments": [
     {
@@ -19506,12 +19506,12 @@
     {
       "id": "SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW",
       "type": "CONTRACT_REVIEW",
-      "status": "PENDING_ZERO_SIM_SOURCE_REVIEW",
+      "status": "COMPLETE_ZERO_SIM_EXISTING_DYNAMIC_TRANSFER_JACOBIAN_OWNER_CONFIRMED_FRESH_INTEGRATED_SELECTION_RETURN_ADMITTED",
       "evidence_class": "CONTRACT_REVIEW",
       "new_mechanism": false,
       "purpose": "Trace the exact production read and dynamic transfer path from learned node/edge delta to first-future-policy valid Action logits, using existing activation semantics and fresh360 frozen evidence without new Simulation or target.",
       "parent_experiment_id": "SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1",
-      "source_doc": "docs/迭代/v0.393_fresh360_compact_write_locus_policy_gain结果与transfer_path下一步.md",
+      "source_doc": "docs/迭代/v0.394_learned_locus_to_valid_action_transfer_path_source-first审查.md",
       "stop_conditions": [
         "Simulation runs=0 and Simulation.step calls=0; do not rerun or reassess 360xxx.",
         "Do not create a fresh target or select favorable high-gain structures from fresh360.",
@@ -19525,13 +19525,117 @@
         "fresh_target_created": false,
         "shared_runtime_change": false,
         "frozen_360xxx_reassessment_authorized": false,
-        "selection_qualification": false
+        "selection_qualification": false,
+        "new_mechanism_admitted": false,
+        "production_learned_node_read_confirmed": true,
+        "production_learned_edge_read_confirmed": true,
+        "existing_policy_causal_trace_confirmed": true,
+        "causal_trace_fields": [
+          "node_execution_rank",
+          "node_local_derivative",
+          "edge_transmitted",
+          "edge_gate_derivative",
+          "edge_source_derivative",
+          "output_clip_derivative"
+        ],
+        "policy_eligibility_uses_same_reverse_chain": true,
+        "runtime_pending_trace_owner_confirmed": true,
+        "microstep_slice_merge_preserves_trace": true,
+        "zero_sim_basis_adjoint_finite_difference": {
+          "simulation_created": false,
+          "zero_delay_checks": [
+            {
+              "parameter": "node0_bias",
+              "port": 0,
+              "analytic": 1.0,
+              "numeric": 0.999942421913147,
+              "abs_error": 5.7578086853027344e-05
+            },
+            {
+              "parameter": "node0_bias",
+              "port": 1,
+              "analytic": 0.5,
+              "numeric": 0.5000829696655273,
+              "abs_error": 8.296966552734375e-05
+            },
+            {
+              "parameter": "node1_bias",
+              "port": 1,
+              "analytic": 1.0,
+              "numeric": 0.9998679161071777,
+              "abs_error": 0.00013208389282226562
+            },
+            {
+              "parameter": "edge0_gate",
+              "port": 1,
+              "analytic": 0.25,
+              "numeric": 0.25004148483276367,
+              "abs_error": 4.1484832763671875e-05
+            }
+          ],
+          "delay1_node_current_to_downstream_analytic": 0.0,
+          "delay1_node_current_to_downstream_numeric": 0.0,
+          "delay1_edge_gate_analytic": 0.4000000059604645,
+          "delay1_edge_gate_numeric": 0.40009617805480957,
+          "delay1_edge_source_derivative": 0.0,
+          "not_due_rank": -1,
+          "not_due_analytic": 0.0,
+          "not_due_numeric": 0.0
+        },
+        "fresh360_structure_path_examples": {
+          "structure1": "edge1 node3->node6 delay0; repeated unit gain ~0.1772",
+          "structure11": "edge3 node3->node11 delay1; repeated unit gain ~0.1294",
+          "structure16": "direct linear output node4 bias; output_gate=0.4266133308; repeated unit gain ~0.4265",
+          "structure18": "edge1 node12->node7 delay1; repeated unit gain ~0.0370"
+        },
+        "static_v2_dynamic_execution_guaranteed": false,
+        "static_v2_dynamic_gain_threshold_added": false,
+        "first_write_B2_preserved": true,
+        "step_scale_temperature_temporal_tuning_authorized": false,
+        "event_consumer_admitted": false,
+        "latent_ownership_mechanism_authorized": false,
+        "correlated_mutation_mechanism_authorized": false,
+        "selection_gate_status": "HOLD_FRESH_V2_INTEGRATED_SELECTION_PREREG_REQUIRED",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "PREREGISTER_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5"
       },
       "evidence_ids": [
+        "EVID-SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW",
         "EVID-SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1-PANEL"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source review only; no new evidence or mechanism is claimed yet.",
+      "result_summary": "Zero-Simulation source review confirms that existing SubjectVM activation and sampled-policy causal ancestry already own the learned-parameter→Action-logit dynamic Jacobian. A basis-adjoint reuse of the production causal tape matches finite differences for node bias, zero-delay edge, delay-1 edge and not-due semantics. Fresh360 structure-specific gains map to concrete ordinary graph paths. No transfer mechanism/tuning/dynamic-gain selector is admitted; return to a fresh v2-positive integrated Selection preregistration with same-owner B2-B4 unchanged.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5"
+      ]
+    },
+    {
+      "id": "PREREGISTER_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5",
+      "type": "PREREGISTRATION_UNIT",
+      "status": "PENDING_CLEAN_SOURCE_REVIEW_COMMIT_NO_TARGET_NO_SIMULATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "From the clean v0.394 review commit, prospectively freeze a fresh first-clean family and v2-positive integrated same-owner B2-B4 Selection target without using fresh360 gain outcomes as a structure selector.",
+      "parent_experiment_id": "SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW",
+      "source_doc": "docs/迭代/v0.394_learned_locus_to_valid_action_transfer_path_source-first审查.md",
+      "stop_conditions": [
+        "Do not select a fresh family or build a target before the v0.394 source-review commit is clean.",
+        "Do not reuse 360xxx structures/hashes or gain outcomes as selectors.",
+        "Preserve v2 as a structural necessary floor only; no dynamic-gain threshold.",
+        "Preserve exact first-write and same-owner B2-B3-B4 semantics; no step-scale/temperature/reproduction/learner change.",
+        "Simulation=0 in preregistration; execution must be a later separately governed single-use unit."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_target_created": false,
+        "shared_runtime_change": false,
+        "selection_qualification": false
+      },
+      "evidence_ids": [],
+      "formal_evidence": false,
+      "result_summary": "Pending preregistration only; no family, target or Simulation has been selected or executed.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

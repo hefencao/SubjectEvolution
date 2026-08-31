@@ -7807,6 +7807,38 @@
         "EVID-SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW"
       ],
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_compact_write_locus_policy_gain_v1"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW",
+      "experiment_id": "SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW",
+      "evidence_class": "CONTRACT_REVIEW",
+      "status": "COMPLETE_ZERO_SIM_EXISTING_DYNAMIC_TRANSFER_JACOBIAN_OWNER_CONFIRMED",
+      "source_doc": "docs/迭代/v0.394_learned_locus_to_valid_action_transfer_path_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "shared_runtime_change": false,
+      "new_mechanism_admitted": false,
+      "existing_policy_causal_trace_confirmed": true,
+      "basis_adjoint_finite_difference_supported": true,
+      "max_zero_delay_abs_error": 0.00013208389282226562,
+      "delay1_node_current_to_downstream_exact_zero": true,
+      "delay1_edge_gate_supported": true,
+      "not_due_exact_zero": true,
+      "fresh360_structure_specific_paths_supported": true,
+      "static_v2_dynamic_execution_guaranteed": false,
+      "dynamic_gain_selector_admitted": false,
+      "same_owner_B2_preserved": true,
+      "tuning_authorized": false,
+      "event_consumer_admitted": false,
+      "latent_ownership_mechanism_admitted": false,
+      "correlated_mutation_mechanism_admitted": false,
+      "selection_qualification": false,
+      "artifacts": [
+        "docs/迭代/v0.394_learned_locus_to_valid_action_transfer_path_source-first审查.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1-PANEL"
+      ]
     }
   ]
 }
