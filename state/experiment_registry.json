@@ -17169,12 +17169,12 @@
     {
       "id": "SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4",
       "type": "EXPERIMENT",
-      "status": "PREREGISTRATION_COMPLETE_FRESH_REPAIRED_CLONE_BOUNDARY_TARGET_FROZEN",
-      "evidence_class": "PREREGISTRATION",
+      "status": "COMPLETE_VALID_NOT_QUALIFIED_OR_INCONCLUSIVE_MEDIATION_ALIGNMENT_REVIEW_REQUIRED",
+      "evidence_class": "DEVELOPMENT_PROBE",
       "new_mechanism": false,
       "purpose": "Freeze a fresh protocol-exact integrated B2-B4 Selection V4 on runtime v26 after both known future-causal clone/checkpoint parity repairs, with repaired-clone prefreeze gates and same-owner B2 unchanged. Formal execution is a separate single-use governed unit.",
       "parent_experiment_id": "SUBJECT-NN-REPAIRED-CLONE-BOUNDARY-FRESH-INTEGRATED-SELECTION-REVIEW",
-      "source_doc": "docs/迭代/v0.378_fresh_integrated_B2_B4_v4_repaired_clone_preflight预注册.md",
+      "source_doc": "docs/迭代/v0.379_fresh_integrated_B2_B4_v4_valid_not_qualified.md",
       "stop_conditions": [
         "Preregistration Simulation=0; formal execution is a separate governed unit from a clean preregistration commit.",
         "Do not modify the frozen target or any of its 66 source identities after target freeze.",
@@ -17460,14 +17460,174 @@
         "new_neural_capability": false,
         "latent_ownership_mechanism_authorized": false,
         "correlated_mutation_mechanism_authorized": false,
-        "selection_gate_status": "HOLD_FRESH_V4_TARGET_FROZEN_EXECUTION_NOT_RUN",
+        "selection_gate_status": "HOLD_VALID_PANEL_NOT_QUALIFIED_OR_INCONCLUSIVE",
         "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
-        "next_p0": "EXECUTE_FRESH_SAMPLED_POLICY_INTEGRATED_B2_B4_V4_REPAIRED_CLONE_BOUNDARY"
+        "next_p0": "REVIEW_VALID_V4_B0_B2_B4_MEDIATION_ALIGNMENT_BOTTLENECK",
+        "execution_result": {
+          "status": "VALID_NOT_QUALIFIED_OR_INCONCLUSIVE_NO_SELECTION_QUALIFICATION",
+          "source_commit": "276ac7cce27eb7832cff686deac8b657b1e4d8d6",
+          "target_identity": "4d781b063e19e2f6234c615492644346937431f52c3e584a5b652e2c453ae5da",
+          "target_file_sha256": "74a0612cb8f48457964ccae89cde012d17f0a330e272b50ac892e2037b52b6fb",
+          "requested_max_workers": 16,
+          "resolved_max_workers": 16,
+          "outer_full_fd_detach": true,
+          "controller_rc": 0,
+          "final_arm_count": 32,
+          "partial_arm_count": 0,
+          "final_raw_report_count": 32,
+          "final_arm_manifest_count": 32,
+          "child_stdout_log_count": 32,
+          "child_stderr_log_count": 32,
+          "nonempty_child_stderr_count": 0,
+          "independent_assessment_runs": 1,
+          "assessor_rc": 0,
+          "panel_status": "NOT_QUALIFIED_OR_INCONCLUSIVE",
+          "invalid_block_count": 0,
+          "invalid_branch_count": 0,
+          "identified_pair_count": 0,
+          "compact_policy_sidecar_integrity": "PASS",
+          "sidecar_branches_checked": 29,
+          "prospective_mediation_side_task_count": 96,
+          "raw_branch_status_counts": {
+            "CENSOR_NO_GENERATION1_FIRST_WRITE_OPPORTUNITY": 67,
+            "BRANCH_COMPLETE_ASSESSMENT_NOT_RUN": 29
+          },
+          "anchored_branch_count": 29,
+          "earliest_policy_layer_counts": {
+            "subject_vm_logits": 29
+          },
+          "earliest_policy_record_counts": {
+            "0": 22,
+            "1": 6,
+            "2": 1
+          },
+          "earliest_policy_contains_treated_count": 29,
+          "earliest_policy_contains_cross_owner_count": 0,
+          "earliest_policy_cross_only_count": 0,
+          "canonical_intent_B2_branch_count": 7,
+          "same_owner_B2_branch_count": 7,
+          "cross_owner_B2_branch_count": 0,
+          "sampled_action_crossing_B2_count": 6,
+          "target_or_intent_only_B2_count": 1,
+          "anchored_without_B2_count": 22,
+          "complete_B0_B4_branch_witness_count": 1,
+          "B2_without_complete_B0_B4_bridge_count": 6,
+          "sole_complete_branch_witness": {
+            "panel": "P2",
+            "cohort": "A",
+            "pair_ordinal": 6,
+            "structures": [
+              12,
+              13
+            ],
+            "block_id": "P2A2",
+            "assignment": "A",
+            "structure_side": 12,
+            "owner_key": "25:1000000048",
+            "B2_record": 61,
+            "B3_record": 61,
+            "B4_record": 61,
+            "branch_B4_direction": 1,
+            "structure_oriented_M": 1,
+            "pair_primary_recurrence": false,
+            "pair_identity_heredity_contribution": true,
+            "cohort_A_C_H1": 0.36428571428571427,
+            "cohort_B_C_H1": -0.25
+          },
+          "P1_descriptive": {
+            "primary_recurrence_pair_ordinals": [
+              8,
+              11
+            ],
+            "heredity_contribution_pair_ordinals": [
+              8,
+              11
+            ],
+            "primary_and_heredity_pair_ordinals": [
+              8,
+              11
+            ],
+            "mediation_aligned_pair_ordinals": []
+          },
+          "P2_descriptive": {
+            "primary_recurrence_pair_ordinals": [
+              10
+            ],
+            "heredity_contribution_pair_ordinals": [
+              6,
+              10
+            ],
+            "primary_and_heredity_pair_ordinals": [
+              10
+            ],
+            "mediation_aligned_pair_ordinals": []
+          },
+          "primary_heredity_overlap_bottlenecks": [
+            {
+              "panel": "P1",
+              "pair_ordinal": 8,
+              "structures": [
+                16,
+                17
+              ],
+              "cohort_A_evaluable": 1,
+              "cohort_B_evaluable": 1,
+              "complete_branch_witnesses": 0,
+              "interpretation": "B0 reached in both cohorts but no complete mediation bridge"
+            },
+            {
+              "panel": "P1",
+              "pair_ordinal": 11,
+              "structures": [
+                22,
+                23
+              ],
+              "cohort_A_evaluable": 2,
+              "cohort_B_evaluable": 2,
+              "complete_branch_witnesses": 0,
+              "interpretation": "B0 reached repeatedly and one B2 occurs, but no B4 bridge"
+            },
+            {
+              "panel": "P2",
+              "pair_ordinal": 10,
+              "structures": [
+                20,
+                21
+              ],
+              "cohort_A_evaluable": 0,
+              "cohort_B_evaluable": 0,
+              "complete_branch_witnesses": 0,
+              "interpretation": "standing primary+heredity signal has no designated B0 opportunity"
+            }
+          ],
+          "panel_canonical_sha256": "52f4c28fc4c343e366c1ca925b407fefef71292adc04c75b58d5609ad674d7ee",
+          "panel_file_sha256": "e8dd7a76a413ef8666db577753f5d450675612086a7e65b3406e25b3b3188661",
+          "artifact_manifest_canonical_sha256": "61d2d3f639c68cdb71c27d889a89034a24f258c3ecdd15eed19b41034ddd6896",
+          "artifact_manifest_file_sha256": "8dc2c0eb5e5c3a0e125dfa73ac6b33b7b7acd176ae65e0f561dfd2555c83fb5b",
+          "controller_stdout_sha256": "c87f73cc5e9103731a50e70f7132a4740db7e8ee539daa54a906d563affc204a",
+          "controller_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "assessor_stdout_sha256": "3ae75ca35492b3a2dd3cda851c3937938c2c7c75d96a43db6bc36918e62a8f1d",
+          "assessor_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "scientific_verdict": "VALID_PANEL_NOT_QUALIFIED_OR_INCONCLUSIVE",
+          "selection_qualification": false,
+          "repeatable_across_fresh_structure_panels": false,
+          "baseline_promotion_authorized": false,
+          "same_owner_B2_changed": false,
+          "cross_owner_mediation_admitted": false,
+          "resume_or_rerun_authorized": false,
+          "reassessment_authorized": false,
+          "target_identity_family_retired": true,
+          "latent_ownership_mechanism_admitted": false,
+          "correlated_mutation_mechanism_admitted": false,
+          "scientific_interpretation": "The repaired boundary is mechanically valid and all seven B2 divergences are same-owner, but integrated support fails because B0 opportunity, B0-to-B2 manifestation and B2-to-B4 reproductive consequence are sparse and the sole complete branch witness is not on a primary-recurrent pair.",
+          "next_p0": "REVIEW_VALID_V4_B0_B2_B4_MEDIATION_ALIGNMENT_BOTTLENECK"
+        }
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PREREGISTRATION"
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PANEL"
       ],
-      "result_summary": "Fresh 323xxx repaired-boundary V4 preregistration is frozen with target 4d781b063e19..., 66 source identities, P1/P2 static-positive supply 74/44, V4 38/38 + parent V3 36/36 + repaired continuation 4/4 prefreeze green, runtime v26, same-owner B2 unchanged, no Simulation. Formal execution is a separate single-use unit."
+      "result_summary": "Fresh 323xxx V4 is mechanically valid (0 invalid blocks/branches; sidecar PASS) but NOT_QUALIFIED_OR_INCONCLUSIVE: 29/96 branches anchor B0, 7/29 reach same-owner B2, only one reaches B4, and that witness is on non-primary-recurrent P2 pair6. P1 pairs8/11 and P2 pair10 carry primary+heredity standing signal but no mediation-aligned pair. Selection remains HOLD; source-first B0-B2-B4 alignment review next."
     }
   ]
 }

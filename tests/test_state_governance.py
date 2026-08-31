@@ -4250,7 +4250,7 @@ def test_v0377_repaired_clone_boundary_review_is_frozen_history_after_v0378_prer
     assert proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"]=="HYPOTHESIS_ONLY"
 
 
-def test_v0378_fresh_repaired_clone_integrated_v4_target_is_frozen_and_execution_pending() -> None:
+def test_v0378_fresh_repaired_clone_integrated_v4_preregistration_is_frozen_history() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
@@ -4258,22 +4258,13 @@ def test_v0378_fresh_repaired_clone_integrated_v4_target_is_frozen_and_execution
     decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
     hypotheses=_json("state/hypothesis_ledger.json")
     rid="SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4"
-    source="docs/迭代/v0.378_fresh_integrated_B2_B4_v4_repaired_clone_preflight预注册.md"
+    prereg_source="docs/迭代/v0.378_fresh_integrated_B2_B4_v4_repaired_clone_preflight预注册.md"
     target_rel="studies/d1z_subject_vm_sampled_policy_selection_integrated_v4/target.json"
     target=ROOT/target_rel
     evid=f"EVID-{rid}-PREREGISTRATION"; dec=f"DEC-{rid}-PREREGISTRATION"
-    next_p0="EXECUTE_FRESH_SAMPLED_POLICY_INTEGRATED_B2_B4_V4_REPAIRED_CLONE_BOUNDARY"
-    assert experiments_doc["active_experiment_id"]==rid and manifest["active_experiment_id"]==rid
-    assert manifest["active_iteration_source"]==source
-    assert manifest["active_task"]=={
-        "id":rid,
-        "status":"PREREGISTRATION_COMPLETE_FRESH_REPAIRED_CLONE_BOUNDARY_TARGET_FROZEN",
-        "purpose":"Execute the fresh 323xxx protocol-exact integrated V4 exactly once from the clean preregistration commit; runtime v26 repaired-clone preflight is frozen and same-owner B2 remains unchanged.",
-        "next_p0":next_p0,
-    }
+    prereg_next="EXECUTE_FRESH_SAMPLED_POLICY_INTEGRATED_B2_B4_V4_REPAIRED_CLONE_BOUNDARY"
     x=experiments[rid]; pr=x["protocol"]
-    assert x["type"]=="EXPERIMENT" and x["status"]=="PREREGISTRATION_COMPLETE_FRESH_REPAIRED_CLONE_BOUNDARY_TARGET_FROZEN"
-    assert x["evidence_class"]=="PREREGISTRATION" and x["new_mechanism"] is False and x["source_doc"]==source
+    assert x["type"]=="EXPERIMENT" and x["new_mechanism"] is False
     assert x["parent_experiment_id"]=="SUBJECT-NN-REPAIRED-CLONE-BOUNDARY-FRESH-INTEGRATED-SELECTION-REVIEW"
     assert pr["runtime_baseline_version"]=="0.265.0" and pr["runtime_schema"]=="se-subject-vm-runtime-v26"
     assert pr["target_path"]==target_rel and pr["target_identity"]=="4d781b063e19e2f6234c615492644346937431f52c3e584a5b652e2c453ae5da"
@@ -4295,22 +4286,77 @@ def test_v0378_fresh_repaired_clone_integrated_v4_target_is_frozen_and_execution
     pre=pr["mechanical_preflight"]
     assert pre["preregistration_simulation_runs"]==0 and pre["simulation_step_calls"]==0 and pre["synthetic_and_static_tests_passed"]==38 and pre["parent_v3_regression_tests_passed"]==36 and pre["repaired_clone_exact_continuation_regression_tests_passed"]==4
     assert pre["source_identity_count"]==66 and pre["deterministic_target_rebuild_exact"] is True and pre["target_verify_passed"] is True
-    assert pr["operational_transport_contract"]["formal_max_workers"]==16 and pr["operational_transport_contract"]["session_observe_for_controller_forbidden"] is True
-    assert pr["result_root_absent_at_preregistration"] is True and pr["future_runner_log_dir_absent_at_preregistration"] is True and pr["future_controller_paths_absent_at_preregistration"] is True
     assert pr["historical_152xxx_reuse"] is False and pr["historical_318xxx_reuse"] is False and pr["historical_320xxx_reuse"] is False
-    assert pr["same_owner_B2_preserved"] is True and pr["cross_owner_mediation_admitted"] is False and pr["selection_qualification"] is False and pr["baseline_promotion_authorized"] is False
-    assert pr["latent_ownership_mechanism_authorized"] is False and pr["correlated_mutation_mechanism_authorized"] is False and pr["next_p0"]==next_p0
+    assert pr["same_owner_B2_preserved"] is True and pr["cross_owner_mediation_admitted"] is False
     ev=evidence[evid]
-    assert ev["status"]=="FROZEN_FRESH_REPAIRED_CLONE_BOUNDARY_V4_NO_EXECUTION" and ev["simulation_runs"]==0 and ev["simulation_step_calls"]==0 and ev["target_identity"]==pr["target_identity"] and ev["source_identity_count"]==66
-    assert ev["v4_tests_passed"]==38 and ev["parent_v3_tests_passed"]==36 and ev["repaired_clone_exact_continuation_tests_passed"]==4 and ev["selection_qualification"] is False
-    assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_FRESH_REPAIRED_CLONE_BOUNDARY_V4_EXECUTION_SEPARATE_UNIT" and decisions[dec]["next_p0"]==next_p0
+    assert ev["status"]=="FROZEN_FRESH_REPAIRED_CLONE_BOUNDARY_V4_NO_EXECUTION" and ev["source_doc"]==prereg_source and ev["simulation_runs"]==0 and ev["simulation_step_calls"]==0
+    assert ev["target_identity"]==pr["target_identity"] and ev["source_identity_count"]==66 and ev["v4_tests_passed"]==38 and ev["parent_v3_tests_passed"]==36 and ev["repaired_clone_exact_continuation_tests_passed"]==4
+    assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_FRESH_REPAIRED_CLONE_BOUNDARY_V4_EXECUTION_SEPARATE_UNIT" and decisions[dec]["source_doc"]==prereg_source and decisions[dec]["next_p0"]==prereg_next
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_FRESH_REPAIRED_CLONE_BOUNDARY_V4_TARGET_FROZEN_EXECUTION_PENDING"
+    for item in issue["competing_explanations"]: assert evid in item["evidence_ids"]
+
+
+def test_v0379_fresh_repaired_clone_integrated_v4_valid_not_qualified_result() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4"
+    source="docs/迭代/v0.379_fresh_integrated_B2_B4_v4_valid_not_qualified.md"
+    result_doc="docs/results/SUBJECT_NN_SAMPLED_POLICY_INTEGRATED_B2_B4_V4_NOT_QUALIFIED.md"
+    evid=f"EVID-{rid}-PANEL"; dec=f"DEC-{rid}-PANEL"
+    next_p0="REVIEW_VALID_V4_B0_B2_B4_MEDIATION_ALIGNMENT_BOTTLENECK"
+    assert experiments_doc["active_experiment_id"]==rid and manifest["active_experiment_id"]==rid
+    assert manifest["active_iteration_source"]==source
+    assert manifest["active_task"]=={
+        "id":rid,
+        "status":"COMPLETE_VALID_NOT_QUALIFIED_OR_INCONCLUSIVE_MEDIATION_ALIGNMENT_REVIEW_REQUIRED",
+        "purpose":"Use the valid repaired-boundary V4 result to diagnose generic B0-to-B2-to-B4 mediation alignment before any fresh target; same-owner B2 is no longer the blocker.",
+        "next_p0":next_p0,
+    }
+    x=experiments[rid]; pr=x["protocol"]; out=pr["execution_result"]
+    assert x["status"]=="COMPLETE_VALID_NOT_QUALIFIED_OR_INCONCLUSIVE_MEDIATION_ALIGNMENT_REVIEW_REQUIRED" and x["evidence_class"]=="DEVELOPMENT_PROBE" and x["source_doc"]==source
+    assert pr["selection_gate_status"]=="HOLD_VALID_PANEL_NOT_QUALIFIED_OR_INCONCLUSIVE" and pr["catalytic_screening_status"]=="HOLD_SELECTION_GATE_OPEN" and pr["next_p0"]==next_p0
+    assert out["source_commit"]=="276ac7cce27eb7832cff686deac8b657b1e4d8d6" and out["target_identity"]==pr["target_identity"] and out["target_file_sha256"]==pr["target_file_sha256"]
+    assert out["requested_max_workers"]==out["resolved_max_workers"]==16 and out["outer_full_fd_detach"] is True and out["controller_rc"]==0
+    assert out["final_arm_count"]==32 and out["partial_arm_count"]==0 and out["final_raw_report_count"]==32 and out["final_arm_manifest_count"]==32
+    assert out["child_stdout_log_count"]==32 and out["child_stderr_log_count"]==32 and out["nonempty_child_stderr_count"]==0
+    assert out["independent_assessment_runs"]==1 and out["assessor_rc"]==0
+    assert out["panel_status"]=="NOT_QUALIFIED_OR_INCONCLUSIVE" and out["invalid_block_count"]==0 and out["invalid_branch_count"]==0 and out["identified_pair_count"]==0
+    assert out["compact_policy_sidecar_integrity"]=="PASS" and out["sidecar_branches_checked"]==29
+    assert out["prospective_mediation_side_task_count"]==96 and out["raw_branch_status_counts"]=={"CENSOR_NO_GENERATION1_FIRST_WRITE_OPPORTUNITY":67,"BRANCH_COMPLETE_ASSESSMENT_NOT_RUN":29}
+    assert out["anchored_branch_count"]==29 and out["earliest_policy_layer_counts"]=={"subject_vm_logits":29} and out["earliest_policy_record_counts"]=={"0":22,"1":6,"2":1}
+    assert out["earliest_policy_contains_treated_count"]==29 and out["earliest_policy_contains_cross_owner_count"]==0 and out["earliest_policy_cross_only_count"]==0
+    assert out["canonical_intent_B2_branch_count"]==7 and out["same_owner_B2_branch_count"]==7 and out["cross_owner_B2_branch_count"]==0
+    assert out["sampled_action_crossing_B2_count"]==6 and out["target_or_intent_only_B2_count"]==1 and out["anchored_without_B2_count"]==22
+    assert out["complete_B0_B4_branch_witness_count"]==1 and out["B2_without_complete_B0_B4_bridge_count"]==6
+    sole=out["sole_complete_branch_witness"]
+    assert sole["panel"]=="P2" and sole["cohort"]=="A" and sole["pair_ordinal"]==6 and sole["structures"]==[12,13] and sole["owner_key"]=="25:1000000048"
+    assert sole["B2_record"]==sole["B3_record"]==sole["B4_record"]==61 and sole["structure_oriented_M"]==1 and sole["pair_primary_recurrence"] is False and sole["pair_identity_heredity_contribution"] is True
+    assert out["P1_descriptive"]=={"primary_recurrence_pair_ordinals":[8,11],"heredity_contribution_pair_ordinals":[8,11],"primary_and_heredity_pair_ordinals":[8,11],"mediation_aligned_pair_ordinals":[]}
+    assert out["P2_descriptive"]=={"primary_recurrence_pair_ordinals":[10],"heredity_contribution_pair_ordinals":[6,10],"primary_and_heredity_pair_ordinals":[10],"mediation_aligned_pair_ordinals":[]}
+    assert [item["pair_ordinal"] for item in out["primary_heredity_overlap_bottlenecks"]]==[8,11,10]
+    assert out["panel_canonical_sha256"]=="52f4c28fc4c343e366c1ca925b407fefef71292adc04c75b58d5609ad674d7ee" and out["panel_file_sha256"]=="e8dd7a76a413ef8666db577753f5d450675612086a7e65b3406e25b3b3188661"
+    assert out["artifact_manifest_canonical_sha256"]=="61d2d3f639c68cdb71c27d889a89034a24f258c3ecdd15eed19b41034ddd6896" and out["artifact_manifest_file_sha256"]=="8dc2c0eb5e5c3a0e125dfa73ac6b33b7b7acd176ae65e0f561dfd2555c83fb5b"
+    assert out["scientific_verdict"]=="VALID_PANEL_NOT_QUALIFIED_OR_INCONCLUSIVE" and out["selection_qualification"] is False and out["repeatable_across_fresh_structure_panels"] is False
+    assert out["same_owner_B2_changed"] is False and out["cross_owner_mediation_admitted"] is False and out["resume_or_rerun_authorized"] is False and out["reassessment_authorized"] is False and out["target_identity_family_retired"] is True
+    ev=evidence[evid]
+    assert ev["status"]=="VALID_NOT_QUALIFIED_OR_INCONCLUSIVE_NO_SELECTION_QUALIFICATION" and ev["source_doc"]==source and ev["simulation_runs"]==32
+    assert ev["invalid_block_count"]==0 and ev["invalid_branch_count"]==0 and ev["B2_branch_count"]==7 and ev["same_owner_B2_branch_count"]==7 and ev["complete_B0_B4_branch_witness_count"]==1 and ev["primary_heredity_overlap_pair_count"]==3 and ev["mediation_aligned_pair_count"]==0
+    assert ev["selection_qualification"] is False and ev["rerun_or_reassessment_authorized"] is False and result_doc in ev["artifacts"]
+    assert decisions[dec]["status"]=="VALID_PANEL_NOT_QUALIFIED_MEDIATION_ALIGNMENT_SOURCE_REVIEW_NEXT" and decisions[dec]["source_doc"]==source and decisions[dec]["next_p0"]==next_p0
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
+    assert issue["status"]=="ACTIVE_VALID_V4_MEDIATION_ALIGNMENT_BOTTLENECK_SOURCE_REVIEW_REQUIRED"
     by={item["id"]:item for item in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="SAME_OWNER_B2_UNCHANGED_FRESH_REPAIRED_BOUNDARY_V4_EXECUTION_PENDING"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_FRESH_REPAIRED_BOUNDARY_V4_EXECUTION_PENDING"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="REPAIRED_CLONE_PREFLIGHT_PASSED_FRESH_V4_EXECUTION_PENDING"
+    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="B0_OPPORTUNITY_SPARSE_29_OF_96_ONE_OF_THREE_ALIGNMENT_BOTTLENECKS"
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="SAME_OWNER_B2_SUPPORTED_7_OF_7_VALID_BOUNDARY_OWNER_IDENTIFIABILITY_NOT_BLOCKER"
+    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="B2_TO_B4_REPRODUCTIVE_CONSEQUENCE_SPARSE_ONE_OF_SEVEN_REVIEW"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="VALID_PANEL_NOT_QUALIFIED_ZERO_MEDIATION_ALIGNED_PAIRS_SELECTION_HOLD"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="REPAIRED_BOUNDARY_VALID_IDENTIFIABILITY_CLOSED_MEDIATION_ALIGNMENT_REVIEW_REQUIRED"
     for item in by.values(): assert evid in item["evidence_ids"]
     proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}
     assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY"
