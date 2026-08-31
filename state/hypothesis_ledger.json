@@ -4124,7 +4124,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_ALL_ANCHOR_POLICY_MARGIN_PREREGISTERED_EXECUTION_REQUIRED",
+      "status": "ACTIVE_POLICY_MARGIN_EXECUTION_PLUMBING_REPAIR_REQUIRED_NO_SCIENCE_RESULT",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
@@ -4208,7 +4208,8 @@
             "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PREREGISTRATION",
             "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PANEL",
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-REVIEW",
-            "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-PREREGISTRATION"
+            "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-PREREGISTRATION",
+            "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED"
           ],
           "next_experiment_ids": []
         },
@@ -4291,14 +4292,15 @@
             "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PREREGISTRATION",
             "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PANEL",
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-REVIEW",
-            "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-PREREGISTRATION"
+            "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-PREREGISTRATION",
+            "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "FIXED_DRAW_MARGIN_DIAGNOSTIC_PREREGISTERED_EXECUTION_REQUIRED",
+          "status": "POLICY_MARGIN_DIAGNOSTIC_NOT_EXECUTED_INVOCATION_REPAIR_REQUIRED",
           "statement": "All 7 B2 branches already differ in reproduction state at B3; only one reaches accepted reproduction B4. Two of three direct REPRODUCE divergences are rejected by ordinary stateless capacity arbitration. This is sparse ecological consequence, not evidence for a missing semantic value/reward or reproduction-specific learned owner.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4374,14 +4376,15 @@
             "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PREREGISTRATION",
             "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PANEL",
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-REVIEW",
-            "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-PREREGISTRATION"
+            "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-PREREGISTRATION",
+            "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_HOLD_PENDING_POLICY_MARGIN_AND_REPRODUCTION_MEDIATION",
+          "status": "SELECTION_HOLD_NO_NEW_SCIENCE_RESULT",
           "statement": "V4 remains valid-not-qualified. Its three primary+heredity pairs fail at different gates (B0, B2, B4), so no single production optimizer tweak is source-justified. Selection stays HOLD while the sampled-policy capability contract is corrected and independently audited.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4460,14 +4463,15 @@
             "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PREREGISTRATION",
             "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PANEL",
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-REVIEW",
-            "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-PREREGISTRATION"
+            "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-PREREGISTRATION",
+            "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "ALL_ANCHOR_MARGIN_TARGET_FROZEN_EXECUTION_REQUIRED",
+          "status": "TARGET_PAYLOAD_INVOCATION_BUG_IDENTIFIED_ZERO_SIM_REPAIR_REQUIRED",
           "statement": "Mechanical branch/clone/owner identifiability is closed, but the experimental capability label is stale: local-activity-era static-policy-learning-affordance-v1 was retained during the sampled-policy credit-source transition and does not require eligible-parameter/policy-causal overlap. Versioned v2 static identifiability is required before another capability-qualified Selection design.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4543,7 +4547,8 @@
             "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PREREGISTRATION",
             "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PANEL",
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-REVIEW",
-            "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-PREREGISTRATION"
+            "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-PREREGISTRATION",
+            "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED"
           ],
           "next_experiment_ids": []
         }

@@ -18622,12 +18622,12 @@
     {
       "id": "SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1",
       "type": "EXPERIMENT",
-      "status": "TARGET_FROZEN_FRESH_V2_B0_ALL_ANCHOR_POLICY_MARGIN_PREREGISTRATION",
-      "evidence_class": "PREREGISTRATION",
+      "status": "EXECUTION_HALTED_TARGET_PAYLOAD_SUMMARY_MISUSE_ASSESSMENT_FORBIDDEN",
+      "evidence_class": "EXECUTION_HALT",
       "new_mechanism": false,
       "purpose": "Measure fresh first-B0 treated-owner fixed-draw categorical decision margins at offset0 and bounded manifestation without paying integrated reproduction cost.",
       "parent_experiment_id": "SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-REVIEW",
-      "source_doc": "docs/迭代/v0.386_fresh_v2_B0_all_anchor_policy_margin资格预注册.md",
+      "source_doc": "docs/迭代/v0.387_all_anchor_policy_margin_350xxx执行中止与target_payload调用边界.md",
       "stop_conditions": [
         "350xxx target/source identities immutable after freeze; no rerun/resume/reassess.",
         "No historical successful pair/structure identity reused as selector.",
@@ -18768,9 +18768,28 @@
           "result_root_absent": true,
           "log_dir_absent": true
         },
-        "selection_gate_status": "HOLD_ALL_ANCHOR_POLICY_MARGIN_DIAGNOSTIC_EXECUTION_REQUIRED",
+        "selection_gate_status": "HOLD_EXECUTION_PLUMBING_REPAIR_REQUIRED",
         "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
-        "next_p0": "EXECUTE_FRESH_V2_B0_ALL_ANCHOR_POLICY_MARGIN_DIAGNOSTIC"
+        "next_p0": "REPAIR_POLICY_MARGIN_VALIDATED_TARGET_PAYLOAD_INVOCATION_ZERO_SIM",
+        "execution_result": {
+          "source_commit": "a7a4c19fdf24e8cbab930c6d3f40a3e7fd953ac4",
+          "controller_rc": 1,
+          "requested_max_workers": 16,
+          "resolved_max_workers": 16,
+          "final_world_count": 0,
+          "partial_world_count": 16,
+          "raw_report_count": 0,
+          "world_manifest_count": 0,
+          "nonempty_child_stderr_count": 16,
+          "child_error_signature_count": 1,
+          "child_error_signature": "KeyError: 'structure_panel'",
+          "failure_stage": "post-Simulation-construction before panel descriptor installation/source-search",
+          "independent_assessment_runs": 0,
+          "assessment_forbidden": true,
+          "target_family_retired": true,
+          "rerun_or_resume_authorized": false,
+          "science_result_available": false
+        }
       }
     }
   ]

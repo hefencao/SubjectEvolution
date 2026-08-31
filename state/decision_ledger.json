@@ -3865,6 +3865,18 @@
         "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-REVIEW"
       ],
       "next_p0": "EXECUTE_FRESH_V2_B0_ALL_ANCHOR_POLICY_MARGIN_DIAGNOSTIC"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED",
+      "experiment_id": "SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1",
+      "status": "HALT_350XXX_RETIRE_ZERO_SIM_TARGET_PAYLOAD_INVOCATION_REPAIR_NEXT",
+      "source_doc": "docs/迭代/v0.387_all_anchor_policy_margin_350xxx执行中止与target_payload调用边界.md",
+      "decision": "Do not assess, rerun, resume or patch the 350xxx formal target. The sole observed failure is an invocation plumbing bug: run_world treated verify_target summary as the target payload. Repair the validated-target payload access under zero Simulation, add a regression for this exact interface boundary, then preregister the same science on the next clean fresh family.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED",
+        "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-PREREGISTRATION"
+      ],
+      "next_p0": "REPAIR_POLICY_MARGIN_VALIDATED_TARGET_PAYLOAD_INVOCATION_ZERO_SIM"
     }
   ]
 }

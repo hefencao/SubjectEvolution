@@ -7519,6 +7519,34 @@
         "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-REVIEW",
         "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PANEL"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED",
+      "experiment_id": "SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1",
+      "evidence_class": "EXECUTION_HALT",
+      "status": "HALTED_BEFORE_SOURCE_SEARCH_TARGET_PAYLOAD_SUMMARY_MISUSE_NO_ASSESSMENT",
+      "source_doc": "docs/迭代/v0.387_all_anchor_policy_margin_350xxx执行中止与target_payload调用边界.md",
+      "simulation_processes_started": 16,
+      "final_world_count": 0,
+      "partial_world_count": 16,
+      "raw_report_count": 0,
+      "invalid_science_world_count": 0,
+      "controller_rc": 1,
+      "child_error_signature": "KeyError: 'structure_panel'",
+      "independent_assessment_runs": 0,
+      "assessment_forbidden": true,
+      "fresh_family": "350xxx",
+      "family_retired": true,
+      "rerun_or_resume_authorized": false,
+      "selection_qualification": false,
+      "production_runtime_change": false,
+      "artifacts": [
+        "docs/迭代/v0.387_all_anchor_policy_margin_350xxx执行中止与target_payload调用边界.md",
+        "studies/d1z_subject_vm_v2_b0_all_anchor_policy_margin_v1/target.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-PREREGISTRATION"
+      ]
     }
   ]
 }
