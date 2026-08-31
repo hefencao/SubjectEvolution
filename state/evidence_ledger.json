@@ -8149,6 +8149,64 @@
       "parent_evidence_ids": [
         "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-ENGINEERING"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-SOURCE-HEALTH-PANEL",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY_SOURCE_HEALTH",
+      "evidence_class": "DEVELOPMENT_PROBE",
+      "status": "QUALIFIED_GENERIC_NODE_INTRINSIC_EVOLVABILITY_SOURCE_HEALTH_3_OF_3",
+      "source_doc": "docs/迭代/v0.403_generic_node_intrinsic_period_bias_source_health资格结果与下一步.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal_source_health_seed_runs": 3,
+      "target_identity": "0a4b4572ee3d225b3d3398c9d9d9786f83cd9d5da2e53b6de2c38f1df5e573d3",
+      "target_file_sha256": "9f9c1d1574ec03bf5a19a2edf04988bfabb3810be42af05e50b86059aadc3e24",
+      "source_commit": "5619adebf7613f6989869857320f1df5f3a44c02",
+      "seed_count": 3,
+      "qualified_seed_count": 3,
+      "formal_seeds": [
+        158583581,
+        1039808043,
+        1515504341
+      ],
+      "study_sha256": "7a1d40f6be9a1d8154b0152b3bd7b5607f97f75c6220c66609fd44827bb89861",
+      "study_report_file_sha256": "2d786c8734f767646ceeb8d0ed35fda5a4c92bc3473c68fb006ce27bd62bb30b",
+      "artifact_manifest_file_sha256": "0489037fa0560556f73724ef6c102d2921bfc88b83e8ca612948b040966608c1",
+      "coexistence_mutation_totals": {
+        "node_expression_mutations": 146,
+        "node_operator_mutations": 137,
+        "node_phase_mutations": 138,
+        "node_input_mutations": 146,
+        "node_output_mutations": 136,
+        "node_modulation_mutations": 154,
+        "node_retention_mutations": 138,
+        "edge_expression_mutations": 145,
+        "edge_routing_mutations": 131,
+        "edge_parameter_mutations": 134,
+        "node_period_mutations": 192,
+        "node_bias_mutations": 192
+      },
+      "repeatability_exact_all_seeds": true,
+      "role_recode_exact_all_seeds": true,
+      "mutated_variant_heredity_exact_all_seeds": true,
+      "newborn_learned_delta_reset_all_seeds": true,
+      "default_off_identity_exact_all_seeds": true,
+      "clone_checkpoint_exact_all_seeds": true,
+      "selection_qualification": false,
+      "V7_authorized": false,
+      "rerun_authorized": false,
+      "artifacts": [
+        "docs/迭代/v0.403_generic_node_intrinsic_period_bias_source_health资格结果与下一步.md",
+        "docs/results/SUBJECT_NN_GENERIC_NODE_INTRINSIC_EVOLVABILITY_SOURCE_HEALTH.md",
+        "studies/d1z_subject_vm_node_intrinsic_evolvability_source_health_v1/target.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_node_intrinsic_evolvability_source_health_v1/study_report.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_node_intrinsic_evolvability_source_health_v1/artifact_manifest.json"
+      ],
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_node_intrinsic_evolvability_source_health_v1",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-SOURCE-HEALTH-PREREGISTRATION",
+        "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-ENGINEERING"
+      ]
     }
   ]
 }

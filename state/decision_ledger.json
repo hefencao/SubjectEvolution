@@ -4056,6 +4056,18 @@
         "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-ENGINEERING"
       ],
       "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY_SOURCE_HEALTH"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-SOURCE-HEALTH-PANEL",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY_SOURCE_HEALTH",
+      "status": "SOURCE_HEALTH_QUALIFIED_ZERO_SIM_POST_REVIEW_BEFORE_SELECTION_RETEST",
+      "source_doc": "docs/迭代/v0.403_generic_node_intrinsic_period_bias_source_health资格结果与下一步.md",
+      "decision": "Accept 3/3 direct-runtime source-health qualification for generic node period/base-bias evolvability. This closes the generic reachability/heredity/bounds/coexistence substrate gap but does not establish fitness or policy benefit. Keep Selection/V7 blocked and perform a zero-Simulation post-source-health review before any new target.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-SOURCE-HEALTH-PANEL",
+        "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-ENGINEERING"
+      ],
+      "next_p0": "REVIEW_QUALIFIED_GENERIC_NODE_INTRINSIC_EVOLVABILITY_BEFORE_SELECTION_RETEST"
     }
   ]
 }
