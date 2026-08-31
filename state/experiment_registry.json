@@ -2,7 +2,7 @@
   "format_version": 1,
   "active_experiment_id": "SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1",
   "next_experiment_ids": [
-    "EXECUTE_FRESH_COMPACT_WRITE_LOCUS_POLICY_GAIN_DIAGNOSTIC"
+    "SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW"
   ],
   "experiments": [
     {
@@ -19215,12 +19215,12 @@
     {
       "id": "SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1",
       "type": "EXPERIMENT",
-      "status": "FROZEN_FRESH_COMPACT_WRITE_LOCUS_POLICY_GAIN_NO_EXECUTION",
-      "evidence_class": "PREREGISTRATION",
+      "status": "COMPLETE_VALID_DESCRIPTIVE_GAIN_DIAGNOSTIC_STRUCTURE_TRANSFER_REVIEW_REQUIRED",
+      "evidence_class": "DEVELOPMENT_PROBE",
       "new_mechanism": false,
       "purpose": "Prospectively decompose fresh generation>=1 first persistent writes into exact learned loci, write-time aggregate versus latest nonzero sampled-policy eligibility, graph-owned modulation, static schedule/mask metadata, and first-future-policy valid-Action differential gain without changing production learning or policy.",
       "parent_experiment_id": "SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW",
-      "source_doc": "docs/迭代/v0.392_fresh_compact_write_locus_policy_gain资格预注册.md",
+      "source_doc": "docs/迭代/v0.393_fresh360_compact_write_locus_policy_gain结果与transfer_path下一步.md",
       "stop_conditions": [
         "360xxx target/source identities immutable after freeze; no seed/world/family substitution or pool expansion.",
         "No Simulation before the preregistration commit; formal execution is a separate single-use unit.",
@@ -19360,26 +19360,117 @@
           "result_root_absent": true,
           "log_root_absent": true
         },
-        "next_p0": "EXECUTE_FRESH_COMPACT_WRITE_LOCUS_POLICY_GAIN_DIAGNOSTIC"
+        "next_p0": "EXECUTE_FRESH_COMPACT_WRITE_LOCUS_POLICY_GAIN_DIAGNOSTIC",
+        "execution_result": {
+          "source_commit": "5bc3103c8eeecbc80a2888b0ae9b088acfead992",
+          "controller_rc": 0,
+          "requested_max_workers": 16,
+          "resolved_max_workers": 16,
+          "final_world_count": 16,
+          "partial_world_count": 0,
+          "raw_report_count": 16,
+          "world_manifest_count": 16,
+          "nonempty_child_stderr_count": 0,
+          "controller_stderr_bytes": 0,
+          "independent_assessment_runs": 1,
+          "assessor_rc": 0,
+          "panel_status": "COMPLETE_DESCRIPTIVE_GAIN_DIAGNOSTIC",
+          "evaluable_worlds": 16,
+          "censored_worlds": 0,
+          "invalid_worlds": 0,
+          "exposure_counts": {
+            "ZERO_LOGIT": 2,
+            "MASKED_ONLY": 1,
+            "VALID_ACTION_SHIFT": 13
+          },
+          "sampled_action_divergence_worlds": 0,
+          "persistent_write_l1_min": 5.266129846859258e-06,
+          "persistent_write_l1_median": 0.0007537570199929178,
+          "persistent_write_l1_max": 0.06653814436867833,
+          "changed_locus_count_median": 1.0,
+          "changed_locus_count_max": 7,
+          "max_abs_valid_action_combined_logit_shift_median": 4.1291117668151855e-05,
+          "max_abs_valid_action_combined_logit_shift_max": 0.01533663272857666,
+          "max_abs_cdf_shift_median": 4.677375010919693e-06,
+          "max_abs_cdf_shift_max": 0.0020394479096731977,
+          "valid_action_logit_gain_per_write_l1_median": 0.12799626840821593,
+          "valid_action_logit_gain_per_write_l1_max": 0.7183921499409716,
+          "valid_shift_gain_min": 0.011318491284626999,
+          "valid_shift_gain_span_ratio": 63.47066334863076,
+          "latest_aggregate_same_sign_locus_count": 26,
+          "latest_aggregate_opposite_sign_locus_count": 0,
+          "writer_formula_max_relative_error": 4.7156187230402655e-08,
+          "schedule_zero_worlds": [
+            360207,
+            360212
+          ],
+          "schedule_zero_structure_index": 12,
+          "schedule_zero_node_index": 6,
+          "schedule_zero_next_policy_due": false,
+          "masked_only_worlds": [
+            360201
+          ],
+          "masked_only_structure_index": 9,
+          "masked_only_action_port": 4,
+          "masked_only_action": "SHARE",
+          "masked_only_action_mask_false": true,
+          "repeated_structure_gain": {
+            "1": {
+              "n": 2,
+              "mean": 0.17720915280350652,
+              "relative_range": 0.006897728752688412
+            },
+            "11": {
+              "n": 4,
+              "mean": 0.1293911558259407,
+              "relative_range": 0.02951642799637061
+            },
+            "16": {
+              "n": 2,
+              "mean": 0.4265154157729159,
+              "relative_range": 0.0004812837603165314
+            },
+            "18": {
+              "n": 2,
+              "mean": 0.0370183822892885,
+              "relative_range": 0.003302823494096323
+            }
+          },
+          "repeated_structure_mean_span_ratio": 11.521719464665283,
+          "panel_canonical_sha256": "b54fb5a64993d6e924fca7f27261a56923c853de553eac7d98e3958421312787",
+          "panel_file_sha256": "5d64b2a9c25e6cd1ed4ac130de1fddcdc79fcf8f6bea4ec8099aabe05dc3f903",
+          "artifact_manifest_canonical_sha256": "6559175c91c81164cb8a4ee70e008db8c24963e89ac7529e8191395ef8f8a3c3",
+          "artifact_manifest_file_sha256": "b3b34580d67286ae01ed923320f46b3558909d79593d5ccd5ab3cbc49244f2dc",
+          "controller_stdout_sha256": "d8eb1fac61e5cd61fe230e42a760b9e7f43d3760763038aa1ea61c891bb42da6",
+          "selection_qualification": false,
+          "step_scale_temperature_temporal_tuning_authorized": false,
+          "event_keyed_delayed_consumer_admitted": false,
+          "same_owner_B2_changed": false,
+          "latent_ownership_mechanism_admitted": false,
+          "correlated_mutation_mechanism_admitted": false,
+          "family_retired": true,
+          "rerun_resume_reassessment_authorized": false,
+          "next_p0": "SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW"
+        }
       },
       "evidence_ids": [
         "EVID-SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1-PREREGISTRATION"
       ],
-      "result_summary": "Fresh 360xxx compact write-locus policy-gain diagnostic preregistered only. No Simulation has run. Target and 32 source identities are frozen; execute once from the clean preregistration commit, then assess raw exactly once after mechanical completeness.",
+      "result_summary": "Fresh360 completed 16/16 evaluable with 0 invalid. Existing writer realization matches step_scale×|modulation|×aggregate sampled-policy eligibility to max relative error 4.72e-8. Two zero-logit worlds are exact not-due schedule cases and one masked-only world affects masked SHARE. Among 13 valid shifts, unit write→valid-logit gain spans 63.47× and is highly repeatable within structure. History mixing exists but does not explain normalized transfer within repeated structures. Selection remains HOLD.",
       "development_seeds": [],
       "next_experiment_ids": [
-        "EXECUTE_FRESH_COMPACT_WRITE_LOCUS_POLICY_GAIN_DIAGNOSTIC"
+        "SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW"
       ]
     },
     {
       "id": "EXECUTE_FRESH_COMPACT_WRITE_LOCUS_POLICY_GAIN_DIAGNOSTIC",
       "type": "EXECUTION_UNIT",
-      "status": "PENDING_CLEAN_PREREGISTRATION_COMMIT_NO_EXECUTION_YET",
+      "status": "COMPLETE_SINGLE_USE_FORMAL_AND_SINGLE_ASSESSMENT",
       "evidence_class": "EXECUTION_CONTROL",
       "new_mechanism": false,
       "purpose": "Execute the frozen 360xxx compact write-locus policy-gain target exactly once from its clean preregistration commit, with process-isolated worlds and independent assessment only after mechanical completeness.",
       "parent_experiment_id": "SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1",
-      "source_doc": "docs/迭代/v0.392_fresh_compact_write_locus_policy_gain资格预注册.md",
+      "source_doc": "docs/迭代/v0.393_fresh360_compact_write_locus_policy_gain结果与transfer_path下一步.md",
       "stop_conditions": [
         "Do not execute before the parent preregistration commit is clean and target verification passes from that commit.",
         "Use the frozen target only; no source/seed/world/horizon/parameter changes.",
@@ -19387,18 +19478,60 @@
         "Assessment may run once only after 16 final worlds, 16 reports, 16 manifests and zero partials."
       ],
       "protocol": {
-        "simulation_runs": 0,
-        "simulation_step_calls": 0,
+        "simulation_runs": 16,
+        "simulation_step_calls": "FORMAL_WORLD_EXECUTION",
         "target_path": "studies/d1z_subject_vm_compact_write_locus_policy_gain_v1/target.json",
         "max_workers": 16,
         "formal_launch_authorized_after_parent_commit_only": true,
         "single_use": true,
-        "assessment_runs": 0,
+        "assessment_runs": 1,
+        "selection_qualification": false,
+        "source_commit": "5bc3103c8eeecbc80a2888b0ae9b088acfead992",
+        "controller_rc": 0,
+        "final_world_count": 16,
+        "partial_world_count": 0,
+        "assessment_status": "COMPLETE_DESCRIPTIVE_GAIN_DIAGNOSTIC",
+        "rerun_resume_reassessment_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1-PANEL"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Single-use execution completed mechanically 16/16 with zero partials/stderr and one independent raw-only assessment. No rerun/resume/reassessment is authorized.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW"
+      ]
+    },
+    {
+      "id": "SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW",
+      "type": "CONTRACT_REVIEW",
+      "status": "PENDING_ZERO_SIM_SOURCE_REVIEW",
+      "evidence_class": "CONTRACT_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Trace the exact production read and dynamic transfer path from learned node/edge delta to first-future-policy valid Action logits, using existing activation semantics and fresh360 frozen evidence without new Simulation or target.",
+      "parent_experiment_id": "SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1",
+      "source_doc": "docs/迭代/v0.393_fresh360_compact_write_locus_policy_gain结果与transfer_path下一步.md",
+      "stop_conditions": [
+        "Simulation runs=0 and Simulation.step calls=0; do not rerun or reassess 360xxx.",
+        "Do not create a fresh target or select favorable high-gain structures from fresh360.",
+        "Do not tune step_scale, policy temperature, eligibility decay/temporal basis or B2.",
+        "Do not modify shared runtime in this source-review unit.",
+        "New mechanism admission requires an independently demonstrated generic role-neutral owner gap."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_target_created": false,
+        "shared_runtime_change": false,
+        "frozen_360xxx_reassessment_authorized": false,
         "selection_qualification": false
       },
-      "evidence_ids": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1-PANEL"
+      ],
       "formal_evidence": false,
-      "result_summary": "Pending execution control only; no Simulation or assessment has run.",
+      "result_summary": "Pending source review only; no new evidence or mechanism is claimed yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

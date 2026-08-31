@@ -4124,13 +4124,13 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_FROZEN_COMPACT_WRITE_LOCUS_POLICY_GAIN_EXECUTION_REQUIRED",
+      "status": "ACTIVE_EXACT_LEARNED_LOCUS_TO_VALID_ACTION_TRANSFER_PATH_REVIEW_REQUIRED",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "B0_EXPOSURE_CLOSED_DYNAMIC_SCHEDULE_EXPLAINS_SIX_OFFSET0_ZERO_LOGIT",
+          "status": "B0_CLOSED_SCHEDULE_AND_MASK_REPLICATED_IN_FRESH360",
           "statement": "B0 opportunity remains closed: fresh355 is 32/32 evaluable. Six immediate zero-logit cases are explained by ordinary multi-rate node scheduling, not missing first-write opportunity.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4210,14 +4210,15 @@
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-REVIEW",
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-PREREGISTRATION",
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED",
-            "EVID-SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW"
+            "EVID-SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW",
+            "EVID-SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1-PANEL"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "TREATED_OWNER_LOCALIZATION_STABLE_EXISTING_OWNER_GAIN_LAYER",
+          "status": "TREATED_OWNER_LOCALIZATION_STABLE_EXACT_LOCUS_TRANSFER_PATH_OPEN",
           "statement": "Same-owner localization remains supported; fresh355 introduces no cross-owner first Action evidence. The open layer is how the treated owner write locus transfers to its own currently valid policy outputs.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4302,7 +4303,7 @@
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "WRITE_LOCUS_GAIN_PREREG_FROZEN_EXECUTION_REQUIRED",
+          "status": "WRITER_REALIZATION_EXACT_HISTORY_MIX_SECONDARY_STRUCTURE_TRANSFER_DOMINANT_OPEN_LAYER",
           "statement": "No semantic value/reward deficit is identified. Write magnitude contributes, schedule/mask explain 8/32 offset0 non-effects, and the remaining valid-action transfer gain is strongly structure-dependent; cumulative policy-history mixing remains unmeasured in fresh355.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4380,14 +4381,15 @@
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-REVIEW",
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-PREREGISTRATION",
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED",
-            "EVID-SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW"
+            "EVID-SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW",
+            "EVID-SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1-PANEL"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_HOLD_FROZEN_WRITE_LOCUS_GAIN_DIAGNOSTIC_EXECUTION_REQUIRED",
+          "status": "SELECTION_HOLD_EXACT_TRANSFER_PATH_SOURCE_REVIEW_REQUIRED",
           "statement": "Selection remains HOLD. No new fitness/selection inference is available while first-write-to-valid-Action transfer remains heterogeneous and no sampled Action boundary flip occurred in fresh355.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4468,14 +4470,15 @@
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-REVIEW",
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-PREREGISTRATION",
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED",
-            "EVID-SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW"
+            "EVID-SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW",
+            "EVID-SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1-PANEL"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "COMPACT_WRITE_LOCUS_HISTORY_GAIN_TARGET_FROZEN_EXECUTION_REQUIRED",
+          "status": "WRITE_LOCUS_GAIN_OBSERVED_EXACT_TRANSFER_JACOBIAN_SOURCE_REVIEW_REQUIRED",
           "statement": "The categorical margin layer is now directly observed and closed as a black-box question. The next identifiability gap is internal decomposition of exact write locus/delta, aggregate versus latest policy mark, modulation, schedule/mask, and next-policy transfer gain.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4553,7 +4556,8 @@
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-REVIEW",
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-PREREGISTRATION",
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED",
-            "EVID-SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW"
+            "EVID-SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW",
+            "EVID-SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1-PANEL"
           ],
           "next_experiment_ids": []
         }

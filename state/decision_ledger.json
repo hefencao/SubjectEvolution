@@ -3937,6 +3937,18 @@
         "EVID-SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW"
       ],
       "next_p0": "EXECUTE_FRESH_COMPACT_WRITE_LOCUS_POLICY_GAIN_DIAGNOSTIC"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1-PANEL",
+      "experiment_id": "SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1",
+      "status": "VALID_GAIN_DIAGNOSTIC_EXACT_TRANSFER_PATH_SOURCE_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.393_fresh360_compact_write_locus_policy_gain结果与transfer_path下一步.md",
+      "decision": "Accept fresh360 as a valid complete descriptive gain diagnostic. Writer realization is exact under the existing graph-owned modulation × aggregate sampled-policy eligibility formula; schedule and mask independently explain 2 zero-logit + 1 masked-only cases. History mixing is real but does not account for stable within-structure normalized transfer. Structure-specific learned-locus→valid-Action transfer is the major open layer. Do not tune parameters, reopen temporal rescue, select favorable structures, change B2, or claim Selection. Proceed to zero-Simulation exact transfer-path source review.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1-PANEL",
+        "EVID-SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1-PREREGISTRATION"
+      ],
+      "next_p0": "SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW"
     }
   ]
 }

@@ -7750,6 +7750,63 @@
       "parent_evidence_ids": [
         "EVID-SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1-PANEL",
+      "experiment_id": "SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1",
+      "evidence_class": "DEVELOPMENT_PROBE",
+      "status": "COMPLETE_VALID_DESCRIPTIVE_GAIN_DIAGNOSTIC_STRUCTURE_TRANSFER_REVIEW_REQUIRED",
+      "source_doc": "docs/迭代/v0.393_fresh360_compact_write_locus_policy_gain结果与transfer_path下一步.md",
+      "simulation_runs": 16,
+      "target_identity": "e02f1c7ae78c02a3099e841aed4d3b902365a10a6b8d3fcbf7facf9d98e5361f",
+      "source_commit": "5bc3103c8eeecbc80a2888b0ae9b088acfead992",
+      "evaluable_worlds": 16,
+      "censored_worlds": 0,
+      "invalid_worlds": 0,
+      "exposure_counts": {
+        "ZERO_LOGIT": 2,
+        "MASKED_ONLY": 1,
+        "VALID_ACTION_SHIFT": 13
+      },
+      "sampled_action_divergence_worlds": 0,
+      "writer_formula_max_relative_error": 4.7156187230402655e-08,
+      "latest_aggregate_same_sign_locus_count": 26,
+      "latest_aggregate_opposite_sign_locus_count": 0,
+      "valid_shift_gain_min": 0.011318491284626999,
+      "valid_shift_gain_max": 0.7183921499409716,
+      "valid_shift_gain_span_ratio": 63.47066334863076,
+      "repeated_structure_mean_span_ratio": 11.521719464665283,
+      "schedule_zero_worlds": [
+        360207,
+        360212
+      ],
+      "masked_only_worlds": [
+        360201
+      ],
+      "panel_canonical_sha256": "b54fb5a64993d6e924fca7f27261a56923c853de553eac7d98e3958421312787",
+      "panel_file_sha256": "5d64b2a9c25e6cd1ed4ac130de1fddcdc79fcf8f6bea4ec8099aabe05dc3f903",
+      "artifact_manifest_canonical_sha256": "6559175c91c81164cb8a4ee70e008db8c24963e89ac7529e8191395ef8f8a3c3",
+      "artifact_manifest_file_sha256": "b3b34580d67286ae01ed923320f46b3558909d79593d5ccd5ab3cbc49244f2dc",
+      "selection_qualification": false,
+      "tuning_authorized": false,
+      "event_consumer_admitted": false,
+      "same_owner_B2_preserved": true,
+      "latent_ownership_mechanism_admitted": false,
+      "correlated_mutation_mechanism_admitted": false,
+      "family_retired": true,
+      "rerun_or_reassessment_authorized": false,
+      "artifacts": [
+        "docs/迭代/v0.393_fresh360_compact_write_locus_policy_gain结果与transfer_path下一步.md",
+        "docs/results/SUBJECT_NN_COMPACT_WRITE_LOCUS_POLICY_GAIN_V1.md",
+        "studies/d1z_subject_vm_compact_write_locus_policy_gain_v1/target.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_compact_write_locus_policy_gain_v1/panel_report.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_compact_write_locus_policy_gain_v1/artifact_manifest.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1-PREREGISTRATION",
+        "EVID-SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW"
+      ],
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_compact_write_locus_policy_gain_v1"
     }
   ]
 }

@@ -4896,7 +4896,7 @@ def test_v0391_dynamic_policy_gain_source_review_is_frozen_history() -> None:
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
 
 
-def test_v0392_compact_write_locus_policy_gain_prereg_is_active_frozen_and_zero_sim() -> None:
+def test_v0392_compact_write_locus_policy_gain_prereg_is_frozen_history() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
@@ -4926,17 +4926,7 @@ def test_v0392_compact_write_locus_policy_gain_prereg_is_active_frozen_and_zero_
     assert payload["observer_contract"]["study_local_only"] is True and payload["observer_contract"]["forward_path_write"] is False
     assert payload["observer_contract"]["capture_latest_nonzero_per_locus_policy_net_mark_before_write"] is True
     assert payload["diagnostic_contract"]["no_prevalence_pass_threshold"] is True and payload["diagnostic_contract"]["selection_qualification"] is False
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==[next_p0]
-    assert manifest["active_iteration_source"]==source
-    assert manifest["active_task"]=={
-      "id":rid,
-      "status":"FROZEN_FRESH_COMPACT_WRITE_LOCUS_POLICY_GAIN_NO_EXECUTION",
-      "purpose":"Execute the frozen 360xxx observer-only compact write-locus policy-gain diagnostic exactly once from the clean preregistration commit.",
-      "next_p0":next_p0,
-    }
     x=experiments[rid]; pr=x["protocol"]
-    assert x["status"]=="FROZEN_FRESH_COMPACT_WRITE_LOCUS_POLICY_GAIN_NO_EXECUTION" and x["source_doc"]==source
     assert pr["simulation_runs"]==pr["simulation_step_calls"]==0
     assert pr["target_identity"]==payload["canonical_sha256"] and pr["target_file_sha256"]=="64b75a4c30ebadc8502411f2ff50b49422501fdf6fa5607624e0a90cda08391e"
     assert pr["source_identity_count"]==32 and pr["world_count"]==16 and pr["source_search_ticks"]==256 and pr["future_policy_activations"]==1 and pr["max_workers"]==16
@@ -4950,9 +4940,66 @@ def test_v0392_compact_write_locus_policy_gain_prereg_is_active_frozen_and_zero_
     assert ev["selection_qualification"] is False and ev["same_owner_B2_preserved"] is True and ev["production_runtime_change"] is False and ev["rerun_or_resume_authorized"] is False
     assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_EXECUTION_SEPARATE_SINGLE_USE_UNIT" and decisions[dec]["next_p0"]==next_p0
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+
+
+def test_v0393_fresh360_gain_result_is_active_and_transfer_path_review_is_next() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1"
+    exec_id="EXECUTE_FRESH_COMPACT_WRITE_LOCUS_POLICY_GAIN_DIAGNOSTIC"
+    review_id="SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW"
+    source="docs/迭代/v0.393_fresh360_compact_write_locus_policy_gain结果与transfer_path下一步.md"
+    evid=f"EVID-{rid}-PANEL"; dec=f"DEC-{rid}-PANEL"
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==[review_id]
+    assert manifest["active_iteration_source"]==source
+    assert manifest["active_task"]=={
+      "id":rid,
+      "status":"COMPLETE_VALID_DESCRIPTIVE_GAIN_DIAGNOSTIC_STRUCTURE_TRANSFER_REVIEW_REQUIRED",
+      "purpose":"Close fresh360 single-use gain evidence and review the exact learned-locus to valid-Action dynamic transfer path before any new formal cost or mechanism change.",
+      "next_p0":review_id,
+    }
+    x=experiments[rid]; out=x["protocol"]["execution_result"]
+    assert x["status"]=="COMPLETE_VALID_DESCRIPTIVE_GAIN_DIAGNOSTIC_STRUCTURE_TRANSFER_REVIEW_REQUIRED" and x["source_doc"]==source
+    assert out["source_commit"]=="5bc3103c8eeecbc80a2888b0ae9b088acfead992" and out["controller_rc"]==out["assessor_rc"]==0
+    assert (out["final_world_count"],out["partial_world_count"],out["raw_report_count"],out["world_manifest_count"])==(16,0,16,16)
+    assert out["nonempty_child_stderr_count"]==out["controller_stderr_bytes"]==0 and out["independent_assessment_runs"]==1
+    assert out["panel_status"]=="COMPLETE_DESCRIPTIVE_GAIN_DIAGNOSTIC" and out["evaluable_worlds"]==16 and out["censored_worlds"]==out["invalid_worlds"]==0
+    assert out["exposure_counts"]=={"ZERO_LOGIT":2,"MASKED_ONLY":1,"VALID_ACTION_SHIFT":13} and out["sampled_action_divergence_worlds"]==0
+    assert out["writer_formula_max_relative_error"]==pytest.approx(4.7156187230402655e-08)
+    assert out["schedule_zero_worlds"]==[360207,360212] and out["schedule_zero_structure_index"]==12 and out["schedule_zero_node_index"]==6 and out["schedule_zero_next_policy_due"] is False
+    assert out["masked_only_worlds"]==[360201] and out["masked_only_structure_index"]==9 and out["masked_only_action_port"]==4 and out["masked_only_action"]=="SHARE" and out["masked_only_action_mask_false"] is True
+    assert out["latest_aggregate_same_sign_locus_count"]==26 and out["latest_aggregate_opposite_sign_locus_count"]==0
+    assert out["valid_shift_gain_min"]==pytest.approx(0.011318491284626999) and out["valid_action_logit_gain_per_write_l1_max"]==pytest.approx(0.7183921499409716) and out["valid_shift_gain_span_ratio"]==pytest.approx(63.47066334863076)
+    assert out["repeated_structure_mean_span_ratio"]==pytest.approx(11.521719464665283)
+    assert out["repeated_structure_gain"]["1"]["mean"]==pytest.approx(0.17720915280350652)
+    assert out["repeated_structure_gain"]["11"]["mean"]==pytest.approx(0.1293911558259407)
+    assert out["repeated_structure_gain"]["16"]["mean"]==pytest.approx(0.4265154157729159)
+    assert out["repeated_structure_gain"]["18"]["mean"]==pytest.approx(0.0370183822892885)
+    assert out["panel_canonical_sha256"]=="b54fb5a64993d6e924fca7f27261a56923c853de553eac7d98e3958421312787"
+    assert out["panel_file_sha256"]=="5d64b2a9c25e6cd1ed4ac130de1fddcdc79fcf8f6bea4ec8099aabe05dc3f903"
+    assert out["artifact_manifest_canonical_sha256"]=="6559175c91c81164cb8a4ee70e008db8c24963e89ac7529e8191395ef8f8a3c3"
+    assert out["artifact_manifest_file_sha256"]=="b3b34580d67286ae01ed923320f46b3558909d79593d5ccd5ab3cbc49244f2dc"
+    assert out["selection_qualification"] is False and out["step_scale_temperature_temporal_tuning_authorized"] is False and out["event_keyed_delayed_consumer_admitted"] is False and out["same_owner_B2_changed"] is False
+    assert out["latent_ownership_mechanism_admitted"] is False and out["correlated_mutation_mechanism_admitted"] is False and out["family_retired"] is True and out["rerun_resume_reassessment_authorized"] is False and out["next_p0"]==review_id
+    ex=experiments[exec_id]
+    assert ex["status"]=="COMPLETE_SINGLE_USE_FORMAL_AND_SINGLE_ASSESSMENT" and ex["protocol"]["simulation_runs"]==16 and ex["protocol"]["assessment_runs"]==1 and ex["protocol"]["rerun_resume_reassessment_authorized"] is False
+    nxt=experiments[review_id]
+    assert nxt["status"]=="PENDING_ZERO_SIM_SOURCE_REVIEW" and nxt["protocol"]["simulation_runs"]==nxt["protocol"]["simulation_step_calls"]==0 and nxt["protocol"]["shared_runtime_change"] is False
+    ev=evidence[evid]
+    assert ev["status"]=="COMPLETE_VALID_DESCRIPTIVE_GAIN_DIAGNOSTIC_STRUCTURE_TRANSFER_REVIEW_REQUIRED" and ev["simulation_runs"]==16 and ev["evaluable_worlds"]==16 and ev["invalid_worlds"]==0
+    assert ev["writer_formula_max_relative_error"]==pytest.approx(4.7156187230402655e-08) and ev["valid_shift_gain_span_ratio"]==pytest.approx(63.47066334863076)
+    assert ev["selection_qualification"] is False and ev["tuning_authorized"] is False and ev["event_consumer_admitted"] is False and ev["rerun_or_reassessment_authorized"] is False
+    assert decisions[dec]["status"]=="VALID_GAIN_DIAGNOSTIC_EXACT_TRANSFER_PATH_SOURCE_REVIEW_NEXT" and decisions[dec]["next_p0"]==review_id
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_FROZEN_COMPACT_WRITE_LOCUS_POLICY_GAIN_EXECUTION_REQUIRED"
+    assert issue["status"]=="ACTIVE_EXACT_LEARNED_LOCUS_TO_VALID_ACTION_TRANSFER_PATH_REVIEW_REQUIRED"
     by={item["id"]:item for item in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="WRITE_LOCUS_GAIN_PREREG_FROZEN_EXECUTION_REQUIRED"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_FROZEN_WRITE_LOCUS_GAIN_DIAGNOSTIC_EXECUTION_REQUIRED"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="COMPACT_WRITE_LOCUS_HISTORY_GAIN_TARGET_FROZEN_EXECUTION_REQUIRED"
+    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="B0_CLOSED_SCHEDULE_AND_MASK_REPLICATED_IN_FRESH360"
+    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="WRITER_REALIZATION_EXACT_HISTORY_MIX_SECONDARY_STRUCTURE_TRANSFER_DOMINANT_OPEN_LAYER"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_EXACT_TRANSFER_PATH_SOURCE_REVIEW_REQUIRED"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="WRITE_LOCUS_GAIN_OBSERVED_EXACT_TRANSFER_JACOBIAN_SOURCE_REVIEW_REQUIRED"
