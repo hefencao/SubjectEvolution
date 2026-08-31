@@ -7572,6 +7572,36 @@
       "parent_evidence_ids": [
         "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V2-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V2",
+      "evidence_class": "PREREGISTRATION",
+      "status": "FROZEN_FRESH_REPLACEMENT_V2_B0_ALL_ANCHOR_POLICY_MARGIN_NO_EXECUTION",
+      "source_doc": "docs/迭代/v0.389_fresh_replacement_v2_B0_all_anchor_policy_margin资格预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "target_identity": "6fa5272d477e8edf62c9b85d7ef95b7f2549cf2aff9f8094f14ef2ddf68c280a",
+      "target_file_sha256": "7209017dbc473c94b5625afb72fa4bd46d7dead5b1f917fb3716688d1a50280f",
+      "source_identity_count": 34,
+      "fresh_family": "355xxx",
+      "v2_static_supply": 32,
+      "selected_unique": 24,
+      "world_count": 32,
+      "min_evaluable_worlds": 24,
+      "post_intervention_ticks": 16,
+      "validated_target_payload_invocation_repair_present": true,
+      "production_runtime_change": false,
+      "same_owner_B2_preserved": true,
+      "selection_qualification": false,
+      "artifacts": [
+        "docs/迭代/v0.389_fresh_replacement_v2_B0_all_anchor_policy_margin资格预注册.md",
+        "studies/d1z_subject_vm_v2_b0_all_anchor_policy_margin_v2/target.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-TARGET-PAYLOAD-INVOCATION-REPAIR",
+        "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED"
+      ]
     }
   ]
 }

@@ -4767,14 +4767,6 @@ def test_v0388_policy_margin_target_payload_invocation_repair_is_active() -> Non
     source="docs/迭代/v0.388_policy_margin_validated_target_payload_zero_sim修复.md"
     evid=f"EVID-{rid}"; dec=f"DEC-{rid}"
     next_p0="PREREGISTER_FRESH_REPLACEMENT_V2_B0_ALL_ANCHOR_POLICY_MARGIN_DIAGNOSTIC"
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert manifest["active_iteration_source"]==source
-    assert manifest["active_task"]=={
-        "id":rid,
-        "status":"COMPLETE_ZERO_SIM_VALIDATED_TARGET_PAYLOAD_INVOCATION_REPAIRED_FRESH_REPLACEMENT_PREREG_NEXT",
-        "purpose":"Close the target payload invocation repair and preregister a fresh policy-margin replacement without reusing 350xxx.",
-        "next_p0":next_p0,
-    }
     x=experiments[rid]; pr=x["protocol"]
     assert x["status"]=="COMPLETE_ZERO_SIM_VALIDATED_TARGET_PAYLOAD_INVOCATION_REPAIRED_FRESH_REPLACEMENT_PREREG_NEXT"
     assert x["source_doc"]==source and x["parent_experiment_id"]=="SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1"
@@ -4789,9 +4781,53 @@ def test_v0388_policy_margin_target_payload_invocation_repair_is_active() -> Non
     assert ev["retired_family"]=="350xxx" and ev["rerun_or_resume_authorized"] is False and ev["selection_qualification"] is False
     assert decisions[dec]["status"]=="VALIDATED_TARGET_PAYLOAD_INVOCATION_REPAIRED_FRESH_REPLACEMENT_PREREG_NEXT" and decisions[dec]["next_p0"]==next_p0
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+
+def test_v0389_fresh_replacement_policy_margin_prereg_is_active() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V2"
+    parent="SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-TARGET-PAYLOAD-INVOCATION-REPAIR"
+    source="docs/迭代/v0.389_fresh_replacement_v2_B0_all_anchor_policy_margin资格预注册.md"
+    target_rel="studies/d1z_subject_vm_v2_b0_all_anchor_policy_margin_v2/target.json"
+    evid=f"EVID-{rid}-PREREGISTRATION"; dec=f"DEC-{rid}-PREREGISTRATION"
+    next_p0="EXECUTE_FRESH_REPLACEMENT_V2_B0_ALL_ANCHOR_POLICY_MARGIN_DIAGNOSTIC"
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert manifest["active_iteration_source"]==source
+    assert manifest["active_task"]=={
+        "id":rid,
+        "status":"PREREGISTRATION_COMPLETE_FRESH_REPLACEMENT_ALL_ANCHOR_POLICY_MARGIN_EXECUTION_SEPARATE_UNIT",
+        "purpose":"Execute the frozen fresh355 compact all-anchor policy-margin diagnostic once from a clean prereg commit.",
+        "next_p0":next_p0,
+    }
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["parent_experiment_id"]==parent and x["status"]=="PREREGISTRATION_COMPLETE_FRESH_REPLACEMENT_ALL_ANCHOR_POLICY_MARGIN_EXECUTION_SEPARATE_UNIT"
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["target_path"]==target_rel
+    assert pr["target_identity"]=="6fa5272d477e8edf62c9b85d7ef95b7f2549cf2aff9f8094f14ef2ddf68c280a"
+    assert pr["target_file_sha256"]=="7209017dbc473c94b5625afb72fa4bd46d7dead5b1f917fb3716688d1a50280f" and pr["source_identity_count"]==34
+    target=ROOT/target_rel; assert hashlib.sha256(target.read_bytes()).hexdigest()==pr["target_file_sha256"]
+    payload=json.loads(target.read_text(encoding="utf-8")); unsigned={k:v for k,v in payload.items() if k!="canonical_sha256"}
+    assert hashlib.sha256(json.dumps(unsigned,ensure_ascii=False,sort_keys=True,separators=(",",":")).encode()).hexdigest()==pr["target_identity"]==payload["canonical_sha256"]
+    for item in payload["source_identity"]: _assert_frozen_source_identity(item)
+    assert pr["fresh_family"]=="355xxx" and pr["structure_candidate_seeds"]==list(range(355101,355125))
+    assert pr["v1_static_supply"]==50 and pr["v2_static_supply"]==32 and pr["selected_count"]==pr["selected_unique"]==24
+    assert pr["selected_panel_sha256"]=="b6492fdc8b1872aeb79e82fc3ad943c3c06f55271418ca441b85fd987b1e6a32"
+    assert pr["world_seeds"]==list(range(355201,355233)) and pr["assignment_seeds"]==list(range(355301,355333)) and pr["world_count"]==32
+    assert pr["min_evaluable_worlds"]==24 and pr["source_search_ticks"]==256 and pr["post_intervention_ticks"]==16 and pr["max_workers"]==16
+    assert pr["offset0_primary_continuous_surface"] is True and pr["bounded_secondary_manifestation"] is True and pr["persistent_full_multi_owner_trace"] is False
+    assert pr["validated_target_payload_invocation_repair_present"] is True and pr["no_effect_threshold"] is True and pr["no_opportunity_is_censor"] is True
+    assert pr["same_owner_B2_changed"] is False and pr["production_runtime_change"] is False and pr["selection_qualification"] is False
+    assert pr["prefreeze"]=={"tests_passed":15,"tests_failed":0,"deterministic_target_rebuild_exact":True,"target_verify_passed":True,"result_root_absent":True,"log_dir_absent":True}
+    ev=evidence[evid]; assert ev["status"]=="FROZEN_FRESH_REPLACEMENT_V2_B0_ALL_ANCHOR_POLICY_MARGIN_NO_EXECUTION" and ev["simulation_runs"]==ev["simulation_step_calls"]==0
+    assert ev["target_identity"]==pr["target_identity"] and ev["fresh_family"]=="355xxx" and ev["v2_static_supply"]==32 and ev["world_count"]==32
+    assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_FRESH_REPLACEMENT_POLICY_MARGIN_EXECUTION_SEPARATE_UNIT" and decisions[dec]["next_p0"]==next_p0
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_POLICY_MARGIN_INVOCATION_REPAIRED_FRESH_REPLACEMENT_PREREG_REQUIRED"
+    assert issue["status"]=="ACTIVE_FRESH_REPLACEMENT_POLICY_MARGIN_PREREG_FROZEN_EXECUTION_REQUIRED"
     by={item["id"]:item for item in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="POLICY_MARGIN_DIAGNOSTIC_STILL_UNEXECUTED_FRESH_REPLACEMENT_REQUIRED"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_PENDING_FRESH_POLICY_MARGIN_DIAGNOSTIC"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="TARGET_PAYLOAD_INVOCATION_REPAIRED_ZERO_SIM_FRESH_REPLACEMENT_REQUIRED"
+    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="FRESH_POLICY_MARGIN_DIAGNOSTIC_PREREG_FROZEN_AWAITING_EXECUTION"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_PENDING_FRESH_POLICY_MARGIN_RESULT"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="TARGET_PAYLOAD_INVOCATION_REPAIRED_REPLACEMENT_TARGET_FROZEN"

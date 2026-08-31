@@ -4124,7 +4124,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_POLICY_MARGIN_INVOCATION_REPAIRED_FRESH_REPLACEMENT_PREREG_REQUIRED",
+      "status": "ACTIVE_FRESH_REPLACEMENT_POLICY_MARGIN_PREREG_FROZEN_EXECUTION_REQUIRED",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
@@ -4300,7 +4300,7 @@
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "POLICY_MARGIN_DIAGNOSTIC_STILL_UNEXECUTED_FRESH_REPLACEMENT_REQUIRED",
+          "status": "FRESH_POLICY_MARGIN_DIAGNOSTIC_PREREG_FROZEN_AWAITING_EXECUTION",
           "statement": "All 7 B2 branches already differ in reproduction state at B3; only one reaches accepted reproduction B4. Two of three direct REPRODUCE divergences are rejected by ordinary stateless capacity arbitration. This is sparse ecological consequence, not evidence for a missing semantic value/reward or reproduction-specific learned owner.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4384,7 +4384,7 @@
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_HOLD_PENDING_FRESH_POLICY_MARGIN_DIAGNOSTIC",
+          "status": "SELECTION_HOLD_PENDING_FRESH_POLICY_MARGIN_RESULT",
           "statement": "V4 remains valid-not-qualified. Its three primary+heredity pairs fail at different gates (B0, B2, B4), so no single production optimizer tweak is source-justified. Selection stays HOLD while the sampled-policy capability contract is corrected and independently audited.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4471,7 +4471,7 @@
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "TARGET_PAYLOAD_INVOCATION_REPAIRED_ZERO_SIM_FRESH_REPLACEMENT_REQUIRED",
+          "status": "TARGET_PAYLOAD_INVOCATION_REPAIRED_REPLACEMENT_TARGET_FROZEN",
           "statement": "Mechanical branch/clone/owner identifiability is closed, but the experimental capability label is stale: local-activity-era static-policy-learning-affordance-v1 was retained during the sampled-policy credit-source transition and does not require eligible-parameter/policy-causal overlap. Versioned v2 static identifiability is required before another capability-qualified Selection design.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",

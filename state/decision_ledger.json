@@ -3889,6 +3889,18 @@
         "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED"
       ],
       "next_p0": "PREREGISTER_FRESH_REPLACEMENT_V2_B0_ALL_ANCHOR_POLICY_MARGIN_DIAGNOSTIC"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V2-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V2",
+      "status": "PREREGISTRATION_COMPLETE_FRESH_REPLACEMENT_POLICY_MARGIN_EXECUTION_SEPARATE_UNIT",
+      "source_doc": "docs/迭代/v0.389_fresh_replacement_v2_B0_all_anchor_policy_margin资格预注册.md",
+      "decision": "Freeze fresh 355xxx as the first clean replacement after retired 350xxx. Preserve v0.386 policy-margin science exactly and the v0.388 validated-target payload repair; execute the 32-world diagnostic once from a clean prereg commit, with no rerun/resume or result-derived tuning.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V2-PREREGISTRATION",
+        "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-TARGET-PAYLOAD-INVOCATION-REPAIR"
+      ],
+      "next_p0": "EXECUTE_FRESH_REPLACEMENT_V2_B0_ALL_ANCHOR_POLICY_MARGIN_DIAGNOSTIC"
     }
   ]
 }
