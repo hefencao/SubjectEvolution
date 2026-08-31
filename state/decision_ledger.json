@@ -4068,6 +4068,19 @@
         "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-ENGINEERING"
       ],
       "next_p0": "REVIEW_QUALIFIED_GENERIC_NODE_INTRINSIC_EVOLVABILITY_BEFORE_SELECTION_RETEST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-INTRINSIC-EVOLVABILITY-POST-SOURCE-HEALTH-SELECTION-ALIGNMENT-REVIEW",
+      "experiment_id": "REVIEW_QUALIFIED_GENERIC_NODE_INTRINSIC_EVOLVABILITY_BEFORE_SELECTION_RETEST",
+      "status": "INTRINSIC_STANDING_VARIATION_WRITE_CUT_ALIGNMENT_DISCRIMINATOR_NEXT_NO_V7",
+      "source_doc": "docs/迭代/v0.404_intrinsic_evolvability_source_health后plasticity_selection_alignment_source-first审查.md",
+      "decision": "Do not launch integrated V7. Existing Selection protocols do not automatically exercise the newly qualified period/bias mutation fields, while SG-14 already proves ordinary lifecycle Selection can select a Learning-dependent hereditary graph trait. Preregister a separate F1-based discriminator that creates period/bias-only standing variation outcome-free, copies the same variants into lifetime-intact/write-cut plus template controls, and disables ongoing structural mutation during ecology. The result may establish intrinsic structure × lifetime-Learning ecological alignment only; it cannot itself qualify Selection.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-INTRINSIC-EVOLVABILITY-POST-SOURCE-HEALTH-SELECTION-ALIGNMENT-REVIEW",
+        "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-SOURCE-HEALTH-PANEL",
+        "EVID-SG14-GRAPH-OWNED-VALUE-READOUT"
+      ],
+      "next_p0": "PREREGISTER_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR"
     }
   ]
 }

@@ -5331,18 +5331,15 @@ def test_v0403_intrinsic_source_health_qualifies_generic_substrate_but_keeps_sel
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
     evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
     decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
-    hypotheses=_json("state/hypothesis_ledger.json")
     rid="EXECUTE_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY_SOURCE_HEALTH"
     review="REVIEW_QUALIFIED_GENERIC_NODE_INTRINSIC_EVOLVABILITY_BEFORE_SELECTION_RETEST"
     source="docs/迭代/v0.403_generic_node_intrinsic_period_bias_source_health资格结果与下一步.md"
     result="docs/results/SUBJECT_NN_GENERIC_NODE_INTRINSIC_EVOLVABILITY_SOURCE_HEALTH.md"
     evid="EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-SOURCE-HEALTH-PANEL"
     dec="DEC-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-SOURCE-HEALTH-PANEL"
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==[review]
-    assert manifest["active_iteration_source"]==source and manifest["active_task"]["id"]==rid and manifest["active_task"]["next_p0"]==review
     x=experiments[rid]; pr=x["protocol"]
     assert x["status"]=="COMPLETE_QUALIFIED_GENERIC_INTRINSIC_EVOLVABILITY_SOURCE_HEALTH_POST_REVIEW_REQUIRED" and x["source_doc"]==source
+    assert experiments_doc["active_experiment_id"]!=rid and manifest["active_experiment_id"]!=rid
     assert pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["formal_source_health_seed_runs"]==3 and pr["runner_rc"]==0
     assert pr["source_commit"]=="5619adebf7613f6989869857320f1df5f3a44c02" and pr["qualified"] is True and pr["qualified_seed_count"]==pr["seed_count"]==3
     assert pr["study_sha256"]=="7a1d40f6be9a1d8154b0152b3bd7b5607f97f75c6220c66609fd44827bb89861"
@@ -5355,19 +5352,67 @@ def test_v0403_intrinsic_source_health_qualifies_generic_substrate_but_keeps_sel
     totals=pr["coexistence_mutation_totals"]
     assert len(totals)==12 and all(int(v)>0 for v in totals.values()) and totals["node_period_mutations"]==totals["node_bias_mutations"]==192 and totals["node_retention_mutations"]==138
     assert pr["selection_qualification"] is False and pr["V7_authorized"] is False and pr["rerun_authorized"] is False and pr["next_p0"]==review
-    pending=experiments[review]
-    assert pending["status"]=="PENDING_ZERO_SIM_POST_SOURCE_HEALTH_REVIEW" and pending["protocol"]["simulation_runs"]==pending["protocol"]["simulation_step_calls"]==0
-    assert pending["protocol"]["source_health_qualified"] is True and pending["protocol"]["selection_qualification"] is False and pending["protocol"]["V7_authorized"] is False and pending["protocol"]["fresh_target_created"] is False
     ev=evidence[evid]
-    assert ev["status"]=="QUALIFIED_GENERIC_NODE_INTRINSIC_EVOLVABILITY_SOURCE_HEALTH_3_OF_3" and ev["simulation_runs"]==ev["simulation_step_calls"]==0 and ev["formal_source_health_seed_runs"]==3
-    assert ev["qualified_seed_count"]==ev["seed_count"]==3 and ev["selection_qualification"] is False and ev["V7_authorized"] is False and ev["rerun_authorized"] is False
+    assert ev["status"]=="QUALIFIED_GENERIC_NODE_INTRINSIC_EVOLVABILITY_SOURCE_HEALTH_3_OF_3" and ev["qualified_seed_count"]==ev["seed_count"]==3
+    assert ev["selection_qualification"] is False and ev["V7_authorized"] is False and ev["rerun_authorized"] is False
     de=decisions[dec]
     assert de["status"]=="SOURCE_HEALTH_QUALIFIED_ZERO_SIM_POST_REVIEW_BEFORE_SELECTION_RETEST" and de["next_p0"]==review
+    assert dec in manifest["active_decision_ids"]
+    assert (ROOT/source).is_file() and (ROOT/result).is_file()
+
+
+def test_v0404_post_source_health_review_admits_alignment_discriminator_not_v7() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="REVIEW_QUALIFIED_GENERIC_NODE_INTRINSIC_EVOLVABILITY_BEFORE_SELECTION_RETEST"
+    next_id="PREREGISTER_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR"
+    source="docs/迭代/v0.404_intrinsic_evolvability_source_health后plasticity_selection_alignment_source-first审查.md"
+    evid="EVID-SUBJECT-NN-INTRINSIC-EVOLVABILITY-POST-SOURCE-HEALTH-SELECTION-ALIGNMENT-REVIEW"
+    dec="DEC-SUBJECT-NN-INTRINSIC-EVOLVABILITY-POST-SOURCE-HEALTH-SELECTION-ALIGNMENT-REVIEW"
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==[next_id]
+    assert manifest["active_iteration_source"]==source and manifest["active_task"]["id"]==rid and manifest["active_task"]["next_p0"]==next_id
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="COMPLETE_ZERO_SIM_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR_ADMITTED_NO_V7" and x["source_doc"]==source
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["fresh_target_created"] is False and pr["shared_runtime_change"] is False
+    assert pr["source_health_qualified"] is True and pr["selection_qualification"] is False and pr["V7_authorized"] is False
+    assert pr["existing_selection_auto_enables_intrinsic_mutation"] is False and pr["v6_mutation_evolution_enabled"] is False
+    profiles=pr["f1_existing_profiles"]
+    assert profiles["standing"]=={"topology_mutation_probability":0.75,"node_period_probability":0.0,"node_bias_probability":0.0}
+    assert profiles["ecological"]=={"topology_mutation_probability":0.01,"node_period_probability":0.0,"node_bias_probability":0.0}
+    assert profiles["none"]=={"topology_mutation_probability":0.0,"node_period_probability":0.0,"node_bias_probability":0.0}
+    assert pr["period_bias_only_f1_config_constructible_without_runtime_change"] is True and pr["measurement_ecology_mutation_profile_none_valid"] is True
+    sg14=pr["historical_sg14_selection"]
+    assert sg14["qualified_sources"]==sg14["source_count"]==8
+    assert 0.416 < sg14["learning_specific_enrichment_gap_min"] < sg14["learning_specific_enrichment_gap_median"] < sg14["learning_specific_enrichment_gap_max"] < 0.623
+    assert pr["historical_sg46_heritable_learning_capacity_variation_without_selection"] is True
+    assert pr["historical_f1_selection_direction"]=={"v15":"MEDIATION_REPLICATED_SELECTION_DIRECTION_NOT_QUALIFIED","v16":"SHARED_WORLD_SELECTION_DIRECTION_NOT_QUALIFIED"}
+    ad=pr["admitted_discriminator"]
+    assert ad["standing_variation_source"]=="OUTCOME_FREE_PERIOD_BIAS_ONLY_BIRTH_MUTATION"
+    assert ad["paired_arms"]==["intrinsic-intact","intrinsic-write-cut","template-intact","template-write-cut"]
+    assert ad["same_variants_copied_across_learning_pair"] is True and ad["ecological_structure_mutation_enabled"] is False and ad["ordinary_f1_world_lifecycle_reused"] is True
+    assert ad["outcome_derived_structure_selection"] is False and ad["good_period_or_bias_direction_predeclared"] is False
+    assert ad["claim_boundary"]=="INTRINSIC_STRUCTURE_X_LIFETIME_LEARNING_ECOLOGICAL_ALIGNMENT_ONLY_NOT_SELECTION_QUALIFICATION"
+    pending=experiments[next_id]
+    assert pending["status"]=="PENDING_SOURCE_FIRST_PREREG_INTRINSIC_STANDING_VARIATION_WRITE_CUT_ALIGNMENT"
+    assert pending["protocol"]["simulation_runs"]==pending["protocol"]["simulation_step_calls"]==0 and pending["protocol"]["target_created"] is False
+    assert pending["protocol"]["standing_intrinsic_mutation_only"] is True and pending["protocol"]["ecological_structure_mutation_enabled"] is False
+    assert pending["protocol"]["same_variants_paired_intact_write_cut"] is True and pending["protocol"]["template_control_required"] is True
+    assert pending["protocol"]["selection_qualification"] is False and pending["protocol"]["V7_authorized"] is False and pending["protocol"]["outcome_derived_selector"] is False
+    ev=evidence[evid]
+    assert ev["status"]=="ZERO_SIM_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR_ADMITTED_NO_V7" and ev["simulation_runs"]==ev["simulation_step_calls"]==0
+    assert ev["existing_selection_auto_enables_intrinsic_mutation"] is False and ev["alignment_discriminator_admitted"] is True and ev["selection_qualification"] is False and ev["V7_authorized"] is False
+    de=decisions[dec]
+    assert de["status"]=="INTRINSIC_STANDING_VARIATION_WRITE_CUT_ALIGNMENT_DISCRIMINATOR_NEXT_NO_V7" and de["next_p0"]==next_id
     assert dec in manifest["active_decision_ids"] and manifest["recent_decision_ids"][-1]==dec
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
     by={item["id"]:item for item in issue["competing_explanations"]}
-    assert issue["status"]=="ACTIVE_INTRINSIC_EVOLVABILITY_SOURCE_HEALTH_QUALIFIED_POST_REVIEW_REQUIRED" and issue["next_experiment_ids"]==[review]
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_RETEST_BLOCKED_POST_INTRINSIC_SOURCE_HEALTH_REVIEW_REQUIRED"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="GENERIC_NODE_INTRINSIC_EVOLVABILITY_SOURCE_HEALTH_QUALIFIED"
+    assert issue["status"]=="ACTIVE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR_REQUIRED_NO_V7" and issue["next_experiment_ids"]==[next_id]
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="V7_BLOCKED_INTRINSIC_STANDING_VARIATION_WRITE_CUT_ALIGNMENT_FIRST"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="INTRINSIC_EVOLVABILITY_SOURCE_HEALTH_QUALIFIED_SELECTION_ALIGNMENT_UNTESTED"
     assert evid in by["HYP-SUBNNSELECT-D-SELECTION"]["evidence_ids"] and evid in by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["evidence_ids"]
-    assert (ROOT/source).is_file() and (ROOT/result).is_file()
+    assert (ROOT/source).is_file()

@@ -8207,6 +8207,41 @@
         "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-SOURCE-HEALTH-PREREGISTRATION",
         "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-ENGINEERING"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-INTRINSIC-EVOLVABILITY-POST-SOURCE-HEALTH-SELECTION-ALIGNMENT-REVIEW",
+      "experiment_id": "REVIEW_QUALIFIED_GENERIC_NODE_INTRINSIC_EVOLVABILITY_BEFORE_SELECTION_RETEST",
+      "evidence_class": "CONTRACT_REVIEW",
+      "status": "ZERO_SIM_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR_ADMITTED_NO_V7",
+      "source_doc": "docs/迭代/v0.404_intrinsic_evolvability_source_health后plasticity_selection_alignment_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "V7_created": false,
+      "fresh_target_created": false,
+      "source_health_qualified": true,
+      "existing_selection_auto_enables_intrinsic_mutation": false,
+      "v6_mutation_evolution_enabled": false,
+      "f1_period_bias_probabilities_all_existing_profiles_zero": true,
+      "period_bias_only_f1_config_constructible_without_shared_runtime_change": true,
+      "sg14_learning_dependent_selection_qualified_sources": 8,
+      "sg14_learning_specific_enrichment_gap_range": [
+        0.4166666666666668,
+        0.6227492314448836
+      ],
+      "sg14_learning_specific_enrichment_gap_median": 0.5651741436973822,
+      "sg46_heritable_learning_capacity_variation_without_ecological_selection": true,
+      "f1_v15_selection_direction_qualified": false,
+      "f1_v16_shared_world_selection_direction_qualified": false,
+      "alignment_discriminator_admitted": true,
+      "selection_qualification": false,
+      "V7_authorized": false,
+      "artifacts": [
+        "docs/迭代/v0.404_intrinsic_evolvability_source_health后plasticity_selection_alignment_source-first审查.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-SOURCE-HEALTH-PANEL",
+        "EVID-SG14-GRAPH-OWNED-VALUE-READOUT"
+      ]
     }
   ]
 }

@@ -4124,7 +4124,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_INTRINSIC_EVOLVABILITY_SOURCE_HEALTH_QUALIFIED_POST_REVIEW_REQUIRED",
+      "status": "ACTIVE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR_REQUIRED_NO_V7",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
@@ -4407,8 +4407,8 @@
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_RETEST_BLOCKED_POST_INTRINSIC_SOURCE_HEALTH_REVIEW_REQUIRED",
-          "statement": "V4+V6 valid nonqualification remains frozen. Generic period/base-bias evolvability is now implemented but not accepted until impact-required FULL closes; no Selection retest or V7 before independent post-FULL source-health.",
+          "status": "V7_BLOCKED_INTRINSIC_STANDING_VARIATION_WRITE_CUT_ALIGNMENT_FIRST",
+          "statement": "V6 remains a second valid integrated nonqualification. Period/bias evolvability is now source-health qualified, but existing Selection configs do not exercise those fields. Before any V7, isolate whether outcome-free intrinsic standing variation changes lifetime-Learning-dependent ecological lineage consequences under ordinary F1 ecology.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4498,15 +4498,16 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V6-PANEL",
             "EVID-SUBJECT-NN-V6-PLASTICITY-SELECTION-EVOLVABILITY-ALIGNMENT-REVIEW",
             "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-ENGINEERING",
-            "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-SOURCE-HEALTH-PANEL"
+            "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-SOURCE-HEALTH-PANEL",
+            "EVID-SUBJECT-NN-INTRINSIC-EVOLVABILITY-POST-SOURCE-HEALTH-SELECTION-ALIGNMENT-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "GENERIC_NODE_INTRINSIC_EVOLVABILITY_SOURCE_HEALTH_QUALIFIED",
-          "statement": "The generic mutation-coverage gap is implemented with default-off parity and focused green evidence; engineering acceptance remains blocked on bounded FULL and does not itself qualify Selection.",
+          "status": "INTRINSIC_EVOLVABILITY_SOURCE_HEALTH_QUALIFIED_SELECTION_ALIGNMENT_UNTESTED",
+          "statement": "The generic period/bias mutation owner is reachable/heritable/bounded and source-health qualified. The remaining identifiability gap is whether those hereditary intrinsic dynamics modulate lifetime-Learning ecological selection beyond template/no-variation background; a paired standing-variation × write-cut discriminator is admitted.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4593,14 +4594,15 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V6-PANEL",
             "EVID-SUBJECT-NN-V6-PLASTICITY-SELECTION-EVOLVABILITY-ALIGNMENT-REVIEW",
             "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-ENGINEERING",
-            "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-SOURCE-HEALTH-PANEL"
+            "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-SOURCE-HEALTH-PANEL",
+            "EVID-SUBJECT-NN-INTRINSIC-EVOLVABILITY-POST-SOURCE-HEALTH-SELECTION-ALIGNMENT-REVIEW"
           ],
           "next_experiment_ids": []
         }
       ],
       "note": "v0.401 implements the v0.400-admitted generic intrinsic-node period/base-bias evolvability component. FULL pending; V7 and Selection retest remain blocked.",
       "next_experiment_ids": [
-        "REVIEW_QUALIFIED_GENERIC_NODE_INTRINSIC_EVOLVABILITY_BEFORE_SELECTION_RETEST"
+        "PREREGISTER_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR"
       ]
     }
   ],
