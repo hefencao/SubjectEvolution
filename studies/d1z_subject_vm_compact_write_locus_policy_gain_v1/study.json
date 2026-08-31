@@ -1,0 +1,13 @@
+{
+  "study_id": "SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1",
+  "evidence_class": "PREREGISTRATION",
+  "parent_experiment_id": "SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW",
+  "shared_runtime_change": false,
+  "observer_only": true,
+  "selection_qualification": false,
+  "world_count": 16,
+  "max_workers": 16,
+  "source_search_ticks": 256,
+  "future_policy_activations": 1,
+  "latest_policy_mark_observer": "study-local before/after policy eligibility commit delta"
+}

@@ -1,0 +1,3 @@
+# Compact write-locus policy-gain diagnostic v1
+
+Fresh observer-only diagnostic admitted by v0.391. It keeps the validated v2 first-persistent-write source search and exact learned/neutral branch boundary, but follows each anchor only to the first future ordinary policy activation. The new study-local observer decomposes exact persistent write loci/deltas, graph-owned modulation, write-time aggregate sampled-policy eligibility, the latest nonzero per-locus ordinary sampled-policy net mark, schedule/mask exposure, and next-policy valid-Action transfer gain. It does not alter SubjectVM state, policy, learning parameters, temporal basis, B2, event consumers, Selection, or world behavior.

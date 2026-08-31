@@ -3925,6 +3925,18 @@
         "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V2-PANEL"
       ],
       "next_p0": "PREREGISTER_FRESH_COMPACT_WRITE_LOCUS_POLICY_GAIN_DIAGNOSTIC"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1",
+      "status": "PREREGISTRATION_COMPLETE_EXECUTION_SEPARATE_SINGLE_USE_UNIT",
+      "source_doc": "docs/迭代/v0.392_fresh_compact_write_locus_policy_gain资格预注册.md",
+      "decision": "Freeze the first clean post-355 family 360xxx for a 16-world, T=256, one-future-policy-activation compact observer diagnostic. Measure exact write loci, aggregate versus latest nonzero sampled-policy eligibility, graph-owned modulation, schedule/mask alignment and unit-write valid-Action gain. Do not tune production parameters or alter B2/consumer/ownership semantics. Formal execution is separate and single-use.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1-PREREGISTRATION",
+        "EVID-SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW"
+      ],
+      "next_p0": "EXECUTE_FRESH_COMPACT_WRITE_LOCUS_POLICY_GAIN_DIAGNOSTIC"
     }
   ]
 }

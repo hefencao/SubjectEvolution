@@ -4842,7 +4842,7 @@ def test_v0390_fresh355_margin_result_is_frozen_history_and_action_crossing_is_z
     assert decisions[dec]["status"]=="VALID_MARGIN_DIAGNOSTIC_ACTION_DIFFERENTIAL_POLICY_GAIN_SOURCE_REVIEW_NEXT" and decisions[dec]["next_p0"]==next_p0
 
 
-def test_v0391_dynamic_policy_gain_source_review_admits_compact_write_locus_diagnostic() -> None:
+def test_v0391_dynamic_policy_gain_source_review_is_frozen_history() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
@@ -4853,14 +4853,6 @@ def test_v0391_dynamic_policy_gain_source_review_admits_compact_write_locus_diag
     source="docs/迭代/v0.391_first_write_to_action_differential_policy_gain_source-first审查.md"
     evid=f"EVID-{rid}"; dec=f"DEC-{rid}"
     next_p0="PREREGISTER_FRESH_COMPACT_WRITE_LOCUS_POLICY_GAIN_DIAGNOSTIC"
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert manifest["active_iteration_source"]==source
-    assert manifest["active_task"]=={
-      "id":rid,
-      "status":"COMPLETE_ZERO_SIM_DYNAMIC_POLICY_GAIN_SOURCE_REVIEW_COMPACT_WRITE_LOCUS_DIAGNOSTIC_ADMITTED",
-      "purpose":"Freeze the source-level dynamic policy-gain decomposition and preregister a cheaper fresh compact write-locus observer next.",
-      "next_p0":next_p0,
-    }
     x=experiments[rid]; pr=x["protocol"]
     assert x["type"]==x["evidence_class"]=="CONTRACT_REVIEW" and x["new_mechanism"] is False
     assert x["parent_experiment_id"]=="SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V2" and x["source_doc"]==source
@@ -4902,11 +4894,65 @@ def test_v0391_dynamic_policy_gain_source_review_admits_compact_write_locus_diag
     assert ev["history_mixing_identified_root_cause"] is False and ev["dual_temporal_basis_rescue_authorized"] is False and ev["delayed_event_consumer_admitted"] is False
     assert decisions[dec]["status"]=="SOURCE_REVIEW_COMPLETE_FRESH_COMPACT_WRITE_LOCUS_POLICY_GAIN_PREREGISTRATION_NEXT" and decisions[dec]["next_p0"]==next_p0
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+
+
+def test_v0392_compact_write_locus_policy_gain_prereg_is_active_frozen_and_zero_sim() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1"
+    source="docs/迭代/v0.392_fresh_compact_write_locus_policy_gain资格预注册.md"
+    target_rel="studies/d1z_subject_vm_compact_write_locus_policy_gain_v1/target.json"
+    evid=f"EVID-{rid}-PREREGISTRATION"; dec=f"DEC-{rid}-PREREGISTRATION"
+    next_p0="EXECUTE_FRESH_COMPACT_WRITE_LOCUS_POLICY_GAIN_DIAGNOSTIC"
+    target=ROOT/target_rel
+    assert hashlib.sha256(target.read_bytes()).hexdigest()=="64b75a4c30ebadc8502411f2ff50b49422501fdf6fa5607624e0a90cda08391e"
+    payload=json.loads(target.read_text(encoding="utf-8")); unsigned={k:v for k,v in payload.items() if k!="canonical_sha256"}
+    assert hashlib.sha256(json.dumps(unsigned,ensure_ascii=False,sort_keys=True,separators=(",",":")).encode()).hexdigest()==payload["canonical_sha256"]=="e02f1c7ae78c02a3099e841aed4d3b902365a10a6b8d3fcbf7facf9d98e5361f"
+    assert len(payload["source_identity"])==32
+    for item in payload["source_identity"]: _assert_frozen_source_identity(item)
+    assert payload["fresh_seed_audit"]["selected_family"]=="360xxx"
+    panel=payload["structure_panel"]
+    assert panel["candidate_seeds"]==list(range(360101,360125))
+    assert panel["candidate_v1_positive_count"]==65 and panel["candidate_v2_positive_count"]==45
+    assert panel["selected_count"]==24 and panel["selected_panel_sha256"]=="6ea60ed236e1077da5750fd7992784f91f49779cb090a7e87cef5926f3549154"
+    assert [x["world_seed"] for x in payload["worlds"]]==list(range(360201,360217))
+    assert [x["assignment_seed"] for x in payload["worlds"]]==list(range(360301,360317))
+    assert payload["source_search_contract"]["ticks_max"]==256
+    assert payload["branch_contract"]["future_policy_activations"]==1
+    assert payload["observer_contract"]["study_local_only"] is True and payload["observer_contract"]["forward_path_write"] is False
+    assert payload["observer_contract"]["capture_latest_nonzero_per_locus_policy_net_mark_before_write"] is True
+    assert payload["diagnostic_contract"]["no_prevalence_pass_threshold"] is True and payload["diagnostic_contract"]["selection_qualification"] is False
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==[next_p0]
+    assert manifest["active_iteration_source"]==source
+    assert manifest["active_task"]=={
+      "id":rid,
+      "status":"FROZEN_FRESH_COMPACT_WRITE_LOCUS_POLICY_GAIN_NO_EXECUTION",
+      "purpose":"Execute the frozen 360xxx observer-only compact write-locus policy-gain diagnostic exactly once from the clean preregistration commit.",
+      "next_p0":next_p0,
+    }
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="FROZEN_FRESH_COMPACT_WRITE_LOCUS_POLICY_GAIN_NO_EXECUTION" and x["source_doc"]==source
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==0
+    assert pr["target_identity"]==payload["canonical_sha256"] and pr["target_file_sha256"]=="64b75a4c30ebadc8502411f2ff50b49422501fdf6fa5607624e0a90cda08391e"
+    assert pr["source_identity_count"]==32 and pr["world_count"]==16 and pr["source_search_ticks"]==256 and pr["future_policy_activations"]==1 and pr["max_workers"]==16
+    assert pr["v1_static_supply"]==65 and pr["v2_static_supply"]==45 and pr["selected_count"]==pr["selected_unique"]==24
+    assert pr["observer_only"] is True and pr["shared_runtime_change"] is False and pr["selection_qualification"] is False and pr["same_owner_B2_changed"] is False
+    assert pr["learning_rate_temperature_temporal_tuning_authorized"] is False and pr["event_consumer_admitted"] is False and pr["latent_ownership_mechanism_authorized"] is False and pr["correlated_mutation_mechanism_authorized"] is False
+    assert pr["prefreeze"]["zero_sim_tests_passed"]==15 and pr["prefreeze"]["target_verify_passed"] is True and pr["next_p0"]==next_p0
+    ev=evidence[evid]
+    assert ev["status"]=="FROZEN_FRESH_COMPACT_WRITE_LOCUS_POLICY_GAIN_NO_EXECUTION" and ev["simulation_runs"]==ev["simulation_step_calls"]==0
+    assert ev["target_identity"]==payload["canonical_sha256"] and ev["source_identity_count"]==32 and ev["world_count"]==16 and ev["zero_sim_tests_passed"]==15
+    assert ev["selection_qualification"] is False and ev["same_owner_B2_preserved"] is True and ev["production_runtime_change"] is False and ev["rerun_or_resume_authorized"] is False
+    assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_EXECUTION_SEPARATE_SINGLE_USE_UNIT" and decisions[dec]["next_p0"]==next_p0
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_COMPACT_WRITE_LOCUS_POLICY_GAIN_DIAGNOSTIC_PREREGISTRATION_REQUIRED"
+    assert issue["status"]=="ACTIVE_FROZEN_COMPACT_WRITE_LOCUS_POLICY_GAIN_EXECUTION_REQUIRED"
     by={item["id"]:item for item in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="B0_EXPOSURE_CLOSED_DYNAMIC_SCHEDULE_EXPLAINS_SIX_OFFSET0_ZERO_LOGIT"
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="TREATED_OWNER_LOCALIZATION_STABLE_EXISTING_OWNER_GAIN_LAYER"
-    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="WRITE_EFFECT_REAL_SCHEDULE_MASK_AND_STRUCTURE_GAIN_IDENTIFIED_HISTORY_MIX_UNMEASURED"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_WRITE_LOCUS_DYNAMIC_GAIN_DECOMPOSITION_REQUIRED"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="MARGIN_LAYER_CLOSED_COMPACT_WRITE_LOCUS_HISTORY_GAIN_OBSERVER_REQUIRED"
+    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="WRITE_LOCUS_GAIN_PREREG_FROZEN_EXECUTION_REQUIRED"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_FROZEN_WRITE_LOCUS_GAIN_DIAGNOSTIC_EXECUTION_REQUIRED"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="COMPACT_WRITE_LOCUS_HISTORY_GAIN_TARGET_FROZEN_EXECUTION_REQUIRED"

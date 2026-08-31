@@ -1,7 +1,9 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW",
-  "next_experiment_ids": [],
+  "active_experiment_id": "SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1",
+  "next_experiment_ids": [
+    "EXECUTE_FRESH_COMPACT_WRITE_LOCUS_POLICY_GAIN_DIAGNOSTIC"
+  ],
   "experiments": [
     {
       "id": "SG-55",
@@ -19209,6 +19211,196 @@
         "EVID-SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW"
       ],
       "result_summary": "Zero-Simulation review decomposes fresh355: all 6 offset0 zero-logit cases are exactly predicted by multi-rate output scheduling, both masked-only cases alter only SHARE while SHARE is invalid, write magnitude contributes among 24 valid-shift worlds but valid-Action logit gain per learned L1 spans ~407x with stable structure signatures. Production policy eligibility is a cumulative decayed parameter-level scalar, so history mixing is a real information-compression layer but not identified as the fresh355 root cause; historical dual-basis rescue and a new delayed event consumer remain forbidden. Admit only a fresh 16-world compact observer of write locus, aggregate/latest marks, modulation, schedule/mask and next-policy gain."
+    },
+    {
+      "id": "SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1",
+      "type": "EXPERIMENT",
+      "status": "FROZEN_FRESH_COMPACT_WRITE_LOCUS_POLICY_GAIN_NO_EXECUTION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Prospectively decompose fresh generation>=1 first persistent writes into exact learned loci, write-time aggregate versus latest nonzero sampled-policy eligibility, graph-owned modulation, static schedule/mask metadata, and first-future-policy valid-Action differential gain without changing production learning or policy.",
+      "parent_experiment_id": "SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW",
+      "source_doc": "docs/迭代/v0.392_fresh_compact_write_locus_policy_gain资格预注册.md",
+      "stop_conditions": [
+        "360xxx target/source identities immutable after freeze; no seed/world/family substitution or pool expansion.",
+        "No Simulation before the preregistration commit; formal execution is a separate single-use unit.",
+        "After formal launch: no rerun, resume, reassessment, world addition, horizon extension or parameter tuning.",
+        "Do not alter step_scale, policy temperature, eligibility decay/temporal basis, same-owner B2, reproduction, event consumer, latent ownership or correlated mutation.",
+        "This observer diagnostic cannot qualify Selection or catalytic screening."
+      ],
+      "protocol": {
+        "mode": "fresh-compact-write-locus-first-future-policy-gain-preregistration",
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "target_path": "studies/d1z_subject_vm_compact_write_locus_policy_gain_v1/target.json",
+        "target_identity": "e02f1c7ae78c02a3099e841aed4d3b902365a10a6b8d3fcbf7facf9d98e5361f",
+        "target_file_sha256": "64b75a4c30ebadc8502411f2ff50b49422501fdf6fa5607624e0a90cda08391e",
+        "source_identity_count": 32,
+        "runtime_baseline_version": "0.265.0",
+        "fresh_family": "360xxx",
+        "rejected_fresh_families": [
+          {
+            "family": "356xxx",
+            "example": 356794
+          },
+          {
+            "family": "357xxx",
+            "example": 357445
+          },
+          {
+            "family": "358xxx",
+            "example": 358329
+          },
+          {
+            "family": "359xxx",
+            "example": 359452
+          }
+        ],
+        "structure_candidate_seeds": [
+          360101,
+          360102,
+          360103,
+          360104,
+          360105,
+          360106,
+          360107,
+          360108,
+          360109,
+          360110,
+          360111,
+          360112,
+          360113,
+          360114,
+          360115,
+          360116,
+          360117,
+          360118,
+          360119,
+          360120,
+          360121,
+          360122,
+          360123,
+          360124
+        ],
+        "v1_static_supply": 65,
+        "v2_static_supply": 45,
+        "selected_count": 24,
+        "selected_unique": 24,
+        "selected_panel_sha256": "6ea60ed236e1077da5750fd7992784f91f49779cb090a7e87cef5926f3549154",
+        "world_seeds": [
+          360201,
+          360202,
+          360203,
+          360204,
+          360205,
+          360206,
+          360207,
+          360208,
+          360209,
+          360210,
+          360211,
+          360212,
+          360213,
+          360214,
+          360215,
+          360216
+        ],
+        "assignment_seeds": [
+          360301,
+          360302,
+          360303,
+          360304,
+          360305,
+          360306,
+          360307,
+          360308,
+          360309,
+          360310,
+          360311,
+          360312,
+          360313,
+          360314,
+          360315,
+          360316
+        ],
+        "world_count": 16,
+        "source_search_ticks": 256,
+        "future_policy_activations": 1,
+        "max_workers": 16,
+        "owner_generation_requirement": 1,
+        "owner_lifetime_first_persistent_write_only": true,
+        "one_treated_owner_branch_per_world": true,
+        "trusted_clone_exact": true,
+        "scoped_learned_state_neutralization": true,
+        "future_learning_both_branches": true,
+        "observer_only": true,
+        "shared_runtime_change": false,
+        "capture_exact_changed_loci": true,
+        "capture_latest_nonzero_per_locus_policy_mark": true,
+        "capture_write_time_aggregate_policy_eligibility": true,
+        "capture_feedback_modulation": true,
+        "capture_schedule_mask_and_next_policy_gain": true,
+        "no_prevalence_threshold": true,
+        "no_action_crossing_requirement": true,
+        "no_opportunity_is_censor": true,
+        "owner_reentry_absence_is_censor": true,
+        "selection_qualification": false,
+        "same_owner_B2_changed": false,
+        "learning_rate_temperature_temporal_tuning_authorized": false,
+        "event_consumer_admitted": false,
+        "latent_ownership_mechanism_authorized": false,
+        "correlated_mutation_mechanism_authorized": false,
+        "prefreeze": {
+          "zero_sim_tests_passed": 15,
+          "zero_sim_tests_failed": 0,
+          "python_compile_passed": true,
+          "deterministic_target_rebuild_exact": true,
+          "target_verify_passed": true,
+          "source_identity_paths_present_unique": true,
+          "result_root_absent": true,
+          "log_root_absent": true
+        },
+        "next_p0": "EXECUTE_FRESH_COMPACT_WRITE_LOCUS_POLICY_GAIN_DIAGNOSTIC"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1-PREREGISTRATION"
+      ],
+      "result_summary": "Fresh 360xxx compact write-locus policy-gain diagnostic preregistered only. No Simulation has run. Target and 32 source identities are frozen; execute once from the clean preregistration commit, then assess raw exactly once after mechanical completeness.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_FRESH_COMPACT_WRITE_LOCUS_POLICY_GAIN_DIAGNOSTIC"
+      ]
+    },
+    {
+      "id": "EXECUTE_FRESH_COMPACT_WRITE_LOCUS_POLICY_GAIN_DIAGNOSTIC",
+      "type": "EXECUTION_UNIT",
+      "status": "PENDING_CLEAN_PREREGISTRATION_COMMIT_NO_EXECUTION_YET",
+      "evidence_class": "EXECUTION_CONTROL",
+      "new_mechanism": false,
+      "purpose": "Execute the frozen 360xxx compact write-locus policy-gain target exactly once from its clean preregistration commit, with process-isolated worlds and independent assessment only after mechanical completeness.",
+      "parent_experiment_id": "SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1",
+      "source_doc": "docs/迭代/v0.392_fresh_compact_write_locus_policy_gain资格预注册.md",
+      "stop_conditions": [
+        "Do not execute before the parent preregistration commit is clean and target verification passes from that commit.",
+        "Use the frozen target only; no source/seed/world/horizon/parameter changes.",
+        "After launch there is no rerun/resume/reassessment.",
+        "Assessment may run once only after 16 final worlds, 16 reports, 16 manifests and zero partials."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "target_path": "studies/d1z_subject_vm_compact_write_locus_policy_gain_v1/target.json",
+        "max_workers": 16,
+        "formal_launch_authorized_after_parent_commit_only": true,
+        "single_use": true,
+        "assessment_runs": 0,
+        "selection_qualification": false
+      },
+      "evidence_ids": [],
+      "formal_evidence": false,
+      "result_summary": "Pending execution control only; no Simulation or assessment has run.",
+      "development_seeds": [],
+      "next_experiment_ids": []
     }
   ]
 }

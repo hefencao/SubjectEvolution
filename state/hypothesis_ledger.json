@@ -4124,7 +4124,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_COMPACT_WRITE_LOCUS_POLICY_GAIN_DIAGNOSTIC_PREREGISTRATION_REQUIRED",
+      "status": "ACTIVE_FROZEN_COMPACT_WRITE_LOCUS_POLICY_GAIN_EXECUTION_REQUIRED",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
@@ -4302,7 +4302,7 @@
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "WRITE_EFFECT_REAL_SCHEDULE_MASK_AND_STRUCTURE_GAIN_IDENTIFIED_HISTORY_MIX_UNMEASURED",
+          "status": "WRITE_LOCUS_GAIN_PREREG_FROZEN_EXECUTION_REQUIRED",
           "statement": "No semantic value/reward deficit is identified. Write magnitude contributes, schedule/mask explain 8/32 offset0 non-effects, and the remaining valid-action transfer gain is strongly structure-dependent; cumulative policy-history mixing remains unmeasured in fresh355.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4387,7 +4387,7 @@
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_HOLD_WRITE_LOCUS_DYNAMIC_GAIN_DECOMPOSITION_REQUIRED",
+          "status": "SELECTION_HOLD_FROZEN_WRITE_LOCUS_GAIN_DIAGNOSTIC_EXECUTION_REQUIRED",
           "statement": "Selection remains HOLD. No new fitness/selection inference is available while first-write-to-valid-Action transfer remains heterogeneous and no sampled Action boundary flip occurred in fresh355.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4475,7 +4475,7 @@
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "MARGIN_LAYER_CLOSED_COMPACT_WRITE_LOCUS_HISTORY_GAIN_OBSERVER_REQUIRED",
+          "status": "COMPACT_WRITE_LOCUS_HISTORY_GAIN_TARGET_FROZEN_EXECUTION_REQUIRED",
           "statement": "The categorical margin layer is now directly observed and closed as a black-box question. The next identifiability gap is internal decomposition of exact write locus/delta, aggregate versus latest policy mark, modulation, schedule/mask, and next-policy transfer gain.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",

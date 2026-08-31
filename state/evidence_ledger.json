@@ -7676,6 +7676,80 @@
         "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION"
       ],
       "claim_boundary": "Source-first dynamic-gain decomposition only. It supports schedule/mask partial causes and structure-dependent transfer-gain heterogeneity, but does not qualify Selection, identify event-history ambiguity, authorize temporal/step-scale tuning, add a delayed consumer, or admit latent ownership/correlated mutation."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1",
+      "evidence_class": "PREREGISTRATION",
+      "status": "FROZEN_FRESH_COMPACT_WRITE_LOCUS_POLICY_GAIN_NO_EXECUTION",
+      "source_doc": "docs/迭代/v0.392_fresh_compact_write_locus_policy_gain资格预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "target_identity": "e02f1c7ae78c02a3099e841aed4d3b902365a10a6b8d3fcbf7facf9d98e5361f",
+      "target_file_sha256": "64b75a4c30ebadc8502411f2ff50b49422501fdf6fa5607624e0a90cda08391e",
+      "source_identity_count": 32,
+      "fresh_family": "360xxx",
+      "v1_static_supply": 65,
+      "v2_static_supply": 45,
+      "selected_count": 24,
+      "selected_unique": 24,
+      "selected_panel_sha256": "6ea60ed236e1077da5750fd7992784f91f49779cb090a7e87cef5926f3549154",
+      "world_count": 16,
+      "world_seeds": [
+        360201,
+        360202,
+        360203,
+        360204,
+        360205,
+        360206,
+        360207,
+        360208,
+        360209,
+        360210,
+        360211,
+        360212,
+        360213,
+        360214,
+        360215,
+        360216
+      ],
+      "assignment_seeds": [
+        360301,
+        360302,
+        360303,
+        360304,
+        360305,
+        360306,
+        360307,
+        360308,
+        360309,
+        360310,
+        360311,
+        360312,
+        360313,
+        360314,
+        360315,
+        360316
+      ],
+      "source_search_ticks": 256,
+      "future_policy_activations": 1,
+      "zero_sim_tests_passed": 15,
+      "selection_qualification": false,
+      "same_owner_B2_preserved": true,
+      "production_runtime_change": false,
+      "rerun_or_resume_authorized": false,
+      "artifacts": [
+        "docs/迭代/v0.392_fresh_compact_write_locus_policy_gain资格预注册.md",
+        "studies/d1z_subject_vm_compact_write_locus_policy_gain_v1/target.json",
+        "studies/d1z_subject_vm_compact_write_locus_policy_gain_v1/README.md",
+        "studies/d1z_subject_vm_compact_write_locus_policy_gain_v1/contract.py",
+        "studies/d1z_subject_vm_compact_write_locus_policy_gain_v1/run_probe.py",
+        "studies/d1z_subject_vm_compact_write_locus_policy_gain_v1/run_panel.py",
+        "studies/d1z_subject_vm_compact_write_locus_policy_gain_v1/independent_assessment.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW"
+      ]
     }
   ]
 }
