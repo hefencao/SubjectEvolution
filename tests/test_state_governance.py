@@ -25,10 +25,13 @@ def _json(relative: str) -> dict:
     return json.loads((ROOT / relative).read_text(encoding="utf-8"))
 
 
-V0374_ENGINEERING_DRIFT_PATHS = frozenset({
+CURRENT_GOVERNED_ENGINEERING_DRIFT_PATHS = frozenset({
     "pyproject.toml",
     "src/se/__init__.py",
     "src/se/subject_vm/runtime.py",
+    "src/se/subject_vm/config.py",
+    "src/se/subject_vm/lifecycle.py",
+    "src/se/subject_vm/topology_evolution.py",
 })
 
 
@@ -39,7 +42,7 @@ def _assert_frozen_source_identity(item: dict) -> None:
     assert path.is_file(), relative
     actual=hashlib.sha256(path.read_bytes()).hexdigest()
     if actual != expected:
-        assert relative in V0374_ENGINEERING_DRIFT_PATHS, relative
+        assert relative in CURRENT_GOVERNED_ENGINEERING_DRIFT_PATHS, relative
 
 
 def test_machine_state_has_exact_canonical_first_read_plane() -> None:
@@ -3208,7 +3211,12 @@ def test_subject_genome_and_graph_ownership_alignment_is_authoritative_but_not_i
     if not active_id.startswith("SUBJECT-NN-SAMPLED-POLICY"):
         experiments={item["id"]:item for item in _json("state/experiment_registry.json")["experiments"]}
         active=experiments[active_id]
-        assert active["new_mechanism"] is False
+        if active["new_mechanism"] is True:
+            assert active_id=="IMPLEMENT_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY"
+            assert active["mechanism_admission"]["mechanism_kind"]=="generic-graph-evolvability"
+            assert active["parent_experiment_id"]=="REVIEW_VALID_V6_HERITABLE_SELECTION_VS_LIFETIME_PLASTIC_POLICY_ALIGNMENT"
+        else:
+            assert active["new_mechanism"] is False
         cursor=active
         seen=set()
         while not cursor["id"].startswith("SUBJECT-NN-SAMPLED-POLICY"):
@@ -5177,11 +5185,8 @@ def test_v0400_plasticity_selection_alignment_review_admits_only_generic_intrins
     source="docs/迭代/v0.400_V6后heritable_selection与lifetime_plasticity动态对齐_source-first审查.md"
     evid="EVID-SUBJECT-NN-V6-PLASTICITY-SELECTION-EVOLVABILITY-ALIGNMENT-REVIEW"
     dec="DEC-SUBJECT-NN-V6-PLASTICITY-SELECTION-EVOLVABILITY-ALIGNMENT-REVIEW"
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==[next_id]
-    assert manifest["active_iteration_source"]==source and manifest["active_task"]["id"]==rid and manifest["active_task"]["next_p0"]==next_id
     x=experiments[rid]; pr=x["protocol"]
-    assert x["status"]==manifest["active_task"]["status"]=="COMPLETE_ZERO_SIM_GENERIC_NODE_INTRINSIC_EVOLVABILITY_GAP_CONFIRMED_COMPONENT_IMPLEMENTATION_ADMITTED"
+    assert x["status"]=="COMPLETE_ZERO_SIM_GENERIC_NODE_INTRINSIC_EVOLVABILITY_GAP_CONFIRMED_COMPONENT_IMPLEMENTATION_ADMITTED"
     assert x["source_doc"]==source and pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["fresh_target_created"] is False and pr["shared_runtime_change"] is False
     assert pr["global_step_scale_is_heritable"] is False and pr["per_entity_learning_rate_owner_admitted"] is False and pr["latent_owner_admitted"] is False and pr["correlated_motif_mutation_admitted"] is False
     assert pr["structural_mutation_coverage_gap"]["node_activation_period"] is True and pr["structural_mutation_coverage_gap"]["node_bias"] is True
@@ -5192,7 +5197,7 @@ def test_v0400_plasticity_selection_alignment_review_admits_only_generic_intrins
     assert pr["period_independent_dynamic_manifestation_evidence"] is True and pr["base_bias_v6_root_cause_claimed"] is False
     assert pr["admitted_component"]=="GENERIC_NODE_INTRINSIC_PARAMETER_EVOLVABILITY_PERIOD_AND_BASE_BIAS" and pr["component_is_selection_rescue"] is False and pr["selection_qualification"] is False and pr["same_owner_B2_changed"] is False and pr["V7_authorized"] is False
     nx=experiments[next_id]
-    assert nx["status"]=="PENDING_DEFAULT_OFF_GENERIC_NODE_PERIOD_BIAS_EVOLVABILITY_IMPLEMENTATION" and nx["type"]=="ENGINEERING" and nx["new_mechanism"] is True
+    assert nx["status"] in {"IMPLEMENTED_FOCUSED_GREEN_FULL_PENDING","COMPLETE_GENERIC_NODE_INTRINSIC_EVOLVABILITY_FULL_VALIDATED"} and nx["type"]=="ENGINEERING" and nx["new_mechanism"] is True
     ma=nx["mechanism_admission"]; assert ma["mechanism_kind"]=="generic-graph-evolvability" and ma["unexplained_observation_evidence_ids"]==[evid] and "node_activation_period" in ma["existing_mechanisms_inadequate_reason"] and "node_bias" in ma["existing_mechanisms_inadequate_reason"]
     assert nx["protocol"]["shared_runtime_change"] is True and nx["protocol"]["version_bump_required"] is True and nx["protocol"]["full_required"] is True and nx["protocol"]["selection_qualification"] is False
     ev=evidence[evid]
@@ -5200,10 +5205,80 @@ def test_v0400_plasticity_selection_alignment_review_admits_only_generic_intrins
     assert ev["node_activation_period_heritable"] is True and ev["node_activation_period_birth_mutable"] is False and ev["node_bias_heritable"] is True and ev["node_bias_birth_mutable"] is False
     assert ev["generic_period_component_admitted"] is ev["generic_bias_component_admitted"] is True and ev["base_bias_v6_root_cause_claimed"] is False
     assert decisions[dec]["status"]=="GENERIC_NODE_INTRINSIC_EVOLVABILITY_COMPONENT_ADMITTED_NO_V7" and decisions[dec]["next_p0"]==next_id
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    assert dec in manifest["active_decision_ids"]
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_GENERIC_NODE_INTRINSIC_EVOLVABILITY_COMPONENT_ADMITTED_SELECTION_RETEST_BLOCKED" and issue["next_experiment_ids"]==[next_id]
     by={item["id"]:item for item in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_RETEST_BLOCKED_GENERIC_INTRINSIC_EVOLVABILITY_COMPONENT_FIRST"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="GENERIC_NODE_INTRINSIC_EVOLVABILITY_COVERAGE_GAP_CONFIRMED"
+    assert evid in by["HYP-SUBNNSELECT-D-SELECTION"]["evidence_ids"]
+    assert evid in by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["evidence_ids"]
     assert (ROOT/source).is_file()
+
+
+def test_v0401_generic_node_intrinsic_evolvability_pending_or_complete() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="IMPLEMENT_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY"
+    source="docs/迭代/v0.401_generic_node_intrinsic_period_bias_evolvability工程.md"
+    evid="EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-ENGINEERING"
+    dec="DEC-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-ENGINEERING"
+    full_next="COMPLETE_IMPACT_REQUIRED_FULL_FOR_GENERIC_NODE_INTRINSIC_PARAMETER_EVOLVABILITY"
+    post_full="PREREGISTER_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY_SOURCE_HEALTH"
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==[]
+    assert manifest["active_iteration_source"]==source and manifest["active_task"]["id"]==rid
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["type"]=="ENGINEERING" and x["evidence_class"]=="ENGINEERING_COMPONENT" and x["new_mechanism"] is True
+    assert x["parent_experiment_id"]=="REVIEW_VALID_V6_HERITABLE_SELECTION_VS_LIFETIME_PLASTIC_POLICY_ALIGNMENT" and x["source_doc"]==source
+    ma=x["mechanism_admission"]
+    assert ma["mechanism_kind"]=="generic-graph-evolvability" and ma["unexplained_observation_evidence_ids"]==["EVID-SUBJECT-NN-V6-PLASTICITY-SELECTION-EVOLVABILITY-ALIGNMENT-REVIEW"]
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["baseline_commit"]=="af01e8c93e8c3df5f3dcbd484c204c9fd7987793"
+    assert pr["baseline_engineering_version"]=="0.265.0" and pr["engineering_version"]=="0.266.0" and pr["subject_vm_runtime_schema"]=="se-subject-vm-runtime-v26"
+    assert pr["checkpoint_schema_changed"] is False and pr["shared_runtime_change"] is True and pr["version_bump_required"] is True and pr["full_required"] is True
+    assert pr["config_fields"]==["node_period_probability","max_activation_period","node_bias_probability","bias_mutation_std","bias_min","bias_max"]
+    assert pr["stateless_mutation_streams"]=={"period":[510,511,512],"bias":[520,521,522,523]}
+    assert pr["period_min"]==1 and pr["period_max_from_config"]=="max_activation_period" and pr["bias_additive_bounded"] is True and pr["role_neutral"] is True
+    assert pr["default_off_exact_parity_required"] is True and pr["default_off_config_identity_preserved"] is True and pr["newborn_learned_delta_reset_preserved"] is True
+    assert pr["pre_implementation_regression"]=={"passed":0,"failed":5} and pr["post_implementation_component_regression"]=={"passed":5,"failed":0}
+    assert pr["related_regression"]["passed"]==31 and pr["related_regression"]["failed"]==0 and len(pr["related_regression"]["files"])==4
+    sanity=pr["role_neutral_recode_sanity"]
+    assert sanity["output_ports"]==[1,7] and sanity["child_periods"]==[3,3] and sanity["child_biases"][0]==sanity["child_biases"][1]
+    assert sanity["child_learned_bias_deltas"]==[0.0,0.0] and sanity["node_period_mutations"]==sanity["node_bias_mutations"]==[1,1] and sanity["birth_mutation_cost_units"]==[4,4]
+    assert pr["selection_qualification"] is False and pr["V7_authorized"] is False and pr["same_owner_B2_changed"] is False
+    assert pr["step_scale_temperature_temporal_tuning_authorized"] is False and pr["latent_ownership_mechanism_authorized"] is False and pr["correlated_mutation_mechanism_authorized"] is False
+    assert pr["post_full_next_p0"]==post_full
+    ev=evidence[evid]
+    assert ev["simulation_runs"]==ev["simulation_step_calls"]==0 and ev["engineering_version"]=="0.266.0" and ev["runtime_schema"]=="se-subject-vm-runtime-v26"
+    assert ev["pre_implementation_failed"]==5 and ev["post_implementation_passed"]==5 and ev["related_regression_passed"]==31
+    assert ev["default_off_config_identity_preserved"] is True and ev["role_neutral_recode_exact"] is True and ev["newborn_learned_delta_reset_preserved"] is True
+    assert ev["selection_qualification"] is False and ev["V7_authorized"] is False
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    de=decisions[dec]
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
+    by={item["id"]:item for item in issue["competing_explanations"]}
+    proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}
+    assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY"
+    assert proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"]=="HYPOTHESIS_ONLY"
+    assert (ROOT/source).is_file()
+    if x["status"]=="IMPLEMENTED_FOCUSED_GREEN_FULL_PENDING":
+        assert pr["full_validation_status"]=="PENDING" and pr["full_validation_source_tree_sha256"] is None
+        assert pr["full_validation_completed_batch_count"]==pr["full_validation_nonzero_batch_count"]==pr["full_validation_timeout_count"]==0
+        assert ev["status"]=="IMPLEMENTED_FOCUSED_GREEN_FULL_PENDING" and ev["full_validation_status"]=="PENDING"
+        assert de["status"]=="ENGINEERING_IMPLEMENTED_FOCUSED_GREEN_FULL_PENDING" and de["next_p0"]==full_next
+        assert pr["next_p0"]==manifest["active_task"]["next_p0"]==full_next
+        assert issue["status"]=="ACTIVE_GENERIC_NODE_INTRINSIC_EVOLVABILITY_ENGINEERING_FULL_PENDING" and issue["next_experiment_ids"]==[]
+        assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_RETEST_BLOCKED_INTRINSIC_EVOLVABILITY_FULL_PENDING"
+        assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="GENERIC_NODE_INTRINSIC_EVOLVABILITY_IMPLEMENTED_FULL_PENDING"
+    else:
+        assert x["status"]=="COMPLETE_GENERIC_NODE_INTRINSIC_EVOLVABILITY_FULL_VALIDATED"
+        assert pr["full_validation_status"]=="COMPLETE_PASSED" and isinstance(pr["full_validation_source_tree_sha256"],str) and len(pr["full_validation_source_tree_sha256"])==64
+        assert pr["full_validation_core_test_file_count"]>0 and pr["full_validation_completed_batch_count"]==pr["full_validation_planned_batch_count"]>0
+        assert pr["full_validation_shard_count"]>0 and pr["full_validation_nonzero_batch_count"]==pr["full_validation_timeout_count"]==0
+        assert ev["status"]=="COMPLETE_GENERIC_NODE_INTRINSIC_EVOLVABILITY_FULL_VALIDATED" and ev["full_validation_status"]=="COMPLETE_PASSED"
+        assert de["status"]=="ENGINEERING_COMPLETE_GENERIC_NODE_INTRINSIC_EVOLVABILITY_FULL_VALIDATED_SOURCE_HEALTH_NEXT" and de["next_p0"]==post_full
+        assert pr["next_p0"]==manifest["active_task"]["next_p0"]==post_full
+        assert issue["status"]=="ACTIVE_GENERIC_NODE_INTRINSIC_EVOLVABILITY_FULL_VALIDATED_SOURCE_HEALTH_REQUIRED" and issue["next_experiment_ids"]==[post_full]
+        assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_RETEST_BLOCKED_INTRINSIC_EVOLVABILITY_SOURCE_HEALTH_FIRST"
+        assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="GENERIC_NODE_INTRINSIC_EVOLVABILITY_FULL_VALIDATED_SOURCE_HEALTH_REQUIRED"

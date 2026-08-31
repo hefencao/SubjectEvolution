@@ -4032,6 +4032,18 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V6-PANEL"
       ],
       "next_p0": "IMPLEMENT_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-ENGINEERING",
+      "experiment_id": "IMPLEMENT_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY",
+      "status": "ENGINEERING_COMPLETE_GENERIC_NODE_INTRINSIC_EVOLVABILITY_FULL_VALIDATED_SOURCE_HEALTH_NEXT",
+      "source_doc": "docs/迭代/v0.401_generic_node_intrinsic_period_bias_evolvability工程.md",
+      "decision": "Accept the v0.400-admitted role-neutral generic topology evolvability completion for hereditary node activation period and base bias after impact-required bounded core FULL passes 60/60 batches across 278 core files / 5 shards with 0 nonzero batches and 0 timeouts at source fingerprint 388cd9d1.... Default-off config identity, stable-identity stateless mutation, bounded values, newborn acquired-state reset and content-independent accounting remain intact. This is component qualification only: no Selection/V7/tuning/owner claim is authorized; next is independent generic source-health.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-ENGINEERING",
+        "EVID-SUBJECT-NN-V6-PLASTICITY-SELECTION-EVOLVABILITY-ALIGNMENT-REVIEW"
+      ],
+      "next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY_SOURCE_HEALTH"
     }
   ]
 }

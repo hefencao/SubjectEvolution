@@ -1,9 +1,7 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_VALID_V6_HERITABLE_SELECTION_VS_LIFETIME_PLASTIC_POLICY_ALIGNMENT",
-  "next_experiment_ids": [
-    "IMPLEMENT_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY"
-  ],
+  "active_experiment_id": "IMPLEMENT_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY",
+  "next_experiment_ids": [],
   "experiments": [
     {
       "id": "SG-55",
@@ -20406,12 +20404,12 @@
     {
       "id": "IMPLEMENT_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY",
       "type": "ENGINEERING",
-      "status": "PENDING_DEFAULT_OFF_GENERIC_NODE_PERIOD_BIAS_EVOLVABILITY_IMPLEMENTATION",
-      "evidence_class": "ENGINEERING",
+      "status": "COMPLETE_GENERIC_NODE_INTRINSIC_EVOLVABILITY_FULL_VALIDATED",
+      "evidence_class": "ENGINEERING_COMPONENT",
       "new_mechanism": true,
       "purpose": "Extend the existing generic topology birth-evolution owner so hereditary node activation period and base bias can acquire role-neutral bounded mutation variation, with default-off exact parity and no Selection semantics.",
       "parent_experiment_id": "REVIEW_VALID_V6_HERITABLE_SELECTION_VS_LIFETIME_PLASTIC_POLICY_ALIGNMENT",
-      "source_doc": "docs/迭代/v0.400_V6后heritable_selection与lifetime_plasticity动态对齐_source-first审查.md",
+      "source_doc": "docs/迭代/v0.401_generic_node_intrinsic_period_bias_evolvability工程.md",
       "stop_conditions": [
         "Do not create or execute V7.",
         "Do not read Action, feedback semantics, fitness, lineage performance, V6 pair identity or assessor output in mutation.",
@@ -20422,17 +20420,113 @@
       "protocol": {
         "simulation_runs": 0,
         "simulation_step_calls": 0,
+        "baseline_commit": "af01e8c93e8c3df5f3dcbd484c204c9fd7987793",
+        "baseline_engineering_version": "0.265.0",
+        "engineering_version": "0.266.0",
+        "subject_vm_runtime_schema": "se-subject-vm-runtime-v26",
+        "checkpoint_schema_changed": false,
         "shared_runtime_change": true,
         "version_bump_required": true,
         "full_required": true,
         "default_off_exact_parity_required": true,
-        "selection_qualification": false
+        "default_off_config_identity_preserved": true,
+        "config_fields": [
+          "node_period_probability",
+          "max_activation_period",
+          "node_bias_probability",
+          "bias_mutation_std",
+          "bias_min",
+          "bias_max"
+        ],
+        "stateless_mutation_streams": {
+          "period": [
+            510,
+            511,
+            512
+          ],
+          "bias": [
+            520,
+            521,
+            522,
+            523
+          ]
+        },
+        "period_min": 1,
+        "period_max_from_config": "max_activation_period",
+        "bias_additive_bounded": true,
+        "role_neutral": true,
+        "newborn_learned_delta_reset_preserved": true,
+        "pre_implementation_regression": {
+          "passed": 0,
+          "failed": 5
+        },
+        "post_implementation_component_regression": {
+          "passed": 5,
+          "failed": 0
+        },
+        "related_regression": {
+          "passed": 31,
+          "failed": 0,
+          "files": [
+            "tests/test_subject_vm_node_intrinsic_evolvability_v0401.py",
+            "tests/test_subject_vm_topology_evolution_sg06a.py",
+            "tests/test_subject_vm_retained_state_evolvability_sg13.py",
+            "tests/test_subject_vm_feedback_plasticity.py"
+          ]
+        },
+        "role_neutral_recode_sanity": {
+          "output_ports": [
+            1,
+            7
+          ],
+          "child_periods": [
+            3,
+            3
+          ],
+          "child_biases": [
+            -0.23448318243026733,
+            -0.23448318243026733
+          ],
+          "child_learned_bias_deltas": [
+            0.0,
+            0.0
+          ],
+          "node_period_mutations": [
+            1,
+            1
+          ],
+          "node_bias_mutations": [
+            1,
+            1
+          ],
+          "birth_mutation_cost_units": [
+            4,
+            4
+          ]
+        },
+        "full_validation_required": true,
+        "full_validation_status": "COMPLETE_PASSED",
+        "full_validation_source_tree_sha256": "388cd9d1b1a365d26370d391786f53e958a1acf7c01f0ece57328c898497a084",
+        "full_validation_core_test_file_count": 278,
+        "full_validation_planned_batch_count": 60,
+        "full_validation_completed_batch_count": 60,
+        "full_validation_shard_count": 5,
+        "full_validation_nonzero_batch_count": 0,
+        "full_validation_timeout_count": 0,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "same_owner_B2_changed": false,
+        "step_scale_temperature_temporal_tuning_authorized": false,
+        "latent_ownership_mechanism_authorized": false,
+        "correlated_mutation_mechanism_authorized": false,
+        "next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY_SOURCE_HEALTH",
+        "post_full_next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY_SOURCE_HEALTH"
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-V6-PLASTICITY-SELECTION-EVOLVABILITY-ALIGNMENT-REVIEW"
+        "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-ENGINEERING"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending generic engineering only; no V7 or Selection rerun is authorized.",
+      "result_summary": "Generic role-neutral period/base-bias birth evolvability is implemented and impact-required FULL validated at engineering 0.266.0. Red 0/5 -> green 5/5; related SG-06A/SG-13/feedback-plasticity 31/31; stable-identity Action-port recoding gives exact same intrinsic mutation and newborn learned delta remains zero. Bounded core FULL passes 60/60 batches across 278 core files / 5 shards with 0 nonzero batches and 0 timeouts at fingerprint 388cd9d1.... This qualifies only the generic evolvability component; Selection/V7 remains blocked pending independent source-health.",
       "development_seeds": [],
       "next_experiment_ids": [],
       "mechanism_admission": {

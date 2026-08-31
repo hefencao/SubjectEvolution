@@ -8074,6 +8074,48 @@
       "parent_evidence_ids": [
         "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V6-PANEL"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-ENGINEERING",
+      "experiment_id": "IMPLEMENT_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "status": "COMPLETE_GENERIC_NODE_INTRINSIC_EVOLVABILITY_FULL_VALIDATED",
+      "source_doc": "docs/迭代/v0.401_generic_node_intrinsic_period_bias_evolvability工程.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "baseline_commit": "af01e8c93e8c3df5f3dcbd484c204c9fd7987793",
+      "engineering_version": "0.266.0",
+      "runtime_schema": "se-subject-vm-runtime-v26",
+      "pre_implementation_failed": 5,
+      "post_implementation_passed": 5,
+      "related_regression_passed": 31,
+      "default_off_config_identity_preserved": true,
+      "role_neutral_recode_exact": true,
+      "newborn_learned_delta_reset_preserved": true,
+      "shared_runtime_change": true,
+      "full_validation_status": "COMPLETE_PASSED",
+      "selection_qualification": false,
+      "V7_authorized": false,
+      "same_owner_B2_changed": false,
+      "latent_ownership_mechanism_admitted": false,
+      "correlated_mutation_mechanism_admitted": false,
+      "artifacts": [
+        "docs/迭代/v0.401_generic_node_intrinsic_period_bias_evolvability工程.md",
+        "src/se/subject_vm/config.py",
+        "src/se/subject_vm/lifecycle.py",
+        "src/se/subject_vm/topology_evolution.py",
+        "tests/test_subject_vm_node_intrinsic_evolvability_v0401.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-V6-PLASTICITY-SELECTION-EVOLVABILITY-ALIGNMENT-REVIEW"
+      ],
+      "full_validation_source_tree_sha256": "388cd9d1b1a365d26370d391786f53e958a1acf7c01f0ece57328c898497a084",
+      "full_validation_core_test_file_count": 278,
+      "full_validation_planned_batch_count": 60,
+      "full_validation_completed_batch_count": 60,
+      "full_validation_shard_count": 5,
+      "full_validation_nonzero_batch_count": 0,
+      "full_validation_timeout_count": 0
     }
   ]
 }

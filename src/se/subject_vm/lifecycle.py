@@ -246,6 +246,35 @@ def _disable_node(storage: SubjectVMStorage, *, row: int, node: int) -> int:
     return int(incident.size)
 
 
+def _mutated_period(cfg: object, seed: int, stream: int, current: int) -> int:
+    """Role-neutral bounded mutation for the existing activation-period field."""
+    maximum = int(cfg.max_activation_period)
+    current_value = int(current)
+    if 1 <= current_value <= maximum:
+        offset = 1 + int(_draw(seed, stream) * (maximum - 1)) % (maximum - 1)
+        return 1 + ((current_value - 1 + offset) % maximum)
+    return 1 + int(_draw(seed, stream) * maximum) % maximum
+
+
+def _mutated_bias(cfg: object, seed: int, stream: int, current: float) -> float:
+    """Role-neutral bounded additive mutation for the existing base node bias."""
+    low = float(cfg.bias_min)
+    high = float(cfg.bias_max)
+    std = float(cfg.bias_mutation_std)
+    proposal = float(np.clip(float(current) + std * _signed_unit(seed, stream), low, high))
+    if np.isclose(proposal, float(current), rtol=0.0, atol=1.0e-8):
+        step = max(std * 0.5, 1.0e-4)
+        if float(current) <= low + 1.0e-8:
+            proposal = min(high, low + step)
+        elif float(current) >= high - 1.0e-8:
+            proposal = max(low, high - step)
+        elif _draw(seed, stream + 1) < 0.5:
+            proposal = max(low, float(current) - step)
+        else:
+            proposal = min(high, float(current) + step)
+    return float(proposal)
+
+
 def _mutated_retention(cfg: object, seed: int, stream: int, current: float) -> float:
     """Role-neutral bounded mutation for the existing retained-state coefficient."""
     low = float(cfg.retention_min)
@@ -394,6 +423,26 @@ def _mutate_topology_row(
         storage.edge_phase_mask[child_row, edge] = ACTIVATION_PHASE_MASK
         accounting.edge_routing_mutations += 1
         changed_fields += 1
+
+    expressed = np.flatnonzero(storage.node_expressed[child_row])
+    if expressed.size and _draw(seed, 510) < float(cfg.node_period_probability):
+        node = int(expressed[int(_draw(seed, 511) * expressed.size) % expressed.size])
+        current = int(storage.node_activation_period[child_row, node])
+        proposal = _mutated_period(cfg, seed, 512, current)
+        if proposal != current:
+            storage.node_activation_period[child_row, node] = np.uint16(proposal)
+            accounting.node_period_mutations += 1
+            changed_fields += 1
+
+    expressed = np.flatnonzero(storage.node_expressed[child_row])
+    if expressed.size and _draw(seed, 520) < float(cfg.node_bias_probability):
+        node = int(expressed[int(_draw(seed, 521) * expressed.size) % expressed.size])
+        current = float(storage.node_bias[child_row, node])
+        proposal = _mutated_bias(cfg, seed, 522, current)
+        if not np.isclose(proposal, current, rtol=0.0, atol=1.0e-8):
+            storage.node_bias[child_row, node] = np.float32(proposal)
+            accounting.node_bias_mutations += 1
+            changed_fields += 1
 
     expressed = np.flatnonzero(storage.node_expressed[child_row])
     if expressed.size and _draw(seed, 500) < float(cfg.node_retention_probability):
