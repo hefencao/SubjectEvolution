@@ -4613,14 +4613,6 @@ def test_v0384_v2_capability_B0_colocalization_result_is_repeatable_but_selectio
     result_doc="docs/results/SUBJECT_NN_V2_CAPABILITY_SAMPLED_POLICY_B0_COLOCALIZATION_SUPPORTED.md"
     evid=f"EVID-{rid}-PANEL"; dec=f"DEC-{rid}-PANEL"
     next_p0="REVIEW_V2_CAPABILITY_B0_TO_POLICY_MANIFESTATION_BEFORE_B2_B4"
-    assert experiments_doc["active_experiment_id"]==rid and manifest["active_experiment_id"]==rid
-    assert manifest["active_iteration_source"]==source
-    assert manifest["active_task"]=={
-        "id":rid,
-        "status":"COMPLETE_VALID_REPEATABLE_V2_CAPABILITY_B0_COLOCALIZATION_SUPPORTED_POLICY_MANIFESTATION_REVIEW_NEXT",
-        "purpose":"Close the corrected-capability B0 co-localization prerequisite and review B0-to-policy categorical manifestation before paying any new B2-B4 integrated cost.",
-        "next_p0":next_p0,
-    }
     x=experiments[rid]; pr=x["protocol"]; out=pr["execution_result"]
     assert x["status"]=="COMPLETE_VALID_REPEATABLE_V2_CAPABILITY_B0_COLOCALIZATION_SUPPORTED_POLICY_MANIFESTATION_REVIEW_NEXT"
     assert x["evidence_class"]=="DEVELOPMENT_PROBE" and x["source_doc"]==source and x["new_mechanism"] is False
@@ -4655,15 +4647,55 @@ def test_v0384_v2_capability_B0_colocalization_result_is_repeatable_but_selectio
     assert ev["selection_qualification"] is False and ev["direct_integrated_B2_B4_authorized"] is False and ev["policy_manifestation_source_review_required"] is True
     assert source in ev["artifacts"] and result_doc in ev["artifacts"]
     assert decisions[dec]["status"]=="VALID_REPEATABLE_V2_CAPABILITY_B0_COLOCALIZATION_POLICY_MANIFESTATION_REVIEW_NEXT" and decisions[dec]["next_p0"]==next_p0
+    assert dec in manifest["active_decision_ids"]
+
+def test_v0385_all_anchor_policy_margin_source_review_admits_compact_fresh_diagnostic() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-REVIEW"
+    source="docs/迭代/v0.385_v2_B0_all_anchor_policy_margin_source-first审查.md"
+    evid=f"EVID-{rid}"; dec=f"DEC-{rid}"
+    next_p0="PREREGISTER_FRESH_V2_B0_ALL_ANCHOR_POLICY_MARGIN_DIAGNOSTIC"
+    assert experiments_doc["active_experiment_id"]==rid and manifest["active_experiment_id"]==rid
+    assert manifest["active_iteration_source"]==source
+    assert manifest["active_task"]=={
+        "id":rid,"status":"COMPLETE_ZERO_SIM_ALL_ANCHOR_POLICY_MARGIN_DIAGNOSTIC_ADMITTED",
+        "purpose":"Freeze the cheapest fresh observer that separates learned-logit effect magnitude from fixed-draw categorical decision margin before B2-B4.",
+        "next_p0":next_p0,
+    }
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["type"]=="CONTRACT_REVIEW" and x["evidence_class"]=="CONTRACT_REVIEW" and x["new_mechanism"] is False
+    assert x["source_doc"]==source and pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["fresh_target_created"] is False
+    fr=pr["frozen_evidence"]
+    assert (fr["v4_anchored_B0"],fr["v4_treated_owner_subject_vm_logit_difference"],fr["v4_canonical_intent_B2"],fr["v4_no_B2_anchors_without_full_margin_surface"])==(29,29,7,22)
+    assert (fr["bounded_action_trace_B0"],fr["bounded_action_trace_action_or_intent_crossing"],fr["bounded_action_trace_no_crossing"])==(16,5,11)
+    assert fr["bounded_action_crossing_offsets"]==[0,1,1,2,4]
+    rc=pr["runtime_categorical_contract"]
+    assert rc=={"temperature":0.8,"phase":50,"stream":"POLICY_ACTION","draw_index":0,"stable_entity_id_keyed":True,"action_rule":"count(CDF_j < uniform_draw)","trace_reconstruction_runtime_exact_required":True}
+    nx=pr["admitted_diagnostic"]
+    assert nx["fresh_family"]=="350xxx" and nx["structure_candidate_seeds"]==list(range(350101,350125))
+    assert nx["v1_static_supply"]==50 and nx["v2_static_supply"]==42 and nx["first24_unique"] is True
+    assert nx["first24_descriptor_sha256"]=="e3a27e722e0c2a4a7a94cbaa6f2f2b90a5758ccead0241c43f6a7096692b70bb"
+    assert nx["world_seeds"]==list(range(350201,350233)) and nx["assignment_seeds"]==list(range(350301,350333)) and nx["world_count"]==32
+    assert nx["source_search_ticks"]==256 and nx["post_intervention_ticks"]==16 and nx["max_workers"]==16
+    assert nx["offset0_primary_continuous_surface"] is True and nx["bounded_16_tick_secondary_manifestation"] is True and nx["persistent_full_multi_owner_trace"] is False
+    assert pr["candidate_verdicts"]["COMPACT_ALL_ANCHOR_MARGIN"]=="ADMITTED" and pr["candidate_verdicts"]["TUNE_STEP_SCALE_OR_TEMPERATURE"]=="REJECT_NO_MARGIN_EVIDENCE"
+    assert pr["production_runtime_change"] is False and pr["same_owner_B2_changed"] is False and pr["selection_qualification"] is False and pr["next_p0"]==next_p0
+    ev=evidence[evid]
+    assert ev["status"]=="ZERO_SIM_COMPACT_ALL_ANCHOR_POLICY_MARGIN_DIAGNOSTIC_ADMITTED" and ev["simulation_runs"]==ev["simulation_step_calls"]==0
+    assert ev["fresh_family"]=="350xxx" and ev["fresh_v2_static_supply"]==42 and ev["world_count_admitted"]==32 and ev["post_intervention_ticks"]==16
+    assert ev["selection_qualification"] is False and ev["same_owner_B2_preserved"] is True and ev["production_runtime_change"] is False
+    assert decisions[dec]["status"]=="ALL_ANCHOR_POLICY_MARGIN_SOURCE_REVIEW_COMPLETE_FRESH_PREREG_NEXT" and decisions[dec]["next_p0"]==next_p0
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_V2_B0_COLOCALIZATION_REPEATABLE_POLICY_MANIFESTATION_REVIEW_REQUIRED"
+    assert issue["status"]=="ACTIVE_B0_TO_POLICY_MARGIN_DIAGNOSTIC_PREREGISTRATION_REQUIRED"
     by={item["id"]:item for item in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="V2_B0_COLOCALIZATION_REPEATABLE_BOTH_PANELS_EXPOSURE_PREREQUISITE_CLOSED"
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="SAME_OWNER_B2_SUPPORTED_7_OF_7_OWNER_IDENTIFIABILITY_CLOSED"
-    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="B0_COLOCALIZATION_CLOSED_B0_TO_CATEGORICAL_POLICY_MANIFESTATION_NEXT_OPEN_LAYER"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="B0_PREREQUISITE_REPEATABLE_SELECTION_HOLD_PENDING_POLICY_AND_REPRODUCTION_MEDIATION"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="V2_CAPABILITY_AND_B0_COLOCALIZATION_IDENTIFIED_NEXT_POLICY_MARGIN_OBSERVABILITY"
+    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="B0_TO_LOGIT_READ_PATH_COMPLETE_FIXED_DRAW_MARGIN_OBSERVABILITY_NEXT"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="COMPACT_ALL_ANCHOR_MARGIN_OBSERVER_SOURCE_ADMITTED_FRESH_PREREG_REQUIRED"
     for item in by.values(): assert evid in item["evidence_ids"]
     proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}
     assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY"

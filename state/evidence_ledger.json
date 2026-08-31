@@ -7458,6 +7458,37 @@
         "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PREREGISTRATION",
         "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-RESULT"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-REVIEW",
+      "experiment_id": "SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-REVIEW",
+      "evidence_class": "CONTRACT_REVIEW",
+      "status": "ZERO_SIM_COMPACT_ALL_ANCHOR_POLICY_MARGIN_DIAGNOSTIC_ADMITTED",
+      "source_doc": "docs/迭代/v0.385_v2_B0_all_anchor_policy_margin_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "fresh_target_created": false,
+      "v4_anchored_B0": 29,
+      "v4_B2": 7,
+      "v4_no_B2_missing_margin": 22,
+      "bounded_trace_B0": 16,
+      "bounded_trace_crossing": 5,
+      "fresh_family": "350xxx",
+      "fresh_v2_static_supply": 42,
+      "world_count_admitted": 32,
+      "offset0_primary_surface": true,
+      "post_intervention_ticks": 16,
+      "production_runtime_change": false,
+      "same_owner_B2_preserved": true,
+      "selection_qualification": false,
+      "artifacts": [
+        "docs/迭代/v0.385_v2_B0_all_anchor_policy_margin_source-first审查.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PANEL",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PANEL",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CROSS-OWNER-BOUNDED-ACTION-DIVERGENCE-TRACE-V3-PANEL"
+      ]
     }
   ]
 }

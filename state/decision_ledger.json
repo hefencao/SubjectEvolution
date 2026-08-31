@@ -3841,6 +3841,18 @@
         "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-RESULT"
       ],
       "next_p0": "REVIEW_V2_CAPABILITY_B0_TO_POLICY_MANIFESTATION_BEFORE_B2_B4"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-REVIEW",
+      "experiment_id": "SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-REVIEW",
+      "status": "ALL_ANCHOR_POLICY_MARGIN_SOURCE_REVIEW_COMPLETE_FRESH_PREREG_NEXT",
+      "source_doc": "docs/迭代/v0.385_v2_B0_all_anchor_policy_margin_source-first审查.md",
+      "decision": "Do not pay another integrated B2-B4 panel or tune learner/temperature. Freeze a fresh 350xxx 32-world first-B0 diagnostic that keeps the V3 exact clone/neutralization and 16-tick boundary, but persists compact treated-owner fixed-draw CDF margins for every evaluable anchor, with offset0 as the primary continuous counterfactual surface.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-REVIEW",
+        "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PANEL"
+      ],
+      "next_p0": "PREREGISTER_FRESH_V2_B0_ALL_ANCHOR_POLICY_MARGIN_DIAGNOSTIC"
     }
   ]
 }
