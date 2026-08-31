@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V2",
+  "active_experiment_id": "SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -19055,6 +19055,160 @@
           "next_p0": "REVIEW_FIRST_WRITE_TO_ACTION_DIFFERENTIAL_POLICY_GAIN_AFTER_MARGIN_DIAGNOSTIC"
         }
       }
+    },
+    {
+      "id": "SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW",
+      "type": "CONTRACT_REVIEW",
+      "status": "COMPLETE_ZERO_SIM_DYNAMIC_POLICY_GAIN_SOURCE_REVIEW_COMPACT_WRITE_LOCUS_DIAGNOSTIC_ADMITTED",
+      "evidence_class": "CONTRACT_REVIEW",
+      "new_mechanism": false,
+      "purpose": "After the valid fresh355 margin diagnostic, decompose first persistent write into write magnitude, cumulative sampled-policy eligibility, graph-owned modulation, exact learned locus, activation schedule/mask, and next-policy differential transfer gain before any new Selection cost or parameter tuning.",
+      "parent_experiment_id": "SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V2",
+      "source_doc": "docs/迭代/v0.391_first_write_to_action_differential_policy_gain_source-first审查.md",
+      "stop_conditions": [
+        "Simulation runs=0 and Simulation.step calls=0; retired 355xxx is not rerun or reassessed.",
+        "Do not tune feedback-plasticity step_scale, policy temperature, eligibility decay/temporal mix, horizon, or same-owner B2 from fresh355 outcomes.",
+        "Do not admit delayed event-keyed Action consumer, latent ownership, correlated mutation, reward/value, or reproduction-specific mechanisms.",
+        "Do not reopen historical dual-temporal-basis rescue; SG-11G5/G17-G20 frozen boundaries remain authoritative.",
+        "Selection and catalytic remain HOLD."
+      ],
+      "protocol": {
+        "mode": "zero-simulation-first-write-to-valid-action-differential-policy-gain-source-review",
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_target_created": false,
+        "shared_runtime_change": false,
+        "frozen_v0390": {
+          "fresh_family": "355xxx",
+          "evaluable_worlds": 32,
+          "invalid_worlds": 0,
+          "sampled_action_boundary_flips": 0,
+          "offset0_zero_logit_worlds": 6,
+          "offset0_masked_only_worlds": 2,
+          "offset0_valid_action_distribution_shift_worlds": 24,
+          "offset0_same_boundary_closure_fraction_median": 3.7293676876278657e-05,
+          "offset0_same_boundary_closure_fraction_max": 0.16305973172762736,
+          "bounded_max_same_boundary_closure_fraction_median": 0.0046165747001118695,
+          "bounded_max_same_boundary_closure_fraction_max": 0.6793180670185963,
+          "rerun_or_reassessment_authorized": false
+        },
+        "production_timing": {
+          "eligibility_decay_before_feedback_snapshot": true,
+          "feedback_write_consumes_decayed_prior_policy_eligibility": true,
+          "current_action_sample_after_feedback_write": true,
+          "current_sampled_action_mark_committed_after_action": true,
+          "current_write_can_affect_current_action": false,
+          "eligibility_decay": 0.9,
+          "eligibility_max_age_ticks": 24,
+          "temporal_basis_schema": "single-exponential-scalar-v1",
+          "policy_decision_schema": "sampled-categorical-causal-ancestry-score-v1",
+          "feedback_eligibility_source_schema": "sampled-policy-decision-v1",
+          "modulation_readout_schema": "fact-causal-node-gated-readout-v1",
+          "step_scale": 0.1
+        },
+        "schedule_mask_decomposition": {
+          "schedule_zero_worlds": 6,
+          "structure19_zero_worlds": 3,
+          "structure19_output_period": 3,
+          "structure19_anchor_ticks": [
+            17,
+            23,
+            11
+          ],
+          "structure2_zero_worlds": 2,
+          "structure2_output_period": 3,
+          "structure2_anchor_ticks": [
+            20,
+            20
+          ],
+          "structure3_internal_control": {
+            "odd_tick_zero": 21,
+            "even_tick_nonzero": 22,
+            "output_period": 2
+          },
+          "masked_only_worlds": 2,
+          "masked_structure_index": 14,
+          "affected_action_port": 4,
+          "affected_action": "SHARE",
+          "action_mask_false_both_worlds": true
+        },
+        "write_gain_decomposition": {
+          "first_write_l1_min": 2.9096450816723518e-05,
+          "first_write_l1_median": 0.0009963608026737347,
+          "first_write_l1_mean": 0.0022723615460913393,
+          "first_write_l1_max": 0.015592306852340698,
+          "node_only_writes": 9,
+          "edge_only_writes": 17,
+          "mixed_writes": 6,
+          "valid_shift_worlds": 24,
+          "positive_log_write_l1_vs_log_cdf_shift_corr": 0.7829315308822402,
+          "valid_action_logit_gain_per_l1_min": 0.0021918693291884594,
+          "valid_action_logit_gain_per_l1_median": 0.31818391581675826,
+          "valid_action_logit_gain_per_l1_max": 0.8921262944385908,
+          "valid_action_logit_gain_span_ratio": 407.01618593700607,
+          "repeated_structure_gain_signatures": {
+            "4": "0.82-0.89 across 5",
+            "13": "~0.458 across 3",
+            "15": "~0.444 across 2",
+            "20": "~0.318 across 2",
+            "23": "~0.040-0.042 across 3 plus one ~0.0022"
+          }
+        },
+        "temporal_credit_boundary": {
+          "policy_eligibility_is_cumulative_parameter_scalar": true,
+          "adjacent_two_mark_scalar_basis_rank": 1,
+          "existing_dual_basis_available": true,
+          "dual_basis_reopen_as_rescue": false,
+          "fresh355_exact_latest_mark_vs_aggregate_observed": false,
+          "history_mixing_verdict": "PLAUSIBLE_SOURCE_SUPPORTED_UNMEASURED_NOT_IDENTIFIED_ROOT_CAUSE"
+        },
+        "canonical_ancestry_boundary": {
+          "v0300_component_supported": true,
+          "fresh355_carrier_enabled": false,
+          "provenance_only": true,
+          "new_delayed_consumer_admitted": false,
+          "event_identity_ambiguity_identified_in_fresh355": false
+        },
+        "candidate_verdicts": {
+          "WRITE_MAGNITUDE_SOLE_ROOT": "REJECT_AS_SOLE_CONTRIBUTORY",
+          "ACTIVATION_SCHEDULE_AND_ACTION_MASK": "SUPPORTED_PARTIAL_ROOT_CAUSE",
+          "STRUCTURE_DEPENDENT_DYNAMIC_TRANSFER_GAIN": "SUPPORTED_MAJOR_OPEN_LAYER",
+          "CUMULATIVE_SCALAR_HISTORY_MIXING": "PLAUSIBLE_UNMEASURED",
+          "DUAL_TEMPORAL_BASIS_OR_DECAY_TUNING": "REJECT_AS_HISTORICAL_RESCUE",
+          "STEP_SCALE_OR_TEMPERATURE_TUNING": "REJECT",
+          "EVENT_KEYED_DELAYED_ACTION_CONSUMER": "NOT_ADMITTED",
+          "LATENT_OWNER_OR_CORRELATED_MUTATION": "NOT_ADMITTED",
+          "ANOTHER_32_WORLD_MARGIN_PANEL": "REJECT_LOW_INFORMATION_GAIN",
+          "FRESH_COMPACT_WRITE_LOCUS_POLICY_GAIN_DIAGNOSTIC": "ADMITTED_NEXT"
+        },
+        "next_diagnostic_contract": {
+          "world_budget_basis": "one max-workers=16 wave, not fitted from fresh355 outcome prevalence",
+          "world_count_admitted": 16,
+          "observer_only": true,
+          "production_runtime_change": false,
+          "required_surfaces": [
+            "exact changed node/edge locus and stable IDs",
+            "per-locus persistent delta",
+            "feedback modulation",
+            "pre-write decayed aggregate policy eligibility and age",
+            "latest ordinary policy-commit net mark via study-local before/after wrapper",
+            "locus schedule/delay/output metadata",
+            "first-future-policy due and mask alignment",
+            "valid-action logit/CDF shift and transfer gain"
+          ],
+          "selection_qualification": false,
+          "step_scale_or_temperature_tuning_authorized": false,
+          "event_consumer_admission": false
+        },
+        "same_owner_B2_changed": false,
+        "selection_qualification": false,
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "PREREGISTER_FRESH_COMPACT_WRITE_LOCUS_POLICY_GAIN_DIAGNOSTIC"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW"
+      ],
+      "result_summary": "Zero-Simulation review decomposes fresh355: all 6 offset0 zero-logit cases are exactly predicted by multi-rate output scheduling, both masked-only cases alter only SHARE while SHARE is invalid, write magnitude contributes among 24 valid-shift worlds but valid-Action logit gain per learned L1 spans ~407x with stable structure signatures. Production policy eligibility is a cumulative decayed parameter-level scalar, so history mixing is a real information-compression layer but not identified as the fresh355 root cause; historical dual-basis rescue and a new delayed event consumer remain forbidden. Admit only a fresh 16-world compact observer of write locus, aggregate/latest marks, modulation, schedule/mask and next-policy gain."
     }
   ]
 }

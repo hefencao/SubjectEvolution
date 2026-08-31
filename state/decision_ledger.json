@@ -3913,6 +3913,18 @@
         "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V2-PREREGISTRATION"
       ],
       "next_p0": "REVIEW_FIRST_WRITE_TO_ACTION_DIFFERENTIAL_POLICY_GAIN_AFTER_MARGIN_DIAGNOSTIC"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW",
+      "experiment_id": "SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW",
+      "status": "SOURCE_REVIEW_COMPLETE_FRESH_COMPACT_WRITE_LOCUS_POLICY_GAIN_PREREGISTRATION_NEXT",
+      "source_doc": "docs/迭代/v0.391_first_write_to_action_differential_policy_gain_source-first审查.md",
+      "decision": "Accept v0.391 decomposition: fresh355 zero-effect cases are partly normal graph scheduling and Action-mask alignment; among valid-action writes, write magnitude matters but structure-dependent locus-to-policy transfer gain varies by >400x. Keep cumulative scalar history mixing as an unmeasured hypothesis, not a current root-cause verdict. Do not tune step_scale/temperature, reopen dual temporal basis, add event-keyed delayed Action consumer, relax B2, or admit latent ownership. Next freeze a fresh 16-world observer-only write-locus policy-gain diagnostic that records exact write locus/delta, aggregate/latest policy marks, modulation, schedule/mask and first-future-policy gain.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW",
+        "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V2-PANEL"
+      ],
+      "next_p0": "PREREGISTER_FRESH_COMPACT_WRITE_LOCUS_POLICY_GAIN_DIAGNOSTIC"
     }
   ]
 }

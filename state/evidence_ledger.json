@@ -7645,6 +7645,37 @@
         "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-TARGET-PAYLOAD-INVOCATION-REPAIR"
       ],
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_v2_b0_all_anchor_policy_margin_v2"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW",
+      "experiment_id": "SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW",
+      "evidence_class": "CONTRACT_REVIEW",
+      "status": "COMPLETE_ZERO_SIM_DYNAMIC_POLICY_GAIN_SOURCE_REVIEW_COMPACT_WRITE_LOCUS_DIAGNOSTIC_ADMITTED",
+      "source_doc": "docs/迭代/v0.391_first_write_to_action_differential_policy_gain_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "shared_runtime_change": false,
+      "fresh_target_created": false,
+      "schedule_zero_worlds_explained": 6,
+      "masked_only_worlds_explained": 2,
+      "valid_shift_worlds": 24,
+      "valid_action_logit_gain_per_l1_span_ratio": 407.01618593700607,
+      "history_mixing_identified_root_cause": false,
+      "dual_temporal_basis_rescue_authorized": false,
+      "step_scale_or_temperature_tuning_authorized": false,
+      "delayed_event_consumer_admitted": false,
+      "same_owner_B2_preserved": true,
+      "selection_qualification": false,
+      "artifacts": [
+        "docs/迭代/v0.391_first_write_to_action_differential_policy_gain_source-first审查.md",
+        "docs/迭代/v0.390_fresh355_all_anchor_policy_margin结果与动态policy_gain下一步.md",
+        "docs/results/SUBJECT_NN_V2_B0_ALL_ANCHOR_POLICY_MARGIN_V2.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V2-PANEL",
+        "EVID-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER-IMPLEMENTATION"
+      ],
+      "claim_boundary": "Source-first dynamic-gain decomposition only. It supports schedule/mask partial causes and structure-dependent transfer-gain heterogeneity, but does not qualify Selection, identify event-history ambiguity, authorize temporal/step-scale tuning, add a delayed consumer, or admit latent ownership/correlated mutation."
     }
   ]
 }

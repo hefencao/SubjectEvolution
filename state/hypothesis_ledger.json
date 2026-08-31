@@ -4124,14 +4124,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_FIRST_WRITE_TO_ACTION_DIFFERENTIAL_POLICY_GAIN_SOURCE_REVIEW_REQUIRED",
+      "status": "ACTIVE_COMPACT_WRITE_LOCUS_POLICY_GAIN_DIAGNOSTIC_PREREGISTRATION_REQUIRED",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "B0_EXPOSURE_CLOSED_32_OF_32_FRESH_MARGIN_WORLDS",
-          "statement": "Corrected v2 capability panels now repeatably co-localize recurrent primary+exact-heredity leverage with A/B generation>=1 first persistent writes: one identified pair in each fresh 344xxx panel, 0 invalid. B0 opportunity is no longer the next blocker; the remaining non-write primary+heredity pairs preserve dynamic-context sparsity rather than a structural false-positive.",
+          "status": "B0_EXPOSURE_CLOSED_DYNAMIC_SCHEDULE_EXPLAINS_SIX_OFFSET0_ZERO_LOGIT",
+          "statement": "B0 opportunity remains closed: fresh355 is 32/32 evaluable. Six immediate zero-logit cases are explained by ordinary multi-rate node scheduling, not missing first-write opportunity.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
@@ -4209,15 +4209,16 @@
             "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PANEL",
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-REVIEW",
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-PREREGISTRATION",
-            "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED"
+            "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED",
+            "EVID-SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "TREATED_OWNER_LOCALIZATION_STABLE_NO_CROSS_OWNER_FIRST",
-          "statement": "V4 remains 0-invalid and all 7 canonical-intent B2 divergences stay inside the treated owner set. Same-owner B2 is supported on the repaired boundary and requires no relaxation or latent ownership inference.",
+          "status": "TREATED_OWNER_LOCALIZATION_STABLE_EXISTING_OWNER_GAIN_LAYER",
+          "statement": "Same-owner localization remains supported; fresh355 introduces no cross-owner first Action evidence. The open layer is how the treated owner write locus transfers to its own currently valid policy outputs.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4293,15 +4294,16 @@
             "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PANEL",
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-REVIEW",
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-PREREGISTRATION",
-            "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED"
+            "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED",
+            "EVID-SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "FIRST_WRITE_EFFECT_REAL_BUT_ACTION_DIFFERENTIAL_POLICY_GAIN_TYPICALLY_SMALL_SOURCE_REVIEW_REQUIRED",
-          "statement": "All 7 B2 branches already differ in reproduction state at B3; only one reaches accepted reproduction B4. Two of three direct REPRODUCE divergences are rejected by ordinary stateless capacity arbitration. This is sparse ecological consequence, not evidence for a missing semantic value/reward or reproduction-specific learned owner.",
+          "status": "WRITE_EFFECT_REAL_SCHEDULE_MASK_AND_STRUCTURE_GAIN_IDENTIFIED_HISTORY_MIX_UNMEASURED",
+          "statement": "No semantic value/reward deficit is identified. Write magnitude contributes, schedule/mask explain 8/32 offset0 non-effects, and the remaining valid-action transfer gain is strongly structure-dependent; cumulative policy-history mixing remains unmeasured in fresh355.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4377,15 +4379,16 @@
             "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PANEL",
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-REVIEW",
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-PREREGISTRATION",
-            "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED"
+            "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED",
+            "EVID-SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_HOLD_ZERO_SAMPLED_ACTION_CROSSING_POLICY_GAIN_LAYER_OPEN",
-          "statement": "V4 remains valid-not-qualified. Its three primary+heredity pairs fail at different gates (B0, B2, B4), so no single production optimizer tweak is source-justified. Selection stays HOLD while the sampled-policy capability contract is corrected and independently audited.",
+          "status": "SELECTION_HOLD_WRITE_LOCUS_DYNAMIC_GAIN_DECOMPOSITION_REQUIRED",
+          "statement": "Selection remains HOLD. No new fitness/selection inference is available while first-write-to-valid-Action transfer remains heterogeneous and no sampled Action boundary flip occurred in fresh355.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4464,15 +4467,16 @@
             "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PANEL",
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-REVIEW",
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-PREREGISTRATION",
-            "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED"
+            "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED",
+            "EVID-SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "MARGIN_OBSERVABILITY_CLOSED_DYNAMIC_GAIN_CAUSE_NOT_YET_IDENTIFIED",
-          "statement": "Mechanical branch/clone/owner identifiability is closed, but the experimental capability label is stale: local-activity-era static-policy-learning-affordance-v1 was retained during the sampled-policy credit-source transition and does not require eligible-parameter/policy-causal overlap. Versioned v2 static identifiability is required before another capability-qualified Selection design.",
+          "status": "MARGIN_LAYER_CLOSED_COMPACT_WRITE_LOCUS_HISTORY_GAIN_OBSERVER_REQUIRED",
+          "statement": "The categorical margin layer is now directly observed and closed as a black-box question. The next identifiability gap is internal decomposition of exact write locus/delta, aggregate versus latest policy mark, modulation, schedule/mask, and next-policy transfer gain.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4548,12 +4552,14 @@
             "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PANEL",
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-REVIEW",
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-PREREGISTRATION",
-            "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED"
+            "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED",
+            "EVID-SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW"
           ],
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.379 is the first repaired-boundary integrated panel to reach the Selection gate validly: 0 invalid branches, all 7 B2 divergences same-owner. It remains NOT_QUALIFIED_OR_INCONCLUSIVE because 67/96 tasks lack B0, 22/29 anchored lack B2, only one branch reaches B4, and that witness is not on a primary-recurrent pair. Next is source-first network mediation-alignment review, not fresh-target churn."
+      "note": "v0.379 is the first repaired-boundary integrated panel to reach the Selection gate validly: 0 invalid branches, all 7 B2 divergences same-owner. It remains NOT_QUALIFIED_OR_INCONCLUSIVE because 67/96 tasks lack B0, 22/29 anchored lack B2, only one branch reaches B4, and that witness is not on a primary-recurrent pair. Next is source-first network mediation-alignment review, not fresh-target churn.",
+      "next_experiment_ids": []
     }
   ],
   "mechanism_proposals": [
