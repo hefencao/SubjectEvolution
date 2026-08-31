@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_INTRINSIC_PLASTICITY_CONTEXT_STABILITY_AFTER_ALIGNMENT_PANEL",
+  "active_experiment_id": "REVIEW_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_AFTER_DEEP_COGNITION_REAUDIT",
   "next_experiment_ids": [
-    "REVIEW_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_AFTER_DEEP_COGNITION_REAUDIT"
+    "IMPLEMENT_OBJECTIVE_ITEM_FULL_CONTEXT_FEEDBACK_COMPOSITE_INPUT"
   ],
   "experiments": [
     {
@@ -21164,12 +21164,12 @@
     {
       "id": "REVIEW_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_AFTER_DEEP_COGNITION_REAUDIT",
       "type": "CONTRACT_REVIEW",
-      "status": "PENDING_ZERO_SIM_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_REVIEW_NO_NEW_MECHANISM",
+      "status": "COMPLETE_ZERO_SIM_TWO_STRUCTURAL_EXPOSURE_SEAMS_CONTEXT_FEEDBACK_COMPOSITION_ENGINEERING_NEXT",
       "evidence_class": "CONTRACT_REVIEW",
       "new_mechanism": false,
       "purpose": "Audit whether current production identities and existing latent-state/ObjectiveItem/recall/prediction owners can identify natural unresolved-task relevance continuity from early latent state through candidate revision, final Action and later ObjectiveEvent without semantic Goal/value labels.",
       "parent_experiment_id": "REVIEW_INTRINSIC_PLASTICITY_CONTEXT_STABILITY_AFTER_ALIGNMENT_PANEL",
-      "source_doc": "docs/迭代/v0.407_intrinsic_plasticity_context_stability_source-first审查.md",
+      "source_doc": "docs/迭代/v0.408_existing_owner_natural_task_relevance_context_feedback_source-first审查.md",
       "stop_conditions": [
         "Simulation=0 and no fresh world target in the review.",
         "Do not add Goal/value/reward/correct-target/winner semantics or use PRED-GOAL-PC1 task scorer as production truth.",
@@ -21182,29 +21182,136 @@
         "simulation_step_calls": 0,
         "fresh_target_created": false,
         "shared_runtime_change": false,
-        "new_mechanism_admitted": false,
         "selection_qualification": false,
         "V7_authorized": false,
-        "review_chain": [
-          "graph-produced early latent state",
-          "candidate/residual revision",
-          "ObjectiveItem/parent/source identity",
-          "final canonical Action/intent ancestry",
-          "later ObjectiveEvent/prediction error",
-          "later operation/Action"
-        ],
-        "primary_question": "which joins are production-owned versus study-only and whether existing cuts can identify natural task relevance without semantic labels"
+        "production_exact_joins": {
+          "thought_event_to_objective_item_source_carrier": true,
+          "objective_item_to_candidate_to_canonical_intent": true,
+          "canonical_intent_to_objective_item_world_feedback": true,
+          "objective_event_to_prediction_settlement_trace": true,
+          "recalled_event_to_historical_prediction_error_ingress": true
+        },
+        "context_feedback_counterfactual": {
+          "only_changed_field": "objective_item_feedback_success",
+          "rich_relation_context_schema_width": 140,
+          "rich_relation_context_exact_equal": true,
+          "rich_relation_context_diff_count": 0,
+          "feedback_schema_width": 57,
+          "feedback_schema_exact_equal": false,
+          "feedback_schema_diff_count": 1,
+          "all_existing_flags_objective_item_width": 93,
+          "all_existing_flags_exact_equal": false,
+          "all_existing_flags_diff_count": 1
+        },
+        "source_mapping_counterfactual": {
+          "left_source_event_ids": [
+            7001,
+            7002
+          ],
+          "right_source_event_ids": [
+            7002,
+            7001
+          ],
+          "exact_bind_succeeded_both": true,
+          "base_exact_equal": true,
+          "feedback_exact_equal": true,
+          "target_exact_equal": true,
+          "parent_exact_equal": true,
+          "candidate_exact_equal": true,
+          "relation_exact_equal": true,
+          "all_existing_flags_exact_equal": true,
+          "complete_working_set_neural_input_exact_equal": true,
+          "source_mapping_differs": true
+        },
+        "identified_gaps": {
+          "full_context_plus_world_feedback_schema_missing": true,
+          "objective_item_source_event_graph_visible_relation_missing": true,
+          "persistent_goal_owner_missing_as_current_explanation": false,
+          "cross_tick_learning_missing_as_current_explanation": false
+        },
+        "candidate_disposition": {
+          "C1_OBJECTIVE_ITEM_FULL_CONTEXT_FEEDBACK_COMPOSITE_INPUT": "ADMITTED_SEPARATE_ENGINEERING_UNIT",
+          "C2_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_STRUCTURAL_INPUT": "PRESERVE_FOR_LATER_SEPARATE_SOURCE_ADMISSION_REVIEW",
+          "C3_RAW_SOURCE_EVENT_ID_FLOAT": "REJECTED",
+          "C4_ORDINAL_LATEST_SLOT_RESIDUAL_PROXY": "REJECTED",
+          "C5_GOAL_VALUE_WINNER_PRIORITY_BIT": "REJECTED"
+        },
+        "new_state_owner_admitted": false,
+        "semantic_goal_owner_admitted": false,
+        "critic_q_planner_admitted": false,
+        "source_recall_match_implementation_authorized": false,
+        "next_p0": "IMPLEMENT_OBJECTIVE_ITEM_FULL_CONTEXT_FEEDBACK_COMPOSITE_INPUT"
       },
       "evidence_ids": [
+        "EVID-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW",
         "EVID-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT",
-        "EVID-PRED-GOAL-PC1-DEVELOPMENT",
-        "EVID-PRED-OA0-DEVELOPMENT",
-        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER-IMPLEMENTATION",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FEEDBACK-CONTEXT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending current-head source-first identifiability/owner review only; no new Goal owner or world experiment is authorized.",
+      "result_summary": "Current-head zero-Simulation review finds the production identity/provenance DAG substantially closed, but two graph-visible structural exposure seams remain. First, the richest ObjectiveItem context schema omits exact world feedback even though the existing owner/helper can compose feedback+target+parent+candidate+relation; a success-bit counterfactual is byte-identical under the rich schema. Second, exact ObjectiveItem→source ThoughtEvent mappings remain provenance-only and are byte-identical under every existing ObjectiveItem neural surface when swapped. Admit only the simpler existing-feature full-context-feedback composite input for a separate engineering unit; keep source-recall matching as a later independent review. No Goal/value/critic/Selection mechanism is admitted.",
       "development_seeds": [],
-      "next_experiment_ids": []
+      "next_experiment_ids": [
+        "IMPLEMENT_OBJECTIVE_ITEM_FULL_CONTEXT_FEEDBACK_COMPOSITE_INPUT"
+      ]
+    },
+    {
+      "id": "IMPLEMENT_OBJECTIVE_ITEM_FULL_CONTEXT_FEEDBACK_COMPOSITE_INPUT",
+      "type": "ENGINEERING_COMPONENT",
+      "status": "PENDING_DEFAULT_OFF_EXISTING_FEATURE_COMPOSITE_INPUT_ENGINEERING_FULL_REQUIRED",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "new_mechanism": true,
+      "purpose": "Implement a default-off ObjectiveItem input schema that composes the already-existing world-feedback, target-address, parent-address, candidate-context and relation-context feature segments in one activation without adding state, semantic value or new ownership.",
+      "parent_experiment_id": "REVIEW_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_AFTER_DEEP_COGNITION_REAUDIT",
+      "source_doc": "docs/迭代/v0.408_existing_owner_natural_task_relevance_context_feedback_source-first审查.md",
+      "stop_conditions": [
+        "Simulation=0; do not run a natural task, Selection panel or fresh world target in this engineering unit.",
+        "Do not add new state arrays, Goal/value/reward/critic/Q/planner semantics, stable identity floats, selector/comparator or second memory.",
+        "Do not alter any existing input schema name, width, feature order or bytes; the new schema is default-off and cumulative only.",
+        "Do not implement ObjectiveItem source-recall matching in this unit; that remains a separate open seam.",
+        "Shared-runtime input ABI change requires engineering version advancement and impact-required bounded FULL."
+      ],
+      "support_conditions": [
+        "The new schema composes existing neutral ObjectiveItem feedback+target+parent+candidate+relation flags only.",
+        "A success/failure counterfactual changes only the feedback segment while all rich context segments remain exact.",
+        "Existing target/parent/relation stale/dead/remap/eviction/ambiguity fail-closed behavior remains unchanged.",
+        "No snapshot/clone state is added and all legacy/default-off schemas remain exact.",
+        "Focused/config/ports/governance/version validation plus impact-required bounded FULL pass."
+      ],
+      "mechanism_scope": "default-off cumulative ObjectiveItem input schema over already-existing neutral feature encoders only; no new owner/state/semantic consumer",
+      "protocol": {
+        "runtime_baseline_version": "0.266.0",
+        "simulation_runs_authorized": 0,
+        "scientific_panel_runs": 0,
+        "shared_runtime_change": true,
+        "input_abi_extension": true,
+        "new_state_arrays": false,
+        "default_off": true,
+        "reuse_existing_objective_item_owner": true,
+        "reuse_existing_feature_encoders": true,
+        "include_world_feedback": true,
+        "include_target_addresses": true,
+        "include_parent_addresses": true,
+        "include_candidate_context": true,
+        "include_relation_context": true,
+        "source_recall_match_in_scope": false,
+        "semantic_goal_or_value_in_scope": false,
+        "full_validation_required": true
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending separate shared-runtime engineering implementation only; no code or capability claim exists yet.",
+      "development_seeds": [],
+      "next_experiment_ids": [],
+      "mechanism_admission": {
+        "mechanism_kind": "input-schema-composition",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW"
+        ],
+        "existing_mechanisms_inadequate_reason": "Existing ObjectiveItem owner and neural feature helper already hold/encode world feedback, target, parent, candidate and relation context, but no current input_port_schema enables these existing neutral segments together. A success-only counterfactual is byte-identical under the richest relation-context schema (width 140, diff_count 0), so the current graph ABI cannot jointly expose internal candidate context and its exact later world consequence. Adding another owner, memory or learner would not address this schema-level non-identifiability."
+      }
     }
   ]
 }

@@ -8430,6 +8430,38 @@
         "EVID-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW"
       ],
       "claim_boundary": "Current-head architecture/source synthesis only. It rejects a missing-persistence inference and new Goal/critic admission; it does not qualify natural Goal semantics, general solving, task relevance, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW",
+      "experiment_id": "REVIEW_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_AFTER_DEEP_COGNITION_REAUDIT",
+      "evidence_class": "CONTRACT_REVIEW",
+      "status": "CURRENT_HEAD_TWO_STRUCTURAL_INPUT_EXPOSURE_SEAMS_CONFIRMED_CONTEXT_FEEDBACK_COMPOSITE_FIRST",
+      "source_doc": "docs/迭代/v0.408_existing_owner_natural_task_relevance_context_feedback_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "summary": "Current-head exact owner joins already connect ThoughtEvent↔ObjectiveItem provenance, ObjectiveItem→canonical intent→world feedback, and recalled event→historical prediction-error ingress. Two narrower graph-visible seams remain: rich ObjectiveItem context schemas omit exact world feedback, and ObjectiveItem source-event association remains provenance-only. Direct counterfactuals show rich-schema success/failure inputs are byte-identical (width 140, diff 0) while the existing all-flags helper distinguishes them (item width 93, diff 1); separately swapping exact source mappings [7001,7002]↔[7002,7001] leaves every current ObjectiveItem neural surface and complete working-set input byte-identical.",
+      "artifacts": [
+        "docs/迭代/v0.408_existing_owner_natural_task_relevance_context_feedback_source-first审查.md",
+        "src/se/subject_vm/config.py",
+        "src/se/subject_vm/ports.py",
+        "src/se/subject_vm/entity_relation_working_set.py",
+        "src/se/runtime/subject_vm_activation.py",
+        "src/se/runtime/sim.py",
+        "tests/test_subject_vm_objective_item_source_identity.py",
+        "tests/test_subject_vm_objective_item_relation_context.py",
+        "tests/test_subject_vm_objective_item_progression.py",
+        "tests/test_subject_vm_pred_fei0_historical_failure_evidence_ingress.py"
+      ],
+      "result": "ADMIT C1 existing-feature full-context-feedback composite input for separate engineering; preserve C2 source-recall structural match as later independent review only.",
+      "claim_boundary": "Zero-Simulation source/identifiability review only. No Goal/value/reward/critic/Q/planner, source-event neural ID, natural solver, Selection/V7 or capability qualification.",
+      "new_mechanism_admitted": false,
+      "selection_qualification": false,
+      "V7_authorized": false,
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER-IMPLEMENTATION",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FEEDBACK-CONTEXT"
+      ]
     }
   ]
 }

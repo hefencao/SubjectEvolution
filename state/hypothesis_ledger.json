@@ -2286,29 +2286,30 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_REVIEW_REQUIRED",
+      "status": "ACTIVE_FULL_CONTEXT_FEEDBACK_ENGINEERING_NEXT_SOURCE_RECALL_MATCH_OPEN",
       "question": "Can the unified entity-local Subject Graph preserve a Goal through infeasible candidates, use ordered cognition operations plus bounded entity/relation references to traverse X/Y reproduction -> energy residual -> A insufficient -> B viable, and learn to compress the deep chain without oracle targets or designer value?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "DEEP_RESIDUAL_AND_HISTORICAL_EVIDENCE_EXPOSURE_PRESENT_NATURAL_TASK_COHERENCE_OPEN",
-          "statement": "Current HEAD has same-world residual re-evaluation, retained candidate/ObjectiveItem context, Shared Recall and historical prediction-error ingress. Broad exposure/persistence absence is no longer the default explanation; natural production co-occurrence around one unresolved task remains to be audited.",
+          "status": "TWO_NARROW_STRUCTURAL_EXPOSURE_SEAMS_CONTEXT_FEEDBACK_FIRST_SOURCE_RECALL_OPEN",
+          "statement": "Broad deep residual/persistence exposure is present. v0.408 finds two narrower current-head ABI seams: rich ObjectiveItem target/parent/candidate/relation context cannot co-expose exact world feedback in any existing schema, and exact ObjectiveItem→source ThoughtEvent association remains graph-invisible. C1 fixes only the first as existing-feature composition.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
             "EVID-SUBJECT-NN-CANDIDATE-RESULT-NEUTRAL-PERSISTENCE",
-            "EVID-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT"
+            "EVID-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT",
+            "EVID-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_AFTER_DEEP_COGNITION_REAUDIT"
+            "IMPLEMENT_OBJECTIVE_ITEM_FULL_CONTEXT_FEEDBACK_COMPOSITE_INPUT"
           ]
         },
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_MULTI_TIMESCALE_OWNERS_SUBSTANTIAL_GENERIC_TASK_RELEVANCE_JOIN_UNAUDITED",
-          "statement": "ObjectiveItem persistence/ancestry, candidate results, ThoughtEvent recall, prediction evidence, canonical Action ancestry and lifetime learned deltas are existing owners. The remaining question is whether production identities join these owners into natural unresolved-task continuity; do not infer a missing Goal owner before that audit.",
+          "status": "EXISTING_OWNER_ADEQUATE_FOR_CONTEXT_FEEDBACK_COMPOSITION_SOURCE_RECALL_CONSUMER_OPEN",
+          "statement": "Existing ObjectiveItem/ThoughtEvent/world-feedback/prediction owners and exact joins are present. C1 requires no new owner or state, only a cumulative input schema. Source-event provenance owner also exists, but a future graph-visible source-recall structural consumer remains separately open and is not implemented with C1.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2317,57 +2318,62 @@
             "EVID-SUBJECT-NN-WORLD-INTENT-PREMASK-EXCHANGE",
             "EVID-SUBJECT-NN-CANDIDATE-RESULT-NEUTRAL-PERSISTENCE",
             "EVID-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE",
-            "EVID-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT"
+            "EVID-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT",
+            "EVID-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER-IMPLEMENTATION"
           ],
           "next_experiment_ids": [
-            "REVIEW_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_AFTER_DEEP_COGNITION_REAUDIT"
+            "IMPLEMENT_OBJECTIVE_ITEM_FULL_CONTEXT_FEEDBACK_COMPOSITE_INPUT"
           ]
         },
         {
           "id": "HYP-SUBNNR0-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "BOUNDED_GOAL_REENTRY_AND_OBJECTIVE_PREDICTION_ASSESSMENT_SUPPORTED_NATURAL_RELEVANCE_OPEN",
-          "statement": "PRED-GOAL-PC1 supports bounded Goal-like latent persistence/re-entry and PRED-OA0 supports objective prediction process assessment, but natural production task relevance/usefulness without a study scorer remains open. No semantic Goal/value owner is admitted.",
+          "status": "OBJECTIVE_EVIDENCE_CONTEXT_COMPOSITION_NEEDED_SEMANTIC_VALUE_OWNER_NOT_ADMITTED",
+          "statement": "World success, residual and prediction error remain objective evidence rather than Goal satisfaction/value. v0.408 first makes existing rich neutral item context and existing world feedback co-visible; it does not admit a semantic value owner or assert natural relevance.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-GOAL-PC1-DEVELOPMENT",
-            "EVID-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT"
+            "EVID-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT",
+            "EVID-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_AFTER_DEEP_COGNITION_REAUDIT"
+            "IMPLEMENT_OBJECTIVE_ITEM_FULL_CONTEXT_FEEDBACK_COMPOSITE_INPUT"
           ]
         },
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "GENERAL_LIFETIME_LEARNING_QUALIFIED_NATURAL_TASK_RELEVANCE_BEFORE_COMPRESSION_SELECTION",
-          "statement": "General ordinary lifetime Learning is already qualified across two fresh cohorts. Before asking whether selection/compression improves a multi-operation task, first establish that existing production owners naturally maintain task relevance across residual revision and delayed consequence.",
+          "status": "GENERAL_LIFETIME_LEARNING_QUALIFIED_INPUT_IDENTIFIABILITY_BEFORE_TASK_COMPRESSION_OR_SELECTION",
+          "statement": "General ordinary lifetime Learning remains qualified. Before task-compression or Selection questions, close the simpler current-head input identifiability seam that prevents later deep graph from jointly seeing rich internal item context and its exact external world consequence.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
-            "EVID-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT"
+            "EVID-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT",
+            "EVID-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_AFTER_DEEP_COGNITION_REAUDIT"
+            "IMPLEMENT_OBJECTIVE_ITEM_FULL_CONTEXT_FEEDBACK_COMPOSITE_INPUT"
           ]
         },
         {
           "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "CURRENT_HEAD_EXACT_JOIN_AND_CUT_AUDIT_REQUIRED_BEFORE_NEW_MECHANISM",
-          "statement": "Many required identities/cuts now exist separately: ObjectiveItem parent/source, ThoughtEvent ancestry, prediction evidence, canonical intent ancestry and write cuts. The next source review must determine whether they can identify one natural task-continuity chain before any new mechanism or natural capability panel.",
+          "status": "CURRENT_HEAD_TWO_INPUT_NONIDENTIFIABILITY_SEAMS_CONFIRMED_CONTEXT_FEEDBACK_ENGINEERING_FIRST",
+          "statement": "Direct current-head counterfactuals establish two neural non-identifiabilities: world-feedback success flips are invisible under the richest context schema, and exact item→source-event mapping swaps are invisible under every existing ObjectiveItem neural surface. C1 closes only the cheaper context+feedback schema seam; source-recall matching stays a separate review.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
-            "EVID-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT"
+            "EVID-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT",
+            "EVID-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_AFTER_DEEP_COGNITION_REAUDIT"
+            "IMPLEMENT_OBJECTIVE_ITEM_FULL_CONTEXT_FEEDBACK_COMPOSITE_INPUT"
           ]
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_AFTER_DEEP_COGNITION_REAUDIT"
+        "IMPLEMENT_OBJECTIVE_ITEM_FULL_CONTEXT_FEEDBACK_COMPOSITE_INPUT"
       ]
     },
     {

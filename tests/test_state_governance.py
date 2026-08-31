@@ -5521,15 +5521,11 @@ def test_v0407_current_head_deep_cognition_reaudit_supersedes_broad_v0258_persis
     source="docs/迭代/v0.407_intrinsic_plasticity_context_stability_source-first审查.md"
     evid="EVID-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT"
     dec="DEC-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT"
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==[next_id]
-    assert manifest["active_iteration_source"]==source
-    assert manifest["active_task"]["id"]==rid
-    assert manifest["active_task"]["status"]=="COMPLETE_ZERO_SIM_CURRENT_HEAD_DEEP_COGNITION_REAUDIT_V0258_GLOBAL_INFERENCE_SUPERSEDED_NO_NEW_MECHANISM"
-    assert manifest["active_task"]["next_p0"]==next_id
+    assert experiments_doc["active_experiment_id"]!=rid and manifest["active_experiment_id"]!=rid
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==next_id
 
     x=experiments[rid]; pr=x["protocol"]
-    assert x["status"]==manifest["active_task"]["status"] and x["source_doc"]==source
+    assert x["status"]=="COMPLETE_ZERO_SIM_CURRENT_HEAD_DEEP_COGNITION_REAUDIT_V0258_GLOBAL_INFERENCE_SUPERSEDED_NO_NEW_MECHANISM" and x["source_doc"]==source
     assert x["next_experiment_ids"]==[next_id]
     assert pr["simulation_runs"]==pr["simulation_step_calls"]==0
     assert pr["fresh_target_created"] is False and pr["shared_runtime_change"] is False
@@ -5607,14 +5603,13 @@ def test_v0407_current_head_deep_cognition_reaudit_supersedes_broad_v0258_persis
     de=decisions[dec]
     assert de["status"]=="CURRENT_HEAD_DEEP_COGNITION_PERSISTENCE_ADEQUATE_V0258_GLOBAL_INFERENCE_OUTDATED_NATURAL_TASK_RELEVANCE_REVIEW_NEXT_NO_V7"
     assert de["next_p0"]==next_id
-    assert dec in manifest["active_decision_ids"] and manifest["recent_decision_ids"][-1]==dec
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
 
-    pending=experiments[next_id]
-    assert pending["status"]=="PENDING_ZERO_SIM_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_REVIEW_NO_NEW_MECHANISM"
-    assert pending["protocol"]["simulation_runs"]==pending["protocol"]["simulation_step_calls"]==0
-    assert pending["protocol"]["fresh_target_created"] is False and pending["protocol"]["shared_runtime_change"] is False
-    assert pending["protocol"]["new_mechanism_admitted"] is False
-    assert pending["protocol"]["selection_qualification"] is False and pending["protocol"]["V7_authorized"] is False
+    progressed=experiments[next_id]
+    assert progressed["status"]=="COMPLETE_ZERO_SIM_TWO_STRUCTURAL_EXPOSURE_SEAMS_CONTEXT_FEEDBACK_COMPOSITION_ENGINEERING_NEXT"
+    assert progressed["protocol"]["simulation_runs"]==progressed["protocol"]["simulation_step_calls"]==0
+    assert progressed["protocol"]["fresh_target_created"] is False and progressed["protocol"]["shared_runtime_change"] is False
+    assert progressed["protocol"]["selection_qualification"] is False and progressed["protocol"]["V7_authorized"] is False
 
     issues={item["issue_id"]:item for item in hypotheses["issues"]}
     sel=issues["ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION"]
@@ -5625,17 +5620,118 @@ def test_v0407_current_head_deep_cognition_reaudit_supersedes_broad_v0258_persis
     assert sel_by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="ALIGNMENT_IDENTIFIABLE_CONTEXT_DEPENDENT_CURRENT_HEAD_DEEP_STATE_ADEQUATE"
 
     cog=issues["ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION"]
-    assert cog["status"]=="ACTIVE_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_REVIEW_REQUIRED"
-    assert cog["next_experiment_ids"]==[next_id]
     cog_by={item["id"]:item for item in cog["competing_explanations"]}
-    assert cog_by["HYP-SUBNNR0-A-EXPOSURE"]["status"]=="DEEP_RESIDUAL_AND_HISTORICAL_EVIDENCE_EXPOSURE_PRESENT_NATURAL_TASK_COHERENCE_OPEN"
-    assert cog_by["HYP-SUBNNR0-B-OWNER"]["status"]=="EXISTING_MULTI_TIMESCALE_OWNERS_SUBSTANTIAL_GENERIC_TASK_RELEVANCE_JOIN_UNAUDITED"
-    assert cog_by["HYP-SUBNNR0-C-VALUE"]["status"]=="BOUNDED_GOAL_REENTRY_AND_OBJECTIVE_PREDICTION_ASSESSMENT_SUPPORTED_NATURAL_RELEVANCE_OPEN"
-    assert cog_by["HYP-SUBNNR0-D-SELECTION"]["status"]=="GENERAL_LIFETIME_LEARNING_QUALIFIED_NATURAL_TASK_RELEVANCE_BEFORE_COMPRESSION_SELECTION"
-    assert cog_by["HYP-SUBNNR0-E-IDENTIFIABILITY"]["status"]=="CURRENT_HEAD_EXACT_JOIN_AND_CUT_AUDIT_REQUIRED_BEFORE_NEW_MECHANISM"
-    assert all(item["next_experiment_ids"]==[next_id] for item in cog["competing_explanations"])
+    # Later reviews may advance the live competing-explanation status, but the
+    # v0.407 re-audit evidence must remain part of every current explanation.
+    assert all(evid in cog_by[key]["evidence_ids"] for key in (
+        "HYP-SUBNNR0-A-EXPOSURE","HYP-SUBNNR0-B-OWNER","HYP-SUBNNR0-C-VALUE","HYP-SUBNNR0-D-SELECTION","HYP-SUBNNR0-E-IDENTIFIABILITY"
+    ))
 
     assert (ROOT/source).is_file()
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines()) < 160
-    assert next_id in status and "v0.258" in status and "41/41" in status
+    assert "v0.408" in status and "v0.258" in status
+
+
+def test_v0408_current_head_task_relevance_review_identifies_two_structural_exposure_seams() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    capabilities={item["id"]:item for item in _json("state/capability_registry.json")["capabilities"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+
+    rid="REVIEW_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_AFTER_DEEP_COGNITION_REAUDIT"
+    next_id="IMPLEMENT_OBJECTIVE_ITEM_FULL_CONTEXT_FEEDBACK_COMPOSITE_INPUT"
+    source="docs/迭代/v0.408_existing_owner_natural_task_relevance_context_feedback_source-first审查.md"
+    evid="EVID-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW"
+    dec="DEC-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW"
+
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==[next_id]
+    assert manifest["active_iteration_source"]==source
+    assert manifest["active_task"]["id"]==rid
+    assert manifest["active_task"]["status"]=="COMPLETE_ZERO_SIM_TWO_STRUCTURAL_EXPOSURE_SEAMS_CONTEXT_FEEDBACK_COMPOSITION_ENGINEERING_NEXT"
+    assert manifest["active_task"]["next_p0"]==next_id
+
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]==manifest["active_task"]["status"] and x["source_doc"]==source
+    assert x["new_mechanism"] is False and x["next_experiment_ids"]==[next_id]
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==0
+    assert pr["fresh_target_created"] is False and pr["shared_runtime_change"] is False
+    assert pr["selection_qualification"] is False and pr["V7_authorized"] is False
+    assert all(pr["production_exact_joins"].values())
+
+    cf=pr["context_feedback_counterfactual"]
+    assert cf["only_changed_field"]=="objective_item_feedback_success"
+    assert cf["rich_relation_context_schema_width"]==140
+    assert cf["rich_relation_context_exact_equal"] is True and cf["rich_relation_context_diff_count"]==0
+    assert cf["feedback_schema_width"]==57
+    assert cf["feedback_schema_exact_equal"] is False and cf["feedback_schema_diff_count"]==1
+    assert cf["all_existing_flags_objective_item_width"]==93
+    assert cf["all_existing_flags_exact_equal"] is False and cf["all_existing_flags_diff_count"]==1
+
+    sf=pr["source_mapping_counterfactual"]
+    assert sf["left_source_event_ids"]==[7001,7002] and sf["right_source_event_ids"]==[7002,7001]
+    assert sf["exact_bind_succeeded_both"] is True and sf["source_mapping_differs"] is True
+    for key in ("base_exact_equal","feedback_exact_equal","target_exact_equal","parent_exact_equal","candidate_exact_equal","relation_exact_equal","all_existing_flags_exact_equal","complete_working_set_neural_input_exact_equal"):
+        assert sf[key] is True
+
+    gaps=pr["identified_gaps"]
+    assert gaps["full_context_plus_world_feedback_schema_missing"] is True
+    assert gaps["objective_item_source_event_graph_visible_relation_missing"] is True
+    assert gaps["persistent_goal_owner_missing_as_current_explanation"] is False
+    assert gaps["cross_tick_learning_missing_as_current_explanation"] is False
+    disp=pr["candidate_disposition"]
+    assert disp["C1_OBJECTIVE_ITEM_FULL_CONTEXT_FEEDBACK_COMPOSITE_INPUT"]=="ADMITTED_SEPARATE_ENGINEERING_UNIT"
+    assert disp["C2_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_STRUCTURAL_INPUT"]=="PRESERVE_FOR_LATER_SEPARATE_SOURCE_ADMISSION_REVIEW"
+    assert disp["C3_RAW_SOURCE_EVENT_ID_FLOAT"]==disp["C4_ORDINAL_LATEST_SLOT_RESIDUAL_PROXY"]==disp["C5_GOAL_VALUE_WINNER_PRIORITY_BIT"]=="REJECTED"
+    assert pr["new_state_owner_admitted"] is False and pr["semantic_goal_owner_admitted"] is False and pr["critic_q_planner_admitted"] is False
+    assert pr["source_recall_match_implementation_authorized"] is False
+    assert pr["next_p0"]==next_id
+
+    # v0.256 remains exact provenance-only: it never claimed that the graph can
+    # consume source identity. v0.408 therefore narrows rather than rewrites it.
+    source_cap=capabilities["CAP-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER"]
+    assert "does not make the Subject Graph consume source identity" in source_cap["does_not_support"]
+
+    engineering=experiments[next_id]
+    assert engineering["status"]=="PENDING_DEFAULT_OFF_EXISTING_FEATURE_COMPOSITE_INPUT_ENGINEERING_FULL_REQUIRED"
+    assert engineering["new_mechanism"] is True and engineering["source_doc"]==source
+    ep=engineering["protocol"]
+    assert ep["runtime_baseline_version"]=="0.266.0"
+    assert ep["simulation_runs_authorized"]==ep["scientific_panel_runs"]==0
+    assert ep["shared_runtime_change"] is True and ep["input_abi_extension"] is True
+    assert ep["new_state_arrays"] is False and ep["default_off"] is True
+    assert all(ep[k] is True for k in ("reuse_existing_objective_item_owner","reuse_existing_feature_encoders","include_world_feedback","include_target_addresses","include_parent_addresses","include_candidate_context","include_relation_context","full_validation_required"))
+    assert ep["source_recall_match_in_scope"] is False and ep["semantic_goal_or_value_in_scope"] is False
+    ma=engineering["mechanism_admission"]
+    assert ma["mechanism_kind"]=="input-schema-composition"
+    assert ma["unexplained_observation_evidence_ids"]==[evid]
+    assert "byte-identical" in ma["existing_mechanisms_inadequate_reason"]
+
+    ev=evidence[evid]
+    assert ev["status"]=="CURRENT_HEAD_TWO_STRUCTURAL_INPUT_EXPOSURE_SEAMS_CONFIRMED_CONTEXT_FEEDBACK_COMPOSITE_FIRST"
+    assert ev["simulation_runs"]==ev["simulation_step_calls"]==0
+    assert ev["new_mechanism_admitted"] is False and ev["selection_qualification"] is False and ev["V7_authorized"] is False
+    de=decisions[dec]
+    assert de["status"]=="CURRENT_HEAD_STRUCTURAL_EXPOSURE_GAPS_CONFIRMED_FULL_CONTEXT_FEEDBACK_ENGINEERING_NEXT_SOURCE_RECALL_MATCH_HELD"
+    assert de["next_p0"]==next_id
+    assert dec in manifest["active_decision_ids"] and manifest["recent_decision_ids"][-1]==dec
+
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
+    assert issue["status"]=="ACTIVE_FULL_CONTEXT_FEEDBACK_ENGINEERING_NEXT_SOURCE_RECALL_MATCH_OPEN"
+    assert issue["next_experiment_ids"]==[next_id]
+    by={item["id"]:item for item in issue["competing_explanations"]}
+    assert by["HYP-SUBNNR0-A-EXPOSURE"]["status"]=="TWO_NARROW_STRUCTURAL_EXPOSURE_SEAMS_CONTEXT_FEEDBACK_FIRST_SOURCE_RECALL_OPEN"
+    assert by["HYP-SUBNNR0-B-OWNER"]["status"]=="EXISTING_OWNER_ADEQUATE_FOR_CONTEXT_FEEDBACK_COMPOSITION_SOURCE_RECALL_CONSUMER_OPEN"
+    assert by["HYP-SUBNNR0-C-VALUE"]["status"]=="OBJECTIVE_EVIDENCE_CONTEXT_COMPOSITION_NEEDED_SEMANTIC_VALUE_OWNER_NOT_ADMITTED"
+    assert by["HYP-SUBNNR0-D-SELECTION"]["status"]=="GENERAL_LIFETIME_LEARNING_QUALIFIED_INPUT_IDENTIFIABILITY_BEFORE_TASK_COMPRESSION_OR_SELECTION"
+    assert by["HYP-SUBNNR0-E-IDENTIFIABILITY"]["status"]=="CURRENT_HEAD_TWO_INPUT_NONIDENTIFIABILITY_SEAMS_CONFIRMED_CONTEXT_FEEDBACK_ENGINEERING_FIRST"
+    assert all(item["next_experiment_ids"]==[next_id] for item in issue["competing_explanations"])
+
+    assert (ROOT/source).is_file()
+    status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+    assert sum(1 for _ in status.splitlines()) < 160
+    assert "v0.408" in status and next_id in status and "[7001,7002]" in status

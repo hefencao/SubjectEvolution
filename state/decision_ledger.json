@@ -4121,6 +4121,17 @@
         "EVID-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW"
       ],
       "next_p0": "REVIEW_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_AFTER_DEEP_COGNITION_REAUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW",
+      "experiment_id": "REVIEW_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_AFTER_DEEP_COGNITION_REAUDIT",
+      "status": "CURRENT_HEAD_STRUCTURAL_EXPOSURE_GAPS_CONFIRMED_FULL_CONTEXT_FEEDBACK_ENGINEERING_NEXT_SOURCE_RECALL_MATCH_HELD",
+      "source_doc": "docs/迭代/v0.408_existing_owner_natural_task_relevance_context_feedback_source-first审查.md",
+      "decision": "接受 v0.408 current-head source-first 复核：production exact identity/provenance owner 已足以连接 ThoughtEvent→ObjectiveItem、ObjectiveItem→canonical intent→world feedback 与 recalled event→historical prediction-error ingress；当前不应再造 Goal/memory/critic。确认两个更窄的 graph-visible seam：(F) rich ObjectiveItem target/parent/candidate/relation context 与 exact world feedback 在现有 schema 中互斥，尽管 existing helper 已可累计构造；(S) exact item→source ThoughtEvent mapping 仍仅为 provenance sidecar，交换映射时所有现有 ObjectiveItem neural surfaces exact equal。先准入独立工程 C1，仅增加 default-off existing-feature full-context-feedback composite schema并要求版本推进+FULL；C2 source-recall match 保留后继独立审查，不与C1混做。Selection/V7继续HOLD。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW"
+      ],
+      "next_p0": "IMPLEMENT_OBJECTIVE_ITEM_FULL_CONTEXT_FEEDBACK_COMPOSITE_INPUT"
     }
   ]
 }
