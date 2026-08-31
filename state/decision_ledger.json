@@ -3853,6 +3853,18 @@
         "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PANEL"
       ],
       "next_p0": "PREREGISTER_FRESH_V2_B0_ALL_ANCHOR_POLICY_MARGIN_DIAGNOSTIC"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1",
+      "status": "PREREGISTRATION_COMPLETE_FRESH_ALL_ANCHOR_POLICY_MARGIN_EXECUTION_SEPARATE_UNIT",
+      "source_doc": "docs/迭代/v0.386_fresh_v2_B0_all_anchor_policy_margin资格预注册.md",
+      "decision": "Freeze fresh 350xxx for 32 process-isolated first-B0 worlds. Primary science is the offset0 treated-owner learned/neutral fixed-draw CDF margin surface; the unchanged 16-tick window is secondary manifestation only. No integrated B4, tuning, same-owner B2 change or full persistent multi-owner trace.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-PREREGISTRATION",
+        "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-REVIEW"
+      ],
+      "next_p0": "EXECUTE_FRESH_V2_B0_ALL_ANCHOR_POLICY_MARGIN_DIAGNOSTIC"
     }
   ]
 }

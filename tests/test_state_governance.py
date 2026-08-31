@@ -4660,13 +4660,6 @@ def test_v0385_all_anchor_policy_margin_source_review_admits_compact_fresh_diagn
     source="docs/迭代/v0.385_v2_B0_all_anchor_policy_margin_source-first审查.md"
     evid=f"EVID-{rid}"; dec=f"DEC-{rid}"
     next_p0="PREREGISTER_FRESH_V2_B0_ALL_ANCHOR_POLICY_MARGIN_DIAGNOSTIC"
-    assert experiments_doc["active_experiment_id"]==rid and manifest["active_experiment_id"]==rid
-    assert manifest["active_iteration_source"]==source
-    assert manifest["active_task"]=={
-        "id":rid,"status":"COMPLETE_ZERO_SIM_ALL_ANCHOR_POLICY_MARGIN_DIAGNOSTIC_ADMITTED",
-        "purpose":"Freeze the cheapest fresh observer that separates learned-logit effect magnitude from fixed-draw categorical decision margin before B2-B4.",
-        "next_p0":next_p0,
-    }
     x=experiments[rid]; pr=x["protocol"]
     assert x["type"]=="CONTRACT_REVIEW" and x["evidence_class"]=="CONTRACT_REVIEW" and x["new_mechanism"] is False
     assert x["source_doc"]==source and pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["fresh_target_created"] is False
@@ -4690,13 +4683,56 @@ def test_v0385_all_anchor_policy_margin_source_review_admits_compact_fresh_diagn
     assert ev["fresh_family"]=="350xxx" and ev["fresh_v2_static_supply"]==42 and ev["world_count_admitted"]==32 and ev["post_intervention_ticks"]==16
     assert ev["selection_qualification"] is False and ev["same_owner_B2_preserved"] is True and ev["production_runtime_change"] is False
     assert decisions[dec]["status"]=="ALL_ANCHOR_POLICY_MARGIN_SOURCE_REVIEW_COMPLETE_FRESH_PREREG_NEXT" and decisions[dec]["next_p0"]==next_p0
+    assert dec in manifest["active_decision_ids"]
+
+def test_v0386_fresh_all_anchor_policy_margin_preregistration_is_frozen_and_active() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1"
+    parent="SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-REVIEW"
+    source="docs/迭代/v0.386_fresh_v2_B0_all_anchor_policy_margin资格预注册.md"
+    target_rel="studies/d1z_subject_vm_v2_b0_all_anchor_policy_margin_v1/target.json"
+    evid=f"EVID-{rid}-PREREGISTRATION"; dec=f"DEC-{rid}-PREREGISTRATION"
+    next_p0="EXECUTE_FRESH_V2_B0_ALL_ANCHOR_POLICY_MARGIN_DIAGNOSTIC"
+    assert experiments_doc["active_experiment_id"]==rid and manifest["active_experiment_id"]==rid
+    assert manifest["active_iteration_source"]==source
+    assert manifest["active_task"]=={
+        "id":rid,"status":"TARGET_FROZEN_FRESH_V2_B0_ALL_ANCHOR_POLICY_MARGIN_PREREGISTRATION",
+        "purpose":"Execute the frozen fresh compact fixed-draw margin diagnostic without changing learner, temperature, reproduction or B2.",
+        "next_p0":next_p0,
+    }
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["parent_experiment_id"]==parent and x["type"]=="EXPERIMENT" and x["evidence_class"]=="PREREGISTRATION" and x["new_mechanism"] is False
+    assert x["source_doc"]==source and pr["simulation_runs"]==pr["simulation_step_calls"]==0
+    assert pr["target_path"]==target_rel and pr["target_identity"]=="58a26f9c930d8e92f1c2e3085fe19d26e7d33f0580e1b1bf2a41dd66820f3a93"
+    assert pr["target_file_sha256"]=="e1fdcb02aeff50cdee1abdf37cac3c1e9623c359af46f524e33accae66fd0a44" and pr["source_identity_count"]==31
+    target=ROOT/target_rel; assert hashlib.sha256(target.read_bytes()).hexdigest()==pr["target_file_sha256"]
+    payload=json.loads(target.read_text(encoding="utf-8")); unsigned={k:v for k,v in payload.items() if k!="canonical_sha256"}
+    assert hashlib.sha256(json.dumps(unsigned,ensure_ascii=False,sort_keys=True,separators=(",",":")).encode()).hexdigest()==pr["target_identity"]==payload["canonical_sha256"]
+    for item in payload["source_identity"]: _assert_frozen_source_identity(item)
+    assert pr["fresh_family"]=="350xxx" and pr["structure_candidate_seeds"]==list(range(350101,350125))
+    assert pr["v1_static_supply"]==50 and pr["v2_static_supply"]==42 and pr["selected_count"]==pr["selected_unique"]==24
+    assert pr["selected_panel_sha256"]=="e3a27e722e0c2a4a7a94cbaa6f2f2b90a5758ccead0241c43f6a7096692b70bb"
+    assert pr["world_seeds"]==list(range(350201,350233)) and pr["assignment_seeds"]==list(range(350301,350333)) and pr["world_count"]==32
+    assert pr["min_evaluable_worlds"]==24 and pr["source_search_ticks"]==256 and pr["post_intervention_ticks"]==16 and pr["max_workers"]==16
+    assert pr["offset0_primary_continuous_surface"] is True and pr["bounded_secondary_manifestation"] is True and pr["persistent_full_multi_owner_trace"] is False
+    assert pr["stateless_exact_categorical_recompute"] is True and pr["no_effect_threshold"] is True and pr["no_opportunity_is_censor"] is True
+    assert pr["selection_qualification"] is False and pr["same_owner_B2_changed"] is False and pr["production_runtime_change"] is False
+    assert pr["prefreeze"]=={"tests_passed":12,"tests_failed":0,"deterministic_target_rebuild_exact":True,"target_verify_passed":True,"result_root_absent":True,"log_dir_absent":True}
+    assert pr["next_p0"]==next_p0
+    ev=evidence[evid]
+    assert ev["status"]=="FROZEN_FRESH_V2_B0_ALL_ANCHOR_POLICY_MARGIN_NO_EXECUTION" and ev["simulation_runs"]==ev["simulation_step_calls"]==0
+    assert ev["target_identity"]==pr["target_identity"] and ev["fresh_family"]=="350xxx" and ev["v2_static_supply"]==42 and ev["world_count"]==32
+    assert ev["selection_qualification"] is False and ev["same_owner_B2_preserved"] is True and ev["production_runtime_change"] is False
+    assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_FRESH_ALL_ANCHOR_POLICY_MARGIN_EXECUTION_SEPARATE_UNIT" and decisions[dec]["next_p0"]==next_p0
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_B0_TO_POLICY_MARGIN_DIAGNOSTIC_PREREGISTRATION_REQUIRED"
+    assert issue["status"]=="ACTIVE_ALL_ANCHOR_POLICY_MARGIN_PREREGISTERED_EXECUTION_REQUIRED"
     by={item["id"]:item for item in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="B0_TO_LOGIT_READ_PATH_COMPLETE_FIXED_DRAW_MARGIN_OBSERVABILITY_NEXT"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="COMPACT_ALL_ANCHOR_MARGIN_OBSERVER_SOURCE_ADMITTED_FRESH_PREREG_REQUIRED"
+    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="FIXED_DRAW_MARGIN_DIAGNOSTIC_PREREGISTERED_EXECUTION_REQUIRED"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="ALL_ANCHOR_MARGIN_TARGET_FROZEN_EXECUTION_REQUIRED"
     for item in by.values(): assert evid in item["evidence_ids"]
-    proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}
-    assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY"
-    assert proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"]=="HYPOTHESIS_ONLY"

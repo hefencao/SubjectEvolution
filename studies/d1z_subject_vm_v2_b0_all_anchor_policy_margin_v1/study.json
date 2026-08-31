@@ -1,0 +1,13 @@
+{
+  "study_id": "SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1",
+  "evidence_class": "PREREGISTRATION",
+  "parent_experiment_id": "SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-REVIEW",
+  "shared_runtime_change": false,
+  "observer_only": true,
+  "selection_qualification": false,
+  "world_count": 32,
+  "max_workers": 16,
+  "offset0_primary_surface": true,
+  "post_intervention_ticks": 16,
+  "persistent_full_multi_owner_trace": false
+}
