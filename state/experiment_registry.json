@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5",
+  "active_experiment_id": "EXECUTE_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5",
   "next_experiment_ids": [
-    "EXECUTE_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5"
+    "REPAIR_INTEGRATED_V5_REPORT_PROVENANCE_SYMBOL_CLOSURE_ZERO_SIM"
   ],
   "experiments": [
     {
@@ -19848,12 +19848,12 @@
     {
       "id": "EXECUTE_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5",
       "type": "EXECUTION_UNIT",
-      "status": "PENDING_CLEAN_PREREGISTRATION_COMMIT_NO_EXECUTION",
+      "status": "HALTED_MECHANICAL_REPORT_PROVENANCE_NAMEERROR_NO_ASSESSMENT",
       "evidence_class": "EXECUTION_CONTROL",
       "new_mechanism": false,
       "purpose": "Execute the frozen 362xxx v2-positive integrated Selection V5 panel exactly once from its clean preregistration commit, with 32 process-isolated arms and independent raw-only assessment only after mechanical completeness.",
       "parent_experiment_id": "PREREGISTER_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5",
-      "source_doc": "docs/迭代/v0.395_fresh_v2_capability_integrated_B2_B4_selection_v5预注册.md",
+      "source_doc": "docs/迭代/v0.396_fresh_v2_integrated_selection_v5执行中止与report_provenance调用缺口.md",
       "stop_conditions": [
         "Do not execute before the parent preregistration commit is clean and target verification passes from that commit.",
         "Use the frozen target only; no source/seed/panel/horizon/parameter changes.",
@@ -19861,19 +19861,68 @@
         "Assessment may run exactly once only after 32 final arms, 32 reports, 32 manifests and zero partials with empty child/controller stderr."
       ],
       "protocol": {
-        "simulation_runs": 0,
-        "simulation_step_calls": 0,
+        "simulation_runs": "FORMAL_PARTIAL_FIRST_WAVE_NO_SCIENCE_RESULT",
+        "simulation_step_calls": "PARTIAL_WORLD_EXECUTION_UNASSESSED",
         "target_path": "studies/d1z_subject_vm_sampled_policy_selection_integrated_v5/target.json",
         "target_identity": "942edc331072803477a8aaa6290bf5380f179275b3eecd299d761202bcfe22c2",
+        "source_commit": "10137e54ccccb84f42cd757739a0b8012bb8ce51",
         "max_workers": 16,
-        "formal_launch_authorized_after_parent_commit_only": true,
         "single_use": true,
+        "controller_rc": 1,
+        "final_arm_count": 0,
+        "partial_arm_count": 16,
+        "observation_report_count": 0,
+        "arm_manifest_count": 0,
+        "nonempty_child_stderr_count": 1,
+        "controller_stderr_bytes": 1026,
         "assessment_runs": 0,
+        "assessment_forbidden": true,
+        "failure_class": "STUDY_LOCAL_REPORT_PROVENANCE_SYMBOL_NOT_IMPORTED",
+        "failure_symbol": "STATIC_AFFORDANCE_SCHEMA",
+        "failed_arm": [
+          "P1B2",
+          "B",
+          "H0"
+        ],
+        "family_retired": true,
+        "rerun_resume_reassessment_authorized": false,
+        "selection_qualification": false,
+        "next_p0": "REPAIR_INTEGRATED_V5_REPORT_PROVENANCE_SYMBOL_CLOSURE_ZERO_SIM"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-EXECUTION-HALTED"
+      ],
+      "formal_evidence": false,
+      "result_summary": "362xxx formal halted mechanically before any final report: run_probe report finalization referenced STATIC_AFFORDANCE_SCHEMA without importing it. 0 final/16 partial/0 reports/0 manifests; assessor forbidden. No Selection science result exists.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REPAIR_INTEGRATED_V5_REPORT_PROVENANCE_SYMBOL_CLOSURE_ZERO_SIM"
+      ]
+    },
+    {
+      "id": "REPAIR_INTEGRATED_V5_REPORT_PROVENANCE_SYMBOL_CLOSURE_ZERO_SIM",
+      "type": "CONTRACT_REPAIR",
+      "status": "PENDING_ZERO_SIM_REPORT_PROVENANCE_SYMBOL_CLOSURE_REPAIR",
+      "evidence_class": "CONTRACT_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Repair the study-local V5 report provenance symbol/import closure and add a zero-Simulation report-finalization regression before any fresh replacement preregistration.",
+      "parent_experiment_id": "EXECUTE_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5",
+      "source_doc": "docs/迭代/v0.396_fresh_v2_integrated_selection_v5执行中止与report_provenance调用缺口.md",
+      "stop_conditions": [
+        "Do not read 362xxx partial science or run assessor.",
+        "Do not rerun/resume 362xxx.",
+        "Repair only report provenance/import closure; preserve V5 science.",
+        "No Simulation in repair. Fresh replacement must use a new first-clean family."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "shared_runtime_change": false,
         "selection_qualification": false
       },
       "evidence_ids": [],
       "formal_evidence": false,
-      "result_summary": "Pending clean preregistration commit; no formal arm has run and no assessment exists.",
+      "result_summary": "Pending zero-Simulation study-contract repair; 362xxx remains retired.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

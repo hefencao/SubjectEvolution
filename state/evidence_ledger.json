@@ -7879,6 +7879,38 @@
       "parent_evidence_ids": [
         "EVID-SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-EXECUTION-HALTED",
+      "experiment_id": "EXECUTE_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5",
+      "evidence_class": "EXECUTION_CONTROL",
+      "status": "HALTED_MECHANICAL_NO_SCIENCE_NO_ASSESSMENT",
+      "source_doc": "docs/迭代/v0.396_fresh_v2_integrated_selection_v5执行中止与report_provenance调用缺口.md",
+      "source_commit": "10137e54ccccb84f42cd757739a0b8012bb8ce51",
+      "target_identity": "942edc331072803477a8aaa6290bf5380f179275b3eecd299d761202bcfe22c2",
+      "controller_rc": 1,
+      "final_arm_count": 0,
+      "partial_arm_count": 16,
+      "observation_report_count": 0,
+      "arm_manifest_count": 0,
+      "nonempty_child_stderr_count": 1,
+      "controller_stderr_bytes": 1026,
+      "controller_stderr_sha256": "f18d08c034622a568b4c62c77dbb030a30c625ae27ce228b22ddb95e7f606f5f",
+      "child_stderr_sha256": "5a01c8db4f8a3ba1f264277488433a910dde32222c91ce84ec0eac3cf96cc7b4",
+      "assessment_runs": 0,
+      "assessment_forbidden": true,
+      "failure_symbol": "STATIC_AFFORDANCE_SCHEMA",
+      "selection_qualification": false,
+      "family_retired": true,
+      "rerun_or_reassessment_authorized": false,
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_sampled_policy_selection_integrated_v5",
+      "artifacts": [
+        "docs/迭代/v0.396_fresh_v2_integrated_selection_v5执行中止与report_provenance调用缺口.md",
+        "studies/d1z_subject_vm_sampled_policy_selection_integrated_v5/target.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-PREREGISTRATION"
+      ]
     }
   ]
 }
