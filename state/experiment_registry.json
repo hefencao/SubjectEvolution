@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1",
+  "active_experiment_id": "SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-TARGET-PAYLOAD-INVOCATION-REPAIR",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -18790,6 +18790,43 @@
           "rerun_or_resume_authorized": false,
           "science_result_available": false
         }
+      }
+    },
+    {
+      "id": "SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-TARGET-PAYLOAD-INVOCATION-REPAIR",
+      "type": "CONTRACT_AUDIT",
+      "status": "COMPLETE_ZERO_SIM_VALIDATED_TARGET_PAYLOAD_INVOCATION_REPAIRED_FRESH_REPLACEMENT_PREREG_NEXT",
+      "evidence_class": "CONTRACT_AUDIT",
+      "new_mechanism": false,
+      "purpose": "Repair the study-local validated-target invocation contract after the 350xxx pre-source-search halt without changing policy-margin science.",
+      "parent_experiment_id": "SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1",
+      "source_doc": "docs/迭代/v0.388_policy_margin_validated_target_payload_zero_sim修复.md",
+      "stop_conditions": [
+        "Simulation runs=0 and no 350xxx rerun/resume/reassessment.",
+        "Do not change v0.386 science parameters or margin definitions.",
+        "Do not read 350xxx partial science.",
+        "Fresh replacement requires a new clean six-digit family."
+      ],
+      "protocol": {
+        "mode": "zero-simulation-study-local-target-payload-invocation-repair",
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "production_runtime_change": false,
+        "shared_runtime_change": false,
+        "old_failure_signature": "KeyError: 'structure_panel'",
+        "repair_helper": "_validated_target_payload",
+        "verification_summary_is_payload": false,
+        "payload_read_after_verify": true,
+        "canonical_identity_rechecked": true,
+        "panel_identity_rechecked": true,
+        "world_count_rechecked": true,
+        "direct_regression_red_before_fix": 2,
+        "direct_regression_green_after_fix": 2,
+        "study_contract_tests_passed": 14,
+        "retired_family": "350xxx",
+        "retired_family_reuse_authorized": false,
+        "science_contract_changed": false,
+        "next_p0": "PREREGISTER_FRESH_REPLACEMENT_V2_B0_ALL_ANCHOR_POLICY_MARGIN_DIAGNOSTIC"
       }
     }
   ]

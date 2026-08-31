@@ -79,3 +79,29 @@ def test_target_dry_build_has_no_sim_and_no_selection_or_tuning():
     assert t['branch_contract']['post_intervention_ticks']==16 and t['branch_contract']['persistent_full_multi_owner_categorical_trace'] is False
     assert t['margin_contract']['primary_surface'].startswith('offset0') and t['margin_contract']['no_effect_threshold'] is True
     assert t['execution_contract']['max_workers_allowed']==[0,16] and t['execution_contract']['partial_resume_or_rerun'] is False
+
+def test_probe_separates_target_verification_summary_from_payload():
+    text=(STUDY/'run_probe.py').read_text()
+    assert '_validated_target_payload' in text
+    assert 'frozen=verify_target' not in text.replace(' ', '')
+
+def test_validated_target_payload_reads_json_after_summary_verification(tmp_path):
+    import run_probe as R
+    payload=C.build_target(project=PROJECT)
+    target=tmp_path/'target.json'
+    target.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    calls=[]
+    def verifier(*,project,target):
+        calls.append((project,target))
+        return {
+            'study_id':C.STUDY_ID,
+            'target_sha256':payload['canonical_sha256'],
+            'source_identity_count':len(payload['source_identity']),
+            'world_count':32,
+            'panel_sha256':payload['structure_panel']['selected_panel_sha256'],
+        }
+    loaded=R._validated_target_payload(target=target,verifier=verifier)
+    assert calls==[(PROJECT,target)]
+    assert loaded['canonical_sha256']==payload['canonical_sha256']
+    assert loaded['structure_panel']['selected_panel_sha256']==payload['structure_panel']['selected_panel_sha256']
+    assert len(loaded['structure_panel']['selected_descriptors'])==24

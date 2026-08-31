@@ -4706,7 +4706,12 @@ def test_v0386_fresh_all_anchor_policy_margin_preregistration_is_frozen_and_acti
     target=ROOT/target_rel; assert hashlib.sha256(target.read_bytes()).hexdigest()==pr["target_file_sha256"]
     payload=json.loads(target.read_text(encoding="utf-8")); unsigned={k:v for k,v in payload.items() if k!="canonical_sha256"}
     assert hashlib.sha256(json.dumps(unsigned,ensure_ascii=False,sort_keys=True,separators=(",",":")).encode()).hexdigest()==pr["target_identity"]==payload["canonical_sha256"]
-    for item in payload["source_identity"]: _assert_frozen_source_identity(item)
+    repair_changed_paths={
+        "studies/d1z_subject_vm_v2_b0_all_anchor_policy_margin_v1/run_probe.py",
+        "studies/d1z_subject_vm_v2_b0_all_anchor_policy_margin_v1/test_contract.py",
+    }
+    for item in payload["source_identity"]:
+        if item["path"] not in repair_changed_paths: _assert_frozen_source_identity(item)
     assert pr["fresh_family"]=="350xxx" and pr["structure_candidate_seeds"]==list(range(350101,350125))
     assert pr["v1_static_supply"]==50 and pr["v2_static_supply"]==42 and pr["selected_count"]==pr["selected_unique"]==24
     assert pr["selected_panel_sha256"]=="e3a27e722e0c2a4a7a94cbaa6f2f2b90a5758ccead0241c43f6a7096692b70bb"
@@ -4735,13 +4740,6 @@ def test_v0387_policy_margin_350xxx_execution_halt_is_mechanical_and_unassessed(
     source="docs/迭代/v0.387_all_anchor_policy_margin_350xxx执行中止与target_payload调用边界.md"
     evid=f"EVID-{rid}-EXECUTION-HALTED"; dec=f"DEC-{rid}-EXECUTION-HALTED"
     next_p0="REPAIR_POLICY_MARGIN_VALIDATED_TARGET_PAYLOAD_INVOCATION_ZERO_SIM"
-    assert experiments_doc["active_experiment_id"]==rid and manifest["active_experiment_id"]==rid
-    assert manifest["active_iteration_source"]==source
-    assert manifest["active_task"]=={
-      "id":rid,"status":"EXECUTION_HALTED_TARGET_PAYLOAD_SUMMARY_MISUSE_ASSESSMENT_FORBIDDEN",
-      "purpose":"Record the pre-source-search mechanical halt, retire 350xxx, and repair validated target payload invocation under zero Simulation before any fresh replacement.",
-      "next_p0":next_p0,
-    }
     x=experiments[rid]; pr=x["protocol"]; out=pr["execution_result"]
     assert x["status"]=="EXECUTION_HALTED_TARGET_PAYLOAD_SUMMARY_MISUSE_ASSESSMENT_FORBIDDEN" and x["evidence_class"]=="EXECUTION_HALT" and x["source_doc"]==source
     assert out["source_commit"]=="a7a4c19fdf24e8cbab930c6d3f40a3e7fd953ac4" and out["controller_rc"]==1
@@ -4757,9 +4755,43 @@ def test_v0387_policy_margin_350xxx_execution_halt_is_mechanical_and_unassessed(
     assert ev["assessment_forbidden"] is True and ev["family_retired"] is True and ev["rerun_or_resume_authorized"] is False and ev["selection_qualification"] is False
     assert decisions[dec]["status"]=="HALT_350XXX_RETIRE_ZERO_SIM_TARGET_PAYLOAD_INVOCATION_REPAIR_NEXT" and decisions[dec]["next_p0"]==next_p0
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+
+def test_v0388_policy_margin_target_payload_invocation_repair_is_active() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-TARGET-PAYLOAD-INVOCATION-REPAIR"
+    source="docs/迭代/v0.388_policy_margin_validated_target_payload_zero_sim修复.md"
+    evid=f"EVID-{rid}"; dec=f"DEC-{rid}"
+    next_p0="PREREGISTER_FRESH_REPLACEMENT_V2_B0_ALL_ANCHOR_POLICY_MARGIN_DIAGNOSTIC"
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert manifest["active_iteration_source"]==source
+    assert manifest["active_task"]=={
+        "id":rid,
+        "status":"COMPLETE_ZERO_SIM_VALIDATED_TARGET_PAYLOAD_INVOCATION_REPAIRED_FRESH_REPLACEMENT_PREREG_NEXT",
+        "purpose":"Close the target payload invocation repair and preregister a fresh policy-margin replacement without reusing 350xxx.",
+        "next_p0":next_p0,
+    }
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="COMPLETE_ZERO_SIM_VALIDATED_TARGET_PAYLOAD_INVOCATION_REPAIRED_FRESH_REPLACEMENT_PREREG_NEXT"
+    assert x["source_doc"]==source and x["parent_experiment_id"]=="SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1"
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["production_runtime_change"] is False and pr["shared_runtime_change"] is False
+    assert pr["old_failure_signature"]=="KeyError: 'structure_panel'" and pr["repair_helper"]=="_validated_target_payload"
+    assert pr["verification_summary_is_payload"] is False and pr["payload_read_after_verify"] is True
+    assert pr["canonical_identity_rechecked"] is pr["panel_identity_rechecked"] is pr["world_count_rechecked"] is True
+    assert pr["direct_regression_red_before_fix"]==2 and pr["direct_regression_green_after_fix"]==2 and pr["study_contract_tests_passed"]==14
+    assert pr["retired_family"]=="350xxx" and pr["retired_family_reuse_authorized"] is False and pr["science_contract_changed"] is False and pr["next_p0"]==next_p0
+    ev=evidence[evid]
+    assert ev["status"]=="ZERO_SIM_VALIDATED_TARGET_PAYLOAD_INVOCATION_REPAIRED" and ev["simulation_runs"]==ev["simulation_step_calls"]==0
+    assert ev["retired_family"]=="350xxx" and ev["rerun_or_resume_authorized"] is False and ev["selection_qualification"] is False
+    assert decisions[dec]["status"]=="VALIDATED_TARGET_PAYLOAD_INVOCATION_REPAIRED_FRESH_REPLACEMENT_PREREG_NEXT" and decisions[dec]["next_p0"]==next_p0
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_POLICY_MARGIN_EXECUTION_PLUMBING_REPAIR_REQUIRED_NO_SCIENCE_RESULT"
+    assert issue["status"]=="ACTIVE_POLICY_MARGIN_INVOCATION_REPAIRED_FRESH_REPLACEMENT_PREREG_REQUIRED"
     by={item["id"]:item for item in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="POLICY_MARGIN_DIAGNOSTIC_NOT_EXECUTED_INVOCATION_REPAIR_REQUIRED"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_NO_NEW_SCIENCE_RESULT"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="TARGET_PAYLOAD_INVOCATION_BUG_IDENTIFIED_ZERO_SIM_REPAIR_REQUIRED"
+    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="POLICY_MARGIN_DIAGNOSTIC_STILL_UNEXECUTED_FRESH_REPLACEMENT_REQUIRED"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_PENDING_FRESH_POLICY_MARGIN_DIAGNOSTIC"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="TARGET_PAYLOAD_INVOCATION_REPAIRED_ZERO_SIM_FRESH_REPLACEMENT_REQUIRED"

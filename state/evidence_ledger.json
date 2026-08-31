@@ -7547,6 +7547,31 @@
       "parent_evidence_ids": [
         "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-PREREGISTRATION"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-TARGET-PAYLOAD-INVOCATION-REPAIR",
+      "experiment_id": "SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-TARGET-PAYLOAD-INVOCATION-REPAIR",
+      "evidence_class": "CONTRACT_AUDIT",
+      "status": "ZERO_SIM_VALIDATED_TARGET_PAYLOAD_INVOCATION_REPAIRED",
+      "source_doc": "docs/迭代/v0.388_policy_margin_validated_target_payload_zero_sim修复.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "direct_regression_red_before_fix": 2,
+      "direct_regression_green_after_fix": 2,
+      "study_contract_tests_passed": 14,
+      "production_runtime_change": false,
+      "science_contract_changed": false,
+      "retired_family": "350xxx",
+      "rerun_or_resume_authorized": false,
+      "selection_qualification": false,
+      "artifacts": [
+        "docs/迭代/v0.388_policy_margin_validated_target_payload_zero_sim修复.md",
+        "studies/d1z_subject_vm_v2_b0_all_anchor_policy_margin_v1/run_probe.py",
+        "studies/d1z_subject_vm_v2_b0_all_anchor_policy_margin_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED"
+      ]
     }
   ]
 }

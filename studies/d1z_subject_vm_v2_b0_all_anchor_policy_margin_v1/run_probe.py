@@ -33,6 +33,17 @@ def _load_parent()->Any:
     return mod
 PARENT=_load_parent()
 
+def _validated_target_payload(*,target:Path,verifier=None)->dict[str,Any]:
+    check=verify_target if verifier is None else verifier
+    summary=check(project=PROJECT,target=target)
+    payload=json.loads(target.read_text(encoding="utf-8"))
+    if payload.get("study_id")!=STUDY_ID: raise ValueError("validated target study id drift")
+    if payload.get("canonical_sha256")!=summary.get("target_sha256"): raise ValueError("validated target canonical identity mismatch")
+    panel=payload.get("structure_panel") or {}
+    if panel.get("selected_panel_sha256")!=summary.get("panel_sha256"): raise ValueError("validated target panel identity mismatch")
+    if int(summary.get("world_count",-1))!=len(payload.get("worlds") or []): raise ValueError("validated target world count mismatch")
+    return payload
+
 def _owner_key(entity_id:int,subject_id:int)->str: return f"{int(entity_id)}:{int(subject_id)}"
 
 def _subject_config()->Any:
@@ -86,7 +97,7 @@ def _divergent_owner_keys(learned:dict[str,Any],neutral:dict[str,Any],field:str)
     return [k for k in sorted(la) if not PARENT._sidecar_field_equal(la[k].get(field),na[k].get(field))]
 
 def run_world(*,target:Path,result_root:Path,world_seed:int)->dict[str,Any]:
-    frozen=verify_target(project=PROJECT,target=target); spec=world_spec(world_seed)
+    frozen=_validated_target_payload(target=target); spec=world_spec(world_seed)
     if result_root.name!=RESULT_SUBDIR: raise ValueError("wrong result root")
     final=result_root/f"world_{world_seed}"; partial=result_root/f"_partial_world_{world_seed}"
     if final.exists() or partial.exists(): raise FileExistsError("world result exists; no rerun")
