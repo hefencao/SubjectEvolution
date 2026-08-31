@@ -1,0 +1,186 @@
+{
+  "schema": "se-subject-vm-static-sampled-policy-causal-affordance-v2-audit-target-v1",
+  "study_id": "SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT",
+  "evidence_class": "PREREGISTRATION",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "classifier": {
+    "schema": "static-sampled-policy-causal-learning-affordance-v2",
+    "historical_v1_schema": "static-policy-learning-affordance-v1",
+    "only_structural_arrays": true,
+    "world_or_fitness_outcome_used": false,
+    "requires_v1_fact_causal_modulation": true,
+    "requires_local_eligible_parameter_policy_causal_overlap": true,
+    "dynamic_execution_or_policy_mark_guaranteed": false,
+    "production_runtime_change": false,
+    "historical_v1_rewrite": false
+  },
+  "historical_selected_audit": {
+    "V3": {
+      "P1": {
+        "selected_count": 24,
+        "v1_positive": 24,
+        "v2_positive": 18,
+        "disconnected": 6
+      },
+      "P2": {
+        "selected_count": 24,
+        "v1_positive": 24,
+        "v2_positive": 17,
+        "disconnected": 7
+      }
+    },
+    "V4": {
+      "P1": {
+        "selected_count": 24,
+        "v1_positive": 24,
+        "v2_positive": 18,
+        "disconnected": 6
+      },
+      "P2": {
+        "selected_count": 24,
+        "v1_positive": 24,
+        "v2_positive": 18,
+        "disconnected": 6
+      }
+    }
+  },
+  "fresh_seed_audit": {
+    "rejected_families": {
+      "324xxx": "external independent token 324921",
+      "325xxx": "external independent token 325368",
+      "326xxx": "tracked independent token 326993",
+      "327xxx": "tracked independent token 327689",
+      "328xxx": "tracked independent token 328125"
+    },
+    "selected_family": "329xxx",
+    "P1": [
+      329101,
+      329102,
+      329103,
+      329104,
+      329105,
+      329106,
+      329107,
+      329108,
+      329109,
+      329110,
+      329111,
+      329112,
+      329113,
+      329114,
+      329115,
+      329116,
+      329117,
+      329118,
+      329119,
+      329120,
+      329121,
+      329122,
+      329123,
+      329124
+    ],
+    "P2": [
+      329125,
+      329126,
+      329127,
+      329128,
+      329129,
+      329130,
+      329131,
+      329132,
+      329133,
+      329134,
+      329135,
+      329136,
+      329137,
+      329138,
+      329139,
+      329140,
+      329141,
+      329142,
+      329143,
+      329144,
+      329145,
+      329146,
+      329147,
+      329148
+    ],
+    "family_rule": "first complete clean independent six-digit family after retired 323xxx"
+  },
+  "fresh_supply": {
+    "P1": {
+      "candidate_seed_count": 24,
+      "v1_positive": 52,
+      "v2_positive": 42,
+      "first24_available": true,
+      "first24_unique": true,
+      "first24_descriptor_sha256": "e783a61ee58ab7337d06e4b0a11848db7b06d3ed3644b88bd1b7d6b202a25b63"
+    },
+    "P2": {
+      "candidate_seed_count": 24,
+      "v1_positive": 44,
+      "v2_positive": 30,
+      "first24_available": true,
+      "first24_unique": true,
+      "first24_descriptor_sha256": "2ab987532b4a630408aaa38be37ca66276037e8ea74072eaf3b28006a0a76863"
+    }
+  },
+  "selection_contract": {
+    "fresh_selection_target_authorized": false,
+    "same_owner_B2_changed": false,
+    "learner_policy_reproduction_changed": false,
+    "fitness_or_value_label": false
+  },
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.380_valid_v4_mediation_alignment_sampled_policy_affordance_source-first审查.md",
+      "sha256": "5185d83547c141682f3ce9d4673008798503fef0c4654e3b1ee4ff60658a795d"
+    },
+    {
+      "path": "docs/迭代/v0.381_static_sampled_policy_causal_affordance_v2资格预注册.md",
+      "sha256": "c314dd72f225bafd89dbbe47574b0b71bafe9e24014508927d625e07de7ee6c3"
+    },
+    {
+      "path": "studies/d1z_subject_vm_static_sampled_policy_causal_affordance_v2_audit_v1/README.md",
+      "sha256": "9d35b061404b5860417638129347a89e9d47386080e3285366fa89ef5806fca8"
+    },
+    {
+      "path": "studies/d1z_subject_vm_static_sampled_policy_causal_affordance_v2_audit_v1/contract.py",
+      "sha256": "d2b20cb525d4a719ca576e146b24f2834a49a1755631a4fe25de2ae563652d11"
+    },
+    {
+      "path": "studies/d1z_subject_vm_static_sampled_policy_causal_affordance_v2_audit_v1/test_contract.py",
+      "sha256": "565018445e65e9a6f8206d0a588dcd45536e0eee08ee99212306598a34e28077"
+    },
+    {
+      "path": "studies/d1z_subject_vm_static_sampled_policy_causal_affordance_v2_audit_v1/run_audit.py",
+      "sha256": "91eca0391f061640e47ed3eccb8e02b17d2c1eb2d973c3cfe29cffc86f3f7a9d"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generation1_structural_learning_affordance_reacquisition_v1/contract.py",
+      "sha256": "75db848d524fbb1647e9f6b6cfc426386d1f47dcd19f99d431cc946adea42341"
+    },
+    {
+      "path": "src/se/subject_vm/policy_decision_eligibility.py",
+      "sha256": "8e957c6133c19ef44fef7a3cb05cc8118526797281a35326f03d4aacdf791dcb"
+    },
+    {
+      "path": "src/se/subject_vm/activation.py",
+      "sha256": "92f4e72ecac819bfaf7a72888420f2512fee648c4bc34358dc5952d1173d73e1"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "40475695bc46ac6dd459a5db88669e01ffb123c65daea66badfd59f1adabbf04"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "4762340ee5f9f59c05fcf9300d1607fac9554727303e3b2d9a94377a84f2e08b"
+    },
+    {
+      "path": "src/se/__init__.py",
+      "sha256": "a01981b6e049c094350d5262f21b46f7ea641a1ad390fc4de613541f9fe14148"
+    }
+  ],
+  "claim_boundary": "Zero-Simulation static capability classification only. v2 is a necessary structural potential under sampled-policy causal-ancestry eligibility; it does not guarantee a policy mark, persistent write, B2, reproduction, fitness, Selection qualification, or authorize an automatic fresh Selection target."
+}

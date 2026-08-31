@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW",
+  "active_experiment_id": "SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -17831,6 +17831,187 @@
         "EVID-SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW"
       ],
       "result_summary": "V4 is mechanically valid and same-owner B2 is no longer the blocker. Source review finds the local-activity-era static-policy-learning-affordance-v1 was intentionally retained during the sampled-policy credit transition but is structurally overbroad for sampled-policy causal ancestry: V3/V4 causal-disconnected old-v1 positives produce B0=0/50 tasks. B0->logit and B2->B3 paths are intact; B4 misses include ordinary capacity arbitration. Admit a zero-Simulation versioned sampled-policy causal-overlap affordance v2 audit before any fresh Selection target."
+    },
+    {
+      "id": "SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT",
+      "type": "EXPERIMENT",
+      "status": "TARGET_FROZEN_ZERO_SIM_STATIC_AUDIT_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Version and freeze an outcome-independent sampled-policy causal-overlap static capability classifier before any fresh integrated Selection target.",
+      "parent_experiment_id": "SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW",
+      "source_doc": "docs/迭代/v0.381_static_sampled_policy_causal_affordance_v2资格预注册.md",
+      "stop_conditions": [
+        "Simulation runs=0 and Simulation.step calls=0.",
+        "Historical static-policy-learning-affordance-v1 remains frozen and is not rewritten.",
+        "Classifier cannot read world outcome, fitness/value, B0/B2/B4, sampled Action or assessor result.",
+        "Fixed fresh 329xxx candidate pools may not be widened from observed supply.",
+        "No learner/policy/reproduction/same-owner-B2 change and no automatic fresh Selection target."
+      ],
+      "protocol": {
+        "mode": "zero-simulation-static-sampled-policy-causal-affordance-v2-audit-preregistration",
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "target_path": "studies/d1z_subject_vm_static_sampled_policy_causal_affordance_v2_audit_v1/target.json",
+        "target_identity": "917f4c86ab327f5334e01890be9eaebe092746fdcadde92ada47ed5b36639baf",
+        "target_file_sha256": "a0d5409c3889de6d9a29d70bffaa4c1e6c7413e12a90bbe8453ac8ccb66618db",
+        "source_identity_count": 12,
+        "classifier_contract": {
+          "schema": "static-sampled-policy-causal-learning-affordance-v2",
+          "historical_v1_schema": "static-policy-learning-affordance-v1",
+          "only_structural_arrays": true,
+          "world_or_fitness_outcome_used": false,
+          "requires_v1_fact_causal_modulation": true,
+          "requires_local_eligible_parameter_policy_causal_overlap": true,
+          "node_bias_path": "zero-delay activation-enabled positive-bandwidth nonzero-inherited-forward-gate downstream path to policy output",
+          "edge_gate_path": "eligible edge target has downstream policy-output potential; own inherited gate may be zero and delay may be one tick",
+          "dynamic_policy_mark_guaranteed": false,
+          "historical_v1_rewrite": false,
+          "production_runtime_change": false
+        },
+        "historical_selected_audit": {
+          "V3": {
+            "P1": {
+              "v1": 24,
+              "v2": 18,
+              "disconnected": 6
+            },
+            "P2": {
+              "v1": 24,
+              "v2": 17,
+              "disconnected": 7
+            }
+          },
+          "V4": {
+            "P1": {
+              "v1": 24,
+              "v2": 18,
+              "disconnected": 6
+            },
+            "P2": {
+              "v1": 24,
+              "v2": 18,
+              "disconnected": 6
+            }
+          }
+        },
+        "fresh_seed_audit": {
+          "rejected_families": [
+            {
+              "family": "324xxx",
+              "representative_hit": "324921",
+              "scope": "project-external"
+            },
+            {
+              "family": "325xxx",
+              "representative_hit": "325368",
+              "scope": "project-external"
+            },
+            {
+              "family": "326xxx",
+              "representative_hit": "326993",
+              "scope": "git-tracked"
+            },
+            {
+              "family": "327xxx",
+              "representative_hit": "327689",
+              "scope": "git-tracked"
+            },
+            {
+              "family": "328xxx",
+              "representative_hit": "328125",
+              "scope": "git-tracked"
+            }
+          ],
+          "selected_family": "329xxx",
+          "P1_structure_candidate_seeds": [
+            329101,
+            329102,
+            329103,
+            329104,
+            329105,
+            329106,
+            329107,
+            329108,
+            329109,
+            329110,
+            329111,
+            329112,
+            329113,
+            329114,
+            329115,
+            329116,
+            329117,
+            329118,
+            329119,
+            329120,
+            329121,
+            329122,
+            329123,
+            329124
+          ],
+          "P2_structure_candidate_seeds": [
+            329125,
+            329126,
+            329127,
+            329128,
+            329129,
+            329130,
+            329131,
+            329132,
+            329133,
+            329134,
+            329135,
+            329136,
+            329137,
+            329138,
+            329139,
+            329140,
+            329141,
+            329142,
+            329143,
+            329144,
+            329145,
+            329146,
+            329147,
+            329148
+          ],
+          "pool_widening_authorized": false
+        },
+        "fresh_supply": {
+          "P1": {
+            "v1_positive": 52,
+            "v2_positive": 42,
+            "first24_unique": 24,
+            "first24_descriptor_sha256": "e783a61ee58ab7337d06e4b0a11848db7b06d3ed3644b88bd1b7d6b202a25b63"
+          },
+          "P2": {
+            "v1_positive": 44,
+            "v2_positive": 30,
+            "first24_unique": 24,
+            "first24_descriptor_sha256": "2ab987532b4a630408aaa38be37ca66276037e8ea74072eaf3b28006a0a76863"
+          }
+        },
+        "prefreeze": {
+          "tests_passed": 10,
+          "tests_failed": 0,
+          "deterministic_target_rebuild_exact": true,
+          "target_verify_passed": true
+        },
+        "formal_static_audit_result_path": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_static_sampled_policy_causal_affordance_v2_audit_v1/result.json",
+        "formal_static_audit_execution_separate_unit": true,
+        "fresh_selection_target_authorized": false,
+        "same_owner_B2_changed": false,
+        "learner_policy_reproduction_changed": false,
+        "selection_qualification": false,
+        "selection_gate_status": "HOLD_ZERO_SIM_STATIC_AFFORDANCE_V2_AUDIT_EXECUTION_REQUIRED",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "EXECUTE_ZERO_SIM_STATIC_SAMPLED_POLICY_CAUSAL_AFFORDANCE_V2_AUDIT"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-PREREGISTRATION"
+      ],
+      "result_summary": "Zero-Simulation v2 static classifier preregistration frozen on first clean 329xxx family. It reproduces V3/V4 causal-overlap counts and retains fixed-pool fresh supply P1=42/P2=30 v2 positives; no Selection execution or mechanism change is authorized."
     }
   ]
 }

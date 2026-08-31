@@ -4360,14 +4360,8 @@ def test_v0380_valid_v4_mediation_alignment_source_review_admits_zero_sim_afford
     source="docs/迭代/v0.380_valid_v4_mediation_alignment_sampled_policy_affordance_source-first审查.md"
     evid=f"EVID-{rid}"; dec=f"DEC-{rid}"
     next_p0="PREREGISTER_ZERO_SIM_STATIC_SAMPLED_POLICY_CAUSAL_AFFORDANCE_V2_AUDIT"
-    assert experiments_doc["active_experiment_id"]==rid and manifest["active_experiment_id"]==rid
-    assert manifest["active_iteration_source"]==source
-    assert manifest["active_task"]=={
-        "id":rid,
-        "status":"COMPLETE_SOURCE_REVIEW_SAMPLED_POLICY_CAUSAL_AFFORDANCE_V2_ZERO_SIM_AUDIT_ADMITTED",
-        "purpose":"Correct the static capability contract to match sampled-policy causal ancestry before any fresh integrated Selection target; keep production mechanisms and same-owner B2 unchanged.",
-        "next_p0":next_p0,
-    }
+    assert rid in experiments
+    assert experiments_doc["active_experiment_id"] != rid and manifest["active_experiment_id"] != rid
     x=experiments[rid]; pr=x["protocol"]
     assert x["type"]=="CONTRACT_REVIEW" and x["status"]=="COMPLETE_SOURCE_REVIEW_SAMPLED_POLICY_CAUSAL_AFFORDANCE_V2_ZERO_SIM_AUDIT_ADMITTED" and x["evidence_class"]=="CONTRACT_REVIEW" and x["new_mechanism"] is False
     assert x["parent_experiment_id"]==parent and x["source_doc"]==source
@@ -4419,13 +4413,82 @@ def test_v0380_valid_v4_mediation_alignment_source_review_admits_zero_sim_afford
     assert decisions[dec]["status"]=="SOURCE_REVIEW_COMPLETE_STATIC_SAMPLED_POLICY_CAUSAL_AFFORDANCE_V2_ZERO_SIM_AUDIT_NEXT" and decisions[dec]["next_p0"]==next_p0
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_STATIC_SAMPLED_POLICY_CAUSAL_AFFORDANCE_V2_ZERO_SIM_AUDIT_REQUIRED"
     by={item["id"]:item for item in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="B0_STALE_V1_CAPABILITY_FLOOR_MISMATCH_IDENTIFIED_V2_AUDIT_REQUIRED"
+    # Historical v0.380 evidence remains attached after the active issue advances
+    # to the separately preregistered v0.381 audit; current statuses are owned
+    # by the v0.381 regression below.
+    for item in by.values(): assert evid in item["evidence_ids"]
+    proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}
+    assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY"
+    assert proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"]=="HYPOTHESIS_ONLY"
+
+
+
+def test_v0381_static_sampled_policy_causal_affordance_v2_preregistration_is_active_and_frozen() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT"
+    parent="SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW"
+    source="docs/迭代/v0.381_static_sampled_policy_causal_affordance_v2资格预注册.md"
+    target_rel="studies/d1z_subject_vm_static_sampled_policy_causal_affordance_v2_audit_v1/target.json"
+    target_path=ROOT/target_rel
+    evid=f"EVID-{rid}-PREREGISTRATION"; dec=f"DEC-{rid}-PREREGISTRATION"
+    next_p0="EXECUTE_ZERO_SIM_STATIC_SAMPLED_POLICY_CAUSAL_AFFORDANCE_V2_AUDIT"
+    assert experiments_doc["active_experiment_id"]==rid and manifest["active_experiment_id"]==rid
+    assert manifest["active_iteration_source"]==source
+    assert manifest["active_task"]=={
+        "id":rid,
+        "status":"TARGET_FROZEN_ZERO_SIM_STATIC_AUDIT_PREREGISTRATION",
+        "purpose":"Validate the versioned sampled-policy causal-overlap structural capability floor with a pure static audit before any fresh Selection target.",
+        "next_p0":next_p0,
+    }
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["type"]=="EXPERIMENT" and x["status"]=="TARGET_FROZEN_ZERO_SIM_STATIC_AUDIT_PREREGISTRATION"
+    assert x["evidence_class"]=="PREREGISTRATION" and x["new_mechanism"] is False and x["parent_experiment_id"]==parent and x["source_doc"]==source
+    assert pr["simulation_runs"]==0 and pr["simulation_step_calls"]==0
+    assert pr["target_path"]==target_rel and pr["target_identity"]=="917f4c86ab327f5334e01890be9eaebe092746fdcadde92ada47ed5b36639baf"
+    assert pr["target_file_sha256"]=="a0d5409c3889de6d9a29d70bffaa4c1e6c7413e12a90bbe8453ac8ccb66618db"
+    assert hashlib.sha256(target_path.read_bytes()).hexdigest()==pr["target_file_sha256"]
+    target=json.loads(target_path.read_text(encoding="utf-8"))
+    canonical=hashlib.sha256(json.dumps(target,ensure_ascii=False,sort_keys=True,separators=(",",":")).encode("utf-8")).hexdigest()
+    assert canonical==pr["target_identity"] and len(target["source_identity"])==pr["source_identity_count"]==12
+    for item in target["source_identity"]: _assert_frozen_source_identity(item)
+    cc=pr["classifier_contract"]
+    assert cc["schema"]=="static-sampled-policy-causal-learning-affordance-v2" and cc["historical_v1_schema"]=="static-policy-learning-affordance-v1"
+    assert cc["only_structural_arrays"] is True and cc["world_or_fitness_outcome_used"] is False and cc["requires_v1_fact_causal_modulation"] is True and cc["requires_local_eligible_parameter_policy_causal_overlap"] is True
+    assert cc["dynamic_policy_mark_guaranteed"] is False and cc["historical_v1_rewrite"] is False and cc["production_runtime_change"] is False
+    assert pr["historical_selected_audit"]=={
+        "V3":{"P1":{"v1":24,"v2":18,"disconnected":6},"P2":{"v1":24,"v2":17,"disconnected":7}},
+        "V4":{"P1":{"v1":24,"v2":18,"disconnected":6},"P2":{"v1":24,"v2":18,"disconnected":6}},
+    }
+    fresh=pr["fresh_seed_audit"]
+    assert [q["family"] for q in fresh["rejected_families"]]==["324xxx","325xxx","326xxx","327xxx","328xxx"]
+    assert fresh["selected_family"]=="329xxx" and fresh["P1_structure_candidate_seeds"]==list(range(329101,329125)) and fresh["P2_structure_candidate_seeds"]==list(range(329125,329149)) and fresh["pool_widening_authorized"] is False
+    assert pr["fresh_supply"]=={
+        "P1":{"v1_positive":52,"v2_positive":42,"first24_unique":24,"first24_descriptor_sha256":"e783a61ee58ab7337d06e4b0a11848db7b06d3ed3644b88bd1b7d6b202a25b63"},
+        "P2":{"v1_positive":44,"v2_positive":30,"first24_unique":24,"first24_descriptor_sha256":"2ab987532b4a630408aaa38be37ca66276037e8ea74072eaf3b28006a0a76863"},
+    }
+    assert pr["prefreeze"]=={"tests_passed":10,"tests_failed":0,"deterministic_target_rebuild_exact":True,"target_verify_passed":True}
+    assert pr["formal_static_audit_execution_separate_unit"] is True and pr["fresh_selection_target_authorized"] is False and pr["same_owner_B2_changed"] is False and pr["learner_policy_reproduction_changed"] is False and pr["selection_qualification"] is False
+    assert pr["selection_gate_status"]=="HOLD_ZERO_SIM_STATIC_AFFORDANCE_V2_AUDIT_EXECUTION_REQUIRED" and pr["catalytic_screening_status"]=="HOLD_SELECTION_GATE_OPEN" and pr["next_p0"]==next_p0
+    ev=evidence[evid]
+    assert ev["status"]=="FROZEN_ZERO_SIM_STATIC_SAMPLED_POLICY_CAUSAL_AFFORDANCE_V2_AUDIT_NO_EXECUTION" and ev["simulation_runs"]==0 and ev["simulation_step_calls"]==0
+    assert ev["target_identity"]==pr["target_identity"] and ev["source_identity_count"]==12 and ev["fresh_family"]=="329xxx" and ev["P1_v2_static_supply"]==42 and ev["P2_v2_static_supply"]==30
+    assert ev["historical_V3_v2_positive"]==35 and ev["historical_V4_v2_positive"]==36 and ev["production_runtime_change"] is False and ev["same_owner_B2_preserved"] is True and ev["selection_qualification"] is False
+    assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_ZERO_SIM_STATIC_AFFORDANCE_V2_AUDIT_EXECUTION_SEPARATE_UNIT" and decisions[dec]["next_p0"]==next_p0
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
+    assert issue["status"]=="ACTIVE_STATIC_SAMPLED_POLICY_CAUSAL_AFFORDANCE_V2_AUDIT_PREREGISTERED_EXECUTION_REQUIRED"
+    by={item["id"]:item for item in issue["competing_explanations"]}
+    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="V2_STATIC_CAPABILITY_AUDIT_PREREGISTERED_ZERO_SIM_EXECUTION_REQUIRED"
     assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="SAME_OWNER_B2_SUPPORTED_7_OF_7_OWNER_IDENTIFIABILITY_CLOSED"
     assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="B2_TO_B3_INTACT_7_OF_7_B3_TO_B4_ECOLOGICALLY_SPARSE_ONE_OF_SEVEN"
     assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="VALID_V4_ZERO_INTEGRATED_PAIRS_HETEROGENEOUS_MEDIATION_BOTTLENECK_SELECTION_HOLD"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="STATIC_CAPABILITY_SCHEMA_VERSION_MISMATCH_IDENTIFIED_V2_ZERO_SIM_AUDIT_REQUIRED"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="V2_STATIC_CAPABILITY_SCHEMA_PREREGISTERED_ZERO_SIM_EXECUTION_REQUIRED"
     for item in by.values(): assert evid in item["evidence_ids"]
     proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}
     assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY"
