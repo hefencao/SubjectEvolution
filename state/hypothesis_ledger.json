@@ -4124,14 +4124,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_V2_STATIC_CAPABILITY_QUALIFIED_FRESH_B0_COLOCALIZATION_PREREQUISITE_REQUIRED",
+      "status": "ACTIVE_V2_CAPABILITY_B0_COLOCALIZATION_PREREGISTERED_EXECUTION_REQUIRED",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "V2_STATIC_CAPABILITY_QUALIFIED_FRESH_B0_COLOCALIZATION_REQUIRED",
-          "statement": "V4 B0 scarcity decomposes into 27/96 tasks with no generation>=1 owner, a source-proven stale v1 capability-floor mismatch, and residual ordinary context opportunity. Across V3/V4, 50 prospective tasks attached to old-v1-positive but sampled-policy-causal-disconnected structures have B0=0; conditional on generation>=1 owner plus causal overlap V4 B0 is 29/48. This does not support globally strengthening the learner.",
+          "status": "V2_CAPABILITY_B0_COLOCALIZATION_PREREGISTERED_EXECUTION_REQUIRED",
+          "statement": "The stale v1 capability false-positive is corrected, but the remaining question is pair-level organization: under fresh v2-qualified structure panels, do recurrent primary+exact-heredity pairs naturally receive generation>=1 first persistent Learning writes in both cohorts? A valid non-support would implicate structural/lifecycle co-localization rather than a globally weak writer.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
@@ -4204,7 +4204,8 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PANEL",
             "EVID-SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW",
             "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-PREREGISTRATION",
-            "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-RESULT"
+            "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-RESULT",
+            "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
@@ -4283,7 +4284,8 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PANEL",
             "EVID-SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW",
             "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-PREREGISTRATION",
-            "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-RESULT"
+            "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-RESULT",
+            "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
@@ -4362,14 +4364,15 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PANEL",
             "EVID-SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW",
             "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-PREREGISTRATION",
-            "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-RESULT"
+            "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-RESULT",
+            "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "VALID_V4_ZERO_INTEGRATED_PAIRS_HETEROGENEOUS_MEDIATION_BOTTLENECK_SELECTION_HOLD",
+          "status": "V2_CAPABILITY_B0_PREREQUISITE_FROZEN_SELECTION_HOLD",
           "statement": "V4 remains valid-not-qualified. Its three primary+heredity pairs fail at different gates (B0, B2, B4), so no single production optimizer tweak is source-justified. Selection stays HOLD while the sampled-policy capability contract is corrected and independently audited.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4444,14 +4447,15 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PANEL",
             "EVID-SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW",
             "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-PREREGISTRATION",
-            "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-RESULT"
+            "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-RESULT",
+            "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "STATIC_V2_SCHEMA_AND_SUPPLY_QUALIFIED_DIRECT_V5_NOT_ADMITTED",
+          "status": "STATIC_V2_SCHEMA_QUALIFIED_B0_COLOCALIZATION_PREREGISTERED",
           "statement": "Mechanical branch/clone/owner identifiability is closed, but the experimental capability label is stale: local-activity-era static-policy-learning-affordance-v1 was retained during the sampled-policy credit-source transition and does not require eligible-parameter/policy-causal overlap. Versioned v2 static identifiability is required before another capability-qualified Selection design.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4523,7 +4527,8 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PANEL",
             "EVID-SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW",
             "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-PREREGISTRATION",
-            "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-RESULT"
+            "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-RESULT",
+            "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         }

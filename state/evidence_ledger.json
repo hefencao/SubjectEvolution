@@ -7395,6 +7395,37 @@
         "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-PREREGISTRATION",
         "EVID-SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3",
+      "evidence_class": "PREREGISTRATION",
+      "status": "FROZEN_FRESH_V2_CAPABILITY_B0_COLOCALIZATION_NO_EXECUTION",
+      "source_doc": "docs/迭代/v0.383_v2_capability_sampled_policy_B0_colocalization资格预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "target_identity": "7a80873d947dc1fdcc435fd7af1203175553a26314ca80934dd80b626e7d9419",
+      "target_file_sha256": "4d4992035b612e070302cd17141152a23d51fe2d6b55cfd1a015bee03d33ee92",
+      "source_identity_count": 37,
+      "fresh_family": "344xxx",
+      "P1_v1_static_supply": 45,
+      "P1_v2_static_supply": 32,
+      "P2_v1_static_supply": 58,
+      "P2_v2_static_supply": 40,
+      "P1_selected_unique": 24,
+      "P2_selected_unique": 24,
+      "B2_B3_B4_enabled": false,
+      "same_owner_B2_preserved": true,
+      "production_runtime_change": false,
+      "selection_qualification": false,
+      "artifacts": [
+        "docs/迭代/v0.383_v2_capability_sampled_policy_B0_colocalization资格预注册.md",
+        "studies/d1z_subject_vm_sampled_policy_selection_write_colocalization_v3/target.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-RESULT",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PANEL"
+      ]
     }
   ]
 }

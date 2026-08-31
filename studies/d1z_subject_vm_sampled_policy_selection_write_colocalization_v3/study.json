@@ -1,0 +1,17 @@
+{
+  "study_id": "SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3",
+  "evidence_class": "PREREGISTRATION",
+  "parent_experiment_id": "SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT",
+  "shared_runtime_change": false,
+  "static_affordance_schema": "static-sampled-policy-causal-learning-affordance-v2",
+  "historical_static_affordance_schema": "static-policy-learning-affordance-v1",
+  "sampled_policy_existing_owner_only": true,
+  "selection_qualification": false,
+  "exact_B0_B4_branch": false,
+  "correlated_mutation_mechanism": false,
+  "latent_ownership_mechanism": false,
+  "de_novo_enrichment": false,
+  "designer_fitness_or_reward": false,
+  "preregistration_simulation_runs": 0,
+  "protocol_exact_B0_science_to_v0354": true
+}

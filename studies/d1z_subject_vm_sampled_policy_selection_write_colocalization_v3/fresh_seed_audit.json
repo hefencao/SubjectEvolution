@@ -1,0 +1,142 @@
+{
+  "schema": "se-subject-vm-v2-capability-sampled-policy-b0-colocalization-fresh-seed-audit-v3",
+  "candidate_seeds": [
+    344101,
+    344102,
+    344103,
+    344104,
+    344105,
+    344106,
+    344107,
+    344108,
+    344109,
+    344110,
+    344111,
+    344112,
+    344113,
+    344114,
+    344115,
+    344116,
+    344117,
+    344118,
+    344119,
+    344120,
+    344121,
+    344122,
+    344123,
+    344124,
+    344125,
+    344126,
+    344127,
+    344128,
+    344129,
+    344130,
+    344131,
+    344132,
+    344133,
+    344134,
+    344135,
+    344136,
+    344137,
+    344138,
+    344139,
+    344140,
+    344141,
+    344142,
+    344143,
+    344144,
+    344145,
+    344146,
+    344147,
+    344148,
+    344201,
+    344202,
+    344203,
+    344204,
+    344205,
+    344206,
+    344207,
+    344208,
+    344301,
+    344302,
+    344303,
+    344304,
+    344305,
+    344306,
+    344307,
+    344308,
+    344401,
+    344402,
+    344403,
+    344404,
+    344405,
+    344406,
+    344407,
+    344408
+  ],
+  "all_candidate_seeds_unused": true,
+  "collisions": [],
+  "git_exact_token_hits": 0,
+  "external_result_text_exact_token_hits": 0,
+  "world_simulation_runs_during_audit": 0,
+  "rejected_candidate_families": {
+    "330xxx": {
+      "reason": "exact numeric-token collision in Git authority or external result text",
+      "example": 330956
+    },
+    "331xxx": {
+      "reason": "exact numeric-token collision in Git authority or external result text",
+      "example": 331125
+    },
+    "332xxx": {
+      "reason": "exact numeric-token collision in Git authority or external result text",
+      "example": 332416
+    },
+    "333xxx": {
+      "reason": "exact numeric-token collision in Git authority or external result text",
+      "example": 333450
+    },
+    "334xxx": {
+      "reason": "exact numeric-token collision in Git authority or external result text",
+      "example": 334965
+    },
+    "335xxx": {
+      "reason": "exact numeric-token collision in Git authority or external result text",
+      "example": 335262
+    },
+    "336xxx": {
+      "reason": "exact numeric-token collision in Git authority or external result text",
+      "example": 336728
+    },
+    "337xxx": {
+      "reason": "exact numeric-token collision in Git authority or external result text",
+      "example": 337805
+    },
+    "338xxx": {
+      "reason": "exact numeric-token collision in Git authority or external result text",
+      "example": 338601
+    },
+    "339xxx": {
+      "reason": "exact numeric-token collision in Git authority or external result text",
+      "example": 339280
+    },
+    "340xxx": {
+      "reason": "exact numeric-token collision in Git authority or external result text",
+      "example": 340704
+    },
+    "341xxx": {
+      "reason": "exact numeric-token collision in Git authority or external result text",
+      "example": 341784
+    },
+    "342xxx": {
+      "reason": "exact numeric-token collision in Git authority or external result text",
+      "example": 342551
+    },
+    "343xxx": {
+      "reason": "exact numeric-token collision in Git authority or external result text",
+      "example": 343750
+    }
+  },
+  "selected_family": "344xxx",
+  "notes": "344xxx is the first complete collision-clean six-digit family after retired 329xxx. Candidate capacity is frozen at 24 seeds per panel before any world Simulation; insufficient v2 supply would abandon the family rather than widen a panel."
+}

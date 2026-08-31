@@ -3817,6 +3817,18 @@
         "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-PREREGISTRATION"
       ],
       "next_p0": "PREREGISTER_FRESH_V2_CAPABILITY_QUALIFIED_SAMPLED_POLICY_B0_COLOCALIZATION"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3",
+      "status": "PREREGISTRATION_COMPLETE_FRESH_V2_CAPABILITY_B0_COLOCALIZATION_EXECUTION_SEPARATE_UNIT",
+      "source_doc": "docs/迭代/v0.383_v2_capability_sampled_policy_B0_colocalization资格预注册.md",
+      "decision": "Freeze fresh 344xxx under the qualified v2 structural capability floor and execute only the historical B0 prerequisite science: recurrent primary Selection leverage + exact-heredity contribution + A/B generation>=1 first persistent-write opportunity. Do not execute clone/B2-B4 or interpret support as Selection qualification. Mechanically valid non-support must return to structural/lifecycle co-localization review rather than learning-strength tuning.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3-PREREGISTRATION",
+        "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-RESULT"
+      ],
+      "next_p0": "EXECUTE_FRESH_V2_CAPABILITY_QUALIFIED_SAMPLED_POLICY_B0_COLOCALIZATION"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT",
+  "active_experiment_id": "SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -18051,6 +18051,255 @@
         "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-RESULT"
       ],
       "result_summary": "Formal zero-Simulation v2 audit exactly reproduces historical V3/V4 causal-overlap counts and fresh329 fixed-pool supply P1=42/P2=30. v2 static capability contract is qualified, but direct integrated V5 is not admitted because v2 changes panel inclusion. Next pay only the cheaper fresh v2-qualified primary+heredity+B0 co-localization prerequisite; 329xxx is retired."
+    },
+    {
+      "id": "SUBJECT-NN-V2-CAPABILITY-QUALIFIED-SAMPLED-POLICY-B0-COLOCALIZATION-DIAGNOSTIC-V3",
+      "type": "EXPERIMENT",
+      "status": "TARGET_FROZEN_FRESH_V2_CAPABILITY_B0_COLOCALIZATION_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Test the cheaper co-localization prerequisite under the corrected sampled-policy causal-affordance v2 panel floor before paying any new B2-B4 integrated Selection cost.",
+      "parent_experiment_id": "SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT",
+      "source_doc": "docs/迭代/v0.383_v2_capability_sampled_policy_B0_colocalization资格预注册.md",
+      "stop_conditions": [
+        "344xxx target/source identities are immutable after freeze; no seed/pair/horizon rescue.",
+        "No historical successful pair or structure hash may be reused as a selector.",
+        "No clone, learned-state neutralization, B2, B3 or B4 branch is executed in this study.",
+        "No plasticity step-scale, policy temperature, reproduction capacity/threshold, same-owner B2, latent ownership or correlated mutation change.",
+        "Mechanically valid non-support is a scientific result and does not authorize rerun/resume or pool widening."
+      ],
+      "protocol": {
+        "mode": "fresh-v2-capability-qualified-sampled-policy-primary-heredity-first-write-colocalization-preregistration",
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "target_path": "studies/d1z_subject_vm_sampled_policy_selection_write_colocalization_v3/target.json",
+        "target_identity": "7a80873d947dc1fdcc435fd7af1203175553a26314ca80934dd80b626e7d9419",
+        "target_file_sha256": "4d4992035b612e070302cd17141152a23d51fe2d6b55cfd1a015bee03d33ee92",
+        "source_identity_count": 37,
+        "runtime_baseline_version": "0.265.0",
+        "fresh_seed_family": "344xxx",
+        "rejected_fresh_families": [
+          {
+            "family": "330xxx",
+            "example": 330956
+          },
+          {
+            "family": "331xxx",
+            "example": 331125
+          },
+          {
+            "family": "332xxx",
+            "example": 332416
+          },
+          {
+            "family": "333xxx",
+            "example": 333450
+          },
+          {
+            "family": "334xxx",
+            "example": 334965
+          },
+          {
+            "family": "335xxx",
+            "example": 335262
+          },
+          {
+            "family": "336xxx",
+            "example": 336728
+          },
+          {
+            "family": "337xxx",
+            "example": 337805
+          },
+          {
+            "family": "338xxx",
+            "example": 338601
+          },
+          {
+            "family": "339xxx",
+            "example": 339280
+          },
+          {
+            "family": "340xxx",
+            "example": 340704
+          },
+          {
+            "family": "341xxx",
+            "example": 341784
+          },
+          {
+            "family": "342xxx",
+            "example": 342551
+          },
+          {
+            "family": "343xxx",
+            "example": 343750
+          }
+        ],
+        "fresh_seed_groups": {
+          "P1_structure_candidate_seeds": [
+            344101,
+            344102,
+            344103,
+            344104,
+            344105,
+            344106,
+            344107,
+            344108,
+            344109,
+            344110,
+            344111,
+            344112,
+            344113,
+            344114,
+            344115,
+            344116,
+            344117,
+            344118,
+            344119,
+            344120,
+            344121,
+            344122,
+            344123,
+            344124
+          ],
+          "P2_structure_candidate_seeds": [
+            344125,
+            344126,
+            344127,
+            344128,
+            344129,
+            344130,
+            344131,
+            344132,
+            344133,
+            344134,
+            344135,
+            344136,
+            344137,
+            344138,
+            344139,
+            344140,
+            344141,
+            344142,
+            344143,
+            344144,
+            344145,
+            344146,
+            344147,
+            344148
+          ],
+          "world_seeds": [
+            344201,
+            344202,
+            344203,
+            344204,
+            344205,
+            344206,
+            344207,
+            344208
+          ],
+          "assignment_seeds": [
+            344301,
+            344302,
+            344303,
+            344304,
+            344305,
+            344306,
+            344307,
+            344308
+          ],
+          "replacement_seeds": [
+            344401,
+            344402,
+            344403,
+            344404,
+            344405,
+            344406,
+            344407,
+            344408
+          ]
+        },
+        "structure_panels": {
+          "P1": {
+            "v1_positive_supply": 45,
+            "v2_positive_supply": 32,
+            "selected_count": 24,
+            "selected_unique_hashes": 24,
+            "selected_panel_sha256": "a7334ee47eb9f98f4c75646e2b884c5ba2e533453a69150f3b16f842482f27fd"
+          },
+          "P2": {
+            "v1_positive_supply": 58,
+            "v2_positive_supply": 40,
+            "selected_count": 24,
+            "selected_unique_hashes": 24,
+            "selected_panel_sha256": "286b8eb51cfee8520271e858edfce416a9871b1ca742aa403ac316478487e71f"
+          }
+        },
+        "capability_contract": {
+          "active_schema": "static-sampled-policy-causal-learning-affordance-v2",
+          "historical_schema": "static-policy-learning-affordance-v1",
+          "only_panel_inclusion_change_from_historical_B0_prerequisite": true,
+          "structural_arrays_only": true,
+          "outcome_or_fitness_used_for_structure_selection": false,
+          "pool_widening_authorized": false
+        },
+        "science_contract": {
+          "protocol_exact_B0_science_to_v0354": true,
+          "panels": 2,
+          "structures_per_panel": 24,
+          "pairs_per_panel": 12,
+          "blocks": 8,
+          "assignments": [
+            "A",
+            "B"
+          ],
+          "cells": [
+            "H1",
+            "H0"
+          ],
+          "ticks": 256,
+          "primary": "A/B C_H1 nonzero same sign",
+          "heredity": "A/B DeltaH nonzero and each aligned with C_H1",
+          "B0": "generation>=1 owner-lifetime first actual persistent float32 learned-array mutation on exact H1 treatment structure identity",
+          "B0_pair_recurrence": "A/B each has at least one H1 B0 on either structure side",
+          "write_opportunity_censors_primary": false,
+          "policy_decision_schema": "sampled-categorical-causal-ancestry-score-v1",
+          "feedback_plasticity_eligibility_source_schema": "sampled-policy-decision-v1",
+          "ordinary_feedback_plasticity_unchanged": true,
+          "learner_step_scale_changed": false,
+          "policy_temperature_changed": false,
+          "reproduction_changed": false,
+          "clone_or_neutral_branch": false,
+          "B2_B3_B4_enabled": false,
+          "same_owner_B2_changed": false
+        },
+        "execution_contract": {
+          "arm_count": 32,
+          "max_workers": 16,
+          "max_workers_allowed": [
+            0,
+            16
+          ],
+          "process_isolated": true,
+          "outer_full_fd_detach_required": true,
+          "single_use_result_root": true,
+          "single_use_assessment": true,
+          "partial_resume_or_rerun": false
+        },
+        "prefreeze": {
+          "tests_passed": 30,
+          "tests_failed": 0,
+          "target_verify_passed": true,
+          "deterministic_target_rebuild_exact": true,
+          "result_root_absent": true,
+          "log_dir_absent": true
+        },
+        "selection_qualification": false,
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "direct_integrated_V5_authorized": false,
+        "next_p0": "EXECUTE_FRESH_V2_CAPABILITY_QUALIFIED_SAMPLED_POLICY_B0_COLOCALIZATION"
+      }
     }
   ]
 }
