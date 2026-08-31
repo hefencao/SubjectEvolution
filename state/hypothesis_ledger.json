@@ -4124,13 +4124,13 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_REPAIRED_CLONE_BOUNDARY_FRESH_INTEGRATED_SELECTION_SOURCE_REVIEW_REQUIRED",
+      "status": "ACTIVE_GENERIC_TRUSTED_CLONE_LEGACY_E5_PARITY_REPAIR_REQUIRED",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "B0_OPPORTUNITY_NOT_CURRENT_BLOCKER_PARITY_REPAIRED_FRESH_REVIEW_NEXT",
+          "status": "B0_OPPORTUNITY_NOT_CURRENT_BLOCKER_GENERIC_CLONE_PARITY_REPAIR_REQUIRED",
           "statement": "V3 had 34 anchored B0 branches; current blocker is trusted-clone exact-continuation, not lack of first-write opportunity.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4196,14 +4196,15 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PREREGISTRATION",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PANEL",
             "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-AUDIT",
-            "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR"
+            "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR",
+            "EVID-SUBJECT-NN-FUTURE-CAUSAL-TRANSIENT-EXACT-CONTINUATION-AUDIT"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "SAME_OWNER_B2_UNCHANGED_CLONE_PARITY_REPAIR_FULL_VALIDATED",
+          "status": "SAME_OWNER_B2_UNCHANGED_LEGACY_E5_GAP_ISOLATED_FROM_INTEGRATED_V3",
           "statement": "The repeated cross-owner manifestation cannot diagnose causal ownership because the neutral clone can silently lose next-activation candidate residual state while the checkpoint hash false-passes. No evidence currently requires broadening same-owner B2.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4267,14 +4268,15 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PREREGISTRATION",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PANEL",
             "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-AUDIT",
-            "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR"
+            "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR",
+            "EVID-SUBJECT-NN-FUTURE-CAUSAL-TRANSIENT-EXACT-CONTINUATION-AUDIT"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "VALUE_NEUTRAL_CLONE_PARITY_REPAIR_FULL_VALIDATED_NO_VALUE_CHANGE",
+          "status": "VALUE_NEUTRAL_GENERIC_CLONE_PARITY_GAP_NO_VALUE_CHANGE",
           "statement": "The confirmed defect is state-transport parity, not missing reward/value semantics.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4338,14 +4340,15 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PREREGISTRATION",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PANEL",
             "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-AUDIT",
-            "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR"
+            "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR",
+            "EVID-SUBJECT-NN-FUTURE-CAUSAL-TRANSIENT-EXACT-CONTINUATION-AUDIT"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_HOLD_REPAIRED_CLONE_BOUNDARY_FRESH_REVIEW_REQUIRED",
+          "status": "SELECTION_HOLD_KNOWN_GENERIC_TRUSTED_CLONE_LEGACY_E5_PARITY_GAP",
           "statement": "Selection remains HOLD because v0.372 branch causal boundaries are mechanically invalid before B2-B4 interpretation.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4412,14 +4415,15 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PREREGISTRATION",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PANEL",
             "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-AUDIT",
-            "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR"
+            "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR",
+            "EVID-SUBJECT-NN-FUTURE-CAUSAL-TRANSIENT-EXACT-CONTINUATION-AUDIT"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "CLONE_PARITY_REPAIR_FULL_VALIDATED_FRESH_CAUSAL_IDENTIFIABILITY_REVIEW_REQUIRED",
+          "status": "GENERIC_FUTURE_CAUSAL_TRANSIENT_PARITY_GAP_IDENTIFIED_REPAIR_REQUIRED",
           "statement": "Identifiability blocker is now a concrete one-shot candidate-residual omission from clone/checkpoint continuation semantics; repair and validate before any fresh Selection target.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4483,7 +4487,8 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PREREGISTRATION",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V3-PANEL",
             "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-AUDIT",
-            "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR"
+            "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR",
+            "EVID-SUBJECT-NN-FUTURE-CAUSAL-TRANSIENT-EXACT-CONTINUATION-AUDIT"
           ],
           "next_experiment_ids": []
         }

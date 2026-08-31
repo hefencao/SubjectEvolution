@@ -7126,6 +7126,36 @@
       "full_validation_shard_count": 5,
       "full_validation_nonzero_batch_count": 0,
       "full_validation_timeout_count": 0
+    },
+    {
+      "id": "EVID-SUBJECT-NN-FUTURE-CAUSAL-TRANSIENT-EXACT-CONTINUATION-AUDIT",
+      "experiment_id": "SUBJECT-NN-FUTURE-CAUSAL-TRANSIENT-EXACT-CONTINUATION-AUDIT",
+      "evidence_class": "CONTRACT_REVIEW",
+      "status": "LEGACY_E5_FUTURE_CAUSAL_CLONE_CHECKPOINT_PARITY_GAP_CONFIRMED_ZERO_SIM",
+      "source_doc": "docs/迭代/v0.375_repaired_clone_boundary_future_causal_transient_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "subject_vm_init_field_count": 65,
+      "simulation_init_field_count": 112,
+      "legacy_pending_field": "_staged_emission_carriers",
+      "source_pending_before_clone": true,
+      "snapshot_preserves_pending": false,
+      "clone_preserves_pending": false,
+      "restore_preserves_pending": false,
+      "source_next_activation_support_nonzero_count": 1,
+      "clone_next_activation_support_is_none": true,
+      "legacy_carrier_accounting_preserved": false,
+      "legacy_scheduling_accounting_preserved": false,
+      "integrated_v3_E6_disabled": true,
+      "v0372_reinterpretation_authorized": false,
+      "same_owner_B2_preserved": true,
+      "selection_qualification": false,
+      "artifacts": [
+        "docs/迭代/v0.375_repaired_clone_boundary_future_causal_transient_source-first审查.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR"
+      ]
     }
   ]
 }

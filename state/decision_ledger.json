@@ -3720,6 +3720,18 @@
         "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-AUDIT"
       ],
       "next_p0": "REVIEW_FRESH_INTEGRATED_SELECTION_AFTER_CANDIDATE_RESIDUAL_CLONE_PARITY_REPAIR"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-FUTURE-CAUSAL-TRANSIENT-EXACT-CONTINUATION-AUDIT",
+      "experiment_id": "SUBJECT-NN-FUTURE-CAUSAL-TRANSIENT-EXACT-CONTINUATION-AUDIT",
+      "status": "SOURCE_AUDIT_COMPLETE_LEGACY_E5_CLONE_CHECKPOINT_PARITY_REPAIR_NEXT",
+      "source_doc": "docs/迭代/v0.375_repaired_clone_boundary_future_causal_transient_source-first审查.md",
+      "decision": "Do not spend a fresh 32-arm integrated Selection family while a newly confirmed, still-supported future-causal legacy E5 carrier remains outside trusted clone/checkpoint semantics. Repair runtime v25->v26 to preserve legacy staged emission carrier plus carrier/scheduling cumulative accounting across snapshot/restore/clone, with v25 backward defaults, owned arrays, one-shot support parity, existing candidate-residual/lifecycle compatibility, engineering epoch 0.265.0 and impact-required FULL. This gap is unreachable in v0.372 because E6 was disabled, so 320xxx and same-owner B2 are not reinterpreted.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-FUTURE-CAUSAL-TRANSIENT-EXACT-CONTINUATION-AUDIT",
+        "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR"
+      ],
+      "next_p0": "REPAIR_SUBJECT_VM_LEGACY_EMISSION_CARRIER_CLONE_CHECKPOINT_PARITY"
     }
   ]
 }

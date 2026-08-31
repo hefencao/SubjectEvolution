@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR",
+  "active_experiment_id": "SUBJECT-NN-FUTURE-CAUSAL-TRANSIENT-EXACT-CONTINUATION-AUDIT",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -16858,6 +16858,130 @@
         "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR"
       ],
       "result_summary": "v0.374 implements and FULL-validates the v0.373-admitted candidate-residual exact-continuation repair. SubjectVM runtime schema v25 persists/restores/clones pending and last-staged residual batches with owned arrays; v24 legacy absence restores None while v24 E6 lifecycle pending remains compatible. Pre-repair direct regressions fail 2/2; post-repair direct 3/3 and focused suite 30/30 pass. Impact-required bounded core FULL passes 60/60 batches across 277 core files, 5 shards, with 0 nonzero batches and 0 timeouts (source fingerprint 3135938a...). No candidate semantics/B2/Selection/ownership change; next is a separate zero-Simulation fresh integrated Selection source review."
+    },
+    {
+      "id": "SUBJECT-NN-FUTURE-CAUSAL-TRANSIENT-EXACT-CONTINUATION-AUDIT",
+      "type": "CONTRACT_AUDIT",
+      "status": "COMPLETE_SOURCE_AUDIT_LEGACY_E5_CLONE_CHECKPOINT_PARITY_GAP_REPAIR_REQUIRED",
+      "evidence_class": "CONTRACT_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Zero-Simulation future-causal transient inventory after v0.374. Confirm whether any still-supported cross-activation state remains outside trusted SubjectVM clone/checkpoint semantics before spending another fresh integrated Selection panel.",
+      "parent_experiment_id": "SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR",
+      "source_doc": "docs/迭代/v0.375_repaired_clone_boundary_future_causal_transient_source-first审查.md",
+      "stop_conditions": [
+        "Simulation runs=0 and Simulation.step calls=0; no fresh target is created or executed.",
+        "Do not reinterpret or reassess frozen 320xxx.",
+        "Do not relax same-owner B2 or admit cross-owner/latent ownership.",
+        "Do not modify shared runtime in this source-audit unit; any parity repair is separate."
+      ],
+      "support_conditions": [
+        "Authority chain through v0.374 re-read before candidate classification.",
+        "Static inventory covers 65 SubjectVMRuntime init fields and 112 Simulation init fields, then filters for future-causal cross-boundary state.",
+        "Legacy E5 _staged_emission_carriers remains a valid default-off path under core tests and config validation.",
+        "Direct no-Simulation runtime fixture shows source pending=True while snapshot omits payload and clone/restore pending=None.",
+        "Production activate handoff shows source receives one nonzero emission support while clone receives None.",
+        "Integrated V3 has E6 binding/consumption disabled, so this new generic gap does not retrospectively explain 320xxx."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ],
+      "protocol": {
+        "mode": "zero-simulation-future-causal-transient-exact-continuation-inventory",
+        "simulation_runs_authorized": 0,
+        "simulation_step_calls": 0,
+        "historical_320xxx_rerun_or_reassessment_authorized": false,
+        "shared_runtime_change": false,
+        "new_runtime_mechanism_authorized": false,
+        "same_owner_B2_preserved": true,
+        "cross_owner_mediation_admitted": false,
+        "latent_ownership_mechanism_authorized": false,
+        "correlated_mutation_mechanism_authorized": false,
+        "inventory": {
+          "subject_vm_init_field_count": 65,
+          "simulation_init_field_count": 112,
+          "candidate_residual_v25": "PRESERVED",
+          "emission_carrier_lifecycle": "PRESERVED",
+          "carried_recall_request": "PRESERVED",
+          "partial_activation_metadata": "FAIL_CLOSED_NOT_SERIALIZED",
+          "canonical_decision_ancestry": "DIAGNOSTIC_ONLY_NO_FUTURE_READ",
+          "simulation_remaining_candidates": "RECONSTRUCTED_OPERATIONAL_OR_SAME_STEP",
+          "legacy_emission_carrier": "CONFIRMED_GAP"
+        },
+        "legacy_e5_gap": {
+          "field": "_staged_emission_carriers",
+          "config_reachable": true,
+          "lifecycle_schema_required": false,
+          "next_activation_reads": true,
+          "one_shot_consumption": true,
+          "snapshot_preserves_pending": false,
+          "clone_preserves_pending": false,
+          "restore_preserves_pending": false,
+          "source_pending_before_clone": true,
+          "clone_pending_before_activation": false,
+          "restore_pending_before_activation": false,
+          "source_next_activation_support_nonzero_count": 1,
+          "clone_next_activation_support_is_none": true,
+          "source_accounting_after_consumption": {
+            "staged_batches": 1,
+            "staged_rows": 1,
+            "consumed_batches": 1,
+            "consumed_rows": 1
+          },
+          "clone_accounting_after_activation": {
+            "staged_batches": 0,
+            "staged_rows": 0,
+            "consumed_batches": 0,
+            "consumed_rows": 0
+          }
+        },
+        "accounting_gap": {
+          "emission_carrier_accounting_checkpointed": false,
+          "emission_credit_scheduling_accounting_checkpointed": false,
+          "future_neural_control": false,
+          "existing_probe_observer_state": true,
+          "repair_together_with_legacy_pending": true
+        },
+        "integrated_v3_isolation": {
+          "emission_credit_binding_enabled": false,
+          "emission_carrier_consumption_enabled": false,
+          "E6_binding_or_consumption_enabled": false,
+          "new_gap_reachable_in_v0372": false,
+          "v0372_reinterpretation_authorized": false
+        },
+        "candidate_verdicts": {
+          "C0_PREREGISTER_FRESH_INTEGRATED_V4_NOW": "REJECTED_KNOWN_SUPPORTED_TRUSTED_CLONE_GAP",
+          "C1_DEPRECATE_OR_DELETE_LEGACY_E5": "REJECTED_CAPABILITY_CHANGE_NOT_PARITY_REPAIR",
+          "C2_PRESERVE_PENDING_ONLY": "REJECTED_ACCOUNTING_CONTINUATION_STILL_DRIFTS",
+          "C3_SHARED_RUNTIME_LEGACY_E5_PARITY_REPAIR": "ADMITTED_NEXT_ENGINEERING_UNIT"
+        },
+        "repair_contract": {
+          "runtime_schema_before": "se-subject-vm-runtime-v25",
+          "runtime_schema_after": "se-subject-vm-runtime-v26",
+          "engineering_version_before": "0.264.0",
+          "engineering_version_after": "0.265.0",
+          "preserve_legacy_pending": true,
+          "preserve_emission_carrier_accounting": true,
+          "preserve_emission_credit_scheduling_accounting": true,
+          "v25_and_older_missing_payload_restore_none_and_zero": true,
+          "owned_array_copy_required": true,
+          "candidate_residual_v25_compatibility_required": true,
+          "lifecycle_v24_v25_compatibility_required": true,
+          "one_shot_support_parity_regression_required": true,
+          "shared_runtime_full_validation_required": true,
+          "study_or_B2_change_authorized": false
+        },
+        "selection_gate_status": "HOLD_KNOWN_GENERIC_TRUSTED_CLONE_LEGACY_E5_PARITY_GAP",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "REPAIR_SUBJECT_VM_LEGACY_EMISSION_CARRIER_CLONE_CHECKPOINT_PARITY"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-FUTURE-CAUSAL-TRANSIENT-EXACT-CONTINUATION-AUDIT"
+      ],
+      "result_summary": "Zero-Simulation future-causal transient inventory finds one additional supported generic exact-continuation defect: legacy E5 _staged_emission_carriers is consumed by the next SubjectVM activation but omitted from v25 snapshot/restore/clone; legacy carrier and scheduling accounting also reset across branch/replay. Direct production activation capture shows source receives one nonzero support while clone receives None. Integrated V3 explicitly disables E6, so this does not reinterpret 320xxx or B2. Admit a separate v26/0.265.0 parity repair before fresh integrated Selection."
     }
   ]
 }
