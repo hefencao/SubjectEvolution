@@ -4124,13 +4124,13 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_REPAIRED_CLONE_BOUNDARY_FRESH_INTEGRATED_V4_PREREGISTRATION_ADMITTED",
+      "status": "ACTIVE_FRESH_REPAIRED_CLONE_BOUNDARY_V4_TARGET_FROZEN_EXECUTION_PENDING",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "B0_OPPORTUNITY_NOT_CURRENT_BLOCKER_REPAIRED_BOUNDARY_V4_PREREG_ADMITTED",
+          "status": "B0_OPPORTUNITY_NOT_CURRENT_BLOCKER_FRESH_V4_EXECUTION_PENDING",
           "statement": "V3 had 34 anchored B0 branches; current blocker is trusted-clone exact-continuation, not lack of first-write opportunity.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4199,14 +4199,15 @@
             "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR",
             "EVID-SUBJECT-NN-FUTURE-CAUSAL-TRANSIENT-EXACT-CONTINUATION-AUDIT",
             "EVID-SUBJECT-NN-LEGACY-EMISSION-CARRIER-CLONE-CHECKPOINT-PARITY-REPAIR",
-            "EVID-SUBJECT-NN-REPAIRED-CLONE-BOUNDARY-FRESH-INTEGRATED-SELECTION-REVIEW"
+            "EVID-SUBJECT-NN-REPAIRED-CLONE-BOUNDARY-FRESH-INTEGRATED-SELECTION-REVIEW",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "SAME_OWNER_B2_UNCHANGED_REPAIRED_BOUNDARY_V4_PREREG_ADMITTED",
+          "status": "SAME_OWNER_B2_UNCHANGED_FRESH_REPAIRED_BOUNDARY_V4_EXECUTION_PENDING",
           "statement": "The repeated cross-owner manifestation cannot diagnose causal ownership because the neutral clone can silently lose next-activation candidate residual state while the checkpoint hash false-passes. No evidence currently requires broadening same-owner B2.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4273,14 +4274,15 @@
             "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR",
             "EVID-SUBJECT-NN-FUTURE-CAUSAL-TRANSIENT-EXACT-CONTINUATION-AUDIT",
             "EVID-SUBJECT-NN-LEGACY-EMISSION-CARRIER-CLONE-CHECKPOINT-PARITY-REPAIR",
-            "EVID-SUBJECT-NN-REPAIRED-CLONE-BOUNDARY-FRESH-INTEGRATED-SELECTION-REVIEW"
+            "EVID-SUBJECT-NN-REPAIRED-CLONE-BOUNDARY-FRESH-INTEGRATED-SELECTION-REVIEW",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "VALUE_NEUTRAL_REPAIRED_BOUNDARY_V4_PREREG_NO_VALUE_CHANGE",
+          "status": "VALUE_NEUTRAL_FRESH_V4_PREREG_NO_VALUE_CHANGE",
           "statement": "The confirmed defect is state-transport parity, not missing reward/value semantics.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4347,14 +4349,15 @@
             "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR",
             "EVID-SUBJECT-NN-FUTURE-CAUSAL-TRANSIENT-EXACT-CONTINUATION-AUDIT",
             "EVID-SUBJECT-NN-LEGACY-EMISSION-CARRIER-CLONE-CHECKPOINT-PARITY-REPAIR",
-            "EVID-SUBJECT-NN-REPAIRED-CLONE-BOUNDARY-FRESH-INTEGRATED-SELECTION-REVIEW"
+            "EVID-SUBJECT-NN-REPAIRED-CLONE-BOUNDARY-FRESH-INTEGRATED-SELECTION-REVIEW",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_HOLD_FRESH_INTEGRATED_V4_PREREGISTRATION_ADMITTED",
+          "status": "SELECTION_HOLD_FRESH_REPAIRED_BOUNDARY_V4_EXECUTION_PENDING",
           "statement": "Selection remains HOLD because v0.372 branch causal boundaries are mechanically invalid before B2-B4 interpretation.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4424,14 +4427,15 @@
             "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR",
             "EVID-SUBJECT-NN-FUTURE-CAUSAL-TRANSIENT-EXACT-CONTINUATION-AUDIT",
             "EVID-SUBJECT-NN-LEGACY-EMISSION-CARRIER-CLONE-CHECKPOINT-PARITY-REPAIR",
-            "EVID-SUBJECT-NN-REPAIRED-CLONE-BOUNDARY-FRESH-INTEGRATED-SELECTION-REVIEW"
+            "EVID-SUBJECT-NN-REPAIRED-CLONE-BOUNDARY-FRESH-INTEGRATED-SELECTION-REVIEW",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "KNOWN_CLONE_PARITY_DEFECTS_REPAIRED_V4_PREFLIGHT_REQUIRED",
+          "status": "REPAIRED_CLONE_PREFLIGHT_PASSED_FRESH_V4_EXECUTION_PENDING",
           "statement": "Identifiability blocker is now a concrete one-shot candidate-residual omission from clone/checkpoint continuation semantics; repair and validate before any fresh Selection target.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4498,12 +4502,13 @@
             "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR",
             "EVID-SUBJECT-NN-FUTURE-CAUSAL-TRANSIENT-EXACT-CONTINUATION-AUDIT",
             "EVID-SUBJECT-NN-LEGACY-EMISSION-CARRIER-CLONE-CHECKPOINT-PARITY-REPAIR",
-            "EVID-SUBJECT-NN-REPAIRED-CLONE-BOUNDARY-FRESH-INTEGRATED-SELECTION-REVIEW"
+            "EVID-SUBJECT-NN-REPAIRED-CLONE-BOUNDARY-FRESH-INTEGRATED-SELECTION-REVIEW",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         }
       ],
-      "note": "v0.377 confirms at zero Simulation that v0.374/v0.376 repaired fields now flow through the existing full semantic hash and a four-test exact-continuation slice passes 4/4. No remaining identified mechanical discriminator warrants another diagnostic lineage before a fresh protocol-exact V4. Selection remains HOLD; same-owner B2 is unchanged."
+      "note": "v0.378 freezes a fresh 323xxx protocol-exact integrated V4 target on runtime v26 after 38/38 V4, 36/36 parent V3 and 4/4 repaired-clone continuation preflight. No Simulation has run. Selection remains HOLD and same-owner B2 is unchanged until the separate single-use formal execution."
     }
   ],
   "mechanism_proposals": [

@@ -7219,6 +7219,57 @@
         "EVID-SUBJECT-NN-LEGACY-EMISSION-CARRIER-CLONE-CHECKPOINT-PARITY-REPAIR",
         "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PREREGISTRATION",
+      "experiment_id": "SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4",
+      "evidence_class": "PREREGISTRATION",
+      "status": "FROZEN_FRESH_REPAIRED_CLONE_BOUNDARY_V4_NO_EXECUTION",
+      "source_doc": "docs/迭代/v0.378_fresh_integrated_B2_B4_v4_repaired_clone_preflight预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "target_path": "studies/d1z_subject_vm_sampled_policy_selection_integrated_v4/target.json",
+      "target_identity": "4d781b063e19e2f6234c615492644346937431f52c3e584a5b652e2c453ae5da",
+      "target_file_sha256": "74a0612cb8f48457964ccae89cde012d17f0a330e272b50ac892e2037b52b6fb",
+      "source_identity_count": 66,
+      "fresh_seed_family": "323xxx",
+      "P1_static_positive_supply": 74,
+      "P1_selected_panel_sha256": "2d17bd7cda1362e27398782c16df4aaa2f4fa605116e1b9b3aeede3dd31c3965",
+      "P2_static_positive_supply": 44,
+      "P2_selected_panel_sha256": "bbfbb2fd1e0aa619dadab0d2a950b2a7fb18aa418cd9fcc7ce44bf946f97fcc8",
+      "v4_tests_passed": 38,
+      "parent_v3_tests_passed": 36,
+      "repaired_clone_exact_continuation_tests_passed": 4,
+      "runtime_schema": "se-subject-vm-runtime-v26",
+      "arm_count": 32,
+      "panel_ticks": 256,
+      "same_owner_B2_preserved": true,
+      "stateless_rng_sidecar_admitted": true,
+      "persistent_categorical_trace_writer_admitted": false,
+      "recomputed_action_exact_match_required": true,
+      "full_fd_detached_controller_required": true,
+      "formal_max_workers": 16,
+      "transport_scientific_identity": false,
+      "historical_152xxx_reuse": false,
+      "historical_318xxx_reuse": false,
+      "historical_320xxx_reuse": false,
+      "shared_runtime_change": false,
+      "selection_qualification": false,
+      "baseline_promotion_authorized": false,
+      "cross_owner_mediation_admitted": false,
+      "latent_ownership_implementation_authorized": false,
+      "correlated_mutation_implementation_authorized": false,
+      "artifacts": [
+        "docs/迭代/v0.378_fresh_integrated_B2_B4_v4_repaired_clone_preflight预注册.md",
+        "studies/d1z_subject_vm_sampled_policy_selection_integrated_v4/target.json",
+        "studies/d1z_subject_vm_sampled_policy_selection_integrated_v4/fresh_seed_audit.json",
+        "studies/d1z_subject_vm_sampled_policy_selection_integrated_v4/LOCAL_RUN_COMMANDS.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-REPAIRED-CLONE-BOUNDARY-FRESH-INTEGRATED-SELECTION-REVIEW",
+        "EVID-SUBJECT-NN-LEGACY-EMISSION-CARRIER-CLONE-CHECKPOINT-PARITY-REPAIR",
+        "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR"
+      ]
     }
   ]
 }
