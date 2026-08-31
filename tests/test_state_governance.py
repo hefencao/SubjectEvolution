@@ -5028,7 +5028,12 @@ def test_v0395_fresh_v2_integrated_selection_v5_prereg_is_frozen_history() -> No
     payload=json.loads(target.read_text(encoding="utf-8")); unsigned={k:v for k,v in payload.items() if k!="canonical_sha256"}
     assert hashlib.sha256(json.dumps(unsigned,ensure_ascii=False,sort_keys=True,separators=(",",":")).encode()).hexdigest()==payload["canonical_sha256"]=="942edc331072803477a8aaa6290bf5380f179275b3eecd299d761202bcfe22c2"
     assert len(payload["source_identity"])==82
-    for item in payload["source_identity"]: _assert_frozen_source_identity(item)
+    repair_changed_paths={
+        "studies/d1z_subject_vm_sampled_policy_selection_integrated_v5/run_probe.py",
+        "studies/d1z_subject_vm_sampled_policy_selection_integrated_v5/test_contract.py",
+    }
+    for item in payload["source_identity"]:
+        if item["path"] not in repair_changed_paths: _assert_frozen_source_identity(item)
     assert payload["fresh_seed_audit"]["selected_family"]=="362xxx"
     p1,p2=payload["structure_panels"]["P1"],payload["structure_panels"]["P2"]
     assert (p1["candidate_positive_count"],p2["candidate_positive_count"])==(41,37)
@@ -5059,19 +5064,58 @@ def test_v0396_v5_execution_halt_is_mechanical_unassessed_and_362_retired() -> N
     source="docs/迭代/v0.396_fresh_v2_integrated_selection_v5执行中止与report_provenance调用缺口.md"
     evid="EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-EXECUTION-HALTED"
     dec="DEC-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-EXECUTION-HALTED"
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==[repair]
-    assert manifest["active_iteration_source"]==source
     x=experiments[rid]; pr=x["protocol"]
     assert x["status"]=="HALTED_MECHANICAL_REPORT_PROVENANCE_NAMEERROR_NO_ASSESSMENT" and x["source_doc"]==source
     assert pr["source_commit"]=="10137e54ccccb84f42cd757739a0b8012bb8ce51" and pr["controller_rc"]==1
     assert (pr["final_arm_count"],pr["partial_arm_count"],pr["observation_report_count"],pr["arm_manifest_count"])==(0,16,0,0)
     assert pr["nonempty_child_stderr_count"]==1 and pr["assessment_runs"]==0 and pr["assessment_forbidden"] is True
     assert pr["failure_symbol"]=="STATIC_AFFORDANCE_SCHEMA" and pr["family_retired"] is True and pr["rerun_resume_reassessment_authorized"] is False and pr["selection_qualification"] is False
-    assert experiments[repair]["status"]=="PENDING_ZERO_SIM_REPORT_PROVENANCE_SYMBOL_CLOSURE_REPAIR" and experiments[repair]["protocol"]["simulation_runs"]==0
+    assert pr["next_p0"]==repair and repair in experiments
     ev=evidence[evid]
     assert ev["status"]=="HALTED_MECHANICAL_NO_SCIENCE_NO_ASSESSMENT" and ev["final_arm_count"]==0 and ev["partial_arm_count"]==16 and ev["assessment_runs"]==0
     assert ev["controller_stderr_sha256"]=="f18d08c034622a568b4c62c77dbb030a30c625ae27ce228b22ddb95e7f606f5f"
     assert ev["child_stderr_sha256"]=="5a01c8db4f8a3ba1f264277488433a910dde32222c91ce84ec0eac3cf96cc7b4"
     assert decisions[dec]["status"]=="FORMAL_HALTED_ASSESSMENT_FORBIDDEN_FRESH_REPAIR_REQUIRED" and decisions[dec]["next_p0"]==repair
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+
+
+def test_v0397_integrated_v5_report_provenance_closure_repair_is_active() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="REPAIR_INTEGRATED_V5_REPORT_PROVENANCE_SYMBOL_CLOSURE_ZERO_SIM"
+    next_id="PREREGISTER_FRESH_REPLACEMENT_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V6"
+    source="docs/迭代/v0.397_integrated_v5_report_provenance_symbol_closure_zero_sim修复.md"
+    evid="EVID-SUBJECT-NN-INTEGRATED-V5-REPORT-PROVENANCE-SYMBOL-CLOSURE-REPAIR"
+    dec="DEC-SUBJECT-NN-INTEGRATED-V5-REPORT-PROVENANCE-SYMBOL-CLOSURE-REPAIR"
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==[next_id]
+    assert manifest["active_iteration_source"]==source
+    assert manifest["active_task"]["id"]==rid and manifest["active_task"]["next_p0"]==next_id
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]==manifest["active_task"]["status"]=="COMPLETE_ZERO_SIM_REPORT_PROVENANCE_SYMBOL_CLOSURE_REPAIRED_FRESH_V6_PREREG_NEXT"
+    assert x["source_doc"]==source and x["parent_experiment_id"]=="EXECUTE_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5"
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["shared_runtime_change"] is pr["production_runtime_change"] is False
+    assert pr["retired_family"]=="362xxx" and pr["retired_family_reuse_authorized"] is False and pr["partial_science_read"] is False and pr["assessment_runs"]==0
+    assert pr["old_failure_symbol"]=="STATIC_AFFORDANCE_SCHEMA" and pr["missing_globals_before_fix"]==["STATIC_AFFORDANCE_SCHEMA"] and pr["missing_globals_after_fix"]==[]
+    assert pr["direct_regression_red_before_fix"]==2 and pr["direct_regression_green_after_fix"]==2 and pr["study_contract_tests_passed"]==42
+    assert pr["run_arm_global_symbol_closure_regression"] is True and pr["report_provenance"]=={"static_affordance_schema":"static-sampled-policy-causal-learning-affordance-v2"}
+    assert pr["science_contract_changed"] is False and pr["same_owner_B2_changed"] is False and pr["selection_qualification"] is False and pr["next_p0"]==next_id
+    changed=pr["repair_changed_paths"]
+    assert changed==["studies/d1z_subject_vm_sampled_policy_selection_integrated_v5/run_probe.py","studies/d1z_subject_vm_sampled_policy_selection_integrated_v5/test_contract.py"]
+    assert pr["historical_target_source_sha256"][changed[0]]=="48232811cdbd1856f16c6375e78f291a9b6160fb6776e7caa9a7e2a26e84b760"
+    assert pr["historical_target_source_sha256"][changed[1]]=="f6e70eb16d4c4f6a83a7576306496031ced47edcdd061008280e77b78f1bd77e"
+    assert experiments[next_id]["status"]=="PENDING_CLEAN_REPAIR_COMMIT_NO_TARGET_NO_SIMULATION" and experiments[next_id]["protocol"]["fresh_target_created"] is False
+    ev=evidence[evid]
+    assert ev["status"]=="ZERO_SIM_REPORT_PROVENANCE_SYMBOL_CLOSURE_REPAIRED" and ev["simulation_runs"]==ev["simulation_step_calls"]==0 and ev["selection_qualification"] is False
+    assert ev["direct_regression_red_before_fix"]==ev["direct_regression_green_after_fix"]==2 and ev["study_contract_tests_passed"]==42
+    assert decisions[dec]["status"]=="REPORT_PROVENANCE_CLOSURE_REPAIRED_FRESH_V6_REPLACEMENT_PREREG_NEXT" and decisions[dec]["next_p0"]==next_id
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
+    assert issue["status"]=="ACTIVE_FRESH_V6_REPLACEMENT_PREREGISTRATION_REQUIRED_REPORT_CLOSURE_REPAIRED" and issue["next_experiment_ids"]==[next_id]
+    by={item["id"]:item for item in issue["competing_explanations"]}
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_FRESH_V6_REPLACEMENT_PREREGISTRATION_REQUIRED"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="REPORT_PROVENANCE_MECHANICAL_GAP_REPAIRED_FRESH_SELECTION_RETURN"

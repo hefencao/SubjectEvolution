@@ -359,3 +359,20 @@ def test_repaired_clone_exact_continuation_regression_slice_is_green_zero_sim():
     result=subprocess.run([sys.executable,'-m','pytest','-q',*tests],cwd=PROJECT,text=True,capture_output=True,check=False)
     assert result.returncode==0, result.stdout+'\n'+result.stderr
     assert '4 passed' in result.stdout
+
+def test_run_arm_global_symbol_closure_zero_sim():
+    import builtins
+    import dis
+    import importlib.util as _iu
+    spec=_iu.spec_from_file_location('v5_probe_global_closure',STUDY/'run_probe.py'); assert spec and spec.loader
+    m=_iu.module_from_spec(spec); spec.loader.exec_module(m)
+    loaded={ins.argval for ins in dis.get_instructions(m.run_arm) if ins.opname=='LOAD_GLOBAL'}
+    missing=sorted(name for name in loaded if name not in vars(m) and not hasattr(builtins,name))
+    assert missing==[]
+
+
+def test_report_provenance_v2_schema_zero_sim():
+    import importlib.util as _iu
+    spec=_iu.spec_from_file_location('v5_probe_report_provenance',STUDY/'run_probe.py'); assert spec and spec.loader
+    m=_iu.module_from_spec(spec); spec.loader.exec_module(m)
+    assert m._report_provenance()=={'static_affordance_schema':'static-sampled-policy-causal-learning-affordance-v2'}

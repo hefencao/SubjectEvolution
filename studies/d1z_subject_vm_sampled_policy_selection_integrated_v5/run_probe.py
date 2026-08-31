@@ -33,7 +33,7 @@ from contract import (
     PANEL_TICKS, POLICY_DECISION_ELIGIBILITY_SCHEMA, FEEDBACK_PLASTICITY_ELIGIBILITY_SOURCE_SCHEMA, PREINTENT_ENTITY_ARRAY_FIELDS, PREINTENT_ENTITY_SCALAR_FIELDS,
     PREINTENT_EXCLUDED_ENTITY_COGNITIVE_FIELDS, PREINTENT_OPTIONAL_ENTITY_ARRAY_FIELDS,
     PREINTENT_PROJECTION_SCHEMA, PREINTENT_SOCIAL_ARRAY_FIELDS, PREINTENT_SOCIAL_SCALAR_FIELDS,
-    RESULT_SUBDIR, STATIC, THOUGHT_EVENT_CAPACITY, THOUGHT_EVENT_RETENTION_TICKS,
+    RESULT_SUBDIR, STATIC, STATIC_AFFORDANCE_SCHEMA, THOUGHT_EVENT_CAPACITY, THOUGHT_EVENT_RETENTION_TICKS,
     block_by_id, heredity_on, materialize_panel_arrays, mediation_pair_ordinals_for_arm,
     panel_descriptor_sha, selected_panel_descriptors, structure_pairs, verify_target, differing_intent_owners,
 )
@@ -49,6 +49,10 @@ LEARNED_ARRAYS = ("node_learned_bias_delta", "edge_learned_forward_gate_delta")
 EPS = 1e-12
 CAPTURE_L1_RTOL = 1e-5
 CAPTURE_L1_ATOL = 1e-7
+
+
+def _report_provenance() -> dict[str, Any]:
+    return {"static_affordance_schema": STATIC_AFFORDANCE_SCHEMA}
 
 
 def _close_sim(sim: Any | None) -> None:
@@ -890,7 +894,7 @@ def run_arm(*, target: Path, result_root: Path, block_id: str, assignment: str, 
             "assignment": assignment, "cell": cell, "learning_writes_enabled": True, "parent_structure_identity_heredity_enabled": heredity_on(cell),
             "ticks_recorded": PANEL_TICKS, "world_identity_sha256": world_sha,
             "structure_panel_sha256": panel_sha, "structure_panel_descriptor_sha256": descriptor_sha, "structure_hash_by_index": {str(i): h for i, h in enumerate(panel_hashes)},
-            "initial_static_policy_learning_affordance_all": all(initial_static), "static_affordance_schema": STATIC_AFFORDANCE_SCHEMA,
+            "initial_static_policy_learning_affordance_all": all(initial_static), **_report_provenance(),
             "treatment_structure_index_by_lineage": treatment_by_lineage, "assignment_indices": perm, "reciprocal_assignment_integrity": reciprocal_ok(aperm, bperm),
             "designated_mediation_pair_ordinals": mediation_pair_ordinals_for_arm(block_id, assignment) if cell == "H1" else [], "mediation_branches": mediation_branches,
             "descendant_parent_births_by_treatment_structure_index": dict(sorted(desc.items(), key=lambda x: int(x[0]))),

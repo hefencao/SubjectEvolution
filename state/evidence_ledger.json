@@ -7911,6 +7911,49 @@
       "parent_evidence_ids": [
         "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-PREREGISTRATION"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-INTEGRATED-V5-REPORT-PROVENANCE-SYMBOL-CLOSURE-REPAIR",
+      "experiment_id": "REPAIR_INTEGRATED_V5_REPORT_PROVENANCE_SYMBOL_CLOSURE_ZERO_SIM",
+      "evidence_class": "CONTRACT_REVIEW",
+      "status": "ZERO_SIM_REPORT_PROVENANCE_SYMBOL_CLOSURE_REPAIRED",
+      "source_doc": "docs/迭代/v0.397_integrated_v5_report_provenance_symbol_closure_zero_sim修复.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "shared_runtime_change": false,
+      "production_runtime_change": false,
+      "retired_family": "362xxx",
+      "rerun_or_resume_authorized": false,
+      "assessment_runs": 0,
+      "partial_science_read": false,
+      "old_failure_symbol": "STATIC_AFFORDANCE_SCHEMA",
+      "repair_changed_paths": [
+        "studies/d1z_subject_vm_sampled_policy_selection_integrated_v5/run_probe.py",
+        "studies/d1z_subject_vm_sampled_policy_selection_integrated_v5/test_contract.py"
+      ],
+      "historical_target_source_sha256": {
+        "studies/d1z_subject_vm_sampled_policy_selection_integrated_v5/run_probe.py": "48232811cdbd1856f16c6375e78f291a9b6160fb6776e7caa9a7e2a26e84b760",
+        "studies/d1z_subject_vm_sampled_policy_selection_integrated_v5/test_contract.py": "f6e70eb16d4c4f6a83a7576306496031ced47edcdd061008280e77b78f1bd77e"
+      },
+      "repaired_current_sha256": {
+        "studies/d1z_subject_vm_sampled_policy_selection_integrated_v5/run_probe.py": "eae4b0a7feb6fbda1149bbbd313a03c00d5af278616aeb0a2f1d788a589ed47f",
+        "studies/d1z_subject_vm_sampled_policy_selection_integrated_v5/test_contract.py": "ad0d76b26b80125f633c0a6f149acd39e690c828f63d5b6c1c962f94322e03e4"
+      },
+      "direct_regression_red_before_fix": 2,
+      "direct_regression_green_after_fix": 2,
+      "study_contract_tests_passed": 42,
+      "run_arm_global_symbol_closure": true,
+      "report_provenance_schema": "static-sampled-policy-causal-learning-affordance-v2",
+      "science_contract_changed": false,
+      "selection_qualification": false,
+      "artifacts": [
+        "docs/迭代/v0.397_integrated_v5_report_provenance_symbol_closure_zero_sim修复.md",
+        "studies/d1z_subject_vm_sampled_policy_selection_integrated_v5/run_probe.py",
+        "studies/d1z_subject_vm_sampled_policy_selection_integrated_v5/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-EXECUTION-HALTED"
+      ]
     }
   ]
 }

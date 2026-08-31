@@ -4124,7 +4124,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_V5_EXECUTION_MECHANICALLY_HALTED_NO_SELECTION_RESULT_REPAIR_REQUIRED",
+      "status": "ACTIVE_FRESH_V6_REPLACEMENT_PREREGISTRATION_REQUIRED_REPORT_CLOSURE_REPAIRED",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
@@ -4398,8 +4398,8 @@
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_HOLD_V5_MECHANICAL_HALT_NO_SCIENCE_RESULT",
-          "statement": "No V5 Selection inference exists: the sole 362xxx launch produced zero final reports and no assessment due to study-local report provenance NameError.",
+          "status": "SELECTION_HOLD_FRESH_V6_REPLACEMENT_PREREGISTRATION_REQUIRED",
+          "statement": "Selection remains HOLD. The 362xxx V5 launch produced no assessable science because report finalization halted mechanically; zero-Simulation symbol closure is repaired, so the next admissible evidence is a prospectively fresh V6 replacement, not a rerun or parameter rescue.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4483,7 +4483,8 @@
             "EVID-SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1-PANEL",
             "EVID-SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-EXECUTION-HALTED"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-EXECUTION-HALTED",
+            "EVID-SUBJECT-NN-INTEGRATED-V5-REPORT-PROVENANCE-SYMBOL-CLOSURE-REPAIR"
           ],
           "next_experiment_ids": [
             "EXECUTE_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5"
@@ -4492,8 +4493,8 @@
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "SCIENCE_IDENTIFIABLE_BUT_REPORT_PLUMBING_REPAIR_REQUIRED",
-          "statement": "The science estimand remains identifiable, but V5 report finalization has a mechanical symbol/import closure defect that must be repaired before a fresh replacement.",
+          "status": "REPORT_PROVENANCE_MECHANICAL_GAP_REPAIRED_FRESH_SELECTION_RETURN",
+          "statement": "The latest identifiability blocker was mechanical report-finalization symbol closure, not B0-B4 science. A general run_arm LOAD_GLOBAL closure regression and pure v2 provenance smoke now close that blocker; return to a fresh integrated Selection replacement.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4574,7 +4575,8 @@
             "EVID-SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1-PANEL",
             "EVID-SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-EXECUTION-HALTED"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-EXECUTION-HALTED",
+            "EVID-SUBJECT-NN-INTEGRATED-V5-REPORT-PROVENANCE-SYMBOL-CLOSURE-REPAIR"
           ],
           "next_experiment_ids": [
             "EXECUTE_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5"
@@ -4583,7 +4585,7 @@
       ],
       "note": "v0.396 halted before any final report because study-local report provenance referenced an unimported symbol. This is not Selection evidence. 362xxx is retired; repair must be zero-Simulation and followed by fresh replacement.",
       "next_experiment_ids": [
-        "REPAIR_INTEGRATED_V5_REPORT_PROVENANCE_SYMBOL_CLOSURE_ZERO_SIM"
+        "PREREGISTER_FRESH_REPLACEMENT_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V6"
       ]
     }
   ],

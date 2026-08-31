@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5",
+  "active_experiment_id": "REPAIR_INTEGRATED_V5_REPORT_PROVENANCE_SYMBOL_CLOSURE_ZERO_SIM",
   "next_experiment_ids": [
-    "REPAIR_INTEGRATED_V5_REPORT_PROVENANCE_SYMBOL_CLOSURE_ZERO_SIM"
+    "PREREGISTER_FRESH_REPLACEMENT_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V6"
   ],
   "experiments": [
     {
@@ -19902,12 +19902,12 @@
     {
       "id": "REPAIR_INTEGRATED_V5_REPORT_PROVENANCE_SYMBOL_CLOSURE_ZERO_SIM",
       "type": "CONTRACT_REPAIR",
-      "status": "PENDING_ZERO_SIM_REPORT_PROVENANCE_SYMBOL_CLOSURE_REPAIR",
+      "status": "COMPLETE_ZERO_SIM_REPORT_PROVENANCE_SYMBOL_CLOSURE_REPAIRED_FRESH_V6_PREREG_NEXT",
       "evidence_class": "CONTRACT_REVIEW",
       "new_mechanism": false,
-      "purpose": "Repair the study-local V5 report provenance symbol/import closure and add a zero-Simulation report-finalization regression before any fresh replacement preregistration.",
+      "purpose": "Repair the study-local V5 report provenance/import closure with a general zero-Simulation run_arm global-symbol closure contract, then admit only a fresh-family V6 replacement preregistration.",
       "parent_experiment_id": "EXECUTE_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5",
-      "source_doc": "docs/迭代/v0.396_fresh_v2_integrated_selection_v5执行中止与report_provenance调用缺口.md",
+      "source_doc": "docs/迭代/v0.397_integrated_v5_report_provenance_symbol_closure_zero_sim修复.md",
       "stop_conditions": [
         "Do not read 362xxx partial science or run assessor.",
         "Do not rerun/resume 362xxx.",
@@ -19918,11 +19918,82 @@
         "simulation_runs": 0,
         "simulation_step_calls": 0,
         "shared_runtime_change": false,
+        "production_runtime_change": false,
+        "retired_family": "362xxx",
+        "retired_family_reuse_authorized": false,
+        "partial_science_read": false,
+        "assessment_runs": 0,
+        "old_failure_symbol": "STATIC_AFFORDANCE_SCHEMA",
+        "old_failure_type": "NameError",
+        "repair_helper": "_report_provenance",
+        "repair_changed_paths": [
+          "studies/d1z_subject_vm_sampled_policy_selection_integrated_v5/run_probe.py",
+          "studies/d1z_subject_vm_sampled_policy_selection_integrated_v5/test_contract.py"
+        ],
+        "historical_target_source_sha256": {
+          "studies/d1z_subject_vm_sampled_policy_selection_integrated_v5/run_probe.py": "48232811cdbd1856f16c6375e78f291a9b6160fb6776e7caa9a7e2a26e84b760",
+          "studies/d1z_subject_vm_sampled_policy_selection_integrated_v5/test_contract.py": "f6e70eb16d4c4f6a83a7576306496031ced47edcdd061008280e77b78f1bd77e"
+        },
+        "repaired_current_sha256": {
+          "studies/d1z_subject_vm_sampled_policy_selection_integrated_v5/run_probe.py": "eae4b0a7feb6fbda1149bbbd313a03c00d5af278616aeb0a2f1d788a589ed47f",
+          "studies/d1z_subject_vm_sampled_policy_selection_integrated_v5/test_contract.py": "ad0d76b26b80125f633c0a6f149acd39e690c828f63d5b6c1c962f94322e03e4"
+        },
+        "run_arm_global_symbol_closure_regression": true,
+        "missing_globals_before_fix": [
+          "STATIC_AFFORDANCE_SCHEMA"
+        ],
+        "missing_globals_after_fix": [],
+        "report_provenance": {
+          "static_affordance_schema": "static-sampled-policy-causal-learning-affordance-v2"
+        },
+        "direct_regression_red_before_fix": 2,
+        "direct_regression_green_after_fix": 2,
+        "study_contract_tests_passed": 42,
+        "science_contract_changed": false,
+        "same_owner_B2_changed": false,
+        "selection_qualification": false,
+        "step_scale_temperature_temporal_tuning_authorized": false,
+        "event_consumer_admitted": false,
+        "latent_ownership_mechanism_authorized": false,
+        "correlated_mutation_mechanism_authorized": false,
+        "next_p0": "PREREGISTER_FRESH_REPLACEMENT_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V6"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-INTEGRATED-V5-REPORT-PROVENANCE-SYMBOL-CLOSURE-REPAIR"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation repair closed the V5 report-finalization NameError generically: direct red 2/2 -> green 2/2, full V5 contract 42/42, run_arm LOAD_GLOBAL closure exact, v2 provenance smoke exact. 362xxx remains retired and unassessed; Selection remains HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_FRESH_REPLACEMENT_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V6"
+      ]
+    },
+    {
+      "id": "PREREGISTER_FRESH_REPLACEMENT_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V6",
+      "type": "PREREGISTRATION_UNIT",
+      "status": "PENDING_CLEAN_REPAIR_COMMIT_NO_TARGET_NO_SIMULATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "From a clean v0.397 repair commit, freeze the first complete clean post-362 family as a protocol-exact v2-capability integrated Selection V6 replacement without outcome/dynamic-gain selection.",
+      "parent_experiment_id": "REPAIR_INTEGRATED_V5_REPORT_PROVENANCE_SYMBOL_CLOSURE_ZERO_SIM",
+      "source_doc": "docs/迭代/v0.397_integrated_v5_report_provenance_symbol_closure_zero_sim修复.md",
+      "stop_conditions": [
+        "Do not select a family or create a target before the v0.397 repair commit is clean.",
+        "Do not reuse 362xxx or read its partial science.",
+        "Take the first complete clean family only; do not compare dynamic gain/world outcomes.",
+        "Preserve V5 B0-B4 science and the repaired report provenance closure contract.",
+        "Simulation=0 in preregistration; execution is a later single-use unit."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_target_created": false,
+        "shared_runtime_change": false,
         "selection_qualification": false
       },
       "evidence_ids": [],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation study-contract repair; 362xxx remains retired.",
+      "result_summary": "Pending fresh replacement preregistration only; no family/target/Simulation selected yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
