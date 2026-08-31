@@ -2286,31 +2286,32 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_SOURCE_RECALL_MATCH_REVIEW_AFTER_CONTEXT_FEEDBACK_COMPOSITION",
+      "status": "ACTIVE_SOURCE_RECALL_STRUCTURAL_MATCH_ENGINEERING_NEXT",
       "question": "Can the unified entity-local Subject Graph preserve a Goal through infeasible candidates, use ordered cognition operations plus bounded entity/relation references to traverse X/Y reproduction -> energy residual -> A insufficient -> B viable, and learn to compress the deep chain without oracle targets or designer value?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "FULL_CONTEXT_FEEDBACK_COMPOSITION_SUPPORTED_SOURCE_RECALL_MATCH_OPEN",
-          "statement": "Broad deep-state exposure plus rich ObjectiveItem context×external world feedback co-exposure is now supported by v0.409. The remaining current-head exposure question is narrower: whether the current recalled ThoughtEvent can be structurally matched to the retained ObjectiveItem that exactly cites it as source.",
+          "status": "SOURCE_RECALL_ASSOCIATION_NONIDENTIFIABILITY_CONFIRMED_MATCH_INPUT_ENGINEERING_NEXT",
+          "statement": "Broad deep-state and context×feedback exposure are supported. The remaining narrow exposure seam is now identified exactly: the graph cannot see which current recalled token position is the source of which retained ObjectiveItem; a bounded structural equality input is admitted for engineering.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
             "EVID-SUBJECT-NN-CANDIDATE-RESULT-NEUTRAL-PERSISTENCE",
             "EVID-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT",
             "EVID-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW",
-            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-COMPOSITE-IMPLEMENTATION"
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-COMPOSITE-IMPLEMENTATION",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_AFTER_CONTEXT_FEEDBACK_COMPOSITION"
+            "IMPLEMENT_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_INPUT"
           ]
         },
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_OWNER_ADEQUATE_FOR_C1_SOURCE_RECALL_CONSUMER_UNAUDITED",
-          "statement": "v0.409 required no new owner/state: existing ObjectiveItem feature encoders were sufficient once composed. The exact source-event provenance owner also already exists; only the necessity and shape of a graph-visible source-recall structural consumer remain unaudited.",
+          "status": "EXISTING_SOURCE_AND_RECALL_OWNERS_ADEQUATE_STRUCTURAL_CONSUMER_ENGINEERING_NEXT",
+          "statement": "ObjectiveItem source provenance and Shared Recall selection owners are both exact and lifecycle-checked. No new memory or identity owner is needed; only an activation-local structural equality consumer is admitted.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2322,63 +2323,67 @@
             "EVID-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT",
             "EVID-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER-IMPLEMENTATION",
-            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-COMPOSITE-IMPLEMENTATION"
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-COMPOSITE-IMPLEMENTATION",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_AFTER_CONTEXT_FEEDBACK_COMPOSITION"
+            "IMPLEMENT_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_INPUT"
           ]
         },
         {
           "id": "HYP-SUBNNR0-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "OBJECTIVE_CONTEXT_FEEDBACK_COMPOSITION_SUPPORTED_SEMANTIC_VALUE_OWNER_NOT_ADMITTED",
-          "statement": "Exact world success/failure can now co-occur with rich neutral item context, but remains objective evidence rather than Goal satisfaction/value. No semantic value owner is admitted; source-recall review must remain role-neutral.",
+          "status": "SOURCE_RECALL_MATCH_ROLE_NEUTRAL_SEMANTIC_VALUE_OWNER_NOT_ADMITTED",
+          "statement": "The admitted match is pure identity equality over bounded positions and carries no Goal satisfaction, reward, value, priority or correctness semantics.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-GOAL-PC1-DEVELOPMENT",
             "EVID-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT",
             "EVID-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW",
-            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-COMPOSITE-IMPLEMENTATION"
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-COMPOSITE-IMPLEMENTATION",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_AFTER_CONTEXT_FEEDBACK_COMPOSITION"
+            "IMPLEMENT_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_INPUT"
           ]
         },
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "GENERAL_LIFETIME_LEARNING_QUALIFIED_SOURCE_RECALL_IDENTIFIABILITY_BEFORE_TASK_COMPRESSION_OR_SELECTION",
-          "statement": "General ordinary lifetime Learning remains qualified and the C1 input composition seam is closed. Before task-compression or Selection questions, audit only the cheaper source-recall identity relation; Selection/V7 cannot demand that mechanism.",
+          "status": "GENERAL_LIFETIME_LEARNING_QUALIFIED_SOURCE_RECALL_INPUT_ENGINEERING_BEFORE_TASK_COMPRESSION_OR_SELECTION",
+          "statement": "General lifetime Learning remains qualified. Source-recall identifiability is cheaper and upstream; Selection/V7 remain HOLD and do not demand the mechanism.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
             "EVID-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT",
             "EVID-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW",
-            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-COMPOSITE-IMPLEMENTATION"
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-COMPOSITE-IMPLEMENTATION",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_AFTER_CONTEXT_FEEDBACK_COMPOSITION"
+            "IMPLEMENT_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_INPUT"
           ]
         },
         {
           "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "CONTEXT_FEEDBACK_NONIDENTIFIABILITY_CLOSED_SOURCE_MAPPING_NONIDENTIFIABILITY_OPEN",
-          "statement": "v0.409 closes the success/failure×rich-context non-identifiability with a validated cumulative schema. The independent current-head counterfactual remains: swapping exact item→source-event mappings leaves every existing ObjectiveItem neural surface identical. The next review must decide whether that structural relation needs graph exposure and how to keep it fail-closed.",
+          "status": "CURRENT_HEAD_SOURCE_MAPPING_NONIDENTIFIABILITY_CONFIRMED_MINIMAL_ITEM_X4_MATCH_ADMITTED",
+          "statement": "Exact item→source-event mapping swaps remain byte-identical under all existing graph inputs after v0.409. A fixed [item,4] equality block is the minimum sufficient structural join and is invariant to stable-ID recoding.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
             "EVID-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT",
             "EVID-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW",
-            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-COMPOSITE-IMPLEMENTATION"
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-COMPOSITE-IMPLEMENTATION",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_AFTER_CONTEXT_FEEDBACK_COMPOSITION"
+            "IMPLEMENT_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_INPUT"
           ]
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_AFTER_CONTEXT_FEEDBACK_COMPOSITION"
+        "IMPLEMENT_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_INPUT"
       ]
     },
     {

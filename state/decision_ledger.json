@@ -4144,6 +4144,19 @@
         "EVID-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW"
       ],
       "next_p0": "REVIEW_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_AFTER_CONTEXT_FEEDBACK_COMPOSITION"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW",
+      "experiment_id": "REVIEW_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_AFTER_CONTEXT_FEEDBACK_COMPOSITION",
+      "status": "SOURCE_RECALL_STRUCTURAL_MATCH_ADMITTED_ENGINEERING_NEXT_NO_RAW_ID_NO_NEW_STATE",
+      "source_doc": "docs/迭代/v0.410_ObjectiveItem_source_recall_match_structural_input_source-first审查.md",
+      "decision": "v0.410 current-head review confirms that ObjectiveItem exact source provenance and current Shared Recall selection are already correctly owned and lifecycle-checked, but their association is absent from every existing neural surface. Admit only a separate default-off activation-local [item position × recall position 0..3] binary equality input. Reject no-input/one-bit-any-recall, recall-ingress widening, persistent selected-event state, raw IDs/proxies and Goal/value semantics. Engineering must keep recall width/cost/evolution unchanged, advance 0.267.0→0.268.0 and pass bounded FULL. Selection/V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-COMPOSITE-IMPLEMENTATION",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER-IMPLEMENTATION"
+      ],
+      "next_p0": "IMPLEMENT_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_INPUT"
     }
   ]
 }

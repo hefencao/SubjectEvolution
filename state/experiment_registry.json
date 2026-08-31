@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "IMPLEMENT_OBJECTIVE_ITEM_FULL_CONTEXT_FEEDBACK_COMPOSITE_INPUT",
+  "active_experiment_id": "REVIEW_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_AFTER_CONTEXT_FEEDBACK_COMPOSITION",
   "next_experiment_ids": [
-    "REVIEW_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_AFTER_CONTEXT_FEEDBACK_COMPOSITION"
+    "IMPLEMENT_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_INPUT"
   ],
   "experiments": [
     {
@@ -21347,12 +21347,12 @@
     {
       "id": "REVIEW_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_AFTER_CONTEXT_FEEDBACK_COMPOSITION",
       "type": "CONTRACT_REVIEW",
-      "status": "PENDING_ZERO_SIM_SOURCE_RECALL_MATCH_REVIEW_NO_NEW_MECHANISM",
+      "status": "COMPLETE_ZERO_SIM_SOURCE_RECALL_STRUCTURAL_MATCH_ADMITTED_ENGINEERING_NEXT",
       "evidence_class": "CONTRACT_REVIEW",
       "new_mechanism": false,
       "purpose": "Audit whether the existing exact ObjectiveItem source ThoughtEvent provenance can be exposed as a bounded structural relation to the current Shared Recall selection without raw stable-ID floats, semantic Goal/value labels, a second memory or a new selector.",
       "parent_experiment_id": "IMPLEMENT_OBJECTIVE_ITEM_FULL_CONTEXT_FEEDBACK_COMPOSITE_INPUT",
-      "source_doc": "docs/迭代/v0.409_ObjectiveItem_full_context_feedback_composite_input实现.md",
+      "source_doc": "docs/迭代/v0.410_ObjectiveItem_source_recall_match_structural_input_source-first审查.md",
       "stop_conditions": [
         "Simulation=0 and no fresh world target; this is a source-first identifiability review only.",
         "Do not add raw event/item stable IDs to neural floats, Goal/value/reward semantics, selector/comparator, critic/Q/planner or second memory.",
@@ -21378,17 +21378,128 @@
           "lifecycle/expiry/eviction/remap ambiguity",
           "possible role-neutral structural match surface"
         ],
-        "primary_question": "whether exact source provenance needs a graph-visible bounded structural match and, if so, what the smallest fail-closed consumer is without exposing stable IDs or semantic labels"
+        "primary_question": "whether exact source provenance needs a graph-visible bounded structural match and, if so, what the smallest fail-closed consumer is without exposing stable IDs or semantic labels",
+        "current_head_lifecycle_tests_passed": 25,
+        "current_head_lifecycle_tests_failed": 0,
+        "max_recall_positions": 4,
+        "source_mapping_current_input_exact_equal": true,
+        "source_mapping_counterfactual": {
+          "left_item_source_event_ids": [
+            7001,
+            7002
+          ],
+          "right_item_source_event_ids": [
+            7002,
+            7001
+          ],
+          "current_neural_surfaces_exact_equal": true
+        },
+        "minimal_match_relation": {
+          "shape": "objective_item_capacity x 4",
+          "value_domain": [
+            0,
+            1
+          ],
+          "source_cut_exact_zero": true,
+          "one_sided_shuffle_exact_zero": true,
+          "two_sided_identity_recoding_exact": true,
+          "recall_position_preserved": true,
+          "unused_positions_exact_zero": true
+        },
+        "candidate_disposition": {
+          "NO_NEW_INPUT": "REJECTED_CURRENT_ABI_NONIDENTIFIABLE",
+          "ONE_BIT_ANY_RECALL_PER_ITEM": "REJECTED_MULTI_EVIDENCE_POSITION_LOST",
+          "FIXED_ITEM_X4_SOURCE_RECALL_MATCH": "ADMITTED_SEPARATE_ENGINEERING_UNIT",
+          "APPEND_TO_RECALL_INGRESS": "REJECTED_CHANGES_RECALL_WIDTH_COST_EVOLUTION",
+          "PERSIST_SELECTED_EVENT_IN_WORKING_SET": "REJECTED_SECOND_MEMORY_LIFECYCLE",
+          "RAW_EVENT_OR_ITEM_ID_FLOAT": "REJECTED",
+          "ORDINAL_LATEST_SLOT_RESIDUAL_PROXY": "REJECTED"
+        },
+        "new_state_owner_admitted": false,
+        "persistent_selected_event_state_admitted": false,
+        "recall_input_width_change_admitted": false,
+        "recall_cost_change_admitted": false,
+        "critic_q_planner_admitted": false,
+        "next_p0": "IMPLEMENT_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_INPUT"
       },
       "evidence_ids": [
         "EVID-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW",
         "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-COMPOSITE-IMPLEMENTATION",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER-IMPLEMENTATION",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Current-head zero-Simulation review confirms that exact ObjectiveItem source ThoughtEvent provenance and current bounded Shared Recall identities are both correctly owned/lifecycle-checked, but their association remains graph-invisible. Existing inputs are byte-identical under an exact source mapping swap. A fixed [ObjectiveItem logical position × recall position 0..3] binary equality block is the minimum sufficient role-neutral structural join: it distinguishes the swap, is invariant to two-sided stable-ID recoding, zeros under source-cut or one-sided shuffle, preserves recall position, adds no owner/state/value semantics, and does not change recall token width/cost/evolution. Admit only a separate default-off shared-input engineering component; Selection/V7 remain HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "IMPLEMENT_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_INPUT"
+      ]
+    },
+    {
+      "id": "IMPLEMENT_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_INPUT",
+      "type": "ENGINEERING_COMPONENT",
+      "status": "PENDING_DEFAULT_OFF_SOURCE_RECALL_MATCH_INPUT_ENGINEERING_FULL_REQUIRED",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "new_mechanism": true,
+      "purpose": "Implement the admitted default-off activation-local ObjectiveItem source ThoughtEvent × current Shared Recall position binary structural match input without exposing raw IDs, persisting recall selection, changing recall substrate cost/width, or adding Goal/value semantics.",
+      "parent_experiment_id": "REVIEW_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_AFTER_CONTEXT_FEEDBACK_COMPOSITION",
+      "source_doc": "docs/迭代/v0.410_ObjectiveItem_source_recall_match_structural_input_source-first审查.md",
+      "stop_conditions": [
+        "Simulation=0 and no natural-task/Selection/V7 panel in the engineering unit.",
+        "Do not expose raw event/item stable IDs, hashes, ordinal/latest-slot proxies, Goal/value/reward/priority/winner semantics, critic/Q/planner or a second memory.",
+        "Do not persist current Shared Recall selection in the working-set owner; the match is activation-local only.",
+        "Do not change subject_vm_recall_input_width, recall token content, recall search/read/ingress cost, recall structure evolution or existing recall port semantics.",
+        "Existing input schemas, including v0.409 full-context+feedback, remain byte-exact; shared input ABI extension requires engineering epoch advancement and impact-required bounded FULL."
+      ],
+      "support_conditions": [
+        "New default-off schema is a strict cumulative superset of the v0.409 ObjectiveItem context+feedback schema with exactly four source-recall match bits per ObjectiveItem.",
+        "Match bits are computed only from exact existing ObjectiveItem source-event sidecars and current recall selection positions, with zero IDs/unused positions exact zero.",
+        "Source mapping swap changes only the match block; source-cut and one-sided shuffle zero it; two-sided stable-ID recoding is byte-exact invariant.",
+        "Single-result recall uses position 0 only; bounded multi-evidence preserves its existing K ordering; no selected-event state is checkpointed.",
+        "Focused lifecycle/ABI regressions plus impact-required bounded FULL pass at engineering version 0.268.0."
+      ],
+      "mechanism_scope": "default-off activation-local structural equality input over existing ObjectiveItem source provenance and Shared Recall selection owners; no new memory/identity/value semantics",
+      "protocol": {
+        "runtime_baseline_version": "0.267.0",
+        "engineering_version": "0.268.0",
+        "runtime_schema": "se-subject-vm-runtime-v26",
+        "simulation_runs_authorized": 0,
+        "scientific_panel_runs": 0,
+        "shared_runtime_change": true,
+        "input_abi_extension": true,
+        "new_state_arrays": false,
+        "checkpoint_schema_changed": false,
+        "default_off": true,
+        "fixed_recall_match_positions": 4,
+        "reuse_existing_objective_item_source_owner": true,
+        "reuse_existing_recall_selection_owner": true,
+        "activation_local_only": true,
+        "raw_stable_identity_float_allowed": false,
+        "persistent_selected_event_state_allowed": false,
+        "recall_input_width_unchanged": true,
+        "recall_cost_unchanged": true,
+        "recall_structure_evolution_unchanged": true,
+        "semantic_goal_or_value_in_scope": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "full_validation_required": true
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-COMPOSITE-IMPLEMENTATION",
         "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER-IMPLEMENTATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation source-first review only; no source-match mechanism is admitted by v0.409 engineering completion.",
+      "result_summary": "Pending engineering only. v0.410 admits a minimum activation-local [item,4] exact equality surface; implementation, validation and capability support are not yet established.",
       "development_seeds": [],
-      "next_experiment_ids": []
+      "next_experiment_ids": [],
+      "mechanism_admission": {
+        "mechanism_kind": "activation-local-structural-equality-input",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW"
+        ],
+        "existing_mechanisms_inadequate_reason": "Current ObjectiveItem and Shared Recall owners each preserve exact identities, but every existing graph-visible ObjectiveItem input remains byte-identical when exact item→source ThoughtEvent mappings are swapped. Recalled token blocks therefore cannot be structurally joined back to retained items. A bounded equality relation is required for identifiability; another memory, raw-ID float or value/Goal owner would be broader than the observed gap."
+      }
     }
   ]
 }

@@ -8497,6 +8497,49 @@
       "full_validation_completed_batch_count": 60,
       "full_validation_nonzero_batch_count": 0,
       "full_validation_timeout_count": 0
+    },
+    {
+      "id": "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW",
+      "experiment_id": "REVIEW_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_AFTER_CONTEXT_FEEDBACK_COMPOSITION",
+      "evidence_class": "CONTRACT_REVIEW",
+      "status": "CURRENT_HEAD_SOURCE_RECALL_NONIDENTIFIABILITY_CONFIRMED_STRUCTURAL_MATCH_ADMITTED",
+      "source_doc": "docs/迭代/v0.410_ObjectiveItem_source_recall_match_structural_input_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "current_head_lifecycle_tests_passed": 25,
+      "current_head_lifecycle_tests_failed": 0,
+      "findings": {
+        "existing_objective_item_source_owner_exact": true,
+        "existing_shared_recall_owner_exact": true,
+        "source_mapping_swap_current_neural_input_exact_equal": true,
+        "max_recall_positions": 4,
+        "item_x_recall_binary_match_distinguishes_swap": true,
+        "source_cut_exact_zero": true,
+        "one_sided_shuffle_exact_zero": true,
+        "two_sided_identity_recoding_exact": true,
+        "recall_position_preserved": true,
+        "new_state_needed": false,
+        "raw_id_float_needed": false,
+        "recall_width_or_cost_change_needed": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.410_ObjectiveItem_source_recall_match_structural_input_source-first审查.md",
+        "src/se/subject_vm/entity_relation_working_set.py",
+        "src/se/subject_vm/thought_event.py",
+        "src/se/subject_vm/runtime.py",
+        "src/se/runtime/subject_vm_activation.py",
+        "src/se/subject_vm/ports.py"
+      ],
+      "result": "ADMIT a separate default-off activation-local fixed [ObjectiveItem position × 4 recall positions] exact source-match input engineering component.",
+      "claim_boundary": "Zero-Simulation source/identifiability review only. Does not establish implementation, natural task continuity, Goal/value semantics, Selection or V7.",
+      "new_mechanism_admitted": false,
+      "selection_qualification": false,
+      "V7_authorized": false,
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-COMPOSITE-IMPLEMENTATION",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER-IMPLEMENTATION",
+        "EVID-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW"
+      ]
     }
   ]
 }
