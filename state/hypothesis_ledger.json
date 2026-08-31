@@ -4124,7 +4124,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_FRESH_V2_INTEGRATED_SELECTION_PREREGISTRATION_REQUIRED_NO_TRANSFER_MECHANISM_GAP",
+      "status": "ACTIVE_FRESH_V2_INTEGRATED_SELECTION_TARGET_FROZEN_EXECUTION_REQUIRED",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
@@ -4212,7 +4212,8 @@
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW",
             "EVID-SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1-PANEL",
-            "EVID-SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW"
+            "EVID-SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
@@ -4298,7 +4299,8 @@
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-PREREGISTRATION",
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW",
-            "EVID-SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW"
+            "EVID-SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
@@ -4385,15 +4387,16 @@
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW",
             "EVID-SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1-PANEL",
-            "EVID-SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW"
+            "EVID-SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-PREREGISTRATION"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_HOLD_FRESH_V2_INTEGRATED_B2_B4_PREREGISTRATION_REQUIRED",
-          "statement": "Selection remains HOLD. No new fitness/selection inference is available while first-write-to-valid-Action transfer remains heterogeneous and no sampled Action boundary flip occurred in fresh355.",
+          "status": "SELECTION_HOLD_FRESH_V2_INTEGRATED_B2_B4_TARGET_FROZEN_EXECUTION_REQUIRED",
+          "statement": "Selection remains HOLD because the fresh362 v2 integrated B0-B4 target is frozen but unexecuted. Margin/gain identifiability is no longer the blocker; the next evidence is the preregistered same-owner integrated panel itself.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4475,15 +4478,18 @@
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW",
             "EVID-SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1-PANEL",
-            "EVID-SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW"
+            "EVID-SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-PREREGISTRATION"
           ],
-          "next_experiment_ids": []
+          "next_experiment_ids": [
+            "EXECUTE_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5"
+          ]
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "TRANSFER_PATH_IDENTIFIABILITY_CLOSED_RETURN_TO_INTEGRATED_SELECTION",
-          "statement": "The categorical margin layer is now directly observed and closed as a black-box question. The next identifiability gap is internal decomposition of exact write locus/delta, aggregate versus latest policy mark, modulation, schedule/mask, and next-policy transfer gain.",
+          "status": "TRANSFER_PATH_IDENTIFIABILITY_CLOSED_FRESH_INTEGRATED_TARGET_FROZEN",
+          "statement": "Transfer-path identifiability is closed sufficiently for the Selection return: production owns the dynamic Jacobian and V5 leaves gain heterogeneity unfiltered. No additional observer or mechanism is required before the frozen integrated execution.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4562,13 +4568,18 @@
             "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW",
             "EVID-SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1-PANEL",
-            "EVID-SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW"
+            "EVID-SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-PREREGISTRATION"
           ],
-          "next_experiment_ids": []
+          "next_experiment_ids": [
+            "EXECUTE_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5"
+          ]
         }
       ],
-      "note": "v0.379 is the first repaired-boundary integrated panel to reach the Selection gate validly: 0 invalid branches, all 7 B2 divergences same-owner. It remains NOT_QUALIFIED_OR_INCONCLUSIVE because 67/96 tasks lack B0, 22/29 anchored lack B2, only one branch reaches B4, and that witness is not on a primary-recurrent pair. Next is source-first network mediation-alignment review, not fresh-target churn.",
-      "next_experiment_ids": []
+      "note": "v0.395 freezes fresh362 under the corrected v2 structural floor while preserving dynamic gain as an unfiltered graph phenotype. This is preregistration only: no Selection result exists until the separate 32-arm execution and one-shot assessment.",
+      "next_experiment_ids": [
+        "EXECUTE_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5"
+      ]
     }
   ],
   "mechanism_proposals": [

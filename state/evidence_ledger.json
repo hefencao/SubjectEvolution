@@ -7839,6 +7839,46 @@
       "parent_evidence_ids": [
         "EVID-SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1-PANEL"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5",
+      "evidence_class": "PREREGISTRATION",
+      "status": "TARGET_FROZEN_NOT_EXECUTED",
+      "source_doc": "docs/迭代/v0.395_fresh_v2_capability_integrated_B2_B4_selection_v5预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "target_identity": "942edc331072803477a8aaa6290bf5380f179275b3eecd299d761202bcfe22c2",
+      "target_file_sha256": "97c6a2840896214a63cf3f8b8168aadb6635dc5fbf6c09d0006a46ac9bdd2054",
+      "source_identity_count": 82,
+      "fresh_family": "362xxx",
+      "P1_v1_static_supply": 60,
+      "P1_v2_static_supply": 41,
+      "P1_selected_count": 24,
+      "P1_selected_panel_sha256": "0bb9761098dd05e3105627b24843cde548d961daf7f4c256594b95e593c47d23",
+      "P2_v1_static_supply": 58,
+      "P2_v2_static_supply": 37,
+      "P2_selected_count": 24,
+      "P2_selected_panel_sha256": "1560520ee3fe43a46ea9be148e2a3663e24a9b07b29cc578dfa914f355ba081d",
+      "v5_tests_passed": 40,
+      "v4_parent_tests_passed": 38,
+      "repaired_clone_tests_passed": 4,
+      "same_owner_B2_preserved": true,
+      "dynamic_gain_selector_used": false,
+      "selection_qualification": false,
+      "production_runtime_change": false,
+      "rerun_resume_reassessment_authorized": false,
+      "artifacts": [
+        "docs/迭代/v0.395_fresh_v2_capability_integrated_B2_B4_selection_v5预注册.md",
+        "studies/d1z_subject_vm_sampled_policy_selection_integrated_v5/target.json",
+        "studies/d1z_subject_vm_sampled_policy_selection_integrated_v5/contract.py",
+        "studies/d1z_subject_vm_sampled_policy_selection_integrated_v5/run_probe.py",
+        "studies/d1z_subject_vm_sampled_policy_selection_integrated_v5/run_panel.py",
+        "studies/d1z_subject_vm_sampled_policy_selection_integrated_v5/independent_assessment.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW"
+      ]
     }
   ]
 }

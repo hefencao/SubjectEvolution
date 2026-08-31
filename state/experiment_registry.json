@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW",
+  "active_experiment_id": "PREREGISTER_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5",
   "next_experiment_ids": [
-    "PREREGISTER_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5"
+    "EXECUTE_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5"
   ],
   "experiments": [
     {
@@ -19613,29 +19613,267 @@
     {
       "id": "PREREGISTER_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5",
       "type": "PREREGISTRATION_UNIT",
-      "status": "PENDING_CLEAN_SOURCE_REVIEW_COMMIT_NO_TARGET_NO_SIMULATION",
+      "status": "PREREGISTRATION_COMPLETE_TARGET_FROZEN_EXECUTION_SEPARATE_SINGLE_USE_UNIT",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
-      "purpose": "From the clean v0.394 review commit, prospectively freeze a fresh first-clean family and v2-positive integrated same-owner B2-B4 Selection target without using fresh360 gain outcomes as a structure selector.",
+      "purpose": "Freeze the first clean post-360 family 362xxx as a fresh v2-positive integrated same-owner B2-B4 Selection V5 target while preserving repaired V4 science and leaving dynamic transfer gain unfiltered for Selection.",
       "parent_experiment_id": "SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW",
-      "source_doc": "docs/迭代/v0.394_learned_locus_to_valid_action_transfer_path_source-first审查.md",
+      "source_doc": "docs/迭代/v0.395_fresh_v2_capability_integrated_B2_B4_selection_v5预注册.md",
       "stop_conditions": [
-        "Do not select a fresh family or build a target before the v0.394 source-review commit is clean.",
-        "Do not reuse 360xxx structures/hashes or gain outcomes as selectors.",
+        "Do not modify the frozen target or any of its 82 source identities after target freeze.",
+        "Do not use fresh360/fresh355 gain, margin, B0/B2/B4, fitness or historical identified-pair outcomes as a structure selector.",
         "Preserve v2 as a structural necessary floor only; no dynamic-gain threshold.",
-        "Preserve exact first-write and same-owner B2-B3-B4 semantics; no step-scale/temperature/reproduction/learner change.",
-        "Simulation=0 in preregistration; execution must be a later separately governed single-use unit."
+        "Preserve exact first-write, trusted clone/scoped neutralization, future Learning both branches, and same-owner B2-B3-B4 semantics.",
+        "No Simulation before the clean preregistration commit; formal execution is a separate single-use unit."
+      ],
+      "protocol": {
+        "mode": "fresh-v2-capability-sampled-policy-balanced-integrated-b2-b4-v5-preregistration",
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "runtime_baseline_version": "0.265.0",
+        "runtime_schema": "se-subject-vm-runtime-v26",
+        "target_path": "studies/d1z_subject_vm_sampled_policy_selection_integrated_v5/target.json",
+        "target_identity": "942edc331072803477a8aaa6290bf5380f179275b3eecd299d761202bcfe22c2",
+        "target_file_sha256": "97c6a2840896214a63cf3f8b8168aadb6635dc5fbf6c09d0006a46ac9bdd2054",
+        "source_identity_count": 82,
+        "fresh_family": "362xxx",
+        "rejected_fresh_families": [
+          {
+            "family": "361xxx",
+            "example_token": 361111,
+            "example_path": "docs/results/THOUGHT_EVENT_RESULTS.md"
+          }
+        ],
+        "structure_panels": {
+          "P1": {
+            "candidate_seeds": [
+              362101,
+              362102,
+              362103,
+              362104,
+              362105,
+              362106,
+              362107,
+              362108,
+              362109,
+              362110,
+              362111,
+              362112,
+              362113,
+              362114,
+              362115,
+              362116,
+              362117,
+              362118,
+              362119,
+              362120,
+              362121,
+              362122,
+              362123,
+              362124
+            ],
+            "historical_v1_positive": 60,
+            "v2_positive": 41,
+            "selected_count": 24,
+            "selected_unique": 24,
+            "selected_panel_sha256": "0bb9761098dd05e3105627b24843cde548d961daf7f4c256594b95e593c47d23"
+          },
+          "P2": {
+            "candidate_seeds": [
+              362125,
+              362126,
+              362127,
+              362128,
+              362129,
+              362130,
+              362131,
+              362132,
+              362133,
+              362134,
+              362135,
+              362136,
+              362137,
+              362138,
+              362139,
+              362140,
+              362141,
+              362142,
+              362143,
+              362144,
+              362145,
+              362146,
+              362147,
+              362148
+            ],
+            "historical_v1_positive": 58,
+            "v2_positive": 37,
+            "selected_count": 24,
+            "selected_unique": 24,
+            "selected_panel_sha256": "1560520ee3fe43a46ea9be148e2a3663e24a9b07b29cc578dfa914f355ba081d"
+          }
+        },
+        "world_seeds": [
+          362201,
+          362202,
+          362203,
+          362204,
+          362205,
+          362206,
+          362207,
+          362208
+        ],
+        "assignment_seeds": [
+          362301,
+          362302,
+          362303,
+          362304,
+          362305,
+          362306,
+          362307,
+          362308
+        ],
+        "replacement_seeds": [
+          362401,
+          362402,
+          362403,
+          362404,
+          362405,
+          362406,
+          362407,
+          362408
+        ],
+        "branch_schedule_seeds": [
+          362501,
+          362502,
+          362503,
+          362504
+        ],
+        "static_affordance_schema": "static-sampled-policy-causal-learning-affordance-v2",
+        "historical_static_affordance_schema": "static-policy-learning-affordance-v1",
+        "dynamic_gain_threshold": null,
+        "world_or_fitness_outcome_used_for_panel_selection": false,
+        "integrated_science_contract": {
+          "protocol_exact_to_v4": true,
+          "panel_count": 2,
+          "structures_per_panel": 24,
+          "pairs_per_panel": 12,
+          "world_blocks_per_panel": 4,
+          "assignments": [
+            "A",
+            "B"
+          ],
+          "cells": [
+            "H1",
+            "H0"
+          ],
+          "ticks": 256,
+          "all_blocks_ITT": true,
+          "mediation_side_tasks": 96,
+          "B0": "generation>=1 owner-lifetime first persistent float32 learned-state write with pre-death capture",
+          "B2": "first canonical-intent divergence belongs only to treated owner set",
+          "B3_B4": "same stable owner; B4 accepted reproduction within T",
+          "same_owner_B2_B3_B4": true
+        },
+        "repaired_clone_preflight": {
+          "runtime_schema": "se-subject-vm-runtime-v26",
+          "exact_continuation_regression_tests_passed": 4,
+          "integrated_E6_binding_consumption_enabled": false,
+          "study_local_hash_patch": false
+        },
+        "compact_policy_sidecar_observation_only": true,
+        "persistent_categorical_trace_writer_enabled": false,
+        "prefreeze": {
+          "simulation_runs": 0,
+          "v5_tests_passed": 40,
+          "v4_parent_tests_passed": 38,
+          "repaired_clone_tests_passed": 4,
+          "target_rebuild_exact": true,
+          "target_verify_passed": true,
+          "source_identity_paths_present_unique": true,
+          "result_root_absent": true,
+          "log_root_absent": true
+        },
+        "execution_contract": {
+          "arm_count": 32,
+          "formal_max_workers": 16,
+          "worker_count_scientific_identity": false,
+          "single_use": true,
+          "runner_scientific_assessment": false,
+          "independent_assessment_exactly_once_after_mechanical_completeness": true
+        },
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_sampled_policy_selection_integrated_v5",
+        "result_root_absent_at_preregistration": true,
+        "future_runner_log_dir": "/tmp/subjectevolution_v0396_integrated_selection_v5_execution",
+        "future_runner_log_dir_absent_at_preregistration": true,
+        "future_controller_paths": {
+          "pid": "/tmp/subjectevolution_v0396_integrated_selection_v5_controller.pid",
+          "rc": "/tmp/subjectevolution_v0396_integrated_selection_v5_controller.rc",
+          "stdout": "/tmp/subjectevolution_v0396_integrated_selection_v5_controller.stdout.log",
+          "stderr": "/tmp/subjectevolution_v0396_integrated_selection_v5_controller.stderr.log"
+        },
+        "future_controller_paths_absent_at_preregistration": true,
+        "same_owner_B2_preserved": true,
+        "selection_qualification": false,
+        "selection_gate_status": "HOLD_TARGET_FROZEN_NOT_EXECUTED",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "shared_runtime_change": false,
+        "new_neural_capability": false,
+        "latent_ownership_mechanism_authorized": false,
+        "correlated_mutation_mechanism_authorized": false,
+        "next_p0": "EXECUTE_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Fresh362 v2-capability integrated V5 target is frozen and unexecuted. P1/P2 v2 supplies are 41/37 with first24 unique; dynamic gain is not a selector. Selection/catalytic remain HOLD until separate single-use formal execution and assessment.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5"
+      ],
+      "support_conditions": [
+        "362xxx is the first complete Git+bounded-external collision-free family after retired 360xxx; 361xxx is rejected by tracked token 361111.",
+        "P1 v2-positive supply=41 and P2=37; ascending first24 are 24/24 unique with frozen descriptor SHAs.",
+        "V5 40/40 tests, frozen repaired V4 38/38 tests and repaired clone exact-continuation 4/4 tests pass before target freeze.",
+        "V5 identity-independent B0-B4 science/assessor and runner semantics are AST-exact to repaired V4 except prospective static inclusion v1→v2."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNSELECT-A-EXPOSURE",
+        "HYP-SUBNNSELECT-B-OWNER",
+        "HYP-SUBNNSELECT-C-VALUE",
+        "HYP-SUBNNSELECT-D-SELECTION",
+        "HYP-SUBNNSELECT-E-IDENTIFIABILITY"
+      ]
+    },
+    {
+      "id": "EXECUTE_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5",
+      "type": "EXECUTION_UNIT",
+      "status": "PENDING_CLEAN_PREREGISTRATION_COMMIT_NO_EXECUTION",
+      "evidence_class": "EXECUTION_CONTROL",
+      "new_mechanism": false,
+      "purpose": "Execute the frozen 362xxx v2-positive integrated Selection V5 panel exactly once from its clean preregistration commit, with 32 process-isolated arms and independent raw-only assessment only after mechanical completeness.",
+      "parent_experiment_id": "PREREGISTER_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5",
+      "source_doc": "docs/迭代/v0.395_fresh_v2_capability_integrated_B2_B4_selection_v5预注册.md",
+      "stop_conditions": [
+        "Do not execute before the parent preregistration commit is clean and target verification passes from that commit.",
+        "Use the frozen target only; no source/seed/panel/horizon/parameter changes.",
+        "After launch there is no resume, arm rerun, seed substitution, target edit or reassessment.",
+        "Assessment may run exactly once only after 32 final arms, 32 reports, 32 manifests and zero partials with empty child/controller stderr."
       ],
       "protocol": {
         "simulation_runs": 0,
         "simulation_step_calls": 0,
-        "fresh_target_created": false,
-        "shared_runtime_change": false,
+        "target_path": "studies/d1z_subject_vm_sampled_policy_selection_integrated_v5/target.json",
+        "target_identity": "942edc331072803477a8aaa6290bf5380f179275b3eecd299d761202bcfe22c2",
+        "max_workers": 16,
+        "formal_launch_authorized_after_parent_commit_only": true,
+        "single_use": true,
+        "assessment_runs": 0,
         "selection_qualification": false
       },
       "evidence_ids": [],
       "formal_evidence": false,
-      "result_summary": "Pending preregistration only; no family, target or Simulation has been selected or executed.",
+      "result_summary": "Pending clean preregistration commit; no formal arm has run and no assessment exists.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

@@ -3961,6 +3961,18 @@
         "EVID-SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1-PANEL"
       ],
       "next_p0": "PREREGISTER_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5",
+      "status": "PREREGISTRATION_COMPLETE_EXECUTION_SEPARATE_SINGLE_USE_UNIT",
+      "source_doc": "docs/迭代/v0.395_fresh_v2_capability_integrated_B2_B4_selection_v5预注册.md",
+      "decision": "Freeze fresh362 as a two-panel v2-positive integrated same-owner B0-B4 Selection V5 target. Dynamic transfer gain remains unfiltered heritable graph variation; no learner/policy/reproduction/temporal/ownership mechanism change is admitted. Selection remains HOLD until a separate single-use 32-arm formal execution is complete and independently assessed.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-PREREGISTRATION",
+        "EVID-SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW"
+      ],
+      "next_p0": "EXECUTE_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5"
     }
   ]
 }

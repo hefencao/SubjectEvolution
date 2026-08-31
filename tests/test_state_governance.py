@@ -4987,54 +4987,90 @@ def test_v0393_fresh360_gain_result_is_frozen_history() -> None:
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
 
 
-def test_v0394_transfer_path_review_is_active_and_admits_fresh_integrated_selection_prereg() -> None:
+def test_v0394_transfer_path_review_is_frozen_history() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments={item["id"]:item for item in _json("state/experiment_registry.json")["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    rid="SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW"
+    source="docs/迭代/v0.394_learned_locus_to_valid_action_transfer_path_source-first审查.md"
+    evid=f"EVID-{rid}"; dec=f"DEC-{rid}"
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="COMPLETE_ZERO_SIM_EXISTING_DYNAMIC_TRANSFER_JACOBIAN_OWNER_CONFIRMED_FRESH_INTEGRATED_SELECTION_RETURN_ADMITTED" and x["source_doc"]==source
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["fresh_target_created"] is False and pr["shared_runtime_change"] is False and pr["new_mechanism_admitted"] is False
+    assert pr["production_learned_node_read_confirmed"] is True and pr["production_learned_edge_read_confirmed"] is True and pr["existing_policy_causal_trace_confirmed"] is True
+    fd=pr["zero_sim_basis_adjoint_finite_difference"]
+    assert fd["simulation_created"] is False and max(item["abs_error"] for item in fd["zero_delay_checks"])==pytest.approx(0.00013208389282226562)
+    assert fd["delay1_node_current_to_downstream_analytic"]==fd["delay1_node_current_to_downstream_numeric"]==0.0
+    assert fd["not_due_rank"]==-1 and fd["not_due_analytic"]==fd["not_due_numeric"]==0.0
+    assert pr["static_v2_dynamic_execution_guaranteed"] is False and pr["static_v2_dynamic_gain_threshold_added"] is False and pr["first_write_B2_preserved"] is True
+    assert pr["step_scale_temperature_temporal_tuning_authorized"] is False and pr["event_consumer_admitted"] is False and pr["latent_ownership_mechanism_authorized"] is False and pr["correlated_mutation_mechanism_authorized"] is False
+    ev=evidence[evid]
+    assert ev["status"]=="COMPLETE_ZERO_SIM_EXISTING_DYNAMIC_TRANSFER_JACOBIAN_OWNER_CONFIRMED" and ev["simulation_runs"]==ev["simulation_step_calls"]==0
+    assert ev["existing_policy_causal_trace_confirmed"] is True and ev["basis_adjoint_finite_difference_supported"] is True and ev["dynamic_gain_selector_admitted"] is False
+    assert ev["same_owner_B2_preserved"] is True and ev["tuning_authorized"] is False and ev["selection_qualification"] is False
+    assert decisions[dec]["status"]=="EXISTING_TRANSFER_OWNER_CONFIRMED_FRESH_V2_INTEGRATED_SELECTION_PREREG_NEXT"
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+
+
+def test_v0395_fresh_v2_integrated_selection_v5_prereg_is_active_and_frozen() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
     evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
     decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
     hypotheses=_json("state/hypothesis_ledger.json")
-    rid="SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW"
-    source="docs/迭代/v0.394_learned_locus_to_valid_action_transfer_path_source-first审查.md"
-    evid=f"EVID-{rid}"; dec=f"DEC-{rid}"
-    next_id="PREREGISTER_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5"
+    rid="PREREGISTER_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5"
+    exec_id="EXECUTE_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5"
+    study_id="SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5"
+    source="docs/迭代/v0.395_fresh_v2_capability_integrated_B2_B4_selection_v5预注册.md"
+    target_rel="studies/d1z_subject_vm_sampled_policy_selection_integrated_v5/target.json"
+    evid=f"EVID-{study_id}-PREREGISTRATION"; dec=f"DEC-{study_id}-PREREGISTRATION"
     assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==[next_id]
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==[exec_id]
     assert manifest["active_iteration_source"]==source
     assert manifest["active_task"]=={
       "id":rid,
-      "status":"COMPLETE_ZERO_SIM_EXISTING_DYNAMIC_TRANSFER_JACOBIAN_OWNER_CONFIRMED_FRESH_INTEGRATED_SELECTION_RETURN_ADMITTED",
-      "purpose":"Close the transfer-path mechanism question without changing the network, then preregister a prospectively fresh v2-positive integrated same-owner Selection test.",
-      "next_p0":next_id,
+      "status":"PREREGISTRATION_COMPLETE_TARGET_FROZEN_EXECUTION_SEPARATE_SINGLE_USE_UNIT",
+      "purpose":"Freeze a prospectively fresh v2-positive integrated same-owner Selection V5 target without filtering dynamic graph gain; keep Selection HOLD until separate formal execution.",
+      "next_p0":exec_id,
     }
+    target=ROOT/target_rel
+    assert hashlib.sha256(target.read_bytes()).hexdigest()=="97c6a2840896214a63cf3f8b8168aadb6635dc5fbf6c09d0006a46ac9bdd2054"
+    payload=json.loads(target.read_text(encoding="utf-8")); unsigned={k:v for k,v in payload.items() if k!="canonical_sha256"}
+    assert hashlib.sha256(json.dumps(unsigned,ensure_ascii=False,sort_keys=True,separators=(",",":")).encode()).hexdigest()==payload["canonical_sha256"]=="942edc331072803477a8aaa6290bf5380f179275b3eecd299d761202bcfe22c2"
+    assert len(payload["source_identity"])==82
+    for item in payload["source_identity"]: _assert_frozen_source_identity(item)
+    assert payload["fresh_seed_audit"]["selected_family"]=="362xxx" and payload["fresh_seed_audit"]["collisions"]==[]
+    assert [x["family"] for x in payload["fresh_seed_audit"]["rejected_families"]]==["361xxx"]
+    p1,p2=payload["structure_panels"]["P1"],payload["structure_panels"]["P2"]
+    assert p1["candidate_positive_count"]==41 and p2["candidate_positive_count"]==37
+    assert p1["selected_count"]==p2["selected_count"]==24
+    assert p1["selected_panel_sha256"]=="0bb9761098dd05e3105627b24843cde548d961daf7f4c256594b95e593c47d23"
+    assert p2["selected_panel_sha256"]=="1560520ee3fe43a46ea9be148e2a3663e24a9b07b29cc578dfa914f355ba081d"
+    supply=payload["structure_supply_contract"]
+    assert supply["classifier"]=="static-sampled-policy-causal-learning-affordance-v2" and supply["historical_classifier"]=="static-policy-learning-affordance-v1"
+    assert supply["dynamic_gain_threshold"] is None and supply["world_or_fitness_outcome_used"] is False
+    assert payload["mediation_contract"]["side_tasks_total"]==96 and payload["mediation_contract"]["B2_B4_same_owner"] is True
+    assert payload["execution_contract"]["arm_count"]==32 and payload["execution_contract"]["formal_max_workers"]==16
+    pre=payload["mechanical_preflight"]
+    assert pre["preregistration_simulation_runs"]==0 and pre["synthetic_and_static_tests_passed"]==40 and pre["parent_v4_regression_tests_passed"]==38 and pre["repaired_clone_exact_continuation_regression_tests_passed"]==4
     x=experiments[rid]; pr=x["protocol"]
-    assert x["status"]=="COMPLETE_ZERO_SIM_EXISTING_DYNAMIC_TRANSFER_JACOBIAN_OWNER_CONFIRMED_FRESH_INTEGRATED_SELECTION_RETURN_ADMITTED" and x["source_doc"]==source
-    assert pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["fresh_target_created"] is False and pr["shared_runtime_change"] is False and pr["new_mechanism_admitted"] is False
-    assert pr["production_learned_node_read_confirmed"] is True and pr["production_learned_edge_read_confirmed"] is True and pr["existing_policy_causal_trace_confirmed"] is True
-    assert pr["causal_trace_fields"]==["node_execution_rank","node_local_derivative","edge_transmitted","edge_gate_derivative","edge_source_derivative","output_clip_derivative"]
-    assert pr["policy_eligibility_uses_same_reverse_chain"] is True and pr["runtime_pending_trace_owner_confirmed"] is True and pr["microstep_slice_merge_preserves_trace"] is True
-    fd=pr["zero_sim_basis_adjoint_finite_difference"]
-    assert fd["simulation_created"] is False and max(item["abs_error"] for item in fd["zero_delay_checks"])==pytest.approx(0.00013208389282226562)
-    assert fd["delay1_node_current_to_downstream_analytic"]==fd["delay1_node_current_to_downstream_numeric"]==0.0
-    assert fd["delay1_edge_gate_analytic"]==pytest.approx(0.4000000059604645) and fd["delay1_edge_gate_numeric"]==pytest.approx(0.40009617805480957) and fd["delay1_edge_source_derivative"]==0.0
-    assert fd["not_due_rank"]==-1 and fd["not_due_analytic"]==fd["not_due_numeric"]==0.0
-    assert pr["static_v2_dynamic_execution_guaranteed"] is False and pr["static_v2_dynamic_gain_threshold_added"] is False and pr["first_write_B2_preserved"] is True
-    assert pr["step_scale_temperature_temporal_tuning_authorized"] is False and pr["event_consumer_admitted"] is False and pr["latent_ownership_mechanism_authorized"] is False and pr["correlated_mutation_mechanism_authorized"] is False
-    assert pr["selection_gate_status"]=="HOLD_FRESH_V2_INTEGRATED_SELECTION_PREREG_REQUIRED" and pr["next_p0"]==next_id
-    nxt=experiments[next_id]
-    assert nxt["status"]=="PENDING_CLEAN_SOURCE_REVIEW_COMMIT_NO_TARGET_NO_SIMULATION"
-    assert nxt["protocol"]["simulation_runs"]==nxt["protocol"]["simulation_step_calls"]==0 and nxt["protocol"]["fresh_target_created"] is False and nxt["protocol"]["shared_runtime_change"] is False
+    assert x["status"]=="PREREGISTRATION_COMPLETE_TARGET_FROZEN_EXECUTION_SEPARATE_SINGLE_USE_UNIT" and x["source_doc"]==source
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["target_identity"]==payload["canonical_sha256"] and pr["source_identity_count"]==82
+    assert pr["fresh_family"]=="362xxx" and pr["dynamic_gain_threshold"] is None and pr["world_or_fitness_outcome_used_for_panel_selection"] is False
+    assert pr["same_owner_B2_preserved"] is True and pr["selection_qualification"] is False and pr["selection_gate_status"]=="HOLD_TARGET_FROZEN_NOT_EXECUTED"
+    ex=experiments[exec_id]
+    assert ex["status"]=="PENDING_CLEAN_PREREGISTRATION_COMMIT_NO_EXECUTION" and ex["protocol"]["simulation_runs"]==ex["protocol"]["simulation_step_calls"]==0
+    assert ex["protocol"]["target_identity"]==payload["canonical_sha256"] and ex["protocol"]["max_workers"]==16 and ex["protocol"]["assessment_runs"]==0
     ev=evidence[evid]
-    assert ev["status"]=="COMPLETE_ZERO_SIM_EXISTING_DYNAMIC_TRANSFER_JACOBIAN_OWNER_CONFIRMED" and ev["simulation_runs"]==ev["simulation_step_calls"]==0
-    assert ev["existing_policy_causal_trace_confirmed"] is True and ev["basis_adjoint_finite_difference_supported"] is True and ev["max_zero_delay_abs_error"]==pytest.approx(0.00013208389282226562)
-    assert ev["dynamic_gain_selector_admitted"] is False and ev["same_owner_B2_preserved"] is True and ev["tuning_authorized"] is False and ev["selection_qualification"] is False
-    assert decisions[dec]["status"]=="EXISTING_TRANSFER_OWNER_CONFIRMED_FRESH_V2_INTEGRATED_SELECTION_PREREG_NEXT" and decisions[dec]["next_p0"]==next_id
+    assert ev["status"]=="TARGET_FROZEN_NOT_EXECUTED" and ev["simulation_runs"]==ev["simulation_step_calls"]==0
+    assert ev["target_identity"]==payload["canonical_sha256"] and ev["source_identity_count"]==82 and ev["P1_v2_static_supply"]==41 and ev["P2_v2_static_supply"]==37
+    assert ev["dynamic_gain_selector_used"] is False and ev["same_owner_B2_preserved"] is True and ev["selection_qualification"] is False
+    assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_EXECUTION_SEPARATE_SINGLE_USE_UNIT" and decisions[dec]["next_p0"]==exec_id
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_FRESH_V2_INTEGRATED_SELECTION_PREREGISTRATION_REQUIRED_NO_TRANSFER_MECHANISM_GAP"
+    assert issue["status"]=="ACTIVE_FRESH_V2_INTEGRATED_SELECTION_TARGET_FROZEN_EXECUTION_REQUIRED" and issue["next_experiment_ids"]==[exec_id]
     by={item["id"]:item for item in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="B0_AND_DYNAMIC_TRANSFER_SUBSTRATE_CLOSED_STANDING_VARIATION_PRESERVED"
-    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="EXISTING_POLICY_CAUSAL_JACOBIAN_OWNER_CONFIRMED_SAME_OWNER_B2_PRESERVED"
-    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="NO_NEW_VALUE_OR_TRANSFER_OWNER_REQUIRED_DYNAMIC_GAIN_IS_GRAPH_PHENOTYPE"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_FRESH_V2_INTEGRATED_B2_B4_PREREGISTRATION_REQUIRED"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="TRANSFER_PATH_IDENTIFIABILITY_CLOSED_RETURN_TO_INTEGRATED_SELECTION"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_FRESH_V2_INTEGRATED_B2_B4_TARGET_FROZEN_EXECUTION_REQUIRED"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="TRANSFER_PATH_IDENTIFIABILITY_CLOSED_FRESH_INTEGRATED_TARGET_FROZEN"
