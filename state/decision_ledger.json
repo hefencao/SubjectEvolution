@@ -3805,6 +3805,18 @@
         "EVID-SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW"
       ],
       "next_p0": "EXECUTE_ZERO_SIM_STATIC_SAMPLED_POLICY_CAUSAL_AFFORDANCE_V2_AUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-RESULT",
+      "experiment_id": "SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT",
+      "status": "STATIC_AFFORDANCE_V2_QUALIFIED_FRESH_B0_COLOCALIZATION_PREREQUISITE_NEXT",
+      "source_doc": "docs/迭代/v0.382_static_sampled_policy_causal_affordance_v2资格结果与下一步.md",
+      "decision": "Accept the formal zero-Simulation v2 classifier/supply audit. Do not jump directly to integrated V5 or reuse 329xxx. Because v2 changes the pre-treatment capability inclusion rule, first run one fresh v2-qualified two-panel primary+exact-heredity+generation1-first-write B0 co-localization prerequisite without clone/B2-B4. Only if both panels support that cheaper prerequisite may an independent review reconsider integrated Selection.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-RESULT",
+        "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-PREREGISTRATION"
+      ],
+      "next_p0": "PREREGISTER_FRESH_V2_CAPABILITY_QUALIFIED_SAMPLED_POLICY_B0_COLOCALIZATION"
     }
   ]
 }

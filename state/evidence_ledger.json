@@ -7365,6 +7365,36 @@
       "parent_evidence_ids": [
         "EVID-SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-RESULT",
+      "experiment_id": "SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT",
+      "evidence_class": "CONTRACT_AUDIT",
+      "status": "ZERO_SIM_STATIC_AFFORDANCE_V2_QUALIFIED_NO_SELECTION_AUTHORIZATION",
+      "source_doc": "docs/迭代/v0.382_static_sampled_policy_causal_affordance_v2资格结果与下一步.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "target_identity": "917f4c86ab327f5334e01890be9eaebe092746fdcadde92ada47ed5b36639baf",
+      "result_canonical_sha256": "657ce0670837ba4c1c0572104c567596449294ba55b62b4462a6a04f759cc391",
+      "result_file_sha256": "bd3c5dd073ff00c8700172956e1ffe50c2994677bbcc43817cfcbbdab6740cd2",
+      "historical_V3_v2_positive": 35,
+      "historical_V4_v2_positive": 36,
+      "fresh_family": "329xxx",
+      "P1_v2_static_supply": 42,
+      "P2_v2_static_supply": 30,
+      "direct_integrated_V5_authorized": false,
+      "fresh_B0_colocalization_prerequisite_admitted": true,
+      "same_owner_B2_preserved": true,
+      "production_runtime_change": false,
+      "selection_qualification": false,
+      "artifacts": [
+        "docs/迭代/v0.382_static_sampled_policy_causal_affordance_v2资格结果与下一步.md",
+        "docs/results/SUBJECT_NN_STATIC_SAMPLED_POLICY_CAUSAL_AFFORDANCE_V2_AUDIT.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-PREREGISTRATION",
+        "EVID-SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW"
+      ]
     }
   ]
 }

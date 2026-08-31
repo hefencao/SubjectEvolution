@@ -17835,12 +17835,12 @@
     {
       "id": "SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT",
       "type": "EXPERIMENT",
-      "status": "TARGET_FROZEN_ZERO_SIM_STATIC_AUDIT_PREREGISTRATION",
-      "evidence_class": "PREREGISTRATION",
+      "status": "COMPLETE_ZERO_SIM_STATIC_AFFORDANCE_V2_QUALIFIED_FRESH_B0_COLOCALIZATION_PREREQ_NEXT",
+      "evidence_class": "CONTRACT_AUDIT",
       "new_mechanism": false,
       "purpose": "Version and freeze an outcome-independent sampled-policy causal-overlap static capability classifier before any fresh integrated Selection target.",
       "parent_experiment_id": "SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW",
-      "source_doc": "docs/迭代/v0.381_static_sampled_policy_causal_affordance_v2资格预注册.md",
+      "source_doc": "docs/迭代/v0.382_static_sampled_policy_causal_affordance_v2资格结果与下一步.md",
       "stop_conditions": [
         "Simulation runs=0 and Simulation.step calls=0.",
         "Historical static-policy-learning-affordance-v1 remains frozen and is not rewritten.",
@@ -18004,14 +18004,53 @@
         "same_owner_B2_changed": false,
         "learner_policy_reproduction_changed": false,
         "selection_qualification": false,
-        "selection_gate_status": "HOLD_ZERO_SIM_STATIC_AFFORDANCE_V2_AUDIT_EXECUTION_REQUIRED",
+        "selection_gate_status": "HOLD_FRESH_V2_B0_COLOCALIZATION_PREREQUISITE_REQUIRED",
         "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
-        "next_p0": "EXECUTE_ZERO_SIM_STATIC_SAMPLED_POLICY_CAUSAL_AFFORDANCE_V2_AUDIT"
+        "next_p0": "PREREGISTER_FRESH_V2_CAPABILITY_QUALIFIED_SAMPLED_POLICY_B0_COLOCALIZATION",
+        "execution_result": {
+          "source_commit": "fd3b7b2cef0605f4c6e3230b861b63c06b3fd9d5",
+          "result_path": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_static_sampled_policy_causal_affordance_v2_audit_v1/result.json",
+          "result_schema": "se-subject-vm-static-sampled-policy-causal-affordance-v2-audit-result-v1",
+          "result_canonical_sha256": "657ce0670837ba4c1c0572104c567596449294ba55b62b4462a6a04f759cc391",
+          "result_file_sha256": "bd3c5dd073ff00c8700172956e1ffe50c2994677bbcc43817cfcbbdab6740cd2",
+          "target_identity": "917f4c86ab327f5334e01890be9eaebe092746fdcadde92ada47ed5b36639baf",
+          "simulation_runs": 0,
+          "simulation_step_calls": 0,
+          "historical_V3_v2_positive": 35,
+          "historical_V4_v2_positive": 36,
+          "fresh_P1_v1_positive": 52,
+          "fresh_P1_v2_positive": 42,
+          "fresh_P2_v1_positive": 44,
+          "fresh_P2_v2_positive": 30,
+          "fresh_P1_first24_unique": true,
+          "fresh_P2_first24_unique": true,
+          "selection_target_authorized_by_runner": false,
+          "formal_result_valid": true
+        },
+        "direct_integrated_V5_authorized": false,
+        "fresh_329_reuse_authorized": false,
+        "next_experiment_contract": {
+          "kind": "fresh-v2-capability-qualified-sampled-policy-B0-colocalization-prerequisite",
+          "fresh_identity_required": true,
+          "two_independent_panels": true,
+          "structures_per_panel": 24,
+          "pairs_per_panel": 12,
+          "v2_static_floor_required": true,
+          "primary_recurrence_required": true,
+          "exact_heredity_contribution_required": true,
+          "generation1_first_persistent_write_colocalization_required": true,
+          "B2_B3_B4_enabled": false,
+          "clone_or_neutral_branch_enabled": false,
+          "selection_qualification": false,
+          "production_learner_policy_reproduction_change": false,
+          "same_owner_B2_change": false
+        }
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-PREREGISTRATION"
+        "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-PREREGISTRATION",
+        "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-RESULT"
       ],
-      "result_summary": "Zero-Simulation v2 static classifier preregistration frozen on first clean 329xxx family. It reproduces V3/V4 causal-overlap counts and retains fixed-pool fresh supply P1=42/P2=30 v2 positives; no Selection execution or mechanism change is authorized."
+      "result_summary": "Formal zero-Simulation v2 audit exactly reproduces historical V3/V4 causal-overlap counts and fresh329 fixed-pool supply P1=42/P2=30. v2 static capability contract is qualified, but direct integrated V5 is not admitted because v2 changes panel inclusion. Next pay only the cheaper fresh v2-qualified primary+heredity+B0 co-localization prerequisite; 329xxx is retired."
     }
   ]
 }
