@@ -18832,12 +18832,12 @@
     {
       "id": "SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V2",
       "type": "EXPERIMENT",
-      "status": "PREREGISTRATION_COMPLETE_FRESH_REPLACEMENT_ALL_ANCHOR_POLICY_MARGIN_EXECUTION_SEPARATE_UNIT",
-      "evidence_class": "PREREGISTRATION",
+      "status": "COMPLETE_VALID_MARGIN_DIAGNOSTIC_ZERO_SAMPLED_ACTION_CROSSING_DYNAMIC_POLICY_GAIN_REVIEW_REQUIRED",
+      "evidence_class": "DEVELOPMENT_PROBE",
       "new_mechanism": false,
       "purpose": "Execute the repaired compact all-anchor fixed-draw policy-margin diagnostic on the first fresh replacement family after retired 350xxx.",
       "parent_experiment_id": "SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-TARGET-PAYLOAD-INVOCATION-REPAIR",
-      "source_doc": "docs/迭代/v0.389_fresh_replacement_v2_B0_all_anchor_policy_margin资格预注册.md",
+      "source_doc": "docs/迭代/v0.390_fresh355_all_anchor_policy_margin结果与动态policy_gain下一步.md",
       "stop_conditions": [
         "355xxx target/source identities immutable after freeze; no seed/world/horizon rescue.",
         "No rerun/resume/reassessment after formal launch.",
@@ -18846,8 +18846,8 @@
       ],
       "protocol": {
         "mode": "fresh-replacement-v2-b0-all-anchor-fixed-draw-policy-margin-preregistration",
-        "simulation_runs": 0,
-        "simulation_step_calls": 0,
+        "simulation_runs": 32,
+        "simulation_step_calls": "FORMAL_WORLD_EXECUTION",
         "target_path": "studies/d1z_subject_vm_v2_b0_all_anchor_policy_margin_v2/target.json",
         "target_identity": "6fa5272d477e8edf62c9b85d7ef95b7f2549cf2aff9f8094f14ef2ddf68c280a",
         "target_file_sha256": "7209017dbc473c94b5625afb72fa4bd46d7dead5b1f917fb3716688d1a50280f",
@@ -18994,7 +18994,66 @@
           "result_root_absent": true,
           "log_dir_absent": true
         },
-        "next_p0": "EXECUTE_FRESH_REPLACEMENT_V2_B0_ALL_ANCHOR_POLICY_MARGIN_DIAGNOSTIC"
+        "next_p0": "REVIEW_FIRST_WRITE_TO_ACTION_DIFFERENTIAL_POLICY_GAIN_AFTER_MARGIN_DIAGNOSTIC",
+        "execution_result": {
+          "source_commit": "2bd7008be1c90a55bd8def8a1558095152af5273",
+          "controller_rc": 0,
+          "final_world_count": 32,
+          "partial_world_count": 0,
+          "raw_report_count": 32,
+          "world_manifest_count": 32,
+          "nonempty_child_stderr_count": 0,
+          "controller_stderr_bytes": 0,
+          "independent_assessment_runs": 1,
+          "assessor_rc": 0,
+          "assessor_stderr_bytes": 0,
+          "panel_status": "COMPLETE_MARGIN_DIAGNOSTIC",
+          "evaluable_offset0_worlds": 32,
+          "censored_no_opportunity_worlds": 0,
+          "invalid_worlds": 0,
+          "offset0_sampled_action_divergence_worlds": 0,
+          "offset0_canonical_intent_divergence_worlds": 0,
+          "bounded_sampled_action_divergence_worlds": 0,
+          "bounded_canonical_intent_only_divergence_worlds": 2,
+          "treated_owner_first_crossing_worlds": 2,
+          "cross_owner_first_crossing_worlds": 0,
+          "offset0_probability_tv_median": 1.6341848946123047e-05,
+          "offset0_max_abs_cdf_shift_median": 1.6341848946221926e-05,
+          "offset0_neutral_nearest_boundary_margin_median": 0.05033209979201622,
+          "offset0_same_boundary_closure_fraction_median": 3.7293676876278657e-05,
+          "offset0_same_boundary_closure_fraction_max": 0.16305973172762736,
+          "offset0_same_boundary_closure_ge_1pct_worlds": 1,
+          "offset0_same_boundary_closure_ge_10pct_worlds": 1,
+          "bounded_max_same_boundary_closure_fraction_median": 0.0046165747001118695,
+          "bounded_max_same_boundary_closure_fraction_max": 0.6793180670185963,
+          "bounded_max_same_boundary_closure_ge_50pct_worlds": 2,
+          "bounded_boundary_flip_worlds": 0,
+          "offset0_no_logit_manifestation_worlds": 6,
+          "offset0_masked_action_only_logit_effect_worlds": 2,
+          "offset0_valid_action_distribution_shift_worlds": 24,
+          "canonical_intent_only_worlds": [
+            {
+              "world_seed": 355206,
+              "offset": 12,
+              "field": "argument_values"
+            },
+            {
+              "world_seed": 355224,
+              "offset": 14,
+              "field": "argument_values"
+            }
+          ],
+          "panel_canonical_sha256": "a89b66eee43c866e8f2f8c7c5123e25bab599ac98e1172e4ed0acb5080d55f42",
+          "panel_file_sha256": "d06f841fbd23eca99e39650068218283c0878a231ed543004b86383dbca53119",
+          "artifact_manifest_canonical_sha256": "02e4bca9761d88c42d486a2c5bc650827a344edbc42d50e2fab824de9832d455",
+          "artifact_manifest_file_sha256": "932fdd609f3a67e559065eae287fba37522e7ae775f089460fa849b5a6552f94",
+          "learning_rate_or_temperature_tuning_authorized": false,
+          "same_owner_B2_changed": false,
+          "selection_qualification": false,
+          "family_retired": true,
+          "rerun_resume_reassessment_authorized": false,
+          "next_p0": "REVIEW_FIRST_WRITE_TO_ACTION_DIFFERENTIAL_POLICY_GAIN_AFTER_MARGIN_DIAGNOSTIC"
+        }
       }
     }
   ]

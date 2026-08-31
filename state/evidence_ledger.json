@@ -7602,6 +7602,49 @@
         "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-TARGET-PAYLOAD-INVOCATION-REPAIR",
         "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V1-EXECUTION-HALTED"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V2-PANEL",
+      "experiment_id": "SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V2",
+      "evidence_class": "DEVELOPMENT_PROBE",
+      "status": "COMPLETE_VALID_MARGIN_DIAGNOSTIC_ZERO_SAMPLED_ACTION_CROSSING_DYNAMIC_POLICY_GAIN_REVIEW_REQUIRED",
+      "source_doc": "docs/迭代/v0.390_fresh355_all_anchor_policy_margin结果与动态policy_gain下一步.md",
+      "simulation_runs": 32,
+      "target_identity": "6fa5272d477e8edf62c9b85d7ef95b7f2549cf2aff9f8094f14ef2ddf68c280a",
+      "fresh_family": "355xxx",
+      "evaluable_offset0_worlds": 32,
+      "invalid_worlds": 0,
+      "offset0_sampled_action_crossings": 0,
+      "bounded_sampled_action_crossings": 0,
+      "bounded_canonical_intent_only_crossings": 2,
+      "offset0_no_logit_manifestation_worlds": 6,
+      "offset0_masked_only_logit_effect_worlds": 2,
+      "offset0_valid_action_distribution_shift_worlds": 24,
+      "offset0_same_boundary_closure_fraction_median": 3.7293676876278657e-05,
+      "offset0_same_boundary_closure_fraction_max": 0.16305973172762736,
+      "bounded_max_same_boundary_closure_fraction_median": 0.0046165747001118695,
+      "bounded_max_same_boundary_closure_fraction_max": 0.6793180670185963,
+      "panel_canonical_sha256": "a89b66eee43c866e8f2f8c7c5123e25bab599ac98e1172e4ed0acb5080d55f42",
+      "panel_file_sha256": "d06f841fbd23eca99e39650068218283c0878a231ed543004b86383dbca53119",
+      "artifact_manifest_canonical_sha256": "02e4bca9761d88c42d486a2c5bc650827a344edbc42d50e2fab824de9832d455",
+      "artifact_manifest_file_sha256": "932fdd609f3a67e559065eae287fba37522e7ae775f089460fa849b5a6552f94",
+      "selection_qualification": false,
+      "learning_rate_or_temperature_tuning_authorized": false,
+      "same_owner_B2_preserved": true,
+      "family_retired": true,
+      "rerun_or_reassessment_authorized": false,
+      "artifacts": [
+        "docs/迭代/v0.390_fresh355_all_anchor_policy_margin结果与动态policy_gain下一步.md",
+        "docs/results/SUBJECT_NN_V2_B0_ALL_ANCHOR_POLICY_MARGIN_V2.md",
+        "studies/d1z_subject_vm_v2_b0_all_anchor_policy_margin_v2/target.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_v2_b0_all_anchor_policy_margin_v2/panel_report.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_v2_b0_all_anchor_policy_margin_v2/artifact_manifest.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V2-PREREGISTRATION",
+        "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-TARGET-PAYLOAD-INVOCATION-REPAIR"
+      ],
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_v2_b0_all_anchor_policy_margin_v2"
     }
   ]
 }

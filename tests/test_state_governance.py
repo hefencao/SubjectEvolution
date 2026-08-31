@@ -4782,7 +4782,36 @@ def test_v0388_policy_margin_target_payload_invocation_repair_is_active() -> Non
     assert decisions[dec]["status"]=="VALIDATED_TARGET_PAYLOAD_INVOCATION_REPAIRED_FRESH_REPLACEMENT_PREREG_NEXT" and decisions[dec]["next_p0"]==next_p0
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
 
-def test_v0389_fresh_replacement_policy_margin_prereg_is_active() -> None:
+def test_v0389_fresh_replacement_policy_margin_prereg_is_frozen_history() -> None:
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    rid="SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V2"
+    source="docs/迭代/v0.389_fresh_replacement_v2_B0_all_anchor_policy_margin资格预注册.md"
+    target_rel="studies/d1z_subject_vm_v2_b0_all_anchor_policy_margin_v2/target.json"
+    evid=f"EVID-{rid}-PREREGISTRATION"; dec=f"DEC-{rid}-PREREGISTRATION"
+    next_p0="EXECUTE_FRESH_REPLACEMENT_V2_B0_ALL_ANCHOR_POLICY_MARGIN_DIAGNOSTIC"
+    target=ROOT/target_rel
+    assert hashlib.sha256(target.read_bytes()).hexdigest()=="7209017dbc473c94b5625afb72fa4bd46d7dead5b1f917fb3716688d1a50280f"
+    payload=json.loads(target.read_text(encoding="utf-8")); unsigned={k:v for k,v in payload.items() if k!="canonical_sha256"}
+    assert hashlib.sha256(json.dumps(unsigned,ensure_ascii=False,sort_keys=True,separators=(",",":")).encode()).hexdigest()==payload["canonical_sha256"]=="6fa5272d477e8edf62c9b85d7ef95b7f2549cf2aff9f8094f14ef2ddf68c280a"
+    for item in payload["source_identity"]: _assert_frozen_source_identity(item)
+    assert payload["study_id"]==rid and payload["fresh_seed_audit"]["selected_family"]=="355xxx"
+    assert payload["structure_panel"]["candidate_seeds"]==list(range(355101,355125))
+    assert payload["structure_panel"]["candidate_v2_positive_count"]==32 and payload["structure_panel"]["selected_count"]==24
+    assert payload["structure_panel"]["selected_panel_sha256"]=="b6492fdc8b1872aeb79e82fc3ad943c3c06f55271418ca441b85fd987b1e6a32"
+    assert [x["world_seed"] for x in payload["worlds"]]==list(range(355201,355233))
+    assert [x["assignment_seed"] for x in payload["worlds"]]==list(range(355301,355333))
+    assert payload["diagnostic_contract"]["world_count"]==32 and payload["diagnostic_contract"]["min_evaluable_worlds"]==24
+    assert payload["source_search_contract"]["ticks_max"]==256 and payload["branch_contract"]["post_intervention_ticks"]==16
+    assert payload["margin_contract"]["primary_surface"].startswith("offset0") and payload["margin_contract"]["no_effect_threshold"] is True
+    ev=evidence[evid]
+    assert ev["status"]=="FROZEN_FRESH_REPLACEMENT_V2_B0_ALL_ANCHOR_POLICY_MARGIN_NO_EXECUTION" and ev["source_doc"]==source
+    assert ev["simulation_runs"]==ev["simulation_step_calls"]==0 and ev["target_identity"]==payload["canonical_sha256"]
+    assert ev["fresh_family"]=="355xxx" and ev["v2_static_supply"]==32 and ev["world_count"]==32
+    assert ev["selection_qualification"] is False and ev["same_owner_B2_preserved"] is True and ev["production_runtime_change"] is False
+    assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_FRESH_REPLACEMENT_POLICY_MARGIN_EXECUTION_SEPARATE_UNIT" and decisions[dec]["next_p0"]==next_p0
+
+def test_v0390_fresh355_margin_result_is_active_and_action_crossing_is_zero() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
@@ -4790,44 +4819,48 @@ def test_v0389_fresh_replacement_policy_margin_prereg_is_active() -> None:
     decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
     hypotheses=_json("state/hypothesis_ledger.json")
     rid="SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V2"
-    parent="SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-TARGET-PAYLOAD-INVOCATION-REPAIR"
-    source="docs/迭代/v0.389_fresh_replacement_v2_B0_all_anchor_policy_margin资格预注册.md"
-    target_rel="studies/d1z_subject_vm_v2_b0_all_anchor_policy_margin_v2/target.json"
-    evid=f"EVID-{rid}-PREREGISTRATION"; dec=f"DEC-{rid}-PREREGISTRATION"
-    next_p0="EXECUTE_FRESH_REPLACEMENT_V2_B0_ALL_ANCHOR_POLICY_MARGIN_DIAGNOSTIC"
+    source="docs/迭代/v0.390_fresh355_all_anchor_policy_margin结果与动态policy_gain下一步.md"
+    evid=f"EVID-{rid}-PANEL"; dec=f"DEC-{rid}-PANEL"
+    next_p0="REVIEW_FIRST_WRITE_TO_ACTION_DIFFERENTIAL_POLICY_GAIN_AFTER_MARGIN_DIAGNOSTIC"
     assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
     assert manifest["active_iteration_source"]==source
     assert manifest["active_task"]=={
-        "id":rid,
-        "status":"PREREGISTRATION_COMPLETE_FRESH_REPLACEMENT_ALL_ANCHOR_POLICY_MARGIN_EXECUTION_SEPARATE_UNIT",
-        "purpose":"Execute the frozen fresh355 compact all-anchor policy-margin diagnostic once from a clean prereg commit.",
-        "next_p0":next_p0,
+      "id":rid,
+      "status":"COMPLETE_VALID_MARGIN_DIAGNOSTIC_ZERO_SAMPLED_ACTION_CROSSING_DYNAMIC_POLICY_GAIN_REVIEW_REQUIRED",
+      "purpose":"Close fresh355 margin evidence and review why persistent writes usually have low immediate gain on currently valid categorical Actions.",
+      "next_p0":next_p0,
     }
-    x=experiments[rid]; pr=x["protocol"]
-    assert x["parent_experiment_id"]==parent and x["status"]=="PREREGISTRATION_COMPLETE_FRESH_REPLACEMENT_ALL_ANCHOR_POLICY_MARGIN_EXECUTION_SEPARATE_UNIT"
-    assert pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["target_path"]==target_rel
-    assert pr["target_identity"]=="6fa5272d477e8edf62c9b85d7ef95b7f2549cf2aff9f8094f14ef2ddf68c280a"
-    assert pr["target_file_sha256"]=="7209017dbc473c94b5625afb72fa4bd46d7dead5b1f917fb3716688d1a50280f" and pr["source_identity_count"]==34
-    target=ROOT/target_rel; assert hashlib.sha256(target.read_bytes()).hexdigest()==pr["target_file_sha256"]
-    payload=json.loads(target.read_text(encoding="utf-8")); unsigned={k:v for k,v in payload.items() if k!="canonical_sha256"}
-    assert hashlib.sha256(json.dumps(unsigned,ensure_ascii=False,sort_keys=True,separators=(",",":")).encode()).hexdigest()==pr["target_identity"]==payload["canonical_sha256"]
-    for item in payload["source_identity"]: _assert_frozen_source_identity(item)
-    assert pr["fresh_family"]=="355xxx" and pr["structure_candidate_seeds"]==list(range(355101,355125))
-    assert pr["v1_static_supply"]==50 and pr["v2_static_supply"]==32 and pr["selected_count"]==pr["selected_unique"]==24
-    assert pr["selected_panel_sha256"]=="b6492fdc8b1872aeb79e82fc3ad943c3c06f55271418ca441b85fd987b1e6a32"
-    assert pr["world_seeds"]==list(range(355201,355233)) and pr["assignment_seeds"]==list(range(355301,355333)) and pr["world_count"]==32
-    assert pr["min_evaluable_worlds"]==24 and pr["source_search_ticks"]==256 and pr["post_intervention_ticks"]==16 and pr["max_workers"]==16
-    assert pr["offset0_primary_continuous_surface"] is True and pr["bounded_secondary_manifestation"] is True and pr["persistent_full_multi_owner_trace"] is False
-    assert pr["validated_target_payload_invocation_repair_present"] is True and pr["no_effect_threshold"] is True and pr["no_opportunity_is_censor"] is True
-    assert pr["same_owner_B2_changed"] is False and pr["production_runtime_change"] is False and pr["selection_qualification"] is False
-    assert pr["prefreeze"]=={"tests_passed":15,"tests_failed":0,"deterministic_target_rebuild_exact":True,"target_verify_passed":True,"result_root_absent":True,"log_dir_absent":True}
-    ev=evidence[evid]; assert ev["status"]=="FROZEN_FRESH_REPLACEMENT_V2_B0_ALL_ANCHOR_POLICY_MARGIN_NO_EXECUTION" and ev["simulation_runs"]==ev["simulation_step_calls"]==0
-    assert ev["target_identity"]==pr["target_identity"] and ev["fresh_family"]=="355xxx" and ev["v2_static_supply"]==32 and ev["world_count"]==32
-    assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_FRESH_REPLACEMENT_POLICY_MARGIN_EXECUTION_SEPARATE_UNIT" and decisions[dec]["next_p0"]==next_p0
+    x=experiments[rid]; pr=x["protocol"]; out=pr["execution_result"]
+    assert x["status"]=="COMPLETE_VALID_MARGIN_DIAGNOSTIC_ZERO_SAMPLED_ACTION_CROSSING_DYNAMIC_POLICY_GAIN_REVIEW_REQUIRED" and x["source_doc"]==source
+    assert out["source_commit"]=="2bd7008be1c90a55bd8def8a1558095152af5273" and out["controller_rc"]==out["assessor_rc"]==0
+    assert (out["final_world_count"],out["partial_world_count"],out["raw_report_count"],out["world_manifest_count"])==(32,0,32,32)
+    assert out["evaluable_offset0_worlds"]==32 and out["censored_no_opportunity_worlds"]==out["invalid_worlds"]==0
+    assert out["offset0_sampled_action_divergence_worlds"]==0 and out["offset0_canonical_intent_divergence_worlds"]==0
+    assert out["bounded_sampled_action_divergence_worlds"]==0 and out["bounded_canonical_intent_only_divergence_worlds"]==2
+    assert out["treated_owner_first_crossing_worlds"]==2 and out["cross_owner_first_crossing_worlds"]==0
+    assert out["offset0_no_logit_manifestation_worlds"]==6 and out["offset0_masked_action_only_logit_effect_worlds"]==2 and out["offset0_valid_action_distribution_shift_worlds"]==24
+    assert out["offset0_same_boundary_closure_fraction_median"]==pytest.approx(3.7293676876278657e-05)
+    assert out["offset0_same_boundary_closure_fraction_max"]==pytest.approx(0.16305973172762736)
+    assert out["bounded_max_same_boundary_closure_fraction_median"]==pytest.approx(0.0046165747001118695)
+    assert out["bounded_max_same_boundary_closure_fraction_max"]==pytest.approx(0.6793180670185963)
+    assert out["bounded_boundary_flip_worlds"]==0
+    assert out["canonical_intent_only_worlds"]==[{"world_seed":355206,"offset":12,"field":"argument_values"},{"world_seed":355224,"offset":14,"field":"argument_values"}]
+    assert out["panel_canonical_sha256"]=="a89b66eee43c866e8f2f8c7c5123e25bab599ac98e1172e4ed0acb5080d55f42"
+    assert out["panel_file_sha256"]=="d06f841fbd23eca99e39650068218283c0878a231ed543004b86383dbca53119"
+    assert out["artifact_manifest_canonical_sha256"]=="02e4bca9761d88c42d486a2c5bc650827a344edbc42d50e2fab824de9832d455"
+    assert out["artifact_manifest_file_sha256"]=="932fdd609f3a67e559065eae287fba37522e7ae775f089460fa849b5a6552f94"
+    assert out["learning_rate_or_temperature_tuning_authorized"] is False and out["selection_qualification"] is False and out["same_owner_B2_changed"] is False
+    assert out["family_retired"] is True and out["rerun_resume_reassessment_authorized"] is False and out["next_p0"]==next_p0
+    ev=evidence[evid]
+    assert ev["status"]=="COMPLETE_VALID_MARGIN_DIAGNOSTIC_ZERO_SAMPLED_ACTION_CROSSING_DYNAMIC_POLICY_GAIN_REVIEW_REQUIRED" and ev["simulation_runs"]==32
+    assert ev["offset0_sampled_action_crossings"]==ev["bounded_sampled_action_crossings"]==0 and ev["bounded_canonical_intent_only_crossings"]==2
+    assert ev["offset0_no_logit_manifestation_worlds"]==6 and ev["offset0_masked_only_logit_effect_worlds"]==2 and ev["offset0_valid_action_distribution_shift_worlds"]==24
+    assert decisions[dec]["status"]=="VALID_MARGIN_DIAGNOSTIC_ACTION_DIFFERENTIAL_POLICY_GAIN_SOURCE_REVIEW_NEXT" and decisions[dec]["next_p0"]==next_p0
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    assert issue["status"]=="ACTIVE_FRESH_REPLACEMENT_POLICY_MARGIN_PREREG_FROZEN_EXECUTION_REQUIRED"
+    assert issue["status"]=="ACTIVE_FIRST_WRITE_TO_ACTION_DIFFERENTIAL_POLICY_GAIN_SOURCE_REVIEW_REQUIRED"
     by={item["id"]:item for item in issue["competing_explanations"]}
-    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="FRESH_POLICY_MARGIN_DIAGNOSTIC_PREREG_FROZEN_AWAITING_EXECUTION"
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_PENDING_FRESH_POLICY_MARGIN_RESULT"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="TARGET_PAYLOAD_INVOCATION_REPAIRED_REPLACEMENT_TARGET_FROZEN"
+    assert by["HYP-SUBNNSELECT-A-EXPOSURE"]["status"]=="B0_EXPOSURE_CLOSED_32_OF_32_FRESH_MARGIN_WORLDS"
+    assert by["HYP-SUBNNSELECT-C-VALUE"]["status"]=="FIRST_WRITE_EFFECT_REAL_BUT_ACTION_DIFFERENTIAL_POLICY_GAIN_TYPICALLY_SMALL_SOURCE_REVIEW_REQUIRED"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_ZERO_SAMPLED_ACTION_CROSSING_POLICY_GAIN_LAYER_OPEN"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="MARGIN_OBSERVABILITY_CLOSED_DYNAMIC_GAIN_CAUSE_NOT_YET_IDENTIFIED"

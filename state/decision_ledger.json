@@ -3901,6 +3901,18 @@
         "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-TARGET-PAYLOAD-INVOCATION-REPAIR"
       ],
       "next_p0": "EXECUTE_FRESH_REPLACEMENT_V2_B0_ALL_ANCHOR_POLICY_MARGIN_DIAGNOSTIC"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V2-PANEL",
+      "experiment_id": "SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V2",
+      "status": "VALID_MARGIN_DIAGNOSTIC_ACTION_DIFFERENTIAL_POLICY_GAIN_SOURCE_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.390_fresh355_all_anchor_policy_margin结果与动态policy_gain下一步.md",
+      "decision": "Accept fresh355 as a valid complete margin diagnostic. B0 is available in 32/32 worlds, but no sampled categorical Action crossing occurs within the fixed16 window. Continuous CDF displacement is typically tiny relative to the matching decision boundary and some first-write effects are delayed or masked. Do not tune plasticity/temperature or rerun seeds. Return to zero-Simulation source review of write magnitude, sampled-policy credit scale, dynamic locus-to-output gain, activation phase/delay and Action-mask alignment before any new formal panel.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V2-PANEL",
+        "EVID-SUBJECT-NN-V2-B0-ALL-ANCHOR-POLICY-MARGIN-DIAGNOSTIC-V2-PREREGISTRATION"
+      ],
+      "next_p0": "REVIEW_FIRST_WRITE_TO_ACTION_DIFFERENTIAL_POLICY_GAIN_AFTER_MARGIN_DIAGNOSTIC"
     }
   ]
 }
