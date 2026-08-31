@@ -4124,7 +4124,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_SECOND_VALID_INTEGRATED_NONQUALIFICATION_DYNAMIC_PLASTICITY_SELECTION_ALIGNMENT_REVIEW_REQUIRED",
+      "status": "ACTIVE_GENERIC_NODE_INTRINSIC_EVOLVABILITY_COMPONENT_ADMITTED_SELECTION_RETEST_BLOCKED",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
@@ -4407,8 +4407,8 @@
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SECOND_VALID_INTEGRATED_NONQUALIFICATION_STANDING_SELECTION_VS_PLASTIC_BEHAVIOR_ALIGNMENT_OPEN",
-          "statement": "V4 and corrected-v2 V6 are both mechanically valid with 0 integrated pair. V6 standing primary+heredity pairs have static plastic causal paths and logit effects but 0 B2, while all B2/B3/B4 occur outside the standing set. Dynamic heritable-selection versus lifetime-plastic behavioral alignment is the next source-first question.",
+          "status": "SELECTION_RETEST_BLOCKED_GENERIC_INTRINSIC_EVOLVABILITY_COMPONENT_FIRST",
+          "statement": "V4+V6 valid nonqualification remains frozen. Existing plasticity evolution is not absent, but generic topology mutation lacks node period/base-bias reachability. Close that generic substrate component before any further Selection retest; no claim that it will rescue Selection.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4495,17 +4495,18 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-INTEGRATED-V5-REPORT-PROVENANCE-SYMBOL-CLOSURE-REPAIR",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V6-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V6-PANEL"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V6-PANEL",
+            "EVID-SUBJECT-NN-V6-PLASTICITY-SELECTION-EVOLVABILITY-ALIGNMENT-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_VALID_V6_HERITABLE_SELECTION_VS_LIFETIME_PLASTIC_POLICY_ALIGNMENT"
+            "IMPLEMENT_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY"
           ]
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "MECHANICAL_STATIC_AND_OWNER_IDENTIFIABILITY_CLOSED_DYNAMIC_ALIGNMENT_REVIEW_REQUIRED",
-          "statement": "Clone, report provenance, static v2 capability, same-owner B2 and policy causal Jacobian boundaries are closed. A third same-formal panel is not identifiable as a new mechanism discriminator until the dynamic plasticity-selection alignment question is reviewed at source level.",
+          "status": "GENERIC_NODE_INTRINSIC_EVOLVABILITY_COVERAGE_GAP_CONFIRMED",
+          "statement": "Source + zero-Simulation production-birth probe confirm inherited activation_period/base bias are unreachable by current generic topology mutation despite broad other mutation activity. This is a generic evolvability coverage gap analogous to prior retention evolvability, not an outcome-specific selector.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4589,16 +4590,17 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-INTEGRATED-V5-REPORT-PROVENANCE-SYMBOL-CLOSURE-REPAIR",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V6-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V6-PANEL"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V6-PANEL",
+            "EVID-SUBJECT-NN-V6-PLASTICITY-SELECTION-EVOLVABILITY-ALIGNMENT-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_VALID_V6_HERITABLE_SELECTION_VS_LIFETIME_PLASTIC_POLICY_ALIGNMENT"
+            "IMPLEMENT_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY"
           ]
         }
       ],
       "note": "v0.396 halted before any final report because study-local report provenance referenced an unimported symbol. This is not Selection evidence. 362xxx is retired; repair must be zero-Simulation and followed by fresh replacement.",
       "next_experiment_ids": [
-        "REVIEW_VALID_V6_HERITABLE_SELECTION_VS_LIFETIME_PLASTIC_POLICY_ALIGNMENT"
+        "IMPLEMENT_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY"
       ]
     }
   ],

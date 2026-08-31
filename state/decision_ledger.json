@@ -4020,6 +4020,18 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PANEL"
       ],
       "next_p0": "REVIEW_VALID_V6_HERITABLE_SELECTION_VS_LIFETIME_PLASTIC_POLICY_ALIGNMENT"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-V6-PLASTICITY-SELECTION-EVOLVABILITY-ALIGNMENT-REVIEW",
+      "experiment_id": "REVIEW_VALID_V6_HERITABLE_SELECTION_VS_LIFETIME_PLASTIC_POLICY_ALIGNMENT",
+      "status": "GENERIC_NODE_INTRINSIC_EVOLVABILITY_COMPONENT_ADMITTED_NO_V7",
+      "source_doc": "docs/迭代/v0.400_V6后heritable_selection与lifetime_plasticity动态对齐_source-first审查.md",
+      "decision": "After the second valid integrated nonqualification, do not launch V7 or tune policy/learning. Existing topology/plasticity evolution already provides heritable learning-capacity variation, but generic birth evolution cannot mutate inherited node activation period or base bias. Admit a role-neutral period+bias intrinsic-node evolvability component analogous to the earlier retention evolvability repair; component qualification is independent of Selection outcome.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-V6-PLASTICITY-SELECTION-EVOLVABILITY-ALIGNMENT-REVIEW",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V6-PANEL"
+      ],
+      "next_p0": "IMPLEMENT_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY"
     }
   ]
 }

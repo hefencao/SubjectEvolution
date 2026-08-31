@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_FRESH_REPLACEMENT_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V6",
+  "active_experiment_id": "REVIEW_VALID_V6_HERITABLE_SELECTION_VS_LIFETIME_PLASTIC_POLICY_ALIGNMENT",
   "next_experiment_ids": [
-    "REVIEW_VALID_V6_HERITABLE_SELECTION_VS_LIFETIME_PLASTIC_POLICY_ALIGNMENT"
+    "IMPLEMENT_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY"
   ],
   "experiments": [
     {
@@ -20309,12 +20309,12 @@
     {
       "id": "REVIEW_VALID_V6_HERITABLE_SELECTION_VS_LIFETIME_PLASTIC_POLICY_ALIGNMENT",
       "type": "CONTRACT_REVIEW",
-      "status": "PENDING_ZERO_SIM_HERITABLE_SELECTION_LIFETIME_PLASTIC_POLICY_ALIGNMENT_REVIEW",
+      "status": "COMPLETE_ZERO_SIM_GENERIC_NODE_INTRINSIC_EVOLVABILITY_GAP_CONFIRMED_COMPONENT_IMPLEMENTATION_ADMITTED",
       "evidence_class": "CONTRACT_REVIEW",
       "new_mechanism": false,
-      "purpose": "Review whether the heritable graph dimensions carrying standing Selection leverage are dynamically aligned with the lifetime-plastic node-bias/edge-forward-gate subspace strongly enough to manifest through ordinary categorical policy, after two valid integrated nonqualifications.",
+      "purpose": "Determine whether V6 reflects a missing generic plasticity/evolvability degree of freedom rather than a need for target-specific tuning; source audit confirms existing plasticity evolution is real but generic topology birth evolution cannot mutate inherited node activation period or base bias.",
       "parent_experiment_id": "EXECUTE_FRESH_REPLACEMENT_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V6",
-      "source_doc": "docs/迭代/v0.399_fresh364_integrated_selection_v6_valid_not_qualified与plasticity_selection_alignment下一步.md",
+      "source_doc": "docs/迭代/v0.400_V6后heritable_selection与lifetime_plasticity动态对齐_source-first审查.md",
       "stop_conditions": [
         "Simulation=0 and Simulation.step calls=0.",
         "Do not create or preregister V7 before this review closes.",
@@ -20327,17 +20327,121 @@
         "simulation_step_calls": 0,
         "fresh_target_created": false,
         "shared_runtime_change": false,
-        "selection_qualification": false,
         "historical_364xxx_reassessment_authorized": false,
-        "third_integrated_panel_before_review_authorized": false
+        "third_integrated_panel_before_review_authorized": false,
+        "existing_heritable_plasticity_knobs_confirmed": [
+          "node_eligibility_gate",
+          "edge_eligibility_gate",
+          "node_plasticity_flags",
+          "edge_plasticity_flags",
+          "node_eligibility_temporal_mix",
+          "edge_eligibility_temporal_mix",
+          "node_modulation_gate",
+          "node_output_gate",
+          "edge_forward_gate",
+          "topology/routing"
+        ],
+        "historical_generic_evolvability_evidence": [
+          "SG-06A generic topology reachability/heredity",
+          "SG-46 heritable attribution-learning-capacity variation",
+          "SG-14 mutation→lifetime-learning→lifecycle-selection useful readout enrichment"
+        ],
+        "global_step_scale_is_heritable": false,
+        "per_entity_learning_rate_owner_admitted": false,
+        "latent_owner_admitted": false,
+        "correlated_motif_mutation_admitted": false,
+        "structural_mutation_coverage_gap": {
+          "node_activation_period": true,
+          "node_bias": true,
+          "node_region_intentionally_partition_owned": true,
+          "specialized_trace_prediction_fields_outside_generic_topology_owner": true
+        },
+        "zero_sim_sg06a_birth_probe": {
+          "lineages": 16,
+          "generations": 4,
+          "expressed_nodes": 29,
+          "expressed_edges": 21,
+          "node_expression_mutations": 33,
+          "node_operator_mutations": 23,
+          "node_phase_mutations": 29,
+          "node_input_mutations": 26,
+          "node_output_mutations": 28,
+          "edge_expression_mutations": 33,
+          "edge_routing_mutations": 26,
+          "edge_parameter_mutations": 24,
+          "expressed_phase_values": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "expressed_period_values": [
+            1
+          ],
+          "nonzero_expressed_base_bias_count": 0,
+          "max_abs_base_bias": 0.0,
+          "nonzero_output_gate_count": 16,
+          "nonzero_edge_gate_count": 21
+        },
+        "period_independent_dynamic_manifestation_evidence": true,
+        "base_bias_v6_root_cause_claimed": false,
+        "admitted_component": "GENERIC_NODE_INTRINSIC_PARAMETER_EVOLVABILITY_PERIOD_AND_BASE_BIAS",
+        "component_is_selection_rescue": false,
+        "selection_qualification": false,
+        "same_owner_B2_changed": false,
+        "V7_authorized": false,
+        "next_p0": "IMPLEMENT_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY"
       },
       "evidence_ids": [
+        "EVID-SUBJECT-NN-V6-PLASTICITY-SELECTION-EVOLVABILITY-ALIGNMENT-REVIEW",
         "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V6-PANEL"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation source review only; no mechanism or V7 target is admitted yet.",
+      "result_summary": "Zero-Simulation source review rejects a missing credit owner, per-entity learning-rate gene, latent ownership, correlated motif mutation and immediate V7. Existing mutation owners already generate heritable learning-capacity variation. A narrower generic direct-phenotype evolvability gap is confirmed: inherited node activation_period and base node_bias can vary in standing bootstrap but cannot be produced by current generic topology birth mutation from template/zero founders. Admit a role-neutral intrinsic-node-parameter evolvability component only; no Selection repair claim.",
       "development_seeds": [],
-      "next_experiment_ids": []
+      "next_experiment_ids": [
+        "IMPLEMENT_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY"
+      ]
+    },
+    {
+      "id": "IMPLEMENT_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY",
+      "type": "ENGINEERING",
+      "status": "PENDING_DEFAULT_OFF_GENERIC_NODE_PERIOD_BIAS_EVOLVABILITY_IMPLEMENTATION",
+      "evidence_class": "ENGINEERING",
+      "new_mechanism": true,
+      "purpose": "Extend the existing generic topology birth-evolution owner so hereditary node activation period and base bias can acquire role-neutral bounded mutation variation, with default-off exact parity and no Selection semantics.",
+      "parent_experiment_id": "REVIEW_VALID_V6_HERITABLE_SELECTION_VS_LIFETIME_PLASTIC_POLICY_ALIGNMENT",
+      "source_doc": "docs/迭代/v0.400_V6后heritable_selection与lifetime_plasticity动态对齐_source-first审查.md",
+      "stop_conditions": [
+        "Do not create or execute V7.",
+        "Do not read Action, feedback semantics, fitness, lineage performance, V6 pair identity or assessor output in mutation.",
+        "Preserve newborn reset of learned deltas and same-owner B2.",
+        "Shared config/lifecycle change requires engineering version bump and bounded FULL.",
+        "Engineering acceptance is component reachability/heredity/default-off parity, not Selection outcome."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "shared_runtime_change": true,
+        "version_bump_required": true,
+        "full_required": true,
+        "default_off_exact_parity_required": true,
+        "selection_qualification": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-V6-PLASTICITY-SELECTION-EVOLVABILITY-ALIGNMENT-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending generic engineering only; no V7 or Selection rerun is authorized.",
+      "development_seeds": [],
+      "next_experiment_ids": [],
+      "mechanism_admission": {
+        "mechanism_kind": "generic-graph-evolvability",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-V6-PLASTICITY-SELECTION-EVOLVABILITY-ALIGNMENT-REVIEW"
+        ],
+        "existing_mechanisms_inadequate_reason": "Production SG-06A birth evolution changes generic node expression/operator/phase/input/output/retention/modulation and edge structure, while hereditary node_activation_period and node_bias have no birth-mutation writer. A zero-Simulation 16-lineage x4-generation production-birth probe produced 29 expressed nodes and 21 edges with broad registered mutation exposure, yet every expressed period remained 1 and every expressed base bias remained exactly 0. Existing exact heredity can preserve bootstrap variation but cannot generate new period/base-bias standing variation from clean/template founders."
+      }
     }
   ]
 }
