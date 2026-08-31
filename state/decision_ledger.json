@@ -3996,6 +3996,18 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-EXECUTION-HALTED"
       ],
       "next_p0": "PREREGISTER_FRESH_REPLACEMENT_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V6"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V6-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_FRESH_REPLACEMENT_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V6",
+      "status": "PREREGISTRATION_COMPLETE_EXECUTION_SEPARATE_SINGLE_USE_UNIT",
+      "source_doc": "docs/迭代/v0.398_fresh_replacement_v2_capability_integrated_B2_B4_selection_v6预注册.md",
+      "decision": "Freeze fresh364 V6 replacement target after report-provenance closure repair. Dynamic gain remains unfiltered; same-owner B0-B4 science is unchanged. Selection remains HOLD until the separate single-use 32-arm execution completes mechanically and is assessed exactly once.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V6-PREREGISTRATION",
+        "EVID-SUBJECT-NN-INTEGRATED-V5-REPORT-PROVENANCE-SYMBOL-CLOSURE-REPAIR"
+      ],
+      "next_p0": "EXECUTE_FRESH_REPLACEMENT_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V6"
     }
   ]
 }

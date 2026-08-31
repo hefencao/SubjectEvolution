@@ -7954,6 +7954,41 @@
       "parent_evidence_ids": [
         "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-EXECUTION-HALTED"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V6-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_FRESH_REPLACEMENT_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V6",
+      "evidence_class": "PREREGISTRATION",
+      "status": "TARGET_FROZEN_NOT_EXECUTED",
+      "source_doc": "docs/迭代/v0.398_fresh_replacement_v2_capability_integrated_B2_B4_selection_v6预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "target_identity": "1e2e5bc523ea386586f64338bcb995b18dfdb16adaffa5d565d44b5e1d0b2ea6",
+      "target_file_sha256": "18181a3d511dfb20e6b7eb0c31cde2c743d4b9ea729ae995c4e3922efdacd8be",
+      "source_identity_count": 93,
+      "fresh_family": "364xxx",
+      "P1_v2_supply": 39,
+      "P2_v2_supply": 37,
+      "P1_panel_sha256": "fae11f5a07be021ee685b1224ef401080e25068a4875809acfb54eeca3f72398",
+      "P2_panel_sha256": "00a2f76069d0989b9139f0985f39302db0a19d3fb0d99cd1b5221954eb756c88",
+      "v6_tests_passed": 42,
+      "repaired_v5_tests_passed": 42,
+      "report_provenance_closure_repaired": true,
+      "dynamic_gain_selector_used": false,
+      "same_owner_B2_preserved": true,
+      "selection_qualification": false,
+      "production_runtime_change": false,
+      "rerun_or_resume_authorized": false,
+      "artifacts": [
+        "docs/迭代/v0.398_fresh_replacement_v2_capability_integrated_B2_B4_selection_v6预注册.md",
+        "studies/d1z_subject_vm_sampled_policy_selection_integrated_v6/target.json",
+        "studies/d1z_subject_vm_sampled_policy_selection_integrated_v6/contract.py",
+        "studies/d1z_subject_vm_sampled_policy_selection_integrated_v6/run_probe.py",
+        "studies/d1z_subject_vm_sampled_policy_selection_integrated_v6/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-INTEGRATED-V5-REPORT-PROVENANCE-SYMBOL-CLOSURE-REPAIR"
+      ]
     }
   ]
 }

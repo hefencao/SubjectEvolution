@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REPAIR_INTEGRATED_V5_REPORT_PROVENANCE_SYMBOL_CLOSURE_ZERO_SIM",
+  "active_experiment_id": "PREREGISTER_FRESH_REPLACEMENT_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V6",
   "next_experiment_ids": [
-    "PREREGISTER_FRESH_REPLACEMENT_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V6"
+    "EXECUTE_FRESH_REPLACEMENT_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V6"
   ],
   "experiments": [
     {
@@ -19971,12 +19971,12 @@
     {
       "id": "PREREGISTER_FRESH_REPLACEMENT_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V6",
       "type": "PREREGISTRATION_UNIT",
-      "status": "PENDING_CLEAN_REPAIR_COMMIT_NO_TARGET_NO_SIMULATION",
+      "status": "PREREGISTRATION_COMPLETE_TARGET_FROZEN_EXECUTION_SEPARATE_SINGLE_USE_UNIT",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
-      "purpose": "From a clean v0.397 repair commit, freeze the first complete clean post-362 family as a protocol-exact v2-capability integrated Selection V6 replacement without outcome/dynamic-gain selection.",
+      "purpose": "Freeze fresh364 as the first clean post-362 v2-positive protocol-exact integrated Selection V6 replacement after report-provenance closure repair; formal execution remains a separate single-use unit.",
       "parent_experiment_id": "REPAIR_INTEGRATED_V5_REPORT_PROVENANCE_SYMBOL_CLOSURE_ZERO_SIM",
-      "source_doc": "docs/迭代/v0.397_integrated_v5_report_provenance_symbol_closure_zero_sim修复.md",
+      "source_doc": "docs/迭代/v0.398_fresh_replacement_v2_capability_integrated_B2_B4_selection_v6预注册.md",
       "stop_conditions": [
         "Do not select a family or create a target before the v0.397 repair commit is clean.",
         "Do not reuse 362xxx or read its partial science.",
@@ -19985,15 +19985,243 @@
         "Simulation=0 in preregistration; execution is a later single-use unit."
       ],
       "protocol": {
+        "mode": "fresh-replacement-v2-capability-sampled-policy-balanced-integrated-b2-b4-v6-preregistration",
         "simulation_runs": 0,
         "simulation_step_calls": 0,
-        "fresh_target_created": false,
+        "runtime_baseline_version": "0.265.0",
+        "runtime_schema": "se-subject-vm-runtime-v26",
+        "target_path": "studies/d1z_subject_vm_sampled_policy_selection_integrated_v6/target.json",
+        "target_identity": "1e2e5bc523ea386586f64338bcb995b18dfdb16adaffa5d565d44b5e1d0b2ea6",
+        "target_file_sha256": "18181a3d511dfb20e6b7eb0c31cde2c743d4b9ea729ae995c4e3922efdacd8be",
+        "source_identity_count": 93,
+        "fresh_family": "364xxx",
+        "rejected_fresh_families": [
+          {
+            "family": "363xxx",
+            "example_token": 363381,
+            "example_path": "docs/迭代/v0.60/D3F_SUPPLIED_RESULTS.json"
+          }
+        ],
+        "structure_panels": {
+          "P1": {
+            "candidate_seeds": [
+              364101,
+              364102,
+              364103,
+              364104,
+              364105,
+              364106,
+              364107,
+              364108,
+              364109,
+              364110,
+              364111,
+              364112,
+              364113,
+              364114,
+              364115,
+              364116,
+              364117,
+              364118,
+              364119,
+              364120,
+              364121,
+              364122,
+              364123,
+              364124
+            ],
+            "historical_v1_positive": 52,
+            "v2_positive": 39,
+            "selected_count": 24,
+            "selected_unique": 24,
+            "selected_panel_sha256": "fae11f5a07be021ee685b1224ef401080e25068a4875809acfb54eeca3f72398"
+          },
+          "P2": {
+            "candidate_seeds": [
+              364125,
+              364126,
+              364127,
+              364128,
+              364129,
+              364130,
+              364131,
+              364132,
+              364133,
+              364134,
+              364135,
+              364136,
+              364137,
+              364138,
+              364139,
+              364140,
+              364141,
+              364142,
+              364143,
+              364144,
+              364145,
+              364146,
+              364147,
+              364148
+            ],
+            "historical_v1_positive": 59,
+            "v2_positive": 37,
+            "selected_count": 24,
+            "selected_unique": 24,
+            "selected_panel_sha256": "00a2f76069d0989b9139f0985f39302db0a19d3fb0d99cd1b5221954eb756c88"
+          }
+        },
+        "world_seeds": [
+          364201,
+          364202,
+          364203,
+          364204,
+          364205,
+          364206,
+          364207,
+          364208
+        ],
+        "assignment_seeds": [
+          364301,
+          364302,
+          364303,
+          364304,
+          364305,
+          364306,
+          364307,
+          364308
+        ],
+        "replacement_seeds": [
+          364401,
+          364402,
+          364403,
+          364404,
+          364405,
+          364406,
+          364407,
+          364408
+        ],
+        "branch_schedule_seeds": [
+          364501,
+          364502,
+          364503,
+          364504
+        ],
+        "static_affordance_schema": "static-sampled-policy-causal-learning-affordance-v2",
+        "dynamic_gain_threshold": null,
+        "world_or_fitness_outcome_used_for_panel_selection": false,
+        "integrated_science_contract": {
+          "protocol_exact_to_repaired_v5": true,
+          "panel_count": 2,
+          "structures_per_panel": 24,
+          "pairs_per_panel": 12,
+          "world_blocks_per_panel": 4,
+          "assignments": [
+            "A",
+            "B"
+          ],
+          "cells": [
+            "H1",
+            "H0"
+          ],
+          "ticks": 256,
+          "all_blocks_ITT": true,
+          "mediation_side_tasks": 96,
+          "B0": "generation>=1 owner-lifetime first persistent float32 learned-state write with pre-death capture",
+          "B2": "first canonical-intent divergence belongs only to treated owner set",
+          "B3_B4": "same stable owner; B4 accepted reproduction within T",
+          "same_owner_B2_B3_B4": true
+        },
+        "report_provenance_repair": {
+          "parent_repair_commit": "0399a399ca64ae3585c59a59990dfb78fc9b1d61",
+          "run_arm_global_symbol_closure_regression": true,
+          "report_provenance_v2_smoke": true,
+          "static_affordance_schema": "static-sampled-policy-causal-learning-affordance-v2"
+        },
+        "prefreeze": {
+          "simulation_runs": 0,
+          "v6_tests_passed": 42,
+          "repaired_v5_parent_tests_passed": 42,
+          "repaired_clone_tests_passed": 4,
+          "target_rebuild_exact": true,
+          "target_verify_passed": true,
+          "source_identity_paths_present_unique": true,
+          "result_root_absent": true,
+          "log_root_absent": true
+        },
+        "execution_contract": {
+          "arm_count": 32,
+          "formal_max_workers": 16,
+          "worker_count_scientific_identity": false,
+          "single_use": true,
+          "runner_scientific_assessment": false,
+          "independent_assessment_exactly_once_after_mechanical_completeness": true
+        },
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_sampled_policy_selection_integrated_v6",
+        "result_root_absent_at_preregistration": true,
+        "future_runner_log_dir": "/tmp/subjectevolution_v0399_integrated_selection_v6_execution",
+        "future_runner_log_dir_absent_at_preregistration": true,
+        "future_controller_paths": {
+          "pid": "/tmp/subjectevolution_v0399_integrated_selection_v6_controller.pid",
+          "rc": "/tmp/subjectevolution_v0399_integrated_selection_v6_controller.rc",
+          "stdout": "/tmp/subjectevolution_v0399_integrated_selection_v6_controller.stdout.log",
+          "stderr": "/tmp/subjectevolution_v0399_integrated_selection_v6_controller.stderr.log"
+        },
+        "future_controller_paths_absent_at_preregistration": true,
+        "historical_362xxx_reuse": false,
+        "same_owner_B2_preserved": true,
+        "selection_qualification": false,
+        "selection_gate_status": "HOLD_TARGET_FROZEN_NOT_EXECUTED",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
         "shared_runtime_change": false,
+        "new_neural_capability": false,
+        "latent_ownership_mechanism_authorized": false,
+        "correlated_mutation_mechanism_authorized": false,
+        "next_p0": "EXECUTE_FRESH_REPLACEMENT_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V6"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V6-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Fresh364 V6 target frozen with P1/P2 v2 supply 39/37, 93 exact source identities, V6 42/42 and repaired V5 42/42 prefreeze, Simulation=0. Report-provenance closure is included; no dynamic-gain selector. Selection remains HOLD until separate formal execution.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_FRESH_REPLACEMENT_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V6"
+      ],
+      "support_conditions": [
+        "363xxx rejected by tracked independent token 363381; 364xxx is the first complete tracked+bounded-external clean family after retired 362xxx.",
+        "P1/P2 fixed v2 supply=39/37; ascending first24 are 24/24 unique with frozen descriptor SHAs.",
+        "V6 42/42 and repaired V5 parent 42/42 pass; repaired clone exact-continuation 4/4 remains green.",
+        "run_arm global-symbol closure and pure v2 report-provenance smoke are included before target freeze."
+      ]
+    },
+    {
+      "id": "EXECUTE_FRESH_REPLACEMENT_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V6",
+      "type": "EXECUTION_UNIT",
+      "status": "PENDING_PARENT_CLEAN_PREREG_COMMIT_SINGLE_USE",
+      "evidence_class": "EXECUTION_CONTROL",
+      "new_mechanism": false,
+      "purpose": "Execute the frozen 364xxx V6 target exactly once from its clean preregistration commit, with process-isolated arms and independent assessment only after 32/32 mechanical completeness.",
+      "parent_experiment_id": "PREREGISTER_FRESH_REPLACEMENT_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V6",
+      "source_doc": "docs/迭代/v0.398_fresh_replacement_v2_capability_integrated_B2_B4_selection_v6预注册.md",
+      "stop_conditions": [
+        "Do not execute before the parent preregistration commit is clean and target verification passes from that commit.",
+        "Use frozen 364xxx target only; no source/seed/horizon/pair/tuning changes.",
+        "After launch there is no rerun/resume/reassessment.",
+        "Assessment may run exactly once only after 32 final arms, 32 reports, 32 manifests and zero partials."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "target_path": "studies/d1z_subject_vm_sampled_policy_selection_integrated_v6/target.json",
+        "max_workers": 16,
+        "formal_launch_authorized_after_parent_commit_only": true,
+        "single_use": true,
+        "assessment_runs": 0,
         "selection_qualification": false
       },
       "evidence_ids": [],
       "formal_evidence": false,
-      "result_summary": "Pending fresh replacement preregistration only; no family/target/Simulation selected yet.",
+      "result_summary": "Pending single-use execution only; no V6 Simulation has run.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
