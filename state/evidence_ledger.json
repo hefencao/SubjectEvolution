@@ -7989,6 +7989,56 @@
       "parent_evidence_ids": [
         "EVID-SUBJECT-NN-INTEGRATED-V5-REPORT-PROVENANCE-SYMBOL-CLOSURE-REPAIR"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V6-PANEL",
+      "experiment_id": "EXECUTE_FRESH_REPLACEMENT_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V6",
+      "evidence_class": "DEVELOPMENT_PROBE",
+      "status": "VALID_SECOND_INTEGRATED_NOT_QUALIFIED_OR_INCONCLUSIVE_DYNAMIC_ALIGNMENT_REVIEW_REQUIRED",
+      "source_doc": "docs/迭代/v0.399_fresh364_integrated_selection_v6_valid_not_qualified与plasticity_selection_alignment下一步.md",
+      "simulation_runs": 32,
+      "target_identity": "1e2e5bc523ea386586f64338bcb995b18dfdb16adaffa5d565d44b5e1d0b2ea6",
+      "source_commit": "2b2136c427bf52b3219bd0337e83c92caa1a504f",
+      "controller_rc": 0,
+      "assessor_rc": 0,
+      "final_arm_count": 32,
+      "partial_arm_count": 0,
+      "invalid_block_count": 0,
+      "invalid_branch_count": 0,
+      "identified_pair_count": 0,
+      "compact_policy_sidecar_integrity": "PASS",
+      "sidecar_branches_checked": 36,
+      "anchored_branch_count": 36,
+      "B2_branch_count": 9,
+      "same_owner_B2_branch_count": 9,
+      "B3_branch_count": 8,
+      "complete_B0_B4_branch_witness_count": 2,
+      "primary_heredity_overlap_pair_count": 4,
+      "standing_designated_branch_count": 16,
+      "standing_B0_count": 5,
+      "standing_B2_count": 0,
+      "mediation_aligned_pair_count": 0,
+      "selection_qualification": false,
+      "second_valid_integrated_negative_after_v4": true,
+      "third_fresh_integrated_panel_authorized_before_source_review": false,
+      "same_owner_B2_preserved": true,
+      "rerun_or_reassessment_authorized": false,
+      "artifacts": [
+        "docs/迭代/v0.399_fresh364_integrated_selection_v6_valid_not_qualified与plasticity_selection_alignment下一步.md",
+        "docs/results/SUBJECT_NN_SAMPLED_POLICY_INTEGRATED_B2_B4_V6_NOT_QUALIFIED.md",
+        "studies/d1z_subject_vm_sampled_policy_selection_integrated_v6/target.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_sampled_policy_selection_integrated_v6/panel_report.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_sampled_policy_selection_integrated_v6/artifact_manifest.json"
+      ],
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_sampled_policy_selection_integrated_v6",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V6-PREREGISTRATION",
+        "EVID-SUBJECT-NN-INTEGRATED-V5-REPORT-PROVENANCE-SYMBOL-CLOSURE-REPAIR"
+      ],
+      "panel_canonical_sha256": "2ccb8571a4c7e562be296b4945589d65212846a89790f2b62a491f5f3c003cb8",
+      "panel_file_sha256": "d070964463d20f1f3411ad8b914be674f9b89ed2ae15b58cd055ca0d680c474f",
+      "artifact_manifest_canonical_sha256": "20bb15f57274d9226f49c8e113d6263e8c25a18865336a0b18eb584ce0ced537",
+      "artifact_manifest_file_sha256": "ffe71be6c313713062babdee34b2893347932acfc9e7019f4d5a00c5f3fa3878"
     }
   ]
 }

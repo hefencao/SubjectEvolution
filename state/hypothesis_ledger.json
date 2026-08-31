@@ -4124,14 +4124,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_V6_TARGET_FROZEN_SINGLE_USE_EXECUTION_REQUIRED",
+      "status": "ACTIVE_SECOND_VALID_INTEGRATED_NONQUALIFICATION_DYNAMIC_PLASTICITY_SELECTION_ALIGNMENT_REVIEW_REQUIRED",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "B0_AND_DYNAMIC_TRANSFER_SUBSTRATE_CLOSED_STANDING_VARIATION_PRESERVED",
-          "statement": "B0 opportunity remains closed: fresh355 is 32/32 evaluable. Six immediate zero-logit cases are explained by ordinary multi-rate node scheduling, not missing first-write opportunity.",
+          "status": "V6_B0_AND_POLICY_LOGIT_TRANSFER_PRESENT_STANDING_B2_MANIFESTATION_MISSING",
+          "statement": "V6 has 36 B0 anchors and all 36 change SubjectVM logits. The standing primary+heredity set has 5 anchored branches, all with policy-logit differences, but 0 canonical-intent B2; exposure is not a global writer/read-path failure.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
@@ -4214,15 +4214,18 @@
             "EVID-SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1-PANEL",
             "EVID-SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-EXECUTION-HALTED"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-EXECUTION-HALTED",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V6-PANEL"
           ],
-          "next_experiment_ids": []
+          "next_experiment_ids": [
+            "REVIEW_VALID_V6_HERITABLE_SELECTION_VS_LIFETIME_PLASTIC_POLICY_ALIGNMENT"
+          ]
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_POLICY_CAUSAL_JACOBIAN_OWNER_CONFIRMED_SAME_OWNER_B2_PRESERVED",
-          "statement": "Same-owner localization remains supported; fresh355 introduces no cross-owner first Action evidence. The open layer is how the treated owner write locus transfers to its own currently valid policy outputs.",
+          "status": "SAME_OWNER_B2_VALID_NONSTANDING_ONLY_EXISTING_OWNER_NOT_GAP",
+          "statement": "V6 has 9/9 same-owner B2 with zero invalid branches. Owner identifiability remains closed; the open issue is why standing Selection structures do not cross categorical/intent boundaries.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4302,15 +4305,18 @@
             "EVID-SUBJECT-NN-FIRST-WRITE-TO-ACTION-DIFFERENTIAL-POLICY-GAIN-REVIEW",
             "EVID-SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-EXECUTION-HALTED"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-EXECUTION-HALTED",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V6-PANEL"
           ],
-          "next_experiment_ids": []
+          "next_experiment_ids": [
+            "REVIEW_VALID_V6_HERITABLE_SELECTION_VS_LIFETIME_PLASTIC_POLICY_ALIGNMENT"
+          ]
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "NO_NEW_VALUE_OR_TRANSFER_OWNER_REQUIRED_DYNAMIC_GAIN_IS_GRAPH_PHENOTYPE",
-          "statement": "No semantic value/reward deficit is identified. Write magnitude contributes, schedule/mask explain 8/32 offset0 non-effects, and the remaining valid-action transfer gain is strongly structure-dependent; cumulative policy-history mixing remains unmeasured in fresh355.",
+          "status": "B2_B3_B4_PATH_EXISTS_OUTSIDE_STANDING_NO_NEW_VALUE_OWNER_JUSTIFIED",
+          "statement": "V6 reaches B3 on 8/9 B2 and complete B4 on 2 branches, proving ordinary policy→reproduction consequence remains reachable. No semantic value/reward or reproduction-specific owner gap is identified.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4391,15 +4397,18 @@
             "EVID-SUBJECT-NN-COMPACT-WRITE-LOCUS-POLICY-GAIN-DIAGNOSTIC-V1-PANEL",
             "EVID-SUBJECT-NN-LEARNED-LOCUS-TO-VALID-ACTION-TRANSFER-PATH-REVIEW",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-EXECUTION-HALTED"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-EXECUTION-HALTED",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V6-PANEL"
           ],
-          "next_experiment_ids": []
+          "next_experiment_ids": [
+            "REVIEW_VALID_V6_HERITABLE_SELECTION_VS_LIFETIME_PLASTIC_POLICY_ALIGNMENT"
+          ]
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_HOLD_V6_TARGET_FROZEN_NOT_EXECUTED",
-          "statement": "Selection remains HOLD. Fresh364 V6 is prospectively frozen after the report-finalization repair, but no V6 world has executed; the next admissible evidence is the single-use 32-arm formal panel and one post-completeness assessment.",
+          "status": "SECOND_VALID_INTEGRATED_NONQUALIFICATION_STANDING_SELECTION_VS_PLASTIC_BEHAVIOR_ALIGNMENT_OPEN",
+          "statement": "V4 and corrected-v2 V6 are both mechanically valid with 0 integrated pair. V6 standing primary+heredity pairs have static plastic causal paths and logit effects but 0 B2, while all B2/B3/B4 occur outside the standing set. Dynamic heritable-selection versus lifetime-plastic behavioral alignment is the next source-first question.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4485,17 +4494,18 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-PREREGISTRATION",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-INTEGRATED-V5-REPORT-PROVENANCE-SYMBOL-CLOSURE-REPAIR",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V6-PREREGISTRATION"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V6-PREREGISTRATION",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V6-PANEL"
           ],
           "next_experiment_ids": [
-            "EXECUTE_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5"
+            "REVIEW_VALID_V6_HERITABLE_SELECTION_VS_LIFETIME_PLASTIC_POLICY_ALIGNMENT"
           ]
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "V6_FORMAL_IDENTIFIABLE_REPORT_CLOSURE_PREFLIGHTED",
-          "statement": "Mechanical report-finalization identifiability is preflighted by global-symbol closure and pure v2 provenance smoke. The remaining question is the frozen integrated Selection estimand itself, not observer plumbing.",
+          "status": "MECHANICAL_STATIC_AND_OWNER_IDENTIFIABILITY_CLOSED_DYNAMIC_ALIGNMENT_REVIEW_REQUIRED",
+          "statement": "Clone, report provenance, static v2 capability, same-owner B2 and policy causal Jacobian boundaries are closed. A third same-formal panel is not identifiable as a new mechanism discriminator until the dynamic plasticity-selection alignment question is reviewed at source level.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4578,16 +4588,17 @@
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-PREREGISTRATION",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V5-EXECUTION-HALTED",
             "EVID-SUBJECT-NN-INTEGRATED-V5-REPORT-PROVENANCE-SYMBOL-CLOSURE-REPAIR",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V6-PREREGISTRATION"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V6-PREREGISTRATION",
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V6-PANEL"
           ],
           "next_experiment_ids": [
-            "EXECUTE_FRESH_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V5"
+            "REVIEW_VALID_V6_HERITABLE_SELECTION_VS_LIFETIME_PLASTIC_POLICY_ALIGNMENT"
           ]
         }
       ],
       "note": "v0.396 halted before any final report because study-local report provenance referenced an unimported symbol. This is not Selection evidence. 362xxx is retired; repair must be zero-Simulation and followed by fresh replacement.",
       "next_experiment_ids": [
-        "EXECUTE_FRESH_REPLACEMENT_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V6"
+        "REVIEW_VALID_V6_HERITABLE_SELECTION_VS_LIFETIME_PLASTIC_POLICY_ALIGNMENT"
       ]
     }
   ],

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_FRESH_REPLACEMENT_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V6",
+  "active_experiment_id": "EXECUTE_FRESH_REPLACEMENT_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V6",
   "next_experiment_ids": [
-    "EXECUTE_FRESH_REPLACEMENT_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V6"
+    "REVIEW_VALID_V6_HERITABLE_SELECTION_VS_LIFETIME_PLASTIC_POLICY_ALIGNMENT"
   ],
   "experiments": [
     {
@@ -20197,12 +20197,12 @@
     {
       "id": "EXECUTE_FRESH_REPLACEMENT_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V6",
       "type": "EXECUTION_UNIT",
-      "status": "PENDING_PARENT_CLEAN_PREREG_COMMIT_SINGLE_USE",
-      "evidence_class": "EXECUTION_CONTROL",
+      "status": "COMPLETE_VALID_NOT_QUALIFIED_SECOND_VALID_INTEGRATED_NEGATIVE_DYNAMIC_ALIGNMENT_REVIEW_REQUIRED",
+      "evidence_class": "DEVELOPMENT_PROBE",
       "new_mechanism": false,
-      "purpose": "Execute the frozen 364xxx V6 target exactly once from its clean preregistration commit, with process-isolated arms and independent assessment only after 32/32 mechanical completeness.",
+      "purpose": "Record the mechanically valid fresh364 V6 integrated Selection result, its exact B0-B4 stage decomposition, and the second valid integrated nonqualification without relaxing same-owner B2 or using outcome-derived selectors.",
       "parent_experiment_id": "PREREGISTER_FRESH_REPLACEMENT_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V6",
-      "source_doc": "docs/迭代/v0.398_fresh_replacement_v2_capability_integrated_B2_B4_selection_v6预注册.md",
+      "source_doc": "docs/迭代/v0.399_fresh364_integrated_selection_v6_valid_not_qualified与plasticity_selection_alignment下一步.md",
       "stop_conditions": [
         "Do not execute before the parent preregistration commit is clean and target verification passes from that commit.",
         "Use frozen 364xxx target only; no source/seed/horizon/pair/tuning changes.",
@@ -20210,18 +20210,132 @@
         "Assessment may run exactly once only after 32 final arms, 32 reports, 32 manifests and zero partials."
       ],
       "protocol": {
+        "simulation_runs": 32,
+        "simulation_step_calls": "FORMAL_ARM_EXECUTION",
+        "target_path": "studies/d1z_subject_vm_sampled_policy_selection_integrated_v6/target.json",
+        "target_identity": "1e2e5bc523ea386586f64338bcb995b18dfdb16adaffa5d565d44b5e1d0b2ea6",
+        "target_file_sha256": "18181a3d511dfb20e6b7eb0c31cde2c743d4b9ea729ae995c4e3922efdacd8be",
+        "source_commit": "2b2136c427bf52b3219bd0337e83c92caa1a504f",
+        "requested_max_workers": 16,
+        "resolved_max_workers": 16,
+        "controller_rc": 0,
+        "final_arm_count": 32,
+        "partial_arm_count": 0,
+        "observation_report_count": 32,
+        "arm_manifest_count": 32,
+        "nonempty_child_stderr_count": 0,
+        "controller_stderr_bytes": 0,
+        "assessment_runs": 1,
+        "assessor_rc": 0,
+        "panel_status": "NOT_QUALIFIED_OR_INCONCLUSIVE",
+        "selection_qualification": false,
+        "repeatable_across_fresh_structure_panels": false,
+        "identified_pair_count": 0,
+        "invalid_block_count": 0,
+        "invalid_branch_count": 0,
+        "compact_policy_sidecar_integrity": "PASS",
+        "sidecar_branches_checked": 36,
+        "panel_canonical_sha256": "2ccb8571a4c7e562be296b4945589d65212846a89790f2b62a491f5f3c003cb8",
+        "panel_file_sha256": "d070964463d20f1f3411ad8b914be674f9b89ed2ae15b58cd055ca0d680c474f",
+        "artifact_manifest_canonical_sha256": "20bb15f57274d9226f49c8e113d6263e8c25a18865336a0b18eb584ce0ced537",
+        "artifact_manifest_file_sha256": "ffe71be6c313713062babdee34b2893347932acfc9e7019f4d5a00c5f3fa3878",
+        "controller_stdout_sha256": "c87f73cc5e9103731a50e70f7132a4740db7e8ee539daa54a906d563affc204a",
+        "stage_census": {
+          "prospective_side_tasks": 96,
+          "no_B0": 60,
+          "B0": 36,
+          "B0_no_B2": 27,
+          "B2": 9,
+          "B2_no_B3": 1,
+          "B3": 8,
+          "B3_no_B4": 6,
+          "complete_B0_B4": 2
+        },
+        "all_anchored_earliest_policy_difference_layer": "subject_vm_logits",
+        "all_anchored_policy_logit_difference_count": 36,
+        "standing_primary_heredity_pairs": {
+          "P1": [
+            0,
+            2,
+            4
+          ],
+          "P2": [
+            8
+          ]
+        },
+        "standing_designated_branch_count": 16,
+        "standing_no_B0": 11,
+        "standing_B0": 5,
+        "standing_B0_with_subject_vm_logit_difference": 5,
+        "standing_B2": 0,
+        "standing_B3": 0,
+        "standing_B4": 0,
+        "nonstanding_B2": 9,
+        "nonstanding_B3": 8,
+        "nonstanding_complete_B0_B4": 2,
+        "retrospective_static_descriptive_only": {
+          "standing_structure_count": 8,
+          "standing_mutable_policy_causal_loci_mean": 3.125,
+          "standing_mutable_policy_causal_loci_median": 2.5,
+          "nonstanding_structure_count": 40,
+          "nonstanding_mutable_policy_causal_loci_mean": 2.275,
+          "nonstanding_mutable_policy_causal_loci_median": 2.0,
+          "B2_structure_identity_count": 7,
+          "B2_structure_mutable_policy_causal_loci_mean": 2.857142857142857,
+          "B2_structure_mutable_policy_causal_loci_median": 2,
+          "future_selector_authorized": false
+        },
+        "second_valid_integrated_negative_after_v4": true,
+        "third_fresh_integrated_panel_authorized_before_source_review": false,
+        "same_owner_B2_preserved": true,
+        "step_scale_temperature_temporal_tuning_authorized": false,
+        "stronger_static_selector_authorized": false,
+        "latent_ownership_mechanism_authorized": false,
+        "correlated_mutation_mechanism_authorized": false,
+        "rerun_resume_reassessment_authorized": false,
+        "family_retired": true,
+        "next_p0": "REVIEW_VALID_V6_HERITABLE_SELECTION_VS_LIFETIME_PLASTIC_POLICY_ALIGNMENT"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V6-PANEL"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Fresh364 V6 completed 32/32 with zero invalidity and one independent assessment but 0 integrated pairs. Of 96 designated side tasks, 36 reached B0, 9 B2, 8 B3 and 2 B4. All 36 B0 branches changed SubjectVM logits. The four standing primary+heredity pairs contributed 16 designated branches: 11 no-B0 and 5 B0 with logit differences, but 0 B2. All B2/B3/B4 witnesses were nonstanding. This is the second valid integrated nonqualification after V4; no third fresh panel before source review.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_VALID_V6_HERITABLE_SELECTION_VS_LIFETIME_PLASTIC_POLICY_ALIGNMENT"
+      ]
+    },
+    {
+      "id": "REVIEW_VALID_V6_HERITABLE_SELECTION_VS_LIFETIME_PLASTIC_POLICY_ALIGNMENT",
+      "type": "CONTRACT_REVIEW",
+      "status": "PENDING_ZERO_SIM_HERITABLE_SELECTION_LIFETIME_PLASTIC_POLICY_ALIGNMENT_REVIEW",
+      "evidence_class": "CONTRACT_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Review whether the heritable graph dimensions carrying standing Selection leverage are dynamically aligned with the lifetime-plastic node-bias/edge-forward-gate subspace strongly enough to manifest through ordinary categorical policy, after two valid integrated nonqualifications.",
+      "parent_experiment_id": "EXECUTE_FRESH_REPLACEMENT_V2_CAPABILITY_INTEGRATED_B2_B4_SELECTION_V6",
+      "source_doc": "docs/迭代/v0.399_fresh364_integrated_selection_v6_valid_not_qualified与plasticity_selection_alignment下一步.md",
+      "stop_conditions": [
+        "Simulation=0 and Simulation.step calls=0.",
+        "Do not create or preregister V7 before this review closes.",
+        "Do not use 364xxx standing/B2/B4 outcomes as a future selector, reward or hard-coded graph feature.",
+        "Do not tune step_scale, temperature, temporal basis or same-owner B2 absent a generic source-level gap.",
+        "New architecture/evolvability mechanism admission requires a generic role-neutral owner or representation gap, not target-specific rescue."
+      ],
+      "protocol": {
         "simulation_runs": 0,
         "simulation_step_calls": 0,
-        "target_path": "studies/d1z_subject_vm_sampled_policy_selection_integrated_v6/target.json",
-        "max_workers": 16,
-        "formal_launch_authorized_after_parent_commit_only": true,
-        "single_use": true,
-        "assessment_runs": 0,
-        "selection_qualification": false
+        "fresh_target_created": false,
+        "shared_runtime_change": false,
+        "selection_qualification": false,
+        "historical_364xxx_reassessment_authorized": false,
+        "third_integrated_panel_before_review_authorized": false
       },
-      "evidence_ids": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V6-PANEL"
+      ],
       "formal_evidence": false,
-      "result_summary": "Pending single-use execution only; no V6 Simulation has run.",
+      "result_summary": "Pending zero-Simulation source review only; no mechanism or V7 target is admitted yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
