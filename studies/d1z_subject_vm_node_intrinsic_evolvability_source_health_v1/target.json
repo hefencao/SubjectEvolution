@@ -1,0 +1,161 @@
+{
+  "arms": [
+    "enabled-zero-mutation-template-control",
+    "intrinsic-period-bias-only",
+    "intrinsic-plus-generic-topology-retention-coexistence"
+  ],
+  "canonical_sha256": "0a4b4572ee3d225b3d3398c9d9d9786f83cd9d5da2e53b6de2c38f1df5e573d3",
+  "claim_boundary": "Qualifies only generic period/base-bias reachability, heredity, bounds, role-neutrality, repeatability and coexistence with already-qualified topology/retention mutation. It does not qualify Selection, V7, policy improvement, task performance, latent ownership, correlated motif mutation, or tuning.",
+  "engineering_version": "0.266.0",
+  "evidence_class": "PREREGISTRATION",
+  "execution_contract": {
+    "direct_subject_vm_runtime_only": true,
+    "fitness_selection_enabled": false,
+    "formal_execution_after_clean_prereg_commit_only": true,
+    "formal_seed_count": 3,
+    "result_root_policy": "project-external",
+    "result_subdir": "subject_vm_node_intrinsic_evolvability_source_health_v1",
+    "reward_value_or_action_outcome_used": false,
+    "simulation_class_forbidden": true,
+    "single_use_result_root": true,
+    "world_environment_used": false
+  },
+  "founder_template": {
+    "activation_period": 1,
+    "base_bias": 0.0,
+    "expressed_edges_per_subject": 1,
+    "expressed_nodes_per_subject": 2,
+    "generic_input_output_scaffold": true,
+    "retention": 0.0,
+    "semantic_label_or_task_answer": false
+  },
+  "mechanical_preflight": {
+    "contract_tests_passed": 10,
+    "formal_result_root_exists_before_freeze": false,
+    "formal_seeds_executed_before_freeze": false,
+    "preregistration_simulation_runs": 0,
+    "synthetic_smoke_generations": 2,
+    "synthetic_smoke_lineages": 2,
+    "synthetic_smoke_qualified": true,
+    "synthetic_smoke_seed": 999
+  },
+  "mechanism_commit": "34d7563ff492b7464aed6f2b23dc9c894124bf4e",
+  "not_authorized_even_if_qualified": [
+    "Selection V7",
+    "fitness selection",
+    "policy/task qualification",
+    "step_scale or temperature tuning",
+    "same-owner B2 relaxation",
+    "latent ownership",
+    "correlated motif mutation"
+  ],
+  "parameters": {
+    "bias_max": 1.0,
+    "bias_min": -1.0,
+    "bias_mutation_std": 0.25,
+    "generic_field_probability": 0.75,
+    "intrinsic_field_probability": 1.0,
+    "lineages": 16,
+    "max_activation_period": 4,
+    "max_expressed_edges": 8,
+    "max_expressed_nodes": 8,
+    "replacement_generations": 4,
+    "retention_max": 0.9,
+    "retention_min": 0.0,
+    "retention_mutation_std": 0.2
+  },
+  "preregistration_simulation_runs": 0,
+  "qualification_gate": {
+    "all_3_seeds_qualified": true,
+    "bias_bounds_exact": [
+      -1.0,
+      1.0
+    ],
+    "clone_and_checkpoint_structural_exact": true,
+    "coexistence_existing_generic_mutation_families_positive_across_panel": true,
+    "coexistence_period_bias_retention_positive_across_panel": true,
+    "coexistence_structure_bounds_respected": true,
+    "default_off_config_identity_exact": true,
+    "intrinsic_only_bias_mutation_positive_each_seed": true,
+    "intrinsic_only_nondefault_period_and_bias_present_each_seed": true,
+    "intrinsic_only_period_mutation_positive_each_seed": true,
+    "mutated_variant_exact_heredity_probe_each_seed": true,
+    "newborn_learned_delta_reset_preserved": true,
+    "period_bounds_exact": [
+      1,
+      4
+    ],
+    "same_seed_repeatability_exact": true,
+    "stable_identity_output_port_recoding_intrinsic_trajectory_exact": true,
+    "zero_mutation_control_exact_across_4_generations": true
+  },
+  "question": "Does the FULL-validated generic node activation-period/base-bias birth-evolvability component produce role-neutral bounded standing variation with exact heredity and coexist cleanly with existing SG-06A topology and SG-13 retention mutation?",
+  "runtime_schema": "se-subject-vm-runtime-v26",
+  "schema": "se-subject-vm-node-intrinsic-evolvability-source-health-target-v1",
+  "seed_derivation": "sha256(mechanism commit | v0.402 | node-intrinsic-source-health | index), first31bits",
+  "seed_derivation_index_range": "0..2",
+  "seeds": [
+    158583581,
+    1039808043,
+    1515504341
+  ],
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.402_generic_node_intrinsic_period_bias_source_health资格预注册.md",
+      "sha256": "e0a5d2735fa4c48677dcc3ad5d27efef617d405681555d29be67fc7ce5c3ddb9"
+    },
+    {
+      "path": "studies/d1z_subject_vm_node_intrinsic_evolvability_source_health_v1/README.md",
+      "sha256": "82a6060c0cc8ab32e3012e999ed195ffbd9216afd5405edb13f029b3c16addff"
+    },
+    {
+      "path": "studies/d1z_subject_vm_node_intrinsic_evolvability_source_health_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "80569b3fdbf925916b8a83c86cab2320c43600d6ecdc91b2d266bbf877484cba"
+    },
+    {
+      "path": "studies/d1z_subject_vm_node_intrinsic_evolvability_source_health_v1/contract.py",
+      "sha256": "3f87df819cf2a01e98ae067ef9a5be24788d090506a2d1c36f2bfa81e76a209b"
+    },
+    {
+      "path": "studies/d1z_subject_vm_node_intrinsic_evolvability_source_health_v1/run_probe.py",
+      "sha256": "26cc10d198f419086b67cb9ba6abe437346d022ce0d2d300f6826cc416c4e929"
+    },
+    {
+      "path": "studies/d1z_subject_vm_node_intrinsic_evolvability_source_health_v1/test_contract.py",
+      "sha256": "36d318aa070f1999a2a9d8cb9496fcde165d72b9bbb2d50ca0db5caaf67a61a5"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "df27e92f1274f4d13969a081c6da3d185fe4e2165c59d0f174c58e378ac11785"
+    },
+    {
+      "path": "src/se/__init__.py",
+      "sha256": "a27dafe51139b63edb1aa0a143669b8a3288aebb7e6499d7c08010b533a8b716"
+    },
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "6b6f85eeef5fc79ea9f29bc5a4f27f59e1328dfd21cec631d8fa8d1dea268283"
+    },
+    {
+      "path": "src/se/subject_vm/lifecycle.py",
+      "sha256": "8b06e459b8a599ffa0887de0ddfeb78e4a74ae4a49952ce80ef3e4add3bcb8f9"
+    },
+    {
+      "path": "src/se/subject_vm/topology_evolution.py",
+      "sha256": "2775944b10baaa5bd5120691712a83283fbf2983635efed32556dc0b627ce300"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "ff5f296b0468c9a92cd6f44eb2f7527dfc4180117abc37ac9a164a1640a39f24"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "40475695bc46ac6dd459a5db88669e01ffb123c65daea66badfd59f1adabbf04"
+    },
+    {
+      "path": "tests/test_subject_vm_node_intrinsic_evolvability_v0401.py",
+      "sha256": "7eb4eb343efa8c7856fe51a51deee11aef2c334d8b93f2a6194eca53e9d001c5"
+    }
+  ],
+  "study_id": "SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-SOURCE-HEALTH-V1"
+}

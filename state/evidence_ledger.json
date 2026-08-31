@@ -8116,6 +8116,39 @@
       "full_validation_shard_count": 5,
       "full_validation_nonzero_batch_count": 0,
       "full_validation_timeout_count": 0
+    },
+    {
+      "id": "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-SOURCE-HEALTH-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY_SOURCE_HEALTH",
+      "evidence_class": "PREREGISTRATION",
+      "status": "TARGET_FROZEN_ZERO_SELECTION_SOURCE_HEALTH_EXECUTION_PENDING",
+      "source_doc": "docs/迭代/v0.402_generic_node_intrinsic_period_bias_source_health资格预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "mechanism_commit": "34d7563ff492b7464aed6f2b23dc9c894124bf4e",
+      "target_identity": "0a4b4572ee3d225b3d3398c9d9d9786f83cd9d5da2e53b6de2c38f1df5e573d3",
+      "target_file_sha256": "9f9c1d1574ec03bf5a19a2edf04988bfabb3810be42af05e50b86059aadc3e24",
+      "source_identity_count": 14,
+      "formal_seeds": [
+        158583581,
+        1039808043,
+        1515504341
+      ],
+      "formal_seed_execution_count": 0,
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_node_intrinsic_evolvability_source_health_v1",
+      "result_root_present_at_freeze": false,
+      "selection_qualification": false,
+      "V7_authorized": false,
+      "artifacts": [
+        "docs/迭代/v0.402_generic_node_intrinsic_period_bias_source_health资格预注册.md",
+        "studies/d1z_subject_vm_node_intrinsic_evolvability_source_health_v1/target.json",
+        "studies/d1z_subject_vm_node_intrinsic_evolvability_source_health_v1/contract.py",
+        "studies/d1z_subject_vm_node_intrinsic_evolvability_source_health_v1/run_probe.py",
+        "studies/d1z_subject_vm_node_intrinsic_evolvability_source_health_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-ENGINEERING"
+      ]
     }
   ]
 }

@@ -4044,6 +4044,18 @@
         "EVID-SUBJECT-NN-V6-PLASTICITY-SELECTION-EVOLVABILITY-ALIGNMENT-REVIEW"
       ],
       "next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY_SOURCE_HEALTH"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-SOURCE-HEALTH-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY_SOURCE_HEALTH",
+      "status": "SOURCE_HEALTH_TARGET_FROZEN_EXECUTION_SEPARATE_NO_SELECTION_V7",
+      "source_doc": "docs/迭代/v0.402_generic_node_intrinsic_period_bias_source_health资格预注册.md",
+      "decision": "Freeze the generic period/base-bias source-health target before any formal seed execution. Execute it only as a direct-runtime, no-fitness source-health unit; even qualification does not authorize Selection V7 or policy/learning tuning.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-SOURCE-HEALTH-PREREGISTRATION",
+        "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-ENGINEERING"
+      ],
+      "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY_SOURCE_HEALTH"
     }
   ]
 }

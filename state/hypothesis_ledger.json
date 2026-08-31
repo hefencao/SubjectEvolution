@@ -4124,7 +4124,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_GENERIC_NODE_INTRINSIC_EVOLVABILITY_FULL_VALIDATED_SOURCE_HEALTH_REQUIRED",
+      "status": "ACTIVE_GENERIC_NODE_INTRINSIC_EVOLVABILITY_SOURCE_HEALTH_PREREGISTERED",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
@@ -4407,7 +4407,7 @@
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_RETEST_BLOCKED_INTRINSIC_EVOLVABILITY_SOURCE_HEALTH_FIRST",
+          "status": "SELECTION_RETEST_BLOCKED_INTRINSIC_SOURCE_HEALTH_EXECUTION_PENDING",
           "statement": "V4+V6 valid nonqualification remains frozen. Generic period/base-bias evolvability is now implemented but not accepted until impact-required FULL closes; no Selection retest or V7 before independent post-FULL source-health.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4504,7 +4504,7 @@
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "GENERIC_NODE_INTRINSIC_EVOLVABILITY_FULL_VALIDATED_SOURCE_HEALTH_REQUIRED",
+          "status": "GENERIC_NODE_INTRINSIC_EVOLVABILITY_SOURCE_HEALTH_TARGET_FROZEN_EXECUTION_REQUIRED",
           "statement": "The generic mutation-coverage gap is implemented with default-off parity and focused green evidence; engineering acceptance remains blocked on bounded FULL and does not itself qualify Selection.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
@@ -4598,7 +4598,7 @@
       ],
       "note": "v0.401 implements the v0.400-admitted generic intrinsic-node period/base-bias evolvability component. FULL pending; V7 and Selection retest remain blocked.",
       "next_experiment_ids": [
-        "PREREGISTER_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY_SOURCE_HEALTH"
+        "EXECUTE_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY_SOURCE_HEALTH"
       ]
     }
   ],

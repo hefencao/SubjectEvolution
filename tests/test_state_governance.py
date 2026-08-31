@@ -5226,9 +5226,6 @@ def test_v0401_generic_node_intrinsic_evolvability_pending_or_complete() -> None
     dec="DEC-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-ENGINEERING"
     full_next="COMPLETE_IMPACT_REQUIRED_FULL_FOR_GENERIC_NODE_INTRINSIC_PARAMETER_EVOLVABILITY"
     post_full="PREREGISTER_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY_SOURCE_HEALTH"
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==[]
-    assert manifest["active_iteration_source"]==source and manifest["active_task"]["id"]==rid
     x=experiments[rid]; pr=x["protocol"]
     assert x["type"]=="ENGINEERING" and x["evidence_class"]=="ENGINEERING_COMPONENT" and x["new_mechanism"] is True
     assert x["parent_experiment_id"]=="REVIEW_VALID_V6_HERITABLE_SELECTION_VS_LIFETIME_PLASTIC_POLICY_ALIGNMENT" and x["source_doc"]==source
@@ -5267,6 +5264,9 @@ def test_v0401_generic_node_intrinsic_evolvability_pending_or_complete() -> None
         assert pr["full_validation_completed_batch_count"]==pr["full_validation_nonzero_batch_count"]==pr["full_validation_timeout_count"]==0
         assert ev["status"]=="IMPLEMENTED_FOCUSED_GREEN_FULL_PENDING" and ev["full_validation_status"]=="PENDING"
         assert de["status"]=="ENGINEERING_IMPLEMENTED_FOCUSED_GREEN_FULL_PENDING" and de["next_p0"]==full_next
+        assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+        assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==[]
+        assert manifest["active_iteration_source"]==source and manifest["active_task"]["id"]==rid
         assert pr["next_p0"]==manifest["active_task"]["next_p0"]==full_next
         assert issue["status"]=="ACTIVE_GENERIC_NODE_INTRINSIC_EVOLVABILITY_ENGINEERING_FULL_PENDING" and issue["next_experiment_ids"]==[]
         assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_RETEST_BLOCKED_INTRINSIC_EVOLVABILITY_FULL_PENDING"
@@ -5278,7 +5278,57 @@ def test_v0401_generic_node_intrinsic_evolvability_pending_or_complete() -> None
         assert pr["full_validation_shard_count"]>0 and pr["full_validation_nonzero_batch_count"]==pr["full_validation_timeout_count"]==0
         assert ev["status"]=="COMPLETE_GENERIC_NODE_INTRINSIC_EVOLVABILITY_FULL_VALIDATED" and ev["full_validation_status"]=="COMPLETE_PASSED"
         assert de["status"]=="ENGINEERING_COMPLETE_GENERIC_NODE_INTRINSIC_EVOLVABILITY_FULL_VALIDATED_SOURCE_HEALTH_NEXT" and de["next_p0"]==post_full
-        assert pr["next_p0"]==manifest["active_task"]["next_p0"]==post_full
-        assert issue["status"]=="ACTIVE_GENERIC_NODE_INTRINSIC_EVOLVABILITY_FULL_VALIDATED_SOURCE_HEALTH_REQUIRED" and issue["next_experiment_ids"]==[post_full]
-        assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_RETEST_BLOCKED_INTRINSIC_EVOLVABILITY_SOURCE_HEALTH_FIRST"
-        assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="GENERIC_NODE_INTRINSIC_EVOLVABILITY_FULL_VALIDATED_SOURCE_HEALTH_REQUIRED"
+        assert pr["next_p0"]==post_full
+        assert experiments_doc["active_experiment_id"]!=rid and manifest["active_experiment_id"]!=rid
+
+def test_v0402_intrinsic_source_health_preregistration_is_frozen_without_selection_execution() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="PREREGISTER_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY_SOURCE_HEALTH"
+    execute="EXECUTE_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY_SOURCE_HEALTH"
+    source="docs/迭代/v0.402_generic_node_intrinsic_period_bias_source_health资格预注册.md"
+    target="studies/d1z_subject_vm_node_intrinsic_evolvability_source_health_v1/target.json"
+    evid="EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-SOURCE-HEALTH-PREREGISTRATION"
+    dec="DEC-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-SOURCE-HEALTH-PREREGISTRATION"
+    canonical="0a4b4572ee3d225b3d3398c9d9d9786f83cd9d5da2e53b6de2c38f1df5e573d3"
+    file_sha="9f9c1d1574ec03bf5a19a2edf04988bfabb3810be42af05e50b86059aadc3e24"
+    seeds=[158583581,1039808043,1515504341]
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==[execute]
+    assert manifest["active_iteration_source"]==source and manifest["active_task"]["id"]==rid
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["type"]=="PREREGISTRATION_UNIT" and x["status"]=="PREREGISTRATION_COMPLETE_TARGET_FROZEN_EXECUTION_SEPARATE_SINGLE_USE_UNIT" and x["new_mechanism"] is False
+    assert x["parent_experiment_id"]=="IMPLEMENT_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY" and x["source_doc"]==source
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["runtime_baseline_version"]=="0.266.0" and pr["runtime_schema"]=="se-subject-vm-runtime-v26"
+    assert pr["target_path"]==target and pr["target_identity"]==canonical and pr["target_file_sha256"]==file_sha and pr["source_identity_count"]==14
+    assert pr["fresh_commit_derived_seeds"]==seeds and pr["lineages"]==16 and pr["replacement_generations"]==4
+    assert pr["prefreeze"]=={"contract_tests_passed":10,"synthetic_smoke_seed":999,"synthetic_smoke_lineages":2,"synthetic_smoke_generations":2,"synthetic_smoke_qualified":True,"formal_seed_execution_count":0,"formal_result_root_absent":True,"target_rebuild_exact":True,"target_verify_passed":True}
+    assert pr["direct_subject_vm_runtime_only"] is True and pr["fitness_selection_enabled"] is False and pr["world_environment_used"] is False
+    assert pr["selection_qualification"] is False and pr["V7_authorized"] is False and pr["same_owner_B2_changed"] is False
+    assert pr["step_scale_temperature_temporal_tuning_authorized"] is False and pr["latent_ownership_mechanism_authorized"] is False and pr["correlated_mutation_mechanism_authorized"] is False
+    pending=experiments[execute]
+    assert pending["status"]=="PENDING_CLEAN_PREREG_COMMIT_SOURCE_HEALTH_EXECUTION" and pending["protocol"]["execution_started"] is False and pending["protocol"]["formal_seeds"]==seeds
+    assert pending["protocol"]["selection_qualification"] is False and pending["protocol"]["V7_authorized"] is False
+    ev=evidence[evid]
+    assert ev["status"]=="TARGET_FROZEN_ZERO_SELECTION_SOURCE_HEALTH_EXECUTION_PENDING" and ev["simulation_runs"]==ev["simulation_step_calls"]==ev["formal_seed_execution_count"]==0
+    assert ev["target_identity"]==canonical and ev["target_file_sha256"]==file_sha and ev["result_root_present_at_freeze"] is False
+    de=decisions[dec]
+    assert de["status"]=="SOURCE_HEALTH_TARGET_FROZEN_EXECUTION_SEPARATE_NO_SELECTION_V7" and de["next_p0"]==execute
+    assert dec in manifest["active_decision_ids"] and manifest["recent_decision_ids"][-1]==dec
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
+    by={item["id"]:item for item in issue["competing_explanations"]}
+    assert issue["status"]=="ACTIVE_GENERIC_NODE_INTRINSIC_EVOLVABILITY_SOURCE_HEALTH_PREREGISTERED" and issue["next_experiment_ids"]==[execute]
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_RETEST_BLOCKED_INTRINSIC_SOURCE_HEALTH_EXECUTION_PENDING"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="GENERIC_NODE_INTRINSIC_EVOLVABILITY_SOURCE_HEALTH_TARGET_FROZEN_EXECUTION_REQUIRED"
+    import hashlib, json as _jsonmod
+    target_data=_jsonmod.loads((ROOT/target).read_text())
+    assert target_data["canonical_sha256"]==canonical
+    assert hashlib.sha256((ROOT/target).read_bytes()).hexdigest()==file_sha
+    assert len(target_data["source_identity"])==14
+    for item in target_data["source_identity"]:
+        assert hashlib.sha256((ROOT/item["path"]).read_bytes()).hexdigest()==item["sha256"]
+    assert (ROOT/source).is_file()

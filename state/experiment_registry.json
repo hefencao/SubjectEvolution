@@ -1,7 +1,9 @@
 {
   "format_version": 1,
-  "active_experiment_id": "IMPLEMENT_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY",
-  "next_experiment_ids": [],
+  "active_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY_SOURCE_HEALTH",
+  "next_experiment_ids": [
+    "EXECUTE_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY_SOURCE_HEALTH"
+  ],
   "experiments": [
     {
       "id": "SG-55",
@@ -20536,6 +20538,128 @@
         ],
         "existing_mechanisms_inadequate_reason": "Production SG-06A birth evolution changes generic node expression/operator/phase/input/output/retention/modulation and edge structure, while hereditary node_activation_period and node_bias have no birth-mutation writer. A zero-Simulation 16-lineage x4-generation production-birth probe produced 29 expressed nodes and 21 edges with broad registered mutation exposure, yet every expressed period remained 1 and every expressed base bias remained exactly 0. Existing exact heredity can preserve bootstrap variation but cannot generate new period/base-bias standing variation from clean/template founders."
       }
+    },
+    {
+      "id": "PREREGISTER_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY_SOURCE_HEALTH",
+      "type": "PREREGISTRATION_UNIT",
+      "status": "PREREGISTRATION_COMPLETE_TARGET_FROZEN_EXECUTION_SEPARATE_SINGLE_USE_UNIT",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze an independent zero-Selection source-health target for the FULL-validated generic node activation-period/base-bias birth evolvability component before any Selection retest.",
+      "parent_experiment_id": "IMPLEMENT_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY",
+      "source_doc": "docs/迭代/v0.402_generic_node_intrinsic_period_bias_source_health资格预注册.md",
+      "stop_conditions": [
+        "Do not modify the frozen target or its 14 source identities after target freeze.",
+        "Do not execute formal source-health before the clean preregistration commit.",
+        "Do not instantiate Simulation, world fitness selection, reward/value or Selection V7 in this source-health study.",
+        "Do not change seeds/gates/lineages/generations after result observation.",
+        "A positive source-health result qualifies only generic substrate health and does not authorize V7."
+      ],
+      "protocol": {
+        "mode": "generic-node-intrinsic-period-bias-source-health-v1-preregistration",
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "runtime_baseline_version": "0.266.0",
+        "runtime_schema": "se-subject-vm-runtime-v26",
+        "mechanism_commit": "34d7563ff492b7464aed6f2b23dc9c894124bf4e",
+        "target_path": "studies/d1z_subject_vm_node_intrinsic_evolvability_source_health_v1/target.json",
+        "target_identity": "0a4b4572ee3d225b3d3398c9d9d9786f83cd9d5da2e53b6de2c38f1df5e573d3",
+        "target_file_sha256": "9f9c1d1574ec03bf5a19a2edf04988bfabb3810be42af05e50b86059aadc3e24",
+        "source_identity_count": 14,
+        "fresh_commit_derived_seeds": [
+          158583581,
+          1039808043,
+          1515504341
+        ],
+        "seed_derivation_index_range": "0..2",
+        "lineages": 16,
+        "replacement_generations": 4,
+        "arms": [
+          "enabled-zero-mutation-template-control",
+          "intrinsic-period-bias-only",
+          "intrinsic-plus-generic-topology-retention-coexistence"
+        ],
+        "qualification_scope": [
+          "period/bias reachability",
+          "exact mutated-variant heredity",
+          "bounds",
+          "default-off config identity",
+          "stable-identity role recoding repeatability",
+          "clone/checkpoint parity",
+          "coexistence with generic topology and retention mutation"
+        ],
+        "prefreeze": {
+          "contract_tests_passed": 10,
+          "synthetic_smoke_seed": 999,
+          "synthetic_smoke_lineages": 2,
+          "synthetic_smoke_generations": 2,
+          "synthetic_smoke_qualified": true,
+          "formal_seed_execution_count": 0,
+          "formal_result_root_absent": true,
+          "target_rebuild_exact": true,
+          "target_verify_passed": true
+        },
+        "direct_subject_vm_runtime_only": true,
+        "fitness_selection_enabled": false,
+        "world_environment_used": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "same_owner_B2_changed": false,
+        "step_scale_temperature_temporal_tuning_authorized": false,
+        "latent_ownership_mechanism_authorized": false,
+        "correlated_mutation_mechanism_authorized": false,
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_node_intrinsic_evolvability_source_health_v1",
+        "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY_SOURCE_HEALTH"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-SOURCE-HEALTH-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "v0.402 freezes a three-seed, 16-lineage x4-generation direct-runtime source-health target after 10/10 prereg tests and a nonformal seed999 synthetic full-path smoke. Formal seeds have not run, result root is absent, Selection/V7 remain blocked.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY_SOURCE_HEALTH"
+      ]
+    },
+    {
+      "id": "EXECUTE_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY_SOURCE_HEALTH",
+      "type": "EXECUTION_UNIT",
+      "status": "PENDING_CLEAN_PREREG_COMMIT_SOURCE_HEALTH_EXECUTION",
+      "evidence_class": "DEVELOPMENT_PROBE",
+      "new_mechanism": false,
+      "purpose": "Execute the frozen v0.402 direct-runtime source-health target exactly once and record generic period/bias reachability/heredity/bounds/coexistence without Selection semantics.",
+      "parent_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY_SOURCE_HEALTH",
+      "source_doc": "docs/迭代/v0.402_generic_node_intrinsic_period_bias_source_health资格预注册.md",
+      "stop_conditions": [
+        "Run only after the v0.402 preregistration commit is clean and target verification passes from that commit.",
+        "Use the frozen target and three commit-derived seeds only.",
+        "Result root is single-use; no rerun/resume after scientific result is read.",
+        "Do not create Selection V7 regardless of source-health outcome; close result then source-review next action."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "target_path": "studies/d1z_subject_vm_node_intrinsic_evolvability_source_health_v1/target.json",
+        "target_identity": "0a4b4572ee3d225b3d3398c9d9d9786f83cd9d5da2e53b6de2c38f1df5e573d3",
+        "target_file_sha256": "9f9c1d1574ec03bf5a19a2edf04988bfabb3810be42af05e50b86059aadc3e24",
+        "source_commit": null,
+        "formal_seeds": [
+          158583581,
+          1039808043,
+          1515504341
+        ],
+        "direct_subject_vm_runtime_only": true,
+        "fitness_selection_enabled": false,
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_node_intrinsic_evolvability_source_health_v1",
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "execution_started": false
+      },
+      "evidence_ids": [],
+      "formal_evidence": false,
+      "result_summary": "Pending clean preregistration commit; no formal source-health seed has executed.",
+      "development_seeds": [],
+      "next_experiment_ids": []
     }
   ]
 }
