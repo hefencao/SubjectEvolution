@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-LEGACY-EMISSION-CARRIER-CLONE-CHECKPOINT-PARITY-REPAIR",
+  "active_experiment_id": "SUBJECT-NN-REPAIRED-CLONE-BOUNDARY-FRESH-INTEGRATED-SELECTION-REVIEW",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -17062,6 +17062,109 @@
         "EVID-SUBJECT-NN-LEGACY-EMISSION-CARRIER-CLONE-CHECKPOINT-PARITY-REPAIR"
       ],
       "result_summary": "v0.376 implements and FULL-validates the v0.375-admitted legacy E5 exact-continuation repair. SubjectVM runtime v26 preserves legacy staged emission carrier plus carrier/scheduling cumulative accounting across snapshot/restore/clone with owned arrays; v25 missing legacy payload restores None/zero while v25 candidate residual and v24/v25 lifecycle pending compatibility remain intact. Pre-repair direct regressions fail 2/2; post-repair direct 2/2 and focused shared-runtime suite 52/52 pass. Impact-required bounded core FULL passes 60/60 batches across 277 core files, 5 shards, with 0 nonzero batches and 0 timeouts at source fingerprint 41bcea32.... No E5 numerical semantics, Learning, B2, Selection, value or ownership change."
+    },
+    {
+      "id": "SUBJECT-NN-REPAIRED-CLONE-BOUNDARY-FRESH-INTEGRATED-SELECTION-REVIEW",
+      "type": "CONTRACT_REVIEW",
+      "status": "COMPLETE_SOURCE_REVIEW_FRESH_INTEGRATED_V4_PREREGISTRATION_ADMITTED",
+      "evidence_class": "CONTRACT_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Zero-Simulation repaired-boundary review after both known future-causal SubjectVM clone/checkpoint omissions are FULL repaired; decide the minimum-cost fresh integrated Selection next step without changing B2 or rerunning 320xxx.",
+      "parent_experiment_id": "SUBJECT-NN-LEGACY-EMISSION-CARRIER-CLONE-CHECKPOINT-PARITY-REPAIR",
+      "source_doc": "docs/迭代/v0.377_repaired_clone_boundary_fresh_integrated_selection_source-first审查.md",
+      "stop_conditions": [
+        "Simulation runs=0 and Simulation.step calls=0; no target or world panel in this review.",
+        "Do not rerun/reassess 320xxx.",
+        "Do not relax same-owner B2 or admit cross-owner/latent ownership.",
+        "Do not modify shared runtime or Selection estimator in this review."
+      ],
+      "protocol": {
+        "mode": "zero-simulation-repaired-clone-boundary-fresh-integrated-selection-source-review",
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "target_created": false,
+        "historical_320xxx_rerun_or_reassessment_authorized": false,
+        "v3_prereg_source_commit": "b673975f2edb590ca360a2442ee80de3ea0550de",
+        "current_engineering_version": "0.265.0",
+        "current_subject_vm_runtime_schema": "se-subject-vm-runtime-v26",
+        "shared_runtime_subject_vm_delta_commits": [
+          "d33844f8",
+          "d32a2d60"
+        ],
+        "shared_runtime_subject_vm_changed_paths": [
+          "src/se/subject_vm/runtime.py"
+        ],
+        "policy_world_assessor_science_runtime_drift_found": false,
+        "full_checkpoint_owns_subject_vm_snapshot": true,
+        "v3_full_semantic_sha_uses_full_checkpoint_state": true,
+        "repaired_fields_naturally_in_semantic_hash": [
+          "candidate_residual_pending",
+          "candidate_residual_last_staged",
+          "legacy_emission_carrier_pending",
+          "emission_credit_scheduling_accounting",
+          "emission_carrier_accounting"
+        ],
+        "zero_sim_exact_continuation_regression": {
+          "passed": 4,
+          "failed": 0,
+          "candidate_residual_clone": true,
+          "candidate_residual_checkpoint_one_shot": true,
+          "legacy_e5_clone": true,
+          "legacy_e5_checkpoint_one_shot": true
+        },
+        "integrated_config": {
+          "emission_credit_binding_enabled": false,
+          "emission_carrier_consumption_enabled": false,
+          "E6_binding_or_consumption_enabled": false,
+          "mutation_evolution_enabled": false
+        },
+        "science_contract": {
+          "v4_protocol_exact_to_v3_required": true,
+          "same_owner_B2_preserved": true,
+          "B2": "first canonical-intent divergence belongs to treated owner set",
+          "panel_count": 2,
+          "structures_per_panel": 24,
+          "pairs_per_panel": 12,
+          "world_blocks_per_panel": 4,
+          "T": 256,
+          "balanced_all_pair_mediation": true,
+          "compact_policy_sidecar_preserved": true,
+          "full_fd_transport_preserved": true,
+          "max_workers": 16
+        },
+        "candidate_verdicts": {
+          "C0_RERUN_OR_REASSESS_320XXX": "REJECTED_SINGLE_USE_FROZEN_INVALID",
+          "C1_RELAX_B2_OR_ADMIT_LATENT_OWNER": "REJECTED_NO_INDEPENDENT_NECESSITY_EVIDENCE",
+          "C2_NEW_BRANCH_DIAGNOSTIC_BEFORE_FRESH_PANEL": "REJECTED_NO_UNRESOLVED_MECHANICAL_DISCRIMINATOR_AFTER_REPAIRS",
+          "C3_PROTOCOL_EXACT_V4_WITH_REPAIRED_CLONE_PREFLIGHT": "ADMITTED_NEXT_PREREGISTRATION",
+          "C4_REWRITE_RAW_SCHEMA_IN_V4": "DEFERRED_SEPARATE_ARTIFACT_ENGINEERING_REVIEW"
+        },
+        "v4_prefreeze_requirements": [
+          "fresh independent-six-digit identity family",
+          "outcome-independent static-positive supply",
+          "V4-to-V3 identity-independent science AST exact",
+          "runtime schema v26",
+          "full checkpoint directly owns subject_vm.snapshot_state",
+          "candidate-residual clone/restore one-shot parity preflight",
+          "integrated E6 binding/consumption off",
+          "legacy E5 generic parity regression lineage",
+          "compact policy sidecar exact",
+          "full-FD detached transport and max-workers 16",
+          "Simulation=0 before target freeze"
+        ],
+        "shared_runtime_change": false,
+        "same_owner_B2_changed": false,
+        "selection_qualification": false,
+        "cross_owner_mediation_admitted": false,
+        "latent_ownership_mechanism_authorized": false,
+        "correlated_mutation_mechanism_authorized": false,
+        "selection_gate_status": "HOLD_FRESH_INTEGRATED_V4_PREREGISTRATION_ADMITTED",
+        "next_p0": "PREREGISTER_FRESH_SAMPLED_POLICY_INTEGRATED_B2_B4_V4_REPAIRED_CLONE_PREFLIGHT"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-REPAIRED-CLONE-BOUNDARY-FRESH-INTEGRATED-SELECTION-REVIEW"
+      ],
+      "result_summary": "After v0.374 and v0.376 FULL-validated exact-continuation repairs, current v26 full checkpoint naturally carries both repaired SubjectVM state families into the existing V3 semantic hash. A zero-Simulation four-test continuation slice passes 4/4, and the integrated config still disables E6. No remaining identified mechanical discriminator justifies another diagnostic lineage; admit a fresh protocol-exact integrated V4 preregistration with repaired-clone prefreeze gates, while Selection remains HOLD and same-owner B2 remains unchanged."
     }
   ]
 }

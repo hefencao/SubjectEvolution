@@ -7192,6 +7192,33 @@
       "full_validation_shard_count": 5,
       "full_validation_nonzero_batch_count": 0,
       "full_validation_timeout_count": 0
+    },
+    {
+      "id": "EVID-SUBJECT-NN-REPAIRED-CLONE-BOUNDARY-FRESH-INTEGRATED-SELECTION-REVIEW",
+      "experiment_id": "SUBJECT-NN-REPAIRED-CLONE-BOUNDARY-FRESH-INTEGRATED-SELECTION-REVIEW",
+      "evidence_class": "CONTRACT_REVIEW",
+      "status": "REPAIRED_CLONE_BOUNDARY_V4_PREREGISTRATION_ADMITTED_ZERO_SIM",
+      "source_doc": "docs/迭代/v0.377_repaired_clone_boundary_fresh_integrated_selection_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "runtime_schema": "se-subject-vm-runtime-v26",
+      "engineering_version": "0.265.0",
+      "v3_prereg_source_commit": "b673975f2edb590ca360a2442ee80de3ea0550de",
+      "subject_vm_runtime_delta_commit_count": 2,
+      "subject_vm_runtime_changed_path_count": 1,
+      "zero_sim_exact_continuation_passed": 4,
+      "zero_sim_exact_continuation_failed": 0,
+      "full_checkpoint_owns_subject_vm_snapshot": true,
+      "integrated_v3_E6_disabled": true,
+      "same_owner_B2_preserved": true,
+      "selection_qualification": false,
+      "artifacts": [
+        "docs/迭代/v0.377_repaired_clone_boundary_fresh_integrated_selection_source-first审查.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-LEGACY-EMISSION-CARRIER-CLONE-CHECKPOINT-PARITY-REPAIR",
+        "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR"
+      ]
     }
   ]
 }

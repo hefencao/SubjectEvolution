@@ -3744,6 +3744,19 @@
         "EVID-SUBJECT-NN-FUTURE-CAUSAL-TRANSIENT-EXACT-CONTINUATION-AUDIT"
       ],
       "next_p0": "REVIEW_FRESH_INTEGRATED_SELECTION_AFTER_LEGACY_E5_CLONE_PARITY_REPAIR"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-REPAIRED-CLONE-BOUNDARY-FRESH-INTEGRATED-SELECTION-REVIEW",
+      "experiment_id": "SUBJECT-NN-REPAIRED-CLONE-BOUNDARY-FRESH-INTEGRATED-SELECTION-REVIEW",
+      "status": "SOURCE_REVIEW_COMPLETE_PROTOCOL_EXACT_FRESH_INTEGRATED_V4_PREREGISTRATION_NEXT",
+      "source_doc": "docs/迭代/v0.377_repaired_clone_boundary_fresh_integrated_selection_source-first审查.md",
+      "decision": "Both known future-causal SubjectVM trusted-clone omissions are FULL repaired. Current v26 SubjectVM snapshot fields flow naturally into the existing V3 full semantic hash through Simulation._full_checkpoint_state; a zero-Simulation exact-continuation slice passes 4/4 and integrated E6 remains disabled. Do not add another diagnostic lineage without a remaining discriminator. Preregister a fresh identity integrated V4 protocol-exact to V3 science, adding repaired-clone prefreeze gates only. 320xxx stays frozen invalid, same-owner B2 is unchanged, and Selection remains HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-REPAIRED-CLONE-BOUNDARY-FRESH-INTEGRATED-SELECTION-REVIEW",
+        "EVID-SUBJECT-NN-LEGACY-EMISSION-CARRIER-CLONE-CHECKPOINT-PARITY-REPAIR",
+        "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR"
+      ],
+      "next_p0": "PREREGISTER_FRESH_SAMPLED_POLICY_INTEGRATED_B2_B4_V4_REPAIRED_CLONE_PREFLIGHT"
     }
   ]
 }

@@ -4147,7 +4147,7 @@ def test_v0375_future_causal_transient_audit_is_frozen_history_after_v0376_repai
 
 
 
-def test_v0376_legacy_e5_clone_checkpoint_parity_repair_pending_or_complete() -> None:
+def test_v0376_legacy_e5_clone_checkpoint_parity_repair_is_frozen_complete_history() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
@@ -4159,8 +4159,6 @@ def test_v0376_legacy_e5_clone_checkpoint_parity_repair_pending_or_complete() ->
     evid=f"EVID-{rid}"; dec=f"DEC-{rid}"
     pending_next="COMPLETE_IMPACT_REQUIRED_FULL_FOR_LEGACY_E5_CLONE_PARITY_REPAIR"
     complete_next="REVIEW_FRESH_INTEGRATED_SELECTION_AFTER_LEGACY_E5_CLONE_PARITY_REPAIR"
-    assert experiments_doc["active_experiment_id"]==rid and manifest["active_experiment_id"]==rid
-    assert manifest["active_iteration_source"]==source
     x=experiments[rid]; pr=x["protocol"]; ev=evidence[evid]; de=decisions[dec]
     assert x["evidence_class"]=="ENGINEERING_COMPONENT" and x["new_mechanism"] is False
     assert x["parent_experiment_id"]=="SUBJECT-NN-FUTURE-CAUSAL-TRANSIENT-EXACT-CONTINUATION-AUDIT" and x["source_doc"]==source
@@ -4190,29 +4188,70 @@ def test_v0376_legacy_e5_clone_checkpoint_parity_repair_pending_or_complete() ->
     assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY"
     assert proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"]=="HYPOTHESIS_ONLY"
 
-    if x["status"]=="IMPLEMENTED_FOCUSED_GREEN_FULL_PENDING":
-        assert pr["full_validation_status"]=="PENDING"
-        assert pr["full_validation_completed_batch_count"]==0
-        assert pr["full_validation_source_tree_sha256"] is None
-        assert ev["status"]=="IMPLEMENTED_FOCUSED_GREEN_FULL_PENDING" and ev["full_validation_status"]=="PENDING"
-        assert de["status"]=="ENGINEERING_IMPLEMENTED_FOCUSED_GREEN_FULL_PENDING" and de["next_p0"]==pending_next
-        assert pr["next_p0"]==pending_next and manifest["active_task"]["next_p0"]==pending_next
-        assert issue["status"]=="ACTIVE_LEGACY_E5_CLONE_PARITY_REPAIR_FULL_PENDING"
-        assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="SAME_OWNER_B2_UNCHANGED_LEGACY_E5_PARITY_REPAIR_ENGINEERING_ONLY"
-        assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_LEGACY_E5_PARITY_REPAIR_FULL_PENDING"
-        assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="GENERIC_FUTURE_CAUSAL_PARITY_REPAIR_IMPLEMENTED_FULL_PENDING"
-    else:
-        assert x["status"]=="COMPLETE_SHARED_RUNTIME_LEGACY_E5_CLONE_CHECKPOINT_PARITY_FULL_VALIDATED"
-        assert pr["full_validation_status"]=="COMPLETE_PASSED"
-        assert isinstance(pr["full_validation_source_tree_sha256"],str) and len(pr["full_validation_source_tree_sha256"])==64
-        assert pr["full_validation_core_test_file_count"]>0
-        assert pr["full_validation_completed_batch_count"]==pr["full_validation_planned_batch_count"]>0
-        assert pr["full_validation_shard_count"]>0
-        assert pr["full_validation_nonzero_batch_count"]==0 and pr["full_validation_timeout_count"]==0
-        assert ev["status"]=="COMPLETE_LEGACY_E5_CLONE_CHECKPOINT_PARITY_FULL_VALIDATED" and ev["full_validation_status"]=="COMPLETE_PASSED"
-        assert de["status"]=="ENGINEERING_COMPLETE_LEGACY_E5_CLONE_CHECKPOINT_PARITY_FULL_VALIDATED_FRESH_SELECTION_REVIEW_NEXT"
-        assert de["next_p0"]==complete_next and pr["next_p0"]==complete_next and manifest["active_task"]["next_p0"]==complete_next
-        assert issue["status"]=="ACTIVE_ALL_KNOWN_FUTURE_CAUSAL_CLONE_PARITY_REPAIRS_FULL_VALIDATED_FRESH_INTEGRATED_SELECTION_REVIEW_REQUIRED"
-        assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="SAME_OWNER_B2_UNCHANGED_ALL_KNOWN_FUTURE_CAUSAL_CLONE_PARITY_REPAIRS_FULL_VALIDATED"
-        assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_REPAIRED_CLONE_BOUNDARY_FRESH_REVIEW_REQUIRED"
-        assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="KNOWN_FUTURE_CAUSAL_CLONE_PARITY_REPAIRS_FULL_VALIDATED_FRESH_CAUSAL_IDENTIFIABILITY_REVIEW_REQUIRED"
+    assert x["status"]=="COMPLETE_SHARED_RUNTIME_LEGACY_E5_CLONE_CHECKPOINT_PARITY_FULL_VALIDATED"
+    assert pr["full_validation_status"]=="COMPLETE_PASSED"
+    assert isinstance(pr["full_validation_source_tree_sha256"],str) and len(pr["full_validation_source_tree_sha256"])==64
+    assert pr["full_validation_core_test_file_count"]==277
+    assert pr["full_validation_completed_batch_count"]==pr["full_validation_planned_batch_count"]==60
+    assert pr["full_validation_shard_count"]==5
+    assert pr["full_validation_nonzero_batch_count"]==0 and pr["full_validation_timeout_count"]==0
+    assert ev["status"]=="COMPLETE_LEGACY_E5_CLONE_CHECKPOINT_PARITY_FULL_VALIDATED" and ev["full_validation_status"]=="COMPLETE_PASSED"
+    assert de["status"]=="ENGINEERING_COMPLETE_LEGACY_E5_CLONE_CHECKPOINT_PARITY_FULL_VALIDATED_FRESH_SELECTION_REVIEW_NEXT"
+    assert de["next_p0"]==complete_next and pr["next_p0"]==complete_next
+
+
+def test_v0377_repaired_clone_boundary_admits_protocol_exact_fresh_v4_preregistration() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="SUBJECT-NN-REPAIRED-CLONE-BOUNDARY-FRESH-INTEGRATED-SELECTION-REVIEW"
+    source="docs/迭代/v0.377_repaired_clone_boundary_fresh_integrated_selection_source-first审查.md"
+    evid=f"EVID-{rid}"; dec=f"DEC-{rid}"
+    next_p0="PREREGISTER_FRESH_SAMPLED_POLICY_INTEGRATED_B2_B4_V4_REPAIRED_CLONE_PREFLIGHT"
+    assert experiments_doc["active_experiment_id"]==rid and manifest["active_experiment_id"]==rid
+    assert manifest["active_iteration_source"]==source
+    assert manifest["active_task"]["id"]==rid and manifest["active_task"]["next_p0"]==next_p0
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["type"]=="CONTRACT_REVIEW" and x["status"]=="COMPLETE_SOURCE_REVIEW_FRESH_INTEGRATED_V4_PREREGISTRATION_ADMITTED"
+    assert x["evidence_class"]=="CONTRACT_REVIEW" and x["new_mechanism"] is False and x["source_doc"]==source
+    assert x["parent_experiment_id"]=="SUBJECT-NN-LEGACY-EMISSION-CARRIER-CLONE-CHECKPOINT-PARITY-REPAIR"
+    assert pr["simulation_runs"]==0 and pr["simulation_step_calls"]==0 and pr["target_created"] is False
+    assert pr["historical_320xxx_rerun_or_reassessment_authorized"] is False
+    assert pr["v3_prereg_source_commit"]=="b673975f2edb590ca360a2442ee80de3ea0550de"
+    assert pr["current_engineering_version"]=="0.265.0" and pr["current_subject_vm_runtime_schema"]=="se-subject-vm-runtime-v26"
+    assert pr["shared_runtime_subject_vm_delta_commits"]==["d33844f8","d32a2d60"]
+    assert pr["shared_runtime_subject_vm_changed_paths"]==["src/se/subject_vm/runtime.py"]
+    assert pr["policy_world_assessor_science_runtime_drift_found"] is False
+    assert pr["full_checkpoint_owns_subject_vm_snapshot"] is True and pr["v3_full_semantic_sha_uses_full_checkpoint_state"] is True
+    assert pr["repaired_fields_naturally_in_semantic_hash"]==["candidate_residual_pending","candidate_residual_last_staged","legacy_emission_carrier_pending","emission_credit_scheduling_accounting","emission_carrier_accounting"]
+    assert pr["zero_sim_exact_continuation_regression"]=={"passed":4,"failed":0,"candidate_residual_clone":True,"candidate_residual_checkpoint_one_shot":True,"legacy_e5_clone":True,"legacy_e5_checkpoint_one_shot":True}
+    assert pr["integrated_config"]=={"emission_credit_binding_enabled":False,"emission_carrier_consumption_enabled":False,"E6_binding_or_consumption_enabled":False,"mutation_evolution_enabled":False}
+    sc=pr["science_contract"]
+    assert sc["v4_protocol_exact_to_v3_required"] is True and sc["same_owner_B2_preserved"] is True
+    assert sc["B2"]=="first canonical-intent divergence belongs to treated owner set"
+    assert (sc["panel_count"],sc["structures_per_panel"],sc["pairs_per_panel"],sc["world_blocks_per_panel"],sc["T"])==(2,24,12,4,256)
+    assert sc["balanced_all_pair_mediation"] is True and sc["compact_policy_sidecar_preserved"] is True and sc["full_fd_transport_preserved"] is True and sc["max_workers"]==16
+    cv=pr["candidate_verdicts"]
+    assert cv["C3_PROTOCOL_EXACT_V4_WITH_REPAIRED_CLONE_PREFLIGHT"]=="ADMITTED_NEXT_PREREGISTRATION"
+    assert cv["C0_RERUN_OR_REASSESS_320XXX"].startswith("REJECTED") and cv["C1_RELAX_B2_OR_ADMIT_LATENT_OWNER"].startswith("REJECTED") and cv["C2_NEW_BRANCH_DIAGNOSTIC_BEFORE_FRESH_PANEL"].startswith("REJECTED")
+    assert pr["shared_runtime_change"] is False and pr["same_owner_B2_changed"] is False and pr["selection_qualification"] is False and pr["cross_owner_mediation_admitted"] is False
+    assert pr["latent_ownership_mechanism_authorized"] is False and pr["correlated_mutation_mechanism_authorized"] is False
+    assert pr["selection_gate_status"]=="HOLD_FRESH_INTEGRATED_V4_PREREGISTRATION_ADMITTED" and pr["next_p0"]==next_p0
+    ev=evidence[evid]
+    assert ev["status"]=="REPAIRED_CLONE_BOUNDARY_V4_PREREGISTRATION_ADMITTED_ZERO_SIM" and ev["simulation_runs"]==0 and ev["zero_sim_exact_continuation_passed"]==4 and ev["zero_sim_exact_continuation_failed"]==0
+    assert ev["same_owner_B2_preserved"] is True and ev["selection_qualification"] is False
+    assert decisions[dec]["status"]=="SOURCE_REVIEW_COMPLETE_PROTOCOL_EXACT_FRESH_INTEGRATED_V4_PREREGISTRATION_NEXT" and decisions[dec]["next_p0"]==next_p0
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
+    assert issue["status"]=="ACTIVE_REPAIRED_CLONE_BOUNDARY_FRESH_INTEGRATED_V4_PREREGISTRATION_ADMITTED"
+    by={item["id"]:item for item in issue["competing_explanations"]}
+    assert by["HYP-SUBNNSELECT-B-OWNER"]["status"]=="SAME_OWNER_B2_UNCHANGED_REPAIRED_BOUNDARY_V4_PREREG_ADMITTED"
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="SELECTION_HOLD_FRESH_INTEGRATED_V4_PREREGISTRATION_ADMITTED"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="KNOWN_CLONE_PARITY_DEFECTS_REPAIRED_V4_PREFLIGHT_REQUIRED"
+    for item in by.values(): assert evid in item["evidence_ids"]
+    proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}
+    assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY"
+    assert proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"]=="HYPOTHESIS_ONLY"
