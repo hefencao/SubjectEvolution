@@ -3781,6 +3781,18 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PREREGISTRATION"
       ],
       "next_p0": "REVIEW_VALID_V4_B0_B2_B4_MEDIATION_ALIGNMENT_BOTTLENECK"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW",
+      "experiment_id": "SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW",
+      "status": "SOURCE_REVIEW_COMPLETE_STATIC_SAMPLED_POLICY_CAUSAL_AFFORDANCE_V2_ZERO_SIM_AUDIT_NEXT",
+      "source_doc": "docs/迭代/v0.380_valid_v4_mediation_alignment_sampled_policy_affordance_source-first审查.md",
+      "decision": "Do not tune the production learner/policy/reproduction or rerun Selection. Version the static capability contract for sampled-policy causal ancestry: require outcome-independent local-eligible mutable parameter overlap with policy causal ancestry while retaining v1 fact-modulation prerequisite. Validate the v2 schema with zero Simulation and fresh static structure supply; old v1 remains frozen for its historical local-activity context and v2 cannot automatically authorize a new Selection target.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW",
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PANEL"
+      ],
+      "next_p0": "PREREGISTER_ZERO_SIM_STATIC_SAMPLED_POLICY_CAUSAL_AFFORDANCE_V2_AUDIT"
     }
   ]
 }

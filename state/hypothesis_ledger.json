@@ -4124,14 +4124,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_VALID_V4_MEDIATION_ALIGNMENT_BOTTLENECK_SOURCE_REVIEW_REQUIRED",
+      "status": "ACTIVE_STATIC_SAMPLED_POLICY_CAUSAL_AFFORDANCE_V2_ZERO_SIM_AUDIT_REQUIRED",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNSELECT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "B0_OPPORTUNITY_SPARSE_29_OF_96_ONE_OF_THREE_ALIGNMENT_BOTTLENECKS",
-          "statement": "V4 is mechanically valid but B0 first-write opportunity occurs in only 29/96 prospective mediation side tasks. P1 primary+heredity pairs 8/11 do receive designated B0 opportunities, while P2 primary+heredity pair10 receives none; B0 opportunity is therefore one concrete alignment bottleneck, not by itself a Selection negative.",
+          "status": "B0_STALE_V1_CAPABILITY_FLOOR_MISMATCH_IDENTIFIED_V2_AUDIT_REQUIRED",
+          "statement": "V4 B0 scarcity decomposes into 27/96 tasks with no generation>=1 owner, a source-proven stale v1 capability-floor mismatch, and residual ordinary context opportunity. Across V3/V4, 50 prospective tasks attached to old-v1-positive but sampled-policy-causal-disconnected structures have B0=0; conditional on generation>=1 owner plus causal overlap V4 B0 is 29/48. This does not support globally strengthening the learner.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-NATURAL-PLASTICITY-CROSS-GENERATION-REPLICATION",
@@ -4201,15 +4201,16 @@
             "EVID-SUBJECT-NN-LEGACY-EMISSION-CARRIER-CLONE-CHECKPOINT-PARITY-REPAIR",
             "EVID-SUBJECT-NN-REPAIRED-CLONE-BOUNDARY-FRESH-INTEGRATED-SELECTION-REVIEW",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PANEL"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PANEL",
+            "EVID-SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "SAME_OWNER_B2_SUPPORTED_7_OF_7_VALID_BOUNDARY_OWNER_IDENTIFIABILITY_NOT_BLOCKER",
-          "statement": "After the v25/v26 exact-continuation repairs, V4 has 0 invalid branches and all 7 canonical-intent B2 divergences remain inside the treated owner set, with 0 cross-owner B2. Same-owner B2 identifiability is supported on this valid boundary and is no longer the current blocker.",
+          "status": "SAME_OWNER_B2_SUPPORTED_7_OF_7_OWNER_IDENTIFIABILITY_CLOSED",
+          "statement": "V4 remains 0-invalid and all 7 canonical-intent B2 divergences stay inside the treated owner set. Same-owner B2 is supported on the repaired boundary and requires no relaxation or latent ownership inference.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4277,15 +4278,16 @@
             "EVID-SUBJECT-NN-LEGACY-EMISSION-CARRIER-CLONE-CHECKPOINT-PARITY-REPAIR",
             "EVID-SUBJECT-NN-REPAIRED-CLONE-BOUNDARY-FRESH-INTEGRATED-SELECTION-REVIEW",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PANEL"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PANEL",
+            "EVID-SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "B2_TO_B4_REPRODUCTIVE_CONSEQUENCE_SPARSE_ONE_OF_SEVEN_REVIEW",
-          "statement": "Only 1/7 same-owner B2 branches reaches a same-owner accepted-reproduction B4 difference. This establishes sparse policy-to-reproductive-consequence mediation in the current panel, but does not establish that a semantic value/reward owner is missing; ordinary lifecycle consequence remains the authorized pressure surface.",
+          "status": "B2_TO_B3_INTACT_7_OF_7_B3_TO_B4_ECOLOGICALLY_SPARSE_ONE_OF_SEVEN",
+          "statement": "All 7 B2 branches already differ in reproduction state at B3; only one reaches accepted reproduction B4. Two of three direct REPRODUCE divergences are rejected by ordinary stateless capacity arbitration. This is sparse ecological consequence, not evidence for a missing semantic value/reward or reproduction-specific learned owner.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4353,15 +4355,16 @@
             "EVID-SUBJECT-NN-LEGACY-EMISSION-CARRIER-CLONE-CHECKPOINT-PARITY-REPAIR",
             "EVID-SUBJECT-NN-REPAIRED-CLONE-BOUNDARY-FRESH-INTEGRATED-SELECTION-REVIEW",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PANEL"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PANEL",
+            "EVID-SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "VALID_PANEL_NOT_QUALIFIED_ZERO_MEDIATION_ALIGNED_PAIRS_SELECTION_HOLD",
-          "statement": "V4 reaches the Selection gate validly but has 0 mediation-aligned pairs: P1 pairs8/11 and P2 pair10 carry primary+heredity standing signal without a complete aligned B0-B4 bridge, while the sole complete bridge lies on non-primary-recurrent P2 pair6. Selection therefore remains HOLD pending source-first mediation-alignment review.",
+          "status": "VALID_V4_ZERO_INTEGRATED_PAIRS_HETEROGENEOUS_MEDIATION_BOTTLENECK_SELECTION_HOLD",
+          "statement": "V4 remains valid-not-qualified. Its three primary+heredity pairs fail at different gates (B0, B2, B4), so no single production optimizer tweak is source-justified. Selection stays HOLD while the sampled-policy capability contract is corrected and independently audited.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4432,15 +4435,16 @@
             "EVID-SUBJECT-NN-LEGACY-EMISSION-CARRIER-CLONE-CHECKPOINT-PARITY-REPAIR",
             "EVID-SUBJECT-NN-REPAIRED-CLONE-BOUNDARY-FRESH-INTEGRATED-SELECTION-REVIEW",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PANEL"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PANEL",
+            "EVID-SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "REPAIRED_BOUNDARY_VALID_IDENTIFIABILITY_CLOSED_MEDIATION_ALIGNMENT_REVIEW_REQUIRED",
-          "statement": "V4 closes the prior mechanical/owner-identifiability blocker: clone boundary is exact, sidecar integrity passes, invalid blocks/branches are 0, and all 7 B2 divergences are same-owner. The remaining failure is scientifically interpretable mediation misalignment rather than observer or branch-boundary ambiguity.",
+          "status": "STATIC_CAPABILITY_SCHEMA_VERSION_MISMATCH_IDENTIFIED_V2_ZERO_SIM_AUDIT_REQUIRED",
+          "statement": "Mechanical branch/clone/owner identifiability is closed, but the experimental capability label is stale: local-activity-era static-policy-learning-affordance-v1 was retained during the sampled-policy credit-source transition and does not require eligible-parameter/policy-causal overlap. Versioned v2 static identifiability is required before another capability-qualified Selection design.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4508,7 +4512,8 @@
             "EVID-SUBJECT-NN-LEGACY-EMISSION-CARRIER-CLONE-CHECKPOINT-PARITY-REPAIR",
             "EVID-SUBJECT-NN-REPAIRED-CLONE-BOUNDARY-FRESH-INTEGRATED-SELECTION-REVIEW",
             "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PREREGISTRATION",
-            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PANEL"
+            "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PANEL",
+            "EVID-SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW"
           ],
           "next_experiment_ids": []
         }

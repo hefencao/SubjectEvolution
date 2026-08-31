@@ -7306,6 +7306,38 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PREREGISTRATION",
         "EVID-SUBJECT-NN-REPAIRED-CLONE-BOUNDARY-FRESH-INTEGRATED-SELECTION-REVIEW"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW",
+      "experiment_id": "SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW",
+      "evidence_class": "CONTRACT_REVIEW",
+      "status": "SAMPLED_POLICY_STATIC_AFFORDANCE_SCHEMA_MISMATCH_IDENTIFIED_V2_ZERO_SIM_AUDIT_ADMITTED",
+      "source_doc": "docs/迭代/v0.380_valid_v4_mediation_alignment_sampled_policy_affordance_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "fresh_target_created": false,
+      "v4_valid_panel": true,
+      "v4_invalid_branch_count": 0,
+      "v4_B0": 29,
+      "v4_B2": 7,
+      "v4_same_owner_B2": 7,
+      "v4_B3": 7,
+      "v4_B4": 1,
+      "v3_v4_disconnected_task_count": 50,
+      "v3_v4_disconnected_B0_count": 0,
+      "v4_generation1_and_causal_overlap_tasks": 48,
+      "v4_generation1_and_causal_overlap_B0": 29,
+      "P1_v2_static_supply": 54,
+      "P2_v2_static_supply": 32,
+      "production_runtime_change": false,
+      "same_owner_B2_preserved": true,
+      "selection_qualification": false,
+      "artifacts": [
+        "docs/迭代/v0.380_valid_v4_mediation_alignment_sampled_policy_affordance_source-first审查.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PANEL"
+      ]
     }
   ]
 }

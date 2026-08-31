@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4",
+  "active_experiment_id": "SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -17628,6 +17628,209 @@
         "EVID-SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4-PANEL"
       ],
       "result_summary": "Fresh 323xxx V4 is mechanically valid (0 invalid blocks/branches; sidecar PASS) but NOT_QUALIFIED_OR_INCONCLUSIVE: 29/96 branches anchor B0, 7/29 reach same-owner B2, only one reaches B4, and that witness is on non-primary-recurrent P2 pair6. P1 pairs8/11 and P2 pair10 carry primary+heredity standing signal but no mediation-aligned pair. Selection remains HOLD; source-first B0-B2-B4 alignment review next."
+    },
+    {
+      "id": "SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW",
+      "type": "CONTRACT_REVIEW",
+      "status": "COMPLETE_SOURCE_REVIEW_SAMPLED_POLICY_CAUSAL_AFFORDANCE_V2_ZERO_SIM_AUDIT_ADMITTED",
+      "evidence_class": "CONTRACT_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Decompose the valid V4 B0-B2-B4 mediation-alignment nonqualification and test whether the capability floor still matches the sampled-policy causal-ancestry credit owner before any fresh Selection target.",
+      "parent_experiment_id": "SUBJECT-NN-SAMPLED-POLICY-BALANCED-ALL-PAIR-INTEGRATED-B2-B4-SELECTION-V4",
+      "source_doc": "docs/迭代/v0.380_valid_v4_mediation_alignment_sampled_policy_affordance_source-first审查.md",
+      "stop_conditions": [
+        "Simulation runs=0 and no fresh target.",
+        "Do not rerun/reassess retired 323xxx or modify V4 frozen target/source identities.",
+        "Do not tune plasticity step scale, policy temperature, reproduction thresholds/capacity, or horizon from V4 outcomes.",
+        "Do not relax same-owner B2 or admit latent ownership/correlated mutation.",
+        "Do not use the new static causal-overlap label as fitness/value or as an automatic V5 rescue selector."
+      ],
+      "protocol": {
+        "mode": "zero-simulation-valid-v4-mediation-alignment-sampled-policy-static-affordance-source-review",
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_target_created": false,
+        "frozen_v4_result": {
+          "status": "NOT_QUALIFIED_OR_INCONCLUSIVE",
+          "invalid_block_count": 0,
+          "invalid_branch_count": 0,
+          "selection_qualification": false,
+          "identified_pair_count": 0,
+          "target_identity": "4d781b063e19e2f6234c615492644346937431f52c3e584a5b652e2c453ae5da",
+          "target_family": "323xxx",
+          "rerun_or_reassessment_authorized": false
+        },
+        "historical_static_schema": {
+          "schema": "static-policy-learning-affordance-v1",
+          "origin_eligibility_context": "local-activity-v1",
+          "sampled_policy_reuse_identified": true,
+          "historical_schema_mutation_authorized": false
+        },
+        "sampled_policy_credit": {
+          "policy_decision_schema": "sampled-categorical-causal-ancestry-score-v1",
+          "feedback_plasticity_eligibility_source_schema": "sampled-policy-decision-v1",
+          "policy_causal_ancestry_required_for_mark": true,
+          "production_runtime_change_required": false
+        },
+        "causal_overlap_static_audit": {
+          "candidate_schema": "static-sampled-policy-causal-learning-affordance-v2",
+          "outcome_independent": true,
+          "production_feedback_or_policy_write": false,
+          "v3": {
+            "old_v1_positive_structures": 48,
+            "causal_overlap_positive_structures": 35,
+            "disconnected_structures": 13,
+            "joint_tasks": 70,
+            "joint_B0": 34,
+            "disconnected_tasks": 26,
+            "disconnected_B0": 0
+          },
+          "v4": {
+            "old_v1_positive_structures": 48,
+            "causal_overlap_positive_structures": 36,
+            "disconnected_structures": 12,
+            "joint_tasks": 72,
+            "joint_B0": 29,
+            "disconnected_tasks": 24,
+            "disconnected_B0": 0
+          },
+          "combined_disconnected_tasks": 50,
+          "combined_disconnected_B0": 0,
+          "v4_candidate_supply": {
+            "P1_old_v1_positive": 74,
+            "P1_v2_overlap_positive": 54,
+            "P2_old_v1_positive": 44,
+            "P2_v2_overlap_positive": 32,
+            "both_panels_have_at_least_24": true
+          }
+        },
+        "v4_B0_decomposition": {
+          "prospective_tasks": 96,
+          "generation1_owner_available_tasks": 69,
+          "no_generation1_owner_tasks": 27,
+          "causal_overlap_and_generation1_tasks": 48,
+          "B0_among_causal_overlap_and_generation1": 29,
+          "no_B0_among_causal_overlap_and_generation1": 19,
+          "disconnected_generation1_tasks": 21,
+          "disconnected_generation1_B0": 0
+        },
+        "v4_policy_manifestation": {
+          "anchored_B0": 29,
+          "treated_owner_subject_vm_logit_difference": 29,
+          "canonical_intent_B2": 7,
+          "same_owner_B2": 7,
+          "cross_owner_B2": 0,
+          "anchored_without_B2": 22,
+          "B2_max_abs_combined_logit_shift_range": [
+            0.00039267539978027344,
+            0.09310674667358398
+          ],
+          "B2_probability_total_variation_range": [
+            0.00010687385431722152,
+            0.028315941972650107
+          ],
+          "non_B2_effect_magnitude_observed": false,
+          "learning_rate_or_temperature_tuning_admitted": false
+        },
+        "v4_reproduction_mediation": {
+          "B2": 7,
+          "same_record_B3": 7,
+          "B4": 1,
+          "B2_involving_REPRODUCE": 3,
+          "direct_REPRODUCE_capacity_rejections": 2,
+          "direct_REPRODUCE_accepted_B4": 1,
+          "capacity_arbitration": "stateless-random-v1",
+          "reproduction_specific_learned_output_admitted": false
+        },
+        "standing_pair_bottlenecks": [
+          {
+            "panel": "P1",
+            "pair_ordinal": 8,
+            "structures": [
+              16,
+              17
+            ],
+            "v2_causal_overlap_sides": [
+              16,
+              17
+            ],
+            "B0": 2,
+            "tasks": 4,
+            "B2": 0,
+            "B3": 0,
+            "B4": 0,
+            "bottleneck": "POLICY_DECISION_MANIFESTATION"
+          },
+          {
+            "panel": "P1",
+            "pair_ordinal": 11,
+            "structures": [
+              22,
+              23
+            ],
+            "v2_causal_overlap_sides": [
+              22,
+              23
+            ],
+            "B0": 4,
+            "tasks": 4,
+            "B2": 1,
+            "B3": 1,
+            "B4": 0,
+            "bottleneck": "ACCEPTED_REPRODUCTION_ENDPOINT"
+          },
+          {
+            "panel": "P2",
+            "pair_ordinal": 10,
+            "structures": [
+              20,
+              21
+            ],
+            "v2_causal_overlap_sides": [
+              21
+            ],
+            "B0": 0,
+            "tasks": 4,
+            "B2": 0,
+            "B3": 0,
+            "B4": 0,
+            "bottleneck": "CAPABILITY_FLOOR_AND_NATURAL_B0_OPPORTUNITY"
+          }
+        ],
+        "candidate_verdicts": {
+          "C0_FRESH_V5_OR_MORE_WORLD_OR_LONGER_T": "REJECT_AS_NEXT_P0",
+          "C1_TUNE_PLASTICITY_TEMPERATURE_REPRODUCTION": "REJECT_NO_SOURCE_SUPPORT",
+          "C2_RELAX_B2_OR_REPLACE_WITH_SAMPLED_ACTION": "REJECT_SAME_OWNER_B2_SUPPORTED_7_OF_7",
+          "C3_LATENT_OWNER_OR_CORRELATED_MUTATION": "HYPOTHESIS_ONLY_NOT_ADMITTED",
+          "C4_VERSION_STATIC_SAMPLED_POLICY_CAUSAL_AFFORDANCE_V2": "ADMITTED_NEXT_ZERO_SIM_CONTRACT",
+          "C5_USE_V2_TO_IMMEDIATELY_RERUN_SELECTION": "HOLD_NOT_NEXT",
+          "C6_FUTURE_ALL_ANCHOR_POLICY_MARGIN_OBSERVER": "DEFERRED_OBSERVABILITY_OPTION"
+        },
+        "v2_next_contract": {
+          "schema_name": "static-sampled-policy-causal-learning-affordance-v2",
+          "simulation_runs": 0,
+          "only_structural_arrays": true,
+          "requires_v1_fact_causal_modulation": true,
+          "requires_local_eligible_parameter_policy_causal_overlap": true,
+          "fitness_or_value_label": false,
+          "production_runtime_change": false,
+          "historical_v1_rewrite": false,
+          "automatic_selection_rerun": false
+        },
+        "shared_runtime_change": false,
+        "same_owner_B2_changed": false,
+        "selection_qualification": false,
+        "cross_owner_mediation_admitted": false,
+        "latent_ownership_mechanism_authorized": false,
+        "correlated_mutation_mechanism_authorized": false,
+        "selection_gate_status": "HOLD_STATIC_SAMPLED_POLICY_CAUSAL_AFFORDANCE_V2_AUDIT_REQUIRED",
+        "catalytic_screening_status": "HOLD_SELECTION_GATE_OPEN",
+        "next_p0": "PREREGISTER_ZERO_SIM_STATIC_SAMPLED_POLICY_CAUSAL_AFFORDANCE_V2_AUDIT"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-VALID-V4-MEDIATION-ALIGNMENT-SAMPLED-POLICY-AFFORDANCE-REVIEW"
+      ],
+      "result_summary": "V4 is mechanically valid and same-owner B2 is no longer the blocker. Source review finds the local-activity-era static-policy-learning-affordance-v1 was intentionally retained during the sampled-policy credit transition but is structurally overbroad for sampled-policy causal ancestry: V3/V4 causal-disconnected old-v1 positives produce B0=0/50 tasks. B0->logit and B2->B3 paths are intact; B4 misses include ordinary capacity arbitration. Admit a zero-Simulation versioned sampled-policy causal-overlap affordance v2 audit before any fresh Selection target."
     }
   ]
 }
