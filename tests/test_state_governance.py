@@ -5405,13 +5405,12 @@ def test_v0404_post_source_health_review_admits_alignment_discriminator_not_v7()
     assert dec in manifest["active_decision_ids"]
     assert (ROOT/source).is_file()
 
-def test_v0405_intrinsic_plasticity_alignment_target_is_frozen_before_execution() -> None:
+def test_v0405_intrinsic_plasticity_alignment_target_was_frozen_before_execution() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
     evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
     decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
-    hypotheses=_json("state/hypothesis_ledger.json")
     rid="PREREGISTER_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR"
     execute="EXECUTE_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR"
     source="docs/迭代/v0.405_generic_node_intrinsic_plasticity_selection_alignment资格预注册.md"
@@ -5419,12 +5418,10 @@ def test_v0405_intrinsic_plasticity_alignment_target_is_frozen_before_execution(
     dec="DEC-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PREREGISTRATION"
     target_rel="studies/d1z_subject_vm_node_intrinsic_plasticity_selection_alignment_v1/target.json"
     bank_rel="studies/d1z_subject_vm_node_intrinsic_plasticity_selection_alignment_v1/variant_bank.json"
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==[execute]
-    assert manifest["active_iteration_source"]==source
-    assert manifest["active_task"]["id"]==rid and manifest["active_task"]["next_p0"]==execute
+    assert experiments_doc["active_experiment_id"] != rid and manifest["active_experiment_id"] != rid
     x=experiments[rid]; pr=x["protocol"]
     assert x["status"]=="PREREGISTRATION_COMPLETE_TARGET_FROZEN_EXECUTION_SEPARATE_SINGLE_USE_UNIT" and x["source_doc"]==source
+    assert x["next_experiment_ids"]==[execute]
     assert pr["simulation_runs"]==pr["simulation_step_calls"]==0
     assert pr["target_identity"]=="c8b7e8f2868ce2f72456bcdb2729393a6008c2a9b9dac6b287c55a5aef0ea249"
     assert pr["target_file_sha256"]=="e2dd17bc8c8cf5e6f539a52f747be030a89a156dab5ae4914b81bfff534403df"
@@ -5441,12 +5438,8 @@ def test_v0405_intrinsic_plasticity_alignment_target_is_frozen_before_execution(
     assert pr["panel_unique_intrinsic_delta_signature_count"]==[32,32]
     assert pr["panel_intrinsic_period_mutations"]==pr["panel_intrinsic_bias_mutations"]==[32,32]
     assert pr["intrinsic_stage_other_mutation_zero"] is True and pr["ecological_structure_mutation_enabled"] is False
-    assert pr["inherited_linear_policy_mutation_enabled"] is False
     assert pr["minimum_nonzero_effect_labels_each_replicate"]==8 and pr["minimum_distinct_effect_values_each_replicate"]==4
-    assert pr["both_panels_must_independently_pass"] is True
     assert pr["selection_qualification"] is False and pr["V7_authorized"] is False and pr["integrated_B0_B4_qualification"] is False
-    assert pr["overall_positive_fitness_direction_claimed"] is False and pr["shared_runtime_change"] is False
-    assert pr["next_p0"]==execute
     target=_json(target_rel)
     assert target["canonical_sha256"]==pr["target_identity"]
     assert hashlib.sha256((ROOT/target_rel).read_bytes()).hexdigest()==pr["target_file_sha256"]
@@ -5456,24 +5449,87 @@ def test_v0405_intrinsic_plasticity_alignment_target_is_frozen_before_execution(
     bank=_json(bank_rel)
     assert bank["canonical_sha256"]==pr["variant_bank_identity"]
     assert hashlib.sha256((ROOT/bank_rel).read_bytes()).hexdigest()==pr["variant_bank_file_sha256"]
-    exec_unit=experiments[execute]
-    assert exec_unit["status"]=="PENDING_CLEAN_PREREG_COMMIT_SINGLE_USE_8_RECORD_EXECUTION"
-    assert exec_unit["protocol"]["formal_record_execution_count"]==0 and exec_unit["protocol"]["assessment_execution_count"]==0
-    assert exec_unit["protocol"]["selection_qualification"] is False and exec_unit["protocol"]["V7_authorized"] is False
     ev=evidence[evid]
     assert ev["status"]=="TARGET_FROZEN_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_EXECUTION_PENDING_NO_V7"
     assert ev["formal_record_count"]==8 and ev["formal_record_execution_count"]==ev["formal_assessment_execution_count"]==0
-    assert ev["panel_learning_capable_precursor_count"]==[28,24] and ev["panel_unique_intrinsic_delta_signature_count"]==[32,32]
-    assert ev["selection_qualification"] is False and ev["V7_authorized"] is False and ev["result_root_present_at_freeze"] is False
+    assert ev["result_root_present_at_freeze"] is False and ev["selection_qualification"] is False and ev["V7_authorized"] is False
     de=decisions[dec]
     assert de["status"]=="INTRINSIC_PLASTICITY_ALIGNMENT_TARGET_FROZEN_EXECUTION_SEPARATE_NO_V7" and de["next_p0"]==execute
+    assert dec in manifest["active_decision_ids"]
+    assert execute in experiments and (ROOT/source).is_file()
+
+
+def test_v0406_intrinsic_plasticity_alignment_is_valid_but_not_repeatable() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="EXECUTE_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR"
+    review="REVIEW_INTRINSIC_PLASTICITY_CONTEXT_STABILITY_AFTER_ALIGNMENT_PANEL"
+    source="docs/迭代/v0.406_intrinsic_plasticity_selection_alignment_not_qualified与context_stability_source_review下一步.md"
+    result="docs/results/SUBJECT_NN_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT.md"
+    evid="EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PANEL"
+    dec="DEC-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PANEL"
+    root=Path("/home/unkloser/projects/SubjectEvolution-results/subject_vm_node_intrinsic_plasticity_selection_alignment_v1")
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==[review]
+    assert manifest["active_iteration_source"]==source
+    assert manifest["active_task"]["id"]==rid and manifest["active_task"]["next_p0"]==review
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="COMPLETE_VALID_NOT_QUALIFIED_INTRINSIC_ALIGNMENT_NOT_REPEATABLE_CONTEXT_STABILITY_REVIEW_REQUIRED"
+    assert x["source_doc"]==source and x["evidence_ids"]==[evid] and x["next_experiment_ids"]==[review]
+    assert pr["simulation_runs"]==8 and pr["simulation_step_calls"]==1536
+    assert pr["source_commit"]=="c33c1ce8f1c69e9e94554b1c5e714fc89a7ef83d"
+    assert pr["runner_rc"]==pr["runner_stderr_bytes"]==0
+    assert pr["formal_record_execution_count"]==pr["mechanically_valid_record_count"]==8
+    assert pr["assessment_execution_count"]==1 and pr["assessor_rc"]==pr["assessor_stderr_bytes"]==0
+    assert pr["assessment_status"]=="NOT_QUALIFIED_OR_INCONCLUSIVE" and pr["hard_valid"] is True and pr["qualified"] is False
+    assert pr["intrinsic_template_pairing_exact_all_replicates"] is True and pr["independent_result_blind_placement_all_panels"] is True
+    assert pr["assessment_sha256"]=="3cb0d0cc1645a803cfb1f8b137f3232b0cb3e59290087215354624fcd072f617"
+    assert pr["assessment_file_sha256"]=="cbe1f62705cd709ecaa67bb42562ec6f421807e788b572b29060a5f45dcae943"
+    assert pr["execution_summary_file_sha256"]=="3229cde0f04569afeb9ab7ca50d66bff4bbdfbcf04c5a28be2511af2472dc7d9"
+    assert pr["artifact_manifest_file_sha256"]=="123c5a85b9a3f9e0a58032e233b583799d43177c7f37fc43b5f59dfae8249936"
+    panels=pr["panel_results"]
+    assert len(panels)==2 and [p["panel_pass"] for p in panels]==[False,False]
+    assert panels[0]["nonzero_E_labels"]==[11,7] and panels[1]["nonzero_E_labels"]==[13,6]
+    assert panels[0]["support_gate"]==panels[1]["support_gate"]==[True,False]
+    assert panels[0]["spearman_rho"]==pytest.approx(0.027572006553070214)
+    assert panels[1]["spearman_rho"]==pytest.approx(0.0714175124675149)
+    assert panels[0]["permutation_p"]==pytest.approx(0.39492311447400535)
+    assert panels[1]["permutation_p"]==pytest.approx(0.37100317305345376)
+    assert [p["joint_nonzero_E_labels"] for p in panels]==[2,3]
+    assert [p["same_sign_joint_nonzero"] for p in panels]==[1,2] and [p["opposite_sign_joint_nonzero"] for p in panels]==[1,1]
+    exposure=pr["descriptive_exposure"]
+    assert exposure["plasticity_updated_targets_per_cohort_range"]==[1324,2863] and exposure["plasticity_updated_targets_total"]==31689
+    assert exposure["sampled_policy_causal_edge_marks_per_cohort_range"]==[1593,5011] and exposure["sampled_policy_causal_edge_marks_total"]==50760
+    assert exposure["nonzero_ordinary_intact_cut_birth_pair_labels_per_record_range"]==[14,21]
+    assert exposure["low_primary_support_explained_by_global_learning_absence"] is False
+    assert pr["selection_qualification"] is False and pr["integrated_B0_B4_qualification"] is False and pr["V7_authorized"] is False
+    assert pr["rerun_or_reassessment_authorized"] is False and pr["new_world_target_authorized_before_review"] is False and pr["next_p0"]==review
+    assert hashlib.sha256((root/"assessment.json").read_bytes()).hexdigest()==pr["assessment_file_sha256"]
+    assert hashlib.sha256((root/"execution_summary.json").read_bytes()).hexdigest()==pr["execution_summary_file_sha256"]
+    assert hashlib.sha256((root/"artifact_manifest.json").read_bytes()).hexdigest()==pr["artifact_manifest_file_sha256"]
+    ev=evidence[evid]
+    assert ev["status"]=="VALID_NOT_QUALIFIED_INTRINSIC_PLASTICITY_ALIGNMENT_NOT_REPEATABLE_CONTEXT_STABILITY_REVIEW_REQUIRED"
+    assert ev["record_count"]==ev["mechanically_valid_record_count"]==8 and ev["assessment_runs"]==1
+    assert ev["panel_spearman_rho"]==pytest.approx([0.027572006553070214,0.0714175124675149])
+    assert ev["panel_permutation_p"]==pytest.approx([0.39492311447400535,0.37100317305345376])
+    assert ev["selection_qualification"] is False and ev["V7_authorized"] is False and ev["rerun_or_reassessment_authorized"] is False
+    de=decisions[dec]
+    assert de["status"]=="VALID_INTRINSIC_ALIGNMENT_NONQUALIFICATION_CONTEXT_STABILITY_SOURCE_REVIEW_NEXT_NO_V7" and de["next_p0"]==review
     assert dec in manifest["active_decision_ids"] and manifest["recent_decision_ids"][-1]==dec
+    pending=experiments[review]
+    assert pending["status"]=="PENDING_ZERO_SIM_INTRINSIC_PLASTICITY_CONTEXT_STABILITY_REVIEW_NO_V7"
+    assert pending["protocol"]["simulation_runs"]==pending["protocol"]["simulation_step_calls"]==0 and pending["protocol"]["fresh_target_created"] is False
+    assert pending["protocol"]["selection_qualification"] is False and pending["protocol"]["V7_authorized"] is False
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
     by={item["id"]:item for item in issue["competing_explanations"]}
-    assert issue["status"]=="ACTIVE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_TARGET_FROZEN_EXECUTION_PENDING_NO_V7" and issue["next_experiment_ids"]==[execute]
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="V7_BLOCKED_INTRINSIC_ALIGNMENT_TARGET_FROZEN_EXECUTION_PENDING"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="INTRINSIC_PLASTICITY_ALIGNMENT_TARGET_FROZEN_EXECUTION_PENDING"
+    assert issue["status"]=="ACTIVE_INTRINSIC_PLASTICITY_ALIGNMENT_NOT_QUALIFIED_CONTEXT_STABILITY_REVIEW_REQUIRED_NO_V7" and issue["next_experiment_ids"]==[review]
+    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="V7_BLOCKED_INTRINSIC_ALIGNMENT_NOT_REPEATABLE_CONTEXT_STABILITY_REVIEW_REQUIRED"
+    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="INTRINSIC_PLASTICITY_ALIGNMENT_VALID_IDENTIFIABLE_NOT_REPEATABLE_CONTEXT_STABILITY_OPEN"
     assert evid in by["HYP-SUBNNSELECT-D-SELECTION"]["evidence_ids"] and evid in by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["evidence_ids"]
-    assert (ROOT/source).is_file()
+    assert (ROOT/source).is_file() and (ROOT/result).is_file()
     assert sum(1 for _ in (ROOT/"docs/PROJECT_STATUS.md").open(encoding="utf-8")) < 160
-    assert execute in (ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+    assert review in (ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")

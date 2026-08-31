@@ -4124,7 +4124,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_TARGET_FROZEN_EXECUTION_PENDING_NO_V7",
+      "status": "ACTIVE_INTRINSIC_PLASTICITY_ALIGNMENT_NOT_QUALIFIED_CONTEXT_STABILITY_REVIEW_REQUIRED_NO_V7",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
@@ -4407,8 +4407,8 @@
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "V7_BLOCKED_INTRINSIC_ALIGNMENT_TARGET_FROZEN_EXECUTION_PENDING",
-          "statement": "V6 remains a valid integrated nonqualification. Generic period/bias evolvability is source-health qualified and v0.405 now freezes an independent matched-precursor F1 discriminator; execute that structure × lifetime-Learning alignment test before any new integrated Selection target.",
+          "status": "V7_BLOCKED_INTRINSIC_ALIGNMENT_NOT_REPEATABLE_CONTEXT_STABILITY_REVIEW_REQUIRED",
+          "statement": "v0.405 mechanically validates the matched precursor × lifetime-write-cut discriminator but both independent standing panels show near-zero cross-world variant-effect repeatability (rho≈0.028/0.071; p≈0.395/0.371). Learning and birth turnover are abundant, so do not launch V7 or scale the panel before reviewing context stability and hereditary phenotype coherence.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4500,17 +4500,18 @@
             "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-ENGINEERING",
             "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-SOURCE-HEALTH-PANEL",
             "EVID-SUBJECT-NN-INTRINSIC-EVOLVABILITY-POST-SOURCE-HEALTH-SELECTION-ALIGNMENT-REVIEW",
-            "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PREREGISTRATION"
+            "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PREREGISTRATION",
+            "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PANEL"
           ],
           "next_experiment_ids": [
-            "EXECUTE_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR"
+            "REVIEW_INTRINSIC_PLASTICITY_CONTEXT_STABILITY_AFTER_ALIGNMENT_PANEL"
           ]
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "INTRINSIC_PLASTICITY_ALIGNMENT_TARGET_FROZEN_EXECUTION_PENDING",
-          "statement": "v0.405 freezes two independent 32-label matched-precursor panels and a per-label birth difference-of-differences repeatability gate. The remaining identifiability question is now formal: do period/bias intrinsic descendants produce repeatable Learning-dependent ecological effects beyond their exact precursor background?",
+          "status": "INTRINSIC_PLASTICITY_ALIGNMENT_VALID_IDENTIFIABLE_NOT_REPEATABLE_CONTEXT_STABILITY_OPEN",
+          "statement": "The v0.405 estimand is mechanically identifiable and controls exact precursor background, pair placement and generic intact-cut Learning effects. It is not qualified because the period/bias incremental effect is sparse and does not follow variant identity across independent worlds; the remaining question is whether this reflects generic genotype→graph phenotype incoherence or unstable ecological gradients.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4599,16 +4600,17 @@
             "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-ENGINEERING",
             "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-SOURCE-HEALTH-PANEL",
             "EVID-SUBJECT-NN-INTRINSIC-EVOLVABILITY-POST-SOURCE-HEALTH-SELECTION-ALIGNMENT-REVIEW",
-            "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PREREGISTRATION"
+            "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PREREGISTRATION",
+            "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PANEL"
           ],
           "next_experiment_ids": [
-            "EXECUTE_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR"
+            "REVIEW_INTRINSIC_PLASTICITY_CONTEXT_STABILITY_AFTER_ALIGNMENT_PANEL"
           ]
         }
       ],
       "note": "v0.401 implements the v0.400-admitted generic intrinsic-node period/base-bias evolvability component. FULL pending; V7 and Selection retest remain blocked.",
       "next_experiment_ids": [
-        "EXECUTE_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR"
+        "REVIEW_INTRINSIC_PLASTICITY_CONTEXT_STABILITY_AFTER_ALIGNMENT_PANEL"
       ]
     }
   ],

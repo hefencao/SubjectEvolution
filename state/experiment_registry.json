@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR",
+  "active_experiment_id": "EXECUTE_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR",
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR"
+    "REVIEW_INTRINSIC_PLASTICITY_CONTEXT_STABILITY_AFTER_ALIGNMENT_PANEL"
   ],
   "experiments": [
     {
@@ -20927,25 +20927,25 @@
     {
       "id": "EXECUTE_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR",
       "type": "EXECUTION_UNIT",
-      "status": "PENDING_CLEAN_PREREG_COMMIT_SINGLE_USE_8_RECORD_EXECUTION",
+      "status": "COMPLETE_VALID_NOT_QUALIFIED_INTRINSIC_ALIGNMENT_NOT_REPEATABLE_CONTEXT_STABILITY_REVIEW_REQUIRED",
       "evidence_class": "FORMAL_PANEL",
       "new_mechanism": false,
-      "purpose": "Execute the frozen v0.405 eight-record shared-world intrinsic structure × lifetime-Learning alignment discriminator, then assess exactly once from raw records.",
+      "purpose": "Record the mechanically valid v0.405 intrinsic period/bias standing-variation × lifetime-write-cut ecological alignment result and its failure of cross-world variant-specific repeatability without changing Selection qualification.",
       "parent_experiment_id": "PREREGISTER_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR",
-      "source_doc": "docs/迭代/v0.405_generic_node_intrinsic_plasticity_selection_alignment资格预注册.md",
+      "source_doc": "docs/迭代/v0.406_intrinsic_plasticity_selection_alignment_not_qualified与context_stability_source_review下一步.md",
       "stop_conditions": [
-        "Require a clean preregistration commit with frozen target verification before any record.",
-        "Execute exactly the eight frozen panel/ecology/structure identities; never rerun a completed record.",
-        "Do not inspect or assess scientific direction until all eight records are mechanically complete.",
-        "Invoke the raw-only assessor exactly once after the mechanical gate.",
-        "No result can directly authorize V7 or Selection qualification."
+        "Do not rerun any of the eight frozen shared-world records and do not invoke the assessor again.",
+        "Do not change seeds, 64x64 scale, support gate, Spearman/permutation rule or frozen variant bank after result observation.",
+        "Do not use single-world favorable labels as a future selector or mutation direction.",
+        "Do not create V7, relax integrated B2, or tune learning/policy from this nonqualification.",
+        "Perform the zero-Simulation context-stability source review before any new world target or architecture admission."
       ],
       "protocol": {
-        "simulation_runs": 0,
-        "simulation_step_calls": 0,
+        "simulation_runs": 8,
+        "simulation_step_calls": 1536,
         "formal_record_count": 8,
-        "formal_record_execution_count": 0,
-        "assessment_execution_count": 0,
+        "formal_record_execution_count": 8,
+        "assessment_execution_count": 1,
         "target_path": "studies/d1z_subject_vm_node_intrinsic_plasticity_selection_alignment_v1/target.json",
         "target_identity": "c8b7e8f2868ce2f72456bcdb2729393a6008c2a9b9dac6b287c55a5aef0ea249",
         "target_file_sha256": "e2dd17bc8c8cf5e6f539a52f747be030a89a156dab5ae4914b81bfff534403df",
@@ -20955,13 +20955,157 @@
         "single_use_result_root": true,
         "selection_qualification": false,
         "V7_authorized": false,
-        "fresh_target_created": false
+        "fresh_target_created": false,
+        "source_commit": "c33c1ce8f1c69e9e94554b1c5e714fc89a7ef83d",
+        "runner_rc": 0,
+        "runner_stderr_bytes": 0,
+        "mechanically_valid_record_count": 8,
+        "assessor_rc": 0,
+        "assessor_stderr_bytes": 0,
+        "assessment_status": "NOT_QUALIFIED_OR_INCONCLUSIVE",
+        "hard_valid": true,
+        "qualified": false,
+        "intrinsic_template_pairing_exact_all_replicates": true,
+        "independent_result_blind_placement_all_panels": true,
+        "assessment_sha256": "3cb0d0cc1645a803cfb1f8b137f3232b0cb3e59290087215354624fcd072f617",
+        "assessment_file_sha256": "cbe1f62705cd709ecaa67bb42562ec6f421807e788b572b29060a5f45dcae943",
+        "execution_summary_file_sha256": "3229cde0f04569afeb9ab7ca50d66bff4bbdfbcf04c5a28be2511af2472dc7d9",
+        "artifact_manifest_file_sha256": "123c5a85b9a3f9e0a58032e233b583799d43177c7f37fc43b5f59dfae8249936",
+        "panel_results": [
+          {
+            "panel_index": 0,
+            "standing_seed": 1933233881,
+            "ecology_seeds": [
+              590518939,
+              2001654133
+            ],
+            "nonzero_E_labels": [
+              11,
+              7
+            ],
+            "distinct_E_values": [
+              4,
+              4
+            ],
+            "support_gate": [
+              true,
+              false
+            ],
+            "spearman_rho": 0.027572006553070214,
+            "permutation_count": 4096,
+            "permutation_p": 0.39492311447400535,
+            "joint_nonzero_E_labels": 2,
+            "same_sign_joint_nonzero": 1,
+            "opposite_sign_joint_nonzero": 1,
+            "panel_pass": false
+          },
+          {
+            "panel_index": 1,
+            "standing_seed": 1479905375,
+            "ecology_seeds": [
+              2139589432,
+              848685031
+            ],
+            "nonzero_E_labels": [
+              13,
+              6
+            ],
+            "distinct_E_values": [
+              5,
+              4
+            ],
+            "support_gate": [
+              true,
+              false
+            ],
+            "spearman_rho": 0.0714175124675149,
+            "permutation_count": 4096,
+            "permutation_p": 0.37100317305345376,
+            "joint_nonzero_E_labels": 3,
+            "same_sign_joint_nonzero": 2,
+            "opposite_sign_joint_nonzero": 1,
+            "panel_pass": false
+          }
+        ],
+        "descriptive_exposure": {
+          "plasticity_updated_targets_per_cohort_range": [
+            1324,
+            2863
+          ],
+          "plasticity_updated_targets_total": 31689,
+          "sampled_policy_causal_edge_marks_per_cohort_range": [
+            1593,
+            5011
+          ],
+          "sampled_policy_causal_edge_marks_total": 50760,
+          "plasticity_cost_units_per_cohort_range": [
+            2135,
+            4254
+          ],
+          "plasticity_cost_units_total": 48750,
+          "cut_clear_reverted_l1_range": [
+            0.039583541714372644,
+            0.3154209554192833
+          ],
+          "nonzero_ordinary_intact_cut_birth_pair_labels_per_record_range": [
+            14,
+            21
+          ],
+          "low_primary_support_explained_by_global_learning_absence": false
+        },
+        "integrated_B0_B4_qualification": false,
+        "overall_positive_fitness_direction_claimed": false,
+        "rerun_or_reassessment_authorized": false,
+        "new_world_target_authorized_before_review": false,
+        "next_p0": "REVIEW_INTRINSIC_PLASTICITY_CONTEXT_STABILITY_AFTER_ALIGNMENT_PANEL"
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PREREGISTRATION"
+        "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PANEL"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending clean-prereg-commit execution only; zero formal records and zero assessments have run.",
+      "result_summary": "Eight frozen shared-world records completed mechanically and one raw-only assessment returned NOT_QUALIFIED_OR_INCONCLUSIVE. Both independent standing panels failed cross-world variant-specific repeatability (rho≈0.028/0.071; p≈0.395/0.371), with second-replicate support 7/32 and 6/32. Learning and ecological turnover were abundant, so the failure is not a globally inactive exposure path. Period/bias effects are world-context-dependent rather than a stable hereditary plasticity trait at this bounded scale. Selection and V7 remain blocked pending zero-Simulation context-stability review.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_INTRINSIC_PLASTICITY_CONTEXT_STABILITY_AFTER_ALIGNMENT_PANEL"
+      ]
+    },
+    {
+      "id": "REVIEW_INTRINSIC_PLASTICITY_CONTEXT_STABILITY_AFTER_ALIGNMENT_PANEL",
+      "type": "CONTRACT_REVIEW",
+      "status": "PENDING_ZERO_SIM_INTRINSIC_PLASTICITY_CONTEXT_STABILITY_REVIEW_NO_V7",
+      "evidence_class": "CONTRACT_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Review why FULL/source-health-qualified hereditary period/base-bias variation produces context-specific but non-repeatable Learning-dependent ecological effects, and decide whether any generic genotype→graph/developmental coherence gap is actually evidenced before new experiments.",
+      "parent_experiment_id": "EXECUTE_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR",
+      "source_doc": "docs/迭代/v0.406_intrinsic_plasticity_selection_alignment_not_qualified与context_stability_source_review下一步.md",
+      "stop_conditions": [
+        "Simulation=0; do not execute a new world target.",
+        "Do not rerun/reassess v0.405 or select favorable v0.405 labels.",
+        "Do not treat low p-value power as the primary issue when both observed rho values are near zero.",
+        "Do not admit correlated mutation, latent ownership, per-entity learning rate or V7 without a generic source-level representation/owner gap.",
+        "Separate representation/context-stability mechanisms from ordinary F1 ecological-gradient variability."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_target_created": false,
+        "v0405_reassessment_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "shared_runtime_change": false,
+        "review_questions": [
+          "intrinsic phenotype coherence across node/topology context",
+          "ordinary F1 ecological gradient stability",
+          "existing genome/development modularity and production status",
+          "lower-cost context-stability observability before new worlds",
+          "generic architecture admission threshold"
+        ]
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PANEL"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation source-first review only. No architecture mechanism or new world target is admitted by the v0.405 nonqualification.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

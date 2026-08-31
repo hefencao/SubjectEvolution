@@ -4093,6 +4093,18 @@
         "EVID-SUBJECT-NN-INTRINSIC-EVOLVABILITY-POST-SOURCE-HEALTH-SELECTION-ALIGNMENT-REVIEW"
       ],
       "next_p0": "EXECUTE_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PANEL",
+      "experiment_id": "EXECUTE_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR",
+      "status": "VALID_INTRINSIC_ALIGNMENT_NONQUALIFICATION_CONTEXT_STABILITY_SOURCE_REVIEW_NEXT_NO_V7",
+      "source_doc": "docs/迭代/v0.406_intrinsic_plasticity_selection_alignment_not_qualified与context_stability_source_review下一步.md",
+      "decision": "Freeze v0.405 as a valid NOT_QUALIFIED_OR_INCONCLUSIVE alignment discriminator. Learning and ecological turnover are active, but the incremental period/bias Learning-dependent birth effect does not follow variant identity across independent worlds in either standing panel. Do not scale up, change gates, select favorable variants or launch V7; perform a zero-Simulation context-stability/genotype→graph source review first.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PANEL",
+        "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PREREGISTRATION"
+      ],
+      "next_p0": "REVIEW_INTRINSIC_PLASTICITY_CONTEXT_STABILITY_AFTER_ALIGNMENT_PANEL"
     }
   ]
 }
