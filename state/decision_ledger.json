@@ -4105,6 +4105,22 @@
         "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PREREGISTRATION"
       ],
       "next_p0": "REVIEW_INTRINSIC_PLASTICITY_CONTEXT_STABILITY_AFTER_ALIGNMENT_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT",
+      "experiment_id": "REVIEW_INTRINSIC_PLASTICITY_CONTEXT_STABILITY_AFTER_ALIGNMENT_PANEL",
+      "status": "CURRENT_HEAD_DEEP_COGNITION_PERSISTENCE_ADEQUATE_V0258_GLOBAL_INFERENCE_OUTDATED_NATURAL_TASK_RELEVANCE_REVIEW_NEXT_NO_V7",
+      "source_doc": "docs/迭代/v0.407_intrinsic_plasticity_context_stability_source-first审查.md",
+      "decision": "Do not use v0.258 as current evidence for a missing persistent Goal/residual owner. Current HEAD already composes same-world residual-revising microsteps, recurrent node state, cross-tick candidate/ObjectiveItem context, retained ThoughtEvent/prediction evidence, objective prediction settlement and persistent learned deltas; bounded Goal-like re-entry is supported and general lifetime Learning is qualified. Preserve Goal as graph-produced latent state, reject a new Goal owner/critic/second learner/latent ownership rescue, keep Selection/V7 HOLD, and next audit only whether existing production identities/cuts can identify natural task-relevance continuity without semantic labels.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT",
+        "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PANEL",
+        "EVID-PRED-GOAL-PC1-DEVELOPMENT",
+        "EVID-PRED-OA0-DEVELOPMENT",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW"
+      ],
+      "next_p0": "REVIEW_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_AFTER_DEEP_COGNITION_REAUDIT"
     }
   ]
 }

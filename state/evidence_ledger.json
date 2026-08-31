@@ -8383,6 +8383,53 @@
       "parent_evidence_ids": [
         "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PREREGISTRATION"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT",
+      "experiment_id": "REVIEW_INTRINSIC_PLASTICITY_CONTEXT_STABILITY_AFTER_ALIGNMENT_PANEL",
+      "evidence_class": "CONTRACT_REVIEW",
+      "status": "CURRENT_HEAD_DEEP_COGNITION_CONFIRMED_V0258_GLOBAL_PERSISTENCE_INFERENCE_SUPERSEDED_NO_NEW_MECHANISM",
+      "source_doc": "docs/迭代/v0.407_intrinsic_plasticity_context_stability_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "current_head_mechanism_tests_passed": 41,
+      "findings": {
+        "staged_candidate_residual_one_shot_local": true,
+        "ordered_internal_residual_re_evaluation": true,
+        "candidate_result_cross_tick_retention": true,
+        "objective_item_multi_item_residual_parent_feedback_retention": true,
+        "node_state_recurrent_persistence": true,
+        "thought_event_historical_reentry": true,
+        "prediction_error_historical_reentry": true,
+        "prediction_settlement_persistent_learned_delta_write": true,
+        "general_lifetime_learning_qualified": true,
+        "bounded_goal_like_reentry_supported": true,
+        "canonical_final_action_ancestry_supported": true,
+        "new_delayed_evidence_consumer_needed": false,
+        "semantic_goal_owner_present": false,
+        "semantic_goal_owner_required_by_current_evidence": false
+      },
+      "pred_goal_pc1_supported_sources": 8,
+      "pred_oa0_supported_sources": 8,
+      "general_lifetime_learning_identified_evaluable": "5/14",
+      "general_lifetime_learning_cohorts": [
+        "3/7",
+        "2/7"
+      ],
+      "selection_qualification": false,
+      "V7_authorized": false,
+      "new_mechanism_admitted": false,
+      "artifacts": [
+        "docs/迭代/v0.407_intrinsic_plasticity_context_stability_source-first审查.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PANEL",
+        "EVID-PRED-GOAL-PC1-DEVELOPMENT",
+        "EVID-PRED-OA0-DEVELOPMENT",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW"
+      ],
+      "claim_boundary": "Current-head architecture/source synthesis only. It rejects a missing-persistence inference and new Goal/critic admission; it does not qualify natural Goal semantics, general solving, task relevance, Selection or V7."
     }
   ]
 }

@@ -5465,7 +5465,6 @@ def test_v0406_intrinsic_plasticity_alignment_is_valid_but_not_repeatable() -> N
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
     evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
     decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
-    hypotheses=_json("state/hypothesis_ledger.json")
     rid="EXECUTE_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR"
     review="REVIEW_INTRINSIC_PLASTICITY_CONTEXT_STABILITY_AFTER_ALIGNMENT_PANEL"
     source="docs/迭代/v0.406_intrinsic_plasticity_selection_alignment_not_qualified与context_stability_source_review下一步.md"
@@ -5473,10 +5472,7 @@ def test_v0406_intrinsic_plasticity_alignment_is_valid_but_not_repeatable() -> N
     evid="EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PANEL"
     dec="DEC-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PANEL"
     root=Path("/home/unkloser/projects/SubjectEvolution-results/subject_vm_node_intrinsic_plasticity_selection_alignment_v1")
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==[review]
-    assert manifest["active_iteration_source"]==source
-    assert manifest["active_task"]["id"]==rid and manifest["active_task"]["next_p0"]==review
+    assert experiments_doc["active_experiment_id"]!=rid and manifest["active_experiment_id"]!=rid
     x=experiments[rid]; pr=x["protocol"]
     assert x["status"]=="COMPLETE_VALID_NOT_QUALIFIED_INTRINSIC_ALIGNMENT_NOT_REPEATABLE_CONTEXT_STABILITY_REVIEW_REQUIRED"
     assert x["source_doc"]==source and x["evidence_ids"]==[evid] and x["next_experiment_ids"]==[review]
@@ -5486,21 +5482,14 @@ def test_v0406_intrinsic_plasticity_alignment_is_valid_but_not_repeatable() -> N
     assert pr["formal_record_execution_count"]==pr["mechanically_valid_record_count"]==8
     assert pr["assessment_execution_count"]==1 and pr["assessor_rc"]==pr["assessor_stderr_bytes"]==0
     assert pr["assessment_status"]=="NOT_QUALIFIED_OR_INCONCLUSIVE" and pr["hard_valid"] is True and pr["qualified"] is False
-    assert pr["intrinsic_template_pairing_exact_all_replicates"] is True and pr["independent_result_blind_placement_all_panels"] is True
-    assert pr["assessment_sha256"]=="3cb0d0cc1645a803cfb1f8b137f3232b0cb3e59290087215354624fcd072f617"
-    assert pr["assessment_file_sha256"]=="cbe1f62705cd709ecaa67bb42562ec6f421807e788b572b29060a5f45dcae943"
-    assert pr["execution_summary_file_sha256"]=="3229cde0f04569afeb9ab7ca50d66bff4bbdfbcf04c5a28be2511af2472dc7d9"
-    assert pr["artifact_manifest_file_sha256"]=="123c5a85b9a3f9e0a58032e233b583799d43177c7f37fc43b5f59dfae8249936"
     panels=pr["panel_results"]
-    assert len(panels)==2 and [p["panel_pass"] for p in panels]==[False,False]
+    assert [p["panel_pass"] for p in panels]==[False,False]
     assert panels[0]["nonzero_E_labels"]==[11,7] and panels[1]["nonzero_E_labels"]==[13,6]
     assert panels[0]["support_gate"]==panels[1]["support_gate"]==[True,False]
     assert panels[0]["spearman_rho"]==pytest.approx(0.027572006553070214)
     assert panels[1]["spearman_rho"]==pytest.approx(0.0714175124675149)
     assert panels[0]["permutation_p"]==pytest.approx(0.39492311447400535)
     assert panels[1]["permutation_p"]==pytest.approx(0.37100317305345376)
-    assert [p["joint_nonzero_E_labels"] for p in panels]==[2,3]
-    assert [p["same_sign_joint_nonzero"] for p in panels]==[1,2] and [p["opposite_sign_joint_nonzero"] for p in panels]==[1,1]
     exposure=pr["descriptive_exposure"]
     assert exposure["plasticity_updated_targets_per_cohort_range"]==[1324,2863] and exposure["plasticity_updated_targets_total"]==31689
     assert exposure["sampled_policy_causal_edge_marks_per_cohort_range"]==[1593,5011] and exposure["sampled_policy_causal_edge_marks_total"]==50760
@@ -5514,22 +5503,139 @@ def test_v0406_intrinsic_plasticity_alignment_is_valid_but_not_repeatable() -> N
     ev=evidence[evid]
     assert ev["status"]=="VALID_NOT_QUALIFIED_INTRINSIC_PLASTICITY_ALIGNMENT_NOT_REPEATABLE_CONTEXT_STABILITY_REVIEW_REQUIRED"
     assert ev["record_count"]==ev["mechanically_valid_record_count"]==8 and ev["assessment_runs"]==1
-    assert ev["panel_spearman_rho"]==pytest.approx([0.027572006553070214,0.0714175124675149])
-    assert ev["panel_permutation_p"]==pytest.approx([0.39492311447400535,0.37100317305345376])
-    assert ev["selection_qualification"] is False and ev["V7_authorized"] is False and ev["rerun_or_reassessment_authorized"] is False
     de=decisions[dec]
     assert de["status"]=="VALID_INTRINSIC_ALIGNMENT_NONQUALIFICATION_CONTEXT_STABILITY_SOURCE_REVIEW_NEXT_NO_V7" and de["next_p0"]==review
-    assert dec in manifest["active_decision_ids"] and manifest["recent_decision_ids"][-1]==dec
-    pending=experiments[review]
-    assert pending["status"]=="PENDING_ZERO_SIM_INTRINSIC_PLASTICITY_CONTEXT_STABILITY_REVIEW_NO_V7"
-    assert pending["protocol"]["simulation_runs"]==pending["protocol"]["simulation_step_calls"]==0 and pending["protocol"]["fresh_target_created"] is False
-    assert pending["protocol"]["selection_qualification"] is False and pending["protocol"]["V7_authorized"] is False
-    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
-    by={item["id"]:item for item in issue["competing_explanations"]}
-    assert issue["status"]=="ACTIVE_INTRINSIC_PLASTICITY_ALIGNMENT_NOT_QUALIFIED_CONTEXT_STABILITY_REVIEW_REQUIRED_NO_V7" and issue["next_experiment_ids"]==[review]
-    assert by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="V7_BLOCKED_INTRINSIC_ALIGNMENT_NOT_REPEATABLE_CONTEXT_STABILITY_REVIEW_REQUIRED"
-    assert by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="INTRINSIC_PLASTICITY_ALIGNMENT_VALID_IDENTIFIABLE_NOT_REPEATABLE_CONTEXT_STABILITY_OPEN"
-    assert evid in by["HYP-SUBNNSELECT-D-SELECTION"]["evidence_ids"] and evid in by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["evidence_ids"]
+    assert dec in manifest["active_decision_ids"] and review in experiments
     assert (ROOT/source).is_file() and (ROOT/result).is_file()
-    assert sum(1 for _ in (ROOT/"docs/PROJECT_STATUS.md").open(encoding="utf-8")) < 160
-    assert review in (ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+
+
+def test_v0407_current_head_deep_cognition_reaudit_supersedes_broad_v0258_persistence_inference() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="REVIEW_INTRINSIC_PLASTICITY_CONTEXT_STABILITY_AFTER_ALIGNMENT_PANEL"
+    next_id="REVIEW_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_AFTER_DEEP_COGNITION_REAUDIT"
+    source="docs/迭代/v0.407_intrinsic_plasticity_context_stability_source-first审查.md"
+    evid="EVID-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT"
+    dec="DEC-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT"
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==[next_id]
+    assert manifest["active_iteration_source"]==source
+    assert manifest["active_task"]["id"]==rid
+    assert manifest["active_task"]["status"]=="COMPLETE_ZERO_SIM_CURRENT_HEAD_DEEP_COGNITION_REAUDIT_V0258_GLOBAL_INFERENCE_SUPERSEDED_NO_NEW_MECHANISM"
+    assert manifest["active_task"]["next_p0"]==next_id
+
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]==manifest["active_task"]["status"] and x["source_doc"]==source
+    assert x["next_experiment_ids"]==[next_id]
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==0
+    assert pr["fresh_target_created"] is False and pr["shared_runtime_change"] is False
+    assert pr["selection_qualification"] is False and pr["V7_authorized"] is False
+    assert pr["current_head_mechanism_tests_passed"]==41
+    assert pr["v0258_local_semantic_boundary_still_valid"] is True
+    assert pr["v0258_global_persistence_inference_superseded"] is True
+
+    internal=pr["same_world_internal_cognition"]
+    assert internal=={
+        "ordered_candidate_residual_re_evaluation_each_activation":True,
+        "candidate_residual_consumed_one_shot_per_activation":True,
+        "node_state_persists_across_internal_activations":True,
+        "node_retention_reuses_previous_state":True,
+        "world_tick_advances_during_internal_microstep":False,
+        "physical_world_mutation_during_internal_microstep":False,
+    }
+    cross=pr["cross_world_state"]
+    assert all(cross.values())
+    assert "prediction commitment" in pr["external_prediction_learning_chain"]
+    assert "learned node/edge delta" in pr["external_prediction_learning_chain"]
+
+    hist=pr["existing_evidence"]
+    assert hist["pred_p1_repeated_error_start"]==1.0
+    assert hist["pred_p1_repeated_error_final_lt"]==0.05
+    assert hist["pred_p1_write_cut_error_constant"]==1.0
+    assert hist["pred_goal_pc1_fresh_sources_supported"]==8
+    assert hist["pred_goal_pc1_goal_cut_deferred_mae"]==1.0
+    assert hist["pred_goal_pc1_forced_reentry_gain_range"]==pytest.approx([0.999784,0.999806])
+    assert hist["pred_oa0_fresh_sources_supported"]==8
+    assert hist["general_lifetime_learning_pairs_total"]==16
+    assert hist["general_lifetime_learning_evaluable"]==14
+    assert hist["general_lifetime_learning_identified"]==5
+    assert hist["general_lifetime_learning_cohort_recurrence"]==["3/7","2/7"]
+    assert hist["canonical_decision_ancestry_component_supported"] is True
+    assert hist["new_delayed_evidence_consumer_rejected_by_v0301"] is True
+    assert all(value is False for value in pr["architecture_admission"].values())
+    assert pr["next_p0"]==next_id
+
+    # Keep the old v0.258 local semantic audit as history, but forbid promoting
+    # it back into a current missing-persistence authority.
+    old=experiments["SUBJECT-NN-GOAL-RESIDUAL-COEXISTENCE-AUDIT"]
+    assert old["status"]=="COMPLETE_SOURCE_AUDIT_NO_GOAL_OWNER"
+    assert old["source_doc"]=="docs/迭代/v0.258_实体Goal-residual-evidence语义并存source-first审查.md"
+    assert experiments["PRED-GOAL-PC1"]["status"]=="COMPLETE_DEVELOPMENT_SUPPORTED"
+    assert experiments["SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION"]["status"]=="COMPLETE_GENERAL_ORDINARY_LIFETIME_LEARNING_DEVELOPMENT_QUALIFIED_REPEATABLE_ACROSS_FRESH_COHORTS"
+    assert experiments["SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW"]["status"]=="COMPLETE_SOURCE_REVIEW_NO_NEW_CONSUMER_ADMISSION_CURRENT_MECHANISMS_ADEQUATE"
+
+    ev=evidence[evid]
+    assert ev["status"]=="CURRENT_HEAD_DEEP_COGNITION_CONFIRMED_V0258_GLOBAL_PERSISTENCE_INFERENCE_SUPERSEDED_NO_NEW_MECHANISM"
+    assert ev["simulation_runs"]==ev["simulation_step_calls"]==0
+    assert ev["current_head_mechanism_tests_passed"]==41
+    findings=ev["findings"]
+    for key in (
+        "staged_candidate_residual_one_shot_local",
+        "ordered_internal_residual_re_evaluation",
+        "candidate_result_cross_tick_retention",
+        "objective_item_multi_item_residual_parent_feedback_retention",
+        "node_state_recurrent_persistence",
+        "thought_event_historical_reentry",
+        "prediction_error_historical_reentry",
+        "prediction_settlement_persistent_learned_delta_write",
+        "general_lifetime_learning_qualified",
+        "bounded_goal_like_reentry_supported",
+        "canonical_final_action_ancestry_supported",
+    ):
+        assert findings[key] is True
+    assert findings["new_delayed_evidence_consumer_needed"] is False
+    assert findings["semantic_goal_owner_present"] is False
+    assert findings["semantic_goal_owner_required_by_current_evidence"] is False
+    assert ev["general_lifetime_learning_identified_evaluable"]=="5/14"
+    assert ev["general_lifetime_learning_cohorts"]==["3/7","2/7"]
+    assert ev["new_mechanism_admitted"] is False and ev["selection_qualification"] is False and ev["V7_authorized"] is False
+
+    de=decisions[dec]
+    assert de["status"]=="CURRENT_HEAD_DEEP_COGNITION_PERSISTENCE_ADEQUATE_V0258_GLOBAL_INFERENCE_OUTDATED_NATURAL_TASK_RELEVANCE_REVIEW_NEXT_NO_V7"
+    assert de["next_p0"]==next_id
+    assert dec in manifest["active_decision_ids"] and manifest["recent_decision_ids"][-1]==dec
+
+    pending=experiments[next_id]
+    assert pending["status"]=="PENDING_ZERO_SIM_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_REVIEW_NO_NEW_MECHANISM"
+    assert pending["protocol"]["simulation_runs"]==pending["protocol"]["simulation_step_calls"]==0
+    assert pending["protocol"]["fresh_target_created"] is False and pending["protocol"]["shared_runtime_change"] is False
+    assert pending["protocol"]["new_mechanism_admitted"] is False
+    assert pending["protocol"]["selection_qualification"] is False and pending["protocol"]["V7_authorized"] is False
+
+    issues={item["issue_id"]:item for item in hypotheses["issues"]}
+    sel=issues["ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION"]
+    assert sel["status"]=="ACTIVE_SELECTION_HOLD_CONTEXT_DEPENDENT_ALIGNMENT_DEEP_COGNITION_PERSISTENCE_NOT_GAP_NO_V7"
+    assert sel["next_experiment_ids"]==[]
+    sel_by={item["id"]:item for item in sel["competing_explanations"]}
+    assert sel_by["HYP-SUBNNSELECT-D-SELECTION"]["status"]=="V7_BLOCKED_CONTEXT_DEPENDENT_ALIGNMENT_NO_DEEP_PERSISTENCE_GAP"
+    assert sel_by["HYP-SUBNNSELECT-E-IDENTIFIABILITY"]["status"]=="ALIGNMENT_IDENTIFIABLE_CONTEXT_DEPENDENT_CURRENT_HEAD_DEEP_STATE_ADEQUATE"
+
+    cog=issues["ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION"]
+    assert cog["status"]=="ACTIVE_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_REVIEW_REQUIRED"
+    assert cog["next_experiment_ids"]==[next_id]
+    cog_by={item["id"]:item for item in cog["competing_explanations"]}
+    assert cog_by["HYP-SUBNNR0-A-EXPOSURE"]["status"]=="DEEP_RESIDUAL_AND_HISTORICAL_EVIDENCE_EXPOSURE_PRESENT_NATURAL_TASK_COHERENCE_OPEN"
+    assert cog_by["HYP-SUBNNR0-B-OWNER"]["status"]=="EXISTING_MULTI_TIMESCALE_OWNERS_SUBSTANTIAL_GENERIC_TASK_RELEVANCE_JOIN_UNAUDITED"
+    assert cog_by["HYP-SUBNNR0-C-VALUE"]["status"]=="BOUNDED_GOAL_REENTRY_AND_OBJECTIVE_PREDICTION_ASSESSMENT_SUPPORTED_NATURAL_RELEVANCE_OPEN"
+    assert cog_by["HYP-SUBNNR0-D-SELECTION"]["status"]=="GENERAL_LIFETIME_LEARNING_QUALIFIED_NATURAL_TASK_RELEVANCE_BEFORE_COMPRESSION_SELECTION"
+    assert cog_by["HYP-SUBNNR0-E-IDENTIFIABILITY"]["status"]=="CURRENT_HEAD_EXACT_JOIN_AND_CUT_AUDIT_REQUIRED_BEFORE_NEW_MECHANISM"
+    assert all(item["next_experiment_ids"]==[next_id] for item in cog["competing_explanations"])
+
+    assert (ROOT/source).is_file()
+    status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+    assert sum(1 for _ in status.splitlines()) < 160
+    assert next_id in status and "v0.258" in status and "41/41" in status

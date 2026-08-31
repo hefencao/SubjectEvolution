@@ -2286,26 +2286,29 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE",
+      "status": "ACTIVE_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_REVIEW_REQUIRED",
       "question": "Can the unified entity-local Subject Graph preserve a Goal through infeasible candidates, use ordered cognition operations plus bounded entity/relation references to traverse X/Y reproduction -> energy residual -> A insufficient -> B viable, and learn to compress the deep chain without oracle targets or designer value?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "NEUTRAL_PARTNER_FACT_INGRESS_COMPONENT_CLOSED_OTHER_EXPOSURE_GAPS_OPEN",
-          "statement": "R2 closes the bounded neutral ingress of current masked partner identity/energy and provenance-resolved identity/relation references into the unified graph. v0.225/v0.227 close selected explicit provenance ingestion, and v0.228 retains graph-emitted candidate target identity across activation refresh without writing current facts; complete candidate result/residual exposure and semantic comparison remain open, with no adapter or value label admitted.",
+          "status": "DEEP_RESIDUAL_AND_HISTORICAL_EVIDENCE_EXPOSURE_PRESENT_NATURAL_TASK_COHERENCE_OPEN",
+          "statement": "Current HEAD has same-world residual re-evaluation, retained candidate/ObjectiveItem context, Shared Recall and historical prediction-error ingress. Broad exposure/persistence absence is no longer the default explanation; natural production co-occurrence around one unresolved task remains to be audited.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
-            "EVID-SUBJECT-NN-CANDIDATE-RESULT-NEUTRAL-PERSISTENCE"
+            "EVID-SUBJECT-NN-CANDIDATE-RESULT-NEUTRAL-PERSISTENCE",
+            "EVID-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT"
           ],
-          "next_experiment_ids": []
+          "next_experiment_ids": [
+            "REVIEW_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_AFTER_DEEP_COGNITION_REAUDIT"
+          ]
         },
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "MINIMAL_TRANSPORT_PREMASK_EXCHANGE_CONTROL_SUPPORTED_GENERAL_OPERATOR_OPEN",
-          "statement": "R1 closes the graph-order-preserving operation/fixed-budget route and R2 closes the bounded neutral entity/relation reference owner and ingress. v0.223.0 closes the minimum candidate-compatible world transport carrying stable target identity, bounded arguments and provenance through ordinary settlement with stale/dead/lifecycle fail-closed behavior. v0.224.0 adds only a default-off factual pre-mask residual route and signed SHARE energy/raw-resource control with ordinary capacity arbitration; v0.228.0 reuses the R2 owner to retain graph candidate target identity without current-fact fabrication; v0.232.0 closes strict ordered ThoughtEvent ancestry eviction/validation; v0.241.0 carries complete explicit relation provenance through candidate/residual/intent/snapshot/event while preserving legacy half-pair unavailable semantics. v0.242 source review then finds a narrower generic owner gap: an emitted ordered operation with cognition content but no Action candidate receives no owner-issued ObjectiveItem identity and cannot continue at the next activation. These remain fallback/control seams. Automatic recall-to-working-set ingestion, generic operation routing beyond Shared Recall, candidate comparison, persistent Goal/residual ownership and request/contest/transfer semantics remain open generic owner gaps rather than evidence for a semantic solver network.",
+          "status": "EXISTING_MULTI_TIMESCALE_OWNERS_SUBSTANTIAL_GENERIC_TASK_RELEVANCE_JOIN_UNAUDITED",
+          "statement": "ObjectiveItem persistence/ancestry, candidate results, ThoughtEvent recall, prediction evidence, canonical Action ancestry and lifetime learned deltas are existing owners. The remaining question is whether production identities join these owners into natural unresolved-task continuity; do not infer a missing Goal owner before that audit.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2313,43 +2316,58 @@
             "EVID-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
             "EVID-SUBJECT-NN-WORLD-INTENT-PREMASK-EXCHANGE",
             "EVID-SUBJECT-NN-CANDIDATE-RESULT-NEUTRAL-PERSISTENCE",
-            "EVID-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE"
+            "EVID-SUBJECT-NN-THOUGHT-EVENT-ANCESTRY-LIFECYCLE",
+            "EVID-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT"
           ],
-          "next_experiment_ids": []
+          "next_experiment_ids": [
+            "REVIEW_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_AFTER_DEEP_COGNITION_REAUDIT"
+          ]
         },
         {
           "id": "HYP-SUBNNR0-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "OPEN_AFTER_CARRIER_AND_ADDRESSING",
-          "statement": "Even with a computable chain, the graph may not learn which objective residual/candidate remains relevant to a persistent Goal; fixed energy value or correct-target middleware would conceal this open endogenous relevance/value problem.",
+          "status": "BOUNDED_GOAL_REENTRY_AND_OBJECTIVE_PREDICTION_ASSESSMENT_SUPPORTED_NATURAL_RELEVANCE_OPEN",
+          "statement": "PRED-GOAL-PC1 supports bounded Goal-like latent persistence/re-entry and PRED-OA0 supports objective prediction process assessment, but natural production task relevance/usefulness without a study scorer remains open. No semantic Goal/value owner is admitted.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
-            "EVID-PRED-GOAL-PC1-DEVELOPMENT"
+            "EVID-PRED-GOAL-PC1-DEVELOPMENT",
+            "EVID-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT"
           ],
-          "next_experiment_ids": []
+          "next_experiment_ids": [
+            "REVIEW_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_AFTER_DEEP_COGNITION_REAUDIT"
+          ]
         },
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "OPEN_AFTER_COMPLETE_CHAIN",
-          "statement": "Existing node/edge plasticity and step-local credit may be insufficiently exposed or trained to compress an executable multi-operation chain into a shallow mapping; this cannot be tested before the production chain exists.",
+          "status": "GENERAL_LIFETIME_LEARNING_QUALIFIED_NATURAL_TASK_RELEVANCE_BEFORE_COMPRESSION_SELECTION",
+          "statement": "General ordinary lifetime Learning is already qualified across two fresh cohorts. Before asking whether selection/compression improves a multi-operation task, first establish that existing production owners naturally maintain task relevance across residual revision and delayed consequence.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
-            "EVID-PRED-PC0-DEVELOPMENT"
+            "EVID-PRED-PC0-DEVELOPMENT",
+            "EVID-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT"
           ],
-          "next_experiment_ids": []
+          "next_experiment_ids": [
+            "REVIEW_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_AFTER_DEEP_COGNITION_REAUDIT"
+          ]
         },
         {
           "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "R2_STRUCTURAL_CONTROLS_SUPPORTED_FULL_CHAIN_CONTROLS_REQUIRED",
-          "statement": "R2 component tests show entity/relation slot permutation, availability reversal, missing/stale identity, owner remap and ambiguous structural emissions do not let the adapter fix A/B. Full-chain memory/credit cuts, held outcome and cognition-depth controls remain required because current observation or a future candidate fixture could still reveal B.",
+          "status": "CURRENT_HEAD_EXACT_JOIN_AND_CUT_AUDIT_REQUIRED_BEFORE_NEW_MECHANISM",
+          "statement": "Many required identities/cuts now exist separately: ObjectiveItem parent/source, ThoughtEvent ancestry, prediction evidence, canonical intent ancestry and write cuts. The next source review must determine whether they can identify one natural task-continuity chain before any new mechanism or natural capability panel.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
-            "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT"
+            "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
+            "EVID-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT"
           ],
-          "next_experiment_ids": []
+          "next_experiment_ids": [
+            "REVIEW_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_AFTER_DEEP_COGNITION_REAUDIT"
+          ]
         }
+      ],
+      "next_experiment_ids": [
+        "REVIEW_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_AFTER_DEEP_COGNITION_REAUDIT"
       ]
     },
     {
@@ -4124,7 +4142,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION",
-      "status": "ACTIVE_INTRINSIC_PLASTICITY_ALIGNMENT_NOT_QUALIFIED_CONTEXT_STABILITY_REVIEW_REQUIRED_NO_V7",
+      "status": "ACTIVE_SELECTION_HOLD_CONTEXT_DEPENDENT_ALIGNMENT_DEEP_COGNITION_PERSISTENCE_NOT_GAP_NO_V7",
       "question": "已资格化的 ordinary lifetime Learning 所依赖的可遗传 SubjectVM neural structure，是否在 ordinary shared-world lifecycle consequence 下产生可重复、可由 structure recoding + Learning cut + inheritance cut 识别的相对 lineage heredity/fitness 差异？",
       "competing_explanations": [
         {
@@ -4407,8 +4425,8 @@
         {
           "id": "HYP-SUBNNSELECT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "V7_BLOCKED_INTRINSIC_ALIGNMENT_NOT_REPEATABLE_CONTEXT_STABILITY_REVIEW_REQUIRED",
-          "statement": "v0.405 mechanically validates the matched precursor × lifetime-write-cut discriminator but both independent standing panels show near-zero cross-world variant-effect repeatability (rho≈0.028/0.071; p≈0.395/0.371). Learning and birth turnover are abundant, so do not launch V7 or scale the panel before reviewing context stability and hereditary phenotype coherence.",
+          "status": "V7_BLOCKED_CONTEXT_DEPENDENT_ALIGNMENT_NO_DEEP_PERSISTENCE_GAP",
+          "statement": "v0.405 remains a valid nonqualification: hereditary period/bias plasticity effects do not repeat across worlds. Current-head re-audit rejects missing deep cognition/cross-tick Learning as the explanation; no new Selection panel or V7 is authorized without independent new evidence.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
@@ -4501,17 +4519,16 @@
             "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-SOURCE-HEALTH-PANEL",
             "EVID-SUBJECT-NN-INTRINSIC-EVOLVABILITY-POST-SOURCE-HEALTH-SELECTION-ALIGNMENT-REVIEW",
             "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PREREGISTRATION",
-            "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PANEL"
+            "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PANEL",
+            "EVID-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT"
           ],
-          "next_experiment_ids": [
-            "REVIEW_INTRINSIC_PLASTICITY_CONTEXT_STABILITY_AFTER_ALIGNMENT_PANEL"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-SUBNNSELECT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "INTRINSIC_PLASTICITY_ALIGNMENT_VALID_IDENTIFIABLE_NOT_REPEATABLE_CONTEXT_STABILITY_OPEN",
-          "statement": "The v0.405 estimand is mechanically identifiable and controls exact precursor background, pair placement and generic intact-cut Learning effects. It is not qualified because the period/bias incremental effect is sparse and does not follow variant identity across independent worlds; the remaining question is whether this reflects generic genotype→graph phenotype incoherence or unstable ecological gradients.",
+          "status": "ALIGNMENT_IDENTIFIABLE_CONTEXT_DEPENDENT_CURRENT_HEAD_DEEP_STATE_ADEQUATE",
+          "statement": "v0.405 is mechanically identifiable and negative for cross-world variant-specific alignment. Current-head source synthesis shows residual/deep-state/prediction/lifetime-learning persistence is already present, so the negative cannot be attributed to the broad v0.258 persistence gap.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-SELECTION-QUALIFICATION-SOURCE-FIRST-REVIEW",
             "EVID-SUBJECT-NN-SHARED-WORLD-SELECTION-QUALIFICATION-PREREGISTRATION",
@@ -4601,17 +4618,14 @@
             "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PARAMETER-EVOLVABILITY-SOURCE-HEALTH-PANEL",
             "EVID-SUBJECT-NN-INTRINSIC-EVOLVABILITY-POST-SOURCE-HEALTH-SELECTION-ALIGNMENT-REVIEW",
             "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PREREGISTRATION",
-            "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PANEL"
+            "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PANEL",
+            "EVID-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT"
           ],
-          "next_experiment_ids": [
-            "REVIEW_INTRINSIC_PLASTICITY_CONTEXT_STABILITY_AFTER_ALIGNMENT_PANEL"
-          ]
+          "next_experiment_ids": []
         }
       ],
       "note": "v0.401 implements the v0.400-admitted generic intrinsic-node period/base-bias evolvability component. FULL pending; V7 and Selection retest remain blocked.",
-      "next_experiment_ids": [
-        "REVIEW_INTRINSIC_PLASTICITY_CONTEXT_STABILITY_AFTER_ALIGNMENT_PANEL"
-      ]
+      "next_experiment_ids": []
     }
   ],
   "mechanism_proposals": [
@@ -5675,5 +5689,9 @@
       "existing_mechanisms_inadequate_reason"
     ],
     "otherwise_status": "HYPOTHESIS_ONLY"
-  }
+  },
+  "next_experiment_ids": [
+    "REVIEW_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_AFTER_DEEP_COGNITION_REAUDIT"
+  ],
+  "note": "v0.407 current-head re-audit supersedes the broad v0.258 missing-persistence inference. Existing multi-timescale cognition and general lifetime Learning are present; natural task-relevance continuity over existing owners is the next source-first question. Selection/V7 remain HOLD."
 }

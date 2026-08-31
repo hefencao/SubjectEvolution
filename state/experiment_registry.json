@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR",
+  "active_experiment_id": "REVIEW_INTRINSIC_PLASTICITY_CONTEXT_STABILITY_AFTER_ALIGNMENT_PANEL",
   "next_experiment_ids": [
-    "REVIEW_INTRINSIC_PLASTICITY_CONTEXT_STABILITY_AFTER_ALIGNMENT_PANEL"
+    "REVIEW_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_AFTER_DEEP_COGNITION_REAUDIT"
   ],
   "experiments": [
     {
@@ -21072,40 +21072,137 @@
     {
       "id": "REVIEW_INTRINSIC_PLASTICITY_CONTEXT_STABILITY_AFTER_ALIGNMENT_PANEL",
       "type": "CONTRACT_REVIEW",
-      "status": "PENDING_ZERO_SIM_INTRINSIC_PLASTICITY_CONTEXT_STABILITY_REVIEW_NO_V7",
+      "status": "COMPLETE_ZERO_SIM_CURRENT_HEAD_DEEP_COGNITION_REAUDIT_V0258_GLOBAL_INFERENCE_SUPERSEDED_NO_NEW_MECHANISM",
       "evidence_class": "CONTRACT_REVIEW",
       "new_mechanism": false,
-      "purpose": "Review why FULL/source-health-qualified hereditary period/base-bias variation produces context-specific but non-repeatable Learning-dependent ecological effects, and decide whether any generic genotype→graph/developmental coherence gap is actually evidenced before new experiments.",
+      "purpose": "Re-audit v0.405 context-instability against current HEAD multi-timescale Subject Graph cognition/learning state, explicitly revisiting whether v0.258 still supports a persistent Goal/residual/evidence owner gap.",
       "parent_experiment_id": "EXECUTE_GENERIC_NODE_INTRINSIC_PLASTICITY_SELECTION_ALIGNMENT_DISCRIMINATOR",
-      "source_doc": "docs/迭代/v0.406_intrinsic_plasticity_selection_alignment_not_qualified与context_stability_source_review下一步.md",
+      "source_doc": "docs/迭代/v0.407_intrinsic_plasticity_context_stability_source-first审查.md",
       "stop_conditions": [
-        "Simulation=0; do not execute a new world target.",
-        "Do not rerun/reassess v0.405 or select favorable v0.405 labels.",
-        "Do not treat low p-value power as the primary issue when both observed rho values are near zero.",
-        "Do not admit correlated mutation, latent ownership, per-entity learning rate or V7 without a generic source-level representation/owner gap.",
-        "Separate representation/context-stability mechanisms from ordinary F1 ecological-gradient variability."
+        "Simulation=0; do not execute a new world target or reassess v0.405.",
+        "Do not treat v0.258 historical source audit as current proof that deep residual/task-state persistence is absent.",
+        "Do not add a semantic Goal owner, GoalNetwork, delayed-evidence critic, Q/planner/value owner, second memory/learner, latent ownership or correlated motif mutation.",
+        "Preserve Goal as graph-produced latent state per active Goal-driven cognition authority; residual/prediction error remain objective evidence, not value.",
+        "Any next mechanism admission requires a current-head generic owner inadequacy after existing-owner production joins and cuts are audited."
       ],
       "protocol": {
         "simulation_runs": 0,
         "simulation_step_calls": 0,
         "fresh_target_created": false,
+        "shared_runtime_change": false,
         "v0405_reassessment_authorized": false,
         "selection_qualification": false,
         "V7_authorized": false,
-        "shared_runtime_change": false,
-        "review_questions": [
-          "intrinsic phenotype coherence across node/topology context",
-          "ordinary F1 ecological gradient stability",
-          "existing genome/development modularity and production status",
-          "lower-cost context-stability observability before new worlds",
-          "generic architecture admission threshold"
-        ]
+        "current_head_mechanism_tests_passed": 41,
+        "v0258_local_semantic_boundary_still_valid": true,
+        "v0258_global_persistence_inference_superseded": true,
+        "same_world_internal_cognition": {
+          "ordered_candidate_residual_re_evaluation_each_activation": true,
+          "candidate_residual_consumed_one_shot_per_activation": true,
+          "node_state_persists_across_internal_activations": true,
+          "node_retention_reuses_previous_state": true,
+          "world_tick_advances_during_internal_microstep": false,
+          "physical_world_mutation_during_internal_microstep": false
+        },
+        "cross_world_state": {
+          "node_state_snapshot_clone_persistent": true,
+          "candidate_result_working_set_retained_by_reference_ticks": true,
+          "objective_item_multi_item_identity_parent_residual_feedback_persistent": true,
+          "thought_event_bounded_retained_recallable": true,
+          "prediction_evidence_trace_retained_recallable": true,
+          "prediction_learned_node_edge_delta_persistent": true,
+          "prediction_owner_checkpoint_clone_stateful": true
+        },
+        "external_prediction_learning_chain": "deep graph -> canonical Action -> prediction commitment -> world consequence -> prediction error/ordinary feedback -> learned node/edge delta -> later deep graph/prediction read",
+        "existing_evidence": {
+          "pred_p1_repeated_error_start": 1.0,
+          "pred_p1_repeated_error_final_lt": 0.05,
+          "pred_p1_write_cut_error_constant": 1.0,
+          "pred_goal_pc1_fresh_sources_supported": 8,
+          "pred_goal_pc1_goal_cut_deferred_mae": 1.0,
+          "pred_goal_pc1_forced_reentry_gain_range": [
+            0.999784,
+            0.999806
+          ],
+          "pred_oa0_fresh_sources_supported": 8,
+          "general_lifetime_learning_pairs_total": 16,
+          "general_lifetime_learning_evaluable": 14,
+          "general_lifetime_learning_identified": 5,
+          "general_lifetime_learning_cohort_recurrence": [
+            "3/7",
+            "2/7"
+          ],
+          "canonical_decision_ancestry_component_supported": true,
+          "new_delayed_evidence_consumer_rejected_by_v0301": true
+        },
+        "architecture_admission": {
+          "semantic_goal_owner": false,
+          "new_delayed_evidence_consumer": false,
+          "second_learning_owner": false,
+          "latent_ownership": false,
+          "correlated_plasticity_motif": false,
+          "genome_compiler": false
+        },
+        "selection_interpretation": "v0.405 remains a valid context-dependent alignment nonqualification; lack of deep cognition persistence/cross-tick learning is not an admissible explanation.",
+        "next_p0": "REVIEW_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_AFTER_DEEP_COGNITION_REAUDIT"
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PANEL"
+        "EVID-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT",
+        "EVID-SUBJECT-NN-GENERIC-NODE-INTRINSIC-PLASTICITY-SELECTION-ALIGNMENT-PANEL",
+        "EVID-PRED-GOAL-PC1-DEVELOPMENT",
+        "EVID-PRED-OA0-DEVELOPMENT",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-NN-DELAYED-EVIDENCE-CONSUMER-NECESSITY-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation source-first review only. No architecture mechanism or new world target is admitted by the v0.405 nonqualification.",
+      "result_summary": "Current-head zero-Simulation re-audit supersedes the broad persistence inference previously carried from v0.258. Residual batches remain one-shot locally, but same-tick microsteps re-evaluate them, candidate/ObjectiveItem state persists across ticks, recurrent node state and recalled ThoughtEvent/prediction evidence support deep re-entry, prediction/world settlement writes persistent learned deltas, bounded Goal-like re-entry is already 8/8 supported, and general ordinary lifetime Learning is qualified across two fresh cohorts. No Goal owner or new delayed-evidence consumer is admitted. Selection remains HOLD for unstable hereditary plasticity→fitness alignment, not missing deep-state persistence.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_AFTER_DEEP_COGNITION_REAUDIT"
+      ]
+    },
+    {
+      "id": "REVIEW_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_AFTER_DEEP_COGNITION_REAUDIT",
+      "type": "CONTRACT_REVIEW",
+      "status": "PENDING_ZERO_SIM_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_REVIEW_NO_NEW_MECHANISM",
+      "evidence_class": "CONTRACT_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Audit whether current production identities and existing latent-state/ObjectiveItem/recall/prediction owners can identify natural unresolved-task relevance continuity from early latent state through candidate revision, final Action and later ObjectiveEvent without semantic Goal/value labels.",
+      "parent_experiment_id": "REVIEW_INTRINSIC_PLASTICITY_CONTEXT_STABILITY_AFTER_ALIGNMENT_PANEL",
+      "source_doc": "docs/迭代/v0.407_intrinsic_plasticity_context_stability_source-first审查.md",
+      "stop_conditions": [
+        "Simulation=0 and no fresh world target in the review.",
+        "Do not add Goal/value/reward/correct-target/winner semantics or use PRED-GOAL-PC1 task scorer as production truth.",
+        "Audit current production exact joins before admitting any neural mechanism or observer extension.",
+        "Distinguish an identity/observability join gap from a genuine neural owner gap.",
+        "Selection/V7 remain HOLD and cannot be used as mechanism-demand evidence."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_target_created": false,
+        "shared_runtime_change": false,
+        "new_mechanism_admitted": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "review_chain": [
+          "graph-produced early latent state",
+          "candidate/residual revision",
+          "ObjectiveItem/parent/source identity",
+          "final canonical Action/intent ancestry",
+          "later ObjectiveEvent/prediction error",
+          "later operation/Action"
+        ],
+        "primary_question": "which joins are production-owned versus study-only and whether existing cuts can identify natural task relevance without semantic labels"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-INTRINSIC-PLASTICITY-CONTEXT-STABILITY-DEEP-COGNITION-REAUDIT",
+        "EVID-PRED-GOAL-PC1-DEVELOPMENT",
+        "EVID-PRED-OA0-DEVELOPMENT",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending current-head source-first identifiability/owner review only; no new Goal owner or world experiment is authorized.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
