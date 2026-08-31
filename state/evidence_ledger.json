@@ -7156,6 +7156,42 @@
       "parent_evidence_ids": [
         "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-LEGACY-EMISSION-CARRIER-CLONE-CHECKPOINT-PARITY-REPAIR",
+      "experiment_id": "SUBJECT-NN-LEGACY-EMISSION-CARRIER-CLONE-CHECKPOINT-PARITY-REPAIR",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "status": "COMPLETE_LEGACY_E5_CLONE_CHECKPOINT_PARITY_FULL_VALIDATED",
+      "source_doc": "docs/迭代/v0.376_legacy_emission_carrier_clone_checkpoint_parity修复.md",
+      "simulation_runs": 0,
+      "baseline_commit": "4ddcf4d3",
+      "engineering_version": "0.265.0",
+      "runtime_schema": "se-subject-vm-runtime-v26",
+      "pre_repair_failed": 2,
+      "post_repair_direct_passed": 2,
+      "focused_passed": 52,
+      "full_validation_status": "COMPLETE_PASSED",
+      "shared_runtime_change": true,
+      "same_owner_B2_changed": false,
+      "selection_qualification": false,
+      "cross_owner_mediation_admitted": false,
+      "artifacts": [
+        "docs/迭代/v0.376_legacy_emission_carrier_clone_checkpoint_parity修复.md",
+        "src/se/subject_vm/runtime.py",
+        "tests/test_subject_vm_e5_consumption_gate.py",
+        "tests/test_subject_vm_action_candidate_r3.py",
+        "tests/test_subject_vm_e6_carrier_lifecycle.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-FUTURE-CAUSAL-TRANSIENT-EXACT-CONTINUATION-AUDIT"
+      ],
+      "full_validation_source_tree_sha256": "41bcea32545120d0e11c2a8efa58f77e51e2458f164b9e5ad53e293e99b7d398",
+      "full_validation_core_test_file_count": 277,
+      "full_validation_planned_batch_count": 60,
+      "full_validation_completed_batch_count": 60,
+      "full_validation_shard_count": 5,
+      "full_validation_nonzero_batch_count": 0,
+      "full_validation_timeout_count": 0
     }
   ]
 }

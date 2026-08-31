@@ -53,6 +53,7 @@ from .config import (
 from .emission_credit import (
     SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_POSITIONAL,
     SubjectVMEmissionCreditCarrierBatch,
+    SubjectVMEmissionCreditSnapshotBatch,
     build_emission_credit_snapshot,
 )
 from .trajectory import (
@@ -170,7 +171,24 @@ RUNTIME_SCHEMA_V21 = "se-subject-vm-runtime-v21"
 RUNTIME_SCHEMA_V22 = "se-subject-vm-runtime-v22"
 RUNTIME_SCHEMA_V23 = "se-subject-vm-runtime-v23"
 RUNTIME_SCHEMA_V24 = "se-subject-vm-runtime-v24"
-RUNTIME_SCHEMA = "se-subject-vm-runtime-v25"
+RUNTIME_SCHEMA_V25 = "se-subject-vm-runtime-v25"
+RUNTIME_SCHEMA = "se-subject-vm-runtime-v26"
+
+_EMISSION_CREDIT_SCHEDULING_ACCOUNTING_DEFAULTS = {
+    "matched": 0,
+    "no_matching_emission": 0,
+    "ambiguous_binding_matches": 0,
+    "not_comparable": 0,
+    "missing_context": 0,
+    "missing_target_provenance": 0,
+}
+
+_EMISSION_CARRIER_ACCOUNTING_DEFAULTS = {
+    "staged_batches": 0,
+    "staged_rows": 0,
+    "consumed_batches": 0,
+    "consumed_rows": 0,
+}
 
 _EMISSION_CARRIER_LIFECYCLE_ACCOUNTING_DEFAULTS = {
     "staged_batches": 0,
@@ -708,6 +726,9 @@ class SubjectVMRuntime:
         prediction_accounting: SubjectVMPredictionAccounting | None = None,
         staged_candidate_residuals: SubjectVMCandidateResidualBatch | None = None,
         last_staged_candidate_residuals: SubjectVMCandidateResidualBatch | None = None,
+        staged_emission_carriers: SubjectVMEmissionCreditSnapshotBatch | None = None,
+        emission_credit_scheduling_accounting: dict[str, int] | None = None,
+        emission_carrier_accounting: dict[str, int] | None = None,
         emission_carrier_lifecycle_accounting: dict[str, int] | None = None,
         emission_carrier_lifecycle_serial: int = 0,
         staged_emission_carrier_lifecycle: SubjectVMEmissionCreditCarrierBatch | None = None,
@@ -735,23 +756,22 @@ class SubjectVMRuntime:
             if last_staged_candidate_residuals is None
             else last_staged_candidate_residuals.normalized()
         )
+        self._staged_emission_carriers = (
+            None
+            if staged_emission_carriers is None
+            else staged_emission_carriers.normalized()
+        )
         self.emission_credit_scheduling_accounting: dict[str, int] = {
-            "matched": 0,
-            "no_matching_emission": 0,
-            "ambiguous_binding_matches": 0,
-            "not_comparable": 0,
-            "missing_context": 0,
-            "missing_target_provenance": 0,
+            key: int((emission_credit_scheduling_accounting or {}).get(key, default))
+            for key, default in _EMISSION_CREDIT_SCHEDULING_ACCOUNTING_DEFAULTS.items()
         }
         # Observer-only accounting for the E3/E5 carrier lifecycle.  These
         # counters are deliberately separate from ordinary feedback
         # plasticity updates; an updated node/edge is not evidence that an
         # emission carrier was staged or consumed.
         self.emission_carrier_accounting: dict[str, int] = {
-            "staged_batches": 0,
-            "staged_rows": 0,
-            "consumed_batches": 0,
-            "consumed_rows": 0,
+            key: int((emission_carrier_accounting or {}).get(key, default))
+            for key, default in _EMISSION_CARRIER_ACCOUNTING_DEFAULTS.items()
         }
         self.emission_carrier_lifecycle_accounting: dict[str, int] = {
             key: int(
@@ -769,7 +789,6 @@ class SubjectVMRuntime:
         self.last_multi_evidence_token_block = None
         self.trajectory_recorder: SubjectVMTrajectoryRecorder | None = None
         self.last_trajectory_steps: list[SubjectVMTrajectoryStep] = []
-        self._staged_emission_carriers = None
         self._staged_emission_carrier_lifecycle = (
             None
             if staged_emission_carrier_lifecycle is None
@@ -4180,6 +4199,15 @@ class SubjectVMRuntime:
             "topology_evolution_accounting": asdict(self.topology_evolution_accounting),
             "feedback_ingress_accounting": asdict(self.feedback_ingress_accounting),
             "feedback_plasticity_accounting": asdict(self.feedback_plasticity_accounting),
+            "legacy_emission_carrier_pending": (
+                None
+                if self._staged_emission_carriers is None
+                else self._staged_emission_carriers.snapshot_state()
+            ),
+            "emission_credit_scheduling_accounting": dict(
+                self.emission_credit_scheduling_accounting
+            ),
+            "emission_carrier_accounting": dict(self.emission_carrier_accounting),
             "emission_carrier_lifecycle_accounting": dict(
                 self.emission_carrier_lifecycle_accounting
             ),
@@ -4271,6 +4299,7 @@ class SubjectVMRuntime:
         schema = payload.get("schema")
         if schema not in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V25,
             RUNTIME_SCHEMA_V24,
             RUNTIME_SCHEMA_V23,
             RUNTIME_SCHEMA_V22,
@@ -4329,6 +4358,7 @@ class SubjectVMRuntime:
             cfg.thought_event_enabled
             and schema not in {
                 RUNTIME_SCHEMA,
+                RUNTIME_SCHEMA_V25,
                 RUNTIME_SCHEMA_V24,
                 RUNTIME_SCHEMA_V23,
                 RUNTIME_SCHEMA_V22,
@@ -4341,6 +4371,7 @@ class SubjectVMRuntime:
         )
         compatibility_empty_prediction = cfg.prediction.enabled and schema not in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V25,
             RUNTIME_SCHEMA_V24,
             RUNTIME_SCHEMA_V23,
             RUNTIME_SCHEMA_V22,
@@ -4348,7 +4379,7 @@ class SubjectVMRuntime:
         }
         compatibility_empty_entity_relation_working_set = (
             cfg.entity_relation_working_set_enabled
-            and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V24, RUNTIME_SCHEMA_V23}
+            and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V25, RUNTIME_SCHEMA_V24, RUNTIME_SCHEMA_V23}
         )
         if schema == RUNTIME_SCHEMA_V1:
             expected_contract = STAGE1_DEVICE_CONTRACT.schema
@@ -4460,7 +4491,7 @@ class SubjectVMRuntime:
         if (
             cfg.feedback_plasticity.emission_carrier_lifecycle_schema
             == SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_SCHEMA
-            and schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V24}
+            and schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V25, RUNTIME_SCHEMA_V24}
         ):
             pending_payload = payload.get("emission_carrier_lifecycle_pending")
             if pending_payload is not None:
@@ -4473,14 +4504,14 @@ class SubjectVMRuntime:
                 )
         staged_candidate_residuals = None
         last_staged_candidate_residuals = None
-        if schema == RUNTIME_SCHEMA:
+        if schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V25}:
             for field_name in (
                 "candidate_residual_pending",
                 "candidate_residual_last_staged",
             ):
                 if field_name not in payload:
                     raise ValueError(
-                        f"current subject_vm runtime checkpoint is missing {field_name}"
+                        f"v25+ subject_vm runtime checkpoint is missing {field_name}"
                     )
             staged_candidate_residuals = _candidate_residual_from_snapshot(
                 payload["candidate_residual_pending"],
@@ -4490,6 +4521,43 @@ class SubjectVMRuntime:
                 payload["candidate_residual_last_staged"],
                 field_name="candidate residual last-staged",
             )
+
+        staged_emission_carriers = None
+        emission_credit_scheduling_accounting = None
+        emission_carrier_accounting = None
+        if schema == RUNTIME_SCHEMA:
+            for field_name in (
+                "legacy_emission_carrier_pending",
+                "emission_credit_scheduling_accounting",
+                "emission_carrier_accounting",
+            ):
+                if field_name not in payload:
+                    raise ValueError(
+                        f"current subject_vm runtime checkpoint is missing {field_name}"
+                    )
+            legacy_pending = payload["legacy_emission_carrier_pending"]
+            if legacy_pending is not None:
+                if not isinstance(legacy_pending, dict):
+                    raise ValueError(
+                        "subject_vm legacy emission carrier checkpoint must be an object or null"
+                    )
+                staged_emission_carriers = (
+                    SubjectVMEmissionCreditSnapshotBatch.from_snapshot(legacy_pending)
+                )
+            scheduling_raw = payload["emission_credit_scheduling_accounting"]
+            carrier_raw = payload["emission_carrier_accounting"]
+            if not isinstance(scheduling_raw, dict) or not isinstance(carrier_raw, dict):
+                raise ValueError(
+                    "subject_vm legacy emission accounting checkpoint must be an object"
+                )
+            emission_credit_scheduling_accounting = {
+                key: int(scheduling_raw.get(key, default))
+                for key, default in _EMISSION_CREDIT_SCHEDULING_ACCOUNTING_DEFAULTS.items()
+            }
+            emission_carrier_accounting = {
+                key: int(carrier_raw.get(key, default))
+                for key, default in _EMISSION_CARRIER_ACCOUNTING_DEFAULTS.items()
+            }
 
         signal_projection_raw = payload.get("signal_projection_accounting", {})
         signal_projection_accounting = SubjectVMSignalProjectionAccounting(
@@ -4568,6 +4636,7 @@ class SubjectVMRuntime:
         thought_event_recall_accounting = SubjectVMThoughtEventRecallAccounting()
         if cfg.thought_event_recall_enabled and schema in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V25,
             RUNTIME_SCHEMA_V24,
             RUNTIME_SCHEMA_V23,
             RUNTIME_SCHEMA_V22,
@@ -4778,6 +4847,9 @@ class SubjectVMRuntime:
             prediction_accounting=prediction_accounting,
             staged_candidate_residuals=staged_candidate_residuals,
             last_staged_candidate_residuals=last_staged_candidate_residuals,
+            staged_emission_carriers=staged_emission_carriers,
+            emission_credit_scheduling_accounting=emission_credit_scheduling_accounting,
+            emission_carrier_accounting=emission_carrier_accounting,
             emission_carrier_lifecycle_accounting=lifecycle_accounting,
             emission_carrier_lifecycle_serial=lifecycle_serial,
             staged_emission_carrier_lifecycle=staged_lifecycle,
@@ -4954,6 +5026,17 @@ class SubjectVMRuntime:
                 if self.last_staged_candidate_residuals is None
                 else self.last_staged_candidate_residuals.normalized()
             ),
+            staged_emission_carriers=(
+                None
+                if self._staged_emission_carriers is None
+                else SubjectVMEmissionCreditSnapshotBatch.from_snapshot(
+                    self._staged_emission_carriers.snapshot_state()
+                )
+            ),
+            emission_credit_scheduling_accounting=dict(
+                self.emission_credit_scheduling_accounting
+            ),
+            emission_carrier_accounting=dict(self.emission_carrier_accounting),
             emission_carrier_lifecycle_accounting=dict(
                 self.emission_carrier_lifecycle_accounting
             ),
@@ -4996,6 +5079,7 @@ __all__ = [
     "RUNTIME_SCHEMA_V22",
     "RUNTIME_SCHEMA_V23",
     "RUNTIME_SCHEMA_V24",
+    "RUNTIME_SCHEMA_V25",
     "STAGE1_DEVICE_CONTRACT",
     "STAGE2_DEVICE_CONTRACT",
     "STAGE3_DEVICE_CONTRACT",

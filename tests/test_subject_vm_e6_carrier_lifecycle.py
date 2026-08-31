@@ -22,7 +22,7 @@ from se.subject_vm import (
 from se.subject_vm.config import (
     SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_DISABLED_SCHEMA,
 )
-from se.subject_vm.runtime import RUNTIME_SCHEMA_V23
+from se.subject_vm.runtime import RUNTIME_SCHEMA_V23, RUNTIME_SCHEMA_V25
 from tests.test_subject_vm_e6_production_scheduling import (
     _activate as _production_activate,
     _emit_and_stage,
@@ -279,6 +279,22 @@ def test_checkpoint_restore_clone_and_v23_restore_drop_pending():
     cloned = runtime.clone()
     assert cloned._staged_emission_carrier_lifecycle is not None
     assert cloned._staged_emission_carrier_lifecycle.serial == 1
+
+    v25_payload = dict(payload)
+    v25_payload["schema"] = RUNTIME_SCHEMA_V25
+    v25_payload.pop("legacy_emission_carrier_pending")
+    v25_payload.pop("emission_credit_scheduling_accounting")
+    v25_payload.pop("emission_carrier_accounting")
+    v25 = SubjectVMRuntime.restore(
+        runtime.cfg,
+        entity_capacity=2,
+        payload=v25_payload,
+        alive=np.asarray([True, True]),
+        entity_ids=np.asarray([11, 12], dtype=np.uint64),
+        subject_ids=np.asarray([101, 102], dtype=np.uint64),
+    )
+    assert v25._staged_emission_carrier_lifecycle is not None
+    assert v25._staged_emission_carrier_lifecycle.serial == 1
 
     old_payload = dict(payload)
     old_payload["schema"] = RUNTIME_SCHEMA_V23

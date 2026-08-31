@@ -3732,6 +3732,18 @@
         "EVID-SUBJECT-NN-CANDIDATE-RESIDUAL-CLONE-CHECKPOINT-PARITY-REPAIR"
       ],
       "next_p0": "REPAIR_SUBJECT_VM_LEGACY_EMISSION_CARRIER_CLONE_CHECKPOINT_PARITY"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-LEGACY-EMISSION-CARRIER-CLONE-CHECKPOINT-PARITY-REPAIR",
+      "experiment_id": "SUBJECT-NN-LEGACY-EMISSION-CARRIER-CLONE-CHECKPOINT-PARITY-REPAIR",
+      "status": "ENGINEERING_COMPLETE_LEGACY_E5_CLONE_CHECKPOINT_PARITY_FULL_VALIDATED_FRESH_SELECTION_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.376_legacy_emission_carrier_clone_checkpoint_parity修复.md",
+      "decision": "The v0.375-admitted legacy E5 exact-continuation repair is complete and impact-required FULL validated at runtime v26 / engineering epoch 0.265.0. Red-to-green is 0/2 -> 2/2, focused shared-runtime regression is 52/52, and bounded core FULL is 60/60 across 277 files / 5 shards with 0 nonzero batches and 0 timeouts at fingerprint 41bcea32.... v25 missing legacy payload restores None/zero while candidate-residual and lifecycle backward compatibility remain intact. No scientific rerun, B2 relaxation, Selection verdict, value change, cross-owner mediation or latent ownership is authorized; next is a separate zero-Simulation fresh integrated Selection source review on the repaired boundary.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-LEGACY-EMISSION-CARRIER-CLONE-CHECKPOINT-PARITY-REPAIR",
+        "EVID-SUBJECT-NN-FUTURE-CAUSAL-TRANSIENT-EXACT-CONTINUATION-AUDIT"
+      ],
+      "next_p0": "REVIEW_FRESH_INTEGRATED_SELECTION_AFTER_LEGACY_E5_CLONE_PARITY_REPAIR"
     }
   ]
 }

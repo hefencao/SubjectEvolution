@@ -414,6 +414,26 @@ def test_candidate_residual_checkpoint_restore_preserves_pending_until_one_shot_
         _assert_snapshot_exact(base,owner.storage.snapshot_state(),"storage")
 
 
+def test_v25_checkpoint_preserves_candidate_residual_payload_without_v26_legacy_fields() -> None:
+    from se.subject_vm.runtime import RUNTIME_SCHEMA_V25
+
+    runtime=_runtime(enabled=True)
+    runtime.stage_candidate_residuals(_residual_batch(rows=(0,1),feasible=(False,True),residuals=(-0.25,0.25)))
+    payload=runtime.snapshot_state(); assert payload is not None
+    payload["schema"]=RUNTIME_SCHEMA_V25
+    payload.pop("legacy_emission_carrier_pending")
+    payload.pop("emission_credit_scheduling_accounting")
+    payload.pop("emission_carrier_accounting")
+    restored=SubjectVMRuntime.restore(
+        runtime.cfg, entity_capacity=4, payload=payload,
+        alive=np.asarray([True,True,False,False],dtype=bool),
+        entity_ids=np.asarray([11,12,13,14],dtype=np.uint64),
+        subject_ids=np.asarray([101,102,103,104],dtype=np.uint64),
+    )
+    _assert_residual_batch_exact(runtime._staged_candidate_residuals, restored._staged_candidate_residuals)
+    _assert_residual_batch_exact(runtime.last_staged_candidate_residuals, restored.last_staged_candidate_residuals)
+
+
 def test_v24_checkpoint_without_candidate_residual_payload_restores_none() -> None:
     runtime=_runtime(enabled=True)
     runtime.stage_candidate_residuals(_residual_batch(rows=(0,1),feasible=(False,True),residuals=(-0.25,0.25)))

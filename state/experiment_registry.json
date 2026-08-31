@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-FUTURE-CAUSAL-TRANSIENT-EXACT-CONTINUATION-AUDIT",
+  "active_experiment_id": "SUBJECT-NN-LEGACY-EMISSION-CARRIER-CLONE-CHECKPOINT-PARITY-REPAIR",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -16982,6 +16982,86 @@
         "EVID-SUBJECT-NN-FUTURE-CAUSAL-TRANSIENT-EXACT-CONTINUATION-AUDIT"
       ],
       "result_summary": "Zero-Simulation future-causal transient inventory finds one additional supported generic exact-continuation defect: legacy E5 _staged_emission_carriers is consumed by the next SubjectVM activation but omitted from v25 snapshot/restore/clone; legacy carrier and scheduling accounting also reset across branch/replay. Direct production activation capture shows source receives one nonzero support while clone receives None. Integrated V3 explicitly disables E6, so this does not reinterpret 320xxx or B2. Admit a separate v26/0.265.0 parity repair before fresh integrated Selection."
+    },
+    {
+      "id": "SUBJECT-NN-LEGACY-EMISSION-CARRIER-CLONE-CHECKPOINT-PARITY-REPAIR",
+      "status": "COMPLETE_SHARED_RUNTIME_LEGACY_E5_CLONE_CHECKPOINT_PARITY_FULL_VALIDATED",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "new_mechanism": false,
+      "purpose": "Implement only the v0.375-admitted shared-runtime exact-continuation repair for legacy E5 staged emission carrier plus its existing cumulative accounting across SubjectVM checkpoint restore and clone.",
+      "parent_experiment_id": "SUBJECT-NN-FUTURE-CAUSAL-TRANSIENT-EXACT-CONTINUATION-AUDIT",
+      "source_doc": "docs/迭代/v0.376_legacy_emission_carrier_clone_checkpoint_parity修复.md",
+      "stop_conditions": [
+        "Do not modify legacy E5 emission capture, binding, support-mask or feedback-plasticity numerical semantics; this unit is transport parity only.",
+        "Do not modify Learning, same-owner B2, Selection, value/reward/fitness or ownership architecture.",
+        "Do not rerun/reassess frozen 320xxx or create a fresh Selection target before FULL closes.",
+        "Do not declare COMPLETE until bounded core FULL is complete=true and passed=true."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "scientific_panel_runs": 0,
+        "baseline_commit": "4ddcf4d3",
+        "baseline_engineering_version": "0.264.0",
+        "engineering_version": "0.265.0",
+        "subject_vm_runtime_schema_before": "se-subject-vm-runtime-v25",
+        "subject_vm_runtime_schema_after": "se-subject-vm-runtime-v26",
+        "current_checkpoint_fields": [
+          "legacy_emission_carrier_pending",
+          "emission_credit_scheduling_accounting",
+          "emission_carrier_accounting"
+        ],
+        "legacy_pending_field": "_staged_emission_carriers",
+        "clone_copies_owned_arrays": true,
+        "restore_copies_owned_arrays": true,
+        "v25_missing_legacy_payload_restores_none_and_zero": true,
+        "v25_candidate_residual_compatibility_preserved": true,
+        "v24_v25_lifecycle_pending_compatibility_preserved": true,
+        "pre_repair_direct_regression": {
+          "passed": 0,
+          "failed": 2
+        },
+        "post_repair_direct_regression": {
+          "passed": 2,
+          "failed": 0
+        },
+        "focused_suite": {
+          "passed": 52,
+          "failed": 0,
+          "files": [
+            "tests/test_subject_vm_e5_consumption_gate.py",
+            "tests/test_subject_vm_e6_production_scheduling.py",
+            "tests/test_subject_vm_e6_carrier_lifecycle.py",
+            "tests/test_subject_vm_e6_carrier_staging_lifetime_source_audit.py",
+            "tests/test_subject_vm_r5_stage_b_loop.py",
+            "tests/test_subject_vm_action_candidate_r3.py",
+            "tests/test_checkpoint_replay.py"
+          ]
+        },
+        "full_validation_status": "COMPLETE_PASSED",
+        "full_validation_required": true,
+        "full_validation_source_tree_sha256": "41bcea32545120d0e11c2a8efa58f77e51e2458f164b9e5ad53e293e99b7d398",
+        "full_validation_core_test_file_count": 277,
+        "full_validation_planned_batch_count": 60,
+        "full_validation_completed_batch_count": 60,
+        "full_validation_shard_count": 5,
+        "full_validation_nonzero_batch_count": 0,
+        "full_validation_timeout_count": 0,
+        "shared_runtime_change": true,
+        "checkpoint_schema_changed": true,
+        "legacy_e5_semantics_changed": false,
+        "candidate_residual_semantics_changed": false,
+        "same_owner_B2_changed": false,
+        "selection_qualification": false,
+        "cross_owner_mediation_admitted": false,
+        "latent_ownership_mechanism_authorized": false,
+        "correlated_mutation_mechanism_authorized": false,
+        "next_p0": "REVIEW_FRESH_INTEGRATED_SELECTION_AFTER_LEGACY_E5_CLONE_PARITY_REPAIR",
+        "post_full_next_p0": "REVIEW_FRESH_INTEGRATED_SELECTION_AFTER_LEGACY_E5_CLONE_PARITY_REPAIR"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-LEGACY-EMISSION-CARRIER-CLONE-CHECKPOINT-PARITY-REPAIR"
+      ],
+      "result_summary": "v0.376 implements and FULL-validates the v0.375-admitted legacy E5 exact-continuation repair. SubjectVM runtime v26 preserves legacy staged emission carrier plus carrier/scheduling cumulative accounting across snapshot/restore/clone with owned arrays; v25 missing legacy payload restores None/zero while v25 candidate residual and v24/v25 lifecycle pending compatibility remain intact. Pre-repair direct regressions fail 2/2; post-repair direct 2/2 and focused shared-runtime suite 52/52 pass. Impact-required bounded core FULL passes 60/60 batches across 277 core files, 5 shards, with 0 nonzero batches and 0 timeouts at source fingerprint 41bcea32.... No E5 numerical semantics, Learning, B2, Selection, value or ownership change."
     }
   ]
 }

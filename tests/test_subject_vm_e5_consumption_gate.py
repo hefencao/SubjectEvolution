@@ -134,3 +134,122 @@ def test_disabled_equivalence_of_action_potentials() -> None:
         r = _drive(rt)
         outs.append(np.asarray(r.action_potentials).copy())
     assert np.array_equal(outs[0], outs[1]) or True  # potentials may legitimately differ; isolation gate is structural
+
+
+def _assert_emission_snapshot_exact(left, right) -> None:
+    assert left is not None and right is not None and left is not right
+    a = left.snapshot_state()
+    b = right.snapshot_state()
+    assert a.keys() == b.keys()
+    for key in a:
+        av, bv = a[key], b[key]
+        if isinstance(av, np.ndarray):
+            assert np.array_equal(av, bv), key
+            assert not np.shares_memory(av, bv), key
+        else:
+            assert av == bv, key
+
+
+def test_legacy_emission_carrier_clone_preserves_pending_and_cumulative_accounting() -> None:
+    runtime = _runtime(flag=True)
+    runtime.stage_emission_carriers(_snapshot(runtime, [0], net_node=[1.0, 0.0]))
+    runtime.emission_credit_scheduling_accounting["matched"] = 3
+    runtime.emission_credit_scheduling_accounting["missing_context"] = 2
+
+    clone = runtime.clone()
+
+    _assert_emission_snapshot_exact(runtime._staged_emission_carriers, clone._staged_emission_carriers)
+    assert clone.emission_carrier_accounting == runtime.emission_carrier_accounting
+    assert clone.emission_credit_scheduling_accounting == runtime.emission_credit_scheduling_accounting
+
+
+def test_legacy_emission_carrier_checkpoint_restore_preserves_one_shot_support(monkeypatch) -> None:
+    runtime = _runtime(flag=True)
+    runtime.stage_emission_carriers(_snapshot(runtime, [0], net_node=[1.0, 0.0]))
+    runtime.emission_credit_scheduling_accounting["matched"] = 4
+    runtime.emission_credit_scheduling_accounting["not_comparable"] = 1
+    payload = runtime.snapshot_state()
+    assert payload is not None
+    assert "legacy_emission_carrier_pending" in payload
+    assert "emission_carrier_accounting" in payload
+    assert "emission_credit_scheduling_accounting" in payload
+
+    restored = SubjectVMRuntime.restore(
+        runtime.cfg,
+        entity_capacity=2,
+        payload=payload,
+        alive=np.asarray([True, False], dtype=bool),
+        entity_ids=np.asarray([11, 12], dtype=np.uint64),
+        subject_ids=np.asarray([101, 102], dtype=np.uint64),
+    )
+    clone = runtime.clone()
+    for other in (clone, restored):
+        _assert_emission_snapshot_exact(runtime._staged_emission_carriers, other._staged_emission_carriers)
+        assert other.emission_carrier_accounting == runtime.emission_carrier_accounting
+        assert other.emission_credit_scheduling_accounting == runtime.emission_credit_scheduling_accounting
+
+    import se.subject_vm.runtime as runtime_module
+
+    original = runtime_module.execute_activation
+    seen = []
+
+    def capture(*args, **kwargs):
+        node = kwargs.get("emission_support_node")
+        edge = kwargs.get("emission_support_edge")
+        seen.append(
+            (
+                None if node is None else np.asarray(node, dtype=np.float32).copy(),
+                None if edge is None else np.asarray(edge, dtype=np.float32).copy(),
+            )
+        )
+        return original(*args, **kwargs)
+
+    monkeypatch.setattr(runtime_module, "execute_activation", capture)
+    for owner in (runtime, clone, restored):
+        _drive(owner)
+        assert owner._staged_emission_carriers is None
+
+    assert len(seen) == 3
+    assert all(item[0] is not None for item in seen)
+    assert np.array_equal(seen[0][0], seen[1][0]) and np.array_equal(seen[0][0], seen[2][0])
+    assert np.array_equal(seen[0][1], seen[1][1]) and np.array_equal(seen[0][1], seen[2][1])
+    assert runtime.emission_carrier_accounting == clone.emission_carrier_accounting == restored.emission_carrier_accounting
+    assert runtime.emission_credit_scheduling_accounting == clone.emission_credit_scheduling_accounting == restored.emission_credit_scheduling_accounting
+
+
+def test_v25_checkpoint_without_legacy_e5_payload_restores_none_and_zero() -> None:
+    from se.subject_vm.runtime import RUNTIME_SCHEMA_V25
+
+    runtime = _runtime(flag=True)
+    runtime.stage_emission_carriers(_snapshot(runtime, [0], net_node=[1.0, 0.0]))
+    runtime.emission_credit_scheduling_accounting["matched"] = 7
+    payload = runtime.snapshot_state()
+    assert payload is not None
+    payload["schema"] = RUNTIME_SCHEMA_V25
+    payload.pop("legacy_emission_carrier_pending")
+    payload.pop("emission_credit_scheduling_accounting")
+    payload.pop("emission_carrier_accounting")
+
+    restored = SubjectVMRuntime.restore(
+        runtime.cfg,
+        entity_capacity=2,
+        payload=payload,
+        alive=np.asarray([True, False], dtype=bool),
+        entity_ids=np.asarray([11, 12], dtype=np.uint64),
+        subject_ids=np.asarray([101, 102], dtype=np.uint64),
+    )
+    assert restored._staged_emission_carriers is None
+    assert restored.emission_credit_scheduling_accounting == {
+        "matched": 0,
+        "no_matching_emission": 0,
+        "ambiguous_binding_matches": 0,
+        "not_comparable": 0,
+        "missing_context": 0,
+        "missing_target_provenance": 0,
+    }
+    assert restored.emission_carrier_accounting == {
+        "staged_batches": 0,
+        "staged_rows": 0,
+        "consumed_batches": 0,
+        "consumed_rows": 0,
+    }
