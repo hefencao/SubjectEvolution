@@ -1274,6 +1274,21 @@
       ],
       "supports": "Under a frozen two-cohort fresh qualification, existing ordinary feedback-plasticity produces strict first-write-before-stable-owner-persistent-read-before-later-same-owner canonical Action divergence in 5 evaluable pairs, with recurrence in both predeclared cohorts (A 3/7, B 2/7). 14/16 pairs are evaluable; two no-write sources are opportunity censors. All 14 evaluable pairs preserve a strict-later written-owner learned-state difference/read path, and independent raw-only recomputation exactly matches the panel.",
       "does_not_support": "Universal per-source Learning prevalence, v0.287 E6-specific gate qualification, designer reward/value/Goal/correct Action, fitness or Selection advantage, acquired learned-state heredity, cross-generation enrichment, solver/planner/Q/topology or catalytic qualification. Identified/evaluable 5/14 is descriptive only and is not a threshold."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-INPUT",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "owner": "Existing SubjectVMEntityRelationWorkingSetOwner plus existing ObjectiveItem neural feature encoders and input-schema predicates; cumulative default-off ABI only, no new state or semantic owner",
+      "source_docs": [
+        "docs/迭代/v0.409_ObjectiveItem_full_context_feedback_composite_input实现.md",
+        "docs/迭代/v0.408_existing_owner_natural_task_relevance_context_feedback_source-first审查.md"
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-COMPOSITE-IMPLEMENTATION"
+      ],
+      "supports": "One default-off ObjectiveItem input schema jointly exposes the already-existing neutral per-item world-feedback present/success/age segment together with target-slot, parent-item-slot, candidate Action/arguments and relation-slot context. Old schemas remain byte/order compatible; no new storage or checkpoint state is introduced; shared-runtime bounded FULL validates the extension.",
+      "does_not_support": "A graph-visible source ThoughtEvent ↔ current Shared Recall ↔ retained ObjectiveItem match, raw stable-ID consumption, semantic Goal/value/reward/usefulness, candidate comparison/ranking/priority, critic/Q/planner/teacher, natural task solving, process-credit qualification, Selection/V7, generalization or topology. The exact ObjectiveItem source-event carrier remains provenance-only until a separate source-first review admits any consumer."
     }
   ]
 }

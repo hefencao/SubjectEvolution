@@ -8462,6 +8462,41 @@
         "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER-IMPLEMENTATION",
         "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FEEDBACK-CONTEXT"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-COMPOSITE-IMPLEMENTATION",
+      "experiment_id": "IMPLEMENT_OBJECTIVE_ITEM_FULL_CONTEXT_FEEDBACK_COMPOSITE_INPUT",
+      "evidence_class": "IMPLEMENTATION_TEST",
+      "status": "SUPPORTED_FULL_CONTEXT_FEEDBACK_COMPOSITE_INPUT_FULL_VALIDATED",
+      "source_doc": "docs/迭代/v0.409_ObjectiveItem_full_context_feedback_composite_input实现.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "engineering_version": "0.267.0",
+      "runtime_schema": "se-subject-vm-runtime-v26",
+      "red_failed": 2,
+      "green_passed": 2,
+      "focused_related_passed": 52,
+      "full_validation_status": "COMPLETE_PASSED",
+      "artifacts": [
+        "docs/迭代/v0.409_ObjectiveItem_full_context_feedback_composite_input实现.md",
+        "src/se/subject_vm/config.py",
+        "src/se/subject_vm/__init__.py",
+        "tests/test_subject_vm_objective_item_relation_context.py"
+      ],
+      "result": "Default-off cumulative ObjectiveItem context+world-feedback schema is supported over existing feature encoders. Red 0/2 -> green 2/2, related focused 52/52, post-governance focused 175/175, and impact-required bounded core FULL passes 60/60 batches across 278 files / 5 shards with zero nonzero batches or timeouts at source fingerprint 2031d6a7....",
+      "claim_boundary": "Engineering implementation only; no source-recall match, new state/owner, semantic Goal/value, natural task capability, Selection or V7 claim.",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW"
+      ],
+      "full_validation_report_path": ".validation/FULL_TEST_REPORT_v0409.json",
+      "full_validation_report_sha256": "ee830e32fc9ea1cea5d7c72a327913e6bbd9c09c64b8b9e6e0526eab0ef8ba26",
+      "full_validation_source_tree_sha256": "2031d6a79c75a0344de275b2056dbbd966bf4661f116bd273b8bbd5d221a41d5",
+      "full_validation_core_test_file_count": 278,
+      "full_validation_shard_count": 5,
+      "full_validation_planned_batch_count": 60,
+      "full_validation_completed_batch_count": 60,
+      "full_validation_nonzero_batch_count": 0,
+      "full_validation_timeout_count": 0
     }
   ]
 }

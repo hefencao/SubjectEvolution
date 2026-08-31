@@ -4132,6 +4132,18 @@
         "EVID-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW"
       ],
       "next_p0": "IMPLEMENT_OBJECTIVE_ITEM_FULL_CONTEXT_FEEDBACK_COMPOSITE_INPUT"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-COMPOSITE-IMPLEMENTATION",
+      "experiment_id": "IMPLEMENT_OBJECTIVE_ITEM_FULL_CONTEXT_FEEDBACK_COMPOSITE_INPUT",
+      "status": "ENGINEERING_COMPLETE_FULL_CONTEXT_FEEDBACK_COMPOSITE_FULL_VALIDATED_SOURCE_RECALL_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.409_ObjectiveItem_full_context_feedback_composite_input实现.md",
+      "decision": "接受v0.409 default-off full-context+world-feedback ObjectiveItem累计输入组件：仅复用existing owner/feature predicates，不新增state/identity/value/Goal/critic，版本0.267.0、runtime schema v26不变。direct green 2/2、related focused 52/52、post-governance focused 175/175，impact-required bounded core FULL 60/60 batches / 278 files / 5 shards，0 nonzero、0 timeout，source fingerprint 2031d6a7...。C1关闭；C2 source ThoughtEvent↔current Shared Recall↔retained ObjectiveItem graph-visible match仍未准入，下一P0仅做zero-Simulation source-first review。",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-COMPOSITE-IMPLEMENTATION",
+        "EVID-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW"
+      ],
+      "next_p0": "REVIEW_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_AFTER_CONTEXT_FEEDBACK_COMPOSITION"
     }
   ]
 }

@@ -7,9 +7,11 @@ import se.runtime.subject_vm_activation as activation_adapter
 from se.subject_vm import (
     SUBJECT_VM_COGNITION_OPERATION_SCHEMA,
     SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_RELATION_CONTEXT_INPUT_PORT_SCHEMA,
+    SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CONTEXT_FEEDBACK_INPUT_PORT_SCHEMA,
     SUBJECT_VM_OBJECTIVE_ITEM_ARGUMENT_WIDTH,
     SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_CONTEXT_FEATURE_WIDTH,
     SubjectVMCognitionOperationBatch,
+    build_objective_input_ports,
     SubjectVMEntityRelationWorkingSetOwner,
     derive_action_candidates,
     evaluate_action_candidates,
@@ -291,3 +293,104 @@ def test_candidate_route_relation_sidecar_reaches_objective_item_owner():
     slot = int(active[0])
     assert int(retained.objective_item_relation_reference_slots[0, slot]) == 0
     assert int(retained.objective_item_relation_event_ids[0, slot]) == 9001
+
+
+
+def _context_feedback_activation(schema: str):
+    base = _r2_config()
+    activation = replace(
+        base.activation,
+        input_port_schema=schema,
+        relation_reference_capacity=2,
+        relation_reference_token_ports=(3, 4),
+        objective_item_capacity=1,
+        objective_item_reference_token_ports=(5,),
+    )
+    cfg = replace(base, activation=activation)
+    validate_subject_vm_config(cfg)
+    return cfg, activation
+
+
+def _input_ports_for_view(activation, view):
+    return build_objective_input_ports(
+        energy=np.asarray([1.0], dtype=np.float32),
+        max_energy=1.0,
+        integrity=np.asarray([1.0], dtype=np.float32),
+        fertility=np.asarray([1.0], dtype=np.float32),
+        local_resources=np.zeros((1, 4), dtype=np.float32),
+        resource_capacity=(1.0, 1.0, 1.0, 1.0),
+        signals=np.zeros((1, 3), dtype=np.float32),
+        uncertainty=np.zeros((1, 3), dtype=np.float32),
+        retained_policy_state=np.zeros((1, 4), dtype=np.float32),
+        activation_config=activation,
+        entity_relation_working_set=view,
+    )
+
+
+def _view_with_world_feedback(success: bool):
+    owner = _relation_owner(relation_capacity=2, item_capacity=1)
+    _emit_item(owner, relation_slot=0, relation_event_id=7001)
+    before = owner.view(ROWS, tick=1).normalized()
+    item_id = int(before.objective_item_identity[0, 0])
+    owner.record_objective_item_feedback(
+        rows=ROWS,
+        parent_item_ids=np.asarray([item_id], dtype=np.uint64),
+        event_ids=np.asarray([9001], dtype=np.uint64),
+        success=np.asarray([success], dtype=bool),
+        tick=2,
+    )
+    return owner.view(ROWS, tick=2).normalized()
+
+
+def test_context_feedback_schema_is_strict_cumulative_superset_of_relation_context() -> None:
+    _, old_relation = _context_feedback_activation(
+        SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_RELATION_CONTEXT_INPUT_PORT_SCHEMA
+    )
+    _, combined = _context_feedback_activation(
+        SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CONTEXT_FEEDBACK_INPUT_PORT_SCHEMA
+    )
+    # One ObjectiveItem gains exactly the existing three neutral world-feedback
+    # features; all existing rich context fields retain their order after it.
+    assert subject_vm_input_port_width(combined) == subject_vm_input_port_width(old_relation) + 3
+    old_names = subject_vm_input_port_names(old_relation)
+    new_names = subject_vm_input_port_names(combined)
+    feedback_names = (
+        "objective-item-0-world-feedback-present",
+        "objective-item-0-world-feedback-success",
+        "objective-item-0-world-feedback-age-fraction",
+    )
+    start = new_names.index(feedback_names[0])
+    assert new_names[start : start + 3] == feedback_names
+    old_objective_start = old_names.index("objective-item-0-item-present")
+    new_objective_start = new_names.index("objective-item-0-item-present")
+    assert old_names[:old_objective_start] == new_names[:new_objective_start]
+    assert (
+        new_names[new_objective_start:start]
+        + new_names[start + 3 :]
+        == old_names[old_objective_start:]
+    )
+
+
+def test_context_feedback_schema_exposes_exact_world_result_without_changing_rich_context() -> None:
+    failed = _view_with_world_feedback(False)
+    succeeded = _view_with_world_feedback(True)
+    _, old_relation = _context_feedback_activation(
+        SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_RELATION_CONTEXT_INPUT_PORT_SCHEMA
+    )
+    _, combined = _context_feedback_activation(
+        SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CONTEXT_FEEDBACK_INPUT_PORT_SCHEMA
+    )
+
+    # Legacy rich schema remains byte-exact: this engineering unit must not
+    # silently alter any previously frozen input ABI.
+    old_failed = _input_ports_for_view(old_relation, failed)
+    old_succeeded = _input_ports_for_view(old_relation, succeeded)
+    np.testing.assert_array_equal(old_failed, old_succeeded)
+
+    new_failed = _input_ports_for_view(combined, failed)
+    new_succeeded = _input_ports_for_view(combined, succeeded)
+    names = subject_vm_input_port_names(combined)
+    changed = np.flatnonzero(new_failed[0] != new_succeeded[0])
+    assert changed.tolist() == [names.index("objective-item-0-world-feedback-success")]
+    assert new_failed[0, changed[0]] == 0.0
+    assert new_succeeded[0, changed[0]] == 1.0

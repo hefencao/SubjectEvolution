@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_AFTER_DEEP_COGNITION_REAUDIT",
+  "active_experiment_id": "IMPLEMENT_OBJECTIVE_ITEM_FULL_CONTEXT_FEEDBACK_COMPOSITE_INPUT",
   "next_experiment_ids": [
-    "IMPLEMENT_OBJECTIVE_ITEM_FULL_CONTEXT_FEEDBACK_COMPOSITE_INPUT"
+    "REVIEW_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_AFTER_CONTEXT_FEEDBACK_COMPOSITION"
   ],
   "experiments": [
     {
@@ -21258,12 +21258,12 @@
     {
       "id": "IMPLEMENT_OBJECTIVE_ITEM_FULL_CONTEXT_FEEDBACK_COMPOSITE_INPUT",
       "type": "ENGINEERING_COMPONENT",
-      "status": "PENDING_DEFAULT_OFF_EXISTING_FEATURE_COMPOSITE_INPUT_ENGINEERING_FULL_REQUIRED",
+      "status": "COMPLETE_SHARED_RUNTIME_FULL_CONTEXT_FEEDBACK_COMPOSITE_FULL_VALIDATED",
       "evidence_class": "ENGINEERING_COMPONENT",
       "new_mechanism": true,
       "purpose": "Implement a default-off ObjectiveItem input schema that composes the already-existing world-feedback, target-address, parent-address, candidate-context and relation-context feature segments in one activation without adding state, semantic value or new ownership.",
       "parent_experiment_id": "REVIEW_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_AFTER_DEEP_COGNITION_REAUDIT",
-      "source_doc": "docs/迭代/v0.408_existing_owner_natural_task_relevance_context_feedback_source-first审查.md",
+      "source_doc": "docs/迭代/v0.409_ObjectiveItem_full_context_feedback_composite_input实现.md",
       "stop_conditions": [
         "Simulation=0; do not run a natural task, Selection panel or fresh world target in this engineering unit.",
         "Do not add new state arrays, Goal/value/reward/critic/Q/planner semantics, stable identity floats, selector/comparator or second memory.",
@@ -21296,15 +21296,46 @@
         "include_relation_context": true,
         "source_recall_match_in_scope": false,
         "semantic_goal_or_value_in_scope": false,
-        "full_validation_required": true
+        "full_validation_required": true,
+        "engineering_version": "0.267.0",
+        "runtime_schema": "se-subject-vm-runtime-v26",
+        "implemented_schema": "objective-entity-relation-objective-item-context-feedback-input-ports-v1",
+        "red_regression": {
+          "passed": 0,
+          "failed": 2
+        },
+        "green_regression": {
+          "passed": 2,
+          "failed": 0
+        },
+        "focused_related_passed": 52,
+        "focused_related_failed": 0,
+        "checkpoint_schema_changed": false,
+        "full_validation_status": "COMPLETE_PASSED",
+        "next_p0_after_full": "REVIEW_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_AFTER_CONTEXT_FEEDBACK_COMPOSITION",
+        "full_validation_report_path": ".validation/FULL_TEST_REPORT_v0409.json",
+        "full_validation_report_sha256": "ee830e32fc9ea1cea5d7c72a327913e6bbd9c09c64b8b9e6e0526eab0ef8ba26",
+        "full_validation_source_tree_sha256": "2031d6a79c75a0344de275b2056dbbd966bf4661f116bd273b8bbd5d221a41d5",
+        "full_validation_core_test_file_count": 278,
+        "full_validation_discovered_test_file_count": 492,
+        "full_validation_shard_count": 5,
+        "full_validation_files_per_process": 6,
+        "full_validation_batch_timeout_seconds": 90.0,
+        "full_validation_planned_batch_count": 60,
+        "full_validation_completed_batch_count": 60,
+        "full_validation_nonzero_batch_count": 0,
+        "full_validation_timeout_count": 0
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW"
+        "EVID-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-COMPOSITE-IMPLEMENTATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending separate shared-runtime engineering implementation only; no code or capability claim exists yet.",
+      "result_summary": "Default-off full-context+world-feedback ObjectiveItem input schema is supported as a shared-runtime component by composing existing neutral feature predicates only. Red 0/2 -> green 2/2; related focused 52/52; post-governance focused 175/175. Engineering epoch is 0.267.0 with runtime checkpoint schema v26 unchanged. Impact-required bounded core FULL passes 60/60 batches across 278 core files / 5 shards with zero nonzero batches and zero timeouts at source fingerprint 2031d6a7.... Source-recall matching remains a separate zero-Simulation review.",
       "development_seeds": [],
-      "next_experiment_ids": [],
+      "next_experiment_ids": [
+        "REVIEW_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_AFTER_CONTEXT_FEEDBACK_COMPOSITION"
+      ],
       "mechanism_admission": {
         "mechanism_kind": "input-schema-composition",
         "unexplained_observation_evidence_ids": [
@@ -21312,6 +21343,52 @@
         ],
         "existing_mechanisms_inadequate_reason": "Existing ObjectiveItem owner and neural feature helper already hold/encode world feedback, target, parent, candidate and relation context, but no current input_port_schema enables these existing neutral segments together. A success-only counterfactual is byte-identical under the richest relation-context schema (width 140, diff_count 0), so the current graph ABI cannot jointly expose internal candidate context and its exact later world consequence. Adding another owner, memory or learner would not address this schema-level non-identifiability."
       }
+    },
+    {
+      "id": "REVIEW_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_AFTER_CONTEXT_FEEDBACK_COMPOSITION",
+      "type": "CONTRACT_REVIEW",
+      "status": "PENDING_ZERO_SIM_SOURCE_RECALL_MATCH_REVIEW_NO_NEW_MECHANISM",
+      "evidence_class": "CONTRACT_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Audit whether the existing exact ObjectiveItem source ThoughtEvent provenance can be exposed as a bounded structural relation to the current Shared Recall selection without raw stable-ID floats, semantic Goal/value labels, a second memory or a new selector.",
+      "parent_experiment_id": "IMPLEMENT_OBJECTIVE_ITEM_FULL_CONTEXT_FEEDBACK_COMPOSITE_INPUT",
+      "source_doc": "docs/迭代/v0.409_ObjectiveItem_full_context_feedback_composite_input实现.md",
+      "stop_conditions": [
+        "Simulation=0 and no fresh world target; this is a source-first identifiability review only.",
+        "Do not add raw event/item stable IDs to neural floats, Goal/value/reward semantics, selector/comparator, critic/Q/planner or second memory.",
+        "First audit existing ThoughtEvent recall selection, ObjectiveItem source_event sidecar and lifecycle/eviction/remap contracts for an exact bounded structural join.",
+        "Do not infer necessity from Selection/V7 or natural-task outcome; compare no-new-input, observer-only and minimal structural source-match alternatives before any mechanism admission.",
+        "Keep the v0.409 full-context+world-feedback component frozen and do not alter its validated source/test fingerprint."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_target_created": false,
+        "shared_runtime_change": false,
+        "new_mechanism_admitted": false,
+        "source_recall_match_implemented": false,
+        "raw_stable_identity_float_allowed": false,
+        "semantic_goal_or_value_allowed": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "review_chain": [
+          "current Shared Recall selected event identity",
+          "existing ObjectiveItem source_event identity sidecar",
+          "bounded retained ObjectiveItem logical slots",
+          "lifecycle/expiry/eviction/remap ambiguity",
+          "possible role-neutral structural match surface"
+        ],
+        "primary_question": "whether exact source provenance needs a graph-visible bounded structural match and, if so, what the smallest fail-closed consumer is without exposing stable IDs or semantic labels"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-COMPOSITE-IMPLEMENTATION",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER-IMPLEMENTATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation source-first review only; no source-match mechanism is admitted by v0.409 engineering completion.",
+      "development_seeds": [],
+      "next_experiment_ids": []
     }
   ]
 }
