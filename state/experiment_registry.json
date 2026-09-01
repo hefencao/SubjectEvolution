@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_FRESH_GENERIC_FULL_SUPPORT_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_AUDIT",
+  "active_experiment_id": "REVIEW_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_OWNER_COMPOSITION_SUPPLY_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_OWNER_COMPOSITION_SUPPLY_SOURCE_FIRST"
+    "PREREGISTER_CARRIER_PRESERVING_GENERIC_FULL_SUPPORT_SELECTION_BOOTSTRAP_SUPPLY_AUDIT"
   ],
   "experiments": [
     {
@@ -25316,12 +25316,12 @@
     {
       "id": "REVIEW_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_OWNER_COMPOSITION_SUPPLY_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIM_ECOLOGICAL_ZERO_JOINT_OWNER_COMPOSITION_SUPPLY_REVIEW",
+      "status": "COMPLETE_ZERO_SIM_ECOLOGICAL_COMPOSITION_SPARSE_OLD_F1_PROFILE_NOT_FULL_SUPPORT_CARRIER_PRESERVING_PROFILE_NEXT",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Explain the second fixed ordinary-ecological zero-joint result by auditing existing generic owner-gate/field composition, frozen positive attribution and exact frozen 174xxx lineage mechanics before any more supply or Selection experiment.",
       "parent_experiment_id": "EXECUTE_FRESH_GENERIC_FULL_SUPPORT_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_AUDIT",
-      "source_doc": "docs/迭代/v0.444_generic_full_support_ecological_repeated_birth_neutral_supply结果.md",
+      "source_doc": "docs/迭代/v0.445_ecological_zero_joint_owner_composition_selection_profile_source-first审查.md",
       "stop_conditions": [
         "Simulation and Simulation.step remain zero.",
         "Do not widen the 174xxx panel, add generation4, tune mutation rates or run-until-positive.",
@@ -25332,31 +25332,111 @@
       "protocol": {
         "simulation_runs": 0,
         "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
         "source_first_only": true,
+        "source_commit": "2c384c85",
+        "posthoc_audit_path": "studies/d1z_subject_vm_generic_full_support_ecological_repeated_birth_neutral_supply_v1/posthoc_owner_composition_selection_profile_audit.json",
+        "posthoc_audit_sha256": "f0aec1953a581180e144c18d3a14755bf8edc828687a468857437d5567feac59",
+        "posthoc_audit_file_sha256": "8402130e08364f36837931be0cbbf94bffe9f955d463266e29ea118dc8aa7ee4",
         "v0433_ecological_one_births": 6144,
         "v0433_joint": 0,
         "v0444_ecological_births": 18432,
         "v0444_joint": 0,
-        "v0444_owner_mutation_totals": {
-          "all_three_owner_mutated_births": 0,
-          "feedback_ingress_mutated_births": 127,
-          "feedback_plasticity_mutated_births": 120,
-          "topology_mutated_births": 176
-        },
-        "v0444_all_three_owner_same_birth_mutations": 0,
-        "fresh_supply_runs_authorized": 0,
+        "v0444_all_birth_gate_multi_owner_at_least_two": 8,
+        "v0444_all_birth_actual_multi_owner_at_least_two": 3,
+        "v0444_all_trajectory_gate_two_owner": 17,
+        "v0444_all_trajectory_gate_three_owner": 0,
+        "eligible_trajectories": 1324,
+        "eligible_gate_zero_owner": 1195,
+        "eligible_gate_one_owner": 125,
+        "eligible_gate_two_owner": 4,
+        "eligible_gate_three_owner": 0,
+        "eligible_actual_two_owner": 2,
+        "eligible_actual_three_owner": 0,
+        "eligible_topology_plus_ingress_gate_exposure": 0,
+        "eligible_final_all_downstream_axes_empty": 1012,
+        "eligible_final_reader_locus_future_missing_fact": 10,
+        "de_novo_downstream_from_founder_downstream_negative": [
+          0,
+          0,
+          0
+        ],
+        "f1_old_profile_pre_v0428_full_support": false,
+        "v0431_pre_v0428_full_support_profile_count": 0,
+        "f1_missing_required_generic_support_classes": [
+          "node_input",
+          "node_modulation"
+        ],
+        "carrier_preserving_fields_kept_fixed": [
+          "node_expression",
+          "edge_expression",
+          "node_output_identity"
+        ],
+        "correlated_owner_mutation_admitted": false,
+        "rate_tuning_authorized": false,
         "pool_widening_authorized": false,
         "generation4_authorized": false,
-        "rate_tuning_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_p0": "PREREGISTER_CARRIER_PRESERVING_GENERIC_FULL_SUPPORT_SELECTION_BOOTSTRAP_SUPPLY_AUDIT"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-ECOLOGICAL-REPEATED-BIRTH-NEUTRAL-SUPPLY-RESULT",
+        "EVID-SUBJECT-NN-ECOLOGICAL-ZERO-JOINT-OWNER-COMPOSITION-SELECTION-PROFILE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Exact frozen-174xxx replay shows ordinary ecological p=0.01 multi-owner exposure is extremely sparse, especially in primary query lineages, while v0.434 proves owner co-mutation alone is not sufficient. Source/config comparison also confirms old F1 Selection bootstrap lacks generic node-input and node-modulation support identified pre-result by v0.431. No rate/pool/correlated-mutation rescue; next preregisters a carrier-preserving generic support completion before any Selection run.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_CARRIER_PRESERVING_GENERIC_FULL_SUPPORT_SELECTION_BOOTSTRAP_SUPPLY_AUDIT"
+      ]
+    },
+    {
+      "id": "PREREGISTER_CARRIER_PRESERVING_GENERIC_FULL_SUPPORT_SELECTION_BOOTSTRAP_SUPPLY_AUDIT",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_CARRIER_PRESERVING_GENERIC_FULL_SUPPORT_SELECTION_BOOTSTRAP_SUPPLY_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze a fresh zero-Simulation Selection-bootstrap structural supply audit for a carrier-preserving generic SubjectVM mutation profile that restores the two v0.431 missing support classes (node input and node modulation) while preserving F1 Action-output and expression scaffold invariants.",
+      "parent_experiment_id": "REVIEW_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_OWNER_COMPOSITION_SUPPLY_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.445_ecological_zero_joint_owner_composition_selection_profile_source-first审查.md",
+      "stop_conditions": [
+        "Preregister fresh identities and fixed standing-bootstrap budget before reading any new supply.",
+        "Profile changes only generic node_input_probability=0.65 and node_modulation_probability=0.65 relative to the F1 carrier-preserving standing mutation envelope; keep node/edge expression and node-output identity mutation disabled.",
+        "Reuse existing standing owner birth probability 0.75 and existing field anchors; do not tune from v0.444 or source-recall outcomes.",
+        "Freeze action-output identity, expression bounds, world/outcome blindness and three-generation standing bootstrap semantics.",
+        "Simulation and Simulation.step remain zero; no Selection parent choice.",
+        "Do not add trace-retarget/source-specific mutation, correlated owner gate, latent ownership or V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
+        "fresh_target_created": false,
+        "fresh_identity_audit_complete": false,
+        "standing_owner_birth_probability": 0.75,
+        "node_input_probability": 0.65,
+        "node_modulation_probability": 0.65,
+        "node_expression_probability": 0.0,
+        "edge_expression_probability": 0.0,
+        "node_output_probability": 0.0,
+        "edge_routing_probability": 0.65,
+        "edge_parameter_probability": 0.65,
+        "feedback_ingress_field_probability": 0.65,
+        "node_eligibility_probability": 0.5,
+        "edge_eligibility_probability": 0.5,
+        "replacement_generations": 3,
+        "budget_selected_from_v0444_result": false,
+        "fitness_or_selection_parent_choice": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-ECOLOGICAL-REPEATED-BIRTH-NEUTRAL-SUPPLY-RESULT",
-        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-ECOLOGICAL-REPEATED-BIRTH-NEUTRAL-SUPPLY-PREREGISTRATION"
+        "EVID-SUBJECT-NN-ECOLOGICAL-ZERO-JOINT-OWNER-COMPOSITION-SELECTION-PROFILE-REVIEW",
+        "EVID-SUBJECT-NN-STANDING-MUTATION-OPPORTUNITY-SUPPLY-SELECTION-GATE-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation source-first owner-composition review; no new supply authorized.",
+      "result_summary": "Pending fresh preregistration; no carrier-preserving standing-bootstrap supply read.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

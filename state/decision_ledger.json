@@ -4572,6 +4572,18 @@
         "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-BIRTH-MUTATION-INTENSITY-ANCHOR-SUPPLY-RESULT"
       ],
       "next_p0": "REVIEW_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_OWNER_COMPOSITION_SUPPLY_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-ECOLOGICAL-ZERO-JOINT-OWNER-COMPOSITION-SELECTION-PROFILE-REVIEW",
+      "experiment_id": "REVIEW_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_OWNER_COMPOSITION_SUPPLY_SOURCE_FIRST",
+      "status": "NO_ECOLOGICAL_RESCUE_RESTORE_PREIDENTIFIED_GENERIC_SUPPORT_CLASSES_IN_CARRIER_PRESERVING_BOOTSTRAP_NEXT",
+      "source_doc": "docs/迭代/v0.445_ecological_zero_joint_owner_composition_selection_profile_source-first审查.md",
+      "decision": "Do not widen the ecological panel, add generations, raise 0.01, or bind owner mutations. Exact replay shows multi-owner opportunity is sparse but v0.434 already proves owner coincidence is not sufficient. Reuse v0.431 pre-result authority: old F1 lacks generic node-input and node-modulation support. Preregister a carrier-preserving standing-bootstrap profile that restores only those generic support classes at existing anchors while preserving Action output/expression scaffold; Selection remains separate.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-ECOLOGICAL-ZERO-JOINT-OWNER-COMPOSITION-SELECTION-PROFILE-REVIEW",
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-ECOLOGICAL-REPEATED-BIRTH-NEUTRAL-SUPPLY-RESULT"
+      ],
+      "next_p0": "PREREGISTER_CARRIER_PRESERVING_GENERIC_FULL_SUPPORT_SELECTION_BOOTSTRAP_SUPPLY_AUDIT"
     }
   ]
 }

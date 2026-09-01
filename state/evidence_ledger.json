@@ -10366,6 +10366,42 @@
         "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-BIRTH-MUTATION-INTENSITY-ANCHOR-SUPPLY-RESULT"
       ],
       "claim_boundary": "Fresh finite ecological p=0.01 repeated-birth structural supply audit. Establishes zero observed joint in the frozen 18432-birth budget despite mutation activity; does not prove impossible supply or qualify/fail Selection and does not admit a new mutation organization mechanism."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-ECOLOGICAL-ZERO-JOINT-OWNER-COMPOSITION-SELECTION-PROFILE-REVIEW",
+      "experiment_id": "REVIEW_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_OWNER_COMPOSITION_SUPPLY_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "ECOLOGICAL_MULTI_OWNER_EXPOSURE_SPARSE_OLD_F1_MISSING_GENERIC_INPUT_MODULATION_SUPPORT",
+      "source_doc": "docs/迭代/v0.445_ecological_zero_joint_owner_composition_selection_profile_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "fresh_supply_runs": 0,
+      "findings": {
+        "replay_digests_exact": true,
+        "eligible_trajectories": 1324,
+        "eligible_two_or_more_gate_owner_families": 4,
+        "eligible_all_three_gate_owner_families": 0,
+        "eligible_topology_plus_ingress_gate_exposure": 0,
+        "near_miss_reader_locus_future_missing_fact": 10,
+        "de_novo_downstream_from_negative_founders": 0,
+        "v0431_preexisting_full_support_profile_count": 0,
+        "old_f1_missing_required_support_classes": [
+          "node_input",
+          "node_modulation"
+        ],
+        "correlated_owner_mutation_admitted": false,
+        "rate_increase_admitted": false,
+        "selection_qualification": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.445_ecological_zero_joint_owner_composition_selection_profile_source-first审查.md",
+        "studies/d1z_subject_vm_generic_full_support_ecological_repeated_birth_neutral_supply_v1/posthoc_owner_composition_selection_profile_audit.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-ECOLOGICAL-REPEATED-BIRTH-NEUTRAL-SUPPLY-RESULT",
+        "EVID-SUBJECT-NN-STANDING-MUTATION-OPPORTUNITY-SUPPLY-SELECTION-GATE-REVIEW"
+      ],
+      "claim_boundary": "Zero-Simulation exact replay/source/config review. Identifies sparse ordinary-ecological composition and an old-F1 mutation-envelope support mismatch; does not add supply, change rates, prove statistical independence, qualify Selection, or admit correlated/source-specific mutation."
     }
   ]
 }

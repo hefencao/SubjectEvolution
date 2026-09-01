@@ -7519,6 +7519,7 @@ def test_v0439_founder_reset_counterfactual_is_invalid_when_parent_identity_chan
         "ACTIVE_STANDING_BOOTSTRAP_REACHABLE_ECOLOGICAL_SUPPLY_UNQUALIFIED_SELECTION_HOLD",
         "ACTIVE_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_PREREG_FROZEN_EXECUTION_NEXT",
         "ACTIVE_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_SECOND_NEGATIVE_OWNER_COMPOSITION_REVIEW_NEXT",
+        "ACTIVE_ECOLOGICAL_COMPOSITION_SPARSE_OLD_F1_GENERIC_SUPPORT_GAP_BOOTSTRAP_PREREG_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.439" in status and "2060/4608" in status and "0.269.0" in status
@@ -7577,6 +7578,7 @@ def test_v0440_parent_identity_preserved_structural_reset_target_is_frozen_befor
         "ACTIVE_STANDING_BOOTSTRAP_REACHABLE_ECOLOGICAL_SUPPLY_UNQUALIFIED_SELECTION_HOLD",
         "ACTIVE_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_PREREG_FROZEN_EXECUTION_NEXT",
         "ACTIVE_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_SECOND_NEGATIVE_OWNER_COMPOSITION_REVIEW_NEXT",
+        "ACTIVE_ECOLOGICAL_COMPOSITION_SPARSE_OLD_F1_GENERIC_SUPPORT_GAP_BOOTSTRAP_PREREG_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.440" in status and "1536/1536" in status and "2060/4608" in status and "FPLA" in status
@@ -7630,6 +7632,7 @@ def test_v0441_identity_preserved_reset_refutes_g1_structural_necessity_for_both
         "ACTIVE_STANDING_BOOTSTRAP_REACHABLE_ECOLOGICAL_SUPPLY_UNQUALIFIED_SELECTION_HOLD",
         "ACTIVE_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_PREREG_FROZEN_EXECUTION_NEXT",
         "ACTIVE_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_SECOND_NEGATIVE_OWNER_COMPOSITION_REVIEW_NEXT",
+        "ACTIVE_ECOLOGICAL_COMPOSITION_SPARSE_OLD_F1_GENERIC_SUPPORT_GAP_BOOTSTRAP_PREREG_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.441" in status and "1536/1536" in status and "0/2" in status and "2060/4608" in status and "FPLA" in status
@@ -7683,6 +7686,7 @@ def test_v0442_selection_gate_separates_standing_bootstrap_from_ecological_suppl
         "ACTIVE_STANDING_BOOTSTRAP_REACHABLE_ECOLOGICAL_SUPPLY_UNQUALIFIED_SELECTION_HOLD",
         "ACTIVE_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_PREREG_FROZEN_EXECUTION_NEXT",
         "ACTIVE_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_SECOND_NEGATIVE_OWNER_COMPOSITION_REVIEW_NEXT",
+        "ACTIVE_ECOLOGICAL_COMPOSITION_SPARSE_OLD_F1_GENERIC_SUPPORT_GAP_BOOTSTRAP_PREREG_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.442" in status and "6144" in status and "1536/1536" in status and "0/2" in status and "2060/4608" in status and "FPLA" in status
@@ -7746,6 +7750,7 @@ def test_v0443_ecological_repeated_birth_neutral_supply_target_is_frozen_before_
     assert issue["status"] in {
         "ACTIVE_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_PREREG_FROZEN_EXECUTION_NEXT",
         "ACTIVE_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_SECOND_NEGATIVE_OWNER_COMPOSITION_REVIEW_NEXT",
+        "ACTIVE_ECOLOGICAL_COMPOSITION_SPARSE_OLD_F1_GENERIC_SUPPORT_GAP_BOOTSTRAP_PREREG_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.443" in status and "18432" in status and "174101..174164" in status and "0.269.0" in status and "FPLA" in status
@@ -7766,10 +7771,9 @@ def test_v0444_ecological_repeated_birth_zero_joint_is_second_fixed_ecological_n
     summary="studies/d1z_subject_vm_generic_full_support_ecological_repeated_birth_neutral_supply_v1/result_summary.json"
     evid="EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-ECOLOGICAL-REPEATED-BIRTH-NEUTRAL-SUPPLY-RESULT"
     dec="DEC-SUBJECT-NN-GENERIC-FULL-SUPPORT-ECOLOGICAL-REPEATED-BIRTH-NEUTRAL-SUPPLY-RESULT"
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[nxt]
-    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==nxt
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]!=rid
     x=experiments[rid]; pr=x["protocol"]
+    assert x["next_experiment_ids"]==[nxt] and pr["next_p0"]==nxt
     assert x["status"]=="COMPLETE_FIXED_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_SECOND_ECOLOGICAL_NEGATIVE_OWNER_COMPOSITION_REVIEW_NEXT"
     assert pr["source_commit"]=="1e9f6c1b" and pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["formal_supply_execution_count"]==1
     assert pr["fresh_founder_count"]==1536 and pr["trajectory_count"]==6144 and pr["replacement_generations"]==3 and pr["fixed_births"]==18432
@@ -7795,10 +7799,71 @@ def test_v0444_ecological_repeated_birth_zero_joint_is_second_fixed_ecological_n
     assert de["status"]=="SECOND_ECOLOGICAL_ZERO_JOINT_NO_RESCUE_SOURCE_FIRST_OWNER_COMPOSITION_REVIEW_NEXT_SELECTION_HOLD" and de["next_p0"]==nxt
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
     nx=experiments[nxt]
-    assert nx["status"]=="PENDING_ZERO_SIM_ECOLOGICAL_ZERO_JOINT_OWNER_COMPOSITION_SUPPLY_REVIEW"
-    assert nx["protocol"]["simulation_runs"]==nx["protocol"]["simulation_step_calls"]==nx["protocol"]["fresh_supply_runs_authorized"]==0
-    assert nx["protocol"]["pool_widening_authorized"] is nx["protocol"]["generation4_authorized"] is nx["protocol"]["rate_tuning_authorized"] is nx["protocol"]["selection_qualification"] is nx["protocol"]["V7_authorized"] is False
+    assert nx["status"] in {
+        "PENDING_ZERO_SIM_ECOLOGICAL_ZERO_JOINT_OWNER_COMPOSITION_SUPPLY_REVIEW",
+        "COMPLETE_ZERO_SIM_ECOLOGICAL_COMPOSITION_SPARSE_OLD_F1_PROFILE_NOT_FULL_SUPPORT_CARRIER_PRESERVING_PROFILE_NEXT",
+    }
+    assert nx["protocol"]["simulation_runs"]==nx["protocol"]["simulation_step_calls"]==0
+    assert nx["protocol"]["selection_qualification"] is nx["protocol"]["V7_authorized"] is False
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
-    assert issue["status"]=="ACTIVE_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_SECOND_NEGATIVE_OWNER_COMPOSITION_REVIEW_NEXT" and issue["next_experiment_ids"]==[nxt]
+    assert issue["status"] in {
+        "ACTIVE_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_SECOND_NEGATIVE_OWNER_COMPOSITION_REVIEW_NEXT",
+        "ACTIVE_ECOLOGICAL_COMPOSITION_SPARSE_OLD_F1_GENERIC_SUPPORT_GAP_BOOTSTRAP_PREREG_NEXT",
+    }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.444" in status and "18432" in status and "176/127/120" in status and "0.269.0" in status and "FPLA" in status
+
+
+
+def test_v0445_ecological_owner_composition_review_routes_to_carrier_preserving_generic_support() -> None:
+    import hashlib
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="REVIEW_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_OWNER_COMPOSITION_SUPPLY_SOURCE_FIRST"
+    nxt="PREREGISTER_CARRIER_PRESERVING_GENERIC_FULL_SUPPORT_SELECTION_BOOTSTRAP_SUPPLY_AUDIT"
+    source="docs/迭代/v0.445_ecological_zero_joint_owner_composition_selection_profile_source-first审查.md"
+    audit="studies/d1z_subject_vm_generic_full_support_ecological_repeated_birth_neutral_supply_v1/posthoc_owner_composition_selection_profile_audit.json"
+    evid="EVID-SUBJECT-NN-ECOLOGICAL-ZERO-JOINT-OWNER-COMPOSITION-SELECTION-PROFILE-REVIEW"
+    dec="DEC-SUBJECT-NN-ECOLOGICAL-ZERO-JOINT-OWNER-COMPOSITION-SELECTION-PROFILE-REVIEW"
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[nxt]
+    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==nxt
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="COMPLETE_ZERO_SIM_ECOLOGICAL_COMPOSITION_SPARSE_OLD_F1_PROFILE_NOT_FULL_SUPPORT_CARRIER_PRESERVING_PROFILE_NEXT"
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==pr["fresh_supply_runs"]==0 and pr["source_commit"]=="2c384c85"
+    assert pr["posthoc_audit_sha256"]=="f0aec1953a581180e144c18d3a14755bf8edc828687a468857437d5567feac59"
+    assert hashlib.sha256((ROOT/audit).read_bytes()).hexdigest()==pr["posthoc_audit_file_sha256"]=="8402130e08364f36837931be0cbbf94bffe9f955d463266e29ea118dc8aa7ee4"
+    assert pr["v0444_all_birth_gate_multi_owner_at_least_two"]==8 and pr["v0444_all_birth_actual_multi_owner_at_least_two"]==3
+    assert pr["v0444_all_trajectory_gate_two_owner"]==17 and pr["v0444_all_trajectory_gate_three_owner"]==0
+    assert pr["eligible_trajectories"]==1324 and (pr["eligible_gate_zero_owner"],pr["eligible_gate_one_owner"],pr["eligible_gate_two_owner"],pr["eligible_gate_three_owner"])==(1195,125,4,0)
+    assert pr["eligible_actual_two_owner"]==2 and pr["eligible_actual_three_owner"]==pr["eligible_topology_plus_ingress_gate_exposure"]==0
+    assert pr["eligible_final_all_downstream_axes_empty"]==1012 and pr["eligible_final_reader_locus_future_missing_fact"]==10
+    assert pr["de_novo_downstream_from_founder_downstream_negative"]==[0,0,0]
+    assert pr["v0431_pre_v0428_full_support_profile_count"]==0 and pr["f1_old_profile_pre_v0428_full_support"] is False
+    assert pr["f1_missing_required_generic_support_classes"]==["node_input","node_modulation"]
+    assert pr["correlated_owner_mutation_admitted"] is pr["rate_tuning_authorized"] is pr["pool_widening_authorized"] is pr["generation4_authorized"] is pr["selection_qualification"] is pr["V7_authorized"] is False
+    a=_json(audit)
+    assert a["summary_sha256"]==pr["posthoc_audit_sha256"] and a["replay_integrity"]["all_exact"] is True
+    assert a["verdict"]["eligible_trajectories_with_two_or_more_gate_owner_families"]==4
+    assert a["verdict"]["eligible_trajectories_with_topology_and_ingress_gate_exposure"]==0
+    assert a["verdict"]["near_miss_count_reader_locus_future_missing_fact"]==10
+    assert a["v0431_pre_v0428_existing_full_support_profile_count"]==0 and a["verdict"]["old_f1_selection_mutation_envelope_is_full_support_for_known_completion_patterns"] is False
+    ev=evidence[evid]; de=decisions[dec]
+    assert ev["status"]=="ECOLOGICAL_MULTI_OWNER_EXPOSURE_SPARSE_OLD_F1_MISSING_GENERIC_INPUT_MODULATION_SUPPORT" and ev["findings"]["selection_qualification"] is False
+    assert de["status"]=="NO_ECOLOGICAL_RESCUE_RESTORE_PREIDENTIFIED_GENERIC_SUPPORT_CLASSES_IN_CARRIER_PRESERVING_BOOTSTRAP_NEXT" and de["next_p0"]==nxt
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    nx=experiments[nxt]; npr=nx["protocol"]
+    assert nx["status"]=="PENDING_CARRIER_PRESERVING_GENERIC_FULL_SUPPORT_SELECTION_BOOTSTRAP_SUPPLY_PREREGISTRATION"
+    assert npr["standing_owner_birth_probability"]==0.75 and npr["node_input_probability"]==npr["node_modulation_probability"]==0.65
+    assert npr["node_expression_probability"]==npr["edge_expression_probability"]==npr["node_output_probability"]==0.0
+    assert npr["edge_routing_probability"]==npr["edge_parameter_probability"]==npr["feedback_ingress_field_probability"]==0.65
+    assert npr["replacement_generations"]==3 and npr["budget_selected_from_v0444_result"] is False
+    assert npr["selection_qualification"] is npr["V7_authorized"] is False
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
+    assert issue["status"]=="ACTIVE_ECOLOGICAL_COMPOSITION_SPARSE_OLD_F1_GENERIC_SUPPORT_GAP_BOOTSTRAP_PREREG_NEXT" and issue["next_experiment_ids"]==[nxt]
+    status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+    assert sum(1 for _ in status.splitlines())<160 and "v0.445" in status and "1195" in status and "node_input" in status and "0.269.0" in status and "FPLA" in status

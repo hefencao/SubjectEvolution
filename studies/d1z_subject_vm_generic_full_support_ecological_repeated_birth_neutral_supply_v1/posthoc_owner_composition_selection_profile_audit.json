@@ -1,0 +1,934 @@
+{
+  "all_birth_owner_exposure": {
+    "birth_actual_combos": {
+      "---": 18012,
+      "--P": 118,
+      "-I-": 124,
+      "-IP": 2,
+      "T--": 175,
+      "TI-": 1
+    },
+    "birth_actual_owner_count": {
+      "0": 18012,
+      "1": 417,
+      "2": 3
+    },
+    "birth_gate_combos": {
+      "---": 17886,
+      "--P": 166,
+      "-I-": 199,
+      "-IP": 5,
+      "T--": 173,
+      "T-P": 2,
+      "TI-": 1
+    },
+    "birth_gate_owner_count": {
+      "0": 17886,
+      "1": 538,
+      "2": 8
+    },
+    "births_with_all_three_actual_owner_mutations": 0,
+    "births_with_all_three_gate_passes": 0,
+    "births_with_at_least_two_actual_owner_mutations": 3,
+    "births_with_at_least_two_gate_passes": 8,
+    "trajectories_with_all_three_actual_owner_families": 0,
+    "trajectories_with_all_three_gate_owner_families": 0,
+    "trajectories_with_at_least_two_actual_owner_families": 8,
+    "trajectories_with_at_least_two_gate_owner_families": 17,
+    "trajectory_actual_distinct_owner_count": {
+      "0": 5734,
+      "1": 402,
+      "2": 8
+    },
+    "trajectory_actual_owner_union": {
+      "---": 5734,
+      "--P": 114,
+      "-I-": 118,
+      "-IP": 3,
+      "T--": 170,
+      "T-P": 3,
+      "TI-": 2
+    },
+    "trajectory_gate_distinct_owner_count": {
+      "0": 5613,
+      "1": 514,
+      "2": 17
+    },
+    "trajectory_gate_owner_union": {
+      "---": 5613,
+      "--P": 160,
+      "-I-": 189,
+      "-IP": 7,
+      "T--": 165,
+      "T-P": 5,
+      "TI-": 5
+    }
+  },
+  "claim_boundary": "Zero-Simulation exact replay/source review. Explains the fixed ecological negative and identifies a Selection-profile integration mismatch; does not estimate new supply, prove statistical independence, admit correlated mutation/rate tuning, or qualify Selection/V7.",
+  "downstream_attribution": {
+    "de_novo_from_founder_downstream_negative_by_generation": [
+      0,
+      0,
+      0
+    ],
+    "founder_downstream_positive_keys": [
+      [
+        "P1",
+        174109,
+        12,
+        "14b18b2fc816f51bc681ff4465e900f4189c8c6f9e98ae54f972cc2870bfaca6"
+      ]
+    ],
+    "retained_from_founder_downstream_positive_by_generation": [
+      4,
+      4,
+      4
+    ]
+  },
+  "eligible_query_lineage_exposure": {
+    "actual_distinct_owner_count": {
+      "0": 1220,
+      "1": 102,
+      "2": 2,
+      "3": 0
+    },
+    "actual_owner_union": {
+      "---": 1220,
+      "--P": 42,
+      "-I-": 22,
+      "-IP": 1,
+      "T--": 38,
+      "T-P": 1
+    },
+    "eligible_trajectories": 1324,
+    "gate_distinct_owner_count": {
+      "0": 1195,
+      "1": 125,
+      "2": 4,
+      "3": 0
+    },
+    "gate_owner_union": {
+      "---": 1195,
+      "--P": 54,
+      "-I-": 35,
+      "-IP": 1,
+      "T--": 36,
+      "T-P": 3
+    },
+    "near_miss_three_or_more_axes": [
+      {
+        "actual_union": "--P",
+        "branch": 0,
+        "final_pattern": "RL-U",
+        "founder_pattern": "R---",
+        "gate_union": "--P",
+        "panel": "P1",
+        "per_generation": [
+          {
+            "actual_combo": "---",
+            "axes": {
+              "downstream": false,
+              "fact": false,
+              "future": false,
+              "joint": false,
+              "locus": false,
+              "query": true,
+              "reader": true
+            },
+            "gate_combo": "---",
+            "generation": 1
+          },
+          {
+            "actual_combo": "---",
+            "axes": {
+              "downstream": false,
+              "fact": false,
+              "future": false,
+              "joint": false,
+              "locus": false,
+              "query": true,
+              "reader": true
+            },
+            "gate_combo": "---",
+            "generation": 2
+          },
+          {
+            "actual_combo": "--P",
+            "axes": {
+              "downstream": false,
+              "fact": false,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": true,
+              "reader": true
+            },
+            "gate_combo": "--P",
+            "generation": 3
+          }
+        ],
+        "row": 11,
+        "seed": 174116
+      },
+      {
+        "actual_union": "---",
+        "branch": 0,
+        "final_pattern": "RL-U",
+        "founder_pattern": "RL-U",
+        "gate_union": "---",
+        "panel": "P1",
+        "per_generation": [
+          {
+            "actual_combo": "---",
+            "axes": {
+              "downstream": false,
+              "fact": false,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": true,
+              "reader": true
+            },
+            "gate_combo": "---",
+            "generation": 1
+          },
+          {
+            "actual_combo": "---",
+            "axes": {
+              "downstream": false,
+              "fact": false,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": true,
+              "reader": true
+            },
+            "gate_combo": "---",
+            "generation": 2
+          },
+          {
+            "actual_combo": "---",
+            "axes": {
+              "downstream": false,
+              "fact": false,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": true,
+              "reader": true
+            },
+            "gate_combo": "---",
+            "generation": 3
+          }
+        ],
+        "row": 17,
+        "seed": 174132
+      },
+      {
+        "actual_union": "---",
+        "branch": 1,
+        "final_pattern": "RL-U",
+        "founder_pattern": "RL-U",
+        "gate_union": "---",
+        "panel": "P1",
+        "per_generation": [
+          {
+            "actual_combo": "---",
+            "axes": {
+              "downstream": false,
+              "fact": false,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": true,
+              "reader": true
+            },
+            "gate_combo": "---",
+            "generation": 1
+          },
+          {
+            "actual_combo": "---",
+            "axes": {
+              "downstream": false,
+              "fact": false,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": true,
+              "reader": true
+            },
+            "gate_combo": "---",
+            "generation": 2
+          },
+          {
+            "actual_combo": "---",
+            "axes": {
+              "downstream": false,
+              "fact": false,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": true,
+              "reader": true
+            },
+            "gate_combo": "---",
+            "generation": 3
+          }
+        ],
+        "row": 17,
+        "seed": 174132
+      },
+      {
+        "actual_union": "---",
+        "branch": 2,
+        "final_pattern": "RL-U",
+        "founder_pattern": "RL-U",
+        "gate_union": "---",
+        "panel": "P1",
+        "per_generation": [
+          {
+            "actual_combo": "---",
+            "axes": {
+              "downstream": false,
+              "fact": false,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": true,
+              "reader": true
+            },
+            "gate_combo": "---",
+            "generation": 1
+          },
+          {
+            "actual_combo": "---",
+            "axes": {
+              "downstream": false,
+              "fact": false,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": true,
+              "reader": true
+            },
+            "gate_combo": "---",
+            "generation": 2
+          },
+          {
+            "actual_combo": "---",
+            "axes": {
+              "downstream": false,
+              "fact": false,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": true,
+              "reader": true
+            },
+            "gate_combo": "---",
+            "generation": 3
+          }
+        ],
+        "row": 17,
+        "seed": 174132
+      },
+      {
+        "actual_union": "T--",
+        "branch": 3,
+        "final_pattern": "RL-U",
+        "founder_pattern": "RL-U",
+        "gate_union": "T--",
+        "panel": "P1",
+        "per_generation": [
+          {
+            "actual_combo": "---",
+            "axes": {
+              "downstream": false,
+              "fact": false,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": true,
+              "reader": true
+            },
+            "gate_combo": "---",
+            "generation": 1
+          },
+          {
+            "actual_combo": "T--",
+            "axes": {
+              "downstream": false,
+              "fact": false,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": true,
+              "reader": true
+            },
+            "gate_combo": "T--",
+            "generation": 2
+          },
+          {
+            "actual_combo": "---",
+            "axes": {
+              "downstream": false,
+              "fact": false,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": true,
+              "reader": true
+            },
+            "gate_combo": "---",
+            "generation": 3
+          }
+        ],
+        "row": 17,
+        "seed": 174132
+      },
+      {
+        "actual_union": "--P",
+        "branch": 3,
+        "final_pattern": "RL-U",
+        "founder_pattern": "R---",
+        "gate_union": "--P",
+        "panel": "P2",
+        "per_generation": [
+          {
+            "actual_combo": "---",
+            "axes": {
+              "downstream": false,
+              "fact": false,
+              "future": false,
+              "joint": false,
+              "locus": false,
+              "query": true,
+              "reader": true
+            },
+            "gate_combo": "---",
+            "generation": 1
+          },
+          {
+            "actual_combo": "--P",
+            "axes": {
+              "downstream": false,
+              "fact": false,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": true,
+              "reader": true
+            },
+            "gate_combo": "--P",
+            "generation": 2
+          },
+          {
+            "actual_combo": "---",
+            "axes": {
+              "downstream": false,
+              "fact": false,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": true,
+              "reader": true
+            },
+            "gate_combo": "---",
+            "generation": 3
+          }
+        ],
+        "row": 12,
+        "seed": 174134
+      },
+      {
+        "actual_union": "---",
+        "branch": 0,
+        "final_pattern": "RL-U",
+        "founder_pattern": "RL-U",
+        "gate_union": "---",
+        "panel": "P2",
+        "per_generation": [
+          {
+            "actual_combo": "---",
+            "axes": {
+              "downstream": false,
+              "fact": false,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": true,
+              "reader": true
+            },
+            "gate_combo": "---",
+            "generation": 1
+          },
+          {
+            "actual_combo": "---",
+            "axes": {
+              "downstream": false,
+              "fact": false,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": true,
+              "reader": true
+            },
+            "gate_combo": "---",
+            "generation": 2
+          },
+          {
+            "actual_combo": "---",
+            "axes": {
+              "downstream": false,
+              "fact": false,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": true,
+              "reader": true
+            },
+            "gate_combo": "---",
+            "generation": 3
+          }
+        ],
+        "row": 20,
+        "seed": 174144
+      },
+      {
+        "actual_union": "---",
+        "branch": 1,
+        "final_pattern": "RL-U",
+        "founder_pattern": "RL-U",
+        "gate_union": "---",
+        "panel": "P2",
+        "per_generation": [
+          {
+            "actual_combo": "---",
+            "axes": {
+              "downstream": false,
+              "fact": false,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": true,
+              "reader": true
+            },
+            "gate_combo": "---",
+            "generation": 1
+          },
+          {
+            "actual_combo": "---",
+            "axes": {
+              "downstream": false,
+              "fact": false,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": true,
+              "reader": true
+            },
+            "gate_combo": "---",
+            "generation": 2
+          },
+          {
+            "actual_combo": "---",
+            "axes": {
+              "downstream": false,
+              "fact": false,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": true,
+              "reader": true
+            },
+            "gate_combo": "---",
+            "generation": 3
+          }
+        ],
+        "row": 20,
+        "seed": 174144
+      },
+      {
+        "actual_union": "---",
+        "branch": 2,
+        "final_pattern": "RL-U",
+        "founder_pattern": "RL-U",
+        "gate_union": "---",
+        "panel": "P2",
+        "per_generation": [
+          {
+            "actual_combo": "---",
+            "axes": {
+              "downstream": false,
+              "fact": false,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": true,
+              "reader": true
+            },
+            "gate_combo": "---",
+            "generation": 1
+          },
+          {
+            "actual_combo": "---",
+            "axes": {
+              "downstream": false,
+              "fact": false,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": true,
+              "reader": true
+            },
+            "gate_combo": "---",
+            "generation": 2
+          },
+          {
+            "actual_combo": "---",
+            "axes": {
+              "downstream": false,
+              "fact": false,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": true,
+              "reader": true
+            },
+            "gate_combo": "---",
+            "generation": 3
+          }
+        ],
+        "row": 20,
+        "seed": 174144
+      },
+      {
+        "actual_union": "---",
+        "branch": 3,
+        "final_pattern": "RL-U",
+        "founder_pattern": "RL-U",
+        "gate_union": "---",
+        "panel": "P2",
+        "per_generation": [
+          {
+            "actual_combo": "---",
+            "axes": {
+              "downstream": false,
+              "fact": false,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": true,
+              "reader": true
+            },
+            "gate_combo": "---",
+            "generation": 1
+          },
+          {
+            "actual_combo": "---",
+            "axes": {
+              "downstream": false,
+              "fact": false,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": true,
+              "reader": true
+            },
+            "gate_combo": "---",
+            "generation": 2
+          },
+          {
+            "actual_combo": "---",
+            "axes": {
+              "downstream": false,
+              "fact": false,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": true,
+              "reader": true
+            },
+            "gate_combo": "---",
+            "generation": 3
+          }
+        ],
+        "row": 20,
+        "seed": 174144
+      }
+    ],
+    "near_miss_three_or_more_axes_count": 10
+  },
+  "f1_disabled_relative_to_generic_full_support": [
+    "edge_expression_probability",
+    "node_expression_probability",
+    "node_input_probability",
+    "node_modulation_probability",
+    "node_output_probability"
+  ],
+  "f1_standing_bootstrap_contract": {
+    "actual_selection_bootstrap_uses_generic_full_support_profile": false,
+    "final_structural_arrays_copied_to_real_founders": true,
+    "generations": 3,
+    "owner_birth_probability": 0.75,
+    "uses_world_state": false
+  },
+  "fresh_supply_runs": 0,
+  "generic_full_support_vs_actual_f1_standing_topology_field_scope": {
+    "edge_expression_probability": {
+      "f1_standing": 0.0,
+      "generic_full_support": 0.65
+    },
+    "edge_parameter_probability": {
+      "f1_standing": 0.65,
+      "generic_full_support": 0.65
+    },
+    "edge_routing_probability": {
+      "f1_standing": 0.65,
+      "generic_full_support": 0.65
+    },
+    "node_expression_probability": {
+      "f1_standing": 0.0,
+      "generic_full_support": 0.65
+    },
+    "node_input_probability": {
+      "f1_standing": 0.0,
+      "generic_full_support": 0.65
+    },
+    "node_modulation_probability": {
+      "f1_standing": 0.0,
+      "generic_full_support": 0.65
+    },
+    "node_operator_probability": {
+      "f1_standing": 0.65,
+      "generic_full_support": 0.65
+    },
+    "node_output_probability": {
+      "f1_standing": 0.0,
+      "generic_full_support": 0.65
+    },
+    "node_phase_probability": {
+      "f1_standing": 0.65,
+      "generic_full_support": 0.65
+    }
+  },
+  "mutation_stream_contract": {
+    "description": "separate deterministic stream/namespace derivations from the same identity seed",
+    "ingress_gate_stream": 60,
+    "plasticity_gate_stream": 100,
+    "plasticity_namespace": "FPLA",
+    "plasticity_namespace_value": 1179667521,
+    "shared_identity_seed": true,
+    "statistical_independence_claimed": false,
+    "topology_gate_stream": 80
+  },
+  "replay_integrity": {
+    "P1_digest_exact": true,
+    "P2_digest_exact": true,
+    "all_exact": true
+  },
+  "schema": "se-v0445-ecological-zero-owner-composition-selection-profile-source-audit-v1",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_commit": "2c384c85",
+  "summary_sha256": "f0aec1953a581180e144c18d3a14755bf8edc828687a468857437d5567feac59",
+  "v0430_all_four_use_f1_disabled_realized_field_family": true,
+  "v0430_operator_ceiling_realized_completions": [
+    {
+      "child_ordinal": 2,
+      "f1_disabled_realized_field_families": [
+        "edge_expression_probability",
+        "node_input_probability",
+        "node_modulation_probability",
+        "node_output_probability"
+      ],
+      "panel": "P1",
+      "parent_row": 6,
+      "parent_seed": 164111,
+      "realized_completion_pattern": "reader pre-existed; birth adds relation-conditionable node locus plus fact-causal modulation; locus is already an ordinary output, so future readback follows directly",
+      "uses_at_least_one_f1_disabled_realized_field_family": true
+    },
+    {
+      "child_ordinal": 0,
+      "f1_disabled_realized_field_families": [
+        "edge_expression_probability",
+        "node_input_probability",
+        "node_modulation_probability",
+        "node_output_probability"
+      ],
+      "panel": "P1",
+      "parent_row": 2,
+      "parent_seed": 164119,
+      "realized_completion_pattern": "reader + eligible edge + future path pre-existed; birth adds fact-causal modulation only at classifier-axis level",
+      "uses_at_least_one_f1_disabled_realized_field_family": true
+    },
+    {
+      "child_ordinal": 1,
+      "f1_disabled_realized_field_families": [
+        "edge_expression_probability",
+        "node_input_probability",
+        "node_modulation_probability",
+        "node_output_probability"
+      ],
+      "panel": "P2",
+      "parent_row": 18,
+      "parent_seed": 164159,
+      "realized_completion_pattern": "fact modulation pre-existed; birth creates match reader via ordinary input port/gate and makes pre-existing eligibility structurally relation-reachable, with ordinary output/reachability completion",
+      "uses_at_least_one_f1_disabled_realized_field_family": true
+    },
+    {
+      "child_ordinal": 2,
+      "f1_disabled_realized_field_families": [
+        "edge_expression_probability",
+        "node_input_probability",
+        "node_modulation_probability",
+        "node_output_probability"
+      ],
+      "panel": "P2",
+      "parent_row": 21,
+      "parent_seed": 164161,
+      "realized_completion_pattern": "reader + eligible loci pre-existed; birth adds fact-causal modulation and makes locus an ordinary output/future-readable",
+      "uses_at_least_one_f1_disabled_realized_field_family": true
+    }
+  ],
+  "v0431_generic_full_support_composition_was_pre_result_admitted": true,
+  "v0431_pre_v0428_existing_full_support_profile_count": 0,
+  "v0436_standing_full_support_formal_positives": [
+    {
+      "first_joint_generation": 2,
+      "founder_row": 1,
+      "founder_seed": 170115,
+      "generations": [
+        {
+          "actual_owner_mutations": {
+            "feedback_ingress": false,
+            "feedback_plasticity": true,
+            "topology": false
+          },
+          "axes": {
+            "downstream": false,
+            "fact": true,
+            "future": false,
+            "joint": false,
+            "locus": true,
+            "query": true,
+            "reader": true
+          },
+          "generation": 1
+        },
+        {
+          "actual_owner_mutations": {
+            "feedback_ingress": true,
+            "feedback_plasticity": true,
+            "topology": true
+          },
+          "axes": {
+            "downstream": true,
+            "fact": true,
+            "future": true,
+            "joint": true,
+            "locus": true,
+            "query": true,
+            "reader": true
+          },
+          "generation": 2
+        },
+        {
+          "actual_owner_mutations": {
+            "feedback_ingress": true,
+            "feedback_plasticity": true,
+            "topology": false
+          },
+          "axes": {
+            "downstream": true,
+            "fact": true,
+            "future": true,
+            "joint": true,
+            "locus": true,
+            "query": true,
+            "reader": true
+          },
+          "generation": 3
+        }
+      ],
+      "panel": "P1"
+    },
+    {
+      "first_joint_generation": 2,
+      "founder_row": 14,
+      "founder_seed": 170141,
+      "generations": [
+        {
+          "actual_owner_mutations": {
+            "feedback_ingress": false,
+            "feedback_plasticity": true,
+            "topology": true
+          },
+          "axes": {
+            "downstream": false,
+            "fact": false,
+            "future": false,
+            "joint": false,
+            "locus": true,
+            "query": true,
+            "reader": true
+          },
+          "generation": 1
+        },
+        {
+          "actual_owner_mutations": {
+            "feedback_ingress": false,
+            "feedback_plasticity": true,
+            "topology": true
+          },
+          "axes": {
+            "downstream": true,
+            "fact": true,
+            "future": true,
+            "joint": true,
+            "locus": true,
+            "query": true,
+            "reader": true
+          },
+          "generation": 2
+        },
+        {
+          "actual_owner_mutations": {
+            "feedback_ingress": false,
+            "feedback_plasticity": false,
+            "topology": true
+          },
+          "axes": {
+            "downstream": true,
+            "fact": true,
+            "future": true,
+            "joint": true,
+            "locus": true,
+            "query": true,
+            "reader": true
+          },
+          "generation": 3
+        }
+      ],
+      "panel": "P2"
+    }
+  ],
+  "v0444_raw_result": {
+    "canonical_sha256": "c2184a7c75525d453aa4b83e4fae1d5594cf44756c972ea408cc8caf0ba9de74",
+    "file_sha256": "953f20dc43af9aa0c4924087bbef89daed447fb749da86448061bd337dada085"
+  },
+  "verdict": {
+    "correlated_owner_mutation_admitted": false,
+    "ecological_short_horizon_multi_owner_composition_is_sparse": true,
+    "ecological_zero_explained_by_runner_silence": false,
+    "eligible_trajectories_with_all_three_gate_owner_families": 0,
+    "eligible_trajectories_with_topology_and_ingress_gate_exposure": 0,
+    "eligible_trajectories_with_two_or_more_gate_owner_families": 4,
+    "near_miss_count_reader_locus_future_missing_fact": 10,
+    "next_requires_generic_full_support_selection_config_integration_review": true,
+    "old_f1_selection_mutation_envelope_is_full_support_for_known_completion_patterns": false,
+    "pool_or_horizon_rescue_admitted": false,
+    "rate_increase_admitted": false,
+    "selection_ready_on_old_f1_envelope": false
+  }
+}
