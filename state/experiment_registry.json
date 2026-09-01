@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_EXACT_F1V16_MATCHED_STANDING_ENTRY_ZERO_DOWNSTREAM_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_ALIGNMENT",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_ALIGNMENT"
+    "ENGINEER_GENERIC_NODE_LOCAL_BIRTH_MUTATION_HOST_LINKAGE"
   ],
   "experiments": [
     {
@@ -26342,12 +26342,12 @@
     {
       "id": "REVIEW_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_ALIGNMENT",
       "type": "CONTRACT_REVIEW",
-      "status": "PENDING_ZERO_SIM_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_REVIEW",
+      "status": "COMPLETE_ZERO_SIM_MINIMAL_GENERIC_NODE_LOCAL_HOST_LINKAGE_ADMITTED_RECOMBINATION_OWNERSHIP_DEFER",
       "evidence_class": "ARCHITECTURE_REVIEW",
       "new_mechanism": false,
       "purpose": "Review whether general structural node-gene linkage and/or cross-parent recombination is the minimum role-neutral hereditary freedom needed after exact matched-entry evidence shows multiplicative independent-field composition sparsity.",
       "parent_experiment_id": "REVIEW_EXACT_F1V16_MATCHED_STANDING_ENTRY_ZERO_DOWNSTREAM_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.454_exact_f1v16_matched_entry_zero_downstream_source-first审查.md",
+      "source_doc": "docs/迭代/v0.455_generic_structural_gene_linkage_recombination_evolvability设计审查.md",
       "stop_conditions": [
         "Simulation and fresh supply remain zero; use current source and frozen v0.454 evidence only.",
         "Do not use source-recall/query semantics to define a gene, mutation motif, recombination boundary or fitness target.",
@@ -26364,13 +26364,91 @@
         "latent_ownership_admitted_at_entry": false,
         "recombination_admitted_at_entry": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "source_audit_path": "studies/d1z_subject_vm_generic_structural_gene_linkage_recombination_evolvability_review_v1/source_audit.json",
+        "source_audit_sha256": "d47ecfacf1ac5cec12a5f0bc2d700e47304f0c2598d3ba60cec174f982c20d41",
+        "source_audit_file_sha256": "30631c3a208e3d931375730056feab7c16a9d3d0b1c2682aca07fa143e66933c",
+        "birth_request_parent_count": 1,
+        "cross_parent_recombination_abi_present": false,
+        "structural_arrays_inherited_together": true,
+        "two_field_same_host_probability": 0.125,
+        "two_independent_pair_colocations_probability": 0.015625,
+        "v0454_observed_reader_to_local_locus_fraction": 0.1111111111111111,
+        "generic_node_local_host_linkage_admitted": true,
+        "cross_parent_recombination_admitted": false,
+        "latent_ownership_admitted": false,
+        "shared_runtime_change_admitted_next": true,
+        "next_p0": "ENGINEER_GENERIC_NODE_LOCAL_BIRTH_MUTATION_HOST_LINKAGE"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-ENTRY-ZERO-DOWNSTREAM-ATTRIBUTION-REVIEW",
+        "EVID-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Current heredity preserves formed node-field bundles but birth mutators choose node hosts independently. Eight-node co-location geometry matches observed sparsity. Admit only default-off single-parent generic node-local host linkage engineering; cross-parent recombination and latent ownership defer. No fresh supply/Selection.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "ENGINEER_GENERIC_NODE_LOCAL_BIRTH_MUTATION_HOST_LINKAGE"
+      ]
+    },
+    {
+      "id": "ENGINEER_GENERIC_NODE_LOCAL_BIRTH_MUTATION_HOST_LINKAGE",
+      "type": "ENGINEERING_COMPONENT",
+      "status": "PENDING_DEFAULT_OFF_GENERIC_NODE_LOCAL_BIRTH_MUTATION_HOST_LINKAGE",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "new_mechanism": true,
+      "purpose": "Implement the admitted default-off role-neutral node-local mutation host linkage without changing field marginals, reproduction parent count, semantic owners or specialized projection mutation.",
+      "parent_experiment_id": "REVIEW_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_ALIGNMENT",
+      "source_doc": "docs/迭代/v0.455_generic_structural_gene_linkage_recombination_evolvability设计审查.md",
+      "stop_conditions": [
+        "No fresh supply, Simulation, fitness or Selection in the engineering unit.",
+        "Default-off legacy behavior and config identity remain exact.",
+        "When enabled, node_expression_probability must be zero; linked host is one uniform expressed node selected through isolated NGLK namespace.",
+        "Existing topology/ingress/plasticity owner and field gates remain authoritative; linkage must not enable a disabled field or change mutation value streams.",
+        "FPLA namespace, edge-local mutation, specialized recall/signal/target owners and single-parent reproduction remain unchanged.",
+        "Shared-runtime version advances and impact-required FULL validation passes before commit."
+      ],
+      "mechanism_admission": {
+        "mechanism_kind": "birth_mutation_linkage",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-ENTRY-ZERO-DOWNSTREAM-ATTRIBUTION-REVIEW"
+        ],
+        "generalization_basis": "Independent node-local field host choice creates multiplicative composition cost across a general structural gene; admitted mechanism is role-neutral and preserves every single-field marginal.",
+        "semantic_labels_used": false,
+        "source_specific": false,
+        "query_specific": false,
+        "fitness_conditioned": false,
+        "new_semantic_owner": false,
+        "cross_parent_recombination": false,
+        "latent_ownership": false,
+        "existing_mechanisms_inadequate_reason": "Current single-parent SubjectVM inheritance preserves any structural field bundle once it exists, and existing topology, feedback-ingress, and feedback-plasticity mutation owners can each generate the required generic fields. However, those owners choose node-local mutation hosts independently. In the fixed eight-node carrier geometry this imposes a purely combinatorial co-location cost (two independent node-local host choices coincide with probability 1/8), observed directly as 4 local-eligibility loci among 36 final reader-positive structures while all four strongest RL-U near misses still lack co-located fact modulation. Existing rate increases, extra generations, shared RNG streams, or semantic/source-specific mutation would either leave the host-independence mechanism unchanged or confound it; no existing owner can change only cross-field host covariance while preserving single-field marginals and owner/value semantics."
+      },
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
+        "engineering_version_from": "0.270.0",
+        "engineering_version_to": "0.271.0",
+        "default_enabled": false,
+        "new_namespace": "NGLK",
+        "single_parent_only": true,
+        "owner_gate_probabilities_unchanged": true,
+        "field_gate_probabilities_unchanged": true,
+        "mutation_value_streams_unchanged": true,
+        "node_expression_probability_zero_required": true,
+        "FPLA_namespace_preserved": true,
+        "edge_mutation_unlinked": true,
+        "specialized_projection_mutation_unlinked": true,
+        "full_validation_required": true,
+        "implementation_complete": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-ENTRY-ZERO-DOWNSTREAM-ATTRIBUTION-REVIEW"
+        "EVID-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation generic heredity/evolvability architecture review; no implementation admitted at entry.",
+      "result_summary": "Pending shared-runtime engineering only; no supply or Selection claim.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

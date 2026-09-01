@@ -1,0 +1,159 @@
+{
+  "admitted_mechanism_contract": {
+    "action_output_not_enabled_by_linkage": true,
+    "default_enabled": false,
+    "default_off_exact_parity_required": true,
+    "excluded_scope": [
+      "node expression mutation",
+      "edge-local mutations",
+      "recall/signal/target specialized active-path owner semantics",
+      "lifetime learned state"
+    ],
+    "feedback_plasticity_FPLA_namespace_preserved": true,
+    "field_gate_probabilities_unchanged": true,
+    "first_version_requires_fixed_node_expression": true,
+    "fitness_or_outcome_input": false,
+    "full_validation_required": true,
+    "individual_host_marginal_uniform_unchanged": true,
+    "latent_ownership": false,
+    "linked_host_selection": "one uniformly selected expressed node per child birth from isolated deterministic NGLK namespace",
+    "linked_scope": [
+      "topology uniform node-local field host choices",
+      "feedback ingress node host",
+      "feedback plasticity node-eligibility host"
+    ],
+    "mechanism_kind": "birth_mutation_linkage",
+    "mutation_value_streams_unchanged": true,
+    "name": "generic-node-local-birth-mutation-host-linkage-v1",
+    "new_linkage_namespace": "NGLK",
+    "new_semantic_owner": false,
+    "node_expression_probability_must_be_zero_when_enabled": true,
+    "only_cross_field_host_covariance_changes": true,
+    "owner_gate_probabilities_unchanged": true,
+    "second_parent_or_crossover": false,
+    "shared_runtime_version_advance_required": true,
+    "single_parent_only": true,
+    "source_or_query_semantics": false
+  },
+  "candidate_review": {
+    "cross_parent_recombination_now": {
+      "reason": "production birth ABI has one parent; adding a mate changes reproduction, genotype, lineage and SubjectVM graph correspondence simultaneously",
+      "verdict": "DEFER"
+    },
+    "generic_node_local_mutation_host_linkage": {
+      "reason": "changes only cross-field host covariance while preserving each field/owner gate, value distribution and role-neutral uniform host marginal",
+      "verdict": "ADMIT_ENGINEERING"
+    },
+    "increase_rates_or_generations": {
+      "reason": "result rescue and changes marginals rather than hereditary organization",
+      "verdict": "REJECT"
+    },
+    "keep_independent_field_hosts": {
+      "reason": "preserves maximal independence but exact matched-entry evidence shows multi-field structures become very rare at practical population scale",
+      "verdict": "BASELINE_VALID_BUT_COMPOSITIONALLY_EXPENSIVE"
+    },
+    "latent_ownership_now": {
+      "reason": "larger long-term architecture; existing-owner hereditary composition has a smaller role-neutral candidate",
+      "verdict": "DEFER"
+    },
+    "restore_shared_rng_streams": {
+      "reason": "reintroduces accidental mechanical correlation and loses namespace identifiability",
+      "verdict": "REJECT"
+    }
+  },
+  "current_inheritance": {
+    "birth_request_parent_count": 1,
+    "cross_parent_recombination_abi_present": false,
+    "dynamic_state_and_eligibility_reset": true,
+    "entity_genotype_source": "single parent row plus mutation",
+    "existing_node_field_bundle_preserved_after_formation": true,
+    "formation_hosts_independently_selected_across_mutation_families": true,
+    "node_id_template_local_stable_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "structural_arrays_inherited_together": true,
+    "subject_vm_structure_source": "single parent row then birth mutation"
+  },
+  "fresh_supply_runs": 0,
+  "implementation_shape": {
+    "accounting_required": true,
+    "avoid": "mutators independently recomputing the same unnamespaced draw or one owner secretly controlling another owner",
+    "multi_locus_or_variable_gene_count_deferred": true,
+    "preferred": "shared birth mutation context computed once in inherit_birth_rows and passed explicitly to existing mutators",
+    "specialized_projection_owners_deferred": true
+  },
+  "independent_host_geometry": {
+    "f1_expressed_nodes": 8,
+    "five_field_same_host_probability": 0.000244140625,
+    "four_field_same_host_probability": 0.001953125,
+    "three_field_same_host_probability": 0.015625,
+    "two_field_same_host_probability": 0.125,
+    "two_independent_pair_colocations_probability": 0.015625,
+    "v0454_observed_fraction_consistent_with_one_of_eight_host_scale": true,
+    "v0454_observed_reader_to_local_locus_fraction": 0.1111111111111111
+  },
+  "next_gate": {
+    "V7_authorized": false,
+    "cross_parent_recombination_admitted": false,
+    "latent_ownership_admitted": false,
+    "next_p0": "ENGINEER_GENERIC_NODE_LOCAL_BIRTH_MUTATION_HOST_LINKAGE",
+    "selection_qualification": false
+  },
+  "schema": "se-subject-vm-generic-node-gene-linkage-recombination-evolvability-review-v1",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_identity": [
+    {
+      "path": "src/se/evolution/lifecycle.py",
+      "sha256": "54649795e8d1e87bad93d93e4f02ddac0420cdecd07120eecd1f60990cbc9778"
+    },
+    {
+      "path": "src/se/runtime/state.py",
+      "sha256": "d7f13cd9fb6b82cac78893a498c70b132fb87cb8b2094c7d6ab74d96c4d55644"
+    },
+    {
+      "path": "src/se/runtime/sim.py",
+      "sha256": "d515bcb677c387b27081544924786d3973bacb5db1c67981004581e1e3ee5973"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "40475695bc46ac6dd459a5db88669e01ffb123c65daea66badfd59f1adabbf04"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "1efb74cc8da3dd134ca576b58513adfc10e0098d2942a9fcc308ed622ba17811"
+    },
+    {
+      "path": "src/se/subject_vm/lifecycle.py",
+      "sha256": "b71cc0e70570ba9dba60708edcb0639de2409e07c1a0f483b952e450a0d12078"
+    },
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "4e133beee9827dcb0649db26c7bbd5ad5b0dd6f53cb1641a7e4bd7b470678547"
+    },
+    {
+      "path": "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
+      "sha256": "d57165d67c006ac8d1e355bdd615937182cba2555f906f267de8160346a2eb31"
+    },
+    {
+      "path": "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
+      "sha256": "28e9e1712f30bb7c8ac35d61d0d93428ac0b933c508d9da86ebeb642629c3e90"
+    },
+    {
+      "path": "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
+      "sha256": "a646fbe5037e5d1174c1d8bee26714c6149ffb0d94efa48a741ac59d5471466e"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_f1v16_matched_entry_zero_downstream_review_v1/source_audit.json",
+      "sha256": "21d41dbd8608fcb33de8fc142d764315495c867c624a84c965167fbb6aa3cb90"
+    }
+  ],
+  "summary_sha256": "d47ecfacf1ac5cec12a5f0bc2d700e47304f0c2598d3ba60cec174f982c20d41"
+}

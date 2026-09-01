@@ -4686,6 +4686,18 @@
         "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-RESULT"
       ],
       "next_p0": "REVIEW_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_ALIGNMENT"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_ALIGNMENT",
+      "status": "ADMIT_DEFAULT_OFF_GENERIC_NODE_LOCAL_HOST_LINKAGE_ENGINEERING_DEFER_RECOMBINATION_OWNERSHIP_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.455_generic_structural_gene_linkage_recombination_evolvability设计审查.md",
+      "decision": "Implement the minimum role-neutral single-parent node-local birth mutation host linkage: a NGLK-namespaced uniform linked node host shared by existing uniform node-local topology, feedback-ingress and node-eligibility mutations while preserving all owner/field gates and mutation values. Keep default off and require fixed node expression. Defer cross-parent recombination and latent ownership; do not run fresh supply or Selection in the engineering unit.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW",
+        "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-ENTRY-ZERO-DOWNSTREAM-ATTRIBUTION-REVIEW"
+      ],
+      "next_p0": "ENGINEER_GENERIC_NODE_LOCAL_BIRTH_MUTATION_HOST_LINKAGE"
     }
   ]
 }
