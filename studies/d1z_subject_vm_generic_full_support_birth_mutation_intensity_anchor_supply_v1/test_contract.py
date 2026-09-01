@@ -46,10 +46,23 @@ def test_historical_parent_pair_is_deterministic():
     assert a['topology_accounting']==b['topology_accounting'] and a['feedback_ingress_accounting']==b['feedback_ingress_accounting'] and a['feedback_plasticity_accounting']==b['feedback_plasticity_accounting']
 
 
-def test_target_build_is_supply_free_and_result_root_absent_prefreeze():
-    assert not C.RESULT_ROOT.exists()
-    t=C.build_target()
+def test_frozen_target_preserves_prefreeze_contract_and_postexec_result_is_compatible():
+    import json
+    t=json.loads((HERE/'target.json').read_text(encoding='utf-8'))
+    assert t['canonical_sha256']=='60303cb53c6fcc8bb6d424bf3ab778d2b276811eac0deab9e90b0751ceafa21e'
     assert t['paired_identity_count']==6144 and t['total_fixed_birth_evaluations']==12288
     assert t['paired_contract']['phenotype_or_joint_monotonicity_required'] is False
     assert t['execution_contract']['result_root_absent_at_freeze'] is True
     assert t['selection_qualification'] is t['V7_authorized'] is False
+    if C.RESULT_ROOT.exists():
+        result_path=C.RESULT_ROOT/'result.json'
+        assert result_path.is_file()
+        result=json.loads(result_path.read_text(encoding='utf-8'))
+        assert result['target_identity']==t['canonical_sha256']
+        assert result['paired_identity_count']==6144 and result['fixed_birth_evaluations']==12288
+        assert result['simulation_runs']==result['simulation_step_calls']==0
+        assert all(
+            panel['profile_counts'][profile]['child_joint_positive']==0
+            for panel in result['panels'].values()
+            for profile in C.PROFILE_NAMES
+        )

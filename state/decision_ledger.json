@@ -4427,6 +4427,18 @@
         "EVID-SUBJECT-NN-EXISTING-GENERIC-BIRTH-MUTATION-PROFILE-FULL-SUPPORT-REVIEW"
       ],
       "next_p0": "EXECUTE_GENERIC_FULL_SUPPORT_BIRTH_MUTATION_INTENSITY_ANCHOR_SUPPLY_AUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-GENERIC-FULL-SUPPORT-BIRTH-MUTATION-INTENSITY-ANCHOR-SUPPLY-RESULT",
+      "experiment_id": "EXECUTE_GENERIC_FULL_SUPPORT_BIRTH_MUTATION_INTENSITY_ANCHOR_SUPPLY_AUDIT",
+      "status": "EXISTING_ANCHOR_ONE_BIRTH_JOINT_ZERO_COMPOSITION_GAP_REVIEW_NEXT_NO_WIDENING_SELECTION",
+      "source_doc": "docs/迭代/v0.433_generic_full_support_birth_mutation_intensity_anchor_supply结果.md",
+      "decision": "Accept the frozen zero result without rescue: ecological and standing existing-anchor full-support compositions yielded no joint children in either fresh panel, despite substantial standing owner mutations. Preserve v0.429 operator-ceiling reachability. Next perform zero-Simulation attribution on the same frozen identities to distinguish lineage-background separation/query loss/co-location scarcity before considering any rate or mechanism change. No pool widening, trace-port/source-specific motif, latent owner, Selection or V7.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-BIRTH-MUTATION-INTENSITY-ANCHOR-SUPPLY-RESULT",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-LINEAGE-GENERIC-BIRTH-MUTATION-SUPPLY-RESULT"
+      ],
+      "next_p0": "REVIEW_GENERIC_FULL_SUPPORT_INTENSITY_ANCHOR_ZERO_JOINT_COMPOSITION_GAP"
     }
   ]
 }

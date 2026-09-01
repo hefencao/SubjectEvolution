@@ -9902,6 +9902,72 @@
         "EVID-SUBJECT-NN-EXISTING-GENERIC-BIRTH-MUTATION-PROFILE-FULL-SUPPORT-REVIEW"
       ],
       "claim_boundary": "Preregistration only; no 169xxx parent structure or child supply has been read."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-BIRTH-MUTATION-INTENSITY-ANCHOR-SUPPLY-RESULT",
+      "experiment_id": "EXECUTE_GENERIC_FULL_SUPPORT_BIRTH_MUTATION_INTENSITY_ANCHOR_SUPPLY_AUDIT",
+      "evidence_class": "DEVELOPMENT_STATIC_AUDIT",
+      "status": "BOTH_EXISTING_ANCHOR_PROFILES_ZERO_JOINT_FIXED_FRESH_BUDGET_OPERATOR_CEILING_REACHABILITY_PRESERVED",
+      "source_doc": "docs/迭代/v0.433_generic_full_support_birth_mutation_intensity_anchor_supply结果.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal_static_execution_count": 1,
+      "target_identity": "60303cb53c6fcc8bb6d424bf3ab778d2b276811eac0deab9e90b0751ceafa21e",
+      "result_canonical_sha256": "a701d01b655d5204b1ca108eaa2235c96629db187bd88d166729f2096ad61540",
+      "result_file_sha256": "57329ede37b5bb4a0a3a247ad4e0beeab105cc567706849cb83150b2adffac3a",
+      "result_summary_sha256": "a904a3fb764f9ff354180daca0df2a9a6f32714d03a2c585e55e28fce17beab3",
+      "result_summary_file_sha256": "edece6db7a58bc4a48a0423118eea8e14e0103b92a08f4b52bc0774b9b1f7495",
+      "findings": {
+        "paired_identity_count": 6144,
+        "fixed_birth_evaluations": 12288,
+        "parent_query_positive": 318,
+        "parent_joint_positive": 0,
+        "ecological": {
+          "child_births": 6144,
+          "child_downstream_positive": 8,
+          "child_joint_positive": 0,
+          "child_query_positive": 1272,
+          "de_novo_joint_children": 0,
+          "feedback_ingress_mutated_births": 43,
+          "feedback_plasticity_mutated_births": 48,
+          "query_lineage_births": 1272,
+          "query_lineage_joint": 0,
+          "query_loss_children": 0,
+          "retained_joint_children": 0,
+          "topology_mutated_births": 60
+        },
+        "standing": {
+          "child_births": 6144,
+          "child_downstream_positive": 11,
+          "child_joint_positive": 0,
+          "child_query_positive": 1231,
+          "de_novo_joint_children": 0,
+          "feedback_ingress_mutated_births": 3116,
+          "feedback_plasticity_mutated_births": 3434,
+          "query_lineage_births": 1272,
+          "query_lineage_joint": 0,
+          "query_loss_children": 41,
+          "retained_joint_children": 0,
+          "topology_mutated_births": 4548
+        },
+        "both_profiles_both_panels_joint_zero": true,
+        "owner_mutation_nesting_violations": 0,
+        "operator_ceiling_sufficiency_preserved": true,
+        "pool_widening": false,
+        "selection_qualification": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.433_generic_full_support_birth_mutation_intensity_anchor_supply结果.md",
+        "docs/results/SUBJECT_NN_GENERIC_FULL_SUPPORT_BIRTH_MUTATION_INTENSITY_ANCHOR_SUPPLY.md",
+        "studies/d1z_subject_vm_generic_full_support_birth_mutation_intensity_anchor_supply_v1/result_summary.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_birth_mutation_intensity_anchor_supply_v1/result.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-BIRTH-MUTATION-INTENSITY-ANCHOR-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-LINEAGE-GENERIC-BIRTH-MUTATION-SUPPLY-RESULT"
+      ],
+      "claim_boundary": "Fixed one-birth structural supply at existing project anchors. Zero joint does not overturn maximal operator reachability and does not establish multigeneration evolutionary or Selection failure.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_birth_mutation_intensity_anchor_supply_v1"
     }
   ]
 }

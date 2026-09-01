@@ -7129,9 +7129,8 @@ def test_v0432_generic_full_support_intensity_anchor_prereg_is_frozen_before_fre
     target="studies/d1z_subject_vm_generic_full_support_birth_mutation_intensity_anchor_supply_v1/target.json"
     evid="EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-BIRTH-MUTATION-INTENSITY-ANCHOR-PREREGISTRATION"
     dec="DEC-SUBJECT-NN-GENERIC-FULL-SUPPORT-BIRTH-MUTATION-INTENSITY-ANCHOR-PREREGISTRATION"
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[nxt]
-    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==nxt
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]!=rid
+    assert nxt in experiments
     x=experiments[rid]; pr=x["protocol"]
     assert x["status"]=="PREREGISTRATION_COMPLETE_FRESH_PAIRED_EXISTING_ANCHOR_FULL_SUPPORT_TARGET_FROZEN_EXECUTION_SEPARATE"
     assert pr["simulation_runs"]==pr["simulation_step_calls"]==pr["formal_static_execution_count"]==0
@@ -7147,16 +7146,65 @@ def test_v0432_generic_full_support_intensity_anchor_prereg_is_frozen_before_fre
     assert data["profiles"]["ecological-full-support"]["feedback_plasticity"]["disable_probability"]==0.05
     assert data["paired_contract"]["ecological_owner_gate_subset_of_standing_expected"] is True and data["paired_contract"]["phenotype_or_joint_monotonicity_required"] is False
     assert data["profile_authority"]["new_probability_selected_from_current_outcome"] is False
+    import subprocess
     for item in data["source_identity"]:
-        assert hashlib.sha256((ROOT/item["path"]).read_bytes()).hexdigest()==item["sha256"]
+        frozen=subprocess.check_output(["git","show",f"58eb70e6:{item['path']}"],cwd=ROOT)
+        assert hashlib.sha256(frozen).hexdigest()==item["sha256"]
     assert pr["result_root_present_at_freeze"] is False
     ev=evidence[evid]; de=decisions[dec]
     assert ev["status"]=="FRESH_169XXX_PAIRED_EXISTING_ANCHOR_FULL_SUPPORT_TARGET_FROZEN_ZERO_EXECUTION"
     assert ev["findings"]["new_probability_selected_from_current_outcome"] is ev["findings"]["phenotype_monotonicity_assumed"] is False
     assert de["status"]=="PAIRED_EXISTING_ANCHOR_FULL_SUPPORT_TARGET_FROZEN_EXECUTION_SEPARATE_NO_SELECTION" and de["next_p0"]==nxt
     nx=experiments[nxt]
-    assert nx["status"]=="PENDING_SINGLE_USE_PAIRED_GENERIC_FULL_SUPPORT_INTENSITY_ANCHOR_STATIC_AUDIT" and nx["protocol"]["fixed_birth_evaluations"]==12288
-    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
-    assert issue["status"]=="ACTIVE_GENERIC_FULL_SUPPORT_INTENSITY_ANCHOR_PREREG_FROZEN_EXECUTION_NEXT" and issue["next_experiment_ids"]==[nxt]
+    assert nx["status"] in {"PENDING_SINGLE_USE_PAIRED_GENERIC_FULL_SUPPORT_INTENSITY_ANCHOR_STATIC_AUDIT","COMPLETE_ZERO_SIM_ECOLOGICAL_AND_STANDING_JOINT_ZERO_EXISTING_ANCHOR_COMPOSITION_SUPPLY_GAP"} and nx["protocol"]["fixed_birth_evaluations"]==12288
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
-    assert sum(1 for _ in status.splitlines())<160 and "v0.432" in status and "12288" in status
+    assert sum(1 for _ in status.splitlines())<160
+
+
+def test_v0433_existing_anchor_full_support_supply_is_zero_joint_without_overturning_operator_ceiling() -> None:
+    import hashlib
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="EXECUTE_GENERIC_FULL_SUPPORT_BIRTH_MUTATION_INTENSITY_ANCHOR_SUPPLY_AUDIT"
+    review="REVIEW_GENERIC_FULL_SUPPORT_INTENSITY_ANCHOR_ZERO_JOINT_COMPOSITION_GAP"
+    source="docs/迭代/v0.433_generic_full_support_birth_mutation_intensity_anchor_supply结果.md"
+    summary="studies/d1z_subject_vm_generic_full_support_birth_mutation_intensity_anchor_supply_v1/result_summary.json"
+    evid="EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-BIRTH-MUTATION-INTENSITY-ANCHOR-SUPPLY-RESULT"
+    dec="DEC-SUBJECT-NN-GENERIC-FULL-SUPPORT-BIRTH-MUTATION-INTENSITY-ANCHOR-SUPPLY-RESULT"
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[review]
+    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==review
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="COMPLETE_ZERO_SIM_ECOLOGICAL_AND_STANDING_JOINT_ZERO_EXISTING_ANCHOR_COMPOSITION_SUPPLY_GAP"
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["formal_static_execution_count"]==1
+    assert pr["source_commit"]=="58eb70e6" and pr["preexecution_target_exact"] is pr["preexecution_source_identity_exact"] is pr["preexecution_result_root_absent"] is True
+    assert pr["paired_identity_count"]==6144 and pr["fixed_birth_evaluations"]==12288
+    assert pr["both_profiles_both_panels_joint_zero"] is True and pr["owner_mutation_nesting_violations"]==0
+    assert pr["no_pool_widening_or_replacement"] is pr["operator_ceiling_sufficiency_preserved"] is True
+    assert pr["ecological_or_standing_supply_qualification"] is pr["selection_qualification"] is pr["V7_authorized"] is False
+    sm=_json(summary)
+    assert sm["summary_sha256"]==pr["result_summary_sha256"] and hashlib.sha256((ROOT/summary).read_bytes()).hexdigest()==pr["result_summary_file_sha256"]
+    assert sm["paired_identity_count"]==6144 and sm["fixed_birth_evaluations"]==12288 and sm["both_profiles_both_panels_joint_zero"] is True
+    eco=sm["totals"]["ecological-full-support"]; stand=sm["totals"]["standing-full-support"]
+    assert (eco["query_lineage_births"],eco["query_loss_children"],eco["child_downstream_positive"],eco["child_joint_positive"])==(1272,0,8,0)
+    assert (eco["topology_mutated_births"],eco["feedback_ingress_mutated_births"],eco["feedback_plasticity_mutated_births"])==(60,43,48)
+    assert (stand["query_lineage_births"],stand["query_loss_children"],stand["child_downstream_positive"],stand["child_joint_positive"])==(1272,41,11,0)
+    assert (stand["topology_mutated_births"],stand["feedback_ingress_mutated_births"],stand["feedback_plasticity_mutated_births"])==(4548,3116,3434)
+    assert sm["owner_mutation_nesting_violations"]==0 and sm["operator_ceiling_sufficiency_preserved"] is True and sm["pool_widening"] is False
+    ev=evidence[evid]; de=decisions[dec]
+    assert ev["status"]=="BOTH_EXISTING_ANCHOR_PROFILES_ZERO_JOINT_FIXED_FRESH_BUDGET_OPERATOR_CEILING_REACHABILITY_PRESERVED"
+    assert ev["findings"]["operator_ceiling_sufficiency_preserved"] is True and ev["findings"]["pool_widening"] is ev["findings"]["selection_qualification"] is False
+    assert de["status"]=="EXISTING_ANCHOR_ONE_BIRTH_JOINT_ZERO_COMPOSITION_GAP_REVIEW_NEXT_NO_WIDENING_SELECTION" and de["next_p0"]==review
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    nxt=experiments[review]
+    assert nxt["status"]=="PENDING_ZERO_SIM_EXISTING_ANCHOR_ZERO_JOINT_COMPOSITION_GAP_REVIEW"
+    assert nxt["protocol"]["simulation_runs"]==nxt["protocol"]["simulation_step_calls"]==nxt["protocol"]["fresh_supply_runs"]==0
+    assert nxt["protocol"]["frozen_identity_replay_only"] is True and nxt["protocol"]["owner_ablation_authorized"] is nxt["protocol"]["new_probability_choice_allowed"] is False
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
+    assert issue["status"]=="ACTIVE_EXISTING_ANCHOR_ZERO_JOINT_COMPOSITION_GAP_REVIEW_NEXT" and issue["next_experiment_ids"]==[review]
+    status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+    assert sum(1 for _ in status.splitlines())<160 and "v0.433" in status and "4548/3116/3434" in status

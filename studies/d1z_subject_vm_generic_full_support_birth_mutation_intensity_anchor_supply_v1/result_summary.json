@@ -1,0 +1,151 @@
+{
+  "V7_authorized": false,
+  "both_profiles_both_panels_joint_zero": true,
+  "claim_boundary": "Fixed fresh paired one-birth structural supply under existing project intensity/field anchors. Zero joint does not overturn v0.429 operator-ceiling reachability and does not estimate multigeneration Selection.",
+  "ecological_or_standing_supply_qualification": false,
+  "fixed_birth_evaluations": 12288,
+  "operator_ceiling_sufficiency_preserved": true,
+  "owner_mutation_nesting_violations": 0,
+  "paired_identity_count": 6144,
+  "panels": {
+    "P1": {
+      "identity_structure_digest": "fa79f3b37b3156f2d95552d9a97c7c70b0f7e1ac4f657199645ba40ce43173ff",
+      "paired_counts": {
+        "both_nonjoint": 616,
+        "eco_joint_standing_joint": 0,
+        "eco_joint_standing_nonjoint": 0,
+        "eco_nonjoint_standing_joint": 0,
+        "owner_gate_nesting_violations": 0,
+        "query_lineage_parent_downstream_negative_births": 616
+      },
+      "parent_counts": {
+        "parent_downstream_positive": 1,
+        "parent_joint_positive": 0,
+        "parent_query_positive": 154,
+        "parent_structures": 768
+      },
+      "profile_counts": {
+        "ecological-full-support": {
+          "child_births": 3072,
+          "child_downstream_positive": 4,
+          "child_joint_positive": 0,
+          "child_query_positive": 616,
+          "de_novo_joint_children": 0,
+          "feedback_ingress_mutated_births": 25,
+          "feedback_plasticity_mutated_births": 27,
+          "query_lineage_births": 616,
+          "query_lineage_joint": 0,
+          "query_loss_children": 0,
+          "retained_joint_children": 0,
+          "topology_mutated_births": 32
+        },
+        "standing-full-support": {
+          "child_births": 3072,
+          "child_downstream_positive": 4,
+          "child_joint_positive": 0,
+          "child_query_positive": 594,
+          "de_novo_joint_children": 0,
+          "feedback_ingress_mutated_births": 1555,
+          "feedback_plasticity_mutated_births": 1719,
+          "query_lineage_births": 616,
+          "query_lineage_joint": 0,
+          "query_loss_children": 22,
+          "retained_joint_children": 0,
+          "topology_mutated_births": 2259
+        }
+      }
+    },
+    "P2": {
+      "identity_structure_digest": "3ddcc8dd4585471451a5b0e8659413eb093a6c96f353069dc2465f922a39aa9b",
+      "paired_counts": {
+        "both_nonjoint": 656,
+        "eco_joint_standing_joint": 0,
+        "eco_joint_standing_nonjoint": 0,
+        "eco_nonjoint_standing_joint": 0,
+        "owner_gate_nesting_violations": 0,
+        "query_lineage_parent_downstream_negative_births": 656
+      },
+      "parent_counts": {
+        "parent_downstream_positive": 1,
+        "parent_joint_positive": 0,
+        "parent_query_positive": 164,
+        "parent_structures": 768
+      },
+      "profile_counts": {
+        "ecological-full-support": {
+          "child_births": 3072,
+          "child_downstream_positive": 4,
+          "child_joint_positive": 0,
+          "child_query_positive": 656,
+          "de_novo_joint_children": 0,
+          "feedback_ingress_mutated_births": 18,
+          "feedback_plasticity_mutated_births": 21,
+          "query_lineage_births": 656,
+          "query_lineage_joint": 0,
+          "query_loss_children": 0,
+          "retained_joint_children": 0,
+          "topology_mutated_births": 28
+        },
+        "standing-full-support": {
+          "child_births": 3072,
+          "child_downstream_positive": 7,
+          "child_joint_positive": 0,
+          "child_query_positive": 637,
+          "de_novo_joint_children": 0,
+          "feedback_ingress_mutated_births": 1561,
+          "feedback_plasticity_mutated_births": 1715,
+          "query_lineage_births": 656,
+          "query_lineage_joint": 0,
+          "query_loss_children": 19,
+          "retained_joint_children": 0,
+          "topology_mutated_births": 2289
+        }
+      }
+    }
+  },
+  "pool_widening": false,
+  "result_canonical_sha256": "a701d01b655d5204b1ca108eaa2235c96629db187bd88d166729f2096ad61540",
+  "result_file_sha256": "57329ede37b5bb4a0a3a247ad4e0beeab105cc567706849cb83150b2adffac3a",
+  "schema": "se-subject-vm-generic-full-support-birth-intensity-anchor-summary-v1",
+  "selection_qualification": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "summary_sha256": "a904a3fb764f9ff354180daca0df2a9a6f32714d03a2c585e55e28fce17beab3",
+  "target_identity": "60303cb53c6fcc8bb6d424bf3ab778d2b276811eac0deab9e90b0751ceafa21e",
+  "totals": {
+    "ecological-full-support": {
+      "child_births": 6144,
+      "child_downstream_positive": 8,
+      "child_joint_positive": 0,
+      "child_query_positive": 1272,
+      "de_novo_joint_children": 0,
+      "feedback_ingress_mutated_births": 43,
+      "feedback_plasticity_mutated_births": 48,
+      "query_lineage_births": 1272,
+      "query_lineage_joint": 0,
+      "query_loss_children": 0,
+      "retained_joint_children": 0,
+      "topology_mutated_births": 60
+    },
+    "parents": {
+      "parent_downstream_positive": 2,
+      "parent_joint_positive": 0,
+      "parent_query_positive": 318,
+      "parent_structures": 1536
+    },
+    "standing-full-support": {
+      "child_births": 6144,
+      "child_downstream_positive": 11,
+      "child_joint_positive": 0,
+      "child_query_positive": 1231,
+      "de_novo_joint_children": 0,
+      "feedback_ingress_mutated_births": 3116,
+      "feedback_plasticity_mutated_births": 3434,
+      "query_lineage_births": 1272,
+      "query_lineage_joint": 0,
+      "query_loss_children": 41,
+      "retained_joint_children": 0,
+      "topology_mutated_births": 4548
+    }
+  }
+}
