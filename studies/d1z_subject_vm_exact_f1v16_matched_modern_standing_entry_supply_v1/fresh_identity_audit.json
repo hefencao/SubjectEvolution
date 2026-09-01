@@ -1,0 +1,21 @@
+{
+  "schema": "se-subject-vm-exact-f1v16-matched-standing-entry-fresh-identity-audit-v1",
+  "selected_family": "179xxx",
+  "selected_sources": [179101, 179105, 179109, 179113, 179117, 179121, 179125, 179129],
+  "source_spacing": 4,
+  "source_git_exact_token_hits": 0,
+  "source_external_exact_token_hits": 0,
+  "generation_bases": [179102,179103,179104,179106,179107,179108,179110,179111,179112,179114,179115,179116,179118,179119,179120,179122,179123,179124,179126,179127,179128,179130,179131,179132],
+  "generation_windows_overlap": false,
+  "donors_per_source": 256,
+  "replacement_generations": 3,
+  "descendant_entity_identity_count": 6144,
+  "descendant_subject_identity_count": 6144,
+  "descendant_entity_git_exact_token_hits": 0,
+  "descendant_entity_external_exact_token_hits": 0,
+  "descendant_subject_git_exact_token_hits": 0,
+  "descendant_subject_external_exact_token_hits": 0,
+  "fresh_structure_supply_read_during_audit": false,
+  "fresh_mutation_supply_read_during_audit": false,
+  "audit_head": "53b21fca"
+}

@@ -10631,6 +10631,42 @@
         "EVID-SUBJECT-NN-MODERN-F1-CARRIER-PRESERVING-STANDING-BOOTSTRAP-SUPPLY-RESULT"
       ],
       "claim_boundary": "Posthoc exact frozen-identity/source review only. v0.449/v0.450 remain valid as independent standing-mutation supply observations, but are not an exact F1-v16 matched Selection-entry prevalence/distribution audit. No new mechanism, Selection or V7 claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-PREREGISTRATION",
+      "status": "FRESH_179XXX_EXACT_F1V16_MATCHED_STANDING_ENTRY_TARGET_FROZEN_ZERO_FRESH_SUPPLY_READ",
+      "evidence_class": "PREREGISTRATION",
+      "source_doc": "docs/迭代/v0.452_exact_f1v16_matched_modern_standing_entry_supply预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "fresh_sources": [
+          179101,
+          179105,
+          179109,
+          179113,
+          179117,
+          179121,
+          179125,
+          179129
+        ],
+        "source_count": 8,
+        "physical_founders_per_source": 512,
+        "standing_donors_per_source": 256,
+        "matched_mates_per_source": 256,
+        "replacement_generations": 3,
+        "fixed_standing_mutation_births": 6144,
+        "independent_final_structures": 2048,
+        "physical_matched_lineages": 4096,
+        "target_identity": "b5dc7c9190ce61c097ad3e7d110b0b1a6c3d6c5c46755be90a65e7ce96c4b0d5",
+        "target_file_sha256": "0b625dc271b00075029a0ff744e6bddda2cdf8c12c1e7c6078f1bdf8ecbc9fb4",
+        "source_identity_count": 19,
+        "fresh_structure_supply_reads": 0,
+        "fresh_mutation_supply_reads": 0,
+        "selection_qualification": false,
+        "V7_authorized": false
+      }
     }
   ]
 }

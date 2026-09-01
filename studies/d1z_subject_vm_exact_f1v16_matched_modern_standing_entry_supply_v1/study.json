@@ -1,0 +1,13 @@
+{
+  "schema": "se-subject-vm-exact-f1v16-matched-modern-standing-entry-study-v1",
+  "source_count": 8,
+  "physical_founders_per_source": 512,
+  "standing_donors_per_source": 256,
+  "matched_mates_per_source": 256,
+  "replacement_generations": 3,
+  "fixed_standing_mutation_births": 6144,
+  "independent_final_structures": 2048,
+  "physical_matched_lineages": 4096,
+  "simulation_runs": 0,
+  "selection_parent_choice": false
+}

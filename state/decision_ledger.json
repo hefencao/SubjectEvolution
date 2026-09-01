@@ -4652,6 +4652,16 @@
         "EVID-SUBJECT-NN-MODERN-F1-CARRIER-PRESERVING-STANDING-BOOTSTRAP-SUPPLY-RESULT"
       ],
       "next_p0": "PREREGISTER_FRESH_EXACT_F1V16_MATCHED_MODERN_SUBJECT_VM_STANDING_ENTRY_SUPPLY_AUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-PREREGISTRATION",
+      "status": "EXACT_F1V16_MATCHED_STANDING_ENTRY_TARGET_FROZEN_EXECUTION_SEPARATE_SELECTION_HOLD",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-PREREGISTRATION"
+      ],
+      "source_doc": "docs/迭代/v0.452_exact_f1v16_matched_modern_standing_entry_supply预注册.md",
+      "decision": "Execute the frozen 179xxx exact matched-entry audit once: 256 donors/source receive standing mutation for three generations, final structures exact-copy to mates, and only 2048 donors count as independent structural repeats.",
+      "next_p0": "EXECUTE_FRESH_EXACT_F1V16_MATCHED_MODERN_SUBJECT_VM_STANDING_ENTRY_SUPPLY_AUDIT"
     }
   ]
 }

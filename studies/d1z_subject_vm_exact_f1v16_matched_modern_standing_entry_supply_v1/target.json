@@ -1,0 +1,204 @@
+{
+  "budget_authority": {
+    "selected_from_fresh_outcome": false,
+    "selected_from_v0450_positive_rate": false,
+    "source": "actual F1-v16 matched founder mechanics; not v0.450 positive rate"
+  },
+  "canonical_sha256": "b5dc7c9190ce61c097ad3e7d110b0b1a6c3d6c5c46755be90a65e7ce96c4b0d5",
+  "classifier": {
+    "generation_1_2_process_sidecar_only": true,
+    "primary_estimand": "generation-3 joint count/prevalence across 2048 independent donor structures; matched mates are copy sidecar only",
+    "query_ports": [
+      20
+    ],
+    "schema": "static-source-recall-query-capable-causal-writer-future-readback-v2"
+  },
+  "entry_mechanics": {
+    "final_structure_exact_copy_donor_to_mate": true,
+    "mates_count_as_independent_structural_repeats": false,
+    "ordered_pairing": "donors=ordered[0::2], mates=ordered[1::2]",
+    "standing_generated_on_donors_only": true
+  },
+  "evidence_class": "PREREGISTRATION",
+  "execution_contract": {
+    "all_sources_all_donors_all_three_generations": true,
+    "fitness_or_selection_parent_choice": false,
+    "formal_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_exact_f1v16_matched_modern_standing_entry_supply_v1",
+    "formal_result_root_must_be_absent_before_execution": true,
+    "generation4": false,
+    "pool_widening": false,
+    "run_until_positive": false,
+    "simulation_runs": 0,
+    "simulation_step_calls": 0
+  },
+  "fixed_standing_mutation_births": 6144,
+  "fresh_identity_audit": {
+    "audit_head": "53b21fca",
+    "descendant_entity_external_exact_token_hits": 0,
+    "descendant_entity_git_exact_token_hits": 0,
+    "descendant_entity_identity_count": 6144,
+    "descendant_subject_external_exact_token_hits": 0,
+    "descendant_subject_git_exact_token_hits": 0,
+    "descendant_subject_identity_count": 6144,
+    "donors_per_source": 256,
+    "fresh_mutation_supply_read_during_audit": false,
+    "fresh_structure_supply_read_during_audit": false,
+    "generation_bases": [
+      179102,
+      179103,
+      179104,
+      179106,
+      179107,
+      179108,
+      179110,
+      179111,
+      179112,
+      179114,
+      179115,
+      179116,
+      179118,
+      179119,
+      179120,
+      179122,
+      179123,
+      179124,
+      179126,
+      179127,
+      179128,
+      179130,
+      179131,
+      179132
+    ],
+    "generation_windows_overlap": false,
+    "replacement_generations": 3,
+    "schema": "se-subject-vm-exact-f1v16-matched-standing-entry-fresh-identity-audit-v1",
+    "selected_family": "179xxx",
+    "selected_sources": [
+      179101,
+      179105,
+      179109,
+      179113,
+      179117,
+      179121,
+      179125,
+      179129
+    ],
+    "source_external_exact_token_hits": 0,
+    "source_git_exact_token_hits": 0,
+    "source_spacing": 4
+  },
+  "independent_final_structures": 2048,
+  "matched_mates_per_source": 256,
+  "parent_experiment_id": "REVIEW_MODERN_F1_STANDING_BOOTSTRAP_ZERO_JOINT_COLOCATION_SOURCE_FIRST",
+  "physical_founders_per_source": 512,
+  "physical_matched_lineages": 4096,
+  "replacement_generations": 3,
+  "runtime_version": "0.270.0",
+  "schema": "se-subject-vm-exact-f1v16-matched-modern-standing-entry-target-v1",
+  "source_count": 8,
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.452_exact_f1v16_matched_modern_standing_entry_supply预注册.md",
+      "sha256": "106012e9011bd6a25b7925368011fa316cf58b97441d5a12c95a984e998cf054"
+    },
+    {
+      "path": "docs/迭代/v0.451_modern_f1_standing_zero_joint_colocation_and_entry_identifiability_source-first审查.md",
+      "sha256": "cfe6a0aabb3271b1c6c9dc30cdf078aa35a150c4c608cb885403350d49842c10"
+    },
+    {
+      "path": "studies/d1z_subject_vm_modern_f1_standing_bootstrap_zero_joint_colocation_review_v1/source_audit.json",
+      "sha256": "813df39908e8709ab52515f3023310045bd7faef44846f34eea16669814467ff"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_f1v16_matched_modern_standing_entry_supply_v1/README.md",
+      "sha256": "a799d9bd6193ce02dc596647673a3a0e11d2ef234609f8e1a82311ef87ae12db"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_f1v16_matched_modern_standing_entry_supply_v1/fresh_identity_audit.json",
+      "sha256": "0c6618946e2976b30638d4e14e2f17f6f9bd130c5fd127204ffce462ebfb1475"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_f1v16_matched_modern_standing_entry_supply_v1/study.json",
+      "sha256": "c593c617288fc3f6ad17aaffe436ddc6ffe538ed267527a657e0230f5cbd7073"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_f1v16_matched_modern_standing_entry_supply_v1/contract.py",
+      "sha256": "bd6eace44bb6621ea63800d49cc55ce4db9195a2ce699d4205eb287e09f2bbb5"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_f1v16_matched_modern_standing_entry_supply_v1/run_static_audit.py",
+      "sha256": "2c69fd0bc58442a95c97de026ccb3b00994f86e19b5bb300c97b5b1a45769dae"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_f1v16_matched_modern_standing_entry_supply_v1/test_contract.py",
+      "sha256": "ae387c1673fca233efe114adabc4c3cafb7822e434a2af11d0f9acc312c0c12b"
+    },
+    {
+      "path": "src/se/experiments/catalytic_feedback_network_incubation_f1.py",
+      "sha256": "09d52c9a7011f42824e752cfe90a623bb3d6ff2da134fe232e28fbe98f9450e4"
+    },
+    {
+      "path": "src/se/experiments/catalytic_feedback_network_incubation_f1_within_world_selection.py",
+      "sha256": "df9aeb37cb121c1ae9b50449473140f2356def8d67f2d1c297e956f6f8121518"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_feedback_mixing_standing_variation.py",
+      "sha256": "c251e11da99e4622d83311724700ecc4a78bde9a8ab1ec91ba7fff35e152c386"
+    },
+    {
+      "path": "studies/d1z_subject_vm_modern_f1_ecology_config_composition_review_v1/contract.py",
+      "sha256": "008fdc6924a5b4f2f06c079cff1912f49c9fc8ed3449abbc26db28de8d461309"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_query_capable_static_preconditioned_mediation_v2/contract.py",
+      "sha256": "5134b203824367193bf1309cdff8ff423c8c45fa4c433f67fdbaff3ab40ed793"
+    },
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "4e133beee9827dcb0649db26c7bbd5ad5b0dd6f53cb1641a7e4bd7b470678547"
+    },
+    {
+      "path": "src/se/subject_vm/lifecycle.py",
+      "sha256": "b71cc0e70570ba9dba60708edcb0639de2409e07c1a0f483b952e450a0d12078"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "40475695bc46ac6dd459a5db88669e01ffb123c65daea66badfd59f1adabbf04"
+    },
+    {
+      "path": "src/se/subjects/graph.py",
+      "sha256": "62081bbfe6a88ae43dce03d065ce81ae1106c746b0a915372866bbf0d5411f1d"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "81dd6df1fc3cb6834a911ff7d5aa2c716c8b88a74b1af68396f2b11181304bd6"
+    }
+  ],
+  "sources": [
+    179101,
+    179105,
+    179109,
+    179113,
+    179117,
+    179121,
+    179125,
+    179129
+  ],
+  "standing_donors_per_source": 256,
+  "standing_profile": {
+    "edge_eligibility_probability": 0.5,
+    "edge_expression_probability": 0.0,
+    "edge_parameter_probability": 0.65,
+    "edge_routing_probability": 0.65,
+    "feedback_ingress_owner_probability": 0.75,
+    "node_eligibility_probability": 0.5,
+    "node_expression_probability": 0.0,
+    "node_input_probability": 0.65,
+    "node_modulation_probability": 0.65,
+    "node_output_probability": 0.0,
+    "node_trace_probability": 0.65,
+    "plasticity_owner_probability": 0.75,
+    "topology_owner_probability": 0.75
+  },
+  "study_id": "SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-V1"
+}
