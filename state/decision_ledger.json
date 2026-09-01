@@ -4392,6 +4392,18 @@
         "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-LINEAGE-GENERIC-BIRTH-MUTATION-SUPPLY-PREREGISTRATION"
       ],
       "next_p0": "REVIEW_SOURCE_RECALL_MATCH_DE_NOVO_GENERIC_BIRTH_OPERATOR_ATTRIBUTION"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-DE-NOVO-GENERIC-BIRTH-OPERATOR-ATTRIBUTION-REVIEW",
+      "experiment_id": "REVIEW_SOURCE_RECALL_MATCH_DE_NOVO_GENERIC_BIRTH_OPERATOR_ATTRIBUTION",
+      "status": "MULTIPLE_GENERIC_COMPLETION_PATHS_EXIST_REVIEW_EXISTING_FULL_SUPPORT_PROFILES_NEXT_NO_MOTIF_SELECTION",
+      "source_doc": "docs/迭代/v0.430_source_recall_match_de_novo_generic_birth_operator_attribution_source-first审查.md",
+      "decision": "Do not admit a source-recall-specific correlated motif or trace retarget mechanism: four hash-exact formal positives complete the joint through different combinations of existing generic input/output/topology/feedback/modulation/eligibility fields. Before selecting new mutation rates, audit already-used repository profiles for nonzero support over all realized field families; if none exists, preregister a generic intensity sweep.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-DE-NOVO-GENERIC-BIRTH-OPERATOR-ATTRIBUTION-REVIEW",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-LINEAGE-GENERIC-BIRTH-MUTATION-SUPPLY-RESULT"
+      ],
+      "next_p0": "REVIEW_EXISTING_GENERIC_BIRTH_MUTATION_PROFILES_FOR_FULL_SUPPORT_AFTER_OPERATOR_ATTRIBUTION"
     }
   ]
 }

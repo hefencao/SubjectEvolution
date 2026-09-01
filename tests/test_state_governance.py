@@ -6973,7 +6973,6 @@ def test_v0429_generic_one_birth_operator_supply_produces_de_novo_joint_in_both_
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
     evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
     decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
-    hypotheses=_json("state/hypothesis_ledger.json")
     rid="EXECUTE_SOURCE_RECALL_MATCH_QUERY_POSITIVE_LINEAGE_GENERIC_COMBINED_BIRTH_MUTATION_SUPPLY_AUDIT"
     review="REVIEW_SOURCE_RECALL_MATCH_DE_NOVO_GENERIC_BIRTH_OPERATOR_ATTRIBUTION"
     source="docs/迭代/v0.429_source_recall_match_query_lineage_generic_birth_mutation_supply结果.md"
@@ -6981,11 +6980,11 @@ def test_v0429_generic_one_birth_operator_supply_produces_de_novo_joint_in_both_
     evid="EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-LINEAGE-GENERIC-BIRTH-MUTATION-SUPPLY-RESULT"
     dec="DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-LINEAGE-GENERIC-BIRTH-MUTATION-SUPPLY-RESULT"
 
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[review]
-    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==review
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]!=rid
+    assert review in experiments
     x=experiments[rid]; pr=x["protocol"]
     assert x["status"]=="COMPLETE_ZERO_SIM_GENERIC_ONE_BIRTH_OPERATOR_REACHABILITY_DE_NOVO_JOINT_BOTH_PANELS" and x["new_mechanism"] is False
+    assert x["next_experiment_ids"]==[review]
     assert pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["formal_static_execution_count"]==1
     assert pr["source_commit"]=="2be7c007" and pr["preexecution_worktree_clean"] is pr["preexecution_target_exact"] is pr["preexecution_source_identity_exact"] is pr["preexecution_result_root_absent"] is True
     assert pr["result_canonical_sha256"]=="bf6eaf2de2aec6344d6d7b683cf8e57e3f7a24dc67b87cc7230c2c3ac008afd6"
@@ -7010,9 +7009,61 @@ def test_v0429_generic_one_birth_operator_supply_produces_de_novo_joint_in_both_
     assert ev["findings"]["generic_operator_reachability_supported"] is True and ev["findings"]["ecological_mutation_incidence_estimated"] is False
     assert de["status"]=="GENERIC_ONE_BIRTH_OPERATOR_REACHABILITY_SUPPORTED_ATTRIBUTION_REVIEW_NEXT_NO_SELECTION" and de["next_p0"]==review
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
-    nxt=experiments[review]
-    assert nxt["status"]=="PENDING_ZERO_SIM_DE_NOVO_GENERIC_BIRTH_OPERATOR_ATTRIBUTION_REVIEW" and nxt["protocol"]["formal_positive_descriptor_count"]==4
-    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
-    assert issue["status"]=="ACTIVE_GENERIC_ONE_BIRTH_OPERATOR_REACHABILITY_SUPPORTED_ATTRIBUTION_REVIEW_NEXT" and issue["next_experiment_ids"]==[review]
+    assert experiments[review]["status"] in {
+        "PENDING_ZERO_SIM_DE_NOVO_GENERIC_BIRTH_OPERATOR_ATTRIBUTION_REVIEW",
+        "COMPLETE_ZERO_SIM_FOUR_HASH_EXACT_POSITIVES_MULTIPLE_GENERIC_COMPLETION_PATTERNS_NO_MOTIF_ADMISSION",
+    }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
-    assert sum(1 for _ in status.splitlines())<160 and "v0.429" in status and "4/1332" in status
+    assert sum(1 for _ in status.splitlines())<160
+
+
+def test_v0430_operator_attribution_finds_multiple_generic_completion_patterns_without_motif_admission() -> None:
+    import hashlib
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="REVIEW_SOURCE_RECALL_MATCH_DE_NOVO_GENERIC_BIRTH_OPERATOR_ATTRIBUTION"
+    next_id="REVIEW_EXISTING_GENERIC_BIRTH_MUTATION_PROFILES_FOR_FULL_SUPPORT_AFTER_OPERATOR_ATTRIBUTION"
+    source="docs/迭代/v0.430_source_recall_match_de_novo_generic_birth_operator_attribution_source-first审查.md"
+    attr="studies/d1z_subject_vm_source_recall_match_query_lineage_generic_birth_mutation_supply_v1/posthoc_operator_attribution_summary.json"
+    evid="EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-DE-NOVO-GENERIC-BIRTH-OPERATOR-ATTRIBUTION-REVIEW"
+    dec="DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-DE-NOVO-GENERIC-BIRTH-OPERATOR-ATTRIBUTION-REVIEW"
+
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[next_id]
+    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==next_id
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="COMPLETE_ZERO_SIM_FOUR_HASH_EXACT_POSITIVES_MULTIPLE_GENERIC_COMPLETION_PATTERNS_NO_MOTIF_ADMISSION" and x["new_mechanism"] is False
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==0
+    assert pr["formal_positive_descriptor_count"]==pr["hash_verified_replay_count"]==4
+    assert pr["new_random_supply_runs"]==pr["mutation_owner_counterfactual_runs"]==0 and pr["mutation_owner_counterfactuals_authorized"] is False
+    assert pr["distinct_completion_patterns_observed"]==4 and pr["source_specific_motif_required_by_observation"] is False
+    assert pr["trace_projection_mutation_admitted"] is pr["selection_qualification"] is pr["V7_authorized"] is False
+    data=_json(attr)
+    assert data["summary_sha256"]==pr["attribution_summary_sha256"] and hashlib.sha256((ROOT/attr).read_bytes()).hexdigest()==pr["attribution_summary_file_sha256"]
+    assert data["formal_positive_count"]==data["hash_verified_replay_count"]==4 and data["new_random_supply_runs"]==data["mutation_owner_counterfactual_runs"]==0
+    assert len(data["records"])==4 and all(item["owner_causal_necessity_claimed"] is False for item in data["records"])
+    keys={(item["parent_seed"],item["parent_row"],item["child_ordinal"]) for item in data["records"]}
+    assert keys=={(164111,6,2),(164119,2,0),(164159,18,1),(164161,21,2)}
+    bykey={(item["parent_seed"],item["parent_row"],item["child_ordinal"]):item for item in data["records"]}
+    assert bykey[(164119,2,0)]["parent_axis"]["fact_mod"] is False and bykey[(164119,2,0)]["child_axis"]["fact_mod"] is True
+    assert bykey[(164159,18,1)]["parent_axis"]["match_readers"]==[] and bykey[(164159,18,1)]["child_axis"]["match_readers"]==[2]
+    assert bykey[(164159,18,1)]["key_generic_field_changes"]["node_input_port"][0]=={"index":2,"parent":-1,"child":357}
+    assert bykey[(164161,21,2)]["key_generic_field_changes"]["node_output_port"][0]=={"index":9,"parent":-1,"child":6}
+
+    ev=evidence[evid]; de=decisions[dec]
+    assert ev["status"]=="FOUR_HASH_EXACT_DE_NOVO_POSITIVES_SHOW_MULTIPLE_GENERIC_COMPLETION_PATTERNS_NO_SINGLE_MOTIF_REQUIRED"
+    assert ev["findings"]["source_specific_correlated_motif_required"] is False and ev["findings"]["generic_field_composition_supported"] is True and ev["findings"]["owner_causal_necessity_established"] is False
+    assert de["status"]=="MULTIPLE_GENERIC_COMPLETION_PATHS_EXIST_REVIEW_EXISTING_FULL_SUPPORT_PROFILES_NEXT_NO_MOTIF_SELECTION" and de["next_p0"]==next_id
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    nxt=experiments[next_id]
+    assert nxt["status"]=="PENDING_ZERO_SIM_EXISTING_GENERIC_MUTATION_PROFILE_FULL_SUPPORT_REVIEW"
+    assert nxt["protocol"]["existing_profiles_only"] is True and nxt["protocol"]["new_mutation_probability_choice_allowed"] is False
+    assert nxt["protocol"]["full_support_required_fields"]==["node_input","node_output_or_edge_topology","feedback_ingress","node_modulation","node_or_edge_eligibility"]
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
+    assert issue["status"]=="ACTIVE_MULTIPLE_GENERIC_COMPLETION_PATHS_EXIST_PROFILE_FULL_SUPPORT_REVIEW_NEXT" and issue["next_experiment_ids"]==[next_id]
+    status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+    assert sum(1 for _ in status.splitlines())<160 and "v0.430" in status and next_id in status

@@ -9805,6 +9805,38 @@
       ],
       "claim_boundary": "Supports namespace-clean maximal-generic one-birth structural reachability only. Does not estimate ecological mutation rate, natural world mediation, fitness enrichment, Selection or V7.",
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_source_recall_match_query_lineage_generic_birth_mutation_supply_v1"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-DE-NOVO-GENERIC-BIRTH-OPERATOR-ATTRIBUTION-REVIEW",
+      "experiment_id": "REVIEW_SOURCE_RECALL_MATCH_DE_NOVO_GENERIC_BIRTH_OPERATOR_ATTRIBUTION",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "FOUR_HASH_EXACT_DE_NOVO_POSITIVES_SHOW_MULTIPLE_GENERIC_COMPLETION_PATTERNS_NO_SINGLE_MOTIF_REQUIRED",
+      "source_doc": "docs/迭代/v0.430_source_recall_match_de_novo_generic_birth_operator_attribution_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "findings": {
+        "formal_positive_count": 4,
+        "hash_verified_replay_count": 4,
+        "new_random_supply_runs": 0,
+        "owner_counterfactual_runs": 0,
+        "completion_patterns": [
+          "reader pre-existed; eligibility + fact modulation completed",
+          "reader + eligible future path pre-existed; fact modulation only completed",
+          "fact modulation pre-existed; ordinary input/topology completed reader/relation/future",
+          "reader + eligible loci pre-existed; fact modulation + ordinary output completed"
+        ],
+        "source_specific_correlated_motif_required": false,
+        "generic_field_composition_supported": true,
+        "owner_causal_necessity_established": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.430_source_recall_match_de_novo_generic_birth_operator_attribution_source-first审查.md",
+        "studies/d1z_subject_vm_source_recall_match_query_lineage_generic_birth_mutation_supply_v1/posthoc_operator_attribution_summary.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-LINEAGE-GENERIC-BIRTH-MUTATION-SUPPLY-RESULT"
+      ],
+      "claim_boundary": "Posthoc zero-Simulation structural attribution of four formal positives; concurrent changes are not owner-level causal ablations and do not estimate mutation incidence."
     }
   ]
 }

@@ -1,0 +1,785 @@
+{
+  "claim_boundary": "Posthoc zero-Simulation structural attribution of four formal positives only; concurrent field changes are not owner-level causal ablations.",
+  "conclusion": "multiple distinct generic completion patterns; no single source-recall-specific motif is required by observed structural reachability",
+  "formal_positive_count": 4,
+  "hash_verified_replay_count": 4,
+  "mutation_owner_counterfactual_runs": 0,
+  "new_random_supply_runs": 0,
+  "records": [
+    {
+      "child_axis": {
+        "downstream": true,
+        "edge_loci": [],
+        "fact_mod": true,
+        "future_edge_loci": [],
+        "future_node_loci": [
+          6
+        ],
+        "joint": true,
+        "match_readers": [
+          5
+        ],
+        "node_loci": [
+          6
+        ],
+        "query": true
+      },
+      "child_ordinal": 2,
+      "child_structural_sha256": "90a8c2836994cd7580f3355471fb396a9f312fba93d48ffcaf70c71d0196f33c",
+      "key_generic_field_changes": {
+        "edge_bandwidth": [
+          {
+            "child": 2.0,
+            "index": 2,
+            "parent": 3.3652563095092773
+          },
+          {
+            "child": 0.0,
+            "index": 4,
+            "parent": 1.6803641319274902
+          },
+          {
+            "child": 0.0,
+            "index": 5,
+            "parent": 0.9816238284111023
+          }
+        ],
+        "edge_delay": [
+          {
+            "child": 0,
+            "index": 4,
+            "parent": 1
+          },
+          {
+            "child": 0,
+            "index": 5,
+            "parent": 1
+          }
+        ],
+        "edge_eligibility_gate": [
+          {
+            "child": -1.6980655193328857,
+            "index": 2,
+            "parent": -0.8210831880569458
+          },
+          {
+            "child": 0.0,
+            "index": 5,
+            "parent": 0.1560688614845276
+          }
+        ],
+        "edge_expressed": [
+          {
+            "child": false,
+            "index": 4,
+            "parent": true
+          },
+          {
+            "child": false,
+            "index": 5,
+            "parent": true
+          }
+        ],
+        "edge_forward_gate": [
+          {
+            "child": 0.13546666502952576,
+            "index": 2,
+            "parent": 0.5008949637413025
+          },
+          {
+            "child": 0.0,
+            "index": 4,
+            "parent": 0.2993820309638977
+          },
+          {
+            "child": 0.0,
+            "index": 5,
+            "parent": -0.18592213094234467
+          }
+        ],
+        "edge_source": [
+          {
+            "child": -1,
+            "index": 4,
+            "parent": 13
+          },
+          {
+            "child": -1,
+            "index": 5,
+            "parent": 7
+          },
+          {
+            "child": 0,
+            "index": 6,
+            "parent": 11
+          }
+        ],
+        "edge_target": [
+          {
+            "child": -1,
+            "index": 4,
+            "parent": 12
+          },
+          {
+            "child": -1,
+            "index": 5,
+            "parent": 15
+          },
+          {
+            "child": 0,
+            "index": 6,
+            "parent": 6
+          }
+        ],
+        "node_eligibility_gate": [
+          {
+            "child": -0.9060110449790955,
+            "index": 6,
+            "parent": 0.0
+          }
+        ],
+        "node_feedback_gate": [
+          {
+            "child": 0.0,
+            "index": 7,
+            "parent": 0.5329623818397522
+          },
+          {
+            "child": 0.031692683696746826,
+            "index": 11,
+            "parent": 0.0
+          }
+        ],
+        "node_feedback_port": [
+          {
+            "child": -1,
+            "index": 7,
+            "parent": 5
+          },
+          {
+            "child": 11,
+            "index": 11,
+            "parent": -1
+          }
+        ],
+        "node_input_gate": [
+          {
+            "child": 0.40671148896217346,
+            "index": 15,
+            "parent": 0.20916509628295898
+          }
+        ],
+        "node_input_port": [
+          {
+            "child": 210,
+            "index": 15,
+            "parent": 456
+          }
+        ],
+        "node_modulation_gate": [
+          {
+            "child": -0.13338713347911835,
+            "index": 11,
+            "parent": 0.0
+          }
+        ],
+        "node_output_gate": [
+          {
+            "child": 0.2769783139228821,
+            "index": 0,
+            "parent": 0.0
+          }
+        ],
+        "node_output_port": [
+          {
+            "child": 6,
+            "index": 0,
+            "parent": -1
+          }
+        ],
+        "node_plasticity_flags": [
+          {
+            "child": 1,
+            "index": 6,
+            "parent": 0
+          }
+        ],
+        "plasticity_flags": [
+          {
+            "child": 0,
+            "index": 5,
+            "parent": 1
+          }
+        ]
+      },
+      "owner_causal_necessity_claimed": false,
+      "panel": "P1",
+      "parent_axis": {
+        "downstream": false,
+        "edge_loci": [],
+        "fact_mod": false,
+        "future_edge_loci": [],
+        "future_node_loci": [],
+        "joint": false,
+        "match_readers": [
+          5
+        ],
+        "node_loci": [],
+        "query": true
+      },
+      "parent_row": 6,
+      "parent_seed": 164111,
+      "parent_structural_sha256": "4e676ccbc5ae0a67f9cc461c9af5a0dd9c3dc4d855ce7bcbb7522eacbe15ce37",
+      "realized_completion_pattern": "reader pre-existed; birth adds relation-conditionable node locus plus fact-causal modulation; locus is already an ordinary output, so future readback follows directly"
+    },
+    {
+      "child_axis": {
+        "downstream": true,
+        "edge_loci": [
+          5
+        ],
+        "fact_mod": true,
+        "future_edge_loci": [
+          5
+        ],
+        "future_node_loci": [],
+        "joint": true,
+        "match_readers": [
+          11
+        ],
+        "node_loci": [],
+        "query": true
+      },
+      "child_ordinal": 0,
+      "child_structural_sha256": "e0e5711f8a8e73c8d0847135706531f5eed9b51c237429db036b87ca83682dc4",
+      "key_generic_field_changes": {
+        "edge_bandwidth": [
+          {
+            "child": 2.0,
+            "index": 4,
+            "parent": 2.8021798133850098
+          },
+          {
+            "child": 0.0,
+            "index": 14,
+            "parent": 1.3836749792099
+          }
+        ],
+        "edge_delay": [
+          {
+            "child": 1,
+            "index": 1,
+            "parent": 0
+          },
+          {
+            "child": 0,
+            "index": 14,
+            "parent": 1
+          }
+        ],
+        "edge_eligibility_gate": [
+          {
+            "child": 0.03443843871355057,
+            "index": 4,
+            "parent": 0.0
+          },
+          {
+            "child": 0.0,
+            "index": 14,
+            "parent": 0.5979245901107788
+          }
+        ],
+        "edge_expressed": [
+          {
+            "child": false,
+            "index": 14,
+            "parent": true
+          }
+        ],
+        "edge_forward_gate": [
+          {
+            "child": 1.0712685585021973,
+            "index": 4,
+            "parent": 0.6869761347770691
+          },
+          {
+            "child": 0.0,
+            "index": 14,
+            "parent": -1.277714490890503
+          }
+        ],
+        "edge_source": [
+          {
+            "child": 6,
+            "index": 1,
+            "parent": 13
+          },
+          {
+            "child": -1,
+            "index": 14,
+            "parent": 14
+          }
+        ],
+        "edge_target": [
+          {
+            "child": 13,
+            "index": 1,
+            "parent": 3
+          },
+          {
+            "child": -1,
+            "index": 14,
+            "parent": 15
+          }
+        ],
+        "node_eligibility_gate": [
+          {
+            "child": -0.008888688869774342,
+            "index": 13,
+            "parent": 0.0
+          }
+        ],
+        "node_feedback_gate": [
+          {
+            "child": 0.499592661857605,
+            "index": 15,
+            "parent": 0.0
+          }
+        ],
+        "node_feedback_port": [
+          {
+            "child": 23,
+            "index": 15,
+            "parent": -1
+          }
+        ],
+        "node_input_gate": [
+          {
+            "child": -0.5018044710159302,
+            "index": 13,
+            "parent": -0.29500922560691833
+          }
+        ],
+        "node_input_port": [
+          {
+            "child": 56,
+            "index": 13,
+            "parent": 374
+          }
+        ],
+        "node_modulation_gate": [
+          {
+            "child": -0.35210633277893066,
+            "index": 14,
+            "parent": 0.0
+          }
+        ],
+        "node_output_gate": [
+          {
+            "child": -0.06583195924758911,
+            "index": 2,
+            "parent": 0.0
+          }
+        ],
+        "node_output_port": [
+          {
+            "child": 2,
+            "index": 2,
+            "parent": -1
+          }
+        ],
+        "node_plasticity_flags": [
+          {
+            "child": 1,
+            "index": 13,
+            "parent": 0
+          }
+        ],
+        "plasticity_flags": [
+          {
+            "child": 1,
+            "index": 4,
+            "parent": 0
+          },
+          {
+            "child": 0,
+            "index": 14,
+            "parent": 1
+          }
+        ]
+      },
+      "owner_causal_necessity_claimed": false,
+      "panel": "P1",
+      "parent_axis": {
+        "downstream": false,
+        "edge_loci": [
+          5
+        ],
+        "fact_mod": false,
+        "future_edge_loci": [
+          5
+        ],
+        "future_node_loci": [],
+        "joint": false,
+        "match_readers": [
+          11
+        ],
+        "node_loci": [],
+        "query": true
+      },
+      "parent_row": 2,
+      "parent_seed": 164119,
+      "parent_structural_sha256": "73a33c22d9d9166a824413f9ef111329afb94dd3045068355cabc53df5457532",
+      "realized_completion_pattern": "reader + eligible edge + future path pre-existed; birth adds fact-causal modulation only at classifier-axis level"
+    },
+    {
+      "child_axis": {
+        "downstream": true,
+        "edge_loci": [
+          3,
+          9
+        ],
+        "fact_mod": true,
+        "future_edge_loci": [
+          3,
+          9
+        ],
+        "future_node_loci": [
+          3
+        ],
+        "joint": true,
+        "match_readers": [
+          2
+        ],
+        "node_loci": [
+          3
+        ],
+        "query": true
+      },
+      "child_ordinal": 1,
+      "child_structural_sha256": "0f75dcb746fb6241525a4cf1a000d017f161010b75374c897dd55d02d6ea08c2",
+      "key_generic_field_changes": {
+        "edge_bandwidth": [
+          {
+            "child": 0.0,
+            "index": 0,
+            "parent": 2.447375774383545
+          },
+          {
+            "child": 2.0,
+            "index": 1,
+            "parent": 2.959547519683838
+          }
+        ],
+        "edge_delay": [
+          {
+            "child": 0,
+            "index": 0,
+            "parent": 1
+          }
+        ],
+        "edge_eligibility_gate": [
+          {
+            "child": 0.0,
+            "index": 0,
+            "parent": 0.5076478719711304
+          },
+          {
+            "child": -0.36874306201934814,
+            "index": 7,
+            "parent": -0.5748022794723511
+          }
+        ],
+        "edge_expressed": [
+          {
+            "child": false,
+            "index": 0,
+            "parent": true
+          }
+        ],
+        "edge_forward_gate": [
+          {
+            "child": 0.0,
+            "index": 0,
+            "parent": -0.22667093575000763
+          },
+          {
+            "child": -0.6513319611549377,
+            "index": 1,
+            "parent": -0.6753613352775574
+          }
+        ],
+        "edge_source": [
+          {
+            "child": -1,
+            "index": 0,
+            "parent": 2
+          }
+        ],
+        "edge_target": [
+          {
+            "child": -1,
+            "index": 0,
+            "parent": 1
+          },
+          {
+            "child": 3,
+            "index": 5,
+            "parent": 13
+          }
+        ],
+        "node_eligibility_gate": [
+          {
+            "child": -1.172808289527893,
+            "index": 4,
+            "parent": 0.0
+          }
+        ],
+        "node_input_gate": [
+          {
+            "child": -0.025193091481924057,
+            "index": 2,
+            "parent": 0.0
+          }
+        ],
+        "node_input_port": [
+          {
+            "child": 357,
+            "index": 2,
+            "parent": -1
+          }
+        ],
+        "node_modulation_gate": [
+          {
+            "child": 0.4546626806259155,
+            "index": 10,
+            "parent": 0.37179309129714966
+          }
+        ],
+        "node_output_gate": [
+          {
+            "child": -0.02024245262145996,
+            "index": 3,
+            "parent": 0.0
+          }
+        ],
+        "node_output_port": [
+          {
+            "child": 6,
+            "index": 3,
+            "parent": -1
+          }
+        ],
+        "node_plasticity_flags": [
+          {
+            "child": 1,
+            "index": 4,
+            "parent": 0
+          }
+        ],
+        "plasticity_flags": [
+          {
+            "child": 0,
+            "index": 0,
+            "parent": 1
+          }
+        ]
+      },
+      "owner_causal_necessity_claimed": false,
+      "panel": "P2",
+      "parent_axis": {
+        "downstream": false,
+        "edge_loci": [],
+        "fact_mod": true,
+        "future_edge_loci": [],
+        "future_node_loci": [],
+        "joint": false,
+        "match_readers": [],
+        "node_loci": [],
+        "query": true
+      },
+      "parent_row": 18,
+      "parent_seed": 164159,
+      "parent_structural_sha256": "2f528f93adb972e5805b1d812b30ba01676ef0a2024bac2ce07dfdbcbe751419",
+      "realized_completion_pattern": "fact modulation pre-existed; birth creates match reader via ordinary input port/gate and makes pre-existing eligibility structurally relation-reachable, with ordinary output/reachability completion"
+    },
+    {
+      "child_axis": {
+        "downstream": true,
+        "edge_loci": [
+          0
+        ],
+        "fact_mod": true,
+        "future_edge_loci": [
+          0
+        ],
+        "future_node_loci": [
+          9
+        ],
+        "joint": true,
+        "match_readers": [
+          8
+        ],
+        "node_loci": [
+          9
+        ],
+        "query": true
+      },
+      "child_ordinal": 2,
+      "child_structural_sha256": "8b7dcb833fb138ce3764547a7dcf67703805b9b6ae25ee40625fb0041cd44280",
+      "key_generic_field_changes": {
+        "edge_bandwidth": [
+          {
+            "child": 1.4774240255355835,
+            "index": 1,
+            "parent": 1.4986205101013184
+          },
+          {
+            "child": 1.0,
+            "index": 15,
+            "parent": 0.0
+          }
+        ],
+        "edge_delay": [
+          {
+            "child": 1,
+            "index": 15,
+            "parent": 0
+          }
+        ],
+        "edge_eligibility_gate": [
+          {
+            "child": 1.6912041902542114,
+            "index": 2,
+            "parent": 1.6443462371826172
+          }
+        ],
+        "edge_expressed": [
+          {
+            "child": true,
+            "index": 15,
+            "parent": false
+          }
+        ],
+        "edge_forward_gate": [
+          {
+            "child": 0.061975009739398956,
+            "index": 1,
+            "parent": 0.07337336987257004
+          },
+          {
+            "child": 0.27471786737442017,
+            "index": 15,
+            "parent": 0.0
+          }
+        ],
+        "edge_source": [
+          {
+            "child": 9,
+            "index": 3,
+            "parent": 6
+          },
+          {
+            "child": 7,
+            "index": 15,
+            "parent": -1
+          }
+        ],
+        "edge_target": [
+          {
+            "child": 9,
+            "index": 3,
+            "parent": 13
+          },
+          {
+            "child": 9,
+            "index": 15,
+            "parent": -1
+          }
+        ],
+        "node_eligibility_gate": [
+          {
+            "child": 0.8300646543502808,
+            "index": 3,
+            "parent": 1.2309706211090088
+          }
+        ],
+        "node_feedback_gate": [
+          {
+            "child": -1.0259437561035156,
+            "index": 13,
+            "parent": -0.6863682270050049
+          }
+        ],
+        "node_feedback_port": [
+          {
+            "child": 12,
+            "index": 13,
+            "parent": 15
+          }
+        ],
+        "node_input_gate": [
+          {
+            "child": -1.5,
+            "index": 9,
+            "parent": -1.4992071390151978
+          }
+        ],
+        "node_input_port": [
+          {
+            "child": 170,
+            "index": 9,
+            "parent": 448
+          }
+        ],
+        "node_modulation_gate": [
+          {
+            "child": -0.5254732370376587,
+            "index": 13,
+            "parent": 0.0
+          }
+        ],
+        "node_output_gate": [
+          {
+            "child": 0.1813427209854126,
+            "index": 9,
+            "parent": 0.0
+          }
+        ],
+        "node_output_port": [
+          {
+            "child": 6,
+            "index": 9,
+            "parent": -1
+          }
+        ]
+      },
+      "owner_causal_necessity_claimed": false,
+      "panel": "P2",
+      "parent_axis": {
+        "downstream": false,
+        "edge_loci": [
+          0
+        ],
+        "fact_mod": false,
+        "future_edge_loci": [],
+        "future_node_loci": [],
+        "joint": false,
+        "match_readers": [
+          8
+        ],
+        "node_loci": [
+          9
+        ],
+        "query": true
+      },
+      "parent_row": 21,
+      "parent_seed": 164161,
+      "parent_structural_sha256": "29ec765e50f2dde5418866a609f794a256ebada4e0200a9268bdd3637d9ce50c",
+      "realized_completion_pattern": "reader + eligible loci pre-existed; birth adds fact-causal modulation and makes locus an ordinary output/future-readable"
+    }
+  ],
+  "schema": "se-subject-vm-de-novo-generic-birth-operator-attribution-summary-v1",
+  "source_result_canonical_sha256": "bf6eaf2de2aec6344d6d7b683cf8e57e3f7a24dc67b87cc7230c2c3ac008afd6",
+  "summary_sha256": "8fb72b817aa8cb7aaaeb1e13d90f3e7f6f1349671950a0a4dc208ab21d2f54dc"
+}
