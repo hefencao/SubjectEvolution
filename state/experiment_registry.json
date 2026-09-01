@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_EXISTING_GENERIC_BIRTH_MUTATION_PROFILES_FOR_FULL_SUPPORT_AFTER_OPERATOR_ATTRIBUTION",
+  "active_experiment_id": "PREREGISTER_GENERIC_FULL_SUPPORT_BIRTH_MUTATION_INTENSITY_ANCHOR_SUPPLY_AUDIT",
   "next_experiment_ids": [
-    "PREREGISTER_GENERIC_FULL_SUPPORT_BIRTH_MUTATION_INTENSITY_ANCHOR_SUPPLY_AUDIT"
+    "EXECUTE_GENERIC_FULL_SUPPORT_BIRTH_MUTATION_INTENSITY_ANCHOR_SUPPLY_AUDIT"
   ],
   "experiments": [
     {
@@ -24017,12 +24017,12 @@
     {
       "id": "PREREGISTER_GENERIC_FULL_SUPPORT_BIRTH_MUTATION_INTENSITY_ANCHOR_SUPPLY_AUDIT",
       "type": "PREREGISTRATION",
-      "status": "PENDING_FRESH_GENERIC_FULL_SUPPORT_INTENSITY_ANCHOR_PREREGISTRATION",
+      "status": "PREREGISTRATION_COMPLETE_FRESH_PAIRED_EXISTING_ANCHOR_FULL_SUPPORT_TARGET_FROZEN_EXECUTION_SEPARATE",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Freeze a fresh paired zero-Simulation supply audit for a generic full-support field-union profile at existing project ecological=0.01 and standing=0.75 owner birth-intensity anchors.",
       "parent_experiment_id": "REVIEW_EXISTING_GENERIC_BIRTH_MUTATION_PROFILES_FOR_FULL_SUPPORT_AFTER_OPERATOR_ATTRIBUTION",
-      "source_doc": "docs/迭代/v0.431_existing_generic_birth_mutation_profiles_full_support_source-first审查.md",
+      "source_doc": "docs/迭代/v0.432_generic_full_support_birth_mutation_intensity_anchor_supply预注册.md",
       "stop_conditions": [
         "Preregister before any new fresh parent supply is read.",
         "Use only existing generic field families and existing 0.01/0.75 project rate anchors; no outcome-tuned new probabilities.",
@@ -24034,7 +24034,7 @@
       "protocol": {
         "simulation_runs": 0,
         "simulation_step_calls": 0,
-        "fresh_target_created": false,
+        "fresh_target_created": true,
         "profiles": [
           "ecological-full-support",
           "standing-full-support"
@@ -24049,13 +24049,151 @@
         "operator_ceiling_1p0_already_tested": true,
         "new_probability_choice_allowed": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "formal_static_execution_count": 0,
+        "shared_runtime_change": false,
+        "new_generic_profile_composition_under_qualification": true,
+        "target_path": "studies/d1z_subject_vm_generic_full_support_birth_mutation_intensity_anchor_supply_v1/target.json",
+        "target_identity": "60303cb53c6fcc8bb6d424bf3ab778d2b276811eac0deab9e90b0751ceafa21e",
+        "target_file_sha256": "fb760a9bd3c5665a6cf44377a5c3992899c37b4333eddd85537823ed51e463e6",
+        "source_identity_count": 20,
+        "fresh_family": "169xxx",
+        "fresh_seeds": {
+          "P1": [
+            169101,
+            169102,
+            169103,
+            169104,
+            169105,
+            169106,
+            169107,
+            169108,
+            169109,
+            169110,
+            169111,
+            169112,
+            169113,
+            169114,
+            169115,
+            169116,
+            169117,
+            169118,
+            169119,
+            169120,
+            169121,
+            169122,
+            169123,
+            169124,
+            169125,
+            169126,
+            169127,
+            169128,
+            169129,
+            169130,
+            169131,
+            169132
+          ],
+          "P2": [
+            169133,
+            169134,
+            169135,
+            169136,
+            169137,
+            169138,
+            169139,
+            169140,
+            169141,
+            169142,
+            169143,
+            169144,
+            169145,
+            169146,
+            169147,
+            169148,
+            169149,
+            169150,
+            169151,
+            169152,
+            169153,
+            169154,
+            169155,
+            169156,
+            169157,
+            169158,
+            169159,
+            169160,
+            169161,
+            169162,
+            169163,
+            169164
+          ]
+        },
+        "parent_rows_per_seed": 24,
+        "children_per_parent": 4,
+        "paired_identity_count": 6144,
+        "fixed_birth_evaluations": 12288,
+        "eligibility_disable_probability": 0.05,
+        "owner_gate_nesting_required": true,
+        "phenotype_monotonicity_required": false,
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_birth_mutation_intensity_anchor_supply_v1",
+        "result_root_present_at_freeze": false,
+        "prefreeze": {
+          "contract_tests_passed": 5,
+          "target_verify_passed": true,
+          "formal_static_execution_count": 0,
+          "formal_result_root_absent": true
+        },
+        "next_p0": "EXECUTE_GENERIC_FULL_SUPPORT_BIRTH_MUTATION_INTENSITY_ANCHOR_SUPPLY_AUDIT"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EXISTING-GENERIC-BIRTH-MUTATION-PROFILE-FULL-SUPPORT-REVIEW",
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-BIRTH-MUTATION-INTENSITY-ANCHOR-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Fresh 169101..169164 and paired 6144 child identities are frozen before supply. A NEW fully generic profile composition reuses existing 0.01/0.75 owner-birth, 0.65 topology/ingress/modulation, 0.5 eligibility, and 0.05 disable anchors. Both profiles execute all identities; phenotype monotonicity is not assumed.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_GENERIC_FULL_SUPPORT_BIRTH_MUTATION_INTENSITY_ANCHOR_SUPPLY_AUDIT"
+      ]
+    },
+    {
+      "id": "EXECUTE_GENERIC_FULL_SUPPORT_BIRTH_MUTATION_INTENSITY_ANCHOR_SUPPLY_AUDIT",
+      "type": "EXECUTION_UNIT",
+      "status": "PENDING_SINGLE_USE_PAIRED_GENERIC_FULL_SUPPORT_INTENSITY_ANCHOR_STATIC_AUDIT",
+      "evidence_class": "DEVELOPMENT_STATIC_AUDIT",
+      "new_mechanism": false,
+      "purpose": "Execute the frozen zero-Simulation paired ecological/standing full-support generic birth-mutation supply audit exactly once after clean prereg commit.",
+      "parent_experiment_id": "PREREGISTER_GENERIC_FULL_SUPPORT_BIRTH_MUTATION_INTENSITY_ANCHOR_SUPPLY_AUDIT",
+      "source_doc": "docs/迭代/v0.432_generic_full_support_birth_mutation_intensity_anchor_supply预注册.md",
+      "stop_conditions": [
+        "Execute only after clean v0.432 prereg commit.",
+        "Use exactly frozen 169101..169164, 6144 paired identities and both profiles for 12288 birth evaluations.",
+        "Simulation and Simulation.step remain zero.",
+        "No pool widening or result-conditioned child extension.",
+        "Do not interpret structural supply as fitness enrichment or Selection/V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "formal_static_execution_count": 0,
+        "target_path": "studies/d1z_subject_vm_generic_full_support_birth_mutation_intensity_anchor_supply_v1/target.json",
+        "target_identity": "60303cb53c6fcc8bb6d424bf3ab778d2b276811eac0deab9e90b0751ceafa21e",
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_birth_mutation_intensity_anchor_supply_v1",
+        "paired_identity_count": 6144,
+        "fixed_birth_evaluations": 12288,
+        "profiles": [
+          "ecological-full-support",
+          "standing-full-support"
+        ],
+        "world_execution_authorized": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-EXISTING-GENERIC-BIRTH-MUTATION-PROFILE-FULL-SUPPORT-REVIEW"
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-BIRTH-MUTATION-INTENSITY-ANCHOR-PREREGISTRATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending fresh preregistration; no new parent/child supply read.",
+      "result_summary": "Pending clean-commit single-use static execution; no fresh supply read.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

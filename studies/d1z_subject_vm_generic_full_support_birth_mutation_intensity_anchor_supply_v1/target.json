@@ -1,0 +1,371 @@
+{
+  "V7_authorized": false,
+  "canonical_sha256": "60303cb53c6fcc8bb6d424bf3ab778d2b276811eac0deab9e90b0751ceafa21e",
+  "children_per_parent": 4,
+  "claim_boundary": "New generic profile-composition qualification only. Positive supply does not estimate natural reproduction frequency, fitness enrichment, Selection or V7. Zero supply does not authorize result-conditioned widening or source-specific mutation.",
+  "correlated_motif_mutation_admitted": false,
+  "estimands": {
+    "minimum_positive_required": 0,
+    "no_pool_widening": true,
+    "no_result_conditioned_child_extension": true,
+    "owner_gate_nesting_violations_expected": 0,
+    "paired_transition_sidecar": [
+      "eco+standing+",
+      "eco+standing-",
+      "eco-standing+",
+      "eco-standing-"
+    ],
+    "primary_by_profile": "parent query+ AND parent downstream- -> child query+downstream+"
+  },
+  "evidence_class": "PREREGISTRATION",
+  "execution_contract": {
+    "fixed_birth_evaluations": 12288,
+    "paired_identity_count": 6144,
+    "result_root_absent_at_freeze": true,
+    "run_only_after_clean_prereg_commit": true,
+    "simulation_runs": 0,
+    "simulation_step_calls": 0,
+    "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_birth_mutation_intensity_anchor_supply_v1"
+  },
+  "fresh_identity_audit": {
+    "audit_head": "506e84a0",
+    "child_entity_git_or_external_exact_token_hits": 0,
+    "child_entity_id_range": [
+      169200001,
+      169206144
+    ],
+    "child_identity_count_each": 6144,
+    "child_subject_git_or_external_exact_token_hits": 0,
+    "child_subject_id_range": [
+      169300001,
+      169306144
+    ],
+    "fresh_structure_supply_read_during_audit": false,
+    "parent_git_or_external_exact_token_hits": 0,
+    "parent_seed_count": 64,
+    "parent_seed_range": [
+      169101,
+      169164
+    ],
+    "rejected_parent_families": [
+      {
+        "family": "165xxx",
+        "hits": [
+          165164
+        ]
+      },
+      {
+        "family": "166xxx",
+        "hits": [
+          166124
+        ]
+      },
+      {
+        "family": "167xxx",
+        "hits": [
+          167101,
+          167102,
+          167103,
+          167104,
+          167105,
+          167106,
+          167107,
+          167108,
+          167109,
+          167154,
+          167156
+        ]
+      },
+      {
+        "family": "168xxx",
+        "hits": [
+          168138,
+          168163
+        ]
+      }
+    ],
+    "schema": "se-fresh-identity-audit-v1",
+    "search_surfaces": [
+      "Git-tracked HEAD authority",
+      "/home/unkloser/projects/SubjectEvolution-results text"
+    ],
+    "selected_parent_family": "169xxx",
+    "simulation_runs": 0,
+    "simulation_step_calls": 0,
+    "token_rule": "independent integer token: negative/positive alphanumeric boundaries, not substrings inside SHA/long identifiers"
+  },
+  "latent_ownership_admitted": false,
+  "paired_contract": {
+    "all_identities_execute_in_both_profiles": true,
+    "ecological_owner_gate_subset_of_standing_expected": true,
+    "phenotype_or_joint_monotonicity_required": false,
+    "same_identity_derived_random_keys": true,
+    "same_parent_and_child_identity_across_profiles": true
+  },
+  "paired_identity_count": 6144,
+  "parent_experiment_id": "REVIEW_EXISTING_GENERIC_BIRTH_MUTATION_PROFILES_FOR_FULL_SUPPORT_AFTER_OPERATOR_ATTRIBUTION",
+  "parent_panels": {
+    "P1": [
+      169101,
+      169102,
+      169103,
+      169104,
+      169105,
+      169106,
+      169107,
+      169108,
+      169109,
+      169110,
+      169111,
+      169112,
+      169113,
+      169114,
+      169115,
+      169116,
+      169117,
+      169118,
+      169119,
+      169120,
+      169121,
+      169122,
+      169123,
+      169124,
+      169125,
+      169126,
+      169127,
+      169128,
+      169129,
+      169130,
+      169131,
+      169132
+    ],
+    "P2": [
+      169133,
+      169134,
+      169135,
+      169136,
+      169137,
+      169138,
+      169139,
+      169140,
+      169141,
+      169142,
+      169143,
+      169144,
+      169145,
+      169146,
+      169147,
+      169148,
+      169149,
+      169150,
+      169151,
+      169152,
+      169153,
+      169154,
+      169155,
+      169156,
+      169157,
+      169158,
+      169159,
+      169160,
+      169161,
+      169162,
+      169163,
+      169164
+    ]
+  },
+  "parent_rows_per_seed": 24,
+  "profile_authority": {
+    "eligibility_disable_probability": {
+      "sources": [
+        "src/se/experiments/subject_vm_heritable_attribution_capacity_variation_sg46.py",
+        "src/se/experiments/catalytic_feedback_network_incubation_f1.py"
+      ],
+      "value": 0.05
+    },
+    "eligibility_probability": {
+      "sources": [
+        "src/se/experiments/subject_vm_heritable_attribution_capacity_variation_sg46.py",
+        "src/se/experiments/catalytic_feedback_network_incubation_f1.py"
+      ],
+      "value": 0.5
+    },
+    "new_probability_selected_from_current_outcome": false,
+    "owner_birth_probability": {
+      "ecological": {
+        "source": "src/se/experiments/catalytic_feedback_network_incubation_f1.py",
+        "value": 0.01
+      },
+      "standing": {
+        "sources": [
+          "src/se/experiments/subject_vm_topology_evolution_sg06a_source_health.py",
+          "src/se/experiments/subject_vm_feedback_relation_reachability.py",
+          "src/se/experiments/subject_vm_heritable_attribution_capacity_variation_sg46.py",
+          "src/se/experiments/catalytic_feedback_network_incubation_f1.py"
+        ],
+        "value": 0.75
+      }
+    },
+    "topology_ingress_modulation_field_probability": {
+      "sources": [
+        "src/se/experiments/subject_vm_topology_evolution_sg06a_source_health.py",
+        "src/se/experiments/subject_vm_feedback_relation_reachability.py",
+        "src/se/experiments/subject_vm_endogenous_context_value_formation_sg35.py"
+      ],
+      "value": 0.65
+    }
+  },
+  "profile_count": 2,
+  "profile_schema": "existing-anchor-generic-full-support-composition-v1",
+  "profiles": {
+    "ecological-full-support": {
+      "feedback_ingress": {
+        "gate_mutation_probability": 0.65,
+        "port_mutation_probability": 0.65
+      },
+      "feedback_plasticity": {
+        "disable_probability": 0.05,
+        "edge_eligibility_probability": 0.5,
+        "namespace": "FPLA",
+        "node_eligibility_probability": 0.5
+      },
+      "gate_scale": {
+        "max": 1.5,
+        "min": -1.5,
+        "std": 0.25
+      },
+      "owner_birth_probability": 0.01,
+      "topology": {
+        "edge_expression_probability": 0.65,
+        "edge_parameter_probability": 0.65,
+        "edge_routing_probability": 0.65,
+        "node_expression_probability": 0.65,
+        "node_input_probability": 0.65,
+        "node_modulation_probability": 0.65,
+        "node_operator_probability": 0.65,
+        "node_output_probability": 0.65,
+        "node_phase_probability": 0.65
+      }
+    },
+    "standing-full-support": {
+      "feedback_ingress": {
+        "gate_mutation_probability": 0.65,
+        "port_mutation_probability": 0.65
+      },
+      "feedback_plasticity": {
+        "disable_probability": 0.05,
+        "edge_eligibility_probability": 0.5,
+        "namespace": "FPLA",
+        "node_eligibility_probability": 0.5
+      },
+      "gate_scale": {
+        "max": 1.5,
+        "min": -1.5,
+        "std": 0.25
+      },
+      "owner_birth_probability": 0.75,
+      "topology": {
+        "edge_expression_probability": 0.65,
+        "edge_parameter_probability": 0.65,
+        "edge_routing_probability": 0.65,
+        "node_expression_probability": 0.65,
+        "node_input_probability": 0.65,
+        "node_modulation_probability": 0.65,
+        "node_operator_probability": 0.65,
+        "node_output_probability": 0.65,
+        "node_phase_probability": 0.65
+      }
+    }
+  },
+  "question": "At fixed existing project intensity anchors, does a newly composed but fully generic mutation profile provide de-novo query+downstream structural supply from fresh query-positive lineages without source-specific mutation?",
+  "runtime_baseline_version": "0.269.0",
+  "runtime_schema": "se-subject-vm-runtime-v26",
+  "schema": "se-subject-vm-generic-full-support-birth-intensity-anchor-target-v1",
+  "selection_qualification": false,
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.432_generic_full_support_birth_mutation_intensity_anchor_supply预注册.md",
+      "sha256": "6ec03a8e2d06310318b48c2d9925e057797203922fe533a6b715a35083e9989e"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_birth_mutation_intensity_anchor_supply_v1/README.md",
+      "sha256": "f6e2ae0b272a3fdc97f3ad20cc88218738caea3ea075bb1d0d0056bcf3b96766"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_birth_mutation_intensity_anchor_supply_v1/fresh_identity_audit.json",
+      "sha256": "f76fd59e83906ec5e2fa7ce89ac8d0ebd97ffb7cfacb2e77889bff9d9984f4cf"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_birth_mutation_intensity_anchor_supply_v1/study.json",
+      "sha256": "13d15080a216230fc51fc82ea9fd9a38d21f714eb09f77140da0fe984da7c099"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_birth_mutation_intensity_anchor_supply_v1/contract.py",
+      "sha256": "a0723296ddce7538f083089c30d4622a774feb4860d51bdb1782bfad4a71d57f"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_birth_mutation_intensity_anchor_supply_v1/run_static_audit.py",
+      "sha256": "d7c50d9a26a4460cf380e42afdfc83c714fcacb0b6ab1f14f4c5afa76df81f45"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_birth_mutation_intensity_anchor_supply_v1/test_contract.py",
+      "sha256": "4b425b8d2793cc0c041dbcbb9a0f1036dd1c4a3597c34310ced261c656c8106c"
+    },
+    {
+      "path": "docs/迭代/v0.431_existing_generic_birth_mutation_profiles_full_support_source-first审查.md",
+      "sha256": "2f93573f4761516ca596429d0ca2101beaf47a1bf4411a5574c52d824978d300"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_query_lineage_generic_birth_mutation_supply_v1/existing_profile_support_matrix.json",
+      "sha256": "9996a43247fcc4f31bbf980b1f159ebfe81879060b9565571417407cd4a130f0"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_query_capable_static_preconditioned_mediation_v2/contract.py",
+      "sha256": "5134b203824367193bf1309cdff8ff423c8c45fa4c433f67fdbaff3ab40ed793"
+    },
+    {
+      "path": "src/se/subject_vm/lifecycle.py",
+      "sha256": "eb80881c384f1ad5b6d42ab149d834a82cfe0d14f14751c3bc3fca3bf86c8093"
+    },
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "356ab55f0bc626b6990f201547e0bb42d139c319ec048694a5e2c1cad084985c"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "40475695bc46ac6dd459a5db88669e01ffb123c65daea66badfd59f1adabbf04"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_topology_evolution_sg06a_source_health.py",
+      "sha256": "df376f0d8eae76ecd2ba5990db423cd92234de3eda667839655c038977a3ab49"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_feedback_relation_reachability.py",
+      "sha256": "b6d584081ce33000f31c2557efcb81f08ae177e562bb9a06dabffda287aeab79"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_endogenous_context_value_formation_sg35.py",
+      "sha256": "bc91da878c92f82cd9af5080fa8f2b2e96f71e98e17604762655949395faa935"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_heritable_attribution_capacity_variation_sg46.py",
+      "sha256": "2e9a6db9c1be0ba202b21ab6f9e13c7d01fb612688d1d32e74dfcdc6b26faa64"
+    },
+    {
+      "path": "src/se/experiments/catalytic_feedback_network_incubation_f1.py",
+      "sha256": "09d52c9a7011f42824e752cfe90a623bb3d6ff2da134fe232e28fbe98f9450e4"
+    },
+    {
+      "path": "tests/test_subject_vm_birth_mutation_stream_namespace.py",
+      "sha256": "bf01ca75150da8e0ea64dec3d86c78a338fc5d7b2a02d385ad2491caeafffa17"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "0308d3e03254f8108dbd26c597ea2710d8dd6eed31ac7e97b80583cfdd1991b2"
+    }
+  ],
+  "source_recall_specific_mutation_admitted": false,
+  "study_id": "SUBJECT-NN-GENERIC-FULL-SUPPORT-BIRTH-MUTATION-INTENSITY-ANCHOR-SUPPLY-V1",
+  "total_fixed_birth_evaluations": 12288,
+  "trace_projection_mutation_admitted": false
+}

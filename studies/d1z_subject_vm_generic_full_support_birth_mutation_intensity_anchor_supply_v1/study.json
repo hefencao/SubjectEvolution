@@ -1,0 +1,14 @@
+{
+  "study_id": "SUBJECT-NN-GENERIC-FULL-SUPPORT-BIRTH-MUTATION-INTENSITY-ANCHOR-SUPPLY-V1",
+  "evidence_class": "DEVELOPMENT_STATIC_AUDIT",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "parent_seed_family": "169xxx",
+  "children_per_parent": 4,
+  "paired_identity_count": 6144,
+  "profile_count": 2,
+  "fixed_birth_evaluations": 12288,
+  "world_execution": false,
+  "selection_qualification": false,
+  "V7_authorized": false
+}
