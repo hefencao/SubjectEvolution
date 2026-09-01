@@ -1,0 +1,17 @@
+{
+  "schema": "se-fresh-seed-audit-objective-item-source-recall-match-natural-use-v1",
+  "audit_head": "ce37a01be86512593332ac60b406cdb4145f8bc7",
+  "candidate_family_order": ["131101..131116", "131201..131216", "131301..131316", "131401..131416", "131501..131516"],
+  "rejected_candidate_families": [
+    "131101..131116: exact integer-token collisions with existing selection-capability-qualified-leverage authority",
+    "131201..131216: exact integer-token collisions with existing selection-capability-qualified-leverage authority",
+    "131301..131316: exact integer-token collisions with existing selection-capability-qualified-leverage authority",
+    "131401..131416: exact integer-token collisions with existing selection-capability-qualified-leverage authority"
+  ],
+  "selected_seeds": [131501,131502,131503,131504,131505,131506,131507,131508,131509,131510,131511,131512,131513,131514,131515,131516],
+  "selected_family_exact_integer_token_collisions": [],
+  "all_selected_seeds_unused": true,
+  "method": "exact integer-token git grep over all Git-tracked authority at clean HEAD ce37a01be86512593332ac60b406cdb4145f8bc7; accept the first complete 16-seed consecutive family with zero matches; no simulation/result was read",
+  "result_root_absent_at_audit": true,
+  "future_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_objective_item_source_recall_match_natural_use_v1"
+}

@@ -4182,6 +4182,20 @@
         "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
       ],
       "next_p0": "PREREGISTER_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION",
+      "status": "NATURAL_USE_TARGET_FROZEN_EXECUTION_SEPARATE_NO_NEW_LEARNER_SELECTION_V7",
+      "source_doc": "docs/迭代/v0.413_source_recall_match自然消费观测预注册.md",
+      "decision": "Freeze the first exact-token-clean fresh family 131501..131516 as 16 same-seed paired 256-tick sources. Both arms retain the same supported cumulative schema, 462-wide ABI, neutral initializer and all owners; the study-local cut zeros only post-overlay source-recall match neural coordinates before ordinary graph execution. Preserve historical natural K=2/parent-capacity=2, treating only positions 0..1 as configured-effective. Use layered structural→exact-match→prefix-causal→eligibility/write→strict-later-readback estimands with zero/censor retention and no prevalence/effect threshold or rescue. Execute only after this clean preregistration commit; no source-recall-specific learner, Goal/value, Selection V7 or catalytic qualification is authorized.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PREREGISTRATION",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
+      ],
+      "next_p0": "EXECUTE_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION"
     }
   ]
 }

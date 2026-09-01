@@ -5950,7 +5950,6 @@ def test_v0412_source_recall_graph_learning_review_reuses_generic_consumers_and_
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
     evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
     decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
-    hypotheses=_json("state/hypothesis_ledger.json")
 
     rid="REVIEW_EXISTING_GRAPH_USE_OF_SOURCE_RECALL_MATCH_AFTER_FULL"
     next_id="PREREGISTER_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION"
@@ -5958,12 +5957,10 @@ def test_v0412_source_recall_graph_learning_review_reuses_generic_consumers_and_
     evid="EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW"
     dec="DEC-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW"
 
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==[next_id]
-    assert hypotheses["next_experiment_ids"]==[next_id]
-    assert manifest["active_iteration_source"]==source
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]!=rid
+    assert next_id in experiments
     x=experiments[rid]; pr=x["protocol"]
-    assert x["status"]==manifest["active_task"]["status"]=="COMPLETE_ZERO_SIM_EXISTING_GRAPH_AND_LIFETIME_LEARNING_CONSUMER_ADEQUATE_NATURAL_USE_UNMEASURED"
+    assert x["status"]=="COMPLETE_ZERO_SIM_EXISTING_GRAPH_AND_LIFETIME_LEARNING_CONSUMER_ADEQUATE_NATURAL_USE_UNMEASURED"
     assert x["new_mechanism"] is False and x["source_doc"]==source and x["next_experiment_ids"]==[next_id]
     assert pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["fresh_target_created"] is False
     assert pr["shared_runtime_change"] is False and pr["new_mechanism_admitted"] is False
@@ -5984,17 +5981,109 @@ def test_v0412_source_recall_graph_learning_review_reuses_generic_consumers_and_
     assert ev["findings"]["general_lifetime_learning_qualified"] is True
     assert ev["findings"]["source_recall_specific_learner_needed"] is False
     assert ev["findings"]["natural_source_recall_use_prevalence_established"] is False
-    assert de["next_p0"]==next_id and dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    assert de["next_p0"]==next_id and dec in manifest["active_decision_ids"]
+    assert experiments[next_id]["parent_experiment_id"]==rid
+    assert (ROOT/source).is_file()
 
-    nxt=experiments[next_id]; np=nxt["protocol"]
-    assert nxt["status"]=="PENDING_ZERO_SIM_NATURAL_USE_OBSERVATION_PREREGISTRATION" and nxt["new_mechanism"] is False
-    assert np["simulation_runs"]==np["simulation_step_calls"]==0 and np["formal_record_execution_count"]==0
-    assert np["shared_runtime_change"] is False and np["source_recall_match_schema_opt_in_required"] is True
-    assert np["neutral_full_dynamic_width_founder_required"] is True and np["special_match_port_wiring_forbidden"] is True
-    assert np["outcome_conditioned_source_filtering_forbidden"] is True and np["historical_frozen_panel_reuse_forbidden"] is True
-    assert np["selection_qualification"] is False and np["V7_authorized"] is False and np["formal_target_frozen"] is False
+
+def test_v0413_source_recall_natural_use_preregistration_is_frozen_before_single_use_execution() -> None:
+    import hashlib
+    import json as json_module
+
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+
+    rid="PREREGISTER_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION"
+    execute="EXECUTE_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION"
+    source="docs/迭代/v0.413_source_recall_match自然消费观测预注册.md"
+    target="studies/d1z_subject_vm_objective_item_source_recall_match_natural_use_v1/target.json"
+    evid="EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PREREGISTRATION"
+    dec="DEC-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PREREGISTRATION"
+    canonical="4567c0148b4addbe565eba9d3d79c3ac02f4f8cebc1825ebf5a5b6f72a930965"
+    file_sha="805e2346f3b40ace76ae6de23017165fded01e5c231d4e7b8c89a6783334f033"
+    seeds=list(range(131501,131517))
+
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[execute]
+    assert manifest["active_iteration_source"]==source
+    assert manifest["active_task"]["id"]==rid
+    assert manifest["active_task"]["status"]=="PREREGISTRATION_COMPLETE_TARGET_FROZEN_EXECUTION_SEPARATE_SINGLE_USE_UNIT"
+    assert manifest["active_task"]["next_p0"]==execute
+
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="PREREGISTRATION_COMPLETE_TARGET_FROZEN_EXECUTION_SEPARATE_SINGLE_USE_UNIT" and x["new_mechanism"] is False
+    assert x["source_doc"]==source and x["parent_experiment_id"]=="REVIEW_EXISTING_GRAPH_USE_OF_SOURCE_RECALL_MATCH_AFTER_FULL"
+    assert x["next_experiment_ids"]==[execute]
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==pr["formal_arm_execution_count"]==0
+    assert pr["runtime_baseline_version"]=="0.268.0" and pr["runtime_schema"]=="se-subject-vm-runtime-v26"
+    assert pr["mechanism_commit"]=="7ddbc5b863c786d1beecaff21194beff5a8c6641"
+    assert pr["prereg_audit_head"]=="ce37a01be86512593332ac60b406cdb4145f8bc7"
+    assert pr["target_path"]==target and pr["target_identity"]==canonical and pr["target_file_sha256"]==file_sha
+    assert pr["source_identity_count"]==15 and pr["fresh_seeds"]==seeds
+    assert pr["conditions"]==["intact","source_recall_match_neural_cut"] and pr["ticks_per_arm"]==256
+    assert pr["initial_entities"]==24 and pr["max_entities"]==64
+    assert pr["input_port_width"]==462 and pr["objective_item_capacity"]==4
+    assert pr["all_match_port_count"]==16 and pr["effective_match_port_count"]==8
+    assert pr["multi_evidence_max_results"]==pr["thought_event_parent_capacity"]==2
+    assert pr["configuration_inactive_match_positions"]==[2,3]
+    assert pr["same_schema_width_owner_world_graph_both_arms"] is True
+    assert pr["source_owner_cleared"] is False and pr["recall_selection_changed"] is False and pr["working_set_changed"] is False
+    assert pr["reserved_match_nodes"] is False and pr["match_port_sampling_bias"] is False
+    assert pr["prefreeze"]=={"contract_tests_passed":5,"target_verify_passed":True,"target_rebuild_exact":True,"formal_arm_execution_count":0,"formal_result_root_absent":True}
+    assert pr["result_root_present_at_freeze"] is False
+    assert pr["new_shared_runtime_mechanism"] is False and pr["source_recall_specific_learner"] is False
+    assert pr["selection_qualification"] is False and pr["V7_authorized"] is False
+
+    pending=experiments[execute]; pp=pending["protocol"]
+    assert pending["status"]=="PENDING_CLEAN_PREREG_COMMIT_NATURAL_USE_EXECUTION" and pending["new_mechanism"] is False
+    assert pending["parent_experiment_id"]==rid and pending["source_doc"]==source
+    assert pp["execution_started"] is False and pp["formal_arm_execution_count"]==0
+    assert pp["target_identity"]==canonical and pp["target_file_sha256"]==file_sha and pp["formal_seeds"]==seeds
+    assert pp["independent_raw_only_assessment"] is True and pp["selection_qualification"] is False and pp["V7_authorized"] is False
+
+    ev=evidence[evid]
+    assert ev["status"]=="TARGET_FROZEN_ZERO_FORMAL_EXECUTION_NATURAL_USE_PANEL_PENDING"
+    assert ev["simulation_runs"]==ev["simulation_step_calls"]==ev["formal_arm_execution_count"]==0
+    assert ev["target_identity"]==canonical and ev["target_file_sha256"]==file_sha and ev["source_identity_count"]==15
+    assert ev["formal_seeds"]==seeds and ev["planned_formal_arm_count"]==32
+    assert ev["all_match_port_count"]==16 and ev["effective_match_port_count"]==8 and ev["multi_evidence_max_results"]==2
+    assert ev["prefreeze_contract_tests"]=="5/5" and ev["result_root_present_at_freeze"] is False
+    assert ev["source_recall_specific_learner"] is False and ev["selection_qualification"] is False and ev["V7_authorized"] is False
+
+    de=decisions[dec]
+    assert de["status"]=="NATURAL_USE_TARGET_FROZEN_EXECUTION_SEPARATE_NO_NEW_LEARNER_SELECTION_V7"
+    assert de["next_p0"]==execute and dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
+    by={item["id"]:item for item in issue["competing_explanations"]}
+    assert issue["status"]=="ACTIVE_SOURCE_RECALL_NATURAL_USE_TARGET_FROZEN_EXECUTION_PENDING"
+    assert issue["next_experiment_ids"]==[execute]
+    assert by["HYP-SUBNNR0-A-EXPOSURE"]["status"]=="SOURCE_RECALL_NATURAL_USE_TARGET_FROZEN_INCIDENCE_EXECUTION_PENDING"
+    assert by["HYP-SUBNNR0-B-OWNER"]["status"]=="EXISTING_SOURCE_RECALL_GRAPH_LEARNING_OWNERS_ADEQUATE_NO_NEW_OWNER"
+    assert by["HYP-SUBNNR0-C-VALUE"]["status"]=="ROLE_NEUTRAL_CONSUMER_PATH_ADEQUATE_SEMANTIC_VALUE_NOT_ADMITTED"
+    assert by["HYP-SUBNNR0-D-SELECTION"]["status"]=="GENERAL_LIFETIME_LEARNING_ADEQUATE_SELECTION_HOLD_NATURAL_MATCH_USE_EXECUTION_PENDING"
+    assert by["HYP-SUBNNR0-E-IDENTIFIABILITY"]["status"]=="SOURCE_RECALL_IDENTIFIABILITY_CLOSED_NATURAL_INCIDENCE_TARGET_FROZEN"
+    assert all(by[key]["next_experiment_ids"]==[execute] for key in by if key in {
+        "HYP-SUBNNR0-A-EXPOSURE","HYP-SUBNNR0-B-OWNER","HYP-SUBNNR0-C-VALUE","HYP-SUBNNR0-D-SELECTION","HYP-SUBNNR0-E-IDENTIFIABILITY"
+    })
+
+    target_path=ROOT/target
+    target_data=json_module.loads(target_path.read_text(encoding="utf-8"))
+    assert target_data["canonical_sha256"]==canonical
+    assert hashlib.sha256(target_path.read_bytes()).hexdigest()==file_sha
+    assert target_data["panel"]["seeds"]==seeds and target_data["panel"]["ticks_per_arm"]==256
+    assert target_data["configuration"]["multi_evidence_max_results"]==2
+    assert target_data["configuration"]["effective_match_positions_in_this_panel"]==[0,1]
+    assert target_data["configuration"]["inactive_match_positions_are_not_exposure_failures"]==[2,3]
+    assert len(target_data["source_identity"])==15
+    for item in target_data["source_identity"]:
+        assert hashlib.sha256((ROOT/item["path"]).read_bytes()).hexdigest()==item["sha256"]
 
     assert (ROOT/source).is_file()
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines()) < 160
-    assert "v0.412" in status and "0.268.0" in status
+    assert "v0.413" in status and "0.268.0" in status and "FORMAL 0/32" in status

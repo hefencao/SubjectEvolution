@@ -8640,6 +8640,75 @@
         "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION",
         "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION",
+      "evidence_class": "PREREGISTRATION",
+      "status": "TARGET_FROZEN_ZERO_FORMAL_EXECUTION_NATURAL_USE_PANEL_PENDING",
+      "source_doc": "docs/迭代/v0.413_source_recall_match自然消费观测预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "mechanism_commit": "7ddbc5b863c786d1beecaff21194beff5a8c6641",
+      "target_identity": "4567c0148b4addbe565eba9d3d79c3ac02f4f8cebc1825ebf5a5b6f72a930965",
+      "target_file_sha256": "805e2346f3b40ace76ae6de23017165fded01e5c231d4e7b8c89a6783334f033",
+      "source_identity_count": 15,
+      "formal_seeds": [
+        131501,
+        131502,
+        131503,
+        131504,
+        131505,
+        131506,
+        131507,
+        131508,
+        131509,
+        131510,
+        131511,
+        131512,
+        131513,
+        131514,
+        131515,
+        131516
+      ],
+      "conditions": [
+        "intact",
+        "source_recall_match_neural_cut"
+      ],
+      "ticks_per_arm": 256,
+      "planned_formal_arm_count": 32,
+      "formal_arm_execution_count": 0,
+      "fresh_seed_audit_head": "ce37a01be86512593332ac60b406cdb4145f8bc7",
+      "fresh_seed_exact_token_collisions": 0,
+      "input_port_width": 462,
+      "all_match_port_count": 16,
+      "effective_match_port_count": 8,
+      "multi_evidence_max_results": 2,
+      "thought_event_parent_capacity": 2,
+      "prefreeze_contract_tests": "5/5",
+      "target_verify_passed": true,
+      "target_rebuild_exact": true,
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_objective_item_source_recall_match_natural_use_v1",
+      "result_root_present_at_freeze": false,
+      "new_shared_runtime_mechanism": false,
+      "source_recall_specific_learner": false,
+      "selection_qualification": false,
+      "V7_authorized": false,
+      "artifacts": [
+        "docs/迭代/v0.413_source_recall_match自然消费观测预注册.md",
+        "studies/d1z_subject_vm_objective_item_source_recall_match_natural_use_v1/target.json",
+        "studies/d1z_subject_vm_objective_item_source_recall_match_natural_use_v1/contract.py",
+        "studies/d1z_subject_vm_objective_item_source_recall_match_natural_use_v1/run_panel.py",
+        "studies/d1z_subject_vm_objective_item_source_recall_match_natural_use_v1/assess.py",
+        "studies/d1z_subject_vm_objective_item_source_recall_match_natural_use_v1/fresh_seed_audit.json",
+        "studies/d1z_subject_vm_objective_item_source_recall_match_natural_use_v1/test_contract.py"
+      ],
+      "claim_boundary": "Preregistration only. No natural incidence result, Goal/value/solver claim, source-recall-specific learner, Selection or V7 qualification.",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
+      ]
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_EXISTING_GRAPH_USE_OF_SOURCE_RECALL_MATCH_AFTER_FULL",
+  "active_experiment_id": "PREREGISTER_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION",
   "next_experiment_ids": [
-    "PREREGISTER_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION"
+    "EXECUTE_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION"
   ],
   "experiments": [
     {
@@ -21615,53 +21615,163 @@
     {
       "id": "PREREGISTER_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION",
       "type": "PREREGISTRATION_UNIT",
-      "status": "PENDING_ZERO_SIM_NATURAL_USE_OBSERVATION_PREREGISTRATION",
+      "status": "PREREGISTRATION_COMPLETE_TARGET_FROZEN_EXECUTION_SEPARATE_SINGLE_USE_UNIT",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
-      "purpose": "Freeze a fresh role-neutral observation contract for the natural structural availability, realized graph consumption and ordinary lifetime-Learning use of the v0.411 source↔recall match ports without task labels, special wiring, Selection or runtime changes.",
+      "purpose": "Freeze before execution a fresh role-neutral paired observation of natural structural supply, exact exposure, causal graph use and ordinary lifetime-Learning mediation for the already-supported ObjectiveItem source↔Shared Recall match relation.",
       "parent_experiment_id": "REVIEW_EXISTING_GRAPH_USE_OF_SOURCE_RECALL_MATCH_AFTER_FULL",
-      "source_doc": "docs/迭代/v0.412_source_recall_match_existing_graph_learning_use_source-first审查.md",
+      "source_doc": "docs/迭代/v0.413_source_recall_match自然消费观测预注册.md",
       "stop_conditions": [
-        "Preregistration itself is Simulation=0; do not execute any formal world record before a clean preregistration commit.",
-        "Enable the already-supported v0.411 input schema only as an explicit study configuration; do not change shared runtime, recall width/cost/evolution or checkpoint state.",
-        "Founder structure must remain neutral and sample the complete dynamic input width without reserving nodes, boosting match-port probability, filtering sources for match wiring or repairing graphs after initialization.",
-        "Do not use X/Y→A→B, correct Action, Goal satisfaction, reward/value, winner/priority, fitness, Selection or V7 as source-selection, wiring, stopping or qualification labels.",
-        "Freeze observation and cut semantics before records: separate structural match-port availability, nonzero match-conditioned causal graph use, eligibility/write mediation and strict-later learned-state readback.",
-        "Do not infer a missing learner from low incidence: first distinguish absent structural wiring from present wiring without match events, causal use without write opportunity, and write without later manifestation."
+        "Formal execution is forbidden before the clean preregistration commit; formal execution count remains zero in this unit.",
+        "Use only the frozen target, seeds 131501..131516, 256 ticks per arm and the single-use project-external result root.",
+        "Both arms keep the same v0.411 schema/input width, world seed, neutral graph initializer, ObjectiveItem/source/recall/working-set owners and non-match inputs; the cut may zero only source-recall match neural coordinates immediately before execute_activation.",
+        "Keep historical natural-substrate K=2; positions 2..3 are configuration-inactive and are not exposure failures. Do not raise K/parent capacity after results.",
+        "Do not reserve match nodes, boost match-port wiring probability, filter seeds/sources by outcome, extend horizon, rescue censored sources or introduce Goal/value/reward/correctness/priority/winner/fitness labels.",
+        "Low incidence cannot by itself authorize a source-recall-specific learner/owner, Selection V7 or catalytic qualification."
       ],
       "protocol": {
+        "mode": "objective-item-source-recall-match-natural-use-v1-preregistration",
         "simulation_runs": 0,
         "simulation_step_calls": 0,
+        "formal_arm_execution_count": 0,
         "runtime_baseline_version": "0.268.0",
         "runtime_schema": "se-subject-vm-runtime-v26",
-        "review_commit": "7ddbc5b8",
-        "shared_runtime_change": false,
-        "new_mechanism_admitted": false,
-        "source_recall_match_schema_opt_in_required": true,
-        "neutral_full_dynamic_width_founder_required": true,
-        "special_match_port_wiring_forbidden": true,
-        "outcome_conditioned_source_filtering_forbidden": true,
-        "historical_frozen_panel_reuse_forbidden": true,
+        "mechanism_commit": "7ddbc5b863c786d1beecaff21194beff5a8c6641",
+        "prereg_audit_head": "ce37a01be86512593332ac60b406cdb4145f8bc7",
+        "target_path": "studies/d1z_subject_vm_objective_item_source_recall_match_natural_use_v1/target.json",
+        "target_identity": "4567c0148b4addbe565eba9d3d79c3ac02f4f8cebc1825ebf5a5b6f72a930965",
+        "target_file_sha256": "805e2346f3b40ace76ae6de23017165fded01e5c231d4e7b8c89a6783334f033",
+        "source_identity_count": 15,
+        "fresh_seeds": [
+          131501,
+          131502,
+          131503,
+          131504,
+          131505,
+          131506,
+          131507,
+          131508,
+          131509,
+          131510,
+          131511,
+          131512,
+          131513,
+          131514,
+          131515,
+          131516
+        ],
+        "conditions": [
+          "intact",
+          "source_recall_match_neural_cut"
+        ],
+        "ticks_per_arm": 256,
+        "initial_entities": 24,
+        "max_entities": 64,
+        "input_port_schema": "objective-entity-relation-objective-item-context-feedback-source-recall-match-input-ports-v1",
+        "input_port_width": 462,
+        "objective_item_capacity": 4,
+        "all_match_port_count": 16,
+        "effective_match_port_count": 8,
+        "multi_evidence_max_results": 2,
+        "thought_event_parent_capacity": 2,
+        "thought_event_capacity_per_subject": 64,
+        "thought_event_retention_ticks": 48,
+        "configuration_inactive_match_positions": [
+          2,
+          3
+        ],
+        "paired_cut": "post-overlay study-local zeroing of source-recall match neural coordinates only immediately before execute_activation",
+        "same_schema_width_owner_world_graph_both_arms": true,
+        "source_owner_cleared": false,
+        "recall_selection_changed": false,
+        "working_set_changed": false,
+        "reserved_match_nodes": false,
+        "match_port_sampling_bias": false,
+        "prefreeze": {
+          "contract_tests_passed": 5,
+          "target_verify_passed": true,
+          "target_rebuild_exact": true,
+          "formal_arm_execution_count": 0,
+          "formal_result_root_absent": true
+        },
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_objective_item_source_recall_match_natural_use_v1",
+        "result_root_present_at_freeze": false,
+        "new_shared_runtime_mechanism": false,
+        "source_recall_specific_learner": false,
         "selection_qualification": false,
         "V7_authorized": false,
-        "formal_target_frozen": false,
-        "formal_record_execution_count": 0,
-        "observation_axes": [
-          "structural nodes bound to source-recall match input ports",
-          "ticks with nonzero exact source-recall match values on structurally reachable ports",
-          "same-activation causal graph/output manifestation attributable to those ports",
-          "local/policy eligibility on causally reachable loci",
-          "later ordinary feedback-plasticity writes to stable loci",
-          "strict-later learned-state readback/ordinary manifestation"
-        ]
+        "next_p0": "EXECUTE_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION"
       },
       "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PREREGISTRATION",
         "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW",
         "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION",
         "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation preregistration only. No natural-use prevalence or learning result exists yet.",
+      "result_summary": "Target frozen at 4567c014…0965 with 15 pinned source identities; fresh exact-token-clean seeds 131501..131516, paired 256-tick arms, K=2 preserving the existing natural substrate, 16 ABI match ports / 8 configured-effective ports, prereg tests 5/5, formal execution 0/32 and result root absent. No new learner/owner/Selection mechanism.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION"
+      ]
+    },
+    {
+      "id": "EXECUTE_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION",
+      "type": "EXECUTION_UNIT",
+      "status": "PENDING_CLEAN_PREREG_COMMIT_NATURAL_USE_EXECUTION",
+      "evidence_class": "DEVELOPMENT_NATURAL_PAIRED_CAUSAL_OBSERVATION",
+      "new_mechanism": false,
+      "purpose": "Execute the frozen v0.413 paired natural-use panel exactly once, then assess raw reports independently with the frozen layered censor taxonomy.",
+      "parent_experiment_id": "PREREGISTER_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION",
+      "source_doc": "docs/迭代/v0.413_source_recall_match自然消费观测预注册.md",
+      "stop_conditions": [
+        "Run only from a clean commit containing the frozen preregistration and only after target verification from that commit.",
+        "Use only frozen seeds/conditions/horizon/K/capacities and the previously absent single-use result root.",
+        "Do not resume/rerun a final or partial formal seed after scientific results are read; runner/source failure requires a separate governance decision rather than target repair.",
+        "Do not assess until every frozen raw pair is complete; assessor reads raw reports only.",
+        "Do not change graph density, match-port probability, threshold, censor taxonomy or horizon after observing results; Selection/V7 remain blocked."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "execution_started": false,
+        "formal_arm_execution_count": 0,
+        "target_path": "studies/d1z_subject_vm_objective_item_source_recall_match_natural_use_v1/target.json",
+        "target_identity": "4567c0148b4addbe565eba9d3d79c3ac02f4f8cebc1825ebf5a5b6f72a930965",
+        "target_file_sha256": "805e2346f3b40ace76ae6de23017165fded01e5c231d4e7b8c89a6783334f033",
+        "source_commit": null,
+        "formal_seeds": [
+          131501,
+          131502,
+          131503,
+          131504,
+          131505,
+          131506,
+          131507,
+          131508,
+          131509,
+          131510,
+          131511,
+          131512,
+          131513,
+          131514,
+          131515,
+          131516
+        ],
+        "conditions": [
+          "intact",
+          "source_recall_match_neural_cut"
+        ],
+        "ticks_per_arm": 256,
+        "max_workers_not_scientific_identity": true,
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_objective_item_source_recall_match_natural_use_v1",
+        "independent_raw_only_assessment": true,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [],
+      "formal_evidence": false,
+      "result_summary": "Pending clean preregistration commit; no formal arm has executed and no natural-use scientific result exists.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

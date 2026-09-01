@@ -1,0 +1,21 @@
+{
+  "schema": "se-subject-vm-objective-item-source-recall-match-natural-use-study-v1",
+  "study_id": "SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE",
+  "status": "PREREGISTRATION_DESIGN_FROZEN_EXECUTION_NOT_STARTED",
+  "evidence_class": "DEVELOPMENT_NATURAL_PAIRED_CAUSAL_OBSERVATION",
+  "conditions": ["intact", "source_recall_match_neural_cut"],
+  "seeds": [131501,131502,131503,131504,131505,131506,131507,131508,131509,131510,131511,131512,131513,131514,131515,131516],
+  "ticks_per_arm": 256,
+  "initial_entities": 24,
+  "max_entities": 64,
+  "multi_evidence_max_results": 2,
+  "objective_item_capacity": 4,
+  "match_position_count_in_abi": 4,
+  "effective_match_positions": [0,1],
+  "formal_execution_count": 0,
+  "new_shared_runtime_mechanism": false,
+  "source_recall_specific_learner": false,
+  "selection_qualification": false,
+  "V7_authorized": false,
+  "result_root_policy": "project-external-single-use"
+}

@@ -1,0 +1,186 @@
+{
+  "schema": "se-subject-vm-objective-item-source-recall-match-natural-use-target-v1",
+  "study_id": "SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE",
+  "evidence_class": "DEVELOPMENT_NATURAL_PAIRED_CAUSAL_OBSERVATION",
+  "runtime_baseline_version": "0.268.0",
+  "question": "Under the existing role-neutral natural substrate, how often does the FULL-supported ObjectiveItem source-event × current Shared-Recall-position equality relation obtain ordinary graph wiring, exact nonzero exposure, paired causal manifestation, ordinary eligibility-to-write mediation, and strict-later learned-state readback?",
+  "panel": {
+    "seeds": [
+      131501,
+      131502,
+      131503,
+      131504,
+      131505,
+      131506,
+      131507,
+      131508,
+      131509,
+      131510,
+      131511,
+      131512,
+      131513,
+      131514,
+      131515,
+      131516
+    ],
+    "ticks_per_arm": 256,
+    "conditions": [
+      "intact",
+      "source_recall_match_neural_cut"
+    ],
+    "initial_entities": 24,
+    "max_entities": 64,
+    "backend": "cpu",
+    "planned_arm_runs": 32,
+    "budget_basis": "16 fresh sources × 256 ticks reuses the historical ObjectiveItem natural-exposure panel budget; neither source count nor horizon is chosen from source-recall outcomes",
+    "worker_count_not_scientific_identity": true
+  },
+  "fresh_seed_contract": {
+    "family": [
+      131501,
+      131516
+    ],
+    "selection_rule": "first complete 16-seed consecutive block after 131401..131416 with zero exact integer-token occurrence in Git-tracked authority at audit HEAD",
+    "result_root_absent_at_freeze": true,
+    "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_objective_item_source_recall_match_natural_use_v1"
+  },
+  "configuration": {
+    "input_schema": "objective-entity-relation-objective-item-context-feedback-source-recall-match-input-ports-v1",
+    "objective_item_capacity": 4,
+    "objective_item_reference_token_ports": [
+      6,
+      7,
+      19,
+      21
+    ],
+    "thought_event_capacity_per_subject": 64,
+    "thought_event_retention_ticks": 48,
+    "multi_evidence_max_results": 2,
+    "match_position_count_in_abi": 4,
+    "effective_match_positions_in_this_panel": [
+      0,
+      1
+    ],
+    "inactive_match_positions_are_not_exposure_failures": [
+      2,
+      3
+    ],
+    "k2_reason": "preserve the established natural ObjectiveItem/ordered-fact substrate and its parent capacity; raising K to 4 would also require changing ThoughtEvent parent capacity",
+    "graph_initializer": "existing v0.226 role-neutral seeded Bernoulli/uniform bounded initializer",
+    "reserved_match_nodes": false,
+    "match_port_sampling_bias": false
+  },
+  "paired_intervention": {
+    "shared_schema_and_input_width": true,
+    "shared_seed_world_and_graph_initializer": true,
+    "shared_objective_item_source_and_recall_owners": true,
+    "intact": "normal current-head activation-local source-recall overlay",
+    "source_recall_match_neural_cut": "study-local wrapper observes the post-overlay ordinary input, then zeros only all source-recall-match neural input coordinates immediately before execute_activation",
+    "source_owner_cleared": false,
+    "recall_selection_changed": false,
+    "working_set_changed": false,
+    "input_width_changed": false,
+    "observer_feedback_to_subject_or_world": false
+  },
+  "layered_estimands": [
+    "L0 lifetime structural supply to configured-effective match ports: expressed node, nonzero input gate, matching input port",
+    "L1 exact nonzero source-recall match exposure on configured-effective positions",
+    "L2 prefix-exact paired causal graph manifestation: identical pre-state/raw context, match cut only, differing action potentials",
+    "L3 prefix-exact match-conditioned eligibility manifestation",
+    "L4 later eligibility-to-feedback-write learned-state divergence with same base/context and equal pre-learned state",
+    "L5 strict-later learned-state readback: learned state differs while base state, eligibility and raw context re-align, then action potentials differ"
+  ],
+  "censor_taxonomy": [
+    "CENSOR_NO_EFFECTIVE_STRUCTURAL_SUPPLY",
+    "CENSOR_NO_EXACT_MATCH_EXPOSURE",
+    "MATCH_EXPOSURE_NO_PREFIX_EXACT_CAUSAL_MANIFESTATION",
+    "CAUSAL_MANIFESTATION_NO_ELIGIBILITY_TO_WRITE_MEDIATION",
+    "LEARNED_STATE_DIVERGENCE_NO_STRICT_LATER_READBACK",
+    "FULL_MATCH_CONDITIONED_LIFETIME_MEDIATION_OBSERVED"
+  ],
+  "assessment": {
+    "no_effect_size_floor": true,
+    "no_prevalence_threshold": true,
+    "no_panel_rescue": true,
+    "zero_and_censored_sources_retained": true,
+    "paired_prefix_alignment_required_for_direct_causal_claim": true,
+    "panel_result_is_descriptive_mechanism-incidence_evidence_not_capability_qualification": true
+  },
+  "stop_conditions": [
+    "Do not execute a formal seed before this target is frozen in a clean preregistration commit.",
+    "Do not modify target/source identities, seeds, horizon, K, graph density, capacities or port sampling after reading a formal result.",
+    "Do not reserve match-reading nodes or increase match-port founder/mutation probability.",
+    "Do not clear or mutate ObjectiveItem source owner, Shared Recall selection, working set, world state or non-match inputs in the cut arm.",
+    "Do not use Goal/value/reward/correctness/priority/winner/fitness/Selection labels to choose or assess sources.",
+    "Do not infer a missing learner from low wiring/exposure incidence; return to source-first review after the frozen panel.",
+    "Do not start Selection V7 or catalytic qualification from this study."
+  ],
+  "selection_qualification": false,
+  "V7_authorized": false,
+  "new_shared_runtime_mechanism": false,
+  "source_recall_specific_learner": false,
+  "claim_boundary": "Fresh role-neutral incidence and paired causal-use evidence for the already-supported relation only. No Goal/value/solver correctness, no universal natural-use claim, no Selection/catalytic qualification, and no authorization to tune wiring or add a relation-specific learner.",
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.413_source_recall_match自然消费观测预注册.md",
+      "sha256": "9514786371e87410cc4b65292cacec2930f356e9ecdec408936cb38489579c27"
+    },
+    {
+      "path": "studies/d1z_subject_vm_objective_item_source_recall_match_natural_use_v1/README.md",
+      "sha256": "45d4ac4155903923652c0c72995279ce5464ce300bfa18e73c4c56f6986197d4"
+    },
+    {
+      "path": "studies/d1z_subject_vm_objective_item_source_recall_match_natural_use_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "9318a4a477b4a49a2cd8530ae8822040083a9fac20ef93699ed2c11028482dcc"
+    },
+    {
+      "path": "studies/d1z_subject_vm_objective_item_source_recall_match_natural_use_v1/study.json",
+      "sha256": "e73a398cbbf3d7bff71fa5926a7eb16bf046f77b354e2616971989beb8565025"
+    },
+    {
+      "path": "studies/d1z_subject_vm_objective_item_source_recall_match_natural_use_v1/fresh_seed_audit.json",
+      "sha256": "e49031a90baf5a932368d823ccae7e62c104cea4251895cea57cf7f56469b45c"
+    },
+    {
+      "path": "studies/d1z_subject_vm_objective_item_source_recall_match_natural_use_v1/contract.py",
+      "sha256": "6e30a8e379dc65237c7c3d7f43b7d1b6ea9350ef6453cf69b26a927cdde243d6"
+    },
+    {
+      "path": "studies/d1z_subject_vm_objective_item_source_recall_match_natural_use_v1/run_panel.py",
+      "sha256": "c978fd6ef86348753fe0d9827e9c08bcb5378c535a377f306f336b6999025a47"
+    },
+    {
+      "path": "studies/d1z_subject_vm_objective_item_source_recall_match_natural_use_v1/assess.py",
+      "sha256": "59087b72302fc2df9f51fc6741ebab544cd8dfcdc743dd4ca0287b4171ab4cca"
+    },
+    {
+      "path": "studies/d1z_subject_vm_objective_item_source_recall_match_natural_use_v1/test_contract.py",
+      "sha256": "428e41e376d8845a0920756c6c27e717023247f85dcc39ac163adfcf0803ec48"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    },
+    {
+      "path": "studies/d1z_subject_vm_objective_item_trajectory_panel_v1/run_observation.py",
+      "sha256": "9d509c9fe8ec9a6659860049c5da3b32a61876707e8c445f6addc45341f01f94"
+    },
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "356ab55f0bc626b6990f201547e0bb42d139c319ec048694a5e2c1cad084985c"
+    },
+    {
+      "path": "src/se/subject_vm/ports.py",
+      "sha256": "56b2e21f5532c3e2569ae3db489befaec475bfec962fbfe1543a79fe01d88f58"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "1efb74cc8da3dd134ca576b58513adfc10e0098d2942a9fcc308ed622ba17811"
+    },
+    {
+      "path": "src/se/subject_vm/activation.py",
+      "sha256": "92f4e72ecac819bfaf7a72888420f2512fee648c4bc34358dc5952d1173d73e1"
+    }
+  ],
+  "canonical_sha256": "4567c0148b4addbe565eba9d3d79c3ac02f4f8cebc1825ebf5a5b6f72a930965"
+}
