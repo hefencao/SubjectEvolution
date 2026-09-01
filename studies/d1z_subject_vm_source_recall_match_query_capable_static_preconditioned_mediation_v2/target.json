@@ -1,0 +1,279 @@
+{
+  "schema": "se-subject-vm-source-recall-query-capable-static-preconditioned-candidate-target-v2",
+  "study_id": "SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-CAPABLE-STATIC-PRECONDITIONED-MEDIATION-V2",
+  "evidence_class": "PREREGISTRATION",
+  "parent_experiment_id": "REVIEW_SOURCE_RECALL_MATCH_TREATED_OWNER_RELATION_EXPOSURE_AFTER_CONDITIONAL_MEDIATION_PANEL",
+  "runtime_baseline_version": "0.268.0",
+  "question": "Within the same fixed fresh role-neutral founder budget, which structures retain the existing downstream match-reader→eligible-writer→future-readback substrate and also have ordinary graph production affordance for the currently configured Shared Recall query coordinates?",
+  "fresh_seed_audit": {
+    "schema": "se-fresh-exact-integer-token-audit-v1",
+    "audit_head": "ec0e876f",
+    "boundary_rule": "(?<![A-Za-z0-9])TOKEN(?![A-Za-z0-9])",
+    "rejected_previous_family": "146xxx already frozen/used by v0.419-v0.422 and explicitly forbidden for V2 reuse",
+    "selected_family": "163xxx",
+    "selected_seeds": {
+      "P1": [
+        163101,
+        163102,
+        163103,
+        163104,
+        163105,
+        163106,
+        163107,
+        163108,
+        163109,
+        163110,
+        163111,
+        163112,
+        163113,
+        163114,
+        163115,
+        163116,
+        163117,
+        163118,
+        163119,
+        163120,
+        163121,
+        163122,
+        163123,
+        163124,
+        163125,
+        163126,
+        163127,
+        163128,
+        163129,
+        163130,
+        163131,
+        163132
+      ],
+      "P2": [
+        163133,
+        163134,
+        163135,
+        163136,
+        163137,
+        163138,
+        163139,
+        163140,
+        163141,
+        163142,
+        163143,
+        163144,
+        163145,
+        163146,
+        163147,
+        163148,
+        163149,
+        163150,
+        163151,
+        163152,
+        163153,
+        163154,
+        163155,
+        163156,
+        163157,
+        163158,
+        163159,
+        163160,
+        163161,
+        163162,
+        163163,
+        163164
+      ]
+    },
+    "selected_range_git_exact_integer_token_hits": 0,
+    "selected_range_external_result_text_exact_integer_token_hits": 0,
+    "supply_not_read_during_audit": true
+  },
+  "candidate_panels": {
+    "P1": [
+      163101,
+      163102,
+      163103,
+      163104,
+      163105,
+      163106,
+      163107,
+      163108,
+      163109,
+      163110,
+      163111,
+      163112,
+      163113,
+      163114,
+      163115,
+      163116,
+      163117,
+      163118,
+      163119,
+      163120,
+      163121,
+      163122,
+      163123,
+      163124,
+      163125,
+      163126,
+      163127,
+      163128,
+      163129,
+      163130,
+      163131,
+      163132
+    ],
+    "P2": [
+      163133,
+      163134,
+      163135,
+      163136,
+      163137,
+      163138,
+      163139,
+      163140,
+      163141,
+      163142,
+      163143,
+      163144,
+      163145,
+      163146,
+      163147,
+      163148,
+      163149,
+      163150,
+      163151,
+      163152,
+      163153,
+      163154,
+      163155,
+      163156,
+      163157,
+      163158,
+      163159,
+      163160,
+      163161,
+      163162,
+      163163,
+      163164
+    ]
+  },
+  "structures_per_seed": 24,
+  "structures_per_panel": 768,
+  "total_fixed_structures": 1536,
+  "classifier": {
+    "schema": "static-source-recall-query-capable-causal-writer-future-readback-v2",
+    "v1_downstream_classifier_reused": true,
+    "v1_source_path": "studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/contract.py",
+    "request_emission_schema": "graph-token-ordered-cognition-operation-emission-v1",
+    "query_token_ports": [
+      20
+    ],
+    "query_ports_derived_from_active_config": true,
+    "query_writer_requirement": "expressed node with node_trace_port in active query_token_ports and nonzero node_trace_gate",
+    "query_writer_drive_requirement": "writer is structurally reachable from nonzero bias or ordinary input/recall/feedback ingress through valid existing d0/d1 activation edges",
+    "realized_query_value_or_world_timing_used": false,
+    "correct_action_goal_value_fitness_used": false,
+    "world_or_fitness_outcome_used": false,
+    "birth_mutation_enabled": false
+  },
+  "selection_rule": {
+    "order": [
+      "candidate_seed",
+      "source_row",
+      "structural_sha256"
+    ],
+    "deduplicate_structural_sha256": true,
+    "max_selected_per_panel": 8,
+    "minimum_selected_per_panel": 0,
+    "no_pool_widening": true,
+    "zero_or_under_cap_retained": true,
+    "static_positive_is_positive_fitness_trait": false,
+    "budget_origin": "same pre-supply 32+32 ×24 founder budget used before v0.420 outcome; not enlarged from observed sparse rate"
+  },
+  "later_dynamic_observer_requirements": [
+    "treated-owner retained ObjectiveItem count",
+    "treated-owner source-bearing ObjectiveItem count and source event ids",
+    "treated-owner recall requested and selected event ids",
+    "source-event set intersection selected-recall set",
+    "exact match coordinates and reader due",
+    "designated eligibility/write/strict-later readback"
+  ],
+  "execution_contract": {
+    "simulation_runs": 0,
+    "simulation_step_calls": 0,
+    "candidate_screen_only": true,
+    "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_source_recall_match_query_capable_static_preconditioned_mediation_v2_screen",
+    "result_root_absent_at_freeze": true,
+    "screen_only_after_clean_prereg_commit": true,
+    "screen_rerun_or_pool_extension": false
+  },
+  "reuse_146xxx_forbidden": true,
+  "population_prevalence_claim": false,
+  "selection_qualification": false,
+  "V7_authorized": false,
+  "correlated_motif_mutation_admitted": false,
+  "latent_ownership_admitted": false,
+  "source_recall_specific_learner_admitted": false,
+  "claim_boundary": "Fresh zero-Simulation V2 qualification only. Query-production is a generic active-ABI executability prerequisite, not a semantic source-recall wiring, target event, value, fitness or Selection label.",
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.424_source_recall_match_query_capable_static_preconditioned_mediation_v2候选预注册.md",
+      "sha256": "28edd2552b57f009cffd955b9e2b1c4cc9c5d1aa1366cb5f6760e15a9c347fc6"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_query_capable_static_preconditioned_mediation_v2/README.md",
+      "sha256": "9507c0173830ca801c86b58317fc1d16f239ee3f7c79d35a9acab318096cd101"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_query_capable_static_preconditioned_mediation_v2/fresh_seed_audit.json",
+      "sha256": "d218aaf5b31d331bcda62148fef19bb6d7c3d0dd9c44f2ba3dcf80dff910af7b"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_query_capable_static_preconditioned_mediation_v2/contract.py",
+      "sha256": "5134b203824367193bf1309cdff8ff423c8c45fa4c433f67fdbaff3ab40ed793"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_query_capable_static_preconditioned_mediation_v2/run_static_screen.py",
+      "sha256": "437ed022ff04edadc7f56d2f17e5f4834e181c75b034d0bc6cc6dcf85d324633"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_query_capable_static_preconditioned_mediation_v2/test_contract.py",
+      "sha256": "e638dad608abfbc0702061d9f7632a738ec35ccf4b9127bc3a9727825c3dea02"
+    },
+    {
+      "path": "docs/迭代/v0.423_source_recall_match_treated_owner_relation_exposure_source-first审查.md",
+      "sha256": "d795b8e1dcdd9313e81c5117668fdbc402d98387a5f7a811eafd7b4ecae75d37"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/contract.py",
+      "sha256": "f8f4796da230522c7b2f3f8f50442a898fc5274d661d769096bceac518066f79"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    },
+    {
+      "path": "studies/d1z_subject_vm_objective_item_trajectory_panel_v1/run_observation.py",
+      "sha256": "9d509c9fe8ec9a6659860049c5da3b32a61876707e8c445f6addc45341f01f94"
+    },
+    {
+      "path": "src/se/subject_vm/association.py",
+      "sha256": "c54c5d377a531a2c82d1db6da759595e8177b00751b43489e085683948c9c9cb"
+    },
+    {
+      "path": "src/se/subject_vm/activation.py",
+      "sha256": "92f4e72ecac819bfaf7a72888420f2512fee648c4bc34358dc5952d1173d73e1"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "1efb74cc8da3dd134ca576b58513adfc10e0098d2942a9fcc308ed622ba17811"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "40475695bc46ac6dd459a5db88669e01ffb123c65daea66badfd59f1adabbf04"
+    },
+    {
+      "path": "src/se/subject_vm/feedback_plasticity.py",
+      "sha256": "b440d8318c357135c8d7567417435fca85ddd0a1d51f50d96a2a02c2556ccada"
+    }
+  ],
+  "canonical_sha256": "07fd7aa7a34a69320d18a8f39129378577d1179353e391fab36da24206d49c18"
+}

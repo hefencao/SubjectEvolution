@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_SOURCE_RECALL_MATCH_TREATED_OWNER_RELATION_EXPOSURE_AFTER_CONDITIONAL_MEDIATION_PANEL",
+  "active_experiment_id": "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_QUERY_CAPABLE_STATIC_PRECONDITIONED_MEDIATION_CANDIDATES_V2",
   "next_experiment_ids": [
-    "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_QUERY_CAPABLE_STATIC_PRECONDITIONED_MEDIATION_CANDIDATES_V2"
+    "EXECUTE_FRESH_SOURCE_RECALL_MATCH_QUERY_CAPABLE_STATIC_PRECONDITION_SCREEN_V2"
   ],
   "experiments": [
     {
@@ -23157,12 +23157,12 @@
     {
       "id": "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_QUERY_CAPABLE_STATIC_PRECONDITIONED_MEDIATION_CANDIDATES_V2",
       "type": "PREREGISTRATION",
-      "status": "PENDING_FRESH_V2_QUERY_CAPABLE_STATIC_PRECONDITIONED_MEDIATION_CANDIDATE_PREREGISTRATION",
+      "status": "PREREGISTRATION_COMPLETE_V2_QUERY_CAPABLE_TARGET_FROZEN_SCREEN_SEPARATE_SINGLE_USE_UNIT",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
-      "purpose": "Freeze fresh result-blind structure identities and a V2 static eligibility classifier that retains downstream match-reader→eligible-writer→future-readback conditions and adds the active Shared Recall query-production affordance mechanically derived from config. Freeze owner-local source/recall identity observation before any new world run.",
+      "purpose": "Freeze fresh 163xxx candidate identities and V2 static classifier before supply: preserve v1 downstream reader→writer→future-readback and add config-derived structurally-driven Shared Recall query production affordance.",
       "parent_experiment_id": "REVIEW_SOURCE_RECALL_MATCH_TREATED_OWNER_RELATION_EXPOSURE_AFTER_CONDITIONAL_MEDIATION_PANEL",
-      "source_doc": "docs/迭代/v0.423_source_recall_match_treated_owner_relation_exposure_source-first审查.md",
+      "source_doc": "docs/迭代/v0.424_source_recall_match_query_capable_static_preconditioned_mediation_v2候选预注册.md",
       "stop_conditions": [
         "Preregister fresh identities, candidate budget, no-widening and V2 classifier before reading fresh structural supply.",
         "Do not reuse or posthoc select 146xxx structures from v0.422.",
@@ -23188,14 +23188,148 @@
         "owner_local_recall_selected_id_observer_required_for_later_dynamic_panel": true,
         "static_positive_fitness_trait": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "runtime_baseline_version": "0.268.0",
+        "target_path": "studies/d1z_subject_vm_source_recall_match_query_capable_static_preconditioned_mediation_v2/target.json",
+        "target_identity": "07fd7aa7a34a69320d18a8f39129378577d1179353e391fab36da24206d49c18",
+        "target_file_sha256": "f4bf801ae275577b3fdce8f630976a818d633ecc15497e72ce860b60c8b679ac",
+        "source_identity_count": 15,
+        "fresh_family": "163xxx",
+        "fresh_seeds": {
+          "P1": [
+            163101,
+            163102,
+            163103,
+            163104,
+            163105,
+            163106,
+            163107,
+            163108,
+            163109,
+            163110,
+            163111,
+            163112,
+            163113,
+            163114,
+            163115,
+            163116,
+            163117,
+            163118,
+            163119,
+            163120,
+            163121,
+            163122,
+            163123,
+            163124,
+            163125,
+            163126,
+            163127,
+            163128,
+            163129,
+            163130,
+            163131,
+            163132
+          ],
+          "P2": [
+            163133,
+            163134,
+            163135,
+            163136,
+            163137,
+            163138,
+            163139,
+            163140,
+            163141,
+            163142,
+            163143,
+            163144,
+            163145,
+            163146,
+            163147,
+            163148,
+            163149,
+            163150,
+            163151,
+            163152,
+            163153,
+            163154,
+            163155,
+            163156,
+            163157,
+            163158,
+            163159,
+            163160,
+            163161,
+            163162,
+            163163,
+            163164
+          ]
+        },
+        "structures_per_seed": 24,
+        "structures_per_panel": 768,
+        "total_fixed_structures": 1536,
+        "classifier_schema": "static-source-recall-query-capable-causal-writer-future-readback-v2",
+        "configured_query_token_ports": [
+          20
+        ],
+        "query_writer_structural_drive_required": true,
+        "v1_downstream_classifier_reused": true,
+        "max_selected_per_panel": 8,
+        "minimum_selected_per_panel": 0,
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_source_recall_match_query_capable_static_preconditioned_mediation_v2_screen",
+        "result_root_present_at_freeze": false,
+        "prefreeze": {
+          "contract_tests_passed": 5,
+          "target_verify_passed": true,
+          "formal_static_execution_count": 0,
+          "formal_result_root_absent": true
+        },
+        "future_static_screen_authorized": false,
+        "next_p0": "EXECUTE_FRESH_SOURCE_RECALL_MATCH_QUERY_CAPABLE_STATIC_PRECONDITION_SCREEN_V2"
       },
       "evidence_ids": [
         "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-TREATED-OWNER-RELATION-EXPOSURE-REVIEW",
-        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-PANEL"
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-CAPABLE-STATIC-PRECONDITION-V2-PREREGISTRATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending fresh V2 preregistration; no fresh structure pool, static supply result or new world execution exists.",
+      "result_summary": "Fresh 163101..163164, fixed 32+32 ×24 budget, no-widening rule, V1 downstream classifier reuse and config-derived query-production affordance are frozen before any fresh V2 supply is read.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_FRESH_SOURCE_RECALL_MATCH_QUERY_CAPABLE_STATIC_PRECONDITION_SCREEN_V2"
+      ]
+    },
+    {
+      "id": "EXECUTE_FRESH_SOURCE_RECALL_MATCH_QUERY_CAPABLE_STATIC_PRECONDITION_SCREEN_V2",
+      "type": "EXECUTION_UNIT",
+      "status": "PENDING_CLEAN_V2_PREREG_COMMIT_ZERO_SIM_STATIC_SCREEN",
+      "evidence_class": "DEVELOPMENT_STATIC_AUDIT",
+      "new_mechanism": false,
+      "purpose": "Execute the exact frozen v0.424 V2 query-capable static screen once from a clean prereg commit. No Simulation, pool widening, replacement or outcome tuning.",
+      "parent_experiment_id": "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_QUERY_CAPABLE_STATIC_PRECONDITIONED_MEDIATION_CANDIDATES_V2",
+      "source_doc": "docs/迭代/v0.424_source_recall_match_query_capable_static_preconditioned_mediation_v2候选预注册.md",
+      "stop_conditions": [
+        "Execute only after clean v0.424 prereg commit.",
+        "Use exactly frozen 163101..163164 and all 1536 candidates.",
+        "Simulation and Simulation.step remain zero.",
+        "No pool widening/replacement if zero or under-cap positives.",
+        "Do not infer fitness/Selection or admit new mechanism from static supply."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "formal_static_execution_count": 0,
+        "target_path": "studies/d1z_subject_vm_source_recall_match_query_capable_static_preconditioned_mediation_v2/target.json",
+        "target_identity": "07fd7aa7a34a69320d18a8f39129378577d1179353e391fab36da24206d49c18",
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_source_recall_match_query_capable_static_preconditioned_mediation_v2_screen",
+        "world_execution_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-CAPABLE-STATIC-PRECONDITION-V2-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending clean prereg commit; no fresh V2 supply has been read.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

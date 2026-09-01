@@ -4321,6 +4321,18 @@
         "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-PANEL"
       ],
       "next_p0": "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_QUERY_CAPABLE_STATIC_PRECONDITIONED_MEDIATION_CANDIDATES_V2"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-CAPABLE-STATIC-PRECONDITION-V2-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_QUERY_CAPABLE_STATIC_PRECONDITIONED_MEDIATION_CANDIDATES_V2",
+      "status": "V2_QUERY_CAPABLE_STATIC_TARGET_FROZEN_SCREEN_SEPARATE_NO_WORLD_SELECTION_V7",
+      "source_doc": "docs/迭代/v0.424_source_recall_match_query_capable_static_preconditioned_mediation_v2候选预注册.md",
+      "decision": "Freeze fresh 163101..163164 in the same pre-supply 32+32×24 budget. Reuse the existing downstream causal writer/future-readback classifier and add only config-derived query-production executability: a query-coordinate trace writer with ordinary structural drive potential. Zero positives remain valid and no widening is allowed. Execute static screen only after this clean prereg commit; no runtime mechanism, fitness, Selection or V7 is authorized.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-CAPABLE-STATIC-PRECONDITION-V2-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-TREATED-OWNER-RELATION-EXPOSURE-REVIEW"
+      ],
+      "next_p0": "EXECUTE_FRESH_SOURCE_RECALL_MATCH_QUERY_CAPABLE_STATIC_PRECONDITION_SCREEN_V2"
     }
   ]
 }

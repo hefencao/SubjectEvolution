@@ -6652,9 +6652,8 @@ def test_v0423_source_first_review_identifies_missing_config_derived_query_produ
     evid="EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-TREATED-OWNER-RELATION-EXPOSURE-REVIEW"
     dec="DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-TREATED-OWNER-RELATION-EXPOSURE-REVIEW"
 
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[next_id]
-    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==next_id
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]!=rid
+    assert next_id in experiments
     x=experiments[rid]; pr=x["protocol"]
     assert x["status"]=="COMPLETE_ZERO_SIM_ALL_CENSOR_EXPLAINED_BY_MISSING_QUERY_PRODUCTION_PRECONDITION_FRESH_V2_PREREG_NEXT" and x["new_mechanism"] is False
     assert pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["shared_runtime_change"] is False
@@ -6681,15 +6680,71 @@ def test_v0423_source_first_review_identifies_missing_config_derived_query_produ
 
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
     by={item["id"]:item for item in issue["competing_explanations"]}
-    assert issue["status"]=="ACTIVE_SOURCE_RECALL_QUERY_PRODUCTION_PRECONDITION_MISSING_FRESH_V2_PREREG_NEXT" and issue["next_experiment_ids"]==[next_id]
-    assert by["HYP-SUBNNR0-A-EXPOSURE"]["status"]=="ZERO_MATCH_EXPOSURE_EXPLAINED_BY_ZERO_NORM_SHARED_RECALL_QUERY_STUDY_PRECONDITION_REPAIR_NEXT"
-    assert by["HYP-SUBNNR0-B-OWNER"]["status"]=="NO_NEW_OWNER_QUERY_PRODUCTION_IS_EXISTING_GRAPH_ABI_AFFORDANCE"
-    assert by["HYP-SUBNNR0-D-SELECTION"]["status"]=="SELECTION_HOLD_STUDY_QUALIFICATION_REPAIR_ONLY_NO_ENRICHMENT"
+    assert evid in by["HYP-SUBNNR0-A-EXPOSURE"]["evidence_ids"] and evid in by["HYP-SUBNNR0-B-OWNER"]["evidence_ids"]
     nxt=experiments[next_id]
-    assert nxt["status"]=="PENDING_FRESH_V2_QUERY_CAPABLE_STATIC_PRECONDITIONED_MEDIATION_CANDIDATE_PREREGISTRATION"
+    assert nxt["status"]=="PREREGISTRATION_COMPLETE_V2_QUERY_CAPABLE_TARGET_FROZEN_SCREEN_SEPARATE_SINGLE_USE_UNIT"
     assert nxt["protocol"]["fresh_structure_identity_required"] is nxt["protocol"]["candidate_budget_frozen_before_supply"] is nxt["protocol"]["no_pool_widening"] is True
     assert nxt["protocol"]["reuse_146xxx_forbidden"] is nxt["protocol"]["query_production_affordance_required"] is nxt["protocol"]["query_ports_derived_from_active_config"] is True
     assert nxt["protocol"]["static_positive_fitness_trait"] is nxt["protocol"]["selection_qualification"] is nxt["protocol"]["V7_authorized"] is False
     assert (ROOT/source).is_file()
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
-    assert sum(1 for _ in status.splitlines())<160 and "v0.423" in status and "3/3" in status
+    assert sum(1 for _ in status.splitlines())<160
+
+
+
+def test_v0424_query_capable_v2_prereg_freezes_fresh_target_before_supply() -> None:
+    import hashlib
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="PREREGISTER_FRESH_SOURCE_RECALL_MATCH_QUERY_CAPABLE_STATIC_PRECONDITIONED_MEDIATION_CANDIDATES_V2"
+    execute="EXECUTE_FRESH_SOURCE_RECALL_MATCH_QUERY_CAPABLE_STATIC_PRECONDITION_SCREEN_V2"
+    source="docs/迭代/v0.424_source_recall_match_query_capable_static_preconditioned_mediation_v2候选预注册.md"
+    target="studies/d1z_subject_vm_source_recall_match_query_capable_static_preconditioned_mediation_v2/target.json"
+    evid="EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-CAPABLE-STATIC-PRECONDITION-V2-PREREGISTRATION"
+    dec="DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-CAPABLE-STATIC-PRECONDITION-V2-PREREGISTRATION"
+    canonical="07fd7aa7a34a69320d18a8f39129378577d1179353e391fab36da24206d49c18"
+    file_sha="f4bf801ae275577b3fdce8f630976a818d633ecc15497e72ce860b60c8b679ac"
+    P1=list(range(163101,163133)); P2=list(range(163133,163165))
+
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[execute]
+    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==execute
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="PREREGISTRATION_COMPLETE_V2_QUERY_CAPABLE_TARGET_FROZEN_SCREEN_SEPARATE_SINGLE_USE_UNIT" and x["new_mechanism"] is False
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==pr["formal_static_execution_count"]==0
+    assert pr["target_path"]==target and pr["target_identity"]==canonical and pr["target_file_sha256"]==file_sha and pr["source_identity_count"]==15
+    assert pr["fresh_family"]=="163xxx" and pr["fresh_seeds"]=={"P1":P1,"P2":P2}
+    assert pr["structures_per_seed"]==24 and pr["structures_per_panel"]==768 and pr["total_fixed_structures"]==1536
+    assert pr["classifier_schema"]=="static-source-recall-query-capable-causal-writer-future-readback-v2"
+    assert pr["configured_query_token_ports"]==[20] and pr["query_ports_derived_from_active_config"] is pr["query_writer_structural_drive_required"] is pr["v1_downstream_classifier_reused"] is True
+    assert pr["max_selected_per_panel"]==8 and pr["minimum_selected_per_panel"]==0 and pr["result_root_present_at_freeze"] is False
+    assert pr["prefreeze"]=={"contract_tests_passed":5,"target_verify_passed":True,"formal_static_execution_count":0,"formal_result_root_absent":True}
+    assert pr["future_static_screen_authorized"] is pr["static_positive_fitness_trait"] is pr["selection_qualification"] is pr["V7_authorized"] is False
+
+    t=_json(target)
+    assert t["canonical_sha256"]==canonical and hashlib.sha256((ROOT/target).read_bytes()).hexdigest()==file_sha
+    assert t["candidate_panels"]=={"P1":P1,"P2":P2} and t["total_fixed_structures"]==1536
+    assert t["classifier"]["v1_downstream_classifier_reused"] is t["classifier"]["query_ports_derived_from_active_config"] is True
+    assert t["classifier"]["query_token_ports"]==[20] and "ordinary" in t["classifier"]["query_writer_drive_requirement"]
+    assert t["selection_rule"]["no_pool_widening"] is True and t["selection_rule"]["minimum_selected_per_panel"]==0
+    assert t["reuse_146xxx_forbidden"] is True and len(t["later_dynamic_observer_requirements"])==6 and len(t["source_identity"])==15
+    for item in t["source_identity"]:
+        assert hashlib.sha256((ROOT/item["path"]).read_bytes()).hexdigest()==item["sha256"]
+
+    ev=evidence[evid]; de=decisions[dec]
+    assert ev["status"]=="V2_QUERY_CAPABLE_TARGET_FROZEN_ZERO_STATIC_EXECUTION_PRE_SUPPLY"
+    assert ev["simulation_runs"]==ev["simulation_step_calls"]==ev["formal_static_execution_count"]==0 and ev["total_fixed_structures"]==1536
+    assert ev["query_ports_derived_from_active_config"] is ev["v1_downstream_classifier_reused"] is ev["query_writer_structural_drive_required"] is True
+    assert de["status"]=="V2_QUERY_CAPABLE_STATIC_TARGET_FROZEN_SCREEN_SEPARATE_NO_WORLD_SELECTION_V7" and de["next_p0"]==execute
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
+    assert issue["status"]=="ACTIVE_SOURCE_RECALL_V2_QUERY_CAPABLE_STATIC_TARGET_FROZEN_SCREEN_NEXT" and issue["next_experiment_ids"]==[execute]
+    nxt=experiments[execute]
+    assert nxt["status"]=="PENDING_CLEAN_V2_PREREG_COMMIT_ZERO_SIM_STATIC_SCREEN" and nxt["protocol"]["formal_static_execution_count"]==0
+    assert (ROOT/source).is_file()
+    status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+    assert sum(1 for _ in status.splitlines())<160 and "v0.424" in status and "163101..163164" in status
