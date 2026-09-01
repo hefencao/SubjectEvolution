@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT",
+  "active_experiment_id": "EXECUTE_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT",
   "next_experiment_ids": [
-    "EXECUTE_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT"
+    "REVIEW_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_ZERO_JOINT_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -26722,12 +26722,12 @@
     {
       "id": "EXECUTE_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT",
       "type": "EXECUTION_UNIT",
-      "status": "PENDING_CLEAN_PREREG_COMMIT_FRESH_PRODUCTION_MATCHED_STANDING_SUPPLY_EXECUTION",
+      "status": "COMPLETE_PRODUCTION_F1_MATCHED_ENTRY_DOWNSTREAM_PRESENT_JOINT_ZERO_SOURCE_FIRST_REVIEW_NEXT",
       "evidence_class": "DEVELOPMENT_STATIC_AUDIT",
       "new_mechanism": false,
       "purpose": "Execute exactly once the frozen fresh180xxx corrected F1-v16 matched standing-entry structural supply audit against the production-owned unified NGLK SubjectVM profile before any Selection target.",
       "parent_experiment_id": "PREREGISTER_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT",
-      "source_doc": "docs/迭代/v0.459_exact_f1v16_production_unified_nglk_matched_standing_entry_supply预注册.md",
+      "source_doc": "docs/迭代/v0.460_exact_f1v16_production_unified_nglk_matched_standing_entry_supply结果.md",
       "stop_conditions": [
         "Execute only after clean v0.459 preregistration commit.",
         "Require target/source exactness, Git clean and result-root absence immediately before execution.",
@@ -26738,7 +26738,7 @@
       "protocol": {
         "simulation_runs": 0,
         "simulation_step_calls": 0,
-        "formal_supply_execution_count": 0,
+        "formal_supply_execution_count": 1,
         "target_path": "studies/d1z_subject_vm_exact_f1v16_production_unified_nglk_matched_standing_entry_supply_v1/target.json",
         "target_identity": "eb708f157fe6f3d33fc0f9f5e175b2046bcf83fb579726d022da119aeaa5ad42",
         "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_exact_f1v16_production_unified_nglk_matched_standing_entry_supply_v1",
@@ -26763,13 +26763,96 @@
         "production_profile_direct_owner": true,
         "fitness_or_selection_parent_choice": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "source_commit": "a9df8a27",
+        "preexecution_target_exact": true,
+        "preexecution_source_identity_exact": true,
+        "preexecution_git_clean": true,
+        "preexecution_result_root_absent": true,
+        "all_sources_all_generations_executed": true,
+        "generation_counts": {
+          "1": {
+            "query_positive": 27,
+            "downstream_positive": 1,
+            "joint_positive": 0,
+            "edge_lt8": 0
+          },
+          "2": {
+            "query_positive": 60,
+            "downstream_positive": 5,
+            "joint_positive": 0,
+            "edge_lt8": 5
+          },
+          "3": {
+            "query_positive": 94,
+            "downstream_positive": 9,
+            "joint_positive": 0,
+            "edge_lt8": 15
+          }
+        },
+        "final_generation_counts": {
+          "query_positive": 94,
+          "downstream_positive": 9,
+          "joint_positive": 0
+        },
+        "mate_structure_exact_copy_count": 2048,
+        "production_query_supply_observed": true,
+        "downstream_supply_observed": true,
+        "joint_supply_observed": false,
+        "selection_entry_structural_supply_qualified": false,
+        "result_path": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_exact_f1v16_production_unified_nglk_matched_standing_entry_supply_v1/result.json",
+        "result_canonical_sha256": "e472cdd2f7adf2a64be6afef3d2700344df902f9292dae89d598ca57812dbaa9",
+        "result_file_sha256": "0a1b2e6b954f8569c798459ca24e4a5dccc7e52b2eaa7bd5dc6b5940ce871fc7",
+        "result_summary_path": "studies/d1z_subject_vm_exact_f1v16_production_unified_nglk_matched_standing_entry_supply_v1/result_summary.json",
+        "result_summary_sha256": "2e4e4f18767cc42ff0dad769c0121fd6e12a87571de99c0d163bf8b5123a79a9",
+        "result_summary_file_sha256": "29497404f94c16dd1ffeb9937ece112c60ebedf3f40ced2d9f92cc1669ae6431",
+        "causal_attribution_to_NGLK_authorized": false,
+        "pool_widening": false,
+        "horizon_extension": false,
+        "generation4_authorized": false,
+        "next_p0": "REVIEW_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_ZERO_JOINT_SOURCE_FIRST"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-F1V16-PRODUCTION-UNIFIED-NGLK-MATCHED-STANDING-ENTRY-SUPPLY-PREREGISTRATION",
+        "EVID-SUBJECT-NN-EXACT-F1V16-PRODUCTION-UNIFIED-NGLK-MATCHED-STANDING-ENTRY-SUPPLY-RESULT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Fresh180xxx exact production F1 matched-entry audit completed once: query 27→60→94, downstream 1→5→9, joint 0→0→0; 2048/2048 mate copies exact. Production entry distribution now has downstream supply but joint supply remains unqualified. Independent source-family comparison cannot causally attribute 0→9 downstream to NGLK; zero-Simulation source-first matched/cut review next. Selection/V7 HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_ZERO_JOINT_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_ZERO_JOINT_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIM_DOWNSTREAM_EMERGENCE_QUERY_DOWNSTREAM_NONCOLOCATION_REVIEW",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Explain downstream emergence and persistent query/downstream non-colocation in the frozen production F1 matched-entry static result before any Selection or new mutation mechanism.",
+      "parent_experiment_id": "EXECUTE_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT",
+      "source_doc": "docs/迭代/v0.460_exact_f1v16_production_unified_nglk_matched_standing_entry_supply结果.md",
+      "stop_conditions": [
+        "Zero Simulation/world/fitness/Selection execution.",
+        "Do not widen pool, add generation4, replace sources or tune rates.",
+        "Do not attribute historical 0→9 downstream difference to NGLK without same-identity matched/cut evidence.",
+        "Review static structure locality/reachability/covariance first; any new mechanism requires separate admission."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
+        "frozen_result_only": true,
+        "same_identity_NGLK_cut_review_allowed": true,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-F1V16-PRODUCTION-UNIFIED-NGLK-MATCHED-STANDING-ENTRY-SUPPLY-RESULT",
         "EVID-SUBJECT-NN-EXACT-F1V16-PRODUCTION-UNIFIED-NGLK-MATCHED-STANDING-ENTRY-SUPPLY-PREREGISTRATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending clean v0.459 preregistration commit; fresh180xxx supply has not been executed.",
+      "result_summary": "Pending zero-Simulation source-first review of 9 downstream-positive but 0 joint-positive production matched-entry structures.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

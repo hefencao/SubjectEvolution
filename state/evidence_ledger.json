@@ -10951,6 +10951,67 @@
         "selection_qualification": false,
         "V7_authorized": false
       }
+    },
+    {
+      "id": "EVID-SUBJECT-NN-EXACT-F1V16-PRODUCTION-UNIFIED-NGLK-MATCHED-STANDING-ENTRY-SUPPLY-RESULT",
+      "experiment_id": "EXECUTE_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT",
+      "evidence_class": "DEVELOPMENT_STATIC_AUDIT",
+      "status": "PRODUCTION_F1_MATCHED_ENTRY_DOWNSTREAM_SUPPLY_PRESENT_JOINT_ZERO",
+      "source_doc": "docs/迭代/v0.460_exact_f1v16_production_unified_nglk_matched_standing_entry_supply结果.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "fresh_sources": [
+          180101,
+          180105,
+          180109,
+          180113,
+          180117,
+          180121,
+          180125,
+          180129
+        ],
+        "fixed_standing_mutation_births": 6144,
+        "independent_final_structures": 2048,
+        "generation_counts": {
+          "1": {
+            "query": 27,
+            "downstream": 1,
+            "joint": 0
+          },
+          "2": {
+            "query": 60,
+            "downstream": 5,
+            "joint": 0
+          },
+          "3": {
+            "query": 94,
+            "downstream": 9,
+            "joint": 0
+          }
+        },
+        "mate_structure_exact_copy_count": 2048,
+        "downstream_positive_sources": 6,
+        "production_query_supply_observed": true,
+        "downstream_supply_observed": true,
+        "joint_supply_observed": false,
+        "selection_entry_structural_supply_qualified": false,
+        "causal_attribution_to_NGLK_authorized": false,
+        "result_canonical_sha256": "e472cdd2f7adf2a64be6afef3d2700344df902f9292dae89d598ca57812dbaa9",
+        "result_file_sha256": "0a1b2e6b954f8569c798459ca24e4a5dccc7e52b2eaa7bd5dc6b5940ce871fc7",
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.460_exact_f1v16_production_unified_nglk_matched_standing_entry_supply结果.md",
+        "studies/d1z_subject_vm_exact_f1v16_production_unified_nglk_matched_standing_entry_supply_v1/result_summary.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-F1V16-PRODUCTION-UNIFIED-NGLK-MATCHED-STANDING-ENTRY-SUPPLY-PREREGISTRATION",
+        "EVID-SUBJECT-NN-PRODUCTION-F1-UNIFIED-SUBJECT-VM-PROFILE-INTEGRATION"
+      ],
+      "claim_boundary": "Fresh zero-Simulation static structural supply only. Downstream supply is observed, joint supply is not. Independent-family comparison does not identify NGLK causality and does not qualify Selection/V7."
     }
   ]
 }

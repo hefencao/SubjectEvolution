@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_FRESH_PRODUCTION_F1_MATCHED_STANDING_ENTRY_TARGET_FROZEN_EXECUTION_NEXT",
+      "status": "ACTIVE_PRODUCTION_F1_MATCHED_ENTRY_DOWNSTREAM_PRESENT_JOINT_ZERO_SOURCE_FIRST_REVIEW_NEXT",
       "question": "Can the unified entity-local Subject Graph preserve a Goal through infeasible candidates, use ordered cognition operations plus bounded entity/relation references to traverse X/Y reproduction -> energy residual -> A insufficient -> B viable, and learn to compress the deep chain without oracle targets or designer value?",
       "competing_explanations": [
         {
@@ -2326,7 +2326,7 @@
             "EVID-SUBJECT-NN-F1V16-NGLK-PRODUCTION-CONFIG-COMPOSITION-REVIEW"
           ],
           "next_experiment_ids": [
-            "EXECUTE_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT"
+            "REVIEW_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_ZERO_JOINT_SOURCE_FIRST"
           ]
         },
         {
@@ -2371,7 +2371,7 @@
             "EVID-SUBJECT-NN-F1V16-NGLK-PRODUCTION-CONFIG-COMPOSITION-REVIEW"
           ],
           "next_experiment_ids": [
-            "EXECUTE_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT"
+            "REVIEW_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_ZERO_JOINT_SOURCE_FIRST"
           ]
         },
         {
@@ -2407,7 +2407,7 @@
             "EVID-SUBJECT-NN-F1V16-NGLK-PRODUCTION-CONFIG-COMPOSITION-REVIEW"
           ],
           "next_experiment_ids": [
-            "EXECUTE_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT"
+            "REVIEW_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_ZERO_JOINT_SOURCE_FIRST"
           ]
         },
         {
@@ -2446,7 +2446,7 @@
             "EVID-SUBJECT-NN-F1V16-NGLK-PRODUCTION-CONFIG-COMPOSITION-REVIEW"
           ],
           "next_experiment_ids": [
-            "EXECUTE_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT"
+            "REVIEW_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_ZERO_JOINT_SOURCE_FIRST"
           ]
         },
         {
@@ -2485,12 +2485,12 @@
             "EVID-SUBJECT-NN-F1V16-NGLK-PRODUCTION-CONFIG-COMPOSITION-REVIEW"
           ],
           "next_experiment_ids": [
-            "EXECUTE_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT"
+            "REVIEW_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_ZERO_JOINT_SOURCE_FIRST"
           ]
         }
       ],
       "next_experiment_ids": [
-        "EXECUTE_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT"
+        "REVIEW_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_ZERO_JOINT_SOURCE_FIRST"
       ],
       "note": "v0.456 NGLK implementation is complete at source/focused level; bounded FULL on baseline 5841c998 is the sole remaining engineering commit gate. No fresh supply/Selection inference before FULL closure."
     },
@@ -5821,7 +5821,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "EXECUTE_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT"
+    "REVIEW_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_ZERO_JOINT_SOURCE_FIRST"
   ],
   "note": "v0.458: production unified F1 SubjectVM profile and generic primary-world settlement-batch preservation are implemented at 0.272.0. FULL is the only current gate; no fresh supply or Selection/V7 before complete/pass."
 }

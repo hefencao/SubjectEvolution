@@ -4732,6 +4732,18 @@
         "EVID-SUBJECT-NN-F1V16-NGLK-PRODUCTION-CONFIG-COMPOSITION-REVIEW"
       ],
       "next_p0": "PREREGISTER_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-EXACT-F1V16-PRODUCTION-UNIFIED-NGLK-MATCHED-STANDING-ENTRY-SUPPLY-RESULT",
+      "experiment_id": "EXECUTE_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT",
+      "status": "HOLD_SELECTION_REVIEW_DOWNSTREAM_EMERGENCE_AND_ZERO_JOINT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.460_exact_f1v16_production_unified_nglk_matched_standing_entry_supply结果.md",
+      "decision": "Accept the fresh production matched-entry result as evidence that downstream-positive structures now exist under the production+NGLK profile, while joint query+downstream supply remains zero. Do not infer NGLK causality from the historical independent-family comparison and do not widen the pool or enter Selection. Review same-identity static locality/covariance/reachability first.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-F1V16-PRODUCTION-UNIFIED-NGLK-MATCHED-STANDING-ENTRY-SUPPLY-RESULT",
+        "EVID-SUBJECT-NN-EXACT-F1V16-PRODUCTION-UNIFIED-NGLK-MATCHED-STANDING-ENTRY-SUPPLY-PREREGISTRATION"
+      ],
+      "next_p0": "REVIEW_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_ZERO_JOINT_SOURCE_FIRST"
     }
   ]
 }

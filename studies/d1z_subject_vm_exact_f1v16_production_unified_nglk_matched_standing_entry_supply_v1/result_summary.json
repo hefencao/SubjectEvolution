@@ -1,0 +1,87 @@
+{
+  "feedback_ingress_mutation_totals": {
+    "gate_mutations": 2015,
+    "inherited_births": 6144,
+    "mutated_births": 3063,
+    "port_mutations": 3002
+  },
+  "feedback_plasticity_mutation_totals": {
+    "disabled_carriers": 11,
+    "edge_eligibility_mutations": 2377,
+    "edge_temporal_mix_mutations": 2370,
+    "inherited_births": 6144,
+    "mutated_births": 3520,
+    "node_eligibility_mutations": 2328,
+    "node_temporal_mix_mutations": 2324
+  },
+  "final_generation_counts": {
+    "downstream_positive": 9,
+    "joint_positive": 0,
+    "query_positive": 94
+  },
+  "fitness_or_selection_parent_choice": false,
+  "fixed_standing_mutation_births": 6144,
+  "generation_counts": {
+    "1": {
+      "downstream_positive": 1,
+      "edge_lt8": 0,
+      "joint_positive": 0,
+      "query_positive": 27
+    },
+    "2": {
+      "downstream_positive": 5,
+      "edge_lt8": 5,
+      "joint_positive": 0,
+      "query_positive": 60
+    },
+    "3": {
+      "downstream_positive": 9,
+      "edge_lt8": 15,
+      "joint_positive": 0,
+      "query_positive": 94
+    }
+  },
+  "independent_final_structures": 2048,
+  "interpretation": {
+    "V7_authorized": false,
+    "comparison_to_v0453": {
+      "causal_attribution_to_NGLK_authorized": false,
+      "reason": "fresh source family differs; source-first matched/cut review required before attributing downstream emergence to NGLK",
+      "v0453_final_downstream": 0,
+      "v0453_final_joint": 0,
+      "v0453_final_query": 78,
+      "v0460_final_downstream": 9,
+      "v0460_final_joint": 0,
+      "v0460_final_query": 94
+    },
+    "downstream_supply_observed": true,
+    "joint_supply_observed": false,
+    "mate_copy_exact_all": true,
+    "next_required": "zero-Simulation source-first review of downstream emergence and persistent query/downstream non-colocation",
+    "pool_widening_or_generation4_authorized": false,
+    "production_query_supply_observed": true,
+    "selection_entry_structural_supply_qualified": false,
+    "selection_qualification": false
+  },
+  "mate_structure_exact_copy_count": 2048,
+  "physical_founders": 4096,
+  "result_canonical_sha256": "e472cdd2f7adf2a64be6afef3d2700344df902f9292dae89d598ca57812dbaa9",
+  "result_file_sha256": "0a1b2e6b954f8569c798459ca24e4a5dccc7e52b2eaa7bd5dc6b5940ce871fc7",
+  "schema": "se-subject-vm-exact-f1v16-production-unified-nglk-matched-standing-entry-result-summary-v1",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_count": 8,
+  "study_id": "SUBJECT-NN-EXACT-F1V16-PRODUCTION-UNIFIED-NGLK-MATCHED-STANDING-ENTRY-SUPPLY-V1",
+  "summary_sha256": "2e4e4f18767cc42ff0dad769c0121fd6e12a87571de99c0d163bf8b5123a79a9",
+  "target_identity": "eb708f157fe6f3d33fc0f9f5e175b2046bcf83fb579726d022da119aeaa5ad42",
+  "topology_mutation_totals": {
+    "edge_parameter_mutations": 3004,
+    "edge_routing_mutations": 3028,
+    "inherited_births": 6144,
+    "mutated_births": 4633,
+    "neutralized_edges": 15,
+    "node_input_mutations": 3033,
+    "node_modulation_mutations": 3003,
+    "node_trace_mutations": 3012
+  }
+}
