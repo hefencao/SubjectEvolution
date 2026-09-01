@@ -10318,6 +10318,54 @@
         "EVID-SUBJECT-NN-STANDING-MUTATION-OPPORTUNITY-SUPPLY-SELECTION-GATE-REVIEW"
       ],
       "claim_boundary": "Preregistration only. Fresh identities, exact ecological profile and fixed 18432-birth neutral budget are frozen before any 174xxx structural supply read. No prevalence/fitness/Selection/V7 claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-ECOLOGICAL-REPEATED-BIRTH-NEUTRAL-SUPPLY-RESULT",
+      "experiment_id": "EXECUTE_FRESH_GENERIC_FULL_SUPPORT_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_AUDIT",
+      "evidence_class": "DEVELOPMENT_STATIC_AUDIT",
+      "status": "FRESH_ECOLOGICAL_18432_BIRTHS_COMPLETE_ZERO_JOINT_MUTATION_ACTIVE_SECOND_ECOLOGICAL_NEGATIVE",
+      "source_doc": "docs/迭代/v0.444_generic_full_support_ecological_repeated_birth_neutral_supply结果.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal_supply_execution_count": 1,
+      "target_identity": "c2b352d87426098d1389554bca541a01065f182fed71f2f6bab89fe0a0598f92",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_ecological_repeated_birth_neutral_supply_v1",
+      "result_canonical_sha256": "c2184a7c75525d453aa4b83e4fae1d5594cf44756c972ea408cc8caf0ba9de74",
+      "result_file_sha256": "953f20dc43af9aa0c4924087bbef89daed447fb749da86448061bd337dada085",
+      "result_summary_sha256": "29579c2ccc46f0f8e48304a72ad03d6e5ceeafeded5f9cedd95bb7fd7fcee22c",
+      "result_summary_file_sha256": "774b9e8462d743e313ee50c505f88e3d403ab187fd797c752c0e2210d3ffdf51",
+      "findings": {
+        "fresh_founder_count": 1536,
+        "trajectory_count": 6144,
+        "replacement_generations": 3,
+        "fixed_births": 18432,
+        "founder_query_positive": 331,
+        "founder_downstream_positive": 1,
+        "founder_joint_positive": 0,
+        "g1_joint": 0,
+        "g2_joint": 0,
+        "g3_joint": 0,
+        "eligible_founder_trajectories": 1324,
+        "eligible_joint": 0,
+        "topology_mutated_births": 176,
+        "feedback_ingress_mutated_births": 127,
+        "feedback_plasticity_mutated_births": 120,
+        "all_three_owner_mutated_births": 0,
+        "mutation_activity_present": true,
+        "second_fixed_ecological_joint_negative": true,
+        "selection_qualification": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.444_generic_full_support_ecological_repeated_birth_neutral_supply结果.md",
+        "docs/results/SUBJECT_NN_GENERIC_FULL_SUPPORT_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY.md",
+        "studies/d1z_subject_vm_generic_full_support_ecological_repeated_birth_neutral_supply_v1/result_summary.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_ecological_repeated_birth_neutral_supply_v1/result.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-ECOLOGICAL-REPEATED-BIRTH-NEUTRAL-SUPPLY-PREREGISTRATION",
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-BIRTH-MUTATION-INTENSITY-ANCHOR-SUPPLY-RESULT"
+      ],
+      "claim_boundary": "Fresh finite ecological p=0.01 repeated-birth structural supply audit. Establishes zero observed joint in the frozen 18432-birth budget despite mutation activity; does not prove impossible supply or qualify/fail Selection and does not admit a new mutation organization mechanism."
     }
   ]
 }

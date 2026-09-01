@@ -1,0 +1,196 @@
+{
+  "V7_authorized": false,
+  "eligible_founder_trajectories": 1324,
+  "first_joint_generation": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "none": 6144
+  },
+  "fitness_or_selection_parent_choice": false,
+  "fixed_births": 18432,
+  "founder_counts": {
+    "founder_downstream_positive": 1,
+    "founder_joint_positive": 0,
+    "founder_query_positive": 331,
+    "founder_structures": 1536
+  },
+  "fresh_founder_count": 1536,
+  "generation_counts": {
+    "1": {
+      "all_three_owner_mutated_births": 0,
+      "descendants": 6144,
+      "downstream_positive": 4,
+      "eligible_founder_trajectory_joint": 0,
+      "feedback_ingress_mutated_births": 47,
+      "feedback_plasticity_mutated_births": 47,
+      "joint_positive": 0,
+      "query_positive": 1324,
+      "topology_mutated_births": 56
+    },
+    "2": {
+      "all_three_owner_mutated_births": 0,
+      "descendants": 6144,
+      "downstream_positive": 4,
+      "eligible_founder_trajectory_joint": 0,
+      "feedback_ingress_mutated_births": 37,
+      "feedback_plasticity_mutated_births": 39,
+      "joint_positive": 0,
+      "query_positive": 1323,
+      "topology_mutated_births": 59
+    },
+    "3": {
+      "all_three_owner_mutated_births": 0,
+      "descendants": 6144,
+      "downstream_positive": 4,
+      "eligible_founder_trajectory_joint": 0,
+      "feedback_ingress_mutated_births": 43,
+      "feedback_plasticity_mutated_births": 34,
+      "joint_positive": 0,
+      "query_positive": 1323,
+      "topology_mutated_births": 61
+    }
+  },
+  "interpretation": {
+    "all_three_owner_same_birth_mutation_observed": false,
+    "fixed_budget_zero_joint": true,
+    "mutation_activity_present": true,
+    "pool_widening_or_generation4_authorized": false,
+    "source_first_owner_composition_review_required_before_more_ecological_supply_or_selection": true,
+    "zero_does_not_prove_impossibility": true
+  },
+  "joint_supply_observed": false,
+  "ordinary_ecological_repeated_birth_joint_supply_qualified": false,
+  "owner_mutation_totals": {
+    "all_three_owner_mutated_births": 0,
+    "feedback_ingress_mutated_births": 127,
+    "feedback_plasticity_mutated_births": 120,
+    "topology_mutated_births": 176
+  },
+  "panels": {
+    "P1": {
+      "all_trajectories_executed": true,
+      "founder_counts": {
+        "founder_downstream_positive": 1,
+        "founder_joint_positive": 0,
+        "founder_query_positive": 156,
+        "founder_structures": 768
+      },
+      "generation_counts": {
+        "1": {
+          "all_three_owner_mutated_births": 0,
+          "descendants": 3072,
+          "downstream_positive": 4,
+          "eligible_founder_trajectory_joint": 0,
+          "feedback_ingress_mutated_births": 20,
+          "feedback_plasticity_mutated_births": 24,
+          "joint_positive": 0,
+          "query_positive": 624,
+          "topology_mutated_births": 33
+        },
+        "2": {
+          "all_three_owner_mutated_births": 0,
+          "descendants": 3072,
+          "downstream_positive": 4,
+          "eligible_founder_trajectory_joint": 0,
+          "feedback_ingress_mutated_births": 23,
+          "feedback_plasticity_mutated_births": 19,
+          "joint_positive": 0,
+          "query_positive": 624,
+          "topology_mutated_births": 26
+        },
+        "3": {
+          "all_three_owner_mutated_births": 0,
+          "descendants": 3072,
+          "downstream_positive": 4,
+          "eligible_founder_trajectory_joint": 0,
+          "feedback_ingress_mutated_births": 23,
+          "feedback_plasticity_mutated_births": 23,
+          "joint_positive": 0,
+          "query_positive": 624,
+          "topology_mutated_births": 28
+        }
+      },
+      "identity_structure_digest": "cdd2580bd9dfbec2f0996ffc42797149fb862df249dfc7f0bc40f7731947b37d",
+      "positive_descriptors": [],
+      "trajectory_counts": {
+        "eligible_founder_trajectories": 624,
+        "first_joint_generation": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "none": 3072
+        },
+        "trajectories": 3072
+      }
+    },
+    "P2": {
+      "all_trajectories_executed": true,
+      "founder_counts": {
+        "founder_downstream_positive": 0,
+        "founder_joint_positive": 0,
+        "founder_query_positive": 175,
+        "founder_structures": 768
+      },
+      "generation_counts": {
+        "1": {
+          "all_three_owner_mutated_births": 0,
+          "descendants": 3072,
+          "downstream_positive": 0,
+          "eligible_founder_trajectory_joint": 0,
+          "feedback_ingress_mutated_births": 27,
+          "feedback_plasticity_mutated_births": 23,
+          "joint_positive": 0,
+          "query_positive": 700,
+          "topology_mutated_births": 23
+        },
+        "2": {
+          "all_three_owner_mutated_births": 0,
+          "descendants": 3072,
+          "downstream_positive": 0,
+          "eligible_founder_trajectory_joint": 0,
+          "feedback_ingress_mutated_births": 14,
+          "feedback_plasticity_mutated_births": 20,
+          "joint_positive": 0,
+          "query_positive": 699,
+          "topology_mutated_births": 33
+        },
+        "3": {
+          "all_three_owner_mutated_births": 0,
+          "descendants": 3072,
+          "downstream_positive": 0,
+          "eligible_founder_trajectory_joint": 0,
+          "feedback_ingress_mutated_births": 20,
+          "feedback_plasticity_mutated_births": 11,
+          "joint_positive": 0,
+          "query_positive": 699,
+          "topology_mutated_births": 33
+        }
+      },
+      "identity_structure_digest": "955c8bfc81f4c41162940ca6f3f65013e9604d11fbf4ec7b6ac8706a38b91a84",
+      "positive_descriptors": [],
+      "trajectory_counts": {
+        "eligible_founder_trajectories": 700,
+        "first_joint_generation": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "none": 3072
+        },
+        "trajectories": 3072
+      }
+    }
+  },
+  "replacement_generations": 3,
+  "result_canonical_sha256": "c2184a7c75525d453aa4b83e4fae1d5594cf44756c972ea408cc8caf0ba9de74",
+  "result_file_sha256": "953f20dc43af9aa0c4924087bbef89daed447fb749da86448061bd337dada085",
+  "schema": "se-subject-vm-generic-full-support-ecological-repeated-birth-neutral-supply-summary-v1",
+  "second_fixed_ecological_joint_negative_after_v0433_one_birth_zero": true,
+  "selection_qualification": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "study_id": "SUBJECT-NN-GENERIC-FULL-SUPPORT-ECOLOGICAL-REPEATED-BIRTH-NEUTRAL-SUPPLY-V1",
+  "summary_sha256": "29579c2ccc46f0f8e48304a72ad03d6e5ceeafeded5f9cedd95bb7fd7fcee22c",
+  "target_identity": "c2b352d87426098d1389554bca541a01065f182fed71f2f6bab89fe0a0598f92",
+  "trajectory_count": 6144
+}

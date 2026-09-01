@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_PREREG_FROZEN_EXECUTION_NEXT",
+      "status": "ACTIVE_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_SECOND_NEGATIVE_OWNER_COMPOSITION_REVIEW_NEXT",
       "question": "Can the unified entity-local Subject Graph preserve a Goal through infeasible candidates, use ordered cognition operations plus bounded entity/relation references to traverse X/Y reproduction -> energy residual -> A insufficient -> B viable, and learn to compress the deep chain without oracle targets or designer value?",
       "competing_explanations": [
         {
@@ -2453,9 +2453,9 @@
         }
       ],
       "next_experiment_ids": [
-        "EXECUTE_FRESH_GENERIC_FULL_SUPPORT_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_AUDIT"
+        "REVIEW_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_OWNER_COMPOSITION_SUPPLY_SOURCE_FIRST"
       ],
-      "note": "v0.443 freezes clean 174xxx exact ecological-full-support repeated-birth neutral supply before any fresh supply read: 1536 founders ×4 trajectories ×3 generations = 18432 births. Selection/V7 remain HOLD pending single-use execution/result."
+      "note": "v0.444 completes fresh ecological p=0.01 6144 trajectories ×3 = 18432 births with joint=0 despite topology/ingress/plasticity mutation activity 176/127/120 and all-three-owner same-birth=0. This is the second fixed ecological joint zero after v0.433; no pool/generation/rate rescue. Source-first owner-composition review is next; Selection/V7 remain HOLD."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -5784,7 +5784,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "EXECUTE_FRESH_GENERIC_FULL_SUPPORT_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_AUDIT"
+    "REVIEW_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_OWNER_COMPOSITION_SUPPLY_SOURCE_FIRST"
   ],
   "note": "v0.434 hash-exact replay finds all 19 downstream-positive existing-anchor children in query-negative lineages; standing query-positive lineages include 254 TTT births and 11 near-misses but zero downstream. Next is fresh three-generation one-to-one neutral standing accumulation; no new operator/Selection."
 }

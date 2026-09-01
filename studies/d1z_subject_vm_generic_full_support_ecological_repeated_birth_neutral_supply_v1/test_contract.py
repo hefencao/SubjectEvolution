@@ -26,8 +26,8 @@ def test_historical_three_generation_mechanics_are_deterministic_without_174_ide
     assert [x['structural_sha256'] for x in a['generations']]==[x['structural_sha256'] for x in b['generations']]
     assert len(a['generations'])==3
 
-def test_target_build_is_fresh_supply_free_and_result_root_absent_prefreeze():
-    assert not C.RESULT_ROOT.exists(); original=C.V2.candidate_runtime
+def test_target_build_is_fresh_supply_free_and_single_use_result_is_compatible():
+    original=C.V2.candidate_runtime
     try:
         C.V2.candidate_runtime=lambda *a,**k: (_ for _ in ()).throw(AssertionError('target build read fresh 174xxx structure supply'))
         target=C.build_target()
@@ -38,3 +38,5 @@ def test_target_build_is_fresh_supply_free_and_result_root_absent_prefreeze():
     assert target['lineage_contract']['fitness_or_selection_parent_choice'] is False
     assert target['execution_contract']['fresh_supply_runs_before_clean_prereg_commit']==0
     assert target['selection_qualification'] is target['V7_authorized'] is False
+    if C.RESULT_ROOT.exists():
+        result=C.RESULT_ROOT/'result.json'; assert result.is_file()

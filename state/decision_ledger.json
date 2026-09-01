@@ -4559,6 +4559,19 @@
         "EVID-SUBJECT-NN-STANDING-MUTATION-OPPORTUNITY-SUPPLY-SELECTION-GATE-REVIEW"
       ],
       "next_p0": "EXECUTE_FRESH_GENERIC_FULL_SUPPORT_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_AUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-GENERIC-FULL-SUPPORT-ECOLOGICAL-REPEATED-BIRTH-NEUTRAL-SUPPLY-RESULT",
+      "experiment_id": "EXECUTE_FRESH_GENERIC_FULL_SUPPORT_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_AUDIT",
+      "status": "SECOND_ECOLOGICAL_ZERO_JOINT_NO_RESCUE_SOURCE_FIRST_OWNER_COMPOSITION_REVIEW_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.444_generic_full_support_ecological_repeated_birth_neutral_supply结果.md",
+      "decision": "Accept the frozen 18432-birth ecological zero as the second fixed ecological joint negative after v0.433. Mutation activity is present, so do not treat this as runner silence; prohibit pool widening, generation4 and rate tuning. Return to source-first audit of existing owner gates/field composition and prior positive attribution before any further supply, new mutation mechanism or Selection target.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-ECOLOGICAL-REPEATED-BIRTH-NEUTRAL-SUPPLY-RESULT",
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-ECOLOGICAL-REPEATED-BIRTH-NEUTRAL-SUPPLY-PREREGISTRATION",
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-BIRTH-MUTATION-INTENSITY-ANCHOR-SUPPLY-RESULT"
+      ],
+      "next_p0": "REVIEW_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_OWNER_COMPOSITION_SUPPLY_SOURCE_FIRST"
     }
   ]
 }
