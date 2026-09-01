@@ -1,0 +1,289 @@
+{
+  "candidate_verdicts": {
+    "enable_NGLK_on_current_old_production_F1_config": "REJECT_STALE_CAPABILITY_SURFACE",
+    "fresh_supply_or_Selection_before_production_config_integration": "BLOCK",
+    "import_study_composition_from_production": "REJECT_AUTHORITY_INVERSION",
+    "patch_only_standing_bootstrap_to_modern_plus_NGLK": "REJECT_SPLIT_STANDING_ECOLOGICAL_CONFIG_IDENTITY",
+    "production_owned_unified_subject_vm_mutation_profile_composition_consumed_by_standing_and_ecological": "ADMIT_ENGINEERING",
+    "rerun_exact_static_supply_with_study_local_modern_plus_NGLK": "REJECT_DOES_NOT_QUALIFY_PRODUCTION_SELECTION_ENTRY"
+  },
+  "engineering_boundary": {
+    "engineering_version_from": "0.271.0",
+    "engineering_version_to": "0.272.0",
+    "full_validation_required": true,
+    "must_make_standing_ecological_and_static_audit_consume_same_production_owner": true,
+    "must_preserve_F1_world_reproduction_and_mutation_rates": true,
+    "must_preserve_NGLK_as_generic_default_off_capability": true,
+    "new_neural_semantic_mechanism": false,
+    "new_owner": false,
+    "new_port_or_query_semantics": false,
+    "next_p0": "ENGINEER_PRODUCTION_F1_UNIFIED_SUBJECT_VM_MUTATION_PROFILE_COMPOSITION",
+    "production_config_authority_integration_only": true
+  },
+  "findings": {
+    "NGLK_composes_exactly_with_modern_candidate_config": true,
+    "NGLK_only_changes_linkage_config_fields": true,
+    "exact_179xxx_mechanics_are_F1v16_matched_but_config_is_study_local_modern_candidate": true,
+    "production_F1_standing_and_ecological_share_stale_builder": true,
+    "production_F1_subject_vm_surface_is_stale_relative_to_modern_candidate": true,
+    "production_authority_currently_does_not_import_study_composition": true
+  },
+  "fresh_supply_runs": 0,
+  "profiles": {
+    "ecological": {
+      "modern": {
+        "NGLK_enabled": false,
+        "activation_input_port_schema": "objective-entity-relation-objective-item-context-feedback-source-recall-match-input-ports-v1",
+        "feedback_ingress_owner_probability": 0.01,
+        "node_expression_probability": 0.0,
+        "node_input_probability": 0.65,
+        "node_modulation_probability": 0.65,
+        "node_trace_probability": 0.65,
+        "plasticity_owner_probability": 0.01,
+        "query_token_ports": [
+          20
+        ],
+        "recall_enabled": true,
+        "thought_event_enabled": true,
+        "topology_owner_probability": 0.01,
+        "trace_token_width": 24
+      },
+      "modern_plus_NGLK": {
+        "NGLK_enabled": true,
+        "NGLK_schema": "generic-node-local-birth-mutation-host-linkage-v1",
+        "validation_passed": true
+      },
+      "modern_to_NGLK_diff": {
+        "node_local_mutation_linkage.enabled": [
+          false,
+          true
+        ],
+        "node_local_mutation_linkage.schema": [
+          "disabled",
+          "generic-node-local-birth-mutation-host-linkage-v1"
+        ]
+      },
+      "modern_to_NGLK_diff_count": 2,
+      "owner_probabilities_preserved_production_to_modern": true,
+      "production": {
+        "NGLK_enabled": false,
+        "activation_input_port_schema": "objective-entity-input-ports-v1",
+        "feedback_ingress_owner_probability": 0.01,
+        "node_expression_probability": 0.0,
+        "node_input_probability": 0.0,
+        "node_modulation_probability": 0.0,
+        "node_trace_probability": 0.0,
+        "plasticity_owner_probability": 0.01,
+        "query_token_ports": [],
+        "recall_enabled": false,
+        "thought_event_enabled": false,
+        "topology_owner_probability": 0.01,
+        "trace_token_width": 3
+      },
+      "production_to_modern_diff_count": 42,
+      "production_to_modern_diff_fields": [
+        "activation.candidate_action_token_ports",
+        "activation.candidate_argument_token_ports",
+        "activation.emission_credit_capture_enabled",
+        "activation.entity_reference_capacity",
+        "activation.entity_reference_token_ports",
+        "activation.input_port_schema",
+        "activation.objective_item_capacity",
+        "activation.objective_item_reference_token_ports",
+        "activation.pre_mask_candidate_evaluation_enabled",
+        "activation.reference_retention_ticks",
+        "activation.relation_reference_capacity",
+        "activation.relation_reference_token_ports",
+        "activation.trajectory_recording_enabled",
+        "feedback_ingress.candidate_residual_clip",
+        "feedback_ingress.candidate_residual_schema",
+        "feedback_plasticity.modulation_readout_schema",
+        "node_state_width",
+        "regions",
+        "thought_event.capacity_per_subject",
+        "thought_event.enabled",
+        "thought_event.max_parent_count",
+        "thought_event.recall.auto_ingest_selected_provenance",
+        "thought_event.recall.cognitive_microstep.enabled",
+        "thought_event.recall.cognitive_microstep.exclude_previous_recalled_event",
+        "thought_event.recall.cognitive_microstep.max_microsteps",
+        "thought_event.recall.cognitive_microstep.schema",
+        "thought_event.recall.enabled",
+        "thought_event.recall.max_ingress_paths",
+        "thought_event.recall.min_age_ticks",
+        "thought_event.recall.multi_evidence_max_results",
+        "thought_event.recall.request_emission.enabled",
+        "thought_event.recall.request_emission.query_token_ports",
+        "thought_event.recall.request_emission.schema",
+        "thought_event.recall.schema",
+        "thought_event.retention_ticks",
+        "thought_event.schema",
+        "topology_evolution.node_input_probability",
+        "topology_evolution.node_modulation_probability",
+        "topology_evolution.node_trace_probability",
+        "trace.capacity_per_subject",
+        "trace.retention_ticks",
+        "trace.token_width"
+      ],
+      "profile": "ecological"
+    },
+    "standing": {
+      "modern": {
+        "NGLK_enabled": false,
+        "activation_input_port_schema": "objective-entity-relation-objective-item-context-feedback-source-recall-match-input-ports-v1",
+        "feedback_ingress_owner_probability": 0.75,
+        "node_expression_probability": 0.0,
+        "node_input_probability": 0.65,
+        "node_modulation_probability": 0.65,
+        "node_trace_probability": 0.65,
+        "plasticity_owner_probability": 0.75,
+        "query_token_ports": [
+          20
+        ],
+        "recall_enabled": true,
+        "thought_event_enabled": true,
+        "topology_owner_probability": 0.75,
+        "trace_token_width": 24
+      },
+      "modern_plus_NGLK": {
+        "NGLK_enabled": true,
+        "NGLK_schema": "generic-node-local-birth-mutation-host-linkage-v1",
+        "validation_passed": true
+      },
+      "modern_to_NGLK_diff": {
+        "node_local_mutation_linkage.enabled": [
+          false,
+          true
+        ],
+        "node_local_mutation_linkage.schema": [
+          "disabled",
+          "generic-node-local-birth-mutation-host-linkage-v1"
+        ]
+      },
+      "modern_to_NGLK_diff_count": 2,
+      "owner_probabilities_preserved_production_to_modern": true,
+      "production": {
+        "NGLK_enabled": false,
+        "activation_input_port_schema": "objective-entity-input-ports-v1",
+        "feedback_ingress_owner_probability": 0.75,
+        "node_expression_probability": 0.0,
+        "node_input_probability": 0.0,
+        "node_modulation_probability": 0.0,
+        "node_trace_probability": 0.0,
+        "plasticity_owner_probability": 0.75,
+        "query_token_ports": [],
+        "recall_enabled": false,
+        "thought_event_enabled": false,
+        "topology_owner_probability": 0.75,
+        "trace_token_width": 3
+      },
+      "production_to_modern_diff_count": 42,
+      "production_to_modern_diff_fields": [
+        "activation.candidate_action_token_ports",
+        "activation.candidate_argument_token_ports",
+        "activation.emission_credit_capture_enabled",
+        "activation.entity_reference_capacity",
+        "activation.entity_reference_token_ports",
+        "activation.input_port_schema",
+        "activation.objective_item_capacity",
+        "activation.objective_item_reference_token_ports",
+        "activation.pre_mask_candidate_evaluation_enabled",
+        "activation.reference_retention_ticks",
+        "activation.relation_reference_capacity",
+        "activation.relation_reference_token_ports",
+        "activation.trajectory_recording_enabled",
+        "feedback_ingress.candidate_residual_clip",
+        "feedback_ingress.candidate_residual_schema",
+        "feedback_plasticity.modulation_readout_schema",
+        "node_state_width",
+        "regions",
+        "thought_event.capacity_per_subject",
+        "thought_event.enabled",
+        "thought_event.max_parent_count",
+        "thought_event.recall.auto_ingest_selected_provenance",
+        "thought_event.recall.cognitive_microstep.enabled",
+        "thought_event.recall.cognitive_microstep.exclude_previous_recalled_event",
+        "thought_event.recall.cognitive_microstep.max_microsteps",
+        "thought_event.recall.cognitive_microstep.schema",
+        "thought_event.recall.enabled",
+        "thought_event.recall.max_ingress_paths",
+        "thought_event.recall.min_age_ticks",
+        "thought_event.recall.multi_evidence_max_results",
+        "thought_event.recall.request_emission.enabled",
+        "thought_event.recall.request_emission.query_token_ports",
+        "thought_event.recall.request_emission.schema",
+        "thought_event.recall.schema",
+        "thought_event.retention_ticks",
+        "thought_event.schema",
+        "topology_evolution.node_input_probability",
+        "topology_evolution.node_modulation_probability",
+        "topology_evolution.node_trace_probability",
+        "trace.capacity_per_subject",
+        "trace.retention_ticks",
+        "trace.token_width"
+      ],
+      "profile": "standing"
+    }
+  },
+  "runtime_or_birth_instantiated": false,
+  "schema": "se-subject-vm-f1v16-nglk-production-config-composition-review-v1",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_identity": [
+    {
+      "path": "src/se/experiments/catalytic_feedback_network_incubation_f1.py",
+      "sha256": "09d52c9a7011f42824e752cfe90a623bb3d6ff2da134fe232e28fbe98f9450e4"
+    },
+    {
+      "path": "src/se/experiments/catalytic_feedback_network_incubation_f1_within_world_selection.py",
+      "sha256": "df9aeb37cb121c1ae9b50449473140f2356def8d67f2d1c297e956f6f8121518"
+    },
+    {
+      "path": "studies/d1z_subject_vm_modern_f1_ecology_config_composition_review_v1/contract.py",
+      "sha256": "008fdc6924a5b4f2f06c079cff1912f49c9fc8ed3449abbc26db28de8d461309"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_f1v16_matched_modern_standing_entry_supply_v1/contract.py",
+      "sha256": "bd6eace44bb6621ea63800d49cc55ce4db9195a2ce699d4205eb287e09f2bbb5"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_query_capable_static_preconditioned_mediation_v2/contract.py",
+      "sha256": "5134b203824367193bf1309cdff8ff423c8c45fa4c433f67fdbaff3ab40ed793"
+    },
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "24d66e6885aa0f4aa33233620e23534a0358801e878a4ce1e0ed145fb5225773"
+    },
+    {
+      "path": "src/se/subject_vm/lifecycle.py",
+      "sha256": "c02d48478304452f7b74e426f8a509ed85b64ba8084964dbe0acbb2c1f104840"
+    },
+    {
+      "path": "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
+      "sha256": "a646fbe5037e5d1174c1d8bee26714c6149ffb0d94efa48a741ac59d5471466e"
+    },
+    {
+      "path": "docs/迭代/v0.451_modern_f1_standing_zero_joint_colocation_and_entry_identifiability_source-first审查.md",
+      "sha256": "cfe6a0aabb3271b1c6c9dc30cdf078aa35a150c4c608cb885403350d49842c10"
+    },
+    {
+      "path": "docs/迭代/v0.452_exact_f1v16_matched_modern_standing_entry_supply预注册.md",
+      "sha256": "106012e9011bd6a25b7925368011fa316cf58b97441d5a12c95a984e998cf054"
+    },
+    {
+      "path": "docs/迭代/v0.456_generic_node_local_birth_mutation_host_linkage工程实现.md",
+      "sha256": "6b81b2c1927c080da1a1d807c302b908d85391b4efdc6369e9bbe268c887739f"
+    }
+  ],
+  "source_routes": {
+    "exact_179xxx_static_uses_study_local_modern_composition": true,
+    "f1v16_imports_production_formal_and_standing_helpers": true,
+    "f1v16_pair_founders_calls_production_standing_helper": true,
+    "f1v16_run_world_calls_production_formal_cfg": true,
+    "production_f1_formal_ecological_uses_old_builder": true,
+    "production_f1_standing_uses_old_builder": true,
+    "production_imports_study_local_modern_composition": false
+  },
+  "study_id": "REVIEW_F1V16_NGLK_MATCHED_STANDING_CONFIG_COMPOSITION_SOURCE_FIRST",
+  "summary_sha256": "b1c987d804ac58c5b09f50953470b2bd71fb4373d999ba3963c5b5e6c7122a88"
+}

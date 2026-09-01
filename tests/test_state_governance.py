@@ -7547,6 +7547,7 @@ def test_v0439_founder_reset_counterfactual_is_invalid_when_parent_identity_chan
                 "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_ENGINEERING_NEXT",
                 "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_FULL_VALIDATION_PENDING",
                 "ACTIVE_NGLK_ENGINEERING_COMPLETE_F1V16_CONFIG_COMPOSITION_REVIEW_NEXT",
+                "ACTIVE_PRODUCTION_F1_UNIFIED_SUBJECT_VM_PROFILE_ENGINEERING_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.439" in status and "2060/4608" in status and "0.270.0" in status
@@ -7618,6 +7619,7 @@ def test_v0440_parent_identity_preserved_structural_reset_target_is_frozen_befor
                 "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_ENGINEERING_NEXT",
                 "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_FULL_VALIDATION_PENDING",
                 "ACTIVE_NGLK_ENGINEERING_COMPLETE_F1V16_CONFIG_COMPOSITION_REVIEW_NEXT",
+                "ACTIVE_PRODUCTION_F1_UNIFIED_SUBJECT_VM_PROFILE_ENGINEERING_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.440" in status and "1536/1536" in status and "2060/4608" in status and "FPLA" in status
@@ -7684,6 +7686,7 @@ def test_v0441_identity_preserved_reset_refutes_g1_structural_necessity_for_both
                 "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_ENGINEERING_NEXT",
                 "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_FULL_VALIDATION_PENDING",
                 "ACTIVE_NGLK_ENGINEERING_COMPLETE_F1V16_CONFIG_COMPOSITION_REVIEW_NEXT",
+                "ACTIVE_PRODUCTION_F1_UNIFIED_SUBJECT_VM_PROFILE_ENGINEERING_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.441" in status and "1536/1536" in status and "0/2" in status and "2060/4608" in status and "FPLA" in status
@@ -7750,6 +7753,7 @@ def test_v0442_selection_gate_separates_standing_bootstrap_from_ecological_suppl
                 "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_ENGINEERING_NEXT",
                 "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_FULL_VALIDATION_PENDING",
                 "ACTIVE_NGLK_ENGINEERING_COMPLETE_F1V16_CONFIG_COMPOSITION_REVIEW_NEXT",
+                "ACTIVE_PRODUCTION_F1_UNIFIED_SUBJECT_VM_PROFILE_ENGINEERING_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.442" in status and "6144" in status and "1536/1536" in status and "0/2" in status and "2060/4608" in status and "FPLA" in status
@@ -7826,6 +7830,7 @@ def test_v0443_ecological_repeated_birth_neutral_supply_target_is_frozen_before_
                 "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_ENGINEERING_NEXT",
                 "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_FULL_VALIDATION_PENDING",
                 "ACTIVE_NGLK_ENGINEERING_COMPLETE_F1V16_CONFIG_COMPOSITION_REVIEW_NEXT",
+                "ACTIVE_PRODUCTION_F1_UNIFIED_SUBJECT_VM_PROFILE_ENGINEERING_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.443" in status and "18432" in status and "174101..174164" in status and "0.270.0" in status and "FPLA" in status
@@ -7896,6 +7901,7 @@ def test_v0444_ecological_repeated_birth_zero_joint_is_second_fixed_ecological_n
                 "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_ENGINEERING_NEXT",
                 "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_FULL_VALIDATION_PENDING",
                 "ACTIVE_NGLK_ENGINEERING_COMPLETE_F1V16_CONFIG_COMPOSITION_REVIEW_NEXT",
+                "ACTIVE_PRODUCTION_F1_UNIFIED_SUBJECT_VM_PROFILE_ENGINEERING_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.444" in status and "18432" in status and "176/127/120" in status and "0.270.0" in status and "FPLA" in status
@@ -7968,6 +7974,7 @@ def test_v0445_ecological_owner_composition_review_routes_to_carrier_preserving_
                 "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_ENGINEERING_NEXT",
                 "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_FULL_VALIDATION_PENDING",
                 "ACTIVE_NGLK_ENGINEERING_COMPLETE_F1V16_CONFIG_COMPOSITION_REVIEW_NEXT",
+                "ACTIVE_PRODUCTION_F1_UNIFIED_SUBJECT_VM_PROFILE_ENGINEERING_NEXT",
         "ACTIVE_SELECTION_BOOTSTRAP_TRACE_ZERO_OLD_F1_CAPABILITY_STALE_GENERIC_TRACE_EVOLVABILITY_ENGINEERING_NEXT",
         "ACTIVE_GENERIC_TRACE_EVOLVABILITY_REPAIRED_MODERN_F1_CAPABILITY_COMPOSITION_NEXT",
         "ACTIVE_MODERN_F1_CONFIG_COMPOSITION_VALID_FRESH_STANDING_BOOTSTRAP_PREREG_NEXT",
@@ -7980,6 +7987,7 @@ def test_v0445_ecological_owner_composition_review_routes_to_carrier_preserving_
                 "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_ENGINEERING_NEXT",
                 "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_FULL_VALIDATION_PENDING",
                 "ACTIVE_NGLK_ENGINEERING_COMPLETE_F1V16_CONFIG_COMPOSITION_REVIEW_NEXT",
+                "ACTIVE_PRODUCTION_F1_UNIFIED_SUBJECT_VM_PROFILE_ENGINEERING_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.445" in status and "1195" in status and "node_input" in status and "0.270.0" in status and "FPLA" in status
@@ -8055,6 +8063,7 @@ def test_v0446_blocks_structural_zero_bootstrap_and_admits_generic_trace_evolvab
                 "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_ENGINEERING_NEXT",
                 "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_FULL_VALIDATION_PENDING",
                 "ACTIVE_NGLK_ENGINEERING_COMPLETE_F1V16_CONFIG_COMPOSITION_REVIEW_NEXT",
+                "ACTIVE_PRODUCTION_F1_UNIFIED_SUBJECT_VM_PROFILE_ENGINEERING_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.446" in status and "175101..175108" in status and "trace width=3" in status and "0.270.0" in status and "FPLA" in status
@@ -8121,6 +8130,7 @@ def test_v0447_generic_trace_projection_birth_evolvability_is_existing_owner_def
                 "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_ENGINEERING_NEXT",
                 "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_FULL_VALIDATION_PENDING",
                 "ACTIVE_NGLK_ENGINEERING_COMPLETE_F1V16_CONFIG_COMPOSITION_REVIEW_NEXT",
+                "ACTIVE_PRODUCTION_F1_UNIFIED_SUBJECT_VM_PROFILE_ENGINEERING_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.447" in status and "600/601/602/603" in status and "175101..175108" in status and "0.270.0" in status and "FPLA" in status
@@ -8203,6 +8213,7 @@ def test_v0448_modern_subject_vm_f1_ecology_config_composition_is_owner_by_owner
                 "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_ENGINEERING_NEXT",
                 "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_FULL_VALIDATION_PENDING",
                 "ACTIVE_NGLK_ENGINEERING_COMPLETE_F1V16_CONFIG_COMPOSITION_REVIEW_NEXT",
+                "ACTIVE_PRODUCTION_F1_UNIFIED_SUBJECT_VM_PROFILE_ENGINEERING_NEXT",
         "ACTIVE_MODERN_F1_STANDING_BOOTSTRAP_TARGET_FROZEN_EXECUTION_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
@@ -8275,6 +8286,7 @@ def test_v0449_modern_f1_standing_bootstrap_supply_target_is_frozen_before_fresh
                 "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_ENGINEERING_NEXT",
                 "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_FULL_VALIDATION_PENDING",
                 "ACTIVE_NGLK_ENGINEERING_COMPLETE_F1V16_CONFIG_COMPOSITION_REVIEW_NEXT",
+                "ACTIVE_PRODUCTION_F1_UNIFIED_SUBJECT_VM_PROFILE_ENGINEERING_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "0.270.0" in status
@@ -8347,6 +8359,7 @@ def test_v0450_modern_f1_standing_bootstrap_restores_query_supply_but_final_join
                 "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_ENGINEERING_NEXT",
                 "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_FULL_VALIDATION_PENDING",
                 "ACTIVE_NGLK_ENGINEERING_COMPLETE_F1V16_CONFIG_COMPOSITION_REVIEW_NEXT",
+                "ACTIVE_PRODUCTION_F1_UNIFIED_SUBJECT_VM_PROFILE_ENGINEERING_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.450" in status and "161" in status and "12288" in status and "0.270.0" in status and "FPLA" in status
@@ -8414,7 +8427,8 @@ def test_v0451_exact_replay_finds_sparse_downstream_and_corrects_f1v16_matched_e
                 "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_ENGINEERING_NEXT",
                 "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_FULL_VALIDATION_PENDING",
                 "ACTIVE_NGLK_ENGINEERING_COMPLETE_F1V16_CONFIG_COMPOSITION_REVIEW_NEXT",
-    } and issue["next_experiment_ids"] in ([nxt], ["EXECUTE_FRESH_EXACT_F1V16_MATCHED_MODERN_SUBJECT_VM_STANDING_ENTRY_SUPPLY_AUDIT"], ["REVIEW_EXACT_F1V16_MATCHED_STANDING_ENTRY_ZERO_DOWNSTREAM_SOURCE_FIRST"], ["REVIEW_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_ALIGNMENT"], ["ENGINEER_GENERIC_NODE_LOCAL_BIRTH_MUTATION_HOST_LINKAGE"], [], ["REVIEW_F1V16_NGLK_MATCHED_STANDING_CONFIG_COMPOSITION_SOURCE_FIRST"])
+                "ACTIVE_PRODUCTION_F1_UNIFIED_SUBJECT_VM_PROFILE_ENGINEERING_NEXT",
+    } and issue["next_experiment_ids"] in ([nxt], ["EXECUTE_FRESH_EXACT_F1V16_MATCHED_MODERN_SUBJECT_VM_STANDING_ENTRY_SUPPLY_AUDIT"], ["REVIEW_EXACT_F1V16_MATCHED_STANDING_ENTRY_ZERO_DOWNSTREAM_SOURCE_FIRST"], ["REVIEW_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_ALIGNMENT"], ["ENGINEER_GENERIC_NODE_LOCAL_BIRTH_MUTATION_HOST_LINKAGE"], [], ["REVIEW_F1V16_NGLK_MATCHED_STANDING_CONFIG_COMPOSITION_SOURCE_FIRST"], ["ENGINEER_PRODUCTION_F1_UNIFIED_SUBJECT_VM_MUTATION_PROFILE_COMPOSITION"])
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "state/governance_manifest.json" in status and "v0.451" in status and "6144" in status and "2048" in status and "0.270.0" in status
 
@@ -8484,6 +8498,7 @@ def test_v0452_exact_f1v16_matched_standing_entry_target_is_frozen_before_fresh_
                 "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_ENGINEERING_NEXT",
                 "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_FULL_VALIDATION_PENDING",
                 "ACTIVE_NGLK_ENGINEERING_COMPLETE_F1V16_CONFIG_COMPOSITION_REVIEW_NEXT",
+                "ACTIVE_PRODUCTION_F1_UNIFIED_SUBJECT_VM_PROFILE_ENGINEERING_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "state/governance_manifest.json" in status and "v0.453" in status and "6144" in status and "2048" in status and "0.270.0" in status
@@ -8538,6 +8553,7 @@ def test_v0453_exact_f1v16_matched_entry_query_present_downstream_zero_closes_wi
         "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_ENGINEERING_NEXT",
         "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_FULL_VALIDATION_PENDING",
         "ACTIVE_NGLK_ENGINEERING_COMPLETE_F1V16_CONFIG_COMPOSITION_REVIEW_NEXT",
+                "ACTIVE_PRODUCTION_F1_UNIFIED_SUBJECT_VM_PROFILE_ENGINEERING_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.453" in status and "78" in status and "6144" in status and "2048" in status and "0.270.0" in status
@@ -8595,8 +8611,9 @@ def test_v0454_exact_matched_entry_downstream_is_compositionally_sparse_and_rout
         "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_ENGINEERING_NEXT",
         "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_FULL_VALIDATION_PENDING",
         "ACTIVE_NGLK_ENGINEERING_COMPLETE_F1V16_CONFIG_COMPOSITION_REVIEW_NEXT",
+                "ACTIVE_PRODUCTION_F1_UNIFIED_SUBJECT_VM_PROFILE_ENGINEERING_NEXT",
     }
-    assert issue["next_experiment_ids"] in ([nxt], ["ENGINEER_GENERIC_NODE_LOCAL_BIRTH_MUTATION_HOST_LINKAGE"], [], ["REVIEW_F1V16_NGLK_MATCHED_STANDING_CONFIG_COMPOSITION_SOURCE_FIRST"])
+    assert issue["next_experiment_ids"] in ([nxt], ["ENGINEER_GENERIC_NODE_LOCAL_BIRTH_MUTATION_HOST_LINKAGE"], [], ["REVIEW_F1V16_NGLK_MATCHED_STANDING_CONFIG_COMPOSITION_SOURCE_FIRST"], ["ENGINEER_PRODUCTION_F1_UNIFIED_SUBJECT_VM_MUTATION_PROFILE_COMPOSITION"])
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.454" in status and "36/4/220/4" in status and "FPLA" in status and "0.270.0" in status
 
@@ -8615,14 +8632,8 @@ def test_v0455_generic_heredity_review_admits_minimal_default_off_node_local_lin
     audit="studies/d1z_subject_vm_generic_structural_gene_linkage_recombination_evolvability_review_v1/source_audit.json"
     evid="EVID-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW"
     dec="DEC-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW"
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"] in {rid,nxt}
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]!=rid
     assert experiments[rid]["next_experiment_ids"]==[nxt]
-    if manifest["active_experiment_id"]==rid:
-        assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[nxt]
-        assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==nxt
-    else:
-        assert manifest["active_iteration_source"]=="docs/迭代/v0.456_generic_node_local_birth_mutation_host_linkage工程实现.md"
-        assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]
     x=experiments[rid]; pr=x["protocol"]
     assert x["status"]=="COMPLETE_ZERO_SIM_MINIMAL_GENERIC_NODE_LOCAL_HOST_LINKAGE_ADMITTED_RECOMBINATION_OWNERSHIP_DEFER"
     assert pr["simulation_runs"]==pr["simulation_step_calls"]==pr["fresh_supply_runs"]==0
@@ -8656,6 +8667,7 @@ def test_v0455_generic_heredity_review_admits_minimal_default_off_node_local_lin
         "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_ENGINEERING_NEXT",
         "ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_FULL_VALIDATION_PENDING",
         "ACTIVE_NGLK_ENGINEERING_COMPLETE_F1V16_CONFIG_COMPOSITION_REVIEW_NEXT",
+                "ACTIVE_PRODUCTION_F1_UNIFIED_SUBJECT_VM_PROFILE_ENGINEERING_NEXT",
     }
     if issue["status"]=="ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_ENGINEERING_NEXT":
         assert issue["next_experiment_ids"]==[nxt]
@@ -8674,8 +8686,7 @@ def test_v0456_generic_node_local_birth_mutation_host_linkage_is_default_off_and
     rid="ENGINEER_GENERIC_NODE_LOCAL_BIRTH_MUTATION_HOST_LINKAGE"
     source="docs/迭代/v0.456_generic_node_local_birth_mutation_host_linkage工程实现.md"
     next_review="REVIEW_F1V16_NGLK_MATCHED_STANDING_CONFIG_COMPOSITION_SOURCE_FIRST"
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert manifest["active_iteration_source"]==source
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]!=rid
     x=experiments[rid]; pr=x["protocol"]; ma=x["mechanism_admission"]
     assert x["new_mechanism"] is True and ma["mechanism_kind"]=="birth_mutation_linkage"
     assert x["status"] in {
@@ -8700,16 +8711,65 @@ def test_v0456_generic_node_local_birth_mutation_host_linkage_is_default_off_and
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
     if x["status"]=="IMPLEMENTATION_COMPLETE_FULL_VALIDATION_PENDING":
         assert pr["full_validation_complete"] is pr["full_validation_passed"] is False
-        assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[]
-        assert issue["status"]=="ACTIVE_GENERIC_NODE_LOCAL_MUTATION_HOST_LINKAGE_FULL_VALIDATION_PENDING" and issue["next_experiment_ids"]==[]
     else:
         assert pr["full_validation_complete"] is pr["full_validation_passed"] is True
-        assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[next_review]
         assert x["next_experiment_ids"]==[next_review] and next_review in experiments
-        assert issue["status"]=="ACTIVE_NGLK_ENGINEERING_COMPLETE_F1V16_CONFIG_COMPOSITION_REVIEW_NEXT" and issue["next_experiment_ids"]==[next_review]
+        nr=experiments[next_review]
+        assert nr["status"] in {
+            "PENDING_ZERO_SIM_F1V16_NGLK_MATCHED_STANDING_CONFIG_COMPOSITION",
+            "COMPLETE_ZERO_SIM_PRODUCTION_F1_CONFIG_IDENTITY_STALE_UNIFIED_PROFILE_ENGINEERING_NEXT",
+        }
+        assert issue["status"] in {
+            "ACTIVE_NGLK_ENGINEERING_COMPLETE_F1V16_CONFIG_COMPOSITION_REVIEW_NEXT",
+            "ACTIVE_PRODUCTION_F1_UNIFIED_SUBJECT_VM_PROFILE_ENGINEERING_NEXT",
+        }
+        assert issue["next_experiment_ids"] in ([next_review], ["ENGINEER_PRODUCTION_F1_UNIFIED_SUBJECT_VM_MUTATION_PROFILE_COMPOSITION"] )
         ev=evidence["EVID-SUBJECT-NN-GENERIC-NODE-LOCAL-BIRTH-MUTATION-HOST-LINKAGE-IMPLEMENTATION"]
         de=decisions["DEC-SUBJECT-NN-GENERIC-NODE-LOCAL-BIRTH-MUTATION-HOST-LINKAGE-IMPLEMENTATION"]
         assert ev["status"]=="GENERIC_NODE_LOCAL_BIRTH_MUTATION_HOST_LINKAGE_IMPLEMENTED_DEFAULT_OFF_NGLK_FULL_VALIDATED"
         assert de["status"]=="ACCEPT_DEFAULT_OFF_GENERIC_NODE_LOCAL_HOST_LINKAGE_F1V16_CONFIG_COMPOSITION_REVIEW_NEXT_SELECTION_HOLD" and de["next_p0"]==next_review
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
-    assert sum(1 for _ in status.splitlines())<160 and "v0.456" in status and "NGLK" in status and "0.271.0" in status and "0.270.0" in status
+    assert sum(1 for _ in status.splitlines())<160 and "NGLK" in status and "0.271.0" in status and "0.270.0" in status
+
+
+def test_v0457_f1v16_nglk_production_config_review_blocks_supply_until_production_profile_integration() -> None:
+    import hashlib
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="REVIEW_F1V16_NGLK_MATCHED_STANDING_CONFIG_COMPOSITION_SOURCE_FIRST"
+    nxt="ENGINEER_PRODUCTION_F1_UNIFIED_SUBJECT_VM_MUTATION_PROFILE_COMPOSITION"
+    audit="studies/d1z_subject_vm_f1v16_nglk_production_config_composition_review_v1/source_audit.json"
+    evid="EVID-SUBJECT-NN-F1V16-NGLK-PRODUCTION-CONFIG-COMPOSITION-REVIEW"
+    dec="DEC-SUBJECT-NN-F1V16-NGLK-PRODUCTION-CONFIG-COMPOSITION-REVIEW"
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[nxt]
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="COMPLETE_ZERO_SIM_PRODUCTION_F1_CONFIG_IDENTITY_STALE_UNIFIED_PROFILE_ENGINEERING_NEXT"
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==pr["fresh_supply_runs"]==0
+    assert pr["standing_production_to_modern_diff_count"]==pr["ecological_production_to_modern_diff_count"]==42
+    assert pr["modern_to_NGLK_diff_count"]==2
+    assert pr["production_standing_uses_stale_builder"] is pr["production_ecological_uses_stale_builder"] is True
+    assert pr["exact_179xxx_uses_study_local_modern_candidate"] is pr["production_owned_profile_integration_required"] is True
+    assert pr["selection_qualification"] is pr["V7_authorized"] is False
+    a=_json(audit)
+    assert a["summary_sha256"]==pr["source_audit_summary_sha256"]=="b1c987d804ac58c5b09f50953470b2bd71fb4373d999ba3963c5b5e6c7122a88"
+    assert hashlib.sha256((ROOT/audit).read_bytes()).hexdigest()==pr["source_audit_file_sha256"]=="7bd33b171977675a9c494d3619f835e4bb89c0ff1873e7da9796b18f26598b37"
+    assert a["candidate_verdicts"]["production_owned_unified_subject_vm_mutation_profile_composition_consumed_by_standing_and_ecological"]=="ADMIT_ENGINEERING"
+    assert a["candidate_verdicts"]["fresh_supply_or_Selection_before_production_config_integration"]=="BLOCK"
+    ev=evidence[evid]; de=decisions[dec]
+    assert ev["status"]=="PRODUCTION_F1_STANDING_ECOLOGICAL_STALE_BUILDER_MODERN_NGLK_COMPOSITION_CLEAN_CONFIG_INTEGRATION_REQUIRED"
+    assert de["status"]=="ADMIT_PRODUCTION_OWNED_UNIFIED_F1_SUBJECT_VM_PROFILE_ENGINEERING_FRESH_SUPPLY_SELECTION_HOLD" and de["next_p0"]==nxt
+    eng=experiments[nxt]; ep=eng["protocol"]
+    assert eng["new_mechanism"] is False and eng["status"]=="PENDING_PRODUCTION_F1_UNIFIED_SUBJECT_VM_MUTATION_PROFILE_COMPOSITION"
+    assert ep["engineering_version_from"]=="0.271.0" and ep["engineering_version_to"]=="0.272.0"
+    assert ep["production_config_authority_integration_only"] is ep["standing_ecological_same_capability_owner_required"] is ep["exact_static_audit_same_owner_required"] is True
+    assert ep["preserve_standing_owner_probability"]==0.75 and ep["preserve_ecological_owner_probability"]==0.01
+    assert ep["selection_qualification"] is ep["V7_authorized"] is False
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
+    assert issue["status"]=="ACTIVE_PRODUCTION_F1_UNIFIED_SUBJECT_VM_PROFILE_ENGINEERING_NEXT" and issue["next_experiment_ids"]==[nxt]
+    status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+    assert "v0.457" in status and nxt in status and "0.271.0" in status

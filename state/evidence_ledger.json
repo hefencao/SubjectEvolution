@@ -10847,6 +10847,28 @@
         "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-ENTRY-ZERO-DOWNSTREAM-ATTRIBUTION-REVIEW"
       ],
       "claim_boundary": "Shared-runtime engineering only. Establishes a default-off role-neutral host-linkage mechanism and compatibility validation; does not establish improved downstream/joint supply, fitness enrichment, Selection qualification, recombination or latent ownership."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-F1V16-NGLK-PRODUCTION-CONFIG-COMPOSITION-REVIEW",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PRODUCTION_F1_STANDING_ECOLOGICAL_STALE_BUILDER_MODERN_NGLK_COMPOSITION_CLEAN_CONFIG_INTEGRATION_REQUIRED",
+      "source_experiment_id": "REVIEW_F1V16_NGLK_MATCHED_STANDING_CONFIG_COMPOSITION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.457_f1v16_nglk_production_subject_vm_config_composition_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "fresh_supply_runs": 0,
+      "source_audit_path": "studies/d1z_subject_vm_f1v16_nglk_production_config_composition_review_v1/source_audit.json",
+      "source_audit_summary_sha256": "b1c987d804ac58c5b09f50953470b2bd71fb4373d999ba3963c5b5e6c7122a88",
+      "source_audit_file_sha256": "7bd33b171977675a9c494d3619f835e4bb89c0ff1873e7da9796b18f26598b37",
+      "findings": {
+        "modern_plus_NGLK_diff_count": 2,
+        "production_to_modern_diff_count_each_profile": 42,
+        "mutation_owner_probabilities_preserved": true,
+        "production_standing_and_ecological_use_stale_builder": true,
+        "exact_179xxx_mechanics_valid_but_config_study_local": true,
+        "production_import_of_study_rejected": true,
+        "fresh_supply_or_selection_blocked": true
+      }
     }
   ]
 }

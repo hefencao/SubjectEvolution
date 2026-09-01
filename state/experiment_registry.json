@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ENGINEER_GENERIC_NODE_LOCAL_BIRTH_MUTATION_HOST_LINKAGE",
+  "active_experiment_id": "REVIEW_F1V16_NGLK_MATCHED_STANDING_CONFIG_COMPOSITION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_F1V16_NGLK_MATCHED_STANDING_CONFIG_COMPOSITION_SOURCE_FIRST"
+    "ENGINEER_PRODUCTION_F1_UNIFIED_SUBJECT_VM_MUTATION_PROFILE_COMPOSITION"
   ],
   "experiments": [
     {
@@ -26482,12 +26482,12 @@
     {
       "id": "REVIEW_F1V16_NGLK_MATCHED_STANDING_CONFIG_COMPOSITION_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIM_F1V16_NGLK_MATCHED_STANDING_CONFIG_COMPOSITION",
+      "status": "COMPLETE_ZERO_SIM_PRODUCTION_F1_CONFIG_IDENTITY_STALE_UNIFIED_PROFILE_ENGINEERING_NEXT",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Review whether the existing exact F1-v16 matched-standing structural supply configuration can opt into the generic NGLK host-linkage engineering without changing mutation marginals, fixed-node carrier identity, mate matching, reproduction semantics or scientific estimand before any fresh supply rerun.",
       "parent_experiment_id": "ENGINEER_GENERIC_NODE_LOCAL_BIRTH_MUTATION_HOST_LINKAGE",
-      "source_doc": "docs/迭代/v0.456_generic_node_local_birth_mutation_host_linkage工程实现.md",
+      "source_doc": "docs/迭代/v0.457_f1v16_nglk_production_subject_vm_config_composition_source-first审查.md",
       "stop_conditions": [
         "Simulation and Simulation.step remain zero; do not execute fresh structural/mutation supply in this review.",
         "Compose current exact F1-v16 matched-standing config owner-by-owner with NGLK; do not alter standing/ecological mutation rates, field probabilities, seeds, source families, generation count or mate identity.",
@@ -26510,14 +26510,74 @@
         "matched_mate_identity_must_remain_unchanged": true,
         "fresh_target_created": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "source_audit_path": "studies/d1z_subject_vm_f1v16_nglk_production_config_composition_review_v1/source_audit.json",
+        "source_audit_summary_sha256": "b1c987d804ac58c5b09f50953470b2bd71fb4373d999ba3963c5b5e6c7122a88",
+        "source_audit_file_sha256": "7bd33b171977675a9c494d3619f835e4bb89c0ff1873e7da9796b18f26598b37",
+        "standing_production_to_modern_diff_count": 42,
+        "ecological_production_to_modern_diff_count": 42,
+        "modern_to_NGLK_diff_count": 2,
+        "production_standing_uses_stale_builder": true,
+        "production_ecological_uses_stale_builder": true,
+        "exact_179xxx_uses_study_local_modern_candidate": true,
+        "production_owned_profile_integration_required": true
       },
       "evidence_ids": [
         "EVID-SUBJECT-NN-GENERIC-NODE-LOCAL-BIRTH-MUTATION-HOST-LINKAGE-IMPLEMENTATION",
-        "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-ENTRY-ZERO-DOWNSTREAM-ATTRIBUTION-REVIEW"
+        "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-ENTRY-ZERO-DOWNSTREAM-ATTRIBUTION-REVIEW",
+        "EVID-SUBJECT-NN-F1V16-NGLK-PRODUCTION-CONFIG-COMPOSITION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation owner/config composition review after NGLK engineering; no fresh supply or Selection execution.",
+      "result_summary": "Zero-Simulation production-config audit: NGLK composes with the reviewed modern candidate using only linkage schema/enabled changes, but actual F1-v16 standing and ecological paths still consume the stale F1 SubjectVM builder. Fresh supply and Selection remain blocked until one production-owned unified profile is shared by standing, ecological births, and exact static audit.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "ENGINEER_PRODUCTION_F1_UNIFIED_SUBJECT_VM_MUTATION_PROFILE_COMPOSITION"
+      ]
+    },
+    {
+      "id": "ENGINEER_PRODUCTION_F1_UNIFIED_SUBJECT_VM_MUTATION_PROFILE_COMPOSITION",
+      "type": "ENGINEERING_COMPONENT",
+      "status": "PENDING_PRODUCTION_F1_UNIFIED_SUBJECT_VM_MUTATION_PROFILE_COMPOSITION",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "new_mechanism": false,
+      "purpose": "Move the already-reviewed modern F1 SubjectVM capability/mutation-profile composition into production authority so actual standing, ecological births, and later exact static audit consume one profile owner.",
+      "parent_experiment_id": "REVIEW_F1V16_NGLK_MATCHED_STANDING_CONFIG_COMPOSITION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.457_f1v16_nglk_production_subject_vm_config_composition_source-first审查.md",
+      "stop_conditions": [
+        "No fresh supply, Simulation, fitness or Selection in the engineering unit.",
+        "Do not import study modules from production; production must own the unified SubjectVM profile.",
+        "Standing and ecological paths must share the same capability surface and differ only in frozen mutation incidence/profile values.",
+        "Preserve F1 world physics, reproduction, 0.75 standing rates, 0.01 ecological rates, 256 donor to 256 mate mechanics, and NGLK generic default-off semantics.",
+        "Do not add query/source-specific mutation, new semantic owner, recombination or latent ownership.",
+        "Shared-runtime/production version advances to 0.272.0 and impact-required FULL passes before commit."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
+        "engineering_version_from": "0.271.0",
+        "engineering_version_to": "0.272.0",
+        "production_config_authority_integration_only": true,
+        "new_neural_semantic_mechanism": false,
+        "new_semantic_owner": false,
+        "study_import_from_production_allowed": false,
+        "standing_ecological_same_capability_owner_required": true,
+        "exact_static_audit_same_owner_required": true,
+        "preserve_F1_world_physics": true,
+        "preserve_F1_reproduction": true,
+        "preserve_standing_owner_probability": 0.75,
+        "preserve_ecological_owner_probability": 0.01,
+        "preserve_matched_donor_mate_mechanics": true,
+        "NGLK_default_off_capability_preserved": true,
+        "full_validation_required": true,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-F1V16-NGLK-PRODUCTION-CONFIG-COMPOSITION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending production configuration-authority integration only; no fresh supply or Selection claim.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

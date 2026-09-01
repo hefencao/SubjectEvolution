@@ -4710,6 +4710,16 @@
         "EVID-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW"
       ],
       "next_p0": "REVIEW_F1V16_NGLK_MATCHED_STANDING_CONFIG_COMPOSITION_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-F1V16-NGLK-PRODUCTION-CONFIG-COMPOSITION-REVIEW",
+      "status": "ADMIT_PRODUCTION_OWNED_UNIFIED_F1_SUBJECT_VM_PROFILE_ENGINEERING_FRESH_SUPPLY_SELECTION_HOLD",
+      "source_experiment_id": "REVIEW_F1V16_NGLK_MATCHED_STANDING_CONFIG_COMPOSITION_SOURCE_FIRST",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-F1V16-NGLK-PRODUCTION-CONFIG-COMPOSITION-REVIEW"
+      ],
+      "decision": "Admit only production configuration-authority integration: one production-owned unified SubjectVM capability profile must feed F1 standing, ecological births, and later exact static audit. Do not rerun fresh supply or Selection before this integration.",
+      "next_p0": "ENGINEER_PRODUCTION_F1_UNIFIED_SUBJECT_VM_MUTATION_PROFILE_COMPOSITION"
     }
   ]
 }
