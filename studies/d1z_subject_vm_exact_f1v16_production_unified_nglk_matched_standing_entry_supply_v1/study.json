@@ -1,0 +1,15 @@
+{
+  "schema": "se-subject-vm-exact-f1v16-production-unified-nglk-matched-standing-entry-study-v1",
+  "source_count": 8,
+  "physical_founders_per_source": 512,
+  "standing_donors_per_source": 256,
+  "matched_mates_per_source": 256,
+  "replacement_generations": 3,
+  "fixed_standing_mutation_births": 6144,
+  "independent_final_structures": 2048,
+  "physical_matched_lineages": 4096,
+  "production_profile_owner": "se.experiments.catalytic_feedback_network_incubation_f1._subject_vm_config(standing)",
+  "NGLK_required": true,
+  "simulation_runs": 0,
+  "selection_parent_choice": false
+}

@@ -10913,6 +10913,44 @@
         "EVID-SUBJECT-NN-F1V16-NGLK-PRODUCTION-CONFIG-COMPOSITION-REVIEW"
       ],
       "claim_boundary": "Engineering/config-authority integration and generic settlement-ownership repair only. No fresh supply, Simulation, fitness enrichment, Selection qualification, cross-parent recombination or latent ownership claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-EXACT-F1V16-PRODUCTION-UNIFIED-NGLK-MATCHED-STANDING-ENTRY-SUPPLY-PREREGISTRATION",
+      "status": "FRESH_180XXX_EXACT_PRODUCTION_F1_MATCHED_STANDING_ENTRY_TARGET_FROZEN_ZERO_FRESH_SUPPLY_READ",
+      "evidence_class": "PREREGISTRATION",
+      "source_doc": "docs/迭代/v0.459_exact_f1v16_production_unified_nglk_matched_standing_entry_supply预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "fresh_sources": [
+          180101,
+          180105,
+          180109,
+          180113,
+          180117,
+          180121,
+          180125,
+          180129
+        ],
+        "source_count": 8,
+        "production_profile_direct_owner": true,
+        "NGLK_required": true,
+        "physical_founders_per_source": 512,
+        "standing_donors_per_source": 256,
+        "matched_mates_per_source": 256,
+        "replacement_generations": 3,
+        "fixed_standing_mutation_births": 6144,
+        "independent_final_structures": 2048,
+        "physical_matched_lineages": 4096,
+        "target_identity": "eb708f157fe6f3d33fc0f9f5e175b2046bcf83fb579726d022da119aeaa5ad42",
+        "target_file_sha256": "1e770748e27e0abfc9a8663f860ab3f20fccf0b8a7b8435a7e8a10904022089b",
+        "source_identity_count": 18,
+        "fresh_structure_supply_reads": 0,
+        "fresh_mutation_supply_reads": 0,
+        "selection_qualification": false,
+        "V7_authorized": false
+      }
     }
   ]
 }

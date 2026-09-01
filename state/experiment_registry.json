@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ENGINEER_PRODUCTION_F1_UNIFIED_SUBJECT_VM_MUTATION_PROFILE_COMPOSITION",
+  "active_experiment_id": "PREREGISTER_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT",
   "next_experiment_ids": [
-    "PREREGISTER_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT"
+    "EXECUTE_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT"
   ],
   "experiments": [
     {
@@ -26637,32 +26637,139 @@
     {
       "id": "PREREGISTER_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT",
       "type": "PREREGISTRATION",
-      "status": "PENDING_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_PREREGISTRATION",
+      "status": "PREREGISTRATION_COMPLETE_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_ENTRY_TARGET_FROZEN_EXECUTION_SEPARATE",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Freeze a fresh exact F1-v16 matched-standing static supply audit that directly consumes the production-owned unified SubjectVM profile with NGLK after v0.458 FULL closes.",
       "parent_experiment_id": "ENGINEER_PRODUCTION_F1_UNIFIED_SUBJECT_VM_MUTATION_PROFILE_COMPOSITION",
-      "source_doc": "docs/迭代/v0.458_production_f1_unified_subject_vm_profile工程实现.md",
+      "source_doc": "docs/迭代/v0.459_exact_f1v16_production_unified_nglk_matched_standing_entry_supply预注册.md",
       "stop_conditions": [
-        "Parent production profile engineering must be FULL complete/pass before target freeze or fresh identity consumption.",
-        "No Selection/world outcome in the static supply prereg.",
-        "Audit must consume the production F1 profile owner directly; no study-local config copy."
+        "Freeze fresh sources and all donor-generation child identities before any fresh mutation supply is read.",
+        "Use exactly 512 physical founders/source split by F1-v16 ordering into 256 donors and 256 mates; standing mutation executes on donors only and final donor structure is exact-copied to mates.",
+        "Use exactly three standing replacement generations on donors: 8 sources ×256 donors ×3 =6144 fixed mutation births; mates do not count as independent structural repeats.",
+        "Consume the production F1 standing profile owner directly with NGLK; no study-local config copy, world, fitness, Selection parent choice, source/query-specific mutation, recombination or latent ownership.",
+        "No pool widening, generation4, rate tuning or outcome-derived source replacement. Simulation and Simulation.step remain zero; Selection/V7 HOLD."
       ],
       "protocol": {
-        "fresh_target_created": false,
-        "fresh_supply_runs": 0,
         "simulation_runs": 0,
         "simulation_step_calls": 0,
-        "production_profile_required": true,
-        "parent_full_required": true,
+        "fresh_supply_runs": 0,
+        "fresh_target_created": true,
+        "fresh_identity_audit_complete": true,
+        "fixed_budget_selected": true,
+        "production_profile_direct_owner": true,
+        "production_profile_builder": "se.experiments.catalytic_feedback_network_incubation_f1._subject_vm_config",
+        "NGLK_required": true,
+        "source_count": 8,
+        "physical_founders_per_source": 512,
+        "standing_donors_per_source": 256,
+        "matched_mates_per_source": 256,
+        "replacement_generations": 3,
+        "fixed_standing_mutation_births": 6144,
+        "independent_final_structures": 2048,
+        "physical_matched_lineages": 4096,
+        "donor_mate_pairing_rule": "F1-v16 ordered[0::2] donors / ordered[1::2] mates",
+        "standing_generated_on_donors_only": true,
+        "mate_structure_exact_copy_required": true,
+        "budget_selected_from_historical_positive_rate": false,
+        "fitness_or_selection_parent_choice": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "fresh_sources": [
+          180101,
+          180105,
+          180109,
+          180113,
+          180117,
+          180121,
+          180125,
+          180129
+        ],
+        "source_spacing": 4,
+        "source_git_exact_token_hits": 0,
+        "source_external_exact_token_hits": 0,
+        "descendant_entity_identity_count": 6144,
+        "descendant_subject_identity_count": 6144,
+        "descendant_entity_git_exact_token_hits": 0,
+        "descendant_entity_external_exact_token_hits": 0,
+        "descendant_subject_git_exact_token_hits": 0,
+        "descendant_subject_external_exact_token_hits": 0,
+        "target_path": "studies/d1z_subject_vm_exact_f1v16_production_unified_nglk_matched_standing_entry_supply_v1/target.json",
+        "target_identity": "eb708f157fe6f3d33fc0f9f5e175b2046bcf83fb579726d022da119aeaa5ad42",
+        "target_file_sha256": "1e770748e27e0abfc9a8663f860ab3f20fccf0b8a7b8435a7e8a10904022089b",
+        "source_identity_count": 18,
+        "prefreeze": {
+          "contract_tests_passed": 6,
+          "target_verify_passed": true,
+          "fresh_180xxx_supply_reads": 0,
+          "formal_result_root_absent": true
+        },
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_exact_f1v16_production_unified_nglk_matched_standing_entry_supply_v1",
+        "next_p0": "EXECUTE_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-F1V16-NGLK-PRODUCTION-CONFIG-COMPOSITION-REVIEW",
+        "EVID-SUBJECT-NN-PRODUCTION-F1-UNIFIED-SUBJECT-VM-PROFILE-INTEGRATION",
+        "EVID-SUBJECT-NN-EXACT-F1V16-PRODUCTION-UNIFIED-NGLK-MATCHED-STANDING-ENTRY-SUPPLY-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Fresh production-owner exact F1-v16 matched standing-entry target frozen before any 180xxx structural read: 8 sources, 256 donors +256 matched mates/source, 3 donor standing generations =6144 mutation births /2048 independent final structures; target consumes production _subject_vm_config(standing) with NGLK directly. Selection/V7 HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT"
+      ]
+    },
+    {
+      "id": "EXECUTE_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT",
+      "type": "EXECUTION_UNIT",
+      "status": "PENDING_CLEAN_PREREG_COMMIT_FRESH_PRODUCTION_MATCHED_STANDING_SUPPLY_EXECUTION",
+      "evidence_class": "DEVELOPMENT_STATIC_AUDIT",
+      "new_mechanism": false,
+      "purpose": "Execute exactly once the frozen fresh180xxx corrected F1-v16 matched standing-entry structural supply audit against the production-owned unified NGLK SubjectVM profile before any Selection target.",
+      "parent_experiment_id": "PREREGISTER_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT",
+      "source_doc": "docs/迭代/v0.459_exact_f1v16_production_unified_nglk_matched_standing_entry_supply预注册.md",
+      "stop_conditions": [
+        "Execute only after clean v0.459 preregistration commit.",
+        "Require target/source exactness, Git clean and result-root absence immediately before execution.",
+        "Execute all 8 sources ×256 donors ×3 generations =6144 mutation births; exact-copy all 2048 donor final structures to 2048 mates.",
+        "Primary denominator is 2048 independent donor structures; mates are copy sidecar only.",
+        "Simulation/Simulation.step=0; no world/fitness/Selection parent choice, pool widening, generation4, rate tuning, source/query-specific mutation, recombination or latent ownership."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "formal_supply_execution_count": 0,
+        "target_path": "studies/d1z_subject_vm_exact_f1v16_production_unified_nglk_matched_standing_entry_supply_v1/target.json",
+        "target_identity": "eb708f157fe6f3d33fc0f9f5e175b2046bcf83fb579726d022da119aeaa5ad42",
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_exact_f1v16_production_unified_nglk_matched_standing_entry_supply_v1",
+        "fresh_sources": [
+          180101,
+          180105,
+          180109,
+          180113,
+          180117,
+          180121,
+          180125,
+          180129
+        ],
+        "source_count": 8,
+        "physical_founders_per_source": 512,
+        "standing_donors_per_source": 256,
+        "matched_mates_per_source": 256,
+        "replacement_generations": 3,
+        "fixed_standing_mutation_births": 6144,
+        "independent_final_structures": 2048,
+        "physical_matched_lineages": 4096,
+        "production_profile_direct_owner": true,
+        "fitness_or_selection_parent_choice": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-F1V16-NGLK-PRODUCTION-CONFIG-COMPOSITION-REVIEW"
+        "EVID-SUBJECT-NN-EXACT-F1V16-PRODUCTION-UNIFIED-NGLK-MATCHED-STANDING-ENTRY-SUPPLY-PREREGISTRATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Parent v0.458 production profile FULL is complete/pass; fresh exact static matched-standing supply preregistration is now the only authorized next P0.",
+      "result_summary": "Pending clean v0.459 preregistration commit; fresh180xxx supply has not been executed.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

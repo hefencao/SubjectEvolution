@@ -1,0 +1,206 @@
+{
+  "budget_authority": {
+    "selected_from_fresh_outcome": false,
+    "selected_from_historical_positive_rate": false,
+    "source": "actual F1-v16 matched founder mechanics; inherited unchanged from v0.452 and not selected from any fresh outcome"
+  },
+  "canonical_sha256": "eb708f157fe6f3d33fc0f9f5e175b2046bcf83fb579726d022da119aeaa5ad42",
+  "classifier": {
+    "generation_1_2_process_sidecar_only": true,
+    "primary_estimand": "generation-3 joint count/prevalence across 2048 independent donor structures; matched mates are copy sidecar only",
+    "query_ports": [
+      20
+    ],
+    "schema": "static-source-recall-query-capable-causal-writer-future-readback-v2"
+  },
+  "entry_mechanics": {
+    "final_structure_exact_copy_donor_to_mate": true,
+    "mates_count_as_independent_structural_repeats": false,
+    "ordered_pairing": "donors=ordered[0::2], mates=ordered[1::2]",
+    "standing_generated_on_donors_only": true
+  },
+  "evidence_class": "PREREGISTRATION",
+  "execution_contract": {
+    "all_sources_all_donors_all_three_generations": true,
+    "fitness_or_selection_parent_choice": false,
+    "formal_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_exact_f1v16_production_unified_nglk_matched_standing_entry_supply_v1",
+    "formal_result_root_must_be_absent_before_execution": true,
+    "generation4": false,
+    "pool_widening": false,
+    "run_until_positive": false,
+    "simulation_runs": 0,
+    "simulation_step_calls": 0
+  },
+  "fixed_standing_mutation_births": 6144,
+  "fresh_identity_audit": {
+    "audit_head": "b49af873",
+    "descendant_entity_external_exact_token_hits": 0,
+    "descendant_entity_git_exact_token_hits": 0,
+    "descendant_entity_identity_count": 6144,
+    "descendant_subject_external_exact_token_hits": 0,
+    "descendant_subject_git_exact_token_hits": 0,
+    "descendant_subject_identity_count": 6144,
+    "donors_per_source": 256,
+    "fresh_mutation_supply_read_during_audit": false,
+    "fresh_structure_supply_read_during_audit": false,
+    "generation_bases": [
+      180102,
+      180103,
+      180104,
+      180106,
+      180107,
+      180108,
+      180110,
+      180111,
+      180112,
+      180114,
+      180115,
+      180116,
+      180118,
+      180119,
+      180120,
+      180122,
+      180123,
+      180124,
+      180126,
+      180127,
+      180128,
+      180130,
+      180131,
+      180132
+    ],
+    "generation_windows_overlap": false,
+    "replacement_generations": 3,
+    "schema": "se-subject-vm-exact-f1v16-production-unified-nglk-matched-standing-entry-fresh-identity-audit-v1",
+    "selected_family": "180xxx",
+    "selected_sources": [
+      180101,
+      180105,
+      180109,
+      180113,
+      180117,
+      180121,
+      180125,
+      180129
+    ],
+    "source_external_exact_token_hits": 0,
+    "source_git_exact_token_hits": 0,
+    "source_spacing": 4
+  },
+  "independent_final_structures": 2048,
+  "matched_mates_per_source": 256,
+  "parent_experiment_id": "ENGINEER_PRODUCTION_F1_UNIFIED_SUBJECT_VM_MUTATION_PROFILE_COMPOSITION",
+  "physical_founders_per_source": 512,
+  "physical_matched_lineages": 4096,
+  "production_profile_owner": {
+    "NGLK_enabled": true,
+    "builder": "_subject_vm_config",
+    "module": "se.experiments.catalytic_feedback_network_incubation_f1",
+    "mutation_profile": "standing"
+  },
+  "replacement_generations": 3,
+  "runtime_version": "0.272.0",
+  "schema": "se-subject-vm-exact-f1v16-production-unified-nglk-matched-standing-entry-target-v1",
+  "source_count": 8,
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.459_exact_f1v16_production_unified_nglk_matched_standing_entry_supply预注册.md",
+      "sha256": "96522d17799748c3105f9a6d39604a261a3f414b03c9c943ada5b599ad3101fb"
+    },
+    {
+      "path": "docs/迭代/v0.458_production_f1_unified_subject_vm_profile工程实现.md",
+      "sha256": "caa6515057e8d9377e2b63c726109116c832730cf9d1f019bc984564647d6e7b"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_f1v16_production_unified_nglk_matched_standing_entry_supply_v1/README.md",
+      "sha256": "78e3fc88809a81b6f2d715e5a4dc2c4b60c87075001d26cd6f14d92695d16f73"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_f1v16_production_unified_nglk_matched_standing_entry_supply_v1/fresh_identity_audit.json",
+      "sha256": "449bee8f02666b82a55a5ff5ae19afa06503d9066b54d303c09f4dd53616d236"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_f1v16_production_unified_nglk_matched_standing_entry_supply_v1/study.json",
+      "sha256": "77278a0bbb19b3be12f90d1418795b04dec0f78174f5771a98f5e2ddeb33e3bd"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_f1v16_production_unified_nglk_matched_standing_entry_supply_v1/contract.py",
+      "sha256": "9909297c08f017742ef7073ad47e9b1f12ef64ba0567955c4c24a297227ee43a"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_f1v16_production_unified_nglk_matched_standing_entry_supply_v1/run_static_audit.py",
+      "sha256": "2c69fd0bc58442a95c97de026ccb3b00994f86e19b5bb300c97b5b1a45769dae"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_f1v16_production_unified_nglk_matched_standing_entry_supply_v1/test_contract.py",
+      "sha256": "3c255fe312a04d8c10aac4bdc5651b679e7556caf0360cb7bc825de52009249a"
+    },
+    {
+      "path": "src/se/subject_vm/profiles.py",
+      "sha256": "d0f2298789bd003c597b8a70f588dde8d32b2486ed6b6d987790c3ddf7b18ba3"
+    },
+    {
+      "path": "src/se/experiments/catalytic_feedback_network_incubation_f1.py",
+      "sha256": "56a7d2665b7d44bdf04786542aeccb28f541fe5d65119de70ea16758ef27c417"
+    },
+    {
+      "path": "src/se/experiments/catalytic_feedback_network_incubation_f1_within_world_selection.py",
+      "sha256": "df9aeb37cb121c1ae9b50449473140f2356def8d67f2d1c297e956f6f8121518"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_feedback_mixing_standing_variation.py",
+      "sha256": "c251e11da99e4622d83311724700ecc4a78bde9a8ab1ec91ba7fff35e152c386"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_query_capable_static_preconditioned_mediation_v2/contract.py",
+      "sha256": "5134b203824367193bf1309cdff8ff423c8c45fa4c433f67fdbaff3ab40ed793"
+    },
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "24d66e6885aa0f4aa33233620e23534a0358801e878a4ce1e0ed145fb5225773"
+    },
+    {
+      "path": "src/se/subject_vm/lifecycle.py",
+      "sha256": "c02d48478304452f7b74e426f8a509ed85b64ba8084964dbe0acbb2c1f104840"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "40475695bc46ac6dd459a5db88669e01ffb123c65daea66badfd59f1adabbf04"
+    },
+    {
+      "path": "src/se/subjects/graph.py",
+      "sha256": "62081bbfe6a88ae43dce03d065ce81ae1106c746b0a915372866bbf0d5411f1d"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "137471573d34fd601cc13741e42c2176f0729fee3bcb2bdec144698273a24684"
+    }
+  ],
+  "sources": [
+    180101,
+    180105,
+    180109,
+    180113,
+    180117,
+    180121,
+    180125,
+    180129
+  ],
+  "standing_donors_per_source": 256,
+  "standing_profile": {
+    "edge_eligibility_probability": 0.5,
+    "edge_expression_probability": 0.0,
+    "edge_parameter_probability": 0.65,
+    "edge_routing_probability": 0.65,
+    "feedback_ingress_owner_probability": 0.75,
+    "node_eligibility_probability": 0.5,
+    "node_expression_probability": 0.0,
+    "node_input_probability": 0.65,
+    "node_modulation_probability": 0.65,
+    "node_output_probability": 0.0,
+    "node_trace_probability": 0.65,
+    "plasticity_owner_probability": 0.75,
+    "topology_owner_probability": 0.75
+  },
+  "study_id": "SUBJECT-NN-EXACT-F1V16-PRODUCTION-UNIFIED-NGLK-MATCHED-STANDING-ENTRY-SUPPLY-V1"
+}
