@@ -6082,9 +6082,8 @@ def test_v0414_source_recall_natural_use_result_identifies_causal_use_and_writer
     evid="EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL"
     dec="DEC-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL"
     panel="9d936459a01354acfa130022a4d7bf46dcd51c5b4ac189abcbdc383ce8ff7b38"
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[review]
-    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==review
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]!=rid
+    assert review in experiments
     x=experiments[rid]; pr=x["protocol"]
     assert x["status"]=="COMPLETE_NATURAL_SOURCE_RECALL_CAUSAL_USE_IDENTIFIED_LEARNING_MEDIATION_NOT_IDENTIFIED"
     assert x["source_doc"]==source and x["next_experiment_ids"]==[review] and x["new_mechanism"] is False
@@ -6120,18 +6119,80 @@ def test_v0414_source_recall_natural_use_result_identifies_causal_use_and_writer
     assert de["status"]=="NATURAL_CAUSAL_USE_IDENTIFIED_ZERO_ACTIVE_MATCH_WRITER_OVERLAP_SOURCE_FIRST_COMPOSITION_REVIEW_NEXT_NO_NEW_LEARNER"
     assert de["next_p0"]==review and dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
     nxt=experiments[review]; np=nxt["protocol"]
-    assert nxt["status"]=="PENDING_ZERO_SIM_SOURCE_FIRST_ACTIVE_MATCH_WRITER_COEXPOSURE_REVIEW" and nxt["new_mechanism"] is False
-    assert np["simulation_runs"]==np["simulation_step_calls"]==0 and np["observed_active_match_owner_count"]==3 and np["observed_writer_owner_count"]==100 and np["observed_active_match_writer_overlap_owner_count"]==0
+    assert nxt["status"]=="COMPLETE_ZERO_SIM_EXISTING_STRUCTURE_COMPOSABLE_STATIC_COAFFORDANCE_EXISTS_EVENT_ADDRESS_ALIGNMENT_SPARSE" and nxt["new_mechanism"] is False
+    assert np["simulation_runs"]==np["simulation_step_calls"]==0
+    assert np["existing_structure_can_express_joint_reader_writer_affordance"] is True
+    assert np["correlated_motif_mutation_admitted"] is np["latent_ownership_admitted"] is False
     assert np["source_recall_specific_wiring_forbidden"] is np["source_recall_specific_learner_forbidden"] is True
-    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
-    by={item["id"]:item for item in issue["competing_explanations"]}
-    assert issue["status"]=="ACTIVE_SOURCE_RECALL_CAUSAL_USE_IDENTIFIED_ACTIVE_MATCH_WRITER_COEXPOSURE_REVIEW_NEXT" and issue["next_experiment_ids"]==[review]
-    assert by["HYP-SUBNNR0-A-EXPOSURE"]["status"]=="MATCH_RELATION_EXPOSURE_BROAD_OWNER_LOCAL_ACTIVE_COEXPOSURE_SPARSE_3_ACTIVE_OWNERS"
-    assert by["HYP-SUBNNR0-B-OWNER"]["status"]=="EXISTING_RELATION_AND_WRITER_OWNERS_ACTIVE_ZERO_ACTIVE_MATCH_WRITER_OVERLAP_REVIEW_COMPOSITION"
-    assert by["HYP-SUBNNR0-D-SELECTION"]["status"]=="SELECTION_HOLD_GENERIC_STRUCTURE_WRITER_COEXPOSURE_REVIEW_NEXT"
     summary=_json("studies/d1z_subject_vm_objective_item_source_recall_match_natural_use_v1/result_summary.json")
     assert summary["panel_canonical_sha256"]==panel and summary["summary_sha256"]=="b69c2a45c67a85ce1f6d7755ac7cbaafa3b30f826087c47c5afde8751894a407"
     assert summary["posthoc_owner_overlap_diagnostic"]["active_match_writer_overlap_owner_count"]==0
     assert hashlib.sha256((ROOT/"studies/d1z_subject_vm_objective_item_source_recall_match_natural_use_v1/result_summary.json").read_bytes()).hexdigest()=="e7d51e91a176fe6173abfc89eb22fbdcee78817284037e10b34bd6d3d5c5d318"
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.414" in status and "73,578" in status
+
+
+def test_v0415_active_match_writer_coexposure_review_localizes_exact_address_timing_and_keeps_new_mechanisms_hold() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="REVIEW_SOURCE_RECALL_MATCH_ACTIVE_USE_WRITER_COEXPOSURE_AFTER_NATURAL_PANEL"
+    next_id="PREREGISTER_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT"
+    source="docs/迭代/v0.415_source_recall_match_active_use_writer_coexposure_source-first审查.md"
+    evid="EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-ACTIVE-USE-WRITER-COEXPOSURE-REVIEW"
+    dec="DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-ACTIVE-USE-WRITER-COEXPOSURE-REVIEW"
+
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[next_id]
+    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==next_id
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="COMPLETE_ZERO_SIM_EXISTING_STRUCTURE_COMPOSABLE_STATIC_COAFFORDANCE_EXISTS_EVENT_ADDRESS_ALIGNMENT_SPARSE"
+    assert x["source_doc"]==source and x["next_experiment_ids"]==[next_id] and x["new_mechanism"] is False
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["fresh_target_created"] is False and pr["shared_runtime_change"] is False
+    assert all(v is False for v in pr["v0414_mutation_enabled"].values())
+    assert pr["structural_inheritance_contains_joint_fields"] is True and pr["birth_mutation_owners_coexist_in_same_child_hook"] is True
+    assert pr["birth_evolution_focused_tests"]=="27/27"
+    assert pr["birth_mutation_random_stream_independence_established"] is False
+    assert pr["overlapping_topology_feedback_plasticity_draw_streams"]==[100,101,102,103,106,107,108]
+    static=pr["frozen_founder_static_replay"]
+    assert (static["match_wired_source_count"],static["match_wired_owner_count"])==(14,28)
+    assert (static["static_write_affordance_source_count"],static["static_write_affordance_owner_count"])==(15,47)
+    assert (static["match_wired_static_write_coaffordance_source_count"],static["match_wired_static_write_coaffordance_owner_count"])==(2,3)
+    assert (static["match_wired_static_policy_learning_coaffordance_source_count"],static["match_wired_static_policy_learning_coaffordance_owner_count"])==(1,2)
+    assert static["coaffordance_sources"]==[131511,131515]
+    near=pr["near_miss_131515"]
+    assert (near["owner_entity_id"],near["owner_subject_id"],near["reader_node"],near["reader_port"])==(2,1000000002,12,357)
+    assert near["owner_any_effective_match_activation_records"]==509 and near["owner_feedback_writer_records"]==255
+    assert near["reader_exact_port_nonzero_records"]==1 and near["reader_exact_port_nonzero_tick"]==1
+    assert near["reader_activation_period"]==2 and near["reader_due_on_exact_port_match"] is False
+    assert pr["existing_structure_can_express_joint_reader_writer_affordance"] is True
+    assert pr["correlated_motif_mutation_admitted"] is pr["latent_ownership_admitted"] is False
+    assert pr["selection_qualification"] is pr["V7_authorized"] is False
+
+    ev=evidence[evid]; de=decisions[dec]
+    assert ev["simulation_runs"]==ev["simulation_step_calls"]==0
+    assert ev["status"]=="EXISTING_STRUCTURE_COMPOSABLE_STATIC_READER_WRITER_COAFFORDANCE_EXISTS_EXACT_ADDRESS_TIMING_SPARSE"
+    assert ev["findings"]["frozen_match_wired_static_write_coaffordance_owners"]==3
+    assert ev["findings"]["near_miss_131515_exact_reader_match_due"] is False
+    assert de["next_p0"]==next_id and dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
+    by={item["id"]:item for item in issue["competing_explanations"]}
+    assert issue["status"]=="ACTIVE_SOURCE_RECALL_STATIC_READER_WRITER_COAFFORDANCE_EXISTS_EXACT_ADDRESS_TIMING_SUPPLY_AUDIT_NEXT"
+    assert issue["next_experiment_ids"]==[next_id]
+    assert by["HYP-SUBNNR0-B-OWNER"]["status"]=="EXISTING_STRUCTURAL_OWNERS_COMPOSABLE_NO_NEW_OWNER_ADMITTED"
+    assert by["HYP-SUBNNR0-D-SELECTION"]["status"]=="SELECTION_HOLD_V0414_MUTATION_SUPPLY_UNTESTED_FRESH_STATIC_CAUSAL_SUPPLY_AUDIT_NEXT"
+    for proposal_id in ("MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION","MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"):
+        proposal=next(item for item in hypotheses["mechanism_proposals"] if item["id"]==proposal_id)
+        assert proposal["status"]=="HYPOTHESIS_ONLY" and proposal["next_experiment_id"] is None
+
+    nxt=experiments[next_id]
+    assert nxt["status"]=="PENDING_ZERO_SIM_FRESH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT_PREREGISTRATION"
+    assert nxt["protocol"]["simulation_runs"]==nxt["protocol"]["simulation_step_calls"]==0
+    assert nxt["protocol"]["birth_mutation_enabled"] is False and nxt["protocol"]["positive_fitness_trait"] is False
+    assert (ROOT/source).is_file()
+    status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+    assert sum(1 for _ in status.splitlines())<160 and "v0.415" in status and "73,578" in status

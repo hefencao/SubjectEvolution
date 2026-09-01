@@ -4209,6 +4209,20 @@
         "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
       ],
       "next_p0": "REVIEW_SOURCE_RECALL_MATCH_ACTIVE_USE_WRITER_COEXPOSURE_AFTER_NATURAL_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-ACTIVE-USE-WRITER-COEXPOSURE-REVIEW",
+      "experiment_id": "REVIEW_SOURCE_RECALL_MATCH_ACTIVE_USE_WRITER_COEXPOSURE_AFTER_NATURAL_PANEL",
+      "status": "EXISTING_STRUCTURE_COMPOSABLE_EVENT_ADDRESS_ALIGNMENT_BOTTLENECK_STATIC_CAUSAL_COAFFORDANCE_PREREG_NEXT_NO_NEW_MECHANISM",
+      "source_doc": "docs/迭代/v0.415_source_recall_match_active_use_writer_coexposure_source-first审查.md",
+      "decision": "Close the v0.415 zero-Simulation review without a source-recall-specific learner, correlated motif mutation or latent ownership. v0.414 did not enable birth mutation; existing hereditary structural fields can already coexist, and frozen founder replay finds 3 match-wired+static-write owners across 2 sources. The strongest 131515 near-miss has both abundant ordinary writes and abundant match-bearing activations, but its exact reader coordinate is nonzero only once when the period-2 reader is not due. Treat exact relation-address/due-tick co-exposure as the current minimum bottleneck. Next preregister a fresh structural-only static causal co-affordance audit; do not enable mutation or Selection. Before any future combined-mutation supply claim, audit the overlapping topology/plasticity deterministic draw-stream namespace.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-ACTIVE-USE-WRITER-COEXPOSURE-REVIEW",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL",
+        "EVID-SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC-PANEL",
+        "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-RESULT"
+      ],
+      "next_p0": "PREREGISTER_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT"
     }
   ]
 }

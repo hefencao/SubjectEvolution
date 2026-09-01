@@ -68,16 +68,16 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "EXECUTE_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION",
-    "status": "COMPLETE_NATURAL_SOURCE_RECALL_CAUSAL_USE_IDENTIFIED_LEARNING_MEDIATION_NOT_IDENTIFIED",
-    "purpose": "Freeze the exact v0.413 natural-use result: relation exposure is broad and active-match graph use is causally real, but active-match owners never overlap ordinary writers in this panel. Next P0 is zero-Simulation source-first review of generic graph/evolutionary co-exposure; no new learner or Selection V7.",
-    "next_p0": "REVIEW_SOURCE_RECALL_MATCH_ACTIVE_USE_WRITER_COEXPOSURE_AFTER_NATURAL_PANEL"
+    "id": "REVIEW_SOURCE_RECALL_MATCH_ACTIVE_USE_WRITER_COEXPOSURE_AFTER_NATURAL_PANEL",
+    "status": "COMPLETE_ZERO_SIM_EXISTING_STRUCTURE_COMPOSABLE_STATIC_COAFFORDANCE_EXISTS_EVENT_ADDRESS_ALIGNMENT_SPARSE",
+    "purpose": "Close v0.415 source-first review: existing hereditary graph can already colocate match readers and ordinary writer affordance; v0.414 did not test mutation supply and its strongest near-miss fails at exact reader-address/due-tick alignment. Next freeze a fresh mutation-off structural causal co-affordance audit; no new learner/owner/Selection V7.",
+    "next_p0": "PREREGISTER_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT"
   },
-  "active_experiment_id": "EXECUTE_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION",
+  "active_experiment_id": "REVIEW_SOURCE_RECALL_MATCH_ACTIVE_USE_WRITER_COEXPOSURE_AFTER_NATURAL_PANEL",
   "next_experiment_ids": [
-    "REVIEW_SOURCE_RECALL_MATCH_ACTIVE_USE_WRITER_COEXPOSURE_AFTER_NATURAL_PANEL"
+    "PREREGISTER_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT"
   ],
-  "active_iteration_source": "docs/迭代/v0.414_source_recall_match自然消费观测结果.md",
+  "active_iteration_source": "docs/迭代/v0.415_source_recall_match_active_use_writer_coexposure_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -386,7 +386,8 @@
     "DEC-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION",
     "DEC-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW",
     "DEC-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PREREGISTRATION",
-    "DEC-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL"
+    "DEC-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL",
+    "DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-ACTIVE-USE-WRITER-COEXPOSURE-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -438,6 +439,7 @@
     "DEC-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION",
     "DEC-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW",
     "DEC-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PREREGISTRATION",
-    "DEC-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL"
+    "DEC-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL",
+    "DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-ACTIVE-USE-WRITER-COEXPOSURE-REVIEW"
   ]
 }

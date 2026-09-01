@@ -2286,14 +2286,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_SOURCE_RECALL_CAUSAL_USE_IDENTIFIED_ACTIVE_MATCH_WRITER_COEXPOSURE_REVIEW_NEXT",
+      "status": "ACTIVE_SOURCE_RECALL_STATIC_READER_WRITER_COAFFORDANCE_EXISTS_EXACT_ADDRESS_TIMING_SUPPLY_AUDIT_NEXT",
       "question": "Can the unified entity-local Subject Graph preserve a Goal through infeasible candidates, use ordered cognition operations plus bounded entity/relation references to traverse X/Y reproduction -> energy residual -> A insufficient -> B viable, and learn to compress the deep chain without oracle targets or designer value?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "MATCH_RELATION_EXPOSURE_BROAD_OWNER_LOCAL_ACTIVE_COEXPOSURE_SPARSE_3_ACTIVE_OWNERS",
-          "statement": "Exact source↔recall bits occur in 16/16 sources and configured-effective wiring in 14/16, but only three stable owners ever receive a nonzero match on a due wired node. Exposure is therefore broad at the relation surface but sparse at owner-local active graph co-exposure.",
+          "status": "RELATION_EXPOSURE_BROAD_STATIC_COAFFORDANCE_EXISTS_EXACT_READER_ADDRESS_DUE_TICK_ALIGNMENT_SPARSE",
+          "statement": "Relation bits are broad, and frozen founders already contain owner-local match-reader×static-writer co-affordance. The remaining measured sparsity is exact reader-coordinate × nonzero relation × due activation timing: 131515 entity2 has 509 match-bearing activations and 255 writer records, but its exact port 357 is nonzero only once at tick1 when its period-2 reader is not due.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2304,17 +2304,18 @@
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW",
-            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL"
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL",
+            "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-ACTIVE-USE-WRITER-COEXPOSURE-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_SOURCE_RECALL_MATCH_ACTIVE_USE_WRITER_COEXPOSURE_AFTER_NATURAL_PANEL"
+            "PREREGISTER_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT"
           ]
         },
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_RELATION_AND_WRITER_OWNERS_ACTIVE_ZERO_ACTIVE_MATCH_WRITER_OVERLAP_REVIEW_COMPOSITION",
-          "statement": "Existing graph consumers and ordinary feedback writers both operate naturally: all three active-match owners show causal action/eligibility manifestation, while 100 writer owners produce 73,578 updates. The frozen panel has zero active-match×writer owner overlap, so the next owner question is generic composition/co-exposure, not adding a source-recall-specific owner.",
+          "status": "EXISTING_STRUCTURAL_OWNERS_COMPOSABLE_NO_NEW_OWNER_ADMITTED",
+          "statement": "Existing hereditary structural fields can colocate match input, feedback/modulation and eligibility affordances; frozen founder replay already finds 3 match-wired+static-write owners across 2 sources. No source-recall owner, correlated motif or latent ownership mechanism is justified by v0.414.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2330,17 +2331,18 @@
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW",
-            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL"
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL",
+            "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-ACTIVE-USE-WRITER-COEXPOSURE-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_SOURCE_RECALL_MATCH_ACTIVE_USE_WRITER_COEXPOSURE_AFTER_NATURAL_PANEL"
+            "PREREGISTER_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT"
           ]
         },
         {
           "id": "HYP-SUBNNR0-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "VALUE_NEUTRAL_CAUSAL_USE_IDENTIFIED_NO_VALUE_SYSTEM_ADMITTED",
-          "statement": "The paired cut is structural and role-neutral; no Goal, value, reward, correctness or usefulness label participates. Causal graph use does not admit a value system.",
+          "status": "VALUE_NEUTRAL_STATIC_AND_CAUSAL_REVIEW_NO_VALUE_SYSTEM_ADMITTED",
+          "statement": "The relation cut, structural replay and next static classifier are role-neutral and outcome-blind; no Goal, value, reward, correctness or usefulness label participates.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-GOAL-PC1-DEVELOPMENT",
@@ -2350,17 +2352,18 @@
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW",
-            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL"
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL",
+            "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-ACTIVE-USE-WRITER-COEXPOSURE-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_SOURCE_RECALL_MATCH_ACTIVE_USE_WRITER_COEXPOSURE_AFTER_NATURAL_PANEL"
+            "PREREGISTER_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT"
           ]
         },
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_HOLD_GENERIC_STRUCTURE_WRITER_COEXPOSURE_REVIEW_NEXT",
-          "statement": "The neutral founder panel does not test whether heredity/mutation/Selection enrichs useful match-input×writer combinations. Selection V7 remains HOLD until existing generic structural evolution is source-reviewed.",
+          "status": "SELECTION_HOLD_V0414_MUTATION_SUPPLY_UNTESTED_FRESH_STATIC_CAUSAL_SUPPLY_AUDIT_NEXT",
+          "statement": "v0.414 had all relevant birth mutation owners disabled, so it cannot establish a de-novo search or Selection failure. Existing mutation mechanisms can touch the needed fields, but combined mutation stream independence is not yet established; first measure fresh mutation-off static causal co-affordance supply.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2370,17 +2373,18 @@
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW",
-            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL"
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL",
+            "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-ACTIVE-USE-WRITER-COEXPOSURE-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_SOURCE_RECALL_MATCH_ACTIVE_USE_WRITER_COEXPOSURE_AFTER_NATURAL_PANEL"
+            "PREREGISTER_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT"
           ]
         },
         {
           "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "PREFIX_EXACT_CAUSAL_USE_IDENTIFIED_3_SOURCES_LEARNING_MEDIATION_NOT_IDENTIFIED",
-          "statement": "Prefix-exact paired records identify source-recall contribution to action potentials and/or eligibility in three active-match owners. No match-conditioned learned-state mediation is identified because those owners receive no ordinary feedback writes; this is a measured opportunity boundary, not a negative universal Learning result.",
+          "status": "CAUSAL_USE_IDENTIFIED_MEDIATION_OPPORTUNITY_LOCALIZED_TO_EXACT_ADDRESS_TIMING_STATIC_CAUSAL_AUDIT_NEXT",
+          "statement": "Prefix-exact paired records identify causal match use in three owners. Zero-Simulation replay localizes the missing mediation opportunity further to exact reader-address/due-tick alignment with existing writer affordance; a fresh structural-only causal co-affordance audit is the next identifiable question.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2390,17 +2394,18 @@
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW",
-            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL"
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL",
+            "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-ACTIVE-USE-WRITER-COEXPOSURE-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_SOURCE_RECALL_MATCH_ACTIVE_USE_WRITER_COEXPOSURE_AFTER_NATURAL_PANEL"
+            "PREREGISTER_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT"
           ]
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_SOURCE_RECALL_MATCH_ACTIVE_USE_WRITER_COEXPOSURE_AFTER_NATURAL_PANEL"
+        "PREREGISTER_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT"
       ],
-      "note": "v0.414 closes the frozen natural-use observation without threshold rescue. Three owner-local active match opportunities are observed and all three causally affect action/eligibility, while none is also an ordinary writer. The next review must decide whether existing generic graph evolution can compose these traits; no relation-specific learner/wiring or Selection V7 is authorized."
+      "note": "v0.415 closes the post-v0.414 composition review: existing structural fields can compose reader and writer affordances and frozen founders already do so. The strongest near-miss fails only at exact reader-coordinate/due-tick co-exposure. Next freeze a fresh mutation-off static causal co-affordance audit; no relation-specific learner, correlated motif, latent ownership or Selection V7 is authorized."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -5689,9 +5694,10 @@
       "unexplained_observation_evidence_ids": [
         "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-QUALIFICATION-V3-PANEL",
         "EVID-SUBJECT-NN-SELECTION-STRUCTURAL-LEARNABILITY-AFFORDANCE-REVIEW",
-        "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PANEL"
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PANEL",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-ACTIVE-USE-WRITER-COEXPOSURE-REVIEW"
       ],
-      "existing_mechanisms_inadequate_reason": "NOT_ESTABLISHED. V3 used mutation-disabled standing variation and only shows sparse minimum affordance in frozen random structures. Independent generic topology, feedback-ingress and plasticity-eligibility mutation owners already exist, and prior role-free feedback-mixing evidence demonstrates joint ancestry reachability. Fresh outcome-independent reacquisition/supply evidence is required before implementation admission.",
+      "existing_mechanisms_inadequate_reason": "NOT_ESTABLISHED. v0.415 shows v0.414 did not enable birth mutation and frozen neutral founders already contain owner-local match-reader×static-writer co-affordance (3 owners/2 sources). Existing topology, feedback-ingress and eligibility mutation owners can express the needed fields. Future combined-mutation supply also requires random-stream namespace audit because topology and feedback-plasticity reuse deterministic draw stream IDs; this is an identifiability constraint, not evidence for correlated motif admission.",
       "next_experiment_id": null,
       "note": "Do not implement from V3 59/64 opportunity sparsity. Level-6 de-novo enrichment remains blocked until level-5 Selection leverage and an independent mechanism-admission case are established. It is now explicitly treated as a narrower hypothesis than heritable latent ownership geometry: correlated motifs could be one evolved phenotype of a future role-neutral ownership substrate, not a reason to hard-code a motif or bypass mechanism admission."
     },
@@ -5703,9 +5709,10 @@
       "unexplained_observation_evidence_ids": [
         "EVID-SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1-PANEL",
         "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW",
-        "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PANEL"
+        "EVID-SUBJECT-NN-SAMPLED-POLICY-CAUSAL-ELIGIBILITY-SELECTION-WRITE-COLOCALIZATION-DIAGNOSTIC-V2-PANEL",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-ACTIVE-USE-WRITER-COEXPOSURE-REVIEW"
       ],
-      "existing_mechanisms_inadequate_reason": "NOT_ESTABLISHED. v0.349/v0.350 show that current capability-qualified standing variation and local-activity credit can leave persistent Learning routes misaligned with exact-heredity reproductive leverage, but v0.350 has already admitted a cheaper existing sampled-policy causal-eligibility failure-discrimination diagnostic that has not yet run. Independent topology, feedback-ingress and eligibility mutation owners also already exist. These observations motivate a broader organization hypothesis but do not establish that current mechanisms are inadequate or authorize latent-owner implementation.",
+      "existing_mechanisms_inadequate_reason": "NOT_ESTABLISHED. v0.415 finds the current hereditary graph can already colocate source-recall readers with ordinary static writer affordance, and v0.414 did not test mutation search. Exact address/timing co-exposure remains a cheaper explanation. Fresh static causal supply must be measured before any ownership mechanism admission.",
       "next_experiment_id": null,
       "evidence_ids": [
         "EVID-SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1-PANEL",
@@ -5723,7 +5730,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_SOURCE_RECALL_MATCH_ACTIVE_USE_WRITER_COEXPOSURE_AFTER_NATURAL_PANEL"
+    "PREREGISTER_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT"
   ],
   "note": "v0.414 exact frozen natural-use panel: 14/16 structural supply, 16/16 exact relation exposure, 3/16 sources with owner-local active match and prefix-exact action/eligibility causal manifestation, but 0 learned divergence/readback. Posthoc diagnostic shows broad ordinary writers (14/16 sources, 100 owners, 73,578 updated targets) yet zero overlap with the three active-match owners. Next is a zero-Simulation source-first review of generic genotype/mutation/inheritance/Selection-visible graph composition; no panel rescue, source-recall-specific learner or Selection V7."
 }

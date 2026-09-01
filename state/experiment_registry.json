@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION",
+  "active_experiment_id": "REVIEW_SOURCE_RECALL_MATCH_ACTIVE_USE_WRITER_COEXPOSURE_AFTER_NATURAL_PANEL",
   "next_experiment_ids": [
-    "REVIEW_SOURCE_RECALL_MATCH_ACTIVE_USE_WRITER_COEXPOSURE_AFTER_NATURAL_PANEL"
+    "PREREGISTER_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT"
   ],
   "experiments": [
     {
@@ -21857,12 +21857,12 @@
     {
       "id": "REVIEW_SOURCE_RECALL_MATCH_ACTIVE_USE_WRITER_COEXPOSURE_AFTER_NATURAL_PANEL",
       "type": "CONTRACT_REVIEW",
-      "status": "PENDING_ZERO_SIM_SOURCE_FIRST_ACTIVE_MATCH_WRITER_COEXPOSURE_REVIEW",
+      "status": "COMPLETE_ZERO_SIM_EXISTING_STRUCTURE_COMPOSABLE_STATIC_COAFFORDANCE_EXISTS_EVENT_ADDRESS_ALIGNMENT_SPARSE",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
-      "purpose": "Audit whether existing generic genotype, birth mutation, structural inheritance and selection-visible graph traits can compose useful match-input wiring with local eligibility and ordinary feedback-writer opportunity, and distinguish neutral sparse-supply insufficiency from a true graph-composition mechanism gap.",
+      "purpose": "Close the zero-Simulation source-first review after v0.414: distinguish existing structural composability and static writer co-affordance from sparse exact match-address/due-tick exposure, without admitting a relation-specific learner, correlated motif, latent owner or Selection V7.",
       "parent_experiment_id": "EXECUTE_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION",
-      "source_doc": "docs/迭代/v0.414_source_recall_match自然消费观测结果.md",
+      "source_doc": "docs/迭代/v0.415_source_recall_match_active_use_writer_coexposure_source-first审查.md",
       "stop_conditions": [
         "Zero-Simulation source-first review only; do not rerun or extend the frozen 131501..131516 panel.",
         "Do not reserve source-recall ports, add a relation-specific learner, boost match wiring probability or select topology from the observed positive seeds.",
@@ -21876,28 +21876,121 @@
         "fresh_target_created": false,
         "shared_runtime_change": false,
         "source_panel_canonical_sha256": "9d936459a01354acfa130022a4d7bf46dcd51c5b4ac189abcbdc383ce8ff7b38",
-        "observed_active_match_owner_count": 3,
-        "observed_writer_owner_count": 100,
-        "observed_active_match_writer_overlap_owner_count": 0,
-        "review_surfaces": [
-          "genotype graph encoding",
-          "founder initializer",
-          "birth topology mutation",
-          "structural inheritance",
-          "plasticity flags and feedback/modulation routing",
-          "existing selection-visible hereditary consequence"
+        "v0414_mutation_enabled": {
+          "topology": false,
+          "feedback_ingress": false,
+          "feedback_plasticity": false,
+          "recall_structure": false
+        },
+        "structural_inheritance_contains_joint_fields": true,
+        "birth_mutation_owners_coexist_in_same_child_hook": true,
+        "birth_evolution_focused_tests": "27/27",
+        "birth_mutation_random_stream_independence_established": false,
+        "overlapping_topology_feedback_plasticity_draw_streams": [
+          100,
+          101,
+          102,
+          103,
+          106,
+          107,
+          108
         ],
+        "mutation_stream_overlap_affects_v0414": false,
+        "frozen_founder_static_replay": {
+          "qualification_gate": false,
+          "outcome_independent": true,
+          "simulation_runs": 0,
+          "match_wired_source_count": 14,
+          "match_wired_owner_count": 28,
+          "static_write_affordance_source_count": 15,
+          "static_write_affordance_owner_count": 47,
+          "match_wired_static_write_coaffordance_source_count": 2,
+          "match_wired_static_write_coaffordance_owner_count": 3,
+          "match_wired_static_policy_learning_coaffordance_source_count": 1,
+          "match_wired_static_policy_learning_coaffordance_owner_count": 2,
+          "coaffordance_sources": [
+            131511,
+            131515
+          ]
+        },
+        "near_miss_131515": {
+          "owner_entity_id": 2,
+          "owner_subject_id": 1000000002,
+          "row": 1,
+          "reader_node": 12,
+          "reader_port": 357,
+          "reader_port_name": "objective-item-2-source-recall-position-0-match",
+          "reader_activation_period": 2,
+          "reader_activation_phase": 2,
+          "owner_any_effective_match_activation_records": 509,
+          "owner_feedback_writer_records": 255,
+          "reader_exact_port_nonzero_records": 1,
+          "reader_exact_port_nonzero_tick": 1,
+          "reader_exact_port_nonzero_cognition_ordinal": 2,
+          "reader_due_on_exact_port_match": false
+        },
+        "existing_structure_can_express_joint_reader_writer_affordance": true,
+        "correlated_motif_mutation_admitted": false,
+        "latent_ownership_admitted": false,
         "source_recall_specific_wiring_forbidden": true,
         "source_recall_specific_learner_forbidden": true,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_p0": "PREREGISTER_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-ACTIVE-USE-WRITER-COEXPOSURE-REVIEW",
+        "EVID-SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC-PANEL",
+        "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-RESULT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation source review finds that v0.414 never tested birth mutation supply and that existing hereditary structural fields can already coexist. Frozen founder replay contains 3 match-wired+static-write owners across 2 sources (2 also static-policy-learning owners in 131515). The strongest near-miss owner in 131515 has 509 activations with some effective match, 255 ordinary writer records, but its exact reader coordinate is nonzero only once at tick 1 when its period-2 node is not due. This localizes the current bottleneck to exact relation-address/due-tick co-exposure rather than a missing learner or impossible composition. Correlated motif and latent ownership remain hypothesis-only.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT"
+      ]
+    },
+    {
+      "id": "PREREGISTER_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_ZERO_SIM_FRESH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze a fresh outcome-blind zero-Simulation structural-only audit of source-recall match-reader causal reachability to eligible mutable loci plus ordinary writer affordance, before any mutation-supply or Selection claim.",
+      "parent_experiment_id": "REVIEW_SOURCE_RECALL_MATCH_ACTIVE_USE_WRITER_COEXPOSURE_AFTER_NATURAL_PANEL",
+      "source_doc": "docs/迭代/v0.415_source_recall_match_active_use_writer_coexposure_source-first审查.md",
+      "stop_conditions": [
+        "Preregistration only; Simulation runs and Simulation.step calls remain zero.",
+        "Use fresh result-blind founder candidate identities and freeze the candidate pools before reading static supply results.",
+        "Classifier may read structural arrays only; it may not read world outcome, fitness, B0/B2/B4, sampled Action, assessor labels or historical positive-seed identities.",
+        "Do not enable topology, feedback-ingress, feedback-plasticity or recall birth mutation in this audit.",
+        "Do not treat static-positive as a positive fitness trait or use it to authorize Selection V7, correlated motif mutation or latent ownership."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_target_created": false,
+        "shared_runtime_change": false,
+        "structural_only_classifier_required": true,
+        "fresh_result_blind_candidate_pool_required": true,
+        "birth_mutation_enabled": false,
+        "primary_components": [
+          "configured-effective source-recall match reader",
+          "reader-to-local-mutable-locus structural causal reachability",
+          "ordinary fact-causal modulation/write affordance"
+        ],
+        "policy_output_reachability_sidecar": true,
+        "positive_fitness_trait": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL",
-        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-ACTIVE-USE-WRITER-COEXPOSURE-REVIEW",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation source-first review. No new target, mechanism, Selection qualification or rerun is authorized.",
+      "result_summary": "Pending fresh zero-Simulation static causal co-affordance preregistration; no candidate pool, target or result is frozen yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

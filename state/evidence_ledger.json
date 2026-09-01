@@ -8796,6 +8796,60 @@
       "independent_assessor_original_output_path": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_objective_item_source_recall_match_natural_use_v1_panel_report.json",
       "governance_contained_panel_report_path": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_objective_item_source_recall_match_natural_use_v1/panel_report.json",
       "governance_contained_panel_report_byte_exact_copy": true
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-ACTIVE-USE-WRITER-COEXPOSURE-REVIEW",
+      "experiment_id": "REVIEW_SOURCE_RECALL_MATCH_ACTIVE_USE_WRITER_COEXPOSURE_AFTER_NATURAL_PANEL",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "EXISTING_STRUCTURE_COMPOSABLE_STATIC_READER_WRITER_COAFFORDANCE_EXISTS_EXACT_ADDRESS_TIMING_SPARSE",
+      "source_doc": "docs/迭代/v0.415_source_recall_match_active_use_writer_coexposure_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "findings": {
+        "v0414_birth_mutation_supply_tested": false,
+        "structural_joint_fields_inherited": true,
+        "same_child_multiple_mutation_owners_supported_by_hook": true,
+        "birth_evolution_focused_tests": "27/27",
+        "combined_mutation_random_stream_independence_established": false,
+        "overlapping_topology_feedback_plasticity_draw_streams": [
+          100,
+          101,
+          102,
+          103,
+          106,
+          107,
+          108
+        ],
+        "frozen_match_wired_owners": 28,
+        "frozen_static_write_affordance_owners": 47,
+        "frozen_match_wired_static_write_coaffordance_owners": 3,
+        "frozen_match_wired_static_policy_learning_coaffordance_owners": 2,
+        "frozen_coaffordance_sources": [
+          131511,
+          131515
+        ],
+        "near_miss_131515_owner_any_match_activation_records": 509,
+        "near_miss_131515_owner_writer_records": 255,
+        "near_miss_131515_exact_reader_port_nonzero_records": 1,
+        "near_miss_131515_exact_reader_match_due": false,
+        "missing_source_recall_specific_learner_supported": false,
+        "correlated_motif_mutation_needed": false,
+        "latent_ownership_needed": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.415_source_recall_match_active_use_writer_coexposure_source-first审查.md",
+        "src/se/subject_vm/storage.py",
+        "src/se/subject_vm/lifecycle.py",
+        "src/se/subject_vm/feedback_plasticity.py",
+        "studies/d1z_subject_vm_generation1_structural_learning_affordance_reacquisition_v1/contract.py",
+        "studies/d1z_subject_vm_objective_item_source_recall_match_natural_use_v1/run_panel.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL",
+        "EVID-SUBJECT-NN-GENERATION1-STRUCTURAL-LEARNING-AFFORDANCE-REACQUISITION-DIAGNOSTIC-PANEL",
+        "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-RESULT"
+      ],
+      "claim_boundary": "Zero-Simulation source review and posthoc structural replay only. Does not reassess v0.414, quantify fresh neutral supply, test birth-mutation search/enrichment, identify match-conditioned Learning, qualify Selection/V7, or admit correlated motif/latent ownership."
     }
   ]
 }
