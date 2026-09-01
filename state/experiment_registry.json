@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_OWNER_COMPOSITION_SUPPLY_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_CARRIER_PRESERVING_SELECTION_BOOTSTRAP_TRACE_AND_CAPABILITY_INTEGRATION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "PREREGISTER_CARRIER_PRESERVING_GENERIC_FULL_SUPPORT_SELECTION_BOOTSTRAP_SUPPLY_AUDIT"
+    "ENGINEER_GENERIC_NODE_TRACE_PROJECTION_BIRTH_EVOLVABILITY"
   ],
   "experiments": [
     {
@@ -25394,26 +25394,24 @@
     {
       "id": "PREREGISTER_CARRIER_PRESERVING_GENERIC_FULL_SUPPORT_SELECTION_BOOTSTRAP_SUPPLY_AUDIT",
       "type": "PREREGISTRATION",
-      "status": "PENDING_CARRIER_PRESERVING_GENERIC_FULL_SUPPORT_SELECTION_BOOTSTRAP_SUPPLY_PREREGISTRATION",
+      "status": "PREFLIGHT_BLOCKED_TRACE_PROJECTION_ZERO_BY_CONSTRUCTION_NO_FRESH_SUPPLY_READ",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Freeze a fresh zero-Simulation Selection-bootstrap structural supply audit for a carrier-preserving generic SubjectVM mutation profile that restores the two v0.431 missing support classes (node input and node modulation) while preserving F1 Action-output and expression scaffold invariants.",
       "parent_experiment_id": "REVIEW_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_OWNER_COMPOSITION_SUPPLY_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.445_ecological_zero_joint_owner_composition_selection_profile_source-first审查.md",
+      "source_doc": "docs/迭代/v0.446_selection_bootstrap_trace_projection_capability_integration_source-first审查.md",
       "stop_conditions": [
-        "Preregister fresh identities and fixed standing-bootstrap budget before reading any new supply.",
-        "Profile changes only generic node_input_probability=0.65 and node_modulation_probability=0.65 relative to the F1 carrier-preserving standing mutation envelope; keep node/edge expression and node-output identity mutation disabled.",
-        "Reuse existing standing owner birth probability 0.75 and existing field anchors; do not tune from v0.444 or source-recall outcomes.",
-        "Freeze action-output identity, expression bounds, world/outcome blindness and three-generation standing bootstrap semantics.",
-        "Simulation and Simulation.step remain zero; no Selection parent choice.",
-        "Do not add trace-retarget/source-specific mutation, correlated owner gate, latent ownership or V7."
+        "Do not create/freeze the originally planned target: F1 role-free bootstrap clears node_trace_port/gate and current birth owners cannot recreate them, so query-positive ceiling is structurally zero.",
+        "175101..175108 identity tokens may be audited but no fresh graph or descendant mutation supply may be read under this blocked design.",
+        "Do not treat adding node_input/node_modulation as sufficient: old F1 also lacks current ThoughtEvent/request-emission/composite-input capability surface.",
+        "Selection/V7, source-specific query mutation, bootstrap query injection, correlated owner mutation and latent ownership remain forbidden."
       ],
       "protocol": {
         "simulation_runs": 0,
         "simulation_step_calls": 0,
         "fresh_supply_runs": 0,
         "fresh_target_created": false,
-        "fresh_identity_audit_complete": false,
+        "fresh_identity_audit_complete": true,
         "standing_owner_birth_probability": 0.75,
         "node_input_probability": 0.65,
         "node_modulation_probability": 0.65,
@@ -25429,14 +25427,181 @@
         "budget_selected_from_v0444_result": false,
         "fitness_or_selection_parent_choice": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "fresh_identity_candidate_tokens": [
+          175101,
+          175102,
+          175103,
+          175104,
+          175105,
+          175106,
+          175107,
+          175108
+        ],
+        "fresh_identity_git_hits": 0,
+        "fresh_identity_external_hits": 0,
+        "fresh_structural_supply_reads": 0,
+        "preflight_block_reason": "F1 bootstrap resets node_trace_port/gate to empty and no enabled birth owner can create a trace binding; current query producer therefore has strict zero structural ceiling.",
+        "planned_node_input_modulation_repair_sufficient": false,
+        "old_f1_current_unified_capability_config": false,
+        "trace_projection_birth_evolvability_supported": false,
+        "source_audit_path": "studies/d1z_subject_vm_selection_bootstrap_capability_integration_review_v1/source_audit.json",
+        "source_audit_sha256": "17e6488eb67fc9c29966afba917dc0fb4d4a26f57b42bde094af35f9f4bff855",
+        "source_audit_file_sha256": "9b18596f920335abf469cefc957e5f154b9b7f7be3bf9d690bcbdcfb49d0b358",
+        "next_p0": "REVIEW_CARRIER_PRESERVING_SELECTION_BOOTSTRAP_TRACE_AND_CAPABILITY_INTEGRATION_SOURCE_FIRST"
       },
       "evidence_ids": [
         "EVID-SUBJECT-NN-ECOLOGICAL-ZERO-JOINT-OWNER-COMPOSITION-SELECTION-PROFILE-REVIEW",
-        "EVID-SUBJECT-NN-STANDING-MUTATION-OPPORTUNITY-SUPPLY-SELECTION-GATE-REVIEW"
+        "EVID-SUBJECT-NN-STANDING-MUTATION-OPPORTUNITY-SUPPLY-SELECTION-GATE-REVIEW",
+        "EVID-SUBJECT-NN-SELECTION-BOOTSTRAP-TRACE-CAPABILITY-INTEGRATION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending fresh preregistration; no carrier-preserving standing-bootstrap supply read.",
+      "result_summary": "Preflight blocked before target/fresh supply: F1 bootstrap clears trace projection and no enabled birth owner can recreate it, while old F1 also lacks current unified ThoughtEvent/composite-input capability. 175xxx remains structurally unread.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_CARRIER_PRESERVING_SELECTION_BOOTSTRAP_TRACE_AND_CAPABILITY_INTEGRATION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_CARRIER_PRESERVING_SELECTION_BOOTSTRAP_TRACE_AND_CAPABILITY_INTEGRATION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "COMPLETE_ZERO_SIM_BOOTSTRAP_QUERY_ZERO_OLD_F1_CAPABILITY_STALE_GENERIC_TRACE_EVOLVABILITY_ENGINEERING_NEXT",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Audit the blocked carrier-preserving Selection-bootstrap preregistration and determine whether the missing supply is a bootstrap-only issue, a generic trace-projection evolvability debt, or a broader old-F1 capability integration gap before any fresh supply or Selection run.",
+      "parent_experiment_id": "PREREGISTER_CARRIER_PRESERVING_GENERIC_FULL_SUPPORT_SELECTION_BOOTSTRAP_SUPPLY_AUDIT",
+      "source_doc": "docs/迭代/v0.446_selection_bootstrap_trace_projection_capability_integration_source-first审查.md",
+      "stop_conditions": [
+        "Simulation and Simulation.step remain zero; fresh structural/mutation supply remains zero.",
+        "Reject the original fresh bootstrap target if query supply is structurally impossible before any fresh read.",
+        "Do not inject query-aware trace bindings or use current query token identity in a mutation proposal.",
+        "Do not add a new owner if the existing generic topology owner can own a role-neutral trace-projection field.",
+        "Do not enter Selection/V7 until modern SubjectVM capability and F1 ecology are explicitly composed after engineering."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
+        "source_first_only": true,
+        "source_audit_path": "studies/d1z_subject_vm_selection_bootstrap_capability_integration_review_v1/source_audit.json",
+        "source_audit_sha256": "17e6488eb67fc9c29966afba917dc0fb4d4a26f57b42bde094af35f9f4bff855",
+        "source_audit_file_sha256": "9b18596f920335abf469cefc957e5f154b9b7f7be3bf9d690bcbdcfb49d0b358",
+        "blocked_preregistration_id": "PREREGISTER_CARRIER_PRESERVING_GENERIC_FULL_SUPPORT_SELECTION_BOOTSTRAP_SUPPLY_AUDIT",
+        "blocked_target_created": false,
+        "blocked_fresh_structural_supply_reads": 0,
+        "fresh_identity_tokens_preserved_unconsumed": [
+          175101,
+          175102,
+          175103,
+          175104,
+          175105,
+          175106,
+          175107,
+          175108
+        ],
+        "f1_bootstrap_clears_node_trace_port_gate": true,
+        "enabled_f1_birth_owner_can_create_node_trace_binding": false,
+        "query_production_requires_trace_binding": true,
+        "blocked_query_positive_ceiling": 0,
+        "v0426_trace_projection_heritable_birth_mutation_frozen": true,
+        "v0426_prior_query_supply_P1": 176,
+        "v0426_prior_query_supply_P2": 183,
+        "v0426_deferred_evolvability_trigger_now_satisfied": true,
+        "f1_input_port_schema": "objective-entity-input-ports-v1",
+        "current_input_port_schema": "objective-entity-relation-objective-item-context-feedback-source-recall-match-input-ports-v1",
+        "f1_trace_token_width": 3,
+        "current_trace_token_width": 24,
+        "f1_thought_event_enabled": false,
+        "current_thought_event_enabled": true,
+        "f1_request_emission_enabled": false,
+        "current_request_emission_enabled": true,
+        "old_f1_current_unified_capability_config": false,
+        "v6_current_subject_vm_ordinary_world_reproduction_compatibility_observed": true,
+        "v6_complete_same_owner_B0_B4_bridges": 2,
+        "bootstrap_trace_injection_admitted": false,
+        "generic_trace_projection_birth_evolvability_admitted": true,
+        "generic_trace_projection_owner": "existing topology evolution owner",
+        "new_owner_required": false,
+        "query_port_awareness_allowed": false,
+        "source_specific_mutation_admitted": false,
+        "correlated_owner_mutation_admitted": false,
+        "latent_ownership_admitted": false,
+        "shared_runtime_change_next": true,
+        "version_advance_required_next": true,
+        "full_validation_required_next": true,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_p0": "ENGINEER_GENERIC_NODE_TRACE_PROJECTION_BIRTH_EVOLVABILITY"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-ECOLOGICAL-ZERO-JOINT-OWNER-COMPOSITION-SELECTION-PROFILE-REVIEW",
+        "EVID-SUBJECT-NN-SELECTION-BOOTSTRAP-TRACE-CAPABILITY-INTEGRATION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "The planned carrier-preserving bootstrap is rejected before target/fresh read: its trace surface is empty and birth-frozen, so query supply is structurally zero. Source diff also shows old F1 lacks the current unified SubjectVM capability surface. The v0.426 generic trace evolvability debt is now independently triggered; extend the existing topology owner first, then separately compose modern SubjectVM capability with F1 ecology. Selection remains HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "ENGINEER_GENERIC_NODE_TRACE_PROJECTION_BIRTH_EVOLVABILITY"
+      ]
+    },
+    {
+      "id": "ENGINEER_GENERIC_NODE_TRACE_PROJECTION_BIRTH_EVOLVABILITY",
+      "type": "ENGINEERING_UNIT",
+      "status": "PENDING_GENERIC_TOPOLOGY_OWNER_TRACE_PROJECTION_BIRTH_EVOLVABILITY",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "new_mechanism": true,
+      "purpose": "Extend the existing role-neutral generic topology birth-evolution owner with bounded node trace-projection evolvability so cognition-token output coordinates can be created/reacquired heritably without query/source semantics.",
+      "parent_experiment_id": "REVIEW_CARRIER_PRESERVING_SELECTION_BOOTSTRAP_TRACE_AND_CAPABILITY_INTEGRATION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.446_selection_bootstrap_trace_projection_capability_integration_source-first审查.md",
+      "stop_conditions": [
+        "Default configuration must remain probability zero so historical profiles preserve behavior unless explicitly opted in.",
+        "Mutation must not inspect query token ports, source-recall semantics, world outcomes, fitness, reward, Selection labels or Action meaning.",
+        "Reuse the existing topology owner; do not create a new trace/query semantic owner.",
+        "Use deterministic stream numbers proven non-colliding with existing topology/feedback owners and preserve FPLA isolation.",
+        "Shared runtime/config change requires version advance and FULL validation before any scientific supply preregistration."
+      ],
+      "support_conditions": [
+        "v0.426 pre-registered node_trace_port/gate as heritable but birth-mutation-frozen generic graph evolvability debt and deferred repair only while neutral founder query supply was abundant.",
+        "v0.446 proves F1 Selection bootstrap resets trace bindings to empty and no existing birth owner can recreate them, making planned query-capable standing supply structurally impossible.",
+        "Trace projection is an existing generic ThoughtEvent/cognition token output surface and belongs with generic graph topology rather than a source-recall-specific owner."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNR0-A-EXPOSURE",
+        "HYP-SUBNNR0-B-OWNER",
+        "HYP-SUBNNR0-D-SELECTION",
+        "HYP-SUBNNR0-E-IDENTIFIABILITY"
+      ],
+      "mechanism_scope": "existing generic topology owner gains role-neutral bounded node_trace_port/gate birth mutation; no semantic coordinate awareness",
+      "mechanism_admission": {
+        "mechanism_kind": "topology_mutation",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-SELECTION-BOOTSTRAP-TRACE-CAPABILITY-INTEGRATION-REVIEW"
+        ],
+        "existing_mechanisms_inadequate_reason": "F1 bootstrap starts with zero trace bindings and all existing enabled birth owners leave node_trace_port birth-frozen; query-capable standing supply is therefore structurally impossible rather than merely rare."
+      },
+      "protocol": {
+        "shared_runtime_change_required": true,
+        "new_owner_required": false,
+        "owner": "generic topology evolution",
+        "default_probability": 0.0,
+        "generic_trace_coordinate_only": true,
+        "query_port_awareness_allowed": false,
+        "source_specific_mutation_allowed": false,
+        "correlated_owner_gate_allowed": false,
+        "historical_config_behavior_preserved_by_default": true,
+        "new_deterministic_stream_required": true,
+        "version_advance_required": true,
+        "full_validation_required": true,
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-BOOTSTRAP-TRACE-CAPABILITY-INTEGRATION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending generic engineering; no shared runtime change has been made yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

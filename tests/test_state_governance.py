@@ -7520,6 +7520,7 @@ def test_v0439_founder_reset_counterfactual_is_invalid_when_parent_identity_chan
         "ACTIVE_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_PREREG_FROZEN_EXECUTION_NEXT",
         "ACTIVE_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_SECOND_NEGATIVE_OWNER_COMPOSITION_REVIEW_NEXT",
         "ACTIVE_ECOLOGICAL_COMPOSITION_SPARSE_OLD_F1_GENERIC_SUPPORT_GAP_BOOTSTRAP_PREREG_NEXT",
+            "ACTIVE_SELECTION_BOOTSTRAP_TRACE_ZERO_OLD_F1_CAPABILITY_STALE_GENERIC_TRACE_EVOLVABILITY_ENGINEERING_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.439" in status and "2060/4608" in status and "0.269.0" in status
@@ -7579,6 +7580,7 @@ def test_v0440_parent_identity_preserved_structural_reset_target_is_frozen_befor
         "ACTIVE_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_PREREG_FROZEN_EXECUTION_NEXT",
         "ACTIVE_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_SECOND_NEGATIVE_OWNER_COMPOSITION_REVIEW_NEXT",
         "ACTIVE_ECOLOGICAL_COMPOSITION_SPARSE_OLD_F1_GENERIC_SUPPORT_GAP_BOOTSTRAP_PREREG_NEXT",
+            "ACTIVE_SELECTION_BOOTSTRAP_TRACE_ZERO_OLD_F1_CAPABILITY_STALE_GENERIC_TRACE_EVOLVABILITY_ENGINEERING_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.440" in status and "1536/1536" in status and "2060/4608" in status and "FPLA" in status
@@ -7633,6 +7635,7 @@ def test_v0441_identity_preserved_reset_refutes_g1_structural_necessity_for_both
         "ACTIVE_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_PREREG_FROZEN_EXECUTION_NEXT",
         "ACTIVE_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_SECOND_NEGATIVE_OWNER_COMPOSITION_REVIEW_NEXT",
         "ACTIVE_ECOLOGICAL_COMPOSITION_SPARSE_OLD_F1_GENERIC_SUPPORT_GAP_BOOTSTRAP_PREREG_NEXT",
+            "ACTIVE_SELECTION_BOOTSTRAP_TRACE_ZERO_OLD_F1_CAPABILITY_STALE_GENERIC_TRACE_EVOLVABILITY_ENGINEERING_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.441" in status and "1536/1536" in status and "0/2" in status and "2060/4608" in status and "FPLA" in status
@@ -7687,6 +7690,7 @@ def test_v0442_selection_gate_separates_standing_bootstrap_from_ecological_suppl
         "ACTIVE_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_PREREG_FROZEN_EXECUTION_NEXT",
         "ACTIVE_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_SECOND_NEGATIVE_OWNER_COMPOSITION_REVIEW_NEXT",
         "ACTIVE_ECOLOGICAL_COMPOSITION_SPARSE_OLD_F1_GENERIC_SUPPORT_GAP_BOOTSTRAP_PREREG_NEXT",
+            "ACTIVE_SELECTION_BOOTSTRAP_TRACE_ZERO_OLD_F1_CAPABILITY_STALE_GENERIC_TRACE_EVOLVABILITY_ENGINEERING_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.442" in status and "6144" in status and "1536/1536" in status and "0/2" in status and "2060/4608" in status and "FPLA" in status
@@ -7751,6 +7755,7 @@ def test_v0443_ecological_repeated_birth_neutral_supply_target_is_frozen_before_
         "ACTIVE_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_PREREG_FROZEN_EXECUTION_NEXT",
         "ACTIVE_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_SECOND_NEGATIVE_OWNER_COMPOSITION_REVIEW_NEXT",
         "ACTIVE_ECOLOGICAL_COMPOSITION_SPARSE_OLD_F1_GENERIC_SUPPORT_GAP_BOOTSTRAP_PREREG_NEXT",
+            "ACTIVE_SELECTION_BOOTSTRAP_TRACE_ZERO_OLD_F1_CAPABILITY_STALE_GENERIC_TRACE_EVOLVABILITY_ENGINEERING_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.443" in status and "18432" in status and "174101..174164" in status and "0.269.0" in status and "FPLA" in status
@@ -7809,6 +7814,7 @@ def test_v0444_ecological_repeated_birth_zero_joint_is_second_fixed_ecological_n
     assert issue["status"] in {
         "ACTIVE_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_SECOND_NEGATIVE_OWNER_COMPOSITION_REVIEW_NEXT",
         "ACTIVE_ECOLOGICAL_COMPOSITION_SPARSE_OLD_F1_GENERIC_SUPPORT_GAP_BOOTSTRAP_PREREG_NEXT",
+            "ACTIVE_SELECTION_BOOTSTRAP_TRACE_ZERO_OLD_F1_CAPABILITY_STALE_GENERIC_TRACE_EVOLVABILITY_ENGINEERING_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.444" in status and "18432" in status and "176/127/120" in status and "0.269.0" in status and "FPLA" in status
@@ -7829,9 +7835,9 @@ def test_v0445_ecological_owner_composition_review_routes_to_carrier_preserving_
     audit="studies/d1z_subject_vm_generic_full_support_ecological_repeated_birth_neutral_supply_v1/posthoc_owner_composition_selection_profile_audit.json"
     evid="EVID-SUBJECT-NN-ECOLOGICAL-ZERO-JOINT-OWNER-COMPOSITION-SELECTION-PROFILE-REVIEW"
     dec="DEC-SUBJECT-NN-ECOLOGICAL-ZERO-JOINT-OWNER-COMPOSITION-SELECTION-PROFILE-REVIEW"
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[nxt]
-    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==nxt
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]!=rid
+    x_next=experiments[rid]["next_experiment_ids"]
+    assert x_next==[nxt]
     x=experiments[rid]; pr=x["protocol"]
     assert x["status"]=="COMPLETE_ZERO_SIM_ECOLOGICAL_COMPOSITION_SPARSE_OLD_F1_PROFILE_NOT_FULL_SUPPORT_CARRIER_PRESERVING_PROFILE_NEXT"
     assert pr["simulation_runs"]==pr["simulation_step_calls"]==pr["fresh_supply_runs"]==0 and pr["source_commit"]=="2c384c85"
@@ -7857,13 +7863,80 @@ def test_v0445_ecological_owner_composition_review_routes_to_carrier_preserving_
     assert de["status"]=="NO_ECOLOGICAL_RESCUE_RESTORE_PREIDENTIFIED_GENERIC_SUPPORT_CLASSES_IN_CARRIER_PRESERVING_BOOTSTRAP_NEXT" and de["next_p0"]==nxt
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
     nx=experiments[nxt]; npr=nx["protocol"]
-    assert nx["status"]=="PENDING_CARRIER_PRESERVING_GENERIC_FULL_SUPPORT_SELECTION_BOOTSTRAP_SUPPLY_PREREGISTRATION"
+    assert nx["status"] in {
+        "PENDING_CARRIER_PRESERVING_GENERIC_FULL_SUPPORT_SELECTION_BOOTSTRAP_SUPPLY_PREREGISTRATION",
+        "PREFLIGHT_BLOCKED_TRACE_PROJECTION_ZERO_BY_CONSTRUCTION_NO_FRESH_SUPPLY_READ",
+    }
     assert npr["standing_owner_birth_probability"]==0.75 and npr["node_input_probability"]==npr["node_modulation_probability"]==0.65
     assert npr["node_expression_probability"]==npr["edge_expression_probability"]==npr["node_output_probability"]==0.0
     assert npr["edge_routing_probability"]==npr["edge_parameter_probability"]==npr["feedback_ingress_field_probability"]==0.65
     assert npr["replacement_generations"]==3 and npr["budget_selected_from_v0444_result"] is False
     assert npr["selection_qualification"] is npr["V7_authorized"] is False
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
-    assert issue["status"]=="ACTIVE_ECOLOGICAL_COMPOSITION_SPARSE_OLD_F1_GENERIC_SUPPORT_GAP_BOOTSTRAP_PREREG_NEXT" and issue["next_experiment_ids"]==[nxt]
+    assert issue["status"] in {
+        "ACTIVE_ECOLOGICAL_COMPOSITION_SPARSE_OLD_F1_GENERIC_SUPPORT_GAP_BOOTSTRAP_PREREG_NEXT",
+            "ACTIVE_SELECTION_BOOTSTRAP_TRACE_ZERO_OLD_F1_CAPABILITY_STALE_GENERIC_TRACE_EVOLVABILITY_ENGINEERING_NEXT",
+        "ACTIVE_SELECTION_BOOTSTRAP_TRACE_ZERO_OLD_F1_CAPABILITY_STALE_GENERIC_TRACE_EVOLVABILITY_ENGINEERING_NEXT",
+    }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.445" in status and "1195" in status and "node_input" in status and "0.269.0" in status and "FPLA" in status
+
+
+
+def test_v0446_blocks_structural_zero_bootstrap_and_admits_generic_trace_evolvability() -> None:
+    import hashlib
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    blocked="PREREGISTER_CARRIER_PRESERVING_GENERIC_FULL_SUPPORT_SELECTION_BOOTSTRAP_SUPPLY_AUDIT"
+    rid="REVIEW_CARRIER_PRESERVING_SELECTION_BOOTSTRAP_TRACE_AND_CAPABILITY_INTEGRATION_SOURCE_FIRST"
+    nxt="ENGINEER_GENERIC_NODE_TRACE_PROJECTION_BIRTH_EVOLVABILITY"
+    source="docs/迭代/v0.446_selection_bootstrap_trace_projection_capability_integration_source-first审查.md"
+    audit="studies/d1z_subject_vm_selection_bootstrap_capability_integration_review_v1/source_audit.json"
+    evid="EVID-SUBJECT-NN-SELECTION-BOOTSTRAP-TRACE-CAPABILITY-INTEGRATION-REVIEW"
+    dec="DEC-SUBJECT-NN-SELECTION-BOOTSTRAP-TRACE-CAPABILITY-INTEGRATION-REVIEW"
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[nxt]
+    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==nxt
+    b=experiments[blocked]; bp=b["protocol"]
+    assert b["status"]=="PREFLIGHT_BLOCKED_TRACE_PROJECTION_ZERO_BY_CONSTRUCTION_NO_FRESH_SUPPLY_READ" and b["next_experiment_ids"]==[rid]
+    assert bp["fresh_target_created"] is False and bp["fresh_structural_supply_reads"]==bp["fresh_supply_runs"]==0
+    assert bp["fresh_identity_candidate_tokens"]==list(range(175101,175109)) and bp["fresh_identity_git_hits"]==bp["fresh_identity_external_hits"]==0
+    assert bp["planned_node_input_modulation_repair_sufficient"] is bp["old_f1_current_unified_capability_config"] is bp["trace_projection_birth_evolvability_supported"] is False
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="COMPLETE_ZERO_SIM_BOOTSTRAP_QUERY_ZERO_OLD_F1_CAPABILITY_STALE_GENERIC_TRACE_EVOLVABILITY_ENGINEERING_NEXT"
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==pr["fresh_supply_runs"]==0
+    assert pr["blocked_target_created"] is False and pr["blocked_fresh_structural_supply_reads"]==0 and pr["blocked_query_positive_ceiling"]==0
+    assert pr["f1_bootstrap_clears_node_trace_port_gate"] is True and pr["enabled_f1_birth_owner_can_create_node_trace_binding"] is False and pr["query_production_requires_trace_binding"] is True
+    assert (pr["v0426_prior_query_supply_P1"],pr["v0426_prior_query_supply_P2"])==(176,183) and pr["v0426_deferred_evolvability_trigger_now_satisfied"] is True
+    assert pr["f1_input_port_schema"]=="objective-entity-input-ports-v1" and "source-recall-match" in pr["current_input_port_schema"]
+    assert (pr["f1_trace_token_width"],pr["current_trace_token_width"])==(3,24)
+    assert pr["f1_thought_event_enabled"] is pr["f1_request_emission_enabled"] is False
+    assert pr["current_thought_event_enabled"] is pr["current_request_emission_enabled"] is True
+    assert pr["old_f1_current_unified_capability_config"] is False and pr["v6_current_subject_vm_ordinary_world_reproduction_compatibility_observed"] is True and pr["v6_complete_same_owner_B0_B4_bridges"]==2
+    assert pr["bootstrap_trace_injection_admitted"] is False and pr["generic_trace_projection_birth_evolvability_admitted"] is True
+    assert pr["generic_trace_projection_owner"]=="existing topology evolution owner" and pr["new_owner_required"] is False and pr["query_port_awareness_allowed"] is False
+    assert pr["shared_runtime_change_next"] is pr["version_advance_required_next"] is pr["full_validation_required_next"] is True
+    assert pr["selection_qualification"] is pr["V7_authorized"] is False and x["next_experiment_ids"]==[nxt]
+    a=_json(audit)
+    assert a["summary_sha256"]==pr["source_audit_sha256"]=="17e6488eb67fc9c29966afba917dc0fb4d4a26f57b42bde094af35f9f4bff855"
+    assert hashlib.sha256((ROOT/audit).read_bytes()).hexdigest()==pr["source_audit_file_sha256"]=="9b18596f920335abf469cefc957e5f154b9b7f7be3bf9d690bcbdcfb49d0b358"
+    assert a["fresh_identity_preflight"]["structural_supply_instantiated"] is a["fresh_identity_preflight"]["mutation_supply_consumed"] is False
+    assert a["candidate_verdicts"]["execute_original_carrier_preserving_v0446"]=="REJECT_STRUCTURAL_QUERY_ZERO_BY_CONSTRUCTION"
+    ev=evidence[evid]; de=decisions[dec]
+    assert ev["status"]=="BOOTSTRAP_TRACE_ZERO_QUERY_STRUCTURALLY_IMPOSSIBLE_OLD_F1_CAPABILITY_SURFACE_STALE_GENERIC_TRACE_EVOLVABILITY_TRIGGERED"
+    assert de["status"]=="BLOCK_ORIGINAL_BOOTSTRAP_EXTEND_GENERIC_TOPOLOGY_TRACE_EVOLVABILITY_THEN_COMPOSE_MODERN_CAPABILITY_WITH_F1_ECOLOGY" and de["next_p0"]==nxt
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    eng=experiments[nxt]; epr=eng["protocol"]
+    assert eng["status"]=="PENDING_GENERIC_TOPOLOGY_OWNER_TRACE_PROJECTION_BIRTH_EVOLVABILITY" and eng["new_mechanism"] is True
+    assert eng["mechanism_admission"]["mechanism_kind"]=="topology_mutation" and evid in eng["mechanism_admission"]["unexplained_observation_evidence_ids"]
+    assert epr["owner"]=="generic topology evolution" and epr["new_owner_required"] is epr["query_port_awareness_allowed"] is epr["source_specific_mutation_allowed"] is epr["correlated_owner_gate_allowed"] is False
+    assert epr["default_probability"]==0.0 and epr["historical_config_behavior_preserved_by_default"] is True
+    assert epr["shared_runtime_change_required"] is epr["version_advance_required"] is epr["full_validation_required"] is True
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
+    assert issue["status"]=="ACTIVE_SELECTION_BOOTSTRAP_TRACE_ZERO_OLD_F1_CAPABILITY_STALE_GENERIC_TRACE_EVOLVABILITY_ENGINEERING_NEXT" and issue["next_experiment_ids"]==[nxt]
+    status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+    assert sum(1 for _ in status.splitlines())<160 and "v0.446" in status and "175101..175108" in status and "trace width=3" in status and "0.269.0" in status and "FPLA" in status

@@ -1,0 +1,150 @@
+{
+  "V7_authorized": false,
+  "candidate_verdicts": {
+    "bootstrap_inject_trace_query_supply": "REJECT_AS_NEXT_P0_BYPASSES_TRIGGERED_GENERIC_EVOLVABILITY_DEBT",
+    "correlated_owner_or_source_specific_trace_mutation": "REJECT",
+    "execute_original_carrier_preserving_v0446": "REJECT_STRUCTURAL_QUERY_ZERO_BY_CONSTRUCTION",
+    "generic_trace_birth_evolvability_in_existing_topology_owner": "ADMIT_ENGINEERING_STAGE_1",
+    "latent_ownership": "HOLD_NOT_ADMITTED",
+    "modern_subject_vm_capability_plus_f1_ecology_config_composition": "ADMIT_ZERO_SIM_STAGE_2_AFTER_ENGINEERING",
+    "trace_birth_evolvability_then_old_f1_selection": "REJECT_INCOMPLETE_OLD_F1_CAPABILITY_CONFIG_DISABLED"
+  },
+  "engineering_boundary": {
+    "default_probability": 0.0,
+    "full_validation_required": true,
+    "generic_trace_coordinate_only": true,
+    "historical_configs_default_exact": true,
+    "new_owner_required": false,
+    "owner": "existing generic topology evolution owner",
+    "semantic_query_port_awareness_allowed": false,
+    "shared_runtime_change": true,
+    "version_advance_required": true
+  },
+  "existing_integration_evidence": {
+    "interpretation": "modern SubjectVM capability is mechanically compatible with ordinary world/reproduction; F1-specific ecology+standing evolution composition remains unintegrated",
+    "v6_complete_same_owner_B0_B4_bridges": 2,
+    "v6_mutation_evolution_disabled": true,
+    "v6_uses_current_natural_subject_vm_config_in_mvp_small_world": true
+  },
+  "f1_vs_current_capability": {
+    "current_input_port_schema": "objective-entity-relation-objective-item-context-feedback-source-recall-match-input-ports-v1",
+    "current_query_token_ports": [
+      20
+    ],
+    "current_recall_enabled": true,
+    "current_request_emission_enabled": true,
+    "current_thought_event_enabled": true,
+    "current_trace_token_width": 24,
+    "f1_input_port_schema": "objective-entity-input-ports-v1",
+    "f1_query_token_ports": [],
+    "f1_recall_enabled": false,
+    "f1_request_emission_enabled": false,
+    "f1_thought_event_enabled": false,
+    "f1_trace_token_width": 3,
+    "old_f1_is_current_unified_capability_config": false,
+    "same_subject_vm_stage_schema": true
+  },
+  "fresh_identity_preflight": {
+    "candidate_source_tokens": [
+      175101,
+      175102,
+      175103,
+      175104,
+      175105,
+      175106,
+      175107,
+      175108
+    ],
+    "descendant_prefix_external_hits": 0,
+    "descendant_prefix_git_hits": 0,
+    "external_result_exact_token_hits": 0,
+    "git_exact_token_hits": 0,
+    "mutation_supply_consumed": false,
+    "structural_supply_instantiated": false
+  },
+  "fresh_supply_reads": 0,
+  "next_p0": "ENGINEER_GENERIC_NODE_TRACE_PROJECTION_BIRTH_EVOLVABILITY",
+  "planned_v0446_preflight": {
+    "birth_owners_that_can_create_node_trace_binding": [],
+    "fresh_execution_authorized": false,
+    "planned_f1_bootstrap_trace_state": "all node_trace_port=-1 and node_trace_gate=0",
+    "planned_profile_additions": [
+      "node_input_probability=0.65",
+      "node_modulation_probability=0.65"
+    ],
+    "query_positive_ceiling_under_planned_bootstrap": 0,
+    "query_production_requires_existing_trace_binding": true,
+    "target_freeze_authorized": false
+  },
+  "schema": "se-subject-vm-selection-bootstrap-capability-integration-source-audit-v1",
+  "selection_qualification": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.426_source_recall_match_query_downstream_joint_evolvability_source-first审查.md",
+      "sha256": "785bb4696701aad8bfa1dc8a9e54e153a29b714f2f138af4e37c09ae34fe3fba"
+    },
+    {
+      "path": "docs/迭代/v0.431_existing_generic_birth_mutation_profiles_full_support_source-first审查.md",
+      "sha256": "2f93573f4761516ca596429d0ca2101beaf47a1bf4411a5574c52d824978d300"
+    },
+    {
+      "path": "docs/迭代/v0.445_ecological_zero_joint_owner_composition_selection_profile_source-first审查.md",
+      "sha256": "a05cd4568d293f7aabeb2e521abf7ec6cc78704973d825f12bac82dcaa4ae2eb"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_feedback_mixing_standing_variation.py",
+      "sha256": "c251e11da99e4622d83311724700ecc4a78bde9a8ab1ec91ba7fff35e152c386"
+    },
+    {
+      "path": "src/se/experiments/catalytic_feedback_network_incubation_f1.py",
+      "sha256": "09d52c9a7011f42824e752cfe90a623bb3d6ff2da134fe232e28fbe98f9450e4"
+    },
+    {
+      "path": "src/se/subject_vm/lifecycle.py",
+      "sha256": "eb80881c384f1ad5b6d42ab149d834a82cfe0d14f14751c3bc3fca3bf86c8093"
+    },
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "356ab55f0bc626b6990f201547e0bb42d139c319ec048694a5e2c1cad084985c"
+    },
+    {
+      "path": "src/se/subject_vm/update_safety.py",
+      "sha256": "3ed35748ffc1da7b28346ffc4dadd76c4d5755a2103b40605826c947dcc6ae74"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_query_capable_static_preconditioned_mediation_v2/contract.py",
+      "sha256": "5134b203824367193bf1309cdff8ff423c8c45fa4c433f67fdbaff3ab40ed793"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    },
+    {
+      "path": "studies/d1z_subject_vm_sampled_policy_selection_integrated_v6/run_probe.py",
+      "sha256": "612512bddb38c322bce1ffa7ae754afdf921db5af9ecde21114d3bd16cfaf840"
+    },
+    {
+      "path": "docs/迭代/v0.399_fresh364_integrated_selection_v6_valid_not_qualified与plasticity_selection_alignment下一步.md",
+      "sha256": "c6d1b810509502a823eb5153249b18ccf6e75df3459adc1969c5bf7a2e550ac9"
+    }
+  ],
+  "summary_sha256": "17e6488eb67fc9c29966afba917dc0fb4d4a26f57b42bde094af35f9f4bff855",
+  "trace_projection_evolvability": {
+    "node_trace_port_retarget_supported": false,
+    "recall_structure_owner_mutates_trace_output": false,
+    "signal_projection_owner_mutates_trace_output": false,
+    "storage_inherited": true,
+    "target_projection_owner_mutates_trace_output": false,
+    "topology_birth_mutation_supported": false,
+    "update_safety_can_change_existing_trace_gate_only": true,
+    "v0426_prior_query_supply": {
+      "P1": 176,
+      "P2": 183,
+      "per_panel": 768
+    },
+    "v0426_prior_status": "heritable but birth-mutation-frozen generic cognition token output; mutation deferred because neutral founder query supply was abundant",
+    "v0426_trigger_now_satisfied": true
+  }
+}

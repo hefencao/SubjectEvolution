@@ -10402,6 +10402,40 @@
         "EVID-SUBJECT-NN-STANDING-MUTATION-OPPORTUNITY-SUPPLY-SELECTION-GATE-REVIEW"
       ],
       "claim_boundary": "Zero-Simulation exact replay/source/config review. Identifies sparse ordinary-ecological composition and an old-F1 mutation-envelope support mismatch; does not add supply, change rates, prove statistical independence, qualify Selection, or admit correlated/source-specific mutation."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SELECTION-BOOTSTRAP-TRACE-CAPABILITY-INTEGRATION-REVIEW",
+      "experiment_id": "REVIEW_CARRIER_PRESERVING_SELECTION_BOOTSTRAP_TRACE_AND_CAPABILITY_INTEGRATION_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "BOOTSTRAP_TRACE_ZERO_QUERY_STRUCTURALLY_IMPOSSIBLE_OLD_F1_CAPABILITY_SURFACE_STALE_GENERIC_TRACE_EVOLVABILITY_TRIGGERED",
+      "source_doc": "docs/迭代/v0.446_selection_bootstrap_trace_projection_capability_integration_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "fresh_supply_runs": 0,
+      "findings": {
+        "blocked_target_created": false,
+        "fresh_175xxx_structural_supply_reads": 0,
+        "f1_bootstrap_trace_binding_count": 0,
+        "birth_owner_can_recreate_trace_binding": false,
+        "query_positive_ceiling_under_blocked_design": 0,
+        "v0426_trace_evolvability_debt_triggered": true,
+        "old_f1_current_unified_capability_config": false,
+        "f1_thought_event_enabled": false,
+        "current_thought_event_enabled": true,
+        "f1_trace_width": 3,
+        "current_trace_width": 24,
+        "existing_topology_owner_extension_admitted": true,
+        "new_owner_required": false,
+        "selection_qualification": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.446_selection_bootstrap_trace_projection_capability_integration_source-first审查.md",
+        "studies/d1z_subject_vm_selection_bootstrap_capability_integration_review_v1/source_audit.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-ECOLOGICAL-ZERO-JOINT-OWNER-COMPOSITION-SELECTION-PROFILE-REVIEW"
+      ],
+      "claim_boundary": "Zero-Simulation source/config preflight. Establishes structural impossibility of the blocked bootstrap design and a generic trace-projection evolvability/integration gap; it does not execute fresh supply, implement engineering, qualify Selection, or authorize query-specific mutation."
     }
   ]
 }
