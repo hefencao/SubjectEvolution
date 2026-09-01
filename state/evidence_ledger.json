@@ -9437,6 +9437,44 @@
         "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-SCREEN-RESULT"
       ],
       "claim_boundary": "Conditional fresh-world result only. All pairs censor before the preregistered causal root because treated-owner match exposure is absent; downstream Learning/readback is unevaluated, not failed. Does not establish population prevalence, mutation/fitness/Selection or need for a new mechanism."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-TREATED-OWNER-RELATION-EXPOSURE-REVIEW",
+      "experiment_id": "REVIEW_SOURCE_RECALL_MATCH_TREATED_OWNER_RELATION_EXPOSURE_AFTER_CONDITIONAL_MEDIATION_PANEL",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "ALL_CENSOR_DETERMINISTICALLY_EXPLAINED_BY_MISSING_SHARED_RECALL_QUERY_PRODUCTION_PRECONDITION",
+      "source_doc": "docs/迭代/v0.423_source_recall_match_treated_owner_relation_exposure_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "findings": {
+        "v0422_treated_activation_records": 17046,
+        "v0422_treated_match_nonzero_records": 0,
+        "v0422_designated_reader_due_records": 10053,
+        "configured_query_token_ports": [
+          20
+        ],
+        "selected_structure_count": 3,
+        "selected_structures_with_query_coordinate_writer": 0,
+        "zero_norm_query_rank_returns_empty": true,
+        "topology_mutation_enabled_in_v0422": false,
+        "recall_request_carry_enabled": false,
+        "v0420_downstream_structural_supply_still_valid": true,
+        "v0422_learning_readback_failure_supported": false,
+        "fresh_v2_classifier_needed": true
+      },
+      "artifacts": [
+        "docs/迭代/v0.423_source_recall_match_treated_owner_relation_exposure_source-first审查.md",
+        "src/se/subject_vm/association.py",
+        "src/se/subject_vm/activation.py",
+        "src/se/subject_vm/runtime.py",
+        "src/se/runtime/subject_vm_activation.py",
+        "studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/selected_structures.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-PANEL",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-SCREEN-RESULT"
+      ],
+      "claim_boundary": "Zero-Simulation source review. Explains the v0.422 treated-owner exposure censor by an incomplete study qualification precondition; does not invalidate downstream structural supply, establish natural prevalence, authorize a rerun, or admit a new runtime mechanism/Selection."
     }
   ]
 }

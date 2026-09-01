@@ -4309,6 +4309,18 @@
         "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-PREREGISTRATION"
       ],
       "next_p0": "REVIEW_SOURCE_RECALL_MATCH_TREATED_OWNER_RELATION_EXPOSURE_AFTER_CONDITIONAL_MEDIATION_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-TREATED-OWNER-RELATION-EXPOSURE-REVIEW",
+      "experiment_id": "REVIEW_SOURCE_RECALL_MATCH_TREATED_OWNER_RELATION_EXPOSURE_AFTER_CONDITIONAL_MEDIATION_PANEL",
+      "status": "REPAIR_STUDY_PRECONDITION_WITH_CONFIG_DERIVED_QUERY_PRODUCTION_FRESH_V2_PREREG_NO_NEW_MECHANISM",
+      "source_doc": "docs/迭代/v0.423_source_recall_match_treated_owner_relation_exposure_source-first审查.md",
+      "decision": "Classify v0.422 as non-evaluable downstream mediation rather than learner/readback failure: all three outcome-blind selected structures lack any graph-token writer on the active Shared Recall query coordinate, and the rank primitive returns no candidate for zero-norm masked query. Preserve v0.420 downstream reader→writer→future-readback supply evidence, but do not reuse 146xxx. Next freeze a fresh V2 static classifier that adds config-derived query-production affordance and later owner-local ObjectiveItem-source / recall-selected identity instrumentation. No rerun/horizon extension, semantic reserved wiring, new learner/owner, correlated motif, latent ownership, Selection or V7.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-TREATED-OWNER-RELATION-EXPOSURE-REVIEW",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-PANEL"
+      ],
+      "next_p0": "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_QUERY_CAPABLE_STATIC_PRECONDITIONED_MEDIATION_CANDIDATES_V2"
     }
   ]
 }

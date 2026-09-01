@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PANEL",
+  "active_experiment_id": "REVIEW_SOURCE_RECALL_MATCH_TREATED_OWNER_RELATION_EXPOSURE_AFTER_CONDITIONAL_MEDIATION_PANEL",
   "next_experiment_ids": [
-    "REVIEW_SOURCE_RECALL_MATCH_TREATED_OWNER_RELATION_EXPOSURE_AFTER_CONDITIONAL_MEDIATION_PANEL"
+    "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_QUERY_CAPABLE_STATIC_PRECONDITIONED_MEDIATION_CANDIDATES_V2"
   ],
   "experiments": [
     {
@@ -23063,12 +23063,12 @@
     {
       "id": "REVIEW_SOURCE_RECALL_MATCH_TREATED_OWNER_RELATION_EXPOSURE_AFTER_CONDITIONAL_MEDIATION_PANEL",
       "type": "CONTRACT_REVIEW",
-      "status": "PENDING_ZERO_SIM_TREATED_OWNER_RELATION_EXPOSURE_SOURCE_FIRST_REVIEW",
+      "status": "COMPLETE_ZERO_SIM_ALL_CENSOR_EXPLAINED_BY_MISSING_QUERY_PRODUCTION_PRECONDITION_FRESH_V2_PREREG_NEXT",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
-      "purpose": "Use frozen raw and current source only to separate treated-owner ObjectiveItem source-event supply, Shared Recall selection and owner-local source↔recall identity overlap after the fully censored conditional mediation panel. Do not rerun worlds or add a mechanism.",
+      "purpose": "Close v0.423 source-first review: the v0.422 all-censor panel is deterministically explained by an incomplete study precondition. All three selected structures lack a graph-token producer on the active Shared Recall query coordinate, so masked query norm is always zero and recall selection returns empty. Preserve downstream supply evidence, repair only the fresh qualification classifier next.",
       "parent_experiment_id": "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PANEL",
-      "source_doc": "docs/迭代/v0.422_source_recall_match_static_preconditioned_natural_mediation结果.md",
+      "source_doc": "docs/迭代/v0.423_source_recall_match_treated_owner_relation_exposure_source-first审查.md",
       "stop_conditions": [
         "Zero Simulation / zero Simulation.step source-first review only.",
         "Do not rerun, extend 512-tick horizon, replace structure/world, or inject a match event.",
@@ -23090,14 +23090,112 @@
         "owner_local_shared_recall_selection_review_required": true,
         "owner_local_identity_overlap_review_required": true,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "active_recall_schema": "bounded-multi-evidence-token-block-prior-thought-event-recall-v1",
+        "active_request_emission_schema": "graph-token-ordered-cognition-operation-emission-v1",
+        "configured_query_token_ports": [
+          20
+        ],
+        "selected_structure_count": 3,
+        "selected_structures_with_query_coordinate_writer": 0,
+        "selected_structures_without_query_coordinate_writer": 3,
+        "S1_trace_ports": [
+          11,
+          22,
+          3,
+          21,
+          2
+        ],
+        "S2_trace_ports": [
+          15,
+          22,
+          18,
+          11,
+          12,
+          14
+        ],
+        "S3_trace_ports": [
+          13,
+          1,
+          4,
+          0,
+          5
+        ],
+        "S1_recall_ingress_nodes": 1,
+        "S2_recall_ingress_nodes": 1,
+        "S3_recall_ingress_nodes": 0,
+        "zero_norm_query_rank_returns_empty": true,
+        "query_production_precondition_missing_from_v0420_classifier": true,
+        "v0420_downstream_structural_supply_still_valid": true,
+        "v0422_learning_readback_failure_supported": false,
+        "recall_request_carry_enabled": false,
+        "thought_event_retention_ticks": 48,
+        "recall_min_age_ticks": 1,
+        "recall_similarity_threshold": 0.0,
+        "next_classifier_query_production_definition": "exists expressed node with node_trace_port in active recall.request_emission.query_token_ports and nonzero node_trace_gate",
+        "query_port_derived_from_config_not_literal_semantics": true,
+        "objective_item_source_dynamic_observer_required": true,
+        "recall_selected_identity_dynamic_observer_required": true,
+        "reuse_146xxx_posthoc_positive_forbidden": true,
+        "no_rerun_or_horizon_extension": true,
+        "source_recall_specific_learner_admitted": false,
+        "correlated_motif_mutation_admitted": false,
+        "latent_ownership_admitted": false,
+        "next_p0": "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_QUERY_CAPABLE_STATIC_PRECONDITIONED_MEDIATION_CANDIDATES_V2"
       },
       "evidence_ids": [
         "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-PANEL",
-        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-PREREGISTRATION"
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-TREATED-OWNER-RELATION-EXPOSURE-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation source-first/frozen-raw owner-local relation exposure review. No new world run or mechanism is authorized.",
+      "result_summary": "Zero-Simulation source review finds 3/3 v0.420 selected structures have no trace writer on the configured Shared Recall query token port. Runtime cosine ranking returns no candidates for zero-norm masked query, and topology mutation was disabled, so treated-owner recall selection on this route was structurally empty for the entire v0.422 panel. Downstream reader→writer→future-readback supply remains valid; the dynamic eligibility classifier was incomplete.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_QUERY_CAPABLE_STATIC_PRECONDITIONED_MEDIATION_CANDIDATES_V2"
+      ]
+    },
+    {
+      "id": "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_QUERY_CAPABLE_STATIC_PRECONDITIONED_MEDIATION_CANDIDATES_V2",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_FRESH_V2_QUERY_CAPABLE_STATIC_PRECONDITIONED_MEDIATION_CANDIDATE_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze fresh result-blind structure identities and a V2 static eligibility classifier that retains downstream match-reader→eligible-writer→future-readback conditions and adds the active Shared Recall query-production affordance mechanically derived from config. Freeze owner-local source/recall identity observation before any new world run.",
+      "parent_experiment_id": "REVIEW_SOURCE_RECALL_MATCH_TREATED_OWNER_RELATION_EXPOSURE_AFTER_CONDITIONAL_MEDIATION_PANEL",
+      "source_doc": "docs/迭代/v0.423_source_recall_match_treated_owner_relation_exposure_source-first审查.md",
+      "stop_conditions": [
+        "Preregister fresh identities, candidate budget, no-widening and V2 classifier before reading fresh structural supply.",
+        "Do not reuse or posthoc select 146xxx structures from v0.422.",
+        "Query-production affordance must be derived from active recall.request_emission.query_token_ports, not hard-code a semantic port or target event.",
+        "Static-positive is not fitness/value and must not select correct Action, Goal, world outcome or historical source-recall match.",
+        "Any later dynamic panel must explicitly observe treated-owner source-bearing ObjectiveItems, recall requests/selections, identity overlap and match exposure before Learning/readback.",
+        "No source-specific learner/wiring, correlated motif, latent ownership, Selection V7 or catalytic qualification."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "formal_static_execution_count": 0,
+        "fresh_target_created": false,
+        "shared_runtime_change": false,
+        "fresh_structure_identity_required": true,
+        "reuse_146xxx_forbidden": true,
+        "candidate_budget_frozen_before_supply": true,
+        "no_pool_widening": true,
+        "v1_downstream_classifier_retained": true,
+        "query_production_affordance_required": true,
+        "query_ports_derived_from_active_config": true,
+        "owner_local_objective_source_observer_required_for_later_dynamic_panel": true,
+        "owner_local_recall_selected_id_observer_required_for_later_dynamic_panel": true,
+        "static_positive_fitness_trait": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-TREATED-OWNER-RELATION-EXPOSURE-REVIEW",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-PANEL"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending fresh V2 preregistration; no fresh structure pool, static supply result or new world execution exists.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

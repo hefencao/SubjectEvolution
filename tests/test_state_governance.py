@@ -6590,9 +6590,8 @@ def test_v0422_conditional_mediation_panel_censors_before_causal_root_and_review
     dec="DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-PANEL"
     summary="studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/natural_result_summary.json"
 
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[review]
-    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==review
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]!=rid
+    assert review in experiments
     x=experiments[rid]; pr=x["protocol"]
     assert x["status"]=="COMPLETE_ALL_PAIRS_CENSORED_NO_TREATED_OWNER_SOURCE_RECALL_MATCH_EXPOSURE" and x["new_mechanism"] is False
     assert pr["simulation_runs"]==24 and pr["simulation_step_calls"]==12288 and pr["formal_arm_execution_count"]==24
@@ -6627,16 +6626,70 @@ def test_v0422_conditional_mediation_panel_censors_before_causal_root_and_review
 
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
     by={item["id"]:item for item in issue["competing_explanations"]}
-    assert issue["status"]=="ACTIVE_SOURCE_RECALL_TREATED_OWNER_RELATION_EXPOSURE_ABSENT_SOURCE_FIRST_REVIEW_NEXT" and issue["next_experiment_ids"]==[review]
-    assert by["HYP-SUBNNR0-A-EXPOSURE"]["status"]=="TREATED_OWNER_MATCH_BLOCK_ZERO_OWNER_LOCAL_OBJECTIVE_SOURCE_RECALL_IDENTITY_EXPOSURE_REVIEW_NEXT"
-    assert by["HYP-SUBNNR0-B-OWNER"]["status"]=="READER_WRITER_LEARNED_STATE_ACTIVE_NO_NEW_OWNER_ALL_PAIRS_CENSORED_UPSTREAM"
-    assert by["HYP-SUBNNR0-D-SELECTION"]["status"]=="SELECTION_HOLD_CONDITIONAL_PANEL_CENSORED_UPSTREAM_NO_ENRICHMENT_EVIDENCE"
+    assert evid in by["HYP-SUBNNR0-A-EXPOSURE"]["evidence_ids"] and evid in by["HYP-SUBNNR0-B-OWNER"]["evidence_ids"]
     for proposal_id in ("MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION","MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"):
         proposal=next(item for item in hypotheses["mechanism_proposals"] if item["id"]==proposal_id)
         assert proposal["status"]=="HYPOTHESIS_ONLY" and proposal["next_experiment_id"] is None
     nxt=experiments[review]
-    assert nxt["status"]=="PENDING_ZERO_SIM_TREATED_OWNER_RELATION_EXPOSURE_SOURCE_FIRST_REVIEW"
+    assert nxt["status"]=="COMPLETE_ZERO_SIM_ALL_CENSOR_EXPLAINED_BY_MISSING_QUERY_PRODUCTION_PRECONDITION_FRESH_V2_PREREG_NEXT"
     assert nxt["protocol"]["simulation_runs"]==nxt["protocol"]["simulation_step_calls"]==0 and nxt["protocol"]["shared_runtime_change"] is False
     assert (ROOT/source).is_file() and (ROOT/"docs/results/SUBJECT_NN_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION.md").is_file()
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
-    assert sum(1 for _ in status.splitlines())<160 and "v0.422" in status and "17,046" in status and "2,666" in status
+    assert sum(1 for _ in status.splitlines())<160
+
+
+
+def test_v0423_source_first_review_identifies_missing_config_derived_query_production_precondition() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="REVIEW_SOURCE_RECALL_MATCH_TREATED_OWNER_RELATION_EXPOSURE_AFTER_CONDITIONAL_MEDIATION_PANEL"
+    next_id="PREREGISTER_FRESH_SOURCE_RECALL_MATCH_QUERY_CAPABLE_STATIC_PRECONDITIONED_MEDIATION_CANDIDATES_V2"
+    source="docs/迭代/v0.423_source_recall_match_treated_owner_relation_exposure_source-first审查.md"
+    evid="EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-TREATED-OWNER-RELATION-EXPOSURE-REVIEW"
+    dec="DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-TREATED-OWNER-RELATION-EXPOSURE-REVIEW"
+
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[next_id]
+    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==next_id
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="COMPLETE_ZERO_SIM_ALL_CENSOR_EXPLAINED_BY_MISSING_QUERY_PRODUCTION_PRECONDITION_FRESH_V2_PREREG_NEXT" and x["new_mechanism"] is False
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["shared_runtime_change"] is False
+    assert pr["active_recall_schema"]=="bounded-multi-evidence-token-block-prior-thought-event-recall-v1"
+    assert pr["active_request_emission_schema"]=="graph-token-ordered-cognition-operation-emission-v1" and pr["configured_query_token_ports"]==[20]
+    assert pr["selected_structure_count"]==3 and pr["selected_structures_with_query_coordinate_writer"]==0 and pr["selected_structures_without_query_coordinate_writer"]==3
+    assert pr["S1_trace_ports"]==[11,22,3,21,2] and pr["S2_trace_ports"]==[15,22,18,11,12,14] and pr["S3_trace_ports"]==[13,1,4,0,5]
+    assert (pr["S1_recall_ingress_nodes"],pr["S2_recall_ingress_nodes"],pr["S3_recall_ingress_nodes"])==(1,1,0)
+    assert pr["zero_norm_query_rank_returns_empty"] is pr["query_production_precondition_missing_from_v0420_classifier"] is True
+    assert pr["v0420_downstream_structural_supply_still_valid"] is True and pr["v0422_learning_readback_failure_supported"] is False
+    assert pr["recall_request_carry_enabled"] is False and pr["thought_event_retention_ticks"]==48 and pr["recall_min_age_ticks"]==1 and pr["recall_similarity_threshold"]==0.0
+    assert "node_trace_port" in pr["next_classifier_query_production_definition"] and pr["query_port_derived_from_config_not_literal_semantics"] is True
+    assert pr["objective_item_source_dynamic_observer_required"] is pr["recall_selected_identity_dynamic_observer_required"] is True
+    assert pr["reuse_146xxx_posthoc_positive_forbidden"] is pr["no_rerun_or_horizon_extension"] is True
+    assert pr["source_recall_specific_learner_admitted"] is pr["correlated_motif_mutation_admitted"] is pr["latent_ownership_admitted"] is pr["selection_qualification"] is pr["V7_authorized"] is False
+
+    ev=evidence[evid]; de=decisions[dec]
+    assert ev["status"]=="ALL_CENSOR_DETERMINISTICALLY_EXPLAINED_BY_MISSING_SHARED_RECALL_QUERY_PRODUCTION_PRECONDITION"
+    assert ev["simulation_runs"]==ev["simulation_step_calls"]==0
+    assert ev["findings"]["selected_structures_with_query_coordinate_writer"]==0 and ev["findings"]["zero_norm_query_rank_returns_empty"] is True
+    assert ev["findings"]["v0420_downstream_structural_supply_still_valid"] is True and ev["findings"]["v0422_learning_readback_failure_supported"] is False
+    assert de["status"]=="REPAIR_STUDY_PRECONDITION_WITH_CONFIG_DERIVED_QUERY_PRODUCTION_FRESH_V2_PREREG_NO_NEW_MECHANISM" and de["next_p0"]==next_id
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
+    by={item["id"]:item for item in issue["competing_explanations"]}
+    assert issue["status"]=="ACTIVE_SOURCE_RECALL_QUERY_PRODUCTION_PRECONDITION_MISSING_FRESH_V2_PREREG_NEXT" and issue["next_experiment_ids"]==[next_id]
+    assert by["HYP-SUBNNR0-A-EXPOSURE"]["status"]=="ZERO_MATCH_EXPOSURE_EXPLAINED_BY_ZERO_NORM_SHARED_RECALL_QUERY_STUDY_PRECONDITION_REPAIR_NEXT"
+    assert by["HYP-SUBNNR0-B-OWNER"]["status"]=="NO_NEW_OWNER_QUERY_PRODUCTION_IS_EXISTING_GRAPH_ABI_AFFORDANCE"
+    assert by["HYP-SUBNNR0-D-SELECTION"]["status"]=="SELECTION_HOLD_STUDY_QUALIFICATION_REPAIR_ONLY_NO_ENRICHMENT"
+    nxt=experiments[next_id]
+    assert nxt["status"]=="PENDING_FRESH_V2_QUERY_CAPABLE_STATIC_PRECONDITIONED_MEDIATION_CANDIDATE_PREREGISTRATION"
+    assert nxt["protocol"]["fresh_structure_identity_required"] is nxt["protocol"]["candidate_budget_frozen_before_supply"] is nxt["protocol"]["no_pool_widening"] is True
+    assert nxt["protocol"]["reuse_146xxx_forbidden"] is nxt["protocol"]["query_production_affordance_required"] is nxt["protocol"]["query_ports_derived_from_active_config"] is True
+    assert nxt["protocol"]["static_positive_fitness_trait"] is nxt["protocol"]["selection_qualification"] is nxt["protocol"]["V7_authorized"] is False
+    assert (ROOT/source).is_file()
+    status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+    assert sum(1 for _ in status.splitlines())<160 and "v0.423" in status and "3/3" in status
