@@ -1,0 +1,33 @@
+{
+  "schema": "se-subject-vm-modern-f1-standing-bootstrap-fresh-identity-audit-v1",
+  "boundary_rule": "standalone decimal token requires non-alphanumeric boundaries; numeric substrings inside SHA/digests do not count",
+  "rejected_source_candidates": {
+    "175_preflight": "already recorded in v0.446 authority although no structure/mutation supply was consumed",
+    "176_spaced_block": "rejected after exact standalone external-result source-token hits",
+    "177_spaced_block": "rejected because source token 177121 appears as a standalone maintenance_rows value in prior external results"
+  },
+  "selected_sources": [178101, 178105, 178109, 178113, 178117, 178121, 178125, 178129],
+  "source_spacing": 4,
+  "replacement_generations": 3,
+  "source_generation_windows": {
+    "178101": [178102, 178103, 178104],
+    "178105": [178106, 178107, 178108],
+    "178109": [178110, 178111, 178112],
+    "178113": [178114, 178115, 178116],
+    "178117": [178118, 178119, 178120],
+    "178121": [178122, 178123, 178124],
+    "178125": [178126, 178127, 178128],
+    "178129": [178130, 178131, 178132]
+  },
+  "selected_source_git_exact_token_hits": 0,
+  "selected_source_external_exact_token_hits": 0,
+  "descendant_entity_identity_count": 12288,
+  "descendant_subject_identity_count": 12288,
+  "descendant_entity_git_exact_token_hits": 0,
+  "descendant_entity_external_exact_token_hits": 0,
+  "descendant_subject_git_exact_token_hits": 0,
+  "descendant_subject_external_exact_token_hits": 0,
+  "generation_windows_overlap": false,
+  "fresh_structure_supply_read_during_audit": false,
+  "fresh_mutation_supply_read_during_audit": false
+}

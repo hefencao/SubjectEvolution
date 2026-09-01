@@ -10522,6 +10522,39 @@
         "EVID-SUBJECT-NN-SELECTION-BOOTSTRAP-TRACE-CAPABILITY-INTEGRATION-REVIEW"
       ],
       "claim_boundary": "Zero-Simulation config/source composition only. Establishes that modern cognition capability and F1 ecology/evolution owners validate together under carrier-preserving field scope; does not create fresh supply, estimate prevalence, qualify Selection or authorize V7."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-MODERN-F1-CARRIER-PRESERVING-STANDING-BOOTSTRAP-SUPPLY-PREREGISTRATION",
+      "status": "FRESH_178XXX_MODERN_F1_STANDING_BOOTSTRAP_TARGET_FROZEN_ZERO_FRESH_SUPPLY_READ",
+      "evidence_class": "PREREGISTRATION",
+      "source_doc": "docs/迭代/v0.449_modern_f1_carrier_preserving_standing_bootstrap_supply预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "fresh_sources": [
+          178101,
+          178105,
+          178109,
+          178113,
+          178117,
+          178121,
+          178125,
+          178129
+        ],
+        "source_count": 8,
+        "founders_per_source": 512,
+        "replacement_generations": 3,
+        "final_founder_count": 4096,
+        "fixed_births": 12288,
+        "target_identity": "1bd3aadfb3d794e72312c9540e89ea8f4df0af01df42cd305457dce78a1c96df",
+        "target_file_sha256": "1708f3e9cd53a15403e77a23dc1ef1ea7b7e5aafbbcfa3681ddd4a4210853b35",
+        "source_identity_count": 18,
+        "fresh_structure_supply_reads": 0,
+        "fresh_mutation_supply_reads": 0,
+        "selection_qualification": false,
+        "V7_authorized": false
+      }
     }
   ]
 }

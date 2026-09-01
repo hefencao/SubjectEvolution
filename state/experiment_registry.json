@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_MODERN_SUBJECT_VM_CAPABILITY_F1_ECOLOGY_CONFIG_COMPOSITION",
+  "active_experiment_id": "PREREGISTER_FRESH_MODERN_F1_CARRIER_PRESERVING_STANDING_BOOTSTRAP_SUPPLY_AUDIT",
   "next_experiment_ids": [
-    "PREREGISTER_FRESH_MODERN_F1_CARRIER_PRESERVING_STANDING_BOOTSTRAP_SUPPLY_AUDIT"
+    "EXECUTE_FRESH_MODERN_F1_CARRIER_PRESERVING_STANDING_BOOTSTRAP_SUPPLY_AUDIT"
   ],
   "experiments": [
     {
@@ -25738,12 +25738,12 @@
     {
       "id": "PREREGISTER_FRESH_MODERN_F1_CARRIER_PRESERVING_STANDING_BOOTSTRAP_SUPPLY_AUDIT",
       "type": "PREREGISTRATION",
-      "status": "PENDING_FRESH_MODERN_F1_CARRIER_PRESERVING_STANDING_BOOTSTRAP_SUPPLY_PREREGISTRATION",
+      "status": "PREREGISTRATION_COMPLETE_FRESH_MODERN_F1_STANDING_BOOTSTRAP_TARGET_FROZEN_EXECUTION_SEPARATE",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Freeze a fresh zero-Simulation standing-bootstrap structural supply audit under the exact v0.448 modern capability × F1 ecology carrier-preserving standing composition before any Selection target.",
       "parent_experiment_id": "REVIEW_MODERN_SUBJECT_VM_CAPABILITY_F1_ECOLOGY_CONFIG_COMPOSITION",
-      "source_doc": "docs/迭代/v0.448_modern_subject_vm_f1_ecology_config_composition_source-first审查.md",
+      "source_doc": "docs/迭代/v0.449_modern_f1_carrier_preserving_standing_bootstrap_supply预注册.md",
       "stop_conditions": [
         "Freeze fresh identities and a fixed result-independent budget before reading any fresh structural or mutation supply.",
         "Use the exact v0.448 standing composition: owner 0.75, generic topology/ingress/modulation/trace field 0.65 and node/edge eligibility 0.50.",
@@ -25756,9 +25756,9 @@
         "simulation_runs": 0,
         "simulation_step_calls": 0,
         "fresh_supply_runs": 0,
-        "fresh_target_created": false,
-        "fresh_identity_audit_complete": false,
-        "fixed_budget_selected": false,
+        "fresh_target_created": true,
+        "fresh_identity_audit_complete": true,
+        "fixed_budget_selected": true,
         "composition_contract_path": "studies/d1z_subject_vm_modern_f1_ecology_config_composition_review_v1/contract.py",
         "standing_owner_birth_probability": 0.75,
         "generic_field_probability": 0.65,
@@ -25772,14 +25772,107 @@
         "replacement_generations": 3,
         "fitness_or_selection_parent_choice": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "fresh_sources": [
+          178101,
+          178105,
+          178109,
+          178113,
+          178117,
+          178121,
+          178125,
+          178129
+        ],
+        "fresh_source_spacing": 4,
+        "fresh_source_git_exact_token_hits": 0,
+        "fresh_source_external_exact_token_hits": 0,
+        "descendant_entity_identity_count": 12288,
+        "descendant_subject_identity_count": 12288,
+        "descendant_entity_git_exact_token_hits": 0,
+        "descendant_entity_external_exact_token_hits": 0,
+        "descendant_subject_git_exact_token_hits": 0,
+        "descendant_subject_external_exact_token_hits": 0,
+        "founders_per_source": 512,
+        "source_count": 8,
+        "final_founder_count": 4096,
+        "total_fixed_births": 12288,
+        "budget_authority": "SG-47/F1-v16 8-source × 512-founder formal Selection scale + F1 three-generation standing bootstrap",
+        "budget_selected_from_current_positive_rate": false,
+        "budget_selected_from_fresh_outcome": false,
+        "target_path": "studies/d1z_subject_vm_modern_f1_carrier_preserving_standing_bootstrap_supply_v1/target.json",
+        "target_identity": "1bd3aadfb3d794e72312c9540e89ea8f4df0af01df42cd305457dce78a1c96df",
+        "target_file_sha256": "1708f3e9cd53a15403e77a23dc1ef1ea7b7e5aafbbcfa3681ddd4a4210853b35",
+        "source_identity_count": 18,
+        "prefreeze": {
+          "contract_tests_passed": 5,
+          "target_verify_passed": true,
+          "fresh_178xxx_supply_reads": 0,
+          "formal_result_root_absent": true
+        },
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_modern_f1_carrier_preserving_standing_bootstrap_supply_v1",
+        "primary_estimand": "generation-3 final static_preconditioned_positive_v2 count across 4096 final founders",
+        "generation_1_2_process_sidecar_only": true,
+        "next_p0": "EXECUTE_FRESH_MODERN_F1_CARRIER_PRESERVING_STANDING_BOOTSTRAP_SUPPLY_AUDIT"
       },
       "evidence_ids": [
         "EVID-SUBJECT-NN-MODERN-SUBJECT-VM-F1-ECOLOGY-CONFIG-COMPOSITION-REVIEW",
-        "EVID-SUBJECT-NN-GENERIC-TRACE-PROJECTION-BIRTH-EVOLVABILITY-ENGINEERING"
+        "EVID-SUBJECT-NN-GENERIC-TRACE-PROJECTION-BIRTH-EVOLVABILITY-ENGINEERING",
+        "EVID-SUBJECT-NN-MODERN-F1-CARRIER-PRESERVING-STANDING-BOOTSTRAP-SUPPLY-PREREGISTRATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending fresh preregistration; no new identity, structure or mutation supply has been consumed.",
+      "result_summary": "Fresh modern-F1 carrier-preserving standing-bootstrap target frozen before any 178xxx structural read: 8 sources ×512 founders ×3 neutral replacement generations = 4096 final founders / 12288 births. Primary is generation-3 joint structural supply only; Selection/V7 remain HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_FRESH_MODERN_F1_CARRIER_PRESERVING_STANDING_BOOTSTRAP_SUPPLY_AUDIT"
+      ]
+    },
+    {
+      "id": "EXECUTE_FRESH_MODERN_F1_CARRIER_PRESERVING_STANDING_BOOTSTRAP_SUPPLY_AUDIT",
+      "type": "EXECUTION_UNIT",
+      "status": "PENDING_SINGLE_USE_FRESH_MODERN_F1_STANDING_BOOTSTRAP_SUPPLY_EXECUTION",
+      "evidence_class": "DEVELOPMENT_STATIC_AUDIT",
+      "new_mechanism": false,
+      "purpose": "Execute exactly once the frozen fresh zero-Simulation modern-F1 standing-bootstrap structural supply panel before any Selection target.",
+      "parent_experiment_id": "PREREGISTER_FRESH_MODERN_F1_CARRIER_PRESERVING_STANDING_BOOTSTRAP_SUPPLY_AUDIT",
+      "source_doc": "docs/迭代/v0.449_modern_f1_carrier_preserving_standing_bootstrap_supply预注册.md",
+      "stop_conditions": [
+        "Execute only after a clean v0.449 preregistration commit.",
+        "Require target/source identity exactness and result-root absence immediately before execution.",
+        "Execute all 8 sources ×512 founders for exactly three generations (12288 births) regardless of query/downstream/joint state.",
+        "Simulation and Simulation.step remain zero; no world/fitness/Selection parent choice.",
+        "No pool widening, fourth generation, run-until-positive, source-specific mutation, correlated owner gate, latent ownership, Selection or V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "formal_supply_execution_count": 0,
+        "target_path": "studies/d1z_subject_vm_modern_f1_carrier_preserving_standing_bootstrap_supply_v1/target.json",
+        "target_identity": "1bd3aadfb3d794e72312c9540e89ea8f4df0af01df42cd305457dce78a1c96df",
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_modern_f1_carrier_preserving_standing_bootstrap_supply_v1",
+        "fresh_sources": [
+          178101,
+          178105,
+          178109,
+          178113,
+          178117,
+          178121,
+          178125,
+          178129
+        ],
+        "source_count": 8,
+        "founders_per_source": 512,
+        "replacement_generations": 3,
+        "final_founder_count": 4096,
+        "fixed_births": 12288,
+        "fitness_or_selection_parent_choice": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-MODERN-F1-CARRIER-PRESERVING-STANDING-BOOTSTRAP-SUPPLY-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending clean-prereg single-use zero-Simulation standing-bootstrap execution.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

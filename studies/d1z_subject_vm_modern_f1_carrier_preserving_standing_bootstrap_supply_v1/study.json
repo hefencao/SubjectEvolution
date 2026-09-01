@@ -1,0 +1,11 @@
+{
+  "study_id": "SUBJECT-NN-MODERN-F1-CARRIER-PRESERVING-STANDING-BOOTSTRAP-SUPPLY-V1",
+  "evidence_class": "PREREGISTRATION",
+  "source_count": 8,
+  "founders_per_source": 512,
+  "replacement_generations": 3,
+  "final_founder_count": 4096,
+  "fixed_births": 12288,
+  "simulation_runs": 0,
+  "selection_parent_choice": false
+}

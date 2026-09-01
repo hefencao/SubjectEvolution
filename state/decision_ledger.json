@@ -4620,6 +4620,16 @@
         "EVID-SUBJECT-NN-GENERIC-TRACE-PROJECTION-BIRTH-EVOLVABILITY-ENGINEERING"
       ],
       "next_p0": "PREREGISTER_FRESH_MODERN_F1_CARRIER_PRESERVING_STANDING_BOOTSTRAP_SUPPLY_AUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-MODERN-F1-CARRIER-PRESERVING-STANDING-BOOTSTRAP-SUPPLY-PREREGISTRATION",
+      "status": "MODERN_F1_STANDING_BOOTSTRAP_TARGET_FROZEN_EXECUTION_SEPARATE_SELECTION_HOLD",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-MODERN-F1-CARRIER-PRESERVING-STANDING-BOOTSTRAP-SUPPLY-PREREGISTRATION"
+      ],
+      "source_doc": "docs/迭代/v0.449_modern_f1_carrier_preserving_standing_bootstrap_supply预注册.md",
+      "decision": "Execute the frozen 8×512×3 zero-Simulation standing-bootstrap structural supply exactly once before any Selection target.",
+      "next_p0": "EXECUTE_FRESH_MODERN_F1_CARRIER_PRESERVING_STANDING_BOOTSTRAP_SUPPLY_AUDIT"
     }
   ]
 }
