@@ -1,0 +1,209 @@
+{
+  "schema": "se-subject-vm-objective-item-source-recall-match-natural-use-result-summary-v1",
+  "study_id": "SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE",
+  "execution_commit": "aebfad802b67202e09b430236f0c53e25d7176bb",
+  "target_identity": "4567c0148b4addbe565eba9d3d79c3ac02f4f8cebc1825ebf5a5b6f72a930965",
+  "target_file_sha256": "805e2346f3b40ace76ae6de23017165fded01e5c231d4e7b8c89a6783334f033",
+  "panel_canonical_sha256": "9d936459a01354acfa130022a4d7bf46dcd51c5b4ac189abcbdc383ce8ff7b38",
+  "panel_report_file_sha256": "144ea3aa7ac2340a9f4888ea6ddf380eb7b5854a6d5a4643bbc965733a443e6f",
+  "raw_report_manifest_set_sha256": "806e8aa35666a297572577eedc7e7cd83e4778048c6fb66385e4d56c8921b265",
+  "raw_report_manifest_file_count": 48,
+  "pair_count": 16,
+  "arm_report_count": 32,
+  "partial_pair_count": 0,
+  "ticks_per_arm": 256,
+  "simulation_step_calls": 8192,
+  "frozen_assessment": {
+    "structural_supply_source_count": 14,
+    "exact_match_exposure_source_count": 16,
+    "direct_action_potential_manifestation_source_count": 2,
+    "eligibility_manifestation_source_count": 2,
+    "causal_manifestation_union_source_count": 3,
+    "learned_state_divergence_source_count": 0,
+    "strict_later_readback_source_count": 0,
+    "status_counts": {
+      "CENSOR_NO_EFFECTIVE_STRUCTURAL_SUPPLY": 2,
+      "CAUSAL_MANIFESTATION_NO_ELIGIBILITY_TO_WRITE_MEDIATION": 3,
+      "MATCH_EXPOSURE_NO_PREFIX_EXACT_CAUSAL_MANIFESTATION": 11
+    },
+    "historical_rate_threshold_applied": false,
+    "prevalence_threshold_applied": false
+  },
+  "posthoc_owner_overlap_diagnostic": {
+    "status": "DIAGNOSTIC_ONLY_NOT_FROZEN_QUALIFICATION_GATE",
+    "writer_source_count": 14,
+    "writer_owner_count": 100,
+    "updated_target_count": 73578,
+    "wired_owner_count": 28,
+    "active_match_owner_count": 3,
+    "active_match_record_count": 85,
+    "wired_writer_overlap_source_count": 1,
+    "active_match_writer_overlap_source_count": 0,
+    "active_match_writer_overlap_owner_count": 0,
+    "per_seed": [
+      {
+        "seed": 131501,
+        "wired_owner_count": 0,
+        "active_match_owner_count": 0,
+        "active_match_record_count": 0,
+        "writer_owner_count": 8,
+        "updated_target_count": 8253,
+        "wired_writer_overlap_owner_count": 0,
+        "active_match_writer_overlap_owner_count": 0
+      },
+      {
+        "seed": 131502,
+        "wired_owner_count": 2,
+        "active_match_owner_count": 1,
+        "active_match_record_count": 1,
+        "writer_owner_count": 10,
+        "updated_target_count": 5268,
+        "wired_writer_overlap_owner_count": 0,
+        "active_match_writer_overlap_owner_count": 0
+      },
+      {
+        "seed": 131503,
+        "wired_owner_count": 2,
+        "active_match_owner_count": 0,
+        "active_match_record_count": 0,
+        "writer_owner_count": 0,
+        "updated_target_count": 0,
+        "wired_writer_overlap_owner_count": 0,
+        "active_match_writer_overlap_owner_count": 0
+      },
+      {
+        "seed": 131504,
+        "wired_owner_count": 2,
+        "active_match_owner_count": 0,
+        "active_match_record_count": 0,
+        "writer_owner_count": 9,
+        "updated_target_count": 6356,
+        "wired_writer_overlap_owner_count": 0,
+        "active_match_writer_overlap_owner_count": 0
+      },
+      {
+        "seed": 131505,
+        "wired_owner_count": 1,
+        "active_match_owner_count": 0,
+        "active_match_record_count": 0,
+        "writer_owner_count": 7,
+        "updated_target_count": 6441,
+        "wired_writer_overlap_owner_count": 0,
+        "active_match_writer_overlap_owner_count": 0
+      },
+      {
+        "seed": 131506,
+        "wired_owner_count": 0,
+        "active_match_owner_count": 0,
+        "active_match_record_count": 0,
+        "writer_owner_count": 11,
+        "updated_target_count": 10119,
+        "wired_writer_overlap_owner_count": 0,
+        "active_match_writer_overlap_owner_count": 0
+      },
+      {
+        "seed": 131507,
+        "wired_owner_count": 1,
+        "active_match_owner_count": 0,
+        "active_match_record_count": 0,
+        "writer_owner_count": 1,
+        "updated_target_count": 338,
+        "wired_writer_overlap_owner_count": 0,
+        "active_match_writer_overlap_owner_count": 0
+      },
+      {
+        "seed": 131508,
+        "wired_owner_count": 1,
+        "active_match_owner_count": 0,
+        "active_match_record_count": 0,
+        "writer_owner_count": 1,
+        "updated_target_count": 103,
+        "wired_writer_overlap_owner_count": 0,
+        "active_match_writer_overlap_owner_count": 0
+      },
+      {
+        "seed": 131509,
+        "wired_owner_count": 1,
+        "active_match_owner_count": 0,
+        "active_match_record_count": 0,
+        "writer_owner_count": 7,
+        "updated_target_count": 3001,
+        "wired_writer_overlap_owner_count": 0,
+        "active_match_writer_overlap_owner_count": 0
+      },
+      {
+        "seed": 131510,
+        "wired_owner_count": 2,
+        "active_match_owner_count": 1,
+        "active_match_record_count": 83,
+        "writer_owner_count": 9,
+        "updated_target_count": 3936,
+        "wired_writer_overlap_owner_count": 0,
+        "active_match_writer_overlap_owner_count": 0
+      },
+      {
+        "seed": 131511,
+        "wired_owner_count": 2,
+        "active_match_owner_count": 0,
+        "active_match_record_count": 0,
+        "writer_owner_count": 0,
+        "updated_target_count": 0,
+        "wired_writer_overlap_owner_count": 0,
+        "active_match_writer_overlap_owner_count": 0
+      },
+      {
+        "seed": 131512,
+        "wired_owner_count": 1,
+        "active_match_owner_count": 0,
+        "active_match_record_count": 0,
+        "writer_owner_count": 1,
+        "updated_target_count": 60,
+        "wired_writer_overlap_owner_count": 0,
+        "active_match_writer_overlap_owner_count": 0
+      },
+      {
+        "seed": 131513,
+        "wired_owner_count": 3,
+        "active_match_owner_count": 0,
+        "active_match_record_count": 0,
+        "writer_owner_count": 11,
+        "updated_target_count": 4621,
+        "wired_writer_overlap_owner_count": 0,
+        "active_match_writer_overlap_owner_count": 0
+      },
+      {
+        "seed": 131514,
+        "wired_owner_count": 3,
+        "active_match_owner_count": 1,
+        "active_match_record_count": 1,
+        "writer_owner_count": 8,
+        "updated_target_count": 8052,
+        "wired_writer_overlap_owner_count": 0,
+        "active_match_writer_overlap_owner_count": 0
+      },
+      {
+        "seed": 131515,
+        "wired_owner_count": 4,
+        "active_match_owner_count": 0,
+        "active_match_record_count": 0,
+        "writer_owner_count": 13,
+        "updated_target_count": 8585,
+        "wired_writer_overlap_owner_count": 2,
+        "active_match_writer_overlap_owner_count": 0
+      },
+      {
+        "seed": 131516,
+        "wired_owner_count": 3,
+        "active_match_owner_count": 0,
+        "active_match_record_count": 0,
+        "writer_owner_count": 4,
+        "updated_target_count": 8445,
+        "wired_writer_overlap_owner_count": 0,
+        "active_match_writer_overlap_owner_count": 0
+      }
+    ],
+    "interpretation": "ordinary writer activity is broad, match wiring exists in most sources, and every observed active-match owner causes action-potential and/or eligibility manifestation; the frozen panel contains zero owner-level overlap between active match use and an ordinary feedback writer. This is a co-exposure diagnostic, not a new threshold or mechanism admission."
+  },
+  "claim_boundary": "Natural role-neutral incidence and paired causal-use result for the existing source-recall relation. Does not establish match-conditioned lifetime learning, Goal/value/correctness, Selection, V7 or a need for a source-recall-specific learner.",
+  "summary_sha256": "b69c2a45c67a85ce1f6d7755ac7cbaafa3b30f826087c47c5afde8751894a407"
+}

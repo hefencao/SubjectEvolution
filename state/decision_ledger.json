@@ -4196,6 +4196,19 @@
         "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
       ],
       "next_p0": "EXECUTE_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL",
+      "experiment_id": "EXECUTE_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION",
+      "status": "NATURAL_CAUSAL_USE_IDENTIFIED_ZERO_ACTIVE_MATCH_WRITER_OVERLAP_SOURCE_FIRST_COMPOSITION_REVIEW_NEXT_NO_NEW_LEARNER",
+      "source_doc": "docs/迭代/v0.414_source_recall_match自然消费观测结果.md",
+      "decision": "Accept the exact frozen v0.413 result without rescue: 14/16 sources have configured-effective match wiring and 16/16 expose exact source↔recall bits; only three owners ever receive a nonzero match on a due wired node, and all three show prefix-exact action-potential and/or eligibility causal manifestation. Learning mediation remains unidentified because those three active-match owners receive zero ordinary feedback-plasticity writes, while ordinary writers are broadly active elsewhere (14/16 sources, 100 owners, 73,578 updated targets). Therefore the next question is generic graph/owner co-exposure and evolutionary composition, not a source-recall-specific learner or wiring shortcut. Freeze the panel permanently; Selection/V7/catalytic remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PREREGISTRATION",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
+      ],
+      "next_p0": "REVIEW_SOURCE_RECALL_MATCH_ACTIVE_USE_WRITER_COEXPOSURE_AFTER_NATURAL_PANEL"
     }
   ]
 }

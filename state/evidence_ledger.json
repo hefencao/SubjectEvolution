@@ -8709,6 +8709,93 @@
         "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION",
         "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL",
+      "experiment_id": "EXECUTE_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION",
+      "evidence_class": "DEVELOPMENT_NATURAL_PAIRED_CAUSAL_OBSERVATION",
+      "status": "NATURAL_SOURCE_RECALL_CAUSAL_USE_IDENTIFIED_ACTIVE_MATCH_WRITER_COEXPOSURE_ABSENT_LEARNING_MEDIATION_NOT_IDENTIFIED",
+      "source_doc": "docs/迭代/v0.414_source_recall_match自然消费观测结果.md",
+      "simulation_runs": 32,
+      "simulation_step_calls": 8192,
+      "target_identity": "4567c0148b4addbe565eba9d3d79c3ac02f4f8cebc1825ebf5a5b6f72a930965",
+      "target_file_sha256": "805e2346f3b40ace76ae6de23017165fded01e5c231d4e7b8c89a6783334f033",
+      "source_commit": "aebfad802b67202e09b430236f0c53e25d7176bb",
+      "formal_seeds": [
+        131501,
+        131502,
+        131503,
+        131504,
+        131505,
+        131506,
+        131507,
+        131508,
+        131509,
+        131510,
+        131511,
+        131512,
+        131513,
+        131514,
+        131515,
+        131516
+      ],
+      "pair_count": 16,
+      "arm_report_count": 32,
+      "partial_pair_count": 0,
+      "ticks_per_arm": 256,
+      "panel_canonical_sha256": "9d936459a01354acfa130022a4d7bf46dcd51c5b4ac189abcbdc383ce8ff7b38",
+      "panel_report_file_sha256": "144ea3aa7ac2340a9f4888ea6ddf380eb7b5854a6d5a4643bbc965733a443e6f",
+      "raw_report_manifest_set_sha256": "806e8aa35666a297572577eedc7e7cd83e4778048c6fb66385e4d56c8921b265",
+      "result_summary_sha256": "b69c2a45c67a85ce1f6d7755ac7cbaafa3b30f826087c47c5afde8751894a407",
+      "result_summary_file_sha256": "e7d51e91a176fe6173abfc89eb22fbdcee78817284037e10b34bd6d3d5c5d318",
+      "frozen_assessment": {
+        "structural_supply": "14/16",
+        "exact_match_exposure": "16/16",
+        "direct_action_potential_manifestation": "2/16",
+        "eligibility_manifestation": "2/16",
+        "causal_manifestation_union": "3/16",
+        "learned_state_divergence": "0/16",
+        "strict_later_readback": "0/16",
+        "status_counts": {
+          "NO_EFFECTIVE_STRUCTURAL_SUPPLY": 2,
+          "MATCH_EXPOSURE_NO_PREFIX_EXACT_CAUSAL_MANIFESTATION": 11,
+          "CAUSAL_MANIFESTATION_NO_ELIGIBILITY_TO_WRITE_MEDIATION": 3
+        }
+      },
+      "posthoc_diagnostic": {
+        "writer_sources": 14,
+        "writer_owners": 100,
+        "updated_targets": 73578,
+        "wired_owners": 28,
+        "active_match_owners": 3,
+        "active_match_records": 85,
+        "wired_writer_overlap_owners": 2,
+        "active_match_writer_overlap_owners": 0,
+        "all_active_match_owners_have_action_or_eligibility_causal_manifestation": true,
+        "qualification_gate": false
+      },
+      "source_recall_specific_learner_needed": false,
+      "new_owner_needed": false,
+      "match_conditioned_lifetime_learning_identified": false,
+      "selection_qualification": false,
+      "V7_authorized": false,
+      "artifacts": [
+        "docs/迭代/v0.414_source_recall_match自然消费观测结果.md",
+        "docs/results/SUBJECT_NN_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE.md",
+        "studies/d1z_subject_vm_objective_item_source_recall_match_natural_use_v1/result_summary.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_objective_item_source_recall_match_natural_use_v1/panel_report.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PREREGISTRATION",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
+      ],
+      "claim_boundary": "Development-grade fresh natural incidence and paired causal-use evidence for the existing structural relation. It does not identify match-conditioned lifetime Learning, Goal/value/correctness, fitness, Selection/V7/catalytic qualification, nor prove a need for relation-specific learner/wiring.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results",
+      "raw_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_objective_item_source_recall_match_natural_use_v1",
+      "independent_assessor_original_output_path": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_objective_item_source_recall_match_natural_use_v1_panel_report.json",
+      "governance_contained_panel_report_path": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_objective_item_source_recall_match_natural_use_v1/panel_report.json",
+      "governance_contained_panel_report_byte_exact_copy": true
     }
   ]
 }

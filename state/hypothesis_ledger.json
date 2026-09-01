@@ -2286,14 +2286,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_SOURCE_RECALL_NATURAL_USE_TARGET_FROZEN_EXECUTION_PENDING",
+      "status": "ACTIVE_SOURCE_RECALL_CAUSAL_USE_IDENTIFIED_ACTIVE_MATCH_WRITER_COEXPOSURE_REVIEW_NEXT",
       "question": "Can the unified entity-local Subject Graph preserve a Goal through infeasible candidates, use ordered cognition operations plus bounded entity/relation references to traverse X/Y reproduction -> energy residual -> A insufficient -> B viable, and learn to compress the deep chain without oracle targets or designer value?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "SOURCE_RECALL_NATURAL_USE_TARGET_FROZEN_INCIDENCE_EXECUTION_PENDING",
-          "statement": "Broad deep-state and context×feedback exposure are supported. The remaining narrow exposure seam is now identified exactly: the graph cannot see which current recalled token position is the source of which retained ObjectiveItem; a bounded structural equality input is admitted for engineering.",
+          "status": "MATCH_RELATION_EXPOSURE_BROAD_OWNER_LOCAL_ACTIVE_COEXPOSURE_SPARSE_3_ACTIVE_OWNERS",
+          "statement": "Exact source↔recall bits occur in 16/16 sources and configured-effective wiring in 14/16, but only three stable owners ever receive a nonzero match on a due wired node. Exposure is therefore broad at the relation surface but sparse at owner-local active graph co-exposure.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2303,17 +2303,18 @@
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-COMPOSITE-IMPLEMENTATION",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION",
-            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW"
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL"
           ],
           "next_experiment_ids": [
-            "EXECUTE_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION"
+            "REVIEW_SOURCE_RECALL_MATCH_ACTIVE_USE_WRITER_COEXPOSURE_AFTER_NATURAL_PANEL"
           ]
         },
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_SOURCE_RECALL_GRAPH_LEARNING_OWNERS_ADEQUATE_NO_NEW_OWNER",
-          "statement": "ObjectiveItem source provenance and Shared Recall selection owners are both exact and lifecycle-checked. No new memory or identity owner is needed; only an activation-local structural equality consumer is admitted.",
+          "status": "EXISTING_RELATION_AND_WRITER_OWNERS_ACTIVE_ZERO_ACTIVE_MATCH_WRITER_OVERLAP_REVIEW_COMPOSITION",
+          "statement": "Existing graph consumers and ordinary feedback writers both operate naturally: all three active-match owners show causal action/eligibility manifestation, while 100 writer owners produce 73,578 updates. The frozen panel has zero active-match×writer owner overlap, so the next owner question is generic composition/co-exposure, not adding a source-recall-specific owner.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2328,17 +2329,18 @@
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-COMPOSITE-IMPLEMENTATION",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION",
-            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW"
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL"
           ],
           "next_experiment_ids": [
-            "EXECUTE_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION"
+            "REVIEW_SOURCE_RECALL_MATCH_ACTIVE_USE_WRITER_COEXPOSURE_AFTER_NATURAL_PANEL"
           ]
         },
         {
           "id": "HYP-SUBNNR0-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "ROLE_NEUTRAL_CONSUMER_PATH_ADEQUATE_SEMANTIC_VALUE_NOT_ADMITTED",
-          "statement": "The admitted match is pure identity equality over bounded positions and carries no Goal satisfaction, reward, value, priority or correctness semantics.",
+          "status": "VALUE_NEUTRAL_CAUSAL_USE_IDENTIFIED_NO_VALUE_SYSTEM_ADMITTED",
+          "statement": "The paired cut is structural and role-neutral; no Goal, value, reward, correctness or usefulness label participates. Causal graph use does not admit a value system.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-GOAL-PC1-DEVELOPMENT",
@@ -2347,17 +2349,18 @@
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-COMPOSITE-IMPLEMENTATION",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION",
-            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW"
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL"
           ],
           "next_experiment_ids": [
-            "EXECUTE_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION"
+            "REVIEW_SOURCE_RECALL_MATCH_ACTIVE_USE_WRITER_COEXPOSURE_AFTER_NATURAL_PANEL"
           ]
         },
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "GENERAL_LIFETIME_LEARNING_ADEQUATE_SELECTION_HOLD_NATURAL_MATCH_USE_EXECUTION_PENDING",
-          "statement": "General lifetime Learning remains qualified. Source-recall identifiability is cheaper and upstream; Selection/V7 remain HOLD and do not demand the mechanism.",
+          "status": "SELECTION_HOLD_GENERIC_STRUCTURE_WRITER_COEXPOSURE_REVIEW_NEXT",
+          "statement": "The neutral founder panel does not test whether heredity/mutation/Selection enrichs useful match-input×writer combinations. Selection V7 remains HOLD until existing generic structural evolution is source-reviewed.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2366,17 +2369,18 @@
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-COMPOSITE-IMPLEMENTATION",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION",
-            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW"
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL"
           ],
           "next_experiment_ids": [
-            "EXECUTE_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION"
+            "REVIEW_SOURCE_RECALL_MATCH_ACTIVE_USE_WRITER_COEXPOSURE_AFTER_NATURAL_PANEL"
           ]
         },
         {
           "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "SOURCE_RECALL_IDENTIFIABILITY_CLOSED_NATURAL_INCIDENCE_TARGET_FROZEN",
-          "statement": "Exact item→source-event mapping swaps remain byte-identical under all existing graph inputs after v0.409. A fixed [item,4] equality block is the minimum sufficient structural join and is invariant to stable-ID recoding.",
+          "status": "PREFIX_EXACT_CAUSAL_USE_IDENTIFIED_3_SOURCES_LEARNING_MEDIATION_NOT_IDENTIFIED",
+          "statement": "Prefix-exact paired records identify source-recall contribution to action potentials and/or eligibility in three active-match owners. No match-conditioned learned-state mediation is identified because those owners receive no ordinary feedback writes; this is a measured opportunity boundary, not a negative universal Learning result.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2385,16 +2389,18 @@
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-COMPOSITE-IMPLEMENTATION",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION",
-            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW"
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL"
           ],
           "next_experiment_ids": [
-            "EXECUTE_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION"
+            "REVIEW_SOURCE_RECALL_MATCH_ACTIVE_USE_WRITER_COEXPOSURE_AFTER_NATURAL_PANEL"
           ]
         }
       ],
       "next_experiment_ids": [
-        "EXECUTE_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION"
-      ]
+        "REVIEW_SOURCE_RECALL_MATCH_ACTIVE_USE_WRITER_COEXPOSURE_AFTER_NATURAL_PANEL"
+      ],
+      "note": "v0.414 closes the frozen natural-use observation without threshold rescue. Three owner-local active match opportunities are observed and all three causally affect action/eligibility, while none is also an ordinary writer. The next review must decide whether existing generic graph evolution can compose these traits; no relation-specific learner/wiring or Selection V7 is authorized."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -5717,7 +5723,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "EXECUTE_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION"
+    "REVIEW_SOURCE_RECALL_MATCH_ACTIVE_USE_WRITER_COEXPOSURE_AFTER_NATURAL_PANEL"
   ],
-  "note": "v0.413 freezes the fresh role-neutral ObjectiveItem source↔Shared Recall natural-use target 4567c014…0965: exact-token-clean seeds 131501..131516, same-schema paired intact/match-neural-cut, 256 ticks, historical natural K=2 preserving parent capacity, 16 ABI / 8 configured-effective match ports. Formal execution remains 0/32 and Selection/V7 remain HOLD; next action is only the frozen execution unit."
+  "note": "v0.414 exact frozen natural-use panel: 14/16 structural supply, 16/16 exact relation exposure, 3/16 sources with owner-local active match and prefix-exact action/eligibility causal manifestation, but 0 learned divergence/readback. Posthoc diagnostic shows broad ordinary writers (14/16 sources, 100 owners, 73,578 updated targets) yet zero overlap with the three active-match owners. Next is a zero-Simulation source-first review of generic genotype/mutation/inheritance/Selection-visible graph composition; no panel rescue, source-recall-specific learner or Selection V7."
 }

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION",
+  "active_experiment_id": "EXECUTE_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION",
   "next_experiment_ids": [
-    "EXECUTE_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION"
+    "REVIEW_SOURCE_RECALL_MATCH_ACTIVE_USE_WRITER_COEXPOSURE_AFTER_NATURAL_PANEL"
   ],
   "experiments": [
     {
@@ -21718,12 +21718,12 @@
     {
       "id": "EXECUTE_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION",
       "type": "EXECUTION_UNIT",
-      "status": "PENDING_CLEAN_PREREG_COMMIT_NATURAL_USE_EXECUTION",
+      "status": "COMPLETE_NATURAL_SOURCE_RECALL_CAUSAL_USE_IDENTIFIED_LEARNING_MEDIATION_NOT_IDENTIFIED",
       "evidence_class": "DEVELOPMENT_NATURAL_PAIRED_CAUSAL_OBSERVATION",
       "new_mechanism": false,
-      "purpose": "Execute the frozen v0.413 paired natural-use panel exactly once, then assess raw reports independently with the frozen layered censor taxonomy.",
+      "purpose": "Record the exact frozen v0.413 natural-use execution and distinguish broad relation exposure, sparse owner-local active use, causal graph manifestation, and missing active-match×ordinary-writer co-exposure without adding a relation-specific learner.",
       "parent_experiment_id": "PREREGISTER_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION",
-      "source_doc": "docs/迭代/v0.413_source_recall_match自然消费观测预注册.md",
+      "source_doc": "docs/迭代/v0.414_source_recall_match自然消费观测结果.md",
       "stop_conditions": [
         "Run only from a clean commit containing the frozen preregistration and only after target verification from that commit.",
         "Use only frozen seeds/conditions/horizon/K/capacities and the previously absent single-use result root.",
@@ -21732,14 +21732,14 @@
         "Do not change graph density, match-port probability, threshold, censor taxonomy or horizon after observing results; Selection/V7 remain blocked."
       ],
       "protocol": {
-        "simulation_runs": 0,
-        "simulation_step_calls": 0,
-        "execution_started": false,
-        "formal_arm_execution_count": 0,
+        "simulation_runs": 32,
+        "simulation_step_calls": 8192,
+        "execution_started": true,
+        "formal_arm_execution_count": 32,
         "target_path": "studies/d1z_subject_vm_objective_item_source_recall_match_natural_use_v1/target.json",
         "target_identity": "4567c0148b4addbe565eba9d3d79c3ac02f4f8cebc1825ebf5a5b6f72a930965",
         "target_file_sha256": "805e2346f3b40ace76ae6de23017165fded01e5c231d4e7b8c89a6783334f033",
-        "source_commit": null,
+        "source_commit": "aebfad802b67202e09b430236f0c53e25d7176bb",
         "formal_seeds": [
           131501,
           131502,
@@ -21767,11 +21767,137 @@
         "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_objective_item_source_recall_match_natural_use_v1",
         "independent_raw_only_assessment": true,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "pair_count": 16,
+        "arm_report_count": 32,
+        "partial_pair_count": 0,
+        "runner_exit_code": 0,
+        "target_reverified_before_execution": true,
+        "source_identity_exact_before_execution": true,
+        "panel_canonical_sha256": "9d936459a01354acfa130022a4d7bf46dcd51c5b4ac189abcbdc383ce8ff7b38",
+        "panel_report_file_sha256": "144ea3aa7ac2340a9f4888ea6ddf380eb7b5854a6d5a4643bbc965733a443e6f",
+        "raw_report_manifest_set_sha256": "806e8aa35666a297572577eedc7e7cd83e4778048c6fb66385e4d56c8921b265",
+        "raw_report_manifest_file_count": 48,
+        "result_summary_path": "studies/d1z_subject_vm_objective_item_source_recall_match_natural_use_v1/result_summary.json",
+        "result_summary_sha256": "b69c2a45c67a85ce1f6d7755ac7cbaafa3b30f826087c47c5afde8751894a407",
+        "result_summary_file_sha256": "e7d51e91a176fe6173abfc89eb22fbdcee78817284037e10b34bd6d3d5c5d318",
+        "frozen_assessment": {
+          "structural_supply_source_count": 14,
+          "exact_match_exposure_source_count": 16,
+          "direct_action_potential_manifestation_source_count": 2,
+          "eligibility_manifestation_source_count": 2,
+          "causal_manifestation_union_source_count": 3,
+          "learned_state_divergence_source_count": 0,
+          "strict_later_readback_source_count": 0,
+          "status_counts": {
+            "CENSOR_NO_EFFECTIVE_STRUCTURAL_SUPPLY": 2,
+            "CAUSAL_MANIFESTATION_NO_ELIGIBILITY_TO_WRITE_MEDIATION": 3,
+            "MATCH_EXPOSURE_NO_PREFIX_EXACT_CAUSAL_MANIFESTATION": 11
+          },
+          "historical_rate_threshold_applied": false,
+          "prevalence_threshold_applied": false
+        },
+        "posthoc_owner_overlap_diagnostic": {
+          "qualification_gate": false,
+          "writer_source_count": 14,
+          "writer_owner_count": 100,
+          "updated_target_count": 73578,
+          "wired_owner_count": 28,
+          "active_match_owner_count": 3,
+          "active_match_record_count": 85,
+          "wired_writer_overlap_source_count": 1,
+          "wired_writer_overlap_owner_count": 2,
+          "active_match_writer_overlap_source_count": 0,
+          "active_match_writer_overlap_owner_count": 0,
+          "active_match_owner_causal_manifestation_count": 3,
+          "causal_owner_later_activation_counts": {
+            "131502": 328,
+            "131510": 493,
+            "131514": 523
+          },
+          "causal_owner_later_feedback_write_records": {
+            "131502": 0,
+            "131510": 0,
+            "131514": 0
+          }
+        },
+        "source_recall_specific_learner_needed": false,
+        "new_owner_needed": false,
+        "match_conditioned_lifetime_learning_identified": false,
+        "next_p0": "REVIEW_SOURCE_RECALL_MATCH_ACTIVE_USE_WRITER_COEXPOSURE_AFTER_NATURAL_PANEL"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PREREGISTRATION",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Frozen v0.413 target completed 16/16 pairs and 32/32 arms with 0 partial. Structural match wiring appeared in 14/16 sources and exact match bits in 16/16. Only three owners ever had configured-effective match bits reach a due wired node; all three showed prefix-exact action-potential and/or eligibility causal manifestation. No source reached learned-state divergence/readback because none of the three active-match owners ever received an ordinary feedback-plasticity write, despite broad writer activity elsewhere (14/16 sources, 100 writer owners, 73,578 updated targets). This supports a generic graph-composition/co-exposure bottleneck, not a source-recall-specific learner admission.",
+      "development_seeds": [
+        131501,
+        131502,
+        131503,
+        131504,
+        131505,
+        131506,
+        131507,
+        131508,
+        131509,
+        131510,
+        131511,
+        131512,
+        131513,
+        131514,
+        131515,
+        131516
+      ],
+      "next_experiment_ids": [
+        "REVIEW_SOURCE_RECALL_MATCH_ACTIVE_USE_WRITER_COEXPOSURE_AFTER_NATURAL_PANEL"
+      ]
+    },
+    {
+      "id": "REVIEW_SOURCE_RECALL_MATCH_ACTIVE_USE_WRITER_COEXPOSURE_AFTER_NATURAL_PANEL",
+      "type": "CONTRACT_REVIEW",
+      "status": "PENDING_ZERO_SIM_SOURCE_FIRST_ACTIVE_MATCH_WRITER_COEXPOSURE_REVIEW",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Audit whether existing generic genotype, birth mutation, structural inheritance and selection-visible graph traits can compose useful match-input wiring with local eligibility and ordinary feedback-writer opportunity, and distinguish neutral sparse-supply insufficiency from a true graph-composition mechanism gap.",
+      "parent_experiment_id": "EXECUTE_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION",
+      "source_doc": "docs/迭代/v0.414_source_recall_match自然消费观测结果.md",
+      "stop_conditions": [
+        "Zero-Simulation source-first review only; do not rerun or extend the frozen 131501..131516 panel.",
+        "Do not reserve source-recall ports, add a relation-specific learner, boost match wiring probability or select topology from the observed positive seeds.",
+        "Separate neutral random founder incidence from what genotype, birth mutation, inheritance and ordinary Selection can create or enrich.",
+        "A new mechanism may be admitted only for a general graph composition/credit-routing gap that existing mechanisms cannot express; it may not encode Goal/value/correctness or source-recall semantics.",
+        "Selection V7/catalytic qualification remain HOLD during this review."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_target_created": false,
+        "shared_runtime_change": false,
+        "source_panel_canonical_sha256": "9d936459a01354acfa130022a4d7bf46dcd51c5b4ac189abcbdc383ce8ff7b38",
+        "observed_active_match_owner_count": 3,
+        "observed_writer_owner_count": 100,
+        "observed_active_match_writer_overlap_owner_count": 0,
+        "review_surfaces": [
+          "genotype graph encoding",
+          "founder initializer",
+          "birth topology mutation",
+          "structural inheritance",
+          "plasticity flags and feedback/modulation routing",
+          "existing selection-visible hereditary consequence"
+        ],
+        "source_recall_specific_wiring_forbidden": true,
+        "source_recall_specific_learner_forbidden": true,
+        "selection_qualification": false,
         "V7_authorized": false
       },
-      "evidence_ids": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
+      ],
       "formal_evidence": false,
-      "result_summary": "Pending clean preregistration commit; no formal arm has executed and no natural-use scientific result exists.",
+      "result_summary": "Pending zero-Simulation source-first review. No new target, mechanism, Selection qualification or rerun is authorized.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
