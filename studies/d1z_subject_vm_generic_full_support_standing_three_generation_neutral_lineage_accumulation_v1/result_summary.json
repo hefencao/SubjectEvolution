@@ -1,0 +1,331 @@
+{
+  "V7_authorized": false,
+  "both_fresh_panels_first_joint_at_generation2": true,
+  "claim_boundary": "Fresh fixed three-generation one-to-one standing mutation/inheritance structural supply only. Generation-2 first joint in both panels supports multibirth structural reachability but does not yet prove generation-1 causal necessity, fitness enrichment, Selection, or natural ecological incidence.",
+  "fixed_births": 4608,
+  "generation1_joint_zero_both_panels": true,
+  "generation2_joint_nonzero_both_panels": true,
+  "generation2_joint_retained_at_generation3_both_panels": true,
+  "latent_ownership_admitted": false,
+  "lineage_count": 1536,
+  "multibirth_structural_accumulation_supply_supported": true,
+  "panels": {
+    "P1": {
+      "eligible_founder_first_joint_generation": {
+        "1": 0,
+        "2": 1,
+        "3": 0,
+        "none": 203
+      },
+      "first_joint_descriptors": [
+        {
+          "first_joint_generation": 2,
+          "founder_axes": {
+            "downstream": false,
+            "fact": true,
+            "future": false,
+            "joint": false,
+            "locus": true,
+            "query": true,
+            "reader": true
+          },
+          "founder_row": 1,
+          "founder_seed": 170115,
+          "founder_structural_sha256": "4510b5ccc0837197ae315866bd5c777fed17a337d42e0861effbae6cc06b31dc",
+          "generation_axes": [
+            {
+              "downstream": false,
+              "fact": true,
+              "future": false,
+              "joint": false,
+              "locus": true,
+              "query": true,
+              "reader": true
+            },
+            {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": true,
+              "locus": true,
+              "query": true,
+              "reader": true
+            },
+            {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": true,
+              "locus": true,
+              "query": true,
+              "reader": true
+            }
+          ],
+          "joint_descendant_entity_id": 170201013,
+          "joint_descendant_structural_sha256": "a58d8f03045aa97ec3598af3dc0b1226a055eec95efd4d2c8e056a90f73cd78c",
+          "joint_descendant_subject_id": 170301013,
+          "panel": "P1"
+        }
+      ],
+      "founder_counts": {
+        "eligible_de_novo_founder_lineages": 204,
+        "founder_downstream_positive": 1,
+        "founder_joint_positive": 0,
+        "founder_query_positive": 204,
+        "founder_structures": 768
+      },
+      "generation_counts": {
+        "1": {
+          "all_three_owner_mutated_births": 162,
+          "descendant_structures": 768,
+          "downstream_positive": 1,
+          "feedback_ingress_mutated_births": 391,
+          "feedback_plasticity_mutated_births": 432,
+          "founder_query_lineage_downstream": 0,
+          "founder_query_lineage_fact": 35,
+          "founder_query_lineage_future": 0,
+          "founder_query_lineage_joint": 0,
+          "founder_query_lineage_locus": 2,
+          "founder_query_lineage_query_positive": 199,
+          "founder_query_lineage_reader": 26,
+          "joint_positive": 0,
+          "query_positive": 199,
+          "topology_mutated_births": 572
+        },
+        "2": {
+          "all_three_owner_mutated_births": 178,
+          "descendant_structures": 768,
+          "downstream_positive": 2,
+          "feedback_ingress_mutated_births": 414,
+          "feedback_plasticity_mutated_births": 424,
+          "founder_query_lineage_downstream": 1,
+          "founder_query_lineage_fact": 49,
+          "founder_query_lineage_future": 1,
+          "founder_query_lineage_joint": 1,
+          "founder_query_lineage_locus": 3,
+          "founder_query_lineage_query_positive": 195,
+          "founder_query_lineage_reader": 26,
+          "joint_positive": 1,
+          "query_positive": 195,
+          "topology_mutated_births": 593
+        },
+        "3": {
+          "all_three_owner_mutated_births": 157,
+          "descendant_structures": 768,
+          "downstream_positive": 3,
+          "feedback_ingress_mutated_births": 400,
+          "feedback_plasticity_mutated_births": 413,
+          "founder_query_lineage_downstream": 1,
+          "founder_query_lineage_fact": 60,
+          "founder_query_lineage_future": 2,
+          "founder_query_lineage_joint": 1,
+          "founder_query_lineage_locus": 5,
+          "founder_query_lineage_query_positive": 192,
+          "founder_query_lineage_reader": 31,
+          "joint_positive": 1,
+          "query_positive": 192,
+          "topology_mutated_births": 580
+        }
+      },
+      "identity_structure_digest": "491841f20c7352f353b11e94e1529254a1a019c0840fc928102e02f26498d958"
+    },
+    "P2": {
+      "eligible_founder_first_joint_generation": {
+        "1": 0,
+        "2": 1,
+        "3": 0,
+        "none": 171
+      },
+      "first_joint_descriptors": [
+        {
+          "first_joint_generation": 2,
+          "founder_axes": {
+            "downstream": false,
+            "fact": false,
+            "future": false,
+            "joint": false,
+            "locus": true,
+            "query": true,
+            "reader": true
+          },
+          "founder_row": 14,
+          "founder_seed": 170141,
+          "founder_structural_sha256": "11fb334564bdd011181149fb8ae03c4a09fbc24de0a3d252680ac3a6d9b1e695",
+          "generation_axes": [
+            {
+              "downstream": false,
+              "fact": false,
+              "future": false,
+              "joint": false,
+              "locus": true,
+              "query": true,
+              "reader": true
+            },
+            {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": true,
+              "locus": true,
+              "query": true,
+              "reader": true
+            },
+            {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": true,
+              "locus": true,
+              "query": true,
+              "reader": true
+            }
+          ],
+          "joint_descendant_entity_id": 170202924,
+          "joint_descendant_structural_sha256": "8b9c7abd3dfef2fd385cb7aa4d704631aae0166214de847b5d6637efd64d26a8",
+          "joint_descendant_subject_id": 170302924,
+          "panel": "P2"
+        }
+      ],
+      "founder_counts": {
+        "eligible_de_novo_founder_lineages": 172,
+        "founder_downstream_positive": 1,
+        "founder_joint_positive": 0,
+        "founder_query_positive": 172,
+        "founder_structures": 768
+      },
+      "generation_counts": {
+        "1": {
+          "all_three_owner_mutated_births": 155,
+          "descendant_structures": 768,
+          "downstream_positive": 2,
+          "feedback_ingress_mutated_births": 394,
+          "feedback_plasticity_mutated_births": 433,
+          "founder_query_lineage_downstream": 0,
+          "founder_query_lineage_fact": 30,
+          "founder_query_lineage_future": 2,
+          "founder_query_lineage_joint": 0,
+          "founder_query_lineage_locus": 5,
+          "founder_query_lineage_query_positive": 168,
+          "founder_query_lineage_reader": 16,
+          "joint_positive": 0,
+          "query_positive": 168,
+          "topology_mutated_births": 560
+        },
+        "2": {
+          "all_three_owner_mutated_births": 173,
+          "descendant_structures": 768,
+          "downstream_positive": 4,
+          "feedback_ingress_mutated_births": 406,
+          "feedback_plasticity_mutated_births": 441,
+          "founder_query_lineage_downstream": 1,
+          "founder_query_lineage_fact": 52,
+          "founder_query_lineage_future": 3,
+          "founder_query_lineage_joint": 1,
+          "founder_query_lineage_locus": 4,
+          "founder_query_lineage_query_positive": 164,
+          "founder_query_lineage_reader": 16,
+          "joint_positive": 1,
+          "query_positive": 164,
+          "topology_mutated_births": 574
+        },
+        "3": {
+          "all_three_owner_mutated_births": 156,
+          "descendant_structures": 768,
+          "downstream_positive": 7,
+          "feedback_ingress_mutated_births": 393,
+          "feedback_plasticity_mutated_births": 405,
+          "founder_query_lineage_downstream": 1,
+          "founder_query_lineage_fact": 57,
+          "founder_query_lineage_future": 3,
+          "founder_query_lineage_joint": 1,
+          "founder_query_lineage_locus": 6,
+          "founder_query_lineage_query_positive": 161,
+          "founder_query_lineage_reader": 17,
+          "joint_positive": 1,
+          "query_positive": 161,
+          "topology_mutated_births": 582
+        }
+      },
+      "identity_structure_digest": "f56abd7ed72a0a28ac359403b241c4824c523f4da5c5c8a44563ea84c57ad57f"
+    }
+  },
+  "replacement_generations": 3,
+  "result_canonical_sha256": "849bf2e58fa34d9ecffa4a0d7a539630fb850c2913b94adec263698ec414d5e5",
+  "result_file_sha256": "8a42de01e644387478127c89e5b7a6c780303c1e9fbdcb500a39e6b77d17fb3e",
+  "schema": "se-subject-vm-generic-full-support-standing-three-generation-neutral-lineage-summary-v1",
+  "selection_qualification": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_specific_mutation_admitted": false,
+  "summary_sha256": "360a4cb9d9cfba12e0b3ae3df59a19aeba6292fbf10f22aef08fdb828bbc6885",
+  "target_identity": "fe358515a8667f13e73426ded471eea6f89a2352ad37b640cbd5367ead202a27",
+  "totals": {
+    "eligible_founder_first_joint_generation": {
+      "1": 0,
+      "2": 2,
+      "3": 0,
+      "none": 374
+    },
+    "founder_counts": {
+      "eligible_de_novo_founder_lineages": 376,
+      "founder_downstream_positive": 2,
+      "founder_joint_positive": 0,
+      "founder_query_positive": 376,
+      "founder_structures": 1536
+    },
+    "generation_counts": {
+      "1": {
+        "all_three_owner_mutated_births": 317,
+        "descendant_structures": 1536,
+        "downstream_positive": 3,
+        "feedback_ingress_mutated_births": 785,
+        "feedback_plasticity_mutated_births": 865,
+        "founder_query_lineage_downstream": 0,
+        "founder_query_lineage_fact": 65,
+        "founder_query_lineage_future": 2,
+        "founder_query_lineage_joint": 0,
+        "founder_query_lineage_locus": 7,
+        "founder_query_lineage_query_positive": 367,
+        "founder_query_lineage_reader": 42,
+        "joint_positive": 0,
+        "query_positive": 367,
+        "topology_mutated_births": 1132
+      },
+      "2": {
+        "all_three_owner_mutated_births": 351,
+        "descendant_structures": 1536,
+        "downstream_positive": 6,
+        "feedback_ingress_mutated_births": 820,
+        "feedback_plasticity_mutated_births": 865,
+        "founder_query_lineage_downstream": 2,
+        "founder_query_lineage_fact": 101,
+        "founder_query_lineage_future": 4,
+        "founder_query_lineage_joint": 2,
+        "founder_query_lineage_locus": 7,
+        "founder_query_lineage_query_positive": 359,
+        "founder_query_lineage_reader": 42,
+        "joint_positive": 2,
+        "query_positive": 359,
+        "topology_mutated_births": 1167
+      },
+      "3": {
+        "all_three_owner_mutated_births": 313,
+        "descendant_structures": 1536,
+        "downstream_positive": 10,
+        "feedback_ingress_mutated_births": 793,
+        "feedback_plasticity_mutated_births": 818,
+        "founder_query_lineage_downstream": 2,
+        "founder_query_lineage_fact": 117,
+        "founder_query_lineage_future": 5,
+        "founder_query_lineage_joint": 2,
+        "founder_query_lineage_locus": 11,
+        "founder_query_lineage_query_positive": 353,
+        "founder_query_lineage_reader": 48,
+        "joint_positive": 2,
+        "query_positive": 353,
+        "topology_mutated_births": 1162
+      }
+    }
+  },
+  "trace_retarget_mutation_admitted": false
+}

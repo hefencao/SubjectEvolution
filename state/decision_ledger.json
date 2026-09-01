@@ -4463,6 +4463,18 @@
         "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-INTENSITY-ANCHOR-ZERO-JOINT-COMPOSITION-GAP-REVIEW"
       ],
       "next_p0": "EXECUTE_FRESH_GENERIC_FULL_SUPPORT_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_AUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-GENERIC-FULL-SUPPORT-STANDING-THREE-GENERATION-NEUTRAL-LINEAGE-ACCUMULATION-RESULT",
+      "experiment_id": "EXECUTE_FRESH_GENERIC_FULL_SUPPORT_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_AUDIT",
+      "status": "NEUTRAL_MULTIBIRTH_STRUCTURAL_REACHABILITY_SUPPORTED_ATTRIBUTE_TWO_GEN2_POSITIVES_BEFORE_SELECTION",
+      "source_doc": "docs/迭代/v0.436_generic_full_support_standing_three_generation_neutral_lineage_accumulation结果.md",
+      "decision": "Accept the frozen three-generation result: both independent fresh panels have zero eligible joint at generation1 and one first joint at generation2, retained at generation3. This supports generic inherited multibirth structural reachability under unchanged standing anchors and resolves the one-birth zero as a supply/accumulation issue rather than operator impossibility. Do not advance to Selection yet; first replay the two formal positives to determine what generation1 structurally contributed. No new mutation mechanism or horizon rescue.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-STANDING-THREE-GENERATION-NEUTRAL-LINEAGE-ACCUMULATION-RESULT",
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-STANDING-THREE-GENERATION-NEUTRAL-LINEAGE-ACCUMULATION-PREREGISTRATION"
+      ],
+      "next_p0": "REVIEW_THREE_GENERATION_NEUTRAL_STANDING_FIRST_JOINT_STRUCTURAL_ACCUMULATION_ATTRIBUTION"
     }
   ]
 }

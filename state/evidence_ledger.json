@@ -10033,6 +10033,54 @@
         "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-INTENSITY-ANCHOR-ZERO-JOINT-COMPOSITION-GAP-REVIEW"
       ],
       "claim_boundary": "Preregistration only; no 170xxx founder structure or descendant mutation supply has been read. Three generations and standing profile are inherited project anchors, not result-adapted choices."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-STANDING-THREE-GENERATION-NEUTRAL-LINEAGE-ACCUMULATION-RESULT",
+      "experiment_id": "EXECUTE_FRESH_GENERIC_FULL_SUPPORT_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_AUDIT",
+      "evidence_class": "DEVELOPMENT_STATIC_AUDIT",
+      "status": "BOTH_FRESH_PANELS_FIRST_JOINT_AT_GENERATION2_NEUTRAL_MULTIBIRTH_STRUCTURAL_REACHABILITY_SUPPORTED",
+      "source_doc": "docs/迭代/v0.436_generic_full_support_standing_three_generation_neutral_lineage_accumulation结果.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal_static_execution_count": 1,
+      "target_identity": "fe358515a8667f13e73426ded471eea6f89a2352ad37b640cbd5367ead202a27",
+      "result_canonical_sha256": "849bf2e58fa34d9ecffa4a0d7a539630fb850c2913b94adec263698ec414d5e5",
+      "result_file_sha256": "8a42de01e644387478127c89e5b7a6c780303c1e9fbdcb500a39e6b77d17fb3e",
+      "result_summary_sha256": "360a4cb9d9cfba12e0b3ae3df59a19aeba6292fbf10f22aef08fdb828bbc6885",
+      "result_summary_file_sha256": "27012ecdda06780498bcc0dd6ceab327f41fa3904126f5500d008682b59a2523",
+      "findings": {
+        "founder_lineages": 1536,
+        "eligible_query_downstream_negative_founders": 376,
+        "fixed_births": 4608,
+        "replacement_generations": 3,
+        "first_joint_generation_total": {
+          "1": 0,
+          "2": 2,
+          "3": 0,
+          "none": 374
+        },
+        "generation1_founder_query_lineage_joint": 0,
+        "generation2_founder_query_lineage_joint": 2,
+        "generation3_founder_query_lineage_joint": 2,
+        "P1_first_joint_generation2": 1,
+        "P2_first_joint_generation2": 1,
+        "generation1_causal_necessity_established": false,
+        "multibirth_structural_reachability_supported": true,
+        "fitness_or_selection_parent_choice": false,
+        "selection_qualification": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.436_generic_full_support_standing_three_generation_neutral_lineage_accumulation结果.md",
+        "docs/results/SUBJECT_NN_GENERIC_FULL_SUPPORT_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION.md",
+        "studies/d1z_subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1/result_summary.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1/result.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-STANDING-THREE-GENERATION-NEUTRAL-LINEAGE-ACCUMULATION-PREREGISTRATION",
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-INTENSITY-ANCHOR-ZERO-JOINT-COMPOSITION-GAP-REVIEW"
+      ],
+      "claim_boundary": "Fresh fixed three-generation one-to-one standing mutation/inheritance structural supply. Supports generation-2 multibirth reachability in both panels, but not generation-1 causal necessity, fitness enrichment, Selection, lifetime-learning mediation, or natural ecological incidence.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1"
     }
   ]
 }

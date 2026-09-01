@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_THREE_GENERATION_NEUTRAL_STANDING_ACCUMULATION_PREREG_FROZEN_EXECUTION_NEXT",
+      "status": "ACTIVE_NEUTRAL_MULTIBIRTH_STRUCTURAL_REACHABILITY_SUPPORTED_TWO_POSITIVE_ATTRIBUTION_NEXT",
       "question": "Can the unified entity-local Subject Graph preserve a Goal through infeasible candidates, use ordered cognition operations plus bounded entity/relation references to traverse X/Y reproduction -> energy residual -> A insufficient -> B viable, and learn to compress the deep chain without oracle targets or designer value?",
       "competing_explanations": [
         {
@@ -2453,9 +2453,9 @@
         }
       ],
       "next_experiment_ids": [
-        "EXECUTE_FRESH_GENERIC_FULL_SUPPORT_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_AUDIT"
+        "REVIEW_THREE_GENERATION_NEUTRAL_STANDING_FIRST_JOINT_STRUCTURAL_ACCUMULATION_ATTRIBUTION"
       ],
-      "note": "v0.435 freezes fresh 170xxx, 1536 one-to-one lineages and exactly three standing-full-support births per lineage (4608 births) before any fresh structure read. This tests generic inherited accumulation only; Selection/V7/trace-retarget/source-specific motif/latent ownership remain unadmitted."
+      "note": "v0.436 fresh 170xxx neutral standing audit finds generation1 joint=0 in both panels, generation2 first-joint=1 per panel, retained at generation3. Existing generic mutation+inheritance can cross the structural joint over multiple births without Selection. Next replays only the two positives to attribute founder→g1→g2 structural accumulation; Selection/V7 and new ownership/trace mechanisms remain HOLD."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -5784,7 +5784,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "EXECUTE_FRESH_GENERIC_FULL_SUPPORT_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_AUDIT"
+    "REVIEW_THREE_GENERATION_NEUTRAL_STANDING_FIRST_JOINT_STRUCTURAL_ACCUMULATION_ATTRIBUTION"
   ],
   "note": "v0.434 hash-exact replay finds all 19 downstream-positive existing-anchor children in query-negative lineages; standing query-positive lineages include 254 TTT births and 11 near-misses but zero downstream. Next is fresh three-generation one-to-one neutral standing accumulation; no new operator/Selection."
 }

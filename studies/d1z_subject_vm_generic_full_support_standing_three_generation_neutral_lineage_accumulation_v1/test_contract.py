@@ -65,14 +65,10 @@ def test_axis_summary_is_structural_and_joint_requires_query_plus_downstream():
     assert c["world_or_fitness_outcome_used"] is False
 
 
-def test_target_build_is_fresh_supply_free_and_result_root_absent_prefreeze():
-    assert not C.RESULT_ROOT.exists()
-    original = C.V2.candidate_runtime
-    try:
-        C.V2.candidate_runtime = lambda *a, **k: (_ for _ in ()).throw(AssertionError("target build read fresh structure supply"))
-        target = C.build_target()
-    finally:
-        C.V2.candidate_runtime = original
+def test_frozen_target_and_postexec_result_are_compatible():
+    import json
+    target=json.loads((HERE/"target.json").read_text(encoding="utf-8"))
+    assert target["canonical_sha256"]=="fe358515a8667f13e73426ded471eea6f89a2352ad37b640cbd5367ead202a27"
     assert target["lineage_count"] == 1536 and target["total_fixed_births"] == 4608
     assert target["replacement_generations"] == 3
     assert target["standing_profile"]["exact_v0432_config_reuse"] is True
@@ -81,3 +77,10 @@ def test_target_build_is_fresh_supply_free_and_result_root_absent_prefreeze():
     assert target["estimands"]["no_horizon_extension"] is target["estimands"]["no_near_miss_branching"] is True
     assert target["execution_contract"]["result_root_absent_at_freeze"] is True
     assert target["selection_qualification"] is target["V7_authorized"] is False
+    result_path=C.RESULT_ROOT/"result.json"
+    assert result_path.is_file()
+    result=json.loads(result_path.read_text(encoding="utf-8"))
+    assert result["target_identity"]==target["canonical_sha256"]
+    assert result["lineage_count"]==1536 and result["fixed_births"]==4608 and result["replacement_generations"]==3
+    assert result["panels"]["P1"]["eligible_founder_first_joint_generation"]=={"1":0,"2":1,"3":0,"none":203}
+    assert result["panels"]["P2"]["eligible_founder_first_joint_generation"]=={"1":0,"2":1,"3":0,"none":171}
