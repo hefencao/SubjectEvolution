@@ -4404,6 +4404,17 @@
         "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-LINEAGE-GENERIC-BIRTH-MUTATION-SUPPLY-RESULT"
       ],
       "next_p0": "REVIEW_EXISTING_GENERIC_BIRTH_MUTATION_PROFILES_FOR_FULL_SUPPORT_AFTER_OPERATOR_ATTRIBUTION"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-EXISTING-GENERIC-BIRTH-MUTATION-PROFILE-FULL-SUPPORT-REVIEW",
+      "experiment_id": "REVIEW_EXISTING_GENERIC_BIRTH_MUTATION_PROFILES_FOR_FULL_SUPPORT_AFTER_OPERATOR_ATTRIBUTION",
+      "status": "NO_EXISTING_FULL_SUPPORT_PROFILE_PREREG_GENERIC_EXISTING_INTENSITY_ANCHORS_NEXT",
+      "source_doc": "docs/迭代/v0.431_existing_generic_birth_mutation_profiles_full_support_source-first审查.md",
+      "decision": "Do not reuse a partial existing profile as if it tested full joint evolvability and do not tune source-specific rates. Compose already-qualified generic field families and preregister fresh paired structural supply at project-existing 0.01 ecological and 0.75 standing birth-intensity anchors; keep the already-tested 1.0 profile only as operator ceiling.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EXISTING-GENERIC-BIRTH-MUTATION-PROFILE-FULL-SUPPORT-REVIEW"
+      ],
+      "next_p0": "PREREGISTER_GENERIC_FULL_SUPPORT_BIRTH_MUTATION_INTENSITY_ANCHOR_SUPPLY_AUDIT"
     }
   ]
 }

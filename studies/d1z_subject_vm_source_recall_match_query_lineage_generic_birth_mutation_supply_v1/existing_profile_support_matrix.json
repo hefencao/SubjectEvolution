@@ -1,0 +1,180 @@
+{
+  "broad_support_candidate_module_count": 10,
+  "broad_support_candidate_modules": [
+    "src/se/experiments/catalytic_feedback_network_incubation_f1.py",
+    "src/se/experiments/catalytic_hidden_aperiodic_graph_owned_value_locus_sg52.py",
+    "src/se/experiments/catalytic_hidden_aperiodic_graph_owned_value_longrun_formal_sg52.py",
+    "src/se/experiments/catalytic_hidden_aperiodic_graph_owned_value_longrun_sg52.py",
+    "src/se/experiments/subject_vm_context_value_candidate_space_sg31.py",
+    "src/se/experiments/subject_vm_feedback_mixing_standing_variation.py",
+    "src/se/experiments/subject_vm_feedback_relation_reachability.py",
+    "src/se/experiments/subject_vm_multifact_value_readout_selection_sg14.py",
+    "src/se/experiments/subject_vm_multiopportunity_value_system_sg15.py",
+    "src/se/experiments/subject_vm_topology_evolution_sg06a_source_health.py"
+  ],
+  "canonical_sha256": "f3be045a0c9f3e634ca24b253ad295c76ece1bc63cbb5d3a2b1bfdfe77682a0b",
+  "claim_boundary": "Source/config review only. Representative profiles cover the broadest existing support signatures; no Simulation or mutation supply run is performed.",
+  "counterexample_search": {
+    "candidate": "src/se/experiments/catalytic_feedback_network_incubation_f1.py",
+    "candidate_final_ecological_values": {
+      "edge_eligibility_probability": 0.5,
+      "edge_expression_probability": 0.0,
+      "edge_parameter_probability": 0.65,
+      "edge_routing_probability": 0.65,
+      "feedback_ingress_birth_probability": 0.01,
+      "feedback_ingress_field_probability": 0.65,
+      "node_eligibility_probability": 0.5,
+      "node_input_probability": 0.0,
+      "node_modulation_probability": 0.0,
+      "node_output_probability": 0.0,
+      "plasticity_birth_probability": 0.01
+    },
+    "candidate_final_standing_values": {
+      "edge_eligibility_probability": 0.5,
+      "edge_expression_probability": 0.0,
+      "edge_parameter_probability": 0.65,
+      "edge_routing_probability": 0.65,
+      "feedback_ingress_birth_probability": 0.75,
+      "feedback_ingress_field_probability": 0.65,
+      "node_eligibility_probability": 0.5,
+      "node_input_probability": 0.0,
+      "node_modulation_probability": 0.0,
+      "node_output_probability": 0.0,
+      "plasticity_birth_probability": 0.75
+    },
+    "indirect_input_capable_base_plus_plasticity_counterexample_found": false,
+    "lexical_node_input_feedback_plasticity_candidate_count": 1
+  },
+  "existing_project_birth_intensity_anchors": {
+    "ecological": 0.01,
+    "operator_ceiling_v0428": 1.0,
+    "standing": 0.75
+  },
+  "named_mutation_profile_entry_points_found": [
+    "catalytic_f1_standing",
+    "catalytic_f1_ecological",
+    "catalytic_f1_none"
+  ],
+  "pre_v0428_full_support_profile_count": 0,
+  "profiles": [
+    {
+      "birth_probability": 0.75,
+      "field_probability": 0.65,
+      "full_support": false,
+      "id": "sg06a_role_neutral_topology",
+      "note": "broad topology source-health; no feedback/plasticity owner",
+      "source": "src/se/experiments/subject_vm_topology_evolution_sg06a_source_health.py",
+      "support": {
+        "feedback_ingress": false,
+        "node_input": true,
+        "node_modulation": false,
+        "node_or_edge_eligibility": false,
+        "node_output_or_edge_topology": true
+      }
+    },
+    {
+      "birth_probability": 0.75,
+      "field_probability": 0.65,
+      "full_support": false,
+      "id": "feedback_relation_joint_topology_ingress",
+      "note": "joint topology+feedback ingress; plasticity disabled and modulation probability default zero",
+      "source": "src/se/experiments/subject_vm_feedback_relation_reachability.py",
+      "support": {
+        "feedback_ingress": true,
+        "node_input": true,
+        "node_modulation": false,
+        "node_or_edge_eligibility": false,
+        "node_output_or_edge_topology": true
+      }
+    },
+    {
+      "birth_probability": 0.75,
+      "field_probability": 0.65,
+      "full_support": false,
+      "id": "sg35_endogenous_context_value",
+      "note": "node modulation + edge parameter only; no input/output/expression/routing mutation",
+      "source": "src/se/experiments/subject_vm_endogenous_context_value_formation_sg35.py",
+      "support": {
+        "feedback_ingress": false,
+        "node_input": false,
+        "node_modulation": true,
+        "node_or_edge_eligibility": false,
+        "node_output_or_edge_topology": true
+      }
+    },
+    {
+      "birth_probability": 0.75,
+      "field_probability": 0.5,
+      "full_support": false,
+      "id": "sg46_heritable_attribution_capacity",
+      "note": "plasticity eligibility evolution only; topology and feedback ingress evolution disabled",
+      "source": "src/se/experiments/subject_vm_heritable_attribution_capacity_variation_sg46.py",
+      "support": {
+        "feedback_ingress": false,
+        "node_input": false,
+        "node_modulation": false,
+        "node_or_edge_eligibility": true,
+        "node_output_or_edge_topology": false
+      }
+    },
+    {
+      "birth_probability": 0.75,
+      "eligibility_field_probability": 0.5,
+      "field_probability": 0.65,
+      "full_support": false,
+      "id": "catalytic_f1_standing",
+      "note": "edge routing/parameter + feedback ingress + eligibility; input/output/modulation explicitly zero",
+      "source": "src/se/experiments/catalytic_feedback_network_incubation_f1.py",
+      "support": {
+        "feedback_ingress": true,
+        "node_input": false,
+        "node_modulation": false,
+        "node_or_edge_eligibility": true,
+        "node_output_or_edge_topology": true
+      }
+    },
+    {
+      "birth_probability": 0.01,
+      "eligibility_field_probability": 0.5,
+      "field_probability": 0.65,
+      "full_support": false,
+      "id": "catalytic_f1_ecological",
+      "note": "same field scope as standing at project ecological 1% owner birth incidence",
+      "source": "src/se/experiments/catalytic_feedback_network_incubation_f1.py",
+      "support": {
+        "feedback_ingress": true,
+        "node_input": false,
+        "node_modulation": false,
+        "node_or_edge_eligibility": true,
+        "node_output_or_edge_topology": true
+      }
+    },
+    {
+      "birth_probability": 1.0,
+      "field_probability": 1.0,
+      "full_support": true,
+      "id": "v0428_maximal_operator_stress",
+      "note": "first full-support composition in this line; deliberately maximal operator-reachability stress, not pre-existing ordinary/ecological profile",
+      "source": "studies/d1z_subject_vm_source_recall_match_query_lineage_generic_birth_mutation_supply_v1/contract.py",
+      "support": {
+        "feedback_ingress": true,
+        "node_input": true,
+        "node_modulation": true,
+        "node_or_edge_eligibility": true,
+        "node_output_or_edge_topology": true
+      }
+    }
+  ],
+  "recommended_next_design": "preregister and qualify a NEW generic full-support field-union profile composition at existing 0.01 ecological and 0.75 standing owner-birth anchors; retain existing 0.65 topology/ingress/modulation and 0.5 eligibility field anchors; label it new profile composition, not pre-existing profile, and do not tune from source-recall outcomes",
+  "repository_experiment_modules_with_evolution_config_refs_scanned": 39,
+  "required_fields": [
+    "node_input",
+    "node_output_or_edge_topology",
+    "feedback_ingress",
+    "node_modulation",
+    "node_or_edge_eligibility"
+  ],
+  "schema": "se-subject-vm-existing-generic-birth-mutation-profile-support-matrix-v1",
+  "support_semantics": "Full support means one profile has nonzero operator support across the union of generic field families realized in v0.430 completion patterns; it is not an owner-ablation or per-positive causal-necessity claim.",
+  "v0428_stress_full_support": true
+}

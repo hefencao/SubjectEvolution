@@ -7032,9 +7032,8 @@ def test_v0430_operator_attribution_finds_multiple_generic_completion_patterns_w
     evid="EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-DE-NOVO-GENERIC-BIRTH-OPERATOR-ATTRIBUTION-REVIEW"
     dec="DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-DE-NOVO-GENERIC-BIRTH-OPERATOR-ATTRIBUTION-REVIEW"
 
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[next_id]
-    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==next_id
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]!=rid
+    assert next_id in experiments
     x=experiments[rid]; pr=x["protocol"]
     assert x["status"]=="COMPLETE_ZERO_SIM_FOUR_HASH_EXACT_POSITIVES_MULTIPLE_GENERIC_COMPLETION_PATTERNS_NO_MOTIF_ADMISSION" and x["new_mechanism"] is False
     assert pr["simulation_runs"]==pr["simulation_step_calls"]==0
@@ -7060,10 +7059,59 @@ def test_v0430_operator_attribution_finds_multiple_generic_completion_patterns_w
     assert de["status"]=="MULTIPLE_GENERIC_COMPLETION_PATHS_EXIST_REVIEW_EXISTING_FULL_SUPPORT_PROFILES_NEXT_NO_MOTIF_SELECTION" and de["next_p0"]==next_id
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
     nxt=experiments[next_id]
-    assert nxt["status"]=="PENDING_ZERO_SIM_EXISTING_GENERIC_MUTATION_PROFILE_FULL_SUPPORT_REVIEW"
+    assert nxt["status"] in {"PENDING_ZERO_SIM_EXISTING_GENERIC_MUTATION_PROFILE_FULL_SUPPORT_REVIEW","COMPLETE_ZERO_SIM_NO_PREEXISTING_FULL_SUPPORT_PROFILE_EXISTING_RATE_ANCHORS_IDENTIFIED"}
     assert nxt["protocol"]["existing_profiles_only"] is True and nxt["protocol"]["new_mutation_probability_choice_allowed"] is False
     assert nxt["protocol"]["full_support_required_fields"]==["node_input","node_output_or_edge_topology","feedback_ingress","node_modulation","node_or_edge_eligibility"]
-    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
-    assert issue["status"]=="ACTIVE_MULTIPLE_GENERIC_COMPLETION_PATHS_EXIST_PROFILE_FULL_SUPPORT_REVIEW_NEXT" and issue["next_experiment_ids"]==[next_id]
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
-    assert sum(1 for _ in status.splitlines())<160 and "v0.430" in status and next_id in status
+    assert sum(1 for _ in status.splitlines())<160
+
+
+
+def test_v0431_existing_profiles_have_no_preexisting_full_support_and_reuse_rate_anchors() -> None:
+    import hashlib
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="REVIEW_EXISTING_GENERIC_BIRTH_MUTATION_PROFILES_FOR_FULL_SUPPORT_AFTER_OPERATOR_ATTRIBUTION"
+    nxt="PREREGISTER_GENERIC_FULL_SUPPORT_BIRTH_MUTATION_INTENSITY_ANCHOR_SUPPLY_AUDIT"
+    source="docs/迭代/v0.431_existing_generic_birth_mutation_profiles_full_support_source-first审查.md"
+    matrix="studies/d1z_subject_vm_source_recall_match_query_lineage_generic_birth_mutation_supply_v1/existing_profile_support_matrix.json"
+    evid="EVID-SUBJECT-NN-EXISTING-GENERIC-BIRTH-MUTATION-PROFILE-FULL-SUPPORT-REVIEW"
+    dec="DEC-SUBJECT-NN-EXISTING-GENERIC-BIRTH-MUTATION-PROFILE-FULL-SUPPORT-REVIEW"
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[nxt]
+    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==nxt
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="COMPLETE_ZERO_SIM_NO_PREEXISTING_FULL_SUPPORT_PROFILE_EXISTING_RATE_ANCHORS_IDENTIFIED"
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["repository_evolution_config_modules_scanned"]==39
+    assert pr["broad_support_candidate_module_count"]==10 and pr["lexical_full_support_counterexample_candidate_count"]==1
+    assert pr["indirect_input_capable_base_plus_plasticity_counterexample_found"] is False
+    assert pr["pre_v0428_full_support_profile_count"]==0 and pr["v0428_operator_stress_full_support"] is True
+    assert (pr["ecological_birth_intensity_anchor"],pr["standing_birth_intensity_anchor"],pr["operator_ceiling_already_tested"])==(0.01,0.75,1.0)
+    assert (pr["generic_field_probability_anchor"],pr["eligibility_field_probability_anchor"])==(0.65,0.5)
+    assert pr["new_mutation_probability_choice_allowed"] is pr["selection_qualification"] is pr["V7_authorized"] is False
+    m=_json(matrix)
+    assert m["canonical_sha256"]==pr["support_matrix_sha256"] and hashlib.sha256((ROOT/matrix).read_bytes()).hexdigest()==pr["support_matrix_file_sha256"]
+    assert m["pre_v0428_full_support_profile_count"]==0 and m["v0428_stress_full_support"] is True
+    assert m["repository_experiment_modules_with_evolution_config_refs_scanned"]==39 and m["broad_support_candidate_module_count"]==10
+    assert m["counterexample_search"]["lexical_node_input_feedback_plasticity_candidate_count"]==1 and m["counterexample_search"]["indirect_input_capable_base_plus_plasticity_counterexample_found"] is False
+    by={item["id"]:item for item in m["profiles"]}
+    assert by["feedback_relation_joint_topology_ingress"]["support"]=={"feedback_ingress":True,"node_input":True,"node_modulation":False,"node_or_edge_eligibility":False,"node_output_or_edge_topology":True}
+    assert by["catalytic_f1_ecological"]["birth_probability"]==0.01 and by["catalytic_f1_ecological"]["support"]["node_input"] is False
+    assert by["sg46_heritable_attribution_capacity"]["support"]["node_or_edge_eligibility"] is True
+    ev=evidence[evid]; de=decisions[dec]
+    assert ev["status"]=="NO_PRE_V0428_FULL_SUPPORT_PROFILE_GENERIC_OPERATORS_DISTRIBUTED_EXISTING_RATE_ANCHORS_AVAILABLE"
+    assert ev["findings"]["new_rate_needed"] is ev["findings"]["source_specific_profile_needed"] is False
+    assert de["status"]=="NO_EXISTING_FULL_SUPPORT_PROFILE_PREREG_GENERIC_EXISTING_INTENSITY_ANCHORS_NEXT" and de["next_p0"]==nxt
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    nx=experiments[nxt]
+    assert nx["status"]=="PENDING_FRESH_GENERIC_FULL_SUPPORT_INTENSITY_ANCHOR_PREREGISTRATION"
+    assert nx["protocol"]["owner_birth_probability_by_profile"]=={"ecological-full-support":0.01,"standing-full-support":0.75}
+    assert nx["protocol"]["new_probability_choice_allowed"] is nx["protocol"]["selection_qualification"] is nx["protocol"]["V7_authorized"] is False
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
+    assert issue["status"]=="ACTIVE_NO_EXISTING_FULL_SUPPORT_PROFILE_GENERIC_INTENSITY_ANCHOR_PREREG_NEXT" and issue["next_experiment_ids"]==[nxt]
+    status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+    assert sum(1 for _ in status.splitlines())<160 and "v0.431" in status and "0.01" in status and "0.75" in status

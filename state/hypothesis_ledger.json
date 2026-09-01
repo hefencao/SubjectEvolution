@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_MULTIPLE_GENERIC_COMPLETION_PATHS_EXIST_PROFILE_FULL_SUPPORT_REVIEW_NEXT",
+      "status": "ACTIVE_NO_EXISTING_FULL_SUPPORT_PROFILE_GENERIC_INTENSITY_ANCHOR_PREREG_NEXT",
       "question": "Can the unified entity-local Subject Graph preserve a Goal through infeasible candidates, use ordered cognition operations plus bounded entity/relation references to traverse X/Y reproduction -> energy residual -> A insufficient -> B viable, and learn to compress the deep chain without oracle targets or designer value?",
       "competing_explanations": [
         {
@@ -2453,7 +2453,7 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_EXISTING_GENERIC_BIRTH_MUTATION_PROFILES_FOR_FULL_SUPPORT_AFTER_OPERATOR_ATTRIBUTION"
+        "PREREGISTER_GENERIC_FULL_SUPPORT_BIRTH_MUTATION_INTENSITY_ANCHOR_SUPPLY_AUDIT"
       ],
       "note": "v0.427 generic FPLA mutation namespace isolation is FULL validated at 0.269.0. Next preregisters zero-Simulation query-positive-lineage generic combined birth-mutation supply; no trace-port/source-specific motif/Selection/V7 admission."
     },
@@ -5784,7 +5784,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_EXISTING_GENERIC_BIRTH_MUTATION_PROFILES_FOR_FULL_SUPPORT_AFTER_OPERATOR_ATTRIBUTION"
+    "PREREGISTER_GENERIC_FULL_SUPPORT_BIRTH_MUTATION_INTENSITY_ANCHOR_SUPPLY_AUDIT"
   ],
-  "note": "v0.430 hash-verifies all four formal de-novo positives and finds multiple distinct generic completion patterns. No source-specific motif is admitted. Next is zero-Simulation review of already-used generic mutation profiles for full field support."
+  "note": "v0.431 finds no pre-v0.428 full-support profile; generic operators are distributed across existing profiles. Next prereg uses existing 0.01 ecological and 0.75 standing intensity anchors only."
 }

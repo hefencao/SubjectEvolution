@@ -9837,6 +9837,39 @@
         "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-LINEAGE-GENERIC-BIRTH-MUTATION-SUPPLY-RESULT"
       ],
       "claim_boundary": "Posthoc zero-Simulation structural attribution of four formal positives; concurrent changes are not owner-level causal ablations and do not estimate mutation incidence."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-EXISTING-GENERIC-BIRTH-MUTATION-PROFILE-FULL-SUPPORT-REVIEW",
+      "experiment_id": "REVIEW_EXISTING_GENERIC_BIRTH_MUTATION_PROFILES_FOR_FULL_SUPPORT_AFTER_OPERATOR_ATTRIBUTION",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "NO_PRE_V0428_FULL_SUPPORT_PROFILE_GENERIC_OPERATORS_DISTRIBUTED_EXISTING_RATE_ANCHORS_AVAILABLE",
+      "source_doc": "docs/迭代/v0.431_existing_generic_birth_mutation_profiles_full_support_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "findings": {
+        "modules_scanned": 39,
+        "pre_v0428_full_support_profile_count": 0,
+        "v0428_stress_full_support": true,
+        "ecological_anchor": 0.01,
+        "standing_anchor": 0.75,
+        "field_anchor": 0.65,
+        "eligibility_anchor": 0.5,
+        "new_rate_needed": false,
+        "source_specific_profile_needed": false,
+        "broad_support_candidate_modules": 10,
+        "lexical_counterexample_candidates": 1,
+        "indirect_full_support_counterexample_found": false,
+        "support_matrix_sha256": "f3be045a0c9f3e634ca24b253ad295c76ece1bc63cbb5d3a2b1bfdfe77682a0b",
+        "support_matrix_file_sha256": "9996a43247fcc4f31bbf980b1f159ebfe81879060b9565571417407cd4a130f0"
+      },
+      "artifacts": [
+        "docs/迭代/v0.431_existing_generic_birth_mutation_profiles_full_support_source-first审查.md",
+        "studies/d1z_subject_vm_source_recall_match_query_lineage_generic_birth_mutation_supply_v1/existing_profile_support_matrix.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-DE-NOVO-GENERIC-BIRTH-OPERATOR-ATTRIBUTION-REVIEW"
+      ],
+      "claim_boundary": "Source/config review only; no new mutation supply, world outcome, fitness or Selection result."
     }
   ]
 }

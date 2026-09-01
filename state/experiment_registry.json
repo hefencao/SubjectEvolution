@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_SOURCE_RECALL_MATCH_DE_NOVO_GENERIC_BIRTH_OPERATOR_ATTRIBUTION",
+  "active_experiment_id": "REVIEW_EXISTING_GENERIC_BIRTH_MUTATION_PROFILES_FOR_FULL_SUPPORT_AFTER_OPERATOR_ATTRIBUTION",
   "next_experiment_ids": [
-    "REVIEW_EXISTING_GENERIC_BIRTH_MUTATION_PROFILES_FOR_FULL_SUPPORT_AFTER_OPERATOR_ATTRIBUTION"
+    "PREREGISTER_GENERIC_FULL_SUPPORT_BIRTH_MUTATION_INTENSITY_ANCHOR_SUPPLY_AUDIT"
   ],
   "experiments": [
     {
@@ -23959,12 +23959,12 @@
     {
       "id": "REVIEW_EXISTING_GENERIC_BIRTH_MUTATION_PROFILES_FOR_FULL_SUPPORT_AFTER_OPERATOR_ATTRIBUTION",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIM_EXISTING_GENERIC_MUTATION_PROFILE_FULL_SUPPORT_REVIEW",
+      "status": "COMPLETE_ZERO_SIM_NO_PREEXISTING_FULL_SUPPORT_PROFILE_EXISTING_RATE_ANCHORS_IDENTIFIED",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Audit already-used generic birth mutation profiles for nonzero support across the field families actually realized in v0.430 positives before inventing any new rates or sweep.",
       "parent_experiment_id": "REVIEW_SOURCE_RECALL_MATCH_DE_NOVO_GENERIC_BIRTH_OPERATOR_ATTRIBUTION",
-      "source_doc": "docs/迭代/v0.430_source_recall_match_de_novo_generic_birth_operator_attribution_source-first审查.md",
+      "source_doc": "docs/迭代/v0.431_existing_generic_birth_mutation_profiles_full_support_source-first审查.md",
       "stop_conditions": [
         "Simulation and Simulation.step remain zero.",
         "Inventory existing repository mutation profiles before choosing new probabilities.",
@@ -23986,13 +23986,76 @@
           "node_or_edge_eligibility"
         ],
         "selection_qualification": false,
+        "V7_authorized": false,
+        "repository_evolution_config_modules_scanned": 39,
+        "support_matrix_path": "studies/d1z_subject_vm_source_recall_match_query_lineage_generic_birth_mutation_supply_v1/existing_profile_support_matrix.json",
+        "support_matrix_sha256": "f3be045a0c9f3e634ca24b253ad295c76ece1bc63cbb5d3a2b1bfdfe77682a0b",
+        "support_matrix_file_sha256": "9996a43247fcc4f31bbf980b1f159ebfe81879060b9565571417407cd4a130f0",
+        "pre_v0428_full_support_profile_count": 0,
+        "v0428_operator_stress_full_support": true,
+        "ecological_birth_intensity_anchor": 0.01,
+        "standing_birth_intensity_anchor": 0.75,
+        "operator_ceiling_already_tested": 1.0,
+        "generic_field_probability_anchor": 0.65,
+        "eligibility_field_probability_anchor": 0.5,
+        "next_p0": "PREREGISTER_GENERIC_FULL_SUPPORT_BIRTH_MUTATION_INTENSITY_ANCHOR_SUPPLY_AUDIT",
+        "broad_support_candidate_module_count": 10,
+        "lexical_full_support_counterexample_candidate_count": 1,
+        "indirect_input_capable_base_plus_plasticity_counterexample_found": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-DE-NOVO-GENERIC-BIRTH-OPERATOR-ATTRIBUTION-REVIEW",
+        "EVID-SUBJECT-NN-EXISTING-GENERIC-BIRTH-MUTATION-PROFILE-FULL-SUPPORT-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "No pre-v0.428 ordinary profile has nonzero birth support across the union of input, output/edge topology, feedback ingress, modulation and eligibility field families. A 39-module experiment-config scan narrowed to 10 broad candidates; the only lexical node-input+feedback+plasticity counterexample candidate (catalytic F1) resolves to node_input/output/modulation=0 in its final standing/ecological dataclasses. Necessary generic operators exist across separate qualified profiles. Reuse existing 0.01 ecological and 0.75 standing birth-intensity anchors in a fresh full-support field-union prereg; 1.0 remains the already-tested operator ceiling.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_GENERIC_FULL_SUPPORT_BIRTH_MUTATION_INTENSITY_ANCHOR_SUPPLY_AUDIT"
+      ]
+    },
+    {
+      "id": "PREREGISTER_GENERIC_FULL_SUPPORT_BIRTH_MUTATION_INTENSITY_ANCHOR_SUPPLY_AUDIT",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_FRESH_GENERIC_FULL_SUPPORT_INTENSITY_ANCHOR_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze a fresh paired zero-Simulation supply audit for a generic full-support field-union profile at existing project ecological=0.01 and standing=0.75 owner birth-intensity anchors.",
+      "parent_experiment_id": "REVIEW_EXISTING_GENERIC_BIRTH_MUTATION_PROFILES_FOR_FULL_SUPPORT_AFTER_OPERATOR_ATTRIBUTION",
+      "source_doc": "docs/迭代/v0.431_existing_generic_birth_mutation_profiles_full_support_source-first审查.md",
+      "stop_conditions": [
+        "Preregister before any new fresh parent supply is read.",
+        "Use only existing generic field families and existing 0.01/0.75 project rate anchors; no outcome-tuned new probabilities.",
+        "Pair the same parent/child identities across intensity profiles.",
+        "Freeze parent seeds, child identities, child budget, field probabilities, classifier and no-widening rule before execution.",
+        "Simulation/Simulation.step remain zero.",
+        "No trace-port/source-specific motif/latent ownership/Selection/V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_target_created": false,
+        "profiles": [
+          "ecological-full-support",
+          "standing-full-support"
+        ],
+        "owner_birth_probability_by_profile": {
+          "ecological-full-support": 0.01,
+          "standing-full-support": 0.75
+        },
+        "topology_ingress_modulation_field_probability": 0.65,
+        "eligibility_field_probability": 0.5,
+        "paired_child_identity_across_profiles": true,
+        "operator_ceiling_1p0_already_tested": true,
+        "new_probability_choice_allowed": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-DE-NOVO-GENERIC-BIRTH-OPERATOR-ATTRIBUTION-REVIEW"
+        "EVID-SUBJECT-NN-EXISTING-GENERIC-BIRTH-MUTATION-PROFILE-FULL-SUPPORT-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first inventory of existing generic birth mutation profiles.",
+      "result_summary": "Pending fresh preregistration; no new parent/child supply read.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
