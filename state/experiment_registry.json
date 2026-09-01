@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_SUBJECT_HORIZONTAL_EXCHANGE_EMERGENCE_PRIORITY_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_CROSS_PARENT_RECOMBINATION_MINIMAL_ABI_PROBE_AND_ANCESTRY_ADMISSION",
   "next_experiment_ids": [
-    "REVIEW_CROSS_PARENT_RECOMBINATION_MINIMAL_ABI_PROBE_AND_ANCESTRY_ADMISSION"
+    "ENGINEER_GENERIC_FIXED_LOCUS_TWO_PARENT_RECOMBINATION_KERNEL_AND_COMPILER"
   ],
   "experiments": [
     {
@@ -27357,12 +27357,12 @@
     {
       "id": "REVIEW_CROSS_PARENT_RECOMBINATION_MINIMAL_ABI_PROBE_AND_ANCESTRY_ADMISSION",
       "type": "MECHANISM_ADMISSION_REVIEW",
-      "status": "PENDING_ZERO_SIM_CROSS_PARENT_HEREDITY_ABI_PROBE_ANCESTRY_REVIEW",
+      "status": "COMPLETE_FIXED_LOCUS_HOMOLOGY_BRIDGE_ADMITTED_WHOLE_ALLELE_RECOMBINATION_ENGINEERING_NEXT",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Determine the smallest role-neutral two-parent heredity/recombination contract that can combine generic hereditary material without assuming node-array positional homology, while preserving ancestry, edge validity, parent symmetry, newborn reset and default-off parity.",
       "parent_experiment_id": "REVIEW_SUBJECT_HORIZONTAL_EXCHANGE_EMERGENCE_PRIORITY_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md",
+      "source_doc": "docs/迭代/v0.467_cross_parent_recombination_minimal_abi_probe_ancestry_source-first审查.md",
       "stop_conditions": [
         "Zero Simulation/world/fitness/Selection and no fresh supply.",
         "No runtime implementation until gene/locus correspondence and ancestry contracts are frozen.",
@@ -27383,14 +27383,98 @@
         "probe_contract_required": true,
         "runtime_mechanism_admitted": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "runtime_changes": 0,
+        "fixed_locus_v1_admissible": true,
+        "whole_node_allele_required": true,
+        "whole_edge_allele_required": true,
+        "mechanical_compatibility_compiler_required": true,
+        "recombination_load_accounting_required": true,
+        "legacy_lineage_selection_blocked_until_ancestry_aware": true,
+        "design_admitted_for_engineering": true,
+        "natural_two_parent_reproduction_admitted": false,
+        "review_path": "studies/d1z_subject_vm_cross_parent_recombination_minimal_abi_probe_ancestry_review_v1/review.json",
+        "review_canonical_sha256": "b610d47f3be74e962634dfdc9cf90e99aecd54f193d18f1611b7ed400532755b",
+        "review_file_sha256": "7f7656a5f6a08c8ecfd358f3a6bac44fe510e6bb91c66c6ecbd72d22d8e6facc"
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW",
-        "EVID-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW"
+        "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation admission review only. It may admit a later default-off component design, but no two-parent runtime, mate selection, ecological experiment or Selection claim exists yet.",
+      "result_summary": "Same-config fixed node/edge structural IDs are admitted as a bounded role-neutral hereditary-locus bridge. First recombination design chooses one parental allele per fixed entity-genotype locus and one whole parental structural allele per node/edge locus, with canonical parent symmetry, no semantic grouping and a config-only mechanical compatibility compiler whose neutralizations are explicit recombination load. Runtime two-parent birth, mate choice, ancestry-aware Selection and ecology remain unimplemented.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "ENGINEER_GENERIC_FIXED_LOCUS_TWO_PARENT_RECOMBINATION_KERNEL_AND_COMPILER"
+      ]
+    },
+    {
+      "id": "ENGINEER_GENERIC_FIXED_LOCUS_TWO_PARENT_RECOMBINATION_KERNEL_AND_COMPILER",
+      "type": "ENGINEERING",
+      "status": "PENDING_DEFAULT_OFF_FIXED_LOCUS_TWO_PARENT_RECOMBINATION_KERNEL_COMPILER_ENGINEERING",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "new_mechanism": true,
+      "purpose": "Implement the design-admitted same-config fixed-locus two-parent recombination primitive as a default-off pure hereditary component: canonical parentage/provenance, fixed-locus parental origin masks, whole-node/whole-edge allele composition, mechanical compatibility compilation and recombination-load accounting, without Simulation mate acquisition or ecology.",
+      "parent_experiment_id": "REVIEW_CROSS_PARENT_RECOMBINATION_MINIMAL_ABI_PROBE_AND_ANCESTRY_ADMISSION",
+      "source_doc": "docs/迭代/v0.467_cross_parent_recombination_minimal_abi_probe_ancestry_source-first审查.md",
+      "stop_conditions": [
+        "No Simulation/world/fitness/Selection or natural mate acquisition in E1.",
+        "No BirthRequestPlan/BirthAllocation integration in E1; that is E2 after component support.",
+        "Parent caller order must be exact-symmetric after canonicalization.",
+        "No query/source-recall/Goal/correct Action/fitness or hand-selected useful locus may influence parental origin or compatibility repair.",
+        "No field-wise or contiguous-position crossover.",
+        "No acquired dynamic/learned/eligibility state inheritance.",
+        "Mechanical incompatibility neutralization must be explicit and accounted; no retry-until-valid.",
+        "Cross-config/schema parent pairing must fail closed.",
+        "Shared-runtime/default-off component requires focused tests and bounded FULL before commit."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
+        "engineering_version_from": "0.272.0",
+        "engineering_version_to": "0.273.0",
+        "component_schema": "generic-fixed-locus-two-parent-recombination-v1",
+        "default_enabled": false,
+        "same_config_only": true,
+        "entity_genotype_whole_scalar_allele": true,
+        "subject_vm_whole_node_allele": true,
+        "subject_vm_whole_edge_allele": true,
+        "node_edge_origin_masks_independent": true,
+        "parent_origin_probability": 0.5,
+        "canonical_parent_pair_required": true,
+        "mechanical_compatibility_compiler_required": true,
+        "recombination_load_accounting_required": true,
+        "birth_abi_integration": false,
+        "natural_mate_choice": false,
+        "natural_reproduction_cost": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "full_validation_required": true
+      },
+      "mechanism_admission": {
+        "mechanism_kind": "two_parent_fixed_locus_recombination",
+        "source_specific": false,
+        "query_specific": false,
+        "fitness_conditioned": false,
+        "new_semantic_owner": false,
+        "variable_length_genome": false,
+        "gene_duplication": false,
+        "evolvable_linkage": false,
+        "natural_mate_selection": false,
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ECOLOGICAL-BRIDGE-OPPORTUNITY-RESULT",
+          "EVID-SUBJECT-NN-PRODUCTION-F1-INTERVENTION-DEBT-SUBSTRATE-GRADIENT-SCALE-REVIEW",
+          "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW"
+        ],
+        "generalization_basis": "Single-parent heredity is a task-independent search-geometry restriction: it cannot directly combine already-existing hereditary alleles from different lineages. The admitted bridge uses only config-scoped stable loci and role-neutral parent-origin draws.",
+        "semantic_labels_used": false,
+        "existing_mechanisms_inadequate_reason": "Current single-parent entity-genotype and SubjectVM inheritance can preserve and mutate one lineage only. Existing NGLK changes within-birth node-local host covariance but still has one parent; mutation-rate, generation or population scaling can only wait for one lineage to rediscover another lineage's partial hereditary structure by mutation. No existing production mechanism can directly combine two independently existing parental allele bundles while preserving both as exact provenance. The target-scale p=0.01 ecological bridge audit remained zero despite healthy mutation activity, and v0.465 quantified that blind clonal scale expansion is impractical even for an optimistic necessary event. This inadequacy is generic and does not depend on query/source/Goal semantics."
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending E1 engineering only. The component is not connected to Simulation births yet and therefore cannot create natural recombinant offspring or any Selection claim.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

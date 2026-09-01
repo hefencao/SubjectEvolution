@@ -1331,11 +1331,11 @@
         "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION-REPLICATION",
         "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW"
       ],
-      "emergence_role": "Vertical within-lineage hereditary channel only. It preserves formed bundles but cannot directly combine partial structures discovered in different lineages.",
+      "emergence_role": "Current production fallback/default heredity. v0.467 admits a same-config fixed-locus two-parent recombination bridge for engineering, but no runtime two-parent path exists yet.",
       "limits": [
-        "No cross-parent recombination or second-parent ancestry",
-        "Does not imply recombination would improve fitness",
-        "Raw node/edge array index is not an admitted cross-parent gene-homology rule"
+        "No cross-parent recombination exists in current runtime",
+        "A same-config fixed-locus two-parent recombination bridge is design-admitted but not implemented",
+        "Legacy lineage_id remains single-parent and is not sufficient for future two-parent genetic ancestry"
       ]
     },
     {
@@ -1382,6 +1382,30 @@
         "Must account for corruption/staleness/source provenance and later calibration",
         "Must account for sender/receiver/storage/attention/routing/verification costs",
         "Must not create a second cognition network, teacher/value owner, or correct-query shortcut"
+      ]
+    },
+    {
+      "id": "CAP-SUBJECT-HEREDITY-TWO-PARENT-FIXED-LOCUS-RECOMBINATION",
+      "status": "DESIGN_ADMITTED_ENGINEERING_NOT_IMPLEMENTED",
+      "maturity_level": "L0_ADMITTED_DESIGN",
+      "claim": "For parents with the same SubjectVM schema/config/capacity/region layout, the current globally templated node_id/edge_id structural identities are admitted as a bounded role-neutral hereditary-locus bridge. The first design recombines fixed scalar genotype loci and whole SubjectVM node/edge structural alleles with symmetric parental provenance, then applies a config-only mechanical compatibility compiler before ordinary mutation.",
+      "source_docs": [
+        "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
+        "docs/迭代/v0.467_cross_parent_recombination_minimal_abi_probe_ancestry_source-first审查.md",
+        "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md"
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW",
+        "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW",
+        "EVID-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW"
+      ],
+      "emergence_role": "Planned horizontal genetic-composition primitive to remove the categorical single-lineage combination barrier without task-semantic crossover or a full variable-length genome migration.",
+      "limits": [
+        "Design only; no runtime mechanism, natural mate acquisition or ecological Selection yet",
+        "Same-config fixed loci are a bridge, not variable-length genome/gene-duplication homology",
+        "Whole-node/whole-edge allele only; field-wise, semantic and numeric-adjacency crossover are not admitted",
+        "Mechanical compatibility neutralization must be explicit recombination load, not hidden retry/repair",
+        "Legacy lineage-based Selection is blocked under recombination until two-parent ancestry is represented and measured"
       ]
     }
   ]

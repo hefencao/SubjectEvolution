@@ -1,0 +1,157 @@
+{
+  "V7_authorized": false,
+  "admitted_design": {
+    "default_off_single_parent_exact_parity": true,
+    "dynamic_state_inherited": false,
+    "eligibility_state_inherited": false,
+    "entity_genotype": "for each fixed scalar gene locus choose exactly one parental allele; no averaging",
+    "genetic_parent_set": "two distinct live parents with canonical order by stable entity id; physical reproduction initiator remains a separate concept",
+    "learned_delta_inherited": false,
+    "node_edge_origin_masks_independent": true,
+    "origin_rng": "counter-based child identity + canonical parent pair + dedicated RECO namespaces; no world/outcome/fitness/content",
+    "parent_origin_probability": 0.5,
+    "recombination_before_birth_mutation": true,
+    "schema": "generic-fixed-locus-two-parent-recombination-v1",
+    "status": "DESIGN_ADMITTED_ENGINEERING_KERNEL_NEXT",
+    "subject_vm_edge": "for each edge locus choose one whole edge structural allele from one parent including source/target locus references; child edge_id remains config template",
+    "subject_vm_node": "for each node locus choose one whole node structural allele from one parent; child node_id remains config template"
+  },
+  "alternatives": {
+    "direct_fieldwise_array_crossover": "REJECT breaks within-node gene bundles and creates excessive designer-independent epistasis destruction",
+    "fixed_locus_whole_allele_bridge": "ADMIT bounded, versioned, same-config bridge compatible with later gene duplication/evolvable linkage",
+    "full_variable_length_genome_gene_lineage_compiler_first": "DEFER long-term cleaner but unnecessary to remove current single-parent barrier; would stall current line",
+    "raw_contiguous_one_point_locus_crossover": "DEFER locus numeric adjacency has no established biological/graph meaning",
+    "semantic_subgraph_or_query_motif_crossover": "REJECT task/phenotype shortcut"
+  },
+  "canonical_sha256": "b610d47f3be74e962634dfdc9cf90e99aecd54f193d18f1611b7ed400532755b",
+  "cost_review": {
+    "E1_compute_cost": "O(genotype_loci + node_loci + edge_loci) per recombinant birth plus bounded compatibility normalization; birth-time only, no tick hot-path cost",
+    "cost_components": [
+      "second-parent acquisition/search",
+      "second-parent fertility/energy contribution",
+      "recombination/development compute",
+      "compatibility neutralization/recombination load"
+    ],
+    "do_not_make_recombination_free_in_natural_ecology": true,
+    "future_physical_cost_required_before_ecology": true
+  },
+  "design_admitted_for_engineering": true,
+  "developmental_compatibility_compiler": {
+    "forbidden_reads": [
+      "world state",
+      "fitness",
+      "parent performance",
+      "query/source-recall/Goal labels",
+      "correct Action",
+      "assessor/probe result"
+    ],
+    "mechanical_rules": [
+      "neutralize nodes beyond configured max_expressed_nodes by identity-derived role-neutral priority and disable incident edges",
+      "disable edges whose endpoints are invalid/unexpressed or whose zero-delay phase ordering is invalid",
+      "neutralize edges beyond configured max_expressed_edges by identity-derived role-neutral priority",
+      "enforce config-wide per-family active-path bounds (recall/feedback/signal/target/prediction) by family-specific role-neutral priority",
+      "preserve local node-level invariants by copying whole node alleles rather than individual fields",
+      "final validate_internal must pass or the component fails closed"
+    ],
+    "must_account_as_recombination_load": [
+      "neutralized_nodes",
+      "neutralized_edges",
+      "neutralized_family_paths",
+      "invalid_child_failures"
+    ],
+    "reads_only": [
+      "recombined heritable structural alleles",
+      "active SubjectVM config bounds",
+      "child stable identity / recombination namespaces"
+    ],
+    "required": true,
+    "semantic_repair": false,
+    "silent_retry_until_valid": false
+  },
+  "engineering_sequence": {
+    "E1_next": "ENGINEER_GENERIC_FIXED_LOCUS_TWO_PARENT_RECOMBINATION_KERNEL_AND_COMPILER",
+    "E1_scope": "pure/default-off parentage + origin-mask + fixed-locus recombination + compatibility compiler/provenance; no Simulation mate acquisition and no ecology",
+    "E2_after_E1": "INTEGRATE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_INTO_BIRTH_ABI",
+    "E2_scope": "wire optional genetic parentage into birth/checkpoint/SubjectGraph ancestry while preserving one-parent exact path",
+    "E3_after_ancestry_and_cost_review": "PREREGISTER_NATURAL_COPARENT_ACQUISITION_AND_REPRODUCTION_COST",
+    "knowledge_integration_interleaving": "P2 remains high priority; do not couple knowledge propagation into E1/E2"
+  },
+  "fresh_supply_runs": 0,
+  "homology_verdict": {
+    "bridge_not_final_genome": true,
+    "fixed_locus_v1_admissible": true,
+    "not_claimed": [
+      "variable-length genome homology",
+      "gene duplication ancestry",
+      "evolvable linkage",
+      "semantic module correspondence"
+    ],
+    "reasoning": [
+      "Every entity receives the same config-scoped node_id=1..N and edge_id=1..M templates before inheritance.",
+      "Single-parent structural inheritance already treats each fixed locus as the correspondence point for all heritable structural fields.",
+      "The active genome authority already defines NodeGene/EdgeGene as stable structural identity plus these generic fields and explicitly places recombination before developmental graph decode.",
+      "Locus identity has no task/Goal/query/function semantics; phenotype role emerges from fields, connectivity, dynamics and learning."
+    ],
+    "scope": "same SubjectVM schema/config/capacity/region layout only"
+  },
+  "mutation_contract": {
+    "default_off_single_parent_mutation_stream_byte_exact_required": true,
+    "entity_genotype_existing_child_id_mutation_can_follow_recombined_base": true,
+    "subject_vm_single_parent_identity_seed_not_valid_for_symmetric_two_parent_mode": true,
+    "two_parent_subject_vm_mutation_seed_must_use_canonical_parent_pair": true
+  },
+  "natural_two_parent_reproduction_admitted": false,
+  "parentage_and_ancestry": {
+    "birth_request_physical_initiator_must_remain_separate_from_genetic_parent_set": true,
+    "canonical_parent_swap_exact": true,
+    "dual_parent_energy_fertility_cost_deferred": true,
+    "genetic_parentage_plan_required": true,
+    "legacy_lineage_id_not_sufficient_for_genetic_ancestry": true,
+    "lineage_based_selection_under_recombination_blocked_until_ancestry_aware": true,
+    "natural_mate_choice_deferred": true,
+    "two_parent_ancestry_sidecar_or_graph_edges_required_before_ecological_selection": true
+  },
+  "probe_contract": {
+    "forbidden": [
+      "query",
+      "source-recall",
+      "port20",
+      "Goal",
+      "correct Action",
+      "fitness outcome",
+      "hand-selected useful node/edge loci"
+    ],
+    "no_world_required": true,
+    "required": [
+      "caller parent-order swap exactness",
+      "same-parent/identical-parent exact inheritance",
+      "per-locus parental provenance",
+      "both-parent contribution in deterministic identity panel",
+      "whole-node allele integrity",
+      "whole-edge allele integrity",
+      "mechanical normalization accounting",
+      "cross-config fail-closed",
+      "newborn dynamic/learned/eligibility exact reset",
+      "clone/checkpoint repeatability",
+      "default-off byte-exact single-parent parity"
+    ]
+  },
+  "runtime_changes": 0,
+  "runtime_mechanism_admitted": false,
+  "schema": "se-subject-vm-cross-parent-recombination-minimal-abi-probe-ancestry-review-v1",
+  "selection_qualification": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_facts": {
+    "birth_request_parent_count": 1,
+    "current_inheritance_fixed_locus_copy": true,
+    "current_subject_vm_mutation_seed_single_parent": true,
+    "edge_id_in_structural_array_names": false,
+    "edge_locus_template_global_per_config": true,
+    "entity_genotype_fixed_scalar_loci": true,
+    "legacy_lineage_single_parent_partition": true,
+    "node_id_in_structural_array_names": false,
+    "node_locus_template_global_per_config": true,
+    "second_parent_abi_present": false
+  }
+}

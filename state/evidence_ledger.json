@@ -11390,6 +11390,55 @@
         "EVID-KNOW-CONTROL-01-DEVELOPMENT"
       ],
       "claim_boundary": "Zero-Simulation capability/source synthesis. It identifies single-parent heredity as a general production search-geometry restriction and structured knowledge flow as a partially implemented long-term horizontal capability; it does not prove recombination fitness benefit, admit a two-parent runtime, qualify unified knowledge evolution, or authorize Selection/V7."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW",
+      "experiment_id": "REVIEW_CROSS_PARENT_RECOMBINATION_MINIMAL_ABI_PROBE_AND_ANCESTRY_ADMISSION",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "SAME_CONFIG_FIXED_LOCUS_HOMOLOGY_BRIDGE_ADMITTED_WHOLE_ALLELE_RECOMBINATION_ENGINEERING_NEXT",
+      "source_doc": "docs/迭代/v0.467_cross_parent_recombination_minimal_abi_probe_ancestry_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "second_parent_abi_present": false,
+        "fixed_locus_v1_admissible": true,
+        "homology_scope": "same SubjectVM schema/config/capacity/region layout only",
+        "entity_genotype_recombination": "one parental allele per fixed scalar locus no averaging",
+        "node_recombination": "one whole node structural allele per fixed node locus",
+        "edge_recombination": "one whole edge structural allele per fixed edge locus",
+        "parent_origin_probability": 0.5,
+        "node_edge_origin_masks_independent": true,
+        "mechanical_compatibility_compiler_required": true,
+        "silent_retry_until_valid": false,
+        "semantic_repair": false,
+        "recombination_load_accounting_required": true,
+        "legacy_lineage_sufficient_for_two_parent_ancestry": false,
+        "lineage_selection_blocked_until_ancestry_aware": true,
+        "natural_mate_choice_admitted": false,
+        "next_engineering": "ENGINEER_GENERIC_FIXED_LOCUS_TWO_PARENT_RECOMBINATION_KERNEL_AND_COMPILER",
+        "design_admitted_for_engineering": true,
+        "runtime_mechanism_admitted": false,
+        "natural_two_parent_reproduction_admitted": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "review_canonical_sha256": "b610d47f3be74e962634dfdc9cf90e99aecd54f193d18f1611b7ed400532755b",
+        "review_file_sha256": "7f7656a5f6a08c8ecfd358f3a6bac44fe510e6bb91c66c6ecbd72d22d8e6facc"
+      },
+      "artifacts": [
+        "docs/迭代/v0.467_cross_parent_recombination_minimal_abi_probe_ancestry_source-first审查.md",
+        "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
+        "studies/d1z_subject_vm_cross_parent_recombination_minimal_abi_probe_ancestry_review_v1/README.md",
+        "studies/d1z_subject_vm_cross_parent_recombination_minimal_abi_probe_ancestry_review_v1/run_review.py",
+        "studies/d1z_subject_vm_cross_parent_recombination_minimal_abi_probe_ancestry_review_v1/review.json",
+        "studies/d1z_subject_vm_cross_parent_recombination_minimal_abi_probe_ancestry_review_v1/test_contract.py",
+        "state/capability_registry.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW",
+        "EVID-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW"
+      ],
+      "claim_boundary": "Zero-Simulation source/design admission only. It justifies same-config fixed structural loci as a bounded role-neutral recombination bridge and freezes whole-allele/mechanical-compiler/provenance requirements; no runtime second parent, mate selection, fitness effect, Selection or V7 is qualified."
     }
   ]
 }

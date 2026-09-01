@@ -4805,6 +4805,18 @@
         "EVID-KNOW-CONTROL-01-DEVELOPMENT"
       ],
       "next_p0": "REVIEW_CROSS_PARENT_RECOMBINATION_MINIMAL_ABI_PROBE_AND_ANCESTRY_ADMISSION"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW",
+      "experiment_id": "REVIEW_CROSS_PARENT_RECOMBINATION_MINIMAL_ABI_PROBE_AND_ANCESTRY_ADMISSION",
+      "status": "ADMIT_FIXED_LOCUS_TWO_PARENT_RECOMBINATION_BRIDGE_ENGINEERING_KERNEL_NEXT_NATURAL_MATING_HOLD",
+      "source_doc": "docs/迭代/v0.467_cross_parent_recombination_minimal_abi_probe_ancestry_source-first审查.md",
+      "decision": "Admit a bounded same-config fixed-locus two-parent recombination bridge for engineering. Treat current config-scoped node_id/edge_id templates as role-neutral hereditary loci because they are globally instantiated, already define single-parent structural correspondence, and match the active NodeGene/EdgeGene genome authority. Recombine fixed entity genotype scalar loci and whole SubjectVM node/edge structural alleles with canonical parent-pair symmetry and independent origin masks; do not use field-wise, semantic or numeric-adjacency crossover. Require a config-only deterministic compatibility compiler and explicit recombination-load accounting; never retry masks until valid. First implement a default-off pure kernel/compiler with provenance and probes only. Birth ABI/ancestry is E2; natural mate acquisition, dual-parent physical costs and Selection are later. Legacy lineage-based Selection remains blocked under recombination until ancestry-aware metrics exist.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW",
+        "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW"
+      ],
+      "next_p0": "ENGINEER_GENERIC_FIXED_LOCUS_TWO_PARENT_RECOMBINATION_KERNEL_AND_COMPILER"
     }
   ]
 }

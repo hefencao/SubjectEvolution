@@ -198,9 +198,27 @@ newborn 必须从 genotype 重新形成 phenotype；不得把亲代运行时的�
 
 只作为本地独立项目的工程思想参考，不作为 SubjectEvolution 科学证据，也不共享其项目状态。可借原则只有 stable identity / runtime handle 分离、role / morphology 正交和 compiled execution；FunctionalDomain、shared/routed、固定 K 等概念不得直接成为 SubjectEvolution genotype 语义。
 
-## 10. 当前治理状态
 
-- Genome / developmental ownership：**ARCHITECTURE HYPOTHESIS / NOT IMPLEMENTED**；
+## 10. 当前准入的第一 bridge：same-config fixed-locus two-parent recombination
+
+当前 source-first mechanism-admission 已确认：当前 production 的 single-parent clonal heredity 是一般 search-geometry restriction，而 `SubjectVMStorage` 已在所有同-config实体上使用固定 `node_id=1..N / edge_id=1..M` structural identity template；当前 single-parent inheritance 也一直按这些 loci 复制 structural fields。
+
+因此，**第一版 genome bridge 允许把这些 config-scoped stable structural IDs解释为 role-neutral hereditary loci**，在同 schema/config/capacity/region layout 的两个 parent之间选择完整 `NodeGene` / `EdgeGene` allele。该 bridge：
+
+- 不把 locus ID解释为认知角色；
+- node allele必须整组继承，禁止逐field crossover；
+- edge allele必须整组继承，source/target继续引用stable node loci；
+- node / edge parental-origin默认独立，不预装模块linkage；
+- recombination后由只读child genotype/config bounds的deterministic birth compatibility compiler处理机械冲突，并显式记录recombination load；
+- acquired learned delta、eligibility、runtime state仍不遗传；
+- parent pair交换必须保持遗传结果exact；
+- same-config fixed loci只是阶段性bridge，不资格化variable-length genome、gene duplication或evolvable linkage。
+
+工程按三层分开：先做default-off recombination kernel/compiler；再接入optional two-parent genetic parentage与ancestry；最后才讨论natural mate acquisition、双亲物理成本与Selection。不得把这三层合并成一个“有性繁殖实验”。
+
+## 11. 当前治理状态
+
+- Genome / developmental ownership：整体仍为 **ARCHITECTURE HYPOTHESIS / NOT IMPLEMENTED**；其中 same-config fixed-locus two-parent recombination bridge 已完成设计准入，但 runtime 尚未实现；
 - birth-time latent ownership：只进入长期 graph architecture 对齐，**尚未 mechanism-admitted**；
 - fully dynamic lifetime ownership：在 graph alignment 中保留完整长期设计，**当前明确不实现**；
 - Selection 的近期 scientific next action 只由 active machine state 与 fresh evidence 决定；本架构文件不能替代实验准入、结果或下一实验决策。

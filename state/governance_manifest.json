@@ -68,16 +68,16 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "REVIEW_SUBJECT_HORIZONTAL_EXCHANGE_EMERGENCE_PRIORITY_SOURCE_FIRST",
-    "status": "COMPLETE_HORIZONTAL_EXCHANGE_CAPABILITY_LEVELS_SINGLE_PARENT_FIRST_CLASS_BOTTLENECK_RECOMBINATION_REVIEW_NEXT",
-    "purpose": "Classify existing capabilities by maturity and separate horizontal genetic exchange from horizontal structured-information exchange before choosing the next mechanism-admission order.",
-    "next_p0": "REVIEW_CROSS_PARENT_RECOMBINATION_MINIMAL_ABI_PROBE_AND_ANCESTRY_ADMISSION"
+    "id": "REVIEW_CROSS_PARENT_RECOMBINATION_MINIMAL_ABI_PROBE_AND_ANCESTRY_ADMISSION",
+    "status": "COMPLETE_FIXED_LOCUS_HOMOLOGY_BRIDGE_ADMITTED_WHOLE_ALLELE_RECOMBINATION_ENGINEERING_NEXT",
+    "purpose": "Resolve the minimal cross-parent homology/recombination/probe/ancestry contract without introducing natural mating or semantic crossover.",
+    "next_p0": "ENGINEER_GENERIC_FIXED_LOCUS_TWO_PARENT_RECOMBINATION_KERNEL_AND_COMPILER"
   },
-  "active_experiment_id": "REVIEW_SUBJECT_HORIZONTAL_EXCHANGE_EMERGENCE_PRIORITY_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_CROSS_PARENT_RECOMBINATION_MINIMAL_ABI_PROBE_AND_ANCESTRY_ADMISSION",
   "next_experiment_ids": [
-    "REVIEW_CROSS_PARENT_RECOMBINATION_MINIMAL_ABI_PROBE_AND_ANCESTRY_ADMISSION"
+    "ENGINEER_GENERIC_FIXED_LOCUS_TWO_PARENT_RECOMBINATION_KERNEL_AND_COMPILER"
   ],
-  "active_iteration_source": "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.467_cross_parent_recombination_minimal_abi_probe_ancestry_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
