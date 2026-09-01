@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_STANDING_GENERIC_MUTATION_OPPORTUNITY_SUPPLY_AND_SELECTION_GATE_AFTER_IDENTITY_PRESERVED_RESET",
+  "active_experiment_id": "PREREGISTER_FRESH_GENERIC_FULL_SUPPORT_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_AUDIT",
   "next_experiment_ids": [
-    "PREREGISTER_FRESH_GENERIC_FULL_SUPPORT_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_AUDIT"
+    "EXECUTE_FRESH_GENERIC_FULL_SUPPORT_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_AUDIT"
   ],
   "experiments": [
     {
@@ -25098,12 +25098,12 @@
     {
       "id": "PREREGISTER_FRESH_GENERIC_FULL_SUPPORT_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_AUDIT",
       "type": "PREREGISTRATION",
-      "status": "PENDING_FRESH_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_PREREGISTRATION",
+      "status": "PREREGISTRATION_COMPLETE_FRESH_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_TARGET_FROZEN_EXECUTION_SEPARATE",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Preregister a fresh zero-Simulation repeated-birth structural supply audit under the exact ordinary ecological full-support profile (owner p=0.01) before any Selection experiment.",
       "parent_experiment_id": "REVIEW_STANDING_GENERIC_MUTATION_OPPORTUNITY_SUPPLY_AND_SELECTION_GATE_AFTER_IDENTITY_PRESERVED_RESET",
-      "source_doc": "docs/迭代/v0.442_standing_mutation_opportunity_supply_selection_gate_source-first审查.md",
+      "source_doc": "docs/迭代/v0.443_generic_full_support_ecological_repeated_birth_neutral_supply预注册.md",
       "stop_conditions": [
         "Freeze fresh founder/descendant identities and fixed repeated-birth budget before reading fresh structural supply.",
         "Use exact ecological-full-support existing anchors: owner p=0.01 with existing generic field/eligibility probabilities; no rate tuning.",
@@ -25115,23 +25115,129 @@
       "protocol": {
         "simulation_runs": 0,
         "simulation_step_calls": 0,
-        "fresh_target_created": false,
-        "fresh_identity_audit_complete": false,
+        "fresh_supply_runs": 0,
+        "fresh_target_created": true,
+        "fresh_identity_audit_complete": true,
+        "fresh_parent_family": "174xxx",
+        "fresh_parent_seed_range": [
+          174101,
+          174164
+        ],
+        "fresh_founder_count": 1536,
+        "trajectories_per_founder": 4,
+        "trajectory_count": 6144,
+        "replacement_generations": 3,
+        "total_fixed_births": 18432,
         "ecological_owner_birth_probability": 0.01,
         "ecological_field_probability": 0.65,
         "repeated_birth_required": true,
-        "fixed_budget_selected": false,
+        "fixed_budget_selected": true,
         "budget_selected_from_v0441_positive_rate": false,
+        "budget_selected_from_fresh_ecological_outcome": false,
         "fitness_or_selection_parent_choice": false,
         "new_probability_choice_allowed": false,
+        "all_trajectories_execute_all_generations": true,
+        "target_path": "studies/d1z_subject_vm_generic_full_support_ecological_repeated_birth_neutral_supply_v1/target.json",
+        "target_identity": "c2b352d87426098d1389554bca541a01065f182fed71f2f6bab89fe0a0598f92",
+        "target_file_sha256": "b910985180bd24ae27893e407c70de9483a7d63cacbd45f3294d9a77526ce512",
+        "source_identity_count": 17,
+        "identity_audit_head": "489e4e40",
+        "rejected_parent_families": [
+          {
+            "external_hits": [
+              171133
+            ],
+            "family": "171xxx",
+            "git_hits": []
+          },
+          {
+            "external_hits": [
+              172123,
+              172124
+            ],
+            "family": "172xxx",
+            "git_hits": []
+          },
+          {
+            "external_hits": [
+              173102
+            ],
+            "family": "173xxx",
+            "git_hits": []
+          }
+        ],
+        "descendant_entity_id_range": [
+          174200001,
+          174218432
+        ],
+        "descendant_subject_id_range": [
+          174300001,
+          174318432
+        ],
+        "prefreeze": {
+          "contract_tests_passed": 4,
+          "target_verify_passed": true,
+          "fresh_174xxx_supply_reads": 0,
+          "formal_result_root_absent": true
+        },
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_ecological_repeated_birth_neutral_supply_v1",
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_p0": "EXECUTE_FRESH_GENERIC_FULL_SUPPORT_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_AUDIT"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STANDING-MUTATION-OPPORTUNITY-SUPPLY-SELECTION-GATE-REVIEW",
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-ECOLOGICAL-REPEATED-BIRTH-NEUTRAL-SUPPLY-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Fresh 174xxx ecological repeated-birth neutral supply target frozen before any fresh structure read: 1536 founders ×4 independent trajectories ×3 generations = 6144 trajectories / 18432 births under exact ecological-full-support owner p=0.01. Selection/V7 remain HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_FRESH_GENERIC_FULL_SUPPORT_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_AUDIT"
+      ]
+    },
+    {
+      "id": "EXECUTE_FRESH_GENERIC_FULL_SUPPORT_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_AUDIT",
+      "type": "EXECUTION_UNIT",
+      "status": "PENDING_SINGLE_USE_FRESH_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_EXECUTION",
+      "evidence_class": "DEVELOPMENT_STATIC_AUDIT",
+      "new_mechanism": false,
+      "purpose": "Execute exactly once the frozen fresh 174xxx zero-Simulation ecological repeated-birth neutral structural supply panel before any Selection experiment.",
+      "parent_experiment_id": "PREREGISTER_FRESH_GENERIC_FULL_SUPPORT_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_AUDIT",
+      "source_doc": "docs/迭代/v0.443_generic_full_support_ecological_repeated_birth_neutral_supply预注册.md",
+      "stop_conditions": [
+        "Execute only after a clean v0.443 preregistration commit.",
+        "Require target/source identity exactness and result-root absence immediately before execution.",
+        "Execute all 6144 trajectories for exactly three generations (18432 births) regardless of query/downstream/joint state.",
+        "Simulation and Simulation.step remain zero; no fitness/world outcome/Selection parent choice.",
+        "No pool widening, fourth generation, run-until-positive, mutation-rate tuning, trace-retarget/source-specific mutation, latent ownership, Selection or V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "formal_supply_execution_count": 0,
+        "target_path": "studies/d1z_subject_vm_generic_full_support_ecological_repeated_birth_neutral_supply_v1/target.json",
+        "target_identity": "c2b352d87426098d1389554bca541a01065f182fed71f2f6bab89fe0a0598f92",
+        "target_file_sha256": "b910985180bd24ae27893e407c70de9483a7d63cacbd45f3294d9a77526ce512",
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_ecological_repeated_birth_neutral_supply_v1",
+        "fresh_parent_family": "174xxx",
+        "fresh_founder_count": 1536,
+        "trajectory_count": 6144,
+        "replacement_generations": 3,
+        "fixed_births": 18432,
+        "ecological_owner_birth_probability": 0.01,
+        "all_trajectories_execute_all_generations": true,
+        "fitness_or_selection_parent_choice": false,
+        "pool_widening": false,
+        "horizon_extension": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-STANDING-MUTATION-OPPORTUNITY-SUPPLY-SELECTION-GATE-REVIEW"
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-ECOLOGICAL-REPEATED-BIRTH-NEUTRAL-SUPPLY-PREREGISTRATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending fresh preregistration; no new ecological supply read.",
+      "result_summary": "Pending clean-prereg single-use execution; no fresh 174xxx structural supply read yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

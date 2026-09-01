@@ -1,0 +1,279 @@
+{
+  "V7_authorized": false,
+  "budget_authority": {
+    "branch_source": "v0.432 pre-outcome children_per_parent=4",
+    "horizon_sources": [
+      "F1 standing_variation_generations=3 source authority",
+      "v0.435 pre-v0.436 three-generation prereg"
+    ],
+    "replacement_generations": 3,
+    "selected_from_fresh_ecological_outcome": false,
+    "selected_from_v0441_positive_rate": false,
+    "source": "v0.432 pre-outcome fixed 6144 child-identity budget",
+    "trajectories_per_founder": 4,
+    "trajectory_count": 6144
+  },
+  "canonical_sha256": "c2b352d87426098d1389554bca541a01065f182fed71f2f6bab89fe0a0598f92",
+  "claim_boundary": "Fresh ordinary-ecological structural supply qualification only. A positive can qualify nonzero supply in this frozen neutral budget but not fitness enrichment or Selection; zero does not prove impossible supply and does not authorize widening, rate tuning, source-specific mutation or V7.",
+  "ecological_profile": {
+    "edge_eligibility_probability": 0.5,
+    "eligibility_disable_probability": 0.05,
+    "exact_v0432_profile_reuse": true,
+    "feedback_field_probability": 0.65,
+    "node_eligibility_probability": 0.5,
+    "outcome_or_fitness_read_by_mutation": false,
+    "owner_birth_probability": 0.01,
+    "topology_field_probability": 0.65
+  },
+  "estimands": {
+    "eligible_founder_trajectory_joint_sidecar": true,
+    "generation_joint_counts": true,
+    "minimum_positive_required": 0,
+    "no_horizon_extension": true,
+    "no_near_miss_branching": true,
+    "no_pool_widening": true,
+    "overall_first_joint_generation_counts": [
+      "1",
+      "2",
+      "3",
+      "none"
+    ],
+    "owner_mutation_counts": true,
+    "zero_result_is_not_selection_failure": true
+  },
+  "evidence_class": "PREREGISTRATION",
+  "execution_contract": {
+    "fixed_births": 18432,
+    "fresh_supply_runs_before_clean_prereg_commit": 0,
+    "result_root_absent_at_freeze": true,
+    "run_only_after_clean_prereg_commit": true,
+    "simulation_runs": 0,
+    "simulation_step_calls": 0,
+    "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_ecological_repeated_birth_neutral_supply_v1"
+  },
+  "founder_rows_per_seed": 24,
+  "fresh_founder_count": 1536,
+  "fresh_identity_audit": {
+    "audit_head": "489e4e40",
+    "descendant_entity_external_exact_token_hits": 0,
+    "descendant_entity_git_exact_token_hits": 0,
+    "descendant_entity_id_range": [
+      174200001,
+      174218432
+    ],
+    "descendant_identity_count_each": 18432,
+    "descendant_subject_external_exact_token_hits": 0,
+    "descendant_subject_git_exact_token_hits": 0,
+    "descendant_subject_id_range": [
+      174300001,
+      174318432
+    ],
+    "fresh_descendant_mutation_supply_read_during_audit": false,
+    "fresh_structure_supply_read_during_audit": false,
+    "parent_external_exact_token_hits": 0,
+    "parent_git_exact_token_hits": 0,
+    "parent_seed_count": 64,
+    "parent_seed_range": [
+      174101,
+      174164
+    ],
+    "rejected_parent_families": [
+      {
+        "external_hits": [
+          171133
+        ],
+        "family": "171xxx",
+        "git_hits": []
+      },
+      {
+        "external_hits": [
+          172123,
+          172124
+        ],
+        "family": "172xxx",
+        "git_hits": []
+      },
+      {
+        "external_hits": [
+          173102
+        ],
+        "family": "173xxx",
+        "git_hits": []
+      }
+    ],
+    "schema": "se-fresh-identity-audit-v1",
+    "search_surfaces": [
+      "Git-tracked HEAD authority",
+      "/home/unkloser/projects/SubjectEvolution-results text (*.json,*.jsonl,*.md,*.txt,*.log,*.csv)"
+    ],
+    "selected_parent_family": "174xxx",
+    "simulation_runs": 0,
+    "simulation_step_calls": 0,
+    "token_rule": "independent integer token: negative/positive alphanumeric boundaries; SHA/long-identifier substrings do not count"
+  },
+  "latent_ownership_admitted": false,
+  "lineage_contract": {
+    "all_trajectories_execute_all_generations": true,
+    "descendant_query_or_joint_status_used_for_execution": false,
+    "dynamic_or_learned_state_carried_between_static_generations": false,
+    "fitness_or_selection_parent_choice": false,
+    "founder_query_status_used_for_execution": false,
+    "four_independent_trajectories_per_founder": true,
+    "next_generation_parent_is_previous_generation_only_child": true,
+    "one_child_per_trajectory_per_generation": true,
+    "world_outcome_used_for_parent_choice": false
+  },
+  "panels": {
+    "P1": [
+      174101,
+      174102,
+      174103,
+      174104,
+      174105,
+      174106,
+      174107,
+      174108,
+      174109,
+      174110,
+      174111,
+      174112,
+      174113,
+      174114,
+      174115,
+      174116,
+      174117,
+      174118,
+      174119,
+      174120,
+      174121,
+      174122,
+      174123,
+      174124,
+      174125,
+      174126,
+      174127,
+      174128,
+      174129,
+      174130,
+      174131,
+      174132
+    ],
+    "P2": [
+      174133,
+      174134,
+      174135,
+      174136,
+      174137,
+      174138,
+      174139,
+      174140,
+      174141,
+      174142,
+      174143,
+      174144,
+      174145,
+      174146,
+      174147,
+      174148,
+      174149,
+      174150,
+      174151,
+      174152,
+      174153,
+      174154,
+      174155,
+      174156,
+      174157,
+      174158,
+      174159,
+      174160,
+      174161,
+      174162,
+      174163,
+      174164
+    ]
+  },
+  "parent_experiment_id": "REVIEW_STANDING_GENERIC_MUTATION_OPPORTUNITY_SUPPLY_AND_SELECTION_GATE_AFTER_IDENTITY_PRESERVED_RESET",
+  "question": "Under the exact ordinary ecological full-support SubjectVM mutation profile, does a fresh fixed repeated-birth neutral panel produce any query+downstream joint structural supply before Selection?",
+  "replacement_generations": 3,
+  "runtime_baseline_version": "0.269.0",
+  "runtime_schema": "se-subject-vm-runtime-v26",
+  "schema": "se-subject-vm-generic-full-support-ecological-repeated-birth-neutral-supply-target-v1",
+  "selection_qualification": false,
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.443_generic_full_support_ecological_repeated_birth_neutral_supply预注册.md",
+      "sha256": "a285e458b31502a798822bd80acbb5ec77b2c4f381ffa3d5059d9ddb68ae406d"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_ecological_repeated_birth_neutral_supply_v1/README.md",
+      "sha256": "4b4e9cd538e912939fe87392c8592708e32223451d479d9d2cc57d6e093d94f2"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_ecological_repeated_birth_neutral_supply_v1/fresh_identity_audit.json",
+      "sha256": "415f00fc4021b5eede5209cbfc67e1aad1ffa95f6371c32eb078dc344505717b"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_ecological_repeated_birth_neutral_supply_v1/study.json",
+      "sha256": "3772ba2d7fd9a00f21ed7a916d066c430fdbde848fada45713858f7821225668"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_ecological_repeated_birth_neutral_supply_v1/contract.py",
+      "sha256": "d82a613a7f402ddb2591c912b4b943ac9d8144be42b09b421e3e3be90577f2f0"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_ecological_repeated_birth_neutral_supply_v1/run_static_audit.py",
+      "sha256": "bb936619e274b17682c21149cf420b7331065130447f50bc140b9ec108105494"
+    },
+    {
+      "path": "docs/迭代/v0.442_standing_mutation_opportunity_supply_selection_gate_source-first审查.md",
+      "sha256": "19cac5c2fae1cfc4e2813d9afad5c404aebfa8ec231e4cbdc7e30b26f8d23c0a"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_standing_generation2_parent_identity_preserved_structural_reset_counterfactual_v1/posthoc_selection_gate_source_audit.json",
+      "sha256": "2c3eb112ce1269c743ac7bcb07d24cb120a41722a5b05f658558e581e32076a6"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_birth_mutation_intensity_anchor_supply_v1/contract.py",
+      "sha256": "a0723296ddce7538f083089c30d4622a774feb4860d51bdb1782bfad4a71d57f"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_birth_mutation_intensity_anchor_supply_v1/result_summary.json",
+      "sha256": "edece6db7a58bc4a48a0423118eea8e14e0103b92a08f4b52bc0774b9b1f7495"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_query_capable_static_preconditioned_mediation_v2/contract.py",
+      "sha256": "5134b203824367193bf1309cdff8ff423c8c45fa4c433f67fdbaff3ab40ed793"
+    },
+    {
+      "path": "src/se/experiments/catalytic_feedback_network_incubation_f1.py",
+      "sha256": "09d52c9a7011f42824e752cfe90a623bb3d6ff2da134fe232e28fbe98f9450e4"
+    },
+    {
+      "path": "src/se/subject_vm/lifecycle.py",
+      "sha256": "eb80881c384f1ad5b6d42ab149d834a82cfe0d14f14751c3bc3fca3bf86c8093"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "1efb74cc8da3dd134ca576b58513adfc10e0098d2942a9fcc308ed622ba17811"
+    },
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "356ab55f0bc626b6990f201547e0bb42d139c319ec048694a5e2c1cad084985c"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "40475695bc46ac6dd459a5db88669e01ffb123c65daea66badfd59f1adabbf04"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "0308d3e03254f8108dbd26c597ea2710d8dd6eed31ac7e97b80583cfdd1991b2"
+    }
+  ],
+  "source_specific_mutation_admitted": false,
+  "study_id": "SUBJECT-NN-GENERIC-FULL-SUPPORT-ECOLOGICAL-REPEATED-BIRTH-NEUTRAL-SUPPLY-V1",
+  "total_fixed_births": 18432,
+  "trace_retarget_mutation_admitted": false,
+  "trajectories_per_founder": 4,
+  "trajectory_count": 6144
+}

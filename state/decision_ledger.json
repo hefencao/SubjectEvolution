@@ -4547,6 +4547,18 @@
         "EVID-SUBJECT-NN-GENERATION2-PARENT-IDENTITY-PRESERVED-STRUCTURAL-RESET-COUNTERFACTUAL-RESULT"
       ],
       "next_p0": "PREREGISTER_FRESH_GENERIC_FULL_SUPPORT_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_AUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-GENERIC-FULL-SUPPORT-ECOLOGICAL-REPEATED-BIRTH-NEUTRAL-SUPPLY-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_FRESH_GENERIC_FULL_SUPPORT_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_AUDIT",
+      "status": "ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_TARGET_FROZEN_EXECUTION_SEPARATE_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.443_generic_full_support_ecological_repeated_birth_neutral_supply预注册.md",
+      "decision": "Freeze fresh clean 174xxx identities and the result-independent ecological repeated-birth budget: 1536 founders ×4 independent trajectories ×3 generations = 18432 births under exact ecological-full-support owner p=0.01. Execute only after clean preregistration; do not widen, extend or enter Selection/V7 from this preregistration.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-ECOLOGICAL-REPEATED-BIRTH-NEUTRAL-SUPPLY-PREREGISTRATION",
+        "EVID-SUBJECT-NN-STANDING-MUTATION-OPPORTUNITY-SUPPLY-SELECTION-GATE-REVIEW"
+      ],
+      "next_p0": "EXECUTE_FRESH_GENERIC_FULL_SUPPORT_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_AUDIT"
     }
   ]
 }

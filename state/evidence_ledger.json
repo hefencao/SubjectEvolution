@@ -10285,6 +10285,39 @@
         "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-BIRTH-MUTATION-INTENSITY-ANCHOR-SUPPLY-RESULT"
       ],
       "claim_boundary": "Zero-Simulation source/config review. Identifies the ordinary ecological supply gate before Selection; it does not add new supply, estimate ecological prevalence, qualify fitness/Selection, or admit a new mutation/selection owner."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-ECOLOGICAL-REPEATED-BIRTH-NEUTRAL-SUPPLY-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_FRESH_GENERIC_FULL_SUPPORT_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_AUDIT",
+      "evidence_class": "PREREGISTRATION",
+      "status": "FRESH_174XXX_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_TARGET_FROZEN_ZERO_FRESH_SUPPLY_READ",
+      "source_doc": "docs/迭代/v0.443_generic_full_support_ecological_repeated_birth_neutral_supply预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "target_identity": "c2b352d87426098d1389554bca541a01065f182fed71f2f6bab89fe0a0598f92",
+      "target_file_sha256": "b910985180bd24ae27893e407c70de9483a7d63cacbd45f3294d9a77526ce512",
+      "findings": {
+        "fresh_parent_family": "174xxx",
+        "fresh_parent_seed_count": 64,
+        "fresh_founder_count": 1536,
+        "trajectory_count": 6144,
+        "replacement_generations": 3,
+        "total_fixed_births": 18432,
+        "ecological_owner_birth_probability": 0.01,
+        "source_identity_count": 17,
+        "fresh_structure_supply_read_during_audit": false,
+        "fresh_descendant_mutation_supply_read_during_audit": false,
+        "target_frozen_before_fresh_supply_read": true,
+        "selection_qualification": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.443_generic_full_support_ecological_repeated_birth_neutral_supply预注册.md",
+        "studies/d1z_subject_vm_generic_full_support_ecological_repeated_birth_neutral_supply_v1/target.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-STANDING-MUTATION-OPPORTUNITY-SUPPLY-SELECTION-GATE-REVIEW"
+      ],
+      "claim_boundary": "Preregistration only. Fresh identities, exact ecological profile and fixed 18432-birth neutral budget are frozen before any 174xxx structural supply read. No prevalence/fitness/Selection/V7 claim."
     }
   ]
 }
