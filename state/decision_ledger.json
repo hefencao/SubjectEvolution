@@ -4720,6 +4720,18 @@
       ],
       "decision": "Admit only production configuration-authority integration: one production-owned unified SubjectVM capability profile must feed F1 standing, ecological births, and later exact static audit. Do not rerun fresh supply or Selection before this integration.",
       "next_p0": "ENGINEER_PRODUCTION_F1_UNIFIED_SUBJECT_VM_MUTATION_PROFILE_COMPOSITION"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-PRODUCTION-F1-UNIFIED-SUBJECT-VM-PROFILE-INTEGRATION",
+      "experiment_id": "ENGINEER_PRODUCTION_F1_UNIFIED_SUBJECT_VM_MUTATION_PROFILE_COMPOSITION",
+      "status": "ACCEPT_PRODUCTION_F1_UNIFIED_PROFILE_FULL_VALIDATED_FRESH_EXACT_STATIC_SUPPLY_PREREG_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.458_production_f1_unified_subject_vm_profile工程实现.md",
+      "decision": "Accept the production-owned unified F1 SubjectVM profile and generic bounded-microstep world-settlement ownership repair after final fingerprinted FULL. Standing/ecological mutation rates and F1 world/reproduction mechanics remain frozen. The only next P0 is a fresh exact matched-standing static supply preregistration that consumes the production profile directly; Selection/V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-PRODUCTION-F1-UNIFIED-SUBJECT-VM-PROFILE-INTEGRATION",
+        "EVID-SUBJECT-NN-F1V16-NGLK-PRODUCTION-CONFIG-COMPOSITION-REVIEW"
+      ],
+      "next_p0": "PREREGISTER_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT"
     }
   ]
 }

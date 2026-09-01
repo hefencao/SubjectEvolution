@@ -391,3 +391,54 @@ def test_ms0_mixed_budget_stages_only_remaining_requested_rows_to_qc0(monkeypatc
     expected = np.zeros(p.subjects, dtype=bool)
     expected[requesting] = True
     np.testing.assert_array_equal(carried.requested, expected)
+
+
+def test_ms0_internal_microstep_preserves_primary_world_settlement_batches(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    p = qe0.Parameters()
+    rt = _enable_microstep(qe0._runtime(p), max_microsteps=1)
+    fixture = qe0._fixture(rt, 71707, p)
+    initial = qe0._initial_request(fixture, p, source="neutral-predictor")
+    monkeypatch.setattr(rt, "consume_carried_recall_request", lambda **_kwargs: initial)
+    monkeypatch.setattr(
+        adapter,
+        "build_objective_input_ports",
+        lambda **_kwargs: np.zeros((p.subjects, 16), dtype=np.float32),
+    )
+    primary_batches = {
+        "last_recall_physical_cost_batch": object(),
+        "last_topology_physical_cost_batch": object(),
+        "last_feedback_physical_cost_batch": object(),
+        "last_feedback_plasticity_batch": object(),
+    }
+    original_activate = rt.activate
+    primary_calls = 0
+
+    def wrapped_activate(**kwargs):
+        nonlocal primary_calls
+        result = original_activate(**kwargs)
+        if not bool(kwargs.get("internal_microstep", False)):
+            primary_calls += 1
+            for name, value in primary_batches.items():
+                setattr(rt, name, value)
+        return result
+
+    monkeypatch.setattr(rt, "activate", wrapped_activate)
+    sim, rows = _simulation(rt, p)
+    adapter.subject_vm_action_potentials(
+        sim,
+        rows,
+        np.ones(p.subjects, dtype=np.float32) * 5.0,
+        np.zeros((p.subjects, 4), dtype=np.float32),
+        SimpleNamespace(
+            signals=np.zeros((p.subjects, 1), dtype=np.float32),
+            subject_vm_signals=None,
+            uncertainty=np.zeros(p.subjects, dtype=np.float32),
+        ),
+    )
+    assert primary_calls == 1
+    trace = rt.last_cognitive_microstep_trace
+    assert trace is not None and trace["executed_microsteps"] == 1
+    for name, value in primary_batches.items():
+        assert getattr(rt, name) is value

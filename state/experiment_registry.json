@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_F1V16_NGLK_MATCHED_STANDING_CONFIG_COMPOSITION_SOURCE_FIRST",
+  "active_experiment_id": "ENGINEER_PRODUCTION_F1_UNIFIED_SUBJECT_VM_MUTATION_PROFILE_COMPOSITION",
   "next_experiment_ids": [
-    "ENGINEER_PRODUCTION_F1_UNIFIED_SUBJECT_VM_MUTATION_PROFILE_COMPOSITION"
+    "PREREGISTER_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT"
   ],
   "experiments": [
     {
@@ -26537,12 +26537,12 @@
     {
       "id": "ENGINEER_PRODUCTION_F1_UNIFIED_SUBJECT_VM_MUTATION_PROFILE_COMPOSITION",
       "type": "ENGINEERING_COMPONENT",
-      "status": "PENDING_PRODUCTION_F1_UNIFIED_SUBJECT_VM_MUTATION_PROFILE_COMPOSITION",
+      "status": "COMPLETE_PRODUCTION_F1_UNIFIED_PROFILE_FULL_VALIDATED",
       "evidence_class": "ENGINEERING_COMPONENT",
       "new_mechanism": false,
       "purpose": "Move the already-reviewed modern F1 SubjectVM capability/mutation-profile composition into production authority so actual standing, ecological births, and later exact static audit consume one profile owner.",
       "parent_experiment_id": "REVIEW_F1V16_NGLK_MATCHED_STANDING_CONFIG_COMPOSITION_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.457_f1v16_nglk_production_subject_vm_config_composition_source-first审查.md",
+      "source_doc": "docs/迭代/v0.458_production_f1_unified_subject_vm_profile工程实现.md",
       "stop_conditions": [
         "No fresh supply, Simulation, fitness or Selection in the engineering unit.",
         "Do not import study modules from production; production must own the unified SubjectVM profile.",
@@ -26571,13 +26571,98 @@
         "NGLK_default_off_capability_preserved": true,
         "full_validation_required": true,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "implementation_complete": true,
+        "engineering_version": "0.272.0",
+        "production_unified_capability_exact_frozen_modern": true,
+        "production_F1_profiles_exact_v0448_plus_NGLK": true,
+        "production_profile_dedicated_tests_passed": 5,
+        "F1_and_microstep_wider_tests_passed": 44,
+        "world_settlement_ownership_targeted_tests_passed": 4,
+        "world_settlement_batches_preserved": [
+          "recall_physical",
+          "topology_physical",
+          "feedback_physical",
+          "feedback_plasticity"
+        ],
+        "internal_cognition_state_restored_from_primary": false,
+        "microstep_world_settlement_bug_fixed": true,
+        "full_validation_profile": "full",
+        "full_validation_baseline": "4fc6c98d",
+        "full_validation_complete": true,
+        "full_validation_passed": true,
+        "source_sha256": {
+          "src/se/subject_vm/profiles.py": "d0f2298789bd003c597b8a70f588dde8d32b2486ed6b6d987790c3ddf7b18ba3",
+          "src/se/subject_vm/__init__.py": "6c28b58a556990cb921565672a26f69f4d1b315d644ed4bd3948f80a3b2ccaaa",
+          "src/se/experiments/catalytic_feedback_network_incubation_f1.py": "56a7d2665b7d44bdf04786542aeccb28f541fe5d65119de70ea16758ef27c417",
+          "src/se/runtime/subject_vm_activation.py": "7731e94c749157eec068f9457af2df92a1cce6545d2aa61c20930cb473ddb860",
+          "tests/test_subject_vm_f1_unified_production_profile_v0458.py": "3d78bbe74c562e7aa8a8e9d30ff33b48d9f47e5566780bef2934c519eb0d0a86",
+          "tests/test_subject_vm_pred_ms0_bounded_cognitive_microstep.py": "c92e239f5bf1383dfc4fa28a291e0279dcecf60ce261c99b394ae213e17bfe0a",
+          "tests/test_state_governance.py": "3b9d5a642c4d4511ec75695cc70c50701dbef2efef8acfac58e49e879b301248"
+        },
+        "next_p0_after_full": "PREREGISTER_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT",
+        "state_governance_tests_passed": 169,
+        "full_validation_attempt_1": {
+          "source_tree_sha256": "7b376e797cc928e9ec210667bdeab673c2049ada37f85d4b76ad151a5adf3eb5",
+          "planned_batches": 62,
+          "completed_batches_before_halt": 34,
+          "nonzero_batches": 1,
+          "timeouts": 0,
+          "failure_class": "TEST_DOUBLE_INTERFACE_COMPATIBILITY",
+          "failing_test": "tests/test_subject_vm_pred_qc0_cross_tick_query_carry.py::test_qc0_simulation_adapter_consumes_carry_before_activation",
+          "scientific_or_runtime_semantic_failure": false,
+          "resume_as_validation_evidence_authorized": false,
+          "fresh_fingerprint_restart_required": true
+        },
+        "post_fix_failed_batch_files_tests_passed": 35,
+        "full_validation_source_tree_sha256": "da4b6330250d5306ffa77f631d28d68a9d19fdd984d5f1795dd36bb4ed0adadc",
+        "full_validation_planned_batches": 62,
+        "full_validation_completed_batches": 62,
+        "full_validation_nonzero_batches": 0,
+        "full_validation_timeouts": 0,
+        "full_validation_core_test_files": 283,
+        "full_validation_shards": 5
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-F1V16-NGLK-PRODUCTION-CONFIG-COMPOSITION-REVIEW",
+        "EVID-SUBJECT-NN-PRODUCTION-F1-UNIFIED-SUBJECT-VM-PROFILE-INTEGRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Production-owned unified SubjectVM capability profile is implemented and F1 none/standing/ecological profiles are exact to the reviewed composition + NGLK while preserving frozen ecology rates. World integration exposed and fixed a generic bounded-microstep settlement-ownership bug that erased primary recall/topology/feedback/plasticity last batches before Simulation physical settlement. Final fingerprinted FULL passed 62/62 batches over 283 core files with zero failures/timeouts. No fresh supply or Selection claim.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT"
+      ]
+    },
+    {
+      "id": "PREREGISTER_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze a fresh exact F1-v16 matched-standing static supply audit that directly consumes the production-owned unified SubjectVM profile with NGLK after v0.458 FULL closes.",
+      "parent_experiment_id": "ENGINEER_PRODUCTION_F1_UNIFIED_SUBJECT_VM_MUTATION_PROFILE_COMPOSITION",
+      "source_doc": "docs/迭代/v0.458_production_f1_unified_subject_vm_profile工程实现.md",
+      "stop_conditions": [
+        "Parent production profile engineering must be FULL complete/pass before target freeze or fresh identity consumption.",
+        "No Selection/world outcome in the static supply prereg.",
+        "Audit must consume the production F1 profile owner directly; no study-local config copy."
+      ],
+      "protocol": {
+        "fresh_target_created": false,
+        "fresh_supply_runs": 0,
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "production_profile_required": true,
+        "parent_full_required": true,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
         "EVID-SUBJECT-NN-F1V16-NGLK-PRODUCTION-CONFIG-COMPOSITION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending production configuration-authority integration only; no fresh supply or Selection claim.",
+      "result_summary": "Parent v0.458 production profile FULL is complete/pass; fresh exact static matched-standing supply preregistration is now the only authorized next P0.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

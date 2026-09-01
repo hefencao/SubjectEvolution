@@ -213,6 +213,22 @@ def subject_vm_action_potentials(
         thought_event_recall_request=carried_recall_request,
         entity_relation_working_set=entity_relation_working_set,
     )
+    # Internal cognition activations are intentionally free of world-level
+    # physical charges and feedback-plasticity writes.  Preserve the primary
+    # world activation batches before any microstep can clear/overwrite the
+    # runtime ``last_*`` settlement surface; Simulation settles these batches
+    # only after the bounded cognition scheduler returns.  Cognition/recall/
+    # policy traces are deliberately *not* restored here because their final
+    # internal state belongs to the completed cognition sequence.
+    world_settlement_batches = {
+        name: (hasattr(runtime, name), getattr(runtime, name, None))
+        for name in (
+            "last_recall_physical_cost_batch",
+            "last_topology_physical_cost_batch",
+            "last_feedback_physical_cost_batch",
+            "last_feedback_plasticity_batch",
+        )
+    }
     # Candidate evaluation is a normal objective-fact ingress for the next
     # activation.  Previously this was only staged after the entire
     # microstep loop, which meant ordered cognition could emit several
@@ -728,6 +744,12 @@ def subject_vm_action_potentials(
         runtime.last_cognitive_microstep_trace["candidate_feedback_steps"] = tuple(
             candidate_feedback_steps
         )
+    for name, (present, batch) in world_settlement_batches.items():
+        # Lightweight adapter test doubles historically did not expose every
+        # runtime settlement field.  Preserve their interface while keeping
+        # the complete SubjectVMRuntime world-batch ownership exact.
+        if present or batch is not None:
+            setattr(runtime, name, batch)
     simulation._stage_subject_vm_activation_contribution_trace(result_contribution)
     return full_action_potentials
 

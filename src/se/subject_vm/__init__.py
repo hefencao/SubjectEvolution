@@ -489,6 +489,7 @@ from .recall_cost import (
     build_recall_physical_cost_batch,
     recall_structure_cost_rows,
 )
+from .profiles import unified_subject_vm_capability_config
 from .prediction import (
     PREDICTION_OWNER_SCHEMA,
     SubjectVMPredictionAccounting,
@@ -1054,4 +1055,5 @@ __all__ = [
     "SubjectVMSignalTargetProjectionAccounting",
     "SubjectVMSignalTargetProjectionBatch",
     "project_signal_target_slots",
+    "unified_subject_vm_capability_config",
 ]

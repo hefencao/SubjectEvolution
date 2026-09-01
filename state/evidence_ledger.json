@@ -10869,6 +10869,50 @@
         "production_import_of_study_rejected": true,
         "fresh_supply_or_selection_blocked": true
       }
+    },
+    {
+      "id": "EVID-SUBJECT-NN-PRODUCTION-F1-UNIFIED-SUBJECT-VM-PROFILE-INTEGRATION",
+      "experiment_id": "ENGINEER_PRODUCTION_F1_UNIFIED_SUBJECT_VM_MUTATION_PROFILE_COMPOSITION",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "status": "PRODUCTION_F1_UNIFIED_SUBJECT_VM_PROFILE_INTEGRATED_WORLD_SETTLEMENT_OWNERSHIP_REPAIRED_FULL_VALIDATED",
+      "source_doc": "docs/迭代/v0.458_production_f1_unified_subject_vm_profile工程实现.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "engineering_version": "0.272.0",
+      "findings": {
+        "production_unified_capability_exact_frozen_modern": true,
+        "production_F1_profiles_exact_v0448_plus_NGLK": true,
+        "standing_owner_probability": 0.75,
+        "ecological_owner_probability": 0.01,
+        "microstep_world_settlement_bug_fixed": true,
+        "world_settlement_batches_preserved": [
+          "recall_physical",
+          "topology_physical",
+          "feedback_physical",
+          "feedback_plasticity"
+        ],
+        "internal_cognition_state_restored_from_primary": false,
+        "full_validation_core_test_files": 283,
+        "full_validation_batches": "62/62",
+        "full_validation_complete": true,
+        "full_validation_passed": true,
+        "full_validation_source_tree_sha256": "da4b6330250d5306ffa77f631d28d68a9d19fdd984d5f1795dd36bb4ed0adadc",
+        "fresh_supply_runs": 0,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.458_production_f1_unified_subject_vm_profile工程实现.md",
+        "src/se/subject_vm/profiles.py",
+        "src/se/experiments/catalytic_feedback_network_incubation_f1.py",
+        "src/se/runtime/subject_vm_activation.py",
+        "tests/test_subject_vm_f1_unified_production_profile_v0458.py",
+        "tests/test_subject_vm_pred_ms0_bounded_cognitive_microstep.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-F1V16-NGLK-PRODUCTION-CONFIG-COMPOSITION-REVIEW"
+      ],
+      "claim_boundary": "Engineering/config-authority integration and generic settlement-ownership repair only. No fresh supply, Simulation, fitness enrichment, Selection qualification, cross-parent recombination or latent ownership claim."
     }
   ]
 }

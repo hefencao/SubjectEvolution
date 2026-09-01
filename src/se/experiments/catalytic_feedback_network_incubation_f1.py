@@ -54,6 +54,7 @@ from ..subject_vm import (
     SUBJECT_VM_FEEDBACK_PLASTICITY_SCHEMA,
     SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_POLICY_DECISION_SCHEMA,
     SUBJECT_VM_INTERACTION_EVENT_RECEPTION_SCHEMA,
+    SUBJECT_VM_NODE_LOCAL_MUTATION_LINKAGE_SCHEMA,
     SUBJECT_VM_INTERACTION_EVENT_ROUTING_PERMUTATION_INVARIANT_SUM_SCHEMA,
     SUBJECT_VM_OBJECTIVE_EVENT_SCHEMA,
     SUBJECT_VM_STAGE3B_SCHEMA,
@@ -63,10 +64,12 @@ from ..subject_vm import (
     SubjectVMFeedbackPlasticityEvolutionConfig,
     SubjectVMFeedbackPlasticityPhysicalCostConfig,
     SubjectVMInteractionEventReceptionConfig,
+    SubjectVMNodeLocalMutationLinkageConfig,
     SubjectVMRuntime,
     SubjectVMTraceConfig,
     execute_activation,
     read_latest_objective_feedback,
+    unified_subject_vm_capability_config,
     validate_subject_vm_config,
 )
 from ..subject_vm.config import (
@@ -279,6 +282,14 @@ def _plasticity_config(
 def _subject_vm_config(
     p: Parameters, *, plasticity_enabled: bool, mutation_profile: str
 ):
+    """Compose production unified cognition capability with F1 ecology owners.
+
+    The unified SubjectVM profile owns cognition ABI/ThoughtEvent/recall and
+    graph-owned modulation.  F1 owns ecology reception, temporal eligibility,
+    physical learning scale and standing/ecological mutation incidence.  NGLK
+    is a generic default-off capability that this F1 production profile
+    explicitly opts into; it changes host covariance only.
+    """
     if mutation_profile == "standing":
         feedback_probability = p.standing_feedback_mutation_probability
         field_probability = p.standing_feedback_field_mutation_probability
@@ -300,33 +311,56 @@ def _subject_vm_config(
     else:
         raise ValueError(f"unsupported learning-structure mutation profile: {mutation_profile!r}")
 
+    modern = unified_subject_vm_capability_config()
     mix = MixingParameters()
-    base = _mixing_subject_vm_config(mix, feedback_mutate=feedback_probability > 0.0)
+    ecology_base = _mixing_subject_vm_config(
+        mix, feedback_mutate=feedback_probability > 0.0
+    )
     feedback_evolution = replace(
-        base.feedback_ingress.evolution,
+        ecology_base.feedback_ingress.evolution,
         enabled=True,
         mutation_probability=float(feedback_probability),
-        port_mutation_probability=float(field_probability) if feedback_probability > 0.0 else 0.0,
-        gate_mutation_probability=float(field_probability) if feedback_probability > 0.0 else 0.0,
+        port_mutation_probability=(
+            float(field_probability) if feedback_probability > 0.0 else 0.0
+        ),
+        gate_mutation_probability=(
+            float(field_probability) if feedback_probability > 0.0 else 0.0
+        ),
         gate_mutation_std=p.gate_mutation_std,
         gate_min=p.gate_min,
         gate_max=p.gate_max,
     )
     topology_evolution = replace(
-        base.topology_evolution,
+        ecology_base.topology_evolution,
         enabled=True,
         mutation_probability=float(topology_probability),
         # Preserve the registered eight-node/eight-edge carrier geometry and
-        # one output coordinate per Action.  Evolution changes the network
-        # dynamics, not Action availability or identity.
+        # one output coordinate per Action. Evolution changes node-local
+        # dynamics/ingress/cognition projection, not Action identity.
         node_expression_probability=0.0,
-        node_operator_probability=(float(topology_field_probability) if topology_probability > 0.0 else 0.0),
-        node_phase_probability=(float(topology_field_probability) if topology_probability > 0.0 else 0.0),
-        node_input_probability=0.0,
+        node_operator_probability=(
+            float(topology_field_probability) if topology_probability > 0.0 else 0.0
+        ),
+        node_phase_probability=(
+            float(topology_field_probability) if topology_probability > 0.0 else 0.0
+        ),
+        node_input_probability=(
+            float(topology_field_probability) if topology_probability > 0.0 else 0.0
+        ),
+        node_trace_probability=(
+            float(topology_field_probability) if topology_probability > 0.0 else 0.0
+        ),
         node_output_probability=0.0,
+        node_modulation_probability=(
+            float(topology_field_probability) if topology_probability > 0.0 else 0.0
+        ),
         edge_expression_probability=0.0,
-        edge_routing_probability=(float(topology_field_probability) if topology_probability > 0.0 else 0.0),
-        edge_parameter_probability=(float(topology_field_probability) if topology_probability > 0.0 else 0.0),
+        edge_routing_probability=(
+            float(topology_field_probability) if topology_probability > 0.0 else 0.0
+        ),
+        edge_parameter_probability=(
+            float(topology_field_probability) if topology_probability > 0.0 else 0.0
+        ),
         gate_mutation_std=p.gate_mutation_std,
         gate_min=p.gate_min,
         gate_max=p.gate_max,
@@ -337,39 +371,50 @@ def _subject_vm_config(
         max_expressed_nodes=8,
         max_expressed_edges=8,
     )
+    eligibility = SubjectVMEligibilityConfig(
+        schema=SUBJECT_VM_ELIGIBILITY_SCHEMA,
+        decay=p.eligibility_decay,
+        clip=p.eligibility_clip,
+        max_age_ticks=p.eligibility_max_age_ticks,
+        temporal_basis_schema=SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA,
+        temporal_mix_clip=p.gate_max,
+        policy_decision_schema=SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA,
+    )
+    feedback_ingress = replace(
+        modern.feedback_ingress,
+        max_ingress_paths=p.feedback_max_paths,
+        interaction_event_slots=p.reception_capacity_per_subject,
+        interaction_event_routing_schema=(
+            SUBJECT_VM_INTERACTION_EVENT_ROUTING_PERMUTATION_INVARIANT_SUM_SCHEMA
+        ),
+        evolution=feedback_evolution,
+        physical_cost=ecology_base.feedback_ingress.physical_cost,
+    )
+    f1_plasticity = _plasticity_config(
+        p,
+        enabled=plasticity_enabled,
+        evolution_mutation_probability=plasticity_probability,
+    )
+    feedback_plasticity = replace(
+        f1_plasticity,
+        modulation_readout_schema=modern.feedback_plasticity.modulation_readout_schema,
+        emission_carrier_consumption_enabled=(
+            modern.feedback_plasticity.emission_carrier_consumption_enabled
+        ),
+        emission_credit_binding_enabled=(
+            modern.feedback_plasticity.emission_credit_binding_enabled
+        ),
+    )
     cfg = replace(
-        base,
-        schema=SUBJECT_VM_STAGE3B_SCHEMA,
+        modern,
         topology_evolution=topology_evolution,
-        trace=SubjectVMTraceConfig(
-            schema=SUBJECT_VM_TRACE_SCHEMA,
-            event_schema=SUBJECT_VM_OBJECTIVE_EVENT_SCHEMA,
-            token_width=3,
-            token_clip=8.0,
-            capacity_per_subject=8,
-            retention_ticks=8,
+        node_local_mutation_linkage=SubjectVMNodeLocalMutationLinkageConfig(
+            schema=SUBJECT_VM_NODE_LOCAL_MUTATION_LINKAGE_SCHEMA,
+            enabled=True,
         ),
-        eligibility=SubjectVMEligibilityConfig(
-            schema=SUBJECT_VM_ELIGIBILITY_SCHEMA,
-            decay=p.eligibility_decay,
-            clip=p.eligibility_clip,
-            max_age_ticks=p.eligibility_max_age_ticks,
-            temporal_basis_schema=SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA,
-            temporal_mix_clip=p.gate_max,
-            policy_decision_schema=SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA,
-        ),
-        feedback_ingress=replace(
-            base.feedback_ingress,
-            max_ingress_paths=p.feedback_max_paths,
-            interaction_event_slots=p.reception_capacity_per_subject,
-            interaction_event_routing_schema=SUBJECT_VM_INTERACTION_EVENT_ROUTING_PERMUTATION_INVARIANT_SUM_SCHEMA,
-            evolution=feedback_evolution,
-        ),
-        feedback_plasticity=_plasticity_config(
-            p,
-            enabled=plasticity_enabled,
-            evolution_mutation_probability=plasticity_probability,
-        ),
+        eligibility=eligibility,
+        feedback_ingress=feedback_ingress,
+        feedback_plasticity=feedback_plasticity,
         interaction_event_reception=SubjectVMInteractionEventReceptionConfig(
             schema=SUBJECT_VM_INTERACTION_EVENT_RECEPTION_SCHEMA,
             enabled=True,

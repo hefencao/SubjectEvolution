@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "project": "SubjectEvolution",
-  "state_epoch_source_head": "091562b8",
+  "state_epoch_source_head": "4fc6c98d",
   "authority_order": [
     "state/governance_manifest.json",
     "state/capability_registry.json",
@@ -68,16 +68,16 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "REVIEW_F1V16_NGLK_MATCHED_STANDING_CONFIG_COMPOSITION_SOURCE_FIRST",
-    "status": "COMPLETE_ZERO_SIM_PRODUCTION_F1_CONFIG_IDENTITY_STALE_UNIFIED_PROFILE_ENGINEERING_NEXT",
-    "purpose": "Close zero-Simulation F1-v16 production config identity review and route only to production-owned unified SubjectVM profile integration.",
-    "next_p0": "ENGINEER_PRODUCTION_F1_UNIFIED_SUBJECT_VM_MUTATION_PROFILE_COMPOSITION"
+    "id": "ENGINEER_PRODUCTION_F1_UNIFIED_SUBJECT_VM_MUTATION_PROFILE_COMPOSITION",
+    "status": "COMPLETE_PRODUCTION_F1_UNIFIED_PROFILE_FULL_VALIDATED",
+    "purpose": "Production-owned unified F1 SubjectVM profile is FULL-validated; only fresh exact production-profile matched-standing static supply preregistration may follow.",
+    "next_p0": "PREREGISTER_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT"
   },
-  "active_experiment_id": "REVIEW_F1V16_NGLK_MATCHED_STANDING_CONFIG_COMPOSITION_SOURCE_FIRST",
+  "active_experiment_id": "ENGINEER_PRODUCTION_F1_UNIFIED_SUBJECT_VM_MUTATION_PROFILE_COMPOSITION",
   "next_experiment_ids": [
-    "ENGINEER_PRODUCTION_F1_UNIFIED_SUBJECT_VM_MUTATION_PROFILE_COMPOSITION"
+    "PREREGISTER_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT"
   ],
-  "active_iteration_source": "docs/迭代/v0.457_f1v16_nglk_production_subject_vm_config_composition_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.458_production_f1_unified_subject_vm_profile工程实现.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
