@@ -6145,9 +6145,8 @@ def test_v0415_active_match_writer_coexposure_review_localizes_exact_address_tim
     evid="EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-ACTIVE-USE-WRITER-COEXPOSURE-REVIEW"
     dec="DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-ACTIVE-USE-WRITER-COEXPOSURE-REVIEW"
 
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[next_id]
-    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==next_id
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]!=rid
+    assert next_id in experiments
     x=experiments[rid]; pr=x["protocol"]
     assert x["status"]=="COMPLETE_ZERO_SIM_EXISTING_STRUCTURE_COMPOSABLE_STATIC_COAFFORDANCE_EXISTS_EVENT_ADDRESS_ALIGNMENT_SPARSE"
     assert x["source_doc"]==source and x["next_experiment_ids"]==[next_id] and x["new_mechanism"] is False
@@ -6182,7 +6181,7 @@ def test_v0415_active_match_writer_coexposure_review_localizes_exact_address_tim
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
     by={item["id"]:item for item in issue["competing_explanations"]}
     assert issue["status"]=="ACTIVE_SOURCE_RECALL_STATIC_READER_WRITER_COAFFORDANCE_EXISTS_EXACT_ADDRESS_TIMING_SUPPLY_AUDIT_NEXT"
-    assert issue["next_experiment_ids"]==[next_id]
+    assert issue["next_experiment_ids"]==["EXECUTE_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT"]
     assert by["HYP-SUBNNR0-B-OWNER"]["status"]=="EXISTING_STRUCTURAL_OWNERS_COMPOSABLE_NO_NEW_OWNER_ADMITTED"
     assert by["HYP-SUBNNR0-D-SELECTION"]["status"]=="SELECTION_HOLD_V0414_MUTATION_SUPPLY_UNTESTED_FRESH_STATIC_CAUSAL_SUPPLY_AUDIT_NEXT"
     for proposal_id in ("MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION","MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"):
@@ -6190,9 +6189,72 @@ def test_v0415_active_match_writer_coexposure_review_localizes_exact_address_tim
         assert proposal["status"]=="HYPOTHESIS_ONLY" and proposal["next_experiment_id"] is None
 
     nxt=experiments[next_id]
-    assert nxt["status"]=="PENDING_ZERO_SIM_FRESH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT_PREREGISTRATION"
+    assert nxt["status"]=="PREREGISTRATION_COMPLETE_TARGET_FROZEN_EXECUTION_SEPARATE_SINGLE_USE_UNIT"
     assert nxt["protocol"]["simulation_runs"]==nxt["protocol"]["simulation_step_calls"]==0
-    assert nxt["protocol"]["birth_mutation_enabled"] is False and nxt["protocol"]["positive_fitness_trait"] is False
+    assert nxt["protocol"]["topology_evolution_enabled"] is False and nxt["protocol"]["positive_fitness_trait"] is False
     assert (ROOT/source).is_file()
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.415" in status and "73,578" in status
+
+
+def test_v0416_static_source_recall_writer_coaffordance_preregistration_is_frozen_before_supply_execution() -> None:
+    import hashlib
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="PREREGISTER_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT"
+    execute="EXECUTE_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT"
+    source="docs/迭代/v0.416_source_recall_match_static_causal_writer_coaffordance资格预注册.md"
+    target="studies/d1z_subject_vm_source_recall_match_static_causal_writer_coaffordance_v1/target.json"
+    evid="EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-PREREGISTRATION"
+    dec="DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-PREREGISTRATION"
+    canonical="3d3ce4cf17d57f1ff6cce8cee42aeec9ec83bb9b6c5b37f005bf031d559c8332"
+    file_sha="e2aba14b424b9b6ee28b1a3d87c95ea402b13cc87d6719a7d0eb9ccea281b02a"
+    P1=list(range(138101,138133)); P2=list(range(138133,138165))
+
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[execute]
+    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==execute
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="PREREGISTRATION_COMPLETE_TARGET_FROZEN_EXECUTION_SEPARATE_SINGLE_USE_UNIT" and x["new_mechanism"] is False
+    assert x["source_doc"]==source and x["next_experiment_ids"]==[execute]
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==pr["formal_static_execution_count"]==0
+    assert pr["runtime_baseline_version"]=="0.268.0" and pr["target_path"]==target and pr["target_identity"]==canonical and pr["target_file_sha256"]==file_sha
+    assert pr["source_identity_count"]==14 and pr["fresh_family"]=="138xxx" and pr["fresh_seeds"]=={"P1":P1,"P2":P2}
+    assert pr["structures_per_panel"]==768 and pr["total_fixed_structures"]==1536
+    assert pr["fresh_seed_git_exact_integer_token_hits"]==pr["fresh_seed_external_result_text_exact_integer_token_hits"]==0
+    assert pr["classifier_schema"]=="static-source-recall-causal-writer-coaffordance-v1" and pr["structural_arrays_only"] is True
+    assert pr["same_activation_relation_causal_path_only"] is pr["relation_conditionable_mutable_locus_required"] is pr["fact_causal_modulation_required"] is True
+    assert pr["policy_output_reachability_sidecar_only"] is True and pr["activation_period_or_world_timing_conditioning"] is False
+    assert pr["topology_evolution_enabled"] is pr["feedback_ingress_evolution_enabled"] is pr["feedback_plasticity_evolution_enabled"] is pr["recall_structure_evolution_enabled"] is False
+    assert pr["combined_mutation_supply_tested"] is False and pr["random_stream_namespace_audit_required_before_combined_mutation_claim"] is True
+    assert pr["no_prevalence_threshold"] is pr["no_pool_widening"] is True and pr["positive_structure_selection"] is pr["positive_fitness_trait"] is False
+    assert pr["result_root_present_at_freeze"] is False and pr["prefreeze"]=={"contract_tests_passed":5,"target_verify_passed":True,"target_rebuild_exact":True,"formal_static_execution_count":0,"formal_result_root_absent":True}
+    assert pr["correlated_motif_mutation_admitted"] is pr["latent_ownership_admitted"] is pr["selection_qualification"] is pr["V7_authorized"] is False
+
+    target_data=_json(target)
+    assert target_data["canonical_sha256"]==canonical and hashlib.sha256((ROOT/target).read_bytes()).hexdigest()==file_sha
+    assert target_data["panels"]=={"P1":P1,"P2":P2} and target_data["structures_per_seed"]==24
+    assert target_data["classifier"]["structural_arrays_only"] is True and target_data["classifier"]["birth_mutation_enabled"] is False
+    assert target_data["assessment"]["no_prevalence_threshold"] is target_data["assessment"]["no_pool_widening"] is True
+    assert target_data["mutation_boundary"]["combined_mutation_supply_not_tested"] is True
+    assert len(target_data["source_identity"])==14
+    for item in target_data["source_identity"]:
+        assert hashlib.sha256((ROOT/item["path"]).read_bytes()).hexdigest()==item["sha256"]
+
+    ev=evidence[evid]; de=decisions[dec]
+    assert ev["status"]=="TARGET_FROZEN_ZERO_STATIC_EXECUTION_CAUSAL_WRITER_COAFFORDANCE_AUDIT_PENDING"
+    assert ev["simulation_runs"]==ev["simulation_step_calls"]==ev["formal_static_execution_count"]==0
+    assert ev["target_identity"]==canonical and ev["target_file_sha256"]==file_sha and ev["source_identity_count"]==14
+    assert ev["P1_seeds"]==P1 and ev["P2_seeds"]==P2 and ev["total_fixed_structures"]==1536
+    assert ev["birth_mutation_enabled"] is False and ev["world_or_fitness_outcome_used"] is False
+    assert de["status"]=="STATIC_CAUSAL_WRITER_COAFFORDANCE_TARGET_FROZEN_EXECUTION_SEPARATE_NO_MUTATION_SELECTION_V7" and de["next_p0"]==execute
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    nxt=experiments[execute]
+    assert nxt["status"]=="PENDING_CLEAN_PREREG_COMMIT_ZERO_SIM_STATIC_AUDIT_EXECUTION" and nxt["protocol"]["formal_static_execution_count"]==0
+    assert (ROOT/source).is_file()
+    status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+    assert sum(1 for _ in status.splitlines())<160 and "v0.416" in status and "1536" in status

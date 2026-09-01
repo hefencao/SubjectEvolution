@@ -4223,6 +4223,18 @@
         "EVID-SUBJECT-NN-STATIC-SAMPLED-POLICY-CAUSAL-AFFORDANCE-V2-AUDIT-RESULT"
       ],
       "next_p0": "PREREGISTER_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT",
+      "status": "STATIC_CAUSAL_WRITER_COAFFORDANCE_TARGET_FROZEN_EXECUTION_SEPARATE_NO_MUTATION_SELECTION_V7",
+      "source_doc": "docs/迭代/v0.416_source_recall_match_static_causal_writer_coaffordance资格预注册.md",
+      "decision": "Freeze fresh 138101..138164 as two independent 32-seed mutation-off founder pools and freeze static-source-recall-causal-writer-coaffordance-v1 before reading supply. Primary requires a configured-effective match reader, same-activation structural reachability to a local eligible mutable locus, and ordinary fact-causal modulation potential; policy-output reachability is sidecar only. Retain all 1536 candidates with no prevalence threshold or pool rescue. Execute only after this clean prereg commit; no birth mutation, positive fitness trait, correlated motif, latent ownership, Selection V7 or catalytic claim is authorized.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-ACTIVE-USE-WRITER-COEXPOSURE-REVIEW"
+      ],
+      "next_p0": "EXECUTE_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT"
     }
   ]
 }

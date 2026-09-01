@@ -1,0 +1,33 @@
+{
+  "schema": "se-fresh-seed-audit-source-recall-match-static-causal-writer-coaffordance-v1",
+  "audit_head": "d9442b0bb6221ad399949fb033052437b1eabebf",
+  "candidate_family_order": [
+    "132101..132164",
+    "133101..133164",
+    "134101..134164",
+    "135101..135164",
+    "136101..136164",
+    "137101..137164",
+    "138101..138164"
+  ],
+  "rejected_candidate_families": [
+    "132101..132164: project-external exact integer-token collision at 132160",
+    "133101..133164: Git-tracked exact integer-token collisions including 133101..133148",
+    "134101..134164: project-external exact integer-token collision at 134148",
+    "135101..135164: Git-tracked exact integer-token collisions including 135101..135148",
+    "136101..136164: project-external exact integer-token collision at 136104",
+    "137101..137164: project-external exact integer-token collisions including 137112/137160"
+  ],
+  "selected_family": "138xxx",
+  "selected_seeds": [138101,138102,138103,138104,138105,138106,138107,138108,138109,138110,138111,138112,138113,138114,138115,138116,138117,138118,138119,138120,138121,138122,138123,138124,138125,138126,138127,138128,138129,138130,138131,138132,138133,138134,138135,138136,138137,138138,138139,138140,138141,138142,138143,138144,138145,138146,138147,138148,138149,138150,138151,138152,138153,138154,138155,138156,138157,138158,138159,138160,138161,138162,138163,138164],
+  "panel_split": {
+    "P1": [138101,138132],
+    "P2": [138133,138164]
+  },
+  "selected_family_git_exact_integer_token_hits": 0,
+  "selected_family_external_result_text_exact_integer_token_hits": 0,
+  "all_selected_seeds_unused": true,
+  "method": "exact integer-token search with word boundaries over Git-tracked text and project-external result json/md/txt/log; accept the first complete 64-seed candidate family with zero selected-range matches; no static supply result or Simulation output was read",
+  "result_root_absent_at_audit": true,
+  "future_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_source_recall_match_static_causal_writer_coaffordance_v1"
+}
