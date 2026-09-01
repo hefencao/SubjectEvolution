@@ -459,7 +459,14 @@ def test_workspace_layout_and_runbook_boundaries() -> None:
 
     iteration_history = ROOT / "docs" / "迭代"
     docs_root = ROOT / "docs"
+    studies_root = ROOT / "studies"
     for readme in ROOT.rglob("README.md"):
+        # Study bundles are research-tier artifacts and are intentionally outside
+        # the core FULL source fingerprint. Their local invocation notes are
+        # governed by the corresponding study contract rather than workspace
+        # runbook ownership. Do not let a core test read unfingerprinted studies.
+        if studies_root in readme.parents:
+            continue
         if iteration_history in readme.parents:
             continue
         if docs_root in readme.parents:
