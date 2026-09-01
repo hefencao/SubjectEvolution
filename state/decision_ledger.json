@@ -4157,6 +4157,18 @@
         "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER-IMPLEMENTATION"
       ],
       "next_p0": "IMPLEMENT_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_INPUT"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION",
+      "experiment_id": "IMPLEMENT_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_INPUT",
+      "status": "ENGINEERING_COMPLETE_SOURCE_RECALL_MATCH_INPUT_FULL_VALIDATED_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.411_ObjectiveItem_source_recall_match_input实现.md",
+      "decision": "Support the v0.410-admitted default-off [ObjectiveItem logical position × recall position 0..3] exact equality input after direct 5/5, related lifecycle 37/37, pre-FULL focused 189/189 and impact-required bounded core FULL 60/60 (279 files, 5 shards, zero nonzero/timeout batches) at unchanged source fingerprint 01e1eefb.... The implementation remains activation-local copy-on-write, reuses existing source/recall owners, persists no selected event and changes no recall width/cost/evolution. Next P0 is a zero-Simulation source-first audit of whether existing graph topology and ordinary lifetime Learning can already use this relation; no Goal/value or Selection/V7 mechanism is admitted.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW"
+      ],
+      "next_p0": "REVIEW_EXISTING_GRAPH_USE_OF_SOURCE_RECALL_MATCH_AFTER_FULL"
     }
   ]
 }

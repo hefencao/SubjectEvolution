@@ -8540,6 +8540,56 @@
         "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER-IMPLEMENTATION",
         "EVID-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW"
       ]
+    },
+    {
+      "id": "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION",
+      "experiment_id": "IMPLEMENT_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_INPUT",
+      "evidence_class": "IMPLEMENTATION_TEST",
+      "status": "SUPPORTED_SOURCE_RECALL_MATCH_INPUT_FULL_VALIDATED",
+      "source_doc": "docs/迭代/v0.411_ObjectiveItem_source_recall_match_input实现.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "engineering_version": "0.268.0",
+      "runtime_schema": "se-subject-vm-runtime-v26",
+      "red_failed": 4,
+      "green_passed": 5,
+      "focused_related_passed": 37,
+      "full_validation_status": "COMPLETE_PASSED",
+      "findings": {
+        "activation_local_overlay_after_recall_selection": true,
+        "source_mapping_swap_distinguished": true,
+        "source_cut_exact_zero": true,
+        "one_sided_shuffle_exact_zero": true,
+        "two_sided_identity_recoding_exact": true,
+        "logical_item_emission_order_preserved": true,
+        "recall_position_preserved": true,
+        "caller_input_unmodified": true,
+        "new_state_arrays": false,
+        "recall_width_or_cost_changed": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.411_ObjectiveItem_source_recall_match_input实现.md",
+        "src/se/subject_vm/config.py",
+        "src/se/subject_vm/ports.py",
+        "src/se/subject_vm/runtime.py",
+        "src/se/subject_vm/__init__.py",
+        "tests/test_subject_vm_objective_item_source_recall_match.py"
+      ],
+      "result": "Activation-local source-recall equality input is supported: direct 5/5, related 37/37, pre-FULL focused 189/189, and bounded core FULL 60/60 across 279 files / 5 shards with zero nonzero batches and zero timeouts at the unchanged source fingerprint 01e1eefb....",
+      "claim_boundary": "Engineering implementation only; no semantic Goal/value/task relevance, natural solver, Selection or V7 claim.",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW"
+      ],
+      "full_validation_report_path": ".validation/FULL_TEST_REPORT_v0411.json",
+      "full_validation_report_sha256": "4a0dad50eabc62a7cba5fdccc1753a177bda4ebaa0a891cb5fd0b2b96672103f",
+      "full_validation_source_tree_sha256": "01e1eefb67394ecec268dc7b5760c2c02b9bf59ee52cfd7e9658b4fd3dceaad3",
+      "full_validation_core_test_file_count": 279,
+      "full_validation_discovered_test_file_count": 493,
+      "full_validation_shard_count": 5,
+      "full_validation_planned_batch_count": 60,
+      "full_validation_completed_batch_count": 60,
+      "full_validation_nonzero_batch_count": 0,
+      "full_validation_timeout_count": 0
     }
   ]
 }

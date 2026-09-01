@@ -1289,6 +1289,21 @@
       ],
       "supports": "One default-off ObjectiveItem input schema jointly exposes the already-existing neutral per-item world-feedback present/success/age segment together with target-slot, parent-item-slot, candidate Action/arguments and relation-slot context. Old schemas remain byte/order compatible; no new storage or checkpoint state is introduced; shared-runtime bounded FULL validates the extension.",
       "does_not_support": "A graph-visible source ThoughtEvent ↔ current Shared Recall ↔ retained ObjectiveItem match, raw stable-ID consumption, semantic Goal/value/reward/usefulness, candidate comparison/ranking/priority, critic/Q/planner/teacher, natural task solving, process-credit qualification, Selection/V7, generalization or topology. The exact ObjectiveItem source-event carrier remains provenance-only until a separate source-first review admits any consumer."
+    },
+    {
+      "id": "CAP-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME",
+      "owner": "Existing ObjectiveItem source-event sidecar + current Shared Recall selection owner + activation-local SubjectVM input overlay; no second memory, identity-value owner or selector",
+      "source_docs": [
+        "docs/迭代/v0.411_ObjectiveItem_source_recall_match_input实现.md",
+        "docs/迭代/v0.410_ObjectiveItem_source_recall_match_structural_input_source-first审查.md"
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION"
+      ],
+      "supports": "A default-off cumulative ObjectiveItem input schema exposes an exact binary [retained item logical position × current recall token position 0..3] source-equality relation inside the same live Subject Graph activation after Shared Recall selection. Ordinary input construction keeps these ports zero until selection; activation uses copy-on-write overlay, preserves recall-token position, zeros under source-cut/one-sided ID shuffle, remains invariant under two-sided stable-ID recoding, and leaves old schemas/state/checkpoints unchanged. Impact-required shared-runtime bounded FULL validates the extension.",
+      "does_not_support": "Raw event/item IDs, Goal/value/reward/priority/correctness/winner semantics, candidate comparison/ranking, semantic task relevance, persisted selected-recall state, altered recall width/search/read/ingress cost or recall evolution, proof that current graph topology or lifetime Learning naturally exploits the relation, natural X/Y→A→B solving, Selection/V7, generalization, topology qualification, critic/Q/planner/teacher or a second cognitive network."
     }
   ]
 }

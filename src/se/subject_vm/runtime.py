@@ -25,6 +25,7 @@ from .config import (
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA,
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA,
     SUBJECT_VM_BASE_INPUT_PORT_WIDTH,
+    SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_POSITION_COUNT,
     SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_SCHEMA,
     SubjectVMConfig,
     subject_vm_candidate_residual_feedback_start,
@@ -49,6 +50,7 @@ from .config import (
     subject_vm_candidate_result_input_enabled,
     subject_vm_objective_item_input_enabled,
     subject_vm_objective_item_feedback_input_enabled,
+    subject_vm_objective_item_source_recall_match_input_enabled,
 )
 from .emission_credit import (
     SUBJECT_VM_EMISSION_CREDIT_ROW_CONVENTION_POSITIONAL,
@@ -61,6 +63,7 @@ from .trajectory import (
     SubjectVMTrajectoryStep,
     net_support_fingerprint,
 )
+from .ports import overlay_objective_item_source_recall_match_input
 from .entity_relation_working_set import (
     SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_KIND_FINAL,
     SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_KIND_INTERNAL,
@@ -2912,10 +2915,37 @@ class SubjectVMRuntime:
             self._staged_emission_carriers = None
             self.emission_carrier_accounting["consumed_batches"] += 1
             self.emission_carrier_accounting["consumed_rows"] += int(staged.size)
+        activation_input_values = np.asarray(input_values, dtype=np.float32)
+        if subject_vm_objective_item_source_recall_match_input_enabled(self.cfg.activation):
+            if working_set_view is None:
+                raise RuntimeError(
+                    "subject_vm source-recall match input requires a working-set view"
+                )
+            selected_event_ids = np.zeros(
+                (np.asarray(rows).size, SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_POSITION_COUNT), dtype=np.uint64
+            )
+            if recall_selection is not None:
+                if recall_selection.multi_event_ids is not None:
+                    multi_ids = np.asarray(recall_selection.multi_event_ids, dtype=np.uint64)
+                    if multi_ids.ndim != 2 or multi_ids.shape[0] != selected_event_ids.shape[0] or multi_ids.shape[1] > selected_event_ids.shape[1]:
+                        raise ValueError("subject_vm source-recall multi-event shape drifted")
+                    selected_event_ids[:, : multi_ids.shape[1]] = multi_ids
+                else:
+                    selected_event_ids[:, 0] = np.where(
+                        np.asarray(recall_selection.selected, dtype=bool),
+                        np.asarray(recall_selection.event_ids, dtype=np.uint64),
+                        np.uint64(0),
+                    )
+            activation_input_values = overlay_objective_item_source_recall_match_input(
+                activation_input_values,
+                activation_config=self.cfg.activation,
+                entity_relation_working_set=working_set_view,
+                selected_event_ids=selected_event_ids,
+            )
         result = execute_activation(
             self.storage,
             rows=rows,
-            input_values=input_values,
+            input_values=activation_input_values,
             tick=tick,
             output_width=output_width,
             contribution_trace_rows=contribution_trace_rows,

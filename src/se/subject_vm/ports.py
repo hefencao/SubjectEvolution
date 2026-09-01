@@ -9,6 +9,7 @@ from .config import (
     SUBJECT_VM_CANDIDATE_RESULT_FEATURE_WIDTH,
     SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH,
     SUBJECT_VM_OBJECTIVE_ITEM_FEEDBACK_FEATURE_WIDTH,
+    SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_POSITION_COUNT,
     SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ACTION_FEATURE_WIDTH,
     SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURE_WIDTH,
     SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURES_PER_SLOT,
@@ -21,6 +22,7 @@ from .config import (
     subject_vm_objective_item_parent_address_input_enabled,
     subject_vm_objective_item_candidate_context_input_enabled,
     subject_vm_objective_item_relation_context_input_enabled,
+    subject_vm_objective_item_source_recall_match_input_enabled,
     subject_vm_objective_item_target_address_input_enabled,
     subject_vm_entity_relation_working_set_enabled,
     subject_vm_input_port_width,
@@ -179,6 +181,11 @@ def subject_vm_input_port_names(
                     f"objective-item-{slot}-relation-reference-slot-{relation_slot}"
                     for relation_slot in range(int(cfg.relation_reference_capacity))
                 )
+            if subject_vm_objective_item_source_recall_match_input_enabled(cfg):
+                objective_item_names_list.extend(
+                    f"objective-item-{slot}-source-recall-position-{position}-match"
+                    for position in range(SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_POSITION_COUNT)
+                )
         objective_item_names = tuple(objective_item_names_list)
         if subject_vm_objective_item_feedback_input_enabled(cfg):
             if (
@@ -308,6 +315,13 @@ def build_objective_input_ports(
                         )
                         else 0
                     )
+                    + (
+                        SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_POSITION_COUNT
+                        if subject_vm_objective_item_source_recall_match_input_enabled(
+                            activation_config
+                        )
+                        else 0
+                    )
                 )
             )
         if structural.shape != (count, expected_width):
@@ -336,6 +350,21 @@ def build_objective_input_ports(
                 ),
                 dtype=np.float32,
             )
+            if subject_vm_objective_item_source_recall_match_input_enabled(activation_config):
+                capacity = int(activation_config.objective_item_capacity)
+                if capacity <= 0 or objective.shape[1] % capacity != 0:
+                    raise ValueError("subject_vm objective item source-recall base width mismatch")
+                base_item_width = objective.shape[1] // capacity
+                objective = np.concatenate(
+                    (
+                        objective.reshape(count, capacity, base_item_width),
+                        np.zeros(
+                            (count, capacity, SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_POSITION_COUNT),
+                            dtype=np.float32,
+                        ),
+                    ),
+                    axis=2,
+                ).reshape(count, -1)
             expected_objective_width = int(activation_config.objective_item_capacity) * (
                 SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_WIDTH
                 + (
@@ -372,6 +401,13 @@ def build_objective_input_ports(
                         )
                         else 0
                     )
+                    + (
+                        SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_POSITION_COUNT
+                        if subject_vm_objective_item_source_recall_match_input_enabled(
+                            activation_config
+                        )
+                        else 0
+                    )
             )
             if objective.shape != (count, expected_objective_width):
                 raise ValueError("subject_vm objective item neural width mismatch")
@@ -379,6 +415,85 @@ def build_objective_input_ports(
         result = np.concatenate(tuple(parts), axis=1)
     if np.any(~np.isfinite(result)):
         raise ValueError("subject_vm objective input ports must be finite")
+    return result
+
+
+def build_objective_item_source_recall_match_values(
+    entity_relation_working_set: "SubjectVMEntityRelationWorkingSetView",
+    selected_event_ids: np.ndarray,
+) -> np.ndarray:
+    """Return exact item-source × current-recall-position equality in logical item order."""
+
+    view = entity_relation_working_set.normalized(
+        allow_parent_address_fail_closed=True,
+        allow_relation_address_fail_closed=True,
+    )
+    selected = np.asarray(selected_event_ids, dtype=np.uint64)
+    expected_shape = (
+        view.row_count,
+        SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_POSITION_COUNT,
+    )
+    if selected.shape != expected_shape:
+        raise ValueError(
+            f"subject_vm source-recall selected-event shape must be {expected_shape}, got {selected.shape}"
+        )
+    capacity = int(view.objective_item_identity.shape[1])
+    values = np.zeros(
+        (view.row_count, capacity, SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_POSITION_COUNT),
+        dtype=np.float32,
+    )
+    for batch_index in range(view.row_count):
+        active = np.flatnonzero(view.objective_item_valid[batch_index])
+        if active.size == 0:
+            continue
+        order = active[
+            np.argsort(
+                view.objective_item_emission_sequences[batch_index, active],
+                kind="stable",
+            )
+        ]
+        slots = order[:capacity]
+        sources = np.asarray(
+            view.objective_item_source_event_ids[batch_index, slots], dtype=np.uint64
+        )
+        recalled = selected[batch_index]
+        values[batch_index, : slots.size] = (
+            (sources[:, None] != 0)
+            & (recalled[None, :] != 0)
+            & (sources[:, None] == recalled[None, :])
+        ).astype(np.float32)
+    return values.reshape(view.row_count, -1)
+
+
+def overlay_objective_item_source_recall_match_input(
+    input_values: np.ndarray,
+    *,
+    activation_config: SubjectVMActivationConfig,
+    entity_relation_working_set: "SubjectVMEntityRelationWorkingSetView",
+    selected_event_ids: np.ndarray,
+) -> np.ndarray:
+    """Copy and overlay only the default-off activation-local source-recall match block."""
+
+    values = np.asarray(input_values, dtype=np.float32)
+    expected_shape = (entity_relation_working_set.row_count, subject_vm_input_port_width(activation_config))
+    if values.shape != expected_shape:
+        raise ValueError(
+            f"subject_vm source-recall overlay input shape must be {expected_shape}, got {values.shape}"
+        )
+    if not subject_vm_objective_item_source_recall_match_input_enabled(activation_config):
+        return values.copy()
+    match_values = build_objective_item_source_recall_match_values(
+        entity_relation_working_set, selected_event_ids
+    )
+    names = subject_vm_input_port_names(activation_config)
+    match_indices = np.asarray(
+        [index for index, name in enumerate(names) if "-source-recall-position-" in name],
+        dtype=np.int64,
+    )
+    if match_indices.size != match_values.shape[1]:
+        raise RuntimeError("subject_vm source-recall match port indexing drifted")
+    result = values.copy()
+    result[:, match_indices] = match_values
     return result
 
 
@@ -392,5 +507,7 @@ __all__ = [
     "SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURE_NAMES",
     "SUBJECT_VM_OUTPUT_PORTS",
     "build_objective_input_ports",
+    "build_objective_item_source_recall_match_values",
+    "overlay_objective_item_source_recall_match_input",
     "subject_vm_input_port_names",
 ]

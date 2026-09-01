@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_AFTER_CONTEXT_FEEDBACK_COMPOSITION",
+  "active_experiment_id": "IMPLEMENT_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_INPUT",
   "next_experiment_ids": [
-    "IMPLEMENT_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_INPUT"
+    "REVIEW_EXISTING_GRAPH_USE_OF_SOURCE_RECALL_MATCH_AFTER_FULL"
   ],
   "experiments": [
     {
@@ -21438,12 +21438,12 @@
     {
       "id": "IMPLEMENT_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_INPUT",
       "type": "ENGINEERING_COMPONENT",
-      "status": "PENDING_DEFAULT_OFF_SOURCE_RECALL_MATCH_INPUT_ENGINEERING_FULL_REQUIRED",
+      "status": "COMPLETE_SHARED_RUNTIME_SOURCE_RECALL_MATCH_INPUT_FULL_VALIDATED",
       "evidence_class": "ENGINEERING_COMPONENT",
       "new_mechanism": true,
       "purpose": "Implement the admitted default-off activation-local ObjectiveItem source ThoughtEvent × current Shared Recall position binary structural match input without exposing raw IDs, persisting recall selection, changing recall substrate cost/width, or adding Goal/value semantics.",
       "parent_experiment_id": "REVIEW_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_AFTER_CONTEXT_FEEDBACK_COMPOSITION",
-      "source_doc": "docs/迭代/v0.410_ObjectiveItem_source_recall_match_structural_input_source-first审查.md",
+      "source_doc": "docs/迭代/v0.411_ObjectiveItem_source_recall_match_input实现.md",
       "stop_conditions": [
         "Simulation=0 and no natural-task/Selection/V7 panel in the engineering unit.",
         "Do not expose raw event/item stable IDs, hashes, ordinal/latest-slot proxies, Goal/value/reward/priority/winner semantics, critic/Q/planner or a second memory.",
@@ -21482,17 +21482,48 @@
         "semantic_goal_or_value_in_scope": false,
         "selection_qualification": false,
         "V7_authorized": false,
-        "full_validation_required": true
+        "full_validation_required": true,
+        "implemented_schema": "objective-entity-relation-objective-item-context-feedback-source-recall-match-input-ports-v1",
+        "red_regression": {
+          "passed": 0,
+          "failed": 4
+        },
+        "green_regression": {
+          "passed": 5,
+          "failed": 0
+        },
+        "focused_related_passed": 37,
+        "focused_related_failed": 0,
+        "runtime_overlay_after_recall_selection": true,
+        "caller_input_copy_on_write": true,
+        "legacy_v0409_schema_exact": true,
+        "full_validation_status": "COMPLETE_PASSED",
+        "next_p0_after_full": "REVIEW_EXISTING_GRAPH_USE_OF_SOURCE_RECALL_MATCH_AFTER_FULL",
+        "full_validation_report_path": ".validation/FULL_TEST_REPORT_v0411.json",
+        "full_validation_report_sha256": "4a0dad50eabc62a7cba5fdccc1753a177bda4ebaa0a891cb5fd0b2b96672103f",
+        "full_validation_source_tree_sha256": "01e1eefb67394ecec268dc7b5760c2c02b9bf59ee52cfd7e9658b4fd3dceaad3",
+        "full_validation_core_test_file_count": 279,
+        "full_validation_discovered_test_file_count": 493,
+        "full_validation_shard_count": 5,
+        "full_validation_files_per_process": 6,
+        "full_validation_batch_timeout_seconds": 90.0,
+        "full_validation_planned_batch_count": 60,
+        "full_validation_completed_batch_count": 60,
+        "full_validation_nonzero_batch_count": 0,
+        "full_validation_timeout_count": 0
       },
       "evidence_ids": [
         "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW",
         "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-COMPOSITE-IMPLEMENTATION",
-        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER-IMPLEMENTATION"
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER-IMPLEMENTATION",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending engineering only. v0.410 admits a minimum activation-local [item,4] exact equality surface; implementation, validation and capability support are not yet established.",
+      "result_summary": "Default-off activation-local ObjectiveItem source ThoughtEvent × current Shared Recall position structural equality input is supported as a shared-runtime component. Direct component 5/5, related source/recall lifecycle 37/37 and pre-FULL focused 189/189 are green; impact-required bounded core FULL passes 60/60 batches across 279 core files / 5 shards with zero nonzero batches and zero timeouts at source fingerprint 01e1eefb.... Version is 0.268.0, runtime checkpoint schema remains v26, and no state owner or recall width/cost/evolution changes are introduced. This closes only the exact structural identifiability seam; existing graph/lifetime-Learning use must be reviewed separately before any new mechanism or task claim.",
       "development_seeds": [],
-      "next_experiment_ids": [],
+      "next_experiment_ids": [
+        "REVIEW_EXISTING_GRAPH_USE_OF_SOURCE_RECALL_MATCH_AFTER_FULL"
+      ],
       "mechanism_admission": {
         "mechanism_kind": "activation-local-structural-equality-input",
         "unexplained_observation_evidence_ids": [
@@ -21500,6 +21531,50 @@
         ],
         "existing_mechanisms_inadequate_reason": "Current ObjectiveItem and Shared Recall owners each preserve exact identities, but every existing graph-visible ObjectiveItem input remains byte-identical when exact item→source ThoughtEvent mappings are swapped. Recalled token blocks therefore cannot be structurally joined back to retained items. A bounded equality relation is required for identifiability; another memory, raw-ID float or value/Goal owner would be broader than the observed gap."
       }
+    },
+    {
+      "id": "REVIEW_EXISTING_GRAPH_USE_OF_SOURCE_RECALL_MATCH_AFTER_FULL",
+      "type": "CONTRACT_REVIEW",
+      "status": "PENDING_ZERO_SIM_EXISTING_GRAPH_LIFETIME_LEARNING_USE_REVIEW",
+      "evidence_class": "CONTRACT_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Audit whether the existing Subject Graph connectivity, activation semantics and already-qualified ordinary lifetime Learning can naturally consume and learn from the newly supported ObjectiveItem source↔current Shared Recall structural equality input before admitting any additional mechanism.",
+      "parent_experiment_id": "IMPLEMENT_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_INPUT",
+      "source_doc": "docs/迭代/v0.411_ObjectiveItem_source_recall_match_input实现.md",
+      "stop_conditions": [
+        "Simulation=0 and no fresh natural-task/Selection/V7 target in this review.",
+        "Do not add Goal/value/reward/correctness/priority/winner semantics, critic/Q/planner, raw stable IDs, a second memory or a new selector.",
+        "First trace existing graph port reachability, node/edge ownership, ordinary activation flow and lifetime-plasticity write/read paths from the source-recall match ports to ordinary graph outputs.",
+        "Distinguish three questions explicitly: graph-visible relation exists; current graph topology can causally use it; existing lifetime Learning can assign/use credit for it. Do not infer the latter two from ABI visibility alone.",
+        "If a new gap is found, admit only a generic identifiability/learning mechanism justified by source-level counterfactuals; do not tune toward X/Y→A→B, a gate threshold, or Selection qualification."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_target_created": false,
+        "shared_runtime_change": false,
+        "new_mechanism_admitted": false,
+        "semantic_goal_or_value_allowed": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "review_axes": [
+          "source-recall match input port reachability into ordinary Subject Graph nodes",
+          "same-activation causal path from match bits through existing nodes/edges to ordinary outputs",
+          "ordinary feedback-plasticity eligibility/write ownership for nodes/edges that can read the relation",
+          "persistent learned-state readback on later activations without semantic labels",
+          "possible structural or temporal identifiability seams after the new relation is visible"
+        ],
+        "primary_question": "whether existing graph and ordinary lifetime Learning are already sufficient consumers of the exact role-neutral source↔recall relation, or whether a narrower generic source-level seam remains"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation source-first review only. The relation is now graph-visible and FULL-supported; no claim is yet made that existing topology or lifetime Learning naturally exploits it.",
+      "development_seeds": [],
+      "next_experiment_ids": []
     }
   ]
 }
