@@ -7383,9 +7383,8 @@ def test_v0437_two_positive_attribution_keeps_multibirth_reachability_but_not_se
     attr="studies/d1z_subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1/posthoc_first_joint_structural_attribution.json"
     evid="EVID-SUBJECT-NN-THREE-GENERATION-NEUTRAL-STANDING-FIRST-JOINT-STRUCTURAL-ACCUMULATION-REVIEW"
     dec="DEC-SUBJECT-NN-THREE-GENERATION-NEUTRAL-STANDING-FIRST-JOINT-STRUCTURAL-ACCUMULATION-REVIEW"
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[nxt]
-    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==nxt
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]!=rid
+    assert nxt in experiments
     x=experiments[rid]; pr=x["protocol"]
     assert x["status"]=="COMPLETE_ZERO_SIM_TWO_FORMAL_POSITIVES_HASH_EXACT_G1_DIRECT_FINAL_CORE_OVERLAP_ZERO_FOUNDER_RESET_COUNTERFACTUAL_NEXT"
     assert pr["simulation_runs"]==pr["simulation_step_calls"]==pr["fresh_supply_runs"]==0
@@ -7409,11 +7408,61 @@ def test_v0437_two_positive_attribution_keeps_multibirth_reachability_but_not_se
     assert de["status"]=="MULTIBIRTH_REACHABILITY_RETAINED_SERIAL_ACCUMULATION_NECESSITY_UNESTABLISHED_FOUNDER_RESET_COUNTERFACTUAL_NEXT" and de["next_p0"]==nxt
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
     nx=experiments[nxt]
-    assert nx["status"]=="PENDING_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL_PREREGISTRATION"
+    assert nx["status"] in {"PENDING_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL_PREREGISTRATION","PREREGISTRATION_COMPLETE_FROZEN_170XXX_G2_INHERITED_VS_FOUNDER_RESET_TARGET_FROZEN_EXECUTION_SEPARATE"}
     assert nx["protocol"]["counterfactual_reset_births"]==nx["protocol"]["lineage_count"]==1536 and nx["protocol"]["eligible_founder_lineage_count"]==376
     assert nx["protocol"]["same_generation2_child_identity_across_inherited_and_reset"] is nx["protocol"]["formal_inherited_arm_reused_not_resampled"] is nx["protocol"]["known_outcome_posthoc_mechanistic_design"] is True
     assert nx["protocol"]["fresh_supply_runs"]==0 and nx["protocol"]["new_prevalence_claim"] is nx["protocol"]["selection_qualification"] is nx["protocol"]["V7_authorized"] is False
-    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
-    assert issue["status"]=="ACTIVE_MULTIBIRTH_REACHABILITY_SERIAL_NECESSITY_OPEN_FOUNDER_RESET_COUNTERFACTUAL_NEXT" and issue["next_experiment_ids"]==[nxt]
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
-    assert sum(1 for _ in status.splitlines())<160 and "v0.437" in status and "0/2" in status and "0.269.0" in status
+    assert sum(1 for _ in status.splitlines())<160
+
+
+def test_v0438_generation2_founder_reset_counterfactual_is_frozen_before_execution() -> None:
+    import hashlib
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="PREREGISTER_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL"
+    execute="EXECUTE_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL"
+    source="docs/迭代/v0.438_frozen_170xxx_generation2_inherited_vs_founder_reset_counterfactual预注册.md"
+    target="studies/d1z_subject_vm_generic_full_support_standing_generation2_founder_reset_counterfactual_v1/target.json"
+    evid="EVID-SUBJECT-NN-FROZEN-170XXX-GENERATION2-INHERITED-VS-FOUNDER-RESET-COUNTERFACTUAL-PREREGISTRATION"
+    dec="DEC-SUBJECT-NN-FROZEN-170XXX-GENERATION2-INHERITED-VS-FOUNDER-RESET-COUNTERFACTUAL-PREREGISTRATION"
+    canonical="317420cd5a3d750b5fb6c1d1943c97128fd5b09514d78e920fdd78c4498b532a"
+    file_sha="5c6e1a1f1d34d90761354edf27411deeb47fad41775179081170f875d1509007"
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[execute]
+    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==execute
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="PREREGISTRATION_COMPLETE_FROZEN_170XXX_G2_INHERITED_VS_FOUNDER_RESET_TARGET_FROZEN_EXECUTION_SEPARATE"
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==pr["fresh_supply_runs"]==0 and pr["formal_counterfactual_execution_count"]==0
+    assert pr["lineage_count"]==pr["counterfactual_reset_births"]==1536 and pr["eligible_founder_lineage_count"]==376
+    assert pr["same_generation2_child_identity_across_inherited_and_reset"] is pr["formal_inherited_arm_reused_not_resampled"] is pr["known_outcome_posthoc_mechanistic_design"] is True
+    assert pr["new_prevalence_claim"] is pr["selection_qualification"] is pr["V7_authorized"] is False
+    assert pr["formal_result_canonical_sha256"]=="849bf2e58fa34d9ecffa4a0d7a539630fb850c2913b94adec263698ec414d5e5" and pr["formal_result_file_sha256"]=="8a42de01e644387478127c89e5b7a6c780303c1e9fbdcb500a39e6b77d17fb3e"
+    assert pr["prefreeze"]=={"contract_tests_passed":4,"target_verify_passed":True,"fresh_170xxx_candidate_runtime_calls":0,"counterfactual_reset_births_executed":0,"formal_result_root_absent":True}
+    data=_json(target)
+    assert data["canonical_sha256"]==pr["target_identity"]==canonical and hashlib.sha256((ROOT/target).read_bytes()).hexdigest()==pr["target_file_sha256"]==file_sha
+    assert data["lineage_count"]==data["counterfactual_reset_births"]==1536 and data["eligible_founder_lineage_count"]==376
+    assert data["formal_inherited_result"]["canonical_sha256"]==pr["formal_result_canonical_sha256"] and data["formal_inherited_result"]["file_sha256"]==pr["formal_result_file_sha256"]
+    assert data["arm_contract"]["same_generation2_entity_subject_identity"] is data["arm_contract"]["same_generation2_owner_random_key_expected"] is data["arm_contract"]["all_1536_reset_births_execute_regardless_of_known_outcome"] is True
+    assert data["primary_estimand"]["new_prevalence_claim"] is False
+    assert data["execution_contract"]["result_root_absent_at_freeze"] is data["execution_contract"]["no_pool_widening"] is data["execution_contract"]["no_horizon_extension"] is True
+    assert data["selection_qualification"] is data["V7_authorized"] is data["trace_retarget_mutation_admitted"] is data["source_specific_mutation_admitted"] is data["latent_ownership_admitted"] is False
+    assert len(data["source_identity"])==pr["source_identity_count"]==16
+    for item in data["source_identity"]:
+        assert hashlib.sha256((ROOT/item["path"]).read_bytes()).hexdigest()==item["sha256"]
+    assert pr["result_root_present_at_freeze"] is False
+    ev=evidence[evid]; de=decisions[dec]
+    assert ev["status"]=="FROZEN_170XXX_G2_INHERITED_VS_FOUNDER_RESET_TARGET_FROZEN_ZERO_COUNTERFACTUAL_EXECUTION"
+    assert ev["findings"]["historical_mechanical_owner_gate_match_passed"] is True and ev["findings"]["fresh_170xxx_runtime_calls_prefreeze"]==0
+    assert de["status"]=="FOUNDER_RESET_G2_COUNTERFACTUAL_TARGET_FROZEN_EXECUTION_SEPARATE_NO_SELECTION" and de["next_p0"]==execute
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    nx=experiments[execute]
+    assert nx["status"]=="PENDING_SINGLE_USE_FROZEN_170XXX_G2_FOUNDER_RESET_COUNTERFACTUAL" and nx["protocol"]["counterfactual_reset_births"]==1536 and nx["protocol"]["formal_inherited_arm_resampled"] is False
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
+    assert issue["status"]=="ACTIVE_G2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL_PREREG_FROZEN_EXECUTION_NEXT" and issue["next_experiment_ids"]==[execute]
+    status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+    assert sum(1 for _ in status.splitlines())<160 and "v0.438" in status and "1536" in status and "FPLA" in status

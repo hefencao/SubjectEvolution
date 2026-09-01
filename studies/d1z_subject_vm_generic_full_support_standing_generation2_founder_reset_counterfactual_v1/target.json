@@ -1,0 +1,193 @@
+{
+  "V7_authorized": false,
+  "arm_contract": {
+    "all_1536_reset_births_execute_regardless_of_known_outcome": true,
+    "founder_reset_generation2": "apply standing-full-support generation2 child identity directly to original founder, skipping generation1 state",
+    "inherited_generation2": "read formal v0.436 generation2 descendant; do not resample",
+    "same_generation2_entity_subject_identity": true,
+    "same_generation2_owner_random_key_expected": true
+  },
+  "canonical_sha256": "317420cd5a3d750b5fb6c1d1943c97128fd5b09514d78e920fdd78c4498b532a",
+  "claim_boundary": "Known-outcome posthoc mechanistic counterfactual on the full frozen panel. Identifies whether generation1 inherited state matters for the frozen generation2 outcomes under the same child identity; does not create a fresh prevalence estimate or Selection evidence.",
+  "counterfactual_reset_births": 1536,
+  "eligible_founder_lineage_count": 376,
+  "evidence_class": "PREREGISTRATION",
+  "execution_contract": {
+    "counterfactual_reset_births": 1536,
+    "fresh_random_supply_runs": 0,
+    "no_horizon_extension": true,
+    "no_pool_widening": true,
+    "result_root_absent_at_freeze": true,
+    "run_only_after_clean_prereg_commit": true,
+    "simulation_runs": 0,
+    "simulation_step_calls": 0,
+    "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_standing_generation2_founder_reset_counterfactual_v1"
+  },
+  "formal_inherited_result": {
+    "canonical_sha256": "849bf2e58fa34d9ecffa4a0d7a539630fb850c2913b94adec263698ec414d5e5",
+    "file_sha256": "8a42de01e644387478127c89e5b7a6c780303c1e9fbdcb500a39e6b77d17fb3e",
+    "lineage_count": 1536,
+    "path": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1/result.json",
+    "replacement_generations": 3,
+    "source_commit": "5aa95ead"
+  },
+  "founder_rows_per_seed": 24,
+  "latent_ownership_admitted": false,
+  "lineage_count": 1536,
+  "panels": {
+    "P1": [
+      170101,
+      170102,
+      170103,
+      170104,
+      170105,
+      170106,
+      170107,
+      170108,
+      170109,
+      170110,
+      170111,
+      170112,
+      170113,
+      170114,
+      170115,
+      170116,
+      170117,
+      170118,
+      170119,
+      170120,
+      170121,
+      170122,
+      170123,
+      170124,
+      170125,
+      170126,
+      170127,
+      170128,
+      170129,
+      170130,
+      170131,
+      170132
+    ],
+    "P2": [
+      170133,
+      170134,
+      170135,
+      170136,
+      170137,
+      170138,
+      170139,
+      170140,
+      170141,
+      170142,
+      170143,
+      170144,
+      170145,
+      170146,
+      170147,
+      170148,
+      170149,
+      170150,
+      170151,
+      170152,
+      170153,
+      170154,
+      170155,
+      170156,
+      170157,
+      170158,
+      170159,
+      170160,
+      170161,
+      170162,
+      170163,
+      170164
+    ]
+  },
+  "parent_experiment_id": "REVIEW_THREE_GENERATION_NEUTRAL_STANDING_FIRST_JOINT_STRUCTURAL_ACCUMULATION_ATTRIBUTION",
+  "primary_estimand": {
+    "formal_positive_necessity_interpretation": "inherited+ reset- supports a necessary contribution of generation1 state for that formal positive; inherited+ reset+ refutes generation1 necessity for that positive",
+    "new_prevalence_claim": false,
+    "stratum": "formal founder query+ AND downstream- (376 frozen lineages)",
+    "transitions": [
+      "inherited_joint_reset_joint",
+      "inherited_joint_reset_nonjoint",
+      "inherited_nonjoint_reset_joint",
+      "inherited_nonjoint_reset_nonjoint"
+    ]
+  },
+  "question": "For the frozen v0.436 generation-2 identities, did inheriting generation-1 structural state matter for the observed generation-2 joint, versus applying the same generation-2 mutation identity directly to the original founder?",
+  "runtime_baseline_version": "0.269.0",
+  "runtime_schema": "se-subject-vm-runtime-v26",
+  "schema": "se-subject-vm-standing-generation2-founder-reset-counterfactual-target-v1",
+  "selection_qualification": false,
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.438_frozen_170xxx_generation2_inherited_vs_founder_reset_counterfactual预注册.md",
+      "sha256": "a1d64c3c00147f838adccaf10552a860b5a912a2f0a8eb8422c976be88f2393d"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_standing_generation2_founder_reset_counterfactual_v1/README.md",
+      "sha256": "c0f9981bd8d740d0c4fed6c06a08359197fd3ddad9537cb6d57d03390d1944d7"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_standing_generation2_founder_reset_counterfactual_v1/study.json",
+      "sha256": "4cee44f4659c7c85f0182fcbdabfa4e3c62fa56771ac0f8505e23fe089db633b"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_standing_generation2_founder_reset_counterfactual_v1/contract.py",
+      "sha256": "a80d351e5ef121246e2a9fd1c4fa43bc4ef12322b63665ff025347c1f5f8e70d"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_standing_generation2_founder_reset_counterfactual_v1/run_static_counterfactual.py",
+      "sha256": "8c2d879b376465e1172bc2f1b216f6941948a5597e99413620db0a2c8543529b"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_standing_generation2_founder_reset_counterfactual_v1/test_contract.py",
+      "sha256": "312c490b4972cbe15bdff54d660cda0012fbd1ca804a14503969c31b905a5c42"
+    },
+    {
+      "path": "docs/迭代/v0.437_three_generation_neutral_standing_first_joint_structural_accumulation_source-first审查.md",
+      "sha256": "24f5ed9c0cf9eaa7ca9078f50bbb0b5231e0ca26df2efba4057b1233504b53ec"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1/posthoc_first_joint_structural_attribution.json",
+      "sha256": "ab60fa0502b74ffffae24fc7da50a73bf84291bda7f435c0adf5bc269956f677"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1/result_summary.json",
+      "sha256": "27012ecdda06780498bcc0dd6ceab327f41fa3904126f5500d008682b59a2523"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1/target.json",
+      "sha256": "fb73f558284df50af62f0cd8ddd2ee39fd38234ed0e6e5ab862ffda448964874"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1/contract.py",
+      "sha256": "5bd46b6b6bcd291836c8715e4801fec6f800392075bf60098c9c8019d72f9368"
+    },
+    {
+      "path": "src/se/subject_vm/lifecycle.py",
+      "sha256": "eb80881c384f1ad5b6d42ab149d834a82cfe0d14f14751c3bc3fca3bf86c8093"
+    },
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "356ab55f0bc626b6990f201547e0bb42d139c319ec048694a5e2c1cad084985c"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "40475695bc46ac6dd459a5db88669e01ffb123c65daea66badfd59f1adabbf04"
+    },
+    {
+      "path": "tests/test_subject_vm_birth_mutation_stream_namespace.py",
+      "sha256": "bf01ca75150da8e0ea64dec3d86c78a338fc5d7b2a02d385ad2491caeafffa17"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "0308d3e03254f8108dbd26c597ea2710d8dd6eed31ac7e97b80583cfdd1991b2"
+    }
+  ],
+  "source_specific_mutation_admitted": false,
+  "study_id": "SUBJECT-NN-GENERIC-FULL-SUPPORT-STANDING-GENERATION2-FOUNDER-RESET-COUNTERFACTUAL-V1",
+  "trace_retarget_mutation_admitted": false
+}

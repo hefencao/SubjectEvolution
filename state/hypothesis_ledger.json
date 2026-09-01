@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_MULTIBIRTH_REACHABILITY_SERIAL_NECESSITY_OPEN_FOUNDER_RESET_COUNTERFACTUAL_NEXT",
+      "status": "ACTIVE_G2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL_PREREG_FROZEN_EXECUTION_NEXT",
       "question": "Can the unified entity-local Subject Graph preserve a Goal through infeasible candidates, use ordered cognition operations plus bounded entity/relation references to traverse X/Y reproduction -> energy residual -> A insufficient -> B viable, and learn to compress the deep chain without oracle targets or designer value?",
       "competing_explanations": [
         {
@@ -2453,9 +2453,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREREGISTER_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL"
+        "EXECUTE_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL"
       ],
-      "note": "v0.437 hash-exact review finds no direct generation1 final-core overlap in either formal generation2 positive. Multibirth reachability remains supported, but serial inherited construction necessity is open. Next freezes a same-generation2-identity inherited-vs-founder-reset counterfactual on all 170xxx lineages; Selection/V7/new mechanisms remain HOLD."
+      "note": "v0.438 freezes all 1536 frozen 170xxx lineages for same-generation2-identity inherited-vs-founder-reset decomposition. No reset birth has executed; inherited arm is formal v0.436 and not resampled. This tests generation1 state contribution, not fresh prevalence; Selection/V7/new mechanisms remain HOLD."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -5784,7 +5784,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREREGISTER_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL"
+    "EXECUTE_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL"
   ],
   "note": "v0.434 hash-exact replay finds all 19 downstream-positive existing-anchor children in query-negative lineages; standing query-positive lineages include 254 TTT births and 11 near-misses but zero downstream. Next is fresh three-generation one-to-one neutral standing accumulation; no new operator/Selection."
 }

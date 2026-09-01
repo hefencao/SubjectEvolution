@@ -4487,6 +4487,18 @@
         "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-STANDING-THREE-GENERATION-NEUTRAL-LINEAGE-ACCUMULATION-RESULT"
       ],
       "next_p0": "PREREGISTER_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-FROZEN-170XXX-GENERATION2-INHERITED-VS-FOUNDER-RESET-COUNTERFACTUAL-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL",
+      "status": "FOUNDER_RESET_G2_COUNTERFACTUAL_TARGET_FROZEN_EXECUTION_SEPARATE_NO_SELECTION",
+      "source_doc": "docs/迭代/v0.438_frozen_170xxx_generation2_inherited_vs_founder_reset_counterfactual预注册.md",
+      "decision": "Freeze the full 1536-lineage same-generation2-identity founder-reset counterfactual. Use formal v0.436 inherited generation2 outcomes without resampling; execute reset for every lineage regardless of known outcome. Interpret only as inheritance-vs-extra-birth mechanistic decomposition, not fresh prevalence or Selection evidence.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-FROZEN-170XXX-GENERATION2-INHERITED-VS-FOUNDER-RESET-COUNTERFACTUAL-PREREGISTRATION",
+        "EVID-SUBJECT-NN-THREE-GENERATION-NEUTRAL-STANDING-FIRST-JOINT-STRUCTURAL-ACCUMULATION-REVIEW"
+      ],
+      "next_p0": "EXECUTE_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL"
     }
   ]
 }

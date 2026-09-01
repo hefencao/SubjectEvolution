@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_THREE_GENERATION_NEUTRAL_STANDING_FIRST_JOINT_STRUCTURAL_ACCUMULATION_ATTRIBUTION",
+  "active_experiment_id": "PREREGISTER_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL",
   "next_experiment_ids": [
-    "PREREGISTER_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL"
+    "EXECUTE_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL"
   ],
   "experiments": [
     {
@@ -24776,12 +24776,12 @@
     {
       "id": "PREREGISTER_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL",
       "type": "PREREGISTRATION",
-      "status": "PENDING_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL_PREREGISTRATION",
+      "status": "PREREGISTRATION_COMPLETE_FROZEN_170XXX_G2_INHERITED_VS_FOUNDER_RESET_TARGET_FROZEN_EXECUTION_SEPARATE",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Freeze a posthoc mechanistic paired counterfactual on all v0.436 lineages: compare formal inherited generation-2 descendants with a reset arm that applies the same generation-2 child identity/mutation key directly to the original founder.",
       "parent_experiment_id": "REVIEW_THREE_GENERATION_NEUTRAL_STANDING_FIRST_JOINT_STRUCTURAL_ACCUMULATION_ATTRIBUTION",
-      "source_doc": "docs/迭代/v0.437_three_generation_neutral_standing_first_joint_structural_accumulation_source-first审查.md",
+      "source_doc": "docs/迭代/v0.438_frozen_170xxx_generation2_inherited_vs_founder_reset_counterfactual预注册.md",
       "stop_conditions": [
         "Preregister before executing any founder-reset counterfactual birth.",
         "Reuse only frozen 170xxx founders and generation-2 child identities; no new random identity supply.",
@@ -24801,13 +24801,73 @@
         "known_outcome_posthoc_mechanistic_design": true,
         "new_prevalence_claim": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "fresh_target_created": true,
+        "formal_counterfactual_execution_count": 0,
+        "target_path": "studies/d1z_subject_vm_generic_full_support_standing_generation2_founder_reset_counterfactual_v1/target.json",
+        "target_identity": "317420cd5a3d750b5fb6c1d1943c97128fd5b09514d78e920fdd78c4498b532a",
+        "target_file_sha256": "5c6e1a1f1d34d90761354edf27411deeb47fad41775179081170f875d1509007",
+        "source_identity_count": 16,
+        "formal_result_canonical_sha256": "849bf2e58fa34d9ecffa4a0d7a539630fb850c2913b94adec263698ec414d5e5",
+        "formal_result_file_sha256": "8a42de01e644387478127c89e5b7a6c780303c1e9fbdcb500a39e6b77d17fb3e",
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_standing_generation2_founder_reset_counterfactual_v1",
+        "result_root_present_at_freeze": false,
+        "prefreeze": {
+          "contract_tests_passed": 4,
+          "target_verify_passed": true,
+          "fresh_170xxx_candidate_runtime_calls": 0,
+          "counterfactual_reset_births_executed": 0,
+          "formal_result_root_absent": true
+        },
+        "next_p0": "EXECUTE_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-THREE-GENERATION-NEUTRAL-STANDING-FIRST-JOINT-STRUCTURAL-ACCUMULATION-REVIEW",
+        "EVID-SUBJECT-NN-FROZEN-170XXX-GENERATION2-INHERITED-VS-FOUNDER-RESET-COUNTERFACTUAL-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Frozen v0.436 panel counterfactual target is complete: formal inherited generation2 arm is reused without resampling and all 1536 original founders will receive the same frozen generation2 child identity as a reset arm. This is posthoc mechanism decomposition, not fresh prevalence.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL"
+      ]
+    },
+    {
+      "id": "EXECUTE_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL",
+      "type": "EXECUTION_UNIT",
+      "status": "PENDING_SINGLE_USE_FROZEN_170XXX_G2_FOUNDER_RESET_COUNTERFACTUAL",
+      "evidence_class": "DEVELOPMENT_STATIC_AUDIT",
+      "new_mechanism": false,
+      "purpose": "Execute exactly one founder-reset generation2 counterfactual birth for every frozen v0.436 lineage while reusing the formal inherited generation2 arm without resampling.",
+      "parent_experiment_id": "PREREGISTER_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL",
+      "source_doc": "docs/迭代/v0.438_frozen_170xxx_generation2_inherited_vs_founder_reset_counterfactual预注册.md",
+      "stop_conditions": [
+        "Execute only after clean v0.438 prereg commit.",
+        "Execute exactly 1536 reset births, one for every frozen lineage, using the frozen generation2 child identity.",
+        "Do not rerun inherited arm as a new sample.",
+        "Simulation and Simulation.step remain zero.",
+        "No pool widening/horizon extension/Selection/V7/new mutation mechanism."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "formal_counterfactual_execution_count": 0,
+        "target_path": "studies/d1z_subject_vm_generic_full_support_standing_generation2_founder_reset_counterfactual_v1/target.json",
+        "target_identity": "317420cd5a3d750b5fb6c1d1943c97128fd5b09514d78e920fdd78c4498b532a",
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_standing_generation2_founder_reset_counterfactual_v1",
+        "counterfactual_reset_births": 1536,
+        "lineage_count": 1536,
+        "eligible_founder_lineage_count": 376,
+        "formal_inherited_arm_resampled": false,
+        "fresh_random_supply_runs": 0,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-THREE-GENERATION-NEUTRAL-STANDING-FIRST-JOINT-STRUCTURAL-ACCUMULATION-REVIEW"
+        "EVID-SUBJECT-NN-FROZEN-170XXX-GENERATION2-INHERITED-VS-FOUNDER-RESET-COUNTERFACTUAL-PREREGISTRATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending frozen-panel founder-reset preregistration; no counterfactual birth executed.",
+      "result_summary": "Pending clean-commit single-use reset counterfactual; no 170xxx reset birth executed.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

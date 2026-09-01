@@ -10109,6 +10109,35 @@
         "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-STANDING-THREE-GENERATION-NEUTRAL-LINEAGE-ACCUMULATION-RESULT"
       ],
       "claim_boundary": "Deterministic structural replay of the two known formal positives only. Absence of direct final-core overlap is not a causal ablation; founder-reset counterfactual is required before claiming generation-1 necessity."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-FROZEN-170XXX-GENERATION2-INHERITED-VS-FOUNDER-RESET-COUNTERFACTUAL-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL",
+      "evidence_class": "PREREGISTRATION",
+      "status": "FROZEN_170XXX_G2_INHERITED_VS_FOUNDER_RESET_TARGET_FROZEN_ZERO_COUNTERFACTUAL_EXECUTION",
+      "source_doc": "docs/迭代/v0.438_frozen_170xxx_generation2_inherited_vs_founder_reset_counterfactual预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "target_identity": "317420cd5a3d750b5fb6c1d1943c97128fd5b09514d78e920fdd78c4498b532a",
+      "target_file_sha256": "5c6e1a1f1d34d90761354edf27411deeb47fad41775179081170f875d1509007",
+      "findings": {
+        "lineage_count": 1536,
+        "eligible_founder_lineage_count": 376,
+        "counterfactual_reset_births": 1536,
+        "formal_inherited_arm_resampled": false,
+        "same_generation2_child_identity": true,
+        "historical_mechanical_owner_gate_match_passed": true,
+        "fresh_170xxx_runtime_calls_prefreeze": 0,
+        "new_prevalence_claim": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.438_frozen_170xxx_generation2_inherited_vs_founder_reset_counterfactual预注册.md",
+        "studies/d1z_subject_vm_generic_full_support_standing_generation2_founder_reset_counterfactual_v1/target.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-THREE-GENERATION-NEUTRAL-STANDING-FIRST-JOINT-STRUCTURAL-ACCUMULATION-REVIEW"
+      ],
+      "claim_boundary": "Preregistered posthoc counterfactual only; no founder-reset 170xxx birth has executed. Formal inherited outcomes are known and reused, so later results decompose mechanism but do not provide fresh prevalence."
     }
   ]
 }

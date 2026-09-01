@@ -1,0 +1,11 @@
+{
+  "schema": "se-subject-vm-study-v1",
+  "study_id": "SUBJECT-NN-GENERIC-FULL-SUPPORT-STANDING-GENERATION2-FOUNDER-RESET-COUNTERFACTUAL-V1",
+  "prereg_experiment_id": "PREREGISTER_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL",
+  "execute_experiment_id": "EXECUTE_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_random_supply": false,
+  "counterfactual_reset_births": 1536,
+  "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_standing_generation2_founder_reset_counterfactual_v1"
+}
