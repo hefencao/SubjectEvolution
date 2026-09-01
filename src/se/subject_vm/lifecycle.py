@@ -403,6 +403,21 @@ def _mutate_topology_row(
         accounting.node_input_mutations += 1
         changed_fields += 1
 
+    # Generic cognition-token output projection.  The topology owner sees only
+    # the trace coordinate width; it does not inspect consumer/query semantics.
+    expressed = np.flatnonzero(storage.node_expressed[child_row])
+    if expressed.size and _draw(seed, 600) < float(cfg.node_trace_probability):
+        node = int(expressed[int(_draw(seed, 601) * expressed.size) % expressed.size])
+        trace_width = int(storage.cfg.trace.token_width)
+        choice = int(_draw(seed, 602) * (trace_width + 1)) % (trace_width + 1)
+        port = -1 if choice == trace_width else choice
+        storage.node_trace_port[child_row, node] = np.int16(port)
+        storage.node_trace_gate[child_row, node] = np.float32(
+            0.0 if port < 0 else _nonzero_gate(cfg, seed, 603, float(storage.node_trace_gate[child_row, node]))
+        )
+        accounting.node_trace_mutations += 1
+        changed_fields += 1
+
     expressed = np.flatnonzero(storage.node_expressed[child_row])
     if expressed.size and _draw(seed, 95) < float(cfg.node_output_probability):
         node = int(expressed[int(_draw(seed, 96) * expressed.size) % expressed.size])

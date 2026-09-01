@@ -4596,6 +4596,18 @@
         "EVID-SUBJECT-NN-ECOLOGICAL-ZERO-JOINT-OWNER-COMPOSITION-SELECTION-PROFILE-REVIEW"
       ],
       "next_p0": "ENGINEER_GENERIC_NODE_TRACE_PROJECTION_BIRTH_EVOLVABILITY"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-GENERIC-TRACE-PROJECTION-BIRTH-EVOLVABILITY-ENGINEERING",
+      "experiment_id": "ENGINEER_GENERIC_NODE_TRACE_PROJECTION_BIRTH_EVOLVABILITY",
+      "status": "ACCEPT_GENERIC_TRACE_EVOLVABILITY_REPAIR_MODERN_SUBJECT_VM_F1_ECOLOGY_COMPOSITION_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.447_generic_node_trace_projection_birth_evolvability工程实现.md",
+      "decision": "Accept the minimal generic engineering repair in the existing topology owner: default-off node trace-projection birth evolvability, role-neutral coordinate choice, bounded gate mutation and isolated deterministic streams 600..603. Do not interpret this as query supply or Selection evidence. After FULL validation, review current unified SubjectVM × F1 ecology config composition before any fresh standing supply or Selection target.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-TRACE-PROJECTION-BIRTH-EVOLVABILITY-ENGINEERING",
+        "EVID-SUBJECT-NN-SELECTION-BOOTSTRAP-TRACE-CAPABILITY-INTEGRATION-REVIEW"
+      ],
+      "next_p0": "REVIEW_MODERN_SUBJECT_VM_CAPABILITY_F1_ECOLOGY_CONFIG_COMPOSITION"
     }
   ]
 }

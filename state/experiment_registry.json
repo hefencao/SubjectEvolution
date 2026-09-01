@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_CARRIER_PRESERVING_SELECTION_BOOTSTRAP_TRACE_AND_CAPABILITY_INTEGRATION_SOURCE_FIRST",
+  "active_experiment_id": "ENGINEER_GENERIC_NODE_TRACE_PROJECTION_BIRTH_EVOLVABILITY",
   "next_experiment_ids": [
-    "ENGINEER_GENERIC_NODE_TRACE_PROJECTION_BIRTH_EVOLVABILITY"
+    "REVIEW_MODERN_SUBJECT_VM_CAPABILITY_F1_ECOLOGY_CONFIG_COMPOSITION"
   ],
   "experiments": [
     {
@@ -25547,12 +25547,12 @@
     {
       "id": "ENGINEER_GENERIC_NODE_TRACE_PROJECTION_BIRTH_EVOLVABILITY",
       "type": "ENGINEERING_UNIT",
-      "status": "PENDING_GENERIC_TOPOLOGY_OWNER_TRACE_PROJECTION_BIRTH_EVOLVABILITY",
+      "status": "COMPLETE_GENERIC_TOPOLOGY_TRACE_PROJECTION_BIRTH_EVOLVABILITY_FULL_VALIDATED",
       "evidence_class": "ENGINEERING_COMPONENT",
       "new_mechanism": true,
       "purpose": "Extend the existing role-neutral generic topology birth-evolution owner with bounded node trace-projection evolvability so cognition-token output coordinates can be created/reacquired heritably without query/source semantics.",
       "parent_experiment_id": "REVIEW_CARRIER_PRESERVING_SELECTION_BOOTSTRAP_TRACE_AND_CAPABILITY_INTEGRATION_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.446_selection_bootstrap_trace_projection_capability_integration_source-first审查.md",
+      "source_doc": "docs/迭代/v0.447_generic_node_trace_projection_birth_evolvability工程实现.md",
       "stop_conditions": [
         "Default configuration must remain probability zero so historical profiles preserve behavior unless explicitly opted in.",
         "Mutation must not inspect query token ports, source-recall semantics, world outcomes, fitness, reward, Selection labels or Action meaning.",
@@ -25595,13 +25595,84 @@
         "simulation_runs": 0,
         "simulation_step_calls": 0,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "shared_runtime_change": true,
+        "engineering_version": "0.270.0",
+        "node_trace_probability_default": 0.0,
+        "trace_surface_required_when_enabled": true,
+        "trace_coordinate_semantics_read": false,
+        "deterministic_streams": [
+          600,
+          601,
+          602,
+          603
+        ],
+        "stream_collision_with_existing_birth_mutators": false,
+        "accounting_field": "node_trace_mutations",
+        "legacy_zero_field_stripped_from_config_identity": true,
+        "dedicated_regression_passed": true,
+        "dedicated_regression_tests": 6,
+        "focused_topology_trace_namespace_tests_passed": 15,
+        "full_validation_profile": "full",
+        "full_validation_baseline": "2452b779",
+        "full_validation_complete_required": true,
+        "full_validation_pass_required": true,
+        "next_p0": "REVIEW_MODERN_SUBJECT_VM_CAPABILITY_F1_ECOLOGY_CONFIG_COMPOSITION",
+        "source_sha256": {
+          "src/se/subject_vm/config.py": "4e133beee9827dcb0649db26c7bbd5ad5b0dd6f53cb1641a7e4bd7b470678547",
+          "src/se/subject_vm/lifecycle.py": "b71cc0e70570ba9dba60708edcb0639de2409e07c1a0f483b952e450a0d12078",
+          "src/se/subject_vm/topology_evolution.py": "d0f51474f6cfc09a5528e9971d1ec5694efb1aee011aa8fd03bf92021a29f268",
+          "tests/test_subject_vm_trace_projection_birth_evolvability_v0447.py": "d9a7e258b6b8a19b9b31a1d25908675b33c8434948ca76a492a17580a4992472"
+        }
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-BOOTSTRAP-TRACE-CAPABILITY-INTEGRATION-REVIEW",
+        "EVID-SUBJECT-NN-GENERIC-TRACE-PROJECTION-BIRTH-EVOLVABILITY-ENGINEERING"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Existing generic topology evolution now has default-off, role-neutral node trace-projection birth evolvability using isolated deterministic streams 600..603. It can create/reacquire cognition-token output coordinates without query/source semantics, preserves legacy config identity when disabled, and advances shared-runtime version to 0.270.0. Commit is valid only after bounded FULL completes/passes; no fresh supply or Selection is claimed.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_MODERN_SUBJECT_VM_CAPABILITY_F1_ECOLOGY_CONFIG_COMPOSITION"
+      ]
+    },
+    {
+      "id": "REVIEW_MODERN_SUBJECT_VM_CAPABILITY_F1_ECOLOGY_CONFIG_COMPOSITION",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIM_MODERN_SUBJECT_VM_F1_ECOLOGY_CONFIG_COMPOSITION",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Compose the current unified SubjectVM capability surface with the existing F1 ecology/reproduction and standing/ecological graph-evolution contracts after generic trace-projection evolvability repair, before any fresh bootstrap supply or Selection target.",
+      "parent_experiment_id": "ENGINEER_GENERIC_NODE_TRACE_PROJECTION_BIRTH_EVOLVABILITY",
+      "source_doc": "docs/迭代/v0.447_generic_node_trace_projection_birth_evolvability工程实现.md",
+      "stop_conditions": [
+        "Simulation and Simulation.step remain zero; no fresh structural/mutation supply is read.",
+        "Use current unified SubjectVM capability authority rather than old F1 objective-entity-only SubjectVM config.",
+        "Preserve F1 world physics, reproduction, material flux and Selection owner; this unit reviews config/owner composition only.",
+        "Explicitly decide standing/bootstrap carrier invariants and ecological mutation field support, including generic node input/modulation/trace projection, before any fresh target.",
+        "Do not enable query/source-specific mutation, correlated owner gates, latent ownership, Selection/V7 or outcome-derived initialization."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
+        "source_first_only": true,
+        "current_unified_subject_vm_required": true,
+        "f1_physics_reproduction_reused": true,
+        "standing_owner_birth_probability_authority": 0.75,
+        "ecological_owner_birth_probability_authority": 0.01,
+        "generic_trace_evolvability_engineering_required": true,
+        "generic_trace_evolvability_version": "0.270.0",
+        "fresh_target_created": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-TRACE-PROJECTION-BIRTH-EVOLVABILITY-ENGINEERING",
         "EVID-SUBJECT-NN-SELECTION-BOOTSTRAP-TRACE-CAPABILITY-INTEGRATION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending generic engineering; no shared runtime change has been made yet.",
+      "result_summary": "Pending zero-Simulation config composition after generic trace-projection engineering; no fresh supply or Selection execution.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

@@ -2,7 +2,7 @@
 
 from .backend import Backend, BackendUnavailableError, resolve_backend, to_backend, to_numpy
 
-__version__ = "0.269.0"
+__version__ = "0.270.0"
 
 __all__ = [
     "Backend",

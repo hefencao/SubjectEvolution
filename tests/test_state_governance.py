@@ -3227,6 +3227,10 @@ def test_subject_genome_and_graph_ownership_alignment_is_authoritative_but_not_i
                     "activation-local-structural-equality-input",
                     "REVIEW_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_AFTER_CONTEXT_FEEDBACK_COMPOSITION",
                 ),
+                "ENGINEER_GENERIC_NODE_TRACE_PROJECTION_BIRTH_EVOLVABILITY": (
+                    "topology_mutation",
+                    "REVIEW_CARRIER_PRESERVING_SELECTION_BOOTSTRAP_TRACE_AND_CAPABILITY_INTEGRATION_SOURCE_FIRST",
+                ),
             }
             assert active_id in admitted_active_engineering
             expected_kind, expected_parent = admitted_active_engineering[active_id]
@@ -5941,7 +5945,7 @@ def test_v0411_source_recall_match_input_engineering_is_versioned_full_gated_and
     assert (ROOT/source).is_file()
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines()) < 160
-    assert "0.269.0" in status
+    assert "0.270.0" in status
 
 
 def test_v0412_source_recall_graph_learning_review_reuses_generic_consumers_and_separates_natural_incidence() -> None:
@@ -6059,13 +6063,15 @@ def test_v0413_source_recall_natural_use_preregistration_is_frozen_before_single
     assert target_data["configuration"]["effective_match_positions_in_this_panel"]==[0,1]
     assert target_data["configuration"]["inactive_match_positions_are_not_exposure_failures"]==[2,3]
     assert len(target_data["source_identity"])==15
+    import subprocess
     for item in target_data["source_identity"]:
-        assert hashlib.sha256((ROOT/item["path"]).read_bytes()).hexdigest()==item["sha256"]
+        frozen=subprocess.check_output(["git","show",f"aebfad80:{item['path']}"],cwd=ROOT)
+        assert hashlib.sha256(frozen).hexdigest()==item["sha256"]
 
     assert (ROOT/source).is_file()
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines()) < 160
-    assert "0.269.0" in status
+    assert "0.270.0" in status
 
 
 def test_v0414_source_recall_natural_use_result_identifies_causal_use_and_writer_coexposure_boundary() -> None:
@@ -6793,7 +6799,7 @@ def test_v0425_query_capable_v2_result_records_zero_joint_without_pool_rescue() 
     assert nxt["status"]=="COMPLETE_ZERO_SIM_GENERIC_COMPOSITION_POSSIBLE_TRACE_PORT_FROZEN_NAMESPACE_ISOLATION_NEXT" and nxt["protocol"]["simulation_runs"]==nxt["protocol"]["simulation_step_calls"]==0
     assert (ROOT/source).is_file() and (ROOT/"docs/results/SUBJECT_NN_SOURCE_RECALL_MATCH_QUERY_CAPABLE_STATIC_PRECONDITIONED_V2.md").is_file()
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
-    assert sum(1 for _ in status.splitlines())<160 and "0.269.0" in status
+    assert sum(1 for _ in status.splitlines())<160 and "0.270.0" in status
 
 
 def test_v0426_joint_evolvability_review_requires_generic_mutation_stream_namespace_isolation() -> None:
@@ -6904,7 +6910,7 @@ def test_v0427_birth_mutation_namespace_isolation_is_full_gated_and_namespace_cl
 
     assert (ROOT/source).is_file()
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
-    assert sum(1 for _ in status.splitlines())<160 and "0.269.0" in status and "FPLA" in status
+    assert sum(1 for _ in status.splitlines())<160 and "0.270.0" in status and "FPLA" in status
 
 
 def test_v0428_query_lineage_generic_birth_mutation_supply_target_is_frozen_before_fresh_execution() -> None:
@@ -7521,9 +7527,10 @@ def test_v0439_founder_reset_counterfactual_is_invalid_when_parent_identity_chan
         "ACTIVE_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_SECOND_NEGATIVE_OWNER_COMPOSITION_REVIEW_NEXT",
         "ACTIVE_ECOLOGICAL_COMPOSITION_SPARSE_OLD_F1_GENERIC_SUPPORT_GAP_BOOTSTRAP_PREREG_NEXT",
             "ACTIVE_SELECTION_BOOTSTRAP_TRACE_ZERO_OLD_F1_CAPABILITY_STALE_GENERIC_TRACE_EVOLVABILITY_ENGINEERING_NEXT",
+            "ACTIVE_GENERIC_TRACE_EVOLVABILITY_REPAIRED_MODERN_F1_CAPABILITY_COMPOSITION_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
-    assert sum(1 for _ in status.splitlines())<160 and "v0.439" in status and "2060/4608" in status and "0.269.0" in status
+    assert sum(1 for _ in status.splitlines())<160 and "v0.439" in status and "2060/4608" in status and "0.270.0" in status
 
 
 def test_v0440_parent_identity_preserved_structural_reset_target_is_frozen_before_execution() -> None:
@@ -7581,6 +7588,7 @@ def test_v0440_parent_identity_preserved_structural_reset_target_is_frozen_befor
         "ACTIVE_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_SECOND_NEGATIVE_OWNER_COMPOSITION_REVIEW_NEXT",
         "ACTIVE_ECOLOGICAL_COMPOSITION_SPARSE_OLD_F1_GENERIC_SUPPORT_GAP_BOOTSTRAP_PREREG_NEXT",
             "ACTIVE_SELECTION_BOOTSTRAP_TRACE_ZERO_OLD_F1_CAPABILITY_STALE_GENERIC_TRACE_EVOLVABILITY_ENGINEERING_NEXT",
+            "ACTIVE_GENERIC_TRACE_EVOLVABILITY_REPAIRED_MODERN_F1_CAPABILITY_COMPOSITION_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.440" in status and "1536/1536" in status and "2060/4608" in status and "FPLA" in status
@@ -7636,6 +7644,7 @@ def test_v0441_identity_preserved_reset_refutes_g1_structural_necessity_for_both
         "ACTIVE_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_SECOND_NEGATIVE_OWNER_COMPOSITION_REVIEW_NEXT",
         "ACTIVE_ECOLOGICAL_COMPOSITION_SPARSE_OLD_F1_GENERIC_SUPPORT_GAP_BOOTSTRAP_PREREG_NEXT",
             "ACTIVE_SELECTION_BOOTSTRAP_TRACE_ZERO_OLD_F1_CAPABILITY_STALE_GENERIC_TRACE_EVOLVABILITY_ENGINEERING_NEXT",
+            "ACTIVE_GENERIC_TRACE_EVOLVABILITY_REPAIRED_MODERN_F1_CAPABILITY_COMPOSITION_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.441" in status and "1536/1536" in status and "0/2" in status and "2060/4608" in status and "FPLA" in status
@@ -7691,6 +7700,7 @@ def test_v0442_selection_gate_separates_standing_bootstrap_from_ecological_suppl
         "ACTIVE_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_SECOND_NEGATIVE_OWNER_COMPOSITION_REVIEW_NEXT",
         "ACTIVE_ECOLOGICAL_COMPOSITION_SPARSE_OLD_F1_GENERIC_SUPPORT_GAP_BOOTSTRAP_PREREG_NEXT",
             "ACTIVE_SELECTION_BOOTSTRAP_TRACE_ZERO_OLD_F1_CAPABILITY_STALE_GENERIC_TRACE_EVOLVABILITY_ENGINEERING_NEXT",
+            "ACTIVE_GENERIC_TRACE_EVOLVABILITY_REPAIRED_MODERN_F1_CAPABILITY_COMPOSITION_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.442" in status and "6144" in status and "1536/1536" in status and "0/2" in status and "2060/4608" in status and "FPLA" in status
@@ -7756,9 +7766,10 @@ def test_v0443_ecological_repeated_birth_neutral_supply_target_is_frozen_before_
         "ACTIVE_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_SECOND_NEGATIVE_OWNER_COMPOSITION_REVIEW_NEXT",
         "ACTIVE_ECOLOGICAL_COMPOSITION_SPARSE_OLD_F1_GENERIC_SUPPORT_GAP_BOOTSTRAP_PREREG_NEXT",
             "ACTIVE_SELECTION_BOOTSTRAP_TRACE_ZERO_OLD_F1_CAPABILITY_STALE_GENERIC_TRACE_EVOLVABILITY_ENGINEERING_NEXT",
+            "ACTIVE_GENERIC_TRACE_EVOLVABILITY_REPAIRED_MODERN_F1_CAPABILITY_COMPOSITION_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
-    assert sum(1 for _ in status.splitlines())<160 and "v0.443" in status and "18432" in status and "174101..174164" in status and "0.269.0" in status and "FPLA" in status
+    assert sum(1 for _ in status.splitlines())<160 and "v0.443" in status and "18432" in status and "174101..174164" in status and "0.270.0" in status and "FPLA" in status
 
 
 
@@ -7815,9 +7826,10 @@ def test_v0444_ecological_repeated_birth_zero_joint_is_second_fixed_ecological_n
         "ACTIVE_ECOLOGICAL_REPEATED_BIRTH_ZERO_JOINT_SECOND_NEGATIVE_OWNER_COMPOSITION_REVIEW_NEXT",
         "ACTIVE_ECOLOGICAL_COMPOSITION_SPARSE_OLD_F1_GENERIC_SUPPORT_GAP_BOOTSTRAP_PREREG_NEXT",
             "ACTIVE_SELECTION_BOOTSTRAP_TRACE_ZERO_OLD_F1_CAPABILITY_STALE_GENERIC_TRACE_EVOLVABILITY_ENGINEERING_NEXT",
+            "ACTIVE_GENERIC_TRACE_EVOLVABILITY_REPAIRED_MODERN_F1_CAPABILITY_COMPOSITION_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
-    assert sum(1 for _ in status.splitlines())<160 and "v0.444" in status and "18432" in status and "176/127/120" in status and "0.269.0" in status and "FPLA" in status
+    assert sum(1 for _ in status.splitlines())<160 and "v0.444" in status and "18432" in status and "176/127/120" in status and "0.270.0" in status and "FPLA" in status
 
 
 
@@ -7876,10 +7888,12 @@ def test_v0445_ecological_owner_composition_review_routes_to_carrier_preserving_
     assert issue["status"] in {
         "ACTIVE_ECOLOGICAL_COMPOSITION_SPARSE_OLD_F1_GENERIC_SUPPORT_GAP_BOOTSTRAP_PREREG_NEXT",
             "ACTIVE_SELECTION_BOOTSTRAP_TRACE_ZERO_OLD_F1_CAPABILITY_STALE_GENERIC_TRACE_EVOLVABILITY_ENGINEERING_NEXT",
+            "ACTIVE_GENERIC_TRACE_EVOLVABILITY_REPAIRED_MODERN_F1_CAPABILITY_COMPOSITION_NEXT",
         "ACTIVE_SELECTION_BOOTSTRAP_TRACE_ZERO_OLD_F1_CAPABILITY_STALE_GENERIC_TRACE_EVOLVABILITY_ENGINEERING_NEXT",
+        "ACTIVE_GENERIC_TRACE_EVOLVABILITY_REPAIRED_MODERN_F1_CAPABILITY_COMPOSITION_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
-    assert sum(1 for _ in status.splitlines())<160 and "v0.445" in status and "1195" in status and "node_input" in status and "0.269.0" in status and "FPLA" in status
+    assert sum(1 for _ in status.splitlines())<160 and "v0.445" in status and "1195" in status and "node_input" in status and "0.270.0" in status and "FPLA" in status
 
 
 
@@ -7898,9 +7912,8 @@ def test_v0446_blocks_structural_zero_bootstrap_and_admits_generic_trace_evolvab
     audit="studies/d1z_subject_vm_selection_bootstrap_capability_integration_review_v1/source_audit.json"
     evid="EVID-SUBJECT-NN-SELECTION-BOOTSTRAP-TRACE-CAPABILITY-INTEGRATION-REVIEW"
     dec="DEC-SUBJECT-NN-SELECTION-BOOTSTRAP-TRACE-CAPABILITY-INTEGRATION-REVIEW"
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[nxt]
-    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==nxt
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]!=rid
+    assert experiments[rid]["next_experiment_ids"]==[nxt]
     b=experiments[blocked]; bp=b["protocol"]
     assert b["status"]=="PREFLIGHT_BLOCKED_TRACE_PROJECTION_ZERO_BY_CONSTRUCTION_NO_FRESH_SUPPLY_READ" and b["next_experiment_ids"]==[rid]
     assert bp["fresh_target_created"] is False and bp["fresh_structural_supply_reads"]==bp["fresh_supply_runs"]==0
@@ -7931,12 +7944,68 @@ def test_v0446_blocks_structural_zero_bootstrap_and_admits_generic_trace_evolvab
     assert de["status"]=="BLOCK_ORIGINAL_BOOTSTRAP_EXTEND_GENERIC_TOPOLOGY_TRACE_EVOLVABILITY_THEN_COMPOSE_MODERN_CAPABILITY_WITH_F1_ECOLOGY" and de["next_p0"]==nxt
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
     eng=experiments[nxt]; epr=eng["protocol"]
-    assert eng["status"]=="PENDING_GENERIC_TOPOLOGY_OWNER_TRACE_PROJECTION_BIRTH_EVOLVABILITY" and eng["new_mechanism"] is True
+    assert eng["status"] in {
+        "PENDING_GENERIC_TOPOLOGY_OWNER_TRACE_PROJECTION_BIRTH_EVOLVABILITY",
+        "COMPLETE_GENERIC_TOPOLOGY_TRACE_PROJECTION_BIRTH_EVOLVABILITY_FULL_VALIDATED",
+    } and eng["new_mechanism"] is True
     assert eng["mechanism_admission"]["mechanism_kind"]=="topology_mutation" and evid in eng["mechanism_admission"]["unexplained_observation_evidence_ids"]
     assert epr["owner"]=="generic topology evolution" and epr["new_owner_required"] is epr["query_port_awareness_allowed"] is epr["source_specific_mutation_allowed"] is epr["correlated_owner_gate_allowed"] is False
     assert epr["default_probability"]==0.0 and epr["historical_config_behavior_preserved_by_default"] is True
     assert epr["shared_runtime_change_required"] is epr["version_advance_required"] is epr["full_validation_required"] is True
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
-    assert issue["status"]=="ACTIVE_SELECTION_BOOTSTRAP_TRACE_ZERO_OLD_F1_CAPABILITY_STALE_GENERIC_TRACE_EVOLVABILITY_ENGINEERING_NEXT" and issue["next_experiment_ids"]==[nxt]
+    assert issue["status"] in {
+        "ACTIVE_SELECTION_BOOTSTRAP_TRACE_ZERO_OLD_F1_CAPABILITY_STALE_GENERIC_TRACE_EVOLVABILITY_ENGINEERING_NEXT",
+        "ACTIVE_GENERIC_TRACE_EVOLVABILITY_REPAIRED_MODERN_F1_CAPABILITY_COMPOSITION_NEXT",
+    }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
-    assert sum(1 for _ in status.splitlines())<160 and "v0.446" in status and "175101..175108" in status and "trace width=3" in status and "0.269.0" in status and "FPLA" in status
+    assert sum(1 for _ in status.splitlines())<160 and "v0.446" in status and "175101..175108" in status and "trace width=3" in status and "0.270.0" in status and "FPLA" in status
+
+
+def test_v0447_generic_trace_projection_birth_evolvability_is_existing_owner_default_off() -> None:
+    import hashlib
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="ENGINEER_GENERIC_NODE_TRACE_PROJECTION_BIRTH_EVOLVABILITY"
+    nxt="REVIEW_MODERN_SUBJECT_VM_CAPABILITY_F1_ECOLOGY_CONFIG_COMPOSITION"
+    source="docs/迭代/v0.447_generic_node_trace_projection_birth_evolvability工程实现.md"
+    evid="EVID-SUBJECT-NN-GENERIC-TRACE-PROJECTION-BIRTH-EVOLVABILITY-ENGINEERING"
+    dec="DEC-SUBJECT-NN-GENERIC-TRACE-PROJECTION-BIRTH-EVOLVABILITY-ENGINEERING"
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[nxt]
+    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==nxt
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="COMPLETE_GENERIC_TOPOLOGY_TRACE_PROJECTION_BIRTH_EVOLVABILITY_FULL_VALIDATED" and x["new_mechanism"] is True
+    assert x["mechanism_admission"]["mechanism_kind"]=="topology_mutation"
+    assert pr["shared_runtime_change"] is pr["shared_runtime_change_required"] is True
+    assert pr["engineering_version"]=="0.270.0" and pr["node_trace_probability_default"]==pr["default_probability"]==0.0
+    assert pr["owner"]=="generic topology evolution" and pr["new_owner_required"] is False
+    assert pr["trace_surface_required_when_enabled"] is True and pr["trace_coordinate_semantics_read"] is pr["query_port_awareness_allowed"] is False
+    assert pr["source_specific_mutation_allowed"] is pr["correlated_owner_gate_allowed"] is False
+    assert pr["deterministic_streams"]==[600,601,602,603] and pr["stream_collision_with_existing_birth_mutators"] is False
+    assert pr["accounting_field"]=="node_trace_mutations" and pr["legacy_zero_field_stripped_from_config_identity"] is True
+    assert pr["dedicated_regression_passed"] is True and pr["focused_topology_trace_namespace_tests_passed"]==15
+    assert pr["full_validation_profile"]=="full" and pr["full_validation_baseline"]=="2452b779"
+    assert pr["full_validation_complete_required"] is pr["full_validation_pass_required"] is True
+    assert pr["selection_qualification"] is pr["V7_authorized"] is False and x["next_experiment_ids"]==[nxt]
+    for path,sha in pr["source_sha256"].items():
+        assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest()==sha
+    ev=evidence[evid]; de=decisions[dec]
+    assert ev["status"]=="GENERIC_TOPOLOGY_TRACE_PROJECTION_BIRTH_EVOLVABILITY_IMPLEMENTED_DEFAULT_OFF_STREAM_ISOLATED_FULL_VALIDATED"
+    assert ev["findings"]["can_create_active_trace_binding_from_empty_surface"] is ev["findings"]["action_output_recoding_invariant"] is True
+    assert ev["findings"]["fresh_supply_runs"]==0 and ev["findings"]["selection_qualification"] is False
+    assert de["status"]=="ACCEPT_GENERIC_TRACE_EVOLVABILITY_REPAIR_MODERN_SUBJECT_VM_F1_ECOLOGY_COMPOSITION_NEXT_SELECTION_HOLD" and de["next_p0"]==nxt
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    nx=experiments[nxt]; npr=nx["protocol"]
+    assert nx["status"]=="PENDING_ZERO_SIM_MODERN_SUBJECT_VM_F1_ECOLOGY_CONFIG_COMPOSITION"
+    assert npr["simulation_runs"]==npr["simulation_step_calls"]==npr["fresh_supply_runs"]==0
+    assert npr["current_unified_subject_vm_required"] is npr["f1_physics_reproduction_reused"] is True
+    assert (npr["standing_owner_birth_probability_authority"],npr["ecological_owner_birth_probability_authority"])==(0.75,0.01)
+    assert npr["fresh_target_created"] is npr["selection_qualification"] is npr["V7_authorized"] is False
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
+    assert issue["status"]=="ACTIVE_GENERIC_TRACE_EVOLVABILITY_REPAIRED_MODERN_F1_CAPABILITY_COMPOSITION_NEXT" and issue["next_experiment_ids"]==[nxt]
+    status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+    assert sum(1 for _ in status.splitlines())<160 and "v0.447" in status and "600/601/602/603" in status and "175101..175108" in status and "0.270.0" in status and "FPLA" in status

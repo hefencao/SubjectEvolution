@@ -10436,6 +10436,50 @@
         "EVID-SUBJECT-NN-ECOLOGICAL-ZERO-JOINT-OWNER-COMPOSITION-SELECTION-PROFILE-REVIEW"
       ],
       "claim_boundary": "Zero-Simulation source/config preflight. Establishes structural impossibility of the blocked bootstrap design and a generic trace-projection evolvability/integration gap; it does not execute fresh supply, implement engineering, qualify Selection, or authorize query-specific mutation."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-GENERIC-TRACE-PROJECTION-BIRTH-EVOLVABILITY-ENGINEERING",
+      "experiment_id": "ENGINEER_GENERIC_NODE_TRACE_PROJECTION_BIRTH_EVOLVABILITY",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "status": "GENERIC_TOPOLOGY_TRACE_PROJECTION_BIRTH_EVOLVABILITY_IMPLEMENTED_DEFAULT_OFF_STREAM_ISOLATED_FULL_VALIDATED",
+      "source_doc": "docs/迭代/v0.447_generic_node_trace_projection_birth_evolvability工程实现.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "engineering_version": "0.270.0",
+      "findings": {
+        "owner": "existing generic topology evolution",
+        "new_owner_created": false,
+        "node_trace_probability_default": 0.0,
+        "enabled_requires_trace_surface": true,
+        "semantic_query_port_awareness": false,
+        "source_specific_mutation": false,
+        "correlated_owner_gate": false,
+        "deterministic_streams": [
+          600,
+          601,
+          602,
+          603
+        ],
+        "stream_collision_observed": false,
+        "can_create_active_trace_binding_from_empty_surface": true,
+        "action_output_recoding_invariant": true,
+        "legacy_zero_field_config_identity_preserved": true,
+        "focused_topology_trace_namespace_tests_passed": 15,
+        "full_validation_required_before_commit": true,
+        "fresh_supply_runs": 0,
+        "selection_qualification": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.447_generic_node_trace_projection_birth_evolvability工程实现.md",
+        "src/se/subject_vm/config.py",
+        "src/se/subject_vm/lifecycle.py",
+        "src/se/subject_vm/topology_evolution.py",
+        "tests/test_subject_vm_trace_projection_birth_evolvability_v0447.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTION-BOOTSTRAP-TRACE-CAPABILITY-INTEGRATION-REVIEW"
+      ],
+      "claim_boundary": "Shared-runtime engineering only. Adds a default-off generic trace-projection birth field to the existing topology owner; no fresh structural supply, query prevalence, F1 ecology integration, fitness enrichment, Selection or V7 claim."
     }
   ]
 }

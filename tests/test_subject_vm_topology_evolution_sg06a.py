@@ -149,6 +149,7 @@ def test_sg06a_config_is_opt_in_and_preserves_prior_canonical_identity() -> None
         asdict(replace(load_config("configs/mvp_small.json"), subject_vm=_cfg(mutate=False, physical=False)))
     )
     assert "node_modulation_probability" not in legacy_enabled["subject_vm"]["topology_evolution"]
+    assert "node_trace_probability" not in legacy_enabled["subject_vm"]["topology_evolution"]
     assert "reward" not in str(asdict(enabled)).lower()
     assert "value" not in str(asdict(enabled.topology_evolution)).lower()
     base = load_config("configs/mvp_small.json")

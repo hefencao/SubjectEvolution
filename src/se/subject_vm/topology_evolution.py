@@ -51,6 +51,7 @@ class SubjectVMTopologyEvolutionAccounting:
     node_period_mutations: int = 0
     node_bias_mutations: int = 0
     node_input_mutations: int = 0
+    node_trace_mutations: int = 0
     node_output_mutations: int = 0
     node_modulation_mutations: int = 0
     node_retention_mutations: int = 0
