@@ -2286,14 +2286,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_INTERVENTION_DEBT_IDENTIFIED_UNASSISTED_BASELINE_SELECTION_GRADIENT_DESIGN_NEXT",
-      "question": "Can the unified entity-local Subject Graph preserve a Goal through infeasible candidates, use ordered cognition operations plus bounded entity/relation references to traverse X/Y reproduction -> energy residual -> A insufficient -> B viable, and learn to compress the deep chain without oracle targets or designer value?",
+      "status": "ACTIVE_HORIZONTAL_EXCHANGE_BOTTLENECK_SINGLE_PARENT_RECOMBINATION_ADMISSION_NEXT",
+      "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "GENERAL_SUBSTRATE_PRESENT_NATURAL_COMPOSITION_EXPOSURE_SPARSE_UNASSISTED_BASELINE_NEXT",
-          "statement": "General graph, recall, relation-use and lifetime-learning substrate is present, but natural owner-local structural/exposure composition is sparse. Current evidence is confounded by fixed founder scaffolding and linkage aids, so unassisted incidence must be measured before adding a new owner.",
+          "status": "GENERAL_SUBSTRATE_PRESENT_HORIZONTAL_INFORMATION_FLOW_PARTIAL_UNIFIED_KNOWLEDGE_OPEN",
+          "statement": "Entity-local graph/recall/learning substrate and inter-entity transport components exist. Legacy exact-context knowledge can affect a zero-direct-sample recipient, but unified evolved structured knowledge flow through the Subject Graph is not qualified; horizontal lifetime discovery reuse is therefore a plausible emergence bottleneck, though not isolated as the cause of the current F1 bridge negative.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2327,17 +2327,18 @@
             "EVID-SUBJECT-NN-PRODUCTION-F1-GENERIC-TRACE-ALLELE-FACT-BUNDLE-IDENTIFIABILITY-REVIEW",
             "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ECOLOGICAL-BRIDGE-OPPORTUNITY-PREREGISTRATION",
             "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ECOLOGICAL-BRIDGE-OPPORTUNITY-RESULT",
-            "EVID-SUBJECT-NN-PRODUCTION-F1-INTERVENTION-DEBT-SUBSTRATE-GRADIENT-SCALE-REVIEW"
+            "EVID-SUBJECT-NN-PRODUCTION-F1-INTERVENTION-DEBT-SUBSTRATE-GRADIENT-SCALE-REVIEW",
+            "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_UNASSISTED_SUBJECT_VM_EVOLUTION_BASELINE_AND_SELECTION_GRADIENT_DESIGN"
+            "REVIEW_CROSS_PARENT_RECOMBINATION_MINIMAL_ABI_PROBE_AND_ANCESTRY_ADMISSION"
           ]
         },
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "NO_GENERIC_OWNER_MISSING_HEREDITARY_SEARCH_GEOMETRY_OPEN_NOT_ADMITTED",
-          "statement": "Existing graph/learning owners can implement the required causal ingredients and generic mutation is active. A broader hereditary search-geometry limitation is plausible, but latent ownership/recombination necessity is not isolated while the baseline remains scaffolded and ecological gradient stability is unresolved.",
+          "status": "SINGLE_PARENT_CLONAL_HEREDITY_FIRST_CLASS_SEARCH_GEOMETRY_BOTTLENECK_RECOMBINATION_ADMISSION_NEXT",
+          "statement": "Production heredity categorically has one parent for entity genotype and SubjectVM structure. Formed bundles are preserved and have repeatable cross-generation consequences, but partial structures discovered in different lineages cannot directly combine. This is now a first-class general search-geometry bottleneck sufficient to reopen a role-neutral cross-parent recombination ABI/probe/ancestry admission review; recombination itself is not yet admitted.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2376,17 +2377,18 @@
             "EVID-SUBJECT-NN-PRODUCTION-F1-GENERIC-TRACE-ALLELE-FACT-BUNDLE-IDENTIFIABILITY-REVIEW",
             "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ECOLOGICAL-BRIDGE-OPPORTUNITY-PREREGISTRATION",
             "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ECOLOGICAL-BRIDGE-OPPORTUNITY-RESULT",
-            "EVID-SUBJECT-NN-PRODUCTION-F1-INTERVENTION-DEBT-SUBSTRATE-GRADIENT-SCALE-REVIEW"
+            "EVID-SUBJECT-NN-PRODUCTION-F1-INTERVENTION-DEBT-SUBSTRATE-GRADIENT-SCALE-REVIEW",
+            "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_UNASSISTED_SUBJECT_VM_EVOLUTION_BASELINE_AND_SELECTION_GRADIENT_DESIGN"
+            "REVIEW_CROSS_PARENT_RECOMBINATION_MINIMAL_ABI_PROBE_AND_ANCESTRY_ADMISSION"
           ]
         },
         {
           "id": "HYP-SUBNNR0-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "NO_DESIGNER_REWARD_NEEDED_ECOLOGICAL_GRADIENT_STABILITY_OPEN",
-          "statement": "No scalar designer reward/value owner is required or admitted. Ordinary lifecycle consequences already create reproductive effects; the open issue is whether they provide a stable context-average gradient for adaptive cognition rather than strongly world-dependent signed effects.",
+          "status": "NO_DESIGNER_REWARD_KNOWLEDGE_CAN_CREATE_DISTRIBUTED_UTILITY_HYPOTHESIS_ONLY",
+          "statement": "No scalar designer reward/value owner is required or admitted. Horizontal knowledge flow could allow query, recall or learning contributions from one entity to acquire ordinary ecological utility through effects on other entities and later consequences, but transfer/source identity must not itself define value or correctness; this remains a future hypothesis.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-GOAL-PC1-DEVELOPMENT",
@@ -2416,16 +2418,17 @@
             "EVID-SUBJECT-NN-PRODUCTION-F1-GENERIC-TRACE-ALLELE-FACT-BUNDLE-IDENTIFIABILITY-REVIEW",
             "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ECOLOGICAL-BRIDGE-OPPORTUNITY-PREREGISTRATION",
             "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ECOLOGICAL-BRIDGE-OPPORTUNITY-RESULT",
-            "EVID-SUBJECT-NN-PRODUCTION-F1-INTERVENTION-DEBT-SUBSTRATE-GRADIENT-SCALE-REVIEW"
+            "EVID-SUBJECT-NN-PRODUCTION-F1-INTERVENTION-DEBT-SUBSTRATE-GRADIENT-SCALE-REVIEW",
+            "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_UNASSISTED_SUBJECT_VM_EVOLUTION_BASELINE_AND_SELECTION_GRADIENT_DESIGN"
+            "REVIEW_CROSS_PARENT_RECOMBINATION_MINIMAL_ABI_PROBE_AND_ANCESTRY_ADMISSION"
           ]
         },
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "ORDINARY_SELECTION_LEVERAGE_PRESENT_DIRECTION_CONTEXT_DEPENDENT_GRADIENT_DESIGN_NEXT",
+          "status": "ORDINARY_SELECTION_LEVERAGE_PRESENT_GRADIENT_CONTEXT_DEPENDENT_ENVIRONMENT_REVIEW_RETAINED_P1",
           "statement": "Ordinary lifecycle Selection leverage is not absent: replicated structure ACF and Learning→fitness witnesses exist. However SG-47 and intrinsic-plasticity panels show strong cross-world sign/context dependence, so gradient stability must be separated from structural supply before further evolution claims.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
@@ -2459,17 +2462,18 @@
             "EVID-SUBJECT-NN-PRODUCTION-F1-GENERIC-TRACE-ALLELE-FACT-BUNDLE-IDENTIFIABILITY-REVIEW",
             "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ECOLOGICAL-BRIDGE-OPPORTUNITY-PREREGISTRATION",
             "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ECOLOGICAL-BRIDGE-OPPORTUNITY-RESULT",
-            "EVID-SUBJECT-NN-PRODUCTION-F1-INTERVENTION-DEBT-SUBSTRATE-GRADIENT-SCALE-REVIEW"
+            "EVID-SUBJECT-NN-PRODUCTION-F1-INTERVENTION-DEBT-SUBSTRATE-GRADIENT-SCALE-REVIEW",
+            "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_UNASSISTED_SUBJECT_VM_EVOLUTION_BASELINE_AND_SELECTION_GRADIENT_DESIGN"
+            "REVIEW_CROSS_PARENT_RECOMBINATION_MINIMAL_ABI_PROBE_AND_ANCESTRY_ADMISSION"
           ]
         },
         {
           "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "INTERVENTION_DEBT_IDENTIFIED_UNASSISTED_BASELINE_REQUIRED",
-          "statement": "The current query/downstream route is identifiable as a diagnostic, but fixed standing scaffold/bootstrap, NGLK linkage and exact source-recall relation can themselves narrow the search. The next identifiable comparison is an unassisted baseline plus independent ecological-gradient and scale analyses, not another assisted joint-supply round.",
+          "status": "SOURCE_RECALL_EQUALITY_DIAGNOSTIC_ONLY_EMERGENT_RELATION_BINDING_OPEN",
+          "statement": "The exact source-recall equality input remains useful for causal identifiability but precomputes a relation the network might otherwise need to learn. It is therefore an L1 explicit-equality control, not an unassisted cognition requirement; future natural baselines should compare match-off emergent binding against this upper-bound rather than optimize toward the bit.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2502,15 +2506,16 @@
             "EVID-SUBJECT-NN-PRODUCTION-F1-GENERIC-TRACE-ALLELE-FACT-BUNDLE-IDENTIFIABILITY-REVIEW",
             "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ECOLOGICAL-BRIDGE-OPPORTUNITY-PREREGISTRATION",
             "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ECOLOGICAL-BRIDGE-OPPORTUNITY-RESULT",
-            "EVID-SUBJECT-NN-PRODUCTION-F1-INTERVENTION-DEBT-SUBSTRATE-GRADIENT-SCALE-REVIEW"
+            "EVID-SUBJECT-NN-PRODUCTION-F1-INTERVENTION-DEBT-SUBSTRATE-GRADIENT-SCALE-REVIEW",
+            "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_UNASSISTED_SUBJECT_VM_EVOLUTION_BASELINE_AND_SELECTION_GRADIENT_DESIGN"
+            "REVIEW_CROSS_PARENT_RECOMBINATION_MINIMAL_ABI_PROBE_AND_ANCESTRY_ADMISSION"
           ]
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_UNASSISTED_SUBJECT_VM_EVOLUTION_BASELINE_AND_SELECTION_GRADIENT_DESIGN"
+        "REVIEW_CROSS_PARENT_RECOMBINATION_MINIMAL_ABI_PROBE_AND_ANCESTRY_ADMISSION"
       ],
       "note": "v0.456 NGLK implementation is complete at source/focused level; bounded FULL on baseline 5841c998 is the sole remaining engineering commit gate. No fresh supply/Selection inference before FULL closure."
     },
@@ -5841,7 +5846,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_UNASSISTED_SUBJECT_VM_EVOLUTION_BASELINE_AND_SELECTION_GRADIENT_DESIGN"
+    "REVIEW_CROSS_PARENT_RECOMBINATION_MINIMAL_ABI_PROBE_AND_ANCESTRY_ADMISSION"
   ],
-  "note": "v0.465 demotes F1 study fixtures from the natural-evolution baseline and separates general substrate, ecological-gradient stability, finite clonal search scale and hereditary organization. No held mechanism is admitted; design an unassisted baseline before any long-scale run or recombination/ownership admission."
+  "note": "v0.466 classifies horizontal exchange explicitly: production heredity is single-parent clonal; legacy knowledge/communication provide partial horizontal information substrate but unified evolved structured knowledge flow is open. Next is zero-Simulation cross-parent heredity ABI/probe/ancestry admission only; v0.465 unassisted baseline/gradient remains P1 and unified knowledge integration P2. No runtime mechanism or Selection/V7 is admitted."
 }

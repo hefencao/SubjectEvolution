@@ -14,7 +14,9 @@
       "limits": [
         "Named regions remain engineering priors, not semantic proof",
         "General prediction/generalization/topology capability is not implied"
-      ]
+      ],
+      "maturity_level": "L3_PRODUCTION_CORE",
+      "emergence_role": "Entity-local compute/retained-state substrate; not a horizontal heredity or knowledge-exchange mechanism."
     },
     {
       "id": "CAP-SG44-BOUNDED-DISTRIBUTED-ATTRIBUTION",
@@ -98,8 +100,11 @@
       ],
       "limits": [
         "Legacy mutually-exclusive comparison baseline only; not simultaneous with SubjectVM optional Action residual",
-        "Exact-context propagation only; not knowledge acquisition, generalization, selection, or production architecture qualification"
-      ]
+        "Exact-context propagation only; not unified SubjectGraph knowledge acquisition/generalization/selection or production architecture qualification",
+        "Must not be interpreted as a free teacher/value channel; source identity alone carries no correctness authority"
+      ],
+      "maturity_level": "L2_DEVELOPMENT_SUPPORTED",
+      "emergence_role": "Existing horizontal information-transfer baseline: proves copied local consequence evidence can change a recipient Action, but remains legacy/exact-context and is not the unified SubjectGraph knowledge architecture."
     },
     {
       "id": "CAP-GENERALIZATION-LEARNING-CONTROL",
@@ -586,7 +591,8 @@
         "EVID-PRED-GOAL-PC1-INDEPENDENT"
       ],
       "supports": "bounded deferred-cue Goal-like persistence/re-entry with exact early-event selection, counterfactual necessity, context-dependent request/no-request and step-specific task-derived Goal/request/prediction process credit",
-      "does_not_support": "natural/open Goal semantics, autonomous/endogenous assessor correctness, social/knowledge/self teacher authority, open-ended General Solver planning, Desire, Q/value/topology"
+      "does_not_support": "natural/open Goal semantics, autonomous/endogenous assessor correctness, social/knowledge/self teacher authority, open-ended General Solver planning, Desire, Q/value/topology",
+      "maturity_level": "L2_DEVELOPMENT_SUPPORTED"
     },
     {
       "id": "CAP-PRED-PC0-PROCESS-CREDIT",
@@ -1273,7 +1279,8 @@
         "EVID-SUBJECT-NN-NATURAL-LIFETIME-PLASTICITY-CAUSAL-CUT-REPLICATION"
       ],
       "supports": "Under a frozen two-cohort fresh qualification, existing ordinary feedback-plasticity produces strict first-write-before-stable-owner-persistent-read-before-later-same-owner canonical Action divergence in 5 evaluable pairs, with recurrence in both predeclared cohorts (A 3/7, B 2/7). 14/16 pairs are evaluable; two no-write sources are opportunity censors. All 14 evaluable pairs preserve a strict-later written-owner learned-state difference/read path, and independent raw-only recomputation exactly matches the panel.",
-      "does_not_support": "Universal per-source Learning prevalence, v0.287 E6-specific gate qualification, designer reward/value/Goal/correct Action, fitness or Selection advantage, acquired learned-state heredity, cross-generation enrichment, solver/planner/Q/topology or catalytic qualification. Identified/evaluable 5/14 is descriptive only and is not a threshold."
+      "does_not_support": "Universal per-source Learning prevalence, v0.287 E6-specific gate qualification, designer reward/value/Goal/correct Action, fitness or Selection advantage, acquired learned-state heredity, cross-generation enrichment, solver/planner/Q/topology or catalytic qualification. Identified/evaluable 5/14 is descriptive only and is not a threshold.",
+      "maturity_level": "L2_DEVELOPMENT_SUPPORTED"
     },
     {
       "id": "CAP-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-INPUT",
@@ -1303,7 +1310,79 @@
         "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION"
       ],
       "supports": "A default-off cumulative ObjectiveItem input schema exposes an exact binary [retained item logical position × current recall token position 0..3] source-equality relation inside the same live Subject Graph activation after Shared Recall selection. Ordinary input construction keeps these ports zero until selection; activation uses copy-on-write overlay, preserves recall-token position, zeros under source-cut/one-sided ID shuffle, remains invariant under two-sided stable-ID recoding, and leaves old schemas/state/checkpoints unchanged. Impact-required shared-runtime bounded FULL validates the extension.",
-      "does_not_support": "Raw event/item IDs, Goal/value/reward/priority/correctness/winner semantics, candidate comparison/ranking, semantic task relevance, persisted selected-recall state, altered recall width/search/read/ingress cost or recall evolution, proof that current graph topology or lifetime Learning naturally exploits the relation, natural X/Y→A→B solving, Selection/V7, generalization, topology qualification, critic/Q/planner/teacher or a second cognitive network."
+      "does_not_support": "Raw event/item IDs, Goal/value/reward/priority/correctness/winner semantics, candidate comparison/ranking, semantic task relevance, persisted selected-recall state, altered recall width/search/read/ingress cost or recall evolution, proof that current graph topology or lifetime Learning naturally exploits the relation, natural X/Y→A→B solving, Selection/V7, generalization, topology qualification, critic/Q/planner/teacher or a second cognitive network.",
+      "maturity_level": "L1_COMPONENT_DIAGNOSTIC",
+      "emergence_role": "Explicit equality upper-bound / diagnostic scaffold. Natural or unassisted cognition must not require this precomputed relation; future experiments should compare emergent binding with the bit off against this explicit-equality control."
+    },
+    {
+      "id": "CAP-SUBJECT-HEREDITY-SINGLE-PARENT-CLONAL",
+      "status": "IMPLEMENTED_PRODUCTION_SINGLE_PARENT_CLONAL_BOUNDARY",
+      "maturity_level": "L3_PRODUCTION_CORE",
+      "claim": "Production birth currently inherits entity genotype and SubjectVM structural state from exactly one accepted parent, then applies configured mutation; there is no mate/second-parent/co-parent recombination ABI.",
+      "source_docs": [
+        "docs/ARCHITECTURE.md",
+        "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md",
+        "docs/迭代/v0.455_generic_structural_gene_linkage_recombination_evolvability设计审查.md",
+        "docs/results/SUBJECT_NN_NATURAL_STRUCTURAL_INHERITANCE_CROSS_GENERATION_REPLICATION.md"
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW",
+        "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION",
+        "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION-REPLICATION",
+        "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW"
+      ],
+      "emergence_role": "Vertical within-lineage hereditary channel only. It preserves formed bundles but cannot directly combine partial structures discovered in different lineages.",
+      "limits": [
+        "No cross-parent recombination or second-parent ancestry",
+        "Does not imply recombination would improve fitness",
+        "Raw node/edge array index is not an admitted cross-parent gene-homology rule"
+      ]
+    },
+    {
+      "id": "CAP-SUBJECT-ROLE-NEUTRAL-INTER-ENTITY-INFORMATION-TRANSPORT",
+      "status": "DEVELOPMENT_SUPPORTED_COMPONENT_CHAIN",
+      "maturity_level": "L2_DEVELOPMENT_SUPPORTED",
+      "claim": "Existing SubjectGraph/communication components can project role-neutral carriers, physically deliver SignalEvents, ingest them at a receiver, select a receiver target through graph-owned projection, and causally alter receiver Action in controlled conditions; transport-mediated lineage-frequency response has an independent replication.",
+      "source_docs": [
+        "docs/results/COMMUNICATION_SENDER_C3.md",
+        "docs/results/COMMUNICATION_CAUSAL_C4B.md",
+        "docs/results/COMMUNICATION_C7_TARGET_SELECTION.md",
+        "docs/results/COMMUNICATION_C8D_INDEPENDENT_REPLICATION.md",
+        "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md"
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW"
+      ],
+      "emergence_role": "Horizontal information transport substrate; it is not yet a structured knowledge lifecycle or evolved language.",
+      "limits": [
+        "C8e did not qualify a stable positive communication-capacity selection direction",
+        "Carrier semantics/knowledge verification/generalization are not implied",
+        "Does not qualify language or a free social teacher"
+      ]
+    },
+    {
+      "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
+      "status": "PARTIAL_SUBSTRATE_PRESENT_UNIFIED_EVOLVED_FLOW_NOT_QUALIFIED",
+      "maturity_level": "L0_INTEGRATION_OPEN",
+      "claim": "Legacy knowledge transfer, role-neutral communication transport, and a SubjectVM knowledge-response ingress component exist separately, but they are not yet qualified as one unified, evolvable, provenance-preserving, costed inter-entity structured-knowledge lifecycle inside the Subject Graph.",
+      "source_docs": [
+        "docs/KNOWLEDGE_ARCHITECTURE.md",
+        "docs/ARCHITECTURE.md",
+        "docs/results/KNOW_CONTROL_01_KNOWLEDGE_PROPAGATION.md",
+        "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md"
+      ],
+      "evidence_ids": [
+        "EVID-KNOW-OWNER-AUDIT",
+        "EVID-KNOW-CONTROL-01-DEVELOPMENT",
+        "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW"
+      ],
+      "emergence_role": "Required long-term horizontal discovery-reuse capability for open-ended emergence, but not isolated as the sole cause of the current F1 bridge failure.",
+      "limits": [
+        "No current unified natural knowledge-use/verification/selection qualification",
+        "Must account for corruption/staleness/source provenance and later calibration",
+        "Must account for sender/receiver/storage/attention/routing/verification costs",
+        "Must not create a second cognition network, teacher/value owner, or correct-query shortcut"
+      ]
     }
   ]
 }

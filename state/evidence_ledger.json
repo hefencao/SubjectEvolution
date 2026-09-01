@@ -11346,6 +11346,50 @@
         "EVID-SUBJECT-NN-PRODUCTION-F1-GENERIC-TRACE-ALLELE-FACT-BUNDLE-IDENTIFIABILITY-REVIEW"
       ],
       "claim_boundary": "Zero-Simulation source/config/result synthesis. It demotes study interventions and compares competing explanations; it does not establish natural long-run evolutionary failure, add reward, qualify Selection, or admit a new hereditary/neural mechanism."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW",
+      "experiment_id": "REVIEW_SUBJECT_HORIZONTAL_EXCHANGE_EMERGENCE_PRIORITY_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "SINGLE_PARENT_FIRST_CLASS_BOTTLENECK_KNOWLEDGE_PARTIAL_HORIZONTAL_SUBSTRATE_RECOMBINATION_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "single_parent_clonal_heredity_production": true,
+        "cross_parent_recombination_abi_present": false,
+        "legacy_knowledge_transfer_action_effect_supported": true,
+        "role_neutral_information_transport_supported": true,
+        "subject_vm_knowledge_response_ingress_component_present": true,
+        "unified_evolved_structured_knowledge_flow_qualified": false,
+        "source_recall_exact_match_disposition": "L1_DIAGNOSTIC_EXPLICIT_EQUALITY_UPPER_BOUND_NOT_UNASSISTED_REQUIREMENT",
+        "single_parent_promoted_to_first_class_emergence_bottleneck": true,
+        "knowledge_flow_long_term_architecture_required": true,
+        "knowledge_integration_current_failure_causal_necessity_isolated": false,
+        "next_priority": "REVIEW_CROSS_PARENT_RECOMBINATION_MINIMAL_ABI_PROBE_AND_ANCESTRY_ADMISSION",
+        "runtime_mechanism_admitted": false,
+        "recombination_admitted": false,
+        "knowledge_integration_admitted": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "review_canonical_sha256": "f703aa74af458021c8b6441d1173ca91f3ae713dd727a2f950cee5917a012d70",
+        "review_file_sha256": "3d4a994755e58d90d91cc97ad3be20be810cabe2714a1069338b2bfe35a07359"
+      },
+      "artifacts": [
+        "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md",
+        "studies/d1z_subject_vm_horizontal_exchange_emergence_priority_review_v1/README.md",
+        "studies/d1z_subject_vm_horizontal_exchange_emergence_priority_review_v1/run_review.py",
+        "studies/d1z_subject_vm_horizontal_exchange_emergence_priority_review_v1/review.json",
+        "studies/d1z_subject_vm_horizontal_exchange_emergence_priority_review_v1/test_contract.py",
+        "state/capability_registry.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-PRODUCTION-F1-INTERVENTION-DEBT-SUBSTRATE-GRADIENT-SCALE-REVIEW",
+        "EVID-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW",
+        "EVID-KNOW-CONTROL-01-DEVELOPMENT"
+      ],
+      "claim_boundary": "Zero-Simulation capability/source synthesis. It identifies single-parent heredity as a general production search-geometry restriction and structured knowledge flow as a partially implemented long-term horizontal capability; it does not prove recombination fitness benefit, admit a two-parent runtime, qualify unified knowledge evolution, or authorize Selection/V7."
     }
   ]
 }

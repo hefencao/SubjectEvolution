@@ -1,0 +1,130 @@
+{
+  "V7_authorized": false,
+  "canonical_sha256": "f703aa74af458021c8b6441d1173ca91f3ae713dd727a2f950cee5917a012d70",
+  "cross_parent_recombination_admitted": false,
+  "emergence_bottleneck_model": {
+    "assessment": "The architecture is not a dead compute substrate, but horizontal composition is materially constrained. Single-parent heredity is now a first-class plausible emergence bottleneck; structured knowledge propagation is a required long-term architecture capability but is not isolated as the cause of the current bridge failure.",
+    "environment": "ordinary consequences exist, but stable context-average gradient for cognition/communication is not qualified",
+    "horizontal_genetic_channel": "absent in production: one accepted parent supplies genotype and SubjectVM structure",
+    "horizontal_information_channel": "partial: legacy knowledge transfer and role-neutral communication exist, but unified evolved SubjectGraph structured-knowledge flow is not qualified",
+    "relation_abstraction": "source-recall exact equality is a useful opt-in diagnostic but may bypass emergence of learned relational binding if required by a natural baseline",
+    "vertical_within_lineage_channel": "implemented: inheritance + mutation + lifetime learning"
+  },
+  "environment_disposition": "OPEN_AFTER_ORTHOGONALIZATION: environment may need richer/stabler opportunity structure, especially once horizontal information flow exists, but do not tune reward or resource physics to make a held capability positive.",
+  "fresh_supply_runs": 0,
+  "implemented_capability_levels": {
+    "L0_not_qualified_or_not_implemented": {
+      "cross_parent_recombination": false,
+      "natural_open_goal_semantics": false,
+      "stable_general_positive_communication_selection_gradient": false,
+      "unified_evolved_inter_entity_structured_knowledge_flow": false
+    },
+    "L1_component_or_diagnostic": {
+      "NGLK_is_experimental_linkage_scaffold": true,
+      "source_recall_exact_match_is_diagnostic_scaffold": true,
+      "subject_vm_knowledge_response_ingress_present": true
+    },
+    "L2_development_supported": {
+      "bounded_goal_like_persistence_existing": true,
+      "legacy_exact_context_knowledge_transfer_action_effect": true,
+      "ordinary_lifetime_learning_existing": true,
+      "role_neutral_physical_communication_transport_demographic_effect_replicated": true
+    },
+    "L3_production_core": {
+      "cross_parent_recombination_abi_present": false,
+      "entity_genotype_single_parent_copy_then_mutation": true,
+      "ordinary_structural_inheritance_has_cross_generation_consequence": true,
+      "single_parent_clonal_heredity": true,
+      "subject_vm_single_parent_structure_inheritance": true
+    }
+  },
+  "knowledge_future_probe_contract": {
+    "cost_axes": [
+      "sender transfer",
+      "receiver transfer",
+      "storage/maintenance",
+      "attention/selection",
+      "routing compute",
+      "verification"
+    ],
+    "cuts": [
+      "transfer-cut",
+      "content/permutation recoding",
+      "wrong/corrupted-content",
+      "verification-cut",
+      "SubjectGraph-ingress cut"
+    ],
+    "forbidden": [
+      "free teacher channel",
+      "correct query injection",
+      "source authority by identity alone",
+      "observer-selected useful content",
+      "knowledge-specific reward"
+    ]
+  },
+  "knowledge_integration_admitted": false,
+  "knowledge_integration_risks": {
+    "false_or_corrupted_knowledge_required_control": true,
+    "integration_now_risks_stalling_current_evolution_line": true,
+    "knowledge_must_not_become_teacher_value_or_correctness_label": true,
+    "legacy_parallel_policy_shortcut": true,
+    "query_or_learning_may_gain_independent_ecological_utility_via_transferred_evidence_but_not_predeclared_value": true,
+    "sender_receiver_externality_changes_selection_gradient": true,
+    "source_content_provenance_and_identity_probe_required": true,
+    "storage_attention_transfer_receive_compute_cost_required": true,
+    "subject_vm_ingress_component_exists_but_unified_natural_use_not_qualified": true,
+    "verification_and_delayed_calibration_required": true
+  },
+  "priority": {
+    "P0": "REVIEW_CROSS_PARENT_RECOMBINATION_MINIMAL_ABI_PROBE_AND_ANCESTRY_ADMISSION",
+    "P1": "REVIEW_UNASSISTED_SUBJECT_VM_EVOLUTION_BASELINE_AND_SELECTION_GRADIENT_DESIGN",
+    "P2": "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION",
+    "why_single_parent_first": [
+      "Directly removes a known production search-geometry restriction without adding a new cognitive evidence/value channel.",
+      "Can be decomposed and mechanically/probe validated at zero-world birth boundaries before ecology.",
+      "Knowledge integration would simultaneously alter transport, content representation, provenance, verification/credit, physical cost and ecological externalities.",
+      "Keeping knowledge propagation deferred by one unit avoids blocking the current evolution line while preserving it as required architecture work."
+    ]
+  },
+  "recombination_admission_risks": {
+    "default_off_exact_parity_required": true,
+    "edge_reference_integrity_and_repair_bias": true,
+    "entity_genotype_recombination_semantics": true,
+    "learned_dynamic_state_must_reset_no_lamarckian_transfer": true,
+    "mate_choice_and_dual_parent_energy_cost_deferred_from_first_component": true,
+    "mutation_after_recombination_order_must_be_frozen": true,
+    "parent_order_symmetry_required_for_role_neutral_mode": true,
+    "raw_node_index_crossover_rejected_as_unjustified_homology": true,
+    "second_parent_request_and_allocation_abi": true,
+    "selection_dynamics_change_deferred_from_first_component": true,
+    "subject_vm_gene_locus_correspondence_missing": true,
+    "two_parent_ancestry_dag_or_sidecar_required": true
+  },
+  "recombination_probe_contract": {
+    "first_stage": "component-level two-parent heredity/recombination ABI with externally supplied parent pair only for mechanics; no natural mate selection or ecological advantage claim",
+    "must_not_use": [
+      "query",
+      "source-recall",
+      "port20",
+      "Goal",
+      "correct Action",
+      "fitness outcome"
+    ],
+    "must_test": [
+      "parent permutation symmetry",
+      "parent allele provenance",
+      "generic multi-locus composition",
+      "edge-reference validity",
+      "default-off parity",
+      "newborn dynamic-state reset",
+      "clone/checkpoint identity"
+    ]
+  },
+  "runtime_changes": 0,
+  "runtime_mechanism_admitted": false,
+  "schema": "se-subject-vm-horizontal-exchange-emergence-priority-review-v1",
+  "selection_qualification": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_recall_disposition": "KEEP_DEFAULT_OFF_DIAGNOSTIC; NATURAL/UNASSISTED BASELINES MUST NOT REQUIRE IT. Future work should compare emergent token/context/relation binding against this diagnostic upper-bound rather than evolve toward the equality bit itself."
+}

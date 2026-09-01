@@ -68,16 +68,16 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "REVIEW_PRODUCTION_F1_ECOLOGICAL_BRIDGE_ZERO_PARAMETER_SUFFICIENCY_HEREDITARY_ORGANIZATION_SOURCE_FIRST",
-    "status": "COMPLETE_INTERVENTION_DEBT_DEMOTED_GRADIENT_AND_SCALE_BEFORE_HEREDITY_ADMISSION",
-    "purpose": "Demote artificial F1 study fixtures from the natural-evolution baseline and separate substrate, ecological-gradient, scale and heredity explanations before any held mechanism admission.",
-    "next_p0": "REVIEW_UNASSISTED_SUBJECT_VM_EVOLUTION_BASELINE_AND_SELECTION_GRADIENT_DESIGN"
+    "id": "REVIEW_SUBJECT_HORIZONTAL_EXCHANGE_EMERGENCE_PRIORITY_SOURCE_FIRST",
+    "status": "COMPLETE_HORIZONTAL_EXCHANGE_CAPABILITY_LEVELS_SINGLE_PARENT_FIRST_CLASS_BOTTLENECK_RECOMBINATION_REVIEW_NEXT",
+    "purpose": "Classify existing capabilities by maturity and separate horizontal genetic exchange from horizontal structured-information exchange before choosing the next mechanism-admission order.",
+    "next_p0": "REVIEW_CROSS_PARENT_RECOMBINATION_MINIMAL_ABI_PROBE_AND_ANCESTRY_ADMISSION"
   },
-  "active_experiment_id": "REVIEW_PRODUCTION_F1_ECOLOGICAL_BRIDGE_ZERO_PARAMETER_SUFFICIENCY_HEREDITARY_ORGANIZATION_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_SUBJECT_HORIZONTAL_EXCHANGE_EMERGENCE_PRIORITY_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_UNASSISTED_SUBJECT_VM_EVOLUTION_BASELINE_AND_SELECTION_GRADIENT_DESIGN"
+    "REVIEW_CROSS_PARENT_RECOMBINATION_MINIMAL_ABI_PROBE_AND_ANCESTRY_ADMISSION"
   ],
-  "active_iteration_source": "docs/迭代/v0.458_production_f1_unified_subject_vm_profile工程实现.md",
+  "active_iteration_source": "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0"
   ],

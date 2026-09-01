@@ -118,6 +118,12 @@ checkpoint 兼容层只有通过明确的版本化默认值，才能补建旧版
 
 环境多元性和主体能力属于演化代码，不是普通参数。资源种类、固定波形或单一期末指标都不能替代环境构建；完整环境设计见 `docs/ENVIRONMENT_OBJECT_PROCESS_OBSERVATION.md`。
 
+## 5.1 当前遗传/繁殖组合边界
+
+当前 production reproduction 是 **single-parent clonal heredity + mutation**。`BirthRequestPlan` 只有一组 parent row/entity/subject identity；entity genotype 从该 parent 复制后逐 trait mutation，SubjectVM structural state 也从同一 parent 复制后执行已启用的 birth mutators。当前没有 mate/second-parent/co-parent ABI，也没有 cross-parent recombination。
+
+这意味着同一亲本内已经形成的 structural bundle 可被稳定继承，但不同 lineage 分别发现的 partial structure 不能在一次 birth 中直接组合。该事实是当前实现边界，不等价于“recombination 已被证明能提高 fitness”；未来若准入双亲遗传，必须另行定义 gene/locus correspondence、双亲 ancestry、edge reference integrity、parent-order symmetry、mutation 顺序和 reproduction cost，不能把 node/edge 数组位置直接当作未经论证的同源基因。
+
 ## 6. Legacy 社会与知识基线
 
 material-interest 与 transferred-knowledge 机制保留为固定认知比较基线。它们可以产生延迟且可审计的证据，但不拥有 Subject VM 的主 action-residual 路径。
@@ -130,7 +136,7 @@ material-interest 与 transferred-knowledge 机制保留为固定认知比较基
 - 缺失历史身份时保留为 orphan，不得重新指派；
 - group detection 默认为观察结果，除非另有 Epoch 合同授予控制权。
 
-这些基线不得扩展为第二套竞争主体网络。
+这些基线不得扩展为第二套竞争主体网络。当前还存在 SubjectVM 的可选 knowledge-response feedback ingress，以及独立资格过的 role-neutral physical SignalEvent carrier/receiver seams；这些组件说明项目并非没有跨个体信息传输底座。但“legacy copy transfer / physical carrier / SubjectVM ingress”尚未组成一个已资格化的、可演化的统一 structured-knowledge lifecycle。未来集成必须保留 source/provenance、错误/过时内容、verification、bounded storage/attention 与 sender/receiver/compute 物理成本，且 transferred evidence 不能自动成为 teacher、value 或 correct query。
 
 ## 7. 统一 Subject Graph VM
 

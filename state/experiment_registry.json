@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_PRODUCTION_F1_ECOLOGICAL_BRIDGE_ZERO_PARAMETER_SUFFICIENCY_HEREDITARY_ORGANIZATION_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_SUBJECT_HORIZONTAL_EXCHANGE_EMERGENCE_PRIORITY_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_UNASSISTED_SUBJECT_VM_EVOLUTION_BASELINE_AND_SELECTION_GRADIENT_DESIGN"
+    "REVIEW_CROSS_PARENT_RECOMBINATION_MINIMAL_ABI_PROBE_AND_ANCESTRY_ADMISSION"
   ],
   "experiments": [
     {
@@ -27279,7 +27279,7 @@
     {
       "id": "REVIEW_UNASSISTED_SUBJECT_VM_EVOLUTION_BASELINE_AND_SELECTION_GRADIENT_DESIGN",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIM_UNASSISTED_BASELINE_AND_SELECTION_GRADIENT_DESIGN",
+      "status": "DEFERRED_SEQUENCE_P1_AFTER_CROSS_PARENT_ADMISSION_REVIEW",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Design a truly unassisted SubjectVM evolutionary baseline that removes study-only founder/bootstrap/linkage/strategy surgery from the natural arm, and separately define how to measure context-average ecological selection-gradient stability before any long-scale run or hereditary-mechanism admission.",
@@ -27307,7 +27307,90 @@
         "EVID-SUBJECT-NN-PRODUCTION-F1-INTERVENTION-DEBT-SUBSTRATE-GRADIENT-SCALE-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation design review only. No unassisted world target or new heredity mechanism is authorized yet.",
+      "result_summary": "Still required from v0.465, but reordered to P1 after the zero-Simulation cross-parent heredity ABI/probe/ancestry admission review. No unassisted world target has been created.",
+      "development_seeds": [],
+      "next_experiment_ids": []
+    },
+    {
+      "id": "REVIEW_SUBJECT_HORIZONTAL_EXCHANGE_EMERGENCE_PRIORITY_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "COMPLETE_HORIZONTAL_EXCHANGE_CAPABILITY_LEVELS_SINGLE_PARENT_FIRST_CLASS_BOTTLENECK_RECOMBINATION_REVIEW_NEXT",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Classify implemented hereditary/information-flow capabilities by maturity, reassess single-parent heredity and structured knowledge propagation as emergence bottlenecks, and choose a minimally confounded admission order.",
+      "parent_experiment_id": "REVIEW_PRODUCTION_F1_ECOLOGICAL_BRIDGE_ZERO_PARAMETER_SUFFICIENCY_HEREDITARY_ORGANIZATION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md",
+      "stop_conditions": [
+        "Zero Simulation/world/fitness/Selection and no fresh supply.",
+        "Do not implement recombination or unified knowledge integration in this review.",
+        "Do not use query/source-recall/Goal/correct Action/fitness to design a hereditary operator.",
+        "Treat existing knowledge/communication components as partial substrate, not proof of unified knowledge evolution.",
+        "Preserve v0.465 unassisted baseline/gradient review as a later independent gate."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
+        "runtime_changes": 0,
+        "capability_registry_updated": true,
+        "single_parent_first_class_bottleneck": true,
+        "knowledge_flow_required_long_term": true,
+        "knowledge_integration_deferred_one_unit": true,
+        "recombination_admitted": false,
+        "knowledge_integration_admitted": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "review_path": "studies/d1z_subject_vm_horizontal_exchange_emergence_priority_review_v1/review.json",
+        "review_canonical_sha256": "f703aa74af458021c8b6441d1173ca91f3ae713dd727a2f950cee5917a012d70",
+        "review_file_sha256": "3d4a994755e58d90d91cc97ad3be20be810cabe2714a1069338b2bfe35a07359"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Current production heredity is exactly single-parent for entity genotype and SubjectVM structure; existing structural heredity has repeatable world consequences but cannot directly combine partial structures across lineages. Legacy knowledge transfer and role-neutral communication already provide horizontal information-transfer components, while unified evolved SubjectGraph knowledge flow remains unqualified. Reopen a zero-Simulation recombination ABI/probe/ancestry admission review first; keep knowledge integration high-priority P2 and unassisted/gradient design P1. No runtime mechanism admitted.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_CROSS_PARENT_RECOMBINATION_MINIMAL_ABI_PROBE_AND_ANCESTRY_ADMISSION"
+      ]
+    },
+    {
+      "id": "REVIEW_CROSS_PARENT_RECOMBINATION_MINIMAL_ABI_PROBE_AND_ANCESTRY_ADMISSION",
+      "type": "MECHANISM_ADMISSION_REVIEW",
+      "status": "PENDING_ZERO_SIM_CROSS_PARENT_HEREDITY_ABI_PROBE_ANCESTRY_REVIEW",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Determine the smallest role-neutral two-parent heredity/recombination contract that can combine generic hereditary material without assuming node-array positional homology, while preserving ancestry, edge validity, parent symmetry, newborn reset and default-off parity.",
+      "parent_experiment_id": "REVIEW_SUBJECT_HORIZONTAL_EXCHANGE_EMERGENCE_PRIORITY_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md",
+      "stop_conditions": [
+        "Zero Simulation/world/fitness/Selection and no fresh supply.",
+        "No runtime implementation until gene/locus correspondence and ancestry contracts are frozen.",
+        "Do not use query, source-recall, port20, Goal, correct Action or fitness to define crossover, repair or pass/fail.",
+        "Reject raw node/edge array-index crossover unless generic homology is independently justified.",
+        "Mate choice, dual-parent ecological cost and assortative selection remain deferred from the first component.",
+        "No learned/dynamic state inheritance; default-off single-parent parity is mandatory."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
+        "second_parent_abi_review_required": true,
+        "gene_locus_correspondence_review_required": true,
+        "ancestry_review_required": true,
+        "parent_order_symmetry_required": true,
+        "edge_integrity_review_required": true,
+        "probe_contract_required": true,
+        "runtime_mechanism_admitted": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW",
+        "EVID-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation admission review only. It may admit a later default-off component design, but no two-parent runtime, mate selection, ecological experiment or Selection claim exists yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
