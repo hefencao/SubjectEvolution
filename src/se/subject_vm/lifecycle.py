@@ -22,6 +22,10 @@ from .thought_event import SubjectVMThoughtEventRecallAccounting
 SUBJECT_VM_NO_MUTATION_SCHEMA = "none-v1"
 SUBJECT_VM_RECALL_STRUCTURE_MUTATION_SCHEMA = "bounded-recall-structure-birth-mutation-v1"
 _MASK64 = (1 << 64) - 1
+# Namespace 0 preserves the historical identity-derived mutation stream exactly.
+# Only owners with an actual cross-owner stream collision receive a non-zero
+# namespace so unrelated deterministic birth mutation remains byte-for-byte stable.
+_MUTATION_NAMESPACE_FEEDBACK_PLASTICITY = 0x46504C41  # "FPLA"
 
 
 @dataclass(frozen=True)
@@ -38,15 +42,27 @@ def _mix64(value: int) -> int:
     return (value ^ (value >> 31)) & _MASK64
 
 
-def _draw(seed: int, stream: int) -> float:
-    mixed = _mix64(int(seed) ^ _mix64(int(stream) + 1))
+def _mutation_namespace_seed(seed: int, namespace: int) -> int:
+    """Return a stable owner-local mutation seed while preserving namespace 0 exactly."""
+    ns = int(namespace)
+    if ns == 0:
+        return int(seed)
+    return _mix64(int(seed) ^ _mix64(ns))
+
+
+def _draw(seed: int, stream: int, *, namespace: int = 0) -> float:
+    namespaced_seed = _mutation_namespace_seed(seed, namespace)
+    mixed = _mix64(int(namespaced_seed) ^ _mix64(int(stream) + 1))
     return float((mixed >> 11) * (1.0 / (1 << 53)))
 
 
-def _signed_unit(seed: int, stream: int) -> float:
+def _signed_unit(seed: int, stream: int, *, namespace: int = 0) -> float:
     # Deterministic, bounded approximately-normal perturbation without consuming
     # the simulation random stream.  The 12-uniform sum is centered at zero.
-    return sum(_draw(seed, stream * 16 + offset) for offset in range(12)) - 6.0
+    return sum(
+        _draw(seed, stream * 16 + offset, namespace=namespace)
+        for offset in range(12)
+    ) - 6.0
 
 
 def _identity_seed(
@@ -292,12 +308,21 @@ def _mutated_retention(cfg: object, seed: int, stream: int, current: float) -> f
     return float(proposal)
 
 
-def _nonzero_gate(cfg: object, seed: int, stream: int, current: float = 0.0) -> float:
-    proposal = float(current) + float(cfg.gate_mutation_std) * _signed_unit(seed, stream)
+def _nonzero_gate(
+    cfg: object,
+    seed: int,
+    stream: int,
+    current: float = 0.0,
+    *,
+    namespace: int = 0,
+) -> float:
+    proposal = float(current) + float(cfg.gate_mutation_std) * _signed_unit(
+        seed, stream, namespace=namespace
+    )
     proposal = float(np.clip(proposal, float(cfg.gate_min), float(cfg.gate_max)))
     if abs(proposal) < 1.0e-7:
         fallback = max(float(cfg.gate_mutation_std) * 0.5, 1.0e-4)
-        sign = -1.0 if _draw(seed, stream + 1) < 0.5 else 1.0
+        sign = -1.0 if _draw(seed, stream + 1, namespace=namespace) < 0.5 else 1.0
         proposal = float(np.clip(sign * fallback, float(cfg.gate_min), float(cfg.gate_max)))
     return proposal
 
@@ -608,14 +633,20 @@ def _mutate_feedback_plasticity_row(
         child_entity_id=int(child_entity_id),
         child_subject_id=int(child_subject_id),
     )
-    if _draw(seed, 100) >= float(cfg.mutation_probability):
+    namespace = _MUTATION_NAMESPACE_FEEDBACK_PLASTICITY
+    if _draw(seed, 100, namespace=namespace) >= float(cfg.mutation_probability):
         return
     changed = False
     expressed_nodes = np.flatnonzero(storage.node_expressed[child_row])
-    if expressed_nodes.size and _draw(seed, 101) < float(cfg.node_eligibility_probability):
-        node = int(expressed_nodes[int(_draw(seed, 102) * expressed_nodes.size) % expressed_nodes.size])
+    if expressed_nodes.size and _draw(seed, 101, namespace=namespace) < float(cfg.node_eligibility_probability):
+        node = int(
+            expressed_nodes[
+                int(_draw(seed, 102, namespace=namespace) * expressed_nodes.size)
+                % expressed_nodes.size
+            ]
+        )
         active = bool(storage.node_plasticity_flags[child_row, node] & np.uint8(1))
-        if active and _draw(seed, 103) < float(cfg.disable_probability):
+        if active and _draw(seed, 103, namespace=namespace) < float(cfg.disable_probability):
             storage.node_plasticity_flags[child_row, node] &= np.uint8(~1 & 0xFF)
             storage.node_eligibility_gate[child_row, node] = np.float32(0.0)
             storage.node_eligibility_temporal_mix[child_row, node] = np.float32(0.0)
@@ -623,10 +654,15 @@ def _mutate_feedback_plasticity_row(
         else:
             storage.node_plasticity_flags[child_row, node] |= np.uint8(1)
             storage.node_eligibility_gate[child_row, node] = np.float32(
-                _nonzero_gate(cfg, seed, 104, float(storage.node_eligibility_gate[child_row, node]))
+                _nonzero_gate(
+                    cfg, seed, 104, float(storage.node_eligibility_gate[child_row, node]),
+                    namespace=namespace,
+                )
             )
             if storage.cfg.eligibility.temporal_mix_clip > 0.0:
-                mix = float(storage.node_eligibility_temporal_mix[child_row, node]) + float(cfg.gate_mutation_std) * _signed_unit(seed, 105)
+                mix = float(storage.node_eligibility_temporal_mix[child_row, node]) + float(cfg.gate_mutation_std) * _signed_unit(
+                    seed, 105, namespace=namespace
+                )
                 storage.node_eligibility_temporal_mix[child_row, node] = np.float32(
                     np.clip(mix, -float(storage.cfg.eligibility.temporal_mix_clip), float(storage.cfg.eligibility.temporal_mix_clip))
                 )
@@ -634,10 +670,15 @@ def _mutate_feedback_plasticity_row(
         accounting.node_eligibility_mutations += 1
         changed = True
     expressed_edges = np.flatnonzero(storage.edge_expressed[child_row])
-    if expressed_edges.size and _draw(seed, 106) < float(cfg.edge_eligibility_probability):
-        edge = int(expressed_edges[int(_draw(seed, 107) * expressed_edges.size) % expressed_edges.size])
+    if expressed_edges.size and _draw(seed, 106, namespace=namespace) < float(cfg.edge_eligibility_probability):
+        edge = int(
+            expressed_edges[
+                int(_draw(seed, 107, namespace=namespace) * expressed_edges.size)
+                % expressed_edges.size
+            ]
+        )
         active = bool(storage.plasticity_flags[child_row, edge] & np.uint8(1))
-        if active and _draw(seed, 108) < float(cfg.disable_probability):
+        if active and _draw(seed, 108, namespace=namespace) < float(cfg.disable_probability):
             storage.plasticity_flags[child_row, edge] &= np.uint8(~1 & 0xFF)
             storage.edge_eligibility_gate[child_row, edge] = np.float32(0.0)
             storage.edge_eligibility_temporal_mix[child_row, edge] = np.float32(0.0)
@@ -645,10 +686,15 @@ def _mutate_feedback_plasticity_row(
         else:
             storage.plasticity_flags[child_row, edge] |= np.uint8(1)
             storage.edge_eligibility_gate[child_row, edge] = np.float32(
-                _nonzero_gate(cfg, seed, 109, float(storage.edge_eligibility_gate[child_row, edge]))
+                _nonzero_gate(
+                    cfg, seed, 109, float(storage.edge_eligibility_gate[child_row, edge]),
+                    namespace=namespace,
+                )
             )
             if storage.cfg.eligibility.temporal_mix_clip > 0.0:
-                mix = float(storage.edge_eligibility_temporal_mix[child_row, edge]) + float(cfg.gate_mutation_std) * _signed_unit(seed, 110)
+                mix = float(storage.edge_eligibility_temporal_mix[child_row, edge]) + float(cfg.gate_mutation_std) * _signed_unit(
+                    seed, 110, namespace=namespace
+                )
                 storage.edge_eligibility_temporal_mix[child_row, edge] = np.float32(
                     np.clip(mix, -float(storage.cfg.eligibility.temporal_mix_clip), float(storage.cfg.eligibility.temporal_mix_clip))
                 )

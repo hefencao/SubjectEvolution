@@ -9677,6 +9677,49 @@
         "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-ACTIVE-USE-WRITER-COEXPOSURE-REVIEW"
       ],
       "claim_boundary": "Zero-Simulation generic evolvability review. Establishes an implementation-level stream-namespace identifiability defect and a generic trace-port mutation limitation; does not establish trace-mutation necessity, mutation supply, fitness/Selection enrichment, correlated motif necessity, latent ownership or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-BIRTH-MUTATION-STREAM-NAMESPACE-ISOLATION-IMPLEMENTATION",
+      "experiment_id": "ENGINEER_SUBJECT_VM_BIRTH_MUTATION_STREAM_NAMESPACE_ISOLATION",
+      "evidence_class": "IMPLEMENTATION_TEST",
+      "status": "SUPPORTED_GENERIC_BIRTH_MUTATION_STREAM_NAMESPACE_ISOLATION_FULL_VALIDATED",
+      "source_doc": "docs/迭代/v0.427_SubjectVM_birth_mutation_stream_namespace_isolation工程.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "engineering_version": "0.269.0",
+      "runtime_schema": "se-subject-vm-runtime-v26",
+      "findings": {
+        "namespace_zero_legacy_exact": true,
+        "feedback_plasticity_namespace": "FPLA",
+        "direct_stream_isolation": true,
+        "signed_substream_isolation": true,
+        "mutation_probability_changed": false,
+        "mutation_field_scope_changed": false,
+        "trace_projection_mutation_added": false,
+        "source_recall_semantic_branch_added": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.427_SubjectVM_birth_mutation_stream_namespace_isolation工程.md",
+        "src/se/subject_vm/lifecycle.py",
+        "tests/test_subject_vm_birth_mutation_stream_namespace.py",
+        "tests/test_subject_vm_feedback_plasticity.py",
+        "tests/test_subject_vm_topology_evolution_sg06a.py"
+      ],
+      "result": "Focused namespace/topology/plasticity regressions pass and bounded core FULL completes 61/61 across 280 core files / 5 shards with zero nonzero batches and zero timeouts at source fingerprint 9eeb5576....",
+      "claim_boundary": "Generic deterministic birth-mutation RNG namespace engineering only. Does not establish combined mutation supply, trace-port mutation necessity, source-recall-specific motif, Selection, fitness enrichment, latent ownership or V7.",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-DOWNSTREAM-JOINT-EVOLVABILITY-REVIEW"
+      ],
+      "full_validation_report_path": ".validation/FULL_TEST_REPORT_v0427_final.json",
+      "full_validation_report_sha256": "6797ffbb1997564e51c549146c90dcf1606eb6dc33ac552d3dbea3d8d68b0511",
+      "full_validation_source_tree_sha256": "8bdabb4b33cf40ba083214eada8f414bbad776164449dadeca9df57e3c4d0e78",
+      "full_validation_core_test_file_count": 280,
+      "full_validation_discovered_test_file_count": 494,
+      "full_validation_shard_count": 5,
+      "full_validation_planned_batch_count": 61,
+      "full_validation_completed_batch_count": 61,
+      "full_validation_nonzero_batch_count": 0,
+      "full_validation_timeout_count": 0
     }
   ]
 }

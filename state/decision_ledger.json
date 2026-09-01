@@ -4356,6 +4356,18 @@
         "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-DOWNSTREAM-JOINT-EVOLVABILITY-REVIEW"
       ],
       "next_p0": "ENGINEER_SUBJECT_VM_BIRTH_MUTATION_STREAM_NAMESPACE_ISOLATION"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-BIRTH-MUTATION-STREAM-NAMESPACE-ISOLATION-IMPLEMENTATION",
+      "experiment_id": "ENGINEER_SUBJECT_VM_BIRTH_MUTATION_STREAM_NAMESPACE_ISOLATION",
+      "status": "ENGINEERING_COMPLETE_GENERIC_MUTATION_STREAM_NAMESPACE_ISOLATED_FULL_VALIDATED_GENERIC_SUPPLY_PREREG_NEXT",
+      "source_doc": "docs/迭代/v0.427_SubjectVM_birth_mutation_stream_namespace_isolation工程.md",
+      "decision": "Accept the minimal generic birth-mutation RNG namespace repair at engineering version 0.269.0 after focused regressions and bounded core FULL 61/61. Namespace 0 preserves historical deterministic draws; only feedback-plasticity birth mutation moves to stable FPLA key space, including signed/gate substreams, removing the observed topology/plasticity mechanical stream collision without changing mutation probabilities or field scope. Next preregister a zero-Simulation, query-positive-lineage generic combined birth-mutation supply audit. Do not add trace-port mutation, source-recall-specific correlated motif, latent ownership, Selection or V7 from this engineering result.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-BIRTH-MUTATION-STREAM-NAMESPACE-ISOLATION-IMPLEMENTATION",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-DOWNSTREAM-JOINT-EVOLVABILITY-REVIEW"
+      ],
+      "next_p0": "PREREGISTER_SOURCE_RECALL_MATCH_QUERY_POSITIVE_LINEAGE_GENERIC_COMBINED_BIRTH_MUTATION_SUPPLY_AUDIT"
     }
   ]
 }
