@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ENGINEER_GENERIC_NODE_TRACE_PROJECTION_BIRTH_EVOLVABILITY",
+  "active_experiment_id": "REVIEW_MODERN_SUBJECT_VM_CAPABILITY_F1_ECOLOGY_CONFIG_COMPOSITION",
   "next_experiment_ids": [
-    "REVIEW_MODERN_SUBJECT_VM_CAPABILITY_F1_ECOLOGY_CONFIG_COMPOSITION"
+    "PREREGISTER_FRESH_MODERN_F1_CARRIER_PRESERVING_STANDING_BOOTSTRAP_SUPPLY_AUDIT"
   ],
   "experiments": [
     {
@@ -25639,12 +25639,12 @@
     {
       "id": "REVIEW_MODERN_SUBJECT_VM_CAPABILITY_F1_ECOLOGY_CONFIG_COMPOSITION",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIM_MODERN_SUBJECT_VM_F1_ECOLOGY_CONFIG_COMPOSITION",
+      "status": "COMPLETE_ZERO_SIM_OWNER_BY_OWNER_MODERN_F1_CONFIG_COMPOSITION_VALID_FRESH_STANDING_PREREG_NEXT",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Compose the current unified SubjectVM capability surface with the existing F1 ecology/reproduction and standing/ecological graph-evolution contracts after generic trace-projection evolvability repair, before any fresh bootstrap supply or Selection target.",
       "parent_experiment_id": "ENGINEER_GENERIC_NODE_TRACE_PROJECTION_BIRTH_EVOLVABILITY",
-      "source_doc": "docs/迭代/v0.447_generic_node_trace_projection_birth_evolvability工程实现.md",
+      "source_doc": "docs/迭代/v0.448_modern_subject_vm_f1_ecology_config_composition_source-first审查.md",
       "stop_conditions": [
         "Simulation and Simulation.step remain zero; no fresh structural/mutation supply is read.",
         "Use current unified SubjectVM capability authority rather than old F1 objective-entity-only SubjectVM config.",
@@ -25665,14 +25665,121 @@
         "generic_trace_evolvability_version": "0.270.0",
         "fresh_target_created": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "runtime_or_birth_instantiated": false,
+        "modern_config_owner": "studies/d1z_subject_vm_source_recall_match_query_capable_static_preconditioned_mediation_v2/contract.py",
+        "f1_ecology_owner": "src/se/experiments/catalytic_feedback_network_incubation_f1.py",
+        "composition_contract_path": "studies/d1z_subject_vm_modern_f1_ecology_config_composition_review_v1/contract.py",
+        "composition_contract_file_sha256": "008fdc6924a5b4f2f06c079cff1912f49c9fc8ed3449abbc26db28de8d461309",
+        "source_audit_path": "studies/d1z_subject_vm_modern_f1_ecology_config_composition_review_v1/source_audit.json",
+        "source_audit_sha256": "a99a8a42cfcd78e2d2d6989c73f590ec9b75052f11c7f8f66db7cee0f60a1967",
+        "source_audit_file_sha256": "0a5c0944edaee4c50ff6f0a67811ecfad22296f211632071e8603a2de463146e",
+        "contract_test_path": "studies/d1z_subject_vm_modern_f1_ecology_config_composition_review_v1/test_contract.py",
+        "contract_test_file_sha256": "71ca0cefaeb4900c89278e39efc34918fafa2cc76ff4858d1ad5f2f41e13c672",
+        "contract_tests_passed": 5,
+        "profiles_validated": [
+          "none",
+          "standing",
+          "ecological"
+        ],
+        "modern_input_port_schema": "objective-entity-relation-objective-item-context-feedback-source-recall-match-input-ports-v1",
+        "modern_trace_token_width": 24,
+        "modern_query_token_ports": [
+          20
+        ],
+        "objective_item_reference_token_ports": [
+          6,
+          7,
+          19,
+          21
+        ],
+        "f1_interaction_event_reception_preserved": true,
+        "f1_dual_temporal_eligibility_preserved": true,
+        "f1_policy_decision_ancestry_preserved": true,
+        "f1_plasticity_step_scale": 0.1,
+        "f1_node_edge_delta_clip": 0.2,
+        "f1_max_l1_delta_per_tick": 0.5,
+        "graph_owned_modulation_readout_preserved": true,
+        "node_state_width": 2,
+        "standing_owner_birth_probability": 0.75,
+        "ecological_owner_birth_probability": 0.01,
+        "generic_field_probability": 0.65,
+        "node_edge_eligibility_probability": 0.5,
+        "node_input_probability": 0.65,
+        "node_modulation_probability": 0.65,
+        "node_trace_probability": 0.65,
+        "node_expression_probability": 0.0,
+        "edge_expression_probability": 0.0,
+        "node_output_probability": 0.0,
+        "node_bias_probability": 0.0,
+        "node_retention_probability": 0.0,
+        "node_period_probability": 0.0,
+        "intrinsic_scope_expansion_admitted": false,
+        "new_owner_required": false,
+        "query_or_source_specific_mutation_admitted": false,
+        "correlated_owner_gate_admitted": false,
+        "latent_ownership_admitted": false,
+        "fresh_standing_bootstrap_supply_preregistration_admitted": true,
+        "selection_preregistration_admitted_now": false,
+        "next_p0": "PREREGISTER_FRESH_MODERN_F1_CARRIER_PRESERVING_STANDING_BOOTSTRAP_SUPPLY_AUDIT"
       },
       "evidence_ids": [
         "EVID-SUBJECT-NN-GENERIC-TRACE-PROJECTION-BIRTH-EVOLVABILITY-ENGINEERING",
-        "EVID-SUBJECT-NN-SELECTION-BOOTSTRAP-TRACE-CAPABILITY-INTEGRATION-REVIEW"
+        "EVID-SUBJECT-NN-SELECTION-BOOTSTRAP-TRACE-CAPABILITY-INTEGRATION-REVIEW",
+        "EVID-SUBJECT-NN-MODERN-SUBJECT-VM-F1-ECOLOGY-CONFIG-COMPOSITION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation config composition after generic trace-projection engineering; no fresh supply or Selection execution.",
+      "result_summary": "Zero-Simulation owner-by-owner config review validates modern composite source-recall cognition with F1 interaction/eligibility/physical/evolution owners under none/standing/ecological profiles. Carrier expression and Action-output identity remain fixed; standing/ecological field union adds only generic input/modulation/trace at existing anchors. No fresh supply or Selection executed.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_FRESH_MODERN_F1_CARRIER_PRESERVING_STANDING_BOOTSTRAP_SUPPLY_AUDIT"
+      ]
+    },
+    {
+      "id": "PREREGISTER_FRESH_MODERN_F1_CARRIER_PRESERVING_STANDING_BOOTSTRAP_SUPPLY_AUDIT",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_FRESH_MODERN_F1_CARRIER_PRESERVING_STANDING_BOOTSTRAP_SUPPLY_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze a fresh zero-Simulation standing-bootstrap structural supply audit under the exact v0.448 modern capability × F1 ecology carrier-preserving standing composition before any Selection target.",
+      "parent_experiment_id": "REVIEW_MODERN_SUBJECT_VM_CAPABILITY_F1_ECOLOGY_CONFIG_COMPOSITION",
+      "source_doc": "docs/迭代/v0.448_modern_subject_vm_f1_ecology_config_composition_source-first审查.md",
+      "stop_conditions": [
+        "Freeze fresh identities and a fixed result-independent budget before reading any fresh structural or mutation supply.",
+        "Use the exact v0.448 standing composition: owner 0.75, generic topology/ingress/modulation/trace field 0.65 and node/edge eligibility 0.50.",
+        "Keep node/edge expression and node-output identity mutation disabled; preserve the eight-Action carrier scaffold.",
+        "Use exactly three one-to-one neutral replacement generations with no world, fitness or Selection parent choice.",
+        "Execute all frozen lineages independent of query/joint/near-miss state; no pool widening, run-until-positive or outcome-derived initialization.",
+        "Simulation and Simulation.step remain zero; do not admit source-specific mutation, correlated owner gates, latent ownership, Selection or V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
+        "fresh_target_created": false,
+        "fresh_identity_audit_complete": false,
+        "fixed_budget_selected": false,
+        "composition_contract_path": "studies/d1z_subject_vm_modern_f1_ecology_config_composition_review_v1/contract.py",
+        "standing_owner_birth_probability": 0.75,
+        "generic_field_probability": 0.65,
+        "node_edge_eligibility_probability": 0.5,
+        "node_input_probability": 0.65,
+        "node_modulation_probability": 0.65,
+        "node_trace_probability": 0.65,
+        "node_expression_probability": 0.0,
+        "edge_expression_probability": 0.0,
+        "node_output_probability": 0.0,
+        "replacement_generations": 3,
+        "fitness_or_selection_parent_choice": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-MODERN-SUBJECT-VM-F1-ECOLOGY-CONFIG-COMPOSITION-REVIEW",
+        "EVID-SUBJECT-NN-GENERIC-TRACE-PROJECTION-BIRTH-EVOLVABILITY-ENGINEERING"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending fresh preregistration; no new identity, structure or mutation supply has been consumed.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

@@ -10480,6 +10480,48 @@
         "EVID-SUBJECT-NN-SELECTION-BOOTSTRAP-TRACE-CAPABILITY-INTEGRATION-REVIEW"
       ],
       "claim_boundary": "Shared-runtime engineering only. Adds a default-off generic trace-projection birth field to the existing topology owner; no fresh structural supply, query prevalence, F1 ecology integration, fitness enrichment, Selection or V7 claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-MODERN-SUBJECT-VM-F1-ECOLOGY-CONFIG-COMPOSITION-REVIEW",
+      "experiment_id": "REVIEW_MODERN_SUBJECT_VM_CAPABILITY_F1_ECOLOGY_CONFIG_COMPOSITION",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "MODERN_SOURCE_RECALL_CAPABILITY_AND_F1_ECOLOGY_OWNERS_COMPOSE_VALID_CARRIER_PRESERVING_STANDING_PREREG_NEXT",
+      "source_doc": "docs/迭代/v0.448_modern_subject_vm_f1_ecology_config_composition_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "findings": {
+        "fresh_supply_runs": 0,
+        "runtime_or_birth_instantiated": false,
+        "profiles_validated": [
+          "none",
+          "standing",
+          "ecological"
+        ],
+        "modern_trace_token_width": 24,
+        "modern_query_token_ports": [
+          20
+        ],
+        "standing_owner_birth_probability": 0.75,
+        "ecological_owner_birth_probability": 0.01,
+        "generic_field_probability": 0.65,
+        "node_edge_eligibility_probability": 0.5,
+        "node_input_modulation_trace_supported": true,
+        "carrier_expression_and_output_identity_fixed": true,
+        "f1_learning_and_physical_owners_preserved": true,
+        "new_owner_required": false,
+        "selection_qualification": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.448_modern_subject_vm_f1_ecology_config_composition_source-first审查.md",
+        "studies/d1z_subject_vm_modern_f1_ecology_config_composition_review_v1/source_audit.json",
+        "studies/d1z_subject_vm_modern_f1_ecology_config_composition_review_v1/contract.py",
+        "studies/d1z_subject_vm_modern_f1_ecology_config_composition_review_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-TRACE-PROJECTION-BIRTH-EVOLVABILITY-ENGINEERING",
+        "EVID-SUBJECT-NN-SELECTION-BOOTSTRAP-TRACE-CAPABILITY-INTEGRATION-REVIEW"
+      ],
+      "claim_boundary": "Zero-Simulation config/source composition only. Establishes that modern cognition capability and F1 ecology/evolution owners validate together under carrier-preserving field scope; does not create fresh supply, estimate prevalence, qualify Selection or authorize V7."
     }
   ]
 }

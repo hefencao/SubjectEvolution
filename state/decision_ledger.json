@@ -4608,6 +4608,18 @@
         "EVID-SUBJECT-NN-SELECTION-BOOTSTRAP-TRACE-CAPABILITY-INTEGRATION-REVIEW"
       ],
       "next_p0": "REVIEW_MODERN_SUBJECT_VM_CAPABILITY_F1_ECOLOGY_CONFIG_COMPOSITION"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-MODERN-SUBJECT-VM-F1-ECOLOGY-CONFIG-COMPOSITION-REVIEW",
+      "experiment_id": "REVIEW_MODERN_SUBJECT_VM_CAPABILITY_F1_ECOLOGY_CONFIG_COMPOSITION",
+      "status": "ADMIT_FRESH_MODERN_F1_CARRIER_PRESERVING_STANDING_BOOTSTRAP_SUPPLY_PREREG_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.448_modern_subject_vm_f1_ecology_config_composition_source-first审查.md",
+      "decision": "Accept owner-by-owner composition: keep modern composite cognition/ThoughtEvent/recall and graph-owned modulation while preserving F1 interaction reception, dual eligibility/policy ancestry, learning scale, physical cost and 0.75/0.01 evolution timescales. Restore only generic node input/modulation/trace at the existing 0.65 topology field anchor while keeping expression and Action-output identity fixed. Next preregister fresh standing bootstrap supply; do not enter Selection yet.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-MODERN-SUBJECT-VM-F1-ECOLOGY-CONFIG-COMPOSITION-REVIEW",
+        "EVID-SUBJECT-NN-GENERIC-TRACE-PROJECTION-BIRTH-EVOLVABILITY-ENGINEERING"
+      ],
+      "next_p0": "PREREGISTER_FRESH_MODERN_F1_CARRIER_PRESERVING_STANDING_BOOTSTRAP_SUPPLY_AUDIT"
     }
   ]
 }

@@ -1,0 +1,272 @@
+{
+  "schema": "se-subject-vm-modern-f1-ecology-config-composition-review-v1",
+  "study_id": "REVIEW_MODERN_SUBJECT_VM_CAPABILITY_F1_ECOLOGY_CONFIG_COMPOSITION",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_supply_runs": 0,
+  "runtime_or_birth_instantiated": false,
+  "profiles": {
+    "none": {
+      "profile": "none",
+      "node_state_width": 2,
+      "activation_input_port_schema": "objective-entity-relation-objective-item-context-feedback-source-recall-match-input-ports-v1",
+      "objective_item_reference_token_ports": [
+        6,
+        7,
+        19,
+        21
+      ],
+      "trace_token_width": 24,
+      "thought_event_enabled": true,
+      "recall_enabled": true,
+      "query_token_ports": [
+        20
+      ],
+      "topology": {
+        "mutation_probability": 0.0,
+        "node_expression_probability": 0.0,
+        "node_operator_probability": 0.0,
+        "node_phase_probability": 0.0,
+        "node_period_probability": 0.0,
+        "node_bias_probability": 0.0,
+        "node_input_probability": 0.0,
+        "node_trace_probability": 0.0,
+        "node_output_probability": 0.0,
+        "node_modulation_probability": 0.0,
+        "node_retention_probability": 0.0,
+        "edge_expression_probability": 0.0,
+        "edge_routing_probability": 0.0,
+        "edge_parameter_probability": 0.0,
+        "max_expressed_nodes": 8,
+        "max_expressed_edges": 8
+      },
+      "feedback_ingress": {
+        "max_ingress_paths": 4,
+        "interaction_event_slots": 4,
+        "interaction_event_routing_schema": "permutation-invariant-interaction-family-sum-v1",
+        "mutation_probability": 0.0,
+        "port_mutation_probability": 0.0,
+        "gate_mutation_probability": 0.0,
+        "physical_cost": {
+          "schema": "feedback-ingress-physical-energy-v1",
+          "enabled": true,
+          "active_path_cost_units": 2,
+          "energy_per_cost_unit": 7.8125e-06
+        }
+      },
+      "feedback_plasticity": {
+        "step_scale": 0.1,
+        "node_bias_delta_clip": 0.2,
+        "edge_forward_gate_delta_clip": 0.2,
+        "max_l1_delta_per_tick": 0.5,
+        "modulation_readout_schema": "fact-causal-node-gated-readout-v1",
+        "eligibility_source_schema": "sampled-policy-decision-v1",
+        "mutation_probability": 0.0,
+        "node_eligibility_probability": 0.0,
+        "edge_eligibility_probability": 0.0,
+        "physical_cost": {
+          "schema": "feedback-plasticity-physical-energy-v1",
+          "enabled": true,
+          "update_base_cost_units": 1,
+          "per_updated_target_cost_units": 1,
+          "energy_per_cost_unit": 7.8125e-06
+        }
+      },
+      "eligibility": {
+        "temporal_basis_schema": "dual-exponential-role-neutral-basis-v1",
+        "policy_decision_schema": "sampled-categorical-causal-ancestry-score-v1"
+      },
+      "interaction_event_reception_enabled": true
+    },
+    "standing": {
+      "profile": "standing",
+      "node_state_width": 2,
+      "activation_input_port_schema": "objective-entity-relation-objective-item-context-feedback-source-recall-match-input-ports-v1",
+      "objective_item_reference_token_ports": [
+        6,
+        7,
+        19,
+        21
+      ],
+      "trace_token_width": 24,
+      "thought_event_enabled": true,
+      "recall_enabled": true,
+      "query_token_ports": [
+        20
+      ],
+      "topology": {
+        "mutation_probability": 0.75,
+        "node_expression_probability": 0.0,
+        "node_operator_probability": 0.65,
+        "node_phase_probability": 0.65,
+        "node_period_probability": 0.0,
+        "node_bias_probability": 0.0,
+        "node_input_probability": 0.65,
+        "node_trace_probability": 0.65,
+        "node_output_probability": 0.0,
+        "node_modulation_probability": 0.65,
+        "node_retention_probability": 0.0,
+        "edge_expression_probability": 0.0,
+        "edge_routing_probability": 0.65,
+        "edge_parameter_probability": 0.65,
+        "max_expressed_nodes": 8,
+        "max_expressed_edges": 8
+      },
+      "feedback_ingress": {
+        "max_ingress_paths": 4,
+        "interaction_event_slots": 4,
+        "interaction_event_routing_schema": "permutation-invariant-interaction-family-sum-v1",
+        "mutation_probability": 0.75,
+        "port_mutation_probability": 0.65,
+        "gate_mutation_probability": 0.65,
+        "physical_cost": {
+          "schema": "feedback-ingress-physical-energy-v1",
+          "enabled": true,
+          "active_path_cost_units": 2,
+          "energy_per_cost_unit": 7.8125e-06
+        }
+      },
+      "feedback_plasticity": {
+        "step_scale": 0.1,
+        "node_bias_delta_clip": 0.2,
+        "edge_forward_gate_delta_clip": 0.2,
+        "max_l1_delta_per_tick": 0.5,
+        "modulation_readout_schema": "fact-causal-node-gated-readout-v1",
+        "eligibility_source_schema": "sampled-policy-decision-v1",
+        "mutation_probability": 0.75,
+        "node_eligibility_probability": 0.5,
+        "edge_eligibility_probability": 0.5,
+        "physical_cost": {
+          "schema": "feedback-plasticity-physical-energy-v1",
+          "enabled": true,
+          "update_base_cost_units": 1,
+          "per_updated_target_cost_units": 1,
+          "energy_per_cost_unit": 7.8125e-06
+        }
+      },
+      "eligibility": {
+        "temporal_basis_schema": "dual-exponential-role-neutral-basis-v1",
+        "policy_decision_schema": "sampled-categorical-causal-ancestry-score-v1"
+      },
+      "interaction_event_reception_enabled": true
+    },
+    "ecological": {
+      "profile": "ecological",
+      "node_state_width": 2,
+      "activation_input_port_schema": "objective-entity-relation-objective-item-context-feedback-source-recall-match-input-ports-v1",
+      "objective_item_reference_token_ports": [
+        6,
+        7,
+        19,
+        21
+      ],
+      "trace_token_width": 24,
+      "thought_event_enabled": true,
+      "recall_enabled": true,
+      "query_token_ports": [
+        20
+      ],
+      "topology": {
+        "mutation_probability": 0.01,
+        "node_expression_probability": 0.0,
+        "node_operator_probability": 0.65,
+        "node_phase_probability": 0.65,
+        "node_period_probability": 0.0,
+        "node_bias_probability": 0.0,
+        "node_input_probability": 0.65,
+        "node_trace_probability": 0.65,
+        "node_output_probability": 0.0,
+        "node_modulation_probability": 0.65,
+        "node_retention_probability": 0.0,
+        "edge_expression_probability": 0.0,
+        "edge_routing_probability": 0.65,
+        "edge_parameter_probability": 0.65,
+        "max_expressed_nodes": 8,
+        "max_expressed_edges": 8
+      },
+      "feedback_ingress": {
+        "max_ingress_paths": 4,
+        "interaction_event_slots": 4,
+        "interaction_event_routing_schema": "permutation-invariant-interaction-family-sum-v1",
+        "mutation_probability": 0.01,
+        "port_mutation_probability": 0.65,
+        "gate_mutation_probability": 0.65,
+        "physical_cost": {
+          "schema": "feedback-ingress-physical-energy-v1",
+          "enabled": true,
+          "active_path_cost_units": 2,
+          "energy_per_cost_unit": 7.8125e-06
+        }
+      },
+      "feedback_plasticity": {
+        "step_scale": 0.1,
+        "node_bias_delta_clip": 0.2,
+        "edge_forward_gate_delta_clip": 0.2,
+        "max_l1_delta_per_tick": 0.5,
+        "modulation_readout_schema": "fact-causal-node-gated-readout-v1",
+        "eligibility_source_schema": "sampled-policy-decision-v1",
+        "mutation_probability": 0.01,
+        "node_eligibility_probability": 0.5,
+        "edge_eligibility_probability": 0.5,
+        "physical_cost": {
+          "schema": "feedback-plasticity-physical-energy-v1",
+          "enabled": true,
+          "update_base_cost_units": 1,
+          "per_updated_target_cost_units": 1,
+          "energy_per_cost_unit": 7.8125e-06
+        }
+      },
+      "eligibility": {
+        "temporal_basis_schema": "dual-exponential-role-neutral-basis-v1",
+        "policy_decision_schema": "sampled-categorical-causal-ancestry-score-v1"
+      },
+      "interaction_event_reception_enabled": true
+    }
+  },
+  "owner_contract": {
+    "modern_owns": [
+      "activation/composite input ABI",
+      "objective-item/source-recall capability",
+      "24-wide trace",
+      "ThoughtEvent/recall/query emission",
+      "graph-owned modulation readout"
+    ],
+    "f1_owns": [
+      "world physics/reproduction outside SubjectVM",
+      "interaction-event reception",
+      "dual temporal eligibility and policy-decision ancestry",
+      "feedback/plasticity physical cost and learning scale",
+      "standing/ecological mutation incidence"
+    ],
+    "carrier_fixed": [
+      "node_expression",
+      "edge_expression",
+      "node_output_identity"
+    ],
+    "generic_support_added_at_existing_field_anchor": [
+      "node_input",
+      "node_modulation",
+      "node_trace"
+    ],
+    "intrinsic_scope_added": false,
+    "new_owner_added": false
+  },
+  "candidate_verdicts": {
+    "reuse_old_f1_subject_vm_wholesale": "REJECT_STALE_COGNITION_CAPABILITY_SURFACE",
+    "reuse_modern_subject_vm_wholesale": "REJECT_DROPS_F1_ECOLOGY_LEARNING_AND_EVOLUTION_OWNERS",
+    "owner_by_owner_composition": "ADMIT",
+    "node_or_edge_expression_mutation": "REJECT_CARRIER_GEOMETRY_INVARIANT",
+    "node_output_mutation": "REJECT_ACTION_IDENTITY_INVARIANT",
+    "bias_retention_period_scope_expansion": "NOT_ADMITTED_NO_EXISTING_COMPLETION_REQUIREMENT",
+    "query_or_source_specific_mutation": "REJECT",
+    "correlated_owner_gate": "REJECT",
+    "latent_ownership": "HOLD_NOT_ADMITTED"
+  },
+  "next_gate": {
+    "fresh_standing_bootstrap_supply_preregistration_admitted": true,
+    "fresh_supply_executed_now": false,
+    "selection_preregistration_admitted_now": false,
+    "V7_authorized": false
+  },
+  "summary_sha256": "a99a8a42cfcd78e2d2d6989c73f590ec9b75052f11c7f8f66db7cee0f60a1967"
+}
