@@ -9583,6 +9583,54 @@
         "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-TREATED-OWNER-RELATION-EXPOSURE-REVIEW"
       ],
       "claim_boundary": "Preregistration only. No fresh V2 supply, world result, realized match, Learning, fitness, Selection or mechanism admission."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-CAPABLE-STATIC-PRECONDITION-V2-RESULT",
+      "experiment_id": "EXECUTE_FRESH_SOURCE_RECALL_MATCH_QUERY_CAPABLE_STATIC_PRECONDITION_SCREEN_V2",
+      "evidence_class": "DEVELOPMENT_STATIC_AUDIT",
+      "status": "QUERY_PRODUCTION_ABUNDANT_DOWNSTREAM_SPARSE_JOINT_UNOBSERVED_FIXED_BUDGET",
+      "source_doc": "docs/迭代/v0.425_source_recall_match_query_capable_static_preconditioned_v2结果.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal_static_execution_count": 1,
+      "target_identity": "07fd7aa7a34a69320d18a8f39129378577d1179353e391fab36da24206d49c18",
+      "source_commit": "e7261ef7",
+      "result_canonical_sha256": "70ad7f91bda183a131316397a66499807e0f3b9bb85080959e0d56961e4bfd7d",
+      "result_file_sha256": "1acf464dbd008434ef02d381158582d11ad6f8f8165cfb1203bbba4d8e39b280",
+      "result_summary_sha256": "1c10b38a81a6361d8f28138a86165f806680151581b9814e6c9aaeb9ef69cb5a",
+      "result_summary_file_sha256": "62181c77dba49be354ac38bac1da995b3789a7dfcf48215f03214d012ff0ae64",
+      "findings": {
+        "P1": {
+          "query": 176,
+          "downstream": 2,
+          "joint": 0,
+          "selected": 0
+        },
+        "P2": {
+          "query": 183,
+          "downstream": 1,
+          "joint": 0,
+          "selected": 0
+        },
+        "query_supply_abundant_relative_to_downstream": true,
+        "downstream_supply_repeated_sparse": true,
+        "joint_supply_observed": false,
+        "no_pool_widening": true,
+        "hard_structural_incompatibility_established": false,
+        "descriptive_fixed_marginal_zero_overlap_probability_product": 0.45242568193855937
+      },
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_source_recall_match_query_capable_static_preconditioned_mediation_v2_screen",
+      "artifacts": [
+        "docs/迭代/v0.425_source_recall_match_query_capable_static_preconditioned_v2结果.md",
+        "docs/results/SUBJECT_NN_SOURCE_RECALL_MATCH_QUERY_CAPABLE_STATIC_PRECONDITIONED_V2.md",
+        "studies/d1z_subject_vm_source_recall_match_query_capable_static_preconditioned_mediation_v2/result_summary_v2.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_source_recall_match_query_capable_static_preconditioned_mediation_v2_screen/result.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-CAPABLE-STATIC-PRECONDITION-V2-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-TREATED-OWNER-RELATION-EXPOSURE-REVIEW"
+      ],
+      "claim_boundary": "Fresh zero-Simulation static supply. Joint 0 in fixed panels is not an incompatibility proof or Selection/mutation result; no rescue or mechanism admission."
     }
   ]
 }

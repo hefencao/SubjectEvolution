@@ -4333,6 +4333,18 @@
         "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-TREATED-OWNER-RELATION-EXPOSURE-REVIEW"
       ],
       "next_p0": "EXECUTE_FRESH_SOURCE_RECALL_MATCH_QUERY_CAPABLE_STATIC_PRECONDITION_SCREEN_V2"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-CAPABLE-STATIC-PRECONDITION-V2-RESULT",
+      "experiment_id": "EXECUTE_FRESH_SOURCE_RECALL_MATCH_QUERY_CAPABLE_STATIC_PRECONDITION_SCREEN_V2",
+      "status": "QUERY_SUPPLY_ABUNDANT_DOWNSTREAM_SPARSE_JOINT_ZERO_GENERIC_EVOLVABILITY_REVIEW_NEXT_NO_RESCUE",
+      "source_doc": "docs/迭代/v0.425_source_recall_match_query_capable_static_preconditioned_v2结果.md",
+      "decision": "Accept V2 fixed-budget result exactly: query-production affordance is common (176/768,183/768), the existing downstream chain remains sparse (2/768,1/768), and their joint is unobserved (0,0). Do not widen or create a world panel. Fixed-marginal descriptive zero-overlap baseline (~0.452 product) prevents treating zero joint as hard incompatibility. Next audit generic inheritance/birth mutation coverage and RNG-stream identifiability for the required structural fields. No source-specific motif, latent ownership, Selection or V7.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-CAPABLE-STATIC-PRECONDITION-V2-RESULT",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-CAPABLE-STATIC-PRECONDITION-V2-PREREGISTRATION"
+      ],
+      "next_p0": "REVIEW_SOURCE_RECALL_MATCH_QUERY_DOWNSTREAM_JOINT_EVOLVABILITY_AFTER_V2_STATIC_SCREEN"
     }
   ]
 }

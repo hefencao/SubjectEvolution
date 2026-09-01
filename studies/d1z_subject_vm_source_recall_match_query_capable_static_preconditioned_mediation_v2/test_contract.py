@@ -12,7 +12,8 @@ def test_fresh_budget_is_frozen_before_supply():
     assert a['selected_range_git_exact_integer_token_hits']==a['selected_range_external_result_text_exact_integer_token_hits']==0
     assert a['selected_seeds']=={k:list(v) for k,v in c.PANEL_SEEDS.items()}
     assert len(c.PANEL_SEEDS['P1'])==len(c.PANEL_SEEDS['P2'])==32 and c.INITIAL_ENTITIES==24
-    assert not c.RESULT_ROOT.exists()
+    if c.RESULT_ROOT.exists():
+        assert (c.RESULT_ROOT/'result.json').is_file()
 
 def test_query_ports_are_derived_from_active_config():
     cfg=c.subject_vm_config(); assert tuple(cfg.thought_event.recall.request_emission.query_token_ports)==c.active_query_token_ports()==(20,)

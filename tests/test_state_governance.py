@@ -6710,9 +6710,8 @@ def test_v0424_query_capable_v2_prereg_freezes_fresh_target_before_supply() -> N
     file_sha="f4bf801ae275577b3fdce8f630976a818d633ecc15497e72ce860b60c8b679ac"
     P1=list(range(163101,163133)); P2=list(range(163133,163165))
 
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[execute]
-    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==execute
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]!=rid
+    assert execute in experiments
     x=experiments[rid]; pr=x["protocol"]
     assert x["status"]=="PREREGISTRATION_COMPLETE_V2_QUERY_CAPABLE_TARGET_FROZEN_SCREEN_SEPARATE_SINGLE_USE_UNIT" and x["new_mechanism"] is False
     assert pr["simulation_runs"]==pr["simulation_step_calls"]==pr["formal_static_execution_count"]==0
@@ -6732,8 +6731,10 @@ def test_v0424_query_capable_v2_prereg_freezes_fresh_target_before_supply() -> N
     assert t["classifier"]["query_token_ports"]==[20] and "ordinary" in t["classifier"]["query_writer_drive_requirement"]
     assert t["selection_rule"]["no_pool_widening"] is True and t["selection_rule"]["minimum_selected_per_panel"]==0
     assert t["reuse_146xxx_forbidden"] is True and len(t["later_dynamic_observer_requirements"])==6 and len(t["source_identity"])==15
+    import subprocess
     for item in t["source_identity"]:
-        assert hashlib.sha256((ROOT/item["path"]).read_bytes()).hexdigest()==item["sha256"]
+        frozen=subprocess.check_output(["git","show",f"e7261ef7:{item['path']}"],cwd=ROOT)
+        assert hashlib.sha256(frozen).hexdigest()==item["sha256"]
 
     ev=evidence[evid]; de=decisions[dec]
     assert ev["status"]=="V2_QUERY_CAPABLE_TARGET_FROZEN_ZERO_STATIC_EXECUTION_PRE_SUPPLY"
@@ -6741,10 +6742,58 @@ def test_v0424_query_capable_v2_prereg_freezes_fresh_target_before_supply() -> N
     assert ev["query_ports_derived_from_active_config"] is ev["v1_downstream_classifier_reused"] is ev["query_writer_structural_drive_required"] is True
     assert de["status"]=="V2_QUERY_CAPABLE_STATIC_TARGET_FROZEN_SCREEN_SEPARATE_NO_WORLD_SELECTION_V7" and de["next_p0"]==execute
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
-    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
-    assert issue["status"]=="ACTIVE_SOURCE_RECALL_V2_QUERY_CAPABLE_STATIC_TARGET_FROZEN_SCREEN_NEXT" and issue["next_experiment_ids"]==[execute]
     nxt=experiments[execute]
-    assert nxt["status"]=="PENDING_CLEAN_V2_PREREG_COMMIT_ZERO_SIM_STATIC_SCREEN" and nxt["protocol"]["formal_static_execution_count"]==0
+    assert nxt["status"]=="COMPLETE_ZERO_SIM_QUERY_SUPPLY_ABUNDANT_DOWNSTREAM_SPARSE_JOINT_ZERO_NO_RESCUE" and nxt["protocol"]["formal_static_execution_count"]==1
     assert (ROOT/source).is_file()
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
-    assert sum(1 for _ in status.splitlines())<160 and "v0.424" in status and "163101..163164" in status
+    assert sum(1 for _ in status.splitlines())<160
+
+
+
+def test_v0425_query_capable_v2_result_records_zero_joint_without_pool_rescue() -> None:
+    import hashlib
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="EXECUTE_FRESH_SOURCE_RECALL_MATCH_QUERY_CAPABLE_STATIC_PRECONDITION_SCREEN_V2"
+    review="REVIEW_SOURCE_RECALL_MATCH_QUERY_DOWNSTREAM_JOINT_EVOLVABILITY_AFTER_V2_STATIC_SCREEN"
+    source="docs/迭代/v0.425_source_recall_match_query_capable_static_preconditioned_v2结果.md"
+    evid="EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-CAPABLE-STATIC-PRECONDITION-V2-RESULT"
+    dec="DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-CAPABLE-STATIC-PRECONDITION-V2-RESULT"
+    summary="studies/d1z_subject_vm_source_recall_match_query_capable_static_preconditioned_mediation_v2/result_summary_v2.json"
+
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[review]
+    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==review
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="COMPLETE_ZERO_SIM_QUERY_SUPPLY_ABUNDANT_DOWNSTREAM_SPARSE_JOINT_ZERO_NO_RESCUE" and x["new_mechanism"] is False
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["formal_static_execution_count"]==1
+    assert pr["source_commit"]=="e7261ef7" and pr["preexecution_target_exact"] is pr["preexecution_source_identity_exact"] is pr["preexecution_result_root_absent"] is True
+    assert pr["result_canonical_sha256"]=="70ad7f91bda183a131316397a66499807e0f3b9bb85080959e0d56961e4bfd7d"
+    assert pr["result_file_sha256"]=="1acf464dbd008434ef02d381158582d11ad6f8f8165cfb1203bbba4d8e39b280"
+    assert pr["result_summary_sha256"]=="1c10b38a81a6361d8f28138a86165f806680151581b9814e6c9aaeb9ef69cb5a"
+    assert pr["panel_results"]=={"P1":{"structures":768,"v1_downstream_positive":2,"query_production_affordance":176,"v2_joint_positive":0,"selected":0},"P2":{"structures":768,"v1_downstream_positive":1,"query_production_affordance":183,"v2_joint_positive":0,"selected":0}}
+    assert pr["both_panels_query_supply_nonzero"] is pr["both_panels_v1_downstream_nonzero"] is True and pr["both_panels_v2_joint_nonzero"] is False
+    assert pr["total_selected"]==0 and pr["no_pool_widening_or_replacement"] is True and pr["hard_structural_incompatibility_established"] is False
+    assert abs(pr["descriptive_fixed_marginal_zero_overlap_probability"]["product"]-0.45242568193855937)<1e-12
+    assert pr["world_execution_authorized"] is pr["correlated_motif_mutation_admitted"] is pr["latent_ownership_admitted"] is pr["selection_qualification"] is pr["V7_authorized"] is False
+
+    sm=_json(summary)
+    assert sm["summary_sha256"]==pr["result_summary_sha256"] and hashlib.sha256((ROOT/summary).read_bytes()).hexdigest()==pr["result_summary_file_sha256"]
+    assert sm["total_selected"]==0 and sm["both_panels_query_supply_nonzero"] is sm["both_panels_v1_downstream_nonzero"] is True and sm["both_panels_v2_joint_nonzero"] is False
+    ev=evidence[evid]; de=decisions[dec]
+    assert ev["status"]=="QUERY_PRODUCTION_ABUNDANT_DOWNSTREAM_SPARSE_JOINT_UNOBSERVED_FIXED_BUDGET"
+    assert ev["findings"]["P1"]=={"query":176,"downstream":2,"joint":0,"selected":0} and ev["findings"]["P2"]=={"query":183,"downstream":1,"joint":0,"selected":0}
+    assert ev["findings"]["hard_structural_incompatibility_established"] is False
+    assert de["status"]=="QUERY_SUPPLY_ABUNDANT_DOWNSTREAM_SPARSE_JOINT_ZERO_GENERIC_EVOLVABILITY_REVIEW_NEXT_NO_RESCUE" and de["next_p0"]==review
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
+    assert issue["status"]=="ACTIVE_SOURCE_RECALL_QUERY_SUPPLY_ABUNDANT_DOWNSTREAM_SPARSE_JOINT_EVOLVABILITY_REVIEW_NEXT" and issue["next_experiment_ids"]==[review]
+    nxt=experiments[review]
+    assert nxt["status"]=="PENDING_ZERO_SIM_QUERY_DOWNSTREAM_JOINT_EVOLVABILITY_SOURCE_FIRST_REVIEW" and nxt["protocol"]["simulation_runs"]==nxt["protocol"]["simulation_step_calls"]==0
+    assert (ROOT/source).is_file() and (ROOT/"docs/results/SUBJECT_NN_SOURCE_RECALL_MATCH_QUERY_CAPABLE_STATIC_PRECONDITIONED_V2.md").is_file()
+    status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+    assert sum(1 for _ in status.splitlines())<160 and "v0.425" in status and "176/768" in status and "183/768" in status

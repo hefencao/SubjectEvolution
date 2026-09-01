@@ -1,0 +1,37 @@
+{
+  "schema": "se-subject-vm-source-recall-query-capable-static-preconditioned-v2-result-summary-v1",
+  "target_identity": "07fd7aa7a34a69320d18a8f39129378577d1179353e391fab36da24206d49c18",
+  "source_commit": "e7261ef7",
+  "result_canonical_sha256": "70ad7f91bda183a131316397a66499807e0f3b9bb85080959e0d56961e4bfd7d",
+  "result_file_sha256": "1acf464dbd008434ef02d381158582d11ad6f8f8165cfb1203bbba4d8e39b280",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "formal_static_execution_count": 1,
+  "panels": {
+    "P1": {
+      "structures": 768,
+      "v1_downstream_positive": 2,
+      "query_production_affordance": 176,
+      "v2_joint_positive": 0,
+      "selected": 0,
+      "descriptive_fixed_marginal_zero_overlap_probability": 0.5939537157757497
+    },
+    "P2": {
+      "structures": 768,
+      "v1_downstream_positive": 1,
+      "query_production_affordance": 183,
+      "v2_joint_positive": 0,
+      "selected": 0,
+      "descriptive_fixed_marginal_zero_overlap_probability": 0.76171875
+    }
+  },
+  "both_panels_query_supply_nonzero": true,
+  "both_panels_v1_downstream_nonzero": true,
+  "both_panels_v2_joint_nonzero": false,
+  "total_v2_joint_positive": 0,
+  "total_selected": 0,
+  "no_pool_widening_or_replacement": true,
+  "descriptive_zero_overlap_probability_product": 0.45242568193855937,
+  "claim_boundary": "Fresh zero-Simulation static supply only. Query production is abundant and downstream chain is sparse, but their joint supply is zero in the fixed panels. Descriptive fixed-marginal zero-overlap probability is not an independence proof or capability threshold. No pool rescue, mutation/fitness/Selection inference, or new mechanism admission.",
+  "summary_sha256": "1c10b38a81a6361d8f28138a86165f806680151581b9814e6c9aaeb9ef69cb5a"
+}
