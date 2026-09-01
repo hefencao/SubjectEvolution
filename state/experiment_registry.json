@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_FRESH_EXACT_F1V16_MATCHED_MODERN_SUBJECT_VM_STANDING_ENTRY_SUPPLY_AUDIT",
+  "active_experiment_id": "REVIEW_EXACT_F1V16_MATCHED_STANDING_ENTRY_ZERO_DOWNSTREAM_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_EXACT_F1V16_MATCHED_STANDING_ENTRY_ZERO_DOWNSTREAM_SOURCE_FIRST"
+    "REVIEW_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_ALIGNMENT"
   ],
   "experiments": [
     {
@@ -26254,12 +26254,12 @@
     {
       "id": "REVIEW_EXACT_F1V16_MATCHED_STANDING_ENTRY_ZERO_DOWNSTREAM_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIM_EXACT_MATCHED_ENTRY_ZERO_DOWNSTREAM_ATTRIBUTION",
+      "status": "COMPLETE_ZERO_SIM_EXACT_179XXX_DOWNSTREAM_COMPOSITIONAL_RARITY_GENERIC_HEREDITY_REVIEW_NEXT",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Explain why exact F1-v16 matched standing entry restores query supply but yields zero downstream conjunction across 2048 independent final donor structures, without new supply or Selection.",
       "parent_experiment_id": "EXECUTE_FRESH_EXACT_F1V16_MATCHED_MODERN_SUBJECT_VM_STANDING_ENTRY_SUPPLY_AUDIT",
-      "source_doc": "docs/迭代/v0.453_exact_f1v16_matched_modern_standing_entry_supply结果.md",
+      "source_doc": "docs/迭代/v0.454_exact_f1v16_matched_entry_zero_downstream_source-first审查.md",
       "stop_conditions": [
         "Simulation and Simulation.step remain zero; no fresh source or mutation supply.",
         "Reuse only frozen 178xxx/179xxx result identities and deterministic source semantics.",
@@ -26277,13 +26277,100 @@
         "v0453_final_downstream_positive": 0,
         "v0453_final_joint_positive": 0,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "formal_digest_exact_sources": 8,
+        "attribution_path": "studies/d1z_subject_vm_exact_f1v16_matched_entry_zero_downstream_review_v1/attribution.json",
+        "attribution_canonical_sha256": "81e66b30141195e6cc500c0765acc1c9ac608c2956931fd0249593ac08181f9d",
+        "attribution_file_sha256": "7d1d0c290cbb6dbf8ee2a7be782d0f370409904a1f2cc8061b78a32cda006c46",
+        "source_audit_path": "studies/d1z_subject_vm_exact_f1v16_matched_entry_zero_downstream_review_v1/source_audit.json",
+        "source_audit_sha256": "b05ff81d205199993ee7f2404464950e794ceacc6217d9c8b98689bb0920ede1",
+        "source_audit_file_sha256": "21d41dbd8608fcb33de8fc142d764315495c867c624a84c965167fbb6aa3cb90",
+        "final_axis_marginals": {
+          "downstream": 0,
+          "fact": 220,
+          "future": 4,
+          "joint": 0,
+          "locus": 4,
+          "query": 78,
+          "reader": 36
+        },
+        "final_axis_combinations": {
+          "----": 1794,
+          "--F-": 218,
+          "R---": 30,
+          "R-F-": 2,
+          "RL-U": 4
+        },
+        "final_query_axis_combinations": {
+          "----": 71,
+          "--F-": 6,
+          "R---": 1
+        },
+        "final_three_axis_near_miss_count": 4,
+        "three_axis_near_miss_failure_classes": [
+          "NO_MODULATION_GATE",
+          "NO_FACT_CAUSAL_ROOT",
+          "SEPARATED_WITHOUT_CURRENT_TICK_CAUSAL_PATH",
+          "NO_FACT_CAUSAL_ROOT"
+        ],
+        "fixed_marginal_rlu_fact_expected_overlap": 0.4296875,
+        "fixed_marginal_rlu_fact_observed_overlap": 0,
+        "fixed_marginal_rlu_fact_zero_probability": 0.6345000257493687,
+        "fixed_marginal_rlu_query_expected_overlap": 0.15234375,
+        "fixed_marginal_rlu_query_observed_overlap": 0,
+        "fixed_marginal_rlu_query_zero_probability": 0.8560411852082767,
+        "production_field_hosts_independent_role_neutral": true,
+        "feedback_plasticity_namespace_isolated": true,
+        "compositional_rarity_supported": true,
+        "hard_incompatibility_supported": false,
+        "shared_runtime_change_admitted_now": false,
+        "recombination_admitted_now": false,
+        "latent_ownership_admitted_now": false,
+        "next_p0": "REVIEW_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_ALIGNMENT"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-RESULT",
+        "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-ENTRY-ZERO-DOWNSTREAM-ATTRIBUTION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "179xxx 8/8 exact zero-Sim replay: final 2048 donors decompose to R=36/L=4/F=220/U=4 with four RL-U near-misses, all missing fact for generic but distinct composition reasons. Fixed-marginal zero overlap is ordinary; production fields choose independent role-neutral hosts. Admit generic structural-gene linkage/recombination design review only; no runtime mechanism or Selection.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_ALIGNMENT"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_ALIGNMENT",
+      "type": "CONTRACT_REVIEW",
+      "status": "PENDING_ZERO_SIM_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_REVIEW",
+      "evidence_class": "ARCHITECTURE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Review whether general structural node-gene linkage and/or cross-parent recombination is the minimum role-neutral hereditary freedom needed after exact matched-entry evidence shows multiplicative independent-field composition sparsity.",
+      "parent_experiment_id": "REVIEW_EXACT_F1V16_MATCHED_STANDING_ENTRY_ZERO_DOWNSTREAM_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.454_exact_f1v16_matched_entry_zero_downstream_source-first审查.md",
+      "stop_conditions": [
+        "Simulation and fresh supply remain zero; use current source and frozen v0.454 evidence only.",
+        "Do not use source-recall/query semantics to define a gene, mutation motif, recombination boundary or fitness target.",
+        "Compare current independent-field baseline, minimal node-gene linkage, cross-parent recombination and deferred ownership against stable identity, carrier and namespace invariants.",
+        "No shared-runtime implementation until an explicit mechanism-admission decision is made; Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
+        "shared_runtime_change_at_entry": false,
+        "source_specific_gene_semantics_allowed": false,
+        "shared_rng_correlation_allowed": false,
+        "latent_ownership_admitted_at_entry": false,
+        "recombination_admitted_at_entry": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-RESULT"
+        "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-ENTRY-ZERO-DOWNSTREAM-ATTRIBUTION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation frozen-result downstream-axis attribution; no new supply or Selection.",
+      "result_summary": "Pending zero-Simulation generic heredity/evolvability architecture review; no implementation admitted at entry.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

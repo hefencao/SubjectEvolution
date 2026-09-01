@@ -7539,6 +7539,7 @@ def test_v0439_founder_reset_counterfactual_is_invalid_when_parent_identity_chan
             "ACTIVE_F1V16_MATCHED_STANDING_ENTRY_IDENTIFIABILITY_CORRECTION_PREREG_NEXT",
             "ACTIVE_EXACT_F1V16_MATCHED_STANDING_ENTRY_TARGET_FROZEN_EXECUTION_NEXT",
                 "ACTIVE_EXACT_MATCHED_ENTRY_QUERY_PRESENT_DOWNSTREAM_ZERO_SOURCE_FIRST_REVIEW_NEXT",
+                "ACTIVE_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_REVIEW_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.439" in status and "2060/4608" in status and "0.270.0" in status
@@ -7606,6 +7607,7 @@ def test_v0440_parent_identity_preserved_structural_reset_target_is_frozen_befor
             "ACTIVE_F1V16_MATCHED_STANDING_ENTRY_IDENTIFIABILITY_CORRECTION_PREREG_NEXT",
             "ACTIVE_EXACT_F1V16_MATCHED_STANDING_ENTRY_TARGET_FROZEN_EXECUTION_NEXT",
                 "ACTIVE_EXACT_MATCHED_ENTRY_QUERY_PRESENT_DOWNSTREAM_ZERO_SOURCE_FIRST_REVIEW_NEXT",
+                "ACTIVE_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_REVIEW_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.440" in status and "1536/1536" in status and "2060/4608" in status and "FPLA" in status
@@ -7668,6 +7670,7 @@ def test_v0441_identity_preserved_reset_refutes_g1_structural_necessity_for_both
             "ACTIVE_F1V16_MATCHED_STANDING_ENTRY_IDENTIFIABILITY_CORRECTION_PREREG_NEXT",
             "ACTIVE_EXACT_F1V16_MATCHED_STANDING_ENTRY_TARGET_FROZEN_EXECUTION_NEXT",
                 "ACTIVE_EXACT_MATCHED_ENTRY_QUERY_PRESENT_DOWNSTREAM_ZERO_SOURCE_FIRST_REVIEW_NEXT",
+                "ACTIVE_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_REVIEW_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.441" in status and "1536/1536" in status and "0/2" in status and "2060/4608" in status and "FPLA" in status
@@ -7730,6 +7733,7 @@ def test_v0442_selection_gate_separates_standing_bootstrap_from_ecological_suppl
             "ACTIVE_F1V16_MATCHED_STANDING_ENTRY_IDENTIFIABILITY_CORRECTION_PREREG_NEXT",
             "ACTIVE_EXACT_F1V16_MATCHED_STANDING_ENTRY_TARGET_FROZEN_EXECUTION_NEXT",
                 "ACTIVE_EXACT_MATCHED_ENTRY_QUERY_PRESENT_DOWNSTREAM_ZERO_SOURCE_FIRST_REVIEW_NEXT",
+                "ACTIVE_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_REVIEW_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.442" in status and "6144" in status and "1536/1536" in status and "0/2" in status and "2060/4608" in status and "FPLA" in status
@@ -7802,6 +7806,7 @@ def test_v0443_ecological_repeated_birth_neutral_supply_target_is_frozen_before_
             "ACTIVE_F1V16_MATCHED_STANDING_ENTRY_IDENTIFIABILITY_CORRECTION_PREREG_NEXT",
             "ACTIVE_EXACT_F1V16_MATCHED_STANDING_ENTRY_TARGET_FROZEN_EXECUTION_NEXT",
                 "ACTIVE_EXACT_MATCHED_ENTRY_QUERY_PRESENT_DOWNSTREAM_ZERO_SOURCE_FIRST_REVIEW_NEXT",
+                "ACTIVE_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_REVIEW_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.443" in status and "18432" in status and "174101..174164" in status and "0.270.0" in status and "FPLA" in status
@@ -7868,6 +7873,7 @@ def test_v0444_ecological_repeated_birth_zero_joint_is_second_fixed_ecological_n
             "ACTIVE_F1V16_MATCHED_STANDING_ENTRY_IDENTIFIABILITY_CORRECTION_PREREG_NEXT",
             "ACTIVE_EXACT_F1V16_MATCHED_STANDING_ENTRY_TARGET_FROZEN_EXECUTION_NEXT",
                 "ACTIVE_EXACT_MATCHED_ENTRY_QUERY_PRESENT_DOWNSTREAM_ZERO_SOURCE_FIRST_REVIEW_NEXT",
+                "ACTIVE_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_REVIEW_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.444" in status and "18432" in status and "176/127/120" in status and "0.270.0" in status and "FPLA" in status
@@ -7936,6 +7942,7 @@ def test_v0445_ecological_owner_composition_review_routes_to_carrier_preserving_
             "ACTIVE_F1V16_MATCHED_STANDING_ENTRY_IDENTIFIABILITY_CORRECTION_PREREG_NEXT",
             "ACTIVE_EXACT_F1V16_MATCHED_STANDING_ENTRY_TARGET_FROZEN_EXECUTION_NEXT",
                 "ACTIVE_EXACT_MATCHED_ENTRY_QUERY_PRESENT_DOWNSTREAM_ZERO_SOURCE_FIRST_REVIEW_NEXT",
+                "ACTIVE_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_REVIEW_NEXT",
         "ACTIVE_SELECTION_BOOTSTRAP_TRACE_ZERO_OLD_F1_CAPABILITY_STALE_GENERIC_TRACE_EVOLVABILITY_ENGINEERING_NEXT",
         "ACTIVE_GENERIC_TRACE_EVOLVABILITY_REPAIRED_MODERN_F1_CAPABILITY_COMPOSITION_NEXT",
         "ACTIVE_MODERN_F1_CONFIG_COMPOSITION_VALID_FRESH_STANDING_BOOTSTRAP_PREREG_NEXT",
@@ -7944,6 +7951,7 @@ def test_v0445_ecological_owner_composition_review_routes_to_carrier_preserving_
         "ACTIVE_F1V16_MATCHED_STANDING_ENTRY_IDENTIFIABILITY_CORRECTION_PREREG_NEXT",
         "ACTIVE_EXACT_F1V16_MATCHED_STANDING_ENTRY_TARGET_FROZEN_EXECUTION_NEXT",
                 "ACTIVE_EXACT_MATCHED_ENTRY_QUERY_PRESENT_DOWNSTREAM_ZERO_SOURCE_FIRST_REVIEW_NEXT",
+                "ACTIVE_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_REVIEW_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.445" in status and "1195" in status and "node_input" in status and "0.270.0" in status and "FPLA" in status
@@ -8015,6 +8023,7 @@ def test_v0446_blocks_structural_zero_bootstrap_and_admits_generic_trace_evolvab
         "ACTIVE_F1V16_MATCHED_STANDING_ENTRY_IDENTIFIABILITY_CORRECTION_PREREG_NEXT",
         "ACTIVE_EXACT_F1V16_MATCHED_STANDING_ENTRY_TARGET_FROZEN_EXECUTION_NEXT",
                 "ACTIVE_EXACT_MATCHED_ENTRY_QUERY_PRESENT_DOWNSTREAM_ZERO_SOURCE_FIRST_REVIEW_NEXT",
+                "ACTIVE_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_REVIEW_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.446" in status and "175101..175108" in status and "trace width=3" in status and "0.270.0" in status and "FPLA" in status
@@ -8075,6 +8084,7 @@ def test_v0447_generic_trace_projection_birth_evolvability_is_existing_owner_def
         "ACTIVE_F1V16_MATCHED_STANDING_ENTRY_IDENTIFIABILITY_CORRECTION_PREREG_NEXT",
         "ACTIVE_EXACT_F1V16_MATCHED_STANDING_ENTRY_TARGET_FROZEN_EXECUTION_NEXT",
                 "ACTIVE_EXACT_MATCHED_ENTRY_QUERY_PRESENT_DOWNSTREAM_ZERO_SOURCE_FIRST_REVIEW_NEXT",
+                "ACTIVE_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_REVIEW_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.447" in status and "600/601/602/603" in status and "175101..175108" in status and "0.270.0" in status and "FPLA" in status
@@ -8153,6 +8163,7 @@ def test_v0448_modern_subject_vm_f1_ecology_config_composition_is_owner_by_owner
         "ACTIVE_F1V16_MATCHED_STANDING_ENTRY_IDENTIFIABILITY_CORRECTION_PREREG_NEXT",
         "ACTIVE_EXACT_F1V16_MATCHED_STANDING_ENTRY_TARGET_FROZEN_EXECUTION_NEXT",
                 "ACTIVE_EXACT_MATCHED_ENTRY_QUERY_PRESENT_DOWNSTREAM_ZERO_SOURCE_FIRST_REVIEW_NEXT",
+                "ACTIVE_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_REVIEW_NEXT",
         "ACTIVE_MODERN_F1_STANDING_BOOTSTRAP_TARGET_FROZEN_EXECUTION_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
@@ -8221,6 +8232,7 @@ def test_v0449_modern_f1_standing_bootstrap_supply_target_is_frozen_before_fresh
         "ACTIVE_F1V16_MATCHED_STANDING_ENTRY_IDENTIFIABILITY_CORRECTION_PREREG_NEXT",
         "ACTIVE_EXACT_F1V16_MATCHED_STANDING_ENTRY_TARGET_FROZEN_EXECUTION_NEXT",
                 "ACTIVE_EXACT_MATCHED_ENTRY_QUERY_PRESENT_DOWNSTREAM_ZERO_SOURCE_FIRST_REVIEW_NEXT",
+                "ACTIVE_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_REVIEW_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "0.270.0" in status
@@ -8289,6 +8301,7 @@ def test_v0450_modern_f1_standing_bootstrap_restores_query_supply_but_final_join
         "ACTIVE_F1V16_MATCHED_STANDING_ENTRY_IDENTIFIABILITY_CORRECTION_PREREG_NEXT",
         "ACTIVE_EXACT_F1V16_MATCHED_STANDING_ENTRY_TARGET_FROZEN_EXECUTION_NEXT",
                 "ACTIVE_EXACT_MATCHED_ENTRY_QUERY_PRESENT_DOWNSTREAM_ZERO_SOURCE_FIRST_REVIEW_NEXT",
+                "ACTIVE_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_REVIEW_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.450" in status and "161" in status and "12288" in status and "0.270.0" in status and "FPLA" in status
@@ -8352,7 +8365,8 @@ def test_v0451_exact_replay_finds_sparse_downstream_and_corrects_f1v16_matched_e
         "ACTIVE_F1V16_MATCHED_STANDING_ENTRY_IDENTIFIABILITY_CORRECTION_PREREG_NEXT",
         "ACTIVE_EXACT_F1V16_MATCHED_STANDING_ENTRY_TARGET_FROZEN_EXECUTION_NEXT",
                 "ACTIVE_EXACT_MATCHED_ENTRY_QUERY_PRESENT_DOWNSTREAM_ZERO_SOURCE_FIRST_REVIEW_NEXT",
-    } and issue["next_experiment_ids"] in ([nxt], ["EXECUTE_FRESH_EXACT_F1V16_MATCHED_MODERN_SUBJECT_VM_STANDING_ENTRY_SUPPLY_AUDIT"], ["REVIEW_EXACT_F1V16_MATCHED_STANDING_ENTRY_ZERO_DOWNSTREAM_SOURCE_FIRST"])
+                "ACTIVE_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_REVIEW_NEXT",
+    } and issue["next_experiment_ids"] in ([nxt], ["EXECUTE_FRESH_EXACT_F1V16_MATCHED_MODERN_SUBJECT_VM_STANDING_ENTRY_SUPPLY_AUDIT"], ["REVIEW_EXACT_F1V16_MATCHED_STANDING_ENTRY_ZERO_DOWNSTREAM_SOURCE_FIRST"], ["REVIEW_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_ALIGNMENT"])
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "state/governance_manifest.json" in status and "v0.451" in status and "6144" in status and "2048" in status and "0.270.0" in status
 
@@ -8418,6 +8432,7 @@ def test_v0452_exact_f1v16_matched_standing_entry_target_is_frozen_before_fresh_
     assert issue["status"] in {
         "ACTIVE_EXACT_F1V16_MATCHED_STANDING_ENTRY_TARGET_FROZEN_EXECUTION_NEXT",
         "ACTIVE_EXACT_MATCHED_ENTRY_QUERY_PRESENT_DOWNSTREAM_ZERO_SOURCE_FIRST_REVIEW_NEXT",
+                "ACTIVE_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_REVIEW_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "state/governance_manifest.json" in status and "v0.453" in status and "6144" in status and "2048" in status and "0.270.0" in status
@@ -8437,9 +8452,8 @@ def test_v0453_exact_f1v16_matched_entry_query_present_downstream_zero_closes_wi
     summary="studies/d1z_subject_vm_exact_f1v16_matched_modern_standing_entry_supply_v1/result_summary.json"
     evid="EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-RESULT"
     dec="DEC-SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-RESULT"
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[nxt]
-    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==nxt
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]!=rid
+    assert experiments[rid]["next_experiment_ids"]==[nxt]
     x=experiments[rid]; pr=x["protocol"]
     assert x["status"]=="COMPLETE_EXACT_F1V16_MATCHED_ENTRY_QUERY_PRESENT_DOWNSTREAM_ZERO_SOURCE_FIRST_REVIEW_NEXT"
     assert pr["source_commit"]=="e9460805" and pr["formal_supply_execution_count"]==1
@@ -8459,11 +8473,67 @@ def test_v0453_exact_f1v16_matched_entry_query_present_downstream_zero_closes_wi
     assert ev["status"]=="EXACT_F1V16_MATCHED_ENTRY_6144_BIRTHS_QUERY_PRESENT_DOWNSTREAM_ZERO_FIXED_BUDGET"
     assert de["status"]=="QUERY_PRESENT_DOWNSTREAM_ZERO_NO_RESCUE_SOURCE_FIRST_DOWNSTREAM_COMPOSITION_REVIEW_NEXT_SELECTION_HOLD" and de["next_p0"]==nxt
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
-    nx=experiments[nxt]; assert nx["status"]=="PENDING_ZERO_SIM_EXACT_MATCHED_ENTRY_ZERO_DOWNSTREAM_ATTRIBUTION"
+    nx=experiments[nxt]; assert nx["status"] in {
+        "PENDING_ZERO_SIM_EXACT_MATCHED_ENTRY_ZERO_DOWNSTREAM_ATTRIBUTION",
+        "COMPLETE_ZERO_SIM_EXACT_179XXX_DOWNSTREAM_COMPOSITIONAL_RARITY_GENERIC_HEREDITY_REVIEW_NEXT",
+    }
     assert nx["protocol"]["fresh_supply_runs"]==nx["protocol"]["simulation_runs"]==nx["protocol"]["simulation_step_calls"]==0
     assert nx["protocol"]["v0453_final_query_positive"]==78 and nx["protocol"]["v0453_final_downstream_positive"]==nx["protocol"]["v0453_final_joint_positive"]==0
     assert nx["protocol"]["selection_qualification"] is nx["protocol"]["V7_authorized"] is False
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
-    assert issue["status"]=="ACTIVE_EXACT_MATCHED_ENTRY_QUERY_PRESENT_DOWNSTREAM_ZERO_SOURCE_FIRST_REVIEW_NEXT" and issue["next_experiment_ids"]==[nxt]
+    assert issue["status"] in {
+        "ACTIVE_EXACT_MATCHED_ENTRY_QUERY_PRESENT_DOWNSTREAM_ZERO_SOURCE_FIRST_REVIEW_NEXT",
+        "ACTIVE_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_REVIEW_NEXT",
+    }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.453" in status and "78" in status and "6144" in status and "2048" in status and "0.270.0" in status
+
+
+def test_v0454_exact_matched_entry_downstream_is_compositionally_sparse_and_routes_to_generic_heredity_review() -> None:
+    import hashlib
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="REVIEW_EXACT_F1V16_MATCHED_STANDING_ENTRY_ZERO_DOWNSTREAM_SOURCE_FIRST"
+    nxt="REVIEW_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_ALIGNMENT"
+    source="docs/迭代/v0.454_exact_f1v16_matched_entry_zero_downstream_source-first审查.md"
+    base="studies/d1z_subject_vm_exact_f1v16_matched_entry_zero_downstream_review_v1"
+    evid="EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-ENTRY-ZERO-DOWNSTREAM-ATTRIBUTION-REVIEW"
+    dec="DEC-SUBJECT-NN-EXACT-F1V16-MATCHED-ENTRY-ZERO-DOWNSTREAM-ATTRIBUTION-REVIEW"
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[nxt]
+    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==nxt
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="COMPLETE_ZERO_SIM_EXACT_179XXX_DOWNSTREAM_COMPOSITIONAL_RARITY_GENERIC_HEREDITY_REVIEW_NEXT"
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==pr["fresh_supply_runs"]==0 and pr["formal_digest_exact_sources"]==8
+    assert pr["final_axis_marginals"]=={"query":78,"reader":36,"locus":4,"fact":220,"future":4,"downstream":0,"joint":0}
+    assert pr["final_axis_combinations"]=={"----":1794,"--F-":218,"R---":30,"R-F-":2,"RL-U":4}
+    assert pr["final_query_axis_combinations"]=={"----":71,"--F-":6,"R---":1}
+    assert pr["final_three_axis_near_miss_count"]==4
+    assert pr["three_axis_near_miss_failure_classes"]==["NO_MODULATION_GATE","NO_FACT_CAUSAL_ROOT","SEPARATED_WITHOUT_CURRENT_TICK_CAUSAL_PATH","NO_FACT_CAUSAL_ROOT"]
+    assert abs(pr["fixed_marginal_rlu_fact_expected_overlap"]-0.4296875)<1e-15 and pr["fixed_marginal_rlu_fact_observed_overlap"]==0 and abs(pr["fixed_marginal_rlu_fact_zero_probability"]-0.6345000257493687)<1e-15
+    assert abs(pr["fixed_marginal_rlu_query_zero_probability"]-0.8560411852082767)<1e-15
+    assert pr["production_field_hosts_independent_role_neutral"] is pr["feedback_plasticity_namespace_isolated"] is pr["compositional_rarity_supported"] is True
+    assert pr["hard_incompatibility_supported"] is pr["shared_runtime_change_admitted_now"] is pr["recombination_admitted_now"] is pr["latent_ownership_admitted_now"] is False
+    attr=ROOT/f"{base}/attribution.json"; audit=ROOT/f"{base}/source_audit.json"
+    assert hashlib.sha256(attr.read_bytes()).hexdigest()==pr["attribution_file_sha256"]=="7d1d0c290cbb6dbf8ee2a7be782d0f370409904a1f2cc8061b78a32cda006c46"
+    assert hashlib.sha256(audit.read_bytes()).hexdigest()==pr["source_audit_file_sha256"]=="21d41dbd8608fcb33de8fc142d764315495c867c624a84c965167fbb6aa3cb90"
+    a=_json(f"{base}/source_audit.json"); assert a["summary_sha256"]==pr["source_audit_sha256"]=="b05ff81d205199993ee7f2404464950e794ceacc6217d9c8b98689bb0920ede1"
+    assert a["candidate_verdicts"]["more_sources_or_generation4_or_rate_tuning"]=="REJECT_RESULT_RESCUE"
+    assert a["candidate_verdicts"]["restore_shared_rng_correlation_between_mutation_owners"]=="REJECT_IDENTIFIABILITY_REGRESSION"
+    assert a["candidate_verdicts"]["generic_structural_node_gene_linkage_and_recombination_evolvability_design_review"]=="ADMIT_DESIGN_REVIEW_ONLY"
+    ev=evidence[evid]; de=decisions[dec]
+    assert ev["status"]=="EXACT_179XXX_DOWNSTREAM_AXES_COMPOSITIONALLY_SPARSE_INDEPENDENT_FIELD_HOSTS" and ev["findings"]["new_mechanism_admitted"] is False
+    assert de["status"]=="NO_SUPPLY_RESCUE_ADMIT_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_DESIGN_REVIEW_ONLY_SELECTION_HOLD" and de["next_p0"]==nxt
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    nx=experiments[nxt]; npr=nx["protocol"]
+    assert nx["status"]=="PENDING_ZERO_SIM_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_REVIEW" and nx["new_mechanism"] is False
+    assert npr["simulation_runs"]==npr["simulation_step_calls"]==npr["fresh_supply_runs"]==0 and npr["shared_runtime_change_at_entry"] is False
+    assert npr["source_specific_gene_semantics_allowed"] is npr["shared_rng_correlation_allowed"] is npr["latent_ownership_admitted_at_entry"] is npr["recombination_admitted_at_entry"] is npr["selection_qualification"] is npr["V7_authorized"] is False
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
+    assert issue["status"]=="ACTIVE_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_REVIEW_NEXT" and issue["next_experiment_ids"]==[nxt]
+    status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+    assert sum(1 for _ in status.splitlines())<160 and "v0.454" in status and "36/4/220/4" in status and "FPLA" in status and "0.270.0" in status

@@ -4674,6 +4674,18 @@
         "EVID-SUBJECT-NN-MODERN-F1-STANDING-ZERO-JOINT-COLOCATION-ENTRY-IDENTIFIABILITY-REVIEW"
       ],
       "next_p0": "REVIEW_EXACT_F1V16_MATCHED_STANDING_ENTRY_ZERO_DOWNSTREAM_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-EXACT-F1V16-MATCHED-ENTRY-ZERO-DOWNSTREAM-ATTRIBUTION-REVIEW",
+      "experiment_id": "REVIEW_EXACT_F1V16_MATCHED_STANDING_ENTRY_ZERO_DOWNSTREAM_SOURCE_FIRST",
+      "status": "NO_SUPPLY_RESCUE_ADMIT_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_DESIGN_REVIEW_ONLY_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.454_exact_f1v16_matched_entry_zero_downstream_source-first审查.md",
+      "decision": "Treat the exact matched-entry zero-downstream as multiplicative compositional rarity under independent role-neutral field-host mutation, not as hard incompatibility. Reject more seeds/generations/rate tuning, source-specific motifs and restored RNG correlation. Do not yet implement recombination or latent ownership. Next review the minimum general structural node-gene linkage/recombination hereditary freedom and its identity/carrier invariants.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-ENTRY-ZERO-DOWNSTREAM-ATTRIBUTION-REVIEW",
+        "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-RESULT"
+      ],
+      "next_p0": "REVIEW_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_ALIGNMENT"
     }
   ]
 }

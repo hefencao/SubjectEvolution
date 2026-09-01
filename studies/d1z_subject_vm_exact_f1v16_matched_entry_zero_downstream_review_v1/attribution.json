@@ -1,0 +1,349 @@
+{
+  "final": {
+    "all_axis_score_distribution": {
+      "0": 1794,
+      "1": 248,
+      "2": 2,
+      "3": 4
+    },
+    "descriptive_full_joint_product_expectation": 0.01636505126953125,
+    "fixed_marginal_rlu_fact": {
+      "expected_overlap": 0.4296875,
+      "observed_overlap": 0,
+      "p_zero_overlap": 0.6345000257493687
+    },
+    "fixed_marginal_rlu_query": {
+      "expected_overlap": 0.15234375,
+      "observed_overlap": 0,
+      "p_zero_overlap": 0.8560411852082767
+    },
+    "marginals": {
+      "downstream": 0,
+      "fact": 220,
+      "future": 4,
+      "joint": 0,
+      "locus": 4,
+      "query": 78,
+      "reader": 36
+    },
+    "near_misses": [
+      {
+        "axis_key": "RL-U",
+        "edge_count": 8,
+        "fact_causal_nodes": [
+          7
+        ],
+        "fact_failure_class": "NO_MODULATION_GATE",
+        "history": [
+          {
+            "axis_key": "----",
+            "edge_count": 8,
+            "generation": 1,
+            "query": false
+          },
+          {
+            "axis_key": "RL-U",
+            "edge_count": 8,
+            "generation": 2,
+            "query": false
+          },
+          {
+            "axis_key": "RL-U",
+            "edge_count": 8,
+            "generation": 3,
+            "query": false
+          }
+        ],
+        "modulation_nodes": [],
+        "ordinal": 158,
+        "query": false,
+        "score": 3,
+        "source": 179117
+      },
+      {
+        "axis_key": "RL-U",
+        "edge_count": 8,
+        "fact_causal_nodes": [],
+        "fact_failure_class": "NO_FACT_CAUSAL_ROOT",
+        "history": [
+          {
+            "axis_key": "----",
+            "edge_count": 8,
+            "generation": 1,
+            "query": false
+          },
+          {
+            "axis_key": "----",
+            "edge_count": 8,
+            "generation": 2,
+            "query": false
+          },
+          {
+            "axis_key": "RL-U",
+            "edge_count": 8,
+            "generation": 3,
+            "query": false
+          }
+        ],
+        "modulation_nodes": [
+          7
+        ],
+        "ordinal": 163,
+        "query": false,
+        "score": 3,
+        "source": 179117
+      },
+      {
+        "axis_key": "RL-U",
+        "edge_count": 8,
+        "fact_causal_nodes": [
+          3
+        ],
+        "fact_failure_class": "SEPARATED_WITHOUT_CURRENT_TICK_CAUSAL_PATH",
+        "history": [
+          {
+            "axis_key": "RL-U",
+            "edge_count": 8,
+            "generation": 1,
+            "query": false
+          },
+          {
+            "axis_key": "RL-U",
+            "edge_count": 8,
+            "generation": 2,
+            "query": false
+          },
+          {
+            "axis_key": "RL-U",
+            "edge_count": 8,
+            "generation": 3,
+            "query": false
+          }
+        ],
+        "modulation_nodes": [
+          4
+        ],
+        "ordinal": 29,
+        "query": false,
+        "score": 3,
+        "source": 179121
+      },
+      {
+        "axis_key": "RL-U",
+        "edge_count": 8,
+        "fact_causal_nodes": [],
+        "fact_failure_class": "NO_FACT_CAUSAL_ROOT",
+        "history": [
+          {
+            "axis_key": "R---",
+            "edge_count": 8,
+            "generation": 1,
+            "query": false
+          },
+          {
+            "axis_key": "R---",
+            "edge_count": 8,
+            "generation": 2,
+            "query": false
+          },
+          {
+            "axis_key": "RL-U",
+            "edge_count": 8,
+            "generation": 3,
+            "query": false
+          }
+        ],
+        "modulation_nodes": [
+          6
+        ],
+        "ordinal": 58,
+        "query": false,
+        "score": 3,
+        "source": 179129
+      },
+      {
+        "axis_key": "R-F-",
+        "edge_count": 8,
+        "fact_causal_nodes": [],
+        "fact_failure_class": null,
+        "history": [
+          {
+            "axis_key": "--F-",
+            "edge_count": 8,
+            "generation": 1,
+            "query": false
+          },
+          {
+            "axis_key": "--F-",
+            "edge_count": 8,
+            "generation": 2,
+            "query": false
+          },
+          {
+            "axis_key": "R-F-",
+            "edge_count": 8,
+            "generation": 3,
+            "query": false
+          }
+        ],
+        "modulation_nodes": [],
+        "ordinal": 135,
+        "query": false,
+        "score": 2,
+        "source": 179109
+      },
+      {
+        "axis_key": "R-F-",
+        "edge_count": 8,
+        "fact_causal_nodes": [],
+        "fact_failure_class": null,
+        "history": [
+          {
+            "axis_key": "----",
+            "edge_count": 8,
+            "generation": 1,
+            "query": false
+          },
+          {
+            "axis_key": "----",
+            "edge_count": 8,
+            "generation": 2,
+            "query": false
+          },
+          {
+            "axis_key": "R-F-",
+            "edge_count": 8,
+            "generation": 3,
+            "query": false
+          }
+        ],
+        "modulation_nodes": [],
+        "ordinal": 177,
+        "query": false,
+        "score": 2,
+        "source": 179129
+      }
+    ],
+    "population": 2048,
+    "query_axis_marginals": {
+      "downstream": 0,
+      "fact": 6,
+      "future": 0,
+      "joint": 0,
+      "locus": 0,
+      "reader": 1
+    },
+    "query_axis_score_distribution": {
+      "0": 71,
+      "1": 7
+    },
+    "rlu_or_full_count": 4
+  },
+  "formal_digest_exact": {
+    "179101": {
+      "exact": true,
+      "formal": "ec77b2bf1adae25c39b7c8d6980c4d4788a983a0bd1e48e29fd490517c03234b",
+      "replay": "ec77b2bf1adae25c39b7c8d6980c4d4788a983a0bd1e48e29fd490517c03234b"
+    },
+    "179105": {
+      "exact": true,
+      "formal": "e291dea3052c46c497aac8c8eeae48e68d783cb97127ba33ba9039b5f1cbcfa2",
+      "replay": "e291dea3052c46c497aac8c8eeae48e68d783cb97127ba33ba9039b5f1cbcfa2"
+    },
+    "179109": {
+      "exact": true,
+      "formal": "30dcceaad94b3855880543aee9aaf37725d2da7ba4da82f2d43ce7da940e4bdf",
+      "replay": "30dcceaad94b3855880543aee9aaf37725d2da7ba4da82f2d43ce7da940e4bdf"
+    },
+    "179113": {
+      "exact": true,
+      "formal": "684e2ba83335e27051be032372824573cf3ccef0d495e9ca35e2af2928c990f4",
+      "replay": "684e2ba83335e27051be032372824573cf3ccef0d495e9ca35e2af2928c990f4"
+    },
+    "179117": {
+      "exact": true,
+      "formal": "eb3d08aed9b6ba91c9b8e941569aa75739dac2595b3c01d59697cc60309e381e",
+      "replay": "eb3d08aed9b6ba91c9b8e941569aa75739dac2595b3c01d59697cc60309e381e"
+    },
+    "179121": {
+      "exact": true,
+      "formal": "b57bb844de3fcb7625e7a6ffa944518f87a935003cb24a67add37fde93e0bfb5",
+      "replay": "b57bb844de3fcb7625e7a6ffa944518f87a935003cb24a67add37fde93e0bfb5"
+    },
+    "179125": {
+      "exact": true,
+      "formal": "3a60e6247e035d6999e8e9e3f359873dc659c78b6d5ec781892b807de9f7d6a6",
+      "replay": "3a60e6247e035d6999e8e9e3f359873dc659c78b6d5ec781892b807de9f7d6a6"
+    },
+    "179129": {
+      "exact": true,
+      "formal": "8a4c216de3c9ebb0c0f6cf2d2fec7548e4bd4b71334183c60fea5914afe1c6bc",
+      "replay": "8a4c216de3c9ebb0c0f6cf2d2fec7548e4bd4b71334183c60fea5914afe1c6bc"
+    }
+  },
+  "fresh_supply_runs": 0,
+  "generations": {
+    "1": {
+      "axis_combinations": {
+        "----": 2007,
+        "--F-": 32,
+        "R---": 8,
+        "RL-U": 1
+      },
+      "downstream": 0,
+      "fact": 32,
+      "future": 1,
+      "joint": 0,
+      "locus": 1,
+      "query": 22,
+      "query_axis_combinations": {
+        "----": 22
+      },
+      "reader": 9
+    },
+    "2": {
+      "axis_combinations": {
+        "----": 1923,
+        "--F-": 105,
+        "R---": 18,
+        "RL-U": 2
+      },
+      "downstream": 0,
+      "fact": 105,
+      "future": 2,
+      "joint": 0,
+      "locus": 2,
+      "query": 51,
+      "query_axis_combinations": {
+        "----": 47,
+        "--F-": 3,
+        "R---": 1
+      },
+      "reader": 20
+    },
+    "3": {
+      "axis_combinations": {
+        "----": 1794,
+        "--F-": 218,
+        "R---": 30,
+        "R-F-": 2,
+        "RL-U": 4
+      },
+      "downstream": 0,
+      "fact": 220,
+      "future": 4,
+      "joint": 0,
+      "locus": 4,
+      "query": 78,
+      "query_axis_combinations": {
+        "----": 71,
+        "--F-": 6,
+        "R---": 1
+      },
+      "reader": 36
+    }
+  },
+  "schema": "se-subject-vm-exact-f1v16-matched-entry-zero-downstream-attribution-v1",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0
+}

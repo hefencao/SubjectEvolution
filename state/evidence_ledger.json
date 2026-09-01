@@ -10717,6 +10717,51 @@
         "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-PREREGISTRATION"
       ],
       "claim_boundary": "Exact matched-entry zero-Simulation standing structural supply only. Does not establish mathematical impossibility, fitness enrichment, Selection failure, new mutation owner or V7 qualification."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-ENTRY-ZERO-DOWNSTREAM-ATTRIBUTION-REVIEW",
+      "experiment_id": "REVIEW_EXACT_F1V16_MATCHED_STANDING_ENTRY_ZERO_DOWNSTREAM_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "EXACT_179XXX_DOWNSTREAM_AXES_COMPOSITIONALLY_SPARSE_INDEPENDENT_FIELD_HOSTS",
+      "source_doc": "docs/迭代/v0.454_exact_f1v16_matched_entry_zero_downstream_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "findings": {
+        "fresh_supply_runs": 0,
+        "formal_digest_exact_sources": 8,
+        "final_population": 2048,
+        "final_query": 78,
+        "final_reader": 36,
+        "final_locus": 4,
+        "final_fact": 220,
+        "final_future": 4,
+        "final_downstream": 0,
+        "final_joint": 0,
+        "final_three_axis_near_miss_count": 4,
+        "all_three_axis_near_misses_missing_fact": true,
+        "fixed_marginal_rlu_fact_zero_probability": 0.6345000257493687,
+        "fixed_marginal_rlu_query_zero_probability": 0.8560411852082767,
+        "production_field_hosts_independent_role_neutral": true,
+        "FPLA_namespace_isolated": true,
+        "compositional_rarity_supported": true,
+        "hard_incompatibility_supported": false,
+        "new_mechanism_admitted": false,
+        "selection_qualification": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.454_exact_f1v16_matched_entry_zero_downstream_source-first审查.md",
+        "docs/results/SUBJECT_NN_EXACT_F1V16_MATCHED_ENTRY_ZERO_DOWNSTREAM_ATTRIBUTION.md",
+        "studies/d1z_subject_vm_exact_f1v16_matched_entry_zero_downstream_review_v1/attribution.json",
+        "studies/d1z_subject_vm_exact_f1v16_matched_entry_zero_downstream_review_v1/source_audit.json",
+        "studies/d1z_subject_vm_exact_f1v16_matched_entry_zero_downstream_review_v1/contract.py",
+        "studies/d1z_subject_vm_exact_f1v16_matched_entry_zero_downstream_review_v1/run_exact_attribution.py",
+        "studies/d1z_subject_vm_exact_f1v16_matched_entry_zero_downstream_review_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-RESULT",
+        "EVID-SUBJECT-NN-MODERN-F1-STANDING-ZERO-JOINT-COLOCATION-ENTRY-IDENTIFIABILITY-REVIEW"
+      ],
+      "claim_boundary": "Frozen-result/source attribution only. Supports a general hereditary composition/evolvability question, not a mathematical impossibility, source-specific motif, ownership necessity, recombination implementation, Selection or V7 claim."
     }
   ]
 }

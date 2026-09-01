@@ -1,0 +1,163 @@
+{
+  "attribution_canonical_sha256": "81e66b30141195e6cc500c0765acc1c9ac608c2956931fd0249593ac08181f9d",
+  "attribution_file_sha256": "7d1d0c290cbb6dbf8ee2a7be782d0f370409904a1f2cc8061b78a32cda006c46",
+  "candidate_verdicts": {
+    "generic_structural_node_gene_linkage_and_recombination_evolvability_design_review": "ADMIT_DESIGN_REVIEW_ONLY",
+    "immediate_cross_parent_recombination_implementation": "DEFER_LARGER_REPRODUCTION_CHANGE_NOT_YET_ADMITTED",
+    "immediate_latent_ownership_implementation": "DEFER_NOT_MECHANISM_ADMITTED",
+    "more_sources_or_generation4_or_rate_tuning": "REJECT_RESULT_RESCUE",
+    "restore_shared_rng_correlation_between_mutation_owners": "REJECT_IDENTIFIABILITY_REGRESSION",
+    "source_recall_specific_motif_or_semantic_mutation": "REJECT_NARROW_CAPABILITY"
+  },
+  "fresh_supply_runs": 0,
+  "next_gate": {
+    "V7_authorized": false,
+    "latent_ownership_admitted_now": false,
+    "new_mutation_owner_admitted_now": false,
+    "next_p0": "REVIEW_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_ALIGNMENT",
+    "recombination_admitted_now": false,
+    "selection_qualification": false,
+    "shared_runtime_change_admitted_now": false
+  },
+  "production_mutation_composition": {
+    "current_fact_causality_uses_zero_delay_paths_only": true,
+    "feedback_ingress_host_stream": 61,
+    "feedback_plasticity_namespace_isolated": true,
+    "host_choices_are_independent_role_neutral_draws": true,
+    "interpretation": "CURRENT_FIELD_MUTATORS_CAN_CREATE_EACH_REQUIRED_FIELD_BUT_DO_NOT_PRESERVE_A_MULTI_FIELD_NODE_GENE_AS_A_LINKED_HEREDITARY_UNIT",
+    "node_eligibility_host_stream": 102,
+    "node_eligibility_namespace": "FPLA",
+    "node_input_host_stream": 91,
+    "node_modulation_host_stream": 117,
+    "node_trace_host_stream": 601,
+    "shared_rng_correlation_repair_should_not_be_reversed": true
+  },
+  "replay_integrity": {
+    "all_donor_identity_structure_classifier_digests_exact": true,
+    "formal_179xxx_source_count": 8,
+    "new_identity_or_supply_created": false
+  },
+  "schema": "se-subject-vm-exact-f1v16-matched-entry-zero-downstream-source-audit-v1",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_identity": [
+    {
+      "path": "src/se/subject_vm/lifecycle.py",
+      "sha256": "b71cc0e70570ba9dba60708edcb0639de2409e07c1a0f483b952e450a0d12078"
+    },
+    {
+      "path": "src/se/subject_vm/feedback_plasticity.py",
+      "sha256": "b440d8318c357135c8d7567417435fca85ddd0a1d51f50d96a2a02c2556ccada"
+    },
+    {
+      "path": "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
+      "sha256": "d57165d67c006ac8d1e355bdd615937182cba2555f906f267de8160346a2eb31"
+    },
+    {
+      "path": "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
+      "sha256": "28e9e1712f30bb7c8ac35d61d0d93428ac0b933c508d9da86ebeb642629c3e90"
+    },
+    {
+      "path": "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
+      "sha256": "a646fbe5037e5d1174c1d8bee26714c6149ffb0d94efa48a741ac59d5471466e"
+    },
+    {
+      "path": "studies/d1z_subject_vm_modern_f1_standing_bootstrap_zero_joint_colocation_review_v1/attribution.json",
+      "sha256": "f29171f6e9b14a2286161c3efd4dd253632a75214dc930103b2e7a531c7aa813"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_f1v16_matched_modern_standing_entry_supply_v1/result_summary.json",
+      "sha256": "8c3296434f718fad6fa5d88c1f344af7f00eccf56c0ac69b3ba5154c6bfaf787"
+    }
+  ],
+  "summary_sha256": "b05ff81d205199993ee7f2404464950e794ceacc6217d9c8b98689bb0920ede1",
+  "v0450_v0451_mechanism_shape_comparison": {
+    "panels_are_not_pooled_for_prevalence": true,
+    "qualitative_verdict": "BOTH_FROZEN_PANELS_CONSISTENT_WITH_COMPOSITIONAL_RARITY_NOT_HARD_INCOMPATIBILITY",
+    "v0450_downstream_positive": 2,
+    "v0450_fact_marginal": 488,
+    "v0450_final_query_positive": 161,
+    "v0450_independent_final_structures": 4096,
+    "v0450_rlu_fact_expected_overlap_fixed_marginals": 1.90625,
+    "v0450_rlu_fact_observed_overlap": 2,
+    "v0450_rlu_fact_zero_overlap_probability_fixed_marginals": 0.13085180937316396,
+    "v0450_rlu_or_full_count": 16,
+    "v0450_rlu_query_expected_overlap_fixed_marginals": 0.62890625,
+    "v0450_rlu_query_observed_overlap": 1,
+    "v0450_rlu_query_zero_overlap_probability_fixed_marginals": 0.5258170889043101
+  },
+  "v0453_exact_matched_entry": {
+    "axis_combinations": {
+      "----": 1794,
+      "--F-": 218,
+      "R---": 30,
+      "R-F-": 2,
+      "RL-U": 4
+    },
+    "descriptive_full_joint_product_expectation_not_inference": 0.01636505126953125,
+    "downstream_positive": 0,
+    "fact_modulation": 220,
+    "future_reachable": 4,
+    "independent_final_structures": 2048,
+    "joint_positive": 0,
+    "query_axis_combinations": {
+      "----": 71,
+      "--F-": 6,
+      "R---": 1
+    },
+    "query_axis_score_distribution": {
+      "0": 71,
+      "1": 7
+    },
+    "query_positive": 78,
+    "reader": 36,
+    "relation_conditionable_locus": 4,
+    "rlu_fact_expected_overlap_fixed_marginals": 0.4296875,
+    "rlu_fact_observed_overlap": 0,
+    "rlu_fact_zero_overlap_probability_fixed_marginals": 0.6345000257493687,
+    "rlu_or_full_count": 4,
+    "rlu_query_expected_overlap_fixed_marginals": 0.15234375,
+    "rlu_query_observed_overlap": 0,
+    "rlu_query_zero_overlap_probability_fixed_marginals": 0.8560411852082767
+  },
+  "v0453_rlu_near_miss_fact_failure_classes": [
+    {
+      "class": "NO_MODULATION_GATE",
+      "fact_causal_nodes": [
+        7
+      ],
+      "modulation_nodes": [],
+      "ordinal": 158,
+      "source": 179117
+    },
+    {
+      "class": "NO_FACT_CAUSAL_ROOT",
+      "fact_causal_nodes": [],
+      "modulation_nodes": [
+        7
+      ],
+      "ordinal": 163,
+      "source": 179117
+    },
+    {
+      "class": "SEPARATED_WITHOUT_CURRENT_TICK_CAUSAL_PATH",
+      "fact_causal_nodes": [
+        3
+      ],
+      "modulation_nodes": [
+        4
+      ],
+      "ordinal": 29,
+      "source": 179121
+    },
+    {
+      "class": "NO_FACT_CAUSAL_ROOT",
+      "fact_causal_nodes": [],
+      "modulation_nodes": [
+        6
+      ],
+      "ordinal": 58,
+      "source": 179129
+    }
+  ]
+}
