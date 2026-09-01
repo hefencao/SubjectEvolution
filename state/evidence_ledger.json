@@ -10207,6 +10207,50 @@
         "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-STANDING-THREE-GENERATION-NEUTRAL-LINEAGE-ACCUMULATION-RESULT"
       ],
       "claim_boundary": "Preregistration only. No repaired 170xxx counterfactual birth executed; target identifies only exact frozen generation2 structural-inheritance contribution under identity-seed equality, not prevalence, fitness, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-GENERATION2-PARENT-IDENTITY-PRESERVED-STRUCTURAL-RESET-COUNTERFACTUAL-RESULT",
+      "experiment_id": "EXECUTE_FROZEN_170XXX_GENERATION2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL",
+      "evidence_class": "DEVELOPMENT_STATIC_COUNTERFACTUAL",
+      "status": "IDENTITY_SEED_EXACT_1536_FORMAL_POSITIVES_RESET_POSITIVE_G1_STRUCTURAL_NECESSITY_REFUTED",
+      "source_doc": "docs/迭代/v0.441_generation2_parent_identity_preserved_structural_reset_counterfactual结果.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal_counterfactual_execution_count": 1,
+      "target_identity": "a7df64bfc5aacc31fd82e26299c5a8349dab7e1d3df6348a925dbbc07f84c3cb",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_standing_generation2_parent_identity_preserved_structural_reset_counterfactual_v1",
+      "result_canonical_sha256": "1bab24e39a5df5610bbab1b747ae0cb6147c6191f33c6dccd230ad34c09b409d",
+      "result_file_sha256": "4fc6b7882190b39d286b52714fa05d6d5964cac5b12e43da1e8d17daf21c3669",
+      "result_summary_sha256": "8e069a6571e5a26545274a0da0bf0b89e82765f6aca5d35378dda3386c901286",
+      "result_summary_file_sha256": "2e1773f81aa194475bb94089637183daf5a8c43214d21106853e556a995b3bd5",
+      "findings": {
+        "lineage_count": 1536,
+        "eligible_founder_lineages": 376,
+        "identity_seed_match_count": 1536,
+        "identity_seed_match_violations": 0,
+        "formal_inherited_joint_count": 2,
+        "formal_joint_reset_joint": 2,
+        "formal_joint_reset_nonjoint": 0,
+        "binary_joint_outcome_changed_by_structural_reset_count": 0,
+        "formal_positive_structural_hash_changed_under_reset_count": 2,
+        "generation1_structural_necessity_supported_count": 0,
+        "generation1_structural_necessity_refuted_count": 2,
+        "repeated_identity_conditioned_mutation_opportunity_supported": true,
+        "fresh_prevalence_estimate_created": false,
+        "selection_qualification": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.441_generation2_parent_identity_preserved_structural_reset_counterfactual结果.md",
+        "docs/results/SUBJECT_NN_GENERATION2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL.md",
+        "studies/d1z_subject_vm_generic_full_support_standing_generation2_parent_identity_preserved_structural_reset_counterfactual_v1/result_summary.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_standing_generation2_parent_identity_preserved_structural_reset_counterfactual_v1/result.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-GENERATION2-PARENT-IDENTITY-PRESERVED-STRUCTURAL-RESET-COUNTERFACTUAL-PREREGISTRATION",
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-STANDING-THREE-GENERATION-NEUTRAL-LINEAGE-ACCUMULATION-RESULT",
+        "EVID-SUBJECT-NN-GENERATION2-FOUNDER-RESET-COUNTERFACTUAL-NOT-IDENTIFIABLE"
+      ],
+      "claim_boundary": "Exact frozen-panel mechanistic counterfactual. Refutes generation1 structural necessity for the two formal generation2 positives and supports repeated identity-conditioned mutation opportunity, but is posthoc and does not estimate fresh prevalence, ecological reproduction incidence, fitness enrichment, Selection or V7."
     }
   ]
 }

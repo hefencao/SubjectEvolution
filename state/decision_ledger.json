@@ -4523,6 +4523,18 @@
         "EVID-SUBJECT-NN-GENERATION2-FOUNDER-RESET-COUNTERFACTUAL-NOT-IDENTIFIABLE"
       ],
       "next_p0": "EXECUTE_FROZEN_170XXX_GENERATION2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-GENERATION2-PARENT-IDENTITY-PRESERVED-STRUCTURAL-RESET-COUNTERFACTUAL-RESULT",
+      "experiment_id": "EXECUTE_FROZEN_170XXX_GENERATION2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL",
+      "status": "G1_STRUCTURAL_NECESSITY_REFUTED_REPEATED_MUTATION_OPPORTUNITY_SUPPORTED_SELECTION_GATE_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.441_generation2_parent_identity_preserved_structural_reset_counterfactual结果.md",
+      "decision": "Accept the repaired exact-seed result: both formal generation2 positives survive complete reset of generation1 structural changes, so serial structural accumulation is not required for those outcomes. Retain standing generic mutation reachability as repeated identity-conditioned mutation opportunity. Do not enter Selection yet; review whether standing 0.75 is a reproduction-usable supply or whether ecological/ordinary incidence remains an explicit gate.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERATION2-PARENT-IDENTITY-PRESERVED-STRUCTURAL-RESET-COUNTERFACTUAL-RESULT",
+        "EVID-SUBJECT-NN-GENERATION2-PARENT-IDENTITY-PRESERVED-STRUCTURAL-RESET-COUNTERFACTUAL-PREREGISTRATION"
+      ],
+      "next_p0": "REVIEW_STANDING_GENERIC_MUTATION_OPPORTUNITY_SUPPLY_AND_SELECTION_GATE_AFTER_IDENTITY_PRESERVED_RESET"
     }
   ]
 }

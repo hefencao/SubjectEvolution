@@ -1,0 +1,245 @@
+{
+  "all_lineage_transitions": {
+    "inherited_joint_reset_joint": 2,
+    "inherited_joint_reset_nonjoint": 0,
+    "inherited_nonjoint_reset_joint": 0,
+    "inherited_nonjoint_reset_nonjoint": 1534
+  },
+  "binary_joint_outcome_changed_by_structural_reset_count": 0,
+  "counterfactual_reset_births": 1536,
+  "eligible_founder_lineages": 376,
+  "eligible_transitions": {
+    "inherited_joint_reset_joint": 2,
+    "inherited_joint_reset_nonjoint": 0,
+    "inherited_nonjoint_reset_joint": 0,
+    "inherited_nonjoint_reset_nonjoint": 374
+  },
+  "formal_inherited_joint_count": 2,
+  "formal_inherited_joint_reset_joint_count": 2,
+  "formal_inherited_joint_reset_nonjoint_count": 0,
+  "formal_positive_structural_hash_changed_under_reset_count": 2,
+  "generation1_structural_necessity_refuted_count": 2,
+  "generation1_structural_necessity_supported_count": 0,
+  "identity_seed_match_count": 1536,
+  "identity_seed_match_violations": 0,
+  "interpretation": {
+    "fresh_prevalence_estimate_created": false,
+    "generation2_identity_conditioned_mutation_opportunity_sufficient_for_formal_positives_from_founder_structure": true,
+    "selection_qualification": false,
+    "serial_structural_accumulation_required_for_formal_generation2_positives": false,
+    "standing_profile_structural_reachability_retained": true
+  },
+  "lineage_count": 1536,
+  "panels": {
+    "P1": {
+      "all_lineage_transitions": {
+        "inherited_joint_reset_joint": 1,
+        "inherited_joint_reset_nonjoint": 0,
+        "inherited_nonjoint_reset_joint": 0,
+        "inherited_nonjoint_reset_nonjoint": 767
+      },
+      "eligible_founder_lineages": 204,
+      "eligible_transitions": {
+        "inherited_joint_reset_joint": 1,
+        "inherited_joint_reset_nonjoint": 0,
+        "inherited_nonjoint_reset_joint": 0,
+        "inherited_nonjoint_reset_nonjoint": 203
+      },
+      "formal_inherited_joint_records": [
+        {
+          "eligible": true,
+          "formal_generation1_parent_entity_id": 170201012,
+          "formal_generation1_parent_subject_id": 170301012,
+          "formal_generation1_structural_sha256": "4a102f080e57eea29f3ad8418c7e1d3cad3b3bb1255015355c93c1785a4d11cb",
+          "formal_generation2_identity_seed": 12108885629602923995,
+          "founder_row": 1,
+          "founder_seed": 170115,
+          "founder_structural_sha256": "4510b5ccc0837197ae315866bd5c777fed17a337d42e0861effbae6cc06b31dc",
+          "generation2_entity_id": 170201013,
+          "generation2_subject_id": 170301013,
+          "identity_seed_match": true,
+          "inherited_axes": {
+            "downstream": true,
+            "fact": true,
+            "future": true,
+            "joint": true,
+            "locus": true,
+            "query": true,
+            "reader": true
+          },
+          "inherited_structural_sha256": "a58d8f03045aa97ec3598af3dc0b1226a055eec95efd4d2c8e056a90f73cd78c",
+          "owner_gate_draws": {
+            "feedback_ingress": 0.05009614015732844,
+            "feedback_plasticity": 0.41332648113247483,
+            "topology": 0.17535306580587817
+          },
+          "panel": "P1",
+          "reset_axes": {
+            "downstream": true,
+            "fact": true,
+            "future": true,
+            "joint": true,
+            "locus": true,
+            "query": true,
+            "reader": true
+          },
+          "reset_generation2_identity_seed": 12108885629602923995,
+          "reset_structural_sha256": "19a0ba9d98107fea7e85c6f1bca38941baa6641cda762e32af24b166c31dc00f"
+        }
+      ],
+      "identity_seed_match_count": 768,
+      "identity_seed_match_violations": 0,
+      "reset_joint_records": [
+        {
+          "eligible": true,
+          "formal_generation1_parent_entity_id": 170201012,
+          "formal_generation1_parent_subject_id": 170301012,
+          "formal_generation1_structural_sha256": "4a102f080e57eea29f3ad8418c7e1d3cad3b3bb1255015355c93c1785a4d11cb",
+          "formal_generation2_identity_seed": 12108885629602923995,
+          "founder_row": 1,
+          "founder_seed": 170115,
+          "founder_structural_sha256": "4510b5ccc0837197ae315866bd5c777fed17a337d42e0861effbae6cc06b31dc",
+          "generation2_entity_id": 170201013,
+          "generation2_subject_id": 170301013,
+          "identity_seed_match": true,
+          "inherited_axes": {
+            "downstream": true,
+            "fact": true,
+            "future": true,
+            "joint": true,
+            "locus": true,
+            "query": true,
+            "reader": true
+          },
+          "inherited_structural_sha256": "a58d8f03045aa97ec3598af3dc0b1226a055eec95efd4d2c8e056a90f73cd78c",
+          "owner_gate_draws": {
+            "feedback_ingress": 0.05009614015732844,
+            "feedback_plasticity": 0.41332648113247483,
+            "topology": 0.17535306580587817
+          },
+          "panel": "P1",
+          "reset_axes": {
+            "downstream": true,
+            "fact": true,
+            "future": true,
+            "joint": true,
+            "locus": true,
+            "query": true,
+            "reader": true
+          },
+          "reset_generation2_identity_seed": 12108885629602923995,
+          "reset_structural_sha256": "19a0ba9d98107fea7e85c6f1bca38941baa6641cda762e32af24b166c31dc00f"
+        }
+      ],
+      "reset_structure_digest": "875a5a6f5819ad6d912573f5e20d14ae2fa00104d38f89a22546f33996cbab92"
+    },
+    "P2": {
+      "all_lineage_transitions": {
+        "inherited_joint_reset_joint": 1,
+        "inherited_joint_reset_nonjoint": 0,
+        "inherited_nonjoint_reset_joint": 0,
+        "inherited_nonjoint_reset_nonjoint": 767
+      },
+      "eligible_founder_lineages": 172,
+      "eligible_transitions": {
+        "inherited_joint_reset_joint": 1,
+        "inherited_joint_reset_nonjoint": 0,
+        "inherited_nonjoint_reset_joint": 0,
+        "inherited_nonjoint_reset_nonjoint": 171
+      },
+      "formal_inherited_joint_records": [
+        {
+          "eligible": true,
+          "formal_generation1_parent_entity_id": 170202923,
+          "formal_generation1_parent_subject_id": 170302923,
+          "formal_generation1_structural_sha256": "24b0f1023b808cbc293c6a3a1da0d329c27cca9c368b5baf352a3bcb971e03de",
+          "formal_generation2_identity_seed": 16019712247760653826,
+          "founder_row": 14,
+          "founder_seed": 170141,
+          "founder_structural_sha256": "11fb334564bdd011181149fb8ae03c4a09fbc24de0a3d252680ac3a6d9b1e695",
+          "generation2_entity_id": 170202924,
+          "generation2_subject_id": 170302924,
+          "identity_seed_match": true,
+          "inherited_axes": {
+            "downstream": true,
+            "fact": true,
+            "future": true,
+            "joint": true,
+            "locus": true,
+            "query": true,
+            "reader": true
+          },
+          "inherited_structural_sha256": "8b9c7abd3dfef2fd385cb7aa4d704631aae0166214de847b5d6637efd64d26a8",
+          "owner_gate_draws": {
+            "feedback_ingress": 0.3702617824143283,
+            "feedback_plasticity": 0.17079279361925248,
+            "topology": 0.10889114908333919
+          },
+          "panel": "P2",
+          "reset_axes": {
+            "downstream": true,
+            "fact": true,
+            "future": true,
+            "joint": true,
+            "locus": true,
+            "query": true,
+            "reader": true
+          },
+          "reset_generation2_identity_seed": 16019712247760653826,
+          "reset_structural_sha256": "392cfb83596d2aa20e81d0c19ea4a5bcda0b9d9c762e4fadbf636362545335f6"
+        }
+      ],
+      "identity_seed_match_count": 768,
+      "identity_seed_match_violations": 0,
+      "reset_joint_records": [
+        {
+          "eligible": true,
+          "formal_generation1_parent_entity_id": 170202923,
+          "formal_generation1_parent_subject_id": 170302923,
+          "formal_generation1_structural_sha256": "24b0f1023b808cbc293c6a3a1da0d329c27cca9c368b5baf352a3bcb971e03de",
+          "formal_generation2_identity_seed": 16019712247760653826,
+          "founder_row": 14,
+          "founder_seed": 170141,
+          "founder_structural_sha256": "11fb334564bdd011181149fb8ae03c4a09fbc24de0a3d252680ac3a6d9b1e695",
+          "generation2_entity_id": 170202924,
+          "generation2_subject_id": 170302924,
+          "identity_seed_match": true,
+          "inherited_axes": {
+            "downstream": true,
+            "fact": true,
+            "future": true,
+            "joint": true,
+            "locus": true,
+            "query": true,
+            "reader": true
+          },
+          "inherited_structural_sha256": "8b9c7abd3dfef2fd385cb7aa4d704631aae0166214de847b5d6637efd64d26a8",
+          "owner_gate_draws": {
+            "feedback_ingress": 0.3702617824143283,
+            "feedback_plasticity": 0.17079279361925248,
+            "topology": 0.10889114908333919
+          },
+          "panel": "P2",
+          "reset_axes": {
+            "downstream": true,
+            "fact": true,
+            "future": true,
+            "joint": true,
+            "locus": true,
+            "query": true,
+            "reader": true
+          },
+          "reset_generation2_identity_seed": 16019712247760653826,
+          "reset_structural_sha256": "392cfb83596d2aa20e81d0c19ea4a5bcda0b9d9c762e4fadbf636362545335f6"
+        }
+      ],
+      "reset_structure_digest": "60205f0772bce3b4f77bdcc49009734efb67dbed1693608bd98e8e28b6bcd88a"
+    }
+  },
+  "result_canonical_sha256": "1bab24e39a5df5610bbab1b747ae0cb6147c6191f33c6dccd230ad34c09b409d",
+  "result_file_sha256": "4fc6b7882190b39d286b52714fa05d6d5964cac5b12e43da1e8d17daf21c3669",
+  "schema": "se-subject-vm-standing-generation2-parent-identity-preserved-structural-reset-counterfactual-summary-v1",
+  "study_id": "SUBJECT-NN-GENERIC-FULL-SUPPORT-STANDING-GENERATION2-PARENT-IDENTITY-PRESERVED-STRUCTURAL-RESET-COUNTERFACTUAL-V1",
+  "summary_sha256": "8e069a6571e5a26545274a0da0bf0b89e82765f6aca5d35378dda3386c901286",
+  "target_identity": "a7df64bfc5aacc31fd82e26299c5a8349dab7e1d3df6348a925dbbc07f84c3cb"
+}

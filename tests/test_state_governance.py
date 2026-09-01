@@ -7515,6 +7515,7 @@ def test_v0439_founder_reset_counterfactual_is_invalid_when_parent_identity_chan
     assert issue["status"] in {
         "ACTIVE_G2_COUNTERFACTUAL_INVALID_PARENT_IDENTITY_RNG_REPAIR_NEXT",
         "ACTIVE_G2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_PREREG_FROZEN_EXECUTION_NEXT",
+        "ACTIVE_STANDING_REPEATED_MUTATION_OPPORTUNITY_SUPPORTED_SELECTION_GATE_REVIEW_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.439" in status and "2060/4608" in status and "0.269.0" in status
@@ -7536,10 +7537,9 @@ def test_v0440_parent_identity_preserved_structural_reset_target_is_frozen_befor
     dec="DEC-SUBJECT-NN-GENERATION2-PARENT-IDENTITY-PRESERVED-STRUCTURAL-RESET-COUNTERFACTUAL-PREREGISTRATION"
     canonical="a7df64bfc5aacc31fd82e26299c5a8349dab7e1d3df6348a925dbbc07f84c3cb"
     file_sha="2a8b2a94a13ff3186d8537aabfedd75a47a3c661f93e9b39c15736d9856d0d9e"
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[execute]
-    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==execute
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]!=rid
     x=experiments[rid]; pr=x["protocol"]
+    assert x["next_experiment_ids"]==[execute]
     assert x["status"]=="PREREGISTRATION_COMPLETE_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_TARGET_FROZEN_EXECUTION_SEPARATE"
     assert pr["simulation_runs"]==pr["simulation_step_calls"]==pr["fresh_random_supply_runs"]==pr["formal_counterfactual_execution_count"]==0
     assert pr["lineage_count"]==pr["counterfactual_reset_births"]==1536 and pr["eligible_founder_lineage_count"]==376
@@ -7557,10 +7557,66 @@ def test_v0440_parent_identity_preserved_structural_reset_target_is_frozen_befor
     assert de["status"]=="IDENTITY_PRESERVED_STRUCTURAL_RESET_TARGET_FROZEN_EXECUTION_SEPARATE_NO_SELECTION" and de["next_p0"]==execute
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
     nx=experiments[execute]
-    assert nx["status"]=="PENDING_SINGLE_USE_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL"
-    assert nx["protocol"]["identity_seed_match_required"]==nx["protocol"]["counterfactual_reset_births"]==1536
+    assert nx["status"] in {
+        "PENDING_SINGLE_USE_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL",
+        "COMPLETE_IDENTITY_SEED_EXACT_ALL_FORMAL_POSITIVES_SURVIVE_STRUCTURAL_RESET_G1_STRUCTURAL_NECESSITY_REFUTED",
+    }
+    assert nx["protocol"]["counterfactual_reset_births"]==1536
+    if nx["status"]=="PENDING_SINGLE_USE_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL":
+        assert nx["protocol"]["identity_seed_match_required"]==1536
+    else:
+        assert nx["protocol"]["identity_seed_match_count"]==1536 and nx["protocol"]["identity_seed_match_violations"]==0
     assert nx["protocol"]["formal_inherited_arm_resampled"] is nx["protocol"]["selection_qualification"] is nx["protocol"]["V7_authorized"] is False
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
-    assert issue["status"]=="ACTIVE_G2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_PREREG_FROZEN_EXECUTION_NEXT" and issue["next_experiment_ids"]==[execute]
+    assert issue["status"] in {
+        "ACTIVE_G2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_PREREG_FROZEN_EXECUTION_NEXT",
+        "ACTIVE_STANDING_REPEATED_MUTATION_OPPORTUNITY_SUPPORTED_SELECTION_GATE_REVIEW_NEXT",
+    }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.440" in status and "1536/1536" in status and "2060/4608" in status and "FPLA" in status
+
+
+def test_v0441_identity_preserved_reset_refutes_g1_structural_necessity_for_both_formal_positives() -> None:
+    import hashlib
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="EXECUTE_FROZEN_170XXX_GENERATION2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL"
+    review="REVIEW_STANDING_GENERIC_MUTATION_OPPORTUNITY_SUPPLY_AND_SELECTION_GATE_AFTER_IDENTITY_PRESERVED_RESET"
+    source="docs/迭代/v0.441_generation2_parent_identity_preserved_structural_reset_counterfactual结果.md"
+    summary="studies/d1z_subject_vm_generic_full_support_standing_generation2_parent_identity_preserved_structural_reset_counterfactual_v1/result_summary.json"
+    evid="EVID-SUBJECT-NN-GENERATION2-PARENT-IDENTITY-PRESERVED-STRUCTURAL-RESET-COUNTERFACTUAL-RESULT"
+    dec="DEC-SUBJECT-NN-GENERATION2-PARENT-IDENTITY-PRESERVED-STRUCTURAL-RESET-COUNTERFACTUAL-RESULT"
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[review]
+    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==review
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="COMPLETE_IDENTITY_SEED_EXACT_ALL_FORMAL_POSITIVES_SURVIVE_STRUCTURAL_RESET_G1_STRUCTURAL_NECESSITY_REFUTED"
+    assert pr["source_commit"]=="be1676f6" and pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["formal_counterfactual_execution_count"]==1
+    assert pr["lineage_count"]==pr["counterfactual_reset_births"]==pr["identity_seed_match_count"]==1536 and pr["identity_seed_match_violations"]==0
+    assert pr["eligible_founder_lineage_count"]==376
+    assert pr["eligible_transitions"]=={"inherited_joint_reset_joint":2,"inherited_joint_reset_nonjoint":0,"inherited_nonjoint_reset_joint":0,"inherited_nonjoint_reset_nonjoint":374}
+    assert pr["all_lineage_transitions"]=={"inherited_joint_reset_joint":2,"inherited_joint_reset_nonjoint":0,"inherited_nonjoint_reset_joint":0,"inherited_nonjoint_reset_nonjoint":1534}
+    assert pr["formal_inherited_joint_count"]==pr["formal_inherited_joint_reset_joint_count"]==pr["formal_positive_structural_hash_changed_under_reset_count"]==2
+    assert pr["formal_inherited_joint_reset_nonjoint_count"]==pr["generation1_structural_necessity_supported_count"]==pr["binary_joint_outcome_changed_by_structural_reset_count"]==0
+    assert pr["generation1_structural_necessity_refuted_count"]==2 and pr["serial_structural_accumulation_required_for_formal_generation2_positives"] is False and pr["repeated_identity_conditioned_mutation_opportunity_supported"] is True
+    data=_json(summary)
+    assert data["summary_sha256"]==pr["result_summary_sha256"] and hashlib.sha256((ROOT/summary).read_bytes()).hexdigest()==pr["result_summary_file_sha256"]
+    assert data["identity_seed_match_count"]==1536 and data["identity_seed_match_violations"]==0
+    assert data["generation1_structural_necessity_refuted_count"]==2 and data["generation1_structural_necessity_supported_count"]==0
+    assert data["interpretation"]["generation2_identity_conditioned_mutation_opportunity_sufficient_for_formal_positives_from_founder_structure"] is True
+    ev=evidence[evid]; de=decisions[dec]
+    assert ev["status"]=="IDENTITY_SEED_EXACT_1536_FORMAL_POSITIVES_RESET_POSITIVE_G1_STRUCTURAL_NECESSITY_REFUTED" and ev["findings"]["selection_qualification"] is False
+    assert de["status"]=="G1_STRUCTURAL_NECESSITY_REFUTED_REPEATED_MUTATION_OPPORTUNITY_SUPPORTED_SELECTION_GATE_REVIEW_NEXT" and de["next_p0"]==review
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    nx=experiments[review]
+    assert nx["status"]=="PENDING_ZERO_SIM_STANDING_VS_ECOLOGICAL_REPRODUCTION_SELECTION_GATE_REVIEW"
+    assert nx["protocol"]["standing_owner_birth_probability"]==0.75 and nx["protocol"]["ecological_owner_birth_probability"]==0.01
+    assert nx["protocol"]["ordinary_reproduction_incidence_qualified"] is nx["protocol"]["selection_qualification"] is nx["protocol"]["V7_authorized"] is False
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
+    assert issue["status"]=="ACTIVE_STANDING_REPEATED_MUTATION_OPPORTUNITY_SUPPORTED_SELECTION_GATE_REVIEW_NEXT" and issue["next_experiment_ids"]==[review]
+    status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+    assert sum(1 for _ in status.splitlines())<160 and "v0.441" in status and "1536/1536" in status and "0/2" in status and "2060/4608" in status and "FPLA" in status

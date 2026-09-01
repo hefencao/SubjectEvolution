@@ -52,8 +52,8 @@ def test_historical_mechanics_preserve_exact_generation2_identity_seed():
     assert C.raw_owner_gate_draws(reset["identity_seed"]) == C.raw_owner_gate_draws(formal_seed)
 
 
-def test_target_build_does_not_execute_frozen_170_counterfactual_and_root_is_absent():
-    assert not C.RESULT_ROOT.exists()
+def test_target_build_remains_supply_free_after_formal_execution():
+    assert C.RESULT_ROOT.exists() and (C.RESULT_ROOT / "result.json").is_file()
     original = C.BASE.V2.candidate_runtime
     try:
         C.BASE.V2.candidate_runtime = lambda *a, **k: (_ for _ in ()).throw(
