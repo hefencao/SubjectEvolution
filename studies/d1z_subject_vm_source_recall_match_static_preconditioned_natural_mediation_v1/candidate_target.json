@@ -1,0 +1,289 @@
+{
+  "schema": "se-subject-vm-source-recall-static-preconditioned-natural-mediation-candidate-target-v1",
+  "study_id": "SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-V1",
+  "evidence_class": "PREREGISTRATION",
+  "parent_experiment_id": "REVIEW_SOURCE_RECALL_MATCH_CAUSAL_WRITER_FUTURE_READBACK_REACHABILITY_AFTER_STATIC_AUDIT",
+  "runtime_baseline_version": "0.268.0",
+  "question": "Within a fixed fresh outcome-blind founder budget, which structures satisfy existing match-reader→eligible-writer plus ordinary feedback modulation and delayed/recurrent future-output reachability, before any ordinary-world mediation run is frozen?",
+  "fresh_seed_audit": {
+    "schema": "se-fresh-seed-audit-source-recall-static-preconditioned-natural-mediation-v1",
+    "audit_head": "8b1b8dd7",
+    "candidate_family_order": [
+      "145101..145164",
+      "146101..146164"
+    ],
+    "rejected_candidate_families": [
+      "145101..145164: exact standalone integer-token collisions in tracked authority and external historical result text"
+    ],
+    "selected_family": "146xxx",
+    "selected_seeds": {
+      "P1": [
+        146101,
+        146102,
+        146103,
+        146104,
+        146105,
+        146106,
+        146107,
+        146108,
+        146109,
+        146110,
+        146111,
+        146112,
+        146113,
+        146114,
+        146115,
+        146116,
+        146117,
+        146118,
+        146119,
+        146120,
+        146121,
+        146122,
+        146123,
+        146124,
+        146125,
+        146126,
+        146127,
+        146128,
+        146129,
+        146130,
+        146131,
+        146132
+      ],
+      "P2": [
+        146133,
+        146134,
+        146135,
+        146136,
+        146137,
+        146138,
+        146139,
+        146140,
+        146141,
+        146142,
+        146143,
+        146144,
+        146145,
+        146146,
+        146147,
+        146148,
+        146149,
+        146150,
+        146151,
+        146152,
+        146153,
+        146154,
+        146155,
+        146156,
+        146157,
+        146158,
+        146159,
+        146160,
+        146161,
+        146162,
+        146163,
+        146164
+      ]
+    },
+    "selected_family_git_exact_integer_token_hits": 0,
+    "selected_family_external_result_text_exact_integer_token_hits": 0,
+    "all_selected_seeds_unused": true,
+    "integer_token_boundary": "standalone decimal integer bounded by non-alphanumeric characters; digit substrings embedded in SHA/hash strings are not seed tokens",
+    "method": "git grep plus external result-text rg over json/md/txt at clean HEAD 8b1b8dd7; inspect 145xxx first, then accept 146101..146164 with zero standalone integer-token hits; no candidate graph was instantiated and no fresh structural supply/world result was read",
+    "candidate_budget_origin": "reuse the already-preregistered v0.416 fixed budget of 32 seeds per independent panel and 24 founder structures per seed; budget is not adapted from v0.417 observed supply",
+    "future_static_screen_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1_static_screen",
+    "result_root_absent_at_audit": true
+  },
+  "candidate_panels": {
+    "P1": [
+      146101,
+      146102,
+      146103,
+      146104,
+      146105,
+      146106,
+      146107,
+      146108,
+      146109,
+      146110,
+      146111,
+      146112,
+      146113,
+      146114,
+      146115,
+      146116,
+      146117,
+      146118,
+      146119,
+      146120,
+      146121,
+      146122,
+      146123,
+      146124,
+      146125,
+      146126,
+      146127,
+      146128,
+      146129,
+      146130,
+      146131,
+      146132
+    ],
+    "P2": [
+      146133,
+      146134,
+      146135,
+      146136,
+      146137,
+      146138,
+      146139,
+      146140,
+      146141,
+      146142,
+      146143,
+      146144,
+      146145,
+      146146,
+      146147,
+      146148,
+      146149,
+      146150,
+      146151,
+      146152,
+      146153,
+      146154,
+      146155,
+      146156,
+      146157,
+      146158,
+      146159,
+      146160,
+      146161,
+      146162,
+      146163,
+      146164
+    ]
+  },
+  "structures_per_seed": 24,
+  "structures_per_panel": 768,
+  "total_fixed_structures": 1536,
+  "candidate_budget_origin": "exactly reuse v0.416 preregistered 32-seed-per-panel × 24-row budget; not adapted from v0.417 positive prevalence",
+  "classifier": {
+    "schema": "static-source-recall-causal-writer-future-readback-v1",
+    "structural_arrays_only": true,
+    "world_or_fitness_outcome_used": false,
+    "birth_mutation_enabled": false,
+    "effective_match_positions": [
+      0,
+      1
+    ],
+    "primary": "configured-effective match reader has same-activation causal reach to local eligible node/edge locus AND same owner has ordinary fact-causal modulation potential",
+    "future_readback": "at least one relation-conditionable learned locus can structurally reach an ordinary output using existing valid d0 phase-ordered edges and/or d1 previous-state edges",
+    "activation_period_or_realized_relation_timing_used": false,
+    "correct_action_goal_value_fitness_used": false
+  },
+  "selection_rule": {
+    "order": [
+      "candidate_seed",
+      "source_row",
+      "structural_sha256"
+    ],
+    "deduplicate_structural_sha256": true,
+    "max_selected_per_panel": 8,
+    "minimum_selected_per_panel": 0,
+    "no_pool_widening": true,
+    "zero_or_under_cap_is_retained": true,
+    "cap_origin": "pre-supply operational cohort cap of 8 per panel, matching established fresh-cohort execution scale rather than v0.417 positive count",
+    "static_positive_is_positive_fitness_trait": false
+  },
+  "future_natural_mediation_contract": {
+    "not_executed_in_this_unit": true,
+    "ordinary_world_required": true,
+    "paired_conditions": [
+      "intact",
+      "source_recall_match_neural_cut"
+    ],
+    "layers": [
+      "exact designated reader coordinate nonzero while reader due",
+      "designated relation-conditionable locus eligibility divergence",
+      "later ordinary feedback persistent write on same stable owner/locus",
+      "strict-later learned-state graph/output readback after pre-read alignment"
+    ],
+    "no_opportunity_is_censor_not_replacement": true,
+    "no_horizon_extension_after_result": true
+  },
+  "execution_contract": {
+    "simulation_runs": 0,
+    "simulation_step_calls": 0,
+    "candidate_screen_only": true,
+    "single_use_static_screen_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1_static_screen",
+    "result_root_absent_at_freeze": true,
+    "screen_only_after_clean_prereg_commit": true,
+    "screen_rerun_or_pool_extension": false
+  },
+  "mutation_boundary": {
+    "topology_evolution": false,
+    "feedback_ingress_evolution": false,
+    "feedback_plasticity_evolution": false,
+    "combined_mutation_supply_tested": false,
+    "random_stream_namespace_audit_required_before_combined_mutation_claim": true
+  },
+  "new_mechanism": false,
+  "selection_qualification": false,
+  "V7_authorized": false,
+  "correlated_motif_mutation_admitted": false,
+  "latent_ownership_admitted": false,
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.419_source_recall_match_static_preconditioned_natural_mediation候选预注册.md",
+      "sha256": "45c6e0e7047246e365ab1080974ebf4905c0c6dd401f397505810625bf26a6dd"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/README.md",
+      "sha256": "52185fc8a08075198e726762d4a3ada806a688160fc073de1e43e4562f6187e5"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/fresh_seed_audit.json",
+      "sha256": "2434030064f6e8e8e2e801ac96b9cb7b37671ca53ff1f795de7ad3a82cf6111a"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/contract.py",
+      "sha256": "f8f4796da230522c7b2f3f8f50442a898fc5274d661d769096bceac518066f79"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/run_static_screen.py",
+      "sha256": "593ecfcb5b50709b165c7db3ca0d73f0a1b1daa80961e52d9d85d2393a4a682e"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/test_contract.py",
+      "sha256": "aed6b0d4998e3f3c3016d124625c78153efbd9b69c1c9a1f53d46d4f7f396396"
+    },
+    {
+      "path": "docs/迭代/v0.418_source_recall_match_causal_writer_future_readback_source-first审查.md",
+      "sha256": "2e5f2459556b6a35332cb91087e1ad963f4d8ac26313b7dcf5035c91a3a9adca"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    },
+    {
+      "path": "studies/d1z_subject_vm_objective_item_trajectory_panel_v1/run_observation.py",
+      "sha256": "9d509c9fe8ec9a6659860049c5da3b32a61876707e8c445f6addc45341f01f94"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "40475695bc46ac6dd459a5db88669e01ffb123c65daea66badfd59f1adabbf04"
+    },
+    {
+      "path": "src/se/subject_vm/activation.py",
+      "sha256": "92f4e72ecac819bfaf7a72888420f2512fee648c4bc34358dc5952d1173d73e1"
+    },
+    {
+      "path": "src/se/subject_vm/feedback_plasticity.py",
+      "sha256": "b440d8318c357135c8d7567417435fca85ddd0a1d51f50d96a2a02c2556ccada"
+    }
+  ],
+  "claim_boundary": "Candidate-screen preregistration only. No fresh structural supply has been read by the target builder; no world run, natural prevalence, realized Learning, fitness, Selection, mechanism admission or catalytic qualification is established.",
+  "canonical_sha256": "3c64eb0786740aca33431c5344ee08c0f5c779ed0e1bf23e4c9f40da814fe689"
+}

@@ -2286,13 +2286,13 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_SOURCE_RECALL_FUTURE_READBACK_ADEQUATE_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PREREG_NEXT",
+      "status": "ACTIVE_SOURCE_RECALL_STATIC_PRECONDITION_CANDIDATE_TARGET_FROZEN_SCREEN_NEXT",
       "question": "Can the unified entity-local Subject Graph preserve a Goal through infeasible candidates, use ordered cognition operations plus bounded entity/relation references to traverse X/Y reproduction -> energy residual -> A insufficient -> B viable, and learn to compress the deep chain without oracle targets or designer value?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "PRIMARY_STATIC_SUBSTRATE_AND_FUTURE_PATH_EXIST_ACTUAL_EXACT_ADDRESS_DUE_FEEDBACK_EXPOSURE_OPEN",
+          "status": "FRESH_STATIC_PRECONDITION_SCREEN_FROZEN_ACTUAL_DYNAMIC_EXPOSURE_PENDING",
           "statement": "Strict causal writer substrate exists in both fresh panels and future policy/readback paths are present among primary positives in both panels. The minimum open question is now realized exact reader-coordinate × due activation × later ordinary feedback exposure, not static owner existence.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
@@ -2308,16 +2308,17 @@
             "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-ACTIVE-USE-WRITER-COEXPOSURE-REVIEW",
             "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-PREREGISTRATION",
             "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-RESULT",
-            "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-CAUSAL-WRITER-FUTURE-READBACK-REVIEW"
+            "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-CAUSAL-WRITER-FUTURE-READBACK-REVIEW",
+            "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-CANDIDATE-PREREGISTRATION"
           ],
           "next_experiment_ids": [
-            "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_DIAGNOSTIC"
+            "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITION_SCREEN"
           ]
         },
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_READER_WRITER_AND_FUTURE_READBACK_OWNERS_ADEQUATE_NO_NEW_OWNER",
+          "status": "EXISTING_READER_WRITER_FUTURE_READBACK_OWNERS_ADEQUATE_NO_NEW_OWNER_SCREEN_NEXT",
           "statement": "Current graph provides reader→eligible writer locality, persistent learned node/edge deltas and future delayed/recurrent readback. Historical same-tick policy sidecar was too narrow. No source-recall learner/readback owner or latent owner is admitted.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
@@ -2338,16 +2339,17 @@
             "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-ACTIVE-USE-WRITER-COEXPOSURE-REVIEW",
             "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-PREREGISTRATION",
             "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-RESULT",
-            "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-CAUSAL-WRITER-FUTURE-READBACK-REVIEW"
+            "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-CAUSAL-WRITER-FUTURE-READBACK-REVIEW",
+            "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-CANDIDATE-PREREGISTRATION"
           ],
           "next_experiment_ids": [
-            "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_DIAGNOSTIC"
+            "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITION_SCREEN"
           ]
         },
         {
           "id": "HYP-SUBNNR0-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "VALUE_NEUTRAL_FUTURE_READBACK_REVIEW_NO_VALUE_SYSTEM_ADMITTED",
+          "status": "VALUE_NEUTRAL_STATIC_PRECONDITION_SCREEN_NO_VALUE_SYSTEM_ADMITTED",
           "statement": "Future reachability and the admitted controlled diagnostic carry no good/bad sign, correct Action or fitness label; ordinary graph feedback remains the only modulation route.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
@@ -2362,16 +2364,17 @@
             "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-ACTIVE-USE-WRITER-COEXPOSURE-REVIEW",
             "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-PREREGISTRATION",
             "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-RESULT",
-            "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-CAUSAL-WRITER-FUTURE-READBACK-REVIEW"
+            "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-CAUSAL-WRITER-FUTURE-READBACK-REVIEW",
+            "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-CANDIDATE-PREREGISTRATION"
           ],
           "next_experiment_ids": [
-            "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_DIAGNOSTIC"
+            "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITION_SCREEN"
           ]
         },
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_HOLD_FUTURE_READBACK_OWNER_GAP_REJECTED_REALIZED_MEDIATION_EXPOSURE_NEXT",
+          "status": "SELECTION_HOLD_STATIC_PRECONDITION_SCREEN_ONLY_NO_MUTATION_ENRICHMENT",
           "statement": "Mutation and Selection remain outside the current question. Before any enrichment claim, measure whether fresh structurally capable graphs receive the necessary ordinary relation/timing/feedback opportunities.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
@@ -2386,16 +2389,17 @@
             "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-ACTIVE-USE-WRITER-COEXPOSURE-REVIEW",
             "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-PREREGISTRATION",
             "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-RESULT",
-            "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-CAUSAL-WRITER-FUTURE-READBACK-REVIEW"
+            "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-CAUSAL-WRITER-FUTURE-READBACK-REVIEW",
+            "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-CANDIDATE-PREREGISTRATION"
           ],
           "next_experiment_ids": [
-            "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_DIAGNOSTIC"
+            "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITION_SCREEN"
           ]
         },
         {
           "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "FUTURE_READBACK_DEFINITION_REPAIRED_CONTROLLED_NATURAL_LAYERED_CAUSAL_DIAGNOSTIC_NEXT",
+          "status": "STATIC_PRECONDITION_CLASSIFIER_FROZEN_DYNAMIC_MEDIATION_NOT_YET_RUN",
           "statement": "Same-tick sampled-policy ancestry is no longer used as a proxy for future learned-state readback. The next identifiable estimand is a layered ordinary-world paired diagnostic from exact reader due exposure through same-locus write to strict-later readback.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
@@ -2410,17 +2414,18 @@
             "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-ACTIVE-USE-WRITER-COEXPOSURE-REVIEW",
             "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-PREREGISTRATION",
             "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-RESULT",
-            "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-CAUSAL-WRITER-FUTURE-READBACK-REVIEW"
+            "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-CAUSAL-WRITER-FUTURE-READBACK-REVIEW",
+            "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-CANDIDATE-PREREGISTRATION"
           ],
           "next_experiment_ids": [
-            "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_DIAGNOSTIC"
+            "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITION_SCREEN"
           ]
         }
       ],
       "next_experiment_ids": [
-        "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_DIAGNOSTIC"
+        "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITION_SCREEN"
       ],
-      "note": "v0.418 closes the future-readback source question without a new owner: existing learned deltas and delayed/recurrent topology provide future readback, with future policy reachability in P1 3/6 and P2 1/1 of v0.417 primary positives. Next preregister a fresh structural-preconditioned ordinary-world mediation diagnostic; Selection/mutation remain HOLD."
+      "note": "v0.419 freezes a fresh 146xxx pre-supply structural candidate target. No fresh supply or world result has been read; next is the single-use zero-Simulation screen only."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -5749,7 +5754,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_DIAGNOSTIC"
+    "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITION_SCREEN"
   ],
   "note": "v0.414 exact frozen natural-use panel: 14/16 structural supply, 16/16 exact relation exposure, 3/16 sources with owner-local active match and prefix-exact action/eligibility causal manifestation, but 0 learned divergence/readback. Posthoc diagnostic shows broad ordinary writers (14/16 sources, 100 owners, 73,578 updated targets) yet zero overlap with the three active-match owners. Next is a zero-Simulation source-first review of generic genotype/mutation/inheritance/Selection-visible graph composition; no panel rescue, source-recall-specific learner or Selection V7."
 }

@@ -4261,6 +4261,18 @@
         "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
       ],
       "next_p0": "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_DIAGNOSTIC"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-CANDIDATE-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_DIAGNOSTIC",
+      "status": "STATIC_PRECONDITION_CANDIDATE_TARGET_FROZEN_SCREEN_SEPARATE_NO_WORLD_MUTATION_SELECTION_V7",
+      "source_doc": "docs/迭代/v0.419_source_recall_match_static_preconditioned_natural_mediation候选预注册.md",
+      "decision": "Freeze clean 146101..146164 as two 32-seed candidate panels using the v0.416-fixed 768+768 budget before reading fresh supply. Freeze structural-only match-reader→eligible-locus + ordinary fact-causal modulation + delayed/recurrent future-output reachability, then sort by seed/row/hash, deduplicate and retain at most eight per panel with minimum zero and no widening. Static-positive is not a fitness/value label. Execute only the single-use zero-Simulation static screen next; ordinary world, source-specific learner, correlated motif, latent ownership, Selection and V7 remain unauthorized.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-CANDIDATE-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-CAUSAL-WRITER-FUTURE-READBACK-REVIEW"
+      ],
+      "next_p0": "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITION_SCREEN"
     }
   ]
 }

@@ -6335,9 +6335,8 @@ def test_v0418_future_readback_review_uses_delayed_paths_and_admits_only_control
     dec="DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-CAUSAL-WRITER-FUTURE-READBACK-REVIEW"
     source="docs/迭代/v0.418_source_recall_match_causal_writer_future_readback_source-first审查.md"
 
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[next_id]
-    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==next_id
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]!=rid
+    assert next_id in experiments
     x=experiments[rid]; pr=x["protocol"]
     assert x["status"]=="COMPLETE_ZERO_SIM_EXISTING_FUTURE_READBACK_ADEQUATE_SAME_TICK_SIDECAR_TOO_NARROW_CONTROLLED_NATURAL_MEDIATION_PREREG_NEXT"
     assert pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["shared_runtime_change"] is False
@@ -6358,16 +6357,89 @@ def test_v0418_future_readback_review_uses_delayed_paths_and_admits_only_control
 
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
     by={item["id"]:item for item in issue["competing_explanations"]}
-    assert issue["status"]=="ACTIVE_SOURCE_RECALL_FUTURE_READBACK_ADEQUATE_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PREREG_NEXT"
-    assert by["HYP-SUBNNR0-B-OWNER"]["status"]=="EXISTING_READER_WRITER_AND_FUTURE_READBACK_OWNERS_ADEQUATE_NO_NEW_OWNER"
-    assert by["HYP-SUBNNR0-E-IDENTIFIABILITY"]["status"]=="FUTURE_READBACK_DEFINITION_REPAIRED_CONTROLLED_NATURAL_LAYERED_CAUSAL_DIAGNOSTIC_NEXT"
+    assert evid in by["HYP-SUBNNR0-B-OWNER"]["evidence_ids"]
+    assert evid in by["HYP-SUBNNR0-E-IDENTIFIABILITY"]["evidence_ids"]
     for proposal_id in ("MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION","MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"):
         proposal=next(item for item in hypotheses["mechanism_proposals"] if item["id"]==proposal_id)
         assert proposal["status"]=="HYPOTHESIS_ONLY" and proposal["next_experiment_id"] is None
     nxt=experiments[next_id]
-    assert nxt["status"]=="PENDING_FRESH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PREREGISTRATION"
-    assert nxt["protocol"]["fresh_candidate_identity_required"] is True and nxt["protocol"]["static_positive_fitness_trait"] is False
+    assert nxt["status"]=="PREREGISTRATION_COMPLETE_CANDIDATE_TARGET_FROZEN_STATIC_SCREEN_SEPARATE_SINGLE_USE_UNIT"
+    assert nxt["protocol"]["static_positive_fitness_trait"] is False
     assert nxt["protocol"]["selection_qualification"] is nxt["protocol"]["V7_authorized"] is False
     assert (ROOT/source).is_file()
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
-    assert sum(1 for _ in status.splitlines())<160 and "v0.418" in status and "3/6" in status and "1/1" in status
+    assert sum(1 for _ in status.splitlines())<160
+
+
+def test_v0419_static_preconditioned_mediation_candidate_prereg_is_frozen_before_fresh_supply() -> None:
+    import hashlib
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_DIAGNOSTIC"
+    screen="EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITION_SCREEN"
+    source="docs/迭代/v0.419_source_recall_match_static_preconditioned_natural_mediation候选预注册.md"
+    target="studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/candidate_target.json"
+    evid="EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-CANDIDATE-PREREGISTRATION"
+    dec="DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-CANDIDATE-PREREGISTRATION"
+    canonical="3c64eb0786740aca33431c5344ee08c0f5c779ed0e1bf23e4c9f40da814fe689"
+    file_sha="be87e142d622384e932f6e2c83acd79165f1fe28aeb7bceaf2cea283c10c6a0e"
+    P1=list(range(146101,146133)); P2=list(range(146133,146165))
+
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[screen]
+    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==screen
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="PREREGISTRATION_COMPLETE_CANDIDATE_TARGET_FROZEN_STATIC_SCREEN_SEPARATE_SINGLE_USE_UNIT"
+    assert x["source_doc"]==source and x["next_experiment_ids"]==[screen] and x["new_mechanism"] is False
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==pr["formal_static_screen_execution_count"]==0
+    assert pr["runtime_baseline_version"]=="0.268.0" and pr["shared_runtime_change"] is False and pr["fresh_target_created"] is True
+    assert pr["candidate_target_path"]==target and pr["candidate_target_identity"]==canonical and pr["candidate_target_file_sha256"]==file_sha
+    assert pr["source_identity_count"]==12 and pr["fresh_family"]=="146xxx" and pr["fresh_seeds"]=={"P1":P1,"P2":P2}
+    assert pr["structures_per_seed"]==24 and pr["structures_per_panel"]==768 and pr["total_fixed_structures"]==1536
+    assert pr["classifier_schema"]=="static-source-recall-causal-writer-future-readback-v1"
+    assert pr["relation_conditionable_mutable_locus_required"] is pr["fact_causal_modulation_required"] is pr["future_policy_readback_reachability_required"] is True
+    assert pr["delay_zero_requires_phase_order"] is pr["delay_one_previous_state_allowed"] is True
+    assert pr["topology_evolution_enabled"] is pr["feedback_ingress_evolution_enabled"] is pr["feedback_plasticity_evolution_enabled"] is False
+    assert pr["max_selected_per_panel"]==8 and pr["minimum_selected_per_panel"]==0
+    assert pr["selection_order"]==["candidate_seed","source_row","structural_sha256"] and pr["deduplicate_structural_sha256"] is True
+    assert pr["no_pool_widening"] is pr["under_cap_retained"] is True and pr["static_positive_fitness_trait"] is False
+    assert pr["result_root_present_at_freeze"] is False
+    assert pr["prefreeze"]=={"contract_tests_passed":5,"target_verify_passed":True,"target_rebuild_exact":True,"formal_static_screen_execution_count":0,"formal_result_root_absent":True}
+    assert pr["future_world_execution_authorized"] is pr["source_recall_specific_learner_admitted"] is pr["correlated_motif_mutation_admitted"] is pr["latent_ownership_admitted"] is pr["selection_qualification"] is pr["V7_authorized"] is False
+
+    t=_json(target)
+    assert t["canonical_sha256"]==canonical and hashlib.sha256((ROOT/target).read_bytes()).hexdigest()==file_sha
+    assert t["candidate_panels"]=={"P1":P1,"P2":P2} and t["total_fixed_structures"]==1536
+    assert t["selection_rule"]["max_selected_per_panel"]==8 and t["selection_rule"]["minimum_selected_per_panel"]==0 and t["selection_rule"]["no_pool_widening"] is True
+    assert t["classifier"]["world_or_fitness_outcome_used"] is t["classifier"]["birth_mutation_enabled"] is False
+    assert t["execution_contract"]["simulation_runs"]==t["execution_contract"]["simulation_step_calls"]==0
+    assert len(t["source_identity"])==12
+    for item in t["source_identity"]:
+        assert hashlib.sha256((ROOT/item["path"]).read_bytes()).hexdigest()==item["sha256"]
+
+    ev=evidence[evid]; de=decisions[dec]
+    assert ev["status"]=="CANDIDATE_TARGET_FROZEN_ZERO_STATIC_SCREEN_EXECUTION_PRE_SUPPLY"
+    assert ev["simulation_runs"]==ev["simulation_step_calls"]==ev["formal_static_screen_execution_count"]==0
+    assert ev["candidate_target_identity"]==canonical and ev["fresh_family"]=="146xxx" and ev["total_fixed_structures"]==1536
+    assert ev["max_selected_per_panel"]==8 and ev["minimum_selected_per_panel"]==0 and ev["no_pool_widening"] is True
+    assert de["status"]=="STATIC_PRECONDITION_CANDIDATE_TARGET_FROZEN_SCREEN_SEPARATE_NO_WORLD_MUTATION_SELECTION_V7" and de["next_p0"]==screen
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
+    by={item["id"]:item for item in issue["competing_explanations"]}
+    assert issue["status"]=="ACTIVE_SOURCE_RECALL_STATIC_PRECONDITION_CANDIDATE_TARGET_FROZEN_SCREEN_NEXT" and issue["next_experiment_ids"]==[screen]
+    assert by["HYP-SUBNNR0-B-OWNER"]["status"]=="EXISTING_READER_WRITER_FUTURE_READBACK_OWNERS_ADEQUATE_NO_NEW_OWNER_SCREEN_NEXT"
+    assert by["HYP-SUBNNR0-D-SELECTION"]["status"]=="SELECTION_HOLD_STATIC_PRECONDITION_SCREEN_ONLY_NO_MUTATION_ENRICHMENT"
+    for proposal_id in ("MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION","MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"):
+        proposal=next(item for item in hypotheses["mechanism_proposals"] if item["id"]==proposal_id)
+        assert proposal["status"]=="HYPOTHESIS_ONLY" and proposal["next_experiment_id"] is None
+    nxt=experiments[screen]
+    assert nxt["status"]=="PENDING_CLEAN_CANDIDATE_PREREG_COMMIT_ZERO_SIM_STATIC_PRECONDITION_SCREEN"
+    assert nxt["protocol"]["simulation_runs"]==nxt["protocol"]["simulation_step_calls"]==nxt["protocol"]["formal_static_screen_execution_count"]==0
+    assert nxt["protocol"]["world_execution_authorized"] is False
+    status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+    assert sum(1 for _ in status.splitlines())<160 and "v0.419" in status and "146101..146164" in status

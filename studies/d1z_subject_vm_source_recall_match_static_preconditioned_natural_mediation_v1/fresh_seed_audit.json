@@ -1,0 +1,24 @@
+{
+  "schema": "se-fresh-seed-audit-source-recall-static-preconditioned-natural-mediation-v1",
+  "audit_head": "8b1b8dd7",
+  "candidate_family_order": [
+    "145101..145164",
+    "146101..146164"
+  ],
+  "rejected_candidate_families": [
+    "145101..145164: exact standalone integer-token collisions in tracked authority and external historical result text"
+  ],
+  "selected_family": "146xxx",
+  "selected_seeds": {
+    "P1": [146101,146102,146103,146104,146105,146106,146107,146108,146109,146110,146111,146112,146113,146114,146115,146116,146117,146118,146119,146120,146121,146122,146123,146124,146125,146126,146127,146128,146129,146130,146131,146132],
+    "P2": [146133,146134,146135,146136,146137,146138,146139,146140,146141,146142,146143,146144,146145,146146,146147,146148,146149,146150,146151,146152,146153,146154,146155,146156,146157,146158,146159,146160,146161,146162,146163,146164]
+  },
+  "selected_family_git_exact_integer_token_hits": 0,
+  "selected_family_external_result_text_exact_integer_token_hits": 0,
+  "all_selected_seeds_unused": true,
+  "integer_token_boundary": "standalone decimal integer bounded by non-alphanumeric characters; digit substrings embedded in SHA/hash strings are not seed tokens",
+  "method": "git grep plus external result-text rg over json/md/txt at clean HEAD 8b1b8dd7; inspect 145xxx first, then accept 146101..146164 with zero standalone integer-token hits; no candidate graph was instantiated and no fresh structural supply/world result was read",
+  "candidate_budget_origin": "reuse the already-preregistered v0.416 fixed budget of 32 seeds per independent panel and 24 founder structures per seed; budget is not adapted from v0.417 observed supply",
+  "future_static_screen_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1_static_screen",
+  "result_root_absent_at_audit": true
+}
