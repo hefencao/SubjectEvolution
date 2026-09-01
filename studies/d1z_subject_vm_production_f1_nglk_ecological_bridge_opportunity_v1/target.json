@@ -1,0 +1,302 @@
+{
+  "canonical_sha256": "fb6dae0974278fa8134ea4be0aefb65932ddac7e5234f985906012ee2cf68f2d",
+  "claim_boundary": "Any nonzero joint only qualifies ordinary production ecological bridge-supply availability in this fixed opportunity audit. It does not qualify fitness, Selection, V7, recombination or ownership. Zero returns to parameter-sufficiency/general hereditary-organization review rather than another supply round.",
+  "classifier": {
+    "final_4096_physical_lineages_sidecar": true,
+    "parent_child_transition_required": true,
+    "primary_estimand": "de-novo query+downstream joint count across all 37698 fixed ecological births, with source distribution and first-joint sidecar",
+    "schema": "static-source-recall-query-capable-causal-writer-future-readback-v2",
+    "world_or_fitness_outcome_used": false
+  },
+  "ecological_profile": {
+    "NGLK_enabled": true,
+    "edge_eligibility_probability": 0.5,
+    "feedback_ingress_owner_probability": 0.01,
+    "mutation_profile": "ecological",
+    "node_eligibility_probability": 0.5,
+    "node_input_probability": 0.65,
+    "node_modulation_probability": 0.65,
+    "node_trace_probability": 0.65,
+    "plasticity_owner_probability": 0.01,
+    "production_owner": "se.experiments.catalytic_feedback_network_incubation_f1._subject_vm_config",
+    "query_token_ports": [
+      20
+    ],
+    "topology_owner_probability": 0.01,
+    "trace_width": 24
+  },
+  "evidence_class": "PREREGISTRATION",
+  "execution_contract": {
+    "all_fixed_opportunities_required": true,
+    "budget_extension": false,
+    "fitness_or_selection_parent_choice": false,
+    "latent_ownership": false,
+    "outcome_conditioned_parent_selection": false,
+    "pool_widening": false,
+    "query_targeted_mutation": false,
+    "rate_tuning": false,
+    "recombination": false,
+    "result_root_absent_at_freeze": true,
+    "run_until_positive": false,
+    "simulation_runs": 0,
+    "simulation_step_calls": 0,
+    "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_production_f1_nglk_ecological_bridge_opportunity_v1"
+  },
+  "fresh_identity_audit": {
+    "audit_head": "0ac9e698",
+    "child_entity_encoding": "(opportunity_source + 1) * 1000000 + ordinal, ordinal starts at 1",
+    "child_identity_bases": [
+      181102,
+      181106,
+      181110,
+      181114,
+      181118,
+      181122,
+      181126,
+      181130
+    ],
+    "child_identity_windows_overlap": false,
+    "child_subject_encoding": "(opportunity_source + 1) * 1000000 + 500000 + ordinal, ordinal starts at 1",
+    "descendant_12digit_prefix_external_exact_alnum_hits": 0,
+    "descendant_12digit_prefix_git_exact_alnum_hits": 0,
+    "fresh_child_structure_read_during_audit": false,
+    "fresh_ecological_mutation_supply_read_during_audit": false,
+    "opportunity_sources": [
+      181101,
+      181105,
+      181109,
+      181113,
+      181117,
+      181121,
+      181125,
+      181129
+    ],
+    "paired_consumed_standing_sources": [
+      180101,
+      180105,
+      180109,
+      180113,
+      180117,
+      180121,
+      180125,
+      180129
+    ],
+    "schema": "se-subject-vm-production-f1-nglk-ecological-bridge-fresh-identity-audit-v1",
+    "selected_family": "181xxx",
+    "source_external_exact_alnum_token_hits": 0,
+    "source_git_exact_alnum_token_hits": 0,
+    "source_opportunity_budgets": [
+      4713,
+      4713,
+      4712,
+      4712,
+      4712,
+      4712,
+      4712,
+      4712
+    ],
+    "source_spacing": 4,
+    "total_fresh_child_entity_identities": 37698,
+    "total_fresh_child_subject_identities": 37698
+  },
+  "independent_standing_structures_per_source": 256,
+  "lineage_schedule": "stable physical rows 0..511 round-robin; child becomes same-lineage parent; final partial round stable prefix",
+  "matched_structure_copies_per_source": 256,
+  "maximum_lineage_opportunity_depth": 10,
+  "minimum_lineage_opportunity_depth": 9,
+  "opportunity_authority": {
+    "aggregate_identity_world_births": 37698,
+    "current_result_used_to_choose_budget": false,
+    "current_source_budgets": [
+      4713,
+      4713,
+      4712,
+      4712,
+      4712,
+      4712,
+      4712,
+      4712
+    ],
+    "historical_per_source_heterogeneity_reused": false,
+    "schema": "se-subject-vm-production-f1-ecological-bridge-historical-opportunity-authority-v1",
+    "sg47_target_sha256": "f82b95121adf06cd129605b57ee81398de118ab8fafed9f515424dfd5d258bbb"
+  },
+  "opportunity_sources": [
+    181101,
+    181105,
+    181109,
+    181113,
+    181117,
+    181121,
+    181125,
+    181129
+  ],
+  "paired_sources": [
+    {
+      "budget": 4713,
+      "full_rounds": 9,
+      "maximum_lineage_depth": 10,
+      "minimum_lineage_depth": 9,
+      "opportunity_source": 181101,
+      "partial_round_size": 105,
+      "standing_source": 180101
+    },
+    {
+      "budget": 4713,
+      "full_rounds": 9,
+      "maximum_lineage_depth": 10,
+      "minimum_lineage_depth": 9,
+      "opportunity_source": 181105,
+      "partial_round_size": 105,
+      "standing_source": 180105
+    },
+    {
+      "budget": 4712,
+      "full_rounds": 9,
+      "maximum_lineage_depth": 10,
+      "minimum_lineage_depth": 9,
+      "opportunity_source": 181109,
+      "partial_round_size": 104,
+      "standing_source": 180109
+    },
+    {
+      "budget": 4712,
+      "full_rounds": 9,
+      "maximum_lineage_depth": 10,
+      "minimum_lineage_depth": 9,
+      "opportunity_source": 181113,
+      "partial_round_size": 104,
+      "standing_source": 180113
+    },
+    {
+      "budget": 4712,
+      "full_rounds": 9,
+      "maximum_lineage_depth": 10,
+      "minimum_lineage_depth": 9,
+      "opportunity_source": 181117,
+      "partial_round_size": 104,
+      "standing_source": 180117
+    },
+    {
+      "budget": 4712,
+      "full_rounds": 9,
+      "maximum_lineage_depth": 10,
+      "minimum_lineage_depth": 9,
+      "opportunity_source": 181121,
+      "partial_round_size": 104,
+      "standing_source": 180121
+    },
+    {
+      "budget": 4712,
+      "full_rounds": 9,
+      "maximum_lineage_depth": 10,
+      "minimum_lineage_depth": 9,
+      "opportunity_source": 181125,
+      "partial_round_size": 104,
+      "standing_source": 180125
+    },
+    {
+      "budget": 4712,
+      "full_rounds": 9,
+      "maximum_lineage_depth": 10,
+      "minimum_lineage_depth": 9,
+      "opportunity_source": 181129,
+      "partial_round_size": 104,
+      "standing_source": 180129
+    }
+  ],
+  "parent_experiment_id": "REVIEW_PRODUCTION_F1_GENERIC_TRACE_ALLELE_FACT_BUNDLE_IDENTIFIABILITY",
+  "physical_lineages_per_source": 512,
+  "prefreeze": {
+    "contract_tests_passed": 5,
+    "formal_result_root_absent": true,
+    "fresh_181xxx_supply_reads": 0,
+    "historical_identity_runner_preflight_births": 1024,
+    "historical_identity_runner_preflight_source": 5201
+  },
+  "runtime_version": "0.272.0",
+  "schema": "se-subject-vm-production-f1-nglk-ecological-bridge-opportunity-target-v1",
+  "source_count": 8,
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.463_production_f1_nglk_ecological_bridge_opportunity预注册.md",
+      "sha256": "503c5a6176e38c97ccc022405ba7a49222d524d8407957654bec689068cbc30d"
+    },
+    {
+      "path": "docs/迭代/v0.462_production_f1_generic_trace_allele_fact_bundle_identifiability_source-first审查.md",
+      "sha256": "387bedc0b0fd8e963dae1b28bcfe109faa488f21c536900498aeb63e0ec4fc41"
+    },
+    {
+      "path": "studies/d1z_subject_vm_production_f1_nglk_ecological_bridge_opportunity_v1/README.md",
+      "sha256": "687c4c5a341b01ce5651a0bdee94a88b5c380d5e9c304034278a4fd2cb30fa4b"
+    },
+    {
+      "path": "studies/d1z_subject_vm_production_f1_nglk_ecological_bridge_opportunity_v1/study.json",
+      "sha256": "32ae5cfd4b628faab8ad3d921bb104ccdde7db99ba63845c04e7efdf1c957f88"
+    },
+    {
+      "path": "studies/d1z_subject_vm_production_f1_nglk_ecological_bridge_opportunity_v1/fresh_identity_audit.json",
+      "sha256": "0e28457932e29e7f18d1a32a946ea1fd331fc2bc515029509ce6cefc4fee1a58"
+    },
+    {
+      "path": "studies/d1z_subject_vm_production_f1_nglk_ecological_bridge_opportunity_v1/historical_opportunity_authority.json",
+      "sha256": "5e0214a8e463de86678c681d4796366e47c9cc7da8f3fc71f460dad223876564"
+    },
+    {
+      "path": "studies/d1z_subject_vm_production_f1_nglk_ecological_bridge_opportunity_v1/contract.py",
+      "sha256": "b69f48ee80664ce8e8d55d1f141696e893b65925a8bf7637fb68a380d7383eff"
+    },
+    {
+      "path": "studies/d1z_subject_vm_production_f1_nglk_ecological_bridge_opportunity_v1/run_static_audit.py",
+      "sha256": "98ecb7692d2e50020dc6defd841860f9f7eeb0468605c6b7c10ed89de3e7ef63"
+    },
+    {
+      "path": "studies/d1z_subject_vm_production_f1_nglk_ecological_bridge_opportunity_v1/test_contract.py",
+      "sha256": "bf62820597f884f7269f9f5ae7d23b21b2abc56a58945f65c83273b79f65594c"
+    },
+    {
+      "path": "studies/d1z_subject_vm_exact_f1v16_production_unified_nglk_matched_standing_entry_supply_v1/contract.py",
+      "sha256": "9909297c08f017742ef7073ad47e9b1f12ef64ba0567955c4c24a297227ee43a"
+    },
+    {
+      "path": "protocols/targets/subject_vm_thought_attribution_catalytic_selection_bridge_sg47_v1.json",
+      "sha256": "f82b95121adf06cd129605b57ee81398de118ab8fafed9f515424dfd5d258bbb"
+    },
+    {
+      "path": "src/se/experiments/catalytic_feedback_network_incubation_f1.py",
+      "sha256": "56a7d2665b7d44bdf04786542aeccb28f541fe5d65119de70ea16758ef27c417"
+    },
+    {
+      "path": "src/se/subject_vm/profiles.py",
+      "sha256": "d0f2298789bd003c597b8a70f588dde8d32b2486ed6b6d987790c3ddf7b18ba3"
+    },
+    {
+      "path": "src/se/subject_vm/lifecycle.py",
+      "sha256": "c02d48478304452f7b74e426f8a509ed85b64ba8084964dbe0acbb2c1f104840"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "365fb89233b4b7bfb41eaa36cebb785664d6bee4ad2dd7119c8390d54677e34d"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "40475695bc46ac6dd459a5db88669e01ffb123c65daea66badfd59f1adabbf04"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "137471573d34fd601cc13741e42c2176f0729fee3bcb2bdec144698273a24684"
+    }
+  ],
+  "standing_sources": [
+    180101,
+    180105,
+    180109,
+    180113,
+    180117,
+    180121,
+    180125,
+    180129
+  ],
+  "study_id": "SUBJECT-NN-PRODUCTION-F1-NGLK-ECOLOGICAL-BRIDGE-OPPORTUNITY-V1",
+  "total_fixed_ecological_birth_opportunities": 37698
+}

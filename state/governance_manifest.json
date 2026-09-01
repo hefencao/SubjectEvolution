@@ -68,14 +68,14 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "REVIEW_PRODUCTION_F1_GENERIC_TRACE_ALLELE_FACT_BUNDLE_IDENTIFIABILITY",
-    "status": "COMPLETE_ZERO_SIM_TRACE_ALLELE_NOT_ANOMALOUS_SELECTABLE_SUPPLY_GATE_REFRAMED_ECOLOGICAL_BRIDGE_PREREG_NEXT",
-    "purpose": "Close the frozen trace-allele/fact-bundle identifiability review and replace the overly literal standing-entry joint gate with a selectable-supply-before-fitness contract.",
-    "next_p0": "PREREGISTER_PRODUCTION_F1_NGLK_ECOLOGICAL_BRIDGE_OPPORTUNITY_AUDIT"
+    "id": "PREREGISTER_PRODUCTION_F1_NGLK_ECOLOGICAL_BRIDGE_OPPORTUNITY_AUDIT",
+    "status": "PREREGISTRATION_COMPLETE_FRESH_181XXX_ECOLOGICAL_BRIDGE_TARGET_FROZEN_EXECUTION_NEXT",
+    "purpose": "Freeze a result-independent production ecological bridge opportunity audit over the complete standing distribution before any Selection interpretation.",
+    "next_p0": "EXECUTE_PRODUCTION_F1_NGLK_ECOLOGICAL_BRIDGE_OPPORTUNITY_AUDIT"
   },
-  "active_experiment_id": "REVIEW_PRODUCTION_F1_GENERIC_TRACE_ALLELE_FACT_BUNDLE_IDENTIFIABILITY",
+  "active_experiment_id": "PREREGISTER_PRODUCTION_F1_NGLK_ECOLOGICAL_BRIDGE_OPPORTUNITY_AUDIT",
   "next_experiment_ids": [
-    "PREREGISTER_PRODUCTION_F1_NGLK_ECOLOGICAL_BRIDGE_OPPORTUNITY_AUDIT"
+    "EXECUTE_PRODUCTION_F1_NGLK_ECOLOGICAL_BRIDGE_OPPORTUNITY_AUDIT"
   ],
   "active_iteration_source": "docs/迭代/v0.458_production_f1_unified_subject_vm_profile工程实现.md",
   "hard_blocks": [

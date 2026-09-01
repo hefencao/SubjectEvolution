@@ -1,0 +1,91 @@
+{
+  "aggregate_identity_world_births": 37698,
+  "authority": "pre-existing frozen SG-47/F1-v16 identity-world ordinary birth opportunity mass; used only for current zero-world audit budget, not as current outcome evidence",
+  "current_result_used_to_choose_budget": false,
+  "current_source_allocation_rule": "discard historical per-source birth heterogeneity; divide aggregate total outcome-blind across 8 current source positions as floor/ceil only",
+  "current_source_budget_sum": 37698,
+  "current_source_budgets": [
+    4713,
+    4713,
+    4712,
+    4712,
+    4712,
+    4712,
+    4712,
+    4712
+  ],
+  "cycles": 1024,
+  "founders_per_world": 512,
+  "historical_lineage_birth_allocation_reused": false,
+  "records": [
+    {
+      "external_record": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_thought_attribution_catalytic_selection_bridge_sg47_formal/records/925653737__identity.json",
+      "external_record_sha256": "2a75f60c2e32284c29f701e94931e482c1c24ed7d57eca10f45020a006430652",
+      "intact_births": 2301,
+      "seed": 925653737,
+      "total_births": 4380,
+      "write_cut_births": 2079
+    },
+    {
+      "external_record": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_thought_attribution_catalytic_selection_bridge_sg47_formal/records/1419800413__identity.json",
+      "external_record_sha256": "9b6d6e678f01db72c600d38b413961eafdf3ca3ef262af7f01176cd8bce8a02d",
+      "intact_births": 1341,
+      "seed": 1419800413,
+      "total_births": 7032,
+      "write_cut_births": 5691
+    },
+    {
+      "external_record": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_thought_attribution_catalytic_selection_bridge_sg47_formal/records/720468500__identity.json",
+      "external_record_sha256": "093b01a0f49b14a75d840a8fc15f38b28800074af9eea262deb615de094c3b96",
+      "intact_births": 246,
+      "seed": 720468500,
+      "total_births": 7493,
+      "write_cut_births": 7247
+    },
+    {
+      "external_record": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_thought_attribution_catalytic_selection_bridge_sg47_formal/records/782296572__identity.json",
+      "external_record_sha256": "ec768169ef0934cdcad17d1968de010b0e5f5327e4d781aefcb18f8fa9b93d82",
+      "intact_births": 4872,
+      "seed": 782296572,
+      "total_births": 5040,
+      "write_cut_births": 168
+    },
+    {
+      "external_record": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_thought_attribution_catalytic_selection_bridge_sg47_formal/records/1134409684__identity.json",
+      "external_record_sha256": "65256c1b6eea8f9666b092e51865ec8fa3e37195aabe5835d695abefc1b20661",
+      "intact_births": 5724,
+      "seed": 1134409684,
+      "total_births": 5880,
+      "write_cut_births": 156
+    },
+    {
+      "external_record": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_thought_attribution_catalytic_selection_bridge_sg47_formal/records/464387591__identity.json",
+      "external_record_sha256": "2afe177eebaa95a396a6f41e6903c007725f5d1c8c56e14bc52ed14a9d4007a0",
+      "intact_births": 532,
+      "seed": 464387591,
+      "total_births": 2497,
+      "write_cut_births": 1965
+    },
+    {
+      "external_record": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_thought_attribution_catalytic_selection_bridge_sg47_formal/records/1094526043__identity.json",
+      "external_record_sha256": "9ebe89442551e912697b8946964fa2ea917a8ebf131eaa2e39e87ba5d2f3e4ff",
+      "intact_births": 211,
+      "seed": 1094526043,
+      "total_births": 1266,
+      "write_cut_births": 1055
+    },
+    {
+      "external_record": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_thought_attribution_catalytic_selection_bridge_sg47_formal/records/1628357252__identity.json",
+      "external_record_sha256": "d2f57a4ae4e682c66044b917fa21e2c1fd40b93d5c81a4c6854ceb2927ed027e",
+      "intact_births": 956,
+      "seed": 1628357252,
+      "total_births": 4110,
+      "write_cut_births": 3154
+    }
+  ],
+  "schema": "se-subject-vm-production-f1-ecological-bridge-historical-opportunity-authority-v1",
+  "sg47_target_path": "protocols/targets/subject_vm_thought_attribution_catalytic_selection_bridge_sg47_v1.json",
+  "sg47_target_sha256": "f82b95121adf06cd129605b57ee81398de118ab8fafed9f515424dfd5d258bbb",
+  "source_count": 8,
+  "v0460_joint_count_used_to_choose_budget": false
+}

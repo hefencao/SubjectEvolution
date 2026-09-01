@@ -11142,6 +11142,84 @@
         "EVID-SUBJECT-NN-EXACT-F1V16-PRODUCTION-UNIFIED-NGLK-MATCHED-STANDING-ENTRY-SUPPLY-RESULT"
       ],
       "claim_boundary": "Zero-Simulation frozen standing-history and source/config timescale review. It supports neither current ecological joint prevalence nor Selection/fitness effect, and does not admit targeted mutation, recombination, latent ownership or a new semantic owner."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ECOLOGICAL-BRIDGE-OPPORTUNITY-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_PRODUCTION_F1_NGLK_ECOLOGICAL_BRIDGE_OPPORTUNITY_AUDIT",
+      "evidence_class": "PREREGISTRATION",
+      "status": "FRESH_181XXX_PRODUCTION_ECOLOGICAL_BRIDGE_TARGET_FROZEN_ZERO_FRESH_SUPPLY_READ",
+      "source_doc": "docs/迭代/v0.463_production_f1_nglk_ecological_bridge_opportunity预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "fresh_opportunity_sources": [
+          181101,
+          181105,
+          181109,
+          181113,
+          181117,
+          181121,
+          181125,
+          181129
+        ],
+        "paired_consumed_standing_sources": [
+          180101,
+          180105,
+          180109,
+          180113,
+          180117,
+          180121,
+          180125,
+          180129
+        ],
+        "source_count": 8,
+        "physical_lineages_per_source": 512,
+        "total_fixed_ecological_birth_opportunities": 37698,
+        "source_opportunity_budgets": [
+          4713,
+          4713,
+          4712,
+          4712,
+          4712,
+          4712,
+          4712,
+          4712
+        ],
+        "minimum_lineage_opportunity_depth": 9,
+        "maximum_lineage_opportunity_depth": 10,
+        "historical_sg47_aggregate_birth_authority": 37698,
+        "historical_lineage_outcome_allocation_reused": false,
+        "production_ecological_owner_probability": 0.01,
+        "NGLK_required": true,
+        "fresh_child_entity_identities": 37698,
+        "fresh_child_subject_identities": 37698,
+        "fresh_structure_supply_reads": 0,
+        "fresh_ecological_mutation_supply_reads": 0,
+        "target_identity": "fb6dae0974278fa8134ea4be0aefb65932ddac7e5234f985906012ee2cf68f2d",
+        "target_file_sha256": "10347c8fbb43277688299fc3a3277abc9324a6d67fbadca06c6ccbe5161e4cec",
+        "source_identity_count": 17,
+        "prefreeze_contract_tests_passed": 5,
+        "prefreeze_historical_identity_runner_births": 1024,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.463_production_f1_nglk_ecological_bridge_opportunity预注册.md",
+        "studies/d1z_subject_vm_production_f1_nglk_ecological_bridge_opportunity_v1/README.md",
+        "studies/d1z_subject_vm_production_f1_nglk_ecological_bridge_opportunity_v1/study.json",
+        "studies/d1z_subject_vm_production_f1_nglk_ecological_bridge_opportunity_v1/fresh_identity_audit.json",
+        "studies/d1z_subject_vm_production_f1_nglk_ecological_bridge_opportunity_v1/historical_opportunity_authority.json",
+        "studies/d1z_subject_vm_production_f1_nglk_ecological_bridge_opportunity_v1/contract.py",
+        "studies/d1z_subject_vm_production_f1_nglk_ecological_bridge_opportunity_v1/run_static_audit.py",
+        "studies/d1z_subject_vm_production_f1_nglk_ecological_bridge_opportunity_v1/test_contract.py",
+        "studies/d1z_subject_vm_production_f1_nglk_ecological_bridge_opportunity_v1/target.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-PRODUCTION-F1-GENERIC-TRACE-ALLELE-FACT-BUNDLE-IDENTIFIABILITY-REVIEW",
+        "EVID-SUBJECT-NN-EXACT-F1V16-PRODUCTION-UNIFIED-NGLK-MATCHED-STANDING-ENTRY-SUPPLY-RESULT"
+      ],
+      "claim_boundary": "Preregistration only. Freezes fresh identities, complete physical standing parent distribution, historical aggregate opportunity-mass budget and direct production ecological mutation semantics. No fresh ecological structure, world, fitness or Selection result exists."
     }
   ]
 }

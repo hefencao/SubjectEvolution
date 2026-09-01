@@ -1,0 +1,21 @@
+{
+  "schema": "se-subject-vm-production-f1-nglk-ecological-bridge-fresh-identity-audit-v1",
+  "selected_family": "181xxx",
+  "opportunity_sources": [181101, 181105, 181109, 181113, 181117, 181121, 181125, 181129],
+  "paired_consumed_standing_sources": [180101, 180105, 180109, 180113, 180117, 180121, 180125, 180129],
+  "source_spacing": 4,
+  "source_git_exact_alnum_token_hits": 0,
+  "source_external_exact_alnum_token_hits": 0,
+  "child_identity_bases": [181102, 181106, 181110, 181114, 181118, 181122, 181126, 181130],
+  "source_opportunity_budgets": [4713, 4713, 4712, 4712, 4712, 4712, 4712, 4712],
+  "total_fresh_child_entity_identities": 37698,
+  "total_fresh_child_subject_identities": 37698,
+  "child_entity_encoding": "(opportunity_source + 1) * 1000000 + ordinal, ordinal starts at 1",
+  "child_subject_encoding": "(opportunity_source + 1) * 1000000 + 500000 + ordinal, ordinal starts at 1",
+  "descendant_12digit_prefix_git_exact_alnum_hits": 0,
+  "descendant_12digit_prefix_external_exact_alnum_hits": 0,
+  "child_identity_windows_overlap": false,
+  "fresh_child_structure_read_during_audit": false,
+  "fresh_ecological_mutation_supply_read_during_audit": false,
+  "audit_head": "0ac9e698"
+}

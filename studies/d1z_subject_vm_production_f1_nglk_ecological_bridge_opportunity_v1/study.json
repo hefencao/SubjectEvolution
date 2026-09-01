@@ -1,0 +1,28 @@
+{
+  "schema": "se-subject-vm-production-f1-nglk-ecological-bridge-opportunity-study-v1",
+  "standing_source_count": 8,
+  "physical_standing_lineages_per_source": 512,
+  "independent_standing_structures_per_source": 256,
+  "matched_structure_copies_per_source": 256,
+  "fresh_ecological_birth_opportunities": 37698,
+  "source_opportunity_budgets": [
+    4713,
+    4713,
+    4712,
+    4712,
+    4712,
+    4712,
+    4712,
+    4712
+  ],
+  "parent_allocation": "outcome-blind round-robin sequential lineage inheritance",
+  "per_lineage_opportunity_depth": [
+    9,
+    10
+  ],
+  "simulation_runs": 0,
+  "selection_parent_choice": false,
+  "prefreeze_historical_identity_runner_births": 1024,
+  "prefreeze_historical_identity": 5201,
+  "prefreeze_fresh_181xxx_supply_reads": 0
+}
