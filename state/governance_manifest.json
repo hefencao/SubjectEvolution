@@ -68,14 +68,14 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "EXECUTE_PRODUCTION_F1_NGLK_ECOLOGICAL_BRIDGE_OPPORTUNITY_AUDIT",
-    "status": "COMPLETE_TARGET_SCALE_ECOLOGICAL_BRIDGE_ZERO_MUTATION_ACTIVE_PARAMETER_SUFFICIENCY_REVIEW_NEXT",
-    "purpose": "Record the complete production ecological bridge zero-supply result and stop result-driven supply expansion before reviewing parameter sufficiency and general hereditary organization.",
-    "next_p0": "REVIEW_PRODUCTION_F1_ECOLOGICAL_BRIDGE_ZERO_PARAMETER_SUFFICIENCY_HEREDITARY_ORGANIZATION_SOURCE_FIRST"
+    "id": "REVIEW_PRODUCTION_F1_ECOLOGICAL_BRIDGE_ZERO_PARAMETER_SUFFICIENCY_HEREDITARY_ORGANIZATION_SOURCE_FIRST",
+    "status": "COMPLETE_INTERVENTION_DEBT_DEMOTED_GRADIENT_AND_SCALE_BEFORE_HEREDITY_ADMISSION",
+    "purpose": "Demote artificial F1 study fixtures from the natural-evolution baseline and separate substrate, ecological-gradient, scale and heredity explanations before any held mechanism admission.",
+    "next_p0": "REVIEW_UNASSISTED_SUBJECT_VM_EVOLUTION_BASELINE_AND_SELECTION_GRADIENT_DESIGN"
   },
-  "active_experiment_id": "EXECUTE_PRODUCTION_F1_NGLK_ECOLOGICAL_BRIDGE_OPPORTUNITY_AUDIT",
+  "active_experiment_id": "REVIEW_PRODUCTION_F1_ECOLOGICAL_BRIDGE_ZERO_PARAMETER_SUFFICIENCY_HEREDITARY_ORGANIZATION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_PRODUCTION_F1_ECOLOGICAL_BRIDGE_ZERO_PARAMETER_SUFFICIENCY_HEREDITARY_ORGANIZATION_SOURCE_FIRST"
+    "REVIEW_UNASSISTED_SUBJECT_VM_EVOLUTION_BASELINE_AND_SELECTION_GRADIENT_DESIGN"
   ],
   "active_iteration_source": "docs/迭代/v0.458_production_f1_unified_subject_vm_profile工程实现.md",
   "hard_blocks": [

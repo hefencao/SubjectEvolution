@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_PRODUCTION_F1_NGLK_ECOLOGICAL_BRIDGE_OPPORTUNITY_AUDIT",
+  "active_experiment_id": "REVIEW_PRODUCTION_F1_ECOLOGICAL_BRIDGE_ZERO_PARAMETER_SUFFICIENCY_HEREDITARY_ORGANIZATION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_PRODUCTION_F1_ECOLOGICAL_BRIDGE_ZERO_PARAMETER_SUFFICIENCY_HEREDITARY_ORGANIZATION_SOURCE_FIRST"
+    "REVIEW_UNASSISTED_SUBJECT_VM_EVOLUTION_BASELINE_AND_SELECTION_GRADIENT_DESIGN"
   ],
   "experiments": [
     {
@@ -27230,12 +27230,12 @@
     {
       "id": "REVIEW_PRODUCTION_F1_ECOLOGICAL_BRIDGE_ZERO_PARAMETER_SUFFICIENCY_HEREDITARY_ORGANIZATION_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIM_PARAMETER_SUFFICIENCY_GENERIC_HEREDITARY_ORGANIZATION_REVIEW",
+      "status": "COMPLETE_INTERVENTION_DEBT_DEMOTED_HARD_SUBSTRATE_ABSENCE_NOT_SUPPORTED_GRADIENT_AND_SCALE_BEFORE_HEREDITY_ADMISSION",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
-      "purpose": "Explain why production p=0.01 ecological inheritance preserves query/downstream classes but fails to bridge them over a target-scale opportunity mass, and compare the cost/identifiability of parameter-only exploration versus general hereditary organization before admitting any new mechanism.",
+      "purpose": "Audit intervention debt in the current F1 route, separate hard substrate absence from ecological-gradient instability and finite clonal search scale, and decide whether any held hereditary mechanism is justified.",
       "parent_experiment_id": "EXECUTE_PRODUCTION_F1_NGLK_ECOLOGICAL_BRIDGE_OPPORTUNITY_AUDIT",
-      "source_doc": "docs/迭代/v0.464_production_f1_nglk_ecological_bridge_zero_supply结果.md",
+      "source_doc": "docs/迭代/v0.465_production_f1_intervention_debt_substrate_gradient_scale_source-first审查.md",
       "stop_conditions": [
         "Zero Simulation/world/fitness/Selection and no fresh supply.",
         "No third same-class ecological supply round, no budget extension, and no direct tuning of 0.01/0.65 after the zero result.",
@@ -27248,18 +27248,66 @@
         "simulation_step_calls": 0,
         "fresh_supply_runs": 0,
         "frozen_results_only": true,
-        "parameter_cost_review_required": true,
-        "generic_hereditary_organization_review_required": true,
+        "intervention_debt_review_complete": true,
+        "unassisted_baseline_required": true,
+        "hard_substrate_absence_supported": false,
+        "selection_gradient_stability_qualified": false,
+        "current_clonal_scale_sufficient": false,
+        "new_runtime_mechanism_admitted": false,
+        "correlated_motif_admitted": false,
+        "latent_ownership_admitted": false,
+        "dynamic_ownership_admitted": false,
+        "recombination_admitted": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "review_path": "studies/d1z_subject_vm_production_f1_intervention_debt_substrate_gradient_scale_review_v1/review.json",
+        "review_canonical_sha256": "b1eee7dc85f3a59e5b7af5bd5808c2eea1c7c7b94480cf04d4e9174867b57950",
+        "review_file_sha256": "d80604def4027bec70bdc3a7a3c008302704b9b9eeba5055278bc3dda60c1702"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ECOLOGICAL-BRIDGE-OPPORTUNITY-RESULT",
+        "EVID-SUBJECT-NN-PRODUCTION-F1-GENERIC-TRACE-ALLELE-FACT-BUNDLE-IDENTIFIABILITY-REVIEW",
+        "EVID-SUBJECT-NN-PRODUCTION-F1-INTERVENTION-DEBT-SUBSTRATE-GRADIENT-SCALE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation audit demotes the role-free fixed scaffold, 0.75x3 standing bootstrap, donor-to-mate exact copy and strategy-gene neutralization to study/control use; NGLK becomes an experimental linkage comparison rather than the unassisted baseline, and source-recall exact-match remains a diagnostic relation ABI rather than a general cognition target. General substrate absence is not supported. Current p=0.01 clonal search scale is far below an optimistic necessary-event scale, while prior F1 selection effects are strongly context-dependent. No held runtime mechanism is admitted; design an unassisted baseline and selection-gradient audit next.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_UNASSISTED_SUBJECT_VM_EVOLUTION_BASELINE_AND_SELECTION_GRADIENT_DESIGN"
+      ]
+    },
+    {
+      "id": "REVIEW_UNASSISTED_SUBJECT_VM_EVOLUTION_BASELINE_AND_SELECTION_GRADIENT_DESIGN",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIM_UNASSISTED_BASELINE_AND_SELECTION_GRADIENT_DESIGN",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Design a truly unassisted SubjectVM evolutionary baseline that removes study-only founder/bootstrap/linkage/strategy surgery from the natural arm, and separately define how to measure context-average ecological selection-gradient stability before any long-scale run or hereditary-mechanism admission.",
+      "parent_experiment_id": "REVIEW_PRODUCTION_F1_ECOLOGICAL_BRIDGE_ZERO_PARAMETER_SUFFICIENCY_HEREDITARY_ORGANIZATION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.465_production_f1_intervention_debt_substrate_gradient_scale_source-first审查.md",
+      "stop_conditions": [
+        "Zero Simulation/world/fitness/Selection and no fresh supply in the design review.",
+        "Natural baseline must not use the role-free fixed standing bootstrap, donor-to-mate exact copy, or inherited-strategy surgery.",
+        "NGLK must be off in the unassisted baseline; it may only appear as a labeled comparison arm.",
+        "Source-recall exact-match input cannot be the sole required cognition route or a fitness/mutation target.",
+        "Do not use query/downstream/joint classifier as fitness, parent choice or mutation guidance.",
+        "Do not admit correlated motif, latent/dynamic ownership, recombination or another hereditary mechanism until unassisted substrate, gradient stability and practical scale are separated."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
+        "unassisted_baseline_design_required": true,
+        "selection_gradient_design_required": true,
         "new_runtime_mechanism_admitted": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ECOLOGICAL-BRIDGE-OPPORTUNITY-RESULT",
-        "EVID-SUBJECT-NN-PRODUCTION-F1-GENERIC-TRACE-ALLELE-FACT-BUNDLE-IDENTIFIABILITY-REVIEW"
+        "EVID-SUBJECT-NN-PRODUCTION-F1-INTERVENTION-DEBT-SUBSTRATE-GRADIENT-SCALE-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation source-first review. The current parameter regime has a target-scale bridge negative with healthy mutation activity; no repair direction is admitted yet.",
+      "result_summary": "Pending zero-Simulation design review only. No unassisted world target or new heredity mechanism is authorized yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

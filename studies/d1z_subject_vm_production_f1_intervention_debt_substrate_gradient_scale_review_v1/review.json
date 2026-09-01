@@ -1,0 +1,157 @@
+{
+  "current_F1_profile": {
+    "NGLK_enabled": true,
+    "ecological_owner_probability": 0.01,
+    "edge_expression_probability": 0.0,
+    "input_schema": "objective-entity-relation-objective-item-context-feedback-source-recall-match-input-ports-v1",
+    "node_expression_probability": 0.0,
+    "node_output_probability": 0.0,
+    "node_trace_probability": 0.65
+  },
+  "decision": {
+    "demote_interventions_before_next_evolution_claim": true,
+    "new_runtime_mechanism_admitted": false,
+    "next_design_constraints": [
+      "No role-free standing bootstrap as the source of natural founder variation.",
+      "No matched donor-to-mate copy except explicit causal-control arms.",
+      "No strategy-gene surgery in the natural baseline.",
+      "NGLK off in the unassisted baseline; NGLK may remain a labeled experimental comparison arm.",
+      "Source-recall exact-match input must not be the sole or required cognitive route; keep it as an opt-in diagnostic relation arm.",
+      "Do not use query/downstream/joint classifier as fitness or mutation target.",
+      "Separate environment-gradient stability, hereditary search supply, and functional learning mediation before any HOLD mechanism admission."
+    ],
+    "next_p0": "REVIEW_UNASSISTED_SUBJECT_VM_EVOLUTION_BASELINE_AND_SELECTION_GRADIENT_DESIGN",
+    "selection_can_run_as_current_joint_qualification": false
+  },
+  "fresh_supply_runs": 0,
+  "heredity_diagnosis": {
+    "NGLK_only_links_node_host_within_one_birth": true,
+    "current_single_parent_clonal_structure_inheritance": true,
+    "generic_hereditary_search_geometry_bottleneck_plausible": true,
+    "new_hereditary_mechanism_necessity_established": false,
+    "reason": "Ecological gradient stability and unassisted baseline behavior are not yet separated from the scaffold/linkage interventions.",
+    "separate_lineage_partial_structures_can_directly_combine": false
+  },
+  "hold_dispositions": {
+    "correlated_plasticity_motif_mutation": "KEEP_HOLD_REJECT_AS_NEXT_HANDCRAFTED_SHORTCUT",
+    "cross_parent_recombination": "NO_RUNTIME_ADMISSION_REOPEN_DESIGN_ONLY_AFTER_UNASSISTED_BASELINE_AND_GRADIENT_AUDIT_IF_CLONAL_COMPOSITION_REMAINS_LIMITING",
+    "fully_dynamic_lifetime_ownership": "KEEP_HOLD_EXPLICITLY_NOT_RELEVANT_NOW",
+    "generic_evolvable_linkage_or_gene_duplication": "ARCHITECTURE_CANDIDATE_ONLY_PREFER_OVER_SEMANTIC_CORRELATED_MOTIF_IF_FUTURE_EVIDENCE_REQUIRES_HEREDITARY_ORGANIZATION",
+    "heritable_latent_ownership_geometry": "KEEP_HOLD_NOT_CAUSALLY_ISOLATED"
+  },
+  "intervention_debt": {
+    "NGLK": {
+      "disposition": "EXPERIMENTAL_GENERIC_LINKAGE_CONTROL_NOT_UNASSISTED_BASELINE",
+      "facts": {
+        "default_off_in_shared_config": true,
+        "enabled_in_current_F1_profile": true,
+        "linked_births_v0464": 37698
+      },
+      "risk": "Designer-imposed same-host covariance improves downstream supply but can hard-code a preferred modularity and suppress independent host exploration.",
+      "severity": "MEDIUM_HIGH"
+    },
+    "fixed_carrier_and_frozen_morphology": {
+      "disposition": "CONTROL_SCAFFOLD_ONLY",
+      "facts": {
+        "edge_expression_probability": 0.0,
+        "max_expressed_edges": 8,
+        "max_expressed_nodes": 8,
+        "node_expression_probability": 0.0,
+        "node_output_probability": 0.0
+      },
+      "risk": "Preserves an authored action carrier but prevents morphology/output-expression evolution from solving organization in another way.",
+      "severity": "HIGH"
+    },
+    "generic_trace_projection_birth_evolvability": {
+      "disposition": "KEEP_GENERIC_DEFAULT_OFF_CAPABILITY_REVALIDATE_NECESSITY_WITHOUT_BOOTSTRAP",
+      "risk": "Generic and role-neutral, but its admission trigger was partly caused by the study bootstrap clearing trace bindings.",
+      "severity": "LOW_MEDIUM"
+    },
+    "matched_donor_mate_exact_copy": {
+      "disposition": "CAUSAL_CONTROL_ONLY_NOT_REPRODUCTION",
+      "risk": "Exact-copy pairing is valid for treatment identification but is not a biological/hereditary mechanism.",
+      "severity": "HIGH"
+    },
+    "query_downstream_joint_classifier": {
+      "disposition": "KEEP_AS_NECESSARY_CONDITION_DIAGNOSTIC_NOT_EVOLUTION_TARGET",
+      "risk": "Does not feed subject/fitness, but project decisions can still overfit to the authored conjunction if it remains the sole gate.",
+      "severity": "OBSERVER_ONLY"
+    },
+    "role_free_fixed_scaffold": {
+      "disposition": "STUDY_ONLY_INITIALIZATION_DO_NOT_PROMOTE_TO_NATURAL_EVOLUTION",
+      "facts": {
+        "bootstrap_is_evolved_result": false,
+        "bootstrap_is_study_only": true,
+        "exact_expressed_edges": 8,
+        "exact_expressed_nodes": 8,
+        "one_each_action_output": true
+      },
+      "risk": "Constrains morphology to a designer-selected recurrent submanifold and can turn a general graph-evolution question into field assembly inside one scaffold.",
+      "severity": "HIGH"
+    },
+    "source_recall_exact_match_neural_bit": {
+      "disposition": "DIAGNOSTIC_RELATION_ABI_OPT_IN_NOT_GENERAL_COGNITIVE_TARGET",
+      "facts": {
+        "enabled_input_schema_in_current_F1": "objective-entity-relation-objective-item-context-feedback-source-recall-match-input-ports-v1",
+        "raw_ids_exposed": false,
+        "reward_or_value_bit": false
+      },
+      "risk": "Computes exact symbolic provenance equality outside the neural graph; repeated optimization around its producer/reader/writer chain can create metric lock-in and an isolated handcrafted relation route.",
+      "severity": "MEDIUM_HIGH"
+    },
+    "standing_bootstrap_075_x3": {
+      "disposition": "SUPPLY_PROBE_ONLY_NOT_ECOLOGICAL_INHERITANCE",
+      "facts": {
+        "generations": 3,
+        "owner_probability": 0.75,
+        "structure_copied_into_formal_founders": true,
+        "world_state_used": false
+      },
+      "risk": "Artificially manufactures heritable variation before ecology and masks the natural time needed to discover structure.",
+      "severity": "HIGH"
+    },
+    "strategy_gene_neutralization": {
+      "disposition": "ROUTE_ISOLATION_CONTROL_ONLY",
+      "risk": "Zeroing inherited policy strategy and disabling its mutation removes coadaptation/competition between basal policy heredity and SubjectVM.",
+      "severity": "HIGH"
+    }
+  },
+  "scale_diagnosis": {
+    "births_for_95pct_at_least_one_optimistic_necessary_event": 2621905.853093407,
+    "blind_scale_rescue_authorized": false,
+    "current_scale_insufficient_for_uniform_clonal_bridge_search": true,
+    "expected_births_for_one_optimistic_necessary_event": 875213.6752136751,
+    "expected_optimistic_events_in_v0464_budget": 0.04307291015625,
+    "final_downstream_fraction": 0.00439453125,
+    "important_boundary": "This is only an optimistic necessary-event scale (a specified trace-coordinate creation on a downstream background), not a sufficient joint probability or a recommendation to run that many births.",
+    "optimistic_necessary_event_probability_per_population_birth": 1.142578125e-06,
+    "specific_trace_coordinate_creation_per_birth": 0.00026000000000000003,
+    "v0464_births": 37698
+  },
+  "schema": "se-subject-vm-production-f1-intervention-debt-substrate-gradient-scale-review-v1",
+  "selection_gradient_diagnosis": {
+    "context_dependent_structure_environment_effect_supported": true,
+    "designer_scalar_reward_absent_by_contract": true,
+    "ordinary_lifecycle_selection_mechanically_active": true,
+    "sg47_identity_birth_median": -1138.5,
+    "sg47_identity_positive_birth_pair_win_sources": 2,
+    "sg47_identity_positive_birth_sources": 3,
+    "sg47_identity_positive_final_alive_sources": 3,
+    "sg47_mechanism_healthy_sources": 8,
+    "sg47_qualified": false,
+    "stable_general_positive_gradient_supported": false,
+    "v0405_cross_world_spearman_rho": [
+      0.027572006553070214,
+      0.0714175124675149
+    ]
+  },
+  "shared_runtime_changed": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "substrate_diagnosis": {
+    "current_problem": "natural composition/incidence plus stable ecological usefulness, not a demonstrated missing semantic learner or memory owner",
+    "general_computation_learning_heredity_substrate_present": true,
+    "generic_joint_operator_reachability_already_observed": true,
+    "hard_substrate_absence_supported": false
+  }
+}

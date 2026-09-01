@@ -4780,6 +4780,18 @@
         "EVID-SUBJECT-NN-PRODUCTION-F1-GENERIC-TRACE-ALLELE-FACT-BUNDLE-IDENTIFIABILITY-REVIEW"
       ],
       "next_p0": "REVIEW_PRODUCTION_F1_ECOLOGICAL_BRIDGE_ZERO_PARAMETER_SUFFICIENCY_HEREDITARY_ORGANIZATION_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-PRODUCTION-F1-INTERVENTION-DEBT-BEFORE-HEREDITARY-ADMISSION",
+      "experiment_id": "REVIEW_PRODUCTION_F1_ECOLOGICAL_BRIDGE_ZERO_PARAMETER_SUFFICIENCY_HEREDITARY_ORGANIZATION_SOURCE_FIRST",
+      "status": "DEMOTE_STUDY_INTERVENTIONS_REQUIRE_UNASSISTED_BASELINE_AND_GRADIENT_BEFORE_HEREDITARY_ADMISSION",
+      "source_doc": "docs/迭代/v0.465_production_f1_intervention_debt_substrate_gradient_scale_source-first审查.md",
+      "decision": "Do not treat the current F1 production-owned profile as an unassisted evolutionary baseline. Demote fixed standing scaffold/bootstrap, matched exact-copy and strategy neutralization to study/control use; treat NGLK as an experimental generic linkage comparison and source-recall exact-match as an opt-in diagnostic relation ABI. General substrate absence is not supported, current p=0.01 clonal search is far below a plausible sparse-composition scale, and prior ecological selection effects are strongly context-dependent. Therefore do not rescue by blind scaling or admit correlated motif, latent/dynamic ownership or recombination. Design an unassisted baseline and context-average selection-gradient audit first. Cross-parent recombination may be reopened only as a later design review if a stable gradient and realistic-scale clonal composition bottleneck remain after that audit.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-PRODUCTION-F1-INTERVENTION-DEBT-SUBSTRATE-GRADIENT-SCALE-REVIEW",
+        "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ECOLOGICAL-BRIDGE-OPPORTUNITY-RESULT"
+      ],
+      "next_p0": "REVIEW_UNASSISTED_SUBJECT_VM_EVOLUTION_BASELINE_AND_SELECTION_GRADIENT_DESIGN"
     }
   ]
 }

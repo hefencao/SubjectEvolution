@@ -11295,6 +11295,57 @@
         "EVID-SUBJECT-NN-PRODUCTION-F1-GENERIC-TRACE-ALLELE-FACT-BUNDLE-IDENTIFIABILITY-REVIEW"
       ],
       "claim_boundary": "Fresh zero-world production ecological mutation opportunity evidence only. Shows no static query+downstream bridge under the frozen target-scale opportunity mass despite healthy generic mutation activity. It does not establish an infinite-time impossibility, fitness effect, Selection result, or admit a rate/recombination/ownership repair."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-PRODUCTION-F1-INTERVENTION-DEBT-SUBSTRATE-GRADIENT-SCALE-REVIEW",
+      "experiment_id": "REVIEW_PRODUCTION_F1_ECOLOGICAL_BRIDGE_ZERO_PARAMETER_SUFFICIENCY_HEREDITARY_ORGANIZATION_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "INTERVENTION_DEBT_IDENTIFIED_HARD_SUBSTRATE_ABSENCE_NOT_SUPPORTED_GRADIENT_AND_SCALE_BEFORE_HEREDITY",
+      "source_doc": "docs/迭代/v0.465_production_f1_intervention_debt_substrate_gradient_scale_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "high_risk_study_only_interventions": [
+          "role_free_fixed_scaffold",
+          "standing_bootstrap_0.75_x3",
+          "matched_donor_mate_exact_copy",
+          "strategy_gene_neutralization",
+          "fixed_carrier_frozen_expression_output_morphology"
+        ],
+        "NGLK_disposition": "EXPERIMENTAL_GENERIC_LINKAGE_CONTROL_NOT_UNASSISTED_BASELINE",
+        "source_recall_match_disposition": "DIAGNOSTIC_RELATION_ABI_OPT_IN_NOT_GENERAL_COGNITIVE_TARGET",
+        "joint_classifier_disposition": "NECESSARY_CONDITION_DIAGNOSTIC_NOT_EVOLUTION_TARGET",
+        "hard_substrate_absence_supported": false,
+        "context_dependent_structure_environment_effect_supported": true,
+        "stable_general_positive_selection_gradient_supported": false,
+        "current_scale_insufficient_for_uniform_clonal_bridge_search": true,
+        "optimistic_necessary_event_probability_per_birth": 1.142578125e-06,
+        "expected_births_for_one_optimistic_necessary_event": 875213.6752136751,
+        "births_for_95pct_optimistic_necessary_event": 2621905.853093407,
+        "expected_optimistic_events_in_v0464": 0.04307291015625,
+        "correlated_motif_admitted": false,
+        "latent_ownership_admitted": false,
+        "dynamic_ownership_admitted": false,
+        "recombination_admitted": false,
+        "recombination_design_reopen_conditioned": true,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "review_canonical_sha256": "b1eee7dc85f3a59e5b7af5bd5808c2eea1c7c7b94480cf04d4e9174867b57950",
+        "review_file_sha256": "d80604def4027bec70bdc3a7a3c008302704b9b9eeba5055278bc3dda60c1702"
+      },
+      "artifacts": [
+        "docs/迭代/v0.465_production_f1_intervention_debt_substrate_gradient_scale_source-first审查.md",
+        "studies/d1z_subject_vm_production_f1_intervention_debt_substrate_gradient_scale_review_v1/README.md",
+        "studies/d1z_subject_vm_production_f1_intervention_debt_substrate_gradient_scale_review_v1/run_review.py",
+        "studies/d1z_subject_vm_production_f1_intervention_debt_substrate_gradient_scale_review_v1/review.json",
+        "studies/d1z_subject_vm_production_f1_intervention_debt_substrate_gradient_scale_review_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ECOLOGICAL-BRIDGE-OPPORTUNITY-RESULT",
+        "EVID-SUBJECT-NN-PRODUCTION-F1-GENERIC-TRACE-ALLELE-FACT-BUNDLE-IDENTIFIABILITY-REVIEW"
+      ],
+      "claim_boundary": "Zero-Simulation source/config/result synthesis. It demotes study interventions and compares competing explanations; it does not establish natural long-run evolutionary failure, add reward, qualify Selection, or admit a new hereditary/neural mechanism."
     }
   ]
 }
