@@ -171,9 +171,9 @@ Goal、residual、candidate 与 recall evidence 的**语义并存能力仍未关
 
 单纯把历史 B 放入 current input、缓存 middleware winner、减少 scheduler max steps 或输出一个固定 Action，都不属于学习压缩。
 ## 6. 全局硬边界
-
 - `TOPO-T0` hard-blocked；不得因 cognition gap 新增 topology owner。
 - 不新增 `TeacherNetwork`、central critic、semantic reward、Q/planner/rollout、Goal bit、stop bit、Desire owner 或第二 memory。
 - Objective-Fact 只描述发生的事实；prediction/feasibility residual 不给 coordinate 预设价值。
 - probe/oracle 可作 observer 或验证 select 后链路，不能把 A/B、correct query/Action/target 写回主体。
 - 第二次同类 negative 后回到 owner/exposure/identifiability review，不用更多 audit rounds 替代生产机制实现。
+- v0.453 exact matched-entry：2048 independent final donor structures中 query=78、downstream=0、joint=0；现阶段只允许 frozen 178xxx/179xxx downstream-axis source-first attribution，不扩池、不加代、不进Selection。

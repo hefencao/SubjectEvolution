@@ -4662,6 +4662,18 @@
       "source_doc": "docs/迭代/v0.452_exact_f1v16_matched_modern_standing_entry_supply预注册.md",
       "decision": "Execute the frozen 179xxx exact matched-entry audit once: 256 donors/source receive standing mutation for three generations, final structures exact-copy to mates, and only 2048 donors count as independent structural repeats.",
       "next_p0": "EXECUTE_FRESH_EXACT_F1V16_MATCHED_MODERN_SUBJECT_VM_STANDING_ENTRY_SUPPLY_AUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-RESULT",
+      "experiment_id": "EXECUTE_FRESH_EXACT_F1V16_MATCHED_MODERN_SUBJECT_VM_STANDING_ENTRY_SUPPLY_AUDIT",
+      "status": "QUERY_PRESENT_DOWNSTREAM_ZERO_NO_RESCUE_SOURCE_FIRST_DOWNSTREAM_COMPOSITION_REVIEW_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.453_exact_f1v16_matched_modern_standing_entry_supply结果.md",
+      "decision": "Preserve the exact matched-entry negative as observed: query supply exists but downstream conjunction is 0/2048. Do not import v0.450 positives, widen sources, add generation4 or tune rates. Next inspect frozen 178xxx/179xxx structural-axis composition and existing generic operators; Selection/V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-RESULT",
+        "EVID-SUBJECT-NN-MODERN-F1-STANDING-ZERO-JOINT-COLOCATION-ENTRY-IDENTIFIABILITY-REVIEW"
+      ],
+      "next_p0": "REVIEW_EXACT_F1V16_MATCHED_STANDING_ENTRY_ZERO_DOWNSTREAM_SOURCE_FIRST"
     }
   ]
 }

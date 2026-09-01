@@ -1,0 +1,76 @@
+{
+  "feedback_ingress_mutation_totals": {
+    "gate_mutations": 1998,
+    "inherited_births": 6144,
+    "mutated_births": 3104,
+    "port_mutations": 3035
+  },
+  "feedback_plasticity_mutation_totals": {
+    "disabled_carriers": 4,
+    "edge_eligibility_mutations": 2322,
+    "inherited_births": 6144,
+    "mutated_births": 3508,
+    "node_eligibility_mutations": 2343
+  },
+  "final_generation_counts": {
+    "downstream_positive": 0,
+    "joint_positive": 0,
+    "query_positive": 78
+  },
+  "fitness_or_selection_parent_choice": false,
+  "fixed_standing_mutation_births": 6144,
+  "generation_counts": {
+    "1": {
+      "downstream_positive": 0,
+      "edge_lt8": 0,
+      "joint_positive": 0,
+      "query_positive": 22
+    },
+    "2": {
+      "downstream_positive": 0,
+      "edge_lt8": 2,
+      "joint_positive": 0,
+      "query_positive": 51
+    },
+    "3": {
+      "downstream_positive": 0,
+      "edge_lt8": 3,
+      "joint_positive": 0,
+      "query_positive": 78
+    }
+  },
+  "independent_final_structures": 2048,
+  "interpretation": {
+    "V7_authorized": false,
+    "downstream_supply_observed_under_exact_f1v16_matched_entry": false,
+    "joint_supply_observed_under_exact_f1v16_matched_entry": false,
+    "mate_copy_exact_all": true,
+    "modern_query_supply_observed_under_exact_f1v16_matched_entry": true,
+    "mutation_activity_present": true,
+    "pool_widening_or_generation4_authorized": false,
+    "selection_entry_structural_supply_qualified": false,
+    "selection_qualification": false,
+    "source_first_downstream_supply_review_required": true
+  },
+  "mate_structure_exact_copy_count": 2048,
+  "physical_founders": 4096,
+  "result_canonical_sha256": "541dbbd4cba9bbb6468367059a6f6c4167ad8286525c9b6e1e1a2fab1374a5b3",
+  "result_file_sha256": "0bcd9ee31e1e99b0e6e78f9fefd431d840b4b40e3ff8f99920d8db4c5110823a",
+  "schema": "se-subject-vm-exact-f1v16-matched-modern-standing-entry-result-summary-v1",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_count": 8,
+  "study_id": "SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-V1",
+  "summary_sha256": "6f69630d1359842fb2c3cf02621cc0d4212276568d7a7485507deb04155c1f86",
+  "target_identity": "b5dc7c9190ce61c097ad3e7d110b0b1a6c3d6c5c46755be90a65e7ce96c4b0d5",
+  "topology_mutation_totals": {
+    "edge_parameter_mutations": 2969,
+    "edge_routing_mutations": 2968,
+    "inherited_births": 6144,
+    "mutated_births": 4568,
+    "neutralized_edges": 3,
+    "node_input_mutations": 2969,
+    "node_modulation_mutations": 2946,
+    "node_trace_mutations": 2947
+  }
+}

@@ -2286,13 +2286,13 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_EXACT_F1V16_MATCHED_STANDING_ENTRY_TARGET_FROZEN_EXECUTION_NEXT",
+      "status": "ACTIVE_EXACT_MATCHED_ENTRY_QUERY_PRESENT_DOWNSTREAM_ZERO_SOURCE_FIRST_REVIEW_NEXT",
       "question": "Can the unified entity-local Subject Graph preserve a Goal through infeasible candidates, use ordered cognition operations plus bounded entity/relation references to traverse X/Y reproduction -> energy residual -> A insufficient -> B viable, and learn to compress the deep chain without oracle targets or designer value?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "QUERY_RESTORED_EXACT_MATCHED_ENTRY_SUPPLY_EXECUTION_NEXT",
+          "status": "QUERY_PRESENT_DOWNSTREAM_STRUCTURAL_SUPPLY_ZERO_REVIEW_NEXT",
           "statement": "The conditional panel structurally preconditions reader→writer→future readback, yet the treated owner receives zero nonzero source-recall match bits across 17,046 activations. Reader due and writer activity exist; owner-local ObjectiveItem source / Shared Recall identity overlap is now the minimum open exposure question.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
@@ -2319,16 +2319,17 @@
             "EVID-SUBJECT-NN-MODERN-F1-CARRIER-PRESERVING-STANDING-BOOTSTRAP-SUPPLY-PREREGISTRATION",
             "EVID-SUBJECT-NN-MODERN-F1-CARRIER-PRESERVING-STANDING-BOOTSTRAP-SUPPLY-RESULT",
             "EVID-SUBJECT-NN-MODERN-F1-STANDING-ZERO-JOINT-COLOCATION-ENTRY-IDENTIFIABILITY-REVIEW",
-            "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-PREREGISTRATION"
+            "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-PREREGISTRATION",
+            "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-RESULT"
           ],
           "next_experiment_ids": [
-            "EXECUTE_FRESH_EXACT_F1V16_MATCHED_MODERN_SUBJECT_VM_STANDING_ENTRY_SUPPLY_AUDIT"
+            "REVIEW_EXACT_F1V16_MATCHED_STANDING_ENTRY_ZERO_DOWNSTREAM_SOURCE_FIRST"
           ]
         },
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "NO_NEW_OWNER_EXACT_MATCHED_ENTRY_EXECUTION_NEXT",
+          "status": "NO_NEW_OWNER_DOWNSTREAM_COMPOSITION_REVIEW_NEXT",
           "statement": "Current graph provides reader→eligible writer locality, persistent learned node/edge deltas and future delayed/recurrent readback. Historical same-tick policy sidecar was too narrow. No source-recall learner/readback owner or latent owner is admitted.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
@@ -2360,16 +2361,17 @@
             "EVID-SUBJECT-NN-MODERN-F1-CARRIER-PRESERVING-STANDING-BOOTSTRAP-SUPPLY-PREREGISTRATION",
             "EVID-SUBJECT-NN-MODERN-F1-CARRIER-PRESERVING-STANDING-BOOTSTRAP-SUPPLY-RESULT",
             "EVID-SUBJECT-NN-MODERN-F1-STANDING-ZERO-JOINT-COLOCATION-ENTRY-IDENTIFIABILITY-REVIEW",
-            "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-PREREGISTRATION"
+            "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-PREREGISTRATION",
+            "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-RESULT"
           ],
           "next_experiment_ids": [
-            "EXECUTE_FRESH_EXACT_F1V16_MATCHED_MODERN_SUBJECT_VM_STANDING_ENTRY_SUPPLY_AUDIT"
+            "REVIEW_EXACT_F1V16_MATCHED_STANDING_ENTRY_ZERO_DOWNSTREAM_SOURCE_FIRST"
           ]
         },
         {
           "id": "HYP-SUBNNR0-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "VALUE_NOT_RELEVANT_STATIC_MATCHED_ENTRY_AUDIT",
+          "status": "VALUE_NOT_RELEVANT_ZERO_SIM_DOWNSTREAM_REVIEW",
           "statement": "Future reachability and the admitted controlled diagnostic carry no good/bad sign, correct Action or fitness label; ordinary graph feedback remains the only modulation route.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
@@ -2392,16 +2394,17 @@
             "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-TREATED-OWNER-RELATION-EXPOSURE-REVIEW",
             "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-CAPABLE-STATIC-PRECONDITION-V2-RESULT",
             "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-DOWNSTREAM-JOINT-EVOLVABILITY-REVIEW",
-            "EVID-SUBJECT-NN-MODERN-F1-STANDING-ZERO-JOINT-COLOCATION-ENTRY-IDENTIFIABILITY-REVIEW"
+            "EVID-SUBJECT-NN-MODERN-F1-STANDING-ZERO-JOINT-COLOCATION-ENTRY-IDENTIFIABILITY-REVIEW",
+            "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-RESULT"
           ],
           "next_experiment_ids": [
-            "EXECUTE_FRESH_EXACT_F1V16_MATCHED_MODERN_SUBJECT_VM_STANDING_ENTRY_SUPPLY_AUDIT"
+            "REVIEW_EXACT_F1V16_MATCHED_STANDING_ENTRY_ZERO_DOWNSTREAM_SOURCE_FIRST"
           ]
         },
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_HOLD_EXACT_MATCHED_ENTRY_RESULT_PENDING",
+          "status": "SELECTION_HOLD_EXACT_MATCHED_ENTRY_DOWNSTREAM_ZERO",
           "statement": "Mutation and Selection remain outside the current question. Before any enrichment claim, measure whether fresh structurally capable graphs receive the necessary ordinary relation/timing/feedback opportunities.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
@@ -2427,16 +2430,17 @@
             "EVID-SUBJECT-NN-MODERN-F1-CARRIER-PRESERVING-STANDING-BOOTSTRAP-SUPPLY-PREREGISTRATION",
             "EVID-SUBJECT-NN-MODERN-F1-CARRIER-PRESERVING-STANDING-BOOTSTRAP-SUPPLY-RESULT",
             "EVID-SUBJECT-NN-MODERN-F1-STANDING-ZERO-JOINT-COLOCATION-ENTRY-IDENTIFIABILITY-REVIEW",
-            "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-PREREGISTRATION"
+            "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-PREREGISTRATION",
+            "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-RESULT"
           ],
           "next_experiment_ids": [
-            "EXECUTE_FRESH_EXACT_F1V16_MATCHED_MODERN_SUBJECT_VM_STANDING_ENTRY_SUPPLY_AUDIT"
+            "REVIEW_EXACT_F1V16_MATCHED_STANDING_ENTRY_ZERO_DOWNSTREAM_SOURCE_FIRST"
           ]
         },
         {
           "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "EXACT_F1V16_MATCHED_ENTRY_TARGET_FROZEN_EXECUTION_NEXT",
+          "status": "FROZEN_178XXX_179XXX_DOWNSTREAM_AXIS_ATTRIBUTION_NEXT",
           "statement": "Same-tick sampled-policy ancestry is no longer used as a proxy for future learned-state readback. The next identifiable estimand is a layered ordinary-world paired diagnostic from exact reader due exposure through same-locus write to strict-later readback.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
@@ -2462,17 +2466,18 @@
             "EVID-SUBJECT-NN-MODERN-F1-CARRIER-PRESERVING-STANDING-BOOTSTRAP-SUPPLY-PREREGISTRATION",
             "EVID-SUBJECT-NN-MODERN-F1-CARRIER-PRESERVING-STANDING-BOOTSTRAP-SUPPLY-RESULT",
             "EVID-SUBJECT-NN-MODERN-F1-STANDING-ZERO-JOINT-COLOCATION-ENTRY-IDENTIFIABILITY-REVIEW",
-            "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-PREREGISTRATION"
+            "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-PREREGISTRATION",
+            "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-RESULT"
           ],
           "next_experiment_ids": [
-            "EXECUTE_FRESH_EXACT_F1V16_MATCHED_MODERN_SUBJECT_VM_STANDING_ENTRY_SUPPLY_AUDIT"
+            "REVIEW_EXACT_F1V16_MATCHED_STANDING_ENTRY_ZERO_DOWNSTREAM_SOURCE_FIRST"
           ]
         }
       ],
       "next_experiment_ids": [
-        "EXECUTE_FRESH_EXACT_F1V16_MATCHED_MODERN_SUBJECT_VM_STANDING_ENTRY_SUPPLY_AUDIT"
+        "REVIEW_EXACT_F1V16_MATCHED_STANDING_ENTRY_ZERO_DOWNSTREAM_SOURCE_FIRST"
       ],
-      "note": "v0.445 exact replay: eligible 1324 trajectories have only 4 with >=2 gate-owner families, 0 topology+ingress and 0 all-three; ten RL-U near-misses all lack fact. v0.431 pre-result authority already showed old F1 lacks generic node-input and node-modulation support. No ecological rate/pool/correlated-owner rescue; carrier-preserving generic support bootstrap prereg is next, Selection/V7 HOLD."
+      "note": "v0.453 actual F1-v16 matched standing entry: 6144 donor births / 2048 independent final structures, query 22→51→78, downstream 0→0→0, joint 0. No rescue; compare frozen 178xxx/179xxx downstream-axis composition before Selection."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -5801,7 +5806,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "EXECUTE_FRESH_EXACT_F1V16_MATCHED_MODERN_SUBJECT_VM_STANDING_ENTRY_SUPPLY_AUDIT"
+    "REVIEW_EXACT_F1V16_MATCHED_STANDING_ENTRY_ZERO_DOWNSTREAM_SOURCE_FIRST"
   ],
   "note": "v0.452 corrects the v0.449/450 independent-lineage entry mismatch. Fresh179xxx target is frozen before any structural read: 8 sources ×256 donors ×3 standing generations=6144 mutation births; 2048 independent donor structures are exact-copied to mates for4096 physical lineages. Selection/V7 HOLD pending single-use execution."
 }

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_FRESH_EXACT_F1V16_MATCHED_MODERN_SUBJECT_VM_STANDING_ENTRY_SUPPLY_AUDIT",
+  "active_experiment_id": "EXECUTE_FRESH_EXACT_F1V16_MATCHED_MODERN_SUBJECT_VM_STANDING_ENTRY_SUPPLY_AUDIT",
   "next_experiment_ids": [
-    "EXECUTE_FRESH_EXACT_F1V16_MATCHED_MODERN_SUBJECT_VM_STANDING_ENTRY_SUPPLY_AUDIT"
+    "REVIEW_EXACT_F1V16_MATCHED_STANDING_ENTRY_ZERO_DOWNSTREAM_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -26129,12 +26129,12 @@
     {
       "id": "EXECUTE_FRESH_EXACT_F1V16_MATCHED_MODERN_SUBJECT_VM_STANDING_ENTRY_SUPPLY_AUDIT",
       "type": "EXECUTION_UNIT",
-      "status": "PENDING_SINGLE_USE_FRESH_EXACT_F1V16_MATCHED_MODERN_STANDING_ENTRY_SUPPLY_EXECUTION",
+      "status": "COMPLETE_EXACT_F1V16_MATCHED_ENTRY_QUERY_PRESENT_DOWNSTREAM_ZERO_SOURCE_FIRST_REVIEW_NEXT",
       "evidence_class": "DEVELOPMENT_STATIC_AUDIT",
       "new_mechanism": false,
       "purpose": "Execute exactly once the frozen fresh179xxx corrected F1-v16 matched standing-entry structural supply audit before any Selection target.",
       "parent_experiment_id": "PREREGISTER_FRESH_EXACT_F1V16_MATCHED_MODERN_SUBJECT_VM_STANDING_ENTRY_SUPPLY_AUDIT",
-      "source_doc": "docs/迭代/v0.452_exact_f1v16_matched_modern_standing_entry_supply预注册.md",
+      "source_doc": "docs/迭代/v0.453_exact_f1v16_matched_modern_standing_entry_supply结果.md",
       "stop_conditions": [
         "Execute only after clean v0.452 preregistration commit.",
         "Require target/source exactness, Git clean and result-root absence immediately before execution.",
@@ -26145,7 +26145,7 @@
       "protocol": {
         "simulation_runs": 0,
         "simulation_step_calls": 0,
-        "formal_supply_execution_count": 0,
+        "formal_supply_execution_count": 1,
         "target_path": "studies/d1z_subject_vm_exact_f1v16_matched_modern_standing_entry_supply_v1/target.json",
         "target_identity": "b5dc7c9190ce61c097ad3e7d110b0b1a6c3d6c5c46755be90a65e7ce96c4b0d5",
         "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_exact_f1v16_matched_modern_standing_entry_supply_v1",
@@ -26169,13 +26169,121 @@
         "physical_matched_lineages": 4096,
         "fitness_or_selection_parent_choice": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "source_commit": "e9460805",
+        "preexecution_target_exact": true,
+        "preexecution_source_identity_exact": true,
+        "preexecution_git_clean": true,
+        "preexecution_result_root_absent": true,
+        "all_sources_all_generations_executed": true,
+        "generation_counts": {
+          "1": {
+            "downstream_positive": 0,
+            "edge_lt8": 0,
+            "joint_positive": 0,
+            "query_positive": 22
+          },
+          "2": {
+            "downstream_positive": 0,
+            "edge_lt8": 2,
+            "joint_positive": 0,
+            "query_positive": 51
+          },
+          "3": {
+            "downstream_positive": 0,
+            "edge_lt8": 3,
+            "joint_positive": 0,
+            "query_positive": 78
+          }
+        },
+        "final_generation_counts": {
+          "downstream_positive": 0,
+          "joint_positive": 0,
+          "query_positive": 78
+        },
+        "mate_structure_exact_copy_count": 2048,
+        "topology_mutation_totals": {
+          "edge_parameter_mutations": 2969,
+          "edge_routing_mutations": 2968,
+          "inherited_births": 6144,
+          "mutated_births": 4568,
+          "neutralized_edges": 3,
+          "node_input_mutations": 2969,
+          "node_modulation_mutations": 2946,
+          "node_trace_mutations": 2947
+        },
+        "feedback_ingress_mutation_totals": {
+          "gate_mutations": 1998,
+          "inherited_births": 6144,
+          "mutated_births": 3104,
+          "port_mutations": 3035
+        },
+        "feedback_plasticity_mutation_totals": {
+          "disabled_carriers": 4,
+          "edge_eligibility_mutations": 2322,
+          "inherited_births": 6144,
+          "mutated_births": 3508,
+          "node_eligibility_mutations": 2343
+        },
+        "modern_query_supply_observed": true,
+        "downstream_supply_observed": false,
+        "joint_supply_observed": false,
+        "selection_entry_structural_supply_qualified": false,
+        "result_path": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_exact_f1v16_matched_modern_standing_entry_supply_v1/result.json",
+        "result_canonical_sha256": "541dbbd4cba9bbb6468367059a6f6c4167ad8286525c9b6e1e1a2fab1374a5b3",
+        "result_file_sha256": "0bcd9ee31e1e99b0e6e78f9fefd431d840b4b40e3ff8f99920d8db4c5110823a",
+        "result_summary_path": "studies/d1z_subject_vm_exact_f1v16_matched_modern_standing_entry_supply_v1/result_summary.json",
+        "result_summary_sha256": "6f69630d1359842fb2c3cf02621cc0d4212276568d7a7485507deb04155c1f86",
+        "result_summary_file_sha256": "8c3296434f718fad6fa5d88c1f344af7f00eccf56c0ac69b3ba5154c6bfaf787",
+        "pool_widening": false,
+        "horizon_extension": false,
+        "generation4_authorized": false,
+        "next_p0": "REVIEW_EXACT_F1V16_MATCHED_STANDING_ENTRY_ZERO_DOWNSTREAM_SOURCE_FIRST"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-PREREGISTRATION",
+        "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-RESULT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Exact F1-v16 matched-entry fresh179xxx audit completed once: 6144 donor mutation births, 2048 independent final structures, query 22→51→78, downstream 0→0→0, joint 0→0→0; 2048/2048 mate copies exact. Selection/V7 HOLD; zero-Sim downstream source-first review next.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_EXACT_F1V16_MATCHED_STANDING_ENTRY_ZERO_DOWNSTREAM_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_EXACT_F1V16_MATCHED_STANDING_ENTRY_ZERO_DOWNSTREAM_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIM_EXACT_MATCHED_ENTRY_ZERO_DOWNSTREAM_ATTRIBUTION",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Explain why exact F1-v16 matched standing entry restores query supply but yields zero downstream conjunction across 2048 independent final donor structures, without new supply or Selection.",
+      "parent_experiment_id": "EXECUTE_FRESH_EXACT_F1V16_MATCHED_MODERN_SUBJECT_VM_STANDING_ENTRY_SUPPLY_AUDIT",
+      "source_doc": "docs/迭代/v0.453_exact_f1v16_matched_modern_standing_entry_supply结果.md",
+      "stop_conditions": [
+        "Simulation and Simulation.step remain zero; no fresh source or mutation supply.",
+        "Reuse only frozen 178xxx/179xxx result identities and deterministic source semantics.",
+        "Compare reader/locus/fact/future structural axes and generic mutation/development composition; do not merge the two panels into one prevalence estimate.",
+        "No pool widening, generation4, rate tuning, source-specific/correlated mutation, recombination, latent ownership, Selection or V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
+        "v0450_final_independent_structures": 4096,
+        "v0450_final_downstream_positive": 2,
+        "v0453_final_independent_structures": 2048,
+        "v0453_final_query_positive": 78,
+        "v0453_final_downstream_positive": 0,
+        "v0453_final_joint_positive": 0,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-PREREGISTRATION"
+        "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-RESULT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending single-use corrected matched-entry execution.",
+      "result_summary": "Pending zero-Simulation frozen-result downstream-axis attribution; no new supply or Selection.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
