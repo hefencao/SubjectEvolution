@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PANEL",
+  "active_experiment_id": "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PANEL",
   "next_experiment_ids": [
-    "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PANEL"
+    "REVIEW_SOURCE_RECALL_MATCH_TREATED_OWNER_RELATION_EXPOSURE_AFTER_CONDITIONAL_MEDIATION_PANEL"
   ],
   "experiments": [
     {
@@ -22961,12 +22961,12 @@
     {
       "id": "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PANEL",
       "type": "EXECUTION_UNIT",
-      "status": "PENDING_CLEAN_PREREG_COMMIT_STATIC_PRECONDITIONED_NATURAL_MEDIATION_EXECUTION",
+      "status": "COMPLETE_ALL_PAIRS_CENSORED_NO_TREATED_OWNER_SOURCE_RECALL_MATCH_EXPOSURE",
       "evidence_class": "DEVELOPMENT_CONDITIONAL_PAIRED_CAUSAL_OBSERVATION",
       "new_mechanism": false,
-      "purpose": "Execute the exact frozen v0.421 12-pair conditional ordinary-world panel once, write raw arms only, then assess all completed raw pairs independently with the frozen designated-locus taxonomy.",
+      "purpose": "Record the exact frozen v0.421 conditional panel: all 12 fresh world pairs completed, but every pair was censored before the designated causal root because the treated owner never received any nonzero source-recall match bit. Review owner-local relation exposure source-first before any rerun or mechanism change.",
       "parent_experiment_id": "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PANEL",
-      "source_doc": "docs/迭代/v0.421_source_recall_match_static_preconditioned_natural_mediation资格预注册.md",
+      "source_doc": "docs/迭代/v0.422_source_recall_match_static_preconditioned_natural_mediation结果.md",
       "stop_conditions": [
         "Run only from a clean commit containing the exact v0.421 target and source identities.",
         "Use exactly the three frozen structures, 162201..162212 worlds, 512 ticks and intact/treated-owner match-cut arms; no replacement, widening or horizon extension.",
@@ -22975,9 +22975,9 @@
         "No population prevalence, fitness/Selection V7, source-specific learner, correlated motif or latent ownership claim follows automatically."
       ],
       "protocol": {
-        "simulation_runs": 0,
-        "simulation_step_calls": 0,
-        "formal_arm_execution_count": 0,
+        "simulation_runs": 24,
+        "simulation_step_calls": 12288,
+        "formal_arm_execution_count": 24,
         "target_path": "studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/natural_target.json",
         "target_identity": "da384460ee1127bfc19e286ef223944f9dda14bcf47e7f8b2ee7a3947ed5aa1a",
         "pair_count": 12,
@@ -22992,13 +22992,56 @@
         ],
         "independent_raw_only_assessment": true,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "source_commit": "9f213eb8",
+        "preexecution_target_exact": true,
+        "preexecution_source_identity_exact": true,
+        "preexecution_result_root_absent": true,
+        "runner_exit_code": 0,
+        "final_pair_count": 12,
+        "partial_pair_count": 0,
+        "arm_report_count": 24,
+        "panel_report_path": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1_panel/panel_report.json",
+        "panel_canonical_sha256": "2396586ddc1e88c442709326f42b49a96d4d052fd00be7640f6de995f3826206",
+        "panel_report_file_sha256": "6f05f1f1964ea7bff011e97ccc338837fe7dfe45e09604475d80c09ffdd7d5c4",
+        "raw_arm_manifest_set_sha256": "863d39cae3fc69d3380bc2faf671086397dfd52747ae4b2148147615cb920faf",
+        "result_summary_path": "studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/natural_result_summary.json",
+        "result_summary_sha256": "5ace55bd32edcfb1fe4b2af6834cff745ababd9be5e8720e4b92c6df57febc44",
+        "result_summary_file_sha256": "92a926fecc553ece4c2e2724abab760bcf1786f045f3be106b74c5d2b3398a3e",
+        "frozen_assessment": {
+          "exact_designated_reader_due_exposure_pair_count": 0,
+          "designated_eligibility_causal_pair_count": 0,
+          "designated_locus_write_divergence_pair_count": 0,
+          "strict_later_graph_readback_pair_count": 0,
+          "strict_later_output_readback_pair_count": 0,
+          "status_counts": {
+            "CENSOR_NO_EXACT_DESIGNATED_READER_DUE_MATCH": 12
+          }
+        },
+        "posthoc_treated_owner_diagnostic": {
+          "treated_activation_records": 17046,
+          "treated_any_match_nonzero_records": 0,
+          "designated_reader_port_nonzero_records": 0,
+          "designated_reader_due_records": 10053,
+          "ordinary_feedback_write_records": 2666,
+          "designated_locus_learned_changed_records": 872,
+          "all_worlds_have_objective_events": true,
+          "all_worlds_have_selected_recall": true
+        },
+        "later_learning_readback_failure_established": false,
+        "treated_owner_relation_exposure_absent": true,
+        "no_rerun_or_horizon_extension": true,
+        "source_recall_specific_learner_admitted": false,
+        "correlated_motif_mutation_admitted": false,
+        "latent_ownership_admitted": false,
+        "next_p0": "REVIEW_SOURCE_RECALL_MATCH_TREATED_OWNER_RELATION_EXPOSURE_AFTER_CONDITIONAL_MEDIATION_PANEL"
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-PREREGISTRATION"
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-PANEL"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending clean v0.421 preregistration commit; zero formal world arms executed.",
+      "result_summary": "12/12 pairs and 24/24 arms completed. All 12 are CENSOR_NO_EXACT_DESIGNATED_READER_DUE_MATCH. Raw-only posthoc shows 17,046 treated activation records, 10,053 designated-reader-due records, 2,666 ordinary feedback-write records and 872 designated-locus learned-change records, but zero nonzero source-recall match bits on the treated owner. Later Learning/readback stages are not failures because the causal root was absent.",
       "development_seeds": [
         162201,
         162202,
@@ -23013,6 +23056,49 @@
         162211,
         162212
       ],
+      "next_experiment_ids": [
+        "REVIEW_SOURCE_RECALL_MATCH_TREATED_OWNER_RELATION_EXPOSURE_AFTER_CONDITIONAL_MEDIATION_PANEL"
+      ]
+    },
+    {
+      "id": "REVIEW_SOURCE_RECALL_MATCH_TREATED_OWNER_RELATION_EXPOSURE_AFTER_CONDITIONAL_MEDIATION_PANEL",
+      "type": "CONTRACT_REVIEW",
+      "status": "PENDING_ZERO_SIM_TREATED_OWNER_RELATION_EXPOSURE_SOURCE_FIRST_REVIEW",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Use frozen raw and current source only to separate treated-owner ObjectiveItem source-event supply, Shared Recall selection and owner-local source↔recall identity overlap after the fully censored conditional mediation panel. Do not rerun worlds or add a mechanism.",
+      "parent_experiment_id": "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PANEL",
+      "source_doc": "docs/迭代/v0.422_source_recall_match_static_preconditioned_natural_mediation结果.md",
+      "stop_conditions": [
+        "Zero Simulation / zero Simulation.step source-first review only.",
+        "Do not rerun, extend 512-tick horizon, replace structure/world, or inject a match event.",
+        "Separate owner-local ObjectiveItem source-event supply from Shared Recall selection and equality overlap.",
+        "Do not infer learner/readback failure from a panel censored before its causal root.",
+        "No source-specific wiring/learner, correlated motif, latent ownership, Selection V7 or catalytic qualification."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_target_created": false,
+        "shared_runtime_change": false,
+        "frozen_panel_pair_count": 12,
+        "frozen_panel_all_censored_before_causal_root": true,
+        "treated_owner_any_match_nonzero_records": 0,
+        "treated_owner_designated_reader_due_records": 10053,
+        "treated_owner_ordinary_feedback_write_records": 2666,
+        "owner_local_objective_source_supply_review_required": true,
+        "owner_local_shared_recall_selection_review_required": true,
+        "owner_local_identity_overlap_review_required": true,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-PANEL",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation source-first/frozen-raw owner-local relation exposure review. No new world run or mechanism is authorized.",
+      "development_seeds": [],
       "next_experiment_ids": []
     }
   ]

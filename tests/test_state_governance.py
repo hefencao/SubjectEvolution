@@ -6523,9 +6523,8 @@ def test_v0421_static_preconditioned_natural_mediation_target_is_frozen_before_w
     file_sha="713cdd6cca9a2c4772c664041aaa00445aa0838cfcfe22ef02bec446a3fcba1a"
     worlds=list(range(162201,162213))
 
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[execute]
-    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==execute
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]!=rid
+    assert execute in experiments
     x=experiments[rid]; pr=x["protocol"]
     assert x["status"]=="PREREGISTRATION_COMPLETE_TARGET_FROZEN_EXECUTION_SEPARATE_SINGLE_USE_UNIT" and x["new_mechanism"] is False
     assert x["source_doc"]==source and x["next_experiment_ids"]==[execute]
@@ -6554,8 +6553,10 @@ def test_v0421_static_preconditioned_natural_mediation_target_is_frozen_before_w
     assert t["designated_locus_observer"]["node_and_edge_loci_supported"] is True and t["designated_locus_observer"]["record_learned_state_excluding_designated_locus_hash"] is True
     assert t["assessment"]["no_prevalence_or_effect_threshold"] is True and len(t["assessment"]["statuses"])==8
     assert len(t["source_identity"])==14
+    import subprocess
     for item in t["source_identity"]:
-        assert hashlib.sha256((ROOT/item["path"]).read_bytes()).hexdigest()==item["sha256"]
+        frozen=subprocess.check_output(["git","show",f"9f213eb8:{item['path']}"],cwd=ROOT)
+        assert hashlib.sha256(frozen).hexdigest()==item["sha256"]
 
     ev=evidence[evid]; de=decisions[dec]
     assert ev["status"]=="TARGET_FROZEN_ZERO_FORMAL_WORLD_EXECUTION_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PENDING"
@@ -6565,14 +6566,77 @@ def test_v0421_static_preconditioned_natural_mediation_target_is_frozen_before_w
     assert de["status"]=="STATIC_PRECONDITIONED_NATURAL_MEDIATION_TARGET_FROZEN_EXECUTION_SEPARATE_NO_SELECTION_V7" and de["next_p0"]==execute
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
 
-    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
-    by={item["id"]:item for item in issue["competing_explanations"]}
-    assert issue["status"]=="ACTIVE_SOURCE_RECALL_STATIC_PRECONDITIONED_NATURAL_MEDIATION_TARGET_FROZEN_EXECUTION_NEXT" and issue["next_experiment_ids"]==[execute]
-    assert by["HYP-SUBNNR0-B-OWNER"]["status"]=="EXISTING_READER_WRITER_FUTURE_READBACK_OWNERS_ADEQUATE_CONDITIONAL_MEDIATION_EXECUTION_NEXT"
-    assert by["HYP-SUBNNR0-D-SELECTION"]["status"]=="SELECTION_HOLD_CONDITIONAL_MEDIATION_NOT_PREVALENCE_OR_ENRICHMENT"
     nxt=experiments[execute]
-    assert nxt["status"]=="PENDING_CLEAN_PREREG_COMMIT_STATIC_PRECONDITIONED_NATURAL_MEDIATION_EXECUTION"
-    assert nxt["protocol"]["simulation_runs"]==nxt["protocol"]["simulation_step_calls"]==nxt["protocol"]["formal_arm_execution_count"]==0
+    assert nxt["status"]=="COMPLETE_ALL_PAIRS_CENSORED_NO_TREATED_OWNER_SOURCE_RECALL_MATCH_EXPOSURE"
+    assert nxt["protocol"]["formal_arm_execution_count"]==24 and nxt["protocol"]["simulation_step_calls"]==12288
     assert (ROOT/source).is_file()
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
-    assert sum(1 for _ in status.splitlines())<160 and "v0.421" in status and "12,288" in status
+    assert sum(1 for _ in status.splitlines())<160
+
+
+
+def test_v0422_conditional_mediation_panel_censors_before_causal_root_and_reviews_owner_local_exposure() -> None:
+    import hashlib
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PANEL"
+    review="REVIEW_SOURCE_RECALL_MATCH_TREATED_OWNER_RELATION_EXPOSURE_AFTER_CONDITIONAL_MEDIATION_PANEL"
+    source="docs/迭代/v0.422_source_recall_match_static_preconditioned_natural_mediation结果.md"
+    evid="EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-PANEL"
+    dec="DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-PANEL"
+    summary="studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/natural_result_summary.json"
+
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[review]
+    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==review
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="COMPLETE_ALL_PAIRS_CENSORED_NO_TREATED_OWNER_SOURCE_RECALL_MATCH_EXPOSURE" and x["new_mechanism"] is False
+    assert pr["simulation_runs"]==24 and pr["simulation_step_calls"]==12288 and pr["formal_arm_execution_count"]==24
+    assert pr["source_commit"]=="9f213eb8" and pr["preexecution_target_exact"] is pr["preexecution_source_identity_exact"] is pr["preexecution_result_root_absent"] is True
+    assert pr["runner_exit_code"]==0 and pr["final_pair_count"]==12 and pr["partial_pair_count"]==0 and pr["arm_report_count"]==24
+    assert pr["panel_canonical_sha256"]=="2396586ddc1e88c442709326f42b49a96d4d052fd00be7640f6de995f3826206"
+    assert pr["panel_report_file_sha256"]=="6f05f1f1964ea7bff011e97ccc338837fe7dfe45e09604475d80c09ffdd7d5c4"
+    assert pr["raw_arm_manifest_set_sha256"]=="863d39cae3fc69d3380bc2faf671086397dfd52747ae4b2148147615cb920faf"
+    frozen=pr["frozen_assessment"]
+    assert frozen=={"exact_designated_reader_due_exposure_pair_count":0,"designated_eligibility_causal_pair_count":0,"designated_locus_write_divergence_pair_count":0,"strict_later_graph_readback_pair_count":0,"strict_later_output_readback_pair_count":0,"status_counts":{"CENSOR_NO_EXACT_DESIGNATED_READER_DUE_MATCH":12}}
+    post=pr["posthoc_treated_owner_diagnostic"]
+    assert post["treated_activation_records"]==17046 and post["treated_any_match_nonzero_records"]==0 and post["designated_reader_port_nonzero_records"]==0
+    assert post["designated_reader_due_records"]==10053 and post["ordinary_feedback_write_records"]==2666 and post["designated_locus_learned_changed_records"]==872
+    assert post["all_worlds_have_objective_events"] is post["all_worlds_have_selected_recall"] is True
+    assert pr["later_learning_readback_failure_established"] is False and pr["treated_owner_relation_exposure_absent"] is True
+    assert pr["no_rerun_or_horizon_extension"] is True
+    assert pr["source_recall_specific_learner_admitted"] is pr["correlated_motif_mutation_admitted"] is pr["latent_ownership_admitted"] is pr["selection_qualification"] is pr["V7_authorized"] is False
+
+    sm=_json(summary)
+    assert sm["summary_sha256"]=="5ace55bd32edcfb1fe4b2af6834cff745ababd9be5e8720e4b92c6df57febc44"
+    assert hashlib.sha256((ROOT/summary).read_bytes()).hexdigest()=="92a926fecc553ece4c2e2724abab760bcf1786f045f3be106b74c5d2b3398a3e"
+    assert sm["frozen_assessment"]["status_counts"]=={"CENSOR_NO_EXACT_DESIGNATED_READER_DUE_MATCH":12}
+    assert sm["posthoc_treated_owner_diagnostic"]["total_treated_any_match_nonzero_records"]==0
+
+    ev=evidence[evid]; de=decisions[dec]
+    assert ev["status"]=="ALL_PAIRS_CENSORED_TREATED_OWNER_MATCH_RELATION_EXPOSURE_ABSENT_LEARNING_READBACK_UNEVALUATED"
+    assert ev["simulation_runs"]==24 and ev["simulation_step_calls"]==12288 and ev["formal_arm_execution_count"]==24
+    assert ev["findings"]["treated_any_match_nonzero_records"]==0 and ev["findings"]["designated_reader_due_records"]==10053
+    assert ev["findings"]["ordinary_feedback_write_records"]==2666 and ev["findings"]["later_learning_readback_failure_established"] is False
+    assert de["status"]=="TREATED_OWNER_RELATION_EXPOSURE_ABSENT_SOURCE_FIRST_REVIEW_NEXT_NO_RERUN_OR_NEW_LEARNER" and de["next_p0"]==review
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
+    by={item["id"]:item for item in issue["competing_explanations"]}
+    assert issue["status"]=="ACTIVE_SOURCE_RECALL_TREATED_OWNER_RELATION_EXPOSURE_ABSENT_SOURCE_FIRST_REVIEW_NEXT" and issue["next_experiment_ids"]==[review]
+    assert by["HYP-SUBNNR0-A-EXPOSURE"]["status"]=="TREATED_OWNER_MATCH_BLOCK_ZERO_OWNER_LOCAL_OBJECTIVE_SOURCE_RECALL_IDENTITY_EXPOSURE_REVIEW_NEXT"
+    assert by["HYP-SUBNNR0-B-OWNER"]["status"]=="READER_WRITER_LEARNED_STATE_ACTIVE_NO_NEW_OWNER_ALL_PAIRS_CENSORED_UPSTREAM"
+    assert by["HYP-SUBNNR0-D-SELECTION"]["status"]=="SELECTION_HOLD_CONDITIONAL_PANEL_CENSORED_UPSTREAM_NO_ENRICHMENT_EVIDENCE"
+    for proposal_id in ("MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION","MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"):
+        proposal=next(item for item in hypotheses["mechanism_proposals"] if item["id"]==proposal_id)
+        assert proposal["status"]=="HYPOTHESIS_ONLY" and proposal["next_experiment_id"] is None
+    nxt=experiments[review]
+    assert nxt["status"]=="PENDING_ZERO_SIM_TREATED_OWNER_RELATION_EXPOSURE_SOURCE_FIRST_REVIEW"
+    assert nxt["protocol"]["simulation_runs"]==nxt["protocol"]["simulation_step_calls"]==0 and nxt["protocol"]["shared_runtime_change"] is False
+    assert (ROOT/source).is_file() and (ROOT/"docs/results/SUBJECT_NN_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION.md").is_file()
+    status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+    assert sum(1 for _ in status.splitlines())<160 and "v0.422" in status and "17,046" in status and "2,666" in status

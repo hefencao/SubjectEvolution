@@ -9387,6 +9387,56 @@
         "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-CAUSAL-WRITER-FUTURE-READBACK-REVIEW"
       ],
       "claim_boundary": "Preregistration only. Conditional mediation target is frozen; no formal world arm, realized source-recall Learning/readback, population prevalence, fitness, Selection/V7 or new mechanism is established."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-PANEL",
+      "experiment_id": "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PANEL",
+      "evidence_class": "DEVELOPMENT_CONDITIONAL_PAIRED_CAUSAL_OBSERVATION",
+      "status": "ALL_PAIRS_CENSORED_TREATED_OWNER_MATCH_RELATION_EXPOSURE_ABSENT_LEARNING_READBACK_UNEVALUATED",
+      "source_doc": "docs/迭代/v0.422_source_recall_match_static_preconditioned_natural_mediation结果.md",
+      "simulation_runs": 24,
+      "simulation_step_calls": 12288,
+      "formal_arm_execution_count": 24,
+      "target_identity": "da384460ee1127bfc19e286ef223944f9dda14bcf47e7f8b2ee7a3947ed5aa1a",
+      "source_commit": "9f213eb8",
+      "panel_canonical_sha256": "2396586ddc1e88c442709326f42b49a96d4d052fd00be7640f6de995f3826206",
+      "panel_report_file_sha256": "6f05f1f1964ea7bff011e97ccc338837fe7dfe45e09604475d80c09ffdd7d5c4",
+      "raw_arm_manifest_set_sha256": "863d39cae3fc69d3380bc2faf671086397dfd52747ae4b2148147615cb920faf",
+      "result_summary_sha256": "5ace55bd32edcfb1fe4b2af6834cff745ababd9be5e8720e4b92c6df57febc44",
+      "result_summary_file_sha256": "92a926fecc553ece4c2e2724abab760bcf1786f045f3be106b74c5d2b3398a3e",
+      "findings": {
+        "pair_count": 12,
+        "arm_count": 24,
+        "partial_pair_count": 0,
+        "exact_designated_reader_due_exposure_pairs": 0,
+        "designated_eligibility_causal_pairs": 0,
+        "designated_locus_write_divergence_pairs": 0,
+        "strict_later_graph_readback_pairs": 0,
+        "strict_later_output_readback_pairs": 0,
+        "status_counts": {
+          "CENSOR_NO_EXACT_DESIGNATED_READER_DUE_MATCH": 12
+        },
+        "treated_activation_records": 17046,
+        "treated_any_match_nonzero_records": 0,
+        "designated_reader_due_records": 10053,
+        "ordinary_feedback_write_records": 2666,
+        "designated_locus_learned_changed_records": 872,
+        "all_worlds_have_objective_events": true,
+        "all_worlds_have_selected_recall": true,
+        "later_learning_readback_failure_established": false
+      },
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1_panel",
+      "artifacts": [
+        "docs/迭代/v0.422_source_recall_match_static_preconditioned_natural_mediation结果.md",
+        "docs/results/SUBJECT_NN_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION.md",
+        "studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/natural_result_summary.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1_panel/panel_report.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-SCREEN-RESULT"
+      ],
+      "claim_boundary": "Conditional fresh-world result only. All pairs censor before the preregistered causal root because treated-owner match exposure is absent; downstream Learning/readback is unevaluated, not failed. Does not establish population prevalence, mutation/fitness/Selection or need for a new mechanism."
     }
   ]
 }

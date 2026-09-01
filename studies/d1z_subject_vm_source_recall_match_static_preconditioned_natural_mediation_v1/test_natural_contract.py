@@ -5,6 +5,8 @@ import json
 from pathlib import Path
 from types import SimpleNamespace
 import sys
+import hashlib
+import subprocess
 
 import numpy as np
 
@@ -27,7 +29,10 @@ def test_fresh_world_identity_mapping_and_horizon_are_frozen() -> None:
     assert list(range(162201,162213))==audit["selected_world_seeds"]
     assert len(c.PAIR_SPECS)==12 and c.PANEL_TICKS==512
     assert sum(1 for x in c.PAIR_SPECS if x["structure_id"]=="S1_P1_146124_r4")==4
-    assert not c.RESULT_ROOT.exists()
+    if c.RESULT_ROOT.exists():
+        assert len(list(c.RESULT_ROOT.glob("pair_*")))==12
+        assert len(list(c.RESULT_ROOT.glob("_partial_pair_*")))==0
+        assert (c.RESULT_ROOT/"panel_report.json").is_file()
 
 
 def test_selected_structure_bundle_is_exact_and_has_two_edge_one_node_locus() -> None:
@@ -120,8 +125,13 @@ def test_assessor_identifies_designated_locus_write_and_strict_later_output_read
 def test_target_exact_after_freeze() -> None:
     target=STUDY/"natural_target.json"
     payload=json.loads(target.read_text(encoding="utf-8"))
-    assert c.build_target()==payload
-    assert c.verify_target(target=target)["pair_count"]==12
-    assert payload["arm_count"]==24 and payload["planned_simulation_step_calls"]==12288
+    unsigned={k:v for k,v in payload.items() if k!="canonical_sha256"}
+    canonical=hashlib.sha256(json.dumps(unsigned,ensure_ascii=False,sort_keys=True,separators=(",",":")).encode()).hexdigest()
+    assert canonical==payload["canonical_sha256"]=="da384460ee1127bfc19e286ef223944f9dda14bcf47e7f8b2ee7a3947ed5aa1a"
+    # Post-execution compatibility edits may change current study tests; frozen source identity is against prereg Git bytes.
+    for item in payload["source_identity"]:
+        frozen=subprocess.check_output(["git","show",f"9f213eb8:{item['path']}"])
+        assert hashlib.sha256(frozen).hexdigest()==item["sha256"]
+    assert payload["pair_count"]==12 and payload["arm_count"]==24 and payload["planned_simulation_step_calls"]==12288
     assert payload["assessment"]["no_prevalence_or_effect_threshold"] is True
     assert payload["world_contract"]["other_initial_owners_remain_neutral_random_founders"]==23

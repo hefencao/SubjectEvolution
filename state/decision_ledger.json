@@ -4297,6 +4297,18 @@
         "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-SCREEN-RESULT"
       ],
       "next_p0": "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-PANEL",
+      "experiment_id": "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PANEL",
+      "status": "TREATED_OWNER_RELATION_EXPOSURE_ABSENT_SOURCE_FIRST_REVIEW_NEXT_NO_RERUN_OR_NEW_LEARNER",
+      "source_doc": "docs/迭代/v0.422_source_recall_match_static_preconditioned_natural_mediation结果.md",
+      "decision": "Accept the exact v0.421 formal panel without rescue: 12/12 pairs completed and all 12 censor before the designated causal root because the treated owner has zero nonzero source-recall match bits across 17,046 treated activations despite 10,053 designated-reader-due records. S2/S3 show ordinary writer and designated learned-state updates, and all worlds have Objective events plus selected recall globally, so do not label generic learner/readback or global recall as failed. Next perform zero-Simulation source-first/frozen-raw review of owner-local ObjectiveItem source supply, Shared Recall selection and identity overlap. No rerun/horizon extension/replacement, new learner/owner, correlated motif, latent ownership, Selection or V7.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-PANEL",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-PREREGISTRATION"
+      ],
+      "next_p0": "REVIEW_SOURCE_RECALL_MATCH_TREATED_OWNER_RELATION_EXPOSURE_AFTER_CONDITIONAL_MEDIATION_PANEL"
     }
   ]
 }
