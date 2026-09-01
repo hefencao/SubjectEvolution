@@ -8962,6 +8962,71 @@
         "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-NATURAL-USE-PANEL"
       ],
       "claim_boundary": "Preregistration only. No static supply result, natural timing result, realized Learning, mutation search, fitness, Selection/V7, positive affordance value, correlated motif admission or latent ownership admission."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-RESULT",
+      "experiment_id": "EXECUTE_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT",
+      "evidence_class": "DEVELOPMENT_STATIC_AUDIT",
+      "status": "PRIMARY_CAUSAL_WRITER_COAFFORDANCE_REPEATS_SPARSE_POLICY_SIDECAR_NOT_REPEATED",
+      "source_doc": "docs/迭代/v0.417_source_recall_match_static_causal_writer_coaffordance资格结果.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal_static_execution_count": 1,
+      "target_identity": "3d3ce4cf17d57f1ff6cce8cee42aeec9ec83bb9b6c5b37f005bf031d559c8332",
+      "source_commit": "a3505d5c",
+      "result_canonical_sha256": "15e3182e2d592f23ce7affe9c9602452ac7f6d517868d934317c1b0624c23f8e",
+      "result_file_sha256": "adf7a6ff0a25bfc485622cd18ec23c76118d10587c2a72a4e9d82e74fe3d3a66",
+      "result_summary_sha256": "70f6c17ba87c0fd11ab48db1a863b495c0c845818276c82ce5ffc9ff4ca8f68a",
+      "result_summary_file_sha256": "9191a3fdd30a705969870378d766d37d961a7d679e6f6a6bd67eae89b9c658be",
+      "mechanical_execution": {
+        "direct_cli_import_failure_before_result": true,
+        "direct_cli_failure_created_result_root": false,
+        "scientific_static_execution_count": 1,
+        "simulation_runs": 0,
+        "simulation_step_calls": 0
+      },
+      "findings": {
+        "total_fixed_structures": 1536,
+        "P1": {
+          "structures": 768,
+          "match_reader_rows": 79,
+          "relation_conditionable_rows": 31,
+          "fact_modulation_rows": 98,
+          "primary": 6,
+          "primary_unique": 6,
+          "policy_sidecar": 1,
+          "policy_sidecar_unique": 1
+        },
+        "P2": {
+          "structures": 768,
+          "match_reader_rows": 72,
+          "relation_conditionable_rows": 19,
+          "fact_modulation_rows": 107,
+          "primary": 1,
+          "primary_unique": 1,
+          "policy_sidecar": 0,
+          "policy_sidecar_unique": 0
+        },
+        "both_panels_primary_nonzero": true,
+        "both_panels_policy_sidecar_nonzero": false,
+        "hard_structural_composition_impossibility_supported": false,
+        "primary_supply_abundant_established": false,
+        "future_learned_state_policy_readback_established": false,
+        "correlated_motif_mutation_needed": false,
+        "latent_ownership_needed": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.417_source_recall_match_static_causal_writer_coaffordance资格结果.md",
+        "docs/results/SUBJECT_NN_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE.md",
+        "studies/d1z_subject_vm_source_recall_match_static_causal_writer_coaffordance_v1/result_summary.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_source_recall_match_static_causal_writer_coaffordance_v1/result.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-ACTIVE-USE-WRITER-COEXPOSURE-REVIEW"
+      ],
+      "claim_boundary": "Development-grade fresh zero-Simulation structural supply only. It establishes repeated but sparse primary causal writer co-affordance, not natural timing/exposure, realized Learning, future policy readback, mutation enrichment, fitness, Selection/V7 or mechanism necessity.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_source_recall_match_static_causal_writer_coaffordance_v1"
     }
   ]
 }

@@ -1,0 +1,43 @@
+{
+  "schema": "se-subject-vm-source-recall-match-static-causal-writer-coaffordance-summary-v1",
+  "study_id": "SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-AUDIT",
+  "source_commit": "a3505d5c",
+  "target_identity": "3d3ce4cf17d57f1ff6cce8cee42aeec9ec83bb9b6c5b37f005bf031d559c8332",
+  "target_file_sha256": "e2aba14b424b9b6ee28b1a3d87c95ea402b13cc87d6719a7d0eb9ccea281b02a",
+  "result_canonical_sha256": "15e3182e2d592f23ce7affe9c9602452ac7f6d517868d934317c1b0624c23f8e",
+  "result_file_sha256": "adf7a6ff0a25bfc485622cd18ec23c76118d10587c2a72a4e9d82e74fe3d3a66",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "direct_cli_import_failure_before_result_root": true,
+  "direct_cli_failure_scientific_execution_count": 0,
+  "import_isolated_exact_source_execution_count": 1,
+  "panels": {
+    "P1": {
+      "seed_count": 32,
+      "structure_count": 768,
+      "match_reader_row_count": 79,
+      "relation_conditionable_row_count": 31,
+      "fact_causal_modulation_row_count": 98,
+      "static_causal_writer_coaffordance_count": 6,
+      "static_causal_writer_unique_structure_count": 6,
+      "static_causal_policy_writer_coaffordance_count": 1,
+      "static_causal_policy_writer_unique_structure_count": 1
+    },
+    "P2": {
+      "seed_count": 32,
+      "structure_count": 768,
+      "match_reader_row_count": 72,
+      "relation_conditionable_row_count": 19,
+      "fact_causal_modulation_row_count": 107,
+      "static_causal_writer_coaffordance_count": 1,
+      "static_causal_writer_unique_structure_count": 1,
+      "static_causal_policy_writer_coaffordance_count": 0,
+      "static_causal_policy_writer_unique_structure_count": 0
+    }
+  },
+  "both_panels_have_primary_supply": true,
+  "both_panels_have_policy_sidecar_supply": false,
+  "selection_qualification": false,
+  "V7_authorized": false,
+  "summary_sha256": "70f6c17ba87c0fd11ab48db1a863b495c0c845818276c82ce5ffc9ff4ca8f68a"
+}

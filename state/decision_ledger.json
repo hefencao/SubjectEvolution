@@ -4235,6 +4235,19 @@
         "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-ACTIVE-USE-WRITER-COEXPOSURE-REVIEW"
       ],
       "next_p0": "EXECUTE_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-RESULT",
+      "experiment_id": "EXECUTE_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT",
+      "status": "PRIMARY_CAUSAL_WRITER_SUPPLY_REPEATED_SPARSE_FUTURE_READBACK_SOURCE_REVIEW_NEXT_NO_NEW_MECHANISM",
+      "source_doc": "docs/迭代/v0.417_source_recall_match_static_causal_writer_coaffordance资格结果.md",
+      "decision": "Accept the frozen v0.416 zero-Simulation result without threshold rescue: strict causal writer co-affordance is nonzero in both fresh panels (P1 6/768, P2 1/768), so hard reader/writer structural-composition impossibility is not supported. Supply is sparse and the historical same-tick policy sidecar does not repeat (1/768, 0/768), but that sidecar is not equivalent to future learned-state readback. Before any natural rerun or mutation mechanism, review existing learned node/edge delta, delayed/recurrent/retained graph and ordinary policy semantics for future readback reachability. Keep correlated motif, latent ownership, Selection and V7 HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-RESULT",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-ACTIVE-USE-WRITER-COEXPOSURE-REVIEW"
+      ],
+      "next_p0": "REVIEW_SOURCE_RECALL_MATCH_CAUSAL_WRITER_FUTURE_READBACK_REACHABILITY_AFTER_STATIC_AUDIT"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT",
+  "active_experiment_id": "EXECUTE_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT",
   "next_experiment_ids": [
-    "EXECUTE_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT"
+    "REVIEW_SOURCE_RECALL_MATCH_CAUSAL_WRITER_FUTURE_READBACK_REACHABILITY_AFTER_STATIC_AUDIT"
   ],
   "experiments": [
     {
@@ -22106,12 +22106,12 @@
     {
       "id": "EXECUTE_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT",
       "type": "EXECUTION_UNIT",
-      "status": "PENDING_CLEAN_PREREG_COMMIT_ZERO_SIM_STATIC_AUDIT_EXECUTION",
+      "status": "COMPLETE_ZERO_SIM_PRIMARY_CAUSAL_WRITER_SUPPLY_REPEATED_SPARSE_POLICY_SIDECAR_NOT_REPEATED",
       "evidence_class": "DEVELOPMENT_STATIC_AUDIT",
       "new_mechanism": false,
-      "purpose": "Execute the frozen v0.416 structural-only candidate pools exactly once and record all fixed-candidate static causal writer co-affordance counts without Simulation or pool rescue.",
+      "purpose": "Record the exact frozen v0.416 structural-only audit: primary source-recall causal writer co-affordance appears in both fresh mutation-off panels but sparsely, while the stricter same-tick policy-reachability sidecar does not repeat.",
       "parent_experiment_id": "PREREGISTER_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT",
-      "source_doc": "docs/迭代/v0.416_source_recall_match_static_causal_writer_coaffordance资格预注册.md",
+      "source_doc": "docs/迭代/v0.417_source_recall_match_static_causal_writer_coaffordance资格结果.md",
       "stop_conditions": [
         "Execute only from a clean commit containing the exact v0.416 target and source identities.",
         "Simulation runs and Simulation.step calls remain zero.",
@@ -22122,7 +22122,7 @@
       "protocol": {
         "simulation_runs": 0,
         "simulation_step_calls": 0,
-        "formal_static_execution_count": 0,
+        "formal_static_execution_count": 1,
         "target_path": "studies/d1z_subject_vm_source_recall_match_static_causal_writer_coaffordance_v1/target.json",
         "target_identity": "3d3ce4cf17d57f1ff6cce8cee42aeec9ec83bb9b6c5b37f005bf031d559c8332",
         "target_file_sha256": "e2aba14b424b9b6ee28b1a3d87c95ea402b13cc87d6719a7d0eb9ccea281b02a",
@@ -22202,13 +22202,176 @@
         "birth_mutation_enabled": false,
         "runner_scientific_assessment": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "source_commit": "a3505d5c",
+        "preexecution_target_exact": true,
+        "preexecution_source_identity_exact": true,
+        "preexecution_result_root_absent": true,
+        "direct_cli_import_failure_before_candidate_loop": true,
+        "direct_cli_import_failure_created_result_root": false,
+        "direct_cli_failure_scientific_execution_count": 0,
+        "import_isolated_exact_frozen_source_execution_count": 1,
+        "runner_exit_code": 0,
+        "result_path": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_source_recall_match_static_causal_writer_coaffordance_v1/result.json",
+        "result_canonical_sha256": "15e3182e2d592f23ce7affe9c9602452ac7f6d517868d934317c1b0624c23f8e",
+        "result_file_sha256": "adf7a6ff0a25bfc485622cd18ec23c76118d10587c2a72a4e9d82e74fe3d3a66",
+        "result_summary_path": "studies/d1z_subject_vm_source_recall_match_static_causal_writer_coaffordance_v1/result_summary.json",
+        "result_summary_sha256": "70f6c17ba87c0fd11ab48db1a863b495c0c845818276c82ce5ffc9ff4ca8f68a",
+        "result_summary_file_sha256": "9191a3fdd30a705969870378d766d37d961a7d679e6f6a6bd67eae89b9c658be",
+        "panel_results": {
+          "P1": {
+            "structure_count": 768,
+            "match_reader_row_count": 79,
+            "relation_conditionable_row_count": 31,
+            "fact_causal_modulation_row_count": 98,
+            "primary_count": 6,
+            "primary_unique": 6,
+            "policy_sidecar_count": 1,
+            "policy_sidecar_unique": 1
+          },
+          "P2": {
+            "structure_count": 768,
+            "match_reader_row_count": 72,
+            "relation_conditionable_row_count": 19,
+            "fact_causal_modulation_row_count": 107,
+            "primary_count": 1,
+            "primary_unique": 1,
+            "policy_sidecar_count": 0,
+            "policy_sidecar_unique": 0
+          }
+        },
+        "both_panels_have_primary_supply": true,
+        "both_panels_have_policy_sidecar_supply": false,
+        "primary_supply_repeated_but_sparse": true,
+        "hard_structural_composition_impossibility_supported": false,
+        "same_tick_policy_sidecar_is_future_readback_definition": false,
+        "correlated_motif_mutation_admitted": false,
+        "latent_ownership_admitted": false,
+        "next_p0": "REVIEW_SOURCE_RECALL_MATCH_CAUSAL_WRITER_FUTURE_READBACK_REACHABILITY_AFTER_STATIC_AUDIT"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-RESULT",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-ACTIVE-USE-WRITER-COEXPOSURE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "All 1536 frozen structures were audited once with zero Simulation. Strict primary causal writer co-affordance repeats across fresh panels but is sparse: P1 6/768 unique, P2 1/768 unique. The stricter same-tick policy-reachability sidecar is P1 1/768 and P2 0/768. This rejects hard composition impossibility but does not establish abundant supply or future learned-state policy readback. No mutation/Selection/V7 mechanism is admitted.",
+      "development_seeds": [
+        138101,
+        138102,
+        138103,
+        138104,
+        138105,
+        138106,
+        138107,
+        138108,
+        138109,
+        138110,
+        138111,
+        138112,
+        138113,
+        138114,
+        138115,
+        138116,
+        138117,
+        138118,
+        138119,
+        138120,
+        138121,
+        138122,
+        138123,
+        138124,
+        138125,
+        138126,
+        138127,
+        138128,
+        138129,
+        138130,
+        138131,
+        138132,
+        138133,
+        138134,
+        138135,
+        138136,
+        138137,
+        138138,
+        138139,
+        138140,
+        138141,
+        138142,
+        138143,
+        138144,
+        138145,
+        138146,
+        138147,
+        138148,
+        138149,
+        138150,
+        138151,
+        138152,
+        138153,
+        138154,
+        138155,
+        138156,
+        138157,
+        138158,
+        138159,
+        138160,
+        138161,
+        138162,
+        138163,
+        138164
+      ],
+      "next_experiment_ids": [
+        "REVIEW_SOURCE_RECALL_MATCH_CAUSAL_WRITER_FUTURE_READBACK_REACHABILITY_AFTER_STATIC_AUDIT"
+      ]
+    },
+    {
+      "id": "REVIEW_SOURCE_RECALL_MATCH_CAUSAL_WRITER_FUTURE_READBACK_REACHABILITY_AFTER_STATIC_AUDIT",
+      "type": "CONTRACT_REVIEW",
+      "status": "PENDING_ZERO_SIM_FUTURE_READBACK_REACHABILITY_SOURCE_FIRST_REVIEW",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Audit whether existing delayed/recurrent/retained graph paths make primary-positive relation-conditionable mutable loci capable of future learned-state readback into ordinary policy or graph computation, without equating historical same-tick sampled-policy ancestry with future readback.",
+      "parent_experiment_id": "EXECUTE_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT",
+      "source_doc": "docs/迭代/v0.417_source_recall_match_static_causal_writer_coaffordance资格结果.md",
+      "stop_conditions": [
+        "Zero-Simulation source-first review only; do not rerun, expand or reassess the frozen 138xxx static result.",
+        "Do not treat the v0.416 same-tick policy sidecar as the definition of future learned-state readback.",
+        "Do not add a source-recall learner, reserved wiring, correlated motif mutation, latent ownership or Selection V7.",
+        "Separate current-match-to-eligible-locus causality from later learned-parameter-to-future-graph/policy reachability.",
+        "If an existing path is sufficient, prefer a later exposure/identifiability study over a new mechanism."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_target_created": false,
+        "shared_runtime_change": false,
+        "frozen_primary_supply": {
+          "P1": "6/768",
+          "P2": "1/768"
+        },
+        "frozen_same_tick_policy_sidecar_supply": {
+          "P1": "1/768",
+          "P2": "0/768"
+        },
+        "review_surfaces": [
+          "learned node bias delta future activation semantics",
+          "learned edge forward-gate delta future transmission semantics",
+          "delay/recurrent graph paths",
+          "retained node state",
+          "ordinary policy output reachability",
+          "strict-later readback evidence/contracts"
+        ],
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-PREREGISTRATION"
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-RESULT",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending clean preregistration commit; no formal static candidate supply has been read or written.",
+      "result_summary": "Pending zero-Simulation source review; no new target or mechanism is authorized.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
