@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_PRODUCTION_F1_NGLK_ECOLOGICAL_BRIDGE_OPPORTUNITY_AUDIT",
+  "active_experiment_id": "EXECUTE_PRODUCTION_F1_NGLK_ECOLOGICAL_BRIDGE_OPPORTUNITY_AUDIT",
   "next_experiment_ids": [
-    "EXECUTE_PRODUCTION_F1_NGLK_ECOLOGICAL_BRIDGE_OPPORTUNITY_AUDIT"
+    "REVIEW_PRODUCTION_F1_ECOLOGICAL_BRIDGE_ZERO_PARAMETER_SUFFICIENCY_HEREDITARY_ORGANIZATION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -27099,12 +27099,12 @@
     {
       "id": "EXECUTE_PRODUCTION_F1_NGLK_ECOLOGICAL_BRIDGE_OPPORTUNITY_AUDIT",
       "type": "EXECUTION_UNIT",
-      "status": "PENDING_SINGLE_USE_FRESH_181XXX_PRODUCTION_ECOLOGICAL_BRIDGE_OPPORTUNITY_EXECUTION",
+      "status": "COMPLETE_PRODUCTION_ECOLOGICAL_BRIDGE_OPPORTUNITY_ZERO_JOINT_PARAMETER_SUFFICIENCY_REVIEW_NEXT",
       "evidence_class": "DEVELOPMENT_STATIC_AUDIT",
       "new_mechanism": false,
       "purpose": "Execute exactly once the frozen 37,698-birth production ecological bridge-opportunity audit over the complete consumed 180xxx physical standing distribution using fresh181xxx child identities.",
       "parent_experiment_id": "PREREGISTER_PRODUCTION_F1_NGLK_ECOLOGICAL_BRIDGE_OPPORTUNITY_AUDIT",
-      "source_doc": "docs/迭代/v0.463_production_f1_nglk_ecological_bridge_opportunity预注册.md",
+      "source_doc": "docs/迭代/v0.464_production_f1_nglk_ecological_bridge_zero_supply结果.md",
       "stop_conditions": [
         "Execute only after the clean v0.463 preregistration commit.",
         "Require target/source exactness, Git clean and single-use result-root absence immediately before execution.",
@@ -27115,7 +27115,7 @@
       "protocol": {
         "simulation_runs": 0,
         "simulation_step_calls": 0,
-        "formal_supply_execution_count": 0,
+        "formal_supply_execution_count": 1,
         "target_path": "studies/d1z_subject_vm_production_f1_nglk_ecological_bridge_opportunity_v1/target.json",
         "target_identity": "fb6dae0974278fa8134ea4be0aefb65932ddac7e5234f985906012ee2cf68f2d",
         "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_production_f1_nglk_ecological_bridge_opportunity_v1",
@@ -27142,13 +27142,124 @@
         "total_fixed_ecological_birth_opportunities": 37698,
         "fitness_or_selection_parent_choice": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "source_commit": "35333b53",
+        "preexecution_target_exact": true,
+        "preexecution_source_identity_exact": true,
+        "preexecution_git_clean": true,
+        "preexecution_result_root_absent": true,
+        "all_fixed_opportunities_executed": true,
+        "birth_counts": {
+          "de_novo_joint": 0,
+          "downstream": 164,
+          "joint": 0,
+          "query": 1752
+        },
+        "sources_with_joint_birth": 0,
+        "initial_physical_lineages": {
+          "downstream": 18,
+          "joint": 0,
+          "query": 188
+        },
+        "final_physical_lineages": {
+          "downstream": 18,
+          "joint": 0,
+          "query": 192
+        },
+        "transition_counts": {
+          "q0d0j0->q0d0j0": 35781,
+          "q0d0j0->q1d0j0": 5,
+          "q0d1j0->q0d1j0": 164,
+          "q1d0j0->q0d0j0": 1,
+          "q1d0j0->q1d0j0": 1747
+        },
+        "topology_mutation_totals": {
+          "edge_parameter_mutations": 245,
+          "edge_routing_mutations": 251,
+          "inherited_births": 37698,
+          "mutated_births": 373,
+          "neutralized_edges": 2,
+          "node_input_mutations": 238,
+          "node_modulation_mutations": 260,
+          "node_operator_mutations": 242,
+          "node_phase_mutations": 246,
+          "node_trace_mutations": 247
+        },
+        "feedback_ingress_mutation_totals": {
+          "gate_mutations": 169,
+          "inherited_births": 37698,
+          "mutated_births": 253,
+          "port_mutations": 242
+        },
+        "feedback_plasticity_mutation_totals": {
+          "disabled_carriers": 2,
+          "edge_eligibility_mutations": 191,
+          "inherited_births": 37698,
+          "mutated_births": 265,
+          "node_eligibility_mutations": 170
+        },
+        "NGLK_totals": {
+          "empty_expressed_births": 0,
+          "enabled_births": 37698,
+          "linked_host_births": 37698
+        },
+        "ecological_bridge_joint_observed": false,
+        "selectable_supply_qualified": false,
+        "budget_extension_authorized": false,
+        "rate_tuning_authorized": false,
+        "third_same_class_supply_round_authorized": false,
+        "result_path": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_production_f1_nglk_ecological_bridge_opportunity_v1/result.json",
+        "result_canonical_sha256": "4de27133bc4c25bb02afa2e693d188911ab963a486859a630a888df9d797b04a",
+        "result_file_sha256": "5293a64937729d527f50d4d6306e2a6dffb978629a7c5ed1aac7526124d3440f",
+        "result_summary_path": "studies/d1z_subject_vm_production_f1_nglk_ecological_bridge_opportunity_v1/result_summary.json",
+        "result_summary_sha256": "379464789274a641b6ad7c0fa273f7cc500d846e534e9a8b5daa5b2a2d45b743",
+        "result_summary_file_sha256": "f64e1947140d1021a2d0979c2752f843365e328e9b8a452181bdd6ed429b5ad7",
+        "next_p0": "REVIEW_PRODUCTION_F1_ECOLOGICAL_BRIDGE_ZERO_PARAMETER_SUFFICIENCY_HEREDITARY_ORGANIZATION_SOURCE_FIRST"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ECOLOGICAL-BRIDGE-OPPORTUNITY-PREREGISTRATION",
+        "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ECOLOGICAL-BRIDGE-OPPORTUNITY-RESULT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Fresh181xxx single-use production ecological bridge audit executed all 37,698 frozen births. Query-bearing child observations=1,752 and downstream-bearing=164, but joint/de-novo-joint=0/0 in all 8 sources; final 4096 physical lineages remain query/downstream/joint=192/18/0. Mutation owners are active at expected p=0.01 scale (topology mutated births=373, trace=247, modulation=260; NGLK linked 37,698/37,698). All 164 downstream descendants preserve downstream without ever gaining query. Selectable supply is not qualified; no budget/rate rescue or third supply round. Zero-Simulation parameter-sufficiency/general hereditary-organization review next.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_PRODUCTION_F1_ECOLOGICAL_BRIDGE_ZERO_PARAMETER_SUFFICIENCY_HEREDITARY_ORGANIZATION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_PRODUCTION_F1_ECOLOGICAL_BRIDGE_ZERO_PARAMETER_SUFFICIENCY_HEREDITARY_ORGANIZATION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIM_PARAMETER_SUFFICIENCY_GENERIC_HEREDITARY_ORGANIZATION_REVIEW",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Explain why production p=0.01 ecological inheritance preserves query/downstream classes but fails to bridge them over a target-scale opportunity mass, and compare the cost/identifiability of parameter-only exploration versus general hereditary organization before admitting any new mechanism.",
+      "parent_experiment_id": "EXECUTE_PRODUCTION_F1_NGLK_ECOLOGICAL_BRIDGE_OPPORTUNITY_AUDIT",
+      "source_doc": "docs/迭代/v0.464_production_f1_nglk_ecological_bridge_zero_supply结果.md",
+      "stop_conditions": [
+        "Zero Simulation/world/fitness/Selection and no fresh supply.",
+        "No third same-class ecological supply round, no budget extension, and no direct tuning of 0.01/0.65 after the zero result.",
+        "Quantify parameter sufficiency and preservation/exploration cost before proposing a rate change.",
+        "Compare only role-neutral generic hereditary organization/recombination hypotheses; do not design around port20/query/source labels.",
+        "No runtime mechanism is admitted by this review itself; Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
+        "frozen_results_only": true,
+        "parameter_cost_review_required": true,
+        "generic_hereditary_organization_review_required": true,
+        "new_runtime_mechanism_admitted": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ECOLOGICAL-BRIDGE-OPPORTUNITY-PREREGISTRATION"
+        "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ECOLOGICAL-BRIDGE-OPPORTUNITY-RESULT",
+        "EVID-SUBJECT-NN-PRODUCTION-F1-GENERIC-TRACE-ALLELE-FACT-BUNDLE-IDENTIFIABILITY-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending single-use execution after clean preregistration commit. Fresh181xxx ecological mutation supply remains unread.",
+      "result_summary": "Pending zero-Simulation source-first review. The current parameter regime has a target-scale bridge negative with healthy mutation activity; no repair direction is admitted yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

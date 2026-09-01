@@ -4768,6 +4768,18 @@
         "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ZERO-JOINT-SOURCE-FIRST-REVIEW"
       ],
       "next_p0": "PREREGISTER_PRODUCTION_F1_NGLK_ECOLOGICAL_BRIDGE_OPPORTUNITY_AUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-PRODUCTION-F1-NGLK-ECOLOGICAL-BRIDGE-OPPORTUNITY-RESULT",
+      "experiment_id": "EXECUTE_PRODUCTION_F1_NGLK_ECOLOGICAL_BRIDGE_OPPORTUNITY_AUDIT",
+      "status": "HOLD_SELECTION_STOP_SAME_CLASS_SUPPLY_ROUNDS_REVIEW_PARAMETER_SUFFICIENCY_AND_GENERIC_HEREDITY",
+      "source_doc": "docs/迭代/v0.464_production_f1_nglk_ecological_bridge_zero_supply结果.md",
+      "decision": "Accept the complete 37,698-birth production ecological bridge audit as a target-scale supply negative with healthy p=0.01 mutation and NGLK activity. Do not enlarge the budget, add another ecological round, tune rates, target query coordinates, or run Selection: those would be result-driven rescue while the current parameter regime is demonstrably opportunity-limited for bridge assembly. Next perform a zero-Simulation review that quantifies parameter-only cost and compares generic hereditary organization/recombination options before any mechanism admission.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ECOLOGICAL-BRIDGE-OPPORTUNITY-RESULT",
+        "EVID-SUBJECT-NN-PRODUCTION-F1-GENERIC-TRACE-ALLELE-FACT-BUNDLE-IDENTIFIABILITY-REVIEW"
+      ],
+      "next_p0": "REVIEW_PRODUCTION_F1_ECOLOGICAL_BRIDGE_ZERO_PARAMETER_SUFFICIENCY_HEREDITARY_ORGANIZATION_SOURCE_FIRST"
     }
   ]
 }

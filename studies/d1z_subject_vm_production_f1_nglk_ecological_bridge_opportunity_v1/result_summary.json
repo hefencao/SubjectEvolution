@@ -1,0 +1,80 @@
+{
+  "NGLK_totals": {
+    "empty_expressed_births": 0,
+    "enabled_births": 37698,
+    "linked_host_births": 37698
+  },
+  "birth_counts": {
+    "de_novo_joint": 0,
+    "downstream": 164,
+    "joint": 0,
+    "query": 1752
+  },
+  "feedback_ingress_mutation_totals": {
+    "gate_mutations": 169,
+    "inherited_births": 37698,
+    "mutated_births": 253,
+    "port_mutations": 242
+  },
+  "feedback_plasticity_mutation_totals": {
+    "disabled_carriers": 2,
+    "edge_eligibility_mutations": 191,
+    "inherited_births": 37698,
+    "mutated_births": 265,
+    "node_eligibility_mutations": 170
+  },
+  "final_physical_lineages": {
+    "downstream": 18,
+    "joint": 0,
+    "query": 192
+  },
+  "fitness_or_selection_parent_choice": false,
+  "initial_physical_lineages": {
+    "downstream": 18,
+    "joint": 0,
+    "query": 188
+  },
+  "interpretation": {
+    "V7_authorized": false,
+    "all_downstream_descendant_observations_preserved_without_query_gain": true,
+    "budget_or_rate_extension_authorized": false,
+    "downstream_de_novo_gain_observed": false,
+    "ecological_bridge_joint_observed": false,
+    "mutation_owner_activity_healthy": true,
+    "next_gate": "source-first parameter-sufficiency / general hereditary-organization review; no third same-class supply round",
+    "query_de_novo_gain_count": 5,
+    "query_loss_count": 1,
+    "selection_qualification": false,
+    "selection_supply_qualified": false
+  },
+  "result_canonical_sha256": "4de27133bc4c25bb02afa2e693d188911ab963a486859a630a888df9d797b04a",
+  "result_file_sha256": "5293a64937729d527f50d4d6306e2a6dffb978629a7c5ed1aac7526124d3440f",
+  "schema": "se-subject-vm-production-f1-nglk-ecological-bridge-opportunity-result-summary-v1",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_count": 8,
+  "sources_with_joint_birth": 0,
+  "study_id": "SUBJECT-NN-PRODUCTION-F1-NGLK-ECOLOGICAL-BRIDGE-OPPORTUNITY-V1",
+  "summary_sha256": "379464789274a641b6ad7c0fa273f7cc500d846e534e9a8b5daa5b2a2d45b743",
+  "target_identity": "fb6dae0974278fa8134ea4be0aefb65932ddac7e5234f985906012ee2cf68f2d",
+  "topology_mutation_totals": {
+    "edge_parameter_mutations": 245,
+    "edge_routing_mutations": 251,
+    "inherited_births": 37698,
+    "mutated_births": 373,
+    "neutralized_edges": 2,
+    "node_input_mutations": 238,
+    "node_modulation_mutations": 260,
+    "node_operator_mutations": 242,
+    "node_phase_mutations": 246,
+    "node_trace_mutations": 247
+  },
+  "total_fixed_ecological_birth_opportunities": 37698,
+  "transition_counts": {
+    "q0d0j0->q0d0j0": 35781,
+    "q0d0j0->q1d0j0": 5,
+    "q0d1j0->q0d1j0": 164,
+    "q1d0j0->q0d0j0": 1,
+    "q1d0j0->q1d0j0": 1747
+  }
+}
