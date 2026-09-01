@@ -4475,6 +4475,18 @@
         "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-STANDING-THREE-GENERATION-NEUTRAL-LINEAGE-ACCUMULATION-PREREGISTRATION"
       ],
       "next_p0": "REVIEW_THREE_GENERATION_NEUTRAL_STANDING_FIRST_JOINT_STRUCTURAL_ACCUMULATION_ATTRIBUTION"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-THREE-GENERATION-NEUTRAL-STANDING-FIRST-JOINT-STRUCTURAL-ACCUMULATION-REVIEW",
+      "experiment_id": "REVIEW_THREE_GENERATION_NEUTRAL_STANDING_FIRST_JOINT_STRUCTURAL_ACCUMULATION_ATTRIBUTION",
+      "status": "MULTIBIRTH_REACHABILITY_RETAINED_SERIAL_ACCUMULATION_NECESSITY_UNESTABLISHED_FOUNDER_RESET_COUNTERFACTUAL_NEXT",
+      "source_doc": "docs/迭代/v0.437_three_generation_neutral_standing_first_joint_structural_accumulation_source-first审查.md",
+      "decision": "Retain v0.436 multibirth reachability but do not claim that generation1 structurally constructed a necessary part of either final joint. In both formal positives the observed missing classifier axes are closed by generation2 changes and no generation1 change directly overlaps the final core. Preregister a frozen-panel same-g2-identity inherited-vs-founder-reset counterfactual before any Selection or mechanism change.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-THREE-GENERATION-NEUTRAL-STANDING-FIRST-JOINT-STRUCTURAL-ACCUMULATION-REVIEW",
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-STANDING-THREE-GENERATION-NEUTRAL-LINEAGE-ACCUMULATION-RESULT"
+      ],
+      "next_p0": "PREREGISTER_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL"
     }
   ]
 }

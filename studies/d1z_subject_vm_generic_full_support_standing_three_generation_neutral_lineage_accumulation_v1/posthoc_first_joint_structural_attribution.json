@@ -1,0 +1,1474 @@
+{
+  "claim_boundary": "Deterministic posthoc structural attribution of the two formal generation-2 positives only. Direct final-core overlap is descriptive, not a causal ablation. No fresh supply, Selection, or new mutation mechanism.",
+  "findings": {
+    "P1_g1_persisted_unchanged_into_g2": 2,
+    "P1_generation1_changes": 2,
+    "P2_g1_persisted_unchanged_into_g2": 21,
+    "P2_generation1_changes": 22,
+    "additional_birth_opportunity_explanation_remains_open": true,
+    "both_formal_lineages_hash_exact": true,
+    "generation1_direct_final_core_overlap_count": 0,
+    "generation2_closes_observed_missing_axes_in_both": true,
+    "serial_accumulation_causal_necessity_established": false
+  },
+  "formal_hash_exact_count": 2,
+  "formal_positive_lineage_count": 2,
+  "fresh_supply_runs": 0,
+  "records": [
+    {
+      "final_joint_core": {
+        "active_fact_modulation_nodes": [
+          3
+        ],
+        "eligible_edge_loci": [
+          6
+        ],
+        "future_output_nodes": [
+          10
+        ],
+        "query_writer_nodes": [
+          0
+        ],
+        "reader_nodes": [
+          8
+        ]
+      },
+      "formal_hashes": [
+        "4510b5ccc0837197ae315866bd5c777fed17a337d42e0861effbae6cc06b31dc",
+        "4a102f080e57eea29f3ad8418c7e1d3cad3b3bb1255015355c93c1785a4d11cb",
+        "a58d8f03045aa97ec3598af3dc0b1226a055eec95efd4d2c8e056a90f73cd78c",
+        "81e027f3647f3e64b2e962f44efb29f06e7e5a5eee67c67deca724dd75cc65a2"
+      ],
+      "formal_hashes_exact": true,
+      "founder_row": 1,
+      "founder_seed": 170115,
+      "founder_to_g1_changes": [
+        {
+          "after": -0.029308518394827843,
+          "array": "edge_eligibility_gate",
+          "before": 0.0,
+          "index": [
+            8
+          ]
+        },
+        {
+          "after": 1,
+          "array": "plasticity_flags",
+          "before": 0,
+          "index": [
+            8
+          ]
+        }
+      ],
+      "g1_change_count": 2,
+      "g1_changes_altered_again_in_g2": [],
+      "g1_changes_persist_unchanged_into_g2": [
+        {
+          "after": -0.029308518394827843,
+          "array": "edge_eligibility_gate",
+          "before": 0.0,
+          "g2": -0.029308518394827843,
+          "index": [
+            8
+          ]
+        },
+        {
+          "after": 1,
+          "array": "plasticity_flags",
+          "before": 0,
+          "g2": 1,
+          "index": [
+            8
+          ]
+        }
+      ],
+      "g1_direct_final_core_overlap_changes": [],
+      "g1_direct_final_core_overlap_identified": false,
+      "g1_to_g2_changes": [
+        {
+          "after": true,
+          "array": "node_expressed",
+          "before": false,
+          "index": [
+            2
+          ]
+        },
+        {
+          "after": 1,
+          "array": "node_operator_id",
+          "before": 0,
+          "index": [
+            10
+          ]
+        },
+        {
+          "after": 1,
+          "array": "node_activation_phase",
+          "before": 3,
+          "index": [
+            0
+          ]
+        },
+        {
+          "after": 2,
+          "array": "node_activation_phase",
+          "before": 0,
+          "index": [
+            2
+          ]
+        },
+        {
+          "after": 104,
+          "array": "node_input_port",
+          "before": 376,
+          "index": [
+            3
+          ]
+        },
+        {
+          "after": 0.9832453727722168,
+          "array": "node_input_gate",
+          "before": 0.7803755402565002,
+          "index": [
+            3
+          ]
+        },
+        {
+          "after": 4,
+          "array": "node_output_port",
+          "before": -1,
+          "index": [
+            10
+          ]
+        },
+        {
+          "after": -0.27576300501823425,
+          "array": "node_output_gate",
+          "before": 0.0,
+          "index": [
+            10
+          ]
+        },
+        {
+          "after": -0.15690317749977112,
+          "array": "node_modulation_gate",
+          "before": 0.0,
+          "index": [
+            14
+          ]
+        },
+        {
+          "after": true,
+          "array": "edge_expressed",
+          "before": false,
+          "index": [
+            12
+          ]
+        },
+        {
+          "after": 7,
+          "array": "edge_source",
+          "before": 14,
+          "index": [
+            2
+          ]
+        },
+        {
+          "after": 0,
+          "array": "edge_source",
+          "before": -1,
+          "index": [
+            12
+          ]
+        },
+        {
+          "after": 8,
+          "array": "edge_target",
+          "before": 7,
+          "index": [
+            2
+          ]
+        },
+        {
+          "after": 3,
+          "array": "edge_target",
+          "before": -1,
+          "index": [
+            12
+          ]
+        },
+        {
+          "after": -0.6920921802520752,
+          "array": "edge_forward_gate",
+          "before": -0.3918633759021759,
+          "index": [
+            1
+          ]
+        },
+        {
+          "after": 0.22622458636760712,
+          "array": "edge_forward_gate",
+          "before": 0.0,
+          "index": [
+            12
+          ]
+        },
+        {
+          "after": 0,
+          "array": "edge_delay",
+          "before": 1,
+          "index": [
+            2
+          ]
+        },
+        {
+          "after": 1,
+          "array": "edge_delay",
+          "before": 0,
+          "index": [
+            12
+          ]
+        },
+        {
+          "after": 2.0,
+          "array": "edge_bandwidth",
+          "before": 3.531047821044922,
+          "index": [
+            1
+          ]
+        },
+        {
+          "after": 1.0,
+          "array": "edge_bandwidth",
+          "before": 0.0,
+          "index": [
+            12
+          ]
+        },
+        {
+          "after": 1,
+          "array": "edge_phase_mask",
+          "before": 0,
+          "index": [
+            12
+          ]
+        },
+        {
+          "after": -0.4195345342159271,
+          "array": "edge_eligibility_gate",
+          "before": 0.0,
+          "index": [
+            1
+          ]
+        },
+        {
+          "after": 1,
+          "array": "plasticity_flags",
+          "before": 0,
+          "index": [
+            1
+          ]
+        }
+      ],
+      "g2_axis_closing_changes": [
+        {
+          "after": 4,
+          "array": "node_output_port",
+          "before": -1,
+          "index": [
+            10
+          ]
+        },
+        {
+          "after": -0.27576300501823425,
+          "array": "node_output_gate",
+          "before": 0.0,
+          "index": [
+            10
+          ]
+        }
+      ],
+      "g2_to_g3_changes": [
+        {
+          "after": 6,
+          "array": "node_feedback_port",
+          "before": -1,
+          "index": [
+            7
+          ]
+        },
+        {
+          "after": -1,
+          "array": "node_feedback_port",
+          "before": 12,
+          "index": [
+            10
+          ]
+        },
+        {
+          "after": -0.29052677750587463,
+          "array": "node_feedback_gate",
+          "before": 0.0,
+          "index": [
+            7
+          ]
+        },
+        {
+          "after": 0.0,
+          "array": "node_feedback_gate",
+          "before": 0.43042856454849243,
+          "index": [
+            10
+          ]
+        },
+        {
+          "after": -0.2011590301990509,
+          "array": "node_eligibility_gate",
+          "before": 0.0,
+          "index": [
+            14
+          ]
+        },
+        {
+          "after": 1,
+          "array": "node_plasticity_flags",
+          "before": 0,
+          "index": [
+            14
+          ]
+        }
+      ],
+      "generation_owner_mutation": [
+        {
+          "feedback_ingress": 0,
+          "feedback_plasticity": 1,
+          "topology": 0
+        },
+        {
+          "feedback_ingress": 1,
+          "feedback_plasticity": 1,
+          "topology": 1
+        },
+        {
+          "feedback_ingress": 1,
+          "feedback_plasticity": 1,
+          "topology": 0
+        }
+      ],
+      "panel": "P1",
+      "replay_hashes": [
+        "4510b5ccc0837197ae315866bd5c777fed17a337d42e0861effbae6cc06b31dc",
+        "4a102f080e57eea29f3ad8418c7e1d3cad3b3bb1255015355c93c1785a4d11cb",
+        "a58d8f03045aa97ec3598af3dc0b1226a055eec95efd4d2c8e056a90f73cd78c",
+        "81e027f3647f3e64b2e962f44efb29f06e7e5a5eee67c67deca724dd75cc65a2"
+      ],
+      "stage_details": [
+        {
+          "active_fact_modulation_nodes": [
+            3
+          ],
+          "axes": {
+            "downstream": false,
+            "fact": true,
+            "future": false,
+            "joint": false,
+            "locus": true,
+            "query": true,
+            "reader": true
+          },
+          "edge_loci": [
+            6
+          ],
+          "future_edge_loci": [],
+          "future_node_loci": [],
+          "match_reader_nodes": [
+            8
+          ],
+          "node_loci": [],
+          "ordinary_output_nodes": [],
+          "query_writer_nodes": [
+            0
+          ],
+          "raw_fact_causal_nodes": [
+            3,
+            10
+          ],
+          "structural_sha256": "4510b5ccc0837197ae315866bd5c777fed17a337d42e0861effbae6cc06b31dc"
+        },
+        {
+          "active_fact_modulation_nodes": [
+            3
+          ],
+          "axes": {
+            "downstream": false,
+            "fact": true,
+            "future": false,
+            "joint": false,
+            "locus": true,
+            "query": true,
+            "reader": true
+          },
+          "edge_loci": [
+            6
+          ],
+          "future_edge_loci": [],
+          "future_node_loci": [],
+          "match_reader_nodes": [
+            8
+          ],
+          "node_loci": [],
+          "ordinary_output_nodes": [],
+          "query_writer_nodes": [
+            0
+          ],
+          "raw_fact_causal_nodes": [
+            3,
+            10
+          ],
+          "structural_sha256": "4a102f080e57eea29f3ad8418c7e1d3cad3b3bb1255015355c93c1785a4d11cb"
+        },
+        {
+          "active_fact_modulation_nodes": [
+            3
+          ],
+          "axes": {
+            "downstream": true,
+            "fact": true,
+            "future": true,
+            "joint": true,
+            "locus": true,
+            "query": true,
+            "reader": true
+          },
+          "edge_loci": [
+            6
+          ],
+          "future_edge_loci": [
+            6
+          ],
+          "future_node_loci": [],
+          "match_reader_nodes": [
+            8
+          ],
+          "node_loci": [],
+          "ordinary_output_nodes": [
+            10
+          ],
+          "query_writer_nodes": [
+            0
+          ],
+          "raw_fact_causal_nodes": [
+            3,
+            10
+          ],
+          "structural_sha256": "a58d8f03045aa97ec3598af3dc0b1226a055eec95efd4d2c8e056a90f73cd78c"
+        },
+        {
+          "active_fact_modulation_nodes": [
+            3
+          ],
+          "axes": {
+            "downstream": true,
+            "fact": true,
+            "future": true,
+            "joint": true,
+            "locus": true,
+            "query": true,
+            "reader": true
+          },
+          "edge_loci": [
+            6
+          ],
+          "future_edge_loci": [
+            6
+          ],
+          "future_node_loci": [],
+          "match_reader_nodes": [
+            8
+          ],
+          "node_loci": [],
+          "ordinary_output_nodes": [
+            10
+          ],
+          "query_writer_nodes": [
+            0
+          ],
+          "raw_fact_causal_nodes": [
+            3
+          ],
+          "structural_sha256": "81e027f3647f3e64b2e962f44efb29f06e7e5a5eee67c67deca724dd75cc65a2"
+        }
+      ]
+    },
+    {
+      "final_joint_core": {
+        "active_fact_modulation_nodes": [
+          9
+        ],
+        "future_output_nodes": [
+          14
+        ],
+        "query_writer_nodes": [
+          6
+        ],
+        "reader_and_eligible_node_loci": [
+          14
+        ]
+      },
+      "formal_hashes": [
+        "11fb334564bdd011181149fb8ae03c4a09fbc24de0a3d252680ac3a6d9b1e695",
+        "24b0f1023b808cbc293c6a3a1da0d329c27cca9c368b5baf352a3bcb971e03de",
+        "8b9c7abd3dfef2fd385cb7aa4d704631aae0166214de847b5d6637efd64d26a8",
+        "49d5521000f401ba4e7d986e89093274171ebb31d2237f3e3705fb5c698b8bf3"
+      ],
+      "formal_hashes_exact": true,
+      "founder_row": 14,
+      "founder_seed": 170141,
+      "founder_to_g1_changes": [
+        {
+          "after": false,
+          "array": "node_expressed",
+          "before": true,
+          "index": [
+            1
+          ]
+        },
+        {
+          "after": 3,
+          "array": "node_operator_id",
+          "before": 0,
+          "index": [
+            3
+          ]
+        },
+        {
+          "after": 0,
+          "array": "node_activation_phase",
+          "before": 1,
+          "index": [
+            1
+          ]
+        },
+        {
+          "after": 3,
+          "array": "node_activation_phase",
+          "before": 0,
+          "index": [
+            15
+          ]
+        },
+        {
+          "after": 0.0,
+          "array": "node_bias",
+          "before": 0.24672448635101318,
+          "index": [
+            1
+          ]
+        },
+        {
+          "after": -1,
+          "array": "node_input_port",
+          "before": 274,
+          "index": [
+            1
+          ]
+        },
+        {
+          "after": 0.0,
+          "array": "node_input_gate",
+          "before": -1.3684357404708862,
+          "index": [
+            1
+          ]
+        },
+        {
+          "after": -1,
+          "array": "node_trace_port",
+          "before": 14,
+          "index": [
+            1
+          ]
+        },
+        {
+          "after": 0.0,
+          "array": "node_trace_gate",
+          "before": 0.1791181117296219,
+          "index": [
+            1
+          ]
+        },
+        {
+          "after": false,
+          "array": "edge_expressed",
+          "before": true,
+          "index": [
+            1
+          ]
+        },
+        {
+          "after": -1,
+          "array": "edge_source",
+          "before": 15,
+          "index": [
+            1
+          ]
+        },
+        {
+          "after": 4,
+          "array": "edge_source",
+          "before": 3,
+          "index": [
+            3
+          ]
+        },
+        {
+          "after": -1,
+          "array": "edge_target",
+          "before": 6,
+          "index": [
+            1
+          ]
+        },
+        {
+          "after": 10,
+          "array": "edge_target",
+          "before": 4,
+          "index": [
+            3
+          ]
+        },
+        {
+          "after": 0.0,
+          "array": "edge_forward_gate",
+          "before": -1.5284634828567505,
+          "index": [
+            1
+          ]
+        },
+        {
+          "after": -1.1453913450241089,
+          "array": "edge_forward_gate",
+          "before": -0.817644476890564,
+          "index": [
+            3
+          ]
+        },
+        {
+          "after": 0,
+          "array": "edge_delay",
+          "before": 1,
+          "index": [
+            1
+          ]
+        },
+        {
+          "after": 0,
+          "array": "edge_delay",
+          "before": 1,
+          "index": [
+            3
+          ]
+        },
+        {
+          "after": 0.0,
+          "array": "edge_bandwidth",
+          "before": 3.3008334636688232,
+          "index": [
+            1
+          ]
+        },
+        {
+          "after": 1.3516137599945068,
+          "array": "edge_bandwidth",
+          "before": 1.483581781387329,
+          "index": [
+            3
+          ]
+        },
+        {
+          "after": 0,
+          "array": "edge_phase_mask",
+          "before": 1,
+          "index": [
+            1
+          ]
+        },
+        {
+          "after": -0.21993876993656158,
+          "array": "edge_eligibility_gate",
+          "before": -0.11939220875501633,
+          "index": [
+            4
+          ]
+        }
+      ],
+      "g1_change_count": 22,
+      "g1_changes_altered_again_in_g2": [
+        {
+          "after": -0.21993876993656158,
+          "array": "edge_eligibility_gate",
+          "before": -0.11939220875501633,
+          "g2": 0.0,
+          "index": [
+            4
+          ]
+        }
+      ],
+      "g1_changes_persist_unchanged_into_g2": [
+        {
+          "after": false,
+          "array": "node_expressed",
+          "before": true,
+          "g2": false,
+          "index": [
+            1
+          ]
+        },
+        {
+          "after": 3,
+          "array": "node_operator_id",
+          "before": 0,
+          "g2": 3,
+          "index": [
+            3
+          ]
+        },
+        {
+          "after": 0,
+          "array": "node_activation_phase",
+          "before": 1,
+          "g2": 0,
+          "index": [
+            1
+          ]
+        },
+        {
+          "after": 3,
+          "array": "node_activation_phase",
+          "before": 0,
+          "g2": 3,
+          "index": [
+            15
+          ]
+        },
+        {
+          "after": 0.0,
+          "array": "node_bias",
+          "before": 0.24672448635101318,
+          "g2": 0.0,
+          "index": [
+            1
+          ]
+        },
+        {
+          "after": -1,
+          "array": "node_input_port",
+          "before": 274,
+          "g2": -1,
+          "index": [
+            1
+          ]
+        },
+        {
+          "after": 0.0,
+          "array": "node_input_gate",
+          "before": -1.3684357404708862,
+          "g2": 0.0,
+          "index": [
+            1
+          ]
+        },
+        {
+          "after": -1,
+          "array": "node_trace_port",
+          "before": 14,
+          "g2": -1,
+          "index": [
+            1
+          ]
+        },
+        {
+          "after": 0.0,
+          "array": "node_trace_gate",
+          "before": 0.1791181117296219,
+          "g2": 0.0,
+          "index": [
+            1
+          ]
+        },
+        {
+          "after": false,
+          "array": "edge_expressed",
+          "before": true,
+          "g2": false,
+          "index": [
+            1
+          ]
+        },
+        {
+          "after": -1,
+          "array": "edge_source",
+          "before": 15,
+          "g2": -1,
+          "index": [
+            1
+          ]
+        },
+        {
+          "after": 4,
+          "array": "edge_source",
+          "before": 3,
+          "g2": 4,
+          "index": [
+            3
+          ]
+        },
+        {
+          "after": -1,
+          "array": "edge_target",
+          "before": 6,
+          "g2": -1,
+          "index": [
+            1
+          ]
+        },
+        {
+          "after": 10,
+          "array": "edge_target",
+          "before": 4,
+          "g2": 10,
+          "index": [
+            3
+          ]
+        },
+        {
+          "after": 0.0,
+          "array": "edge_forward_gate",
+          "before": -1.5284634828567505,
+          "g2": 0.0,
+          "index": [
+            1
+          ]
+        },
+        {
+          "after": -1.1453913450241089,
+          "array": "edge_forward_gate",
+          "before": -0.817644476890564,
+          "g2": -1.1453913450241089,
+          "index": [
+            3
+          ]
+        },
+        {
+          "after": 0,
+          "array": "edge_delay",
+          "before": 1,
+          "g2": 0,
+          "index": [
+            1
+          ]
+        },
+        {
+          "after": 0,
+          "array": "edge_delay",
+          "before": 1,
+          "g2": 0,
+          "index": [
+            3
+          ]
+        },
+        {
+          "after": 0.0,
+          "array": "edge_bandwidth",
+          "before": 3.3008334636688232,
+          "g2": 0.0,
+          "index": [
+            1
+          ]
+        },
+        {
+          "after": 1.3516137599945068,
+          "array": "edge_bandwidth",
+          "before": 1.483581781387329,
+          "g2": 1.3516137599945068,
+          "index": [
+            3
+          ]
+        },
+        {
+          "after": 0,
+          "array": "edge_phase_mask",
+          "before": 1,
+          "g2": 0,
+          "index": [
+            1
+          ]
+        }
+      ],
+      "g1_direct_final_core_overlap_changes": [],
+      "g1_direct_final_core_overlap_identified": false,
+      "g1_to_g2_changes": [
+        {
+          "after": false,
+          "array": "node_expressed",
+          "before": true,
+          "index": [
+            0
+          ]
+        },
+        {
+          "after": 2,
+          "array": "node_operator_id",
+          "before": 0,
+          "index": [
+            4
+          ]
+        },
+        {
+          "after": 0,
+          "array": "node_activation_phase",
+          "before": 3,
+          "index": [
+            0
+          ]
+        },
+        {
+          "after": 1,
+          "array": "node_activation_phase",
+          "before": 0,
+          "index": [
+            14
+          ]
+        },
+        {
+          "after": 0.0,
+          "array": "node_bias",
+          "before": -0.5039730668067932,
+          "index": [
+            0
+          ]
+        },
+        {
+          "after": -1,
+          "array": "node_output_port",
+          "before": 1,
+          "index": [
+            0
+          ]
+        },
+        {
+          "after": 5,
+          "array": "node_output_port",
+          "before": -1,
+          "index": [
+            14
+          ]
+        },
+        {
+          "after": 0.0,
+          "array": "node_output_gate",
+          "before": 1.3653631210327148,
+          "index": [
+            0
+          ]
+        },
+        {
+          "after": 0.26415368914604187,
+          "array": "node_output_gate",
+          "before": 0.0,
+          "index": [
+            14
+          ]
+        },
+        {
+          "after": 0.2669960856437683,
+          "array": "node_modulation_gate",
+          "before": 0.0,
+          "index": [
+            9
+          ]
+        },
+        {
+          "after": -1,
+          "array": "node_trace_port",
+          "before": 21,
+          "index": [
+            0
+          ]
+        },
+        {
+          "after": 0.0,
+          "array": "node_trace_gate",
+          "before": -1.2673035860061646,
+          "index": [
+            0
+          ]
+        },
+        {
+          "after": false,
+          "array": "edge_expressed",
+          "before": true,
+          "index": [
+            4
+          ]
+        },
+        {
+          "after": -1,
+          "array": "edge_source",
+          "before": 0,
+          "index": [
+            4
+          ]
+        },
+        {
+          "after": -1,
+          "array": "edge_target",
+          "before": 14,
+          "index": [
+            4
+          ]
+        },
+        {
+          "after": 0.0,
+          "array": "edge_forward_gate",
+          "before": 0.3069794178009033,
+          "index": [
+            4
+          ]
+        },
+        {
+          "after": 0,
+          "array": "edge_delay",
+          "before": 1,
+          "index": [
+            4
+          ]
+        },
+        {
+          "after": 0.0,
+          "array": "edge_bandwidth",
+          "before": 2.5942399501800537,
+          "index": [
+            4
+          ]
+        },
+        {
+          "after": 0,
+          "array": "edge_phase_mask",
+          "before": 1,
+          "index": [
+            4
+          ]
+        },
+        {
+          "after": -0.1662893295288086,
+          "array": "edge_eligibility_gate",
+          "before": 0.16885502636432648,
+          "index": [
+            3
+          ]
+        },
+        {
+          "after": 0.0,
+          "array": "edge_eligibility_gate",
+          "before": -0.21993876993656158,
+          "index": [
+            4
+          ]
+        },
+        {
+          "after": 0,
+          "array": "plasticity_flags",
+          "before": 1,
+          "index": [
+            4
+          ]
+        }
+      ],
+      "g2_axis_closing_changes": [
+        {
+          "after": 5,
+          "array": "node_output_port",
+          "before": -1,
+          "index": [
+            14
+          ]
+        },
+        {
+          "after": 0.26415368914604187,
+          "array": "node_output_gate",
+          "before": 0.0,
+          "index": [
+            14
+          ]
+        },
+        {
+          "after": 0.2669960856437683,
+          "array": "node_modulation_gate",
+          "before": 0.0,
+          "index": [
+            9
+          ]
+        }
+      ],
+      "g2_to_g3_changes": [
+        {
+          "after": false,
+          "array": "node_expressed",
+          "before": true,
+          "index": [
+            10
+          ]
+        },
+        {
+          "after": 2,
+          "array": "node_operator_id",
+          "before": 0,
+          "index": [
+            6
+          ]
+        },
+        {
+          "after": 0,
+          "array": "node_activation_phase",
+          "before": 3,
+          "index": [
+            10
+          ]
+        },
+        {
+          "after": 0.0,
+          "array": "node_bias",
+          "before": -0.05102439597249031,
+          "index": [
+            10
+          ]
+        },
+        {
+          "after": 0,
+          "array": "node_output_port",
+          "before": -1,
+          "index": [
+            6
+          ]
+        },
+        {
+          "after": -1,
+          "array": "node_output_port",
+          "before": 5,
+          "index": [
+            10
+          ]
+        },
+        {
+          "after": -0.24118879437446594,
+          "array": "node_output_gate",
+          "before": 0.0,
+          "index": [
+            6
+          ]
+        },
+        {
+          "after": 0.0,
+          "array": "node_output_gate",
+          "before": -0.8673622608184814,
+          "index": [
+            10
+          ]
+        },
+        {
+          "after": 0.1977311372756958,
+          "array": "node_modulation_gate",
+          "before": 0.0,
+          "index": [
+            3
+          ]
+        },
+        {
+          "after": -1,
+          "array": "node_trace_port",
+          "before": 0,
+          "index": [
+            10
+          ]
+        },
+        {
+          "after": 0.0,
+          "array": "node_trace_gate",
+          "before": -0.25542765855789185,
+          "index": [
+            10
+          ]
+        },
+        {
+          "after": false,
+          "array": "edge_expressed",
+          "before": true,
+          "index": [
+            3
+          ]
+        },
+        {
+          "after": 3,
+          "array": "edge_source",
+          "before": 6,
+          "index": [
+            2
+          ]
+        },
+        {
+          "after": -1,
+          "array": "edge_source",
+          "before": 4,
+          "index": [
+            3
+          ]
+        },
+        {
+          "after": 14,
+          "array": "edge_target",
+          "before": 4,
+          "index": [
+            2
+          ]
+        },
+        {
+          "after": -1,
+          "array": "edge_target",
+          "before": 10,
+          "index": [
+            3
+          ]
+        },
+        {
+          "after": 0.8259987235069275,
+          "array": "edge_forward_gate",
+          "before": 1.0450730323791504,
+          "index": [
+            2
+          ]
+        },
+        {
+          "after": 0.0,
+          "array": "edge_forward_gate",
+          "before": -1.1453913450241089,
+          "index": [
+            3
+          ]
+        },
+        {
+          "after": 2.0,
+          "array": "edge_bandwidth",
+          "before": 3.892317056655884,
+          "index": [
+            2
+          ]
+        },
+        {
+          "after": 0.0,
+          "array": "edge_bandwidth",
+          "before": 1.3516137599945068,
+          "index": [
+            3
+          ]
+        },
+        {
+          "after": 0,
+          "array": "edge_phase_mask",
+          "before": 1,
+          "index": [
+            3
+          ]
+        },
+        {
+          "after": 0.0,
+          "array": "edge_eligibility_gate",
+          "before": -0.1662893295288086,
+          "index": [
+            3
+          ]
+        },
+        {
+          "after": 0,
+          "array": "plasticity_flags",
+          "before": 1,
+          "index": [
+            3
+          ]
+        }
+      ],
+      "generation_owner_mutation": [
+        {
+          "feedback_ingress": 0,
+          "feedback_plasticity": 1,
+          "topology": 1
+        },
+        {
+          "feedback_ingress": 0,
+          "feedback_plasticity": 1,
+          "topology": 1
+        },
+        {
+          "feedback_ingress": 0,
+          "feedback_plasticity": 0,
+          "topology": 1
+        }
+      ],
+      "panel": "P2",
+      "replay_hashes": [
+        "11fb334564bdd011181149fb8ae03c4a09fbc24de0a3d252680ac3a6d9b1e695",
+        "24b0f1023b808cbc293c6a3a1da0d329c27cca9c368b5baf352a3bcb971e03de",
+        "8b9c7abd3dfef2fd385cb7aa4d704631aae0166214de847b5d6637efd64d26a8",
+        "49d5521000f401ba4e7d986e89093274171ebb31d2237f3e3705fb5c698b8bf3"
+      ],
+      "stage_details": [
+        {
+          "active_fact_modulation_nodes": [],
+          "axes": {
+            "downstream": false,
+            "fact": false,
+            "future": false,
+            "joint": false,
+            "locus": true,
+            "query": true,
+            "reader": true
+          },
+          "edge_loci": [],
+          "future_edge_loci": [],
+          "future_node_loci": [],
+          "match_reader_nodes": [
+            14
+          ],
+          "node_loci": [
+            14
+          ],
+          "ordinary_output_nodes": [
+            0,
+            10,
+            15
+          ],
+          "query_writer_nodes": [
+            6
+          ],
+          "raw_fact_causal_nodes": [
+            9
+          ],
+          "structural_sha256": "11fb334564bdd011181149fb8ae03c4a09fbc24de0a3d252680ac3a6d9b1e695"
+        },
+        {
+          "active_fact_modulation_nodes": [],
+          "axes": {
+            "downstream": false,
+            "fact": false,
+            "future": false,
+            "joint": false,
+            "locus": true,
+            "query": true,
+            "reader": true
+          },
+          "edge_loci": [],
+          "future_edge_loci": [],
+          "future_node_loci": [],
+          "match_reader_nodes": [
+            14
+          ],
+          "node_loci": [
+            14
+          ],
+          "ordinary_output_nodes": [
+            0,
+            10,
+            15
+          ],
+          "query_writer_nodes": [
+            6
+          ],
+          "raw_fact_causal_nodes": [
+            9
+          ],
+          "structural_sha256": "24b0f1023b808cbc293c6a3a1da0d329c27cca9c368b5baf352a3bcb971e03de"
+        },
+        {
+          "active_fact_modulation_nodes": [
+            9
+          ],
+          "axes": {
+            "downstream": true,
+            "fact": true,
+            "future": true,
+            "joint": true,
+            "locus": true,
+            "query": true,
+            "reader": true
+          },
+          "edge_loci": [],
+          "future_edge_loci": [],
+          "future_node_loci": [
+            14
+          ],
+          "match_reader_nodes": [
+            14
+          ],
+          "node_loci": [
+            14
+          ],
+          "ordinary_output_nodes": [
+            10,
+            14,
+            15
+          ],
+          "query_writer_nodes": [
+            6
+          ],
+          "raw_fact_causal_nodes": [
+            9
+          ],
+          "structural_sha256": "8b9c7abd3dfef2fd385cb7aa4d704631aae0166214de847b5d6637efd64d26a8"
+        },
+        {
+          "active_fact_modulation_nodes": [
+            9
+          ],
+          "axes": {
+            "downstream": true,
+            "fact": true,
+            "future": true,
+            "joint": true,
+            "locus": true,
+            "query": true,
+            "reader": true
+          },
+          "edge_loci": [],
+          "future_edge_loci": [],
+          "future_node_loci": [
+            14
+          ],
+          "match_reader_nodes": [
+            14
+          ],
+          "node_loci": [
+            14
+          ],
+          "ordinary_output_nodes": [
+            6,
+            14,
+            15
+          ],
+          "query_writer_nodes": [
+            6
+          ],
+          "raw_fact_causal_nodes": [
+            9
+          ],
+          "structural_sha256": "49d5521000f401ba4e7d986e89093274171ebb31d2237f3e3705fb5c698b8bf3"
+        }
+      ]
+    }
+  ],
+  "schema": "se-subject-vm-three-generation-neutral-standing-first-joint-structural-attribution-v1",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_commit": "6935e7c1",
+  "source_result_canonical_sha256": "849bf2e58fa34d9ecffa4a0d7a539630fb850c2913b94adec263698ec414d5e5",
+  "summary_sha256": "ea00315917a182eb5848c75bf628ac591b6998341b940815d9057f561f34ca36"
+}

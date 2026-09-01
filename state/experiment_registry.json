@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_FRESH_GENERIC_FULL_SUPPORT_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_AUDIT",
+  "active_experiment_id": "REVIEW_THREE_GENERATION_NEUTRAL_STANDING_FIRST_JOINT_STRUCTURAL_ACCUMULATION_ATTRIBUTION",
   "next_experiment_ids": [
-    "REVIEW_THREE_GENERATION_NEUTRAL_STANDING_FIRST_JOINT_STRUCTURAL_ACCUMULATION_ATTRIBUTION"
+    "PREREGISTER_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL"
   ],
   "experiments": [
     {
@@ -24725,12 +24725,12 @@
     {
       "id": "REVIEW_THREE_GENERATION_NEUTRAL_STANDING_FIRST_JOINT_STRUCTURAL_ACCUMULATION_ATTRIBUTION",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIM_TWO_FORMAL_POSITIVE_LINEAGE_STRUCTURAL_ACCUMULATION_ATTRIBUTION",
+      "status": "COMPLETE_ZERO_SIM_TWO_FORMAL_POSITIVES_HASH_EXACT_G1_DIRECT_FINAL_CORE_OVERLAP_ZERO_FOUNDER_RESET_COUNTERFACTUAL_NEXT",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Replay only the two formal generation-2 first-joint lineages and attribute founder→g1→g2→g3 structural changes to determine whether inherited generation-1 changes materially contribute to the final joint or are incidental drift.",
       "parent_experiment_id": "EXECUTE_FRESH_GENERIC_FULL_SUPPORT_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_AUDIT",
-      "source_doc": "docs/迭代/v0.436_generic_full_support_standing_three_generation_neutral_lineage_accumulation结果.md",
+      "source_doc": "docs/迭代/v0.437_three_generation_neutral_standing_first_joint_structural_accumulation_source-first审查.md",
       "stop_conditions": [
         "Simulation and Simulation.step remain zero.",
         "Replay only the two formal first-joint lineages; no new fresh random supply.",
@@ -24747,13 +24747,67 @@
         "structural_hash_verification_required": true,
         "counterfactual_ablation_authorized": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "formal_hash_exact_count": 2,
+        "attribution_path": "studies/d1z_subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1/posthoc_first_joint_structural_attribution.json",
+        "attribution_summary_sha256": "ea00315917a182eb5848c75bf628ac591b6998341b940815d9057f561f34ca36",
+        "attribution_file_sha256": "ab60fa0502b74ffffae24fc7da50a73bf84291bda7f435c0adf5bc269956f677",
+        "generation1_direct_final_core_overlap_count": 0,
+        "P1_generation1_change_count": 2,
+        "P2_generation1_change_count": 22,
+        "P1_g1_persisted_into_g2_count": 2,
+        "P2_g1_persisted_into_g2_count": 21,
+        "generation2_closes_observed_missing_axes_in_both": true,
+        "serial_accumulation_causal_necessity_established": false,
+        "additional_birth_opportunity_explanation_remains_open": true,
+        "next_p0": "PREREGISTER_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-STANDING-THREE-GENERATION-NEUTRAL-LINEAGE-ACCUMULATION-RESULT",
+        "EVID-SUBJECT-NN-THREE-GENERATION-NEUTRAL-STANDING-FIRST-JOINT-STRUCTURAL-ACCUMULATION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Two formal generation-2 positives replay all founder/g1/g2/g3 hashes exactly. P1 g1 has 2 persisted changes and P2 g1 has 22 changes (21 persisted), but neither lineage has a direct g1 change on the final joint core; observed missing axes close at g2. Serial accumulation necessity is therefore unestablished; paired founder-reset g2 counterfactual is next.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL"
+      ]
+    },
+    {
+      "id": "PREREGISTER_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze a posthoc mechanistic paired counterfactual on all v0.436 lineages: compare formal inherited generation-2 descendants with a reset arm that applies the same generation-2 child identity/mutation key directly to the original founder.",
+      "parent_experiment_id": "REVIEW_THREE_GENERATION_NEUTRAL_STANDING_FIRST_JOINT_STRUCTURAL_ACCUMULATION_ATTRIBUTION",
+      "source_doc": "docs/迭代/v0.437_three_generation_neutral_standing_first_joint_structural_accumulation_source-first审查.md",
+      "stop_conditions": [
+        "Preregister before executing any founder-reset counterfactual birth.",
+        "Reuse only frozen 170xxx founders and generation-2 child identities; no new random identity supply.",
+        "Formal inherited arm comes from v0.436 result and is not rerun as a new sample.",
+        "Execute reset arm for all 1536 lineages independent of known joint outcome.",
+        "No Selection/V7/new mutation mechanism/horizon extension."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
+        "counterfactual_reset_births": 1536,
+        "lineage_count": 1536,
+        "eligible_founder_lineage_count": 376,
+        "same_generation2_child_identity_across_inherited_and_reset": true,
+        "formal_inherited_arm_reused_not_resampled": true,
+        "known_outcome_posthoc_mechanistic_design": true,
+        "new_prevalence_claim": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-STANDING-THREE-GENERATION-NEUTRAL-LINEAGE-ACCUMULATION-RESULT"
+        "EVID-SUBJECT-NN-THREE-GENERATION-NEUTRAL-STANDING-FIRST-JOINT-STRUCTURAL-ACCUMULATION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending deterministic structural attribution of the two formal generation-2 first-joint lineages.",
+      "result_summary": "Pending frozen-panel founder-reset preregistration; no counterfactual birth executed.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

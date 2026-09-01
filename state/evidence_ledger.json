@@ -10081,6 +10081,34 @@
       ],
       "claim_boundary": "Fresh fixed three-generation one-to-one standing mutation/inheritance structural supply. Supports generation-2 multibirth reachability in both panels, but not generation-1 causal necessity, fitness enrichment, Selection, lifetime-learning mediation, or natural ecological incidence.",
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-THREE-GENERATION-NEUTRAL-STANDING-FIRST-JOINT-STRUCTURAL-ACCUMULATION-REVIEW",
+      "experiment_id": "REVIEW_THREE_GENERATION_NEUTRAL_STANDING_FIRST_JOINT_STRUCTURAL_ACCUMULATION_ATTRIBUTION",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "TWO_FORMAL_POSITIVES_HASH_EXACT_G1_DIRECT_FINAL_CORE_OVERLAP_ZERO_SERIAL_NECESSITY_UNESTABLISHED",
+      "source_doc": "docs/迭代/v0.437_three_generation_neutral_standing_first_joint_structural_accumulation_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "findings": {
+        "P1_g1_persisted_unchanged_into_g2": 2,
+        "P1_generation1_changes": 2,
+        "P2_g1_persisted_unchanged_into_g2": 21,
+        "P2_generation1_changes": 22,
+        "additional_birth_opportunity_explanation_remains_open": true,
+        "both_formal_lineages_hash_exact": true,
+        "generation1_direct_final_core_overlap_count": 0,
+        "generation2_closes_observed_missing_axes_in_both": true,
+        "serial_accumulation_causal_necessity_established": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.437_three_generation_neutral_standing_first_joint_structural_accumulation_source-first审查.md",
+        "studies/d1z_subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1/posthoc_first_joint_structural_attribution.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-STANDING-THREE-GENERATION-NEUTRAL-LINEAGE-ACCUMULATION-RESULT"
+      ],
+      "claim_boundary": "Deterministic structural replay of the two known formal positives only. Absence of direct final-core overlap is not a causal ablation; founder-reset counterfactual is required before claiming generation-1 necessity."
     }
   ]
 }
