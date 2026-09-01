@@ -1,0 +1,17 @@
+{
+  "schema": "se-fresh-world-seed-audit-source-recall-static-preconditioned-natural-mediation-v1",
+  "audit_head": "ab9064dd",
+  "candidate_block_order": ["161201..161212", "162201..162212"],
+  "rejected_blocks": ["161201..161212: external historical standalone integer-token collision including 161209"],
+  "selected_block": "162201..162212",
+  "selected_world_seeds": [162201,162202,162203,162204,162205,162206,162207,162208,162209,162210,162211,162212],
+  "git_exact_integer_token_hits": 0,
+  "external_result_text_exact_integer_token_hits": 0,
+  "all_selected_world_seeds_unused": true,
+  "mapping": {
+    "S1_P1_146124_r4": [162201,162202,162203,162204],
+    "S2_P2_146140_r14": [162205,162206,162207,162208],
+    "S3_P2_146149_r22": [162209,162210,162211,162212]
+  },
+  "method": "standalone decimal integer token audit with non-alphanumeric boundaries across Git-tracked authority and external json/md/txt result text; no world Simulation or selected-structure trajectory was run"
+}

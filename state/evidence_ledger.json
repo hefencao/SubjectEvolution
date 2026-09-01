@@ -9321,6 +9321,72 @@
         "postexecution_test_compatibility_changed_current_head": true,
         "frozen_source_identity_verified_against_prereg_git_bytes": true
       }
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PANEL",
+      "evidence_class": "PREREGISTRATION",
+      "status": "TARGET_FROZEN_ZERO_FORMAL_WORLD_EXECUTION_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PENDING",
+      "source_doc": "docs/迭代/v0.421_source_recall_match_static_preconditioned_natural_mediation资格预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal_arm_execution_count": 0,
+      "runtime_baseline_version": "0.268.0",
+      "target_identity": "da384460ee1127bfc19e286ef223944f9dda14bcf47e7f8b2ee7a3947ed5aa1a",
+      "target_file_sha256": "713cdd6cca9a2c4772c664041aaa00445aa0838cfcfe22ef02bec446a3fcba1a",
+      "source_identity_count": 14,
+      "selected_structure_bundle_canonical": "096db6706cea2bf4331108c6c9a8cc71e3d0392eeda0ff214cb67463ce44caa2",
+      "selected_structure_count": 3,
+      "fresh_world_seeds": [
+        162201,
+        162202,
+        162203,
+        162204,
+        162205,
+        162206,
+        162207,
+        162208,
+        162209,
+        162210,
+        162211,
+        162212
+      ],
+      "pair_count": 12,
+      "arm_count": 24,
+      "ticks_per_arm": 512,
+      "planned_simulation_step_calls": 12288,
+      "treated_owner_only_cut": true,
+      "other_neutral_initial_owner_count": 23,
+      "node_locus_count": 1,
+      "edge_locus_count": 2,
+      "no_prevalence_threshold": true,
+      "no_horizon_extension": true,
+      "prefreeze_contract_tests": "7/7",
+      "target_verify_passed": true,
+      "target_rebuild_exact": true,
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1_panel",
+      "result_root_present_at_freeze": false,
+      "population_prevalence_claim": false,
+      "static_positive_fitness_trait": false,
+      "selection_qualification": false,
+      "V7_authorized": false,
+      "source_recall_specific_learner_admitted": false,
+      "correlated_motif_mutation_admitted": false,
+      "latent_ownership_admitted": false,
+      "artifacts": [
+        "docs/迭代/v0.421_source_recall_match_static_preconditioned_natural_mediation资格预注册.md",
+        "studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/natural_target.json",
+        "studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/fresh_world_seed_audit.json",
+        "studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/selected_structures.json",
+        "studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/natural_contract.py",
+        "studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/run_natural_panel.py",
+        "studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/assess_natural.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-SCREEN-RESULT",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-CAUSAL-WRITER-FUTURE-READBACK-REVIEW"
+      ],
+      "claim_boundary": "Preregistration only. Conditional mediation target is frozen; no formal world arm, realized source-recall Learning/readback, population prevalence, fitness, Selection/V7 or new mechanism is established."
     }
   ]
 }

@@ -4285,6 +4285,18 @@
         "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-CANDIDATE-PREREGISTRATION"
       ],
       "next_p0": "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PANEL",
+      "status": "STATIC_PRECONDITIONED_NATURAL_MEDIATION_TARGET_FROZEN_EXECUTION_SEPARATE_NO_SELECTION_V7",
+      "source_doc": "docs/迭代/v0.421_source_recall_match_static_preconditioned_natural_mediation资格预注册.md",
+      "decision": "Freeze exactly three v0.420 outcome-blind structural-precondition positives, 12 independent fresh worlds 162201..162212, one treated stable owner plus 23 ordinary neutral founders, treated-owner-only source-recall match neural cut, node/edge designated-locus observer, 512-tick horizon, 12 pairs/24 arms and strict prefix eligibility→later designated write→learned-only graph/output readback taxonomy. No replacement, widening, horizon extension or prevalence threshold. Execute only after this clean prereg commit; no source-specific learner, correlated motif, latent ownership, fitness/Selection V7 or catalytic claim is authorized.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-SCREEN-RESULT"
+      ],
+      "next_p0": "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PANEL"
     }
   ]
 }

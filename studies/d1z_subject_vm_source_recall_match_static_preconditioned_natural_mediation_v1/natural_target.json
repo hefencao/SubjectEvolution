@@ -1,0 +1,321 @@
+{
+  "schema": "se-subject-vm-source-recall-static-preconditioned-natural-mediation-target-v1",
+  "study_id": "SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-PANEL",
+  "evidence_class": "PREREGISTRATION",
+  "parent_experiment_id": "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITION_SCREEN",
+  "runtime_baseline_version": "0.268.0",
+  "question": "Conditional on a fresh outcome-blind structure already containing the existing match-reader→eligible-writer→future-readback substrate, does an ordinary world naturally realize exact designated reader due exposure, designated eligibility causality, later ordinary persistent write, and strict-later designated-locus graph/output readback?",
+  "selected_structure_bundle": {
+    "canonical_sha256": "096db6706cea2bf4331108c6c9a8cc71e3d0392eeda0ff214cb67463ce44caa2",
+    "file_sha256": "f4b358372f7530de3c83619f9d696caef60f1c3f6b43465148deb6343371bf56",
+    "source_static_screen_summary_sha256": "6517236e6a3cfbff44d2ce0157fb79ebc099a60d3ddb6026b6d505ff2dca7d64",
+    "source_static_screen_result_canonical_sha256": "a7b45cbbd167ddd68d0477cd4877e5d12e9659a2b5271d88dc763d16435b17e1",
+    "structure_count": 3,
+    "structures": [
+      {
+        "structure_id": "S1_P1_146124_r4",
+        "candidate_seed": 146124,
+        "source_row": 4,
+        "structural_sha256": "6ffc075d6f16eeef64cba0a6f7aa256d1a4c676125b84aad6811f57bbef2466f",
+        "reader_bindings": [
+          {
+            "node": 14,
+            "input_port": 357,
+            "input_gate": 2.1424100399017334,
+            "activation_period": 3
+          }
+        ],
+        "designated_node_loci": [],
+        "designated_edge_loci": [
+          0
+        ]
+      },
+      {
+        "structure_id": "S2_P2_146140_r14",
+        "candidate_seed": 146140,
+        "source_row": 14,
+        "structural_sha256": "427f1b01233be346432714a9d6f9f94806c1386dce6a861c0f38de48de5bc0f3",
+        "reader_bindings": [
+          {
+            "node": 10,
+            "input_port": 155,
+            "input_gate": -0.9056472778320312,
+            "activation_period": 1
+          }
+        ],
+        "designated_node_loci": [],
+        "designated_edge_loci": [
+          2
+        ]
+      },
+      {
+        "structure_id": "S3_P2_146149_r22",
+        "candidate_seed": 146149,
+        "source_row": 22,
+        "structural_sha256": "5a631e850e9c033db3f1a1522c80d98f2e3f40fbd209b2f7e9b3bdb37741ff3e",
+        "reader_bindings": [
+          {
+            "node": 2,
+            "input_port": 459,
+            "input_gate": 0.9901073575019836,
+            "activation_period": 2
+          }
+        ],
+        "designated_node_loci": [
+          2
+        ],
+        "designated_edge_loci": []
+      }
+    ]
+  },
+  "fresh_world_seed_audit": {
+    "schema": "se-fresh-world-seed-audit-source-recall-static-preconditioned-natural-mediation-v1",
+    "audit_head": "ab9064dd",
+    "candidate_block_order": [
+      "161201..161212",
+      "162201..162212"
+    ],
+    "rejected_blocks": [
+      "161201..161212: external historical standalone integer-token collision including 161209"
+    ],
+    "selected_block": "162201..162212",
+    "selected_world_seeds": [
+      162201,
+      162202,
+      162203,
+      162204,
+      162205,
+      162206,
+      162207,
+      162208,
+      162209,
+      162210,
+      162211,
+      162212
+    ],
+    "git_exact_integer_token_hits": 0,
+    "external_result_text_exact_integer_token_hits": 0,
+    "all_selected_world_seeds_unused": true,
+    "mapping": {
+      "S1_P1_146124_r4": [
+        162201,
+        162202,
+        162203,
+        162204
+      ],
+      "S2_P2_146140_r14": [
+        162205,
+        162206,
+        162207,
+        162208
+      ],
+      "S3_P2_146149_r22": [
+        162209,
+        162210,
+        162211,
+        162212
+      ]
+    },
+    "method": "standalone decimal integer token audit with non-alphanumeric boundaries across Git-tracked authority and external json/md/txt result text; no world Simulation or selected-structure trajectory was run"
+  },
+  "pair_specs": [
+    {
+      "pair_id": "S1_P1_146124_r4__world_162201",
+      "structure_id": "S1_P1_146124_r4",
+      "world_seed": 162201
+    },
+    {
+      "pair_id": "S1_P1_146124_r4__world_162202",
+      "structure_id": "S1_P1_146124_r4",
+      "world_seed": 162202
+    },
+    {
+      "pair_id": "S1_P1_146124_r4__world_162203",
+      "structure_id": "S1_P1_146124_r4",
+      "world_seed": 162203
+    },
+    {
+      "pair_id": "S1_P1_146124_r4__world_162204",
+      "structure_id": "S1_P1_146124_r4",
+      "world_seed": 162204
+    },
+    {
+      "pair_id": "S2_P2_146140_r14__world_162205",
+      "structure_id": "S2_P2_146140_r14",
+      "world_seed": 162205
+    },
+    {
+      "pair_id": "S2_P2_146140_r14__world_162206",
+      "structure_id": "S2_P2_146140_r14",
+      "world_seed": 162206
+    },
+    {
+      "pair_id": "S2_P2_146140_r14__world_162207",
+      "structure_id": "S2_P2_146140_r14",
+      "world_seed": 162207
+    },
+    {
+      "pair_id": "S2_P2_146140_r14__world_162208",
+      "structure_id": "S2_P2_146140_r14",
+      "world_seed": 162208
+    },
+    {
+      "pair_id": "S3_P2_146149_r22__world_162209",
+      "structure_id": "S3_P2_146149_r22",
+      "world_seed": 162209
+    },
+    {
+      "pair_id": "S3_P2_146149_r22__world_162210",
+      "structure_id": "S3_P2_146149_r22",
+      "world_seed": 162210
+    },
+    {
+      "pair_id": "S3_P2_146149_r22__world_162211",
+      "structure_id": "S3_P2_146149_r22",
+      "world_seed": 162211
+    },
+    {
+      "pair_id": "S3_P2_146149_r22__world_162212",
+      "structure_id": "S3_P2_146149_r22",
+      "world_seed": 162212
+    }
+  ],
+  "conditions": [
+    "intact",
+    "source_recall_match_neural_cut"
+  ],
+  "ticks_per_arm": 512,
+  "pair_count": 12,
+  "arm_count": 24,
+  "planned_simulation_step_calls": 12288,
+  "world_contract": {
+    "initial_entities": 24,
+    "max_entities": 64,
+    "ordinary_mvp_small_world": true,
+    "ordinary_objective_item_shared_recall_feedback_lifecycle": true,
+    "treated_initial_owner_count": 1,
+    "other_initial_owners_remain_neutral_random_founders": 23,
+    "treated_structure_injected_after_neutral_founder_randomization": true,
+    "treated_owner_tracked_by_stable_entity_subject_identity_not_row": true,
+    "treated_owner_death_or_no_opportunity_is_censor": true,
+    "birth_mutation_enabled": false
+  },
+  "intervention": {
+    "intact": "ordinary execution",
+    "source_recall_match_neural_cut": "zero only the treated stable owner's source-recall match neural coordinates on a copy of activation input immediately before ordinary graph execution; all other owners are directly untouched",
+    "treated_owner_only": true,
+    "other_owners_directly_cut": false,
+    "source_owner_cleared": false,
+    "recall_selection_changed": false,
+    "working_set_changed": false,
+    "world_feedback_directly_changed_by_intervention": false,
+    "graph_structure_changed_between_arms": false
+  },
+  "designated_locus_observer": {
+    "node_and_edge_loci_supported": true,
+    "record_full_owner_base_learned_eligibility_hashes": true,
+    "record_designated_eligibility_snapshot": true,
+    "record_designated_learned_delta_snapshot": true,
+    "record_learned_state_excluding_designated_locus_hash": true,
+    "record_reader_port_value_and_due_state": true,
+    "observer_feedback_to_subject_or_world": false
+  },
+  "assessment": {
+    "raw_only_after_all_pairs_complete": true,
+    "no_prevalence_or_effect_threshold": true,
+    "no_structure_replacement": true,
+    "no_world_seed_replacement": true,
+    "no_horizon_extension": true,
+    "layer_1": "prefix-exact designated reader coordinate nonzero while its reader node is due",
+    "layer_2": "prefix-exact designated-locus eligibility divergence attributable to the match cut",
+    "layer_3": "strictly later aligned ordinary feedback write creates designated learned-delta divergence while learned state excluding designated locus remains aligned",
+    "layer_4": "strictly later learned-only reentry has aligned raw context/input/base/eligibility and aligned learned state excluding designated locus, then designated learned delta causes graph/output divergence",
+    "statuses": [
+      "CENSOR_TREATED_OWNER_NOT_OBSERVED",
+      "CENSOR_NO_EXACT_DESIGNATED_READER_DUE_MATCH",
+      "EXACT_DUE_ACTION_CAUSAL_NO_DESIGNATED_ELIGIBILITY",
+      "EXACT_DUE_NO_DESIGNATED_ELIGIBILITY_CAUSAL_MANIFESTATION",
+      "DESIGNATED_ELIGIBILITY_NO_LATER_WRITE_MEDIATION",
+      "LEARNED_LOCUS_DIVERGENCE_NO_STRICT_LATER_GRAPH_READBACK",
+      "STRICT_LATER_GRAPH_READBACK_NO_OUTPUT_MANIFESTATION",
+      "FULL_DESIGNATED_LOCUS_OUTPUT_MEDIATION_OBSERVED"
+    ]
+  },
+  "execution_contract": {
+    "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1_panel",
+    "result_root_absent_at_freeze": true,
+    "partial_prefix": "_partial_pair_",
+    "pair_atomic_completion": true,
+    "pair_process_isolation": true,
+    "max_workers_allowed": [
+      0,
+      12,
+      16
+    ],
+    "worker_count_scientific_identity": false,
+    "runner_scientific_assessment": false
+  },
+  "claim_boundary": "Conditional existing-mechanism mediation diagnostic only. It does not estimate neutral-population prevalence, positive value/fitness, Selection advantage, mutation enrichment, Goal/correctness, source-recall-specific learner necessity, correlated motif necessity, latent ownership necessity or catalytic qualification.",
+  "new_mechanism": false,
+  "selection_qualification": false,
+  "V7_authorized": false,
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.421_source_recall_match_static_preconditioned_natural_mediation资格预注册.md",
+      "sha256": "9cf7c6cebb9e0f582ddadedb47b81c6f3b68550a5f7a885115b757737fd20288"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/fresh_world_seed_audit.json",
+      "sha256": "6d77430d4518b03b9a80cfb8ca0f1bcffed4579aabbcaaac32d985402873ee63"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/selected_structures.json",
+      "sha256": "f4b358372f7530de3c83619f9d696caef60f1c3f6b43465148deb6343371bf56"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/natural_contract.py",
+      "sha256": "1cd564c0a78a25fec5a9eca76ec1f9a1a405d3208190e14631941574e6446d2d"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/run_natural_panel.py",
+      "sha256": "4a86c44b4aa623209d1701c77dc28f445d3d6bf3ea1e4e8b7f393e0b75b80bec"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/assess_natural.py",
+      "sha256": "94cbe6f2c62d0e9b5b0283fac0c61a72b7540c45408650bae64fc5ac1d252fb3"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/result_summary.json",
+      "sha256": "eef76b729a72bd988bcc94295f239dba6234f113559e466faebc272da3611317"
+    },
+    {
+      "path": "docs/迭代/v0.420_source_recall_match_static_preconditioned_natural_mediation候选筛选结果.md",
+      "sha256": "e91beb6e04cb30e13c5fd1142dd9b239c86706b9c43a834cca17df2f13a8a138"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    },
+    {
+      "path": "studies/d1z_subject_vm_objective_item_trajectory_panel_v1/run_observation.py",
+      "sha256": "9d509c9fe8ec9a6659860049c5da3b32a61876707e8c445f6addc45341f01f94"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "40475695bc46ac6dd459a5db88669e01ffb123c65daea66badfd59f1adabbf04"
+    },
+    {
+      "path": "src/se/subject_vm/activation.py",
+      "sha256": "92f4e72ecac819bfaf7a72888420f2512fee648c4bc34358dc5952d1173d73e1"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "1efb74cc8da3dd134ca576b58513adfc10e0098d2942a9fcc308ed622ba17811"
+    },
+    {
+      "path": "src/se/subject_vm/feedback_plasticity.py",
+      "sha256": "b440d8318c357135c8d7567417435fca85ddd0a1d51f50d96a2a02c2556ccada"
+    }
+  ],
+  "canonical_sha256": "da384460ee1127bfc19e286ef223944f9dda14bcf47e7f8b2ee7a3947ed5aa1a"
+}

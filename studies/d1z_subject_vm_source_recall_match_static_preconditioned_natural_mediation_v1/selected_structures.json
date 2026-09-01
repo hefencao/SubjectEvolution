@@ -1,0 +1,869 @@
+{
+  "schema": "se-subject-vm-static-preconditioned-selected-structure-bundle-v1",
+  "source_screen_summary_sha256": "6517236e6a3cfbff44d2ce0157fb79ebc099a60d3ddb6026b6d505ff2dca7d64",
+  "structure_count": 3,
+  "structures": [
+    {
+      "structure_id": "S1_P1_146124_r4",
+      "panel": "P1",
+      "candidate_seed": 146124,
+      "source_row": 4,
+      "structural_sha256": "6ffc075d6f16eeef64cba0a6f7aa256d1a4c676125b84aad6811f57bbef2466f",
+      "reader_bindings": [
+        {
+          "node": 14,
+          "input_port": 357,
+          "input_gate": 2.1424100399017334,
+          "activation_period": 3
+        }
+      ],
+      "designated_node_loci": [],
+      "designated_edge_loci": [
+        0
+      ],
+      "arrays": {
+        "node_expressed": {
+          "dtype": "bool",
+          "shape": [
+            16
+          ],
+          "data_b64": "AQEBAQAAAAAAAQEAAQEBAQ=="
+        },
+        "node_region": {
+          "dtype": "uint8",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAEBAQECAgICAwMDAw=="
+        },
+        "node_operator_id": {
+          "dtype": "uint16",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+        },
+        "node_activation_period": {
+          "dtype": "uint16",
+          "shape": [
+            16
+          ],
+          "data_b64": "AgACAAEAAwABAAEAAQABAAEAAwADAAEAAgACAAMAAgA="
+        },
+        "node_activation_phase": {
+          "dtype": "uint16",
+          "shape": [
+            16
+          ],
+          "data_b64": "AgAAAAIAAgAAAAAAAAAAAAAAAgADAAAAAgABAAAAAAA="
+        },
+        "node_bias": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "LN8hPv6T8L7bjBo+SCuIOwAAAAAAAAAAAAAAAAAAAAAAAAAAtRH2vj6eqz4AAAAAgkkvPVmV8b0DL7m+7iqZvA=="
+        },
+        "node_retention": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "node_input_port": {
+          "dtype": "int16",
+          "shape": [
+            16
+          ],
+          "data_b64": "2wDBAP//SwD/////////////////////fwD//2UB//8="
+        },
+        "node_input_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "yeMbPhdFnz8AAAAArxEAvgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA9MlIPwAAAAA/HQlAAAAAAA=="
+        },
+        "node_output_port": {
+          "dtype": "int16",
+          "shape": [
+            16
+          ],
+          "data_b64": "//8EAAMA////////////////////////BwD///////8="
+        },
+        "node_output_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAFn4kz8u3+y+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAJkjzPAAAAAAAAAAAAAAAAA=="
+        },
+        "node_modulation_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAzNKo+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "node_trace_port": {
+          "dtype": "int16",
+          "shape": [
+            16
+          ],
+          "data_b64": "////////////////////////CwAWAP//AwD//xUAAgA="
+        },
+        "node_trace_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAWzquvm/DuT8AAAAA4bpuPwAAAADRKDO/JfRkvw=="
+        },
+        "node_signal_port": {
+          "dtype": "int16",
+          "shape": [
+            16
+          ],
+          "data_b64": "//////////////////////////////////////////8="
+        },
+        "node_signal_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "node_target_port": {
+          "dtype": "int16",
+          "shape": [
+            16
+          ],
+          "data_b64": "//////////////////////////////////////////8="
+        },
+        "node_target_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "node_prediction_port": {
+          "dtype": "int16",
+          "shape": [
+            16
+          ],
+          "data_b64": "//////////////////////////////////////////8="
+        },
+        "node_prediction_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "node_recall_port": {
+          "dtype": "int16",
+          "shape": [
+            16
+          ],
+          "data_b64": "//////////////////////////////////8NAP////8="
+        },
+        "node_recall_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAJ2vMr8AAAAAAAAAAA=="
+        },
+        "node_feedback_port": {
+          "dtype": "int16",
+          "shape": [
+            16
+          ],
+          "data_b64": "/////////////////////////////////////xgA//8="
+        },
+        "node_feedback_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACLmXk+AAAAAA=="
+        },
+        "node_eligibility_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAFAsjT4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMiQ8D4AAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "node_eligibility_temporal_mix": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "node_plasticity_flags": {
+          "dtype": "uint8",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAEAAAAAAAAAAAEAAAAAAA=="
+        },
+        "edge_expressed": {
+          "dtype": "bool",
+          "shape": [
+            16
+          ],
+          "data_b64": "AQEBAQEBAQEBAQAAAAAAAA=="
+        },
+        "edge_region": {
+          "dtype": "uint8",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAEBAQECAgICAwMDAw=="
+        },
+        "edge_source": {
+          "dtype": "int32",
+          "shape": [
+            16
+          ],
+          "data_b64": "DgAAAAMAAAAAAAAADQAAAAwAAAACAAAACQAAAAIAAAAMAAAADgAAAP///////////////////////////////w=="
+        },
+        "edge_target": {
+          "dtype": "int32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AgAAAAwAAAAKAAAADgAAAA4AAAANAAAACgAAAA8AAAAAAAAAAgAAAP///////////////////////////////w=="
+        },
+        "edge_forward_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "P/cpP5qTGj8Kkhu/ly7jvdS6Nj9gVBs9lPanPlsPTL+GT0I/hxAlvwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "edge_delay": {
+          "dtype": "uint16",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAABAAAAAQABAAEAAAABAAEAAQAAAAAAAAAAAAAAAAA="
+        },
+        "edge_bandwidth": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "2ChNP+ZnV0DXyhM/iW8DQPF5pz/fyEpAmntqQP1LvT9WOaQ/P2RFQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "edge_phase_mask": {
+          "dtype": "uint8",
+          "shape": [
+            16
+          ],
+          "data_b64": "AQEBAQEBAQEBAQAAAAAAAA=="
+        },
+        "edge_eligibility_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "ZopgPRpnXj/8D3y/AAAAAAAAAAAAAAAAvmibPwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "edge_eligibility_temporal_mix": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "plasticity_flags": {
+          "dtype": "uint8",
+          "shape": [
+            16
+          ],
+          "data_b64": "AQEBAAAAAQAAAAAAAAAAAA=="
+        }
+      }
+    },
+    {
+      "structure_id": "S2_P2_146140_r14",
+      "panel": "P2",
+      "candidate_seed": 146140,
+      "source_row": 14,
+      "structural_sha256": "427f1b01233be346432714a9d6f9f94806c1386dce6a861c0f38de48de5bc0f3",
+      "reader_bindings": [
+        {
+          "node": 10,
+          "input_port": 155,
+          "input_gate": -0.9056472778320312,
+          "activation_period": 1
+        }
+      ],
+      "designated_node_loci": [],
+      "designated_edge_loci": [
+        2
+      ],
+      "arrays": {
+        "node_expressed": {
+          "dtype": "bool",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAABAQABAQABAAEBAAAAAA=="
+        },
+        "node_region": {
+          "dtype": "uint8",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAEBAQECAgICAwMDAw=="
+        },
+        "node_operator_id": {
+          "dtype": "uint16",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+        },
+        "node_activation_period": {
+          "dtype": "uint16",
+          "shape": [
+            16
+          ],
+          "data_b64": "AQABAAEAAgABAAIAAQABAAEAAQABAAEAAQABAAEAAQA="
+        },
+        "node_activation_phase": {
+          "dtype": "uint16",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAIAAwAAAAIAAQAAAAIAAAAAAAEAAAAAAAAAAAA="
+        },
+        "node_bias": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAABnBSW+ZF6+vQAAAACQaOg+AxwoPwAAAADKVUA9AAAAANmiFT5OzAg/AAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "node_retention": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "node_input_port": {
+          "dtype": "int16",
+          "shape": [
+            16
+          ],
+          "data_b64": "/////4wAVgD//1EB/////xQB//+bAMEB//////////8="
+        },
+        "node_input_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAACd5IS/kJmPvwAAAABk0Gy9AAAAAAAAAAAAsqY+AAAAAIDYZ79SOpa/AAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "node_output_port": {
+          "dtype": "int16",
+          "shape": [
+            16
+          ],
+          "data_b64": "/////////////wQA/////wAA//8FAP////////////8="
+        },
+        "node_output_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAV+8C/AAAAAAAAAAA6w04/AAAAALe9cL4AAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "node_modulation_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAGU0i/MigxPwAAAABIX46+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "node_trace_port": {
+          "dtype": "int16",
+          "shape": [
+            16
+          ],
+          "data_b64": "////////DwD//xYAEgD//wsA//8MAA4A//////////8="
+        },
+        "node_trace_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAi8gyPwAAAABxeuO+Q8ndvgAAAADNgoM+AAAAAO0nnj/J2RG/AAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "node_signal_port": {
+          "dtype": "int16",
+          "shape": [
+            16
+          ],
+          "data_b64": "//////////////////////////////////////////8="
+        },
+        "node_signal_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "node_target_port": {
+          "dtype": "int16",
+          "shape": [
+            16
+          ],
+          "data_b64": "//////////////////////////////////////////8="
+        },
+        "node_target_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "node_prediction_port": {
+          "dtype": "int16",
+          "shape": [
+            16
+          ],
+          "data_b64": "//////////////////////////////////////////8="
+        },
+        "node_prediction_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "node_recall_port": {
+          "dtype": "int16",
+          "shape": [
+            16
+          ],
+          "data_b64": "/////////////wYA//////////////////////////8="
+        },
+        "node_recall_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAABO+oE9AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "node_feedback_port": {
+          "dtype": "int16",
+          "shape": [
+            16
+          ],
+          "data_b64": "////////////////DwD///////8dAP////////////8="
+        },
+        "node_feedback_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAv8gJvwAAAAAAAAAAAAAAAEPsIj8AAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "node_eligibility_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAFuoKvwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "node_eligibility_temporal_mix": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "node_plasticity_flags": {
+          "dtype": "uint8",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAQAAAAAAAAAAAAAAAA=="
+        },
+        "edge_expressed": {
+          "dtype": "bool",
+          "shape": [
+            16
+          ],
+          "data_b64": "AQEBAQEBAQEBAQEBAAAAAA=="
+        },
+        "edge_region": {
+          "dtype": "uint8",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAEBAQECAgICAwMDAw=="
+        },
+        "edge_source": {
+          "dtype": "int32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AwAAAAsAAAAKAAAABgAAAAMAAAAIAAAAAwAAAAIAAAALAAAACAAAAAIAAAALAAAA/////////////////////w=="
+        },
+        "edge_target": {
+          "dtype": "int32",
+          "shape": [
+            16
+          ],
+          "data_b64": "CwAAAAIAAAAGAAAACwAAAAgAAAAGAAAAAgAAAAUAAAAFAAAAAwAAAAsAAAAIAAAA/////////////////////w=="
+        },
+        "edge_forward_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "Bj0dv19Pqb/jZQ09oa6rP/qwPD4GIqO/WW1oP1Wgw766iTG/DGkhPVOLyr+WA8C/AAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "edge_delay": {
+          "dtype": "uint16",
+          "shape": [
+            16
+          ],
+          "data_b64": "AQAAAAAAAQABAAEAAQABAAEAAQABAAAAAAAAAAAAAAA="
+        },
+        "edge_bandwidth": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "d/3tPw3OgD8Us3VAcMKGP2gyXkA+p4E/V9xdQDyHeT9rgII/ys02P1foaD9ofXJAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "edge_phase_mask": {
+          "dtype": "uint8",
+          "shape": [
+            16
+          ],
+          "data_b64": "AQEBAQEBAQEBAQEBAAAAAA=="
+        },
+        "edge_eligibility_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAMk4ybxCphc+AAAAAK2HOr+OsQ++/btrP1DGir/1cyY8X6q5vgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "edge_eligibility_temporal_mix": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "plasticity_flags": {
+          "dtype": "uint8",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAEBAAEBAQEBAQAAAAAAAA=="
+        }
+      }
+    },
+    {
+      "structure_id": "S3_P2_146149_r22",
+      "panel": "P2",
+      "candidate_seed": 146149,
+      "source_row": 22,
+      "structural_sha256": "5a631e850e9c033db3f1a1522c80d98f2e3f40fbd209b2f7e9b3bdb37741ff3e",
+      "reader_bindings": [
+        {
+          "node": 2,
+          "input_port": 459,
+          "input_gate": 0.9901073575019836,
+          "activation_period": 2
+        }
+      ],
+      "designated_node_loci": [
+        2
+      ],
+      "designated_edge_loci": [],
+      "arrays": {
+        "node_expressed": {
+          "dtype": "bool",
+          "shape": [
+            16
+          ],
+          "data_b64": "AQABAAAAAQAAAQABAQABAQ=="
+        },
+        "node_region": {
+          "dtype": "uint8",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAEBAQECAgICAwMDAw=="
+        },
+        "node_operator_id": {
+          "dtype": "uint16",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+        },
+        "node_activation_period": {
+          "dtype": "uint16",
+          "shape": [
+            16
+          ],
+          "data_b64": "AwABAAIAAQABAAEAAQABAAEAAgABAAMAAQABAAIAAwA="
+        },
+        "node_activation_phase": {
+          "dtype": "uint16",
+          "shape": [
+            16
+          ],
+          "data_b64": "AgAAAAIAAAAAAAAAAQAAAAAAAwAAAAIAAQAAAAEAAQA="
+        },
+        "node_bias": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "TiQNPwAAAAAbaps+AAAAAAAAAAAAAAAAbCX/PgAAAAAAAAAAERHFvgAAAAB8PSs+Y1dsPgAAAAAezA4+3GXyPA=="
+        },
+        "node_retention": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "node_input_port": {
+          "dtype": "int16",
+          "shape": [
+            16
+          ],
+          "data_b64": "/////8sB////////NAD/////5gD//8kB////////fgE="
+        },
+        "node_input_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAACtd30/AAAAAAAAAAAAAAAA65LgPQAAAAAAAAAAF9tRvwAAAAAERU6+AAAAAAAAAAAAAAAAbjIPPw=="
+        },
+        "node_output_port": {
+          "dtype": "int16",
+          "shape": [
+            16
+          ],
+          "data_b64": "////////////////////////BAD///////////////8="
+        },
+        "node_output_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAsZVSPwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "node_modulation_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC4kAg+pnKWPwAAAAAAAAAAAAAAAA=="
+        },
+        "node_trace_port": {
+          "dtype": "int16",
+          "shape": [
+            16
+          ],
+          "data_b64": "DQD/////////////////////AQD//wQAAAD/////BQA="
+        },
+        "node_trace_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "ZogbvwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgsV+vwAAAABg33C9gH2IPwAAAAAAAAAA5DhWvw=="
+        },
+        "node_signal_port": {
+          "dtype": "int16",
+          "shape": [
+            16
+          ],
+          "data_b64": "//////////////////////////////////////////8="
+        },
+        "node_signal_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "node_target_port": {
+          "dtype": "int16",
+          "shape": [
+            16
+          ],
+          "data_b64": "//////////////////////////////////////////8="
+        },
+        "node_target_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "node_prediction_port": {
+          "dtype": "int16",
+          "shape": [
+            16
+          ],
+          "data_b64": "//////////////////////////////////////////8="
+        },
+        "node_prediction_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "node_recall_port": {
+          "dtype": "int16",
+          "shape": [
+            16
+          ],
+          "data_b64": "//////////////////////////////////////////8="
+        },
+        "node_recall_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "node_feedback_port": {
+          "dtype": "int16",
+          "shape": [
+            16
+          ],
+          "data_b64": "////////////////////////////////DgD/////DgA="
+        },
+        "node_feedback_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAATuW3PwAAAAAAAAAAo9eyvg=="
+        },
+        "node_eligibility_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "JHgTPwAAAADYO9M+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABLqbK+AAAAAA=="
+        },
+        "node_eligibility_temporal_mix": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "node_plasticity_flags": {
+          "dtype": "uint8",
+          "shape": [
+            16
+          ],
+          "data_b64": "AQABAAAAAAAAAAAAAAABAA=="
+        },
+        "edge_expressed": {
+          "dtype": "bool",
+          "shape": [
+            16
+          ],
+          "data_b64": "AQEBAQEBAQEBAAAAAAAAAA=="
+        },
+        "edge_region": {
+          "dtype": "uint8",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAEBAQECAgICAwMDAw=="
+        },
+        "edge_source": {
+          "dtype": "int32",
+          "shape": [
+            16
+          ],
+          "data_b64": "DgAAAAAAAAAOAAAAAAAAAA8AAAAGAAAABgAAAAIAAAAPAAAA/////////////////////////////////////w=="
+        },
+        "edge_target": {
+          "dtype": "int32",
+          "shape": [
+            16
+          ],
+          "data_b64": "DAAAAA4AAAAJAAAADwAAAAsAAAAJAAAADgAAAA4AAAAOAAAA/////////////////////////////////////w=="
+        },
+        "edge_forward_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "cJUBvqhOVD866RK/b6Ziv1ZKvL7pQme+XHY6P/ObcDy0cpS+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "edge_delay": {
+          "dtype": "uint16",
+          "shape": [
+            16
+          ],
+          "data_b64": "AQABAAEAAQAAAAEAAQABAAEAAAAAAAAAAAAAAAAAAAA="
+        },
+        "edge_bandwidth": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "wSNKQLnApT8/Eog/dDWuPweII0CtGX1AfCPXP+hKbkD8uhpAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "edge_phase_mask": {
+          "dtype": "uint8",
+          "shape": [
+            16
+          ],
+          "data_b64": "AQEBAQEBAQEBAAAAAAAAAA=="
+        },
+        "edge_eligibility_gate": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "F7N4vgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA5M/O9AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "edge_eligibility_temporal_mix": {
+          "dtype": "float32",
+          "shape": [
+            16
+          ],
+          "data_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+        },
+        "plasticity_flags": {
+          "dtype": "uint8",
+          "shape": [
+            16
+          ],
+          "data_b64": "AQAAAAAAAAABAAAAAAAAAA=="
+        }
+      }
+    }
+  ],
+  "bundle_sha256": "096db6706cea2bf4331108c6c9a8cc71e3d0392eeda0ff214cb67463ce44caa2"
+}

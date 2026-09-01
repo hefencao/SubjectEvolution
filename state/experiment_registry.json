@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITION_SCREEN",
+  "active_experiment_id": "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PANEL",
   "next_experiment_ids": [
-    "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PANEL"
+    "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PANEL"
   ],
   "experiments": [
     {
@@ -22822,12 +22822,12 @@
     {
       "id": "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PANEL",
       "type": "PREREGISTRATION",
-      "status": "PENDING_FRESH_ORDINARY_WORLD_NATURAL_MEDIATION_TARGET_PREREGISTRATION",
+      "status": "PREREGISTRATION_COMPLETE_TARGET_FROZEN_EXECUTION_SEPARATE_SINGLE_USE_UNIT",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
-      "purpose": "Freeze byte-exact materialization of the three outcome-blind structural-precondition positives, independent fresh ordinary-world seeds, intact vs source-recall-match cut arms, node/edge designated-locus observer, horizon and strict mediation censor/readback contract before any world execution.",
+      "purpose": "Freeze the three v0.420 outcome-blind structural-precondition positives, twelve independent fresh ordinary-world identities, treated-owner-only match cut, node/edge designated-locus observer, 512-tick horizon and strict eligibility→later-write→strict-later-readback assessor before any formal world execution.",
       "parent_experiment_id": "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITION_SCREEN",
-      "source_doc": "docs/迭代/v0.420_source_recall_match_static_preconditioned_natural_mediation候选筛选结果.md",
+      "source_doc": "docs/迭代/v0.421_source_recall_match_static_preconditioned_natural_mediation资格预注册.md",
       "stop_conditions": [
         "Preregister before any ordinary-world Simulation; no world result may influence selected structure, seed, horizon, observer or censor rules.",
         "Use exactly the three frozen selected structural identities; do not replace under-cap panels or widen the 146xxx candidate pools.",
@@ -22838,27 +22838,181 @@
       "protocol": {
         "simulation_runs": 0,
         "simulation_step_calls": 0,
-        "fresh_world_identity_required": true,
+        "formal_arm_execution_count": 0,
+        "runtime_baseline_version": "0.268.0",
+        "shared_runtime_change": false,
+        "target_path": "studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/natural_target.json",
+        "target_identity": "da384460ee1127bfc19e286ef223944f9dda14bcf47e7f8b2ee7a3947ed5aa1a",
+        "target_file_sha256": "713cdd6cca9a2c4772c664041aaa00445aa0838cfcfe22ef02bec446a3fcba1a",
+        "source_identity_count": 14,
+        "prereg_audit_head": "ab9064dd1ef637401dbb67824588b50d315c83b1",
+        "selected_structure_bundle_canonical": "096db6706cea2bf4331108c6c9a8cc71e3d0392eeda0ff214cb67463ce44caa2",
+        "selected_structure_bundle_file_sha256": "f4b358372f7530de3c83619f9d696caef60f1c3f6b43465148deb6343371bf56",
         "selected_structure_count": 3,
-        "selected_structure_source": "frozen v0.420 static screen result",
-        "paired_conditions": [
+        "selected_structure_ids": [
+          "S1_P1_146124_r4",
+          "S2_P2_146140_r14",
+          "S3_P2_146149_r22"
+        ],
+        "designated_node_locus_structure_count": 1,
+        "designated_edge_locus_structure_count": 2,
+        "fresh_world_block": "162201..162212",
+        "fresh_world_seeds": [
+          162201,
+          162202,
+          162203,
+          162204,
+          162205,
+          162206,
+          162207,
+          162208,
+          162209,
+          162210,
+          162211,
+          162212
+        ],
+        "fresh_world_git_exact_integer_token_hits": 0,
+        "fresh_world_external_result_text_exact_integer_token_hits": 0,
+        "worlds_per_structure": 4,
+        "pair_count": 12,
+        "conditions": [
           "intact",
           "source_recall_match_neural_cut"
         ],
-        "node_and_edge_designated_locus_required": true,
-        "world_horizon_frozen_before_execution": false,
-        "formal_target_created": false,
+        "arm_count": 24,
+        "ticks_per_arm": 512,
+        "planned_simulation_step_calls": 12288,
+        "initial_entities": 24,
+        "max_entities": 64,
+        "treated_initial_owner_count": 1,
+        "other_neutral_initial_owner_count": 23,
+        "treated_owner_tracked_by_stable_identity": true,
+        "treated_structure_structural_arrays_only": true,
+        "treated_dynamic_state_copied_from_static_source": false,
+        "birth_mutation_enabled": false,
+        "neural_cut_treated_owner_only": true,
+        "other_owner_match_inputs_directly_cut": false,
+        "source_owner_cleared": false,
+        "recall_selection_changed": false,
+        "working_set_changed": false,
+        "world_feedback_directly_changed": false,
+        "node_and_edge_designated_locus_supported": true,
+        "learned_state_excluding_designated_locus_hash_recorded": true,
+        "layered_estimands": [
+          "exact designated reader coordinate nonzero while due",
+          "prefix-exact designated-locus eligibility divergence",
+          "strictly later ordinary feedback designated learned-delta divergence with other learned state aligned",
+          "strict-later learned-only graph readback",
+          "strict-later learned-only output readback"
+        ],
+        "status_taxonomy": [
+          "CENSOR_TREATED_OWNER_NOT_OBSERVED",
+          "CENSOR_NO_EXACT_DESIGNATED_READER_DUE_MATCH",
+          "EXACT_DUE_ACTION_CAUSAL_NO_DESIGNATED_ELIGIBILITY",
+          "EXACT_DUE_NO_DESIGNATED_ELIGIBILITY_CAUSAL_MANIFESTATION",
+          "DESIGNATED_ELIGIBILITY_NO_LATER_WRITE_MEDIATION",
+          "LEARNED_LOCUS_DIVERGENCE_NO_STRICT_LATER_GRAPH_READBACK",
+          "STRICT_LATER_GRAPH_READBACK_NO_OUTPUT_MANIFESTATION",
+          "FULL_DESIGNATED_LOCUS_OUTPUT_MEDIATION_OBSERVED"
+        ],
+        "no_prevalence_or_effect_threshold": true,
+        "no_structure_replacement": true,
+        "no_world_seed_replacement": true,
+        "no_horizon_extension": true,
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1_panel",
+        "result_root_present_at_freeze": false,
+        "pair_atomic_completion": true,
+        "pair_process_isolation": true,
+        "max_workers_allowed": [
+          0,
+          12,
+          16
+        ],
+        "runner_scientific_assessment": false,
+        "independent_raw_only_assessment": true,
+        "prefreeze": {
+          "contract_tests_passed": 7,
+          "target_verify_passed": true,
+          "target_rebuild_exact": true,
+          "formal_arm_execution_count": 0,
+          "formal_result_root_absent": true
+        },
+        "population_prevalence_claim": false,
         "static_positive_fitness_trait": false,
+        "source_recall_specific_learner_admitted": false,
+        "correlated_motif_mutation_admitted": false,
+        "latent_ownership_admitted": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "next_p0": "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PANEL"
       },
       "evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-PREREGISTRATION",
         "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-SCREEN-RESULT",
         "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-CAUSAL-WRITER-FUTURE-READBACK-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending natural mediation preregistration; no ordinary-world seed, horizon or formal arm has executed.",
+      "result_summary": "The three exact v0.420 structural-precondition positives are paired with 12 fresh independent ordinary worlds. The frozen panel uses one treated owner plus 23 ordinary founders, treated-owner-only match cut, node/edge designated loci, 512 ticks, 12 pairs/24 arms and strict designated-locus mediation/readback assessment. No formal arm has executed.",
       "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PANEL"
+      ]
+    },
+    {
+      "id": "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PANEL",
+      "type": "EXECUTION_UNIT",
+      "status": "PENDING_CLEAN_PREREG_COMMIT_STATIC_PRECONDITIONED_NATURAL_MEDIATION_EXECUTION",
+      "evidence_class": "DEVELOPMENT_CONDITIONAL_PAIRED_CAUSAL_OBSERVATION",
+      "new_mechanism": false,
+      "purpose": "Execute the exact frozen v0.421 12-pair conditional ordinary-world panel once, write raw arms only, then assess all completed raw pairs independently with the frozen designated-locus taxonomy.",
+      "parent_experiment_id": "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PANEL",
+      "source_doc": "docs/迭代/v0.421_source_recall_match_static_preconditioned_natural_mediation资格预注册.md",
+      "stop_conditions": [
+        "Run only from a clean commit containing the exact v0.421 target and source identities.",
+        "Use exactly the three frozen structures, 162201..162212 worlds, 512 ticks and intact/treated-owner match-cut arms; no replacement, widening or horizon extension.",
+        "Every pair must atomically complete from _partial_pair_* to pair_*; final or partial outputs forbid resume/rerun without a new governance unit.",
+        "Do not assess scientific payload until all 12 final pairs and 24 arm reports are complete.",
+        "No population prevalence, fitness/Selection V7, source-specific learner, correlated motif or latent ownership claim follows automatically."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "formal_arm_execution_count": 0,
+        "target_path": "studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/natural_target.json",
+        "target_identity": "da384460ee1127bfc19e286ef223944f9dda14bcf47e7f8b2ee7a3947ed5aa1a",
+        "pair_count": 12,
+        "arm_count": 24,
+        "ticks_per_arm": 512,
+        "planned_simulation_step_calls": 12288,
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1_panel",
+        "max_workers_allowed": [
+          0,
+          12,
+          16
+        ],
+        "independent_raw_only_assessment": true,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending clean v0.421 preregistration commit; zero formal world arms executed.",
+      "development_seeds": [
+        162201,
+        162202,
+        162203,
+        162204,
+        162205,
+        162206,
+        162207,
+        162208,
+        162209,
+        162210,
+        162211,
+        162212
+      ],
       "next_experiment_ids": []
     }
   ]
