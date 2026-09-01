@@ -106,6 +106,9 @@ def test_project_local_skills_exist_and_route_to_unique_authorities() -> None:
     assert "Do not let branch names become permanent stage labels" in skills["subjectevolution-git"]
     assert "Branch name lifecycle" in workflow
     assert "Keep PROJECT_STATUS current, not historical" in skills["subjectevolution-docs"]
+    assert "Keep governance regressions iteration-neutral" in skills["subjectevolution-docs"]
+    assert "do not maintain an ever-growing current-path drift whitelist" in skills["subjectevolution-docs"]
+    assert "历史 state regression 只冻结其历史" in governance
     assert "Never rerun a single-use/frozen experiment" in skills["subjectevolution-experiments"]
 
 

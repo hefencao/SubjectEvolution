@@ -59,6 +59,12 @@ se-workspace governance check --project .
 
 and the required documentation/state tests after staging new active source files when governance requires them to be Git-tracked.
 
-## 6. Keep active normative Chinese complete
+## 6. Keep governance regressions iteration-neutral
+
+Historical state tests own historical experiment/target/result/decision/evidence facts and their frozen next edge. They must not enumerate all future values of today's active issue status or require an old experiment to remain the current active experiment forever. Current manifest/registry/hypothesis cross-links belong in one current-state contract.
+
+A historical source SHA pins the bytes used by that evidence, not the future working-tree version of the same path. If a source evolves, verify the pinned bytes remain reachable in Git history; do not maintain an ever-growing current-path drift whitelist. Living alignment authorities are additionally governed by the documentation/alignment tests.
+
+## 7. Keep active normative Chinese complete
 
 For active alignment owners and the current experiment `source_doc`, preserve a complete Chinese normative explanation. English identifiers remain unchanged, but they cannot be the only carrier of a critical constraint.

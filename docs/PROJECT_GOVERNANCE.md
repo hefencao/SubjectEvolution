@@ -208,6 +208,8 @@ legacy QE0/QC0/MS0/MR0/IT0 路径在 ordered carrier 达到以下条件前不得
 
 `.agents/skills/` 属于 project-local **执行方法**，用于提醒读取顺序、决策流程和恢复步骤，不拥有科学事实、当前 machine state 或冻结结果。Skill 必须指向本节的唯一 authority；若两者冲突，先按 authority 执行并在同一治理单元修正 Skill，禁止让 Skill 演化成第二套规范。
 
+历史 state regression 只冻结其历史 experiment/target/result/decision/evidence 与历史 next edge；不得要求旧单元永久保持 current active，亦不得枚举后续所有可能的 current issue status。当前 active/next cross-link 由单一 current-state contract 负责。历史 source SHA 表示“冻结时使用的字节必须仍可从 Git history 精确恢复”，不表示未来 working tree 的同路径文件永远不得演进。
+
 | 内容 | 唯一权威位置 | 不应出现的内容 |
 |---|---|---|
 | 项目入口：使命、方法论亮点、冻结成果索引 | `README.md` | 版本号、当前前沿细节、活动任务、命令 |
