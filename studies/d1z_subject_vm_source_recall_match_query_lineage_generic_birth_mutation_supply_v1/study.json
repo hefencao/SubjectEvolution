@@ -1,0 +1,12 @@
+{
+  "study_id": "SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-LINEAGE-GENERIC-BIRTH-MUTATION-SUPPLY-V1",
+  "evidence_class": "DEVELOPMENT_STATIC_AUDIT",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "parent_seed_family": "164xxx",
+  "children_per_parent": 4,
+  "fixed_child_births": 6144,
+  "world_execution": false,
+  "selection_qualification": false,
+  "V7_authorized": false
+}

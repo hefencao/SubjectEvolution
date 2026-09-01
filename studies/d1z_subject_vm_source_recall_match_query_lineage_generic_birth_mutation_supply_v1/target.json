@@ -1,0 +1,285 @@
+{
+  "V7_authorized": false,
+  "canonical_sha256": "e1825bf5a3c928793e104b6d0e92b186e08a47cfee69f9cc21a197af39963e20",
+  "child_identity_contract": {
+    "all_children_executed_independent_of_parent_query_status": true,
+    "entity_base": 164200001,
+    "mapping": "global_parent_ordinal*4 + child_ordinal",
+    "subject_base": 164300001
+  },
+  "children_per_parent": 4,
+  "claim_boundary": "Zero-Simulation maximal-generic one-birth operator supply only. Positive de-novo joint shows current generic mutation operators can produce the composition from query-positive lineages; it does not estimate ecological mutation incidence, fitness enrichment or Selection. Zero does not by itself admit trace-port/source-specific motif/latent ownership; it triggers source review of operator coverage.",
+  "correlated_motif_mutation_admitted": false,
+  "estimands": {
+    "all_parent_and_child_downstream_status_read_only_after_fixed_execution": true,
+    "minimum_positive_required": 0,
+    "no_pool_widening": true,
+    "no_result_conditioned_child_extension": true,
+    "primary_de_novo": "parent query+ AND parent downstream- -> child query+downstream+",
+    "query_loss_sidecar": "parent query+ -> child query-",
+    "retained_joint_sidecar": "parent query+ AND parent downstream+ -> child joint+"
+  },
+  "evidence_class": "PREREGISTRATION",
+  "execution_contract": {
+    "fixed_child_births": 6144,
+    "result_root_absent_at_freeze": true,
+    "run_only_after_clean_prereg_commit": true,
+    "runner_does_not_select_or_optimize": true,
+    "simulation_runs": 0,
+    "simulation_step_calls": 0,
+    "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_source_recall_match_query_lineage_generic_birth_mutation_supply_v1"
+  },
+  "fresh_identity_audit": {
+    "audit_head": "4d93a033",
+    "child_entity_external_exact_token_hits": 0,
+    "child_entity_git_exact_token_hits": 0,
+    "child_entity_id_range": [
+      164200001,
+      164206144
+    ],
+    "child_identity_count_each": 6144,
+    "child_subject_external_exact_token_hits": 0,
+    "child_subject_git_exact_token_hits": 0,
+    "child_subject_id_range": [
+      164300001,
+      164306144
+    ],
+    "fresh_structure_supply_read_during_audit": false,
+    "parent_external_exact_token_hits": 0,
+    "parent_git_exact_token_hits": 0,
+    "parent_seed_count": 64,
+    "parent_seed_range": [
+      164101,
+      164164
+    ],
+    "rejected_parent_families": [],
+    "schema": "se-fresh-identity-audit-v1",
+    "search_surfaces": [
+      "Git-tracked HEAD authority",
+      "/home/unkloser/projects/SubjectEvolution-results text"
+    ],
+    "selected_parent_family": "164xxx",
+    "simulation_runs": 0,
+    "simulation_step_calls": 0,
+    "token_rule": "independent integer token: negative/positive alphanumeric boundaries, not substrings inside SHA/long identifiers"
+  },
+  "latent_ownership_admitted": false,
+  "mutation_profile": {
+    "feedback_ingress": {
+      "gate_mutation_probability": 1.0,
+      "mutation_probability": 1.0,
+      "port_mutation_probability": 1.0
+    },
+    "feedback_plasticity": {
+      "disable_probability": 0.0,
+      "edge_eligibility_probability": 1.0,
+      "mutation_probability": 1.0,
+      "namespace": "FPLA",
+      "node_eligibility_probability": 1.0
+    },
+    "parameter_provenance": [
+      "tests/test_subject_vm_topology_evolution_sg06a.py",
+      "tests/test_subject_vm_feedback_ingress_fbi2.py",
+      "tests/test_subject_vm_feedback_plasticity.py",
+      "tests/test_subject_vm_birth_mutation_stream_namespace.py"
+    ],
+    "purpose": "operator reachability / one-birth supply, not ecological incidence",
+    "recall_structure_mutation_enabled": false,
+    "schema": "maximal-existing-generic-one-birth-operator-v1",
+    "topology": {
+      "edge_expression_probability": 1.0,
+      "edge_parameter_probability": 1.0,
+      "edge_routing_probability": 1.0,
+      "max_expressed_edges": 16,
+      "max_expressed_nodes": 16,
+      "mutation_probability": 1.0,
+      "node_expression_probability": 1.0,
+      "node_input_probability": 1.0,
+      "node_modulation_probability": 1.0,
+      "node_operator_probability": 1.0,
+      "node_output_probability": 1.0,
+      "node_phase_probability": 1.0
+    },
+    "trace_port_mutation_enabled": false
+  },
+  "parent_experiment_id": "ENGINEER_SUBJECT_VM_BIRTH_MUTATION_STREAM_NAMESPACE_ISOLATION",
+  "parent_panels": {
+    "P1": [
+      164101,
+      164102,
+      164103,
+      164104,
+      164105,
+      164106,
+      164107,
+      164108,
+      164109,
+      164110,
+      164111,
+      164112,
+      164113,
+      164114,
+      164115,
+      164116,
+      164117,
+      164118,
+      164119,
+      164120,
+      164121,
+      164122,
+      164123,
+      164124,
+      164125,
+      164126,
+      164127,
+      164128,
+      164129,
+      164130,
+      164131,
+      164132
+    ],
+    "P2": [
+      164133,
+      164134,
+      164135,
+      164136,
+      164137,
+      164138,
+      164139,
+      164140,
+      164141,
+      164142,
+      164143,
+      164144,
+      164145,
+      164146,
+      164147,
+      164148,
+      164149,
+      164150,
+      164151,
+      164152,
+      164153,
+      164154,
+      164155,
+      164156,
+      164157,
+      164158,
+      164159,
+      164160,
+      164161,
+      164162,
+      164163,
+      164164
+    ]
+  },
+  "parent_rows_per_seed": 24,
+  "parent_stratification": {
+    "parent_downstream_or_joint_used_for_inclusion": false,
+    "primary_lineage_condition": "parent query_production_affordance only",
+    "prior_163xxx_reused": false,
+    "query_ports_from_active_config": [
+      20
+    ],
+    "query_predicate_schema": "static-source-recall-query-capable-causal-writer-future-readback-v2"
+  },
+  "question": "From a fresh fixed neutral parent pool, can the existing namespace-clean generic topology + feedback-ingress + feedback-plasticity one-birth operators generate query-capable reader→eligible-writer→future-readback joint structure from query-positive lineages, without trace-port or source-specific mutation?",
+  "runtime_baseline_version": "0.269.0",
+  "runtime_schema": "se-subject-vm-runtime-v26",
+  "schema": "se-subject-vm-query-lineage-generic-birth-mutation-supply-target-v1",
+  "selection_qualification": false,
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.428_source_recall_match_query_lineage_generic_birth_mutation_supply预注册.md",
+      "sha256": "efb6dea928dcb2688c6aaec33a5e49cf9b5aad0c779a7c6b8038d49890ab9729"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_query_lineage_generic_birth_mutation_supply_v1/README.md",
+      "sha256": "d04d01bdf88e911504ced33266ce4cb6f9a3f8545893782262db32a028e9b467"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_query_lineage_generic_birth_mutation_supply_v1/fresh_identity_audit.json",
+      "sha256": "8252bdb182c150ab7d2b9b9f7781d1a81c2b5d94ca13fb9538017bd4136d44f5"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_query_lineage_generic_birth_mutation_supply_v1/study.json",
+      "sha256": "986f20d6dbde56af7d4ed34b8467466f18c68d60298ceea374daf095c731ad0c"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_query_lineage_generic_birth_mutation_supply_v1/contract.py",
+      "sha256": "c591f41cf4676c9b860836f033faf55366b6c4f3924293fe8b4ebfc8c68cccb6"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_query_lineage_generic_birth_mutation_supply_v1/run_static_audit.py",
+      "sha256": "fbe7f753affeec256aacd98ec1f74bea2f1ec8bb7dce68c592c95e1975103ed2"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_query_lineage_generic_birth_mutation_supply_v1/test_contract.py",
+      "sha256": "9fdb0d9b515169f224369fba179afcddae82f32fba83b2a2816d9d476383c5d7"
+    },
+    {
+      "path": "docs/迭代/v0.427_SubjectVM_birth_mutation_stream_namespace_isolation工程.md",
+      "sha256": "ca3840d7bd587523528d57c074191e28efc7538d00488513dfe5b249ded54552"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_query_capable_static_preconditioned_mediation_v2/contract.py",
+      "sha256": "5134b203824367193bf1309cdff8ff423c8c45fa4c433f67fdbaff3ab40ed793"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/contract.py",
+      "sha256": "f8f4796da230522c7b2f3f8f50442a898fc5274d661d769096bceac518066f79"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    },
+    {
+      "path": "src/se/subject_vm/lifecycle.py",
+      "sha256": "eb80881c384f1ad5b6d42ab149d834a82cfe0d14f14751c3bc3fca3bf86c8093"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "40475695bc46ac6dd459a5db88669e01ffb123c65daea66badfd59f1adabbf04"
+    },
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "356ab55f0bc626b6990f201547e0bb42d139c319ec048694a5e2c1cad084985c"
+    },
+    {
+      "path": "src/se/subject_vm/feedback_ingress.py",
+      "sha256": "f96943861585fe8b91bcc65e6f1d7c3b6bb8c9c2ed866ebdef2699d1e7e6874b"
+    },
+    {
+      "path": "src/se/subject_vm/feedback_plasticity.py",
+      "sha256": "b440d8318c357135c8d7567417435fca85ddd0a1d51f50d96a2a02c2556ccada"
+    },
+    {
+      "path": "src/se/subject_vm/topology_evolution.py",
+      "sha256": "2775944b10baaa5bd5120691712a83283fbf2983635efed32556dc0b627ce300"
+    },
+    {
+      "path": "tests/test_subject_vm_topology_evolution_sg06a.py",
+      "sha256": "720dd8813cc5a07d9589b57a7f757f9b0778c949e6465639d883b8e9cc133e37"
+    },
+    {
+      "path": "tests/test_subject_vm_feedback_ingress_fbi2.py",
+      "sha256": "b7468bdc52b8ff1898bfeb5e5e7be1f518dcead8a5e8a73fb78030ec1f54664b"
+    },
+    {
+      "path": "tests/test_subject_vm_feedback_plasticity.py",
+      "sha256": "bb883030d565f6f4e669176f9754c173bc478d655dbf59f819699ae249bb1ad8"
+    },
+    {
+      "path": "tests/test_subject_vm_birth_mutation_stream_namespace.py",
+      "sha256": "bf01ca75150da8e0ea64dec3d86c78a338fc5d7b2a02d385ad2491caeafffa17"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "0308d3e03254f8108dbd26c597ea2710d8dd6eed31ac7e97b80583cfdd1991b2"
+    }
+  ],
+  "study_id": "SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-LINEAGE-GENERIC-BIRTH-MUTATION-SUPPLY-V1",
+  "total_fixed_child_births": 6144,
+  "total_parent_structures": 1536,
+  "trace_projection_mutation_admitted": false
+}

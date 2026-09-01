@@ -4368,6 +4368,18 @@
         "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-DOWNSTREAM-JOINT-EVOLVABILITY-REVIEW"
       ],
       "next_p0": "PREREGISTER_SOURCE_RECALL_MATCH_QUERY_POSITIVE_LINEAGE_GENERIC_COMBINED_BIRTH_MUTATION_SUPPLY_AUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-LINEAGE-GENERIC-BIRTH-MUTATION-SUPPLY-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_SOURCE_RECALL_MATCH_QUERY_POSITIVE_LINEAGE_GENERIC_COMBINED_BIRTH_MUTATION_SUPPLY_AUDIT",
+      "status": "QUERY_LINEAGE_GENERIC_BIRTH_MUTATION_TARGET_FROZEN_EXECUTION_SEPARATE_NO_SELECTION_V7",
+      "source_doc": "docs/迭代/v0.428_source_recall_match_query_lineage_generic_birth_mutation_supply预注册.md",
+      "decision": "Freeze fresh 164xxx parents and 6144 fixed one-birth children before supply. Use maximal existing namespace-clean generic topology/feedback-ingress/feedback-plasticity operators only as an operator-reachability stress test; primary de-novo composition is evaluated posthoc within parent query-positive/downstream-negative lineages. No pool widening, trace-port/source-specific mutation, latent ownership, Selection or V7.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-LINEAGE-GENERIC-BIRTH-MUTATION-SUPPLY-PREREGISTRATION",
+        "EVID-SUBJECT-NN-BIRTH-MUTATION-STREAM-NAMESPACE-ISOLATION-IMPLEMENTATION"
+      ],
+      "next_p0": "EXECUTE_SOURCE_RECALL_MATCH_QUERY_POSITIVE_LINEAGE_GENERIC_COMBINED_BIRTH_MUTATION_SUPPLY_AUDIT"
     }
   ]
 }

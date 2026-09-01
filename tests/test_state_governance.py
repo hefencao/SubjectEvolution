@@ -6869,8 +6869,6 @@ def test_v0427_birth_mutation_namespace_isolation_is_full_gated_and_namespace_cl
     dec="DEC-SUBJECT-NN-BIRTH-MUTATION-STREAM-NAMESPACE-ISOLATION-IMPLEMENTATION"
     x=experiments[rid]; pr=x["protocol"]
 
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert manifest["active_iteration_source"]==source
     assert x["new_mechanism"] is False and x["source_doc"]==source
     assert pr["simulation_runs"]==pr["simulation_step_calls"]==0
     assert pr["implementation_complete"] is pr["namespace_zero_legacy_exact"] is pr["direct_stream_isolation_covered"] is pr["signed_substream_isolation_covered"] is True
@@ -6880,6 +6878,8 @@ def test_v0427_birth_mutation_namespace_isolation_is_full_gated_and_namespace_cl
 
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
     if x["status"]=="IMPLEMENTED_NAMESPACE_ISOLATED_IMPACT_VALIDATION_PENDING":
+        assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+        assert manifest["active_iteration_source"]==source
         assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[]
         assert manifest["active_task"]["next_p0"]=="COMPLETE_IMPACT_REQUIRED_BOUNDED_FULL"
         assert pr["impact_full_complete"] is pr["impact_full_passed"] is False
@@ -6887,8 +6887,7 @@ def test_v0427_birth_mutation_namespace_isolation_is_full_gated_and_namespace_cl
         assert evid not in evidence and dec not in decisions
     else:
         assert x["status"]=="COMPLETE_GENERIC_BIRTH_MUTATION_STREAM_NAMESPACE_ISOLATION_FULL_VALIDATED"
-        assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[next_id]
-        assert manifest["active_task"]["next_p0"]==next_id
+        assert next_id in experiments
         assert pr["impact_full_complete"] is pr["impact_full_passed"] is True
         assert pr["full_validation_completed_batch_count"]==pr["full_validation_planned_batch_count"]>0
         assert pr["full_validation_nonzero_batch_count"]==pr["full_validation_timeout_count"]==0
@@ -6898,9 +6897,71 @@ def test_v0427_birth_mutation_namespace_isolation_is_full_gated_and_namespace_cl
         assert ev["engineering_version"]=="0.269.0" and ev["simulation_runs"]==ev["simulation_step_calls"]==0
         assert de["status"]=="ENGINEERING_COMPLETE_GENERIC_MUTATION_STREAM_NAMESPACE_ISOLATED_FULL_VALIDATED_GENERIC_SUPPLY_PREREG_NEXT" and de["next_p0"]==next_id
         assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
-        assert next_id in experiments and experiments[next_id]["status"]=="PENDING_NAMESPACE_CLEAN_QUERY_POSITIVE_LINEAGE_GENERIC_COMBINED_BIRTH_MUTATION_SUPPLY_PREREGISTRATION"
-        assert issue["status"]=="ACTIVE_NAMESPACE_CLEAN_GENERIC_COMBINED_BIRTH_MUTATION_SUPPLY_PREREG_NEXT" and issue["next_experiment_ids"]==[next_id]
+        assert experiments[next_id]["status"] in {
+            "PENDING_NAMESPACE_CLEAN_QUERY_POSITIVE_LINEAGE_GENERIC_COMBINED_BIRTH_MUTATION_SUPPLY_PREREGISTRATION",
+            "PREREGISTRATION_COMPLETE_NAMESPACE_CLEAN_QUERY_LINEAGE_GENERIC_BIRTH_MUTATION_TARGET_FROZEN_EXECUTION_SEPARATE",
+        }
 
     assert (ROOT/source).is_file()
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "0.269.0" in status and "FPLA" in status
+
+
+def test_v0428_query_lineage_generic_birth_mutation_supply_target_is_frozen_before_fresh_execution() -> None:
+    import hashlib
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="PREREGISTER_SOURCE_RECALL_MATCH_QUERY_POSITIVE_LINEAGE_GENERIC_COMBINED_BIRTH_MUTATION_SUPPLY_AUDIT"
+    execute="EXECUTE_SOURCE_RECALL_MATCH_QUERY_POSITIVE_LINEAGE_GENERIC_COMBINED_BIRTH_MUTATION_SUPPLY_AUDIT"
+    source="docs/迭代/v0.428_source_recall_match_query_lineage_generic_birth_mutation_supply预注册.md"
+    target="studies/d1z_subject_vm_source_recall_match_query_lineage_generic_birth_mutation_supply_v1/target.json"
+    evid="EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-LINEAGE-GENERIC-BIRTH-MUTATION-SUPPLY-PREREGISTRATION"
+    dec="DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-LINEAGE-GENERIC-BIRTH-MUTATION-SUPPLY-PREREGISTRATION"
+    canonical="e1825bf5a3c928793e104b6d0e92b186e08a47cfee69f9cc21a197af39963e20"
+    file_sha="9d15b5c6c193f80f9164841555ef7a3fcfedffbc677adfcfebe678f43ecf69b1"
+
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[execute]
+    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==execute
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="PREREGISTRATION_COMPLETE_NAMESPACE_CLEAN_QUERY_LINEAGE_GENERIC_BIRTH_MUTATION_TARGET_FROZEN_EXECUTION_SEPARATE"
+    assert x["new_mechanism"] is False and x["source_doc"]==source and x["next_experiment_ids"]==[execute]
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==pr["formal_static_execution_count"]==0
+    assert pr["runtime_baseline_version"]=="0.269.0" and pr["runtime_schema"]=="se-subject-vm-runtime-v26"
+    assert pr["target_path"]==target and pr["target_identity"]==canonical and pr["target_file_sha256"]==file_sha and pr["source_identity_count"]==22
+    assert pr["fresh_parent_family"]=="164xxx" and pr["total_parent_structures"]==1536 and pr["children_per_parent"]==4 and pr["total_fixed_child_births"]==6144
+    assert pr["child_entity_id_range"]==[164200001,164206144] and pr["child_subject_id_range"]==[164300001,164306144]
+    assert pr["all_children_executed_independent_of_parent_query_status"] is pr["parent_inclusion_uses_query_only_posthoc"] is True
+    assert pr["parent_downstream_or_joint_used_for_inclusion"] is False
+    assert pr["mutation_profile_schema"]=="maximal-existing-generic-one-birth-operator-v1" and pr["mutation_profile_is_operator_reachability_not_ecological_incidence"] is True
+    assert pr["trace_projection_mutation_admitted"] is pr["recall_structure_mutation_enabled"] is pr["source_recall_specific_mutation_admitted"] is False
+    assert pr["minimum_positive_required"]==0 and pr["no_pool_widening"] is pr["no_result_conditioned_child_extension"] is True
+    assert pr["prefreeze"]=={"contract_tests_passed":5,"target_verify_passed":True,"fresh_164xxx_candidate_runtime_calls":0,"formal_static_execution_count":0,"formal_result_root_absent":True}
+    assert pr["result_root_present_at_freeze"] is False
+    assert pr["selection_qualification"] is pr["V7_authorized"] is pr["correlated_motif_mutation_admitted"] is pr["latent_ownership_admitted"] is False
+
+    target_path=ROOT/target
+    data=_json(target)
+    assert data["canonical_sha256"]==canonical and hashlib.sha256(target_path.read_bytes()).hexdigest()==file_sha
+    assert data["total_parent_structures"]==1536 and data["total_fixed_child_births"]==6144
+    assert data["execution_contract"]["result_root_absent_at_freeze"] is True and data["execution_contract"]["run_only_after_clean_prereg_commit"] is True
+    assert len(data["source_identity"])==22
+    for item in data["source_identity"]:
+        assert hashlib.sha256((ROOT/item["path"]).read_bytes()).hexdigest()==item["sha256"]
+
+    ev=evidence[evid]; de=decisions[dec]
+    assert ev["status"]=="TARGET_FROZEN_ZERO_FRESH_SUPPLY_NAMESPACE_CLEAN_GENERIC_BIRTH_MUTATION_AUDIT_PENDING"
+    assert ev["findings"]["fresh_164xxx_supply_read"] is False and ev["fixed_child_births"]==6144
+    assert de["status"]=="QUERY_LINEAGE_GENERIC_BIRTH_MUTATION_TARGET_FROZEN_EXECUTION_SEPARATE_NO_SELECTION_V7" and de["next_p0"]==execute
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    nxt=experiments[execute]
+    assert nxt["status"]=="PENDING_CLEAN_PREREG_COMMIT_NAMESPACE_CLEAN_GENERIC_BIRTH_MUTATION_SUPPLY_EXECUTION"
+    assert nxt["protocol"]["formal_static_execution_count"]==0 and nxt["protocol"]["fixed_child_births"]==6144
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
+    assert issue["status"]=="ACTIVE_QUERY_LINEAGE_GENERIC_BIRTH_MUTATION_TARGET_FROZEN_EXECUTION_NEXT" and issue["next_experiment_ids"]==[execute]
+    status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+    assert sum(1 for _ in status.splitlines())<160 and "v0.428" in status and "6144" in status

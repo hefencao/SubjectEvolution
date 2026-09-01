@@ -9720,6 +9720,41 @@
       "full_validation_completed_batch_count": 61,
       "full_validation_nonzero_batch_count": 0,
       "full_validation_timeout_count": 0
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-LINEAGE-GENERIC-BIRTH-MUTATION-SUPPLY-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_SOURCE_RECALL_MATCH_QUERY_POSITIVE_LINEAGE_GENERIC_COMBINED_BIRTH_MUTATION_SUPPLY_AUDIT",
+      "evidence_class": "PREREGISTRATION",
+      "status": "TARGET_FROZEN_ZERO_FRESH_SUPPLY_NAMESPACE_CLEAN_GENERIC_BIRTH_MUTATION_AUDIT_PENDING",
+      "source_doc": "docs/迭代/v0.428_source_recall_match_query_lineage_generic_birth_mutation_supply预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal_static_execution_count": 0,
+      "target_identity": "e1825bf5a3c928793e104b6d0e92b186e08a47cfee69f9cc21a197af39963e20",
+      "target_file_sha256": "9d15b5c6c193f80f9164841555ef7a3fcfedffbc677adfcfebe678f43ecf69b1",
+      "source_identity_count": 22,
+      "fresh_parent_family": "164xxx",
+      "fixed_parent_structures": 1536,
+      "fixed_child_births": 6144,
+      "findings": {
+        "fresh_164xxx_supply_read": false,
+        "parent_downstream_used_for_inclusion": false,
+        "all_children_fixed_before_parent_supply": true,
+        "maximal_generic_operator_profile": true,
+        "trace_projection_mutation_admitted": false,
+        "selection_qualification": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.428_source_recall_match_query_lineage_generic_birth_mutation_supply预注册.md",
+        "studies/d1z_subject_vm_source_recall_match_query_lineage_generic_birth_mutation_supply_v1/target.json",
+        "studies/d1z_subject_vm_source_recall_match_query_lineage_generic_birth_mutation_supply_v1/contract.py",
+        "studies/d1z_subject_vm_source_recall_match_query_lineage_generic_birth_mutation_supply_v1/run_static_audit.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-BIRTH-MUTATION-STREAM-NAMESPACE-ISOLATION-IMPLEMENTATION",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-CAPABLE-STATIC-PRECONDITION-V2-RESULT"
+      ],
+      "claim_boundary": "Preregistration only. No 164xxx founder supply, child supply, ecological mutation incidence, world outcome, fitness or Selection result has been observed."
     }
   ]
 }
