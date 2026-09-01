@@ -1,0 +1,265 @@
+{
+  "V7_authorized": false,
+  "canonical_sha256": "fe358515a8667f13e73426ded471eea6f89a2352ad37b640cbd5367ead202a27",
+  "claim_boundary": "Static mutation/inheritance accumulation supply only. A positive shows structural reachability through neutral inherited births, not fitness enrichment or Selection. A zero does not authorize extending generations, widening founders, or adding source-specific mutation.",
+  "correlated_motif_mutation_admitted": false,
+  "descendant_entity_id_range": [
+    170200001,
+    170204608
+  ],
+  "descendant_subject_id_range": [
+    170300001,
+    170304608
+  ],
+  "estimands": {
+    "generation_sidecars": [
+      "query",
+      "reader",
+      "locus",
+      "fact",
+      "future",
+      "downstream",
+      "joint"
+    ],
+    "minimum_positive_required": 0,
+    "no_horizon_extension": true,
+    "no_near_miss_branching": true,
+    "no_pool_widening": true,
+    "primary": "among founders with query+ and downstream-, first descendant generation in {1,2,3} reaching query+downstream+ joint"
+  },
+  "evidence_class": "PREREGISTRATION",
+  "execution_contract": {
+    "fixed_births": 4608,
+    "lineage_count": 1536,
+    "result_root_absent_at_freeze": true,
+    "run_only_after_clean_prereg_commit": true,
+    "simulation_runs": 0,
+    "simulation_step_calls": 0,
+    "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1"
+  },
+  "founder_panels": {
+    "P1": [
+      170101,
+      170102,
+      170103,
+      170104,
+      170105,
+      170106,
+      170107,
+      170108,
+      170109,
+      170110,
+      170111,
+      170112,
+      170113,
+      170114,
+      170115,
+      170116,
+      170117,
+      170118,
+      170119,
+      170120,
+      170121,
+      170122,
+      170123,
+      170124,
+      170125,
+      170126,
+      170127,
+      170128,
+      170129,
+      170130,
+      170131,
+      170132
+    ],
+    "P2": [
+      170133,
+      170134,
+      170135,
+      170136,
+      170137,
+      170138,
+      170139,
+      170140,
+      170141,
+      170142,
+      170143,
+      170144,
+      170145,
+      170146,
+      170147,
+      170148,
+      170149,
+      170150,
+      170151,
+      170152,
+      170153,
+      170154,
+      170155,
+      170156,
+      170157,
+      170158,
+      170159,
+      170160,
+      170161,
+      170162,
+      170163,
+      170164
+    ]
+  },
+  "founder_rows_per_seed": 24,
+  "fresh_identity_audit": {
+    "audit_head": "b5135523",
+    "descendant_entity_git_or_external_exact_token_hits": 0,
+    "descendant_entity_id_range": [
+      170200001,
+      170204608
+    ],
+    "descendant_identity_count_each": 4608,
+    "descendant_subject_git_or_external_exact_token_hits": 0,
+    "descendant_subject_id_range": [
+      170300001,
+      170304608
+    ],
+    "fresh_structure_supply_read_during_audit": false,
+    "parent_git_or_external_exact_token_hits": 0,
+    "parent_seed_count": 64,
+    "parent_seed_range": [
+      170101,
+      170164
+    ],
+    "rejected_parent_families": [],
+    "schema": "se-fresh-identity-audit-v1",
+    "search_surfaces": [
+      "Git-tracked HEAD authority",
+      "/home/unkloser/projects/SubjectEvolution-results text"
+    ],
+    "selected_parent_family": "170xxx",
+    "simulation_runs": 0,
+    "simulation_step_calls": 0,
+    "token_rule": "independent integer token: negative/positive alphanumeric boundaries, not substrings inside SHA/long identifiers"
+  },
+  "horizon_authority": {
+    "replacement_generations": 3,
+    "selected_from_v0433_or_v0434_outcome": false,
+    "source": "src/se/experiments/subject_vm_feedback_mixing_standing_variation.py"
+  },
+  "latent_ownership_admitted": false,
+  "lineage_contract": {
+    "all_founder_lineages_execute_all_generations": true,
+    "fitness_or_selection_parent_choice": false,
+    "founder_downstream_status_used_for_execution": false,
+    "founder_query_status_used_for_execution": false,
+    "next_generation_parent_is_previous_generation_only_child": true,
+    "one_child_per_founder_per_generation": true,
+    "world_outcome_used_for_parent_choice": false
+  },
+  "lineage_count": 1536,
+  "parent_experiment_id": "REVIEW_GENERIC_FULL_SUPPORT_INTENSITY_ANCHOR_ZERO_JOINT_COMPOSITION_GAP",
+  "question": "Can the unchanged standing-full-support generic birth profile accumulate a query+downstream structural joint across three inherited one-to-one births without any Selection parent choice?",
+  "replacement_generations": 3,
+  "runtime_baseline_version": "0.269.0",
+  "runtime_schema": "se-subject-vm-runtime-v26",
+  "schema": "se-subject-vm-generic-full-support-standing-three-generation-neutral-lineage-target-v1",
+  "selection_qualification": false,
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.435_generic_full_support_standing_three_generation_neutral_lineage_accumulation预注册.md",
+      "sha256": "a07e41350bf3dbac16dfa5c312eedc6f6585c0ee23f308a9b20c9997a69abdca"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1/README.md",
+      "sha256": "c61e5657de8fa85d43d80fe929c919b1f00146a75568308767db50f17826ea98"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1/fresh_identity_audit.json",
+      "sha256": "8a03140c094489ccb4934712763f4c3ac7005a1728f621f89b09c898e304d98c"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1/study.json",
+      "sha256": "12d11f923106622e4f89e2f847be40265442bb50fcc131c5cf8af7a431605ca2"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1/contract.py",
+      "sha256": "5bd46b6b6bcd291836c8715e4801fec6f800392075bf60098c9c8019d72f9368"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1/run_static_audit.py",
+      "sha256": "f4180c47bfb52c40f96d8883b901342d3ca8fe07c922229898a6aa4f1c5fa90b"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1/test_contract.py",
+      "sha256": "c67fb0c8027869b9699f6a51f6572edba76f054d0f4e145aece6f059120450c8"
+    },
+    {
+      "path": "docs/迭代/v0.434_existing_anchor_zero_joint_composition_gap_source-first审查.md",
+      "sha256": "69c6d1dd84850f61f5babc98bd3ba7ac267391d317828ed6d61847d1c244dd68"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_birth_mutation_intensity_anchor_supply_v1/posthoc_composition_gap_attribution.json",
+      "sha256": "2f043b12196e9db393efb179292274285c7b87b5c5ad7c47bef46054eae78244"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_birth_mutation_intensity_anchor_supply_v1/result_summary.json",
+      "sha256": "edece6db7a58bc4a48a0423118eea8e14e0103b92a08f4b52bc0774b9b1f7495"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_birth_mutation_intensity_anchor_supply_v1/target.json",
+      "sha256": "fb760a9bd3c5665a6cf44377a5c3992899c37b4333eddd85537823ed51e463e6"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_birth_mutation_intensity_anchor_supply_v1/contract.py",
+      "sha256": "a0723296ddce7538f083089c30d4622a774feb4860d51bdb1782bfad4a71d57f"
+    },
+    {
+      "path": "studies/d1z_subject_vm_source_recall_match_query_capable_static_preconditioned_mediation_v2/contract.py",
+      "sha256": "5134b203824367193bf1309cdff8ff423c8c45fa4c433f67fdbaff3ab40ed793"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_feedback_mixing_standing_variation.py",
+      "sha256": "c251e11da99e4622d83311724700ecc4a78bde9a8ab1ec91ba7fff35e152c386"
+    },
+    {
+      "path": "src/se/experiments/catalytic_feedback_network_incubation_f1.py",
+      "sha256": "09d52c9a7011f42824e752cfe90a623bb3d6ff2da134fe232e28fbe98f9450e4"
+    },
+    {
+      "path": "src/se/subject_vm/lifecycle.py",
+      "sha256": "eb80881c384f1ad5b6d42ab149d834a82cfe0d14f14751c3bc3fca3bf86c8093"
+    },
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "356ab55f0bc626b6990f201547e0bb42d139c319ec048694a5e2c1cad084985c"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "40475695bc46ac6dd459a5db88669e01ffb123c65daea66badfd59f1adabbf04"
+    },
+    {
+      "path": "tests/test_subject_vm_birth_mutation_stream_namespace.py",
+      "sha256": "bf01ca75150da8e0ea64dec3d86c78a338fc5d7b2a02d385ad2491caeafffa17"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "0308d3e03254f8108dbd26c597ea2710d8dd6eed31ac7e97b80583cfdd1991b2"
+    }
+  ],
+  "source_recall_specific_mutation_admitted": false,
+  "standing_profile": {
+    "edge_eligibility_probability": 0.5,
+    "eligibility_disable_probability": 0.05,
+    "exact_v0432_config_reuse": true,
+    "feedback_ingress_field_probability": 0.65,
+    "feedback_plasticity_namespace": "FPLA",
+    "gate_max": 1.5,
+    "gate_min": -1.5,
+    "gate_mutation_std": 0.25,
+    "node_eligibility_probability": 0.5,
+    "owner_birth_probability": 0.75,
+    "source": "v0.432 standing-full-support",
+    "topology_field_probability": 0.65
+  },
+  "study_id": "SUBJECT-NN-GENERIC-FULL-SUPPORT-STANDING-THREE-GENERATION-NEUTRAL-LINEAGE-ACCUMULATION-V1",
+  "total_fixed_births": 4608,
+  "trace_projection_mutation_admitted": false
+}

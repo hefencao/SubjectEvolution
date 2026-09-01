@@ -10000,6 +10000,39 @@
         "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-LINEAGE-GENERIC-BIRTH-MUTATION-SUPPLY-RESULT"
       ],
       "claim_boundary": "Deterministic structural replay only. Does not establish owner causal necessity, mutation prevalence, Selection failure or trace-retarget necessity."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-STANDING-THREE-GENERATION-NEUTRAL-LINEAGE-ACCUMULATION-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_FRESH_GENERIC_FULL_SUPPORT_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_AUDIT",
+      "evidence_class": "PREREGISTRATION",
+      "status": "FRESH_170XXX_THREE_GENERATION_NEUTRAL_STANDING_TARGET_FROZEN_ZERO_EXECUTION",
+      "source_doc": "docs/迭代/v0.435_generic_full_support_standing_three_generation_neutral_lineage_accumulation预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "target_identity": "fe358515a8667f13e73426ded471eea6f89a2352ad37b640cbd5367ead202a27",
+      "target_file_sha256": "fb73f558284df50af62f0cd8ddd2ee39fd38234ed0e6e5ab862ffda448964874",
+      "findings": {
+        "fresh_family": "170xxx",
+        "founder_lineages": 1536,
+        "replacement_generations": 3,
+        "fixed_births": 4608,
+        "standing_owner_birth_probability": 0.75,
+        "standing_field_probability": 0.65,
+        "eligibility_probability": 0.5,
+        "eligibility_disable_probability": 0.05,
+        "horizon_selected_from_current_outcome": false,
+        "fresh_170xxx_structure_supply_read": false,
+        "fitness_or_selection_parent_choice": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.435_generic_full_support_standing_three_generation_neutral_lineage_accumulation预注册.md",
+        "studies/d1z_subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1/target.json",
+        "studies/d1z_subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1/fresh_identity_audit.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-INTENSITY-ANCHOR-ZERO-JOINT-COMPOSITION-GAP-REVIEW"
+      ],
+      "claim_boundary": "Preregistration only; no 170xxx founder structure or descendant mutation supply has been read. Three generations and standing profile are inherited project anchors, not result-adapted choices."
     }
   ]
 }

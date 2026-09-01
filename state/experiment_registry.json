@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_FULL_SUPPORT_INTENSITY_ANCHOR_ZERO_JOINT_COMPOSITION_GAP",
+  "active_experiment_id": "PREREGISTER_FRESH_GENERIC_FULL_SUPPORT_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_AUDIT",
   "next_experiment_ids": [
-    "PREREGISTER_FRESH_GENERIC_FULL_SUPPORT_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_AUDIT"
+    "EXECUTE_FRESH_GENERIC_FULL_SUPPORT_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_AUDIT"
   ],
   "experiments": [
     {
@@ -24381,12 +24381,12 @@
     {
       "id": "PREREGISTER_FRESH_GENERIC_FULL_SUPPORT_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_AUDIT",
       "type": "PREREGISTRATION",
-      "status": "PENDING_FRESH_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_PREREGISTRATION",
+      "status": "PREREGISTRATION_COMPLETE_FRESH_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_TARGET_FROZEN_EXECUTION_SEPARATE",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Preregister a fresh zero-Simulation three-generation one-to-one neutral lineage audit using the unchanged standing-full-support generic profile to test whether sparse query+downstream structure can accumulate across inherited births without Selection.",
       "parent_experiment_id": "REVIEW_GENERIC_FULL_SUPPORT_INTENSITY_ANCHOR_ZERO_JOINT_COMPOSITION_GAP",
-      "source_doc": "docs/迭代/v0.434_existing_anchor_zero_joint_composition_gap_source-first审查.md",
+      "source_doc": "docs/迭代/v0.435_generic_full_support_standing_three_generation_neutral_lineage_accumulation预注册.md",
       "stop_conditions": [
         "Preregister fresh founder/descendant identities and all lineage budgets before reading fresh supply.",
         "Use standing-full-support profile exactly as v0.432: owner p=0.75, field p=0.65, eligibility=0.5, disable=0.05.",
@@ -24398,20 +24398,172 @@
       "protocol": {
         "simulation_runs": 0,
         "simulation_step_calls": 0,
-        "fresh_target_created": false,
+        "fresh_target_created": true,
         "replacement_generations": 3,
         "one_to_one_neutral_replacement": true,
         "standing_profile_reused_exactly": true,
         "founder_query_status_used_for_execution": false,
         "new_probability_choice_allowed": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "formal_static_execution_count": 0,
+        "shared_runtime_change": false,
+        "fresh_family": "170xxx",
+        "fresh_seeds": {
+          "P1": [
+            170101,
+            170102,
+            170103,
+            170104,
+            170105,
+            170106,
+            170107,
+            170108,
+            170109,
+            170110,
+            170111,
+            170112,
+            170113,
+            170114,
+            170115,
+            170116,
+            170117,
+            170118,
+            170119,
+            170120,
+            170121,
+            170122,
+            170123,
+            170124,
+            170125,
+            170126,
+            170127,
+            170128,
+            170129,
+            170130,
+            170131,
+            170132
+          ],
+          "P2": [
+            170133,
+            170134,
+            170135,
+            170136,
+            170137,
+            170138,
+            170139,
+            170140,
+            170141,
+            170142,
+            170143,
+            170144,
+            170145,
+            170146,
+            170147,
+            170148,
+            170149,
+            170150,
+            170151,
+            170152,
+            170153,
+            170154,
+            170155,
+            170156,
+            170157,
+            170158,
+            170159,
+            170160,
+            170161,
+            170162,
+            170163,
+            170164
+          ]
+        },
+        "founder_rows_per_seed": 24,
+        "lineage_count": 1536,
+        "fixed_births": 4608,
+        "descendant_entity_id_range": [
+          170200001,
+          170204608
+        ],
+        "descendant_subject_id_range": [
+          170300001,
+          170304608
+        ],
+        "standing_owner_birth_probability": 0.75,
+        "standing_field_probability": 0.65,
+        "eligibility_probability": 0.5,
+        "eligibility_disable_probability": 0.05,
+        "target_path": "studies/d1z_subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1/target.json",
+        "target_identity": "fe358515a8667f13e73426ded471eea6f89a2352ad37b640cbd5367ead202a27",
+        "target_file_sha256": "fb73f558284df50af62f0cd8ddd2ee39fd38234ed0e6e5ab862ffda448964874",
+        "source_identity_count": 20,
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1",
+        "result_root_present_at_freeze": false,
+        "horizon_selected_from_v0433_or_v0434_outcome": false,
+        "near_miss_branching_allowed": false,
+        "pool_widening_allowed": false,
+        "horizon_extension_allowed": false,
+        "trace_retarget_mutation_admitted": false,
+        "source_specific_mutation_admitted": false,
+        "correlated_motif_mutation_admitted": false,
+        "latent_ownership_admitted": false,
+        "prefreeze": {
+          "contract_tests_passed": 5,
+          "target_verify_passed": true,
+          "fresh_170xxx_candidate_runtime_calls": 0,
+          "formal_static_execution_count": 0,
+          "formal_result_root_absent": true
+        },
+        "next_p0": "EXECUTE_FRESH_GENERIC_FULL_SUPPORT_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_AUDIT"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-INTENSITY-ANCHOR-ZERO-JOINT-COMPOSITION-GAP-REVIEW",
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-STANDING-THREE-GENERATION-NEUTRAL-LINEAGE-ACCUMULATION-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Fresh 170101..170164 founders and all 4608 descendant identities are frozen before structural supply. The study reuses v0.432 standing-full-support exactly and the existing three-generation standing-variation horizon; every lineage executes one-to-one without Selection.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_FRESH_GENERIC_FULL_SUPPORT_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_AUDIT"
+      ]
+    },
+    {
+      "id": "EXECUTE_FRESH_GENERIC_FULL_SUPPORT_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_AUDIT",
+      "type": "EXECUTION_UNIT",
+      "status": "PENDING_SINGLE_USE_FRESH_THREE_GENERATION_NEUTRAL_STANDING_ACCUMULATION_STATIC_AUDIT",
+      "evidence_class": "DEVELOPMENT_STATIC_AUDIT",
+      "new_mechanism": false,
+      "purpose": "Execute the frozen zero-Simulation fresh 170xxx three-generation one-to-one neutral standing lineage accumulation audit exactly once after the clean v0.435 prereg commit.",
+      "parent_experiment_id": "PREREGISTER_FRESH_GENERIC_FULL_SUPPORT_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_AUDIT",
+      "source_doc": "docs/迭代/v0.435_generic_full_support_standing_three_generation_neutral_lineage_accumulation预注册.md",
+      "stop_conditions": [
+        "Execute only after a clean v0.435 prereg commit.",
+        "Use exactly 170101..170164, 24 founder rows, one child per lineage for exactly three generations, total 4608 births.",
+        "Simulation and Simulation.step remain zero.",
+        "No query/downstream-conditioned branching, pool widening or horizon extension.",
+        "No trace-port/source-specific motif/latent owner/Selection/V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "formal_static_execution_count": 0,
+        "target_path": "studies/d1z_subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1/target.json",
+        "target_identity": "fe358515a8667f13e73426ded471eea6f89a2352ad37b640cbd5367ead202a27",
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1",
+        "lineage_count": 1536,
+        "replacement_generations": 3,
+        "fixed_births": 4608,
+        "world_execution_authorized": false,
+        "fitness_or_selection_parent_choice": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-INTENSITY-ANCHOR-ZERO-JOINT-COMPOSITION-GAP-REVIEW"
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-STANDING-THREE-GENERATION-NEUTRAL-LINEAGE-ACCUMULATION-PREREGISTRATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending fresh preregistration; no new founder or descendant supply read.",
+      "result_summary": "Pending clean-commit single-use static execution; no fresh 170xxx structure supply read.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

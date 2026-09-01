@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_QUERY_LINEAGE_FIELD_COLOCATION_MULTISTEP_ACCUMULATION_PREREG_NEXT",
+      "status": "ACTIVE_THREE_GENERATION_NEUTRAL_STANDING_ACCUMULATION_PREREG_FROZEN_EXECUTION_NEXT",
       "question": "Can the unified entity-local Subject Graph preserve a Goal through infeasible candidates, use ordered cognition operations plus bounded entity/relation references to traverse X/Y reproduction -> energy residual -> A insufficient -> B viable, and learn to compress the deep chain without oracle targets or designer value?",
       "competing_explanations": [
         {
@@ -2453,9 +2453,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREREGISTER_FRESH_GENERIC_FULL_SUPPORT_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_AUDIT"
+        "EXECUTE_FRESH_GENERIC_FULL_SUPPORT_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_AUDIT"
       ],
-      "note": "v0.427 generic FPLA mutation namespace isolation is FULL validated at 0.269.0. Next preregisters zero-Simulation query-positive-lineage generic combined birth-mutation supply; no trace-port/source-specific motif/Selection/V7 admission."
+      "note": "v0.435 freezes fresh 170xxx, 1536 one-to-one lineages and exactly three standing-full-support births per lineage (4608 births) before any fresh structure read. This tests generic inherited accumulation only; Selection/V7/trace-retarget/source-specific motif/latent ownership remain unadmitted."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -5784,7 +5784,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREREGISTER_FRESH_GENERIC_FULL_SUPPORT_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_AUDIT"
+    "EXECUTE_FRESH_GENERIC_FULL_SUPPORT_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_AUDIT"
   ],
   "note": "v0.434 hash-exact replay finds all 19 downstream-positive existing-anchor children in query-negative lineages; standing query-positive lineages include 254 TTT births and 11 near-misses but zero downstream. Next is fresh three-generation one-to-one neutral standing accumulation; no new operator/Selection."
 }

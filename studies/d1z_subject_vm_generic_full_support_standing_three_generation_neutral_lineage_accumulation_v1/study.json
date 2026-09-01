@@ -1,0 +1,12 @@
+{
+  "schema": "se-subject-vm-study-v1",
+  "study_id": "SUBJECT-NN-GENERIC-FULL-SUPPORT-STANDING-THREE-GENERATION-NEUTRAL-LINEAGE-ACCUMULATION-V1",
+  "prereg_experiment_id": "PREREGISTER_FRESH_GENERIC_FULL_SUPPORT_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_AUDIT",
+  "execute_experiment_id": "EXECUTE_FRESH_GENERIC_FULL_SUPPORT_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_AUDIT",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "replacement_generations": 3,
+  "selection": false,
+  "parent_choice": "one-to-one-only-child",
+  "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1"
+}

@@ -7222,9 +7222,8 @@ def test_v0434_zero_joint_attribution_identifies_query_lineage_multistep_colocat
     attr="studies/d1z_subject_vm_generic_full_support_birth_mutation_intensity_anchor_supply_v1/posthoc_composition_gap_attribution.json"
     evid="EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-INTENSITY-ANCHOR-ZERO-JOINT-COMPOSITION-GAP-REVIEW"
     dec="DEC-SUBJECT-NN-GENERIC-FULL-SUPPORT-INTENSITY-ANCHOR-ZERO-JOINT-COMPOSITION-GAP-REVIEW"
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[nxt]
-    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==nxt
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]!=rid
+    assert nxt in experiments
     x=experiments[rid]; pr=x["protocol"]
     assert x["status"]=="COMPLETE_ZERO_SIM_FORMAL_REPLAY_EXACT_QUERY_LINEAGE_FIELD_COLOCATION_AND_ACCUMULATION_GAP"
     assert pr["simulation_runs"]==pr["simulation_step_calls"]==pr["fresh_supply_runs"]==0 and pr["owner_ablation_authorized"] is False
@@ -7252,10 +7251,71 @@ def test_v0434_zero_joint_attribution_identifies_query_lineage_multistep_colocat
     assert de["status"]=="FIELD_COLOCATION_AND_MULTISTEP_ACCUMULATION_GAP_THREE_GENERATION_NEUTRAL_STANDING_PREREG_NEXT_NO_NEW_OPERATOR" and de["next_p0"]==nxt
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
     nx=experiments[nxt]
-    assert nx["status"]=="PENDING_FRESH_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_PREREGISTRATION"
+    assert nx["status"] in {"PENDING_FRESH_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_PREREGISTRATION","PREREGISTRATION_COMPLETE_FRESH_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_TARGET_FROZEN_EXECUTION_SEPARATE"}
     assert nx["protocol"]["replacement_generations"]==3 and nx["protocol"]["one_to_one_neutral_replacement"] is nx["protocol"]["standing_profile_reused_exactly"] is True
     assert nx["protocol"]["founder_query_status_used_for_execution"] is nx["protocol"]["new_probability_choice_allowed"] is nx["protocol"]["selection_qualification"] is nx["protocol"]["V7_authorized"] is False
-    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
-    assert issue["status"]=="ACTIVE_QUERY_LINEAGE_FIELD_COLOCATION_MULTISTEP_ACCUMULATION_PREREG_NEXT" and issue["next_experiment_ids"]==[nxt]
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
-    assert sum(1 for _ in status.splitlines())<160 and "v0.434" in status and "0/19" in status and "TTT" in status
+    assert sum(1 for _ in status.splitlines())<160
+
+
+def test_v0435_three_generation_neutral_standing_accumulation_target_is_frozen_before_fresh_supply() -> None:
+    import hashlib
+    import json
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="PREREGISTER_FRESH_GENERIC_FULL_SUPPORT_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_AUDIT"
+    execute="EXECUTE_FRESH_GENERIC_FULL_SUPPORT_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_AUDIT"
+    source="docs/迭代/v0.435_generic_full_support_standing_three_generation_neutral_lineage_accumulation预注册.md"
+    target="studies/d1z_subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1/target.json"
+    audit="studies/d1z_subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1/fresh_identity_audit.json"
+    evid="EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-STANDING-THREE-GENERATION-NEUTRAL-LINEAGE-ACCUMULATION-PREREGISTRATION"
+    dec="DEC-SUBJECT-NN-GENERIC-FULL-SUPPORT-STANDING-THREE-GENERATION-NEUTRAL-LINEAGE-ACCUMULATION-PREREGISTRATION"
+    canonical="fe358515a8667f13e73426ded471eea6f89a2352ad37b640cbd5367ead202a27"
+    file_sha="fb73f558284df50af62f0cd8ddd2ee39fd38234ed0e6e5ab862ffda448964874"
+
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[execute]
+    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==execute
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="PREREGISTRATION_COMPLETE_FRESH_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_TARGET_FROZEN_EXECUTION_SEPARATE"
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==pr["formal_static_execution_count"]==0
+    assert pr["fresh_family"]=="170xxx" and pr["lineage_count"]==1536 and pr["replacement_generations"]==3 and pr["fixed_births"]==4608
+    assert pr["fresh_seeds"]=={"P1":list(range(170101,170133)),"P2":list(range(170133,170165))}
+    assert pr["descendant_entity_id_range"]==[170200001,170204608] and pr["descendant_subject_id_range"]==[170300001,170304608]
+    assert (pr["standing_owner_birth_probability"],pr["standing_field_probability"],pr["eligibility_probability"],pr["eligibility_disable_probability"])==(0.75,0.65,0.5,0.05)
+    assert pr["horizon_selected_from_v0433_or_v0434_outcome"] is pr["near_miss_branching_allowed"] is pr["pool_widening_allowed"] is pr["horizon_extension_allowed"] is False
+    assert pr["trace_retarget_mutation_admitted"] is pr["source_specific_mutation_admitted"] is pr["correlated_motif_mutation_admitted"] is pr["latent_ownership_admitted"] is pr["selection_qualification"] is pr["V7_authorized"] is False
+    assert pr["prefreeze"]=={"contract_tests_passed":5,"target_verify_passed":True,"fresh_170xxx_candidate_runtime_calls":0,"formal_static_execution_count":0,"formal_result_root_absent":True}
+    data=_json(target)
+    assert data["canonical_sha256"]==pr["target_identity"]==canonical and hashlib.sha256((ROOT/target).read_bytes()).hexdigest()==pr["target_file_sha256"]==file_sha
+    assert data["lineage_count"]==1536 and data["replacement_generations"]==3 and data["total_fixed_births"]==4608
+    assert data["standing_profile"]["exact_v0432_config_reuse"] is True and data["standing_profile"]["owner_birth_probability"]==0.75
+    assert data["horizon_authority"]=={"replacement_generations":3,"selected_from_v0433_or_v0434_outcome":False,"source":"src/se/experiments/subject_vm_feedback_mixing_standing_variation.py"}
+    lc=data["lineage_contract"]
+    assert lc["one_child_per_founder_per_generation"] is lc["next_generation_parent_is_previous_generation_only_child"] is lc["all_founder_lineages_execute_all_generations"] is True
+    assert lc["founder_query_status_used_for_execution"] is lc["founder_downstream_status_used_for_execution"] is lc["fitness_or_selection_parent_choice"] is lc["world_outcome_used_for_parent_choice"] is False
+    assert data["estimands"]["no_pool_widening"] is data["estimands"]["no_horizon_extension"] is data["estimands"]["no_near_miss_branching"] is True
+    assert data["selection_qualification"] is data["V7_authorized"] is False
+    assert len(data["source_identity"])==pr["source_identity_count"]==20
+    for item in data["source_identity"]:
+        assert hashlib.sha256((ROOT/item["path"]).read_bytes()).hexdigest()==item["sha256"]
+    ident=_json(audit)
+    assert ident["audit_head"]=="b5135523" and ident["selected_parent_family"]=="170xxx"
+    assert ident["parent_seed_range"]==[170101,170164] and ident["descendant_identity_count_each"]==4608
+    assert ident["fresh_structure_supply_read_during_audit"] is False
+    assert pr["result_root_present_at_freeze"] is False
+    ev=evidence[evid]; de=decisions[dec]
+    assert ev["status"]=="FRESH_170XXX_THREE_GENERATION_NEUTRAL_STANDING_TARGET_FROZEN_ZERO_EXECUTION" and ev["findings"]["fresh_170xxx_structure_supply_read"] is False
+    assert de["status"]=="THREE_GENERATION_NEUTRAL_STANDING_TARGET_FROZEN_EXECUTION_SEPARATE_NO_SELECTION" and de["next_p0"]==execute
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    nx=experiments[execute]
+    assert nx["status"]=="PENDING_SINGLE_USE_FRESH_THREE_GENERATION_NEUTRAL_STANDING_ACCUMULATION_STATIC_AUDIT"
+    assert nx["protocol"]["fixed_births"]==4608 and nx["protocol"]["replacement_generations"]==3 and nx["protocol"]["fitness_or_selection_parent_choice"] is False
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
+    assert issue["status"]=="ACTIVE_THREE_GENERATION_NEUTRAL_STANDING_ACCUMULATION_PREREG_FROZEN_EXECUTION_NEXT" and issue["next_experiment_ids"]==[execute]
+    status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+    assert sum(1 for _ in status.splitlines())<160 and "v0.435" in status and "4608" in status and "FPLA" in status
