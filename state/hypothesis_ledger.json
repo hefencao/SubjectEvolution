@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_QUERY_LINEAGE_GENERIC_BIRTH_MUTATION_TARGET_FROZEN_EXECUTION_NEXT",
+      "status": "ACTIVE_GENERIC_ONE_BIRTH_OPERATOR_REACHABILITY_SUPPORTED_ATTRIBUTION_REVIEW_NEXT",
       "question": "Can the unified entity-local Subject Graph preserve a Goal through infeasible candidates, use ordered cognition operations plus bounded entity/relation references to traverse X/Y reproduction -> energy residual -> A insufficient -> B viable, and learn to compress the deep chain without oracle targets or designer value?",
       "competing_explanations": [
         {
@@ -2453,7 +2453,7 @@
         }
       ],
       "next_experiment_ids": [
-        "EXECUTE_SOURCE_RECALL_MATCH_QUERY_POSITIVE_LINEAGE_GENERIC_COMBINED_BIRTH_MUTATION_SUPPLY_AUDIT"
+        "REVIEW_SOURCE_RECALL_MATCH_DE_NOVO_GENERIC_BIRTH_OPERATOR_ATTRIBUTION"
       ],
       "note": "v0.427 generic FPLA mutation namespace isolation is FULL validated at 0.269.0. Next preregisters zero-Simulation query-positive-lineage generic combined birth-mutation supply; no trace-port/source-specific motif/Selection/V7 admission."
     },
@@ -5784,7 +5784,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "EXECUTE_SOURCE_RECALL_MATCH_QUERY_POSITIVE_LINEAGE_GENERIC_COMBINED_BIRTH_MUTATION_SUPPLY_AUDIT"
+    "REVIEW_SOURCE_RECALL_MATCH_DE_NOVO_GENERIC_BIRTH_OPERATOR_ATTRIBUTION"
   ],
-  "note": "v0.428 freezes a fresh namespace-clean generic one-birth operator-supply target before any 164xxx founder supply is read. Next is single-use zero-Simulation execution only; Selection/V7 remain HOLD."
+  "note": "v0.429 shows de-novo query+downstream joint structure in both fresh panels under the maximal existing namespace-clean generic one-birth operator profile. Next is zero-Simulation structural attribution only; ecological incidence, Selection and V7 remain open/HOLD."
 }

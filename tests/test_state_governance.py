@@ -6909,12 +6909,12 @@ def test_v0427_birth_mutation_namespace_isolation_is_full_gated_and_namespace_cl
 
 def test_v0428_query_lineage_generic_birth_mutation_supply_target_is_frozen_before_fresh_execution() -> None:
     import hashlib
+    import subprocess
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
     experiments={item["id"]:item for item in experiments_doc["experiments"]}
     evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
     decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
-    hypotheses=_json("state/hypothesis_ledger.json")
     rid="PREREGISTER_SOURCE_RECALL_MATCH_QUERY_POSITIVE_LINEAGE_GENERIC_COMBINED_BIRTH_MUTATION_SUPPLY_AUDIT"
     execute="EXECUTE_SOURCE_RECALL_MATCH_QUERY_POSITIVE_LINEAGE_GENERIC_COMBINED_BIRTH_MUTATION_SUPPLY_AUDIT"
     source="docs/迭代/v0.428_source_recall_match_query_lineage_generic_birth_mutation_supply预注册.md"
@@ -6924,9 +6924,8 @@ def test_v0428_query_lineage_generic_birth_mutation_supply_target_is_frozen_befo
     canonical="e1825bf5a3c928793e104b6d0e92b186e08a47cfee69f9cc21a197af39963e20"
     file_sha="9d15b5c6c193f80f9164841555ef7a3fcfedffbc677adfcfebe678f43ecf69b1"
 
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[execute]
-    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==execute
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]!=rid
+    assert execute in experiments
     x=experiments[rid]; pr=x["protocol"]
     assert x["status"]=="PREREGISTRATION_COMPLETE_NAMESPACE_CLEAN_QUERY_LINEAGE_GENERIC_BIRTH_MUTATION_TARGET_FROZEN_EXECUTION_SEPARATE"
     assert x["new_mechanism"] is False and x["source_doc"]==source and x["next_experiment_ids"]==[execute]
@@ -6951,17 +6950,69 @@ def test_v0428_query_lineage_generic_birth_mutation_supply_target_is_frozen_befo
     assert data["execution_contract"]["result_root_absent_at_freeze"] is True and data["execution_contract"]["run_only_after_clean_prereg_commit"] is True
     assert len(data["source_identity"])==22
     for item in data["source_identity"]:
-        assert hashlib.sha256((ROOT/item["path"]).read_bytes()).hexdigest()==item["sha256"]
+        frozen=subprocess.check_output(["git","show",f"2be7c007:{item['path']}"],cwd=ROOT)
+        assert hashlib.sha256(frozen).hexdigest()==item["sha256"]
 
     ev=evidence[evid]; de=decisions[dec]
     assert ev["status"]=="TARGET_FROZEN_ZERO_FRESH_SUPPLY_NAMESPACE_CLEAN_GENERIC_BIRTH_MUTATION_AUDIT_PENDING"
     assert ev["findings"]["fresh_164xxx_supply_read"] is False and ev["fixed_child_births"]==6144
     assert de["status"]=="QUERY_LINEAGE_GENERIC_BIRTH_MUTATION_TARGET_FROZEN_EXECUTION_SEPARATE_NO_SELECTION_V7" and de["next_p0"]==execute
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
-    nxt=experiments[execute]
-    assert nxt["status"]=="PENDING_CLEAN_PREREG_COMMIT_NAMESPACE_CLEAN_GENERIC_BIRTH_MUTATION_SUPPLY_EXECUTION"
-    assert nxt["protocol"]["formal_static_execution_count"]==0 and nxt["protocol"]["fixed_child_births"]==6144
-    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
-    assert issue["status"]=="ACTIVE_QUERY_LINEAGE_GENERIC_BIRTH_MUTATION_TARGET_FROZEN_EXECUTION_NEXT" and issue["next_experiment_ids"]==[execute]
+    assert experiments[execute]["status"] in {
+        "PENDING_CLEAN_PREREG_COMMIT_NAMESPACE_CLEAN_GENERIC_BIRTH_MUTATION_SUPPLY_EXECUTION",
+        "COMPLETE_ZERO_SIM_GENERIC_ONE_BIRTH_OPERATOR_REACHABILITY_DE_NOVO_JOINT_BOTH_PANELS",
+    }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
-    assert sum(1 for _ in status.splitlines())<160 and "v0.428" in status and "6144" in status
+    assert sum(1 for _ in status.splitlines())<160
+
+
+def test_v0429_generic_one_birth_operator_supply_produces_de_novo_joint_in_both_fresh_panels() -> None:
+    import hashlib
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="EXECUTE_SOURCE_RECALL_MATCH_QUERY_POSITIVE_LINEAGE_GENERIC_COMBINED_BIRTH_MUTATION_SUPPLY_AUDIT"
+    review="REVIEW_SOURCE_RECALL_MATCH_DE_NOVO_GENERIC_BIRTH_OPERATOR_ATTRIBUTION"
+    source="docs/迭代/v0.429_source_recall_match_query_lineage_generic_birth_mutation_supply结果.md"
+    summary_path="studies/d1z_subject_vm_source_recall_match_query_lineage_generic_birth_mutation_supply_v1/result_summary.json"
+    evid="EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-LINEAGE-GENERIC-BIRTH-MUTATION-SUPPLY-RESULT"
+    dec="DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-LINEAGE-GENERIC-BIRTH-MUTATION-SUPPLY-RESULT"
+
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[review]
+    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==review
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="COMPLETE_ZERO_SIM_GENERIC_ONE_BIRTH_OPERATOR_REACHABILITY_DE_NOVO_JOINT_BOTH_PANELS" and x["new_mechanism"] is False
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["formal_static_execution_count"]==1
+    assert pr["source_commit"]=="2be7c007" and pr["preexecution_worktree_clean"] is pr["preexecution_target_exact"] is pr["preexecution_source_identity_exact"] is pr["preexecution_result_root_absent"] is True
+    assert pr["result_canonical_sha256"]=="bf6eaf2de2aec6344d6d7b683cf8e57e3f7a24dc67b87cc7230c2c3ac008afd6"
+    assert pr["result_file_sha256"]=="38d278a076258353ce5ffc14bbe7f43c47bb429b5b0ba607756c021471fe38c1"
+    assert pr["both_panels_de_novo_joint_nonzero"] is True and pr["total_de_novo_joint_children"]==4 and pr["total_de_novo_joint_parents"]==4
+    assert pr["total_query_lineage_child_births"]==1332 and abs(pr["combined_de_novo_per_query_lineage_birth"]-4/1332)<1e-15
+    assert pr["parent_joint_positive_total"]==0 and pr["retained_joint_children_total"]==0
+    assert pr["trace_array_difference_total"]==2419 and pr["trace_array_difference_due_to_node_disable_neutralization"] is True and pr["direct_trace_port_mutation_operator_added"] is False
+    assert pr["ecological_mutation_incidence_estimated"] is pr["selection_qualification"] is pr["V7_authorized"] is False
+    p1=pr["panel_results"]["P1"]; p2=pr["panel_results"]["P2"]
+    assert (p1["parent_query_positive"],p1["parent_joint_positive"],p1["query_lineage_child_births"],p1["de_novo_joint_children"],p1["de_novo_joint_parent_count"])==(151,0,604,2,2)
+    assert (p2["parent_query_positive"],p2["parent_joint_positive"],p2["query_lineage_child_births"],p2["de_novo_joint_children"],p2["de_novo_joint_parent_count"])==(182,0,728,2,2)
+    assert p1["topology_mutated_births"]==p1["feedback_ingress_mutated_births"]==p1["feedback_plasticity_mutated_births"]==3072
+    assert p2["topology_mutated_births"]==p2["feedback_ingress_mutated_births"]==p2["feedback_plasticity_mutated_births"]==3072
+
+    sm=_json(summary_path)
+    assert sm["summary_sha256"]==pr["result_summary_sha256"] and hashlib.sha256((ROOT/summary_path).read_bytes()).hexdigest()==pr["result_summary_file_sha256"]
+    assert sm["both_panels_de_novo_joint_nonzero"] is True and sm["total_de_novo_joint_children"]==4 and sm["total_de_novo_joint_parents"]==4
+    assert sm["ecological_mutation_incidence_estimated"] is sm["selection_qualification"] is sm["V7_authorized"] is False
+    ev=evidence[evid]; de=decisions[dec]
+    assert ev["status"]=="BOTH_FRESH_PANELS_DE_NOVO_GENERIC_ONE_BIRTH_JOINT_NONZERO_OPERATOR_REACHABILITY_SUPPORTED"
+    assert ev["findings"]["generic_operator_reachability_supported"] is True and ev["findings"]["ecological_mutation_incidence_estimated"] is False
+    assert de["status"]=="GENERIC_ONE_BIRTH_OPERATOR_REACHABILITY_SUPPORTED_ATTRIBUTION_REVIEW_NEXT_NO_SELECTION" and de["next_p0"]==review
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    nxt=experiments[review]
+    assert nxt["status"]=="PENDING_ZERO_SIM_DE_NOVO_GENERIC_BIRTH_OPERATOR_ATTRIBUTION_REVIEW" and nxt["protocol"]["formal_positive_descriptor_count"]==4
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
+    assert issue["status"]=="ACTIVE_GENERIC_ONE_BIRTH_OPERATOR_REACHABILITY_SUPPORTED_ATTRIBUTION_REVIEW_NEXT" and issue["next_experiment_ids"]==[review]
+    status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+    assert sum(1 for _ in status.splitlines())<160 and "v0.429" in status and "4/1332" in status

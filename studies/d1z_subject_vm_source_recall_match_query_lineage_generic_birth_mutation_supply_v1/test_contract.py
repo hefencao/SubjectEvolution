@@ -25,7 +25,11 @@ def test_fixed_parent_and_child_budget_is_data_independent() -> None:
     assert c.CHILDREN_PER_PARENT == 4
     assert c.TOTAL_PARENT_STRUCTURES == 1536
     assert c.TOTAL_CHILD_BIRTHS == 6144
-    assert not c.RESULT_ROOT.exists()
+    if c.RESULT_ROOT.exists():
+        result = c.RESULT_ROOT / "result.json"
+        assert result.is_file()
+    else:
+        assert not c.RESULT_ROOT.exists()
 
 
 def test_child_identity_mapping_is_injective_over_frozen_budget() -> None:
