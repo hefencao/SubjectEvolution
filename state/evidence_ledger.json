@@ -9027,6 +9027,45 @@
       ],
       "claim_boundary": "Development-grade fresh zero-Simulation structural supply only. It establishes repeated but sparse primary causal writer co-affordance, not natural timing/exposure, realized Learning, future policy readback, mutation enrichment, fitness, Selection/V7 or mechanism necessity.",
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_source_recall_match_static_causal_writer_coaffordance_v1"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-CAUSAL-WRITER-FUTURE-READBACK-REVIEW",
+      "experiment_id": "REVIEW_SOURCE_RECALL_MATCH_CAUSAL_WRITER_FUTURE_READBACK_REACHABILITY_AFTER_STATIC_AUDIT",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "EXISTING_FUTURE_READBACK_SEMANTICS_ADEQUATE_SAME_TICK_POLICY_SIDECAR_TOO_NARROW",
+      "source_doc": "docs/迭代/v0.418_source_recall_match_causal_writer_future_readback_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "findings": {
+        "node_learned_bias_delta_used_by_future_activation": true,
+        "edge_learned_forward_gate_delta_used_by_future_transmission": true,
+        "delay_one_previous_state_route_exists": true,
+        "general_lifetime_learning_strict_later_read": "14/14 evaluable",
+        "general_lifetime_learning_action_manifestation": "5/14 across 3/7 and 2/7 fresh cohorts",
+        "posthoc_primary_positive_descriptors": 7,
+        "eligible_locus_same_as_reader": 5,
+        "eligible_locus_same_activation_downstream": 2,
+        "future_policy_reachable_P1": "3/6",
+        "future_policy_reachable_P2": "1/1",
+        "both_panels_future_policy_reachable": true,
+        "historical_same_tick_sidecar_future_positive_recovered": "1/4",
+        "same_tick_sidecar_is_future_readback_definition": false,
+        "future_readback_owner_gap_supported": false,
+        "source_recall_specific_readback_owner_needed": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.418_source_recall_match_causal_writer_future_readback_source-first审查.md",
+        "src/se/subject_vm/activation.py",
+        "tests/test_subject_vm_feedback_plasticity.py",
+        "docs/results/SUBJECT_NN_GENERAL_LIFETIME_LEARNING_QUALIFICATION.md",
+        "studies/d1z_subject_vm_source_recall_match_static_causal_writer_coaffordance_v1/result_summary.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-RESULT",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW"
+      ],
+      "claim_boundary": "Zero-Simulation source review plus non-qualifying posthoc topology interpretation of the seven already-frozen primary-positive descriptors. It does not alter v0.417 supply, establish realized source-recall Learning, quantify natural prevalence, test mutation/fitness/Selection, or admit a new mechanism."
     }
   ]
 }

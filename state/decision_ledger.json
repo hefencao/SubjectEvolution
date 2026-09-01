@@ -4248,6 +4248,19 @@
         "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-ACTIVE-USE-WRITER-COEXPOSURE-REVIEW"
       ],
       "next_p0": "REVIEW_SOURCE_RECALL_MATCH_CAUSAL_WRITER_FUTURE_READBACK_REACHABILITY_AFTER_STATIC_AUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-CAUSAL-WRITER-FUTURE-READBACK-REVIEW",
+      "experiment_id": "REVIEW_SOURCE_RECALL_MATCH_CAUSAL_WRITER_FUTURE_READBACK_REACHABILITY_AFTER_STATIC_AUDIT",
+      "status": "EXISTING_FUTURE_READBACK_ADEQUATE_FRESH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PREREG_NEXT_NO_NEW_MECHANISM",
+      "source_doc": "docs/迭代/v0.418_source_recall_match_causal_writer_future_readback_source-first审查.md",
+      "decision": "Do not interpret v0.417 P2 same-tick policy sidecar=0 as a future-readback owner gap. Current activation reads learned node bias and edge gate deltas on later execution and supports delay-1 previous-state propagation; v0.304 independently qualifies strict-later generic Learning readback. Non-qualifying review of the seven v0.417 primary positives finds future policy paths in P1 3/6 and P2 1/1, including three concrete delay-1 paths missed by the historical same-tick sidecar. Admit only a fresh static-preconditioned natural mediation diagnostic to test actual exact-address/due-tick→eligibility→later-write→strict-later-readback under ordinary lifecycle. No source-specific learner/owner, correlated motif, latent ownership, Selection or V7.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-CAUSAL-WRITER-FUTURE-READBACK-REVIEW",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-RESULT",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
+      ],
+      "next_p0": "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_DIAGNOSTIC"
     }
   ]
 }

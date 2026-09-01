@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT",
+  "active_experiment_id": "REVIEW_SOURCE_RECALL_MATCH_CAUSAL_WRITER_FUTURE_READBACK_REACHABILITY_AFTER_STATIC_AUDIT",
   "next_experiment_ids": [
-    "REVIEW_SOURCE_RECALL_MATCH_CAUSAL_WRITER_FUTURE_READBACK_REACHABILITY_AFTER_STATIC_AUDIT"
+    "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_DIAGNOSTIC"
   ],
   "experiments": [
     {
@@ -22329,12 +22329,12 @@
     {
       "id": "REVIEW_SOURCE_RECALL_MATCH_CAUSAL_WRITER_FUTURE_READBACK_REACHABILITY_AFTER_STATIC_AUDIT",
       "type": "CONTRACT_REVIEW",
-      "status": "PENDING_ZERO_SIM_FUTURE_READBACK_REACHABILITY_SOURCE_FIRST_REVIEW",
+      "status": "COMPLETE_ZERO_SIM_EXISTING_FUTURE_READBACK_ADEQUATE_SAME_TICK_SIDECAR_TOO_NARROW_CONTROLLED_NATURAL_MEDIATION_PREREG_NEXT",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
-      "purpose": "Audit whether existing delayed/recurrent/retained graph paths make primary-positive relation-conditionable mutable loci capable of future learned-state readback into ordinary policy or graph computation, without equating historical same-tick sampled-policy ancestry with future readback.",
+      "purpose": "Close the source-first review after v0.417: distinguish same-tick sampled-policy ancestry from later learned-state readback, verify existing delayed/recurrent topology can carry primary-positive learned loci to future policy in both fresh panels, and admit only a fresh static-preconditioned natural mediation diagnostic.",
       "parent_experiment_id": "EXECUTE_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE_AUDIT",
-      "source_doc": "docs/迭代/v0.417_source_recall_match_static_causal_writer_coaffordance资格结果.md",
+      "source_doc": "docs/迭代/v0.418_source_recall_match_causal_writer_future_readback_source-first审查.md",
       "stop_conditions": [
         "Zero-Simulation source-first review only; do not rerun, expand or reassess the frozen 138xxx static result.",
         "Do not treat the v0.416 same-tick policy sidecar as the definition of future learned-state readback.",
@@ -22355,23 +22355,119 @@
           "P1": "1/768",
           "P2": "0/768"
         },
-        "review_surfaces": [
-          "learned node bias delta future activation semantics",
-          "learned edge forward-gate delta future transmission semantics",
-          "delay/recurrent graph paths",
-          "retained node state",
-          "ordinary policy output reachability",
-          "strict-later readback evidence/contracts"
+        "learned_node_bias_read_on_future_activation": true,
+        "learned_edge_gate_read_on_future_transmission": true,
+        "delay_one_reads_previous_source_state": true,
+        "general_lifetime_learning_strict_later_read_evaluable": "14/14",
+        "general_lifetime_learning_action_manifestation": "5/14",
+        "general_lifetime_learning_fresh_cohorts": [
+          "3/7",
+          "2/7"
+        ],
+        "posthoc_positive_descriptor_review_qualification_gate": false,
+        "posthoc_positive_descriptor_count": 7,
+        "current_match_to_eligible_locus": {
+          "same_reader_node": "5/7",
+          "same_activation_downstream_node": "2/7",
+          "edge_locus_positive": "0/7"
+        },
+        "future_policy_reachability": {
+          "P1": "3/6",
+          "P2": "1/1",
+          "both_panels_nonzero": true,
+          "historical_same_tick_sidecar_recovers": "1/7"
+        },
+        "sidecar_missed_concrete_paths": [
+          {
+            "panel": "P1",
+            "seed": 138119,
+            "row": 3,
+            "path": "node7 -> edge13(d1) -> output node8"
+          },
+          {
+            "panel": "P1",
+            "seed": 138128,
+            "row": 8,
+            "path": "node7 -> edge10(d1) -> node13 -> edge7(d1) -> node6 -> edge0(d0) -> output node4"
+          },
+          {
+            "panel": "P2",
+            "seed": 138133,
+            "row": 3,
+            "path": "node10 -> edge4(d1) -> node8 -> edge3(d1) -> output node3"
+          }
+        ],
+        "same_tick_policy_ancestry_equivalent_to_future_readback": false,
+        "future_readback_owner_gap_supported": false,
+        "new_mechanism_admitted": false,
+        "fresh_controlled_natural_mediation_diagnostic_admitted": true,
+        "reuse_138xxx_positive_formal_treatment_forbidden": true,
+        "static_precondition_positive_fitness_trait": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_p0": "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_DIAGNOSTIC"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-RESULT",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-CAUSAL-WRITER-FUTURE-READBACK-REVIEW",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation source review confirms current learned node/edge deltas are read on later activations/transmissions and delay-1 paths carry previous state. Among the seven frozen primary-positive descriptors, future policy reachability is P1 3/6 and P2 1/1, whereas the historical same-tick sidecar recovers only one. Thus the sidecar negative is too narrow, not evidence for a future-readback owner gap. Next admit only a fresh static-preconditioned ordinary-world natural mediation diagnostic; no new learner/owner/mutation/Selection V7.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_DIAGNOSTIC"
+      ]
+    },
+    {
+      "id": "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_DIAGNOSTIC",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_FRESH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze fresh outcome-blind structural candidates satisfying causal writer plus future-policy/readback preconditions, then define an ordinary-world paired source-recall match mediation diagnostic that tests exact reader due exposure, eligibility, later feedback write and strict-later readback without new wiring or learner.",
+      "parent_experiment_id": "REVIEW_SOURCE_RECALL_MATCH_CAUSAL_WRITER_FUTURE_READBACK_REACHABILITY_AFTER_STATIC_AUDIT",
+      "source_doc": "docs/迭代/v0.418_source_recall_match_causal_writer_future_readback_source-first审查.md",
+      "stop_conditions": [
+        "Preregistration before any formal world execution; fresh identities must not reuse 138xxx positive structures as treatment fixtures.",
+        "Static inclusion reads structural arrays only and carries no positive fitness/value sign; no correct Action/world outcome/assessor result may select structures.",
+        "Freeze candidate budget and no-widening rule before reading fresh static supply; do not choose pool size from v0.417 observed prevalence to guarantee positives.",
+        "Natural diagnostic must preserve ordinary ObjectiveItem/Shared Recall/world/feedback lifecycle and use only intact vs source-recall-match neural cut for the relation intervention.",
+        "No source-recall-specific learner/readback owner, reserved match wiring, correlated motif mutation, latent ownership, Selection V7 or catalytic qualification."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_target_created": false,
+        "shared_runtime_change": false,
+        "fresh_candidate_identity_required": true,
+        "static_classifier_frozen_before_candidate_selection": true,
+        "required_static_preconditions": [
+          "v0.416 strict causal writer co-affordance",
+          "future learned-locus structural reachability to ordinary policy/output"
+        ],
+        "static_positive_fitness_trait": false,
+        "ordinary_world_required": true,
+        "paired_conditions": [
+          "intact",
+          "source_recall_match_neural_cut"
+        ],
+        "layered_dynamic_estimands": [
+          "exact reader-coordinate nonzero while reader due",
+          "match-conditioned designated-locus eligibility divergence",
+          "later ordinary feedback persistent write on same stable owner/locus",
+          "strict-later learned-state readback into graph/policy"
         ],
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-RESULT",
-        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW"
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-CAUSAL-WRITER-FUTURE-READBACK-REVIEW",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-RESULT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation source review; no new target or mechanism is authorized.",
+      "result_summary": "Pending fresh preregistration; no fresh candidate pool, selected structures, world identities or formal target are frozen yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

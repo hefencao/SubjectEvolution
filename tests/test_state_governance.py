@@ -6255,7 +6255,7 @@ def test_v0416_static_source_recall_writer_coaffordance_preregistration_is_froze
     assert nxt["status"]=="COMPLETE_ZERO_SIM_PRIMARY_CAUSAL_WRITER_SUPPLY_REPEATED_SPARSE_POLICY_SIDECAR_NOT_REPEATED" and nxt["protocol"]["formal_static_execution_count"]==1
     assert (ROOT/source).is_file()
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
-    assert sum(1 for _ in status.splitlines())<160 and "1536" in status
+    assert sum(1 for _ in status.splitlines())<160
 
 
 def test_v0417_static_source_recall_writer_coaffordance_result_repeats_primary_supply_but_not_policy_sidecar() -> None:
@@ -6271,9 +6271,8 @@ def test_v0417_static_source_recall_writer_coaffordance_result_repeats_primary_s
     source="docs/迭代/v0.417_source_recall_match_static_causal_writer_coaffordance资格结果.md"
     evid="EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-RESULT"
     dec="DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-RESULT"
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[next_id]
-    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==next_id
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]!=rid
+    assert next_id in experiments
     x=experiments[rid]; pr=x["protocol"]
     assert x["status"]=="COMPLETE_ZERO_SIM_PRIMARY_CAUSAL_WRITER_SUPPLY_REPEATED_SPARSE_POLICY_SIDECAR_NOT_REPEATED"
     assert x["source_doc"]==source and x["next_experiment_ids"]==[next_id] and x["new_mechanism"] is False
@@ -6310,15 +6309,65 @@ def test_v0417_static_source_recall_writer_coaffordance_result_repeats_primary_s
 
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
     by={item["id"]:item for item in issue["competing_explanations"]}
-    assert issue["status"]=="ACTIVE_SOURCE_RECALL_PRIMARY_CAUSAL_WRITER_SUPPLY_REPEATED_SPARSE_FUTURE_READBACK_REVIEW_NEXT" and issue["next_experiment_ids"]==[next_id]
-    assert by["HYP-SUBNNR0-A-EXPOSURE"]["status"]=="STATIC_CAUSAL_WRITER_SUPPLY_REPEATS_BUT_SPARSE_EXACT_ADDRESS_TIMING_REMAINS_OPEN"
-    assert by["HYP-SUBNNR0-B-OWNER"]["status"]=="HARD_COMPOSITION_IMPOSSIBILITY_DISFAVORED_FUTURE_READBACK_SEMANTICS_REVIEW_NEXT"
-    assert by["HYP-SUBNNR0-E-IDENTIFIABILITY"]["status"]=="STATIC_CURRENT_MATCH_TO_WRITER_CAUSAL_REACH_IDENTIFIED_FUTURE_READBACK_DEFINITION_OPEN"
+    assert evid in by["HYP-SUBNNR0-A-EXPOSURE"]["evidence_ids"]
+    assert evid in by["HYP-SUBNNR0-B-OWNER"]["evidence_ids"]
+    assert evid in by["HYP-SUBNNR0-E-IDENTIFIABILITY"]["evidence_ids"]
     for proposal_id in ("MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION","MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"):
         proposal=next(item for item in hypotheses["mechanism_proposals"] if item["id"]==proposal_id)
         assert proposal["status"]=="HYPOTHESIS_ONLY" and proposal["next_experiment_id"] is None
     nxt=experiments[next_id]
-    assert nxt["status"]=="PENDING_ZERO_SIM_FUTURE_READBACK_REACHABILITY_SOURCE_FIRST_REVIEW" and nxt["protocol"]["simulation_runs"]==nxt["protocol"]["simulation_step_calls"]==0
+    assert nxt["status"]=="COMPLETE_ZERO_SIM_EXISTING_FUTURE_READBACK_ADEQUATE_SAME_TICK_SIDECAR_TOO_NARROW_CONTROLLED_NATURAL_MEDIATION_PREREG_NEXT" and nxt["protocol"]["simulation_runs"]==nxt["protocol"]["simulation_step_calls"]==0
     assert (ROOT/source).is_file() and (ROOT/"docs/results/SUBJECT_NN_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE.md").is_file()
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
-    assert sum(1 for _ in status.splitlines())<160 and "v0.417" in status and "6/768" in status and "1/768" in status
+    assert sum(1 for _ in status.splitlines())<160 and "6/768" in status and "1/768" in status
+
+
+def test_v0418_future_readback_review_uses_delayed_paths_and_admits_only_controlled_natural_prereg() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="REVIEW_SOURCE_RECALL_MATCH_CAUSAL_WRITER_FUTURE_READBACK_REACHABILITY_AFTER_STATIC_AUDIT"
+    next_id="PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_DIAGNOSTIC"
+    evid="EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-CAUSAL-WRITER-FUTURE-READBACK-REVIEW"
+    dec="DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-CAUSAL-WRITER-FUTURE-READBACK-REVIEW"
+    source="docs/迭代/v0.418_source_recall_match_causal_writer_future_readback_source-first审查.md"
+
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[next_id]
+    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==next_id
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="COMPLETE_ZERO_SIM_EXISTING_FUTURE_READBACK_ADEQUATE_SAME_TICK_SIDECAR_TOO_NARROW_CONTROLLED_NATURAL_MEDIATION_PREREG_NEXT"
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["shared_runtime_change"] is False
+    assert pr["learned_node_bias_read_on_future_activation"] is pr["learned_edge_gate_read_on_future_transmission"] is pr["delay_one_reads_previous_source_state"] is True
+    assert pr["current_match_to_eligible_locus"]=={"same_reader_node":"5/7","same_activation_downstream_node":"2/7","edge_locus_positive":"0/7"}
+    assert pr["future_policy_reachability"]=={"P1":"3/6","P2":"1/1","both_panels_nonzero":True,"historical_same_tick_sidecar_recovers":"1/7"}
+    assert len(pr["sidecar_missed_concrete_paths"])==3 and all("d1" in item["path"] for item in pr["sidecar_missed_concrete_paths"])
+    assert pr["same_tick_policy_ancestry_equivalent_to_future_readback"] is pr["future_readback_owner_gap_supported"] is pr["new_mechanism_admitted"] is False
+    assert pr["fresh_controlled_natural_mediation_diagnostic_admitted"] is True and pr["reuse_138xxx_positive_formal_treatment_forbidden"] is True
+    assert pr["static_precondition_positive_fitness_trait"] is pr["selection_qualification"] is pr["V7_authorized"] is False
+
+    ev=evidence[evid]; de=decisions[dec]
+    assert ev["status"]=="EXISTING_FUTURE_READBACK_SEMANTICS_ADEQUATE_SAME_TICK_POLICY_SIDECAR_TOO_NARROW"
+    assert ev["findings"]["both_panels_future_policy_reachable"] is True
+    assert ev["findings"]["same_tick_sidecar_is_future_readback_definition"] is ev["findings"]["future_readback_owner_gap_supported"] is False
+    assert de["status"]=="EXISTING_FUTURE_READBACK_ADEQUATE_FRESH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PREREG_NEXT_NO_NEW_MECHANISM" and de["next_p0"]==next_id
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
+    by={item["id"]:item for item in issue["competing_explanations"]}
+    assert issue["status"]=="ACTIVE_SOURCE_RECALL_FUTURE_READBACK_ADEQUATE_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PREREG_NEXT"
+    assert by["HYP-SUBNNR0-B-OWNER"]["status"]=="EXISTING_READER_WRITER_AND_FUTURE_READBACK_OWNERS_ADEQUATE_NO_NEW_OWNER"
+    assert by["HYP-SUBNNR0-E-IDENTIFIABILITY"]["status"]=="FUTURE_READBACK_DEFINITION_REPAIRED_CONTROLLED_NATURAL_LAYERED_CAUSAL_DIAGNOSTIC_NEXT"
+    for proposal_id in ("MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION","MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"):
+        proposal=next(item for item in hypotheses["mechanism_proposals"] if item["id"]==proposal_id)
+        assert proposal["status"]=="HYPOTHESIS_ONLY" and proposal["next_experiment_id"] is None
+    nxt=experiments[next_id]
+    assert nxt["status"]=="PENDING_FRESH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PREREGISTRATION"
+    assert nxt["protocol"]["fresh_candidate_identity_required"] is True and nxt["protocol"]["static_positive_fitness_trait"] is False
+    assert nxt["protocol"]["selection_qualification"] is nxt["protocol"]["V7_authorized"] is False
+    assert (ROOT/source).is_file()
+    status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+    assert sum(1 for _ in status.splitlines())<160 and "v0.418" in status and "3/6" in status and "1/1" in status
