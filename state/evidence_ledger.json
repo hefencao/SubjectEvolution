@@ -10592,6 +10592,45 @@
         "selection_qualification": false,
         "V7_authorized": false
       }
+    },
+    {
+      "id": "EVID-SUBJECT-NN-MODERN-F1-STANDING-ZERO-JOINT-COLOCATION-ENTRY-IDENTIFIABILITY-REVIEW",
+      "experiment_id": "REVIEW_MODERN_F1_STANDING_BOOTSTRAP_ZERO_JOINT_COLOCATION_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "EXACT_178XXX_REPLAY_DOWNSTREAM_SPARSE_NO_REPULSION_F1V16_MATCHED_ENTRY_MODEL_MISMATCH",
+      "source_doc": "docs/迭代/v0.451_modern_f1_standing_zero_joint_colocation_and_entry_identifiability_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "findings": {
+        "fresh_supply_runs": 0,
+        "formal_digest_exact_sources": 8,
+        "final_query_positive": 161,
+        "final_downstream_positive": 2,
+        "final_joint_positive": 0,
+        "fixed_marginal_zero_overlap_probability": 0.9229225093482906,
+        "query_downstream_repulsion_supported": false,
+        "edge_neutralization_explains_zero_joint": false,
+        "v0449_v0450_independent_standing_supply_audit_valid": true,
+        "v0449_v0450_exact_selection_entry_distribution": false,
+        "actual_f1_v16_standing_donors_per_source": 256,
+        "actual_f1_v16_matched_mates_per_source": 256,
+        "actual_f1_v16_independent_final_structures_8_sources": 2048,
+        "actual_f1_v16_fixed_standing_mutation_births_8_sources_3_generations": 6144,
+        "recombination_or_correlated_mutation_admitted": false,
+        "selection_qualification": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.451_modern_f1_standing_zero_joint_colocation_and_entry_identifiability_source-first审查.md",
+        "studies/d1z_subject_vm_modern_f1_standing_bootstrap_zero_joint_colocation_review_v1/attribution.json",
+        "studies/d1z_subject_vm_modern_f1_standing_bootstrap_zero_joint_colocation_review_v1/source_audit.json",
+        "studies/d1z_subject_vm_modern_f1_standing_bootstrap_zero_joint_colocation_review_v1/contract.py",
+        "studies/d1z_subject_vm_modern_f1_standing_bootstrap_zero_joint_colocation_review_v1/run_exact_attribution.py",
+        "studies/d1z_subject_vm_modern_f1_standing_bootstrap_zero_joint_colocation_review_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-MODERN-F1-CARRIER-PRESERVING-STANDING-BOOTSTRAP-SUPPLY-RESULT"
+      ],
+      "claim_boundary": "Posthoc exact frozen-identity/source review only. v0.449/v0.450 remain valid as independent standing-mutation supply observations, but are not an exact F1-v16 matched Selection-entry prevalence/distribution audit. No new mechanism, Selection or V7 claim."
     }
   ]
 }

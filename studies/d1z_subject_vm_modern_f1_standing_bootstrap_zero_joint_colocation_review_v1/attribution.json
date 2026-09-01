@@ -1,0 +1,265 @@
+{
+  "final_downstream_descriptors": [
+    {
+      "final_query": false,
+      "final_structural_sha256": "5aabe39165728016a96d2c5975514b23eb5aacfcf01ca03e1a8024eb77902cad",
+      "history": [
+        {
+          "axis_key": "----",
+          "edge_count": 8,
+          "generation": 1,
+          "query": false
+        },
+        {
+          "axis_key": "RLFF",
+          "edge_count": 8,
+          "generation": 2,
+          "query": false
+        },
+        {
+          "axis_key": "RLFF",
+          "edge_count": 8,
+          "generation": 3,
+          "query": false
+        }
+      ],
+      "ordinal": 444,
+      "source": 178117
+    },
+    {
+      "final_query": false,
+      "final_structural_sha256": "d4d3f3f9b1bd2dd96fc2321ebb7abb5605dbd9aaab49d1d86efa034e64394a6c",
+      "history": [
+        {
+          "axis_key": "R---",
+          "edge_count": 8,
+          "generation": 1,
+          "query": false
+        },
+        {
+          "axis_key": "RLFF",
+          "edge_count": 8,
+          "generation": 2,
+          "query": false
+        },
+        {
+          "axis_key": "RLFF",
+          "edge_count": 8,
+          "generation": 3,
+          "query": false
+        }
+      ],
+      "ordinal": 306,
+      "source": 178125
+    }
+  ],
+  "final_edge_sidecar": {
+    "edge_lt8_downstream": 0,
+    "edge_lt8_query": 1,
+    "edge_lt8_query_score_ge2": 0,
+    "edge_lt8_total": 17
+  },
+  "final_query_axis_count_distribution": {
+    "0": 137,
+    "1": 22,
+    "2": 1,
+    "3": 1
+  },
+  "final_query_axis_marginals": {
+    "downstream": 0,
+    "fact": 18,
+    "future": 1,
+    "joint": 0,
+    "locus": 1,
+    "reader": 7
+  },
+  "final_query_closest_misses": [
+    {
+      "axis_key": "RL-F",
+      "edge_count": 8,
+      "future_node_loci": [
+        1
+      ],
+      "node_loci": [
+        1
+      ],
+      "ordinal": 339,
+      "query_writers": [
+        2
+      ],
+      "reader_nodes": [
+        1
+      ],
+      "score": 3,
+      "source": 178125
+    },
+    {
+      "axis_key": "R-F-",
+      "edge_count": 8,
+      "future_node_loci": [],
+      "node_loci": [],
+      "ordinal": 414,
+      "query_writers": [
+        3
+      ],
+      "reader_nodes": [
+        6
+      ],
+      "score": 2,
+      "source": 178105
+    }
+  ],
+  "fixed_marginal_colocation": {
+    "downstream": {
+      "expected_overlap_if_random_fixed_marginals": 0.07861328125,
+      "observed_overlap": 0,
+      "other_marginal": 2,
+      "p_zero_overlap_fixed_marginals": 0.9229225093482906,
+      "population": 4096,
+      "query_marginal": 161
+    },
+    "fact": {
+      "expected_overlap_if_random_fixed_marginals": 19.181640625,
+      "observed_overlap": 18,
+      "other_marginal": 488,
+      "p_zero_overlap_fixed_marginals": 8.708215836583358e-10,
+      "population": 4096,
+      "query_marginal": 161
+    },
+    "future": {
+      "expected_overlap_if_random_fixed_marginals": 0.62890625,
+      "observed_overlap": 1,
+      "other_marginal": 16,
+      "p_zero_overlap_fixed_marginals": 0.5258170889043101,
+      "population": 4096,
+      "query_marginal": 161
+    },
+    "locus": {
+      "expected_overlap_if_random_fixed_marginals": 0.62890625,
+      "observed_overlap": 1,
+      "other_marginal": 16,
+      "p_zero_overlap_fixed_marginals": 0.5258170889043101,
+      "population": 4096,
+      "query_marginal": 161
+    },
+    "reader": {
+      "expected_overlap_if_random_fixed_marginals": 4.00927734375,
+      "observed_overlap": 7,
+      "other_marginal": 102,
+      "p_zero_overlap_fixed_marginals": 0.015882489929964348,
+      "population": 4096,
+      "query_marginal": 161
+    }
+  },
+  "formal_digest_exact": {
+    "178101": {
+      "exact": true,
+      "formal": "db784e907a23763df1433d3029a04a3b4880c40882a4eb4d9825ea432b285109",
+      "replay": "db784e907a23763df1433d3029a04a3b4880c40882a4eb4d9825ea432b285109"
+    },
+    "178105": {
+      "exact": true,
+      "formal": "2845304e5d37c30831b558a6ce5cb595e31df992997867171d7460107d38e2dd",
+      "replay": "2845304e5d37c30831b558a6ce5cb595e31df992997867171d7460107d38e2dd"
+    },
+    "178109": {
+      "exact": true,
+      "formal": "e2f1945ed52e399bcc353eb2de6bff4d6c4f7fcfe013e95ca619303b03e6d549",
+      "replay": "e2f1945ed52e399bcc353eb2de6bff4d6c4f7fcfe013e95ca619303b03e6d549"
+    },
+    "178113": {
+      "exact": true,
+      "formal": "4970708f098bd8583d5978baf33d37cc5db3dc057c5ca301d2116faf5312a821",
+      "replay": "4970708f098bd8583d5978baf33d37cc5db3dc057c5ca301d2116faf5312a821"
+    },
+    "178117": {
+      "exact": true,
+      "formal": "61fc2ce28d7dc7816b0cefd3dae2c99eb514db1d773581dac1feed354a1d98b5",
+      "replay": "61fc2ce28d7dc7816b0cefd3dae2c99eb514db1d773581dac1feed354a1d98b5"
+    },
+    "178121": {
+      "exact": true,
+      "formal": "e9c069601ce24b4001ea301ac6ccad0f1d4c47b802b2bae246cecb89ee243108",
+      "replay": "e9c069601ce24b4001ea301ac6ccad0f1d4c47b802b2bae246cecb89ee243108"
+    },
+    "178125": {
+      "exact": true,
+      "formal": "72cf5d6f725a3c5f217c8b9316535d53fd3f9414ab6ea9a217d81a7a0bd0e071",
+      "replay": "72cf5d6f725a3c5f217c8b9316535d53fd3f9414ab6ea9a217d81a7a0bd0e071"
+    },
+    "178129": {
+      "exact": true,
+      "formal": "65b7e040442980713f3df6348461674aaf9c89e207288ed5cd2eaa141ab27481",
+      "replay": "65b7e040442980713f3df6348461674aaf9c89e207288ed5cd2eaa141ab27481"
+    }
+  },
+  "fresh_supply_runs": 0,
+  "generations": {
+    "1": {
+      "axis_combinations_all": {
+        "----": 4006,
+        "--F-": 58,
+        "R---": 29,
+        "RL-F": 3
+      },
+      "axis_combinations_query_positive": {
+        "----": 52,
+        "R---": 1
+      },
+      "downstream_positive": 0,
+      "edge_lt8": 0,
+      "joint_positive": 0,
+      "query_positive": 53
+    },
+    "2": {
+      "axis_combinations_all": {
+        "----": 3813,
+        "--F-": 213,
+        "R---": 55,
+        "R-F-": 3,
+        "RL-F": 10,
+        "RLFF": 2
+      },
+      "axis_combinations_query_positive": {
+        "----": 93,
+        "--F-": 5,
+        "R---": 4
+      },
+      "downstream_positive": 2,
+      "edge_lt8": 2,
+      "joint_positive": 0,
+      "query_positive": 102
+    },
+    "3": {
+      "axis_combinations_all": {
+        "----": 3523,
+        "--F-": 471,
+        "R---": 71,
+        "R-F-": 15,
+        "RL-F": 14,
+        "RLFF": 2
+      },
+      "axis_combinations_query_positive": {
+        "----": 137,
+        "--F-": 17,
+        "R---": 5,
+        "R-F-": 1,
+        "RL-F": 1
+      },
+      "downstream_positive": 2,
+      "edge_lt8": 17,
+      "joint_positive": 0,
+      "query_positive": 161
+    }
+  },
+  "interpretation": {
+    "downstream_conjunction_is_sparse": true,
+    "edge_neutralization_explains_zero_joint": false,
+    "new_correlated_or_semantic_mutation_admitted": false,
+    "query_downstream_repulsion_supported": false
+  },
+  "replay_source_commit": "7849ded8",
+  "schema": "se-subject-vm-modern-f1-standing-zero-joint-colocation-attribution-v1",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0
+}

@@ -4640,6 +4640,18 @@
       "source_doc": "docs/迭代/v0.450_modern_f1_carrier_preserving_standing_bootstrap_supply结果.md",
       "decision": "Do not rescue the zero joint with more sources/generations/rates. Replay only the frozen 178xxx identities to locate the remaining query/downstream colocation bottleneck before any Selection target.",
       "next_p0": "REVIEW_MODERN_F1_STANDING_BOOTSTRAP_ZERO_JOINT_COLOCATION_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-MODERN-F1-STANDING-ZERO-JOINT-COLOCATION-ENTRY-IDENTIFIABILITY-REVIEW",
+      "experiment_id": "REVIEW_MODERN_F1_STANDING_BOOTSTRAP_ZERO_JOINT_COLOCATION_SOURCE_FIRST",
+      "status": "DOWNGRADE_V0450_SELECTION_ENTRY_INTERPRETATION_PREREGISTER_FRESH_EXACT_F1V16_MATCHED_ENTRY_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.451_modern_f1_standing_zero_joint_colocation_and_entry_identifiability_source-first审查.md",
+      "decision": "Preserve v0.450 as a fixed independent-standing supply audit but reject its use as exact F1-v16 Selection-entry prevalence because actual F1-v16 generates standing variation on 256 donors/source and exact-copies it to 256 mates. Zero query/downstream overlap is unsurprising given downstream=2/4096 and does not admit correlated mutation, recombination or latent ownership. Next freeze a fresh exact matched-entry audit; Selection/V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-MODERN-F1-STANDING-ZERO-JOINT-COLOCATION-ENTRY-IDENTIFIABILITY-REVIEW",
+        "EVID-SUBJECT-NN-MODERN-F1-CARRIER-PRESERVING-STANDING-BOOTSTRAP-SUPPLY-RESULT"
+      ],
+      "next_p0": "PREREGISTER_FRESH_EXACT_F1V16_MATCHED_MODERN_SUBJECT_VM_STANDING_ENTRY_SUPPLY_AUDIT"
     }
   ]
 }

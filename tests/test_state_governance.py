@@ -7536,6 +7536,7 @@ def test_v0439_founder_reset_counterfactual_is_invalid_when_parent_identity_chan
             "ACTIVE_MODERN_F1_CONFIG_COMPOSITION_VALID_FRESH_STANDING_BOOTSTRAP_PREREG_NEXT",
             "ACTIVE_MODERN_F1_STANDING_BOOTSTRAP_TARGET_FROZEN_EXECUTION_NEXT",
             "ACTIVE_MODERN_F1_STANDING_BOOTSTRAP_QUERY_RESTORED_JOINT_ZERO_COLOCATION_REVIEW_NEXT",
+            "ACTIVE_F1V16_MATCHED_STANDING_ENTRY_IDENTIFIABILITY_CORRECTION_PREREG_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.439" in status and "2060/4608" in status and "0.270.0" in status
@@ -7600,6 +7601,7 @@ def test_v0440_parent_identity_preserved_structural_reset_target_is_frozen_befor
             "ACTIVE_MODERN_F1_CONFIG_COMPOSITION_VALID_FRESH_STANDING_BOOTSTRAP_PREREG_NEXT",
             "ACTIVE_MODERN_F1_STANDING_BOOTSTRAP_TARGET_FROZEN_EXECUTION_NEXT",
             "ACTIVE_MODERN_F1_STANDING_BOOTSTRAP_QUERY_RESTORED_JOINT_ZERO_COLOCATION_REVIEW_NEXT",
+            "ACTIVE_F1V16_MATCHED_STANDING_ENTRY_IDENTIFIABILITY_CORRECTION_PREREG_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.440" in status and "1536/1536" in status and "2060/4608" in status and "FPLA" in status
@@ -7659,6 +7661,7 @@ def test_v0441_identity_preserved_reset_refutes_g1_structural_necessity_for_both
             "ACTIVE_MODERN_F1_CONFIG_COMPOSITION_VALID_FRESH_STANDING_BOOTSTRAP_PREREG_NEXT",
             "ACTIVE_MODERN_F1_STANDING_BOOTSTRAP_TARGET_FROZEN_EXECUTION_NEXT",
             "ACTIVE_MODERN_F1_STANDING_BOOTSTRAP_QUERY_RESTORED_JOINT_ZERO_COLOCATION_REVIEW_NEXT",
+            "ACTIVE_F1V16_MATCHED_STANDING_ENTRY_IDENTIFIABILITY_CORRECTION_PREREG_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.441" in status and "1536/1536" in status and "0/2" in status and "2060/4608" in status and "FPLA" in status
@@ -7718,6 +7721,7 @@ def test_v0442_selection_gate_separates_standing_bootstrap_from_ecological_suppl
             "ACTIVE_MODERN_F1_CONFIG_COMPOSITION_VALID_FRESH_STANDING_BOOTSTRAP_PREREG_NEXT",
             "ACTIVE_MODERN_F1_STANDING_BOOTSTRAP_TARGET_FROZEN_EXECUTION_NEXT",
             "ACTIVE_MODERN_F1_STANDING_BOOTSTRAP_QUERY_RESTORED_JOINT_ZERO_COLOCATION_REVIEW_NEXT",
+            "ACTIVE_F1V16_MATCHED_STANDING_ENTRY_IDENTIFIABILITY_CORRECTION_PREREG_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.442" in status and "6144" in status and "1536/1536" in status and "0/2" in status and "2060/4608" in status and "FPLA" in status
@@ -7787,6 +7791,7 @@ def test_v0443_ecological_repeated_birth_neutral_supply_target_is_frozen_before_
             "ACTIVE_MODERN_F1_CONFIG_COMPOSITION_VALID_FRESH_STANDING_BOOTSTRAP_PREREG_NEXT",
             "ACTIVE_MODERN_F1_STANDING_BOOTSTRAP_TARGET_FROZEN_EXECUTION_NEXT",
             "ACTIVE_MODERN_F1_STANDING_BOOTSTRAP_QUERY_RESTORED_JOINT_ZERO_COLOCATION_REVIEW_NEXT",
+            "ACTIVE_F1V16_MATCHED_STANDING_ENTRY_IDENTIFIABILITY_CORRECTION_PREREG_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.443" in status and "18432" in status and "174101..174164" in status and "0.270.0" in status and "FPLA" in status
@@ -7850,6 +7855,7 @@ def test_v0444_ecological_repeated_birth_zero_joint_is_second_fixed_ecological_n
             "ACTIVE_MODERN_F1_CONFIG_COMPOSITION_VALID_FRESH_STANDING_BOOTSTRAP_PREREG_NEXT",
             "ACTIVE_MODERN_F1_STANDING_BOOTSTRAP_TARGET_FROZEN_EXECUTION_NEXT",
             "ACTIVE_MODERN_F1_STANDING_BOOTSTRAP_QUERY_RESTORED_JOINT_ZERO_COLOCATION_REVIEW_NEXT",
+            "ACTIVE_F1V16_MATCHED_STANDING_ENTRY_IDENTIFIABILITY_CORRECTION_PREREG_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.444" in status and "18432" in status and "176/127/120" in status and "0.270.0" in status and "FPLA" in status
@@ -7915,11 +7921,13 @@ def test_v0445_ecological_owner_composition_review_routes_to_carrier_preserving_
             "ACTIVE_MODERN_F1_CONFIG_COMPOSITION_VALID_FRESH_STANDING_BOOTSTRAP_PREREG_NEXT",
             "ACTIVE_MODERN_F1_STANDING_BOOTSTRAP_TARGET_FROZEN_EXECUTION_NEXT",
             "ACTIVE_MODERN_F1_STANDING_BOOTSTRAP_QUERY_RESTORED_JOINT_ZERO_COLOCATION_REVIEW_NEXT",
+            "ACTIVE_F1V16_MATCHED_STANDING_ENTRY_IDENTIFIABILITY_CORRECTION_PREREG_NEXT",
         "ACTIVE_SELECTION_BOOTSTRAP_TRACE_ZERO_OLD_F1_CAPABILITY_STALE_GENERIC_TRACE_EVOLVABILITY_ENGINEERING_NEXT",
         "ACTIVE_GENERIC_TRACE_EVOLVABILITY_REPAIRED_MODERN_F1_CAPABILITY_COMPOSITION_NEXT",
         "ACTIVE_MODERN_F1_CONFIG_COMPOSITION_VALID_FRESH_STANDING_BOOTSTRAP_PREREG_NEXT",
         "ACTIVE_MODERN_F1_STANDING_BOOTSTRAP_TARGET_FROZEN_EXECUTION_NEXT",
         "ACTIVE_MODERN_F1_STANDING_BOOTSTRAP_QUERY_RESTORED_JOINT_ZERO_COLOCATION_REVIEW_NEXT",
+        "ACTIVE_F1V16_MATCHED_STANDING_ENTRY_IDENTIFIABILITY_CORRECTION_PREREG_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.445" in status and "1195" in status and "node_input" in status and "0.270.0" in status and "FPLA" in status
@@ -7988,6 +7996,7 @@ def test_v0446_blocks_structural_zero_bootstrap_and_admits_generic_trace_evolvab
         "ACTIVE_MODERN_F1_CONFIG_COMPOSITION_VALID_FRESH_STANDING_BOOTSTRAP_PREREG_NEXT",
         "ACTIVE_MODERN_F1_STANDING_BOOTSTRAP_TARGET_FROZEN_EXECUTION_NEXT",
         "ACTIVE_MODERN_F1_STANDING_BOOTSTRAP_QUERY_RESTORED_JOINT_ZERO_COLOCATION_REVIEW_NEXT",
+        "ACTIVE_F1V16_MATCHED_STANDING_ENTRY_IDENTIFIABILITY_CORRECTION_PREREG_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.446" in status and "175101..175108" in status and "trace width=3" in status and "0.270.0" in status and "FPLA" in status
@@ -8045,6 +8054,7 @@ def test_v0447_generic_trace_projection_birth_evolvability_is_existing_owner_def
         "ACTIVE_MODERN_F1_CONFIG_COMPOSITION_VALID_FRESH_STANDING_BOOTSTRAP_PREREG_NEXT",
         "ACTIVE_MODERN_F1_STANDING_BOOTSTRAP_TARGET_FROZEN_EXECUTION_NEXT",
         "ACTIVE_MODERN_F1_STANDING_BOOTSTRAP_QUERY_RESTORED_JOINT_ZERO_COLOCATION_REVIEW_NEXT",
+        "ACTIVE_F1V16_MATCHED_STANDING_ENTRY_IDENTIFIABILITY_CORRECTION_PREREG_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.447" in status and "600/601/602/603" in status and "175101..175108" in status and "0.270.0" in status and "FPLA" in status
@@ -8120,6 +8130,7 @@ def test_v0448_modern_subject_vm_f1_ecology_config_composition_is_owner_by_owner
         "ACTIVE_MODERN_F1_CONFIG_COMPOSITION_VALID_FRESH_STANDING_BOOTSTRAP_PREREG_NEXT",
         "ACTIVE_MODERN_F1_STANDING_BOOTSTRAP_TARGET_FROZEN_EXECUTION_NEXT",
         "ACTIVE_MODERN_F1_STANDING_BOOTSTRAP_QUERY_RESTORED_JOINT_ZERO_COLOCATION_REVIEW_NEXT",
+        "ACTIVE_F1V16_MATCHED_STANDING_ENTRY_IDENTIFIABILITY_CORRECTION_PREREG_NEXT",
         "ACTIVE_MODERN_F1_STANDING_BOOTSTRAP_TARGET_FROZEN_EXECUTION_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
@@ -8185,6 +8196,7 @@ def test_v0449_modern_f1_standing_bootstrap_supply_target_is_frozen_before_fresh
     assert issue["status"] in {
         "ACTIVE_MODERN_F1_STANDING_BOOTSTRAP_TARGET_FROZEN_EXECUTION_NEXT",
         "ACTIVE_MODERN_F1_STANDING_BOOTSTRAP_QUERY_RESTORED_JOINT_ZERO_COLOCATION_REVIEW_NEXT",
+        "ACTIVE_F1V16_MATCHED_STANDING_ENTRY_IDENTIFIABILITY_CORRECTION_PREREG_NEXT",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "0.270.0" in status
@@ -8209,9 +8221,8 @@ def test_v0450_modern_f1_standing_bootstrap_restores_query_supply_but_final_join
     raw_sha="d2f27157858cc649ec61ec5cefe9f767b5b8570be73e8faa5d04a2a362c340ed"
     sum_can="03d7da3f83c5a24e5f1c99a1d279dd2b12615185c104b618fb1197d569822370"
     sum_sha="a9dcca3bd78f02fc8deb11e408663a1d49f950f468825071c3351faa42e871a1"
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[review]
-    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==review
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]!=rid
+    assert experiments[rid]["next_experiment_ids"]==[review]
     x=experiments[rid]; pr=x["protocol"]
     assert x["status"]=="COMPLETE_FIXED_MODERN_F1_STANDING_BOOTSTRAP_QUERY_SUPPLY_RESTORED_FINAL_JOINT_ZERO_ATTRIBUTION_NEXT"
     assert pr["source_commit"]=="f25bacab" and pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["formal_supply_execution_count"]==1
@@ -8241,11 +8252,73 @@ def test_v0450_modern_f1_standing_bootstrap_restores_query_supply_but_final_join
     assert de["status"]=="QUERY_ZERO_BLOCKER_RESOLVED_STANDING_FINAL_JOINT_ZERO_FROZEN_COLOCATION_ATTRIBUTION_NEXT_SELECTION_HOLD" and de["next_p0"]==review
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
     nx=experiments[review]; npr=nx["protocol"]
-    assert nx["status"]=="PENDING_ZERO_SIM_FROZEN_178XXX_STANDING_ZERO_JOINT_COLOCATION_ATTRIBUTION"
+    assert nx["status"] in {
+        "PENDING_ZERO_SIM_FROZEN_178XXX_STANDING_ZERO_JOINT_COLOCATION_ATTRIBUTION",
+        "COMPLETE_ZERO_SIM_EXACT_178XXX_ATTRIBUTION_F1V16_ENTRY_MODEL_MISMATCH_CORRECTED_MATCHED_PREREG_NEXT",
+    }
     assert npr["simulation_runs"]==npr["simulation_step_calls"]==npr["fresh_supply_runs"]==0 and npr["exact_replay_required"] is True
     assert npr["formal_final_query_positive"]==161 and npr["formal_final_downstream_positive"]==2 and npr["formal_final_joint_positive"]==0
     assert npr["selection_qualification"] is npr["V7_authorized"] is False
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
-    assert issue["status"]=="ACTIVE_MODERN_F1_STANDING_BOOTSTRAP_QUERY_RESTORED_JOINT_ZERO_COLOCATION_REVIEW_NEXT" and issue["next_experiment_ids"]==[review]
+    assert issue["status"] in {
+        "ACTIVE_MODERN_F1_STANDING_BOOTSTRAP_QUERY_RESTORED_JOINT_ZERO_COLOCATION_REVIEW_NEXT",
+        "ACTIVE_F1V16_MATCHED_STANDING_ENTRY_IDENTIFIABILITY_CORRECTION_PREREG_NEXT",
+    }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.450" in status and "161" in status and "12288" in status and "0.270.0" in status and "FPLA" in status
+
+
+
+def test_v0451_exact_replay_finds_sparse_downstream_and_corrects_f1v16_matched_entry_identity() -> None:
+    import hashlib
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="REVIEW_MODERN_F1_STANDING_BOOTSTRAP_ZERO_JOINT_COLOCATION_SOURCE_FIRST"
+    nxt="PREREGISTER_FRESH_EXACT_F1V16_MATCHED_MODERN_SUBJECT_VM_STANDING_ENTRY_SUPPLY_AUDIT"
+    source="docs/迭代/v0.451_modern_f1_standing_zero_joint_colocation_and_entry_identifiability_source-first审查.md"
+    base="studies/d1z_subject_vm_modern_f1_standing_bootstrap_zero_joint_colocation_review_v1"
+    attribution=f"{base}/attribution.json"; audit=f"{base}/source_audit.json"
+    evid="EVID-SUBJECT-NN-MODERN-F1-STANDING-ZERO-JOINT-COLOCATION-ENTRY-IDENTIFIABILITY-REVIEW"
+    dec="DEC-SUBJECT-NN-MODERN-F1-STANDING-ZERO-JOINT-COLOCATION-ENTRY-IDENTIFIABILITY-REVIEW"
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[nxt]
+    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==nxt
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="COMPLETE_ZERO_SIM_EXACT_178XXX_ATTRIBUTION_F1V16_ENTRY_MODEL_MISMATCH_CORRECTED_MATCHED_PREREG_NEXT"
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==pr["fresh_supply_runs"]==0
+    assert pr["formal_digest_exact_sources"]==8 and pr["formal_final_query_positive"]==161 and pr["formal_final_downstream_positive"]==2 and pr["formal_final_joint_positive"]==0
+    assert pr["final_query_axis_marginals"]=={"reader":7,"locus":1,"fact":18,"future":1,"downstream":0,"joint":0}
+    assert pr["final_query_axis_count_distribution"]=={"0":137,"1":22,"2":1,"3":1}
+    assert pr["final_downstream_lineages"]==[{"source":178117,"ordinal":444},{"source":178125,"ordinal":306}]
+    assert abs(pr["fixed_marginal_zero_overlap_probability"]-0.9229225093482906)<1e-15
+    assert pr["query_downstream_repulsion_supported"] is pr["edge_neutralization_explains_zero_joint"] is False
+    assert pr["downstream_conjunction_sparse"] is True
+    assert (pr["actual_f1_v16_physical_founders_per_source"],pr["actual_f1_v16_standing_donors_per_source"],pr["actual_f1_v16_matched_mates_per_source"])==(512,256,256)
+    assert pr["actual_f1_v16_independent_final_structures_across_8_sources"]==2048 and pr["actual_f1_v16_physical_lineages_across_8_sources"]==4096 and pr["actual_f1_v16_three_generation_standing_mutation_births"]==6144
+    assert pr["v0449_v0450_independent_standing_supply_audit_valid"] is True
+    assert pr["v0449_v0450_exact_selection_entry_distribution"] is pr["v0450_selection_entry_prevalence_interpretation_authorized"] is False
+    assert pr["existing_generic_fields_can_express_missing_fact_path"] is True
+    assert pr["recombination_or_correlated_mutation_admitted"] is pr["selection_qualification"] is pr["V7_authorized"] is False
+    assert hashlib.sha256((ROOT/attribution).read_bytes()).hexdigest()==pr["attribution_file_sha256"]=="f29171f6e9b14a2286161c3efd4dd253632a75214dc930103b2e7a531c7aa813"
+    assert hashlib.sha256((ROOT/audit).read_bytes()).hexdigest()==pr["source_audit_file_sha256"]=="813df39908e8709ab52515f3023310045bd7faef44846f34eea16669814467ff"
+    a=_json(audit)
+    assert a["summary_sha256"]==pr["source_audit_sha256"]=="513e2747f86531e78503c7236ead14cd3bab796e33fe02958b1247f6b4be4910"
+    assert a["f1_v16_entry_mechanics"]["standing_generated_on_donors_only"] is a["f1_v16_entry_mechanics"]["mate_structure_exact_copy_from_donor"] is True
+    assert a["v0449_v0450_independent_standing_supply_audit_valid"] is True and a["v0449_v0450_exact_selection_entry_distribution"] is False
+    ev=evidence[evid]; de=decisions[dec]
+    assert ev["status"]=="EXACT_178XXX_REPLAY_DOWNSTREAM_SPARSE_NO_REPULSION_F1V16_MATCHED_ENTRY_MODEL_MISMATCH"
+    assert de["status"]=="DOWNGRADE_V0450_SELECTION_ENTRY_INTERPRETATION_PREREGISTER_FRESH_EXACT_F1V16_MATCHED_ENTRY_SELECTION_HOLD" and de["next_p0"]==nxt
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    nx=experiments[nxt]; npr=nx["protocol"]
+    assert nx["status"]=="PENDING_FRESH_EXACT_F1V16_MATCHED_MODERN_SUBJECT_VM_STANDING_ENTRY_SUPPLY_PREREGISTRATION"
+    assert (npr["source_count"],npr["physical_founders_per_source"],npr["standing_donors_per_source"],npr["matched_mates_per_source"],npr["replacement_generations"])==(8,512,256,256,3)
+    assert npr["fixed_standing_mutation_births"]==6144 and npr["independent_final_structures"]==2048 and npr["physical_matched_lineages"]==4096
+    assert npr["fresh_target_created"] is npr["fresh_identity_audit_complete"] is npr["selection_qualification"] is npr["V7_authorized"] is False
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
+    assert issue["status"]=="ACTIVE_F1V16_MATCHED_STANDING_ENTRY_IDENTIFIABILITY_CORRECTION_PREREG_NEXT" and issue["next_experiment_ids"]==[nxt]
+    status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+    assert sum(1 for _ in status.splitlines())<160 and "state/governance_manifest.json" in status and "v0.451" in status and "6144" in status and "2048" in status and "0.270.0" in status

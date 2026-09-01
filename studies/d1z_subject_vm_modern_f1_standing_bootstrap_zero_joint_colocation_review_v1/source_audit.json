@@ -1,0 +1,130 @@
+{
+  "V7_authorized": false,
+  "actual_f1_v16_independent_final_structures_across_8_sources": 2048,
+  "actual_f1_v16_independent_standing_structures_per_source": 256,
+  "actual_f1_v16_physical_matched_lineages_across_8_sources": 4096,
+  "actual_f1_v16_standing_mutation_births_across_8_sources_three_generations": 6144,
+  "all_formal_digests_exact": true,
+  "attribution_file_sha256": "f29171f6e9b14a2286161c3efd4dd253632a75214dc930103b2e7a531c7aa813",
+  "attribution_path": "studies/d1z_subject_vm_modern_f1_standing_bootstrap_zero_joint_colocation_review_v1/attribution.json",
+  "downstream_conjunction_sparse": true,
+  "edge_neutralization_explains_zero_joint": false,
+  "edge_sidecar": {
+    "edge_lt8_downstream": 0,
+    "edge_lt8_query": 1,
+    "edge_lt8_query_score_ge2": 0,
+    "edge_lt8_total": 17
+  },
+  "existing_generic_fields_can_express_missing_fact_path": true,
+  "f1_v16_entry_mechanics": {
+    "donor_mate_pair_is_experimental_control_not_reproduction_crossover": true,
+    "independent_final_standing_structures_per_source": 256,
+    "matched_mates_per_source": 256,
+    "mate_structure_exact_copy_from_donor": true,
+    "physical_founders_per_source": 512,
+    "physical_lineages_after_exact_copy_per_source": 512,
+    "source_commit": "7849ded8",
+    "source_file_sha256": "df9aeb37cb121c1ae9b50449473140f2356def8d67f2d1c297e956f6f8121518",
+    "source_path": "src/se/experiments/catalytic_feedback_network_incubation_f1_within_world_selection.py",
+    "standing_donors_per_source": 256,
+    "standing_generated_on_donors_only": true
+  },
+  "final_downstream_descriptors": [
+    {
+      "final_query": false,
+      "final_structural_sha256": "5aabe39165728016a96d2c5975514b23eb5aacfcf01ca03e1a8024eb77902cad",
+      "history": [
+        {
+          "axis_key": "----",
+          "edge_count": 8,
+          "generation": 1,
+          "query": false
+        },
+        {
+          "axis_key": "RLFF",
+          "edge_count": 8,
+          "generation": 2,
+          "query": false
+        },
+        {
+          "axis_key": "RLFF",
+          "edge_count": 8,
+          "generation": 3,
+          "query": false
+        }
+      ],
+      "ordinal": 444,
+      "source": 178117
+    },
+    {
+      "final_query": false,
+      "final_structural_sha256": "d4d3f3f9b1bd2dd96fc2321ebb7abb5605dbd9aaab49d1d86efa034e64394a6c",
+      "history": [
+        {
+          "axis_key": "R---",
+          "edge_count": 8,
+          "generation": 1,
+          "query": false
+        },
+        {
+          "axis_key": "RLFF",
+          "edge_count": 8,
+          "generation": 2,
+          "query": false
+        },
+        {
+          "axis_key": "RLFF",
+          "edge_count": 8,
+          "generation": 3,
+          "query": false
+        }
+      ],
+      "ordinal": 306,
+      "source": 178125
+    }
+  ],
+  "final_query_axis_count_distribution": {
+    "0": 137,
+    "1": 22,
+    "2": 1,
+    "3": 1
+  },
+  "final_query_axis_marginals": {
+    "downstream": 0,
+    "fact": 18,
+    "future": 1,
+    "joint": 0,
+    "locus": 1,
+    "reader": 7
+  },
+  "fixed_marginal_downstream_colocation": {
+    "expected_overlap_if_random_fixed_marginals": 0.07861328125,
+    "observed_overlap": 0,
+    "other_marginal": 2,
+    "p_zero_overlap_fixed_marginals": 0.9229225093482906,
+    "population": 4096,
+    "query_marginal": 161
+  },
+  "formal_final_counts": {
+    "downstream_positive": 2,
+    "joint_positive": 0,
+    "query_positive": 161
+  },
+  "fresh_supply_runs": 0,
+  "next_p0": "PREREGISTER_FRESH_EXACT_F1V16_MATCHED_MODERN_SUBJECT_VM_STANDING_ENTRY_SUPPLY_AUDIT",
+  "query_downstream_repulsion_supported": false,
+  "recombination_or_correlated_mutation_admitted": false,
+  "replay_source_commit": "7849ded8",
+  "review_experiment_id": "REVIEW_MODERN_F1_STANDING_BOOTSTRAP_ZERO_JOINT_COLOCATION_SOURCE_FIRST",
+  "schema": "se-subject-vm-modern-f1-standing-zero-joint-colocation-review-v1",
+  "selection_qualification": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "summary_sha256": "513e2747f86531e78503c7236ead14cd3bab796e33fe02958b1247f6b4be4910",
+  "v0449_modeled_final_independent_structures": 4096,
+  "v0449_modeled_founders_per_source": 512,
+  "v0449_modeled_independent_lineages_per_source": 512,
+  "v0449_v0450_exact_selection_entry_distribution": false,
+  "v0449_v0450_independent_standing_supply_audit_valid": true,
+  "v0450_selection_entry_prevalence_interpretation_authorized": false
+}
