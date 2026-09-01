@@ -9968,6 +9968,38 @@
       ],
       "claim_boundary": "Fixed one-birth structural supply at existing project anchors. Zero joint does not overturn maximal operator reachability and does not establish multigeneration evolutionary or Selection failure.",
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_birth_mutation_intensity_anchor_supply_v1"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-INTENSITY-ANCHOR-ZERO-JOINT-COMPOSITION-GAP-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_FULL_SUPPORT_INTENSITY_ANCHOR_ZERO_JOINT_COMPOSITION_GAP",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "FORMAL_REPLAY_EXACT_DOWNSTREAM_SUPPLY_SEPARATED_FROM_QUERY_LINEAGE_MULTISTEP_COLOCATION_GAP_IDENTIFIED",
+      "source_doc": "docs/迭代/v0.434_existing_anchor_zero_joint_composition_gap_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "findings": {
+        "formal_replay_exact": true,
+        "downstream_positive_total": 19,
+        "downstream_positive_from_query_positive_parents": 0,
+        "downstream_positive_child_query_positive": 0,
+        "query_positive_parent_count": 318,
+        "query_parent_empty_downstream_axes_count": 256,
+        "standing_query_lineage_births": 1272,
+        "standing_TTT_births": 254,
+        "standing_near_miss_missing_fact": 9,
+        "standing_near_miss_missing_future": 2,
+        "trace_retarget_mutation_necessity_established": false,
+        "three_generation_neutral_accumulation_next": true
+      },
+      "artifacts": [
+        "docs/迭代/v0.434_existing_anchor_zero_joint_composition_gap_source-first审查.md",
+        "studies/d1z_subject_vm_generic_full_support_birth_mutation_intensity_anchor_supply_v1/posthoc_composition_gap_attribution.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-BIRTH-MUTATION-INTENSITY-ANCHOR-SUPPLY-RESULT",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-LINEAGE-GENERIC-BIRTH-MUTATION-SUPPLY-RESULT"
+      ],
+      "claim_boundary": "Deterministic structural replay only. Does not establish owner causal necessity, mutation prevalence, Selection failure or trace-retarget necessity."
     }
   ]
 }

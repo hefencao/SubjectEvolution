@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_GENERIC_FULL_SUPPORT_BIRTH_MUTATION_INTENSITY_ANCHOR_SUPPLY_AUDIT",
+  "active_experiment_id": "REVIEW_GENERIC_FULL_SUPPORT_INTENSITY_ANCHOR_ZERO_JOINT_COMPOSITION_GAP",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_FULL_SUPPORT_INTENSITY_ANCHOR_ZERO_JOINT_COMPOSITION_GAP"
+    "PREREGISTER_FRESH_GENERIC_FULL_SUPPORT_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_AUDIT"
   ],
   "experiments": [
     {
@@ -24326,12 +24326,12 @@
     {
       "id": "REVIEW_GENERIC_FULL_SUPPORT_INTENSITY_ANCHOR_ZERO_JOINT_COMPOSITION_GAP",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIM_EXISTING_ANCHOR_ZERO_JOINT_COMPOSITION_GAP_REVIEW",
+      "status": "COMPLETE_ZERO_SIM_FORMAL_REPLAY_EXACT_QUERY_LINEAGE_FIELD_COLOCATION_AND_ACCUMULATION_GAP",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Replay only frozen v0.433 parent/child identities to locate why existing-anchor generic mutation creates some downstream-positive children but never co-locates downstream with query-positive lineage in the fixed budget.",
       "parent_experiment_id": "EXECUTE_GENERIC_FULL_SUPPORT_BIRTH_MUTATION_INTENSITY_ANCHOR_SUPPLY_AUDIT",
-      "source_doc": "docs/迭代/v0.433_generic_full_support_birth_mutation_intensity_anchor_supply结果.md",
+      "source_doc": "docs/迭代/v0.434_existing_anchor_zero_joint_composition_gap_source-first审查.md",
       "stop_conditions": [
         "Simulation and Simulation.step remain zero.",
         "No new fresh random supply or pool widening.",
@@ -24347,13 +24347,71 @@
         "owner_ablation_authorized": false,
         "new_probability_choice_allowed": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "formal_result_replay_exact": true,
+        "formal_panel_digest_exact_count": 2,
+        "replay_identity_count": 6144,
+        "replay_birth_evaluation_count": 12288,
+        "attribution_path": "studies/d1z_subject_vm_generic_full_support_birth_mutation_intensity_anchor_supply_v1/posthoc_composition_gap_attribution.json",
+        "attribution_summary_sha256": "d50b3793bfc23f6a96e6168968cd7ce821283dcd1b7ee10f38f2d1306109e26f",
+        "attribution_file_sha256": "2f043b12196e9db393efb179292274285c7b87b5c5ad7c47bef46054eae78244",
+        "downstream_positive_total": 19,
+        "downstream_positive_from_parent_query": 0,
+        "downstream_positive_child_query_positive": 0,
+        "query_positive_parent_count": 318,
+        "standing_query_lineage_births": 1272,
+        "standing_all_three_owner_mutation_count": 254,
+        "standing_reader_locus_future_missing_fact": 9,
+        "standing_reader_locus_fact_missing_future": 2,
+        "trace_retarget_mutation_necessity_established": false,
+        "multistep_accumulation_review_admitted": true,
+        "next_p0": "PREREGISTER_FRESH_GENERIC_FULL_SUPPORT_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_AUDIT"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-BIRTH-MUTATION-INTENSITY-ANCHOR-SUPPLY-RESULT",
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-INTENSITY-ANCHOR-ZERO-JOINT-COMPOSITION-GAP-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Frozen v0.433 replay is hash-exact. All 19 downstream-positive children arise in query-negative lineages; query-positive standing lineages have substantial multi-owner mutation (TTT=254) and 11 near-misses but zero full downstream. The immediate bottleneck is field-level co-location/accumulation inside query-positive lineages, not owner mutation absence. Trace retarget/source-specific mutation remains unadmitted; fresh three-generation neutral standing accumulation prereg is next.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_FRESH_GENERIC_FULL_SUPPORT_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_AUDIT"
+      ]
+    },
+    {
+      "id": "PREREGISTER_FRESH_GENERIC_FULL_SUPPORT_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_AUDIT",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_FRESH_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Preregister a fresh zero-Simulation three-generation one-to-one neutral lineage audit using the unchanged standing-full-support generic profile to test whether sparse query+downstream structure can accumulate across inherited births without Selection.",
+      "parent_experiment_id": "REVIEW_GENERIC_FULL_SUPPORT_INTENSITY_ANCHOR_ZERO_JOINT_COMPOSITION_GAP",
+      "source_doc": "docs/迭代/v0.434_existing_anchor_zero_joint_composition_gap_source-first审查.md",
+      "stop_conditions": [
+        "Preregister fresh founder/descendant identities and all lineage budgets before reading fresh supply.",
+        "Use standing-full-support profile exactly as v0.432: owner p=0.75, field p=0.65, eligibility=0.5, disable=0.05.",
+        "Use exactly three one-to-one replacement generations from existing standing-variation authority.",
+        "Execute all lineages independent of query/downstream status; no outcome-conditioned branching.",
+        "Simulation and Simulation.step remain zero.",
+        "No trace-port retarget/source-specific motif/latent owner/Selection/V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_target_created": false,
+        "replacement_generations": 3,
+        "one_to_one_neutral_replacement": true,
+        "standing_profile_reused_exactly": true,
+        "founder_query_status_used_for_execution": false,
+        "new_probability_choice_allowed": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-BIRTH-MUTATION-INTENSITY-ANCHOR-SUPPLY-RESULT"
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-INTENSITY-ANCHOR-ZERO-JOINT-COMPOSITION-GAP-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation composition-gap attribution; no replay result recorded yet.",
+      "result_summary": "Pending fresh preregistration; no new founder or descendant supply read.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

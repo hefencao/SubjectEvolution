@@ -7175,9 +7175,8 @@ def test_v0433_existing_anchor_full_support_supply_is_zero_joint_without_overtur
     summary="studies/d1z_subject_vm_generic_full_support_birth_mutation_intensity_anchor_supply_v1/result_summary.json"
     evid="EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-BIRTH-MUTATION-INTENSITY-ANCHOR-SUPPLY-RESULT"
     dec="DEC-SUBJECT-NN-GENERIC-FULL-SUPPORT-BIRTH-MUTATION-INTENSITY-ANCHOR-SUPPLY-RESULT"
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[review]
-    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==review
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]!=rid
+    assert review in experiments
     x=experiments[rid]; pr=x["protocol"]
     assert x["status"]=="COMPLETE_ZERO_SIM_ECOLOGICAL_AND_STANDING_JOINT_ZERO_EXISTING_ANCHOR_COMPOSITION_SUPPLY_GAP"
     assert pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["formal_static_execution_count"]==1
@@ -7201,10 +7200,62 @@ def test_v0433_existing_anchor_full_support_supply_is_zero_joint_without_overtur
     assert de["status"]=="EXISTING_ANCHOR_ONE_BIRTH_JOINT_ZERO_COMPOSITION_GAP_REVIEW_NEXT_NO_WIDENING_SELECTION" and de["next_p0"]==review
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
     nxt=experiments[review]
-    assert nxt["status"]=="PENDING_ZERO_SIM_EXISTING_ANCHOR_ZERO_JOINT_COMPOSITION_GAP_REVIEW"
+    assert nxt["status"] in {"PENDING_ZERO_SIM_EXISTING_ANCHOR_ZERO_JOINT_COMPOSITION_GAP_REVIEW","COMPLETE_ZERO_SIM_FORMAL_REPLAY_EXACT_QUERY_LINEAGE_FIELD_COLOCATION_AND_ACCUMULATION_GAP"}
     assert nxt["protocol"]["simulation_runs"]==nxt["protocol"]["simulation_step_calls"]==nxt["protocol"]["fresh_supply_runs"]==0
     assert nxt["protocol"]["frozen_identity_replay_only"] is True and nxt["protocol"]["owner_ablation_authorized"] is nxt["protocol"]["new_probability_choice_allowed"] is False
-    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
-    assert issue["status"]=="ACTIVE_EXISTING_ANCHOR_ZERO_JOINT_COMPOSITION_GAP_REVIEW_NEXT" and issue["next_experiment_ids"]==[review]
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
-    assert sum(1 for _ in status.splitlines())<160 and "v0.433" in status and "4548/3116/3434" in status
+    assert sum(1 for _ in status.splitlines())<160
+
+
+
+def test_v0434_zero_joint_attribution_identifies_query_lineage_multistep_colocation_gap() -> None:
+    import hashlib
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="REVIEW_GENERIC_FULL_SUPPORT_INTENSITY_ANCHOR_ZERO_JOINT_COMPOSITION_GAP"
+    nxt="PREREGISTER_FRESH_GENERIC_FULL_SUPPORT_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_AUDIT"
+    source="docs/迭代/v0.434_existing_anchor_zero_joint_composition_gap_source-first审查.md"
+    attr="studies/d1z_subject_vm_generic_full_support_birth_mutation_intensity_anchor_supply_v1/posthoc_composition_gap_attribution.json"
+    evid="EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-INTENSITY-ANCHOR-ZERO-JOINT-COMPOSITION-GAP-REVIEW"
+    dec="DEC-SUBJECT-NN-GENERIC-FULL-SUPPORT-INTENSITY-ANCHOR-ZERO-JOINT-COMPOSITION-GAP-REVIEW"
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[nxt]
+    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==nxt
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="COMPLETE_ZERO_SIM_FORMAL_REPLAY_EXACT_QUERY_LINEAGE_FIELD_COLOCATION_AND_ACCUMULATION_GAP"
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==pr["fresh_supply_runs"]==0 and pr["owner_ablation_authorized"] is False
+    assert pr["formal_result_replay_exact"] is True and pr["formal_panel_digest_exact_count"]==2
+    assert pr["replay_identity_count"]==6144 and pr["replay_birth_evaluation_count"]==12288
+    assert pr["downstream_positive_total"]==19 and pr["downstream_positive_from_parent_query"]==0 and pr["downstream_positive_child_query_positive"]==0
+    assert pr["query_positive_parent_count"]==318 and pr["standing_query_lineage_births"]==1272 and pr["standing_all_three_owner_mutation_count"]==254
+    assert pr["standing_reader_locus_future_missing_fact"]==9 and pr["standing_reader_locus_fact_missing_future"]==2
+    assert pr["trace_retarget_mutation_necessity_established"] is False and pr["multistep_accumulation_review_admitted"] is True
+    a=_json(attr)
+    assert a["summary_sha256"]==pr["attribution_summary_sha256"] and hashlib.sha256((ROOT/attr).read_bytes()).hexdigest()==pr["attribution_file_sha256"]
+    assert a["formal_digest_exact_all_panels"] is True
+    assert a["findings"]=={"downstream_positive_child_query_positive_all_profiles":0,"downstream_positive_count_all_profiles":19,"downstream_positive_from_parent_query_all_profiles":0,"formal_replay_exact":True}
+    assert a["query_positive_parent_axis_combos"]=={"Q1R0L0F0U0D0":256,"Q1R0L0F1U0D0":36,"Q1R1L0F0U0D0":16,"Q1R1L0F1U0D0":2,"Q1R1L1F0U0D0":7,"Q1R1L1F0U1D0":1}
+    assert a["standing_query_lineage_all_three_owner_mutation_count"]==254
+    assert a["standing_near_miss_reader_locus_future_missing_fact"]==9 and a["standing_near_miss_reader_locus_fact_missing_future"]==2
+    assert len(a["standing_query_lineage_near_miss_records"])==11
+    flags=a["interpretation_flags"]
+    assert flags["all_downstream_positive_children_from_query_negative_parents"] is flags["all_downstream_positive_children_query_negative"] is True
+    assert flags["owner_comutation_absence_explains_standing_zero"] is flags["query_loss_alone_explains_standing_zero"] is flags["trace_retarget_mutation_necessity_established"] is False
+    assert flags["multi_step_accumulation_review_admitted"] is True
+    ev=evidence[evid]; de=decisions[dec]
+    assert ev["status"]=="FORMAL_REPLAY_EXACT_DOWNSTREAM_SUPPLY_SEPARATED_FROM_QUERY_LINEAGE_MULTISTEP_COLOCATION_GAP_IDENTIFIED"
+    assert ev["findings"]["query_parent_empty_downstream_axes_count"]==256 and ev["findings"]["standing_TTT_births"]==254
+    assert de["status"]=="FIELD_COLOCATION_AND_MULTISTEP_ACCUMULATION_GAP_THREE_GENERATION_NEUTRAL_STANDING_PREREG_NEXT_NO_NEW_OPERATOR" and de["next_p0"]==nxt
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    nx=experiments[nxt]
+    assert nx["status"]=="PENDING_FRESH_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_PREREGISTRATION"
+    assert nx["protocol"]["replacement_generations"]==3 and nx["protocol"]["one_to_one_neutral_replacement"] is nx["protocol"]["standing_profile_reused_exactly"] is True
+    assert nx["protocol"]["founder_query_status_used_for_execution"] is nx["protocol"]["new_probability_choice_allowed"] is nx["protocol"]["selection_qualification"] is nx["protocol"]["V7_authorized"] is False
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
+    assert issue["status"]=="ACTIVE_QUERY_LINEAGE_FIELD_COLOCATION_MULTISTEP_ACCUMULATION_PREREG_NEXT" and issue["next_experiment_ids"]==[nxt]
+    status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+    assert sum(1 for _ in status.splitlines())<160 and "v0.434" in status and "0/19" in status and "TTT" in status

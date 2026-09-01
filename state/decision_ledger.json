@@ -4439,6 +4439,18 @@
         "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-LINEAGE-GENERIC-BIRTH-MUTATION-SUPPLY-RESULT"
       ],
       "next_p0": "REVIEW_GENERIC_FULL_SUPPORT_INTENSITY_ANCHOR_ZERO_JOINT_COMPOSITION_GAP"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-GENERIC-FULL-SUPPORT-INTENSITY-ANCHOR-ZERO-JOINT-COMPOSITION-GAP-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_FULL_SUPPORT_INTENSITY_ANCHOR_ZERO_JOINT_COMPOSITION_GAP",
+      "status": "FIELD_COLOCATION_AND_MULTISTEP_ACCUMULATION_GAP_THREE_GENERATION_NEUTRAL_STANDING_PREREG_NEXT_NO_NEW_OPERATOR",
+      "source_doc": "docs/迭代/v0.434_existing_anchor_zero_joint_composition_gap_source-first审查.md",
+      "decision": "Do not add trace-port retarget or source-specific mutation: formal replay shows all existing-anchor downstream positives occurred outside query-positive lineages, while query-positive standing lineages had many multi-owner mutations and 11 near-misses but no full downstream. The minimum generic next test is fresh fixed three-generation one-to-one standing mutation accumulation using unchanged existing anchors and no Selection.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-INTENSITY-ANCHOR-ZERO-JOINT-COMPOSITION-GAP-REVIEW",
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-BIRTH-MUTATION-INTENSITY-ANCHOR-SUPPLY-RESULT"
+      ],
+      "next_p0": "PREREGISTER_FRESH_GENERIC_FULL_SUPPORT_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_AUDIT"
     }
   ]
 }

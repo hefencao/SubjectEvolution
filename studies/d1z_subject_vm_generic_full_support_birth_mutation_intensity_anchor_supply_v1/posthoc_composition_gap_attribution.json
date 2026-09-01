@@ -1,0 +1,1060 @@
+{
+  "claim_boundary": "Deterministic replay of the frozen v0.433 identities only; structural attribution, not owner causal necessity or new supply.",
+  "findings": {
+    "downstream_positive_child_query_positive_all_profiles": 0,
+    "downstream_positive_count_all_profiles": 19,
+    "downstream_positive_from_parent_query_all_profiles": 0,
+    "formal_replay_exact": true
+  },
+  "formal_digest_exact_all_panels": true,
+  "formal_result_canonical_sha256": "a701d01b655d5204b1ca108eaa2235c96629db187bd88d166729f2096ad61540",
+  "fresh_supply_runs": 0,
+  "interpretation_flags": {
+    "all_downstream_positive_children_from_query_negative_parents": true,
+    "all_downstream_positive_children_query_negative": true,
+    "multi_step_accumulation_review_admitted": true,
+    "owner_comutation_absence_explains_standing_zero": false,
+    "query_loss_alone_explains_standing_zero": false,
+    "trace_retarget_mutation_necessity_established": false
+  },
+  "owner_ablation_runs": 0,
+  "panels": {
+    "P1": {
+      "digest_exact": true,
+      "ecological-full-support": {
+        "downstream_records": [
+          {
+            "child_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "child_ordinal": 0,
+            "child_query": false,
+            "child_structural_sha256": "b829d6648f4958e018124331b00b80315ab2b61f142d0d511d11410cae7c3eab",
+            "owner_combo": "---",
+            "parent_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "parent_downstream": true,
+            "parent_query": false,
+            "parent_row": 10,
+            "parent_seed": 169114
+          },
+          {
+            "child_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "child_ordinal": 1,
+            "child_query": false,
+            "child_structural_sha256": "b829d6648f4958e018124331b00b80315ab2b61f142d0d511d11410cae7c3eab",
+            "owner_combo": "---",
+            "parent_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "parent_downstream": true,
+            "parent_query": false,
+            "parent_row": 10,
+            "parent_seed": 169114
+          },
+          {
+            "child_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "child_ordinal": 2,
+            "child_query": false,
+            "child_structural_sha256": "b829d6648f4958e018124331b00b80315ab2b61f142d0d511d11410cae7c3eab",
+            "owner_combo": "---",
+            "parent_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "parent_downstream": true,
+            "parent_query": false,
+            "parent_row": 10,
+            "parent_seed": 169114
+          },
+          {
+            "child_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "child_ordinal": 3,
+            "child_query": false,
+            "child_structural_sha256": "b829d6648f4958e018124331b00b80315ab2b61f142d0d511d11410cae7c3eab",
+            "owner_combo": "---",
+            "parent_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "parent_downstream": true,
+            "parent_query": false,
+            "parent_row": 10,
+            "parent_seed": 169114
+          }
+        ],
+        "near_miss_combos_query_lineage": {
+          "R0L0F0U0": 501,
+          "R0L0F1U0": 67,
+          "R1L0F0U0": 28,
+          "R1L0F1U0": 4,
+          "R1L1F0U0": 16
+        },
+        "owner_combos_query_lineage": {
+          "---": 597,
+          "--T": 4,
+          "-T-": 6,
+          "T--": 9
+        },
+        "query_lineage_axis_counts": {
+          "downstream": 0,
+          "fact": 71,
+          "future": 0,
+          "joint": 0,
+          "locus": 16,
+          "reader": 48
+        }
+      },
+      "formal_identity_structure_digest": "fa79f3b37b3156f2d95552d9a97c7c70b0f7e1ac4f657199645ba40ce43173ff",
+      "replay_identity_structure_digest": "fa79f3b37b3156f2d95552d9a97c7c70b0f7e1ac4f657199645ba40ce43173ff",
+      "standing-full-support": {
+        "downstream_records": [
+          {
+            "child_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "child_ordinal": 1,
+            "child_query": false,
+            "child_structural_sha256": "cd75a01cbc29252c700d3db43dcf3503f14981156e83b43329deb81860b12b54",
+            "owner_combo": "TT-",
+            "parent_axes": {
+              "downstream": false,
+              "fact": true,
+              "future": false,
+              "joint": false,
+              "locus": false,
+              "query": false,
+              "reader": false
+            },
+            "parent_downstream": false,
+            "parent_query": false,
+            "parent_row": 1,
+            "parent_seed": 169113
+          },
+          {
+            "child_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "child_ordinal": 0,
+            "child_query": false,
+            "child_structural_sha256": "d38d4db4550498e5c47513c96d5b2ece217ede6812cd1f5631934505870f8035",
+            "owner_combo": "--T",
+            "parent_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "parent_downstream": true,
+            "parent_query": false,
+            "parent_row": 10,
+            "parent_seed": 169114
+          },
+          {
+            "child_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "child_ordinal": 3,
+            "child_query": false,
+            "child_structural_sha256": "3d14c4d44cc2e045b1bd42d8b2a77149f7dac77b1b77b290b9754777d6a2bc98",
+            "owner_combo": "T-T",
+            "parent_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "parent_downstream": true,
+            "parent_query": false,
+            "parent_row": 10,
+            "parent_seed": 169114
+          },
+          {
+            "child_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "child_ordinal": 2,
+            "child_query": false,
+            "child_structural_sha256": "434f35d7ee641929bf64034be87f95ecd45b09fc2e3ff07403043da376fc7a88",
+            "owner_combo": "TT-",
+            "parent_axes": {
+              "downstream": false,
+              "fact": false,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "parent_downstream": false,
+            "parent_query": false,
+            "parent_row": 21,
+            "parent_seed": 169115
+          }
+        ],
+        "near_miss_combos_query_lineage": {
+          "R0L0F0U0": 461,
+          "R0L0F1U0": 107,
+          "R1L0F0U0": 23,
+          "R1L0F1U0": 8,
+          "R1L1F0U0": 11,
+          "R1L1F0U1": 4,
+          "R1L1F1U0": 2
+        },
+        "owner_combos_query_lineage": {
+          "---": 32,
+          "--T": 52,
+          "-T-": 36,
+          "-TT": 44,
+          "T--": 93,
+          "T-T": 138,
+          "TT-": 102,
+          "TTT": 119
+        },
+        "query_lineage_axis_counts": {
+          "downstream": 0,
+          "fact": 117,
+          "future": 4,
+          "joint": 0,
+          "locus": 17,
+          "reader": 48
+        }
+      }
+    },
+    "P2": {
+      "digest_exact": true,
+      "ecological-full-support": {
+        "downstream_records": [
+          {
+            "child_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "child_ordinal": 0,
+            "child_query": false,
+            "child_structural_sha256": "1e2c138d37950f07dd1bf4f58ee28f9a98370b20588c0ec7c33b3ef1e3c6534e",
+            "owner_combo": "---",
+            "parent_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "parent_downstream": true,
+            "parent_query": false,
+            "parent_row": 4,
+            "parent_seed": 169141
+          },
+          {
+            "child_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "child_ordinal": 1,
+            "child_query": false,
+            "child_structural_sha256": "1e2c138d37950f07dd1bf4f58ee28f9a98370b20588c0ec7c33b3ef1e3c6534e",
+            "owner_combo": "---",
+            "parent_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "parent_downstream": true,
+            "parent_query": false,
+            "parent_row": 4,
+            "parent_seed": 169141
+          },
+          {
+            "child_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "child_ordinal": 2,
+            "child_query": false,
+            "child_structural_sha256": "1e2c138d37950f07dd1bf4f58ee28f9a98370b20588c0ec7c33b3ef1e3c6534e",
+            "owner_combo": "---",
+            "parent_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "parent_downstream": true,
+            "parent_query": false,
+            "parent_row": 4,
+            "parent_seed": 169141
+          },
+          {
+            "child_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "child_ordinal": 3,
+            "child_query": false,
+            "child_structural_sha256": "1e2c138d37950f07dd1bf4f58ee28f9a98370b20588c0ec7c33b3ef1e3c6534e",
+            "owner_combo": "---",
+            "parent_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "parent_downstream": true,
+            "parent_query": false,
+            "parent_row": 4,
+            "parent_seed": 169141
+          }
+        ],
+        "near_miss_combos_query_lineage": {
+          "R0L0F0U0": 524,
+          "R0L0F1U0": 76,
+          "R1L0F0U0": 36,
+          "R1L0F1U0": 4,
+          "R1L1F0U0": 12,
+          "R1L1F0U1": 4
+        },
+        "owner_combos_query_lineage": {
+          "---": 645,
+          "--T": 1,
+          "-T-": 4,
+          "T--": 6
+        },
+        "query_lineage_axis_counts": {
+          "downstream": 0,
+          "fact": 80,
+          "future": 4,
+          "joint": 0,
+          "locus": 16,
+          "reader": 56
+        }
+      },
+      "formal_identity_structure_digest": "3ddcc8dd4585471451a5b0e8659413eb093a6c96f353069dc2465f922a39aa9b",
+      "replay_identity_structure_digest": "3ddcc8dd4585471451a5b0e8659413eb093a6c96f353069dc2465f922a39aa9b",
+      "standing-full-support": {
+        "downstream_records": [
+          {
+            "child_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "child_ordinal": 0,
+            "child_query": false,
+            "child_structural_sha256": "abe1984c3361504645256900ac1a8c55e17082d384b6314c4543dea11d684044",
+            "owner_combo": "T--",
+            "parent_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "parent_downstream": true,
+            "parent_query": false,
+            "parent_row": 4,
+            "parent_seed": 169141
+          },
+          {
+            "child_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "child_ordinal": 1,
+            "child_query": false,
+            "child_structural_sha256": "2e9c9aa1b6e301982e4a440fcf60377cc38f6e865e5aa94f7da1dc177759d90e",
+            "owner_combo": "TT-",
+            "parent_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "parent_downstream": true,
+            "parent_query": false,
+            "parent_row": 4,
+            "parent_seed": 169141
+          },
+          {
+            "child_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "child_ordinal": 3,
+            "child_query": false,
+            "child_structural_sha256": "a901f824c041ef65a20be05e64571918f0c3dc5170806ddd393889821b6d313f",
+            "owner_combo": "TT-",
+            "parent_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "parent_downstream": true,
+            "parent_query": false,
+            "parent_row": 4,
+            "parent_seed": 169141
+          },
+          {
+            "child_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "child_ordinal": 1,
+            "child_query": false,
+            "child_structural_sha256": "8ef58b9ff49495bc2dc040922a520e7e772c3f47b50f579dd4f7d47acf113c8f",
+            "owner_combo": "T-T",
+            "parent_axes": {
+              "downstream": false,
+              "fact": true,
+              "future": false,
+              "joint": false,
+              "locus": false,
+              "query": false,
+              "reader": true
+            },
+            "parent_downstream": false,
+            "parent_query": false,
+            "parent_row": 7,
+            "parent_seed": 169142
+          },
+          {
+            "child_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "child_ordinal": 0,
+            "child_query": false,
+            "child_structural_sha256": "a9481954713d89edb3a5a01ede1803320165ca1626844f48805b1db7090ea6e6",
+            "owner_combo": "T-T",
+            "parent_axes": {
+              "downstream": false,
+              "fact": true,
+              "future": false,
+              "joint": false,
+              "locus": false,
+              "query": false,
+              "reader": true
+            },
+            "parent_downstream": false,
+            "parent_query": false,
+            "parent_row": 11,
+            "parent_seed": 169146
+          },
+          {
+            "child_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "child_ordinal": 1,
+            "child_query": false,
+            "child_structural_sha256": "3bbf50d3ad4ca4e9454707760faa666ae0a8658aa59b496141517b9e85e0a65c",
+            "owner_combo": "TTT",
+            "parent_axes": {
+              "downstream": false,
+              "fact": true,
+              "future": false,
+              "joint": false,
+              "locus": false,
+              "query": false,
+              "reader": true
+            },
+            "parent_downstream": false,
+            "parent_query": false,
+            "parent_row": 17,
+            "parent_seed": 169153
+          },
+          {
+            "child_axes": {
+              "downstream": true,
+              "fact": true,
+              "future": true,
+              "joint": false,
+              "locus": true,
+              "query": false,
+              "reader": true
+            },
+            "child_ordinal": 1,
+            "child_query": false,
+            "child_structural_sha256": "4541e3c82506e560653699da52989a3a0c976db3d21e62642b8ce2015b4bfefe",
+            "owner_combo": "TTT",
+            "parent_axes": {
+              "downstream": false,
+              "fact": false,
+              "future": false,
+              "joint": false,
+              "locus": false,
+              "query": false,
+              "reader": true
+            },
+            "parent_downstream": false,
+            "parent_query": false,
+            "parent_row": 12,
+            "parent_seed": 169164
+          }
+        ],
+        "near_miss_combos_query_lineage": {
+          "R0L0F0U0": 476,
+          "R0L0F1U0": 125,
+          "R1L0F0U0": 32,
+          "R1L0F1U0": 6,
+          "R1L1F0U0": 12,
+          "R1L1F0U1": 5
+        },
+        "owner_combos_query_lineage": {
+          "---": 33,
+          "--T": 45,
+          "-T-": 26,
+          "-TT": 58,
+          "T--": 122,
+          "T-T": 126,
+          "TT-": 111,
+          "TTT": 135
+        },
+        "query_lineage_axis_counts": {
+          "downstream": 0,
+          "fact": 131,
+          "future": 5,
+          "joint": 0,
+          "locus": 17,
+          "reader": 55
+        }
+      }
+    }
+  },
+  "query_positive_parent_axis_combos": {
+    "Q1R0L0F0U0D0": 256,
+    "Q1R0L0F1U0D0": 36,
+    "Q1R1L0F0U0D0": 16,
+    "Q1R1L0F1U0D0": 2,
+    "Q1R1L1F0U0D0": 7,
+    "Q1R1L1F0U1D0": 1
+  },
+  "schema": "se-subject-vm-existing-anchor-zero-joint-composition-gap-attribution-v1",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_commit": "a7ba4d43",
+  "standing_near_miss_reader_locus_fact_missing_future": 2,
+  "standing_near_miss_reader_locus_future_missing_fact": 9,
+  "standing_query_lineage_all_three_owner_mutation_count": 254,
+  "standing_query_lineage_near_miss_records": [
+    {
+      "child_axes": {
+        "downstream": false,
+        "fact": false,
+        "future": true,
+        "joint": false,
+        "locus": true,
+        "query": true,
+        "reader": true
+      },
+      "child_ordinal": 1,
+      "child_structural_sha256": "8d50804e50a493e7fb300f585ed6c5e8378b9f8b694dfb9ece6b9e1f5a73a188",
+      "owner_combo": "--T",
+      "panel": "P1",
+      "parent_axes": {
+        "downstream": false,
+        "fact": false,
+        "future": false,
+        "joint": false,
+        "locus": false,
+        "query": true,
+        "reader": true
+      },
+      "parent_row": 3,
+      "parent_seed": 169105
+    },
+    {
+      "child_axes": {
+        "downstream": false,
+        "fact": false,
+        "future": true,
+        "joint": false,
+        "locus": true,
+        "query": true,
+        "reader": true
+      },
+      "child_ordinal": 2,
+      "child_structural_sha256": "0f3e817be1c528df97f1fa70700138d60b4c77be7ff3db25cc0fa5c07dd165db",
+      "owner_combo": "TT-",
+      "panel": "P1",
+      "parent_axes": {
+        "downstream": false,
+        "fact": false,
+        "future": false,
+        "joint": false,
+        "locus": true,
+        "query": true,
+        "reader": true
+      },
+      "parent_row": 4,
+      "parent_seed": 169108
+    },
+    {
+      "child_axes": {
+        "downstream": false,
+        "fact": false,
+        "future": true,
+        "joint": false,
+        "locus": true,
+        "query": true,
+        "reader": true
+      },
+      "child_ordinal": 3,
+      "child_structural_sha256": "cd7db5682f2718a625153cf174906286fdc97972e467cbc6cedeeb9de67700d1",
+      "owner_combo": "TTT",
+      "panel": "P1",
+      "parent_axes": {
+        "downstream": false,
+        "fact": false,
+        "future": false,
+        "joint": false,
+        "locus": true,
+        "query": true,
+        "reader": true
+      },
+      "parent_row": 4,
+      "parent_seed": 169108
+    },
+    {
+      "child_axes": {
+        "downstream": false,
+        "fact": true,
+        "future": false,
+        "joint": false,
+        "locus": true,
+        "query": true,
+        "reader": true
+      },
+      "child_ordinal": 1,
+      "child_structural_sha256": "f8ef699fde6f6445aa465f62e2ee1a61522634c4df8afe64ff1eac5a8ceacd6c",
+      "owner_combo": "T-T",
+      "panel": "P1",
+      "parent_axes": {
+        "downstream": false,
+        "fact": false,
+        "future": false,
+        "joint": false,
+        "locus": false,
+        "query": true,
+        "reader": true
+      },
+      "parent_row": 8,
+      "parent_seed": 169116
+    },
+    {
+      "child_axes": {
+        "downstream": false,
+        "fact": false,
+        "future": true,
+        "joint": false,
+        "locus": true,
+        "query": true,
+        "reader": true
+      },
+      "child_ordinal": 1,
+      "child_structural_sha256": "73a19c5e145a3836070a0aa5b02bb5742096d831cf4bbc70551475a7f1413662",
+      "owner_combo": "TTT",
+      "panel": "P1",
+      "parent_axes": {
+        "downstream": false,
+        "fact": false,
+        "future": false,
+        "joint": false,
+        "locus": true,
+        "query": true,
+        "reader": true
+      },
+      "parent_row": 14,
+      "parent_seed": 169122
+    },
+    {
+      "child_axes": {
+        "downstream": false,
+        "fact": true,
+        "future": false,
+        "joint": false,
+        "locus": true,
+        "query": true,
+        "reader": true
+      },
+      "child_ordinal": 2,
+      "child_structural_sha256": "6f4c41a55626d3d5d08686f7cd03bf1a06cc1bd1fedb99df62f248dee91b131a",
+      "owner_combo": "-T-",
+      "panel": "P1",
+      "parent_axes": {
+        "downstream": false,
+        "fact": false,
+        "future": false,
+        "joint": false,
+        "locus": true,
+        "query": true,
+        "reader": true
+      },
+      "parent_row": 14,
+      "parent_seed": 169122
+    },
+    {
+      "child_axes": {
+        "downstream": false,
+        "fact": false,
+        "future": true,
+        "joint": false,
+        "locus": true,
+        "query": true,
+        "reader": true
+      },
+      "child_ordinal": 0,
+      "child_structural_sha256": "477af606ad72be4e81090985e002c78837c352252177ba5767ee8367f22f822d",
+      "owner_combo": "T-T",
+      "panel": "P2",
+      "parent_axes": {
+        "downstream": false,
+        "fact": false,
+        "future": true,
+        "joint": false,
+        "locus": true,
+        "query": true,
+        "reader": true
+      },
+      "parent_row": 18,
+      "parent_seed": 169138
+    },
+    {
+      "child_axes": {
+        "downstream": false,
+        "fact": false,
+        "future": true,
+        "joint": false,
+        "locus": true,
+        "query": true,
+        "reader": true
+      },
+      "child_ordinal": 1,
+      "child_structural_sha256": "8f4639ae8c800ab4526954a8043136b7d945250fb4b69541a83aa7a5aedba9df",
+      "owner_combo": "T-T",
+      "panel": "P2",
+      "parent_axes": {
+        "downstream": false,
+        "fact": false,
+        "future": true,
+        "joint": false,
+        "locus": true,
+        "query": true,
+        "reader": true
+      },
+      "parent_row": 18,
+      "parent_seed": 169138
+    },
+    {
+      "child_axes": {
+        "downstream": false,
+        "fact": false,
+        "future": true,
+        "joint": false,
+        "locus": true,
+        "query": true,
+        "reader": true
+      },
+      "child_ordinal": 3,
+      "child_structural_sha256": "18bf75d6f2c2e969bef6e9fb2043edcd3d38fe0f6b48706150a6d254926cbea7",
+      "owner_combo": "T-T",
+      "panel": "P2",
+      "parent_axes": {
+        "downstream": false,
+        "fact": false,
+        "future": true,
+        "joint": false,
+        "locus": true,
+        "query": true,
+        "reader": true
+      },
+      "parent_row": 18,
+      "parent_seed": 169138
+    },
+    {
+      "child_axes": {
+        "downstream": false,
+        "fact": false,
+        "future": true,
+        "joint": false,
+        "locus": true,
+        "query": true,
+        "reader": true
+      },
+      "child_ordinal": 1,
+      "child_structural_sha256": "f174fa2a37a2c3e88ab2ba8c68c2efe62363ed4640ce346a5802a5e2ad3ed57a",
+      "owner_combo": "TTT",
+      "panel": "P2",
+      "parent_axes": {
+        "downstream": false,
+        "fact": false,
+        "future": false,
+        "joint": false,
+        "locus": true,
+        "query": true,
+        "reader": true
+      },
+      "parent_row": 7,
+      "parent_seed": 169152
+    },
+    {
+      "child_axes": {
+        "downstream": false,
+        "fact": false,
+        "future": true,
+        "joint": false,
+        "locus": true,
+        "query": true,
+        "reader": true
+      },
+      "child_ordinal": 3,
+      "child_structural_sha256": "9bd6fc5393a686dfdf5683f91599d94df680274da27f7e1ff354c35621476e9e",
+      "owner_combo": "TTT",
+      "panel": "P2",
+      "parent_axes": {
+        "downstream": false,
+        "fact": false,
+        "future": false,
+        "joint": false,
+        "locus": false,
+        "query": true,
+        "reader": true
+      },
+      "parent_row": 13,
+      "parent_seed": 169157
+    }
+  ],
+  "summary_sha256": "d50b3793bfc23f6a96e6168968cd7ce821283dcd1b7ee10f38f2d1306109e26f",
+  "totals": {
+    "ecological-full-support": {
+      "axis_counts": {
+        "downstream": 0,
+        "fact": 151,
+        "future": 4,
+        "joint": 0,
+        "locus": 32,
+        "reader": 104
+      },
+      "downstream_child_query_positive": 0,
+      "downstream_from_parent_nonquery": 8,
+      "downstream_from_parent_query": 0,
+      "downstream_positive_total": 8,
+      "near_miss_combos": {
+        "R0L0F0U0": 1025,
+        "R0L0F1U0": 143,
+        "R1L0F0U0": 64,
+        "R1L0F1U0": 8,
+        "R1L1F0U0": 28,
+        "R1L1F0U1": 4
+      },
+      "owner_combo_downstream": {
+        "---": 8
+      },
+      "owner_combos": {
+        "---": 1242,
+        "--T": 5,
+        "-T-": 10,
+        "T--": 15
+      },
+      "parent_query_child_query": 1272,
+      "parent_query_child_query_lost": 0,
+      "query_lineage": 1272
+    },
+    "standing-full-support": {
+      "axis_counts": {
+        "downstream": 0,
+        "fact": 248,
+        "future": 9,
+        "joint": 0,
+        "locus": 34,
+        "reader": 103
+      },
+      "downstream_child_query_positive": 0,
+      "downstream_from_parent_nonquery": 11,
+      "downstream_from_parent_query": 0,
+      "downstream_positive_total": 11,
+      "near_miss_combos": {
+        "R0L0F0U0": 937,
+        "R0L0F1U0": 232,
+        "R1L0F0U0": 55,
+        "R1L0F1U0": 14,
+        "R1L1F0U0": 23,
+        "R1L1F0U1": 9,
+        "R1L1F1U0": 2
+      },
+      "owner_combo_downstream": {
+        "--T": 1,
+        "T--": 1,
+        "T-T": 3,
+        "TT-": 4,
+        "TTT": 2
+      },
+      "owner_combos": {
+        "---": 65,
+        "--T": 97,
+        "-T-": 62,
+        "-TT": 102,
+        "T--": 215,
+        "T-T": 264,
+        "TT-": 213,
+        "TTT": 254
+      },
+      "parent_query_child_query": 1231,
+      "parent_query_child_query_lost": 41,
+      "query_lineage": 1272
+    }
+  }
+}
