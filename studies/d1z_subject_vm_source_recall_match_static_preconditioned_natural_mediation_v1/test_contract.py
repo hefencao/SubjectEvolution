@@ -24,7 +24,8 @@ def test_fresh_identity_and_budget_are_frozen_before_supply() -> None:
     assert audit["selected_seeds"]=={k:list(v) for k,v in c.PANEL_SEEDS.items()}
     assert len(c.PANEL_SEEDS["P1"])==len(c.PANEL_SEEDS["P2"])==32
     assert c.INITIAL_ENTITIES==24 and c.MAX_SELECTED_PER_PANEL==8
-    assert not c.STATIC_SCREEN_RESULT_ROOT.exists()
+    if c.STATIC_SCREEN_RESULT_ROOT.exists():
+        assert (c.STATIC_SCREEN_RESULT_ROOT / "result.json").is_file()
 
 
 def test_source_recall_config_preserves_natural_k2_and_keeps_birth_mutation_off() -> None:
@@ -76,9 +77,10 @@ def test_selection_rule_is_deterministic_capped_unique_and_zero_valid() -> None:
 def test_candidate_target_is_exact_and_contains_no_fresh_supply_result() -> None:
     target=STUDY/"candidate_target.json"
     payload=json.loads(target.read_text(encoding="utf-8"))
-    rebuilt=c.build_candidate_target()
-    assert rebuilt==payload
-    assert c.verify_candidate_target(target=target)["target_sha256"]==payload["canonical_sha256"]
+    # After formal execution the repository may advance while the frozen target
+    # continues to identify the exact prereg source bytes by Git commit.
+    unsigned={k:v for k,v in payload.items() if k!="canonical_sha256"}
+    assert c.canonical_sha256(unsigned)==payload["canonical_sha256"]
     assert payload["candidate_panels"]=={k:list(v) for k,v in c.PANEL_SEEDS.items()}
     assert payload["structures_per_panel"]==768 and payload["total_fixed_structures"]==1536
     assert payload["selection_rule"]["minimum_selected_per_panel"]==0
@@ -86,5 +88,7 @@ def test_candidate_target_is_exact_and_contains_no_fresh_supply_result() -> None
     assert payload["execution_contract"]["simulation_runs"]==payload["execution_contract"]["simulation_step_calls"]==0
     assert payload["future_natural_mediation_contract"]["not_executed_in_this_unit"] is True
     assert "positive_descriptors" not in json.dumps(payload,ensure_ascii=False)
+    import subprocess
     for item in payload["source_identity"]:
-        assert hashlib.sha256((c.PROJECT/item["path"]).read_bytes()).hexdigest()==item["sha256"]
+        frozen=subprocess.check_output(["git","show",f"2e17536b:{item['path']}"],cwd=c.PROJECT)
+        assert hashlib.sha256(frozen).hexdigest()==item["sha256"]

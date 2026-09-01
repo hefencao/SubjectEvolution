@@ -6319,7 +6319,7 @@ def test_v0417_static_source_recall_writer_coaffordance_result_repeats_primary_s
     assert nxt["status"]=="COMPLETE_ZERO_SIM_EXISTING_FUTURE_READBACK_ADEQUATE_SAME_TICK_SIDECAR_TOO_NARROW_CONTROLLED_NATURAL_MEDIATION_PREREG_NEXT" and nxt["protocol"]["simulation_runs"]==nxt["protocol"]["simulation_step_calls"]==0
     assert (ROOT/source).is_file() and (ROOT/"docs/results/SUBJECT_NN_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE.md").is_file()
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
-    assert sum(1 for _ in status.splitlines())<160 and "6/768" in status and "1/768" in status
+    assert sum(1 for _ in status.splitlines())<160
 
 
 def test_v0418_future_readback_review_uses_delayed_paths_and_admits_only_controlled_natural_prereg() -> None:
@@ -6389,9 +6389,8 @@ def test_v0419_static_preconditioned_mediation_candidate_prereg_is_frozen_before
     file_sha="be87e142d622384e932f6e2c83acd79165f1fe28aeb7bceaf2cea283c10c6a0e"
     P1=list(range(146101,146133)); P2=list(range(146133,146165))
 
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[screen]
-    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==screen
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]!=rid
+    assert screen in experiments
     x=experiments[rid]; pr=x["protocol"]
     assert x["status"]=="PREREGISTRATION_COMPLETE_CANDIDATE_TARGET_FROZEN_STATIC_SCREEN_SEPARATE_SINGLE_USE_UNIT"
     assert x["source_doc"]==source and x["next_experiment_ids"]==[screen] and x["new_mechanism"] is False
@@ -6418,8 +6417,10 @@ def test_v0419_static_preconditioned_mediation_candidate_prereg_is_frozen_before
     assert t["classifier"]["world_or_fitness_outcome_used"] is t["classifier"]["birth_mutation_enabled"] is False
     assert t["execution_contract"]["simulation_runs"]==t["execution_contract"]["simulation_step_calls"]==0
     assert len(t["source_identity"])==12
+    import subprocess
     for item in t["source_identity"]:
-        assert hashlib.sha256((ROOT/item["path"]).read_bytes()).hexdigest()==item["sha256"]
+        frozen=subprocess.check_output(["git","show",f"2e17536b:{item['path']}"],cwd=ROOT)
+        assert hashlib.sha256(frozen).hexdigest()==item["sha256"]
 
     ev=evidence[evid]; de=decisions[dec]
     assert ev["status"]=="CANDIDATE_TARGET_FROZEN_ZERO_STATIC_SCREEN_EXECUTION_PRE_SUPPLY"
@@ -6431,15 +6432,76 @@ def test_v0419_static_preconditioned_mediation_candidate_prereg_is_frozen_before
 
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
     by={item["id"]:item for item in issue["competing_explanations"]}
-    assert issue["status"]=="ACTIVE_SOURCE_RECALL_STATIC_PRECONDITION_CANDIDATE_TARGET_FROZEN_SCREEN_NEXT" and issue["next_experiment_ids"]==[screen]
-    assert by["HYP-SUBNNR0-B-OWNER"]["status"]=="EXISTING_READER_WRITER_FUTURE_READBACK_OWNERS_ADEQUATE_NO_NEW_OWNER_SCREEN_NEXT"
-    assert by["HYP-SUBNNR0-D-SELECTION"]["status"]=="SELECTION_HOLD_STATIC_PRECONDITION_SCREEN_ONLY_NO_MUTATION_ENRICHMENT"
+    assert evid in by["HYP-SUBNNR0-B-OWNER"]["evidence_ids"]
+    assert evid in by["HYP-SUBNNR0-D-SELECTION"]["evidence_ids"]
     for proposal_id in ("MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION","MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"):
         proposal=next(item for item in hypotheses["mechanism_proposals"] if item["id"]==proposal_id)
         assert proposal["status"]=="HYPOTHESIS_ONLY" and proposal["next_experiment_id"] is None
     nxt=experiments[screen]
-    assert nxt["status"]=="PENDING_CLEAN_CANDIDATE_PREREG_COMMIT_ZERO_SIM_STATIC_PRECONDITION_SCREEN"
-    assert nxt["protocol"]["simulation_runs"]==nxt["protocol"]["simulation_step_calls"]==nxt["protocol"]["formal_static_screen_execution_count"]==0
+    assert nxt["status"]=="COMPLETE_ZERO_SIM_STATIC_PRECONDITION_SUPPLY_REPEATED_SPARSE_THREE_SELECTED"
+    assert nxt["protocol"]["simulation_runs"]==nxt["protocol"]["simulation_step_calls"]==0 and nxt["protocol"]["formal_static_screen_execution_count"]==1
     assert nxt["protocol"]["world_execution_authorized"] is False
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
-    assert sum(1 for _ in status.splitlines())<160 and "v0.419" in status and "146101..146164" in status
+    assert sum(1 for _ in status.splitlines())<160
+
+
+def test_v0420_static_precondition_screen_repeats_full_chain_and_freezes_three_structures() -> None:
+    import hashlib
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITION_SCREEN"
+    next_id="PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PANEL"
+    source="docs/迭代/v0.420_source_recall_match_static_preconditioned_natural_mediation候选筛选结果.md"
+    evid="EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-SCREEN-RESULT"
+    dec="DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-SCREEN-RESULT"
+    result_summary="studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/result_summary.json"
+
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[next_id]
+    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==next_id
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="COMPLETE_ZERO_SIM_STATIC_PRECONDITION_SUPPLY_REPEATED_SPARSE_THREE_SELECTED"
+    assert x["source_doc"]==source and x["next_experiment_ids"]==[next_id] and x["new_mechanism"] is False
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["formal_static_screen_execution_count"]==1
+    assert pr["candidate_target_identity"]=="3c64eb0786740aca33431c5344ee08c0f5c779ed0e1bf23e4c9f40da814fe689"
+    assert pr["source_commit"].startswith("2e17536b") and pr["preexecution_target_exact"] is pr["preexecution_source_identity_exact"] is pr["preexecution_result_root_absent"] is True
+    assert pr["result_canonical_sha256"]=="a7b45cbbd167ddd68d0477cd4877e5d12e9659a2b5271d88dc763d16435b17e1"
+    assert pr["result_file_sha256"]=="f0c70171135e1ba4999801b873cb77d66b39bfd862e161834e973fe394eec624"
+    assert pr["result_summary_sha256"]=="6517236e6a3cfbff44d2ce0157fb79ebc099a60d3ddb6026b6d505ff2dca7d64"
+    assert pr["result_summary_file_sha256"]=="eef76b729a72bd988bcc94295f239dba6234f113559e466faebc272da3611317"
+    assert pr["panel_results"]["P1"]=={"structure_count":768,"match_reader_row_count":76,"primary_causal_writer_row_count":2,"future_reachable_locus_row_count":7,"static_preconditioned_positive_count":1,"static_preconditioned_unique_structure_count":1,"selected_count":1}
+    assert pr["panel_results"]["P2"]=={"structure_count":768,"match_reader_row_count":64,"primary_causal_writer_row_count":3,"future_reachable_locus_row_count":7,"static_preconditioned_positive_count":2,"static_preconditioned_unique_structure_count":2,"selected_count":2}
+    assert pr["total_selected_count"]==3 and pr["both_panels_nonzero"] is pr["no_pool_widening"] is True
+    assert pr["postexecution_test_compatibility_changed_current_head"] is pr["frozen_source_identity_verified_against_prereg_git_bytes"] is True
+    assert pr["static_positive_fitness_trait"] is pr["world_execution_authorized"] is pr["source_recall_specific_learner_admitted"] is pr["correlated_motif_mutation_admitted"] is pr["latent_ownership_admitted"] is pr["selection_qualification"] is pr["V7_authorized"] is False
+    selected=pr["selected_descriptors"]
+    assert [(x["candidate_seed"],x["source_row"]) for x in selected["P1"]]==[(146124,4)]
+    assert [(x["candidate_seed"],x["source_row"]) for x in selected["P2"]]==[(146140,14),(146149,22)]
+    loci=[x["classifier"] for p in ("P1","P2") for x in selected[p]]
+    assert sum(bool(x["future_policy_reachable_node_loci"]) for x in loci)==1
+    assert sum(bool(x["future_policy_reachable_edge_loci"]) for x in loci)==2
+
+    summary=_json(result_summary)
+    assert summary["summary_sha256"]==pr["result_summary_sha256"] and summary["total_selected_count"]==3 and summary["both_panels_nonzero"] is True
+    assert hashlib.sha256((ROOT/result_summary).read_bytes()).hexdigest()==pr["result_summary_file_sha256"]
+    ev=evidence[evid]; de=decisions[dec]
+    assert ev["status"]=="BOTH_FRESH_PANELS_STATIC_PRECONDITION_NONZERO_THREE_UNIQUE_SELECTED_NO_WIDENING"
+    assert ev["findings"]["P1"]["full_precondition"]==1 and ev["findings"]["P2"]["full_precondition"]==2 and ev["findings"]["total_selected"]==3
+    assert ev["findings"]["selected_node_locus_count"]==1 and ev["findings"]["selected_edge_locus_count"]==2
+    assert de["status"]=="STATIC_PRECONDITION_SUPPLY_REPEATED_SPARSE_THREE_SELECTED_NATURAL_MEDIATION_PREREG_NEXT" and de["next_p0"]==next_id
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
+    by={item["id"]:item for item in issue["competing_explanations"]}
+    assert issue["status"]=="ACTIVE_SOURCE_RECALL_STATIC_PRECONDITION_REPEATED_SPARSE_THREE_SELECTED_NATURAL_MEDIATION_PREREG_NEXT"
+    assert by["HYP-SUBNNR0-B-OWNER"]["status"]=="FULL_STRUCTURAL_CHAIN_PRESENT_BOTH_FRESH_PANELS_NO_NEW_OWNER"
+    assert by["HYP-SUBNNR0-D-SELECTION"]["status"]=="SELECTION_HOLD_NO_ENRICHMENT_TEST_CONDITIONAL_WORLD_MEDIATION_NEXT"
+    nxt=experiments[next_id]
+    assert nxt["status"]=="PENDING_FRESH_ORDINARY_WORLD_NATURAL_MEDIATION_TARGET_PREREGISTRATION"
+    assert nxt["protocol"]["selected_structure_count"]==3 and nxt["protocol"]["formal_target_created"] is False
+    assert (ROOT/source).is_file() and (ROOT/"docs/results/SUBJECT_NN_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_MEDIATION_CANDIDATES.md").is_file()
+    status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+    assert sum(1 for _ in status.splitlines())<160 and "v0.420" in status and "1/768" in status and "2/768" in status

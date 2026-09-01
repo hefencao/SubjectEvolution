@@ -1,0 +1,115 @@
+{
+  "schema": "se-subject-vm-source-recall-static-preconditioned-natural-mediation-screen-summary-v1",
+  "candidate_target_sha256": "3c64eb0786740aca33431c5344ee08c0f5c779ed0e1bf23e4c9f40da814fe689",
+  "screen_result_canonical_sha256": "a7b45cbbd167ddd68d0477cd4877e5d12e9659a2b5271d88dc763d16435b17e1",
+  "screen_result_file_sha256": "f0c70171135e1ba4999801b873cb77d66b39bfd862e161834e973fe394eec624",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "panels": {
+    "P1": {
+      "structure_count": 768,
+      "match_reader_row_count": 76,
+      "primary_causal_writer_row_count": 2,
+      "future_reachable_locus_row_count": 7,
+      "static_preconditioned_positive_count": 1,
+      "static_preconditioned_unique_structure_count": 1,
+      "selected_count": 1,
+      "selected_descriptors": [
+        {
+          "panel": "P1",
+          "candidate_seed": 146124,
+          "source_row": 4,
+          "structural_sha256": "6ffc075d6f16eeef64cba0a6f7aa256d1a4c676125b84aad6811f57bbef2466f",
+          "classifier": {
+            "schema": "static-source-recall-causal-writer-future-readback-v1",
+            "structural_arrays_only": true,
+            "world_or_fitness_outcome_used": false,
+            "birth_mutation_enabled": false,
+            "match_reader_node_indices": [
+              14
+            ],
+            "relation_conditionable_node_loci": [],
+            "relation_conditionable_edge_loci": [
+              0
+            ],
+            "fact_causal_modulation_potential": true,
+            "primary_causal_writer_coaffordance": true,
+            "future_policy_reachable_node_loci": [],
+            "future_policy_reachable_edge_loci": [
+              0
+            ],
+            "static_preconditioned_positive": true
+          }
+        }
+      ]
+    },
+    "P2": {
+      "structure_count": 768,
+      "match_reader_row_count": 64,
+      "primary_causal_writer_row_count": 3,
+      "future_reachable_locus_row_count": 7,
+      "static_preconditioned_positive_count": 2,
+      "static_preconditioned_unique_structure_count": 2,
+      "selected_count": 2,
+      "selected_descriptors": [
+        {
+          "panel": "P2",
+          "candidate_seed": 146140,
+          "source_row": 14,
+          "structural_sha256": "427f1b01233be346432714a9d6f9f94806c1386dce6a861c0f38de48de5bc0f3",
+          "classifier": {
+            "schema": "static-source-recall-causal-writer-future-readback-v1",
+            "structural_arrays_only": true,
+            "world_or_fitness_outcome_used": false,
+            "birth_mutation_enabled": false,
+            "match_reader_node_indices": [
+              10
+            ],
+            "relation_conditionable_node_loci": [],
+            "relation_conditionable_edge_loci": [
+              2
+            ],
+            "fact_causal_modulation_potential": true,
+            "primary_causal_writer_coaffordance": true,
+            "future_policy_reachable_node_loci": [],
+            "future_policy_reachable_edge_loci": [
+              2
+            ],
+            "static_preconditioned_positive": true
+          }
+        },
+        {
+          "panel": "P2",
+          "candidate_seed": 146149,
+          "source_row": 22,
+          "structural_sha256": "5a631e850e9c033db3f1a1522c80d98f2e3f40fbd209b2f7e9b3bdb37741ff3e",
+          "classifier": {
+            "schema": "static-source-recall-causal-writer-future-readback-v1",
+            "structural_arrays_only": true,
+            "world_or_fitness_outcome_used": false,
+            "birth_mutation_enabled": false,
+            "match_reader_node_indices": [
+              2
+            ],
+            "relation_conditionable_node_loci": [
+              2
+            ],
+            "relation_conditionable_edge_loci": [],
+            "fact_causal_modulation_potential": true,
+            "primary_causal_writer_coaffordance": true,
+            "future_policy_reachable_node_loci": [
+              2
+            ],
+            "future_policy_reachable_edge_loci": [],
+            "static_preconditioned_positive": true
+          }
+        }
+      ]
+    }
+  },
+  "both_panels_nonzero": true,
+  "total_selected_count": 3,
+  "no_pool_widening": true,
+  "static_positive_fitness_trait": false,
+  "summary_sha256": "6517236e6a3cfbff44d2ce0157fb79ebc099a60d3ddb6026b6d505ff2dca7d64"
+}

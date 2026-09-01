@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_DIAGNOSTIC",
+  "active_experiment_id": "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITION_SCREEN",
   "next_experiment_ids": [
-    "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITION_SCREEN"
+    "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PANEL"
   ],
   "experiments": [
     {
@@ -22594,12 +22594,12 @@
     {
       "id": "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITION_SCREEN",
       "type": "EXECUTION_UNIT",
-      "status": "PENDING_CLEAN_CANDIDATE_PREREG_COMMIT_ZERO_SIM_STATIC_PRECONDITION_SCREEN",
+      "status": "COMPLETE_ZERO_SIM_STATIC_PRECONDITION_SUPPLY_REPEATED_SPARSE_THREE_SELECTED",
       "evidence_class": "DEVELOPMENT_STATIC_AUDIT",
       "new_mechanism": false,
-      "purpose": "Execute the frozen v0.419 candidate target exactly once with zero Simulation, retain all static counts and deterministically select at most eight unique structural-precondition positives per panel without widening or world outcomes.",
+      "purpose": "Record the exact frozen v0.419 single-use zero-Simulation screen: full match-reader→eligible-writer→future-readback structural preconditions appear in both fresh panels but sparsely, yielding exactly three unique selected structures without widening.",
       "parent_experiment_id": "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_DIAGNOSTIC",
-      "source_doc": "docs/迭代/v0.419_source_recall_match_static_preconditioned_natural_mediation候选预注册.md",
+      "source_doc": "docs/迭代/v0.420_source_recall_match_static_preconditioned_natural_mediation候选筛选结果.md",
       "stop_conditions": [
         "Run only from a clean commit containing the exact v0.419 candidate target and source identities.",
         "Simulation runs and Simulation.step calls remain zero; do not instantiate ordinary world Simulation.",
@@ -22610,92 +22610,254 @@
       "protocol": {
         "simulation_runs": 0,
         "simulation_step_calls": 0,
-        "formal_static_screen_execution_count": 0,
+        "formal_static_screen_execution_count": 1,
         "candidate_target_path": "studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/candidate_target.json",
         "candidate_target_identity": "3c64eb0786740aca33431c5344ee08c0f5c779ed0e1bf23e4c9f40da814fe689",
-        "fresh_seeds": {
+        "source_commit": "2e17536bdba1686e87bfa11344186f0ea8769583",
+        "preexecution_target_exact": true,
+        "preexecution_source_identity_exact": true,
+        "preexecution_result_root_absent": true,
+        "runner_exit_code": 0,
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1_static_screen",
+        "result_canonical_sha256": "a7b45cbbd167ddd68d0477cd4877e5d12e9659a2b5271d88dc763d16435b17e1",
+        "result_file_sha256": "f0c70171135e1ba4999801b873cb77d66b39bfd862e161834e973fe394eec624",
+        "result_summary_path": "studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/result_summary.json",
+        "result_summary_sha256": "6517236e6a3cfbff44d2ce0157fb79ebc099a60d3ddb6026b6d505ff2dca7d64",
+        "result_summary_file_sha256": "eef76b729a72bd988bcc94295f239dba6234f113559e466faebc272da3611317",
+        "panel_results": {
+          "P1": {
+            "structure_count": 768,
+            "match_reader_row_count": 76,
+            "primary_causal_writer_row_count": 2,
+            "future_reachable_locus_row_count": 7,
+            "static_preconditioned_positive_count": 1,
+            "static_preconditioned_unique_structure_count": 1,
+            "selected_count": 1
+          },
+          "P2": {
+            "structure_count": 768,
+            "match_reader_row_count": 64,
+            "primary_causal_writer_row_count": 3,
+            "future_reachable_locus_row_count": 7,
+            "static_preconditioned_positive_count": 2,
+            "static_preconditioned_unique_structure_count": 2,
+            "selected_count": 2
+          }
+        },
+        "selected_descriptors": {
           "P1": [
-            146101,
-            146102,
-            146103,
-            146104,
-            146105,
-            146106,
-            146107,
-            146108,
-            146109,
-            146110,
-            146111,
-            146112,
-            146113,
-            146114,
-            146115,
-            146116,
-            146117,
-            146118,
-            146119,
-            146120,
-            146121,
-            146122,
-            146123,
-            146124,
-            146125,
-            146126,
-            146127,
-            146128,
-            146129,
-            146130,
-            146131,
-            146132
+            {
+              "panel": "P1",
+              "candidate_seed": 146124,
+              "source_row": 4,
+              "structural_sha256": "6ffc075d6f16eeef64cba0a6f7aa256d1a4c676125b84aad6811f57bbef2466f",
+              "classifier": {
+                "schema": "static-source-recall-causal-writer-future-readback-v1",
+                "structural_arrays_only": true,
+                "world_or_fitness_outcome_used": false,
+                "birth_mutation_enabled": false,
+                "match_reader_node_indices": [
+                  14
+                ],
+                "relation_conditionable_node_loci": [],
+                "relation_conditionable_edge_loci": [
+                  0
+                ],
+                "fact_causal_modulation_potential": true,
+                "primary_causal_writer_coaffordance": true,
+                "future_policy_reachable_node_loci": [],
+                "future_policy_reachable_edge_loci": [
+                  0
+                ],
+                "static_preconditioned_positive": true
+              }
+            }
           ],
           "P2": [
-            146133,
-            146134,
-            146135,
-            146136,
-            146137,
-            146138,
-            146139,
-            146140,
-            146141,
-            146142,
-            146143,
-            146144,
-            146145,
-            146146,
-            146147,
-            146148,
-            146149,
-            146150,
-            146151,
-            146152,
-            146153,
-            146154,
-            146155,
-            146156,
-            146157,
-            146158,
-            146159,
-            146160,
-            146161,
-            146162,
-            146163,
-            146164
+            {
+              "panel": "P2",
+              "candidate_seed": 146140,
+              "source_row": 14,
+              "structural_sha256": "427f1b01233be346432714a9d6f9f94806c1386dce6a861c0f38de48de5bc0f3",
+              "classifier": {
+                "schema": "static-source-recall-causal-writer-future-readback-v1",
+                "structural_arrays_only": true,
+                "world_or_fitness_outcome_used": false,
+                "birth_mutation_enabled": false,
+                "match_reader_node_indices": [
+                  10
+                ],
+                "relation_conditionable_node_loci": [],
+                "relation_conditionable_edge_loci": [
+                  2
+                ],
+                "fact_causal_modulation_potential": true,
+                "primary_causal_writer_coaffordance": true,
+                "future_policy_reachable_node_loci": [],
+                "future_policy_reachable_edge_loci": [
+                  2
+                ],
+                "static_preconditioned_positive": true
+              }
+            },
+            {
+              "panel": "P2",
+              "candidate_seed": 146149,
+              "source_row": 22,
+              "structural_sha256": "5a631e850e9c033db3f1a1522c80d98f2e3f40fbd209b2f7e9b3bdb37741ff3e",
+              "classifier": {
+                "schema": "static-source-recall-causal-writer-future-readback-v1",
+                "structural_arrays_only": true,
+                "world_or_fitness_outcome_used": false,
+                "birth_mutation_enabled": false,
+                "match_reader_node_indices": [
+                  2
+                ],
+                "relation_conditionable_node_loci": [
+                  2
+                ],
+                "relation_conditionable_edge_loci": [],
+                "fact_causal_modulation_potential": true,
+                "primary_causal_writer_coaffordance": true,
+                "future_policy_reachable_node_loci": [
+                  2
+                ],
+                "future_policy_reachable_edge_loci": [],
+                "static_preconditioned_positive": true
+              }
+            }
           ]
         },
-        "total_fixed_structures": 1536,
-        "max_selected_per_panel": 8,
-        "minimum_selected_per_panel": 0,
-        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1_static_screen",
+        "total_selected_count": 3,
+        "both_panels_nonzero": true,
+        "no_pool_widening": true,
+        "static_positive_fitness_trait": false,
+        "world_execution_count": 0,
         "world_execution_authorized": false,
+        "source_recall_specific_learner_admitted": false,
+        "correlated_motif_mutation_admitted": false,
+        "latent_ownership_admitted": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_p0": "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PANEL",
+        "postexecution_test_compatibility_changed_current_head": true,
+        "frozen_source_identity_verified_against_prereg_git_bytes": true
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-CANDIDATE-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-SCREEN-RESULT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "The frozen 146xxx screen completed once with zero Simulation: P1 has 1/768 full precondition positive, P2 has 2/768, all three unique and retained exactly under the frozen first-8/no-widening rule. This supports repeated but sparse conditional structural availability, not prevalence or Selection.",
+      "development_seeds": [
+        146101,
+        146102,
+        146103,
+        146104,
+        146105,
+        146106,
+        146107,
+        146108,
+        146109,
+        146110,
+        146111,
+        146112,
+        146113,
+        146114,
+        146115,
+        146116,
+        146117,
+        146118,
+        146119,
+        146120,
+        146121,
+        146122,
+        146123,
+        146124,
+        146125,
+        146126,
+        146127,
+        146128,
+        146129,
+        146130,
+        146131,
+        146132,
+        146133,
+        146134,
+        146135,
+        146136,
+        146137,
+        146138,
+        146139,
+        146140,
+        146141,
+        146142,
+        146143,
+        146144,
+        146145,
+        146146,
+        146147,
+        146148,
+        146149,
+        146150,
+        146151,
+        146152,
+        146153,
+        146154,
+        146155,
+        146156,
+        146157,
+        146158,
+        146159,
+        146160,
+        146161,
+        146162,
+        146163,
+        146164
+      ],
+      "next_experiment_ids": [
+        "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PANEL"
+      ]
+    },
+    {
+      "id": "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PANEL",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_FRESH_ORDINARY_WORLD_NATURAL_MEDIATION_TARGET_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze byte-exact materialization of the three outcome-blind structural-precondition positives, independent fresh ordinary-world seeds, intact vs source-recall-match cut arms, node/edge designated-locus observer, horizon and strict mediation censor/readback contract before any world execution.",
+      "parent_experiment_id": "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITION_SCREEN",
+      "source_doc": "docs/迭代/v0.420_source_recall_match_static_preconditioned_natural_mediation候选筛选结果.md",
+      "stop_conditions": [
+        "Preregister before any ordinary-world Simulation; no world result may influence selected structure, seed, horizon, observer or censor rules.",
+        "Use exactly the three frozen selected structural identities; do not replace under-cap panels or widen the 146xxx candidate pools.",
+        "World identities must be fresh and independent of structure seeds and historical result identities.",
+        "Observer must support both node and edge designated learned loci and preserve ordinary ObjectiveItem/Shared Recall/world feedback lifecycle.",
+        "No source-specific learner/wiring, correlated motif, latent ownership, Selection V7 or catalytic qualification."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_world_identity_required": true,
+        "selected_structure_count": 3,
+        "selected_structure_source": "frozen v0.420 static screen result",
+        "paired_conditions": [
+          "intact",
+          "source_recall_match_neural_cut"
+        ],
+        "node_and_edge_designated_locus_required": true,
+        "world_horizon_frozen_before_execution": false,
+        "formal_target_created": false,
+        "static_positive_fitness_trait": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-CANDIDATE-PREREGISTRATION"
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-SCREEN-RESULT",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-CAUSAL-WRITER-FUTURE-READBACK-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending clean preregistration commit; no 146xxx structure has been screened and no world Simulation is authorized.",
+      "result_summary": "Pending natural mediation preregistration; no ordinary-world seed, horizon or formal arm has executed.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

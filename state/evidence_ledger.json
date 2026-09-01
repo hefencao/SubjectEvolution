@@ -9181,6 +9181,146 @@
         "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-RESULT"
       ],
       "claim_boundary": "Preregistration only: fresh candidate identities/budget/classifier/selection rule are frozen before supply. No 146xxx static result, world run, realized Learning, fitness, Selection/V7 or mechanism admission."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-SCREEN-RESULT",
+      "experiment_id": "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITION_SCREEN",
+      "evidence_class": "DEVELOPMENT_STATIC_AUDIT",
+      "status": "BOTH_FRESH_PANELS_STATIC_PRECONDITION_NONZERO_THREE_UNIQUE_SELECTED_NO_WIDENING",
+      "source_doc": "docs/迭代/v0.420_source_recall_match_static_preconditioned_natural_mediation候选筛选结果.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal_static_screen_execution_count": 1,
+      "candidate_target_identity": "3c64eb0786740aca33431c5344ee08c0f5c779ed0e1bf23e4c9f40da814fe689",
+      "source_commit": "2e17536bdba1686e87bfa11344186f0ea8769583",
+      "result_canonical_sha256": "a7b45cbbd167ddd68d0477cd4877e5d12e9659a2b5271d88dc763d16435b17e1",
+      "result_file_sha256": "f0c70171135e1ba4999801b873cb77d66b39bfd862e161834e973fe394eec624",
+      "result_summary_sha256": "6517236e6a3cfbff44d2ce0157fb79ebc099a60d3ddb6026b6d505ff2dca7d64",
+      "result_summary_file_sha256": "eef76b729a72bd988bcc94295f239dba6234f113559e466faebc272da3611317",
+      "findings": {
+        "P1": {
+          "structures": 768,
+          "primary": 2,
+          "full_precondition": 1,
+          "unique": 1,
+          "selected": 1
+        },
+        "P2": {
+          "structures": 768,
+          "primary": 3,
+          "full_precondition": 2,
+          "unique": 2,
+          "selected": 2
+        },
+        "both_panels_nonzero": true,
+        "total_selected": 3,
+        "selected_node_locus_count": 1,
+        "selected_edge_locus_count": 2,
+        "no_pool_widening": true,
+        "static_positive_fitness_trait": false
+      },
+      "selected_descriptors": {
+        "P1": [
+          {
+            "panel": "P1",
+            "candidate_seed": 146124,
+            "source_row": 4,
+            "structural_sha256": "6ffc075d6f16eeef64cba0a6f7aa256d1a4c676125b84aad6811f57bbef2466f",
+            "classifier": {
+              "schema": "static-source-recall-causal-writer-future-readback-v1",
+              "structural_arrays_only": true,
+              "world_or_fitness_outcome_used": false,
+              "birth_mutation_enabled": false,
+              "match_reader_node_indices": [
+                14
+              ],
+              "relation_conditionable_node_loci": [],
+              "relation_conditionable_edge_loci": [
+                0
+              ],
+              "fact_causal_modulation_potential": true,
+              "primary_causal_writer_coaffordance": true,
+              "future_policy_reachable_node_loci": [],
+              "future_policy_reachable_edge_loci": [
+                0
+              ],
+              "static_preconditioned_positive": true
+            }
+          }
+        ],
+        "P2": [
+          {
+            "panel": "P2",
+            "candidate_seed": 146140,
+            "source_row": 14,
+            "structural_sha256": "427f1b01233be346432714a9d6f9f94806c1386dce6a861c0f38de48de5bc0f3",
+            "classifier": {
+              "schema": "static-source-recall-causal-writer-future-readback-v1",
+              "structural_arrays_only": true,
+              "world_or_fitness_outcome_used": false,
+              "birth_mutation_enabled": false,
+              "match_reader_node_indices": [
+                10
+              ],
+              "relation_conditionable_node_loci": [],
+              "relation_conditionable_edge_loci": [
+                2
+              ],
+              "fact_causal_modulation_potential": true,
+              "primary_causal_writer_coaffordance": true,
+              "future_policy_reachable_node_loci": [],
+              "future_policy_reachable_edge_loci": [
+                2
+              ],
+              "static_preconditioned_positive": true
+            }
+          },
+          {
+            "panel": "P2",
+            "candidate_seed": 146149,
+            "source_row": 22,
+            "structural_sha256": "5a631e850e9c033db3f1a1522c80d98f2e3f40fbd209b2f7e9b3bdb37741ff3e",
+            "classifier": {
+              "schema": "static-source-recall-causal-writer-future-readback-v1",
+              "structural_arrays_only": true,
+              "world_or_fitness_outcome_used": false,
+              "birth_mutation_enabled": false,
+              "match_reader_node_indices": [
+                2
+              ],
+              "relation_conditionable_node_loci": [
+                2
+              ],
+              "relation_conditionable_edge_loci": [],
+              "fact_causal_modulation_potential": true,
+              "primary_causal_writer_coaffordance": true,
+              "future_policy_reachable_node_loci": [
+                2
+              ],
+              "future_policy_reachable_edge_loci": [],
+              "static_preconditioned_positive": true
+            }
+          }
+        ]
+      },
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1_static_screen",
+      "artifacts": [
+        "docs/迭代/v0.420_source_recall_match_static_preconditioned_natural_mediation候选筛选结果.md",
+        "docs/results/SUBJECT_NN_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_MEDIATION_CANDIDATES.md",
+        "studies/d1z_subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1/result_summary.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_source_recall_match_static_preconditioned_natural_mediation_v1_static_screen/result.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-CANDIDATE-PREREGISTRATION",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-CAUSAL-WRITER-FUTURE-READBACK-REVIEW"
+      ],
+      "claim_boundary": "Fresh zero-Simulation structural precondition screen only. Repeated but sparse full substrate is identified in both panels; no realized relation timing/Learning, world prevalence, fitness, Selection/V7 or new mechanism is established.",
+      "mechanical_execution": {
+        "preexecution_target_exact": true,
+        "preexecution_source_identity_exact": true,
+        "postexecution_test_compatibility_changed_current_head": true,
+        "frozen_source_identity_verified_against_prereg_git_bytes": true
+      }
     }
   ]
 }

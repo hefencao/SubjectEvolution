@@ -4273,6 +4273,18 @@
         "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-CAUSAL-WRITER-FUTURE-READBACK-REVIEW"
       ],
       "next_p0": "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITION_SCREEN"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-SCREEN-RESULT",
+      "experiment_id": "EXECUTE_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITION_SCREEN",
+      "status": "STATIC_PRECONDITION_SUPPLY_REPEATED_SPARSE_THREE_SELECTED_NATURAL_MEDIATION_PREREG_NEXT",
+      "source_doc": "docs/迭代/v0.420_source_recall_match_static_preconditioned_natural_mediation候选筛选结果.md",
+      "decision": "Accept the exact no-widening 146xxx static screen: P1 contains 1/768 full writer+future-readback precondition positive and P2 contains 2/768, all unique, yielding exactly three selected structures under the frozen first-8 cap. This repeats full structural availability across fresh panels but confirms sparsity. Proceed only to a preregistered conditional ordinary-world mediation panel using these three byte-exact structures and independent fresh world identities; do not infer natural prevalence, Selection, positive value, or admit source-specific learner/correlated motif/latent ownership.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-SCREEN-RESULT",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-PRECONDITIONED-NATURAL-MEDIATION-CANDIDATE-PREREGISTRATION"
+      ],
+      "next_p0": "PREREGISTER_FRESH_SOURCE_RECALL_MATCH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PANEL"
     }
   ]
 }
