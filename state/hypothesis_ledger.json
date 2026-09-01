@@ -2286,13 +2286,13 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_SOURCE_RECALL_MATCH_SUPPORTED_EXISTING_GRAPH_LEARNING_USE_REVIEW_NEXT",
+      "status": "ACTIVE_SOURCE_RECALL_CONSUMER_MECHANISMS_ADEQUATE_NATURAL_USE_OBSERVATION_NEXT",
       "question": "Can the unified entity-local Subject Graph preserve a Goal through infeasible candidates, use ordered cognition operations plus bounded entity/relation references to traverse X/Y reproduction -> energy residual -> A insufficient -> B viable, and learn to compress the deep chain without oracle targets or designer value?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "SOURCE_RECALL_MATCH_COMPONENT_SUPPORTED_GRAPH_USE_REVIEW_NEXT",
+          "status": "MATCH_EXPOSURE_ABI_AND_GENERIC_GRAPH_CONSUMER_ADEQUATE_NATURAL_INCIDENCE_UNMEASURED",
           "statement": "Broad deep-state and context×feedback exposure are supported. The remaining narrow exposure seam is now identified exactly: the graph cannot see which current recalled token position is the source of which retained ObjectiveItem; a bounded structural equality input is admitted for engineering.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
@@ -2302,16 +2302,17 @@
             "EVID-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-COMPOSITE-IMPLEMENTATION",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW",
-            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION"
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_EXISTING_GRAPH_USE_OF_SOURCE_RECALL_MATCH_AFTER_FULL"
+            "PREREGISTER_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION"
           ]
         },
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_SOURCE_RECALL_OWNERS_REUSED_COMPONENT_SUPPORTED_NO_NEW_STATE",
+          "status": "EXISTING_SOURCE_RECALL_GRAPH_LEARNING_OWNERS_ADEQUATE_NO_NEW_OWNER",
           "statement": "ObjectiveItem source provenance and Shared Recall selection owners are both exact and lifecycle-checked. No new memory or identity owner is needed; only an activation-local structural equality consumer is admitted.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
@@ -2326,16 +2327,17 @@
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-CARRIER-IMPLEMENTATION",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-COMPOSITE-IMPLEMENTATION",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW",
-            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION"
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_EXISTING_GRAPH_USE_OF_SOURCE_RECALL_MATCH_AFTER_FULL"
+            "PREREGISTER_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION"
           ]
         },
         {
           "id": "HYP-SUBNNR0-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "ROLE_NEUTRAL_MATCH_SUPPORTED_SEMANTIC_VALUE_NOT_ADMITTED",
+          "status": "ROLE_NEUTRAL_CONSUMER_PATH_ADEQUATE_SEMANTIC_VALUE_NOT_ADMITTED",
           "statement": "The admitted match is pure identity equality over bounded positions and carries no Goal satisfaction, reward, value, priority or correctness semantics.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
@@ -2344,16 +2346,17 @@
             "EVID-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-COMPOSITE-IMPLEMENTATION",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW",
-            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION"
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_EXISTING_GRAPH_USE_OF_SOURCE_RECALL_MATCH_AFTER_FULL"
+            "PREREGISTER_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION"
           ]
         },
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_HOLD_EXISTING_GRAPH_LIFETIME_LEARNING_USE_REVIEW_NEXT",
+          "status": "GENERAL_LIFETIME_LEARNING_ADEQUATE_SELECTION_HOLD_NATURAL_MATCH_USE_OBSERVATION_NEXT",
           "statement": "General lifetime Learning remains qualified. Source-recall identifiability is cheaper and upstream; Selection/V7 remain HOLD and do not demand the mechanism.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
@@ -2362,16 +2365,17 @@
             "EVID-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-COMPOSITE-IMPLEMENTATION",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW",
-            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION"
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_EXISTING_GRAPH_USE_OF_SOURCE_RECALL_MATCH_AFTER_FULL"
+            "PREREGISTER_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION"
           ]
         },
         {
           "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "SOURCE_RECALL_STRUCTURAL_NONIDENTIFIABILITY_CLOSED_MINIMAL_MATCH_SUPPORTED",
+          "status": "SOURCE_RECALL_IDENTIFIABILITY_CLOSED_CONSUMER_PATH_ADEQUATE_NATURAL_INCIDENCE_OPEN",
           "statement": "Exact item→source-event mapping swaps remain byte-identical under all existing graph inputs after v0.409. A fixed [item,4] equality block is the minimum sufficient structural join and is invariant to stable-ID recoding.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
@@ -2380,15 +2384,16 @@
             "EVID-SUBJECT-NN-NATURAL-TASK-RELEVANCE-CONTEXT-FEEDBACK-SOURCE-REVIEW",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-FULL-CONTEXT-FEEDBACK-COMPOSITE-IMPLEMENTATION",
             "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW",
-            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION"
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION",
+            "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_EXISTING_GRAPH_USE_OF_SOURCE_RECALL_MATCH_AFTER_FULL"
+            "PREREGISTER_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION"
           ]
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_EXISTING_GRAPH_USE_OF_SOURCE_RECALL_MATCH_AFTER_FULL"
+        "PREREGISTER_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION"
       ]
     },
     {
@@ -5712,7 +5717,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_AFTER_DEEP_COGNITION_REAUDIT"
+    "PREREGISTER_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION"
   ],
   "note": "v0.407 current-head re-audit supersedes the broad v0.258 missing-persistence inference. Existing multi-timescale cognition and general lifetime Learning are present; natural task-relevance continuity over existing owners is the next source-first question. Selection/V7 remain HOLD."
 }

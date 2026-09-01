@@ -8590,6 +8590,56 @@
       "full_validation_completed_batch_count": 60,
       "full_validation_nonzero_batch_count": 0,
       "full_validation_timeout_count": 0
+    },
+    {
+      "id": "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW",
+      "experiment_id": "REVIEW_EXISTING_GRAPH_USE_OF_SOURCE_RECALL_MATCH_AFTER_FULL",
+      "evidence_class": "CONTRACT_REVIEW",
+      "status": "CURRENT_HEAD_EXISTING_GRAPH_AND_GENERAL_LIFETIME_LEARNING_CONSUMER_ADEQUATE_NATURAL_INCIDENCE_UNMEASURED",
+      "source_doc": "docs/迭代/v0.412_source_recall_match_existing_graph_learning_use_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "findings": {
+        "match_overlay_precedes_ordinary_activation": true,
+        "normal_node_reads_match_port": true,
+        "direct_action_potential_causality_proven": true,
+        "generic_birth_mutation_dynamic_input_width": true,
+        "neutral_founder_dynamic_input_width": true,
+        "lifetime_learning_rewires_input_ports": false,
+        "local_eligibility_can_mark_match_conditioned_activity": true,
+        "feedback_plasticity_reads_prior_eligibility": true,
+        "learned_node_edge_delta_persistent_and_readable": true,
+        "general_lifetime_learning_qualified": true,
+        "general_lifetime_learning_identified_evaluable": "5/14",
+        "general_lifetime_learning_fresh_cohorts": [
+          "3/7",
+          "2/7"
+        ],
+        "source_recall_specific_learner_needed": false,
+        "new_owner_needed": false,
+        "natural_source_recall_use_prevalence_established": false,
+        "natural_match_conditioned_learning_established": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.412_source_recall_match_existing_graph_learning_use_source-first审查.md",
+        "src/se/subject_vm/runtime.py",
+        "src/se/subject_vm/activation.py",
+        "src/se/subject_vm/lifecycle.py",
+        "src/se/subject_vm/feedback_plasticity.py",
+        "src/se/subject_vm/policy_decision_eligibility.py",
+        "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+        "tests/test_subject_vm_objective_item_source_recall_match.py",
+        "docs/迭代/v0.304_general_lifetime_Learning资格结果.md"
+      ],
+      "result": "NO NEW LEARNER/OWNER ADMITTED. Existing graph + generic lifetime-Learning mechanisms are source-level sufficient conditional consumers; natural structural/use incidence remains unmeasured and requires a separately preregistered unbiased observation.",
+      "claim_boundary": "Zero-Simulation mechanism-sufficiency audit only. Does not establish natural match-port prevalence, natural match-conditioned learning, task solving, Goal/value semantics, fitness, Selection or V7.",
+      "new_mechanism_admitted": false,
+      "selection_qualification": false,
+      "V7_authorized": false,
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
+      ]
     }
   ]
 }

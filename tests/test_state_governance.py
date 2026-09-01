@@ -5892,8 +5892,6 @@ def test_v0411_source_recall_match_input_engineering_is_versioned_full_gated_and
     cap_id="CAP-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT"
     next_id="REVIEW_EXISTING_GRAPH_USE_OF_SOURCE_RECALL_MATCH_AFTER_FULL"
 
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert manifest["active_iteration_source"]==source
     x=experiments[rid]; pr=x["protocol"]
     assert x["source_doc"]==source and x["new_mechanism"] is True
     assert pr["runtime_baseline_version"]=="0.267.0" and pr["engineering_version"]=="0.268.0"
@@ -5918,6 +5916,8 @@ def test_v0411_source_recall_match_input_engineering_is_versioned_full_gated_and
     full=pr["full_validation_status"]
     assert full in {"PENDING","COMPLETE_PASSED"}
     if full=="PENDING":
+        assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+        assert manifest["active_iteration_source"]==source
         assert x["status"]==manifest["active_task"]["status"]=="IMPLEMENTED_FOCUSED_GREEN_BOUNDED_FULL_PENDING"
         assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==[]
         assert ev["status"]=="IMPLEMENTED_FOCUSED_GREEN_FULL_PENDING" and ev["full_validation_status"]=="PENDING"
@@ -5925,8 +5925,9 @@ def test_v0411_source_recall_match_input_engineering_is_versioned_full_gated_and
         assert manifest["active_task"]["next_p0"]=="COMPLETE_BOUNDED_FULL_FOR_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH"
         assert cap_id not in capabilities
     else:
-        assert x["status"]==manifest["active_task"]["status"]=="COMPLETE_SHARED_RUNTIME_SOURCE_RECALL_MATCH_INPUT_FULL_VALIDATED"
-        assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==[next_id]
+        assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]!=rid
+        assert x["status"]=="COMPLETE_SHARED_RUNTIME_SOURCE_RECALL_MATCH_INPUT_FULL_VALIDATED"
+        assert next_id in experiments
         assert pr["full_validation_core_test_file_count"]>0
         assert pr["full_validation_completed_batch_count"]==pr["full_validation_planned_batch_count"]>0
         assert pr["full_validation_nonzero_batch_count"]==pr["full_validation_timeout_count"]==0
@@ -5936,9 +5937,64 @@ def test_v0411_source_recall_match_input_engineering_is_versioned_full_gated_and
         cap=capabilities[cap_id]
         assert cap["status"]=="COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME"
         assert "Goal" in cap["does_not_support"] and "Selection" in cap["does_not_support"]
-        assert manifest["active_task"]["next_p0"]==next_id
 
     assert (ROOT/source).is_file()
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines()) < 160
     assert "0.268.0" in status and "v0.411" in status
+
+
+def test_v0412_source_recall_graph_learning_review_reuses_generic_consumers_and_separates_natural_incidence() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+
+    rid="REVIEW_EXISTING_GRAPH_USE_OF_SOURCE_RECALL_MATCH_AFTER_FULL"
+    next_id="PREREGISTER_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION"
+    source="docs/迭代/v0.412_source_recall_match_existing_graph_learning_use_source-first审查.md"
+    evid="EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW"
+    dec="DEC-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW"
+
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==[next_id]
+    assert hypotheses["next_experiment_ids"]==[next_id]
+    assert manifest["active_iteration_source"]==source
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]==manifest["active_task"]["status"]=="COMPLETE_ZERO_SIM_EXISTING_GRAPH_AND_LIFETIME_LEARNING_CONSUMER_ADEQUATE_NATURAL_USE_UNMEASURED"
+    assert x["new_mechanism"] is False and x["source_doc"]==source and x["next_experiment_ids"]==[next_id]
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["fresh_target_created"] is False
+    assert pr["shared_runtime_change"] is False and pr["new_mechanism_admitted"] is False
+    assert pr["graph_visible_relation_supported"] is True and pr["runtime_overlay_before_execute_activation"] is True
+    assert pr["normal_node_input_port_uses_dynamic_schema_width"] is True and pr["direct_same_activation_action_potential_effect_proven"] is True
+    assert pr["generic_birth_topology_mutation_samples_dynamic_input_width"] is True and pr["neutral_founder_initializer_samples_dynamic_input_width"] is True
+    assert pr["lifetime_learning_rewrites_input_routing"] is False
+    assert pr["internal_microstep_eligibility_writes_enabled"] is True and pr["internal_microstep_feedback_plasticity_writes_enabled"] is False
+    assert pr["feedback_plasticity_consumes_prior_eligibility"] is True and pr["learned_state_later_activation_readback"] is True
+    assert pr["general_lifetime_learning_qualification"]["identified_count"]==5
+    assert pr["general_lifetime_learning_qualification"]["fresh_cohort_identified_over_evaluable"]==["3/7","2/7"]
+    assert pr["source_recall_specific_learner_needed"] is False and pr["new_owner_needed"] is False
+    assert pr["natural_source_recall_use_prevalence_established"] is False and pr["natural_match_conditioned_learning_established"] is False
+    assert pr["semantic_goal_or_value_allowed"] is False and pr["selection_qualification"] is False and pr["V7_authorized"] is False
+
+    ev=evidence[evid]; de=decisions[dec]
+    assert ev["simulation_runs"]==ev["simulation_step_calls"]==0
+    assert ev["findings"]["general_lifetime_learning_qualified"] is True
+    assert ev["findings"]["source_recall_specific_learner_needed"] is False
+    assert ev["findings"]["natural_source_recall_use_prevalence_established"] is False
+    assert de["next_p0"]==next_id and dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+
+    nxt=experiments[next_id]; np=nxt["protocol"]
+    assert nxt["status"]=="PENDING_ZERO_SIM_NATURAL_USE_OBSERVATION_PREREGISTRATION" and nxt["new_mechanism"] is False
+    assert np["simulation_runs"]==np["simulation_step_calls"]==0 and np["formal_record_execution_count"]==0
+    assert np["shared_runtime_change"] is False and np["source_recall_match_schema_opt_in_required"] is True
+    assert np["neutral_full_dynamic_width_founder_required"] is True and np["special_match_port_wiring_forbidden"] is True
+    assert np["outcome_conditioned_source_filtering_forbidden"] is True and np["historical_frozen_panel_reuse_forbidden"] is True
+    assert np["selection_qualification"] is False and np["V7_authorized"] is False and np["formal_target_frozen"] is False
+
+    assert (ROOT/source).is_file()
+    status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+    assert sum(1 for _ in status.splitlines()) < 160
+    assert "v0.412" in status and "0.268.0" in status

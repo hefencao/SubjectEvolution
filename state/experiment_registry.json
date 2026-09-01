@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "IMPLEMENT_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_INPUT",
+  "active_experiment_id": "REVIEW_EXISTING_GRAPH_USE_OF_SOURCE_RECALL_MATCH_AFTER_FULL",
   "next_experiment_ids": [
-    "REVIEW_EXISTING_GRAPH_USE_OF_SOURCE_RECALL_MATCH_AFTER_FULL"
+    "PREREGISTER_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION"
   ],
   "experiments": [
     {
@@ -21535,12 +21535,12 @@
     {
       "id": "REVIEW_EXISTING_GRAPH_USE_OF_SOURCE_RECALL_MATCH_AFTER_FULL",
       "type": "CONTRACT_REVIEW",
-      "status": "PENDING_ZERO_SIM_EXISTING_GRAPH_LIFETIME_LEARNING_USE_REVIEW",
+      "status": "COMPLETE_ZERO_SIM_EXISTING_GRAPH_AND_LIFETIME_LEARNING_CONSUMER_ADEQUATE_NATURAL_USE_UNMEASURED",
       "evidence_class": "CONTRACT_REVIEW",
       "new_mechanism": false,
       "purpose": "Audit whether the existing Subject Graph connectivity, activation semantics and already-qualified ordinary lifetime Learning can naturally consume and learn from the newly supported ObjectiveItem source↔current Shared Recall structural equality input before admitting any additional mechanism.",
       "parent_experiment_id": "IMPLEMENT_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_INPUT",
-      "source_doc": "docs/迭代/v0.411_ObjectiveItem_source_recall_match_input实现.md",
+      "source_doc": "docs/迭代/v0.412_source_recall_match_existing_graph_learning_use_source-first审查.md",
       "stop_conditions": [
         "Simulation=0 and no fresh natural-task/Selection/V7 target in this review.",
         "Do not add Goal/value/reward/correctness/priority/winner semantics, critic/Q/planner, raw stable IDs, a second memory or a new selector.",
@@ -21564,15 +21564,104 @@
           "persistent learned-state readback on later activations without semantic labels",
           "possible structural or temporal identifiability seams after the new relation is visible"
         ],
-        "primary_question": "whether existing graph and ordinary lifetime Learning are already sufficient consumers of the exact role-neutral source↔recall relation, or whether a narrower generic source-level seam remains"
+        "primary_question": "whether existing graph and ordinary lifetime Learning are already sufficient consumers of the exact role-neutral source↔recall relation, or whether a narrower generic source-level seam remains",
+        "graph_visible_relation_supported": true,
+        "runtime_overlay_before_execute_activation": true,
+        "normal_node_input_port_uses_dynamic_schema_width": true,
+        "direct_same_activation_action_potential_effect_proven": true,
+        "generic_birth_topology_mutation_samples_dynamic_input_width": true,
+        "neutral_founder_initializer_samples_dynamic_input_width": true,
+        "historical_frozen_natural_studies_rewritten": false,
+        "default_off_schema_requires_explicit_study_opt_in": true,
+        "lifetime_learning_rewrites_input_routing": false,
+        "internal_microstep_eligibility_writes_enabled": true,
+        "internal_microstep_feedback_plasticity_writes_enabled": false,
+        "feedback_plasticity_consumes_prior_eligibility": true,
+        "final_activation_policy_causal_trace_available_when_enabled": true,
+        "learned_state_targets": [
+          "node_learned_bias_delta",
+          "edge_learned_forward_gate_delta"
+        ],
+        "learned_state_later_activation_readback": true,
+        "general_lifetime_learning_qualification": {
+          "pair_count": 16,
+          "evaluable_count": 14,
+          "identified_count": 5,
+          "fresh_cohort_identified_over_evaluable": [
+            "3/7",
+            "2/7"
+          ],
+          "repeatable_across_fresh_cohorts": true
+        },
+        "source_recall_specific_learner_needed": false,
+        "new_owner_needed": false,
+        "natural_source_recall_use_prevalence_established": false,
+        "natural_match_conditioned_learning_established": false,
+        "next_p0": "PREREGISTER_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION"
       },
       "evidence_ids": [
         "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW",
         "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation current-head source audit closes the mechanism-sufficiency question without a new learner/owner: the v0.411 activation-local match block is overlaid before the ordinary execute_activation path, ordinary nodes read the dynamic input width, and a real linear node already proves same-activation causal output use. Generic birth mutation and the neutral founder initializer sample the full active input width. Existing local/policy eligibility, delayed ordinary feedback-plasticity writes, persistent node/edge learned deltas and later ordinary readback provide the generic lifetime-learning chain; v0.304 independently qualifies such ordinary lifetime Learning across two fresh cohorts. Lifetime Learning does not rewire input ports, and no fresh unbiased panel has established how often natural graphs actually bind/use/learn from the new match ports. No source-recall-specific learner, owner, Goal/value or Selection mechanism is admitted; preregister a role-neutral natural-use observation next.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION"
+      ]
+    },
+    {
+      "id": "PREREGISTER_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION",
+      "type": "PREREGISTRATION_UNIT",
+      "status": "PENDING_ZERO_SIM_NATURAL_USE_OBSERVATION_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze a fresh role-neutral observation contract for the natural structural availability, realized graph consumption and ordinary lifetime-Learning use of the v0.411 source↔recall match ports without task labels, special wiring, Selection or runtime changes.",
+      "parent_experiment_id": "REVIEW_EXISTING_GRAPH_USE_OF_SOURCE_RECALL_MATCH_AFTER_FULL",
+      "source_doc": "docs/迭代/v0.412_source_recall_match_existing_graph_learning_use_source-first审查.md",
+      "stop_conditions": [
+        "Preregistration itself is Simulation=0; do not execute any formal world record before a clean preregistration commit.",
+        "Enable the already-supported v0.411 input schema only as an explicit study configuration; do not change shared runtime, recall width/cost/evolution or checkpoint state.",
+        "Founder structure must remain neutral and sample the complete dynamic input width without reserving nodes, boosting match-port probability, filtering sources for match wiring or repairing graphs after initialization.",
+        "Do not use X/Y→A→B, correct Action, Goal satisfaction, reward/value, winner/priority, fitness, Selection or V7 as source-selection, wiring, stopping or qualification labels.",
+        "Freeze observation and cut semantics before records: separate structural match-port availability, nonzero match-conditioned causal graph use, eligibility/write mediation and strict-later learned-state readback.",
+        "Do not infer a missing learner from low incidence: first distinguish absent structural wiring from present wiring without match events, causal use without write opportunity, and write without later manifestation."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "runtime_baseline_version": "0.268.0",
+        "runtime_schema": "se-subject-vm-runtime-v26",
+        "review_commit": "7ddbc5b8",
+        "shared_runtime_change": false,
+        "new_mechanism_admitted": false,
+        "source_recall_match_schema_opt_in_required": true,
+        "neutral_full_dynamic_width_founder_required": true,
+        "special_match_port_wiring_forbidden": true,
+        "outcome_conditioned_source_filtering_forbidden": true,
+        "historical_frozen_panel_reuse_forbidden": true,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "formal_target_frozen": false,
+        "formal_record_execution_count": 0,
+        "observation_axes": [
+          "structural nodes bound to source-recall match input ports",
+          "ticks with nonzero exact source-recall match values on structurally reachable ports",
+          "same-activation causal graph/output manifestation attributable to those ports",
+          "local/policy eligibility on causally reachable loci",
+          "later ordinary feedback-plasticity writes to stable loci",
+          "strict-later learned-state readback/ordinary manifestation"
+        ]
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION",
         "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation source-first review only. The relation is now graph-visible and FULL-supported; no claim is yet made that existing topology or lifetime Learning naturally exploits it.",
+      "result_summary": "Pending zero-Simulation preregistration only. No natural-use prevalence or learning result exists yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

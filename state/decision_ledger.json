@@ -4169,6 +4169,19 @@
         "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-REVIEW"
       ],
       "next_p0": "REVIEW_EXISTING_GRAPH_USE_OF_SOURCE_RECALL_MATCH_AFTER_FULL"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW",
+      "experiment_id": "REVIEW_EXISTING_GRAPH_USE_OF_SOURCE_RECALL_MATCH_AFTER_FULL",
+      "status": "EXISTING_GRAPH_AND_GENERAL_LIFETIME_LEARNING_ADEQUATE_NATURAL_USE_OBSERVATION_PREREG_NEXT_NO_NEW_MECHANISM",
+      "source_doc": "docs/迭代/v0.412_source_recall_match_existing_graph_learning_use_source-first审查.md",
+      "decision": "Close the v0.412 source-first consumer audit without a new source-recall learner or owner. The supported match input already enters the ordinary Subject Graph before execute_activation; ordinary node routing and generic structural evolution can address the active dynamic input width; local/policy eligibility, delayed feedback plasticity, persistent learned node/edge deltas and later readback already form the generic learning path, independently qualified by v0.304. Preserve the key boundary that lifetime Learning does not create missing input wiring and that current evidence has not measured natural match-port wiring/use prevalence. Next freeze only a fresh role-neutral natural-use observation contract; do not add Goal/value, special wiring, Selection or V7.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-GRAPH-LEARNING-USE-REVIEW",
+        "EVID-SUBJECT-NN-OBJECTIVE-ITEM-SOURCE-RECALL-MATCH-INPUT-IMPLEMENTATION",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
+      ],
+      "next_p0": "PREREGISTER_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_NATURAL_USE_OBSERVATION"
     }
   ]
 }
