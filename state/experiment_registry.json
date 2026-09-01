@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL",
+  "active_experiment_id": "EXECUTE_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL",
   "next_experiment_ids": [
-    "EXECUTE_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL"
+    "PREREGISTER_FROZEN_170XXX_GENERATION2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL"
   ],
   "experiments": [
     {
@@ -24835,12 +24835,12 @@
     {
       "id": "EXECUTE_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL",
       "type": "EXECUTION_UNIT",
-      "status": "PENDING_SINGLE_USE_FROZEN_170XXX_G2_FOUNDER_RESET_COUNTERFACTUAL",
+      "status": "COMPLETE_EXECUTION_INVALID_COUNTERFACTUAL_PARENT_IDENTITY_CHANGED_MUTATION_RNG_NOT_IDENTIFIABLE",
       "evidence_class": "DEVELOPMENT_STATIC_AUDIT",
       "new_mechanism": false,
       "purpose": "Execute exactly one founder-reset generation2 counterfactual birth for every frozen v0.436 lineage while reusing the formal inherited generation2 arm without resampling.",
       "parent_experiment_id": "PREREGISTER_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL",
-      "source_doc": "docs/迭代/v0.438_frozen_170xxx_generation2_inherited_vs_founder_reset_counterfactual预注册.md",
+      "source_doc": "docs/迭代/v0.439_generation2_founder_reset_counterfactual_not_identifiable结果.md",
       "stop_conditions": [
         "Execute only after clean v0.438 prereg commit.",
         "Execute exactly 1536 reset births, one for every frozen lineage, using the frozen generation2 child identity.",
@@ -24851,7 +24851,7 @@
       "protocol": {
         "simulation_runs": 0,
         "simulation_step_calls": 0,
-        "formal_counterfactual_execution_count": 0,
+        "formal_counterfactual_execution_count": 1,
         "target_path": "studies/d1z_subject_vm_generic_full_support_standing_generation2_founder_reset_counterfactual_v1/target.json",
         "target_identity": "317420cd5a3d750b5fb6c1d1943c97128fd5b09514d78e920fdd78c4498b532a",
         "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_standing_generation2_founder_reset_counterfactual_v1",
@@ -24861,13 +24861,78 @@
         "formal_inherited_arm_resampled": false,
         "fresh_random_supply_runs": 0,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "source_commit": "a69980e1",
+        "preexecution_target_exact": true,
+        "preexecution_formal_result_exact": true,
+        "preexecution_result_root_absent": true,
+        "result_path": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_standing_generation2_founder_reset_counterfactual_v1/result.json",
+        "result_canonical_sha256": "87b7b345fb612bd850c5e09a4d9402ab721b2ad3365d2d839cccf9488852cedf",
+        "result_file_sha256": "197574ad8dbe9ac6b8f5dbeb57f5af4b995c29db06bb7b8f90b25e5b47c691d2",
+        "result_summary_path": "studies/d1z_subject_vm_generic_full_support_standing_generation2_founder_reset_counterfactual_v1/result_summary.json",
+        "result_summary_sha256": "c883ca8a7737831f13fd85f552c87932b645502bfaa5f24bbf1a2fedeba5c5b2",
+        "result_summary_file_sha256": "1e53fda79fa8eb2da2c78944f1fca2b010624e34a9de9751e513ac87f4ff312c",
+        "owner_gate_match_violations_total": 2060,
+        "owner_gate_comparisons": 4608,
+        "P1_owner_gate_match_violations": 1029,
+        "P2_owner_gate_match_violations": 1031,
+        "raw_formal_inherited_joint_reset_nonjoint": 2,
+        "raw_reset_joint_count": 0,
+        "same_mutation_randomness_assumption_satisfied": false,
+        "scientific_counterfactual_identifiable": false,
+        "generation1_necessity_established": false,
+        "invalidity_source": "lifecycle._identity_seed includes parent_entity_id",
+        "next_p0": "PREREGISTER_FROZEN_170XXX_GENERATION2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-FROZEN-170XXX-GENERATION2-INHERITED-VS-FOUNDER-RESET-COUNTERFACTUAL-PREREGISTRATION",
+        "EVID-SUBJECT-NN-GENERATION2-FOUNDER-RESET-COUNTERFACTUAL-NOT-IDENTIFIABLE"
+      ],
+      "formal_evidence": false,
+      "result_summary": "All 1536 reset births executed, but the counterfactual is scientifically invalid: lifecycle mutation seed includes parent_entity_id, so replacing the formal g1 parent with the original founder changed mutation randomness. P1/P2 owner-gate mismatches total 2060/4608 comparisons; apparent inherited+/reset- outcomes cannot establish generation1 necessity.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_FROZEN_170XXX_GENERATION2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL"
+      ]
+    },
+    {
+      "id": "PREREGISTER_FROZEN_170XXX_GENERATION2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze a repaired generation2 structural-reset counterfactual that restores founder structural arrays while preserving the formal generation1 parent entity/subject identity, so the formal generation2 mutation seed remains exact.",
+      "parent_experiment_id": "EXECUTE_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL",
+      "source_doc": "docs/迭代/v0.439_generation2_founder_reset_counterfactual_not_identifiable结果.md",
+      "stop_conditions": [
+        "Preregister before executing any repaired structural-reset birth.",
+        "Reuse frozen 170xxx founder structures, formal g1 parent identities, and formal g2 child identities only.",
+        "Prove identity seed equality for all 1536 lineages before execution.",
+        "Formal inherited arm remains v0.436 and is not resampled.",
+        "No fresh prevalence claim, Selection/V7, or new mutation mechanism."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_random_supply_runs": 0,
+        "lineage_count": 1536,
+        "eligible_founder_lineage_count": 376,
+        "counterfactual_reset_births": 1536,
+        "founder_structural_arrays_restored": true,
+        "formal_generation1_parent_identity_preserved": true,
+        "formal_generation2_child_identity_preserved": true,
+        "identity_seed_equality_required_all_lineages": true,
+        "formal_inherited_arm_resampled": false,
+        "known_outcome_posthoc_mechanistic_design": true,
+        "new_prevalence_claim": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-FROZEN-170XXX-GENERATION2-INHERITED-VS-FOUNDER-RESET-COUNTERFACTUAL-PREREGISTRATION"
+        "EVID-SUBJECT-NN-GENERATION2-FOUNDER-RESET-COUNTERFACTUAL-NOT-IDENTIFIABLE"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending clean-commit single-use reset counterfactual; no 170xxx reset birth executed.",
+      "result_summary": "Pending source/contract repair preregistration; no repaired counterfactual birth executed.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

@@ -10138,6 +10138,42 @@
         "EVID-SUBJECT-NN-THREE-GENERATION-NEUTRAL-STANDING-FIRST-JOINT-STRUCTURAL-ACCUMULATION-REVIEW"
       ],
       "claim_boundary": "Preregistered posthoc counterfactual only; no founder-reset 170xxx birth has executed. Formal inherited outcomes are known and reused, so later results decompose mechanism but do not provide fresh prevalence."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-GENERATION2-FOUNDER-RESET-COUNTERFACTUAL-NOT-IDENTIFIABLE",
+      "experiment_id": "EXECUTE_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL",
+      "evidence_class": "INVALID_COUNTERFACTUAL",
+      "status": "EXECUTION_COMPLETE_BUT_PARENT_IDENTITY_CHANGED_MUTATION_RNG_COUNTERFACTUAL_NOT_IDENTIFIABLE",
+      "source_doc": "docs/迭代/v0.439_generation2_founder_reset_counterfactual_not_identifiable结果.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "findings": {
+        "counterfactual_reset_births": 1536,
+        "owner_gate_match_violations": 2060,
+        "owner_gate_comparisons": 4608,
+        "raw_inherited_joint_reset_nonjoint": 2,
+        "raw_reset_joint_count": 0,
+        "identity_seed_depends_on_parent_entity_id": true,
+        "same_mutation_randomness_assumption_satisfied": false,
+        "scientific_counterfactual_identifiable": false,
+        "generation1_necessity_established": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.439_generation2_founder_reset_counterfactual_not_identifiable结果.md",
+        "docs/results/SUBJECT_NN_GENERATION2_FOUNDER_RESET_COUNTERFACTUAL_NOT_IDENTIFIABLE.md",
+        "studies/d1z_subject_vm_generic_full_support_standing_generation2_founder_reset_counterfactual_v1/result_summary.json",
+        "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_standing_generation2_founder_reset_counterfactual_v1/result.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-FROZEN-170XXX-GENERATION2-INHERITED-VS-FOUNDER-RESET-COUNTERFACTUAL-PREREGISTRATION",
+        "EVID-SUBJECT-NN-THREE-GENERATION-NEUTRAL-STANDING-FIRST-JOINT-STRUCTURAL-ACCUMULATION-REVIEW"
+      ],
+      "claim_boundary": "Invalid mechanistic counterfactual. Raw reset outcomes must not be used as evidence for generation1 necessity because parent identity changed the mutation seed.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_standing_generation2_founder_reset_counterfactual_v1",
+      "result_canonical_sha256": "87b7b345fb612bd850c5e09a4d9402ab721b2ad3365d2d839cccf9488852cedf",
+      "result_file_sha256": "197574ad8dbe9ac6b8f5dbeb57f5af4b995c29db06bb7b8f90b25e5b47c691d2",
+      "result_summary_sha256": "c883ca8a7737831f13fd85f552c87932b645502bfaa5f24bbf1a2fedeba5c5b2",
+      "result_summary_file_sha256": "1e53fda79fa8eb2da2c78944f1fca2b010624e34a9de9751e513ac87f4ff312c"
     }
   ]
 }

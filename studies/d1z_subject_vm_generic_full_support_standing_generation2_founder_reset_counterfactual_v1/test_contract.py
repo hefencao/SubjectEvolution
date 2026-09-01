@@ -27,16 +27,14 @@ def test_formal_lineage_map_covers_all_frozen_lineages_without_runtime_supply():
     assert (170115,1) in m and m[(170115,1)]['first_descendant_joint_generation']==2
     assert (170141,14) in m and m[(170141,14)]['first_descendant_joint_generation']==2
 
-def test_target_build_does_not_instantiate_frozen_170xxx_runtime():
-    assert not C.RESULT_ROOT.exists()
-    original=C.BASE.V2.candidate_runtime
-    try:
-        C.BASE.V2.candidate_runtime=lambda *a,**k: (_ for _ in ()).throw(AssertionError('target build read frozen runtime supply'))
-        t=C.build_target()
-    finally:
-        C.BASE.V2.candidate_runtime=original
+def test_frozen_target_and_invalid_postexec_result_are_compatible():
+    import json
+    t=json.loads((HERE/'target.json').read_text(encoding='utf-8'))
+    assert t['canonical_sha256']=='317420cd5a3d750b5fb6c1d1943c97128fd5b09514d78e920fdd78c4498b532a'
     assert t['lineage_count']==t['counterfactual_reset_births']==1536 and t['eligible_founder_lineage_count']==376
-    assert t['arm_contract']['same_generation2_entity_subject_identity'] is t['arm_contract']['all_1536_reset_births_execute_regardless_of_known_outcome'] is True
-    assert t['primary_estimand']['new_prevalence_claim'] is False
     assert t['execution_contract']['result_root_absent_at_freeze'] is True
-    assert t['selection_qualification'] is t['V7_authorized'] is False
+    result_path=C.RESULT_ROOT/'result.json'; assert result_path.is_file()
+    result=json.loads(result_path.read_text(encoding='utf-8'))
+    assert result['target_identity']==t['canonical_sha256'] and result['counterfactual_reset_births']==1536
+    assert result['panels']['P1']['owner_gate_match_violations']==1029
+    assert result['panels']['P2']['owner_gate_match_violations']==1031

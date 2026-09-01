@@ -4499,6 +4499,18 @@
         "EVID-SUBJECT-NN-THREE-GENERATION-NEUTRAL-STANDING-FIRST-JOINT-STRUCTURAL-ACCUMULATION-REVIEW"
       ],
       "next_p0": "EXECUTE_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-GENERATION2-FOUNDER-RESET-COUNTERFACTUAL-NOT-IDENTIFIABLE",
+      "experiment_id": "EXECUTE_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL",
+      "status": "REJECT_COUNTERFACTUAL_INFERENCE_REPAIR_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_NEXT",
+      "source_doc": "docs/迭代/v0.439_generation2_founder_reset_counterfactual_not_identifiable结果.md",
+      "decision": "Reject all necessity inference from the v0.438 founder-reset result. SubjectVM mutation seed includes parent_entity_id, and the reset arm changed it, producing 2060 owner-gate mismatches. Repair with a study-local hybrid parent that uses original founder structural arrays but the formal generation1 parent identity, preserving the exact formal generation2 mutation seed. Do not modify shared runtime.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERATION2-FOUNDER-RESET-COUNTERFACTUAL-NOT-IDENTIFIABLE",
+        "EVID-SUBJECT-NN-FROZEN-170XXX-GENERATION2-INHERITED-VS-FOUNDER-RESET-COUNTERFACTUAL-PREREGISTRATION"
+      ],
+      "next_p0": "PREREGISTER_FROZEN_170XXX_GENERATION2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL"
     }
   ]
 }

@@ -1,0 +1,141 @@
+{
+  "V7_authorized": false,
+  "claim_boundary": "Mechanical execution artifact only. Because parent identity changed mutation RNG seed, inherited-vs-reset outcomes do not isolate structural inheritance and cannot support necessity claims.",
+  "contract_violation": {
+    "formal_g2_parent_identity": "generation1 child entity identity",
+    "owner_gate_match_violations_nonzero": true,
+    "reset_parent_identity": "original founder entity identity",
+    "same_generation2_owner_random_key_assumption": false,
+    "scientific_counterfactual_identifiable": false,
+    "source_fact": "lifecycle._identity_seed includes parent_entity_id in addition to child_entity_id and child_subject_id"
+  },
+  "counterfactual_reset_births": 1536,
+  "formal_positive_interpretation_authorized": false,
+  "generation1_necessity_established": false,
+  "lineage_count": 1536,
+  "panels": {
+    "P1": {
+      "all_lineage_transitions": {
+        "inherited_joint_reset_joint": 0,
+        "inherited_joint_reset_nonjoint": 1,
+        "inherited_nonjoint_reset_joint": 0,
+        "inherited_nonjoint_reset_nonjoint": 767
+      },
+      "eligible_founder_lineages": 204,
+      "eligible_transitions": {
+        "inherited_joint_reset_joint": 0,
+        "inherited_joint_reset_nonjoint": 1,
+        "inherited_nonjoint_reset_joint": 0,
+        "inherited_nonjoint_reset_nonjoint": 203
+      },
+      "formal_inherited_joint_records": [
+        {
+          "eligible": true,
+          "founder_row": 1,
+          "founder_seed": 170115,
+          "founder_structural_sha256": "4510b5ccc0837197ae315866bd5c777fed17a337d42e0861effbae6cc06b31dc",
+          "generation2_entity_id": 170201013,
+          "generation2_subject_id": 170301013,
+          "inherited_axes": {
+            "downstream": true,
+            "fact": true,
+            "future": true,
+            "joint": true,
+            "locus": true,
+            "query": true,
+            "reader": true
+          },
+          "inherited_structural_sha256": "a58d8f03045aa97ec3598af3dc0b1226a055eec95efd4d2c8e056a90f73cd78c",
+          "owner_mutation_match": {
+            "feedback_ingress": true,
+            "feedback_plasticity": false,
+            "topology": true
+          },
+          "panel": "P1",
+          "reset_axes": {
+            "downstream": false,
+            "fact": true,
+            "future": false,
+            "joint": false,
+            "locus": true,
+            "query": true,
+            "reader": true
+          },
+          "reset_structural_sha256": "e1cff77b351d087b4eebef6955e165709e04823abf12fa52b7663d4847451f97"
+        }
+      ],
+      "owner_gate_match_violations": 1029,
+      "reset_joint_count": 0,
+      "reset_structure_digest": "0bcd81b51bbbc9cc3faa7d2dbb2faa08bf979cb2dd109c0a65a00923218ecb96"
+    },
+    "P2": {
+      "all_lineage_transitions": {
+        "inherited_joint_reset_joint": 0,
+        "inherited_joint_reset_nonjoint": 1,
+        "inherited_nonjoint_reset_joint": 0,
+        "inherited_nonjoint_reset_nonjoint": 767
+      },
+      "eligible_founder_lineages": 172,
+      "eligible_transitions": {
+        "inherited_joint_reset_joint": 0,
+        "inherited_joint_reset_nonjoint": 1,
+        "inherited_nonjoint_reset_joint": 0,
+        "inherited_nonjoint_reset_nonjoint": 171
+      },
+      "formal_inherited_joint_records": [
+        {
+          "eligible": true,
+          "founder_row": 14,
+          "founder_seed": 170141,
+          "founder_structural_sha256": "11fb334564bdd011181149fb8ae03c4a09fbc24de0a3d252680ac3a6d9b1e695",
+          "generation2_entity_id": 170202924,
+          "generation2_subject_id": 170302924,
+          "inherited_axes": {
+            "downstream": true,
+            "fact": true,
+            "future": true,
+            "joint": true,
+            "locus": true,
+            "query": true,
+            "reader": true
+          },
+          "inherited_structural_sha256": "8b9c7abd3dfef2fd385cb7aa4d704631aae0166214de847b5d6637efd64d26a8",
+          "owner_mutation_match": {
+            "feedback_ingress": true,
+            "feedback_plasticity": true,
+            "topology": true
+          },
+          "panel": "P2",
+          "reset_axes": {
+            "downstream": false,
+            "fact": false,
+            "future": false,
+            "joint": false,
+            "locus": true,
+            "query": true,
+            "reader": true
+          },
+          "reset_structural_sha256": "46f54c6122db87dd6b89f7c1d787cfa41e86e145c6500044377ba0d9e95178dc"
+        }
+      ],
+      "owner_gate_match_violations": 1031,
+      "reset_joint_count": 0,
+      "reset_structure_digest": "482d939de842069d64e9b448b3bcf044e2026ef9b5acf0393b2f6fd3f4d691b3"
+    }
+  },
+  "result_canonical_sha256": "87b7b345fb612bd850c5e09a4d9402ab721b2ad3365d2d839cccf9488852cedf",
+  "result_file_sha256": "197574ad8dbe9ac6b8f5dbeb57f5af4b995c29db06bb7b8f90b25e5b47c691d2",
+  "schema": "se-subject-vm-standing-generation2-founder-reset-counterfactual-invalid-summary-v1",
+  "selection_qualification": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "summary_sha256": "c883ca8a7737831f13fd85f552c87932b645502bfaa5f24bbf1a2fedeba5c5b2",
+  "target_identity": "317420cd5a3d750b5fb6c1d1943c97128fd5b09514d78e920fdd78c4498b532a",
+  "totals": {
+    "eligible_founder_lineages": 376,
+    "formal_inherited_joint_reset_nonjoint": 2,
+    "owner_gate_comparisons": 4608,
+    "owner_gate_match_violations": 2060,
+    "reset_joint_count": 0
+  }
+}
