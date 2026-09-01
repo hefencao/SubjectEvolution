@@ -1,0 +1,71 @@
+{
+  "audit_head": "436320b6",
+  "existing_supply_evidence": {
+    "v0433_ecological_ingress_mutated": 43,
+    "v0433_ecological_joint": 0,
+    "v0433_ecological_one_births": 6144,
+    "v0433_ecological_plasticity_mutated": 48,
+    "v0433_ecological_query_lineage_births": 1272,
+    "v0433_ecological_topology_mutated": 60,
+    "v0441_g1_structural_necessity_supported": 0,
+    "v0441_standing_formal_positive_count": 2,
+    "v0441_standing_fresh_prevalence_estimate_created": false
+  },
+  "f1_mutation_authority": {
+    "ecological_feedback_probability": 0.01,
+    "ecological_field_probability": 0.65,
+    "ecological_incidence_basis": "project-generic-inherited-policy-per-birth-v1",
+    "ecological_mutation_reads_outcome_or_fitness": false,
+    "ecological_plasticity_probability": 0.01,
+    "ecological_role": "ordinary ecological inheritance / actual evolutionary incubation",
+    "ecological_topology_probability": 0.01,
+    "formal_world_profile": "ecological",
+    "standing_and_ecological_timescales_separated": true,
+    "standing_feedback_probability": 0.75,
+    "standing_field_probability": 0.65,
+    "standing_plasticity_probability": 0.75,
+    "standing_role": "fast outcome-free bootstrap used only to create broad initial standing variation",
+    "standing_topology_probability": 0.75,
+    "standing_variation_generations": 3
+  },
+  "fresh_supply_runs": 0,
+  "gate_verdict": {
+    "budget_may_be_selected_from_v0441_positive_rate": false,
+    "next_requires_fresh_ecological_repeated_birth_supply": true,
+    "ordinary_ecological_001_joint_supply_qualified": false,
+    "selection_preregistration_admitted_now": false,
+    "selection_substrate_missing": false,
+    "standing_075_is_ordinary_ecological_mutation_incidence": false,
+    "standing_reachability_can_qualify_selection_supply_directly": false
+  },
+  "next_p0": "PREREGISTER_FRESH_GENERIC_FULL_SUPPORT_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_AUDIT",
+  "runtime_birth_path": {
+    "active_subject_vm_config_controls_birth_mutation": true,
+    "new_mutation_owner_required": false,
+    "subject_vm_runtime_inherit_births_calls_shared_lifecycle": true
+  },
+  "schema": "se-subject-vm-standing-vs-ecological-selection-gate-source-audit-v1",
+  "selection_infrastructure": {
+    "f1_within_world_shared_ecology_exists": true,
+    "generic_demographic_selection_validity_audit_exists": true,
+    "new_selection_owner_required": false,
+    "ordinary_birth_death_reproductive_contrast_exists": true,
+    "sg47_adds_causal_selector": false,
+    "sg47_adds_new_fitness_score": false,
+    "sg47_selection_direction_qualified": false
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_sha256": {
+    "src/se/analysis/selection_validity.py": "dd6cdca9d3e3ba04c99e8e8d61ddd07c600eb368768fc2fdf748333482eae96e",
+    "src/se/cfg.py": "5f58d11c1208842a683c6252a315944979130f78831d8ad73937cb16b527391d",
+    "src/se/experiments/catalytic_feedback_network_incubation_f1.py": "09d52c9a7011f42824e752cfe90a623bb3d6ff2da134fe232e28fbe98f9450e4",
+    "src/se/experiments/catalytic_feedback_network_incubation_f1_within_world_selection.py": "df9aeb37cb121c1ae9b50449473140f2356def8d67f2d1c297e956f6f8121518",
+    "src/se/experiments/subject_vm_thought_attribution_catalytic_selection_bridge_sg47.py": "7b5e316750ef06a825eb1ff04c2376a6dea294880cae0d09c06c6a389de74296",
+    "src/se/subject_vm/lifecycle.py": "eb80881c384f1ad5b6d42ab149d834a82cfe0d14f14751c3bc3fca3bf86c8093",
+    "src/se/subject_vm/runtime.py": "1efb74cc8da3dd134ca576b58513adfc10e0098d2942a9fcc308ed622ba17811",
+    "studies/d1z_subject_vm_generic_full_support_birth_mutation_intensity_anchor_supply_v1/result_summary.json": "edece6db7a58bc4a48a0423118eea8e14e0103b92a08f4b52bc0774b9b1f7495",
+    "studies/d1z_subject_vm_generic_full_support_standing_generation2_parent_identity_preserved_structural_reset_counterfactual_v1/result_summary.json": "2e1773f81aa194475bb94089637183daf5a8c43214d21106853e556a995b3bd5"
+  },
+  "summary_sha256": "bcdbdf40f22674aebdd4d82ac14f8556af31b9ed6c16dc191e870b1343d32a8a"
+}

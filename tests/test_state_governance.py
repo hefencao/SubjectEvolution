@@ -7516,6 +7516,7 @@ def test_v0439_founder_reset_counterfactual_is_invalid_when_parent_identity_chan
         "ACTIVE_G2_COUNTERFACTUAL_INVALID_PARENT_IDENTITY_RNG_REPAIR_NEXT",
         "ACTIVE_G2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_PREREG_FROZEN_EXECUTION_NEXT",
         "ACTIVE_STANDING_REPEATED_MUTATION_OPPORTUNITY_SUPPORTED_SELECTION_GATE_REVIEW_NEXT",
+        "ACTIVE_STANDING_BOOTSTRAP_REACHABLE_ECOLOGICAL_SUPPLY_UNQUALIFIED_SELECTION_HOLD",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.439" in status and "2060/4608" in status and "0.269.0" in status
@@ -7571,6 +7572,7 @@ def test_v0440_parent_identity_preserved_structural_reset_target_is_frozen_befor
     assert issue["status"] in {
         "ACTIVE_G2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_PREREG_FROZEN_EXECUTION_NEXT",
         "ACTIVE_STANDING_REPEATED_MUTATION_OPPORTUNITY_SUPPORTED_SELECTION_GATE_REVIEW_NEXT",
+        "ACTIVE_STANDING_BOOTSTRAP_REACHABLE_ECOLOGICAL_SUPPLY_UNQUALIFIED_SELECTION_HOLD",
     }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.440" in status and "1536/1536" in status and "2060/4608" in status and "FPLA" in status
@@ -7590,10 +7592,9 @@ def test_v0441_identity_preserved_reset_refutes_g1_structural_necessity_for_both
     summary="studies/d1z_subject_vm_generic_full_support_standing_generation2_parent_identity_preserved_structural_reset_counterfactual_v1/result_summary.json"
     evid="EVID-SUBJECT-NN-GENERATION2-PARENT-IDENTITY-PRESERVED-STRUCTURAL-RESET-COUNTERFACTUAL-RESULT"
     dec="DEC-SUBJECT-NN-GENERATION2-PARENT-IDENTITY-PRESERVED-STRUCTURAL-RESET-COUNTERFACTUAL-RESULT"
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[review]
-    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==review
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]!=rid
     x=experiments[rid]; pr=x["protocol"]
+    assert x["next_experiment_ids"]==[review] and pr["next_p0"]==review
     assert x["status"]=="COMPLETE_IDENTITY_SEED_EXACT_ALL_FORMAL_POSITIVES_SURVIVE_STRUCTURAL_RESET_G1_STRUCTURAL_NECESSITY_REFUTED"
     assert pr["source_commit"]=="be1676f6" and pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["formal_counterfactual_execution_count"]==1
     assert pr["lineage_count"]==pr["counterfactual_reset_births"]==pr["identity_seed_match_count"]==1536 and pr["identity_seed_match_violations"]==0
@@ -7613,10 +7614,63 @@ def test_v0441_identity_preserved_reset_refutes_g1_structural_necessity_for_both
     assert de["status"]=="G1_STRUCTURAL_NECESSITY_REFUTED_REPEATED_MUTATION_OPPORTUNITY_SUPPORTED_SELECTION_GATE_REVIEW_NEXT" and de["next_p0"]==review
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
     nx=experiments[review]
-    assert nx["status"]=="PENDING_ZERO_SIM_STANDING_VS_ECOLOGICAL_REPRODUCTION_SELECTION_GATE_REVIEW"
+    assert nx["status"] in {
+        "PENDING_ZERO_SIM_STANDING_VS_ECOLOGICAL_REPRODUCTION_SELECTION_GATE_REVIEW",
+        "COMPLETE_ZERO_SIM_STANDING_BOOTSTRAP_NOT_ECOLOGICAL_REPRODUCTION_ECOLOGICAL_SUPPLY_GATE_NEXT_SELECTION_HOLD",
+    }
     assert nx["protocol"]["standing_owner_birth_probability"]==0.75 and nx["protocol"]["ecological_owner_birth_probability"]==0.01
     assert nx["protocol"]["ordinary_reproduction_incidence_qualified"] is nx["protocol"]["selection_qualification"] is nx["protocol"]["V7_authorized"] is False
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
-    assert issue["status"]=="ACTIVE_STANDING_REPEATED_MUTATION_OPPORTUNITY_SUPPORTED_SELECTION_GATE_REVIEW_NEXT" and issue["next_experiment_ids"]==[review]
+    assert issue["status"] in {
+        "ACTIVE_STANDING_REPEATED_MUTATION_OPPORTUNITY_SUPPORTED_SELECTION_GATE_REVIEW_NEXT",
+        "ACTIVE_STANDING_BOOTSTRAP_REACHABLE_ECOLOGICAL_SUPPLY_UNQUALIFIED_SELECTION_HOLD",
+    }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.441" in status and "1536/1536" in status and "0/2" in status and "2060/4608" in status and "FPLA" in status
+
+
+def test_v0442_selection_gate_separates_standing_bootstrap_from_ecological_supply() -> None:
+    import hashlib
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="REVIEW_STANDING_GENERIC_MUTATION_OPPORTUNITY_SUPPLY_AND_SELECTION_GATE_AFTER_IDENTITY_PRESERVED_RESET"
+    nxt="PREREGISTER_FRESH_GENERIC_FULL_SUPPORT_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_AUDIT"
+    source="docs/迭代/v0.442_standing_mutation_opportunity_supply_selection_gate_source-first审查.md"
+    audit="studies/d1z_subject_vm_generic_full_support_standing_generation2_parent_identity_preserved_structural_reset_counterfactual_v1/posthoc_selection_gate_source_audit.json"
+    evid="EVID-SUBJECT-NN-STANDING-MUTATION-OPPORTUNITY-SUPPLY-SELECTION-GATE-REVIEW"
+    dec="DEC-SUBJECT-NN-STANDING-MUTATION-OPPORTUNITY-SUPPLY-SELECTION-GATE-REVIEW"
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[nxt]
+    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==nxt
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="COMPLETE_ZERO_SIM_STANDING_BOOTSTRAP_NOT_ECOLOGICAL_REPRODUCTION_ECOLOGICAL_SUPPLY_GATE_NEXT_SELECTION_HOLD"
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==pr["fresh_supply_runs"]==0 and pr["source_first_only"] is True
+    assert (pr["standing_owner_birth_probability"],pr["ecological_owner_birth_probability"],pr["standing_field_probability"],pr["ecological_field_probability"])==(0.75,0.01,0.65,0.65)
+    assert pr["standing_and_ecological_timescales_separated"] is pr["runtime_birth_owner_exists"] is pr["selection_substrate_exists"] is True
+    assert pr["new_selection_owner_required"] is False
+    assert (pr["v0433_ecological_one_births"],pr["v0433_ecological_query_lineage_births"],pr["v0433_ecological_joint"])==(6144,1272,0)
+    assert pr["v0441_standing_formal_positive_count"]==2 and pr["v0441_fresh_prevalence_estimate_created"] is False
+    assert pr["ordinary_ecological_repeated_birth_joint_supply_qualified"] is pr["standing_supply_can_directly_qualify_selection"] is pr["selection_preregistration_admitted_now"] is False
+    assert pr["next_ecological_supply_budget_selected"] is pr["budget_may_use_v0441_positive_rate"] is False
+    assert pr["selection_qualification"] is pr["V7_authorized"] is False
+    a=_json(audit)
+    assert a["summary_sha256"]==pr["source_audit_sha256"]=="bcdbdf40f22674aebdd4d82ac14f8556af31b9ed6c16dc191e870b1343d32a8a"
+    assert hashlib.sha256((ROOT/audit).read_bytes()).hexdigest()==pr["source_audit_file_sha256"]=="2c3eb112ce1269c743ac7bcb07d24cb120a41722a5b05f658558e581e32076a6"
+    assert a["f1_mutation_authority"]["formal_world_profile"]=="ecological" and a["gate_verdict"]["standing_075_is_ordinary_ecological_mutation_incidence"] is False
+    assert a["gate_verdict"]["selection_substrate_missing"] is a["gate_verdict"]["selection_preregistration_admitted_now"] is False
+    ev=evidence[evid]; de=decisions[dec]
+    assert ev["status"]=="STANDING_075_BOOTSTRAP_ONLY_ECOLOGICAL_001_ORDINARY_SUPPLY_UNQUALIFIED_SELECTION_SUBSTRATE_PRESENT"
+    assert de["status"]=="SELECTION_HOLD_STANDING_IS_BOOTSTRAP_FRESH_ECOLOGICAL_REPEATED_BIRTH_SUPPLY_PREREG_NEXT" and de["next_p0"]==nxt
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    nx=experiments[nxt]
+    assert nx["status"]=="PENDING_FRESH_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_PREREGISTRATION"
+    assert nx["protocol"]["ecological_owner_birth_probability"]==0.01 and nx["protocol"]["repeated_birth_required"] is True
+    assert nx["protocol"]["fresh_target_created"] is nx["protocol"]["fixed_budget_selected"] is nx["protocol"]["budget_selected_from_v0441_positive_rate"] is nx["protocol"]["selection_qualification"] is nx["protocol"]["V7_authorized"] is False
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
+    assert issue["status"]=="ACTIVE_STANDING_BOOTSTRAP_REACHABLE_ECOLOGICAL_SUPPLY_UNQUALIFIED_SELECTION_HOLD" and issue["next_experiment_ids"]==[nxt]
+    status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+    assert sum(1 for _ in status.splitlines())<160 and "v0.442" in status and "6144" in status and "1536/1536" in status and "0/2" in status and "2060/4608" in status and "FPLA" in status

@@ -4535,6 +4535,18 @@
         "EVID-SUBJECT-NN-GENERATION2-PARENT-IDENTITY-PRESERVED-STRUCTURAL-RESET-COUNTERFACTUAL-PREREGISTRATION"
       ],
       "next_p0": "REVIEW_STANDING_GENERIC_MUTATION_OPPORTUNITY_SUPPLY_AND_SELECTION_GATE_AFTER_IDENTITY_PRESERVED_RESET"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-STANDING-MUTATION-OPPORTUNITY-SUPPLY-SELECTION-GATE-REVIEW",
+      "experiment_id": "REVIEW_STANDING_GENERIC_MUTATION_OPPORTUNITY_SUPPLY_AND_SELECTION_GATE_AFTER_IDENTITY_PRESERVED_RESET",
+      "status": "SELECTION_HOLD_STANDING_IS_BOOTSTRAP_FRESH_ECOLOGICAL_REPEATED_BIRTH_SUPPLY_PREREG_NEXT",
+      "source_doc": "docs/迭代/v0.442_standing_mutation_opportunity_supply_selection_gate_source-first审查.md",
+      "decision": "Do not use v0.441 standing 0.75 positives as Selection-usable ordinary supply. F1 source proves 0.75 is outcome-free initial standing bootstrap and formal ordinary births use ecological 0.01. Existing Selection infrastructure is sufficient; the minimum missing gate is fresh ecological repeated-birth structural supply. Preregister that supply with a result-independent budget before any Selection target.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STANDING-MUTATION-OPPORTUNITY-SUPPLY-SELECTION-GATE-REVIEW",
+        "EVID-SUBJECT-NN-GENERATION2-PARENT-IDENTITY-PRESERVED-STRUCTURAL-RESET-COUNTERFACTUAL-RESULT"
+      ],
+      "next_p0": "PREREGISTER_FRESH_GENERIC_FULL_SUPPORT_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_AUDIT"
     }
   ]
 }

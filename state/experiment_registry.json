@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_FROZEN_170XXX_GENERATION2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL",
+  "active_experiment_id": "REVIEW_STANDING_GENERIC_MUTATION_OPPORTUNITY_SUPPLY_AND_SELECTION_GATE_AFTER_IDENTITY_PRESERVED_RESET",
   "next_experiment_ids": [
-    "REVIEW_STANDING_GENERIC_MUTATION_OPPORTUNITY_SUPPLY_AND_SELECTION_GATE_AFTER_IDENTITY_PRESERVED_RESET"
+    "PREREGISTER_FRESH_GENERIC_FULL_SUPPORT_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_AUDIT"
   ],
   "experiments": [
     {
@@ -25034,12 +25034,12 @@
     {
       "id": "REVIEW_STANDING_GENERIC_MUTATION_OPPORTUNITY_SUPPLY_AND_SELECTION_GATE_AFTER_IDENTITY_PRESERVED_RESET",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIM_STANDING_VS_ECOLOGICAL_REPRODUCTION_SELECTION_GATE_REVIEW",
+      "status": "COMPLETE_ZERO_SIM_STANDING_BOOTSTRAP_NOT_ECOLOGICAL_REPRODUCTION_ECOLOGICAL_SUPPLY_GATE_NEXT_SELECTION_HOLD",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Determine whether standing-full-support 0.75 represents a Selection-usable reproduction supply or only standing/bootstrap variation, and whether ecological/ordinary reproduction incidence must be qualified before any Selection preregistration.",
       "parent_experiment_id": "EXECUTE_FROZEN_170XXX_GENERATION2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL",
-      "source_doc": "docs/迭代/v0.441_generation2_parent_identity_preserved_structural_reset_counterfactual结果.md",
+      "source_doc": "docs/迭代/v0.442_standing_mutation_opportunity_supply_selection_gate_source-first审查.md",
       "stop_conditions": [
         "Simulation and Simulation.step remain zero.",
         "Read existing mutation/reproduction/selection authorities before proposing a new experiment.",
@@ -25050,20 +25050,88 @@
       "protocol": {
         "simulation_runs": 0,
         "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
         "source_first_only": true,
+        "source_audit_path": "studies/d1z_subject_vm_generic_full_support_standing_generation2_parent_identity_preserved_structural_reset_counterfactual_v1/posthoc_selection_gate_source_audit.json",
+        "source_audit_sha256": "bcdbdf40f22674aebdd4d82ac14f8556af31b9ed6c16dc191e870b1343d32a8a",
+        "source_audit_file_sha256": "2c3eb112ce1269c743ac7bcb07d24cb120a41722a5b05f658558e581e32076a6",
         "standing_owner_birth_probability": 0.75,
+        "standing_field_probability": 0.65,
+        "standing_variation_generations": 3,
+        "standing_role": "outcome-free initial standing-variation bootstrap",
         "ecological_owner_birth_probability": 0.01,
-        "v0441_formal_positive_count": 2,
-        "v0441_generation1_structural_necessity_count": 0,
-        "ordinary_reproduction_incidence_qualified": false,
+        "ecological_field_probability": 0.65,
+        "ecological_role": "ordinary per-birth evolutionary incubation",
+        "standing_and_ecological_timescales_separated": true,
+        "runtime_birth_owner_exists": true,
+        "selection_substrate_exists": true,
+        "new_selection_owner_required": false,
+        "v0433_ecological_one_births": 6144,
+        "v0433_ecological_query_lineage_births": 1272,
+        "v0433_ecological_joint": 0,
+        "v0441_standing_formal_positive_count": 2,
+        "v0441_fresh_prevalence_estimate_created": false,
+        "ordinary_ecological_repeated_birth_joint_supply_qualified": false,
+        "standing_supply_can_directly_qualify_selection": false,
+        "selection_preregistration_admitted_now": false,
+        "next_ecological_supply_budget_selected": false,
+        "budget_may_use_v0441_positive_rate": false,
+        "trace_retarget_mutation_admitted": false,
+        "source_specific_mutation_admitted": false,
+        "latent_ownership_admitted": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_p0": "PREREGISTER_FRESH_GENERIC_FULL_SUPPORT_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_AUDIT",
+        "ordinary_reproduction_incidence_qualified": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERATION2-PARENT-IDENTITY-PRESERVED-STRUCTURAL-RESET-COUNTERFACTUAL-RESULT",
+        "EVID-SUBJECT-NN-STANDING-MUTATION-OPPORTUNITY-SUPPLY-SELECTION-GATE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Source/config execution path confirms standing 0.75 is a pre-selection outcome-free bootstrap, while formal ordinary births use ecological 0.01. v0.433 ecological one-birth supply was 0 joint in 6144 births; v0.441 standing positives therefore do not qualify Selection supply. Existing selection infrastructure is present; the missing identifiable gate is ordinary ecological repeated-birth structural supply.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_FRESH_GENERIC_FULL_SUPPORT_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_AUDIT"
+      ]
+    },
+    {
+      "id": "PREREGISTER_FRESH_GENERIC_FULL_SUPPORT_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_AUDIT",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_FRESH_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Preregister a fresh zero-Simulation repeated-birth structural supply audit under the exact ordinary ecological full-support profile (owner p=0.01) before any Selection experiment.",
+      "parent_experiment_id": "REVIEW_STANDING_GENERIC_MUTATION_OPPORTUNITY_SUPPLY_AND_SELECTION_GATE_AFTER_IDENTITY_PRESERVED_RESET",
+      "source_doc": "docs/迭代/v0.442_standing_mutation_opportunity_supply_selection_gate_source-first审查.md",
+      "stop_conditions": [
+        "Freeze fresh founder/descendant identities and fixed repeated-birth budget before reading fresh structural supply.",
+        "Use exact ecological-full-support existing anchors: owner p=0.01 with existing generic field/eligibility probabilities; no rate tuning.",
+        "Budget must be justified from ordinary ecological opportunity/detection-floor or existing Selection horizon authority, not from v0.441 standing positives.",
+        "All lineages execute outcome-blind; no query/joint/near-miss branching, pool widening or run-until-positive.",
+        "Simulation and Simulation.step remain zero; no fitness/Selection parent choice.",
+        "No trace-retarget/source-specific mutation/latent owner/Selection/V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_target_created": false,
+        "fresh_identity_audit_complete": false,
+        "ecological_owner_birth_probability": 0.01,
+        "ecological_field_probability": 0.65,
+        "repeated_birth_required": true,
+        "fixed_budget_selected": false,
+        "budget_selected_from_v0441_positive_rate": false,
+        "fitness_or_selection_parent_choice": false,
+        "new_probability_choice_allowed": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-GENERATION2-PARENT-IDENTITY-PRESERVED-STRUCTURAL-RESET-COUNTERFACTUAL-RESULT"
+        "EVID-SUBJECT-NN-STANDING-MUTATION-OPPORTUNITY-SUPPLY-SELECTION-GATE-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation source-first gate review.",
+      "result_summary": "Pending fresh preregistration; no new ecological supply read.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

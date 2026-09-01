@@ -10251,6 +10251,40 @@
         "EVID-SUBJECT-NN-GENERATION2-FOUNDER-RESET-COUNTERFACTUAL-NOT-IDENTIFIABLE"
       ],
       "claim_boundary": "Exact frozen-panel mechanistic counterfactual. Refutes generation1 structural necessity for the two formal generation2 positives and supports repeated identity-conditioned mutation opportunity, but is posthoc and does not estimate fresh prevalence, ecological reproduction incidence, fitness enrichment, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-STANDING-MUTATION-OPPORTUNITY-SUPPLY-SELECTION-GATE-REVIEW",
+      "experiment_id": "REVIEW_STANDING_GENERIC_MUTATION_OPPORTUNITY_SUPPLY_AND_SELECTION_GATE_AFTER_IDENTITY_PRESERVED_RESET",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "STANDING_075_BOOTSTRAP_ONLY_ECOLOGICAL_001_ORDINARY_SUPPLY_UNQUALIFIED_SELECTION_SUBSTRATE_PRESENT",
+      "source_doc": "docs/迭代/v0.442_standing_mutation_opportunity_supply_selection_gate_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "findings": {
+        "standing_role": "fast outcome-free bootstrap used only for broad initial standing variation",
+        "standing_owner_birth_probability": 0.75,
+        "ecological_role": "ordinary ecological inheritance / actual evolutionary incubation",
+        "ecological_owner_birth_probability": 0.01,
+        "standing_and_ecological_timescales_separated": true,
+        "v0433_ecological_births": 6144,
+        "v0433_ecological_joint": 0,
+        "v0441_standing_positive_count": 2,
+        "v0441_is_fresh_prevalence": false,
+        "runtime_birth_owner_exists": true,
+        "selection_substrate_exists": true,
+        "new_selection_owner_required": false,
+        "ordinary_ecological_repeated_birth_supply_qualified": false,
+        "selection_preregistration_admitted_now": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.442_standing_mutation_opportunity_supply_selection_gate_source-first审查.md",
+        "studies/d1z_subject_vm_generic_full_support_standing_generation2_parent_identity_preserved_structural_reset_counterfactual_v1/posthoc_selection_gate_source_audit.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-GENERATION2-PARENT-IDENTITY-PRESERVED-STRUCTURAL-RESET-COUNTERFACTUAL-RESULT",
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-BIRTH-MUTATION-INTENSITY-ANCHOR-SUPPLY-RESULT"
+      ],
+      "claim_boundary": "Zero-Simulation source/config review. Identifies the ordinary ecological supply gate before Selection; it does not add new supply, estimate ecological prevalence, qualify fitness/Selection, or admit a new mutation/selection owner."
     }
   ]
 }
