@@ -7482,10 +7482,9 @@ def test_v0439_founder_reset_counterfactual_is_invalid_when_parent_identity_chan
     summary="studies/d1z_subject_vm_generic_full_support_standing_generation2_founder_reset_counterfactual_v1/result_summary.json"
     evid="EVID-SUBJECT-NN-GENERATION2-FOUNDER-RESET-COUNTERFACTUAL-NOT-IDENTIFIABLE"
     dec="DEC-SUBJECT-NN-GENERATION2-FOUNDER-RESET-COUNTERFACTUAL-NOT-IDENTIFIABLE"
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[nxt]
-    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==nxt
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]!=rid
     x=experiments[rid]; pr=x["protocol"]
+    assert x["next_experiment_ids"]==[nxt] and pr["next_p0"]==nxt
     assert x["status"]=="COMPLETE_EXECUTION_INVALID_COUNTERFACTUAL_PARENT_IDENTITY_CHANGED_MUTATION_RNG_NOT_IDENTIFIABLE"
     assert pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["formal_counterfactual_execution_count"]==1
     assert pr["source_commit"]=="a69980e1" and pr["preexecution_target_exact"] is pr["preexecution_formal_result_exact"] is pr["preexecution_result_root_absent"] is True
@@ -7505,11 +7504,63 @@ def test_v0439_founder_reset_counterfactual_is_invalid_when_parent_identity_chan
     assert de["status"]=="REJECT_COUNTERFACTUAL_INFERENCE_REPAIR_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_NEXT" and de["next_p0"]==nxt
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
     nx=experiments[nxt]
-    assert nx["status"]=="PENDING_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL_PREREGISTRATION"
+    assert nx["status"] in {
+        "PENDING_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL_PREREGISTRATION",
+        "PREREGISTRATION_COMPLETE_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_TARGET_FROZEN_EXECUTION_SEPARATE",
+    }
     assert nx["protocol"]["lineage_count"]==nx["protocol"]["counterfactual_reset_births"]==1536 and nx["protocol"]["eligible_founder_lineage_count"]==376
     assert nx["protocol"]["founder_structural_arrays_restored"] is nx["protocol"]["formal_generation1_parent_identity_preserved"] is nx["protocol"]["formal_generation2_child_identity_preserved"] is nx["protocol"]["identity_seed_equality_required_all_lineages"] is True
     assert nx["protocol"]["fresh_random_supply_runs"]==0 and nx["protocol"]["formal_inherited_arm_resampled"] is nx["protocol"]["new_prevalence_claim"] is nx["protocol"]["selection_qualification"] is nx["protocol"]["V7_authorized"] is False
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
-    assert issue["status"]=="ACTIVE_G2_COUNTERFACTUAL_INVALID_PARENT_IDENTITY_RNG_REPAIR_NEXT" and issue["next_experiment_ids"]==[nxt]
+    assert issue["status"] in {
+        "ACTIVE_G2_COUNTERFACTUAL_INVALID_PARENT_IDENTITY_RNG_REPAIR_NEXT",
+        "ACTIVE_G2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_PREREG_FROZEN_EXECUTION_NEXT",
+    }
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.439" in status and "2060/4608" in status and "0.269.0" in status
+
+
+def test_v0440_parent_identity_preserved_structural_reset_target_is_frozen_before_execution() -> None:
+    import hashlib
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="PREREGISTER_FROZEN_170XXX_GENERATION2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL"
+    execute="EXECUTE_FROZEN_170XXX_GENERATION2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL"
+    source="docs/迭代/v0.440_generation2_parent_identity_preserved_structural_reset_counterfactual预注册.md"
+    target="studies/d1z_subject_vm_generic_full_support_standing_generation2_parent_identity_preserved_structural_reset_counterfactual_v1/target.json"
+    evid="EVID-SUBJECT-NN-GENERATION2-PARENT-IDENTITY-PRESERVED-STRUCTURAL-RESET-COUNTERFACTUAL-PREREGISTRATION"
+    dec="DEC-SUBJECT-NN-GENERATION2-PARENT-IDENTITY-PRESERVED-STRUCTURAL-RESET-COUNTERFACTUAL-PREREGISTRATION"
+    canonical="a7df64bfc5aacc31fd82e26299c5a8349dab7e1d3df6348a925dbbc07f84c3cb"
+    file_sha="2a8b2a94a13ff3186d8537aabfedd75a47a3c661f93e9b39c15736d9856d0d9e"
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[execute]
+    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==execute
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="PREREGISTRATION_COMPLETE_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_TARGET_FROZEN_EXECUTION_SEPARATE"
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==pr["fresh_random_supply_runs"]==pr["formal_counterfactual_execution_count"]==0
+    assert pr["lineage_count"]==pr["counterfactual_reset_births"]==1536 and pr["eligible_founder_lineage_count"]==376
+    assert pr["founder_structural_arrays_restored"] is pr["formal_generation1_parent_identity_preserved"] is pr["formal_generation2_child_identity_preserved"] is pr["identity_seed_equality_required_all_lineages"] is True
+    assert pr["formal_inherited_arm_resampled"] is False and pr["formal_v0436_result_exact"] is pr["invalid_v0438_result_provenance_exact"] is True
+    assert pr["prefreeze"]=={"contract_tests_passed":4,"target_verify_passed":True,"repaired_170xxx_counterfactual_births":0,"formal_result_root_absent":True}
+    data=_json(target)
+    assert data["canonical_sha256"]==pr["target_identity"]==canonical and hashlib.sha256((ROOT/target).read_bytes()).hexdigest()==pr["target_file_sha256"]==file_sha
+    assert len(data["source_identity"])==pr["source_identity_count"]==15
+    assert data["intervention_contract"]["identity_seed_equality_required_all_lineages"] is True
+    assert data["intervention_contract"]["dynamic_or_learned_state_carried_between_static_generations"] is False
+    assert data["execution_contract"]["fresh_random_supply_runs"]==0 and data["primary_estimand"]["new_prevalence_claim"] is False
+    ev=evidence[evid]; de=decisions[dec]
+    assert ev["status"]=="PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_TARGET_FROZEN_ZERO_EXECUTION" and ev["findings"]["repaired_counterfactual_executed"] is False
+    assert de["status"]=="IDENTITY_PRESERVED_STRUCTURAL_RESET_TARGET_FROZEN_EXECUTION_SEPARATE_NO_SELECTION" and de["next_p0"]==execute
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    nx=experiments[execute]
+    assert nx["status"]=="PENDING_SINGLE_USE_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL"
+    assert nx["protocol"]["identity_seed_match_required"]==nx["protocol"]["counterfactual_reset_births"]==1536
+    assert nx["protocol"]["formal_inherited_arm_resampled"] is nx["protocol"]["selection_qualification"] is nx["protocol"]["V7_authorized"] is False
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
+    assert issue["status"]=="ACTIVE_G2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_PREREG_FROZEN_EXECUTION_NEXT" and issue["next_experiment_ids"]==[execute]
+    status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+    assert sum(1 for _ in status.splitlines())<160 and "v0.440" in status and "1536/1536" in status and "2060/4608" in status and "FPLA" in status

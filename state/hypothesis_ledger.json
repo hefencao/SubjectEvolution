@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_G2_COUNTERFACTUAL_INVALID_PARENT_IDENTITY_RNG_REPAIR_NEXT",
+      "status": "ACTIVE_G2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_PREREG_FROZEN_EXECUTION_NEXT",
       "question": "Can the unified entity-local Subject Graph preserve a Goal through infeasible candidates, use ordered cognition operations plus bounded entity/relation references to traverse X/Y reproduction -> energy residual -> A insufficient -> B viable, and learn to compress the deep chain without oracle targets or designer value?",
       "competing_explanations": [
         {
@@ -2453,9 +2453,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREREGISTER_FROZEN_170XXX_GENERATION2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL"
+        "EXECUTE_FROZEN_170XXX_GENERATION2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL"
       ],
-      "note": "v0.439 rejects v0.438 founder-reset inference: lifecycle identity seed includes parent_entity_id, causing 2060/4608 owner-gate mismatches. Raw reset- for both positives is non-identifiable. Next prereg preserves formal g1 parent identity while restoring founder structural arrays, holding g2 mutation RNG exact. Selection/V7 remain HOLD."
+      "note": "v0.439 rejected the parent-identity-confounded reset. v0.440 freezes a repaired founder-structure/formal-g1-identity hybrid and requires exact formal g2 identity seed across all 1536 lineages; Selection/V7 remain HOLD."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -5784,7 +5784,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREREGISTER_FROZEN_170XXX_GENERATION2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL"
+    "EXECUTE_FROZEN_170XXX_GENERATION2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL"
   ],
   "note": "v0.434 hash-exact replay finds all 19 downstream-positive existing-anchor children in query-negative lineages; standing query-positive lineages include 254 TTT births and 11 near-misses but zero downstream. Next is fresh three-generation one-to-one neutral standing accumulation; no new operator/Selection."
 }

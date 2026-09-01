@@ -4511,6 +4511,18 @@
         "EVID-SUBJECT-NN-FROZEN-170XXX-GENERATION2-INHERITED-VS-FOUNDER-RESET-COUNTERFACTUAL-PREREGISTRATION"
       ],
       "next_p0": "PREREGISTER_FROZEN_170XXX_GENERATION2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-GENERATION2-PARENT-IDENTITY-PRESERVED-STRUCTURAL-RESET-COUNTERFACTUAL-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_FROZEN_170XXX_GENERATION2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL",
+      "status": "IDENTITY_PRESERVED_STRUCTURAL_RESET_TARGET_FROZEN_EXECUTION_SEPARATE_NO_SELECTION",
+      "source_doc": "docs/迭代/v0.440_generation2_parent_identity_preserved_structural_reset_counterfactual预注册.md",
+      "decision": "Repair the invalid v0.438 reset by restoring only founder structural arrays while retaining formal g1 parent entity/subject identity and formal g2 child identity. Require exact generation2 identity seed for every frozen lineage before accepting any counterfactual result; do not resample the inherited arm or make prevalence/Selection/V7 claims.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERATION2-PARENT-IDENTITY-PRESERVED-STRUCTURAL-RESET-COUNTERFACTUAL-PREREGISTRATION",
+        "EVID-SUBJECT-NN-GENERATION2-FOUNDER-RESET-COUNTERFACTUAL-NOT-IDENTIFIABLE"
+      ],
+      "next_p0": "EXECUTE_FROZEN_170XXX_GENERATION2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL"
     }
   ]
 }

@@ -10174,6 +10174,39 @@
       "result_file_sha256": "197574ad8dbe9ac6b8f5dbeb57f5af4b995c29db06bb7b8f90b25e5b47c691d2",
       "result_summary_sha256": "c883ca8a7737831f13fd85f552c87932b645502bfaa5f24bbf1a2fedeba5c5b2",
       "result_summary_file_sha256": "1e53fda79fa8eb2da2c78944f1fca2b010624e34a9de9751e513ac87f4ff312c"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-GENERATION2-PARENT-IDENTITY-PRESERVED-STRUCTURAL-RESET-COUNTERFACTUAL-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_FROZEN_170XXX_GENERATION2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL",
+      "evidence_class": "PREREGISTRATION",
+      "status": "PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_TARGET_FROZEN_ZERO_EXECUTION",
+      "source_doc": "docs/迭代/v0.440_generation2_parent_identity_preserved_structural_reset_counterfactual预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "target_identity": "a7df64bfc5aacc31fd82e26299c5a8349dab7e1d3df6348a925dbbc07f84c3cb",
+      "target_file_sha256": "2a8b2a94a13ff3186d8537aabfedd75a47a3c661f93e9b39c15736d9856d0d9e",
+      "findings": {
+        "lineage_count": 1536,
+        "eligible_founder_lineage_count": 376,
+        "counterfactual_reset_births": 1536,
+        "source_identity_count": 15,
+        "founder_structural_arrays_restored": true,
+        "formal_generation1_parent_identity_preserved": true,
+        "formal_generation2_child_identity_preserved": true,
+        "identity_seed_equality_required_all_lineages": true,
+        "repaired_counterfactual_executed": false,
+        "new_prevalence_claim": false,
+        "selection_qualification": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.440_generation2_parent_identity_preserved_structural_reset_counterfactual预注册.md",
+        "studies/d1z_subject_vm_generic_full_support_standing_generation2_parent_identity_preserved_structural_reset_counterfactual_v1/target.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-GENERATION2-FOUNDER-RESET-COUNTERFACTUAL-NOT-IDENTIFIABLE",
+        "EVID-SUBJECT-NN-GENERIC-FULL-SUPPORT-STANDING-THREE-GENERATION-NEUTRAL-LINEAGE-ACCUMULATION-RESULT"
+      ],
+      "claim_boundary": "Preregistration only. No repaired 170xxx counterfactual birth executed; target identifies only exact frozen generation2 structural-inheritance contribution under identity-seed equality, not prevalence, fitness, Selection or V7."
     }
   ]
 }

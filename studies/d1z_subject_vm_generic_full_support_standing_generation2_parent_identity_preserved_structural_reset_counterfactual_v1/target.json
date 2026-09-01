@@ -1,0 +1,199 @@
+{
+  "V7_authorized": false,
+  "canonical_sha256": "a7df64bfc5aacc31fd82e26299c5a8349dab7e1d3df6348a925dbbc07f84c3cb",
+  "claim_boundary": "Known-outcome mechanistic counterfactual on the full frozen v0.436 panel. It can identify the contribution of generation1 structural inheritance to exact frozen generation2 outcomes under an identical mutation seed, but does not create a fresh prevalence estimate, ecological rate, fitness enrichment, Selection, or V7 evidence.",
+  "counterfactual_reset_births": 1536,
+  "eligible_founder_lineage_count": 376,
+  "evidence_class": "PREREGISTRATION",
+  "execution_contract": {
+    "counterfactual_reset_births": 1536,
+    "fresh_random_supply_runs": 0,
+    "no_horizon_extension": true,
+    "no_pool_widening": true,
+    "result_root_absent_at_freeze": true,
+    "run_only_after_clean_prereg_commit": true,
+    "simulation_runs": 0,
+    "simulation_step_calls": 0,
+    "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_standing_generation2_parent_identity_preserved_structural_reset_counterfactual_v1"
+  },
+  "formal_inherited_result": {
+    "canonical_sha256": "849bf2e58fa34d9ecffa4a0d7a539630fb850c2913b94adec263698ec414d5e5",
+    "file_sha256": "8a42de01e644387478127c89e5b7a6c780303c1e9fbdcb500a39e6b77d17fb3e",
+    "lineage_count": 1536,
+    "path": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1/result.json",
+    "replacement_generations": 3,
+    "source_commit": "5aa95ead"
+  },
+  "founder_rows_per_seed": 24,
+  "intervention_contract": {
+    "dynamic_or_learned_state_carried_between_static_generations": false,
+    "formal_generation1_parent_entity_subject_identity_preserved": true,
+    "formal_generation2_child_entity_subject_identity_preserved": true,
+    "formal_inherited_arm": "read existing v0.436 generation2 descendant; do not resample",
+    "founder_structural_arrays_restored": true,
+    "identity_seed_equality_required_all_lineages": true,
+    "identity_seed_formula": "_identity_seed(parent_entity_id, child_entity_id, child_subject_id)",
+    "reset_arm": "original founder structural arrays carried under formal g1 owner identity, then ordinary standing-full-support g2 inheritance/mutation with formal g2 child identity"
+  },
+  "invalid_v0438_counterfactual": {
+    "file_sha256": "197574ad8dbe9ac6b8f5dbeb57f5af4b995c29db06bb7b8f90b25e5b47c691d2",
+    "invalidity": "parent entity identity changed the generation2 mutation seed",
+    "path": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_standing_generation2_founder_reset_counterfactual_v1/result.json",
+    "scientific_result_reused": false
+  },
+  "latent_ownership_admitted": false,
+  "lineage_count": 1536,
+  "panels": {
+    "P1": [
+      170101,
+      170102,
+      170103,
+      170104,
+      170105,
+      170106,
+      170107,
+      170108,
+      170109,
+      170110,
+      170111,
+      170112,
+      170113,
+      170114,
+      170115,
+      170116,
+      170117,
+      170118,
+      170119,
+      170120,
+      170121,
+      170122,
+      170123,
+      170124,
+      170125,
+      170126,
+      170127,
+      170128,
+      170129,
+      170130,
+      170131,
+      170132
+    ],
+    "P2": [
+      170133,
+      170134,
+      170135,
+      170136,
+      170137,
+      170138,
+      170139,
+      170140,
+      170141,
+      170142,
+      170143,
+      170144,
+      170145,
+      170146,
+      170147,
+      170148,
+      170149,
+      170150,
+      170151,
+      170152,
+      170153,
+      170154,
+      170155,
+      170156,
+      170157,
+      170158,
+      170159,
+      170160,
+      170161,
+      170162,
+      170163,
+      170164
+    ]
+  },
+  "parent_experiment_id": "EXECUTE_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL",
+  "primary_estimand": {
+    "field_level_necessity_claim": false,
+    "formal_positive_interpretation": "For a frozen inherited-positive lineage, reset-negative with exact identity seed supports a contribution of generation1 structural inheritance to that exact deterministic generation2 outcome; reset-positive refutes necessity of generation1 structural inheritance for that outcome.",
+    "new_prevalence_claim": false,
+    "stratum": "formal founder query+ AND downstream- (376 frozen lineages)",
+    "transitions": [
+      "inherited_joint_reset_joint",
+      "inherited_joint_reset_nonjoint",
+      "inherited_nonjoint_reset_joint",
+      "inherited_nonjoint_reset_nonjoint"
+    ]
+  },
+  "question": "For every frozen v0.436 generation-2 lineage, does removing only generation-1 structural inheritance while preserving the formal generation-1 parent identity and formal generation-2 child identity change the generation-2 joint outcome?",
+  "runtime_baseline_version": "0.269.0",
+  "runtime_schema": "se-subject-vm-runtime-v26",
+  "schema": "se-subject-vm-standing-generation2-parent-identity-preserved-structural-reset-counterfactual-target-v1",
+  "selection_qualification": false,
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.440_generation2_parent_identity_preserved_structural_reset_counterfactual预注册.md",
+      "sha256": "4e6e7ec8080b95239f9e06f1088f34a30cc6a186f95f4a13cceb1b33398ee918"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_standing_generation2_parent_identity_preserved_structural_reset_counterfactual_v1/README.md",
+      "sha256": "18852e16f3842a696b972e4e03e2ea75747cc0f1998aa1a4ce20f633b43786bb"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_standing_generation2_parent_identity_preserved_structural_reset_counterfactual_v1/study.json",
+      "sha256": "5975e6c54309932e1bb105997976dd3592cd5794b166b9f8d473a6f65e7f91d8"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_standing_generation2_parent_identity_preserved_structural_reset_counterfactual_v1/contract.py",
+      "sha256": "23bed68e944f025e4f1a109c50b312779e02203c8c5823322ae95fb3ca2ff34e"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_standing_generation2_parent_identity_preserved_structural_reset_counterfactual_v1/run_static_counterfactual.py",
+      "sha256": "15349ad4125ec1d56a61eccad15dbc04c9e2386d95854e0106e40afc3941b9ef"
+    },
+    {
+      "path": "docs/迭代/v0.439_generation2_founder_reset_counterfactual_not_identifiable结果.md",
+      "sha256": "dc7e81a15d5d59f07b03e3175efeb9b811e092e3429e707618fd8ccbcc7d5b33"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_standing_generation2_founder_reset_counterfactual_v1/result_summary.json",
+      "sha256": "1e53fda79fa8eb2da2c78944f1fca2b010624e34a9de9751e513ac87f4ff312c"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1/result_summary.json",
+      "sha256": "27012ecdda06780498bcc0dd6ceab327f41fa3904126f5500d008682b59a2523"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1/target.json",
+      "sha256": "fb73f558284df50af62f0cd8ddd2ee39fd38234ed0e6e5ab862ffda448964874"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_standing_three_generation_neutral_lineage_accumulation_v1/contract.py",
+      "sha256": "5bd46b6b6bcd291836c8715e4801fec6f800392075bf60098c9c8019d72f9368"
+    },
+    {
+      "path": "src/se/subject_vm/lifecycle.py",
+      "sha256": "eb80881c384f1ad5b6d42ab149d834a82cfe0d14f14751c3bc3fca3bf86c8093"
+    },
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "356ab55f0bc626b6990f201547e0bb42d139c319ec048694a5e2c1cad084985c"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "40475695bc46ac6dd459a5db88669e01ffb123c65daea66badfd59f1adabbf04"
+    },
+    {
+      "path": "tests/test_subject_vm_birth_mutation_stream_namespace.py",
+      "sha256": "bf01ca75150da8e0ea64dec3d86c78a338fc5d7b2a02d385ad2491caeafffa17"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "0308d3e03254f8108dbd26c597ea2710d8dd6eed31ac7e97b80583cfdd1991b2"
+    }
+  ],
+  "source_specific_mutation_admitted": false,
+  "study_id": "SUBJECT-NN-GENERIC-FULL-SUPPORT-STANDING-GENERATION2-PARENT-IDENTITY-PRESERVED-STRUCTURAL-RESET-COUNTERFACTUAL-V1",
+  "trace_retarget_mutation_admitted": false
+}

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL",
+  "active_experiment_id": "PREREGISTER_FROZEN_170XXX_GENERATION2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL",
   "next_experiment_ids": [
-    "PREREGISTER_FROZEN_170XXX_GENERATION2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL"
+    "EXECUTE_FROZEN_170XXX_GENERATION2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL"
   ],
   "experiments": [
     {
@@ -24898,12 +24898,12 @@
     {
       "id": "PREREGISTER_FROZEN_170XXX_GENERATION2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL",
       "type": "PREREGISTRATION",
-      "status": "PENDING_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL_PREREGISTRATION",
+      "status": "PREREGISTRATION_COMPLETE_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_TARGET_FROZEN_EXECUTION_SEPARATE",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Freeze a repaired generation2 structural-reset counterfactual that restores founder structural arrays while preserving the formal generation1 parent entity/subject identity, so the formal generation2 mutation seed remains exact.",
       "parent_experiment_id": "EXECUTE_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL",
-      "source_doc": "docs/迭代/v0.439_generation2_founder_reset_counterfactual_not_identifiable结果.md",
+      "source_doc": "docs/迭代/v0.440_generation2_parent_identity_preserved_structural_reset_counterfactual预注册.md",
       "stop_conditions": [
         "Preregister before executing any repaired structural-reset birth.",
         "Reuse frozen 170xxx founder structures, formal g1 parent identities, and formal g2 child identities only.",
@@ -24915,6 +24915,11 @@
         "simulation_runs": 0,
         "simulation_step_calls": 0,
         "fresh_random_supply_runs": 0,
+        "formal_counterfactual_execution_count": 0,
+        "target_path": "studies/d1z_subject_vm_generic_full_support_standing_generation2_parent_identity_preserved_structural_reset_counterfactual_v1/target.json",
+        "target_identity": "a7df64bfc5aacc31fd82e26299c5a8349dab7e1d3df6348a925dbbc07f84c3cb",
+        "target_file_sha256": "2a8b2a94a13ff3186d8537aabfedd75a47a3c661f93e9b39c15736d9856d0d9e",
+        "source_identity_count": 15,
         "lineage_count": 1536,
         "eligible_founder_lineage_count": 376,
         "counterfactual_reset_births": 1536,
@@ -24924,15 +24929,64 @@
         "identity_seed_equality_required_all_lineages": true,
         "formal_inherited_arm_resampled": false,
         "known_outcome_posthoc_mechanistic_design": true,
+        "formal_v0436_result_exact": true,
+        "invalid_v0438_result_provenance_exact": true,
+        "prefreeze": {
+          "contract_tests_passed": 4,
+          "target_verify_passed": true,
+          "repaired_170xxx_counterfactual_births": 0,
+          "formal_result_root_absent": true
+        },
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_generic_full_support_standing_generation2_parent_identity_preserved_structural_reset_counterfactual_v1",
         "new_prevalence_claim": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-GENERATION2-FOUNDER-RESET-COUNTERFACTUAL-NOT-IDENTIFIABLE"
+        "EVID-SUBJECT-NN-GENERATION2-FOUNDER-RESET-COUNTERFACTUAL-NOT-IDENTIFIABLE",
+        "EVID-SUBJECT-NN-GENERATION2-PARENT-IDENTITY-PRESERVED-STRUCTURAL-RESET-COUNTERFACTUAL-PREREGISTRATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source/contract repair preregistration; no repaired counterfactual birth executed.",
+      "result_summary": "Repaired counterfactual target frozen: 1536 founder-structure resets preserve formal g1 parent identity and formal g2 child identity; execution requires exact generation2 identity seed on all lineages. No repaired birth executed before clean prereg commit.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_FROZEN_170XXX_GENERATION2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL"
+      ]
+    },
+    {
+      "id": "EXECUTE_FROZEN_170XXX_GENERATION2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL",
+      "type": "EXECUTION_UNIT",
+      "status": "PENDING_SINGLE_USE_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL",
+      "evidence_class": "DEVELOPMENT_STATIC_AUDIT",
+      "new_mechanism": false,
+      "purpose": "Execute the frozen 1536-lineage generation2 structural-reset counterfactual while preserving formal g1 parent identity and formal g2 child identity so mutation identity seed is exact.",
+      "parent_experiment_id": "PREREGISTER_FROZEN_170XXX_GENERATION2_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL",
+      "source_doc": "docs/迭代/v0.440_generation2_parent_identity_preserved_structural_reset_counterfactual预注册.md",
+      "stop_conditions": [
+        "Execute only after clean v0.440 prereg commit.",
+        "Require 1536/1536 generation2 identity-seed equality; any mismatch invalidates execution before result write.",
+        "Formal inherited arm is read from v0.436 and never resampled.",
+        "Simulation and Simulation.step remain zero.",
+        "No pool widening, horizon extension, Selection, V7, trace-retarget or source-specific mutation."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "formal_counterfactual_execution_count": 0,
+        "lineage_count": 1536,
+        "eligible_founder_lineage_count": 376,
+        "counterfactual_reset_births": 1536,
+        "identity_seed_match_required": 1536,
+        "formal_inherited_arm_resampled": false,
+        "fresh_random_supply_runs": 0,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERATION2-PARENT-IDENTITY-PRESERVED-STRUCTURAL-RESET-COUNTERFACTUAL-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending single-use execution after clean prereg commit.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
