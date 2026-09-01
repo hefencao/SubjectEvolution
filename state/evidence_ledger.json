@@ -9631,6 +9631,52 @@
         "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-TREATED-OWNER-RELATION-EXPOSURE-REVIEW"
       ],
       "claim_boundary": "Fresh zero-Simulation static supply. Joint 0 in fixed panels is not an incompatibility proof or Selection/mutation result; no rescue or mechanism admission."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-DOWNSTREAM-JOINT-EVOLVABILITY-REVIEW",
+      "experiment_id": "REVIEW_SOURCE_RECALL_MATCH_QUERY_DOWNSTREAM_JOINT_EVOLVABILITY_AFTER_V2_STATIC_SCREEN",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "GENERIC_COMPOSITION_POSSIBLE_TRACE_PORT_HERITABLE_BUT_FROZEN_MUTATION_NAMESPACE_COLLISION_BLOCKS_CLEAN_COMBINED_SUPPLY",
+      "source_doc": "docs/迭代/v0.426_source_recall_match_query_downstream_joint_evolvability_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "findings": {
+        "v2_query_supply_P1": 176,
+        "v2_query_supply_P2": 183,
+        "v2_downstream_supply_P1": 2,
+        "v2_downstream_supply_P2": 1,
+        "v2_joint_supply_P1": 0,
+        "v2_joint_supply_P2": 0,
+        "structural_inheritance_copies_trace_projection": true,
+        "node_trace_port_birth_mutation_supported": false,
+        "trace_projection_coordinate_heritable_but_birth_mutation_frozen": true,
+        "generic_downstream_mutation_coverage_present": true,
+        "topology_feedback_plasticity_overlapping_streams": [
+          100,
+          101,
+          102,
+          103,
+          106,
+          107,
+          108
+        ],
+        "combined_mutation_independence_identifiable": false,
+        "namespace_isolation_required_before_combined_supply_claim": true,
+        "trace_projection_mutation_necessity_established": false,
+        "source_specific_mutation_necessity_established": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.426_source_recall_match_query_downstream_joint_evolvability_source-first审查.md",
+        "src/se/subject_vm/storage.py",
+        "src/se/subject_vm/lifecycle.py",
+        "src/se/subject_vm/update_safety.py",
+        "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-CAPABLE-STATIC-PRECONDITION-V2-RESULT",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-ACTIVE-USE-WRITER-COEXPOSURE-REVIEW"
+      ],
+      "claim_boundary": "Zero-Simulation generic evolvability review. Establishes an implementation-level stream-namespace identifiability defect and a generic trace-port mutation limitation; does not establish trace-mutation necessity, mutation supply, fitness/Selection enrichment, correlated motif necessity, latent ownership or V7."
     }
   ]
 }

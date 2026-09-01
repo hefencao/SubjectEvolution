@@ -6765,9 +6765,8 @@ def test_v0425_query_capable_v2_result_records_zero_joint_without_pool_rescue() 
     dec="DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-CAPABLE-STATIC-PRECONDITION-V2-RESULT"
     summary="studies/d1z_subject_vm_source_recall_match_query_capable_static_preconditioned_mediation_v2/result_summary_v2.json"
 
-    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
-    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[review]
-    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==review
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]!=rid
+    assert review in experiments
     x=experiments[rid]; pr=x["protocol"]
     assert x["status"]=="COMPLETE_ZERO_SIM_QUERY_SUPPLY_ABUNDANT_DOWNSTREAM_SPARSE_JOINT_ZERO_NO_RESCUE" and x["new_mechanism"] is False
     assert pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["formal_static_execution_count"]==1
@@ -6790,10 +6789,65 @@ def test_v0425_query_capable_v2_result_records_zero_joint_without_pool_rescue() 
     assert ev["findings"]["hard_structural_incompatibility_established"] is False
     assert de["status"]=="QUERY_SUPPLY_ABUNDANT_DOWNSTREAM_SPARSE_JOINT_ZERO_GENERIC_EVOLVABILITY_REVIEW_NEXT_NO_RESCUE" and de["next_p0"]==review
     assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
-    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
-    assert issue["status"]=="ACTIVE_SOURCE_RECALL_QUERY_SUPPLY_ABUNDANT_DOWNSTREAM_SPARSE_JOINT_EVOLVABILITY_REVIEW_NEXT" and issue["next_experiment_ids"]==[review]
     nxt=experiments[review]
-    assert nxt["status"]=="PENDING_ZERO_SIM_QUERY_DOWNSTREAM_JOINT_EVOLVABILITY_SOURCE_FIRST_REVIEW" and nxt["protocol"]["simulation_runs"]==nxt["protocol"]["simulation_step_calls"]==0
+    assert nxt["status"]=="COMPLETE_ZERO_SIM_GENERIC_COMPOSITION_POSSIBLE_TRACE_PORT_FROZEN_NAMESPACE_ISOLATION_NEXT" and nxt["protocol"]["simulation_runs"]==nxt["protocol"]["simulation_step_calls"]==0
     assert (ROOT/source).is_file() and (ROOT/"docs/results/SUBJECT_NN_SOURCE_RECALL_MATCH_QUERY_CAPABLE_STATIC_PRECONDITIONED_V2.md").is_file()
     status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert sum(1 for _ in status.splitlines())<160 and "v0.425" in status and "176/768" in status and "183/768" in status
+
+
+def test_v0426_joint_evolvability_review_requires_generic_mutation_stream_namespace_isolation() -> None:
+    manifest=_json("state/governance_manifest.json")
+    experiments_doc=_json("state/experiment_registry.json")
+    experiments={item["id"]:item for item in experiments_doc["experiments"]}
+    evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
+    decisions={item["id"]:item for item in _json("state/decision_ledger.json")["decisions"]}
+    hypotheses=_json("state/hypothesis_ledger.json")
+    rid="REVIEW_SOURCE_RECALL_MATCH_QUERY_DOWNSTREAM_JOINT_EVOLVABILITY_AFTER_V2_STATIC_SCREEN"
+    next_id="ENGINEER_SUBJECT_VM_BIRTH_MUTATION_STREAM_NAMESPACE_ISOLATION"
+    source="docs/迭代/v0.426_source_recall_match_query_downstream_joint_evolvability_source-first审查.md"
+    evid="EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-DOWNSTREAM-JOINT-EVOLVABILITY-REVIEW"
+    dec="DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-DOWNSTREAM-JOINT-EVOLVABILITY-REVIEW"
+
+    assert experiments_doc["active_experiment_id"]==manifest["active_experiment_id"]==rid
+    assert experiments_doc["next_experiment_ids"]==manifest["next_experiment_ids"]==hypotheses["next_experiment_ids"]==[next_id]
+    assert manifest["active_iteration_source"]==source and manifest["active_task"]["next_p0"]==next_id
+    x=experiments[rid]; pr=x["protocol"]
+    assert x["status"]=="COMPLETE_ZERO_SIM_GENERIC_COMPOSITION_POSSIBLE_TRACE_PORT_FROZEN_NAMESPACE_ISOLATION_NEXT" and x["new_mechanism"] is False
+    assert pr["simulation_runs"]==pr["simulation_step_calls"]==0 and pr["shared_runtime_change"] is False
+    assert pr["structural_inheritance_copies_node_trace_port_gate"] is True
+    assert pr["node_trace_port_birth_mutation_supported"] is False and pr["node_trace_gate_existing_binding_update_safety_supported"] is True
+    assert pr["query_projection_coordinate_heritable_but_birth_mutation_frozen"] is True
+    assert (pr["fresh_query_supply_P1"],pr["fresh_query_supply_P2"])==(176,183) and pr["trace_projection_mutation_admitted"] is False
+    assert pr["generic_topology_can_mutate_match_reader_input"] is pr["generic_topology_can_mutate_future_output_edge_reachability"] is True
+    assert pr["generic_feedback_ingress_can_mutate_fact_ingress"] is pr["generic_feedback_plasticity_can_mutate_local_eligibility"] is True
+    assert pr["generic_structural_composition_physically_possible"] is True
+    assert pr["topology_feedback_plasticity_overlapping_streams"]==[100,101,102,103,106,107,108]
+    assert pr["combined_mutation_independence_identifiable"] is False and pr["namespace_isolation_required_before_combined_supply_claim"] is True
+    assert pr["correlated_motif_mutation_admitted"] is pr["latent_ownership_admitted"] is pr["selection_qualification"] is pr["V7_authorized"] is False
+
+    ev=evidence[evid]; de=decisions[dec]
+    assert ev["status"]=="GENERIC_COMPOSITION_POSSIBLE_TRACE_PORT_HERITABLE_BUT_FROZEN_MUTATION_NAMESPACE_COLLISION_BLOCKS_CLEAN_COMBINED_SUPPLY"
+    assert ev["simulation_runs"]==ev["simulation_step_calls"]==0
+    assert ev["findings"]["topology_feedback_plasticity_overlapping_streams"]==[100,101,102,103,106,107,108]
+    assert ev["findings"]["trace_projection_mutation_necessity_established"] is ev["findings"]["source_specific_mutation_necessity_established"] is False
+    assert de["status"]=="ISOLATE_GENERIC_BIRTH_MUTATION_STREAM_NAMESPACE_BEFORE_COMBINED_SUPPLY_TRACE_MUTATION_NOT_YET_ADMITTED" and de["next_p0"]==next_id
+    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+
+    issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
+    by={item["id"]:item for item in issue["competing_explanations"]}
+    assert issue["status"]=="ACTIVE_GENERIC_BIRTH_MUTATION_STREAM_NAMESPACE_ISOLATION_ENGINEERING_NEXT" and issue["next_experiment_ids"]==[next_id]
+    assert by["HYP-SUBNNR0-A-EXPOSURE"]["status"]=="QUERY_SUPPLY_ABUNDANT_GENERIC_DOWNSTREAM_COMPOSITION_OPEN_NAMESPACE_FIX_NEXT"
+    assert by["HYP-SUBNNR0-B-OWNER"]["status"]=="NO_NEW_OWNER_GENERIC_STRUCTURAL_COMPOSITION_POSSIBLE_TRACE_PORT_FROZEN_NOT_NECESSITY"
+    assert by["HYP-SUBNNR0-D-SELECTION"]["status"]=="SELECTION_HOLD_GENERIC_MUTATION_NAMESPACE_ENGINEERING_NEXT"
+    assert by["HYP-SUBNNR0-E-IDENTIFIABILITY"]["status"]=="COMBINED_MUTATION_SUPPLY_NOT_IDENTIFIABLE_UNTIL_STREAM_NAMESPACE_ISOLATED"
+
+    nxt=experiments[next_id]; npr=nxt["protocol"]
+    assert nxt["status"]=="PENDING_GENERIC_BIRTH_MUTATION_STREAM_NAMESPACE_ISOLATION_DESIGN_IMPLEMENTATION" and nxt["new_mechanism"] is False
+    assert npr["simulation_runs"]==npr["simulation_step_calls"]==0 and npr["shared_runtime_change_required"] is True
+    assert npr["current_overlapping_streams"]==[100,101,102,103,106,107,108]
+    assert npr["mutation_probability_change_allowed"] is npr["mutation_field_scope_change_allowed"] is npr["source_recall_semantic_branch_allowed"] is npr["trace_projection_mutation_admitted"] is False
+    assert npr["version_epoch_advance_required"] is npr["impact_required_validation"] is True
+    assert (ROOT/source).is_file()
+    status=(ROOT/"docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
+    assert sum(1 for _ in status.splitlines())<160 and "v0.426" in status and "100/101/102/103/106/107/108" in status

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_FRESH_SOURCE_RECALL_MATCH_QUERY_CAPABLE_STATIC_PRECONDITION_SCREEN_V2",
+  "active_experiment_id": "REVIEW_SOURCE_RECALL_MATCH_QUERY_DOWNSTREAM_JOINT_EVOLVABILITY_AFTER_V2_STATIC_SCREEN",
   "next_experiment_ids": [
-    "REVIEW_SOURCE_RECALL_MATCH_QUERY_DOWNSTREAM_JOINT_EVOLVABILITY_AFTER_V2_STATIC_SCREEN"
+    "ENGINEER_SUBJECT_VM_BIRTH_MUTATION_STREAM_NAMESPACE_ISOLATION"
   ],
   "experiments": [
     {
@@ -23444,12 +23444,12 @@
     {
       "id": "REVIEW_SOURCE_RECALL_MATCH_QUERY_DOWNSTREAM_JOINT_EVOLVABILITY_AFTER_V2_STATIC_SCREEN",
       "type": "CONTRACT_REVIEW",
-      "status": "PENDING_ZERO_SIM_QUERY_DOWNSTREAM_JOINT_EVOLVABILITY_SOURCE_FIRST_REVIEW",
+      "status": "COMPLETE_ZERO_SIM_GENERIC_COMPOSITION_POSSIBLE_TRACE_PORT_FROZEN_NAMESPACE_ISOLATION_NEXT",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
-      "purpose": "Review current generic inherited structure and birth mutation coverage for query production, match reader, eligibility/writer and future-readback fields after V2 fresh joint supply is zero. Determine whether existing generic evolution can search the composition before considering any new mechanism.",
+      "purpose": "Close the zero-Simulation generic joint-evolvability review: structural inheritance can co-locate the required fields and query-positive lineages exist, but trace projection coordinates are birth-mutation-frozen and topology/plasticity deterministic stream overlap blocks clean combined-mutation interpretation. Isolate the generic mutation stream namespace before any combined-supply audit.",
       "parent_experiment_id": "EXECUTE_FRESH_SOURCE_RECALL_MATCH_QUERY_CAPABLE_STATIC_PRECONDITION_SCREEN_V2",
-      "source_doc": "docs/迭代/v0.425_source_recall_match_query_capable_static_preconditioned_v2结果.md",
+      "source_doc": "docs/迭代/v0.426_source_recall_match_query_downstream_joint_evolvability_source-first审查.md",
       "stop_conditions": [
         "Zero Simulation/source-first review only.",
         "Do not widen/retry the 163xxx screen or create world runs from zero selected structures.",
@@ -23474,13 +23474,89 @@
         "audit_future_readback_topology_evolvability": true,
         "audit_combined_mutation_stream_namespace": true,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "structural_inheritance_copies_node_trace_port_gate": true,
+        "node_trace_port_birth_mutation_supported": false,
+        "node_trace_gate_existing_binding_update_safety_supported": true,
+        "query_projection_coordinate_heritable_but_birth_mutation_frozen": true,
+        "fresh_query_supply_P1": 176,
+        "fresh_query_supply_P2": 183,
+        "trace_projection_mutation_admitted": false,
+        "generic_topology_can_mutate_match_reader_input": true,
+        "generic_topology_can_mutate_future_output_edge_reachability": true,
+        "generic_feedback_ingress_can_mutate_fact_ingress": true,
+        "generic_feedback_plasticity_can_mutate_local_eligibility": true,
+        "generic_structural_composition_physically_possible": true,
+        "topology_feedback_plasticity_overlapping_streams": [
+          100,
+          101,
+          102,
+          103,
+          106,
+          107,
+          108
+        ],
+        "combined_mutation_independence_identifiable": false,
+        "namespace_isolation_required_before_combined_supply_claim": true,
+        "correlated_motif_mutation_admitted": false,
+        "latent_ownership_admitted": false,
+        "next_p0": "ENGINEER_SUBJECT_VM_BIRTH_MUTATION_STREAM_NAMESPACE_ISOLATION"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-CAPABLE-STATIC-PRECONDITION-V2-RESULT",
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-DOWNSTREAM-JOINT-EVOLVABILITY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation source review: node_trace_port/gate are structurally inherited; node_trace_port has no production birth-mutation path, while fresh query-production supply remains ~23%, so trace mutation is not yet necessary. Existing topology/feedback/plasticity owners can search downstream structure, but topology and feedback-plasticity reuse deterministic streams 100/101/102/103/106/107/108. Fix generic stream namespace before combined mutation supply; no source-specific mechanism or Selection/V7.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "ENGINEER_SUBJECT_VM_BIRTH_MUTATION_STREAM_NAMESPACE_ISOLATION"
+      ]
+    },
+    {
+      "id": "ENGINEER_SUBJECT_VM_BIRTH_MUTATION_STREAM_NAMESPACE_ISOLATION",
+      "type": "ENGINEERING_UNIT",
+      "status": "PENDING_GENERIC_BIRTH_MUTATION_STREAM_NAMESPACE_ISOLATION_DESIGN_IMPLEMENTATION",
+      "evidence_class": "ENGINEERING",
+      "new_mechanism": false,
+      "purpose": "Isolate deterministic random-stream namespaces used by generic SubjectVM birth-mutation owners so simultaneous topology/feedback-plasticity mutation does not reuse the same child-identity draws. Preserve mutation fields/probabilities and semantic neutrality.",
+      "parent_experiment_id": "REVIEW_SOURCE_RECALL_MATCH_QUERY_DOWNSTREAM_JOINT_EVOLVABILITY_AFTER_V2_STATIC_SCREEN",
+      "source_doc": "docs/迭代/v0.426_source_recall_match_query_downstream_joint_evolvability_source-first审查.md",
+      "stop_conditions": [
+        "Engineering-only: no Simulation or scientific supply result in this unit.",
+        "Do not change mutation probabilities, eligible structural fields, Selection, fitness or lifetime learner semantics.",
+        "Remove cross-owner deterministic stream collisions, at minimum topology versus feedback-plasticity, with explicit regression coverage.",
+        "Preserve identity-derived deterministic reproducibility within the new namespace contract.",
+        "Because shared runtime changes, advance engineering version epoch and complete impact-required validation before commit.",
+        "Do not add trace-port mutation, source-recall-specific motif, latent ownership or V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "shared_runtime_change_required": true,
+        "current_overlapping_streams": [
+          100,
+          101,
+          102,
+          103,
+          106,
+          107,
+          108
+        ],
+        "mutation_probability_change_allowed": false,
+        "mutation_field_scope_change_allowed": false,
+        "source_recall_semantic_branch_allowed": false,
+        "trace_projection_mutation_admitted": false,
+        "version_epoch_advance_required": true,
+        "impact_required_validation": true,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-CAPABLE-STATIC-PRECONDITION-V2-RESULT"
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-DOWNSTREAM-JOINT-EVOLVABILITY-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first generic joint-evolvability review. No new simulation or mechanism is authorized.",
+      "result_summary": "Pending generic deterministic birth-mutation namespace isolation engineering. No scientific mutation-supply claim yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

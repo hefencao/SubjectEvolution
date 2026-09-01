@@ -4345,6 +4345,17 @@
         "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-CAPABLE-STATIC-PRECONDITION-V2-PREREGISTRATION"
       ],
       "next_p0": "REVIEW_SOURCE_RECALL_MATCH_QUERY_DOWNSTREAM_JOINT_EVOLVABILITY_AFTER_V2_STATIC_SCREEN"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-DOWNSTREAM-JOINT-EVOLVABILITY-REVIEW",
+      "status": "ISOLATE_GENERIC_BIRTH_MUTATION_STREAM_NAMESPACE_BEFORE_COMBINED_SUPPLY_TRACE_MUTATION_NOT_YET_ADMITTED",
+      "decision": "Close v0.426 zero-Simulation review with no source-specific mechanism. Keep the ~23% fresh query-positive lineage supply and existing downstream generic mutation coverage as evidence that composition is physically possible. Record node_trace_port as heritable but birth-mutation-frozen, but do not add trace mutation yet because necessity is unestablished. Before any combined mutation-supply experiment, isolate deterministic mutation-owner random streams because topology and feedback-plasticity reuse 100/101/102/103/106/107/108 for the same child identity.",
+      "rationale": "A combined panel under the current collision can only measure a mechanically correlated implementation: positive or zero supply would remain hard to interpret. Namespace isolation is a generic low-semantic engineering correction and is required regardless of source-recall. It does not alter mutation rates or authorize correlated motifs, latent ownership, Selection or V7.",
+      "source_doc": "docs/迭代/v0.426_source_recall_match_query_downstream_joint_evolvability_source-first审查.md",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-QUERY-DOWNSTREAM-JOINT-EVOLVABILITY-REVIEW"
+      ],
+      "next_p0": "ENGINEER_SUBJECT_VM_BIRTH_MUTATION_STREAM_NAMESPACE_ISOLATION"
     }
   ]
 }
