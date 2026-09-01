@@ -15,6 +15,16 @@
 
 `[BRANCH-EXP]` 必须使用额外 Git 分支；`[PARAM-EXP]` 默认也使用探索分支。分支、晋升和交付细节只由 `docs/WORKFLOW_PROFILES.md` 规定。
 
+### 1.1 项目 Skill 路由
+
+本仓库把长期重复的**执行方法**放入 project-local Skill，避免每轮依赖聊天记忆；Skill 不是科学事实或 machine state 的第二 owner。
+
+- 任何实质修改/提交前读取 `.agents/skills/subjectevolution-git/SKILL.md`；
+- 修改 `docs/`、`state/`、authority、active source 时再读取 `.agents/skills/subjectevolution-docs/SKILL.md`；
+- 创建/继续 study、执行实验、长跑、resume、validation 时再读取 `.agents/skills/subjectevolution-experiments/SKILL.md`。
+
+若 Skill 与 `AGENTS.md`、machine registry 或其引用的唯一 authority 冲突，以后者为准，并在当前治理单元修正 Skill，不能静默选择较方便的一份。
+
 ## 2. 开始工作前的权威读取顺序
 
 每轮先恢复**机器状态**，再读长文档；不得只凭最近 handoff/聊天/单份 Markdown 重建项目状态：

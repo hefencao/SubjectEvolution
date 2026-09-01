@@ -53,7 +53,38 @@ se-validate --profile release --baseline-ref <BASELINE>
 
 实质进度提交必须与 `docs/PROJECT_STATUS.md` 同 commit；验证器会检查 commit cohesion。
 
-### 3.0 Engineering version progression
+### 3.0 提交类型按 primary effect 分类
+
+提交类型描述**本 commit 的主要效果**，不是当前分支、历史研究阶段或“正在研究 Subject”这一宽泛事实。project-local 执行清单见 `.agents/skills/subjectevolution-git/SKILL.md`。
+
+| 类型 | 应使用 | 不应滥用 |
+|---|---|---|
+| `[MAIN-EXP]` | mainline source-first review、prereg、execution、result、qualification | 不因实验对象是 SubjectVM 就改成 `[EVOLVE-SUBJECT]` |
+| `[EVOLVE-SUBJECT]` | 已准入且真正改变 Subject/genome/heredity/SubjectVM/evolution semantics 的实现 | 普通 review、结果记录、probe 审计 |
+| `[EVOLVE-ENV]` | 已准入且真正改变 evolutionary environment/world semantics 的实现 | 仅调整 study fixture 或记录环境实验 |
+| `[ENGINEERING]` | 保持科学模型语义的 runtime/tool/checkpoint/workspace 修复或基础设施 | 新的认知/遗传/环境机制本身 |
+| `[PARAM-EXP]` | 参数探索 | mainline 结论 |
+| `[BRANCH-EXP]` | 竞争/替代探索分支 | mainline 直接推进 |
+| `[DOC-GOV]` | 文档、状态、workflow、authority 治理 | 普通科学进展补记 |
+| `[RELEASE]` | 发布/分发 | 研发进展 |
+
+标题 scope 使用当前稳定层级，例如 `heredity`、`knowledge`、`cognition`、`selection`、`environment`、`checkpoint`、`runtime`、`workspace`、`governance`。`subject-nn` 不再作为默认 catch-all；`d1z`、`SGxx`、`PRED-*`、`E6` 等历史标签只有在 commit 确实操作对应历史 frozen family 时才进入标题。
+
+### 3.1 新 study 命名 cutover
+
+现有 `d1[a-z]_*`、`d1z_*`、`SGxx` 等 study path 属于历史/冻结 identity，**不做批量重命名**。新的独立 study family 不再继承已耗尽的阶段前缀，默认使用：
+
+```text
+studies/<domain>_<descriptive_slug>_vN/
+```
+
+例如 `studies/heredity_fixed_locus_recombination_kernel_v1/`。只有继续扩展同一个已存在历史 family、且 path identity 本身属于兼容合同的情况下才允许沿用 legacy prefix。新路径不得为了“看起来连续”机械添加 `d1z_`。
+
+### 3.2 Branch name lifecycle
+
+新 work unit 的 branch prefix 必须匹配其 workflow 类型，slug 描述当前稳定 domain/task，不得把早期研究阶段名当永久主线名继续跨主题累积。若一个历史 branch 已承载大量已接受 history 且名称失真，禁止为“整洁”原地重写/删除/强行 merge；应保留旧 branch，从当前 accepted HEAD 新建正确命名的下一 work-unit branch。main/promotion 与长分支的历史漂移必须独立做 lineage audit 后再修复。
+
+### 3.3 Engineering version progression
 
 项目版本不是每个 Git commit 的流水号，而是**accepted engineering/promotion unit** 的工程 epoch：
 

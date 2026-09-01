@@ -82,6 +82,33 @@ def test_workflow_profiles_is_unique_operator_workflow_owner() -> None:
     assert len(text.splitlines()) < 260
 
 
+def test_project_local_skills_exist_and_route_to_unique_authorities() -> None:
+    agents = _text("AGENTS.md")
+    workflow = _text("docs/WORKFLOW_PROFILES.md")
+    governance = _text("docs/PROJECT_GOVERNANCE.md")
+    skills = {
+        "subjectevolution-git": _text(".agents/skills/subjectevolution-git/SKILL.md"),
+        "subjectevolution-docs": _text(".agents/skills/subjectevolution-docs/SKILL.md"),
+        "subjectevolution-experiments": _text(".agents/skills/subjectevolution-experiments/SKILL.md"),
+    }
+    for name, text in skills.items():
+        assert text.startswith("---\nname: " + name + "\ndescription:")
+        assert len(text.splitlines()) < 220
+        assert f".agents/skills/{name}/SKILL.md" in agents
+    assert "Skill 不是科学事实或 machine state 的第二 owner" in agents
+    assert "primary effect" in workflow
+    assert "`subject-nn` 不再作为默认 catch-all" in workflow
+    assert "studies/<domain>_<descriptive_slug>_vN/" in workflow
+    assert "新的独立 study family 不再继承已耗尽的阶段前缀" in workflow
+    assert "不拥有科学事实、当前 machine state 或冻结结果" in governance
+    assert "A zero-Simulation source-first review" in skills["subjectevolution-git"]
+    assert "Do not add `d1z_`" in skills["subjectevolution-git"]
+    assert "Do not let branch names become permanent stage labels" in skills["subjectevolution-git"]
+    assert "Branch name lifecycle" in workflow
+    assert "Keep PROJECT_STATUS current, not historical" in skills["subjectevolution-docs"]
+    assert "Never rerun a single-use/frozen experiment" in skills["subjectevolution-experiments"]
+
+
 def test_testing_is_unique_test_tier_and_bounded_full_owner() -> None:
     text = _text("docs/TESTING.md")
     for tier in ("core", "research", "hardware", "all"):
