@@ -193,6 +193,8 @@ SUBJECT_VM_PREDICTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_PREDICTION_SCHEMA = "objective-fact-fixed-topology-prediction-v1"
 SUBJECT_VM_TOPOLOGY_EVOLUTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_TOPOLOGY_EVOLUTION_SCHEMA = "bounded-heritable-graph-structure-v1"
+SUBJECT_VM_NODE_LOCAL_MUTATION_LINKAGE_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_NODE_LOCAL_MUTATION_LINKAGE_SCHEMA = "generic-node-local-birth-mutation-host-linkage-v1"
 SUBJECT_VM_TOPOLOGY_PHYSICAL_COST_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_TOPOLOGY_PHYSICAL_COST_SCHEMA = "graph-structure-physical-energy-v1"
 SUBJECT_VM_THOUGHT_EVENT_RECALL_CONTENT_MODES = (
@@ -1251,6 +1253,19 @@ class SubjectVMTopologyEvolutionConfig:
 
 
 @dataclass(frozen=True)
+class SubjectVMNodeLocalMutationLinkageConfig:
+    """Role-neutral birth-time linkage for node-local mutation host identity.
+
+    The linkage coordinates only the node index chosen by otherwise independent
+    mutation owners. It never enables a mutation field or changes its proposal
+    stream, value, port, gate, or semantic interpretation.
+    """
+
+    schema: str = SUBJECT_VM_NODE_LOCAL_MUTATION_LINKAGE_DISABLED_SCHEMA
+    enabled: bool = False
+
+
+@dataclass(frozen=True)
 class SubjectVMConfig:
     """Disabled-by-default partitioned graph capacity contract."""
 
@@ -1271,6 +1286,7 @@ class SubjectVMConfig:
     evaluation: SubjectVMEvaluationConfig = SubjectVMEvaluationConfig()
     thought_event: SubjectVMThoughtEventConfig = SubjectVMThoughtEventConfig()
     topology_evolution: SubjectVMTopologyEvolutionConfig = SubjectVMTopologyEvolutionConfig()
+    node_local_mutation_linkage: SubjectVMNodeLocalMutationLinkageConfig = SubjectVMNodeLocalMutationLinkageConfig()
     feedback_ingress: SubjectVMFeedbackIngressConfig = SubjectVMFeedbackIngressConfig()
     feedback_plasticity: SubjectVMFeedbackPlasticityConfig = SubjectVMFeedbackPlasticityConfig()
     interaction_event_reception: SubjectVMInteractionEventReceptionConfig = SubjectVMInteractionEventReceptionConfig()
@@ -2435,6 +2451,21 @@ def _load_prediction_config(raw: Any) -> SubjectVMPredictionConfig:
     )
 
 
+def _load_node_local_mutation_linkage_config(raw: Any) -> SubjectVMNodeLocalMutationLinkageConfig:
+    if raw is None:
+        return SubjectVMNodeLocalMutationLinkageConfig()
+    if not isinstance(raw, Mapping):
+        raise ValueError("subject_vm.node_local_mutation_linkage must be an object")
+    allowed = {"schema", "enabled"}
+    unknown = sorted(set(raw) - allowed)
+    if unknown:
+        raise ValueError(f"unknown subject_vm.node_local_mutation_linkage fields: {unknown}")
+    return SubjectVMNodeLocalMutationLinkageConfig(
+        schema=str(raw.get("schema", SUBJECT_VM_NODE_LOCAL_MUTATION_LINKAGE_DISABLED_SCHEMA)),
+        enabled=bool(raw.get("enabled", False)),
+    )
+
+
 def load_subject_vm_config(raw: Mapping[str, Any] | None) -> SubjectVMConfig:
     """Parse an optional Subject VM section without inventing legacy fields."""
     if raw is None:
@@ -2458,6 +2489,7 @@ def load_subject_vm_config(raw: Mapping[str, Any] | None) -> SubjectVMConfig:
         "evaluation",
         "thought_event",
         "topology_evolution",
+        "node_local_mutation_linkage",
         "feedback_ingress",
         "feedback_plasticity",
         "interaction_event_reception",
@@ -2512,6 +2544,7 @@ def load_subject_vm_config(raw: Mapping[str, Any] | None) -> SubjectVMConfig:
         evaluation=_load_evaluation_config(raw.get("evaluation")),
         thought_event=_load_thought_event_config(raw.get("thought_event")),
         topology_evolution=_load_topology_evolution_config(raw.get("topology_evolution")),
+        node_local_mutation_linkage=_load_node_local_mutation_linkage_config(raw.get("node_local_mutation_linkage")),
         feedback_ingress=_load_feedback_ingress_config(raw.get("feedback_ingress")),
         feedback_plasticity=_load_feedback_plasticity_config(raw.get("feedback_plasticity")),
         interaction_event_reception=_load_interaction_event_reception_config(raw.get("interaction_event_reception")),
@@ -3547,6 +3580,29 @@ def _validate_disabled_topology_evolution(cfg: SubjectVMTopologyEvolutionConfig)
         raise ValueError("disabled subject_vm topology evolution requires exact defaults")
 
 
+def _validate_node_local_mutation_linkage(
+    cfg: SubjectVMNodeLocalMutationLinkageConfig, *, subject_vm: SubjectVMConfig
+) -> None:
+    if cfg.schema != SUBJECT_VM_NODE_LOCAL_MUTATION_LINKAGE_SCHEMA or not cfg.enabled:
+        raise ValueError("enabled subject_vm node-local mutation linkage requires the approved NGLK schema")
+    if not subject_vm.inherit_structure_on_birth:
+        raise ValueError("subject_vm node-local mutation linkage requires structural inheritance on birth")
+    if not subject_vm.activation_enabled:
+        raise ValueError("subject_vm node-local mutation linkage requires active graph execution")
+    if (
+        subject_vm.topology_evolution.enabled
+        and float(subject_vm.topology_evolution.node_expression_probability) != 0.0
+    ):
+        raise ValueError("subject_vm node-local mutation linkage requires node_expression_probability=0")
+
+
+def _validate_disabled_node_local_mutation_linkage(
+    cfg: SubjectVMNodeLocalMutationLinkageConfig,
+) -> None:
+    if cfg != SubjectVMNodeLocalMutationLinkageConfig():
+        raise ValueError("disabled subject_vm node-local mutation linkage requires exact defaults")
+
+
 def _validate_feedback_ingress(cfg: SubjectVMFeedbackIngressConfig) -> None:
     if cfg.schema != SUBJECT_VM_FEEDBACK_INGRESS_SCHEMA or not cfg.enabled:
         raise ValueError("enabled subject_vm feedback ingress requires the approved schema")
@@ -3849,6 +3905,14 @@ def validate_subject_vm_config(cfg: SubjectVMConfig) -> None:
             _validate_topology_evolution(cfg.topology_evolution, subject_vm=cfg)
         else:
             _validate_disabled_topology_evolution(cfg.topology_evolution)
+        if cfg.node_local_mutation_linkage.enabled:
+            _validate_node_local_mutation_linkage(
+                cfg.node_local_mutation_linkage, subject_vm=cfg
+            )
+        else:
+            _validate_disabled_node_local_mutation_linkage(
+                cfg.node_local_mutation_linkage
+            )
         if cfg.feedback_ingress.enabled:
             _validate_feedback_ingress(cfg.feedback_ingress)
             if not cfg.activation_enabled:
@@ -4086,6 +4150,7 @@ def validate_subject_vm_config(cfg: SubjectVMConfig) -> None:
     _validate_disabled_evaluation(cfg.evaluation)
     _validate_disabled_thought_event(cfg.thought_event)
     _validate_disabled_topology_evolution(cfg.topology_evolution)
+    _validate_disabled_node_local_mutation_linkage(cfg.node_local_mutation_linkage)
     _validate_disabled_feedback_ingress(cfg.feedback_ingress)
     _validate_disabled_feedback_plasticity(cfg.feedback_plasticity)
     _validate_disabled_interaction_event_reception(cfg.interaction_event_reception)
@@ -4480,6 +4545,16 @@ def _disabled_topology_evolution_payload(value: Any) -> bool:
         and int(value.get("birth_mutation_base_cost_units", 0)) == 0
         and int(value.get("birth_mutation_per_field_cost_units", 0)) == 0
         and _disabled_topology_physical_cost_payload(value.get("physical_cost"))
+    )
+
+
+def _disabled_node_local_mutation_linkage_payload(value: Any) -> bool:
+    if value is None:
+        return True
+    return (
+        isinstance(value, Mapping)
+        and value.get("schema") == SUBJECT_VM_NODE_LOCAL_MUTATION_LINKAGE_DISABLED_SCHEMA
+        and value.get("enabled") is False
     )
 
 
@@ -4894,6 +4969,10 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
         section.get("topology_evolution")
     ):
         section.pop("topology_evolution", None)
+    if isinstance(section, dict) and _disabled_node_local_mutation_linkage_payload(
+        section.get("node_local_mutation_linkage")
+    ):
+        section.pop("node_local_mutation_linkage", None)
     if isinstance(section, dict):
         feedback_section = section.get("feedback_ingress")
         if isinstance(feedback_section, dict):
@@ -5011,9 +5090,12 @@ __all__ = [
     "SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_SCHEMA",
     "SUBJECT_VM_TOPOLOGY_EVOLUTION_DISABLED_SCHEMA",
     "SUBJECT_VM_TOPOLOGY_EVOLUTION_SCHEMA",
+    "SUBJECT_VM_NODE_LOCAL_MUTATION_LINKAGE_DISABLED_SCHEMA",
+    "SUBJECT_VM_NODE_LOCAL_MUTATION_LINKAGE_SCHEMA",
     "SUBJECT_VM_TOPOLOGY_PHYSICAL_COST_DISABLED_SCHEMA",
     "SUBJECT_VM_TOPOLOGY_PHYSICAL_COST_SCHEMA",
     "SubjectVMTopologyEvolutionConfig",
+    "SubjectVMNodeLocalMutationLinkageConfig",
     "SubjectVMTopologyPhysicalCostConfig",
     "SUBJECT_VM_FEEDBACK_INGRESS_DISABLED_SCHEMA",
     "SUBJECT_VM_FEEDBACK_INGRESS_SCHEMA",

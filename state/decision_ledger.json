@@ -4698,6 +4698,18 @@
         "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-ENTRY-ZERO-DOWNSTREAM-ATTRIBUTION-REVIEW"
       ],
       "next_p0": "ENGINEER_GENERIC_NODE_LOCAL_BIRTH_MUTATION_HOST_LINKAGE"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-GENERIC-NODE-LOCAL-BIRTH-MUTATION-HOST-LINKAGE-IMPLEMENTATION",
+      "experiment_id": "ENGINEER_GENERIC_NODE_LOCAL_BIRTH_MUTATION_HOST_LINKAGE",
+      "status": "ACCEPT_DEFAULT_OFF_GENERIC_NODE_LOCAL_HOST_LINKAGE_F1V16_CONFIG_COMPOSITION_REVIEW_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.456_generic_node_local_birth_mutation_host_linkage工程实现.md",
+      "decision": "Accept the minimal default-off NGLK engineering after bounded FULL. It may coordinate only node-local mutation host identity across existing generic owners; field/owner gates, proposal values, FPLA, edges, specialized projections and single-parent reproduction remain unchanged. Before any fresh structural supply, review exact F1-v16 matched-standing config composition with NGLK owner-by-owner. Cross-parent recombination, latent ownership and Selection/V7 remain deferred.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-NODE-LOCAL-BIRTH-MUTATION-HOST-LINKAGE-IMPLEMENTATION",
+        "EVID-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW"
+      ],
+      "next_p0": "REVIEW_F1V16_NGLK_MATCHED_STANDING_CONFIG_COMPOSITION_SOURCE_FIRST"
     }
   ]
 }

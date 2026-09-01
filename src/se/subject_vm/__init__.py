@@ -160,6 +160,8 @@ from .config import (
     subject_vm_candidate_residual_ingress_enabled,
     SUBJECT_VM_TOPOLOGY_EVOLUTION_DISABLED_SCHEMA,
     SUBJECT_VM_TOPOLOGY_EVOLUTION_SCHEMA,
+    SUBJECT_VM_NODE_LOCAL_MUTATION_LINKAGE_DISABLED_SCHEMA,
+    SUBJECT_VM_NODE_LOCAL_MUTATION_LINKAGE_SCHEMA,
     SUBJECT_VM_TOPOLOGY_PHYSICAL_COST_DISABLED_SCHEMA,
     SUBJECT_VM_TOPOLOGY_PHYSICAL_COST_SCHEMA,
     SUBJECT_VM_BASE_INPUT_PORT_WIDTH,
@@ -277,6 +279,7 @@ from .config import (
     SubjectVMInteractionEventReceptionConfig,
     SubjectVMPredictionConfig,
     SubjectVMTopologyEvolutionConfig,
+    SubjectVMNodeLocalMutationLinkageConfig,
     SubjectVMTopologyPhysicalCostConfig,
     SubjectVMTraceConfig,
     SubjectVMThoughtEventConfig,
@@ -297,6 +300,7 @@ from .config import (
     strip_disabled_subject_vm_section,
     validate_subject_vm_config,
 )
+from .lifecycle import SubjectVMNodeLocalMutationLinkageAccounting
 from .evaluation_export import (
     PAIRED_WINDOW_EXPORT_SCHEMA,
     PAIRED_WINDOW_RECORD_SCHEMA,
@@ -709,9 +713,13 @@ __all__ = [
     "SubjectVMFeedbackPlasticityPhysicalCostConfig",
     "SUBJECT_VM_TOPOLOGY_EVOLUTION_DISABLED_SCHEMA",
     "SUBJECT_VM_TOPOLOGY_EVOLUTION_SCHEMA",
+    "SUBJECT_VM_NODE_LOCAL_MUTATION_LINKAGE_DISABLED_SCHEMA",
+    "SUBJECT_VM_NODE_LOCAL_MUTATION_LINKAGE_SCHEMA",
     "SUBJECT_VM_TOPOLOGY_PHYSICAL_COST_DISABLED_SCHEMA",
     "SUBJECT_VM_TOPOLOGY_PHYSICAL_COST_SCHEMA",
     "SubjectVMTopologyEvolutionConfig",
+    "SubjectVMNodeLocalMutationLinkageConfig",
+    "SubjectVMNodeLocalMutationLinkageAccounting",
     "SubjectVMTopologyPhysicalCostConfig",
     "SubjectVMTopologyEvolutionAccounting",
     "SubjectVMTopologyPhysicalCostBatch",

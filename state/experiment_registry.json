@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_ALIGNMENT",
+  "active_experiment_id": "ENGINEER_GENERIC_NODE_LOCAL_BIRTH_MUTATION_HOST_LINKAGE",
   "next_experiment_ids": [
-    "ENGINEER_GENERIC_NODE_LOCAL_BIRTH_MUTATION_HOST_LINKAGE"
+    "REVIEW_F1V16_NGLK_MATCHED_STANDING_CONFIG_COMPOSITION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -26394,12 +26394,12 @@
     {
       "id": "ENGINEER_GENERIC_NODE_LOCAL_BIRTH_MUTATION_HOST_LINKAGE",
       "type": "ENGINEERING_COMPONENT",
-      "status": "PENDING_DEFAULT_OFF_GENERIC_NODE_LOCAL_BIRTH_MUTATION_HOST_LINKAGE",
+      "status": "COMPLETE_DEFAULT_OFF_GENERIC_NODE_LOCAL_BIRTH_MUTATION_HOST_LINKAGE_FULL_VALIDATED",
       "evidence_class": "ENGINEERING_COMPONENT",
       "new_mechanism": true,
       "purpose": "Implement the admitted default-off role-neutral node-local mutation host linkage without changing field marginals, reproduction parent count, semantic owners or specialized projection mutation.",
       "parent_experiment_id": "REVIEW_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_ALIGNMENT",
-      "source_doc": "docs/迭代/v0.455_generic_structural_gene_linkage_recombination_evolvability设计审查.md",
+      "source_doc": "docs/迭代/v0.456_generic_node_local_birth_mutation_host_linkage工程实现.md",
       "stop_conditions": [
         "No fresh supply, Simulation, fitness or Selection in the engineering unit.",
         "Default-off legacy behavior and config identity remain exact.",
@@ -26440,15 +26440,84 @@
         "edge_mutation_unlinked": true,
         "specialized_projection_mutation_unlinked": true,
         "full_validation_required": true,
-        "implementation_complete": false,
+        "implementation_complete": true,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "engineering_version": "0.271.0",
+        "dedicated_regression_passed": true,
+        "dedicated_regression_tests_passed": 6,
+        "focused_existing_owner_tests_passed": 33,
+        "state_and_nglk_tests_passed": 172,
+        "full_validation_profile": "full",
+        "full_validation_baseline": "5841c998",
+        "full_validation_complete": true,
+        "full_validation_passed": true,
+        "full_validation_source_tree_sha256": "4fd67d4c3656da9ba3c228a6d1f3acab300227de171d04dfc035e422ebb1ba40",
+        "full_validation_core_test_files": 282,
+        "full_validation_planned_batches": 61,
+        "full_validation_completed_batches": 61,
+        "full_validation_shards": 5,
+        "source_sha256": {
+          "src/se/subject_vm/config.py": "24d66e6885aa0f4aa33233620e23534a0358801e878a4ce1e0ed145fb5225773",
+          "src/se/subject_vm/lifecycle.py": "c02d48478304452f7b74e426f8a509ed85b64ba8084964dbe0acbb2c1f104840",
+          "src/se/subject_vm/runtime.py": "365fb89233b4b7bfb41eaa36cebb785664d6bee4ad2dd7119c8390d54677e34d",
+          "src/se/subject_vm/__init__.py": "b562606851a88478730d739acc7c546b68e88dc378ba9454d566fc5d52a7f453",
+          "tests/test_subject_vm_node_local_mutation_linkage_v0456.py": "ea5938681e47ebe27847b2356e3e677e153c762e6dbb2601aa287f949fd09b44"
+        },
+        "next_p0": "REVIEW_F1V16_NGLK_MATCHED_STANDING_CONFIG_COMPOSITION_SOURCE_FIRST",
+        "final_pre_full_state_and_nglk_tests_passed": 176,
+        "post_full_state_closeout_tests_passed": 213
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW",
+        "EVID-SUBJECT-NN-GENERIC-NODE-LOCAL-BIRTH-MUTATION-HOST-LINKAGE-IMPLEMENTATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Default-off generic node-local birth mutation host linkage is implemented in shared runtime at version 0.271.0. One isolated NGLK draw selects a uniform expressed-node host per enabled child birth; existing topology/feedback-ingress/node-eligibility owner and field gates plus proposal/value streams remain authoritative. Dedicated 6/6, existing-owner 33/33 and state+NGLK 176/176 focused regressions passed; bounded FULL completed 61/61 batches across 282 core files with complete=true/passed=true. Post-FULL machine-state/docs/version/replay closeout regression passed 213/213. No fresh supply, Simulation, fitness or Selection was run.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_F1V16_NGLK_MATCHED_STANDING_CONFIG_COMPOSITION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_F1V16_NGLK_MATCHED_STANDING_CONFIG_COMPOSITION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIM_F1V16_NGLK_MATCHED_STANDING_CONFIG_COMPOSITION",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Review whether the existing exact F1-v16 matched-standing structural supply configuration can opt into the generic NGLK host-linkage engineering without changing mutation marginals, fixed-node carrier identity, mate matching, reproduction semantics or scientific estimand before any fresh supply rerun.",
+      "parent_experiment_id": "ENGINEER_GENERIC_NODE_LOCAL_BIRTH_MUTATION_HOST_LINKAGE",
+      "source_doc": "docs/迭代/v0.456_generic_node_local_birth_mutation_host_linkage工程实现.md",
+      "stop_conditions": [
+        "Simulation and Simulation.step remain zero; do not execute fresh structural/mutation supply in this review.",
+        "Compose current exact F1-v16 matched-standing config owner-by-owner with NGLK; do not alter standing/ecological mutation rates, field probabilities, seeds, source families, generation count or mate identity.",
+        "Require node_expression_probability=0 and verify NGLK changes only node-local host covariance while preserving FPLA, edge mutation, specialized projection owners and single-parent reproduction.",
+        "Do not add cross-parent recombination, latent ownership, source/query-specific mutation, shared RNG correlation, fitness conditioning, Selection or V7.",
+        "If composition is not exact and identifiable, stop at source review; do not rescue with new supply."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
+        "source_first_only": true,
+        "engineering_version_required": "0.271.0",
+        "NGLK_required": true,
+        "NGLK_default_off_runtime_preserved": true,
+        "node_expression_probability_zero_required": true,
+        "mutation_marginals_must_remain_unchanged": true,
+        "FPLA_namespace_must_remain_isolated": true,
+        "single_parent_reproduction_must_remain_unchanged": true,
+        "matched_mate_identity_must_remain_unchanged": true,
+        "fresh_target_created": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW"
+        "EVID-SUBJECT-NN-GENERIC-NODE-LOCAL-BIRTH-MUTATION-HOST-LINKAGE-IMPLEMENTATION",
+        "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-ENTRY-ZERO-DOWNSTREAM-ATTRIBUTION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending shared-runtime engineering only; no supply or Selection claim.",
+      "result_summary": "Pending zero-Simulation owner/config composition review after NGLK engineering; no fresh supply or Selection execution.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

@@ -108,7 +108,11 @@ from .topology_evolution import (
     build_topology_physical_cost_batch,
 )
 from .evaluation import SubjectVMEvaluationLedger
-from .lifecycle import inherit_birth_rows, release_dead_rows
+from .lifecycle import (
+    SubjectVMNodeLocalMutationLinkageAccounting,
+    inherit_birth_rows,
+    release_dead_rows,
+)
 from .live_write import SubjectVMLiveWriteLedger
 from .recall_request import (
     SUBJECT_VM_RECALL_REQUEST_LATENT_TOKEN_QUERY_SCHEMA,
@@ -722,6 +726,7 @@ class SubjectVMRuntime:
         recall_carry_serial: int = 0,
         eligibility_accounting: SubjectVMEligibilityAccounting | None = None,
         topology_evolution_accounting: SubjectVMTopologyEvolutionAccounting | None = None,
+        node_local_mutation_linkage_accounting: SubjectVMNodeLocalMutationLinkageAccounting | None = None,
         feedback_ingress_accounting: SubjectVMFeedbackIngressAccounting | None = None,
         feedback_plasticity_accounting: SubjectVMFeedbackPlasticityAccounting | None = None,
         signal_projection_accounting: SubjectVMSignalProjectionAccounting | None = None,
@@ -817,6 +822,10 @@ class SubjectVMRuntime:
         )
         self.topology_evolution_accounting = (
             topology_evolution_accounting or SubjectVMTopologyEvolutionAccounting()
+        )
+        self.node_local_mutation_linkage_accounting = (
+            node_local_mutation_linkage_accounting
+            or SubjectVMNodeLocalMutationLinkageAccounting()
         )
         self.feedback_ingress_accounting = (
             feedback_ingress_accounting or SubjectVMFeedbackIngressAccounting()
@@ -4090,6 +4099,7 @@ class SubjectVMRuntime:
                 child_subject_ids=subject_ids[child_rows],
                 accounting=self.thought_event_recall_accounting,
                 topology_evolution_accounting=self.topology_evolution_accounting,
+                node_local_mutation_linkage_accounting=self.node_local_mutation_linkage_accounting,
                 feedback_ingress_accounting=self.feedback_ingress_accounting,
                 feedback_plasticity_accounting=self.feedback_plasticity_accounting,
                 signal_projection_accounting=self.signal_projection_accounting,
@@ -4256,6 +4266,9 @@ class SubjectVMRuntime:
             ),
             "storage": self.storage.snapshot_state(),
         }
+        linkage_accounting = asdict(self.node_local_mutation_linkage_accounting)
+        if self.cfg.node_local_mutation_linkage.enabled or any(linkage_accounting.values()):
+            payload["node_local_mutation_linkage_accounting"] = linkage_accounting
         if self.prediction_owner is not None:
             payload["prediction_owner"] = self.prediction_owner.snapshot_state()
         if self.entity_relation_working_set_owner is not None:
@@ -4481,6 +4494,17 @@ class SubjectVMRuntime:
                     else int(topology_evolution_raw.get(key, default))
                 )
                 for key, default in asdict(SubjectVMTopologyEvolutionAccounting()).items()
+            }
+        )
+        node_local_linkage_raw = payload.get(
+            "node_local_mutation_linkage_accounting", {}
+        )
+        node_local_mutation_linkage_accounting = SubjectVMNodeLocalMutationLinkageAccounting(
+            **{
+                key: int(node_local_linkage_raw.get(key, default))
+                for key, default in asdict(
+                    SubjectVMNodeLocalMutationLinkageAccounting()
+                ).items()
             }
         )
         feedback_ingress_raw = payload.get("feedback_ingress_accounting", {})
@@ -4870,6 +4894,7 @@ class SubjectVMRuntime:
             recall_carry_serial=recall_carry_serial,
             eligibility_accounting=eligibility_accounting,
             topology_evolution_accounting=topology_evolution_accounting,
+            node_local_mutation_linkage_accounting=node_local_mutation_linkage_accounting,
             feedback_ingress_accounting=feedback_ingress_accounting,
             feedback_plasticity_accounting=feedback_plasticity_accounting,
             signal_projection_accounting=signal_projection_accounting,
@@ -4928,6 +4953,10 @@ class SubjectVMRuntime:
             "recall_carry_serial": int(self.recall_carry_serial),
             "eligibility_accounting": asdict(self.eligibility_accounting),
             "topology_evolution_accounting": asdict(self.topology_evolution_accounting),
+            "node_local_mutation_linkage_enabled": self.cfg.node_local_mutation_linkage.enabled,
+            "node_local_mutation_linkage_accounting": asdict(
+                self.node_local_mutation_linkage_accounting
+            ),
             "feedback_ingress_accounting": asdict(self.feedback_ingress_accounting),
             "feedback_plasticity_accounting": asdict(self.feedback_plasticity_accounting),
             "emission_carrier_lifecycle_enabled": self.emission_carrier_lifecycle_enabled,
@@ -5030,6 +5059,9 @@ class SubjectVMRuntime:
             ),
             topology_evolution_accounting=SubjectVMTopologyEvolutionAccounting(
                 **asdict(self.topology_evolution_accounting)
+            ),
+            node_local_mutation_linkage_accounting=SubjectVMNodeLocalMutationLinkageAccounting(
+                **asdict(self.node_local_mutation_linkage_accounting)
             ),
             feedback_ingress_accounting=SubjectVMFeedbackIngressAccounting(
                 **asdict(self.feedback_ingress_accounting)

@@ -10797,6 +10797,56 @@
         "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-ENTRY-ZERO-DOWNSTREAM-ATTRIBUTION-REVIEW"
       ],
       "claim_boundary": "Architecture/mechanism-admission review only. Does not show linked mutation improves any frozen task, does not implement recombination/ownership, and does not qualify Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-GENERIC-NODE-LOCAL-BIRTH-MUTATION-HOST-LINKAGE-IMPLEMENTATION",
+      "experiment_id": "ENGINEER_GENERIC_NODE_LOCAL_BIRTH_MUTATION_HOST_LINKAGE",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "status": "GENERIC_NODE_LOCAL_BIRTH_MUTATION_HOST_LINKAGE_IMPLEMENTED_DEFAULT_OFF_NGLK_FULL_VALIDATED",
+      "source_doc": "docs/迭代/v0.456_generic_node_local_birth_mutation_host_linkage工程实现.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "engineering_version": "0.271.0",
+      "findings": {
+        "default_enabled": false,
+        "NGLK_namespace": "0x4E474C4B",
+        "uniform_expressed_node_host": true,
+        "only_host_covariance_changes": true,
+        "owner_gate_probabilities_unchanged": true,
+        "field_gate_probabilities_unchanged": true,
+        "mutation_value_streams_unchanged": true,
+        "FPLA_namespace_preserved": true,
+        "edge_mutation_unlinked": true,
+        "specialized_projection_mutation_unlinked": true,
+        "single_parent_reproduction_preserved": true,
+        "node_expression_probability_zero_required": true,
+        "default_off_checkpoint_shape_preserved": true,
+        "enabled_clone_restore_accounting_preserved": true,
+        "dedicated_regression_tests_passed": 6,
+        "focused_existing_owner_tests_passed": 33,
+        "state_and_nglk_tests_passed": 176,
+        "full_validation_core_test_files": 282,
+        "full_validation_batches": "61/61",
+        "full_validation_complete": true,
+        "full_validation_passed": true,
+        "full_validation_source_tree_sha256": "4fd67d4c3656da9ba3c228a6d1f3acab300227de171d04dfc035e422ebb1ba40",
+        "fresh_supply_runs": 0,
+        "selection_qualification": false,
+        "final_pre_full_state_and_nglk_tests_passed": 176,
+        "post_full_state_closeout_tests_passed": 213
+      },
+      "artifacts": [
+        "docs/迭代/v0.456_generic_node_local_birth_mutation_host_linkage工程实现.md",
+        "src/se/subject_vm/config.py",
+        "src/se/subject_vm/lifecycle.py",
+        "src/se/subject_vm/runtime.py",
+        "tests/test_subject_vm_node_local_mutation_linkage_v0456.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW",
+        "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-ENTRY-ZERO-DOWNSTREAM-ATTRIBUTION-REVIEW"
+      ],
+      "claim_boundary": "Shared-runtime engineering only. Establishes a default-off role-neutral host-linkage mechanism and compatibility validation; does not establish improved downstream/joint supply, fitness enrichment, Selection qualification, recombination or latent ownership."
     }
   ]
 }

@@ -26,6 +26,14 @@ _MASK64 = (1 << 64) - 1
 # Only owners with an actual cross-owner stream collision receive a non-zero
 # namespace so unrelated deterministic birth mutation remains byte-for-byte stable.
 _MUTATION_NAMESPACE_FEEDBACK_PLASTICITY = 0x46504C41  # "FPLA"
+_MUTATION_NAMESPACE_NODE_GENE_LINKAGE = 0x4E474C4B  # "NGLK"
+
+
+@dataclass
+class SubjectVMNodeLocalMutationLinkageAccounting:
+    enabled_births: int = 0
+    linked_host_births: int = 0
+    empty_expressed_births: int = 0
 
 
 @dataclass(frozen=True)
@@ -77,6 +85,50 @@ def _identity_seed(
         ^ _mix64(int(child_subject_id) << 1)
     )
 
+
+
+def _linked_node_local_mutation_host(
+    storage: SubjectVMStorage,
+    *,
+    parent_row: int,
+    child_row: int,
+    child_entity_id: int,
+    child_subject_id: int,
+    accounting: SubjectVMNodeLocalMutationLinkageAccounting,
+) -> int | None:
+    """Select one role-neutral expressed-node host for this child birth.
+
+    Disabled linkage performs no draw.  Enabled linkage uses an isolated NGLK
+    namespace and therefore cannot collide with any existing mutation owner.
+    """
+    cfg = storage.cfg.node_local_mutation_linkage
+    if not cfg.enabled:
+        return None
+    accounting.enabled_births += 1
+    expressed = np.flatnonzero(storage.node_expressed[int(child_row)])
+    if expressed.size == 0:
+        accounting.empty_expressed_births += 1
+        return None
+    seed = _identity_seed(
+        parent_entity_id=int(storage.owner_entity_id[int(parent_row)]),
+        child_entity_id=int(child_entity_id),
+        child_subject_id=int(child_subject_id),
+    )
+    host = int(
+        expressed[
+            int(
+                _draw(
+                    seed,
+                    0,
+                    namespace=_MUTATION_NAMESPACE_NODE_GENE_LINKAGE,
+                )
+                * expressed.size
+            )
+            % expressed.size
+        ]
+    )
+    accounting.linked_host_births += 1
+    return host
 
 
 
@@ -335,6 +387,7 @@ def _mutate_topology_row(
     child_entity_id: int,
     child_subject_id: int,
     accounting: SubjectVMTopologyEvolutionAccounting,
+    linked_node_host: int | None = None,
 ) -> None:
     """Apply SG-06A role-neutral bounded birth mutation to generic graph structure."""
     cfg = storage.cfg.topology_evolution
@@ -369,7 +422,7 @@ def _mutate_topology_row(
 
     expressed = np.flatnonzero(storage.node_expressed[child_row])
     if expressed.size and _draw(seed, 84) < float(cfg.node_operator_probability):
-        node = int(expressed[int(_draw(seed, 85) * expressed.size) % expressed.size])
+        node = int(linked_node_host) if linked_node_host is not None else int(expressed[int(_draw(seed, 85) * expressed.size) % expressed.size])
         operators = tuple(sorted(int(value) for value in SUPPORTED_OPERATOR_IDS))
         current = int(storage.node_operator_id[child_row, node])
         alternatives = [value for value in operators if value != current]
@@ -381,7 +434,7 @@ def _mutate_topology_row(
 
     expressed = np.flatnonzero(storage.node_expressed[child_row])
     if expressed.size and _draw(seed, 87) < float(cfg.node_phase_probability):
-        node = int(expressed[int(_draw(seed, 88) * expressed.size) % expressed.size])
+        node = int(linked_node_host) if linked_node_host is not None else int(expressed[int(_draw(seed, 88) * expressed.size) % expressed.size])
         phase_count = int(cfg.max_activation_phase) + 1
         current = int(storage.node_activation_phase[child_row, node])
         if phase_count > 1:
@@ -392,7 +445,7 @@ def _mutate_topology_row(
 
     expressed = np.flatnonzero(storage.node_expressed[child_row])
     if expressed.size and _draw(seed, 90) < float(cfg.node_input_probability):
-        node = int(expressed[int(_draw(seed, 91) * expressed.size) % expressed.size])
+        node = int(linked_node_host) if linked_node_host is not None else int(expressed[int(_draw(seed, 91) * expressed.size) % expressed.size])
         input_width = subject_vm_input_port_width(storage.cfg.activation)
         choice = int(_draw(seed, 92) * (input_width + 1)) % (input_width + 1)
         port = -1 if choice == input_width else choice
@@ -407,7 +460,7 @@ def _mutate_topology_row(
     # the trace coordinate width; it does not inspect consumer/query semantics.
     expressed = np.flatnonzero(storage.node_expressed[child_row])
     if expressed.size and _draw(seed, 600) < float(cfg.node_trace_probability):
-        node = int(expressed[int(_draw(seed, 601) * expressed.size) % expressed.size])
+        node = int(linked_node_host) if linked_node_host is not None else int(expressed[int(_draw(seed, 601) * expressed.size) % expressed.size])
         trace_width = int(storage.cfg.trace.token_width)
         choice = int(_draw(seed, 602) * (trace_width + 1)) % (trace_width + 1)
         port = -1 if choice == trace_width else choice
@@ -420,7 +473,7 @@ def _mutate_topology_row(
 
     expressed = np.flatnonzero(storage.node_expressed[child_row])
     if expressed.size and _draw(seed, 95) < float(cfg.node_output_probability):
-        node = int(expressed[int(_draw(seed, 96) * expressed.size) % expressed.size])
+        node = int(linked_node_host) if linked_node_host is not None else int(expressed[int(_draw(seed, 96) * expressed.size) % expressed.size])
         choice = int(_draw(seed, 97) * 9) % 9
         port = -1 if choice == 8 else choice
         storage.node_output_port[child_row, node] = np.int16(port)
@@ -466,7 +519,7 @@ def _mutate_topology_row(
 
     expressed = np.flatnonzero(storage.node_expressed[child_row])
     if expressed.size and _draw(seed, 510) < float(cfg.node_period_probability):
-        node = int(expressed[int(_draw(seed, 511) * expressed.size) % expressed.size])
+        node = int(linked_node_host) if linked_node_host is not None else int(expressed[int(_draw(seed, 511) * expressed.size) % expressed.size])
         current = int(storage.node_activation_period[child_row, node])
         proposal = _mutated_period(cfg, seed, 512, current)
         if proposal != current:
@@ -476,7 +529,7 @@ def _mutate_topology_row(
 
     expressed = np.flatnonzero(storage.node_expressed[child_row])
     if expressed.size and _draw(seed, 520) < float(cfg.node_bias_probability):
-        node = int(expressed[int(_draw(seed, 521) * expressed.size) % expressed.size])
+        node = int(linked_node_host) if linked_node_host is not None else int(expressed[int(_draw(seed, 521) * expressed.size) % expressed.size])
         current = float(storage.node_bias[child_row, node])
         proposal = _mutated_bias(cfg, seed, 522, current)
         if not np.isclose(proposal, current, rtol=0.0, atol=1.0e-8):
@@ -486,7 +539,7 @@ def _mutate_topology_row(
 
     expressed = np.flatnonzero(storage.node_expressed[child_row])
     if expressed.size and _draw(seed, 500) < float(cfg.node_retention_probability):
-        node = int(expressed[int(_draw(seed, 501) * expressed.size) % expressed.size])
+        node = int(linked_node_host) if linked_node_host is not None else int(expressed[int(_draw(seed, 501) * expressed.size) % expressed.size])
         storage.node_retention[child_row, node] = np.float32(
             _mutated_retention(
                 cfg, seed, 502, float(storage.node_retention[child_row, node])
@@ -509,7 +562,7 @@ def _mutate_topology_row(
 
     expressed = np.flatnonzero(storage.node_expressed[child_row])
     if expressed.size and _draw(seed, 116) < float(cfg.node_modulation_probability):
-        node = int(expressed[int(_draw(seed, 117) * expressed.size) % expressed.size])
+        node = int(linked_node_host) if linked_node_host is not None else int(expressed[int(_draw(seed, 117) * expressed.size) % expressed.size])
         storage.node_modulation_gate[child_row, node] = np.float32(
             _nonzero_gate(
                 cfg, seed, 118, float(storage.node_modulation_gate[child_row, node])
@@ -563,6 +616,7 @@ def _mutate_feedback_ingress_row(
     child_entity_id: int,
     child_subject_id: int,
     accounting: SubjectVMFeedbackIngressAccounting,
+    linked_node_host: int | None = None,
 ) -> None:
     """Apply FB-I2 bounded identity-derived birth mutation to feedback paths."""
     cfg = storage.cfg.feedback_ingress.evolution
@@ -579,7 +633,7 @@ def _mutate_feedback_ingress_row(
     expressed = np.flatnonzero(storage.node_expressed[child_row])
     if expressed.size == 0:
         return
-    host = int(expressed[int(_draw(seed, 61) * expressed.size) % expressed.size])
+    host = int(linked_node_host) if linked_node_host is not None else int(expressed[int(_draw(seed, 61) * expressed.size) % expressed.size])
     changed = False
     if _draw(seed, 62) < float(cfg.port_mutation_probability):
         feedback_width = subject_vm_feedback_event_width(storage.cfg.feedback_ingress)
@@ -637,6 +691,7 @@ def _mutate_feedback_plasticity_row(
     child_entity_id: int,
     child_subject_id: int,
     accounting: SubjectVMFeedbackPlasticityAccounting,
+    linked_node_host: int | None = None,
 ) -> None:
     """Mutate only generic local-eligibility participation at birth."""
     cfg = storage.cfg.feedback_plasticity.evolution
@@ -654,11 +709,15 @@ def _mutate_feedback_plasticity_row(
     changed = False
     expressed_nodes = np.flatnonzero(storage.node_expressed[child_row])
     if expressed_nodes.size and _draw(seed, 101, namespace=namespace) < float(cfg.node_eligibility_probability):
-        node = int(
-            expressed_nodes[
-                int(_draw(seed, 102, namespace=namespace) * expressed_nodes.size)
-                % expressed_nodes.size
-            ]
+        node = (
+            int(linked_node_host)
+            if linked_node_host is not None
+            else int(
+                expressed_nodes[
+                    int(_draw(seed, 102, namespace=namespace) * expressed_nodes.size)
+                    % expressed_nodes.size
+                ]
+            )
         )
         active = bool(storage.node_plasticity_flags[child_row, node] & np.uint8(1))
         if active and _draw(seed, 103, namespace=namespace) < float(cfg.disable_probability):
@@ -849,6 +908,7 @@ def inherit_birth_rows(
     feedback_plasticity_accounting: SubjectVMFeedbackPlasticityAccounting | None = None,
     signal_projection_accounting: SubjectVMSignalProjectionAccounting | None = None,
     signal_target_projection_accounting: SubjectVMSignalTargetProjectionAccounting | None = None,
+    node_local_mutation_linkage_accounting: SubjectVMNodeLocalMutationLinkageAccounting | None = None,
 ) -> None:
     evolution_cfg = storage.cfg.thought_event.recall.structure_evolution
     plan = mutation or SubjectVMMutationPlan(
@@ -874,25 +934,48 @@ def inherit_birth_rows(
     child_entities = np.asarray(child_entity_ids, dtype=np.uint64)
     child_subjects = np.asarray(child_subject_ids, dtype=np.uint64)
     storage.inherit_structure(parents, children, child_entities, child_subjects)
+    linked_hosts: list[int | None] = [None] * int(parents.size)
+    if storage.cfg.node_local_mutation_linkage.enabled:
+        if node_local_mutation_linkage_accounting is None:
+            raise ValueError("Subject VM node-local mutation linkage inheritance requires accounting")
+        linked_hosts = [
+            _linked_node_local_mutation_host(
+                storage,
+                parent_row=int(parent),
+                child_row=int(child),
+                child_entity_id=int(entity_id),
+                child_subject_id=int(subject_id),
+                accounting=node_local_mutation_linkage_accounting,
+            )
+            for parent, child, entity_id, subject_id in zip(
+                parents.tolist(),
+                children.tolist(),
+                child_entities.tolist(),
+                child_subjects.tolist(),
+                strict=True,
+            )
+        ]
     if storage.cfg.topology_evolution.enabled:
         if topology_evolution_accounting is None:
             raise ValueError("Subject VM topology evolution inheritance requires accounting")
-        for parent, child, entity_id, subject_id in zip(
-            parents.tolist(), children.tolist(), child_entities.tolist(), child_subjects.tolist(), strict=True,
+        for parent, child, entity_id, subject_id, linked_host in zip(
+            parents.tolist(), children.tolist(), child_entities.tolist(), child_subjects.tolist(), linked_hosts, strict=True,
         ):
             _mutate_topology_row(
                 storage, parent_row=int(parent), child_row=int(child),
                 child_entity_id=int(entity_id), child_subject_id=int(subject_id),
                 accounting=topology_evolution_accounting,
+                linked_node_host=linked_host,
             )
     if storage.cfg.feedback_ingress.enabled:
         if feedback_ingress_accounting is None:
             raise ValueError("Subject VM feedback ingress inheritance requires accounting")
-        for parent, child, entity_id, subject_id in zip(
+        for parent, child, entity_id, subject_id, linked_host in zip(
             parents.tolist(),
             children.tolist(),
             child_entities.tolist(),
             child_subjects.tolist(),
+            linked_hosts,
             strict=True,
         ):
             _mutate_feedback_ingress_row(
@@ -902,17 +985,19 @@ def inherit_birth_rows(
                 child_entity_id=int(entity_id),
                 child_subject_id=int(subject_id),
                 accounting=feedback_ingress_accounting,
+                linked_node_host=linked_host,
             )
     if storage.cfg.feedback_plasticity.enabled:
         if feedback_plasticity_accounting is None:
             raise ValueError("Subject VM feedback plasticity inheritance requires accounting")
-        for parent, child, entity_id, subject_id in zip(
-            parents.tolist(), children.tolist(), child_entities.tolist(), child_subjects.tolist(), strict=True,
+        for parent, child, entity_id, subject_id, linked_host in zip(
+            parents.tolist(), children.tolist(), child_entities.tolist(), child_subjects.tolist(), linked_hosts, strict=True,
         ):
             _mutate_feedback_plasticity_row(
                 storage, parent_row=int(parent), child_row=int(child),
                 child_entity_id=int(entity_id), child_subject_id=int(subject_id),
                 accounting=feedback_plasticity_accounting,
+                linked_node_host=linked_host,
             )
     if storage.cfg.signal_projection.enabled:
         if signal_projection_accounting is None:
