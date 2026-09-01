@@ -68,14 +68,14 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "REVIEW_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_ZERO_JOINT_SOURCE_FIRST",
-    "status": "COMPLETE_ZERO_SIM_SAME_IDENTITY_NGLK_DOWNSTREAM_CAUSAL_QUERY_BUNDLE_SPARSE_NEXT",
-    "purpose": "Record same-identity NGLK causal attribution and narrow the remaining zero-joint question without admitting a new mechanism or Selection.",
-    "next_p0": "REVIEW_PRODUCTION_F1_GENERIC_TRACE_ALLELE_FACT_BUNDLE_IDENTIFIABILITY"
+    "id": "REVIEW_PRODUCTION_F1_GENERIC_TRACE_ALLELE_FACT_BUNDLE_IDENTIFIABILITY",
+    "status": "COMPLETE_ZERO_SIM_TRACE_ALLELE_NOT_ANOMALOUS_SELECTABLE_SUPPLY_GATE_REFRAMED_ECOLOGICAL_BRIDGE_PREREG_NEXT",
+    "purpose": "Close the frozen trace-allele/fact-bundle identifiability review and replace the overly literal standing-entry joint gate with a selectable-supply-before-fitness contract.",
+    "next_p0": "PREREGISTER_PRODUCTION_F1_NGLK_ECOLOGICAL_BRIDGE_OPPORTUNITY_AUDIT"
   },
-  "active_experiment_id": "REVIEW_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_ZERO_JOINT_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_PRODUCTION_F1_GENERIC_TRACE_ALLELE_FACT_BUNDLE_IDENTIFIABILITY",
   "next_experiment_ids": [
-    "REVIEW_PRODUCTION_F1_GENERIC_TRACE_ALLELE_FACT_BUNDLE_IDENTIFIABILITY"
+    "PREREGISTER_PRODUCTION_F1_NGLK_ECOLOGICAL_BRIDGE_OPPORTUNITY_AUDIT"
   ],
   "active_iteration_source": "docs/迭代/v0.458_production_f1_unified_subject_vm_profile工程实现.md",
   "hard_blocks": [

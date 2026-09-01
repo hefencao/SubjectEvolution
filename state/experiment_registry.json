@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_ZERO_JOINT_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_PRODUCTION_F1_GENERIC_TRACE_ALLELE_FACT_BUNDLE_IDENTIFIABILITY",
   "next_experiment_ids": [
-    "REVIEW_PRODUCTION_F1_GENERIC_TRACE_ALLELE_FACT_BUNDLE_IDENTIFIABILITY"
+    "PREREGISTER_PRODUCTION_F1_NGLK_ECOLOGICAL_BRIDGE_OPPORTUNITY_AUDIT"
   ],
   "experiments": [
     {
@@ -26893,12 +26893,12 @@
     {
       "id": "REVIEW_PRODUCTION_F1_GENERIC_TRACE_ALLELE_FACT_BUNDLE_IDENTIFIABILITY",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIM_GENERIC_TRACE_ALLELE_FACT_BUNDLE_IDENTIFIABILITY_REVIEW",
+      "status": "COMPLETE_ZERO_SIM_TRACE_ALLELE_NOT_ANOMALOUS_ZERO_JOINT_NOT_OVERWRITE_SELECTABLE_SUPPLY_GATE_REFRAMED",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Determine whether production-scale zero joint is adequately explained by role-neutral trace-coordinate allele scarcity plus cross-generation bundle retention/overwrite, or whether a still-generic hereditary composition mechanism requires separate admission.",
       "parent_experiment_id": "REVIEW_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_ZERO_JOINT_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.461_production_f1_nglk_zero_joint_source-first审查.md",
+      "source_doc": "docs/迭代/v0.462_production_f1_generic_trace_allele_fact_bundle_identifiability_source-first审查.md",
       "stop_conditions": [
         "Zero Simulation/world/fitness/Selection and no fresh supply.",
         "No pool widening, generation4, source replacement, rate tuning or run-until-positive.",
@@ -26911,15 +26911,131 @@
         "fresh_supply_runs": 0,
         "frozen_180xxx_only": true,
         "production_source_review_only": true,
+        "formal_replay_exact_sources": 8,
+        "generation_counts": {
+          "0": {
+            "active_trace_bindings": 0,
+            "downstream": 0,
+            "joint": 0,
+            "port20_active_bindings": 0,
+            "query": 0
+          },
+          "1": {
+            "active_trace_bindings": 997,
+            "downstream": 1,
+            "joint": 0,
+            "port20_active_bindings": 33,
+            "query": 27
+          },
+          "2": {
+            "active_trace_bindings": 1889,
+            "downstream": 5,
+            "joint": 0,
+            "port20_active_bindings": 68,
+            "query": 60
+          },
+          "3": {
+            "active_trace_bindings": 2745,
+            "downstream": 9,
+            "joint": 0,
+            "port20_active_bindings": 103,
+            "query": 94
+          }
+        },
+        "final_trace_coordinate_summary": {
+          "active_bindings": 2745,
+          "maximum": 137,
+          "minimum": 100,
+          "per_coordinate_mean": 114.375,
+          "port20_anomalous_absence_supported": false,
+          "port20_count": 103,
+          "port20_descending_rank": 22,
+          "trace_width": 24
+        },
+        "ever_query_lineages": 99,
+        "ever_downstream_lineages": 9,
+        "ever_query_and_downstream_lineages": 0,
+        "fixed_marginal_expected_ever_overlap": 0.43505859375,
+        "fixed_marginal_p_zero_ever_overlap": 0.6396583923876837,
+        "overwrite_explains_zero_joint": false,
+        "standing_specific_trace_coordinate_creation_per_birth": 0.019500000000000003,
+        "ecological_specific_trace_coordinate_creation_per_birth": 0.00026000000000000003,
+        "standing_existing_specific_coordinate_same_node_overwrite_per_birth": 0.0585,
+        "ecological_existing_specific_coordinate_same_node_overwrite_per_birth": 0.00078,
+        "historical_sg47_founders_per_world": 512,
+        "historical_sg47_cycles": 1024,
+        "historical_sg47_identity_world_births_range": [
+          1266,
+          7493
+        ],
+        "historical_sg47_identity_world_births_median": 4710.0,
+        "historical_anchor_is_current_supply_proof": false,
+        "standing_entry_joint_literal_requirement_retained": false,
+        "selectable_supply_before_fitness_interpretation_required": true,
+        "selection_can_run_now": false,
+        "new_runtime_mechanism_admitted": false,
+        "query_targeted_mutation_admitted": false,
+        "recombination_admitted": false,
+        "latent_ownership_admitted": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "review_path": "studies/d1z_subject_vm_production_f1_generic_trace_allele_fact_bundle_identifiability_review_v1/review.json",
+        "review_canonical_sha256": "1de2da89fc5f78612c90ff8891132a9497ebb424284503525f95fe25460bf116",
+        "review_file_sha256": "89022ed14176d57230deeaab4e133d3dcacf84eb68ef16b01bf7cdf46952aea8",
+        "next_p0": "PREREGISTER_PRODUCTION_F1_NGLK_ECOLOGICAL_BRIDGE_OPPORTUNITY_AUDIT"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ZERO-JOINT-SOURCE-FIRST-REVIEW",
+        "EVID-SUBJECT-NN-EXACT-F1V16-PRODUCTION-UNIFIED-NGLK-MATCHED-STANDING-ENTRY-SUPPLY-RESULT",
+        "EVID-SUBJECT-NN-PRODUCTION-F1-GENERIC-TRACE-ALLELE-FACT-BUNDLE-IDENTIFIABILITY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Frozen 180xxx exact replay shows port20 is a normal generic trace allele (103 active final bindings within coordinate range 100..137), while query and downstream accumulate/persist in disjoint lineages rather than being created then overwritten: ever-query=99, ever-downstream=9, ever-both=0. Standing creates one specified trace coordinate at 0.0195/birth, ecological only 0.00026/birth; historical SG-47 512-founder/1024-cycle birth opportunity therefore cannot be assumed to assemble the missing bridge. Reframe the gate from literal standing-entry joint>0 to selectable joint supply qualified before fitness interpretation. Selection remains HOLD; preregister a production ecological bridge-opportunity audit next.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_PRODUCTION_F1_NGLK_ECOLOGICAL_BRIDGE_OPPORTUNITY_AUDIT"
+      ]
+    },
+    {
+      "id": "PREREGISTER_PRODUCTION_F1_NGLK_ECOLOGICAL_BRIDGE_OPPORTUNITY_AUDIT",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_PRODUCTION_F1_NGLK_ECOLOGICAL_BRIDGE_OPPORTUNITY_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze a zero-world production ecological bridge-opportunity audit that starts from the complete production standing distribution and asks whether ordinary p=0.01 NGLK inheritance can generate selectable query+downstream joint supply within a result-independent opportunity budget derived from existing F1-v16/SG-47 authority.",
+      "parent_experiment_id": "REVIEW_PRODUCTION_F1_GENERIC_TRACE_ALLELE_FACT_BUNDLE_IDENTIFIABILITY",
+      "source_doc": "docs/迭代/v0.462_production_f1_generic_trace_allele_fact_bundle_identifiability_source-first审查.md",
+      "stop_conditions": [
+        "Do not select only downstream-positive, query-positive or near-miss parents; the complete preregistered production standing parent distribution is the starting population.",
+        "Use the production ecological SubjectVM profile directly: ordinary owner incidence 0.01 with NGLK enabled; no study-local mutation semantics or targeted port20/query mutation.",
+        "Freeze fresh child identities and a fixed opportunity budget before reading any new child structure.",
+        "Budget authority must come from existing F1-v16/SG-47 opportunity scale or another pre-result production authority, not from v0.460 zero joint and never run until positive.",
+        "Simulation/world/fitness/Selection parent choice remain zero; execute every preregistered parent/opportunity with no source replacement, generation extension, rate tuning or pool widening.",
+        "A positive only qualifies ecological selectable-supply availability; it does not qualify fitness/Selection/V7. A second comparable zero must return to parameter-sufficiency/general hereditary-organization review rather than add another supply round."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
+        "fresh_target_created": false,
+        "fresh_identity_audit_complete": false,
+        "opportunity_budget_frozen": false,
+        "complete_production_standing_distribution_required": true,
+        "outcome_conditioned_parent_selection": false,
+        "production_ecological_profile_required": true,
+        "ecological_owner_probability": 0.01,
+        "NGLK_required": true,
+        "query_targeted_mutation": false,
+        "fitness_or_selection_parent_choice": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ZERO-JOINT-SOURCE-FIRST-REVIEW",
-        "EVID-SUBJECT-NN-EXACT-F1V16-PRODUCTION-UNIFIED-NGLK-MATCHED-STANDING-ENTRY-SUPPLY-RESULT"
+        "EVID-SUBJECT-NN-PRODUCTION-F1-GENERIC-TRACE-ALLELE-FACT-BUNDLE-IDENTIFIABILITY-REVIEW",
+        "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ZERO-JOINT-SOURCE-FIRST-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending frozen zero-Simulation review of generic trace-coordinate allele supply and fact/downstream bundle retention after NGLK causally restored downstream supply.",
+      "result_summary": "Pending clean preregistration only. No fresh bridge identity, target, structure, world or Selection execution has occurred.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

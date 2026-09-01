@@ -4756,6 +4756,18 @@
         "EVID-SUBJECT-NN-EXACT-F1V16-PRODUCTION-UNIFIED-NGLK-MATCHED-STANDING-ENTRY-SUPPLY-RESULT"
       ],
       "next_p0": "REVIEW_PRODUCTION_F1_GENERIC_TRACE_ALLELE_FACT_BUNDLE_IDENTIFIABILITY"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-PRODUCTION-F1-GENERIC-TRACE-ALLELE-FACT-BUNDLE-IDENTIFIABILITY-REVIEW",
+      "experiment_id": "REVIEW_PRODUCTION_F1_GENERIC_TRACE_ALLELE_FACT_BUNDLE_IDENTIFIABILITY",
+      "status": "REFRAME_SELECTION_GATE_TO_SELECTABLE_SUPPLY_ECOLOGICAL_BRIDGE_PREREG_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.462_production_f1_generic_trace_allele_fact_bundle_identifiability_source-first审查.md",
+      "decision": "Reject the literal requirement that a complete query+downstream joint must already exist at standing entry, because selectable supply could in principle arise during ordinary ecological inheritance. Preserve the identifiability requirement itself: before a Selection fitness estimand is interpreted, joint supply must be qualified either at entry or through a separately preregistered ordinary-ecological path matched to the target opportunity regime. Current 180xxx shows ordinary port20 supply and no overwrite failure, but query-only and downstream-only lineages never meet and ecological specified-coordinate creation is very sparse; therefore Selection remains HOLD. Freeze a full-distribution ecological bridge-opportunity audit next, without targeted mutation or new mechanisms.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-PRODUCTION-F1-GENERIC-TRACE-ALLELE-FACT-BUNDLE-IDENTIFIABILITY-REVIEW",
+        "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ZERO-JOINT-SOURCE-FIRST-REVIEW"
+      ],
+      "next_p0": "PREREGISTER_PRODUCTION_F1_NGLK_ECOLOGICAL_BRIDGE_OPPORTUNITY_AUDIT"
     }
   ]
 }

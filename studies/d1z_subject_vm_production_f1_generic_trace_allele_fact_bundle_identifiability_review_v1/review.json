@@ -1,0 +1,645 @@
+{
+  "cross_generation": {
+    "downstream_only": 9,
+    "downstream_transitions": {
+      "g0->1:0->0": 2047,
+      "g0->1:0->1": 1,
+      "g1->2:0->0": 2043,
+      "g1->2:0->1": 4,
+      "g1->2:1->1": 1,
+      "g2->3:0->0": 2039,
+      "g2->3:0->1": 4,
+      "g2->3:1->1": 5
+    },
+    "ever_downstream_lineages": 9,
+    "ever_query_and_downstream_lineages": 0,
+    "ever_query_lineages": 99,
+    "final_downstream_histories": [
+      {
+        "history": [
+          {
+            "axis_key": "----",
+            "downstream": false,
+            "generation": 0,
+            "query": false,
+            "query_writer_nodes": []
+          },
+          {
+            "axis_key": "----",
+            "downstream": false,
+            "generation": 1,
+            "query": false,
+            "query_writer_nodes": []
+          },
+          {
+            "axis_key": "RLFU",
+            "downstream": true,
+            "generation": 2,
+            "query": false,
+            "query_writer_nodes": []
+          },
+          {
+            "axis_key": "RLFU",
+            "downstream": true,
+            "generation": 3,
+            "query": false,
+            "query_writer_nodes": []
+          }
+        ],
+        "ordinal": 97,
+        "source": 180101
+      },
+      {
+        "history": [
+          {
+            "axis_key": "----",
+            "downstream": false,
+            "generation": 0,
+            "query": false,
+            "query_writer_nodes": []
+          },
+          {
+            "axis_key": "----",
+            "downstream": false,
+            "generation": 1,
+            "query": false,
+            "query_writer_nodes": []
+          },
+          {
+            "axis_key": "RLFU",
+            "downstream": true,
+            "generation": 2,
+            "query": false,
+            "query_writer_nodes": []
+          },
+          {
+            "axis_key": "RLFU",
+            "downstream": true,
+            "generation": 3,
+            "query": false,
+            "query_writer_nodes": []
+          }
+        ],
+        "ordinal": 117,
+        "source": 180101
+      },
+      {
+        "history": [
+          {
+            "axis_key": "----",
+            "downstream": false,
+            "generation": 0,
+            "query": false,
+            "query_writer_nodes": []
+          },
+          {
+            "axis_key": "----",
+            "downstream": false,
+            "generation": 1,
+            "query": false,
+            "query_writer_nodes": []
+          },
+          {
+            "axis_key": "RL-U",
+            "downstream": false,
+            "generation": 2,
+            "query": false,
+            "query_writer_nodes": []
+          },
+          {
+            "axis_key": "RLFU",
+            "downstream": true,
+            "generation": 3,
+            "query": false,
+            "query_writer_nodes": []
+          }
+        ],
+        "ordinal": 56,
+        "source": 180113
+      },
+      {
+        "history": [
+          {
+            "axis_key": "----",
+            "downstream": false,
+            "generation": 0,
+            "query": false,
+            "query_writer_nodes": []
+          },
+          {
+            "axis_key": "----",
+            "downstream": false,
+            "generation": 1,
+            "query": false,
+            "query_writer_nodes": []
+          },
+          {
+            "axis_key": "RLFU",
+            "downstream": true,
+            "generation": 2,
+            "query": false,
+            "query_writer_nodes": []
+          },
+          {
+            "axis_key": "RLFU",
+            "downstream": true,
+            "generation": 3,
+            "query": false,
+            "query_writer_nodes": []
+          }
+        ],
+        "ordinal": 148,
+        "source": 180113
+      },
+      {
+        "history": [
+          {
+            "axis_key": "----",
+            "downstream": false,
+            "generation": 0,
+            "query": false,
+            "query_writer_nodes": []
+          },
+          {
+            "axis_key": "----",
+            "downstream": false,
+            "generation": 1,
+            "query": false,
+            "query_writer_nodes": []
+          },
+          {
+            "axis_key": "RL-U",
+            "downstream": false,
+            "generation": 2,
+            "query": false,
+            "query_writer_nodes": []
+          },
+          {
+            "axis_key": "RLFU",
+            "downstream": true,
+            "generation": 3,
+            "query": false,
+            "query_writer_nodes": []
+          }
+        ],
+        "ordinal": 44,
+        "source": 180117
+      },
+      {
+        "history": [
+          {
+            "axis_key": "----",
+            "downstream": false,
+            "generation": 0,
+            "query": false,
+            "query_writer_nodes": []
+          },
+          {
+            "axis_key": "----",
+            "downstream": false,
+            "generation": 1,
+            "query": false,
+            "query_writer_nodes": []
+          },
+          {
+            "axis_key": "----",
+            "downstream": false,
+            "generation": 2,
+            "query": false,
+            "query_writer_nodes": []
+          },
+          {
+            "axis_key": "RLFU",
+            "downstream": true,
+            "generation": 3,
+            "query": false,
+            "query_writer_nodes": []
+          }
+        ],
+        "ordinal": 160,
+        "source": 180121
+      },
+      {
+        "history": [
+          {
+            "axis_key": "----",
+            "downstream": false,
+            "generation": 0,
+            "query": false,
+            "query_writer_nodes": []
+          },
+          {
+            "axis_key": "RLFU",
+            "downstream": true,
+            "generation": 1,
+            "query": false,
+            "query_writer_nodes": []
+          },
+          {
+            "axis_key": "RLFU",
+            "downstream": true,
+            "generation": 2,
+            "query": false,
+            "query_writer_nodes": []
+          },
+          {
+            "axis_key": "RLFU",
+            "downstream": true,
+            "generation": 3,
+            "query": false,
+            "query_writer_nodes": []
+          }
+        ],
+        "ordinal": 61,
+        "source": 180125
+      },
+      {
+        "history": [
+          {
+            "axis_key": "----",
+            "downstream": false,
+            "generation": 0,
+            "query": false,
+            "query_writer_nodes": []
+          },
+          {
+            "axis_key": "----",
+            "downstream": false,
+            "generation": 1,
+            "query": false,
+            "query_writer_nodes": []
+          },
+          {
+            "axis_key": "--F-",
+            "downstream": false,
+            "generation": 2,
+            "query": false,
+            "query_writer_nodes": []
+          },
+          {
+            "axis_key": "RLFU",
+            "downstream": true,
+            "generation": 3,
+            "query": false,
+            "query_writer_nodes": []
+          }
+        ],
+        "ordinal": 167,
+        "source": 180125
+      },
+      {
+        "history": [
+          {
+            "axis_key": "----",
+            "downstream": false,
+            "generation": 0,
+            "query": false,
+            "query_writer_nodes": []
+          },
+          {
+            "axis_key": "----",
+            "downstream": false,
+            "generation": 1,
+            "query": false,
+            "query_writer_nodes": []
+          },
+          {
+            "axis_key": "RLFU",
+            "downstream": true,
+            "generation": 2,
+            "query": false,
+            "query_writer_nodes": []
+          },
+          {
+            "axis_key": "RLFU",
+            "downstream": true,
+            "generation": 3,
+            "query": false,
+            "query_writer_nodes": []
+          }
+        ],
+        "ordinal": 95,
+        "source": 180129
+      }
+    ],
+    "final_query_RLU_histories": [
+      {
+        "history": [
+          {
+            "axis_key": "----",
+            "downstream": false,
+            "generation": 0,
+            "query": false,
+            "query_writer_nodes": []
+          },
+          {
+            "axis_key": "RL-U",
+            "downstream": false,
+            "generation": 1,
+            "query": true,
+            "query_writer_nodes": [
+              6
+            ]
+          },
+          {
+            "axis_key": "RL-U",
+            "downstream": false,
+            "generation": 2,
+            "query": true,
+            "query_writer_nodes": [
+              6
+            ]
+          },
+          {
+            "axis_key": "RL-U",
+            "downstream": false,
+            "generation": 3,
+            "query": true,
+            "query_writer_nodes": [
+              6
+            ]
+          }
+        ],
+        "ordinal": 37,
+        "source": 180121
+      }
+    ],
+    "fixed_marginal_expected_ever_overlap": 0.43505859375,
+    "fixed_marginal_p_zero_ever_overlap": 0.6396583923876837,
+    "neither": 1940,
+    "overwrite_explains_zero_joint": false,
+    "query_only": 99,
+    "query_transitions": {
+      "g0->1:0->0": 2021,
+      "g0->1:0->1": 27,
+      "g1->2:0->0": 1987,
+      "g1->2:0->1": 34,
+      "g1->2:1->0": 1,
+      "g1->2:1->1": 26,
+      "g2->3:0->0": 1950,
+      "g2->3:0->1": 38,
+      "g2->3:1->0": 4,
+      "g2->3:1->1": 56
+    }
+  },
+  "final_trace_coordinate_summary": {
+    "active_bindings": 2745,
+    "maximum": 137,
+    "minimum": 100,
+    "per_coordinate_mean": 114.375,
+    "port20_anomalous_absence_supported": false,
+    "port20_count": 103,
+    "port20_descending_rank": 22,
+    "trace_width": 24
+  },
+  "formal_180xxx_digest_exact": {
+    "180101": {
+      "exact": true,
+      "formal": "057f95b8508565ab596039447fda60088585252527104b188941d5ee17b392da",
+      "replay": "057f95b8508565ab596039447fda60088585252527104b188941d5ee17b392da"
+    },
+    "180105": {
+      "exact": true,
+      "formal": "7a2ee8667f3b31c4e55c6b8ee7cebf925ac79c9da61b93fb486a334468a37229",
+      "replay": "7a2ee8667f3b31c4e55c6b8ee7cebf925ac79c9da61b93fb486a334468a37229"
+    },
+    "180109": {
+      "exact": true,
+      "formal": "feb5a9c2eceb3bec8d9661c5e5a764dab2986899d88792d9c8c49e780d8bf05a",
+      "replay": "feb5a9c2eceb3bec8d9661c5e5a764dab2986899d88792d9c8c49e780d8bf05a"
+    },
+    "180113": {
+      "exact": true,
+      "formal": "9684da919829b4ebfc87963e82acc3c87be21a5ac46f265aa4446c03537de76b",
+      "replay": "9684da919829b4ebfc87963e82acc3c87be21a5ac46f265aa4446c03537de76b"
+    },
+    "180117": {
+      "exact": true,
+      "formal": "0246bdeaeb2440be5cca1ac93fd207b32d9928d56d89dce5ce0ff5832d82a74b",
+      "replay": "0246bdeaeb2440be5cca1ac93fd207b32d9928d56d89dce5ce0ff5832d82a74b"
+    },
+    "180121": {
+      "exact": true,
+      "formal": "8d7681fcb2a42e6f9131c6a3b9371a7a9afb20ca334a905edcea7cb4e0f55829",
+      "replay": "8d7681fcb2a42e6f9131c6a3b9371a7a9afb20ca334a905edcea7cb4e0f55829"
+    },
+    "180125": {
+      "exact": true,
+      "formal": "c42a54ea9f688aed13ca4c3eda140dc673ef508c534bd24be041921b009c9e3a",
+      "replay": "c42a54ea9f688aed13ca4c3eda140dc673ef508c534bd24be041921b009c9e3a"
+    },
+    "180129": {
+      "exact": true,
+      "formal": "2f168413ce4155fcc08831cd1536cc8fcd57cf84b221d598446642e22346b9b4",
+      "replay": "2f168413ce4155fcc08831cd1536cc8fcd57cf84b221d598446642e22346b9b4"
+    }
+  },
+  "fresh_supply_runs": 0,
+  "gate_review": {
+    "V7_authorized": false,
+    "latent_ownership_admitted": false,
+    "new_runtime_mechanism_admitted": false,
+    "next_p0": "PREREGISTER_PRODUCTION_F1_NGLK_ECOLOGICAL_BRIDGE_OPPORTUNITY_AUDIT",
+    "old_literal_rule_standing_entry_joint_required": false,
+    "query_targeted_mutation_admitted": false,
+    "reason": "No joint exists at standing entry; query-only and downstream-only lineages never overlap in three standing generations; reproduction is single-parent; ecological creation of one specified trace coordinate is rare and actual joint bridge supply has not been qualified. A Selection negative would remain supply-confounded.",
+    "recombination_admitted": false,
+    "replacement_identifiability_rule": "Before interpreting a Selection fitness estimand, selectable joint structural supply must be qualified either at entry or through a separately preregistered ordinary-ecological supply path within the target opportunity regime.",
+    "selection_can_be_run_now": false
+  },
+  "generation_counts": {
+    "0": {
+      "active_trace_bindings": 0,
+      "downstream": 0,
+      "joint": 0,
+      "port20_active_bindings": 0,
+      "query": 0
+    },
+    "1": {
+      "active_trace_bindings": 997,
+      "downstream": 1,
+      "joint": 0,
+      "port20_active_bindings": 33,
+      "query": 27
+    },
+    "2": {
+      "active_trace_bindings": 1889,
+      "downstream": 5,
+      "joint": 0,
+      "port20_active_bindings": 68,
+      "query": 60
+    },
+    "3": {
+      "active_trace_bindings": 2745,
+      "downstream": 9,
+      "joint": 0,
+      "port20_active_bindings": 103,
+      "query": 94
+    }
+  },
+  "historical_selection_opportunity_anchor": {
+    "births_median": 4710.0,
+    "births_range": [
+      1266,
+      7493
+    ],
+    "cycles": 1024,
+    "founders_per_world": 512,
+    "historical_only_not_current_supply_proof": true,
+    "identity_world_total_births": [
+      4380,
+      7032,
+      7493,
+      5040,
+      5880,
+      2497,
+      1266,
+      4110
+    ],
+    "observed_production_standing_downstream_fraction": 0.00439453125,
+    "proportional_background_assumption_is_descriptive_only": true,
+    "proportional_background_expected_port20_mutations_across_8_historical_identity_world_birth_totals": 0.043072910156250005,
+    "source_count": 8,
+    "specific_coordinate_creation_expectation_median": 1.2246000000000001,
+    "specific_coordinate_creation_expectation_per_identity_world": [
+      1.1388,
+      1.8283200000000002,
+      1.9481800000000002,
+      1.3104000000000002,
+      1.5288000000000002,
+      0.6492200000000001,
+      0.32916000000000006,
+      1.0686000000000002
+    ],
+    "specific_coordinate_creation_expectation_range": [
+      0.32916000000000006,
+      1.9481800000000002
+    ]
+  },
+  "mutation_timescale": {
+    "ecological": {
+      "existing_specific_coordinate_same_node_overwrite_per_birth": 0.00078,
+      "node_trace_field_probability": 0.65,
+      "specific_coordinate_creation_per_birth": 0.00026000000000000003,
+      "topology_owner_probability": 0.01
+    },
+    "expressed_node_count": 8,
+    "interpretation": "standing creates coordinate alleles cheaply; ecological inheritance overwhelmingly preserves existing coordinate alleles and only rarely creates one specified coordinate on a birth.",
+    "role_neutral_coordinate_choices": 25,
+    "standing": {
+      "existing_specific_coordinate_same_node_overwrite_per_birth": 0.0585,
+      "node_trace_field_probability": 0.65,
+      "specific_coordinate_creation_per_birth": 0.019500000000000003,
+      "topology_owner_probability": 0.75
+    }
+  },
+  "schema": "se-subject-vm-production-f1-generic-trace-allele-fact-bundle-identifiability-review-v1",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "trace_port_counts": {
+    "0": {
+      "0": 0,
+      "1": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0,
+      "2": 0,
+      "20": 0,
+      "21": 0,
+      "22": 0,
+      "23": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0
+    },
+    "1": {
+      "0": 53,
+      "1": 52,
+      "10": 38,
+      "11": 45,
+      "12": 45,
+      "13": 39,
+      "14": 43,
+      "15": 46,
+      "16": 41,
+      "17": 32,
+      "18": 35,
+      "19": 41,
+      "2": 50,
+      "20": 33,
+      "21": 49,
+      "22": 28,
+      "23": 41,
+      "3": 49,
+      "4": 40,
+      "5": 36,
+      "6": 34,
+      "7": 37,
+      "8": 39,
+      "9": 51
+    },
+    "2": {
+      "0": 83,
+      "1": 89,
+      "10": 73,
+      "11": 73,
+      "12": 78,
+      "13": 73,
+      "14": 74,
+      "15": 90,
+      "16": 80,
+      "17": 71,
+      "18": 81,
+      "19": 90,
+      "2": 78,
+      "20": 68,
+      "21": 91,
+      "22": 66,
+      "23": 73,
+      "3": 86,
+      "4": 79,
+      "5": 78,
+      "6": 78,
+      "7": 81,
+      "8": 69,
+      "9": 87
+    },
+    "3": {
+      "0": 123,
+      "1": 137,
+      "10": 101,
+      "11": 104,
+      "12": 110,
+      "13": 100,
+      "14": 114,
+      "15": 120,
+      "16": 113,
+      "17": 109,
+      "18": 115,
+      "19": 113,
+      "2": 114,
+      "20": 103,
+      "21": 131,
+      "22": 105,
+      "23": 107,
+      "3": 127,
+      "4": 116,
+      "5": 118,
+      "6": 120,
+      "7": 117,
+      "8": 106,
+      "9": 122
+    }
+  }
+}

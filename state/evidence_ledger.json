@@ -11067,6 +11067,81 @@
         "EVID-SUBJECT-NN-EXACT-F1V16-PRODUCTION-UNIFIED-NGLK-MATCHED-STANDING-ENTRY-SUPPLY-RESULT"
       ],
       "claim_boundary": "Zero-Simulation same-identity structural attribution only. Identifies NGLK as causal for downstream supply in consumed 180xxx identities, but does not establish population prevalence, Selection qualification, query-targeted mutation need, recombination or latent ownership."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-PRODUCTION-F1-GENERIC-TRACE-ALLELE-FACT-BUNDLE-IDENTIFIABILITY-REVIEW",
+      "experiment_id": "REVIEW_PRODUCTION_F1_GENERIC_TRACE_ALLELE_FACT_BUNDLE_IDENTIFIABILITY",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "TRACE_COORDINATE_SUPPLY_PRESENT_ZERO_JOINT_NOT_OVERWRITE_SELECTION_SUPPLY_GATE_REFRAMED",
+      "source_doc": "docs/迭代/v0.462_production_f1_generic_trace_allele_fact_bundle_identifiability_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "formal_180xxx_replay_exact_sources": 8,
+        "generation_query": [
+          27,
+          60,
+          94
+        ],
+        "generation_downstream": [
+          1,
+          5,
+          9
+        ],
+        "generation_joint": [
+          0,
+          0,
+          0
+        ],
+        "final_active_trace_bindings": 2745,
+        "final_port20_active_bindings": 103,
+        "final_coordinate_binding_range": [
+          100,
+          137
+        ],
+        "final_coordinate_mean": 114.375,
+        "port20_anomalous_absence_supported": false,
+        "ever_query_lineages": 99,
+        "ever_downstream_lineages": 9,
+        "ever_query_and_downstream_lineages": 0,
+        "fixed_marginal_expected_ever_overlap": 0.43505859375,
+        "fixed_marginal_p_zero_ever_overlap": 0.6396583923876837,
+        "overwrite_explains_zero_joint": false,
+        "standing_specific_coordinate_creation_per_birth": 0.019500000000000003,
+        "ecological_specific_coordinate_creation_per_birth": 0.00026000000000000003,
+        "standing_specific_coordinate_same_node_overwrite_per_birth": 0.0585,
+        "ecological_specific_coordinate_same_node_overwrite_per_birth": 0.00078,
+        "historical_sg47_births_range": [
+          1266,
+          7493
+        ],
+        "historical_sg47_births_median": 4710.0,
+        "historical_scale_current_supply_proof": false,
+        "literal_standing_entry_joint_gate_rejected": true,
+        "selectable_supply_gate_required": true,
+        "selection_can_run_now": false,
+        "new_runtime_mechanism_admitted": false,
+        "query_targeted_mutation_admitted": false,
+        "recombination_admitted": false,
+        "latent_ownership_admitted": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "review_canonical_sha256": "1de2da89fc5f78612c90ff8891132a9497ebb424284503525f95fe25460bf116",
+        "review_file_sha256": "89022ed14176d57230deeaab4e133d3dcacf84eb68ef16b01bf7cdf46952aea8"
+      },
+      "artifacts": [
+        "docs/迭代/v0.462_production_f1_generic_trace_allele_fact_bundle_identifiability_source-first审查.md",
+        "studies/d1z_subject_vm_production_f1_generic_trace_allele_fact_bundle_identifiability_review_v1/README.md",
+        "studies/d1z_subject_vm_production_f1_generic_trace_allele_fact_bundle_identifiability_review_v1/run_review.py",
+        "studies/d1z_subject_vm_production_f1_generic_trace_allele_fact_bundle_identifiability_review_v1/review.json",
+        "studies/d1z_subject_vm_production_f1_generic_trace_allele_fact_bundle_identifiability_review_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ZERO-JOINT-SOURCE-FIRST-REVIEW",
+        "EVID-SUBJECT-NN-EXACT-F1V16-PRODUCTION-UNIFIED-NGLK-MATCHED-STANDING-ENTRY-SUPPLY-RESULT"
+      ],
+      "claim_boundary": "Zero-Simulation frozen standing-history and source/config timescale review. It supports neither current ecological joint prevalence nor Selection/fitness effect, and does not admit targeted mutation, recombination, latent ownership or a new semantic owner."
     }
   ]
 }
