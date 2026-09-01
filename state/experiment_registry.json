@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT",
+  "active_experiment_id": "REVIEW_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_ZERO_JOINT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_ZERO_JOINT_SOURCE_FIRST"
+    "REVIEW_PRODUCTION_F1_GENERIC_TRACE_ALLELE_FACT_BUNDLE_IDENTIFIABILITY"
   ],
   "experiments": [
     {
@@ -26826,12 +26826,12 @@
     {
       "id": "REVIEW_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_ZERO_JOINT_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIM_DOWNSTREAM_EMERGENCE_QUERY_DOWNSTREAM_NONCOLOCATION_REVIEW",
+      "status": "COMPLETE_ZERO_SIM_SAME_IDENTITY_NGLK_DOWNSTREAM_CAUSAL_QUERY_BUNDLE_SPARSE_NEXT",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Explain downstream emergence and persistent query/downstream non-colocation in the frozen production F1 matched-entry static result before any Selection or new mutation mechanism.",
       "parent_experiment_id": "EXECUTE_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_SUPPLY_AUDIT",
-      "source_doc": "docs/迭代/v0.460_exact_f1v16_production_unified_nglk_matched_standing_entry_supply结果.md",
+      "source_doc": "docs/迭代/v0.461_production_f1_nglk_zero_joint_source-first审查.md",
       "stop_conditions": [
         "Zero Simulation/world/fitness/Selection execution.",
         "Do not widen pool, add generation4, replace sources or tune rates.",
@@ -26845,14 +26845,81 @@
         "frozen_result_only": true,
         "same_identity_NGLK_cut_review_allowed": true,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "formal_nglk_on_replay_exact_sources": 8,
+        "same_identity_nglk_off_cut_executed": true,
+        "on_final_marginals": {
+          "query": 94,
+          "reader": 48,
+          "locus": 22,
+          "fact": 668,
+          "future": 22,
+          "downstream": 9,
+          "joint": 0
+        },
+        "off_final_marginals": {
+          "query": 78,
+          "reader": 52,
+          "locus": 6,
+          "fact": 260,
+          "future": 6,
+          "downstream": 0,
+          "joint": 0
+        },
+        "all_on_downstream_lost_under_off": true,
+        "on_downstream_query_writer_count": 0,
+        "on_query_RLU_count": 1,
+        "fixed_marginal_expected_query_downstream_overlap": 0.4130859375,
+        "fixed_marginal_zero_overlap_probability": 0.6546108075702376,
+        "hard_repulsion_supported": false,
+        "new_runtime_mechanism_admitted": false,
+        "review_path": "studies/d1z_subject_vm_production_f1_nglk_zero_joint_source_first_review_v1/review.json",
+        "review_canonical_sha256": "8d29cb0a0cb64137955142e1f035c6d3374c52367c2f838c09b07e9100794546",
+        "review_file_sha256": "6ed7ab040e20534365b68fbf26a240c62fdbb8c4af2b2d4507f30d562c3c35aa",
+        "next_p0": "REVIEW_PRODUCTION_F1_GENERIC_TRACE_ALLELE_FACT_BUNDLE_IDENTIFIABILITY"
       },
       "evidence_ids": [
         "EVID-SUBJECT-NN-EXACT-F1V16-PRODUCTION-UNIFIED-NGLK-MATCHED-STANDING-ENTRY-SUPPLY-RESULT",
-        "EVID-SUBJECT-NN-EXACT-F1V16-PRODUCTION-UNIFIED-NGLK-MATCHED-STANDING-ENTRY-SUPPLY-PREREGISTRATION"
+        "EVID-SUBJECT-NN-EXACT-F1V16-PRODUCTION-UNIFIED-NGLK-MATCHED-STANDING-ENTRY-SUPPLY-PREREGISTRATION",
+        "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ZERO-JOINT-SOURCE-FIRST-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation source-first review of 9 downstream-positive but 0 joint-positive production matched-entry structures.",
+      "result_summary": "Same-identity 180xxx NGLK cut: ON downstream=9 vs OFF=0, with all nine ON positives lost under OFF, causally identifying NGLK as the downstream-supply difference. ON has 94 query but all 9 downstream lack even a query writer; one query+ RL-U near-miss co-locates writer/reader/locus/future on node6 and lacks only same-tick fact modulation. Fixed-marginal expected query×downstream overlap=0.413 and p(zero)=0.655, so joint=0 does not support hard repulsion. No new runtime mechanism or Selection/V7 admission.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_PRODUCTION_F1_GENERIC_TRACE_ALLELE_FACT_BUNDLE_IDENTIFIABILITY"
+      ]
+    },
+    {
+      "id": "REVIEW_PRODUCTION_F1_GENERIC_TRACE_ALLELE_FACT_BUNDLE_IDENTIFIABILITY",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIM_GENERIC_TRACE_ALLELE_FACT_BUNDLE_IDENTIFIABILITY_REVIEW",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Determine whether production-scale zero joint is adequately explained by role-neutral trace-coordinate allele scarcity plus cross-generation bundle retention/overwrite, or whether a still-generic hereditary composition mechanism requires separate admission.",
+      "parent_experiment_id": "REVIEW_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_ZERO_JOINT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.461_production_f1_nglk_zero_joint_source-first审查.md",
+      "stop_conditions": [
+        "Zero Simulation/world/fitness/Selection and no fresh supply.",
+        "No pool widening, generation4, source replacement, rate tuning or run-until-positive.",
+        "Treat active query port as an ABI coordinate, not a mutation target or semantic label.",
+        "Separate categorical allele scarcity/retention evidence from any proposal for recombination or new ownership."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
+        "frozen_180xxx_only": true,
+        "production_source_review_only": true,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ZERO-JOINT-SOURCE-FIRST-REVIEW",
+        "EVID-SUBJECT-NN-EXACT-F1V16-PRODUCTION-UNIFIED-NGLK-MATCHED-STANDING-ENTRY-SUPPLY-RESULT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending frozen zero-Simulation review of generic trace-coordinate allele supply and fact/downstream bundle retention after NGLK causally restored downstream supply.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

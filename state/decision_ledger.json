@@ -4744,6 +4744,18 @@
         "EVID-SUBJECT-NN-EXACT-F1V16-PRODUCTION-UNIFIED-NGLK-MATCHED-STANDING-ENTRY-SUPPLY-PREREGISTRATION"
       ],
       "next_p0": "REVIEW_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_ZERO_JOINT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-PRODUCTION-F1-NGLK-ZERO-JOINT-SOURCE-FIRST-REVIEW",
+      "experiment_id": "REVIEW_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_ZERO_JOINT_SOURCE_FIRST",
+      "status": "ACCEPT_NGLK_DOWNSTREAM_CAUSALITY_HOLD_NEW_MECHANISM_REVIEW_GENERIC_TRACE_ALLELE_BUNDLE_NEXT",
+      "source_doc": "docs/迭代/v0.461_production_f1_nglk_zero_joint_source-first审查.md",
+      "decision": "Accept same-identity evidence that NGLK causally creates the observed downstream structural supply. Do not interpret joint=0 as hard query/downstream incompatibility: expected overlap is below one and a query+ RL-U near-miss already exists. Keep query/source-targeted mutation, pool widening, generation extension, recombination, latent ownership and Selection/V7 on hold. Review generic trace-coordinate allele scarcity and cross-generation fact/downstream bundle retention next.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ZERO-JOINT-SOURCE-FIRST-REVIEW",
+        "EVID-SUBJECT-NN-EXACT-F1V16-PRODUCTION-UNIFIED-NGLK-MATCHED-STANDING-ENTRY-SUPPLY-RESULT"
+      ],
+      "next_p0": "REVIEW_PRODUCTION_F1_GENERIC_TRACE_ALLELE_FACT_BUNDLE_IDENTIFIABILITY"
     }
   ]
 }

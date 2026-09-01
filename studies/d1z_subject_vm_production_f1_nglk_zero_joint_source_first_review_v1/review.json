@@ -1,0 +1,731 @@
+{
+  "causal_findings": {
+    "all_on_downstream_lost_under_off": true,
+    "off_downstream_count": 0,
+    "on_downstream_count": 9,
+    "on_downstream_driven_query_writer_count": 0,
+    "on_downstream_query_writer_count": 0,
+    "on_query_rlu_count": 1
+  },
+  "fixed_marginal_query_downstream": {
+    "descriptive_only": true,
+    "expected_overlap": 0.4130859375,
+    "observed_overlap": 0,
+    "p_zero_overlap": 0.6546108075702376
+  },
+  "formal_nglk_on_digest_exact": {
+    "180101": {
+      "exact": true,
+      "formal": "057f95b8508565ab596039447fda60088585252527104b188941d5ee17b392da",
+      "replay": "057f95b8508565ab596039447fda60088585252527104b188941d5ee17b392da"
+    },
+    "180105": {
+      "exact": true,
+      "formal": "7a2ee8667f3b31c4e55c6b8ee7cebf925ac79c9da61b93fb486a334468a37229",
+      "replay": "7a2ee8667f3b31c4e55c6b8ee7cebf925ac79c9da61b93fb486a334468a37229"
+    },
+    "180109": {
+      "exact": true,
+      "formal": "feb5a9c2eceb3bec8d9661c5e5a764dab2986899d88792d9c8c49e780d8bf05a",
+      "replay": "feb5a9c2eceb3bec8d9661c5e5a764dab2986899d88792d9c8c49e780d8bf05a"
+    },
+    "180113": {
+      "exact": true,
+      "formal": "9684da919829b4ebfc87963e82acc3c87be21a5ac46f265aa4446c03537de76b",
+      "replay": "9684da919829b4ebfc87963e82acc3c87be21a5ac46f265aa4446c03537de76b"
+    },
+    "180117": {
+      "exact": true,
+      "formal": "0246bdeaeb2440be5cca1ac93fd207b32d9928d56d89dce5ce0ff5832d82a74b",
+      "replay": "0246bdeaeb2440be5cca1ac93fd207b32d9928d56d89dce5ce0ff5832d82a74b"
+    },
+    "180121": {
+      "exact": true,
+      "formal": "8d7681fcb2a42e6f9131c6a3b9371a7a9afb20ca334a905edcea7cb4e0f55829",
+      "replay": "8d7681fcb2a42e6f9131c6a3b9371a7a9afb20ca334a905edcea7cb4e0f55829"
+    },
+    "180125": {
+      "exact": true,
+      "formal": "c42a54ea9f688aed13ca4c3eda140dc673ef508c534bd24be041921b009c9e3a",
+      "replay": "c42a54ea9f688aed13ca4c3eda140dc673ef508c534bd24be041921b009c9e3a"
+    },
+    "180129": {
+      "exact": true,
+      "formal": "2f168413ce4155fcc08831cd1536cc8fcd57cf84b221d598446642e22346b9b4",
+      "replay": "2f168413ce4155fcc08831cd1536cc8fcd57cf84b221d598446642e22346b9b4"
+    }
+  },
+  "fresh_supply_runs": 0,
+  "interpretation": {
+    "NGLK_causally_generates_downstream_supply_on_same_identities": true,
+    "NGLK_solved_downstream_four_axis_colocation": true,
+    "V7_authorized": false,
+    "new_runtime_mechanism_admitted": false,
+    "next_question": "whether generic query-coordinate allele supply at exact production scale is sufficiently identifiable without targeted semantic mutation; preserve role-neutral trace-port mutation and do not infer a need for a new owner from zero overlap alone.",
+    "pool_widening_or_generation4_authorized": false,
+    "query_downstream_hard_incompatibility_supported": false,
+    "selection_qualification": false
+  },
+  "nglk_cut": {
+    "disabled_linkage_exact_default": true,
+    "historical_independent_family_comparison_used_for_causality": false,
+    "isolated_nglk_draw_removed_only": true,
+    "same_identities": true
+  },
+  "off": {
+    "axis_combinations": {
+      "----": 1743,
+      "--F-": 253,
+      "R---": 39,
+      "R-F-": 7,
+      "RL-U": 6
+    },
+    "downstream_rows": [],
+    "downstream_source_counts": {},
+    "marginals": {
+      "downstream": 0,
+      "fact": 260,
+      "future": 6,
+      "joint": 0,
+      "locus": 6,
+      "query": 78,
+      "reader": 52
+    },
+    "population": 2048,
+    "query_axis_combinations": {
+      "----": 67,
+      "--F-": 8,
+      "R---": 2,
+      "R-F-": 1
+    },
+    "query_axis_score_distribution": {
+      "0": 67,
+      "1": 10,
+      "2": 1
+    },
+    "query_rlu_rows": []
+  },
+  "on": {
+    "axis_combinations": {
+      "----": 1348,
+      "--F-": 652,
+      "R---": 19,
+      "R-F-": 7,
+      "RL-U": 13,
+      "RLFU": 9
+    },
+    "downstream_rows": [
+      {
+        "axes": {
+          "downstream": true,
+          "fact": true,
+          "future": true,
+          "joint": false,
+          "locus": true,
+          "query": false,
+          "reader": true
+        },
+        "axis_key": "RLFU",
+        "driven_query_writer_nodes": [],
+        "edge_loci": [],
+        "fact_causal_nodes": [
+          7
+        ],
+        "fact_failure_class": "FACT_MODULATION_PRESENT",
+        "fact_modulation_intersection": [
+          7
+        ],
+        "future_edge_loci": [],
+        "future_node_loci": [
+          7
+        ],
+        "modulation_nodes": [
+          5,
+          7
+        ],
+        "node_loci": [
+          7
+        ],
+        "ordinal": 97,
+        "query_writer_nodes": [],
+        "reader_nodes": [
+          7
+        ],
+        "source": 180101,
+        "structural_sha256": "fc89cfc92fb41b4ca148055635ced6d83be474bab20544ac2777ba7763d9524d",
+        "trace_ports": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          2,
+          -1,
+          11,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "axes": {
+          "downstream": true,
+          "fact": true,
+          "future": true,
+          "joint": false,
+          "locus": true,
+          "query": false,
+          "reader": true
+        },
+        "axis_key": "RLFU",
+        "driven_query_writer_nodes": [],
+        "edge_loci": [],
+        "fact_causal_nodes": [
+          5
+        ],
+        "fact_failure_class": "FACT_MODULATION_PRESENT",
+        "fact_modulation_intersection": [
+          5
+        ],
+        "future_edge_loci": [],
+        "future_node_loci": [
+          5
+        ],
+        "modulation_nodes": [
+          2,
+          5
+        ],
+        "node_loci": [
+          5
+        ],
+        "ordinal": 117,
+        "query_writer_nodes": [],
+        "reader_nodes": [
+          5
+        ],
+        "source": 180101,
+        "structural_sha256": "b6e585a8f56bbf0292dcec83d3f49197e469bfe7da28e270f255960a5e80d628",
+        "trace_ports": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "axes": {
+          "downstream": true,
+          "fact": true,
+          "future": true,
+          "joint": false,
+          "locus": true,
+          "query": false,
+          "reader": true
+        },
+        "axis_key": "RLFU",
+        "driven_query_writer_nodes": [],
+        "edge_loci": [],
+        "fact_causal_nodes": [
+          1,
+          2
+        ],
+        "fact_failure_class": "FACT_MODULATION_PRESENT",
+        "fact_modulation_intersection": [
+          2
+        ],
+        "future_edge_loci": [],
+        "future_node_loci": [
+          6
+        ],
+        "modulation_nodes": [
+          2,
+          6
+        ],
+        "node_loci": [
+          6
+        ],
+        "ordinal": 56,
+        "query_writer_nodes": [],
+        "reader_nodes": [
+          6
+        ],
+        "source": 180113,
+        "structural_sha256": "5d0714f8996a7c93e0613c12ef9ee9554ab91dbd2c32737c6d3022028bf2fe96",
+        "trace_ports": [
+          -1,
+          -1,
+          23,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "axes": {
+          "downstream": true,
+          "fact": true,
+          "future": true,
+          "joint": false,
+          "locus": true,
+          "query": false,
+          "reader": true
+        },
+        "axis_key": "RLFU",
+        "driven_query_writer_nodes": [],
+        "edge_loci": [],
+        "fact_causal_nodes": [
+          2
+        ],
+        "fact_failure_class": "FACT_MODULATION_PRESENT",
+        "fact_modulation_intersection": [
+          2
+        ],
+        "future_edge_loci": [],
+        "future_node_loci": [
+          2
+        ],
+        "modulation_nodes": [
+          2,
+          3
+        ],
+        "node_loci": [
+          2
+        ],
+        "ordinal": 148,
+        "query_writer_nodes": [],
+        "reader_nodes": [
+          2
+        ],
+        "source": 180113,
+        "structural_sha256": "6d1f257dd9b647b1036f58e9dec680e3e973103ce2598da0c644035c330bdb2f",
+        "trace_ports": [
+          -1,
+          -1,
+          17,
+          22,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "axes": {
+          "downstream": true,
+          "fact": true,
+          "future": true,
+          "joint": false,
+          "locus": true,
+          "query": false,
+          "reader": true
+        },
+        "axis_key": "RLFU",
+        "driven_query_writer_nodes": [],
+        "edge_loci": [],
+        "fact_causal_nodes": [
+          5
+        ],
+        "fact_failure_class": "FACT_MODULATION_PRESENT",
+        "fact_modulation_intersection": [
+          5
+        ],
+        "future_edge_loci": [],
+        "future_node_loci": [
+          1
+        ],
+        "modulation_nodes": [
+          1,
+          5
+        ],
+        "node_loci": [
+          1
+        ],
+        "ordinal": 44,
+        "query_writer_nodes": [],
+        "reader_nodes": [
+          1
+        ],
+        "source": 180117,
+        "structural_sha256": "aa4a354dc7a51f76223f6fded2e68a4c5d78c974e699b344438a9284b4160712",
+        "trace_ports": [
+          -1,
+          14,
+          -1,
+          -1,
+          10,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "axes": {
+          "downstream": true,
+          "fact": true,
+          "future": true,
+          "joint": false,
+          "locus": true,
+          "query": false,
+          "reader": true
+        },
+        "axis_key": "RLFU",
+        "driven_query_writer_nodes": [],
+        "edge_loci": [],
+        "fact_causal_nodes": [
+          5
+        ],
+        "fact_failure_class": "FACT_MODULATION_PRESENT",
+        "fact_modulation_intersection": [
+          5
+        ],
+        "future_edge_loci": [],
+        "future_node_loci": [
+          5
+        ],
+        "modulation_nodes": [
+          5
+        ],
+        "node_loci": [
+          5
+        ],
+        "ordinal": 160,
+        "query_writer_nodes": [],
+        "reader_nodes": [
+          5
+        ],
+        "source": 180121,
+        "structural_sha256": "4f41f4fde215cf5330f08ab5e4de2768f6e697e9a23217eb33a3341008844360",
+        "trace_ports": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          19,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "axes": {
+          "downstream": true,
+          "fact": true,
+          "future": true,
+          "joint": false,
+          "locus": true,
+          "query": false,
+          "reader": true
+        },
+        "axis_key": "RLFU",
+        "driven_query_writer_nodes": [],
+        "edge_loci": [],
+        "fact_causal_nodes": [
+          2,
+          7
+        ],
+        "fact_failure_class": "FACT_MODULATION_PRESENT",
+        "fact_modulation_intersection": [
+          2
+        ],
+        "future_edge_loci": [],
+        "future_node_loci": [
+          2
+        ],
+        "modulation_nodes": [
+          2
+        ],
+        "node_loci": [
+          2
+        ],
+        "ordinal": 61,
+        "query_writer_nodes": [],
+        "reader_nodes": [
+          2
+        ],
+        "source": 180125,
+        "structural_sha256": "50c7625ac0684487dfa2bd757ac72d0f84a57f69dfb4418818d19027b10621ad",
+        "trace_ports": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "axes": {
+          "downstream": true,
+          "fact": true,
+          "future": true,
+          "joint": false,
+          "locus": true,
+          "query": false,
+          "reader": true
+        },
+        "axis_key": "RLFU",
+        "driven_query_writer_nodes": [],
+        "edge_loci": [],
+        "fact_causal_nodes": [
+          5
+        ],
+        "fact_failure_class": "FACT_MODULATION_PRESENT",
+        "fact_modulation_intersection": [
+          5
+        ],
+        "future_edge_loci": [],
+        "future_node_loci": [
+          4
+        ],
+        "modulation_nodes": [
+          0,
+          5
+        ],
+        "node_loci": [
+          4
+        ],
+        "ordinal": 167,
+        "query_writer_nodes": [],
+        "reader_nodes": [
+          4
+        ],
+        "source": 180125,
+        "structural_sha256": "25f7fef3224caec640436e2ed10da0e23e759dcc59d2ea9e31514e15334ed6a5",
+        "trace_ports": [
+          -1,
+          -1,
+          -1,
+          -1,
+          23,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "axes": {
+          "downstream": true,
+          "fact": true,
+          "future": true,
+          "joint": false,
+          "locus": true,
+          "query": false,
+          "reader": true
+        },
+        "axis_key": "RLFU",
+        "driven_query_writer_nodes": [],
+        "edge_loci": [],
+        "fact_causal_nodes": [
+          2
+        ],
+        "fact_failure_class": "FACT_MODULATION_PRESENT",
+        "fact_modulation_intersection": [
+          2
+        ],
+        "future_edge_loci": [],
+        "future_node_loci": [
+          2
+        ],
+        "modulation_nodes": [
+          2
+        ],
+        "node_loci": [
+          2
+        ],
+        "ordinal": 95,
+        "query_writer_nodes": [],
+        "reader_nodes": [
+          2
+        ],
+        "source": 180129,
+        "structural_sha256": "7a08cf93d12eeab6f7fc593da4dd18ca5e101c039c2668578af2d2dcbf6e738d",
+        "trace_ports": [
+          -1,
+          -1,
+          17,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      }
+    ],
+    "downstream_source_counts": {
+      "180101": 2,
+      "180113": 2,
+      "180117": 1,
+      "180121": 1,
+      "180125": 2,
+      "180129": 1
+    },
+    "marginals": {
+      "downstream": 9,
+      "fact": 668,
+      "future": 22,
+      "joint": 0,
+      "locus": 22,
+      "query": 94,
+      "reader": 48
+    },
+    "population": 2048,
+    "query_axis_combinations": {
+      "----": 65,
+      "--F-": 26,
+      "R---": 2,
+      "RL-U": 1
+    },
+    "query_axis_score_distribution": {
+      "0": 65,
+      "1": 28,
+      "3": 1
+    },
+    "query_rlu_rows": [
+      {
+        "axes": {
+          "downstream": false,
+          "fact": false,
+          "future": true,
+          "joint": false,
+          "locus": true,
+          "query": true,
+          "reader": true
+        },
+        "axis_key": "RL-U",
+        "driven_query_writer_nodes": [
+          6
+        ],
+        "edge_loci": [],
+        "fact_causal_nodes": [
+          1
+        ],
+        "fact_failure_class": "SEPARATED_WITHOUT_CURRENT_TICK_CAUSAL_PATH",
+        "fact_modulation_intersection": [],
+        "future_edge_loci": [],
+        "future_node_loci": [
+          6
+        ],
+        "modulation_nodes": [
+          6
+        ],
+        "node_loci": [
+          6
+        ],
+        "ordinal": 37,
+        "query_writer_nodes": [
+          6
+        ],
+        "reader_nodes": [
+          6
+        ],
+        "source": 180121,
+        "structural_sha256": "8233f2995931035494d9b2efac405a6d267aecb33223c28e18a11b75f5455c63",
+        "trace_ports": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          20,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      }
+    ]
+  },
+  "paired_query_downstream_transitions": {
+    "on_q0d0->off_q0d0": 1939,
+    "on_q0d0->off_q1d0": 6,
+    "on_q0d1->off_q0d0": 9,
+    "on_q1d0->off_q0d0": 22,
+    "on_q1d0->off_q1d0": 72
+  },
+  "schema": "se-subject-vm-production-f1-nglk-zero-joint-source-first-review-v1",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0
+}

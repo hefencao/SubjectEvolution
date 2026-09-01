@@ -11012,6 +11012,61 @@
         "EVID-SUBJECT-NN-PRODUCTION-F1-UNIFIED-SUBJECT-VM-PROFILE-INTEGRATION"
       ],
       "claim_boundary": "Fresh zero-Simulation static structural supply only. Downstream supply is observed, joint supply is not. Independent-family comparison does not identify NGLK causality and does not qualify Selection/V7."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ZERO-JOINT-SOURCE-FIRST-REVIEW",
+      "experiment_id": "REVIEW_FRESH_EXACT_F1V16_PRODUCTION_UNIFIED_NGLK_MATCHED_STANDING_ENTRY_ZERO_JOINT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "SAME_IDENTITY_NGLK_CAUSALLY_RESTORES_DOWNSTREAM_QUERY_JOINT_REMAINS_SPARSE",
+      "source_doc": "docs/迭代/v0.461_production_f1_nglk_zero_joint_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "formal_nglk_on_replay_exact_sources": 8,
+        "same_identity_cut": true,
+        "nglk_on": {
+          "query": 94,
+          "reader": 48,
+          "locus": 22,
+          "fact": 668,
+          "future": 22,
+          "downstream": 9,
+          "joint": 0
+        },
+        "nglk_off": {
+          "query": 78,
+          "reader": 52,
+          "locus": 6,
+          "fact": 260,
+          "future": 6,
+          "downstream": 0,
+          "joint": 0
+        },
+        "all_on_downstream_lost_under_off": true,
+        "on_downstream_query_writer_count": 0,
+        "on_query_RLU_count": 1,
+        "query_RLU_near_miss": "180121/37 node6 writer+reader+locus+future+modulation; fact root node1 separated without current-tick causal path",
+        "fixed_marginal_expected_overlap": 0.4130859375,
+        "fixed_marginal_p_zero": 0.6546108075702376,
+        "hard_query_downstream_repulsion_supported": false,
+        "new_runtime_mechanism_admitted": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "review_canonical_sha256": "8d29cb0a0cb64137955142e1f035c6d3374c52367c2f838c09b07e9100794546",
+        "review_file_sha256": "6ed7ab040e20534365b68fbf26a240c62fdbb8c4af2b2d4507f30d562c3c35aa"
+      },
+      "artifacts": [
+        "docs/迭代/v0.461_production_f1_nglk_zero_joint_source-first审查.md",
+        "studies/d1z_subject_vm_production_f1_nglk_zero_joint_source_first_review_v1/README.md",
+        "studies/d1z_subject_vm_production_f1_nglk_zero_joint_source_first_review_v1/run_review.py",
+        "studies/d1z_subject_vm_production_f1_nglk_zero_joint_source_first_review_v1/review.json",
+        "studies/d1z_subject_vm_production_f1_nglk_zero_joint_source_first_review_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-EXACT-F1V16-PRODUCTION-UNIFIED-NGLK-MATCHED-STANDING-ENTRY-SUPPLY-RESULT"
+      ],
+      "claim_boundary": "Zero-Simulation same-identity structural attribution only. Identifies NGLK as causal for downstream supply in consumed 180xxx identities, but does not establish population prevalence, Selection qualification, query-targeted mutation need, recombination or latent ownership."
     }
   ]
 }
