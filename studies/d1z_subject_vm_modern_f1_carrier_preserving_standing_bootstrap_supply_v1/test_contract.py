@@ -40,9 +40,15 @@ def test_historical_mechanics_preserve_action_carrier_without_fresh_panel_read()
     assert r['simulation_runs']==0 and r['selection_parent_choice'] is False
 
 
-def test_frozen_target_if_present_is_exact_and_preexecution_root_absent():
+def test_frozen_target_and_single_use_result_are_compatible():
     p=STUDY/'target.json'
-    if p.exists():
-        t=json.loads(p.read_text()); verify_target(t)
-        assert t['fixed_births']==12288 and len(t['source_identity'])>=15
-    assert not RESULT_ROOT.exists()
+    assert p.exists()
+    t=json.loads(p.read_text()); verify_target(t)
+    assert t['fixed_births']==12288 and len(t['source_identity'])==18
+    if RESULT_ROOT.exists():
+        r=json.loads((RESULT_ROOT/'result.json').read_text())
+        assert r['target_canonical_sha256']==t['canonical_sha256']
+        assert r['target_file_sha256']==file_sha256(p)
+        assert r['fixed_births']==12288 and r['final_founder_count']==4096
+        assert r['simulation_runs']==r['simulation_step_calls']==0
+        assert r['selection_parent_choice'] is r['selection_qualification'] is r['V7_authorized'] is False

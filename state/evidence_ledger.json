@@ -10555,6 +10555,43 @@
         "selection_qualification": false,
         "V7_authorized": false
       }
+    },
+    {
+      "id": "EVID-SUBJECT-NN-MODERN-F1-CARRIER-PRESERVING-STANDING-BOOTSTRAP-SUPPLY-RESULT",
+      "status": "MODERN_F1_STANDING_BOOTSTRAP_QUERY_SUPPLY_RESTORED_FINAL_JOINT_ZERO_FIXED_BUDGET",
+      "evidence_class": "DEVELOPMENT_STATIC_AUDIT",
+      "source_doc": "docs/迭代/v0.450_modern_f1_carrier_preserving_standing_bootstrap_supply结果.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_modern_f1_carrier_preserving_standing_bootstrap_supply_v1",
+      "result_file_sha256": "d2f27157858cc649ec61ec5cefe9f767b5b8570be73e8faa5d04a2a362c340ed",
+      "result_canonical_sha256": "5bf800fb0f313ef2a587c794280f09bfe49941002ebd85788edac09e0bc6f98c",
+      "findings": {
+        "fixed_births": 12288,
+        "final_founders": 4096,
+        "query_by_generation": [
+          53,
+          102,
+          161
+        ],
+        "downstream_by_generation": [
+          0,
+          2,
+          2
+        ],
+        "joint_by_generation": [
+          0,
+          0,
+          0
+        ],
+        "old_f1_query_zero_blocker_resolved": true,
+        "mutation_activity_present": true,
+        "action_carrier_exact_all_generations": true,
+        "standing_joint_supply_observed": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      }
     }
   ]
 }

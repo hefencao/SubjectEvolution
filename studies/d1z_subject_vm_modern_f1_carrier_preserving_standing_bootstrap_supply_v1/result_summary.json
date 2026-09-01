@@ -1,0 +1,189 @@
+{
+  "schema": "se-subject-vm-modern-f1-standing-bootstrap-supply-summary-v1",
+  "study_id": "SUBJECT-NN-MODERN-F1-CARRIER-PRESERVING-STANDING-BOOTSTRAP-SUPPLY-V1",
+  "source_commit": "f25bacab",
+  "target_identity": "1bd3aadfb3d794e72312c9540e89ea8f4df0af01df42cd305457dce78a1c96df",
+  "target_file_sha256": "1708f3e9cd53a15403e77a23dc1ef1ea7b7e5aafbbcfa3681ddd4a4210853b35",
+  "result_canonical_sha256": "5bf800fb0f313ef2a587c794280f09bfe49941002ebd85788edac09e0bc6f98c",
+  "result_file_sha256": "d2f27157858cc649ec61ec5cefe9f767b5b8570be73e8faa5d04a2a362c340ed",
+  "source_count": 8,
+  "founders_per_source": 512,
+  "final_founder_count": 4096,
+  "replacement_generations": 3,
+  "fixed_births": 12288,
+  "generation_counts": {
+    "1": {
+      "query_positive": 53,
+      "downstream_positive": 0,
+      "joint_positive": 0
+    },
+    "2": {
+      "query_positive": 102,
+      "downstream_positive": 2,
+      "joint_positive": 0
+    },
+    "3": {
+      "query_positive": 161,
+      "downstream_positive": 2,
+      "joint_positive": 0
+    }
+  },
+  "final_generation_counts": {
+    "query_positive": 161,
+    "downstream_positive": 2,
+    "joint_positive": 0
+  },
+  "per_source": {
+    "178101": {
+      "final": {
+        "generation": 3,
+        "query_positive": 22,
+        "downstream_positive": 0,
+        "joint_positive": 0,
+        "carrier_exact_count": 512,
+        "expressed_edge_count_min": 7,
+        "expressed_edge_count_max": 8,
+        "subjects_with_fewer_than_8_edges": 2
+      }
+    },
+    "178105": {
+      "final": {
+        "generation": 3,
+        "query_positive": 27,
+        "downstream_positive": 0,
+        "joint_positive": 0,
+        "carrier_exact_count": 512,
+        "expressed_edge_count_min": 8,
+        "expressed_edge_count_max": 8,
+        "subjects_with_fewer_than_8_edges": 0
+      }
+    },
+    "178109": {
+      "final": {
+        "generation": 3,
+        "query_positive": 17,
+        "downstream_positive": 0,
+        "joint_positive": 0,
+        "carrier_exact_count": 512,
+        "expressed_edge_count_min": 7,
+        "expressed_edge_count_max": 8,
+        "subjects_with_fewer_than_8_edges": 2
+      }
+    },
+    "178113": {
+      "final": {
+        "generation": 3,
+        "query_positive": 19,
+        "downstream_positive": 0,
+        "joint_positive": 0,
+        "carrier_exact_count": 512,
+        "expressed_edge_count_min": 7,
+        "expressed_edge_count_max": 8,
+        "subjects_with_fewer_than_8_edges": 2
+      }
+    },
+    "178117": {
+      "final": {
+        "generation": 3,
+        "query_positive": 26,
+        "downstream_positive": 1,
+        "joint_positive": 0,
+        "carrier_exact_count": 512,
+        "expressed_edge_count_min": 7,
+        "expressed_edge_count_max": 8,
+        "subjects_with_fewer_than_8_edges": 3
+      }
+    },
+    "178121": {
+      "final": {
+        "generation": 3,
+        "query_positive": 12,
+        "downstream_positive": 0,
+        "joint_positive": 0,
+        "carrier_exact_count": 512,
+        "expressed_edge_count_min": 7,
+        "expressed_edge_count_max": 8,
+        "subjects_with_fewer_than_8_edges": 3
+      }
+    },
+    "178125": {
+      "final": {
+        "generation": 3,
+        "query_positive": 15,
+        "downstream_positive": 1,
+        "joint_positive": 0,
+        "carrier_exact_count": 512,
+        "expressed_edge_count_min": 8,
+        "expressed_edge_count_max": 8,
+        "subjects_with_fewer_than_8_edges": 0
+      }
+    },
+    "178129": {
+      "final": {
+        "generation": 3,
+        "query_positive": 23,
+        "downstream_positive": 0,
+        "joint_positive": 0,
+        "carrier_exact_count": 512,
+        "expressed_edge_count_min": 7,
+        "expressed_edge_count_max": 8,
+        "subjects_with_fewer_than_8_edges": 5
+      }
+    }
+  },
+  "carrier_sidecar": {
+    "carrier_exact_by_generation": {
+      "1": 4096,
+      "2": 4096,
+      "3": 4096
+    },
+    "subjects_with_fewer_than_8_edges_by_generation": {
+      "1": 0,
+      "2": 2,
+      "3": 17
+    },
+    "hard_action_carrier_failure_count": 0
+  },
+  "mutation_totals": {
+    "topology": {
+      "inherited_births": 12288,
+      "mutated_births": 9203,
+      "node_input_mutations": 5938,
+      "node_trace_mutations": 5920,
+      "node_modulation_mutations": 6021,
+      "edge_routing_mutations": 5982,
+      "edge_parameter_mutations": 5966,
+      "neutralized_edges": 17
+    },
+    "feedback_ingress": {
+      "inherited_births": 12288,
+      "mutated_births": 6230,
+      "port_mutations": 6094,
+      "gate_mutations": 4021
+    },
+    "feedback_plasticity": {
+      "inherited_births": 12288,
+      "mutated_births": 6923,
+      "node_eligibility_mutations": 4546,
+      "edge_eligibility_mutations": 4616,
+      "disabled_carriers": 29
+    }
+  },
+  "standing_query_supply_observed": true,
+  "standing_downstream_supply_observed": true,
+  "standing_joint_supply_observed": false,
+  "selection_entry_joint_supply_qualified": false,
+  "interpretation": {
+    "old_f1_query_zero_blocker_resolved": true,
+    "modern_f1_standing_bootstrap_final_joint_zero": true,
+    "pool_widening_or_generation4_authorized": false,
+    "frozen_identity_posthoc_attribution_next": true,
+    "selection_or_v7_authorized": false
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fitness_or_selection_parent_choice": false,
+  "selection_qualification": false,
+  "V7_authorized": false,
+  "summary_sha256": "03d7da3f83c5a24e5f1c99a1d279dd2b12615185c104b618fb1197d569822370"
+}

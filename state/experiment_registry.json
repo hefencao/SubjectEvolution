@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_FRESH_MODERN_F1_CARRIER_PRESERVING_STANDING_BOOTSTRAP_SUPPLY_AUDIT",
+  "active_experiment_id": "EXECUTE_FRESH_MODERN_F1_CARRIER_PRESERVING_STANDING_BOOTSTRAP_SUPPLY_AUDIT",
   "next_experiment_ids": [
-    "EXECUTE_FRESH_MODERN_F1_CARRIER_PRESERVING_STANDING_BOOTSTRAP_SUPPLY_AUDIT"
+    "REVIEW_MODERN_F1_STANDING_BOOTSTRAP_ZERO_JOINT_COLOCATION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -25829,12 +25829,12 @@
     {
       "id": "EXECUTE_FRESH_MODERN_F1_CARRIER_PRESERVING_STANDING_BOOTSTRAP_SUPPLY_AUDIT",
       "type": "EXECUTION_UNIT",
-      "status": "PENDING_SINGLE_USE_FRESH_MODERN_F1_STANDING_BOOTSTRAP_SUPPLY_EXECUTION",
+      "status": "COMPLETE_FIXED_MODERN_F1_STANDING_BOOTSTRAP_QUERY_SUPPLY_RESTORED_FINAL_JOINT_ZERO_ATTRIBUTION_NEXT",
       "evidence_class": "DEVELOPMENT_STATIC_AUDIT",
       "new_mechanism": false,
       "purpose": "Execute exactly once the frozen fresh zero-Simulation modern-F1 standing-bootstrap structural supply panel before any Selection target.",
       "parent_experiment_id": "PREREGISTER_FRESH_MODERN_F1_CARRIER_PRESERVING_STANDING_BOOTSTRAP_SUPPLY_AUDIT",
-      "source_doc": "docs/迭代/v0.449_modern_f1_carrier_preserving_standing_bootstrap_supply预注册.md",
+      "source_doc": "docs/迭代/v0.450_modern_f1_carrier_preserving_standing_bootstrap_supply结果.md",
       "stop_conditions": [
         "Execute only after a clean v0.449 preregistration commit.",
         "Require target/source identity exactness and result-root absence immediately before execution.",
@@ -25845,7 +25845,7 @@
       "protocol": {
         "simulation_runs": 0,
         "simulation_step_calls": 0,
-        "formal_supply_execution_count": 0,
+        "formal_supply_execution_count": 1,
         "target_path": "studies/d1z_subject_vm_modern_f1_carrier_preserving_standing_bootstrap_supply_v1/target.json",
         "target_identity": "1bd3aadfb3d794e72312c9540e89ea8f4df0af01df42cd305457dce78a1c96df",
         "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_modern_f1_carrier_preserving_standing_bootstrap_supply_v1",
@@ -25866,13 +25866,132 @@
         "fixed_births": 12288,
         "fitness_or_selection_parent_choice": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "source_commit": "f25bacab",
+        "preexecution_target_exact": true,
+        "preexecution_source_identity_exact": true,
+        "preexecution_git_clean": true,
+        "preexecution_result_root_absent": true,
+        "all_sources_all_generations_executed": true,
+        "generation_counts": {
+          "1": {
+            "query_positive": 53,
+            "downstream_positive": 0,
+            "joint_positive": 0
+          },
+          "2": {
+            "query_positive": 102,
+            "downstream_positive": 2,
+            "joint_positive": 0
+          },
+          "3": {
+            "query_positive": 161,
+            "downstream_positive": 2,
+            "joint_positive": 0
+          }
+        },
+        "final_generation_counts": {
+          "query_positive": 161,
+          "downstream_positive": 2,
+          "joint_positive": 0
+        },
+        "final_downstream_positive_sources": [
+          178117,
+          178125
+        ],
+        "topology_mutation_totals": {
+          "mutated_births": 9203,
+          "node_input_mutations": 5938,
+          "node_trace_mutations": 5920,
+          "node_modulation_mutations": 6021,
+          "edge_routing_mutations": 5982,
+          "edge_parameter_mutations": 5966,
+          "neutralized_edges": 17
+        },
+        "feedback_ingress_mutation_totals": {
+          "mutated_births": 6230,
+          "port_mutations": 6094,
+          "gate_mutations": 4021
+        },
+        "feedback_plasticity_mutation_totals": {
+          "mutated_births": 6923,
+          "node_eligibility_mutations": 4546,
+          "edge_eligibility_mutations": 4616,
+          "disabled_carriers": 29
+        },
+        "action_carrier_exact_counts": {
+          "1": 4096,
+          "2": 4096,
+          "3": 4096
+        },
+        "fewer_than_8_edges_sidecar": {
+          "1": 0,
+          "2": 2,
+          "3": 17
+        },
+        "old_f1_query_zero_blocker_resolved": true,
+        "standing_query_supply_observed": true,
+        "standing_downstream_supply_observed": true,
+        "standing_joint_supply_observed": false,
+        "selection_entry_joint_supply_qualified": false,
+        "result_path": "/home/unkloser/projects/SubjectEvolution-results/subject_vm_modern_f1_carrier_preserving_standing_bootstrap_supply_v1/result.json",
+        "result_canonical_sha256": "5bf800fb0f313ef2a587c794280f09bfe49941002ebd85788edac09e0bc6f98c",
+        "result_file_sha256": "d2f27157858cc649ec61ec5cefe9f767b5b8570be73e8faa5d04a2a362c340ed",
+        "result_summary_path": "studies/d1z_subject_vm_modern_f1_carrier_preserving_standing_bootstrap_supply_v1/result_summary.json",
+        "result_summary_sha256": "03d7da3f83c5a24e5f1c99a1d279dd2b12615185c104b618fb1197d569822370",
+        "result_summary_file_sha256": "a9dcca3bd78f02fc8deb11e408663a1d49f950f468825071c3351faa42e871a1",
+        "pool_widening": false,
+        "horizon_extension": false,
+        "generation4_authorized": false,
+        "next_p0": "REVIEW_MODERN_F1_STANDING_BOOTSTRAP_ZERO_JOINT_COLOCATION_SOURCE_FIRST"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-MODERN-F1-CARRIER-PRESERVING-STANDING-BOOTSTRAP-SUPPLY-PREREGISTRATION",
+        "EVID-SUBJECT-NN-MODERN-F1-CARRIER-PRESERVING-STANDING-BOOTSTRAP-SUPPLY-RESULT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Fresh 8×512×3 modern-F1 standing bootstrap completed 12288 zero-Simulation births. Query supply is restored (g1/g2/g3=53/102/161) and downstream appears (0/2/2), but final joint remains 0/4096. Mutation activity and Action carrier are healthy; no pool/horizon rescue. Frozen-identity colocation attribution next; Selection/V7 HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_MODERN_F1_STANDING_BOOTSTRAP_ZERO_JOINT_COLOCATION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_MODERN_F1_STANDING_BOOTSTRAP_ZERO_JOINT_COLOCATION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIM_FROZEN_178XXX_STANDING_ZERO_JOINT_COLOCATION_ATTRIBUTION",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Deterministically replay only the frozen 178xxx formal standing-bootstrap identities to explain why restored query supply and two downstream-positive structures never co-locate into a final joint before any Selection target.",
+      "parent_experiment_id": "EXECUTE_FRESH_MODERN_F1_CARRIER_PRESERVING_STANDING_BOOTSTRAP_SUPPLY_AUDIT",
+      "source_doc": "docs/迭代/v0.450_modern_f1_carrier_preserving_standing_bootstrap_supply结果.md",
+      "stop_conditions": [
+        "Simulation and Simulation.step remain zero; no fresh source, child identity or mutation supply.",
+        "Replay must reproduce every formal per-source identity_structure_classifier_digest before attribution.",
+        "Inspect final/generation query, downstream and reader/locus/fact/future axes only; do not branch from near-misses or generate new variants.",
+        "Do not widen source count, add generation4, tune mutation rates, add source-specific/correlated/latent mechanisms, run Selection or authorize V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
+        "formal_result_reused": true,
+        "fresh_identity_reused_only": true,
+        "exact_replay_required": true,
+        "formal_source_count": 8,
+        "formal_final_founder_count": 4096,
+        "formal_fixed_births": 12288,
+        "formal_final_query_positive": 161,
+        "formal_final_downstream_positive": 2,
+        "formal_final_joint_positive": 0,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-MODERN-F1-CARRIER-PRESERVING-STANDING-BOOTSTRAP-SUPPLY-PREREGISTRATION"
+        "EVID-SUBJECT-NN-MODERN-F1-CARRIER-PRESERVING-STANDING-BOOTSTRAP-SUPPLY-RESULT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending clean-prereg single-use zero-Simulation standing-bootstrap execution.",
+      "result_summary": "Pending exact frozen-identity attribution; no new supply or Selection execution.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

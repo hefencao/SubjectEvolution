@@ -4630,6 +4630,16 @@
       "source_doc": "docs/迭代/v0.449_modern_f1_carrier_preserving_standing_bootstrap_supply预注册.md",
       "decision": "Execute the frozen 8×512×3 zero-Simulation standing-bootstrap structural supply exactly once before any Selection target.",
       "next_p0": "EXECUTE_FRESH_MODERN_F1_CARRIER_PRESERVING_STANDING_BOOTSTRAP_SUPPLY_AUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-MODERN-F1-CARRIER-PRESERVING-STANDING-BOOTSTRAP-SUPPLY-RESULT",
+      "status": "QUERY_ZERO_BLOCKER_RESOLVED_STANDING_FINAL_JOINT_ZERO_FROZEN_COLOCATION_ATTRIBUTION_NEXT_SELECTION_HOLD",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-MODERN-F1-CARRIER-PRESERVING-STANDING-BOOTSTRAP-SUPPLY-RESULT"
+      ],
+      "source_doc": "docs/迭代/v0.450_modern_f1_carrier_preserving_standing_bootstrap_supply结果.md",
+      "decision": "Do not rescue the zero joint with more sources/generations/rates. Replay only the frozen 178xxx identities to locate the remaining query/downstream colocation bottleneck before any Selection target.",
+      "next_p0": "REVIEW_MODERN_F1_STANDING_BOOTSTRAP_ZERO_JOINT_COLOCATION_SOURCE_FIRST"
     }
   ]
 }
