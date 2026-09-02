@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_RESULT",
+  "active_experiment_id": "REVIEW_RECIPROCAL_ONE_SLOT_VS_DEFERRED_TWO_SLOT_TRANSACTION_SEMANTICS",
   "next_experiment_ids": [
-    "REVIEW_RECIPROCAL_ONE_SLOT_VS_DEFERRED_TWO_SLOT_TRANSACTION_SEMANTICS"
+    "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_TRANSACTION"
   ],
   "experiments": [
     {
@@ -29672,12 +29672,12 @@
     {
       "id": "REVIEW_RECIPROCAL_ONE_SLOT_VS_DEFERRED_TWO_SLOT_TRANSACTION_SEMANTICS",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIM_JOINT_VS_DEFERRED_RECIPROCAL_TRANSACTION_SEMANTICS_REVIEW",
+      "status": "COMPLETE_ONE_SLOT_JOINT_TRANSACTION_SOURCE_DERIVED_CONSERVATION_ENGINEERING_ADMITTED_SELECTION_HOLD",
       "evidence_class": "SOURCE_FIRST_MECHANISM_REVIEW",
       "new_mechanism": false,
       "purpose": "Compare one-slot/two-acting-parent joint reproduction against deferred two-slot reciprocal transaction semantics, with explicit cost/fertility/genetic-credit/physical-ownership/placement-endowment/progress-accounting and cross-tick state contracts before any implementation.",
       "parent_experiment_id": "REVIEW_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_RESULT",
-      "source_doc": "docs/迭代/v0.488_reproduction_capacity_acceptance_transaction_semantics_source-first审查.md",
+      "source_doc": "docs/迭代/v0.489_joint_reciprocal_reproduction_transaction_admission_source-first审查.md",
       "stop_conditions": [
         "Run zero new Simulation/world steps.",
         "Preserve 409 raw/result and the two-slot cardinality finding exactly.",
@@ -29692,13 +29692,104 @@
         "one_slot_joint_birth_admitted": false,
         "deferred_two_slot_queue_admitted": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "classification": "ONE_SLOT_JOINT_RECIPROCAL_TRANSACTION_SOURCE_DERIVED_CONSERVATION_ADMITTED_DEFERRED_TWO_SLOT_HIGHER_STATE_DEBT",
+        "review_path": "studies/heredity_joint_reproduction_transaction_admission_v1/review.json",
+        "review_canonical_sha256": "6d3252ed997104555ff377a9b4229ef4c3062d4849746d8ae22d7760c55d53b1",
+        "review_file_sha256": "789f817560a29ccf7f60d9ea0e24392d97b05ccdd53137b90dcd1edaa3af6ad7",
+        "joint_parent_weights": [
+          0.5,
+          0.5
+        ],
+        "joint_total_fertility_debit": 0.5,
+        "joint_event_slots": 1,
+        "full_ordinary_eligibility_required_for_both": true,
+        "transaction_sidecar_required": true,
+        "compatibility_carrier_role_neutral": true,
+        "joint_engineering_admitted": true,
+        "scientific_activation_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-HEREDITY-REPRODUCTION-CAPACITY-TRANSACTION-SEMANTICS-REVIEW"
+        "EVID-SUBJECT-HEREDITY-REPRODUCTION-CAPACITY-TRANSACTION-SEMANTICS-REVIEW",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ADMISSION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation transaction-semantics review; no mechanism is admitted by v0.488 itself.",
+      "result_summary": "Zero-Simulation source-first review admits only a default-off one-slot local reciprocal joint reproduction transaction for engineering. Contribution-weighted 0.5/0.5 parent debit preserves one-child total ordinary energy/endowment/fertility and each parent cost-per-genetic-credit across legacy and conservative reproduction schemas; both parents retain full ordinary eligibility. Acting participation is separate from genetic parentage, capacity unit is one birth event, compatibility carrier is role-neutral and owns only legacy physical fields. Deferred two-slot queue remains HOLD due cross-tick state debt. Scientific activation/Selection/V7 remain unqualified.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_TRANSACTION"
+      ]
+    },
+    {
+      "id": "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_TRANSACTION",
+      "type": "ENGINEERING",
+      "status": "PENDING_DEFAULT_OFF_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_TRANSACTION_ENGINEERING_FULL_REQUIRED",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "new_mechanism": true,
+      "purpose": "Implement the source-first-admitted default-off one-slot/two-acting-parent local reciprocal reproduction transaction as an event-level capacity owner with contribution-weighted cost/endowment/fertility and explicit participation provenance, preserving historical independent-birth behavior exactly when disabled.",
+      "parent_experiment_id": "REVIEW_RECIPROCAL_ONE_SLOT_VS_DEFERRED_TWO_SLOT_TRANSACTION_SEMANTICS",
+      "source_doc": "docs/迭代/v0.489_joint_reciprocal_reproduction_transaction_admission_source-first审查.md",
+      "stop_conditions": [
+        "Zero scientific Simulation/fresh supply/fitness/Selection in engineering unit.",
+        "Default independent-birth schema must preserve historical config/checkpoint/replay, ordinary capacity and post-acceptance exchange behavior exactly.",
+        "Enabled joint mode pairs only ordinary resource/fertility-eligible final REPRODUCE valid candidates in existing periodic radius-1 geometry; no lineage/genotype/fitness/social/knowledge/Goal mate semantics.",
+        "One joint event consumes one slot/one child; both participants succeed or capacity-fail together with no same-tick fallback.",
+        "Energy/fertility/endowment use frozen 0.5/0.5 contribution-weighted ordinary formulas; both participants must meet full ordinary eligibility.",
+        "Joint acting participation must be a distinct provenance/transaction contract from GeneticParentagePlan; old explicit parentage/post-acceptance exchange costs cannot be reinterpreted.",
+        "Compatibility carrier is role-neutral and owns only legacy physical placement/lineage/generation fields; ancestry remains two-parent.",
+        "Progress/feedback must distinguish births, successful acting participants, compatibility physical parent and genetic ancestry without silent Selection estimand changes.",
+        "Old reproduction_genetic_exchange_schema must be disabled when joint transaction enabled; malformed/stale transaction fails closed before mutation.",
+        "Shared runtime/config/checkpoint change requires 0.277.0, dedicated/focused regression and impact-required bounded FULL."
+      ],
+      "mechanism_admission": {
+        "mechanism_kind": "owner",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT",
+          "EVID-SUBJECT-HEREDITY-REPRODUCTION-CAPACITY-TRANSACTION-SEMANTICS-REVIEW"
+        ],
+        "existing_mechanisms_inadequate_reason": "Current local reciprocal genetic exchange is post-acceptance and requires two independently accepted births/two same-tick slots. Fresh 409 finds 1,319 cross local both-valid-candidate pairs but zero with >=2 free slots, so rank-only capacity cannot repair treatment formation. Existing GeneticParentagePlan represents ancestry but not acting-parent cost/capacity participation, and no current owner defines one-slot two-acting-parent reproduction with conserved ordinary per-child costs."
+      },
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
+        "engineering_version_from": "0.276.0",
+        "engineering_version_to_planned": "0.277.0",
+        "config_owner": "entities.reproduction_transaction_schema",
+        "default_schema": "independent-birth-v1",
+        "enabled_schema": "local-reciprocal-joint-birth-v1",
+        "default_off_exact_required": true,
+        "joint_event_slots": 1,
+        "joint_child_count": 1,
+        "joint_parent_weights": [
+          0.5,
+          0.5
+        ],
+        "joint_parent_fertility_debits": [
+          0.25,
+          0.25
+        ],
+        "full_ordinary_eligibility_required": true,
+        "capacity_unit": "birth-event",
+        "pairing_stage": "post-eligibility-pre-capacity",
+        "role_neutral_compatibility_carrier": true,
+        "transaction_sidecar_required": true,
+        "old_exchange_must_be_disabled_when_joint_enabled": true,
+        "deferred_queue": false,
+        "population_or_proposal_retuning": false,
+        "scientific_activation_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "full_validation_required": true,
+        "review_canonical_sha256": "6d3252ed997104555ff377a9b4229ef4c3062d4849746d8ae22d7760c55d53b1",
+        "review_file_sha256": "789f817560a29ccf7f60d9ea0e24392d97b05ccdd53137b90dcd1edaa3af6ad7"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ADMISSION-REVIEW",
+        "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending default-off engineering only; source-first review admits a one-slot joint reproduction transaction owner, not scientific activation or Selection.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

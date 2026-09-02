@@ -1,0 +1,210 @@
+{
+  "schema": "subjectevolution-heredity-joint-reproduction-transaction-admission-v1",
+  "evidence_class": "SOURCE_FIRST_MECHANISM_ADMISSION_REVIEW",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_sources_executed": 0,
+  "result_root_writes": 0,
+  "frozen_identity": {
+    "prior_review_file_sha256": "ad81e6994c47770760d3fcfa72baeac0a03cebdb133cd295daf8dd6c2f1e8525",
+    "prior_review_canonical_sha256": "8cca8c4f6b21fce999fc7498a547312d479a35534cd7d1e6ee26146ea7fe34aa",
+    "409_result_summary_file_sha256": "66a43ddd02afccd060257bead11064dbf69c440c021521474ebdcbe340b9dd09",
+    "409_assessment_file_sha256": "3ecf051f8e783db26a26ef76b7c0f0742fe8f659b03abd154bf1bcb3808235f1"
+  },
+  "problem": {
+    "cross_both_valid_candidate_pairs": 1319,
+    "cross_pairs_with_two_or_more_free_slots": 0,
+    "current_reciprocal_children_per_pair": 2,
+    "rank_only_repair_sufficient": false
+  },
+  "contribution_weighted_conservation": {
+    "weights": [
+      0.5,
+      0.5
+    ],
+    "eligibility_rule": "Both acting parents must independently satisfy the full ordinary reproduction energy requirement and fertility >=0.5 before pairing.",
+    "energy_debit_rule": "Each acting parent pays contribution_weight * its own ordinary reproduction_energy_cost.",
+    "fertility_debit_rule": "Each acting parent pays contribution_weight * ordinary 0.5 fertility debit, hence 0.25 each.",
+    "child_endowment_rule": "Contribution-weighted sum of each acting parent ordinary offspring_energy_endowment.",
+    "legacy_baseline": {
+      "ordinary_costs": [
+        1.399999976158142,
+        1.399999976158142
+      ],
+      "ordinary_requirements": [
+        2.799999952316284,
+        2.799999952316284
+      ],
+      "ordinary_endowments": [
+        0.6299999952316284,
+        0.6299999952316284
+      ],
+      "joint_parent_energy_debits": [
+        0.699999988079071,
+        0.699999988079071
+      ],
+      "joint_total_energy_debit": 1.399999976158142,
+      "joint_parent_fertility_debits": [
+        0.25,
+        0.25
+      ],
+      "joint_total_fertility_debit": 0.5,
+      "joint_child_endowment": 0.6299999952316284,
+      "genetic_credit_per_parent": [
+        0.5,
+        0.5
+      ],
+      "cost_per_genetic_credit": [
+        1.399999976158142,
+        1.399999976158142
+      ],
+      "ordinary_cost_per_genetic_credit": [
+        1.399999976158142,
+        1.399999976158142
+      ]
+    },
+    "fixed_conservative": {
+      "ordinary_costs": [
+        1.0,
+        1.0
+      ],
+      "ordinary_requirements": [
+        1.7999999523162842,
+        1.7999999523162842
+      ],
+      "ordinary_endowments": [
+        0.8999999761581421,
+        0.8999999761581421
+      ],
+      "joint_parent_energy_debits": [
+        0.5,
+        0.5
+      ],
+      "joint_total_energy_debit": 1.0,
+      "joint_parent_fertility_debits": [
+        0.25,
+        0.25
+      ],
+      "joint_total_fertility_debit": 0.5,
+      "joint_child_endowment": 0.8999999761581421,
+      "genetic_credit_per_parent": [
+        0.5,
+        0.5
+      ],
+      "cost_per_genetic_credit": [
+        1.0,
+        1.0
+      ],
+      "ordinary_cost_per_genetic_credit": [
+        1.0,
+        1.0
+      ]
+    },
+    "inherited_conservative_distinct_investment": {
+      "ordinary_costs": [
+        0.6000000238418579,
+        1.399999976158142
+      ],
+      "ordinary_requirements": [
+        1.4000000953674316,
+        2.200000047683716
+      ],
+      "ordinary_endowments": [
+        0.5,
+        1.2999999523162842
+      ],
+      "joint_parent_energy_debits": [
+        0.30000001192092896,
+        0.699999988079071
+      ],
+      "joint_total_energy_debit": 1.0,
+      "joint_parent_fertility_debits": [
+        0.25,
+        0.25
+      ],
+      "joint_total_fertility_debit": 0.5,
+      "joint_child_endowment": 0.8999999761581421,
+      "genetic_credit_per_parent": [
+        0.5,
+        0.5
+      ],
+      "cost_per_genetic_credit": [
+        0.6000000238418579,
+        1.399999976158142
+      ],
+      "ordinary_cost_per_genetic_credit": [
+        0.6000000238418579,
+        1.399999976158142
+      ]
+    },
+    "conserves_one_birth_total_fertility_debit": true,
+    "preserves_each_parent_cost_per_genetic_credit": true,
+    "conservative_total_debit_equals_one_event_overhead_plus_weighted_investment": true,
+    "passive_or_free_donor": false
+  },
+  "joint_transaction_contract": {
+    "config_owner": "entities.reproduction_transaction_schema",
+    "default_schema": "independent-birth-v1",
+    "enabled_schema": "local-reciprocal-joint-birth-v1",
+    "default_off_exact_required": true,
+    "pairing_stage": "after ordinary resource/fertility eligibility and before capacity acceptance",
+    "pairing_input": "valid final REPRODUCE candidates",
+    "locality": "existing periodic radius-1 cell geometry",
+    "pairing": "role-neutral stateless one-to-one hash-greedy",
+    "lineage_or_genotype_affects_pairing": false,
+    "capacity_unit": "birth event",
+    "singleton_event_slots": 1,
+    "joint_event_slots": 1,
+    "capacity_order": "Order-preserving contraction of ordinary stateless-random actor priority: singleton keeps its ordinary priority; a joint event uses the better/minimum ordinary priority of its two participants, removing only the later duplicate actor from the event list.",
+    "capacity_fairness_reason": "At low acceptance probability, a pair gets approximately two actor lottery chances but each participant receives only 0.5 genetic credit, preserving per-actor expected credit scale while each accepted event still consumes one physical slot.",
+    "accepted_joint_action_semantics": "Both acting REPRODUCE intents succeed together; rejected joint event marks both insufficient-capacity. No one-sided fallback/retry in the same tick.",
+    "genetic_parentage": "one birth request receives canonical 0.5/0.5 two-parent genetic parentage",
+    "transaction_sidecar_required": true,
+    "transaction_sidecar_role": "Separately binds acting intent rows/participants/contribution weights so explicit genetic parentage is never silently reinterpreted as cost participation.",
+    "compatibility_carrier": "Choose one participant by an independent role-neutral stateless pair hash; carrier owns only legacy single-parent compatibility fields.",
+    "placement": "Reuse exact existing parent-local offspring jitter from the compatibility carrier; no midpoint/new dispersal rule.",
+    "legacy_lineage_and_generation": "Follow compatibility carrier exactly; remain compatibility/descriptive, not complete ancestry.",
+    "child_endowment": "0.5/0.5 weighted ordinary parental endowment, independent of compatibility carrier.",
+    "commit_debit": "both acting participants contribution-weighted at successful birth commit",
+    "resolution_energy_cost": "record the same contribution-weighted debit on both successful intent rows for truthful feedback.",
+    "progress_accounting": "Keep births/legacy physical-carrier metrics distinct from accepted acting-parent participants; add/derive participant count rather than silently redefining lineage/physical-parent Selection metrics.",
+    "old_post_acceptance_exchange_compatibility": "Existing reproduction_genetic_exchange_schema semantics remain unchanged. Joint transaction enabled mode requires old post-acceptance exchange disabled to avoid double pairing."
+  },
+  "deferred_two_slot_comparison": {
+    "status": "HOLD_HIGHER_STATE_DEBT",
+    "preserves_old_two_child_two_debit_contract": true,
+    "required_new_owners": [
+      "cross-tick pending pair state",
+      "future slot reservation/priority",
+      "parent movement/death/eligibility staleness",
+      "debit timing/refund",
+      "checkpoint/clone/replay",
+      "single-parent fairness while slots are reserved"
+    ],
+    "reason_not_preferred": "The one-slot joint contract closes the observed hard-cap cardinality mismatch without cross-tick state and admits a source-derived cost/credit conservation rule; deferred reservation adds lifecycle/state debt without evidence that two-child semantics are required."
+  },
+  "mechanism_admission": {
+    "new_mechanism": true,
+    "mechanism_kind": "owner",
+    "unexplained_observation_evidence_ids": [
+      "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT",
+      "EVID-SUBJECT-HEREDITY-REPRODUCTION-CAPACITY-TRANSACTION-SEMANTICS-REVIEW"
+    ],
+    "existing_mechanisms_inadequate_reason": "The existing local reciprocal genetic-exchange producer runs only after independently accepted births and therefore structurally requires two same-tick physical slots. Fresh 409 actor-level evidence observes 1,319 cross local both-valid-candidate pairs but zero with >=2 free slots; rank-only capacity changes cannot create a second slot. No existing owner represents one-slot/two-acting-parent reproduction while conserving ordinary per-child cost/endowment/fertility and separating action participation from genetic parentage."
+  },
+  "decision": {
+    "classification": "ONE_SLOT_JOINT_RECIPROCAL_TRANSACTION_SOURCE_DERIVED_CONSERVATION_ADMITTED_DEFERRED_TWO_SLOT_HIGHER_STATE_DEBT",
+    "admit_default_off_joint_transaction_engineering": true,
+    "admit_deferred_queue_now": false,
+    "admit_population_or_proposal_retuning": false,
+    "admit_active_search": false,
+    "scientific_activation_authorized": false,
+    "selection_qualification": false,
+    "V7_authorized": false,
+    "engineering_version_planned": "0.277.0",
+    "full_validation_required": true,
+    "next_component": "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_TRANSACTION",
+    "claim_boundary": "Admission is architectural and default-off only. It does not prove joint reproduction improves fitness, does not activate it scientifically, and does not authorize Selection/V7."
+  },
+  "review_canonical_sha256": "6d3252ed997104555ff377a9b4229ef4c3062d4849746d8ae22d7760c55d53b1"
+}

@@ -5124,6 +5124,18 @@
         "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT"
       ],
       "next_p0": "REVIEW_RECIPROCAL_ONE_SLOT_VS_DEFERRED_TWO_SLOT_TRANSACTION_SEMANTICS"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ADMISSION-REVIEW",
+      "experiment_id": "REVIEW_RECIPROCAL_ONE_SLOT_VS_DEFERRED_TWO_SLOT_TRANSACTION_SEMANTICS",
+      "status": "ADMIT_DEFAULT_OFF_ONE_SLOT_JOINT_REPRODUCTION_TRANSACTION_ENGINEERING_ONLY",
+      "source_doc": "docs/迭代/v0.489_joint_reciprocal_reproduction_transaction_admission_source-first审查.md",
+      "decision": "Admit only a separate default-off one-slot local reciprocal joint reproduction transaction engineering unit. Source-derived 0.5/0.5 contribution weighting preserves one-child total ordinary energy/endowment/fertility and each parent cost-per-genetic-credit while both actors retain full ordinary eligibility. Keep acting participation distinct from genetic parentage, use event-level capacity and role-neutral compatibility carrier; defer two-slot queue and all scientific activation/Selection.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ADMISSION-REVIEW",
+        "EVID-SUBJECT-HEREDITY-REPRODUCTION-CAPACITY-TRANSACTION-SEMANTICS-REVIEW"
+      ],
+      "next_p0": "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_TRANSACTION"
     }
   ]
 }

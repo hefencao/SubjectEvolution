@@ -2338,8 +2338,8 @@
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "CURRENT_TWO_CHILD_RECIPROCAL_TRANSACTION_SLOT_CARDINALITY_CONFLICT_JOINT_VS_DEFERRED_SEMANTICS_OPEN",
-          "statement": "Fresh 409 actor-level raw and zero-Simulation source review show the current reciprocal bridge is blocked beyond ranking: all 1,319 cross local both-valid-candidate pairs occur with at most one free slot, while the admitted bridge requires two independently accepted births/two children/two ordinary debits. Pair-aware ordering alone is insufficient. The open owner is now general reciprocal transaction semantics: one-slot joint reproduction versus deferred two-slot state, including cost/credit/physical ownership.",
+          "status": "ONE_SLOT_JOINT_REPRODUCTION_TRANSACTION_OWNER_ENGINEERING_ADMITTED_DEFAULT_OFF",
+          "statement": "Fresh 409 plus capacity/transaction source review identify a general owner gap: hard-cap populations provide at most one slot for observed cross valid-candidate pairs, while the old reciprocal bridge requires two independent births. A one-slot/two-acting-parent transaction now has a source-derived contribution-weighted cost/endowment/fertility conservation contract and is admitted for default-off engineering only; scientific activation remains open.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2403,10 +2403,11 @@
             "EVID-SUBJECT-HEREDITY-TRANSPORT-FUNNEL-CAPACITY-COOCCURRENCE-REVIEW",
             "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-PREREGISTRATION",
             "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT",
-            "EVID-SUBJECT-HEREDITY-REPRODUCTION-CAPACITY-TRANSACTION-SEMANTICS-REVIEW"
+            "EVID-SUBJECT-HEREDITY-REPRODUCTION-CAPACITY-TRANSACTION-SEMANTICS-REVIEW",
+            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ADMISSION-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_RECIPROCAL_ONE_SLOT_VS_DEFERRED_TWO_SLOT_TRANSACTION_SEMANTICS"
+            "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_TRANSACTION"
           ]
         },
         {
@@ -2454,8 +2455,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_LEVERAGE_UNIDENTIFIABLE_PENDING_RECIPROCAL_TRANSACTION_SEMANTICS",
-          "statement": "Selection leverage remains unidentifiable because the current two-child reciprocal bridge cannot form cross-branch treatment under observed hard-cap slot cardinality. This is not a weak-selection result. Selection remains HOLD until a general reciprocal transaction model is independently admitted and produces identifiable treatment.",
+          "status": "SELECTION_LEVERAGE_UNIDENTIFIABLE_PENDING_JOINT_TRANSACTION_ENGINEERING_AND_ACTIVATION",
+          "statement": "Selection leverage remains unidentifiable. A default-off joint reproduction transaction owner is now engineering-admitted to repair treatment-formation geometry, but no joint runtime or scientific activation evidence exists yet. Selection/V7 remain HOLD.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2511,10 +2512,11 @@
             "EVID-SUBJECT-HEREDITY-TRANSPORT-FUNNEL-CAPACITY-COOCCURRENCE-REVIEW",
             "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-PREREGISTRATION",
             "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT",
-            "EVID-SUBJECT-HEREDITY-REPRODUCTION-CAPACITY-TRANSACTION-SEMANTICS-REVIEW"
+            "EVID-SUBJECT-HEREDITY-REPRODUCTION-CAPACITY-TRANSACTION-SEMANTICS-REVIEW",
+            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ADMISSION-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_RECIPROCAL_ONE_SLOT_VS_DEFERRED_TWO_SLOT_TRANSACTION_SEMANTICS"
+            "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_TRANSACTION"
           ]
         },
         {
@@ -2564,7 +2566,7 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_RECIPROCAL_ONE_SLOT_VS_DEFERRED_TWO_SLOT_TRANSACTION_SEMANTICS"
+        "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_TRANSACTION"
       ],
       "note": "Fresh 409 directly localizes cross-branch co-occurrence loss to production capacity acceptance; zero-Simulation semantics review next."
     },
@@ -5911,7 +5913,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_RECIPROCAL_ONE_SLOT_VS_DEFERRED_TWO_SLOT_TRANSACTION_SEMANTICS"
+    "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_TRANSACTION"
   ],
-  "note": "Fresh 409 plus zero-Simulation capacity semantics review show 0/1,319 cross both-valid-candidate pairs have >=2 free slots. Current reciprocal bridge requires two independently accepted births, so pair-aware ranking alone is insufficient. Next P0 only reviews one-slot joint vs deferred two-slot transaction cost/credit/physical ownership; no implementation or ecology rescue. Selection/V7 HOLD; knowledge propagation remains independently high priority."
+  "note": "Zero-Simulation joint-vs-deferred transaction review admits only a default-off one-slot/two-acting-parent joint reproduction owner. 0.5/0.5 contribution-weighted ordinary energy/fertility/endowment conserves one-child cost/credit while both actors retain full eligibility; deferred two-slot queue remains HOLD. Next P0 engineering 0.277.0/FULL only; scientific activation and Selection/V7 remain HOLD. Knowledge propagation remains independently high priority."
 }

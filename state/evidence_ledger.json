@@ -13138,6 +13138,55 @@
         "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT"
       ],
       "claim_boundary": "Fresh 409 plus production source prove rank-only pair-aware capacity is insufficient under current two-child reciprocal semantics because observed cross candidate pairs never have two free slots. This does not choose one-child joint reproduction or a deferred queue, and authorizes no runtime/ecology/Selection change."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ADMISSION-REVIEW",
+      "experiment_id": "REVIEW_RECIPROCAL_ONE_SLOT_VS_DEFERRED_TWO_SLOT_TRANSACTION_SEMANTICS",
+      "evidence_class": "SOURCE_FIRST_MECHANISM_ADMISSION_REVIEW",
+      "status": "ONE_SLOT_JOINT_RECIPROCAL_TRANSACTION_SOURCE_DERIVED_CONSERVATION_ADMITTED_DEFERRED_TWO_SLOT_HIGHER_STATE_DEBT",
+      "source_doc": "docs/迭代/v0.489_joint_reciprocal_reproduction_transaction_admission_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "joint_engineering_admitted": true,
+        "mechanism_kind": "owner",
+        "joint_event_slots": 1,
+        "joint_child_count": 1,
+        "joint_parent_weights": [
+          0.5,
+          0.5
+        ],
+        "joint_parent_fertility_debits": [
+          0.25,
+          0.25
+        ],
+        "full_ordinary_eligibility_required": true,
+        "legacy_joint_total_energy_debit": 1.399999976158142,
+        "legacy_joint_child_endowment": 0.6299999952316284,
+        "contribution_weighted_cost_per_genetic_credit_preserved": true,
+        "transaction_sidecar_required": true,
+        "compatibility_carrier_role_neutral": true,
+        "deferred_two_slot_queue_admitted": false,
+        "scientific_activation_authorized": false,
+        "review_canonical_sha256": "6d3252ed997104555ff377a9b4229ef4c3062d4849746d8ae22d7760c55d53b1",
+        "review_file_sha256": "789f817560a29ccf7f60d9ea0e24392d97b05ccdd53137b90dcd1edaa3af6ad7",
+        "next_engineering": "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_TRANSACTION",
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.489_joint_reciprocal_reproduction_transaction_admission_source-first审查.md",
+        "studies/heredity_joint_reproduction_transaction_admission_v1/README.md",
+        "studies/heredity_joint_reproduction_transaction_admission_v1/run_review.py",
+        "studies/heredity_joint_reproduction_transaction_admission_v1/test_contract.py",
+        "studies/heredity_joint_reproduction_transaction_admission_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-REPRODUCTION-CAPACITY-TRANSACTION-SEMANTICS-REVIEW",
+        "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT"
+      ],
+      "claim_boundary": "Admission is default-off engineering only. It does not activate joint reproduction scientifically, does not authorize queue/population/proposal/search/ecology changes, and does not qualify Selection/V7."
     }
   ]
 }
