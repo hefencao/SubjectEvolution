@@ -12384,7 +12384,7 @@
         "reproduction_capacity_functional_physiology_parent_diff_count": 0,
         "body_recombinant_changed_loci_across_16_children_min": 15,
         "body_recombinant_changed_loci_across_16_children_max": 21,
-        "subject_vm_structural_width_per_parent": 496,
+        "subject_vm_structural_width_per_parent": 608,
         "subject_vm_parent_structural_diff_total": 0,
         "subject_vm_child_structural_diff_nonzero_assignment_count": 0,
         "founder_attributed_post_landmark_birth_source_count": 3,
@@ -12394,7 +12394,8 @@
         "rerun_406_panel": false,
         "selection_qualification": false,
         "V7_authorized": false,
-        "next_component": "REVIEW_HERITABLE_DIVERSITY_GENERATION_AND_LOCAL_MIXING_SOURCE_FIRST"
+        "next_component": "REVIEW_HERITABLE_DIVERSITY_GENERATION_AND_LOCAL_MIXING_SOURCE_FIRST",
+        "subject_vm_structural_width_machine_transcription_corrected_by": "v0.482; canonical v0.481 review.json already records 608"
       },
       "artifacts": [
         "docs/迭代/v0.481_local_reciprocal_treatment_expression_descendant_leverage_source-first审查.md",
@@ -12409,6 +12410,106 @@
         "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-PRODUCER-ENGINEERING"
       ],
       "claim_boundary": "Zero-Simulation existing-raw/source review. It identifies very low heritable treatment contrast in observed local reciprocal pairs and leaves descendant selection leverage unresolved. It does not establish a general negative recombination effect, authorize rerun/ecology/radius/mutation/donor/mate changes, qualify Selection/V7, or alter knowledge propagation."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-DIVERSITY-GENERATION-LOCAL-MIXING-REVIEW",
+      "experiment_id": "REVIEW_HERITABLE_DIVERSITY_GENERATION_AND_LOCAL_MIXING_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "GLOBAL_STANDING_HERITABLE_DIVERSITY_PRESENT_OBSERVED_RECIPROCAL_NEIGHBORHOODS_CONTRAST_STARVED_ACCEPTED_MIXING_SUPPLY_UNRESOLVED",
+      "source_doc": "docs/迭代/v0.482_heritable_diversity_generation_local_mixing_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "30c5ac3fb1ed5242cd79dab62c02081e2a9d794f9c5f84b38501a5f84babda68",
+        "review_file_sha256": "f3d16a3cd511b0baa90b3a08646fd298e4be34868eb89bb6157dbe7b7eb921f8",
+        "exposed_source_count": 8,
+        "canonical_subject_vm_structural_width": 608,
+        "v0481_canonical_review_structural_width": 608,
+        "v0481_496_summary_was_machine_narrative_transcription_error": true,
+        "descriptive_living_lineage_counts": [
+          23,
+          23,
+          23,
+          24,
+          23,
+          24,
+          23,
+          23
+        ],
+        "cross_lineage_living_pair_count_descriptive": 9247,
+        "cross_lineage_body_diff_distribution_descriptive": {
+          "min": 136,
+          "median": 136.0,
+          "max": 136
+        },
+        "cross_lineage_subject_vm_structural_diff_distribution_descriptive": {
+          "min": 83,
+          "q25": 148.0,
+          "median": 172.0,
+          "q75": 193.0,
+          "max": 246
+        },
+        "same_lineage_living_pair_count_descriptive": 385,
+        "same_lineage_body_diff_median_descriptive": 2.0,
+        "same_lineage_subject_vm_structural_diff_max_descriptive": 0,
+        "observed_body_diff_loci": [
+          2,
+          2,
+          3,
+          3,
+          2,
+          2,
+          1,
+          3
+        ],
+        "observed_subject_vm_structural_diff": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "local_cross_lineage_living_pair_count_across_tick_start_checkpoints_descriptive": 12,
+        "observed_parent_endpoint_cross_lineage_radius1_neighbors_total_descriptive": 0,
+        "nearest_cross_lineage_cell_distance_min_by_observed_pair_descriptive": [
+          2,
+          2,
+          4,
+          5,
+          6,
+          9,
+          5,
+          5
+        ],
+        "cell_width": 4.0,
+        "offspring_position_jitter_std_per_axis": 0.35,
+        "standing_subject_vm_variation_owner": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py::randomize_graph_structure",
+        "standing_subject_vm_variation_study_bootstrap_not_production_initializer": true,
+        "subject_vm_birth_structural_evolution_owners_enabled": false,
+        "primary_classification": "GLOBAL_STANDING_HERITABLE_DIVERSITY_PRESENT_OBSERVED_RECIPROCAL_NEIGHBORHOODS_CONTRAST_STARVED_ACCEPTED_MIXING_SUPPLY_UNRESOLVED",
+        "next_component": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT",
+        "rerun_406_panel": false,
+        "runtime_or_ecology_change_admitted": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.482_heritable_diversity_generation_local_mixing_source-first审查.md",
+        "studies/heredity_diversity_generation_local_mixing_review_v1/README.md",
+        "studies/heredity_diversity_generation_local_mixing_review_v1/run_review.py",
+        "studies/heredity_diversity_generation_local_mixing_review_v1/review.json",
+        "studies/heredity_diversity_generation_local_mixing_review_v1/test_contract.py",
+        "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-RECIPROCAL-TREATMENT-DESCENDANT-LEVERAGE-REVIEW",
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT"
+      ],
+      "claim_boundary": "Zero-Simulation frozen-checkpoint/source review. It establishes abundant standing heritable diversity in the natural scientific baseline and strong local contrast starvation around the eight observed reciprocal neighborhoods, while leaving prospective accepted-reproduction contrast supply unresolved. It does not establish production diversity generation, authorize mutation/ecology/donor/search/preference/dispersal/latent ownership changes, or qualify Selection/V7."
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_LOCAL_RECIPROCAL_RECOMBINATION_TREATMENT_EXPRESSION_DESCENDANT_LEVERAGE_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_HERITABLE_DIVERSITY_GENERATION_AND_LOCAL_MIXING_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_HERITABLE_DIVERSITY_GENERATION_AND_LOCAL_MIXING_SOURCE_FIRST"
+    "PREREGISTER_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT"
   ],
   "experiments": [
     {
@@ -28771,12 +28771,12 @@
     {
       "id": "REVIEW_HERITABLE_DIVERSITY_GENERATION_AND_LOCAL_MIXING_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIM_HERITABLE_DIVERSITY_GENERATION_LOCAL_MIXING_REVIEW",
+      "status": "COMPLETE_GLOBAL_STANDING_DIVERSITY_PRESENT_OBSERVED_RECIPROCAL_NEIGHBORHOODS_MIXING_STARVED_FRESH_CONTRAST_SUPPLY_PREREG_NEXT",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Compare endogenous heritable variation generation, cross-branch local mixing/dispersal, and genome/development ownership as general causes of reciprocal treatment-contrast starvation before admitting any new exchange/mutation/ecology mechanism or another fitness panel.",
       "parent_experiment_id": "REVIEW_LOCAL_RECIPROCAL_RECOMBINATION_TREATMENT_EXPRESSION_DESCENDANT_LEVERAGE_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.481_local_reciprocal_treatment_expression_descendant_leverage_source-first审查.md",
+      "source_doc": "docs/迭代/v0.482_heritable_diversity_generation_local_mixing_source-first审查.md",
       "stop_conditions": [
         "Run zero new Simulation/world steps and do not rerun or reassess 406xxx.",
         "Treat direct BODY/SubjectVM heritable-difference measurements as primary; legacy lineage is descriptive only.",
@@ -28793,14 +28793,71 @@
         "runtime_changes": 0,
         "existing_raw_and_source_only": true,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "review_path": "studies/heredity_diversity_generation_local_mixing_review_v1/review.json",
+        "review_canonical_sha256": "30c5ac3fb1ed5242cd79dab62c02081e2a9d794f9c5f84b38501a5f84babda68",
+        "review_file_sha256": "f3d16a3cd511b0baa90b3a08646fd298e4be34868eb89bb6157dbe7b7eb921f8",
+        "canonical_subject_vm_structural_width": 608,
+        "cross_lineage_living_pair_count_descriptive": 9247,
+        "cross_lineage_body_diff_median_descriptive": 136.0,
+        "cross_lineage_subject_vm_structural_diff_median_descriptive": 172.0,
+        "same_lineage_living_pair_count_descriptive": 385,
+        "same_lineage_subject_vm_structural_diff_max_descriptive": 0,
+        "local_cross_lineage_living_pair_count_across_exposed_tick_start_checkpoints_descriptive": 12,
+        "observed_parent_endpoint_cross_lineage_radius1_neighbors_total_descriptive": 0,
+        "standing_subject_vm_variation_owner": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py::randomize_graph_structure",
+        "production_subject_vm_initialize_randomizes_topology": false,
+        "next_protocol_runtime_or_ecology_change": false
       },
       "evidence_ids": [
         "EVID-SUBJECT-HEREDITY-RECIPROCAL-TREATMENT-DESCENDANT-LEVERAGE-REVIEW",
-        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-V2-RESULT"
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-V2-RESULT",
+        "EVID-SUBJECT-HEREDITY-DIVERSITY-GENERATION-LOCAL-MIXING-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first diversity-generation/local-mixing review; no mechanism choice is admitted yet.",
+      "result_summary": "Zero-Simulation frozen-checkpoint/source review separates variation generation from mixing. The natural scientific baseline has abundant outcome-independent founder standing variation (cross-lineage BODY 136/136; SubjectVM median 172/608), while observed reciprocal parents remain BODY 1-3/136 and SubjectVM 0/608 with zero descriptive cross-lineage radius-1 neighbors at all 16 endpoints. Standing SubjectVM diversity is study-bootstrap-owned, not production initialization/birth mutation. Do not rescue with mutation/ecology/donor/search/preference/dispersal/latent ownership; first preregister a fresh unchanged-baseline direct heritable-contrast supply audit.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT"
+      ]
+    },
+    {
+      "id": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_FRESH_UNCHANGED_BASELINE_HERITABLE_CONTRAST_SUPPLY_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze a fresh outcome-independent observer-only audit of direct BODY genotype and full SubjectVM structural contrast among canonical local reciprocal accepted-reproduction pairs under the unchanged natural scientific baseline, before any mutation/ecology/dispersal/mate mechanism change.",
+      "parent_experiment_id": "REVIEW_HERITABLE_DIVERSITY_GENERATION_AND_LOCAL_MIXING_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.482_heritable_diversity_generation_local_mixing_source-first审查.md",
+      "stop_conditions": [
+        "Freeze fresh outcome-independent sources before any world execution and do not reuse/reassess the 406xxx ancestry panel.",
+        "Preserve natural baseline runtime, world geometry, density, movement, birth placement, local pairing radius and ordinary reproduction exactly.",
+        "Use the production local reciprocal pairing transform observer-only; do not enable recombinant fitness treatment in this supply audit.",
+        "Primary metrics are direct BODY genotype differing-locus count and full SubjectVM structural differing-element count on canonical accepted reciprocal pairs.",
+        "Legacy lineage is descriptive sidecar only and cannot affect pair eligibility or primary classification.",
+        "No posthoc adequacy threshold, source replacement, window extension, run-until-k, density/radius rescue or mate preference.",
+        "Do not claim fitness effect, Selection or V7 from a supply result."
+      ],
+      "protocol": {
+        "preregistration_only_current_unit": true,
+        "fresh_panel_not_yet_frozen": true,
+        "runtime_changes": 0,
+        "ecology_changes": 0,
+        "observer_only_pairing": true,
+        "direct_body_genotype_contrast_primary": true,
+        "direct_subject_vm_structural_contrast_primary": true,
+        "legacy_lineage_descriptive_only": true,
+        "posthoc_adequacy_threshold": false,
+        "fitness_effect_test": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-DIVERSITY-GENERATION-LOCAL-MIXING-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending independent preregistration; no fresh world has been executed and no source panel is frozen by the diversity/mixing review itself.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

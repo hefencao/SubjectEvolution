@@ -5003,6 +5003,18 @@
         "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-V2-RESULT"
       ],
       "next_p0": "REVIEW_HERITABLE_DIVERSITY_GENERATION_AND_LOCAL_MIXING_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-DIVERSITY-GENERATION-LOCAL-MIXING-REVIEW",
+      "experiment_id": "REVIEW_HERITABLE_DIVERSITY_GENERATION_AND_LOCAL_MIXING_SOURCE_FIRST",
+      "status": "ACCEPT_GLOBAL_STANDING_DIVERSITY_LOCAL_OBSERVED_MIXING_STARVATION_FRESH_DIRECT_CONTRAST_SUPPLY_PREREG_NEXT",
+      "source_doc": "docs/迭代/v0.482_heritable_diversity_generation_local_mixing_source-first审查.md",
+      "decision": "Accept the separation between global variation and local mixing. The formal natural baseline has abundant outcome-independent founder standing variation, but the eight observed reciprocal neighborhoods are near-clonal and have no descriptive cross-lineage living neighbor within pairing radius at either parent endpoint. Do not infer that global diversity is absent or that higher mutation/latent ownership is the first fix. Do not tune radius/density, add donor/search/preference or dispersal from the null ancestry result. Next freeze a fresh unchanged-baseline observer-only audit measuring direct BODY genotype and full SubjectVM structural contrast on canonical local reciprocal accepted-reproduction pairs; lineage is descriptive only. Selection/V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-DIVERSITY-GENERATION-LOCAL-MIXING-REVIEW",
+        "EVID-SUBJECT-HEREDITY-RECIPROCAL-TREATMENT-DESCENDANT-LEVERAGE-REVIEW"
+      ],
+      "next_p0": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT"
     }
   ]
 }

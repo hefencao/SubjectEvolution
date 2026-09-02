@@ -251,9 +251,15 @@ frozen ordinary-world opportunity audit 已排除 primary reciprocal supply 的�
 
 因此 natural genetic exchange 的下一 prerequisite 不再是“再证明 pair 非零”，而是 **pair 内必须存在可交换、可遗传、可表达的 variation，并且不同 heritable branches 要能在不引入 designer mate semantics 的条件下自然混合**。同一 legacy lineage 只可作描述，不能直接升级成 kin-avoidance eligibility。提高 mutation、扩大 locality/density、global/passive donor、active search、offspring dispersal或 genetic-distance preference 都属于不同机制/成本域，必须 source-first 比较后独立准入。Selection effect 在 treatment contrast 足够前不可由 null ancestry panel单独识别。
 
+### 10.6 standing-variation provisioning 与 local mixing 必须独立审计
+
+当 scientific baseline 通过 outcome-independent founder bootstrap 提供 standing structural variation 时，**该 variation 的存在只证明该 baseline 有可用全局 variation，不等价于 production initializer 或 birth mutation 已具备同等 de-novo diversity-generation capability**。反过来，若全局 standing variation 丰富但 reciprocal accepted-reproduction neighborhood 仍高度同质，则首先应独立量化 existing mechanism 的 direct heritable-contrast / mixing supply，而不是结果后提高 mutation 或改 encounter ecology。
+
+该 supply audit 应优先读取直接遗传量（例如 BODY genotype loci 与完整 SubjectVM structural heredity surface），legacy lineage 只能作描述性 sidecar；不得把 lineage avoidance、genetic-distance preference、global donor 或 active search 偷渡为观测器。若 unchanged baseline 的 direct contrast supply 确认不足，offspring/adult dispersal、radius/density/geometry、mutation/development 与 mate-search/preference 仍是不同机制/成本域，必须分别 source-first admission。
+
 ## 11. 当前治理状态
 
-- Genome / developmental ownership：整体仍为 **ARCHITECTURE HYPOTHESIS / NOT IMPLEMENTED**；其中 same-config fixed-locus two-parent recombination bridge、sparse mixed single-parent/two-parent Birth ABI、即时 parentage与bounded birth-event ancestry已完成default-off shared-runtime FULL。frozen ordinary-world audit观察到primary local reciprocal opportunity非零但supply scale只作sparse描述；default-off post-resolver/pre-allocation reciprocal producer现为**engineering FULL validated / canonical production仍 disabled**；首次 checksum-bound scientific activation 已完成：common exposure support 达门但 positive descendant-ancestry direction未资格；后续 frozen-raw review 定位到 pair 内 heritable contrast 极低，所以下一步转向 diversity generation / local mixing source-first review，默认production仍是single-parent；
+- Genome / developmental ownership：整体仍为 **ARCHITECTURE HYPOTHESIS / NOT IMPLEMENTED**；其中 same-config fixed-locus two-parent recombination bridge、sparse mixed single-parent/two-parent Birth ABI、即时 parentage与bounded birth-event ancestry已完成default-off shared-runtime FULL。scientific baseline 可由 outcome-independent founder bootstrap 提供大量 standing structural variation，但这不等价于 production endogenous diversity generation；现有 direct review 已把主要未决面收敛到 reciprocal accepted-reproduction neighborhood 的 heritable-contrast / mixing supply。下一步只准入 unchanged-baseline observer-only supply preregistration，mutation、locality/density、donor/search/preference、dispersal与latent ownership仍需分别独立准入；默认production仍是single-parent；
 - birth-time latent ownership：只进入长期 graph architecture 对齐，**尚未 mechanism-admitted**；
 - fully dynamic lifetime ownership：在 graph alignment 中保留完整长期设计，**当前明确不实现**；
 - Selection 的近期 scientific next action 只由 active machine state 与 fresh evidence 决定；本架构文件不能替代实验准入、结果或下一实验决策。

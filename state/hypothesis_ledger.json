@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_HERITABLE_DIVERSITY_GENERATION_LOCAL_MIXING_REVIEW_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_PREREGISTRATION_NEXT_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2338,8 +2338,8 @@
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "RECIPROCAL_PAIRING_OWNER_CLOSED_HERITABLE_DIVERSITY_MIXING_OWNER_BOTTLENECK_NEXT",
-          "statement": "Pairing/Birth/ancestry owners are no longer the immediate blocker. Frozen-raw treatment review shows observed reciprocal parents carry almost no distinct heritable payload: BODY differs only in 1-3 strategy loci per pair and SubjectVM heritable structures are exact-identical. The owner-level question shifts to how endogenous heritable variation is generated and how distinct heritable branches mix locally, including whether fixed-locus/development ownership freezes structural diversity at founder/config level.",
+          "status": "GLOBAL_STANDING_DIVERSITY_PRESENT_LOCAL_MIXING_SUPPLY_UNRESOLVED_PREREG_NEXT",
+          "statement": "The natural scientific baseline already contains broad outcome-independent founder standing BODY/SubjectVM diversity, so global variation absence is not the immediate blocker in that baseline. Observed reciprocal parents remain near-clonal and spatially isolated from descriptive cross-lineage variants. The owner question is now prospective accepted-reproduction heritable-contrast/mixing supply under unchanged ecology; production endogenous diversity generation and latent ownership remain separate architecture questions, not admitted fixes.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2393,10 +2393,11 @@
             "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-REPLAY-IDENTITY-PREFLIGHT",
             "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-V2-PREREGISTRATION",
             "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-V2-RESULT",
-            "EVID-SUBJECT-HEREDITY-RECIPROCAL-TREATMENT-DESCENDANT-LEVERAGE-REVIEW"
+            "EVID-SUBJECT-HEREDITY-RECIPROCAL-TREATMENT-DESCENDANT-LEVERAGE-REVIEW",
+            "EVID-SUBJECT-HEREDITY-DIVERSITY-GENERATION-LOCAL-MIXING-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_HERITABLE_DIVERSITY_GENERATION_AND_LOCAL_MIXING_SOURCE_FIRST"
+            "PREREGISTER_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT"
           ]
         },
         {
@@ -2444,8 +2445,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "RECIPROCAL_SELECTION_LEVERAGE_UNIDENTIFIABLE_UNDER_TREATMENT_CONTRAST_STARVATION",
-          "statement": "The reciprocal ancestry panel cannot identify downstream selection leverage because treatment contrast is nearly absent upstream. Three exposed sources do show founder-attributed descendant births, so leverage is not universally zero, but a null enabled-minus-disabled outcome under structurally identical/near-clonal parents is not evidence that selection pressure itself is weak. Reassess only after diversity/mixing is source-first resolved.",
+          "status": "SELECTION_LEVERAGE_UNIDENTIFIABLE_UNTIL_DIRECT_ACCEPTED_PAIR_CONTRAST_SUPPLY_IS_RESOLVED",
+          "statement": "Selection leverage remains unidentifiable because the observed reciprocal treatment neighborhoods are near-clonal. Global standing variation exists elsewhere, so the immediate prerequisite is to quantify whether canonical accepted reciprocal pairs in a fresh unchanged baseline actually contain direct heritable contrast. Do not reinterpret the prior null ancestry effect as weak selection before that supply is resolved.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2491,10 +2492,11 @@
             "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-REPLAY-IDENTITY-PREFLIGHT",
             "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-V2-PREREGISTRATION",
             "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-V2-RESULT",
-            "EVID-SUBJECT-HEREDITY-RECIPROCAL-TREATMENT-DESCENDANT-LEVERAGE-REVIEW"
+            "EVID-SUBJECT-HEREDITY-RECIPROCAL-TREATMENT-DESCENDANT-LEVERAGE-REVIEW",
+            "EVID-SUBJECT-HEREDITY-DIVERSITY-GENERATION-LOCAL-MIXING-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_HERITABLE_DIVERSITY_GENERATION_AND_LOCAL_MIXING_SOURCE_FIRST"
+            "PREREGISTER_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT"
           ]
         },
         {
@@ -2544,9 +2546,9 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_HERITABLE_DIVERSITY_GENERATION_AND_LOCAL_MIXING_SOURCE_FIRST"
+        "PREREGISTER_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT"
       ],
-      "note": "V2 reciprocal ancestry/fitness execution met common-exposure support exactly (8/32) but qualified no positive descendant-ancestry direction: 0/8 positive, median 0, one -0.5. Next is zero-Simulation existing-raw review of treatment expression versus descendant leverage; no result-first rescue and Selection/V7 remain HOLD."
+      "note": "Zero-Simulation diversity/mixing review finds broad standing variation globally but near-clonal observed reciprocal neighborhoods. The next P0 is a fresh unchanged-baseline observer-only direct heritable-contrast supply preregistration; no mutation/ecology/donor/search/preference/dispersal/latent-owner rescue. Selection/V7 remain HOLD; knowledge propagation remains independently high priority."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -5891,7 +5893,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_HERITABLE_DIVERSITY_GENERATION_AND_LOCAL_MIXING_SOURCE_FIRST"
+    "PREREGISTER_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT"
   ],
-  "note": "Reciprocal pairing supply is supported, but frozen-raw treatment review finds severe heritable contrast starvation: observed BODY parents differ only in a few strategy loci and SubjectVM heritable structures are exact-identical. Next is zero-Simulation review of endogenous diversity generation, local cross-branch mixing/dispersal and genome/development ownership. Do not rerun 406xxx or result-first tune radius/density/mutation/donor/mate semantics. Selection/V7 remain HOLD; knowledge propagation remains independently high priority."
+  "note": "Zero-Simulation diversity/mixing review finds broad standing variation globally but near-clonal observed reciprocal neighborhoods. The next P0 is a fresh unchanged-baseline observer-only direct heritable-contrast supply preregistration; no mutation/ecology/donor/search/preference/dispersal/latent-owner rescue. Selection/V7 remain HOLD; knowledge propagation remains independently high priority."
 }

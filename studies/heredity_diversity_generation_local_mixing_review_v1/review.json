@@ -1,0 +1,505 @@
+{
+  "schema": "subjectevolution-heritable-diversity-generation-local-mixing-source-review-v1",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_sources_executed": 0,
+  "result_root_writes": 0,
+  "legacy_lineage_role": "DESCRIPTIVE_ONLY_NOT_GENETIC_ANCESTRY_OR_MATING_ELIGIBILITY",
+  "source_audit": {
+    "studies/heredity_local_reciprocal_pairing_ancestry_fitness_v2/run_panel.py": {
+      "sha256": "d90a26860ae52c85a79e2867e8f65e09fae656743934aa858cfd26d000a1da85",
+      "required_token_count": 2,
+      "missing_tokens": []
+    },
+    "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py": {
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20",
+      "required_token_count": 3,
+      "missing_tokens": []
+    },
+    "src/se/subject_vm/runtime.py": {
+      "sha256": "159d6c5813fdcbb40327d2e5d72fc6820f263a0a8a2014ad0f29f669552d2777",
+      "required_token_count": 2,
+      "missing_tokens": []
+    },
+    "src/se/subject_vm/storage.py": {
+      "sha256": "1f7d720e3f319febe3b643beb89eb690386dff55aa8f8dc8ee0f583b8d4f8dda",
+      "required_token_count": 2,
+      "missing_tokens": []
+    },
+    "src/se/subject_vm/lifecycle.py": {
+      "sha256": "4482abf3864ce7656363f44610bae6dcb34fdb9e18d00dc84dfcd3c6ea29872f",
+      "required_token_count": 3,
+      "missing_tokens": []
+    },
+    "src/se/runtime/state.py": {
+      "sha256": "23ff0c1e3b689760923a413f9c3f5b5d181a0f327b449b8b55f8097422756898",
+      "required_token_count": 2,
+      "missing_tokens": []
+    },
+    "src/se/runtime/sim.py": {
+      "sha256": "acf3247a23cbf5eb3527de2e50174eaa5c5313ebb16f18cf15c848c0c66da5a7",
+      "required_token_count": 2,
+      "missing_tokens": []
+    },
+    "src/se/env/spatial.py": {
+      "sha256": "e68c38d2fd727a6f918c5c38a378f2f74513e0492cf2912aac7b05f2d383ab20",
+      "required_token_count": 2,
+      "missing_tokens": []
+    },
+    "src/se/runtime/reproduction_pairing.py": {
+      "sha256": "39cba65a0be1998979b74062b765be8f89ee52695d77363c365e73f255f538b0",
+      "required_token_count": 2,
+      "missing_tokens": []
+    }
+  },
+  "frozen_identity": {
+    "v2_target_file_sha256": "4307f5788308897ba68eedd9311823f181b2a14caf4765a37397d9c300146a06",
+    "v2_execution_file_sha256": "b4d5c277a6bf548fefaaa5e2082864dfcd5eb944e91168a675782a53c6151a4e",
+    "v2_assessment_file_sha256": "9addb3c0c925e628f9f2504f5986b8951390fa810865fc0c0fffc78a7269816b",
+    "v2_artifact_manifest_file_sha256": "97e6f86ec4465909ab1d27f5686fc8fece536f8c2d4967bb6aebb2a9e9683436",
+    "v2_result_summary_file_sha256": "0b3a51902538dc60b9c2d2a4f65719f7ac8b6016a50783eefb260a83a7a3ae1b",
+    "v2_assessment_canonical_sha256": "307faa8cb9cf7697eed7af7517261615c3fbc23c791da863d17d66843496b55c",
+    "v0481_review_file_sha256": "a69779f6d7b26aab8760eb3263d29cbbbc4ebb5393e1c4f459f153c6cbe2b46c",
+    "v0481_review_canonical_sha256": "13d5d5856bbffc55a4cc3ec8f855e522431a91801ce428910ed202ab9d1d14a4",
+    "v0471_opportunity_summary_file_sha256": "f5c14cb30692dcbfc64498fc8b2a2fb58b82beb19505303026fa2ac1a1e87b3e"
+  },
+  "variation_ownership": {
+    "scientific_baseline_subject_vm_standing_variation_owner": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py::randomize_graph_structure",
+    "standing_variation_installed_after_simulation_initialization": true,
+    "standing_variation_outcome_independent_generic_graph_bootstrap": true,
+    "production_subject_vm_initialize_randomizes_topology": false,
+    "subject_vm_structural_inheritance_on_birth": true,
+    "frozen_birth_evolution_config": {
+      "body": {
+        "policy_mutation_probability": 0.01,
+        "policy_mutation_std": 0.08,
+        "differentiation_enabled": false,
+        "differentiation_mutation_probability": 0.02,
+        "functional_modules_enabled": false,
+        "functional_module_mutation_probability": 0.03,
+        "physiology_enabled": false,
+        "physiology_gene_mutation_probability": 0.0
+      },
+      "subject_vm": {
+        "topology_evolution": {
+          "enabled": false,
+          "schema": "disabled",
+          "mutation_probability": 0.0
+        },
+        "recall_structure_evolution": {
+          "enabled": false,
+          "schema": "disabled",
+          "mutation_probability": 0.0
+        },
+        "feedback_ingress_evolution": {
+          "enabled": false,
+          "schema": "disabled",
+          "mutation_probability": 0.0
+        },
+        "feedback_plasticity_evolution": {
+          "enabled": false,
+          "schema": "disabled",
+          "mutation_probability": 0.0
+        },
+        "node_local_mutation_linkage": {
+          "enabled": false,
+          "schema": "disabled",
+          "mutation_probability": null
+        },
+        "signal_projection_evolution": {
+          "enabled": false,
+          "schema": "disabled",
+          "mutation_probability": 0.0
+        },
+        "signal_target_projection_evolution": {
+          "enabled": false,
+          "schema": "disabled",
+          "mutation_probability": 0.0
+        }
+      }
+    },
+    "interpretation": "The formal natural scientific baseline contains abundant founder standing graph variation, but this is a study-owned outcome-independent bootstrap and does not establish that canonical production SubjectVM initialization or birth mutation creates the same diversity."
+  },
+  "spatial_ownership": {
+    "world_width": 256.0,
+    "world_height": 256.0,
+    "grid_x": 64,
+    "grid_y": 64,
+    "cell_width": 4.0,
+    "cell_height": 4.0,
+    "pairing_chebyshev_radius_cells": 1,
+    "offspring_position_jitter_std_per_axis": 0.35,
+    "nominal_move_base_min": 0.25,
+    "nominal_move_base_max": 0.45,
+    "functional_movement_multiplier_enabled_in_frozen_baseline": false,
+    "physiology_enabled_in_frozen_baseline": false,
+    "tick_start_cells_rebuilt_from_current_xy_not_last_cells": true,
+    "interpretation": "Birth placement is strongly parent-local relative to the 4-unit cell scale; ordinary movement can disperse entities over time, but the frozen exposed neighborhoods show strong local heritable assortment. This is evidence to measure mixing, not permission to tune ecology."
+  },
+  "per_exposed_source": [
+    {
+      "seed": 406102,
+      "checkpoint_sha256": "71be56077837c8dfbb57977f5d4882194ccd88ed848997bd057df5502e7e012b",
+      "first_opportunity_tick": 70,
+      "alive_count": 57,
+      "descriptive_living_lineage_count": 23,
+      "observed_pair": {
+        "same_legacy_lineage_descriptive": true,
+        "body_diff_loci": 2,
+        "body_width": 136,
+        "subject_vm_structural_diff": 0,
+        "subject_vm_structural_width": 608,
+        "cross_lineage_radius1_neighbor_count_for_two_endpoints": 0,
+        "nearest_cross_lineage_cell_distance_by_endpoint": [
+          2,
+          2
+        ]
+      },
+      "population_descriptive": {
+        "local_cross_lineage_living_pair_count": 3
+      }
+    },
+    {
+      "seed": 406112,
+      "checkpoint_sha256": "a610adb326c8d9e380f8bbd46b6defa29b76b51d3ba9b80960ed9195004518f3",
+      "first_opportunity_tick": 82,
+      "alive_count": 48,
+      "descriptive_living_lineage_count": 23,
+      "observed_pair": {
+        "same_legacy_lineage_descriptive": true,
+        "body_diff_loci": 2,
+        "body_width": 136,
+        "subject_vm_structural_diff": 0,
+        "subject_vm_structural_width": 608,
+        "cross_lineage_radius1_neighbor_count_for_two_endpoints": 0,
+        "nearest_cross_lineage_cell_distance_by_endpoint": [
+          2,
+          2
+        ]
+      },
+      "population_descriptive": {
+        "local_cross_lineage_living_pair_count": 0
+      }
+    },
+    {
+      "seed": 406114,
+      "checkpoint_sha256": "3900b4f5e5a5c104af055a51fee190a12baac6c2cae4c2095842121ddd29d6f1",
+      "first_opportunity_tick": 119,
+      "alive_count": 57,
+      "descriptive_living_lineage_count": 23,
+      "observed_pair": {
+        "same_legacy_lineage_descriptive": true,
+        "body_diff_loci": 3,
+        "body_width": 136,
+        "subject_vm_structural_diff": 0,
+        "subject_vm_structural_width": 608,
+        "cross_lineage_radius1_neighbor_count_for_two_endpoints": 0,
+        "nearest_cross_lineage_cell_distance_by_endpoint": [
+          4,
+          5
+        ]
+      },
+      "population_descriptive": {
+        "local_cross_lineage_living_pair_count": 2
+      }
+    },
+    {
+      "seed": 406116,
+      "checkpoint_sha256": "1a6a2ed8824fc54da06acfdc50018b5c9634c901e27ca60bf7d87cd33a6ae6b0",
+      "first_opportunity_tick": 39,
+      "alive_count": 32,
+      "descriptive_living_lineage_count": 24,
+      "observed_pair": {
+        "same_legacy_lineage_descriptive": true,
+        "body_diff_loci": 3,
+        "body_width": 136,
+        "subject_vm_structural_diff": 0,
+        "subject_vm_structural_width": 608,
+        "cross_lineage_radius1_neighbor_count_for_two_endpoints": 0,
+        "nearest_cross_lineage_cell_distance_by_endpoint": [
+          5,
+          6
+        ]
+      },
+      "population_descriptive": {
+        "local_cross_lineage_living_pair_count": 0
+      }
+    },
+    {
+      "seed": 406117,
+      "checkpoint_sha256": "ff5314da325a2abb3223ae1acdb80b0014649f366c95d174b40562fe331e97ab",
+      "first_opportunity_tick": 123,
+      "alive_count": 55,
+      "descriptive_living_lineage_count": 23,
+      "observed_pair": {
+        "same_legacy_lineage_descriptive": true,
+        "body_diff_loci": 2,
+        "body_width": 136,
+        "subject_vm_structural_diff": 0,
+        "subject_vm_structural_width": 608,
+        "cross_lineage_radius1_neighbor_count_for_two_endpoints": 0,
+        "nearest_cross_lineage_cell_distance_by_endpoint": [
+          6,
+          6
+        ]
+      },
+      "population_descriptive": {
+        "local_cross_lineage_living_pair_count": 4
+      }
+    },
+    {
+      "seed": 406121,
+      "checkpoint_sha256": "1a59343fcf12a5df73614890b61d29cb2b2b517e7a82b1e22819dcb0f76be7cc",
+      "first_opportunity_tick": 57,
+      "alive_count": 40,
+      "descriptive_living_lineage_count": 24,
+      "observed_pair": {
+        "same_legacy_lineage_descriptive": true,
+        "body_diff_loci": 2,
+        "body_width": 136,
+        "subject_vm_structural_diff": 0,
+        "subject_vm_structural_width": 608,
+        "cross_lineage_radius1_neighbor_count_for_two_endpoints": 0,
+        "nearest_cross_lineage_cell_distance_by_endpoint": [
+          10,
+          9
+        ]
+      },
+      "population_descriptive": {
+        "local_cross_lineage_living_pair_count": 3
+      }
+    },
+    {
+      "seed": 406122,
+      "checkpoint_sha256": "69cde211925ab91194631d841625350bbfc879f73632878fbee6674348f14969",
+      "first_opportunity_tick": 80,
+      "alive_count": 50,
+      "descriptive_living_lineage_count": 23,
+      "observed_pair": {
+        "same_legacy_lineage_descriptive": true,
+        "body_diff_loci": 1,
+        "body_width": 136,
+        "subject_vm_structural_diff": 0,
+        "subject_vm_structural_width": 608,
+        "cross_lineage_radius1_neighbor_count_for_two_endpoints": 0,
+        "nearest_cross_lineage_cell_distance_by_endpoint": [
+          6,
+          5
+        ]
+      },
+      "population_descriptive": {
+        "local_cross_lineage_living_pair_count": 0
+      }
+    },
+    {
+      "seed": 406123,
+      "checkpoint_sha256": "f82389b59b2ea172c619ba8cdcb1154f604d5cea93fe2e3614e49bb9020d97fc",
+      "first_opportunity_tick": 99,
+      "alive_count": 52,
+      "descriptive_living_lineage_count": 23,
+      "observed_pair": {
+        "same_legacy_lineage_descriptive": true,
+        "body_diff_loci": 3,
+        "body_width": 136,
+        "subject_vm_structural_diff": 0,
+        "subject_vm_structural_width": 608,
+        "cross_lineage_radius1_neighbor_count_for_two_endpoints": 0,
+        "nearest_cross_lineage_cell_distance_by_endpoint": [
+          5,
+          5
+        ]
+      },
+      "population_descriptive": {
+        "local_cross_lineage_living_pair_count": 0
+      }
+    }
+  ],
+  "aggregate_diversity_and_mixing": {
+    "exposed_source_count": 8,
+    "descriptive_living_lineage_counts": [
+      23,
+      23,
+      23,
+      24,
+      23,
+      24,
+      23,
+      23
+    ],
+    "observed_body_diff_loci": [
+      2,
+      2,
+      3,
+      3,
+      2,
+      2,
+      1,
+      3
+    ],
+    "observed_subject_vm_structural_diff": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "observed_subject_vm_structural_width": 608,
+    "observed_same_legacy_lineage_descriptive_count": 8,
+    "cross_lineage_body_diff_distribution_descriptive": {
+      "count": 9247,
+      "min": 136,
+      "q25": 136.0,
+      "median": 136.0,
+      "q75": 136.0,
+      "max": 136
+    },
+    "cross_lineage_subject_vm_structural_diff_distribution_descriptive": {
+      "count": 9247,
+      "min": 83,
+      "q25": 148.0,
+      "median": 172.0,
+      "q75": 193.0,
+      "max": 246
+    },
+    "same_lineage_body_diff_distribution_descriptive": {
+      "count": 385,
+      "min": 0,
+      "q25": 1.0,
+      "median": 2.0,
+      "q75": 3.0,
+      "max": 10
+    },
+    "same_lineage_subject_vm_structural_diff_distribution_descriptive": {
+      "count": 385,
+      "min": 0,
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 0.0,
+      "max": 0
+    },
+    "cross_lineage_living_pair_count_descriptive": 9247,
+    "same_lineage_living_pair_count_descriptive": 385,
+    "local_cross_lineage_living_pair_count_across_tick_start_checkpoints_descriptive": 12,
+    "observed_parent_endpoint_cross_lineage_radius1_neighbors_total_descriptive": 0,
+    "nearest_cross_lineage_cell_distance_min_by_observed_pair_descriptive": [
+      2,
+      2,
+      4,
+      5,
+      6,
+      9,
+      5,
+      5
+    ]
+  },
+  "historical_opportunity_context": {
+    "v0471_natural_canonical_pair_count": 2,
+    "v0471_natural_same_lineage_edges_descriptive": 2,
+    "v0471_natural_different_lineage_edges_descriptive": 0,
+    "v0471_dense_aux_canonical_pair_count": 16,
+    "v0471_dense_aux_same_lineage_edges_descriptive": 3,
+    "v0471_dense_aux_different_lineage_edges_descriptive": 13,
+    "dense_auxiliary_is_qualification_owner": false,
+    "interpretation": "The dense auxiliary shows that encounter regime can change descriptive branch mixing, but its frozen contract is descriptive only and cannot authorize density/radius rescue."
+  },
+  "explanation_comparison": [
+    {
+      "explanation": "GLOBAL_HERITABLE_DIVERSITY_ABSENT_IN_FORMAL_BASELINE",
+      "status": "NOT_SUPPORTED",
+      "reason": "Cross-lineage living comparisons show maximal BODY separation and broad SubjectVM structural separation in all exposed checkpoints."
+    },
+    {
+      "explanation": "ENDOGENOUS_BIRTH_VARIATION_GENERATION_IS_THE_FIRST_CURRENT_BOTTLENECK",
+      "status": "NOT_IDENTIFIED_AS_FIRST_BOTTLENECK",
+      "reason": "The formal baseline already contains abundant outcome-independent standing variation; raising mutation would conflate diversity generation with the observed local mixing deficit."
+    },
+    {
+      "explanation": "LOCAL_HERITABLE_VARIANT_MIXING_IS_STARVED_AROUND_OBSERVED_RECIPROCAL_PAIRS",
+      "status": "SUPPORTED_FOR_OBSERVED_NEIGHBORHOODS",
+      "reason": "Observed reciprocal parents are near-clonal while no different-lineage entity lies within radius 1 of any of their 16 endpoints, despite broad standing variation elsewhere."
+    },
+    {
+      "explanation": "ACCEPTED_REPRODUCTION_HERITABLE_CONTRAST_SUPPLY_IS_GLOBALLY_INADEQUATE",
+      "status": "UNRESOLVED_REQUIRES_FRESH_PROSPECTIVE_AUDIT",
+      "reason": "The frozen eight exposed checkpoints diagnose selected opportunity neighborhoods; they do not prospectively quantify direct genotype/structural contrast over all accepted reciprocal pairs in a fresh unchanged panel."
+    },
+    {
+      "explanation": "HERITABLE_LATENT_OWNERSHIP_IS_NOW_REQUIRED",
+      "status": "NOT_ADMITTED",
+      "reason": "Standing structural diversity already exists in the scientific baseline, so this review does not establish a missing ownership organization as the cause of local genetic mixing starvation."
+    }
+  ],
+  "remedy_comparison": [
+    {
+      "remedy": "increase_endogenous_mutation_or_enable_subject_vm_birth_structure_mutation",
+      "admitted_now": false,
+      "reason": "Changes search geometry and confounds variation generation with mixing before accepted-pair contrast supply is measured."
+    },
+    {
+      "remedy": "increase_pairing_radius_population_density_or_other_encounter_ecology",
+      "admitted_now": false,
+      "reason": "Changes ecology after a null effect result; dense historical context is descriptive only and cannot authorize rescue."
+    },
+    {
+      "remedy": "global_or_passive_donor",
+      "admitted_now": false,
+      "reason": "Creates effectively free non-reciprocal genetic access and changes the physical heredity contract."
+    },
+    {
+      "remedy": "legacy_lineage_avoidance_or_genetic_distance_mate_preference",
+      "admitted_now": false,
+      "reason": "Would convert observer/genetic labels into designer mating semantics and force treatment contrast by selection rule."
+    },
+    {
+      "remedy": "active_mate_search",
+      "admitted_now": false,
+      "reason": "Adds a new behavior/coordination owner and physical cost domain before the existing local mechanism is fully diagnosed."
+    },
+    {
+      "remedy": "offspring_or_adult_dispersal_change",
+      "admitted_now": false,
+      "reason": "Plausible general mixing mechanism, but it changes spatial lifecycle semantics and requires independent mechanism/cost admission after unchanged-baseline supply is quantified."
+    },
+    {
+      "remedy": "heritable_latent_ownership_or_birth_compiler",
+      "admitted_now": false,
+      "reason": "Long-term architecture hypothesis; current evidence does not establish it as necessary for the local mixing observation."
+    },
+    {
+      "remedy": "fresh_observer_only_local_reciprocal_heritable_contrast_supply_preregistration",
+      "admitted_now": true,
+      "reason": "Cheapest direct discriminator: preserve natural ecology/runtime and measure BODY genotype plus SubjectVM structural contrast on canonical accepted reciprocal pairs without using lineage as eligibility."
+    }
+  ],
+  "decision": {
+    "classification": "GLOBAL_STANDING_HERITABLE_DIVERSITY_PRESENT_OBSERVED_RECIPROCAL_NEIGHBORHOODS_CONTRAST_STARVED_ACCEPTED_MIXING_SUPPLY_UNRESOLVED",
+    "strongest_supported_bottleneck": "LOCAL_HERITABLE_VARIANT_MIXING_AROUND_OBSERVED_RECIPROCAL_NEIGHBORHOODS",
+    "global_standing_diversity_absent": false,
+    "increase_mutation_now": false,
+    "increase_pairing_radius_now": false,
+    "increase_population_density_now": false,
+    "global_or_passive_donor_now": false,
+    "mate_preference_now": false,
+    "active_mate_search_now": false,
+    "dispersal_change_now": false,
+    "latent_ownership_now": false,
+    "rerun_406_panel": false,
+    "next_component": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT",
+    "next_protocol_must_preserve_runtime_and_ecology": true,
+    "next_primary_pair_metrics": [
+      "BODY_DIRECT_GENOTYPE_DIFFERING_LOCUS_COUNT",
+      "SUBJECT_VM_DIRECT_STRUCTURAL_DIFFERING_ELEMENT_COUNT"
+    ],
+    "legacy_lineage_next_role": "DESCRIPTIVE_SIDECAR_ONLY",
+    "posthoc_adequacy_threshold": false,
+    "fitness_effect_test_next": false,
+    "selection_qualification": false,
+    "V7_authorized": false,
+    "knowledge_propagation_priority_changed": false
+  },
+  "claim_boundary": "Zero-Simulation source/frozen-checkpoint review. It establishes that the formal natural scientific baseline contains abundant outcome-independent standing heritable diversity while the eight observed reciprocal neighborhoods are near-clonal and locally isolated from descriptive cross-lineage variants. It does not establish global accepted-reproduction mixing inadequacy, a production diversity-generation capability, a need for latent ownership, or permission to alter mutation, ecology, donor/search/preference, dispersal, Selection or V7.",
+  "review_canonical_sha256": "30c5ac3fb1ed5242cd79dab62c02081e2a9d794f9c5f84b38501a5f84babda68"
+}
