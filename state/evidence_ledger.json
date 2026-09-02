@@ -12979,6 +12979,53 @@
         "EVID-SUBJECT-HEREDITY-DIRECT-CONTRAST-SUPPLY-RESULT-REVIEW"
       ],
       "claim_boundary": "Zero-Simulation existing-raw/source review. It establishes binding global capacity arbitration and a structural post-acceptance local-pair co-occurrence bottleneck, while leaving direct rejected-endpoint attribution unresolved. It does not authorize pair-aware capacity/population/reproduction/mutation/dispersal/ecology/search/queue/ownership changes, define adequacy, test fitness or qualify Selection/V7."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_AUDIT",
+      "evidence_class": "PREREGISTRATION",
+      "status": "FRESH_409XXX_TARGET_FROZEN_ZERO_EXECUTION",
+      "source_doc": "docs/迭代/v0.487_fresh_local_reproduction_acceptance_cooccurrence_funnel预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "fresh_seed_family": "409xxx",
+        "fresh_source_count": 32,
+        "ticks_per_source": 1024,
+        "maximum_total_world_steps": 32768,
+        "target_canonical_sha256": "17e535fc692496af4dad0b8e85562fb161aaeb8d9409c61363e22796eda90d12",
+        "target_file_sha256": "64a01a3e73aeeed23ce0377d5a51689cd7498f0ff95ce0759f1a6b2107f6ddf6",
+        "source_identity_count": 25,
+        "fresh_seed_audit_file_sha256": "d90a36b68458580e40d4a1c46fc991caeeb71c6cb821639663370913446abfc3",
+        "future_result_root_absent": true,
+        "observer_calls_original_production_resolver": true,
+        "observer_calls_original_capacity_ordering": true,
+        "lineage_descriptive_only": true,
+        "runtime_changes": 0,
+        "ecology_changes": 0,
+        "posthoc_adequacy_threshold": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_execution": "EXECUTE_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_AUDIT"
+      },
+      "artifacts": [
+        "docs/迭代/v0.487_fresh_local_reproduction_acceptance_cooccurrence_funnel预注册.md",
+        "studies/heredity_local_reproduction_acceptance_cooccurrence_funnel_v1/README.md",
+        "studies/heredity_local_reproduction_acceptance_cooccurrence_funnel_v1/LOCAL_RUN_COMMANDS.md",
+        "studies/heredity_local_reproduction_acceptance_cooccurrence_funnel_v1/study.json",
+        "studies/heredity_local_reproduction_acceptance_cooccurrence_funnel_v1/fresh_seed_audit.json",
+        "studies/heredity_local_reproduction_acceptance_cooccurrence_funnel_v1/contract.py",
+        "studies/heredity_local_reproduction_acceptance_cooccurrence_funnel_v1/run_audit.py",
+        "studies/heredity_local_reproduction_acceptance_cooccurrence_funnel_v1/independent_assessment.py",
+        "studies/heredity_local_reproduction_acceptance_cooccurrence_funnel_v1/test_contract.py",
+        "studies/heredity_local_reproduction_acceptance_cooccurrence_funnel_v1/target.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-TRANSPORT-FUNNEL-CAPACITY-COOCCURRENCE-REVIEW",
+        "EVID-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-RESULT"
+      ],
+      "claim_boundary": "Preregistration only. No 409xxx world execution, no adequacy or fitness claim, and no pair-aware capacity/reproduction/population/mutation/dispersal/ecology/search/queue/ownership mechanism is admitted. Selection/V7 remain HOLD."
     }
   ]
 }

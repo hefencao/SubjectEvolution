@@ -1,0 +1,12 @@
+{
+  "study_id": "LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_V1",
+  "evidence_class": "DEVELOPMENT_OBSERVER_ONLY_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL",
+  "fresh_family": "409xxx",
+  "ticks_per_source": 1024,
+  "source_count": 32,
+  "maximum_total_world_steps": 32768,
+  "runtime_or_ecology_change": false,
+  "fitness_effect_test": false,
+  "selection_qualification": false,
+  "V7_authorized": false
+}

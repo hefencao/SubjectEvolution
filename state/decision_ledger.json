@@ -5088,6 +5088,18 @@
         "EVID-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-RESULT"
       ],
       "next_p0": "PREREGISTER_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_AUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_AUDIT",
+      "status": "FREEZE_FRESH_409XXX_ENDPOINT_ACCEPTANCE_COOCCURRENCE_FUNNEL_EXECUTION_ONLY_NEXT",
+      "source_doc": "docs/迭代/v0.487_fresh_local_reproduction_acceptance_cooccurrence_funnel预注册.md",
+      "decision": "Freeze the fresh 409101..409132 fixed-budget unchanged-baseline endpoint acceptance-cooccurrence funnel with exact production resolver/capacity-order recording, lineage descriptive only and no mechanism change. target=17e535fc692496af4dad0b8e85562fb161aaeb8d9409c61363e22796eda90d12; execution is the only next step after canonical checkpoint.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-PREREGISTRATION",
+        "EVID-SUBJECT-HEREDITY-TRANSPORT-FUNNEL-CAPACITY-COOCCURRENCE-REVIEW"
+      ],
+      "next_p0": "EXECUTE_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_AUDIT"
     }
   ]
 }

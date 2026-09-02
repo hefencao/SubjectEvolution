@@ -1,0 +1,275 @@
+{
+  "schema": "subjectevolution-local-reproduction-acceptance-cooccurrence-funnel-target-v1",
+  "study_id": "LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_V1",
+  "evidence_class": "PREREGISTRATION",
+  "parent_experiment_id": "REVIEW_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_RESULT",
+  "runtime_version": "0.276.0",
+  "fresh_source_panel": {
+    "selected_family": "409xxx",
+    "seeds": [
+      409101,
+      409102,
+      409103,
+      409104,
+      409105,
+      409106,
+      409107,
+      409108,
+      409109,
+      409110,
+      409111,
+      409112,
+      409113,
+      409114,
+      409115,
+      409116,
+      409117,
+      409118,
+      409119,
+      409120,
+      409121,
+      409122,
+      409123,
+      409124,
+      409125,
+      409126,
+      409127,
+      409128,
+      409129,
+      409130,
+      409131,
+      409132
+    ],
+    "source_count": 32,
+    "fresh_seed_audit_file_sha256": "d90a36b68458580e40d4a1c46fc991caeeb71c6cb821639663370913446abfc3",
+    "outcome_independent": true,
+    "source_replacement": false,
+    "adaptive_extension": false,
+    "run_until_k": false
+  },
+  "baseline_context": {
+    "config": "configs/mvp_small.json",
+    "world_override": {
+      "initial_entities": 24,
+      "max_entities": 64
+    },
+    "grid": [
+      64,
+      64
+    ],
+    "periodic": true,
+    "thought_event_capacity_per_subject": 64,
+    "thought_event_retention_ticks": 48,
+    "runtime_reproduction_genetic_exchange_schema": "disabled",
+    "reproduction_capacity_arbitration": "stateless-random-v1",
+    "population_cap_retuning": false,
+    "reproduction_retuning": false,
+    "movement_or_birth_placement_retuning": false,
+    "density_or_geometry_retuning": false
+  },
+  "observer_contract": {
+    "resolve_wrapper": "study-local wrapper calls original DeterministicActionConflictResolver.resolve and returns exact original ActionResolutionPlan",
+    "capacity_order_wrapper": "study-local wrapper calls original order_reproduction_candidates and records exact candidate input/output order",
+    "local_contact_source": "resolver ActionResolutionSnapshot active/cells/stable identities",
+    "prospective_pairing_schema": "local-reciprocal-accepted-reproduce-hash-greedy-v1",
+    "production_pairing_transform": "src/se/runtime/reproduction_pairing.py::apply_reproduction_genetic_exchange",
+    "prospective_pairing_returned_to_runtime": false,
+    "runtime_genetic_parentage_writes": 0,
+    "runtime_changes": 0,
+    "ecology_changes": 0,
+    "lineage_affects_any_decision": false,
+    "lineage_role": "DESCRIPTIVE_SIDECAR_ONLY"
+  },
+  "measurement_contract": {
+    "all_local_pair_stages": [
+      "LOCAL_CONTACT",
+      "BOTH_REPRODUCTION_ELIGIBLE",
+      "BOTH_FINAL_REPRODUCE_INTENT",
+      "BOTH_VALID_CAPACITY_CANDIDATE",
+      "BOTH_ACCEPTED_AFTER_CAPACITY",
+      "CANONICAL_RECIPROCAL_PAIR"
+    ],
+    "per_tick_fields": [
+      "active_count",
+      "free_slot_count",
+      "final_reproduce_intent_count",
+      "valid_capacity_candidate_count",
+      "accepted_birth_request_count",
+      "capacity_binding",
+      "capacity_rejected_candidate_count",
+      "all_local_pair_stage_counts",
+      "descriptive_same_cross_lineage_stage_counts"
+    ],
+    "both_final_intent_pair_detail": [
+      "stable_entity_subject_ids",
+      "eligibility_flags",
+      "candidate_flags",
+      "production_capacity_ranks",
+      "candidate_count",
+      "free_slot_count",
+      "accepted_flags",
+      "body_direct_contrast",
+      "subject_vm_full_structural_direct_contrast",
+      "same_legacy_lineage_descriptive"
+    ],
+    "expected_body_genotype_width": 136,
+    "expected_subject_vm_structural_width": 608,
+    "learned_dynamic_state_excluded_from_subject_vm_contrast": true
+  },
+  "classification_contract": {
+    "descriptive_cross_lineage_farthest_stage": [
+      "NO_DESCRIPTIVE_CROSS_LINEAGE_LOCAL_CONTACT_FIXED_PANEL",
+      "CROSS_LINEAGE_LOCAL_CONTACT_PRESENT_NO_BOTH_REPRODUCTION_ELIGIBLE_PAIR",
+      "CROSS_LINEAGE_BOTH_ELIGIBLE_PAIR_PRESENT_NO_BOTH_FINAL_REPRODUCE_INTENT",
+      "CROSS_LINEAGE_BOTH_FINAL_REPRODUCE_INTENT_PRESENT_NO_BOTH_VALID_CAPACITY_CANDIDATE",
+      "CROSS_LINEAGE_BOTH_VALID_CAPACITY_CANDIDATE_PRESENT_NO_BOTH_ACCEPTED_AFTER_CAPACITY",
+      "CROSS_LINEAGE_BOTH_ACCEPTED_LOCAL_EDGE_PRESENT_NO_CANONICAL_RECIPROCAL_PAIR",
+      "CROSS_LINEAGE_CANONICAL_RECIPROCAL_PAIR_OBSERVED"
+    ],
+    "posthoc_adequacy_threshold": false,
+    "nonzero_does_not_mean_adequate": true,
+    "all_statuses_route_to": "REVIEW_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_RESULT",
+    "automatic_mechanism_change": false,
+    "fitness_effect_test": false,
+    "selection_qualification": false,
+    "V7_authorized": false
+  },
+  "panel_contract": {
+    "ticks_per_source": 1024,
+    "maximum_total_world_steps": 32768,
+    "one_world_per_source": true,
+    "branch_worlds": 0,
+    "dense_auxiliary": false,
+    "source_replacement": false,
+    "adaptive_extension": false,
+    "run_until_k": false,
+    "posthoc_adequacy_threshold": false
+  },
+  "execution_contract": {
+    "result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_local_reproduction_acceptance_cooccurrence_funnel_v1",
+    "result_root_absent_at_freeze": true,
+    "single_use_result_root": true,
+    "single_use_seed_final_dirs": true,
+    "partial_prefix": "_partial_seed_",
+    "final_prefix": "seed_",
+    "source_process_isolation": true,
+    "max_workers_allowed": [
+      0,
+      16
+    ],
+    "worker_count_scientific_identity": false,
+    "runner_scientific_assessment": false,
+    "independent_raw_only_assessment": true,
+    "automatic_resume_rerun_overwrite": false
+  },
+  "preregistration_execution_audit": {
+    "simulation_runs": 0,
+    "simulation_step_calls": 0,
+    "fresh_worlds_executed": 0,
+    "future_result_root_created": false
+  },
+  "claim_boundary": "Fresh fixed-budget observer-only local reproduction acceptance co-occurrence funnel preregistration. It does not execute 409xxx, change population/reproduction/capacity/pairing/movement/ecology, define adequacy, test fitness, authorize pair-aware capacity/queue/one-child/search/mutation/dispersal/ownership changes, or qualify Selection/V7.",
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.486_spatial_transport_funnel_result_capacity_cooccurrence_source-first审查.md",
+      "sha256": "0bbc6fcca76c88fe0cebb87f7d45b6d2829b8bb8113e34837ff403da87de1854"
+    },
+    {
+      "path": "docs/迭代/v0.487_fresh_local_reproduction_acceptance_cooccurrence_funnel预注册.md",
+      "sha256": "9bb3be272b7a9c1dcf879cb5f3d1ecaa47212cf47340220b38bc8e5ab4846dae"
+    },
+    {
+      "path": "studies/heredity_transport_funnel_result_review_v1/review.json",
+      "sha256": "acbb52624b30bdec06907475d72fee7e77382ae784d78e562880393f2724ef89"
+    },
+    {
+      "path": "studies/heredity_spatial_transport_funnel_v1/result_summary.json",
+      "sha256": "e486f753d407f9dead3dacf4ca2257ccfadc31c8d1b684c36f2a78c7fb4602d8"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    },
+    {
+      "path": "studies/heredity_local_reproduction_acceptance_cooccurrence_funnel_v1/README.md",
+      "sha256": "6a04132f1b48716124ca7c9b9af80988b02f1dee3e681317b7eaf3d5b2cc9639"
+    },
+    {
+      "path": "studies/heredity_local_reproduction_acceptance_cooccurrence_funnel_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "60da094baa1ed2af0c184a8ff9632cb8c96e62f8b98cec9a107bf0644fb2253e"
+    },
+    {
+      "path": "studies/heredity_local_reproduction_acceptance_cooccurrence_funnel_v1/study.json",
+      "sha256": "b73df8383c5ddab3fa1fa071fc520001bab0906f5c337ff55283b3caf06e2e38"
+    },
+    {
+      "path": "studies/heredity_local_reproduction_acceptance_cooccurrence_funnel_v1/fresh_seed_audit.json",
+      "sha256": "d90a36b68458580e40d4a1c46fc991caeeb71c6cb821639663370913446abfc3"
+    },
+    {
+      "path": "studies/heredity_local_reproduction_acceptance_cooccurrence_funnel_v1/contract.py",
+      "sha256": "dc49aaeabaac2a7dfa54a4cd68e125e437f717abec4fea3f9d0d2b7052512ec6"
+    },
+    {
+      "path": "studies/heredity_local_reproduction_acceptance_cooccurrence_funnel_v1/run_audit.py",
+      "sha256": "122a9be279b9618800e0fca7bd6ab62bf8f16c721807a2e7bc903caa322cbd68"
+    },
+    {
+      "path": "studies/heredity_local_reproduction_acceptance_cooccurrence_funnel_v1/independent_assessment.py",
+      "sha256": "28d3c676248d054ab63b65f3430d3c4b1aafa33ea07fbba2462ff711b7bfc5d2"
+    },
+    {
+      "path": "studies/heredity_local_reproduction_acceptance_cooccurrence_funnel_v1/test_contract.py",
+      "sha256": "e4505a3b8a4212442925aafab5b2d985d4a40cd1bc33349840e681269260d0b1"
+    },
+    {
+      "path": "configs/mvp_small.json",
+      "sha256": "89bba7e45ab9d33390aa5e38f795282b2fcce60ec06c7d3b157b10b606e236a0"
+    },
+    {
+      "path": "src/se/cfg.py",
+      "sha256": "0b05161cf177033bc3da2a37892d593df3a09542148ba042fa39433c9ff472c1"
+    },
+    {
+      "path": "src/se/policy.py",
+      "sha256": "42e73bb3dac8117e56158ef82534cd66e42c279c33137298413eeced0cd157c9"
+    },
+    {
+      "path": "src/se/intents.py",
+      "sha256": "8db61890cac3f04c37b835cb79569d7a3480a54c416aca398461929121dbfdfc"
+    },
+    {
+      "path": "src/se/execution.py",
+      "sha256": "048477e1b2c4fc886b2b8292b1087f939fe8324ae1471e94c79c4c4b69d64053"
+    },
+    {
+      "path": "src/se/random_api.py",
+      "sha256": "e62525a7a2201707bd30a6edc6e8aa7c0a37aba269c8520e81a32521eef391ba"
+    },
+    {
+      "path": "src/se/evolution/lifecycle.py",
+      "sha256": "020ee5467883143c3071910e2362d3c736b28de173618736a6bac536fb1b53c7"
+    },
+    {
+      "path": "src/se/runtime/reproduction.py",
+      "sha256": "34f69982ed0fba347e2b4a8b4d9c9bd34ff0915daa72429cee632ff6b539d16e"
+    },
+    {
+      "path": "src/se/runtime/reproduction_pairing.py",
+      "sha256": "39cba65a0be1998979b74062b765be8f89ee52695d77363c365e73f255f538b0"
+    },
+    {
+      "path": "src/se/runtime/birth_runtime.py",
+      "sha256": "759f9a4db252745dcbd7a7ee029ca6aaaf25ed6d935a55bfd1bfc978cad01954"
+    },
+    {
+      "path": "src/se/runtime/sim.py",
+      "sha256": "acf3247a23cbf5eb3527de2e50174eaa5c5313ebb16f18cf15c848c0c66da5a7"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "1f7d720e3f319febe3b643beb89eb690386dff55aa8f8dc8ee0f583b8d4f8dda"
+    }
+  ],
+  "canonical_sha256": "17e535fc692496af4dad0b8e85562fb161aaeb8d9409c61363e22796eda90d12"
+}
