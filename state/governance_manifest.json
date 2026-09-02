@@ -68,16 +68,16 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
-    "status": "COMPLETE_COMMON_PREHISTORY_FIRST_EFFECTIVE_JOINT_EVENT_ACTING_PARENT_DESCENDANT_ANCESTRY_PREREGISTRATION_NEXT",
-    "purpose": "Freeze a causal fresh activation design for the FULL-validated default-off joint reproduction transaction without executing joint mode.",
-    "next_p0": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL"
+    "id": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL",
+    "status": "COMPLETE_FRESH_410XXX_CHECKSUM_BOUND_JOINT_DESCENDANT_ANCESTRY_FITNESS_PREREGISTRATION_EXECUTION_NEXT",
+    "purpose": "Freeze the fresh 410xxx single-use joint reproduction descendant-ancestry causal target without executing any world.",
+    "next_p0": "EXECUTE_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL"
   },
-  "active_experiment_id": "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
+  "active_experiment_id": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL",
   "next_experiment_ids": [
-    "PREREGISTER_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL"
+    "EXECUTE_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL"
   ],
-  "active_iteration_source": "docs/迭代/v0.491_local_reciprocal_joint_reproduction_scientific_activation_estimand_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.492_fresh_local_reciprocal_joint_reproduction_descendant_ancestry_fitness预注册.md",
   "hard_blocks": [
     "TOPO-T0"
   ],

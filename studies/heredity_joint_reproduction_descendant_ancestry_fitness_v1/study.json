@@ -1,0 +1,14 @@
+{
+  "study_id": "JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_V1",
+  "evidence_class": "PREREGISTRATION",
+  "fresh_family": "410xxx",
+  "source_count": 32,
+  "exposure_window_steps": 1024,
+  "post_landmark_followup_steps": 1024,
+  "maximum_total_world_steps": 98368,
+  "default_arm": "independent-birth-v1",
+  "treatment_arm": "local-reciprocal-joint-birth-v1",
+  "primary_estimand": "final_living_descendant_ancestry_mass_per_landmark_acting_parent",
+  "selection_qualification": false,
+  "V7_authorized": false
+}
