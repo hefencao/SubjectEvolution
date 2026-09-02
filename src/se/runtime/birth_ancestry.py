@@ -33,6 +33,19 @@ class BirthAncestryEventBatch:
         return int(np.asarray(self.child_entity_ids).size)
 
 
+def empty_birth_ancestry_events(tick: int) -> BirthAncestryEventBatch:
+    """Return an empty bounded endpoint for one simulation tick."""
+
+    return BirthAncestryEventBatch(
+        tick=int(tick),
+        child_entity_ids=np.empty(0, dtype=np.uint64),
+        child_subject_ids=np.empty(0, dtype=np.uint64),
+        genetic_parent_count=np.empty(0, dtype=np.uint8),
+        genetic_parent_entity_ids=np.empty((0, 2), dtype=np.uint64),
+        genetic_parent_subject_ids=np.empty((0, 2), dtype=np.uint64),
+    )
+
+
 def materialize_birth_ancestry_events(
     birth_allocation: BirthAllocationPlan,
     child_subject_ids: np.ndarray,
@@ -100,4 +113,4 @@ def materialize_birth_ancestry_events(
     )
 
 
-__all__ = ["BirthAncestryEventBatch", "materialize_birth_ancestry_events"]
+__all__ = ["BirthAncestryEventBatch", "empty_birth_ancestry_events", "materialize_birth_ancestry_events"]

@@ -84,7 +84,6 @@ from se.knowledge.working_memory import (
 from se.evolution.lifecycle import (
     DeathCause,
     DeathEventPlan,
-    empty_birth_allocation_plan,
     empty_death_event_plan,
     plan_birth_allocations,
     plan_death_events,
@@ -143,7 +142,7 @@ from .experiments import SimulationExperimentMixin
 from .reporting import SimulationReportingMixin
 from .run_orchestration import SimulationRunOrchestrationMixin
 from .state import EntityState, StepStats, _wrap_periodic_float32
-from .birth_heredity import inherit_subject_vm_births_from_allocation
+from .birth_runtime import commit_subject_vm_birth_runtime, initialize_birth_runtime, prepare_birth_requests, stage_birth_allocation
 from .subject_vm_activation import (
     bind_subject_vm_canonical_decision_causal_ancestry, commit_subject_vm_policy_decision_eligibility,
     commit_subject_vm_prediction, initialize_subject_vm_runtime, subject_vm_action_potentials,
@@ -452,7 +451,7 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
         self.last_knowledge_policy_plan = KnowledgePolicyPlan.empty(0)
         self.last_intents: ActionIntentBatch | None = None
         self.last_resolutions: ActionResolutionBatch | None = None
-        self.last_birth_allocation = empty_birth_allocation_plan(0)
+        initialize_birth_runtime(self)
         self.last_death_events = empty_death_event_plan(0)
         self.last_entity_device_commit: EntityDeviceCommitPlan | None = None
         self.conflict_resolver = conflict_resolver
@@ -1599,7 +1598,7 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
         gathered = resolution_plan.gathered
         share = resolution_plan.share
         signal_rows = resolution_plan.signal_rows
-        birth_requests = resolution_plan.birth_requests
+        birth_requests = prepare_birth_requests(self, resolution_plan.birth_requests, snapshot)
         self._stage_subject_vm_world_candidate_residuals(intents, resolutions)
         reproduce = intents.action == int(Action.REPRODUCE)
         stats.reproduction_rejected_capacity = int(
@@ -1826,7 +1825,7 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
             int(ent.next_entity_id),
             ent.free_slot_version,
         )
-        self.last_birth_allocation = birth_allocation
+        stage_birth_allocation(self, birth_allocation)
         if birth_allocation.size:
             accepted_parents, newborns = ent.commit_births(
                 birth_allocation,
@@ -1901,7 +1900,7 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
                 )
                 ent.primary_subject_id[newborns] = body_subjects
                 ent.lineage_subject_id[newborns] = lineage_subjects
-                inherit_subject_vm_births_from_allocation(self, birth_allocation, accepted_parents, newborns)
+                commit_subject_vm_birth_runtime(self, birth_allocation, accepted_parents, newborns)
                 # Candidate residuals are one-shot evidence for the exact
                 # active row set that produced the preceding settlement.  A
                 # birth changes that set before the next activation, so do

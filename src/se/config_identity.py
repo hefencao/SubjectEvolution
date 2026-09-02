@@ -116,6 +116,13 @@ def strip_checkpoint_inactive_extensions(payload: dict[str, Any]) -> dict[str, A
     preserving that exact historical hash without retroactively stripping older
     defaults that were already part of it.
     """
+    entities = payload.get("entities", {})
+    if (
+        isinstance(entities, dict)
+        and entities.get("reproduction_genetic_exchange_schema", "disabled") == "disabled"
+    ):
+        entities.pop("reproduction_genetic_exchange_schema", None)
+
     environment = payload.get("environment", {})
     if (
         isinstance(environment, dict)
@@ -256,6 +263,8 @@ def strip_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
     result = deepcopy(payload)
 
     entities = result.get("entities", {})
+    if entities.get("reproduction_genetic_exchange_schema", "disabled") == "disabled":
+        entities.pop("reproduction_genetic_exchange_schema", None)
     if (
         entities.get("resource_sensing_schema") == "disabled"
         and _nested_tuple(entities.get("resource_sensing_radius_levels", (1,))) == (1,)

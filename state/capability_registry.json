@@ -1316,11 +1316,12 @@
     },
     {
       "id": "CAP-SUBJECT-HEREDITY-SINGLE-PARENT-CLONAL",
-      "status": "PRODUCTION_DEFAULT_SINGLE_PARENT_WITH_DEFAULT_OFF_SPARSE_MIXED_TWO_PARENT_BIRTH_ABI",
+      "status": "PRODUCTION_DEFAULT_SINGLE_PARENT_WITH_FULL_VALIDATED_DEFAULT_OFF_LOCAL_RECIPROCAL_TWO_PARENT_PRODUCER",
       "maturity_level": "L3_PRODUCTION_CORE",
-      "claim": "Ordinary production conflict resolution still emits one physical/genetic parent, so unassisted natural births remain single-parent clonal heredity plus mutation. The default-off Birth ABI can now carry sparse request-indexed canonical two-parent overrides within the same accepted batch, leaving all unpaired requests exact single-parent; production has no coparent producer.",
+      "claim": "Canonical/default production remains single-parent clonal heredity plus mutation because entities.reproduction_genetic_exchange_schema defaults to disabled. A FULL-validated default-off local reciprocal producer can now attach sparse canonical two-parent parentage only among distinct already accepted local REPRODUCE actors; unpaired accepted births remain exact single-parent.",
       "source_docs": [
         "docs/ARCHITECTURE.md",
+        "docs/迭代/v0.475_default_off_local_reciprocal_pairing_producer工程实现.md",
         "docs/迭代/v0.473_sparse_mixed_genetic_parentage_birth_abi_ancestry_event工程实现.md",
         "docs/迭代/v0.469_two_parent_genetic_parentage_birth_abi工程实现.md",
         "docs/迭代/v0.468_fixed_locus_two_parent_recombination_kernel工程实现.md",
@@ -1329,6 +1330,7 @@
         "docs/results/SUBJECT_NN_NATURAL_STRUCTURAL_INHERITANCE_CROSS_GENERATION_REPLICATION.md"
       ],
       "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-PRODUCER-ENGINEERING",
         "EVID-SUBJECT-HEREDITY-SPARSE-MIXED-PARENTAGE-BIRTH-ABI-ANCESTRY-EVENT-ENGINEERING",
         "EVID-SUBJECT-HEREDITY-TWO-PARENT-BIRTH-ABI-INTEGRATION",
         "EVID-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW",
@@ -1337,10 +1339,11 @@
         "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW",
         "EVID-SUBJECT-NN-GENERIC-FIXED-LOCUS-TWO-PARENT-RECOMBINATION-IMPLEMENTATION"
       ],
-      "emergence_role": "Current production default/fallback heredity. Explicit callers can compose sparse two-parent hereditary donors for selected birth rows and emit bounded ancestry provenance, but natural reproduction remains single-parent until a separately admitted coparent producer exists.",
+      "emergence_role": "Current default/fallback heredity remains single-parent. The runtime now also contains a disabled-by-default local reciprocal genetic exchange owner, but scientific activation and ecological/fitness consequences require separate preregistered evidence.",
       "limits": [
-        "Production conflict resolution has no natural second-parent/coparent producer",
-        "Sparse mixed two-parent Birth ABI is development-supported but not a natural mating policy or ecological mechanism",
+        "Default config disables reciprocal exchange, so canonical production remains single-parent",
+        "Default-off reciprocal producer is engineering FULL-validated but scientific activation/fitness benefit is not qualified",
+        "Pairing is limited to frozen local already-accepted REPRODUCE actors; no passive/global donor, search or preference",
         "Birth ancestry events are immediate bounded provenance, not an unbounded ancestry DAG or Selection qualification",
         "legacy lineage_id remains a single-lineage compatibility label and is insufficient for recombinant genetic ancestry claims"
       ]
@@ -1393,11 +1396,12 @@
     },
     {
       "id": "CAP-SUBJECT-HEREDITY-TWO-PARENT-FIXED-LOCUS-RECOMBINATION",
-      "status": "DEVELOPMENT_SUPPORTED_DEFAULT_OFF_SPARSE_MIXED_BIRTH_ABI_BOUNDED_ANCESTRY_NO_NATURAL_COPARENT_PRODUCER",
+      "status": "DEVELOPMENT_SUPPORTED_DEFAULT_OFF_LOCAL_RECIPROCAL_PRODUCER_FULL_VALIDATED_SCIENTIFIC_ACTIVATION_UNQUALIFIED",
       "maturity_level": "L2_DEVELOPMENT_SUPPORTED",
-      "claim": "A default-off same-config fixed-locus two-parent heredity path is integrated through a sparse mixed Birth ABI: callers may select only explicit birth-request rows for canonical two-parent genetic donors while the complement remains exact single-parent. Entity genotype and SubjectVM structural loci recombine on those rows with transactional validation; immediate parentage and a pure committed-birth ancestry event seam provide bounded provenance. Ordinary production conflict resolution emits no coparent sidecar.",
+      "claim": "A default-off same-config fixed-locus two-parent heredity path is integrated through sparse mixed Birth ABI and a FULL-validated local reciprocal accepted-REPRODUCE producer. When explicitly enabled, only already accepted local reciprocal actors receive canonical two-parent overrides; the complement remains exact single-parent. Canonical/default production keeps the producer disabled, and no fitness/Selection benefit is yet qualified.",
       "source_docs": [
         "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
+        "docs/迭代/v0.475_default_off_local_reciprocal_pairing_producer工程实现.md",
         "docs/迭代/v0.473_sparse_mixed_genetic_parentage_birth_abi_ancestry_event工程实现.md",
         "docs/迭代/v0.469_two_parent_genetic_parentage_birth_abi工程实现.md",
         "docs/迭代/v0.468_fixed_locus_two_parent_recombination_kernel工程实现.md",
@@ -1405,6 +1409,7 @@
         "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md"
       ],
       "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-PRODUCER-ENGINEERING",
         "EVID-SUBJECT-HEREDITY-SPARSE-MIXED-PARENTAGE-BIRTH-ABI-ANCESTRY-EVENT-ENGINEERING",
         "EVID-SUBJECT-HEREDITY-TWO-PARENT-BIRTH-ABI-INTEGRATION",
         "EVID-SUBJECT-NN-GENERIC-FIXED-LOCUS-TWO-PARENT-RECOMBINATION-IMPLEMENTATION",
@@ -1412,16 +1417,15 @@
         "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW",
         "EVID-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW"
       ],
-      "emergence_role": "Development-supported horizontal genetic-composition and provenance substrate at the Birth ABI, including facultative mixed batches. It removes the representation/measurement prerequisite but does not create natural encounters, mate choice or ecological two-parent reproduction.",
+      "emergence_role": "Development-supported horizontal genetic-composition substrate with a safe default-off natural local reciprocal producer. It removes the production-owner gap at engineering grade but not the scientific question of whether sparse natural activation improves hereditary search or fitness.",
       "limits": [
-        "No production coparent candidate/acquisition producer; ordinary natural births still omit genetic_parentage and remain single-parent",
-        "No mate preference/search semantics, second-parent energy/fertility contribution or full dual-parent/recombination ecological cost model",
-        "Sparse override indices are explicit caller input; this capability does not infer or choose donors",
+        "Scientific activation is not yet qualified; canonical/default config remains disabled",
+        "Frozen opportunity audit observed nonzero but sparse supply and defined no adequacy threshold",
+        "No passive/global donor, active mate search/preference, semantic/social/knowledge/genotype/fitness-based mate selector, or expanded locality",
         "Birth ancestry event materialization is bounded immediate provenance and does not retain arbitrary-depth ancestry history",
         "Same-config fixed loci are a bridge, not variable-length genome/gene-duplication/evolvable homology",
-        "Whole-node/whole-edge allele only; field-wise, semantic and numeric-adjacency crossover are not admitted",
         "Mechanical compatibility neutralization is explicit recombination load; no retry-until-valid",
-        "legacy lineage_id is not complete recombinant ancestry; ancestry-aware metrics remain required before heredity/Selection claims"
+        "legacy lineage_id is not complete recombinant ancestry; Selection remains unqualified"
       ]
     }
   ]

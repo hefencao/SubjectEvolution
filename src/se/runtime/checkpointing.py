@@ -47,6 +47,7 @@ from se.env.object_processes import EnvironmentObjectProcessSystem
 from se.env.object_process_opportunity import EnvironmentObjectProcessOpportunitySystem
 from se.env.object_observation import EnvironmentObjectObservationSystem
 from .subject_object_interaction import SubjectObjectInteractionSystem
+from .birth_ancestry import empty_birth_ancestry_events
 from ..subjects.object_interaction_intent import SubjectObjectIntentSystem
 from ..subjects.object_movement_mediation import SubjectObjectMovementMediationSystem
 from ..subjects.object_custody_action import SubjectObjectCustodyActionSystem
@@ -326,6 +327,7 @@ class SimulationCheckpointMixin:
             "last_intents": copy.deepcopy(self.last_intents),
             "last_resolutions": copy.deepcopy(self.last_resolutions),
             "last_birth_allocation": copy.deepcopy(self.last_birth_allocation),
+            "last_birth_ancestry_events": copy.deepcopy(self.last_birth_ancestry_events),
             "last_death_events": copy.deepcopy(self.last_death_events),
             "last_entity_device_commit": copy.deepcopy(
                 self.last_entity_device_commit
@@ -968,6 +970,9 @@ class SimulationCheckpointMixin:
         self.last_intents = copy.deepcopy(state["last_intents"])
         self.last_resolutions = copy.deepcopy(state["last_resolutions"])
         self.last_birth_allocation = copy.deepcopy(state["last_birth_allocation"])
+        self.last_birth_ancestry_events = copy.deepcopy(
+            state.get("last_birth_ancestry_events", empty_birth_ancestry_events(self.tick))
+        )
         self.last_death_events = copy.deepcopy(state["last_death_events"])
         self.last_entity_device_commit = copy.deepcopy(
             state["last_entity_device_commit"]
@@ -1384,6 +1389,7 @@ class SimulationCheckpointMixin:
             else None
         )
         branch.last_birth_allocation = copy.deepcopy(self.last_birth_allocation)
+        branch.last_birth_ancestry_events = copy.deepcopy(self.last_birth_ancestry_events)
         branch.last_death_events = copy.deepcopy(self.last_death_events)
         branch.last_entity_device_commit = copy.deepcopy(
             self.last_entity_device_commit

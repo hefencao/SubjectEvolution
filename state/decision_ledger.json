@@ -4917,6 +4917,19 @@
         "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT"
       ],
       "next_p0": "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_PRODUCER"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-PRODUCER-ENGINEERING",
+      "experiment_id": "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_PRODUCER",
+      "status": "ACCEPT_DEFAULT_OFF_LOCAL_RECIPROCAL_PAIRING_PRODUCER_SCIENTIFIC_ACTIVATION_REVIEW_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.475_default_off_local_reciprocal_pairing_producer工程实现.md",
+      "decision": "Accept the 0.276.0 default-off local reciprocal accepted-REPRODUCE pairing producer after fresh post-refactor bounded FULL. The accepted runtime surface only attaches sparse canonical two-parent genetic parentage after ordinary resolver acceptance and before BirthAllocation, using the frozen periodic local edge set and SHA256 hash-greedy one-to-one matching; it preserves birth/capacity/physical parent/placement/ordinary energy+fertility debit and leaves unpaired births exact single-parent. Keep the feature disabled in canonical/default production. Do not infer ecological adequacy or fitness benefit from engineering validation. Next perform a zero-Simulation scientific-activation/estimand review before any fresh enabled world study; Selection and V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-PRODUCER-ENGINEERING",
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-RUNTIME-INTEGRATION-ADMISSION-REVIEW",
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT"
+      ],
+      "next_p0": "REVIEW_LOCAL_RECIPROCAL_PAIRING_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
     }
   ]
 }

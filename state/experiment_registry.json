@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_RUNTIME_INTEGRATION_ADMISSION_AFTER_MIXED_PARENTAGE",
+  "active_experiment_id": "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_PRODUCER",
   "next_experiment_ids": [
-    "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_PRODUCER"
+    "REVIEW_LOCAL_RECIPROCAL_PAIRING_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -28025,7 +28025,7 @@
     {
       "id": "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_PRODUCER",
       "type": "ENGINEERING",
-      "status": "PENDING_DEFAULT_OFF_LOCAL_RECIPROCAL_PAIRING_PRODUCER_ENGINEERING_FULL_REQUIRED",
+      "status": "COMPLETE_DEFAULT_OFF_LOCAL_RECIPROCAL_PAIRING_PRODUCER_FULL_VALIDATED",
       "evidence_class": "ENGINEERING_INTEGRATION",
       "new_mechanism": true,
       "purpose": "Implement the source-first-admitted default-off local reciprocal accepted-REPRODUCE pairing producer as a pure post-resolver/pre-allocation BirthRequestPlan transformer, preserving ordinary reproduction ownership and exposing bounded ancestry endpoint provenance without scientific activation.",
@@ -28074,15 +28074,116 @@
         "V7_authorized": false,
         "full_validation_required": true,
         "review_canonical_sha256": "0acf686c8a835da5f7671eaffabd2bb1513a2c85df1259fc1827697e28abc5f8",
-        "review_file_sha256": "85739fbb48d8587338372c0d8e0247747ff7204e21685159bac8ca65b787a7df"
+        "review_file_sha256": "85739fbb48d8587338372c0d8e0247747ff7204e21685159bac8ca65b787a7df",
+        "implementation_contract_frozen": true,
+        "implementation_baseline": "6beae6d1",
+        "dedicated_test_path": "tests/test_local_reciprocal_reproduction_pairing.py",
+        "engineering_version_to": "0.276.0",
+        "implementation_complete": true,
+        "dedicated_contract_tests_passed": 12,
+        "focused_regression_tests_passed": 105,
+        "default_disabled_config_identity_exact": true,
+        "spatial_bucket_frozen_reference_parity": true,
+        "small_periodic_grid_parity": true,
+        "runtime_seam_same_birth_cost_position_endowment_exact": true,
+        "last_birth_ancestry_events_endpoint_implemented": true,
+        "checkpoint_clone_legacy_empty_restore_implemented": true,
+        "full_validation_pending": false,
+        "full_validation_complete": true,
+        "full_validation_passed": true,
+        "source_sha256": {
+          "src/se/__init__.py": "f422b96c83c265614f65b0234e78b0f5781489d577457484578bb3089f7be1d7",
+          "src/se/cfg.py": "0b05161cf177033bc3da2a37892d593df3a09542148ba042fa39433c9ff472c1",
+          "src/se/config_identity.py": "9bec4392f4c1241dbd268845accbcf48552bf51f5b09825a334e6d973c083906",
+          "src/se/runtime/reproduction_pairing.py": "39cba65a0be1998979b74062b765be8f89ee52695d77363c365e73f255f538b0",
+          "src/se/runtime/birth_runtime.py": "759f9a4db252745dcbd7a7ee029ca6aaaf25ed6d935a55bfd1bfc978cad01954",
+          "src/se/runtime/birth_ancestry.py": "1eba5ed8c287f292c23cb2184247176da4c791bfc4624063cdcb51f644ef9103",
+          "src/se/runtime/checkpointing.py": "6eed08141463c7bc451fe41f0aca126b75049152a06461e4e4b526327f07f72b",
+          "src/se/runtime/sim.py": "acf3247a23cbf5eb3527de2e50174eaa5c5313ebb16f18cf15c848c0c66da5a7",
+          "tests/test_local_reciprocal_reproduction_pairing.py": "c766048f5d7db499fa6a5ac622bb53641b326e278ab088192f601a7cb8d3353a"
+        },
+        "package_architecture_tests_passed": 7,
+        "simulation_module_line_count": 2497,
+        "birth_runtime_orchestration_extracted": true,
+        "pre_refactor_full_attempt": {
+          "source_tree_sha256": "b664c4500e75cab1cf78a1f296adeeb8a046680627a335413fb1a4a0821a562b",
+          "planned_batches": 63,
+          "last_completed_batch_count": 54,
+          "invalidated_by_source_refactor": true,
+          "blocking_test": "tests/test_package_architecture.py::test_large_modules_remain_split",
+          "blocking_observation": "runtime/sim.py reached 2527 lines; contract requires <2500",
+          "operational_path_incident_recovered": true,
+          "state_crosslink_incident_recovered": true
+        },
+        "full_validation_report": "v0.475_local_reciprocal_pairing_full_refactored.json",
+        "full_validation_profile": "full",
+        "full_validation_baseline": "6beae6d1",
+        "full_validation_source_tree_sha256": "7c8c1da8a37d70c4d2c168d991e3c5cd688103a7f289a13f2b39d7aa30782367",
+        "full_validation_core_test_files": 287,
+        "full_validation_planned_batches": 63,
+        "full_validation_completed_batches": 63,
+        "full_validation_shards": 5,
+        "full_validation_nonzero_batches": 0,
+        "full_validation_timeouts": 0,
+        "full_validation_report_sha256": "e0f3edbeace901387f81741f71351d27f44a873028db1ac643bf9b48eeec56b3",
+        "next_p0": "REVIEW_LOCAL_RECIPROCAL_PAIRING_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
       },
       "evidence_ids": [
         "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-RUNTIME-INTEGRATION-ADMISSION-REVIEW",
         "EVID-SUBJECT-HEREDITY-SPARSE-MIXED-PARENTAGE-BIRTH-ABI-ANCESTRY-EVENT-ENGINEERING",
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT",
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-PRODUCER-ENGINEERING"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Default-off local reciprocal accepted-REPRODUCE pairing producer is accepted at engineering epoch 0.276.0 after post-refactor focused 105/105 and fresh bounded FULL 63/63 over 287 core files, 5 shards, 0 failure/timeout, fingerprint 7c8c1da8a37d70c4d2c168d991e3c5cd688103a7f289a13f2b39d7aa30782367. The producer preserves ordinary accepted births/capacity/physical-parent/cost/placement ownership, uses exact frozen local SHA256 hash-greedy pairing, leaves unpaired births single-parent, and publishes bounded checkpoint/clone ancestry provenance. A pre-refactor FULL attempt was invalidated when package architecture caught sim.py=2527; birth orchestration was extracted and sim.py restored to 2497 before the accepted fresh FULL. The feature remains default-off; scientific activation, recombination fitness claims, Selection and V7 remain unqualified.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_LOCAL_RECIPROCAL_PAIRING_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
+      ],
+      "source_doc": "docs/迭代/v0.475_default_off_local_reciprocal_pairing_producer工程实现.md"
+    },
+    {
+      "id": "REVIEW_LOCAL_RECIPROCAL_PAIRING_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIM_LOCAL_RECIPROCAL_PAIRING_SCIENTIFIC_ACTIVATION_ESTIMAND_REVIEW",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Before enabling the FULL-validated default-off reciprocal pairing producer in any fresh world study, freeze the scientific activation contrast, ancestry/fitness estimand, opportunity censoring, budget, stopping rules and claim boundary without result-first changing locality, ecology or mate semantics.",
+      "parent_experiment_id": "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_PRODUCER",
+      "stop_conditions": [
+        "Zero Simulation/world/fitness/Selection and zero fresh supply during this source-first review.",
+        "Do not treat the frozen NONZERO-but-sparse opportunity result as an adequacy threshold or tune radius/density/world geometry to increase pair frequency.",
+        "Do not add passive/global donors, mate preference/search, semantic/social/knowledge/genotype/fitness/Goal mate selection or any second pairing schema.",
+        "Freeze enabled-vs-disabled config identities, ancestry/fitness estimand, opportunity censoring, sample budget and stopping rules before any fresh scientific activation.",
+        "Do not infer recombination fitness benefit, ancestry-aware Selection qualification or V7 from engineering FULL."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
+        "runtime_changes": 0,
+        "engineering_parent_full_validated": true,
+        "engineering_version": "0.276.0",
+        "producer_default": "disabled",
+        "enabled_schema": "local-reciprocal-accepted-reproduce-hash-greedy-v1",
+        "primary_opportunity_classification": "PRIMARY_NONZERO_LOCAL_RECIPROCAL_OPPORTUNITY",
+        "posthoc_supply_threshold": false,
+        "scientific_runtime_activation_authorized": false,
+        "enabled_disabled_identity_freeze_required": true,
+        "ancestry_estimand_review_required": true,
+        "fitness_estimand_review_required": true,
+        "opportunity_censoring_review_required": true,
+        "fresh_budget_and_stop_contract_required": true,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "parent_full_source_tree_sha256": "7c8c1da8a37d70c4d2c168d991e3c5cd688103a7f289a13f2b39d7aa30782367"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-PRODUCER-ENGINEERING",
         "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT"
       ],
       "formal_evidence": false,
-      "result_summary": "Registered as a separate admitted engineering unit; implementation has not started. Scientific natural pairing activation and Selection/V7 remain unauthorized.",
+      "result_summary": "Registered zero-Simulation scientific-activation/estimand review only; no producer activation or fresh world execution has occurred.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

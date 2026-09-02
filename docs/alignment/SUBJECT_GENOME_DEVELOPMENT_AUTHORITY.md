@@ -214,7 +214,7 @@ newborn 必须从 genotype 重新形成 phenotype；不得把亲代运行时的�
 - parent pair交换必须保持遗传结果exact；
 - same-config fixed loci只是阶段性bridge，不资格化variable-length genome、gene duplication或evolvable linkage。
 
-工程仍按三层分开：default-off recombination kernel/compiler 已完成组件实现与 FULL；optional two-parent genetic parentage、即时 ancestry、checkpoint/clone 和 Birth ABI integration 也已完成 FULL；第三层 natural mate acquisition、双亲物理成本与 Selection 不得与前两层自动合并。不得把显式 donor sidecar 误写成自然配偶选择。
+工程仍按三层分开：default-off recombination kernel/compiler 已完成组件实现与 FULL；optional sparse two-parent genetic parentage、即时 ancestry、checkpoint/clone 和 Birth ABI integration 也已完成 FULL；第三层的首个 default-off natural local reciprocal producer 已完成 shared-runtime implementation 与 fresh post-refactor bounded FULL。它复用双方各自已 accepted birth及普通 debit，不创造 passive donor；科学激活、其它双亲物理成本模型与 Selection 不得与前三层自动合并。不得把显式 donor sidecar或默认关闭的 producer 误写成已验证自然配偶选择。
 
 ### 10.1 natural genetic exchange 的首选桥接原则
 
@@ -237,11 +237,11 @@ frozen ordinary-world opportunity audit 已排除 primary reciprocal supply 的�
 - **mixed parentage**：default-off Birth ABI 已支持 sparse request-indexed two-parent override；unpaired accepted births继续 exact single-parent，不使用 zero/sentinel donor，也不强造 mate；
 - **ancestry measurement**：长期 ancestry 不重解释 legacy `lineage_id`，也不在 EntityState 常驻无界历史 DAG；committed `BirthAllocationPlan` + 注册后的 child subject identity 已可物化 bounded per-birth single-parent/two-parent ancestry event，study/observer按需要流式递推 tracked ancestry。
 
-这两个 prerequisite 已作为 shared-runtime/default-off substrate 完成工程与 FULL。后续 source-first insertion/cost/observer 审查已进一步准入一个**仅供独立工程实现、默认关闭**的 natural bridge：在 ordinary resolver 已冻结 accepted `BirthRequestPlan` 后、`BirthAllocation` 前，以 frozen local reciprocal accepted-`REPRODUCE` hash-greedy rule 纯粹附着 sparse genetic parentage；它不得改变 ordinary eligibility/capacity、birth count、physical parent、position/endowment 或既有 energy/fertility debit。production 实现仍必须证明 spatial-bucket edge enumeration 与 frozen exhaustive reference exact parity，并保持 unpaired birth single-parent、pre-existing parentage/malformed identity fail-closed。该 producer 当前尚未实现，也未获 scientific activation；environment/encounter 调整、passive/global donor、mate preference/search、Selection/V7 仍需后续独立准入。
+这两个 prerequisite 已作为 shared-runtime/default-off substrate 完成工程与 FULL。后续 source-first insertion/cost/observer 审查进一步准入的**仅供独立工程、默认关闭** natural bridge现已实现并通过 dedicated/focused：在 ordinary resolver 已冻结 accepted `BirthRequestPlan` 后、`BirthAllocation` 前，以 frozen local reciprocal accepted-`REPRODUCE` hash-greedy rule纯粹附着 sparse genetic parentage；ordinary eligibility/capacity、birth count、physical parent、position/endowment与既有 energy/fertility debit不变。production spatial-bucket edge enumeration对 frozen exhaustive reference exact parity，unpaired birth保持single-parent，pre-existing parentage/malformed identity fail-closed；bounded `last_birth_ancestry_events`只作checkpoint/clone provenance。**该实现已工程 FULL 接受，但 canonical/default 配置仍 disabled，scientific activation 尚未获准**；下一步必须先做 zero-Simulation activation/estimand review。environment/encounter调整、passive/global donor、mate preference/search、Selection/V7仍需后续独立准入。
 
 ## 11. 当前治理状态
 
-- Genome / developmental ownership：整体仍为 **ARCHITECTURE HYPOTHESIS / NOT IMPLEMENTED**；其中 same-config fixed-locus two-parent recombination bridge、sparse mixed single-parent/two-parent Birth ABI、即时 parentage 与 bounded birth-event ancestry 已完成 default-off shared-runtime FULL。frozen ordinary-world audit 已观察到 primary local reciprocal opportunity 非零但 supply scale 只作 sparse 描述；default-off post-resolver/pre-allocation reciprocal producer 已完成工程准入、**尚未实现且未获 scientific activation**，因此当前 unassisted birth 仍是 single-parent；
+- Genome / developmental ownership：整体仍为 **ARCHITECTURE HYPOTHESIS / NOT IMPLEMENTED**；其中 same-config fixed-locus two-parent recombination bridge、sparse mixed single-parent/two-parent Birth ABI、即时 parentage与bounded birth-event ancestry已完成default-off shared-runtime FULL。frozen ordinary-world audit观察到primary local reciprocal opportunity非零但supply scale只作sparse描述；default-off post-resolver/pre-allocation reciprocal producer现为**engineering FULL validated / scientific activation未授权**；canonical/default config仍 disabled，因此默认production仍是single-parent；
 - birth-time latent ownership：只进入长期 graph architecture 对齐，**尚未 mechanism-admitted**；
 - fully dynamic lifetime ownership：在 graph alignment 中保留完整长期设计，**当前明确不实现**；
 - Selection 的近期 scientific next action 只由 active machine state 与 fresh evidence 决定；本架构文件不能替代实验准入、结果或下一实验决策。

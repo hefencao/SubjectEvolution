@@ -11910,6 +11910,69 @@
         "EVID-SUBJECT-HEREDITY-RECIPROCAL-SUPPLY-MIXED-PARENTAGE-ANCESTRY-REVIEW"
       ],
       "claim_boundary": "Zero-Simulation source/design admission only. It authorizes a separate default-off engineering implementation of the frozen local reciprocal accepted-reproduction pairing producer. It does not implement or scientifically activate natural pairing, establish supply sufficiency or recombination fitness benefit, alter ecology/costs, authorize passive/semantic mate selection, qualify ancestry-aware Selection/V7, or change knowledge/Goal capability."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-PRODUCER-ENGINEERING",
+      "experiment_id": "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_PRODUCER",
+      "evidence_class": "ENGINEERING_INTEGRATION",
+      "status": "DEFAULT_OFF_LOCAL_RECIPROCAL_PAIRING_PRODUCER_FULL_VALIDATED",
+      "source_doc": "docs/迭代/v0.475_default_off_local_reciprocal_pairing_producer工程实现.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "engineering_version": "0.276.0",
+      "findings": {
+        "config_default": "disabled",
+        "enabled_schema": "local-reciprocal-accepted-reproduce-hash-greedy-v1",
+        "pairing_stage": "post-resolver-pre-birth-allocation",
+        "spatial_bucket_frozen_exhaustive_parity": true,
+        "accepted_request_rows_changed": false,
+        "capacity_arbitration_changed": false,
+        "birth_count_changed": false,
+        "physical_parent_changed": false,
+        "child_position_endowment_changed": false,
+        "ordinary_energy_fertility_debit_changed": false,
+        "passive_donor": false,
+        "unpaired_birth_single_parent_exact": true,
+        "malformed_or_preexisting_parentage_fail_closed": true,
+        "bounded_last_birth_ancestry_events": true,
+        "checkpoint_clone_legacy_empty_restore": true,
+        "legacy_lineage_reinterpreted": false,
+        "simulation_module_line_count": 2497,
+        "pre_refactor_full_invalidated_on_package_architecture": true,
+        "post_refactor_focused_tests_passed": 105,
+        "full_validation_core_test_files": 287,
+        "full_validation_batches": "63/63",
+        "full_validation_shards": 5,
+        "full_validation_complete": true,
+        "full_validation_passed": true,
+        "full_validation_nonzero_batches": 0,
+        "full_validation_timeouts": 0,
+        "full_validation_source_tree_sha256": "7c8c1da8a37d70c4d2c168d991e3c5cd688103a7f289a13f2b39d7aa30782367",
+        "full_validation_report_sha256": "e0f3edbeace901387f81741f71351d27f44a873028db1ac643bf9b48eeec56b3",
+        "fresh_supply_runs": 0,
+        "scientific_runtime_activation_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.475_default_off_local_reciprocal_pairing_producer工程实现.md",
+        "docs/ARCHITECTURE.md",
+        "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
+        "src/se/cfg.py",
+        "src/se/config_identity.py",
+        "src/se/runtime/reproduction_pairing.py",
+        "src/se/runtime/birth_runtime.py",
+        "src/se/runtime/birth_ancestry.py",
+        "src/se/runtime/checkpointing.py",
+        "src/se/runtime/sim.py",
+        "tests/test_local_reciprocal_reproduction_pairing.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-RUNTIME-INTEGRATION-ADMISSION-REVIEW",
+        "EVID-SUBJECT-HEREDITY-SPARSE-MIXED-PARENTAGE-BIRTH-ABI-ANCESTRY-EVENT-ENGINEERING",
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT"
+      ],
+      "claim_boundary": "Engineering acceptance only. Establishes a safe default-off natural local reciprocal genetic-parentage producer and bounded ancestry endpoint. It does not establish that the observed sparse opportunity is sufficient, that recombination improves fitness, that environment/mating policy should change, or that ancestry-aware Selection/V7 is qualified."
     }
   ]
 }
