@@ -5100,6 +5100,18 @@
         "EVID-SUBJECT-HEREDITY-TRANSPORT-FUNNEL-CAPACITY-COOCCURRENCE-REVIEW"
       ],
       "next_p0": "EXECUTE_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_AUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT",
+      "experiment_id": "EXECUTE_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_AUDIT",
+      "status": "ACCEPT_CAPACITY_ACCEPTANCE_STAGE_LOCALIZATION_REVIEW_ONLY_NEXT",
+      "source_doc": "docs/results/SUBJECT_HEREDITY_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_V1.md",
+      "decision": "Accept the frozen 409 endpoint funnel classification exactly: 1319 descriptive cross-lineage local pairs reach both valid production capacity candidates and zero reach both accepted. This directly localizes the current unchanged-baseline co-occurrence loss to capacity acceptance, but does not authorize a repair. Route only to zero-Simulation source-first comparison of capacity/reproduction semantics.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT",
+        "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-PREREGISTRATION"
+      ],
+      "next_p0": "REVIEW_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_RESULT"
     }
   ]
 }

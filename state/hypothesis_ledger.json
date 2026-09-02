@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_FRESH_409XXX_ACCEPTANCE_COOCCURRENCE_FUNNEL_TARGET_FROZEN_EXECUTION_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_CAPACITY_ACCEPTANCE_STAGE_DIRECTLY_LOCALIZED_ZERO_SIM_REVIEW_NEXT_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2338,8 +2338,8 @@
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "BINDING_CAPACITY_BOTTLENECK_ENDPOINT_FUNNEL_FROZEN_EXECUTION_PENDING",
-          "statement": "Fresh 408 raw/source support binding global capacity plus post-acceptance local pairing as a co-occurrence bottleneck, but direct endpoint attribution is still open. Fresh 409xxx now freezes unchanged-baseline role-neutral recording of local endpoints through eligibility, final REPRODUCE intent, production capacity candidate/rank/free slots, acceptance and canonical pairing; no capacity repair is yet admitted.",
+          "status": "GLOBAL_CAPACITY_ACCEPTANCE_DIRECTLY_LOCALIZED_AS_CROSS_BRANCH_COOCCURRENCE_LOSS_STAGE",
+          "statement": "Fresh 409 endpoint evidence directly observes 1,319 cross-lineage local pairs whose endpoints are both reproduction-eligible, both final REPRODUCE intents and both valid production capacity candidates, yet zero pairs have both endpoints accepted. Lost pairs carry strong BODY and SubjectVM contrast. Thus global capacity acceptance is the directly localized current co-occurrence loss stage; the correct replacement semantics are still unresolved and require zero-Simulation review before any mechanism change.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2401,10 +2401,11 @@
             "EVID-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-PREREGISTRATION",
             "EVID-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-RESULT",
             "EVID-SUBJECT-HEREDITY-TRANSPORT-FUNNEL-CAPACITY-COOCCURRENCE-REVIEW",
-            "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-PREREGISTRATION"
+            "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-PREREGISTRATION",
+            "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT"
           ],
           "next_experiment_ids": [
-            "EXECUTE_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_AUDIT"
+            "REVIEW_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_RESULT"
           ]
         },
         {
@@ -2452,8 +2453,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_LEVERAGE_UNIDENTIFIABLE_409_ACCEPTANCE_FUNNEL_EXECUTION_PENDING",
-          "statement": "Selection leverage remains unidentifiable while cross-branch reciprocal treatment formation is bottlenecked upstream. The frozen 409 endpoint funnel will localize whether local contacts fail at eligibility, final intent, production capacity rank or acceptance; it is not a Selection experiment and does not qualify V7.",
+          "status": "SELECTION_LEVERAGE_BLOCKED_UPSTREAM_BY_DIRECTLY_LOCALIZED_CAPACITY_ACCEPTANCE_STAGE",
+          "statement": "Selection leverage remains unidentifiable because cross-branch hereditary treatment is blocked upstream at capacity acceptance: 1,319 cross local pairs reach valid candidacy and none are both accepted. This is not a weak-selection result; Selection/V7 remain HOLD pending a separately admitted capacity/reproduction semantics path and later treatment requalification.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2507,10 +2508,11 @@
             "EVID-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-PREREGISTRATION",
             "EVID-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-RESULT",
             "EVID-SUBJECT-HEREDITY-TRANSPORT-FUNNEL-CAPACITY-COOCCURRENCE-REVIEW",
-            "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-PREREGISTRATION"
+            "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-PREREGISTRATION",
+            "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT"
           ],
           "next_experiment_ids": [
-            "EXECUTE_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_AUDIT"
+            "REVIEW_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_RESULT"
           ]
         },
         {
@@ -2560,9 +2562,9 @@
         }
       ],
       "next_experiment_ids": [
-        "EXECUTE_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_AUDIT"
+        "REVIEW_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_RESULT"
       ],
-      "note": "Fresh 409xxx acceptance-cooccurrence target is frozen without world execution; endpoint recording is role-neutral and production decisions remain unchanged. Next only single-use execution."
+      "note": "Fresh 409 directly localizes cross-branch co-occurrence loss to production capacity acceptance; zero-Simulation semantics review next."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -5907,7 +5909,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "EXECUTE_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_AUDIT"
+    "REVIEW_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_RESULT"
   ],
-  "note": "v0.487 freezes fresh 409101..409132 unchanged-baseline local endpoint acceptance-cooccurrence observation: contact -> both eligible -> both final REPRODUCE intent -> both valid production capacity candidates/ranks/free slots -> both accepted -> canonical reciprocal pair. No 409 world has run; target/source identities fixed, runtime/ecology unchanged, lineage descriptive only. Next P0 is single-use execution; no capacity/reproduction/population/mutation/dispersal/ecology/search/queue/ownership rescue. Selection/V7 HOLD; knowledge propagation remains independently high priority."
+  "note": "Fresh 409 role-neutral endpoint funnel directly localizes current cross-branch reciprocal treatment formation loss to global capacity acceptance: 1,319 cross-lineage local pairs reach both valid production capacity candidacy and none reach both accepted. No repair is automatic; next P0 only zero-Simulation capacity/reproduction semantics review. Selection/V7 HOLD; knowledge propagation remains independently high priority."
 }

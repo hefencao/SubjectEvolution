@@ -1,0 +1,110 @@
+{
+  "schema": "subjectevolution-local-reproduction-acceptance-cooccurrence-funnel-result-summary-v1",
+  "study_id": "LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_V1",
+  "preregistration_commit": "d735fd91c47ffdf39238bd85b4df45b4c9c07dd5",
+  "target_canonical_sha256": "17e535fc692496af4dad0b8e85562fb161aaeb8d9409c61363e22796eda90d12",
+  "target_file_sha256": "64a01a3e73aeeed23ce0377d5a51689cd7498f0ff95ce0759f1a6b2107f6ddf6",
+  "formal_result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_local_reproduction_acceptance_cooccurrence_funnel_v1",
+  "execution_file_sha256": "9ec37a43dff5a343d34ff82354add0bd5391d469f5bb437e5d2c4b232da802aa",
+  "assessment_canonical_sha256": "dc960b7b72e288d0dc6c3dd3e8afe8237534fb875b4b5de2fd5ac234b06bc0ec",
+  "assessment_file_sha256": "3ecf051f8e783db26a26ef76b7c0f0742fe8f659b03abd154bf1bcb3808235f1",
+  "panel_complete": true,
+  "source_count": 32,
+  "completed_source_count": 32,
+  "partial_source_count": 0,
+  "formal_execution_invocations": 1,
+  "automatic_resume_rerun_overwrite": false,
+  "requested_max_workers": 16,
+  "resolved_max_workers": 16,
+  "ticks_per_source": 1024,
+  "world_steps_observed": 32768,
+  "maximum_world_steps": 32768,
+  "historical_mechanical_preflight_simulation_runs": 1,
+  "historical_mechanical_preflight_simulation_step_calls": 160,
+  "historical_mechanical_preflight_seed": 401108,
+  "historical_mechanical_preflight_scientific_evidence": false,
+  "all_local_pair_stage_counts": {
+    "LOCAL_CONTACT": 901414,
+    "BOTH_REPRODUCTION_ELIGIBLE": 558462,
+    "BOTH_FINAL_REPRODUCE_INTENT": 21614,
+    "BOTH_VALID_CAPACITY_CANDIDATE": 21614,
+    "BOTH_ACCEPTED_AFTER_CAPACITY": 9,
+    "CANONICAL_RECIPROCAL_PAIR": 9
+  },
+  "same_lineage_pair_stage_counts_descriptive": {
+    "LOCAL_CONTACT": 819631,
+    "BOTH_REPRODUCTION_ELIGIBLE": 502843,
+    "BOTH_FINAL_REPRODUCE_INTENT": 20295,
+    "BOTH_VALID_CAPACITY_CANDIDATE": 20295,
+    "BOTH_ACCEPTED_AFTER_CAPACITY": 9,
+    "CANONICAL_RECIPROCAL_PAIR": 9
+  },
+  "cross_lineage_pair_stage_counts_descriptive": {
+    "LOCAL_CONTACT": 81783,
+    "BOTH_REPRODUCTION_ELIGIBLE": 55619,
+    "BOTH_FINAL_REPRODUCE_INTENT": 1319,
+    "BOTH_VALID_CAPACITY_CANDIDATE": 1319,
+    "BOTH_ACCEPTED_AFTER_CAPACITY": 0,
+    "CANONICAL_RECIPROCAL_PAIR": 0
+  },
+  "final_reproduce_intent_count": 235298,
+  "valid_capacity_candidate_count": 235298,
+  "accepted_birth_request_count": 1725,
+  "capacity_binding_tick_count": 28675,
+  "capacity_rejected_candidate_count": 233573,
+  "capacity_acceptance_fraction_descriptive": 0.0073311290363709,
+  "cross_lineage_final_intent_acceptance_pattern_counts_descriptive": {
+    "neither": 1314,
+    "one": 5,
+    "both": 0
+  },
+  "cross_lineage_candidate_capacity_rank_distribution_zero_based": {
+    "count": 2638,
+    "min": 0,
+    "q25": 2.0,
+    "median": 4.0,
+    "q75": 7.0,
+    "max": 20
+  },
+  "cross_lineage_accepted_endpoint_capacity_rank_distribution_zero_based": {
+    "count": 5,
+    "min": 0,
+    "q25": 0.0,
+    "median": 0.0,
+    "q75": 0.0,
+    "max": 0
+  },
+  "cross_lineage_rejected_endpoint_capacity_rank_distribution_zero_based": {
+    "count": 2633,
+    "min": 0,
+    "q25": 2.0,
+    "median": 4.0,
+    "q75": 7.0,
+    "max": 20
+  },
+  "cross_lineage_final_intent_body_differing_locus_distribution": {
+    "count": 1319,
+    "min": 136,
+    "q25": 136.0,
+    "median": 136.0,
+    "q75": 136.0,
+    "max": 136
+  },
+  "cross_lineage_final_intent_subject_vm_structural_differing_element_distribution": {
+    "count": 1319,
+    "min": 88,
+    "q25": 167.0,
+    "median": 184.0,
+    "q75": 196.0,
+    "max": 242
+  },
+  "classification": "CROSS_LINEAGE_BOTH_VALID_CAPACITY_CANDIDATE_PRESENT_NO_BOTH_ACCEPTED_AFTER_CAPACITY",
+  "adequacy_threshold": null,
+  "adequacy_claim": false,
+  "fitness_effect_claim": false,
+  "automatic_mechanism_change": false,
+  "selection_qualification": false,
+  "V7_authorized": false,
+  "next_p0": "REVIEW_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_RESULT",
+  "summary_sha256": "9a00754017a7e899af2f6042fb84888191fcfc1ba77385ef79b86dcdd7893b72"
+}

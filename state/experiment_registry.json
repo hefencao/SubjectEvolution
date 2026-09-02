@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_AUDIT",
+  "active_experiment_id": "EXECUTE_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_AUDIT",
   "next_experiment_ids": [
-    "EXECUTE_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_AUDIT"
+    "REVIEW_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_RESULT"
   ],
   "experiments": [
     {
@@ -29488,7 +29488,7 @@
     {
       "id": "EXECUTE_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_AUDIT",
       "type": "EXECUTION",
-      "status": "PENDING_CANONICAL_PREREG_CHECKPOINT_SINGLE_USE_EXECUTION",
+      "status": "COMPLETE_CROSS_LINEAGE_BOTH_VALID_CAPACITY_CANDIDATES_NO_BOTH_ACCEPTED_RESULT_REVIEW_NEXT_SELECTION_HOLD",
       "evidence_class": "DEVELOPMENT_OBSERVER_ONLY_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL",
       "new_mechanism": false,
       "purpose": "Execute exactly once the frozen 409101..409132 unchanged-baseline role-neutral endpoint acceptance-cooccurrence funnel and independently classify the farthest descriptive cross-lineage stage without changing reproduction/capacity/pairing or ecology.",
@@ -29556,17 +29556,105 @@
         "runtime_genetic_exchange_schema": "disabled",
         "selection_qualification": false,
         "V7_authorized": false,
-        "formal_execution_invocations": 0
+        "formal_execution_invocations": 1,
+        "simulation_runs": 32,
+        "simulation_step_calls": 32768,
+        "completed_source_count": 32,
+        "partial_source_count": 0,
+        "requested_max_workers": 16,
+        "resolved_max_workers": 16,
+        "execution_file_sha256": "9ec37a43dff5a343d34ff82354add0bd5391d469f5bb437e5d2c4b232da802aa",
+        "assessment_canonical_sha256": "dc960b7b72e288d0dc6c3dd3e8afe8237534fb875b4b5de2fd5ac234b06bc0ec",
+        "assessment_file_sha256": "3ecf051f8e783db26a26ef76b7c0f0742fe8f659b03abd154bf1bcb3808235f1",
+        "result_summary_canonical_sha256": "9a00754017a7e899af2f6042fb84888191fcfc1ba77385ef79b86dcdd7893b72",
+        "result_summary_file_sha256": "66a43ddd02afccd060257bead11064dbf69c440c021521474ebdcbe340b9dd09",
+        "classification": "CROSS_LINEAGE_BOTH_VALID_CAPACITY_CANDIDATE_PRESENT_NO_BOTH_ACCEPTED_AFTER_CAPACITY",
+        "all_local_pair_stage_counts": {
+          "LOCAL_CONTACT": 901414,
+          "BOTH_REPRODUCTION_ELIGIBLE": 558462,
+          "BOTH_FINAL_REPRODUCE_INTENT": 21614,
+          "BOTH_VALID_CAPACITY_CANDIDATE": 21614,
+          "BOTH_ACCEPTED_AFTER_CAPACITY": 9,
+          "CANONICAL_RECIPROCAL_PAIR": 9
+        },
+        "cross_lineage_pair_stage_counts_descriptive": {
+          "LOCAL_CONTACT": 81783,
+          "BOTH_REPRODUCTION_ELIGIBLE": 55619,
+          "BOTH_FINAL_REPRODUCE_INTENT": 1319,
+          "BOTH_VALID_CAPACITY_CANDIDATE": 1319,
+          "BOTH_ACCEPTED_AFTER_CAPACITY": 0,
+          "CANONICAL_RECIPROCAL_PAIR": 0
+        },
+        "final_reproduce_intent_count": 235298,
+        "valid_capacity_candidate_count": 235298,
+        "accepted_birth_request_count": 1725,
+        "capacity_binding_tick_count": 28675,
+        "capacity_rejected_candidate_count": 233573,
+        "cross_lineage_acceptance_pattern": {
+          "neither": 1314,
+          "one": 5,
+          "both": 0
+        },
+        "historical_mechanical_preflight_simulation_runs": 1,
+        "historical_mechanical_preflight_simulation_step_calls": 160,
+        "historical_mechanical_preflight_seed": 401108,
+        "historical_mechanical_preflight_scientific_evidence": false,
+        "adequacy_claim": false,
+        "fitness_effect_claim": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-PREREGISTRATION"
+        "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-PREREGISTRATION",
+        "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending single-use execution only after canonical preregistration checkpoint; no 409xxx world has run in preregistration.",
+      "result_summary": "Single-use fresh 409xxx role-neutral endpoint funnel completed 32/32. Cross-lineage local pairs progress 81783 contact -> 55619 both eligible -> 1319 both final REPRODUCE intent/valid capacity candidates -> 0 both accepted -> 0 canonical. Global capacity is binding: 235298 candidates, 1725 accepted, 233573 rejected, 28675 binding ticks. Lost cross pairs carry strong heritable contrast (BODY 136/136 all; SubjectVM structural median 184/608). This localizes unchanged-baseline loss to capacity acceptance without authorizing a repair. Selection/V7 HOLD.",
       "development_seeds": [],
       "next_experiment_ids": [
         "REVIEW_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_RESULT"
       ]
+    },
+    {
+      "id": "REVIEW_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_RESULT",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIM_CAPACITY_ACCEPTANCE_RESULT_REVIEW",
+      "evidence_class": "SOURCE_FIRST_RESULT_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Review the fresh 409 endpoint result source-first to compare capacity semantics and general reproduction ownership now that cross-lineage local endpoint pairs are directly observed through valid candidacy but never both accepted, before any capacity/reproduction mechanism change.",
+      "parent_experiment_id": "EXECUTE_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_AUDIT",
+      "source_doc": "docs/results/SUBJECT_HEREDITY_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_V1.md",
+      "stop_conditions": [
+        "Run zero new Simulation/world steps and do not rerun/resume/reassess 409xxx.",
+        "Preserve actor-level result: 1319 cross-lineage local pairs reach both valid capacity candidacy and zero reach both accepted.",
+        "Keep lineage descriptive only; result must not become lineage-based capacity/mating priority.",
+        "Compare pair-aware capacity, slot semantics, two-parent one-child, queues/delay, population/reproduction pressure and unchanged alternatives source-first before admission.",
+        "Do not result-first tune capacity/population/reproduction/mutation/dispersal/ecology/search/preference/ownership.",
+        "No adequacy/fitness claim; Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "existing_raw_and_source_only": true,
+        "parent_assessment_canonical_sha256": "dc960b7b72e288d0dc6c3dd3e8afe8237534fb875b4b5de2fd5ac234b06bc0ec",
+        "parent_result_summary_canonical_sha256": "9a00754017a7e899af2f6042fb84888191fcfc1ba77385ef79b86dcdd7893b72",
+        "cross_both_valid_candidate_pair_count": 1319,
+        "cross_both_accepted_pair_count": 0,
+        "all_local_both_valid_candidate_pair_count": 21614,
+        "all_local_both_accepted_pair_count": 9,
+        "capacity_binding_tick_count": 28675,
+        "capacity_rejected_candidate_count": 233573,
+        "adequacy_claim": false,
+        "fitness_effect_claim": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT",
+        "EVID-SUBJECT-HEREDITY-TRANSPORT-FUNNEL-CAPACITY-COOCCURRENCE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation source-first capacity-semantics result review; no repair is admitted by the classification itself.",
+      "development_seeds": [],
+      "next_experiment_ids": []
     }
   ]
 }

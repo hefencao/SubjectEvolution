@@ -13026,6 +13026,78 @@
         "EVID-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-RESULT"
       ],
       "claim_boundary": "Preregistration only. No 409xxx world execution, no adequacy or fitness claim, and no pair-aware capacity/reproduction/population/mutation/dispersal/ecology/search/queue/ownership mechanism is admitted. Selection/V7 remain HOLD."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT",
+      "experiment_id": "EXECUTE_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_AUDIT",
+      "evidence_class": "DEVELOPMENT_OBSERVER_ONLY_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL",
+      "status": "CROSS_LINEAGE_VALID_CAPACITY_CANDIDATES_NEVER_BOTH_ACCEPTED",
+      "source_doc": "docs/results/SUBJECT_HEREDITY_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_V1.md",
+      "simulation_runs": 32,
+      "simulation_step_calls": 32768,
+      "formal": false,
+      "execution_file_sha256": "9ec37a43dff5a343d34ff82354add0bd5391d469f5bb437e5d2c4b232da802aa",
+      "assessment_canonical_sha256": "dc960b7b72e288d0dc6c3dd3e8afe8237534fb875b4b5de2fd5ac234b06bc0ec",
+      "assessment_file_sha256": "3ecf051f8e783db26a26ef76b7c0f0742fe8f659b03abd154bf1bcb3808235f1",
+      "result_summary_canonical_sha256": "9a00754017a7e899af2f6042fb84888191fcfc1ba77385ef79b86dcdd7893b72",
+      "result_summary_file_sha256": "66a43ddd02afccd060257bead11064dbf69c440c021521474ebdcbe340b9dd09",
+      "findings": {
+        "classification": "CROSS_LINEAGE_BOTH_VALID_CAPACITY_CANDIDATE_PRESENT_NO_BOTH_ACCEPTED_AFTER_CAPACITY",
+        "all_local_pair_stage_counts": {
+          "LOCAL_CONTACT": 901414,
+          "BOTH_REPRODUCTION_ELIGIBLE": 558462,
+          "BOTH_FINAL_REPRODUCE_INTENT": 21614,
+          "BOTH_VALID_CAPACITY_CANDIDATE": 21614,
+          "BOTH_ACCEPTED_AFTER_CAPACITY": 9,
+          "CANONICAL_RECIPROCAL_PAIR": 9
+        },
+        "cross_lineage_pair_stage_counts_descriptive": {
+          "LOCAL_CONTACT": 81783,
+          "BOTH_REPRODUCTION_ELIGIBLE": 55619,
+          "BOTH_FINAL_REPRODUCE_INTENT": 1319,
+          "BOTH_VALID_CAPACITY_CANDIDATE": 1319,
+          "BOTH_ACCEPTED_AFTER_CAPACITY": 0,
+          "CANONICAL_RECIPROCAL_PAIR": 0
+        },
+        "capacity_binding_tick_count": 28675,
+        "capacity_rejected_candidate_count": 233573,
+        "valid_capacity_candidate_count": 235298,
+        "accepted_birth_request_count": 1725,
+        "cross_acceptance_pattern": {
+          "neither": 1314,
+          "one": 5,
+          "both": 0
+        },
+        "cross_body_differing_loci": {
+          "count": 1319,
+          "min": 136,
+          "median": 136.0,
+          "max": 136
+        },
+        "cross_subject_vm_structural_difference": {
+          "count": 1319,
+          "min": 88,
+          "median": 184.0,
+          "max": 242,
+          "width": 608
+        },
+        "adequacy_threshold": null,
+        "adequacy_claim": false,
+        "fitness_effect_claim": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_review": "REVIEW_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_RESULT"
+      },
+      "artifacts": [
+        "docs/results/SUBJECT_HEREDITY_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_V1.md",
+        "studies/heredity_local_reproduction_acceptance_cooccurrence_funnel_v1/result_summary.json",
+        "studies/heredity_local_reproduction_acceptance_cooccurrence_funnel_v1/test_postexec_result.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-PREREGISTRATION",
+        "EVID-SUBJECT-HEREDITY-TRANSPORT-FUNNEL-CAPACITY-COOCCURRENCE-REVIEW"
+      ],
+      "claim_boundary": "Fresh single-use observer evidence localizes cross-lineage endpoint loss to production capacity acceptance: both endpoints are local, eligible, final REPRODUCE intents and valid candidates, but never both accepted. It does not define adequacy or authorize pair-aware capacity/reproduction/population/queue/search/mutation/dispersal/ecology/ownership changes. Selection/V7 HOLD."
     }
   ]
 }
