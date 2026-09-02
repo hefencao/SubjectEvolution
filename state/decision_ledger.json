@@ -5064,6 +5064,18 @@
         "EVID-SUBJECT-HEREDITY-DIRECT-CONTRAST-SUPPLY-RESULT-REVIEW"
       ],
       "next_p0": "EXECUTE_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-RESULT",
+      "experiment_id": "EXECUTE_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT",
+      "status": "ACCEPT_CROSS_LINEAGE_CONTACT_PRESENT_NO_ACCEPTED_REPRODUCER_EDGE_ZERO_SIM_REVIEW_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/results/SUBJECT_HEREDITY_SPATIAL_TRANSPORT_FUNNEL_V1.md",
+      "decision": "Accept the single-use fresh 408xxx observer-only funnel result exactly as preregistered. Cross-lineage descriptive radius-1 contact is directly observed at 97,530 pair-ticks, so absence of all local cross-branch encounter is not supported. However no cross-lineage local accepted-reproducer edge occurs; all 14 local accepted-reproducer edges and all 14 prospective canonical pairs are same-lineage descriptive. Ordinary movement is active, so the next unresolved stage is contact -> same-tick accepted reproduction co-occurrence. Do not turn the descriptive lineage split into mating semantics, do not infer transport adequacy, and do not tune reproduction propensity, mutation, dispersal, locality/density, donor/search/preference or latent ownership. Next perform zero-Simulation source-first review of intent/acceptance/lifecycle owners. Selection/V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-RESULT",
+        "EVID-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-PREREGISTRATION"
+      ],
+      "next_p0": "REVIEW_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_RESULT"
     }
   ]
 }

@@ -12844,6 +12844,83 @@
         "EVID-SUBJECT-HEREDITY-DIRECT-CONTRAST-SUPPLY-RESULT-REVIEW"
       ],
       "claim_boundary": "Preregistration only. It freezes a fresh unchanged-baseline observer-only 408xxx transport funnel from ordinary movement/birth placement through local contacts, accepted reproducer edges and prospective canonical reciprocal pairs. It does not execute a fresh world, define mixing adequacy, alter movement/birth/ecology/pairing, test fitness, authorize mutation/dispersal/donor/search/preference/latent ownership, or qualify Selection/V7."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-RESULT",
+      "experiment_id": "EXECUTE_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT",
+      "evidence_class": "DEVELOPMENT_OBSERVER_ONLY_HERITABLE_SPATIAL_TRANSPORT_FUNNEL",
+      "status": "CROSS_LINEAGE_RADIUS1_CONTACT_PRESENT_NO_ACCEPTED_REPRODUCER_EDGE",
+      "source_doc": "docs/results/SUBJECT_HEREDITY_SPATIAL_TRANSPORT_FUNNEL_V1.md",
+      "simulation_runs": 32,
+      "simulation_step_calls": 32768,
+      "formal": false,
+      "preregistration_commit": "677c9652a3bccc632a9d7b8fb2bf1c96cdb2e94c",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_spatial_transport_funnel_v1",
+      "findings": {
+        "target_canonical_sha256": "45def3b5eb391167aa5eafab64d843ee3dbe22241e5a0c6317b858372ab8e881",
+        "target_file_sha256": "ed72773a15cfbe72b8e14ee9e78627f4457c1174ba4a524fd62795f51e4b7d1f",
+        "panel_complete": true,
+        "completed_source_count": 32,
+        "partial_source_count": 0,
+        "formal_execution_invocations": 1,
+        "automatic_resume_rerun_overwrite": false,
+        "requested_max_workers": 16,
+        "resolved_max_workers": 16,
+        "world_steps_observed": 32768,
+        "world_step_budget_respected": true,
+        "persistent_existing_entity_ticks": 2007068,
+        "realized_existing_entity_movement_count": 777252,
+        "movement_cell_transition_count": 89795,
+        "birth_event_count": 1719,
+        "accepted_reproduction_actor_ticks": 1719,
+        "radius1_living_contact_count": 870844,
+        "radius1_living_same_lineage_count_descriptive": 773314,
+        "radius1_living_cross_lineage_count_descriptive": 97530,
+        "local_accepted_reproducer_edge_count": 14,
+        "local_accepted_reproducer_same_lineage_edge_count_descriptive": 14,
+        "local_accepted_reproducer_cross_lineage_edge_count_descriptive": 0,
+        "canonical_pair_event_count": 14,
+        "canonical_same_lineage_pair_count_descriptive": 14,
+        "canonical_cross_lineage_pair_count_descriptive": 0,
+        "primary_classification": "CROSS_LINEAGE_RADIUS1_CONTACT_PRESENT_NO_ACCEPTED_REPRODUCER_EDGE",
+        "adequacy_threshold": null,
+        "adequacy_claim": false,
+        "fitness_effect_claim": false,
+        "automatic_mechanism_change": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "execution_file_sha256": "6a38e1b3822fb77f0bc861ac0c8c79a9263f3e196c0264972b444b1f7136f52f",
+        "assessment_canonical_sha256": "fee884828b70ac37686e285e46d368863b359f8d98f2a5958f48d7d863938c95",
+        "assessment_file_sha256": "780b747b802ecb52649a5f94f8e6214928a7bae93c2f6de67bd4c81df634ba7f",
+        "result_summary_canonical_sha256": "e30d974c9bfebca91704b0118c466ffa77342862bbcd5e9bdea745126bd6b7a6",
+        "result_summary_file_sha256": "e486f753d407f9dead3dacf4ca2257ccfadc31c8d1b684c36f2a78c7fb4602d8",
+        "historical_mechanical_preflight": {
+          "seed": 401108,
+          "simulation_runs": 2,
+          "simulation_step_calls": 176,
+          "tmp_only": true,
+          "scientific_evidence": false,
+          "formal_result_root_writes": 0
+        },
+        "next_component": "REVIEW_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_RESULT"
+      },
+      "artifacts": [
+        "docs/results/SUBJECT_HEREDITY_SPATIAL_TRANSPORT_FUNNEL_V1.md",
+        "studies/heredity_spatial_transport_funnel_v1/result_summary.json",
+        "studies/heredity_spatial_transport_funnel_v1/test_postexec_result.py",
+        "/home/unkloser/projects/SubjectEvolution-results/heredity_spatial_transport_funnel_v1/execution.json",
+        "/home/unkloser/projects/SubjectEvolution-results/heredity_spatial_transport_funnel_v1/assessment.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-PREREGISTRATION",
+        "EVID-SUBJECT-HEREDITY-DIRECT-CONTRAST-SUPPLY-RESULT-REVIEW"
+      ],
+      "claim_boundary": "Development observer-only funnel result. It establishes nonzero descriptive cross-lineage radius-1 contact in the fixed fresh panel but zero cross-lineage accepted-reproducer edge/canonical pair, while ordinary movement is active. It does not establish transport adequacy, identify one acceptance mechanism as causal, authorize lineage-aware mating or any mutation/dispersal/ecology/search/ownership change, test fitness, or qualify Selection/V7.",
+      "execution_file_sha256": "6a38e1b3822fb77f0bc861ac0c8c79a9263f3e196c0264972b444b1f7136f52f",
+      "assessment_sha256": "fee884828b70ac37686e285e46d368863b359f8d98f2a5958f48d7d863938c95",
+      "assessment_file_sha256": "780b747b802ecb52649a5f94f8e6214928a7bae93c2f6de67bd4c81df634ba7f",
+      "result_summary_sha256": "e30d974c9bfebca91704b0118c466ffa77342862bbcd5e9bdea745126bd6b7a6",
+      "result_summary_file_sha256": "e486f753d407f9dead3dacf4ca2257ccfadc31c8d1b684c36f2a78c7fb4602d8"
     }
   ]
 }

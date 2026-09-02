@@ -68,14 +68,14 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "PREREGISTER_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT",
-    "status": "FRESH_408XXX_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_TARGET_FROZEN_EXECUTION_ONLY_NEXT_SELECTION_HOLD",
-    "purpose": "Record the frozen fresh 408xxx unchanged-baseline observer-only heritable spatial transport funnel preregistration and route only to its single-use execution after canonical checkpoint.",
-    "next_p0": "EXECUTE_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT"
+    "id": "EXECUTE_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT",
+    "status": "COMPLETE_CROSS_LINEAGE_CONTACT_PRESENT_NO_ACCEPTED_REPRODUCER_EDGE_RESULT_REVIEW_NEXT_SELECTION_HOLD",
+    "purpose": "Close the single-use 408xxx observer-only spatial transport funnel result and route to zero-Simulation review of the contact-to-accepted-reproduction co-occurrence loss without mechanism rescue.",
+    "next_p0": "REVIEW_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_RESULT"
   },
-  "active_experiment_id": "PREREGISTER_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT",
+  "active_experiment_id": "EXECUTE_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT",
   "next_experiment_ids": [
-    "EXECUTE_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT"
+    "REVIEW_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_RESULT"
   ],
   "active_iteration_source": "docs/迭代/v0.485_fresh_heritable_spatial_transport_funnel预注册.md",
   "hard_blocks": [

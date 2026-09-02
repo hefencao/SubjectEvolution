@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT",
+  "active_experiment_id": "EXECUTE_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT",
   "next_experiment_ids": [
-    "EXECUTE_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT"
+    "REVIEW_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_RESULT"
   ],
   "experiments": [
     {
@@ -29202,7 +29202,7 @@
     {
       "id": "EXECUTE_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT",
       "type": "EXECUTION",
-      "status": "PENDING_CANONICAL_PREREG_CHECKPOINT_SINGLE_USE_EXECUTION",
+      "status": "COMPLETE_CROSS_LINEAGE_CONTACT_PRESENT_NO_ACCEPTED_REPRODUCER_EDGE_RESULT_REVIEW_NEXT_SELECTION_HOLD",
       "evidence_class": "DEVELOPMENT_OBSERVER_ONLY_HERITABLE_SPATIAL_TRANSPORT_FUNNEL",
       "new_mechanism": false,
       "purpose": "Execute exactly once the frozen 408101..408132 unchanged-natural-baseline observer-only transport funnel and independently classify the farthest descriptive cross-lineage funnel stage reached without changing movement, birth, ecology or pairing.",
@@ -29270,17 +29270,88 @@
         "runtime_genetic_exchange_schema": "disabled",
         "selection_qualification": false,
         "V7_authorized": false,
-        "formal_execution_invocations": 0
+        "formal_execution_invocations": 1,
+        "simulation_runs": 32,
+        "simulation_step_calls": 32768,
+        "completed_source_count": 32,
+        "partial_source_count": 0,
+        "requested_max_workers": 16,
+        "resolved_max_workers": 16,
+        "execution_file_sha256": "6a38e1b3822fb77f0bc861ac0c8c79a9263f3e196c0264972b444b1f7136f52f",
+        "assessment_canonical_sha256": "fee884828b70ac37686e285e46d368863b359f8d98f2a5958f48d7d863938c95",
+        "assessment_file_sha256": "780b747b802ecb52649a5f94f8e6214928a7bae93c2f6de67bd4c81df634ba7f",
+        "result_summary_canonical_sha256": "e30d974c9bfebca91704b0118c466ffa77342862bbcd5e9bdea745126bd6b7a6",
+        "result_summary_file_sha256": "e486f753d407f9dead3dacf4ca2257ccfadc31c8d1b684c36f2a78c7fb4602d8",
+        "classification": "CROSS_LINEAGE_RADIUS1_CONTACT_PRESENT_NO_ACCEPTED_REPRODUCER_EDGE",
+        "persistent_existing_entity_ticks": 2007068,
+        "realized_existing_entity_movement_count": 777252,
+        "movement_cell_transition_count": 89795,
+        "birth_event_count": 1719,
+        "accepted_reproduction_actor_ticks": 1719,
+        "radius1_living_contact_count": 870844,
+        "radius1_living_cross_lineage_count_descriptive": 97530,
+        "local_accepted_reproducer_edge_count": 14,
+        "local_accepted_reproducer_cross_lineage_edge_count_descriptive": 0,
+        "canonical_pair_event_count": 14,
+        "canonical_cross_lineage_pair_count_descriptive": 0,
+        "historical_mechanical_preflight_simulation_runs": 2,
+        "historical_mechanical_preflight_simulation_step_calls": 176,
+        "historical_mechanical_preflight_seed": 401108,
+        "historical_mechanical_preflight_scientific_evidence": false,
+        "adequacy_threshold": null,
+        "adequacy_claim": false,
+        "fitness_effect_claim": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-PREREGISTRATION"
+        "EVID-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-PREREGISTRATION",
+        "EVID-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-RESULT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending execution only after canonical preregistration checkpoint; no 408xxx world has run in preregistration.",
+      "result_summary": "Single-use fresh 408xxx observer-only transport funnel completed 32/32, 0 partial, exactly 32768 formal world steps. Independent assessor classification is CROSS_LINEAGE_RADIUS1_CONTACT_PRESENT_NO_ACCEPTED_REPRODUCER_EDGE: 97,530 descriptive cross-lineage radius-1 contact pair-ticks are observed, but exhaustive local accepted-reproducer cross-lineage edges are 0; all 14 accepted-reproducer edges and all 14 prospective canonical pairs are same-lineage descriptive. Ordinary movement is active (777,252 moves; 89,795 cell transitions). This localizes the next unresolved stage to contact -> same-tick accepted reproduction co-occurrence without defining adequacy or authorizing a mechanism. Selection/V7 HOLD.",
       "development_seeds": [],
       "next_experiment_ids": [
         "REVIEW_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_RESULT"
       ]
+    },
+    {
+      "id": "REVIEW_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_RESULT",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIM_SPATIAL_TRANSPORT_FUNNEL_RESULT_REVIEW",
+      "evidence_class": "SOURCE_FIRST_RESULT_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Review the fresh 408xxx funnel result source-first to decompose the observed radius-1-contact -> accepted-reproducer co-occurrence loss across existing REPRODUCE intent, acceptance/resource/capacity, lifecycle timing/state and local branch-persistence owners before any mechanism or new formal panel.",
+      "parent_experiment_id": "EXECUTE_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT",
+      "source_doc": "docs/results/SUBJECT_HEREDITY_SPATIAL_TRANSPORT_FUNNEL_V1.md",
+      "stop_conditions": [
+        "Run zero new Simulation/world steps and do not rerun, resume, extend or reassess 408xxx.",
+        "Preserve the frozen result: cross-lineage descriptive radius-1 contact is nonzero (97,530) while cross-lineage accepted-reproducer edge and canonical pair counts are zero.",
+        "Legacy lineage remains descriptive only; do not convert the result into kin avoidance, mate preference or lineage-based eligibility.",
+        "Separate REPRODUCE intent emission, acceptance/resource/capacity gates, lifecycle timing/state and local branch persistence using existing raw/source before proposing a mechanism.",
+        "Do not result-first tune reproduction propensity, mutation, dispersal, radius/density/ecology, donor/search/preference or latent ownership.",
+        "No adequacy threshold or fitness claim; Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "existing_raw_and_source_only": true,
+        "parent_assessment_canonical_sha256": "fee884828b70ac37686e285e46d368863b359f8d98f2a5958f48d7d863938c95",
+        "parent_result_summary_canonical_sha256": "e30d974c9bfebca91704b0118c466ffa77342862bbcd5e9bdea745126bd6b7a6",
+        "radius1_living_cross_lineage_count_descriptive": 97530,
+        "local_accepted_reproducer_cross_lineage_edge_count_descriptive": 0,
+        "canonical_cross_lineage_pair_count_descriptive": 0,
+        "adequacy_claim": false,
+        "fitness_effect_claim": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-RESULT",
+        "EVID-SUBJECT-HEREDITY-DIRECT-CONTRAST-SUPPLY-RESULT-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation source-first review; no reproduction/mutation/dispersal/ecology/search/selection mechanism is admitted by the funnel classification itself.",
+      "development_seeds": [],
+      "next_experiment_ids": []
     }
   ]
 }
