@@ -5015,6 +5015,18 @@
         "EVID-SUBJECT-HEREDITY-RECIPROCAL-TREATMENT-DESCENDANT-LEVERAGE-REVIEW"
       ],
       "next_p0": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-HERITABLE-CONTRAST-SUPPLY-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT",
+      "status": "FREEZE_FRESH_407XXX_DIRECT_HERITABLE_CONTRAST_SUPPLY_TARGET_EXECUTION_ONLY_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.483_fresh_local_reciprocal_heritable_contrast_supply预注册.md",
+      "decision": "Accept the fresh observer-only 407xxx preregistration without world execution. Freeze exactly 407101..407132, 1024 ticks/source and maximum 32768 world steps under the unchanged natural baseline. Pairing must be selected first by the production local reciprocal transform using accepted actor geometry/identity only; BODY genotype, full 608-element SubjectVM structural heredity and legacy lineage are read only after the pair is frozen, with lineage descriptive only. Collapse the two sparse parentage birth rows to one canonical pair event. Use only the three structural classifications and no posthoc adequacy threshold. target=e4512cfcf9327518031455728ebe35f42d058810e9cfacb744dcda41d0b48053; result root absent. Next is single-use execution only; no mutation/ecology/donor/search/preference/dispersal/latent-owner rescue, fitness claim, Selection or V7.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-HERITABLE-CONTRAST-SUPPLY-PREREGISTRATION",
+        "EVID-SUBJECT-HEREDITY-DIVERSITY-GENERATION-LOCAL-MIXING-REVIEW"
+      ],
+      "next_p0": "EXECUTE_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT"
     }
   ]
 }

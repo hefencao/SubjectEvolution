@@ -1,0 +1,15 @@
+{
+  "schema": "subjectevolution-local-reciprocal-heritable-contrast-supply-study-v1",
+  "study_id": "LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_V1",
+  "evidence_class": "PREREGISTERED_DEVELOPMENT_OBSERVER_AUDIT",
+  "purpose": "Measure direct BODY genotype and full SubjectVM structural contrast among canonical local reciprocal accepted-reproduction pairs under the unchanged natural scientific baseline.",
+  "pair_selection_order": "production pairing first; direct genetic/structural contrast read only after prospective parentage is frozen",
+  "runtime_pairing_enabled": false,
+  "runtime_changes": 0,
+  "ecology_changes": 0,
+  "legacy_lineage_role": "descriptive-sidecar-only",
+  "fitness_effect_test": false,
+  "adequacy_threshold": null,
+  "selection_qualification": false,
+  "V7_authorized": false
+}

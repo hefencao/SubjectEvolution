@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_PREREGISTRATION_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_FRESH_407XXX_HERITABLE_CONTRAST_SUPPLY_TARGET_FROZEN_EXECUTION_NEXT_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2338,8 +2338,8 @@
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "GLOBAL_STANDING_DIVERSITY_PRESENT_LOCAL_MIXING_SUPPLY_UNRESOLVED_PREREG_NEXT",
-          "statement": "The natural scientific baseline already contains broad outcome-independent founder standing BODY/SubjectVM diversity, so global variation absence is not the immediate blocker in that baseline. Observed reciprocal parents remain near-clonal and spatially isolated from descriptive cross-lineage variants. The owner question is now prospective accepted-reproduction heritable-contrast/mixing supply under unchanged ecology; production endogenous diversity generation and latent ownership remain separate architecture questions, not admitted fixes.",
+          "status": "FRESH_DIRECT_CONTRAST_SUPPLY_TARGET_FROZEN_EXECUTION_NEXT",
+          "statement": "Global standing variation exists in the scientific baseline while observed reciprocal neighborhoods were near-clonal. The fresh 407xxx unchanged-baseline target is now frozen to directly measure prospective accepted-reproduction BODY/SubjectVM contrast without changing ecology or adding mate semantics. Production endogenous diversity generation and latent ownership remain separate architecture questions, not admitted fixes.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2394,10 +2394,11 @@
             "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-V2-PREREGISTRATION",
             "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-V2-RESULT",
             "EVID-SUBJECT-HEREDITY-RECIPROCAL-TREATMENT-DESCENDANT-LEVERAGE-REVIEW",
-            "EVID-SUBJECT-HEREDITY-DIVERSITY-GENERATION-LOCAL-MIXING-REVIEW"
+            "EVID-SUBJECT-HEREDITY-DIVERSITY-GENERATION-LOCAL-MIXING-REVIEW",
+            "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-HERITABLE-CONTRAST-SUPPLY-PREREGISTRATION"
           ],
           "next_experiment_ids": [
-            "PREREGISTER_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT"
+            "EXECUTE_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT"
           ]
         },
         {
@@ -2445,8 +2446,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_LEVERAGE_UNIDENTIFIABLE_UNTIL_DIRECT_ACCEPTED_PAIR_CONTRAST_SUPPLY_IS_RESOLVED",
-          "statement": "Selection leverage remains unidentifiable because the observed reciprocal treatment neighborhoods are near-clonal. Global standing variation exists elsewhere, so the immediate prerequisite is to quantify whether canonical accepted reciprocal pairs in a fresh unchanged baseline actually contain direct heritable contrast. Do not reinterpret the prior null ancestry effect as weak selection before that supply is resolved.",
+          "status": "SELECTION_LEVERAGE_UNIDENTIFIABLE_FRESH_DIRECT_CONTRAST_SUPPLY_EXECUTION_NEXT",
+          "statement": "Selection leverage remains unidentifiable until the frozen fresh 407xxx direct accepted-pair contrast supply is observed. The preregistration itself supplies no outcome and nonzero future contrast would still not be an adequacy or fitness claim.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2493,10 +2494,11 @@
             "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-V2-PREREGISTRATION",
             "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-V2-RESULT",
             "EVID-SUBJECT-HEREDITY-RECIPROCAL-TREATMENT-DESCENDANT-LEVERAGE-REVIEW",
-            "EVID-SUBJECT-HEREDITY-DIVERSITY-GENERATION-LOCAL-MIXING-REVIEW"
+            "EVID-SUBJECT-HEREDITY-DIVERSITY-GENERATION-LOCAL-MIXING-REVIEW",
+            "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-HERITABLE-CONTRAST-SUPPLY-PREREGISTRATION"
           ],
           "next_experiment_ids": [
-            "PREREGISTER_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT"
+            "EXECUTE_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT"
           ]
         },
         {
@@ -2546,9 +2548,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREREGISTER_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT"
+        "EXECUTE_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT"
       ],
-      "note": "Zero-Simulation diversity/mixing review finds broad standing variation globally but near-clonal observed reciprocal neighborhoods. The next P0 is a fresh unchanged-baseline observer-only direct heritable-contrast supply preregistration; no mutation/ecology/donor/search/preference/dispersal/latent-owner rescue. Selection/V7 remain HOLD; knowledge propagation remains independently high priority."
+      "note": "Fresh outcome-independent 407xxx direct heritable-contrast supply target is frozen under unchanged natural ecology; no 407xxx world has executed. Next P0 is single-use observer-only execution. Pairing is geometry/identity first; BODY/SubjectVM contrast is read only afterward; nonzero contrast is not an adequacy claim. No mutation/ecology/donor/search/preference/dispersal/latent-owner rescue. Selection/V7 remain HOLD; knowledge propagation remains independently high priority."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -5893,7 +5895,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREREGISTER_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT"
+    "EXECUTE_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT"
   ],
-  "note": "Zero-Simulation diversity/mixing review finds broad standing variation globally but near-clonal observed reciprocal neighborhoods. The next P0 is a fresh unchanged-baseline observer-only direct heritable-contrast supply preregistration; no mutation/ecology/donor/search/preference/dispersal/latent-owner rescue. Selection/V7 remain HOLD; knowledge propagation remains independently high priority."
+  "note": "Fresh 407xxx unchanged-baseline observer-only direct heritable-contrast supply target is frozen preexecution. Next P0 is its single-use execution; no mechanism rescue, adequacy threshold, fitness interpretation, Selection or V7. Knowledge propagation remains independently high priority."
 }
