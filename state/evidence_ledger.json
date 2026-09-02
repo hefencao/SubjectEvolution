@@ -12263,6 +12263,104 @@
         "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-PREREGISTRATION"
       ],
       "claim_boundary": "Preregistration only. It repairs the experiment-local replay comparator and freezes a new target/root without executing any 406xxx world. It does not establish exposure support, descendant-ancestry effect, recombination fitness benefit, Selection/V7, ecology adequacy or knowledge propagation."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-V2-RESULT",
+      "experiment_id": "EXECUTE_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2",
+      "evidence_class": "DEVELOPMENT_PAIRED_COUNTERFACTUAL_ANCESTRY_FITNESS",
+      "status": "COMMON_EXPOSURE_SUPPORTED_POSITIVE_DESCENDANT_ANCESTRY_EFFECT_NOT_QUALIFIED",
+      "source_doc": "docs/results/SUBJECT_HEREDITY_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_V2.md",
+      "simulation_runs": 48,
+      "simulation_step_calls": 41653,
+      "formal": false,
+      "preregistration_commit": "4e581cb1c555adda6ded8a5f23182b9f0d6c6112",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_local_reciprocal_pairing_ancestry_fitness_v2",
+      "findings": {
+        "target_canonical_sha256": "cbdc7cf4ddeacfb2b9bf50b3f9b97ec4d085378a1ce215893043f7275bd6977b",
+        "target_file_sha256": "4307f5788308897ba68eedd9311823f181b2a14caf4765a37397d9c300146a06",
+        "panel_complete": true,
+        "completed_source_count": 32,
+        "partial_source_count": 0,
+        "formal_execution_invocations": 1,
+        "automatic_rerun_after_failure": false,
+        "world_steps_observed": 41653,
+        "world_step_budget_respected": true,
+        "common_exposure_source_count": 8,
+        "minimum_common_exposure_sources": 8,
+        "common_exposure_seeds": [
+          406102,
+          406112,
+          406114,
+          406116,
+          406117,
+          406121,
+          406122,
+          406123
+        ],
+        "exposure_tick_min_median_max": [
+          39,
+          81.0,
+          123
+        ],
+        "direction_status": "COMMON_EXPOSURE_SUPPORTED_POSITIVE_DESCENDANT_ANCESTRY_EFFECT_NOT_QUALIFIED",
+        "positive_primary_delta_source_count": 0,
+        "required_positive_primary_delta_source_count": 6,
+        "primary_delta_median": 0.0,
+        "primary_delta_values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.5,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "secondary_mediation_delta_values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "founder_attributed_post_landmark_birth_seed_count": 3,
+        "enabled_subsequent_two_parent_birth_seed_count": 1,
+        "primary_diverged_by_512_source_count": 0,
+        "primary_diverged_by_1024_source_count": 1,
+        "all_seed_itt_birth_delta_mean": 0.0,
+        "all_seed_itt_final_alive_delta_mean": 0.0,
+        "assessment_canonical_sha256": "307faa8cb9cf7697eed7af7517261615c3fbc23c791da863d17d66843496b55c",
+        "assessment_file_sha256": "9addb3c0c925e628f9f2504f5986b8951390fa810865fc0c0fffc78a7269816b",
+        "artifact_manifest_canonical_sha256": "e86705a99bed790b9ab9bc332df9fe7a270958b32438ff3356c3287b1de93389",
+        "artifact_manifest_file_sha256": "97e6f86ec4465909ab1d27f5686fc8fece536f8c2d4967bb6aebb2a9e9683436",
+        "result_summary_canonical_sha256": "f57b3d852e4beaddbcd8be58f911fba7a9295219f40968c996f0f92a21f856ed",
+        "result_summary_file_sha256": "0b3a51902538dc60b9c2d2a4f65719f7ac8b6016a50783eefb260a83a7a3ae1b",
+        "negative_effect_claim_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "artifacts": [
+        "docs/results/SUBJECT_HEREDITY_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_V2.md",
+        "studies/heredity_local_reciprocal_pairing_ancestry_fitness_v2/result_summary.json",
+        "studies/heredity_local_reciprocal_pairing_ancestry_fitness_v2/test_postexec_result.py",
+        "/home/unkloser/projects/SubjectEvolution-results/heredity_local_reciprocal_pairing_ancestry_fitness_v2/execution.json",
+        "/home/unkloser/projects/SubjectEvolution-results/heredity_local_reciprocal_pairing_ancestry_fitness_v2/assessment.json",
+        "/home/unkloser/projects/SubjectEvolution-results/heredity_local_reciprocal_pairing_ancestry_fitness_v2/artifact_manifest.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-V2-PREREGISTRATION",
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-REPLAY-IDENTITY-PREFLIGHT"
+      ],
+      "claim_boundary": "Development paired-counterfactual result. It establishes that the frozen common-exposure support floor was met but the preregistered positive descendant-ancestry direction was not qualified. It does not authorize a general negative recombination claim, result-first ecology/horizon/seed rescue, Selection, V7, knowledge propagation or Goal capability.",
+      "assessment_sha256": "307faa8cb9cf7697eed7af7517261615c3fbc23c791da863d17d66843496b55c",
+      "assessment_file_sha256": "9addb3c0c925e628f9f2504f5986b8951390fa810865fc0c0fffc78a7269816b",
+      "artifact_manifest_sha256": "e86705a99bed790b9ab9bc332df9fe7a270958b32438ff3356c3287b1de93389",
+      "artifact_manifest_file_sha256": "97e6f86ec4465909ab1d27f5686fc8fece536f8c2d4967bb6aebb2a9e9683436",
+      "result_summary_sha256": "f57b3d852e4beaddbcd8be58f911fba7a9295219f40968c996f0f92a21f856ed",
+      "result_summary_file_sha256": "0b3a51902538dc60b9c2d2a4f65719f7ac8b6016a50783eefb260a83a7a3ae1b"
     }
   ]
 }

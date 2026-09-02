@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2",
+  "active_experiment_id": "EXECUTE_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2",
   "next_experiment_ids": [
-    "EXECUTE_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2"
+    "REVIEW_LOCAL_RECIPROCAL_RECOMBINATION_TREATMENT_EXPRESSION_DESCENDANT_LEVERAGE_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -28601,12 +28601,12 @@
     {
       "id": "EXECUTE_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2",
       "type": "EXECUTION",
-      "status": "PENDING_SINGLE_USE_REPAIRED_V2_FRESH_406XXX_RECIPROCAL_ANCESTRY_FITNESS_PANEL",
+      "status": "COMPLETE_COMMON_EXPOSURE_SUPPORTED_POSITIVE_DESCENDANT_ANCESTRY_EFFECT_NOT_QUALIFIED_DIAGNOSTIC_REVIEW_NEXT_SELECTION_HOLD",
       "evidence_class": "DEVELOPMENT_PAIRED_COUNTERFACTUAL_ANCESTRY_FITNESS",
       "new_mechanism": false,
       "purpose": "Execute exactly once the accepted repaired v2 target on the unchanged frozen 406xxx panel, then run the separate raw-only independent assessment only if all 32 final source artifacts are complete.",
       "parent_experiment_id": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2",
-      "source_doc": "docs/迭代/v0.479_repaired_local_reciprocal_pairing_ancestry_fitness_v2预注册.md",
+      "source_doc": "docs/results/SUBJECT_HEREDITY_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_V2.md",
       "stop_conditions": [
         "Execute only from canonical main after exact verification of the v2 target and all 31 source identities.",
         "V2 formal result root must be absent before the first invocation; v1 result root is retired and must remain absent.",
@@ -28671,51 +28671,83 @@
           0,
           16
         ],
-        "execution_count": 0,
+        "execution_count": 1,
+        "simulation_runs": 48,
+        "simulation_step_calls": 41653,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "formal_execution_invocations": 1,
+        "completed_source_count": 32,
+        "partial_source_count": 0,
+        "common_exposure_source_count": 8,
+        "common_exposure_seeds": [
+          406102,
+          406112,
+          406114,
+          406116,
+          406117,
+          406121,
+          406122,
+          406123
+        ],
+        "direction_status": "COMMON_EXPOSURE_SUPPORTED_POSITIVE_DESCENDANT_ANCESTRY_EFFECT_NOT_QUALIFIED",
+        "positive_primary_delta_source_count": 0,
+        "required_positive_primary_delta_source_count": 6,
+        "primary_delta_median": 0.0,
+        "assessment_canonical_sha256": "307faa8cb9cf7697eed7af7517261615c3fbc23c791da863d17d66843496b55c",
+        "assessment_file_sha256": "9addb3c0c925e628f9f2504f5986b8951390fa810865fc0c0fffc78a7269816b",
+        "artifact_manifest_canonical_sha256": "e86705a99bed790b9ab9bc332df9fe7a270958b32438ff3356c3287b1de93389",
+        "result_summary_canonical_sha256": "f57b3d852e4beaddbcd8be58f911fba7a9295219f40968c996f0f92a21f856ed",
+        "automatic_rerun_after_failure": false,
+        "negative_effect_claim_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-V2-PREREGISTRATION",
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-V2-RESULT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Single-use v2 execution completed 32/32 with 0 partials and 41653 world steps. Exactly 8/32 sources had common first-opportunity exposure, meeting the frozen support floor. Direction was evaluable but positive descendant-ancestry effect was not qualified: 0/8 positive primary deltas vs 6 required, median=0, values [0,0,0,0,-0.5,0,0,0]; secondary ancestry-weighted birth-mass deltas were all zero and all-seed ITT means were zero. This does not authorize a general negative-effect claim, Selection or V7. Next is a zero-Simulation source-first review of treatment expression versus descendant leverage.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_LOCAL_RECIPROCAL_RECOMBINATION_TREATMENT_EXPRESSION_DESCENDANT_LEVERAGE_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_LOCAL_RECIPROCAL_RECOMBINATION_TREATMENT_EXPRESSION_DESCENDANT_LEVERAGE_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIM_EXISTING_RAW_TREATMENT_EXPRESSION_DESCENDANT_LEVERAGE_REVIEW",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Using only the accepted v2 source and existing formal raw artifacts, distinguish whether the non-qualified positive ancestry effect is primarily limited by landmark recombination treatment expression or by ordinary descendant survival/reproduction leverage before admitting any new experiment or mechanism change.",
+      "parent_experiment_id": "EXECUTE_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2",
+      "source_doc": "docs/results/SUBJECT_HEREDITY_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_V2.md",
+      "stop_conditions": [
+        "Run zero new Simulation/world steps and do not rerun any 406xxx source.",
+        "Preserve the v2 result classification exactly: support adequate, positive descendant-ancestry effect not qualified, no general negative-effect claim.",
+        "Audit treatment realization/contrast separately from descendant survival/reproduction leverage using existing raw checkpoints/artifacts and source contracts only.",
+        "Do not rescue the result by extending horizon, replacing seeds, changing density/world geometry/mating radius, adding passive/global donors, or tuning effect gates.",
+        "Do not modify the recombination kernel or runtime in this review; any engineering change requires a later independent admission.",
+        "Selection and V7 remain HOLD."
+      ],
+      "protocol": {
         "simulation_runs": 0,
         "simulation_step_calls": 0,
+        "parent_assessment_canonical_sha256": "307faa8cb9cf7697eed7af7517261615c3fbc23c791da863d17d66843496b55c",
+        "parent_result_summary_canonical_sha256": "f57b3d852e4beaddbcd8be58f911fba7a9295219f40968c996f0f92a21f856ed",
+        "existing_raw_only": true,
+        "treatment_expression_axis": true,
+        "descendant_leverage_axis": true,
+        "new_scientific_execution_authorized": false,
+        "runtime_change_authorized": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-V2-PREREGISTRATION"
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-V2-RESULT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending separate single-use v2 execution. No 406xxx scientific world has run.",
-      "development_seeds": [
-        406101,
-        406102,
-        406103,
-        406104,
-        406105,
-        406106,
-        406107,
-        406108,
-        406109,
-        406110,
-        406111,
-        406112,
-        406113,
-        406114,
-        406115,
-        406116,
-        406117,
-        406118,
-        406119,
-        406120,
-        406121,
-        406122,
-        406123,
-        406124,
-        406125,
-        406126,
-        406127,
-        406128,
-        406129,
-        406130,
-        406131,
-        406132
-      ],
+      "result_summary": "Pending zero-Simulation source-first review; no new world execution is authorized by the v2 result.",
+      "development_seeds": [],
       "next_experiment_ids": []
     }
   ]

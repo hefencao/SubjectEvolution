@@ -68,16 +68,16 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2",
-    "status": "PREREGISTRATION_COMPLETE_REPAIRED_SEMANTIC_LEAF_V2_TARGET_FROZEN_EXECUTION_SEPARATE",
-    "purpose": "Freeze the repaired v2 checksum-bound reciprocal ancestry/fitness target on the unchanged unexecuted 406xxx panel without executing a world.",
-    "next_p0": "EXECUTE_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2"
+    "id": "EXECUTE_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2",
+    "status": "COMPLETE_COMMON_EXPOSURE_SUPPORTED_POSITIVE_DESCENDANT_ANCESTRY_EFFECT_NOT_QUALIFIED",
+    "purpose": "Record the completed single-use v2 reciprocal pairing ancestry/fitness result and route its non-qualified positive effect to a zero-Simulation treatment-expression/descendant-leverage source review.",
+    "next_p0": "REVIEW_LOCAL_RECIPROCAL_RECOMBINATION_TREATMENT_EXPRESSION_DESCENDANT_LEVERAGE_SOURCE_FIRST"
   },
-  "active_experiment_id": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2",
+  "active_experiment_id": "EXECUTE_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2",
   "next_experiment_ids": [
-    "EXECUTE_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2"
+    "REVIEW_LOCAL_RECIPROCAL_RECOMBINATION_TREATMENT_EXPRESSION_DESCENDANT_LEVERAGE_SOURCE_FIRST"
   ],
-  "active_iteration_source": "docs/迭代/v0.479_repaired_local_reciprocal_pairing_ancestry_fitness_v2预注册.md",
+  "active_iteration_source": "docs/results/SUBJECT_HEREDITY_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_V2.md",
   "hard_blocks": [
     "TOPO-T0"
   ],

@@ -2338,8 +2338,8 @@
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "RECIPROCAL_OWNER_FULL_REPAIRED_V2_TARGET_FROZEN_EXECUTION_NEXT",
-          "statement": "The owner/runtime representation is not the immediate blocker. V2 has re-frozen the unchanged ancestry/fitness science on the still-unexecuted 406xxx panel using the existing checkpoint-authoritative semantic-leaf surface with exact comparison. The next evidence must come from the separate single-use v2 execution, not another owner or comparator rescue.",
+          "status": "RECIPROCAL_OWNER_FULL_EFFECT_NOT_QUALIFIED_TREATMENT_EXPRESSION_DESCENDANT_LEVERAGE_REVIEW_NEXT",
+          "statement": "Owner/runtime/comparator integrity is no longer the immediate blocker: v2 executed cleanly with 8/32 supported common exposures. However 0/8 exposed sources had positive descendant-ancestry delta and the median was 0. The next review must separate whether recombinant landmark treatment produces sufficient genotype/phenotype contrast from whether ordinary lifecycle gives that contrast enough descendant leverage; another owner/comparator rescue is not justified.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2391,10 +2391,11 @@
             "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW",
             "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-PREREGISTRATION",
             "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-REPLAY-IDENTITY-PREFLIGHT",
-            "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-V2-PREREGISTRATION"
+            "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-V2-PREREGISTRATION",
+            "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-V2-RESULT"
           ],
           "next_experiment_ids": [
-            "EXECUTE_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2"
+            "REVIEW_LOCAL_RECIPROCAL_RECOMBINATION_TREATMENT_EXPRESSION_DESCENDANT_LEVERAGE_SOURCE_FIRST"
           ]
         },
         {
@@ -2442,8 +2443,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "RECIPROCAL_REPAIRED_V2_ANCESTRY_FITNESS_TARGET_FROZEN_EXECUTION_NEXT_SELECTION_HOLD",
-          "statement": "No fresh effect has yet been measured. V2 now has a valid frozen comparator/target and must first test common-exposure support plus enabled-minus-disabled living genetic ancestry effect. Even a positive development-grade direction routes to later Selection review; Selection/V7 remain HOLD.",
+          "status": "RECIPROCAL_COMMON_EXPOSURE_SUPPORTED_POSITIVE_ANCESTRY_EFFECT_NOT_QUALIFIED_SELECTION_HOLD_DIAGNOSTIC_REVIEW_NEXT",
+          "statement": "The reciprocal producer now has a clean paired-counterfactual fitness readout with adequate common-exposure support, but positive descendant ancestry was not qualified: 0/8 positive deltas versus 6 required, median 0, with one -0.5 source. This does not establish a general harmful effect; it does establish that the current bridge has not produced positive Selection leverage. Selection/V7 remain HOLD while treatment expression versus descendant leverage is reviewed from existing raw evidence.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2487,10 +2488,11 @@
             "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW",
             "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-PREREGISTRATION",
             "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-REPLAY-IDENTITY-PREFLIGHT",
-            "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-V2-PREREGISTRATION"
+            "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-V2-PREREGISTRATION",
+            "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-V2-RESULT"
           ],
           "next_experiment_ids": [
-            "EXECUTE_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2"
+            "REVIEW_LOCAL_RECIPROCAL_RECOMBINATION_TREATMENT_EXPRESSION_DESCENDANT_LEVERAGE_SOURCE_FIRST"
           ]
         },
         {
@@ -2540,9 +2542,9 @@
         }
       ],
       "next_experiment_ids": [
-        "EXECUTE_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2"
+        "REVIEW_LOCAL_RECIPROCAL_RECOMBINATION_TREATMENT_EXPRESSION_DESCENDANT_LEVERAGE_SOURCE_FIRST"
       ],
-      "note": "v0.479 re-preregistered the reciprocal ancestry/fitness panel without executing 406xxx. The same 406101..406132 panel is carried forward from retired-unexecuted v1; all scientific target sections are exact to v1. Only the replay identity comparator is repaired to exact comparison over the shared _semantic_leaves surface, with a new v2 target/root. Next P0 is single-use v2 execution; Selection/V7 HOLD and knowledge propagation remains independent."
+      "note": "V2 reciprocal ancestry/fitness execution met common-exposure support exactly (8/32) but qualified no positive descendant-ancestry direction: 0/8 positive, median 0, one -0.5. Next is zero-Simulation existing-raw review of treatment expression versus descendant leverage; no result-first rescue and Selection/V7 remain HOLD."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -5887,7 +5889,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "EXECUTE_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2"
+    "REVIEW_LOCAL_RECIPROCAL_RECOMBINATION_TREATMENT_EXPRESSION_DESCENDANT_LEVERAGE_SOURCE_FIRST"
   ],
-  "note": "Scientific activation design for the FULL-validated default-off reciprocal producer is now frozen at zero Simulation: common disabled prehistory, prospective first opportunity, exact checkpoint branch, landmark cohort genetic ancestry, fixed 32-source/1024+1024 budget and no adaptive rescue. Next is preregistration only; producer remains default-off and Selection/V7 remain HOLD. Knowledge propagation remains independently high priority."
+  "note": "Single-use v2 reciprocal ancestry/fitness execution is complete: support 8/32 meets the frozen floor, but positive descendant ancestry is not qualified (0/8 positive, median 0; one -0.5). Next is a zero-Simulation existing-raw treatment-expression versus descendant-leverage review. Selection/V7 remain HOLD; knowledge propagation remains an independent high-priority emergence bottleneck."
 }
