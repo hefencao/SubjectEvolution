@@ -257,6 +257,10 @@ frozen ordinary-world opportunity audit 已排除 primary reciprocal supply 的�
 
 该 supply audit 应优先读取直接遗传量（例如 BODY genotype loci 与完整 SubjectVM structural heredity surface），legacy lineage 只能作描述性 sidecar；不得把 lineage avoidance、genetic-distance preference、global donor 或 active search 偷渡为观测器。若 unchanged baseline 的 direct contrast supply 确认不足，offspring/adult dispersal、radius/density/geometry、mutation/development 与 mate-search/preference 仍是不同机制/成本域，必须分别 source-first admission。
 
+### 10.7 hard-cap capacity 与 reciprocal transaction 语义必须分开
+
+当 ordinary reproduction 的 physical capacity owner 是“一条 accepted request消费一个实体slot”时，post-acceptance reciprocal pairing若要求双方各自保留一份 birth，就天然需要同一 tick 至少两个 free slots。若 unchanged-baseline evidence 已显示 local双方均为valid reproduction candidates但 two-slot availability缺失，则**只改变 capacity priority/rank不能被视为充分修复**；必须显式区分：(a) 保留两份 ordinary birth/debit但引入跨tick reservation/transaction，或 (b) 定义 one-slot joint two-parent birth并重新审 cost、fertility、genetic credit、physical parent、placement/endowment与progress accounting。不得用提高population cap、降低proposal pressure、temporary over-cap或mate-search绕过这组语义。任何 joint/deferred model都必须default-off、source-first独立准入，lineage/genetic distance不得成为capacity priority。
+
 ## 11. 当前治理状态
 
 - Genome / developmental ownership：整体仍为 **ARCHITECTURE HYPOTHESIS / NOT IMPLEMENTED**；其中 same-config fixed-locus two-parent recombination bridge、sparse mixed single-parent/two-parent Birth ABI、即时 parentage与bounded birth-event ancestry已完成default-off shared-runtime FULL。scientific baseline 可由 outcome-independent founder bootstrap 提供大量 standing structural variation，但这不等价于 production endogenous diversity generation；现有 direct review 已把主要未决面收敛到 reciprocal accepted-reproduction neighborhood 的 heritable-contrast / mixing supply。下一步只准入 unchanged-baseline observer-only supply preregistration，mutation、locality/density、donor/search/preference、dispersal与latent ownership仍需分别独立准入；默认production仍是single-parent；

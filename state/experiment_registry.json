@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_AUDIT",
+  "active_experiment_id": "REVIEW_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_RESULT",
   "next_experiment_ids": [
-    "REVIEW_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_RESULT"
+    "REVIEW_RECIPROCAL_ONE_SLOT_VS_DEFERRED_TWO_SLOT_TRANSACTION_SEMANTICS"
   ],
   "experiments": [
     {
@@ -29616,12 +29616,12 @@
     {
       "id": "REVIEW_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_RESULT",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIM_CAPACITY_ACCEPTANCE_RESULT_REVIEW",
+      "status": "COMPLETE_TWO_SLOT_CARDINALITY_CONFLICT_JOINT_VS_DEFERRED_TRANSACTION_SEMANTICS_REVIEW_NEXT_SELECTION_HOLD",
       "evidence_class": "SOURCE_FIRST_RESULT_REVIEW",
       "new_mechanism": false,
       "purpose": "Review the fresh 409 endpoint result source-first to compare capacity semantics and general reproduction ownership now that cross-lineage local endpoint pairs are directly observed through valid candidacy but never both accepted, before any capacity/reproduction mechanism change.",
       "parent_experiment_id": "EXECUTE_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_AUDIT",
-      "source_doc": "docs/results/SUBJECT_HEREDITY_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_V1.md",
+      "source_doc": "docs/迭代/v0.488_reproduction_capacity_acceptance_transaction_semantics_source-first审查.md",
       "stop_conditions": [
         "Run zero new Simulation/world steps and do not rerun/resume/reassess 409xxx.",
         "Preserve actor-level result: 1319 cross-lineage local pairs reach both valid capacity candidacy and zero reach both accepted.",
@@ -29645,14 +29645,60 @@
         "adequacy_claim": false,
         "fitness_effect_claim": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "classification": "CROSS_PAIR_TWO_SLOT_AVAILABILITY_ZERO_CURRENT_TWO_CHILD_RECIPROCAL_SEMANTICS_CAPACITY_CARDINALITY_INCOMPATIBLE",
+        "cross_pair_free_slots_zero": 1300,
+        "cross_pair_free_slots_one": 19,
+        "cross_pair_free_slots_two_or_more": 0,
+        "pair_aware_two_slot_ranking_sufficient": false,
+        "one_slot_joint_birth_admitted": false,
+        "deferred_two_slot_queue_admitted": false,
+        "review_path": "studies/heredity_reproduction_capacity_semantics_review_v1/review.json",
+        "review_canonical_sha256": "8cca8c4f6b21fce999fc7498a547312d479a35534cd7d1e6ee26146ea7fe34aa",
+        "review_file_sha256": "ad81e6994c47770760d3fcfa72baeac0a03cebdb133cd295daf8dd6c2f1e8525"
       },
       "evidence_ids": [
         "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT",
-        "EVID-SUBJECT-HEREDITY-TRANSPORT-FUNNEL-CAPACITY-COOCCURRENCE-REVIEW"
+        "EVID-SUBJECT-HEREDITY-TRANSPORT-FUNNEL-CAPACITY-COOCCURRENCE-REVIEW",
+        "EVID-SUBJECT-HEREDITY-REPRODUCTION-CAPACITY-TRANSACTION-SEMANTICS-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation source-first capacity-semantics result review; no repair is admitted by the classification itself.",
+      "result_summary": "Zero-Simulation frozen-raw/source review finds a stronger constraint than global rank truncation: among 1,319 descriptive cross-lineage local pairs where both endpoints are final REPRODUCE intents and valid capacity candidates, free slots are 0 for 1,300 pairs and 1 for 19 pairs; none have >=2. Current reciprocal bridge preserves two independently accepted births/two children/two ordinary debits, so pair-aware ranking alone cannot form a cross pair without changing slot/time semantics. One-slot joint reproduction and deferred two-slot queue remain candidates but are not admitted pending cost/credit/physical-ownership review. Selection/V7 HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_RECIPROCAL_ONE_SLOT_VS_DEFERRED_TWO_SLOT_TRANSACTION_SEMANTICS"
+      ]
+    },
+    {
+      "id": "REVIEW_RECIPROCAL_ONE_SLOT_VS_DEFERRED_TWO_SLOT_TRANSACTION_SEMANTICS",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIM_JOINT_VS_DEFERRED_RECIPROCAL_TRANSACTION_SEMANTICS_REVIEW",
+      "evidence_class": "SOURCE_FIRST_MECHANISM_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Compare one-slot/two-acting-parent joint reproduction against deferred two-slot reciprocal transaction semantics, with explicit cost/fertility/genetic-credit/physical-ownership/placement-endowment/progress-accounting and cross-tick state contracts before any implementation.",
+      "parent_experiment_id": "REVIEW_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_RESULT",
+      "source_doc": "docs/迭代/v0.488_reproduction_capacity_acceptance_transaction_semantics_source-first审查.md",
+      "stop_conditions": [
+        "Run zero new Simulation/world steps.",
+        "Preserve 409 raw/result and the two-slot cardinality finding exactly.",
+        "Do not treat lineage/genetic distance as capacity or mate priority.",
+        "Do not implement one-child, queue/reservation, population/proposal retuning, search or ecology changes in the review unit.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "source_first_only": true,
+        "one_slot_joint_birth_admitted": false,
+        "deferred_two_slot_queue_admitted": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-REPRODUCTION-CAPACITY-TRANSACTION-SEMANTICS-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation transaction-semantics review; no mechanism is admitted by v0.488 itself.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

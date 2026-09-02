@@ -13098,6 +13098,46 @@
         "EVID-SUBJECT-HEREDITY-TRANSPORT-FUNNEL-CAPACITY-COOCCURRENCE-REVIEW"
       ],
       "claim_boundary": "Fresh single-use observer evidence localizes cross-lineage endpoint loss to production capacity acceptance: both endpoints are local, eligible, final REPRODUCE intents and valid candidates, but never both accepted. It does not define adequacy or authorize pair-aware capacity/reproduction/population/queue/search/mutation/dispersal/ecology/ownership changes. Selection/V7 HOLD."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-REPRODUCTION-CAPACITY-TRANSACTION-SEMANTICS-REVIEW",
+      "experiment_id": "REVIEW_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_RESULT",
+      "evidence_class": "SOURCE_FIRST_RESULT_REVIEW",
+      "status": "CROSS_PAIR_TWO_SLOT_AVAILABILITY_ZERO_CURRENT_TWO_CHILD_RECIPROCAL_SEMANTICS_CAPACITY_CARDINALITY_INCOMPATIBLE",
+      "source_doc": "docs/迭代/v0.488_reproduction_capacity_acceptance_transaction_semantics_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "cross_both_valid_candidate_pair_count": 1319,
+        "cross_pair_free_slot_counts": {
+          "zero": 1300,
+          "one": 19,
+          "two_or_more": 0,
+          "max": 1
+        },
+        "current_reciprocal_pair_birth_count": 2,
+        "current_reciprocal_pair_ordinary_parent_debits": 2,
+        "pair_aware_two_slot_ranking_sufficient": false,
+        "one_slot_joint_birth_admitted": false,
+        "deferred_two_slot_queue_admitted": false,
+        "review_canonical_sha256": "8cca8c4f6b21fce999fc7498a547312d479a35534cd7d1e6ee26146ea7fe34aa",
+        "review_file_sha256": "ad81e6994c47770760d3fcfa72baeac0a03cebdb133cd295daf8dd6c2f1e8525",
+        "next_review": "REVIEW_RECIPROCAL_ONE_SLOT_VS_DEFERRED_TWO_SLOT_TRANSACTION_SEMANTICS",
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.488_reproduction_capacity_acceptance_transaction_semantics_source-first审查.md",
+        "studies/heredity_reproduction_capacity_semantics_review_v1/README.md",
+        "studies/heredity_reproduction_capacity_semantics_review_v1/run_review.py",
+        "studies/heredity_reproduction_capacity_semantics_review_v1/test_contract.py",
+        "studies/heredity_reproduction_capacity_semantics_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT"
+      ],
+      "claim_boundary": "Fresh 409 plus production source prove rank-only pair-aware capacity is insufficient under current two-child reciprocal semantics because observed cross candidate pairs never have two free slots. This does not choose one-child joint reproduction or a deferred queue, and authorizes no runtime/ecology/Selection change."
     }
   ]
 }

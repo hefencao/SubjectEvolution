@@ -5112,6 +5112,18 @@
         "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-PREREGISTRATION"
       ],
       "next_p0": "REVIEW_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_RESULT"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-REPRODUCTION-CAPACITY-TRANSACTION-SEMANTICS-REVIEW",
+      "experiment_id": "REVIEW_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_RESULT",
+      "status": "REJECT_RANK_ONLY_REPAIR_REQUIRE_TRANSACTION_SEMANTICS_REVIEW",
+      "source_doc": "docs/迭代/v0.488_reproduction_capacity_acceptance_transaction_semantics_source-first审查.md",
+      "decision": "Accept the zero-Simulation slot-cardinality localization: 0/1,319 cross both-valid-candidate pairs have two free slots, so pair-aware ranking alone cannot preserve the current two-child/two-debit reciprocal bridge. Do not admit one-slot joint reproduction or deferred queue yet; route to an explicit transaction semantics review.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-REPRODUCTION-CAPACITY-TRANSACTION-SEMANTICS-REVIEW",
+        "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT"
+      ],
+      "next_p0": "REVIEW_RECIPROCAL_ONE_SLOT_VS_DEFERRED_TWO_SLOT_TRANSACTION_SEMANTICS"
     }
   ]
 }
