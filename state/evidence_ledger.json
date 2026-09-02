@@ -13248,6 +13248,67 @@
         "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT"
       ],
       "claim_boundary": "FULL-validated default-off engineering substrate only. It establishes safe event-level joint reproduction ownership and source-derived accounting conservation; it does not activate joint reproduction scientifically, prove a fitness effect, authorize population/proposal/mutation/dispersal/ecology/search/preference changes, or qualify Selection/V7."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW",
+      "experiment_id": "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_SCIENTIFIC_ACTIVATION_REVIEW",
+      "status": "COMMON_PREHISTORY_FIRST_EFFECTIVE_JOINT_EVENT_ACTING_PARENT_DESCENDANT_ANCESTRY_PREREGISTRATION_ADMITTED",
+      "source_doc": "docs/迭代/v0.491_local_reciprocal_joint_reproduction_scientific_activation_estimand_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "fb6d6977c86439485cac51a7ad77983208c7131f649125dc7c09b78bb49d18a5",
+        "review_file_sha256": "906ef0e2a3a1a9bb41eb1892b62d67ed3d66c783ab636e7d65de7b07265abb3d",
+        "blueprint_canonical_sha256": "a368b3f8431d9d2b73885bad21150fde09880243d059a6a4ea5df1896d8f8f52",
+        "blueprint_file_sha256": "bdd3e184fd6386acd3f366aa1707ce5995ff2ca1c79b6ed84833dabcf55f995e",
+        "parent_engineering_full_validated": true,
+        "parent_engineering_full_source_tree_sha256": "d9e1c3d459aa32b173b42547207f2d14cf59ae15f9cd78fc22444de6d7952a5b",
+        "parent_engineering_full_report_sha256": "648aa769a3f9ad943efa829fb9d66bf137a5e1ffbed327a643b9852a91fae339",
+        "frozen_409_effective_exposure_prior_source_count": 32,
+        "frozen_409_effective_exposure_source_count": 30,
+        "frozen_409_accepted_joint_event_count": 71,
+        "frozen_409_first_effective_tick_min_median_max": [
+          33,
+          144.5,
+          989
+        ],
+        "frozen_409_accepted_joint_BODY_nonzero_events": 61,
+        "frozen_409_accepted_joint_SubjectVM_structural_nonzero_events": 3,
+        "effective_exposure": "first prospective accepted two-participant joint event",
+        "common_prehistory_schema": "independent-birth-v1",
+        "landmark_cohort": "pre-treatment acting parents",
+        "primary_estimand": "final_living_descendant_ancestry_mass_per_landmark_acting_parent",
+        "fresh_sources_planned": 32,
+        "exposure_window_steps": 1024,
+        "followup_steps": 1024,
+        "maximum_world_steps": 98368,
+        "minimum_effective_exposure_sources": 8,
+        "positive_source_fraction_required": 0.75,
+        "positive_median_required": true,
+        "effect_size_floor": null,
+        "physical_birth_parity_between_arms_required": false,
+        "posthoc_lineage_genotype_contrast_selection": false,
+        "scientific_activation_executed": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_preregistration": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.491_local_reciprocal_joint_reproduction_scientific_activation_estimand_source-first审查.md",
+        "studies/heredity_joint_reproduction_scientific_activation_estimand_review_v1/README.md",
+        "studies/heredity_joint_reproduction_scientific_activation_estimand_review_v1/run_review.py",
+        "studies/heredity_joint_reproduction_scientific_activation_estimand_review_v1/review.json",
+        "studies/heredity_joint_reproduction_scientific_activation_estimand_review_v1/preregistration_blueprint.json",
+        "studies/heredity_joint_reproduction_scientific_activation_estimand_review_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ENGINEERING",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ADMISSION-REVIEW",
+        "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT"
+      ],
+      "claim_boundary": "Zero-Simulation design evidence only. It admits a future fresh checksum-bound panel for the full joint transaction effect on a prospectively defined acting-parent cohort. It does not execute joint mode, isolate recombination/capacity/cost/carrier subeffects, authorize ecology or mate-semantic changes, prove fitness benefit, or qualify Selection/V7."
     }
   ]
 }

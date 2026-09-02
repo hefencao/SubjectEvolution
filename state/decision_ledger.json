@@ -5140,14 +5140,27 @@
     {
       "id": "DEC-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ENGINEERING",
       "experiment_id": "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_TRANSACTION",
-      "status": "HOLD_ACCEPTANCE_UNTIL_BOUNDED_FULL_COMPLETE",
+      "status": "ACCEPT_DEFAULT_OFF_JOINT_REPRODUCTION_TRANSACTION_AFTER_BOUNDED_FULL_SCIENTIFIC_REVIEW_NEXT",
       "source_doc": "docs/迭代/v0.490_default_off_local_reciprocal_joint_reproduction_transaction工程实现.md",
-      "decision": "Record the v0.489-admitted default-off one-slot joint reproduction transaction as implemented and focused-green at 0.277.0, but do not accept/promote the engineering until the same source fingerprint completes impact-required bounded FULL. Scientific activation, Selection and V7 remain HOLD.",
+      "decision": "Accept the 0.277.0 default-off local reciprocal joint reproduction transaction as engineering-complete after bounded FULL 288 core files / 63/63 batches / 5 shards / 0 failure-timeout on source fingerprint d9e1c3d459aa32b173b42547207f2d14cf59ae15f9cd78fc22444de6d7952a5b. Canonical production remains independent-birth-v1; no scientific activation or Selection/V7 claim follows. Route only to the zero-Simulation scientific activation/estimand review.",
       "evidence_ids": [
         "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ENGINEERING",
         "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ADMISSION-REVIEW"
       ],
-      "next_p0": "COMPLETE_BOUNDED_FULL_FOR_DEFAULT_OFF_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_TRANSACTION"
+      "next_p0": "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-JOINT-REPRODUCTION-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW",
+      "experiment_id": "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
+      "status": "ADMIT_FRESH_JOINT_DESCENDANT_ANCESTRY_PREREGISTRATION_NO_ACTIVATION_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.491_local_reciprocal_joint_reproduction_scientific_activation_estimand_source-first审查.md",
+      "decision": "Admit only a future fresh checksum-bound preregistration using one common independent-birth prehistory and prospective scratch execution of the exact production joint planner. Effective exposure is the first accepted two-participant joint event. Branch from the exact tick-start checkpoint; define the matched cohort as all pre-treatment acting parents in accepted joint events on that first effective tick. Primary is joint-minus-independent final living descendant ancestry mass per acting parent excluding the original parents. Freeze 32 fresh sources, 1024-step exposure window, 1024 additional follow-up, support floor 8, 75%-positive plus positive median and no effect-size floor. Do not select events by lineage/genotype/SubjectVM contrast and do not retune ecology/capacity/proposals. No activation in this review; Selection/V7 HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ENGINEERING",
+        "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT"
+      ],
+      "next_p0": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL"
     }
   ]
 }

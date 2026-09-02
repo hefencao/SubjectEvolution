@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_TRANSACTION",
+  "active_experiment_id": "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
+    "PREREGISTER_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL"
   ],
   "experiments": [
     {
@@ -29847,7 +29847,7 @@
     {
       "id": "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIM_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_SCIENTIFIC_ACTIVATION_ESTIMAND_REVIEW",
+      "status": "COMPLETE_COMMON_PREHISTORY_FIRST_EFFECTIVE_JOINT_EVENT_ACTING_PARENT_DESCENDANT_ANCESTRY_PREREGISTRATION_NEXT",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Before enabling the FULL-validated default-off one-slot joint reproduction transaction in any fresh world study, freeze the enabled-vs-disabled scientific contrast, opportunity censoring, ancestry/fitness estimand, fresh budget, stop rules and claim boundary without result-first changing population, proposal pressure, locality, ecology or mate semantics.",
@@ -29877,15 +29877,84 @@
         "fitness_estimand_review_required": true,
         "fresh_budget_and_stop_contract_required": true,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "review_path": "studies/heredity_joint_reproduction_scientific_activation_estimand_review_v1/review.json",
+        "review_canonical_sha256": "fb6d6977c86439485cac51a7ad77983208c7131f649125dc7c09b78bb49d18a5",
+        "review_file_sha256": "906ef0e2a3a1a9bb41eb1892b62d67ed3d66c783ab636e7d65de7b07265abb3d",
+        "preregistration_blueprint_path": "studies/heredity_joint_reproduction_scientific_activation_estimand_review_v1/preregistration_blueprint.json",
+        "preregistration_blueprint_canonical_sha256": "a368b3f8431d9d2b73885bad21150fde09880243d059a6a4ea5df1896d8f8f52",
+        "preregistration_blueprint_file_sha256": "bdd3e184fd6386acd3f366aa1707ce5995ff2ca1c79b6ed84833dabcf55f995e",
+        "effective_exposure_definition": "first prospective accepted two-participant joint event from exact production planner on common independent prehistory",
+        "common_prehistory_schema": "independent-birth-v1",
+        "common_exposure_window_steps": 1024,
+        "landmark_cohort": "all pre-treatment acting parents in accepted joint events on first effective exposure tick",
+        "primary_estimand": "final_living_descendant_ancestry_mass_per_landmark_acting_parent",
+        "exclude_original_landmark_parents_from_primary": true,
+        "followup_steps_after_landmark": 1024,
+        "fresh_source_count_planned": 32,
+        "maximum_world_steps_planned": 98368,
+        "minimum_effective_exposure_sources": 8,
+        "positive_source_fraction_required": 0.75,
+        "positive_median_required": true,
+        "effect_size_floor": null,
+        "frozen_409_prior_effective_exposure_sources": 30,
+        "frozen_409_prior_source_count": 32,
+        "frozen_409_prior_accepted_joint_events": 71,
+        "frozen_409_prior_first_tick_min_median_max": [
+          33,
+          144.5,
+          989
+        ],
+        "posthoc_lineage_genotype_contrast_selection_allowed": false,
+        "physical_birth_parity_between_arms_required": false
       },
       "evidence_ids": [
         "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ENGINEERING",
         "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ADMISSION-REVIEW",
-        "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT"
+        "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Registered zero-Simulation scientific-activation/estimand review only; no joint scientific activation or fresh world execution has occurred.",
+      "result_summary": "Zero-Simulation source-first review admits a fresh preregistration using one common independent-birth prehistory, prospective scratch application of the exact production joint planner, and the first accepted/effective joint event as the causal branch landmark. The matched cohort is the pre-treatment acting parents, not newborn rows; primary is joint-minus-independent final living descendant genetic ancestry mass per acting parent, excluding the original parent entities. Frozen 409 raw reconstructs 30/32 effective-exposure sources and 71 accepted joint events as design prior only. No scientific activation occurred; Selection/V7 remain HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL"
+      ],
+      "source_doc": "docs/迭代/v0.491_local_reciprocal_joint_reproduction_scientific_activation_estimand_source-first审查.md"
+    },
+    {
+      "id": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_FRESH_JOINT_DESCENDANT_ANCESTRY_FITNESS_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Materialize the v0.491 zero-Simulation blueprint into a checksum-bound fresh single-use target for the local reciprocal joint reproduction descendant-ancestry fitness panel without executing any world.",
+      "parent_experiment_id": "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
+      "stop_conditions": [
+        "Zero Simulation/world steps in preregistration.",
+        "Freeze fresh outcome-independent seed identities before reading any candidate scientific outcome.",
+        "Freeze exact source identities, arm configs, result root, budget, stop rules and independent raw-only assessment before execution.",
+        "No seed replacement/window extension/run-until-k/ecology or mate-semantic rescue.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
+        "runtime_changes": 0,
+        "parent_review_canonical_sha256": "fb6d6977c86439485cac51a7ad77983208c7131f649125dc7c09b78bb49d18a5",
+        "parent_blueprint_canonical_sha256": "a368b3f8431d9d2b73885bad21150fde09880243d059a6a4ea5df1896d8f8f52",
+        "fresh_source_count_planned": 32,
+        "maximum_world_steps_planned": 98368,
+        "scientific_activation_executed": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending preregistration only; no fresh seeds, target or world execution have been produced yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

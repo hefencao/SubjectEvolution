@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_JOINT_REPRODUCTION_TRANSACTION_FULL_VALIDATED_DEFAULT_OFF_SCIENTIFIC_ACTIVATION_REVIEW_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_JOINT_REPRODUCTION_ACTIVATION_ESTIMAND_REVIEW_COMPLETE_PREREGISTRATION_NEXT_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2338,8 +2338,8 @@
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "ONE_SLOT_JOINT_REPRODUCTION_TRANSACTION_OWNER_FULL_VALIDATED_DEFAULT_OFF_SCIENTIFIC_EFFECT_OPEN",
-          "statement": "Fresh 409/v0.488 localized a hard-cap slot-cardinality owner gap; v0.489 admitted a source-derived one-slot joint transaction and v0.490 has now FULL-validated the default-off 0.277.0 owner with explicit acting participation, event-level capacity and contribution-weighted costs. The runtime owner gap is closed at engineering level, but natural treatment supply/effect and scientific activation remain open.",
+          "status": "JOINT_REPRODUCTION_OWNER_FULL_VALIDATED_ACTIVATION_PREREGISTRATION_ADMITTED_EFFECT_OPEN",
+          "statement": "The one-slot joint reproduction runtime owner is FULL-validated and the v0.491 source-first review has now frozen an identifiable fresh activation design. Engineering ownership is no longer the blocker; the remaining heredity question is whether the full joint transaction produces a positive descendant genetic-contribution effect under the unchanged natural baseline.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2405,10 +2405,11 @@
             "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT",
             "EVID-SUBJECT-HEREDITY-REPRODUCTION-CAPACITY-TRANSACTION-SEMANTICS-REVIEW",
             "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ADMISSION-REVIEW",
-            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ENGINEERING"
+            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ENGINEERING",
+            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
+            "PREREGISTER_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL"
           ]
         },
         {
@@ -2456,8 +2457,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_LEVERAGE_UNIDENTIFIABLE_PENDING_JOINT_TRANSACTION_SCIENTIFIC_ACTIVATION_EFFECT",
-          "statement": "Selection leverage remains unidentifiable. The one-slot joint transaction is now FULL-validated only as a default-off substrate; no fresh enabled-vs-disabled effect or fitness evidence exists. Selection/V7 remain HOLD pending a source-first activation/estimand review and later preregistered scientific evidence.",
+          "status": "SELECTION_LEVERAGE_UNIDENTIFIABLE_JOINT_ACTIVATION_PREREGISTRATION_ADMITTED_FRESH_EFFECT_PENDING",
+          "statement": "Selection leverage remains unidentifiable. v0.491 freezes a matched acting-parent descendant-ancestry causal estimand for the full joint transaction, but no fresh enabled-vs-independent effect has been executed. Selection/V7 remain HOLD pending preregistration and later fresh evidence.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2515,10 +2516,11 @@
             "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT",
             "EVID-SUBJECT-HEREDITY-REPRODUCTION-CAPACITY-TRANSACTION-SEMANTICS-REVIEW",
             "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ADMISSION-REVIEW",
-            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ENGINEERING"
+            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ENGINEERING",
+            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
+            "PREREGISTER_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL"
           ]
         },
         {
@@ -2568,7 +2570,7 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
+        "PREREGISTER_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL"
       ],
       "note": "Fresh 409 directly localizes cross-branch co-occurrence loss to production capacity acceptance; zero-Simulation semantics review next."
     },
@@ -5915,7 +5917,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
+    "PREREGISTER_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL"
   ],
-  "note": "The v0.489-admitted one-slot local reciprocal joint reproduction transaction is implemented default-off at 0.277.0 with dedicated 12/12 and adjacent focused 78/78 green; impact-required bounded FULL is the only current gate. No scientific activation/fresh world/Selection/V7 claim is authorized."
+  "note": "v0.491 zero-Simulation review admits a fresh joint-transaction descendant-ancestry preregistration; no scientific activation has executed and Selection/V7 remain HOLD."
 }

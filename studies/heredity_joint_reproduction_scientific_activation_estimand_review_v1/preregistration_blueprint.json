@@ -1,0 +1,176 @@
+{
+  "schema": "subjectevolution-local-reciprocal-joint-reproduction-activation-prereg-blueprint-v1",
+  "evidence_class": "PREREGISTRATION_BLUEPRINT_NOT_EXECUTABLE_TARGET",
+  "parent_engineering_commit": "9a266ac5d1258371c293d12958ba55d19ef589bd",
+  "runtime_version": "0.277.0",
+  "baseline_context": {
+    "config": "configs/mvp_small.json",
+    "world_override": {
+      "initial_entities": 24,
+      "max_entities": 64
+    },
+    "grid": [
+      64,
+      64
+    ],
+    "periodic": true,
+    "subject_vm_source": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+    "thought_event_capacity_per_subject": 64,
+    "thought_event_retention_ticks": 48,
+    "standing_graph_bootstrap_same_both_arms": true,
+    "environment_or_density_retuning": false
+  },
+  "source_panel": {
+    "fresh_source_count": 32,
+    "exact_seeds_frozen_only_in_next_preregistration": true,
+    "outcome_independent_freshness_audit_required": true,
+    "replacement_after_no_exposure": false,
+    "adaptive_extension": false,
+    "run_until_k_exposures": false
+  },
+  "common_prehistory_contract": {
+    "runtime_transaction_schema": "independent-birth-v1",
+    "runtime_genetic_exchange_schema": "disabled",
+    "exposure_window_steps": 1024,
+    "one_shared_independent_prehistory_per_source": true,
+    "observer_captures_exact_production_valid_candidate_order": true,
+    "prospective_joint_plan_function": "se.runtime.reproduction_transaction.plan_joint_reproduction_birth_requests",
+    "prospective_joint_schema": "local-reciprocal-joint-birth-v1",
+    "prospective_resolutions_are_scratch_only": true,
+    "observer_returns_original_independent_runtime_plan": true,
+    "effective_exposure_definition": "prospective joint plan contains at least one accepted two-participant joint event",
+    "pair_formed_but_no_joint_event_accepted_is_not_effective_exposure": true,
+    "no_effective_exposure_scout_requires_causal_resolution_and_accepted-birth parity": true,
+    "tick_start_checkpoint_saved_before_scout_step": true,
+    "no_effective_exposure_scout_step_becomes_next_common_state": true,
+    "first_effective_exposure_scout_step_discarded_before_branching": true,
+    "no_exposure_by_1024_is_structural_zero_effective_treatment": true
+  },
+  "branch_contract": {
+    "arms": [
+      "independent-birth-v1",
+      "local-reciprocal-joint-birth-v1"
+    ],
+    "only_scientific_config_difference": "entities.reproduction_transaction_schema",
+    "runtime_genetic_exchange_schema_both_arms": "disabled",
+    "same_tick_start_checkpoint": true,
+    "landmark_step_reexecuted_in_both_arms": true,
+    "post_landmark_followup_steps_excluding_landmark": 1024,
+    "pre_resolver_snapshot_and_policy_intents_exact": true,
+    "valid_reproduce_candidate_set_and_order_exact_before_transaction": true,
+    "disabled_landmark_replay_exact_to_discarded_scout": true,
+    "enabled_landmark_joint_plan_exact_to_prospective_scratch_plan": true,
+    "physical_birth_allocation_exact_between_arms_required": false,
+    "birth_count_exact_between_arms_required": false,
+    "acting_success_and_energy_cost_exact_between_arms_required": false,
+    "compatibility_carrier_exact_between_arms_required": false,
+    "reason_differences_allowed": "These fields are part of the admitted joint transaction treatment itself.",
+    "observer_may_not_write_runtime": true,
+    "worker_count_scientific_identity": false
+  },
+  "landmark_parent_cohort_contract": {
+    "cohort_members": "all distinct acting parent identities in every accepted joint event on the first effective exposure tick",
+    "cohort_is_defined_at_tick_start_before_treatment": true,
+    "do_not_choose_one_event_if_multiple_are_accepted_same_tick": true,
+    "do_not_filter_by_lineage_body_or_subject_vm_contrast": true,
+    "minimum_participant_count": 2,
+    "each_landmark_participant_ancestry_credit": 1.0,
+    "all_other_entities_credit_at_landmark": 0.0,
+    "normalize_by_landmark_participant_count": true,
+    "exclude_original_landmark_parent_entity_ids_from_final_descendant_mass": true
+  },
+  "ancestry_observer_contract": {
+    "runtime_history_owner_added": false,
+    "materializer": "se.runtime.birth_ancestry.materialize_birth_ancestry_events",
+    "same_materializer_both_arms": true,
+    "legacy_lineage_id_used_for_primary": false,
+    "single_parent_rule": "child_credit = parent_credit",
+    "two_parent_rule": "child_credit = 0.5 * parent_a_credit + 0.5 * parent_b_credit",
+    "credit_map_study_local": true,
+    "dead_parent_credit_retained_for_audit_only": true
+  },
+  "estimands": {
+    "primary_conditional_causal": {
+      "name": "final_living_descendant_ancestry_mass_per_landmark_acting_parent",
+      "delta": "joint - independent",
+      "endpoint": "after landmark step plus 1024 additional steps",
+      "definition": "Sum landmark-parent genetic ancestry credit over alive entities excluding the original landmark parent entity IDs, then divide by the number of landmark acting parents.",
+      "interprets_full_joint_transaction": true,
+      "does_not_isolate_recombination_from_capacity_cost_or_carrier": true,
+      "designer_reward": false
+    },
+    "secondary_descendant_birth_mediation": {
+      "name": "cumulative_ancestry_weighted_descendant_birth_mass_per_landmark_acting_parent",
+      "delta": "joint - independent",
+      "landmark_births_included": true
+    },
+    "secondary_all_source_itt": {
+      "fields": [
+        "cumulative_births_per_initial",
+        "final_alive",
+        "reproduction_accepted_participant_count",
+        "ordinary_deaths"
+      ],
+      "unexposed_source_delta": 0.0,
+      "qualification_gate": false
+    },
+    "descriptive_treatment_mediation": [
+      "first_effective_exposure_tick",
+      "accepted_joint_event_count_at_landmark",
+      "landmark_participant_count",
+      "landmark_parent_BODY_differing_loci",
+      "landmark_parent_SubjectVM_structural_differing_elements",
+      "same_legacy_lineage_descriptive_only",
+      "landmark_birth_count_by_arm",
+      "landmark_successful_reproduction_participant_count_by_arm",
+      "landmark_energy_and_fertility_debit_by_arm",
+      "ancestry_mass_at_post_landmark_steps_256_512_1024",
+      "subsequent_joint_birth_count_enabled_arm"
+    ]
+  },
+  "support_and_direction_contract": {
+    "minimum_effective_exposure_sources": 8,
+    "insufficient_support_status": "INSUFFICIENT_EFFECTIVE_JOINT_EXPOSURE_SUPPORT_NO_EFFECT_SIGN_CLAIM",
+    "direction_evaluated_only_if_support_floor_met": true,
+    "positive_source_fraction_required": 0.75,
+    "required_positive_source_count_formula": "ceil(0.75 * effective_exposure_source_count)",
+    "positive_median_primary_delta_required": true,
+    "effect_size_floor": null,
+    "precedent": "Reuse the existing replicated direction convention (6/8 positive plus positive median; no result-tuned effect floor).",
+    "positive_status": "DEVELOPMENT_GRADE_POSITIVE_JOINT_PARENT_DESCENDANT_ANCESTRY_EFFECT",
+    "nonpositive_status": "COMMON_EXPOSURE_SUPPORTED_POSITIVE_JOINT_PARENT_DESCENDANT_ANCESTRY_EFFECT_NOT_QUALIFIED",
+    "selection_qualification": false,
+    "V7_authorized": false
+  },
+  "validity_and_stop_contract": {
+    "initial_checkpoint_semantic_state_exact": true,
+    "pre_resolver_snapshot_and_intents_exact_at_landmark": true,
+    "disabled_landmark_replay_exact": true,
+    "prospective_vs_enabled_joint_plan_exact": true,
+    "malformed_participant_or_ancestry_identity": "FAIL_CLOSED",
+    "runtime_exception_or_partial_source": "HALT_PANEL_NO_AUTOMATIC_RERUN",
+    "no_seed_replacement": true,
+    "no_window_extension": true,
+    "no_run_until_k": true,
+    "no_population_proposal_movement_mutation_radius_density_retuning": true,
+    "no_lineage_genotype_fitness_mate_selection": true,
+    "no_old_post_acceptance_exchange": true,
+    "scientific_assessment_independent_raw_only": true
+  },
+  "maximum_execution_budget": {
+    "common_prehistory_steps": 32768,
+    "branch_steps_if_all_sources_exposed": 65600,
+    "maximum_total_world_steps": 98368,
+    "simulation_runs_in_this_review": 0
+  },
+  "claim_boundary": "A future fresh panel may qualify only a development-grade causal effect of the full default-off joint reproduction transaction on the realized living descendant genetic contribution of a prospectively defined acting-parent cohort. A positive result does not separate recombination, event-capacity grouping, contribution-weighted settlement, or carrier placement; it does not establish generic sexual reproduction superiority, alter ecology/mate semantics, or qualify Selection/V7.",
+  "example_required_positive_counts": {
+    "8": 6,
+    "12": 9,
+    "16": 12,
+    "24": 18,
+    "30": 23,
+    "32": 24
+  },
+  "canonical_sha256": "a368b3f8431d9d2b73885bad21150fde09880243d059a6a4ea5df1896d8f8f52"
+}
