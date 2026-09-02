@@ -1,0 +1,155 @@
+{
+  "schema": "subjectevolution-local-reciprocal-pairing-activation-prereg-blueprint-v1",
+  "evidence_class": "PREREGISTRATION_BLUEPRINT_NOT_EXECUTABLE_TARGET",
+  "parent_engineering_commit": "83c5fcac80069a5b2181db7131630ba96b20f2b8",
+  "runtime_version": "0.276.0",
+  "baseline_context": {
+    "config": "configs/mvp_small.json",
+    "world_override": {
+      "initial_entities": 24,
+      "max_entities": 64
+    },
+    "grid": [
+      64,
+      64
+    ],
+    "periodic": true,
+    "subject_vm_source": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+    "thought_event_capacity_per_subject": 64,
+    "thought_event_retention_ticks": 48,
+    "environment_or_density_retuning": false
+  },
+  "source_panel": {
+    "fresh_seed_pair_count": 32,
+    "exact_seed_values_frozen_in_next_preregistration": true,
+    "seed_derivation_must_be_outcome_independent": true,
+    "seed_freshness_audit_required": true,
+    "development_or_prior_formal_seed_overlap_allowed": false,
+    "replacement_after_no_exposure": false,
+    "adaptive_extension": false,
+    "run_until_k_exposures": false
+  },
+  "common_prehistory_contract": {
+    "canonical_schema": "disabled",
+    "observer_only_pairing_schema": "local-reciprocal-accepted-reproduce-hash-greedy-v1",
+    "exposure_window_steps": 1024,
+    "one_shared_disabled_prehistory_per_seed": true,
+    "observer_returns_original_birth_request_plan": true,
+    "prospective_opportunity_uses_exact_production_pairing_transform": true,
+    "tick_start_checkpoint_saved_before_scout_step": true,
+    "no_pair_scout_step_becomes_next_common_state": true,
+    "first_pair_scout_step_discarded_before_branching": true,
+    "first_pair_branch_source_is_exact_tick_start_checkpoint": true,
+    "no_exposure_by_window_is_structural_zero_treatment": true
+  },
+  "branch_contract": {
+    "arms": [
+      "pairing-disabled",
+      "local-reciprocal-pairing-enabled"
+    ],
+    "only_config_difference": "entities.reproduction_genetic_exchange_schema",
+    "enabled_schema": "local-reciprocal-accepted-reproduce-hash-greedy-v1",
+    "landmark_step_reexecuted_in_both_arms": true,
+    "post_landmark_followup_steps_excluding_landmark": 1024,
+    "physical_birth_allocation_exact_after_stripping_genetic_parentage": true,
+    "same_source_rows_parents_slots_offspring_ids_capacity_provenance": true,
+    "observer_only_instrumentation_may_not_write_runtime": true,
+    "worker_count_scientific_identity": false
+  },
+  "landmark_cohort_contract": {
+    "cohort_members": "all newborn request rows receiving two-parent override on the first prospective exposure tick",
+    "disabled_arm_members": "newborns at the same request rows / offspring entity identities",
+    "minimum_founder_count": 2,
+    "all_landmark_founders_credit": 1.0,
+    "all_other_entities_credit_at_landmark": 0.0,
+    "normalize_by_landmark_founder_count": true,
+    "do_not_select_one_pair_if_multiple_pairs_occur_same_tick": true
+  },
+  "ancestry_observer_contract": {
+    "runtime_history_owner_added": false,
+    "materializer": "se.runtime.birth_ancestry.materialize_birth_ancestry_events",
+    "same_materializer_used_both_arms": true,
+    "legacy_lineage_id_used": false,
+    "single_parent_rule": "child_credit = parent_credit",
+    "two_parent_rule": "child_credit = 0.5 * parent_a_credit + 0.5 * parent_b_credit",
+    "credit_range": [
+      0.0,
+      1.0
+    ],
+    "credit_map_is_study_local": true,
+    "parent_credit_retained_after_parent_death_for_audit_only": true
+  },
+  "estimands": {
+    "primary_conditional_causal": {
+      "name": "final_living_genetic_ancestry_mass_per_landmark_founder",
+      "delta": "enabled - disabled",
+      "endpoint": "after 1024 additional post-landmark steps",
+      "definition": "sum study-local landmark ancestry credit over alive entities, divided by landmark founder count",
+      "designer_reward": false,
+      "semantic_success_label": false
+    },
+    "secondary_mediation": {
+      "name": "post_landmark_cumulative_ancestry_weighted_birth_mass_per_founder",
+      "delta": "enabled - disabled",
+      "landmark_births_included": false
+    },
+    "secondary_all_seed_itt": {
+      "fields": [
+        "cumulative_births_per_initial",
+        "final_alive"
+      ],
+      "unexposed_source_delta": 0.0,
+      "qualification_gate": false
+    },
+    "descriptive": [
+      "first_opportunity_tick",
+      "landmark_founder_count",
+      "subsequent_two_parent_birth_count",
+      "ancestry_mass_at_post_landmark_steps_256_512_1024",
+      "ordinary_births_and_deaths"
+    ]
+  },
+  "support_and_direction_contract": {
+    "minimum_common_exposure_sources": 8,
+    "insufficient_support_status": "INSUFFICIENT_COMMON_EXPOSURE_SUPPORT_NO_EFFECT_SIGN_CLAIM",
+    "direction_evaluated_only_if_support_floor_met": true,
+    "positive_source_fraction_required": 0.75,
+    "required_positive_source_count_formula": "ceil(0.75 * common_exposure_source_count)",
+    "positive_median_primary_delta_required": true,
+    "effect_size_floor": null,
+    "precedent": "project replicated selection-direction contracts use 6/8 positive sources and positive-median/no tuned effect-size floor",
+    "positive_status": "DEVELOPMENT_GRADE_POSITIVE_DESCENDANT_ANCESTRY_EFFECT",
+    "nonpositive_status": "COMMON_EXPOSURE_SUPPORTED_POSITIVE_DESCENDANT_ANCESTRY_EFFECT_NOT_QUALIFIED",
+    "selection_qualification": false,
+    "V7_authorized": false
+  },
+  "validity_and_stop_contract": {
+    "prehistory_config_normalized_exact": true,
+    "common_source_checkpoint_exact": true,
+    "landmark_disabled_branch_replay_exact_to_discarded_scout_step": true,
+    "landmark_physical_birth_allocation_exact_between_arms": true,
+    "malformed_ancestry_or_missing_parent_identity": "FAIL_CLOSED",
+    "runtime_exception_or_partial_source": "HALT_PANEL_NO_AUTOMATIC_RERUN",
+    "no_seed_replacement": true,
+    "no_window_extension": true,
+    "no_radius_density_world_retuning": true,
+    "no_passive_global_semantic_mate_rescue": true,
+    "auxiliary_dense_context_can_rescue": false,
+    "scientific_assessment_is_independent_raw_only": true
+  },
+  "maximum_execution_budget": {
+    "common_prehistory_steps": 32768,
+    "branch_steps_if_all_sources_exposed": 65600,
+    "maximum_total_world_steps": 98368,
+    "simulation_runs_in_this_review": 0
+  },
+  "claim_boundary": "A future preregistered panel may qualify only a development-grade causal effect of enabling the frozen local reciprocal producer on the realized living genetic ancestry of a prospectively defined first-opportunity newborn cohort. It does not establish global ecological adequacy, generic recombination superiority, mate preference/search, environment retuning, knowledge propagation, automatic Selection qualification, or V7.",
+  "example_required_positive_counts": {
+    "8": 6,
+    "12": 9,
+    "16": 12,
+    "24": 18,
+    "32": 24
+  },
+  "canonical_sha256": "cef9fba8ef5ac1d48b74df5ce5e4ca7f98d8c298df45c131f6e1e53132f2b00b"
+}

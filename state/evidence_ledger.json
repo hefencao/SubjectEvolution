@@ -11973,6 +11973,62 @@
         "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT"
       ],
       "claim_boundary": "Engineering acceptance only. Establishes a safe default-off natural local reciprocal genetic-parentage producer and bounded ancestry endpoint. It does not establish that the observed sparse opportunity is sufficient, that recombination improves fitness, that environment/mating policy should change, or that ancestry-aware Selection/V7 is qualified."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW",
+      "experiment_id": "REVIEW_LOCAL_RECIPROCAL_PAIRING_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "COMMON_PREHISTORY_FIRST_OPPORTUNITY_LANDMARK_ANCESTRY_FITNESS_PREREGISTRATION_ADMITTED",
+      "source_doc": "docs/迭代/v0.476_local_reciprocal_pairing_scientific_activation_estimand_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "1674a661c71677f1c8614858846f47e38bfad284d69df5c51c98f4e073d19508",
+        "review_file_sha256": "bb69624d61708788fe581ff898ec8f66cae9cd92e68d4f6fc8d0e88507e7db4a",
+        "blueprint_canonical_sha256": "cef9fba8ef5ac1d48b74df5ce5e4ca7f98d8c298df45c131f6e1e53132f2b00b",
+        "blueprint_file_sha256": "f4ae18a026ab48e64e01470cbbca3053a9eaa1f161933b6f8954423f5340b17d",
+        "parent_producer_full_validated": true,
+        "frozen_primary_opportunity_nonzero": true,
+        "frozen_supply_adequacy_threshold_defined": false,
+        "all_seed_itt_primary_rejected_due_sparse_treatment_dilution": true,
+        "all_seed_itt_secondary_admitted": true,
+        "posthoc_enabled_exposed_only_rejected": true,
+        "adaptive_run_until_exposure_rejected": true,
+        "common_disabled_prehistory_first_prospective_pair_checkpoint_branch_admitted": true,
+        "fresh_sources_planned": 32,
+        "exposure_window_steps": 1024,
+        "post_landmark_followup_steps": 1024,
+        "maximum_world_steps": 98368,
+        "primary_estimand": "final_living_genetic_ancestry_mass_per_landmark_founder",
+        "study_local_recursive_ancestry": true,
+        "legacy_lineage_used": false,
+        "minimum_common_exposure_sources": 8,
+        "positive_source_fraction_required": 0.75,
+        "positive_median_required": true,
+        "effect_size_floor": null,
+        "seed_replacement": false,
+        "window_extension": false,
+        "auxiliary_dense_rescue": false,
+        "scientific_activation_executed": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_preregistration": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.476_local_reciprocal_pairing_scientific_activation_estimand_source-first审查.md",
+        "studies/heredity_local_reciprocal_pairing_scientific_activation_estimand_review_v1/README.md",
+        "studies/heredity_local_reciprocal_pairing_scientific_activation_estimand_review_v1/run_review.py",
+        "studies/heredity_local_reciprocal_pairing_scientific_activation_estimand_review_v1/review.json",
+        "studies/heredity_local_reciprocal_pairing_scientific_activation_estimand_review_v1/preregistration_blueprint.json",
+        "studies/heredity_local_reciprocal_pairing_scientific_activation_estimand_review_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-PRODUCER-ENGINEERING",
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT",
+        "EVID-SUBJECT-HEREDITY-RECIPROCAL-SUPPLY-MIXED-PARENTAGE-ANCESTRY-REVIEW"
+      ],
+      "claim_boundary": "Zero-Simulation scientific-design evidence only. Admits a preregistration blueprint for a common-prehistory first-opportunity paired counterfactual and genetic-ancestry fitness estimand. It does not execute or qualify scientific producer activation, prove recombination benefit, justify ecology/mate changes, qualify Selection/V7, or address knowledge propagation."
     }
   ]
 }

@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_HEREDITY_DEFAULT_OFF_RECIPROCAL_PRODUCER_FULL_SCIENTIFIC_ACTIVATION_ESTIMAND_REVIEW_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_HEREDITY_RECIPROCAL_ACTIVATION_ESTIMAND_FROZEN_FRESH_PREREGISTRATION_NEXT_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2338,8 +2338,8 @@
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "DEFAULT_OFF_LOCAL_RECIPROCAL_COPARENT_OWNER_FULL_VALIDATED_SCIENTIFIC_ACTIVATION_UNQUALIFIED",
-          "statement": "The production runtime now has a FULL-validated default-off role-neutral local reciprocal coparent producer plus sparse mixed Birth ABI and bounded ancestry provenance. The owner/representation gap is therefore closed at engineering grade, while scientific activation and ecological/fitness consequences remain unqualified because canonical/default production keeps the feature disabled and frozen opportunity supply is only nonzero-but-sparse.",
+          "status": "DEFAULT_OFF_RECIPROCAL_OWNER_FULL_SCIENTIFIC_ACTIVATION_CAUSAL_ESTIMAND_FROZEN_PREREG_NEXT",
+          "statement": "The local reciprocal coparent owner is engineering FULL-validated and the scientific activation estimand is now source-first frozen: common untreated prehistory, prospective first opportunity, exact checkpoint branch and study-local ancestry. The remaining question is empirical descendant-ancestry effect under a fresh preregistered activation panel, not owner/representation availability.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2387,10 +2387,11 @@
             "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT",
             "EVID-SUBJECT-HEREDITY-RECIPROCAL-SUPPLY-MIXED-PARENTAGE-ANCESTRY-REVIEW",
             "EVID-SUBJECT-HEREDITY-SPARSE-MIXED-PARENTAGE-BIRTH-ABI-ANCESTRY-EVENT-ENGINEERING",
-            "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-PRODUCER-ENGINEERING"
+            "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-PRODUCER-ENGINEERING",
+            "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_LOCAL_RECIPROCAL_PAIRING_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
+            "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL"
           ]
         },
         {
@@ -2438,8 +2439,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "RECIPROCAL_PRODUCER_ENGINEERING_FULL_SCIENTIFIC_ACTIVATION_AND_FITNESS_ESTIMAND_REVIEW_NEXT_SELECTION_HOLD",
-          "statement": "A default-off reciprocal producer is now engineering FULL-validated, but this is not Selection evidence. A separate source-first review must freeze enabled-vs-disabled scientific activation, ancestry/fitness estimands, opportunity censoring and fresh budget before any causal recombination-benefit study; Selection and V7 remain HOLD.",
+          "status": "RECIPROCAL_ACTIVATION_ANCESTRY_FITNESS_ESTIMAND_FROZEN_FRESH_PREREG_NEXT_SELECTION_HOLD",
+          "statement": "Engineering support is insufficient for Selection. The next fresh panel must first distinguish common-opportunity support from enabled-vs-disabled living genetic ancestry effect; even a positive development-grade direction routes to a separate Selection review rather than automatic qualification.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2479,10 +2480,11 @@
             "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT",
             "EVID-SUBJECT-HEREDITY-RECIPROCAL-SUPPLY-MIXED-PARENTAGE-ANCESTRY-REVIEW",
             "EVID-SUBJECT-HEREDITY-SPARSE-MIXED-PARENTAGE-BIRTH-ABI-ANCESTRY-EVENT-ENGINEERING",
-            "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-PRODUCER-ENGINEERING"
+            "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-PRODUCER-ENGINEERING",
+            "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_LOCAL_RECIPROCAL_PAIRING_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
+            "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL"
           ]
         },
         {
@@ -2532,7 +2534,7 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_LOCAL_RECIPROCAL_PAIRING_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
+        "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL"
       ],
       "note": "v0.471 freezes a recombination-OFF ordinary-world opportunity audit before any natural pairing implementation. Primary uses the existing low-density natural SubjectVM inheritance baseline; auxiliary uses a denser existing ordinary replay world only to expose encounter-scale sensitivity. Exact resolver-position and accepted-parent observer surfaces are frozen; zero/nonzero primary outcome routes different source-first reviews and never directly authorizes runtime pairing. Knowledge propagation remains independent high priority; Selection/V7 HOLD."
     },
@@ -5879,7 +5881,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_LOCAL_RECIPROCAL_PAIRING_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
+    "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL"
   ],
-  "note": "0.276.0 default-off local reciprocal accepted-REPRODUCE pairing producer is FULL-validated on fresh post-refactor fingerprint. Canonical/default production remains disabled/single-parent. Next is zero-Simulation scientific activation/estimand review; no fresh producer activation, fitness benefit, Selection or V7 is yet qualified. Knowledge propagation remains an independent high-priority line."
+  "note": "Scientific activation design for the FULL-validated default-off reciprocal producer is now frozen at zero Simulation: common disabled prehistory, prospective first opportunity, exact checkpoint branch, landmark cohort genetic ancestry, fixed 32-source/1024+1024 budget and no adaptive rescue. Next is preregistration only; producer remains default-off and Selection/V7 remain HOLD. Knowledge propagation remains independently high priority."
 }

@@ -4930,6 +4930,19 @@
         "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT"
       ],
       "next_p0": "REVIEW_LOCAL_RECIPROCAL_PAIRING_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW",
+      "experiment_id": "REVIEW_LOCAL_RECIPROCAL_PAIRING_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
+      "status": "ADMIT_COMMON_PREHISTORY_LANDMARK_ANCESTRY_FITNESS_PREREGISTRATION_NO_ACTIVATION_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.476_local_reciprocal_pairing_scientific_activation_estimand_source-first审查.md",
+      "decision": "Do not activate the producer by simply comparing all-seed endpoints or by selecting enabled seeds posthoc after pairing. Admit the next preregistration only under one untreated common prehistory per fresh source, prospective observer-only application of the exact production pairing transform, exact tick-start checkpoint branch at the first opportunity, matched landmark newborn cohort, and study-local recursive genetic ancestry. Freeze 32 sources, a 1024-step opportunity window and 1024 additional post-landmark steps. Primary conditional causal effect is enabled-minus-disabled final living ancestry mass per landmark founder. Separate insufficient exposure (<8 sources) from nonpositive direction; with adequate support require ceil(0.75*n_exposed) positive source deltas and positive median without a tuned effect-size floor. No replacement/extension/rescue. Selection and V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW",
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-PRODUCER-ENGINEERING",
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT"
+      ],
+      "next_p0": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL"
     }
   ]
 }

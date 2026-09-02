@@ -239,6 +239,12 @@ frozen ordinary-world opportunity audit 已排除 primary reciprocal supply 的�
 
 这两个 prerequisite 已作为 shared-runtime/default-off substrate 完成工程与 FULL。后续 source-first insertion/cost/observer 审查进一步准入的**仅供独立工程、默认关闭** natural bridge现已实现并通过 dedicated/focused：在 ordinary resolver 已冻结 accepted `BirthRequestPlan` 后、`BirthAllocation` 前，以 frozen local reciprocal accepted-`REPRODUCE` hash-greedy rule纯粹附着 sparse genetic parentage；ordinary eligibility/capacity、birth count、physical parent、position/endowment与既有 energy/fertility debit不变。production spatial-bucket edge enumeration对 frozen exhaustive reference exact parity，unpaired birth保持single-parent，pre-existing parentage/malformed identity fail-closed；bounded `last_birth_ancestry_events`只作checkpoint/clone provenance。**该实现已工程 FULL 接受，但 canonical/default 配置仍 disabled，scientific activation 尚未获准**；下一步必须先做 zero-Simulation activation/estimand review。environment/encounter调整、passive/global donor、mate preference/search、Selection/V7仍需后续独立准入。
 
+### 10.4 default-off reciprocal producer 的 scientific activation estimand
+
+工程 FULL 只证明 producer 可以安全存在，不能把 default-off capability 直接当 fitness/Selection 证据。首次 scientific activation 必须使用 **common untreated prehistory → prospective first local reciprocal opportunity → exact tick-start checkpoint branch**：机会由与 production 相同的 pure pairing transform 在 disabled common world 上 observer-only 计算，不能事后按 enabled outcome 选择 source。
+
+首个 exposure tick 上所有 recombinant request-row newborns 构成两臂同一 landmark cohort；长期 genetic contribution 由 study-local birth-event ancestry credit 递推，而不是 legacy `lineage_id` 或 physical-parent successful-parent 统计。primary 是固定 follow-up 终点的 living genetic ancestry mass / landmark founder。供给不足与 effect direction 必须分别判定；固定 panel 不允许 unexposed seed replacement、run-until-k、window extension 或 environment/locality/donor rescue。任何 development-grade positive heredity effect 也只进入独立 Selection review，不自动资格化 Selection/V7。
+
 ## 11. 当前治理状态
 
 - Genome / developmental ownership：整体仍为 **ARCHITECTURE HYPOTHESIS / NOT IMPLEMENTED**；其中 same-config fixed-locus two-parent recombination bridge、sparse mixed single-parent/two-parent Birth ABI、即时 parentage与bounded birth-event ancestry已完成default-off shared-runtime FULL。frozen ordinary-world audit观察到primary local reciprocal opportunity非零但supply scale只作sparse描述；default-off post-resolver/pre-allocation reciprocal producer现为**engineering FULL validated / scientific activation未授权**；canonical/default config仍 disabled，因此默认production仍是single-parent；

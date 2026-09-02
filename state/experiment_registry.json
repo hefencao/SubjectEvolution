@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_PRODUCER",
+  "active_experiment_id": "REVIEW_LOCAL_RECIPROCAL_PAIRING_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_LOCAL_RECIPROCAL_PAIRING_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
+    "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL"
   ],
   "experiments": [
     {
@@ -28145,7 +28145,7 @@
     {
       "id": "REVIEW_LOCAL_RECIPROCAL_PAIRING_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIM_LOCAL_RECIPROCAL_PAIRING_SCIENTIFIC_ACTIVATION_ESTIMAND_REVIEW",
+      "status": "COMPLETE_ZERO_SIM_COMMON_PREHISTORY_LANDMARK_ANCESTRY_FITNESS_PREREGISTRATION_NEXT",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Before enabling the FULL-validated default-off reciprocal pairing producer in any fresh world study, freeze the scientific activation contrast, ancestry/fitness estimand, opportunity censoring, budget, stopping rules and claim boundary without result-first changing locality, ecology or mate semantics.",
@@ -28176,14 +28176,101 @@
         "fresh_budget_and_stop_contract_required": true,
         "selection_qualification": false,
         "V7_authorized": false,
-        "parent_full_source_tree_sha256": "7c8c1da8a37d70c4d2c168d991e3c5cd688103a7f289a13f2b39d7aa30782367"
+        "parent_full_source_tree_sha256": "7c8c1da8a37d70c4d2c168d991e3c5cd688103a7f289a13f2b39d7aa30782367",
+        "review_path": "studies/heredity_local_reciprocal_pairing_scientific_activation_estimand_review_v1/review.json",
+        "review_canonical_sha256": "1674a661c71677f1c8614858846f47e38bfad284d69df5c51c98f4e073d19508",
+        "review_file_sha256": "bb69624d61708788fe581ff898ec8f66cae9cd92e68d4f6fc8d0e88507e7db4a",
+        "preregistration_blueprint_path": "studies/heredity_local_reciprocal_pairing_scientific_activation_estimand_review_v1/preregistration_blueprint.json",
+        "preregistration_blueprint_canonical_sha256": "cef9fba8ef5ac1d48b74df5ce5e4ca7f98d8c298df45c131f6e1e53132f2b00b",
+        "preregistration_blueprint_file_sha256": "f4ae18a026ab48e64e01470cbbca3053a9eaa1f161933b6f8954423f5340b17d",
+        "common_disabled_prehistory_admitted": true,
+        "prospective_first_pair_checkpoint_branch_admitted": true,
+        "posthoc_enabled_exposed_seed_selection_admitted": false,
+        "adaptive_run_until_exposure_admitted": false,
+        "fresh_source_count_planned": 32,
+        "exposure_window_steps": 1024,
+        "post_landmark_followup_steps": 1024,
+        "maximum_total_world_steps_planned": 98368,
+        "minimum_common_exposure_sources": 8,
+        "positive_source_fraction_required": 0.75,
+        "positive_median_primary_delta_required": true,
+        "effect_size_floor": null,
+        "primary_estimand": "final_living_genetic_ancestry_mass_per_landmark_founder",
+        "legacy_lineage_used_for_primary": false,
+        "study_local_recursive_ancestry_required": true,
+        "same_birth_event_materializer_both_arms": true,
+        "all_seed_itt_secondary": true,
+        "unexposed_source_effect_interpretation": "STRUCTURAL_ZERO_TREATMENT_NOT_NEGATIVE_EFFECT",
+        "seed_replacement_allowed": false,
+        "window_extension_allowed": false,
+        "auxiliary_dense_rescue_allowed": false
       },
       "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-PRODUCER-ENGINEERING",
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT",
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation source-first review rejects posthoc exposed-only and adaptive exposure-rescue designs. It admits a common disabled prehistory with prospective exact production-pairing observation, exact tick-start checkpoint branch at the first opportunity, matched landmark newborn cohort, study-local recursive genetic ancestry, and final living ancestry mass per founder as the primary conditional causal fitness estimand. Freeze 32 fresh sources, 1024-step exposure window, 1024 additional post-landmark steps, support floor 8, and a 75%-positive-source plus positive-median direction rule with no effect-size floor. Scientific activation is not performed in this review; Selection/V7 remain HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL"
+      ],
+      "source_doc": "docs/迭代/v0.476_local_reciprocal_pairing_scientific_activation_estimand_source-first审查.md"
+    },
+    {
+      "id": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_ZERO_SIM_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Materialize the accepted common-prehistory first-opportunity reciprocal pairing ancestry/fitness blueprint into an executable checksum-bound target with exactly 32 fresh outcome-independent sources, source/freshness identities, single-use result root and independent assessment, without executing any world.",
+      "parent_experiment_id": "REVIEW_LOCAL_RECIPROCAL_PAIRING_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
+      "stop_conditions": [
+        "Preregistration remains zero Simulation/world/fresh execution; exact fresh seed values are frozen before any arm runs.",
+        "Use exactly 32 fresh outcome-independent sources and the frozen v0.471 natural primary context; no ecology/radius/density/mate-semantic changes.",
+        "Exposure window=1024 and post-landmark additional follow-up=1024; no seed replacement, run-until-k, window extension or auxiliary dense rescue.",
+        "Common disabled prehistory must observe prospective pairing with the exact production transform while returning the original BirthRequestPlan; first exposure branches from exact tick-start checkpoint.",
+        "Primary estimand remains final living study-local genetic ancestry mass per landmark founder; no lineage_id or physical-parent successful-parent substitution.",
+        "Support floor=8; only with support may direction use ceil(0.75*n_exposed) positive primary deltas plus positive median, with no effect-size floor.",
+        "Runner/raw result root and independent assessment are single-use; runtime/partial failure does not authorize automatic rerun.",
+        "Selection and V7 remain HOLD regardless of preregistration."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
+        "runtime_changes": 0,
+        "runtime_version": "0.276.0",
+        "blueprint_canonical_sha256": "cef9fba8ef5ac1d48b74df5ce5e4ca7f98d8c298df45c131f6e1e53132f2b00b",
+        "blueprint_file_sha256": "f4ae18a026ab48e64e01470cbbca3053a9eaa1f161933b6f8954423f5340b17d",
+        "fresh_source_count": 32,
+        "exact_seed_values_frozen_in_this_component": false,
+        "freshness_audit_required": true,
+        "exposure_window_steps": 1024,
+        "post_landmark_followup_steps": 1024,
+        "maximum_total_world_steps": 98368,
+        "minimum_common_exposure_sources": 8,
+        "positive_source_fraction_required": 0.75,
+        "positive_median_primary_delta_required": true,
+        "effect_size_floor": null,
+        "primary_estimand": "final_living_genetic_ancestry_mass_per_landmark_founder",
+        "common_tick_start_checkpoint_branch": true,
+        "seed_replacement_allowed": false,
+        "window_extension_allowed": false,
+        "run_until_k_exposures": false,
+        "auxiliary_dense_rescue_allowed": false,
+        "scientific_runtime_activation_authorized_at_entry": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW",
         "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-PRODUCER-ENGINEERING",
         "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT"
       ],
       "formal_evidence": false,
-      "result_summary": "Registered zero-Simulation scientific-activation/estimand review only; no producer activation or fresh world execution has occurred.",
+      "result_summary": "Registered preregistration work unit only. No fresh seeds have been frozen and no scientific activation/world execution has occurred yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
