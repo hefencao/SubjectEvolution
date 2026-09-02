@@ -11856,6 +11856,60 @@
         "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT"
       ],
       "claim_boundary": "Engineering integration only. Establishes sparse mixed single/two-parent Birth representation and a bounded immediate genetic-provenance event seam under explicit caller-provided parentage. It does not establish or implement a natural coparent producer, adequate ecological pair supply, mate preference/search, environment change, recombination fitness benefit, ancestry-aware Selection qualification, V7, knowledge propagation or Goal capability."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-RUNTIME-INTEGRATION-ADMISSION-REVIEW",
+      "experiment_id": "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_RUNTIME_INTEGRATION_ADMISSION_AFTER_MIXED_PARENTAGE",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "DEFAULT_OFF_LOCAL_RECIPROCAL_PAIRING_PRODUCER_ENGINEERING_ADMITTED_SCIENTIFIC_ACTIVATION_HOLD",
+      "source_doc": "docs/迭代/v0.474_local_reciprocal_runtime_integration_admission_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_schema": "subjectevolution-local-reciprocal-runtime-integration-review-v1",
+        "review_canonical_sha256": "0acf686c8a835da5f7671eaffabd2bb1513a2c85df1259fc1827697e28abc5f8",
+        "review_file_sha256": "85739fbb48d8587338372c0d8e0247747ff7204e21685159bac8ca65b787a7df",
+        "primary_classification": "PRIMARY_NONZERO_LOCAL_RECIPROCAL_OPPORTUNITY",
+        "primary_accepted_actor_ticks": 358,
+        "primary_pairable_actor_ticks": 4,
+        "primary_canonical_pairs": 2,
+        "primary_pair_ticks": 2,
+        "primary_positive_seeds": 1,
+        "posthoc_adequacy_threshold": false,
+        "admitted_insertion": "post-resolver-pre-birth-allocation-pure-request-transformer",
+        "pairing_schema": "local-reciprocal-accepted-reproduce-hash-greedy-v1",
+        "production_enumeration": "spatial-cell-buckets-with-exact-exhaustive-reference-parity",
+        "accepted_request_rows_changed": false,
+        "birth_count_changed": false,
+        "capacity_arbitration_changed": false,
+        "ordinary_parent_debits_changed": false,
+        "passive_donor": false,
+        "semantic_social_knowledge_fitness_goal_pairing": false,
+        "producer_engineering_admitted": true,
+        "producer_implemented": false,
+        "last_birth_ancestry_events_endpoint_admitted_for_engineering": true,
+        "selection_consumes_ancestry_event": false,
+        "scientific_runtime_activation_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "fresh_supply_runs": 0
+      },
+      "artifacts": [
+        "docs/迭代/v0.474_local_reciprocal_runtime_integration_admission_source-first审查.md",
+        "studies/heredity_local_reciprocal_runtime_integration_review_v1/README.md",
+        "studies/heredity_local_reciprocal_runtime_integration_review_v1/run_review.py",
+        "studies/heredity_local_reciprocal_runtime_integration_review_v1/review.json",
+        "studies/heredity_local_reciprocal_runtime_integration_review_v1/test_contract.py",
+        "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-SPARSE-MIXED-PARENTAGE-BIRTH-ABI-ANCESTRY-EVENT-ENGINEERING",
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT",
+        "EVID-SUBJECT-HEREDITY-NATURAL-COPARENT-ACQUISITION-COST-ANCESTRY-GRADIENT-REVIEW",
+        "EVID-SUBJECT-HEREDITY-RECIPROCAL-SUPPLY-MIXED-PARENTAGE-ANCESTRY-REVIEW"
+      ],
+      "claim_boundary": "Zero-Simulation source/design admission only. It authorizes a separate default-off engineering implementation of the frozen local reciprocal accepted-reproduction pairing producer. It does not implement or scientifically activate natural pairing, establish supply sufficiency or recombination fitness benefit, alter ecology/costs, authorize passive/semantic mate selection, qualify ancestry-aware Selection/V7, or change knowledge/Goal capability."
     }
   ]
 }

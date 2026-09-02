@@ -5850,6 +5850,22 @@
         "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW"
       ],
       "note": "Architecture-only hypothesis. Genome/development and graph/ownership authority are split across the two SUBJECT alignment documents. If later admitted, start with default-off birth compilation, lifetime-immutable owner manifests, stable node/edge identity, dense-mask parallel parity and probe/checkpoint identity. Fully dynamic owner refresh, owner-level persistent state and state migration remain long-term HOLD. MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION remains a narrower HYPOTHESIS_ONLY possibility / possible emergent phenotype, not an implementation prerequisite."
+    },
+    {
+      "id": "MECH-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-ACCEPTED-REPRODUCTION-PAIRING",
+      "status": "ENGINEERING_ADMITTED_DEFAULT_OFF",
+      "mechanism_kind": "selector",
+      "statement": "A default-off role-neutral physical heredity selector can transform an already accepted BirthRequestPlan by pairing only local reciprocal accepted REPRODUCE actors under the frozen hash-greedy rule and attaching sparse genetic parentage, without changing ordinary reproduction acceptance/cost or reading semantic fitness labels.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT"
+      ],
+      "existing_mechanisms_inadequate_reason": "The frozen ordinary-world audit observes nonzero local co-occurrence among independently accepted REPRODUCE actors, while current production has no owner that converts this physical reciprocal opportunity into genetic parentage. E3 supplies representation/provenance only from explicit caller input; the existing policy/information partner sampler is cognition bandwidth and cannot become mating ownership without incorrectly coupling heredity to sensing/sampling.",
+      "next_experiment_id": "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_PRODUCER",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-RUNTIME-INTEGRATION-ADMISSION-REVIEW"
+      ],
+      "question": "Can the frozen local reciprocal accepted-reproduction relation be implemented as a default-off exact physical pairing producer without changing ordinary birth/cost ownership or introducing semantic mate selection?",
+      "note": "Engineering admission only. No scientific activation, posthoc supply threshold, passive/global donor, environment widening, mate preference, Selection or V7 is authorized by this proposal."
     }
   ],
   "mechanism_admission_rule": {
@@ -5861,7 +5877,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_RUNTIME_INTEGRATION_ADMISSION_AFTER_MIXED_PARENTAGE"
+    "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_PRODUCER"
   ],
-  "note": "E3 is FULL-validated at 0.275.0: sparse request-indexed mixed 1/2-parent Birth representation and bounded committed-birth ancestry events are available default-off. Natural production remains single-parent because no coparent producer exists. Next is a zero-Simulation source-first review of local reciprocal runtime insertion/cost/observer semantics; no posthoc supply threshold, environment/donor widening, Selection or V7 is admitted. Knowledge propagation remains an independent high-priority line."
+  "note": "The zero-Simulation local reciprocal runtime integration review is complete: a default-off post-resolver/pre-allocation producer using the frozen local hash-greedy accepted-REPRODUCE rule is admitted for a separate 0.276.0 engineering unit. Ordinary birth/cost/capacity ownership, unpaired single-parent semantics and bounded ancestry remain fixed; scientific activation, ecology/donor widening, Selection and V7 remain HOLD. Knowledge propagation remains an independent high-priority line."
 }

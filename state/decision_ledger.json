@@ -4904,6 +4904,19 @@
         "EVID-SUBJECT-HEREDITY-TWO-PARENT-BIRTH-ABI-INTEGRATION"
       ],
       "next_p0": "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_RUNTIME_INTEGRATION_ADMISSION_AFTER_MIXED_PARENTAGE"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-RUNTIME-INTEGRATION-ADMISSION-REVIEW",
+      "experiment_id": "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_RUNTIME_INTEGRATION_ADMISSION_AFTER_MIXED_PARENTAGE",
+      "status": "ADMIT_DEFAULT_OFF_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_PRODUCER_ENGINEERING_SCIENTIFIC_ACTIVATION_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.474_local_reciprocal_runtime_integration_admission_source-first审查.md",
+      "decision": "Accept only a separate default-off engineering implementation of local-reciprocal-accepted-reproduce-hash-greedy-v1 as a pure post-resolver/pre-BirthAllocation BirthRequestPlan transformer. It may pair only distinct already accepted REPRODUCE actors in the frozen periodic 3x3 geometry, use the frozen SHA256 edge ordering and greedy one-to-one matching, and attach sparse genetic parentage without changing accepted births, physical parents, capacity, birth count, offspring endowment/position or ordinary energy/fertility debits. Production should enumerate the exact frozen edge set via spatial buckets and prove parity to the exhaustive reference. Preexisting parentage/malformed identity fails closed. A bounded last_birth_ancestry_events endpoint may be wired with checkpoint/clone compatibility, but Selection does not consume it. Scientific activation, supply threshold rescue, ecology/radius changes, passive/global/semantic mate choice, recombination fitness claims, Selection and V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-RUNTIME-INTEGRATION-ADMISSION-REVIEW",
+        "EVID-SUBJECT-HEREDITY-SPARSE-MIXED-PARENTAGE-BIRTH-ABI-ANCESTRY-EVENT-ENGINEERING",
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT"
+      ],
+      "next_p0": "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_PRODUCER"
     }
   ]
 }

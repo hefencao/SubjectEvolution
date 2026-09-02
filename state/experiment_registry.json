@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ENGINEER_SPARSE_MIXED_GENETIC_PARENTAGE_BIRTH_ABI_AND_ANCESTRY_EVENT",
+  "active_experiment_id": "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_RUNTIME_INTEGRATION_ADMISSION_AFTER_MIXED_PARENTAGE",
   "next_experiment_ids": [
-    "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_RUNTIME_INTEGRATION_ADMISSION_AFTER_MIXED_PARENTAGE"
+    "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_PRODUCER"
   ],
   "experiments": [
     {
@@ -27951,7 +27951,7 @@
     {
       "id": "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_RUNTIME_INTEGRATION_ADMISSION_AFTER_MIXED_PARENTAGE",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIM_NATURAL_RECIPROCAL_RUNTIME_INTEGRATION_ADMISSION_REVIEW",
+      "status": "COMPLETE_ADMIT_DEFAULT_OFF_LOCAL_RECIPROCAL_PAIRING_PRODUCER_ENGINEERING_SCIENTIFIC_ACTIVATION_HOLD",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "With sparse mixed parentage and bounded birth ancestry FULL-validated, review the exact natural local reciprocal pairing producer insertion point, physical/cost ownership, ancestry-event observation and the separation between a default-off engineering component and any later scientific preregistration.",
@@ -27977,14 +27977,112 @@
         "posthoc_supply_threshold": false,
         "runtime_pairing_authorized": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "review_path": "studies/heredity_local_reciprocal_runtime_integration_review_v1/review.json",
+        "review_schema": "subjectevolution-local-reciprocal-runtime-integration-review-v1",
+        "review_canonical_sha256": "0acf686c8a835da5f7671eaffabd2bb1513a2c85df1259fc1827697e28abc5f8",
+        "review_file_sha256": "85739fbb48d8587338372c0d8e0247747ff7204e21685159bac8ca65b787a7df",
+        "primary_classification": "PRIMARY_NONZERO_LOCAL_RECIPROCAL_OPPORTUNITY",
+        "primary_accepted_actor_ticks": 358,
+        "primary_pairable_actor_ticks": 4,
+        "primary_canonical_pair_count": 2,
+        "primary_pair_ticks": 2,
+        "primary_positive_seeds": 1,
+        "producer_engineering_admitted": true,
+        "producer_config_owner": "entities.reproduction_genetic_exchange_schema",
+        "producer_default": "disabled",
+        "pairing_schema": "local-reciprocal-accepted-reproduce-hash-greedy-v1",
+        "pairing_stage": "post-resolver-pre-birth-allocation",
+        "runtime_edge_enumeration": "spatial-cell-buckets-exact-frozen-edge-set",
+        "pairing_radius_parameter_added": false,
+        "pair_probability_parameter_added": false,
+        "mate_preference_parameter_added": false,
+        "accepted_request_rows_changed": false,
+        "birth_count_changed": false,
+        "capacity_arbitration_changed": false,
+        "ordinary_reproduction_cost_changed": false,
+        "passive_donor_admitted": false,
+        "preexisting_genetic_parentage_when_enabled": "FAIL_CLOSED",
+        "last_birth_ancestry_events_endpoint_admitted_for_engineering": true,
+        "selection_consumes_ancestry_event": false,
+        "scientific_runtime_activation_authorized": false,
+        "planned_engineering_version": "0.276.0",
+        "next_p0": "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_PRODUCER"
       },
       "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-SPARSE-MIXED-PARENTAGE-BIRTH-ABI-ANCESTRY-EVENT-ENGINEERING",
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT",
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-RUNTIME-INTEGRATION-ADMISSION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation source-first review admits only a default-off post-resolver/pre-allocation local reciprocal accepted-REPRODUCE pairing producer for a separate engineering unit. The frozen 3x3 periodic SHA256 hash-greedy one-to-one rule, ordinary accepted births/capacity/costs, unpaired single-parent semantics and bounded ancestry provenance remain fixed. Scientific runtime activation, environment/donor widening, recombination fitness claims, Selection and V7 remain HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_PRODUCER"
+      ],
+      "source_doc": "docs/迭代/v0.474_local_reciprocal_runtime_integration_admission_source-first审查.md"
+    },
+    {
+      "id": "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_PRODUCER",
+      "type": "ENGINEERING",
+      "status": "PENDING_DEFAULT_OFF_LOCAL_RECIPROCAL_PAIRING_PRODUCER_ENGINEERING_FULL_REQUIRED",
+      "evidence_class": "ENGINEERING_INTEGRATION",
+      "new_mechanism": true,
+      "purpose": "Implement the source-first-admitted default-off local reciprocal accepted-REPRODUCE pairing producer as a pure post-resolver/pre-allocation BirthRequestPlan transformer, preserving ordinary reproduction ownership and exposing bounded ancestry endpoint provenance without scientific activation.",
+      "parent_experiment_id": "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_RUNTIME_INTEGRATION_ADMISSION_AFTER_MIXED_PARENTAGE",
+      "stop_conditions": [
+        "Zero Simulation/world/fitness/Selection and zero fresh supply in this engineering unit.",
+        "Default disabled path must preserve historical single-parent reproduction and canonical config/checkpoint identity exactly.",
+        "Enabled mode may pair only already accepted REPRODUCE actors with frozen local-reciprocal-accepted-reproduce-hash-greedy-v1; do not widen locality or add passive/global/semantic/social/knowledge/fitness/Goal donors.",
+        "Accepted request rows, physical parents, capacity arbitration, birth count, position/endowment and ordinary energy/fertility debits must not change.",
+        "Malformed identity/cell mapping, preexisting genetic_parentage or invalid sparse parentage must fail closed before BirthAllocation/world mutation.",
+        "Ancestry endpoint remains bounded provenance only; legacy lineage_id, Selection and V7 remain unchanged.",
+        "Shared runtime/config/checkpoint change requires engineering version 0.276.0, focused regression and impact-required bounded FULL before acceptance."
+      ],
+      "mechanism_admission": {
+        "mechanism_kind": "selector",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT"
+        ],
+        "existing_mechanisms_inadequate_reason": "Ordinary reproduction already determines eligible/capacity-accepted physical parents, and E3 can represent sparse two-parent overrides, but no existing production owner converts the observed same-tick local co-occurrence of two independently accepted REPRODUCE actors into a role-neutral genetic-parentage sidecar. The cognition partner sampler is an observation-capacity owner and cannot supply this physical heredity relation without coupling mating to sensor/policy bandwidth; explicit caller parentage is not a natural producer."
+      },
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
+        "engineering_version_from": "0.275.0",
+        "engineering_version_to_planned": "0.276.0",
+        "config_owner": "entities.reproduction_genetic_exchange_schema",
+        "config_default": "disabled",
+        "enabled_schema": "local-reciprocal-accepted-reproduce-hash-greedy-v1",
+        "default_off_exact_required": true,
+        "disabled_config_identity_preserved_required": true,
+        "enabled_requires_periodic_world": true,
+        "pairing_stage": "post-resolver-pre-birth-allocation",
+        "spatial_bucket_exact_reference_parity_required": true,
+        "pairing_radius_parameter": false,
+        "pair_probability_parameter": false,
+        "mate_preference_parameter": false,
+        "ordinary_birth_cost_capacity_ownership_changed": false,
+        "passive_donor": false,
+        "preexisting_genetic_parentage_enabled_behavior": "FAIL_CLOSED",
+        "last_birth_ancestry_events_endpoint_planned": true,
+        "checkpoint_clone_compatibility_required": true,
+        "older_checkpoint_empty_restore_required": true,
+        "scientific_runtime_activation_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "full_validation_required": true,
+        "review_canonical_sha256": "0acf686c8a835da5f7671eaffabd2bb1513a2c85df1259fc1827697e28abc5f8",
+        "review_file_sha256": "85739fbb48d8587338372c0d8e0247747ff7204e21685159bac8ca65b787a7df"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-RUNTIME-INTEGRATION-ADMISSION-REVIEW",
         "EVID-SUBJECT-HEREDITY-SPARSE-MIXED-PARENTAGE-BIRTH-ABI-ANCESTRY-EVENT-ENGINEERING",
         "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT"
       ],
       "formal_evidence": false,
-      "result_summary": "Registered next zero-Simulation source-first review only; not yet executed.",
+      "result_summary": "Registered as a separate admitted engineering unit; implementation has not started. Scientific natural pairing activation and Selection/V7 remain unauthorized.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

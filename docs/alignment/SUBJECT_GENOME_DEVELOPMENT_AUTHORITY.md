@@ -237,11 +237,11 @@ frozen ordinary-world opportunity audit 已排除 primary reciprocal supply 的�
 - **mixed parentage**：default-off Birth ABI 已支持 sparse request-indexed two-parent override；unpaired accepted births继续 exact single-parent，不使用 zero/sentinel donor，也不强造 mate；
 - **ancestry measurement**：长期 ancestry 不重解释 legacy `lineage_id`，也不在 EntityState 常驻无界历史 DAG；committed `BirthAllocationPlan` + 注册后的 child subject identity 已可物化 bounded per-birth single-parent/two-parent ancestry event，study/observer按需要流式递推 tracked ancestry。
 
-这两个 prerequisite 已作为 shared-runtime/default-off substrate 完成工程与 FULL，但仍不产生 natural coparent。local reciprocal producer、environment/encounter调整、mate preference/search、Selection/V7 仍需后续独立准入。
+这两个 prerequisite 已作为 shared-runtime/default-off substrate 完成工程与 FULL。后续 source-first insertion/cost/observer 审查已进一步准入一个**仅供独立工程实现、默认关闭**的 natural bridge：在 ordinary resolver 已冻结 accepted `BirthRequestPlan` 后、`BirthAllocation` 前，以 frozen local reciprocal accepted-`REPRODUCE` hash-greedy rule 纯粹附着 sparse genetic parentage；它不得改变 ordinary eligibility/capacity、birth count、physical parent、position/endowment 或既有 energy/fertility debit。production 实现仍必须证明 spatial-bucket edge enumeration 与 frozen exhaustive reference exact parity，并保持 unpaired birth single-parent、pre-existing parentage/malformed identity fail-closed。该 producer 当前尚未实现，也未获 scientific activation；environment/encounter 调整、passive/global donor、mate preference/search、Selection/V7 仍需后续独立准入。
 
 ## 11. 当前治理状态
 
-- Genome / developmental ownership：整体仍为 **ARCHITECTURE HYPOTHESIS / NOT IMPLEMENTED**；其中 same-config fixed-locus two-parent recombination bridge、sparse mixed single-parent/two-parent Birth ABI、即时 parentage 与 bounded birth-event ancestry 已完成 default-off shared-runtime FULL。frozen ordinary-world audit 已观察到 primary local reciprocal opportunity 非零，但 supply scale 只作 sparse 描述；natural coparent producer 仍不存在，因此 unassisted birth 仍是 single-parent；
+- Genome / developmental ownership：整体仍为 **ARCHITECTURE HYPOTHESIS / NOT IMPLEMENTED**；其中 same-config fixed-locus two-parent recombination bridge、sparse mixed single-parent/two-parent Birth ABI、即时 parentage 与 bounded birth-event ancestry 已完成 default-off shared-runtime FULL。frozen ordinary-world audit 已观察到 primary local reciprocal opportunity 非零但 supply scale 只作 sparse 描述；default-off post-resolver/pre-allocation reciprocal producer 已完成工程准入、**尚未实现且未获 scientific activation**，因此当前 unassisted birth 仍是 single-parent；
 - birth-time latent ownership：只进入长期 graph architecture 对齐，**尚未 mechanism-admitted**；
 - fully dynamic lifetime ownership：在 graph alignment 中保留完整长期设计，**当前明确不实现**；
 - Selection 的近期 scientific next action 只由 active machine state 与 fresh evidence 决定；本架构文件不能替代实验准入、结果或下一实验决策。
