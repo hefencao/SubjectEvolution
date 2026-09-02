@@ -426,6 +426,10 @@ REPRODUCTION_GENETIC_EXCHANGE_DISABLED_SCHEMA = "disabled"
 REPRODUCTION_GENETIC_EXCHANGE_LOCAL_RECIPROCAL_SCHEMA = (
     "local-reciprocal-accepted-reproduce-hash-greedy-v1"
 )
+REPRODUCTION_TRANSACTION_INDEPENDENT_SCHEMA = "independent-birth-v1"
+REPRODUCTION_TRANSACTION_LOCAL_RECIPROCAL_JOINT_SCHEMA = (
+    "local-reciprocal-joint-birth-v1"
+)
 
 
 @dataclass(frozen=True)
@@ -455,6 +459,9 @@ class EntityConfig:
     # configs remain replayable; bundled current configs opt into the neutral
     # stateless rule explicitly.
     reproduction_capacity_arbitration: str = "stable-id-v1"
+    # Birth-transaction ownership is distinct from ancestry.  Historical
+    # independent births remain the default; the joint schema is default-off.
+    reproduction_transaction_schema: str = REPRODUCTION_TRANSACTION_INDEPENDENT_SCHEMA
     # Optional natural genetic exchange is a post-resolution heredity rule.
     # Disabled is exact historical single-parent reproduction.  The first
     # enabled schema pairs only independently accepted local REPRODUCE actors;
@@ -1622,6 +1629,21 @@ def validate_config(cfg: SimulationConfig) -> None:
         raise ValueError("max_entities must be >= initial_entities")
     if cfg.world.grid_x <= 0 or cfg.world.grid_y <= 0:
         raise ValueError("grid dimensions must be positive")
+    transaction_schema = cfg.entities.reproduction_transaction_schema
+    if transaction_schema not in {
+        REPRODUCTION_TRANSACTION_INDEPENDENT_SCHEMA,
+        REPRODUCTION_TRANSACTION_LOCAL_RECIPROCAL_JOINT_SCHEMA,
+    }:
+        raise ValueError(
+            "entities.reproduction_transaction_schema must be one of: "
+            f"{REPRODUCTION_TRANSACTION_INDEPENDENT_SCHEMA!r}, "
+            f"{REPRODUCTION_TRANSACTION_LOCAL_RECIPROCAL_JOINT_SCHEMA!r}"
+        )
+    if (
+        transaction_schema == REPRODUCTION_TRANSACTION_LOCAL_RECIPROCAL_JOINT_SCHEMA
+        and not cfg.world.periodic
+    ):
+        raise ValueError("local reciprocal joint reproduction requires periodic world geometry")
     exchange_schema = cfg.entities.reproduction_genetic_exchange_schema
     if exchange_schema not in {
         REPRODUCTION_GENETIC_EXCHANGE_DISABLED_SCHEMA,
@@ -1637,6 +1659,13 @@ def validate_config(cfg: SimulationConfig) -> None:
         and not cfg.world.periodic
     ):
         raise ValueError("local reciprocal reproduction genetic exchange requires periodic world geometry")
+    if (
+        transaction_schema == REPRODUCTION_TRANSACTION_LOCAL_RECIPROCAL_JOINT_SCHEMA
+        and exchange_schema != REPRODUCTION_GENETIC_EXCHANGE_DISABLED_SCHEMA
+    ):
+        raise ValueError(
+            "joint reproduction transaction requires reproduction_genetic_exchange_schema='disabled'"
+        )
     reproduction_schema = cfg.entities.reproduction_schema
     if reproduction_schema not in {
         "legacy-fixed-threshold-loss-v1",

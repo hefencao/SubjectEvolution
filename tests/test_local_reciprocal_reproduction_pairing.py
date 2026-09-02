@@ -342,7 +342,7 @@ def test_simulation_source_wires_pairing_after_resolver_and_ancestry_after_hered
     allocation = source.index("birth_allocation = plan_birth_allocations(", pairing)
     staged = source.index("stage_birth_allocation(self, birth_allocation)", allocation)
     heredity = source.index("commit_subject_vm_birth_runtime(", staged)
-    debit = source.index("ent.energy[accepted_parents] -=", heredity)
+    debit = source.index("settle_reproduction_parent_debits(", heredity)
     assert pairing < allocation < staged < heredity < debit
 
     runtime = (ROOT / "src/se/runtime/birth_runtime.py").read_text(encoding="utf-8")

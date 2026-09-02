@@ -13187,6 +13187,67 @@
         "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT"
       ],
       "claim_boundary": "Admission is default-off engineering only. It does not activate joint reproduction scientifically, does not authorize queue/population/proposal/search/ecology changes, and does not qualify Selection/V7."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ENGINEERING",
+      "experiment_id": "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_TRANSACTION",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "status": "COMPLETE_DEFAULT_OFF_JOINT_REPRODUCTION_TRANSACTION_FULL_VALIDATED",
+      "source_doc": "docs/迭代/v0.490_default_off_local_reciprocal_joint_reproduction_transaction工程实现.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "engineering_version": "0.277.0",
+        "default_schema": "independent-birth-v1",
+        "enabled_schema": "local-reciprocal-joint-birth-v1",
+        "joint_event_slots": 1,
+        "joint_child_count": 1,
+        "joint_parent_weights": [
+          0.5,
+          0.5
+        ],
+        "joint_parent_fertility_debits": [
+          0.25,
+          0.25
+        ],
+        "full_ordinary_eligibility_required": true,
+        "joint_participation_separate_from_genetic_parentage": true,
+        "role_neutral_compatibility_carrier": true,
+        "dedicated_tests_passed": 12,
+        "adjacent_focused_tests_passed": 78,
+        "runtime_sim_line_count": 2497,
+        "default_off_config_identity_preserved": true,
+        "old_post_acceptance_exchange_preserved": true,
+        "full_validation_pending": false,
+        "scientific_activation_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "full_validation_complete": true,
+        "full_validation_passed": true,
+        "full_validation_source_tree_sha256": "d9e1c3d459aa32b173b42547207f2d14cf59ae15f9cd78fc22444de6d7952a5b",
+        "full_validation_core_test_files": 288,
+        "full_validation_planned_batches": 63,
+        "full_validation_completed_batches": 63,
+        "full_validation_shards": 5,
+        "full_validation_nonzero_batches": 0,
+        "full_validation_timeouts": 0,
+        "full_validation_report_sha256": "648aa769a3f9ad943efa829fb9d66bf137a5e1ffbed327a643b9852a91fae339",
+        "operational_path_incident_recovered": true,
+        "next_review": "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
+        "full_validation_initial_completion_report_sha256": "48254641cd15302f7da45d925ab7f646e6bfc7cdedd903e5629a061f2ac70276",
+        "full_validation_report_rechecked_all_resumed": true
+      },
+      "artifacts": [
+        "docs/迭代/v0.490_default_off_local_reciprocal_joint_reproduction_transaction工程实现.md",
+        "src/se/runtime/reproduction_transaction.py",
+        "tests/test_joint_reproduction_transaction.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ADMISSION-REVIEW",
+        "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT"
+      ],
+      "claim_boundary": "FULL-validated default-off engineering substrate only. It establishes safe event-level joint reproduction ownership and source-derived accounting conservation; it does not activate joint reproduction scientifically, prove a fitness effect, authorize population/proposal/mutation/dispersal/ecology/search/preference changes, or qualify Selection/V7."
     }
   ]
 }

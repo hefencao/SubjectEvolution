@@ -24,6 +24,10 @@ from ..differentiation.physiology import (
 )
 from se.env.resource_sensing import resource_sensing_energy
 from .reproduction import offspring_energy_endowment
+from .reproduction_transaction import (
+    joint_offspring_endowment,
+    validate_joint_participant_state,
+)
 from se.evolution.progress import BENEFIT_FLOW_COUNT, BenefitFlowKind
 from se.knowledge import KnowledgeStepStats
 from se.evolution.lifecycle import (
@@ -519,6 +523,37 @@ class EntityState:
         if not np.array_equal(self.primary_subject_id[parents], requests.parent_subject_ids):
             raise ValueError("birth allocation parent subject IDs are stale")
         genetic_parentage = requests.genetic_parentage
+        joint_participation = requests.joint_participation
+        if joint_participation is not None:
+            validate_joint_participant_state(
+                self, joint_participation, expected_birth_count=count
+            )
+            joint_request_indices = np.asarray(
+                joint_participation.birth_request_indices, dtype=np.int32
+            )
+            joint_mask = np.zeros(count, dtype=bool)
+            joint_mask[joint_request_indices] = True
+            joint_a = np.asarray(joint_participation.participant_a_indices, dtype=np.int32)
+            joint_b = np.asarray(joint_participation.participant_b_indices, dtype=np.int32)
+            transaction_participants = np.concatenate((parents[~joint_mask], joint_a, joint_b))
+            if np.unique(transaction_participants).size != transaction_participants.size:
+                raise ValueError("one acting parent cannot participate in more than one committed birth event")
+            if not np.array_equal(
+                requests.parent_entity_ids[joint_request_indices],
+                np.asarray(joint_participation.compatibility_carrier_entity_ids, dtype=np.uint64),
+            ):
+                raise ValueError("joint reproduction compatibility carrier does not match physical birth request")
+            a_is_carrier = (
+                np.asarray(joint_participation.participant_a_entity_ids, dtype=np.uint64)
+                == np.asarray(joint_participation.compatibility_carrier_entity_ids, dtype=np.uint64)
+            )
+            expected_source_rows = np.where(
+                a_is_carrier,
+                np.asarray(joint_participation.participant_a_source_rows, dtype=np.int32),
+                np.asarray(joint_participation.participant_b_source_rows, dtype=np.int32),
+            )
+            if not np.array_equal(requests.source_rows[joint_request_indices], expected_source_rows):
+                raise ValueError("joint reproduction compatibility carrier source row is inconsistent")
         genetic_parent_rows: tuple[np.ndarray, np.ndarray] | None = None
         genetic_request_indices = np.empty(0, dtype=np.int32)
         if genetic_parentage is not None:
@@ -545,6 +580,24 @@ class EntityState:
             if not np.array_equal(self.primary_subject_id[parent_b], genetic_parentage.parent_b_subject_ids):
                 raise ValueError("genetic parent B subject IDs are stale")
             genetic_parent_rows = (parent_a, parent_b)
+        if joint_participation is not None:
+            if genetic_parentage is None:
+                raise ValueError("joint reproduction participation requires genetic parentage")
+            if not np.array_equal(
+                np.asarray(joint_participation.birth_request_indices, dtype=np.int32),
+                genetic_request_indices,
+            ):
+                raise ValueError("joint reproduction and genetic parentage request rows differ")
+            for left, right in (
+                (joint_participation.participant_a_indices, genetic_parentage.parent_a_indices),
+                (joint_participation.participant_b_indices, genetic_parentage.parent_b_indices),
+                (joint_participation.participant_a_entity_ids, genetic_parentage.parent_a_entity_ids),
+                (joint_participation.participant_a_subject_ids, genetic_parentage.parent_a_subject_ids),
+                (joint_participation.participant_b_entity_ids, genetic_parentage.parent_b_entity_ids),
+                (joint_participation.participant_b_subject_ids, genetic_parentage.parent_b_subject_ids),
+            ):
+                if not np.array_equal(np.asarray(left), np.asarray(right)):
+                    raise ValueError("joint reproduction participants differ from genetic parentage")
         expected_slots = np.asarray(self.free_slots[-count:][::-1], dtype=np.int32)
         expected_ids = np.arange(
             int(self.next_entity_id), int(self.next_entity_id) + count, dtype=np.uint64
@@ -647,7 +700,7 @@ class EntityState:
             self.y[slots] = np.clip(self.y[slots], 0.0, self.cfg.world.height)
         self.vx[slots] = 0.0
         self.vy[slots] = 0.0
-        self.energy[slots] = np.asarray(
+        child_endowment = np.asarray(
             offspring_energy_endowment(
                 self.genotype[parents],
                 self.cfg,
@@ -655,6 +708,16 @@ class EntityState:
             ),
             dtype=np.float32,
         )
+        joint_indices, joint_endowment = joint_offspring_endowment(
+            self.genotype,
+            count,
+            joint_participation,
+            self.cfg,
+            neutralized=offspring_endowment_neutralized,
+        )
+        if joint_indices.size:
+            child_endowment[joint_indices] = joint_endowment
+        self.energy[slots] = child_endowment
 
         mut_ctx = RandomContext(self.cfg.run.seed, tick, phase=71, stream=Stream.MUTATION)
         mutation_stddev = (

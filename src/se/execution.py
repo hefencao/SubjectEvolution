@@ -13,15 +13,21 @@ from typing import Any, Callable, Protocol
 
 import numpy as np
 
-from .cfg import SimulationConfig
+from .cfg import (
+    REPRODUCTION_TRANSACTION_INDEPENDENT_SCHEMA,
+    REPRODUCTION_TRANSACTION_LOCAL_RECIPROCAL_JOINT_SCHEMA,
+    SimulationConfig,
+)
 from .intents import ActionIntentBatch, ActionResolutionBatch, FailureReason, action_rows, empty_resolutions
 from se.evolution.lifecycle import BirthRequestPlan, empty_birth_request_plan
 from .policy import Action
 from .runtime.reproduction import (
+    conservative_reproduction_investment_enabled,
     inherited_reproduction_investment_enabled,
     reproduction_energy_cost,
     reproduction_energy_requirement,
 )
+from .runtime.reproduction_transaction import plan_joint_reproduction_birth_requests
 from .random_api import RandomContext, Stream, keys, uniform01
 from se.env.niches import (
     RESOURCE_CHANNELS,
@@ -890,42 +896,52 @@ class DeterministicActionConflictResolver:
                 run_seed=self.cfg.run.seed,
                 tick=intents.submit_tick,
             )
-            accepted_reproduce_rows = candidates[: snapshot.free_slot_count]
-            rejected = candidates[snapshot.free_slot_count :]
-            resolutions.success[rejected] = False
-            resolutions.failure_reason[rejected] = FailureReason.INSUFFICIENT_CAPACITY
-            accepted_parents = intents.carrier_index[accepted_reproduce_rows]
-            if snapshot.genotype is None:
-                accepted_cost = np.full(
-                    accepted_parents.size,
-                    (
-                        float(self.cfg.entities.reproduction_cost)
-                        + float(self.cfg.entities.reproduction_investment_levels[0])
-                        if conservative_reproduction_investment_enabled(self.cfg)
-                        else float(self.cfg.entities.reproduction_cost)
+            transaction_schema = self.cfg.entities.reproduction_transaction_schema
+            if transaction_schema == REPRODUCTION_TRANSACTION_LOCAL_RECIPROCAL_JOINT_SCHEMA:
+                if snapshot.genotype is None:
+                    raise ValueError("joint reproduction resolution requires genotype state")
+                birth_requests = plan_joint_reproduction_birth_requests(
+                    snapshot, intents, candidates, resolutions, cfg=self.cfg
+                )
+            elif transaction_schema == REPRODUCTION_TRANSACTION_INDEPENDENT_SCHEMA:
+                accepted_reproduce_rows = candidates[: snapshot.free_slot_count]
+                rejected = candidates[snapshot.free_slot_count :]
+                resolutions.success[rejected] = False
+                resolutions.failure_reason[rejected] = FailureReason.INSUFFICIENT_CAPACITY
+                accepted_parents = intents.carrier_index[accepted_reproduce_rows]
+                if snapshot.genotype is None:
+                    accepted_cost = np.full(
+                        accepted_parents.size,
+                        (
+                            float(self.cfg.entities.reproduction_cost)
+                            + float(self.cfg.entities.reproduction_investment_levels[0])
+                            if conservative_reproduction_investment_enabled(self.cfg)
+                            else float(self.cfg.entities.reproduction_cost)
+                        ),
+                        dtype=np.float32,
+                    )
+                else:
+                    accepted_cost = np.asarray(
+                        reproduction_energy_cost(
+                            snapshot.genotype[accepted_parents], self.cfg
+                        ),
+                        dtype=np.float32,
+                    )
+                resolutions.energy_cost[accepted_reproduce_rows] = accepted_cost
+                birth_requests = BirthRequestPlan(
+                    source_rows=accepted_reproduce_rows.astype(np.int32, copy=False),
+                    parent_indices=accepted_parents.astype(np.int32, copy=False),
+                    parent_entity_ids=snapshot.entity_id[accepted_parents].astype(np.uint64, copy=True),
+                    parent_subject_ids=snapshot.primary_subject_id[accepted_parents].astype(
+                        np.uint64, copy=True
                     ),
-                    dtype=np.float32,
+                    tick=int(intents.submit_tick),
+                    capacity_arbitration=capacity_rule,
+                    capacity_candidate_count=int(candidates.size),
+                    capacity_available_slots=int(snapshot.free_slot_count),
                 )
             else:
-                accepted_cost = np.asarray(
-                    reproduction_energy_cost(
-                        snapshot.genotype[accepted_parents], self.cfg
-                    ),
-                    dtype=np.float32,
-                )
-            resolutions.energy_cost[accepted_reproduce_rows] = accepted_cost
-            birth_requests = BirthRequestPlan(
-                source_rows=accepted_reproduce_rows.astype(np.int32, copy=False),
-                parent_indices=accepted_parents.astype(np.int32, copy=False),
-                parent_entity_ids=snapshot.entity_id[accepted_parents].astype(np.uint64, copy=True),
-                parent_subject_ids=snapshot.primary_subject_id[accepted_parents].astype(
-                    np.uint64, copy=True
-                ),
-                tick=int(intents.submit_tick),
-                capacity_arbitration=capacity_rule,
-                capacity_candidate_count=int(candidates.size),
-                capacity_available_slots=int(snapshot.free_slot_count),
-            )
+                raise ValueError(f"unsupported reproduction transaction schema: {transaction_schema!r}")
 
         return ActionResolutionPlan(
             resolutions=resolutions,

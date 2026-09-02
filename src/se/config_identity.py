@@ -122,6 +122,12 @@ def strip_checkpoint_inactive_extensions(payload: dict[str, Any]) -> dict[str, A
         and entities.get("reproduction_genetic_exchange_schema", "disabled") == "disabled"
     ):
         entities.pop("reproduction_genetic_exchange_schema", None)
+    if (
+        isinstance(entities, dict)
+        and entities.get("reproduction_transaction_schema", "independent-birth-v1")
+        == "independent-birth-v1"
+    ):
+        entities.pop("reproduction_transaction_schema", None)
 
     environment = payload.get("environment", {})
     if (
@@ -265,6 +271,8 @@ def strip_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
     entities = result.get("entities", {})
     if entities.get("reproduction_genetic_exchange_schema", "disabled") == "disabled":
         entities.pop("reproduction_genetic_exchange_schema", None)
+    if entities.get("reproduction_transaction_schema", "independent-birth-v1") == "independent-birth-v1":
+        entities.pop("reproduction_transaction_schema", None)
     if (
         entities.get("resource_sensing_schema") == "disabled"
         and _nested_tuple(entities.get("resource_sensing_radius_levels", (1,))) == (1,)

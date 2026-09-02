@@ -68,16 +68,16 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "REVIEW_RECIPROCAL_ONE_SLOT_VS_DEFERRED_TWO_SLOT_TRANSACTION_SEMANTICS",
-    "status": "COMPLETE_ONE_SLOT_JOINT_TRANSACTION_SOURCE_DERIVED_CONSERVATION_ENGINEERING_ADMITTED_SELECTION_HOLD",
-    "purpose": "Close the zero-Simulation joint-vs-deferred transaction review by admitting only a default-off one-slot joint reproduction owner with source-derived contribution-weighted conservation.",
-    "next_p0": "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_TRANSACTION"
+    "id": "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_TRANSACTION",
+    "status": "COMPLETE_DEFAULT_OFF_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_TRANSACTION_FULL_VALIDATED",
+    "purpose": "Accept the 0.277.0 default-off one-slot/two-acting-parent joint reproduction transaction after bounded FULL while keeping canonical production independent and scientific activation unqualified.",
+    "next_p0": "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
   },
-  "active_experiment_id": "REVIEW_RECIPROCAL_ONE_SLOT_VS_DEFERRED_TWO_SLOT_TRANSACTION_SEMANTICS",
+  "active_experiment_id": "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_TRANSACTION",
   "next_experiment_ids": [
-    "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_TRANSACTION"
+    "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
   ],
-  "active_iteration_source": "docs/迭代/v0.489_joint_reciprocal_reproduction_transaction_admission_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.490_default_off_local_reciprocal_joint_reproduction_transaction工程实现.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -448,7 +448,8 @@
     "DEC-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-PREREGISTRATION",
     "DEC-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT",
     "DEC-SUBJECT-HEREDITY-REPRODUCTION-CAPACITY-TRANSACTION-SEMANTICS-REVIEW",
-    "DEC-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ADMISSION-REVIEW"
+    "DEC-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ADMISSION-REVIEW",
+    "DEC-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ENGINEERING"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

@@ -103,10 +103,10 @@ from .resource_sensing import (
     record_resource_sensing_development_cost,
 )
 from .reproduction import (
-    reproduction_energy_cost,
     reproduction_energy_requirement,
     reproduction_reference_energy,
 )
+from .reproduction_transaction import settle_reproduction_parent_debits
 from se.env.local_stress import LocalStressDiagnostics
 from ..event_cohort import EventCohortDiagnostics
 from se.subjects.succession import SubjectStructureDiagnostics
@@ -1613,6 +1613,9 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
                 & (resolutions.failure_reason == FailureReason.INSUFFICIENT_RESOURCE)
             )
         )
+        stats.reproduction_accepted = int(
+            np.count_nonzero(reproduce & resolutions.success)
+        )
         autonomy_control = (
             intents.autonomy_control
             if intents.autonomy_control is not None
@@ -1906,11 +1909,9 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
                 # birth changes that set before the next activation, so do
                 # not let the old batch be reinterpreted for a newborn row.
                 self.subject_vm.clear_staged_candidate_residuals()
-                ent.energy[accepted_parents] -= np.asarray(
-                    reproduction_energy_cost(ent.genotype[accepted_parents], cfg),
-                    dtype=np.float32,
+                settle_reproduction_parent_debits(
+                    ent, birth_allocation, accepted_parents, cfg
                 )
-                ent.fertility[accepted_parents] -= 0.5
                 stats.births = int(newborns.size)
                 if cfg.differentiation.enabled:
                     stats.capacity_development_energy = float(
@@ -1934,7 +1935,6 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
             accepted_parent_indices=accepted_parents,
             newborn_indices=newborns,
         )
-        stats.reproduction_accepted = stats.births
         stats.reproduction_rejected_other = max(
             stats.reproduction_proposals
             - stats.reproduction_accepted

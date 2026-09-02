@@ -22,10 +22,12 @@ from se.evolution.lifecycle import (
 )
 
 
-def _edge_key(run_seed: int, tick: int, entity_a: int, entity_b: int) -> str:
+def _edge_key(
+    run_seed: int, tick: int, entity_a: int, entity_b: int, *, namespace: str = REPRODUCTION_GENETIC_EXCHANGE_LOCAL_RECIPROCAL_SCHEMA
+) -> str:
     lo, hi = sorted((int(entity_a), int(entity_b)))
     return hashlib.sha256(
-        f"{REPRODUCTION_GENETIC_EXCHANGE_LOCAL_RECIPROCAL_SCHEMA}:{int(run_seed)}:{int(tick)}:{lo}:{hi}".encode()
+        f"{namespace}:{int(run_seed)}:{int(tick)}:{lo}:{hi}".encode()
     ).hexdigest()
 
 
@@ -107,6 +109,7 @@ def _local_pair_ids(
     tick: int,
     grid_x: int,
     grid_y: int,
+    namespace: str = REPRODUCTION_GENETIC_EXCHANGE_LOCAL_RECIPROCAL_SCHEMA,
 ) -> tuple[tuple[int, int], ...]:
     ids = np.asarray(parent_entity_ids, dtype=np.uint64)
     cells = np.asarray(parent_cells, dtype=np.int32)
@@ -133,7 +136,7 @@ def _local_pair_ids(
                 a = int(ids[request_index])
                 b = int(ids[other_index])
                 lo, hi = sorted((a, b))
-                edges.append((_edge_key(run_seed, tick, lo, hi), lo, hi))
+                edges.append((_edge_key(run_seed, tick, lo, hi, namespace=namespace), lo, hi))
 
     used: set[int] = set()
     pairs: list[tuple[int, int]] = []

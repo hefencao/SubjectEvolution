@@ -980,7 +980,12 @@ class EvolutionProgressTracker:
             if requested_window_total > 0.0
             else np.zeros(4, dtype=np.float64)
         )
-        reproduction_accepted_window = int(births_total - self.previous_births)
+        reproduction_accepted_window = int(
+            reproduction_proposals_window
+            - reproduction_rejected_capacity_window
+            - reproduction_rejected_resource_window
+            - reproduction_rejected_other_window
+        )
         reproduction_accounting_residual = int(
             reproduction_proposals_window
             - reproduction_accepted_window

@@ -5136,6 +5136,18 @@
         "EVID-SUBJECT-HEREDITY-REPRODUCTION-CAPACITY-TRANSACTION-SEMANTICS-REVIEW"
       ],
       "next_p0": "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_TRANSACTION"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ENGINEERING",
+      "experiment_id": "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_TRANSACTION",
+      "status": "HOLD_ACCEPTANCE_UNTIL_BOUNDED_FULL_COMPLETE",
+      "source_doc": "docs/迭代/v0.490_default_off_local_reciprocal_joint_reproduction_transaction工程实现.md",
+      "decision": "Record the v0.489-admitted default-off one-slot joint reproduction transaction as implemented and focused-green at 0.277.0, but do not accept/promote the engineering until the same source fingerprint completes impact-required bounded FULL. Scientific activation, Selection and V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ENGINEERING",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ADMISSION-REVIEW"
+      ],
+      "next_p0": "COMPLETE_BOUNDED_FULL_FOR_DEFAULT_OFF_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_TRANSACTION"
     }
   ]
 }

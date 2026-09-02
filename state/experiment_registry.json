@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_RECIPROCAL_ONE_SLOT_VS_DEFERRED_TWO_SLOT_TRANSACTION_SEMANTICS",
+  "active_experiment_id": "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_TRANSACTION",
   "next_experiment_ids": [
-    "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_TRANSACTION"
+    "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -29723,12 +29723,12 @@
     {
       "id": "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_TRANSACTION",
       "type": "ENGINEERING",
-      "status": "PENDING_DEFAULT_OFF_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_TRANSACTION_ENGINEERING_FULL_REQUIRED",
+      "status": "COMPLETE_DEFAULT_OFF_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_TRANSACTION_FULL_VALIDATED",
       "evidence_class": "ENGINEERING_COMPONENT",
       "new_mechanism": true,
       "purpose": "Implement the source-first-admitted default-off one-slot/two-acting-parent local reciprocal reproduction transaction as an event-level capacity owner with contribution-weighted cost/endowment/fertility and explicit participation provenance, preserving historical independent-birth behavior exactly when disabled.",
       "parent_experiment_id": "REVIEW_RECIPROCAL_ONE_SLOT_VS_DEFERRED_TWO_SLOT_TRANSACTION_SEMANTICS",
-      "source_doc": "docs/迭代/v0.489_joint_reciprocal_reproduction_transaction_admission_source-first审查.md",
+      "source_doc": "docs/迭代/v0.490_default_off_local_reciprocal_joint_reproduction_transaction工程实现.md",
       "stop_conditions": [
         "Zero scientific Simulation/fresh supply/fitness/Selection in engineering unit.",
         "Default independent-birth schema must preserve historical config/checkpoint/replay, ordinary capacity and post-acceptance exchange behavior exactly.",
@@ -29782,14 +29782,110 @@
         "V7_authorized": false,
         "full_validation_required": true,
         "review_canonical_sha256": "6d3252ed997104555ff377a9b4229ef4c3062d4849746d8ae22d7760c55d53b1",
-        "review_file_sha256": "789f817560a29ccf7f60d9ea0e24392d97b05ccdd53137b90dcd1edaa3af6ad7"
+        "review_file_sha256": "789f817560a29ccf7f60d9ea0e24392d97b05ccdd53137b90dcd1edaa3af6ad7",
+        "engineering_version_to": "0.277.0",
+        "implementation_complete": true,
+        "dedicated_test_path": "tests/test_joint_reproduction_transaction.py",
+        "dedicated_contract_tests_passed": 12,
+        "adjacent_focused_tests_passed": 78,
+        "default_off_config_identity_preserved": true,
+        "old_post_acceptance_exchange_preserved": true,
+        "joint_participation_separate_from_genetic_parentage": true,
+        "joint_capacity_event_owner_implemented": true,
+        "joint_successful_actor_accounting_implemented": true,
+        "joint_weighted_parent_debit_implemented": true,
+        "joint_weighted_child_endowment_implemented": true,
+        "joint_checkpoint_clone_endpoint_preserved": true,
+        "precommit_stale_identity_fail_closed": true,
+        "runtime_sim_line_count": 2497,
+        "full_validation_pending": false,
+        "full_validation_complete": true,
+        "full_validation_passed": true,
+        "full_validation_report": "v0.490_joint_reproduction_transaction_full.json",
+        "full_validation_profile": "full",
+        "full_validation_baseline": "e18c0a4d",
+        "full_validation_source_tree_sha256": "d9e1c3d459aa32b173b42547207f2d14cf59ae15f9cd78fc22444de6d7952a5b",
+        "full_validation_core_test_files": 288,
+        "full_validation_planned_batches": 63,
+        "full_validation_completed_batches": 63,
+        "full_validation_shards": 5,
+        "full_validation_nonzero_batches": 0,
+        "full_validation_timeouts": 0,
+        "full_validation_report_sha256": "648aa769a3f9ad943efa829fb9d66bf137a5e1ffbed327a643b9852a91fae339",
+        "operational_path_incident_recovered": true,
+        "operational_path_incident": "promotion_handoff nested bare python unavailable because outer WSL PATH omitted se/bin; corrected environment only, focused 9/9, failed batch retried under identical source fingerprint",
+        "source_sha256": {
+          "src/se/__init__.py": "280795adc010dfe9d7e96f2ca6683f79a8cfba18821c959da5959da12802730a",
+          "src/se/cfg.py": "3a876a4492365e5241a445ea88e0e88d3d40ec31a388160d26b2a33bed8daabd",
+          "src/se/config_identity.py": "5f77c2814e3d7b51dba961dd43e9e2bb4ff9dec0f53983bdaba1be60a5a11e97",
+          "src/se/evolution/lifecycle.py": "850ade206cb2e3b86e858a854cbf897601cf72fb63965d7288dc233a2dc65573",
+          "src/se/evolution/progress.py": "1d0529df18fb646ec956b63d1370b54089ba77e922a2bcbcc634b65ac052a95d",
+          "src/se/execution.py": "6e2dff1a697efefa44ed94b04f8a322bd63d67ad833fec26ecf6e3f9715d652c",
+          "src/se/runtime/reproduction_pairing.py": "b8fbc1d6d19d945c51de244a9e8b6b9f8fac23058bcd9ff7bfb4023f4b470300",
+          "src/se/runtime/reproduction_transaction.py": "5b6321db9946c22b3aebc520d4d9ae5c2b5ecb3de6ceadc6054b16222012e464",
+          "src/se/runtime/sim.py": "f5e9ddba4707d84a76df6b5adcf4e21bbc107c0d11cf63a260b29a03a0068b56",
+          "src/se/runtime/state.py": "d1b9ebeabef221d980f7f32ecd6539db7fb073f8d20430494eed9cdf7694c190",
+          "tests/test_joint_reproduction_transaction.py": "eb8f1d9697c06ff55c8c0501518e3a08d2209e28d188421f11689acbb3fc195d",
+          "tests/test_local_reciprocal_reproduction_pairing.py": "2a5893ffcd4647beaa2ef53aa58949f60e675404c67282b11d3608fcb25bf841"
+        },
+        "next_p0": "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
+        "full_validation_initial_completion_report_sha256": "48254641cd15302f7da45d925ab7f646e6bfc7cdedd903e5629a061f2ac70276",
+        "full_validation_report_rechecked_all_resumed": true
       },
       "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ADMISSION-REVIEW",
+        "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ENGINEERING"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Default-off local reciprocal joint reproduction transaction is accepted at engineering epoch 0.277.0 after dedicated 12/12, adjacent focused 78/78 and bounded FULL 63/63 over 288 core files, 5 shards, 0 failure/timeout on source fingerprint d9e1c3d459aa32b173b42547207f2d14cf59ae15f9cd78fc22444de6d7952a5b. Joint mode folds two local ordinary-valid final REPRODUCE actors into one slot-owning birth event/child, keeps acting participation separate from genetic parentage, applies source-derived 0.5/0.5 energy/endowment and 0.25/0.25 fertility settlement, and preserves role-neutral legacy physical compatibility. One promotion_handoff batch initially failed only because the outer WSL PATH omitted the se environment; restoring PATH produced 9/9 without source/state changes and the runner retried only that failed batch. The schema remains default-off; scientific activation, fitness claims, Selection and V7 remain unqualified.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIM_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_SCIENTIFIC_ACTIVATION_ESTIMAND_REVIEW",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Before enabling the FULL-validated default-off one-slot joint reproduction transaction in any fresh world study, freeze the enabled-vs-disabled scientific contrast, opportunity censoring, ancestry/fitness estimand, fresh budget, stop rules and claim boundary without result-first changing population, proposal pressure, locality, ecology or mate semantics.",
+      "parent_experiment_id": "ENGINEER_DEFAULT_OFF_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_TRANSACTION",
+      "stop_conditions": [
+        "Zero Simulation/world/fitness/Selection and zero fresh supply during this source-first review.",
+        "Do not reactivate or rerun 409xxx; use its frozen result only as parent evidence.",
+        "Do not tune population cap, proposal pressure, reproduction cost, mutation, dispersal, locality/density, donor/search/preference or ecology to increase treatment supply.",
+        "Freeze enabled-vs-disabled identity, opportunity censoring, ancestry/fitness estimand, fresh budget and stop rules before any scientific activation.",
+        "Do not infer recombination fitness benefit, Selection qualification or V7 from engineering FULL."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
+        "runtime_changes": 0,
+        "engineering_parent_full_validated": true,
+        "engineering_version": "0.277.0",
+        "default_schema": "independent-birth-v1",
+        "enabled_schema": "local-reciprocal-joint-birth-v1",
+        "parent_full_source_tree_sha256": "d9e1c3d459aa32b173b42547207f2d14cf59ae15f9cd78fc22444de6d7952a5b",
+        "posthoc_supply_threshold": false,
+        "scientific_runtime_activation_authorized": false,
+        "enabled_disabled_identity_freeze_required": true,
+        "opportunity_censoring_review_required": true,
+        "ancestry_estimand_review_required": true,
+        "fitness_estimand_review_required": true,
+        "fresh_budget_and_stop_contract_required": true,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ENGINEERING",
         "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ADMISSION-REVIEW",
         "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending default-off engineering only; source-first review admits a one-slot joint reproduction transaction owner, not scientific activation or Selection.",
+      "result_summary": "Registered zero-Simulation scientific-activation/estimand review only; no joint scientific activation or fresh world execution has occurred.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
