@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_LOCAL_RECIPROCAL_REPRODUCTION_OPPORTUNITY_TARGET_FROZEN_EXECUTION_NEXT",
+      "status": "ACTIVE_LOCAL_RECIPROCAL_REPRODUCTION_PRIMARY_NONZERO_SUPPLY_SCALE_MIXED_PARENTAGE_ANCESTRY_REVIEW_NEXT",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2332,14 +2332,14 @@
             "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW"
           ],
           "next_experiment_ids": [
-            "EXECUTE_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT"
+            "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_SUPPLY_SCALE_MIXED_PARENTAGE_ANCESTRY_SOURCE_FIRST"
           ]
         },
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "TWO_PARENT_ABI_SUPPORTED_RECIPROCAL_OPPORTUNITY_TARGET_FROZEN_SUPPLY_UNKNOWN",
-          "statement": "Two-parent fixed-locus heredity and its optional Birth/ancestry ABI are development-supported, but production remains single-parent. Source review now identifies local one-to-one reciprocal pairing among already accepted REPRODUCE actors as the least intervention-heavy candidate because it preserves both actors' ordinary birth/cost commitments and avoids free donors or semantic mate selection. Its actual ordinary-world supply is unmeasured and may be sparse; runtime integration is therefore still unqualified pending a recombination-OFF opportunity audit, mixed 1/2-parent ABI, and ancestry-aware measurement.",
+          "status": "TWO_PARENT_ABI_SUPPORTED_PRIMARY_RECIPROCAL_SUPPLY_NONZERO_MIXED_ABI_ANCESTRY_OPEN",
+          "statement": "Two-parent fixed-locus heredity and its optional Birth/ancestry ABI are development-supported, while production remains single-parent. The frozen ordinary-world audit now rules out absolute-zero local reciprocal accepted-REPRODUCE opportunity, but primary supply is descriptively sparse and no adequacy threshold was preregistered. Runtime pairing therefore remains unqualified pending source-first supply-scale review, backward-compatible mixed 1/2-parent Birth representation, and ancestry-aware measurement.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2383,10 +2383,11 @@
             "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW",
             "EVID-SUBJECT-NN-GENERIC-FIXED-LOCUS-TWO-PARENT-RECOMBINATION-IMPLEMENTATION",
             "EVID-SUBJECT-HEREDITY-TWO-PARENT-BIRTH-ABI-INTEGRATION",
-            "EVID-SUBJECT-HEREDITY-NATURAL-COPARENT-ACQUISITION-COST-ANCESTRY-GRADIENT-REVIEW"
+            "EVID-SUBJECT-HEREDITY-NATURAL-COPARENT-ACQUISITION-COST-ANCESTRY-GRADIENT-REVIEW",
+            "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT"
           ],
           "next_experiment_ids": [
-            "EXECUTE_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT"
+            "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_SUPPLY_SCALE_MIXED_PARENTAGE_ANCESTRY_SOURCE_FIRST"
           ]
         },
         {
@@ -2428,14 +2429,14 @@
             "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW"
           ],
           "next_experiment_ids": [
-            "EXECUTE_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT"
+            "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_SUPPLY_SCALE_MIXED_PARENTAGE_ANCESTRY_SOURCE_FIRST"
           ]
         },
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "GRADIENT_CONTEXT_DEPENDENT_RECIPROCAL_ENCOUNTER_OPPORTUNITY_TARGET_FROZEN",
-          "statement": "Ordinary lifecycle Selection leverage exists but remains strongly context/world dependent. Natural recombination adds another prior gate: local reciprocal accepted-REPRODUCE encounter supply must be measured before any recombination fitness interpretation. Low opportunity would be an environment/encounter constraint, not evidence that the recombination kernel lacks value; Selection/V7 remain HOLD.",
+          "status": "GRADIENT_CONTEXT_DEPENDENT_PRIMARY_RECIPROCAL_SUPPLY_NONZERO_BUT_SPARSE_SCALE_REVIEW_OPEN",
+          "statement": "Ordinary lifecycle Selection leverage remains context/world dependent. The frozen audit observes nonzero local reciprocal accepted-REPRODUCE opportunity in the natural primary context, but only as a sparse event scale; the denser ordinary auxiliary context is more frequently positive. Because no posthoc supply threshold is allowed, this result removes the absolute-zero encounter explanation without proving enough supply for stable Selection. Selection/V7 and runtime pairing remain HOLD.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2471,10 +2472,11 @@
             "EVID-SUBJECT-NN-PRODUCTION-F1-INTERVENTION-DEBT-SUBSTRATE-GRADIENT-SCALE-REVIEW",
             "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW",
             "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW",
-            "EVID-SUBJECT-HEREDITY-NATURAL-COPARENT-ACQUISITION-COST-ANCESTRY-GRADIENT-REVIEW"
+            "EVID-SUBJECT-HEREDITY-NATURAL-COPARENT-ACQUISITION-COST-ANCESTRY-GRADIENT-REVIEW",
+            "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT"
           ],
           "next_experiment_ids": [
-            "EXECUTE_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT"
+            "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_SUPPLY_SCALE_MIXED_PARENTAGE_ANCESTRY_SOURCE_FIRST"
           ]
         },
         {
@@ -2519,12 +2521,12 @@
             "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW"
           ],
           "next_experiment_ids": [
-            "EXECUTE_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT"
+            "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_SUPPLY_SCALE_MIXED_PARENTAGE_ANCESTRY_SOURCE_FIRST"
           ]
         }
       ],
       "next_experiment_ids": [
-        "EXECUTE_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT"
+        "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_SUPPLY_SCALE_MIXED_PARENTAGE_ANCESTRY_SOURCE_FIRST"
       ],
       "note": "v0.471 freezes a recombination-OFF ordinary-world opportunity audit before any natural pairing implementation. Primary uses the existing low-density natural SubjectVM inheritance baseline; auxiliary uses a denser existing ordinary replay world only to expose encounter-scale sensitivity. Exact resolver-position and accepted-parent observer surfaces are frozen; zero/nonzero primary outcome routes different source-first reviews and never directly authorizes runtime pairing. Knowledge propagation remains independent high priority; Selection/V7 HOLD."
     },
@@ -5855,7 +5857,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "EXECUTE_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT"
+    "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_SUPPLY_SCALE_MIXED_PARENTAGE_ANCESTRY_SOURCE_FIRST"
   ],
-  "note": "v0.471 preregistration freezes the first ordinary-world local reciprocal accepted-REPRODUCE opportunity panel. No formal seed has run and natural birth remains single-parent. Primary zero/nonzero is the only result branch; auxiliary density context cannot rescue primary. Selection/V7 HOLD; knowledge propagation remains separate."
+  "note": "v0.471 single-use recombination-OFF opportunity audit is complete. Primary natural SubjectVM supply is nonzero but descriptively sparse; auxiliary dense ordinary context is more frequently positive and remains descriptive only. No posthoc adequacy threshold is introduced. Next P0 is zero-Simulation source-first review of supply scale + mixed 1/2-parent Birth ABI + ancestry-aware measurement; runtime pairing, Selection and V7 remain HOLD. Knowledge propagation remains an independent high-priority line."
 }

@@ -1,0 +1,74 @@
+{
+  "contexts": {
+    "natural-subjectvm-inheritance-baseline": {
+      "accepted_reproduction_actor_ticks": 358,
+      "canonical_one_to_one_pair_count": 2,
+      "canonical_paired_fraction_of_accepted_births": 0.0111731843575419,
+      "different_legacy_lineage_edges_descriptive": 0,
+      "local_accepted_reproduction_pair_edges": 2,
+      "pairable_accepted_actor_ticks": 4,
+      "pairable_fraction_of_accepted_births": 0.0111731843575419,
+      "same_legacy_lineage_edges_descriptive": 2,
+      "seed_count": 8,
+      "seeds_with_at_least_one_pair": 1,
+      "ticks_with_at_least_one_canonical_pair": 2,
+      "ticks_with_at_least_one_local_edge": 2
+    },
+    "ordinary-dense-replay-encounter-scale": {
+      "accepted_reproduction_actor_ticks": 1339,
+      "canonical_one_to_one_pair_count": 16,
+      "canonical_paired_fraction_of_accepted_births": 0.02389843166542196,
+      "different_legacy_lineage_edges_descriptive": 13,
+      "local_accepted_reproduction_pair_edges": 16,
+      "pairable_accepted_actor_ticks": 32,
+      "pairable_fraction_of_accepted_births": 0.02389843166542196,
+      "same_legacy_lineage_edges_descriptive": 3,
+      "seed_count": 8,
+      "seeds_with_at_least_one_pair": 7,
+      "ticks_with_at_least_one_canonical_pair": 15,
+      "ticks_with_at_least_one_local_edge": 15
+    }
+  },
+  "interpretation": {
+    "V7_authorized": false,
+    "auxiliary_descriptive_only": true,
+    "frozen_route": "supply-scale + mixed 1/2-parent ABI + ancestry source-first review",
+    "genetic_parentage_writes": 0,
+    "no_posthoc_threshold": true,
+    "primary_nonzero": true,
+    "primary_supply_sparse_descriptive": true,
+    "recombination_enabled": false,
+    "runtime_pairing_authorized": false,
+    "selection_qualification": false
+  },
+  "pair_tick_fraction_descriptive": {
+    "natural-subjectvm-inheritance-baseline": 0.0009765625,
+    "ordinary-dense-replay-encounter-scale": 0.00732421875
+  },
+  "positive_pair_seeds": {
+    "natural-subjectvm-inheritance-baseline": [
+      401108
+    ],
+    "ordinary-dense-replay-encounter-scale": [
+      401201,
+      401202,
+      401203,
+      401204,
+      401206,
+      401207,
+      401208
+    ]
+  },
+  "preregistration_commit": "0fe9395ed12b729e89dd8d7bfdaa36a48eb0a18e",
+  "primary_classification": "PRIMARY_NONZERO_LOCAL_RECIPROCAL_OPPORTUNITY",
+  "result_canonical_sha256": "2e371b5e8ecd1fa5bd07efe78dcbeeee8b0777a0b5b3eadb11b918c5be0779ff",
+  "result_file_sha256": "445b361e615258bdb4a33f16e7d0b0fbbaac763ac9b153a23377d4e71ace16a4",
+  "schema": "subjectevolution-local-reciprocal-reproduction-opportunity-result-summary-v1",
+  "simulation_runs": 16,
+  "simulation_step_calls": 4096,
+  "study_id": "LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT",
+  "summary_sha256": "4b3c9a96cfe272e4176c4ef926919ef32b00bba9724dec105b4ef80f8422e8b5",
+  "target_canonical_sha256": "d350ea05d03a470647ad2727ab3dfe1df70af5a834a0781a4752a2a0ead86616",
+  "target_file_sha256": "cfc46edbf6b4c2718a20a546eb13893d33030b1782278bb6f58f7f2b8b71c1f3",
+  "ticks_per_seed": 256
+}

@@ -4866,6 +4866,18 @@
         "EVID-SUBJECT-HEREDITY-NATURAL-COPARENT-ACQUISITION-COST-ANCESTRY-GRADIENT-REVIEW"
       ],
       "next_p0": "EXECUTE_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT",
+      "experiment_id": "EXECUTE_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT",
+      "status": "ACCEPT_PRIMARY_NONZERO_OPPORTUNITY_KEEP_RUNTIME_HOLD_ROUTE_SUPPLY_SCALE_MIXED_ABI_ANCESTRY_REVIEW",
+      "source_doc": "docs/results/SUBJECT_HEREDITY_LOCAL_RECIPROCAL_REPRODUCTION_OPPORTUNITY.md",
+      "decision": "Accept the preregistered PRIMARY_NONZERO_LOCAL_RECIPROCAL_OPPORTUNITY classification because the natural SubjectVM primary panel contains canonical reciprocal pairs. Record the observed supply as descriptively sparse without inventing a posthoc adequacy threshold. This closes only the absolute-zero opportunity explanation. Do not integrate runtime pairing, widen locality, add passive/global donors, tune density/geometry, or invoke semantic/social/knowledge mate selection from this result. The next P0 is a zero-Simulation source-first review of supply scale together with backward-compatible mixed 1/2-parent Birth representation and ancestry-aware measurement. Selection and V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT",
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-PREREGISTRATION"
+      ],
+      "next_p0": "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_SUPPLY_SCALE_MIXED_PARENTAGE_ANCESTRY_SOURCE_FIRST"
     }
   ]
 }

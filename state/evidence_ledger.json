@@ -11673,6 +11673,82 @@
         "EVID-SUBJECT-HEREDITY-NATURAL-COPARENT-ACQUISITION-COST-ANCESTRY-GRADIENT-REVIEW"
       ],
       "claim_boundary": "Preregistration evidence only. No formal 401xxx Simulation has been run. It freezes how ordinary reciprocal pairing opportunity will be observed and how primary zero/nonzero will route the next review; it does not establish opportunity supply, runtime pairing, fitness, Selection, V7 or environment adequacy."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT",
+      "experiment_id": "EXECUTE_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT",
+      "evidence_class": "DEVELOPMENT_ORDINARY_WORLD_OPPORTUNITY_AUDIT",
+      "status": "PRIMARY_NONZERO_LOCAL_RECIPROCAL_OPPORTUNITY_SUPPLY_SPARSE_DESCRIPTIVE",
+      "source_doc": "docs/results/SUBJECT_HEREDITY_LOCAL_RECIPROCAL_REPRODUCTION_OPPORTUNITY.md",
+      "simulation_runs": 16,
+      "simulation_step_calls": 4096,
+      "preregistration_commit": "0fe9395ed12b729e89dd8d7bfdaa36a48eb0a18e",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_local_reciprocal_reproduction_opportunity_v1",
+      "result_canonical_sha256": "2e371b5e8ecd1fa5bd07efe78dcbeeee8b0777a0b5b3eadb11b918c5be0779ff",
+      "result_file_sha256": "445b361e615258bdb4a33f16e7d0b0fbbaac763ac9b153a23377d4e71ace16a4",
+      "result_summary_sha256": "4b3c9a96cfe272e4176c4ef926919ef32b00bba9724dec105b4ef80f8422e8b5",
+      "result_summary_file_sha256": "f5c14cb30692dcbfc64498fc8b2a2fb58b82beb19505303026fa2ac1a1e87b3e",
+      "findings": {
+        "target_canonical_sha256": "d350ea05d03a470647ad2727ab3dfe1df70af5a834a0781a4752a2a0ead86616",
+        "target_file_sha256": "cfc46edbf6b4c2718a20a546eb13893d33030b1782278bb6f58f7f2b8b71c1f3",
+        "panel_complete": true,
+        "primary_classification": "PRIMARY_NONZERO_LOCAL_RECIPROCAL_OPPORTUNITY",
+        "primary_context": "natural-subjectvm-inheritance-baseline",
+        "primary_metrics": {
+          "seed_count": 8,
+          "accepted_reproduction_actor_ticks": 358,
+          "local_accepted_reproduction_pair_edges": 2,
+          "pairable_accepted_actor_ticks": 4,
+          "canonical_one_to_one_pair_count": 2,
+          "pairable_fraction_of_accepted_births": 0.0111731843575419,
+          "canonical_paired_fraction_of_accepted_births": 0.0111731843575419,
+          "ticks_with_at_least_one_local_edge": 2,
+          "ticks_with_at_least_one_canonical_pair": 2,
+          "seeds_with_at_least_one_pair": 1,
+          "same_legacy_lineage_edges_descriptive": 2,
+          "different_legacy_lineage_edges_descriptive": 0
+        },
+        "primary_positive_seeds": [
+          401108
+        ],
+        "primary_total_ticks": 2048,
+        "primary_pair_tick_fraction": 0.0009765625,
+        "auxiliary_context": "ordinary-dense-replay-encounter-scale",
+        "auxiliary_metrics": {
+          "seed_count": 8,
+          "accepted_reproduction_actor_ticks": 1339,
+          "local_accepted_reproduction_pair_edges": 16,
+          "pairable_accepted_actor_ticks": 32,
+          "canonical_one_to_one_pair_count": 16,
+          "pairable_fraction_of_accepted_births": 0.02389843166542196,
+          "canonical_paired_fraction_of_accepted_births": 0.02389843166542196,
+          "ticks_with_at_least_one_local_edge": 15,
+          "ticks_with_at_least_one_canonical_pair": 15,
+          "seeds_with_at_least_one_pair": 7,
+          "same_legacy_lineage_edges_descriptive": 3,
+          "different_legacy_lineage_edges_descriptive": 13
+        },
+        "auxiliary_positive_seed_count": 7,
+        "auxiliary_total_ticks": 2048,
+        "auxiliary_pair_tick_fraction": 0.00732421875,
+        "no_posthoc_threshold": true,
+        "recombination_enabled": false,
+        "genetic_parentage_writes": 0,
+        "runtime_pairing_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "artifacts": [
+        "docs/results/SUBJECT_HEREDITY_LOCAL_RECIPROCAL_REPRODUCTION_OPPORTUNITY.md",
+        "studies/heredity_local_reciprocal_reproduction_opportunity_v1/result_summary.json",
+        "studies/heredity_local_reciprocal_reproduction_opportunity_v1/test_postexec_result.py",
+        "/home/unkloser/projects/SubjectEvolution-results/heredity_local_reciprocal_reproduction_opportunity_v1/result.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-PREREGISTRATION",
+        "EVID-SUBJECT-HEREDITY-NATURAL-COPARENT-ACQUISITION-COST-ANCESTRY-GRADIENT-REVIEW"
+      ],
+      "claim_boundary": "Frozen development ordinary-world opportunity evidence only. It establishes that the preregistered primary natural context has nonzero local reciprocal accepted-REPRODUCE opportunity and records its sparse observed scale. No posthoc adequacy threshold is introduced. It does not establish recombination benefit, fitness, stable selection supply, environment adequacy, natural runtime pairing, Selection, V7, Goal or knowledge propagation."
     }
   ]
 }
