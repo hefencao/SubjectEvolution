@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL",
+  "active_experiment_id": "REVIEW_LOCAL_RECIPROCAL_PAIRING_REPLAY_IDENTITY_PREFLIGHT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "EXECUTE_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL"
+    "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2"
   ],
   "experiments": [
     {
@@ -28335,12 +28335,12 @@
     {
       "id": "EXECUTE_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL",
       "type": "EXECUTION",
-      "status": "PENDING_SINGLE_USE_FRESH_406XXX_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL",
+      "status": "BLOCKED_PREFLIGHT_RAW_PICKLE_REPLAY_IDENTITY_FALSE_NEGATIVE_V1_RETIRED_UNEXECUTED",
       "evidence_class": "DEVELOPMENT_PAIRED_COUNTERFACTUAL_ANCESTRY_FITNESS",
       "new_mechanism": false,
       "purpose": "Execute exactly once the frozen fresh 406xxx common-prehistory first-opportunity reciprocal-pairing ancestry/fitness target and then run its separate raw-only independent assessment.",
       "parent_experiment_id": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL",
-      "source_doc": "docs/迭代/v0.477_fresh_local_reciprocal_pairing_ancestry_fitness预注册.md",
+      "source_doc": "docs/迭代/v0.478_local_reciprocal_pairing_replay_identity_preflight_source-first审查.md",
       "stop_conditions": [
         "Execute only from the accepted preregistration commit/canonical main with target and all 25 source identities exact.",
         "Formal result root must be absent before the first invocation; never overwrite an existing result root.",
@@ -28408,47 +28408,121 @@
         "simulation_runs": 0,
         "simulation_step_calls": 0,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "formal_execution_invocations": 0,
+        "fresh_406_scientific_sources_executed": 0,
+        "historical_nonformal_preflight_seed": 401108,
+        "historical_nonformal_preflight_first_opportunity_tick": 71,
+        "v1_raw_pickle_full_state_sha_exact": false,
+        "checkpoint_authoritative_comparator": "src/se/analysis/parity.py::_semantic_leaves",
+        "checkpoint_semantic_leaf_count": 6577,
+        "checkpoint_semantic_leaf_mismatch_count": 0,
+        "formal_result_root_created": false,
+        "target_retired_unexecuted": true
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-PREREGISTRATION",
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-REPLAY-IDENTITY-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Execution was stopped before any formal 406xxx invocation by a historical-only mechanical preflight. Seed 401108 reproduced the first opportunity at tick 71; checkpoint source, physical allocation, prospective parentage and ancestry plumbing were exact, while the v1 experiment-local raw pickle SHA falsely rejected disabled replay. Existing checkpoint-authoritative semantic leaves were 6577/6577 with 0 mismatches. The v1 target is retired unexecuted; its formal result root remains absent and all 406xxx scientific sources remain unexecuted.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_LOCAL_RECIPROCAL_PAIRING_REPLAY_IDENTITY_PREFLIGHT_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_LOCAL_RECIPROCAL_PAIRING_REPLAY_IDENTITY_PREFLIGHT_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "COMPLETE_V1_RETIRED_UNEXECUTED_V2_SEMANTIC_LEAF_COMPARATOR_REPREREG_NEXT",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Resolve the v1 reciprocal ancestry/fitness execution preflight identity blocker before any fresh 406xxx world by distinguishing true checkpoint-semantic divergence from experiment-local raw-pickle serialization identity and freezing the only legal successor.",
+      "parent_experiment_id": "EXECUTE_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL",
+      "source_doc": "docs/迭代/v0.478_local_reciprocal_pairing_replay_identity_preflight_source-first审查.md",
+      "stop_conditions": [
+        "Do not execute any 406xxx scientific source or create the v1 formal result root during this review.",
+        "Do not edit or reinterpret the checksum-bound v1 target/runner/assessor/source identities.",
+        "Use existing checkpoint-authoritative semantic parity ownership rather than an experiment-specific projection or posthoc field deletion.",
+        "If the failure is comparator-only, repair only in a new v2 study/target/result root; do not retrospectively mutate v1.",
+        "Carry forward 406101..406132 only because they remain unexecuted; record that provenance explicitly rather than claiming a new freshness scan.",
+        "Keep the scientific estimand, budgets, gates, Selection and V7 boundaries unchanged."
+      ],
+      "protocol": {
+        "formal_simulation_runs": 0,
+        "fresh_406_simulation_runs": 0,
+        "historical_nonformal_preflight_seed": 401108,
+        "historical_preflight_first_opportunity_tick": 71,
+        "v1_target_canonical_sha256": "8ae409936a838918e96ffeb5fe718676c1410e1deb3274050678100a9c76a7c2",
+        "v1_target_file_sha256": "ffd1b2fe12eb68a3f0559a5b525e68496589a684f91d0010aac056e00130ecbe",
+        "v1_source_identity_count": 25,
+        "v1_formal_result_root_created": false,
+        "fresh_406_scientific_sources_executed": 0,
+        "v1_raw_pickle_full_state_sha_exact": false,
+        "checkpoint_authoritative_comparator": "src/se/analysis/parity.py::_semantic_leaves",
+        "semantic_leaf_count": 6577,
+        "semantic_leaf_mismatch_count": 0,
+        "shared_runtime_repair_required": false,
+        "v2_study_local_comparator_repair_admitted": true,
+        "unexecuted_406_panel_carry_forward_admitted": true,
+        "v2_new_target_required": true,
+        "v2_new_result_root_required": true,
+        "science_contract_changed": false,
+        "review_path": "studies/heredity_local_reciprocal_pairing_replay_identity_review_v1/review.json",
+        "review_canonical_sha256": "174e12d07c9f941ddb7b16d1b9e7b85d8acb61574b6638aa873de2e9ababafc5",
+        "review_file_sha256": "7409f3d6b6846e15f5cccd0cc5ba38e8ee4e06200e38532f865ccda67e34b29d",
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_p0": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-PREREGISTRATION",
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-REPLAY-IDENTITY-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Historical-only preflight on seed 401108 reproduced the frozen branch boundary and all physical/parentage/ancestry plumbing, but v1 raw pickle object-graph SHA produced a false negative. The repository checkpoint-authoritative semantic-leaf comparator reports 6577 vs 6577 leaves with zero mismatch. No 406xxx source ran and the v1 root remains absent. Retire v1 unexecuted and re-preregister v2 with the existing semantic-leaf comparator, a new target and a new result root; Selection/V7 remain HOLD.",
+      "development_seeds": [
+        401108
+      ],
+      "next_experiment_ids": [
+        "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2"
+      ]
+    },
+    {
+      "id": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_ZERO_FRESH_EXECUTION_V2_SEMANTIC_LEAF_COMPARATOR_REPREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Re-preregister the unchanged reciprocal-pairing ancestry/fitness science contract in a new v2 study using the existing checkpoint-authoritative semantic-leaf comparator, explicit carry-forward of still-unexecuted 406101..406132, and a new checksum-bound target/result root, without executing a fresh world.",
+      "parent_experiment_id": "REVIEW_LOCAL_RECIPROCAL_PAIRING_REPLAY_IDENTITY_PREFLIGHT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.478_local_reciprocal_pairing_replay_identity_preflight_source-first审查.md",
+      "stop_conditions": [
+        "Zero 406xxx world execution during v2 preregistration.",
+        "Preserve v1 bytes and scientific estimand/budget/gates; only the replay identity comparator may change.",
+        "Reuse src/se/analysis/parity.py::_semantic_leaves as the comparator owner; no heredity-specific projection or hidden exclusions.",
+        "Carry forward exactly 406101..406132 as the already-frozen but unexecuted outcome-independent panel; do not rescan/select based on outcomes.",
+        "Use a new v2 study path, target identity and project-external result root.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
+        "v1_target_retired_unexecuted": true,
+        "carry_forward_unexecuted_seed_family": "406xxx",
+        "carry_forward_unexecuted_source_count": 32,
+        "semantic_comparator_owner": "src/se/analysis/parity.py::_semantic_leaves",
+        "science_contract_changed": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-PREREGISTRATION"
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-REPLAY-IDENTITY-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending separate single-use execution. No 406xxx scientific world has been run in the preregistration unit.",
-      "development_seeds": [
-        406101,
-        406102,
-        406103,
-        406104,
-        406105,
-        406106,
-        406107,
-        406108,
-        406109,
-        406110,
-        406111,
-        406112,
-        406113,
-        406114,
-        406115,
-        406116,
-        406117,
-        406118,
-        406119,
-        406120,
-        406121,
-        406122,
-        406123,
-        406124,
-        406125,
-        406126,
-        406127,
-        406128,
-        406129,
-        406130,
-        406131,
-        406132
-      ],
+      "result_summary": "Registered successor preregistration only. No v2 target exists yet and no 406xxx world has been executed.",
+      "development_seeds": [],
       "next_experiment_ids": []
     }
   ]

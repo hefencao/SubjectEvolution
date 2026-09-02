@@ -68,16 +68,16 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL",
-    "status": "PREREGISTRATION_COMPLETE_FRESH_406XXX_COMMON_PREHISTORY_ANCESTRY_FITNESS_TARGET_FROZEN_EXECUTION_SEPARATE",
-    "purpose": "Freeze fresh 406xxx identities and the executable checksum-bound common-prehistory reciprocal-pairing ancestry/fitness target without executing a world.",
-    "next_p0": "EXECUTE_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL"
+    "id": "REVIEW_LOCAL_RECIPROCAL_PAIRING_REPLAY_IDENTITY_PREFLIGHT_SOURCE_FIRST",
+    "status": "COMPLETE_V1_RETIRED_UNEXECUTED_V2_SEMANTIC_LEAF_COMPARATOR_REPREREG_NEXT",
+    "purpose": "Resolve the reciprocal ancestry v1 preflight identity false negative before any 406xxx execution and route only a new v2 comparator re-preregistration.",
+    "next_p0": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2"
   },
-  "active_experiment_id": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL",
+  "active_experiment_id": "REVIEW_LOCAL_RECIPROCAL_PAIRING_REPLAY_IDENTITY_PREFLIGHT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "EXECUTE_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL"
+    "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2"
   ],
-  "active_iteration_source": "docs/迭代/v0.477_fresh_local_reciprocal_pairing_ancestry_fitness预注册.md",
+  "active_iteration_source": "docs/迭代/v0.478_local_reciprocal_pairing_replay_identity_preflight_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0"
   ],

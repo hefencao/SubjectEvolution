@@ -1,0 +1,54 @@
+{
+  "schema": "subjectevolution-local-reciprocal-pairing-replay-identity-preflight-review-v1",
+  "status": "COMPLETE_V1_RETIRED_UNEXECUTED_V2_SEMANTIC_LEAF_COMPARATOR_REPREREG_ADMITTED",
+  "v1_target_canonical_sha256": "8ae409936a838918e96ffeb5fe718676c1410e1deb3274050678100a9c76a7c2",
+  "v1_target_file_sha256": "ffd1b2fe12eb68a3f0559a5b525e68496589a684f91d0010aac056e00130ecbe",
+  "v1_source_identity_count": 25,
+  "v1_formal_result_root_created": false,
+  "fresh_406_scientific_sources_executed": 0,
+  "historical_preflight_seed": 401108,
+  "historical_preflight_first_opportunity_tick": 71,
+  "historical_preflight_scientific_assessment": false,
+  "mechanical_checks": {
+    "rolling_checkpoint_tick_exact": true,
+    "branch_source_checkpoint_bundle_exact": true,
+    "branch_configs_equal_except_exchange_schema": true,
+    "disabled_landmark_physical_allocation_exact_to_scout": true,
+    "enabled_landmark_physical_allocation_exact_to_disabled": true,
+    "enabled_parentage_exact_to_common_prospective_transform": true,
+    "landmark_founder_request_rows": [0, 2],
+    "landmark_founder_count": 2,
+    "study_local_ancestry_materializer_plumbing": true,
+    "one_followup_ancestry_credit_plumbing": true,
+    "v1_raw_pickle_full_state_sha_exact": false
+  },
+  "raw_pickle_top_level_difference_scope": [
+    "entities.cfg/reference-serialization",
+    "environment.cfg/reference-serialization",
+    "information.cfg/reference-serialization",
+    "social.cfg/reference-serialization",
+    "knowledge.arena/catalog object-graph serialization"
+  ],
+  "checkpoint_authoritative_comparator": {
+    "owner": "src/se/analysis/parity.py::_semantic_leaves",
+    "scout_leaf_count": 6577,
+    "replay_leaf_count": 6577,
+    "mismatch_count": 0,
+    "experiment_specific_projection": false
+  },
+  "disposition": {
+    "v1_target": "RETIRED_UNEXECUTED_INVALID_FOR_EXECUTION",
+    "v1_result_root_must_remain_absent": true,
+    "shared_runtime_repair_required": false,
+    "v2_study_local_comparator_repair_admitted": true,
+    "v2_must_use_existing_semantic_leaf_authority": true,
+    "v2_new_target_required": true,
+    "v2_new_result_root_required": true,
+    "unexecuted_406_panel_carry_forward_admitted": true,
+    "freshness_reinterpreted_as_new_scan": false,
+    "science_contract_changed": false,
+    "selection_qualification": false,
+    "V7_authorized": false
+  },
+  "next_p0": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2"
+}

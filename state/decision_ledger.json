@@ -4955,6 +4955,18 @@
         "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW"
       ],
       "next_p0": "EXECUTE_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-REPLAY-IDENTITY-PREFLIGHT",
+      "experiment_id": "REVIEW_LOCAL_RECIPROCAL_PAIRING_REPLAY_IDENTITY_PREFLIGHT_SOURCE_FIRST",
+      "status": "RETIRE_V1_UNEXECUTED_ADMIT_V2_SEMANTIC_LEAF_COMPARATOR_REPREREGISTRATION",
+      "source_doc": "docs/迭代/v0.478_local_reciprocal_pairing_replay_identity_preflight_source-first审查.md",
+      "decision": "Do not execute or mutate the frozen v1 ancestry/fitness target. Historical-only preflight proves its raw pickle object-graph SHA is an over-strong serialization identity comparator: checkpoint source, physical allocation, prospective parentage and ancestry plumbing are exact, and the existing checkpoint-authoritative semantic-leaf owner yields 6577/6577 leaves with zero mismatch. Retire v1 unexecuted while its formal root is absent. Carry forward exactly the still-unexecuted 406101..406132 panel into a new v2 preregistration, replace only the study-local replay comparator with src/se/analysis/parity.py::_semantic_leaves exact value comparison, and freeze a new target/result root before any fresh execution. Do not alter the scientific estimand, budget, gates, runtime, Selection or V7.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-REPLAY-IDENTITY-PREFLIGHT",
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-PREREGISTRATION"
+      ],
+      "next_p0": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2"
     }
   ]
 }

@@ -12122,6 +12122,61 @@
         "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-PRODUCER-ENGINEERING"
       ],
       "claim_boundary": "Preregistration evidence only. It freezes fresh identities, exact activation/ancestry estimands, execution budget, target/source checksums and single-use failure semantics before any 406xxx world. It does not establish common-exposure supply, recombination ancestry benefit, Selection, V7, ecology adequacy or knowledge propagation."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-REPLAY-IDENTITY-PREFLIGHT",
+      "experiment_id": "REVIEW_LOCAL_RECIPROCAL_PAIRING_REPLAY_IDENTITY_PREFLIGHT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_PREFLIGHT_REVIEW",
+      "status": "V1_RAW_PICKLE_REPLAY_FALSE_NEGATIVE_V2_REPREREG_ADMITTED",
+      "source_doc": "docs/迭代/v0.478_local_reciprocal_pairing_replay_identity_preflight_source-first审查.md",
+      "formal_simulation_runs": 0,
+      "fresh_406_simulation_runs": 0,
+      "historical_nonformal_preflight_executed": true,
+      "findings": {
+        "historical_preflight_seed": 401108,
+        "first_opportunity_tick": 71,
+        "rolling_checkpoint_tick_exact": true,
+        "branch_source_checkpoint_bundle_exact": true,
+        "branch_configs_equal_except_exchange_schema": true,
+        "disabled_physical_allocation_exact_to_scout": true,
+        "enabled_physical_allocation_exact_to_disabled": true,
+        "enabled_parentage_exact_to_prospective_transform": true,
+        "landmark_founder_request_rows": [
+          0,
+          2
+        ],
+        "landmark_founder_count": 2,
+        "study_local_ancestry_materializer_plumbing": true,
+        "v1_raw_pickle_full_state_sha_exact": false,
+        "checkpoint_authoritative_comparator": "src/se/analysis/parity.py::_semantic_leaves",
+        "semantic_leaf_counts": [
+          6577,
+          6577
+        ],
+        "semantic_leaf_mismatch_count": 0,
+        "v1_formal_result_root_created": false,
+        "fresh_406_scientific_sources_executed": 0,
+        "shared_runtime_repair_required": false,
+        "v1_target_retired_unexecuted": true,
+        "v2_re_preregistration_admitted": true,
+        "unexecuted_406_panel_carry_forward_admitted": true,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "review_canonical_sha256": "174e12d07c9f941ddb7b16d1b9e7b85d8acb61574b6638aa873de2e9ababafc5",
+        "review_file_sha256": "7409f3d6b6846e15f5cccd0cc5ba38e8ee4e06200e38532f865ccda67e34b29d"
+      },
+      "artifacts": [
+        "docs/迭代/v0.478_local_reciprocal_pairing_replay_identity_preflight_source-first审查.md",
+        "studies/heredity_local_reciprocal_pairing_replay_identity_review_v1/README.md",
+        "studies/heredity_local_reciprocal_pairing_replay_identity_review_v1/review.json",
+        "studies/heredity_local_reciprocal_pairing_replay_identity_review_v1/test_contract.py",
+        "src/se/analysis/parity.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-PREREGISTRATION",
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW"
+      ],
+      "claim_boundary": "Mechanical historical-only preflight/source review. It establishes that v1 would falsely fail its raw-pickle replay identity guard while the existing checkpoint-authoritative semantic leaf surface is exact. It does not execute or assess any 406xxx scientific source, estimate reciprocal ancestry effect, qualify Selection/V7, or authorize ecology/mate changes."
     }
   ]
 }

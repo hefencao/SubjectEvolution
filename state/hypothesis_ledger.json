@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_HEREDITY_RECIPROCAL_ANCESTRY_FITNESS_TARGET_FROZEN_EXECUTION_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_HEREDITY_RECIPROCAL_V1_PREFLIGHT_COMPARATOR_BLOCKED_V2_REPREREG_NEXT_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2338,8 +2338,8 @@
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "DEFAULT_OFF_RECIPROCAL_OWNER_FULL_ANCESTRY_FITNESS_TARGET_FROZEN_EXECUTION_NEXT",
-          "statement": "Owner/representation and scientific identifiability are no longer the immediate blocker: the reciprocal producer is FULL-validated and a fresh 406xxx checksum-bound common-prehistory landmark ancestry/fitness target is frozen. The next evidence must come from that separate single-use execution, not another owner rescue.",
+          "status": "RECIPROCAL_OWNER_FULL_V1_RUNNER_COMPARATOR_FALSE_NEGATIVE_V2_REPREREG_NEXT",
+          "statement": "The reciprocal owner and scientific estimand are not the immediate blocker. Before any 406xxx execution, historical-only preflight found the v1 raw-pickle replay identity guard to be a false negative while the existing checkpoint-authoritative semantic-leaf surface was exact (6577/6577, 0 mismatch). Preserve v1 and re-preregister v2 with only the study-local comparator repaired; do not add another owner or modify runtime.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2389,10 +2389,11 @@
             "EVID-SUBJECT-HEREDITY-SPARSE-MIXED-PARENTAGE-BIRTH-ABI-ANCESTRY-EVENT-ENGINEERING",
             "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-PRODUCER-ENGINEERING",
             "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW",
-            "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-PREREGISTRATION"
+            "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-PREREGISTRATION",
+            "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-REPLAY-IDENTITY-PREFLIGHT"
           ],
           "next_experiment_ids": [
-            "EXECUTE_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL"
+            "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2"
           ]
         },
         {
@@ -2440,8 +2441,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "RECIPROCAL_ANCESTRY_FITNESS_TARGET_FROZEN_EXECUTION_NEXT_SELECTION_HOLD",
-          "statement": "Engineering and preregistration still do not qualify Selection. The frozen 406xxx panel first tests common opportunity support and enabled-vs-disabled living genetic ancestry effect; even a positive development-grade result must route to a later Selection review rather than automatic qualification.",
+          "status": "RECIPROCAL_ANCESTRY_FITNESS_V2_REPREREG_NEXT_SELECTION_HOLD",
+          "statement": "No fresh ancestry/fitness effect has been measured because v1 was retired before any 406xxx execution. Selection therefore remains untouched; v2 must first re-freeze the same science with the repaired existing semantic comparator and only a later separate execution can test support/effect direction.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2483,10 +2484,11 @@
             "EVID-SUBJECT-HEREDITY-SPARSE-MIXED-PARENTAGE-BIRTH-ABI-ANCESTRY-EVENT-ENGINEERING",
             "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-PRODUCER-ENGINEERING",
             "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW",
-            "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-PREREGISTRATION"
+            "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-PREREGISTRATION",
+            "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-REPLAY-IDENTITY-PREFLIGHT"
           ],
           "next_experiment_ids": [
-            "EXECUTE_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL"
+            "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2"
           ]
         },
         {
@@ -2536,9 +2538,9 @@
         }
       ],
       "next_experiment_ids": [
-        "EXECUTE_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL"
+        "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2"
       ],
-      "note": "v0.477 freezes the first scientific activation target before any 406xxx world: exact fresh panel, common disabled prospective opportunity, rolling tick-start branch, study-local ancestry and fixed support/direction gates. The next P0 is single-use execution; no seed/window/ecology rescue and Selection/V7 remain HOLD. Knowledge propagation remains an independent emergence bottleneck."
+      "note": "v0.478 stopped the v1 ancestry/fitness execution before any 406xxx world. Historical seed 401108 reproduced the first opportunity at tick 71; all checkpoint/physical/parentage/ancestry mechanics were exact except an experiment-local raw pickle object-graph SHA, while the existing checkpoint-authoritative semantic-leaf comparator matched 6577/6577 leaves with zero mismatch. v1 is retired unexecuted; next P0 is a v2 zero-fresh-execution re-preregistration using the existing semantic comparator and the still-unexecuted 406xxx panel. Selection/V7 HOLD; knowledge propagation remains an independent emergence bottleneck."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -5883,7 +5885,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "EXECUTE_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL"
+    "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2"
   ],
   "note": "Scientific activation design for the FULL-validated default-off reciprocal producer is now frozen at zero Simulation: common disabled prehistory, prospective first opportunity, exact checkpoint branch, landmark cohort genetic ancestry, fixed 32-source/1024+1024 budget and no adaptive rescue. Next is preregistration only; producer remains default-off and Selection/V7 remain HOLD. Knowledge propagation remains independently high priority."
 }
