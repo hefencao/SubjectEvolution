@@ -1,0 +1,189 @@
+{
+  "schema": "subjectevolution-local-reciprocal-reproduction-opportunity-target-v1",
+  "study_id": "LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT",
+  "evidence_class": "DEVELOPMENT_ORDINARY_WORLD_OPPORTUNITY_AUDIT",
+  "panel": {
+    "primary_context": "natural-subjectvm-inheritance-baseline",
+    "primary_seeds": [
+      401101,
+      401102,
+      401103,
+      401104,
+      401105,
+      401106,
+      401107,
+      401108
+    ],
+    "auxiliary_context": "ordinary-dense-replay-encounter-scale",
+    "auxiliary_seeds": [
+      401201,
+      401202,
+      401203,
+      401204,
+      401205,
+      401206,
+      401207,
+      401208
+    ],
+    "ticks_per_seed": 256,
+    "total_runs": 16,
+    "execution_backend": "cpu-process-isolated",
+    "recommended_max_workers": 16
+  },
+  "primary_context_contract": {
+    "base_config": "configs/mvp_small.json",
+    "world_overrides": {
+      "initial_entities": 24,
+      "max_entities": 64
+    },
+    "grid": [
+      64,
+      64
+    ],
+    "subject_vm_source": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py::subject_vm_config/randomize_graph_structure",
+    "thought_event_capacity_per_subject": 64,
+    "thought_event_retention_ticks": 48,
+    "basis": "exact natural SubjectVM inheritance baseline mechanics used by v0.276, intact only",
+    "qualification_owner": true
+  },
+  "auxiliary_context_contract": {
+    "base_config": "configs/mvp_short_replay.json",
+    "world_overrides": {},
+    "grid": [
+      32,
+      32
+    ],
+    "initial_entities": 256,
+    "max_entities": 384,
+    "subject_vm_enabled": false,
+    "ticks_override": 256,
+    "basis": "existing denser ordinary demographic config; encounter-scale descriptive context only",
+    "qualification_owner": false
+  },
+  "observer_contract": {
+    "recombination_enabled": false,
+    "genetic_parentage_writes": 0,
+    "runtime_changes": 0,
+    "resolver_position_surface": "Simulation.last_active + Simulation.last_cells captured before ActionConflictResolver.resolve",
+    "accepted_parent_surface": "Simulation.last_birth_allocation.requests.parent_indices/entity_ids",
+    "physical_locality": "periodic wrapped Chebyshev cell distance <= 1 (3x3 cells)",
+    "policy_partner_samples_used": false,
+    "information_partner_detection_used": false,
+    "lineage_filter": false,
+    "fitness_filter": false,
+    "genotype_filter": false,
+    "query_goal_probe_filter": false,
+    "pairing_schema": "local-reciprocal-accepted-reproduce-hash-greedy-v1",
+    "pairing_rule": "construct all unordered local edges among accepted actors; sort by sha256(run_seed,tick,min_entity_id,max_entity_id); greedily take disjoint edges",
+    "same_different_legacy_lineage_descriptive_only": true
+  },
+  "primary_metrics": [
+    "accepted_reproduction_actor_ticks",
+    "local_accepted_reproduction_pair_edges",
+    "pairable_accepted_actor_ticks",
+    "canonical_one_to_one_pair_count",
+    "pairable_fraction_of_accepted_births",
+    "canonical_paired_fraction_of_accepted_births",
+    "ticks_with_at_least_one_local_edge",
+    "ticks_with_at_least_one_canonical_pair"
+  ],
+  "interpretation_contract": {
+    "primary_zero": "If pooled primary canonical pair count is zero, record a natural encounter-supply negative and route next to environment/population-density/spatial-scale/encounter review. Do not widen mate radius or admit passive/global donors from this result.",
+    "primary_nonzero": "If pooled primary canonical pair count is nonzero, record nonzero natural reciprocal opportunity only and route next to a source-first supply-scale + mixed 1/2-parent ABI + ancestry review. Do not implement runtime pairing automatically.",
+    "auxiliary_role": "Auxiliary context may show environment-scale sensitivity but cannot rescue a primary zero or qualify runtime pairing.",
+    "no_posthoc_threshold": true,
+    "no_rerun_extension_or_seed_rescue": true,
+    "selection_qualification": false,
+    "V7_authorized": false
+  },
+  "fresh_identity_audit": {
+    "schema": "subjectevolution-local-reciprocal-opportunity-fresh-identity-audit-v1",
+    "audit_stage": "pre-freeze-before-seed-tokens-entered-study-files",
+    "primary_seeds": [
+      401101,
+      401102,
+      401103,
+      401104,
+      401105,
+      401106,
+      401107,
+      401108
+    ],
+    "auxiliary_seeds": [
+      401201,
+      401202,
+      401203,
+      401204,
+      401205,
+      401206,
+      401207,
+      401208
+    ],
+    "repository_exact_token_hits_before_freeze": 0,
+    "external_result_path_hits_before_freeze": 0,
+    "external_result_content_exhaustive_search": false,
+    "external_content_note": "An exhaustive content grep over the historical external result root exceeded the bounded execution window and is not claimed. Exact seed-bearing external path names were separately checked and absent.",
+    "selection_basis": "first manually audited six-digit family in this review with zero exact repository hits and zero external path-identity hits; no outcome or Simulation data were read"
+  },
+  "result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_local_reciprocal_reproduction_opportunity_v1",
+  "result_root_absent_at_freeze": true,
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.470_natural_coparent_acquisition_cost_ancestry_gradient_source-first审查.md",
+      "sha256": "97d809c18f999d745947770e8feed751b791520df9708f3db0120bf5c6fcea25"
+    },
+    {
+      "path": "docs/迭代/v0.471_local_reciprocal_accepted_reproduction_opportunity预注册.md",
+      "sha256": "9a4f698aab79bfef892727733efedd64ce5288d3c2469c90fadeb6a2ec9ff2a9"
+    },
+    {
+      "path": "studies/heredity_local_reciprocal_reproduction_opportunity_v1/README.md",
+      "sha256": "b8fdd271a0a02c748073fdcd0c396067158a6a2dd2f4154fde5baaaf70e56a7f"
+    },
+    {
+      "path": "studies/heredity_local_reciprocal_reproduction_opportunity_v1/study.json",
+      "sha256": "57ff5e53444541382b1e9308162206c725dce6b6bf917d0375a4ed1ebadd870b"
+    },
+    {
+      "path": "studies/heredity_local_reciprocal_reproduction_opportunity_v1/fresh_identity_audit.json",
+      "sha256": "950943ca17c643c617f29ba78bf246277b652ec02f66356080e30b31660fb169"
+    },
+    {
+      "path": "studies/heredity_local_reciprocal_reproduction_opportunity_v1/contract.py",
+      "sha256": "8326f9ab9930053acd9e59ae9c4c9717da59d9e6043b99b2b67f53128dc166d7"
+    },
+    {
+      "path": "studies/heredity_local_reciprocal_reproduction_opportunity_v1/run_audit.py",
+      "sha256": "931edde41e5580d32054da8a51d5a7599cd6fe7ccd2917dbde3b1a2a317c195a"
+    },
+    {
+      "path": "studies/heredity_local_reciprocal_reproduction_opportunity_v1/test_contract.py",
+      "sha256": "3eea35f74a7c23aa018c139daa663b553c517367efc20f0fc3d999efd18238af"
+    },
+    {
+      "path": "configs/mvp_small.json",
+      "sha256": "89bba7e45ab9d33390aa5e38f795282b2fcce60ec06c7d3b157b10b606e236a0"
+    },
+    {
+      "path": "configs/mvp_short_replay.json",
+      "sha256": "b8032d3e17d8b81700aa1e10b2efd63d7915c49ed10930501c74f7fb3b78e076"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    },
+    {
+      "path": "src/se/runtime/sim.py",
+      "sha256": "c1d1e6e56cf789bf4de480b00e34739705e2fdcda90cad795cd886fabdd3bb81"
+    },
+    {
+      "path": "src/se/execution.py",
+      "sha256": "048477e1b2c4fc886b2b8292b1087f939fe8324ae1471e94c79c4c4b69d64053"
+    },
+    {
+      "path": "src/se/evolution/lifecycle.py",
+      "sha256": "2cc87eb68ef1486b042fc9747f447a136052ef9cc6a55bbc8986f58ace5dcdaa"
+    }
+  ],
+  "canonical_sha256": "d350ea05d03a470647ad2727ab3dfe1df70af5a834a0781a4752a2a0ead86616"
+}

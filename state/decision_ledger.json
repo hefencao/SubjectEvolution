@@ -4854,6 +4854,18 @@
         "EVID-SUBJECT-HEREDITY-TWO-PARENT-BIRTH-ABI-INTEGRATION"
       ],
       "next_p0": "PREREGISTER_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT",
+      "status": "FREEZE_LOCAL_RECIPROCAL_REPRODUCTION_OPPORTUNITY_TARGET_EXECUTION_ONLY_NEXT",
+      "source_doc": "docs/迭代/v0.471_local_reciprocal_accepted_reproduction_opportunity预注册.md",
+      "decision": "Freeze the two-context, recombination-OFF local reciprocal accepted-REPRODUCE opportunity audit exactly as preregistered. Primary natural SubjectVM context owns qualification; the denser ordinary replay context is descriptive only. Execute no natural pairing and make no environment/mating-radius changes. Primary zero must route to environment/encounter review; primary nonzero must route to supply-scale + mixed parentage/ancestry review. Neither result authorizes runtime pairing or Selection.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-PREREGISTRATION",
+        "EVID-SUBJECT-HEREDITY-NATURAL-COPARENT-ACQUISITION-COST-ANCESTRY-GRADIENT-REVIEW"
+      ],
+      "next_p0": "EXECUTE_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT"
     }
   ]
 }

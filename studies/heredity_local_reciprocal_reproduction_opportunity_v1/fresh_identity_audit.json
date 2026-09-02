@@ -1,0 +1,11 @@
+{
+  "schema": "subjectevolution-local-reciprocal-opportunity-fresh-identity-audit-v1",
+  "audit_stage": "pre-freeze-before-seed-tokens-entered-study-files",
+  "primary_seeds": [401101, 401102, 401103, 401104, 401105, 401106, 401107, 401108],
+  "auxiliary_seeds": [401201, 401202, 401203, 401204, 401205, 401206, 401207, 401208],
+  "repository_exact_token_hits_before_freeze": 0,
+  "external_result_path_hits_before_freeze": 0,
+  "external_result_content_exhaustive_search": false,
+  "external_content_note": "An exhaustive content grep over the historical external result root exceeded the bounded execution window and is not claimed. Exact seed-bearing external path names were separately checked and absent.",
+  "selection_basis": "first manually audited six-digit family in this review with zero exact repository hits and zero external path-identity hits; no outcome or Simulation data were read"
+}

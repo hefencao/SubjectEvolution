@@ -11612,6 +11612,67 @@
         "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW"
       ],
       "claim_boundary": "Source-first mechanism review only. It selects reciprocal local accepted-reproduction pairing as the least intervention-heavy candidate for a future opportunity audit. It does not establish real ecological pair supply, runtime natural pairing, fitness benefit, ancestry-aware Selection, V7, knowledge propagation, Goal capability, or justify widening locality/passive donors if supply is low."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT",
+      "evidence_class": "PREREGISTRATION",
+      "status": "LOCAL_RECIPROCAL_REPRODUCTION_OPPORTUNITY_TARGET_FROZEN_PREEXECUTION",
+      "source_doc": "docs/迭代/v0.471_local_reciprocal_accepted_reproduction_opportunity预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "findings": {
+        "target_path": "studies/heredity_local_reciprocal_reproduction_opportunity_v1/target.json",
+        "target_canonical_sha256": "d350ea05d03a470647ad2727ab3dfe1df70af5a834a0781a4752a2a0ead86616",
+        "target_file_sha256": "cfc46edbf6b4c2718a20a546eb13893d33030b1782278bb6f58f7f2b8b71c1f3",
+        "source_identity_count": 14,
+        "result_root_absent_at_freeze": true,
+        "primary_seeds": [
+          401101,
+          401102,
+          401103,
+          401104,
+          401105,
+          401106,
+          401107,
+          401108
+        ],
+        "auxiliary_seeds": [
+          401201,
+          401202,
+          401203,
+          401204,
+          401205,
+          401206,
+          401207,
+          401208
+        ],
+        "ticks_per_seed": 256,
+        "total_formal_runs": 16,
+        "primary_context": "natural-subjectvm-inheritance-baseline",
+        "auxiliary_context": "ordinary-dense-replay-encounter-scale",
+        "resolver_position_surface": "Simulation.last_active + Simulation.last_cells",
+        "accepted_parent_surface": "Simulation.last_birth_allocation.requests",
+        "recombination_enabled": false,
+        "genetic_parentage_writes": 0,
+        "no_posthoc_threshold": true,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.471_local_reciprocal_accepted_reproduction_opportunity预注册.md",
+        "studies/heredity_local_reciprocal_reproduction_opportunity_v1/README.md",
+        "studies/heredity_local_reciprocal_reproduction_opportunity_v1/study.json",
+        "studies/heredity_local_reciprocal_reproduction_opportunity_v1/fresh_identity_audit.json",
+        "studies/heredity_local_reciprocal_reproduction_opportunity_v1/contract.py",
+        "studies/heredity_local_reciprocal_reproduction_opportunity_v1/run_audit.py",
+        "studies/heredity_local_reciprocal_reproduction_opportunity_v1/test_contract.py",
+        "studies/heredity_local_reciprocal_reproduction_opportunity_v1/target.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-NATURAL-COPARENT-ACQUISITION-COST-ANCESTRY-GRADIENT-REVIEW"
+      ],
+      "claim_boundary": "Preregistration evidence only. No formal 401xxx Simulation has been run. It freezes how ordinary reciprocal pairing opportunity will be observed and how primary zero/nonzero will route the next review; it does not establish opportunity supply, runtime pairing, fitness, Selection, V7 or environment adequacy."
     }
   ]
 }

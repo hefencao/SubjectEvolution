@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_ADMISSION",
+  "active_experiment_id": "PREREGISTER_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT",
   "next_experiment_ids": [
-    "PREREGISTER_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT"
+    "EXECUTE_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT"
   ],
   "experiments": [
     {
@@ -27634,12 +27634,12 @@
     {
       "id": "PREREGISTER_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT",
       "type": "PREREGISTRATION",
-      "status": "PENDING_SOURCE_FIRST_LOCAL_RECIPROCAL_REPRODUCTION_OPPORTUNITY_PREREGISTRATION",
+      "status": "COMPLETE_FROZEN_LOCAL_RECIPROCAL_REPRODUCTION_OPPORTUNITY_TARGET_EXECUTION_NEXT",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Freeze a recombination-OFF ordinary-world observer contract that measures how often already accepted REPRODUCE actors have role-neutral local reciprocal pairing opportunities before any natural two-parent runtime integration.",
       "parent_experiment_id": "REVIEW_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_ADMISSION",
-      "source_doc": "docs/迭代/v0.470_natural_coparent_acquisition_cost_ancestry_gradient_source-first审查.md",
+      "source_doc": "docs/迭代/v0.471_local_reciprocal_accepted_reproduction_opportunity预注册.md",
       "stop_conditions": [
         "Do not change runtime heredity, Birth settlement, Action semantics, costs, population density, world geometry or mating radius in this preregistration.",
         "No GeneticParentagePlan writes and no recombination during the opportunity audit; observe the ordinary single-parent world only.",
@@ -27651,8 +27651,8 @@
         "Selection/V7 and natural runtime pairing remain HOLD."
       ],
       "protocol": {
-        "simulation_runs": "PENDING_PREREGISTRATION",
-        "simulation_step_calls": "PENDING_PREREGISTRATION",
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
         "fresh_supply_runs": 0,
         "runtime_changes": 0,
         "recombination_enabled": false,
@@ -27669,11 +27669,80 @@
         ],
         "legacy_lineage_pair_counts_descriptive_only": true,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "target_frozen": true,
+        "target_canonical_sha256": "d350ea05d03a470647ad2727ab3dfe1df70af5a834a0781a4752a2a0ead86616",
+        "target_file_sha256": "cfc46edbf6b4c2718a20a546eb13893d33030b1782278bb6f58f7f2b8b71c1f3",
+        "target_source_identity_count": 14,
+        "result_root_absent_at_freeze": true,
+        "primary_context": "natural-subjectvm-inheritance-baseline",
+        "primary_seeds": [
+          401101,
+          401102,
+          401103,
+          401104,
+          401105,
+          401106,
+          401107,
+          401108
+        ],
+        "auxiliary_context": "ordinary-dense-replay-encounter-scale",
+        "auxiliary_seeds": [
+          401201,
+          401202,
+          401203,
+          401204,
+          401205,
+          401206,
+          401207,
+          401208
+        ],
+        "ticks_per_seed": 256,
+        "formal_run_count": 16,
+        "recommended_max_workers": 16,
+        "runtime_pairing_integration_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Preregistration frozen before any 401xxx Simulation execution. Primary context is the historical natural SubjectVM inheritance baseline (24->64 entities, 64x64, 8 fresh seeds x256 ticks); auxiliary is existing mvp_short_replay encounter-scale context (256->384, 32x32, 8 fresh seeds x256 ticks). Recombination stays OFF and the observer uses resolver-aligned last_active/last_cells plus accepted birth parents. Target interpretation is zero/nonzero only; neither outcome authorizes runtime pairing.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT"
+      ]
+    },
+    {
+      "id": "EXECUTE_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT",
+      "type": "EXECUTION",
+      "status": "PENDING_FROZEN_LOCAL_RECIPROCAL_REPRODUCTION_OPPORTUNITY_EXECUTION",
+      "evidence_class": "DEVELOPMENT_ORDINARY_WORLD_OPPORTUNITY_AUDIT",
+      "new_mechanism": false,
+      "purpose": "Execute exactly the frozen recombination-OFF two-context opportunity target and record ordinary local reciprocal accepted-REPRODUCE pair supply without modifying heredity, world or fitness.",
+      "parent_experiment_id": "PREREGISTER_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT",
+      "source_doc": "docs/迭代/v0.471_local_reciprocal_accepted_reproduction_opportunity预注册.md",
+      "stop_conditions": [
+        "Target/source identities must verify exactly against the preregistration commit before execution.",
+        "Result root must be absent before first execution; no overwrite/rerun of an existing result root.",
+        "Execute exactly primary seeds 401101..401108 and auxiliary seeds 401201..401208 for 256 ticks each; no seed rescue, horizon extension or context replacement.",
+        "Recombination and GeneticParentage writes remain disabled; no runtime pairing integration.",
+        "Primary pooled canonical pair count=0 routes to environment/encounter-scale review; >0 routes to supply-scale + mixed ABI/ancestry review. Auxiliary results cannot rescue or veto primary classification.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "target_path": "studies/heredity_local_reciprocal_reproduction_opportunity_v1/target.json",
+        "target_canonical_sha256": "d350ea05d03a470647ad2727ab3dfe1df70af5a834a0781a4752a2a0ead86616",
+        "target_file_sha256": "cfc46edbf6b4c2718a20a546eb13893d33030b1782278bb6f58f7f2b8b71c1f3",
+        "recommended_max_workers": 16,
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_local_reciprocal_reproduction_opportunity_v1",
+        "recombination_enabled": false,
+        "genetic_parentage_writes": 0,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [],
       "formal_evidence": false,
-      "result_summary": "Pending preregistration. No opportunity data have been executed or read.",
+      "result_summary": "Pending exact execution of the frozen target.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

@@ -1,0 +1,12 @@
+{
+  "schema": "subjectevolution-local-reciprocal-reproduction-opportunity-study-v1",
+  "study_id": "LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT",
+  "primary_context": "natural-subjectvm-inheritance-baseline",
+  "auxiliary_context": "ordinary-dense-replay-encounter-scale",
+  "primary_seeds": [401101, 401102, 401103, 401104, 401105, 401106, 401107, 401108],
+  "auxiliary_seeds": [401201, 401202, 401203, 401204, 401205, 401206, 401207, 401208],
+  "ticks_per_seed": 256,
+  "recombination_enabled": false,
+  "genetic_parentage_writes": 0,
+  "result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_local_reciprocal_reproduction_opportunity_v1"
+}
