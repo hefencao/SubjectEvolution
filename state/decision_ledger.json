@@ -4967,6 +4967,18 @@
         "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-PREREGISTRATION"
       ],
       "next_p0": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-V2-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2",
+      "status": "FREEZE_REPAIRED_V2_SEMANTIC_LEAF_TARGET_EXECUTION_ONLY_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.479_repaired_local_reciprocal_pairing_ancestry_fitness_v2预注册.md",
+      "decision": "Accept the repaired v2 preregistration with zero fresh execution. Carry forward exactly the still-unexecuted 406101..406132 panel from v1 without reselection. Preserve the v1 scientific design exactly; replace only the study-local raw-pickle replay identity guard with exact path/type/dtype/shape/value comparison over src/se/analysis/parity.py::_semantic_leaves, using no numeric tolerance or heredity-specific exclusions. Freeze new v2 target cbdc7cf4ddeacfb2b9bf50b3f9b97ec4d085378a1ce215893043f7275bd6977b with 31 source identities and new single-use result root. Execute only in a separate unit after canonical-main checkpoint; no seed/window/ecology rescue or automatic rerun. Selection and V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-V2-PREREGISTRATION",
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-REPLAY-IDENTITY-PREFLIGHT"
+      ],
+      "next_p0": "EXECUTE_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2"
     }
   ]
 }

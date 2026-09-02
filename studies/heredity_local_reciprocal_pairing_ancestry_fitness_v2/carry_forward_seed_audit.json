@@ -1,0 +1,30 @@
+{
+  "schema": "subjectevolution-local-reciprocal-pairing-ancestry-fitness-v2-carry-forward-seed-audit-v1",
+  "status": "PASS_UNEXECUTED_FROZEN_406XXX_PANEL_CARRIED_FORWARD_WITHOUT_RESELECTION",
+  "selected_family": "406xxx",
+  "candidate_seeds": [
+    406101, 406102, 406103, 406104, 406105, 406106, 406107, 406108,
+    406109, 406110, 406111, 406112, 406113, 406114, 406115, 406116,
+    406117, 406118, 406119, 406120, 406121, 406122, 406123, 406124,
+    406125, 406126, 406127, 406128, 406129, 406130, 406131, 406132
+  ],
+  "source_count": 32,
+  "v1_preregistration_commit": "dbab9a3f",
+  "v1_target_canonical_sha256": "8ae409936a838918e96ffeb5fe718676c1410e1deb3274050678100a9c76a7c2",
+  "v1_target_file_sha256": "ffd1b2fe12eb68a3f0559a5b525e68496589a684f91d0010aac056e00130ecbe",
+  "v1_fresh_seed_audit_file_sha256": "39729bb7ffe13968a9e8d49ba63e61f64027e11421e056faab3b9b1cf2e542d6",
+  "v1_replay_identity_review_commit": "ae9a4cec",
+  "v1_replay_identity_review_canonical_sha256": "174e12d07c9f941ddb7b16d1b9e7b85d8acb61574b6638aa873de2e9ababafc5",
+  "v1_formal_result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_local_reciprocal_pairing_ancestry_fitness_v1",
+  "v1_formal_result_root_created": false,
+  "v1_formal_execution_invocations": 0,
+  "fresh_406_scientific_sources_executed": 0,
+  "fresh_406_simulation_step_calls": 0,
+  "historical_nonfresh_preflight_seed": 401108,
+  "historical_nonfresh_preflight_used_for_seed_selection": false,
+  "new_freshness_scan_performed": false,
+  "outcome_data_used_for_seed_selection": false,
+  "seed_replacement": false,
+  "selection_rule": "carry forward exactly the outcome-independent 406101..406132 panel frozen in v0.477 because v1 was retired before any 406xxx scientific execution; do not rescan, replace, rank or select by outcomes",
+  "claim_boundary": "Identity carry-forward only. This file does not execute a world, refresh seed freshness from outcomes, qualify exposure/effect direction, or authorize Selection/V7."
+}

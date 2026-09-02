@@ -1,0 +1,18 @@
+{
+  "schema": "subjectevolution-study-v1",
+  "study_id": "LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_V2",
+  "type": "MAIN-EXP",
+  "status": "PREREGISTRATION",
+  "parent": "REVIEW_LOCAL_RECIPROCAL_PAIRING_REPLAY_IDENTITY_PREFLIGHT_SOURCE_FIRST",
+  "question": "At a prospectively defined first ordinary local reciprocal reproduction opportunity, does enabling the frozen genetic-exchange producer increase the realized living genetic ancestry contribution of the matched landmark newborn cohort relative to the disabled counterfactual?",
+  "source_count": 32,
+  "exposure_window_steps": 1024,
+  "post_landmark_followup_steps_excluding_landmark": 1024,
+  "maximum_total_world_steps": 98368,
+  "result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_local_reciprocal_pairing_ancestry_fitness_v2",
+  "preregistration_simulation_runs": 0,
+  "selection_qualification": false,
+  "V7_authorized": false,
+  "replay_identity_comparator": "src/se/analysis/parity.py::_semantic_leaves exact path/type/value equality",
+  "carry_forward_seed_panel": "406101..406132 from retired-unexecuted v1; no reselection"
+}
