@@ -5039,6 +5039,19 @@
         "EVID-SUBJECT-HEREDITY-DIVERSITY-GENERATION-LOCAL-MIXING-REVIEW"
       ],
       "next_p0": "REVIEW_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_RESULT"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-DIRECT-CONTRAST-SUPPLY-RESULT-REVIEW",
+      "experiment_id": "REVIEW_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_RESULT",
+      "status": "ACCEPT_STRONG_LOCAL_HERITABLE_PATCHING_REALIZED_TRANSPORT_OWNER_UNRESOLVED_PREREG_TRANSPORT_FUNNEL_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.484_direct_heritable_contrast_supply_result_source-first审查.md",
+      "decision": "Accept the zero-Simulation separation of existing standing variation, endogenous variation generation and realized spatial transport. Across v0.482+v0.483, all 15 observed reciprocal pairs have 0/608 SubjectVM structural contrast despite broad global founder standing variation. Existing 406 checkpoints show 96.7% same-lineage radius-1 pairs versus 4.0% globally (~24.2x enrichment), supporting strong local patching; production pairing itself does not read lineage/genotype. BODY has ordinary birth mutation, while SubjectVM structural birth evolution is disabled in this baseline, but enabling mutation now would confound local novelty with transport of already-existing variants. Because parent panels did not record realized successful MOVE/contact/accepted-reproducer/canonical-pair transitions, do not blame birth placement alone and do not admit dispersal/ecology rescue. Next only preregister a fresh unchanged-baseline observer-only spatial transport funnel audit. Selection/V7 remain HOLD and knowledge propagation remains an independent high-priority line.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-DIRECT-CONTRAST-SUPPLY-RESULT-REVIEW",
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-HERITABLE-CONTRAST-SUPPLY-RESULT",
+        "EVID-SUBJECT-HEREDITY-DIVERSITY-GENERATION-LOCAL-MIXING-REVIEW"
+      ],
+      "next_p0": "PREREGISTER_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT"
     }
   ]
 }

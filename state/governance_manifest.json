@@ -68,16 +68,16 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "EXECUTE_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT",
-    "status": "COMPLETE_NONZERO_BODY_DIRECT_CONTRAST_SUBJECTVM_STRUCTURAL_ZERO_RESULT_REVIEW_NEXT_SELECTION_HOLD",
-    "purpose": "Close the single-use 407xxx observer-only direct heritable-contrast supply execution and route to zero-Simulation result review without mechanism rescue.",
-    "next_p0": "REVIEW_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_RESULT"
+    "id": "REVIEW_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_RESULT",
+    "status": "COMPLETE_GLOBAL_STANDING_SUBJECTVM_VARIATION_STRONG_LOCAL_PATCHING_REALIZED_TRANSPORT_OWNER_UNRESOLVED_PREREG_NEXT_SELECTION_HOLD",
+    "purpose": "Close the zero-Simulation direct-contrast result review by separating standing variation, endogenous variation generation and realized spatial transport, and route only to an unchanged-baseline transport-funnel preregistration.",
+    "next_p0": "PREREGISTER_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT"
   },
-  "active_experiment_id": "EXECUTE_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT",
+  "active_experiment_id": "REVIEW_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_RESULT",
   "next_experiment_ids": [
-    "REVIEW_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_RESULT"
+    "PREREGISTER_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT"
   ],
-  "active_iteration_source": "docs/迭代/v0.483_fresh_local_reciprocal_heritable_contrast_supply预注册.md",
+  "active_iteration_source": "docs/迭代/v0.484_direct_heritable_contrast_supply_result_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0"
   ],

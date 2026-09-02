@@ -1,0 +1,362 @@
+{
+  "schema": "subjectevolution-direct-heritable-contrast-supply-result-review-v1",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_sources_executed": 0,
+  "result_root_writes": 0,
+  "frozen_identity": {
+    "v0482_review_file_sha256": "f3d16a3cd511b0baa90b3a08646fd298e4be34868eb89bb6157dbe7b7eb921f8",
+    "v0482_review_canonical_sha256": "30c5ac3fb1ed5242cd79dab62c02081e2a9d794f9c5f84b38501a5f84babda68",
+    "v0483_result_summary_file_sha256": "058bfc394639d2e5de0f8df053fd1e2a35ea9f4b06cff536bd0d261286e46c80",
+    "v0483_result_summary_canonical_sha256": "471dfc61b337d7762c4a850d6a172134b19599ad1d97742d6007c261e5c9b312",
+    "v0483_assessment_canonical_sha256": "2fc90215c10937438175720e1478e41eef80f28f14d12b1cfee3db9a7a92cdbc"
+  },
+  "source_audit": {
+    "src/se/runtime/state.py": "23ff0c1e3b689760923a413f9c3f5b5d181a0f327b449b8b55f8097422756898",
+    "src/se/runtime/sim.py": "acf3247a23cbf5eb3527de2e50174eaa5c5313ebb16f18cf15c848c0c66da5a7",
+    "src/se/runtime/reproduction_pairing.py": "39cba65a0be1998979b74062b765be8f89ee52695d77363c365e73f255f538b0",
+    "src/se/subject_vm/lifecycle.py": "4482abf3864ce7656363f44610bae6dcb34fdb9e18d00dc84dfcd3c6ea29872f",
+    "src/se/subject_vm/runtime.py": "159d6c5813fdcbb40327d2e5d72fc6820f263a0a8a2014ad0f29f669552d2777",
+    "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20",
+    "studies/heredity_local_reciprocal_heritable_contrast_supply_v1/run_audit.py": "ee90683baa591c39b1f57d0aa3b6deb2434e1036520563d31ad50b5563bd1078"
+  },
+  "resolved_baseline": {
+    "world": {
+      "width": 256.0,
+      "height": 256.0,
+      "grid_x": 64,
+      "grid_y": 64,
+      "cell_width": 4.0,
+      "cell_height": 4.0,
+      "periodic": true,
+      "initial_entities": 24,
+      "max_entities": 64
+    },
+    "body": {
+      "policy_mutation_probability": 0.01,
+      "policy_mutation_std": 0.08,
+      "movement_cost": 0.01,
+      "functional_modules_enabled": false,
+      "physiology_enabled": false,
+      "functional_movement_speed_fraction": 0.0,
+      "physiology_movement_speed_fraction": 0.0
+    },
+    "subject_vm": {
+      "inherit_structure_on_birth": true,
+      "topology_evolution_enabled": false,
+      "topology_mutation_probability": 0.0,
+      "recall_structure_evolution_enabled": false,
+      "recall_structure_mutation_probability": 0.0,
+      "feedback_ingress_route_enabled": true,
+      "feedback_ingress_evolution_enabled": false,
+      "feedback_ingress_mutation_probability": 0.0,
+      "feedback_plasticity_route_enabled": true,
+      "feedback_plasticity_evolution_enabled": false,
+      "feedback_plasticity_mutation_probability": 0.0,
+      "node_local_mutation_linkage_enabled": false,
+      "signal_projection_evolution_enabled": false,
+      "signal_target_projection_evolution_enabled": false
+    },
+    "runtime_exchange_schema": "disabled",
+    "source_constants": {
+      "offspring_position_jitter_std_per_axis": 0.35,
+      "ordinary_move_base_speed_min": 0.25,
+      "ordinary_move_base_speed_max": 0.45,
+      "pairing_chebyshev_radius_cells": 1
+    }
+  },
+  "repeated_direct_contrast_evidence": {
+    "v0482_observed_pair_count": 8,
+    "v0482_body_diff_loci": [
+      2,
+      2,
+      3,
+      3,
+      2,
+      2,
+      1,
+      3
+    ],
+    "v0482_subject_vm_structural_diff": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "v0483_canonical_pair_event_count": 7,
+    "v0483_body_nonzero_pair_count": 6,
+    "v0483_body_diff_distribution": {
+      "count": 7,
+      "min": 0,
+      "q25": 1.5,
+      "median": 2.0,
+      "q75": 3.0,
+      "max": 5
+    },
+    "v0483_subject_vm_nonzero_pair_count": 0,
+    "v0483_subject_vm_diff_distribution": {
+      "count": 7,
+      "min": 0,
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 0.0,
+      "max": 0
+    },
+    "combined_observed_pair_count": 15,
+    "combined_subject_vm_structural_nonzero_pair_count": 0,
+    "combined_same_legacy_lineage_pair_count_descriptive": 15,
+    "legacy_lineage_role": "DESCRIPTIVE_ONLY"
+  },
+  "global_standing_variation": {
+    "cross_lineage_body_diff_distribution_descriptive": {
+      "count": 9247,
+      "min": 136,
+      "q25": 136.0,
+      "median": 136.0,
+      "q75": 136.0,
+      "max": 136
+    },
+    "cross_lineage_subject_vm_diff_distribution_descriptive": {
+      "count": 9247,
+      "min": 83,
+      "q25": 148.0,
+      "median": 172.0,
+      "q75": 193.0,
+      "max": 246
+    },
+    "same_lineage_subject_vm_diff_distribution_descriptive": {
+      "count": 385,
+      "min": 0,
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 0.0,
+      "max": 0
+    },
+    "standing_subject_vm_owner": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py::randomize_graph_structure",
+    "production_initializer_provides_same_variation": false
+  },
+  "spatial_assortativity_existing_checkpoints": {
+    "per_checkpoint": [
+      {
+        "seed": 406102,
+        "alive": 57,
+        "global_same_lineage_pair_count": 54,
+        "global_cross_lineage_pair_count": 1542,
+        "radius1_same_lineage_pair_count": 51,
+        "radius1_cross_lineage_pair_count": 3,
+        "global_same_lineage_fraction": 0.03383458646616541,
+        "radius1_same_lineage_fraction": 0.9444444444444444,
+        "same_lineage_cell_distance_median": 1.0,
+        "cross_lineage_cell_distance_median": 22.0
+      },
+      {
+        "seed": 406112,
+        "alive": 48,
+        "global_same_lineage_pair_count": 44,
+        "global_cross_lineage_pair_count": 1084,
+        "radius1_same_lineage_pair_count": 40,
+        "radius1_cross_lineage_pair_count": 0,
+        "global_same_lineage_fraction": 0.03900709219858156,
+        "radius1_same_lineage_fraction": 1.0,
+        "same_lineage_cell_distance_median": 1.0,
+        "cross_lineage_cell_distance_median": 21.0
+      },
+      {
+        "seed": 406114,
+        "alive": 57,
+        "global_same_lineage_pair_count": 73,
+        "global_cross_lineage_pair_count": 1523,
+        "radius1_same_lineage_pair_count": 57,
+        "radius1_cross_lineage_pair_count": 2,
+        "global_same_lineage_fraction": 0.045739348370927316,
+        "radius1_same_lineage_fraction": 0.9661016949152542,
+        "same_lineage_cell_distance_median": 1.0,
+        "cross_lineage_cell_distance_median": 23.0
+      },
+      {
+        "seed": 406116,
+        "alive": 32,
+        "global_same_lineage_pair_count": 8,
+        "global_cross_lineage_pair_count": 488,
+        "radius1_same_lineage_pair_count": 8,
+        "radius1_cross_lineage_pair_count": 0,
+        "global_same_lineage_fraction": 0.016129032258064516,
+        "radius1_same_lineage_fraction": 1.0,
+        "same_lineage_cell_distance_median": 0.0,
+        "cross_lineage_cell_distance_median": 23.0
+      },
+      {
+        "seed": 406117,
+        "alive": 55,
+        "global_same_lineage_pair_count": 64,
+        "global_cross_lineage_pair_count": 1421,
+        "radius1_same_lineage_pair_count": 58,
+        "radius1_cross_lineage_pair_count": 4,
+        "global_same_lineage_fraction": 0.0430976430976431,
+        "radius1_same_lineage_fraction": 0.9354838709677419,
+        "same_lineage_cell_distance_median": 1.0,
+        "cross_lineage_cell_distance_median": 22.0
+      },
+      {
+        "seed": 406121,
+        "alive": 40,
+        "global_same_lineage_pair_count": 18,
+        "global_cross_lineage_pair_count": 762,
+        "radius1_same_lineage_pair_count": 18,
+        "radius1_cross_lineage_pair_count": 3,
+        "global_same_lineage_fraction": 0.023076923076923078,
+        "radius1_same_lineage_fraction": 0.8571428571428571,
+        "same_lineage_cell_distance_median": 0.0,
+        "cross_lineage_cell_distance_median": 23.0
+      },
+      {
+        "seed": 406122,
+        "alive": 50,
+        "global_same_lineage_pair_count": 51,
+        "global_cross_lineage_pair_count": 1174,
+        "radius1_same_lineage_pair_count": 48,
+        "radius1_cross_lineage_pair_count": 0,
+        "global_same_lineage_fraction": 0.04163265306122449,
+        "radius1_same_lineage_fraction": 1.0,
+        "same_lineage_cell_distance_median": 1.0,
+        "cross_lineage_cell_distance_median": 23.0
+      },
+      {
+        "seed": 406123,
+        "alive": 52,
+        "global_same_lineage_pair_count": 73,
+        "global_cross_lineage_pair_count": 1253,
+        "radius1_same_lineage_pair_count": 70,
+        "radius1_cross_lineage_pair_count": 0,
+        "global_same_lineage_fraction": 0.05505279034690799,
+        "radius1_same_lineage_fraction": 1.0,
+        "same_lineage_cell_distance_median": 1.0,
+        "cross_lineage_cell_distance_median": 23.0
+      }
+    ],
+    "aggregate": {
+      "global_same": 385,
+      "global_cross": 9247,
+      "local_same": 350,
+      "local_cross": 12,
+      "global_same_lineage_fraction": 0.03997093023255814,
+      "radius1_same_lineage_fraction": 0.9668508287292817,
+      "radius1_same_lineage_enrichment_vs_global": 24.188849824208937,
+      "same_lineage_cell_distance_median": 1.0,
+      "cross_lineage_cell_distance_median": 23.0
+    }
+  },
+  "mechanism_owner_diagnosis": {
+    "body_endogenous_birth_variation_present": true,
+    "body_policy_locus_mutation_probability": 0.01,
+    "subject_vm_structure_inherited_on_birth": true,
+    "subject_vm_structural_birth_evolution_enabled_any": false,
+    "subject_vm_endogenous_structural_variation_generation_in_baseline": false,
+    "founder_positions_initialized_uniform_over_world": true,
+    "offspring_placement_is_parent_local": true,
+    "ordinary_action_controlled_movement_exists": true,
+    "ordinary_move_realized_transport_measured_by_parent_panels": false,
+    "pairing_reads_lineage_or_genotype": false
+  },
+  "explanation_comparison": [
+    {
+      "explanation": "GLOBAL_STANDING_SUBJECTVM_VARIATION_ABSENT",
+      "status": "NOT_SUPPORTED",
+      "reason": "v0.482 cross-lineage SubjectVM structural difference is broad (median 172/608) while same-lineage structural difference is 0."
+    },
+    {
+      "explanation": "BODY_ENDOGENOUS_BIRTH_VARIATION_ABSENT",
+      "status": "NOT_SUPPORTED",
+      "reason": "BODY policy loci mutate at birth with p=0.01 and fresh reciprocal pairs show 6/7 nonzero BODY contrast."
+    },
+    {
+      "explanation": "SUBJECTVM_ENDOGENOUS_STRUCTURAL_VARIATION_ABSENT_IN_THIS_BASELINE",
+      "status": "SUPPORTED_AS_SEPARATE_PRODUCTION_GENERALITY_GAP",
+      "reason": "Structure is inherited, while topology/recall/feedback/signal/linkage structural evolution switches are disabled. This explains zero within-lineage SubjectVM novelty but does not explain failure to mix already-present cross-lineage standing variants."
+    },
+    {
+      "explanation": "STRONG_LOCAL_HERITABLE_PATCHING_LIMITS_STANDING_VARIANT_TRANSPORT",
+      "status": "SUPPORTED",
+      "reason": "Across frozen 406 checkpoints, only 4.0% of all living pairs are same-lineage globally but 96.7% of radius-1 living pairs are same-lineage (~24.2x enrichment); all 15 observed reciprocal pairs across 406+407 are same-lineage and 0/608 SubjectVM contrast."
+    },
+    {
+      "explanation": "PAIRING_SELECTOR_EXPLICITLY_PREFERS_KIN_OR_LOW_GENETIC_DISTANCE",
+      "status": "NOT_SUPPORTED",
+      "reason": "Production prospective pairing uses accepted actor geometry/stable identity and hash order only; lineage/genotype/SubjectVM are read only after pair selection."
+    },
+    {
+      "explanation": "BIRTH_PLACEMENT_ALONE_IS_THE_CAUSE",
+      "status": "UNRESOLVED",
+      "reason": "Birth placement is parent-local (sigma 0.35 vs 4-unit cells), but ordinary Action-controlled movement exists and its realized movement/contact funnel was not recorded by the frozen panels."
+    }
+  ],
+  "remedy_comparison": [
+    {
+      "remedy": "enable_or_increase_subject_vm_structural_birth_mutation_now",
+      "admitted_now": false,
+      "reason": "Important production-generality gap, but it would create new local variants and confound the separate observed failure to transport already-present standing variants."
+    },
+    {
+      "remedy": "increase_birth_jitter_or_add_passive_offspring_dispersal_now",
+      "admitted_now": false,
+      "reason": "Plausible transport intervention, but birth-locality versus realized ordinary movement contribution is not yet identified and physical cost semantics are not frozen."
+    },
+    {
+      "remedy": "increase_pairing_radius_density_or_change_world_geometry_now",
+      "admitted_now": false,
+      "reason": "Would directly tune encounter ecology after the result rather than diagnose the existing transport funnel."
+    },
+    {
+      "remedy": "global_passive_donor_or_active_mate_search",
+      "admitted_now": false,
+      "reason": "Changes heredity/coordination/cost ownership and bypasses the local physical transport question."
+    },
+    {
+      "remedy": "lineage_avoidance_or_genetic_distance_preference",
+      "admitted_now": false,
+      "reason": "Would convert descriptive/genetic labels into designer mating semantics."
+    },
+    {
+      "remedy": "heritable_latent_ownership",
+      "admitted_now": false,
+      "reason": "Does not explain why already-existing distinct founder structures fail to enter local accepted reciprocal neighborhoods."
+    },
+    {
+      "remedy": "fresh_unchanged_baseline_spatial_transport_funnel_observer",
+      "admitted_now": true,
+      "reason": "Minimum discriminator: measure actual successful movement displacement, parent-child birth displacement, radius-1 same/cross branch contacts, accepted-reproducer local edges and canonical pair progression without changing runtime/ecology or using lineage as eligibility."
+    }
+  ],
+  "decision": {
+    "classification": "GLOBAL_STANDING_SUBJECTVM_VARIATION_PRESENT_STRONG_LOCAL_PATCHING_SUPPORTED_REALIZED_TRANSPORT_OWNER_UNRESOLVED",
+    "strongest_supported_bottleneck": "STANDING_HERITABLE_VARIANT_SPATIAL_TRANSPORT_INTO_LOCAL_ACCEPTED_REPRODUCTION_NEIGHBORHOODS",
+    "subject_vm_endogenous_structural_variation_generation_gap_separate": true,
+    "admit_subject_vm_mutation_change_now": false,
+    "admit_birth_or_adult_dispersal_change_now": false,
+    "admit_radius_density_ecology_change_now": false,
+    "admit_donor_search_preference_now": false,
+    "admit_latent_ownership_now": false,
+    "rerun_407_panel": false,
+    "next_component": "PREREGISTER_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT",
+    "next_runtime_or_ecology_change": false,
+    "next_required_observer_stages": [
+      "SUCCESSFUL_ORDINARY_MOVE_DISPLACEMENT",
+      "PARENT_CHILD_BIRTH_DISPLACEMENT",
+      "RADIUS1_LIVING_SAME_CROSS_BRANCH_CONTACTS",
+      "LOCAL_ACCEPTED_REPRODUCER_SAME_CROSS_BRANCH_EDGES",
+      "CANONICAL_PAIR_SAME_CROSS_BRANCH_AND_DIRECT_CONTRAST"
+    ],
+    "legacy_lineage_role": "DESCRIPTIVE_SIDECAR_ONLY",
+    "adequacy_threshold": null,
+    "fitness_effect_test_next": false,
+    "selection_qualification": false,
+    "V7_authorized": false,
+    "knowledge_propagation_priority_changed": false
+  },
+  "claim_boundary": "Zero-Simulation existing-raw/source review. It supports strong local heritable patching as the main current explanation for failure of abundant founder SubjectVM standing variation to reach observed reciprocal pairs, while separately recording that the baseline has no endogenous SubjectVM structural birth variation. It does not identify birth placement alone versus realized adult movement, define mixing adequacy, or authorize mutation/dispersal/ecology/donor/search/preference/ownership changes, fitness rerun, Selection or V7.",
+  "review_canonical_sha256": "3fa94a0bdafbef2b64e30ae0b50833de17412d8453db9e0754bace5206478e8c"
+}

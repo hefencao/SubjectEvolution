@@ -12689,6 +12689,62 @@
       "assessment_file_sha256": "5d647e0bb87b87edcade8213b82fed414224fa6c54d9054554f220350128494e",
       "result_summary_sha256": "471dfc61b337d7762c4a850d6a172134b19599ad1d97742d6007c261e5c9b312",
       "result_summary_file_sha256": "058bfc394639d2e5de0f8df053fd1e2a35ea9f4b06cff536bd0d261286e46c80"
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-DIRECT-CONTRAST-SUPPLY-RESULT-REVIEW",
+      "experiment_id": "REVIEW_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_RESULT",
+      "evidence_class": "SOURCE_FIRST_RESULT_REVIEW",
+      "status": "GLOBAL_STANDING_SUBJECTVM_VARIATION_PRESENT_STRONG_LOCAL_PATCHING_SUPPORTED_REALIZED_TRANSPORT_OWNER_UNRESOLVED",
+      "source_doc": "docs/迭代/v0.484_direct_heritable_contrast_supply_result_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "3fa94a0bdafbef2b64e30ae0b50833de17412d8453db9e0754bace5206478e8c",
+        "review_file_sha256": "5395e40c3b22700660699f61df0b65d7693734dd2b6930f0a09b7769883d7221",
+        "v0482_review_file_sha256": "f3d16a3cd511b0baa90b3a08646fd298e4be34868eb89bb6157dbe7b7eb921f8",
+        "v0483_result_summary_file_sha256": "058bfc394639d2e5de0f8df053fd1e2a35ea9f4b06cff536bd0d261286e46c80",
+        "v0483_assessment_canonical_sha256": "2fc90215c10937438175720e1478e41eef80f28f14d12b1cfee3db9a7a92cdbc",
+        "combined_observed_pair_count": 15,
+        "combined_subject_vm_structural_nonzero_pair_count": 0,
+        "combined_same_legacy_lineage_pair_count_descriptive": 15,
+        "v0483_body_nonzero_pair_count": 6,
+        "global_same_lineage_pair_count_descriptive": 385,
+        "global_cross_lineage_pair_count_descriptive": 9247,
+        "radius1_same_lineage_pair_count_descriptive": 350,
+        "radius1_cross_lineage_pair_count_descriptive": 12,
+        "global_same_lineage_fraction_descriptive": 0.03997093023255814,
+        "radius1_same_lineage_fraction_descriptive": 0.9668508287292817,
+        "radius1_same_lineage_enrichment_vs_global_descriptive": 24.188849824208937,
+        "body_endogenous_birth_variation_present": true,
+        "body_policy_locus_mutation_probability": 0.01,
+        "subject_vm_endogenous_structural_variation_generation_in_baseline": false,
+        "ordinary_action_controlled_movement_exists": true,
+        "ordinary_move_realized_transport_measured_by_parent_panels": false,
+        "pairing_reads_lineage_or_genotype": false,
+        "primary_classification": "GLOBAL_STANDING_SUBJECTVM_VARIATION_PRESENT_STRONG_LOCAL_PATCHING_SUPPORTED_REALIZED_TRANSPORT_OWNER_UNRESOLVED",
+        "strongest_supported_bottleneck": "STANDING_HERITABLE_VARIANT_SPATIAL_TRANSPORT_INTO_LOCAL_ACCEPTED_REPRODUCTION_NEIGHBORHOODS",
+        "runtime_or_ecology_change_admitted": false,
+        "posthoc_adequacy_threshold": false,
+        "fitness_effect_test_next": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "PREREGISTER_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT"
+      },
+      "artifacts": [
+        "docs/迭代/v0.484_direct_heritable_contrast_supply_result_source-first审查.md",
+        "studies/heredity_direct_contrast_supply_result_review_v1/README.md",
+        "studies/heredity_direct_contrast_supply_result_review_v1/run_review.py",
+        "studies/heredity_direct_contrast_supply_result_review_v1/review.json",
+        "studies/heredity_direct_contrast_supply_result_review_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-HERITABLE-CONTRAST-SUPPLY-RESULT",
+        "EVID-SUBJECT-HEREDITY-DIVERSITY-GENERATION-LOCAL-MIXING-REVIEW"
+      ],
+      "claim_boundary": "Zero-Simulation existing-raw/source review. It supports strong local heritable patching as the main current explanation for failure of abundant founder SubjectVM standing variation to reach observed reciprocal pairs, while separately recording that the baseline has no endogenous SubjectVM structural birth variation. It does not identify birth placement alone versus realized adult movement, define mixing adequacy, or authorize mutation/dispersal/ecology/donor/search/preference/ownership changes, fitness rerun, Selection or V7.",
+      "review_sha256": "3fa94a0bdafbef2b64e30ae0b50833de17412d8453db9e0754bace5206478e8c",
+      "review_file_sha256": "5395e40c3b22700660699f61df0b65d7693734dd2b6930f0a09b7769883d7221"
     }
   ]
 }

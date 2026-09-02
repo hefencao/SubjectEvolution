@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_FRESH_DIRECT_CONTRAST_RESULT_REVIEW_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_STRONG_LOCAL_HERITABLE_PATCHING_REALIZED_TRANSPORT_FUNNEL_PREREG_NEXT_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2338,8 +2338,8 @@
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "BODY_DIRECT_CONTRAST_NONZERO_SUBJECTVM_STRUCTURAL_CONTRAST_ZERO_RESULT_REVIEW_NEXT",
-          "statement": "Fresh accepted reciprocal pair supply is not exact-clone-only: 6/7 canonical pairs differ in a few BODY loci. However full SubjectVM structural heredity remains identical in 7/7 pairs despite abundant global standing SubjectVM variation. The owner question therefore remains how standing variation reaches local accepted pairs versus how production generates structural variation; result review must separate spatial transport/mixing from mutation/development before any mechanism admission.",
+          "status": "STRONG_LOCAL_HERITABLE_PATCHING_SUPPORTED_REALIZED_TRANSPORT_OWNER_UNRESOLVED",
+          "statement": "Global founder SubjectVM standing variation is broad, yet all 15 observed reciprocal pairs across the frozen 406/407 evidence remain 0/608 structurally identical. Existing 406 checkpoints show ~24.2x same-lineage enrichment within radius 1 relative to global pair composition, while production pairing does not read lineage/genotype. BODY has endogenous birth mutation but this baseline has no endogenous SubjectVM structural birth novelty. The immediate owner question is therefore the realized standing-variant spatial transport funnel; mutation/development remains a separate production-generality gap, not an admitted repair.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2396,10 +2396,11 @@
             "EVID-SUBJECT-HEREDITY-RECIPROCAL-TREATMENT-DESCENDANT-LEVERAGE-REVIEW",
             "EVID-SUBJECT-HEREDITY-DIVERSITY-GENERATION-LOCAL-MIXING-REVIEW",
             "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-HERITABLE-CONTRAST-SUPPLY-PREREGISTRATION",
-            "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-HERITABLE-CONTRAST-SUPPLY-RESULT"
+            "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-HERITABLE-CONTRAST-SUPPLY-RESULT",
+            "EVID-SUBJECT-HEREDITY-DIRECT-CONTRAST-SUPPLY-RESULT-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_RESULT"
+            "PREREGISTER_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT"
           ]
         },
         {
@@ -2447,8 +2448,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_LEVERAGE_UNIDENTIFIABLE_BODY_ONLY_SPARSE_CONTRAST_SUBJECTVM_ZERO_REVIEW_NEXT",
-          "statement": "This observer-only audit did not test fitness or Selection. BODY contrast is sparse and SubjectVM structural treatment remains zero, so the prior ancestry null cannot be reinterpreted as weak Selection pressure. Selection leverage remains HOLD pending source-first result review and any later independently preregistered identifiable treatment.",
+          "status": "SELECTION_LEVERAGE_UNIDENTIFIABLE_PENDING_HERITABLE_SPATIAL_TRANSPORT_FUNNEL",
+          "statement": "Selection leverage remains unidentifiable: the fresh observer-only result did not test fitness, SubjectVM treatment contrast is still structurally zero in all observed reciprocal pairs, and existing evidence supports strong local patching without identifying the realized transport loss stage. Do not reinterpret prior ancestry null as weak Selection pressure; Selection remains HOLD while the unchanged-baseline transport funnel is preregistered and measured.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2497,10 +2498,11 @@
             "EVID-SUBJECT-HEREDITY-RECIPROCAL-TREATMENT-DESCENDANT-LEVERAGE-REVIEW",
             "EVID-SUBJECT-HEREDITY-DIVERSITY-GENERATION-LOCAL-MIXING-REVIEW",
             "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-HERITABLE-CONTRAST-SUPPLY-PREREGISTRATION",
-            "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-HERITABLE-CONTRAST-SUPPLY-RESULT"
+            "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-HERITABLE-CONTRAST-SUPPLY-RESULT",
+            "EVID-SUBJECT-HEREDITY-DIRECT-CONTRAST-SUPPLY-RESULT-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_RESULT"
+            "PREREGISTER_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT"
           ]
         },
         {
@@ -2550,7 +2552,7 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_RESULT"
+        "PREREGISTER_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT"
       ],
       "note": "Fresh 407xxx observer-only supply result observes seven canonical reciprocal pairs: BODY contrast is nonzero in 6/7 (median 2/136) but SubjectVM structural contrast is 0/608 in 7/7. Nonzero is not an adequacy claim. Next P0 is zero-Simulation result review comparing local mixing/transport and diversity-generation owners; no mutation/ecology/donor/search/preference/dispersal/latent-owner rescue. Selection/V7 HOLD; knowledge propagation remains independently high priority."
     },
@@ -5897,7 +5899,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_RESULT"
+    "PREREGISTER_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT"
   ],
-  "note": "Single-use fresh 407xxx supply execution found nonzero BODY-only direct contrast but zero SubjectVM structural contrast across all observed reciprocal pairs. Next is zero-Simulation result review; no adequacy/fitness claim or mechanism rescue. Selection/V7 HOLD; knowledge propagation remains independently high priority."
+  "note": "Zero-Simulation result review supports strong local heritable patching: frozen 406 checkpoints are ~4.0% same-lineage globally but ~96.7% within radius 1 (~24.2x enrichment), while all 15 observed 406+407 reciprocal pairs remain SubjectVM structural 0/608. BODY has endogenous birth mutation; SubjectVM structural birth novelty is disabled and remains a separate production-generality gap. Realized successful-movement/contact/accepted-reproducer/canonical-pair transport loss stage is unresolved. Next P0 only preregisters a fresh unchanged-baseline transport funnel observer; no mutation/dispersal/ecology/donor/search/preference/ownership rescue. Selection/V7 HOLD; knowledge propagation remains independently high priority."
 }

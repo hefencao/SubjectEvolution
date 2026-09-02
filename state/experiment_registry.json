@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT",
+  "active_experiment_id": "REVIEW_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_RESULT",
   "next_experiment_ids": [
-    "REVIEW_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_RESULT"
+    "PREREGISTER_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT"
   ],
   "experiments": [
     {
@@ -29036,12 +29036,12 @@
     {
       "id": "REVIEW_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_RESULT",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIM_DIRECT_CONTRAST_SUPPLY_RESULT_REVIEW",
+      "status": "COMPLETE_GLOBAL_STANDING_SUBJECTVM_VARIATION_STRONG_LOCAL_PATCHING_REALIZED_TRANSPORT_OWNER_UNRESOLVED_PREREG_NEXT_SELECTION_HOLD",
       "evidence_class": "SOURCE_FIRST_RESULT_REVIEW",
       "new_mechanism": false,
       "purpose": "Review the fresh 407xxx BODY-only sparse direct contrast and zero SubjectVM structural contrast against v0.482 global standing variation and existing mutation/development/spatial owners before admitting any repair or new fitness panel.",
       "parent_experiment_id": "EXECUTE_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT",
-      "source_doc": "docs/results/SUBJECT_HEREDITY_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_V1.md",
+      "source_doc": "docs/迭代/v0.484_direct_heritable_contrast_supply_result_source-first审查.md",
       "stop_conditions": [
         "Run zero new Simulation/world steps and do not rerun, resume, extend or reassess 407xxx.",
         "Preserve the frozen classification exactly: direct heritable contrast supply is nonzero because BODY differs in 6/7 pairs; no adequacy claim exists.",
@@ -29064,14 +29064,71 @@
         "adequacy_claim": false,
         "fitness_effect_claim": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "fresh_sources_executed": 0,
+        "result_root_writes": 0,
+        "review_path": "studies/heredity_direct_contrast_supply_result_review_v1/review.json",
+        "review_canonical_sha256": "3fa94a0bdafbef2b64e30ae0b50833de17412d8453db9e0754bace5206478e8c",
+        "review_file_sha256": "5395e40c3b22700660699f61df0b65d7693734dd2b6930f0a09b7769883d7221",
+        "combined_observed_pair_count": 15,
+        "combined_subject_vm_structural_nonzero_pair_count": 0,
+        "global_same_lineage_fraction_descriptive": 0.03997093023255814,
+        "radius1_same_lineage_fraction_descriptive": 0.9668508287292817,
+        "radius1_same_lineage_enrichment_vs_global_descriptive": 24.188849824208937,
+        "subject_vm_endogenous_structural_variation_generation_in_baseline": false,
+        "ordinary_move_realized_transport_measured_by_parent_panels": false,
+        "runtime_changes": 0,
+        "ecology_changes": 0
       },
       "evidence_ids": [
         "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-HERITABLE-CONTRAST-SUPPLY-RESULT",
-        "EVID-SUBJECT-HEREDITY-DIVERSITY-GENERATION-LOCAL-MIXING-REVIEW"
+        "EVID-SUBJECT-HEREDITY-DIVERSITY-GENERATION-LOCAL-MIXING-REVIEW",
+        "EVID-SUBJECT-HEREDITY-DIRECT-CONTRAST-SUPPLY-RESULT-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation source-first result review; no mechanism or new experiment is admitted by the nonzero classification itself.",
+      "result_summary": "Zero-Simulation result review combines v0.482 standing-variation/checkpoint evidence with the frozen 407xxx direct-contrast result. Across 15 observed reciprocal pairs, SubjectVM structural contrast is 0/608 throughout. Frozen 406 checkpoints contain only 4.0% same-lineage pairs globally but 96.7% within radius 1 (~24.2x enrichment), supporting strong local heritable patching. BODY has active birth mutation while this baseline has no endogenous SubjectVM structural birth variation; those are separate from transport. Realized successful-movement/contact/accepted-reproducer/canonical-pair funnel was not recorded, so no mutation/dispersal/ecology repair is admitted. Next only preregisters a fresh unchanged-baseline spatial transport funnel observer.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT"
+      ]
+    },
+    {
+      "id": "PREREGISTER_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_FRESH_UNCHANGED_BASELINE_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze a fresh outcome-independent unchanged-baseline observer-only panel that localizes standing-heritable-variant transport losses from successful ordinary movement and parent-local birth placement through radius-1 contacts, accepted reproducer edges and canonical reciprocal pairs, before any transport/ecology/mutation intervention.",
+      "parent_experiment_id": "REVIEW_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_RESULT",
+      "source_doc": "docs/迭代/v0.484_direct_heritable_contrast_supply_result_source-first审查.md",
+      "stop_conditions": [
+        "Preregistration unit itself runs zero fresh Simulation/world steps and creates no future formal result root.",
+        "Freeze fresh outcome-independent sources, fixed horizon and fixed budget before execution; no source replacement, adaptive extension or run-until-k.",
+        "Keep natural runtime, world geometry/density, movement policy/speed/cost, birth placement, reproduction rules, pairing radius and genetic exchange semantics unchanged.",
+        "Observer records successful ordinary move displacement, parent-child birth displacement, radius-1 same/cross descriptive branch contacts, local accepted-reproducer edges and canonical pair/direct-contrast progression without changing any decision.",
+        "Legacy lineage/branch identity is descriptive sidecar only and cannot affect movement, contact, reproduction acceptance, pair eligibility or primary classification.",
+        "Do not define a posthoc mixing adequacy threshold and do not test fitness, Selection or V7.",
+        "Do not admit mutation, birth/adult dispersal, radius/density/ecology, donor/search/preference or latent ownership from this preregistration."
+      ],
+      "protocol": {
+        "preregistration_only_next_unit": true,
+        "runtime_changes": 0,
+        "ecology_changes": 0,
+        "observer_only": true,
+        "fresh_panel_frozen": false,
+        "posthoc_adequacy_threshold": false,
+        "source_replacement": false,
+        "adaptive_extension": false,
+        "run_until_k": false,
+        "fitness_effect_test": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-DIRECT-CONTRAST-SUPPLY-RESULT-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending preregistration only. The result review admits measurement of the existing spatial transport funnel, not a transport/mutation/ecology repair.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
