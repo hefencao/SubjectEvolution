@@ -73,6 +73,52 @@ class SubjectVMRecombinationLoad:
         return int(self.neutralized_excess_nodes + self.neutralized_edges + self.neutralized_paths)
 
 
+@dataclass
+class SubjectVMRecombinationAccounting:
+    recombinant_births: int = 0
+    neutralized_excess_nodes: int = 0
+    neutralized_incident_edges: int = 0
+    neutralized_invalid_endpoint_edges: int = 0
+    neutralized_zero_delay_phase_edges: int = 0
+    neutralized_excess_edges: int = 0
+    neutralized_recall_paths: int = 0
+    neutralized_feedback_paths: int = 0
+    neutralized_signal_paths: int = 0
+    neutralized_target_paths: int = 0
+    neutralized_prediction_paths: int = 0
+
+    def record(self, load: SubjectVMRecombinationLoad) -> None:
+        self.recombinant_births += 1
+        for name in (
+            "neutralized_excess_nodes",
+            "neutralized_incident_edges",
+            "neutralized_invalid_endpoint_edges",
+            "neutralized_zero_delay_phase_edges",
+            "neutralized_excess_edges",
+            "neutralized_recall_paths",
+            "neutralized_feedback_paths",
+            "neutralized_signal_paths",
+            "neutralized_target_paths",
+            "neutralized_prediction_paths",
+        ):
+            setattr(self, name, int(getattr(self, name)) + int(getattr(load, name)))
+
+    @property
+    def total_neutralizations(self) -> int:
+        return int(
+            self.neutralized_excess_nodes
+            + self.neutralized_incident_edges
+            + self.neutralized_invalid_endpoint_edges
+            + self.neutralized_zero_delay_phase_edges
+            + self.neutralized_excess_edges
+            + self.neutralized_recall_paths
+            + self.neutralized_feedback_paths
+            + self.neutralized_signal_paths
+            + self.neutralized_target_paths
+            + self.neutralized_prediction_paths
+        )
+
+
 @dataclass(frozen=True)
 class SubjectVMFixedLocusRecombination:
     schema: str
@@ -546,6 +592,7 @@ __all__ = [
     "SUBJECT_VM_RECOMBINATION_SCHEMA",
     "SubjectVMFixedLocusRecombination",
     "SubjectVMRecombinationLoad",
+    "SubjectVMRecombinationAccounting",
     "compile_recombined_subject_vm_structure",
     "recombine_subject_vm_fixed_loci",
 ]

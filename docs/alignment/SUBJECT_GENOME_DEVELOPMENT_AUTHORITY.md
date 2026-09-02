@@ -214,11 +214,11 @@ newborn 必须从 genotype 重新形成 phenotype；不得把亲代运行时的�
 - parent pair交换必须保持遗传结果exact；
 - same-config fixed loci只是阶段性bridge，不资格化variable-length genome、gene duplication或evolvable linkage。
 
-工程仍按三层分开：default-off recombination kernel/compiler 已完成组件实现与 FULL；下一步只接入 optional two-parent genetic parentage 与 ancestry；最后才讨论 natural mate acquisition、双亲物理成本与 Selection。不得把这三层合并成一个“有性繁殖实验”。
+工程仍按三层分开：default-off recombination kernel/compiler 已完成组件实现与 FULL；optional two-parent genetic parentage、即时 ancestry、checkpoint/clone 和 Birth ABI integration 也已完成 FULL；第三层 natural mate acquisition、双亲物理成本与 Selection 仍未准入。不得把三层合并成一个“有性繁殖实验”，也不得把 E2 的显式 donor sidecar 误写成自然配偶选择。
 
 ## 11. 当前治理状态
 
-- Genome / developmental ownership：整体仍为 **ARCHITECTURE HYPOTHESIS / NOT IMPLEMENTED**；其中 same-config fixed-locus two-parent recombination bridge 已完成 default-off pure kernel/compiler 组件实现与 FULL，但 production Birth ABI、two-parent ancestry 和 natural mating 尚未实现；
+- Genome / developmental ownership：整体仍为 **ARCHITECTURE HYPOTHESIS / NOT IMPLEMENTED**；其中 same-config fixed-locus two-parent recombination bridge 与 optional Birth/ancestry integration 已完成 default-off shared-runtime FULL。production 仍没有 natural coparent acquisition/cost mechanism，因此 unassisted birth 仍是 single-parent；
 - birth-time latent ownership：只进入长期 graph architecture 对齐，**尚未 mechanism-admitted**；
 - fully dynamic lifetime ownership：在 graph alignment 中保留完整长期设计，**当前明确不实现**；
 - Selection 的近期 scientific next action 只由 active machine state 与 fresh evidence 决定；本架构文件不能替代实验准入、结果或下一实验决策。

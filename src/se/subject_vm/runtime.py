@@ -1,6 +1,7 @@
 """Disabled null object and host-authoritative Subject VM runtime."""
 from __future__ import annotations
 
+import copy
 from dataclasses import asdict, dataclass, replace
 from typing import Any
 
@@ -111,7 +112,17 @@ from .evaluation import SubjectVMEvaluationLedger
 from .lifecycle import (
     SubjectVMNodeLocalMutationLinkageAccounting,
     inherit_birth_rows,
+    mutate_birth_rows,
     release_dead_rows,
+)
+from .recombination import (
+    SubjectVMRecombinationAccounting,
+    recombine_subject_vm_fixed_loci,
+)
+from se.evolution.recombination import (
+    FIXED_LOCUS_RECOMBINATION_SCHEMA,
+    FixedLocusRecombinationConfig,
+    canonical_parent_pair_mutation_seed,
 )
 from .live_write import SubjectVMLiveWriteLedger
 from .recall_request import (
@@ -179,7 +190,8 @@ RUNTIME_SCHEMA_V22 = "se-subject-vm-runtime-v22"
 RUNTIME_SCHEMA_V23 = "se-subject-vm-runtime-v23"
 RUNTIME_SCHEMA_V24 = "se-subject-vm-runtime-v24"
 RUNTIME_SCHEMA_V25 = "se-subject-vm-runtime-v25"
-RUNTIME_SCHEMA = "se-subject-vm-runtime-v26"
+RUNTIME_SCHEMA_V26 = "se-subject-vm-runtime-v26"
+RUNTIME_SCHEMA = "se-subject-vm-runtime-v27"
 
 _EMISSION_CREDIT_SCHEDULING_ACCOUNTING_DEFAULTS = {
     "matched": 0,
@@ -726,6 +738,7 @@ class SubjectVMRuntime:
         recall_carry_serial: int = 0,
         eligibility_accounting: SubjectVMEligibilityAccounting | None = None,
         topology_evolution_accounting: SubjectVMTopologyEvolutionAccounting | None = None,
+        recombination_accounting: SubjectVMRecombinationAccounting | None = None,
         node_local_mutation_linkage_accounting: SubjectVMNodeLocalMutationLinkageAccounting | None = None,
         feedback_ingress_accounting: SubjectVMFeedbackIngressAccounting | None = None,
         feedback_plasticity_accounting: SubjectVMFeedbackPlasticityAccounting | None = None,
@@ -822,6 +835,9 @@ class SubjectVMRuntime:
         )
         self.topology_evolution_accounting = (
             topology_evolution_accounting or SubjectVMTopologyEvolutionAccounting()
+        )
+        self.recombination_accounting = (
+            recombination_accounting or SubjectVMRecombinationAccounting()
         )
         self.node_local_mutation_linkage_accounting = (
             node_local_mutation_linkage_accounting
@@ -4077,6 +4093,30 @@ class SubjectVMRuntime:
             )
         return report
 
+    def _initialize_birth_runtime_owners(
+        self,
+        child_rows: np.ndarray,
+        entity_ids: np.ndarray,
+        subject_ids: np.ndarray,
+    ) -> None:
+        children = np.asarray(child_rows, dtype=np.int32)
+        if self.trace_storage is not None:
+            self.trace_storage.initialize_rows(children)
+        if self.thought_event_arena is not None:
+            self.thought_event_arena.initialize_rows(children)
+        if self.live_write_ledger is not None:
+            self.live_write_ledger.initialize_rows(children)
+        if self.evaluation_ledger is not None:
+            self.evaluation_ledger.initialize_rows(children)
+        if self.prediction_owner is not None:
+            self.prediction_owner.initialize_rows(
+                children, entity_ids[children], subject_ids[children]
+            )
+        if self.entity_relation_working_set_owner is not None:
+            self.entity_relation_working_set_owner.initialize_rows(
+                children, entity_ids[children], subject_ids[children]
+            )
+
     def inherit_births(
         self,
         parent_rows: np.ndarray,
@@ -4105,24 +4145,134 @@ class SubjectVMRuntime:
                 signal_projection_accounting=self.signal_projection_accounting,
                 signal_target_projection_accounting=self.signal_target_projection_accounting,
             )
-        if self.trace_storage is not None:
-            self.trace_storage.initialize_rows(np.asarray(child_rows, dtype=np.int32))
-        if self.thought_event_arena is not None:
-            self.thought_event_arena.initialize_rows(
-                np.asarray(child_rows, dtype=np.int32)
+        self._initialize_birth_runtime_owners(child_rows, entity_ids, subject_ids)
+
+    def inherit_recombined_births(
+        self,
+        parent_a_rows: np.ndarray,
+        parent_b_rows: np.ndarray,
+        child_rows: np.ndarray,
+        entity_ids: np.ndarray,
+        subject_ids: np.ndarray,
+        *,
+        run_seed: int,
+    ) -> None:
+        """Install optional two-parent structural heredity after BODY IDs exist.
+
+        This method does not choose mates or charge reproduction cost.  Its
+        callers must already hold a validated canonical genetic-parentage plan.
+        Recombination/compiler/mutation execute first on a scratch clone; live
+        child rows and accounting are published only after the complete batch
+        succeeds, so a later invalid child cannot leave an earlier half-birth.
+        """
+        if self.storage is None or np.asarray(child_rows).size == 0:
+            return
+        first = np.asarray(parent_a_rows, dtype=np.int32)
+        second = np.asarray(parent_b_rows, dtype=np.int32)
+        children = np.asarray(child_rows, dtype=np.int32)
+        if any(value.ndim != 1 for value in (first, second, children)):
+            raise ValueError("SubjectVM recombinant birth rows must be one-dimensional")
+        if len({first.size, second.size, children.size}) != 1:
+            raise ValueError("SubjectVM recombinant birth rows must have the same length")
+        child_entities = np.asarray(entity_ids[children], dtype=np.uint64)
+        child_subjects = np.asarray(subject_ids[children], dtype=np.uint64)
+        if np.any(child_entities == 0) or np.any(child_subjects == 0):
+            raise ValueError("SubjectVM recombinant births require stable child identities")
+
+        if not self.cfg.inherit_structure_on_birth:
+            self.storage.initialize_rows(children, child_entities, child_subjects)
+            self._initialize_birth_runtime_owners(children, entity_ids, subject_ids)
+            return
+
+        scratch = self.storage.clone()
+        recombination_cfg = FixedLocusRecombinationConfig(
+            schema=FIXED_LOCUS_RECOMBINATION_SCHEMA,
+            enabled=True,
+        )
+        mutation_seeds = np.empty(children.size, dtype=np.uint64)
+        scratch_recombination_accounting = copy.deepcopy(self.recombination_accounting)
+        scratch_recall_accounting = copy.deepcopy(self.thought_event_recall_accounting)
+        scratch_topology_accounting = copy.deepcopy(self.topology_evolution_accounting)
+        scratch_linkage_accounting = copy.deepcopy(self.node_local_mutation_linkage_accounting)
+        scratch_feedback_ingress_accounting = copy.deepcopy(self.feedback_ingress_accounting)
+        scratch_feedback_plasticity_accounting = copy.deepcopy(self.feedback_plasticity_accounting)
+        scratch_signal_projection_accounting = copy.deepcopy(self.signal_projection_accounting)
+        scratch_signal_target_projection_accounting = copy.deepcopy(
+            self.signal_target_projection_accounting
+        )
+
+        for index, (parent_a, parent_b, child, child_entity, child_subject) in enumerate(
+            zip(
+                first.tolist(),
+                second.tolist(),
+                children.tolist(),
+                child_entities.tolist(),
+                child_subjects.tolist(),
+                strict=True,
             )
-        if self.live_write_ledger is not None:
-            self.live_write_ledger.initialize_rows(np.asarray(child_rows, dtype=np.int32))
-        if self.evaluation_ledger is not None:
-            self.evaluation_ledger.initialize_rows(np.asarray(child_rows, dtype=np.int32))
-        if self.prediction_owner is not None:
-            children = np.asarray(child_rows, dtype=np.int32)
-            self.prediction_owner.initialize_rows(children, entity_ids[children], subject_ids[children])
-        if self.entity_relation_working_set_owner is not None:
-            children = np.asarray(child_rows, dtype=np.int32)
-            self.entity_relation_working_set_owner.initialize_rows(
-                children, entity_ids[children], subject_ids[children]
+        ):
+            result = recombine_subject_vm_fixed_loci(
+                cfg=recombination_cfg,
+                parent_a_storage=scratch,
+                parent_a_row=int(parent_a),
+                parent_b_storage=scratch,
+                parent_b_row=int(parent_b),
+                child_storage=scratch,
+                child_row=int(child),
+                child_entity_id=int(child_entity),
+                child_subject_id=int(child_subject),
+                run_seed=int(run_seed),
             )
+            scratch_recombination_accounting.record(result.load)
+            mutation_seeds[index] = np.uint64(
+                canonical_parent_pair_mutation_seed(
+                    parentage=result.parentage,
+                    child_entity_id=int(child_entity),
+                    child_subject_id=int(child_subject),
+                )
+            )
+
+        # Ordinary birth mutators remain the sole post-inheritance mutation
+        # owners.  The only E2 change is a canonical pair-derived identity seed;
+        # single-parent inherit_births keeps its historical seed path unchanged.
+        mutate_birth_rows(
+            scratch,
+            parent_rows=first,
+            child_rows=children,
+            child_entity_ids=child_entities,
+            child_subject_ids=child_subjects,
+            mutation_identity_seeds=mutation_seeds,
+            accounting=scratch_recall_accounting,
+            topology_evolution_accounting=scratch_topology_accounting,
+            node_local_mutation_linkage_accounting=scratch_linkage_accounting,
+            feedback_ingress_accounting=scratch_feedback_ingress_accounting,
+            feedback_plasticity_accounting=scratch_feedback_plasticity_accounting,
+            signal_projection_accounting=scratch_signal_projection_accounting,
+            signal_target_projection_accounting=scratch_signal_target_projection_accounting,
+        )
+
+        # Publish only after the whole scratch batch validates.  initialize_rows
+        # resets all acquired/dynamic child state; only heritable structural
+        # arrays are then copied from the accepted scratch phenotype.
+        self.storage.initialize_rows(children, child_entities, child_subjects)
+        for name in self.storage.structural_array_names():
+            getattr(self.storage, name)[children] = getattr(scratch, name)[children]
+        self.storage.validate_internal()
+
+        for live, staged in (
+            (self.recombination_accounting, scratch_recombination_accounting),
+            (self.thought_event_recall_accounting, scratch_recall_accounting),
+            (self.topology_evolution_accounting, scratch_topology_accounting),
+            (self.node_local_mutation_linkage_accounting, scratch_linkage_accounting),
+            (self.feedback_ingress_accounting, scratch_feedback_ingress_accounting),
+            (self.feedback_plasticity_accounting, scratch_feedback_plasticity_accounting),
+            (self.signal_projection_accounting, scratch_signal_projection_accounting),
+            (self.signal_target_projection_accounting, scratch_signal_target_projection_accounting),
+        ):
+            live.__dict__.clear()
+            live.__dict__.update(copy.deepcopy(staged.__dict__))
+
+        self._initialize_birth_runtime_owners(children, entity_ids, subject_ids)
 
     def release_deaths(
         self,
@@ -4266,6 +4416,9 @@ class SubjectVMRuntime:
             ),
             "storage": self.storage.snapshot_state(),
         }
+        recombination_accounting = asdict(self.recombination_accounting)
+        if any(recombination_accounting.values()):
+            payload["recombination_accounting"] = recombination_accounting
         linkage_accounting = asdict(self.node_local_mutation_linkage_accounting)
         if self.cfg.node_local_mutation_linkage.enabled or any(linkage_accounting.values()):
             payload["node_local_mutation_linkage_accounting"] = linkage_accounting
@@ -4342,6 +4495,7 @@ class SubjectVMRuntime:
         schema = payload.get("schema")
         if schema not in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V26,
             RUNTIME_SCHEMA_V25,
             RUNTIME_SCHEMA_V24,
             RUNTIME_SCHEMA_V23,
@@ -4401,6 +4555,7 @@ class SubjectVMRuntime:
             cfg.thought_event_enabled
             and schema not in {
                 RUNTIME_SCHEMA,
+                RUNTIME_SCHEMA_V26,
                 RUNTIME_SCHEMA_V25,
                 RUNTIME_SCHEMA_V24,
                 RUNTIME_SCHEMA_V23,
@@ -4414,6 +4569,7 @@ class SubjectVMRuntime:
         )
         compatibility_empty_prediction = cfg.prediction.enabled and schema not in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V26,
             RUNTIME_SCHEMA_V25,
             RUNTIME_SCHEMA_V24,
             RUNTIME_SCHEMA_V23,
@@ -4422,7 +4578,7 @@ class SubjectVMRuntime:
         }
         compatibility_empty_entity_relation_working_set = (
             cfg.entity_relation_working_set_enabled
-            and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V25, RUNTIME_SCHEMA_V24, RUNTIME_SCHEMA_V23}
+            and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V26, RUNTIME_SCHEMA_V25, RUNTIME_SCHEMA_V24, RUNTIME_SCHEMA_V23}
         )
         if schema == RUNTIME_SCHEMA_V1:
             expected_contract = STAGE1_DEVICE_CONTRACT.schema
@@ -4496,6 +4652,13 @@ class SubjectVMRuntime:
                 for key, default in asdict(SubjectVMTopologyEvolutionAccounting()).items()
             }
         )
+        recombination_raw = payload.get("recombination_accounting", {})
+        recombination_accounting = SubjectVMRecombinationAccounting(
+            **{
+                key: int(recombination_raw.get(key, default))
+                for key, default in asdict(SubjectVMRecombinationAccounting()).items()
+            }
+        )
         node_local_linkage_raw = payload.get(
             "node_local_mutation_linkage_accounting", {}
         )
@@ -4545,7 +4708,7 @@ class SubjectVMRuntime:
         if (
             cfg.feedback_plasticity.emission_carrier_lifecycle_schema
             == SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_SCHEMA
-            and schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V25, RUNTIME_SCHEMA_V24}
+            and schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V26, RUNTIME_SCHEMA_V25, RUNTIME_SCHEMA_V24}
         ):
             pending_payload = payload.get("emission_carrier_lifecycle_pending")
             if pending_payload is not None:
@@ -4558,7 +4721,7 @@ class SubjectVMRuntime:
                 )
         staged_candidate_residuals = None
         last_staged_candidate_residuals = None
-        if schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V25}:
+        if schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V26, RUNTIME_SCHEMA_V25}:
             for field_name in (
                 "candidate_residual_pending",
                 "candidate_residual_last_staged",
@@ -4579,7 +4742,7 @@ class SubjectVMRuntime:
         staged_emission_carriers = None
         emission_credit_scheduling_accounting = None
         emission_carrier_accounting = None
-        if schema == RUNTIME_SCHEMA:
+        if schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V26}:
             for field_name in (
                 "legacy_emission_carrier_pending",
                 "emission_credit_scheduling_accounting",
@@ -4690,6 +4853,7 @@ class SubjectVMRuntime:
         thought_event_recall_accounting = SubjectVMThoughtEventRecallAccounting()
         if cfg.thought_event_recall_enabled and schema in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V26,
             RUNTIME_SCHEMA_V25,
             RUNTIME_SCHEMA_V24,
             RUNTIME_SCHEMA_V23,
@@ -4894,6 +5058,7 @@ class SubjectVMRuntime:
             recall_carry_serial=recall_carry_serial,
             eligibility_accounting=eligibility_accounting,
             topology_evolution_accounting=topology_evolution_accounting,
+            recombination_accounting=recombination_accounting,
             node_local_mutation_linkage_accounting=node_local_mutation_linkage_accounting,
             feedback_ingress_accounting=feedback_ingress_accounting,
             feedback_plasticity_accounting=feedback_plasticity_accounting,
@@ -5060,6 +5225,9 @@ class SubjectVMRuntime:
             topology_evolution_accounting=SubjectVMTopologyEvolutionAccounting(
                 **asdict(self.topology_evolution_accounting)
             ),
+            recombination_accounting=SubjectVMRecombinationAccounting(
+                **asdict(self.recombination_accounting)
+            ),
             node_local_mutation_linkage_accounting=SubjectVMNodeLocalMutationLinkageAccounting(
                 **asdict(self.node_local_mutation_linkage_accounting)
             ),
@@ -5142,6 +5310,7 @@ __all__ = [
     "RUNTIME_SCHEMA_V23",
     "RUNTIME_SCHEMA_V24",
     "RUNTIME_SCHEMA_V25",
+    "RUNTIME_SCHEMA_V26",
     "STAGE1_DEVICE_CONTRACT",
     "STAGE2_DEVICE_CONTRACT",
     "STAGE3_DEVICE_CONTRACT",

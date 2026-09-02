@@ -86,6 +86,23 @@ def _identity_seed(
     )
 
 
+def _resolved_birth_identity_seed(
+    storage: SubjectVMStorage,
+    *,
+    parent_row: int,
+    child_entity_id: int,
+    child_subject_id: int,
+    identity_seed_override: int | None = None,
+) -> int:
+    if identity_seed_override is not None:
+        return int(identity_seed_override) & _MASK64
+    return _identity_seed(
+        parent_entity_id=int(storage.owner_entity_id[int(parent_row)]),
+        child_entity_id=int(child_entity_id),
+        child_subject_id=int(child_subject_id),
+    )
+
+
 
 def _linked_node_local_mutation_host(
     storage: SubjectVMStorage,
@@ -95,6 +112,7 @@ def _linked_node_local_mutation_host(
     child_entity_id: int,
     child_subject_id: int,
     accounting: SubjectVMNodeLocalMutationLinkageAccounting,
+    identity_seed_override: int | None = None,
 ) -> int | None:
     """Select one role-neutral expressed-node host for this child birth.
 
@@ -109,10 +127,9 @@ def _linked_node_local_mutation_host(
     if expressed.size == 0:
         accounting.empty_expressed_births += 1
         return None
-    seed = _identity_seed(
-        parent_entity_id=int(storage.owner_entity_id[int(parent_row)]),
-        child_entity_id=int(child_entity_id),
-        child_subject_id=int(child_subject_id),
+    seed = _resolved_birth_identity_seed(
+        storage, parent_row=parent_row, child_entity_id=child_entity_id,
+        child_subject_id=child_subject_id, identity_seed_override=identity_seed_override,
     )
     host = int(
         expressed[
@@ -164,10 +181,9 @@ def _mutate_recall_structure_row(
     accounting.neutralized_edges += int(report["neutralized_edges"])
     _account_neutralization_cost(storage, report, accounting)
 
-    seed = _identity_seed(
-        parent_entity_id=int(storage.owner_entity_id[parent_row]),
-        child_entity_id=int(child_entity_id),
-        child_subject_id=int(child_subject_id),
+    seed = _resolved_birth_identity_seed(
+        storage, parent_row=parent_row, child_entity_id=child_entity_id,
+        child_subject_id=child_subject_id, identity_seed_override=identity_seed_override,
     )
     if _draw(seed, 0) >= float(cfg.mutation_probability):
         return
@@ -388,16 +404,16 @@ def _mutate_topology_row(
     child_subject_id: int,
     accounting: SubjectVMTopologyEvolutionAccounting,
     linked_node_host: int | None = None,
+    identity_seed_override: int | None = None,
 ) -> None:
     """Apply SG-06A role-neutral bounded birth mutation to generic graph structure."""
     cfg = storage.cfg.topology_evolution
     accounting.inherited_births += 1
     if not cfg.enabled:
         return
-    seed = _identity_seed(
-        parent_entity_id=int(storage.owner_entity_id[parent_row]),
-        child_entity_id=int(child_entity_id),
-        child_subject_id=int(child_subject_id),
+    seed = _resolved_birth_identity_seed(
+        storage, parent_row=parent_row, child_entity_id=child_entity_id,
+        child_subject_id=child_subject_id, identity_seed_override=identity_seed_override,
     )
     if _draw(seed, 80) >= float(cfg.mutation_probability):
         return
@@ -617,16 +633,16 @@ def _mutate_feedback_ingress_row(
     child_subject_id: int,
     accounting: SubjectVMFeedbackIngressAccounting,
     linked_node_host: int | None = None,
+    identity_seed_override: int | None = None,
 ) -> None:
     """Apply FB-I2 bounded identity-derived birth mutation to feedback paths."""
     cfg = storage.cfg.feedback_ingress.evolution
     accounting.inherited_births += 1
     if not cfg.enabled:
         return
-    seed = _identity_seed(
-        parent_entity_id=int(storage.owner_entity_id[parent_row]),
-        child_entity_id=int(child_entity_id),
-        child_subject_id=int(child_subject_id),
+    seed = _resolved_birth_identity_seed(
+        storage, parent_row=parent_row, child_entity_id=child_entity_id,
+        child_subject_id=child_subject_id, identity_seed_override=identity_seed_override,
     )
     if _draw(seed, 60) >= float(cfg.mutation_probability):
         return
@@ -692,16 +708,16 @@ def _mutate_feedback_plasticity_row(
     child_subject_id: int,
     accounting: SubjectVMFeedbackPlasticityAccounting,
     linked_node_host: int | None = None,
+    identity_seed_override: int | None = None,
 ) -> None:
     """Mutate only generic local-eligibility participation at birth."""
     cfg = storage.cfg.feedback_plasticity.evolution
     accounting.inherited_births += 1
     if not cfg.enabled:
         return
-    seed = _identity_seed(
-        parent_entity_id=int(storage.owner_entity_id[parent_row]),
-        child_entity_id=int(child_entity_id),
-        child_subject_id=int(child_subject_id),
+    seed = _resolved_birth_identity_seed(
+        storage, parent_row=parent_row, child_entity_id=child_entity_id,
+        child_subject_id=child_subject_id, identity_seed_override=identity_seed_override,
     )
     namespace = _MUTATION_NAMESPACE_FEEDBACK_PLASTICITY
     if _draw(seed, 100, namespace=namespace) >= float(cfg.mutation_probability):
@@ -787,15 +803,15 @@ def _mutate_signal_projection_row(
     child_entity_id: int,
     child_subject_id: int,
     accounting: SubjectVMSignalProjectionAccounting,
+    identity_seed_override: int | None = None,
 ) -> None:
     cfg = storage.cfg.signal_projection.evolution
     accounting.inherited_births += 1
     if not cfg.enabled:
         return
-    seed = _identity_seed(
-        parent_entity_id=int(storage.owner_entity_id[parent_row]),
-        child_entity_id=int(child_entity_id),
-        child_subject_id=int(child_subject_id),
+    seed = _resolved_birth_identity_seed(
+        storage, parent_row=parent_row, child_entity_id=child_entity_id,
+        child_subject_id=child_subject_id, identity_seed_override=identity_seed_override,
     )
     if _draw(seed, 40) >= float(cfg.mutation_probability):
         return
@@ -853,13 +869,13 @@ def _mutate_signal_projection_row(
 
 
 def _mutate_signal_target_projection_row(
-    storage: SubjectVMStorage, *, parent_row: int, child_row: int, child_entity_id: int, child_subject_id: int, accounting: SubjectVMSignalTargetProjectionAccounting,
+    storage: SubjectVMStorage, *, parent_row: int, child_row: int, child_entity_id: int, child_subject_id: int, accounting: SubjectVMSignalTargetProjectionAccounting, identity_seed_override: int | None = None,
 ) -> None:
     cfg = storage.cfg.signal_target_projection.evolution
     accounting.inherited_births += 1
     if not cfg.enabled:
         return
-    seed = _identity_seed(parent_entity_id=int(storage.owner_entity_id[parent_row]), child_entity_id=int(child_entity_id), child_subject_id=int(child_subject_id))
+    seed = _resolved_birth_identity_seed(storage, parent_row=parent_row, child_entity_id=child_entity_id, child_subject_id=child_subject_id, identity_seed_override=identity_seed_override)
     if _draw(seed, 50) >= float(cfg.mutation_probability):
         return
     expressed = np.flatnonzero(storage.node_expressed[child_row])
@@ -910,18 +926,47 @@ def inherit_birth_rows(
     signal_target_projection_accounting: SubjectVMSignalTargetProjectionAccounting | None = None,
     node_local_mutation_linkage_accounting: SubjectVMNodeLocalMutationLinkageAccounting | None = None,
 ) -> None:
+    parents = np.asarray(parent_rows, dtype=np.int32)
+    children = np.asarray(child_rows, dtype=np.int32)
+    child_entities = np.asarray(child_entity_ids, dtype=np.uint64)
+    child_subjects = np.asarray(child_subject_ids, dtype=np.uint64)
+    storage.inherit_structure(parents, children, child_entities, child_subjects)
+    mutate_birth_rows(
+        storage, parent_rows=parents, child_rows=children, child_entity_ids=child_entities, child_subject_ids=child_subjects,
+        mutation=mutation, accounting=accounting, topology_evolution_accounting=topology_evolution_accounting,
+        feedback_ingress_accounting=feedback_ingress_accounting, feedback_plasticity_accounting=feedback_plasticity_accounting,
+        signal_projection_accounting=signal_projection_accounting, signal_target_projection_accounting=signal_target_projection_accounting,
+        node_local_mutation_linkage_accounting=node_local_mutation_linkage_accounting,
+    )
+
+
+def mutate_birth_rows(
+    storage: SubjectVMStorage,
+    *,
+    parent_rows: np.ndarray,
+    child_rows: np.ndarray,
+    child_entity_ids: np.ndarray,
+    child_subject_ids: np.ndarray,
+    mutation: SubjectVMMutationPlan | None = None,
+    mutation_identity_seeds: np.ndarray | None = None,
+    accounting: SubjectVMThoughtEventRecallAccounting | None = None,
+    topology_evolution_accounting: SubjectVMTopologyEvolutionAccounting | None = None,
+    feedback_ingress_accounting: SubjectVMFeedbackIngressAccounting | None = None,
+    feedback_plasticity_accounting: SubjectVMFeedbackPlasticityAccounting | None = None,
+    signal_projection_accounting: SubjectVMSignalProjectionAccounting | None = None,
+    signal_target_projection_accounting: SubjectVMSignalTargetProjectionAccounting | None = None,
+    node_local_mutation_linkage_accounting: SubjectVMNodeLocalMutationLinkageAccounting | None = None,
+) -> None:
+    """Apply ordinary birth mutation to already-initialized child rows.
+
+    ``mutation_identity_seeds`` is used only by the E2 recombinant path.  When
+    absent, every owner uses the historical single-parent identity seed exactly.
+    """
     evolution_cfg = storage.cfg.thought_event.recall.structure_evolution
     plan = mutation or SubjectVMMutationPlan(
-        schema=(
-            SUBJECT_VM_RECALL_STRUCTURE_MUTATION_SCHEMA
-            if evolution_cfg.enabled
-            else SUBJECT_VM_NO_MUTATION_SCHEMA
-        )
+        schema=(SUBJECT_VM_RECALL_STRUCTURE_MUTATION_SCHEMA if evolution_cfg.enabled else SUBJECT_VM_NO_MUTATION_SCHEMA)
     )
-    if plan.schema not in {
-        SUBJECT_VM_NO_MUTATION_SCHEMA,
-        SUBJECT_VM_RECALL_STRUCTURE_MUTATION_SCHEMA,
-    }:
+    if plan.schema not in {SUBJECT_VM_NO_MUTATION_SCHEMA, SUBJECT_VM_RECALL_STRUCTURE_MUTATION_SCHEMA}:
         raise ValueError("unsupported Subject VM mutation plan")
     if plan.schema == SUBJECT_VM_RECALL_STRUCTURE_MUTATION_SCHEMA:
         if not evolution_cfg.enabled or evolution_cfg.schema != SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA:
@@ -933,119 +978,64 @@ def inherit_birth_rows(
     children = np.asarray(child_rows, dtype=np.int32)
     child_entities = np.asarray(child_entity_ids, dtype=np.uint64)
     child_subjects = np.asarray(child_subject_ids, dtype=np.uint64)
-    storage.inherit_structure(parents, children, child_entities, child_subjects)
+    if any(value.ndim != 1 for value in (parents, children, child_entities, child_subjects)):
+        raise ValueError("Subject VM birth mutation arrays must be one-dimensional")
+    if len({value.size for value in (parents, children, child_entities, child_subjects)}) != 1:
+        raise ValueError("Subject VM birth mutation arrays must have the same length")
+    if mutation_identity_seeds is None:
+        identity_seeds: list[int | None] = [None] * int(parents.size)
+    else:
+        raw = np.asarray(mutation_identity_seeds)
+        if raw.ndim != 1 or raw.size != parents.size or not np.issubdtype(raw.dtype, np.integer):
+            raise ValueError("Subject VM mutation identity seeds must align with births")
+        identity_seeds = [int(value) for value in raw.tolist()]
+
     linked_hosts: list[int | None] = [None] * int(parents.size)
     if storage.cfg.node_local_mutation_linkage.enabled:
         if node_local_mutation_linkage_accounting is None:
             raise ValueError("Subject VM node-local mutation linkage inheritance requires accounting")
         linked_hosts = [
             _linked_node_local_mutation_host(
-                storage,
-                parent_row=int(parent),
-                child_row=int(child),
-                child_entity_id=int(entity_id),
-                child_subject_id=int(subject_id),
+                storage, parent_row=int(parent), child_row=int(child),
+                child_entity_id=int(entity_id), child_subject_id=int(subject_id),
                 accounting=node_local_mutation_linkage_accounting,
+                identity_seed_override=identity_seed,
             )
-            for parent, child, entity_id, subject_id in zip(
-                parents.tolist(),
-                children.tolist(),
-                child_entities.tolist(),
-                child_subjects.tolist(),
-                strict=True,
+            for parent, child, entity_id, subject_id, identity_seed in zip(
+                parents.tolist(), children.tolist(), child_entities.tolist(), child_subjects.tolist(), identity_seeds, strict=True
             )
         ]
     if storage.cfg.topology_evolution.enabled:
         if topology_evolution_accounting is None:
             raise ValueError("Subject VM topology evolution inheritance requires accounting")
-        for parent, child, entity_id, subject_id, linked_host in zip(
-            parents.tolist(), children.tolist(), child_entities.tolist(), child_subjects.tolist(), linked_hosts, strict=True,
-        ):
-            _mutate_topology_row(
-                storage, parent_row=int(parent), child_row=int(child),
-                child_entity_id=int(entity_id), child_subject_id=int(subject_id),
-                accounting=topology_evolution_accounting,
-                linked_node_host=linked_host,
-            )
+        for parent, child, entity_id, subject_id, linked_host, identity_seed in zip(parents.tolist(), children.tolist(), child_entities.tolist(), child_subjects.tolist(), linked_hosts, identity_seeds, strict=True):
+            _mutate_topology_row(storage, parent_row=int(parent), child_row=int(child), child_entity_id=int(entity_id), child_subject_id=int(subject_id), accounting=topology_evolution_accounting, linked_node_host=linked_host, identity_seed_override=identity_seed)
     if storage.cfg.feedback_ingress.enabled:
         if feedback_ingress_accounting is None:
             raise ValueError("Subject VM feedback ingress inheritance requires accounting")
-        for parent, child, entity_id, subject_id, linked_host in zip(
-            parents.tolist(),
-            children.tolist(),
-            child_entities.tolist(),
-            child_subjects.tolist(),
-            linked_hosts,
-            strict=True,
-        ):
-            _mutate_feedback_ingress_row(
-                storage,
-                parent_row=int(parent),
-                child_row=int(child),
-                child_entity_id=int(entity_id),
-                child_subject_id=int(subject_id),
-                accounting=feedback_ingress_accounting,
-                linked_node_host=linked_host,
-            )
+        for parent, child, entity_id, subject_id, linked_host, identity_seed in zip(parents.tolist(), children.tolist(), child_entities.tolist(), child_subjects.tolist(), linked_hosts, identity_seeds, strict=True):
+            _mutate_feedback_ingress_row(storage, parent_row=int(parent), child_row=int(child), child_entity_id=int(entity_id), child_subject_id=int(subject_id), accounting=feedback_ingress_accounting, linked_node_host=linked_host, identity_seed_override=identity_seed)
     if storage.cfg.feedback_plasticity.enabled:
         if feedback_plasticity_accounting is None:
             raise ValueError("Subject VM feedback plasticity inheritance requires accounting")
-        for parent, child, entity_id, subject_id, linked_host in zip(
-            parents.tolist(), children.tolist(), child_entities.tolist(), child_subjects.tolist(), linked_hosts, strict=True,
-        ):
-            _mutate_feedback_plasticity_row(
-                storage, parent_row=int(parent), child_row=int(child),
-                child_entity_id=int(entity_id), child_subject_id=int(subject_id),
-                accounting=feedback_plasticity_accounting,
-                linked_node_host=linked_host,
-            )
+        for parent, child, entity_id, subject_id, linked_host, identity_seed in zip(parents.tolist(), children.tolist(), child_entities.tolist(), child_subjects.tolist(), linked_hosts, identity_seeds, strict=True):
+            _mutate_feedback_plasticity_row(storage, parent_row=int(parent), child_row=int(child), child_entity_id=int(entity_id), child_subject_id=int(subject_id), accounting=feedback_plasticity_accounting, linked_node_host=linked_host, identity_seed_override=identity_seed)
     if storage.cfg.signal_projection.enabled:
         if signal_projection_accounting is None:
             raise ValueError("Subject VM signal projection inheritance requires accounting")
-        for parent, child, entity_id, subject_id in zip(
-            parents.tolist(),
-            children.tolist(),
-            child_entities.tolist(),
-            child_subjects.tolist(),
-            strict=True,
-        ):
-            _mutate_signal_projection_row(
-                storage,
-                parent_row=int(parent),
-                child_row=int(child),
-                child_entity_id=int(entity_id),
-                child_subject_id=int(subject_id),
-                accounting=signal_projection_accounting,
-            )
+        for parent, child, entity_id, subject_id, identity_seed in zip(parents.tolist(), children.tolist(), child_entities.tolist(), child_subjects.tolist(), identity_seeds, strict=True):
+            _mutate_signal_projection_row(storage, parent_row=int(parent), child_row=int(child), child_entity_id=int(entity_id), child_subject_id=int(subject_id), accounting=signal_projection_accounting, identity_seed_override=identity_seed)
     if storage.cfg.signal_target_projection.enabled:
         if signal_target_projection_accounting is None:
             raise ValueError("Subject VM signal target projection inheritance requires accounting")
-        for parent, child, entity_id, subject_id in zip(
-            parents.tolist(), children.tolist(), child_entities.tolist(), child_subjects.tolist(), strict=True,
-        ):
-            _mutate_signal_target_projection_row(
-                storage, parent_row=int(parent), child_row=int(child), child_entity_id=int(entity_id), child_subject_id=int(subject_id), accounting=signal_target_projection_accounting,
-            )
-    if plan.schema == SUBJECT_VM_NO_MUTATION_SCHEMA:
-        storage.validate_internal()
-        return
-    assert accounting is not None
-    for parent, child, entity_id, subject_id in zip(
-        parents.tolist(),
-        children.tolist(),
-        child_entities.tolist(),
-        child_subjects.tolist(),
-        strict=True,
-    ):
-        _mutate_recall_structure_row(
-            storage,
-            parent_row=int(parent),
-            child_row=int(child),
-            child_entity_id=int(entity_id),
-            child_subject_id=int(subject_id),
-            accounting=accounting,
-        )
+        for parent, child, entity_id, subject_id, identity_seed in zip(parents.tolist(), children.tolist(), child_entities.tolist(), child_subjects.tolist(), identity_seeds, strict=True):
+            _mutate_signal_target_projection_row(storage, parent_row=int(parent), child_row=int(child), child_entity_id=int(entity_id), child_subject_id=int(subject_id), accounting=signal_target_projection_accounting, identity_seed_override=identity_seed)
+    if plan.schema == SUBJECT_VM_RECALL_STRUCTURE_MUTATION_SCHEMA:
+        assert accounting is not None
+        for parent, child, entity_id, subject_id, identity_seed in zip(parents.tolist(), children.tolist(), child_entities.tolist(), child_subjects.tolist(), identity_seeds, strict=True):
+            _mutate_recall_structure_row(storage, parent_row=int(parent), child_row=int(child), child_entity_id=int(entity_id), child_subject_id=int(subject_id), accounting=accounting, identity_seed_override=identity_seed)
     storage.validate_internal()
+
 
 
 def release_dead_rows(
@@ -1086,5 +1076,6 @@ __all__ = [
     "SubjectVMMutationPlan",
     "compact_rows",
     "inherit_birth_rows",
+    "mutate_birth_rows",
     "release_dead_rows",
 ]

@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_FIXED_LOCUS_RECOMBINATION_COMPONENT_SUPPORTED_BIRTH_ABI_ANCESTRY_E2_NEXT",
+      "status": "ACTIVE_TWO_PARENT_BIRTH_ABI_SUPPORTED_NATURAL_COPARENT_COST_REVIEW_NEXT",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2332,14 +2332,14 @@
             "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW"
           ],
           "next_experiment_ids": [
-            "INTEGRATE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_INTO_BIRTH_ABI"
+            "REVIEW_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_ADMISSION"
           ]
         },
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "FIXED_LOCUS_RECOMBINATION_COMPONENT_SUPPORTED_PRODUCTION_BIRTH_ABI_STILL_SINGLE_PARENT",
-          "statement": "The same-config fixed-locus two-parent recombination primitive is now FULL-validated as a pure default-off component: canonical complete parent identity, exact scalar/whole-node/whole-edge parental alleles, newborn dynamic-state reset, config-only compatibility neutralization and explicit load. This removes the missing primitive at component level, but production heredity is still categorically single-parent because the Birth ABI and two-parent ancestry are not integrated; E2 addresses only that integration, not natural mating or Selection.",
+          "status": "TWO_PARENT_BIRTH_ABI_SUPPORTED_NATURAL_COPARENT_PRODUCER_AND_COST_OPEN",
+          "statement": "The generic same-config two-parent hereditary primitive and its optional Birth/ancestry ABI are now FULL-validated: explicit callers can combine two canonical genetic donors with immediate ancestry while preserving the ordinary single-parent path. The remaining owner gap is natural rather than representational: production still has no role-neutral coparent candidate/acquisition owner and no second-parent cost/contribution model, so unassisted simulation remains single-parent until that separate mechanism is reviewed and admitted.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2381,10 +2381,11 @@
             "EVID-SUBJECT-NN-PRODUCTION-F1-INTERVENTION-DEBT-SUBSTRATE-GRADIENT-SCALE-REVIEW",
             "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW",
             "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW",
-            "EVID-SUBJECT-NN-GENERIC-FIXED-LOCUS-TWO-PARENT-RECOMBINATION-IMPLEMENTATION"
+            "EVID-SUBJECT-NN-GENERIC-FIXED-LOCUS-TWO-PARENT-RECOMBINATION-IMPLEMENTATION",
+            "EVID-SUBJECT-HEREDITY-TWO-PARENT-BIRTH-ABI-INTEGRATION"
           ],
           "next_experiment_ids": [
-            "INTEGRATE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_INTO_BIRTH_ABI"
+            "REVIEW_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_ADMISSION"
           ]
         },
         {
@@ -2426,7 +2427,7 @@
             "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW"
           ],
           "next_experiment_ids": [
-            "INTEGRATE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_INTO_BIRTH_ABI"
+            "REVIEW_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_ADMISSION"
           ]
         },
         {
@@ -2471,7 +2472,7 @@
             "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW"
           ],
           "next_experiment_ids": [
-            "INTEGRATE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_INTO_BIRTH_ABI"
+            "REVIEW_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_ADMISSION"
           ]
         },
         {
@@ -2516,14 +2517,14 @@
             "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW"
           ],
           "next_experiment_ids": [
-            "INTEGRATE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_INTO_BIRTH_ABI"
+            "REVIEW_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_ADMISSION"
           ]
         }
       ],
       "next_experiment_ids": [
-        "INTEGRATE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_INTO_BIRTH_ABI"
+        "REVIEW_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_ADMISSION"
       ],
-      "note": "v0.468 E1 is FULL-validated at 0.273.0 as an L1 pure recombination component. Production Birth remains single-parent; E2 birth/ancestry integration is the only next E1-line action. Natural mate acquisition/cost/Selection remain later, and structured knowledge propagation remains an independent high-priority line."
+      "note": "v0.469 E2 is FULL-validated at 0.274.0: fixed-locus two-parent heredity now has an optional canonical Birth/ancestry ABI, but production emits no coparent sidecar and natural births remain single-parent. The next heredity action is a zero-Simulation review of coparent acquisition, non-free dual-parent/recombination costs, ancestry-aware measurement and the unassisted baseline/gradient. Knowledge propagation remains an independent high-priority emergence line; Selection/V7 remain HOLD."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -5852,7 +5853,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "INTEGRATE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_INTO_BIRTH_ABI"
+    "REVIEW_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_ADMISSION"
   ],
   "note": "v0.468 E1 fixed-locus recombination is component-supported after bounded FULL. E2 now integrates optional two-parent parentage/ancestry while preserving default single-parent parity. Natural mating/cost and Selection remain later; knowledge integration remains high-priority but separate."
 }

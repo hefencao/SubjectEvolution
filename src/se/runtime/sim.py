@@ -82,7 +82,6 @@ from se.knowledge.working_memory import (
     quantize_memory_observation,
 )
 from se.evolution.lifecycle import (
-    BirthAllocationPlan,
     DeathCause,
     DeathEventPlan,
     empty_birth_allocation_plan,
@@ -144,6 +143,7 @@ from .experiments import SimulationExperimentMixin
 from .reporting import SimulationReportingMixin
 from .run_orchestration import SimulationRunOrchestrationMixin
 from .state import EntityState, StepStats, _wrap_periodic_float32
+from .birth_heredity import inherit_subject_vm_births_from_allocation
 from .subject_vm_activation import (
     bind_subject_vm_canonical_decision_causal_ancestry, commit_subject_vm_policy_decision_eligibility,
     commit_subject_vm_prediction, initialize_subject_vm_runtime, subject_vm_action_potentials,
@@ -1901,7 +1901,7 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
                 )
                 ent.primary_subject_id[newborns] = body_subjects
                 ent.lineage_subject_id[newborns] = lineage_subjects
-                self.subject_vm.inherit_births(accepted_parents, newborns, ent.entity_id, ent.primary_subject_id)
+                inherit_subject_vm_births_from_allocation(self, birth_allocation, accepted_parents, newborns)
                 # Candidate residuals are one-shot evidence for the exact
                 # active row set that produced the preceding settlement.  A
                 # birth changes that set before the next activation, so do

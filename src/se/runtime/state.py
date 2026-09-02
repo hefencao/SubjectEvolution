@@ -26,7 +26,12 @@ from se.env.resource_sensing import resource_sensing_energy
 from .reproduction import offspring_energy_endowment
 from se.evolution.progress import BENEFIT_FLOW_COUNT, BenefitFlowKind
 from se.knowledge import KnowledgeStepStats
-from se.evolution.lifecycle import BirthAllocationPlan, DeathCause, DeathEventPlan
+from se.evolution.lifecycle import (
+    BirthAllocationPlan, DeathCause, DeathEventPlan, validate_genetic_parentage_plan,
+)
+from se.evolution.recombination import (
+    FIXED_LOCUS_RECOMBINATION_SCHEMA, FixedLocusRecombinationConfig, recombine_entity_scalar_loci,
+)
 from ..policy import ParametricPolicy
 from ..random_api import RandomContext, Stream, bernoulli, normal, uniform01
 
@@ -306,6 +311,12 @@ class EntityState:
         self.lineage_id = np.zeros(cap, dtype=np.uint64)
         self.primary_subject_id = np.zeros(cap, dtype=np.uint64)
         self.lineage_subject_id = np.zeros(cap, dtype=np.uint64)
+        # Immediate genetic ancestry is independent of the legacy single-lineage label.
+        # Founders have count 0; ordinary clonal births record one parent; optional
+        # E2 recombinant births record the canonical two-parent stable identities.
+        self.genetic_parent_count = np.zeros(cap, dtype=np.uint8)
+        self.genetic_parent_entity_ids = np.zeros((cap, 2), dtype=np.uint64)
+        self.genetic_parent_subject_ids = np.zeros((cap, 2), dtype=np.uint64)
         self.genotype_size = ParametricPolicy.genome_size_for_config(cfg)
         self.genotype = np.zeros((cap, self.genotype_size), dtype=np.float32)
         self.working_memory_capacity = np.zeros(cap, dtype=np.uint16)
@@ -503,6 +514,27 @@ class EntityState:
             raise ValueError("birth allocation parent entity IDs are stale")
         if not np.array_equal(self.primary_subject_id[parents], requests.parent_subject_ids):
             raise ValueError("birth allocation parent subject IDs are stale")
+        genetic_parentage = requests.genetic_parentage
+        genetic_parent_rows: tuple[np.ndarray, np.ndarray] | None = None
+        if genetic_parentage is not None:
+            validate_genetic_parentage_plan(genetic_parentage, expected_size=count)
+            parent_a = np.asarray(genetic_parentage.parent_a_indices, dtype=np.int32)
+            parent_b = np.asarray(genetic_parentage.parent_b_indices, dtype=np.int32)
+            if (
+                np.any(parent_a < 0) or np.any(parent_a >= capacity)
+                or np.any(parent_b < 0) or np.any(parent_b >= capacity)
+                or not np.all(self.alive[parent_a]) or not np.all(self.alive[parent_b])
+            ):
+                raise ValueError("genetic parentage does not match current entity occupancy")
+            if not np.array_equal(self.entity_id[parent_a], genetic_parentage.parent_a_entity_ids):
+                raise ValueError("genetic parent A entity IDs are stale")
+            if not np.array_equal(self.primary_subject_id[parent_a], genetic_parentage.parent_a_subject_ids):
+                raise ValueError("genetic parent A subject IDs are stale")
+            if not np.array_equal(self.entity_id[parent_b], genetic_parentage.parent_b_entity_ids):
+                raise ValueError("genetic parent B entity IDs are stale")
+            if not np.array_equal(self.primary_subject_id[parent_b], genetic_parentage.parent_b_subject_ids):
+                raise ValueError("genetic parent B subject IDs are stale")
+            genetic_parent_rows = (parent_a, parent_b)
         expected_slots = np.asarray(self.free_slots[-count:][::-1], dtype=np.int32)
         expected_ids = np.arange(
             int(self.next_entity_id), int(self.next_entity_id) + count, dtype=np.uint64
@@ -511,11 +543,49 @@ class EntityState:
             raise ValueError("birth allocation no longer matches the free-slot pool")
         if not np.array_equal(ids, expected_ids):
             raise ValueError("birth allocation no longer matches the stable-ID counter")
+
+        # Recombination is a fail-closed planning step.  Compute the complete
+        # inherited genotype before consuming a free slot or writing any child
+        # identity so an invalid second-parent contract cannot half-commit a birth.
+        if genetic_parentage is None:
+            inherited_genotype = self.genotype[parents].copy()
+        else:
+            assert genetic_parent_rows is not None
+            parent_a, parent_b = genetic_parent_rows
+            inherited_genotype = np.empty((count, self.genotype_size), dtype=np.float32)
+            recombination_cfg = FixedLocusRecombinationConfig(
+                schema=FIXED_LOCUS_RECOMBINATION_SCHEMA, enabled=True
+            )
+            for birth_index, child_id in enumerate(ids.tolist()):
+                recombinant = recombine_entity_scalar_loci(
+                    cfg=recombination_cfg,
+                    parent_a_alleles=self.genotype[int(parent_a[birth_index])],
+                    parent_b_alleles=self.genotype[int(parent_b[birth_index])],
+                    parent_a_entity_id=int(genetic_parentage.parent_a_entity_ids[birth_index]),
+                    parent_a_subject_id=int(genetic_parentage.parent_a_subject_ids[birth_index]),
+                    parent_b_entity_id=int(genetic_parentage.parent_b_entity_ids[birth_index]),
+                    parent_b_subject_id=int(genetic_parentage.parent_b_subject_ids[birth_index]),
+                    run_seed=int(self.cfg.run.seed),
+                    child_entity_id=int(child_id),
+                )
+                inherited_genotype[birth_index] = recombinant.child_alleles
+
         del self.free_slots[-count:]
         self.free_slot_version += 1
         self.next_entity_id = np.uint64(int(self.next_entity_id) + count)
         self.entity_id[slots] = ids
         self.lineage_id[slots] = self.lineage_id[parents]
+        self.genetic_parent_count[slots] = np.uint8(1 if genetic_parentage is None else 2)
+        self.genetic_parent_entity_ids[slots] = 0
+        self.genetic_parent_subject_ids[slots] = 0
+        if genetic_parentage is None:
+            self.genetic_parent_entity_ids[slots, 0] = requests.parent_entity_ids
+            self.genetic_parent_subject_ids[slots, 0] = requests.parent_subject_ids
+        else:
+            self.genetic_parent_entity_ids[slots, 0] = genetic_parentage.parent_a_entity_ids
+            self.genetic_parent_entity_ids[slots, 1] = genetic_parentage.parent_b_entity_ids
+            self.genetic_parent_subject_ids[slots, 0] = genetic_parentage.parent_a_subject_ids
+            self.genetic_parent_subject_ids[slots, 1] = genetic_parentage.parent_b_subject_ids
         self.alive[slots] = True
         self.age[slots] = 0
         self.generation[slots] = self.generation[parents] + np.uint32(1)
@@ -611,7 +681,7 @@ class EntityState:
                 validate_stddev=False,
             )
             self.genotype[slots, trait] = np.clip(
-                self.genotype[parents, trait] + np.where(mutate, mutation, 0.0),
+                inherited_genotype[:, trait] + np.where(mutate, mutation, 0.0),
                 -1.5,
                 1.5,
             ).astype(np.float32)
@@ -714,6 +784,9 @@ class EntityState:
         self.free_slots.extend(indices.tolist())
         self.free_slot_version += 1
         self.entity_id[indices] = 0
+        self.genetic_parent_count[indices] = 0
+        self.genetic_parent_entity_ids[indices] = 0
+        self.genetic_parent_subject_ids[indices] = 0
         self.oxygenation[indices] = 0.0
         self.tissue_condition[indices] = 0.0
         self.structure_condition[indices] = 0.0

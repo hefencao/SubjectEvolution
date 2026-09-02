@@ -1316,28 +1316,30 @@
     },
     {
       "id": "CAP-SUBJECT-HEREDITY-SINGLE-PARENT-CLONAL",
-      "status": "IMPLEMENTED_PRODUCTION_SINGLE_PARENT_CLONAL_BOUNDARY",
+      "status": "PRODUCTION_DEFAULT_SINGLE_PARENT_WITH_OPTIONAL_TWO_PARENT_BIRTH_ABI",
       "maturity_level": "L3_PRODUCTION_CORE",
-      "claim": "Production birth currently inherits entity genotype and SubjectVM structural state from exactly one accepted parent, then applies configured mutation; there is no mate/second-parent/co-parent recombination ABI.",
+      "claim": "Ordinary production conflict resolution still emits one physical/genetic parent and therefore natural unassisted births remain single-parent clonal heredity plus mutation. The Birth ABI now also accepts an explicit optional canonical two-parent genetic donor sidecar; this does not change the default because production has no coparent producer.",
       "source_docs": [
         "docs/ARCHITECTURE.md",
+        "docs/迭代/v0.469_two_parent_genetic_parentage_birth_abi工程实现.md",
         "docs/迭代/v0.468_fixed_locus_two_parent_recombination_kernel工程实现.md",
         "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md",
         "docs/迭代/v0.455_generic_structural_gene_linkage_recombination_evolvability设计审查.md",
         "docs/results/SUBJECT_NN_NATURAL_STRUCTURAL_INHERITANCE_CROSS_GENERATION_REPLICATION.md"
       ],
       "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-TWO-PARENT-BIRTH-ABI-INTEGRATION",
         "EVID-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW",
         "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION",
         "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION-REPLICATION",
         "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW",
         "EVID-SUBJECT-NN-GENERIC-FIXED-LOCUS-TWO-PARENT-RECOMBINATION-IMPLEMENTATION"
       ],
-      "emergence_role": "Current production fallback/default heredity. A pure default-off two-parent recombination component now exists outside the birth ABI, but production births remain single-parent until E2 integrates parentage/ancestry.",
+      "emergence_role": "Current production default/fallback heredity. E2 permits explicit two-parent donor composition at the ABI, but natural reproduction remains single-parent until a separately admitted coparent acquisition/cost mechanism exists.",
       "limits": [
-        "Production BirthRequest/BirthAllocation still has no second-parent/co-parent ABI",
-        "A FULL-validated pure fixed-locus recombination component exists but is not connected to production births",
-        "Legacy lineage_id remains single-parent and is not sufficient for future two-parent genetic ancestry"
+        "Production conflict resolution has no natural second-parent/coparent producer",
+        "Optional two-parent Birth ABI is development-supported but not a natural mating policy or ecological mechanism",
+        "legacy lineage_id remains a single-lineage compatibility label and is insufficient for recombinant genetic ancestry claims"
       ]
     },
     {
@@ -1388,29 +1390,31 @@
     },
     {
       "id": "CAP-SUBJECT-HEREDITY-TWO-PARENT-FIXED-LOCUS-RECOMBINATION",
-      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF_NOT_BIRTH_INTEGRATED",
-      "maturity_level": "L1_COMPONENT_SUPPORTED",
-      "claim": "A default-off pure same-config fixed-locus two-parent recombination component is implemented and FULL-validated. It canonicalizes complete parent identities, recombines exact scalar and whole SubjectVM node/edge structural alleles, resets newborn dynamic state, and mechanically neutralizes config-invalid combinations with explicit load accounting. The component is not yet connected to production BirthRequest/BirthAllocation.",
+      "status": "DEVELOPMENT_SUPPORTED_DEFAULT_OFF_BIRTH_ABI_NO_NATURAL_COPARENT_PRODUCER",
+      "maturity_level": "L2_DEVELOPMENT_SUPPORTED",
+      "claim": "A default-off same-config fixed-locus two-parent heredity path is integrated through the Birth ABI: callers may supply a canonical two-parent genetic donor sidecar distinct from the physical reproduction initiator; entity genotype and SubjectVM structural loci recombine with checkpoint/clone-safe immediate ancestry and transactional fail-closed publication. Ordinary production conflict resolution emits no such sidecar, so unassisted natural reproduction remains single-parent.",
       "source_docs": [
         "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
+        "docs/迭代/v0.469_two_parent_genetic_parentage_birth_abi工程实现.md",
         "docs/迭代/v0.468_fixed_locus_two_parent_recombination_kernel工程实现.md",
         "docs/迭代/v0.467_cross_parent_recombination_minimal_abi_probe_ancestry_source-first审查.md",
         "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md"
       ],
       "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-TWO-PARENT-BIRTH-ABI-INTEGRATION",
         "EVID-SUBJECT-NN-GENERIC-FIXED-LOCUS-TWO-PARENT-RECOMBINATION-IMPLEMENTATION",
         "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW",
         "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW",
         "EVID-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW"
       ],
-      "emergence_role": "Available role-neutral horizontal genetic-composition primitive for the next birth-ABI/ancestry integration step; not yet a production reproduction mode.",
+      "emergence_role": "Development-supported horizontal genetic-composition substrate at the Birth ABI. It removes the missing recombination/ancestry seam but does not itself create natural encounters, mate choice or ecological two-parent reproduction.",
       "limits": [
-        "Pure component only; production BirthRequest/BirthAllocation still has no second-parent path",
-        "No natural mate acquisition, mate-search cost, dual-parent physical cost or ecological Selection",
-        "Same-config fixed loci are a bridge, not variable-length genome/gene-duplication homology",
+        "No production coparent candidate/acquisition producer; ordinary natural births still omit genetic_parentage and remain single-parent",
+        "No mate preference/search semantics, second-parent energy/fertility contribution or full dual-parent/recombination ecological cost model",
+        "Same-config fixed loci are a bridge, not variable-length genome/gene-duplication/evolvable homology",
         "Whole-node/whole-edge allele only; field-wise, semantic and numeric-adjacency crossover are not admitted",
         "Mechanical compatibility neutralization is explicit recombination load; no retry-until-valid",
-        "Legacy lineage-based Selection is blocked under future recombination until two-parent ancestry is represented and measured"
+        "legacy lineage_id is not complete recombinant ancestry; ancestry-aware metrics are required before heredity/Selection claims"
       ]
     }
   ]

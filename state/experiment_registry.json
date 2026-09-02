@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ENGINEER_GENERIC_FIXED_LOCUS_TWO_PARENT_RECOMBINATION_KERNEL_AND_COMPILER",
+  "active_experiment_id": "INTEGRATE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_INTO_BIRTH_ABI",
   "next_experiment_ids": [
-    "INTEGRATE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_INTO_BIRTH_ABI"
+    "REVIEW_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_ADMISSION"
   ],
   "experiments": [
     {
@@ -27506,12 +27506,12 @@
     {
       "id": "INTEGRATE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_INTO_BIRTH_ABI",
       "type": "ENGINEERING",
-      "status": "PENDING_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_BIRTH_ABI_AND_ANCESTRY_INTEGRATION",
+      "status": "COMPLETE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_BIRTH_ABI_ANCESTRY_FULL_VALIDATED",
       "evidence_class": "ENGINEERING_INTEGRATION",
       "new_mechanism": false,
       "purpose": "After E1 FULL closure, integrate optional canonical two-parent genetic parentage into the birth ABI and checkpoint/clone ancestry surfaces while preserving exact default single-parent behavior. Do not introduce natural mate acquisition, dual-parent ecology or Selection.",
       "parent_experiment_id": "ENGINEER_GENERIC_FIXED_LOCUS_TWO_PARENT_RECOMBINATION_KERNEL_AND_COMPILER",
-      "source_doc": "docs/迭代/v0.467_cross_parent_recombination_minimal_abi_probe_ancestry_source-first审查.md",
+      "source_doc": "docs/迭代/v0.469_two_parent_genetic_parentage_birth_abi工程实现.md",
       "stop_conditions": [
         "E1 bounded FULL must be complete/passed before E2 starts.",
         "Default single-parent BirthRequest/BirthAllocation behavior must remain exact when two-parent mode is disabled.",
@@ -27532,12 +27532,81 @@
         "natural_reproduction_cost": false,
         "selection_qualification": false,
         "V7_authorized": false,
-        "implementation_complete": false,
-        "full_validation_required": true
+        "implementation_complete": true,
+        "full_validation_required": true,
+        "engineering_version_from": "0.273.0",
+        "engineering_version_to": "0.274.0",
+        "genetic_parentage_schema": "canonical-two-parent-genetic-parentage-v1",
+        "physical_parent_genetic_parent_separated": true,
+        "entity_genetic_ancestry_sidecar": true,
+        "entity_recombination_precommit_transactional": true,
+        "subject_vm_recombination_batch_transactional": true,
+        "subject_vm_runtime_schema_from": "se-subject-vm-runtime-v26",
+        "subject_vm_runtime_schema_to": "se-subject-vm-runtime-v27",
+        "single_parent_mutation_identity_unchanged": true,
+        "two_parent_mutation_identity_canonical_pair": true,
+        "production_genetic_parentage_producer_present": false,
+        "dedicated_contract_tests_passed": 10,
+        "focused_regression_tests_passed": 249,
+        "full_validation_pending": false,
+        "full_validation_complete": true,
+        "full_validation_passed": true,
+        "full_validation_baseline": "dd4a5400",
+        "full_validation_source_tree_sha256": "424d7df28797474055abed778fa9128d1c1edc899dc0f86f2216286bf7544041",
+        "full_validation_core_test_files": 286,
+        "full_validation_planned_batches": 63,
+        "full_validation_completed_batches": 63,
+        "full_validation_shards": 5,
+        "full_validation_nonzero_batches": 0,
+        "full_validation_timeouts": 0
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-TWO-PARENT-BIRTH-ABI-INTEGRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "E2 is FULL-validated at 0.274.0: optional canonical two-parent genetic parentage, immediate ancestry, entity/SubjectVM two-parent heredity dispatch, canonical-pair mutation identity, transactional fail-closed publication and checkpoint/clone support are integrated. Production conflict resolution still emits no genetic-parentage sidecar, so unassisted natural birth remains single-parent. Natural coparent acquisition, dual-parent physical cost, ancestry-aware Selection claims and V7 remain unadmitted; a zero-Simulation source-first review is next.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_ADMISSION"
+      ]
+    },
+    {
+      "id": "REVIEW_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_ADMISSION",
+      "type": "MECHANISM_ADMISSION_REVIEW",
+      "status": "PENDING_ZERO_SIM_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_REVIEW",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Before any natural two-parent runtime or ecology, determine the minimal role-neutral coparent acquisition contract, freeze non-free second-parent/recombination costs, audit ancestry-aware heredity/Selection measurement, and re-check the unassisted baseline/gradient so natural mating cannot become a hidden selector or free search operator.",
+      "parent_experiment_id": "INTEGRATE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_INTO_BIRTH_ABI",
+      "source_doc": "docs/迭代/v0.467_cross_parent_recombination_minimal_abi_probe_ancestry_source-first审查.md",
+      "stop_conditions": [
+        "Zero Simulation/world/fitness/Selection, zero Simulation.step calls, zero fresh supply and no shared-runtime changes in this review.",
+        "Do not choose a coparent from query/source-recall/Goal/correct Action/fitness/probe labels, historical success or target lineage identity.",
+        "Natural two-parent reproduction cannot be free: acquisition/search, second-parent energy/fertility contribution, recombination/development compute and compatibility/nonviable load require explicit review.",
+        "Audit whether existing spatial/social/reproduction owners can supply a role-neutral coparent candidate set before proposing a new mate-search owner.",
+        "Legacy lineage_id cannot support heredity/Selection claims for recombinant descendants; ancestry-aware measurement must be specified first.",
+        "Do not preregister or implement natural coparent reproduction until ancestry, cost and unassisted baseline/gradient boundaries are all explicit; Selection and V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
+        "runtime_changes": 0,
+        "coparent_candidate_owner_review_required": true,
+        "second_parent_acquisition_cost_review_required": true,
+        "second_parent_energy_fertility_contribution_review_required": true,
+        "recombination_development_compute_cost_review_required": true,
+        "compatibility_nonviable_load_review_required": true,
+        "ancestry_aware_measurement_review_required": true,
+        "unassisted_baseline_gradient_review_required": true,
+        "natural_two_parent_reproduction_admitted": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "runtime_mechanism_admitted": false
       },
       "evidence_ids": [],
       "formal_evidence": false,
-      "result_summary": "E2 is now the only next engineering unit after E1 FULL closure. No E2 runtime code has been implemented yet; production birth remains single-parent until this unit separately passes its contracts and FULL.",
+      "result_summary": "Pending source-first review. E2 has removed the missing Birth/ancestry ABI seam, but natural simulation still has no second-parent producer and no dual-parent cost model.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

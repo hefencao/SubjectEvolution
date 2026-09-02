@@ -4829,6 +4829,19 @@
         "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW"
       ],
       "next_p0": "INTEGRATE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_INTO_BIRTH_ABI"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-TWO-PARENT-BIRTH-ABI-INTEGRATION",
+      "experiment_id": "INTEGRATE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_INTO_BIRTH_ABI",
+      "status": "ACCEPT_TWO_PARENT_BIRTH_ABI_ANCESTRY_INTEGRATION_NATURAL_COPARENT_COST_REVIEW_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.469_two_parent_genetic_parentage_birth_abi工程实现.md",
+      "decision": "Accept E2 after bounded FULL. The fixed-locus two-parent component is now integrated behind an optional canonical genetic-parentage Birth sidecar with immediate checkpoint/clone-safe ancestry and pair-symmetric post-recombination mutation. Keep ordinary production reproduction single-parent by default because no runtime owner emits a second-parent sidecar. Do not add a free or semantic mate selector. Next perform a zero-Simulation source-first review of role-neutral coparent acquisition, all dual-parent/recombination physical costs, ancestry-aware measurement and the unassisted baseline/gradient before any natural two-parent preregistration. Selection and V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-TWO-PARENT-BIRTH-ABI-INTEGRATION",
+        "EVID-SUBJECT-NN-GENERIC-FIXED-LOCUS-TWO-PARENT-RECOMBINATION-IMPLEMENTATION",
+        "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW"
+      ],
+      "next_p0": "REVIEW_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_ADMISSION"
     }
   ]
 }

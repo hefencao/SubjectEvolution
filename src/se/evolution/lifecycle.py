@@ -13,6 +13,11 @@ from enum import IntFlag
 
 import numpy as np
 
+from .recombination import GeneticParentIdentity
+
+
+GENETIC_PARENTAGE_SCHEMA = "canonical-two-parent-genetic-parentage-v1"
+
 
 class DeathCause(IntFlag):
     """Composable reasons recorded for one end-of-tick death."""
@@ -24,6 +29,96 @@ class DeathCause(IntFlag):
 
 
 @dataclass(frozen=True)
+class GeneticParentagePlan:
+    """Optional genetic parent set, independent of the physical reproduction actor."""
+
+    parent_a_indices: np.ndarray
+    parent_b_indices: np.ndarray
+    parent_a_entity_ids: np.ndarray
+    parent_a_subject_ids: np.ndarray
+    parent_b_entity_ids: np.ndarray
+    parent_b_subject_ids: np.ndarray
+    schema: str = GENETIC_PARENTAGE_SCHEMA
+
+    @property
+    def size(self) -> int:
+        return int(np.asarray(self.parent_a_indices).size)
+
+
+def canonical_genetic_parentage_plan(
+    *,
+    parent_a_indices: np.ndarray,
+    parent_b_indices: np.ndarray,
+    parent_a_entity_ids: np.ndarray,
+    parent_a_subject_ids: np.ndarray,
+    parent_b_entity_ids: np.ndarray,
+    parent_b_subject_ids: np.ndarray,
+) -> GeneticParentagePlan:
+    arrays = [
+        np.asarray(parent_a_indices), np.asarray(parent_b_indices),
+        np.asarray(parent_a_entity_ids), np.asarray(parent_a_subject_ids),
+        np.asarray(parent_b_entity_ids), np.asarray(parent_b_subject_ids),
+    ]
+    if any(value.ndim != 1 for value in arrays) or len({value.size for value in arrays}) != 1:
+        raise ValueError("genetic parentage arrays must be aligned one-dimensional arrays")
+    if any(not np.issubdtype(value.dtype, np.integer) for value in arrays):
+        raise ValueError("genetic parentage arrays must use integer dtypes")
+    size = int(arrays[0].size)
+    a_rows = arrays[0].astype(np.int32, copy=True)
+    b_rows = arrays[1].astype(np.int32, copy=True)
+    a_e = arrays[2].astype(np.uint64, copy=True)
+    a_s = arrays[3].astype(np.uint64, copy=True)
+    b_e = arrays[4].astype(np.uint64, copy=True)
+    b_s = arrays[5].astype(np.uint64, copy=True)
+    for index in range(size):
+        first = GeneticParentIdentity(int(a_e[index]), int(a_s[index]))
+        second = GeneticParentIdentity(int(b_e[index]), int(b_s[index]))
+        if first == second:
+            raise ValueError("two-parent genetic parentage requires distinct stable identities")
+        if first > second:
+            a_rows[index], b_rows[index] = b_rows[index], a_rows[index]
+            a_e[index], b_e[index] = b_e[index], a_e[index]
+            a_s[index], b_s[index] = b_s[index], a_s[index]
+    plan = GeneticParentagePlan(
+        parent_a_indices=a_rows, parent_b_indices=b_rows,
+        parent_a_entity_ids=a_e, parent_a_subject_ids=a_s,
+        parent_b_entity_ids=b_e, parent_b_subject_ids=b_s,
+    )
+    validate_genetic_parentage_plan(plan)
+    return plan
+
+
+def validate_genetic_parentage_plan(plan: GeneticParentagePlan, *, expected_size: int | None = None) -> None:
+    if plan.schema != GENETIC_PARENTAGE_SCHEMA:
+        raise ValueError("unsupported genetic parentage schema")
+    arrays = tuple(
+        np.asarray(value)
+        for value in (
+            plan.parent_a_indices, plan.parent_b_indices,
+            plan.parent_a_entity_ids, plan.parent_a_subject_ids,
+            plan.parent_b_entity_ids, plan.parent_b_subject_ids,
+        )
+    )
+    if any(value.ndim != 1 for value in arrays) or len({value.size for value in arrays}) != 1:
+        raise ValueError("genetic parentage arrays must be aligned one-dimensional arrays")
+    if any(not np.issubdtype(value.dtype, np.integer) for value in arrays):
+        raise ValueError("genetic parentage arrays must use integer dtypes")
+    if expected_size is not None and arrays[0].size != int(expected_size):
+        raise ValueError("genetic parentage size must match birth requests")
+    if arrays[0].size and (
+        np.any(arrays[0] < 0) or np.any(arrays[1] < 0)
+        or np.any(arrays[2] <= 0) or np.any(arrays[3] <= 0)
+        or np.any(arrays[4] <= 0) or np.any(arrays[5] <= 0)
+    ):
+        raise ValueError("genetic parentage requires non-negative rows and positive stable IDs")
+    for ae, ass, be, bs in zip(arrays[2].tolist(), arrays[3].tolist(), arrays[4].tolist(), arrays[5].tolist(), strict=True):
+        first = GeneticParentIdentity(int(ae), int(ass))
+        second = GeneticParentIdentity(int(be), int(bs))
+        if first >= second:
+            raise ValueError("genetic parentage must be distinct and canonical stable-ID ordered")
+
+
+@dataclass(frozen=True)
 class BirthRequestPlan:
     """Accepted reproduction intents before physical slots are reserved."""
 
@@ -32,6 +127,7 @@ class BirthRequestPlan:
     parent_entity_ids: np.ndarray
     parent_subject_ids: np.ndarray
     tick: int
+    genetic_parentage: GeneticParentagePlan | None = None
     # Resolution provenance needed to distinguish and replay model versions.
     capacity_arbitration: str = "unspecified"
     capacity_candidate_count: int = 0
@@ -143,6 +239,8 @@ def plan_birth_allocations(
         raise ValueError("birth request arrays must use integer dtypes")
     if int(requests.tick) < 0:
         raise ValueError("birth request tick must be non-negative")
+    if requests.genetic_parentage is not None:
+        validate_genetic_parentage_plan(requests.genetic_parentage, expected_size=requests.size)
     if (
         int(requests.capacity_candidate_count) < 0
         or int(requests.capacity_available_slots) < 0
@@ -279,6 +377,10 @@ def plan_death_events(
 __all__ = [
     "BirthAllocationPlan",
     "BirthRequestPlan",
+    "validate_genetic_parentage_plan",
+    "canonical_genetic_parentage_plan",
+    "GeneticParentagePlan",
+    "GENETIC_PARENTAGE_SCHEMA",
     "DeathCause",
     "DeathEventPlan",
     "empty_birth_allocation_plan",

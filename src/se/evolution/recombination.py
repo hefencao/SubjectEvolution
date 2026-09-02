@@ -21,6 +21,7 @@ _MIX_B = 0xBF58476D1CE4E5B9
 _MIX_C = 0x94D049BB133111EB
 _RECOMBINATION_NAMESPACE = 0x5245434F4D423031  # "RECOMB01"
 _GENOTYPE_ORIGIN_NAMESPACE = 0x47454E4F54595045  # "GENOTYPE"
+_ENTITY_GENOTYPE_ORIGIN_NAMESPACE = 0x454E5447454E4F52  # "ENTGENOR"
 
 
 @dataclass(frozen=True)
@@ -185,6 +186,116 @@ def fixed_locus_priority(
     return _mix64(base ^ _mix64(int(namespace)) ^ _mix64(int(stable_locus_id)))
 
 
+def canonical_parent_pair_mutation_seed(
+    *,
+    parentage: CanonicalTwoParentage,
+    child_entity_id: int,
+    child_subject_id: int,
+) -> int:
+    """Stable caller-order-independent seed word for post-recombination mutation."""
+    base = _identity_word(
+        run_seed=0,
+        child_entity_id=child_entity_id,
+        child_subject_id=child_subject_id,
+    )
+    for parent in parentage.parents:
+        paired = _mix64(int(parent.entity_id) ^ _mix64(int(parent.subject_id) << 1))
+        base ^= _mix64(paired)
+    return _mix64(base ^ _mix64(0x5457504D55544154))  # "TWPMUTAT"
+
+
+def entity_genotype_origin_mask(
+    *,
+    cfg: FixedLocusRecombinationConfig,
+    parentage: CanonicalTwoParentage,
+    run_seed: int,
+    child_entity_id: int,
+    locus_count: int,
+) -> np.ndarray:
+    """Return canonical-parent origins for entity-owned genotype loci.
+
+    Entity genotype exists before a newborn BODY subject is allocated, so this
+    namespace deliberately keys only on the globally stable child entity ID
+    plus the canonical complete parent pair.  SubjectVM recombination keeps the
+    stricter entity+subject identity surface.
+    """
+    validate_fixed_locus_recombination_config(cfg)
+    if not cfg.enabled:
+        raise RuntimeError("fixed-locus recombination is disabled")
+    count = int(locus_count)
+    if count < 0:
+        raise ValueError("fixed-locus count must be non-negative")
+    child_id = int(child_entity_id)
+    if child_id <= 0:
+        raise ValueError("recombinant child entity identity must be positive")
+    base = _mix64(
+        int(run_seed)
+        ^ _mix64(child_id)
+        ^ _mix64(_RECOMBINATION_NAMESPACE)
+        ^ _mix64(_ENTITY_GENOTYPE_ORIGIN_NAMESPACE)
+    )
+    for parent in parentage.parents:
+        paired = _mix64(int(parent.entity_id) ^ _mix64(int(parent.subject_id) << 1))
+        base ^= _mix64(paired)
+    result = np.empty(count, dtype=np.uint8)
+    domain = _mix64(_GENOTYPE_ORIGIN_NAMESPACE)
+    for locus in range(count):
+        result[locus] = np.uint8(_mix64(base ^ domain ^ _mix64(locus + 1)) & 1)
+    return result
+
+
+def recombine_entity_scalar_loci(
+    *,
+    cfg: FixedLocusRecombinationConfig,
+    parent_a_alleles: np.ndarray,
+    parent_b_alleles: np.ndarray,
+    parent_a_entity_id: int,
+    parent_a_subject_id: int,
+    parent_b_entity_id: int,
+    parent_b_subject_id: int,
+    run_seed: int,
+    child_entity_id: int,
+) -> FixedLocusScalarRecombination:
+    """Compose entity-owned scalar genotype before BODY-subject allocation."""
+    validate_fixed_locus_recombination_config(cfg)
+    if not cfg.enabled:
+        raise RuntimeError("fixed-locus recombination is disabled")
+    parent_a = np.asarray(parent_a_alleles)
+    parent_b = np.asarray(parent_b_alleles)
+    if parent_a.ndim != 1 or parent_b.ndim != 1 or parent_a.shape != parent_b.shape:
+        raise ValueError("fixed-locus scalar parents must be equal-shape one-dimensional arrays")
+    if parent_a.dtype != parent_b.dtype:
+        raise ValueError("fixed-locus scalar parents must use the same dtype")
+    parentage = canonicalize_two_parentage(
+        parent_a_entity_id=parent_a_entity_id,
+        parent_a_subject_id=parent_a_subject_id,
+        parent_b_entity_id=parent_b_entity_id,
+        parent_b_subject_id=parent_b_subject_id,
+    )
+    caller = (parent_a, parent_b)
+    canonical = (
+        caller[parentage.canonical_to_caller[0]],
+        caller[parentage.canonical_to_caller[1]],
+    )
+    origins = entity_genotype_origin_mask(
+        cfg=cfg,
+        parentage=parentage,
+        run_seed=run_seed,
+        child_entity_id=child_entity_id,
+        locus_count=int(parent_a.size),
+    )
+    child = np.empty_like(parent_a)
+    from_second = origins.astype(bool)
+    child[~from_second] = canonical[0][~from_second]
+    child[from_second] = canonical[1][from_second]
+    return FixedLocusScalarRecombination(
+        schema=FIXED_LOCUS_RECOMBINATION_SCHEMA,
+        parentage=parentage,
+        origin_parent_index=origins.copy(),
+        child_alleles=child,
+    )
+
+
 def recombine_scalar_loci(
     *,
     cfg: FixedLocusRecombinationConfig,
@@ -248,6 +359,9 @@ __all__ = [
     "FixedLocusScalarRecombination",
     "GeneticParentIdentity",
     "canonicalize_two_parentage",
+    "recombine_entity_scalar_loci",
+    "entity_genotype_origin_mask",
+    "canonical_parent_pair_mutation_seed",
     "fixed_locus_origin_mask",
     "fixed_locus_priority",
     "recombine_scalar_loci",

@@ -568,6 +568,7 @@ from .recombination import (
     SUBJECT_VM_RECOMBINATION_SCHEMA,
     SubjectVMFixedLocusRecombination,
     SubjectVMRecombinationLoad,
+    SubjectVMRecombinationAccounting,
     compile_recombined_subject_vm_structure,
     recombine_subject_vm_fixed_loci,
 )
@@ -1066,6 +1067,7 @@ __all__ = [
     "SUBJECT_VM_RECOMBINATION_SCHEMA",
     "SubjectVMFixedLocusRecombination",
     "SubjectVMRecombinationLoad",
+    "SubjectVMRecombinationAccounting",
     "compile_recombined_subject_vm_structure",
     "recombine_subject_vm_fixed_loci",
 ]

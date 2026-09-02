@@ -11496,6 +11496,65 @@
         "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW"
       ],
       "claim_boundary": "Engineering component only. Establishes a pure default-off fixed-locus recombination primitive and mechanical compiler. It does not establish a second-parent production Birth ABI, natural mate acquisition/cost, ancestry-aware Selection, fitness benefit, variable-length genome, evolvable linkage or knowledge propagation."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-TWO-PARENT-BIRTH-ABI-INTEGRATION",
+      "experiment_id": "INTEGRATE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_INTO_BIRTH_ABI",
+      "evidence_class": "ENGINEERING_INTEGRATION",
+      "status": "TWO_PARENT_GENETIC_PARENTAGE_BIRTH_ABI_ANCESTRY_INTEGRATED_FULL_VALIDATED",
+      "source_doc": "docs/迭代/v0.469_two_parent_genetic_parentage_birth_abi工程实现.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "engineering_version": "0.274.0",
+      "findings": {
+        "genetic_parentage_schema": "canonical-two-parent-genetic-parentage-v1",
+        "optional_birth_sidecar": true,
+        "physical_parent_genetic_parent_separated": true,
+        "immediate_entity_genetic_ancestry": true,
+        "legacy_lineage_remains_compatibility_label": true,
+        "entity_fixed_locus_recombination_before_ordinary_mutation": true,
+        "entity_recombination_precommit_transactional": true,
+        "subject_vm_whole_locus_recombination_before_ordinary_mutation": true,
+        "subject_vm_recombination_batch_transactional": true,
+        "single_parent_mutation_identity_unchanged": true,
+        "two_parent_mutation_identity_canonical_pair": true,
+        "subject_vm_runtime_schema": "se-subject-vm-runtime-v27",
+        "v26_restore_zero_recombination_accounting_compatible": true,
+        "production_genetic_parentage_producer_present": false,
+        "natural_mate_choice": false,
+        "natural_reproduction_cost": false,
+        "dedicated_contract_tests_passed": 10,
+        "focused_regression_tests_passed": 249,
+        "full_validation_core_test_files": 286,
+        "full_validation_batches": "63/63",
+        "full_validation_shards": 5,
+        "full_validation_complete": true,
+        "full_validation_passed": true,
+        "full_validation_nonzero_batches": 0,
+        "full_validation_timeouts": 0,
+        "full_validation_source_tree_sha256": "424d7df28797474055abed778fa9128d1c1edc899dc0f86f2216286bf7544041",
+        "fresh_supply_runs": 0,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.469_two_parent_genetic_parentage_birth_abi工程实现.md",
+        "src/se/evolution/lifecycle.py",
+        "src/se/evolution/recombination.py",
+        "src/se/runtime/birth_heredity.py",
+        "src/se/runtime/checkpointing.py",
+        "src/se/runtime/sim.py",
+        "src/se/runtime/state.py",
+        "src/se/subject_vm/lifecycle.py",
+        "src/se/subject_vm/recombination.py",
+        "src/se/subject_vm/runtime.py",
+        "tests/test_two_parent_birth_abi.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-FIXED-LOCUS-TWO-PARENT-RECOMBINATION-IMPLEMENTATION",
+        "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW"
+      ],
+      "claim_boundary": "Engineering integration only. Establishes that the production Birth ABI can carry an explicit canonical two-parent genetic donor set and preserve ancestry/recombination semantics. It does not establish a natural coparent producer, mate preference/search, dual-parent ecological cost, fitness benefit, ancestry-aware Selection qualification, de-novo enrichment, knowledge propagation or Goal capability."
     }
   ]
 }

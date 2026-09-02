@@ -512,6 +512,12 @@ class SimulationCheckpointMixin:
             self.entities.working_memory_previous_observation_q = np.zeros(
                 (entity_capacity, 4), dtype=np.int16
             )
+        if not hasattr(self.entities, "genetic_parent_count"):
+            self.entities.genetic_parent_count = np.zeros(entity_capacity, dtype=np.uint8)
+        if not hasattr(self.entities, "genetic_parent_entity_ids"):
+            self.entities.genetic_parent_entity_ids = np.zeros((entity_capacity, 2), dtype=np.uint64)
+        if not hasattr(self.entities, "genetic_parent_subject_ids"):
+            self.entities.genetic_parent_subject_ids = np.zeros((entity_capacity, 2), dtype=np.uint64)
         self.entity_device_version = int(state["entity_device_version"])
         self.environment = copy.deepcopy(state["environment"])
         self.environment.cfg = self.cfg
