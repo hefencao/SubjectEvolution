@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_FIXED_LOCUS_TWO_PARENT_RECOMBINATION_DESIGN_ADMITTED_ENGINEERING_KERNEL_NEXT",
+      "status": "ACTIVE_FIXED_LOCUS_RECOMBINATION_COMPONENT_SUPPORTED_BIRTH_ABI_ANCESTRY_E2_NEXT",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2332,14 +2332,14 @@
             "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW"
           ],
           "next_experiment_ids": [
-            "ENGINEER_GENERIC_FIXED_LOCUS_TWO_PARENT_RECOMBINATION_KERNEL_AND_COMPILER"
+            "INTEGRATE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_INTO_BIRTH_ABI"
           ]
         },
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "SINGLE_PARENT_SEARCH_GEOMETRY_BOTTLENECK_FIXED_LOCUS_RECOMBINATION_DESIGN_ADMITTED_E1_NEXT",
-          "statement": "Production still has only single-parent heredity, but v0.467 establishes a minimal role-neutral repair path: current same-config node/edge structural IDs are already global fixed loci and may be recombined as whole alleles across two canonical parents, followed by mechanical compatibility compilation. The design is admitted for default-off E1 engineering only; runtime two-parent birth, ancestry-aware Selection and natural mating remain absent.",
+          "status": "FIXED_LOCUS_RECOMBINATION_COMPONENT_SUPPORTED_PRODUCTION_BIRTH_ABI_STILL_SINGLE_PARENT",
+          "statement": "The same-config fixed-locus two-parent recombination primitive is now FULL-validated as a pure default-off component: canonical complete parent identity, exact scalar/whole-node/whole-edge parental alleles, newborn dynamic-state reset, config-only compatibility neutralization and explicit load. This removes the missing primitive at component level, but production heredity is still categorically single-parent because the Birth ABI and two-parent ancestry are not integrated; E2 addresses only that integration, not natural mating or Selection.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2380,10 +2380,11 @@
             "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ECOLOGICAL-BRIDGE-OPPORTUNITY-RESULT",
             "EVID-SUBJECT-NN-PRODUCTION-F1-INTERVENTION-DEBT-SUBSTRATE-GRADIENT-SCALE-REVIEW",
             "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW",
-            "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW"
+            "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW",
+            "EVID-SUBJECT-NN-GENERIC-FIXED-LOCUS-TWO-PARENT-RECOMBINATION-IMPLEMENTATION"
           ],
           "next_experiment_ids": [
-            "ENGINEER_GENERIC_FIXED_LOCUS_TWO_PARENT_RECOMBINATION_KERNEL_AND_COMPILER"
+            "INTEGRATE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_INTO_BIRTH_ABI"
           ]
         },
         {
@@ -2425,7 +2426,7 @@
             "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW"
           ],
           "next_experiment_ids": [
-            "ENGINEER_GENERIC_FIXED_LOCUS_TWO_PARENT_RECOMBINATION_KERNEL_AND_COMPILER"
+            "INTEGRATE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_INTO_BIRTH_ABI"
           ]
         },
         {
@@ -2470,7 +2471,7 @@
             "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW"
           ],
           "next_experiment_ids": [
-            "ENGINEER_GENERIC_FIXED_LOCUS_TWO_PARENT_RECOMBINATION_KERNEL_AND_COMPILER"
+            "INTEGRATE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_INTO_BIRTH_ABI"
           ]
         },
         {
@@ -2515,14 +2516,14 @@
             "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW"
           ],
           "next_experiment_ids": [
-            "ENGINEER_GENERIC_FIXED_LOCUS_TWO_PARENT_RECOMBINATION_KERNEL_AND_COMPILER"
+            "INTEGRATE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_INTO_BIRTH_ABI"
           ]
         }
       ],
       "next_experiment_ids": [
-        "ENGINEER_GENERIC_FIXED_LOCUS_TWO_PARENT_RECOMBINATION_KERNEL_AND_COMPILER"
+        "INTEGRATE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_INTO_BIRTH_ABI"
       ],
-      "note": "v0.456 NGLK implementation is complete at source/focused level; bounded FULL on baseline 5841c998 is the sole remaining engineering commit gate. No fresh supply/Selection inference before FULL closure."
+      "note": "v0.468 E1 is FULL-validated at 0.273.0 as an L1 pure recombination component. Production Birth remains single-parent; E2 birth/ancestry integration is the only next E1-line action. Natural mate acquisition/cost/Selection remain later, and structured knowledge propagation remains an independent high-priority line."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -5851,7 +5852,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "ENGINEER_GENERIC_FIXED_LOCUS_TWO_PARENT_RECOMBINATION_KERNEL_AND_COMPILER"
+    "INTEGRATE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_INTO_BIRTH_ABI"
   ],
-  "note": "v0.467 admits a same-config fixed-locus two-parent recombination bridge design only. E1 implements a default-off pure kernel/compiler with whole genotype/node/edge alleles, canonical parent symmetry, config-only compatibility normalization and explicit recombination load. Birth ABI/ancestry is E2; natural mate acquisition/cost and Selection later. Knowledge integration remains high-priority but separate."
+  "note": "v0.468 E1 fixed-locus recombination is component-supported after bounded FULL. E2 now integrates optional two-parent parentage/ancestry while preserving default single-parent parity. Natural mating/cost and Selection remain later; knowledge integration remains high-priority but separate."
 }

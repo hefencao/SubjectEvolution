@@ -1321,6 +1321,7 @@
       "claim": "Production birth currently inherits entity genotype and SubjectVM structural state from exactly one accepted parent, then applies configured mutation; there is no mate/second-parent/co-parent recombination ABI.",
       "source_docs": [
         "docs/ARCHITECTURE.md",
+        "docs/迭代/v0.468_fixed_locus_two_parent_recombination_kernel工程实现.md",
         "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md",
         "docs/迭代/v0.455_generic_structural_gene_linkage_recombination_evolvability设计审查.md",
         "docs/results/SUBJECT_NN_NATURAL_STRUCTURAL_INHERITANCE_CROSS_GENERATION_REPLICATION.md"
@@ -1329,12 +1330,13 @@
         "EVID-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW",
         "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION",
         "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION-REPLICATION",
-        "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW"
+        "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW",
+        "EVID-SUBJECT-NN-GENERIC-FIXED-LOCUS-TWO-PARENT-RECOMBINATION-IMPLEMENTATION"
       ],
-      "emergence_role": "Current production fallback/default heredity. v0.467 admits a same-config fixed-locus two-parent recombination bridge for engineering, but no runtime two-parent path exists yet.",
+      "emergence_role": "Current production fallback/default heredity. A pure default-off two-parent recombination component now exists outside the birth ABI, but production births remain single-parent until E2 integrates parentage/ancestry.",
       "limits": [
-        "No cross-parent recombination exists in current runtime",
-        "A same-config fixed-locus two-parent recombination bridge is design-admitted but not implemented",
+        "Production BirthRequest/BirthAllocation still has no second-parent/co-parent ABI",
+        "A FULL-validated pure fixed-locus recombination component exists but is not connected to production births",
         "Legacy lineage_id remains single-parent and is not sufficient for future two-parent genetic ancestry"
       ]
     },
@@ -1386,26 +1388,29 @@
     },
     {
       "id": "CAP-SUBJECT-HEREDITY-TWO-PARENT-FIXED-LOCUS-RECOMBINATION",
-      "status": "DESIGN_ADMITTED_ENGINEERING_NOT_IMPLEMENTED",
-      "maturity_level": "L0_ADMITTED_DESIGN",
-      "claim": "For parents with the same SubjectVM schema/config/capacity/region layout, the current globally templated node_id/edge_id structural identities are admitted as a bounded role-neutral hereditary-locus bridge. The first design recombines fixed scalar genotype loci and whole SubjectVM node/edge structural alleles with symmetric parental provenance, then applies a config-only mechanical compatibility compiler before ordinary mutation.",
+      "status": "COMPONENT_SUPPORTED_DEFAULT_OFF_NOT_BIRTH_INTEGRATED",
+      "maturity_level": "L1_COMPONENT_SUPPORTED",
+      "claim": "A default-off pure same-config fixed-locus two-parent recombination component is implemented and FULL-validated. It canonicalizes complete parent identities, recombines exact scalar and whole SubjectVM node/edge structural alleles, resets newborn dynamic state, and mechanically neutralizes config-invalid combinations with explicit load accounting. The component is not yet connected to production BirthRequest/BirthAllocation.",
       "source_docs": [
         "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
+        "docs/迭代/v0.468_fixed_locus_two_parent_recombination_kernel工程实现.md",
         "docs/迭代/v0.467_cross_parent_recombination_minimal_abi_probe_ancestry_source-first审查.md",
         "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md"
       ],
       "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-FIXED-LOCUS-TWO-PARENT-RECOMBINATION-IMPLEMENTATION",
         "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW",
         "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW",
         "EVID-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW"
       ],
-      "emergence_role": "Planned horizontal genetic-composition primitive to remove the categorical single-lineage combination barrier without task-semantic crossover or a full variable-length genome migration.",
+      "emergence_role": "Available role-neutral horizontal genetic-composition primitive for the next birth-ABI/ancestry integration step; not yet a production reproduction mode.",
       "limits": [
-        "Design only; no runtime mechanism, natural mate acquisition or ecological Selection yet",
+        "Pure component only; production BirthRequest/BirthAllocation still has no second-parent path",
+        "No natural mate acquisition, mate-search cost, dual-parent physical cost or ecological Selection",
         "Same-config fixed loci are a bridge, not variable-length genome/gene-duplication homology",
         "Whole-node/whole-edge allele only; field-wise, semantic and numeric-adjacency crossover are not admitted",
-        "Mechanical compatibility neutralization must be explicit recombination load, not hidden retry/repair",
-        "Legacy lineage-based Selection is blocked under recombination until two-parent ancestry is represented and measured"
+        "Mechanical compatibility neutralization is explicit recombination load; no retry-until-valid",
+        "Legacy lineage-based Selection is blocked under future recombination until two-parent ancestry is represented and measured"
       ]
     }
   ]

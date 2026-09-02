@@ -11439,6 +11439,63 @@
         "EVID-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW"
       ],
       "claim_boundary": "Zero-Simulation source/design admission only. It justifies same-config fixed structural loci as a bounded role-neutral recombination bridge and freezes whole-allele/mechanical-compiler/provenance requirements; no runtime second parent, mate selection, fitness effect, Selection or V7 is qualified."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-GENERIC-FIXED-LOCUS-TWO-PARENT-RECOMBINATION-IMPLEMENTATION",
+      "experiment_id": "ENGINEER_GENERIC_FIXED_LOCUS_TWO_PARENT_RECOMBINATION_KERNEL_AND_COMPILER",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "status": "GENERIC_FIXED_LOCUS_TWO_PARENT_RECOMBINATION_COMPONENT_IMPLEMENTED_DEFAULT_OFF_FULL_VALIDATED",
+      "source_doc": "docs/迭代/v0.468_fixed_locus_two_parent_recombination_kernel工程实现.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "engineering_version": "0.273.0",
+      "findings": {
+        "component_schema": "generic-fixed-locus-two-parent-recombination-v1",
+        "default_enabled": false,
+        "same_config_only": true,
+        "canonical_parent_pair_exact": true,
+        "complete_parent_pair_identity_seed": true,
+        "parent_origin_probability": 0.5,
+        "entity_genotype_whole_scalar_allele": true,
+        "subject_vm_whole_node_allele": true,
+        "subject_vm_whole_edge_allele": true,
+        "node_edge_origin_masks_independent": true,
+        "field_wise_crossover": false,
+        "contiguous_locus_crossover": false,
+        "semantic_crossover": false,
+        "newborn_dynamic_state_reset": true,
+        "cross_config_fail_closed": true,
+        "mechanical_compatibility_compiler": true,
+        "retry_until_valid": false,
+        "recombination_load_accounted": true,
+        "birth_abi_integration": false,
+        "natural_mate_choice": false,
+        "natural_reproduction_cost": false,
+        "dedicated_regression_tests_passed": 13,
+        "full_validation_core_test_files": 285,
+        "full_validation_batches": "62/62",
+        "full_validation_complete": true,
+        "full_validation_passed": true,
+        "full_validation_source_tree_sha256": "086c150f25d242235172cf35d28609bc2d2e3d0c3ed9d99c7377d80209bdbde8",
+        "fresh_supply_runs": 0,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.468_fixed_locus_two_parent_recombination_kernel工程实现.md",
+        "src/se/evolution/recombination.py",
+        "src/se/subject_vm/recombination.py",
+        "src/se/subject_vm/storage.py",
+        "src/se/subject_vm/__init__.py",
+        "src/se/__init__.py",
+        "tests/test_fixed_locus_recombination.py",
+        "tests/test_subject_vm_fixed_locus_recombination.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW",
+        "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW"
+      ],
+      "claim_boundary": "Engineering component only. Establishes a pure default-off fixed-locus recombination primitive and mechanical compiler. It does not establish a second-parent production Birth ABI, natural mate acquisition/cost, ancestry-aware Selection, fitness benefit, variable-length genome, evolvable linkage or knowledge propagation."
     }
   ]
 }

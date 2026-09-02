@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_CROSS_PARENT_RECOMBINATION_MINIMAL_ABI_PROBE_AND_ANCESTRY_ADMISSION",
+  "active_experiment_id": "ENGINEER_GENERIC_FIXED_LOCUS_TWO_PARENT_RECOMBINATION_KERNEL_AND_COMPILER",
   "next_experiment_ids": [
-    "ENGINEER_GENERIC_FIXED_LOCUS_TWO_PARENT_RECOMBINATION_KERNEL_AND_COMPILER"
+    "INTEGRATE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_INTO_BIRTH_ABI"
   ],
   "experiments": [
     {
@@ -27410,12 +27410,12 @@
     {
       "id": "ENGINEER_GENERIC_FIXED_LOCUS_TWO_PARENT_RECOMBINATION_KERNEL_AND_COMPILER",
       "type": "ENGINEERING",
-      "status": "PENDING_DEFAULT_OFF_FIXED_LOCUS_TWO_PARENT_RECOMBINATION_KERNEL_COMPILER_ENGINEERING",
+      "status": "COMPLETE_DEFAULT_OFF_FIXED_LOCUS_TWO_PARENT_RECOMBINATION_KERNEL_COMPILER_FULL_VALIDATED",
       "evidence_class": "ENGINEERING_COMPONENT",
       "new_mechanism": true,
       "purpose": "Implement the design-admitted same-config fixed-locus two-parent recombination primitive as a default-off pure hereditary component: canonical parentage/provenance, fixed-locus parental origin masks, whole-node/whole-edge allele composition, mechanical compatibility compilation and recombination-load accounting, without Simulation mate acquisition or ecology.",
       "parent_experiment_id": "REVIEW_CROSS_PARENT_RECOMBINATION_MINIMAL_ABI_PROBE_AND_ANCESTRY_ADMISSION",
-      "source_doc": "docs/迭代/v0.467_cross_parent_recombination_minimal_abi_probe_ancestry_source-first审查.md",
+      "source_doc": "docs/迭代/v0.468_fixed_locus_two_parent_recombination_kernel工程实现.md",
       "stop_conditions": [
         "No Simulation/world/fitness/Selection or natural mate acquisition in E1.",
         "No BirthRequestPlan/BirthAllocation integration in E1; that is E2 after component support.",
@@ -27449,7 +27449,29 @@
         "natural_reproduction_cost": false,
         "selection_qualification": false,
         "V7_authorized": false,
-        "full_validation_required": true
+        "full_validation_required": true,
+        "implementation_complete": true,
+        "engineering_version": "0.273.0",
+        "dedicated_regression_tests_passed": 13,
+        "full_validation_profile": "full",
+        "full_validation_baseline": "ceefef49",
+        "full_validation_complete": true,
+        "full_validation_passed": true,
+        "full_validation_source_tree_sha256": "086c150f25d242235172cf35d28609bc2d2e3d0c3ed9d99c7377d80209bdbde8",
+        "full_validation_core_test_files": 285,
+        "full_validation_planned_batches": 62,
+        "full_validation_completed_batches": 62,
+        "full_validation_shards": 5,
+        "source_sha256": {
+          "src/se/evolution/recombination.py": "fdc5e54e6a2f33bd3dccfd3a2c0196a8955eb1be85896dc91daeb7ed7aa505a0",
+          "src/se/subject_vm/recombination.py": "f1b60c6809912b3a0177d6c83527918f3be3e4dfc566bc74dd0585ad4197714d",
+          "src/se/subject_vm/storage.py": "1f7d720e3f319febe3b643beb89eb690386dff55aa8f8dc8ee0f583b8d4f8dda",
+          "src/se/subject_vm/__init__.py": "51f50819158f62ee7d18ab64be63e7a36554b3c0514972a67a5226c53c869287",
+          "src/se/__init__.py": "d266c4b684d8e510247f5c1ebc6c741ed5139e0a094224dcc12721f01a4d138b",
+          "tests/test_fixed_locus_recombination.py": "be90f55cb22c47d22758364b64108e07b9c714f6f4688c5defe4d75f74e20076",
+          "tests/test_subject_vm_fixed_locus_recombination.py": "8a237e0ecc80deb3147764167ed84c87c09f461228fc09efe4eb4568eba2f346"
+        },
+        "next_p0": "INTEGRATE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_INTO_BIRTH_ABI"
       },
       "mechanism_admission": {
         "mechanism_kind": "two_parent_fixed_locus_recombination",
@@ -27471,10 +27493,51 @@
         "existing_mechanisms_inadequate_reason": "Current single-parent entity-genotype and SubjectVM inheritance can preserve and mutate one lineage only. Existing NGLK changes within-birth node-local host covariance but still has one parent; mutation-rate, generation or population scaling can only wait for one lineage to rediscover another lineage's partial hereditary structure by mutation. No existing production mechanism can directly combine two independently existing parental allele bundles while preserving both as exact provenance. The target-scale p=0.01 ecological bridge audit remained zero despite healthy mutation activity, and v0.465 quantified that blind clonal scale expansion is impractical even for an optimistic necessary event. This inadequacy is generic and does not depend on query/source/Goal semantics."
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW"
+        "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW",
+        "EVID-SUBJECT-NN-GENERIC-FIXED-LOCUS-TWO-PARENT-RECOMBINATION-IMPLEMENTATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending E1 engineering only. The component is not connected to Simulation births yet and therefore cannot create natural recombinant offspring or any Selection claim.",
+      "result_summary": "Default-off same-config fixed-locus two-parent recombination is accepted as a pure shared-runtime component at version 0.273.0 after 13/13 dedicated regressions and bounded FULL 62/62 over 285 core files. It provides canonical two-parent provenance, exact scalar/whole-node/whole-edge parental alleles, newborn dynamic-state reset, config-only deterministic compatibility neutralization and explicit recombination load. It is not connected to BirthRequest/BirthAllocation or Simulation, so production birth remains single-parent and no natural mating/fitness/Selection claim follows.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "INTEGRATE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_INTO_BIRTH_ABI"
+      ]
+    },
+    {
+      "id": "INTEGRATE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_INTO_BIRTH_ABI",
+      "type": "ENGINEERING",
+      "status": "PENDING_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_BIRTH_ABI_AND_ANCESTRY_INTEGRATION",
+      "evidence_class": "ENGINEERING_INTEGRATION",
+      "new_mechanism": false,
+      "purpose": "After E1 FULL closure, integrate optional canonical two-parent genetic parentage into the birth ABI and checkpoint/clone ancestry surfaces while preserving exact default single-parent behavior. Do not introduce natural mate acquisition, dual-parent ecology or Selection.",
+      "parent_experiment_id": "ENGINEER_GENERIC_FIXED_LOCUS_TWO_PARENT_RECOMBINATION_KERNEL_AND_COMPILER",
+      "source_doc": "docs/迭代/v0.467_cross_parent_recombination_minimal_abi_probe_ancestry_source-first审查.md",
+      "stop_conditions": [
+        "E1 bounded FULL must be complete/passed before E2 starts.",
+        "Default single-parent BirthRequest/BirthAllocation behavior must remain exact when two-parent mode is disabled.",
+        "Genetic parent set must be distinct from physical reproduction initiator.",
+        "Two-parent ancestry must be checkpoint/clone safe before any ancestry-aware metric is used.",
+        "Two-parent mutation identity must use canonical parent-pair seeding without changing the legacy single-parent seed path.",
+        "No natural mate choice, mate search, dual-parent physical cost, ecology, fitness, Selection or V7 in E2."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
+        "blocked_on_parent_full": false,
+        "default_enabled": false,
+        "birth_abi_integration": true,
+        "ancestry_representation_required": true,
+        "natural_mate_choice": false,
+        "natural_reproduction_cost": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "implementation_complete": false,
+        "full_validation_required": true
+      },
+      "evidence_ids": [],
+      "formal_evidence": false,
+      "result_summary": "E2 is now the only next engineering unit after E1 FULL closure. No E2 runtime code has been implemented yet; production birth remains single-parent until this unit separately passes its contracts and FULL.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

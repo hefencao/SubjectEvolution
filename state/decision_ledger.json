@@ -4817,6 +4817,18 @@
         "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW"
       ],
       "next_p0": "ENGINEER_GENERIC_FIXED_LOCUS_TWO_PARENT_RECOMBINATION_KERNEL_AND_COMPILER"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-GENERIC-FIXED-LOCUS-TWO-PARENT-RECOMBINATION-IMPLEMENTATION",
+      "experiment_id": "ENGINEER_GENERIC_FIXED_LOCUS_TWO_PARENT_RECOMBINATION_KERNEL_AND_COMPILER",
+      "status": "ACCEPT_DEFAULT_OFF_FIXED_LOCUS_RECOMBINATION_COMPONENT_BIRTH_ABI_ANCESTRY_E2_NEXT_NATURAL_MATING_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.468_fixed_locus_two_parent_recombination_kernel工程实现.md",
+      "decision": "Accept the E1 fixed-locus two-parent recombination kernel/compiler after bounded FULL. The accepted surface is deliberately pure and default-off: canonical complete parent-pair identity, exact scalar and whole-node/whole-edge parental alleles, newborn dynamic reset, same-config fail-closed composition, config-only mechanical neutralization and explicit recombination load. Do not infer that production reproduction is now two-parent: BirthRequest/BirthAllocation and genetic ancestry remain E2, while natural mate acquisition, dual-parent physical cost, ecology and Selection/V7 stay HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-FIXED-LOCUS-TWO-PARENT-RECOMBINATION-IMPLEMENTATION",
+        "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW"
+      ],
+      "next_p0": "INTEGRATE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_INTO_BIRTH_ABI"
     }
   ]
 }

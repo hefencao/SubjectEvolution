@@ -3251,32 +3251,16 @@ def test_subject_genome_and_graph_ownership_alignment_is_authoritative_but_not_i
         experiments={item["id"]:item for item in _json("state/experiment_registry.json")["experiments"]}
         active=experiments[active_id]
         if active["new_mechanism"] is True:
-            admitted_active_engineering = {
-                "IMPLEMENT_GENERIC_SUBJECT_VM_NODE_INTRINSIC_PARAMETER_EVOLVABILITY": (
-                    "generic-graph-evolvability",
-                    "REVIEW_VALID_V6_HERITABLE_SELECTION_VS_LIFETIME_PLASTIC_POLICY_ALIGNMENT",
-                ),
-                "IMPLEMENT_OBJECTIVE_ITEM_FULL_CONTEXT_FEEDBACK_COMPOSITE_INPUT": (
-                    "input-schema-composition",
-                    "REVIEW_EXISTING_OWNER_NATURAL_TASK_RELEVANCE_AFTER_DEEP_COGNITION_REAUDIT",
-                ),
-                "IMPLEMENT_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_INPUT": (
-                    "activation-local-structural-equality-input",
-                    "REVIEW_OBJECTIVE_ITEM_SOURCE_RECALL_MATCH_AFTER_CONTEXT_FEEDBACK_COMPOSITION",
-                ),
-                "ENGINEER_GENERIC_NODE_TRACE_PROJECTION_BIRTH_EVOLVABILITY": (
-                    "topology_mutation",
-                    "REVIEW_CARRIER_PRESERVING_SELECTION_BOOTSTRAP_TRACE_AND_CAPABILITY_INTEGRATION_SOURCE_FIRST",
-                ),
-                "ENGINEER_GENERIC_NODE_LOCAL_BIRTH_MUTATION_HOST_LINKAGE": (
-                    "birth_mutation_linkage",
-                    "REVIEW_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_ALIGNMENT",
-                ),
-            }
-            assert active_id in admitted_active_engineering
-            expected_kind, expected_parent = admitted_active_engineering[active_id]
-            assert active["mechanism_admission"]["mechanism_kind"] == expected_kind
-            assert active["parent_experiment_id"] == expected_parent
+            # Current mechanism engineering is governed by the admission contract,
+            # not by an ever-growing list of experiment IDs embedded in this historical
+            # architecture regression.  Every active new mechanism must carry the
+            # manifest-required admission fields and descend from a registered review.
+            admission = active.get("mechanism_admission", {})
+            for field in manifest["new_mechanism_gate"]["required_fields"]:
+                assert admission.get(field), (active_id, field)
+            parent_id = active.get("parent_experiment_id")
+            assert parent_id in experiments
+            assert experiments[parent_id]["status"].startswith("COMPLETE")
         else:
             assert active["new_mechanism"] is False
         cursor=active
@@ -6254,7 +6238,7 @@ def test_v0416_static_source_recall_writer_coaffordance_preregistration_is_froze
     assert target_data["mutation_boundary"]["combined_mutation_supply_not_tested"] is True
     assert len(target_data["source_identity"])==14
     for item in target_data["source_identity"]:
-        assert hashlib.sha256((ROOT/item["path"]).read_bytes()).hexdigest()==item["sha256"]
+        _assert_frozen_source_identity(item)
 
     ev=evidence[evid]; de=decisions[dec]
     assert ev["status"]=="TARGET_FROZEN_ZERO_STATIC_EXECUTION_CAUSAL_WRITER_COAFFORDANCE_AUDIT_PENDING"

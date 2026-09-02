@@ -120,9 +120,9 @@ checkpoint 兼容层只有通过明确的版本化默认值，才能补建旧版
 
 ## 5.1 当前遗传/繁殖组合边界
 
-当前 production reproduction 是 **single-parent clonal heredity + mutation**。`BirthRequestPlan` 只有一组 parent row/entity/subject identity；entity genotype 从该 parent 复制后逐 trait mutation，SubjectVM structural state 也从同一 parent 复制后执行已启用的 birth mutators。当前没有 mate/second-parent/co-parent ABI，也没有 cross-parent recombination。
+当前 production reproduction 仍是 **single-parent clonal heredity + mutation**。`BirthRequestPlan` 只有一组 parent row/entity/subject identity；entity genotype 从该 parent 复制后逐 trait mutation，SubjectVM structural state 也从同一 parent 复制后执行已启用的 birth mutators。仓库已经有一个 default-off、same-config 的 pure fixed-locus two-parent recombination kernel/compiler，但它尚未接入 `BirthRequestPlan/BirthAllocation`，因此 production runtime 仍没有 mate/second-parent/co-parent birth ABI。
 
-这意味着同一亲本内已经形成的 structural bundle 可被稳定继承，但不同 lineage 分别发现的 partial structure 不能在一次 birth 中直接组合。该事实是当前实现边界，不等价于“recombination 已被证明能提高 fitness”；未来若准入双亲遗传，必须另行定义 gene/locus correspondence、双亲 ancestry、edge reference integrity、parent-order symmetry、mutation 顺序和 reproduction cost，不能把 node/edge 数组位置直接当作未经论证的同源基因。
+production 路径因此仍只能稳定继承同一亲本已经形成的 structural bundle，不同 lineage 的 partial structure 尚不能在真实 birth 中直接组合。E1 已把 same-config stable node/edge loci、parent-order symmetry、whole-allele composition、edge/config compatibility 与 explicit recombination load 做成可审计组件，但这不等价于“recombination 已被证明能提高 fitness”。E2 仍须独立接入双亲 parentage/ancestry 与 symmetric mutation identity；natural mate acquisition、reproduction cost 和生态 consequence 继续后置。
 
 ## 6. Legacy 社会与知识基线
 

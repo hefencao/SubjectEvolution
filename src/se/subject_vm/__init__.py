@@ -564,6 +564,13 @@ from .storage import (
     SubjectVMRegionUsage,
     SubjectVMStorage,
 )
+from .recombination import (
+    SUBJECT_VM_RECOMBINATION_SCHEMA,
+    SubjectVMFixedLocusRecombination,
+    SubjectVMRecombinationLoad,
+    compile_recombined_subject_vm_structure,
+    recombine_subject_vm_fixed_loci,
+)
 from .thought_event_causal_ancestry_v2 import (
     THOUGHT_EVENT_CAUSAL_ANCESTRY_SCHEMA,
     SubjectVMThoughtEventAncestryNode,
@@ -1056,4 +1063,9 @@ __all__ = [
     "SubjectVMSignalTargetProjectionBatch",
     "project_signal_target_slots",
     "unified_subject_vm_capability_config",
+    "SUBJECT_VM_RECOMBINATION_SCHEMA",
+    "SubjectVMFixedLocusRecombination",
+    "SubjectVMRecombinationLoad",
+    "compile_recombined_subject_vm_structure",
+    "recombine_subject_vm_fixed_loci",
 ]

@@ -327,7 +327,8 @@ class SubjectVMStorage:
         self.clear_rows(sources)
 
     @staticmethod
-    def structural_array_names() -> tuple[str, ...]:
+    def node_structural_array_names() -> tuple[str, ...]:
+        """Heritable whole-node allele fields in stable locus order."""
         return (
             "node_expressed",
             "node_region",
@@ -356,6 +357,12 @@ class SubjectVMStorage:
             "node_eligibility_gate",
             "node_eligibility_temporal_mix",
             "node_plasticity_flags",
+        )
+
+    @staticmethod
+    def edge_structural_array_names() -> tuple[str, ...]:
+        """Heritable whole-edge allele fields in stable locus order."""
+        return (
             "edge_expressed",
             "edge_region",
             "edge_source",
@@ -368,6 +375,11 @@ class SubjectVMStorage:
             "edge_eligibility_temporal_mix",
             "plasticity_flags",
         )
+
+    @classmethod
+    def structural_array_names(cls) -> tuple[str, ...]:
+        # Preserve the historical single-parent inheritance order exactly.
+        return cls.node_structural_array_names() + cls.edge_structural_array_names()
 
     @staticmethod
     def stage1_snapshot_array_names() -> tuple[str, ...]:
