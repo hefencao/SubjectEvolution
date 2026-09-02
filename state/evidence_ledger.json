@@ -12609,6 +12609,86 @@
         "EVID-SUBJECT-HEREDITY-DIVERSITY-GENERATION-LOCAL-MIXING-REVIEW"
       ],
       "claim_boundary": "Preregistration only. It freezes a fresh 407xxx unchanged-baseline observer-only measurement of direct BODY/SubjectVM contrast among production-canonical reciprocal accepted-reproduction pairs. It does not execute a fresh world, establish pair/contrast supply, define an adequacy threshold, authorize mutation/ecology/donor/search/preference/dispersal/latent ownership changes, test fitness, or qualify Selection/V7."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-HERITABLE-CONTRAST-SUPPLY-RESULT",
+      "experiment_id": "EXECUTE_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT",
+      "evidence_class": "DEVELOPMENT_OBSERVER_ONLY_HERITABLE_CONTRAST_SUPPLY",
+      "status": "CANONICAL_PAIRING_OBSERVED_NONZERO_DIRECT_HERITABLE_CONTRAST_SUPPLY",
+      "source_doc": "docs/results/SUBJECT_HEREDITY_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_V1.md",
+      "simulation_runs": 32,
+      "simulation_step_calls": 32768,
+      "formal": false,
+      "preregistration_commit": "6c8a3181170c54741e497e683e1a1d4218be20b4",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_local_reciprocal_heritable_contrast_supply_v1",
+      "findings": {
+        "target_canonical_sha256": "e4512cfcf9327518031455728ebe35f42d058810e9cfacb744dcda41d0b48053",
+        "target_file_sha256": "5df08f4a1eae94d86e1950aed80f8bc6260ace4c0764df6f7861dc7e87b4cb96",
+        "panel_complete": true,
+        "completed_source_count": 32,
+        "partial_source_count": 0,
+        "formal_execution_invocations": 1,
+        "automatic_resume_rerun_overwrite": false,
+        "requested_max_workers": 16,
+        "resolved_max_workers": 16,
+        "world_steps_observed": 32768,
+        "world_step_budget_respected": true,
+        "accepted_reproduction_actor_ticks": 1750,
+        "canonical_pair_event_count": 7,
+        "seeds_with_at_least_one_canonical_pair": 7,
+        "ticks_with_at_least_one_canonical_pair": 7,
+        "body_differing_locus_distribution": {
+          "count": 7,
+          "min": 0,
+          "q25": 1.5,
+          "median": 2.0,
+          "q75": 3.0,
+          "max": 5
+        },
+        "body_nonzero_pair_count": 6,
+        "subject_vm_structural_differing_element_distribution": {
+          "count": 7,
+          "min": 0,
+          "q25": 0.0,
+          "median": 0.0,
+          "q75": 0.0,
+          "max": 0
+        },
+        "subject_vm_nonzero_pair_count": 0,
+        "exact_clone_pair_count": 1,
+        "same_legacy_lineage_pair_count_descriptive": 7,
+        "different_legacy_lineage_pair_count_descriptive": 0,
+        "primary_classification": "CANONICAL_PAIRING_OBSERVED_NONZERO_DIRECT_HERITABLE_CONTRAST_SUPPLY",
+        "adequacy_threshold": null,
+        "adequacy_claim": false,
+        "fitness_effect_claim": false,
+        "automatic_mechanism_change": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "execution_file_sha256": "1998ab4fd108d0b92ed6df76cd0c16c7c954a7bc4ca62e07da30cf4bc096fdbc",
+        "assessment_canonical_sha256": "2fc90215c10937438175720e1478e41eef80f28f14d12b1cfee3db9a7a92cdbc",
+        "assessment_file_sha256": "5d647e0bb87b87edcade8213b82fed414224fa6c54d9054554f220350128494e",
+        "result_summary_canonical_sha256": "471dfc61b337d7762c4a850d6a172134b19599ad1d97742d6007c261e5c9b312",
+        "result_summary_file_sha256": "058bfc394639d2e5de0f8df053fd1e2a35ea9f4b06cff536bd0d261286e46c80",
+        "next_component": "REVIEW_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_RESULT"
+      },
+      "artifacts": [
+        "docs/results/SUBJECT_HEREDITY_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_V1.md",
+        "studies/heredity_local_reciprocal_heritable_contrast_supply_v1/result_summary.json",
+        "studies/heredity_local_reciprocal_heritable_contrast_supply_v1/test_postexec_result.py",
+        "/home/unkloser/projects/SubjectEvolution-results/heredity_local_reciprocal_heritable_contrast_supply_v1/execution.json",
+        "/home/unkloser/projects/SubjectEvolution-results/heredity_local_reciprocal_heritable_contrast_supply_v1/assessment.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-HERITABLE-CONTRAST-SUPPLY-PREREGISTRATION",
+        "EVID-SUBJECT-HEREDITY-DIVERSITY-GENERATION-LOCAL-MIXING-REVIEW"
+      ],
+      "claim_boundary": "Development observer-only supply result. It establishes seven canonical accepted reciprocal pair events in the fixed 407xxx panel and nonzero direct BODY contrast in six, while SubjectVM structural contrast is zero across all seven. It does not establish adequacy, fitness effect, Selection/V7, or authorize mutation/ecology/donor/search/preference/dispersal/latent-ownership changes or another fitness panel.",
+      "execution_file_sha256": "1998ab4fd108d0b92ed6df76cd0c16c7c954a7bc4ca62e07da30cf4bc096fdbc",
+      "assessment_sha256": "2fc90215c10937438175720e1478e41eef80f28f14d12b1cfee3db9a7a92cdbc",
+      "assessment_file_sha256": "5d647e0bb87b87edcade8213b82fed414224fa6c54d9054554f220350128494e",
+      "result_summary_sha256": "471dfc61b337d7762c4a850d6a172134b19599ad1d97742d6007c261e5c9b312",
+      "result_summary_file_sha256": "058bfc394639d2e5de0f8df053fd1e2a35ea9f4b06cff536bd0d261286e46c80"
     }
   ]
 }

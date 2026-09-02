@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT",
+  "active_experiment_id": "EXECUTE_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT",
   "next_experiment_ids": [
-    "EXECUTE_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT"
+    "REVIEW_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_RESULT"
   ],
   "experiments": [
     {
@@ -28927,12 +28927,12 @@
     {
       "id": "EXECUTE_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT",
       "type": "EXECUTION",
-      "status": "PENDING_CANONICAL_PREREG_CHECKPOINT_SINGLE_USE_EXECUTION",
+      "status": "COMPLETE_NONZERO_BODY_DIRECT_CONTRAST_SUBJECTVM_STRUCTURAL_ZERO_RESULT_REVIEW_NEXT_SELECTION_HOLD",
       "evidence_class": "DEVELOPMENT_OBSERVER_ONLY_HERITABLE_CONTRAST_SUPPLY",
       "new_mechanism": false,
       "purpose": "Execute exactly once the frozen 407101..407132 unchanged-natural-baseline observer-only panel and independently classify direct BODY/SubjectVM heritable contrast supply without enabling recombinant treatment or changing ecology.",
       "parent_experiment_id": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT",
-      "source_doc": "docs/迭代/v0.483_fresh_local_reciprocal_heritable_contrast_supply预注册.md",
+      "source_doc": "docs/results/SUBJECT_HEREDITY_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_V1.md",
       "stop_conditions": [
         "Execute only after the v0.483 preregistration commit is canonical main and target/source identities verify exactly.",
         "Use exactly 407101..407132 and exactly 1024 ticks/source; no source replacement, extension, run-until-k or dense rescue.",
@@ -28995,17 +28995,85 @@
         "runtime_genetic_exchange_schema": "disabled",
         "selection_qualification": false,
         "V7_authorized": false,
-        "formal_execution_invocations": 0
+        "formal_execution_invocations": 1,
+        "simulation_runs": 32,
+        "simulation_step_calls": 32768,
+        "completed_source_count": 32,
+        "partial_source_count": 0,
+        "requested_max_workers": 16,
+        "resolved_max_workers": 16,
+        "execution_file_sha256": "1998ab4fd108d0b92ed6df76cd0c16c7c954a7bc4ca62e07da30cf4bc096fdbc",
+        "assessment_canonical_sha256": "2fc90215c10937438175720e1478e41eef80f28f14d12b1cfee3db9a7a92cdbc",
+        "assessment_file_sha256": "5d647e0bb87b87edcade8213b82fed414224fa6c54d9054554f220350128494e",
+        "result_summary_canonical_sha256": "471dfc61b337d7762c4a850d6a172134b19599ad1d97742d6007c261e5c9b312",
+        "result_summary_file_sha256": "058bfc394639d2e5de0f8df053fd1e2a35ea9f4b06cff536bd0d261286e46c80",
+        "classification": "CANONICAL_PAIRING_OBSERVED_NONZERO_DIRECT_HERITABLE_CONTRAST_SUPPLY",
+        "accepted_reproduction_actor_ticks": 1750,
+        "canonical_pair_event_count": 7,
+        "seeds_with_at_least_one_canonical_pair": 7,
+        "body_nonzero_pair_count": 6,
+        "body_diff_median": 2.0,
+        "body_diff_max": 5,
+        "subject_vm_nonzero_pair_count": 0,
+        "subject_vm_structural_diff_max": 0,
+        "same_legacy_lineage_pair_count_descriptive": 7,
+        "exact_clone_pair_count": 1,
+        "adequacy_threshold": null,
+        "adequacy_claim": false,
+        "fitness_effect_claim": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-HERITABLE-CONTRAST-SUPPLY-PREREGISTRATION"
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-HERITABLE-CONTRAST-SUPPLY-PREREGISTRATION",
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-HERITABLE-CONTRAST-SUPPLY-RESULT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending execution only after canonical preregistration checkpoint; no 407xxx world has run in preregistration.",
+      "result_summary": "Single-use 407xxx observer-only panel completed 32/32 with 0 partials and exactly 32768 world steps. Seven canonical reciprocal pair events were observed across 7 seeds. Direct BODY contrast was nonzero in 6/7 pairs (median 2/136, max 5/136), while full SubjectVM structural contrast was 0/608 in all 7; one pair was exact clone. Assessor classification is CANONICAL_PAIRING_OBSERVED_NONZERO_DIRECT_HERITABLE_CONTRAST_SUPPLY, explicitly without adequacy, fitness, Selection or V7 claim. Next is zero-Simulation result review.",
       "development_seeds": [],
       "next_experiment_ids": [
         "REVIEW_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_RESULT"
       ]
+    },
+    {
+      "id": "REVIEW_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_RESULT",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIM_DIRECT_CONTRAST_SUPPLY_RESULT_REVIEW",
+      "evidence_class": "SOURCE_FIRST_RESULT_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Review the fresh 407xxx BODY-only sparse direct contrast and zero SubjectVM structural contrast against v0.482 global standing variation and existing mutation/development/spatial owners before admitting any repair or new fitness panel.",
+      "parent_experiment_id": "EXECUTE_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT",
+      "source_doc": "docs/results/SUBJECT_HEREDITY_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_V1.md",
+      "stop_conditions": [
+        "Run zero new Simulation/world steps and do not rerun, resume, extend or reassess 407xxx.",
+        "Preserve the frozen classification exactly: direct heritable contrast supply is nonzero because BODY differs in 6/7 pairs; no adequacy claim exists.",
+        "Treat SubjectVM structural contrast 0/608 in all seven pairs as a separate direct observation from BODY contrast and from global standing variation.",
+        "Legacy lineage remains descriptive only; do not convert 7/7 same-lineage into kin-avoidance eligibility.",
+        "Compare existing production mutation/development owners, birth/adult spatial transport, local pairing geometry and standing-variation provisioning source-first before proposing a mechanism.",
+        "Do not result-first tune mutation, radius/density, donor/search/preference, dispersal, latent ownership or rerun a fitness panel.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "existing_raw_and_source_only": true,
+        "parent_assessment_canonical_sha256": "2fc90215c10937438175720e1478e41eef80f28f14d12b1cfee3db9a7a92cdbc",
+        "parent_result_summary_canonical_sha256": "471dfc61b337d7762c4a850d6a172134b19599ad1d97742d6007c261e5c9b312",
+        "body_nonzero_pair_count": 6,
+        "canonical_pair_event_count": 7,
+        "subject_vm_nonzero_pair_count": 0,
+        "subject_vm_structural_width": 608,
+        "adequacy_claim": false,
+        "fitness_effect_claim": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-HERITABLE-CONTRAST-SUPPLY-RESULT",
+        "EVID-SUBJECT-HEREDITY-DIVERSITY-GENERATION-LOCAL-MIXING-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation source-first result review; no mechanism or new experiment is admitted by the nonzero classification itself.",
+      "development_seeds": [],
+      "next_experiment_ids": []
     }
   ]
 }

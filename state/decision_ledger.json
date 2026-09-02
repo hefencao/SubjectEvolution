@@ -5027,6 +5027,18 @@
         "EVID-SUBJECT-HEREDITY-DIVERSITY-GENERATION-LOCAL-MIXING-REVIEW"
       ],
       "next_p0": "EXECUTE_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-HERITABLE-CONTRAST-SUPPLY-RESULT",
+      "experiment_id": "EXECUTE_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_AUDIT",
+      "status": "ACCEPT_NONZERO_BODY_DIRECT_CONTRAST_SUBJECTVM_STRUCTURAL_ZERO_RESULT_REVIEW_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/results/SUBJECT_HEREDITY_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_V1.md",
+      "decision": "Accept the single-use 407xxx observer-only result exactly as preregistered: seven canonical reciprocal pair events occur across seven seeds, six have nonzero BODY genotype difference (median 2/136, max 5/136), but all seven have zero full SubjectVM structural difference (0/608) and one pair is exact clone. The assessor classification is nonzero direct heritable contrast supply solely because direct BODY contrast is not structurally all-zero; no adequacy threshold or fitness claim exists. Do not reinterpret 6/7 as adequate mixing, do not turn 7/7 same legacy lineage into kin avoidance, and do not result-first tune mutation, locality/density, donor/search/preference, dispersal or latent ownership. Next perform a zero-Simulation source-first result review comparing BODY-only sparse contrast, SubjectVM zero contrast, global standing variation and existing diversity/transport owners. Selection/V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-HERITABLE-CONTRAST-SUPPLY-RESULT",
+        "EVID-SUBJECT-HEREDITY-DIVERSITY-GENERATION-LOCAL-MIXING-REVIEW"
+      ],
+      "next_p0": "REVIEW_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_RESULT"
     }
   ]
 }

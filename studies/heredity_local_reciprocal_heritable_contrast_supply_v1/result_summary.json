@@ -1,0 +1,177 @@
+{
+  "schema": "subjectevolution-local-reciprocal-heritable-contrast-supply-result-summary-v1",
+  "study_id": "LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_V1",
+  "preregistration_commit": "6c8a3181170c54741e497e683e1a1d4218be20b4",
+  "target_canonical_sha256": "e4512cfcf9327518031455728ebe35f42d058810e9cfacb744dcda41d0b48053",
+  "target_file_sha256": "5df08f4a1eae94d86e1950aed80f8bc6260ace4c0764df6f7861dc7e87b4cb96",
+  "formal_result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_local_reciprocal_heritable_contrast_supply_v1",
+  "execution_file_sha256": "1998ab4fd108d0b92ed6df76cd0c16c7c954a7bc4ca62e07da30cf4bc096fdbc",
+  "assessment_canonical_sha256": "2fc90215c10937438175720e1478e41eef80f28f14d12b1cfee3db9a7a92cdbc",
+  "assessment_file_sha256": "5d647e0bb87b87edcade8213b82fed414224fa6c54d9054554f220350128494e",
+  "panel_complete": true,
+  "source_count": 32,
+  "completed_source_count": 32,
+  "partial_source_count": 0,
+  "formal_execution_invocations": 1,
+  "automatic_resume_rerun_overwrite": false,
+  "requested_max_workers": 16,
+  "resolved_max_workers": 16,
+  "ticks_per_source": 1024,
+  "world_steps_observed": 32768,
+  "maximum_world_steps": 32768,
+  "accepted_reproduction_actor_ticks": 1750,
+  "canonical_pair_event_count": 7,
+  "seeds_with_at_least_one_canonical_pair": 7,
+  "ticks_with_at_least_one_canonical_pair": 7,
+  "body_differing_locus_distribution": {
+    "count": 7,
+    "min": 0,
+    "q25": 1.5,
+    "median": 2.0,
+    "q75": 3.0,
+    "max": 5
+  },
+  "subject_vm_structural_differing_element_distribution": {
+    "count": 7,
+    "min": 0,
+    "q25": 0.0,
+    "median": 0.0,
+    "q75": 0.0,
+    "max": 0
+  },
+  "body_nonzero_pair_count": 6,
+  "subject_vm_nonzero_pair_count": 0,
+  "any_direct_contrast_pair_count": 6,
+  "exact_clone_pair_count": 1,
+  "same_legacy_lineage_pair_count_descriptive": 7,
+  "different_legacy_lineage_pair_count_descriptive": 0,
+  "pair_event_rows": [
+    {
+      "seed": 407109,
+      "tick": 121,
+      "parent_entity_ids": [
+        28,
+        34
+      ],
+      "body_differing_locus_count": 2,
+      "subject_vm_structural_differing_element_count": 0,
+      "same_legacy_lineage_descriptive": true,
+      "periodic_chebyshev_cell_distance_descriptive": 0
+    },
+    {
+      "seed": 407111,
+      "tick": 79,
+      "parent_entity_ids": [
+        17,
+        33
+      ],
+      "body_differing_locus_count": 5,
+      "subject_vm_structural_differing_element_count": 0,
+      "same_legacy_lineage_descriptive": true,
+      "periodic_chebyshev_cell_distance_descriptive": 0
+    },
+    {
+      "seed": 407118,
+      "tick": 41,
+      "parent_entity_ids": [
+        17,
+        25
+      ],
+      "body_differing_locus_count": 1,
+      "subject_vm_structural_differing_element_count": 0,
+      "same_legacy_lineage_descriptive": true,
+      "periodic_chebyshev_cell_distance_descriptive": 1
+    },
+    {
+      "seed": 407119,
+      "tick": 66,
+      "parent_entity_ids": [
+        25,
+        30
+      ],
+      "body_differing_locus_count": 2,
+      "subject_vm_structural_differing_element_count": 0,
+      "same_legacy_lineage_descriptive": true,
+      "periodic_chebyshev_cell_distance_descriptive": 1
+    },
+    {
+      "seed": 407123,
+      "tick": 45,
+      "parent_entity_ids": [
+        15,
+        25
+      ],
+      "body_differing_locus_count": 0,
+      "subject_vm_structural_differing_element_count": 0,
+      "same_legacy_lineage_descriptive": true,
+      "periodic_chebyshev_cell_distance_descriptive": 0
+    },
+    {
+      "seed": 407124,
+      "tick": 81,
+      "parent_entity_ids": [
+        21,
+        26
+      ],
+      "body_differing_locus_count": 2,
+      "subject_vm_structural_differing_element_count": 0,
+      "same_legacy_lineage_descriptive": true,
+      "periodic_chebyshev_cell_distance_descriptive": 0
+    },
+    {
+      "seed": 407126,
+      "tick": 129,
+      "parent_entity_ids": [
+        38,
+        45
+      ],
+      "body_differing_locus_count": 4,
+      "subject_vm_structural_differing_element_count": 0,
+      "same_legacy_lineage_descriptive": true,
+      "periodic_chebyshev_cell_distance_descriptive": 1
+    }
+  ],
+  "raw_record_sha256": {
+    "407101": "92e35de687c9fe5af335af25d4de871dd4c115435671eff95382e06c93d30832",
+    "407102": "64b9f1faf402b10a4f0a519a7e8bc6b0a4cdd9ff0ae485950af2978229acab99",
+    "407103": "3af43924574665b35793062a48c1c1b76b1f2bf9f7c640d7f0663d1ac8205ce0",
+    "407104": "272bdbe2226e2f40505d142246aa8e359451f17aee296b4f88b1cc1633d18918",
+    "407105": "f48b69f4dfe8a24608be8943356ea043a5efa96c53cf5430f4e93169f1030676",
+    "407106": "cf0cd307244d9ed7b19da2fad09a08c2333c14092b016a80b36947175500548f",
+    "407107": "64728f84de8f4fad8d3502e54392fb6d34593f7cb24171ea8429e45cd515a158",
+    "407108": "5046ac2f13bf4e2647f6cb41bf2beaa1850b4568a1f80b81c33f65232e19ae08",
+    "407109": "14e903526a0682b7dd6bbd732f1219a4b652ea9a0eaf300ba1e692ec274db39a",
+    "407110": "12ba24e4e632a3cb73154f7e52893f68f4300baff1e4eef8de62cef6ab31d179",
+    "407111": "f4b5b7f3d7c460aeec4fa863c8e514b74f486996476faa3ddfcf07c2d636b2d5",
+    "407112": "a92ff9b099be12835fe12d7954e66933f100e615e08cf0ddc81132e2fa250b16",
+    "407113": "2126aabb0f3992d1ac6dc714a1ec9b0ad5f6e6ab89b19441d25f8925fd31baed",
+    "407114": "59562159f397033db275576dfd0058d56d80d160ff915e8b8b66b190ab0cbcdb",
+    "407115": "766913d7c7b010f0b39729ef0d75aba7b2d9663605f784a8843dd033cfe8def0",
+    "407116": "9a63c34be6889c4880c9a54da201842bd7170f273d2d4b9d77fd666a4e126de6",
+    "407117": "25103e1b5e08de34f5bac200d8a7088863ef6a787c0337beba692a4219974893",
+    "407118": "9099a74ea46bf81eb7c4f1a25be206fa69088d042fae14d826acc6285d77f6b3",
+    "407119": "e1356505df6720847e37bedaec6f89e628bd89f0e80d863fe23f80730d7dee41",
+    "407120": "d8b5d0c8c1d5735f8ff9fc5f7a80d808883167febcc2942ec7113939b2d02450",
+    "407121": "75f5d771e3bbc790dc0d7a86b26459800fb244d7ec635530fd276ea805e6bb60",
+    "407122": "2e766b5ed07bf2df67750a468ef7572193a768ce86d646b9e08d22c7af6224e4",
+    "407123": "87ebcffb3b8252f0000c8d744a7d12f7823167793893b3fdd3fb978daa9e0b1e",
+    "407124": "0807576151831ad0af5a472651e7cfa7ddcf5c7da8f807baa2c377b10d7ad10b",
+    "407125": "3e754001392962306da3fa6ffa54584137473abd59326190babf6bebc973c36f",
+    "407126": "b22784492ed340d1d54b007676fcf650686fbf8319f47afcf8a54997d747436a",
+    "407127": "33bcec8b39c8a0a6b1d310f96261d940ff756eeec5efe856d029e0dad1c91ce6",
+    "407128": "f756e920b0273549bab090b5d69b93b0e5e6532374bf523b63a2ad59c4158ea9",
+    "407129": "ada94d14687d8e3626d2bb5440da0cfbc11bf9c229562f35df670ee2bf83f613",
+    "407130": "f5368268282725ee206d9b1c44c0b2a74a556febe1085cfbc411b640a637aac7",
+    "407131": "1f41c2b6abeb7ab78015cbfb6d44dc7fbea196ab03d62a29e7013ef68573c133",
+    "407132": "e899c2453953f828db9b0f1951be6bb974efe05ece62186b62decc18be3372c5"
+  },
+  "classification": "CANONICAL_PAIRING_OBSERVED_NONZERO_DIRECT_HERITABLE_CONTRAST_SUPPLY",
+  "adequacy_threshold": null,
+  "adequacy_claim": false,
+  "fitness_effect_claim": false,
+  "automatic_mechanism_change": false,
+  "selection_qualification": false,
+  "V7_authorized": false,
+  "next_p0": "REVIEW_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_RESULT",
+  "summary_sha256": "471dfc61b337d7762c4a850d6a172134b19599ad1d97742d6007c261e5c9b312"
+}
