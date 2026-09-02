@@ -68,16 +68,16 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "INTEGRATE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_INTO_BIRTH_ABI",
-    "status": "COMPLETE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_BIRTH_ABI_ANCESTRY_FULL_VALIDATED",
-    "purpose": "Accepted optional canonical two-parent Birth/ancestry integration; ordinary production remains single-parent because no natural coparent producer/cost mechanism exists.",
-    "next_p0": "REVIEW_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_ADMISSION"
+    "id": "REVIEW_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_ADMISSION",
+    "status": "COMPLETE_ADMIT_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_FOR_OPPORTUNITY_AUDIT_RUNTIME_HOLD",
+    "purpose": "Zero-Simulation source review accepted local reciprocal pairing among already accepted REPRODUCE actors only to an opportunity audit; runtime natural birth remains single-parent.",
+    "next_p0": "PREREGISTER_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT"
   },
-  "active_experiment_id": "INTEGRATE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_INTO_BIRTH_ABI",
+  "active_experiment_id": "REVIEW_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_ADMISSION",
   "next_experiment_ids": [
-    "REVIEW_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_ADMISSION"
+    "PREREGISTER_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT"
   ],
-  "active_iteration_source": "docs/迭代/v0.469_two_parent_genetic_parentage_birth_abi工程实现.md",
+  "active_iteration_source": "docs/迭代/v0.470_natural_coparent_acquisition_cost_ancestry_gradient_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -431,7 +431,8 @@
     "DEC-SUBJECT-NN-GENERIC-NODE-LOCAL-BIRTH-MUTATION-HOST-LINKAGE-IMPLEMENTATION",
     "DEC-SUBJECT-NN-F1V16-NGLK-PRODUCTION-CONFIG-COMPOSITION-REVIEW",
     "DEC-SUBJECT-NN-GENERIC-FIXED-LOCUS-TWO-PARENT-RECOMBINATION-IMPLEMENTATION",
-    "DEC-SUBJECT-HEREDITY-TWO-PARENT-BIRTH-ABI-INTEGRATION"
+    "DEC-SUBJECT-HEREDITY-TWO-PARENT-BIRTH-ABI-INTEGRATION",
+    "DEC-SUBJECT-HEREDITY-NATURAL-COPARENT-ACQUISITION-COST-ANCESTRY-GRADIENT-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

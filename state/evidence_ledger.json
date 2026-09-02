@@ -11555,6 +11555,63 @@
         "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW"
       ],
       "claim_boundary": "Engineering integration only. Establishes that the production Birth ABI can carry an explicit canonical two-parent genetic donor set and preserve ancestry/recombination semantics. It does not establish a natural coparent producer, mate preference/search, dual-parent ecological cost, fitness benefit, ancestry-aware Selection qualification, de-novo enrichment, knowledge propagation or Goal capability."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-NATURAL-COPARENT-ACQUISITION-COST-ANCESTRY-GRADIENT-REVIEW",
+      "experiment_id": "REVIEW_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_ADMISSION",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_SELECTED_FOR_OPPORTUNITY_AUDIT_RUNTIME_NOT_ADMITTED",
+      "source_doc": "docs/迭代/v0.470_natural_coparent_acquisition_cost_ancestry_gradient_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "findings": {
+        "review_schema": "subjectevolution-natural-coparent-admission-review-v1",
+        "review_canonical_sha256": "ccd83c3be9852da2d56dc2e8bc6131faa63883b17a3803a6424a4b1b21547809",
+        "production_natural_birth_still_single_parent": true,
+        "preferred_candidate": "reciprocal-accepted-reproduce-local-pairing",
+        "candidate_admission_level": "opportunity-audit-only",
+        "runtime_pairing_admitted": false,
+        "physical_locality": "periodic-3x3-cell-neighborhood",
+        "reuse_policy_partner_samples": false,
+        "reuse_information_partner_detection": false,
+        "pair_members": "already-accepted-REPRODUCE-actors-only",
+        "one_to_one_per_tick": true,
+        "paired_birth_count_change": 0,
+        "paired_request_cost_change": 0,
+        "unpaired_birth_remains_single_parent": true,
+        "passive_local_donor": "HOLD",
+        "explicit_mutual_mate_target": "HOLD_LATER",
+        "social_or_knowledge_selected_mate": "HOLD_LATER",
+        "global_or_semantic_mate": "REJECT_FIRST_IMPLEMENTATION",
+        "mixed_single_two_parent_batch_abi_gap": true,
+        "legacy_lineage_id_sufficient_for_recombinant_selection": false,
+        "per_recombinant_child_parent_credit": [
+          0.5,
+          0.5
+        ],
+        "uniform_density_context_expected_3x3_other_entities": {
+          "256_on_32x32": 2.2412109375,
+          "40_on_64x64": 0.085693359375,
+          "64_on_64x64": 0.138427734375
+        },
+        "opportunity_audit_required_before_runtime": true,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.470_natural_coparent_acquisition_cost_ancestry_gradient_source-first审查.md",
+        "studies/heredity_natural_coparent_admission_v1/README.md",
+        "studies/heredity_natural_coparent_admission_v1/run_review.py",
+        "studies/heredity_natural_coparent_admission_v1/review.json",
+        "studies/heredity_natural_coparent_admission_v1/test_contract.py",
+        "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-TWO-PARENT-BIRTH-ABI-INTEGRATION",
+        "EVID-SUBJECT-NN-GENERIC-FIXED-LOCUS-TWO-PARENT-RECOMBINATION-IMPLEMENTATION",
+        "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW"
+      ],
+      "claim_boundary": "Source-first mechanism review only. It selects reciprocal local accepted-reproduction pairing as the least intervention-heavy candidate for a future opportunity audit. It does not establish real ecological pair supply, runtime natural pairing, fitness benefit, ancestry-aware Selection, V7, knowledge propagation, Goal capability, or justify widening locality/passive donors if supply is low."
     }
   ]
 }

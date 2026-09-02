@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_TWO_PARENT_BIRTH_ABI_SUPPORTED_NATURAL_COPARENT_COST_REVIEW_NEXT",
+      "status": "ACTIVE_LOCAL_RECIPROCAL_REPRODUCTION_OPPORTUNITY_PREREGISTRATION_NEXT",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2332,14 +2332,14 @@
             "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_ADMISSION"
+            "PREREGISTER_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT"
           ]
         },
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "TWO_PARENT_BIRTH_ABI_SUPPORTED_NATURAL_COPARENT_PRODUCER_AND_COST_OPEN",
-          "statement": "The generic same-config two-parent hereditary primitive and its optional Birth/ancestry ABI are now FULL-validated: explicit callers can combine two canonical genetic donors with immediate ancestry while preserving the ordinary single-parent path. The remaining owner gap is natural rather than representational: production still has no role-neutral coparent candidate/acquisition owner and no second-parent cost/contribution model, so unassisted simulation remains single-parent until that separate mechanism is reviewed and admitted.",
+          "status": "TWO_PARENT_ABI_SUPPORTED_RECIPROCAL_LOCAL_COPARENT_CANDIDATE_REVIEWED_OPPORTUNITY_UNQUALIFIED",
+          "statement": "Two-parent fixed-locus heredity and its optional Birth/ancestry ABI are development-supported, but production remains single-parent. Source review now identifies local one-to-one reciprocal pairing among already accepted REPRODUCE actors as the least intervention-heavy candidate because it preserves both actors' ordinary birth/cost commitments and avoids free donors or semantic mate selection. Its actual ordinary-world supply is unmeasured and may be sparse; runtime integration is therefore still unqualified pending a recombination-OFF opportunity audit, mixed 1/2-parent ABI, and ancestry-aware measurement.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2382,10 +2382,11 @@
             "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW",
             "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW",
             "EVID-SUBJECT-NN-GENERIC-FIXED-LOCUS-TWO-PARENT-RECOMBINATION-IMPLEMENTATION",
-            "EVID-SUBJECT-HEREDITY-TWO-PARENT-BIRTH-ABI-INTEGRATION"
+            "EVID-SUBJECT-HEREDITY-TWO-PARENT-BIRTH-ABI-INTEGRATION",
+            "EVID-SUBJECT-HEREDITY-NATURAL-COPARENT-ACQUISITION-COST-ANCESTRY-GRADIENT-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_ADMISSION"
+            "PREREGISTER_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT"
           ]
         },
         {
@@ -2427,14 +2428,14 @@
             "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_ADMISSION"
+            "PREREGISTER_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT"
           ]
         },
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "ORDINARY_SELECTION_LEVERAGE_PRESENT_GRADIENT_CONTEXT_DEPENDENT_ENVIRONMENT_REVIEW_RETAINED_P1",
-          "statement": "Ordinary lifecycle Selection leverage is not absent: replicated structure ACF and Learning→fitness witnesses exist. However SG-47 and intrinsic-plasticity panels show strong cross-world sign/context dependence, so gradient stability must be separated from structural supply before further evolution claims.",
+          "status": "ORDINARY_SELECTION_LEVERAGE_PRESENT_GRADIENT_CONTEXT_DEPENDENT_COPARENT_ENCOUNTER_SUPPLY_UNQUALIFIED",
+          "statement": "Ordinary lifecycle Selection leverage exists but remains strongly context/world dependent. Natural recombination adds another prior gate: local reciprocal accepted-REPRODUCE encounter supply must be measured before any recombination fitness interpretation. Low opportunity would be an environment/encounter constraint, not evidence that the recombination kernel lacks value; Selection/V7 remain HOLD.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2469,10 +2470,11 @@
             "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ECOLOGICAL-BRIDGE-OPPORTUNITY-RESULT",
             "EVID-SUBJECT-NN-PRODUCTION-F1-INTERVENTION-DEBT-SUBSTRATE-GRADIENT-SCALE-REVIEW",
             "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW",
-            "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW"
+            "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW",
+            "EVID-SUBJECT-HEREDITY-NATURAL-COPARENT-ACQUISITION-COST-ANCESTRY-GRADIENT-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_ADMISSION"
+            "PREREGISTER_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT"
           ]
         },
         {
@@ -2517,14 +2519,14 @@
             "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_ADMISSION"
+            "PREREGISTER_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT"
           ]
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_ADMISSION"
+        "PREREGISTER_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT"
       ],
-      "note": "v0.469 E2 is FULL-validated at 0.274.0: fixed-locus two-parent heredity now has an optional canonical Birth/ancestry ABI, but production emits no coparent sidecar and natural births remain single-parent. The next heredity action is a zero-Simulation review of coparent acquisition, non-free dual-parent/recombination costs, ancestry-aware measurement and the unassisted baseline/gradient. Knowledge propagation remains an independent high-priority emergence line; Selection/V7 remain HOLD."
+      "note": "v0.470 zero-Simulation review selected local one-to-one reciprocal pairing among already accepted REPRODUCE actors as the lowest-intervention natural genetic-exchange candidate, but only for an opportunity audit. Runtime natural pairing is still HOLD; ordinary births remain single-parent. Pair supply may itself be sparse, especially in low-density SubjectVM worlds, so the next action measures unmodified ordinary-world opportunity before any mixed-parent ABI/runtime work. Passive donors, mate preference/search, Selection/V7 remain HOLD; structured knowledge propagation remains an independent high-priority emergence line."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -5853,7 +5855,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_ADMISSION"
+    "PREREGISTER_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT"
   ],
-  "note": "v0.468 E1 fixed-locus recombination is component-supported after bounded FULL. E2 now integrates optional two-parent parentage/ancestry while preserving default single-parent parity. Natural mating/cost and Selection remain later; knowledge integration remains high-priority but separate."
+  "note": "v0.470 source-first review accepted local reciprocal accepted-REPRODUCE pairing only as an opportunity-audit candidate. Natural runtime reproduction remains single-parent; real reciprocal opportunity is unmeasured and may be sparse at current density/spatial scales. Next preregisters a recombination-OFF ordinary-world opportunity audit. If supply is low, environment/encounter scale is reviewed before widening locality or admitting passive donors. Knowledge propagation remains independent high priority; Selection/V7 HOLD."
 }

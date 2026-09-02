@@ -1,0 +1,165 @@
+{
+  "schema": "subjectevolution-natural-coparent-admission-review-v1",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_supply_runs": 0,
+  "source_audit": {
+    "src/se/execution.py": {
+      "sha256": "048477e1b2c4fc886b2b8292b1087f939fe8324ae1471e94c79c4c4b69d64053",
+      "required_token_count": 3,
+      "missing_tokens": []
+    },
+    "src/se/env/spatial.py": {
+      "sha256": "e68c38d2fd727a6f918c5c38a378f2f74513e0492cf2912aac7b05f2d383ab20",
+      "required_token_count": 3,
+      "missing_tokens": []
+    },
+    "src/se/information.py": {
+      "sha256": "b60082af56d74faf78623d46d0c0a2fe77fd58f5c9c2975d8368907130e6d086",
+      "required_token_count": 2,
+      "missing_tokens": []
+    },
+    "src/se/runtime/reproduction.py": {
+      "sha256": "34f69982ed0fba347e2b4a8b4d9c9bd34ff0915daa72429cee632ff6b539d16e",
+      "required_token_count": 2,
+      "missing_tokens": []
+    },
+    "src/se/evolution/lifecycle.py": {
+      "sha256": "2cc87eb68ef1486b042fc9747f447a136052ef9cc6a55bbc8986f58ace5dcdaa",
+      "required_token_count": 3,
+      "missing_tokens": []
+    },
+    "src/se/runtime/state.py": {
+      "sha256": "23edf8b2a3a993270a60fff397dfb833ea2745d2068ac23973092dfe7b317488",
+      "required_token_count": 2,
+      "missing_tokens": []
+    },
+    "src/se/evolution/progress.py": {
+      "sha256": "4ffb8525bd31b937a6e7d564aaea4057eddb92bba1e6e79370d3fff0dbd734e9",
+      "required_token_count": 2,
+      "missing_tokens": []
+    }
+  },
+  "density_context": [
+    {
+      "label": "mvp-short-replay-like",
+      "entities": 256,
+      "grid_x": 32,
+      "grid_y": 32,
+      "neighborhood_cells": 9,
+      "uniform_random_expected_other_entities_in_3x3": 2.2412109375,
+      "interpretation": "all-entity density upper context only; accepted REPRODUCE actors are a stricter subset"
+    },
+    {
+      "label": "subject-vm-sparse-40",
+      "entities": 40,
+      "grid_x": 64,
+      "grid_y": 64,
+      "neighborhood_cells": 9,
+      "uniform_random_expected_other_entities_in_3x3": 0.085693359375,
+      "interpretation": "all-entity density upper context only; accepted REPRODUCE actors are a stricter subset"
+    },
+    {
+      "label": "subject-vm-sparse-64",
+      "entities": 64,
+      "grid_x": 64,
+      "grid_y": 64,
+      "neighborhood_cells": 9,
+      "uniform_random_expected_other_entities_in_3x3": 0.138427734375,
+      "interpretation": "all-entity density upper context only; accepted REPRODUCE actors are a stricter subset"
+    }
+  ],
+  "current_boundary": {
+    "production_birth_default": "single-parent",
+    "explicit_two_parent_birth_abi": true,
+    "production_genetic_parentage_producer": false,
+    "legacy_lineage_id_valid_for_recombinant_ancestry_claim": false
+  },
+  "candidate_ranking": [
+    {
+      "id": "reciprocal-accepted-reproduce-local-pairing",
+      "decision": "ADMIT_FOR_OPPORTUNITY_AUDIT_BEFORE_RUNTIME_INTEGRATION",
+      "reason": "Pairs only actors already paying ordinary reproduction cost for their own accepted births; preserves birth count and per-request cost while opening horizontal allele composition without a free genetic donor or semantic mate selector."
+    },
+    {
+      "id": "passive-local-eligible-donor",
+      "decision": "HOLD",
+      "reason": "Raises supply but gives a non-acting donor genetic credit unless a new asymmetric cost/arbitration contract is invented; risks selection toward waiting to be sampled rather than emitting REPRODUCE."
+    },
+    {
+      "id": "explicit-mutual-mate-target-or-consent",
+      "decision": "HOLD_LATER",
+      "reason": "Adds a new coordination/action/target-selection problem before basic horizontal composition is qualified and may square the behavioral opportunity requirement."
+    },
+    {
+      "id": "social-relation-or-knowledge-selected-mate",
+      "decision": "HOLD_LATER",
+      "reason": "Would couple heredity to social/knowledge semantics and contaminate the separate structured-knowledge emergence line."
+    },
+    {
+      "id": "global-random-or-semantic-genetic-distance-mate",
+      "decision": "REJECT_FIRST_IMPLEMENTATION",
+      "reason": "Either removes physical locality or introduces designer similarity/fitness semantics directly into genetic exchange."
+    }
+  ],
+  "admitted_reciprocal_contract": {
+    "name": "role-neutral local reciprocal accepted-reproduction pairing",
+    "pairing_stage": "after ordinary reproduction eligibility and capacity acceptance, before genetic parentage materialization",
+    "physical_locality": "periodic 3x3 spatial-cell neighborhood (wrapped Chebyshev cell distance <= 1), reusing geometry but not policy.partner_samples or information detection",
+    "pair_members": "distinct accepted REPRODUCE actors only",
+    "one_to_one_per_tick": true,
+    "lineage_filter": false,
+    "genotype_similarity_filter": false,
+    "fitness_filter": false,
+    "query_goal_probe_filter": false,
+    "paired_birth_count_change": 0,
+    "paired_request_cost_change": 0,
+    "unpaired_birth_semantics": "remain ordinary single-parent births",
+    "pair_children": "each accepted request still produces its own child; paired requests share the same two genetic parents but child-specific recombination identity remains independent",
+    "selection_interpretation": "facultative local reciprocal recombination, not obligate sexual reproduction and not mate preference",
+    "runtime_integration_authorized_now": false
+  },
+  "cost_review": {
+    "ordinary_primary_energy_fertility_cost": "unchanged per accepted REPRODUCE request",
+    "new_second_parent_energy_cost": "none because the second genetic parent is itself an independently accepted REPRODUCE actor paying its own ordinary birth cost",
+    "new_second_parent_fertility_cost": "none beyond that actor's own existing 0.5 fertility debit",
+    "search_energy_cost": "not introduced for passive local encounter; no active search/radius capability is admitted",
+    "compute_cost": "world bookkeeping only in the first pairing planner; do not invent metabolic compute cost without a separate physical-compute contract",
+    "recombination_load": "retain E1 mechanical compatibility/nonviable load exactly; no retry-until-valid or semantic repair",
+    "warning": "If future active mate search, extended radius, preference or passive donors are admitted, their additional physical/resource costs require a separate mechanism review."
+  },
+  "abi_gap": {
+    "mixed_single_and_two_parent_births_required": true,
+    "current_v1_plan_supports_mixed_batch": false,
+    "required_future_change": "add backward-compatible mixed 1/2-parent parentage representation before natural pairing integration; do not force unpaired births into artificial two-parent pairs"
+  },
+  "ancestry_measurement": {
+    "legacy_lineage_id": "compatibility-only; forbidden as recombinant heredity/Selection estimator",
+    "immediate_parentage_sidecar": "sufficient for per-birth parent identity but not long-horizon ancestry after parent death",
+    "per_birth_genetic_credit": "clonal parent=1.0; recombinant parents=0.5 each",
+    "reciprocal_pair_credit_conservation": "two paired births give each of the two parents total expected genetic-parent credit 1.0, matching one clonal birth per actor",
+    "long_horizon_requirement": "use an observer/event lineage or tracked-founder ancestry coefficients; do not infer recombinant descent from legacy lineage_id"
+  },
+  "opportunity_gate": {
+    "required_before_runtime_pairing": true,
+    "next_action": "preregister ordinary-world local reciprocal accepted-REPRODUCE opportunity audit with recombination OFF",
+    "read_only_observation": "snapshot stable entity cell identities before each Simulation.step, then read last_birth_allocation accepted parent identities after the step",
+    "primary_metrics": [
+      "accepted_reproduction_actor_ticks",
+      "local_accepted_reproduction_pair_edges",
+      "pairable_accepted_actor_ticks",
+      "canonical_one_to_one_pair_count",
+      "pairable_fraction_of_accepted_births",
+      "ticks_with_at_least_one_pair",
+      "same_vs_different legacy-lineage pair counts as descriptive sidecar only"
+    ],
+    "interpretation": "If opportunity is negligible, do not widen mate radius or admit passive donors result-first; review population density/spatial scale/environment first, then active search only if independently justified."
+  },
+  "selection_and_knowledge_boundary": {
+    "selection_qualification": false,
+    "V7_authorized": false,
+    "knowledge_propagation_changed": false,
+    "source_recall_exact_match_changed": false
+  },
+  "canonical_sha256": "ccd83c3be9852da2d56dc2e8bc6131faa63883b17a3803a6424a4b1b21547809"
+}

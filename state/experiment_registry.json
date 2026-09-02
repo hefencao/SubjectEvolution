@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "INTEGRATE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_INTO_BIRTH_ABI",
+  "active_experiment_id": "REVIEW_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_ADMISSION",
   "next_experiment_ids": [
-    "REVIEW_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_ADMISSION"
+    "PREREGISTER_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT"
   ],
   "experiments": [
     {
@@ -27573,12 +27573,12 @@
     {
       "id": "REVIEW_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_ADMISSION",
       "type": "MECHANISM_ADMISSION_REVIEW",
-      "status": "PENDING_ZERO_SIM_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_REVIEW",
+      "status": "COMPLETE_ADMIT_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_FOR_OPPORTUNITY_AUDIT_RUNTIME_HOLD",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Before any natural two-parent runtime or ecology, determine the minimal role-neutral coparent acquisition contract, freeze non-free second-parent/recombination costs, audit ancestry-aware heredity/Selection measurement, and re-check the unassisted baseline/gradient so natural mating cannot become a hidden selector or free search operator.",
       "parent_experiment_id": "INTEGRATE_DEFAULT_OFF_TWO_PARENT_GENETIC_PARENTAGE_INTO_BIRTH_ABI",
-      "source_doc": "docs/迭代/v0.467_cross_parent_recombination_minimal_abi_probe_ancestry_source-first审查.md",
+      "source_doc": "docs/迭代/v0.470_natural_coparent_acquisition_cost_ancestry_gradient_source-first审查.md",
       "stop_conditions": [
         "Zero Simulation/world/fitness/Selection, zero Simulation.step calls, zero fresh supply and no shared-runtime changes in this review.",
         "Do not choose a coparent from query/source-recall/Goal/correct Action/fitness/probe labels, historical success or target lineage identity.",
@@ -27602,11 +27602,78 @@
         "natural_two_parent_reproduction_admitted": false,
         "selection_qualification": false,
         "V7_authorized": false,
-        "runtime_mechanism_admitted": false
+        "runtime_mechanism_admitted": false,
+        "reciprocal_pairing_candidate_admitted_for_opportunity_audit": true,
+        "runtime_pairing_integration_authorized": false,
+        "passive_local_donor_admitted": false,
+        "explicit_mate_target_admitted": false,
+        "social_or_knowledge_mate_selection_admitted": false,
+        "global_or_semantic_mate_selection_admitted": false,
+        "physical_locality": "periodic-3x3-cell-neighborhood",
+        "policy_partner_samples_used": false,
+        "information_partner_detection_used": false,
+        "pairing_stage": "after-ordinary-reproduction-eligibility-and-capacity-acceptance",
+        "one_to_one_pairing": true,
+        "paired_birth_count_change": 0,
+        "paired_request_cost_change": 0,
+        "unpaired_births_remain_single_parent": true,
+        "mixed_one_two_parent_abi_required": true,
+        "ancestry_aware_measurement_required": true,
+        "review_canonical_sha256": "ccd83c3be9852da2d56dc2e8bc6131faa63883b17a3803a6424a4b1b21547809"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-NATURAL-COPARENT-ACQUISITION-COST-ANCESTRY-GRADIENT-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation source-first review selected one-to-one local reciprocal pairing among already accepted REPRODUCE actors as the lowest-intervention natural coparent candidate, but admits it only to an ordinary-world opportunity audit. Passive donors, explicit/semantic/social/knowledge mate selection and global/extended-radius search remain HOLD. Runtime natural pairing is not admitted; mixed 1/2-parent Birth ABI and ancestry-aware measurement remain required before integration.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT"
+      ]
+    },
+    {
+      "id": "PREREGISTER_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_SOURCE_FIRST_LOCAL_RECIPROCAL_REPRODUCTION_OPPORTUNITY_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze a recombination-OFF ordinary-world observer contract that measures how often already accepted REPRODUCE actors have role-neutral local reciprocal pairing opportunities before any natural two-parent runtime integration.",
+      "parent_experiment_id": "REVIEW_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_ADMISSION",
+      "source_doc": "docs/迭代/v0.470_natural_coparent_acquisition_cost_ancestry_gradient_source-first审查.md",
+      "stop_conditions": [
+        "Do not change runtime heredity, Birth settlement, Action semantics, costs, population density, world geometry or mating radius in this preregistration.",
+        "No GeneticParentagePlan writes and no recombination during the opportunity audit; observe the ordinary single-parent world only.",
+        "Freeze source worlds/seeds/horizon and the local pairing algorithm before execution; do not select or replace worlds based on observed pair supply.",
+        "Use pre-step stable entity/cell snapshots and post-step accepted birth parent identities so locality is measured for actors that actually passed ordinary eligibility and capacity.",
+        "Pairing may use only periodic 3x3 physical-cell locality and role-neutral stateless tie breaking; no policy.partner_samples, sensor detection, social/knowledge state, lineage, genotype, fitness, query, Goal or probe labels.",
+        "Same/different legacy-lineage counts are descriptive only and cannot alter pairing.",
+        "If opportunity is low, do not widen radius, add passive/global donors or tune environment from the result; return to a separate environment/encounter review.",
+        "Selection/V7 and natural runtime pairing remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": "PENDING_PREREGISTRATION",
+        "simulation_step_calls": "PENDING_PREREGISTRATION",
+        "fresh_supply_runs": 0,
+        "runtime_changes": 0,
+        "recombination_enabled": false,
+        "genetic_parentage_writes": 0,
+        "physical_locality": "periodic-3x3-cell-neighborhood",
+        "observation_source": "pre-step-stable-cells-plus-post-step-accepted-parent-identities",
+        "primary_metrics": [
+          "accepted_reproduction_actor_ticks",
+          "local_accepted_reproduction_pair_edges",
+          "pairable_accepted_actor_ticks",
+          "canonical_one_to_one_pair_count",
+          "pairable_fraction_of_accepted_births",
+          "ticks_with_at_least_one_pair"
+        ],
+        "legacy_lineage_pair_counts_descriptive_only": true,
+        "selection_qualification": false,
+        "V7_authorized": false
       },
       "evidence_ids": [],
       "formal_evidence": false,
-      "result_summary": "Pending source-first review. E2 has removed the missing Birth/ancestry ABI seam, but natural simulation still has no second-parent producer and no dual-parent cost model.",
+      "result_summary": "Pending preregistration. No opportunity data have been executed or read.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

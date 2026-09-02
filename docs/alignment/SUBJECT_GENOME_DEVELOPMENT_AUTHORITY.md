@@ -214,7 +214,21 @@ newborn 必须从 genotype 重新形成 phenotype；不得把亲代运行时的�
 - parent pair交换必须保持遗传结果exact；
 - same-config fixed loci只是阶段性bridge，不资格化variable-length genome、gene duplication或evolvable linkage。
 
-工程仍按三层分开：default-off recombination kernel/compiler 已完成组件实现与 FULL；optional two-parent genetic parentage、即时 ancestry、checkpoint/clone 和 Birth ABI integration 也已完成 FULL；第三层 natural mate acquisition、双亲物理成本与 Selection 仍未准入。不得把三层合并成一个“有性繁殖实验”，也不得把 E2 的显式 donor sidecar 误写成自然配偶选择。
+工程仍按三层分开：default-off recombination kernel/compiler 已完成组件实现与 FULL；optional two-parent genetic parentage、即时 ancestry、checkpoint/clone 和 Birth ABI integration 也已完成 FULL；第三层 natural mate acquisition、双亲物理成本与 Selection 不得与前两层自动合并。不得把显式 donor sidecar 误写成自然配偶选择。
+
+### 10.1 natural genetic exchange 的首选桥接原则
+
+在 production 仍以 ordinary `REPRODUCE` Action、既有 energy/fertility eligibility 与 capacity arbitration 产生 birth 的前提下，第一版 natural horizontal genetic exchange 优先考虑**局部 reciprocal accepted-reproduction pairing**，而不是 passive donor 或新 mate-selection network：
+
+- 只允许同一 tick 已分别通过 ordinary reproduction eligibility 与 capacity acceptance 的 distinct actors进入 pair；
+- 物理 locality 复用现有 periodic spatial-cell 邻域几何，但不得把 `policy.partner_samples`、signal detection、social relation、knowledge、fitness、lineage 或 probe label变成 mating eligibility；
+- pairing 一对一；paired actors各自原本的 accepted birth都保留，各自原 ordinary reproduction debit也保持不变，pairing只改变 hereditary donor set；
+- unpaired accepted birth继续单亲，不得为了满足 two-parent ABI 强造 mate；
+- passive non-acting donor、active mate search、mate preference、扩大 mating radius与 semantic/genetic-distance matching均需另立机制/成本审查；
+- mixed single/two-parent batch representation 与 ancestry-aware observer必须先于 natural integration；legacy `lineage_id` 不能拥有 recombinant heredity/Selection claim；
+- 在 shared-runtime integration 前，必须先以 recombination OFF 的 ordinary-world observer量化真实 local reciprocal opportunity；若供给不足，优先审查 population density / spatial scale / encounter regime，而不是 result-first 放宽 locality。
+
+这一路径是**facultative local reciprocal recombination bridge**，不是 obligate sexual reproduction，也不是对 mate preference 的长期否定。它的目的只是先消除 single-parent search geometry，同时最大限度避免免费 genetic donor、designer assortative mating 与新增认知协调任务。
 
 ## 11. 当前治理状态
 

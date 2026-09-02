@@ -4842,6 +4842,18 @@
         "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW"
       ],
       "next_p0": "REVIEW_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_ADMISSION"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-NATURAL-COPARENT-ACQUISITION-COST-ANCESTRY-GRADIENT-REVIEW",
+      "experiment_id": "REVIEW_NATURAL_COPARENT_ACQUISITION_COST_ANCESTRY_GRADIENT_ADMISSION",
+      "status": "ADMIT_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_TO_OPPORTUNITY_AUDIT_RUNTIME_HOLD_PASSIVE_DONOR_HOLD",
+      "source_doc": "docs/迭代/v0.470_natural_coparent_acquisition_cost_ancestry_gradient_source-first审查.md",
+      "decision": "Accept role-neutral one-to-one reciprocal pairing among already accepted local REPRODUCE actors only as the next opportunity-audit candidate, not as a runtime mechanism. This preserves each actor's existing birth count and ordinary reproduction debit while opening a possible horizontal genetic exchange path without free passive donors or semantic mate selection. Keep passive donors, explicit mate targeting/consent, social/knowledge-selected mates, active/extended-radius search and global/genetic-distance/fitness mate selection HOLD. Before runtime integration, measure ordinary-world reciprocal opportunity with recombination OFF, add a mixed 1/2-parent Birth representation and ancestry-aware observer. If pair opportunity is negligible, review population density/spatial scale/encounter ecology before changing locality. Selection and V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-NATURAL-COPARENT-ACQUISITION-COST-ANCESTRY-GRADIENT-REVIEW",
+        "EVID-SUBJECT-HEREDITY-TWO-PARENT-BIRTH-ABI-INTEGRATION"
+      ],
+      "next_p0": "PREREGISTER_LOCAL_RECIPROCAL_ACCEPTED_REPRODUCTION_PAIRING_OPPORTUNITY_AUDIT"
     }
   ]
 }
