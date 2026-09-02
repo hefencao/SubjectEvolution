@@ -5173,6 +5173,29 @@
         "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW"
       ],
       "next_p0": "EXECUTE_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V1-EXECUTION-HALTED",
+      "experiment_id": "EXECUTE_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL",
+      "status": "EXECUTION_HALTED_MECHANICAL_ASSESSMENT_FORBIDDEN_FRESH_REPAIR_REQUIRED",
+      "source_doc": "docs/results/SUBJECT_HEREDITY_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_V1_EXECUTION_HALTED.md",
+      "decision": "Freeze the sole 410xxx execution as mechanical HALT: 16 started/16 partial/0 final/0 seed_result, no execution manifest, no assessor and zero Simulation.step calls. Do not resume/rerun/reassess/pool 410xxx. The failure is checkpoint incompatibility of the study custom resolver, not scientific evidence. Route only to zero-Simulation repair review.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V1-EXECUTION-HALTED"
+      ],
+      "next_p0": "REVIEW_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_CHECKPOINT_OBSERVER_REPAIR_AFTER_410_HALT"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-JOINT-REPRODUCTION-CHECKPOINT-OBSERVER-REPAIR-REVIEW",
+      "experiment_id": "REVIEW_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_CHECKPOINT_OBSERVER_REPAIR_AFTER_410_HALT",
+      "status": "ADMIT_STUDY_LOCAL_BUILTIN_RESOLVER_OBSERVER_REPAIR_HISTORICAL_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.493_joint_reproduction_descendant_ancestry_checkpoint_observer_repair_source-first审查.md",
+      "decision": "Keep shared checkpoint trust boundary and v0.491 causal design unchanged. Admit only a study-local ephemeral wrapper around the built-in deterministic resolver during scout steps, restoring the original bound method before each checkpoint. Before any new fresh seed selection, require historical/nonfresh mechanical checkpoint/observer/replay preflight. 410xxx remains retired; any future scientific panel requires new target/family/root/log identity.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V1-EXECUTION-HALTED",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-CHECKPOINT-OBSERVER-REPAIR-REVIEW"
+      ],
+      "next_p0": "REPAIR_AND_PREFLIGHT_CHECKPOINT_COMPATIBLE_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_RUNNER_V2"
     }
   ]
 }

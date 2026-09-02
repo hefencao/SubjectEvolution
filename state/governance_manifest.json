@@ -68,16 +68,16 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL",
-    "status": "COMPLETE_FRESH_410XXX_CHECKSUM_BOUND_JOINT_DESCENDANT_ANCESTRY_FITNESS_PREREGISTRATION_EXECUTION_NEXT",
-    "purpose": "Freeze the fresh 410xxx single-use joint reproduction descendant-ancestry causal target without executing any world.",
-    "next_p0": "EXECUTE_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL"
+    "id": "REVIEW_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_CHECKPOINT_OBSERVER_REPAIR_AFTER_410_HALT",
+    "status": "COMPLETE_CHECKPOINT_RESOLVER_IDENTITY_HALT_STUDY_LOCAL_REPAIR_ADMITTED",
+    "purpose": "Freeze the 410xxx mechanical halt and admit only a checkpoint-compatible study-local observer repair without interpreting partial science.",
+    "next_p0": "REPAIR_AND_PREFLIGHT_CHECKPOINT_COMPATIBLE_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_RUNNER_V2"
   },
-  "active_experiment_id": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL",
+  "active_experiment_id": "REVIEW_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_CHECKPOINT_OBSERVER_REPAIR_AFTER_410_HALT",
   "next_experiment_ids": [
-    "EXECUTE_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL"
+    "REPAIR_AND_PREFLIGHT_CHECKPOINT_COMPATIBLE_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_RUNNER_V2"
   ],
-  "active_iteration_source": "docs/迭代/v0.492_fresh_local_reciprocal_joint_reproduction_descendant_ancestry_fitness预注册.md",
+  "active_iteration_source": "docs/迭代/v0.493_joint_reproduction_descendant_ancestry_checkpoint_observer_repair_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0"
   ],

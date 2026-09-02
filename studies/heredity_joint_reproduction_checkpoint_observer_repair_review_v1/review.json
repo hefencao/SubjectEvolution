@@ -1,0 +1,139 @@
+{
+  "schema": "subjectevolution-joint-reproduction-checkpoint-observer-repair-review-v1",
+  "evidence_class": "SOURCE_FIRST_MECHANICAL_HALT_REPAIR_REVIEW",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_supply_runs": 0,
+  "partial_scientific_raw_interpreted": false,
+  "retired_target": {
+    "target_canonical_sha256": "80e212a194cf14dbdf84fe418293f4709667f9832d9c272f842e69a23054818c",
+    "target_file_sha256": "54012618cf9ff65e247352f5809907d1e93441b18010d69c26d78e00bff8d0eb",
+    "fresh_family": "410xxx",
+    "resume_rerun_reassessment_authorized": false
+  },
+  "halt_provenance": {
+    "halt_manifest_canonical_sha256": "6db9640c98df96aa08732a46363cf8238f22bfe2b7681519a9b26dca750dd6c8",
+    "halt_manifest_file_sha256": "53d723a9d4528ee6c39cfaf13ffe73db336c6e494085d226f4ec3d261428303f",
+    "formal_invocation_count": 1,
+    "started_seed_count": 16,
+    "started_seeds": [
+      410101,
+      410102,
+      410103,
+      410104,
+      410105,
+      410106,
+      410107,
+      410108,
+      410109,
+      410110,
+      410111,
+      410112,
+      410113,
+      410114,
+      410115,
+      410116
+    ],
+    "final_seed_count": 0,
+    "partial_seed_count": 16,
+    "seed_result_count": 0,
+    "assessment_exists": false,
+    "failure_stage": "initial rolling full-checkpoint save before first Simulation.step",
+    "common_failure_message": "full checkpoints currently support only the built-in deterministic CPU/GPU conflict resolvers",
+    "identical_failure_across_started_children": true,
+    "unique_child_stderr_sha256": [
+      "7fbb02677713fbde79d9be92f01a8c92ab4457596e9a3ceb6d14beea7f5ad7de"
+    ],
+    "scientific_verdict": "NONE_MECHANICAL_HALT_BEFORE_FIRST_WORLD_STEP"
+  },
+  "source_localization": {
+    "checkpointing_source_sha256": "6eed08141463c7bc451fe41f0aca126b75049152a06461e4e4b526327f07f72b",
+    "retired_runner_source_sha256": "28f16d15b80a5c1a23e351530e32ebc9b39b74e24863b38aff40968a22d2be0c",
+    "checkpoint_owner_rule": "save_full_checkpoint accepts only built-in DeterministicActionConflictResolver/GpuActionConflictResolver instances",
+    "retired_runner_violation": "common source injects study-local RecordingConflictResolver before its first rolling save_full_checkpoint",
+    "failure_is_shared_runtime_bug": false,
+    "failure_is_scientific_negative": false,
+    "failure_is_study_observer_checkpoint_compatibility_bug": true
+  },
+  "candidate_repairs": [
+    {
+      "id": "allow-scientific-safe-custom-resolver-in-checkpoint-owner",
+      "decision": "REJECT",
+      "reason": "Broadens the trusted checkpoint/replay boundary in shared runtime solely to accommodate one study observer; no production need or evidence justifies that trust expansion."
+    },
+    {
+      "id": "remove-rolling-checkpoint-or-branch-after-scout",
+      "decision": "REJECT",
+      "reason": "Breaks the v0.491 exact tick-start common-prehistory causal identity and can condition branches after treatment-relevant resolution."
+    },
+    {
+      "id": "reuse-post-capacity-prepare-birth-request-observer",
+      "decision": "REJECT",
+      "reason": "Would move exposure back behind independent capacity acceptance and reinstate the estimand error that v0.491 explicitly corrected."
+    },
+    {
+      "id": "built-in-resolver-with-ephemeral-study-recording-wrapper",
+      "decision": "ADMIT_STUDY_LOCAL_REPAIR",
+      "reason": "Simulation retains the built-in deterministic resolver object required by checkpointing; only its bound resolve call is temporarily wrapped during one scout step to record immutable snapshot/intents and ordinary candidate order, then restored before any checkpoint write."
+    }
+  ],
+  "admitted_repair_contract": {
+    "shared_runtime_change": false,
+    "science_contract_change": false,
+    "ecology_or_mate_semantic_change": false,
+    "simulation_conflict_resolver_object": "built-in DeterministicActionConflictResolver",
+    "observer_scope": "study-local context around scout Simulation.step only",
+    "observer_records": [
+      "immutable resolver snapshot",
+      "materialized intents",
+      "ordinary valid reproduction candidate order",
+      "prospective scratch joint plan"
+    ],
+    "scratch_plan_mutates_runtime": false,
+    "resolver_resolve_restored_before_save_full_checkpoint": true,
+    "rolling_tick_start_checkpoint_preserved": true,
+    "first_effective_joint_event_definition_preserved": true,
+    "branch_transaction_difference_preserved": true,
+    "ephemeral_wrapper_identity_probe": {
+      "before_builtin_identity": true,
+      "during_ephemeral_wrapper_builtin_identity": true,
+      "after_restore_builtin_identity": true,
+      "original_bound_method_restored": true,
+      "simulation_constructed": false,
+      "simulation_step_calls": 0
+    }
+  },
+  "required_repair_preflight_before_fresh_freeze": {
+    "historical_nonfresh_source_only": true,
+    "fresh_seed_selection_before_preflight": false,
+    "must_construct_simulation_with_builtin_resolver": true,
+    "must_save_initial_tick0_full_checkpoint": true,
+    "must_run_recording_observer_without_custom_resolver_identity": true,
+    "must_restore_resolver_before_each_checkpoint": true,
+    "must_verify_disabled_scout_replay_exact_on_shared_semantic_leaf_surface": true,
+    "must_verify_prospective_scratch_joint_plan_equals_enabled_landmark_plan": true,
+    "scientific_effect_assessment": false,
+    "purpose": "mechanical checkpoint/observer/replay plumbing only"
+  },
+  "fresh_replacement_boundary": {
+    "410xxx_permanently_retired": true,
+    "old_result_root_permanently_consumed": true,
+    "old_log_dir_permanently_consumed": true,
+    "new_target_required": true,
+    "new_fresh_family_required": true,
+    "new_result_root_required": true,
+    "new_log_dir_required": true,
+    "same_v0491_scientific_estimand_required": true,
+    "seed_selection_after_repair_preflight_only": true
+  },
+  "decision": {
+    "classification": "MECHANICAL_CHECKPOINT_RESOLVER_IDENTITY_HALT_STUDY_LOCAL_EPHEMERAL_BUILTIN_RESOLVER_OBSERVER_REPAIR_ADMITTED",
+    "admit_shared_runtime_change": false,
+    "admit_study_local_repair": true,
+    "scientific_result_from_410xxx": false,
+    "selection_qualification": false,
+    "V7_authorized": false,
+    "next_component": "REPAIR_AND_PREFLIGHT_CHECKPOINT_COMPATIBLE_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_RUNNER_V2"
+  },
+  "review_canonical_sha256": "4d015b657b733756a2e40ca774ff9ee5e86f051f3b494a4e5169ef848116ccff"
+}

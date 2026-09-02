@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL",
+  "active_experiment_id": "REVIEW_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_CHECKPOINT_OBSERVER_REPAIR_AFTER_410_HALT",
   "next_experiment_ids": [
-    "EXECUTE_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL"
+    "REPAIR_AND_PREFLIGHT_CHECKPOINT_COMPATIBLE_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_RUNNER_V2"
   ],
   "experiments": [
     {
@@ -30021,12 +30021,12 @@
     {
       "id": "EXECUTE_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL",
       "type": "MAINLINE_EXECUTION",
-      "status": "PENDING_SINGLE_USE_FRESH_410XXX_JOINT_DESCENDANT_ANCESTRY_FITNESS_EXECUTION",
+      "status": "HALTED_MECHANICAL_CHECKPOINT_RESOLVER_IDENTITY_ASSESSMENT_FORBIDDEN_FRESH_TARGET_REQUIRED",
       "evidence_class": "DEVELOPMENT_CAUSAL_PANEL",
       "new_mechanism": false,
       "purpose": "Execute the immutable v0.492 410xxx single-use paired-world panel exactly once, mechanically complete all 32 sources, then run the independent raw-only assessor without changing the frozen target or ecology.",
       "parent_experiment_id": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL",
-      "source_doc": "docs/迭代/v0.492_fresh_local_reciprocal_joint_reproduction_descendant_ancestry_fitness预注册.md",
+      "source_doc": "docs/results/SUBJECT_HEREDITY_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_V1_EXECUTION_HALTED.md",
       "stop_conditions": [
         "Use only target canonical 80e212a194cf14dbdf84fe418293f4709667f9832d9c272f842e69a23054818c.",
         "Use only seeds 410101..410132 and the frozen single-use result root.",
@@ -30036,7 +30036,7 @@
         "Selection/V7 remain HOLD regardless of development-grade outcome."
       ],
       "protocol": {
-        "execution_started": false,
+        "execution_started": true,
         "target_canonical_sha256": "80e212a194cf14dbdf84fe418293f4709667f9832d9c272f842e69a23054818c",
         "target_file_sha256": "54012618cf9ff65e247352f5809907d1e93441b18010d69c26d78e00bff8d0eb",
         "fresh_seed_family": "410xxx",
@@ -30086,13 +30086,127 @@
         "automatic_rerun_after_failure": false,
         "independent_raw_only_assessment": true,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "formal_invocation_count": 1,
+        "started_seed_count": 16,
+        "started_seeds": [
+          410101,
+          410102,
+          410103,
+          410104,
+          410105,
+          410106,
+          410107,
+          410108,
+          410109,
+          410110,
+          410111,
+          410112,
+          410113,
+          410114,
+          410115,
+          410116
+        ],
+        "final_seed_count": 0,
+        "partial_seed_count": 16,
+        "seed_result_count": 0,
+        "execution_manifest_exists": false,
+        "assessment_exists": false,
+        "scientific_verdict": "NONE_EXECUTION_HALTED_BEFORE_FIRST_WORLD_STEP",
+        "410xxx_retired": true,
+        "resume_rerun_reassessment_authorized": false,
+        "halt_manifest_canonical_sha256": "6db9640c98df96aa08732a46363cf8238f22bfe2b7681519a9b26dca750dd6c8",
+        "halt_manifest_file_sha256": "53d723a9d4528ee6c39cfaf13ffe73db336c6e494085d226f4ec3d261428303f"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-PREREGISTRATION",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V1-EXECUTION-HALTED"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Single-use 410xxx execution halted mechanically before the first Simulation.step: 16 started children (410101..410116), 0 final, 16 partial, 0 seed_result, no execution manifest and no assessment. All child stderr are byte-identical and fail because the study injected a custom RecordingConflictResolver while full checkpoints intentionally accept only built-in deterministic resolvers. No scientific raw was interpreted; 410xxx/target/root are retired.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_CHECKPOINT_OBSERVER_REPAIR_AFTER_410_HALT"
+      ]
+    },
+    {
+      "id": "REVIEW_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_CHECKPOINT_OBSERVER_REPAIR_AFTER_410_HALT",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "COMPLETE_CHECKPOINT_RESOLVER_IDENTITY_HALT_STUDY_LOCAL_REPAIR_ADMITTED",
+      "evidence_class": "SOURCE_FIRST_MECHANICAL_HALT_REPAIR_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Localize the consumed 410xxx mechanical halt and compare checkpoint-compatible observer repairs without Simulation/world execution or partial scientific raw interpretation.",
+      "parent_experiment_id": "EXECUTE_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL",
+      "source_doc": "docs/迭代/v0.493_joint_reproduction_descendant_ancestry_checkpoint_observer_repair_source-first审查.md",
+      "stop_conditions": [
+        "Zero Simulation/world steps and no partial scientific raw interpretation.",
+        "Preserve 410xxx partials and prohibit resume/rerun/reassessment.",
+        "Do not widen shared checkpoint trust solely for study instrumentation.",
+        "Preserve v0.491 pre-capacity first-effective-event estimand and rolling tick-start branch identity.",
+        "Require historical/nonfresh mechanical preflight before any new fresh seed selection.",
+        "Selection/V7 HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
+        "halt_manifest_canonical_sha256": "6db9640c98df96aa08732a46363cf8238f22bfe2b7681519a9b26dca750dd6c8",
+        "halt_manifest_file_sha256": "53d723a9d4528ee6c39cfaf13ffe73db336c6e494085d226f4ec3d261428303f",
+        "review_path": "studies/heredity_joint_reproduction_checkpoint_observer_repair_review_v1/review.json",
+        "review_canonical_sha256": "4d015b657b733756a2e40ca774ff9ee5e86f051f3b494a4e5169ef848116ccff",
+        "review_file_sha256": "bca2aab16ea2c2cc4ea8f0d2c1939cead10d2565f2d5cda76d11a65a065f4d16",
+        "admitted_repair": "built-in resolver object with ephemeral study-local bound resolve wrapper",
+        "shared_runtime_change": false,
+        "science_contract_change": false,
+        "410xxx_retired": true,
+        "historical_nonfresh_preflight_required": true,
+        "fresh_seed_selection_before_preflight": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-PREREGISTRATION"
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V1-EXECUTION-HALTED",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-CHECKPOINT-OBSERVER-REPAIR-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Registered execution only. No 410xxx world has been executed and the formal result root does not yet exist.",
+      "result_summary": "Zero-Simulation review localizes the halt to study observer/checkpoint compatibility and admits only a study-local ephemeral wrapper around the built-in deterministic resolver. Shared runtime trust expansion, removing rolling checkpoint and post-capacity observer reuse are rejected. Historical/nonfresh mechanical preflight is mandatory before any new fresh target.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REPAIR_AND_PREFLIGHT_CHECKPOINT_COMPATIBLE_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_RUNNER_V2"
+      ]
+    },
+    {
+      "id": "REPAIR_AND_PREFLIGHT_CHECKPOINT_COMPATIBLE_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_RUNNER_V2",
+      "type": "MAINLINE_REPAIR_PREFLIGHT",
+      "status": "PENDING_STUDY_LOCAL_BUILTIN_RESOLVER_OBSERVER_REPAIR_AND_HISTORICAL_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Create a v2 study-local runner that preserves built-in resolver identity and prove checkpoint/observer/replay plumbing on a historical nonfresh source before any new fresh seed selection or target freeze.",
+      "parent_experiment_id": "REVIEW_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_CHECKPOINT_OBSERVER_REPAIR_AFTER_410_HALT",
+      "source_doc": "docs/迭代/v0.493_joint_reproduction_descendant_ancestry_checkpoint_observer_repair_source-first审查.md",
+      "stop_conditions": [
+        "Do not modify shared runtime/science/ecology.",
+        "Do not run or assess 410xxx.",
+        "Do not select a new fresh family before mechanical preflight passes.",
+        "Preflight uses historical/nonfresh identity only and performs no scientific effect assessment.",
+        "Checkpoint writes occur only with restored built-in resolver bound method.",
+        "Selection/V7 HOLD."
+      ],
+      "protocol": {
+        "shared_runtime_change": false,
+        "fresh_seed_selection_allowed": false,
+        "historical_nonfresh_preflight_required": true,
+        "new_target_freeze_allowed": false,
+        "410xxx_reuse": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V1-EXECUTION-HALTED",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-CHECKPOINT-OBSERVER-REPAIR-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Registered repair/preflight only; no new runner target or fresh identity has been frozen yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

@@ -13393,6 +13393,104 @@
         "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-TRANSACTION-ENGINEERING"
       ],
       "claim_boundary": "Preregistration evidence only: it freezes fresh source identities, causal branch/ancestry estimand, budget, stop rules and single-use execution identity. It contains zero scientific world execution and cannot establish a fitness effect, Selection leverage, V7, ecology adequacy, mate preference/search or a recombination-specific subeffect."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V1-EXECUTION-HALTED",
+      "experiment_id": "EXECUTE_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL",
+      "evidence_class": "DEVELOPMENT_EXECUTION_HALTED_MECHANICAL",
+      "status": "HALTED_MECHANICAL_CHECKPOINT_RESOLVER_IDENTITY_ASSESSMENT_FORBIDDEN",
+      "source_doc": "docs/results/SUBJECT_HEREDITY_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_V1_EXECUTION_HALTED.md",
+      "simulation_runs": 16,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "formal_invocation_count": 1,
+        "target_canonical_sha256": "80e212a194cf14dbdf84fe418293f4709667f9832d9c272f842e69a23054818c",
+        "fresh_family": "410xxx",
+        "started_seeds": [
+          410101,
+          410102,
+          410103,
+          410104,
+          410105,
+          410106,
+          410107,
+          410108,
+          410109,
+          410110,
+          410111,
+          410112,
+          410113,
+          410114,
+          410115,
+          410116
+        ],
+        "started_seed_count": 16,
+        "final_seed_count": 0,
+        "partial_seed_count": 16,
+        "seed_result_count": 0,
+        "execution_manifest_exists": false,
+        "assessment_exists": false,
+        "failure_stage": "initial rolling full-checkpoint save before first Simulation.step",
+        "common_failure": "full checkpoints currently support only the built-in deterministic CPU/GPU conflict resolvers",
+        "identical_child_stderr": true,
+        "child_stderr_sha256": "7fbb02677713fbde79d9be92f01a8c92ab4457596e9a3ceb6d14beea7f5ad7de",
+        "halt_manifest_canonical_sha256": "6db9640c98df96aa08732a46363cf8238f22bfe2b7681519a9b26dca750dd6c8",
+        "halt_manifest_file_sha256": "53d723a9d4528ee6c39cfaf13ffe73db336c6e494085d226f4ec3d261428303f",
+        "scientific_verdict": "NONE",
+        "410xxx_retired": true,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "artifacts": [
+        "docs/results/SUBJECT_HEREDITY_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_V1_EXECUTION_HALTED.md",
+        "/home/unkloser/projects/SubjectEvolution-results/heredity_joint_reproduction_descendant_ancestry_fitness_v1/halt_manifest.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-PREREGISTRATION"
+      ],
+      "claim_boundary": "Mechanical halt provenance only. No partial scientific raw interpretation, no joint effect/fitness/Selection verdict, and no resume/rerun/reassessment of 410xxx.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_joint_reproduction_descendant_ancestry_fitness_v1",
+      "report_sha256": "53d723a9d4528ee6c39cfaf13ffe73db336c6e494085d226f4ec3d261428303f"
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-CHECKPOINT-OBSERVER-REPAIR-REVIEW",
+      "experiment_id": "REVIEW_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_CHECKPOINT_OBSERVER_REPAIR_AFTER_410_HALT",
+      "evidence_class": "SOURCE_FIRST_MECHANICAL_HALT_REPAIR_REVIEW",
+      "status": "STUDY_LOCAL_EPHEMERAL_BUILTIN_RESOLVER_OBSERVER_REPAIR_ADMITTED",
+      "source_doc": "docs/迭代/v0.493_joint_reproduction_descendant_ancestry_checkpoint_observer_repair_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "4d015b657b733756a2e40ca774ff9ee5e86f051f3b494a4e5169ef848116ccff",
+        "review_file_sha256": "bca2aab16ea2c2cc4ea8f0d2c1939cead10d2565f2d5cda76d11a65a065f4d16",
+        "failure_is_shared_runtime_bug": false,
+        "failure_is_scientific_negative": false,
+        "admit_shared_runtime_change": false,
+        "admit_study_local_repair": true,
+        "repair": "built-in DeterministicActionConflictResolver with ephemeral bound resolve wrapper during scout step",
+        "rolling_checkpoint_preserved": true,
+        "pre_capacity_estimand_preserved": true,
+        "historical_nonfresh_preflight_required": true,
+        "fresh_seed_selection_before_preflight": false,
+        "410xxx_retired": true,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "REPAIR_AND_PREFLIGHT_CHECKPOINT_COMPATIBLE_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_RUNNER_V2"
+      },
+      "artifacts": [
+        "docs/迭代/v0.493_joint_reproduction_descendant_ancestry_checkpoint_observer_repair_source-first审查.md",
+        "studies/heredity_joint_reproduction_checkpoint_observer_repair_review_v1/README.md",
+        "studies/heredity_joint_reproduction_checkpoint_observer_repair_review_v1/run_review.py",
+        "studies/heredity_joint_reproduction_checkpoint_observer_repair_review_v1/review.json",
+        "studies/heredity_joint_reproduction_checkpoint_observer_repair_review_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V1-EXECUTION-HALTED",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-PREREGISTRATION"
+      ],
+      "claim_boundary": "Zero-Simulation apparatus repair review only. It does not produce a scientific effect result or authorize shared runtime/ecology changes, fresh execution, Selection or V7."
     }
   ]
 }
