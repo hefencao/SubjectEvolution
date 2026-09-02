@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2",
+  "active_experiment_id": "REVIEW_LOCAL_RECIPROCAL_RECOMBINATION_TREATMENT_EXPRESSION_DESCENDANT_LEVERAGE_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_LOCAL_RECIPROCAL_RECOMBINATION_TREATMENT_EXPRESSION_DESCENDANT_LEVERAGE_SOURCE_FIRST"
+    "REVIEW_HERITABLE_DIVERSITY_GENERATION_AND_LOCAL_MIXING_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -28715,12 +28715,12 @@
     {
       "id": "REVIEW_LOCAL_RECIPROCAL_RECOMBINATION_TREATMENT_EXPRESSION_DESCENDANT_LEVERAGE_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIM_EXISTING_RAW_TREATMENT_EXPRESSION_DESCENDANT_LEVERAGE_REVIEW",
+      "status": "COMPLETE_LOCAL_RECIPROCAL_HERITABLE_TREATMENT_CONTRAST_STARVED_DESCENDANT_LEVERAGE_UNRESOLVED_DIVERSITY_MIXING_REVIEW_NEXT",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Using only the accepted v2 source and existing formal raw artifacts, distinguish whether the non-qualified positive ancestry effect is primarily limited by landmark recombination treatment expression or by ordinary descendant survival/reproduction leverage before admitting any new experiment or mechanism change.",
       "parent_experiment_id": "EXECUTE_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL_V2",
-      "source_doc": "docs/results/SUBJECT_HEREDITY_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_V2.md",
+      "source_doc": "docs/迭代/v0.481_local_reciprocal_treatment_expression_descendant_leverage_source-first审查.md",
       "stop_conditions": [
         "Run zero new Simulation/world steps and do not rerun any 406xxx source.",
         "Preserve the v2 result classification exactly: support adequate, positive descendant-ancestry effect not qualified, no general negative-effect claim.",
@@ -28740,13 +28740,67 @@
         "new_scientific_execution_authorized": false,
         "runtime_change_authorized": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "review_path": "studies/heredity_reciprocal_treatment_descendant_leverage_review_v1/review.json",
+        "review_canonical_sha256": "13d5d5856bbffc55a4cc3ec8f855e522431a91801ce428910ed202ab9d1d14a4",
+        "review_file_sha256": "a69779f6d7b26aab8760eb3263d29cbbbc4ebb5393e1c4f459f153c6cbe2b46c",
+        "body_parent_diff_loci_total": 18,
+        "body_parent_diff_loci_per_pair_min": 1,
+        "body_parent_diff_loci_per_pair_max": 3,
+        "all_body_parent_differences_strategy_only": true,
+        "body_recombinant_changed_loci_across_16_children_min": 15,
+        "body_recombinant_changed_loci_across_16_children_max": 21,
+        "subject_vm_parent_structural_diff_total": 0,
+        "subject_vm_child_structural_diff_nonzero_assignment_count": 0,
+        "same_legacy_lineage_descriptive_count": 8,
+        "founder_attributed_post_landmark_birth_source_count": 3,
+        "primary_bottleneck": "LOCAL_HERITABLE_TREATMENT_CONTRAST_STARVED",
+        "descendant_leverage_identifiable": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-V2-RESULT",
+        "EVID-SUBJECT-HEREDITY-RECIPROCAL-TREATMENT-DESCENDANT-LEVERAGE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation frozen-raw review identifies upstream heritable-treatment starvation: exposed BODY parents differ at only 1-3/136 loci, all strategy-only; SubjectVM heritable parent structures and scratch recombinant newborn structures are exact-identical. Descendant reproduction occurs in 3/8 exposed sources, so downstream leverage is not universally absent but is not identifiable before treatment contrast. No result-first rescue is admitted.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_HERITABLE_DIVERSITY_GENERATION_AND_LOCAL_MIXING_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_HERITABLE_DIVERSITY_GENERATION_AND_LOCAL_MIXING_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIM_HERITABLE_DIVERSITY_GENERATION_LOCAL_MIXING_REVIEW",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Compare endogenous heritable variation generation, cross-branch local mixing/dispersal, and genome/development ownership as general causes of reciprocal treatment-contrast starvation before admitting any new exchange/mutation/ecology mechanism or another fitness panel.",
+      "parent_experiment_id": "REVIEW_LOCAL_RECIPROCAL_RECOMBINATION_TREATMENT_EXPRESSION_DESCENDANT_LEVERAGE_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.481_local_reciprocal_treatment_expression_descendant_leverage_source-first审查.md",
+      "stop_conditions": [
+        "Run zero new Simulation/world steps and do not rerun or reassess 406xxx.",
+        "Treat direct BODY/SubjectVM heritable-difference measurements as primary; legacy lineage is descriptive only.",
+        "Audit existing endogenous mutation/development sources before proposing higher mutation rates.",
+        "Audit local spatial mixing/dispersal and cross-heritable-branch opportunity before proposing larger radius/density/global donors.",
+        "Compare genome/development ownership constraints that may freeze structural variation at founder/config level.",
+        "Do not add lineage/genetic-distance mate preference, active search, passive donor, dispersal, mutation or ecology changes without independent mechanism/cost admission.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
+        "runtime_changes": 0,
+        "existing_raw_and_source_only": true,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-RECIPROCAL-TREATMENT-DESCENDANT-LEVERAGE-REVIEW",
         "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-V2-RESULT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation source-first review; no new world execution is authorized by the v2 result.",
+      "result_summary": "Pending source-first diversity-generation/local-mixing review; no mechanism choice is admitted yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

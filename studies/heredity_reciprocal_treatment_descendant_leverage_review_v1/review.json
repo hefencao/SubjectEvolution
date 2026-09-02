@@ -1,0 +1,593 @@
+{
+  "schema": "subjectevolution-reciprocal-treatment-descendant-leverage-source-review-v1",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_sources_executed": 0,
+  "result_root_writes": 0,
+  "source_audit": {
+    "src/se/runtime/reproduction_pairing.py": {
+      "sha256": "39cba65a0be1998979b74062b765be8f89ee52695d77363c365e73f255f538b0",
+      "required_token_count": 2,
+      "missing_tokens": []
+    },
+    "src/se/runtime/state.py": {
+      "sha256": "23ff0c1e3b689760923a413f9c3f5b5d181a0f327b449b8b55f8097422756898",
+      "required_token_count": 3,
+      "missing_tokens": []
+    },
+    "src/se/subject_vm/storage.py": {
+      "sha256": "1f7d720e3f319febe3b643beb89eb690386dff55aa8f8dc8ee0f583b8d4f8dda",
+      "required_token_count": 2,
+      "missing_tokens": []
+    },
+    "src/se/subject_vm/runtime.py": {
+      "sha256": "159d6c5813fdcbb40327d2e5d72fc6820f263a0a8a2014ad0f29f669552d2777",
+      "required_token_count": 2,
+      "missing_tokens": []
+    },
+    "src/se/subject_vm/lifecycle.py": {
+      "sha256": "4482abf3864ce7656363f44610bae6dcb34fdb9e18d00dc84dfcd3c6ea29872f",
+      "required_token_count": 2,
+      "missing_tokens": []
+    },
+    "src/se/evolution/recombination.py": {
+      "sha256": "4f532a212a2c8218536497bfe478f63400e46982dd90e01cb14e854012ba444c",
+      "required_token_count": 3,
+      "missing_tokens": []
+    }
+  },
+  "frozen_result_identity": {
+    "target_file_sha256": "4307f5788308897ba68eedd9311823f181b2a14caf4765a37397d9c300146a06",
+    "execution_file_sha256": "b4d5c277a6bf548fefaaa5e2082864dfcd5eb944e91168a675782a53c6151a4e",
+    "assessment_file_sha256": "9addb3c0c925e628f9f2504f5986b8951390fa810865fc0c0fffc78a7269816b",
+    "artifact_manifest_file_sha256": "97e6f86ec4465909ab1d27f5686fc8fece536f8c2d4967bb6aebb2a9e9683436",
+    "result_summary_file_sha256": "0b3a51902538dc60b9c2d2a4f65719f7ac8b6016a50783eefb260a83a7a3ae1b",
+    "assessment_canonical_sha256": "307faa8cb9cf7697eed7af7517261615c3fbc23c791da863d17d66843496b55c",
+    "summary_canonical_sha256": "f57b3d852e4beaddbcd8be58f911fba7a9295219f40968c996f0f92a21f856ed"
+  },
+  "frozen_result_facts": {
+    "source_count": 32,
+    "common_exposure_source_count": 8,
+    "minimum_common_exposure_sources": 8,
+    "positive_primary_delta_source_count": 0,
+    "required_positive_primary_delta_source_count": 6,
+    "primary_delta_median": 0.0,
+    "status": "COMMON_EXPOSURE_SUPPORTED_POSITIVE_DESCENDANT_ANCESTRY_EFFECT_NOT_QUALIFIED"
+  },
+  "per_exposed_source": [
+    {
+      "seed": 406102,
+      "checkpoint_sha256": "71be56077837c8dfbb57977f5d4882194ccd88ed848997bd057df5502e7e012b",
+      "first_opportunity_tick": 70,
+      "same_legacy_lineage_descriptive": true,
+      "parent_generations": [
+        0,
+        1
+      ],
+      "body": {
+        "parent_diff_locus_count": 2,
+        "parent_diff_fraction": 0.014705882352941176,
+        "parent_mean_abs_diff": 0.0002139537245966494,
+        "parent_max_abs_diff": 0.018532097339630127,
+        "all_parent_differences_are_strategy": true,
+        "different_coordinates": [
+          {
+            "locus": 54,
+            "strategy_locus": true,
+            "action_index": 2,
+            "feature_index": 14,
+            "abs_parent_delta": 0.010565608739852905
+          },
+          {
+            "locus": 119,
+            "strategy_locus": true,
+            "action_index": 6,
+            "feature_index": 15,
+            "abs_parent_delta": 0.018532097339630127
+          }
+        ],
+        "children": [
+          {
+            "child_entity_id": 59,
+            "different_loci_from_a": 0,
+            "different_loci_from_b": 2
+          },
+          {
+            "child_entity_id": 61,
+            "different_loci_from_a": 0,
+            "different_loci_from_b": 2
+          }
+        ],
+        "changed_loci_total_min_over_physical_request_order": 2,
+        "changed_loci_total_max_over_physical_request_order": 2
+      },
+      "subject_vm_parent_structural_diff_count": 0,
+      "subject_vm_parent_structural_width": 608,
+      "subject_vm_child_structural_diff_if_physical_order_ab": 0,
+      "subject_vm_child_structural_diff_if_physical_order_ba": 0,
+      "primary_delta": 0.0,
+      "secondary_mediation_delta": 0.0,
+      "disabled_founder_attributed_birth_mass": 0.0,
+      "enabled_founder_attributed_birth_mass": 0.0,
+      "disabled_subsequent_two_parent_birth_count": 0,
+      "enabled_subsequent_two_parent_birth_count": 0
+    },
+    {
+      "seed": 406112,
+      "checkpoint_sha256": "a610adb326c8d9e380f8bbd46b6defa29b76b51d3ba9b80960ed9195004518f3",
+      "first_opportunity_tick": 82,
+      "same_legacy_lineage_descriptive": true,
+      "parent_generations": [
+        1,
+        1
+      ],
+      "body": {
+        "parent_diff_locus_count": 2,
+        "parent_diff_fraction": 0.014705882352941176,
+        "parent_mean_abs_diff": 0.00045296637108549476,
+        "parent_max_abs_diff": 0.05478966236114502,
+        "all_parent_differences_are_strategy": true,
+        "different_coordinates": [
+          {
+            "locus": 19,
+            "strategy_locus": true,
+            "action_index": 0,
+            "feature_index": 11,
+            "abs_parent_delta": 0.05478966236114502
+          },
+          {
+            "locus": 30,
+            "strategy_locus": true,
+            "action_index": 1,
+            "feature_index": 6,
+            "abs_parent_delta": 0.006813764572143555
+          }
+        ],
+        "children": [
+          {
+            "child_entity_id": 50,
+            "different_loci_from_a": 2,
+            "different_loci_from_b": 0
+          },
+          {
+            "child_entity_id": 51,
+            "different_loci_from_a": 2,
+            "different_loci_from_b": 0
+          }
+        ],
+        "changed_loci_total_min_over_physical_request_order": 2,
+        "changed_loci_total_max_over_physical_request_order": 2
+      },
+      "subject_vm_parent_structural_diff_count": 0,
+      "subject_vm_parent_structural_width": 608,
+      "subject_vm_child_structural_diff_if_physical_order_ab": 0,
+      "subject_vm_child_structural_diff_if_physical_order_ba": 0,
+      "primary_delta": 0.0,
+      "secondary_mediation_delta": 0.0,
+      "disabled_founder_attributed_birth_mass": 0.0,
+      "enabled_founder_attributed_birth_mass": 0.0,
+      "disabled_subsequent_two_parent_birth_count": 0,
+      "enabled_subsequent_two_parent_birth_count": 0
+    },
+    {
+      "seed": 406114,
+      "checkpoint_sha256": "3900b4f5e5a5c104af055a51fee190a12baac6c2cae4c2095842121ddd29d6f1",
+      "first_opportunity_tick": 119,
+      "same_legacy_lineage_descriptive": true,
+      "parent_generations": [
+        1,
+        1
+      ],
+      "body": {
+        "parent_diff_locus_count": 3,
+        "parent_diff_fraction": 0.022058823529411766,
+        "parent_mean_abs_diff": 0.0016090208664536476,
+        "parent_max_abs_diff": 0.1368102878332138,
+        "all_parent_differences_are_strategy": true,
+        "different_coordinates": [
+          {
+            "locus": 39,
+            "strategy_locus": true,
+            "action_index": 1,
+            "feature_index": 15,
+            "abs_parent_delta": 0.002664513885974884
+          },
+          {
+            "locus": 42,
+            "strategy_locus": true,
+            "action_index": 2,
+            "feature_index": 2,
+            "abs_parent_delta": 0.07935202121734619
+          },
+          {
+            "locus": 83,
+            "strategy_locus": true,
+            "action_index": 4,
+            "feature_index": 11,
+            "abs_parent_delta": 0.1368102878332138
+          }
+        ],
+        "children": [
+          {
+            "child_entity_id": 59,
+            "different_loci_from_a": 1,
+            "different_loci_from_b": 2
+          },
+          {
+            "child_entity_id": 60,
+            "different_loci_from_a": 1,
+            "different_loci_from_b": 2
+          }
+        ],
+        "changed_loci_total_min_over_physical_request_order": 3,
+        "changed_loci_total_max_over_physical_request_order": 3
+      },
+      "subject_vm_parent_structural_diff_count": 0,
+      "subject_vm_parent_structural_width": 608,
+      "subject_vm_child_structural_diff_if_physical_order_ab": 0,
+      "subject_vm_child_structural_diff_if_physical_order_ba": 0,
+      "primary_delta": 0.0,
+      "secondary_mediation_delta": 0.0,
+      "disabled_founder_attributed_birth_mass": 0.5,
+      "enabled_founder_attributed_birth_mass": 0.5,
+      "disabled_subsequent_two_parent_birth_count": 0,
+      "enabled_subsequent_two_parent_birth_count": 0
+    },
+    {
+      "seed": 406116,
+      "checkpoint_sha256": "1a6a2ed8824fc54da06acfdc50018b5c9634c901e27ca60bf7d87cd33a6ae6b0",
+      "first_opportunity_tick": 39,
+      "same_legacy_lineage_descriptive": true,
+      "parent_generations": [
+        0,
+        1
+      ],
+      "body": {
+        "parent_diff_locus_count": 3,
+        "parent_diff_fraction": 0.022058823529411766,
+        "parent_mean_abs_diff": 0.0013007797533646226,
+        "parent_max_abs_diff": 0.09745058417320251,
+        "all_parent_differences_are_strategy": true,
+        "different_coordinates": [
+          {
+            "locus": 43,
+            "strategy_locus": true,
+            "action_index": 2,
+            "feature_index": 3,
+            "abs_parent_delta": 0.03198324888944626
+          },
+          {
+            "locus": 68,
+            "strategy_locus": true,
+            "action_index": 3,
+            "feature_index": 12,
+            "abs_parent_delta": 0.04747220501303673
+          },
+          {
+            "locus": 102,
+            "strategy_locus": true,
+            "action_index": 5,
+            "feature_index": 14,
+            "abs_parent_delta": 0.09745058417320251
+          }
+        ],
+        "children": [
+          {
+            "child_entity_id": 33,
+            "different_loci_from_a": 3,
+            "different_loci_from_b": 0
+          },
+          {
+            "child_entity_id": 34,
+            "different_loci_from_a": 2,
+            "different_loci_from_b": 1
+          }
+        ],
+        "changed_loci_total_min_over_physical_request_order": 2,
+        "changed_loci_total_max_over_physical_request_order": 4
+      },
+      "subject_vm_parent_structural_diff_count": 0,
+      "subject_vm_parent_structural_width": 608,
+      "subject_vm_child_structural_diff_if_physical_order_ab": 0,
+      "subject_vm_child_structural_diff_if_physical_order_ba": 0,
+      "primary_delta": 0.0,
+      "secondary_mediation_delta": 0.0,
+      "disabled_founder_attributed_birth_mass": 3.5,
+      "enabled_founder_attributed_birth_mass": 3.5,
+      "disabled_subsequent_two_parent_birth_count": 0,
+      "enabled_subsequent_two_parent_birth_count": 0
+    },
+    {
+      "seed": 406117,
+      "checkpoint_sha256": "ff5314da325a2abb3223ae1acdb80b0014649f366c95d174b40562fe331e97ab",
+      "first_opportunity_tick": 123,
+      "same_legacy_lineage_descriptive": true,
+      "parent_generations": [
+        0,
+        1
+      ],
+      "body": {
+        "parent_diff_locus_count": 2,
+        "parent_diff_fraction": 0.014705882352941176,
+        "parent_mean_abs_diff": 0.0010923900408670306,
+        "parent_max_abs_diff": 0.0960594117641449,
+        "all_parent_differences_are_strategy": true,
+        "different_coordinates": [
+          {
+            "locus": 64,
+            "strategy_locus": true,
+            "action_index": 3,
+            "feature_index": 8,
+            "abs_parent_delta": 0.0960594117641449
+          },
+          {
+            "locus": 134,
+            "strategy_locus": true,
+            "action_index": 7,
+            "feature_index": 14,
+            "abs_parent_delta": 0.052505627274513245
+          }
+        ],
+        "children": [
+          {
+            "child_entity_id": 59,
+            "different_loci_from_a": 2,
+            "different_loci_from_b": 0
+          },
+          {
+            "child_entity_id": 60,
+            "different_loci_from_a": 2,
+            "different_loci_from_b": 0
+          }
+        ],
+        "changed_loci_total_min_over_physical_request_order": 2,
+        "changed_loci_total_max_over_physical_request_order": 2
+      },
+      "subject_vm_parent_structural_diff_count": 0,
+      "subject_vm_parent_structural_width": 608,
+      "subject_vm_child_structural_diff_if_physical_order_ab": 0,
+      "subject_vm_child_structural_diff_if_physical_order_ba": 0,
+      "primary_delta": -0.5,
+      "secondary_mediation_delta": 0.0,
+      "disabled_founder_attributed_birth_mass": 0.0,
+      "enabled_founder_attributed_birth_mass": 0.0,
+      "disabled_subsequent_two_parent_birth_count": 0,
+      "enabled_subsequent_two_parent_birth_count": 2
+    },
+    {
+      "seed": 406121,
+      "checkpoint_sha256": "1a59343fcf12a5df73614890b61d29cb2b2b517e7a82b1e22819dcb0f76be7cc",
+      "first_opportunity_tick": 57,
+      "same_legacy_lineage_descriptive": true,
+      "parent_generations": [
+        0,
+        1
+      ],
+      "body": {
+        "parent_diff_locus_count": 2,
+        "parent_diff_fraction": 0.014705882352941176,
+        "parent_mean_abs_diff": 0.0007427344680763781,
+        "parent_max_abs_diff": 0.08312834054231644,
+        "all_parent_differences_are_strategy": true,
+        "different_coordinates": [
+          {
+            "locus": 53,
+            "strategy_locus": true,
+            "action_index": 2,
+            "feature_index": 13,
+            "abs_parent_delta": 0.08312834054231644
+          },
+          {
+            "locus": 131,
+            "strategy_locus": true,
+            "action_index": 7,
+            "feature_index": 11,
+            "abs_parent_delta": 0.0178835466504097
+          }
+        ],
+        "children": [
+          {
+            "child_entity_id": 41,
+            "different_loci_from_a": 0,
+            "different_loci_from_b": 2
+          },
+          {
+            "child_entity_id": 42,
+            "different_loci_from_a": 1,
+            "different_loci_from_b": 1
+          }
+        ],
+        "changed_loci_total_min_over_physical_request_order": 1,
+        "changed_loci_total_max_over_physical_request_order": 3
+      },
+      "subject_vm_parent_structural_diff_count": 0,
+      "subject_vm_parent_structural_width": 608,
+      "subject_vm_child_structural_diff_if_physical_order_ab": 0,
+      "subject_vm_child_structural_diff_if_physical_order_ba": 0,
+      "primary_delta": 0.0,
+      "secondary_mediation_delta": 0.0,
+      "disabled_founder_attributed_birth_mass": 1.0,
+      "enabled_founder_attributed_birth_mass": 1.0,
+      "disabled_subsequent_two_parent_birth_count": 0,
+      "enabled_subsequent_two_parent_birth_count": 0
+    },
+    {
+      "seed": 406122,
+      "checkpoint_sha256": "69cde211925ab91194631d841625350bbfc879f73632878fbee6674348f14969",
+      "first_opportunity_tick": 80,
+      "same_legacy_lineage_descriptive": true,
+      "parent_generations": [
+        0,
+        1
+      ],
+      "body": {
+        "parent_diff_locus_count": 1,
+        "parent_diff_fraction": 0.007352941176470588,
+        "parent_mean_abs_diff": 9.403645526617765e-05,
+        "parent_max_abs_diff": 0.012788957916200161,
+        "all_parent_differences_are_strategy": true,
+        "different_coordinates": [
+          {
+            "locus": 83,
+            "strategy_locus": true,
+            "action_index": 4,
+            "feature_index": 11,
+            "abs_parent_delta": 0.012788957916200161
+          }
+        ],
+        "children": [
+          {
+            "child_entity_id": 55,
+            "different_loci_from_a": 0,
+            "different_loci_from_b": 1
+          },
+          {
+            "child_entity_id": 56,
+            "different_loci_from_a": 0,
+            "different_loci_from_b": 1
+          }
+        ],
+        "changed_loci_total_min_over_physical_request_order": 1,
+        "changed_loci_total_max_over_physical_request_order": 1
+      },
+      "subject_vm_parent_structural_diff_count": 0,
+      "subject_vm_parent_structural_width": 608,
+      "subject_vm_child_structural_diff_if_physical_order_ab": 0,
+      "subject_vm_child_structural_diff_if_physical_order_ba": 0,
+      "primary_delta": 0.0,
+      "secondary_mediation_delta": 0.0,
+      "disabled_founder_attributed_birth_mass": 0.0,
+      "enabled_founder_attributed_birth_mass": 0.0,
+      "disabled_subsequent_two_parent_birth_count": 0,
+      "enabled_subsequent_two_parent_birth_count": 0
+    },
+    {
+      "seed": 406123,
+      "checkpoint_sha256": "f82389b59b2ea172c619ba8cdcb1154f604d5cea93fe2e3614e49bb9020d97fc",
+      "first_opportunity_tick": 99,
+      "same_legacy_lineage_descriptive": true,
+      "parent_generations": [
+        0,
+        1
+      ],
+      "body": {
+        "parent_diff_locus_count": 3,
+        "parent_diff_fraction": 0.022058823529411766,
+        "parent_mean_abs_diff": 0.0016192584298551083,
+        "parent_max_abs_diff": 0.11245644092559814,
+        "all_parent_differences_are_strategy": true,
+        "different_coordinates": [
+          {
+            "locus": 55,
+            "strategy_locus": true,
+            "action_index": 2,
+            "feature_index": 15,
+            "abs_parent_delta": 0.08463776111602783
+          },
+          {
+            "locus": 61,
+            "strategy_locus": true,
+            "action_index": 3,
+            "feature_index": 5,
+            "abs_parent_delta": 0.11245644092559814
+          },
+          {
+            "locus": 70,
+            "strategy_locus": true,
+            "action_index": 3,
+            "feature_index": 14,
+            "abs_parent_delta": 0.023124948143959045
+          }
+        ],
+        "children": [
+          {
+            "child_entity_id": 55,
+            "different_loci_from_a": 1,
+            "different_loci_from_b": 2
+          },
+          {
+            "child_entity_id": 56,
+            "different_loci_from_a": 2,
+            "different_loci_from_b": 1
+          }
+        ],
+        "changed_loci_total_min_over_physical_request_order": 2,
+        "changed_loci_total_max_over_physical_request_order": 4
+      },
+      "subject_vm_parent_structural_diff_count": 0,
+      "subject_vm_parent_structural_width": 608,
+      "subject_vm_child_structural_diff_if_physical_order_ab": 0,
+      "subject_vm_child_structural_diff_if_physical_order_ba": 0,
+      "primary_delta": 0.0,
+      "secondary_mediation_delta": 0.0,
+      "disabled_founder_attributed_birth_mass": 0.0,
+      "enabled_founder_attributed_birth_mass": 0.0,
+      "disabled_subsequent_two_parent_birth_count": 0,
+      "enabled_subsequent_two_parent_birth_count": 0
+    }
+  ],
+  "aggregate_treatment_expression": {
+    "exposed_source_count": 8,
+    "same_legacy_lineage_descriptive_count": 8,
+    "body_parent_genome_width": 136,
+    "body_parent_diff_loci_total": 18,
+    "body_parent_diff_loci_per_pair_min": 1,
+    "body_parent_diff_loci_per_pair_max": 3,
+    "all_body_parent_differences_strategy_only": true,
+    "body_recombinant_changed_loci_across_16_children_min": 15,
+    "body_recombinant_changed_loci_across_16_children_max": 21,
+    "subject_vm_structural_width_per_parent": 608,
+    "subject_vm_parent_structural_diff_total": 0,
+    "subject_vm_child_structural_diff_nonzero_assignment_count": 0,
+    "reproduction_capacity_functional_physiology_parent_diff_count": 0
+  },
+  "aggregate_descendant_leverage": {
+    "sources_with_founder_attributed_post_landmark_birth_mass": 3,
+    "sources_without_founder_attributed_post_landmark_birth_mass": 5,
+    "sources_with_nonzero_secondary_mediation_delta": 0,
+    "enabled_sources_with_later_two_parent_births": 1,
+    "positive_primary_delta_sources": 0,
+    "zero_primary_delta_sources": 7,
+    "negative_primary_delta_sources": 1,
+    "exposure_tick_median": 81.0
+  },
+  "explanation_comparison": [
+    {
+      "id": "pair-opportunity-absent",
+      "decision": "REJECT_AS_PRIMARY",
+      "reason": "Eight common-prehistory sources reached the preregistered support floor, so absolute pair absence is not the explanation for the null direction."
+    },
+    {
+      "id": "followup-too-short-or-founder-never-reproduces",
+      "decision": "REJECT_AS_SOLE_EXPLANATION",
+      "reason": "Exposure tick median is early (81), and three exposed sources have founder-attributed post-landmark births, yet enabled-minus-disabled mediation remains exact zero."
+    },
+    {
+      "id": "descendant-selection-leverage-insufficient",
+      "decision": "NOT_IDENTIFIABLE_YET",
+      "reason": "The panel contains real descendant reproduction in some sources, but the upstream heritable treatment contrast is almost absent, so downstream selection leverage cannot be cleanly separated from treatment starvation."
+    },
+    {
+      "id": "local-heritable-treatment-contrast-starved",
+      "decision": "PRIMARY_SUPPORTED_BOTTLENECK",
+      "reason": "All exposed pairs are same legacy-lineage descriptively; BODY parents differ at only 1-3/136 loci and all differences are strategy-only; SubjectVM heritable structures are exact-identical and recombinant child structures are exact-identical to ordinary inheritance under either possible physical request order."
+    }
+  ],
+  "decision": {
+    "classification": "LOCAL_RECIPROCAL_HERITABLE_TREATMENT_CONTRAST_STARVED_DESCENDANT_LEVERAGE_UNRESOLVED",
+    "positive_recombination_effect_qualified": false,
+    "general_negative_recombination_effect_claim": false,
+    "selection_qualification": false,
+    "V7_authorized": false,
+    "rerun_406_panel": false,
+    "increase_pairing_radius_now": false,
+    "increase_population_density_now": false,
+    "global_or_passive_donor_now": false,
+    "increase_mutation_rate_now": false,
+    "mate_preference_now": false,
+    "next_component": "REVIEW_HERITABLE_DIVERSITY_GENERATION_AND_LOCAL_MIXING_SOURCE_FIRST",
+    "next_component_type": "SOURCE_FIRST_REVIEW",
+    "next_question": "Determine whether the project should create more endogenous heritable variation, create more cross-lineage/local genetic mixing, or alter spatial/developmental ownership before running another reciprocal-recombination fitness panel."
+  },
+  "canonical_sha256": "13d5d5856bbffc55a4cc3ec8f855e522431a91801ce428910ed202ab9d1d14a4"
+}

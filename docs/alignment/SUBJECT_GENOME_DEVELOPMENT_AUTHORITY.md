@@ -245,9 +245,15 @@ frozen ordinary-world opportunity audit 已排除 primary reciprocal supply 的�
 
 首个 exposure tick 上所有 recombinant request-row newborns 构成两臂同一 landmark cohort；长期 genetic contribution 由 study-local birth-event ancestry credit 递推，而不是 legacy `lineage_id` 或 physical-parent successful-parent 统计。primary 是固定 follow-up 终点的 living genetic ancestry mass / landmark founder。供给不足与 effect direction 必须分别判定；固定 panel 不允许 unexposed seed replacement、run-until-k、window extension 或 environment/locality/donor rescue。任何 development-grade positive heredity effect 也只进入独立 Selection review，不自动资格化 Selection/V7。
 
+### 10.5 first activation 后的 heritable-contrast requirement
+
+首次 checksum-bound reciprocal ancestry/fitness activation 已证明 common local pair opportunity 可以达到预注册 support floor，但没有资格化 positive descendant-ancestry direction。后续 frozen-raw source review 又把 null direction 分解到更上游：exposed parent 的 BODY genotype 只含极少 strategy-locus variation，而两亲 SubjectVM heritable structural arrays 在 observed pairs 中 exact identical；scratch recombinant inheritance 也没有制造 SubjectVM structural child contrast。
+
+因此 natural genetic exchange 的下一 prerequisite 不再是“再证明 pair 非零”，而是 **pair 内必须存在可交换、可遗传、可表达的 variation，并且不同 heritable branches 要能在不引入 designer mate semantics 的条件下自然混合**。同一 legacy lineage 只可作描述，不能直接升级成 kin-avoidance eligibility。提高 mutation、扩大 locality/density、global/passive donor、active search、offspring dispersal或 genetic-distance preference 都属于不同机制/成本域，必须 source-first 比较后独立准入。Selection effect 在 treatment contrast 足够前不可由 null ancestry panel单独识别。
+
 ## 11. 当前治理状态
 
-- Genome / developmental ownership：整体仍为 **ARCHITECTURE HYPOTHESIS / NOT IMPLEMENTED**；其中 same-config fixed-locus two-parent recombination bridge、sparse mixed single-parent/two-parent Birth ABI、即时 parentage与bounded birth-event ancestry已完成default-off shared-runtime FULL。frozen ordinary-world audit观察到primary local reciprocal opportunity非零但supply scale只作sparse描述；default-off post-resolver/pre-allocation reciprocal producer现为**engineering FULL validated / canonical production仍 disabled**；首次 scientific activation 的 common-prehistory landmark estimand 已通过 source-first review，但只能由独立 frozen preregistration/后续 execution 单元启用，因此默认production仍是single-parent；
+- Genome / developmental ownership：整体仍为 **ARCHITECTURE HYPOTHESIS / NOT IMPLEMENTED**；其中 same-config fixed-locus two-parent recombination bridge、sparse mixed single-parent/two-parent Birth ABI、即时 parentage与bounded birth-event ancestry已完成default-off shared-runtime FULL。frozen ordinary-world audit观察到primary local reciprocal opportunity非零但supply scale只作sparse描述；default-off post-resolver/pre-allocation reciprocal producer现为**engineering FULL validated / canonical production仍 disabled**；首次 checksum-bound scientific activation 已完成：common exposure support 达门但 positive descendant-ancestry direction未资格；后续 frozen-raw review 定位到 pair 内 heritable contrast 极低，所以下一步转向 diversity generation / local mixing source-first review，默认production仍是single-parent；
 - birth-time latent ownership：只进入长期 graph architecture 对齐，**尚未 mechanism-admitted**；
 - fully dynamic lifetime ownership：在 graph alignment 中保留完整长期设计，**当前明确不实现**；
 - Selection 的近期 scientific next action 只由 active machine state 与 fresh evidence 决定；本架构文件不能替代实验准入、结果或下一实验决策。

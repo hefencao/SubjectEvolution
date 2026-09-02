@@ -12361,6 +12361,54 @@
       "artifact_manifest_file_sha256": "97e6f86ec4465909ab1d27f5686fc8fece536f8c2d4967bb6aebb2a9e9683436",
       "result_summary_sha256": "f57b3d852e4beaddbcd8be58f911fba7a9295219f40968c996f0f92a21f856ed",
       "result_summary_file_sha256": "0b3a51902538dc60b9c2d2a4f65719f7ac8b6016a50783eefb260a83a7a3ae1b"
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-RECIPROCAL-TREATMENT-DESCENDANT-LEVERAGE-REVIEW",
+      "experiment_id": "REVIEW_LOCAL_RECIPROCAL_RECOMBINATION_TREATMENT_EXPRESSION_DESCENDANT_LEVERAGE_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "LOCAL_HERITABLE_TREATMENT_CONTRAST_STARVED_DESCENDANT_LEVERAGE_UNRESOLVED",
+      "source_doc": "docs/迭代/v0.481_local_reciprocal_treatment_expression_descendant_leverage_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "13d5d5856bbffc55a4cc3ec8f855e522431a91801ce428910ed202ab9d1d14a4",
+        "review_file_sha256": "a69779f6d7b26aab8760eb3263d29cbbbc4ebb5393e1c4f459f153c6cbe2b46c",
+        "common_exposure_source_count": 8,
+        "same_legacy_lineage_descriptive_count": 8,
+        "body_parent_genome_width": 136,
+        "body_parent_diff_loci_total": 18,
+        "body_parent_diff_loci_per_pair_min": 1,
+        "body_parent_diff_loci_per_pair_max": 3,
+        "all_body_parent_differences_strategy_only": true,
+        "reproduction_capacity_functional_physiology_parent_diff_count": 0,
+        "body_recombinant_changed_loci_across_16_children_min": 15,
+        "body_recombinant_changed_loci_across_16_children_max": 21,
+        "subject_vm_structural_width_per_parent": 496,
+        "subject_vm_parent_structural_diff_total": 0,
+        "subject_vm_child_structural_diff_nonzero_assignment_count": 0,
+        "founder_attributed_post_landmark_birth_source_count": 3,
+        "secondary_mediation_nonzero_source_count": 0,
+        "primary_classification": "LOCAL_RECIPROCAL_HERITABLE_TREATMENT_CONTRAST_STARVED_DESCENDANT_LEVERAGE_UNRESOLVED",
+        "descendant_leverage_identifiable": false,
+        "rerun_406_panel": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "REVIEW_HERITABLE_DIVERSITY_GENERATION_AND_LOCAL_MIXING_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.481_local_reciprocal_treatment_expression_descendant_leverage_source-first审查.md",
+        "studies/heredity_reciprocal_treatment_descendant_leverage_review_v1/README.md",
+        "studies/heredity_reciprocal_treatment_descendant_leverage_review_v1/run_review.py",
+        "studies/heredity_reciprocal_treatment_descendant_leverage_review_v1/review.json",
+        "studies/heredity_reciprocal_treatment_descendant_leverage_review_v1/test_contract.py",
+        "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-V2-RESULT",
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-PRODUCER-ENGINEERING"
+      ],
+      "claim_boundary": "Zero-Simulation existing-raw/source review. It identifies very low heritable treatment contrast in observed local reciprocal pairs and leaves descendant selection leverage unresolved. It does not establish a general negative recombination effect, authorize rerun/ecology/radius/mutation/donor/mate changes, qualify Selection/V7, or alter knowledge propagation."
     }
   ]
 }

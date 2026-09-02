@@ -4991,6 +4991,18 @@
         "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-V2-PREREGISTRATION"
       ],
       "next_p0": "REVIEW_LOCAL_RECIPROCAL_RECOMBINATION_TREATMENT_EXPRESSION_DESCENDANT_LEVERAGE_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-RECIPROCAL-TREATMENT-DESCENDANT-LEVERAGE-REVIEW",
+      "experiment_id": "REVIEW_LOCAL_RECIPROCAL_RECOMBINATION_TREATMENT_EXPRESSION_DESCENDANT_LEVERAGE_SOURCE_FIRST",
+      "status": "ACCEPT_HERITABLE_TREATMENT_CONTRAST_STARVATION_DIVERSITY_MIXING_REVIEW_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.481_local_reciprocal_treatment_expression_descendant_leverage_source-first审查.md",
+      "decision": "Accept upstream heritable-treatment contrast starvation as the strongest supported explanation of the non-qualified reciprocal ancestry direction. Pair opportunity is not absent and some founders reproduce, but exposed BODY parents differ at only 1-3/136 loci, all strategy-only, while SubjectVM heritable structures and scratch recombinant newborn structures are exact-identical. Do not infer descendant selection weakness from a nearly-null treatment, and do not rescue the result by rerunning 406xxx or changing horizon/radius/density/mutation/donor/mate preference. Next compare endogenous diversity generation, local cross-branch mixing/dispersal and genome/development ownership source-first before choosing any mechanism. Selection/V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-RECIPROCAL-TREATMENT-DESCENDANT-LEVERAGE-REVIEW",
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-V2-RESULT"
+      ],
+      "next_p0": "REVIEW_HERITABLE_DIVERSITY_GENERATION_AND_LOCAL_MIXING_SOURCE_FIRST"
     }
   ]
 }
