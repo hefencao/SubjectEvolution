@@ -4878,6 +4878,19 @@
         "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-PREREGISTRATION"
       ],
       "next_p0": "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_SUPPLY_SCALE_MIXED_PARENTAGE_ANCESTRY_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-RECIPROCAL-SUPPLY-MIXED-PARENTAGE-ANCESTRY-REVIEW",
+      "experiment_id": "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_SUPPLY_SCALE_MIXED_PARENTAGE_ANCESTRY_SOURCE_FIRST",
+      "status": "ADMIT_SPARSE_MIXED_PARENTAGE_AND_BOUNDED_BIRTH_ANCESTRY_EVENT_ENGINEERING_NATURAL_PAIRING_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.472_local_reciprocal_supply_mixed_parentage_ancestry_source-first审查.md",
+      "decision": "Accept the v0.471 primary NONZERO classification exactly as preregistered and treat its observed rarity only as descriptive scale. Do not invent a pair-frequency sufficiency threshold or result-first widen locality/change ecology. Admit one generic prerequisite engineering slice: replace the all-or-none two-parent sidecar semantics with a sparse request-indexed override that leaves unpaired accepted births exact single-parent, and add a pure per-birth ancestry event materializer from committed BirthAllocationPlan plus registered child subject IDs. Reject zero/sentinel parents, Python object-list ABI, reinterpretation of legacy lineage_id and a resident unbounded ancestry DAG. The engineering component must remain default-off and must not add a natural mate producer; Selection and V7 stay HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-RECIPROCAL-SUPPLY-MIXED-PARENTAGE-ANCESTRY-REVIEW",
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT",
+        "EVID-SUBJECT-HEREDITY-TWO-PARENT-BIRTH-ABI-INTEGRATION"
+      ],
+      "next_p0": "ENGINEER_SPARSE_MIXED_GENETIC_PARENTAGE_BIRTH_ABI_AND_ANCESTRY_EVENT"
     }
   ]
 }

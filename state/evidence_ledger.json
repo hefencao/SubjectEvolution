@@ -11749,6 +11749,54 @@
         "EVID-SUBJECT-HEREDITY-NATURAL-COPARENT-ACQUISITION-COST-ANCESTRY-GRADIENT-REVIEW"
       ],
       "claim_boundary": "Frozen development ordinary-world opportunity evidence only. It establishes that the preregistered primary natural context has nonzero local reciprocal accepted-REPRODUCE opportunity and records its sparse observed scale. No posthoc adequacy threshold is introduced. It does not establish recombination benefit, fitness, stable selection supply, environment adequacy, natural runtime pairing, Selection, V7, Goal or knowledge propagation."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-RECIPROCAL-SUPPLY-MIXED-PARENTAGE-ANCESTRY-REVIEW",
+      "experiment_id": "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_SUPPLY_SCALE_MIXED_PARENTAGE_ANCESTRY_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "SPARSE_MIXED_PARENTAGE_AND_BIRTH_ANCESTRY_EVENT_ENGINEERING_ADMITTED_RUNTIME_PAIRING_HOLD",
+      "source_doc": "docs/迭代/v0.472_local_reciprocal_supply_mixed_parentage_ancestry_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_schema": "subjectevolution-reciprocal-supply-mixed-parentage-ancestry-review-v1",
+        "review_canonical_sha256": "1bb271f7cdfd93655cf6b684e99e666c91277789b59b78db8c66ef9606e6beaf",
+        "review_file_sha256": "f86c5aa8c05e8a06af7276a21b3b609cf0893beba1dd5a94a947e535702ccd84",
+        "primary_classification": "PRIMARY_NONZERO_LOCAL_RECIPROCAL_OPPORTUNITY",
+        "primary_pairable_actor_ticks": 4,
+        "primary_accepted_actor_ticks": 358,
+        "primary_pair_ticks": 2,
+        "primary_total_ticks": 2048,
+        "primary_positive_seeds": 1,
+        "primary_seed_count": 8,
+        "posthoc_adequacy_threshold": false,
+        "current_v1_mixed_batch_supported": false,
+        "sparse_request_indexed_two_parent_override_admitted": true,
+        "zero_or_sentinel_second_parent_rejected": true,
+        "unpaired_birth_remains_single_parent": true,
+        "committed_birth_event_ancestry_admitted": true,
+        "resident_full_ancestry_dag_rejected_first_implementation": true,
+        "legacy_lineage_sufficient_for_recombinant_ancestry": false,
+        "natural_pairing_producer_admitted": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_engineering": "ENGINEER_SPARSE_MIXED_GENETIC_PARENTAGE_BIRTH_ABI_AND_ANCESTRY_EVENT"
+      },
+      "artifacts": [
+        "docs/迭代/v0.472_local_reciprocal_supply_mixed_parentage_ancestry_source-first审查.md",
+        "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
+        "studies/heredity_reciprocal_supply_parentage_ancestry_review_v1/README.md",
+        "studies/heredity_reciprocal_supply_parentage_ancestry_review_v1/run_review.py",
+        "studies/heredity_reciprocal_supply_parentage_ancestry_review_v1/review.json",
+        "studies/heredity_reciprocal_supply_parentage_ancestry_review_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT",
+        "EVID-SUBJECT-HEREDITY-NATURAL-COPARENT-ACQUISITION-COST-ANCESTRY-GRADIENT-REVIEW",
+        "EVID-SUBJECT-HEREDITY-TWO-PARENT-BIRTH-ABI-INTEGRATION"
+      ],
+      "claim_boundary": "Zero-Simulation source/design admission only. It accepts a generic sparse mixed-parentage ABI extension and bounded birth-event ancestry materializer as prerequisites. It does not establish natural runtime pairing, sufficient pair supply, environment adequacy, recombination fitness benefit, ancestry-aware Selection, V7, knowledge propagation or Goal capability."
     }
   ]
 }
