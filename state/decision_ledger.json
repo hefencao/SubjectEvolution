@@ -5076,6 +5076,18 @@
         "EVID-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-PREREGISTRATION"
       ],
       "next_p0": "REVIEW_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_RESULT"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-TRANSPORT-FUNNEL-CAPACITY-COOCCURRENCE-REVIEW",
+      "experiment_id": "REVIEW_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_RESULT",
+      "status": "ACCEPT_BINDING_GLOBAL_CAPACITY_POST_ACCEPTANCE_PAIR_COOCCURRENCE_BOTTLENECK_OBSERVER_PREREG_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.486_spatial_transport_funnel_result_capacity_cooccurrence_source-first审查.md",
+      "decision": "Accept binding global reproduction capacity plus post-acceptance local pairing as the strongest current co-occurrence bottleneck. Frozen progress raw shows 246,233/247,945 proposals capacity-rejected, zero resource/other rejections, and accepted births exactly equal available slots; only 221/32,768 ticks have >=2 accepted actors. Do not overclaim direct actor-level attribution because 408 did not record rejected candidate identities for cross-contact endpoints. Do not tune population, reproduction propensity, pair-aware arbitration, reservation/queue, one-child two-parent semantics, mutation/dispersal/ecology/search/preference/ownership. Next only preregister an unchanged-baseline endpoint-level acceptance co-occurrence funnel. Selection/V7 HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-TRANSPORT-FUNNEL-CAPACITY-COOCCURRENCE-REVIEW",
+        "EVID-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-RESULT"
+      ],
+      "next_p0": "PREREGISTER_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_AUDIT"
     }
   ]
 }

@@ -1,0 +1,265 @@
+{
+  "schema": "subjectevolution-heredity-transport-funnel-result-review-v1",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_sources_executed": 0,
+  "result_root_writes": 0,
+  "frozen_identity": {
+    "result_summary_file_sha256": "e486f753d407f9dead3dacf4ca2257ccfadc31c8d1b684c36f2a78c7fb4602d8",
+    "result_summary_canonical_sha256": "e30d974c9bfebca91704b0118c466ffa77342862bbcd5e9bdea745126bd6b7a6",
+    "assessment_canonical_sha256": "fee884828b70ac37686e285e46d368863b359f8d98f2a5958f48d7d863938c95",
+    "execution_file_sha256": "6a38e1b3822fb77f0bc861ac0c8c79a9263f3e196c0264972b444b1f7136f52f",
+    "raw_seed_record_sha256": {
+      "408101": "4173a0b2fdcbbc15eb4ff4cf1ecc084961515a850b387fb40ae6a704ddde625c",
+      "408102": "06ea2e0bd52abdb451d41d89915e24e5fb7ab1fe0100b6af95f71d21523e7a6a",
+      "408103": "86522d659a80ff8ef8105b9082c9078ff1e4d3446601c96125b34055cc63baef",
+      "408104": "6a0b0b42f2e81e87796ba6f8b7cb546cc707c3e06b1be626c41a8ae206b71dd7",
+      "408105": "a0791dca7f7d1828d738c62524f713f33b3af91fa52af11d3a21d5dee946d9b2",
+      "408106": "1a9a3e93f61b40e960e3cc156d217bf50c82c3a0773dad646219ec361c4badd3",
+      "408107": "ebb041e3625202235b2cd4f4cda726f601a09c3d54d49f42f0285b17820d31dd",
+      "408108": "6685636d8e6435baee6ebb41a66c73e906596e7400e888e8ffa684ac9cd0a291",
+      "408109": "f25f9cbc6da19694f55da004b5468ec273ab7aed46941ac9089c2a387cf246d3",
+      "408110": "b1d2228f1ae3cc667902c23898973a87b372d3bb4d529c5a5f1078ec35e8ad7e",
+      "408111": "d6b667d47410da39ad75c1639aa2d4547a2fba11914805f92995f6eb849d54f3",
+      "408112": "54b1a5ae624e2cf6feb3f249647f1759afd7fad6e2cd80c09eb8a16f3ce336c1",
+      "408113": "1dc3253085c2a5009b10fb2343f39e9d5328dbc7268da5554634e3000b9b8718",
+      "408114": "c7d1abd7748d994328a21e75d48b39ea811678750d8728a8bf2f381aaf2c20ad",
+      "408115": "6a3bcab52cf90886d190a712d32107895e647942dc7504cf3ea4cbabbf1bb695",
+      "408116": "dbdae9581fd384435cdb4d524383eae76d777e7b36ee5bd23d2f760c08e5d8e7",
+      "408117": "91551b02462f8b4cca67bd9410061eea87aa4302549a656a5fb0504f53478e54",
+      "408118": "9ce650bb7345edcde6debc03a68c79a6f6e0f0c7bbddb37cd9cb1ef539859b8f",
+      "408119": "bb7276b738d9f71dfe34a19215408a15a35efd282d67a9802abd6b45d763d564",
+      "408120": "8976ba9f7d1135bdf913a4947a48beb0276c1f62f6cb9f8f7462ede2af80a0f4",
+      "408121": "7baaf0b79f9490786cc02f32b5011909b7c292b67f4c87aa1fa1b2520224140a",
+      "408122": "2682a253366070b60fa799c14bfef328a0d43fc7fb308417a9d407468a90ffdf",
+      "408123": "b469e6b8a2e709bb1e8f896c0b52e2475013feaadd0dab462851643bd61635b8",
+      "408124": "d358f78e56fe411437c7a7610e928e11a3f738c1f6ea214b209b6dbde1157dd7",
+      "408125": "e32b25b9f1e08e853199702efa2de0c4c9b77325b79a73d06fd5f877c06c81e2",
+      "408126": "a4b6a1878c83026be35a13ecd5599aa9644069de8dd3833d78c7a234d73494a4",
+      "408127": "840f97021ce8c45f109760f053569ea77737fae676ca4aadaef474bcc67badbc",
+      "408128": "af37b292afa84d0a5d59b2829df6788da213fadc865f3ef2e49cd110d16827cf",
+      "408129": "6581499f9f4c6ad63c7220977b6c0f51a1d6295597e916e05089f751ca30bd62",
+      "408130": "82f37c04d0a4cf4025438a73a960174fc2acc6139fee111af881ac864d2effc9",
+      "408131": "41c9227e4600018c42e8c833a2bfdbe99ac37d35b1f565cb22bb949be57958f8",
+      "408132": "f4662a89992ed6d0adc55b2ed827cbdc03ad3d90f0b5f7eeff34abd495c8202b"
+    },
+    "evolution_progress_file_sha256": {
+      "408101": "af30617a8470bc50c1dd85264267b9cff2d414188c26b04200cc86fb2f705183",
+      "408102": "e9df876370c79b3a1363bf53887e632570bc820b50646ede780792db5745d8f6",
+      "408103": "d9827e60165522ba1cbc87f503e66fec428ee5d94d9a2cc92a94db39ffb13ae7",
+      "408104": "daf0b22f6c34f5068628b028af7d1f95d2bb380b9f4bd7a2d2c5f2f6e5f5c3c9",
+      "408105": "7cccf3340251b4328bb103e798319754bc05f2fc5cf28aca5b8ef83fd6dd843c",
+      "408106": "9f194593b87ec3393b97cbde667959037518ca2645c98eb1ac3154be9a7defdd",
+      "408107": "da3b709f3bf35f5d16b4e7abdeed9840da995f4691d031c5828bfd4883fde7ac",
+      "408108": "c033b3c51c901f0a2a5b09b315cc50de292d8dd7bf77f7f79f1e8901236adbd4",
+      "408109": "b377f149da5012743c6c87b0594964b9c62678810aac74b00ab36c281732d58e",
+      "408110": "24517bc4dbd0689888af9bdae790c55ac722d00d687863a91431e6883564a054",
+      "408111": "ab5cbdaa400969f12d750ec02ace3a206f482797b7e48600a03bda759c6c03d0",
+      "408112": "f2e4fd8e66f73fb56aa500cd10e15f6dd382c59253dddad215ed694ebd5a7e30",
+      "408113": "d121e1b975cdca2763f8060f6cfe8eb441412c0dd4ead66073858f5325a746bb",
+      "408114": "196ba782eb24d54615d651ba3999d41b36973a746336aa27dee637afd8f785e8",
+      "408115": "a3108a550efbcb7464554d0d509bc9c8b9aa9fb7900efc9f8982b84c0bf518d4",
+      "408116": "ad7368f5a27c9c6cc8c051aeca2002f80934ea4669349986398dbad29d80e5e2",
+      "408117": "6ffc2c09fa3e19bf1fe2f189ca546d15daf9d8d1b0fdb1083350498a184ec5de",
+      "408118": "5d1921d7250c5423330c90d81343d9bdb83715c14e8d66fbfe3f49fcd20faa81",
+      "408119": "7412ab2bd253093d87253d314dc562624cf70b9422ab63ff00d92087db8d4586",
+      "408120": "b3322d248b40ec31a331477da9faf129fd712ecbc4692cc7da5cb3ab91c87e01",
+      "408121": "8ad73b6da5fa161b14db340cb61af4b3308f02feabf8c6a2052a51644ef6f182",
+      "408122": "c7f7e88fe6bc39932856fc13a0c9675a8ef5c489f8b2c34efe5c413fee190942",
+      "408123": "00ae646c4b30e1293c0c653d4a27c0d4e34f42232f065ab0587ca0aee2b8763a",
+      "408124": "6672c5cd2f784be80165505daff885f9db8dcc816ac25be68e419435182aaf58",
+      "408125": "3d0ea8fd9d266413e34a9283af6dc0aaae676cea9b00225252441917b456a859",
+      "408126": "246ced3046675a7ba5e132e5589b1e4231f1a16c230d91d7d1d214048457b6f7",
+      "408127": "09b0a078b74dec0e0ea1d4cbb03f94949e3f496629b0c234a0f7c21ab17acfd8",
+      "408128": "1ecdf87b57018c8fa1392fcdc5248874568a4e8ba8909aef5cd31f2833cd604e",
+      "408129": "ac173feabcaec1f269dc0841246cd4d8c6f3dd08655db4b89b1ef63e27e240de",
+      "408130": "23fe5d4fccfc1f826a9733f3be1d0efbd9b1a443ae6f0d6d6bb31ff7ae5e0f10",
+      "408131": "b5183a23d5d570c7c3acb0742c21fa8ff8577b75eb08268aaf982252dcc07b82",
+      "408132": "2a3b316de8a7c7ca764a17193ce4bfeac2d90abf87926dd30e2a0c76f996089b"
+    }
+  },
+  "source_audit": {
+    "src/se/policy.py": "42e73bb3dac8117e56158ef82534cd66e42c279c33137298413eeced0cd157c9",
+    "src/se/execution.py": "048477e1b2c4fc886b2b8292b1087f939fe8324ae1471e94c79c4c4b69d64053",
+    "src/se/runtime/reproduction_pairing.py": "39cba65a0be1998979b74062b765be8f89ee52695d77363c365e73f255f538b0",
+    "src/se/runtime/sim.py": "acf3247a23cbf5eb3527de2e50174eaa5c5313ebb16f18cf15c848c0c66da5a7"
+  },
+  "production_order": {
+    "policy_reproduce_mask": "energy >= reproduction_energy_requirement AND fertility >= 0.5 before categorical sampling",
+    "resolver_revalidates_same_snapshot": true,
+    "capacity_arbitration_rule": "stateless-random-v1 global priority by run_seed/tick/stable entity ID; no geometry/lineage/genotype-distance read",
+    "capacity_acceptance": "accepted candidates = globally ordered valid REPRODUCE candidates[:free_slot_count]",
+    "local_reciprocal_pairing_order": "after accepted BirthRequestPlan is frozen",
+    "pairing_can_see_capacity_rejected_candidates": false,
+    "pairing_reads_lineage_or_genotype": false
+  },
+  "progress_window_coverage": {
+    "source_count": 32,
+    "windows": 64,
+    "ticks_per_source_covered": 1000,
+    "formal_ticks_per_source": 1024,
+    "coverage_fraction": 0.9765625
+  },
+  "reproduction_acceptance_aggregate_1000tick_coverage": {
+    "eligible_carrier_ticks": 1543605,
+    "reproduction_proposals": 247945,
+    "accepted": 1712,
+    "rejected_capacity": 246233,
+    "rejected_resource": 0,
+    "rejected_other": 0,
+    "proposal_rate_given_eligible": 0.16062723300326184,
+    "proposal_acceptance_rate": 0.0069047571033898645,
+    "capacity_reject_fraction_of_proposals": 0.9930952428966101,
+    "resource_reject_fraction_of_proposals": 0.0,
+    "initial_free_slots_across_sources": 1280,
+    "deaths_window": 432,
+    "births_window": 1712,
+    "initial_free_slots_plus_deaths": 1712,
+    "accepted_equals_available_slots": true
+  },
+  "full_1024tick_cooccurrence": {
+    "accepted_actor_count_per_tick_distribution": {
+      "0": 31300,
+      "1": 1247,
+      "2": 192,
+      "3": 28,
+      "4": 1
+    },
+    "ticks_total": 32768,
+    "ticks_with_at_least_two_accepted": 221,
+    "ticks_with_at_least_two_accepted_fraction": 0.006744384765625,
+    "cross_lineage_contact_pairticks_by_accepted_actor_count": {
+      "0": 94201,
+      "1": 2806,
+      "2": 429,
+      "3": 94,
+      "4": 0
+    },
+    "ticks_with_cross_lineage_contact_by_accepted_actor_count": {
+      "0": 24736,
+      "1": 722,
+      "2": 99,
+      "3": 16,
+      "4": 0
+    },
+    "local_accepted_edges_by_accepted_actor_count": {
+      "0": 0,
+      "1": 0,
+      "2": 9,
+      "3": 5,
+      "4": 0
+    },
+    "ticks_with_cross_contact_and_at_least_two_accepted": 115,
+    "cross_lineage_accepted_edges": 0,
+    "canonical_cross_lineage_pairs": 0
+  },
+  "explanation_comparison": [
+    {
+      "explanation": "CROSS_LINEAGE_LOCAL_CONTACT_ABSENT",
+      "status": "NOT_SUPPORTED",
+      "reason": "408 observes 97,530 descriptive cross-lineage radius-1 contact pair-ticks."
+    },
+    {
+      "explanation": "REPRODUCE_PROPOSAL_SUPPLY_ABSENT",
+      "status": "NOT_SUPPORTED",
+      "reason": "First 1000 ticks/source contain 247,945 final REPRODUCE proposals from 1,543,605 eligible carrier-ticks."
+    },
+    {
+      "explanation": "RESOURCE_OR_OTHER_POST_INTENT_REJECTION_DOMINATES",
+      "status": "NOT_SUPPORTED",
+      "reason": "Across the 64 frozen progress windows resource and other rejections are both exactly zero."
+    },
+    {
+      "explanation": "GLOBAL_BIRTH_CAPACITY_ARBITRATION_IS_BINDING",
+      "status": "SUPPORTED",
+      "reason": "246,233/247,945 proposals are capacity-rejected; accepted births exactly equal initial free slots plus deaths over the covered windows."
+    },
+    {
+      "explanation": "POST_ACCEPTANCE_LOCAL_PAIRING_CREATES_MULTI_ACCEPTED_COOCCURRENCE_BOTTLENECK",
+      "status": "SUPPORTED",
+      "reason": "Pairing runs only after global capacity truncation; only 221/32,768 ticks have >=2 accepted actors."
+    },
+    {
+      "explanation": "CAPACITY_ARBITRATION_DIRECTLY_REMOVES_SPECIFIC_CROSS_CONTACT_ENDPOINTS",
+      "status": "UNRESOLVED",
+      "reason": "408 records accepted counts/edges but not endpoint-level eligible/proposal/candidate/rejection identity for all cross-contact pairs."
+    },
+    {
+      "explanation": "PAIRING_SELECTOR_PREFERS_SAME_LINEAGE",
+      "status": "NOT_SUPPORTED",
+      "reason": "Production pairing reads accepted geometry/stable identity/hash only; legacy lineage is observer-only."
+    }
+  ],
+  "remedy_comparison": [
+    {
+      "remedy": "increase_population_cap_or_density_now",
+      "admitted_now": false,
+      "reason": "Adds slots/changes ecology after seeing capacity saturation; cannot identify the existing acceptance funnel."
+    },
+    {
+      "remedy": "reduce_reproduction_proposal_rate_now",
+      "admitted_now": false,
+      "reason": "Result-first behavior tuning and does not guarantee local reciprocal co-acceptance."
+    },
+    {
+      "remedy": "pair_aware_capacity_arbitration_now",
+      "admitted_now": false,
+      "reason": "Plausible architecture intervention but makes local pairing influence ordinary birth-slot fairness and requires independent cost/semantics admission."
+    },
+    {
+      "remedy": "reserve_two_slots_or_queue_pair_now",
+      "admitted_now": false,
+      "reason": "Changes lifecycle/capacity timing and adds reservation or pending-state ownership."
+    },
+    {
+      "remedy": "two_parent_one_child_now",
+      "admitted_now": false,
+      "reason": "Changes offspring count, reciprocal cost/endowment semantics and heredity ABI."
+    },
+    {
+      "remedy": "active_mate_synchronization_or_search_now",
+      "admitted_now": false,
+      "reason": "Adds behavior/coordination/cost semantics not identified by current raw."
+    },
+    {
+      "remedy": "mutation_dispersal_radius_or_density_rescue_now",
+      "admitted_now": false,
+      "reason": "Cross-lineage local contact is already observed; these alter upstream supply or ecology rather than identify acceptance loss."
+    },
+    {
+      "remedy": "fresh_unchanged_baseline_local_reproduction_acceptance_cooccurrence_observer",
+      "admitted_now": true,
+      "reason": "Minimum discriminator: for local cross-contact endpoints record eligibility, final REPRODUCE intent, valid candidate status, capacity rank/free slots, accepted status and downstream local pair without changing decisions."
+    }
+  ],
+  "decision": {
+    "classification": "GLOBAL_REPRODUCTION_CAPACITY_ARBITRATION_BINDING_POST_ACCEPTANCE_LOCAL_RECIPROCAL_COOCCURRENCE_STARVED_DIRECT_CROSS_CONTACT_ENDPOINT_ATTRIBUTION_UNRESOLVED",
+    "strongest_supported_bottleneck": "POST_ACCEPTANCE_LOCAL_RECIPROCAL_PAIR_COOCCURRENCE_UNDER_BINDING_GLOBAL_BIRTH_CAPACITY",
+    "capacity_binding_supported": true,
+    "direct_cross_contact_endpoint_capacity_attribution_resolved": false,
+    "admit_pair_aware_capacity_change_now": false,
+    "admit_population_or_density_change_now": false,
+    "admit_reproduction_propensity_change_now": false,
+    "admit_mutation_or_dispersal_change_now": false,
+    "admit_search_preference_or_queue_now": false,
+    "next_component": "PREREGISTER_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_AUDIT",
+    "next_runtime_or_ecology_change": false,
+    "next_required_observer_stages": [
+      "RADIUS1_LOCAL_CONTACT_ENDPOINTS",
+      "REPRODUCTION_ELIGIBLE_BY_ENDPOINT",
+      "FINAL_REPRODUCE_INTENT_BY_ENDPOINT",
+      "VALID_CAPACITY_CANDIDATE_BY_ENDPOINT",
+      "CAPACITY_PRIORITY_RANK_AND_FREE_SLOT_COUNT",
+      "ACCEPTED_AFTER_CAPACITY_BY_ENDPOINT",
+      "LOCAL_ACCEPTED_EDGE_AND_CANONICAL_PAIR"
+    ],
+    "legacy_lineage_role": "DESCRIPTIVE_SIDECAR_ONLY",
+    "adequacy_threshold": null,
+    "fitness_effect_test_next": false,
+    "selection_qualification": false,
+    "V7_authorized": false,
+    "knowledge_propagation_priority_changed": false
+  },
+  "claim_boundary": "Zero-Simulation existing-raw/source review. It establishes globally binding reproduction capacity arbitration and a structural post-acceptance local-pair co-occurrence bottleneck under the frozen baseline. It does not identify which specific cross-contact endpoints were removed by capacity arbitration, define adequacy, authorize pair-aware capacity/population/reproduction/mutation/dispersal/ecology/search/queue changes, test fitness, or qualify Selection/V7.",
+  "review_canonical_sha256": "0209b1bbf290e102e7faa3eb63575c596427143c30be033d3b5b0d51a96ead3c"
+}

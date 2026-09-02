@@ -12921,6 +12921,64 @@
       "assessment_file_sha256": "780b747b802ecb52649a5f94f8e6214928a7bae93c2f6de67bd4c81df634ba7f",
       "result_summary_sha256": "e30d974c9bfebca91704b0118c466ffa77342862bbcd5e9bdea745126bd6b7a6",
       "result_summary_file_sha256": "e486f753d407f9dead3dacf4ca2257ccfadc31c8d1b684c36f2a78c7fb4602d8"
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-TRANSPORT-FUNNEL-CAPACITY-COOCCURRENCE-REVIEW",
+      "experiment_id": "REVIEW_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_RESULT",
+      "evidence_class": "SOURCE_FIRST_RESULT_REVIEW",
+      "status": "GLOBAL_REPRODUCTION_CAPACITY_ARBITRATION_BINDING_POST_ACCEPTANCE_LOCAL_RECIPROCAL_COOCCURRENCE_STARVED_DIRECT_CROSS_CONTACT_ENDPOINT_ATTRIBUTION_UNRESOLVED",
+      "source_doc": "docs/迭代/v0.486_spatial_transport_funnel_result_capacity_cooccurrence_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "0209b1bbf290e102e7faa3eb63575c596427143c30be033d3b5b0d51a96ead3c",
+        "review_file_sha256": "acbb52624b30bdec06907475d72fee7e77382ae784d78e562880393f2724ef89",
+        "progress_window_count": 64,
+        "ticks_per_source_covered": 1000,
+        "formal_ticks_per_source": 1024,
+        "reproduction_eligible_carrier_ticks": 1543605,
+        "reproduction_proposals": 247945,
+        "accepted": 1712,
+        "rejected_capacity": 246233,
+        "rejected_resource": 0,
+        "rejected_other": 0,
+        "capacity_reject_fraction_of_proposals": 0.9930952428966101,
+        "proposal_acceptance_rate": 0.0069047571033898645,
+        "initial_free_slots_across_sources": 1280,
+        "deaths_window": 432,
+        "accepted_equals_available_slots": true,
+        "accepted_actor_count_per_tick_distribution": {
+          "0": 31300,
+          "1": 1247,
+          "2": 192,
+          "3": 28,
+          "4": 1
+        },
+        "ticks_with_at_least_two_accepted": 221,
+        "ticks_with_cross_contact_and_at_least_two_accepted": 115,
+        "pairing_runs_after_capacity_acceptance": true,
+        "pairing_can_see_capacity_rejected_candidates": false,
+        "direct_cross_contact_endpoint_capacity_attribution_resolved": false,
+        "primary_classification": "GLOBAL_REPRODUCTION_CAPACITY_ARBITRATION_BINDING_POST_ACCEPTANCE_LOCAL_RECIPROCAL_COOCCURRENCE_STARVED_DIRECT_CROSS_CONTACT_ENDPOINT_ATTRIBUTION_UNRESOLVED",
+        "next_component": "PREREGISTER_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_AUDIT",
+        "runtime_changes": 0,
+        "ecology_changes": 0,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.486_spatial_transport_funnel_result_capacity_cooccurrence_source-first审查.md",
+        "studies/heredity_transport_funnel_result_review_v1/README.md",
+        "studies/heredity_transport_funnel_result_review_v1/run_review.py",
+        "studies/heredity_transport_funnel_result_review_v1/review.json",
+        "studies/heredity_transport_funnel_result_review_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-RESULT",
+        "EVID-SUBJECT-HEREDITY-DIRECT-CONTRAST-SUPPLY-RESULT-REVIEW"
+      ],
+      "claim_boundary": "Zero-Simulation existing-raw/source review. It establishes binding global capacity arbitration and a structural post-acceptance local-pair co-occurrence bottleneck, while leaving direct rejected-endpoint attribution unresolved. It does not authorize pair-aware capacity/population/reproduction/mutation/dispersal/ecology/search/queue/ownership changes, define adequacy, test fitness or qualify Selection/V7."
     }
   ]
 }

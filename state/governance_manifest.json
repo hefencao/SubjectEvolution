@@ -68,16 +68,16 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "EXECUTE_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT",
-    "status": "COMPLETE_CROSS_LINEAGE_CONTACT_PRESENT_NO_ACCEPTED_REPRODUCER_EDGE_RESULT_REVIEW_NEXT_SELECTION_HOLD",
-    "purpose": "Close the single-use 408xxx observer-only spatial transport funnel result and route to zero-Simulation review of the contact-to-accepted-reproduction co-occurrence loss without mechanism rescue.",
-    "next_p0": "REVIEW_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_RESULT"
+    "id": "REVIEW_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_RESULT",
+    "status": "COMPLETE_BINDING_GLOBAL_CAPACITY_POST_ACCEPTANCE_LOCAL_PAIR_COOCCURRENCE_STARVED_ACCEPTANCE_FUNNEL_PREREG_NEXT_SELECTION_HOLD",
+    "purpose": "Close the zero-Simulation 408 result review by localizing the dominant acceptance bottleneck to binding global birth capacity plus post-acceptance local pairing, while keeping actor-level cross-contact attribution unresolved and admitting only an observer preregistration.",
+    "next_p0": "PREREGISTER_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_AUDIT"
   },
-  "active_experiment_id": "EXECUTE_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT",
+  "active_experiment_id": "REVIEW_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_RESULT",
   "next_experiment_ids": [
-    "REVIEW_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_RESULT"
+    "PREREGISTER_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_AUDIT"
   ],
-  "active_iteration_source": "docs/迭代/v0.485_fresh_heritable_spatial_transport_funnel预注册.md",
+  "active_iteration_source": "docs/迭代/v0.486_spatial_transport_funnel_result_capacity_cooccurrence_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0"
   ],

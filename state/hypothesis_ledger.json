@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_CROSS_LINEAGE_CONTACT_PRESENT_ACCEPTED_REPRODUCER_COOCCURRENCE_ZERO_REVIEW_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_BINDING_GLOBAL_BIRTH_CAPACITY_POST_ACCEPTANCE_PAIR_COOCCURRENCE_FUNNEL_PREREG_NEXT_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2338,8 +2338,8 @@
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "CROSS_LINEAGE_CONTACT_PRESENT_ACCEPTED_REPRODUCTION_COOCCURRENCE_ZERO_REVIEW_NEXT",
-          "statement": "Fresh 408xxx directly observes 97,530 descriptive cross-lineage radius-1 contact pair-ticks plus substantial ordinary movement, but zero cross-lineage local accepted-reproducer edges; all 14 accepted edges/canonical pairs remain same-lineage descriptive. The immediate owner question has moved downstream from spatial contact supply to same-tick accepted reproduction co-occurrence. Production SubjectVM structural novelty remains a separate generality gap. No lineage-aware selector or reproduction tuning is admitted before source-first review of intent/acceptance/lifecycle owners.",
+          "status": "BINDING_GLOBAL_CAPACITY_POST_ACCEPTANCE_LOCAL_PAIR_COOCCURRENCE_BOTTLENECK_ENDPOINT_ATTRIBUTION_OPEN",
+          "statement": "Fresh 408 raw plus production source show that local cross-branch contact exists, but reproduction acceptance is globally capacity-starved: 99.3095% of final REPRODUCE proposals are capacity-rejected over the frozen 1000-tick progress coverage, with zero resource/other rejects, and local reciprocal pairing runs only after this truncation. The architecture-level co-occurrence bottleneck is supported; which specific cross-contact endpoints are lost at eligibility/intent/capacity rank remains open and must be observed without changing decisions.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2399,10 +2399,11 @@
             "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-HERITABLE-CONTRAST-SUPPLY-RESULT",
             "EVID-SUBJECT-HEREDITY-DIRECT-CONTRAST-SUPPLY-RESULT-REVIEW",
             "EVID-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-PREREGISTRATION",
-            "EVID-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-RESULT"
+            "EVID-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-RESULT",
+            "EVID-SUBJECT-HEREDITY-TRANSPORT-FUNNEL-CAPACITY-COOCCURRENCE-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_RESULT"
+            "PREREGISTER_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_AUDIT"
           ]
         },
         {
@@ -2450,8 +2451,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_LEVERAGE_UNIDENTIFIABLE_CONTACT_TO_ACCEPTED_REPRODUCTION_FUNNEL_REVIEW_NEXT",
-          "statement": "Selection leverage remains unidentifiable. The 408xxx observer establishes cross-lineage local contact but no cross-lineage accepted-reproducer edge or canonical pair, so standing SubjectVM variants still do not form an identifiable exchange treatment. Do not reinterpret prior ancestry null as weak Selection pressure; Selection remains HOLD pending source-first review of the contact-to-accepted-reproduction funnel.",
+          "status": "SELECTION_LEVERAGE_UNIDENTIFIABLE_PENDING_ACCEPTANCE_COOCCURRENCE_FUNNEL",
+          "statement": "Selection leverage remains unidentifiable because binding global capacity and post-acceptance local pairing prevent reliable cross-branch SubjectVM exchange treatment from forming. Capacity binding is not a weak-selection result. Selection remains HOLD until the endpoint-level acceptance co-occurrence funnel is identified and any later mechanism is independently admitted.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2503,10 +2504,11 @@
             "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-HERITABLE-CONTRAST-SUPPLY-RESULT",
             "EVID-SUBJECT-HEREDITY-DIRECT-CONTRAST-SUPPLY-RESULT-REVIEW",
             "EVID-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-PREREGISTRATION",
-            "EVID-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-RESULT"
+            "EVID-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-RESULT",
+            "EVID-SUBJECT-HEREDITY-TRANSPORT-FUNNEL-CAPACITY-COOCCURRENCE-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_RESULT"
+            "PREREGISTER_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_AUDIT"
           ]
         },
         {
@@ -2556,7 +2558,7 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_RESULT"
+        "PREREGISTER_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_AUDIT"
       ],
       "note": "Fresh 407xxx observer-only supply result observes seven canonical reciprocal pairs: BODY contrast is nonzero in 6/7 (median 2/136) but SubjectVM structural contrast is 0/608 in 7/7. Nonzero is not an adequacy claim. Next P0 is zero-Simulation result review comparing local mixing/transport and diversity-generation owners; no mutation/ecology/donor/search/preference/dispersal/latent-owner rescue. Selection/V7 HOLD; knowledge propagation remains independently high priority."
     },
@@ -5903,7 +5905,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_RESULT"
+    "PREREGISTER_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_AUDIT"
   ],
-  "note": "Fresh 408xxx transport funnel reaches descriptive cross-lineage radius-1 contact (97,530 pair-ticks) but not cross-lineage accepted-reproducer co-occurrence: 0 cross edges, while all 14 accepted edges/canonical pairs are same-lineage descriptive. Ordinary movement is active, so the next unresolved stage is contact -> same-tick accepted reproduction rather than all spatial contact supply. Next P0 is zero-Simulation source-first review of REPRODUCE intent/acceptance/lifecycle owners; no reproduction tuning, mutation/dispersal/ecology/donor/search/preference/ownership rescue. Selection/V7 HOLD; knowledge propagation remains independently high priority."
+  "note": "Zero-Simulation 408 result review finds binding global birth capacity: 246,233/247,945 final REPRODUCE proposals capacity-rejected across frozen 1000-tick progress coverage, resource/other rejects zero, accepted births exactly equal available slots. Local reciprocal pairing runs after acceptance and only 221/32,768 ticks have >=2 accepted actors. This supports a post-acceptance co-occurrence bottleneck but not direct rejected-endpoint attribution. Next P0 only preregisters fresh unchanged-baseline eligibility->intent->capacity-rank->acceptance endpoint observation; no capacity/reproduction/population/mutation/dispersal/ecology/search/queue/ownership rescue. Selection/V7 HOLD; knowledge propagation remains independently high priority."
 }

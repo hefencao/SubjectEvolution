@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT",
+  "active_experiment_id": "REVIEW_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_RESULT",
   "next_experiment_ids": [
-    "REVIEW_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_RESULT"
+    "PREREGISTER_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_AUDIT"
   ],
   "experiments": [
     {
@@ -29316,12 +29316,12 @@
     {
       "id": "REVIEW_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_RESULT",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIM_SPATIAL_TRANSPORT_FUNNEL_RESULT_REVIEW",
+      "status": "COMPLETE_BINDING_GLOBAL_CAPACITY_POST_ACCEPTANCE_LOCAL_PAIR_COOCCURRENCE_STARVED_ACCEPTANCE_FUNNEL_PREREG_NEXT_SELECTION_HOLD",
       "evidence_class": "SOURCE_FIRST_RESULT_REVIEW",
       "new_mechanism": false,
       "purpose": "Review the fresh 408xxx funnel result source-first to decompose the observed radius-1-contact -> accepted-reproducer co-occurrence loss across existing REPRODUCE intent, acceptance/resource/capacity, lifecycle timing/state and local branch-persistence owners before any mechanism or new formal panel.",
       "parent_experiment_id": "EXECUTE_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT",
-      "source_doc": "docs/results/SUBJECT_HEREDITY_SPATIAL_TRANSPORT_FUNNEL_V1.md",
+      "source_doc": "docs/迭代/v0.486_spatial_transport_funnel_result_capacity_cooccurrence_source-first审查.md",
       "stop_conditions": [
         "Run zero new Simulation/world steps and do not rerun, resume, extend or reassess 408xxx.",
         "Preserve the frozen result: cross-lineage descriptive radius-1 contact is nonzero (97,530) while cross-lineage accepted-reproducer edge and canonical pair counts are zero.",
@@ -29342,14 +29342,71 @@
         "adequacy_claim": false,
         "fitness_effect_claim": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "review_path": "studies/heredity_transport_funnel_result_review_v1/review.json",
+        "review_canonical_sha256": "0209b1bbf290e102e7faa3eb63575c596427143c30be033d3b5b0d51a96ead3c",
+        "review_file_sha256": "acbb52624b30bdec06907475d72fee7e77382ae784d78e562880393f2724ef89",
+        "progress_windows": 64,
+        "progress_ticks_per_source_covered": 1000,
+        "reproduction_eligible_carrier_ticks": 1543605,
+        "reproduction_proposals": 247945,
+        "reproduction_accepted": 1712,
+        "reproduction_rejected_capacity": 246233,
+        "reproduction_rejected_resource": 0,
+        "reproduction_rejected_other": 0,
+        "capacity_reject_fraction_of_proposals": 0.9930952428966101,
+        "proposal_acceptance_rate": 0.0069047571033898645,
+        "accepted_equals_initial_free_slots_plus_deaths": true,
+        "ticks_with_at_least_two_accepted": 221,
+        "ticks_with_cross_contact_and_at_least_two_accepted": 115,
+        "runtime_changes": 0,
+        "ecology_changes": 0
       },
       "evidence_ids": [
         "EVID-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-RESULT",
-        "EVID-SUBJECT-HEREDITY-DIRECT-CONTRAST-SUPPLY-RESULT-REVIEW"
+        "EVID-SUBJECT-HEREDITY-DIRECT-CONTRAST-SUPPLY-RESULT-REVIEW",
+        "EVID-SUBJECT-HEREDITY-TRANSPORT-FUNNEL-CAPACITY-COOCCURRENCE-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation source-first review; no reproduction/mutation/dispersal/ecology/search/selection mechanism is admitted by the funnel classification itself.",
+      "result_summary": "Zero-Simulation frozen-raw/source review finds globally binding reproduction capacity: across 64 progress windows (first 1000/1024 ticks of all 32 sources), 247,945 final REPRODUCE proposals yield 1,712 accepted and 246,233 capacity rejects (99.3095%), with zero resource/other rejects; accepted births exactly equal initial free slots plus deaths. Local reciprocal pairing runs only after global capacity truncation, and only 221/32,768 full-panel ticks have >=2 accepted actors. This supports a post-acceptance co-occurrence bottleneck but endpoint-level cross-contact attribution remains unresolved. Next only preregisters an unchanged-baseline acceptance-cooccurrence observer. Selection/V7 HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_AUDIT"
+      ]
+    },
+    {
+      "id": "PREREGISTER_FRESH_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_AUDIT",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_FRESH_UNCHANGED_BASELINE_LOCAL_REPRODUCTION_ACCEPTANCE_COOCCURRENCE_FUNNEL_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze a fresh unchanged-baseline observer-only panel that traces radius-1 local contact endpoints through reproduction eligibility, final REPRODUCE intent, capacity candidate/rank/free-slot arbitration, acceptance and downstream local reciprocal pairing before any capacity/reproduction mechanism change.",
+      "parent_experiment_id": "REVIEW_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_RESULT",
+      "source_doc": "docs/迭代/v0.486_spatial_transport_funnel_result_capacity_cooccurrence_source-first审查.md",
+      "stop_conditions": [
+        "Preregistration itself runs zero fresh Simulation/world steps.",
+        "Keep population cap/density/world geometry, policy, reproduction cost/eligibility, capacity arbitration, movement/birth placement and pairing unchanged.",
+        "Observer records endpoint stable identity through eligibility -> final intent -> capacity candidate/rank/free slots -> accepted -> local edge/canonical pair; lineage is descriptive only.",
+        "No posthoc adequacy threshold, source replacement, adaptive extension, dense rescue or fitness test.",
+        "Do not admit pair-aware capacity, slot reservation/queue, one-child two-parent reproduction, proposal-rate tuning, mutation/dispersal/ecology/search/preference/ownership changes.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "preregistration_only_next_unit": true,
+        "runtime_changes": 0,
+        "ecology_changes": 0,
+        "observer_only": true,
+        "fresh_panel_frozen": false,
+        "posthoc_adequacy_threshold": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-TRANSPORT-FUNNEL-CAPACITY-COOCCURRENCE-REVIEW",
+        "EVID-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-RESULT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending preregistration only; the review admits measurement of the existing acceptance co-occurrence funnel, not a capacity or reproduction repair.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
