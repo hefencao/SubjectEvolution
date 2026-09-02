@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_RESULT",
+  "active_experiment_id": "PREREGISTER_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT",
   "next_experiment_ids": [
-    "PREREGISTER_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT"
+    "EXECUTE_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT"
   ],
   "experiments": [
     {
@@ -29095,42 +29095,192 @@
     {
       "id": "PREREGISTER_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT",
       "type": "PREREGISTRATION",
-      "status": "PENDING_FRESH_UNCHANGED_BASELINE_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_PREREGISTRATION",
+      "status": "FRESH_408XXX_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_TARGET_FROZEN_EXECUTION_ONLY_NEXT_SELECTION_HOLD",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Freeze a fresh outcome-independent unchanged-baseline observer-only panel that localizes standing-heritable-variant transport losses from successful ordinary movement and parent-local birth placement through radius-1 contacts, accepted reproducer edges and canonical reciprocal pairs, before any transport/ecology/mutation intervention.",
       "parent_experiment_id": "REVIEW_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_RESULT",
-      "source_doc": "docs/迭代/v0.484_direct_heritable_contrast_supply_result_source-first审查.md",
+      "source_doc": "docs/迭代/v0.485_fresh_heritable_spatial_transport_funnel预注册.md",
       "stop_conditions": [
-        "Preregistration unit itself runs zero fresh Simulation/world steps and creates no future formal result root.",
-        "Freeze fresh outcome-independent sources, fixed horizon and fixed budget before execution; no source replacement, adaptive extension or run-until-k.",
-        "Keep natural runtime, world geometry/density, movement policy/speed/cost, birth placement, reproduction rules, pairing radius and genetic exchange semantics unchanged.",
-        "Observer records successful ordinary move displacement, parent-child birth displacement, radius-1 same/cross descriptive branch contacts, local accepted-reproducer edges and canonical pair/direct-contrast progression without changing any decision.",
-        "Legacy lineage/branch identity is descriptive sidecar only and cannot affect movement, contact, reproduction acceptance, pair eligibility or primary classification.",
-        "Do not define a posthoc mixing adequacy threshold and do not test fitness, Selection or V7.",
-        "Do not admit mutation, birth/adult dispersal, radius/density/ecology, donor/search/preference or latent ownership from this preregistration."
+        "Preregistration is closed with zero fresh Simulation/world steps; 408xxx may execute only after this preregistration commit is canonical main.",
+        "Use exactly fresh 408101..408132 and 1024 ticks/source; no source replacement, extension, run-until-k or dense rescue.",
+        "Keep runtime/world density/geometry, ordinary movement speed/cost/policy, parent-local birth placement, reproduction acceptance/debits, pairing radius and genetic exchange semantics unchanged.",
+        "Observer-only stages measure realized existing-entity movement, parent-child birth displacement, radius-1 living descriptive branch contacts, exhaustive local accepted-reproducer edges, and prospective canonical reciprocal pairs/direct contrast.",
+        "Legacy lineage is descriptive only and cannot affect movement, contact, reproduction acceptance, local edge eligibility, pair selection or contrast measurement.",
+        "No posthoc adequacy threshold, fitness effect, Selection or V7 claim is allowed.",
+        "No mutation, birth/adult dispersal, radius/density/ecology, donor/search/preference or latent ownership mechanism is admitted by this target."
       ],
       "protocol": {
-        "preregistration_only_next_unit": true,
+        "preregistration_only_current_unit": true,
+        "fresh_panel_frozen": true,
+        "fresh_seed_family": "408xxx",
+        "fresh_seeds": [
+          408101,
+          408102,
+          408103,
+          408104,
+          408105,
+          408106,
+          408107,
+          408108,
+          408109,
+          408110,
+          408111,
+          408112,
+          408113,
+          408114,
+          408115,
+          408116,
+          408117,
+          408118,
+          408119,
+          408120,
+          408121,
+          408122,
+          408123,
+          408124,
+          408125,
+          408126,
+          408127,
+          408128,
+          408129,
+          408130,
+          408131,
+          408132
+        ],
+        "source_count": 32,
+        "ticks_per_source": 1024,
+        "maximum_total_world_steps": 32768,
         "runtime_changes": 0,
         "ecology_changes": 0,
         "observer_only": true,
-        "fresh_panel_frozen": false,
+        "runtime_genetic_exchange_schema": "disabled",
+        "pairing_schema": "local-reciprocal-accepted-reproduce-hash-greedy-v1",
+        "movement_retuning": false,
+        "birth_placement_retuning": false,
+        "pairing_radius_retuning": false,
+        "density_or_geometry_retuning": false,
+        "funnel_stages": [
+          "SUCCESSFUL_ORDINARY_MOVE_DISPLACEMENT",
+          "PARENT_CHILD_BIRTH_DISPLACEMENT",
+          "RADIUS1_LIVING_SAME_CROSS_LINEAGE_CONTACTS",
+          "LOCAL_ACCEPTED_REPRODUCER_SAME_CROSS_LINEAGE_EDGES",
+          "CANONICAL_PAIR_SAME_CROSS_LINEAGE_AND_DIRECT_CONTRAST"
+        ],
+        "legacy_lineage_descriptive_only": true,
         "posthoc_adequacy_threshold": false,
         "source_replacement": false,
         "adaptive_extension": false,
         "run_until_k": false,
+        "dense_rescue": false,
         "fitness_effect_test": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "target_path": "studies/heredity_spatial_transport_funnel_v1/target.json",
+        "target_canonical_sha256": "45def3b5eb391167aa5eafab64d843ee3dbe22241e5a0c6317b858372ab8e881",
+        "target_file_sha256": "ed72773a15cfbe72b8e14ee9e78627f4457c1174ba4a524fd62795f51e4b7d1f",
+        "source_identity_count": 21,
+        "fresh_seed_audit_file_sha256": "3c814b10b90400caf7ec2af9820432872c274a6c5e223bfa96433c6987c59bc1",
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_spatial_transport_funnel_v1",
+        "result_root_absent_at_freeze": true,
+        "preregistration_simulation_runs": 0,
+        "preregistration_simulation_step_calls": 0,
+        "fresh_worlds_executed": 0,
+        "contract_tests_passed": 5
       },
       "evidence_ids": [
-        "EVID-SUBJECT-HEREDITY-DIRECT-CONTRAST-SUPPLY-RESULT-REVIEW"
+        "EVID-SUBJECT-HEREDITY-DIRECT-CONTRAST-SUPPLY-RESULT-REVIEW",
+        "EVID-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-PREREGISTRATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending preregistration only. The result review admits measurement of the existing spatial transport funnel, not a transport/mutation/ecology repair.",
+      "result_summary": "Fresh outcome-independent 408xxx unchanged-baseline observer-only spatial transport funnel target frozen without world execution. Seeds 408101..408132, 1024 ticks/source, maximum 32768 world steps. Five fixed stages measure existing-entity movement, parent-child birth displacement, radius-1 descriptive branch contacts, exhaustive local accepted-reproducer edges, and prospective canonical pairs/direct contrast. No movement/birth/ecology/pairing change, no adequacy threshold or fitness claim. target=45def3b5eb391167aa5eafab64d843ee3dbe22241e5a0c6317b858372ab8e881, file=ed72773a15cfbe72b8e14ee9e78627f4457c1174ba4a524fd62795f51e4b7d1f, 21 source identities; future result root absent. Selection/V7 HOLD.",
       "development_seeds": [],
-      "next_experiment_ids": []
+      "next_experiment_ids": [
+        "EXECUTE_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT"
+      ]
+    },
+    {
+      "id": "EXECUTE_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT",
+      "type": "EXECUTION",
+      "status": "PENDING_CANONICAL_PREREG_CHECKPOINT_SINGLE_USE_EXECUTION",
+      "evidence_class": "DEVELOPMENT_OBSERVER_ONLY_HERITABLE_SPATIAL_TRANSPORT_FUNNEL",
+      "new_mechanism": false,
+      "purpose": "Execute exactly once the frozen 408101..408132 unchanged-natural-baseline observer-only transport funnel and independently classify the farthest descriptive cross-lineage funnel stage reached without changing movement, birth, ecology or pairing.",
+      "parent_experiment_id": "PREREGISTER_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT",
+      "source_doc": "docs/迭代/v0.485_fresh_heritable_spatial_transport_funnel预注册.md",
+      "stop_conditions": [
+        "Execute only after v0.485 preregistration is canonical main and target/source identities verify exactly.",
+        "Use exactly 408101..408132 and 1024 ticks/source; no source replacement, extension, run-until-k or dense rescue.",
+        "Keep runtime genetic exchange disabled and return the original accepted BirthRequestPlan; prospective pairing remains observer-only.",
+        "Movement/birth position measurements are recording-only; lineage is descriptive sidecar and cannot affect any decision.",
+        "Any child/runtime/partial failure halts the panel with no automatic resume/rerun/overwrite.",
+        "Independent assessment may use only the five preregistered structural funnel classifications; descriptive movement/contact fractions do not become adequacy gates.",
+        "Selection/V7 remain HOLD and no mechanism changes are automatic."
+      ],
+      "protocol": {
+        "target_path": "studies/heredity_spatial_transport_funnel_v1/target.json",
+        "target_canonical_sha256": "45def3b5eb391167aa5eafab64d843ee3dbe22241e5a0c6317b858372ab8e881",
+        "target_file_sha256": "ed72773a15cfbe72b8e14ee9e78627f4457c1174ba4a524fd62795f51e4b7d1f",
+        "fresh_seeds": [
+          408101,
+          408102,
+          408103,
+          408104,
+          408105,
+          408106,
+          408107,
+          408108,
+          408109,
+          408110,
+          408111,
+          408112,
+          408113,
+          408114,
+          408115,
+          408116,
+          408117,
+          408118,
+          408119,
+          408120,
+          408121,
+          408122,
+          408123,
+          408124,
+          408125,
+          408126,
+          408127,
+          408128,
+          408129,
+          408130,
+          408131,
+          408132
+        ],
+        "source_count": 32,
+        "ticks_per_source": 1024,
+        "maximum_total_world_steps": 32768,
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_spatial_transport_funnel_v1",
+        "recommended_max_workers": 16,
+        "max_workers_allowed": [
+          0,
+          16
+        ],
+        "single_use": true,
+        "automatic_rerun_after_failure": false,
+        "observer_only": true,
+        "runtime_genetic_exchange_schema": "disabled",
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "formal_execution_invocations": 0
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending execution only after canonical preregistration checkpoint; no 408xxx world has run in preregistration.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_RESULT"
+      ]
     }
   ]
 }

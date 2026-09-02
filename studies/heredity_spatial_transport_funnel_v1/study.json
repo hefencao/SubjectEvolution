@@ -1,0 +1,7 @@
+{
+  "schema": "subjectevolution-study-v1",
+  "study_id": "HERITABLE_SPATIAL_TRANSPORT_FUNNEL_V1",
+  "type": "observer-only-fresh-fixed-panel",
+  "formal_evidence": false,
+  "target": "target.json"
+}

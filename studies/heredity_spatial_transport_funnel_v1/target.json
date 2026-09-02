@@ -1,0 +1,241 @@
+{
+  "schema": "subjectevolution-heritable-spatial-transport-funnel-target-v1",
+  "study_id": "HERITABLE_SPATIAL_TRANSPORT_FUNNEL_V1",
+  "evidence_class": "PREREGISTRATION",
+  "parent_experiment_id": "REVIEW_FRESH_LOCAL_RECIPROCAL_HERITABLE_CONTRAST_SUPPLY_RESULT",
+  "runtime_version": "0.276.0",
+  "fresh_source_panel": {
+    "selected_family": "408xxx",
+    "seeds": [
+      408101,
+      408102,
+      408103,
+      408104,
+      408105,
+      408106,
+      408107,
+      408108,
+      408109,
+      408110,
+      408111,
+      408112,
+      408113,
+      408114,
+      408115,
+      408116,
+      408117,
+      408118,
+      408119,
+      408120,
+      408121,
+      408122,
+      408123,
+      408124,
+      408125,
+      408126,
+      408127,
+      408128,
+      408129,
+      408130,
+      408131,
+      408132
+    ],
+    "source_count": 32,
+    "fresh_seed_audit_file_sha256": "3c814b10b90400caf7ec2af9820432872c274a6c5e223bfa96433c6987c59bc1",
+    "outcome_independent": true,
+    "source_replacement": false,
+    "adaptive_extension": false,
+    "run_until_k": false
+  },
+  "baseline_context": {
+    "config": "configs/mvp_small.json",
+    "world_override": {
+      "initial_entities": 24,
+      "max_entities": 64
+    },
+    "world_size": [
+      256.0,
+      256.0
+    ],
+    "grid": [
+      64,
+      64
+    ],
+    "periodic": true,
+    "subject_vm_source": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py::subject_vm_config/randomize_graph_structure",
+    "thought_event_capacity_per_subject": 64,
+    "thought_event_retention_ticks": 48,
+    "runtime_reproduction_genetic_exchange_schema": "disabled",
+    "movement_retuning": false,
+    "birth_placement_retuning": false,
+    "environment_or_density_retuning": false,
+    "pairing_radius_retuning": false
+  },
+  "observer_contract": {
+    "tick_start_snapshot_owner": "src/se/runtime/sim.py resolver ActionResolutionSnapshot",
+    "accepted_birth_owner": "ordinary BirthRequestPlan before genetic-exchange transform",
+    "prospective_pairing_schema": "local-reciprocal-accepted-reproduce-hash-greedy-v1",
+    "production_pairing_transform": "src/se/runtime/reproduction_pairing.py::apply_reproduction_genetic_exchange",
+    "returns_original_birth_request_plan": true,
+    "preexisting_position_write_owner": "ordinary MOVE world commit only",
+    "newborn_position_write_owner": "EntityState.commit_births parent-local placement",
+    "runtime_genetic_parentage_writes": 0,
+    "runtime_changes": 0,
+    "ecology_changes": 0,
+    "lineage_reads_affect_decision": false,
+    "genotype_or_subject_vm_reads_affect_pair_selection": false,
+    "fitness_goal_probe_reads": false,
+    "all_fixed_ticks_recorded": true
+  },
+  "measurement_contract": {
+    "successful_ordinary_move_displacement": "periodic Euclidean pre/post x,y displacement of each tick-start living row; nonzero means realized existing-entity position change under pinned runtime source",
+    "successful_ordinary_move_cell_transition": "SpatialIndex cell id differs pre/post on the same tick-start living row",
+    "parent_child_birth_displacement": "periodic Euclidean child-parent x,y distance from committed last_birth_allocation rows after world commit",
+    "parent_child_birth_cell_offset": "periodic Chebyshev cell distance between physical parent and child after birth commit",
+    "radius1_living_contact": "all unordered tick-start living pairs with periodic Chebyshev cell distance <=1",
+    "local_accepted_reproducer_edge": "all unordered ordinary accepted reproduction-parent pairs with periodic Chebyshev cell distance <=1 before hash-greedy matching",
+    "canonical_pair": "prospective production hash-greedy reciprocal pair, counted once despite two sparse birth overrides",
+    "body_metric": "count_nonzero(parent_a_genotype != parent_b_genotype) on canonical pairs only",
+    "expected_body_genotype_width": 136,
+    "subject_vm_metric": "sum count_nonzero across SubjectVMStorage.structural_array_names() canonical parent rows",
+    "expected_subject_vm_structural_width": 608,
+    "learned_delta_dynamic_state_excluded": true,
+    "legacy_lineage_role": "DESCRIPTIVE_SIDECAR_ONLY",
+    "movement_to_contact_temporal_rule": "world-commit movement/birth displacement can affect later tick snapshots; no same-tick causal attribution is asserted"
+  },
+  "panel_contract": {
+    "ticks_per_source": 1024,
+    "maximum_total_world_steps": 32768,
+    "one_world_per_source": true,
+    "branch_worlds": 0,
+    "dense_auxiliary": false,
+    "source_replacement": false,
+    "adaptive_extension": false,
+    "run_until_k": false,
+    "posthoc_adequacy_threshold": false
+  },
+  "classification_contract": {
+    "no_cross_contact": "NO_DESCRIPTIVE_CROSS_LINEAGE_RADIUS1_CONTACT_FIXED_PANEL",
+    "cross_contact_no_accepted_edge": "CROSS_LINEAGE_RADIUS1_CONTACT_PRESENT_NO_ACCEPTED_REPRODUCER_EDGE",
+    "cross_accepted_edge_no_canonical_pair": "CROSS_LINEAGE_ACCEPTED_REPRODUCER_EDGE_PRESENT_NO_CANONICAL_PAIR",
+    "cross_canonical_pair_no_subject_vm_contrast": "CROSS_LINEAGE_CANONICAL_PAIR_PRESENT_NO_SUBJECTVM_STRUCTURAL_CONTRAST",
+    "cross_canonical_pair_with_subject_vm_contrast": "CROSS_LINEAGE_CANONICAL_PAIR_WITH_SUBJECTVM_STRUCTURAL_CONTRAST_OBSERVED",
+    "all_statuses_route_to": "REVIEW_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_RESULT",
+    "adequacy_threshold": null,
+    "automatic_mechanism_change": false,
+    "fitness_effect_test": false,
+    "selection_qualification": false,
+    "V7_authorized": false
+  },
+  "execution_contract": {
+    "result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_spatial_transport_funnel_v1",
+    "result_root_absent_at_freeze": true,
+    "single_use_result_root": true,
+    "single_use_seed_final_dirs": true,
+    "partial_prefix": "_partial_seed_",
+    "final_prefix": "seed_",
+    "source_process_isolation": true,
+    "max_workers_allowed": [
+      0,
+      16
+    ],
+    "worker_count_scientific_identity": false,
+    "runner_scientific_assessment": false,
+    "independent_raw_only_assessment": true,
+    "automatic_resume_rerun_overwrite": false
+  },
+  "preregistration_execution_audit": {
+    "simulation_runs": 0,
+    "simulation_step_calls": 0,
+    "fresh_worlds_executed": 0,
+    "future_result_root_created": false
+  },
+  "claim_boundary": "Fresh fixed-budget unchanged-baseline observer-only heritable spatial transport funnel preregistration. It does not execute 408xxx, alter movement/birth/ecology/pairing, define adequacy, test fitness, authorize mutation/dispersal/donor/search/preference/ownership changes, or qualify Selection/V7.",
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.484_direct_heritable_contrast_supply_result_source-first审查.md",
+      "sha256": "ec48c4c23d62433c567748379b7ce29bb4ff9df98852e692e4bbf20ebdaa8d04"
+    },
+    {
+      "path": "docs/迭代/v0.485_fresh_heritable_spatial_transport_funnel预注册.md",
+      "sha256": "ae5a933fdfa6cdfba91fcd8a20040a709d3ed79551a119a48653262d2f0fe005"
+    },
+    {
+      "path": "studies/heredity_direct_contrast_supply_result_review_v1/review.json",
+      "sha256": "5395e40c3b22700660699f61df0b65d7693734dd2b6930f0a09b7769883d7221"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    },
+    {
+      "path": "studies/heredity_spatial_transport_funnel_v1/README.md",
+      "sha256": "da2bdcdab1641a7277cbfce777ac45f2efffa62a93fdc037b0eaa0e5144c09b6"
+    },
+    {
+      "path": "studies/heredity_spatial_transport_funnel_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "2f0a39766f5686aa1ec0e988a73d0b60cbeb3f7e294762145daba460c0e75227"
+    },
+    {
+      "path": "studies/heredity_spatial_transport_funnel_v1/study.json",
+      "sha256": "ea2588e3db9ec6456bc3543c81ab0e0ccbee76c889f8019947d17924b49f874c"
+    },
+    {
+      "path": "studies/heredity_spatial_transport_funnel_v1/fresh_seed_audit.json",
+      "sha256": "3c814b10b90400caf7ec2af9820432872c274a6c5e223bfa96433c6987c59bc1"
+    },
+    {
+      "path": "studies/heredity_spatial_transport_funnel_v1/contract.py",
+      "sha256": "37f78381f310b3f68ea10318a984664f5f35c569d1083e2131482484b4e8c349"
+    },
+    {
+      "path": "studies/heredity_spatial_transport_funnel_v1/run_audit.py",
+      "sha256": "99bb011ad94b097f9c8a1059781a2b78a8b8d1cfa37503f73a6576283231e4ef"
+    },
+    {
+      "path": "studies/heredity_spatial_transport_funnel_v1/independent_assessment.py",
+      "sha256": "fa054049717f738eed5f305da3b00b9c9d06fc733c9286c9469bc50ddb4ecfed"
+    },
+    {
+      "path": "studies/heredity_spatial_transport_funnel_v1/test_contract.py",
+      "sha256": "771f09d934b8af792a63d0fe64ee15e7776328fc070fb5e65dfd9087f5cc9a54"
+    },
+    {
+      "path": "configs/mvp_small.json",
+      "sha256": "89bba7e45ab9d33390aa5e38f795282b2fcce60ec06c7d3b157b10b606e236a0"
+    },
+    {
+      "path": "src/se/cfg.py",
+      "sha256": "0b05161cf177033bc3da2a37892d593df3a09542148ba042fa39433c9ff472c1"
+    },
+    {
+      "path": "src/se/evolution/lifecycle.py",
+      "sha256": "020ee5467883143c3071910e2362d3c736b28de173618736a6bac536fb1b53c7"
+    },
+    {
+      "path": "src/se/env/spatial.py",
+      "sha256": "e68c38d2fd727a6f918c5c38a378f2f74513e0492cf2912aac7b05f2d383ab20"
+    },
+    {
+      "path": "src/se/runtime/birth_runtime.py",
+      "sha256": "759f9a4db252745dcbd7a7ee029ca6aaaf25ed6d935a55bfd1bfc978cad01954"
+    },
+    {
+      "path": "src/se/runtime/reproduction_pairing.py",
+      "sha256": "39cba65a0be1998979b74062b765be8f89ee52695d77363c365e73f255f538b0"
+    },
+    {
+      "path": "src/se/runtime/sim.py",
+      "sha256": "acf3247a23cbf5eb3527de2e50174eaa5c5313ebb16f18cf15c848c0c66da5a7"
+    },
+    {
+      "path": "src/se/runtime/state.py",
+      "sha256": "23ff0c1e3b689760923a413f9c3f5b5d181a0f327b449b8b55f8097422756898"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "1f7d720e3f319febe3b643beb89eb690386dff55aa8f8dc8ee0f583b8d4f8dda"
+    }
+  ],
+  "canonical_sha256": "45def3b5eb391167aa5eafab64d843ee3dbe22241e5a0c6317b858372ab8e881"
+}

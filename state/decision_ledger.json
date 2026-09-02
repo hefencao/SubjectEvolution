@@ -5052,6 +5052,18 @@
         "EVID-SUBJECT-HEREDITY-DIVERSITY-GENERATION-LOCAL-MIXING-REVIEW"
       ],
       "next_p0": "PREREGISTER_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT",
+      "status": "FREEZE_FRESH_408XXX_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_TARGET_EXECUTION_ONLY_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.485_fresh_heritable_spatial_transport_funnel预注册.md",
+      "decision": "Accept the fresh observer-only 408xxx preregistration without world execution. Freeze exactly 408101..408132, 1024 ticks/source and maximum 32768 world steps under the unchanged natural baseline. Measure the transport funnel at five fixed stages: realized existing-entity movement displacement, parent-child birth displacement, radius-1 living descriptive branch contacts, all local accepted-reproducer edges before hash-greedy matching, and prospective canonical reciprocal pairs with BODY/full SubjectVM direct contrast after pair selection. Legacy lineage is descriptive only. No posthoc adequacy threshold, source replacement/extension/dense rescue or fitness test. target=45def3b5eb391167aa5eafab64d843ee3dbe22241e5a0c6317b858372ab8e881; result root absent. Next is single-use execution only; no mutation/dispersal/ecology/donor/search/preference/latent-owner rescue, Selection or V7.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-PREREGISTRATION",
+        "EVID-SUBJECT-HEREDITY-DIRECT-CONTRAST-SUPPLY-RESULT-REVIEW"
+      ],
+      "next_p0": "EXECUTE_FRESH_HERITABLE_SPATIAL_TRANSPORT_FUNNEL_AUDIT"
     }
   ]
 }
