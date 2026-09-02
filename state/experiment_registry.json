@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_SUPPLY_SCALE_MIXED_PARENTAGE_ANCESTRY_SOURCE_FIRST",
+  "active_experiment_id": "ENGINEER_SPARSE_MIXED_GENETIC_PARENTAGE_BIRTH_ABI_AND_ANCESTRY_EVENT",
   "next_experiment_ids": [
-    "ENGINEER_SPARSE_MIXED_GENETIC_PARENTAGE_BIRTH_ABI_AND_ANCESTRY_EVENT"
+    "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_RUNTIME_INTEGRATION_ADMISSION_AFTER_MIXED_PARENTAGE"
   ],
   "experiments": [
     {
@@ -27868,7 +27868,7 @@
     {
       "id": "ENGINEER_SPARSE_MIXED_GENETIC_PARENTAGE_BIRTH_ABI_AND_ANCESTRY_EVENT",
       "type": "ENGINEERING",
-      "status": "PENDING_SPARSE_MIXED_PARENTAGE_BIRTH_ABI_AND_BOUNDED_ANCESTRY_EVENT_ENGINEERING",
+      "status": "COMPLETE_SPARSE_MIXED_PARENTAGE_BIRTH_ABI_BOUNDED_ANCESTRY_EVENT_FULL_VALIDATED",
       "evidence_class": "ENGINEERING_INTEGRATION",
       "new_mechanism": false,
       "purpose": "Extend the default-off two-parent Birth ABI to a sparse request-indexed mixed 1/2-parent representation and add a pure bounded per-birth ancestry event materializer, without producing natural mates or changing ordinary reproduction/ecology/Selection.",
@@ -27899,14 +27899,92 @@
         "selection_qualification": false,
         "V7_authorized": false,
         "full_validation_required": true,
-        "review_canonical_sha256": "1bb271f7cdfd93655cf6b684e99e666c91277789b59b78db8c66ef9606e6beaf"
+        "review_canonical_sha256": "1bb271f7cdfd93655cf6b684e99e666c91277789b59b78db8c66ef9606e6beaf",
+        "engineering_version_to": "0.275.0",
+        "genetic_parentage_schema_to": "canonical-sparse-two-parent-genetic-parentage-v2",
+        "implementation_complete": true,
+        "dedicated_contract_tests_passed": 16,
+        "focused_regression_tests_passed": 35,
+        "default_single_parent_exact": true,
+        "sparse_mixed_batch_supported": true,
+        "zero_or_sentinel_parent_identity": false,
+        "forced_unpaired_mate": false,
+        "entity_sparse_override_precommit_transactional": true,
+        "subject_vm_sparse_request_mapping": true,
+        "birth_ancestry_event_materializer_implemented": true,
+        "birth_ancestry_event_reads_legacy_lineage": false,
+        "production_genetic_parentage_producer_present": false,
+        "full_validation_pending": false,
+        "full_validation_complete": true,
+        "full_validation_passed": true,
+        "full_validation_baseline": "17b836cf",
+        "full_validation_source_tree_sha256": "037fb88077461edd85ae2705a428eee29283a5ec8d7940c591d9df417a9c66b2",
+        "full_validation_core_test_files": 286,
+        "full_validation_planned_batches": 63,
+        "full_validation_completed_batches": 63,
+        "full_validation_shards": 5,
+        "full_validation_nonzero_batches": 0,
+        "full_validation_timeouts": 0,
+        "source_sha256": {
+          "src/se/__init__.py": "c62243d9910b40a4d86f2bfeec0d0ce800415bfbe867a91f14e503dbd78944ad",
+          "src/se/evolution/lifecycle.py": "020ee5467883143c3071910e2362d3c736b28de173618736a6bac536fb1b53c7",
+          "src/se/runtime/state.py": "23ff0c1e3b689760923a413f9c3f5b5d181a0f327b449b8b55f8097422756898",
+          "src/se/runtime/birth_heredity.py": "076060558bcf91db0a6818249ca1d573b1f93802288dc01472334060aa17564e",
+          "src/se/runtime/birth_ancestry.py": "4d6f82689c70fc33fb3650dd91e830671c8bccfce056c675c86dae8f769bcd05",
+          "tests/test_two_parent_birth_abi.py": "b539990772c69b62019173ea5925a7106a28f0633252961da10adeb5c39609ba"
+        },
+        "next_p0": "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_RUNTIME_INTEGRATION_ADMISSION_AFTER_MIXED_PARENTAGE"
       },
       "evidence_ids": [
         "EVID-SUBJECT-HEREDITY-RECIPROCAL-SUPPLY-MIXED-PARENTAGE-ANCESTRY-REVIEW",
-        "EVID-SUBJECT-HEREDITY-TWO-PARENT-BIRTH-ABI-INTEGRATION"
+        "EVID-SUBJECT-HEREDITY-TWO-PARENT-BIRTH-ABI-INTEGRATION",
+        "EVID-SUBJECT-HEREDITY-SPARSE-MIXED-PARENTAGE-BIRTH-ABI-ANCESTRY-EVENT-ENGINEERING"
       ],
       "formal_evidence": false,
-      "result_summary": "Registered engineering work unit only; no implementation has been performed yet.",
+      "result_summary": "E3 is FULL-validated at 0.275.0. The default-off Birth ABI now supports sparse request-indexed two-parent overrides within mixed batches while preserving exact single-parent complement births; EntityState and SubjectVM consume the same mapping, invalid sparse indices fail closed, and a pure bounded per-birth ancestry event materializer exposes 1/2-parent provenance without lineage_id or a resident ancestry DAG. No production coparent producer, ecology change, Selection or V7 is added.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_RUNTIME_INTEGRATION_ADMISSION_AFTER_MIXED_PARENTAGE"
+      ],
+      "source_doc": "docs/迭代/v0.473_sparse_mixed_genetic_parentage_birth_abi_ancestry_event工程实现.md"
+    },
+    {
+      "id": "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_RUNTIME_INTEGRATION_ADMISSION_AFTER_MIXED_PARENTAGE",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIM_NATURAL_RECIPROCAL_RUNTIME_INTEGRATION_ADMISSION_REVIEW",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "With sparse mixed parentage and bounded birth ancestry FULL-validated, review the exact natural local reciprocal pairing producer insertion point, physical/cost ownership, ancestry-event observation and the separation between a default-off engineering component and any later scientific preregistration.",
+      "parent_experiment_id": "ENGINEER_SPARSE_MIXED_GENETIC_PARENTAGE_BIRTH_ABI_AND_ANCESTRY_EVENT",
+      "stop_conditions": [
+        "Zero Simulation/world/fitness/Selection and zero fresh supply during this review.",
+        "Do not reinterpret the frozen nonzero-but-sparse opportunity result using a posthoc adequacy threshold.",
+        "Do not widen pairing locality, tune density/world geometry, or add passive/global/semantic/social/knowledge/fitness donors.",
+        "Do not implement the natural pairing producer inside the review; first resolve insertion ordering, failure semantics, cost ownership and ancestry observer contract.",
+        "Keep Selection and V7 HOLD; recombination fitness benefit remains untested."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_supply_runs": 0,
+        "runtime_changes": 0,
+        "mixed_parentage_full_validated": true,
+        "birth_ancestry_event_full_validated": true,
+        "natural_pairing_producer_review_required": true,
+        "pairing_stage_order_review_required": true,
+        "second_parent_cost_owner_review_required": true,
+        "ancestry_event_observer_review_required": true,
+        "posthoc_supply_threshold": false,
+        "runtime_pairing_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-SPARSE-MIXED-PARENTAGE-BIRTH-ABI-ANCESTRY-EVENT-ENGINEERING",
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Registered next zero-Simulation source-first review only; not yet executed.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

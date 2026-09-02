@@ -4891,6 +4891,19 @@
         "EVID-SUBJECT-HEREDITY-TWO-PARENT-BIRTH-ABI-INTEGRATION"
       ],
       "next_p0": "ENGINEER_SPARSE_MIXED_GENETIC_PARENTAGE_BIRTH_ABI_AND_ANCESTRY_EVENT"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-SPARSE-MIXED-PARENTAGE-BIRTH-ABI-ANCESTRY-EVENT-ENGINEERING",
+      "experiment_id": "ENGINEER_SPARSE_MIXED_GENETIC_PARENTAGE_BIRTH_ABI_AND_ANCESTRY_EVENT",
+      "status": "ACCEPT_SPARSE_MIXED_PARENTAGE_AND_BOUNDED_BIRTH_ANCESTRY_FULL_NATURAL_PAIRING_REVIEW_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.473_sparse_mixed_genetic_parentage_birth_abi_ancestry_event工程实现.md",
+      "decision": "Accept E3 after bounded FULL. The optional two-parent Birth ABI may now sparsely override only explicit request rows, preserving exact ordinary single-parent complement births without sentinel donors or forced mates; EntityState and SubjectVM share the same request mapping, and committed birth provenance can be materialized as bounded 1/2-parent ancestry events without reinterpreting legacy lineage_id or storing an unbounded DAG. Keep production natural reproduction single-parent because no coparent producer exists. Next perform a separate zero-Simulation source-first review of natural local reciprocal producer insertion/cost/observer semantics before any runtime implementation. Selection and V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-SPARSE-MIXED-PARENTAGE-BIRTH-ABI-ANCESTRY-EVENT-ENGINEERING",
+        "EVID-SUBJECT-HEREDITY-RECIPROCAL-SUPPLY-MIXED-PARENTAGE-ANCESTRY-REVIEW",
+        "EVID-SUBJECT-HEREDITY-TWO-PARENT-BIRTH-ABI-INTEGRATION"
+      ],
+      "next_p0": "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_RUNTIME_INTEGRATION_ADMISSION_AFTER_MIXED_PARENTAGE"
     }
   ]
 }

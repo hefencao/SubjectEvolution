@@ -11797,6 +11797,65 @@
         "EVID-SUBJECT-HEREDITY-TWO-PARENT-BIRTH-ABI-INTEGRATION"
       ],
       "claim_boundary": "Zero-Simulation source/design admission only. It accepts a generic sparse mixed-parentage ABI extension and bounded birth-event ancestry materializer as prerequisites. It does not establish natural runtime pairing, sufficient pair supply, environment adequacy, recombination fitness benefit, ancestry-aware Selection, V7, knowledge propagation or Goal capability."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-SPARSE-MIXED-PARENTAGE-BIRTH-ABI-ANCESTRY-EVENT-ENGINEERING",
+      "experiment_id": "ENGINEER_SPARSE_MIXED_GENETIC_PARENTAGE_BIRTH_ABI_AND_ANCESTRY_EVENT",
+      "evidence_class": "ENGINEERING_INTEGRATION",
+      "status": "SPARSE_MIXED_PARENTAGE_BIRTH_ABI_BOUNDED_ANCESTRY_EVENT_FULL_VALIDATED",
+      "source_doc": "docs/迭代/v0.473_sparse_mixed_genetic_parentage_birth_abi_ancestry_event工程实现.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "engineering_version": "0.275.0",
+      "findings": {
+        "genetic_parentage_schema": "canonical-sparse-two-parent-genetic-parentage-v2",
+        "sparse_request_indexed_override": true,
+        "default_genetic_parentage_none_single_parent_exact": true,
+        "dense_full_batch_compatibility": true,
+        "mixed_single_two_parent_batch": true,
+        "zero_or_sentinel_parent_identity": false,
+        "forced_unpaired_mate": false,
+        "invalid_sparse_request_indices_fail_before_world_mutation": true,
+        "entity_sparse_genotype_override": true,
+        "entity_immediate_parentage_sparse_override": true,
+        "subject_vm_sparse_request_mapping": true,
+        "natural_mate_choice": false,
+        "birth_ancestry_event_materializer": true,
+        "birth_ancestry_event_uses_committed_allocation": true,
+        "birth_ancestry_event_uses_child_subject_ids": true,
+        "birth_ancestry_event_reads_lineage_id": false,
+        "persistent_runtime_ancestry_dag": false,
+        "production_genetic_parentage_producer_present": false,
+        "dedicated_contract_tests_passed": 16,
+        "focused_regression_tests_passed": 35,
+        "full_validation_core_test_files": 286,
+        "full_validation_batches": "63/63",
+        "full_validation_shards": 5,
+        "full_validation_complete": true,
+        "full_validation_passed": true,
+        "full_validation_nonzero_batches": 0,
+        "full_validation_timeouts": 0,
+        "full_validation_source_tree_sha256": "037fb88077461edd85ae2705a428eee29283a5ec8d7940c591d9df417a9c66b2",
+        "fresh_supply_runs": 0,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.473_sparse_mixed_genetic_parentage_birth_abi_ancestry_event工程实现.md",
+        "src/se/evolution/lifecycle.py",
+        "src/se/runtime/state.py",
+        "src/se/runtime/birth_heredity.py",
+        "src/se/runtime/birth_ancestry.py",
+        "tests/test_two_parent_birth_abi.py",
+        "docs/ARCHITECTURE.md",
+        "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-RECIPROCAL-SUPPLY-MIXED-PARENTAGE-ANCESTRY-REVIEW",
+        "EVID-SUBJECT-HEREDITY-TWO-PARENT-BIRTH-ABI-INTEGRATION",
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT"
+      ],
+      "claim_boundary": "Engineering integration only. Establishes sparse mixed single/two-parent Birth representation and a bounded immediate genetic-provenance event seam under explicit caller-provided parentage. It does not establish or implement a natural coparent producer, adequate ecological pair supply, mate preference/search, environment change, recombination fitness benefit, ancestry-aware Selection qualification, V7, knowledge propagation or Goal capability."
     }
   ]
 }

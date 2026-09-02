@@ -16,6 +16,7 @@ from se.evolution.lifecycle import (
     canonical_genetic_parentage_plan,
     plan_birth_allocations,
 )
+from se.runtime.birth_ancestry import materialize_birth_ancestry_events
 from se.runtime.birth_heredity import inherit_subject_vm_births_from_allocation
 from se.runtime.sim import Simulation
 from se.runtime.state import EntityState
@@ -43,7 +44,7 @@ def _entity_cfg():
     base = load_config(ROOT / "configs" / "mvp_short_k1_compat.json")
     return replace(
         base,
-        world=replace(base.world, initial_entities=3, max_entities=5),
+        world=replace(base.world, initial_entities=3, max_entities=6),
         policy=replace(base.policy, mutation_probability=0.0, mutation_std=0.0),
         differentiation=replace(
             base.differentiation, mutation_probability=0.0, mutation_std=0.0
@@ -530,3 +531,243 @@ def test_subject_vm_recombined_batch_failure_does_not_publish_earlier_child() ->
     np.testing.assert_array_equal(runtime.storage.occupied, before_occupied)
     for name, expected in before_parent_structure.items():
         np.testing.assert_array_equal(getattr(runtime.storage, name)[:2], expected)
+
+
+
+def _mixed_birth_request(state: EntityState) -> BirthRequestPlan:
+    physical = np.asarray([0, 1, 2], dtype=np.int32)
+    genetic = canonical_genetic_parentage_plan(
+        parent_a_indices=np.asarray([2], dtype=np.int32),
+        parent_b_indices=np.asarray([0], dtype=np.int32),
+        parent_a_entity_ids=state.entity_id[[2]],
+        parent_a_subject_ids=state.primary_subject_id[[2]],
+        parent_b_entity_ids=state.entity_id[[0]],
+        parent_b_subject_ids=state.primary_subject_id[[0]],
+        birth_request_indices=np.asarray([1], dtype=np.int32),
+    )
+    return BirthRequestPlan(
+        source_rows=np.asarray([10, 11, 12], dtype=np.int32),
+        parent_indices=physical,
+        parent_entity_ids=state.entity_id[physical].copy(),
+        parent_subject_ids=state.primary_subject_id[physical].copy(),
+        tick=7,
+        genetic_parentage=genetic,
+        capacity_arbitration=state.cfg.entities.reproduction_capacity_arbitration,
+        capacity_candidate_count=3,
+        capacity_available_slots=len(state.free_slots),
+    )
+
+
+def test_sparse_parentage_canonicalizes_request_rows_with_complete_parent_pairs() -> None:
+    plan = canonical_genetic_parentage_plan(
+        parent_a_indices=np.asarray([8, 6], dtype=np.int32),
+        parent_b_indices=np.asarray([7, 5], dtype=np.int32),
+        parent_a_entity_ids=np.asarray([80, 60], dtype=np.uint64),
+        parent_a_subject_ids=np.asarray([800, 600], dtype=np.uint64),
+        parent_b_entity_ids=np.asarray([70, 50], dtype=np.uint64),
+        parent_b_subject_ids=np.asarray([700, 500], dtype=np.uint64),
+        birth_request_indices=np.asarray([2, 0], dtype=np.int32),
+    )
+    assert plan.birth_request_indices is not None
+    assert plan.birth_request_indices.tolist() == [0, 2]
+    # Request-row sorting and within-pair stable-ID canonicalization move the
+    # dense parent row and both stable identity fields together.
+    assert plan.parent_a_indices.tolist() == [5, 7]
+    assert plan.parent_b_indices.tolist() == [6, 8]
+    assert plan.parent_a_entity_ids.tolist() == [50, 70]
+    assert plan.parent_a_subject_ids.tolist() == [500, 700]
+    assert plan.parent_b_entity_ids.tolist() == [60, 80]
+    assert plan.parent_b_subject_ids.tolist() == [600, 800]
+
+
+def test_entity_mixed_birth_batch_overrides_only_sparse_recombinant_request() -> None:
+    state = _entity_state()
+    allocation = _allocate(state, _mixed_birth_request(state))
+    parents, newborns = state.commit_births(allocation)
+    assert parents.tolist() == [0, 1, 2]
+    assert newborns.size == 3
+    first, recombinant, last = [int(row) for row in newborns.tolist()]
+
+    assert state.genetic_parent_count[newborns].tolist() == [1, 2, 1]
+    assert state.genetic_parent_entity_ids[first].tolist() == [1, 0]
+    assert state.genetic_parent_subject_ids[first].tolist() == [1001, 0]
+    assert state.genetic_parent_entity_ids[recombinant].tolist() == [1, 3]
+    assert state.genetic_parent_subject_ids[recombinant].tolist() == [1001, 1003]
+    assert state.genetic_parent_entity_ids[last].tolist() == [3, 0]
+    assert state.genetic_parent_subject_ids[last].tolist() == [1003, 0]
+
+    np.testing.assert_array_equal(
+        state.genotype[first], np.full(state.genotype_size, 0.125, dtype=np.float32)
+    )
+    np.testing.assert_array_equal(
+        state.genotype[last], np.full(state.genotype_size, 0.75, dtype=np.float32)
+    )
+    assert np.all(
+        np.isin(
+            state.genotype[recombinant],
+            np.asarray([0.125, 0.75], dtype=np.float32),
+        )
+    )
+    assert not np.any(state.genotype[recombinant] == np.float32(-0.75))
+    np.testing.assert_array_equal(state.lineage_id[newborns], state.lineage_id[parents])
+
+
+def test_sparse_parentage_duplicate_and_out_of_range_request_indices_fail_before_world_mutation() -> None:
+    state = _entity_state()
+    before_alive = state.alive.copy()
+    before_free_slots = list(state.free_slots)
+    before_next_id = int(state.next_entity_id)
+
+    with pytest.raises(ValueError, match="unique and canonical ascending"):
+        canonical_genetic_parentage_plan(
+            parent_a_indices=np.asarray([0, 0], dtype=np.int32),
+            parent_b_indices=np.asarray([2, 2], dtype=np.int32),
+            parent_a_entity_ids=state.entity_id[[0, 0]],
+            parent_a_subject_ids=state.primary_subject_id[[0, 0]],
+            parent_b_entity_ids=state.entity_id[[2, 2]],
+            parent_b_subject_ids=state.primary_subject_id[[2, 2]],
+            birth_request_indices=np.asarray([1, 1], dtype=np.int32),
+        )
+
+    invalid = canonical_genetic_parentage_plan(
+        parent_a_indices=np.asarray([0], dtype=np.int32),
+        parent_b_indices=np.asarray([2], dtype=np.int32),
+        parent_a_entity_ids=state.entity_id[[0]],
+        parent_a_subject_ids=state.primary_subject_id[[0]],
+        parent_b_entity_ids=state.entity_id[[2]],
+        parent_b_subject_ids=state.primary_subject_id[[2]],
+        birth_request_indices=np.asarray([3], dtype=np.int32),
+    )
+    physical = np.asarray([0, 1, 2], dtype=np.int32)
+    request = BirthRequestPlan(
+        source_rows=np.asarray([0, 1, 2], dtype=np.int32),
+        parent_indices=physical,
+        parent_entity_ids=state.entity_id[physical].copy(),
+        parent_subject_ids=state.primary_subject_id[physical].copy(),
+        tick=9,
+        genetic_parentage=invalid,
+        capacity_arbitration=state.cfg.entities.reproduction_capacity_arbitration,
+        capacity_candidate_count=3,
+        capacity_available_slots=len(state.free_slots),
+    )
+    with pytest.raises(ValueError, match="outside the birth-request batch"):
+        _allocate(state, request)
+    np.testing.assert_array_equal(state.alive, before_alive)
+    assert state.free_slots == before_free_slots
+    assert int(state.next_entity_id) == before_next_id
+
+
+def test_dense_compatibility_parentage_matches_explicit_full_override() -> None:
+    dense = _entity_state()
+    explicit = _entity_state()
+    dense_plan = _two_parent_plan(dense)
+    explicit_base = _two_parent_plan(explicit)
+    explicit_plan = canonical_genetic_parentage_plan(
+        parent_a_indices=explicit_base.parent_a_indices,
+        parent_b_indices=explicit_base.parent_b_indices,
+        parent_a_entity_ids=explicit_base.parent_a_entity_ids,
+        parent_a_subject_ids=explicit_base.parent_a_subject_ids,
+        parent_b_entity_ids=explicit_base.parent_b_entity_ids,
+        parent_b_subject_ids=explicit_base.parent_b_subject_ids,
+        birth_request_indices=np.asarray([0], dtype=np.int32),
+    )
+    _, dense_children = dense.commit_births(
+        _allocate(dense, _birth_request(dense, dense_plan))
+    )
+    _, explicit_children = explicit.commit_births(
+        _allocate(explicit, _birth_request(explicit, explicit_plan))
+    )
+    a, b = int(dense_children[0]), int(explicit_children[0])
+    np.testing.assert_array_equal(dense.genotype[a], explicit.genotype[b])
+    np.testing.assert_array_equal(
+        dense.genetic_parent_entity_ids[a], explicit.genetic_parent_entity_ids[b]
+    )
+    np.testing.assert_array_equal(
+        dense.genetic_parent_subject_ids[a], explicit.genetic_parent_subject_ids[b]
+    )
+
+
+def test_subject_vm_mixed_dispatch_uses_sparse_request_rows_without_choosing_mates() -> None:
+    entity_ids = np.asarray([10, 20, 30, 40, 50, 60], dtype=np.uint64)
+    subject_ids = np.asarray([110, 120, 130, 140, 150, 160], dtype=np.uint64)
+    fake = _FakeSubjectVM()
+    sim = object.__new__(Simulation)
+    sim.subject_vm = fake
+    sim.entities = SimpleNamespace(entity_id=entity_ids, primary_subject_id=subject_ids)
+    sim.cfg = SimpleNamespace(run=SimpleNamespace(seed=77))
+    genetic = canonical_genetic_parentage_plan(
+        parent_a_indices=np.asarray([2], dtype=np.int32),
+        parent_b_indices=np.asarray([0], dtype=np.int32),
+        parent_a_entity_ids=entity_ids[[2]],
+        parent_a_subject_ids=subject_ids[[2]],
+        parent_b_entity_ids=entity_ids[[0]],
+        parent_b_subject_ids=subject_ids[[0]],
+        birth_request_indices=np.asarray([1], dtype=np.int32),
+    )
+    request = BirthRequestPlan(
+        source_rows=np.asarray([0, 1, 2], dtype=np.int32),
+        parent_indices=np.asarray([0, 1, 2], dtype=np.int32),
+        parent_entity_ids=entity_ids[[0, 1, 2]],
+        parent_subject_ids=subject_ids[[0, 1, 2]],
+        tick=5,
+        genetic_parentage=genetic,
+    )
+    allocation = BirthAllocationPlan(
+        requests=request,
+        slots=np.asarray([3, 4, 5], dtype=np.int32),
+        offspring_entity_ids=entity_ids[[3, 4, 5]],
+        free_pool_version=0,
+    )
+    inherit_subject_vm_births_from_allocation(
+        sim,
+        allocation,
+        np.asarray([0, 1, 2], dtype=np.int32),
+        np.asarray([3, 4, 5], dtype=np.int32),
+    )
+    assert [call[0] for call in fake.calls] == ["two", "single"]
+    _, two_args, two_kwargs = fake.calls[0]
+    np.testing.assert_array_equal(two_args[0], np.asarray([0], dtype=np.int32))
+    np.testing.assert_array_equal(two_args[1], np.asarray([2], dtype=np.int32))
+    np.testing.assert_array_equal(two_args[2], np.asarray([4], dtype=np.int32))
+    assert two_kwargs == {"run_seed": 77}
+    _, single_args, single_kwargs = fake.calls[1]
+    np.testing.assert_array_equal(single_args[0], np.asarray([0, 2], dtype=np.int32))
+    np.testing.assert_array_equal(single_args[1], np.asarray([3, 5], dtype=np.int32))
+    assert single_kwargs == {}
+
+
+def test_birth_ancestry_event_materializes_mixed_provenance_without_lineage_owner() -> None:
+    entity_ids = np.asarray([10, 20, 30, 40, 50, 60], dtype=np.uint64)
+    subject_ids = np.asarray([110, 120, 130, 140, 150, 160], dtype=np.uint64)
+    genetic = canonical_genetic_parentage_plan(
+        parent_a_indices=np.asarray([2], dtype=np.int32),
+        parent_b_indices=np.asarray([0], dtype=np.int32),
+        parent_a_entity_ids=entity_ids[[2]],
+        parent_a_subject_ids=subject_ids[[2]],
+        parent_b_entity_ids=entity_ids[[0]],
+        parent_b_subject_ids=subject_ids[[0]],
+        birth_request_indices=np.asarray([1], dtype=np.int32),
+    )
+    request = BirthRequestPlan(
+        source_rows=np.asarray([0, 1, 2], dtype=np.int32),
+        parent_indices=np.asarray([0, 1, 2], dtype=np.int32),
+        parent_entity_ids=entity_ids[[0, 1, 2]],
+        parent_subject_ids=subject_ids[[0, 1, 2]],
+        tick=19,
+        genetic_parentage=genetic,
+    )
+    allocation = BirthAllocationPlan(
+        requests=request,
+        slots=np.asarray([3, 4, 5], dtype=np.int32),
+        offspring_entity_ids=entity_ids[[3, 4, 5]],
+        free_pool_version=0,
+    )
+    event = materialize_birth_ancestry_events(
+        allocation, subject_ids[[3, 4, 5]]
+    )
+    assert event.tick == 19 and event.size == 3
+    assert event.child_entity_ids.tolist() == [40, 50, 60]
+    assert event.child_subject_ids.tolist() == [140, 150, 160]
+    assert event.genetic_parent_count.tolist() == [1, 2, 1]
+    assert event.genetic_parent_entity_ids.tolist() == [[10, 0], [10, 30], [30, 0]]
+    assert event.genetic_parent_subject_ids.tolist() == [[110, 0], [110, 130], [130, 0]]

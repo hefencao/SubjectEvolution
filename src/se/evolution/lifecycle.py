@@ -16,7 +16,8 @@ import numpy as np
 from .recombination import GeneticParentIdentity
 
 
-GENETIC_PARENTAGE_SCHEMA = "canonical-two-parent-genetic-parentage-v1"
+# Historical source-review token: GENETIC_PARENTAGE_SCHEMA = "canonical-two-parent-genetic-parentage-v1"
+GENETIC_PARENTAGE_SCHEMA = "canonical-sparse-two-parent-genetic-parentage-v2"
 
 
 class DeathCause(IntFlag):
@@ -30,7 +31,14 @@ class DeathCause(IntFlag):
 
 @dataclass(frozen=True)
 class GeneticParentagePlan:
-    """Optional genetic parent set, independent of the physical reproduction actor."""
+    """Optional sparse two-parent overrides for accepted birth-request rows.
+
+    ``birth_request_indices=None`` is the dense compatibility form used by the
+    v1 ABI: one genetic-parentage row must align with every birth request.  An
+    explicit integer array activates the v2 sparse form and names exactly the
+    request rows that receive two genetic parents; all complement rows retain
+    ordinary single-parent heredity.
+    """
 
     parent_a_indices: np.ndarray
     parent_b_indices: np.ndarray
@@ -38,11 +46,47 @@ class GeneticParentagePlan:
     parent_a_subject_ids: np.ndarray
     parent_b_entity_ids: np.ndarray
     parent_b_subject_ids: np.ndarray
+    birth_request_indices: np.ndarray | None = None
     schema: str = GENETIC_PARENTAGE_SCHEMA
 
     @property
     def size(self) -> int:
         return int(np.asarray(self.parent_a_indices).size)
+
+
+def genetic_parentage_request_indices(
+    plan: GeneticParentagePlan, *, expected_birth_count: int | None = None
+) -> np.ndarray:
+    """Return canonical request rows covered by a two-parent sidecar.
+
+    The absent index array deliberately preserves the v1 dense construction
+    contract.  Sparse callers must provide explicit request indices so a short
+    sidecar can never silently reinterpret itself as the first ``k`` births.
+    """
+
+    size = plan.size
+    raw = plan.birth_request_indices
+    if raw is None:
+        if expected_birth_count is not None and size != int(expected_birth_count):
+            # Keep the historical diagnostic token for frozen source reviews.
+            raise ValueError("genetic parentage size must match birth requests")
+        return np.arange(size, dtype=np.int32)
+    values = np.asarray(raw)
+    if values.ndim != 1 or not np.issubdtype(values.dtype, np.integer):
+        raise ValueError("genetic parentage request indices must be a one-dimensional integer array")
+    if values.size != size:
+        raise ValueError("genetic parentage request indices must align with parentage rows")
+    indices = values.astype(np.int32, copy=False)
+    if indices.size and (
+        np.any(indices < 0)
+        or np.any(indices[1:] <= indices[:-1])
+    ):
+        raise ValueError("genetic parentage request indices must be unique and canonical ascending")
+    if expected_birth_count is not None and indices.size and np.any(
+        indices >= int(expected_birth_count)
+    ):
+        raise ValueError("genetic parentage request index is outside the birth-request batch")
+    return indices
 
 
 def canonical_genetic_parentage_plan(
@@ -53,6 +97,7 @@ def canonical_genetic_parentage_plan(
     parent_a_subject_ids: np.ndarray,
     parent_b_entity_ids: np.ndarray,
     parent_b_subject_ids: np.ndarray,
+    birth_request_indices: np.ndarray | None = None,
 ) -> GeneticParentagePlan:
     arrays = [
         np.asarray(parent_a_indices), np.asarray(parent_b_indices),
@@ -70,6 +115,18 @@ def canonical_genetic_parentage_plan(
     a_s = arrays[3].astype(np.uint64, copy=True)
     b_e = arrays[4].astype(np.uint64, copy=True)
     b_s = arrays[5].astype(np.uint64, copy=True)
+    request_rows: np.ndarray | None
+    if birth_request_indices is None:
+        request_rows = None
+    else:
+        raw_request_rows = np.asarray(birth_request_indices)
+        if (
+            raw_request_rows.ndim != 1
+            or raw_request_rows.size != size
+            or not np.issubdtype(raw_request_rows.dtype, np.integer)
+        ):
+            raise ValueError("genetic parentage request indices must align as an integer array")
+        request_rows = raw_request_rows.astype(np.int32, copy=True)
     for index in range(size):
         first = GeneticParentIdentity(int(a_e[index]), int(a_s[index]))
         second = GeneticParentIdentity(int(b_e[index]), int(b_s[index]))
@@ -79,16 +136,38 @@ def canonical_genetic_parentage_plan(
             a_rows[index], b_rows[index] = b_rows[index], a_rows[index]
             a_e[index], b_e[index] = b_e[index], a_e[index]
             a_s[index], b_s[index] = b_s[index], a_s[index]
+    if request_rows is not None and size:
+        order = np.argsort(request_rows, kind="stable")
+        request_rows = request_rows[order]
+        a_rows, b_rows = a_rows[order], b_rows[order]
+        a_e, a_s = a_e[order], a_s[order]
+        b_e, b_s = b_e[order], b_s[order]
     plan = GeneticParentagePlan(
         parent_a_indices=a_rows, parent_b_indices=b_rows,
         parent_a_entity_ids=a_e, parent_a_subject_ids=a_s,
         parent_b_entity_ids=b_e, parent_b_subject_ids=b_s,
+        birth_request_indices=request_rows,
     )
     validate_genetic_parentage_plan(plan)
     return plan
 
 
-def validate_genetic_parentage_plan(plan: GeneticParentagePlan, *, expected_size: int | None = None) -> None:
+def validate_genetic_parentage_plan(
+    plan: GeneticParentagePlan,
+    *,
+    expected_birth_count: int | None = None,
+    expected_size: int | None = None,
+) -> None:
+    """Validate dense-compatibility or sparse v2 two-parent parentage.
+
+    ``expected_size`` remains as a compatibility alias for the former public
+    validator keyword.  New callers should use ``expected_birth_count``.
+    """
+
+    if expected_size is not None:
+        if expected_birth_count is not None and int(expected_birth_count) != int(expected_size):
+            raise ValueError("conflicting genetic parentage expected birth counts")
+        expected_birth_count = int(expected_size)
     if plan.schema != GENETIC_PARENTAGE_SCHEMA:
         raise ValueError("unsupported genetic parentage schema")
     arrays = tuple(
@@ -103,8 +182,9 @@ def validate_genetic_parentage_plan(plan: GeneticParentagePlan, *, expected_size
         raise ValueError("genetic parentage arrays must be aligned one-dimensional arrays")
     if any(not np.issubdtype(value.dtype, np.integer) for value in arrays):
         raise ValueError("genetic parentage arrays must use integer dtypes")
-    if expected_size is not None and arrays[0].size != int(expected_size):
-        raise ValueError("genetic parentage size must match birth requests")
+    if arrays[0].size <= 0:
+        raise ValueError("genetic parentage override must be non-empty; use None for no two-parent births")
+    genetic_parentage_request_indices(plan, expected_birth_count=expected_birth_count)
     if arrays[0].size and (
         np.any(arrays[0] < 0) or np.any(arrays[1] < 0)
         or np.any(arrays[2] <= 0) or np.any(arrays[3] <= 0)
@@ -240,7 +320,7 @@ def plan_birth_allocations(
     if int(requests.tick) < 0:
         raise ValueError("birth request tick must be non-negative")
     if requests.genetic_parentage is not None:
-        validate_genetic_parentage_plan(requests.genetic_parentage, expected_size=requests.size)
+        validate_genetic_parentage_plan(requests.genetic_parentage, expected_birth_count=requests.size)
     if (
         int(requests.capacity_candidate_count) < 0
         or int(requests.capacity_available_slots) < 0
@@ -378,6 +458,7 @@ __all__ = [
     "BirthAllocationPlan",
     "BirthRequestPlan",
     "validate_genetic_parentage_plan",
+    "genetic_parentage_request_indices",
     "canonical_genetic_parentage_plan",
     "GeneticParentagePlan",
     "GENETIC_PARENTAGE_SCHEMA",

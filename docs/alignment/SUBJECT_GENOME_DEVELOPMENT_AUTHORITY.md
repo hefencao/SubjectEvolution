@@ -234,14 +234,14 @@ newborn 必须从 genotype 重新形成 phenotype；不得把亲代运行时的�
 
 frozen ordinary-world opportunity audit 已排除 primary reciprocal supply 的“绝对为零”解释，但观察尺度仍很稀疏；该稀疏性只作描述，不形成结果后 adequacy threshold。它使 natural integration 前的工程 prerequisite 从抽象要求收敛为两个明确 owner contract：
 
-- **mixed parentage**：现有 all-or-none `GeneticParentagePlan v1` 必须扩成 sparse request-indexed two-parent override；unpaired accepted births继续 exact single-parent，禁止 zero/sentinel donor 与 forced mate；
-- **ancestry measurement**：长期 ancestry 不重解释 legacy `lineage_id`，也不在 EntityState 常驻无界历史 DAG；以 committed `BirthAllocationPlan` + 注册后的 child subject identity 物化 bounded per-birth ancestry event，study/observer按需要流式递推 tracked ancestry。
+- **mixed parentage**：default-off Birth ABI 已支持 sparse request-indexed two-parent override；unpaired accepted births继续 exact single-parent，不使用 zero/sentinel donor，也不强造 mate；
+- **ancestry measurement**：长期 ancestry 不重解释 legacy `lineage_id`，也不在 EntityState 常驻无界历史 DAG；committed `BirthAllocationPlan` + 注册后的 child subject identity 已可物化 bounded per-birth single-parent/two-parent ancestry event，study/observer按需要流式递推 tracked ancestry。
 
-这两个 prerequisite 只扩展 default-off Birth/provenance ABI，不产生 natural coparent。local reciprocal producer、environment/encounter调整、mate preference/search、Selection/V7 仍需后续独立准入。
+这两个 prerequisite 已作为 shared-runtime/default-off substrate 完成工程与 FULL，但仍不产生 natural coparent。local reciprocal producer、environment/encounter调整、mate preference/search、Selection/V7 仍需后续独立准入。
 
 ## 11. 当前治理状态
 
-- Genome / developmental ownership：整体仍为 **ARCHITECTURE HYPOTHESIS / NOT IMPLEMENTED**；其中 same-config fixed-locus two-parent recombination bridge 与 optional Birth/即时 ancestry integration 已完成 default-off shared-runtime FULL。frozen ordinary-world audit 已观察到 primary local reciprocal opportunity 非零，但 supply scale 只作 sparse 描述；mixed sparse parentage + bounded birth-event ancestry prerequisite 已 source-first 准入工程，natural coparent producer 仍不存在，因此 unassisted birth 仍是 single-parent；
+- Genome / developmental ownership：整体仍为 **ARCHITECTURE HYPOTHESIS / NOT IMPLEMENTED**；其中 same-config fixed-locus two-parent recombination bridge、sparse mixed single-parent/two-parent Birth ABI、即时 parentage 与 bounded birth-event ancestry 已完成 default-off shared-runtime FULL。frozen ordinary-world audit 已观察到 primary local reciprocal opportunity 非零，但 supply scale 只作 sparse 描述；natural coparent producer 仍不存在，因此 unassisted birth 仍是 single-parent；
 - birth-time latent ownership：只进入长期 graph architecture 对齐，**尚未 mechanism-admitted**；
 - fully dynamic lifetime ownership：在 graph alignment 中保留完整长期设计，**当前明确不实现**；
 - Selection 的近期 scientific next action 只由 active machine state 与 fresh evidence 决定；本架构文件不能替代实验准入、结果或下一实验决策。

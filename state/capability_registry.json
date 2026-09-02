@@ -1316,11 +1316,12 @@
     },
     {
       "id": "CAP-SUBJECT-HEREDITY-SINGLE-PARENT-CLONAL",
-      "status": "PRODUCTION_DEFAULT_SINGLE_PARENT_WITH_OPTIONAL_TWO_PARENT_BIRTH_ABI",
+      "status": "PRODUCTION_DEFAULT_SINGLE_PARENT_WITH_DEFAULT_OFF_SPARSE_MIXED_TWO_PARENT_BIRTH_ABI",
       "maturity_level": "L3_PRODUCTION_CORE",
-      "claim": "Ordinary production conflict resolution still emits one physical/genetic parent and therefore natural unassisted births remain single-parent clonal heredity plus mutation. The Birth ABI now also accepts an explicit optional canonical two-parent genetic donor sidecar; this does not change the default because production has no coparent producer.",
+      "claim": "Ordinary production conflict resolution still emits one physical/genetic parent, so unassisted natural births remain single-parent clonal heredity plus mutation. The default-off Birth ABI can now carry sparse request-indexed canonical two-parent overrides within the same accepted batch, leaving all unpaired requests exact single-parent; production has no coparent producer.",
       "source_docs": [
         "docs/ARCHITECTURE.md",
+        "docs/迭代/v0.473_sparse_mixed_genetic_parentage_birth_abi_ancestry_event工程实现.md",
         "docs/迭代/v0.469_two_parent_genetic_parentage_birth_abi工程实现.md",
         "docs/迭代/v0.468_fixed_locus_two_parent_recombination_kernel工程实现.md",
         "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md",
@@ -1328,6 +1329,7 @@
         "docs/results/SUBJECT_NN_NATURAL_STRUCTURAL_INHERITANCE_CROSS_GENERATION_REPLICATION.md"
       ],
       "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-SPARSE-MIXED-PARENTAGE-BIRTH-ABI-ANCESTRY-EVENT-ENGINEERING",
         "EVID-SUBJECT-HEREDITY-TWO-PARENT-BIRTH-ABI-INTEGRATION",
         "EVID-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW",
         "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION",
@@ -1335,10 +1337,11 @@
         "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW",
         "EVID-SUBJECT-NN-GENERIC-FIXED-LOCUS-TWO-PARENT-RECOMBINATION-IMPLEMENTATION"
       ],
-      "emergence_role": "Current production default/fallback heredity. E2 permits explicit two-parent donor composition at the ABI, but natural reproduction remains single-parent until a separately admitted coparent acquisition/cost mechanism exists.",
+      "emergence_role": "Current production default/fallback heredity. Explicit callers can compose sparse two-parent hereditary donors for selected birth rows and emit bounded ancestry provenance, but natural reproduction remains single-parent until a separately admitted coparent producer exists.",
       "limits": [
         "Production conflict resolution has no natural second-parent/coparent producer",
-        "Optional two-parent Birth ABI is development-supported but not a natural mating policy or ecological mechanism",
+        "Sparse mixed two-parent Birth ABI is development-supported but not a natural mating policy or ecological mechanism",
+        "Birth ancestry events are immediate bounded provenance, not an unbounded ancestry DAG or Selection qualification",
         "legacy lineage_id remains a single-lineage compatibility label and is insufficient for recombinant genetic ancestry claims"
       ]
     },
@@ -1390,31 +1393,35 @@
     },
     {
       "id": "CAP-SUBJECT-HEREDITY-TWO-PARENT-FIXED-LOCUS-RECOMBINATION",
-      "status": "DEVELOPMENT_SUPPORTED_DEFAULT_OFF_BIRTH_ABI_NO_NATURAL_COPARENT_PRODUCER",
+      "status": "DEVELOPMENT_SUPPORTED_DEFAULT_OFF_SPARSE_MIXED_BIRTH_ABI_BOUNDED_ANCESTRY_NO_NATURAL_COPARENT_PRODUCER",
       "maturity_level": "L2_DEVELOPMENT_SUPPORTED",
-      "claim": "A default-off same-config fixed-locus two-parent heredity path is integrated through the Birth ABI: callers may supply a canonical two-parent genetic donor sidecar distinct from the physical reproduction initiator; entity genotype and SubjectVM structural loci recombine with checkpoint/clone-safe immediate ancestry and transactional fail-closed publication. Ordinary production conflict resolution emits no such sidecar, so unassisted natural reproduction remains single-parent.",
+      "claim": "A default-off same-config fixed-locus two-parent heredity path is integrated through a sparse mixed Birth ABI: callers may select only explicit birth-request rows for canonical two-parent genetic donors while the complement remains exact single-parent. Entity genotype and SubjectVM structural loci recombine on those rows with transactional validation; immediate parentage and a pure committed-birth ancestry event seam provide bounded provenance. Ordinary production conflict resolution emits no coparent sidecar.",
       "source_docs": [
         "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
+        "docs/迭代/v0.473_sparse_mixed_genetic_parentage_birth_abi_ancestry_event工程实现.md",
         "docs/迭代/v0.469_two_parent_genetic_parentage_birth_abi工程实现.md",
         "docs/迭代/v0.468_fixed_locus_two_parent_recombination_kernel工程实现.md",
         "docs/迭代/v0.467_cross_parent_recombination_minimal_abi_probe_ancestry_source-first审查.md",
         "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md"
       ],
       "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-SPARSE-MIXED-PARENTAGE-BIRTH-ABI-ANCESTRY-EVENT-ENGINEERING",
         "EVID-SUBJECT-HEREDITY-TWO-PARENT-BIRTH-ABI-INTEGRATION",
         "EVID-SUBJECT-NN-GENERIC-FIXED-LOCUS-TWO-PARENT-RECOMBINATION-IMPLEMENTATION",
         "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW",
         "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW",
         "EVID-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW"
       ],
-      "emergence_role": "Development-supported horizontal genetic-composition substrate at the Birth ABI. It removes the missing recombination/ancestry seam but does not itself create natural encounters, mate choice or ecological two-parent reproduction.",
+      "emergence_role": "Development-supported horizontal genetic-composition and provenance substrate at the Birth ABI, including facultative mixed batches. It removes the representation/measurement prerequisite but does not create natural encounters, mate choice or ecological two-parent reproduction.",
       "limits": [
         "No production coparent candidate/acquisition producer; ordinary natural births still omit genetic_parentage and remain single-parent",
         "No mate preference/search semantics, second-parent energy/fertility contribution or full dual-parent/recombination ecological cost model",
+        "Sparse override indices are explicit caller input; this capability does not infer or choose donors",
+        "Birth ancestry event materialization is bounded immediate provenance and does not retain arbitrary-depth ancestry history",
         "Same-config fixed loci are a bridge, not variable-length genome/gene-duplication/evolvable homology",
         "Whole-node/whole-edge allele only; field-wise, semantic and numeric-adjacency crossover are not admitted",
         "Mechanical compatibility neutralization is explicit recombination load; no retry-until-valid",
-        "legacy lineage_id is not complete recombinant ancestry; ancestry-aware metrics are required before heredity/Selection claims"
+        "legacy lineage_id is not complete recombinant ancestry; ancestry-aware metrics remain required before heredity/Selection claims"
       ]
     }
   ]

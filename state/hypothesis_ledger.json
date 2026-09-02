@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_HEREDITY_SPARSE_MIXED_PARENTAGE_ANCESTRY_EVENT_ENGINEERING_NEXT_RUNTIME_PAIRING_HOLD",
+      "status": "ACTIVE_HEREDITY_SPARSE_MIXED_PARENTAGE_FULL_NATURAL_RECIPROCAL_RUNTIME_ADMISSION_REVIEW_NEXT",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2332,14 +2332,14 @@
             "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW"
           ],
           "next_experiment_ids": [
-            "ENGINEER_SPARSE_MIXED_GENETIC_PARENTAGE_BIRTH_ABI_AND_ANCESTRY_EVENT"
+            "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_RUNTIME_INTEGRATION_ADMISSION_AFTER_MIXED_PARENTAGE"
           ]
         },
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "TWO_PARENT_KERNEL_SUPPORTED_SPARSE_MIXED_PARENTAGE_ANCESTRY_EVENT_ENGINEERING_ADMITTED",
-          "statement": "Two-parent fixed-locus heredity is development-supported and primary local reciprocal opportunity is frozen nonzero, but the current Birth ABI is all-or-none across a batch. Source-first review admits a generic sparse request-indexed two-parent override plus bounded committed-birth ancestry event before any natural pairing producer. This preserves exact single-parent fallback without sentinel donors and keeps legacy lineage_id outside recombinant ancestry claims.",
+          "status": "SPARSE_MIXED_PARENTAGE_AND_BOUNDED_ANCESTRY_FULL_NATURAL_COPARENT_OWNER_REVIEW_NEXT",
+          "statement": "Two-parent fixed-locus heredity now has a FULL-validated sparse request-indexed mixed Birth ABI and bounded committed-birth ancestry event seam. Representation no longer forces valid unpaired births into two-parent semantics and legacy lineage_id remains outside recombinant ancestry claims. The remaining owner gap is natural role-neutral coparent production/integration, not donor representation.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2385,10 +2385,11 @@
             "EVID-SUBJECT-HEREDITY-TWO-PARENT-BIRTH-ABI-INTEGRATION",
             "EVID-SUBJECT-HEREDITY-NATURAL-COPARENT-ACQUISITION-COST-ANCESTRY-GRADIENT-REVIEW",
             "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT",
-            "EVID-SUBJECT-HEREDITY-RECIPROCAL-SUPPLY-MIXED-PARENTAGE-ANCESTRY-REVIEW"
+            "EVID-SUBJECT-HEREDITY-RECIPROCAL-SUPPLY-MIXED-PARENTAGE-ANCESTRY-REVIEW",
+            "EVID-SUBJECT-HEREDITY-SPARSE-MIXED-PARENTAGE-BIRTH-ABI-ANCESTRY-EVENT-ENGINEERING"
           ],
           "next_experiment_ids": [
-            "ENGINEER_SPARSE_MIXED_GENETIC_PARENTAGE_BIRTH_ABI_AND_ANCESTRY_EVENT"
+            "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_RUNTIME_INTEGRATION_ADMISSION_AFTER_MIXED_PARENTAGE"
           ]
         },
         {
@@ -2430,14 +2431,14 @@
             "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW"
           ],
           "next_experiment_ids": [
-            "ENGINEER_SPARSE_MIXED_GENETIC_PARENTAGE_BIRTH_ABI_AND_ANCESTRY_EVENT"
+            "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_RUNTIME_INTEGRATION_ADMISSION_AFTER_MIXED_PARENTAGE"
           ]
         },
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "PRIMARY_RECIPROCAL_SUPPLY_NONZERO_SPARSE_DESCRIPTIVE_ANCESTRY_PREREQUISITE_ENGINEERING_NEXT_SELECTION_HOLD",
-          "statement": "Frozen primary ordinary-world reciprocal supply is nonzero but descriptively sparse (no posthoc adequacy threshold). This removes absolute-zero encounter supply as the sole explanation but does not prove enough exchange for stable Selection. Before any recombination fitness/Selection claim, mixed parentage and ancestry event measurement must be engineered and FULL-validated; runtime pairing, Selection and V7 remain HOLD.",
+          "status": "PRIMARY_RECIPROCAL_SUPPLY_NONZERO_SPARSE_DESCRIPTIVE_MEASUREMENT_PREREQUISITE_FULL_SELECTION_HOLD",
+          "statement": "Frozen primary reciprocal supply is nonzero but descriptively sparse with no posthoc adequacy threshold. Sparse mixed parentage and bounded ancestry measurement prerequisites are now FULL-validated, so future natural integration can be measured without legacy lineage conflation. This still does not establish sufficient supply, recombination fitness benefit or stable Selection; Selection/V7 remain HOLD.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2475,10 +2476,11 @@
             "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW",
             "EVID-SUBJECT-HEREDITY-NATURAL-COPARENT-ACQUISITION-COST-ANCESTRY-GRADIENT-REVIEW",
             "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT",
-            "EVID-SUBJECT-HEREDITY-RECIPROCAL-SUPPLY-MIXED-PARENTAGE-ANCESTRY-REVIEW"
+            "EVID-SUBJECT-HEREDITY-RECIPROCAL-SUPPLY-MIXED-PARENTAGE-ANCESTRY-REVIEW",
+            "EVID-SUBJECT-HEREDITY-SPARSE-MIXED-PARENTAGE-BIRTH-ABI-ANCESTRY-EVENT-ENGINEERING"
           ],
           "next_experiment_ids": [
-            "ENGINEER_SPARSE_MIXED_GENETIC_PARENTAGE_BIRTH_ABI_AND_ANCESTRY_EVENT"
+            "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_RUNTIME_INTEGRATION_ADMISSION_AFTER_MIXED_PARENTAGE"
           ]
         },
         {
@@ -2523,12 +2525,12 @@
             "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW"
           ],
           "next_experiment_ids": [
-            "ENGINEER_SPARSE_MIXED_GENETIC_PARENTAGE_BIRTH_ABI_AND_ANCESTRY_EVENT"
+            "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_RUNTIME_INTEGRATION_ADMISSION_AFTER_MIXED_PARENTAGE"
           ]
         }
       ],
       "next_experiment_ids": [
-        "ENGINEER_SPARSE_MIXED_GENETIC_PARENTAGE_BIRTH_ABI_AND_ANCESTRY_EVENT"
+        "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_RUNTIME_INTEGRATION_ADMISSION_AFTER_MIXED_PARENTAGE"
       ],
       "note": "v0.471 freezes a recombination-OFF ordinary-world opportunity audit before any natural pairing implementation. Primary uses the existing low-density natural SubjectVM inheritance baseline; auxiliary uses a denser existing ordinary replay world only to expose encounter-scale sensitivity. Exact resolver-position and accepted-parent observer surfaces are frozen; zero/nonzero primary outcome routes different source-first reviews and never directly authorizes runtime pairing. Knowledge propagation remains independent high priority; Selection/V7 HOLD."
     },
@@ -5859,7 +5861,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "ENGINEER_SPARSE_MIXED_GENETIC_PARENTAGE_BIRTH_ABI_AND_ANCESTRY_EVENT"
+    "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_RUNTIME_INTEGRATION_ADMISSION_AFTER_MIXED_PARENTAGE"
   ],
-  "note": "v0.472 zero-Simulation review admits sparse request-indexed mixed 1/2-parent Birth parentage plus bounded committed-birth ancestry event as generic prerequisites. v0.471 primary NONZERO stays frozen; sparse scale is descriptive only and creates no adequacy threshold. No natural pairing producer, radius/density/world/donor change or Selection/V7 is admitted. Knowledge propagation remains an independent high-priority line."
+  "note": "E3 is FULL-validated at 0.275.0: sparse request-indexed mixed 1/2-parent Birth representation and bounded committed-birth ancestry events are available default-off. Natural production remains single-parent because no coparent producer exists. Next is a zero-Simulation source-first review of local reciprocal runtime insertion/cost/observer semantics; no posthoc supply threshold, environment/donor widening, Selection or V7 is admitted. Knowledge propagation remains an independent high-priority line."
 }

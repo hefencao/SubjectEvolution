@@ -120,9 +120,9 @@ checkpoint 兼容层只有通过明确的版本化默认值，才能补建旧版
 
 ## 5.1 当前遗传/繁殖组合边界
 
-当前 production **默认**仍是 single-parent clonal heredity + mutation，因为 ordinary conflict resolver 只产生现有 physical parent，并不产生第二亲本。但 `BirthRequestPlan` 现在有 optional canonical `GeneticParentagePlan` sidecar：显式 caller 可把 hereditary donor set 与 physical reproduction initiator 分离；Entity genotype 按 fixed scalar loci 先两亲重组再走 ordinary mutation，SubjectVM 在 newborn BODY subject 分配后按 whole-node/whole-edge loci 重组并继续复用普通 birth mutators。即时 `genetic_parent_*` ancestry sidecar进入 checkpoint/clone；legacy `lineage_id` 只保留兼容 cohort label语义。
+当前 production **默认**仍是 single-parent clonal heredity + mutation，因为 ordinary conflict resolver 只产生现有 physical parent，并不产生第二亲本。但 `BirthRequestPlan` 已支持 optional sparse canonical `GeneticParentagePlan` sidecar：显式 caller 可只为 batch 中部分 request rows提供 two-parent override，其余 accepted births保持 exact single-parent。Entity genotype 先从 ordinary physical parent形成全批 inheritance base，再只对 sparse recombinant rows按 fixed scalar loci两亲重组；SubjectVM 用同一 request mapping 分流 recombinant subset 与 ordinary single-parent complement并继续复用普通 birth mutators。即时 `genetic_parent_*` parentage继续进入 checkpoint/clone，另有纯 committed-birth ancestry event materializer可在 child subject注册后输出 1/2-parent provenance；legacy `lineage_id` 只保留兼容 cohort label语义。
 
-因此 E1+E2 已把“两个已知 donor 的遗传材料如何安全组合并可审计地进入一个 birth”提升为 development-supported runtime substrate；它仍不等价于 natural two-parent reproduction。production 没有 role-neutral coparent candidate/acquisition owner，也没有 second-parent energy/fertility contribution、search cost 与完整 recombination/development ecological cost。任何 recombinant heredity/Selection claim 还必须使用 ancestry-aware metric，不能退回 legacy lineage。下一阶段先审这些边界，再决定是否准入 natural coparent acquisition；recombination 是否改善 fitness 仍未验证。
+因此当前 substrate 已把“两个已知 donor 的遗传材料如何安全组合、如何与同批 unpaired birth共存、如何输出可审计 ancestry event”提升为 development-supported runtime ABI；它仍不等价于 natural two-parent reproduction。production 没有 role-neutral coparent candidate/acquisition producer，event materializer也不拥有 mate choice或长期 ancestry history。second-parent energy/fertility contribution、search/encounter ownership与完整 recombination/development ecological cost仍需独立 natural-runtime审查；任何 recombinant heredity/Selection claim必须使用 ancestry-aware metric，不能退回 legacy lineage。recombination 是否改善 fitness 仍未验证。
 
 ## 6. Legacy 社会与知识基线
 
