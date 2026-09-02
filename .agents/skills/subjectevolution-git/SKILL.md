@@ -76,9 +76,21 @@ Do not add `d1z_` (or another exhausted stage token) to a new family. Reuse a le
 
 For a new work unit, choose a branch whose prefix matches the workflow type and whose slug describes the current durable domain/task. Do not keep extending a long-lived branch after its name has become unrelated to current work merely for continuity.
 
-When an old branch already contains large accepted history, do not rename/delete/merge it opportunistically. Preserve it and start the next unit from the accepted HEAD on a correctly named branch; repair main/promotion drift only in a dedicated Git-lineage governance unit.
+When an old branch already contains large accepted history, do not rename/delete/merge it opportunistically. Preserve it, audit the lineage, restore canonical `main` only through the workflow's LINEAGE CHECKPOINT contract, then start the next unit from that checkpoint.
 
-## 6. Preserve atomic progress
+## 6. Bound accepted-lineage commit drift
+
+Before substantive work on `main-exp/`, `evolve-subject/`, `evolve-env/`, `engineering/`, or `docs/`:
+
+1. confirm `main` is an ancestor of `HEAD`;
+2. count `main..HEAD`; the hard maximum is **12 commits**;
+3. checkpoint earlier when the current work unit closes instead of treating 12 as a target;
+4. if the budget is exceeded or the branch diverged, stop new progress and repair lineage first;
+5. never use this budget to force `branch-exp/` or `param-exp/` into main.
+
+A LINEAGE CHECKPOINT must preserve accepted commit SHAs with `ff-only`. It requires a linear range, no exploratory commit types, clean worktree, current governance/validation, and an explicit `docs/history/` audit for any legacy exception. Do not squash, rebase, or mass-cherry-pick a long accepted lineage merely to make the graph look clean.
+
+## 7. Preserve atomic progress
 
 Before committing:
 

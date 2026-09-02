@@ -82,7 +82,9 @@ studies/<domain>_<descriptive_slug>_vN/
 
 ### 3.2 Branch name lifecycle
 
-新 work unit 的 branch prefix 必须匹配其 workflow 类型，slug 描述当前稳定 domain/task，不得把早期研究阶段名当永久主线名继续跨主题累积。若一个历史 branch 已承载大量已接受 history 且名称失真，禁止为“整洁”原地重写/删除/强行 merge；应保留旧 branch，从当前 accepted HEAD 新建正确命名的下一 work-unit branch。main/promotion 与长分支的历史漂移必须独立做 lineage audit 后再修复。
+新 work unit 的 branch prefix 必须匹配其 workflow 类型，slug 描述当前稳定 domain/task，不得把早期研究阶段名当永久主线名继续跨主题累积。若一个历史 branch 已承载大量已接受 history 且名称失真，禁止为“整洁”原地重写/删除；应先做独立 lineage audit，再从 canonical `main` checkpoint 建立正确命名的下一 work-unit branch。
+
+对 `main-exp/`、`evolve-subject/`、`evolve-env/`、`engineering/`、`docs/` 这些 **accepted work branch**，`main` 必须始终是当前 HEAD 的祖先，且 `main..HEAD` 的未 checkpoint 提交数 **hard budget=12**。12 是最大债务而不是目标值；一个完整 work unit 一旦关闭，应尽早 checkpoint。超过 12、或 accepted branch 已与 `main` 分叉，必须先停止新的实质进度并处理 lineage，不得继续累积。`branch-exp/`、`param-exp/` 属 HOLD/ARCHIVE 语义，不受该预算驱动进入 main。
 
 ### 3.3 Engineering version progression
 
@@ -96,7 +98,7 @@ studies/<domain>_<descriptive_slug>_vN/
 
 `docs/迭代/` 文件名不再承担“当前版本只有一个设计文档”的隐式数据库职责；长期方向文档由 `docs/alignment/` + machine manifest 管理，项目 archive 也不得按版本前缀删除仍受 Git 管理的活动设计。
 
-### 3.1 HOLD / ARCHIVE
+### 3.4 HOLD / ARCHIVE
 
 探索分支不得整体 merge 到 main。需要保留时：
 
@@ -111,7 +113,7 @@ se-workspace exploration-record \
 
 跨机器继续或保存多提交历史时，使用 `scripts/package_exploration_snapshot.py`；snapshot 是探索历史载荷，不是 release。
 
-### 3.2 PROMOTE
+### 3.5 PROMOTE
 
 从当前 main 新建 promotion 分支，只挑选被接受的职责：
 
@@ -125,7 +127,19 @@ git commit -m "[TYPE] scope: promote accepted change"
 
 不得整体 merge 参数/失败探索历史。promotion 通过对应验证后，main 只允许 `git merge --ff-only promote/<scope>`。
 
-### 3.3 分支删除
+### 3.6 LINEAGE CHECKPOINT
+
+`LINEAGE CHECKPOINT` 不是 exploration promotion 的替代品，只用于已经形成**单一 accepted integration lineage** 的小额日常 checkpoint，或经过独立审计的一次性历史债务恢复。允许 `ff-only` 保留原 SHA 的必要条件全部满足才可执行：
+
+1. `main` 是候选 HEAD 的严格祖先，`main..HEAD` 无 merge commit；
+2. 区间内没有 `[BRANCH-EXP]`、`[PARAM-EXP]` 或已登记 HOLD/ARCHIVE 的提交；
+3. worktree clean，当前 machine governance 通过，且候选 tip 已完成其影响等级要求的验证；
+4. 若区间含历史治理违规，必须先把 exact commit 与处置写入 `docs/history/`，不得通过 rebase/squash 改写来源；
+5. checkpoint 只能用 `git merge --ff-only <accepted-branch>` 推进 `main`，禁止为整洁重写 accepted provenance。
+
+历史债务恢复完成后，下一 work unit 必须从新的 canonical `main` 建立正确类型/领域 branch。日常 accepted-lineage drift 由 12-commit hard budget 阻止再次无界增长。2026-09-02 的一次性恢复记录见 `docs/history/GIT_LINEAGE_CHECKPOINT_2026-09-02.md`。
+
+### 3.7 分支删除
 
 自动化只允许删除：**相对其基线恰好一个提交，且该同一 commit 已经是 main 祖先**的分支。任何多提交、未合并、HOLD/ARCHIVE、或仅被不同 SHA promotion 重做的分支都保留。
 

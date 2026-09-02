@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 import re
+import subprocess
 from pathlib import Path
 
 
@@ -10,6 +11,12 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def _text(relative: str) -> str:
     return (ROOT / relative).read_text(encoding="utf-8")
+
+
+def _git(*args: str, check: bool = True) -> subprocess.CompletedProcess[str]:
+    return subprocess.run(
+        ("git", *args), cwd=ROOT, text=True, capture_output=True, check=check
+    )
 
 
 def test_active_architecture_is_current_contract_not_version_diary() -> None:
@@ -82,6 +89,24 @@ def test_workflow_profiles_is_unique_operator_workflow_owner() -> None:
     assert len(text.splitlines()) < 260
 
 
+def test_accepted_work_branch_lineage_drift_is_bounded() -> None:
+    branch = _git("branch", "--show-current").stdout.strip()
+    accepted_prefixes = ("main-exp/", "evolve-subject/", "evolve-env/", "engineering/", "docs/")
+    if branch == "main":
+        assert int(_git("rev-list", "--count", "main..HEAD").stdout.strip()) == 0
+        return
+    if branch and not branch.startswith(accepted_prefixes):
+        return
+
+    ancestor = _git("merge-base", "--is-ancestor", "main", "HEAD", check=False)
+    assert ancestor.returncode == 0, "accepted work branch must not diverge from main"
+    ahead = int(_git("rev-list", "--count", "main..HEAD").stdout.strip())
+    assert ahead <= 12, f"accepted-lineage drift {ahead} exceeds hard budget 12; checkpoint main first"
+    assert int(_git("rev-list", "--merges", "--count", "main..HEAD").stdout.strip()) == 0
+    subjects = _git("log", "--format=%s", "main..HEAD").stdout.splitlines()
+    assert not any(subject.startswith(("[BRANCH-EXP]", "[PARAM-EXP]")) for subject in subjects)
+
+
 def test_project_local_skills_exist_and_route_to_unique_authorities() -> None:
     agents = _text("AGENTS.md")
     workflow = _text("docs/WORKFLOW_PROFILES.md")
@@ -105,6 +130,10 @@ def test_project_local_skills_exist_and_route_to_unique_authorities() -> None:
     assert "Do not add `d1z_`" in skills["subjectevolution-git"]
     assert "Do not let branch names become permanent stage labels" in skills["subjectevolution-git"]
     assert "Branch name lifecycle" in workflow
+    assert "hard budget=12" in workflow
+    assert "LINEAGE CHECKPOINT" in workflow
+    assert "12 commits" in skills["subjectevolution-git"]
+    assert "docs/history/GIT_LINEAGE_CHECKPOINT_2026-09-02.md" in workflow
     assert "Keep PROJECT_STATUS current, not historical" in skills["subjectevolution-docs"]
     assert "Keep governance regressions iteration-neutral" in skills["subjectevolution-docs"]
     assert "do not maintain an ever-growing current-path drift whitelist" in skills["subjectevolution-docs"]
