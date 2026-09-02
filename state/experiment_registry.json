@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_CHECKPOINT_OBSERVER_REPAIR_AFTER_410_HALT",
+  "active_experiment_id": "REPAIR_AND_PREFLIGHT_CHECKPOINT_COMPATIBLE_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_RUNNER_V2",
   "next_experiment_ids": [
-    "REPAIR_AND_PREFLIGHT_CHECKPOINT_COMPATIBLE_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_RUNNER_V2"
+    "PREREGISTER_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V2"
   ],
   "experiments": [
     {
@@ -30178,12 +30178,12 @@
     {
       "id": "REPAIR_AND_PREFLIGHT_CHECKPOINT_COMPATIBLE_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_RUNNER_V2",
       "type": "MAINLINE_REPAIR_PREFLIGHT",
-      "status": "PENDING_STUDY_LOCAL_BUILTIN_RESOLVER_OBSERVER_REPAIR_AND_HISTORICAL_PREFLIGHT",
+      "status": "COMPLETE_STUDY_LOCAL_BUILTIN_RESOLVER_OBSERVER_REPAIR_HISTORICAL_PREFLIGHT_PASSED_FRESH_PREREG_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Create a v2 study-local runner that preserves built-in resolver identity and prove checkpoint/observer/replay plumbing on a historical nonfresh source before any new fresh seed selection or target freeze.",
       "parent_experiment_id": "REVIEW_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_CHECKPOINT_OBSERVER_REPAIR_AFTER_410_HALT",
-      "source_doc": "docs/迭代/v0.493_joint_reproduction_descendant_ancestry_checkpoint_observer_repair_source-first审查.md",
+      "source_doc": "docs/迭代/v0.494_joint_reproduction_descendant_ancestry_checkpoint_compatible_runner修复与历史preflight.md",
       "stop_conditions": [
         "Do not modify shared runtime/science/ecology.",
         "Do not run or assess 410xxx.",
@@ -30194,19 +30194,81 @@
       ],
       "protocol": {
         "shared_runtime_change": false,
-        "fresh_seed_selection_allowed": false,
-        "historical_nonfresh_preflight_required": true,
-        "new_target_freeze_allowed": false,
+        "science_contract_change": false,
+        "ecology_change": false,
+        "retired_v1_modified": false,
         "410xxx_reuse": false,
+        "fresh_seed_selection_performed": false,
+        "fresh_target_frozen": false,
+        "historical_nonfresh_seed": 409101,
+        "historical_seed_selection": "first seed in consumed 409xxx panel, not outcome-selected",
+        "simulation_step_calls": 134,
+        "scientific_effect_assessment_performed": false,
+        "builtin_resolver_identity_preserved": true,
+        "initial_tick0_checkpoint_ok": true,
+        "rolling_checkpoint_write_count_before_landmark": 132,
+        "first_effective_joint_tick": 131,
+        "disabled_scout_replay_semantic_exact": true,
+        "disabled_scout_replay_semantic_leaf_count": 6804,
+        "prospective_joint_plan_exact_to_enabled_landmark": true,
+        "prospective_joint_resolutions_exact_to_enabled_landmark": true,
+        "post_observer_independent_checkpoint_ok": true,
+        "post_observer_joint_checkpoint_ok": true,
+        "external_preflight_result_canonical_sha256": "fb854d79508362ad3f6c804226101240f23bb829ee45a136253f48cb57a6eb57",
+        "external_preflight_result_file_sha256": "7559f87368e49c808ea99e37064f323fa1c7f1b953dc9e4bf9d3e1ad1def5a24",
+        "preflight_summary_path": "studies/heredity_joint_reproduction_descendant_ancestry_fitness_v2/preflight_summary.json",
+        "preflight_summary_canonical_sha256": "7135a1d454481a48098d87541b9f53f077c2af0194a862c4610ed5634b6024f5",
+        "preflight_summary_file_sha256": "5ae4bc1b9de3daf0744077922d7625c0df72e1df5d2a24856f6a6c6356c4a3b2",
+        "new_fresh_preregistration_admitted": true,
+        "fresh_execution_authorized": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
         "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V1-EXECUTION-HALTED",
-        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-CHECKPOINT-OBSERVER-REPAIR-REVIEW"
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-CHECKPOINT-OBSERVER-REPAIR-REVIEW",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-CHECKPOINT-COMPATIBLE-RUNNER-V2-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Registered repair/preflight only; no new runner target or fresh identity has been frozen yet.",
+      "result_summary": "Study-local v2 checkpoint-compatible observer repair passed historical/nonfresh mechanical preflight on consumed 409101: tick0 checkpoint PASS, 132 rolling checkpoint writes to exact first-effective tick 131, branch source SHA exact, disabled scout replay 6804 semantic leaves exact, prospective scratch joint plan/resolutions exact to enabled landmark, and post-observer checkpoints PASS. No fresh family scan/target or scientific effect assessment occurred. Fresh v2 preregistration is admitted next; Selection/V7 HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V2"
+      ]
+    },
+    {
+      "id": "PREREGISTER_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V2",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_OUTCOME_INDEPENDENT_FRESH_V2_PREREGISTRATION_AFTER_MECHANICAL_PREFLIGHT",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "After the checkpoint-compatible runner passed historical mechanical preflight, select the first new collision-free fresh family outcome-independently and freeze a new v2 target/result-root/log identity without executing fresh worlds.",
+      "parent_experiment_id": "REPAIR_AND_PREFLIGHT_CHECKPOINT_COMPATIBLE_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_RUNNER_V2",
+      "source_doc": "docs/迭代/v0.494_joint_reproduction_descendant_ancestry_checkpoint_compatible_runner修复与历史preflight.md",
+      "stop_conditions": [
+        "Perform freshness scan only after canonical v0.494 repair/preflight commit.",
+        "Do not reuse 410xxx or its consumed target/root/log identity.",
+        "Fresh selection uses identity collisions only; no candidate scientific outcome reads.",
+        "Freeze the v0.491 scientific estimand/support/budget unchanged unless an independent source-first review explicitly changes it.",
+        "No fresh world execution in preregistration.",
+        "Selection/V7 HOLD."
+      ],
+      "protocol": {
+        "freshness_scan_started": false,
+        "fresh_family_selected": false,
+        "target_frozen": false,
+        "fresh_world_execution": false,
+        "410xxx_reuse": false,
+        "checkpoint_compatible_runner_preflight_passed": true,
+        "parent_preflight_summary_canonical_sha256": "7135a1d454481a48098d87541b9f53f077c2af0194a862c4610ed5634b6024f5",
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-CHECKPOINT-COMPATIBLE-RUNNER-V2-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Registered fresh v2 preregistration only; no future family has been scanned or frozen yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

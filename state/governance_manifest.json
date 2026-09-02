@@ -68,16 +68,16 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "REVIEW_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_CHECKPOINT_OBSERVER_REPAIR_AFTER_410_HALT",
-    "status": "COMPLETE_CHECKPOINT_RESOLVER_IDENTITY_HALT_STUDY_LOCAL_REPAIR_ADMITTED",
-    "purpose": "Freeze the 410xxx mechanical halt and admit only a checkpoint-compatible study-local observer repair without interpreting partial science.",
-    "next_p0": "REPAIR_AND_PREFLIGHT_CHECKPOINT_COMPATIBLE_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_RUNNER_V2"
+    "id": "REPAIR_AND_PREFLIGHT_CHECKPOINT_COMPATIBLE_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_RUNNER_V2",
+    "status": "COMPLETE_STUDY_LOCAL_BUILTIN_RESOLVER_OBSERVER_REPAIR_HISTORICAL_PREFLIGHT_PASSED_FRESH_PREREG_NEXT",
+    "purpose": "Close the v1 checkpoint observer defect with a study-local built-in-resolver repair and historical mechanical replay preflight before any new fresh identity selection.",
+    "next_p0": "PREREGISTER_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V2"
   },
-  "active_experiment_id": "REVIEW_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_CHECKPOINT_OBSERVER_REPAIR_AFTER_410_HALT",
+  "active_experiment_id": "REPAIR_AND_PREFLIGHT_CHECKPOINT_COMPATIBLE_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_RUNNER_V2",
   "next_experiment_ids": [
-    "REPAIR_AND_PREFLIGHT_CHECKPOINT_COMPATIBLE_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_RUNNER_V2"
+    "PREREGISTER_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V2"
   ],
-  "active_iteration_source": "docs/迭代/v0.493_joint_reproduction_descendant_ancestry_checkpoint_observer_repair_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.494_joint_reproduction_descendant_ancestry_checkpoint_compatible_runner修复与历史preflight.md",
   "hard_blocks": [
     "TOPO-T0"
   ],

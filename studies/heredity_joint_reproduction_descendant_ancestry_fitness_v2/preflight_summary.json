@@ -1,0 +1,58 @@
+{
+  "schema": "subjectevolution-joint-reproduction-descendant-ancestry-runner-v2-preflight-summary-v1",
+  "evidence_class": "HISTORICAL_NONFRESH_MECHANICAL_PREFLIGHT_SUMMARY",
+  "external_result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_joint_reproduction_checkpoint_observer_preflight_v1",
+  "external_preflight_result_file_sha256": "7559f87368e49c808ea99e37064f323fa1c7f1b953dc9e4bf9d3e1ad1def5a24",
+  "external_preflight_result_canonical_sha256": "fb854d79508362ad3f6c804226101240f23bb829ee45a136253f48cb57a6eb57",
+  "historical_seed": 409101,
+  "fresh_seed_selection_performed": false,
+  "fresh_target_frozen": false,
+  "scientific_effect_assessment_performed": false,
+  "mechanical_facts": {
+    "initial_builtin_resolver_type": "DeterministicActionConflictResolver",
+    "initial_tick0_checkpoint_ok": true,
+    "rolling_checkpoint_write_count_before_landmark": 132,
+    "first_effective_joint_tick": 131,
+    "rolling_checkpoint_tick": 131,
+    "branch_source_state_sha256": "a3b4f141a3be5b80b616ebe6cd32ba022ee2608a4b5ef2eb4f391af3334c98cb",
+    "resolver_object_remained_builtin": true,
+    "resolver_instance_override_leak_after_scout": false,
+    "disabled_scout_replay_semantic_exact": true,
+    "disabled_scout_replay_semantic_leaf_count": 6804,
+    "independent_landmark_plan_exact_to_discarded_scout": true,
+    "prospective_joint_plan_exact_to_enabled_landmark": true,
+    "prospective_joint_resolutions_exact_to_enabled_landmark": true,
+    "post_observer_independent_checkpoint_ok": true,
+    "post_observer_joint_checkpoint_ok": true,
+    "simulation_step_calls": 134
+  },
+  "external_checkpoint_sha256": {
+    "tick_start.sechk": "b4ff9569b512cd6db4d9fc28fbca46ffd1c423d01f69c601bc1faccba4849e8d",
+    "independent_post_landmark.sechk": "ec8fa837d032fb3e17ebec668246e2753fa684183caccc9966a1752000f93175",
+    "joint_post_landmark.sechk": "abca7141978517f5fac8be56c0f4d5ceb7772ff66030e596316c7d58037a1ed1"
+  },
+  "repair_source_sha256": {
+    "runner_core.py": "a83aa9908fb8ec5dc9558d7c602ffb79778c7b3cd4326caaa5c3265a060fce26",
+    "mechanical_preflight.py": "eace1c1b414acc024dfdfd4a8b5e2cd9d4adb643c888face84610b83f3d6f9ef",
+    "test_runner_core.py": "c22992c87514967e11cc97f91c446c651a82a230d4ca7a4dd65ab5dd576d9bed",
+    "README.md": "fd2398653b9b455855e83fa0b78d7657839b142297ff78bf850b62df9864b7b5"
+  },
+  "retired_v1_identity": {
+    "target_file_sha256": "54012618cf9ff65e247352f5809907d1e93441b18010d69c26d78e00bff8d0eb",
+    "run_panel_file_sha256": "28f16d15b80a5c1a23e351530e32ebc9b39b74e24863b38aff40968a22d2be0c",
+    "contract_file_sha256": "1d65985d132f3c97e65e96ee08a1f92e9d005607c78bb588524add325f8df8a5",
+    "410xxx_resume_rerun_reassessment_authorized": false
+  },
+  "admission": {
+    "checkpoint_compatible_runner_mechanics_qualified": true,
+    "fresh_preregistration_admitted_next": true,
+    "fresh_execution_authorized_now": false,
+    "shared_runtime_change": false,
+    "scientific_estimand_change": false,
+    "selection_qualification": false,
+    "V7_authorized": false,
+    "next_component": "PREREGISTER_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V2"
+  },
+  "claim_boundary": "Historical nonfresh mechanical apparatus evidence only. It qualifies checkpoint-compatible observer/replay plumbing, not joint-reproduction fitness effect or Selection/V7.",
+  "summary_canonical_sha256": "7135a1d454481a48098d87541b9f53f077c2af0194a862c4610ed5634b6024f5"
+}

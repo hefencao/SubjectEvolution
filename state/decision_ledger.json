@@ -5196,6 +5196,18 @@
         "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-CHECKPOINT-OBSERVER-REPAIR-REVIEW"
       ],
       "next_p0": "REPAIR_AND_PREFLIGHT_CHECKPOINT_COMPATIBLE_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_RUNNER_V2"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-JOINT-REPRODUCTION-CHECKPOINT-COMPATIBLE-RUNNER-V2-PREFLIGHT",
+      "experiment_id": "REPAIR_AND_PREFLIGHT_CHECKPOINT_COMPATIBLE_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_RUNNER_V2",
+      "status": "ACCEPT_CHECKPOINT_COMPATIBLE_RUNNER_PREFLIGHT_FRESH_V2_PREREGISTRATION_NEXT",
+      "source_doc": "docs/迭代/v0.494_joint_reproduction_descendant_ancestry_checkpoint_compatible_runner修复与历史preflight.md",
+      "decision": "Accept the v2 study-local repair after historical mechanical preflight: built-in resolver identity is preserved, initial/rolling/post-observer checkpoints pass, disabled replay is exact on 6804 semantic leaves, and prospective joint plan/resolutions exactly reproduce the enabled landmark. Do not alter shared runtime or scientific estimand. No future fresh family has been selected. The next legal unit is outcome-independent fresh v2 preregistration with new target/root/log identities; Selection/V7 HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-CHECKPOINT-COMPATIBLE-RUNNER-V2-PREFLIGHT",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-CHECKPOINT-OBSERVER-REPAIR-REVIEW"
+      ],
+      "next_p0": "PREREGISTER_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V2"
     }
   ]
 }

@@ -13491,6 +13491,55 @@
         "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-PREREGISTRATION"
       ],
       "claim_boundary": "Zero-Simulation apparatus repair review only. It does not produce a scientific effect result or authorize shared runtime/ecology changes, fresh execution, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-CHECKPOINT-COMPATIBLE-RUNNER-V2-PREFLIGHT",
+      "experiment_id": "REPAIR_AND_PREFLIGHT_CHECKPOINT_COMPATIBLE_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_RUNNER_V2",
+      "evidence_class": "HISTORICAL_NONFRESH_MECHANICAL_PREFLIGHT",
+      "status": "CHECKPOINT_COMPATIBLE_BUILTIN_RESOLVER_OBSERVER_REPLAY_PREFLIGHT_PASSED",
+      "source_doc": "docs/迭代/v0.494_joint_reproduction_descendant_ancestry_checkpoint_compatible_runner修复与历史preflight.md",
+      "simulation_runs": 1,
+      "simulation_step_calls": 134,
+      "formal": false,
+      "summary": "Historical seed 409101 mechanical preflight passes the repaired study-local built-in-resolver observer path: initial and rolling checkpoints work, first-effective tick 131 is exact, disabled scout replay is exact across 6804 semantic leaves, prospective joint plan/resolutions exactly match the enabled landmark, and both branches checkpoint after observer restoration. No fresh selection or scientific effect assessment.",
+      "findings": {
+        "historical_seed": 409101,
+        "fresh_seed_selection_performed": false,
+        "scientific_effect_assessment_performed": false,
+        "initial_tick0_checkpoint_ok": true,
+        "rolling_checkpoint_write_count_before_landmark": 132,
+        "first_effective_joint_tick": 131,
+        "branch_source_state_sha256": "a3b4f141a3be5b80b616ebe6cd32ba022ee2608a4b5ef2eb4f391af3334c98cb",
+        "resolver_object_remained_builtin": true,
+        "resolver_instance_override_leak_after_scout": false,
+        "disabled_scout_replay_semantic_exact": true,
+        "disabled_scout_replay_semantic_leaf_count": 6804,
+        "prospective_joint_plan_exact_to_enabled_landmark": true,
+        "prospective_joint_resolutions_exact_to_enabled_landmark": true,
+        "post_observer_checkpoints_ok": true,
+        "preflight_result_canonical_sha256": "fb854d79508362ad3f6c804226101240f23bb829ee45a136253f48cb57a6eb57",
+        "preflight_summary_canonical_sha256": "7135a1d454481a48098d87541b9f53f077c2af0194a862c4610ed5634b6024f5",
+        "fresh_preregistration_admitted_next": true,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.494_joint_reproduction_descendant_ancestry_checkpoint_compatible_runner修复与历史preflight.md",
+        "studies/heredity_joint_reproduction_descendant_ancestry_fitness_v2/README.md",
+        "studies/heredity_joint_reproduction_descendant_ancestry_fitness_v2/runner_core.py",
+        "studies/heredity_joint_reproduction_descendant_ancestry_fitness_v2/mechanical_preflight.py",
+        "studies/heredity_joint_reproduction_descendant_ancestry_fitness_v2/test_runner_core.py",
+        "studies/heredity_joint_reproduction_descendant_ancestry_fitness_v2/test_preflight_summary.py",
+        "studies/heredity_joint_reproduction_descendant_ancestry_fitness_v2/preflight_summary.json",
+        "/home/unkloser/projects/SubjectEvolution-results/heredity_joint_reproduction_checkpoint_observer_preflight_v1/preflight_result.json"
+      ],
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_joint_reproduction_checkpoint_observer_preflight_v1",
+      "report_sha256": "7559f87368e49c808ea99e37064f323fa1c7f1b953dc9e4bf9d3e1ad1def5a24",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-CHECKPOINT-OBSERVER-REPAIR-REVIEW",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V1-EXECUTION-HALTED"
+      ],
+      "claim_boundary": "Historical nonfresh apparatus evidence only. It qualifies checkpoint-compatible observer/replay mechanics and admits a new fresh preregistration; it does not establish joint fitness effect, Selection or V7."
     }
   ]
 }
