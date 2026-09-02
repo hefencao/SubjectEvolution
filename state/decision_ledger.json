@@ -4943,6 +4943,18 @@
         "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-REPRODUCTION-OPPORTUNITY-RESULT"
       ],
       "next_p0": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL",
+      "status": "FREEZE_FRESH_406XXX_RECIPROCAL_ANCESTRY_FITNESS_TARGET_EXECUTION_ONLY_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.477_fresh_local_reciprocal_pairing_ancestry_fitness预注册.md",
+      "decision": "Accept the v0.477 preregistration without scientific execution. Freeze seeds 406101..406132 outcome-independently, the exact v0.471 natural context, 1024-step common disabled exposure window, first prospective opportunity rolling tick-start checkpoint branch, all recombinant landmark newborns, study-local 1/2-parent ancestry recursion, and 1024 additional post-landmark follow-up. Freeze target 8ae409936a838918e96ffeb5fe718676c1410e1deb3274050678100a9c76a7c2 with 25 source identities and single-use result root. Execute it only in a separate unit; do not replace seeds, extend windows, rescue with dense ecology, rerun automatically after partial failure, or tune an effect-size floor. Selection and V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-ANCESTRY-FITNESS-PREREGISTRATION",
+        "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW"
+      ],
+      "next_p0": "EXECUTE_FRESH_LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_PANEL"
     }
   ]
 }

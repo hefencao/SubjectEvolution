@@ -1,0 +1,81 @@
+{
+  "schema": "subjectevolution-local-reciprocal-pairing-ancestry-fitness-fresh-seed-audit-v1",
+  "study_id": "LOCAL_RECIPROCAL_PAIRING_ANCESTRY_FITNESS_V1",
+  "audit_stage": "pre-freeze-before-candidate-seed-tokens-entered-study-source",
+  "selected_family": "406xxx",
+  "candidate_seeds": [
+    406101,
+    406102,
+    406103,
+    406104,
+    406105,
+    406106,
+    406107,
+    406108,
+    406109,
+    406110,
+    406111,
+    406112,
+    406113,
+    406114,
+    406115,
+    406116,
+    406117,
+    406118,
+    406119,
+    406120,
+    406121,
+    406122,
+    406123,
+    406124,
+    406125,
+    406126,
+    406127,
+    406128,
+    406129,
+    406130,
+    406131,
+    406132
+  ],
+  "candidate_seed_count": 32,
+  "all_candidate_seeds_unused": true,
+  "collisions": [],
+  "git_independent_selected_family_hits": 0,
+  "external_bounded_selected_family_hits": 0,
+  "independent_token_boundary": "six decimal digits with neither adjacent byte ASCII alphanumeric; hash/long-identifier numeric substrings are excluded",
+  "external_scan_scope": "/home/unkloser/projects/SubjectEvolution-results: exact six-digit independent tokens in relative paths plus JSON/MD/TXT/LOG/JSONL/CSV files <=2MiB to depth 4",
+  "selection_rule": "first complete Git-tracked + bounded-external independent-token collision-free six-digit family above the prior local-reciprocal 401xxx family; no Simulation or scientific outcome is read",
+  "rejected_families": [
+    {
+      "family": "402xxx",
+      "reason": "Git-tracked independent token collision",
+      "example_token": 402105,
+      "example_path": "studies/d1o_budgeted_offspring_investment_v1/frozen/qualification/seeds/seed_94103_summary.json"
+    },
+    {
+      "family": "403xxx",
+      "reason": "Git-tracked independent token collision",
+      "example_token": 403387,
+      "example_path": "docs/迭代/v0.193_SG11G0_主体图原生延迟学习前置.md"
+    },
+    {
+      "family": "404xxx",
+      "reason": "Git-tracked and external bounded independent token collisions",
+      "example_token": 404948,
+      "example_path": "docs/results/SG41_STEP_NORMALIZATION_FORMAL.md"
+    },
+    {
+      "family": "405xxx",
+      "reason": "bounded external independent token collision",
+      "example_token": 405120,
+      "example_path": "subject_vm_node_intrinsic_plasticity_selection_alignment_v1/records/panel_1__seed_848685031__matched_preintrinsic_template.json"
+    }
+  ],
+  "prior_401xxx_reuse": false,
+  "historical_science_used_for_seed_selection": false,
+  "simulation_runs_during_audit": 0,
+  "simulation_step_calls_during_audit": 0,
+  "fresh_supply_reads_during_audit": 0,
+  "status": "PASS",
+  "audit_baseline_commit": "c1ed1322a4de595ecf9d8acf225a4c3445c107c7"
+}

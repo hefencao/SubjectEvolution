@@ -1,0 +1,9 @@
+# Local reciprocal pairing ancestry/fitness v1
+
+This is the executable **preregistered** scientific-activation panel admitted by the v0.476 source-first review. The preregistration itself performs no `Simulation`/world execution.
+
+The panel freezes 32 outcome-independent fresh sources (`406101..406132`) in the existing v0.471 natural SubjectVM context. Each source follows one disabled common prehistory for at most 1024 steps. A study-only observer calls the exact production `apply_reproduction_genetic_exchange(...)` transform but returns the original `BirthRequestPlan`; the first prospective reciprocal pair therefore remains untreated. A rolling full checkpoint preserves the exact tick-start state. When the first opportunity appears, the just-run scout step is discarded and both disabled/enabled arms replay that same tick from the rolling checkpoint. If no opportunity appears within 1024 steps, the source stops and is not replaced.
+
+The landmark cohort is every newborn request row receiving a two-parent override on that first opportunity tick. Both arms assign those same newborn entity identities ancestry credit 1 and all other extant entities credit 0. Future single-parent births copy credit; two-parent births average the two parental credits. The primary conditional causal estimand is enabled-minus-disabled final living ancestry mass per landmark founder after 1024 additional post-landmark steps. Legacy `lineage_id` is not used.
+
+Support and effect direction are separate: fewer than 8 exposed sources yields `INSUFFICIENT_COMMON_EXPOSURE_SUPPORT_NO_EFFECT_SIGN_CLAIM`. With at least 8 exposed sources, a development-grade positive descendant-ancestry effect requires `ceil(0.75*n_exposed)` positive primary deltas and a positive median. There is no tuned effect-size floor. No preregistration or result from this panel automatically qualifies Selection or V7.
