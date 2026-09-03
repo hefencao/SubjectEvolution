@@ -15103,6 +15103,61 @@
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_natal_dispersal_common_prehistory_causal_panel_v2",
       "execution_file_sha256": "af18f6825cebc56d5e5fd1baadcbb47fcda3f729e1ac0f89d96163180bbbc7ce",
       "raw_record_identity_manifest_sha256": "0ba0c10ee33bd6679d8629de1e52ca541a7b2bdf37345c5826c7bf5bf3517c0d"
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT-V2",
+      "experiment_id": "ASSESS_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2",
+      "evidence_class": "FORMAL_ASSESSMENT",
+      "status": "COMMON_EXPOSURE_SUPPORTED_POSITIVE_NATAL_DISPERSAL_LOCAL_STRUCTURAL_MIXING_EFFECT_NOT_QUALIFIED_EARLY_DECORRELATION_CONTACT_CONVERSION_UNRESOLVED",
+      "source_doc": "docs/results/SUBJECT_HEREDITY_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": true,
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_natal_dispersal_common_prehistory_causal_panel_v2",
+      "assessment_file_sha256": "bf5fff45fb78cdbf06d1173d429e9387cd91bc96682401ce769a40edb0b0c13b",
+      "artifact_manifest_file_sha256": "9a3659e74b6871a8c1a08595c8e19cd5ee66a58bf3e85044b1955768a6517231",
+      "findings": {
+        "assessment_canonical_sha256": "688486e5d4d7973938eadf42668a9bed802c95368a18aeaea65536031539b6ca",
+        "artifact_manifest_canonical_sha256": "3455c24269b87ed6054d36c0c9f9449b633932d7dc2e4aed3f300f31d6f5063f",
+        "source_count": 32,
+        "effective_birth_exposure_source_count": 32,
+        "minimum_effective_birth_exposure_sources": 8,
+        "support_sufficient": true,
+        "positive_all_source_D_mix_count": 12,
+        "zero_all_source_D_mix_count": 9,
+        "negative_all_source_D_mix_count": 11,
+        "required_positive_all_source_D_mix_count": 24,
+        "all_source_D_mix_median": 0.0,
+        "all_source_D_mix_mean": -0.00537109375,
+        "development_grade_positive_local_structural_mixing_effect": false,
+        "treatment_settlement_rows": 1669,
+        "treatment_nonzero_realized_rows": 1669,
+        "treatment_realized_distance_sum": 3394.1025606718486,
+        "treatment_energy_debit_sum": 96.97435887633854,
+        "control_expression_cut_rows": 1720,
+        "plus256_parent_child_mean_distance_positive_source_count": 26,
+        "plus256_parent_child_mean_distance_median_delta_cells": 0.359198366645175,
+        "plus256_different_class_one_cell_positive_source_count": 13,
+        "plus256_different_class_one_cell_negative_source_count": 16,
+        "plus1024_same_class_local_edge_excess_median_delta": -0.030561391223155987,
+        "treatment_two_parent_birth_count_total": 62,
+        "control_two_parent_birth_count_total": 50,
+        "treatment_cross_structural_two_parent_birth_count_total": 3,
+        "control_cross_structural_two_parent_birth_count_total": 3,
+        "post_treatment_expression_used_as_censor_or_gate": false,
+        "hidden_structure_used_for_source_anchor_or_treatment_selection": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "REVIEW_INHERITED_NATAL_DISPERSAL_DECORRELATION_HETEROTYPIC_CONTACT_ATTRIBUTION_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "/home/unkloser/projects/SubjectEvolution-results/heredity_natal_dispersal_common_prehistory_causal_panel_v2/assessment.json",
+        "/home/unkloser/projects/SubjectEvolution-results/heredity_natal_dispersal_common_prehistory_causal_panel_v2/artifact_manifest.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-RAW-EXECUTION-V2"
+      ],
+      "claim_boundary": "Formal assessment rejects a development-grade positive effect on the preregistered local different-structural-class one-cell contact endpoint despite full exposure and strong natal displacement. It supports early parent-patch decorrelation as a mechanism consequence, but does not establish why decorrelation fails to become heterotypic contact, ecological/fitness benefit, or justify distance/cost/radius/mate-search retuning. Selection/V7 remain unqualified."
     }
   ]
 }

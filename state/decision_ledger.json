@@ -5532,6 +5532,18 @@
         "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-RAW-EXECUTION-V2"
       ],
       "next_p0": "ASSESS_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT-V2",
+      "experiment_id": "ASSESS_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2",
+      "status": "REJECT_POSITIVE_LOCAL_STRUCTURAL_MIXING_EFFECT_ACCEPT_EARLY_DECORRELATION_CONTACT_ATTRIBUTION_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/results/SUBJECT_HEREDITY_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2.md",
+      "decision": "Accept the frozen v2 formal assessment. Exposure is complete (32/32) and natal settlement is strongly expressed, but D_mix is only 12/32 positive with 9 zero, 11 negative and median 0, so the preregistered positive local structural-mixing effect is not qualified. Early parent-child spatial decorrelation is supported, while different-structural-class one-cell contact and cross-structural two-parent realization are not. Do not retune distance/cost/radius/mutation or admit hidden/active mate selection from this result. Route next only to zero-step frozen-raw decorrelation-to-contact attribution; Selection/V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-RAW-EXECUTION-V2",
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT-V2"
+      ],
+      "next_p0": "REVIEW_INHERITED_NATAL_DISPERSAL_DECORRELATION_HETEROTYPIC_CONTACT_ATTRIBUTION_SOURCE_FIRST"
     }
   ]
 }

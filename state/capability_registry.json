@@ -1434,9 +1434,9 @@
     },
     {
       "id": "CAP-SUBJECT-HEREDITY-TWO-PARENT-FIXED-LOCUS-RECOMBINATION",
-      "status": "DEVELOPMENT_SUPPORTED_DEFAULT_OFF_JOINT_TRANSACTION_NATAL_DISPERSAL_V2_RAW_COMPLETE_ASSESSMENT_NEXT",
+      "status": "DEVELOPMENT_SUPPORTED_DEFAULT_OFF_JOINT_TRANSACTION_NATAL_DISPERSAL_V2_PRIMARY_NOT_QUALIFIED_CONTACT_ATTRIBUTION_NEXT",
       "maturity_level": "L2_DEVELOPMENT_SUPPORTED",
-      "claim": "Default-off two-parent heredity remains development-supported. Natal dispersal is FULL-validated, expression-cut/replay-validity mechanically qualified, and fresh 418xxx v2 raw execution completed 32/32; scientific spatial/ecology/heredity effect remains unassessed.",
+      "claim": "Default-off two-parent heredity remains development-supported. Natal dispersal is FULL-validated and formal v2 assessment confirms universal birth exposure plus real early spatial decorrelation, but the preregistered positive local different-structural-class contact effect is not qualified; cross-structural reproductive access remains unresolved.",
       "source_docs": [
         "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
         "docs/迭代/v0.475_default_off_local_reciprocal_pairing_producer工程实现.md",
@@ -1465,7 +1465,8 @@
         "docs/迭代/v0.516_inherited_natal_dispersal_common_prehistory_runner_horizon_repair_source-first审查.md",
         "docs/迭代/v0.517_inherited_natal_dispersal_common_prehistory_runner_horizon_repair机械预检.md",
         "docs/迭代/v0.518_inherited_natal_dispersal_common_prehistory_causal_panel_v2预注册.md",
-        "docs/迭代/v0.519_inherited_natal_dispersal_common_prehistory_causal_panel_v2_raw_execution.md"
+        "docs/迭代/v0.519_inherited_natal_dispersal_common_prehistory_causal_panel_v2_raw_execution.md",
+        "docs/results/SUBJECT_HEREDITY_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-PRODUCER-ENGINEERING",
@@ -1496,7 +1497,8 @@
         "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RUNNER-HORIZON-REPAIR-REVIEW",
         "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RUNNER-HORIZON-REPAIR-PREFLIGHT",
         "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION-V2",
-        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-RAW-EXECUTION-V2"
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-RAW-EXECUTION-V2",
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT-V2"
       ],
       "emergence_role": "Development-supported horizontal genetic-composition substrate with a safe default-off natural local reciprocal producer. It removes the production-owner gap at engineering grade but not the scientific question of whether sparse natural activation improves hereditary search or fitness.",
       "limits": [
@@ -1519,7 +1521,9 @@
         "Same-enabled-config natal physical-expression cut is mechanically exact outside newborn x/y/energy, but full scientific runner integration and any fresh spatial/ecological/heredity effect remain unqualified.",
         "Fresh 414xxx natal-dispersal panel was consumed by an apparatus halt before any source finalized: frozen runner incorrectly treated source-specific branch run.ticks replay horizon as model-config drift. No spatial/ecology/heredity result exists; runner repair plus fresh replacement preregistration is required.",
         "Expected-replay-config validity is mechanically qualified: only the explicitly declared run.ticks replay horizon override is accepted; wrong horizon and model-semantic drift remain fail-closed.",
-        "Fresh replacement 418101..418132 v2 raw execution completed mechanically 32/32, but independent assessment has not run; no spatial/ecology/heredity effect, Selection qualification or V7 authorization exists yet."
+        "Fresh replacement 418101..418132 v2 raw execution completed mechanically 32/32, but independent assessment has not run; no spatial/ecology/heredity effect, Selection qualification or V7 authorization exists yet.",
+        "Fresh 418xxx v2 formal assessment has full 32/32 first-birth exposure and strong natal physical expression, but D_mix is 12 positive / 9 zero / 11 negative with median 0; development-grade positive local structural-class contact is not qualified.",
+        "Natal dispersal produces clear early parent-child decorrelation, yet frozen panel totals show cross-structural two-parent births T=3 and C=3; decorrelation-to-heterotypic-contact conversion is the next unresolved layer."
       ]
     }
   ]

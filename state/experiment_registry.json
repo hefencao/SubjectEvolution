@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2",
+  "active_experiment_id": "ASSESS_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2",
   "next_experiment_ids": [
-    "ASSESS_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2"
+    "REVIEW_INHERITED_NATAL_DISPERSAL_DECORRELATION_HETEROTYPIC_CONTACT_ATTRIBUTION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -32412,12 +32412,12 @@
     {
       "id": "ASSESS_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2",
       "type": "FORMAL_ASSESSMENT",
-      "status": "PENDING_SINGLE_USE_INDEPENDENT_RAW_ONLY_ASSESSMENT",
+      "status": "COMPLETE_COMMON_EXPOSURE_SUPPORTED_POSITIVE_NATAL_DISPERSAL_LOCAL_STRUCTURAL_MIXING_EFFECT_NOT_QUALIFIED_DECORRELATION_CONTACT_ATTRIBUTION_NEXT_SELECTION_HOLD",
       "evidence_class": "FRESH_CAUSAL_PANEL_ASSESSMENT",
       "new_mechanism": false,
       "purpose": "Run the preregistered independent raw-only assessor exactly once over the completed 418xxx v2 T/C raw root without rerunning or mutating any source.",
       "parent_experiment_id": "EXECUTE_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2",
-      "source_doc": "docs/迭代/v0.519_inherited_natal_dispersal_common_prehistory_causal_panel_v2_raw_execution.md",
+      "source_doc": "docs/results/SUBJECT_HEREDITY_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2.md",
       "stop_conditions": [
         "Consume only the existing completed v2 result root and exact frozen target; never rerun or mutate any 418xxx seed source.",
         "Require 32/32 records, zero partials, exact record/target identities, raw digest/execution SHA, and execution assessment=false before launch.",
@@ -32438,14 +32438,89 @@
         "assessment_single_use": true,
         "source_rerun_authorized": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "assessment_canonical_sha256": "688486e5d4d7973938eadf42668a9bed802c95368a18aeaea65536031539b6ca",
+        "assessment_file_sha256": "bf5fff45fb78cdbf06d1173d429e9387cd91bc96682401ce769a40edb0b0c13b",
+        "artifact_manifest_canonical_sha256": "3455c24269b87ed6054d36c0c9f9449b633932d7dc2e4aed3f300f31d6f5063f",
+        "artifact_manifest_file_sha256": "9a3659e74b6871a8c1a08595c8e19cd5ee66a58bf3e85044b1955768a6517231",
+        "effective_birth_exposure_source_count": 32,
+        "minimum_effective_birth_exposure_sources": 8,
+        "positive_all_source_D_mix_count": 12,
+        "zero_all_source_D_mix_count": 9,
+        "negative_all_source_D_mix_count": 11,
+        "required_positive_all_source_D_mix_count": 24,
+        "all_source_D_mix_median": 0.0,
+        "all_source_D_mix_mean": -0.00537109375,
+        "all_source_D_mix_min": -0.140625,
+        "all_source_D_mix_max": 0.09375,
+        "development_grade_positive_local_structural_mixing_effect": false,
+        "treatment_settlement_rows": 1669,
+        "treatment_nonzero_realized_rows": 1669,
+        "treatment_realized_distance_sum": 3394.1025606718486,
+        "treatment_energy_debit_sum": 96.97435887633854,
+        "control_expression_cut_rows": 1720,
+        "plus256_parent_child_mean_distance_positive_source_count": 26,
+        "plus256_parent_child_mean_distance_median_delta_cells": 0.359198366645175,
+        "plus1024_same_class_local_edge_excess_median_delta": -0.030561391223155987,
+        "treatment_two_parent_birth_count_total": 62,
+        "control_two_parent_birth_count_total": 50,
+        "treatment_cross_structural_two_parent_birth_count_total": 3,
+        "control_cross_structural_two_parent_birth_count_total": 3,
+        "next_p0": "REVIEW_INHERITED_NATAL_DISPERSAL_DECORRELATION_HETEROTYPIC_CONTACT_ATTRIBUTION_SOURCE_FIRST"
       },
       "evidence_ids": [
         "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION-V2",
-        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-RAW-EXECUTION-V2"
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-RAW-EXECUTION-V2",
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT-V2"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Independent single-use assessment complete. Effective first-birth exposure is 32/32. Primary D_mix has 12 positive / 9 zero / 11 negative sources versus required 24 positive; median=0 and mean=-0.00537109375, so positive local structural-mixing effect is not qualified. Natal settlement is strongly expressed and early parent-child decorrelation is real, but heterotypic one-cell contact and cross-structural two-parent realization do not increase consistently. Route only to frozen-raw decorrelation-to-contact attribution; Selection/V7 HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_INHERITED_NATAL_DISPERSAL_DECORRELATION_HETEROTYPIC_CONTACT_ATTRIBUTION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_INHERITED_NATAL_DISPERSAL_DECORRELATION_HETEROTYPIC_CONTACT_ATTRIBUTION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIMULATION_FROZEN_RAW_DECORRELATION_HETEROTYPIC_CONTACT_ATTRIBUTION",
+      "evidence_class": "FROZEN_RAW_SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Use only frozen 418xxx raw/assessment artifacts to attribute where role-neutral natal spatial decorrelation fails to become different-structural-class local contact and cross-structural reproduction, before considering any new interaction or partner-choice owner.",
+      "parent_experiment_id": "ASSESS_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2",
+      "source_doc": "docs/results/SUBJECT_HEREDITY_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2.md",
+      "stop_conditions": [
+        "Zero Simulation/world steps and no source rerun/reassessment; consume only frozen 418xxx raw/assessment/checkpoint artifacts.",
+        "Do not change max distance=4, energy-per-distance=0.01/0.35, exposure/follow-up horizon, population, adult movement, pairing radius, density, mutation or joint economics.",
+        "Decompose displacement -> parent-patch decorrelation -> local entity density/contact -> different-structural-class contact -> reproduction candidacy -> cross-structural two-parent realization.",
+        "Hidden SubjectVM structure/genotype/lineage may be used only as observer attribution, never as source/pair/treatment selector.",
+        "Do not admit active mate search, hidden mate oracle or wider locality merely because the primary failed; any new owner requires a separate mechanism-admission review.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_natal_dispersal_common_prehistory_causal_panel_v2",
+        "target_canonical_sha256": "5d2a47c310a5961a916e262b79697cfa1ac6fc06bc80fdabff52a1153fd304c5",
+        "assessment_canonical_sha256": "688486e5d4d7973938eadf42668a9bed802c95368a18aeaea65536031539b6ca",
+        "assessment_file_sha256": "bf5fff45fb78cdbf06d1173d429e9387cd91bc96682401ce769a40edb0b0c13b",
+        "artifact_manifest_canonical_sha256": "3455c24269b87ed6054d36c0c9f9449b633932d7dc2e4aed3f300f31d6f5063f",
+        "artifact_manifest_file_sha256": "9a3659e74b6871a8c1a08595c8e19cd5ee66a58bf3e85044b1955768a6517231",
+        "primary_positive_count": 12,
+        "primary_zero_count": 9,
+        "primary_negative_count": 11,
+        "primary_median": 0.0,
+        "parameter_changes_authorized": false,
+        "new_mechanism_admission_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT-V2"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending independent single-use raw-only assessment. Raw v2 panel is complete; no scientific qualification has been computed in machine state.",
+      "result_summary": "Pending zero-Simulation frozen-raw attribution. Formal assessment shows universal exposure and strong physical expression with early decorrelation, but no qualified positive one-cell heterotypic-contact effect and no net increase in cross-structural two-parent births.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
