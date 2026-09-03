@@ -53,22 +53,38 @@ def _pickle_checkpoint_state(state: dict[str, Any]) -> bytes:
     """
     config = state.get("config")
     physiology = getattr(config, "physiology", None)
-    stored = vars(physiology) if physiology is not None else {}
+    physiology_stored = vars(physiology) if physiology is not None else {}
     neutral = all(
-        tuple(stored.get(name, (0.0, 0.0, 0.0, 0.0)))
+        tuple(physiology_stored.get(name, (0.0, 0.0, 0.0, 0.0)))
         == (0.0, 0.0, 0.0, 0.0)
         for name in _RESOURCE_METABOLISM_CONFIG_FIELDS
     )
-    removed: list[tuple[str, Any]] = []
+    removed: list[tuple[dict[str, Any], str, Any]] = []
     if neutral:
         for name in _RESOURCE_METABOLISM_CONFIG_FIELDS:
-            if name in stored:
-                removed.append((name, stored.pop(name)))
+            if name in physiology_stored:
+                removed.append((physiology_stored, name, physiology_stored.pop(name)))
+
+    entities = getattr(config, "entities", None)
+    entity_stored = vars(entities) if entities is not None else {}
+    natal_neutral = (
+        entity_stored.get("natal_dispersal_schema", "disabled") == "disabled"
+        and float(entity_stored.get("natal_dispersal_max_distance", 0.0)) == 0.0
+        and float(entity_stored.get("natal_dispersal_energy_per_distance", 0.0)) == 0.0
+    )
+    if natal_neutral:
+        for name in (
+            "natal_dispersal_schema",
+            "natal_dispersal_max_distance",
+            "natal_dispersal_energy_per_distance",
+        ):
+            if name in entity_stored:
+                removed.append((entity_stored, name, entity_stored.pop(name)))
     try:
         return pickle.dumps(state, protocol=pickle.HIGHEST_PROTOCOL)
     finally:
-        for name, value in removed:
-            stored[name] = value
+        for owner, name, value in removed:
+            owner[name] = value
 
 
 def _config_sha256(config: Any) -> str:

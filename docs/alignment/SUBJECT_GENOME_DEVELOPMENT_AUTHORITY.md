@@ -353,7 +353,7 @@ Historical/nonfresh mechanical preflight 已证明：在 production joint transa
 
 dispersal direction只能来自 child-local / event-local stateless physical randomness或未来另行准入的可观察主体控制，不得朝“不同 branch”定向。distance若可遗传，必须有随 displacement 增长的明确 energy/material/time代价；cross-class contact本身不是 reward。birth-time mutation与placement的先后关系也属于语义合同，必须在mechanical preflight中显式冻结，不允许因实现方便形成隐含一代lag或RNG漂移。
 
-该 owner 即使机械准入，也只代表一般 dispersal capability；它是否值得进入 production、是否改善或损害 survival/resource/social/heredity，必须由后续独立 engineering + preregistered ecology evidence决定。active mate search、maturity、adult locomotion envelope仍是不同 owner，不能并入 natal dispersal。
+该 owner 即使机械准入，也只代表一般 dispersal capability；当前 shared-runtime 已完成 default-off engineering 与 impact-required FULL，但这仍只证明 capability 可以安全存在。它是否值得 scientific activation、是否改善或损害 survival/resource/social/heredity，必须由独立 source-first activation review + preregistered ecology evidence决定。active mate search、maturity、adult locomotion envelope仍是不同 owner，不能并入 natal dispersal。
 
 ### 10.17 natal dispersal mechanical qualification boundary
 
@@ -361,11 +361,11 @@ dispersal direction只能来自 child-local / event-local stateless physical ran
 
 natal placement 读取 transmitted/recombined **pre-mutation** allele：保留历史 parent-local compatibility jitter，在 offspring endowment 已知后、same-birth mutation 前叠加 child-ID-local isotropic displacement，并从 newborn endowment 按 realized physical distance结算成本。same-birth mutation 不 retroactively 改写已发生的 natal placement，只影响该个体以后向下一代传递/表达的遗传状态。
 
-这一机械资格只授权独立 default-off engineering；actual enabled checkpoint/parallel/FULL、config/version compatibility 与任何 scientific max-distance/cost 都必须后续验证。mechanical pass 不等于 production activation，更不等于 survival/resource/social/heredity benefit 或 Selection/V7 qualification。
+这一机械资格已经完成独立 default-off engineering：enabled checkpoint/parallel/config/version compatibility 与 impact-required FULL 均已验证，canonical/default仍 disabled。工程实现使用 transmitted/recombined pre-mutation allele、child-local stateless direction与 newborn-energy cost；但任何 scientific max-distance/cost仍未冻结。engineering pass 不等于 production scientific activation，更不等于 survival/resource/social/heredity benefit 或 Selection/V7 qualification。
 
 ## 11. 当前治理状态
 
-- Genome / developmental ownership：整体长期架构仍为 **ARCHITECTURE HYPOTHESIS / PARTIALLY IMPLEMENTED**；same-config fixed-locus two-parent recombination、sparse mixed-parent Birth ABI、即时 parentage/bounded ancestry 与 default-off one-slot/two-acting-parent joint transaction owner均已完成 shared-runtime substrate。full-transaction 与 SubjectVM structural-composition intervention owner已经分离；当前 reproduction-before-dispersal 归因已完成，role-neutral natal-dispersal candidate 也已完成 study-local mechanical qualification，但 shared runtime 尚未实现；canonical production仍为 independent single-parent；active search、mutual targeted reproduction、mutation/locality/density/donor/preference/latent ownership仍各自独立，必须先 source-first admission；
+- Genome / developmental ownership：整体长期架构仍为 **ARCHITECTURE HYPOTHESIS / PARTIALLY IMPLEMENTED**；same-config fixed-locus two-parent recombination、sparse mixed-parent Birth ABI、即时 parentage/bounded ancestry、default-off one-slot/two-acting-parent joint transaction 与 default-off inherited energy-costed isotropic natal-dispersal owner均已完成 shared-runtime substrate/FULL。full-transaction 与 SubjectVM structural-composition intervention owner已经分离；当前 reproduction-before-dispersal 的工程 owner 缺口已关闭，但 natal dispersal 的 scientific activation level、生态副作用与 heredity/fitness净效用尚未资格化；canonical production仍为 independent single-parent + natal dispersal disabled；active search、mutual targeted reproduction、mutation/locality/density/donor/preference/latent ownership仍各自独立，必须先 source-first admission；
 - birth-time latent ownership：只进入长期 graph architecture 对齐，**尚未 mechanism-admitted**；
 - fully dynamic lifetime ownership：在 graph alignment 中保留完整长期设计，**当前明确不实现**；
 - Selection 的近期 scientific next action 只由 active machine state 与 fresh evidence 决定；本架构文件不能替代实验准入、结果或下一实验决策。

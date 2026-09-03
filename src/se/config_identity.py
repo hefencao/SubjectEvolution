@@ -107,6 +107,22 @@ def strip_inactive_signal_target_selection(payload: dict[str, Any]) -> dict[str,
     return payload
 
 
+
+
+def strip_inactive_natal_dispersal(payload: dict[str, Any]) -> dict[str, Any]:
+    """Remove only the exact disabled natal-dispersal compatibility extension."""
+    entities = payload.get("entities", {})
+    if (
+        isinstance(entities, dict)
+        and entities.get("natal_dispersal_schema", "disabled") == "disabled"
+        and float(entities.get("natal_dispersal_max_distance", 0.0)) == 0.0
+        and float(entities.get("natal_dispersal_energy_per_distance", 0.0)) == 0.0
+    ):
+        entities.pop("natal_dispersal_schema", None)
+        entities.pop("natal_dispersal_max_distance", None)
+        entities.pop("natal_dispersal_energy_per_distance", None)
+    return payload
+
 def strip_checkpoint_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
     """Strip only post-Stage-1 inert defaults from checkpoint config identity.
 
@@ -116,6 +132,7 @@ def strip_checkpoint_inactive_extensions(payload: dict[str, Any]) -> dict[str, A
     preserving that exact historical hash without retroactively stripping older
     defaults that were already part of it.
     """
+    strip_inactive_natal_dispersal(payload)
     entities = payload.get("entities", {})
     if (
         isinstance(entities, dict)
@@ -267,6 +284,7 @@ def strip_checkpoint_inactive_extensions(payload: dict[str, Any]) -> dict[str, A
 def strip_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
     """Return a copy with exact inert compatibility extensions removed."""
     result = deepcopy(payload)
+    strip_inactive_natal_dispersal(result)
 
     entities = result.get("entities", {})
     if entities.get("reproduction_genetic_exchange_schema", "disabled") == "disabled":
@@ -675,4 +693,4 @@ def strip_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
     return result
 
 
-__all__ = ["strip_inactive_extensions", "strip_inactive_signal_target_selection"]
+__all__ = ["strip_inactive_extensions", "strip_inactive_natal_dispersal", "strip_inactive_signal_target_selection"]

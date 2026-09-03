@@ -12,6 +12,7 @@ import numpy as np
 
 from .. import __version__
 from ..subject_vm.config import strip_disabled_subject_vm_section
+from ..config_identity import strip_inactive_natal_dispersal
 from ..backend import BackendUnavailableError, resolve_backend
 from ..checkpointing import read_checkpoint_bundle, write_checkpoint_bundle
 from ..cfg import SimulationConfig
@@ -166,7 +167,9 @@ class SimulationReportingMixin:
         predeclared target, reporting cadence, checkpoint cadence and resolved
         backend without using run outcomes to alter the world.
         """
-        config_payload = strip_disabled_subject_vm_section(asdict(self.cfg))
+        config_payload = strip_inactive_natal_dispersal(
+            strip_disabled_subject_vm_section(asdict(self.cfg))
+        )
         canonical = json.dumps(
             config_payload, ensure_ascii=False, sort_keys=True, separators=(",", ":")
         ).encode("utf-8")
@@ -244,9 +247,8 @@ class SimulationReportingMixin:
         self.reporting_state_source = source
 
     def _write_run_manifest(self, requested_backend: str) -> None:
-        config_payload = json.dumps(
-            self.cfg, default=lambda value: value.__dict__, sort_keys=True
-        ).encode("utf-8")
+        config_identity = strip_inactive_natal_dispersal(asdict(self.cfg))
+        config_payload = json.dumps(config_identity, sort_keys=True).encode("utf-8")
         manifest = {
             "version": __version__,
             "seed": self.cfg.run.seed,

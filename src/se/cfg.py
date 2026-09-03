@@ -430,6 +430,10 @@ REPRODUCTION_TRANSACTION_INDEPENDENT_SCHEMA = "independent-birth-v1"
 REPRODUCTION_TRANSACTION_LOCAL_RECIPROCAL_JOINT_SCHEMA = (
     "local-reciprocal-joint-birth-v1"
 )
+NATAL_DISPERSAL_DISABLED_SCHEMA = "disabled"
+NATAL_DISPERSAL_INHERITED_ENERGY_COSTED_ISOTROPIC_SCHEMA = (
+    "inherited-energy-costed-isotropic-natal-dispersal-v1"
+)
 
 
 @dataclass(frozen=True)
@@ -467,6 +471,13 @@ class EntityConfig:
     # enabled schema pairs only independently accepted local REPRODUCE actors;
     # it does not change ordinary eligibility, capacity or reproduction cost.
     reproduction_genetic_exchange_schema: str = REPRODUCTION_GENETIC_EXCHANGE_DISABLED_SCHEMA
+    # Optional birth-stage spatial dispersal is a distinct life-history owner.
+    # Disabled is exact historical parent-local placement.  The first enabled
+    # schema appends one inherited scalar locus and debits newborn energy for
+    # realized isotropic displacement; it never reads mate/genetic identity.
+    natal_dispersal_schema: str = NATAL_DISPERSAL_DISABLED_SCHEMA
+    natal_dispersal_max_distance: float = 0.0
+    natal_dispersal_energy_per_distance: float = 0.0
     # Existing morphology genes 1..4 are activated only by this explicit
     # schema.  Their normalized total budget prevents an all-positive free
     # advantage and turns resource specialization into a genuine trade-off.
@@ -1666,6 +1677,33 @@ def validate_config(cfg: SimulationConfig) -> None:
         raise ValueError(
             "joint reproduction transaction requires reproduction_genetic_exchange_schema='disabled'"
         )
+    natal_dispersal_schema = cfg.entities.natal_dispersal_schema
+    if natal_dispersal_schema not in {
+        NATAL_DISPERSAL_DISABLED_SCHEMA,
+        NATAL_DISPERSAL_INHERITED_ENERGY_COSTED_ISOTROPIC_SCHEMA,
+    }:
+        raise ValueError(
+            "entities.natal_dispersal_schema must be 'disabled' or "
+            f"{NATAL_DISPERSAL_INHERITED_ENERGY_COSTED_ISOTROPIC_SCHEMA!r}"
+        )
+    natal_dispersal_values = (
+        cfg.entities.natal_dispersal_max_distance,
+        cfg.entities.natal_dispersal_energy_per_distance,
+    )
+    if any(not math.isfinite(value) or value < 0.0 for value in natal_dispersal_values):
+        raise ValueError("natal dispersal distance and energy cost must be finite and non-negative")
+    if natal_dispersal_schema == NATAL_DISPERSAL_DISABLED_SCHEMA:
+        if any(value != 0.0 for value in natal_dispersal_values):
+            raise ValueError("disabled natal dispersal requires zero distance and energy cost")
+    else:
+        if not all(value > 0.0 for value in natal_dispersal_values):
+            raise ValueError("enabled natal dispersal requires positive distance and energy cost")
+        if cfg.entities.natal_dispersal_max_distance > 0.5 * min(
+            cfg.world.width, cfg.world.height
+        ):
+            raise ValueError(
+                "natal dispersal max distance cannot exceed half the minimum world extent"
+            )
     reproduction_schema = cfg.entities.reproduction_schema
     if reproduction_schema not in {
         "legacy-fixed-threshold-loss-v1",

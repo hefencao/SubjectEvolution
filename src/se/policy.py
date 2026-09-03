@@ -6,7 +6,10 @@ from typing import Any
 import numpy as np
 
 from .backend import backend_from_array
-from .cfg import SimulationConfig
+from .cfg import (
+    NATAL_DISPERSAL_INHERITED_ENERGY_COSTED_ISOTROPIC_SCHEMA,
+    SimulationConfig,
+)
 from .differentiation.capacity import capacity_gene_count
 from .differentiation.functional import functional_module_gene_count
 from .differentiation.physiology import physiology_gene_count
@@ -255,12 +258,27 @@ class ParametricPolicy:
         )
 
     @classmethod
-    def genome_size_for_config(cls, cfg: SimulationConfig) -> int:
-        base = cls.subject_object_movement_gene_start(cfg)
-        return base + (
+    def natal_dispersal_gene_start(cls, cfg: SimulationConfig) -> int:
+        return cls.subject_object_movement_gene_start(cfg) + (
             cls.SUBJECT_OBJECT_MOVEMENT_GENES
             if cls.subject_object_movement_enabled(cfg) else 0
         )
+
+    @classmethod
+    def natal_dispersal_enabled(cls, cfg: SimulationConfig) -> bool:
+        return (
+            cfg.entities.natal_dispersal_schema
+            == NATAL_DISPERSAL_INHERITED_ENERGY_COSTED_ISOTROPIC_SCHEMA
+        )
+
+    @classmethod
+    def natal_dispersal_gene_index(cls, cfg: SimulationConfig) -> int | None:
+        return cls.natal_dispersal_gene_start(cfg) if cls.natal_dispersal_enabled(cfg) else None
+
+    @classmethod
+    def genome_size_for_config(cls, cfg: SimulationConfig) -> int:
+        base = cls.natal_dispersal_gene_start(cfg)
+        return base + (1 if cls.natal_dispersal_enabled(cfg) else 0)
 
     @classmethod
     def outcome_preferences_from_genotype(cls, genotype: Any) -> Any:

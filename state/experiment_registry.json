@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER",
+  "active_experiment_id": "ENGINEER_DEFAULT_OFF_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER",
   "next_experiment_ids": [
-    "ENGINEER_DEFAULT_OFF_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER"
+    "REVIEW_INHERITED_NATAL_DISPERSAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -31486,12 +31486,12 @@
     {
       "id": "ENGINEER_DEFAULT_OFF_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER",
       "type": "ENGINEERING",
-      "status": "PENDING_DEFAULT_OFF_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_IMPLEMENTATION",
+      "status": "COMPLETE_DEFAULT_OFF_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_FULL_VALIDATED",
       "evidence_class": "ENGINEERING_COMPONENT",
       "new_mechanism": true,
       "purpose": "Implement the mechanically qualified default-off append-only inherited isotropic natal-dispersal owner in shared runtime/config without changing canonical disabled behavior or scientifically activating any distance/cost level.",
       "parent_experiment_id": "PREFLIGHT_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER",
-      "source_doc": "docs/迭代/v0.510_inherited_energy_costed_natal_dispersal_mechanical_preflight.md",
+      "source_doc": "docs/迭代/v0.511_inherited_energy_costed_natal_dispersal_shared_runtime工程实现.md",
       "mechanism_admission": {
         "mechanism_kind": "lifecycle-dispersal",
         "unexplained_observation_evidence_ids": [
@@ -31533,13 +31533,105 @@
         "full_required": true,
         "fresh_scientific_execution_authorized": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "implementation_complete": true,
+        "engineering_version_from": "0.277.0",
+        "engineering_version_to": "0.278.0",
+        "red_regression": {
+          "passed": 0,
+          "failed": 6
+        },
+        "dedicated_contract_tests_passed": 9,
+        "dedicated_contract_tests_failed": 0,
+        "broad_config_reproduction_checkpoint_tests_passed": 247,
+        "checkpoint_reporting_version_random_tests_passed": 35,
+        "package_architecture_direct_engineering_tests_passed": 26,
+        "disabled_mvp_config_sha256": "48b69bdc4969cda87359ca1f49d4127ddf5467c4b3b7a66047bb72c1984e922b",
+        "disabled_config_identity_exact": true,
+        "enabled_config_identity_distinct": true,
+        "mvp_enabled_genome_size": 137,
+        "mvp_natal_locus_index": 136,
+        "integrated_base_genome_size": 704,
+        "integrated_enabled_genome_size": 705,
+        "integrated_natal_locus_index": 704,
+        "enabled_checkpoint_roundtrip_verified": true,
+        "disabled_settlement_helper_not_called": true,
+        "child_local_batch_order_invariance_verified": true,
+        "two_parent_caller_order_neutral_tail_inheritance_verified": true,
+        "full_validation_status": "COMPLETE_PASSED",
+        "full_validation_report": "/home/unkloser/projects/SubjectEvolution-results/validation/v0.511_natal_dispersal_full.json",
+        "full_validation_source_tree_sha256": "d3cf4a9e83f9575f4529938f8ce8ba0542df54639d7b0f351d9a0789c5c09dc6",
+        "full_validation_core_test_file_count": 289,
+        "full_validation_planned_batch_count": 63,
+        "full_validation_completed_batch_count": 63,
+        "full_validation_shard_count": 5,
+        "full_validation_nonzero_batch_count": 0,
+        "full_validation_timeout_count": 0,
+        "full_validation_report_sha256": "1220984a81afa810cc68370453de62f6ceac0dbfeb4bd7d41f635255fd209b7c",
+        "source_sha256": {
+          "src/se/__init__.py": "de1727e58c4d2e8f89f6279c01580977d21ffede79f19ec6784cfea161ee5e53",
+          "src/se/cfg.py": "717996d43899f2d05b97af939fd3863dc8fc66ef99e0437968f41f36384dd1e2",
+          "src/se/policy.py": "18044dd34f8433a16474557578929eaf17e8865f867d6e2b5c07d36f77e71b8c",
+          "src/se/runtime/natal_dispersal.py": "0363d7f3b3dd3eaa64d48b1c686c9d36039ef396e3a7bb90b0c36495e5f47cd8",
+          "src/se/runtime/state.py": "da6e497b571c27023286c05bf4763df3afe65ad717944cf265316ea81f2491b9",
+          "src/se/checkpointing.py": "0060077e9d7d0c1b562ac18f971a2666efc78fbe044e6092a98c8417139e7393",
+          "src/se/config_identity.py": "d0d84052cb840bfc9a3542e630330b9ca2ba379161e0518bfe53c45e4f21a808",
+          "src/se/runtime/reporting.py": "c944af0bcee7526e21359256972f900b33477cc59e317a218b3be9c5f390a5fa",
+          "src/se/analysis/gene_persistence.py": "3ef35080687de7980ba5e98d0ea195e90c3ea66a02e150096b37fd873264e95e",
+          "tests/test_natal_dispersal.py": "237828e23c1e388c7197a0d963d13713762fb23cdf048828b91ef7ef18dd27ad"
+        },
+        "next_p0": "REVIEW_INHERITED_NATAL_DISPERSAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
+        "gene_persistence_related_tests_passed": 2,
+        "natal_plus_gene_persistence_tests_passed": 11
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-PREFLIGHT",
+        "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-ENGINEERING"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Default-off inherited energy-costed isotropic natal dispersal is accepted at engineering epoch 0.278.0. Disabled historical config/birth/RNG identity remains exact; enabled mode appends one dynamic genome-tail locus, reuses generic one/two-parent heredity and scalar mutation, expresses transmitted pre-mutation allele after endowment with child-local REPRODUCTION/phase72 direction, and settles affordability-limited realized-distance newborn energy cost. Focused regression is green and bounded FULL passed 289 core files / 63 batches / 5 shards / 0 failure or timeout on fingerprint d3cf4a9e...09dc6. Scientific activation values, ecological benefit, Selection and V7 remain unqualified.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_INHERITED_NATAL_DISPERSAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_INHERITED_NATAL_DISPERSAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIMULATION_NATAL_DISPERSAL_SCIENTIFIC_ACTIVATION_ESTIMAND_REVIEW",
+      "evidence_class": "SCIENTIFIC_ACTIVATION_SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Review whether and how the FULL-validated default-off natal-dispersal capability may enter a first scientific activation without result-tuned distance/cost, while jointly owning spatial-decorrelation benefit and survival/resource/social/ecological costs.",
+      "parent_experiment_id": "ENGINEER_DEFAULT_OFF_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER",
+      "source_doc": "docs/迭代/v0.511_inherited_energy_costed_natal_dispersal_shared_runtime工程实现.md",
+      "stop_conditions": [
+        "Zero Simulation/world steps in this review; do not activate the enabled schema or consume fresh seeds.",
+        "Do not copy mechanical preflight fixture max_distance/energy_per_distance into science merely because they passed mechanics; candidate levels need an outcome-independent physical/source rationale before preregistration.",
+        "Keep enabled/disabled contrast role-neutral: no hidden structural class, genotype distance, lineage, ancestry, fitness, outcome or mate target may select direction, source, pair or exposure.",
+        "Define spatial benefit and ecological cost separately: parent-child/class decorrelation and local heritable-contrast access cannot substitute for survival, resource access, social contact, reproduction throughput or ancestry/fitness consequences.",
+        "Freeze common untreated prehistory, prospective first-exposure anchor, follow-up horizon, support/estimand/stop rules and fresh budget before any scientific execution.",
+        "Do not alter adult locomotion, maturity, pairing radius, density, mutation, joint transaction, half-cost/fertility, population or Selection/V7 gates in this review."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_changes": 0,
+        "parameter_changes": 0,
+        "engineering_evidence_id": "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-ENGINEERING",
+        "engineering_version": "0.278.0",
+        "enabled_schema": "inherited-energy-costed-isotropic-natal-dispersal-v1",
+        "mechanical_fixture_values_are_science_parameters": false,
+        "activation_levels_frozen": false,
+        "fresh_panel_authorized": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-PREFLIGHT"
+        "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-ENGINEERING"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending default-off shared-runtime implementation. No scientific activation values are authorized by the mechanical preflight.",
+      "result_summary": "Pending zero-Simulation scientific-activation/estimand source review. Engineering capability exists default-off; no science distance/cost or fresh execution is authorized.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

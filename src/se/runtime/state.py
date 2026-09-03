@@ -23,6 +23,7 @@ from ..differentiation.physiology import (
     resource_metabolism_enabled,
 )
 from se.env.resource_sensing import resource_sensing_energy
+from .natal_dispersal import settle_natal_dispersal
 from .reproduction import offspring_energy_endowment
 from .reproduction_transaction import (
     joint_offspring_endowment,
@@ -718,6 +719,21 @@ class EntityState:
         if joint_indices.size:
             child_endowment[joint_indices] = joint_endowment
         self.energy[slots] = child_endowment
+
+        natal_dispersal_gene = ParametricPolicy.natal_dispersal_gene_index(self.cfg)
+        if natal_dispersal_gene is not None:
+            dispersal = settle_natal_dispersal(
+                cfg=self.cfg,
+                child_entity_ids=ids,
+                base_x=self.x[slots],
+                base_y=self.y[slots],
+                transmitted_allele=inherited_genotype[:, natal_dispersal_gene],
+                offspring_energy=self.energy[slots],
+                tick=tick,
+            )
+            self.x[slots] = dispersal.final_x
+            self.y[slots] = dispersal.final_y
+            self.energy[slots] = dispersal.energy_after
 
         mut_ctx = RandomContext(self.cfg.run.seed, tick, phase=71, stream=Stream.MUTATION)
         mutation_stddev = (

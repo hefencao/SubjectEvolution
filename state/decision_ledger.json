@@ -5424,6 +5424,18 @@
         "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-PREFLIGHT"
       ],
       "next_p0": "ENGINEER_DEFAULT_OFF_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-ENGINEERING",
+      "experiment_id": "ENGINEER_DEFAULT_OFF_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER",
+      "status": "ENGINEERING_COMPLETE_DEFAULT_OFF_NATAL_DISPERSAL_FULL_VALIDATED_SCIENTIFIC_ACTIVATION_REVIEW_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.511_inherited_energy_costed_natal_dispersal_shared_runtime工程实现.md",
+      "decision": "Accept the default-off inherited energy-costed isotropic natal-dispersal owner as FULL-validated shared-runtime substrate at engineering version 0.278.0. Keep canonical activation disabled. Proceed only to a zero-Simulation scientific activation/estimand review; do not reuse mechanical fixture parameters as science values or infer ecology/fitness benefit from engineering success.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-PREFLIGHT",
+        "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-ENGINEERING"
+      ],
+      "next_p0": "REVIEW_INHERITED_NATAL_DISPERSAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
     }
   ]
 }

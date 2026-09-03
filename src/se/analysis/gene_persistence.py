@@ -121,6 +121,11 @@ def _labels(cfg: Any) -> tuple[list[str], list[str]]:
         label = physiology_names[offset]
         names[physiology_start + offset] = f"physiology.{label}"
         blocks[physiology_start + offset] = "physiology"
+
+    natal_dispersal = ParametricPolicy.natal_dispersal_gene_index(cfg)
+    if natal_dispersal is not None:
+        names[natal_dispersal] = "life_history.natal_dispersal"
+        blocks[natal_dispersal] = "life_history"
     if len(names) != size or any(block == "unassigned" for block in blocks):
         missing = [i for i, block in enumerate(blocks) if block == "unassigned"][:10]
         raise RuntimeError(f"genome label layout incomplete: {missing}")

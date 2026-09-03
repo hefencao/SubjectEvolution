@@ -14569,6 +14569,68 @@
         "EVID-SUBJECT-HEREDITY-ROLE-NEUTRAL-STRUCTURAL-MIXING-OWNER-ADMISSION-REVIEW"
       ],
       "claim_boundary": "Pure mechanical qualification only. It proves an implementation contract for disabled exactness, append-only generic heredity, child-local isotropic direction, deterministic boundary semantics and newborn-energy cost. It does not implement shared runtime/config, freeze scientific parameter values, prove ecological benefit, rerun formal sources, or qualify Selection/V7."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-ENGINEERING",
+      "experiment_id": "ENGINEER_DEFAULT_OFF_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "status": "SUPPORTED_DEFAULT_OFF_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_FULL_VALIDATED",
+      "source_doc": "docs/迭代/v0.511_inherited_energy_costed_natal_dispersal_shared_runtime工程实现.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "engineering_version": "0.278.0",
+        "implementation_complete": true,
+        "red_regression_failed": 6,
+        "dedicated_tests_passed": 9,
+        "broad_config_reproduction_checkpoint_tests_passed": 247,
+        "checkpoint_reporting_version_random_tests_passed": 35,
+        "package_architecture_direct_engineering_tests_passed": 26,
+        "default_schema": "disabled",
+        "enabled_schema": "inherited-energy-costed-isotropic-natal-dispersal-v1",
+        "disabled_mvp_config_sha256": "48b69bdc4969cda87359ca1f49d4127ddf5467c4b3b7a66047bb72c1984e922b",
+        "disabled_identity_exact": true,
+        "append_only_dynamic_tail": true,
+        "generic_founder_initialization_reused": true,
+        "generic_scalar_birth_mutation_reused": true,
+        "generic_fixed_locus_two_parent_recombination_reused": true,
+        "birth_expression_uses_transmitted_pre_mutation_allele": true,
+        "direction_stream": "REPRODUCTION",
+        "direction_phase": 72,
+        "child_local_batch_order_exact": true,
+        "newborn_energy_affordability_limit": true,
+        "realized_distance_energy_debit": true,
+        "periodic_nonperiodic_boundary_verified": true,
+        "enabled_checkpoint_roundtrip_verified": true,
+        "full_validation_source_tree_sha256": "d3cf4a9e83f9575f4529938f8ce8ba0542df54639d7b0f351d9a0789c5c09dc6",
+        "full_validation_report_sha256": "1220984a81afa810cc68370453de62f6ceac0dbfeb4bd7d41f635255fd209b7c",
+        "full_validation_core_test_files": 289,
+        "full_validation_batches": 63,
+        "full_validation_shards": 5,
+        "full_validation_nonzero_batches": 0,
+        "full_validation_timeouts": 0,
+        "full_validation_complete": true,
+        "full_validation_passed": true,
+        "fresh_scientific_activation_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "REVIEW_INHERITED_NATAL_DISPERSAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
+        "gene_persistence_related_tests_passed": 2,
+        "natal_plus_gene_persistence_tests_passed": 11
+      },
+      "artifacts": [
+        "docs/迭代/v0.511_inherited_energy_costed_natal_dispersal_shared_runtime工程实现.md",
+        "src/se/runtime/natal_dispersal.py",
+        "tests/test_natal_dispersal.py",
+        "/home/unkloser/projects/SubjectEvolution-results/validation/v0.511_natal_dispersal_full.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-PREFLIGHT"
+      ],
+      "claim_boundary": "Engineering safety/compatibility evidence only. It qualifies a default-off generic lifecycle capability and its checkpoint/config/heredity/cost semantics; it does not qualify any scientific activation distance/cost, ecological benefit, descendant ancestry/fitness effect, Selection or V7.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/validation",
+      "report_sha256": "1220984a81afa810cc68370453de62f6ceac0dbfeb4bd7d41f635255fd209b7c"
     }
   ]
 }
