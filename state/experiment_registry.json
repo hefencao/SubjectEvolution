@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_JOINT_REPRODUCTION_HERITABLE_CONTRAST_ACCESS_PAIRING_SEMANTICS_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_ROLE_NEUTRAL_SPATIAL_MIXING_DISPERSAL_MECHANISM_ADMISSION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_ROLE_NEUTRAL_SPATIAL_MIXING_DISPERSAL_MECHANISM_ADMISSION_SOURCE_FIRST"
+    "REVIEW_JOINT_REPRODUCTION_CONTRAST_EVENT_EXPOSURE_ESTIMAND_IDENTIFIABILITY_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -30917,12 +30917,12 @@
     {
       "id": "REVIEW_ROLE_NEUTRAL_SPATIAL_MIXING_DISPERSAL_MECHANISM_ADMISSION_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIMULATION_SPATIAL_MIXING_DISPERSAL_MECHANISM_ADMISSION_REVIEW",
+      "status": "COMPLETE_ZERO_SIMULATION_EXISTING_SPATIAL_TRANSPORT_PRESENT_NEW_DISPERSAL_NOT_ADMITTED_ESTIMAND_REVIEW_NEXT_SELECTION_HOLD",
       "evidence_class": "SOURCE_FIRST_MECHANISM_ADMISSION_REVIEW",
       "new_mechanism": false,
       "purpose": "Compare role-neutral physical mechanisms that can reduce heritable-branch spatial autocorrelation before reproduction, separating offspring dispersal, adult movement/search and fixed ecology from heritable/subject-controlled mixing without implementing or testing a mechanism.",
       "parent_experiment_id": "REVIEW_JOINT_REPRODUCTION_HERITABLE_CONTRAST_ACCESS_PAIRING_SEMANTICS_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.500_joint_reproduction_pairing_contrast_access_spatial_mixing_source-first审查.md",
+      "source_doc": "docs/迭代/v0.501_existing_spatial_mixing_joint_contrast_exposure_estimand_source-first审查.md",
       "stop_conditions": [
         "Run zero new Simulation/world steps and do not rerun/resume/reassess 412xxx.",
         "Do not read lineage, genotype distance, ancestry, fitness or outcome to direct movement, birth placement or mixing.",
@@ -30939,13 +30939,65 @@
         "runtime_change_authorized": false,
         "new_scientific_execution_authorized": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "fresh_sources_executed": 0,
+        "result_root_writes": 0,
+        "review_path": "studies/heredity_spatial_mixing_mechanism_admission_review_v1/review.json",
+        "review_canonical_sha256": "91d342a92a5a5c4d56ce2b60e61883343a5f6047df18e214a2e3ed8a280c0e99",
+        "review_file_sha256": "c3ca74977603d93c79f1dc956ea9630e97d3d87c46ffcdb2c126f73c1e3399b1",
+        "existing_movement_count_408": 777252,
+        "movement_cell_transition_count_408": 89795,
+        "cross_lineage_radius1_contact_pair_ticks_408": 97530,
+        "cross_both_final_reproduce_valid_candidate_pairs_409": 1319,
+        "current_matcher_historical_first_joint_source_count": 30,
+        "current_matcher_historical_first_cross_structural_source_count": 2,
+        "new_spatial_mixing_mechanism_admitted": false,
+        "offspring_dispersal_admitted": false,
+        "adult_dispersal_admitted": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-PAIRING-CONTRAST-ACCESS-SEMANTICS-REVIEW",
+        "EVID-SUBJECT-HEREDITY-SPATIAL-MIXING-MECHANISM-ADMISSION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation mechanism-admission review rejects a new spatial-mixing/dispersal owner as the current repair. Fresh 408 directly observed 777,252 ordinary moves, 89,795 cell transitions and 97,530 descriptive cross-lineage radius-1 contact pair-ticks; frozen 409 contains 1,319 cross-lineage both-final-REPRODUCE valid-candidate pairs with strong direct heritable contrast. A deterministic pre-divergence replay of the current one-slot matcher on frozen 409 candidate snapshots yields 30 historical sources with a first accepted joint event, including 2 cross+structural first events, proving current mechanics can access contrast without added dispersal. 412 first-landmark contrast starvation is therefore a conditioning/exposure-alignment issue, not evidence that a generic mixing owner is missing. Next only source-first reviews contrast-event exposure/estimand identifiability; no runtime/ecology change, Selection or V7.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_JOINT_REPRODUCTION_CONTRAST_EVENT_EXPOSURE_ESTIMAND_IDENTIFIABILITY_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_JOINT_REPRODUCTION_CONTRAST_EVENT_EXPOSURE_ESTIMAND_IDENTIFIABILITY_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIMULATION_CONTRAST_EVENT_EXPOSURE_ESTIMAND_IDENTIFIABILITY_REVIEW",
+      "evidence_class": "SOURCE_FIRST_ESTIMAND_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Review how to identify and evaluate sparse naturally contrast-bearing joint reproduction events without conditioning treatment selection on hidden genotype/lineage/structural difference or using the first arbitrary joint pair as an unexamined proxy for the whole recombination mechanism.",
+      "parent_experiment_id": "REVIEW_ROLE_NEUTRAL_SPATIAL_MIXING_DISPERSAL_MECHANISM_ADMISSION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.501_existing_spatial_mixing_joint_contrast_exposure_estimand_source-first审查.md",
+      "stop_conditions": [
+        "Run zero Simulation/world steps; do not rerun/resume/reassess 412xxx or launch a new scientific panel.",
+        "Do not use hidden genotype, SubjectVM structural difference, lineage, ancestry or outcome to choose treatment eligibility, seeds, sources or production match priority.",
+        "Compare first-arbitrary-event, observer-only contrast mediation/stratification, and whole-transaction outcome-independent ITT estimands separately.",
+        "Do not change pairing, movement, birth placement, radius, ecology, cost/fertility/capacity, horizon or effect gate in this review.",
+        "Any future preregistration must define causal exposure before execution and keep contrast diagnostics observer-only unless independently justified as subject-observable production semantics.",
+        "Selection/V7 HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "existing_evidence_only": true,
+        "parent_review_canonical_sha256": "91d342a92a5a5c4d56ce2b60e61883343a5f6047df18e214a2e3ed8a280c0e99",
+        "runtime_change_authorized": false,
+        "new_scientific_execution_authorized": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-HEREDITY-PAIRING-CONTRAST-ACCESS-SEMANTICS-REVIEW"
+        "EVID-SUBJECT-HEREDITY-SPATIAL-MIXING-MECHANISM-ADMISSION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first mechanism-admission review. It must compare physically costed role-neutral spatial mixing/dispersal mechanisms without using hidden heredity as a direction signal and without implementing or tuning ecology.",
+      "result_summary": "Pending zero-Simulation estimand-identifiability review. It must distinguish causal treatment exposure from observer-only heritable-contrast mediation and determine whether a population-level outcome-independent ITT is needed before any new panel.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

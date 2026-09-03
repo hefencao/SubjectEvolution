@@ -14061,6 +14061,53 @@
         "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-EXPRESSION-LEVERAGE-REVIEW"
       ],
       "claim_boundary": "Zero-Simulation frozen-checkpoint/source review only. It shows local structural contrast is physically unavailable at nearly all actual landmarks before selector quality is considered and routes only to a role-neutral spatial-mixing/dispersal admission review. It does not admit targeted reproduction, search, dispersal, radius/ecology/mutation changes, hidden-genetic mate choice, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-SPATIAL-MIXING-MECHANISM-ADMISSION-REVIEW",
+      "experiment_id": "REVIEW_ROLE_NEUTRAL_SPATIAL_MIXING_DISPERSAL_MECHANISM_ADMISSION_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_MECHANISM_ADMISSION_REVIEW",
+      "status": "EXISTING_PAID_EVOLVABLE_SPATIAL_TRANSPORT_PRESENT_NEW_DISPERSAL_NOT_ADMITTED_CONTRAST_JOINT_EXPOSURE_ESTIMAND_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.501_existing_spatial_mixing_joint_contrast_exposure_estimand_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "91d342a92a5a5c4d56ce2b60e61883343a5f6047df18e214a2e3ed8a280c0e99",
+        "review_file_sha256": "c3ca74977603d93c79f1dc956ea9630e97d3d87c46ffcdb2c126f73c1e3399b1",
+        "realized_existing_entity_movement_count_408": 777252,
+        "movement_cell_transition_count_408": 89795,
+        "cross_lineage_radius1_contact_pair_ticks_descriptive_408": 97530,
+        "birth_cell_offset_median_408": 0.0,
+        "birth_cell_offset_max_408": 1,
+        "cross_both_final_intent_pair_count_409": 1319,
+        "cross_both_valid_capacity_candidate_pair_count_409": 1319,
+        "cross_body_differing_locus_count_409": 136,
+        "cross_subject_vm_structural_difference_median_409": 184,
+        "historical_predivergence_first_joint_source_count_current_matcher": 30,
+        "historical_predivergence_first_cross_structural_source_count_current_matcher": 2,
+        "existing_paid_evolvable_movement_owner_present": true,
+        "new_spatial_mixing_mechanism_admitted": false,
+        "offspring_dispersal_admitted": false,
+        "adult_dispersal_admitted": false,
+        "active_search_admitted": false,
+        "new_scientific_execution_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "REVIEW_JOINT_REPRODUCTION_CONTRAST_EVENT_EXPOSURE_ESTIMAND_IDENTIFIABILITY_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.501_existing_spatial_mixing_joint_contrast_exposure_estimand_source-first审查.md",
+        "studies/heredity_spatial_mixing_mechanism_admission_review_v1/README.md",
+        "studies/heredity_spatial_mixing_mechanism_admission_review_v1/run_review.py",
+        "studies/heredity_spatial_mixing_mechanism_admission_review_v1/review.json",
+        "studies/heredity_spatial_mixing_mechanism_admission_review_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-PAIRING-CONTRAST-ACCESS-SEMANTICS-REVIEW",
+        "EVID-SUBJECT-HEREDITY-SPATIAL-TRANSPORT-FUNNEL-RESULT",
+        "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT"
+      ],
+      "claim_boundary": "Zero-Simulation source/frozen-evidence mechanism-admission review. It rejects a new generic spatial mixing/dispersal owner because existing paid/evolvable movement already transports standing branches and contrast-bearing reproduction co-opportunity exists. Historical current-matcher replay is mechanical and stops at first divergence; it is not a scientific counterfactual. No mixing adequacy, matcher optimality, dispersal/search/mate preference, new panel, Selection or V7 is qualified."
     }
   ]
 }

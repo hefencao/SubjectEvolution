@@ -290,9 +290,24 @@ frozen ordinary-world opportunity audit 已排除 primary reciprocal supply 的�
 
 因此在 local contrast supply 不足时，合法顺序是先独立审查 role-neutral physical mixing/dispersal 的 owner、成本、evolvability 与跨生态副作用，再决定是否需要 subject-directed mate search / mutual target。不得从 null fitness result直接调整 radius、density、world geometry、birth jitter或mutation。Selection/V7仍需独立证据。
 
+### 10.11 spatial mixing owner 与 contrast-bearing event alignment 必须分开
+
+first joint landmark 的 local heritable contrast 很低，并不自动等价于 world 缺少 spatial mixing owner。若 ordinary paid movement 已能让不同 standing branches进入同一 local neighborhood，并且不同 branch也能在同一 tick达到 ordinary reproduction candidacy，那么新的 dispersal/jitter/radius机制不能以“transport owner缺失”为理由加入。
+
+必须区分四层：
+
+1. **lifecycle physical transport**：实体是否通过普通 movement / birth placement真实改变空间关系；
+2. **local reproductive co-opportunity**：不同 heritable branches 是否在同一时间、同一物理邻域并同时成为 ordinary reproduction candidates；
+3. **joint event realization**：role-neutral matching + capacity/event ordering 是否把其中某些 co-opportunity变成 joint birth；
+4. **scientific exposure / estimand**：实验如何在不读取 hidden genotype/lineage/fitness来选择 treatment 的前提下，测到 recombination真正依赖的 heritable contrast。
+
+前三级任何一级已有非零自然供给，都不能被后一级的 conditioned null 结果抹掉。尤其不能因为 first arbitrary joint event通常低contrast，就增加 fixed newborn jitter、generic random-walk Action、免费扩大 mating radius或用 genetic distance挑 mate。
+
+如果 two-parent mechanism 的信息效应只在 parent heritable state不同时才可能表达，**contrast 可以作为 observer mediator / descriptive stratum，但不能未经独立准入就成为 production selector、seed/source chooser或 treatment eligibility。** scientific design可以考虑 outcome-independent whole-mechanism ITT，再把 event-level contrast作为中介解释；不得把“more contrast”本身定义为 fitness/value。Selection/V7仍需 ordinary ecological consequence证据。
+
 ## 11. 当前治理状态
 
-- Genome / developmental ownership：整体长期架构仍为 **ARCHITECTURE HYPOTHESIS / PARTIALLY IMPLEMENTED**；same-config fixed-locus two-parent recombination、sparse mixed-parent Birth ABI、即时 parentage/bounded ancestry，以及 0.277.0 default-off one-slot/two-acting-parent joint reproduction transaction owner均已完成 shared-runtime FULL。scientific activation 已确认 transaction expression，但 positive living descendant-ancestry effect 未资格化；后续 source-first review 又把上游问题从 pair availability 收敛为 physical heritable-branch access：local mate choice 不能弥补 neighborhood 本身缺少 materially different branch。canonical production仍是 `independent-birth-v1`；role-neutral spatial mixing/dispersal、active search、mutual targeted reproduction、mutation/locality/density/donor/preference/latent ownership仍各自独立，必须先 source-first admission，不能由joint substrate或mixed result自动推导；
+- Genome / developmental ownership：整体长期架构仍为 **ARCHITECTURE HYPOTHESIS / PARTIALLY IMPLEMENTED**；same-config fixed-locus two-parent recombination、sparse mixed-parent Birth ABI、即时 parentage/bounded ancestry，以及 0.277.0 default-off one-slot/two-acting-parent joint reproduction transaction owner均已完成 shared-runtime FULL。scientific activation 已确认 transaction expression，但 positive living descendant-ancestry effect 未资格化；source-first evidence同时确认 ordinary paid/evolvable movement已经提供 physical branch transport，因此 first-landmark low contrast不授权新增dispersal。当前开放的是 natural contrast-bearing joint exposure如何在不使用hidden heredity selector的前提下被可识别地测量。canonical production仍是 `independent-birth-v1`；active search、mutual targeted reproduction、mutation/locality/density/donor/preference/latent ownership仍各自独立，必须先 source-first admission；
 - birth-time latent ownership：只进入长期 graph architecture 对齐，**尚未 mechanism-admitted**；
 - fully dynamic lifetime ownership：在 graph alignment 中保留完整长期设计，**当前明确不实现**；
 - Selection 的近期 scientific next action 只由 active machine state 与 fresh evidence 决定；本架构文件不能替代实验准入、结果或下一实验决策。

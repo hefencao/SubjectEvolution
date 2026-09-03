@@ -5304,6 +5304,18 @@
         "EVID-SUBJECT-HEREDITY-PAIRING-CONTRAST-ACCESS-SEMANTICS-REVIEW"
       ],
       "next_p0": "REVIEW_ROLE_NEUTRAL_SPATIAL_MIXING_DISPERSAL_MECHANISM_ADMISSION_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-SPATIAL-MIXING-MECHANISM-ADMISSION-REVIEW",
+      "experiment_id": "REVIEW_ROLE_NEUTRAL_SPATIAL_MIXING_DISPERSAL_MECHANISM_ADMISSION_SOURCE_FIRST",
+      "status": "ACCEPT_EXISTING_SPATIAL_TRANSPORT_NEW_DISPERSAL_NOT_ADMITTED_ESTIMAND_REVIEW_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.501_existing_spatial_mixing_joint_contrast_exposure_estimand_source-first审查.md",
+      "decision": "Reject a new offspring/adult spatial-dispersal mechanism as the current repair. Existing ordinary adult movement is already paid/evolvable and fresh 408 observes substantial movement, cell transitions and cross-branch local contact; frozen 409 further proves 1,319 contrast-bearing local pairs simultaneously reach final REPRODUCE/valid capacity candidacy. Current one-slot matching can mechanically form cross-structural first events on historical pre-divergence snapshots. Therefore 412 low-contrast first landmarks do not establish a missing generic mixing owner. Route only to source-first contrast-event exposure/estimand identifiability; do not tune jitter/radius/density, add a random-walk Action, active search, mate oracle or new panel. Selection/V7 HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-PAIRING-CONTRAST-ACCESS-SEMANTICS-REVIEW",
+        "EVID-SUBJECT-HEREDITY-SPATIAL-MIXING-MECHANISM-ADMISSION-REVIEW"
+      ],
+      "next_p0": "REVIEW_JOINT_REPRODUCTION_CONTRAST_EVENT_EXPOSURE_ESTIMAND_IDENTIFIABILITY_SOURCE_FIRST"
     }
   ]
 }
