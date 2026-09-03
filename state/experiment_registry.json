@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_V2_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BEARING_EXPRESSION_CUT_COMMON_PREHISTORY",
   "next_experiment_ids": [
-    "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BEARING_EXPRESSION_CUT_COMMON_PREHISTORY"
+    "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL"
   ],
   "experiments": [
     {
@@ -32946,12 +32946,12 @@
     {
       "id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BEARING_EXPRESSION_CUT_COMMON_PREHISTORY",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_STUDY_LOCAL_BEARING_EXPRESSION_CUT_COMMON_PREHISTORY_PREFLIGHT",
+      "status": "COMPLETE_MECHANICAL_BEARING_EXPRESSION_CUT_COMMON_PREHISTORY_QUALIFIED_PREREGISTRATION_NEXT",
       "evidence_class": "STUDY_LOCAL_MECHANISM_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically qualify a study-local same-enabled-config bearing-expression cut and exact common-prehistory branch contract for current-observed entity-targeted MOVE_SOCIAL before any fresh science.",
       "parent_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_V2_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.527_current-observed_entity_targeted_move_social_activation_estimand_v2_source-first审查.md",
+      "source_doc": "docs/迭代/v0.528_current-observed_entity_targeted_move_social_bearing-expression-cut_common-prehistory机械预检.md",
       "stop_conditions": [
         "Mechanical/nonfresh only; no fresh scientific source or result-conditioned panel selection.",
         "Cut must delegate to production mediator and restore only valid/applied direction; production plan/resolution including INVALID_TARGET remains exact.",
@@ -32967,13 +32967,66 @@
         "shared_runtime_change": false,
         "scientific_execution_authorized": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "report_canonical_sha256": "18144c702a66271ce9cf72d79b8ba5cb79d77f558095a82c0c1e6aea825f409b",
+        "report_file_sha256": "4a6d040bd34213ab5324d0355c625a2883e92b2563c7aea74fb4f98ca652358c",
+        "contract_tests_passed": 7,
+        "mechanical_seed": 5270001,
+        "mechanical_seed_is_future_panel_seed": false,
+        "mechanical_simulation_instances_per_report_build": 3,
+        "mechanical_world_step_calls_per_report_build": 2,
+        "fresh_scientific_world_steps": 0,
+        "same_enabled_config": true,
+        "branch_prestate_semantic_exact": true,
+        "branch_prestate_semantic_leaf_count": 5025,
+        "production_plan_resolution_exact_under_cut": true,
+        "invalid_target_no_fallback_preserved": true,
+        "ordinary_direction_fixture": "+Y",
+        "target_bearing_fixture": "+X",
+        "treatment_control_world_displacement_separated": true,
+        "energy_debit_exact": true,
+        "next_p0": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ACTIVATION-ESTIMAND-V2-REVIEW",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BEARING-EXPRESSION-CUT-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Study-local mechanical preflight passes: the cut delegates to production mediation and restores only applied directions; production plan/resolution including INVALID_TARGET remain exact; same-enabled tick-start T/C prestate is 5025-leaf semantic exact; +Y ordinary/+X target fixture produces orthogonal T/C world displacement with exact cost and non-cut state. No fresh science was executed; next is independent prospective preregistration.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL"
+      ]
+    },
+    {
+      "id": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_PROSPECTIVE_COMMON_PREHISTORY_CAUSAL_PANEL_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Prospectively freeze future seed family, steering-effective natural anchor search window, same-enabled common-prehistory bearing-only cut, follow-up horizon, layered endpoints/effect gates, result root, single-use execution and independent assessment before any fresh scientific source runs.",
+      "parent_experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BEARING_EXPRESSION_CUT_COMMON_PREHISTORY",
+      "source_doc": "docs/迭代/v0.528_current-observed_entity_targeted_move_social_bearing-expression-cut_common-prehistory机械预检.md",
+      "stop_conditions": [
+        "No fresh scientific source or panel execution before target/source identity is frozen.",
+        "Freeze one seed family/count, fixed search window, no replacement and no result-conditioned extension.",
+        "Anchor may use only natural would-be applied steering whose production bearing differs from ordinary direction; no structural/genotype/lineage/fitness/mate correctness input.",
+        "Treatment/control must restore one rolling tick-start checkpoint under the same enabled config; control uses only the qualified bearing-expression cut.",
+        "Freeze all-source-zero/validity rules, follow-up horizon/checkpoints, layered endpoints, primary effect/sign gates, result root, world-step budget, resume/single-use and independent assessor before execution.",
+        "Do not change movement/locality/reproduction parameters, joint economics, mutation, population or scientific gates in response to supply/results.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "scientific_execution_authorized": false,
+        "fresh_source_execution_authorized": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ACTIVATION-ESTIMAND-V2-REVIEW"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BEARING-EXPRESSION-CUT-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending study-local mechanical preflight only; no fresh panel or scientific effect claim is authorized.",
+      "result_summary": "Pending prospective preregistration only; no seed/window/horizon/effect gate or fresh execution is yet frozen/authorized.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

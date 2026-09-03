@@ -15522,6 +15522,79 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-INTENT-PROPAGATION-REPAIR"
       ],
       "claim_boundary": "Zero-Simulation design evidence only. Existing observer surfaces are sufficient and only a study-local bearing-expression-cut/common-prehistory mechanical preflight is admitted. It does not measure natural supply, execute a panel, select structural/mate targets, change parameters, prove contact/reproduction/fitness effects, or qualify Selection/V7."
+    },
+    {
+      "id": "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BEARING-EXPRESSION-CUT-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BEARING_EXPRESSION_CUT_COMMON_PREHISTORY",
+      "evidence_class": "STUDY_LOCAL_MECHANISM_PREFLIGHT",
+      "status": "BEARING_ONLY_EXPRESSION_CUT_COMMON_PREHISTORY_MECHANICALLY_QUALIFIED_PREREGISTRATION_NEXT_NO_SCIENCE",
+      "source_doc": "docs/迭代/v0.528_current-observed_entity_targeted_move_social_bearing-expression-cut_common-prehistory机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "report_canonical_sha256": "18144c702a66271ce9cf72d79b8ba5cb79d77f558095a82c0c1e6aea825f409b",
+        "report_file_sha256": "4a6d040bd34213ab5324d0355c625a2883e92b2563c7aea74fb4f98ca652358c",
+        "contract_tests_passed": 7,
+        "contract_tests_failed": 0,
+        "fresh_scientific_runs": 0,
+        "fresh_scientific_world_steps": 0,
+        "mechanical_simulation_instances_per_report_build": 3,
+        "mechanical_world_step_calls_per_report_build": 2,
+        "mechanical_seed": 5270001,
+        "mechanical_seed_is_future_panel_seed": false,
+        "same_enabled_config": true,
+        "checkpoint_tick": 0,
+        "branch_prestate_semantic_exact": true,
+        "branch_prestate_semantic_leaf_count": 5025,
+        "restored_source_semantic_exact": true,
+        "restored_source_semantic_leaf_count": 5025,
+        "valid_plan_exact": true,
+        "valid_resolution_exact": true,
+        "invalid_plan_exact": true,
+        "invalid_resolution_exact": true,
+        "invalid_failure_reason": "INVALID_TARGET",
+        "ordinary_direction": [
+          0.0,
+          1.0
+        ],
+        "target_bearing": [
+          1.0,
+          0.0
+        ],
+        "treatment_world_displacement": [
+          0.3347902297973633,
+          0.0
+        ],
+        "control_world_displacement": [
+          0.0,
+          0.3347902297973633
+        ],
+        "resolution_semantic_leaf_count": 6,
+        "non_direction_intent_semantic_leaf_count": 29,
+        "entity_noncut_state_exact": true,
+        "treatment_energy_debit": 0.024999618530273438,
+        "control_energy_debit": 0.024999618530273438,
+        "ordinary_paid_movement_cost": 0.01,
+        "shared_runtime_change": false,
+        "shared_config_change": false,
+        "fresh_panel_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.528_current-observed_entity_targeted_move_social_bearing-expression-cut_common-prehistory机械预检.md",
+        "studies/cognition_entity_targeted_movement_bearing_expression_cut_preflight_v1/README.md",
+        "studies/cognition_entity_targeted_movement_bearing_expression_cut_preflight_v1/cut.py",
+        "studies/cognition_entity_targeted_movement_bearing_expression_cut_preflight_v1/run_preflight.py",
+        "studies/cognition_entity_targeted_movement_bearing_expression_cut_preflight_v1/preflight.json",
+        "studies/cognition_entity_targeted_movement_bearing_expression_cut_preflight_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ACTIVATION-ESTIMAND-V2-REVIEW"
+      ],
+      "claim_boundary": "Mechanical/nonfresh study-local cut/common-prehistory qualification only. simulation_runs/simulation_step_calls remain scientific counters at zero; the report builder uses a fixed mechanical 3-instance/2-step fixture that may be repeated by contract tests. No natural supply frequency, fresh panel, contact/reproduction/fitness effect, parameter rescue, Selection or V7 qualification."
     }
   ]
 }

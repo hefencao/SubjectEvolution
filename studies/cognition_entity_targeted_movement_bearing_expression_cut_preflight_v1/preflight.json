@@ -1,0 +1,151 @@
+{
+  "canonical_sha256": "18144c702a66271ce9cf72d79b8ba5cb79d77f558095a82c0c1e6aea825f409b",
+  "claim_boundary": "Mechanical/nonfresh cut and branch qualification only. No natural supply frequency, scientific contact/reproduction/fitness effect, panel seed/window/horizon/effect gate, Selection or V7 qualification is established.",
+  "classification": "BEARING_ONLY_EXPRESSION_CUT_COMMON_PREHISTORY_MECHANICALLY_QUALIFIED_PREREGISTRATION_NEXT_NO_SCIENCE",
+  "common_prehistory_contract": {
+    "branch_prestate_semantic_exact": true,
+    "branch_prestate_semantic_leaf_count": 5025,
+    "carrier_entity_id": 1,
+    "checkpoint_tick": 0,
+    "control_cut_audit": {
+      "calls": 1,
+      "current_observed_rows": 1,
+      "invalid_target_rows": 0,
+      "requested_rows": 1,
+      "restored_direction_rows": 1,
+      "steering_changed_rows": 1,
+      "valid_target_rows": 1,
+      "would_be_applied_rows": 1
+    },
+    "control_energy_debit": 0.024999618530273438,
+    "control_last_intent_direction": [
+      0.0,
+      1.0
+    ],
+    "control_world_displacement": [
+      0.0,
+      0.3347902297973633
+    ],
+    "control_would_be_accounting": {
+      "applied": 1,
+      "invalid": 0,
+      "requested": 1
+    },
+    "energy_debit_exact": true,
+    "entity_noncut_failures": [],
+    "entity_noncut_state_exact": true,
+    "mechanical_simulation_instances": 3,
+    "mechanical_world_step_calls": 2,
+    "non_direction_intents_semantic_exact": true,
+    "non_direction_intents_semantic_leaf_count": 29,
+    "observer_snapshot": {
+      "action": 2,
+      "birth_count": 0,
+      "candidate_route": true,
+      "joint_parent_entity_id_pairs": [],
+      "resolution_failure_reason": 0,
+      "resolution_success": true,
+      "same_tick_current_observed": true,
+      "target_entity_id": 2
+    },
+    "ordinary_direction": [
+      0.0,
+      1.0
+    ],
+    "ordinary_paid_movement_cost": 0.01,
+    "resolutions_semantic_exact": true,
+    "resolutions_semantic_leaf_count": 6,
+    "restored_source_semantic_exact": true,
+    "restored_source_semantic_leaf_count": 5025,
+    "same_enabled_config": true,
+    "target_bearing": [
+      1.0,
+      0.0
+    ],
+    "target_entity_id": 2,
+    "treatment_energy_debit": 0.024999618530273438,
+    "treatment_last_intent_direction": [
+      1.0,
+      0.0
+    ],
+    "treatment_world_displacement": [
+      0.3347902297973633,
+      0.0
+    ],
+    "treatment_would_be_accounting": {
+      "applied": 1,
+      "invalid": 0,
+      "requested": 1
+    }
+  },
+  "execution_boundary": {
+    "V7_authorized": false,
+    "fresh_panel_authorized": false,
+    "fresh_scientific_runs": 0,
+    "fresh_scientific_world_steps": 0,
+    "scientific_assessment_performed": false,
+    "selection_qualification": false,
+    "shared_config_change": false,
+    "shared_runtime_change": false
+  },
+  "mechanical_seed": 5270001,
+  "mechanical_seed_is_future_panel_seed": false,
+  "next_p0": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL",
+  "observer_contract": {
+    "candidate_route_action_target_current_detection_observable": true,
+    "joint_parent_entity_ids_observable_from_last_birth_allocation": true,
+    "reproduction_proposal_acceptance_observable": true,
+    "resolution_observable": true,
+    "structural_class_allowed_observer_only_downstream": true,
+    "target_or_anchor_reads_genotype_lineage_fitness": false,
+    "target_or_anchor_reads_structural_class": false,
+    "target_pair_contact_observable_from_stable_ids_and_positions": true
+  },
+  "pure_cut_contract": {
+    "control_direction": [
+      0.0,
+      1.0
+    ],
+    "invalid_cut_audit": {
+      "calls": 1,
+      "current_observed_rows": 0,
+      "invalid_target_rows": 1,
+      "requested_rows": 1,
+      "restored_direction_rows": 0,
+      "steering_changed_rows": 0,
+      "valid_target_rows": 0,
+      "would_be_applied_rows": 0
+    },
+    "invalid_failure_reason": "INVALID_TARGET",
+    "invalid_plan_exact": true,
+    "invalid_resolution_exact": true,
+    "production_direction": [
+      1.0,
+      0.0
+    ],
+    "valid_cut_audit": {
+      "calls": 1,
+      "current_observed_rows": 1,
+      "invalid_target_rows": 0,
+      "requested_rows": 1,
+      "restored_direction_rows": 1,
+      "steering_changed_rows": 1,
+      "valid_target_rows": 1,
+      "would_be_applied_rows": 1
+    },
+    "valid_plan_exact": true,
+    "valid_resolution_exact": true
+  },
+  "schema": "subjectevolution-current-observed-entity-targeted-move-social-bearing-expression-cut-common-prehistory-preflight-v1",
+  "source_sha256": {
+    "docs/迭代/v0.527_current-observed_entity_targeted_move_social_activation_estimand_v2_source-first审查.md": "42d07954e26cb6a7b4445b4d6e8efcc51308661061138a80d7ff5cfc9df2f0a2",
+    "src/se/runtime/birth_runtime.py": "759f9a4db252745dcbd7a7ee029ca6aaaf25ed6d935a55bfd1bfc978cad01954",
+    "src/se/runtime/checkpointing.py": "6eed08141463c7bc451fe41f0aca126b75049152a06461e4e4b526327f07f72b",
+    "src/se/runtime/entity_targeted_movement.py": "812ea7867c3cefb2b93cc1a83f0493f82191fea65ab3987a78375cd896fca834",
+    "src/se/runtime/sim.py": "89618d6a44b26d7ebafbce3710fb37bf40eb802e047ded2d6d52d6045b28e626",
+    "studies/cognition_entity_targeted_movement_bearing_expression_cut_preflight_v1/cut.py": "bb00c3b8d7a824b60021bec0c1686c975d7569f79b0b77ec8f599db365ec5787",
+    "studies/cognition_entity_targeted_movement_bearing_expression_cut_preflight_v1/run_preflight.py": "7a72245dfd186cc02146935ca8e883d9668ee2a0696cfee0ebdfebe2f12c1f59",
+    "tests/test_entity_targeted_movement.py": "d23e27ec36e8ee69f9c4c92f5d1c30b0503ddfed359307e0cd72702852488e1f"
+  },
+  "status": "PASS"
+}
