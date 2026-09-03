@@ -5244,6 +5244,18 @@
         "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-ANCESTRY-ENDPOINT-SCOPE-REVIEW"
       ],
       "next_p0": "REPAIR_AND_PREFLIGHT_JOINT_REPRODUCTION_ANCESTRY_ENDPOINT_SCOPE_RUNNER_V3"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-JOINT-REPRODUCTION-ANCESTRY-ENDPOINT-SCOPE-RUNNER-V3-PREFLIGHT",
+      "experiment_id": "REPAIR_AND_PREFLIGHT_JOINT_REPRODUCTION_ANCESTRY_ENDPOINT_SCOPE_RUNNER_V3",
+      "status": "ACCEPT_ENDPOINT_SCOPE_RUNNER_PREFLIGHT_FRESH_V3_PREREGISTRATION_NEXT",
+      "source_doc": "docs/迭代/v0.497_joint_reproduction_descendant_ancestry_endpoint_scope_runner_v3修复与历史preflight.md",
+      "decision": "Accept the study-local v3 ancestry observer after historical mechanical preflight: ordinary disabled-exchange single-parent births remain valid analysis events while runtime endpoint stays empty; explicit joint parentage publishes an exact endpoint; checkpoint/replay mechanics remain exact. Do not change shared runtime or scientific estimand. No future fresh family has been selected. The next legal unit is outcome-independent fresh replacement preregistration; Selection/V7 HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-ANCESTRY-ENDPOINT-SCOPE-RUNNER-V3-PREFLIGHT",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-ANCESTRY-ENDPOINT-SCOPE-REVIEW"
+      ],
+      "next_p0": "PREREGISTER_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V3"
     }
   ]
 }

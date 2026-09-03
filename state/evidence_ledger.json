@@ -13724,6 +13724,58 @@
         "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-CHECKPOINT-COMPATIBLE-RUNNER-V2-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation apparatus-scope review only. It does not alter production ancestry semantics, interpret 411 partial science, prove a joint fitness effect, or qualify Selection/V7."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-ANCESTRY-ENDPOINT-SCOPE-RUNNER-V3-PREFLIGHT",
+      "experiment_id": "REPAIR_AND_PREFLIGHT_JOINT_REPRODUCTION_ANCESTRY_ENDPOINT_SCOPE_RUNNER_V3",
+      "evidence_class": "HISTORICAL_NONFRESH_MECHANICAL_PREFLIGHT",
+      "status": "ANCESTRY_ENDPOINT_SCOPE_CHECKPOINT_REPLAY_PREFLIGHT_PASSED",
+      "source_doc": "docs/迭代/v0.497_joint_reproduction_descendant_ancestry_endpoint_scope_runner_v3修复与历史preflight.md",
+      "simulation_runs": 1,
+      "simulation_step_calls": 134,
+      "formal": false,
+      "summary": "Historical seed 409101 v3 mechanical preflight passes both endpoint-scope paths while retaining checkpoint-compatible resolver/replay mechanics.",
+      "findings": {
+        "historical_seed": 409101,
+        "fresh_seed_selection_performed": false,
+        "scientific_effect_assessment_performed": false,
+        "first_effective_joint_tick": 131,
+        "disabled_scout_replay_semantic_exact": true,
+        "disabled_scout_replay_semantic_leaf_count": 6804,
+        "ordinary_single_parent_analysis_event_size": 1,
+        "ordinary_single_parent_runtime_endpoint_published": false,
+        "ordinary_single_parent_parent_counts": [
+          1
+        ],
+        "joint_explicit_parentage_analysis_event_size": 1,
+        "joint_runtime_endpoint_published": true,
+        "joint_parent_counts": [
+          2
+        ],
+        "post_observer_checkpoints_ok": true,
+        "preflight_result_canonical_sha256": "63924162edbf696eee8ca7f3d2d19865df715ff9185551aca28cb28c2c024f93",
+        "preflight_summary_canonical_sha256": "0c75a319c2963abcf214623106eceb43c38eb405921a45079f4654d565d00196",
+        "fresh_preregistration_admitted_next": true,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.497_joint_reproduction_descendant_ancestry_endpoint_scope_runner_v3修复与历史preflight.md",
+        "studies/heredity_joint_reproduction_ancestry_endpoint_scope_runner_v3/README.md",
+        "studies/heredity_joint_reproduction_ancestry_endpoint_scope_runner_v3/endpoint_observer.py",
+        "studies/heredity_joint_reproduction_ancestry_endpoint_scope_runner_v3/mechanical_preflight.py",
+        "studies/heredity_joint_reproduction_ancestry_endpoint_scope_runner_v3/test_endpoint_observer.py",
+        "studies/heredity_joint_reproduction_ancestry_endpoint_scope_runner_v3/test_preflight_summary.py",
+        "studies/heredity_joint_reproduction_ancestry_endpoint_scope_runner_v3/preflight_summary.json",
+        "/home/unkloser/projects/SubjectEvolution-results/heredity_joint_reproduction_ancestry_endpoint_scope_preflight_v1/preflight_result.json"
+      ],
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_joint_reproduction_ancestry_endpoint_scope_preflight_v1",
+      "report_sha256": "a50a9ad1cc979ff77b2b485520220a8fd8f5c3d39e0b34bf975481219a63a9dd",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-ANCESTRY-ENDPOINT-SCOPE-REVIEW",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V2-EXECUTION-HALTED"
+      ],
+      "claim_boundary": "Historical nonfresh apparatus evidence only; it qualifies study-local endpoint scope/checkpoint/replay mechanics and admits a separate fresh preregistration, not a joint fitness effect, Selection or V7."
     }
   ]
 }

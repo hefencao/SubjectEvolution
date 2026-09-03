@@ -1,0 +1,62 @@
+{
+  "schema": "subjectevolution-joint-reproduction-ancestry-endpoint-scope-runner-v3-preflight-summary-v1",
+  "evidence_class": "HISTORICAL_NONFRESH_MECHANICAL_PREFLIGHT_SUMMARY",
+  "external_result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_joint_reproduction_ancestry_endpoint_scope_preflight_v1",
+  "external_preflight_result_file_sha256": "a50a9ad1cc979ff77b2b485520220a8fd8f5c3d39e0b34bf975481219a63a9dd",
+  "external_preflight_result_canonical_sha256": "63924162edbf696eee8ca7f3d2d19865df715ff9185551aca28cb28c2c024f93",
+  "historical_seed": 409101,
+  "fresh_seed_selection_performed": false,
+  "fresh_target_frozen": false,
+  "scientific_effect_assessment_performed": false,
+  "mechanical_facts": {
+    "first_effective_joint_tick": 131,
+    "rolling_checkpoint_write_count_before_landmark": 132,
+    "branch_source_state_sha256": "a3b4f141a3be5b80b616ebe6cd32ba022ee2608a4b5ef2eb4f391af3334c98cb",
+    "disabled_scout_replay_semantic_exact": true,
+    "disabled_scout_replay_semantic_leaf_count": 6804,
+    "independent_landmark_plan_exact_to_discarded_scout": true,
+    "prospective_joint_plan_exact_to_enabled_landmark": true,
+    "prospective_joint_resolutions_exact_to_enabled_landmark": true,
+    "ordinary_single_parent_analysis_event_size": 1,
+    "ordinary_single_parent_runtime_endpoint_published": false,
+    "ordinary_single_parent_parent_counts": [
+      1
+    ],
+    "joint_explicit_parentage_analysis_event_size": 1,
+    "joint_runtime_endpoint_published": true,
+    "joint_parent_counts": [
+      2
+    ],
+    "post_observer_independent_checkpoint_ok": true,
+    "post_observer_joint_checkpoint_ok": true,
+    "simulation_step_calls": 134
+  },
+  "repair_source_sha256": {
+    "endpoint_observer.py": "367333e4be6f74dbc6954ab124376770b3557709ec2f73e68189b58052a533a2",
+    "mechanical_preflight.py": "6e954d758f0e09cbc135a47da60a20da1e54a88e422f83d590c889e5dc42230e",
+    "test_endpoint_observer.py": "f385336c158e2d29fbd9ccd456460acb8dd3d860306008f7d6a9c6041aba935d",
+    "README.md": "cc26ae41ab43d604e797d12998fbc0453fc5cdd20ed1d766e517bfaf3a388721"
+  },
+  "parent_review_identity": {
+    "review_file_sha256": "79dca7846c81030e4f8fd929bb148a709b27b710a1b7c1a97314cf4b5e7ec311",
+    "review_canonical_sha256": "d98b7a9dcff40c4d2d26076d2a1e54cf093dfb4c20eb40190c32911d8e96d901"
+  },
+  "retired_identity": {
+    "v1_410_target_file_sha256": "54012618cf9ff65e247352f5809907d1e93441b18010d69c26d78e00bff8d0eb",
+    "v2_411_target_file_sha256": "9294ea123246e7f15d8cf20c433af13fff9666f7b92a9242365b78ddbf43e710",
+    "v2_411_runner_file_sha256": "7a0ad3f5a8d48ff69e371bc16d5fc59081819032d242e9fc841ee60a2c431e13",
+    "411_resume_rerun_reassessment_authorized": false
+  },
+  "admission": {
+    "endpoint_scope_runner_mechanics_qualified": true,
+    "fresh_preregistration_admitted_next": true,
+    "fresh_execution_authorized_now": false,
+    "shared_runtime_change": false,
+    "scientific_estimand_change": false,
+    "selection_qualification": false,
+    "V7_authorized": false,
+    "next_component": "PREREGISTER_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V3"
+  },
+  "claim_boundary": "Historical nonfresh mechanical evidence only. It qualifies study-local ancestry endpoint scope/checkpoint/replay mechanics and admits a separate fresh preregistration; it does not establish a joint fitness effect, Selection or V7.",
+  "summary_canonical_sha256": "0c75a319c2963abcf214623106eceb43c38eb405921a45079f4654d565d00196"
+}
