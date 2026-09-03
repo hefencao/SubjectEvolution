@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_GENERIC_CURRENT_OBSERVED_ENTITY_TARGETED_MOVEMENT_PREFLIGHT_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVEMENT_ENGINEERING_NEXT_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2338,8 +2338,8 @@
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "GENERIC_ENTITY_CONTACT_ACTIONABILITY_SEAM_IDENTIFIED_PREFLIGHT_NEXT",
-          "statement": "Frozen natal-dispersal attribution localizes a generic contact-conversion gap. Source-first owner review finds production already has stable target identity, current partner detection, target persistence and paid locomotion, but no causal stable-target -> locomotor-bearing seam; current MOVE_SOCIAL is group common-gradient movement. The leading owner hypothesis is therefore a generic current-observed entity-targeted movement mediation, admitted only to mechanical preflight, not a heredity-specific mate selector.",
+          "status": "GENERIC_ENTITY_TARGET_MOVEMENT_SEAM_MECHANICALLY_QUALIFIED_ENGINEERING_NEXT",
+          "statement": "The generic address-to-bearing owner gap is mechanically qualified: current-detected stable target membership, fail-closed lifecycle, minimum-image bearing and existing movement costs can be composed at one common post-resolver/pre-world-commit seam without mate/GPS semantics. Shared default-off engineering is the next gate; effect remains untested.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2439,10 +2439,11 @@
             "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-RAW-EXECUTION-V2",
             "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT-V2",
             "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-DECORRELATION-HETEROTYPIC-CONTACT-ATTRIBUTION",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-OWNER-ADMISSION-REVIEW"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-OWNER-ADMISSION-REVIEW",
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-PREFLIGHT"
           ],
           "next_experiment_ids": [
-            "PREFLIGHT_SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION"
+            "ENGINEER_DEFAULT_OFF_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION"
           ]
         },
         {
@@ -2490,8 +2491,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_LEVERAGE_UNQUALIFIED_GENERIC_CONTACT_ACTIONABILITY_PREFLIGHT_FIRST",
-          "statement": "Selection remains unqualified. A generic current-observed entity-targeted movement seam has only been admitted to mechanical preflight; no heterotypic-contact, reproduction or fitness effect exists yet. Mechanical qualification and later independent science must precede any Selection retest.",
+          "status": "SELECTION_LEVERAGE_UNQUALIFIED_GENERIC_CONTACT_ENGINEERING_FIRST",
+          "statement": "Selection remains unqualified. Mechanical preflight only admits the generic current-observed entity-target movement substrate to engineering; no contact-duration, heterotypic contact, reproduction or fitness effect is established.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2583,10 +2584,11 @@
             "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-RAW-EXECUTION-V2",
             "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT-V2",
             "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-DECORRELATION-HETEROTYPIC-CONTACT-ATTRIBUTION",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-OWNER-ADMISSION-REVIEW"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-OWNER-ADMISSION-REVIEW",
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-PREFLIGHT"
           ],
           "next_experiment_ids": [
-            "PREFLIGHT_SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION"
+            "ENGINEER_DEFAULT_OFF_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION"
           ]
         },
         {
@@ -2636,7 +2638,7 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION"
+        "ENGINEER_DEFAULT_OFF_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION"
       ],
       "note": "v0.517 mechanically qualifies expected replay config equality on the real formal config/checkpoint surface with wrong-horizon and model-drift fail-closed controls; 414xxx remains consumed and scientifically unassessed. Next is a new fresh replacement preregistration v2 with unchanged D_mix/dose/cost/horizon/gates; Selection/V7 HOLD."
     },
@@ -5997,19 +5999,20 @@
     },
     {
       "id": "MECH-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-MEDIATION",
-      "status": "MECHANICAL_PREFLIGHT_ADMITTED_NO_IMPLEMENTATION",
+      "status": "ENGINEERING_ADMITTED_DEFAULT_OFF_AFTER_MECHANICAL_PREFLIGHT",
       "mechanism_kind": "route",
       "statement": "A default-off generic world-action mediator may translate an existing Subject Graph stable target attached to an already-sampled parameterized MOVE_SOCIAL into the current detected entity bearing, while leaving Action selection, target selection, sensing locality and ordinary movement-cost ownership unchanged.",
       "unexplained_observation_evidence_ids": [
         "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-DECORRELATION-HETEROTYPIC-CONTACT-ATTRIBUTION"
       ],
       "existing_mechanisms_inadequate_reason": "Existing production already has stable entity target transport, current detected partner identities, target lifecycle/persistence, ordinary paid locomotion and an object-bearing direction-mediation precedent, but movement direction does not consume a stable entity target. Existing MOVE_SOCIAL follows a trust-group common environmental gradient rather than an arbitrary observed entity address. The uncovered seam is therefore generic address-to-bearing execution, not a missing heredity-specific mate selector.",
-      "next_experiment_id": "PREFLIGHT_SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION",
+      "next_experiment_id": "ENGINEER_DEFAULT_OFF_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION",
       "evidence_ids": [
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-OWNER-ADMISSION-REVIEW"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-OWNER-ADMISSION-REVIEW",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-PREFLIGHT"
       ],
       "question": "Can an already-sampled parameterized MOVE_SOCIAL safely use its exact current-detected stable entity target as physical bearing without becoming a GPS, mate oracle, second Action selector or free transport?",
-      "note": "Preflight admission only. Target must be currently detected; retained-but-not-current address fails closed. No hidden structure/genotype/lineage/fitness input, no nonlocal search, no shared-runtime implementation, no scientific effect claim, Selection/V7 HOLD."
+      "note": "Mechanical preflight qualified the default-off current-observed parameterized MOVE_SOCIAL implementation contract: invalid targets fail closed, valid targets use current minimum-image bearing, ordinary costs remain, co-located attempt is paid, common host post-resolver seam avoids resolver/GPU/persistent-state expansion, and SUBJ-OM1 co-enable is rejected in v1. Shared engineering 0.279.0 + FULL is next; no science/Selection/V7 claim."
     }
   ],
   "mechanism_admission_rule": {
@@ -6021,7 +6024,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION"
+    "ENGINEER_DEFAULT_OFF_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION"
   ],
   "note": "414xxx is consumed by a single formal execution halt caused by frozen runner branch/common run.ticks comparison. No scientific assessment exists. Next is source-first runner repair; Selection/V7 HOLD."
 }

@@ -1,0 +1,162 @@
+{
+  "schema": "subjectevolution-current-observed-entity-targeted-movement-preflight-v1",
+  "study_id": "PREFLIGHT_SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION",
+  "evidence_class": "MECHANICAL_PREFLIGHT",
+  "parent_review": {
+    "path": "studies/role_neutral_heterotypic_contact_owner_admission_v1/review.json",
+    "canonical_sha256": "c5fea4fdafff22aa35c53e16b1a139e776ea78a6442b6aef960a862f29ff4661",
+    "file_sha256": "8b041d383cdacccb343b25c2f5a59376df128eed3dbd532b8510fc23139a2884"
+  },
+  "source_contract": {
+    "src/se/intents.py": {
+      "file_sha256": "8db61890cac3f04c37b835cb79569d7a3480a54c416aca398461929121dbfdfc",
+      "required_tokens": [
+        "target_entity_id",
+        "candidate_route",
+        "candidate_action != int(policy_intents.action[position])"
+      ]
+    },
+    "src/se/execution.py": {
+      "file_sha256": "6e2dff1a697efefa44ed94b04f8a322bd63d67ad833fec26ecf6e3f9715d652c",
+      "required_tokens": [
+        "FailureReason.INVALID_TARGET",
+        "Movement is deliberately left as",
+        "materialize_intent_targets"
+      ]
+    },
+    "src/se/runtime/sim.py": {
+      "file_sha256": "f5e9ddba4707d84a76df6b5adcf4e21bbc107c0d11cf63a260b29a03a0068b56",
+      "required_tokens": [
+        "movable_rows = np.flatnonzero(movable_actions & resolutions.success)",
+        "moved_now[movers] = True",
+        "movement_cost_with_power"
+      ]
+    },
+    "src/se/information.py": {
+      "file_sha256": "b60082af56d74faf78623d46d0c0a2fe77fd58f5c9c2975d8368907130e6d086",
+      "required_tokens": [
+        "partner_entity_id = np.where",
+        "partner_mask",
+        "InformationObservation"
+      ]
+    },
+    "src/se/env/spatial.py": {
+      "file_sha256": "e68c38d2fd727a6f918c5c38a378f2f74513e0492cf2912aac7b05f2d383ab20",
+      "required_tokens": [
+        "offsets = xp.asarray",
+        "NEIGHBOR_SAMPLE",
+        "One deterministic retry when self is sampled"
+      ]
+    },
+    "src/se/runtime/subject_vm_activation.py": {
+      "file_sha256": "7731e94c749157eec068f9457af2df92a1cce6545d2aa61c20930cb473ddb860",
+      "required_tokens": [
+        "stable partner identities",
+        "observed_entity_ids",
+        "record_candidate_references"
+      ]
+    },
+    "src/se/subjects/object_movement_mediation.py": {
+      "file_sha256": "cf564ab581215d35a9a2c8885a89b371cb66b892675aacf35e385eebadc7b2c1",
+      "required_tokens": [
+        "does not create a new action category",
+        "replace(decision, direction_x=out_x, direction_y=out_y)",
+        "signed_strength"
+      ]
+    },
+    "src/se/cfg.py": {
+      "file_sha256": "717996d43899f2d05b97af939fd3863dc8fc66ef99e0437968f41f36384dd1e2",
+      "required_tokens": [
+        "subject_object_movement_mediation_schema",
+        "movement mediation requires enabled ENV-D object observation"
+      ]
+    },
+    "src/se/gpu_runtime.py": {
+      "file_sha256": "de11d077b728a29b3c7c7622a9c6b2a945967cb803669229f0a6d5dc6c0d9b20",
+      "required_tokens": [
+        "need_host_information",
+        "partner_entity_id=self._download",
+        "subject_vm_potential_provider"
+      ]
+    }
+  },
+  "mechanical_cases": {
+    "periodic_wrap": {
+      "requested": true,
+      "valid": true,
+      "direction": [
+        -1.0,
+        0.0
+      ]
+    },
+    "not_current": {
+      "requested": true,
+      "valid": false,
+      "success": false,
+      "failure_reason": 1
+    },
+    "colocated": {
+      "valid": true,
+      "success": true,
+      "at_target": true,
+      "direction": [
+        0.0,
+        0.0
+      ]
+    },
+    "duplicate_detected_slots_membership": true,
+    "unparameterized_direction_exact": true
+  },
+  "admitted_engineering_contract": {
+    "config_schema": "current-observed-entity-targeted-move-social-v1",
+    "default_off": true,
+    "canonical_action": "MOVE_SOCIAL",
+    "candidate_route_required": true,
+    "nonzero_stable_target_required": true,
+    "ordinary_action_resampled": false,
+    "current_detected_partner_exact_identity_membership_required": true,
+    "duplicate_detected_slots_allowed": true,
+    "retained_but_not_current_target": "INVALID_TARGET_FAIL_CLOSED_NO_GPS",
+    "missing_dead_remapped_self_target": "INVALID_TARGET_FAIL_CLOSED",
+    "alternate_target_fallback": false,
+    "group_direction_fallback_for_targeted_invalid": false,
+    "periodic_geometry": "minimum-image-delta-v1",
+    "colocated_target": "SUCCESSFUL_ZERO_TRANSLATION_PAID_MOVEMENT_ATTEMPT",
+    "unparameterized_move_social_exact": true,
+    "ordinary_movement_cost_owner_reused": true,
+    "new_target_search_or_sensing_radius": false,
+    "hidden_structure_genotype_lineage_fitness_input": false,
+    "preferred_runtime_seam": "post-resolver-pre-world-commit-common-host-movement-plan-v1",
+    "action_resolution_snapshot_extension_required": false,
+    "separate_gpu_algorithm_required": false,
+    "global_all_pairs_required": false,
+    "subject_object_movement_mediation_v1_coenable": "REJECT_CONFIG_MUTUALLY_EXCLUSIVE_NO_DOUBLE_STEERING",
+    "shared_runtime_implementation_in_this_preflight": false
+  },
+  "engineering_impact_expectation": {
+    "shared_runtime_change_required": true,
+    "config_change_required": true,
+    "version_advance_required": true,
+    "full_validation_required": true,
+    "expected_next_version": "0.279.0",
+    "checkpoint_schema_change_expected": false,
+    "new_persistent_state_expected": false,
+    "gpu_host_transfer_expansion_expected": false
+  },
+  "claim_boundary": {
+    "simulation_runs": 0,
+    "simulation_step_calls": 0,
+    "fresh_scientific_sources": 0,
+    "shared_runtime_changes": 0,
+    "heterotypic_contact_effect_qualified": false,
+    "reproduction_effect_qualified": false,
+    "fitness_effect_qualified": false,
+    "selection_qualification": false,
+    "V7_authorized": false,
+    "mate_search_admitted": false,
+    "nonlocal_tracking_admitted": false
+  },
+  "classification": "MECHANICAL_PREFLIGHT_QUALIFIED_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_DEFAULT_OFF_ENGINEERING_ADMITTED_SELECTION_HOLD",
+  "next_p0": "ENGINEER_DEFAULT_OFF_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION",
+  "canonical_sha256": "7d9b033a0a833dde9d21488f164747ddff99c65f75ac54209cc342c51608114d"
+}

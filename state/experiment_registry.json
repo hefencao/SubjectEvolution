@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_ROLE_NEUTRAL_HETEROTYPIC_CONTACT_OWNER_ADMISSION_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION",
   "next_experiment_ids": [
-    "PREFLIGHT_SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION"
+    "ENGINEER_DEFAULT_OFF_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION"
   ],
   "experiments": [
     {
@@ -32612,12 +32612,12 @@
     {
       "id": "PREFLIGHT_SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_ZERO_SIMULATION_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION_PREFLIGHT",
+      "status": "COMPLETE_MECHANICAL_PREFLIGHT_QUALIFIED_DEFAULT_OFF_ENGINEERING_ADMITTED_SELECTION_HOLD",
       "evidence_class": "STUDY_LOCAL_MECHANISM_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically test a default-off current-observed stable-entity-target bearing mediation for an already-sampled parameterized MOVE_SOCIAL, reusing existing target lifecycle and ordinary movement costs without implementing shared runtime.",
       "parent_experiment_id": "REVIEW_ROLE_NEUTRAL_HETEROTYPIC_CONTACT_OWNER_ADMISSION_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.522_role-neutral_current-observed_entity_targeted_move_social_owner_admission_source-first审查.md",
+      "source_doc": "docs/迭代/v0.523_current-observed_entity_targeted_move_social_mechanical_preflight.md",
       "stop_conditions": [
         "Zero Simulation/world steps and no fresh scientific source execution.",
         "Do not implement shared runtime; use study-local pure/prototype seams only.",
@@ -32632,15 +32632,97 @@
         "simulation_runs": 0,
         "simulation_step_calls": 0,
         "fresh_scientific_runs": 0,
-        "shared_runtime_changes_authorized": false,
+        "shared_runtime_changes": 0,
+        "config_changes": 0,
+        "study_path": "studies/cognition_current_observed_entity_targeted_movement_preflight_v1",
+        "preflight_canonical_sha256": "7d9b033a0a833dde9d21488f164747ddff99c65f75ac54209cc342c51608114d",
+        "preflight_file_sha256": "e73c7f3ba5b8c26947d4159bcffb9559f780dcfc3dac31004403926942dfdd07",
+        "contract_tests_passed": 10,
+        "contract_tests_failed": 0,
+        "byte_exact_rebuild": true,
+        "canonical_action": "MOVE_SOCIAL",
+        "candidate_route_required": true,
+        "current_detected_partner_exact_identity_required": true,
+        "invalid_target_failure_reason": "INVALID_TARGET",
+        "group_direction_fallback": false,
+        "retained_id_position_tracking": false,
+        "periodic_geometry": "minimum-image-delta-v1",
+        "colocated_target": "successful-zero-translation-paid-movement-attempt",
+        "preferred_runtime_seam": "post-resolver-pre-world-commit-common-host-movement-plan-v1",
+        "action_resolution_snapshot_extension_required": false,
+        "separate_gpu_algorithm_required": false,
+        "global_all_pairs_required": false,
+        "subject_object_movement_coenable": "REJECT_CONFIG_MUTUALLY_EXCLUSIVE_V1",
+        "ordinary_movement_cost_unchanged": true,
+        "engineering_authorized": true,
+        "shared_runtime_implementation_in_this_preflight": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_p0": "ENGINEER_DEFAULT_OFF_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-OWNER-ADMISSION-REVIEW",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation pure mechanical preflight qualifies a default-off current-observed entity-targeted parameterized MOVE_SOCIAL implementation path. Invalid/dead/remapped/self/not-current targets become INVALID_TARGET and cannot silently fall back; valid targets use deterministic minimum-image bearing; co-located targets are paid zero-translation attempts; unparameterized movement/cost semantics remain exact; v1 is config-mutually-exclusive with SUBJ-OM1; common host post-resolver seam avoids snapshot/GPU/persistent-state expansion. Route to separate shared-runtime engineering with version 0.279.0 and FULL; no scientific/Selection claim.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "ENGINEER_DEFAULT_OFF_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION"
+      ]
+    },
+    {
+      "id": "ENGINEER_DEFAULT_OFF_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION",
+      "type": "ENGINEERING",
+      "status": "PENDING_DEFAULT_OFF_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "new_mechanism": true,
+      "purpose": "Implement the preflight-qualified default-off generic current-observed stable-entity-target movement mediation for already-sampled parameterized MOVE_SOCIAL, without changing target selection, sensing locality, ordinary movement cost ownership or scientific gates.",
+      "parent_experiment_id": "PREFLIGHT_SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION",
+      "source_doc": "docs/迭代/v0.523_current-observed_entity_targeted_move_social_mechanical_preflight.md",
+      "stop_conditions": [
+        "Implement only the preflight-qualified current-observed parameterized MOVE_SOCIAL route; no mate/genotype/lineage/fitness semantics or nonlocal tracking.",
+        "Default/disabled config must preserve historical behavior and config identity except the versioned optional field default.",
+        "Invalid/dead/remapped/self/not-current targeted requests must resolve INVALID_TARGET and never fall back to group direction or another target.",
+        "Unparameterized MOVE_SOCIAL and parameterized non-MOVE_SOCIAL semantics remain unchanged.",
+        "Reuse ordinary movement/terrain/load/functional cost; no new free transport or target-dependent price.",
+        "v1 entity-targeted mediation and SUBJ-OM1 object-bearing mediation must fail-fast if co-enabled.",
+        "No new persistent state/checkpoint schema; common host plan must cover CPU/GPU without global all-pairs or new target search.",
+        "Advance engineering version to 0.279.0 and complete impact-required bounded FULL before acceptance.",
+        "Selection/V7 remain HOLD."
+      ],
+      "mechanism_admission": {
+        "mechanism_kind": "route",
+        "status": "ENGINEERING_ADMITTED_AFTER_MECHANICAL_PREFLIGHT",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-DECORRELATION-HETEROTYPIC-CONTACT-ATTRIBUTION"
+        ],
+        "existing_mechanisms_inadequate_reason": "Production has stable target transport, current detected partner identity, address persistence, paid locomotion and an object-bearing direction-mediation pattern, but no owner maps a stable current-observed entity address to MOVE_SOCIAL bearing. The preflight shows the missing generic seam can be implemented without a mate selector, GPS, new Action or new movement cost owner."
+      },
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "shared_runtime_change": true,
+        "config_change": true,
+        "version_bump_required": true,
+        "baseline_engineering_version": "0.278.0",
+        "engineering_version": "0.279.0",
+        "full_required": true,
+        "default_off": true,
+        "config_field_candidate": "policy.subject_entity_targeted_movement_mediation_schema",
+        "enabled_schema": "current-observed-entity-targeted-move-social-v1",
+        "preferred_runtime_seam": "post-resolver-pre-world-commit-common-host-movement-plan-v1",
+        "checkpoint_schema_change_expected": false,
+        "new_persistent_state_expected": false,
+        "gpu_host_transfer_expansion_expected": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-OWNER-ADMISSION-REVIEW"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending study-local mechanical preflight only. No implementation or scientific effect is authorized by owner admission.",
+      "result_summary": "Pending shared-runtime engineering only. Mechanical preflight qualified the contract; no implementation or scientific effect exists yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

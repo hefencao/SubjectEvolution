@@ -15261,6 +15261,53 @@
         "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-DECORRELATION-HETEROTYPIC-CONTACT-ATTRIBUTION"
       ],
       "claim_boundary": "Zero-Simulation mechanism admission only. It identifies a general missing address-to-bearing seam and admits only a study-local mechanical preflight. It does not implement entity pursuit, discover nonlocal targets, create mate/genetic semantics, change movement/locality parameters, prove heterotypic contact or reproduction benefit, or qualify Selection/V7."
+    },
+    {
+      "id": "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "MECHANICAL_PREFLIGHT_QUALIFIED_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_DEFAULT_OFF_ENGINEERING_ADMITTED_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.523_current-observed_entity_targeted_move_social_mechanical_preflight.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "7d9b033a0a833dde9d21488f164747ddff99c65f75ac54209cc342c51608114d",
+        "preflight_file_sha256": "e73c7f3ba5b8c26947d4159bcffb9559f780dcfc3dac31004403926942dfdd07",
+        "contract_tests_passed": 10,
+        "action_resampling": false,
+        "current_detected_identity_gate": true,
+        "retained_not_current": "INVALID_TARGET_NO_GPS",
+        "dead_remapped_self_missing": "INVALID_TARGET",
+        "alternate_target_or_group_fallback": false,
+        "periodic_minimum_image": true,
+        "batch_order_independent": true,
+        "colocated": "SUCCESSFUL_ZERO_TRANSLATION_PAID_MOVEMENT_ATTEMPT",
+        "ordinary_movement_cost_owner_reused": true,
+        "preferred_runtime_seam": "POST_RESOLVER_PRE_WORLD_COMMIT_COMMON_HOST",
+        "action_resolution_snapshot_extension_required": false,
+        "separate_gpu_algorithm_required": false,
+        "global_all_pairs_required": false,
+        "SUBJ_OM1_coenable": "REJECT_CONFIG_MUTUALLY_EXCLUSIVE_V1",
+        "shared_runtime_implementation": false,
+        "engineering_version_next": "0.279.0",
+        "full_required_for_engineering": true,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "ENGINEER_DEFAULT_OFF_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.523_current-observed_entity_targeted_move_social_mechanical_preflight.md",
+        "studies/cognition_current_observed_entity_targeted_movement_preflight_v1/README.md",
+        "studies/cognition_current_observed_entity_targeted_movement_preflight_v1/prototype.py",
+        "studies/cognition_current_observed_entity_targeted_movement_preflight_v1/run_preflight.py",
+        "studies/cognition_current_observed_entity_targeted_movement_preflight_v1/preflight.json",
+        "studies/cognition_current_observed_entity_targeted_movement_preflight_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-OWNER-ADMISSION-REVIEW"
+      ],
+      "claim_boundary": "Mechanical preflight only. It qualifies a generic default-off engineering contract but does not implement shared runtime, create nonlocal target discovery, prove contact/reproduction/fitness effects, or qualify Selection/V7."
     }
   ]
 }
