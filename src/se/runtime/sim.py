@@ -1259,7 +1259,9 @@ class Simulation(SimulationStepSupportMixin, SubjectObjectCustodyActionMixin, Su
         )
         resolution_plan = self.conflict_resolver.resolve(snapshot, intents, harvest_allocator)
         resolutions = resolution_plan.resolutions
-        resolutions = mediate_simulation_current_observed_entity_targeted_move_social(self, active, info, intents, resolutions, stats)
+        intents, resolutions = mediate_simulation_current_observed_entity_targeted_move_social(
+            self, active, info, intents, resolutions, stats
+        )
         harvest_rows = resolution_plan.harvest_rows
         gathered = resolution_plan.gathered
         share = resolution_plan.share

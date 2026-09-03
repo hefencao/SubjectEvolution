@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_ENTITY_TARGETED_MOVEMENT_INTEGRATION_REPAIR_REQUIRED_SCIENTIFIC_ACTIVATION_BLOCKED_SELECTION_HOLD",
+      "status": "ACTIVE_ENTITY_TARGETED_MOVEMENT_INTENT_PROPAGATION_FULL_VALIDATED_SCIENTIFIC_ACTIVATION_V2_NEXT_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2338,8 +2338,8 @@
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "GENERIC_ENTITY_TARGET_MOVEMENT_INTEGRATION_DEFECT_CONFIRMED_REPAIR_REQUIRED",
-          "statement": "The generic current-observed stable-address→MOVE_SOCIAL pure mediator exists, but source-first review found its modified intent bearing is discarded by the Simulation wrapper before world movement. End-to-end owner integration is therefore not yet closed; repair and real-step regression are required before scientific activation.",
+          "status": "GENERIC_ENTITY_TARGET_MOVEMENT_INTENT_PROPAGATION_FULL_VALIDATED_SCIENCE_UNTESTED",
+          "statement": "The wrapper integration defect is now closed at engineering epoch 0.280.0: mediated intents are rebound before world movement, a real Simulation.step displacement regression covers the exact failure mode, and mandatory FULL passes. Owner implementation is therefore supported; whether endogenous activation creates persistent/heterotypic contact remains a separate scientific question.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2442,10 +2442,11 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-OWNER-ADMISSION-REVIEW",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-PREFLIGHT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ENGINEERING",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ACTIVATION-REVIEW-INTEGRATION-DEFECT"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ACTIVATION-REVIEW-INTEGRATION-DEFECT",
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-INTENT-PROPAGATION-REPAIR"
           ],
           "next_experiment_ids": [
-            "REPAIR_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_INTENT_PROPAGATION_ENGINEERING"
+            "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_V2_SOURCE_FIRST"
           ]
         },
         {
@@ -2493,8 +2494,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_UNQUALIFIED_ENTITY_TARGETED_MOVEMENT_INTEGRATION_REPAIR_REQUIRED",
-          "statement": "Selection remains unqualified. The entity-targeted movement component has a confirmed integration defect before scientific activation, so no contact/reproduction/fitness effect test is admissible until repair and revalidation.",
+          "status": "SELECTION_UNQUALIFIED_ENTITY_TARGETED_MOVEMENT_REPAIR_FULL_VALIDATED_EFFECT_UNTESTED",
+          "statement": "Selection remains unqualified. The entity-targeted movement integration repair is FULL-validated, but natural activation, contact persistence, heterotypic contact, reproduction and fitness effects remain untested.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2589,10 +2590,11 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-OWNER-ADMISSION-REVIEW",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-PREFLIGHT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ENGINEERING",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ACTIVATION-REVIEW-INTEGRATION-DEFECT"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ACTIVATION-REVIEW-INTEGRATION-DEFECT",
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-INTENT-PROPAGATION-REPAIR"
           ],
           "next_experiment_ids": [
-            "REPAIR_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_INTENT_PROPAGATION_ENGINEERING"
+            "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_V2_SOURCE_FIRST"
           ]
         },
         {
@@ -2642,7 +2644,7 @@
         }
       ],
       "next_experiment_ids": [
-        "REPAIR_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_INTENT_PROPAGATION_ENGINEERING"
+        "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_V2_SOURCE_FIRST"
       ],
       "note": "v0.517 mechanically qualifies expected replay config equality on the real formal config/checkpoint surface with wrong-horizon and model-drift fail-closed controls; 414xxx remains consumed and scientifically unassessed. Next is a new fresh replacement preregistration v2 with unchanged D_mix/dose/cost/horizon/gates; Selection/V7 HOLD."
     },
@@ -6029,7 +6031,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
+    "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_V2_SOURCE_FIRST"
   ],
   "note": "414xxx is consumed by a single formal execution halt caused by frozen runner branch/common run.ticks comparison. No scientific assessment exists. Next is source-first runner repair; Selection/V7 HOLD."
 }

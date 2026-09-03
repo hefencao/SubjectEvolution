@@ -5604,6 +5604,18 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ACTIVATION-REVIEW-INTEGRATION-DEFECT"
       ],
       "next_p0": "REPAIR_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_INTENT_PROPAGATION_ENGINEERING"
+    },
+    {
+      "id": "DEC-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-INTENT-PROPAGATION-REPAIR",
+      "experiment_id": "REPAIR_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_INTENT_PROPAGATION_ENGINEERING",
+      "status": "ACCEPT_INTENT_PROPAGATION_REPAIR_FULL_VALIDATED_SCIENTIFIC_ACTIVATION_V2_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.526_current-observed_entity_targeted_move_social_intent-propagation工程修复.md",
+      "decision": "Accept the minimal intent-propagation repair after a real Simulation.step target-bearing displacement regression and mandatory bounded FULL. The repair only propagates the pure mediator modified ActionIntentBatch through the existing post-resolver world path; target selection/locality, INVALID_TARGET no-fallback semantics, movement costs, SUBJ-OM1 mutual exclusion and scientific parameters remain unchanged. Resume only a new zero-Simulation V2 activation/observer estimand review; do not start a panel or qualify Selection/V7.",
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ACTIVATION-REVIEW-INTEGRATION-DEFECT",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-INTENT-PROPAGATION-REPAIR"
+      ],
+      "next_p0": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_V2_SOURCE_FIRST"
     }
   ]
 }

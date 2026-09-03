@@ -15,9 +15,14 @@ from se.execution import (
     HarvestResolution,
 )
 from se.intents import ActionIntentBatch, FailureReason, empty_resolutions
-from se.policy import Action, ParametricPolicy
+from se.policy import Action, ParametricPolicy, PolicyDecision
 from se.runtime.embodied import movement_cost_with_power
 from se.runtime.sim import Simulation
+import se.runtime.sim as sim_module
+from se.subject_vm.action_candidate import (
+    SUBJECT_VM_ACTION_CANDIDATE_SCHEMA,
+    SubjectVMActionCandidateBatch,
+)
 from se.runtime.entity_targeted_movement import (
     CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCHEMA,
     mediate_current_observed_entity_targeted_move_social,
@@ -115,6 +120,85 @@ def test_enabled_runtime_without_parameterized_candidate_is_inert(tmp_path):
     assert stats.entity_targeted_move_social_applied==0
     assert stats.entity_targeted_move_social_invalid_target==0
     assert stats.entity_targeted_move_social_colocated==0
+
+
+def test_enabled_runtime_valid_current_target_bearing_reaches_world_displacement(tmp_path, monkeypatch):
+    cfg=enabled_cfg()
+    cfg=replace(
+        cfg,
+        run=replace(
+            cfg.run, ticks=1, metrics_period=100, checkpoint_period=100,
+            full_checkpoint_enabled=False,
+        ),
+        world=replace(cfg.world,initial_entities=2,max_entities=4),
+    )
+    validate_config(cfg)
+    sim=Simulation(cfg,tmp_path/'runtime-targeted',backend='cpu')
+    active=np.flatnonzero(sim.entities.alive).astype(np.int32)
+    assert active.size==2
+    carrier,target=(int(active[0]),int(active[1]))
+    sim.entities.x[carrier]=np.float32(10.0); sim.entities.y[carrier]=np.float32(10.0)
+    sim.entities.x[target]=np.float32(11.0); sim.entities.y[target]=np.float32(10.0)
+    carrier_id=int(sim.entities.entity_id[carrier]); target_id=int(sim.entities.entity_id[target])
+
+    original_observe=sim.information.observe
+    def observe_current_target(**kwargs):
+        info=original_observe(**kwargs)
+        mask=np.zeros_like(info.partner_mask,dtype=bool)
+        ids=np.zeros_like(info.partner_entity_id,dtype=np.uint64)
+        assert mask.shape[1]>=1
+        mask[0,0]=True; ids[0,0]=np.uint64(target_id)
+        return replace(info,partner_mask=mask,partner_entity_id=ids)
+    monkeypatch.setattr(sim.information,'observe',observe_current_target)
+
+    def emit_target_candidate(simulation, active_rows, owner_energy, local_resources, information):
+        del owner_energy, local_resources, information
+        simulation.subject_vm.last_emitted_action_candidates=SubjectVMActionCandidateBatch(
+            schema=SUBJECT_VM_ACTION_CANDIDATE_SCHEMA,
+            rows=np.asarray([active_rows[0]],dtype=np.int32),
+            action_ids=np.asarray([int(Action.MOVE_SOCIAL)],dtype=np.int16),
+            entity_reference_slots=np.asarray([0],dtype=np.int16),
+            argument_coordinates=np.asarray([[-1]],dtype=np.int16),
+            cognition_ordinals=np.asarray([1],dtype=np.int32),
+            entity_reference_entity_ids=np.asarray([target_id],dtype=np.uint64),
+        )
+        return None
+    monkeypatch.setattr(sim_module,'subject_vm_action_potentials',emit_target_candidate)
+
+    def decide_move_social(**kwargs):
+        active_rows=np.asarray(kwargs['active'],dtype=np.int32); n=int(active_rows.size)
+        action=np.full(n,int(Action.REST),dtype=np.int16); action[0]=int(Action.MOVE_SOCIAL)
+        direction_x=np.zeros(n,dtype=np.float32)
+        direction_y=np.zeros(n,dtype=np.float32); direction_y[0]=np.float32(1.0)
+        selected_partner=np.full(n,-1,dtype=np.int32); selected_partner[0]=target
+        logits=np.zeros((n,len(Action)),dtype=np.float32)
+        mask=np.ones_like(logits,dtype=bool)
+        return PolicyDecision(
+            action=action,probability=np.ones(n,dtype=np.float32),
+            entropy=np.zeros(n,dtype=np.float32),direction_x=direction_x,
+            direction_y=direction_y,selected_partner=selected_partner,logits=logits,
+            features=np.zeros((n,ParametricPolicy.STRATEGY_FEATURES),dtype=np.float32),
+            action_mask=mask,genetic_logits=logits.copy(),knowledge_logits=logits.copy(),
+        )
+    monkeypatch.setattr(sim.policy,'decide',decide_move_social)
+
+    before_x=float(sim.entities.x[carrier]); before_y=float(sim.entities.y[carrier])
+    stats=sim.step()
+    assert stats.entity_targeted_move_social_requested==1
+    assert stats.entity_targeted_move_social_applied==1
+    assert stats.entity_targeted_move_social_invalid_target==0
+    assert sim.last_intents is not None
+    route=np.asarray(sim.last_intents.candidate_route,dtype=bool)
+    row=int(np.flatnonzero(np.asarray(sim.last_intents.carrier_index)==carrier)[0])
+    assert route[row]
+    assert int(sim.last_intents.carrier_id[row])==carrier_id
+    assert int(sim.last_intents.target_entity_id[row])==target_id
+    assert float(sim.last_intents.direction_x[row])==pytest.approx(1.0)
+    assert float(sim.last_intents.direction_y[row])==pytest.approx(0.0)
+    assert float(sim.entities.x[carrier])>before_x
+    assert float(sim.entities.y[carrier])==pytest.approx(before_y,abs=1e-6)
+    assert float(sim.entities.vx[carrier])>0.0
+    assert float(sim.entities.vy[carrier])==pytest.approx(0.0,abs=1e-6)
 
 
 def test_enabled_schema_validates_and_v1_rejects_double_bearing_mediator():

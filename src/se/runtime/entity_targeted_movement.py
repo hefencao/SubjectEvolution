@@ -224,21 +224,21 @@ def mediate_simulation_current_observed_entity_targeted_move_social(
     intents: ActionIntentBatch,
     resolutions: ActionResolutionBatch,
     stats: object,
-) -> ActionResolutionBatch:
+) -> tuple[ActionIntentBatch, ActionResolutionBatch]:
     """Apply the configured mediation at the thin Simulation orchestration seam.
 
     This wrapper intentionally owns no policy or world state. It gathers the
     already-computed current observation/world views, delegates to the pure
-    mediator above, and writes only step-local accounting before returning the
-    resolution batch consumed by the existing world commit.
+    mediator above, writes only step-local accounting, and returns the same
+    mediated intent/resolution pair consumed by the existing world commit.
     """
 
     cfg = getattr(simulation, "cfg")
     schema = str(cfg.policy.subject_entity_targeted_movement_mediation_schema)
     if schema == "disabled":
-        return resolutions
+        return intents, resolutions
     entities = getattr(simulation, "entities")
-    _, mediated, plan = mediate_current_observed_entity_targeted_move_social(
+    mediated_intents, mediated_resolutions, plan = mediate_current_observed_entity_targeted_move_social(
         schema=schema,
         active_indices=active_indices,
         partner_entity_ids=getattr(information, "partner_entity_id", None),
@@ -257,4 +257,4 @@ def mediate_simulation_current_observed_entity_targeted_move_social(
     stats.entity_targeted_move_social_applied = plan.applied_count
     stats.entity_targeted_move_social_invalid_target = plan.invalid_target_count
     stats.entity_targeted_move_social_colocated = plan.colocated_count
-    return mediated
+    return mediated_intents, mediated_resolutions

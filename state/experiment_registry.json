@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
+  "active_experiment_id": "REPAIR_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_INTENT_PROPAGATION_ENGINEERING",
   "next_experiment_ids": [
-    "REPAIR_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_INTENT_PROPAGATION_ENGINEERING"
+    "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_V2_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -32825,12 +32825,12 @@
     {
       "id": "REPAIR_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_INTENT_PROPAGATION_ENGINEERING",
       "type": "ENGINEERING",
-      "status": "PENDING_INTENT_PROPAGATION_REPAIR_REAL_STEP_REGRESSION_FULL_REQUIRED",
+      "status": "COMPLETE_INTENT_PROPAGATION_REPAIR_FULL_VALIDATED",
       "evidence_class": "ENGINEERING_COMPONENT",
       "new_mechanism": false,
       "purpose": "Repair the accepted entity-targeted movement integration seam so mediator-modified intent bearing reaches the same Simulation world movement path, and add a real Simulation.step valid-target displacement regression before science resumes.",
       "parent_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.525_current-observed_entity_targeted_move_social_activation_estimand_source-first审查.md",
+      "source_doc": "docs/迭代/v0.526_current-observed_entity_targeted_move_social_intent-propagation工程修复.md",
       "stop_conditions": [
         "Do not change target selection, sensing locality, movement/reproduction parameters or scientific gates.",
         "Propagate modified ActionIntentBatch rather than recomputing target bearing elsewhere.",
@@ -32842,19 +32842,86 @@
       ],
       "protocol": {
         "shared_runtime_change": true,
-        "config_change_expected": false,
+        "config_change": false,
         "version_bump_required": true,
+        "baseline_engineering_version": "0.279.0",
+        "engineering_version": "0.280.0",
         "full_required": true,
+        "baseline_commit": "1b00cb6397824a4cb4907789506e7b6df2109770",
+        "implementation_paths": [
+          "src/se/runtime/entity_targeted_movement.py",
+          "src/se/runtime/sim.py",
+          "tests/test_entity_targeted_movement.py",
+          "pyproject.toml",
+          "src/se/__init__.py"
+        ],
+        "wrapper_returns_mediated_intents": true,
+        "simulation_rebinds_mediated_intents_before_downstream_consumers": true,
+        "real_simulation_step_valid_target_regression": true,
+        "ordinary_direction_fixture": "+Y",
+        "target_bearing_fixture": "+X",
+        "world_displacement_asserted": true,
+        "focused_tests_passed": 41,
+        "focused_tests_failed": 0,
+        "compileall_passed": true,
+        "line_budget_passed": true,
         "scientific_simulation_runs": 0,
+        "scientific_execution_authorized": false,
+        "full_validation_status": "COMPLETE_PASSED",
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_p0": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_V2_SOURCE_FIRST",
+        "full_validation_report": "/home/unkloser/projects/SubjectEvolution-results/validation/v0.526_entity_targeted_movement_intent_propagation_full.json",
+        "full_validation_report_sha256": "4f6336b20ad8b41eddb6ae2734bf635fcf7f2201cd467b0d8cce3e784f8dc7d9",
+        "full_validation_source_tree_sha256": "ce300314cd6e8590417bd235e3383fe4a38818849391c069055a6b87963eb99d",
+        "full_validation_core_test_file_count": 291,
+        "full_validation_planned_batch_count": 63,
+        "full_validation_completed_batch_count": 63,
+        "full_validation_shard_count": 5,
+        "full_validation_nonzero_batch_count": 0,
+        "full_validation_timeout_count": 0,
+        "implementation_complete": true,
+        "engineering_acceptance": true
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ACTIVATION-REVIEW-INTEGRATION-DEFECT",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-INTENT-PROPAGATION-REPAIR"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Intent-propagation repair is accepted at engineering epoch 0.280.0: Simulation rebinds mediator-modified intents/resolutions before downstream consumers, a real Simulation.step +Y ordinary vs +X target fixture proves target bearing reaches physical displacement, and mandatory bounded FULL passed 291 core files / 63 batches / 5 shards / 0 failure or timeout on fingerprint ce300314...eb99d. Scientific activation/effect claims remain untested; next is a fresh zero-Simulation V2 estimand review.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_V2_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_V2_SOURCE_FIRST",
+      "type": "REVIEW",
+      "status": "PENDING_ZERO_SIMULATION_SCIENTIFIC_ACTIVATION_ESTIMAND_V2_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Re-freeze the scientific activation/observer estimand after the entity-targeted movement intent-propagation repair is FULL-accepted, before any fresh panel.",
+      "parent_experiment_id": "REPAIR_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_INTENT_PROPAGATION_ENGINEERING",
+      "source_doc": "docs/迭代/v0.526_current-observed_entity_targeted_move_social_intent-propagation工程修复.md",
+      "stop_conditions": [
+        "Do not start until repair FULL is complete and accepted.",
+        "Zero Simulation/world steps; source-first only.",
+        "No hidden structure/genotype/lineage/fitness or known-correct mate/heterotypic target selection.",
+        "No movement/locality/reproduction parameter rescue.",
+        "Separate natural candidate supply, sampled Action compatibility, current detection, steering exposure, contact persistence, heterotypic contact and reproduction downstream.",
+        "Fresh panel requires a later prospective preregistration.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
         "scientific_execution_authorized": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ACTIVATION-REVIEW-INTEGRATION-DEFECT"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-INTENT-PROPAGATION-REPAIR"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending engineering repair after source-first integration-defect discovery; no science is authorized.",
+      "result_summary": "Pending zero-Simulation V2 activation/observer estimand review after FULL-accepted intent-propagation repair; no fresh scientific execution is authorized.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

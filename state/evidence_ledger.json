@@ -15421,6 +15421,65 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ENGINEERING"
       ],
       "claim_boundary": "Zero-Simulation integration-defect evidence only. It corrects engineering scientific usability without erasing the historical FULL result; no runtime repair, panel, effect claim, target-answer injection, Selection or V7 qualification."
+    },
+    {
+      "id": "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-INTENT-PROPAGATION-REPAIR",
+      "experiment_id": "REPAIR_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_INTENT_PROPAGATION_ENGINEERING",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "status": "SUPPORTED_INTENT_PROPAGATION_REPAIR_FULL_VALIDATED",
+      "source_doc": "docs/迭代/v0.526_current-observed_entity_targeted_move_social_intent-propagation工程修复.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "baseline_commit": "1b00cb6397824a4cb4907789506e7b6df2109770",
+        "baseline_engineering_version": "0.279.0",
+        "engineering_version": "0.280.0",
+        "shared_runtime_change": true,
+        "wrapper_returns_mediated_intents_and_resolutions": true,
+        "simulation_downstream_consumes_mediated_intents": true,
+        "real_step_regression": true,
+        "ordinary_fixture_direction": "+Y",
+        "target_fixture_bearing": "+X",
+        "last_intents_bearing_asserted": true,
+        "velocity_bearing_asserted": true,
+        "world_displacement_asserted": true,
+        "focused_tests_passed": 41,
+        "compileall_passed": true,
+        "line_budget_passed": true,
+        "full_required": true,
+        "full_validation_status": "COMPLETE_PASSED",
+        "scientific_activation_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_V2_SOURCE_FIRST",
+        "engineering_test_simulation_runs": 1,
+        "engineering_test_simulation_step_calls": 1,
+        "full_validation_report": "/home/unkloser/projects/SubjectEvolution-results/validation/v0.526_entity_targeted_movement_intent_propagation_full.json",
+        "full_validation_report_sha256": "4f6336b20ad8b41eddb6ae2734bf635fcf7f2201cd467b0d8cce3e784f8dc7d9",
+        "full_validation_source_tree_sha256": "ce300314cd6e8590417bd235e3383fe4a38818849391c069055a6b87963eb99d",
+        "full_validation_core_test_files": 291,
+        "full_validation_batches": 63,
+        "full_validation_shards": 5,
+        "full_validation_nonzero_batches": 0,
+        "full_validation_timeouts": 0,
+        "full_validation_complete": true,
+        "full_validation_passed": true,
+        "engineering_acceptance": true
+      },
+      "artifacts": [
+        "docs/迭代/v0.526_current-observed_entity_targeted_move_social_intent-propagation工程修复.md",
+        "src/se/runtime/entity_targeted_movement.py",
+        "src/se/runtime/sim.py",
+        "tests/test_entity_targeted_movement.py",
+        "/home/unkloser/projects/SubjectEvolution-results/validation/v0.526_entity_targeted_movement_intent_propagation_full.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ACTIVATION-REVIEW-INTEGRATION-DEFECT"
+      ],
+      "claim_boundary": "Engineering repair evidence only. One test-owned Simulation.step validates the target-bearing world-displacement seam and mandatory bounded FULL validates the final shared-runtime source/test tree. This does not establish natural target supply, contact persistence, heterotypic contact, reproduction/fitness effects, mate search, Selection or V7.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/validation",
+      "report_sha256": "4f6336b20ad8b41eddb6ae2734bf635fcf7f2201cd467b0d8cce3e784f8dc7d9"
     }
   ]
 }
