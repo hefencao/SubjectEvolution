@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_NATAL_DISPERSAL_V2_PRIMARY_NOT_QUALIFIED_DECORRELATION_CONTACT_ATTRIBUTION_NEXT",
+      "status": "ACTIVE_NATAL_DISPERSAL_CONTACT_DILUTION_ATTRIBUTED_ROLE_NEUTRAL_HETEROTYPIC_CONTACT_OWNER_REVIEW_NEXT",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2338,8 +2338,8 @@
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "NATAL_DISPERSAL_OWNER_EXPRESSES_EARLY_DECORRELATION_HETEROTYPIC_CONTACT_CONVERSION_UNRESOLVED",
-          "statement": "Natal dispersal owner, expression cut and replay-validity contract are qualified; fresh v2 formal assessment shows 32/32 exposure and real early parent-child decorrelation, but the preregistered different-structural-class one-cell contact effect is not qualified. The remaining owner question is where decorrelation fails to become heterotypic contact/reproductive access, not whether natal physical expression exists.",
+          "status": "NATAL_DISPERSAL_DECORRELATION_WORKS_HETEROTYPIC_CONTACT_OWNER_GAP_PRIMARY",
+          "statement": "Fresh v2 plus frozen-raw attribution show natal dispersal reliably creates early parent-patch decorrelation mainly by removing same-class/overall local contacts, but does not sustain heterotypic contact. Joint transaction still functions, so the leading owner gap moves to generic heterotypic contact/interaction generation; the eligible/proposal sub-funnel remains instrument-unresolved.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2437,10 +2437,11 @@
             "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RUNNER-HORIZON-REPAIR-PREFLIGHT",
             "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION-V2",
             "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-RAW-EXECUTION-V2",
-            "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT-V2"
+            "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT-V2",
+            "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-DECORRELATION-HETEROTYPIC-CONTACT-ATTRIBUTION"
           ],
           "next_experiment_ids": [
-            "REVIEW_INHERITED_NATAL_DISPERSAL_DECORRELATION_HETEROTYPIC_CONTACT_ATTRIBUTION_SOURCE_FIRST"
+            "REVIEW_ROLE_NEUTRAL_HETEROTYPIC_CONTACT_OWNER_ADMISSION_SOURCE_FIRST"
           ]
         },
         {
@@ -2488,8 +2489,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_LEVERAGE_UNQUALIFIED_NATAL_DISPERSAL_CONTACT_CONVERSION_FIRST",
-          "statement": "Selection remains unqualified. Natal dispersal changes spatial trajectories and early parent-child decorrelation, but its preregistered positive heterotypic local-contact effect is not qualified and cross-structural two-parent realization does not increase. Frozen-raw contact-funnel attribution must precede any Selection retest.",
+          "status": "SELECTION_LEVERAGE_UNQUALIFIED_HETEROTYPIC_CONTACT_OWNER_REVIEW_FIRST",
+          "statement": "Selection remains unqualified. Natal dispersal decorrelates locally but does not qualify heterotypic contact or cross-structural realization; generic contact-owner review must precede any Selection retest.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2579,10 +2580,11 @@
             "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RUNNER-HORIZON-REPAIR-PREFLIGHT",
             "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION-V2",
             "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-RAW-EXECUTION-V2",
-            "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT-V2"
+            "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT-V2",
+            "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-DECORRELATION-HETEROTYPIC-CONTACT-ATTRIBUTION"
           ],
           "next_experiment_ids": [
-            "REVIEW_INHERITED_NATAL_DISPERSAL_DECORRELATION_HETEROTYPIC_CONTACT_ATTRIBUTION_SOURCE_FIRST"
+            "REVIEW_ROLE_NEUTRAL_HETEROTYPIC_CONTACT_OWNER_ADMISSION_SOURCE_FIRST"
           ]
         },
         {
@@ -2632,7 +2634,7 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_INHERITED_NATAL_DISPERSAL_DECORRELATION_HETEROTYPIC_CONTACT_ATTRIBUTION_SOURCE_FIRST"
+        "REVIEW_ROLE_NEUTRAL_HETEROTYPIC_CONTACT_OWNER_ADMISSION_SOURCE_FIRST"
       ],
       "note": "v0.517 mechanically qualifies expected replay config equality on the real formal config/checkpoint surface with wrong-horizon and model-drift fail-closed controls; 414xxx remains consumed and scientifically unassessed. Next is a new fresh replacement preregistration v2 with unchanged D_mix/dose/cost/horizon/gates; Selection/V7 HOLD."
     },
@@ -6001,7 +6003,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_INHERITED_NATAL_DISPERSAL_DECORRELATION_HETEROTYPIC_CONTACT_ATTRIBUTION_SOURCE_FIRST"
+    "REVIEW_ROLE_NEUTRAL_HETEROTYPIC_CONTACT_OWNER_ADMISSION_SOURCE_FIRST"
   ],
   "note": "414xxx is consumed by a single formal execution halt caused by frozen runner branch/common run.ticks comparison. No scientific assessment exists. Next is source-first runner repair; Selection/V7 HOLD."
 }

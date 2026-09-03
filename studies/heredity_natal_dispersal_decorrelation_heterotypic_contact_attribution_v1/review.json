@@ -1,0 +1,285 @@
+{
+  "schema": "subjectevolution-natal-dispersal-decorrelation-heterotypic-contact-attribution-v1",
+  "classification": "EARLY_DECORRELATION_PRIMARILY_SAME_CLASS_CONTACT_DILUTION_HETEROTYPIC_CONTACT_NOT_INCREASED_JOINT_TRANSACTION_ACTIVE_CANDIDACY_FUNNEL_UNRESOLVED",
+  "target_canonical_sha256": "5d2a47c310a5961a916e262b79697cfa1ac6fc06bc80fdabff52a1153fd304c5",
+  "execution_file_sha256": "af18f6825cebc56d5e5fd1baadcbb47fcda3f729e1ac0f89d96163180bbbc7ce",
+  "assessment_canonical_sha256": "688486e5d4d7973938eadf42668a9bed802c95368a18aeaea65536031539b6ca",
+  "assessment_file_sha256": "bf5fff45fb78cdbf06d1173d429e9387cd91bc96682401ce769a40edb0b0c13b",
+  "artifact_manifest_canonical_sha256": "3455c24269b87ed6054d36c0c9f9449b633932d7dc2e4aed3f300f31d6f5063f",
+  "artifact_manifest_file_sha256": "9a3659e74b6871a8c1a08595c8e19cd5ee66a58bf3e85044b1955768a6517231",
+  "raw_record_identity_digest_recorded_v0519": "0ba0c10ee33bd6679d8629de1e52ca541a7b2bdf37345c5826c7bf5bf3517c0d",
+  "artifact_manifest_raw_files_verified": 32,
+  "source_count": 32,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_reruns": 0,
+  "formal_reassessment_performed": false,
+  "parameter_changes": 0,
+  "primary_assessment": {
+    "effective_exposure_source_count": 32,
+    "positive": 12,
+    "zero": 9,
+    "negative": 11,
+    "median": 0.0,
+    "qualified": false
+  },
+  "spatial_checkpoints": {
+    "256": {
+      "alive_count_each_arm_each_source": 64,
+      "totals": {
+        "T_local_edges": 1111.0,
+        "C_local_edges": 1367.0,
+        "T_heterotypic_edges": 113.0,
+        "C_heterotypic_edges": 108.0,
+        "T_same_class_edges": 998.0,
+        "C_same_class_edges": 1259.0
+      },
+      "local_edge_count_delta": {
+        "positive": 4,
+        "zero": 1,
+        "negative": 27,
+        "mean": -8.0,
+        "median": -8.5,
+        "min": -41.0,
+        "max": 46.0
+      },
+      "heterotypic_local_edge_count_delta": {
+        "positive": 13,
+        "zero": 2,
+        "negative": 17,
+        "mean": 0.15625000000000006,
+        "median": -0.5000000000000008,
+        "min": -7.9999999999999964,
+        "max": 7.999999999999999
+      },
+      "different_class_neighbor_fraction_delta": {
+        "positive": 13,
+        "zero": 3,
+        "negative": 16,
+        "mean": 0.00439453125,
+        "median": -0.0078125,
+        "min": -0.09375,
+        "max": 0.1875
+      },
+      "same_class_local_edge_excess_delta": {
+        "positive": 14,
+        "zero": 0,
+        "negative": 18,
+        "mean": -0.03718546346626005,
+        "median": -0.008468014116961797,
+        "min": -0.23204365079365075,
+        "max": 0.07736384783798578
+      },
+      "nearest_different_class_mean_cell_distance_delta": {
+        "positive": 12,
+        "zero": 1,
+        "negative": 19,
+        "mean": -0.1728515625,
+        "median": -0.1171875,
+        "min": -1.46875,
+        "max": 0.890625
+      },
+      "parent_child_mean_cell_distance_delta": {
+        "positive": 26,
+        "zero": 1,
+        "negative": 5,
+        "mean": 0.3504617284090855,
+        "median": 0.359198366645175,
+        "min": -0.22727272727272707,
+        "max": 1.2380952380952381
+      }
+    },
+    "512": {
+      "alive_count_each_arm_each_source": 64,
+      "totals": {
+        "T_local_edges": 625.0,
+        "C_local_edges": 706.0,
+        "T_heterotypic_edges": 75.0,
+        "C_heterotypic_edges": 93.0,
+        "T_same_class_edges": 550.0,
+        "C_same_class_edges": 613.0
+      },
+      "local_edge_count_delta": {
+        "positive": 6,
+        "zero": 3,
+        "negative": 23,
+        "mean": -2.53125,
+        "median": -3.0,
+        "min": -28.0,
+        "max": 43.0
+      },
+      "heterotypic_local_edge_count_delta": {
+        "positive": 13,
+        "zero": 2,
+        "negative": 17,
+        "mean": -0.5625000000000001,
+        "median": -1.3322676295501878e-15,
+        "min": -13.999999999999998,
+        "max": 6.0
+      },
+      "different_class_neighbor_fraction_delta": {
+        "positive": 12,
+        "zero": 7,
+        "negative": 13,
+        "mean": -0.00732421875,
+        "median": 0.0,
+        "min": -0.25,
+        "max": 0.109375
+      },
+      "same_class_local_edge_excess_delta": {
+        "positive": 14,
+        "zero": 0,
+        "negative": 18,
+        "mean": -0.008282139452900758,
+        "median": -0.014915293040293043,
+        "min": -0.2330967643467644,
+        "max": 0.2646459899749374
+      },
+      "nearest_different_class_mean_cell_distance_delta": {
+        "positive": 19,
+        "zero": 1,
+        "negative": 12,
+        "mean": -0.0205078125,
+        "median": 0.1484375,
+        "min": -1.34375,
+        "max": 1.03125
+      },
+      "parent_child_mean_cell_distance_delta": {
+        "positive": 19,
+        "zero": 0,
+        "negative": 13,
+        "mean": 0.1752264485729172,
+        "median": 0.14546716003700277,
+        "min": -1.048780487804878,
+        "max": 1.1196808510638299
+      }
+    },
+    "1024": {
+      "alive_count_each_arm_each_source": 64,
+      "totals": {
+        "T_local_edges": 402.0,
+        "C_local_edges": 384.0,
+        "T_heterotypic_edges": 62.0,
+        "C_heterotypic_edges": 68.0,
+        "T_same_class_edges": 340.0,
+        "C_same_class_edges": 316.0
+      },
+      "local_edge_count_delta": {
+        "positive": 11,
+        "zero": 2,
+        "negative": 19,
+        "mean": 0.5625,
+        "median": -2.0,
+        "min": -12.0,
+        "max": 57.0
+      },
+      "heterotypic_local_edge_count_delta": {
+        "positive": 18,
+        "zero": 3,
+        "negative": 11,
+        "mean": -0.18750000000000003,
+        "median": 4.440892098500626e-16,
+        "min": -6.000000000000001,
+        "max": 5.0
+      },
+      "different_class_neighbor_fraction_delta": {
+        "positive": 12,
+        "zero": 9,
+        "negative": 11,
+        "mean": -0.00537109375,
+        "median": 0.0,
+        "min": -0.140625,
+        "max": 0.09375
+      },
+      "same_class_local_edge_excess_delta": {
+        "positive": 14,
+        "zero": 0,
+        "negative": 18,
+        "mean": -0.011877970298098558,
+        "median": -0.030561391223155987,
+        "min": -0.5995039682539682,
+        "max": 0.3710317460317461
+      },
+      "nearest_different_class_mean_cell_distance_delta": {
+        "positive": 19,
+        "zero": 0,
+        "negative": 13,
+        "mean": -0.091796875,
+        "median": 0.0625,
+        "min": -1.234375,
+        "max": 0.828125
+      },
+      "parent_child_mean_cell_distance_delta": {
+        "positive": 16,
+        "zero": 0,
+        "negative": 16,
+        "mean": 0.019559013348786472,
+        "median": -0.0018482699333763897,
+        "min": -1.7142857142857135,
+        "max": 1.3949494949494947
+      }
+    }
+  },
+  "reproduction_funnel": {
+    "totals": {
+      "T_reproduction_accepted": 1731,
+      "C_reproduction_accepted": 1770,
+      "T_births": 1669,
+      "C_births": 1720,
+      "T_two_parent": 62,
+      "C_two_parent": 50,
+      "T_cross_structural_two_parent": 3,
+      "C_cross_structural_two_parent": 3
+    },
+    "births_equals_successful_reproduce_intents_minus_two_parent_events_source_exact_count": 32,
+    "aggregate_joint_acting_parent_participation_fraction_T": 0.07163489312536106,
+    "aggregate_joint_acting_parent_participation_fraction_C": 0.05649717514124294,
+    "per_source_joint_participation_fraction_delta": {
+      "positive": 17,
+      "zero": 1,
+      "negative": 14,
+      "mean": 0.013434295562447197,
+      "median": 0.005944055944055948,
+      "min": -0.09785737128237929,
+      "max": 0.22365339578454332
+    },
+    "cross_structural_fraction_of_two_parent_events_T": 0.04838709677419355,
+    "cross_structural_fraction_of_two_parent_events_C": 0.06
+  },
+  "source_contract": {
+    "source_shas": {
+      "studies/heredity_natal_dispersal_common_prehistory_causal_panel_v2/observer.py": "65e716db583d1445d0e30b9a5437dac6d518ccbd8114849c94f6ca631e34169c",
+      "studies/heredity_natal_dispersal_common_prehistory_causal_panel_v2/run_panel.py": "f2ef7c63b6ef835e9c92774f8073c3a9e99536a6214be6a52895bffdeb50468c",
+      "src/se/runtime/sim.py": "f5e9ddba4707d84a76df6b5adcf4e21bbc107c0d11cf63a260b29a03a0068b56",
+      "src/se/runtime/reproduction_transaction.py": "5b6321db9946c22b3aebc520d4d9ae5c2b5ecb3de6ceadc6054b16222012e464"
+    },
+    "frozen_raw_has_per_tick_reproduction_eligible": false,
+    "frozen_raw_has_per_tick_reproduction_proposals": false,
+    "frozen_raw_has_successful_reproduce_intent_total": true,
+    "frozen_raw_has_joint_two_parent_realization_total": true,
+    "frozen_raw_has_cross_structural_two_parent_realization_total": true,
+    "candidacy_gap": "runtime owns reproduction_eligible/proposals, but v2 frozen raw record persists only reproduction_accepted totals; local-contact -> eligible/proposal conversion cannot be reconstructed exactly"
+  },
+  "supported_attribution": [
+    "natal settlement strongly expresses and causes early parent-child spatial decorrelation",
+    "at +256 most local-contact reduction is same-class edge removal, not creation of heterotypic edges",
+    "heterotypic local-edge totals do not show sustained treatment increase at +256/+512/+1024",
+    "joint two-parent transaction remains active and aggregate joint participation among successful REPRODUCE intents increases, while cross-structural two-parent totals remain 3 versus 3"
+  ],
+  "unresolved": [
+    "frozen raw does not persist per-tick reproduction_eligible or reproduction_proposals, so heterotypic local contact -> eligible/proposal -> successful REPRODUCE candidacy cannot be exactly decomposed",
+    "the result does not identify a better natal distance or cost and does not establish that active mate search is required"
+  ],
+  "rejected_shortcuts": [
+    "increase natal max distance because D_mix failed",
+    "reduce or remove natal energy cost",
+    "expand pairing radius/density",
+    "increase mutation or structural mutation",
+    "hidden structural/genotype/lineage selector",
+    "directly admit reproduction-specific active mate search"
+  ],
+  "next_p0": "REVIEW_ROLE_NEUTRAL_HETEROTYPIC_CONTACT_OWNER_ADMISSION_SOURCE_FIRST",
+  "selection_qualification": false,
+  "V7_authorized": false,
+  "review_canonical_sha256": "440950f3ad5f952307534044e5b6b1f146170c5c363750a7c0b31f6ebc9132a8"
+}

@@ -5544,6 +5544,18 @@
         "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT-V2"
       ],
       "next_p0": "REVIEW_INHERITED_NATAL_DISPERSAL_DECORRELATION_HETEROTYPIC_CONTACT_ATTRIBUTION_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-DECORRELATION-HETEROTYPIC-CONTACT-ATTRIBUTION",
+      "experiment_id": "REVIEW_INHERITED_NATAL_DISPERSAL_DECORRELATION_HETEROTYPIC_CONTACT_ATTRIBUTION_SOURCE_FIRST",
+      "status": "ACCEPT_CONTACT_DILUTION_ATTRIBUTION_ROLE_NEUTRAL_HETEROTYPIC_CONTACT_OWNER_ADMISSION_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.521_inherited_natal_dispersal_decorrelation_heterotypic_contact_attribution_source-first审查.md",
+      "decision": "Accept the frozen-raw attribution that natal dispersal early decorrelation primarily removes same-class/overall local contacts rather than creating sustained heterotypic contacts. Joint transaction remains active and more frequent overall, while cross-structural two-parent events remain 3 vs 3. Because per-tick eligibility/proposals were not frozen, do not infer the complete contact-to-candidacy funnel. Do not retune distance/cost/radius/mutation or directly implement mate search; review role-neutral generic heterotypic-contact owners next. Selection/V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT-V2",
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-DECORRELATION-HETEROTYPIC-CONTACT-ATTRIBUTION"
+      ],
+      "next_p0": "REVIEW_ROLE_NEUTRAL_HETEROTYPIC_CONTACT_OWNER_ADMISSION_SOURCE_FIRST"
     }
   ]
 }

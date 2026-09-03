@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ASSESS_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2",
+  "active_experiment_id": "REVIEW_INHERITED_NATAL_DISPERSAL_DECORRELATION_HETEROTYPIC_CONTACT_ATTRIBUTION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_INHERITED_NATAL_DISPERSAL_DECORRELATION_HETEROTYPIC_CONTACT_ATTRIBUTION_SOURCE_FIRST"
+    "REVIEW_ROLE_NEUTRAL_HETEROTYPIC_CONTACT_OWNER_ADMISSION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -32483,12 +32483,12 @@
     {
       "id": "REVIEW_INHERITED_NATAL_DISPERSAL_DECORRELATION_HETEROTYPIC_CONTACT_ATTRIBUTION_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIMULATION_FROZEN_RAW_DECORRELATION_HETEROTYPIC_CONTACT_ATTRIBUTION",
+      "status": "COMPLETE_EARLY_DECORRELATION_SAME_CLASS_CONTACT_DILUTION_HETEROTYPIC_CONTACT_NOT_INCREASED_OWNER_ADMISSION_NEXT_SELECTION_HOLD",
       "evidence_class": "FROZEN_RAW_SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Use only frozen 418xxx raw/assessment artifacts to attribute where role-neutral natal spatial decorrelation fails to become different-structural-class local contact and cross-structural reproduction, before considering any new interaction or partner-choice owner.",
       "parent_experiment_id": "ASSESS_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2",
-      "source_doc": "docs/results/SUBJECT_HEREDITY_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2.md",
+      "source_doc": "docs/迭代/v0.521_inherited_natal_dispersal_decorrelation_heterotypic_contact_attribution_source-first审查.md",
       "stop_conditions": [
         "Zero Simulation/world steps and no source rerun/reassessment; consume only frozen 418xxx raw/assessment/checkpoint artifacts.",
         "Do not change max distance=4, energy-per-distance=0.01/0.35, exposure/follow-up horizon, population, adult movement, pairing radius, density, mutation or joint economics.",
@@ -32514,13 +32514,77 @@
         "parameter_changes_authorized": false,
         "new_mechanism_admission_authorized": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "review_path": "studies/heredity_natal_dispersal_decorrelation_heterotypic_contact_attribution_v1/review.json",
+        "review_canonical_sha256": "440950f3ad5f952307534044e5b6b1f146170c5c363750a7c0b31f6ebc9132a8",
+        "review_file_sha256": "463588b20d1ae4ed33dddec6dcf451de037fe3a1433bf338191c8e61808c19c1",
+        "review_contract_tests_passed": 6,
+        "review_contract_tests_failed": 0,
+        "plus256_T_local_edges": 1111,
+        "plus256_C_local_edges": 1367,
+        "plus256_T_heterotypic_edges": 113,
+        "plus256_C_heterotypic_edges": 108,
+        "plus512_T_heterotypic_edges": 75,
+        "plus512_C_heterotypic_edges": 93,
+        "plus1024_T_heterotypic_edges": 62,
+        "plus1024_C_heterotypic_edges": 68,
+        "T_reproduction_accepted": 1731,
+        "C_reproduction_accepted": 1770,
+        "T_two_parent_births": 62,
+        "C_two_parent_births": 50,
+        "T_cross_structural_two_parent_births": 3,
+        "C_cross_structural_two_parent_births": 3,
+        "births_equals_accepted_minus_two_parent_source_exact_count": 32,
+        "frozen_raw_has_per_tick_reproduction_eligible": false,
+        "frozen_raw_has_per_tick_reproduction_proposals": false,
+        "parameter_changes": 0,
+        "new_mechanism_admission": false,
+        "next_p0": "REVIEW_ROLE_NEUTRAL_HETEROTYPIC_CONTACT_OWNER_ADMISSION_SOURCE_FIRST"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT-V2",
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-DECORRELATION-HETEROTYPIC-CONTACT-ATTRIBUTION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation frozen-raw review finds natal dispersal early decorrelation is dominated by same-class/overall local-contact dilution rather than creation of heterotypic edges. At +256 local edges are 1111 vs 1367 while heterotypic edges are 113 vs 108; at +512/+1024 heterotypic totals are lower under treatment. Joint transaction remains active (62 vs 50 two-parent events), but cross-structural totals remain 3 vs 3. Frozen raw lacks per-tick eligible/proposal instrumentation, so contact-to-candidacy conversion remains unresolved. Route only to role-neutral heterotypic-contact owner admission review.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_ROLE_NEUTRAL_HETEROTYPIC_CONTACT_OWNER_ADMISSION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_ROLE_NEUTRAL_HETEROTYPIC_CONTACT_OWNER_ADMISSION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIMULATION_ROLE_NEUTRAL_HETEROTYPIC_CONTACT_OWNER_ADMISSION_REVIEW",
+      "evidence_class": "MECHANISM_ADMISSION_SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Compare existing and candidate role-neutral owners for creating/maintaining subject-observable heterotypic entity contact after natal decorrelation, prioritizing generic interaction/contact mechanisms over reproduction-specific or hidden-structure mate oracles.",
+      "parent_experiment_id": "REVIEW_INHERITED_NATAL_DISPERSAL_DECORRELATION_HETEROTYPIC_CONTACT_ATTRIBUTION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.521_inherited_natal_dispersal_decorrelation_heterotypic_contact_attribution_source-first审查.md",
+      "stop_conditions": [
+        "Zero Simulation/world steps; source-first architecture review only.",
+        "Do not change natal distance/cost, adult speed, radius/density, mutation, joint economics, population or frozen scientific gates.",
+        "No hidden structural class/genotype/lineage/fitness selector may become a subject decision input unless separately exposed through an endogenous observable mechanism.",
+        "Compare generic contact/interaction owners before reproduction-specific mate search; include opportunity/energy cost, parallel matching, staleness and probeability.",
+        "Prefer mechanisms that can serve general inter-entity interaction/knowledge/cooperation/competition as well as heredity rather than an experiment-specific heterotypic-pair feature.",
+        "No shared-runtime implementation in this review; any accepted new mechanism routes to a separate mechanical preflight/engineering unit.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "parameter_changes": 0,
+        "shared_runtime_changes": 0,
+        "new_mechanism_implementation_authorized": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT-V2"
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-DECORRELATION-HETEROTYPIC-CONTACT-ATTRIBUTION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation frozen-raw attribution. Formal assessment shows universal exposure and strong physical expression with early decorrelation, but no qualified positive one-cell heterotypic-contact effect and no net increase in cross-structural two-parent births.",
+      "result_summary": "Pending role-neutral heterotypic-contact owner admission review. Frozen v2 evidence shows early decorrelation without sustained heterotypic-contact gain; transaction remains active while candidacy sub-funnel is incompletely instrumented.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
