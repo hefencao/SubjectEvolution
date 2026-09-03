@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_INHERITED_NATAL_DISPERSAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_INHERITED_NATAL_DISPERSAL_EXPRESSION_CUT_COMMON_PREHISTORY",
   "next_experiment_ids": [
-    "PREFLIGHT_INHERITED_NATAL_DISPERSAL_EXPRESSION_CUT_COMMON_PREHISTORY"
+    "PREREGISTER_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL"
   ],
   "experiments": [
     {
@@ -31658,12 +31658,12 @@
     {
       "id": "PREFLIGHT_INHERITED_NATAL_DISPERSAL_EXPRESSION_CUT_COMMON_PREHISTORY",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_ZERO_SCIENCE_SAME_ENABLED_CONFIG_EXPRESSION_CUT_COMMON_PREHISTORY_PREFLIGHT",
+      "status": "COMPLETE_SAME_ENABLED_CONFIG_EXPRESSION_CUT_MECHANICALLY_EXACT_PREREGISTRATION_NEXT_NO_SCIENCE_SELECTION_HOLD",
       "evidence_class": "STUDY_LOCAL_MECHANISM_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically qualify a same-enabled-config natal-dispersal physical-expression cut and exact common-prehistory branch contract before any fresh scientific preregistration.",
       "parent_experiment_id": "REVIEW_INHERITED_NATAL_DISPERSAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.512_inherited_natal_dispersal_scientific_activation_estimand_source-first审查.md",
+      "source_doc": "docs/迭代/v0.513_inherited_natal_dispersal_expression_cut_common_prehistory机械预检.md",
       "stop_conditions": [
         "Use study-local/nonfresh mechanical fixtures only; do not consume fresh scientific seeds or advance a science panel.",
         "Both sides use the same enabled natal-dispersal config/genome width/founder tail/mutation/recombination state; do not edit tail alleles to form the control.",
@@ -31691,14 +31691,98 @@
         "science_parameters_frozen_for_execution": false,
         "fresh_scientific_execution_authorized": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "report_path": "studies/heredity_natal_dispersal_expression_cut_common_prehistory_preflight_v1/report.json",
+        "report_canonical_sha256": "443727055c964db7b82119531f3374706e2a56e06a02a7fbad499c1f5f6c89b7",
+        "report_file_sha256": "abe18296e9ab86089adb6104ac03398cf01706af59e2b4318be13505423b1b1a",
+        "contract_tests_passed": 5,
+        "contract_tests_failed": 0,
+        "same_config_both_arms": true,
+        "max_distance_world_units_mechanical_candidate": 4.0,
+        "energy_per_distance_mechanical_candidate": 0.028571428571428574,
+        "checkpoint_state_sha256": "94ac1eef55b7b527c36d458984b827351ad2128e938b66ad0209d1b77de15083",
+        "checkpoint_entity_semantic_leaf_count": 46,
+        "duplicate_checkpoint_state_sha_exact": true,
+        "duplicate_restore_semantic_exact": true,
+        "allocation_semantic_leaf_count": 20,
+        "phase72_direction_rng_calls_under_cut": 0,
+        "control_phase70_compatibility_placement_exact": true,
+        "control_endowment_exact": true,
+        "production_settlement_exact": true,
+        "genotype_exact_between_arms": true,
+        "same_birth_mutation_covered": true,
+        "parent_settlement_exact": true,
+        "two_parent_ancestry_exact": true,
+        "difference_boundary": [
+          "newborn.x",
+          "newborn.y",
+          "newborn.energy"
+        ],
+        "all_other_entity_state_exact": true,
+        "prospective_anchor_inputs": [
+          "BirthAllocationPlan.size",
+          "BirthRequestPlan.tick"
+        ],
+        "mechanical_fixture_mutation_probability_is_science_parameter": false,
+        "full_runner_integration_preexec_still_required": true,
+        "next_p0": "PREREGISTER_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL"
       },
       "evidence_ids": [
         "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-ENGINEERING",
-        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW"
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW",
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-EXPRESSION-CUT-COMMON-PREHISTORY-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending study-local/common-prehistory mechanical preflight. No fresh scientific execution or parameter activation is authorized.",
+      "result_summary": "Study-local mechanical preflight qualifies a same-enabled-config natal physical-expression cut. The cut consumes zero natal phase72 direction RNG and preserves phase70 compatibility placement/endowment, allocation/child IDs, complete genotype including same-birth mutation, parent settlement, two-parent ancestry and all noncut EntityState semantic state exactly. Duplicate checkpoint payload identity is exact. Only newborn x/y/energy may differ. Fresh science remains unauthorized.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL"
+      ]
+    },
+    {
+      "id": "PREREGISTER_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_FRESH_COMMON_PREHISTORY_NATAL_DISPERSAL_CAUSAL_PANEL_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze a fresh single-use causal panel for same-enabled-config natal-dispersal expression release versus continued expression cut, with outcome-independent physical calibration, prospective first accepted-birth anchor, full-runner pre-execution validation and separate spatial/ecological/heredity estimands.",
+      "parent_experiment_id": "PREFLIGHT_INHERITED_NATAL_DISPERSAL_EXPRESSION_CUT_COMMON_PREHISTORY",
+      "source_doc": "docs/迭代/v0.513_inherited_natal_dispersal_expression_cut_common_prehistory机械预检.md",
+      "stop_conditions": [
+        "Preregistration only: do not execute fresh scientific worlds or read future outcome while choosing seeds, horizon, gates or budget.",
+        "Use a fresh outcome-independent seed family and one common enabled-config prehistory per source. Source inclusion/anchor may not inspect natal tail magnitude, structural class, lineage, ancestry, fitness or future outcome.",
+        "Both treatment/control retain identical enabled config/genome/tail mutation/recombination. Treatment releases production natal settlement after the frozen tick-start anchor; control continues the mechanically qualified expression cut.",
+        "First distance/cost calibration remains one cell=4 world units and neutral ordinary-locomotion cost density 0.01/0.35 unless this prereg independently rejects the design before target freeze; no result-conditioned tuning.",
+        "Freeze expression-support, spatial-mechanism, ecological-cost and heredity-secondary endpoints separately. Spatial decorrelation cannot alone qualify ecological/heredity benefit.",
+        "Perform full-runner common-prehistory/checkpoint/cut integration pre-execution validation before unique target freeze.",
+        "Freeze follow-up horizon, support/gates, max world-step budget, source-process isolation, single-use result root and independent assessment before execution.",
+        "No adult locomotion, maturity, pairing radius, density, mutation, joint economics, Selection or V7 change."
+      ],
+      "protocol": {
+        "preregistration_simulation_runs": 0,
+        "preregistration_simulation_step_calls": 0,
+        "fresh_scientific_execution_authorized": false,
+        "enabled_schema": "inherited-energy-costed-isotropic-natal-dispersal-v1",
+        "same_enabled_config_both_arms": true,
+        "expression_cut_evidence_id": "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-EXPRESSION-CUT-COMMON-PREHISTORY-PREFLIGHT",
+        "first_activation_max_distance_world_units_candidate": 4.0,
+        "first_activation_energy_per_distance_candidate": 0.028571428571428574,
+        "calibration_source": "v0.512 existing geometry + neutral ordinary locomotion",
+        "prospective_anchor": "first accepted physical birth under common prehistory",
+        "branch_boundary": "tick-start checkpoint immediately before prospective anchor",
+        "full_runner_integration_preexec_required": true,
+        "fresh_seed_family_required": true,
+        "single_use_result_root_required": true,
+        "independent_assessment_required": true,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW",
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-EXPRESSION-CUT-COMMON-PREHISTORY-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending preregistration. No fresh family, target, horizon, gate or execution is yet frozen.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

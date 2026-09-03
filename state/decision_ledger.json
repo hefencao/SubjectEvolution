@@ -5448,6 +5448,18 @@
         "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW"
       ],
       "next_p0": "PREFLIGHT_INHERITED_NATAL_DISPERSAL_EXPRESSION_CUT_COMMON_PREHISTORY"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-EXPRESSION-CUT-COMMON-PREHISTORY-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_INHERITED_NATAL_DISPERSAL_EXPRESSION_CUT_COMMON_PREHISTORY",
+      "status": "ACCEPT_EXPRESSION_CUT_MECHANICAL_PREFLIGHT_PREREGISTRATION_NEXT_NO_SCIENCE_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.513_inherited_natal_dispersal_expression_cut_common_prehistory机械预检.md",
+      "decision": "Accept the same-enabled-config natal-dispersal physical-expression cut as mechanically exact outside newborn x/y/energy. Proceed only to a separate fresh causal-panel preregistration that must add full-runner integration pre-execution validation, fresh outcome-independent sources, fixed horizon/gates/budget and independent assessment. Do not execute fresh science or alter adult movement, radius, density, mutation, joint economics, Selection or V7.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW",
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-EXPRESSION-CUT-COMMON-PREHISTORY-PREFLIGHT"
+      ],
+      "next_p0": "PREREGISTER_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL"
     }
   ]
 }

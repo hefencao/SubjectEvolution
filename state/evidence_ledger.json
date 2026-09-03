@@ -14675,6 +14675,60 @@
         "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-ENGINEERING"
       ],
       "claim_boundary": "Zero-Simulation source-first calibration/estimand evidence only. It derives a first physical distance/cost reference and admits a same-enabled-config expression-cut preflight; it does not mechanically qualify the cut, freeze fresh seeds/horizon/gates, execute science, prove ecology/heredity benefit, or qualify Selection/V7."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-EXPRESSION-CUT-COMMON-PREHISTORY-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_INHERITED_NATAL_DISPERSAL_EXPRESSION_CUT_COMMON_PREHISTORY",
+      "evidence_class": "STUDY_LOCAL_MECHANISM_PREFLIGHT",
+      "status": "MECHANICALLY_EXACT_SAME_ENABLED_CONFIG_EXPRESSION_CUT_PREREGISTRATION_NEXT",
+      "source_doc": "docs/迭代/v0.513_inherited_natal_dispersal_expression_cut_common_prehistory机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "report_canonical_sha256": "443727055c964db7b82119531f3374706e2a56e06a02a7fbad499c1f5f6c89b7",
+        "report_file_sha256": "abe18296e9ab86089adb6104ac03398cf01706af59e2b4318be13505423b1b1a",
+        "contract_tests_passed": 5,
+        "contract_tests_failed": 0,
+        "fresh_scientific_runs": 0,
+        "simulation_world_steps": 0,
+        "same_enabled_config": true,
+        "checkpoint_state_sha256": "94ac1eef55b7b527c36d458984b827351ad2128e938b66ad0209d1b77de15083",
+        "duplicate_checkpoint_state_sha_exact": true,
+        "duplicate_restore_semantic_exact": true,
+        "phase72_direction_rng_calls_under_cut": 0,
+        "allocation_exact": true,
+        "child_ids_exact": true,
+        "genotype_exact_including_same_birth_mutation": true,
+        "parent_settlement_exact": true,
+        "two_parent_ancestry_exact": true,
+        "control_phase70_placement_endowment_exact": true,
+        "production_settlement_exact": true,
+        "difference_boundary": [
+          "newborn.x",
+          "newborn.y",
+          "newborn.energy"
+        ],
+        "all_other_entity_state_exact": true,
+        "prospective_anchor_hidden_state_free": true,
+        "full_runner_integration_preexec_still_required": true,
+        "fresh_science_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "PREREGISTER_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.513_inherited_natal_dispersal_expression_cut_common_prehistory机械预检.md",
+        "studies/heredity_natal_dispersal_expression_cut_common_prehistory_preflight_v1/README.md",
+        "studies/heredity_natal_dispersal_expression_cut_common_prehistory_preflight_v1/cut.py",
+        "studies/heredity_natal_dispersal_expression_cut_common_prehistory_preflight_v1/run_preflight.py",
+        "studies/heredity_natal_dispersal_expression_cut_common_prehistory_preflight_v1/report.json",
+        "studies/heredity_natal_dispersal_expression_cut_common_prehistory_preflight_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW"
+      ],
+      "claim_boundary": "Mechanical birth-seam/common-prehistory qualification only. It proves an identity physical-expression control on same enabled hereditary state; it does not yet validate a full scientific runner, freeze fresh source/horizon/gates, execute science, prove ecology/heredity benefit, or qualify Selection/V7."
     }
   ]
 }

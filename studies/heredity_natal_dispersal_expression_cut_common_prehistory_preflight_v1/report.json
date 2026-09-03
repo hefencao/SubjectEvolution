@@ -1,0 +1,144 @@
+{
+  "birth_semantics": {
+    "allocation_exact": true,
+    "allocation_semantic_leaf_count": 20,
+    "control_base_phase70_x_byte_exact": true,
+    "control_base_phase70_y_byte_exact": true,
+    "control_newborn_endowment_byte_exact": true,
+    "cut_calls": 1,
+    "cut_rows": 1,
+    "phase72_direction_rng_calls_under_cut": 0,
+    "production_energy_debit": 0.028571426094276726,
+    "production_realized_distance": 0.9999999132996853,
+    "production_settlement_energy_byte_exact": true,
+    "production_settlement_x_byte_exact": true,
+    "production_settlement_y_byte_exact": true,
+    "same_child_ids": true,
+    "same_parent_rows": true
+  },
+  "canonical_sha256": "443727055c964db7b82119531f3374706e2a56e06a02a7fbad499c1f5f6c89b7",
+  "checkpoint": {
+    "duplicate_restore_leaf_count": 46,
+    "duplicate_restore_semantic_exact": true,
+    "duplicate_state_sha256_exact": true,
+    "entity_semantic_leaf_count": 46,
+    "state_sha256": "94ac1eef55b7b527c36d458984b827351ad2128e938b66ad0209d1b77de15083"
+  },
+  "claim_boundary": "Mechanical qualification only. The same-enabled-config expression cut is exact outside newborn physical displacement/energy and supports a separate preregistration design. No fresh panel, ecological benefit, heredity benefit, Selection or V7 is qualified.",
+  "classification": "SAME_ENABLED_CONFIG_EXPRESSION_CUT_MECHANICALLY_EXACT_OUTSIDE_NEWBORN_POSITION_ENERGY_PREREGISTRATION_NEXT",
+  "common_config": {
+    "energy_per_distance_mechanical_candidate": 0.028571428571428574,
+    "genome_size": 137,
+    "max_distance_world_units_mechanical_candidate": 4.0,
+    "natal_locus_index": 136,
+    "same_config_both_arms": true,
+    "schema": "inherited-energy-costed-isotropic-natal-dispersal-v1"
+  },
+  "difference_boundary": {
+    "all_other_entity_state_exact": true,
+    "allowed": [
+      "newborn.x",
+      "newborn.y",
+      "newborn.energy"
+    ],
+    "reason": "production natal physical displacement and realized-distance debit only"
+  },
+  "downstream_semantics": {
+    "ancestry_event_exact": true,
+    "ancestry_semantic_leaf_count": 6,
+    "genetic_parent_count": 2,
+    "parent_energy_fertility_settlement_exact": true,
+    "post_settlement_noncut_entity_state_exact": true,
+    "post_settlement_noncut_semantic_leaf_count": 45
+  },
+  "execution_boundary": {
+    "V7_authorized": false,
+    "formal_source_reruns": 0,
+    "fresh_scientific_runs": 0,
+    "fresh_scientific_step_calls": 0,
+    "fresh_seed_reads": 0,
+    "parameter_changes": 0,
+    "selection_qualification": false,
+    "shared_runtime_changes": 0,
+    "simulation_world_steps": 0
+  },
+  "heredity_semantics": {
+    "genotype_all_rows_exact_between_arms": true,
+    "noncut_entity_state_exact": true,
+    "noncut_semantic_leaf_count": 45,
+    "post_mutation_tail": -0.43089866638183594,
+    "same_birth_mutation_executed": true,
+    "tail_post_mutation_exact_between_arms": true,
+    "transmitted_pre_mutation_tail": -0.5,
+    "two_parent_recombination_used": true
+  },
+  "next_component": "PREREGISTER_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL",
+  "prospective_anchor": {
+    "ancestry_used": false,
+    "anchor_tick": 17,
+    "definition": "first BirthAllocationPlan with size > 0 under common prehistory",
+    "fitness_or_future_outcome_used": false,
+    "inputs": [
+      "BirthAllocationPlan.size",
+      "BirthRequestPlan.tick"
+    ],
+    "lineage_used": false,
+    "structural_class_used": false,
+    "tail_magnitude_used": false
+  },
+  "schema": "subjectevolution-natal-dispersal-expression-cut-common-prehistory-preflight-v1",
+  "source_contract": [
+    {
+      "path": "configs/mvp_small.json",
+      "sha256": "89bba7e45ab9d33390aa5e38f795282b2fcce60ec06c7d3b157b10b606e236a0"
+    },
+    {
+      "path": "src/se/runtime/state.py",
+      "sha256": "da6e497b571c27023286c05bf4763df3afe65ad717944cf265316ea81f2491b9"
+    },
+    {
+      "path": "src/se/runtime/natal_dispersal.py",
+      "sha256": "0363d7f3b3dd3eaa64d48b1c686c9d36039ef396e3a7bb90b0c36495e5f47cd8"
+    },
+    {
+      "path": "src/se/runtime/reproduction.py",
+      "sha256": "34f69982ed0fba347e2b4a8b4d9c9bd34ff0915daa72429cee632ff6b539d16e"
+    },
+    {
+      "path": "src/se/runtime/reproduction_transaction.py",
+      "sha256": "5b6321db9946c22b3aebc520d4d9ae5c2b5ecb3de6ceadc6054b16222012e464"
+    },
+    {
+      "path": "src/se/runtime/birth_ancestry.py",
+      "sha256": "1eba5ed8c287f292c23cb2184247176da4c791bfc4624063cdcb51f644ef9103"
+    },
+    {
+      "path": "src/se/evolution/lifecycle.py",
+      "sha256": "850ade206cb2e3b86e858a854cbf897601cf72fb63965d7288dc233a2dc65573"
+    },
+    {
+      "path": "src/se/evolution/recombination.py",
+      "sha256": "4f532a212a2c8218536497bfe478f63400e46982dd90e01cb14e854012ba444c"
+    },
+    {
+      "path": "src/se/checkpointing.py",
+      "sha256": "0060077e9d7d0c1b562ac18f971a2666efc78fbe044e6092a98c8417139e7393"
+    },
+    {
+      "path": "docs/迭代/v0.512_inherited_natal_dispersal_scientific_activation_estimand_source-first审查.md",
+      "sha256": "2b6a1cde2d627e4230545a6bbb902d706b733ff34fdf6dcf92b66c776c9ee94c"
+    },
+    {
+      "path": "studies/heredity_natal_dispersal_scientific_activation_estimand_review_v1/review.json",
+      "sha256": "b52657686fb82f07bfb54f46e8b97b538a1cdf7a46fd07f8ce411e53bee37a43"
+    },
+    {
+      "path": "studies/heredity_natal_dispersal_expression_cut_common_prehistory_preflight_v1/cut.py",
+      "sha256": "0a6d61e24019a8948cc003c85ecc8c548269668e529abb4f60ca6b5ab7e689df"
+    },
+    {
+      "path": "studies/heredity_natal_dispersal_expression_cut_common_prehistory_preflight_v1/run_preflight.py",
+      "sha256": "754170bb796f68c156e554d957a3e61f0b1a1b3b1b5eacb148e11b75e54de993"
+    }
+  ]
+}
