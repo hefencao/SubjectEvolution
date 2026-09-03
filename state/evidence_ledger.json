@@ -14365,6 +14365,52 @@
         "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-RAW-EXECUTION"
       ],
       "claim_boundary": "Formal assessment supports an exact-null all-source contribution of SubjectVM structural composition to the frozen descendant-ancestry endpoint under this regime. It does not prove universal uselessness, BODY-specific effects, or whether each applied cut changed bytes. Secondary mislabeled landmark birth-count fields are excluded. Selection/V7 remain unqualified."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-JOINT-STRUCTURAL-COMPOSITION-NULL-ATTRIBUTION",
+      "experiment_id": "REVIEW_JOINT_REPRODUCTION_THREE_ARM_STRUCTURAL_COMPOSITION_NULL_ATTRIBUTION_SOURCE_FIRST",
+      "evidence_class": "FROZEN_RAW_SOURCE_FIRST_REVIEW",
+      "status": "GLOBAL_STRUCTURAL_DIVERSITY_PRESENT_LOCAL_PAIRING_NEIGHBORHOOD_STRUCTURAL_CONTRAST_STARVED",
+      "source_doc": "docs/迭代/v0.507_joint_reproduction_structural_composition_null_attribution_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "report_canonical_sha256": "0afa1119143d146fe8e2b4f8bd0532e5e91e004f198108780454dbae636a7816",
+        "report_file_sha256": "bc39d0c1d305e764f5e9bff03c737880622cecb11849b3a45c697e8cc72d7c1d",
+        "exposed_source_count": 26,
+        "structural_array_count": 38,
+        "structural_elements_per_entity": 608,
+        "global_structural_class_count_min": 17,
+        "global_structural_class_count_max": 24,
+        "sources_with_more_than_one_global_structural_class": 26,
+        "sources_with_acting_parent_structural_contrast": 1,
+        "sources_with_acting_parent_structural_homogeneity": 25,
+        "acting_parent_count": 54,
+        "acting_parents_with_different_class_alive_physical_neighbor": 0,
+        "sources_with_any_different_class_alive_physical_neighbor": 0,
+        "body_simple_two_parent_pairs_nonzero_difference": 23,
+        "body_simple_two_parent_pair_count": 25,
+        "treatment_start_cells_rebuilt_from_checkpoint_current_xy": true,
+        "physical_neighbor_is_alive_access_lower_bound_not_final_candidate_set": true,
+        "later_followup_cut_byte_effectiveness_recoverable": false,
+        "source_reruns": 0,
+        "hidden_contrast_used_for_selection": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "REVIEW_JOINT_REPRODUCTION_STRUCTURAL_CLASS_LOCAL_MIXING_AUTOCORRELATION_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "studies/heredity_joint_reproduction_structural_null_attribution_v1/README.md",
+        "studies/heredity_joint_reproduction_structural_null_attribution_v1/audit.py",
+        "studies/heredity_joint_reproduction_structural_null_attribution_v1/report.json",
+        "studies/heredity_joint_reproduction_structural_null_attribution_v1/test_contract.py",
+        "docs/迭代/v0.507_joint_reproduction_structural_composition_null_attribution_source-first审查.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-ASSESSMENT"
+      ],
+      "claim_boundary": "Observer-only zero-step attribution: global structural variation is present but absent from acting-parent local physical access. It does not prove final REPRODUCE candidate supply, recover later cut byte deltas, authorize hidden mate selection, or qualify Selection/V7."
     }
   ]
 }

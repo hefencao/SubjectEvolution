@@ -5376,6 +5376,18 @@
         "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-ASSESSMENT"
       ],
       "next_p0": "REVIEW_JOINT_REPRODUCTION_THREE_ARM_STRUCTURAL_COMPOSITION_NULL_ATTRIBUTION_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-JOINT-STRUCTURAL-COMPOSITION-NULL-ATTRIBUTION",
+      "experiment_id": "REVIEW_JOINT_REPRODUCTION_THREE_ARM_STRUCTURAL_COMPOSITION_NULL_ATTRIBUTION_SOURCE_FIRST",
+      "status": "ATTRIBUTE_EXACT_NULL_TO_LOCAL_STRUCTURAL_ACCESS_STARVATION_REVIEW_EXISTING_MIXING_OWNER_NEXT",
+      "source_doc": "docs/迭代/v0.507_joint_reproduction_structural_composition_null_attribution_source-first审查.md",
+      "decision": "Accept the zero-step frozen-raw attribution: global SubjectVM structural diversity is present in every exposed world, while actual acting cohorts are almost always structurally homogeneous and no acting parent has an alive different-class entity inside the production 3x3 physical pairing neighborhood. Do not treat the exact-null D_SG as evidence for increasing mutation or adding a hidden-genotype mate selector. Next audit existing structural spatial autocorrelation, birth placement, paid movement scale/time and reproduction timing before any mechanism admission. Later cut byte-effectiveness is unrecoverable and does not justify formal rerun. Selection/V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-ASSESSMENT",
+        "EVID-SUBJECT-HEREDITY-JOINT-STRUCTURAL-COMPOSITION-NULL-ATTRIBUTION"
+      ],
+      "next_p0": "REVIEW_JOINT_REPRODUCTION_STRUCTURAL_CLASS_LOCAL_MIXING_AUTOCORRELATION_SOURCE_FIRST"
     }
   ]
 }

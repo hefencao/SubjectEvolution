@@ -319,9 +319,21 @@ Historical/nonfresh mechanical preflight 已证明：在 production joint transa
 
 因此 **SubjectVM two-parent structural composition 已有一个 mechanically clean、study-local、无需 shared-runtime seam 的 causal control**。这只准入下一独立 preregistration 设计，不构成科学效应。future `I/J/J-SH0` estimator可以把完整joint effect拆成 `D_full=J-I`、`D_SG=J-J_SH0` 与 `D_remaining=J_SH0-I`；但所有预注册source仍必须进入primary，no-exposure source按冻结dynamic-regime contract贡献0，hidden BODY/SubjectVM contrast仍只能observer-only。任何 BODY-specific cut、mate selector、ecology rescue或Selection/V7仍需独立准入。
 
+### 10.14 global standing diversity 与 locally accessible reproductive contrast 不是同一供给
+
+全局存在多个 heritable structural class，不能自动推出 two-parent reproduction 能在局部获得不同 class；反过来，first joint event 的 structural contrast 很低也不能自动推出 mutation/development 缺少 global diversity generation。长期诊断必须把至少五层分开：
+
+1. **global standing structural diversity**：world 中是否同时存在多个直接可遗传 structural class；
+2. **local physical access**：不同 class 是否实际进入 production pairing 所允许的物理邻域；
+3. **ordinary reproduction candidacy**：物理可达的不同 class 是否同时通过普通 fertility/resource/action eligibility；
+4. **role-neutral joint realization**：candidate-level contrast 是否在 capacity/order/hash-greedy matching 后真正成为 joint event；
+5. **hereditary consequence**：已实现的不同-class event 是否在后续 lifecycle/fitness endpoint 上产生可测影响。
+
+若第一层丰富而第二层贫乏，优先审查 spatial autocorrelation、birth placement、paid movement 的尺度/时序和 lifecycle mixing owner，而不是提高 mutation 或把 hidden genotype/lineage写进 mate selector。若第二层已有异类 access 而第三/四层消失，再审 reproduction timing/candidacy/matching；只有在 contrast 真正进入 treatment 后仍无 consequence，才有资格把问题下推到 recombination semantics 或 downstream propagation。任何 observer structural class 都不能未经独立 mechanism admission 变成 production selector。
+
 ## 11. 当前治理状态
 
-- Genome / developmental ownership：整体长期架构仍为 **ARCHITECTURE HYPOTHESIS / PARTIALLY IMPLEMENTED**；same-config fixed-locus two-parent recombination、sparse mixed-parent Birth ABI、即时 parentage/bounded ancestry，以及 0.277.0 default-off one-slot/two-acting-parent joint reproduction transaction owner均已完成 shared-runtime FULL。scientific activation 已确认 transaction expression，但 positive living descendant-ancestry effect 未资格化；source-first evidence同时确认 ordinary paid/evolvable movement已经提供 physical branch transport，因此 first-landmark low contrast不授权新增dispersal。mechanical preflight 已关闭 SubjectVM structural-composition cut 的 intervention-boundary 风险；当前开放的是把 `I/J/J-SH0`、all-source policy estimand 与独立 execution/assessment 冻结成 fresh preregistration。canonical production仍是 `independent-birth-v1`；active search、mutual targeted reproduction、mutation/locality/density/donor/preference/latent ownership仍各自独立，必须先 source-first admission；
+- Genome / developmental ownership：整体长期架构仍为 **ARCHITECTURE HYPOTHESIS / PARTIALLY IMPLEMENTED**；same-config fixed-locus two-parent recombination、sparse mixed-parent Birth ABI、即时 parentage/bounded ancestry 与 default-off one-slot/two-acting-parent joint transaction owner均已完成 shared-runtime substrate。full-transaction 与 SubjectVM structural-composition intervention owner已经分离；当前开放问题收敛为已有 global structural diversity 为什么很少进入 local reproductive access，以及 existing paid movement / birth placement / reproduction timing 对 structural spatial autocorrelation 的实际控制。canonical production仍为 independent single-parent；active search、mutual targeted reproduction、mutation/locality/density/donor/preference/latent ownership仍各自独立，必须先 source-first admission；
 - birth-time latent ownership：只进入长期 graph architecture 对齐，**尚未 mechanism-admitted**；
 - fully dynamic lifetime ownership：在 graph alignment 中保留完整长期设计，**当前明确不实现**；
 - Selection 的近期 scientific next action 只由 active machine state 与 fresh evidence 决定；本架构文件不能替代实验准入、结果或下一实验决策。

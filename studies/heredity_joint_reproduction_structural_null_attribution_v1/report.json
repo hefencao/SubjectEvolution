@@ -1,0 +1,1304 @@
+{
+  "schema": "subjectevolution-joint-reproduction-structural-null-attribution-v1",
+  "classification": "GLOBAL_STRUCTURAL_DIVERSITY_PRESENT_LOCAL_PAIRING_NEIGHBORHOOD_STRUCTURAL_CONTRAST_STARVED_LATER_CUT_BYTE_EFFECTIVENESS_UNIDENTIFIED",
+  "frozen_identity": {
+    "target_canonical_sha256": "6bb5a71dc4b93459e9dd8da21ad8fb791c486d991457a2f35102d6282fa37500",
+    "target_file_sha256": "9b8b74c7b54550a04c3d6e7791fa28c689a583232d5368ebd251af3c46758ff9",
+    "assessment_canonical_sha256": "b7dbece5bce566b7cf8e66b43feb7018263d1ecb2a15e84be54caa6343f97408",
+    "assessment_file_sha256": "bec4ed7724ecf00a4c93dcecfa6bbb78c0b4edd592c668d223fdec00486f7f42",
+    "artifact_manifest_canonical_sha256": "dd57eaa13ab40ef1486e3ba31bb85213da24690267f9a9a8f88f61c4ee8c309d",
+    "artifact_manifest_file_sha256": "f7cad88fd8a9bc431393d3dab47dacc108dec0dd923664ee369d9c7b51bd4e72"
+  },
+  "execution_boundary": {
+    "simulation_runs": 0,
+    "simulation_step_calls": 0,
+    "source_reruns": 0,
+    "formal_reassessment_performed": false,
+    "checkpoint_read_only": true,
+    "hidden_structural_state_observer_only": true
+  },
+  "surface": {
+    "structural_array_count": 38,
+    "structural_array_names": [
+      "node_expressed",
+      "node_region",
+      "node_operator_id",
+      "node_activation_period",
+      "node_activation_phase",
+      "node_bias",
+      "node_retention",
+      "node_input_port",
+      "node_input_gate",
+      "node_output_port",
+      "node_output_gate",
+      "node_modulation_gate",
+      "node_trace_port",
+      "node_trace_gate",
+      "node_signal_port",
+      "node_signal_gate",
+      "node_target_port",
+      "node_target_gate",
+      "node_prediction_port",
+      "node_prediction_gate",
+      "node_recall_port",
+      "node_recall_gate",
+      "node_feedback_port",
+      "node_feedback_gate",
+      "node_eligibility_gate",
+      "node_eligibility_temporal_mix",
+      "node_plasticity_flags",
+      "edge_expressed",
+      "edge_region",
+      "edge_source",
+      "edge_target",
+      "edge_forward_gate",
+      "edge_delay",
+      "edge_bandwidth",
+      "edge_phase_mask",
+      "edge_eligibility_gate",
+      "edge_eligibility_temporal_mix",
+      "plasticity_flags"
+    ],
+    "structural_elements_per_entity": 608,
+    "production_pairing_physical_neighborhood": "periodic Moore 3x3 cells",
+    "treatment_start_cells_rebuilt_from_checkpoint_current_xy_with_spatialindex_formula": true,
+    "last_cells_cache_used_for_treatment_start_geometry": false,
+    "physical_neighbor_audit_is_alive-access-lower-bound_not_final_reproduce_candidate_set": true
+  },
+  "summary": {
+    "exposed_source_count": 26,
+    "acting_parent_count": 54,
+    "global_structural_class_count_min": 17,
+    "global_structural_class_count_max": 24,
+    "sources_with_more_than_one_global_structural_class": 26,
+    "sources_with_acting_parent_structural_contrast": 1,
+    "sources_with_acting_parent_structural_homogeneity": 25,
+    "acting_parent_pair_comparison_count": 31,
+    "acting_parent_pairwise_differing_structural_elements_total": 460,
+    "sources_with_any_acting_parent_different_class_alive_physical_neighbor": 0,
+    "acting_parents_with_different_class_alive_physical_neighbor": 0,
+    "body_simple_two_parent_pair_differing_loci_min": 0,
+    "body_simple_two_parent_pair_differing_loci_max": 7,
+    "body_simple_two_parent_pairs_with_nonzero_difference": 23,
+    "body_simple_two_parent_pair_count": 25,
+    "fresh_formal_all_source_D_SG_exact_zero": true
+  },
+  "recoverability_boundary": {
+    "simple_two_parent_source_actual_pair_mapping_recoverable_from_cohort": true,
+    "multi_event_source_413119_actual_pair_mapping_recoverable_without_replay": false,
+    "later_followup_cut_pre_post_structural_byte_delta_persisted": false,
+    "later_followup_cut_byte_effectiveness_recoverable_from_frozen_artifacts": false,
+    "formal_rerun_or_replay_authorized": false
+  },
+  "interpretation": {
+    "global_structural_diversity_absent": false,
+    "treatment_start_local_structural_access_starved": true,
+    "mutation_increase_admitted_by_this_review": false,
+    "pairing_radius_or_hidden_genotype_selector_admitted_by_this_review": false,
+    "next_question": "Why existing paid movement and lifecycle placement leave structural classes strongly locally autocorrelated at ordinary reproduction co-opportunity."
+  },
+  "sources": [
+    {
+      "seed": 413101,
+      "tick": 474,
+      "alive_count": 63,
+      "global_structural_class_count": 20,
+      "acting_parent_entity_ids": [
+        33,
+        57
+      ],
+      "acting_parent_count": 2,
+      "acting_parent_structural_class_count": 1,
+      "acting_parent_pairwise": [
+        {
+          "a": 33,
+          "b": 57,
+          "structural_differing_elements": 0,
+          "body_genotype_differing_loci": 1,
+          "structural_differences_by_array": {}
+        }
+      ],
+      "acting_parent_physical_neighborhoods": [
+        {
+          "parent_entity_id": 33,
+          "same_structural_class_alive_physical_neighbor_count": 1,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        },
+        {
+          "parent_entity_id": 57,
+          "same_structural_class_alive_physical_neighbor_count": 2,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        }
+      ],
+      "landmark_cut_applied_count": 1,
+      "landmark_compatibility_carriers": [
+        57
+      ],
+      "actual_joint_pair_mapping_recoverable_without_replay": true
+    },
+    {
+      "seed": 413102,
+      "tick": 89,
+      "alive_count": 53,
+      "global_structural_class_count": 24,
+      "acting_parent_entity_ids": [
+        23,
+        32
+      ],
+      "acting_parent_count": 2,
+      "acting_parent_structural_class_count": 1,
+      "acting_parent_pairwise": [
+        {
+          "a": 23,
+          "b": 32,
+          "structural_differing_elements": 0,
+          "body_genotype_differing_loci": 2,
+          "structural_differences_by_array": {}
+        }
+      ],
+      "acting_parent_physical_neighborhoods": [
+        {
+          "parent_entity_id": 23,
+          "same_structural_class_alive_physical_neighbor_count": 1,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        },
+        {
+          "parent_entity_id": 32,
+          "same_structural_class_alive_physical_neighbor_count": 1,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        }
+      ],
+      "landmark_cut_applied_count": 1,
+      "landmark_compatibility_carriers": [
+        32
+      ],
+      "actual_joint_pair_mapping_recoverable_without_replay": true
+    },
+    {
+      "seed": 413103,
+      "tick": 64,
+      "alive_count": 45,
+      "global_structural_class_count": 24,
+      "acting_parent_entity_ids": [
+        17,
+        30
+      ],
+      "acting_parent_count": 2,
+      "acting_parent_structural_class_count": 1,
+      "acting_parent_pairwise": [
+        {
+          "a": 17,
+          "b": 30,
+          "structural_differing_elements": 0,
+          "body_genotype_differing_loci": 1,
+          "structural_differences_by_array": {}
+        }
+      ],
+      "acting_parent_physical_neighborhoods": [
+        {
+          "parent_entity_id": 17,
+          "same_structural_class_alive_physical_neighbor_count": 1,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        },
+        {
+          "parent_entity_id": 30,
+          "same_structural_class_alive_physical_neighbor_count": 1,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        }
+      ],
+      "landmark_cut_applied_count": 1,
+      "landmark_compatibility_carriers": [
+        30
+      ],
+      "actual_joint_pair_mapping_recoverable_without_replay": true
+    },
+    {
+      "seed": 413104,
+      "tick": 179,
+      "alive_count": 63,
+      "global_structural_class_count": 23,
+      "acting_parent_entity_ids": [
+        12,
+        52
+      ],
+      "acting_parent_count": 2,
+      "acting_parent_structural_class_count": 1,
+      "acting_parent_pairwise": [
+        {
+          "a": 12,
+          "b": 52,
+          "structural_differing_elements": 0,
+          "body_genotype_differing_loci": 2,
+          "structural_differences_by_array": {}
+        }
+      ],
+      "acting_parent_physical_neighborhoods": [
+        {
+          "parent_entity_id": 12,
+          "same_structural_class_alive_physical_neighbor_count": 3,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        },
+        {
+          "parent_entity_id": 52,
+          "same_structural_class_alive_physical_neighbor_count": 2,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        }
+      ],
+      "landmark_cut_applied_count": 1,
+      "landmark_compatibility_carriers": [
+        52
+      ],
+      "actual_joint_pair_mapping_recoverable_without_replay": true
+    },
+    {
+      "seed": 413106,
+      "tick": 111,
+      "alive_count": 63,
+      "global_structural_class_count": 23,
+      "acting_parent_entity_ids": [
+        16,
+        33
+      ],
+      "acting_parent_count": 2,
+      "acting_parent_structural_class_count": 1,
+      "acting_parent_pairwise": [
+        {
+          "a": 16,
+          "b": 33,
+          "structural_differing_elements": 0,
+          "body_genotype_differing_loci": 1,
+          "structural_differences_by_array": {}
+        }
+      ],
+      "acting_parent_physical_neighborhoods": [
+        {
+          "parent_entity_id": 16,
+          "same_structural_class_alive_physical_neighbor_count": 3,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        },
+        {
+          "parent_entity_id": 33,
+          "same_structural_class_alive_physical_neighbor_count": 3,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        }
+      ],
+      "landmark_cut_applied_count": 1,
+      "landmark_compatibility_carriers": [
+        16
+      ],
+      "actual_joint_pair_mapping_recoverable_without_replay": true
+    },
+    {
+      "seed": 413108,
+      "tick": 155,
+      "alive_count": 63,
+      "global_structural_class_count": 21,
+      "acting_parent_entity_ids": [
+        25,
+        57
+      ],
+      "acting_parent_count": 2,
+      "acting_parent_structural_class_count": 1,
+      "acting_parent_pairwise": [
+        {
+          "a": 25,
+          "b": 57,
+          "structural_differing_elements": 0,
+          "body_genotype_differing_loci": 3,
+          "structural_differences_by_array": {}
+        }
+      ],
+      "acting_parent_physical_neighborhoods": [
+        {
+          "parent_entity_id": 25,
+          "same_structural_class_alive_physical_neighbor_count": 7,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        },
+        {
+          "parent_entity_id": 57,
+          "same_structural_class_alive_physical_neighbor_count": 7,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        }
+      ],
+      "landmark_cut_applied_count": 1,
+      "landmark_compatibility_carriers": [
+        25
+      ],
+      "actual_joint_pair_mapping_recoverable_without_replay": true
+    },
+    {
+      "seed": 413109,
+      "tick": 607,
+      "alive_count": 63,
+      "global_structural_class_count": 20,
+      "acting_parent_entity_ids": [
+        53,
+        62
+      ],
+      "acting_parent_count": 2,
+      "acting_parent_structural_class_count": 1,
+      "acting_parent_pairwise": [
+        {
+          "a": 53,
+          "b": 62,
+          "structural_differing_elements": 0,
+          "body_genotype_differing_loci": 2,
+          "structural_differences_by_array": {}
+        }
+      ],
+      "acting_parent_physical_neighborhoods": [
+        {
+          "parent_entity_id": 53,
+          "same_structural_class_alive_physical_neighbor_count": 4,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        },
+        {
+          "parent_entity_id": 62,
+          "same_structural_class_alive_physical_neighbor_count": 4,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        }
+      ],
+      "landmark_cut_applied_count": 1,
+      "landmark_compatibility_carriers": [
+        53
+      ],
+      "actual_joint_pair_mapping_recoverable_without_replay": true
+    },
+    {
+      "seed": 413110,
+      "tick": 131,
+      "alive_count": 63,
+      "global_structural_class_count": 24,
+      "acting_parent_entity_ids": [
+        22,
+        37
+      ],
+      "acting_parent_count": 2,
+      "acting_parent_structural_class_count": 1,
+      "acting_parent_pairwise": [
+        {
+          "a": 22,
+          "b": 37,
+          "structural_differing_elements": 0,
+          "body_genotype_differing_loci": 2,
+          "structural_differences_by_array": {}
+        }
+      ],
+      "acting_parent_physical_neighborhoods": [
+        {
+          "parent_entity_id": 22,
+          "same_structural_class_alive_physical_neighbor_count": 3,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        },
+        {
+          "parent_entity_id": 37,
+          "same_structural_class_alive_physical_neighbor_count": 3,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        }
+      ],
+      "landmark_cut_applied_count": 1,
+      "landmark_compatibility_carriers": [
+        37
+      ],
+      "actual_joint_pair_mapping_recoverable_without_replay": true
+    },
+    {
+      "seed": 413111,
+      "tick": 269,
+      "alive_count": 63,
+      "global_structural_class_count": 20,
+      "acting_parent_entity_ids": [
+        38,
+        58
+      ],
+      "acting_parent_count": 2,
+      "acting_parent_structural_class_count": 1,
+      "acting_parent_pairwise": [
+        {
+          "a": 38,
+          "b": 58,
+          "structural_differing_elements": 0,
+          "body_genotype_differing_loci": 3,
+          "structural_differences_by_array": {}
+        }
+      ],
+      "acting_parent_physical_neighborhoods": [
+        {
+          "parent_entity_id": 38,
+          "same_structural_class_alive_physical_neighbor_count": 6,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        },
+        {
+          "parent_entity_id": 58,
+          "same_structural_class_alive_physical_neighbor_count": 2,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        }
+      ],
+      "landmark_cut_applied_count": 1,
+      "landmark_compatibility_carriers": [
+        38
+      ],
+      "actual_joint_pair_mapping_recoverable_without_replay": true
+    },
+    {
+      "seed": 413112,
+      "tick": 462,
+      "alive_count": 63,
+      "global_structural_class_count": 24,
+      "acting_parent_entity_ids": [
+        7,
+        56
+      ],
+      "acting_parent_count": 2,
+      "acting_parent_structural_class_count": 1,
+      "acting_parent_pairwise": [
+        {
+          "a": 7,
+          "b": 56,
+          "structural_differing_elements": 0,
+          "body_genotype_differing_loci": 2,
+          "structural_differences_by_array": {}
+        }
+      ],
+      "acting_parent_physical_neighborhoods": [
+        {
+          "parent_entity_id": 7,
+          "same_structural_class_alive_physical_neighbor_count": 1,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        },
+        {
+          "parent_entity_id": 56,
+          "same_structural_class_alive_physical_neighbor_count": 2,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        }
+      ],
+      "landmark_cut_applied_count": 1,
+      "landmark_compatibility_carriers": [
+        7
+      ],
+      "actual_joint_pair_mapping_recoverable_without_replay": true
+    },
+    {
+      "seed": 413113,
+      "tick": 195,
+      "alive_count": 63,
+      "global_structural_class_count": 22,
+      "acting_parent_entity_ids": [
+        23,
+        37
+      ],
+      "acting_parent_count": 2,
+      "acting_parent_structural_class_count": 1,
+      "acting_parent_pairwise": [
+        {
+          "a": 23,
+          "b": 37,
+          "structural_differing_elements": 0,
+          "body_genotype_differing_loci": 1,
+          "structural_differences_by_array": {}
+        }
+      ],
+      "acting_parent_physical_neighborhoods": [
+        {
+          "parent_entity_id": 23,
+          "same_structural_class_alive_physical_neighbor_count": 1,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        },
+        {
+          "parent_entity_id": 37,
+          "same_structural_class_alive_physical_neighbor_count": 1,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        }
+      ],
+      "landmark_cut_applied_count": 1,
+      "landmark_compatibility_carriers": [
+        23
+      ],
+      "actual_joint_pair_mapping_recoverable_without_replay": true
+    },
+    {
+      "seed": 413114,
+      "tick": 115,
+      "alive_count": 49,
+      "global_structural_class_count": 21,
+      "acting_parent_entity_ids": [
+        11,
+        36
+      ],
+      "acting_parent_count": 2,
+      "acting_parent_structural_class_count": 1,
+      "acting_parent_pairwise": [
+        {
+          "a": 11,
+          "b": 36,
+          "structural_differing_elements": 0,
+          "body_genotype_differing_loci": 1,
+          "structural_differences_by_array": {}
+        }
+      ],
+      "acting_parent_physical_neighborhoods": [
+        {
+          "parent_entity_id": 11,
+          "same_structural_class_alive_physical_neighbor_count": 2,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        },
+        {
+          "parent_entity_id": 36,
+          "same_structural_class_alive_physical_neighbor_count": 3,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        }
+      ],
+      "landmark_cut_applied_count": 1,
+      "landmark_compatibility_carriers": [
+        11
+      ],
+      "actual_joint_pair_mapping_recoverable_without_replay": true
+    },
+    {
+      "seed": 413115,
+      "tick": 412,
+      "alive_count": 63,
+      "global_structural_class_count": 19,
+      "acting_parent_entity_ids": [
+        41,
+        67
+      ],
+      "acting_parent_count": 2,
+      "acting_parent_structural_class_count": 1,
+      "acting_parent_pairwise": [
+        {
+          "a": 41,
+          "b": 67,
+          "structural_differing_elements": 0,
+          "body_genotype_differing_loci": 4,
+          "structural_differences_by_array": {}
+        }
+      ],
+      "acting_parent_physical_neighborhoods": [
+        {
+          "parent_entity_id": 41,
+          "same_structural_class_alive_physical_neighbor_count": 3,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        },
+        {
+          "parent_entity_id": 67,
+          "same_structural_class_alive_physical_neighbor_count": 2,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        }
+      ],
+      "landmark_cut_applied_count": 1,
+      "landmark_compatibility_carriers": [
+        41
+      ],
+      "actual_joint_pair_mapping_recoverable_without_replay": true
+    },
+    {
+      "seed": 413116,
+      "tick": 303,
+      "alive_count": 63,
+      "global_structural_class_count": 21,
+      "acting_parent_entity_ids": [
+        9,
+        59
+      ],
+      "acting_parent_count": 2,
+      "acting_parent_structural_class_count": 1,
+      "acting_parent_pairwise": [
+        {
+          "a": 9,
+          "b": 59,
+          "structural_differing_elements": 0,
+          "body_genotype_differing_loci": 5,
+          "structural_differences_by_array": {}
+        }
+      ],
+      "acting_parent_physical_neighborhoods": [
+        {
+          "parent_entity_id": 9,
+          "same_structural_class_alive_physical_neighbor_count": 1,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        },
+        {
+          "parent_entity_id": 59,
+          "same_structural_class_alive_physical_neighbor_count": 1,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        }
+      ],
+      "landmark_cut_applied_count": 1,
+      "landmark_compatibility_carriers": [
+        59
+      ],
+      "actual_joint_pair_mapping_recoverable_without_replay": true
+    },
+    {
+      "seed": 413117,
+      "tick": 68,
+      "alive_count": 41,
+      "global_structural_class_count": 24,
+      "acting_parent_entity_ids": [
+        1,
+        26
+      ],
+      "acting_parent_count": 2,
+      "acting_parent_structural_class_count": 1,
+      "acting_parent_pairwise": [
+        {
+          "a": 1,
+          "b": 26,
+          "structural_differing_elements": 0,
+          "body_genotype_differing_loci": 0,
+          "structural_differences_by_array": {}
+        }
+      ],
+      "acting_parent_physical_neighborhoods": [
+        {
+          "parent_entity_id": 1,
+          "same_structural_class_alive_physical_neighbor_count": 2,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        },
+        {
+          "parent_entity_id": 26,
+          "same_structural_class_alive_physical_neighbor_count": 2,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        }
+      ],
+      "landmark_cut_applied_count": 1,
+      "landmark_compatibility_carriers": [
+        1
+      ],
+      "actual_joint_pair_mapping_recoverable_without_replay": true
+    },
+    {
+      "seed": 413118,
+      "tick": 186,
+      "alive_count": 63,
+      "global_structural_class_count": 23,
+      "acting_parent_entity_ids": [
+        11,
+        38
+      ],
+      "acting_parent_count": 2,
+      "acting_parent_structural_class_count": 1,
+      "acting_parent_pairwise": [
+        {
+          "a": 11,
+          "b": 38,
+          "structural_differing_elements": 0,
+          "body_genotype_differing_loci": 3,
+          "structural_differences_by_array": {}
+        }
+      ],
+      "acting_parent_physical_neighborhoods": [
+        {
+          "parent_entity_id": 11,
+          "same_structural_class_alive_physical_neighbor_count": 6,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        },
+        {
+          "parent_entity_id": 38,
+          "same_structural_class_alive_physical_neighbor_count": 6,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        }
+      ],
+      "landmark_cut_applied_count": 1,
+      "landmark_compatibility_carriers": [
+        11
+      ],
+      "actual_joint_pair_mapping_recoverable_without_replay": true
+    },
+    {
+      "seed": 413119,
+      "tick": 296,
+      "alive_count": 62,
+      "global_structural_class_count": 20,
+      "acting_parent_entity_ids": [
+        12,
+        27,
+        55,
+        67
+      ],
+      "acting_parent_count": 4,
+      "acting_parent_structural_class_count": 2,
+      "acting_parent_pairwise": [
+        {
+          "a": 12,
+          "b": 27,
+          "structural_differing_elements": 115,
+          "body_genotype_differing_loci": 136,
+          "structural_differences_by_array": {
+            "node_expressed": 9,
+            "node_activation_period": 7,
+            "node_activation_phase": 9,
+            "node_bias": 11,
+            "node_input_port": 8,
+            "node_input_gate": 8,
+            "node_output_port": 5,
+            "node_output_gate": 5,
+            "node_modulation_gate": 4,
+            "node_trace_port": 7,
+            "node_trace_gate": 7,
+            "node_recall_port": 1,
+            "node_recall_gate": 1,
+            "node_feedback_port": 2,
+            "node_feedback_gate": 2,
+            "node_eligibility_gate": 2,
+            "node_plasticity_flags": 2,
+            "edge_expressed": 2,
+            "edge_source": 3,
+            "edge_target": 3,
+            "edge_forward_gate": 3,
+            "edge_delay": 3,
+            "edge_bandwidth": 3,
+            "edge_phase_mask": 2,
+            "edge_eligibility_gate": 3,
+            "plasticity_flags": 3
+          }
+        },
+        {
+          "a": 12,
+          "b": 55,
+          "structural_differing_elements": 0,
+          "body_genotype_differing_loci": 1,
+          "structural_differences_by_array": {}
+        },
+        {
+          "a": 12,
+          "b": 67,
+          "structural_differing_elements": 115,
+          "body_genotype_differing_loci": 136,
+          "structural_differences_by_array": {
+            "node_expressed": 9,
+            "node_activation_period": 7,
+            "node_activation_phase": 9,
+            "node_bias": 11,
+            "node_input_port": 8,
+            "node_input_gate": 8,
+            "node_output_port": 5,
+            "node_output_gate": 5,
+            "node_modulation_gate": 4,
+            "node_trace_port": 7,
+            "node_trace_gate": 7,
+            "node_recall_port": 1,
+            "node_recall_gate": 1,
+            "node_feedback_port": 2,
+            "node_feedback_gate": 2,
+            "node_eligibility_gate": 2,
+            "node_plasticity_flags": 2,
+            "edge_expressed": 2,
+            "edge_source": 3,
+            "edge_target": 3,
+            "edge_forward_gate": 3,
+            "edge_delay": 3,
+            "edge_bandwidth": 3,
+            "edge_phase_mask": 2,
+            "edge_eligibility_gate": 3,
+            "plasticity_flags": 3
+          }
+        },
+        {
+          "a": 27,
+          "b": 55,
+          "structural_differing_elements": 115,
+          "body_genotype_differing_loci": 136,
+          "structural_differences_by_array": {
+            "node_expressed": 9,
+            "node_activation_period": 7,
+            "node_activation_phase": 9,
+            "node_bias": 11,
+            "node_input_port": 8,
+            "node_input_gate": 8,
+            "node_output_port": 5,
+            "node_output_gate": 5,
+            "node_modulation_gate": 4,
+            "node_trace_port": 7,
+            "node_trace_gate": 7,
+            "node_recall_port": 1,
+            "node_recall_gate": 1,
+            "node_feedback_port": 2,
+            "node_feedback_gate": 2,
+            "node_eligibility_gate": 2,
+            "node_plasticity_flags": 2,
+            "edge_expressed": 2,
+            "edge_source": 3,
+            "edge_target": 3,
+            "edge_forward_gate": 3,
+            "edge_delay": 3,
+            "edge_bandwidth": 3,
+            "edge_phase_mask": 2,
+            "edge_eligibility_gate": 3,
+            "plasticity_flags": 3
+          }
+        },
+        {
+          "a": 27,
+          "b": 67,
+          "structural_differing_elements": 0,
+          "body_genotype_differing_loci": 2,
+          "structural_differences_by_array": {}
+        },
+        {
+          "a": 55,
+          "b": 67,
+          "structural_differing_elements": 115,
+          "body_genotype_differing_loci": 136,
+          "structural_differences_by_array": {
+            "node_expressed": 9,
+            "node_activation_period": 7,
+            "node_activation_phase": 9,
+            "node_bias": 11,
+            "node_input_port": 8,
+            "node_input_gate": 8,
+            "node_output_port": 5,
+            "node_output_gate": 5,
+            "node_modulation_gate": 4,
+            "node_trace_port": 7,
+            "node_trace_gate": 7,
+            "node_recall_port": 1,
+            "node_recall_gate": 1,
+            "node_feedback_port": 2,
+            "node_feedback_gate": 2,
+            "node_eligibility_gate": 2,
+            "node_plasticity_flags": 2,
+            "edge_expressed": 2,
+            "edge_source": 3,
+            "edge_target": 3,
+            "edge_forward_gate": 3,
+            "edge_delay": 3,
+            "edge_bandwidth": 3,
+            "edge_phase_mask": 2,
+            "edge_eligibility_gate": 3,
+            "plasticity_flags": 3
+          }
+        }
+      ],
+      "acting_parent_physical_neighborhoods": [
+        {
+          "parent_entity_id": 12,
+          "same_structural_class_alive_physical_neighbor_count": 1,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        },
+        {
+          "parent_entity_id": 27,
+          "same_structural_class_alive_physical_neighbor_count": 1,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        },
+        {
+          "parent_entity_id": 55,
+          "same_structural_class_alive_physical_neighbor_count": 1,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        },
+        {
+          "parent_entity_id": 67,
+          "same_structural_class_alive_physical_neighbor_count": 1,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        }
+      ],
+      "landmark_cut_applied_count": 2,
+      "landmark_compatibility_carriers": [
+        12,
+        67
+      ],
+      "actual_joint_pair_mapping_recoverable_without_replay": false
+    },
+    {
+      "seed": 413121,
+      "tick": 156,
+      "alive_count": 63,
+      "global_structural_class_count": 21,
+      "acting_parent_entity_ids": [
+        10,
+        36
+      ],
+      "acting_parent_count": 2,
+      "acting_parent_structural_class_count": 1,
+      "acting_parent_pairwise": [
+        {
+          "a": 10,
+          "b": 36,
+          "structural_differing_elements": 0,
+          "body_genotype_differing_loci": 2,
+          "structural_differences_by_array": {}
+        }
+      ],
+      "acting_parent_physical_neighborhoods": [
+        {
+          "parent_entity_id": 10,
+          "same_structural_class_alive_physical_neighbor_count": 2,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        },
+        {
+          "parent_entity_id": 36,
+          "same_structural_class_alive_physical_neighbor_count": 2,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        }
+      ],
+      "landmark_cut_applied_count": 1,
+      "landmark_compatibility_carriers": [
+        10
+      ],
+      "actual_joint_pair_mapping_recoverable_without_replay": true
+    },
+    {
+      "seed": 413123,
+      "tick": 55,
+      "alive_count": 36,
+      "global_structural_class_count": 24,
+      "acting_parent_entity_ids": [
+        10,
+        27
+      ],
+      "acting_parent_count": 2,
+      "acting_parent_structural_class_count": 1,
+      "acting_parent_pairwise": [
+        {
+          "a": 10,
+          "b": 27,
+          "structural_differing_elements": 0,
+          "body_genotype_differing_loci": 2,
+          "structural_differences_by_array": {}
+        }
+      ],
+      "acting_parent_physical_neighborhoods": [
+        {
+          "parent_entity_id": 10,
+          "same_structural_class_alive_physical_neighbor_count": 2,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        },
+        {
+          "parent_entity_id": 27,
+          "same_structural_class_alive_physical_neighbor_count": 2,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        }
+      ],
+      "landmark_cut_applied_count": 1,
+      "landmark_compatibility_carriers": [
+        27
+      ],
+      "actual_joint_pair_mapping_recoverable_without_replay": true
+    },
+    {
+      "seed": 413124,
+      "tick": 1010,
+      "alive_count": 63,
+      "global_structural_class_count": 17,
+      "acting_parent_entity_ids": [
+        68,
+        73
+      ],
+      "acting_parent_count": 2,
+      "acting_parent_structural_class_count": 1,
+      "acting_parent_pairwise": [
+        {
+          "a": 68,
+          "b": 73,
+          "structural_differing_elements": 0,
+          "body_genotype_differing_loci": 1,
+          "structural_differences_by_array": {}
+        }
+      ],
+      "acting_parent_physical_neighborhoods": [
+        {
+          "parent_entity_id": 68,
+          "same_structural_class_alive_physical_neighbor_count": 1,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        },
+        {
+          "parent_entity_id": 73,
+          "same_structural_class_alive_physical_neighbor_count": 1,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        }
+      ],
+      "landmark_cut_applied_count": 1,
+      "landmark_compatibility_carriers": [
+        73
+      ],
+      "actual_joint_pair_mapping_recoverable_without_replay": true
+    },
+    {
+      "seed": 413125,
+      "tick": 157,
+      "alive_count": 63,
+      "global_structural_class_count": 23,
+      "acting_parent_entity_ids": [
+        17,
+        41
+      ],
+      "acting_parent_count": 2,
+      "acting_parent_structural_class_count": 1,
+      "acting_parent_pairwise": [
+        {
+          "a": 17,
+          "b": 41,
+          "structural_differing_elements": 0,
+          "body_genotype_differing_loci": 1,
+          "structural_differences_by_array": {}
+        }
+      ],
+      "acting_parent_physical_neighborhoods": [
+        {
+          "parent_entity_id": 17,
+          "same_structural_class_alive_physical_neighbor_count": 1,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        },
+        {
+          "parent_entity_id": 41,
+          "same_structural_class_alive_physical_neighbor_count": 1,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        }
+      ],
+      "landmark_cut_applied_count": 1,
+      "landmark_compatibility_carriers": [
+        41
+      ],
+      "actual_joint_pair_mapping_recoverable_without_replay": true
+    },
+    {
+      "seed": 413126,
+      "tick": 114,
+      "alive_count": 53,
+      "global_structural_class_count": 23,
+      "acting_parent_entity_ids": [
+        39,
+        45
+      ],
+      "acting_parent_count": 2,
+      "acting_parent_structural_class_count": 1,
+      "acting_parent_pairwise": [
+        {
+          "a": 39,
+          "b": 45,
+          "structural_differing_elements": 0,
+          "body_genotype_differing_loci": 5,
+          "structural_differences_by_array": {}
+        }
+      ],
+      "acting_parent_physical_neighborhoods": [
+        {
+          "parent_entity_id": 39,
+          "same_structural_class_alive_physical_neighbor_count": 3,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        },
+        {
+          "parent_entity_id": 45,
+          "same_structural_class_alive_physical_neighbor_count": 3,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        }
+      ],
+      "landmark_cut_applied_count": 1,
+      "landmark_compatibility_carriers": [
+        45
+      ],
+      "actual_joint_pair_mapping_recoverable_without_replay": true
+    },
+    {
+      "seed": 413127,
+      "tick": 533,
+      "alive_count": 63,
+      "global_structural_class_count": 20,
+      "acting_parent_entity_ids": [
+        41,
+        62
+      ],
+      "acting_parent_count": 2,
+      "acting_parent_structural_class_count": 1,
+      "acting_parent_pairwise": [
+        {
+          "a": 41,
+          "b": 62,
+          "structural_differing_elements": 0,
+          "body_genotype_differing_loci": 3,
+          "structural_differences_by_array": {}
+        }
+      ],
+      "acting_parent_physical_neighborhoods": [
+        {
+          "parent_entity_id": 41,
+          "same_structural_class_alive_physical_neighbor_count": 1,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        },
+        {
+          "parent_entity_id": 62,
+          "same_structural_class_alive_physical_neighbor_count": 1,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        }
+      ],
+      "landmark_cut_applied_count": 1,
+      "landmark_compatibility_carriers": [
+        62
+      ],
+      "actual_joint_pair_mapping_recoverable_without_replay": true
+    },
+    {
+      "seed": 413130,
+      "tick": 260,
+      "alive_count": 63,
+      "global_structural_class_count": 23,
+      "acting_parent_entity_ids": [
+        6,
+        40
+      ],
+      "acting_parent_count": 2,
+      "acting_parent_structural_class_count": 1,
+      "acting_parent_pairwise": [
+        {
+          "a": 6,
+          "b": 40,
+          "structural_differing_elements": 0,
+          "body_genotype_differing_loci": 3,
+          "structural_differences_by_array": {}
+        }
+      ],
+      "acting_parent_physical_neighborhoods": [
+        {
+          "parent_entity_id": 6,
+          "same_structural_class_alive_physical_neighbor_count": 3,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        },
+        {
+          "parent_entity_id": 40,
+          "same_structural_class_alive_physical_neighbor_count": 3,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        }
+      ],
+      "landmark_cut_applied_count": 1,
+      "landmark_compatibility_carriers": [
+        40
+      ],
+      "actual_joint_pair_mapping_recoverable_without_replay": true
+    },
+    {
+      "seed": 413131,
+      "tick": 281,
+      "alive_count": 63,
+      "global_structural_class_count": 22,
+      "acting_parent_entity_ids": [
+        46,
+        62
+      ],
+      "acting_parent_count": 2,
+      "acting_parent_structural_class_count": 1,
+      "acting_parent_pairwise": [
+        {
+          "a": 46,
+          "b": 62,
+          "structural_differing_elements": 0,
+          "body_genotype_differing_loci": 7,
+          "structural_differences_by_array": {}
+        }
+      ],
+      "acting_parent_physical_neighborhoods": [
+        {
+          "parent_entity_id": 46,
+          "same_structural_class_alive_physical_neighbor_count": 5,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        },
+        {
+          "parent_entity_id": 62,
+          "same_structural_class_alive_physical_neighbor_count": 3,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        }
+      ],
+      "landmark_cut_applied_count": 1,
+      "landmark_compatibility_carriers": [
+        46
+      ],
+      "actual_joint_pair_mapping_recoverable_without_replay": true
+    },
+    {
+      "seed": 413132,
+      "tick": 91,
+      "alive_count": 58,
+      "global_structural_class_count": 24,
+      "acting_parent_entity_ids": [
+        3,
+        39
+      ],
+      "acting_parent_count": 2,
+      "acting_parent_structural_class_count": 1,
+      "acting_parent_pairwise": [
+        {
+          "a": 3,
+          "b": 39,
+          "structural_differing_elements": 0,
+          "body_genotype_differing_loci": 0,
+          "structural_differences_by_array": {}
+        }
+      ],
+      "acting_parent_physical_neighborhoods": [
+        {
+          "parent_entity_id": 3,
+          "same_structural_class_alive_physical_neighbor_count": 1,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        },
+        {
+          "parent_entity_id": 39,
+          "same_structural_class_alive_physical_neighbor_count": 1,
+          "different_structural_class_alive_physical_neighbor_count": 0,
+          "different_structural_class_alive_physical_neighbor_entity_ids": []
+        }
+      ],
+      "landmark_cut_applied_count": 1,
+      "landmark_compatibility_carriers": [
+        3
+      ],
+      "actual_joint_pair_mapping_recoverable_without_replay": true
+    }
+  ],
+  "next_component": "REVIEW_JOINT_REPRODUCTION_STRUCTURAL_CLASS_LOCAL_MIXING_AUTOCORRELATION_SOURCE_FIRST",
+  "selection_qualification": false,
+  "V7_authorized": false,
+  "report_canonical_sha256": "0afa1119143d146fe8e2b4f8bd0532e5e91e004f198108780454dbae636a7816"
+}
