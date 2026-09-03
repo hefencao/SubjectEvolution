@@ -15480,6 +15480,48 @@
       "claim_boundary": "Engineering repair evidence only. One test-owned Simulation.step validates the target-bearing world-displacement seam and mandatory bounded FULL validates the final shared-runtime source/test tree. This does not establish natural target supply, contact persistence, heterotypic contact, reproduction/fitness effects, mate search, Selection or V7.",
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/validation",
       "report_sha256": "4f6336b20ad8b41eddb6ae2734bf635fcf7f2201cd467b0d8cce3e784f8dc7d9"
+    },
+    {
+      "id": "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ACTIVATION-ESTIMAND-V2-REVIEW",
+      "experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_V2_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_ACTIVATION_ESTIMAND_REVIEW",
+      "status": "NATURAL_STEERING_SUPPLY_OBSERVABLE_SAME_ENABLED_BEARING_EXPRESSION_CUT_PREFLIGHT_ADMITTED_NO_SHARED_OBSERVER_ENGINEERING_NO_SCIENCE_EXECUTION",
+      "source_doc": "docs/迭代/v0.527_current-observed_entity_targeted_move_social_activation_estimand_v2_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "fee30afd60527ea723b7d33cb0dfd470f84829494fbfd01e99488bc05f8c7139",
+        "review_file_sha256": "5dbd0c535b1970e2fd4253ab9e39e0b58703b37b0a1b4ea6bf1d45c905caa6ba",
+        "contract_tests_passed": 7,
+        "repair_commit": "a90d375db9513e1cb4469f93ac31e809f1e5c951",
+        "engineering_version": "0.280.0",
+        "natural_request_definition": "candidate_route && sampled MOVE_SOCIAL && target_entity_id!=0",
+        "same_tick_current_detection_required": true,
+        "hidden_structure_genotype_lineage_fitness_input": false,
+        "known_correct_mate_target_input": false,
+        "shared_runtime_observer_change_required": false,
+        "reproduction_joint_pair_identity_observable": true,
+        "natural_supply_frequency_measured": false,
+        "selected_design": "SAME_ENABLED_CONFIG_BEARING_ONLY_EXPRESSION_CUT_COMMON_PREHISTORY",
+        "prospective_anchor": "first natural would-be applied row with production target bearing different from ordinary pre-mediation direction",
+        "anchor_uses_structural_or_future_outcome": false,
+        "fresh_panel_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BEARING_EXPRESSION_CUT_COMMON_PREHISTORY"
+      },
+      "artifacts": [
+        "docs/迭代/v0.527_current-observed_entity_targeted_move_social_activation_estimand_v2_source-first审查.md",
+        "studies/cognition_entity_targeted_movement_activation_estimand_review_v2/README.md",
+        "studies/cognition_entity_targeted_movement_activation_estimand_review_v2/run_review.py",
+        "studies/cognition_entity_targeted_movement_activation_estimand_review_v2/review.json",
+        "studies/cognition_entity_targeted_movement_activation_estimand_review_v2/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-INTENT-PROPAGATION-REPAIR"
+      ],
+      "claim_boundary": "Zero-Simulation design evidence only. Existing observer surfaces are sufficient and only a study-local bearing-expression-cut/common-prehistory mechanical preflight is admitted. It does not measure natural supply, execute a panel, select structural/mate targets, change parameters, prove contact/reproduction/fitness effects, or qualify Selection/V7."
     }
   ]
 }

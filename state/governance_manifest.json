@@ -68,16 +68,16 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "REPAIR_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_INTENT_PROPAGATION_ENGINEERING",
-    "status": "COMPLETE_INTENT_PROPAGATION_REPAIR_FULL_VALIDATED",
-    "purpose": "Own the FULL-validated 0.280.0 intent-propagation repair that makes mediator-modified current-observed entity-targeted MOVE_SOCIAL bearing reach the actual world movement path.",
-    "next_p0": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_V2_SOURCE_FIRST"
+    "id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_V2_SOURCE_FIRST",
+    "status": "COMPLETE_ZERO_SIMULATION_BEARING_EXPRESSION_CUT_PREFLIGHT_ADMITTED_NO_SCIENCE",
+    "purpose": "Own the repaired entity-targeted movement V2 source-first activation/observer design and route only to a study-local bearing-expression-cut/common-prehistory mechanical preflight.",
+    "next_p0": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BEARING_EXPRESSION_CUT_COMMON_PREHISTORY"
   },
-  "active_experiment_id": "REPAIR_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_INTENT_PROPAGATION_ENGINEERING",
+  "active_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_V2_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_V2_SOURCE_FIRST"
+    "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BEARING_EXPRESSION_CUT_COMMON_PREHISTORY"
   ],
-  "active_iteration_source": "docs/迭代/v0.526_current-observed_entity_targeted_move_social_intent-propagation工程修复.md",
+  "active_iteration_source": "docs/迭代/v0.527_current-observed_entity_targeted_move_social_activation_estimand_v2_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0"
   ],

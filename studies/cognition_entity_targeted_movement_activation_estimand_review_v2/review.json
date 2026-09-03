@@ -1,0 +1,157 @@
+{
+  "schema": "subjectevolution-current-observed-entity-targeted-movement-activation-estimand-review-v2",
+  "classification": "NATURAL_STEERING_SUPPLY_OBSERVABLE_SAME_ENABLED_BEARING_EXPRESSION_CUT_PREFLIGHT_ADMITTED_NO_SHARED_OBSERVER_ENGINEERING_NO_SCIENCE_EXECUTION",
+  "execution_boundary": {
+    "simulation_runs": 0,
+    "simulation_step_calls": 0,
+    "fresh_scientific_runs": 0,
+    "fresh_seed_reads": 0,
+    "shared_runtime_changes": 0,
+    "parameter_changes": 0,
+    "selection_qualification": false,
+    "V7_authorized": false
+  },
+  "repair_identity": {
+    "accepted_commit": "a90d375db9513e1cb4469f93ac31e809f1e5c951",
+    "engineering_version": "0.280.0",
+    "full_source_test_fingerprint": "ce300314cd6e8590417bd235e3383fe4a38818849391c069055a6b87963eb99d",
+    "full_report_sha256": "4f6336b20ad8b41eddb6ae2734bf635fcf7f2201cd467b0d8cce3e784f8dc7d9",
+    "world_displacement_integration_repaired": true
+  },
+  "natural_activation_supply": {
+    "candidate_source": "ordinary Subject Graph emitted action candidate with stable entity reference",
+    "request_definition": "candidate_route && sampled_action==MOVE_SOCIAL && target_entity_id!=0",
+    "candidate_action_must_equal_ordinary_sampled_action": true,
+    "same_tick_current_detection": "exact target_entity_id membership in last_information.partner_entity_id under partner_mask",
+    "live_identity_gate": "materialized target row identity/alive/self checks from production mediator",
+    "hidden_structure_genotype_lineage_fitness_used": false,
+    "known_correct_mate_or_heterotypic_target_used": false,
+    "supply_frequency_known": false,
+    "supply_frequency_requires_future_prospective_fixed_window": true
+  },
+  "observer_surface": {
+    "shared_runtime_observer_change_required": false,
+    "candidate_and_target": "last_intents.candidate_route/action/target_entity_id plus pre-mediation study-local copy",
+    "ordinary_sampled_action": "last_policy_decision.action and pre-mediation intent action",
+    "current_detection": "last_information.partner_entity_id + partner_mask",
+    "steering_resolution": "last_resolutions plus production mediator plan recorded by study-local cut/observer",
+    "physical_steering": "mediated last_intents.direction_x/y and entity pre/post positions",
+    "contact_persistence": "stable owner-target pair tracked across ticks using detected identity and periodic one-cell physical locality",
+    "heterotypic_contact": "observer-only SubjectVM structural signature; never supplied to target selection or anchor",
+    "reproduction_eligibility": "pre-step energy/fertility/genotype evaluated with production reproduction_energy_requirement",
+    "reproduction_proposal_and_acceptance": "last_intents REPRODUCE + last_resolutions.success",
+    "joint_realization": "last_birth_allocation.requests.joint_participation exact stable parent entity IDs",
+    "cross_structural_joint_realization": "observer-only structural signature join on exact joint parent IDs"
+  },
+  "design_matrix": [
+    {
+      "id": "A_TICK0_ENABLED_VS_DISABLED_MEDIATOR",
+      "decision": "REJECT",
+      "reason": "Branches can diverge before a natural target-bearing request and disabled mode also changes invalid-target/no-fallback semantics; no exact common prehistory."
+    },
+    {
+      "id": "B_SAME_ENABLED_CONFIG_DISABLE_ENTIRE_MEDIATOR_IN_CONTROL",
+      "decision": "REJECT",
+      "reason": "Removing the whole mediator changes current-observation validation, INVALID_TARGET resolution and accounting rather than isolating physical target-bearing steering."
+    },
+    {
+      "id": "C_SAME_ENABLED_CONFIG_BEARING_EXPRESSION_CUT",
+      "decision": "ADMIT_MECHANICAL_PREFLIGHT_ONLY",
+      "reason": "Both arms retain the same enabled config and production candidate/action/current-detection/live-target validation. Control preserves production resolutions and would-be plan but restores only valid/applied movement direction to the ordinary pre-mediation MOVE_SOCIAL direction."
+    },
+    {
+      "id": "D_STRUCTURAL_CLASS_OR_MATE_DIRECTED_TARGET_FIXTURE_AS_SCIENCE",
+      "decision": "REJECT_ORACLE",
+      "reason": "Would inject the observer answer into the subject target and invalidate the emergence/contact question."
+    },
+    {
+      "id": "E_DISTANCE_COST_RADIUS_DENSITY_OR_REPRODUCTION_RESCUE",
+      "decision": "REJECT_PARAMETER_RESCUE",
+      "reason": "No current evidence identifies a better parameter value; the review isolates activation and contact conversion only."
+    }
+  ],
+  "selected_common_prehistory_contract": {
+    "config": "same enabled current-observed-entity-targeted-move-social-v1 config in source, treatment and control",
+    "common_prehistory": "run with study-local bearing-expression cut active",
+    "rolling_checkpoint": "save tick-start full checkpoint before each prospective scout step",
+    "anchor": "first tick with at least one natural would-be applied valid target whose production target-bearing direction differs from ordinary pre-mediation direction",
+    "anchor_uses_structural_class_or_future_outcome": false,
+    "treatment": "restore same tick-start checkpoint and run production mediator with target-bearing direction",
+    "control": "restore same tick-start checkpoint and run bearing-expression cut",
+    "same_enabled_config": true,
+    "branch_prestate_semantic_exact_required": true,
+    "no_seed_replacement_or_window_extension_after_result": true
+  },
+  "bearing_expression_cut_contract": {
+    "location": "study-local context manager intercepting the production pure mediator used by the Simulation wrapper",
+    "delegate_to_production_mediator_first": true,
+    "preserve_requested_current_observed_valid_applied_plan": true,
+    "preserve_invalid_target_resolution": true,
+    "preserve_alternate_or_group_fallback": false,
+    "cut_only": "for valid/applied rows restore direction_x/y to the exact pre-mediation ordinary MOVE_SOCIAL direction",
+    "rng_calls_added": 0,
+    "target_selection_changed": false,
+    "action_sampling_changed": false,
+    "current_detection_changed": false,
+    "movement_cost_owner_changed": false,
+    "control_stats_applied_semantics": "production would-be-applied accounting only; physical steering expression must be reported separately by cut audit"
+  },
+  "prospective_estimand_layers": {
+    "support": [
+      "sources with at least one steering-effective natural anchor in the frozen search window",
+      "requested/current-observed/valid/would-be-applied/steering-changed counts"
+    ],
+    "proximal_mechanism": [
+      "same stable targeted-pair detected-contact persistence at fixed follow-up lags",
+      "same stable targeted-pair periodic one-cell physical-contact persistence"
+    ],
+    "heterotypic_mechanism_secondary": [
+      "population different-structural-class one-cell neighbor fraction",
+      "targeted-pair observer-only different-structural-class strata",
+      "heterotypic local edge count/fraction without using class for treatment or anchor"
+    ],
+    "reproduction_downstream_secondary": [
+      "reproduction eligibility/proposal/accepted-intent by stable entity",
+      "target-pair co-candidacy where observable",
+      "two-parent joint realization and cross-structural joint realization by exact allocation parent IDs"
+    ],
+    "rule": "A proximal contact-persistence effect cannot be substituted for heterotypic/reproduction benefit; all layers remain separate."
+  },
+  "mechanical_preflight_requirements": [
+    "study-local cut is default external to production and makes zero shared-runtime/config changes",
+    "cut delegates to production mediator and preserves plan/resolution arrays exactly while restoring only valid/applied directions",
+    "invalid/dead/remapped/self/not-current targets remain INVALID_TARGET in treatment and control",
+    "cut adds no random draw and does not change candidate/action/target/current-detection facts",
+    "same-enabled duplicate checkpoint restore and branch prestate are semantically exact",
+    "mechanical fixture proves ordinary direction and target bearing differ; treatment follows target bearing and control follows ordinary direction",
+    "movement energy/cost accounting remains exact across branches at landmark",
+    "landmark pre-movement intents/resolutions and reproduction allocation remain exact except admitted direction expression",
+    "study-local observer reconstructs targeted-pair contact and exact joint parent IDs without target correctness input",
+    "CPU common-host seam is tested; no separate GPU algorithm or global target search is introduced"
+  ],
+  "unresolved_after_review": [
+    "Natural steering-effective supply frequency is not measured in this zero-Simulation review.",
+    "No search-window length, seed family, follow-up horizon, primary threshold or effect gate is chosen here.",
+    "Whether generic contact persistence increases heterotypic contact or reproduction remains a future causal question."
+  ],
+  "next_p0": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BEARING_EXPRESSION_CUT_COMMON_PREHISTORY",
+  "claim_boundary": "Zero-Simulation source-first design review only. It identifies existing observer sufficiency and admits only a study-local bearing-expression-cut/common-prehistory mechanical preflight; it does not execute science, quantify natural supply, freeze seeds/horizon/gates, prove contact/reproduction/fitness effects, or qualify Selection/V7.",
+  "source_contract": {
+    "src/se/intents.py": "8db61890cac3f04c37b835cb79569d7a3480a54c416aca398461929121dbfdfc",
+    "src/se/policy.py": "18044dd34f8433a16474557578929eaf17e8865f867d6e2b5c07d36f77e71b8c",
+    "src/se/runtime/entity_targeted_movement.py": "812ea7867c3cefb2b93cc1a83f0493f82191fea65ab3987a78375cd896fca834",
+    "src/se/runtime/sim.py": "89618d6a44b26d7ebafbce3710fb37bf40eb802e047ded2d6d52d6045b28e626",
+    "src/se/runtime/state.py": "a7cd5322e5ee85298ac036008e3cad7ff9719c97247273639cf230f728387e59",
+    "src/se/runtime/reproduction.py": "34f69982ed0fba347e2b4a8b4d9c9bd34ff0915daa72429cee632ff6b539d16e",
+    "src/se/runtime/reproduction_transaction.py": "5b6321db9946c22b3aebc520d4d9ae5c2b5ecb3de6ceadc6054b16222012e464",
+    "src/se/runtime/birth_runtime.py": "759f9a4db252745dcbd7a7ee029ca6aaaf25ed6d935a55bfd1bfc978cad01954",
+    "src/se/evolution/lifecycle.py": "850ade206cb2e3b86e858a854cbf897601cf72fb63965d7288dc233a2dc65573",
+    "src/se/runtime/checkpointing.py": "6eed08141463c7bc451fe41f0aca126b75049152a06461e4e4b526327f07f72b",
+    "docs/迭代/v0.525_current-observed_entity_targeted_move_social_activation_estimand_source-first审查.md": "065ef1210bebf648318a89e13dad24e7140a74e72395f7a5a69ee1314c3f0150",
+    "docs/迭代/v0.526_current-observed_entity_targeted_move_social_intent-propagation工程修复.md": "5cbec9c2bee90e7700eefdaae7d2b5728801188a7edd3d9e271babb62d3bb4ba",
+    "studies/heredity_natal_dispersal_expression_cut_common_prehistory_preflight_v1/cut.py": "0a6d61e24019a8948cc003c85ecc8c548269668e529abb4f60ca6b5ab7e689df",
+    "studies/heredity_natal_dispersal_common_prehistory_causal_panel_v1/observer.py": "65e716db583d1445d0e30b9a5437dac6d518ccbd8114849c94f6ca631e34169c",
+    "studies/heredity_natal_dispersal_common_prehistory_causal_panel_v1/preexec_integration.py": "6bbde122fa118b5019aae4b814bccfd1812292bc21032d864a02873b8bb8c42f"
+  },
+  "review_canonical_sha256": "fee30afd60527ea723b7d33cb0dfd470f84829494fbfd01e99488bc05f8c7139"
+}
