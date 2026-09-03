@@ -5256,6 +5256,18 @@
         "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-ANCESTRY-ENDPOINT-SCOPE-REVIEW"
       ],
       "next_p0": "PREREGISTER_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V3"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V3",
+      "status": "ACCEPT_IMMUTABLE_FRESH_412XXX_ENDPOINT_SCOPE_REPAIRED_PREREGISTRATION_EXECUTION_ONLY_NEXT",
+      "source_doc": "docs/迭代/v0.498_repaired_fresh_joint_reproduction_descendant_ancestry_fitness_v3预注册.md",
+      "decision": "Accept the zero-world v0.498 replacement preregistration exactly. Freeze seeds 412101..412132, target canonical 8fd01b8fa9771b1066be1a92aa8562448372c19b905d6e9186b2bb873798217a, 43 source identities, v0.494 resolver/checkpoint core, v0.497 endpoint-scope observer, unchanged v0.491 first-effective-joint-event acting-parent descendant-ancestry estimand, 98,368 maximum world steps, support floor 8 and 75%-positive plus positive-median direction gate. The next unit may only execute this target once; no target/source/ecology drift, seed replacement, adaptive extension or automatic rerun. Selection/V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-PREREGISTRATION",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-ANCESTRY-ENDPOINT-SCOPE-RUNNER-V3-PREFLIGHT"
+      ],
+      "next_p0": "EXECUTE_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V3"
     }
   ]
 }
