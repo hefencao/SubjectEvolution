@@ -2338,8 +2338,8 @@
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "NATAL_DISPERSAL_OWNER_IMPLEMENTED_FULL_VALIDATED_SCIENTIFIC_ACTIVATION_REVIEW_NEXT",
-          "statement": "The reproduction-before-dispersal owner gap now has a default-off FULL-validated shared-runtime substrate. Disabled identity remains exact and enabled append-tail heredity/cost/checkpoint mechanics are engineering-qualified. The remaining question is scientific activation and ecological net effect, not whether the owner can be implemented.",
+          "status": "NATAL_DISPERSAL_FULL_VALIDATED_EXPRESSION_CUT_PREFLIGHT_NEXT",
+          "statement": "Natal dispersal now exists as a default-off FULL-validated generic lifecycle capability. A zero-step activation review derives one-cell/neutral-locomotion science calibration but rejects disabled-vs-enabled config as the first causal arm; the remaining owner task is a same-enabled-config physical-expression cut/common-prehistory preflight before any fresh science.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2428,10 +2428,11 @@
             "EVID-SUBJECT-HEREDITY-STRUCTURAL-CLASS-LOCAL-MIXING-AUTOCORRELATION-REVIEW",
             "EVID-SUBJECT-HEREDITY-ROLE-NEUTRAL-STRUCTURAL-MIXING-OWNER-ADMISSION-REVIEW",
             "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-PREFLIGHT",
-            "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-ENGINEERING"
+            "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-ENGINEERING",
+            "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_INHERITED_NATAL_DISPERSAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
+            "PREFLIGHT_INHERITED_NATAL_DISPERSAL_EXPRESSION_CUT_COMMON_PREHISTORY"
           ]
         },
         {
@@ -2479,8 +2480,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_LEVERAGE_UNQUALIFIED_NATAL_DISPERSAL_SCIENTIFIC_ACTIVATION_REVIEW_FIRST",
-          "statement": "Selection leverage remains unqualified. Natal dispersal now exists only as a default-off FULL-validated capability; before any Selection/fitness retest, a zero-Simulation activation/estimand review must freeze non-result-tuned distance/cost levels and ecological side-effect measurements.",
+          "status": "SELECTION_LEVERAGE_UNQUALIFIED_NATAL_DISPERSAL_EXPRESSION_CUT_PREFLIGHT_FIRST",
+          "statement": "Selection leverage remains unqualified. Natal dispersal is engineering-safe and has an outcome-independent first calibration, but its causal physical-expression cut/common-prehistory contract is not yet mechanically qualified and no ecological/heredity benefit has been measured.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2561,10 +2562,11 @@
             "EVID-SUBJECT-HEREDITY-STRUCTURAL-CLASS-LOCAL-MIXING-AUTOCORRELATION-REVIEW",
             "EVID-SUBJECT-HEREDITY-ROLE-NEUTRAL-STRUCTURAL-MIXING-OWNER-ADMISSION-REVIEW",
             "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-PREFLIGHT",
-            "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-ENGINEERING"
+            "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-ENGINEERING",
+            "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_INHERITED_NATAL_DISPERSAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
+            "PREFLIGHT_INHERITED_NATAL_DISPERSAL_EXPRESSION_CUT_COMMON_PREHISTORY"
           ]
         },
         {
@@ -2614,7 +2616,7 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_INHERITED_NATAL_DISPERSAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
+        "PREFLIGHT_INHERITED_NATAL_DISPERSAL_EXPRESSION_CUT_COMMON_PREHISTORY"
       ],
       "note": "Fresh D_SG exact-null is now attributed upstream: every exposed world has many global structural classes, but 25/26 acting cohorts are same-class and 0/54 acting parents have a different-class alive entity in production 3x3 physical locality. BODY variation is usually present. Next audit structural-class spatial autocorrelation and existing birth-placement/paid-movement/reproduction-timing owners; no mutation/radius/hidden-selector rescue. Selection/V7 HOLD."
     },
@@ -5953,21 +5955,22 @@
     },
     {
       "id": "MECH-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL",
-      "status": "IMPLEMENTED_DEFAULT_OFF_FULL_VALIDATED_SCIENTIFIC_ACTIVATION_REVIEW_NEXT",
+      "status": "IMPLEMENTED_DEFAULT_OFF_FULL_VALIDATED_EXPRESSION_CUT_PREFLIGHT_NEXT",
       "mechanism_kind": "lifecycle-dispersal",
       "statement": "Candidate default-off role-neutral natal dispersal owner: append one inherited life-history scalar locus when enabled; map it to bounded isotropic child-local displacement and a monotonic physical newborn energy debit, with generic fixed-locus two-parent inheritance and no hidden branch/mate target.",
       "unexplained_observation_evidence_ids": [
         "EVID-SUBJECT-HEREDITY-STRUCTURAL-CLASS-LOCAL-MIXING-AUTOCORRELATION-REVIEW"
       ],
       "existing_mechanisms_inadequate_reason": "Ordinary adult locomotion exists and eventually decorrelates parent-child pairs, but v0.508 shows exact structural cloning plus parent-local birth regenerates descendant same-class patches before a material fraction of reproduction opportunities. Fixed jitter is not evolvable/costed, while widening gene5 duplicates a broad adult-movement owner and magnifies a speed/cost coupling issue. A distinct birth-stage life-history owner therefore has an independent admission case, but only mechanical cleanliness is established.",
-      "next_experiment_id": "REVIEW_INHERITED_NATAL_DISPERSAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
+      "next_experiment_id": "PREFLIGHT_INHERITED_NATAL_DISPERSAL_EXPRESSION_CUT_COMMON_PREHISTORY",
       "evidence_ids": [
         "EVID-SUBJECT-HEREDITY-ROLE-NEUTRAL-STRUCTURAL-MIXING-OWNER-ADMISSION-REVIEW",
         "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-PREFLIGHT",
-        "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-ENGINEERING"
+        "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-ENGINEERING",
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW"
       ],
-      "question": "Can the FULL-validated default-off natal-dispersal capability be scientifically activated with outcome-independent distance/cost levels and an estimand that distinguishes spatial mixing benefit from survival/resource/social/ecological costs before any fresh panel?",
-      "note": "Shared runtime/config implementation is complete and FULL-validated at 0.278.0. Canonical/default remains disabled. The next unit is zero-Simulation source-first scientific activation/estimand review; mechanical fixture parameters are not science parameters and Selection/V7 remain HOLD."
+      "question": "Can a same-enabled-config study-local expression cut preserve identical natal-dispersal heredity/common prehistory while isolating only physical displacement and newborn energy debit before any fresh scientific panel?",
+      "note": "Science calibration is now source-owned: one cell (4 world units) and neutral ordinary-locomotion cost density. Direct disabled-vs-enabled and fixed-tail controls are rejected. Next is mechanical expression-cut/common-prehistory preflight only; canonical remains disabled and Selection/V7 HOLD."
     }
   ],
   "mechanism_admission_rule": {
@@ -5979,7 +5982,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_INHERITED_NATAL_DISPERSAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
+    "PREFLIGHT_INHERITED_NATAL_DISPERSAL_EXPRESSION_CUT_COMMON_PREHISTORY"
   ],
-  "note": "v0.507 zero-step attribution: global structural diversity present, local reproduction physical access structurally starved. Next only local-mixing/autocorrelation source-first owner review; no formal rerun or mechanism rescue. Selection/V7 HOLD."
+  "note": "Natal dispersal shared runtime is FULL-validated default-off. Zero-step activation review derives one-cell/neutral-locomotion cost calibration without outcome tuning and routes only to same-enabled-config expression-cut/common-prehistory preflight. No fresh science or Selection/V7."
 }

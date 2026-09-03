@@ -1,0 +1,167 @@
+{
+  "schema": "subjectevolution-inherited-natal-dispersal-scientific-activation-estimand-review-v1",
+  "classification": "ONE_CELL_NEUTRAL_LOCOMOTION_COST_CALIBRATION_SUPPORTED_SAME_ENABLED_CONFIG_EXPRESSION_CUT_PREFLIGHT_REQUIRED_NO_SCIENCE_EXECUTION_YET",
+  "execution_boundary": {
+    "simulation_runs": 0,
+    "simulation_step_calls": 0,
+    "fresh_seed_reads": 0,
+    "formal_source_reruns": 0,
+    "shared_runtime_changes": 0,
+    "parameter_changes": 0,
+    "selection_qualification": false,
+    "V7_authorized": false
+  },
+  "engineering_identity": {
+    "engineering_version": "0.278.0",
+    "engineering_doc": "docs/迭代/v0.511_inherited_energy_costed_natal_dispersal_shared_runtime工程实现.md",
+    "engineering_doc_sha256": "83573b954507eeedee6fd75d614caa4b36c08bc1587c656116fd884be6641b00",
+    "enabled_schema": "inherited-energy-costed-isotropic-natal-dispersal-v1",
+    "canonical_default_schema": "disabled"
+  },
+  "physical_calibration": {
+    "world_width": 256.0,
+    "world_height": 256.0,
+    "grid_x": 64,
+    "grid_y": 64,
+    "cell_width_world_units": 4.0,
+    "historical_newborn_jitter_sigma_world_units": 0.35,
+    "ordinary_movement_cost_per_action": 0.01,
+    "ordinary_neutral_gene5_speed_world_units_per_action": 0.35,
+    "ordinary_neutral_locomotion_energy_per_world_unit": 0.028571428571428574,
+    "legacy_newborn_endowment_energy": 0.63,
+    "first_activation_max_distance_world_units": 4.0,
+    "first_activation_max_distance_cells": 1.0,
+    "first_activation_energy_per_distance": 0.028571428571428574,
+    "max_distance_energy_debit": 0.1142857142857143,
+    "max_distance_debit_fraction_of_newborn_endowment": 0.18140589569161,
+    "neutral_allele_expected_distance_world_units": 2.0,
+    "neutral_allele_expected_debit": 0.05714285714285715,
+    "neutral_allele_debit_fraction_of_newborn_endowment": 0.090702947845805,
+    "mechanical_fixture_max_distance_used_as_science_parameter": false,
+    "mechanical_fixture_energy_per_distance_used_as_science_parameter": false,
+    "nearest_different_class_distance_used_to_choose_dose": false,
+    "rationale": "Distance uses exactly one existing spatial cell as the smallest model-owned local-neighborhood envelope; cost density matches ordinary locomotion at neutral morphology gene5=0. Neither calibration reads heredity outcomes."
+  },
+  "upstream_diagnostic_context": {
+    "v0_508_report_sha256": "83faaadfc016aeff6de98d46a9fa055504acaed521c773402b1192db9aa915b8",
+    "acting_parent_nearest_different_class_cell_distance_median_observer_only": 5.0,
+    "descendant_descendant_same_class_fraction_observer_only": 0.9678638941398866,
+    "acting_parent_age_median_observer_only": 156.5,
+    "distance_calibration_reads_these_outcomes": false
+  },
+  "arm_design_comparison": [
+    {
+      "design": "canonical_disabled_vs_enabled_config",
+      "decision": "REJECT_AS_FIRST_CAUSAL_ARM",
+      "reason": "Enabled config changes genome width and founder standing tail allele; allele zero maps to half max distance, so activation begins with nonzero expression and cannot share exact enabled-genotype prehistory with a disabled-width control."
+    },
+    {
+      "design": "enabled_config_fixed_zero_or_low_tail_control",
+      "decision": "REJECT",
+      "reason": "Editing the hereditary tail allele changes the genetic treatment itself and its mutation/recombination trajectory rather than isolating physical expression."
+    },
+    {
+      "design": "same_enabled_config_expression_cut",
+      "decision": "ADMIT_MECHANICAL_PREFLIGHT_ONLY",
+      "reason": "Both arms retain identical enabled config, genome width, founder tail, mutation and recombination. A study-local identity settlement cut can suppress only physical natal displacement/debit during common prehistory/control while treatment later uses the production settlement owner."
+    }
+  ],
+  "prospective_causal_contract": {
+    "common_config": "enabled natal-dispersal schema in all arms",
+    "common_prehistory": "same enabled genotype/world with study-local natal settlement expression cut active",
+    "prospective_anchor": "first tick with at least one accepted physical birth under common prehistory; source selection does not inspect tail magnitude, structural class, lineage, fitness or future outcome",
+    "branch_boundary": "tick-start checkpoint immediately before prospective first accepted birth",
+    "treatment": "release natal settlement expression for all subsequent newborns",
+    "control": "continue expression cut for all subsequent newborns",
+    "tail_genotype_mutation_recombination_same_both_arms": true,
+    "production_parent_selection_reproduction_transaction_same_both_arms": true,
+    "expression_cut_mechanically_qualified": false,
+    "fresh_science_authorized": false
+  },
+  "estimand_layers": {
+    "expression_support": [
+      "requested/affordable/realized natal displacement and newborn energy debit",
+      "birth count reaching the enabled settlement owner"
+    ],
+    "spatial_mechanism": [
+      "direct parent-child periodic distance by child age",
+      "same-structural-class local edge excess over label-frequency expectation",
+      "nearest different-class distance and fraction with different-class alive neighbor within one-cell locality",
+      "different-class access among reproduction-eligible/accepted actors as observer-only downstream access"
+    ],
+    "ecological_cost": [
+      "newborn survival by fixed age windows",
+      "alive/death counts and mean energy",
+      "harvest/resource-access totals",
+      "partner/social contact diagnostics where already observable",
+      "reproduction eligibility/accepted births and physical child throughput"
+    ],
+    "heredity_consequence_secondary_only": [
+      "two-parent event exposure",
+      "ancestry-weighted descendant birth mass",
+      "living descendant ancestry mass"
+    ],
+    "rule": "Spatial decorrelation is a mechanism endpoint, not a substitute for ecological or ancestry/fitness benefit; all layers must remain separately reported."
+  },
+  "next_component": "PREFLIGHT_INHERITED_NATAL_DISPERSAL_EXPRESSION_CUT_COMMON_PREHISTORY",
+  "claim_boundary": "This zero-Simulation review derives a source-owned first activation calibration and selects a same-enabled-config expression-cut causal design for mechanical preflight only. It does not mechanically qualify the cut, freeze a fresh panel/seeds/horizon/gate, execute science, demonstrate ecological benefit, or qualify Selection/V7.",
+  "source_contract": [
+    {
+      "path": "configs/mvp_small.json",
+      "sha256": "89bba7e45ab9d33390aa5e38f795282b2fcce60ec06c7d3b157b10b606e236a0"
+    },
+    {
+      "path": "src/se/cfg.py",
+      "sha256": "717996d43899f2d05b97af939fd3863dc8fc66ef99e0437968f41f36384dd1e2"
+    },
+    {
+      "path": "src/se/policy.py",
+      "sha256": "18044dd34f8433a16474557578929eaf17e8865f867d6e2b5c07d36f77e71b8c"
+    },
+    {
+      "path": "src/se/runtime/natal_dispersal.py",
+      "sha256": "0363d7f3b3dd3eaa64d48b1c686c9d36039ef396e3a7bb90b0c36495e5f47cd8"
+    },
+    {
+      "path": "src/se/runtime/state.py",
+      "sha256": "da6e497b571c27023286c05bf4763df3afe65ad717944cf265316ea81f2491b9"
+    },
+    {
+      "path": "src/se/runtime/reproduction.py",
+      "sha256": "34f69982ed0fba347e2b4a8b4d9c9bd34ff0915daa72429cee632ff6b539d16e"
+    },
+    {
+      "path": "src/se/runtime/reproduction_transaction.py",
+      "sha256": "5b6321db9946c22b3aebc520d4d9ae5c2b5ecb3de6ceadc6054b16222012e464"
+    },
+    {
+      "path": "src/se/runtime/sim.py",
+      "sha256": "f5e9ddba4707d84a76df6b5adcf4e21bbc107c0d11cf63a260b29a03a0068b56"
+    },
+    {
+      "path": "src/se/evolution/recombination.py",
+      "sha256": "4f532a212a2c8218536497bfe478f63400e46982dd90e01cb14e854012ba444c"
+    },
+    {
+      "path": "src/se/checkpointing.py",
+      "sha256": "0060077e9d7d0c1b562ac18f971a2666efc78fbe044e6092a98c8417139e7393"
+    },
+    {
+      "path": "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
+      "sha256": "bc067f84121ad4ab1cce8a9f1280854c7f315d45f93ea85ab3e7eb4e496738db"
+    },
+    {
+      "path": "docs/迭代/v0.508_joint_reproduction_structural_class_local_mixing_autocorrelation_source-first审查.md",
+      "sha256": "35f58804175340cafaab18c8785d13e87b93448c47d1b31d107527816a6b32fd"
+    },
+    {
+      "path": "docs/迭代/v0.510_inherited_energy_costed_natal_dispersal_mechanical_preflight.md",
+      "sha256": "9541f0699ea4eaa64181331a103ce9727c6b313fbc5a462ecdbb9bacb5aa8b3b"
+    },
+    {
+      "path": "docs/迭代/v0.511_inherited_energy_costed_natal_dispersal_shared_runtime工程实现.md",
+      "sha256": "83573b954507eeedee6fd75d614caa4b36c08bc1587c656116fd884be6641b00"
+    }
+  ],
+  "review_canonical_sha256": "395e8bd1b99bcd3526f4b878b05afb2d66eed71c73d9f856cb2baed2d29e952f"
+}

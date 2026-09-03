@@ -5436,6 +5436,18 @@
         "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-ENGINEERING"
       ],
       "next_p0": "REVIEW_INHERITED_NATAL_DISPERSAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW",
+      "experiment_id": "REVIEW_INHERITED_NATAL_DISPERSAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
+      "status": "ACCEPT_ONE_CELL_NEUTRAL_LOCOMOTION_CALIBRATION_EXPRESSION_CUT_PREFLIGHT_NEXT_NO_SCIENCE_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.512_inherited_natal_dispersal_scientific_activation_estimand_source-first审查.md",
+      "decision": "Accept a first natal-dispersal science calibration of one existing spatial cell (4 world units) with unit-distance energy cost matched to neutral ordinary locomotion (0.01/0.35). Reject canonical disabled-vs-enabled config and fixed-tail controls as first causal arms because they alter hereditary state. Proceed only to a same-enabled-config physical-expression-cut/common-prehistory mechanical preflight. Do not execute fresh science or alter adult movement, pairing, mutation, density, joint economics, Selection or V7.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-ENGINEERING",
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_INHERITED_NATAL_DISPERSAL_EXPRESSION_CUT_COMMON_PREHISTORY"
     }
   ]
 }

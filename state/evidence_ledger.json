@@ -14631,6 +14631,50 @@
       "claim_boundary": "Engineering safety/compatibility evidence only. It qualifies a default-off generic lifecycle capability and its checkpoint/config/heredity/cost semantics; it does not qualify any scientific activation distance/cost, ecological benefit, descendant ancestry/fitness effect, Selection or V7.",
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/validation",
       "report_sha256": "1220984a81afa810cc68370453de62f6ceac0dbfeb4bd7d41f635255fd209b7c"
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW",
+      "experiment_id": "REVIEW_INHERITED_NATAL_DISPERSAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
+      "evidence_class": "SCIENTIFIC_ACTIVATION_SOURCE_FIRST_REVIEW",
+      "status": "SUPPORTED_ONE_CELL_NEUTRAL_LOCOMOTION_CALIBRATION_SAME_ENABLED_EXPRESSION_CUT_PREFLIGHT_REQUIRED",
+      "source_doc": "docs/迭代/v0.512_inherited_natal_dispersal_scientific_activation_estimand_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "395e8bd1b99bcd3526f4b878b05afb2d66eed71c73d9f856cb2baed2d29e952f",
+        "review_file_sha256": "b52657686fb82f07bfb54f46e8b97b538a1cdf7a46fd07f8ce411e53bee37a43",
+        "contract_tests_passed": 6,
+        "contract_tests_failed": 0,
+        "first_activation_max_distance_world_units": 4.0,
+        "first_activation_max_distance_cells": 1.0,
+        "ordinary_neutral_locomotion_energy_per_world_unit": 0.028571428571428574,
+        "legacy_newborn_endowment_energy": 0.63,
+        "max_distance_energy_debit": 0.1142857142857143,
+        "max_distance_debit_fraction_of_newborn_endowment": 0.18140589569161,
+        "neutral_allele_expected_distance_world_units": 2.0,
+        "neutral_allele_debit_fraction_of_newborn_endowment": 0.090702947845805,
+        "mechanical_fixture_values_promoted": false,
+        "historical_outcome_distance_used_for_dose": false,
+        "disabled_vs_enabled_first_causal_arm_rejected": true,
+        "same_enabled_config_expression_cut_preflight_admitted": true,
+        "expression_cut_mechanically_qualified": false,
+        "fresh_science_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "PREFLIGHT_INHERITED_NATAL_DISPERSAL_EXPRESSION_CUT_COMMON_PREHISTORY"
+      },
+      "artifacts": [
+        "docs/迭代/v0.512_inherited_natal_dispersal_scientific_activation_estimand_source-first审查.md",
+        "studies/heredity_natal_dispersal_scientific_activation_estimand_review_v1/README.md",
+        "studies/heredity_natal_dispersal_scientific_activation_estimand_review_v1/run_review.py",
+        "studies/heredity_natal_dispersal_scientific_activation_estimand_review_v1/review.json",
+        "studies/heredity_natal_dispersal_scientific_activation_estimand_review_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-ENGINEERING"
+      ],
+      "claim_boundary": "Zero-Simulation source-first calibration/estimand evidence only. It derives a first physical distance/cost reference and admits a same-enabled-config expression-cut preflight; it does not mechanically qualify the cut, freeze fresh seeds/horizon/gates, execute science, prove ecology/heredity benefit, or qualify Selection/V7."
     }
   ]
 }

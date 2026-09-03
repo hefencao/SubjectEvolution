@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ENGINEER_DEFAULT_OFF_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER",
+  "active_experiment_id": "REVIEW_INHERITED_NATAL_DISPERSAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_INHERITED_NATAL_DISPERSAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
+    "PREFLIGHT_INHERITED_NATAL_DISPERSAL_EXPRESSION_CUT_COMMON_PREHISTORY"
   ],
   "experiments": [
     {
@@ -31598,12 +31598,12 @@
     {
       "id": "REVIEW_INHERITED_NATAL_DISPERSAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIMULATION_NATAL_DISPERSAL_SCIENTIFIC_ACTIVATION_ESTIMAND_REVIEW",
+      "status": "COMPLETE_ONE_CELL_NEUTRAL_LOCOMOTION_CALIBRATION_SAME_ENABLED_EXPRESSION_CUT_PREFLIGHT_NEXT_NO_SCIENCE_SELECTION_HOLD",
       "evidence_class": "SCIENTIFIC_ACTIVATION_SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Review whether and how the FULL-validated default-off natal-dispersal capability may enter a first scientific activation without result-tuned distance/cost, while jointly owning spatial-decorrelation benefit and survival/resource/social/ecological costs.",
       "parent_experiment_id": "ENGINEER_DEFAULT_OFF_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER",
-      "source_doc": "docs/迭代/v0.511_inherited_energy_costed_natal_dispersal_shared_runtime工程实现.md",
+      "source_doc": "docs/迭代/v0.512_inherited_natal_dispersal_scientific_activation_estimand_source-first审查.md",
       "stop_conditions": [
         "Zero Simulation/world steps in this review; do not activate the enabled schema or consume fresh seeds.",
         "Do not copy mechanical preflight fixture max_distance/energy_per_distance into science merely because they passed mechanics; candidate levels need an outcome-independent physical/source rationale before preregistration.",
@@ -31625,13 +31625,80 @@
         "activation_levels_frozen": false,
         "fresh_panel_authorized": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "review_path": "studies/heredity_natal_dispersal_scientific_activation_estimand_review_v1/review.json",
+        "review_canonical_sha256": "395e8bd1b99bcd3526f4b878b05afb2d66eed71c73d9f856cb2baed2d29e952f",
+        "review_file_sha256": "b52657686fb82f07bfb54f46e8b97b538a1cdf7a46fd07f8ce411e53bee37a43",
+        "review_contract_tests_passed": 6,
+        "review_contract_tests_failed": 0,
+        "first_activation_max_distance_world_units": 4.0,
+        "first_activation_max_distance_cells": 1.0,
+        "first_activation_energy_per_distance": 0.028571428571428574,
+        "max_distance_energy_debit": 0.1142857142857143,
+        "max_distance_debit_fraction_of_legacy_newborn_endowment": 0.18140589569161,
+        "neutral_allele_expected_distance_world_units": 2.0,
+        "neutral_allele_debit_fraction_of_legacy_newborn_endowment": 0.090702947845805,
+        "nearest_different_class_distance_used_to_choose_dose": false,
+        "direct_disabled_vs_enabled_first_arm_rejected": true,
+        "same_enabled_config_expression_cut_preflight_required": true,
+        "expression_cut_mechanically_qualified": false,
+        "next_p0": "PREFLIGHT_INHERITED_NATAL_DISPERSAL_EXPRESSION_CUT_COMMON_PREHISTORY"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-ENGINEERING",
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation activation/estimand review supports one-cell (4 world-unit) first distance calibration and neutral ordinary-locomotion cost density 0.01/0.35 without reading heredity outcomes. Disabled-vs-enabled config is rejected as first causal arm because enabled changes genome width/standing tail and allele zero already expresses half-range. Same-enabled-config expression cut is admitted only for common-prehistory mechanical preflight; fresh science and Selection/V7 remain unauthorized.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_INHERITED_NATAL_DISPERSAL_EXPRESSION_CUT_COMMON_PREHISTORY"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_INHERITED_NATAL_DISPERSAL_EXPRESSION_CUT_COMMON_PREHISTORY",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_ZERO_SCIENCE_SAME_ENABLED_CONFIG_EXPRESSION_CUT_COMMON_PREHISTORY_PREFLIGHT",
+      "evidence_class": "STUDY_LOCAL_MECHANISM_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically qualify a same-enabled-config natal-dispersal physical-expression cut and exact common-prehistory branch contract before any fresh scientific preregistration.",
+      "parent_experiment_id": "REVIEW_INHERITED_NATAL_DISPERSAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.512_inherited_natal_dispersal_scientific_activation_estimand_source-first审查.md",
+      "stop_conditions": [
+        "Use study-local/nonfresh mechanical fixtures only; do not consume fresh scientific seeds or advance a science panel.",
+        "Both sides use the same enabled natal-dispersal config/genome width/founder tail/mutation/recombination state; do not edit tail alleles to form the control.",
+        "Common-prehistory cut must suppress only physical natal displacement and its realized-distance newborn energy debit; birth allocation, child IDs, genotype, ancestry, parent debit/fertility, placement compatibility jitter and all other state must remain exact.",
+        "Prospective branch anchor is first accepted physical birth under common prehistory and may not inspect tail magnitude, structural class, lineage, ancestry, fitness or future outcome.",
+        "Treatment releases production natal settlement after the same tick-start checkpoint; control continues the identity expression cut.",
+        "Verify duplicate common-prehistory replay, checkpoint/restore and RNG/semantic identity. Mechanical pass may route only to a separate preregistration; no fresh science, Selection or V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "fresh_seed_reads": 0,
+        "shared_runtime_changes": 0,
+        "parameter_changes": 0,
+        "common_config_schema": "inherited-energy-costed-isotropic-natal-dispersal-v1",
+        "common_enabled_config_required": true,
+        "common_tail_genotype_mutation_recombination_required": true,
+        "expression_cut_scope": "physical natal displacement + realized-distance newborn energy debit only",
+        "prospective_anchor": "first accepted physical birth under common prehistory",
+        "branch_boundary": "tick-start checkpoint before prospective first accepted birth",
+        "hidden_heredity_or_outcome_anchor_inputs_forbidden": true,
+        "first_activation_max_distance_world_units_candidate": 4.0,
+        "first_activation_energy_per_distance_candidate": 0.028571428571428574,
+        "science_parameters_frozen_for_execution": false,
+        "fresh_scientific_execution_authorized": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-ENGINEERING"
+        "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-ENGINEERING",
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation scientific-activation/estimand source review. Engineering capability exists default-off; no science distance/cost or fresh execution is authorized.",
+      "result_summary": "Pending study-local/common-prehistory mechanical preflight. No fresh scientific execution or parameter activation is authorized.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
