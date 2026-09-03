@@ -15212,6 +15212,55 @@
         "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT-V2"
       ],
       "claim_boundary": "Frozen-raw attribution supports early same-class/local-contact dilution rather than sustained heterotypic-contact creation, with joint transaction still active and cross-structural realization unchanged. It cannot identify the unrecorded eligible/proposal sub-funnel, a better distance/cost, or justify active/hidden mate selection. Selection/V7 remain unqualified."
+    },
+    {
+      "id": "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-OWNER-ADMISSION-REVIEW",
+      "experiment_id": "REVIEW_ROLE_NEUTRAL_HETEROTYPIC_CONTACT_OWNER_ADMISSION_SOURCE_FIRST",
+      "evidence_class": "MECHANISM_ADMISSION_SOURCE_FIRST_REVIEW",
+      "status": "GENERAL_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION_PREFLIGHT_ADMITTED_NO_MATE_ORACLE_NO_IMPLEMENTATION",
+      "source_doc": "docs/迭代/v0.522_role-neutral_current-observed_entity_targeted_move_social_owner_admission_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "c5fea4fdafff22aa35c53e16b1a139e776ea78a6442b6aef960a862f29ff4661",
+        "review_file_sha256": "8b041d383cdacccb343b25c2f5a59376df128eed3dbd532b8510fc23139a2884",
+        "contract_tests_passed": 7,
+        "contract_tests_failed": 0,
+        "move_social_current_owner": "trust-connected-group common resource-gradient direction, not arbitrary entity pursuit",
+        "stable_target_transport_exists": true,
+        "current_detected_partner_identity_exists": true,
+        "objective_item_target_persistence_exists": true,
+        "ordinary_movement_energy_cost_exists": true,
+        "object_bearing_mediation_precedent_exists": true,
+        "movement_target_identity_currently_affects_direction": false,
+        "accepted_mechanism_id": "MECH-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-MEDIATION",
+        "canonical_action": "MOVE_SOCIAL",
+        "candidate_route_required": true,
+        "action_resampling": false,
+        "current_detected_partner_exact_match_required": true,
+        "retained_not_current_target": "fail_closed_no_position_tracking",
+        "hidden_structure_genotype_lineage_fitness_input": false,
+        "unparameterized_move_social_unchanged": true,
+        "sensing_or_pairing_radius_change": false,
+        "movement_cost_owner_reused": true,
+        "shared_runtime_implementation": false,
+        "mate_search_admitted": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "PREFLIGHT_SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.522_role-neutral_current-observed_entity_targeted_move_social_owner_admission_source-first审查.md",
+        "studies/role_neutral_heterotypic_contact_owner_admission_v1/README.md",
+        "studies/role_neutral_heterotypic_contact_owner_admission_v1/run_review.py",
+        "studies/role_neutral_heterotypic_contact_owner_admission_v1/review.json",
+        "studies/role_neutral_heterotypic_contact_owner_admission_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-DECORRELATION-HETEROTYPIC-CONTACT-ATTRIBUTION"
+      ],
+      "claim_boundary": "Zero-Simulation mechanism admission only. It identifies a general missing address-to-bearing seam and admits only a study-local mechanical preflight. It does not implement entity pursuit, discover nonlocal targets, create mate/genetic semantics, change movement/locality parameters, prove heterotypic contact or reproduction benefit, or qualify Selection/V7."
     }
   ]
 }

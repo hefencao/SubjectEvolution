@@ -5556,6 +5556,18 @@
         "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-DECORRELATION-HETEROTYPIC-CONTACT-ATTRIBUTION"
       ],
       "next_p0": "REVIEW_ROLE_NEUTRAL_HETEROTYPIC_CONTACT_OWNER_ADMISSION_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-OWNER-ADMISSION-REVIEW",
+      "experiment_id": "REVIEW_ROLE_NEUTRAL_HETEROTYPIC_CONTACT_OWNER_ADMISSION_SOURCE_FIRST",
+      "status": "ACCEPT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MECHANICAL_PREFLIGHT_REJECT_MATE_ORACLE_NO_IMPLEMENTATION_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.522_role-neutral_current-observed_entity_targeted_move_social_owner_admission_source-first审查.md",
+      "decision": "Accept only a mechanical preflight for a generic current-observed entity-targeted MOVE_SOCIAL mediation. Reuse existing stable target transport, require ordinary policy to have already sampled MOVE_SOCIAL, require exact membership in the current detected partner IDs, derive only physical bearing at the world/action seam, and reuse existing movement costs/lifecycle. Reject retained-ID GPS pursuit, hidden structural/genotype/lineage/fitness selectors, reproduction-specific mate search as first owner, and result-conditioned distance/cost/radius/density/mutation rescue. No shared-runtime implementation or science is authorized in this unit.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-DECORRELATION-HETEROTYPIC-CONTACT-ATTRIBUTION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-OWNER-ADMISSION-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION"
     }
   ]
 }

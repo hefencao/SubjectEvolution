@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_INHERITED_NATAL_DISPERSAL_DECORRELATION_HETEROTYPIC_CONTACT_ATTRIBUTION_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_ROLE_NEUTRAL_HETEROTYPIC_CONTACT_OWNER_ADMISSION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_ROLE_NEUTRAL_HETEROTYPIC_CONTACT_OWNER_ADMISSION_SOURCE_FIRST"
+    "PREFLIGHT_SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION"
   ],
   "experiments": [
     {
@@ -32555,12 +32555,12 @@
     {
       "id": "REVIEW_ROLE_NEUTRAL_HETEROTYPIC_CONTACT_OWNER_ADMISSION_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIMULATION_ROLE_NEUTRAL_HETEROTYPIC_CONTACT_OWNER_ADMISSION_REVIEW",
+      "status": "COMPLETE_GENERIC_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_PREFLIGHT_ADMITTED_NO_IMPLEMENTATION_SELECTION_HOLD",
       "evidence_class": "MECHANISM_ADMISSION_SOURCE_FIRST_REVIEW",
-      "new_mechanism": false,
+      "new_mechanism": true,
       "purpose": "Compare existing and candidate role-neutral owners for creating/maintaining subject-observable heterotypic entity contact after natal decorrelation, prioritizing generic interaction/contact mechanisms over reproduction-specific or hidden-structure mate oracles.",
       "parent_experiment_id": "REVIEW_INHERITED_NATAL_DISPERSAL_DECORRELATION_HETEROTYPIC_CONTACT_ATTRIBUTION_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.521_inherited_natal_dispersal_decorrelation_heterotypic_contact_attribution_source-first审查.md",
+      "source_doc": "docs/迭代/v0.522_role-neutral_current-observed_entity_targeted_move_social_owner_admission_source-first审查.md",
       "stop_conditions": [
         "Zero Simulation/world steps; source-first architecture review only.",
         "Do not change natal distance/cost, adult speed, radius/density, mutation, joint economics, population or frozen scientific gates.",
@@ -32576,15 +32576,71 @@
         "fresh_scientific_runs": 0,
         "parameter_changes": 0,
         "shared_runtime_changes": 0,
+        "review_path": "studies/role_neutral_heterotypic_contact_owner_admission_v1/review.json",
+        "review_canonical_sha256": "c5fea4fdafff22aa35c53e16b1a139e776ea78a6442b6aef960a862f29ff4661",
+        "review_file_sha256": "8b041d383cdacccb343b25c2f5a59376df128eed3dbd532b8510fc23139a2884",
+        "review_contract_tests_passed": 7,
+        "review_contract_tests_failed": 0,
+        "accepted_mechanism_id": "MECH-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-MEDIATION",
+        "accepted_scope": "mechanical_preflight_only_current_detected_partner_target_parameterized_MOVE_SOCIAL_no_action_resample_no_gps",
+        "hidden_oracle_input": false,
+        "mate_specific_owner_admitted": false,
         "new_mechanism_implementation_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_p0": "PREFLIGHT_SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-DECORRELATION-HETEROTYPIC-CONTACT-ATTRIBUTION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-OWNER-ADMISSION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation source-first owner review finds the smallest uncovered generic seam is existing stable entity target -> current-observed entity bearing for an already-sampled MOVE_SOCIAL. Existing MOVE_SOCIAL is group common-gradient movement; target identity transport, current detected partner IDs, target lifecycle/persistence, ordinary paid movement and object-bearing direction mediation already exist separately. Admit only a mechanical preflight for current-observed target-bearing MOVE_SOCIAL; reject hidden/genetic mate oracle, retained-ID GPS pursuit, reproduction-specific mate search and result-conditioned parameter rescue.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION"
+      ],
+      "mechanism_admission": {
+        "mechanism_kind": "route",
+        "status": "PREFLIGHT_ADMITTED_NO_IMPLEMENTATION",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-DECORRELATION-HETEROTYPIC-CONTACT-ATTRIBUTION"
+        ],
+        "existing_mechanisms_inadequate_reason": "Existing stable target transport, current detected partner identity, ObjectiveItem/working-set address persistence, same-tick lifecycle validation, ordinary paid locomotion and an object-bearing bearing mediator exist separately, but production MOVE_SOCIAL direction does not consume a stable entity target and instead follows a trust-group common environmental gradient. The unexplained contact-conversion gap therefore admits only a generic address-to-bearing preflight, not a heredity-specific mate selector."
+      }
+    },
+    {
+      "id": "PREFLIGHT_SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_ZERO_SIMULATION_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION_PREFLIGHT",
+      "evidence_class": "STUDY_LOCAL_MECHANISM_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically test a default-off current-observed stable-entity-target bearing mediation for an already-sampled parameterized MOVE_SOCIAL, reusing existing target lifecycle and ordinary movement costs without implementing shared runtime.",
+      "parent_experiment_id": "REVIEW_ROLE_NEUTRAL_HETEROTYPIC_CONTACT_OWNER_ADMISSION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.522_role-neutral_current-observed_entity_targeted_move_social_owner_admission_source-first审查.md",
+      "stop_conditions": [
+        "Zero Simulation/world steps and no fresh scientific source execution.",
+        "Do not implement shared runtime; use study-local pure/prototype seams only.",
+        "Canonical Action must remain ordinary sampled MOVE_SOCIAL; parameterized route may not resample Action.",
+        "Target must exact-match a current detected partner_entity_id; retained-but-not-current, missing, dead, remapped, self or ambiguous targets fail closed with no GPS/fallback.",
+        "Unparameterized MOVE_SOCIAL remains exact existing group-direction behavior.",
+        "Periodic/nonperiodic bearing, batch-order independence, existing movement cost ownership, CPU/GPU parity surface and SUBJ-OM1 precedence must be mechanically specified.",
+        "No hidden structure/genotype/lineage/fitness target semantics and no distance/cost/radius/density/mutation/joint-economics retuning.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_changes_authorized": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-DECORRELATION-HETEROTYPIC-CONTACT-ATTRIBUTION"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-OWNER-ADMISSION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending role-neutral heterotypic-contact owner admission review. Frozen v2 evidence shows early decorrelation without sustained heterotypic-contact gain; transaction remains active while candidacy sub-funnel is incompletely instrumented.",
+      "result_summary": "Pending study-local mechanical preflight only. No implementation or scientific effect is authorized by owner admission.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

@@ -110,3 +110,15 @@ observer/oracle/select 可以用于验证主体之后的链路，或用于受控
 `biosim4` 只提供“genotype 描述局部结构与连接、个体再形成 neural phenotype”的编码启发；不得迁移固定 sensor/action/neuron capability 词表。HeteroSpikingStateNet 只提供 stable identity / dense handle、role / morphology 正交和 compiled ownership transaction 等工程启发，不是本项目 science evidence，也不得把 FunctionalDomain、shared/routed 或固定 K 变成本项目语义。
 
 最重要的治理边界是：**历史 co-localization mismatch 只能作为长期架构动机，不能证明 latent ownership 已经必要。** 当前科学动作只由 active machine state 指定，并应优先完成更便宜的 existing-owner causal / policy diagnostics；只有这些既有 owner 诊断仍不足，并出现独立 unexplained evidence 后，heritable ownership 才能进入正式 mechanism-admission。
+## 10. Stable entity address 与 locomotor execution 必须分层
+
+稳定 entity address 可以作为普通 Action 的结构化参数，但它不是位置 oracle、value、mate label 或 action selector。若未来把 entity address 接到 locomotor execution，必须保持以下长期边界：
+
+- canonical Action 仍由普通 policy / Subject Graph 既有 arbitration 决定；address mediation 不得重采样或覆盖 Action 类别；
+- stable ID 只有在当前可观察/可绑定的 objective surface 上才能取得 current physical bearing。retained address 在当前不可观察时必须 fail closed，不能由 world 直接恢复远距离位置形成免费 GPS；
+- world 可以在 Action seam 用当前 physical positions 解析 minimum-image bearing，但坐标、hidden genotype/lineage/structural class、fitness 或 observer outcome 不因此成为 neural target feature；
+- entity-targeted locomotion应复用普通 movement 的 time/energy/terrain/load/embodiment成本和 stale/dead/remap 生命周期语义；不能通过扩大 sensing/mating radius、teleport 或 free donor 获得 contact；
+- unparameterized movement语义必须保持不变；与其它 bearing mediator 同时启用时必须定义显式 precedence，禁止 silent double steering；
+- reproduction、communication、cooperation、competition等可以共享同一 role-neutral entity interaction transport；若一个设计只为 mate search服务，必须证明通用 owner不足并另立机制准入。
+
+因此“observed entity address 可被行动化”与“主体知道哪个 entity 值得接近”是两个不同能力。前者可以是通用 world-action substrate；后者仍必须由主体可观察事实、普通学习/遗传与世界后果形成，不能由 observer label补上。
