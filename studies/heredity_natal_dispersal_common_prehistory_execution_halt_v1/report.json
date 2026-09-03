@@ -1,0 +1,73 @@
+{
+  "schema": "subjectevolution-natal-dispersal-common-prehistory-execution-halt-v1",
+  "classification": "FORMAL_414XXX_HALTED_FROZEN_RUNNER_BRANCH_HORIZON_CONFIG_COMPARISON_DEFECT_NO_RERUN",
+  "frozen_target": {
+    "canonical_sha256": "9f9d71b3f220dafcaf8b85cbb47365b834d80783a775d307d60c26a1b98c9bea",
+    "file_sha256": "0c70a634ca62f35b7025fe8abb5414ce685007e1cd5b1950c2aba574eacd3cb7",
+    "source_count": 32,
+    "seed_family": "414101..414132"
+  },
+  "formal_invocation": {
+    "requested_max_workers": 16,
+    "formal_panel_invocation_count": 1,
+    "orchestrator_exit_code": 1,
+    "first_reported_failure_seed": 414114,
+    "first_reported_failure_child_rc": 1,
+    "automatic_rerun_resume_overwrite": false
+  },
+  "mechanical_state_after_halt": {
+    "partial_source_count": 16,
+    "partial_sources": [
+      414101,
+      414102,
+      414103,
+      414104,
+      414105,
+      414106,
+      414107,
+      414108,
+      414109,
+      414110,
+      414111,
+      414112,
+      414113,
+      414114,
+      414115,
+      414116
+    ],
+    "final_source_count": 0,
+    "seed_result_files_in_partials": [],
+    "stdout_log_count": 16,
+    "stderr_log_count": 16,
+    "nonempty_stderr_count": 1,
+    "nonempty_stderr_files": [
+      "seed_414114.stderr.log"
+    ],
+    "running_run_seed_process_count": 0,
+    "execution_json_exists": false,
+    "assessment_json_exists": false,
+    "artifact_manifest_exists": false
+  },
+  "failure_identity": {
+    "stderr_file": "/home/unkloser/projects/SubjectEvolution-results/heredity_natal_dispersal_common_prehistory_causal_panel_v1_logs/seed_414114.stderr.log",
+    "stderr_sha256": "061cd4fd21b3768fb98733503722b30e756528ac7153492a71a3cb06cfc03544",
+    "runner_file_sha256": "6402aa91ff5c64d800db017fbb75ce3fa12b5709211230e5383b79072a0e89b5",
+    "exception": "RuntimeError: same-enabled branch config drift",
+    "frozen_check": "if t.cfg != c.cfg or t.cfg != cfg:",
+    "restore_with_until_tick": true,
+    "checkpoint_restore_owner": "Simulation.from_checkpoint overrides cfg.run.ticks to until_tick",
+    "diagnosis": "T and C restored branches are intended to be equal to each other, but their run.ticks is source-specific final_tick. Comparing either restored branch config to the original fixed-horizon cfg without masking run.ticks is invalid.",
+    "scientific_outcome_required_for_diagnosis": false
+  },
+  "scientific_boundary": {
+    "D_mix_values_read_for_execution_steering": false,
+    "scientific_assessment_performed": false,
+    "selection_qualification": false,
+    "V7_authorized": false,
+    "414xxx_rerun_authorized": false,
+    "414xxx_replacement_or_resume_authorized": false
+  },
+  "next_component": "REVIEW_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR_SOURCE_FIRST",
+  "claim_boundary": "This is formal execution-halt evidence only. No completed 414xxx source, panel execution manifest, or scientific assessment exists. The family is consumed and must not be rerun. Any repaired experiment requires a separate source-first repair/preflight and fresh preregistration/family.",
+  "audit_canonical_sha256": "adcd5d45608f3c218d0113242d117e39ee373ccdb8cea78c79394b6e40f10a24"
+}

@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_NATAL_DISPERSAL_COMMON_PREHISTORY_PANEL_TARGET_FROZEN_RAW_EXECUTION_NEXT",
+      "status": "ACTIVE_NATAL_DISPERSAL_414XXX_EXECUTION_HALTED_RUNNER_REPAIR_NEXT",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2338,8 +2338,8 @@
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "NATAL_DISPERSAL_PANEL_TARGET_FROZEN_RAW_EXECUTION_NEXT",
-          "statement": "Natal dispersal owner, expression cut and full-runner common-prehistory wiring are now mechanically qualified and a fresh 414xxx panel is target-frozen. The remaining owner question is empirical: does released physical expression increase local structural-class access under the fixed one-cell/cost calibration?",
+          "status": "NATAL_DISPERSAL_SCIENCE_BLOCKED_BY_RUNNER_HORIZON_VALIDITY_DEFECT",
+          "statement": "Natal dispersal owner/expression cut remain mechanically qualified, but the first fresh panel produced no scientific result because its frozen branch-validity check rejected the expected run.ticks replay-horizon override. Repair apparatus identity semantics before a fresh replacement panel.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2431,10 +2431,11 @@
             "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-ENGINEERING",
             "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW",
             "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-EXPRESSION-CUT-COMMON-PREHISTORY-PREFLIGHT",
-            "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION"
+            "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION",
+            "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RAW-EXECUTION-HALTED"
           ],
           "next_experiment_ids": [
-            "EXECUTE_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL"
+            "REVIEW_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR_SOURCE_FIRST"
           ]
         },
         {
@@ -2482,8 +2483,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_LEVERAGE_UNQUALIFIED_NATAL_DISPERSAL_RAW_EXECUTION_FIRST",
-          "statement": "Selection leverage remains unqualified. The natal-dispersal panel is preregistered but has no fresh result; raw execution and independent assessment must precede any Selection retest.",
+          "status": "SELECTION_LEVERAGE_UNQUALIFIED_FORMAL_PANEL_HALTED_RUNNER_REPAIR_FIRST",
+          "statement": "Selection remains unqualified: 414xxx has no completed source or assessment. Runner repair and a separately preregistered fresh replacement panel must precede any Selection retest.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2567,10 +2568,11 @@
             "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-ENGINEERING",
             "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW",
             "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-EXPRESSION-CUT-COMMON-PREHISTORY-PREFLIGHT",
-            "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION"
+            "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION",
+            "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RAW-EXECUTION-HALTED"
           ],
           "next_experiment_ids": [
-            "EXECUTE_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL"
+            "REVIEW_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR_SOURCE_FIRST"
           ]
         },
         {
@@ -2620,9 +2622,9 @@
         }
       ],
       "next_experiment_ids": [
-        "EXECUTE_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL"
+        "REVIEW_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR_SOURCE_FIRST"
       ],
-      "note": "Fresh 414101..414132 T/C natal-dispersal panel is uniquely target-frozen after full-runner mechanical integration. Next is single-use raw execution only; spatial D_mix is primary, ecology/joint/ancestry secondary, Selection/V7 HOLD."
+      "note": "414xxx formal panel halted before any source finalized because the frozen runner compared restored branch cfg against original common cfg without masking source-specific run.ticks replay horizon. 414xxx is permanently consumed; no D_mix result/assessment exists. Next: source-first runner horizon repair review, then fresh prereg if qualified."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -5959,24 +5961,25 @@
     },
     {
       "id": "MECH-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL",
-      "status": "IMPLEMENTED_DEFAULT_OFF_FULL_VALIDATED_FRESH_CAUSAL_PANEL_PREREGISTERED_EXECUTION_NEXT",
+      "status": "IMPLEMENTED_DEFAULT_OFF_FULL_VALIDATED_SCIENTIFIC_PANEL_HALTED_APPARATUS_REPAIR_NEXT",
       "mechanism_kind": "lifecycle-dispersal",
       "statement": "Candidate default-off role-neutral natal dispersal owner: append one inherited life-history scalar locus when enabled; map it to bounded isotropic child-local displacement and a monotonic physical newborn energy debit, with generic fixed-locus two-parent inheritance and no hidden branch/mate target.",
       "unexplained_observation_evidence_ids": [
         "EVID-SUBJECT-HEREDITY-STRUCTURAL-CLASS-LOCAL-MIXING-AUTOCORRELATION-REVIEW"
       ],
       "existing_mechanisms_inadequate_reason": "Ordinary adult locomotion exists and eventually decorrelates parent-child pairs, but v0.508 shows exact structural cloning plus parent-local birth regenerates descendant same-class patches before a material fraction of reproduction opportunities. Fixed jitter is not evolvable/costed, while widening gene5 duplicates a broad adult-movement owner and magnifies a speed/cost coupling issue. A distinct birth-stage life-history owner therefore has an independent admission case, but only mechanical cleanliness is established.",
-      "next_experiment_id": "EXECUTE_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL",
+      "next_experiment_id": "REVIEW_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR_SOURCE_FIRST",
       "evidence_ids": [
         "EVID-SUBJECT-HEREDITY-ROLE-NEUTRAL-STRUCTURAL-MIXING-OWNER-ADMISSION-REVIEW",
         "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-PREFLIGHT",
         "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-ENGINEERING",
         "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW",
         "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-EXPRESSION-CUT-COMMON-PREHISTORY-PREFLIGHT",
-        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION"
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION",
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RAW-EXECUTION-HALTED"
       ],
       "question": "Does the frozen fresh same-enabled-config panel show that releasing one-cell energy-costed natal dispersal increases local structural-class access without assuming hidden mate/genotype semantics, and what ecology/heredity consequences follow secondarily?",
-      "note": "Fresh 414xxx panel is target-frozen; no source has executed. Next unit is single-use raw execution only. Selection/V7 remain HOLD."
+      "note": "Mechanism remains engineering/mechanically qualified; 414xxx yielded no scientific effect because formal runner halted on branch horizon config validation. No rerun; repair apparatus then fresh prereg."
     }
   ],
   "mechanism_admission_rule": {
@@ -5988,7 +5991,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "EXECUTE_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL"
+    "REVIEW_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR_SOURCE_FIRST"
   ],
-  "note": "Natal-dispersal common-prehistory panel is target-frozen on fresh 414101..414132 with D_mix primary and ecology/joint/ancestry secondary. Next is raw execution only; no assessor or Selection/V7 in the execution unit."
+  "note": "414xxx is consumed by a single formal execution halt caused by frozen runner branch/common run.ticks comparison. No scientific assessment exists. Next is source-first runner repair; Selection/V7 HOLD."
 }

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL",
+  "active_experiment_id": "EXECUTE_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL",
   "next_experiment_ids": [
-    "EXECUTE_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL"
+    "REVIEW_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -31879,12 +31879,12 @@
     {
       "id": "EXECUTE_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL",
       "type": "RAW_EXECUTION",
-      "status": "PENDING_SINGLE_USE_FRESH_NATAL_DISPERSAL_COMMON_PREHISTORY_RAW_EXECUTION",
+      "status": "HALTED_SINGLE_USE_FROZEN_RUNNER_BRANCH_HORIZON_CONFIG_COMPARISON_DEFECT_NO_RERUN",
       "evidence_class": "RAW_EXECUTION",
       "new_mechanism": false,
       "purpose": "Execute exactly once the frozen 414101..414132 same-enabled-config natal-dispersal common-prehistory T/C panel and record raw source artifacts without scientific assessment.",
       "parent_experiment_id": "PREREGISTER_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL",
-      "source_doc": "docs/迭代/v0.514_inherited_natal_dispersal_common_prehistory_causal_panel预注册.md",
+      "source_doc": "docs/迭代/v0.515_inherited_natal_dispersal_common_prehistory_raw_execution_halted.md",
       "stop_conditions": [
         "Verify frozen target canonical/file SHA and all source identities before launch.",
         "Use exactly seeds 414101..414132 and frozen result root; no replacement, window extension, overwrite, resume-after-failure or run-until-positive.",
@@ -31943,13 +31943,44 @@
         "automatic_rerun_resume_overwrite": false,
         "scientific_assessment_performed": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "formal_panel_invocation_count": 1,
+        "requested_max_workers": 16,
+        "formal_orchestrator_exit_code": 1,
+        "first_failure_seed": 414114,
+        "first_failure_child_rc": 1,
+        "partial_source_count": 16,
+        "partial_sources": [
+          414101,
+          414102,
+          414103,
+          414104,
+          414105,
+          414106,
+          414107,
+          414108,
+          414109,
+          414110,
+          414111,
+          414112,
+          414113,
+          414114,
+          414115,
+          414116
+        ],
+        "final_source_count": 0,
+        "execution_json_exists": false,
+        "failure_classification": "FROZEN_RUNNER_BRANCH_HORIZON_CONFIG_COMPARISON_DEFECT",
+        "family_consumed_no_rerun": true,
+        "halt_audit_canonical_sha256": "adcd5d45608f3c218d0113242d117e39ee373ccdb8cea78c79394b6e40f10a24",
+        "halt_audit_file_sha256": "86edba644f411ecdaa8e171593af3924d032ab59c581549030ce7a4cedc083ec",
+        "next_p0": "REVIEW_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR_SOURCE_FIRST"
       },
       "evidence_ids": [
         "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending raw execution; no 414xxx source has been run.",
+      "result_summary": "Formal 414xxx raw execution launched exactly once and halted fail-closed on seed 414114 before any source finalized. Frozen runner compared restored branch config to common config without masking the source-specific run.ticks replay horizon. 16 partial / 0 final; no execution.json or assessment. 414xxx permanently consumed.",
       "development_seeds": [
         414101,
         414102,
@@ -31984,6 +32015,45 @@
         414131,
         414132
       ],
+      "next_experiment_ids": [
+        "REVIEW_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SCIENCE_RUNNER_HORIZON_CONFIG_REPAIR_REVIEW",
+      "evidence_class": "EXECUTION_REPAIR_SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Review and repair the natal-dispersal formal runner branch/common config equality boundary after the consumed 414xxx execution halted on a run.ticks replay-horizon mismatch, without reading partial outcomes or changing scientific design parameters.",
+      "parent_experiment_id": "EXECUTE_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL",
+      "source_doc": "docs/迭代/v0.515_inherited_natal_dispersal_common_prehistory_raw_execution_halted.md",
+      "stop_conditions": [
+        "Do not rerun/resume/replace any 414xxx source and do not read partial D_mix or downstream outcomes for design choices.",
+        "Keep target 9f9d71b3...c9bea and all 414 roots immutable as historical failure evidence; do not patch the consumed target/runner in place.",
+        "Separate model-semantic config equality from explicitly authorized replay metadata such as run.ticks/until_tick.",
+        "Use nonfresh mechanical fixtures to prove T/C exact and branch/common exact except the declared horizon override.",
+        "Preserve one-cell distance, neutral-locomotion cost density, primary D_mix, support/direction gate, exposure/followup horizons and ecology/heredity secondary layers.",
+        "A repaired apparatus requires a new preregistration, fresh family and new immutable target before any scientific execution.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "414xxx_rerun_authorized": false,
+        "partial_outcome_reads_for_repair": false,
+        "scientific_parameter_changes_authorized": false,
+        "runner_repair_scope": "branch/common config equality with run horizon metadata classification",
+        "replacement_prereg_required": true,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RAW-EXECUTION-HALTED"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending source-first repair review; 414xxx remains consumed and no scientific result exists.",
+      "development_seeds": [],
       "next_experiment_ids": []
     }
   ]

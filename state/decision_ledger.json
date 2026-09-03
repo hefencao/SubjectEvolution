@@ -5472,6 +5472,18 @@
         "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION"
       ],
       "next_p0": "EXECUTE_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RAW-EXECUTION-HALT",
+      "experiment_id": "EXECUTE_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL",
+      "status": "HALT_414XXX_NO_RERUN_REVIEW_RUNNER_HORIZON_CONFIG_BOUNDARY_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.515_inherited_natal_dispersal_common_prehistory_raw_execution_halted.md",
+      "decision": "Permanently consume 414xxx after the single formal launch halted on the frozen runner branch/common run.ticks comparison defect. Do not rerun/resume/replace partial sources or assess their outcomes. Review the runner horizon/config semantic boundary source-first; any repaired science requires a fresh preregistration/family/target.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION",
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RAW-EXECUTION-HALTED"
+      ],
+      "next_p0": "REVIEW_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR_SOURCE_FIRST"
     }
   ]
 }
