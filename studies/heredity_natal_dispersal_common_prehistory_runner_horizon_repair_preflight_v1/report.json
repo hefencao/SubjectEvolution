@@ -1,0 +1,84 @@
+{
+  "schema": "subjectevolution-natal-dispersal-common-prehistory-runner-horizon-repair-preflight-v1",
+  "classification": "EXPECTED_REPLAY_CONFIG_FULL_RUNNER_MECHANICALLY_QUALIFIED_FRESH_REPLACEMENT_PREREGISTRATION_NEXT_NO_414_REUSE",
+  "frozen_authority": {
+    "halt_canonical_sha256": "adcd5d45608f3c218d0113242d117e39ee373ccdb8cea78c79394b6e40f10a24",
+    "halt_file_sha256": "86edba644f411ecdaa8e171593af3924d032ab59c581549030ce7a4cedc083ec",
+    "review_canonical_sha256": "065312dace35f3efff26e320da5155262e3506b4c9992aac5a9d0d41c7e080c1",
+    "review_file_sha256": "caf046d23dc9ca68dd74d431ae789cb1d9b2d97473105624cad05286b10257ea",
+    "v0_514_target_canonical_sha256": "9f9d71b3f220dafcaf8b85cbb47365b834d80783a775d307d60c26a1b98c9bea",
+    "v0_514_target_file_sha256": "0c70a634ca62f35b7025fe8abb5414ce685007e1cd5b1950c2aba574eacd3cb7",
+    "v0_514_runner_file_sha256": "6402aa91ff5c64d800db017fbb75ce3fa12b5709211230e5383b79072a0e89b5",
+    "v0_514_artifacts_modified": false,
+    "414xxx_rerun_resume_replacement": false
+  },
+  "mechanical_fixture": {
+    "seed": 17,
+    "seed_is_consumed_or_future_panel_seed": false,
+    "formal_config_surface_reused": true,
+    "source_config_ticks": 2049,
+    "anchor_tick": 11,
+    "common_steps_executed": 12,
+    "declared_final_tick": 1036,
+    "checkpoint_state_sha256": "5995fed12a19dde05fb41ba0863afdaebf2640d2755ea0dd09f33c6aef7f1181",
+    "graph_initializer_sha256": "fe27b4dbc8f5faca47f34965bfbf442a8c5beae3772e025e0ff981367d49c24e",
+    "simulation_instances": 4,
+    "world_step_calls": 14
+  },
+  "replay_config_contract": {
+    "allowed_override_set": [
+      "run.ticks <- declared final_tick"
+    ],
+    "T_equals_C": true,
+    "T_equals_expected_replay_config": true,
+    "C_equals_expected_replay_config": true,
+    "T_raw_equals_checkpoint_source_config": false,
+    "wrong_horizon_replay_rejected_by_expected_config": true,
+    "model_semantic_drift_rejected_by_expected_config": true,
+    "wrong_horizon_actual_ticks": 1037,
+    "expected_replay_ticks": 1036,
+    "all_other_config_fields_exact_by_full_dataclass_equality": true
+  },
+  "full_runner_landmark_contract": {
+    "branch_prestate_semantic_exact": true,
+    "branch_prestate_semantic_leaf_count": 6222,
+    "control_exact_common_scout_replay": true,
+    "landmark_allocation_exact": true,
+    "landmark_allocation_semantic_leaf_count": 13,
+    "newborn_slots_exact": true,
+    "newborn_genotype_exact": true,
+    "parentage_exact": true,
+    "preexisting_entity_rows_exact": true,
+    "two_parent_observer_exact": true,
+    "cross_structural_two_parent_observer_exact": true,
+    "masked_newborn_rows_full_world_semantic_exact": true,
+    "masked_newborn_rows_full_world_semantic_leaf_count": 6200,
+    "allowed_newborn_direct_difference_counts": {
+      "x": 1,
+      "y": 1,
+      "energy": 1
+    },
+    "control_cut_calls": 1,
+    "control_cut_rows": 1
+  },
+  "execution_boundary": {
+    "fresh_scientific_runs": 0,
+    "fresh_scientific_panel_steps": 0,
+    "D_mix_computed": false,
+    "scientific_assessment_performed": false,
+    "future_seed_family_selected": false,
+    "Selection_authorized": false,
+    "V7_authorized": false
+  },
+  "science_contract_unchanged": {
+    "max_distance_world_units": 4.0,
+    "energy_per_distance": 0.028571428571428574,
+    "exposure_window_steps": 1024,
+    "followup_steps": 1024,
+    "primary_endpoint": "alive_different_structural_class_neighbor_fraction_within_one_cell_at_landmark_plus_1024",
+    "scientific_parameter_changes": false
+  },
+  "next_component": "PREREGISTER_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2",
+  "claim_boundary": "Mechanical runner-repair qualification only. It proves the expected replay config validity contract and revalidates the landmark branch boundary under a nonfresh fixture. It does not rescue or rerun 414xxx and does not establish natal-dispersal scientific benefit. A new fresh replacement preregistration is required next.",
+  "report_canonical_sha256": "683e7388f492c25acfbe2caae4cf43d8271ea20d097a8d96b7c6243dee341560"
+}

@@ -5496,6 +5496,18 @@
         "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RUNNER-HORIZON-REPAIR-REVIEW"
       ],
       "next_p0": "PREFLIGHT_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RUNNER-HORIZON-REPAIR-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR",
+      "status": "ACCEPT_EXPECTED_REPLAY_CONFIG_FULL_RUNNER_PREFLIGHT_FRESH_REPLACEMENT_PREREGISTRATION_NEXT_414XXX_CONSUMED_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.517_inherited_natal_dispersal_common_prehistory_runner_horizon_repair机械预检.md",
+      "decision": "Accept the expected-replay-config repair after nonfresh real-checkpoint full-runner qualification. Preserve 414xxx as consumed failure evidence. Proceed only to a new fresh replacement preregistration v2 using a new runner/target and unchanged science contract; do not directly execute.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RUNNER-HORIZON-REPAIR-REVIEW",
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RUNNER-HORIZON-REPAIR-PREFLIGHT"
+      ],
+      "next_p0": "PREREGISTER_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR",
   "next_experiment_ids": [
-    "PREFLIGHT_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR"
+    "PREREGISTER_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2"
   ],
   "experiments": [
     {
@@ -32072,12 +32072,12 @@
     {
       "id": "PREFLIGHT_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_NONFRESH_EXPECTED_REPLAY_CONFIG_FULL_RUNNER_MECHANICAL_PREFLIGHT",
+      "status": "COMPLETE_EXPECTED_REPLAY_CONFIG_FULL_RUNNER_MECHANICALLY_QUALIFIED_FRESH_REPLACEMENT_PREREGISTRATION_NEXT",
       "evidence_class": "EXECUTION_REPAIR_MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically validate a repaired common-prehistory runner config-equivalence contract using a nonfresh trusted checkpoint: exact expected replay config under declared until_tick, with wrong-horizon and model-semantic-drift negative controls and full branch replay identity checks.",
       "parent_experiment_id": "REVIEW_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.516_inherited_natal_dispersal_common_prehistory_runner_horizon_repair_source-first审查.md",
+      "source_doc": "docs/迭代/v0.517_inherited_natal_dispersal_common_prehistory_runner_horizon_repair机械预检.md",
       "stop_conditions": [
         "Do not rerun/resume/replace any 414xxx source and do not mutate the frozen v0.514 target/runner/result roots.",
         "Use only nonfresh/mechanical fixtures; no candidate fresh family and no scientific outcome assessment.",
@@ -32088,21 +32088,75 @@
         "Passing preflight authorizes only a separate fresh replacement preregistration, never direct execution."
       ],
       "protocol": {
+        "mechanical_seed": 17,
+        "mechanical_seed_is_fresh_panel_seed": false,
+        "simulation_instances": 4,
+        "mechanical_world_step_calls": 14,
         "fresh_scientific_runs": 0,
+        "fresh_scientific_panel_steps": 0,
         "414xxx_rerun_authorized": false,
-        "frozen_v0_514_runner_mutation_allowed": false,
-        "nonfresh_full_runner_required": true,
-        "wrong_horizon_negative_control_required": true,
-        "model_semantic_drift_negative_control_required": true,
+        "frozen_v0_514_artifacts_modified": false,
+        "report_canonical_sha256": "683e7388f492c25acfbe2caae4cf43d8271ea20d097a8d96b7c6243dee341560",
+        "report_file_sha256": "5f207514e7fa7b82aa3cbc9fadce2737492575253c0cc65a6420fd33b679ab92",
+        "source_config_ticks": 2049,
+        "anchor_tick": 11,
+        "declared_final_tick": 1036,
+        "expected_replay_config_exact": true,
+        "wrong_horizon_actual_replay_rejected": true,
+        "model_semantic_drift_rejected": true,
+        "branch_landmark_identity_revalidated": true,
+        "D_mix_computed": false,
+        "future_seed_family_selected": false,
         "replacement_prereg_required": true,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RUNNER-HORIZON-REPAIR-REVIEW"
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RUNNER-HORIZON-REPAIR-REVIEW",
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RUNNER-HORIZON-REPAIR-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending nonfresh mechanical repair preflight.",
+      "result_summary": "Nonfresh full-runner preflight qualifies exact expected-replay-config validation on the frozen formal config surface. Real T/C restore to final_tick=1036 matches expected config exactly; actual wrong-horizon=1037 and model-semantic drift fail. Landmark branch identity remains exact. 414xxx remains consumed; fresh replacement preregistration v2 is next.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2"
+      ]
+    },
+    {
+      "id": "PREREGISTER_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_FRESH_REPLACEMENT_COMMON_PREHISTORY_NATAL_DISPERSAL_CAUSAL_PANEL_V2_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze a fresh replacement causal panel after the consumed 414xxx runner-horizon halt, using a new study/runner/target and the mechanically qualified expected-replay-config gate while preserving the original natal-dispersal science design without failure-conditioned retuning.",
+      "parent_experiment_id": "PREFLIGHT_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR",
+      "source_doc": "docs/迭代/v0.517_inherited_natal_dispersal_common_prehistory_runner_horizon_repair机械预检.md",
+      "stop_conditions": [
+        "Preregistration only: do not execute fresh scientific worlds or assess outcomes in this unit.",
+        "Never reuse/rerun/resume/replace 414xxx; choose a new family only by independent six-digit freshness rules.",
+        "Create a new study/runner/target; frozen v0.514 artifacts remain immutable historical failure evidence.",
+        "Use expected replay config exact equality under the declared run.ticks horizon override; wrong horizon/model drift must remain fail-closed.",
+        "Preserve D_mix primary, max distance=4, energy cost density=0.01/0.35, exposure=1024, follow-up=1024, all-source 24/32+median gate and secondary ecology/heredity layers.",
+        "Repeat full-runner pre-execution integration on the replacement apparatus before unique target freeze.",
+        "Freeze new family, source identities, result root, process isolation, budget and independent assessment before execution.",
+        "No adult locomotion, maturity, radius, density, mutation, joint economics, Selection or V7 change."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "414xxx_reuse_authorized": false,
+        "new_study_required": true,
+        "new_target_required": true,
+        "fresh_seed_family_required": true,
+        "expected_replay_config_gate_required": true,
+        "science_contract_reuse_without_retuning": true,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RUNNER-HORIZON-REPAIR-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending fresh replacement preregistration v2; no family or target frozen yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

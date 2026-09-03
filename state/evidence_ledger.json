@@ -14912,6 +14912,50 @@
         "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RAW-EXECUTION-HALTED"
       ],
       "claim_boundary": "Runner replay-config validation only. No 414xxx reuse and no natal-dispersal effect claim. A separate nonfresh full-runner mechanical preflight must pass before a new fresh preregistration."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RUNNER-HORIZON-REPAIR-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR",
+      "evidence_class": "EXECUTION_REPAIR_MECHANICAL_PREFLIGHT",
+      "status": "EXPECTED_REPLAY_CONFIG_FULL_RUNNER_MECHANICALLY_QUALIFIED_FRESH_REPLACEMENT_PREREGISTRATION_NEXT_NO_414_REUSE",
+      "source_doc": "docs/迭代/v0.517_inherited_natal_dispersal_common_prehistory_runner_horizon_repair机械预检.md",
+      "simulation_runs": 4,
+      "simulation_step_calls": 14,
+      "formal": false,
+      "findings": {
+        "414xxx_consumed_no_rerun": true,
+        "mechanical_seed": 17,
+        "anchor_tick": 11,
+        "common_steps": 12,
+        "source_config_ticks": 2049,
+        "declared_final_tick": 1036,
+        "T_equals_C": true,
+        "T_equals_expected_replay_config": true,
+        "C_equals_expected_replay_config": true,
+        "wrong_horizon_actual_ticks": 1037,
+        "wrong_horizon_rejected": true,
+        "model_semantic_drift_rejected": true,
+        "branch_prestate_exact": true,
+        "control_scout_replay_exact": true,
+        "landmark_allocation_genotype_parentage_exact": true,
+        "preexisting_rows_exact": true,
+        "masked_newborn_full_world_exact": true,
+        "D_mix_computed": false,
+        "fresh_family_selected": false,
+        "report_canonical_sha256": "683e7388f492c25acfbe2caae4cf43d8271ea20d097a8d96b7c6243dee341560",
+        "report_file_sha256": "5f207514e7fa7b82aa3cbc9fadce2737492575253c0cc65a6420fd33b679ab92",
+        "next_component": "PREREGISTER_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2",
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.517_inherited_natal_dispersal_common_prehistory_runner_horizon_repair机械预检.md",
+        "studies/heredity_natal_dispersal_common_prehistory_runner_horizon_repair_preflight_v1/report.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RUNNER-HORIZON-REPAIR-REVIEW"
+      ],
+      "claim_boundary": "Mechanical runner-repair qualification only. No 414xxx rescue and no natal-dispersal scientific effect. A new fresh replacement preregistration/target is required before any formal execution."
     }
   ]
 }
