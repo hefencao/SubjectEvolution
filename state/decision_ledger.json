@@ -5460,6 +5460,18 @@
         "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-EXPRESSION-CUT-COMMON-PREHISTORY-PREFLIGHT"
       ],
       "next_p0": "PREREGISTER_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL",
+      "status": "ACCEPT_FROZEN_NATAL_DISPERSAL_COMMON_PREHISTORY_PANEL_RAW_EXECUTION_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.514_inherited_natal_dispersal_common_prehistory_causal_panel预注册.md",
+      "decision": "Accept the fresh 414101..414132 same-enabled-config common-prehistory causal panel as uniquely target-frozen. Execute only the raw panel next; do not alter one-cell/neutral-locomotion cost calibration, source family, horizons, direction gate, population/ecology owners or run the assessor in the execution unit.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-EXPRESSION-CUT-COMMON-PREHISTORY-PREFLIGHT",
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION"
+      ],
+      "next_p0": "EXECUTE_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL"
     }
   ]
 }

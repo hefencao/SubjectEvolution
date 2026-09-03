@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_NATAL_DISPERSAL_FULL_VALIDATED_SCIENTIFIC_ACTIVATION_REVIEW_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_NATAL_DISPERSAL_COMMON_PREHISTORY_PANEL_TARGET_FROZEN_RAW_EXECUTION_NEXT",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2338,8 +2338,8 @@
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "NATAL_DISPERSAL_EXPRESSION_CUT_MECHANICALLY_QUALIFIED_PREREGISTRATION_NEXT",
-          "statement": "Natal dispersal is default-off/FULL-validated and its same-enabled-config physical-expression cut is now mechanically exact outside newborn position/energy, including hereditary mutation/recombination, parent settlement and ancestry. The next owner question is a fresh preregistration with full-runner integration validation; ecological/heredity benefit remains unmeasured.",
+          "status": "NATAL_DISPERSAL_PANEL_TARGET_FROZEN_RAW_EXECUTION_NEXT",
+          "statement": "Natal dispersal owner, expression cut and full-runner common-prehistory wiring are now mechanically qualified and a fresh 414xxx panel is target-frozen. The remaining owner question is empirical: does released physical expression increase local structural-class access under the fixed one-cell/cost calibration?",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2430,10 +2430,11 @@
             "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-PREFLIGHT",
             "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-ENGINEERING",
             "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW",
-            "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-EXPRESSION-CUT-COMMON-PREHISTORY-PREFLIGHT"
+            "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-EXPRESSION-CUT-COMMON-PREHISTORY-PREFLIGHT",
+            "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION"
           ],
           "next_experiment_ids": [
-            "PREREGISTER_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL"
+            "EXECUTE_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL"
           ]
         },
         {
@@ -2481,8 +2482,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_LEVERAGE_UNQUALIFIED_NATAL_DISPERSAL_PREREGISTRATION_FIRST",
-          "statement": "Selection leverage remains unqualified. A causally clean natal physical-expression control is mechanically available, but no fresh spatial/ecological/heredity effect has been measured; preregistration must precede any execution or Selection retest.",
+          "status": "SELECTION_LEVERAGE_UNQUALIFIED_NATAL_DISPERSAL_RAW_EXECUTION_FIRST",
+          "statement": "Selection leverage remains unqualified. The natal-dispersal panel is preregistered but has no fresh result; raw execution and independent assessment must precede any Selection retest.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2565,10 +2566,11 @@
             "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-PREFLIGHT",
             "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-ENGINEERING",
             "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW",
-            "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-EXPRESSION-CUT-COMMON-PREHISTORY-PREFLIGHT"
+            "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-EXPRESSION-CUT-COMMON-PREHISTORY-PREFLIGHT",
+            "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION"
           ],
           "next_experiment_ids": [
-            "PREREGISTER_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL"
+            "EXECUTE_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL"
           ]
         },
         {
@@ -2618,9 +2620,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREREGISTER_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL"
+        "EXECUTE_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL"
       ],
-      "note": "Fresh D_SG exact-null is now attributed upstream: every exposed world has many global structural classes, but 25/26 acting cohorts are same-class and 0/54 acting parents have a different-class alive entity in production 3x3 physical locality. BODY variation is usually present. Next audit structural-class spatial autocorrelation and existing birth-placement/paid-movement/reproduction-timing owners; no mutation/radius/hidden-selector rescue. Selection/V7 HOLD."
+      "note": "Fresh 414101..414132 T/C natal-dispersal panel is uniquely target-frozen after full-runner mechanical integration. Next is single-use raw execution only; spatial D_mix is primary, ecology/joint/ancestry secondary, Selection/V7 HOLD."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -5957,23 +5959,24 @@
     },
     {
       "id": "MECH-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL",
-      "status": "IMPLEMENTED_DEFAULT_OFF_FULL_VALIDATED_EXPRESSION_CUT_QUALIFIED_PREREGISTRATION_NEXT",
+      "status": "IMPLEMENTED_DEFAULT_OFF_FULL_VALIDATED_FRESH_CAUSAL_PANEL_PREREGISTERED_EXECUTION_NEXT",
       "mechanism_kind": "lifecycle-dispersal",
       "statement": "Candidate default-off role-neutral natal dispersal owner: append one inherited life-history scalar locus when enabled; map it to bounded isotropic child-local displacement and a monotonic physical newborn energy debit, with generic fixed-locus two-parent inheritance and no hidden branch/mate target.",
       "unexplained_observation_evidence_ids": [
         "EVID-SUBJECT-HEREDITY-STRUCTURAL-CLASS-LOCAL-MIXING-AUTOCORRELATION-REVIEW"
       ],
       "existing_mechanisms_inadequate_reason": "Ordinary adult locomotion exists and eventually decorrelates parent-child pairs, but v0.508 shows exact structural cloning plus parent-local birth regenerates descendant same-class patches before a material fraction of reproduction opportunities. Fixed jitter is not evolvable/costed, while widening gene5 duplicates a broad adult-movement owner and magnifies a speed/cost coupling issue. A distinct birth-stage life-history owner therefore has an independent admission case, but only mechanical cleanliness is established.",
-      "next_experiment_id": "PREREGISTER_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL",
+      "next_experiment_id": "EXECUTE_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL",
       "evidence_ids": [
         "EVID-SUBJECT-HEREDITY-ROLE-NEUTRAL-STRUCTURAL-MIXING-OWNER-ADMISSION-REVIEW",
         "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-PREFLIGHT",
         "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-ENGINEERING",
         "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW",
-        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-EXPRESSION-CUT-COMMON-PREHISTORY-PREFLIGHT"
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-EXPRESSION-CUT-COMMON-PREHISTORY-PREFLIGHT",
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION"
       ],
-      "question": "Can a preregistered fresh same-enabled-config causal panel show that releasing natal physical expression changes spatial decorrelation without unacceptable ecological cost and, secondarily, improves heritable-contrast/ancestry outcomes?",
-      "note": "Expression-cut mechanics are exact outside newborn x/y/energy. Next is preregistration with full-runner integration preflight, fresh family, fixed horizon/gates/budget and separate spatial/ecology/heredity endpoints; no science has run."
+      "question": "Does the frozen fresh same-enabled-config panel show that releasing one-cell energy-costed natal dispersal increases local structural-class access without assuming hidden mate/genotype semantics, and what ecology/heredity consequences follow secondarily?",
+      "note": "Fresh 414xxx panel is target-frozen; no source has executed. Next unit is single-use raw execution only. Selection/V7 remain HOLD."
     }
   ],
   "mechanism_admission_rule": {
@@ -5985,7 +5988,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREREGISTER_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL"
+    "EXECUTE_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL"
   ],
-  "note": "Natal dispersal expression-cut/common-prehistory mechanics are qualified with zero world steps. Next is a separate fresh preregistration; full-runner integration must still be validated before target freeze. Selection/V7 HOLD."
+  "note": "Natal-dispersal common-prehistory panel is target-frozen on fresh 414101..414132 with D_mix primary and ecology/joint/ancestry secondary. Next is raw execution only; no assessor or Selection/V7 in the execution unit."
 }
