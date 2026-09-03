@@ -1,0 +1,71 @@
+{
+  "schema": "subjectevolution-joint-reproduction-ancestry-endpoint-scope-review-v1",
+  "evidence_class": "SOURCE_FIRST_MECHANICAL_HALT_REPAIR_REVIEW",
+  "classification": "MECHANICAL_ANALYSIS_MATERIALIZER_VS_RUNTIME_ENDPOINT_PUBLICATION_SCOPE_MISMATCH_STUDY_LOCAL_GUARD_REPAIR_ADMITTED",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "partial_scientific_outcome_read": false,
+  "halt": {
+    "canonical_sha256": "62bbee6476cb3b758ad996d4b6b3597d65cd5361c2e79844cba1fb4f3ff267d8",
+    "file_sha256": "ab56455a8aed1a2a98b854e807e2fe7a32b2e503d32b37234a1703cda79a076b",
+    "started_source_count": 16,
+    "final_source_count": 0,
+    "partial_source_count": 16,
+    "seed_result_count": 0,
+    "assessment_exists": false,
+    "failed_seed": 411110,
+    "411xxx_retired": true
+  },
+  "source_contract": {
+    "stage_birth_allocation_resets_runtime_ancestry_endpoint_empty": true,
+    "materializer_can_construct_single_parent_analysis_event_for_ordinary_birth": true,
+    "runtime_publishes_ancestry_endpoint_only_when_exchange_enabled_or_explicit_genetic_parentage_present": true,
+    "joint_explicit_parentage_runtime_endpoint_is_two_parent": true,
+    "analysis_materializability_does_not_imply_runtime_endpoint_publication": true,
+    "shared_runtime_bug": false
+  },
+  "failure": {
+    "retired_runner_compared_runtime_endpoint_for_every_nonempty_birth_batch": true,
+    "independent_disabled_exchange_ordinary_birth_can_have_materialized_single_parent_event_while_runtime_endpoint_remains_empty": true,
+    "failure_is_study_observer_false_parity_gate": true,
+    "scientific_negative": false
+  },
+  "admitted_repair": {
+    "scope": "study-local-only",
+    "always_materialize_birth_events_for_descendant_credit_analysis": true,
+    "runtime_endpoint_parity_expected_guard": "exchange schema != disabled OR allocation.requests.genetic_parentage is not None",
+    "when_runtime_endpoint_expected_compare_all_event_identity_and_parentage_arrays": true,
+    "when_runtime_endpoint_not_expected_require_empty_endpoint": true,
+    "shared_runtime_change": false,
+    "scientific_estimand_change": false,
+    "ecology_change": false,
+    "historical_nonfresh_mechanical_preflight_required_before_new_freshness": true,
+    "preflight_must_cover_ordinary_single_parent_endpoint_absence": true,
+    "preflight_must_cover_explicit_joint_parentage_endpoint_parity": true
+  },
+  "disposition": {
+    "411xxx_resume_rerun_reassessment_authorized": false,
+    "new_fresh_identity_before_preflight_authorized": false,
+    "new_target_before_preflight_authorized": false,
+    "next_component": "REPAIR_AND_PREFLIGHT_JOINT_REPRODUCTION_ANCESTRY_ENDPOINT_SCOPE_RUNNER_V3",
+    "selection_qualification": false,
+    "V7_authorized": false
+  },
+  "source_sha256": {
+    "birth_runtime.py": "759f9a4db252745dcbd7a7ee029ca6aaaf25ed6d935a55bfd1bfc978cad01954",
+    "birth_ancestry.py": "1eba5ed8c287f292c23cb2184247176da4c791bfc4624063cdcb51f644ef9103",
+    "retired_v2_formal_run_panel.py": "7a0ad3f5a8d48ff69e371bc16d5fc59081819032d242e9fc841ee60a2c431e13",
+    "old_reciprocal_v2_run_panel.py": "d90a26860ae52c85a79e2867e8f65e09fae656743934aa858cfd26d000a1da85",
+    "test_joint_reproduction_transaction.py": "eb8f1d9697c06ff55c8c0501518e3a08d2209e28d188421f11689acbb3fc195d"
+  },
+  "source_token_audit": {
+    "stage_resets_endpoint_empty": true,
+    "runtime_endpoint_guard_exchange_or_parentage": true,
+    "materializer_single_parent_default": true,
+    "retired_v2_observer_unconditional_endpoint_compare": true,
+    "old_panel_endpoint_compare_is_conditional": true,
+    "joint_runtime_endpoint_two_parent_tested": true
+  },
+  "claim_boundary": "Mechanical observer-scope disposition only. It does not interpret 411 partial science, alter production ancestry semantics, establish a joint-reproduction effect, or qualify Selection/V7.",
+  "review_canonical_sha256": "d98b7a9dcff40c4d2d26076d2a1e54cf093dfb4c20eb40190c32911d8e96d901"
+}

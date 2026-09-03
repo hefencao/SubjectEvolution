@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_REPAIRED_JOINT_DESCENDANT_ANCESTRY_V2_TARGET_FROZEN_EXECUTION_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_JOINT_DESCENDANT_ANCESTRY_V2_MECHANICAL_ENDPOINT_SCOPE_HALT_REPAIR_PREFLIGHT_NEXT_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2338,8 +2338,8 @@
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "JOINT_REPRODUCTION_OWNER_FULL_VALIDATED_REPAIRED_FRESH_EFFECT_TARGET_FROZEN",
-          "statement": "The production joint-reproduction owner is FULL-validated and the checkpoint-compatible apparatus is now frozen on a fresh repaired v2 target. Owner absence is no longer the immediate blocker; the next question is the single-use 411xxx joint-versus-independent descendant-ancestry effect.",
+          "status": "JOINT_REPRODUCTION_OWNER_FULL_VALIDATED_SCIENTIFIC_EFFECT_OPEN_STUDY_OBSERVER_SCOPE_REPAIR_REQUIRED",
+          "statement": "The production joint-reproduction and ancestry owners remain validated; the fresh v2 effect panel halted on a study-local bounded-endpoint parity mistake, not an owner failure. The next action is mechanical observer-scope repair/preflight, not a new production owner.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2411,10 +2411,12 @@
             "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V1-EXECUTION-HALTED",
             "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-CHECKPOINT-OBSERVER-REPAIR-REVIEW",
             "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-CHECKPOINT-COMPATIBLE-RUNNER-V2-PREFLIGHT",
-            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V2-PREREGISTRATION"
+            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V2-PREREGISTRATION",
+            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V2-EXECUTION-HALTED",
+            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-ANCESTRY-ENDPOINT-SCOPE-REVIEW"
           ],
           "next_experiment_ids": [
-            "EXECUTE_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V2"
+            "REPAIR_AND_PREFLIGHT_JOINT_REPRODUCTION_ANCESTRY_ENDPOINT_SCOPE_RUNNER_V3"
           ]
         },
         {
@@ -2462,8 +2464,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_LEVERAGE_UNIDENTIFIABLE_REPAIRED_FRESH_EFFECT_TARGET_FROZEN_EXECUTION_PENDING",
-          "statement": "Selection leverage remains unidentifiable. The repaired 411xxx joint-versus-independent descendant-ancestry target is frozen but not executed. Selection/V7 remain HOLD pending fresh effect evidence.",
+          "status": "SELECTION_LEVERAGE_UNIDENTIFIABLE_411_PANEL_MECHANICALLY_HALTED_NO_EFFECT_VERDICT",
+          "statement": "Selection leverage remains unidentifiable. The 411xxx effect panel is mechanically halted and unassessed; no direction result exists. Selection/V7 remain HOLD pending repaired fresh evidence.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2527,10 +2529,12 @@
             "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V1-EXECUTION-HALTED",
             "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-CHECKPOINT-OBSERVER-REPAIR-REVIEW",
             "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-CHECKPOINT-COMPATIBLE-RUNNER-V2-PREFLIGHT",
-            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V2-PREREGISTRATION"
+            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V2-PREREGISTRATION",
+            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V2-EXECUTION-HALTED",
+            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-ANCESTRY-ENDPOINT-SCOPE-REVIEW"
           ],
           "next_experiment_ids": [
-            "EXECUTE_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V2"
+            "REPAIR_AND_PREFLIGHT_JOINT_REPRODUCTION_ANCESTRY_ENDPOINT_SCOPE_RUNNER_V3"
           ]
         },
         {
@@ -2580,7 +2584,7 @@
         }
       ],
       "next_experiment_ids": [
-        "EXECUTE_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V2"
+        "REPAIR_AND_PREFLIGHT_JOINT_REPRODUCTION_ANCESTRY_ENDPOINT_SCOPE_RUNNER_V3"
       ],
       "note": "Fresh 409 directly localizes cross-branch co-occurrence loss to production capacity acceptance; zero-Simulation semantics review next."
     },
@@ -5927,7 +5931,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "EXECUTE_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V2"
+    "REPAIR_AND_PREFLIGHT_JOINT_REPRODUCTION_ANCESTRY_ENDPOINT_SCOPE_RUNNER_V3"
   ],
-  "note": "Repaired checkpoint-compatible joint-reproduction descendant-ancestry v2 target is frozen on fresh 411xxx; single-use execution next. Selection/V7 HOLD."
+  "note": "411xxx repaired joint descendant-ancestry panel halted mechanically on study ancestry endpoint publication-scope parity. Source-first study-local repair/preflight next; Selection/V7 HOLD."
 }

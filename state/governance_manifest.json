@@ -68,16 +68,16 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "PREREGISTER_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V2",
-    "status": "COMPLETE_FRESH_411XXX_CHECKSUM_BOUND_REPAIRED_JOINT_DESCENDANT_ANCESTRY_V2_PREREGISTRATION_EXECUTION_NEXT",
-    "purpose": "Freeze the repaired fresh 411xxx single-use joint reproduction descendant-ancestry v2 target without executing any fresh world.",
-    "next_p0": "EXECUTE_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V2"
+    "id": "REVIEW_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_ENDPOINT_SCOPE_AFTER_411_HALT",
+    "status": "COMPLETE_ANALYSIS_MATERIALIZER_RUNTIME_ENDPOINT_SCOPE_MISMATCH_STUDY_LOCAL_REPAIR_ADMITTED",
+    "purpose": "Freeze the 411xxx mechanical endpoint-scope halt and admit only a study-local mirror-production publication guard repair without interpreting partial science.",
+    "next_p0": "REPAIR_AND_PREFLIGHT_JOINT_REPRODUCTION_ANCESTRY_ENDPOINT_SCOPE_RUNNER_V3"
   },
-  "active_experiment_id": "PREREGISTER_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V2",
+  "active_experiment_id": "REVIEW_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_ENDPOINT_SCOPE_AFTER_411_HALT",
   "next_experiment_ids": [
-    "EXECUTE_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V2"
+    "REPAIR_AND_PREFLIGHT_JOINT_REPRODUCTION_ANCESTRY_ENDPOINT_SCOPE_RUNNER_V3"
   ],
-  "active_iteration_source": "docs/迭代/v0.495_repaired_fresh_joint_reproduction_descendant_ancestry_fitness_v2预注册.md",
+  "active_iteration_source": "docs/迭代/v0.496_joint_reproduction_descendant_ancestry_runtime_endpoint_scope_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0"
   ],

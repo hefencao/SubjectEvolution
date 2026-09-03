@@ -13626,6 +13626,104 @@
         "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW"
       ],
       "claim_boundary": "Preregistration evidence only. It freezes repaired fresh source identities, checkpoint-compatible causal apparatus, estimand, budget, stop rules and single-use execution identity. It contains zero fresh scientific world execution and cannot establish a fitness effect, isolate a joint-transaction submechanism, qualify Selection/V7 or authorize ecology/mate changes."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V2-EXECUTION-HALTED",
+      "experiment_id": "EXECUTE_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V2",
+      "evidence_class": "DEVELOPMENT_CAUSAL_PANEL_EXECUTION_HALTED",
+      "status": "HALTED_MECHANICAL_ANCESTRY_ENDPOINT_SCOPE_ASSESSMENT_FORBIDDEN",
+      "source_doc": "docs/results/SUBJECT_HEREDITY_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_V2_EXECUTION_HALTED.md",
+      "simulation_runs": 16,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "summary": "Single-use 411xxx panel halted fail-closed on seed 411110 during study-local ancestry endpoint parity; 16 partial, 0 final, 0 seed_result, no execution manifest, no assessment and no scientific verdict.",
+      "findings": {
+        "target_canonical_sha256": "8291621e2bbd820c46033c73cb3a1bc8dae359bf3946ef5ef2816e51390c6c89",
+        "target_file_sha256": "9294ea123246e7f15d8cf20c433af13fff9666f7b92a9242365b78ddbf43e710",
+        "fresh_family": "411xxx",
+        "formal_invocation_count": 1,
+        "started_seeds": [
+          411101,
+          411102,
+          411103,
+          411104,
+          411105,
+          411106,
+          411107,
+          411108,
+          411109,
+          411110,
+          411111,
+          411112,
+          411113,
+          411114,
+          411115,
+          411116
+        ],
+        "final_source_count": 0,
+        "partial_source_count": 16,
+        "seed_result_count": 0,
+        "failed_seed": 411110,
+        "failure_classification": "MECHANICAL_STUDY_OBSERVER_RUNTIME_ENDPOINT_SCOPE_MISMATCH",
+        "scientific_outcome_interpreted": false,
+        "assessment_invoked": false,
+        "411xxx_retired": true,
+        "resume_rerun_reassessment_authorized": false,
+        "halt_manifest_canonical_sha256": "62bbee6476cb3b758ad996d4b6b3597d65cd5361c2e79844cba1fb4f3ff267d8",
+        "halt_manifest_file_sha256": "ab56455a8aed1a2a98b854e807e2fe7a32b2e503d32b37234a1703cda79a076b",
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "artifacts": [
+        "docs/results/SUBJECT_HEREDITY_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_V2_EXECUTION_HALTED.md",
+        "/home/unkloser/projects/SubjectEvolution-results/heredity_joint_reproduction_descendant_ancestry_fitness_v2/halt_manifest.json"
+      ],
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_joint_reproduction_descendant_ancestry_fitness_v2",
+      "report_sha256": "ab56455a8aed1a2a98b854e807e2fe7a32b2e503d32b37234a1703cda79a076b",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V2-PREREGISTRATION"
+      ],
+      "claim_boundary": "Mechanical halt provenance only. No partial source science, direction gate, fitness effect, Selection or V7 conclusion; 411xxx may not be resumed, rerun or assessed."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-ANCESTRY-ENDPOINT-SCOPE-REVIEW",
+      "experiment_id": "REVIEW_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_ENDPOINT_SCOPE_AFTER_411_HALT",
+      "evidence_class": "SOURCE_FIRST_MECHANICAL_HALT_REPAIR_REVIEW",
+      "status": "ANALYSIS_MATERIALIZER_RUNTIME_ENDPOINT_SCOPE_DISTINCTION_STUDY_LOCAL_REPAIR_ADMITTED",
+      "source_doc": "docs/迭代/v0.496_joint_reproduction_descendant_ancestry_runtime_endpoint_scope_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "d98b7a9dcff40c4d2d26076d2a1e54cf093dfb4c20eb40190c32911d8e96d901",
+        "review_file_sha256": "79dca7846c81030e4f8fd929bb148a709b27b710a1b7c1a97314cf4b5e7ec311",
+        "materializer_single_parent_analysis_event_valid": true,
+        "runtime_endpoint_publication_guard_exchange_or_explicit_parentage": true,
+        "retired_runner_unconditional_runtime_endpoint_compare": true,
+        "failure_is_study_observer_false_parity": true,
+        "shared_runtime_bug": false,
+        "admit_study_local_guard_repair": true,
+        "always_materialize_analysis_events": true,
+        "ordinary_no-parentage_runtime_endpoint_must_be_empty": true,
+        "explicit_parentage_runtime_endpoint_exact_parity_required": true,
+        "historical_nonfresh_preflight_required": true,
+        "411xxx_retired": true,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "REPAIR_AND_PREFLIGHT_JOINT_REPRODUCTION_ANCESTRY_ENDPOINT_SCOPE_RUNNER_V3"
+      },
+      "artifacts": [
+        "docs/迭代/v0.496_joint_reproduction_descendant_ancestry_runtime_endpoint_scope_source-first审查.md",
+        "studies/heredity_joint_reproduction_ancestry_endpoint_scope_review_v1/README.md",
+        "studies/heredity_joint_reproduction_ancestry_endpoint_scope_review_v1/run_review.py",
+        "studies/heredity_joint_reproduction_ancestry_endpoint_scope_review_v1/review.json",
+        "studies/heredity_joint_reproduction_ancestry_endpoint_scope_review_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V2-EXECUTION-HALTED",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-CHECKPOINT-COMPATIBLE-RUNNER-V2-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation apparatus-scope review only. It does not alter production ancestry semantics, interpret 411 partial science, prove a joint fitness effect, or qualify Selection/V7."
     }
   ]
 }

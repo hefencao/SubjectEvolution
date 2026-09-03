@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V2",
+  "active_experiment_id": "REVIEW_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_ENDPOINT_SCOPE_AFTER_411_HALT",
   "next_experiment_ids": [
-    "EXECUTE_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V2"
+    "REPAIR_AND_PREFLIGHT_JOINT_REPRODUCTION_ANCESTRY_ENDPOINT_SCOPE_RUNNER_V3"
   ],
   "experiments": [
     {
@@ -30337,12 +30337,12 @@
     {
       "id": "EXECUTE_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V2",
       "type": "MAINLINE_EXECUTION",
-      "status": "PENDING_FROZEN_411XXX_SINGLE_USE_EXECUTION",
+      "status": "HALTED_MECHANICAL_ANCESTRY_ENDPOINT_SCOPE_ASSESSMENT_FORBIDDEN_FRESH_TARGET_REQUIRED",
       "evidence_class": "DEVELOPMENT_CAUSAL_PANEL",
       "new_mechanism": false,
       "purpose": "Execute exactly once the immutable repaired v2 411xxx joint-versus-independent descendant-ancestry panel, then run independent raw-only assessment only after mechanical 32/32 completion.",
       "parent_experiment_id": "PREREGISTER_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V2",
-      "source_doc": "docs/迭代/v0.495_repaired_fresh_joint_reproduction_descendant_ancestry_fitness_v2预注册.md",
+      "source_doc": "docs/results/SUBJECT_HEREDITY_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_V2_EXECUTION_HALTED.md",
       "stop_conditions": [
         "Use only target canonical 8291621e2bbd820c46033c73cb3a1bc8dae359bf3946ef5ef2816e51390c6c89.",
         "Use only seeds 411101..411132 and the frozen v2 single-use result root.",
@@ -30352,8 +30352,8 @@
         "Selection/V7 remain HOLD regardless of development-grade outcome."
       ],
       "protocol": {
-        "execution_started": false,
-        "formal_invocation_count": 0,
+        "execution_started": true,
+        "formal_invocation_count": 1,
         "target_canonical_sha256": "8291621e2bbd820c46033c73cb3a1bc8dae359bf3946ef5ef2816e51390c6c89",
         "target_file_sha256": "9294ea123246e7f15d8cf20c433af13fff9666f7b92a9242365b78ddbf43e710",
         "fresh_seed_family": "411xxx",
@@ -30404,13 +30404,126 @@
         "independent_raw_only_assessment": true,
         "checkpoint_compatible_runner_preflight_passed": true,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "started_seed_count": 16,
+        "started_seeds": [
+          411101,
+          411102,
+          411103,
+          411104,
+          411105,
+          411106,
+          411107,
+          411108,
+          411109,
+          411110,
+          411111,
+          411112,
+          411113,
+          411114,
+          411115,
+          411116
+        ],
+        "final_seed_count": 0,
+        "partial_seed_count": 16,
+        "seed_result_count": 0,
+        "execution_manifest_exists": false,
+        "assessment_exists": false,
+        "failed_seed": 411110,
+        "failed_stage": "independent landmark birth-runtime ancestry observer parity check",
+        "failure_classification": "MECHANICAL_STUDY_OBSERVER_RUNTIME_ENDPOINT_SCOPE_MISMATCH",
+        "scientific_verdict": "NONE_EXECUTION_HALTED_BEFORE_PANEL",
+        "411xxx_retired": true,
+        "resume_rerun_reassessment_authorized": false,
+        "halt_manifest_canonical_sha256": "62bbee6476cb3b758ad996d4b6b3597d65cd5361c2e79844cba1fb4f3ff267d8",
+        "halt_manifest_file_sha256": "ab56455a8aed1a2a98b854e807e2fe7a32b2e503d32b37234a1703cda79a076b"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V2-PREREGISTRATION",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V2-EXECUTION-HALTED"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Single-use repaired 411xxx execution halted mechanically on seed 411110 during independent-landmark ancestry observer parity. 16 sources started, 0 final, 16 partial, 0 seed_result, no execution manifest and no assessment. Production ordinary disabled-exchange births may have a materialized single-parent analysis event while the bounded runtime ancestry endpoint intentionally remains empty; the study observer compared them unconditionally. No partial science was interpreted. 411xxx/target/root are retired.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_ENDPOINT_SCOPE_AFTER_411_HALT"
+      ]
+    },
+    {
+      "id": "REVIEW_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_ENDPOINT_SCOPE_AFTER_411_HALT",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "COMPLETE_ANALYSIS_MATERIALIZER_RUNTIME_ENDPOINT_SCOPE_MISMATCH_STUDY_LOCAL_REPAIR_ADMITTED",
+      "evidence_class": "SOURCE_FIRST_MECHANICAL_HALT_REPAIR_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Freeze the 411xxx mechanical halt and distinguish analysis ancestry materialization from bounded runtime endpoint publication before any replacement target.",
+      "parent_experiment_id": "EXECUTE_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V2",
+      "source_doc": "docs/迭代/v0.496_joint_reproduction_descendant_ancestry_runtime_endpoint_scope_source-first审查.md",
+      "stop_conditions": [
+        "Zero Simulation/world steps and no partial scientific outcome interpretation in this review.",
+        "Keep 411xxx permanently retired; no resume/rerun/reassessment.",
+        "Do not alter shared runtime ancestry endpoint semantics or v0.491 scientific estimand.",
+        "Admit only study-local endpoint-scope guard repair mirroring production publication semantics.",
+        "Require historical/nonfresh mechanical preflight of ordinary endpoint absence and explicit joint-parentage parity before any new freshness.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "partial_scientific_outcome_read": false,
+        "halt_manifest_canonical_sha256": "62bbee6476cb3b758ad996d4b6b3597d65cd5361c2e79844cba1fb4f3ff267d8",
+        "review_canonical_sha256": "d98b7a9dcff40c4d2d26076d2a1e54cf093dfb4c20eb40190c32911d8e96d901",
+        "shared_runtime_change": false,
+        "scientific_estimand_change": false,
+        "411xxx_reuse": false,
+        "new_freshness_before_preflight": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V2-PREREGISTRATION"
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V2-EXECUTION-HALTED",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-ANCESTRY-ENDPOINT-SCOPE-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending execution only; 411xxx formal result root is absent and no fresh world has run.",
+      "result_summary": "Source-first review identifies a study-observer false parity gate: ordinary one-parent analysis events can exist while runtime last_birth_ancestry_events remains empty under disabled exchange without explicit genetic parentage. Only a study-local mirror-production-guard repair plus historical preflight is admitted; no science verdict.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REPAIR_AND_PREFLIGHT_JOINT_REPRODUCTION_ANCESTRY_ENDPOINT_SCOPE_RUNNER_V3"
+      ]
+    },
+    {
+      "id": "REPAIR_AND_PREFLIGHT_JOINT_REPRODUCTION_ANCESTRY_ENDPOINT_SCOPE_RUNNER_V3",
+      "type": "MAINLINE_REPAIR_PREFLIGHT",
+      "status": "PENDING_STUDY_LOCAL_ANCESTRY_ENDPOINT_SCOPE_REPAIR_HISTORICAL_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Repair only the study-local birth ancestry observer publication guard and prove ordinary single-parent endpoint absence plus explicit joint-parentage parity on historical/nonfresh mechanics before any new fresh identity.",
+      "parent_experiment_id": "REVIEW_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_ENDPOINT_SCOPE_AFTER_411_HALT",
+      "source_doc": "docs/迭代/v0.496_joint_reproduction_descendant_ancestry_runtime_endpoint_scope_source-first审查.md",
+      "stop_conditions": [
+        "Do not modify shared runtime/config/ecology/scientific estimand.",
+        "Do not run or assess 411xxx.",
+        "Do not select a new fresh family before historical mechanical preflight passes.",
+        "Always materialize analysis ancestry events; mirror production endpoint publication guard for runtime parity checks.",
+        "Preflight uses historical/nonfresh identity only and performs no scientific effect assessment.",
+        "Selection/V7 HOLD."
+      ],
+      "protocol": {
+        "shared_runtime_change": false,
+        "fresh_seed_selection_allowed": false,
+        "historical_nonfresh_preflight_required": true,
+        "ordinary_single_parent_endpoint_absence_required": true,
+        "explicit_joint_parentage_endpoint_parity_required": true,
+        "new_target_freeze_allowed": false,
+        "411xxx_reuse": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V2-EXECUTION-HALTED",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-ANCESTRY-ENDPOINT-SCOPE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending study-local repair/preflight only; no fresh identity or replacement target is authorized yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

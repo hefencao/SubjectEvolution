@@ -5220,6 +5220,30 @@
         "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-CHECKPOINT-COMPATIBLE-RUNNER-V2-PREFLIGHT"
       ],
       "next_p0": "EXECUTE_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V2"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V2-EXECUTION-HALTED",
+      "experiment_id": "EXECUTE_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V2",
+      "status": "EXECUTION_HALTED_MECHANICAL_ANCESTRY_ENDPOINT_SCOPE_REVIEW_REQUIRED_FRESH_TARGET_ONLY",
+      "source_doc": "docs/results/SUBJECT_HEREDITY_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_V2_EXECUTION_HALTED.md",
+      "decision": "Freeze the sole 411xxx execution exactly as observed: 16 started partial sources, 0 final, 0 seed_result, no execution manifest and no assessment. Do not interpret partial science, resume, rerun or reassess. The failure is mechanical in the study-local ancestry endpoint observer. Route only to source-first endpoint-scope review; Selection/V7 HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V2-EXECUTION-HALTED",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V2-PREREGISTRATION"
+      ],
+      "next_p0": "REVIEW_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_ENDPOINT_SCOPE_AFTER_411_HALT"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-JOINT-REPRODUCTION-ANCESTRY-ENDPOINT-SCOPE-REVIEW",
+      "experiment_id": "REVIEW_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_ENDPOINT_SCOPE_AFTER_411_HALT",
+      "status": "ADMIT_STUDY_LOCAL_RUNTIME_ENDPOINT_PUBLICATION_GUARD_REPAIR_HISTORICAL_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.496_joint_reproduction_descendant_ancestry_runtime_endpoint_scope_source-first审查.md",
+      "decision": "Keep production ancestry endpoint semantics and the v0.491 causal estimand unchanged. Analysis may materialize ordinary single-parent events even when runtime endpoint publication is intentionally absent. Repair only the study observer: always retain materialized analysis events; compare runtime endpoint exactly only when exchange is enabled or explicit genetic_parentage exists, otherwise require the endpoint to remain empty. Before any new fresh identity, require historical/nonfresh preflight covering both ordinary endpoint absence and explicit joint-parentage parity. 411xxx remains retired; Selection/V7 HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V2-EXECUTION-HALTED",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-ANCESTRY-ENDPOINT-SCOPE-REVIEW"
+      ],
+      "next_p0": "REPAIR_AND_PREFLIGHT_JOINT_REPRODUCTION_ANCESTRY_ENDPOINT_SCOPE_RUNNER_V3"
     }
   ]
 }
