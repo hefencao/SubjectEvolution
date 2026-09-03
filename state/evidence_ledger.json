@@ -15054,6 +15054,55 @@
         "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RUNNER-HORIZON-REPAIR-PREFLIGHT"
       ],
       "claim_boundary": "Preregistration evidence only. It freezes a fresh replacement T/C local-structural-mixing panel and repaired replay-config validity boundary; it reports no fresh effect, ecology/heredity benefit, Selection qualification or V7 authorization."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-RAW-EXECUTION-V2",
+      "experiment_id": "EXECUTE_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2",
+      "evidence_class": "FORMAL_RAW_EXECUTION",
+      "status": "COMPLETE_RAW_32_OF_32_ASSESSMENT_NOT_RUN",
+      "source_doc": "docs/迭代/v0.519_inherited_natal_dispersal_common_prehistory_causal_panel_v2_raw_execution.md",
+      "simulation_runs": 32,
+      "simulation_step_calls": 66049,
+      "formal": true,
+      "findings": {
+        "target_canonical_sha256": "5d2a47c310a5961a916e262b79697cfa1ac6fc06bc80fdabff52a1153fd304c5",
+        "target_file_sha256": "3cb46974c8723c6ed8b7e09449f73f1dd82d347c4ba7a576999c94b6f5795115",
+        "source_count": 32,
+        "completed_source_count": 32,
+        "partial_source_count": 0,
+        "requested_max_workers": 16,
+        "resolved_max_workers": 16,
+        "total_world_steps": 66049,
+        "maximum_total_world_steps": 98368,
+        "budget_respected": true,
+        "world_steps_min_per_source": 2060,
+        "world_steps_max_per_source": 2072,
+        "execution_file_sha256": "af18f6825cebc56d5e5fd1baadcbb47fcda3f729e1ac0f89d96163180bbbc7ce",
+        "raw_record_identity_manifest_sha256": "0ba0c10ee33bd6679d8629de1e52ca541a7b2bdf37345c5826c7bf5bf3517c0d",
+        "all_record_target_and_canonical_checksums_valid": true,
+        "stdout_log_count": 32,
+        "stderr_log_count": 32,
+        "nonempty_stderr_log_count": 0,
+        "scientific_assessment_performed": false,
+        "assessment_json_absent": true,
+        "artifact_manifest_absent": true,
+        "automatic_rerun_resume_overwrite": false,
+        "scientific_sign_read_for_execution_decision": false,
+        "formal_panel_invocation_count": 1,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "ASSESS_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2"
+      },
+      "artifacts": [
+        "/home/unkloser/projects/SubjectEvolution-results/heredity_natal_dispersal_common_prehistory_causal_panel_v2/execution.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION-V2"
+      ],
+      "claim_boundary": "Mechanical formal execution evidence only. It establishes completeness, frozen identity and budget compliance but deliberately does not report exposure support, D_mix values/direction/median or effect qualification. Independent assessment remains separate; Selection/V7 remain unqualified.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_natal_dispersal_common_prehistory_causal_panel_v2",
+      "execution_file_sha256": "af18f6825cebc56d5e5fd1baadcbb47fcda3f729e1ac0f89d96163180bbbc7ce",
+      "raw_record_identity_manifest_sha256": "0ba0c10ee33bd6679d8629de1e52ca541a7b2bdf37345c5826c7bf5bf3517c0d"
     }
   ]
 }

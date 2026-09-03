@@ -5520,6 +5520,18 @@
         "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION-V2"
       ],
       "next_p0": "EXECUTE_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-RAW-EXECUTION-V2",
+      "experiment_id": "EXECUTE_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2",
+      "status": "ACCEPT_COMPLETE_RAW_EXECUTION_INDEPENDENT_ASSESSMENT_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.519_inherited_natal_dispersal_common_prehistory_causal_panel_v2_raw_execution.md",
+      "decision": "Accept the single-use v2 raw execution as mechanically complete without scientific interpretation: 32/32 final sources, zero partials, 66,049/98,368 world steps, exact frozen target/record checksums, zero nonempty stderr, and runner assessment=false. Do not rerun or change the frozen contract. Route only to the preregistered independent raw-only assessor; record its result separately. Selection/V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION-V2",
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-RAW-EXECUTION-V2"
+      ],
+      "next_p0": "ASSESS_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2"
     }
   ]
 }
