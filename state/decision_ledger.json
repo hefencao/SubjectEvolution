@@ -5364,6 +5364,18 @@
         "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-RAW-EXECUTION"
       ],
       "next_p0": "ASSESS_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-ASSESSMENT",
+      "experiment_id": "ASSESS_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL",
+      "status": "REJECT_POSITIVE_STRUCTURAL_COMPOSITION_EFFECT_ACCEPT_EXACT_NULL_NULL_ATTRIBUTION_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/results/HEREDITY_JOINT_REPRODUCTION_THREE_ARM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL.md",
+      "decision": "Accept the frozen formal assessment: exposure support is sufficient (26/32), but D_SG is exactly zero for every preregistered source, with 0/32 positive versus 24 required and median 0. Positive SubjectVM structural-composition contribution is not qualified. D_full is sparse nonzero while D_remaining is identical, so the endpoint-visible joint effect is not attributable to SubjectVM structural composition. Because fresh cut byte-effectiveness was not recorded, do not infer universal structural uselessness; route next only to zero-step frozen-raw null attribution. Do not rerun or retune; Selection/V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-RAW-EXECUTION",
+        "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-ASSESSMENT"
+      ],
+      "next_p0": "REVIEW_JOINT_REPRODUCTION_THREE_ARM_STRUCTURAL_COMPOSITION_NULL_ATTRIBUTION_SOURCE_FIRST"
     }
   ]
 }

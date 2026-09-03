@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_JOINT_THREE_ARM_RAW_COMPLETE_INDEPENDENT_ASSESSMENT_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_JOINT_STRUCTURAL_COMPOSITION_EXACT_NULL_NULL_ATTRIBUTION_NEXT_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2602,9 +2602,9 @@
         }
       ],
       "next_experiment_ids": [
-        "ASSESS_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL"
+        "REVIEW_JOINT_REPRODUCTION_THREE_ARM_STRUCTURAL_COMPOSITION_NULL_ATTRIBUTION_SOURCE_FIRST"
       ],
-      "note": "412xxx historical result remains frozen. v0.504 froze the fresh I/J/J-SH0 estimand; v0.505 raw 413xxx execution completed 32/32 with zero partials and within budget, but no D_SG/support/direction assessment has run. Next only the frozen independent raw-only assessor; no source rerun or contract retuning. Selection/V7 HOLD."
+      "note": "Fresh 413xxx three-arm formal has adequate support (26/32) but D_SG=0 for all 32 sources; positive structural-composition effect not qualified. D_full and D_remaining are identical. Cut applied 60 times, but byte-effectiveness was not recorded; next only zero-step frozen-raw null attribution. Selection/V7 HOLD."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -5949,7 +5949,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "ASSESS_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL"
+    "REVIEW_JOINT_REPRODUCTION_THREE_ARM_STRUCTURAL_COMPOSITION_NULL_ATTRIBUTION_SOURCE_FIRST"
   ],
-  "note": "v0.505 raw three-arm execution is mechanically complete (32/32, 0 partial, 92,893/131,168) without scientific assessment. Next only independent frozen assessor; source rerun/retuning forbidden. Selection/V7 HOLD."
+  "note": "v0.506 independent assessment: support 26/32, all 32 D_SG exact zero, positive structural-composition effect not qualified. Next only zero-step frozen-raw null attribution; no rerun/retuning. Selection/V7 HOLD."
 }

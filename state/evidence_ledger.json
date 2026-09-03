@@ -14319,6 +14319,52 @@
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_joint_reproduction_three_arm_structural_composition_v1",
       "execution_file_sha256": "5a933582162cc050c71ee443e28dfbc699e5b3cf844c38816930c67bd870cdb1",
       "raw_record_identity_manifest_sha256": "188b618298383afe3043b6b7ed4ca171c42a324d683c2baacc11008b6c526571"
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-ASSESSMENT",
+      "experiment_id": "ASSESS_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL",
+      "evidence_class": "FORMAL_ASSESSMENT",
+      "status": "COMMON_EXPOSURE_SUPPORTED_POSITIVE_STRUCTURAL_COMPOSITION_EFFECT_NOT_QUALIFIED_EXACT_NULL",
+      "source_doc": "docs/results/HEREDITY_JOINT_REPRODUCTION_THREE_ARM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": true,
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_joint_reproduction_three_arm_structural_composition_v1",
+      "assessment_file_sha256": "bec4ed7724ecf00a4c93dcecfa6bbb78c0b4edd592c668d223fdec00486f7f42",
+      "artifact_manifest_file_sha256": "f7cad88fd8a9bc431393d3dab47dacc108dec0dd923664ee369d9c7b51bd4e72",
+      "findings": {
+        "assessment_canonical_sha256": "b7dbece5bce566b7cf8e66b43feb7018263d1ecb2a15e84be54caa6343f97408",
+        "artifact_manifest_canonical_sha256": "dd57eaa13ab40ef1486e3ba31bb85213da24690267f9a9a8f88f61c4ee8c309d",
+        "source_count": 32,
+        "effective_exposure_source_count": 26,
+        "minimum_effective_exposure_sources": 8,
+        "support_sufficient": true,
+        "all_source_D_SG_values_all_exact_zero": true,
+        "positive_all_source_D_SG_count": 0,
+        "required_positive_all_source_D_SG_count": 24,
+        "all_source_D_SG_median": 0.0,
+        "development_grade_positive_structural_composition_effect": false,
+        "secondary_D_full_mean": 0.05078125,
+        "secondary_D_full_median": 0.0,
+        "secondary_D_remaining_mean": 0.05078125,
+        "secondary_D_remaining_median": 0.0,
+        "structural_cut_applied_joint_newborn_count_total": 60,
+        "post_treatment_cut_effectiveness_used_as_censor_or_gate": false,
+        "hidden_contrast_used_for_source_or_treatment_selection": false,
+        "landmark_birth_count_raw_field_valid_for_scientific_use": false,
+        "landmark_birth_count_field_used_by_assessor": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "REVIEW_JOINT_REPRODUCTION_THREE_ARM_STRUCTURAL_COMPOSITION_NULL_ATTRIBUTION_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "/home/unkloser/projects/SubjectEvolution-results/heredity_joint_reproduction_three_arm_structural_composition_v1/assessment.json",
+        "/home/unkloser/projects/SubjectEvolution-results/heredity_joint_reproduction_three_arm_structural_composition_v1/artifact_manifest.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-RAW-EXECUTION"
+      ],
+      "claim_boundary": "Formal assessment supports an exact-null all-source contribution of SubjectVM structural composition to the frozen descendant-ancestry endpoint under this regime. It does not prove universal uselessness, BODY-specific effects, or whether each applied cut changed bytes. Secondary mislabeled landmark birth-count fields are excluded. Selection/V7 remain unqualified."
     }
   ]
 }

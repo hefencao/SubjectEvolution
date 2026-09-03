@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL",
+  "active_experiment_id": "ASSESS_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL",
   "next_experiment_ids": [
-    "ASSESS_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL"
+    "REVIEW_JOINT_REPRODUCTION_THREE_ARM_STRUCTURAL_COMPOSITION_NULL_ATTRIBUTION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -31183,12 +31183,12 @@
     {
       "id": "ASSESS_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL",
       "type": "FORMAL_ASSESSMENT",
-      "status": "PENDING_SINGLE_USE_INDEPENDENT_RAW_ONLY_ASSESSMENT",
+      "status": "COMPLETE_COMMON_EXPOSURE_SUPPORTED_POSITIVE_STRUCTURAL_COMPOSITION_EFFECT_NOT_QUALIFIED_NULL_ATTRIBUTION_NEXT_SELECTION_HOLD",
       "evidence_class": "FRESH_CAUSAL_PANEL_ASSESSMENT",
       "new_mechanism": false,
       "purpose": "Run the preregistered independent raw-only assessor exactly once over the completed 413xxx I/J/J-SH0 raw root; do not rerun or mutate sources.",
       "parent_experiment_id": "EXECUTE_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL",
-      "source_doc": "docs/迭代/v0.505_joint_reproduction_three_arm_subjectvm_structural_composition_raw_execution.md",
+      "source_doc": "docs/results/HEREDITY_JOINT_REPRODUCTION_THREE_ARM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL.md",
       "stop_conditions": [
         "Consume only the existing completed result root and exact frozen target; never rerun or mutate any seed source.",
         "Require 32/32 records, zero partials, exact record/target identities and execution assessment=false before assessment.",
@@ -31208,14 +31208,68 @@
         "assessment_single_use": true,
         "source_rerun_authorized": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "assessment_canonical_sha256": "b7dbece5bce566b7cf8e66b43feb7018263d1ecb2a15e84be54caa6343f97408",
+        "assessment_file_sha256": "bec4ed7724ecf00a4c93dcecfa6bbb78c0b4edd592c668d223fdec00486f7f42",
+        "artifact_manifest_canonical_sha256": "dd57eaa13ab40ef1486e3ba31bb85213da24690267f9a9a8f88f61c4ee8c309d",
+        "artifact_manifest_file_sha256": "f7cad88fd8a9bc431393d3dab47dacc108dec0dd923664ee369d9c7b51bd4e72",
+        "effective_exposure_source_count": 26,
+        "minimum_effective_exposure_sources": 8,
+        "all_source_D_SG_zero_count": 32,
+        "positive_all_source_D_SG_count": 0,
+        "required_positive_all_source_D_SG_count": 24,
+        "all_source_D_SG_median": 0.0,
+        "development_grade_positive_structural_composition_effect": false,
+        "D_full_mean": 0.05078125,
+        "D_full_median": 0.0,
+        "D_remaining_mean": 0.05078125,
+        "D_remaining_median": 0.0,
+        "structural_cut_applied_joint_newborn_count_total": 60
       },
       "evidence_ids": [
         "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-PREREGISTRATION",
-        "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-RAW-EXECUTION"
+        "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-RAW-EXECUTION",
+        "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-ASSESSMENT"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Independent single-use assessment complete. Support 26/32 >=8. All 32 preregistered D_SG values are exactly 0.0; positive 0/32 vs required 24 and median 0, so positive SubjectVM structural-composition effect is not qualified. D_full has sparse nonzero values but D_remaining is identical. Cut applied to 60 joint newborns. Fresh cut byte-effectiveness was not recorded; route next only to frozen-raw zero-step null attribution. Selection/V7 HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_JOINT_REPRODUCTION_THREE_ARM_STRUCTURAL_COMPOSITION_NULL_ATTRIBUTION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_JOINT_REPRODUCTION_THREE_ARM_STRUCTURAL_COMPOSITION_NULL_ATTRIBUTION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_STEP_FROZEN_RAW_STRUCTURAL_NULL_ATTRIBUTION",
+      "evidence_class": "FROZEN_RAW_SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Using only preserved 413xxx raw/checkpoint artifacts and zero Simulation.step, distinguish treatment-start SubjectVM structural-contrast starvation from the observable boundary of a byte-effective-but-endpoint-null interpretation before admitting any new mutation/mixing/matcher mechanism.",
+      "parent_experiment_id": "ASSESS_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL",
+      "source_doc": "docs/results/HEREDITY_JOINT_REPRODUCTION_THREE_ARM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL.md",
+      "stop_conditions": [
+        "No Simulation.step, no source rerun, no formal target/result mutation and no reassessment of the frozen primary.",
+        "Use hidden SubjectVM/BODY contrast only as observer diagnostics on already fixed sources; never retroactively censor, replace or redefine treatment exposure.",
+        "Prefer direct treatment-start checkpoint structural comparison and preserved raw provenance; state explicitly what later cut byte-effectiveness cannot be recovered from frozen artifacts.",
+        "Do not change mutation/development, matcher, radius, density, ecology, donor semantics or Selection/V7 in this review.",
+        "If contrast starvation is supported, compare mechanism owners/costs source-first in a later independent unit rather than tuning the formal panel."
+      ],
+      "protocol": {
+        "simulation_step_calls": 0,
+        "source_rerun_authorized": false,
+        "formal_reassessment_authorized": false,
+        "target_mutation_authorized": false,
+        "frozen_source_count": 32,
+        "effective_exposure_source_count": 26,
+        "hidden_contrast_observer_only": true,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-ASSESSMENT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending independent raw-only assessment; raw execution is complete but no scientific direction/qualification has been assessed.",
+      "result_summary": "Pending zero-step frozen-raw null attribution after exact-null structural-composition formal result.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
