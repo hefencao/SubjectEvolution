@@ -1,0 +1,24 @@
+{
+  "schema": "se-line-budget-policy-v1",
+  "minimum_hard_reserve_fraction": 0.10,
+  "entries": [
+    {"path": "src/se/runtime/sim.py", "kind": "source", "hard_limit_exclusive": 2500, "working_limit_exclusive": 2250},
+    {"path": "src/se/knowledge/system.py", "kind": "source", "hard_limit_exclusive": 1500, "working_limit_exclusive": 1350},
+    {"path": "src/se/__main__.py", "kind": "source", "hard_limit_exclusive": 15, "working_limit_exclusive": 10},
+    {"path": "docs/ARCHITECTURE.md", "kind": "active-doc", "hard_limit_exclusive": 500, "working_limit_exclusive": 450},
+    {"path": "docs/PROJECT_CHARTER.md", "kind": "active-doc", "hard_limit_exclusive": 500, "working_limit_exclusive": 450},
+    {"path": "docs/PROJECT_GOVERNANCE.md", "kind": "active-doc", "hard_limit_exclusive": 300, "working_limit_exclusive": 270},
+    {"path": "AGENTS.md", "kind": "entrypoint", "hard_limit_exclusive": 120, "working_limit_exclusive": 100},
+    {"path": "docs/WORKFLOW_PROFILES.md", "kind": "active-doc", "hard_limit_exclusive": 260, "working_limit_exclusive": 230},
+    {"path": ".agents/skills/subjectevolution-git/SKILL.md", "kind": "skill", "hard_limit_exclusive": 220, "working_limit_exclusive": 190},
+    {"path": ".agents/skills/subjectevolution-docs/SKILL.md", "kind": "skill", "hard_limit_exclusive": 220, "working_limit_exclusive": 190},
+    {"path": ".agents/skills/subjectevolution-experiments/SKILL.md", "kind": "skill", "hard_limit_exclusive": 220, "working_limit_exclusive": 190},
+    {"path": ".agents/skills/subjectevolution-size-governance/SKILL.md", "kind": "skill", "hard_limit_exclusive": 220, "working_limit_exclusive": 190},
+    {"path": "docs/TESTING.md", "kind": "active-doc", "hard_limit_exclusive": 180, "working_limit_exclusive": 150},
+    {"path": "docs/PROJECT_STATUS.md", "kind": "active-doc", "hard_limit_exclusive": 160, "working_limit_exclusive": 140},
+    {"path": "docs/SCIENTIFIC_ISSUES.md", "kind": "active-doc", "hard_limit_exclusive": 180, "working_limit_exclusive": 150},
+    {"path": "docs/PARTITIONED_SUBJECT_GRAPH_VM.md", "kind": "active-doc", "hard_limit_exclusive": 450, "working_limit_exclusive": 400},
+    {"path": "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md", "kind": "active-doc", "hard_limit_exclusive": 550, "working_limit_exclusive": 490},
+    {"path": "docs/INTERVENTION_PROTOCOL.md", "kind": "active-doc", "hard_limit_exclusive": 100, "working_limit_exclusive": 80}
+  ]
+}

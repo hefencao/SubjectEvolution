@@ -23,7 +23,6 @@ def test_active_architecture_is_current_contract_not_version_diary() -> None:
     text = _text("docs/ARCHITECTURE.md")
     assert "implemented in v0." not in text
     assert not re.search(r"^#{2,4}\s+(?:v0\.\d+|Stage 3C-\d+)", text, re.MULTILINE)
-    assert len(text.splitlines()) < 500
     assert "## 10. 文档边界" in text
 
 
@@ -33,7 +32,6 @@ def test_project_charter_is_durable_and_not_current_status() -> None:
     assert "## 12. 文档权威" in text
     assert "当前项目状态" not in text
     assert not re.search(r"^##\s+(?:v0\.\d+|Stage 3C-\d+)", text, re.MULTILINE)
-    assert len(text.splitlines()) < 500
 
 
 def test_governance_owns_scientific_rules_and_document_authority_not_commands() -> None:
@@ -45,7 +43,6 @@ def test_governance_owns_scientific_rules_and_document_authority_not_commands() 
     assert "一个事实只有一个活动文档 owner" in text
     assert "se-workspace patch replay --project" not in text
     assert "--max-new-batches" not in text
-    assert len(text.splitlines()) < 300
 
 
 def test_agents_is_entrypoint_not_second_governance_or_workflow_manual() -> None:
@@ -69,7 +66,6 @@ def test_agents_is_entrypoint_not_second_governance_or_workflow_manual() -> None
     assert "git cherry-pick -n" not in text
     assert "git am -k --3way" not in text
     assert "--max-new-batches" not in text
-    assert len(text.splitlines()) < 120
 
 
 def test_workflow_profiles_is_unique_operator_workflow_owner() -> None:
@@ -86,7 +82,6 @@ def test_workflow_profiles_is_unique_operator_workflow_owner() -> None:
     assert "操作员唯一日常入口" in text
     assert "不再维护第二份" not in text  # workflow itself is the owner, not a redirect page
     assert "--max-new-batches" not in text  # testing owns batch mechanics
-    assert len(text.splitlines()) < 260
 
 
 def test_accepted_work_branch_lineage_drift_is_bounded() -> None:
@@ -115,10 +110,10 @@ def test_project_local_skills_exist_and_route_to_unique_authorities() -> None:
         "subjectevolution-git": _text(".agents/skills/subjectevolution-git/SKILL.md"),
         "subjectevolution-docs": _text(".agents/skills/subjectevolution-docs/SKILL.md"),
         "subjectevolution-experiments": _text(".agents/skills/subjectevolution-experiments/SKILL.md"),
+        "subjectevolution-size-governance": _text(".agents/skills/subjectevolution-size-governance/SKILL.md"),
     }
     for name, text in skills.items():
         assert text.startswith("---\nname: " + name + "\ndescription:")
-        assert len(text.splitlines()) < 220
         assert f".agents/skills/{name}/SKILL.md" in agents
     assert "Skill 不是科学事实或 machine state 的第二 owner" in agents
     assert "primary effect" in workflow
@@ -139,6 +134,8 @@ def test_project_local_skills_exist_and_route_to_unique_authorities() -> None:
     assert "do not maintain an ever-growing current-path drift whitelist" in skills["subjectevolution-docs"]
     assert "历史 state regression 只冻结其历史" in governance
     assert "Never rerun a single-use/frozen experiment" in skills["subjectevolution-experiments"]
+    assert "working budget" in skills["subjectevolution-size-governance"]
+    assert "scripts/line_budget_policy.json" in skills["subjectevolution-size-governance"]
 
 
 def test_testing_is_unique_test_tier_and_bounded_full_owner() -> None:
@@ -151,7 +148,6 @@ def test_testing_is_unique_test_tier_and_bounded_full_owner() -> None:
     assert "90s" in text
     assert "se-workspace patch replay" not in text
     assert "git cherry-pick" not in text
-    assert len(text.splitlines()) < 180
 
 
 def test_project_status_is_current_state_not_result_ledger() -> None:
@@ -172,7 +168,6 @@ def test_project_status_is_current_state_not_result_ledger() -> None:
     assert "0.5227381660993966" not in text
     assert "4008b10a9e143570" not in text
     assert "d4006acd0688e987" not in text
-    assert len(text.splitlines()) < 160
 
 
 def test_scientific_issues_contains_only_active_questions() -> None:
@@ -182,7 +177,6 @@ def test_scientific_issues_contains_only_active_questions() -> None:
     assert "G4 static recoding 已资格" in text
     assert "F1-v16～v17：selection identifiability" not in text
     assert "study SHA" not in text
-    assert len(text.splitlines()) < 180
 
 
 def test_subject_vm_document_is_current_mechanism_not_stage_diary() -> None:
@@ -194,7 +188,6 @@ def test_subject_vm_document_is_current_mechanism_not_stage_diary() -> None:
     assert "runtime score comparator 是 selection semantics 的唯一权威" in text
     assert "## T9 冻结" not in text
     assert "## T26" not in text
-    assert len(text.splitlines()) < 450
 
 
 def test_thought_event_contract_keeps_research_design_without_result_diary() -> None:
@@ -212,7 +205,6 @@ def test_thought_event_contract_keeps_research_design_without_result_diary() -> 
     assert "## T15：真实周转物理成本尺度面板" not in text
     assert "## T29" not in text
     assert "8/8 source" not in text
-    assert len(text.splitlines()) < 550
 
 
 def test_frozen_g0_g4_results_live_only_in_result_ledger() -> None:
@@ -381,7 +373,6 @@ def test_intervention_protocol_does_not_recreate_global_experiment_governance() 
     assert "类型化干预" in text
     assert "`scientific` 与 `entertainment`" in text
     assert "通用科学推断、probe 隔离" in text
-    assert len(text.splitlines()) < 100
 
 
 def test_no_core_test_uses_non_normative_iteration_navigation_as_alignment_authority() -> None:

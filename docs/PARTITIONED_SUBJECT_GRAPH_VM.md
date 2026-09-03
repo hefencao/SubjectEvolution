@@ -334,7 +334,7 @@ VM 自身不得把 assessment、source-count、result label 或 observer utility
 - 外部只读诊断研究。
 - default-off 的逐 activation ordered cognition operation carrier、Shared Recall consumer adapter 与 fixed-budget all-active-row scheduler；
 - default-off bounded entity/relation working-set owner、masked partner identity/energy ingress、structural sidecar、exact-one graph reference binding 与 lifecycle/checkpoint route；
-- default-off current-observed entity-targeted `MOVE_SOCIAL` mediation：只消费 ordinary policy/graph candidate route 已选 stable target；target 必须 exact-match 本 tick detected partner 与 live world identity，invalid/self/dead/remapped/not-current → `INVALID_TARGET` 且不 fallback。valid target只提供 direct/minimum-image bearing，co-located仍是 paid attempt；ordinary movement cost继续唯一结算，v1 与 SUBJ-OM1互斥。该 substrate 已通过0.279.0 bounded FULL，但不拥有 target preference、mate semantics、nonlocal tracking、contact/reproduction/fitness或Selection结论；
+- default-off current-observed entity-targeted `MOVE_SOCIAL` mediation：只消费已经由 ordinary policy/graph candidate route 选出的 stable target；target 必须 exact-match 本 tick detected partner 与 live world identity，invalid/self/dead/remapped/not-current → `INVALID_TARGET`且不 fallback。valid target只提供 direct/minimum-image bearing，co-located仍是 paid attempt；ordinary movement cost继续唯一结算，v1 与 SUBJ-OM1互斥。该 substrate 已通过0.279.0 bounded FULL，但不拥有 target preference、mate semantics、nonlocal tracking、contact/reproduction/fitness或Selection结论；
 
 尚未授权或尚未作为通用能力实现：
 
@@ -342,37 +342,9 @@ VM 自身不得把 assessment、source-count、result label 或 observer utility
 - 自动 keep/revert；
 - 永久 retention；
 - learned attention/addressing weight；
-- Goal 语义与 feasibility/prediction residual 的并存求解路径；default-off composite
-  ingress 现在只允许中性 ObjectiveItem、candidate-result 与 entity/relation features
-  共存，不提供 Goal owner 或 comparison；
-- ObjectiveItem target 与 neutral residual 的 slot binding：v0.250 的 default-off
-  addressed input 只追加当前 entity slot 的 one-hot 结构位置；stable identity、subject、
-  Action、parent、ordinal 与 provenance 仍是 sidecar，失效/歧义目标全零，不提供目标
-  选择或语义 Goal；
-- ObjectiveItem parent ancestry 与 neutral item facts 的 slot binding：v0.251 的
-  default-off ancestry input 在 target segment 后追加 logical emission-order item-slot
-  one-hot；只有 retained parent identity 唯一匹配时置位，parentless/stale/dead/remapped/
-  evicted/ambiguous 全零。stable item identity、Action、arguments、ordinal 与 provenance
-  仍是 sidecar，不提供 ancestry priority、comparison、Goal 或 generic operator；
-- ObjectiveItem candidate context 的 slot binding：v0.252 的 default-off
-  candidate-context input 在 target/parent segment 后追加 bounded Action one-hot 与逐
-  argument coordinate one-hot/value；按 logical emission order 编码，越界或 invalid
-  sidecar 全零。stable identity、semantic role、ordinal、provenance 与 lifecycle 仍是
-  sidecar，不提供 candidate comparison、winner、value、priority、Goal 或 generic operator；
-- ObjectiveItem relation context 的 slot binding：v0.253 的 default-off
-  relation-context input 在既有 target/parent/candidate 段后追加 bounded relation-slot
-  one-hot；只有当前 relation table 的 `(slot,event_id)` 精确匹配时置位，mismatch、stale、
-  dead、remapped、evicted、越界或 ambiguous sidecar 全零。relation slot 顺序只表示结构
-  位置，不是 priority、winner 或 relation 语义；event identity、endpoint、subject 与
-  provenance 仍是 structural sidecar，不提供 relation inference、Goal、comparison 或
-  generic operator；relation clear/eviction 同步清理绑定 item sidecar；
-- v0.254/v0.255 source-first 审查不把 ObjectiveItem 与来源 ThoughtEvent/latent operation
-  绑定为 neural float。source-neutral 对照确认当前 ObjectiveItem working-set 写入与
-  internal/final ThoughtEvent commit 分属不同 owner seam；existing arena、retained state、
-  Shared Recall 与 operation sidecar 无法提供 generic exact item→source join。不得从 row、
-  ordinal、emission sequence 或 residual 猜来源，不得 raw-token 回灌、增加第二 memory、
-  Goal/read-head/selector 或专用 operator；后续仅可按 v0.255 另立 bounded provenance
-  carrier 设计，生命周期与旧路径保持 fail-closed；
+- Goal 语义与 feasibility/prediction residual 的并存求解路径；default-off composite ingress 只允许中性 ObjectiveItem、candidate-result 与 entity/relation features 共存，不提供 Goal owner 或 comparison；
+- ObjectiveItem 的 target、parent ancestry、candidate context 与 relation context 已有 default-off neutral slot/input binding；stable identity、subject、event、ordinal 与 provenance 仍是 structural sidecar，stale/dead/remapped/evicted/ambiguous 均 fail-closed。这些 binding 不拥有 priority、winner、value、Goal、relation inference 或 generic operator；
+- ObjectiveItem→source ThoughtEvent 的 exact structural provenance carrier 已可由 owner-issued handle 在成功 event commit 后绑定；source identity/tick/kind 不作为 neural value，失效/row drift/tick mismatch/ambiguous 继续 fail-closed，不提供 source-token semantics、第二 memory 或 selector；
 - current-fact/Goal/candidate comparison 语义的 automatic selected-recall/multi-evidence working-set 求解，以及 ordinary Action generic target consumer；v0.225/v0.227/v0.230 仅提供显式 identity/provenance 的 bounded 逐事件接线；
 - addressed recall 的跨 tick 生命周期目前只有 default-off 的结构校验：consumer 会复核 carried entity/subject 与 relation-event 地址仍存在于 immutable working-set view；这不提供 Goal/candidate 求解或 relation inference owner；
 - `Action + target + bounded arguments` 的 pre-mask candidate prediction；

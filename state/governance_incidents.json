@@ -106,7 +106,9 @@
       "occurrences_at_least": 2,
       "automation": {
         "status": "IMPLEMENTED",
-        "check_ids": ["G015"],
+        "check_ids": [
+          "G015"
+        ],
         "note": "G015 verifies every target with a source_identity against a byte-exact target/source commit in reachable history. Study-specific verify_target remains the separate live-rerun guard and is not weakened."
       }
     },
@@ -150,6 +152,21 @@
         "note": "documentation-governance regression rejects versioned headings, concrete seed/panel/target identities, hashes, result-ratio diary content, current experiment/component labels and current phase labels or phase-specific plans in active alignment owners; the fourth recurrence exposed that phase labels needed an explicit guard"
       },
       "error_class": "iteration-local-diary-in-long-term-alignment"
+    },
+    {
+      "id": "ERR-LINE-BUDGET-EDGE",
+      "occurrences_at_least": 3,
+      "automation": {
+        "status": "IMPLEMENTED",
+        "check_ids": [
+          "G016"
+        ],
+        "commands": [
+          "PYTHONPATH=src python scripts/check_line_budgets.py --project ."
+        ],
+        "note": "v0.300, v0.475 and v0.524 independently drove runtime/sim.py into the historical hard-limit edge; the same audit also found knowledge/system.py, PROJECT_STATUS and SCIENTIFIC_ISSUES at hard-limit-minus-one. G016 now enforces lower working budgets with >=10% hard reserve before FULL."
+      },
+      "error_class": "governed-file-hard-limit-edge-recurrence"
     }
   ]
 }

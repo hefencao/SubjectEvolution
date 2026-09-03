@@ -236,6 +236,10 @@ legacy QE0/QC0/MS0/MR0/IT0 路径在 ordered carrier 达到以下条件前不得
 
 `AGENTS.md` 只是入口索引和少数不可绕过硬门，不再与上述 owner 共同维护第二份完整规则。
 
+### 9.1 文件行数预算必须保留维护余量
+
+源码大模块、活动规范文档、入口和 project-local Skill 的行数门统一由 `scripts/line_budget_policy.json` 提供机器可读配置，并由 G016 在 `se-workspace governance check` 阶段执行。历史 hard limit 只是最后 backstop；accepted tree 必须低于更严格的 working budget，且 hard limit 与 working budget 之间至少保留 10% 空间。重复出现 `hard_limit-1` 视为治理失败信号，必须拆 owner、移除当前文档中的历史/重复内容或建立更合适的模块边界，不得提高阈值、靠压缩源码空白或等到 FULL 后期再修。具体执行步骤只写在 `.agents/skills/subjectevolution-size-governance/SKILL.md`。
+
 ## 10. 文档更新规则
 
 - 机制变化：更新对应架构/机制 owner；

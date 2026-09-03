@@ -15,6 +15,7 @@ import subprocess
 from typing import Any, Iterable
 
 from .historical_target_provenance import verify_historical_target_source_identity
+from .line_budget import evaluate_line_budgets
 
 
 REQUIRED_REGISTRIES = (
@@ -34,7 +35,7 @@ CANONICAL_FAILURE_CLASSES = (
 )
 IMPLEMENTED_CHECK_IDS = {
     "G001", "G002", "G003", "G004", "G005", "G006", "G007", "G008", "G009", "G010", "G011",
-    "G012", "G013", "G014", "G015"
+    "G012", "G013", "G014", "G015", "G016"
 }
 _FORMAL_CLASSES = {"FORMAL", "FORMAL_DIAGNOSTIC"}
 _PREREG_STATUSES = {"PREREGISTERED", "FORMAL_READY", "RUNNING", "COMPLETE", "FORMAL_QUALIFIED", "FORMAL_NEGATIVE"}
@@ -598,6 +599,18 @@ def governance_check(
     errors.extend(historical_target_errors)
     if not historical_target_errors:
         checks["G015"] = "frozen targets retain a byte-exact source set in reachable history"
+
+    # G016: accepted work must retain deliberate line-count headroom.  The
+    # historical hard limits remain final backstops; a lower working budget
+    # prevents recurring hard-limit-minus-one repairs from surfacing late in FULL.
+    try:
+        line_budget_report = evaluate_line_budgets(project)
+    except (OSError, ValueError) as exc:
+        errors.append(f"G016 line-budget policy invalid: {exc}")
+    else:
+        errors.extend(f"G016 {message}" for message in line_budget_report["errors"])
+        if not line_budget_report["errors"]:
+            checks["G016"] = "governed files retain reserved headroom below architectural hard limits"
 
     return {
         "schema": "se-state-governance-check-v1",

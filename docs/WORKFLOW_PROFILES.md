@@ -1,9 +1,7 @@
 # 工作流档位
-
 本文档是**执行流程的唯一权威**：负责集成处置、验证等级、分支/promotion、探索记录、日常 patch replay、灾备 handoff 和本地长跑操作。科学推断规则见 `PROJECT_GOVERNANCE.md`；test tier/bounded FULL 细节见 `TESTING.md`。
 
 ## 1. 集成处置
-
 | 处置 | 默认适用 | main 行为 |
 |---|---|---|
 | `HOLD` | 参数探索、竞争分支、尚未形成可晋升成果 | 不合并、不升 main、不写 CHANGELOG |
@@ -13,7 +11,6 @@
 `[PARAM-EXP]`、`[BRANCH-EXP]` 默认 `HOLD`。科学结果冻结与 main 晋升是两个独立动作。
 
 ## 2. 验证等级
-
 | 等级 | 适用范围 | 必要验证 |
 |---|---|---|
 | `DOCS` | 纯活动文档/治理 | 文档治理、版本一致性 |
@@ -37,7 +34,6 @@ se-validate --profile release --baseline-ref <BASELINE>
 `se-validate` 的 impact guard 会阻止 shared-runtime 变更降级到 `SCOPED/INTEGRATION`。focused pytest 只用于快速定位，不能替代最终验证。FULL 如何分 batch、resume、complete 判定只由 `docs/TESTING.md` 定义。
 
 ## 3. 分支与提交
-
 任务前缀：
 
 | 类型 | 分支前缀 |
@@ -54,7 +50,6 @@ se-validate --profile release --baseline-ref <BASELINE>
 实质进度提交必须与 `docs/PROJECT_STATUS.md` 同 commit；验证器会检查 commit cohesion。
 
 ### 3.0 提交类型按 primary effect 分类
-
 提交类型描述**本 commit 的主要效果**，不是当前分支、历史研究阶段或“正在研究 Subject”这一宽泛事实。project-local 执行清单见 `.agents/skills/subjectevolution-git/SKILL.md`。
 
 | 类型 | 应使用 | 不应滥用 |
@@ -71,7 +66,6 @@ se-validate --profile release --baseline-ref <BASELINE>
 标题 scope 使用当前稳定层级，例如 `heredity`、`knowledge`、`cognition`、`selection`、`environment`、`checkpoint`、`runtime`、`workspace`、`governance`。`subject-nn` 不再作为默认 catch-all；`d1z`、`SGxx`、`PRED-*`、`E6` 等历史标签只有在 commit 确实操作对应历史 frozen family 时才进入标题。
 
 ### 3.1 新 study 命名 cutover
-
 现有 `d1[a-z]_*`、`d1z_*`、`SGxx` 等 study path 属于历史/冻结 identity，**不做批量重命名**。新的独立 study family 不再继承已耗尽的阶段前缀，默认使用：
 
 ```text
@@ -81,13 +75,11 @@ studies/<domain>_<descriptive_slug>_vN/
 例如 `studies/heredity_fixed_locus_recombination_kernel_v1/`。只有继续扩展同一个已存在历史 family、且 path identity 本身属于兼容合同的情况下才允许沿用 legacy prefix。新路径不得为了“看起来连续”机械添加 `d1z_`。
 
 ### 3.2 Branch name lifecycle
-
 新 work unit 的 branch prefix 必须匹配其 workflow 类型，slug 描述当前稳定 domain/task，不得把早期研究阶段名当永久主线名继续跨主题累积。若一个历史 branch 已承载大量已接受 history 且名称失真，禁止为“整洁”原地重写/删除；应先做独立 lineage audit，再从 canonical `main` checkpoint 建立正确命名的下一 work-unit branch。
 
 对 `main-exp/`、`evolve-subject/`、`evolve-env/`、`engineering/`、`docs/` 这些 **accepted work branch**，`main` 必须始终是当前 HEAD 的祖先，且 `main..HEAD` 的未 checkpoint 提交数 **hard budget=12**。12 是最大债务而不是目标值；一个完整 work unit 一旦关闭，应尽早 checkpoint。超过 12、或 accepted branch 已与 `main` 分叉，必须先停止新的实质进度并处理 lineage，不得继续累积。`branch-exp/`、`param-exp/` 属 HOLD/ARCHIVE 语义，不受该预算驱动进入 main。
 
 ### 3.3 Engineering version progression
-
 项目版本不是每个 Git commit 的流水号，而是**accepted engineering/promotion unit** 的工程 epoch：
 
 - 只要该晋升单元改变共享/操作工程表面（至少 `src/` 或 `scripts/`），就必须相对其 main baseline 推进项目版本；
@@ -99,7 +91,6 @@ studies/<domain>_<descriptive_slug>_vN/
 `docs/迭代/` 文件名不再承担“当前版本只有一个设计文档”的隐式数据库职责；长期方向文档由 `docs/alignment/` + machine manifest 管理，项目 archive 也不得按版本前缀删除仍受 Git 管理的活动设计。
 
 ### 3.4 HOLD / ARCHIVE
-
 探索分支不得整体 merge 到 main。需要保留时：
 
 ```bash
@@ -114,7 +105,6 @@ se-workspace exploration-record \
 跨机器继续或保存多提交历史时，使用 `scripts/package_exploration_snapshot.py`；snapshot 是探索历史载荷，不是 release。
 
 ### 3.5 PROMOTE
-
 从当前 main 新建 promotion 分支，只挑选被接受的职责：
 
 ```bash
@@ -128,7 +118,6 @@ git commit -m "[TYPE] scope: promote accepted change"
 不得整体 merge 参数/失败探索历史。promotion 通过对应验证后，main 只允许 `git merge --ff-only promote/<scope>`。
 
 ### 3.6 LINEAGE CHECKPOINT
-
 `LINEAGE CHECKPOINT` 不是 exploration promotion 的替代品，只用于已经形成**单一 accepted integration lineage** 的小额日常 checkpoint，或经过独立审计的一次性历史债务恢复。允许 `ff-only` 保留原 SHA 的必要条件全部满足才可执行：
 
 1. `main` 是候选 HEAD 的严格祖先，`main..HEAD` 无 merge commit；
@@ -140,15 +129,12 @@ git commit -m "[TYPE] scope: promote accepted change"
 历史债务恢复完成后，下一 work unit 必须从新的 canonical `main` 建立正确类型/领域 branch。日常 accepted-lineage drift 由 12-commit hard budget 阻止再次无界增长。2026-09-02 的一次性恢复记录见 `docs/history/GIT_LINEAGE_CHECKPOINT_2026-09-02.md`。
 
 ### 3.7 分支删除
-
 自动化只允许删除：**相对其基线恰好一个提交，且该同一 commit 已经是 main 祖先**的分支。任何多提交、未合并、HOLD/ARCHIVE、或仅被不同 SHA promotion 重做的分支都保留。
 
 ## 4. Exact Patch Replay 与日常同步
-
 Exact Patch Replay v1 用正常 `git format-patch` / `git am` / `git merge --ff-only` 恢复线性 exploration/promotion history，并校验 commit SHA/tree/reflog。包内部可含 `replay.py`，但**操作员日常入口不是直接调用它**。
 
 ### 4.1 操作员唯一日常入口
-
 本地已有仓库时，统一使用：
 
 ```bash
@@ -172,7 +158,6 @@ OK: exact replay 14dd8e3 -> 1e0556a via 1 package(s)
 `se-workspace patch replay` 必须从已配置 patch 目录自动发现唯一兼容 chain；如果存在多条歧义链，应拒绝而不是猜测。
 
 ### 4.2 每轮 main 前进时的交付
-
 必须同时提供：
 
 1. **独立增量 Exact Patch Replay 工件**：供已有仓库通过上述 `se-workspace patch replay` 更新；
@@ -192,7 +177,6 @@ PYTHONPATH=src python scripts/package_disaster_recovery_archive.py \
 `scripts/package_project_archive.py` 只生成 portable **source snapshot**（明确不含 `.git`），不满足本节的灾难恢复交付合同。完整灾备包也不得代替日常增量 patch。
 
 ### 4.3 Exact Replay 验收
-
 打包侧必须在 fresh baseline 上独立检查：
 
 - first dry-run 只识别预期 pending chain；
@@ -205,13 +189,11 @@ PYTHONPATH=src python scripts/package_disaster_recovery_archive.py \
 这些是打包/验收实现细节，不需要操作员逐条手工执行。
 
 ## 5. 探索与灾备历史
-
 线性 history 使用 Exact Patch Replay；含 merge topology 的探索历史不得伪装为线性 replay，应保留 Git bundle/snapshot，promotion 时清理为可审查的线性接受序列。
 
 portable exploration snapshot 应保存 branch/head、commit graph、bundle、必要的 format-patch/cumulative patch 和 checksum；exploration record 只负责索引，不是历史载荷。
 
 ## 6. 用户本地长跑
-
 大 population、多 seed、长 horizon 可以交由操作员本地执行。交付前必须已经冻结：
 
 - target/registry/source identity；
@@ -225,5 +207,4 @@ portable exploration snapshot 应保存 branch/head、commit graph、bundle、�
 formal 回收的轻量 bundle 必须足以重新做 canonical assessment；raw runtime/checkpoint 可作为额外审计材料，不必进入 Git。
 
 ## 7. 测试 ownership
-
 `FULL` 不等于运行所有历史研究测试。测试分层、batch 大小、deadline、bounded slices、resume report、exact-replay file isolation 等全部由 `docs/TESTING.md` 维护；本文件不复制这些参数。

@@ -177,45 +177,14 @@ lineage cap、near-duplicate suppression、多 head、temperature、stochastic r
 
 这里定义能力阶梯，不保存每轮正式 panel 数字。对应已冻结证据见 `docs/results/`。
 
-### T1：统一 ThoughtEvent 基础设施
+能力阶梯保持以下顺序；编号只表示依赖关系，不表示自动推进：
 
-要求：统一 token/event identity、parent DAG、bounded arena、lifecycle、checkpoint/clone、默认关闭与成本计量。只资格基础设施，不资格思维链。
-
-### T2：表示退化/低秩审计
-
-要求：能够识别重复 coordinate、低秩 readout、局部高相似 echo 等表示退化。observer 只读，不反馈给主体。
-
-### T3：最小前向 recall
-
-要求：严格读取 prior retained ThoughtEvent，经普通 graph ingress 进入下一轮；selector 本身是 bounded bootstrap，不得被解释为 attention/归因。
-
-### T4：延迟信息恢复
-
-验证历史内容能否跨 observation gap 继续影响 graph-produced representation，同时用 no-recall/zero-content/equal-cost control 排除纯执行差异。
-
-### T5：图中介 parent-child 变换
-
-历史内容必须经过普通 node/edge/operator 形成 child，而不是由实验代码直接线性复制 parent token。
-
-### T6：历史 × 当前信息组合
-
-验证历史 ThoughtEvent 与独立 current observation 能否在同一 graph 中共同形成新的 child representation。
-
-### T7：多代重组合
-
-验证 composed child 能否成为后续真实 parent 并再次与新 observation 组合；仍不自动资格 branching/multi-history。
-
-### T8：有界链动力学
-
-验证多代 recurrent processing 的稳定性、衰减/吸引子和成本边界；不得把单路径 recurrence 直接叫完整思维链。
-
-### T9：可演化 recall 结构
-
-允许 recall port/gate/routing 成为有界遗传结构，并要求非法路径中和、成本与 checkpoint identity。
-
-### T10：source-health / hereditary variation
-
-验证 recall 结构在普通 birth/death、inheritance/mutation 下可持续、可审计；mutation exposure 不是认知价值或自然选择证据。
+- **T1 基础设施**：统一 token/event identity、parent DAG、bounded arena、lifecycle、checkpoint/clone、默认关闭与成本计量；只资格基础设施。
+- **T2 表示健康**：observer 只读识别重复 coordinate、低秩 readout、局部高相似 echo，不反馈主体。
+- **T3–T4 最小 recall / 延迟恢复**：只读 strict-prior retained ThoughtEvent，经普通 graph ingress 进入后续 activation，并用 no-recall/zero-content/equal-cost control 排除纯执行差异。
+- **T5–T7 图中介组合**：历史内容必须经普通 node/edge/operator 形成 child；随后验证 historical×current composition 与 child 再作为真实 parent 的多代重组合，不由实验代码直接复制 token。
+- **T8 有界链动力学**：验证 recurrent processing 的稳定、衰减/吸引子和成本边界；单路径 recurrence 不自动等于完整思维链。
+- **T9–T10 可演化结构与 source health**：recall port/gate/routing 只有在独立准入后才可成为有界遗传结构，并必须在普通 birth/death/inheritance/mutation 下保持非法路径中和、成本、checkpoint identity 与可审计 variation；mutation exposure 不等于认知价值或 selection。
 
 后续是否需要 multi-history、多头、retention promotion 或更复杂 addressing，必须由独立能力边界证据打开，不按 T 编号自动推进。
 

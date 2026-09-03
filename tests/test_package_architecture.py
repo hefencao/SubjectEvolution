@@ -45,10 +45,6 @@ def test_canonical_modules_import_directly() -> None:
     assert callable(diversity.resource_field_diversity_metrics)
 
 
-def test_large_modules_remain_split() -> None:
-    assert len((PACKAGE / "runtime/sim.py").read_text().splitlines()) < 2500
-    assert len((PACKAGE / "knowledge/system.py").read_text().splitlines()) < 1500
-
 
 def test_project_charter_has_stable_name() -> None:
     assert (ROOT / "docs/PROJECT_CHARTER.md").is_file()
@@ -68,7 +64,6 @@ def test_optional_cupy_import_is_cached() -> None:
 def test_command_implementations_are_canonical() -> None:
     assert callable(run_command.main)
     assert callable(multi_seed_command.main)
-    assert len((PACKAGE / "__main__.py").read_text().splitlines()) < 15
 
 
 def test_gui_is_external_to_runtime_and_science_domains() -> None:

@@ -49,7 +49,7 @@ src/se/
 
 runtime 拥有 tick 顺序、实体生命周期、随机流推进、checkpoint 边界、branch 身份和最终报告物化。领域系统可以提出 intent 或局部更新，但不得绕过 runtime 的结算顺序独立提交世界状态。
 
-`Simulation.step()` 继续拥有权威逐 tick scientific settlement。粗粒度 `run()` 循环、周期 compact checkpoint、metrics cadence、termination 与 final metadata 已由 `SimulationRunOrchestrationMixin`（`src/se/runtime/run_orchestration.py`）拥有；该拆分把 `sim.py` 从 2499 行降到约 2204 行，包架构 `<2500` 门保持不变，避免以后每次轻微扩展都在阈值边缘修剪。
+`Simulation.step()` 继续拥有权威逐 tick scientific settlement，但 supporting owner 必须拆出主 orchestrator：粗粒度 `run()`/checkpoint/metrics/termination 由 `SimulationRunOrchestrationMixin` 拥有；invariant validation、candidate-residual staging、benefit-boundary accounting 与 signal flush 由 `SimulationStepSupportMixin` 拥有；default-off current-observed entity-targeted locomotor bearing 由独立 mediator 模块拥有。knowledge lifecycle 同样把 objective outcome commit 交给独立 `KnowledgeOutcomeMixin`，避免 `KnowledgeSystem` 重新成为全职责大类。所有受控大文件统一受 G016 line-budget policy 约束：accepted tree 在 historical hard limit 前保留独立 working budget 与维护 reserve，不再靠 hard-limit 边缘修剪。
 
 请求和实际实现必须分开：
 
