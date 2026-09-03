@@ -355,9 +355,17 @@ dispersal direction只能来自 child-local / event-local stateless physical ran
 
 该 owner 即使机械准入，也只代表一般 dispersal capability；它是否值得进入 production、是否改善或损害 survival/resource/social/heredity，必须由后续独立 engineering + preregistered ecology evidence决定。active mate search、maturity、adult locomotion envelope仍是不同 owner，不能并入 natal dispersal。
 
+### 10.17 natal dispersal mechanical qualification boundary
+
+当前 mechanical preflight 已冻结长期实现边界：disabled 必须保持现有 genome width、parent-local placement 与 RNG identity exact；enabled 只在完整 genome tail 追加一个普通 scalar life-history locus。founder 初始化与 birth mutation 继续复用既有 generic scalar owner，两亲继承继续复用 caller-order-neutral fixed-locus recombination。
+
+natal placement 读取 transmitted/recombined **pre-mutation** allele：保留历史 parent-local compatibility jitter，在 offspring endowment 已知后、same-birth mutation 前叠加 child-ID-local isotropic displacement，并从 newborn endowment 按 realized physical distance结算成本。same-birth mutation 不 retroactively 改写已发生的 natal placement，只影响该个体以后向下一代传递/表达的遗传状态。
+
+这一机械资格只授权独立 default-off engineering；actual enabled checkpoint/parallel/FULL、config/version compatibility 与任何 scientific max-distance/cost 都必须后续验证。mechanical pass 不等于 production activation，更不等于 survival/resource/social/heredity benefit 或 Selection/V7 qualification。
+
 ## 11. 当前治理状态
 
-- Genome / developmental ownership：整体长期架构仍为 **ARCHITECTURE HYPOTHESIS / PARTIALLY IMPLEMENTED**；same-config fixed-locus two-parent recombination、sparse mixed-parent Birth ABI、即时 parentage/bounded ancestry 与 default-off one-slot/two-acting-parent joint transaction owner均已完成 shared-runtime substrate。full-transaction 与 SubjectVM structural-composition intervention owner已经分离；当前开放问题收敛为已有 global structural diversity 为什么很少进入 local reproductive access，以及 existing paid movement / birth placement / reproduction timing 对 structural spatial autocorrelation 的实际控制。canonical production仍为 independent single-parent；active search、mutual targeted reproduction、mutation/locality/density/donor/preference/latent ownership仍各自独立，必须先 source-first admission；
+- Genome / developmental ownership：整体长期架构仍为 **ARCHITECTURE HYPOTHESIS / PARTIALLY IMPLEMENTED**；same-config fixed-locus two-parent recombination、sparse mixed-parent Birth ABI、即时 parentage/bounded ancestry 与 default-off one-slot/two-acting-parent joint transaction owner均已完成 shared-runtime substrate。full-transaction 与 SubjectVM structural-composition intervention owner已经分离；当前 reproduction-before-dispersal 归因已完成，role-neutral natal-dispersal candidate 也已完成 study-local mechanical qualification，但 shared runtime 尚未实现；canonical production仍为 independent single-parent；active search、mutual targeted reproduction、mutation/locality/density/donor/preference/latent ownership仍各自独立，必须先 source-first admission；
 - birth-time latent ownership：只进入长期 graph architecture 对齐，**尚未 mechanism-admitted**；
 - fully dynamic lifetime ownership：在 graph alignment 中保留完整长期设计，**当前明确不实现**；
 - Selection 的近期 scientific next action 只由 active machine state 与 fresh evidence 决定；本架构文件不能替代实验准入、结果或下一实验决策。

@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_NATAL_DISPERSAL_MECHANICAL_PREFLIGHT_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_NATAL_DISPERSAL_MECHANICALLY_QUALIFIED_ENGINEERING_NEXT_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2338,8 +2338,8 @@
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "ROLE_NEUTRAL_NATAL_DISPERSAL_OWNER_MECHANICAL_PREFLIGHT_NEXT",
-          "statement": "The joint transaction and causal structural-composition control are already present; the remaining heredity owner gap is now localized to reproduction-before-dispersal spatial assortment. A generic default-off inherited energy-costed isotropic natal-dispersal owner is admitted only for study-local mechanical preflight. Adult speed tuning and active mate search are not admitted substitutes.",
+          "status": "NATAL_DISPERSAL_OWNER_MECHANICALLY_QUALIFIED_ENGINEERING_NEXT",
+          "statement": "The joint transaction and structural-composition control are present, and reproduction-before-dispersal is now localized to a generic birth-stage owner gap. Study-local mechanics show a default-off append-only inherited energy-costed isotropic natal-dispersal owner can preserve disabled identity and generic one/two-parent heredity. The next step is engineering only; ecological benefit remains untested.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2426,10 +2426,11 @@
             "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-ASSESSMENT",
             "EVID-SUBJECT-HEREDITY-JOINT-STRUCTURAL-COMPOSITION-NULL-ATTRIBUTION",
             "EVID-SUBJECT-HEREDITY-STRUCTURAL-CLASS-LOCAL-MIXING-AUTOCORRELATION-REVIEW",
-            "EVID-SUBJECT-HEREDITY-ROLE-NEUTRAL-STRUCTURAL-MIXING-OWNER-ADMISSION-REVIEW"
+            "EVID-SUBJECT-HEREDITY-ROLE-NEUTRAL-STRUCTURAL-MIXING-OWNER-ADMISSION-REVIEW",
+            "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-PREFLIGHT"
           ],
           "next_experiment_ids": [
-            "PREFLIGHT_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER"
+            "ENGINEER_DEFAULT_OFF_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER"
           ]
         },
         {
@@ -2477,8 +2478,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_LEVERAGE_UNQUALIFIED_NATAL_DISPERSAL_PREFLIGHT_FIRST",
-          "statement": "Selection leverage remains unqualified. Before another selection/fitness panel, mechanically validate the newly admitted generic natal-dispersal owner; no scientific distance, result tuning or Selection/V7 promotion is authorized.",
+          "status": "SELECTION_LEVERAGE_UNQUALIFIED_NATAL_DISPERSAL_ENGINEERING_FIRST",
+          "statement": "Selection leverage remains unqualified. Natal dispersal is only mechanically qualified and not yet implemented or scientifically activated; complete default-off engineering and independent activation/estimand review before any Selection retest. No science distance/cost, result tuning or V7 promotion is authorized.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2557,10 +2558,11 @@
             "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-ASSESSMENT",
             "EVID-SUBJECT-HEREDITY-JOINT-STRUCTURAL-COMPOSITION-NULL-ATTRIBUTION",
             "EVID-SUBJECT-HEREDITY-STRUCTURAL-CLASS-LOCAL-MIXING-AUTOCORRELATION-REVIEW",
-            "EVID-SUBJECT-HEREDITY-ROLE-NEUTRAL-STRUCTURAL-MIXING-OWNER-ADMISSION-REVIEW"
+            "EVID-SUBJECT-HEREDITY-ROLE-NEUTRAL-STRUCTURAL-MIXING-OWNER-ADMISSION-REVIEW",
+            "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-PREFLIGHT"
           ],
           "next_experiment_ids": [
-            "PREFLIGHT_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER"
+            "ENGINEER_DEFAULT_OFF_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER"
           ]
         },
         {
@@ -2610,7 +2612,7 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER"
+        "ENGINEER_DEFAULT_OFF_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER"
       ],
       "note": "Fresh D_SG exact-null is now attributed upstream: every exposed world has many global structural classes, but 25/26 acting cohorts are same-class and 0/54 acting parents have a different-class alive entity in production 3x3 physical locality. BODY variation is usually present. Next audit structural-class spatial autocorrelation and existing birth-placement/paid-movement/reproduction-timing owners; no mutation/radius/hidden-selector rescue. Selection/V7 HOLD."
     },
@@ -5949,19 +5951,20 @@
     },
     {
       "id": "MECH-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL",
-      "status": "MECHANICAL_PREFLIGHT_ADMITTED_NOT_IMPLEMENTED",
+      "status": "MECHANICALLY_QUALIFIED_ENGINEERING_NEXT_NOT_IMPLEMENTED",
       "mechanism_kind": "lifecycle-dispersal",
       "statement": "Candidate default-off role-neutral natal dispersal owner: append one inherited life-history scalar locus when enabled; map it to bounded isotropic child-local displacement and a monotonic physical newborn energy debit, with generic fixed-locus two-parent inheritance and no hidden branch/mate target.",
       "unexplained_observation_evidence_ids": [
         "EVID-SUBJECT-HEREDITY-STRUCTURAL-CLASS-LOCAL-MIXING-AUTOCORRELATION-REVIEW"
       ],
       "existing_mechanisms_inadequate_reason": "Ordinary adult locomotion exists and eventually decorrelates parent-child pairs, but v0.508 shows exact structural cloning plus parent-local birth regenerates descendant same-class patches before a material fraction of reproduction opportunities. Fixed jitter is not evolvable/costed, while widening gene5 duplicates a broad adult-movement owner and magnifies a speed/cost coupling issue. A distinct birth-stage life-history owner therefore has an independent admission case, but only mechanical cleanliness is established.",
-      "next_experiment_id": "PREFLIGHT_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER",
+      "next_experiment_id": "ENGINEER_DEFAULT_OFF_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER",
       "evidence_ids": [
-        "EVID-SUBJECT-HEREDITY-ROLE-NEUTRAL-STRUCTURAL-MIXING-OWNER-ADMISSION-REVIEW"
+        "EVID-SUBJECT-HEREDITY-ROLE-NEUTRAL-STRUCTURAL-MIXING-OWNER-ADMISSION-REVIEW",
+        "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-PREFLIGHT"
       ],
-      "question": "Can a default-off append-only inherited isotropic natal-dispersal prototype preserve disabled historical identity, generic one/two-parent heredity, child-local deterministic randomness, conserved displacement-linked cost and explicit birth-time mutation semantics before shared-runtime implementation?",
-      "note": "Admission is limited to a study-local mechanical preflight. Do not implement shared runtime, freeze a scientific distance, tune current formal outcomes, use hidden structural/genetic identity as a selector, or qualify Selection/V7."
+      "question": "Can the mechanically qualified default-off append-only natal-dispersal owner be implemented in shared runtime/config with exact disabled compatibility, enabled checkpoint/parallel identity, explicit newborn-energy conservation and bounded FULL, without choosing scientific activation values?",
+      "note": "Study-local preflight passed. Shared runtime remains unchanged. Engineering must preserve disabled genome/placement/RNG identity, reuse generic founder/mutation and two-parent recombination owners, insert enabled-only displacement after endowment and before same-birth mutation, prove checkpoint/parallel parity and bounded FULL, and keep scientific activation/Selection/V7 separate."
     }
   ],
   "mechanism_admission_rule": {
@@ -5973,7 +5976,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER"
+    "ENGINEER_DEFAULT_OFF_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER"
   ],
   "note": "v0.507 zero-step attribution: global structural diversity present, local reproduction physical access structurally starved. Next only local-mixing/autocorrelation source-first owner review; no formal rerun or mechanism rescue. Selection/V7 HOLD."
 }

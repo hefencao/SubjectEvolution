@@ -5412,6 +5412,18 @@
         "EVID-SUBJECT-HEREDITY-ROLE-NEUTRAL-STRUCTURAL-MIXING-OWNER-ADMISSION-REVIEW"
       ],
       "next_p0": "PREFLIGHT_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER",
+      "status": "ACCEPT_MECHANICAL_PREFLIGHT_DEFAULT_OFF_ENGINEERING_NEXT_NO_SCIENCE_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.510_inherited_energy_costed_natal_dispersal_mechanical_preflight.md",
+      "decision": "Accept the study-local mechanical contract for a default-off append-only inherited energy-costed isotropic natal-dispersal owner. Proceed only to a separate shared-runtime engineering unit. Preserve historical base placement and disabled genome/RNG identity; express transmitted pre-mutation allele after endowment with child-local phase72 direction and realized-distance newborn energy debit. Do not choose scientific activation values or run a fresh panel from this preflight. Selection/V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-ROLE-NEUTRAL-STRUCTURAL-MIXING-OWNER-ADMISSION-REVIEW",
+        "EVID-SUBJECT-HEREDITY-INHERITED-ENERGY-COSTED-NATAL-DISPERSAL-PREFLIGHT"
+      ],
+      "next_p0": "ENGINEER_DEFAULT_OFF_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER"
     }
   ]
 }

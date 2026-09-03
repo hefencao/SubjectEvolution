@@ -1,0 +1,170 @@
+{
+  "schema": "subjectevolution-inherited-energy-costed-natal-dispersal-mechanical-preflight-v1",
+  "classification": "INHERITED_ENERGY_COSTED_ISOTROPIC_NATAL_DISPERSAL_MECHANICALLY_CLEAN_ENGINEERING_IMPLEMENTATION_NEXT",
+  "execution_boundary": {
+    "fresh_scientific_simulation_runs": 0,
+    "fresh_scientific_simulation_step_calls": 0,
+    "formal_source_reruns": 0,
+    "shared_runtime_changes": 0,
+    "shared_config_changes": 0,
+    "study_local_pure_mechanics_only": true,
+    "selection_qualification": false,
+    "V7_authorized": false
+  },
+  "upstream_review": {
+    "canonical_sha256": "a48e89684470a4513100bd6449c9fa388e6c87767c2f5320ad83c4a5d6a61598",
+    "file_sha256": "d2d70784ca4cd5baa46aaaa27a0cadc47c04e6a1c06766e1e7b599d3ea9fb2b9",
+    "classification": "INHERITED_ENERGY_COSTED_ISOTROPIC_NATAL_DISPERSAL_ADMITTED_FOR_MECHANICAL_PREFLIGHT_ADULT_SPEED_EXPANSION_AND_ACTIVE_SEARCH_NOT_ADMITTED"
+  },
+  "source_contract": [
+    {
+      "path": "src/se/runtime/state.py",
+      "sha256": "d1b9ebeabef221d980f7f32ecd6539db7fb073f8d20430494eed9cdf7694c190"
+    },
+    {
+      "path": "src/se/random_api.py",
+      "sha256": "e62525a7a2201707bd30a6edc6e8aa7c0a37aba269c8520e81a32521eef391ba"
+    },
+    {
+      "path": "src/se/evolution/recombination.py",
+      "sha256": "4f532a212a2c8218536497bfe478f63400e46982dd90e01cb14e854012ba444c"
+    },
+    {
+      "path": "src/se/policy.py",
+      "sha256": "42e73bb3dac8117e56158ef82534cd66e42c279c33137298413eeced0cd157c9"
+    },
+    {
+      "path": "src/se/runtime/checkpointing.py",
+      "sha256": "6eed08141463c7bc451fe41f0aca126b75049152a06461e4e4b526327f07f72b"
+    },
+    {
+      "path": "src/se/cfg.py",
+      "sha256": "3a876a4492365e5241a445ea88e0e88d3d40ec31a388160d26b2a33bed8daabd"
+    },
+    {
+      "path": "configs/mvp_small.json",
+      "sha256": "89bba7e45ab9d33390aa5e38f795282b2fcce60ec06c7d3b157b10b606e236a0"
+    }
+  ],
+  "disabled_exactness": {
+    "base_genome_size": 136,
+    "disabled_genome_size": 136,
+    "disabled_gene_index": null,
+    "periodic_x_byte_exact": true,
+    "periodic_y_byte_exact": true,
+    "nonperiodic_x_byte_exact": true,
+    "nonperiodic_y_byte_exact": true,
+    "disabled_final_x_exact_base": true,
+    "disabled_final_y_exact_base": true,
+    "disabled_energy_exact": true,
+    "disabled_enabled_rng_calls": 0,
+    "entity_state_commit_birth_count": 1,
+    "entity_state_commit_x_byte_exact": true,
+    "entity_state_commit_y_byte_exact": true
+  },
+  "append_only_offset_contract": {
+    "base_genome_size": 136,
+    "capacity_gene_start": 136,
+    "functional_module_gene_start": 136,
+    "physiology_gene_start": 136,
+    "subject_object_intent_gene_start": 136,
+    "subject_object_movement_gene_start": 136,
+    "candidate_gene_index": 136,
+    "enabled_genome_size": 137,
+    "existing_offsets_unchanged": true,
+    "candidate_is_append_only_tail": true
+  },
+  "inheritance_contract": {
+    "extended_width": 137,
+    "single_parent_full_vector_exact": true,
+    "single_parent_tail_exact": true,
+    "two_parent_caller_order_full_vector_exact": true,
+    "two_parent_each_locus_from_one_parent": true,
+    "two_parent_tail_from_one_parent": true,
+    "parent_a_tail": -0.6000000238418579,
+    "parent_b_tail": 0.800000011920929,
+    "child_tail": -0.6000000238418579
+  },
+  "enabled_mechanical_contract": {
+    "mechanical_fixture_max_distance": 8.0,
+    "mechanical_fixture_energy_per_distance": 0.05,
+    "requested_distance_exact_mapping": true,
+    "requested_distance_values": [
+      0.0,
+      2.0,
+      4.0,
+      6.0,
+      8.0
+    ],
+    "energy_debit_non_decreasing_with_fixture_allele": true,
+    "positive_distance_has_positive_debit": true,
+    "debit_matches_realized_distance_cost": true,
+    "energy_after_matches_debit": true,
+    "batch_reorder_exact": true,
+    "energy_limited_requested_distance": 8.0,
+    "energy_limited_affordable_distance": 2.0,
+    "energy_limited_realized_distance": 1.9999947436812413,
+    "energy_limited_debit": 0.09999973718406208,
+    "energy_limited_energy_after": 2.628159379292061e-07,
+    "energy_limited_never_overspends": true,
+    "periodic_boundary_in_range": true,
+    "periodic_realized_equals_affordable": true,
+    "nonperiodic_boundary_in_range": true,
+    "nonperiodic_realized_not_above_affordable": true,
+    "direction_mean_x_8192": -0.0031332136598134315,
+    "direction_mean_y_8192": 0.005722105207763662,
+    "isotropy_sanity_abs_mean_below_0_03": true,
+    "direction_namespace": {
+      "stream": "REPRODUCTION",
+      "stream_id": 50,
+      "phase": 72,
+      "key_owner": "run_seed + tick + child_entity_id + fixed draw index"
+    }
+  },
+  "generic_locus_lifecycle_contract": {
+    "founder_initialization_owner": "existing EntityState generic genotype trait loop; enabled tail receives the ordinary trait-indexed founder normal draw",
+    "birth_mutation_owner": "existing generic policy mutation probability/std path for scalar loci not owned by capacity/functional/physiology blocks",
+    "dedicated_founder_bootstrap_required": false,
+    "dedicated_mutation_rate_required": false,
+    "new_mutable_rng_state_required": false,
+    "reason": "The candidate is a generic scalar life-history locus, not a separate genome system. Reusing the ordinary tail-indexed initialization and mutation owner avoids a dispersal-specific genetic tuning channel."
+  },
+  "birth_timing_contract": {
+    "production_order_observed": [
+      "compose inherited/recombined genotype",
+      "commit identity and base parent-local placement",
+      "compute offspring endowment",
+      "apply post-composition birth mutation",
+      "future lifecycle activation"
+    ],
+    "candidate_expression_owner": "transmitted/recombined appended allele before same-birth mutation",
+    "same_birth_mutation_controls_current_natal_placement": false,
+    "same_birth_mutation_controls_future_inheritance": true,
+    "reason": "Preserves the existing birth transaction and RNG ordering. Natal placement is a birth-stage phenotype of the transmitted genotype; post-composition mutation is stored for subsequent phenotype/inheritance, rather than retroactively changing an already committed birth position.",
+    "runtime_reorder_required": false
+  },
+  "boundary_and_cost_contract": {
+    "base_compatibility_jitter_preserved": "parent + Normal(0,0.35) per axis under existing phase70/REPRODUCTION bytes",
+    "enabled_displacement": "additional isotropic radial displacement from base placement",
+    "requested_distance": "monotone bounded map of transmitted allele; exact science max_distance remains unfrozen",
+    "affordability": "distance is capped by offspring_endowment / energy_per_distance before boundary settlement",
+    "periodic": "canonical half-open wrap; configured max distance must be <= half minimum world extent; physical realized distance uses shortest periodic delta",
+    "nonperiodic": "clip to world bounds; realized physical distance may be below affordable request",
+    "energy_debit": "energy_per_distance * realized physical distance, capped at available offspring endowment only for float-rounding safety",
+    "energy_owner": "newborn endowment",
+    "mechanical_fixture_values_are_science_parameters": false
+  },
+  "parallel_checkpoint_contract": {
+    "global_mutable_rng_state": false,
+    "child_local_batch_order_invariance": true,
+    "new_dynamic_runtime_state_required": false,
+    "checkpoint_source_owner": "Simulation checkpoint deep-copies/restores complete EntityState; an enabled implementation need only extend genotype width under matching config, with engineering roundtrip tests still required",
+    "engineering_checkpoint_roundtrip_still_required": true
+  },
+  "mechanical_pass": true,
+  "engineering_implementation_authorized": true,
+  "fresh_scientific_activation_authorized": false,
+  "next_component": "ENGINEER_DEFAULT_OFF_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER",
+  "claim_boundary": "Study-local pure mechanical preflight only. It proves a default-off append-only transmitted-allele natal-dispersal owner can preserve disabled birth bytes, reuse generic caller-order-neutral two-parent recombination, use child-local isotropic RNG, settle deterministic boundary semantics and pay newborn energy without hidden branch inputs. It does not implement shared runtime/config, choose scientific max-distance/cost values, prove ecological or hereditary benefit, rerun 413xxx, or qualify Selection/V7.",
+  "report_canonical_sha256": "7e0cde5921156f3f55571fe65ca00b0b75ca600e89bd118eaaac4771e515c8f6"
+}
