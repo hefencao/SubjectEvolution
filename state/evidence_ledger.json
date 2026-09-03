@@ -14155,6 +14155,66 @@
         "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-EXPRESSION-LEVERAGE-REVIEW"
       ],
       "claim_boundary": "Zero-Simulation estimand/source review only. It preserves first-arbitrary joint exposure as a causal full-transaction anchor, rejects hidden-contrast event selection, and localizes recombination-specific underidentification. J-SH0 is admitted only for a separate historical/nonfresh mechanical preflight; no fresh panel, effect claim, runtime/ecology change, Selection or V7 is qualified."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-JOINT-SUBJECTVM-STRUCTURAL-NEUTRALIZATION-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_JOINT_REPRODUCTION_SUBJECTVM_STRUCTURAL_NEUTRALIZATION_CUT",
+      "evidence_class": "STUDY_LOCAL_INTERVENTION_PREFLIGHT",
+      "status": "J_SH0_STRUCTURAL_CUT_MECHANICALLY_EXACT_OUTSIDE_SUBJECTVM_STRUCTURAL_ARRAYS_THREE_ARM_PREREGISTRATION_NEXT",
+      "source_doc": "docs/迭代/v0.503_joint_reproduction_subjectvm_structural_neutralization_cut机械预检.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 2,
+      "formal": false,
+      "findings": {
+        "report_canonical_sha256": "8660fc1d18072426de0cd3b941d6a9c0727d37691e31790f3b6e4331059246aa",
+        "report_file_sha256": "3b04022224b6454beb8ed04a0e4e301732493beabcf3d40b65b8750724617eab",
+        "fresh_scientific_runs": 0,
+        "fresh_scientific_step_calls": 0,
+        "historical_nonfresh_simulation_runs": 2,
+        "historical_nonfresh_step_calls": 2,
+        "formal_result_root_writes": 0,
+        "formal_reassessment_performed": false,
+        "fixture_seed": 412101,
+        "fixture_tick": 130,
+        "fixture_selection_hidden_heredity_or_outcome_based": false,
+        "duplicate_joint_replay_semantic_leaf_count": 6826,
+        "duplicate_joint_exact_through_birth_commit": true,
+        "resolver_payload_exact": true,
+        "allocation_parentage_ancestry_exact": true,
+        "parent_physical_settlement_exact": true,
+        "cut_entity_state_exact": true,
+        "cut_subjectvm_nonstructural_state_exact": true,
+        "cut_only_structural_arrays_differ": true,
+        "carrier_snapshot_structural_exact_after_cut": true,
+        "sparse_joint_indices": [
+          0,
+          2
+        ],
+        "sparse_singleton_indices": [
+          1
+        ],
+        "checkpoint_restore_semantic_leaf_count": 6826,
+        "checkpoint_restore_exact": true,
+        "report_rerun_byte_exact": true,
+        "mechanical_cut_admitted_for_separate_preregistration_design": true,
+        "fresh_scientific_execution_authorized": false,
+        "runtime_change_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "PREREGISTER_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.503_joint_reproduction_subjectvm_structural_neutralization_cut机械预检.md",
+        "studies/heredity_joint_reproduction_subjectvm_structural_neutralization_preflight_v1/README.md",
+        "studies/heredity_joint_reproduction_subjectvm_structural_neutralization_preflight_v1/cut.py",
+        "studies/heredity_joint_reproduction_subjectvm_structural_neutralization_preflight_v1/run_preflight.py",
+        "studies/heredity_joint_reproduction_subjectvm_structural_neutralization_preflight_v1/report.json",
+        "studies/heredity_joint_reproduction_subjectvm_structural_neutralization_preflight_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-CONTRAST-EXPOSURE-ESTIMAND-IDENTIFIABILITY-REVIEW"
+      ],
+      "claim_boundary": "Historical/nonfresh mechanical intervention validation only. It proves J-SH0 can isolate joint-newborn SubjectVM structural arrays while preserving all tested joint/BODY/parentage and nonstructural owners and checkpoint semantics. It does not estimate a scientific effect, authorize a fresh panel, isolate BODY recombination, or qualify Selection/V7."
     }
   ]
 }

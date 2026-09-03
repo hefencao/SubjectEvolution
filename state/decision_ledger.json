@@ -5328,6 +5328,18 @@
         "EVID-SUBJECT-HEREDITY-CONTRAST-EXPOSURE-ESTIMAND-IDENTIFIABILITY-REVIEW"
       ],
       "next_p0": "PREFLIGHT_JOINT_REPRODUCTION_SUBJECTVM_STRUCTURAL_NEUTRALIZATION_CUT"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-JOINT-SUBJECTVM-STRUCTURAL-NEUTRALIZATION-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_JOINT_REPRODUCTION_SUBJECTVM_STRUCTURAL_NEUTRALIZATION_CUT",
+      "status": "ACCEPT_J_SH0_MECHANICALLY_EXACT_THREE_ARM_PREREGISTRATION_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.503_joint_reproduction_subjectvm_structural_neutralization_cut机械预检.md",
+      "decision": "Accept the historical/nonfresh J-SH0 mechanical preflight. Fixed panel-order fixture 412101@tick130 was chosen without hidden heredity/outcome selection. Duplicate production joint branches are exact across 6826 semantic leaves through birth commit, including resolver/allocation, acting-parent settlement, BODY genotype, two-parent parentage and ancestry. A synthetic post-birth contrast proves the study-local helper changes only SubjectVM structural_array_names, restores the production compatibility-carrier pre-birth structure, leaves entity/nonstructural SubjectVM state exact, targets sparse joint newborns only, and survives full checkpoint restore. Admit a separate I/J/J-SH0 fresh preregistration work unit; do not execute fresh science, infer an effect, change runtime/ecology, or qualify Selection/V7.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-CONTRAST-EXPOSURE-ESTIMAND-IDENTIFIABILITY-REVIEW",
+        "EVID-SUBJECT-HEREDITY-JOINT-SUBJECTVM-STRUCTURAL-NEUTRALIZATION-PREFLIGHT"
+      ],
+      "next_p0": "PREREGISTER_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL"
     }
   ]
 }

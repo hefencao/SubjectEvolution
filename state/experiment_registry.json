@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_JOINT_REPRODUCTION_CONTRAST_EVENT_EXPOSURE_ESTIMAND_IDENTIFIABILITY_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_JOINT_REPRODUCTION_SUBJECTVM_STRUCTURAL_NEUTRALIZATION_CUT",
   "next_experiment_ids": [
-    "PREFLIGHT_JOINT_REPRODUCTION_SUBJECTVM_STRUCTURAL_NEUTRALIZATION_CUT"
+    "PREREGISTER_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL"
   ],
   "experiments": [
     {
@@ -31018,12 +31018,12 @@
     {
       "id": "PREFLIGHT_JOINT_REPRODUCTION_SUBJECTVM_STRUCTURAL_NEUTRALIZATION_CUT",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_HISTORICAL_NONFRESH_SUBJECTVM_STRUCTURAL_NEUTRALIZATION_CUT_PREFLIGHT",
+      "status": "COMPLETE_HISTORICAL_NONFRESH_J_SH0_STRUCTURAL_CUT_MECHANICALLY_EXACT_THREE_ARM_PREREGISTRATION_NEXT_SELECTION_HOLD",
       "evidence_class": "STUDY_LOCAL_INTERVENTION_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically validate on historical/nonfresh joint-birth state that a study-local J-SH0 control can preserve the complete production joint transaction and BODY heredity while replacing only each joint newborn SubjectVM structural arrays with the production compatibility-carrier pre-birth structure before the newborn next activates.",
       "parent_experiment_id": "REVIEW_JOINT_REPRODUCTION_CONTRAST_EVENT_EXPOSURE_ESTIMAND_IDENTIFIABILITY_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.502_joint_reproduction_contrast_exposure_estimand_identifiability_source-first审查.md",
+      "source_doc": "docs/迭代/v0.503_joint_reproduction_subjectvm_structural_neutralization_cut机械预检.md",
       "stop_conditions": [
         "Do not launch fresh scientific sources or mutate/reassess the frozen 412/409 formal result roots; any execution is historical/nonfresh mechanical validation only.",
         "Do not use genotype, SubjectVM structural difference, lineage, ancestry, fitness or outcome to choose the pair/event/source; use production joint matching and production compatibility carrier only.",
@@ -31035,19 +31035,71 @@
       "protocol": {
         "fresh_scientific_runs": 0,
         "fresh_scientific_step_calls": 0,
-        "historical_nonfresh_mechanical_preflight_allowed": true,
+        "historical_nonfresh_simulation_runs": 2,
+        "historical_nonfresh_step_calls": 2,
+        "formal_result_root_writes": 0,
+        "formal_reassessment_performed": false,
         "runtime_change_authorized": false,
         "shared_runtime_change": false,
-        "fresh_preregistration_authorized": false,
+        "fixture_seed": 412101,
+        "fixture_tick": 130,
+        "fixture_selected_by_panel_order": true,
+        "hidden_heredity_or_outcome_selection": false,
+        "report_path": "studies/heredity_joint_reproduction_subjectvm_structural_neutralization_preflight_v1/report.json",
+        "report_canonical_sha256": "8660fc1d18072426de0cd3b941d6a9c0727d37691e31790f3b6e4331059246aa",
+        "report_file_sha256": "3b04022224b6454beb8ed04a0e4e301732493beabcf3d40b65b8750724617eab",
+        "duplicate_joint_semantic_leaf_exact": 6826,
+        "cut_checkpoint_restore_semantic_leaf_exact": 6826,
+        "mechanical_cut_admitted_for_separate_preregistration_design": true,
+        "fresh_scientific_execution_authorized": false,
         "selection_qualification": false,
-        "V7_authorized": false,
-        "parent_review_canonical_sha256": "7da123622ea7648ac4e65e2ed565e43fba217afce3335de388135ced9208e367"
+        "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-HEREDITY-CONTRAST-EXPOSURE-ESTIMAND-IDENTIFIABILITY-REVIEW"
+        "EVID-SUBJECT-HEREDITY-CONTRAST-EXPOSURE-ESTIMAND-IDENTIFIABILITY-REVIEW",
+        "EVID-SUBJECT-HEREDITY-JOINT-SUBJECTVM-STRUCTURAL-NEUTRALIZATION-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending separate mechanical preflight. No fresh science is authorized by v0.502.",
+      "result_summary": "Historical/nonfresh mechanical preflight passes. Fixed panel-order seed 412101@tick130 duplicate production J branches are exact across 6826 semantic leaves through birth commit. A non-scientific post-birth synthetic contrast proves J-SH0 changes only joint-newborn SubjectVM structural arrays, restores the production carrier pre-birth structure, leaves entity/nonstructural SubjectVM state exact, excludes singleton requests, and survives checkpoint/restore. This admits only a separate I/J/J-SH0 preregistration design; no fresh execution/effect/Selection/V7.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL"
+      ]
+    },
+    {
+      "id": "PREREGISTER_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_FRESH_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PREREGISTRATION",
+      "evidence_class": "FRESH_CAUSAL_PANEL_PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze a fresh checksum-bound three-arm I/J/J-SH0 causal panel that separates full joint-transaction effect from SubjectVM two-parent structural-composition contribution without hidden-contrast treatment selection.",
+      "parent_experiment_id": "PREFLIGHT_JOINT_REPRODUCTION_SUBJECTVM_STRUCTURAL_NEUTRALIZATION_CUT",
+      "source_doc": "docs/迭代/v0.503_joint_reproduction_subjectvm_structural_neutralization_cut机械预检.md",
+      "stop_conditions": [
+        "Preregistration itself runs zero fresh Simulation/world steps and performs no formal assessment.",
+        "Freeze fresh outcome-independent source family before execution; do not reuse 412/409 sources as fresh science and do not select seeds/events by BODY/SubjectVM contrast, lineage, ancestry, fitness or outcome.",
+        "Freeze I/J/J-SH0 arms, common untreated exposure policy, all-predeclared-source primary with exact zero deltas for frozen-window no-exposure sources, and exposed-only conditional summaries as secondary.",
+        "J-SH0 must use the mechanically preflighted study-local rule on every committed joint newborn and no singleton, preserving BODY parentage/ancestry and complete production joint transaction semantics.",
+        "Freeze endpoints, horizon, panel budget, support/effect gates, raw-only runner, independent assessor, single-use result root and --max-workers 0/16 before any fresh execution.",
+        "No runtime/ecology/matcher/cost/capacity modification; Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_sources_executed": 0,
+        "result_root_writes": 0,
+        "formal_reassessment_performed": false,
+        "parent_preflight_canonical_sha256": "8660fc1d18072426de0cd3b941d6a9c0727d37691e31790f3b6e4331059246aa",
+        "runtime_change_authorized": false,
+        "scientific_execution_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-SUBJECTVM-STRUCTURAL-NEUTRALIZATION-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending fresh three-arm preregistration only. No fresh scientific source is authorized until a checksum-bound target and runner/assessor contract are independently committed.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

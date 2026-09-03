@@ -1,0 +1,255 @@
+{
+  "schema": "subjectevolution-joint-subjectvm-structural-neutralization-mechanical-preflight-v1",
+  "classification": "J_SH0_STRUCTURAL_CUT_MECHANICALLY_EXACT_OUTSIDE_SUBJECTVM_STRUCTURAL_ARRAYS",
+  "scientific_evidence": false,
+  "fresh_scientific_runs": 0,
+  "fresh_scientific_step_calls": 0,
+  "historical_nonfresh_simulation_runs": 2,
+  "historical_nonfresh_step_calls": 2,
+  "formal_result_root_writes": 0,
+  "formal_reassessment_performed": false,
+  "fixture": {
+    "selection_rule": "fixed first panel seed 412101; no heredity/outcome selection",
+    "seed": 412101,
+    "tick": 130,
+    "checkpoint_sha256": "446b06ce912049c9532278c20b4a55a84a837ac90250b16425ac495193dece54",
+    "seed_result_sha256": "f27f236337f148943851f5588d0a93f9958535713f1fa8a870908751cac0f37c",
+    "landmark_parent_entity_ids_from_frozen_identity_only": [
+      17,
+      29
+    ],
+    "frozen_record_effective_exposure": true,
+    "synthetic_post_birth_contrast_is_scientific": false
+  },
+  "duplicate_joint_replay": {
+    "exact_through_birth_commit": true,
+    "semantic_leaf_count": 6826,
+    "resolver_payload_exact": true,
+    "allocation_parentage_ancestry_exact": true,
+    "parent_physical_settlement_exact": true,
+    "actual_joint_plan": {
+      "tick": 130,
+      "source_rows": [
+        16
+      ],
+      "parent_indices": [
+        16
+      ],
+      "parent_entity_ids": [
+        17
+      ],
+      "parent_subject_ids": [
+        1000000032
+      ],
+      "capacity_arbitration": "stateless-random-v1",
+      "capacity_candidate_count": 2,
+      "capacity_available_slots": 1,
+      "joint_participation": {
+        "birth_request_indices": [
+          0
+        ],
+        "participant_a_source_rows": [
+          16
+        ],
+        "participant_b_source_rows": [
+          28
+        ],
+        "participant_a_indices": [
+          16
+        ],
+        "participant_b_indices": [
+          28
+        ],
+        "participant_a_entity_ids": [
+          17
+        ],
+        "participant_b_entity_ids": [
+          29
+        ],
+        "participant_a_subject_ids": [
+          1000000032
+        ],
+        "participant_b_subject_ids": [
+          1000000052
+        ],
+        "compatibility_carrier_entity_ids": [
+          17
+        ]
+      }
+    },
+    "allocation": {
+      "slots": [
+        63
+      ],
+      "offspring_entity_ids": [
+        67
+      ],
+      "source_rows": [
+        16
+      ],
+      "parent_indices": [
+        16
+      ],
+      "parent_entity_ids": [
+        17
+      ],
+      "genetic_parentage": {
+        "request_indices": [
+          0
+        ],
+        "parent_a_entity_ids": [
+          17
+        ],
+        "parent_b_entity_ids": [
+          29
+        ]
+      },
+      "joint_participation": {
+        "request_indices": [
+          0
+        ],
+        "participant_a_entity_ids": [
+          17
+        ],
+        "participant_b_entity_ids": [
+          29
+        ],
+        "compatibility_carrier_entity_ids": [
+          17
+        ]
+      },
+      "ancestry": {
+        "child_entity_ids": [
+          67
+        ],
+        "genetic_parent_count": [
+          2
+        ],
+        "genetic_parent_entity_ids": [
+          [
+            17,
+            29
+          ]
+        ]
+      }
+    }
+  },
+  "synthetic_post_birth_contrast_fixture": {
+    "rule": "after production joint birth commit, mutate exactly newborn node_bias[0] identically in both copies; never used for source/event selection or science",
+    "left": {
+      "array": "node_bias",
+      "changed_element_count": 1,
+      "before": 0.0,
+      "after": 0.25
+    },
+    "right": {
+      "array": "node_bias",
+      "changed_element_count": 1,
+      "before": 0.0,
+      "after": 0.25
+    },
+    "common_fixture_exact_before_cut": true
+  },
+  "cut_result": {
+    "cut_report": {
+      "joint_newborn_count": 1,
+      "applied_count": 1,
+      "singleton_birth_count": 0,
+      "applied": [
+        {
+          "birth_request_index": 0,
+          "child_row": 63,
+          "child_entity_id": 67,
+          "compatibility_carrier_entity_id": 17
+        }
+      ],
+      "structural_array_names": [
+        "node_expressed",
+        "node_region",
+        "node_operator_id",
+        "node_activation_period",
+        "node_activation_phase",
+        "node_bias",
+        "node_retention",
+        "node_input_port",
+        "node_input_gate",
+        "node_output_port",
+        "node_output_gate",
+        "node_modulation_gate",
+        "node_trace_port",
+        "node_trace_gate",
+        "node_signal_port",
+        "node_signal_gate",
+        "node_target_port",
+        "node_target_gate",
+        "node_prediction_port",
+        "node_prediction_gate",
+        "node_recall_port",
+        "node_recall_gate",
+        "node_feedback_port",
+        "node_feedback_gate",
+        "node_eligibility_gate",
+        "node_eligibility_temporal_mix",
+        "node_plasticity_flags",
+        "edge_expressed",
+        "edge_region",
+        "edge_source",
+        "edge_target",
+        "edge_forward_gate",
+        "edge_delay",
+        "edge_bandwidth",
+        "edge_phase_mask",
+        "edge_eligibility_gate",
+        "edge_eligibility_temporal_mix",
+        "plasticity_flags"
+      ]
+    },
+    "entity_state_exact_before_after_cut": true,
+    "subjectvm_nonstructural_state_exact_before_after_cut": true,
+    "all_state_outside_structural_arrays_exact_vs_synthetic_control": true,
+    "carrier_snapshot_structural_exact_after_cut": true,
+    "synthetic_control_vs_cut_structural_hash_differs": true
+  },
+  "sparse_binding_fixture": {
+    "birth_count": 3,
+    "joint_request_indices": [
+      0,
+      2
+    ],
+    "joint_child_entity_ids": [
+      101,
+      103
+    ],
+    "singleton_request_indices": [
+      1
+    ]
+  },
+  "checkpoint_restore": {
+    "cut_state_checkpoint_restore_exact": true,
+    "semantic_leaf_count": 6826,
+    "semantic_state_sha256": "abfdb61b29a194edd79f2c51f731ded7f4639131a9bd9073eca1e3e84b1bbe74",
+    "file_byte_sha_recorded": false
+  },
+  "preflight_contract": {
+    "helper_is_study_local_only": true,
+    "production_runtime_changed": false,
+    "hidden_heredity_selects_source_pair_event": false,
+    "every_joint_request_index_targeted": true,
+    "singleton_request_indices_not_targeted": true,
+    "carrier_snapshot_owner": "production compatibility carrier",
+    "snapshot_timing": "tick-start/pre-birth all-alive structural snapshot",
+    "cut_timing": "post-birth commit / pre-next-activation",
+    "body_parentage_ancestry_cut": false
+  },
+  "decision": {
+    "mechanical_preflight_passed": true,
+    "subjectvm_structural_cut_mechanically_admitted_for_fresh_preregistration_design": true,
+    "fresh_scientific_execution_authorized": false,
+    "runtime_change_authorized": false,
+    "selection_qualification": false,
+    "V7_authorized": false,
+    "next_component": "PREREGISTER_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL",
+    "claim_boundary": "Mechanical-only historical fixture. It proves the study-local J-SH0 helper can target sparse joint newborns, leave singletons alone, preserve all state outside SubjectVM structural arrays, restore production-carrier structure, and survive checkpoint/restore. It does not estimate an effect, qualify the cut scientifically, or authorize a fresh execution before a separate preregistration."
+  },
+  "report_canonical_sha256": "8660fc1d18072426de0cd3b941d6a9c0727d37691e31790f3b6e4331059246aa"
+}
