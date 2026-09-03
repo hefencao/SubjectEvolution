@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_JOINT_SUBJECTVM_STRUCTURAL_CUT_MECHANICALLY_PREFLIGHTED_THREE_ARM_PREREG_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_JOINT_THREE_ARM_STRUCTURAL_COMPOSITION_TARGET_FROZEN_EXECUTION_NEXT_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2338,8 +2338,8 @@
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "JOINT_OWNER_EXPRESSED_SUBJECTVM_STRUCTURAL_COMPOSITION_CUT_MECHANICALLY_VALIDATED_THREE_ARM_PREREG_NEXT",
-          "statement": "The one-slot joint owner and ordinary branch transport/co-opportunity exist. v0.503 mechanically validates a study-local J-SH0 control that leaves production joint/BODY/parentage semantics exact while cutting only joint-newborn SubjectVM structural composition. The next owner question is no longer cut feasibility but whether a fresh outcome-independent I/J/J-SH0 preregistration can estimate full-joint versus structural-composition contributions without hidden-contrast selection.",
+          "status": "JOINT_OWNER_THREE_ARM_STRUCTURAL_COMPOSITION_TARGET_FROZEN_EXECUTION_NEXT",
+          "statement": "The joint owner, existing transport and a mechanically clean SubjectVM structural-composition control are present. A fresh outcome-independent I/J/J-SH0 target now freezes an all-source D_SG estimand without hidden-contrast selection. The remaining owner question is empirical and must be answered by the exact single-use fresh execution, not by adding a new mechanism.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2421,10 +2421,11 @@
             "EVID-SUBJECT-HEREDITY-PAIRING-CONTRAST-ACCESS-SEMANTICS-REVIEW",
             "EVID-SUBJECT-HEREDITY-SPATIAL-MIXING-MECHANISM-ADMISSION-REVIEW",
             "EVID-SUBJECT-HEREDITY-CONTRAST-EXPOSURE-ESTIMAND-IDENTIFIABILITY-REVIEW",
-            "EVID-SUBJECT-HEREDITY-JOINT-SUBJECTVM-STRUCTURAL-NEUTRALIZATION-PREFLIGHT"
+            "EVID-SUBJECT-HEREDITY-JOINT-SUBJECTVM-STRUCTURAL-NEUTRALIZATION-PREFLIGHT",
+            "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-PREREGISTRATION"
           ],
           "next_experiment_ids": [
-            "PREREGISTER_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL"
+            "EXECUTE_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL"
           ]
         },
         {
@@ -2472,8 +2473,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_LEVERAGE_UNQUALIFIED_STRUCTURAL_COMPOSITION_CUT_PREFLIGHTED_THREE_ARM_PREREG_NEXT",
-          "statement": "Selection leverage remains unqualified. The SubjectVM structural-composition control is now mechanically clean, but no fresh I/J/J-SH0 effect has been measured. Next only freeze an all-source fresh causal preregistration; hidden contrast stays observer-only and Selection/V7 remain HOLD.",
+          "status": "SELECTION_LEVERAGE_UNQUALIFIED_THREE_ARM_STRUCTURAL_COMPOSITION_EXECUTION_NEXT",
+          "statement": "Selection leverage remains unqualified. The fresh three-arm target is frozen but unexecuted; no structural-composition effect exists yet. Execute the frozen all-source D_SG panel once, then assess independently. Hidden contrast, gate tuning and Selection/V7 promotion remain prohibited.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2547,10 +2548,11 @@
             "EVID-SUBJECT-HEREDITY-PAIRING-CONTRAST-ACCESS-SEMANTICS-REVIEW",
             "EVID-SUBJECT-HEREDITY-SPATIAL-MIXING-MECHANISM-ADMISSION-REVIEW",
             "EVID-SUBJECT-HEREDITY-CONTRAST-EXPOSURE-ESTIMAND-IDENTIFIABILITY-REVIEW",
-            "EVID-SUBJECT-HEREDITY-JOINT-SUBJECTVM-STRUCTURAL-NEUTRALIZATION-PREFLIGHT"
+            "EVID-SUBJECT-HEREDITY-JOINT-SUBJECTVM-STRUCTURAL-NEUTRALIZATION-PREFLIGHT",
+            "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-PREREGISTRATION"
           ],
           "next_experiment_ids": [
-            "PREREGISTER_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL"
+            "EXECUTE_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL"
           ]
         },
         {
@@ -2600,7 +2602,7 @@
         }
       ],
       "next_experiment_ids": [
-        "PREREGISTER_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL"
+        "EXECUTE_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL"
       ],
       "note": "412xxx remains frozen and nonqualified for positive ancestry effect. Zero-Simulation review shows joint participation is real but does not equal child throughput; actual landmark pairs are near-clonal (45 BODY differences total, 0/608 SubjectVM structural difference across all 26). Next only pairing-semantics source-first review; Selection/V7 HOLD."
     },
@@ -5947,7 +5949,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREREGISTER_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL"
+    "EXECUTE_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL"
   ],
-  "note": "v0.503 mechanically validates J-SH0 on fixed historical/nonfresh state: duplicate production J exact across 6826 semantic leaves, structural-only cut exact outside SubjectVM structural arrays, sparse singleton exclusion and checkpoint restore all pass. Next only fresh three-arm I/J/J-SH0 preregistration; no fresh execution/runtime/ecology change. Selection/V7 HOLD."
+  "note": "Fresh I/J/J-SH0 preregistration is frozen at target 6bb5a71dc4b93459e9dd8da21ad8fb791c486d991457a2f35102d6282fa37500: 32 outcome-independent 413xxx sources, v3 endpoint/horizon preserved, all-source D_SG primary with no-exposure zero and frozen support/direction gates. No fresh source has executed. Next only single-use raw execution; Selection/V7 HOLD."
 }

@@ -5340,6 +5340,18 @@
         "EVID-SUBJECT-HEREDITY-JOINT-SUBJECTVM-STRUCTURAL-NEUTRALIZATION-PREFLIGHT"
       ],
       "next_p0": "PREREGISTER_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL",
+      "status": "ACCEPT_FRESH_THREE_ARM_STRUCTURAL_COMPOSITION_PREREGISTRATION_EXECUTION_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.504_joint_reproduction_three_arm_subjectvm_structural_composition_causal_panel预注册.md",
+      "decision": "Accept the checksum-bound fresh I/J/J-SH0 preregistration without executing science. Freeze first clean independent-token family 413101..413132 (32 sources), v3 baseline/exposure/follow-up/descendant-ancestry endpoint, all-source D_SG=J-J-SH0 primary with no-exposure exact zero, pre-treatment support floor 8, >=24/32 positive plus positive median direction gate, no effect-size floor, and max 131168 world steps. J and J-SH0 use identical production joint runtime; J-SH0 adds only the mechanically preflighted post-birth/pre-next-activation structural cut on every joint newborn. Target canonical 6bb5a71dc4b93459e9dd8da21ad8fb791c486d991457a2f35102d6282fa37500. Route next only to single-use raw execution; no seed/horizon/gate/ecology changes and no Selection/V7.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-SUBJECTVM-STRUCTURAL-NEUTRALIZATION-PREFLIGHT",
+        "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-PREREGISTRATION"
+      ],
+      "next_p0": "EXECUTE_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL"
     }
   ]
 }

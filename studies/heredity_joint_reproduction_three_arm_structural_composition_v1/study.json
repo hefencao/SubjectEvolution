@@ -1,0 +1,18 @@
+{
+  "schema": "subjectevolution-study-v1",
+  "study_id": "JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_V1",
+  "evidence_class": "PREREGISTRATION",
+  "status": "FROZEN_AFTER_TARGET_WRITE_EXECUTION_NOT_STARTED",
+  "purpose": "Separate full joint-transaction descendant-ancestry effect from SubjectVM two-parent structural-composition contribution using I/J/J-SH0 without hidden-contrast treatment selection.",
+  "arms": [
+    "I",
+    "J",
+    "J_SH0"
+  ],
+  "source_count": 32,
+  "exposure_window_steps": 1024,
+  "post_landmark_followup_steps": 1024,
+  "primary": "all-source D_SG = J - J_SH0 on final living descendant ancestry mass per landmark acting parent; no-exposure source delta=0",
+  "selection_qualification": false,
+  "V7_authorized": false
+}

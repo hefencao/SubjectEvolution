@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_JOINT_REPRODUCTION_SUBJECTVM_STRUCTURAL_NEUTRALIZATION_CUT",
+  "active_experiment_id": "PREREGISTER_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL",
   "next_experiment_ids": [
-    "PREREGISTER_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL"
+    "EXECUTE_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL"
   ],
   "experiments": [
     {
@@ -31069,12 +31069,12 @@
     {
       "id": "PREREGISTER_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL",
       "type": "PREREGISTRATION",
-      "status": "PENDING_FRESH_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PREREGISTRATION",
+      "status": "COMPLETE_FRESH_THREE_ARM_STRUCTURAL_COMPOSITION_CAUSAL_TARGET_FROZEN_EXECUTION_NEXT_SELECTION_HOLD",
       "evidence_class": "FRESH_CAUSAL_PANEL_PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Freeze a fresh checksum-bound three-arm I/J/J-SH0 causal panel that separates full joint-transaction effect from SubjectVM two-parent structural-composition contribution without hidden-contrast treatment selection.",
       "parent_experiment_id": "PREFLIGHT_JOINT_REPRODUCTION_SUBJECTVM_STRUCTURAL_NEUTRALIZATION_CUT",
-      "source_doc": "docs/迭代/v0.503_joint_reproduction_subjectvm_structural_neutralization_cut机械预检.md",
+      "source_doc": "docs/迭代/v0.504_joint_reproduction_three_arm_subjectvm_structural_composition_causal_panel预注册.md",
       "stop_conditions": [
         "Preregistration itself runs zero fresh Simulation/world steps and performs no formal assessment.",
         "Freeze fresh outcome-independent source family before execution; do not reuse 412/409 sources as fresh science and do not select seeds/events by BODY/SubjectVM contrast, lineage, ancestry, fitness or outcome.",
@@ -31089,17 +31089,78 @@
         "fresh_sources_executed": 0,
         "result_root_writes": 0,
         "formal_reassessment_performed": false,
-        "parent_preflight_canonical_sha256": "8660fc1d18072426de0cd3b941d6a9c0727d37691e31790f3b6e4331059246aa",
+        "target_path": "studies/heredity_joint_reproduction_three_arm_structural_composition_v1/target.json",
+        "target_canonical_sha256": "6bb5a71dc4b93459e9dd8da21ad8fb791c486d991457a2f35102d6282fa37500",
+        "target_file_sha256": "9b8b74c7b54550a04c3d6e7791fa28c689a583232d5368ebd251af3c46758ff9",
+        "source_identity_count": 41,
+        "fresh_family": "413xxx",
+        "source_count": 32,
+        "exposure_window_steps": 1024,
+        "post_landmark_followup_steps": 1024,
+        "maximum_total_world_steps": 131168,
+        "primary_all_source": "D_SG = J - J_SH0",
+        "no_exposure_source_delta": 0.0,
+        "minimum_effective_joint_exposure_sources": 8,
+        "required_positive_all_source_count": 24,
+        "positive_median_required": true,
+        "effect_size_floor": null,
+        "J_and_J_SH0_runtime_config_exact": true,
+        "structural_cut_owner": "studies/heredity_joint_reproduction_subjectvm_structural_neutralization_preflight_v1/cut.py",
         "runtime_change_authorized": false,
-        "scientific_execution_authorized": false,
+        "scientific_execution_authorized_in_prereg_unit": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-HEREDITY-JOINT-SUBJECTVM-STRUCTURAL-NEUTRALIZATION-PREFLIGHT"
+        "EVID-SUBJECT-HEREDITY-JOINT-SUBJECTVM-STRUCTURAL-NEUTRALIZATION-PREFLIGHT",
+        "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-PREREGISTRATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending fresh three-arm preregistration only. No fresh scientific source is authorized until a checksum-bound target and runner/assessor contract are independently committed.",
+      "result_summary": "Fresh three-arm preregistration complete with zero Simulation. First clean 413xxx family freezes 32 sources; target canonical 6bb5a71dc4b93459e9dd8da21ad8fb791c486d991457a2f35102d6282fa37500 binds 41 source identities. I/J/J-SH0 preserve v3 baseline, 1024+1024 horizon and acting-parent living descendant ancestry endpoint. Primary is all-source D_SG with no-exposure zero; support>=8 then >=24/32 positive and median>0. Execution is a separate single-use unit; no result exists yet.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL"
+      ]
+    },
+    {
+      "id": "EXECUTE_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL",
+      "type": "FORMAL_EXECUTION",
+      "status": "PENDING_SINGLE_USE_FRESH_THREE_ARM_STRUCTURAL_COMPOSITION_RAW_EXECUTION",
+      "evidence_class": "FRESH_CAUSAL_PANEL_EXECUTION",
+      "new_mechanism": false,
+      "purpose": "Execute the frozen 413xxx I/J/J-SH0 target exactly once and write raw source records only; perform no scientific assessment in the runner.",
+      "parent_experiment_id": "PREREGISTER_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL",
+      "source_doc": "docs/迭代/v0.504_joint_reproduction_three_arm_subjectvm_structural_composition_causal_panel预注册.md",
+      "stop_conditions": [
+        "Use the exact committed target identity and result root; do not edit target/runner/assessor/source identities after prereg checkpoint.",
+        "Run only seeds 413101..413132; no replacement, extension, run-until-exposure or hidden-contrast source/event selection.",
+        "Use --max-workers exactly 0 or 16; worker count is not scientific identity.",
+        "Any child/runtime/partial failure HALTs the panel and terminates active children; no automatic rerun/resume/overwrite.",
+        "Runner writes raw source records and execution.json only; do not run independent assessment until 32/32 raw sources complete with no partials.",
+        "No runtime/ecology/matcher/cost/capacity/gate change; Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "target_path": "studies/heredity_joint_reproduction_three_arm_structural_composition_v1/target.json",
+        "target_canonical_sha256": "6bb5a71dc4b93459e9dd8da21ad8fb791c486d991457a2f35102d6282fa37500",
+        "target_file_sha256": "9b8b74c7b54550a04c3d6e7791fa28c689a583232d5368ebd251af3c46758ff9",
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_joint_reproduction_three_arm_structural_composition_v1",
+        "source_count": 32,
+        "max_workers_allowed": [
+          0,
+          16
+        ],
+        "maximum_total_world_steps": 131168,
+        "single_use": true,
+        "scientific_assessment_in_runner": false,
+        "automatic_rerun_resume_overwrite": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending single-use fresh raw execution after preregistration is independently committed to canonical main.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

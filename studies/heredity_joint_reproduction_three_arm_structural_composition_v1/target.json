@@ -1,0 +1,428 @@
+{
+  "schema": "subjectevolution-joint-reproduction-three-arm-structural-composition-target-v1",
+  "study_id": "JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_V1",
+  "evidence_class": "PREREGISTRATION",
+  "parent_experiment_id": "PREFLIGHT_JOINT_REPRODUCTION_SUBJECTVM_STRUCTURAL_NEUTRALIZATION_CUT",
+  "runtime_version": "0.277.0",
+  "historical_v3_contract": {
+    "canonical_sha256": "8fd01b8fa9771b1066be1a92aa8562448372c19b905d6e9186b2bb873798217a",
+    "file_sha256": "b44d3df8a2d45342cd6af154a696d423b1e7c746f3189451f45c8e96fd06ba59",
+    "endpoint_horizon_reused_not_retuned": true
+  },
+  "estimand_review": {
+    "canonical_sha256": "7da123622ea7648ac4e65e2ed565e43fba217afce3335de388135ced9208e367",
+    "file_sha256": "8a61df1b797f086d375914ca9654f9785ada5b2c152843ed3f5f04b831871ced"
+  },
+  "structural_cut_preflight": {
+    "canonical_sha256": "8660fc1d18072426de0cd3b941d6a9c0727d37691e31790f3b6e4331059246aa",
+    "file_sha256": "3b04022224b6454beb8ed04a0e4e301732493beabcf3d40b65b8750724617eab",
+    "cut_source_file_sha256": "b9feb713ece55545998a1ac3d0a6b68637da2c3745dac810903dfd94ecbf29bd",
+    "mechanical_pass_used_as_effect_evidence": false
+  },
+  "source_panel": {
+    "seeds": [
+      413101,
+      413102,
+      413103,
+      413104,
+      413105,
+      413106,
+      413107,
+      413108,
+      413109,
+      413110,
+      413111,
+      413112,
+      413113,
+      413114,
+      413115,
+      413116,
+      413117,
+      413118,
+      413119,
+      413120,
+      413121,
+      413122,
+      413123,
+      413124,
+      413125,
+      413126,
+      413127,
+      413128,
+      413129,
+      413130,
+      413131,
+      413132
+    ],
+    "source_count": 32,
+    "fresh_seed_audit": {
+      "schema": "subjectevolution-joint-reproduction-three-arm-structural-composition-fresh-seed-audit-v1",
+      "study_id": "JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_V1",
+      "audit_stage": "pre-freeze-before-candidate-seed-tokens-entered-other-study-source",
+      "selected_family": "413xxx",
+      "candidate_seeds": [
+        413101,
+        413102,
+        413103,
+        413104,
+        413105,
+        413106,
+        413107,
+        413108,
+        413109,
+        413110,
+        413111,
+        413112,
+        413113,
+        413114,
+        413115,
+        413116,
+        413117,
+        413118,
+        413119,
+        413120,
+        413121,
+        413122,
+        413123,
+        413124,
+        413125,
+        413126,
+        413127,
+        413128,
+        413129,
+        413130,
+        413131,
+        413132
+      ],
+      "candidate_seed_count": 32,
+      "all_candidate_seeds_unused": true,
+      "collisions": [],
+      "git_independent_selected_family_hits": 0,
+      "external_bounded_selected_family_hits": 0,
+      "independent_token_boundary": "six decimal digits with neither adjacent byte ASCII alphanumeric; hash/long-identifier numeric substrings are excluded",
+      "git_scan_scope": "all current git ls-files paths + tracked file bytes; full 413xxx independent-token family scan",
+      "external_scan_scope": "/home/unkloser/projects/SubjectEvolution-results: independent 413xxx tokens in paths to depth 6 plus JSON/MD/TXT/LOG/JSONL/CSV files <=2MiB to depth 6",
+      "selection_rule": "first complete Git-tracked + bounded-external independent-token collision-free six-digit family above retired 412xxx; no Simulation or candidate scientific outcome is read",
+      "rejected_families": [],
+      "prior_412xxx_reuse": false,
+      "historical_science_used_for_seed_selection": false,
+      "candidate_outcome_data_read_for_selection": false,
+      "simulation_runs_during_audit": 0,
+      "simulation_step_calls_during_audit": 0,
+      "fresh_supply_reads_during_audit": 0,
+      "future_result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_joint_reproduction_three_arm_structural_composition_v1",
+      "future_result_root_absent_during_audit": true,
+      "status": "PASS",
+      "audit_baseline_commit": "4fd06c731b780e27023b736ccc61244e6641167a",
+      "note": "The immediately adjacent 413xxx family was scanned in full under the frozen independent-token boundary and was clean; no further family search was performed."
+    },
+    "outcome_independent": true
+  },
+  "baseline_context": {
+    "config": "configs/mvp_small.json",
+    "world_override": {
+      "initial_entities": 24,
+      "max_entities": 64
+    },
+    "grid": [
+      64,
+      64
+    ],
+    "periodic": true,
+    "subject_vm_source": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+    "thought_event_capacity_per_subject": 64,
+    "thought_event_retention_ticks": 48,
+    "standing_graph_bootstrap_same_all_arms": true,
+    "environment_or_density_retuning": false
+  },
+  "common_prehistory_contract": {
+    "runtime_transaction_schema": "independent-birth-v1",
+    "exposure_window_steps": 1024,
+    "one_shared_independent_prehistory_per_source": true,
+    "prospective_joint_plan_function": "se.runtime.reproduction_transaction.plan_joint_reproduction_birth_requests",
+    "effective_exposure_definition": "first prospective production plan with >=1 accepted two-participant joint event",
+    "hidden_body_subjectvm_lineage_fitness_outcome_used_for_exposure_selection": false,
+    "no_exposure_by_fixed_window_all_treatment_deltas": 0.0,
+    "replacement_after_no_exposure": false,
+    "adaptive_extension": false,
+    "run_until_k_exposures": false
+  },
+  "branch_contract": {
+    "arms": {
+      "I": "independent-birth-v1",
+      "J": "local-reciprocal-joint-birth-v1",
+      "J_SH0": "local-reciprocal-joint-birth-v1"
+    },
+    "same_tick_start_checkpoint": true,
+    "landmark_step_reexecuted_all_arms": true,
+    "post_landmark_followup_steps_excluding_landmark": 1024,
+    "J_and_J_SH0_runtime_config_exact": true,
+    "J_SH0_cut_owner": "studies/heredity_joint_reproduction_subjectvm_structural_neutralization_preflight_v1/cut.py::apply_joint_newborn_structural_neutralization",
+    "J_SH0_cut_scope": "every committed joint newborn; no singleton",
+    "J_SH0_cut_source": "production compatibility carrier pre-birth SubjectVM structural snapshot",
+    "J_SH0_cut_timing": "post birth commit and ancestry publication; before newborn next SubjectVM activation",
+    "J_SH0_preserves_BODY_parentage_ancestry_transaction": true,
+    "landmark_J_SH0_production_state_exact_to_J_before_cut": true,
+    "worker_count_scientific_identity": false
+  },
+  "landmark_parent_cohort_contract": {
+    "members": "all distinct acting parents in every accepted joint event on first effective exposure tick",
+    "defined_pre_treatment": true,
+    "do_not_filter_by_hidden_contrast": true,
+    "each_parent_initial_ancestry_credit": 1.0,
+    "normalize_by_parent_count": true,
+    "exclude_original_parent_entity_ids_from_final_mass": true
+  },
+  "ancestry_observer_contract": {
+    "materializer": "se.runtime.birth_ancestry materialized event via endpoint observer",
+    "legacy_lineage_id_used_for_primary": false,
+    "single_parent_rule": "child_credit = parent_credit",
+    "two_parent_rule": "child_credit = 0.5*A + 0.5*B",
+    "study_local_credit_map": true
+  },
+  "estimands": {
+    "endpoint": "final_living_descendant_ancestry_mass_per_landmark_acting_parent",
+    "endpoint_time": "landmark plus 1024 additional steps",
+    "primary_all_source": {
+      "name": "D_SG",
+      "formula": "J - J_SH0",
+      "all_predeclared_sources": true,
+      "no_exposure_source_delta": 0.0,
+      "meaning": "SubjectVM two-parent structural-composition causal contribution"
+    },
+    "secondary_decomposition": {
+      "D_full": "J - I",
+      "D_remaining": "J_SH0 - I",
+      "identity": "D_full = D_SG + D_remaining",
+      "identity_tolerance": 1e-12
+    },
+    "secondary_exposed_conditional_D_SG": true,
+    "pre_treatment_contrast_observer_only": true,
+    "post_branch_contrast_mediator_only": true
+  },
+  "support_and_direction_contract": {
+    "minimum_effective_joint_exposure_sources": 8,
+    "support_is_pre_treatment_only": true,
+    "cut_byte_effectiveness_is_not_support_gate": true,
+    "direction_values": "all 32 predeclared D_SG values",
+    "positive_source_fraction_required": 0.75,
+    "required_positive_all_source_count": 24,
+    "positive_median_all_source_D_SG_required": true,
+    "effect_size_floor": null,
+    "positive_status": "DEVELOPMENT_GRADE_POSITIVE_SUBJECTVM_STRUCTURAL_COMPOSITION_DESCENDANT_ANCESTRY_EFFECT",
+    "nonpositive_status": "COMMON_EXPOSURE_SUPPORTED_POSITIVE_SUBJECTVM_STRUCTURAL_COMPOSITION_EFFECT_NOT_QUALIFIED",
+    "insufficient_status": "INSUFFICIENT_EFFECTIVE_JOINT_EXPOSURE_SUPPORT_NO_STRUCTURAL_EFFECT_SIGN_CLAIM",
+    "selection_qualification": false,
+    "V7_authorized": false
+  },
+  "validity_and_stop_contract": {
+    "no_seed_replacement": true,
+    "no_window_extension": true,
+    "no_run_until_k": true,
+    "no_hidden_contrast_treatment_selection": true,
+    "no_population_movement_mutation_radius_density_cost_capacity_retuning": true,
+    "malformed_identity_or_cut_binding": "FAIL_CLOSED",
+    "runtime_exception_or_partial_source": "HALT_PANEL_NO_AUTOMATIC_RERUN",
+    "scientific_assessment_independent_raw_only": true
+  },
+  "execution_contract": {
+    "result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_joint_reproduction_three_arm_structural_composition_v1",
+    "result_root_absent_at_freeze": true,
+    "single_use_result_root": true,
+    "source_process_isolation": true,
+    "max_workers_allowed": [
+      0,
+      16
+    ],
+    "worker_count_scientific_identity": false,
+    "first_child_failure_terminates_active_children": true,
+    "partial_prefix": "_partial_seed_",
+    "final_source_prefix": "seed_",
+    "runner_scientific_assessment": false,
+    "independent_raw_only_assessment": true,
+    "assessment_single_use": true,
+    "exposure_window_steps": 1024,
+    "post_landmark_followup_steps_excluding_landmark": 1024,
+    "branch_steps_per_exposed_source": 3075,
+    "maximum_total_world_steps": 131168,
+    "automatic_rerun_resume_overwrite_after_failure": false
+  },
+  "preregistration_execution": {
+    "fresh_simulation_runs": 0,
+    "fresh_simulation_step_calls": 0,
+    "future_result_root_writes": 0,
+    "formal_assessment_performed": false,
+    "shared_runtime_change": false,
+    "fresh_execution_authorized_in_this_unit": false
+  },
+  "claim_boundary": "A future single-use fresh panel may qualify only a development-grade all-source causal contribution of SubjectVM two-parent structural composition to the preserved acting-parent descendant-ancestry endpoint. D_full and D_remaining remain decomposition summaries. Hidden contrast cannot select/censor sources; BODY-specific recombination, generic sexual-reproduction superiority, Selection and V7 are not qualified automatically.",
+  "selection_qualification": false,
+  "V7_authorized": false,
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.502_joint_reproduction_contrast_exposure_estimand_identifiability_source-first审查.md",
+      "sha256": "bff071d15d16cf54787a96fc70a966d159c845845268a27efeae94f9d3e678bc"
+    },
+    {
+      "path": "docs/迭代/v0.503_joint_reproduction_subjectvm_structural_neutralization_cut机械预检.md",
+      "sha256": "81b7e446d3b17f02a60c9a701345d8914d0e1881a47a09403bf10e1b991b412d"
+    },
+    {
+      "path": "docs/迭代/v0.504_joint_reproduction_three_arm_subjectvm_structural_composition_causal_panel预注册.md",
+      "sha256": "cd64d172709a0b9c0b8afcae48f0e98f0dc059f66a3b55ddc87e4f39514cc263"
+    },
+    {
+      "path": "studies/heredity_joint_reproduction_contrast_exposure_estimand_review_v1/review.json",
+      "sha256": "8a61df1b797f086d375914ca9654f9785ada5b2c152843ed3f5f04b831871ced"
+    },
+    {
+      "path": "studies/heredity_joint_reproduction_subjectvm_structural_neutralization_preflight_v1/report.json",
+      "sha256": "3b04022224b6454beb8ed04a0e4e301732493beabcf3d40b65b8750724617eab"
+    },
+    {
+      "path": "studies/heredity_joint_reproduction_subjectvm_structural_neutralization_preflight_v1/cut.py",
+      "sha256": "b9feb713ece55545998a1ac3d0a6b68637da2c3745dac810903dfd94ecbf29bd"
+    },
+    {
+      "path": "studies/heredity_joint_reproduction_subjectvm_structural_neutralization_preflight_v1/test_contract.py",
+      "sha256": "71d7f31fed508cf75f8ba2274393949fdba6474353421582bd16d7336ec78f23"
+    },
+    {
+      "path": "studies/heredity_joint_reproduction_descendant_ancestry_fitness_v3_formal/target.json",
+      "sha256": "b44d3df8a2d45342cd6af154a696d423b1e7c746f3189451f45c8e96fd06ba59"
+    },
+    {
+      "path": "studies/heredity_joint_reproduction_descendant_ancestry_fitness_v3_formal/contract.py",
+      "sha256": "fed063b4a5ef91cc5924d323bb532498a1609e11e4bcadc0f6095514212bdd0b"
+    },
+    {
+      "path": "studies/heredity_joint_reproduction_descendant_ancestry_fitness_v3_formal/run_panel.py",
+      "sha256": "0989f6881b6678b9eb1811b1f352772ccb53fe41ecf59cb73c3e0bdf836bcfbd"
+    },
+    {
+      "path": "studies/heredity_joint_reproduction_descendant_ancestry_fitness_v3_formal/independent_assessment.py",
+      "sha256": "d6ad64cd63bfede7ec76ff60b9b04fb67136e913f6a3a4c9e89b705e5f978ab5"
+    },
+    {
+      "path": "studies/heredity_joint_reproduction_descendant_ancestry_fitness_v2/runner_core.py",
+      "sha256": "a83aa9908fb8ec5dc9558d7c602ffb79778c7b3cd4326caaa5c3265a060fce26"
+    },
+    {
+      "path": "studies/heredity_joint_reproduction_ancestry_endpoint_scope_runner_v3/endpoint_observer.py",
+      "sha256": "367333e4be6f74dbc6954ab124376770b3557709ec2f73e68189b58052a533a2"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    },
+    {
+      "path": "studies/heredity_joint_reproduction_three_arm_structural_composition_v1/README.md",
+      "sha256": "a1f69cbd663401458221a52f76acf7a610a2dbdc61fb8c10dc9827253ab2aa79"
+    },
+    {
+      "path": "studies/heredity_joint_reproduction_three_arm_structural_composition_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "8361ae5c20f4588f8144fa043c1deba7a76d7c0c0fcbffbd2002249ecda5794f"
+    },
+    {
+      "path": "studies/heredity_joint_reproduction_three_arm_structural_composition_v1/study.json",
+      "sha256": "c71186982974d6f6ece809c9a0674c0dab25a7e5eaf7daf0aece7011f72ce8ca"
+    },
+    {
+      "path": "studies/heredity_joint_reproduction_three_arm_structural_composition_v1/fresh_seed_audit.json",
+      "sha256": "9137827cfdf703fd8356f8ea3b2bc7c49713c375068194508ca5fe201a63ae9d"
+    },
+    {
+      "path": "studies/heredity_joint_reproduction_three_arm_structural_composition_v1/contract.py",
+      "sha256": "dd56593a49359222baf29d703be6c80b51976d6c094274146dfab2efcacacf26"
+    },
+    {
+      "path": "studies/heredity_joint_reproduction_three_arm_structural_composition_v1/run_panel.py",
+      "sha256": "804f6fe3aa66df9c4b697ebd12e68c511484f18147f49439563419e6e0978700"
+    },
+    {
+      "path": "studies/heredity_joint_reproduction_three_arm_structural_composition_v1/independent_assessment.py",
+      "sha256": "eb1b5d7d2ff7cab22d402bbad38eda967b1cb594e19ffcf3d54462ad650495a5"
+    },
+    {
+      "path": "studies/heredity_joint_reproduction_three_arm_structural_composition_v1/test_contract.py",
+      "sha256": "c35d3a5e3ffc8ed9e48462bcc8903f8a131e7f5eb4172e7271fd18a28324eb3b"
+    },
+    {
+      "path": "configs/mvp_small.json",
+      "sha256": "89bba7e45ab9d33390aa5e38f795282b2fcce60ec06c7d3b157b10b606e236a0"
+    },
+    {
+      "path": "src/se/cfg.py",
+      "sha256": "3a876a4492365e5241a445ea88e0e88d3d40ec31a388160d26b2a33bed8daabd"
+    },
+    {
+      "path": "src/se/config_identity.py",
+      "sha256": "5f77c2814e3d7b51dba961dd43e9e2bb4ff9dec0f53983bdaba1be60a5a11e97"
+    },
+    {
+      "path": "src/se/analysis/parity.py",
+      "sha256": "d62ee5b3c8a07b0c9bc145748fb1d62ad3e1bca8831c3fcb23dad46405b39158"
+    },
+    {
+      "path": "src/se/checkpointing.py",
+      "sha256": "464f65945d595ca24fb5540bc415c8e66809ed79ded4548ab5cf53c0af2241ad"
+    },
+    {
+      "path": "src/se/evolution/lifecycle.py",
+      "sha256": "850ade206cb2e3b86e858a854cbf897601cf72fb63965d7288dc233a2dc65573"
+    },
+    {
+      "path": "src/se/evolution/progress.py",
+      "sha256": "1d0529df18fb646ec956b63d1370b54089ba77e922a2bcbcc634b65ac052a95d"
+    },
+    {
+      "path": "src/se/execution.py",
+      "sha256": "6e2dff1a697efefa44ed94b04f8a322bd63d67ad833fec26ecf6e3f9715d652c"
+    },
+    {
+      "path": "src/se/intents.py",
+      "sha256": "8db61890cac3f04c37b835cb79569d7a3480a54c416aca398461929121dbfdfc"
+    },
+    {
+      "path": "src/se/random_api.py",
+      "sha256": "e62525a7a2201707bd30a6edc6e8aa7c0a37aba269c8520e81a32521eef391ba"
+    },
+    {
+      "path": "src/se/runtime/checkpointing.py",
+      "sha256": "6eed08141463c7bc451fe41f0aca126b75049152a06461e4e4b526327f07f72b"
+    },
+    {
+      "path": "src/se/runtime/reproduction_transaction.py",
+      "sha256": "5b6321db9946c22b3aebc520d4d9ae5c2b5ecb3de6ceadc6054b16222012e464"
+    },
+    {
+      "path": "src/se/runtime/reproduction_pairing.py",
+      "sha256": "b8fbc1d6d19d945c51de244a9e8b6b9f8fac23058bcd9ff7bfb4023f4b470300"
+    },
+    {
+      "path": "src/se/runtime/birth_runtime.py",
+      "sha256": "759f9a4db252745dcbd7a7ee029ca6aaaf25ed6d935a55bfd1bfc978cad01954"
+    },
+    {
+      "path": "src/se/runtime/birth_ancestry.py",
+      "sha256": "1eba5ed8c287f292c23cb2184247176da4c791bfc4624063cdcb51f644ef9103"
+    },
+    {
+      "path": "src/se/runtime/birth_heredity.py",
+      "sha256": "076060558bcf91db0a6818249ca1d573b1f93802288dc01472334060aa17564e"
+    },
+    {
+      "path": "src/se/runtime/sim.py",
+      "sha256": "f5e9ddba4707d84a76df6b5adcf4e21bbc107c0d11cf63a260b29a03a0068b56"
+    },
+    {
+      "path": "src/se/runtime/state.py",
+      "sha256": "d1b9ebeabef221d980f7f32ecd6539db7fb073f8d20430494eed9cdf7694c190"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "1f7d720e3f319febe3b643beb89eb690386dff55aa8f8dc8ee0f583b8d4f8dda"
+    }
+  ],
+  "canonical_sha256": "6bb5a71dc4b93459e9dd8da21ad8fb791c486d991457a2f35102d6282fa37500"
+}

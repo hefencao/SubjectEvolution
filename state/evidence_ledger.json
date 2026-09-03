@@ -14215,6 +14215,66 @@
         "EVID-SUBJECT-HEREDITY-CONTRAST-EXPOSURE-ESTIMAND-IDENTIFIABILITY-REVIEW"
       ],
       "claim_boundary": "Historical/nonfresh mechanical intervention validation only. It proves J-SH0 can isolate joint-newborn SubjectVM structural arrays while preserving all tested joint/BODY/parentage and nonstructural owners and checkpoint semantics. It does not estimate a scientific effect, authorize a fresh panel, isolate BODY recombination, or qualify Selection/V7."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL",
+      "evidence_class": "PREREGISTRATION",
+      "status": "FRESH_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_TARGET_FROZEN_EXECUTION_NOT_STARTED",
+      "source_doc": "docs/迭代/v0.504_joint_reproduction_three_arm_subjectvm_structural_composition_causal_panel预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "target_canonical_sha256": "6bb5a71dc4b93459e9dd8da21ad8fb791c486d991457a2f35102d6282fa37500",
+        "target_file_sha256": "9b8b74c7b54550a04c3d6e7791fa28c689a583232d5368ebd251af3c46758ff9",
+        "source_identity_count": 41,
+        "fresh_seed_audit_file_sha256": "9137827cfdf703fd8356f8ea3b2bc7c49713c375068194508ca5fe201a63ae9d",
+        "selected_family": "413xxx",
+        "source_count": 32,
+        "first_seed": 413101,
+        "last_seed": 413132,
+        "git_family_hits": 0,
+        "external_bounded_family_hits": 0,
+        "candidate_outcome_reads": 0,
+        "preregistration_fresh_simulation_runs": 0,
+        "preregistration_fresh_simulation_step_calls": 0,
+        "future_result_root_writes": 0,
+        "future_result_root_absent_at_freeze": true,
+        "exposure_window_steps": 1024,
+        "post_landmark_followup_steps": 1024,
+        "maximum_total_world_steps": 131168,
+        "primary_estimand": "all-source D_SG = J - J_SH0",
+        "no_exposure_source_delta": 0.0,
+        "minimum_effective_joint_exposure_sources": 8,
+        "required_positive_all_source_count": 24,
+        "positive_median_required": true,
+        "effect_size_floor": null,
+        "J_and_J_SH0_runtime_config_exact": true,
+        "J_SH0_cut_every_joint_newborn_no_singleton": true,
+        "hidden_contrast_treatment_selection": false,
+        "scientific_execution_authorized_next_unit_only": true,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "EXECUTE_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.504_joint_reproduction_three_arm_subjectvm_structural_composition_causal_panel预注册.md",
+        "studies/heredity_joint_reproduction_three_arm_structural_composition_v1/README.md",
+        "studies/heredity_joint_reproduction_three_arm_structural_composition_v1/LOCAL_RUN_COMMANDS.md",
+        "studies/heredity_joint_reproduction_three_arm_structural_composition_v1/study.json",
+        "studies/heredity_joint_reproduction_three_arm_structural_composition_v1/fresh_seed_audit.json",
+        "studies/heredity_joint_reproduction_three_arm_structural_composition_v1/contract.py",
+        "studies/heredity_joint_reproduction_three_arm_structural_composition_v1/run_panel.py",
+        "studies/heredity_joint_reproduction_three_arm_structural_composition_v1/independent_assessment.py",
+        "studies/heredity_joint_reproduction_three_arm_structural_composition_v1/test_contract.py",
+        "studies/heredity_joint_reproduction_three_arm_structural_composition_v1/target.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-SUBJECTVM-STRUCTURAL-NEUTRALIZATION-PREFLIGHT",
+        "EVID-SUBJECT-HEREDITY-CONTRAST-EXPOSURE-ESTIMAND-IDENTIFIABILITY-REVIEW"
+      ],
+      "claim_boundary": "Preregistration identity only: no fresh source has executed and no outcome has been assessed. It freezes source family, three-arm intervention, all-source structural-composition estimand, support/direction gates, execution budget, single-use runner and independent assessor. It does not qualify a structural effect, BODY recombination, Selection or V7."
     }
   ]
 }
