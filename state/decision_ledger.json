@@ -5640,6 +5640,18 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BEARING-EXPRESSION-CUT-PREFLIGHT"
       ],
       "next_p0": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL",
+      "status": "ACCEPT_TARGET_FROZEN_RAW_EXECUTION_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.529_current-observed_entity_targeted_move_social_common-prehistory_causal_panel预注册.md",
+      "decision": "Accept the immutable prospective 419xxx target only. Freeze 32 sources, 1024 natural-steering search, same-enabled bearing-only common prehistory, fixed target-pair contact-persistence primary and 1024 follow-up, all-source zero/no replacement, 8-source support, 24/32+median direction gate, 98,368-step budget and single-use raw/assessor separation. Route only to independent raw execution; do not run assessor or qualify Selection/V7 in this prereg unit.",
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BEARING-EXPRESSION-CUT-PREFLIGHT",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION"
+      ],
+      "next_p0": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL"
     }
   ]
 }

@@ -1,0 +1,48 @@
+{
+  "schema": "subjectevolution-entity-targeted-movement-common-prehistory-full-runner-preexec-v1",
+  "status": "PASS",
+  "mechanical_seed": 5290001,
+  "mechanical_seed_is_panel_seed": false,
+  "fresh_seed_family": "419xxx",
+  "source_config_ticks": 2049,
+  "declared_final_tick": 1025,
+  "checkpoint_state_sha256": "f6c4c86ace2620ecebfa661ee811e1866983546c50adb7a8240f42277cfb4678",
+  "same_enabled_config_both_branches": true,
+  "T_equals_expected_replay_config": true,
+  "C_equals_expected_replay_config": true,
+  "wrong_horizon_rejected": true,
+  "model_semantic_drift_rejected": true,
+  "branch_prestate_semantic_exact": true,
+  "branch_prestate_semantic_leaf_count": 6105,
+  "source_T_C_anchor_audit_exact": true,
+  "control_exact_common_scout_replay": true,
+  "landmark_resolutions_exact": true,
+  "landmark_non_direction_intents_exact": true,
+  "treatment_direction": [
+    1.0,
+    0.0
+  ],
+  "control_direction": [
+    0.0,
+    1.0
+  ],
+  "treatment_world_displacement": [
+    0.3269510269165039,
+    0.0
+  ],
+  "control_world_displacement": [
+    0.0,
+    0.3269510269165039
+  ],
+  "movement_energy_debit_exact": true,
+  "mechanical_simulation_instances": 4,
+  "mechanical_world_step_calls": 3,
+  "fresh_scientific_runs": 0,
+  "fresh_scientific_panel_steps": 0,
+  "future_panel_seed_read": false,
+  "primary_computed": false,
+  "scientific_assessment_performed": false,
+  "formal_runner_file_sha256": "aa24fec64ed03968d97d738b321dc505280d7b243742a3bf17c23f5f28af2f36",
+  "claim_boundary": "Non-panel mechanical full-runner integration only. It validates formal config/replay/cut/landmark wiring without reading 419xxx natural supply or computing the scientific contact-persistence endpoint.",
+  "canonical_sha256": "0526b697468f655c0d834380c268052c2c9fa0941f0b419d3e7e80938edf6ba0"
+}

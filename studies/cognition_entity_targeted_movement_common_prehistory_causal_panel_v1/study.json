@@ -1,0 +1,13 @@
+{
+  "schema": "subjectevolution-study-v1",
+  "study_id": "COGNITION_ENTITY_TARGETED_MOVEMENT_COMMON_PREHISTORY_CAUSAL_PANEL_V1",
+  "evidence_class": "PREREGISTRATION",
+  "runtime_version": "0.280.0",
+  "fresh_source_count": 32,
+  "fresh_seed_family": "419xxx",
+  "primary_endpoint": "landmark_target_pair_one_cell_contact_fraction_followup_1_256",
+  "fresh_execution_in_preregistration": false,
+  "independent_assessment_in_preregistration": false,
+  "selection_qualification": false,
+  "V7_authorized": false
+}

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BEARING_EXPRESSION_CUT_COMMON_PREHISTORY",
+  "active_experiment_id": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL",
   "next_experiment_ids": [
-    "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL"
+    "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL"
   ],
   "experiments": [
     {
@@ -33001,12 +33001,12 @@
     {
       "id": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL",
       "type": "PREREGISTRATION",
-      "status": "PENDING_PROSPECTIVE_COMMON_PREHISTORY_CAUSAL_PANEL_PREREGISTRATION",
+      "status": "COMPLETE_TARGET_FROZEN_FRESH_419XXX_RAW_EXECUTION_NEXT_NO_SCIENCE",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Prospectively freeze future seed family, steering-effective natural anchor search window, same-enabled common-prehistory bearing-only cut, follow-up horizon, layered endpoints/effect gates, result root, single-use execution and independent assessment before any fresh scientific source runs.",
       "parent_experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BEARING_EXPRESSION_CUT_COMMON_PREHISTORY",
-      "source_doc": "docs/迭代/v0.528_current-observed_entity_targeted_move_social_bearing-expression-cut_common-prehistory机械预检.md",
+      "source_doc": "docs/迭代/v0.529_current-observed_entity_targeted_move_social_common-prehistory_causal_panel预注册.md",
       "stop_conditions": [
         "No fresh scientific source or panel execution before target/source identity is frozen.",
         "Freeze one seed family/count, fixed search window, no replacement and no result-conditioned extension.",
@@ -33017,16 +33017,130 @@
         "Selection/V7 remain HOLD."
       ],
       "protocol": {
-        "scientific_execution_authorized": false,
-        "fresh_source_execution_authorized": false,
+        "runtime_version": "0.280.0",
+        "fresh_seed_family": "419xxx",
+        "seeds": [
+          419101,
+          419102,
+          419103,
+          419104,
+          419105,
+          419106,
+          419107,
+          419108,
+          419109,
+          419110,
+          419111,
+          419112,
+          419113,
+          419114,
+          419115,
+          419116,
+          419117,
+          419118,
+          419119,
+          419120,
+          419121,
+          419122,
+          419123,
+          419124,
+          419125,
+          419126,
+          419127,
+          419128,
+          419129,
+          419130,
+          419131,
+          419132
+        ],
+        "source_count": 32,
+        "target_canonical_sha256": "cd0b83f98227afdeef4098f8845a65943f4d20168504be7c459f9ece1389ce65",
+        "target_file_sha256": "91281de8f11f61a4e6e86c9a60545dfb18d734368bedd7346c6dc8153eabed4e",
+        "target_source_identity_count": 38,
+        "fresh_seed_audit_file_sha256": "f41ed252df258e75a3b452441e3e250b2fcebe06bf02562cd15929646672db94",
+        "preexec_canonical_sha256": "0526b697468f655c0d834380c268052c2c9fa0941f0b419d3e7e80938edf6ba0",
+        "preexec_file_sha256": "821d11142ed9598654be2a12fe162d0f4fb3b5fcace4acc196ab5f6aa0fa591a",
+        "preexec_mechanical_seed": 5290001,
+        "preexec_mechanical_simulation_instances": 4,
+        "preexec_mechanical_world_steps": 3,
+        "fresh_scientific_runs": 0,
+        "fresh_scientific_world_steps": 0,
+        "scientific_assessment_performed": false,
+        "exposure_window_steps": 1024,
+        "followup_steps": 1024,
+        "primary_contact_followup_steps": 256,
+        "observer_checkpoints": [
+          64,
+          128,
+          256,
+          512,
+          1024
+        ],
+        "minimum_effective_steering_sources": 8,
+        "required_positive_all_source_count": 24,
+        "positive_median_required": true,
+        "effect_size_floor": null,
+        "primary_endpoint": "landmark_target_pair_one_cell_contact_fraction_followup_1_256",
+        "no_seed_replacement": true,
+        "no_window_extension": true,
+        "no_run_until_k": true,
+        "maximum_total_world_steps": 98368,
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1",
+        "log_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1_logs",
+        "same_enabled_common_prehistory": true,
+        "bearing_only_expression_cut": true,
+        "expected_replay_config_exact_required": true,
+        "fresh_execution_authorized_in_this_unit": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_p0": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BEARING-EXPRESSION-CUT-PREFLIGHT",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Prospective target frozen before any 419xxx execution: 32 fresh sources, 1024-step natural steering anchor window, same-enabled bearing-only common-prehistory cut, fixed 1..256 target-pair contact-persistence primary, 1024 follow-up, 8-source support and 24/32+median direction gate, 98,368-step max budget, single-use raw/assessment separation. Fresh science remains 0/0; next is independent raw execution.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL"
+      ]
+    },
+    {
+      "id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL",
+      "type": "RAW_EXECUTION",
+      "status": "PENDING_SINGLE_USE_RAW_EXECUTION",
+      "evidence_class": "RAW_EXECUTION",
+      "new_mechanism": false,
+      "purpose": "Execute the immutable v0.529 419101..419132 common-prehistory target exactly once, producing raw seed records/execution metadata only; do not assess scientific direction in the same unit.",
+      "parent_experiment_id": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL",
+      "source_doc": "docs/迭代/v0.529_current-observed_entity_targeted_move_social_common-prehistory_causal_panel预注册.md",
+      "stop_conditions": [
+        "Verify immutable target/source identities and absent result/log roots before invocation.",
+        "Use only frozen seeds 419101..419132 and frozen target/result/log roots; no replacement or window extension.",
+        "Run panel exactly once with max-workers 0 or 16; worker count is not scientific identity.",
+        "Any child/runtime/identity/partial failure HALTs and forbids automatic rerun/resume/overwrite.",
+        "Do not invoke independent assessor or interpret primary/secondary direction in this raw execution unit.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "target_canonical_sha256": "cd0b83f98227afdeef4098f8845a65943f4d20168504be7c459f9ece1389ce65",
+        "target_file_sha256": "91281de8f11f61a4e6e86c9a60545dfb18d734368bedd7346c6dc8153eabed4e",
+        "fresh_seed_family": "419xxx",
+        "source_count": 32,
+        "maximum_total_world_steps": 98368,
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1",
+        "log_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1_logs",
+        "scientific_assessment_performed": false,
+        "single_use": true,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BEARING-EXPRESSION-CUT-PREFLIGHT"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending prospective preregistration only; no seed/window/horizon/effect gate or fresh execution is yet frozen/authorized.",
+      "result_summary": "Pending single-use raw execution only. No 419xxx source has run and no assessment is authorized in this preregistration unit.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_ENTITY_TARGETED_MOVEMENT_BEARING_CUT_MECHANICALLY_QUALIFIED_PREREGISTRATION_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_ENTITY_TARGETED_MOVEMENT_COMMON_PREHISTORY_TARGET_FROZEN_RAW_EXECUTION_NEXT_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2338,8 +2338,8 @@
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "GENERIC_ENTITY_TARGET_MOVEMENT_OWNER_AND_CAUSAL_CUT_MECHANICALLY_SUPPORTED_PREREGISTRATION_NEXT",
-          "statement": "The 0.280.0 movement owner is FULL-supported and the study-local same-enabled bearing-only expression cut is now mechanically qualified: production validation/resolution/cost owners stay exact while T/C differ only in physical bearing. The remaining question is scientific natural supply/contact/reproduction effect, which must be prospectively preregistered before execution.",
+          "status": "GENERIC_ENTITY_TARGET_MOVEMENT_OWNER_SUPPORTED_FRESH_CAUSAL_TARGET_FROZEN_EXECUTION_NEXT",
+          "statement": "The 0.280.0 generic current-observed entity-targeted movement owner and same-enabled bearing-only causal cut are supported, and a fresh 419xxx target is now prospectively frozen. The unresolved question is scientific natural steering support and causal target-pair contact persistence/reproduction consequence; no effect has yet been executed or assessed.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2445,10 +2445,11 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ACTIVATION-REVIEW-INTEGRATION-DEFECT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-INTENT-PROPAGATION-REPAIR",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ACTIVATION-ESTIMAND-V2-REVIEW",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BEARING-EXPRESSION-CUT-PREFLIGHT"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BEARING-EXPRESSION-CUT-PREFLIGHT",
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION"
           ],
           "next_experiment_ids": [
-            "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL"
+            "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL"
           ]
         },
         {
@@ -2496,8 +2497,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_UNQUALIFIED_CAUSAL_CUT_MECHANICALLY_SUPPORTED_PREREGISTRATION_NEXT_EFFECT_UNTESTED",
-          "statement": "Selection remains unqualified. The generic entity-targeted movement owner and narrow common-prehistory bearing cut are mechanically supported, but natural steering supply frequency, target-pair contact persistence, heterotypic contact, reproduction and fitness effects remain unexecuted and untested.",
+          "status": "SELECTION_UNQUALIFIED_FRESH_CAUSAL_TARGET_FROZEN_RAW_EXECUTION_NEXT_EFFECT_UNTESTED",
+          "statement": "Selection remains unqualified. The fresh 419xxx causal target is frozen before execution, but natural steering support, target-pair contact persistence, heterotypic contact, reproduction and fitness effects remain unexecuted/unassessed.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2595,10 +2596,11 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ACTIVATION-REVIEW-INTEGRATION-DEFECT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-INTENT-PROPAGATION-REPAIR",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ACTIVATION-ESTIMAND-V2-REVIEW",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BEARING-EXPRESSION-CUT-PREFLIGHT"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BEARING-EXPRESSION-CUT-PREFLIGHT",
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION"
           ],
           "next_experiment_ids": [
-            "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL"
+            "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL"
           ]
         },
         {
@@ -2648,7 +2650,7 @@
         }
       ],
       "next_experiment_ids": [
-        "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL"
+        "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL"
       ],
       "note": "v0.517 mechanically qualifies expected replay config equality on the real formal config/checkpoint surface with wrong-horizon and model-drift fail-closed controls; 414xxx remains consumed and scientifically unassessed. Next is a new fresh replacement preregistration v2 with unchanged D_mix/dose/cost/horizon/gates; Selection/V7 HOLD."
     },
@@ -6035,7 +6037,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL"
+    "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL"
   ],
   "note": "414xxx is consumed by a single formal execution halt caused by frozen runner branch/common run.ticks comparison. No scientific assessment exists. Next is source-first runner repair; Selection/V7 HOLD."
 }

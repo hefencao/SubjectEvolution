@@ -1,0 +1,444 @@
+{
+  "schema": "subjectevolution-entity-targeted-movement-common-prehistory-causal-target-v1",
+  "study_id": "COGNITION_ENTITY_TARGETED_MOVEMENT_COMMON_PREHISTORY_CAUSAL_PANEL_V1",
+  "evidence_class": "PREREGISTRATION",
+  "parent_experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BEARING_EXPRESSION_CUT_COMMON_PREHISTORY",
+  "runtime_version": "0.280.0",
+  "source_panel": {
+    "seeds": [
+      419101,
+      419102,
+      419103,
+      419104,
+      419105,
+      419106,
+      419107,
+      419108,
+      419109,
+      419110,
+      419111,
+      419112,
+      419113,
+      419114,
+      419115,
+      419116,
+      419117,
+      419118,
+      419119,
+      419120,
+      419121,
+      419122,
+      419123,
+      419124,
+      419125,
+      419126,
+      419127,
+      419128,
+      419129,
+      419130,
+      419131,
+      419132
+    ],
+    "source_count": 32,
+    "fresh_seed_audit": {
+      "schema": "subjectevolution-entity-targeted-movement-common-prehistory-fresh-seed-audit-v1",
+      "study_id": "COGNITION_ENTITY_TARGETED_MOVEMENT_COMMON_PREHISTORY_CAUSAL_PANEL_V1",
+      "audit_stage": "pre-freeze-before-selected-seed-tokens-entered-other-v1-study-source",
+      "selected_family": "419xxx",
+      "candidate_seeds": [
+        419101,
+        419102,
+        419103,
+        419104,
+        419105,
+        419106,
+        419107,
+        419108,
+        419109,
+        419110,
+        419111,
+        419112,
+        419113,
+        419114,
+        419115,
+        419116,
+        419117,
+        419118,
+        419119,
+        419120,
+        419121,
+        419122,
+        419123,
+        419124,
+        419125,
+        419126,
+        419127,
+        419128,
+        419129,
+        419130,
+        419131,
+        419132
+      ],
+      "candidate_seed_count": 32,
+      "all_candidate_seeds_unused": true,
+      "collisions": [],
+      "git_independent_selected_family_hits": 0,
+      "external_bounded_selected_family_hits": 0,
+      "independent_token_boundary": "six decimal digits with neither adjacent byte ASCII alphanumeric; hash/long-identifier numeric substrings are excluded",
+      "git_scan_scope": "all current git ls-files paths + tracked file bytes; selected family scanned before any selected token entered other v1 study source",
+      "external_scan_scope": "/home/unkloser/projects/SubjectEvolution-results: paths to depth 6 plus JSON/MD/TXT/LOG/JSONL/CSV files <=2MiB to depth 6",
+      "selection_rule": "first complete Git-tracked + bounded-external independent-token collision-free six-digit family above permanently consumed 418xxx; stop at first clean family; no Simulation or candidate outcome/supply read",
+      "rejected_families": [],
+      "prior_418xxx_reuse": false,
+      "historical_science_used_for_seed_selection": false,
+      "candidate_outcome_data_read_for_selection": false,
+      "natural_steering_supply_read_for_selection": false,
+      "simulation_runs_during_audit": 0,
+      "simulation_step_calls_during_audit": 0,
+      "future_supply_reads_during_audit": 0,
+      "future_result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1",
+      "future_result_root_absent_during_audit": true,
+      "future_log_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1_logs",
+      "future_log_root_absent_during_audit": true,
+      "status": "PASS",
+      "audit_baseline_commit": "3b3904c950ffb58f108ddeb352e967074cf8f147",
+      "note": "419xxx was the first family considered above consumed 418xxx and had zero Git path/content and zero bounded-external path/text independent-token hits. No later family was considered."
+    },
+    "outcome_independent": true
+  },
+  "baseline_context": {
+    "config": "configs/mvp_small.json",
+    "world_override": {
+      "initial_entities": 24,
+      "max_entities": 64
+    },
+    "grid": [
+      64,
+      64
+    ],
+    "periodic": true,
+    "standing_graph_bootstrap_same_all_arms": true,
+    "reproduction_transaction_schema": "local-reciprocal-joint-birth-v1",
+    "natal_dispersal_schema": "inherited-energy-costed-isotropic-natal-dispersal-v1",
+    "natal_dispersal_max_distance_world_units": 4.0,
+    "natal_dispersal_energy_per_distance": 0.028571428571428574,
+    "entity_targeted_movement_schema": "current-observed-entity-targeted-move-social-v1",
+    "movement_locality_reproduction_mutation_joint_economics_retuned": false
+  },
+  "common_prehistory_contract": {
+    "exposure_window_steps": 1024,
+    "same_enabled_config_all_arms": true,
+    "bearing_expression_cut_active": true,
+    "prospective_anchor": "first tick with >=1 natural production would-be-applied entity-targeted MOVE_SOCIAL row whose production target bearing differs from ordinary pre-mediation direction",
+    "rolling_tick_start_checkpoint": true,
+    "anchor_reads_structural_genotype_lineage_fitness_mate_correctness_future_outcome": false,
+    "no_exposure_by_fixed_window_primary_delta": 0.0,
+    "replacement_after_no_exposure": false,
+    "adaptive_extension": false,
+    "run_until_k_exposures": false
+  },
+  "branch_contract": {
+    "arms": {
+      "T": "production entity-targeted bearing expression",
+      "C": "continue study-local bearing-only expression cut"
+    },
+    "same_tick_start_checkpoint": true,
+    "same_enabled_runtime_config": true,
+    "landmark_step_reexecuted_both_arms": true,
+    "post_landmark_followup_steps_excluding_landmark": 1024,
+    "observer_checkpoints_after_landmark": [
+      64,
+      128,
+      256,
+      512,
+      1024
+    ],
+    "primary_contact_followup_steps": 256,
+    "cut_owner": "studies/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/cut.py::bearing_expression_cut",
+    "treatment_owner": "se.runtime.entity_targeted_movement.mediate_current_observed_entity_targeted_move_social",
+    "production_candidate_action_target_detection_same_at_landmark": true,
+    "worker_count_scientific_identity": false,
+    "replay_config_validity": "T.cfg == C.cfg == checkpoint source config after exactly declared run.ticks <- final_tick override",
+    "wrong_horizon_and_model_semantic_drift_fail_closed": true
+  },
+  "primary_estimand": {
+    "name": "D_contact256",
+    "endpoint": "landmark_target_pair_one_cell_contact_fraction_followup_1_256",
+    "formula": "T - C",
+    "all_predeclared_sources": true,
+    "no_exposure_source_delta": 0.0,
+    "landmark_pairs": "all unique directed carrier_entity_id,target_entity_id pairs in the prospective steering-changed anchor audit",
+    "numerator": "pair-ticks over followup 1..256 with owner and target alive and periodic Chebyshev cell distance <=1",
+    "denominator": "landmark directed pair count * 256 fixed ticks",
+    "dead_or_missing_pair_tick": 0.0,
+    "post_treatment_survival_conditioning": false,
+    "structural_class_used": false,
+    "meaning": "causal persistence of natural current-observed target contact after bearing expression"
+  },
+  "support_and_direction_contract": {
+    "minimum_effective_steering_exposure_sources": 8,
+    "support_gate_pre_treatment_only": true,
+    "direction_values": "all 32 predeclared primary deltas",
+    "positive_source_fraction_required": 0.75,
+    "required_positive_all_source_count": 24,
+    "positive_median_all_source_required": true,
+    "effect_size_floor": null,
+    "secondary_cannot_rescue_primary": true,
+    "selection_qualification": false,
+    "V7_authorized": false
+  },
+  "secondary_estimands": {
+    "support_expression": [
+      "requested",
+      "current_observed",
+      "valid_target",
+      "would_be_applied",
+      "steering_changed"
+    ],
+    "proximal": [
+      "landmark_pair_detected_fraction",
+      "landmark_pair_one_cell_contact_fraction",
+      "landmark_pair_distance_cells",
+      "repeated_targeted_steering"
+    ],
+    "heterotypic_observer_only": [
+      "landmark_pair_structurally_different_fraction",
+      "alive_different_structural_class_neighbor_fraction_within_one_cell",
+      "heterotypic_local_edge_count"
+    ],
+    "reproduction": [
+      "landmark_pair_coeligible_ticks",
+      "landmark_pair_reproduce_proposal_ticks",
+      "landmark_pair_accepted_reproduce_ticks",
+      "landmark_pair_joint_realization_count",
+      "total_two_parent_birth_count",
+      "cross_structural_two_parent_birth_count"
+    ],
+    "ecology": [
+      "alive",
+      "births",
+      "deaths",
+      "reproduction_accepted",
+      "harvested_energy",
+      "mean_alive_energy",
+      "mean_alive_integrity"
+    ]
+  },
+  "validity_and_stop_contract": {
+    "no_seed_replacement": true,
+    "no_window_extension": true,
+    "no_run_until_k": true,
+    "no_hidden_structural_genotype_lineage_fitness_mate_selector": true,
+    "anchor_audit_exact_source_T_C_required": true,
+    "runtime_exception_or_partial_source": "HALT_PANEL_NO_AUTOMATIC_RERUN",
+    "malformed_identity_or_observer_binding": "FAIL_CLOSED",
+    "expected_replay_config_exact_required": true,
+    "allowed_replay_override_set": [
+      "run.ticks <- final_tick"
+    ],
+    "wrong_horizon_or_model_semantic_drift": "FAIL_CLOSED",
+    "scientific_assessment_independent_raw_only": true
+  },
+  "execution_contract": {
+    "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1",
+    "log_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1_logs",
+    "result_root_absent_at_freeze": true,
+    "log_root_absent_at_freeze": true,
+    "single_use_result_root": true,
+    "single_use_log_root": true,
+    "source_process_isolation": true,
+    "max_workers_allowed": [
+      0,
+      16
+    ],
+    "worker_count_scientific_identity": false,
+    "first_child_failure_terminates_active_children": true,
+    "partial_prefix": "_partial_seed_",
+    "final_source_prefix": "seed_",
+    "runner_scientific_assessment": false,
+    "independent_raw_only_assessment": true,
+    "assessment_single_use": true,
+    "exposure_window_steps": 1024,
+    "post_landmark_followup_steps_excluding_landmark": 1024,
+    "branch_steps_per_exposed_source": 2050,
+    "maximum_total_world_steps": 98368,
+    "automatic_rerun_resume_overwrite_after_failure": false
+  },
+  "preexecution_validation": {
+    "full_runner_preexec_canonical_sha256": "0526b697468f655c0d834380c268052c2c9fa0941f0b419d3e7e80938edf6ba0",
+    "full_runner_preexec_file_sha256": "821d11142ed9598654be2a12fe162d0f4fb3b5fcace4acc196ab5f6aa0fa591a",
+    "mechanical_seed": 5290001,
+    "mechanical_seed_is_panel_seed": false,
+    "fresh_scientific_panel_steps": 0,
+    "expected_replay_config_exact": true,
+    "wrong_horizon_rejected": true,
+    "model_semantic_drift_rejected": true,
+    "control_exact_common_scout_replay": true
+  },
+  "preregistration_execution": {
+    "fresh_scientific_runs": 0,
+    "fresh_scientific_step_calls": 0,
+    "future_result_root_writes": 0,
+    "formal_assessment_performed": false,
+    "shared_runtime_change": false,
+    "fresh_execution_authorized_in_this_unit": false
+  },
+  "claim_boundary": "A future single-use fresh panel may qualify only a development-grade causal increase in the preregistered natural target-pair contact-persistence endpoint. Heterotypic contact, reproduction and ecology are secondary and cannot rescue a failed primary. No Selection or V7 claim follows automatically.",
+  "selection_qualification": false,
+  "V7_authorized": false,
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.527_current-observed_entity_targeted_move_social_activation_estimand_v2_source-first审查.md",
+      "sha256": "42d07954e26cb6a7b4445b4d6e8efcc51308661061138a80d7ff5cfc9df2f0a2"
+    },
+    {
+      "path": "docs/迭代/v0.528_current-observed_entity_targeted_move_social_bearing-expression-cut_common-prehistory机械预检.md",
+      "sha256": "5f1c3e59ac1d02ade5646e0cae8971ea17b187169a5a07145f3b9c1abb02c9cc"
+    },
+    {
+      "path": "docs/迭代/v0.529_current-observed_entity_targeted_move_social_common-prehistory_causal_panel预注册.md",
+      "sha256": "757a60dbbb759a4ab985070efd13361463276d4a5dbc7d4783ce67b8494c4d5d"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_activation_estimand_review_v2/review.json",
+      "sha256": "5dbd0c535b1970e2fd4253ab9e39e0b58703b37b0a1b4ea6bf1d45c905caa6ba"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_bearing_expression_cut_preflight_v1/preflight.json",
+      "sha256": "4a6d040bd34213ab5324d0355c625a2883e92b2563c7aea74fb4f98ca652358c"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/README.md",
+      "sha256": "fd7477b9d7d6b925a4f08ed58934a1c3c7aa2462b848dc287ce775b3b14af5e0"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "279602ac4c1e4732ac78330635bb0ffdc266e4d305355f9eb258c43ac9bad2d5"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/study.json",
+      "sha256": "98f18bef3f1b53c86afd2ea860708ed836174cf88fb8624b78d02b1d0e8a08a2"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/fresh_seed_audit.json",
+      "sha256": "f41ed252df258e75a3b452441e3e250b2fcebe06bf02562cd15929646672db94"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/design_contract.json",
+      "sha256": "561aa0562add1d77db38c1a097a0c85351a6a5d22ed93520ec71336bb71ee4ba"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/cut.py",
+      "sha256": "05a9731b4bb1c638d6dfaccc3121b9e2851524f03277c3cc91ba278ef776df9b"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/observer.py",
+      "sha256": "6b8909d8fc461158c57a68c0bb6250cf4dd64a02be2fbff58340d33a5ae7587f"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/contract.py",
+      "sha256": "6fbb4ff77398693333e3210a56c40e591d1066f609944de98705029682f3de57"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/run_panel.py",
+      "sha256": "aa24fec64ed03968d97d738b321dc505280d7b243742a3bf17c23f5f28af2f36"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/independent_assessment.py",
+      "sha256": "eacd3e282909e6b3ff338e230332ca2bc380fb0fdad82a48978951cabb6fb47b"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/preexec_integration.py",
+      "sha256": "c53be1a2babe22618c39d57daadb657a17d9d30ccd63aac786f0fabfc4cb531b"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/preexec_integration.json",
+      "sha256": "821d11142ed9598654be2a12fe162d0f4fb3b5fcace4acc196ab5f6aa0fa591a"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/test_contract.py",
+      "sha256": "d8fd7d6d9d4fde93176f817427fc37d4e40d627edb5fc1aafdd5a74f94d0d90f"
+    },
+    {
+      "path": "studies/heredity_joint_reproduction_descendant_ancestry_fitness_v2/runner_core.py",
+      "sha256": "a83aa9908fb8ec5dc9558d7c602ffb79778c7b3cd4326caaa5c3265a060fce26"
+    },
+    {
+      "path": "studies/heredity_natal_dispersal_common_prehistory_causal_panel_v1/observer.py",
+      "sha256": "65e716db583d1445d0e30b9a5437dac6d518ccbd8114849c94f6ca631e34169c"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    },
+    {
+      "path": "configs/mvp_small.json",
+      "sha256": "89bba7e45ab9d33390aa5e38f795282b2fcce60ec06c7d3b157b10b606e236a0"
+    },
+    {
+      "path": "src/se/cfg.py",
+      "sha256": "5a2d00fdb28615da1236d41d753a6871bc91ffb78d24342f71047f0bf5cf81a8"
+    },
+    {
+      "path": "src/se/config_identity.py",
+      "sha256": "9df4bc5bebd1d1719032977b8acbe58685eecfde6be7fdef88de2636a9f0f5e8"
+    },
+    {
+      "path": "src/se/checkpointing.py",
+      "sha256": "0060077e9d7d0c1b562ac18f971a2666efc78fbe044e6092a98c8417139e7393"
+    },
+    {
+      "path": "src/se/execution.py",
+      "sha256": "6e2dff1a697efefa44ed94b04f8a322bd63d67ad833fec26ecf6e3f9715d652c"
+    },
+    {
+      "path": "src/se/intents.py",
+      "sha256": "8db61890cac3f04c37b835cb79569d7a3480a54c416aca398461929121dbfdfc"
+    },
+    {
+      "path": "src/se/policy.py",
+      "sha256": "18044dd34f8433a16474557578929eaf17e8865f867d6e2b5c07d36f77e71b8c"
+    },
+    {
+      "path": "src/se/random_api.py",
+      "sha256": "e62525a7a2201707bd30a6edc6e8aa7c0a37aba269c8520e81a32521eef391ba"
+    },
+    {
+      "path": "src/se/runtime/birth_runtime.py",
+      "sha256": "759f9a4db252745dcbd7a7ee029ca6aaaf25ed6d935a55bfd1bfc978cad01954"
+    },
+    {
+      "path": "src/se/runtime/entity_targeted_movement.py",
+      "sha256": "812ea7867c3cefb2b93cc1a83f0493f82191fea65ab3987a78375cd896fca834"
+    },
+    {
+      "path": "src/se/runtime/natal_dispersal.py",
+      "sha256": "0363d7f3b3dd3eaa64d48b1c686c9d36039ef396e3a7bb90b0c36495e5f47cd8"
+    },
+    {
+      "path": "src/se/runtime/reproduction.py",
+      "sha256": "34f69982ed0fba347e2b4a8b4d9c9bd34ff0915daa72429cee632ff6b539d16e"
+    },
+    {
+      "path": "src/se/runtime/reproduction_pairing.py",
+      "sha256": "b8fbc1d6d19d945c51de244a9e8b6b9f8fac23058bcd9ff7bfb4023f4b470300"
+    },
+    {
+      "path": "src/se/runtime/reproduction_transaction.py",
+      "sha256": "5b6321db9946c22b3aebc520d4d9ae5c2b5ecb3de6ceadc6054b16222012e464"
+    },
+    {
+      "path": "src/se/runtime/sim.py",
+      "sha256": "89618d6a44b26d7ebafbce3710fb37bf40eb802e047ded2d6d52d6045b28e626"
+    },
+    {
+      "path": "src/se/runtime/state.py",
+      "sha256": "a7cd5322e5ee85298ac036008e3cad7ff9719c97247273639cf230f728387e59"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "1f7d720e3f319febe3b643beb89eb690386dff55aa8f8dc8ee0f583b8d4f8dda"
+    }
+  ],
+  "canonical_sha256": "cd0b83f98227afdeef4098f8845a65943f4d20168504be7c459f9ece1389ce65"
+}
