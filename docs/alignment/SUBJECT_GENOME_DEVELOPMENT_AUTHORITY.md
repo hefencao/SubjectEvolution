@@ -331,6 +331,20 @@ Historical/nonfresh mechanical preflight 已证明：在 production joint transa
 
 若第一层丰富而第二层贫乏，优先审查 spatial autocorrelation、birth placement、paid movement 的尺度/时序和 lifecycle mixing owner，而不是提高 mutation 或把 hidden genotype/lineage写进 mate selector。若第二层已有异类 access 而第三/四层消失，再审 reproduction timing/candidacy/matching；只有在 contrast 真正进入 treatment 后仍无 consequence，才有资格把问题下推到 recombination semantics 或 downstream propagation。任何 observer structural class 都不能未经独立 mechanism admission 变成 production selector。
 
+### 10.15 clonal birth regeneration 与 locomotion decorrelation 必须比较时间尺度
+
+即使 ordinary paid movement 已持续发生，也不能仅凭“存在 locomotion owner”推断 heritable branches 在 reproduction 前已经充分混合。若普通 birth 对 heritable structure 是精确/近精确复制，并且 newborn placement 与 physical parent 强局部相关，那么每次 reproduction 都可能重新注入 spatial autocorrelation；此时真正相关的是 **local clone regeneration timescale 与 role-neutral spatial decorrelation timescale 的相对关系**。
+
+长期诊断至少要区分：
+
+- founder / standing variation 初始是否已经 spatially assorted；
+- descendant birth 是否把同一 heritable class 重新放回 parent neighborhood；
+- ordinary locomotion 是否真实付费并改变位置，而不只是存在 Action 名称；
+- parent–child / same-class neighborhood 随 age 的 decorrelation 速度；
+- ordinary reproduction eligibility / opportunity 是否能在 decorrelation 完成前重新出现。
+
+如果 reproduction-before-dispersal 成立，不能把问题简化为“move rate不够”后直接调速度，也不能结果后固定增大 newborn jitter、pairing radius、density 或 mutation。新的 mixing owner若有必要，必须 role-neutral、physical-costed，并且其强度/方向若可演化应由普通遗传/Subject Graph 路径获得；hidden structural class、lineage、genotype distance、fitness 或 assessor outcome不得控制 dispersal。offspring dispersal、adult locomotion capability envelope 与 subject-directed mate search 仍是不同 owner：前两者属于 lifecycle/embodiment mixing，后者属于 cognition/action search，必须分开 admission。
+
 ## 11. 当前治理状态
 
 - Genome / developmental ownership：整体长期架构仍为 **ARCHITECTURE HYPOTHESIS / PARTIALLY IMPLEMENTED**；same-config fixed-locus two-parent recombination、sparse mixed-parent Birth ABI、即时 parentage/bounded ancestry 与 default-off one-slot/two-acting-parent joint transaction owner均已完成 shared-runtime substrate。full-transaction 与 SubjectVM structural-composition intervention owner已经分离；当前开放问题收敛为已有 global structural diversity 为什么很少进入 local reproductive access，以及 existing paid movement / birth placement / reproduction timing 对 structural spatial autocorrelation 的实际控制。canonical production仍为 independent single-parent；active search、mutual targeted reproduction、mutation/locality/density/donor/preference/latent ownership仍各自独立，必须先 source-first admission；

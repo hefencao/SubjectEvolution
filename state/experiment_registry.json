@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_JOINT_REPRODUCTION_THREE_ARM_STRUCTURAL_COMPOSITION_NULL_ATTRIBUTION_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_JOINT_REPRODUCTION_STRUCTURAL_CLASS_LOCAL_MIXING_AUTOCORRELATION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_JOINT_REPRODUCTION_STRUCTURAL_CLASS_LOCAL_MIXING_AUTOCORRELATION_SOURCE_FIRST"
+    "REVIEW_ROLE_NEUTRAL_STRUCTURAL_MIXING_OWNER_ADMISSION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -31295,12 +31295,12 @@
     {
       "id": "REVIEW_JOINT_REPRODUCTION_STRUCTURAL_CLASS_LOCAL_MIXING_AUTOCORRELATION_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_STEP_STRUCTURAL_CLASS_LOCAL_MIXING_AUTOCORRELATION_REVIEW",
+      "status": "COMPLETE_CLONAL_PARENT_LOCAL_BIRTH_REGENERATES_STRUCTURAL_PATCHES_BEFORE_ORDINARY_DISPERSAL_MIXING_OWNER_ADMISSION_NEXT_SELECTION_HOLD",
       "evidence_class": "FROZEN_RAW_SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Determine why globally diverse SubjectVM structural classes remain locally autocorrelated and absent from ordinary joint reproduction access by quantifying frozen spatial class geometry and existing lifecycle transport/placement/timing owners before admitting any new mixing or mate-search mechanism.",
       "parent_experiment_id": "REVIEW_JOINT_REPRODUCTION_THREE_ARM_STRUCTURAL_COMPOSITION_NULL_ATTRIBUTION_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.507_joint_reproduction_structural_composition_null_attribution_source-first审查.md",
+      "source_doc": "docs/迭代/v0.508_joint_reproduction_structural_class_local_mixing_autocorrelation_source-first审查.md",
       "stop_conditions": [
         "Prefer frozen raw/checkpoint and source-code owner audit; do not rerun the 413xxx formal panel or mutate its target/result.",
         "Structural class/genotype/lineage remain observer-only diagnostics and may not become production matching eligibility.",
@@ -31309,20 +31309,90 @@
         "No mechanism implementation, ecology change, Selection qualification or V7 authorization in this review."
       ],
       "protocol": {
+        "simulation_runs": 0,
         "simulation_step_calls": 0,
-        "source_rerun_authorized": false,
-        "formal_reassessment_authorized": false,
-        "hidden_structural_state_observer_only": true,
+        "source_reruns": 0,
+        "formal_reassessment_performed": false,
+        "checkpoint_read_only": true,
+        "hidden_structural_class_observer_only": true,
+        "report_path": "studies/heredity_joint_reproduction_structural_local_mixing_autocorrelation_v1/report.json",
+        "report_canonical_sha256": "d7e09aa48ea87710001e31c87a42eebc3237c9030e569603256773de1729bc53",
+        "report_file_sha256": "83faaadfc016aeff6de98d46a9fa055504acaed521c773402b1192db9aa915b8",
+        "exposed_source_count": 26,
+        "global_structural_class_count_min": 17,
+        "global_structural_class_count_max": 24,
+        "local_same_class_fraction_median": 0.9354166666666667,
+        "random_label_same_class_expectation_median": 0.048131080389144903,
+        "local_homophily_ratio_median": 20.77894736842105,
+        "acting_parent_nearest_different_class_cell_distance_median": 5.0,
+        "pairing_radius_cells": 1,
+        "acting_parents_with_different_class_within_pairing_radius": 0,
+        "movement_action_count_total": 151592,
+        "all_action_count_total": 364947,
+        "movement_action_fraction_median": 0.42977288243703843,
+        "founder_founder_local_same_class_fraction": 0.0,
+        "descendant_descendant_local_same_class_fraction": 0.9678638941398866,
+        "founder_descendant_local_same_class_fraction": 0.9403578528827038,
+        "alive_direct_parent_child_pair_count": 961,
+        "alive_direct_parent_child_structural_identity_count": 961,
+        "alive_direct_parent_child_cell_distance_median": 1.0,
+        "current_reproduction_eligible_descendant_age_min": 21,
+        "acting_parent_age_median": 156.5,
+        "acting_parents_age_le_200": 34,
         "mutation_change_authorized": false,
         "pairing_radius_change_authorized": false,
+        "fixed_birth_jitter_change_authorized": false,
+        "movement_speed_parameter_rescue_authorized": false,
+        "hidden_mate_selector_authorized": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-HEREDITY-JOINT-STRUCTURAL-COMPOSITION-NULL-ATTRIBUTION"
+        "EVID-SUBJECT-HEREDITY-JOINT-STRUCTURAL-COMPOSITION-NULL-ATTRIBUTION",
+        "EVID-SUBJECT-HEREDITY-STRUCTURAL-CLASS-LOCAL-MIXING-AUTOCORRELATION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first review of local structural-class mixing/autocorrelation and existing transport/placement/timing owners.",
+      "result_summary": "Zero-step frozen-checkpoint/source audit complete. Global classes remain 17–24/source, but local same-class homophily is 93.54% median versus 4.81% random-label expectation; acting-parent nearest different-class distance is median 5 cells versus pairing radius 1. Founder local edges are not same-class, while descendant-descendant local edges are 96.79% same-class. Ordinary locomotion is real (~42.98% median action share) and eventually separates parent/child, but exact structural cloning plus parent-local birth regenerates patches before reproduction opportunity is fully decorrelated. No parameter rescue or Selection/V7.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_ROLE_NEUTRAL_STRUCTURAL_MIXING_OWNER_ADMISSION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_ROLE_NEUTRAL_STRUCTURAL_MIXING_OWNER_ADMISSION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ROLE_NEUTRAL_STRUCTURAL_MIXING_OWNER_ADMISSION_REVIEW",
+      "evidence_class": "MECHANISM_ADMISSION_SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Compare the minimum generic role-neutral owners that could reduce reproduction-before-dispersal structural assortment—physically costed/evolvable offspring dispersal versus the existing adult locomotion capability envelope—before implementing, parameter-tuning or running fresh science.",
+      "parent_experiment_id": "REVIEW_JOINT_REPRODUCTION_STRUCTURAL_CLASS_LOCAL_MIXING_AUTOCORRELATION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.508_joint_reproduction_structural_class_local_mixing_autocorrelation_source-first审查.md",
+      "stop_conditions": [
+        "Source-first only: no fresh Simulation panel and no modification of consumed 413xxx formal target/result.",
+        "Do not treat hidden structural class, genotype distance, lineage, ancestry, fitness or assessor outcome as a dispersal or mate-search control input.",
+        "Compare owner semantics, physical cost, evolvability, checkpoint/parallel implications and broad ecological side effects before implementation.",
+        "Keep fixed birth-jitter increase, free pairing-radius expansion, density/population rescue, mutation increase and generic fixed random walk inadmissible as result-tuned rescues.",
+        "Keep subject-directed mate search/mutual target separate from role-neutral lifecycle mixing and do not admit it unless the simpler physical mixing layer is shown insufficient.",
+        "No shared-runtime implementation, Selection qualification or V7 authorization in this review."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "source_first": true,
+        "mechanism_implementation_authorized": false,
+        "candidate_owner_a": "physically-costed evolvable offspring dispersal / natal placement capability",
+        "candidate_owner_b": "existing adult locomotion capability envelope / cost semantics",
+        "active_mate_search_deferred": true,
+        "hidden_genetic_selector_authorized": false,
+        "fixed_parameter_rescue_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-STRUCTURAL-CLASS-LOCAL-MIXING-AUTOCORRELATION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending source-first owner comparison after v0.508 identifies reproduction-before-dispersal structural patch regeneration.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

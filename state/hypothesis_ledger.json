@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_GLOBAL_STRUCTURAL_DIVERSITY_LOCAL_REPRODUCTION_ACCESS_STARVED_MIXING_OWNER_REVIEW_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_REPRODUCTION_BEFORE_DISPERSAL_STRUCTURAL_PATCH_REGENERATION_ROLE_NEUTRAL_MIXING_OWNER_ADMISSION_NEXT_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2338,8 +2338,8 @@
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "JOINT_OWNER_THREE_ARM_STRUCTURAL_COMPOSITION_TARGET_FROZEN_EXECUTION_NEXT",
-          "statement": "The joint owner, existing transport and a mechanically clean SubjectVM structural-composition control are present. A fresh outcome-independent I/J/J-SH0 target now freezes an all-source D_SG estimand without hidden-contrast selection. The remaining owner question is empirical and must be answered by the exact single-use fresh execution, not by adding a new mechanism.",
+          "status": "JOINT_OWNER_PRESENT_LOCAL_MIXING_TIMESCALE_OWNER_GAP_REVIEW_NEXT",
+          "statement": "The joint transaction and clean structural-composition intervention owner are present and have already been executed/assessed. Fresh three-arm science found all-source D_SG exact zero. Frozen source-first attribution now shows the remaining owner bottleneck is physical mixing timescale: exact clonal parent-local births regenerate structural patches before ordinary locomotion decorrelates them sufficiently for local reproduction. The next step is role-neutral mixing owner admission, not another joint owner or hidden mate oracle.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2422,10 +2422,13 @@
             "EVID-SUBJECT-HEREDITY-SPATIAL-MIXING-MECHANISM-ADMISSION-REVIEW",
             "EVID-SUBJECT-HEREDITY-CONTRAST-EXPOSURE-ESTIMAND-IDENTIFIABILITY-REVIEW",
             "EVID-SUBJECT-HEREDITY-JOINT-SUBJECTVM-STRUCTURAL-NEUTRALIZATION-PREFLIGHT",
-            "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-PREREGISTRATION"
+            "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-PREREGISTRATION",
+            "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-ASSESSMENT",
+            "EVID-SUBJECT-HEREDITY-JOINT-STRUCTURAL-COMPOSITION-NULL-ATTRIBUTION",
+            "EVID-SUBJECT-HEREDITY-STRUCTURAL-CLASS-LOCAL-MIXING-AUTOCORRELATION-REVIEW"
           ],
           "next_experiment_ids": [
-            "EXECUTE_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL"
+            "REVIEW_ROLE_NEUTRAL_STRUCTURAL_MIXING_OWNER_ADMISSION_SOURCE_FIRST"
           ]
         },
         {
@@ -2473,8 +2476,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_LEVERAGE_UNQUALIFIED_THREE_ARM_STRUCTURAL_COMPOSITION_EXECUTION_NEXT",
-          "statement": "Selection leverage remains unqualified. The fresh three-arm target is frozen but unexecuted; no structural-composition effect exists yet. Execute the frozen all-source D_SG panel once, then assess independently. Hidden contrast, gate tuning and Selection/V7 promotion remain prohibited.",
+          "status": "SELECTION_LEVERAGE_UNQUALIFIED_STRUCTURAL_CONTRAST_NOT_LOCALLY_MIXED_OWNER_ADMISSION_NEXT",
+          "statement": "Selection leverage remains unqualified. The three-arm panel has executed and its structural-composition contribution is exact-null; subsequent frozen diagnostics show the treatment rarely receives different structural classes because clonal parent-local birth regenerates patches faster than ordinary locomotion mixes them. Before any new Selection panel, first resolve the role-neutral physical mixing owner without result-tuned parameters or hidden genetic selectors. Selection/V7 remain HOLD.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2549,10 +2552,13 @@
             "EVID-SUBJECT-HEREDITY-SPATIAL-MIXING-MECHANISM-ADMISSION-REVIEW",
             "EVID-SUBJECT-HEREDITY-CONTRAST-EXPOSURE-ESTIMAND-IDENTIFIABILITY-REVIEW",
             "EVID-SUBJECT-HEREDITY-JOINT-SUBJECTVM-STRUCTURAL-NEUTRALIZATION-PREFLIGHT",
-            "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-PREREGISTRATION"
+            "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-PREREGISTRATION",
+            "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-ASSESSMENT",
+            "EVID-SUBJECT-HEREDITY-JOINT-STRUCTURAL-COMPOSITION-NULL-ATTRIBUTION",
+            "EVID-SUBJECT-HEREDITY-STRUCTURAL-CLASS-LOCAL-MIXING-AUTOCORRELATION-REVIEW"
           ],
           "next_experiment_ids": [
-            "EXECUTE_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL"
+            "REVIEW_ROLE_NEUTRAL_STRUCTURAL_MIXING_OWNER_ADMISSION_SOURCE_FIRST"
           ]
         },
         {
@@ -2602,7 +2608,7 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_JOINT_REPRODUCTION_STRUCTURAL_CLASS_LOCAL_MIXING_AUTOCORRELATION_SOURCE_FIRST"
+        "REVIEW_ROLE_NEUTRAL_STRUCTURAL_MIXING_OWNER_ADMISSION_SOURCE_FIRST"
       ],
       "note": "Fresh D_SG exact-null is now attributed upstream: every exposed world has many global structural classes, but 25/26 acting cohorts are same-class and 0/54 acting parents have a different-class alive entity in production 3x3 physical locality. BODY variation is usually present. Next audit structural-class spatial autocorrelation and existing birth-placement/paid-movement/reproduction-timing owners; no mutation/radius/hidden-selector rescue. Selection/V7 HOLD."
     },
@@ -5949,7 +5955,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_JOINT_REPRODUCTION_STRUCTURAL_CLASS_LOCAL_MIXING_AUTOCORRELATION_SOURCE_FIRST"
+    "REVIEW_ROLE_NEUTRAL_STRUCTURAL_MIXING_OWNER_ADMISSION_SOURCE_FIRST"
   ],
   "note": "v0.507 zero-step attribution: global structural diversity present, local reproduction physical access structurally starved. Next only local-mixing/autocorrelation source-first owner review; no formal rerun or mechanism rescue. Selection/V7 HOLD."
 }

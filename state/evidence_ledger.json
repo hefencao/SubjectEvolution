@@ -14411,6 +14411,67 @@
         "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-ASSESSMENT"
       ],
       "claim_boundary": "Observer-only zero-step attribution: global structural variation is present but absent from acting-parent local physical access. It does not prove final REPRODUCE candidate supply, recover later cut byte deltas, authorize hidden mate selection, or qualify Selection/V7."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-STRUCTURAL-CLASS-LOCAL-MIXING-AUTOCORRELATION-REVIEW",
+      "experiment_id": "REVIEW_JOINT_REPRODUCTION_STRUCTURAL_CLASS_LOCAL_MIXING_AUTOCORRELATION_SOURCE_FIRST",
+      "evidence_class": "FROZEN_RAW_SOURCE_FIRST_REVIEW",
+      "status": "CLONAL_PARENT_LOCAL_BIRTH_REGENERATES_STRUCTURAL_PATCHES_BEFORE_ORDINARY_DISPERSAL",
+      "source_doc": "docs/迭代/v0.508_joint_reproduction_structural_class_local_mixing_autocorrelation_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "report_canonical_sha256": "d7e09aa48ea87710001e31c87a42eebc3237c9030e569603256773de1729bc53",
+        "report_file_sha256": "83faaadfc016aeff6de98d46a9fa055504acaed521c773402b1192db9aa915b8",
+        "exposed_source_count": 26,
+        "global_structural_class_count_min": 17,
+        "global_structural_class_count_max": 24,
+        "local_same_class_fraction_median": 0.9354166666666667,
+        "random_label_same_class_expectation_median": 0.048131080389144903,
+        "local_homophily_ratio_median": 20.77894736842105,
+        "acting_parent_count": 54,
+        "acting_parent_nearest_different_class_cell_distance_median": 5.0,
+        "acting_parents_with_different_class_within_pairing_radius": 0,
+        "movement_action_count_total": 151592,
+        "all_action_count_total": 364947,
+        "movement_action_fraction_median": 0.42977288243703843,
+        "movement_actions_world_committed_under_ordinary_resolver": true,
+        "subjectvm_topology_evolution_enabled": false,
+        "subjectvm_exact_structure_inheritance_on_ordinary_birth": true,
+        "offspring_position_sigma_world_units": 0.35,
+        "cell_width_world_units": 4.0,
+        "founder_founder_local_edge_count": 15,
+        "founder_founder_same_class_fraction": 0.0,
+        "descendant_descendant_local_edge_count": 529,
+        "descendant_descendant_same_class_fraction": 0.9678638941398866,
+        "founder_descendant_local_edge_count": 503,
+        "founder_descendant_same_class_fraction": 0.9403578528827038,
+        "alive_direct_parent_child_pair_count": 961,
+        "alive_direct_parent_child_structural_identity_count": 961,
+        "alive_direct_parent_child_cell_distance_median": 1.0,
+        "current_reproduction_eligible_descendant_age_min": 21,
+        "acting_parent_age_median": 156.5,
+        "acting_parents_age_le_200": 34,
+        "source_reruns": 0,
+        "formal_reassessment_performed": false,
+        "hidden_structural_class_observer_only": true,
+        "parameter_rescue_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "REVIEW_ROLE_NEUTRAL_STRUCTURAL_MIXING_OWNER_ADMISSION_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "studies/heredity_joint_reproduction_structural_local_mixing_autocorrelation_v1/README.md",
+        "studies/heredity_joint_reproduction_structural_local_mixing_autocorrelation_v1/audit.py",
+        "studies/heredity_joint_reproduction_structural_local_mixing_autocorrelation_v1/report.json",
+        "studies/heredity_joint_reproduction_structural_local_mixing_autocorrelation_v1/test_contract.py",
+        "docs/迭代/v0.508_joint_reproduction_structural_class_local_mixing_autocorrelation_source-first审查.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-STRUCTURAL-COMPOSITION-NULL-ATTRIBUTION"
+      ],
+      "claim_boundary": "Zero-step observer attribution only: exact structural cloning plus parent-local placement regenerates local class assortment faster than ordinary locomotion decorrelates it on part of the reproduction timescale. It does not prove a particular dispersal mechanism is beneficial, authorize parameter tuning/mate selection, or qualify Selection/V7."
     }
   ]
 }

@@ -68,14 +68,14 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "REVIEW_JOINT_REPRODUCTION_THREE_ARM_STRUCTURAL_COMPOSITION_NULL_ATTRIBUTION_SOURCE_FIRST",
-    "status": "COMPLETE_GLOBAL_DIVERSITY_PRESENT_LOCAL_STRUCTURAL_ACCESS_STARVED_MIXING_AUTOCORRELATION_REVIEW_NEXT_SELECTION_HOLD",
-    "purpose": "Own the zero-step structural null attribution and route the local-access bottleneck to an existing-mixing/autocorrelation source-first review.",
-    "next_p0": "REVIEW_JOINT_REPRODUCTION_STRUCTURAL_CLASS_LOCAL_MIXING_AUTOCORRELATION_SOURCE_FIRST"
+    "id": "REVIEW_JOINT_REPRODUCTION_STRUCTURAL_CLASS_LOCAL_MIXING_AUTOCORRELATION_SOURCE_FIRST",
+    "status": "COMPLETE_CLONAL_PARENT_LOCAL_BIRTH_REGENERATES_STRUCTURAL_PATCHES_BEFORE_ORDINARY_DISPERSAL_MIXING_OWNER_ADMISSION_NEXT_SELECTION_HOLD",
+    "purpose": "Own the zero-step structural-class local-mixing/autocorrelation attribution and route the reproduction-before-dispersal bottleneck to generic role-neutral mixing owner admission.",
+    "next_p0": "REVIEW_ROLE_NEUTRAL_STRUCTURAL_MIXING_OWNER_ADMISSION_SOURCE_FIRST"
   },
-  "active_experiment_id": "REVIEW_JOINT_REPRODUCTION_THREE_ARM_STRUCTURAL_COMPOSITION_NULL_ATTRIBUTION_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_JOINT_REPRODUCTION_STRUCTURAL_CLASS_LOCAL_MIXING_AUTOCORRELATION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_JOINT_REPRODUCTION_STRUCTURAL_CLASS_LOCAL_MIXING_AUTOCORRELATION_SOURCE_FIRST"
+    "REVIEW_ROLE_NEUTRAL_STRUCTURAL_MIXING_OWNER_ADMISSION_SOURCE_FIRST"
   ],
   "active_iteration_source": "docs/迭代/v0.504_joint_reproduction_three_arm_subjectvm_structural_composition_causal_panel预注册.md",
   "hard_blocks": [

@@ -1332,7 +1332,8 @@
         "docs/迭代/v0.500_joint_reproduction_pairing_contrast_access_spatial_mixing_source-first审查.md",
         "docs/迭代/v0.501_existing_spatial_mixing_joint_contrast_exposure_estimand_source-first审查.md",
         "docs/迭代/v0.502_joint_reproduction_contrast_exposure_estimand_identifiability_source-first审查.md",
-        "docs/迭代/v0.503_joint_reproduction_subjectvm_structural_neutralization_cut机械预检.md"
+        "docs/迭代/v0.503_joint_reproduction_subjectvm_structural_neutralization_cut机械预检.md",
+        "docs/迭代/v0.508_joint_reproduction_structural_class_local_mixing_autocorrelation_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-PRODUCER-ENGINEERING",
@@ -1348,7 +1349,8 @@
         "EVID-SUBJECT-HEREDITY-PAIRING-CONTRAST-ACCESS-SEMANTICS-REVIEW",
         "EVID-SUBJECT-HEREDITY-SPATIAL-MIXING-MECHANISM-ADMISSION-REVIEW",
         "EVID-SUBJECT-HEREDITY-CONTRAST-EXPOSURE-ESTIMAND-IDENTIFIABILITY-REVIEW",
-        "EVID-SUBJECT-HEREDITY-JOINT-SUBJECTVM-STRUCTURAL-NEUTRALIZATION-PREFLIGHT"
+        "EVID-SUBJECT-HEREDITY-JOINT-SUBJECTVM-STRUCTURAL-NEUTRALIZATION-PREFLIGHT",
+        "EVID-SUBJECT-HEREDITY-STRUCTURAL-CLASS-LOCAL-MIXING-AUTOCORRELATION-REVIEW"
       ],
       "emergence_role": "Current default/fallback heredity remains single-parent. The runtime now also contains a disabled-by-default local reciprocal genetic exchange owner, but scientific activation and ecological/fitness consequences require separate preregistered evidence.",
       "limits": [
@@ -1361,7 +1363,8 @@
         "Actual first-effective joint landmark pairs remain heritably near-clonal; pairing is contrast-blind and no genotype/lineage mate oracle is admitted",
         "Successful acting-parent/two-parent-event counts do not substitute for physical child throughput or ancestry-weighted genetic credit",
         "Actual joint landmarks are usually locally structural-contrast starved before mate-selector quality; spatial mixing/access remains open and no hidden-genetic selector or free radius expansion is admitted",
-        "J-SH0 is mechanically qualified only as a study-local SubjectVM structural-composition control for a separate preregistration; no fresh effect or Selection claim exists yet."
+        "J-SH0 is mechanically qualified only as a study-local SubjectVM structural-composition control for a separate preregistration; no fresh effect or Selection claim exists yet.",
+        "In the frozen structural-diversity baseline, exact SubjectVM clonal inheritance plus parent-local newborn placement regenerates same-class patches faster than ordinary locomotion decorrelates them over part of the reproduction timescale; this is a reproduction-before-dispersal limitation, not evidence for hidden mate selection or fixed parameter rescue."
       ]
     },
     {
@@ -1412,9 +1415,9 @@
     },
     {
       "id": "CAP-SUBJECT-HEREDITY-TWO-PARENT-FIXED-LOCUS-RECOMBINATION",
-      "status": "DEVELOPMENT_SUPPORTED_DEFAULT_OFF_JOINT_TRANSACTION_GLOBAL_STRUCTURAL_DIVERSITY_LOCAL_ACCESS_STARVED_MIXING_REVIEW_NEXT",
+      "status": "DEVELOPMENT_SUPPORTED_DEFAULT_OFF_JOINT_TRANSACTION_REPRODUCTION_BEFORE_DISPERSAL_MIXING_OWNER_ADMISSION_NEXT",
       "maturity_level": "L2_DEVELOPMENT_SUPPORTED",
-      "claim": "Default-off same-config two-parent heredity and one-slot joint transaction remain development-supported. The exact-null SubjectVM structural-composition formal result is now attributed upstream: global structural classes are present, but different classes are absent from acting-parent production-local physical access. This points to structural spatial assortment/mixing access rather than global diversity generation. Later cut byte-effectiveness remains unobserved; canonical production and Selection/V7 are unchanged.",
+      "claim": "Default-off same-config two-parent heredity and one-slot joint transaction remain development-supported. Fresh three-arm science found exact-null SubjectVM structural-composition contribution under the frozen endpoint; zero-step attribution now locates the upstream supply failure more precisely: standing structural classes are globally diverse, but exact clonal parent-local birth regenerates strong descendant spatial assortment faster than ordinary locomotion decorrelates it on part of the reproduction timescale. The next question is generic role-neutral mixing owner admission, not a genotype-aware mate selector or parameter rescue. Canonical production and Selection/V7 remain unchanged.",
       "source_docs": [
         "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
         "docs/迭代/v0.475_default_off_local_reciprocal_pairing_producer工程实现.md",
@@ -1431,7 +1434,8 @@
         "docs/迭代/v0.504_joint_reproduction_three_arm_subjectvm_structural_composition_causal_panel预注册.md",
         "docs/迭代/v0.505_joint_reproduction_three_arm_subjectvm_structural_composition_raw_execution.md",
         "docs/results/HEREDITY_JOINT_REPRODUCTION_THREE_ARM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL.md",
-        "docs/迭代/v0.507_joint_reproduction_structural_composition_null_attribution_source-first审查.md"
+        "docs/迭代/v0.507_joint_reproduction_structural_composition_null_attribution_source-first审查.md",
+        "docs/迭代/v0.508_joint_reproduction_structural_class_local_mixing_autocorrelation_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-PRODUCER-ENGINEERING",
@@ -1450,7 +1454,8 @@
         "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-PREREGISTRATION",
         "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-RAW-EXECUTION",
         "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-ASSESSMENT",
-        "EVID-SUBJECT-HEREDITY-JOINT-STRUCTURAL-COMPOSITION-NULL-ATTRIBUTION"
+        "EVID-SUBJECT-HEREDITY-JOINT-STRUCTURAL-COMPOSITION-NULL-ATTRIBUTION",
+        "EVID-SUBJECT-HEREDITY-STRUCTURAL-CLASS-LOCAL-MIXING-AUTOCORRELATION-REVIEW"
       ],
       "emergence_role": "Development-supported horizontal genetic-composition substrate with a safe default-off natural local reciprocal producer. It removes the production-owner gap at engineering grade but not the scientific question of whether sparse natural activation improves hereditary search or fitness.",
       "limits": [
@@ -1466,8 +1471,8 @@
         "Successful acting-parent/two-parent-event counts do not substitute for physical child throughput or ancestry-weighted genetic credit",
         "Actual joint landmarks are usually locally structural-contrast starved before mate-selector quality; spatial mixing/access remains open and no hidden-genetic selector or free radius expansion is admitted",
         "First-arbitrary joint treatment identifies the full transaction, not SubjectVM/BODY recombination-specific contribution; hidden-contrast event/source selection is not authorized.",
-        "Fresh three-arm structural-composition panel is preregistered but unexecuted; target/gates/seeds/horizon are frozen and cannot be result-tuned during execution.",
-        "Global SubjectVM structural diversity exists but is strongly locally assorted at joint-reproduction exposure; zero-step evidence does not yet identify whether birth placement, paid movement scale/time, reproduction timing or another lifecycle owner causes that autocorrelation."
+        "Fresh three-arm structural-composition assessment completed with all-source D_SG exact zero; support was adequate but positive structural-composition effect was not qualified.",
+        "Frozen local-mixing audit attributes structural access starvation to reproduction-before-dispersal dynamics: founders are not same-class clustered, descendants are; ordinary movement exists and eventually disperses, but clonal parent-local birth can reproduce before sufficient class decorrelation."
       ]
     }
   ]

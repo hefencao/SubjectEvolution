@@ -5388,6 +5388,18 @@
         "EVID-SUBJECT-HEREDITY-JOINT-STRUCTURAL-COMPOSITION-NULL-ATTRIBUTION"
       ],
       "next_p0": "REVIEW_JOINT_REPRODUCTION_STRUCTURAL_CLASS_LOCAL_MIXING_AUTOCORRELATION_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-STRUCTURAL-CLASS-LOCAL-MIXING-AUTOCORRELATION",
+      "experiment_id": "REVIEW_JOINT_REPRODUCTION_STRUCTURAL_CLASS_LOCAL_MIXING_AUTOCORRELATION_SOURCE_FIRST",
+      "status": "ROUTE_REPRODUCTION_BEFORE_DISPERSAL_BOTTLENECK_TO_ROLE_NEUTRAL_MIXING_OWNER_ADMISSION",
+      "source_doc": "docs/迭代/v0.508_joint_reproduction_structural_class_local_mixing_autocorrelation_source-first审查.md",
+      "decision": "Accept the zero-step local-mixing attribution. Standing structural diversity is globally present and founders are not initially same-class clustered; descendants become strongly locally same-class because ordinary single-parent birth exact-copies SubjectVM structure and places the child near its physical parent. Ordinary paid locomotion is frequent and eventually disperses pairs, but reproduction can become feasible before that decorrelation completes. Do not rescue the result by fixed jitter/speed/radius/density/mutation changes or hidden mate selection. Next compare generic physically costed/evolvable offspring dispersal against the existing locomotion capability envelope; keep active mate search separate and later. Selection/V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-STRUCTURAL-COMPOSITION-NULL-ATTRIBUTION",
+        "EVID-SUBJECT-HEREDITY-STRUCTURAL-CLASS-LOCAL-MIXING-AUTOCORRELATION-REVIEW"
+      ],
+      "next_p0": "REVIEW_ROLE_NEUTRAL_STRUCTURAL_MIXING_OWNER_ADMISSION_SOURCE_FIRST"
     }
   ]
 }
