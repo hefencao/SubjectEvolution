@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_JOINT_EXPRESSION_SUFFICIENT_HERITABLE_CONTRAST_ACCESS_REVIEWED_PAIRING_SEMANTICS_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_JOINT_EXPRESSION_SUFFICIENT_LOCAL_STRUCTURAL_CONTRAST_SPATIALLY_STARVED_MIXING_ADMISSION_REVIEW_NEXT_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2338,8 +2338,8 @@
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "JOINT_TRANSACTION_OWNER_EXPRESSED_ACTUAL_LANDMARK_HERITABLE_CONTRAST_STARVED_PAIRING_SEMANTICS_REVIEW_NEXT",
-          "statement": "The FULL-validated one-slot joint reproduction owner is genuinely expressed in fresh 412xxx, and the zero-Simulation decomposition now separates participation from physical child throughput and ancestry credit. Actual first-effective landmark pairs remain heritably near-clonal, so the remaining upstream owner question is how materially distinct heritable branches can reach actual joint events without an observer genotype/lineage oracle.",
+          "status": "JOINT_TRANSACTION_OWNER_EXPRESSED_LOCAL_STRUCTURAL_CONTRAST_SPATIALLY_STARVED_MIXING_ADMISSION_REVIEW_NEXT",
+          "statement": "The FULL-validated one-slot joint reproduction owner is genuinely expressed, and frozen checkpoint review now shows the remaining upstream limitation is physical access rather than local selector quality: nearly all actual landmark parents have no SubjectVM-structurally different living neighbor inside current locality. Generic Subject Graph entity-target transport already exists, so targeted REPRODUCE can remain a secondary candidate; the next owner question is role-neutral, physically costed branch mixing/dispersal without hidden-genetic direction signals.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2417,10 +2417,11 @@
             "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-ANCESTRY-ENDPOINT-SCOPE-RUNNER-V3-PREFLIGHT",
             "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-PREREGISTRATION",
             "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-RESULT",
-            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-EXPRESSION-LEVERAGE-REVIEW"
+            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-EXPRESSION-LEVERAGE-REVIEW",
+            "EVID-SUBJECT-HEREDITY-PAIRING-CONTRAST-ACCESS-SEMANTICS-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_JOINT_REPRODUCTION_HERITABLE_CONTRAST_ACCESS_PAIRING_SEMANTICS_SOURCE_FIRST"
+            "REVIEW_ROLE_NEUTRAL_SPATIAL_MIXING_DISPERSAL_MECHANISM_ADMISSION_SOURCE_FIRST"
           ]
         },
         {
@@ -2468,8 +2469,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_LEVERAGE_SECONDARY_UNRESOLVED_HERITABLE_CONTRAST_ACCESS_PAIRING_SEMANTICS_REVIEW_NEXT",
-          "statement": "Selection leverage remains unqualified. The frozen 412 decomposition shows no common direct +/- reversal across +256/+512/+1024 and shows ancestry-weighted descendant birth mass already tracks final living ancestry far more closely than event counts. Downstream survival/reproduction can still change magnitude but is secondary-unresolved while actual landmark heritable contrast remains starved. Selection/V7 remain HOLD.",
+          "status": "SELECTION_LEVERAGE_SECONDARY_UNRESOLVED_SPATIAL_MIXING_ACCESS_REVIEW_NEXT",
+          "statement": "Selection leverage remains unqualified. Frozen expression/leverage and locality reviews place a more upstream limitation first: actual joint neighborhoods usually lack materially different SubjectVM heritable branches before mate-selector quality or downstream survival can be interpreted. Selection/V7 remain HOLD while role-neutral spatial mixing/dispersal is source-first reviewed.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2539,10 +2540,11 @@
             "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-ANCESTRY-ENDPOINT-SCOPE-RUNNER-V3-PREFLIGHT",
             "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-PREREGISTRATION",
             "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-RESULT",
-            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-EXPRESSION-LEVERAGE-REVIEW"
+            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-EXPRESSION-LEVERAGE-REVIEW",
+            "EVID-SUBJECT-HEREDITY-PAIRING-CONTRAST-ACCESS-SEMANTICS-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_JOINT_REPRODUCTION_HERITABLE_CONTRAST_ACCESS_PAIRING_SEMANTICS_SOURCE_FIRST"
+            "REVIEW_ROLE_NEUTRAL_SPATIAL_MIXING_DISPERSAL_MECHANISM_ADMISSION_SOURCE_FIRST"
           ]
         },
         {
@@ -2592,7 +2594,7 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_JOINT_REPRODUCTION_HERITABLE_CONTRAST_ACCESS_PAIRING_SEMANTICS_SOURCE_FIRST"
+        "REVIEW_ROLE_NEUTRAL_SPATIAL_MIXING_DISPERSAL_MECHANISM_ADMISSION_SOURCE_FIRST"
       ],
       "note": "412xxx remains frozen and nonqualified for positive ancestry effect. Zero-Simulation review shows joint participation is real but does not equal child throughput; actual landmark pairs are near-clonal (45 BODY differences total, 0/608 SubjectVM structural difference across all 26). Next only pairing-semantics source-first review; Selection/V7 HOLD."
     },
@@ -5939,7 +5941,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_EXPRESSION_LEVERAGE_SOURCE_FIRST"
+    "REVIEW_ROLE_NEUTRAL_SPATIAL_MIXING_DISPERSAL_MECHANISM_ADMISSION_SOURCE_FIRST"
   ],
-  "note": "Fresh 412xxx effect panel has adequate effective exposure and strong joint transaction expression but does not qualify a positive descendant-ancestry effect; zero-Simulation expression/leverage review next."
+  "note": "Frozen 412 expression and locality decomposition now support physical heritable-branch spatial access/mixing as the upstream bottleneck before local mate choice; next only zero-Simulation role-neutral spatial mixing/dispersal mechanism-admission review. No runtime/ecology/gate change; Selection/V7 HOLD."
 }

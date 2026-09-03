@@ -14014,6 +14014,53 @@
         "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-RESULT"
       ],
       "claim_boundary": "Zero-Simulation frozen-result decomposition only. It preserves the formal nonqualified positive-effect result, identifies event-count/ancestry-credit non-equivalence and low actual landmark heritable contrast, and routes only to a source-first pairing-semantics review. It does not prove same-lineage harm, admit a mate selector, change ecology/cost/horizon/gates, or qualify Selection/V7."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-PAIRING-CONTRAST-ACCESS-SEMANTICS-REVIEW",
+      "experiment_id": "REVIEW_JOINT_REPRODUCTION_HERITABLE_CONTRAST_ACCESS_PAIRING_SEMANTICS_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_RESULT_REVIEW",
+      "status": "LOCAL_PAIRING_CHOICE_NOT_PRIMARY_STRUCTURAL_CONTRAST_ACCESS_SPATIALLY_STARVED_ROLE_NEUTRAL_MIXING_ADMISSION_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.500_joint_reproduction_pairing_contrast_access_spatial_mixing_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "ecc7eb3f4de06ada09117732d49c9ce08c9b6d5f80523ebcfa00929e14142a78",
+        "review_file_sha256": "d25731e04872fea37cfd511636ba634f30510f403cd311644d75fbe3923777d3",
+        "parent_review_canonical_sha256": "c2ba51d4916fdf2ee7a031a37236ad97a002db20cb6b5d2ca24feb2ff6db8be8",
+        "landmark_parent_endpoint_count": 52,
+        "radius1_living_neighbor_directed_count": 105,
+        "radius1_structural_different_neighbor_directed_count": 2,
+        "endpoints_with_any_radius1_structural_different_neighbor": 2,
+        "sources_with_any_radius1_structural_different_neighbor": 1,
+        "endpoints_without_radius1_structural_different_neighbor": 50,
+        "sources_without_radius1_structural_different_neighbor": 25,
+        "nearest_structural_different_cell_distance_median": 6.0,
+        "nearest_structural_different_cell_distance_min": 1,
+        "nearest_structural_different_cell_distance_max": 17,
+        "generic_subject_graph_action_entity_target_transport_present": true,
+        "reproduction_resolver_consumes_target_for_pairing": false,
+        "generic_targeted_reproduce_retained_as_secondary_candidate": true,
+        "primary_supported_bottleneck": "role_neutral_heritable_branch_spatial_mixing_access",
+        "runtime_mechanism_admitted": false,
+        "ecology_change_authorized": false,
+        "pairing_radius_change_authorized": false,
+        "new_scientific_execution_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "REVIEW_ROLE_NEUTRAL_SPATIAL_MIXING_DISPERSAL_MECHANISM_ADMISSION_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.500_joint_reproduction_pairing_contrast_access_spatial_mixing_source-first审查.md",
+        "studies/heredity_pairing_contrast_access_semantics_review_v1/README.md",
+        "studies/heredity_pairing_contrast_access_semantics_review_v1/run_review.py",
+        "studies/heredity_pairing_contrast_access_semantics_review_v1/review.json",
+        "studies/heredity_pairing_contrast_access_semantics_review_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-EXPRESSION-LEVERAGE-REVIEW"
+      ],
+      "claim_boundary": "Zero-Simulation frozen-checkpoint/source review only. It shows local structural contrast is physically unavailable at nearly all actual landmarks before selector quality is considered and routes only to a role-neutral spatial-mixing/dispersal admission review. It does not admit targeted reproduction, search, dispersal, radius/ecology/mutation changes, hidden-genetic mate choice, Selection or V7."
     }
   ]
 }

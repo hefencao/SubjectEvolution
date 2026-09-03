@@ -275,9 +275,24 @@ frozen ordinary-world opportunity audit 已排除 primary reciprocal supply 的�
 
 因此下一层不是把 genotype distance 或 lineage avoidance 直接写成 mate priority。若未来审查 partner choice / compatibility，必须先定义**主体可观察的 phenotype/signal、decision owner、机会/能量成本、遗传或learning路径与失败语义**；hidden genotype/lineage/fitness/outcome 只能作 observer diagnostics。active search、扩大 locality、dispersal/mixing、mutation/development 与 partner preference 属不同机制/成本域，不能互相代换。production pairing 只有在独立 source-first mechanism admission 后才能改变；Selection/V7仍HOLD。
 
+### 10.10 local mate choice 不能创造不存在的 physical branch contrast
+
+两亲遗传中的 partner choice 与 branch mixing 是两个不同层次。若 current physical reproduction neighborhood 本身没有 materially different heritable branch，那么再强的 local selector 也只能在同质 patch 内选择；此时不能把 hidden genotype distance、lineage、ancestry、fitness 或 observer outcome写成 mate priority来“制造”contrast。
+
+长期边界是：
+
+- **choice 只作用于可达候选**：主体选择不能替代 physical access；
+- **stable entity target 是通用地址，不是 mate oracle**：若未来开放 mutual targeted reproduction，应复用 Subject Graph 的一般 entity-addressed Action transport，并要求双方普通 reproduction intent/eligibility 与当前 physical locality，而不是新增第二 cognition network；
+- **扩大 mating radius 不等于 search**：没有 discovery、movement、time/energy debit、target expiry/failure 的 radius expansion 属于免费 long-range genetic transport；
+- **active search 与 dispersal/mixing 分开**：active search 是主体行为 owner，要求可观察 cue、地址保持、movement trajectory、成本和失败语义；dispersal/mixing 是改变 spatial autocorrelation 的生命周期/生态 owner；两者不得互相代换；
+- **mixing 必须 role-neutral**：offspring placement、adult movement 或其它 future mixing mechanism 不得按 lineage/genotype/fitness 定向把“不同 branch”搬到一起；如果可遗传/可学习，其控制参数也必须由普通遗传/Subject Graph 路径获得，而不是实验标签；
+- **物理代价必须显式**：任何跨空间 access 都必须通过 movement、placement、time、energy 或其它明确 physical owner 支付，不能用 global/passive donor 或 teleport 隐去成本。
+
+因此在 local contrast supply 不足时，合法顺序是先独立审查 role-neutral physical mixing/dispersal 的 owner、成本、evolvability 与跨生态副作用，再决定是否需要 subject-directed mate search / mutual target。不得从 null fitness result直接调整 radius、density、world geometry、birth jitter或mutation。Selection/V7仍需独立证据。
+
 ## 11. 当前治理状态
 
-- Genome / developmental ownership：整体长期架构仍为 **ARCHITECTURE HYPOTHESIS / PARTIALLY IMPLEMENTED**；same-config fixed-locus two-parent recombination、sparse mixed-parent Birth ABI、即时 parentage/bounded ancestry，以及 0.277.0 default-off one-slot/two-acting-parent joint reproduction transaction owner均已完成 shared-runtime FULL。fresh scientific activation 已确认 transaction expression，但 positive living descendant-ancestry effect 未资格化；current frozen-raw review 又把当前上游瓶颈定位为 actual joint landmark 的 heritable-contrast access。canonical production仍是 `independent-birth-v1`；下一步只允许 zero-Simulation pairing-semantics source-first review，不实现 selector。standing variation、endogenous diversity generation、knowledge propagation、mutation/locality/density/donor/search/preference/dispersal/latent ownership仍各自独立，不能由joint substrate或mixed result自动推导；
+- Genome / developmental ownership：整体长期架构仍为 **ARCHITECTURE HYPOTHESIS / PARTIALLY IMPLEMENTED**；same-config fixed-locus two-parent recombination、sparse mixed-parent Birth ABI、即时 parentage/bounded ancestry，以及 0.277.0 default-off one-slot/two-acting-parent joint reproduction transaction owner均已完成 shared-runtime FULL。scientific activation 已确认 transaction expression，但 positive living descendant-ancestry effect 未资格化；后续 source-first review 又把上游问题从 pair availability 收敛为 physical heritable-branch access：local mate choice 不能弥补 neighborhood 本身缺少 materially different branch。canonical production仍是 `independent-birth-v1`；role-neutral spatial mixing/dispersal、active search、mutual targeted reproduction、mutation/locality/density/donor/preference/latent ownership仍各自独立，必须先 source-first admission，不能由joint substrate或mixed result自动推导；
 - birth-time latent ownership：只进入长期 graph architecture 对齐，**尚未 mechanism-admitted**；
 - fully dynamic lifetime ownership：在 graph alignment 中保留完整长期设计，**当前明确不实现**；
 - Selection 的近期 scientific next action 只由 active machine state 与 fresh evidence 决定；本架构文件不能替代实验准入、结果或下一实验决策。

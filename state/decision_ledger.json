@@ -5292,6 +5292,18 @@
         "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-EXPRESSION-LEVERAGE-REVIEW"
       ],
       "next_p0": "REVIEW_JOINT_REPRODUCTION_HERITABLE_CONTRAST_ACCESS_PAIRING_SEMANTICS_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-PAIRING-CONTRAST-ACCESS-SEMANTICS-REVIEW",
+      "experiment_id": "REVIEW_JOINT_REPRODUCTION_HERITABLE_CONTRAST_ACCESS_PAIRING_SEMANTICS_SOURCE_FIRST",
+      "status": "ACCEPT_LOCAL_CHOICE_NOT_PRIMARY_SPATIAL_MIXING_ADMISSION_REVIEW_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.500_joint_reproduction_pairing_contrast_access_spatial_mixing_source-first审查.md",
+      "decision": "Accept the zero-Simulation frozen landmark locality/semantics review. Current Subject Graph already has generic stable entity-target transport, so a future mutual targeted REPRODUCE need not create a second mate network; however local selector quality is not the primary bottleneck because only 2 of 105 radius-1 landmark-neighbor relations contain SubjectVM structural contrast, leaving 25/26 exposed sources with no local structural-different neighbor. Reject genotype/lineage/fitness mate oracle, legacy fixed-first target as subject choice, free radius expansion and passive/global donor. Keep targeted REPRODUCE secondary and active mate search separate. Route only to a source-first admission review of role-neutral physically costed spatial mixing/dispersal; do not implement or retune ecology/cost/capacity/horizon/gates. Selection/V7 HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-EXPRESSION-LEVERAGE-REVIEW",
+        "EVID-SUBJECT-HEREDITY-PAIRING-CONTRAST-ACCESS-SEMANTICS-REVIEW"
+      ],
+      "next_p0": "REVIEW_ROLE_NEUTRAL_SPATIAL_MIXING_DISPERSAL_MECHANISM_ADMISSION_SOURCE_FIRST"
     }
   ]
 }

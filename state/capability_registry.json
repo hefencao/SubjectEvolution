@@ -1328,7 +1328,8 @@
         "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md",
         "docs/迭代/v0.455_generic_structural_gene_linkage_recombination_evolvability设计审查.md",
         "docs/results/SUBJECT_NN_NATURAL_STRUCTURAL_INHERITANCE_CROSS_GENERATION_REPLICATION.md",
-        "docs/迭代/v0.499_joint_reproduction_descendant_ancestry_expression_leverage_source-first审查.md"
+        "docs/迭代/v0.499_joint_reproduction_descendant_ancestry_expression_leverage_source-first审查.md",
+        "docs/迭代/v0.500_joint_reproduction_pairing_contrast_access_spatial_mixing_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-PRODUCER-ENGINEERING",
@@ -1340,7 +1341,8 @@
         "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW",
         "EVID-SUBJECT-NN-GENERIC-FIXED-LOCUS-TWO-PARENT-RECOMBINATION-IMPLEMENTATION",
         "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-RESULT",
-        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-EXPRESSION-LEVERAGE-REVIEW"
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-EXPRESSION-LEVERAGE-REVIEW",
+        "EVID-SUBJECT-HEREDITY-PAIRING-CONTRAST-ACCESS-SEMANTICS-REVIEW"
       ],
       "emergence_role": "Current default/fallback heredity remains single-parent. The runtime now also contains a disabled-by-default local reciprocal genetic exchange owner, but scientific activation and ecological/fitness consequences require separate preregistered evidence.",
       "limits": [
@@ -1351,7 +1353,8 @@
         "legacy lineage_id remains a single-lineage compatibility label and is insufficient for recombinant genetic ancestry claims",
         "Fresh 412xxx qualifies transaction expression but not a positive descendant-ancestry effect",
         "Actual first-effective joint landmark pairs remain heritably near-clonal; pairing is contrast-blind and no genotype/lineage mate oracle is admitted",
-        "Successful acting-parent/two-parent-event counts do not substitute for physical child throughput or ancestry-weighted genetic credit"
+        "Successful acting-parent/two-parent-event counts do not substitute for physical child throughput or ancestry-weighted genetic credit",
+        "Actual joint landmarks are usually locally structural-contrast starved before mate-selector quality; spatial mixing/access remains open and no hidden-genetic selector or free radius expansion is admitted"
       ]
     },
     {
@@ -1402,9 +1405,9 @@
     },
     {
       "id": "CAP-SUBJECT-HEREDITY-TWO-PARENT-FIXED-LOCUS-RECOMBINATION",
-      "status": "DEVELOPMENT_SUPPORTED_DEFAULT_OFF_JOINT_TRANSACTION_EXPRESSED_POSITIVE_ANCESTRY_EFFECT_UNQUALIFIED_CONTRAST_ACCESS_OPEN",
+      "status": "DEVELOPMENT_SUPPORTED_DEFAULT_OFF_JOINT_TRANSACTION_EXPRESSED_POSITIVE_ANCESTRY_EFFECT_UNQUALIFIED_SPATIAL_MIXING_ACCESS_OPEN",
       "maturity_level": "L2_DEVELOPMENT_SUPPORTED",
-      "claim": "A default-off same-config fixed-locus two-parent heredity path is integrated through sparse mixed Birth ABI and a FULL-validated one-slot local reciprocal joint reproduction transaction. Fresh 412xxx confirms real transaction/two-parent expression but does not qualify a positive living descendant-ancestry effect. Zero-Simulation decomposition shows actual first-effective landmarks remain heritably near-clonal, so contrast access/pairing semantics is open. Canonical/default production remains independent single-parent and Selection/V7 are unqualified.",
+      "claim": "A default-off same-config fixed-locus two-parent heredity path is integrated through sparse mixed Birth ABI and a FULL-validated one-slot local reciprocal joint reproduction transaction. Fresh causal activation confirms real joint/two-parent expression but does not qualify a positive living descendant-ancestry effect. Frozen source/checkpoint decomposition now localizes the primary upstream limitation to physical access between materially different heritable branches: actual local landmarks are overwhelmingly structural-contrast starved before selector quality. Canonical/default production remains independent single-parent; no targeted mate selector, dispersal mechanism, Selection or V7 is qualified.",
       "source_docs": [
         "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
         "docs/迭代/v0.475_default_off_local_reciprocal_pairing_producer工程实现.md",
@@ -1413,7 +1416,8 @@
         "docs/迭代/v0.468_fixed_locus_two_parent_recombination_kernel工程实现.md",
         "docs/迭代/v0.467_cross_parent_recombination_minimal_abi_probe_ancestry_source-first审查.md",
         "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md",
-        "docs/迭代/v0.499_joint_reproduction_descendant_ancestry_expression_leverage_source-first审查.md"
+        "docs/迭代/v0.499_joint_reproduction_descendant_ancestry_expression_leverage_source-first审查.md",
+        "docs/迭代/v0.500_joint_reproduction_pairing_contrast_access_spatial_mixing_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-PRODUCER-ENGINEERING",
@@ -1424,7 +1428,8 @@
         "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW",
         "EVID-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW",
         "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-RESULT",
-        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-EXPRESSION-LEVERAGE-REVIEW"
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-EXPRESSION-LEVERAGE-REVIEW",
+        "EVID-SUBJECT-HEREDITY-PAIRING-CONTRAST-ACCESS-SEMANTICS-REVIEW"
       ],
       "emergence_role": "Development-supported horizontal genetic-composition substrate with a safe default-off natural local reciprocal producer. It removes the production-owner gap at engineering grade but not the scientific question of whether sparse natural activation improves hereditary search or fitness.",
       "limits": [
@@ -1437,7 +1442,8 @@
         "legacy lineage_id is not complete recombinant ancestry; Selection remains unqualified",
         "Fresh 412xxx qualifies transaction expression but not a positive descendant-ancestry effect",
         "Actual first-effective joint landmark pairs remain heritably near-clonal; pairing is contrast-blind and no genotype/lineage mate oracle is admitted",
-        "Successful acting-parent/two-parent-event counts do not substitute for physical child throughput or ancestry-weighted genetic credit"
+        "Successful acting-parent/two-parent-event counts do not substitute for physical child throughput or ancestry-weighted genetic credit",
+        "Actual joint landmarks are usually locally structural-contrast starved before mate-selector quality; spatial mixing/access remains open and no hidden-genetic selector or free radius expansion is admitted"
       ]
     }
   ]

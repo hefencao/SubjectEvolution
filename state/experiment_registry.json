@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_EXPRESSION_LEVERAGE_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_JOINT_REPRODUCTION_HERITABLE_CONTRAST_ACCESS_PAIRING_SEMANTICS_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_JOINT_REPRODUCTION_HERITABLE_CONTRAST_ACCESS_PAIRING_SEMANTICS_SOURCE_FIRST"
+    "REVIEW_ROLE_NEUTRAL_SPATIAL_MIXING_DISPERSAL_MECHANISM_ADMISSION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -30864,12 +30864,12 @@
     {
       "id": "REVIEW_JOINT_REPRODUCTION_HERITABLE_CONTRAST_ACCESS_PAIRING_SEMANTICS_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIMULATION_HERITABLE_CONTRAST_ACCESS_PAIRING_SEMANTICS_REVIEW",
+      "status": "COMPLETE_ZERO_SIMULATION_LOCAL_CHOICE_NOT_PRIMARY_SPATIAL_MIXING_ADMISSION_REVIEW_NEXT_SELECTION_HOLD",
       "evidence_class": "SOURCE_FIRST_MECHANISM_SEMANTICS_REVIEW",
       "new_mechanism": false,
       "purpose": "Compare general non-oracle ways for materially distinct heritable branches to reach actual joint reproduction events, separating current role-neutral hash pairing from endogenous observable partner-choice/compatibility, active search/locality and dispersal/mixing without implementing or testing any selector.",
       "parent_experiment_id": "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_EXPRESSION_LEVERAGE_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.499_joint_reproduction_descendant_ancestry_expression_leverage_source-first审查.md",
+      "source_doc": "docs/迭代/v0.500_joint_reproduction_pairing_contrast_access_spatial_mixing_source-first审查.md",
       "stop_conditions": [
         "Run zero new Simulation/world steps and do not rerun/resume/reassess 412xxx.",
         "Do not use legacy lineage, direct genotype distance, fitness, hidden ancestry or result direction as production pairing eligibility/priority.",
@@ -30887,14 +30887,65 @@
         "new_scientific_execution_authorized": false,
         "lineage_or_genotype_oracle_selector_authorized": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "fresh_sources_executed": 0,
+        "result_root_writes": 0,
+        "formal_reassessment_performed": false,
+        "review_path": "studies/heredity_pairing_contrast_access_semantics_review_v1/review.json",
+        "review_canonical_sha256": "ecc7eb3f4de06ada09117732d49c9ce08c9b6d5f80523ebcfa00929e14142a78",
+        "review_file_sha256": "d25731e04872fea37cfd511636ba634f30510f403cd311644d75fbe3923777d3",
+        "landmark_parent_endpoint_count": 52,
+        "radius1_living_neighbor_directed_count": 105,
+        "radius1_structural_different_neighbor_directed_count": 2,
+        "endpoints_without_radius1_structural_different_neighbor": 50,
+        "sources_without_radius1_structural_different_neighbor": 25,
+        "nearest_structural_different_cell_distance_median": 6.0,
+        "generic_targeted_reproduce_retained_as_secondary_candidate": true,
+        "local_partner_choice_primary_repair_supported": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-EXPRESSION-LEVERAGE-REVIEW",
+        "EVID-SUBJECT-HEREDITY-PAIRING-CONTRAST-ACCESS-SEMANTICS-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation frozen-checkpoint/source review completed. Existing generic Subject Graph Action+entity target transport can represent a future mutual targeted REPRODUCE without a second mate network, but local choice is not the current primary repair: 52 landmark parent endpoints have 105 radius-1 living neighbors and only 2 structurally different neighbors, leaving 25/26 exposed sources without any local SubjectVM structural contrast. Nearest structurally different branch distance has median 6 cells, so free radius expansion would be long-range genetic transport. Route next only to role-neutral spatial mixing/dispersal mechanism-admission review; no runtime/ecology/gate change, Selection or V7.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_ROLE_NEUTRAL_SPATIAL_MIXING_DISPERSAL_MECHANISM_ADMISSION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_ROLE_NEUTRAL_SPATIAL_MIXING_DISPERSAL_MECHANISM_ADMISSION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIMULATION_SPATIAL_MIXING_DISPERSAL_MECHANISM_ADMISSION_REVIEW",
+      "evidence_class": "SOURCE_FIRST_MECHANISM_ADMISSION_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Compare role-neutral physical mechanisms that can reduce heritable-branch spatial autocorrelation before reproduction, separating offspring dispersal, adult movement/search and fixed ecology from heritable/subject-controlled mixing without implementing or testing a mechanism.",
+      "parent_experiment_id": "REVIEW_JOINT_REPRODUCTION_HERITABLE_CONTRAST_ACCESS_PAIRING_SEMANTICS_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.500_joint_reproduction_pairing_contrast_access_spatial_mixing_source-first审查.md",
+      "stop_conditions": [
+        "Run zero new Simulation/world steps and do not rerun/resume/reassess 412xxx.",
+        "Do not read lineage, genotype distance, ancestry, fitness or outcome to direct movement, birth placement or mixing.",
+        "Keep offspring dispersal, adult movement, active search and fixed ecology parameters as distinct mechanism/cost owners.",
+        "Do not change population cap/density/world geometry, joint cost/fertility/endowment, capacity, pairing radius, horizon or effect gate in this review.",
+        "Any future candidate must define physical distance/time/energy semantics, failure/edge behavior, evolvability or fixed-owner status, and cross-path ecological effects before implementation.",
+        "No runtime implementation or scientific panel in this review; Selection/V7 HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "existing_source_only": true,
+        "parent_review_canonical_sha256": "ecc7eb3f4de06ada09117732d49c9ce08c9b6d5f80523ebcfa00929e14142a78",
+        "runtime_change_authorized": false,
+        "new_scientific_execution_authorized": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-RESULT",
-        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-EXPRESSION-LEVERAGE-REVIEW"
+        "EVID-SUBJECT-HEREDITY-PAIRING-CONTRAST-ACCESS-SEMANTICS-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first semantics review. Current one-slot joint transaction is expressed, but actual first-effective landmark pairs remain near-clonal. The review must decide whether any general subject-visible, paid, evolvable pairing/choice mechanism deserves separate admission; it may not install genotype/lineage assortative mating by observer fiat.",
+      "result_summary": "Pending source-first mechanism-admission review. It must compare physically costed role-neutral spatial mixing/dispersal mechanisms without using hidden heredity as a direction signal and without implementing or tuning ecology.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
