@@ -5,13 +5,13 @@
 
 ## 1. 当前主任务
 
-active experiment：`ENGINEER_DEFAULT_OFF_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION`，状态为 **FULL validated / engineering accepted**。
+active experiment：`REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST`，状态为 **zero-Simulation source review complete / integration repair required / science blocked**。
 
-v0.524 已接受 default-off `policy.subject_entity_targeted_movement_mediation_schema=disabled|current-observed-entity-targeted-move-social-v1`。它只在 ordinary policy 已采样 `MOVE_SOCIAL`、candidate route 有效且存在 stable target 时工作；target 必须同时 exact-match 当前 detected partner identity 与 live materialized world identity。missing/dead/remapped/self/not-current → `INVALID_TARGET`，不移动、不选 alternate、不 fallback 到 group direction。
+v0.525 对 v0.524 accepted substrate 做 source-first activation/estimand 审查时发现更早的 shared-runtime integration defect：pure mediator 已正确生成 valid target 的 direct/minimum-image `direction_x/y`，但 Simulation wrapper 丢弃 modified `ActionIntentBatch`，只传播 modified resolution；后续 world mover 继续读取原 `intents.direction_x/y`。因此 invalid target 的 `INVALID_TARGET` 与 step-local accounting会生效，但 valid target steering **尚未真正进入物理位移**。
 
-valid target只把 movement bearing替换为 current direct/minimum-image bearing；co-located仍是 paid zero-translation attempt。ordinary movement/terrain/load/functional cost继续是唯一 debit owner。v1 与 `SUBJ-OM1` 互斥；没有 retained-ID GPS、nonlocal search、hidden genotype/lineage/fitness input、新 persistent/checkpoint state 或额外 GPU target search/host transfer。
+v0.524 的 bounded FULL（fingerprint `81e7379d…9e4c`，291 files / 63/63 / 0 failure / 0 timeout，report SHA `17030404…ddc8`）不被删除或重写：它仍证明当时 tree 对当时测试合同全绿。修正的是 capability claim——旧合同缺少一个真实 `Simulation.step()` valid-target displacement regression，因此 engineering substrate 当前降级为 `REPAIR_REQUIRED`，不能进入 science。
 
-最终 bounded FULL 在治理后新 fingerprint `81e7379d…9e4c` 上 **291 core files / 63/63 batches / 5 shards / 0 failure / 0 timeout / complete=true / passed=true**；durable report SHA=`17030404…ddc8`。版本 0.278.0→0.279.0，default-off `mvp_small` config identity与 genome width保持兼容。
+下一唯一 P0：`REPAIR_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_INTENT_PROPAGATION_ENGINEERING`。repair 必须传播 mediator-modified intents 到 world movement，并新增真实 step-level target-bearing displacement regression；shared runtime 修改后重新跑 mandatory FULL。repair accepted 后还要重新立 zero-Simulation scientific activation/observer contract，不能直接启动 panel。Selection/V7继续 HOLD。
 
 ## 2. 行数治理已统一
 
@@ -21,11 +21,9 @@ valid target只把 movement bearing替换为 current direct/minimum-image bearin
 
 ## 3. 科学 claim boundary 与下一 P0
 
-engineering acceptance只证明通用 current-observed stable-address→locomotor-bearing substrate可安全存在。它**不证明**contact duration、heterotypic contact、reproduction candidacy、cross-structural joint birth、fitness、mate preference/search、Selection 或 V7。
+v0.524 的 FULL compatibility 证据仍保留，但最新 source-first review 已证明 end-to-end valid-target steering 尚未闭合，因此不能把该 component 视为 science-ready。当前只允许先修 integration seam；contact duration、heterotypic contact、reproduction candidacy、cross-structural joint birth、fitness、mate preference/search、Selection 与 V7 都没有资格。
 
-下一唯一 P0：`REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST`。
-
-该单元只允许 zero-Simulation source-first 审查 activation/observer estimand：分开 current detection、contact persistence、heterotypic local contact、reproduction eligibility/proposal/accepted intent 与 joint/cross-structural realization；不得用 hidden structure/genotype/lineage/fitness 或已知“正确 mate”选择 target，不调 movement/natal distance/cost、radius、density、population、mutation、joint economics或 effect gate。fresh panel须另行 prospective freeze；Selection/V7继续 HOLD。
+下一唯一 P0：`REPAIR_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_INTENT_PROPAGATION_ENGINEERING`。该工程单元不得改变 target selection、locality、movement/reproduction 参数或 scientific gate；修复后必须重新完成 mandatory FULL，再另立 zero-Simulation activation/observer contract。
 
 ## 4. 当前可复用能力与历史索引
 
@@ -37,12 +35,12 @@ Git/docs/experiment/size-governance project-local Skills、alignment authority�
 
 ## 5. 类型化任务进度树
 
-- **[EVOLVE-SUBJECT] accepted**：current-observed entity-targeted `MOVE_SOCIAL` shared-runtime substrate，0.279.0，FULL complete/passed。
-- **[DOC-GOV] accepted**：central line-budget headroom、G016、size-governance Skill与 owner拆分治理；与机制在同一最终 tree 上通过 FULL。
-- **[ENGINEERING] supporting accepted**：`SimulationStepSupportMixin` 与 `KnowledgeOutcomeMixin` 只恢复模块 ownership/headroom，不改变科学模型语义。
-- **[MAIN-EXP] next**：`REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST`，zero-Simulation source-first only。
+- **[EVOLVE-SUBJECT] historical accepted tree / claim corrected**：0.279.0 与当时 FULL 仍成立，但 entity-targeted valid bearing 的 end-to-end world propagation 后续被 source review 发现缺口，当前 capability 为 `REPAIR_REQUIRED`。
+- **[DOC-GOV] accepted**：central line-budget headroom、G016、size-governance Skill与 owner拆分治理继续有效。
+- **[MAIN-EXP] complete**：v0.525 zero-Simulation activation/estimand review 已 fail-closed 定位 integration defect，没有运行 science。
+- **[ENGINEERING] next**：`REPAIR_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_INTENT_PROPAGATION_ENGINEERING`，要求 real `Simulation.step()` valid-target displacement regression + mandatory FULL。
 - **[BRANCH-EXP] none active**；**[PARAM-EXP] none active**；**[EVOLVE-ENV] none active**；Selection/V7 HOLD。
 
 ## 6. 交付边界
 
-机制实现使用已冻结标题 `[EVOLVE-SUBJECT] cognition: add current-observed entity-targeted movement`；line-budget治理按已声明标题 `[DOC-GOV] governance: enforce line-budget headroom` 单独提交。最终 committed-byte validation后只允许 `ff-only` 推进 canonical `main`。
+当前 review 使用已冻结标题 `[MAIN-EXP] cognition: review entity-targeted movement activation estimand`。本 commit 只记录 source-bound defect 与 machine-state reroute，不修 runtime。commit 后只允许 `ff-only` 推进 canonical `main`；随后新的 engineering repair 必须重新声明独立标题与 branch。

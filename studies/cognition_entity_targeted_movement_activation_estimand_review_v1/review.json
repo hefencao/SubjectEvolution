@@ -1,0 +1,87 @@
+{
+  "schema": "subjectevolution-current-observed-entity-targeted-movement-activation-estimand-review-v1",
+  "classification": "ENGINEERING_INTEGRATION_DEFECT_CONFIRMED_VALID_TARGET_STEERING_NOT_COMMITTED_SCIENCE_BLOCKED_REPAIR_REQUIRED",
+  "execution_boundary": {
+    "simulation_runs": 0,
+    "simulation_step_calls": 0,
+    "fresh_scientific_runs": 0,
+    "shared_runtime_changes": 0,
+    "parameter_changes": 0,
+    "selection_qualification": false,
+    "V7_authorized": false
+  },
+  "source_contract": {
+    "source_shas": {
+      "src/se/runtime/entity_targeted_movement.py": "a37499fea9b7b7a10c0b94da73fe3856f9c2e3b8eaf9110bc42cc11409e98eae",
+      "src/se/runtime/sim.py": "e4e72f37a17a4a24cd8948420e62574d778feb7935eb8a40ecd3a7d000bb69c4",
+      "src/se/intents.py": "8db61890cac3f04c37b835cb79569d7a3480a54c416aca398461929121dbfdfc",
+      "src/se/runtime/subject_vm_activation.py": "7731e94c749157eec068f9457af2df92a1cce6545d2aa61c20930cb473ddb860",
+      "src/se/subject_vm/action_candidate.py": "d99a09e6537473bc9cc1a3f7219c1ba66226aca44f0650a68c51a226832227b5",
+      "src/se/information.py": "b60082af56d74faf78623d46d0c0a2fe77fd58f5c9c2975d8368907130e6d086",
+      "tests/test_entity_targeted_movement.py": "746cb27bc6628d94b38b914b12b830c42d6a95bda40481a70f259b0ae2790ea7",
+      "docs/迭代/v0.524_current-observed_entity_targeted_move_social工程实现.md": "558bdc0a95f6913ff42b7fd6e6de3f6be0178b4285dc05fd88133edff77eaa90"
+    }
+  },
+  "natural_activation_supply": {
+    "graph_candidate_source": "derive_action_candidates from graph-emitted exactly-one Action token plus resolved working-set entity reference",
+    "ordinary_action_authority": "build_intents/merge_parameterized_candidates admits candidate_route only when candidate Action equals ordinary sampled Action",
+    "requested_definition": "candidate_route AND sampled MOVE_SOCIAL AND nonzero stable target_entity_id",
+    "current_detection_requirement": "exact target entity id must occur in current partner_entity_id where partner_mask is true",
+    "hidden_structure_genotype_lineage_fitness_used": false,
+    "supply_observable_in_principle": true
+  },
+  "blocking_integration_defect": {
+    "pure_mediator_returns_modified_intents": true,
+    "modified_fields": [
+      "direction_x",
+      "direction_y"
+    ],
+    "simulation_wrapper_discards_modified_intents": true,
+    "wrapper_current_unpack": "_, mediated, plan = mediate_current_observed_entity_targeted_move_social(...)",
+    "world_commit_reads_original_intents_direction": true,
+    "invalid_target_resolution_propagates": true,
+    "valid_target_bearing_propagates_to_world": false,
+    "existing_test_gap": "pure mediator verifies bearing, runtime smoke covers no-parameterized-candidate inertness, but no Simulation.step valid-target displacement regression exists"
+  },
+  "estimand_resolution": {
+    "scientific_activation_admissible_now": false,
+    "reason": "The treatment substrate does not yet commit valid-target bearing to world movement, so contact-persistence or downstream causal estimands would not represent the intended mechanism.",
+    "future_observer_layers_after_repair": [
+      "natural target-bearing candidate supply",
+      "ordinary sampled MOVE_SOCIAL compatibility",
+      "same-tick current target detection",
+      "mediated steering applied",
+      "contact persistence",
+      "heterotypic local contact",
+      "reproduction eligibility/proposal/accepted intent",
+      "joint/cross-structural realization"
+    ],
+    "fresh_panel_authorized": false
+  },
+  "repair_contract": {
+    "next_component": "REPAIR_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_INTENT_PROPAGATION_ENGINEERING",
+    "required_semantic_change": "propagate mediator-modified ActionIntentBatch back into Simulation before last_intents/objective snapshot/world movement/functional execution consume direction_x/y",
+    "required_regression": "a real Simulation.step valid current target case must demonstrate world displacement follows direct/minimum-image target bearing and differs from the pre-mediation ordinary direction",
+    "preserve": [
+      "ordinary sampled Action authority",
+      "candidate-route gate",
+      "current-detected exact identity gate",
+      "INVALID_TARGET no-fallback semantics",
+      "ordinary movement/terrain/load/functional cost ownership",
+      "SUBJ-OM1 mutual exclusion",
+      "default-off identity",
+      "no retained-ID GPS",
+      "no hidden genotype/lineage/fitness selector"
+    ],
+    "full_required": true,
+    "science_after_repair": "return to a fresh zero-Simulation activation/observer contract before any panel; do not silently resume this blocked estimand as execution"
+  },
+  "historical_full_interpretation": {
+    "v0_524_full_still_valid_for_tested_tree": true,
+    "v0_524_full_report_sha256": "170304049fce90723ec4204f094c7077e69b45c81a198413909f8726fbacddc8",
+    "correction": "FULL demonstrated compatibility against the then-existing test contract, not end-to-end valid-target steering semantics; engineering scientific usability is downgraded to repair-required until the missing integration regression and repair pass mandatory FULL."
+  },
+  "claim_boundary": "Zero-Simulation source-first defect discovery only. No runtime repair, Simulation/world step, fresh science, contact/reproduction/fitness effect claim, target-answer injection, parameter rescue, Selection or V7 qualification occurs here.",
+  "next_p0": "REPAIR_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_INTENT_PROPAGATION_ENGINEERING",
+  "review_canonical_sha256": "524453fc49fb2e81618a60e481c31ba23e16baef544cc220a1875b78946f57b8"
+}

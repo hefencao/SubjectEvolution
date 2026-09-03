@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ENGINEER_DEFAULT_OFF_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION",
+  "active_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
+    "REPAIR_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_INTENT_PROPAGATION_ENGINEERING"
   ],
   "experiments": [
     {
@@ -32782,12 +32782,12 @@
     {
       "id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
       "type": "REVIEW",
-      "status": "PENDING_ZERO_SIMULATION_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
+      "status": "COMPLETE_ZERO_SIMULATION_INTEGRATION_DEFECT_CONFIRMED_SCIENCE_BLOCKED_REPAIR_REQUIRED",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Define a non-oracular scientific activation/observer estimand for the accepted default-off current-observed entity-targeted MOVE_SOCIAL substrate before any fresh panel: separate contact persistence, heterotypic contact, reproduction candidacy and cross-structural joint realization without changing movement/reproduction parameters.",
       "parent_experiment_id": "ENGINEER_DEFAULT_OFF_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION",
-      "source_doc": "docs/迭代/v0.524_current-observed_entity_targeted_move_social工程实现.md",
+      "source_doc": "docs/迭代/v0.525_current-observed_entity_targeted_move_social_activation_estimand_source-first审查.md",
       "stop_conditions": [
         "Zero Simulation/world steps; source-first only.",
         "Do not use hidden structure/genotype/lineage/fitness or known heterotypic/mate correctness as target selection or activation input.",
@@ -32801,14 +32801,60 @@
         "simulation_step_calls": 0,
         "shared_runtime_change": false,
         "scientific_execution_authorized": false,
+        "review_canonical_sha256": "524453fc49fb2e81618a60e481c31ba23e16baef544cc220a1875b78946f57b8",
+        "review_file_sha256": "b172b2efe1d33b2166dc29fec905656fa1a88f59b3cd9acf0a18128dd6c9abee",
+        "natural_activation_supply_observable_in_principle": true,
+        "valid_target_bearing_world_propagation": false,
+        "blocking_defect": "SIMULATION_WRAPPER_DISCARDS_MEDIATOR_MODIFIED_INTENTS",
+        "fresh_panel_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_p0": "REPAIR_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_INTENT_PROPAGATION_ENGINEERING"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ENGINEERING",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ACTIVATION-REVIEW-INTEGRATION-DEFECT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation source review found natural candidate/action/target supply is non-oracular in principle, but a blocking shared-runtime integration defect prevents valid target bearing from reaching world movement: the pure mediator returns modified intents while its Simulation wrapper discards them. Science is blocked; repair and real Simulation.step displacement regression plus mandatory FULL are required.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REPAIR_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_INTENT_PROPAGATION_ENGINEERING"
+      ]
+    },
+    {
+      "id": "REPAIR_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_INTENT_PROPAGATION_ENGINEERING",
+      "type": "ENGINEERING",
+      "status": "PENDING_INTENT_PROPAGATION_REPAIR_REAL_STEP_REGRESSION_FULL_REQUIRED",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "new_mechanism": false,
+      "purpose": "Repair the accepted entity-targeted movement integration seam so mediator-modified intent bearing reaches the same Simulation world movement path, and add a real Simulation.step valid-target displacement regression before science resumes.",
+      "parent_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.525_current-observed_entity_targeted_move_social_activation_estimand_source-first审查.md",
+      "stop_conditions": [
+        "Do not change target selection, sensing locality, movement/reproduction parameters or scientific gates.",
+        "Propagate modified ActionIntentBatch rather than recomputing target bearing elsewhere.",
+        "Preserve INVALID_TARGET no-fallback and ordinary movement cost semantics.",
+        "Add real Simulation.step valid-target world-displacement regression that distinguishes target bearing from ordinary pre-mediation direction.",
+        "No scientific panel or hidden genotype/lineage/fitness/mate target injection.",
+        "Impact-required bounded FULL must complete before engineering acceptance.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "shared_runtime_change": true,
+        "config_change_expected": false,
+        "version_bump_required": true,
+        "full_required": true,
+        "scientific_simulation_runs": 0,
+        "scientific_execution_authorized": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ENGINEERING"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ACTIVATION-REVIEW-INTEGRATION-DEFECT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation activation/estimand review after engineering acceptance; no scientific effect claim or fresh execution is authorized.",
+      "result_summary": "Pending engineering repair after source-first integration-defect discovery; no science is authorized.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

@@ -688,7 +688,7 @@
     },
     {
       "id": "CAP-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
-      "status": "DEVELOPMENT_SUPPORTED_DEFAULT_OFF_MINIMAL_TRANSPORT_ENTITY_TARGETED_MOVEMENT",
+      "status": "DEVELOPMENT_SUPPORTED_DEFAULT_OFF_MINIMAL_TRANSPORT_ENTITY_TARGETED_MOVEMENT_INTEGRATION_REPAIR_REQUIRED",
       "owner": "Existing ActionIntentBatch/ordinary conflict resolver plus world-owned stable-entity materialization; graph candidate provenance is attached only when canonical Action agrees with the ordinary policy proposal",
       "evidence_ids": [
         "EVID-SUBJECT-NN-WORLD-INTENT-OWNER-AUDIT",
@@ -696,10 +696,11 @@
         "EVID-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-OWNER-ADMISSION-REVIEW",
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-PREFLIGHT",
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ENGINEERING"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ENGINEERING",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ACTIVATION-REVIEW-INTEGRATION-DEFECT"
       ],
-      "supports": "Default-off neutral transport of a graph-produced candidate-compatible canonical Action with stable target_entity_id and bounded provenance through immutable world target resolution; additionally, opt-in current-observed entity-targeted MOVE_SOCIAL can translate an already-sampled candidate-route stable target into direct/minimum-image bearing only when exact current detected/live identity matches, with INVALID_TARGET fail-closed and ordinary movement-cost ownership preserved.",
-      "does_not_support": "A generic request/contest/transfer/reproduction operator; candidate ranking or Action/target selection; retained-ID tracking/GPS; nonlocal discovery; mate/genotype/lineage/fitness semantics; proven contact-duration, heterotypic-contact, reproduction or fitness effect; Goal persistence, general solver/planning/value/Q, topology, Selection or V7."
+      "supports": "Default-off neutral graph-candidate Action/stable-target transport and fail-closed target materialization remain supported. The pure current-observed entity-targeted MOVE_SOCIAL mediator computes a valid bearing, but current shared-runtime integration does not yet propagate its modified intents into world movement; end-to-end entity-targeted steering is therefore repair-required.",
+      "does_not_support": "End-to-end valid-target world steering until repair; generic request/contest/transfer/reproduction operators; candidate ranking or Action/target selection; retained-ID tracking/GPS; nonlocal discovery; mate/genotype/lineage/fitness semantics; contact/reproduction/fitness effects; Goal persistence, solver/planning/value/Q, Selection or V7."
     },
     {
       "id": "CAP-SUBJECT-NN-PREMASK-RESOURCE-EXCHANGE-CONTROL",

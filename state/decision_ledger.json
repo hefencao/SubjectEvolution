@@ -5592,6 +5592,18 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ENGINEERING"
       ],
       "next_p0": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ACTIVATION-REVIEW-INTEGRATION-DEFECT",
+      "experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
+      "status": "BLOCK_SCIENTIFIC_ACTIVATION_ROUTE_ENGINEERING_INTENT_PROPAGATION_REPAIR_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.525_current-observed_entity_targeted_move_social_activation_estimand_source-first审查.md",
+      "decision": "Fail closed before scientific activation. Natural target-bearing candidate supply is non-oracular in principle, but valid-target steering is not committed to world movement because the Simulation wrapper discards mediator-modified intents. Preserve the historical FULL as compatibility evidence for its tested contract, downgrade the component to repair-required, and route to an independent engineering intent-propagation repair with a real Simulation.step displacement regression plus mandatory FULL. No panel/parameter rescue/Selection/V7.",
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ENGINEERING",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ACTIVATION-REVIEW-INTEGRATION-DEFECT"
+      ],
+      "next_p0": "REPAIR_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_INTENT_PROPAGATION_ENGINEERING"
     }
   ]
 }
