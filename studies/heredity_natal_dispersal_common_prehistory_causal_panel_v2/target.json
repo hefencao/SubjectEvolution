@@ -1,0 +1,588 @@
+{
+  "schema": "subjectevolution-natal-dispersal-common-prehistory-causal-target-v2",
+  "study_id": "HEREDITY_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2",
+  "evidence_class": "PREREGISTRATION",
+  "parent_experiment_id": "PREFLIGHT_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR",
+  "runtime_version": "0.278.0",
+  "source_panel": {
+    "seeds": [
+      418101,
+      418102,
+      418103,
+      418104,
+      418105,
+      418106,
+      418107,
+      418108,
+      418109,
+      418110,
+      418111,
+      418112,
+      418113,
+      418114,
+      418115,
+      418116,
+      418117,
+      418118,
+      418119,
+      418120,
+      418121,
+      418122,
+      418123,
+      418124,
+      418125,
+      418126,
+      418127,
+      418128,
+      418129,
+      418130,
+      418131,
+      418132
+    ],
+    "source_count": 32,
+    "fresh_seed_audit": {
+      "schema": "subjectevolution-natal-dispersal-common-prehistory-fresh-seed-audit-v2",
+      "study_id": "HEREDITY_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2",
+      "audit_stage": "pre-freeze-before-selected-seed-tokens-entered-other-v2-study-source",
+      "selected_family": "418xxx",
+      "candidate_seeds": [
+        418101,
+        418102,
+        418103,
+        418104,
+        418105,
+        418106,
+        418107,
+        418108,
+        418109,
+        418110,
+        418111,
+        418112,
+        418113,
+        418114,
+        418115,
+        418116,
+        418117,
+        418118,
+        418119,
+        418120,
+        418121,
+        418122,
+        418123,
+        418124,
+        418125,
+        418126,
+        418127,
+        418128,
+        418129,
+        418130,
+        418131,
+        418132
+      ],
+      "candidate_seed_count": 32,
+      "all_candidate_seeds_unused": true,
+      "collisions": [],
+      "git_independent_selected_family_hits": 0,
+      "external_bounded_selected_family_hits": 0,
+      "independent_token_boundary": "six decimal digits with neither adjacent byte ASCII alphanumeric; hash/long-identifier numeric substrings are excluded",
+      "git_scan_scope": "all current git ls-files paths + tracked file bytes; full family independent-token scan before selected tokens entered any other v2 study source",
+      "external_scan_scope": "/home/unkloser/projects/SubjectEvolution-results: paths to depth 6 plus JSON/MD/TXT/LOG/JSONL/CSV files <=2MiB to depth 6",
+      "selection_rule": "first complete Git-tracked + bounded-external independent-token collision-free six-digit family above permanently consumed 414xxx; reject a family immediately on any independent collision; no Simulation or candidate outcome read",
+      "rejected_families": [
+        {
+          "family": "415xxx",
+          "reason": "bounded external text independent-token collision",
+          "token": "415625",
+          "path": "/home/unkloser/projects/SubjectEvolution-results/catalytic_hidden_aperiodic_graph_owned_value_longrun_sg52_formal/runtime/1620372511__rest-contained/seed_1620372511/evolution_progress.jsonl"
+        },
+        {
+          "family": "416xxx",
+          "reason": "Git tracked content independent-token collision",
+          "token": "416530",
+          "path": "docs/迭代/v0.60/D3F_SUPPLIED_RESULTS.json"
+        },
+        {
+          "family": "417xxx",
+          "reason": "Git tracked content independent-token collision",
+          "token": "417674",
+          "path": "docs/迭代/v0.60/D3F_SUPPLIED_RESULTS.json"
+        }
+      ],
+      "prior_414xxx_reuse": false,
+      "historical_science_used_for_seed_selection": false,
+      "candidate_outcome_data_read_for_selection": false,
+      "simulation_runs_during_audit": 0,
+      "simulation_step_calls_during_audit": 0,
+      "future_supply_reads_during_audit": 0,
+      "future_result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_natal_dispersal_common_prehistory_causal_panel_v2",
+      "future_result_root_absent_during_audit": true,
+      "future_log_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_natal_dispersal_common_prehistory_causal_panel_v2_logs",
+      "future_log_root_absent_during_audit": true,
+      "status": "PASS",
+      "audit_baseline_commit": "3e80a8c4703845e5c23b00d7f4b8e3f9c1f2a1ff",
+      "note": "415xxx, 416xxx and 417xxx were rejected on identity collisions only. 418xxx was the first family with zero Git path/content and zero bounded external path/text independent-token hits; no later family was considered."
+    },
+    "outcome_independent": true
+  },
+  "baseline_context": {
+    "config": "configs/mvp_small.json",
+    "world_override": {
+      "initial_entities": 24,
+      "max_entities": 64
+    },
+    "grid": [
+      64,
+      64
+    ],
+    "periodic": true,
+    "subject_vm_source": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+    "thought_event_capacity_per_subject": 64,
+    "thought_event_retention_ticks": 48,
+    "standing_graph_bootstrap_same_all_arms": true,
+    "reproduction_transaction_schema": "local-reciprocal-joint-birth-v1",
+    "natal_dispersal_schema": "inherited-energy-costed-isotropic-natal-dispersal-v1",
+    "natal_dispersal_max_distance_world_units": 4.0,
+    "natal_dispersal_energy_per_distance": 0.028571428571428574,
+    "adult_locomotion_maturity_pairing_radius_density_mutation_joint_economics_retuned": false
+  },
+  "common_prehistory_contract": {
+    "exposure_window_steps": 1024,
+    "same_enabled_config_all_arms": true,
+    "expression_cut_active": true,
+    "prospective_exposure_definition": "first tick with >=1 accepted physical birth under common prehistory",
+    "rolling_tick_start_checkpoint": true,
+    "anchor_reads_tail_structure_lineage_ancestry_fitness_future_outcome": false,
+    "no_exposure_by_fixed_window_all_treatment_deltas": 0.0,
+    "replacement_after_no_exposure": false,
+    "adaptive_extension": false,
+    "run_until_k_exposures": false
+  },
+  "branch_contract": {
+    "arms": {
+      "T": "release production natal settlement",
+      "C": "continue expression cut"
+    },
+    "same_tick_start_checkpoint": true,
+    "same_enabled_runtime_config": true,
+    "landmark_step_reexecuted_both_arms": true,
+    "post_landmark_followup_steps_excluding_landmark": 1024,
+    "observer_checkpoints_after_landmark": [
+      256,
+      512,
+      1024
+    ],
+    "cut_owner": "studies/heredity_natal_dispersal_expression_cut_common_prehistory_preflight_v1/cut.py::natal_dispersal_expression_cut",
+    "treatment_owner": "se.runtime.natal_dispersal.settle_natal_dispersal",
+    "tail_genotype_mutation_recombination_same_both_arms": true,
+    "birth_allocation_parentage_joint_transaction_same_at_landmark": true,
+    "worker_count_scientific_identity": false,
+    "replay_config_validity": "T.cfg == C.cfg == checkpoint source config after exactly declared run.ticks <- final_tick override",
+    "wrong_horizon_and_model_semantic_drift_fail_closed": true
+  },
+  "primary_estimand": {
+    "name": "D_mix",
+    "endpoint": "alive_different_structural_class_neighbor_fraction_within_one_cell_at_landmark_plus_1024",
+    "formula": "T - C",
+    "endpoint_time": "landmark + 1024 additional steps",
+    "all_predeclared_sources": true,
+    "no_exposure_source_delta": 0.0,
+    "structural_class_observer_only": true,
+    "meaning": "causal increase in local access to a different SubjectVM structural class"
+  },
+  "support_and_direction_contract": {
+    "minimum_effective_birth_exposure_sources": 8,
+    "support_gate_pre_treatment_only": true,
+    "post_treatment_realized_dispersal_not_censor_or_gate": true,
+    "direction_values": "all 32 predeclared D_mix values",
+    "positive_source_fraction_required": 0.75,
+    "required_positive_all_source_count": 24,
+    "positive_median_all_source_D_mix_required": true,
+    "effect_size_floor": null,
+    "selection_qualification": false,
+    "V7_authorized": false
+  },
+  "secondary_estimands": {
+    "schema": "subjectevolution-natal-dispersal-common-prehistory-design-contract-v2",
+    "source_count": 32,
+    "seeds": [
+      418101,
+      418102,
+      418103,
+      418104,
+      418105,
+      418106,
+      418107,
+      418108,
+      418109,
+      418110,
+      418111,
+      418112,
+      418113,
+      418114,
+      418115,
+      418116,
+      418117,
+      418118,
+      418119,
+      418120,
+      418121,
+      418122,
+      418123,
+      418124,
+      418125,
+      418126,
+      418127,
+      418128,
+      418129,
+      418130,
+      418131,
+      418132
+    ],
+    "common_prehistory": {
+      "enabled_schema_all_arms": "inherited-energy-costed-isotropic-natal-dispersal-v1",
+      "natal_max_distance_world_units": 4.0,
+      "natal_energy_per_distance": 0.028571428571428574,
+      "expression_cut_active": true,
+      "reproduction_transaction_schema": "local-reciprocal-joint-birth-v1",
+      "exposure_window_steps": 1024,
+      "prospective_anchor": "first tick with >=1 accepted physical birth under common prehistory",
+      "anchor_hidden_tail_structure_lineage_fitness_outcome_reads": false,
+      "branch_boundary": "tick-start checkpoint immediately before first accepted physical birth"
+    },
+    "arms": {
+      "T": "release production natal dispersal settlement at landmark and all subsequent births",
+      "C": "continue study-local natal dispersal expression cut at landmark and all subsequent births"
+    },
+    "followup": {
+      "landmark_step_replayed_both_arms": true,
+      "additional_steps_excluding_landmark": 1024,
+      "observer_checkpoints_after_landmark": [
+        256,
+        512,
+        1024
+      ]
+    },
+    "primary": {
+      "name": "D_mix",
+      "arm_endpoint": "alive_different_structural_class_neighbor_fraction_within_one_cell_at_landmark_plus_1024",
+      "formula": "T - C",
+      "all_predeclared_sources": true,
+      "no_exposure_source_delta": 0.0,
+      "structural_class_observer_only": true,
+      "positive_direction": "greater local access to a different SubjectVM structural class"
+    },
+    "support_and_direction": {
+      "minimum_effective_birth_exposure_sources": 8,
+      "support_gate_pre_treatment_only": true,
+      "post_treatment_realized_dispersal_not_censor_or_gate": true,
+      "required_positive_all_source_count": 24,
+      "positive_all_source_fraction": 0.75,
+      "positive_all_source_median_required": true,
+      "effect_size_floor": null
+    },
+    "expression_support_secondary": [
+      "birth_count_reaching_enabled_settlement_owner",
+      "requested_natal_displacement",
+      "affordable_natal_displacement",
+      "realized_natal_displacement",
+      "natal_newborn_energy_debit"
+    ],
+    "spatial_mechanism_secondary": [
+      "alive_different_structural_class_neighbor_fraction_within_one_cell_at_256_512_1024",
+      "alive_same_structural_class_local_edge_excess_over_label_frequency_expectation_at_256_512_1024",
+      "alive_nearest_different_structural_class_cell_distance_at_256_512_1024",
+      "alive_direct_parent_child_periodic_cell_distance_by_fixed_age_bins"
+    ],
+    "ecology_secondary": [
+      "final_alive",
+      "deaths_from_landmark",
+      "mean_alive_energy",
+      "mean_alive_integrity",
+      "cumulative_births_from_landmark",
+      "reproduction_accepted_from_landmark",
+      "harvested_energy_from_landmark"
+    ],
+    "heredity_secondary": [
+      "two_parent_birth_count_from_landmark",
+      "two_parent_birth_count_with_structurally_different_parents_from_landmark",
+      "landmark_acting_parent_descendant_ancestry_mass_at_256_512_1024"
+    ],
+    "maximum_total_world_steps": 98368,
+    "budget_derivation": "32 * (1024 common scout + 2 * (1 landmark + 1024 followup))",
+    "validity": {
+      "no_seed_replacement": true,
+      "no_window_extension": true,
+      "no_run_until_k": true,
+      "no_hidden_structural_genotype_lineage_fitness_selector": true,
+      "no_adult_movement_maturity_pairing_radius_density_mutation_joint_economics_change": true,
+      "partial_or_child_failure": "HALT_NO_AUTOMATIC_RERUN",
+      "single_use_result_root": true,
+      "independent_assessment": true,
+      "selection_qualification": false,
+      "V7_authorized": false
+    }
+  },
+  "ancestry_observer_contract": {
+    "materializer": "se.runtime.birth_ancestry via endpoint observer",
+    "landmark_parent_cohort": "all distinct acting parents of first accepted physical-birth tick",
+    "defined_pre_treatment": true,
+    "single_parent_rule": "child_credit = parent_credit",
+    "two_parent_rule": "child_credit = 0.5*A + 0.5*B",
+    "exclude_original_parent_entity_ids_from_living_descendant_mass": true,
+    "legacy_lineage_id_used": false
+  },
+  "validity_and_stop_contract": {
+    "no_seed_replacement": true,
+    "no_window_extension": true,
+    "no_run_until_k": true,
+    "no_hidden_structural_genotype_lineage_fitness_selector": true,
+    "runtime_exception_or_partial_source": "HALT_PANEL_NO_AUTOMATIC_RERUN",
+    "malformed_identity_or_observer_binding": "FAIL_CLOSED",
+    "expected_replay_config_exact_required": true,
+    "allowed_replay_override_set": [
+      "run.ticks <- final_tick"
+    ],
+    "wrong_horizon_or_model_semantic_drift": "FAIL_CLOSED",
+    "scientific_assessment_independent_raw_only": true
+  },
+  "execution_contract": {
+    "result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_natal_dispersal_common_prehistory_causal_panel_v2",
+    "result_root_absent_at_freeze": true,
+    "single_use_result_root": true,
+    "source_process_isolation": true,
+    "max_workers_allowed": [
+      0,
+      16
+    ],
+    "worker_count_scientific_identity": false,
+    "first_child_failure_terminates_active_children": true,
+    "partial_prefix": "_partial_seed_",
+    "final_source_prefix": "seed_",
+    "runner_scientific_assessment": false,
+    "independent_raw_only_assessment": true,
+    "assessment_single_use": true,
+    "exposure_window_steps": 1024,
+    "post_landmark_followup_steps_excluding_landmark": 1024,
+    "branch_steps_per_exposed_source": 2050,
+    "maximum_total_world_steps": 98368,
+    "automatic_rerun_resume_overwrite_after_failure": false
+  },
+  "preexecution_validation": {
+    "full_runner_preexec_canonical_sha256": "d332c17dc003a9653c95af6a49f9df6ac844fa73f0a889292f7b91cbafd3348c",
+    "full_runner_preexec_file_sha256": "40e843bd773b761943d9e411f31433ad3b7a6dac29db3c2aa8b787e0917732d7",
+    "mechanical_seed": 17,
+    "mechanical_seed_is_panel_seed": false,
+    "mechanical_simulation_instances": 4,
+    "mechanical_world_step_calls": 14,
+    "fresh_scientific_panel_steps": 0,
+    "expected_replay_config_exact": true,
+    "wrong_horizon_rejected": true,
+    "model_semantic_drift_rejected": true
+  },
+  "preregistration_execution": {
+    "fresh_scientific_runs": 0,
+    "fresh_scientific_step_calls": 0,
+    "future_result_root_writes": 0,
+    "formal_assessment_performed": false,
+    "shared_runtime_change": false,
+    "fresh_execution_authorized_in_this_unit": false
+  },
+  "claim_boundary": "A future single-use fresh panel may qualify only a development-grade causal increase in the preregistered local structural-mixing endpoint. Expression support, ecology, joint-reproduction and ancestry are separately reported secondary layers. No Selection or V7 claim follows automatically.",
+  "selection_qualification": false,
+  "V7_authorized": false,
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.512_inherited_natal_dispersal_scientific_activation_estimand_source-first审查.md",
+      "sha256": "2b6a1cde2d627e4230545a6bbb902d706b733ff34fdf6dcf92b66c776c9ee94c"
+    },
+    {
+      "path": "docs/迭代/v0.513_inherited_natal_dispersal_expression_cut_common_prehistory机械预检.md",
+      "sha256": "a7df946e76822071ed5fbd856e55682d0499c12bf9be6396bd11fac1345b10e1"
+    },
+    {
+      "path": "docs/迭代/v0.515_inherited_natal_dispersal_common_prehistory_raw_execution_halted.md",
+      "sha256": "7a164722ae35c6db1ba7dba8e94fccb9bb84d21bb686fbc129586eca7bcd0d41"
+    },
+    {
+      "path": "docs/迭代/v0.516_inherited_natal_dispersal_common_prehistory_runner_horizon_repair_source-first审查.md",
+      "sha256": "d1359acf2b723610e9d45be888596361f92ca74844653afaf1eee0f155dae5ed"
+    },
+    {
+      "path": "docs/迭代/v0.517_inherited_natal_dispersal_common_prehistory_runner_horizon_repair机械预检.md",
+      "sha256": "346e7fb1ea297f698cd2b34731507a2fb790c8ee48eefbcabaa5dfcd475f9015"
+    },
+    {
+      "path": "docs/迭代/v0.518_inherited_natal_dispersal_common_prehistory_causal_panel_v2预注册.md",
+      "sha256": "a1e093f0e3f63ab302f8b8814b03db817786874b1a4818a2666e03037a5f8ac2"
+    },
+    {
+      "path": "studies/heredity_natal_dispersal_scientific_activation_estimand_review_v1/review.json",
+      "sha256": "b52657686fb82f07bfb54f46e8b97b538a1cdf7a46fd07f8ce411e53bee37a43"
+    },
+    {
+      "path": "studies/heredity_natal_dispersal_expression_cut_common_prehistory_preflight_v1/report.json",
+      "sha256": "abe18296e9ab86089adb6104ac03398cf01706af59e2b4318be13505423b1b1a"
+    },
+    {
+      "path": "studies/heredity_natal_dispersal_expression_cut_common_prehistory_preflight_v1/cut.py",
+      "sha256": "0a6d61e24019a8948cc003c85ecc8c548269668e529abb4f60ca6b5ab7e689df"
+    },
+    {
+      "path": "studies/heredity_natal_dispersal_common_prehistory_execution_halt_v1/report.json",
+      "sha256": "86edba644f411ecdaa8e171593af3924d032ab59c581549030ce7a4cedc083ec"
+    },
+    {
+      "path": "studies/heredity_natal_dispersal_common_prehistory_runner_horizon_repair_review_v1/review.json",
+      "sha256": "caf046d23dc9ca68dd74d431ae789cb1d9b2d97473105624cad05286b10257ea"
+    },
+    {
+      "path": "studies/heredity_natal_dispersal_common_prehistory_runner_horizon_repair_preflight_v1/report.json",
+      "sha256": "5f207514e7fa7b82aa3cbc9fadce2737492575253c0cc65a6420fd33b679ab92"
+    },
+    {
+      "path": "studies/heredity_natal_dispersal_common_prehistory_causal_panel_v2/README.md",
+      "sha256": "a41ccbb9277672e79ec1354a2492c1b1b47b3ca944953e79138960822052ecf4"
+    },
+    {
+      "path": "studies/heredity_natal_dispersal_common_prehistory_causal_panel_v2/LOCAL_RUN_COMMANDS.md",
+      "sha256": "3ca93f4e4e909b4fd2a775c869c1e93eed1becbe09a345708fa24013be05bc0f"
+    },
+    {
+      "path": "studies/heredity_natal_dispersal_common_prehistory_causal_panel_v2/study.json",
+      "sha256": "13f43e608759537da33a7c8857accf6c427c690f18998ea893828f95491b0c0a"
+    },
+    {
+      "path": "studies/heredity_natal_dispersal_common_prehistory_causal_panel_v2/fresh_seed_audit.json",
+      "sha256": "dd9e2a11fa5ac4666edd4e9175fe42f0200ff40cdb97b2e7a6343e8e88e46942"
+    },
+    {
+      "path": "studies/heredity_natal_dispersal_common_prehistory_causal_panel_v2/design_contract.json",
+      "sha256": "5c3f33b22bf1656f0ec852f55282b330fee8bcd2e4c302cbb977bcb5634e63c3"
+    },
+    {
+      "path": "studies/heredity_natal_dispersal_common_prehistory_causal_panel_v2/preexec_integration.py",
+      "sha256": "a381c97f8d9aceb3538945463b43a5ae11bdb1a42538d3e4f2171b4968f5047e"
+    },
+    {
+      "path": "studies/heredity_natal_dispersal_common_prehistory_causal_panel_v2/preexec_integration.json",
+      "sha256": "40e843bd773b761943d9e411f31433ad3b7a6dac29db3c2aa8b787e0917732d7"
+    },
+    {
+      "path": "studies/heredity_natal_dispersal_common_prehistory_causal_panel_v2/observer.py",
+      "sha256": "65e716db583d1445d0e30b9a5437dac6d518ccbd8114849c94f6ca631e34169c"
+    },
+    {
+      "path": "studies/heredity_natal_dispersal_common_prehistory_causal_panel_v2/contract.py",
+      "sha256": "ebe9f4f8be3a45a1df496a6ff9708231c786101c1d9dc56add3f063bb8ee06b7"
+    },
+    {
+      "path": "studies/heredity_natal_dispersal_common_prehistory_causal_panel_v2/run_panel.py",
+      "sha256": "f2ef7c63b6ef835e9c92774f8073c3a9e99536a6214be6a52895bffdeb50468c"
+    },
+    {
+      "path": "studies/heredity_natal_dispersal_common_prehistory_causal_panel_v2/independent_assessment.py",
+      "sha256": "59863b262cfb4df7543f8f67ad1f5f143e10fe556e5044cb661d016ad1abb462"
+    },
+    {
+      "path": "studies/heredity_natal_dispersal_common_prehistory_causal_panel_v2/test_contract.py",
+      "sha256": "6bb63b55d1f3f6e9fc4f0837909984aab62cd3deb30f06a422dc9ab94e588b29"
+    },
+    {
+      "path": "studies/heredity_joint_reproduction_descendant_ancestry_fitness_v2/runner_core.py",
+      "sha256": "a83aa9908fb8ec5dc9558d7c602ffb79778c7b3cd4326caaa5c3265a060fce26"
+    },
+    {
+      "path": "studies/heredity_joint_reproduction_ancestry_endpoint_scope_runner_v3/endpoint_observer.py",
+      "sha256": "367333e4be6f74dbc6954ab124376770b3557709ec2f73e68189b58052a533a2"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    },
+    {
+      "path": "configs/mvp_small.json",
+      "sha256": "89bba7e45ab9d33390aa5e38f795282b2fcce60ec06c7d3b157b10b606e236a0"
+    },
+    {
+      "path": "src/se/cfg.py",
+      "sha256": "717996d43899f2d05b97af939fd3863dc8fc66ef99e0437968f41f36384dd1e2"
+    },
+    {
+      "path": "src/se/config_identity.py",
+      "sha256": "d0d84052cb840bfc9a3542e630330b9ca2ba379161e0518bfe53c45e4f21a808"
+    },
+    {
+      "path": "src/se/checkpointing.py",
+      "sha256": "0060077e9d7d0c1b562ac18f971a2666efc78fbe044e6092a98c8417139e7393"
+    },
+    {
+      "path": "src/se/evolution/lifecycle.py",
+      "sha256": "850ade206cb2e3b86e858a854cbf897601cf72fb63965d7288dc233a2dc65573"
+    },
+    {
+      "path": "src/se/evolution/progress.py",
+      "sha256": "1d0529df18fb646ec956b63d1370b54089ba77e922a2bcbcc634b65ac052a95d"
+    },
+    {
+      "path": "src/se/execution.py",
+      "sha256": "6e2dff1a697efefa44ed94b04f8a322bd63d67ad833fec26ecf6e3f9715d652c"
+    },
+    {
+      "path": "src/se/intents.py",
+      "sha256": "8db61890cac3f04c37b835cb79569d7a3480a54c416aca398461929121dbfdfc"
+    },
+    {
+      "path": "src/se/policy.py",
+      "sha256": "18044dd34f8433a16474557578929eaf17e8865f867d6e2b5c07d36f77e71b8c"
+    },
+    {
+      "path": "src/se/random_api.py",
+      "sha256": "e62525a7a2201707bd30a6edc6e8aa7c0a37aba269c8520e81a32521eef391ba"
+    },
+    {
+      "path": "src/se/runtime/birth_ancestry.py",
+      "sha256": "1eba5ed8c287f292c23cb2184247176da4c791bfc4624063cdcb51f644ef9103"
+    },
+    {
+      "path": "src/se/runtime/birth_heredity.py",
+      "sha256": "076060558bcf91db0a6818249ca1d573b1f93802288dc01472334060aa17564e"
+    },
+    {
+      "path": "src/se/runtime/birth_runtime.py",
+      "sha256": "759f9a4db252745dcbd7a7ee029ca6aaaf25ed6d935a55bfd1bfc978cad01954"
+    },
+    {
+      "path": "src/se/runtime/checkpointing.py",
+      "sha256": "6eed08141463c7bc451fe41f0aca126b75049152a06461e4e4b526327f07f72b"
+    },
+    {
+      "path": "src/se/runtime/natal_dispersal.py",
+      "sha256": "0363d7f3b3dd3eaa64d48b1c686c9d36039ef396e3a7bb90b0c36495e5f47cd8"
+    },
+    {
+      "path": "src/se/runtime/reproduction.py",
+      "sha256": "34f69982ed0fba347e2b4a8b4d9c9bd34ff0915daa72429cee632ff6b539d16e"
+    },
+    {
+      "path": "src/se/runtime/reproduction_pairing.py",
+      "sha256": "b8fbc1d6d19d945c51de244a9e8b6b9f8fac23058bcd9ff7bfb4023f4b470300"
+    },
+    {
+      "path": "src/se/runtime/reproduction_transaction.py",
+      "sha256": "5b6321db9946c22b3aebc520d4d9ae5c2b5ecb3de6ceadc6054b16222012e464"
+    },
+    {
+      "path": "src/se/runtime/sim.py",
+      "sha256": "f5e9ddba4707d84a76df6b5adcf4e21bbc107c0d11cf63a260b29a03a0068b56"
+    },
+    {
+      "path": "src/se/runtime/state.py",
+      "sha256": "da6e497b571c27023286c05bf4763df3afe65ad717944cf265316ea81f2491b9"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "1f7d720e3f319febe3b643beb89eb690386dff55aa8f8dc8ee0f583b8d4f8dda"
+    }
+  ],
+  "canonical_sha256": "5d2a47c310a5961a916e262b79697cfa1ac6fc06bc80fdabff52a1153fd304c5"
+}

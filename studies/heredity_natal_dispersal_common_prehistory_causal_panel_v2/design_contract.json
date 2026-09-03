@@ -1,0 +1,121 @@
+{
+  "schema": "subjectevolution-natal-dispersal-common-prehistory-design-contract-v2",
+  "source_count": 32,
+  "seeds": [
+    418101,
+    418102,
+    418103,
+    418104,
+    418105,
+    418106,
+    418107,
+    418108,
+    418109,
+    418110,
+    418111,
+    418112,
+    418113,
+    418114,
+    418115,
+    418116,
+    418117,
+    418118,
+    418119,
+    418120,
+    418121,
+    418122,
+    418123,
+    418124,
+    418125,
+    418126,
+    418127,
+    418128,
+    418129,
+    418130,
+    418131,
+    418132
+  ],
+  "common_prehistory": {
+    "enabled_schema_all_arms": "inherited-energy-costed-isotropic-natal-dispersal-v1",
+    "natal_max_distance_world_units": 4.0,
+    "natal_energy_per_distance": 0.028571428571428574,
+    "expression_cut_active": true,
+    "reproduction_transaction_schema": "local-reciprocal-joint-birth-v1",
+    "exposure_window_steps": 1024,
+    "prospective_anchor": "first tick with >=1 accepted physical birth under common prehistory",
+    "anchor_hidden_tail_structure_lineage_fitness_outcome_reads": false,
+    "branch_boundary": "tick-start checkpoint immediately before first accepted physical birth"
+  },
+  "arms": {
+    "T": "release production natal dispersal settlement at landmark and all subsequent births",
+    "C": "continue study-local natal dispersal expression cut at landmark and all subsequent births"
+  },
+  "followup": {
+    "landmark_step_replayed_both_arms": true,
+    "additional_steps_excluding_landmark": 1024,
+    "observer_checkpoints_after_landmark": [
+      256,
+      512,
+      1024
+    ]
+  },
+  "primary": {
+    "name": "D_mix",
+    "arm_endpoint": "alive_different_structural_class_neighbor_fraction_within_one_cell_at_landmark_plus_1024",
+    "formula": "T - C",
+    "all_predeclared_sources": true,
+    "no_exposure_source_delta": 0.0,
+    "structural_class_observer_only": true,
+    "positive_direction": "greater local access to a different SubjectVM structural class"
+  },
+  "support_and_direction": {
+    "minimum_effective_birth_exposure_sources": 8,
+    "support_gate_pre_treatment_only": true,
+    "post_treatment_realized_dispersal_not_censor_or_gate": true,
+    "required_positive_all_source_count": 24,
+    "positive_all_source_fraction": 0.75,
+    "positive_all_source_median_required": true,
+    "effect_size_floor": null
+  },
+  "expression_support_secondary": [
+    "birth_count_reaching_enabled_settlement_owner",
+    "requested_natal_displacement",
+    "affordable_natal_displacement",
+    "realized_natal_displacement",
+    "natal_newborn_energy_debit"
+  ],
+  "spatial_mechanism_secondary": [
+    "alive_different_structural_class_neighbor_fraction_within_one_cell_at_256_512_1024",
+    "alive_same_structural_class_local_edge_excess_over_label_frequency_expectation_at_256_512_1024",
+    "alive_nearest_different_structural_class_cell_distance_at_256_512_1024",
+    "alive_direct_parent_child_periodic_cell_distance_by_fixed_age_bins"
+  ],
+  "ecology_secondary": [
+    "final_alive",
+    "deaths_from_landmark",
+    "mean_alive_energy",
+    "mean_alive_integrity",
+    "cumulative_births_from_landmark",
+    "reproduction_accepted_from_landmark",
+    "harvested_energy_from_landmark"
+  ],
+  "heredity_secondary": [
+    "two_parent_birth_count_from_landmark",
+    "two_parent_birth_count_with_structurally_different_parents_from_landmark",
+    "landmark_acting_parent_descendant_ancestry_mass_at_256_512_1024"
+  ],
+  "maximum_total_world_steps": 98368,
+  "budget_derivation": "32 * (1024 common scout + 2 * (1 landmark + 1024 followup))",
+  "validity": {
+    "no_seed_replacement": true,
+    "no_window_extension": true,
+    "no_run_until_k": true,
+    "no_hidden_structural_genotype_lineage_fitness_selector": true,
+    "no_adult_movement_maturity_pairing_radius_density_mutation_joint_economics_change": true,
+    "partial_or_child_failure": "HALT_NO_AUTOMATIC_RERUN",
+    "single_use_result_root": true,
+    "independent_assessment": true,
+    "selection_qualification": false,
+    "V7_authorized": false
+  }
+}

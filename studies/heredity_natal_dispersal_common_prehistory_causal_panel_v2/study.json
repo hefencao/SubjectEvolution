@@ -1,0 +1,13 @@
+{
+  "schema": "subjectevolution-study-v1",
+  "study_id": "HEREDITY_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2",
+  "evidence_class": "PREREGISTRATION",
+  "source_count": 32,
+  "seed_family": "418xxx",
+  "runtime_version": "0.278.0",
+  "primary": "D_mix = T-C on final different-structural-class one-cell neighbor fraction",
+  "repair": "exact expected replay config equality after declared run.ticks override",
+  "fresh_execution_in_preregistration": false,
+  "selection_qualification": false,
+  "V7_authorized": false
+}

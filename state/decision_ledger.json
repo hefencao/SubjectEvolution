@@ -5508,6 +5508,18 @@
         "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RUNNER-HORIZON-REPAIR-PREFLIGHT"
       ],
       "next_p0": "PREREGISTER_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION-V2",
+      "experiment_id": "PREREGISTER_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2",
+      "status": "ACCEPT_FROZEN_NATAL_DISPERSAL_COMMON_PREHISTORY_PANEL_V2_RAW_EXECUTION_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.518_inherited_natal_dispersal_common_prehistory_causal_panel_v2预注册.md",
+      "decision": "Accept the fresh replacement 418101..418132 same-enabled-config common-prehistory causal panel as uniquely target-frozen with exact expected-replay-config validity. Execute only the raw v2 panel next; do not alter one-cell/neutral-locomotion cost calibration, horizons, D_mix direction gate, population/ecology owners, or run the assessor in the execution unit. 414xxx remains permanently consumed.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RUNNER-HORIZON-REPAIR-PREFLIGHT",
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION-V2"
+      ],
+      "next_p0": "EXECUTE_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL_V2"
     }
   ]
 }
