@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_JOINT_DESCENDANT_ANCESTRY_V3_EFFECT_NONQUALIFIED_EXPRESSION_LEVERAGE_REVIEW_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_JOINT_EXPRESSION_SUFFICIENT_HERITABLE_CONTRAST_ACCESS_REVIEWED_PAIRING_SEMANTICS_NEXT_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2338,8 +2338,8 @@
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "JOINT_REPRODUCTION_OWNER_FULL_VALIDATED_EFFECT_EXPRESSED_POSITIVE_DESCENDANT_ANCESTRY_NOT_QUALIFIED_REVIEW_NEXT",
-          "statement": "The production joint-reproduction owner is FULL-validated and the repaired apparatus has now completed a fresh 412xxx effect panel. Effective exposure and transaction expression are directly observed, but the preregistered positive acting-parent descendant-ancestry effect is not qualified; event-expression versus downstream leverage must be separated before any further mechanism change.",
+          "status": "JOINT_TRANSACTION_OWNER_EXPRESSED_ACTUAL_LANDMARK_HERITABLE_CONTRAST_STARVED_PAIRING_SEMANTICS_REVIEW_NEXT",
+          "statement": "The FULL-validated one-slot joint reproduction owner is genuinely expressed in fresh 412xxx, and the zero-Simulation decomposition now separates participation from physical child throughput and ancestry credit. Actual first-effective landmark pairs remain heritably near-clonal, so the remaining upstream owner question is how materially distinct heritable branches can reach actual joint events without an observer genotype/lineage oracle.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2416,10 +2416,11 @@
             "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-ANCESTRY-ENDPOINT-SCOPE-REVIEW",
             "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-ANCESTRY-ENDPOINT-SCOPE-RUNNER-V3-PREFLIGHT",
             "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-PREREGISTRATION",
-            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-RESULT"
+            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-RESULT",
+            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-EXPRESSION-LEVERAGE-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_EXPRESSION_LEVERAGE_SOURCE_FIRST"
+            "REVIEW_JOINT_REPRODUCTION_HERITABLE_CONTRAST_ACCESS_PAIRING_SEMANTICS_SOURCE_FIRST"
           ]
         },
         {
@@ -2467,8 +2468,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_LEVERAGE_NOT_QUALIFIED_JOINT_EFFECT_MIXED_ZERO_EXPRESSION_LEVERAGE_REVIEW_NEXT",
-          "statement": "Selection leverage remains unqualified. Fresh 412xxx provides adequate effective exposure and real joint transaction expression, but final descendant ancestry deltas are mixed/zero (7 positive, 9 negative, 10 zero; median 0) and fail the preregistered positive gate. Selection/V7 remain HOLD pending source-first expression/leverage review.",
+          "status": "SELECTION_LEVERAGE_SECONDARY_UNRESOLVED_HERITABLE_CONTRAST_ACCESS_PAIRING_SEMANTICS_REVIEW_NEXT",
+          "statement": "Selection leverage remains unqualified. The frozen 412 decomposition shows no common direct +/- reversal across +256/+512/+1024 and shows ancestry-weighted descendant birth mass already tracks final living ancestry far more closely than event counts. Downstream survival/reproduction can still change magnitude but is secondary-unresolved while actual landmark heritable contrast remains starved. Selection/V7 remain HOLD.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2537,10 +2538,11 @@
             "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-ANCESTRY-ENDPOINT-SCOPE-REVIEW",
             "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-ANCESTRY-ENDPOINT-SCOPE-RUNNER-V3-PREFLIGHT",
             "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-PREREGISTRATION",
-            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-RESULT"
+            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-RESULT",
+            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-EXPRESSION-LEVERAGE-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_EXPRESSION_LEVERAGE_SOURCE_FIRST"
+            "REVIEW_JOINT_REPRODUCTION_HERITABLE_CONTRAST_ACCESS_PAIRING_SEMANTICS_SOURCE_FIRST"
           ]
         },
         {
@@ -2590,9 +2592,9 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_EXPRESSION_LEVERAGE_SOURCE_FIRST"
+        "REVIEW_JOINT_REPRODUCTION_HERITABLE_CONTRAST_ACCESS_PAIRING_SEMANTICS_SOURCE_FIRST"
       ],
-      "note": "Fresh 412xxx joint transaction effect panel completed with 26/32 effective exposures; transaction expression is strong but positive descendant-ancestry leverage is not qualified (7 positive / 9 negative / 10 zero, median 0). Zero-Simulation expression/leverage review next; Selection/V7 HOLD."
+      "note": "412xxx remains frozen and nonqualified for positive ancestry effect. Zero-Simulation review shows joint participation is real but does not equal child throughput; actual landmark pairs are near-clonal (45 BODY differences total, 0/608 SubjectVM structural difference across all 26). Next only pairing-semantics source-first review; Selection/V7 HOLD."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",

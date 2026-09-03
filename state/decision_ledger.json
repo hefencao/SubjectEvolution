@@ -5280,6 +5280,18 @@
         "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-PREREGISTRATION"
       ],
       "next_p0": "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_EXPRESSION_LEVERAGE_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-JOINT-REPRODUCTION-EXPRESSION-LEVERAGE-REVIEW",
+      "experiment_id": "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_EXPRESSION_LEVERAGE_SOURCE_FIRST",
+      "status": "ACCEPT_EXPRESSION_SUFFICIENT_CONTRAST_ACCESS_BOTTLENECK_PAIRING_SEMANTICS_REVIEW_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.499_joint_reproduction_descendant_ancestry_expression_leverage_source-first审查.md",
+      "decision": "Accept the zero-Simulation 412 frozen-raw/source decomposition. Treat successful acting-parent count as participation, not physical child throughput: the exact exposed-source identity is +68 participant delta = -2 physical births +70 two-parent participations. Keep ancestry-weighted descendant birth mass as the relevant genetic-credit diagnostic; do not substitute event counts. Do not attribute the mixed final direction primarily to a common late survival sign reversal. Direct landmark heritable contrast is still starved: 45 BODY differences across 26 pairs (44 strategy, 1 morphology) and zero SubjectVM structural difference across the complete 608-element surface in every exposed source. Legacy lineage remains descriptive only. Route next only to zero-Simulation heritable-contrast-access / pairing-semantics review; explicitly reject result-first genotype/lineage mate oracle and hold cost/fertility/capacity/population/ecology/horizon/gate changes. Selection/V7 HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-RESULT",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-EXPRESSION-LEVERAGE-REVIEW"
+      ],
+      "next_p0": "REVIEW_JOINT_REPRODUCTION_HERITABLE_CONTRAST_ACCESS_PAIRING_SEMANTICS_SOURCE_FIRST"
     }
   ]
 }

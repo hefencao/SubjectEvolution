@@ -1327,7 +1327,8 @@
         "docs/迭代/v0.468_fixed_locus_two_parent_recombination_kernel工程实现.md",
         "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md",
         "docs/迭代/v0.455_generic_structural_gene_linkage_recombination_evolvability设计审查.md",
-        "docs/results/SUBJECT_NN_NATURAL_STRUCTURAL_INHERITANCE_CROSS_GENERATION_REPLICATION.md"
+        "docs/results/SUBJECT_NN_NATURAL_STRUCTURAL_INHERITANCE_CROSS_GENERATION_REPLICATION.md",
+        "docs/迭代/v0.499_joint_reproduction_descendant_ancestry_expression_leverage_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-PRODUCER-ENGINEERING",
@@ -1337,7 +1338,9 @@
         "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION",
         "EVID-SUBJECT-NN-NATURAL-STRUCTURAL-INHERITANCE-CROSS-GENERATION-REPLICATION",
         "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW",
-        "EVID-SUBJECT-NN-GENERIC-FIXED-LOCUS-TWO-PARENT-RECOMBINATION-IMPLEMENTATION"
+        "EVID-SUBJECT-NN-GENERIC-FIXED-LOCUS-TWO-PARENT-RECOMBINATION-IMPLEMENTATION",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-RESULT",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-EXPRESSION-LEVERAGE-REVIEW"
       ],
       "emergence_role": "Current default/fallback heredity remains single-parent. The runtime now also contains a disabled-by-default local reciprocal genetic exchange owner, but scientific activation and ecological/fitness consequences require separate preregistered evidence.",
       "limits": [
@@ -1345,7 +1348,10 @@
         "Default-off reciprocal producer is engineering FULL-validated but scientific activation/fitness benefit is not qualified",
         "Pairing is limited to frozen local already-accepted REPRODUCE actors; no passive/global donor, search or preference",
         "Birth ancestry events are immediate bounded provenance, not an unbounded ancestry DAG or Selection qualification",
-        "legacy lineage_id remains a single-lineage compatibility label and is insufficient for recombinant genetic ancestry claims"
+        "legacy lineage_id remains a single-lineage compatibility label and is insufficient for recombinant genetic ancestry claims",
+        "Fresh 412xxx qualifies transaction expression but not a positive descendant-ancestry effect",
+        "Actual first-effective joint landmark pairs remain heritably near-clonal; pairing is contrast-blind and no genotype/lineage mate oracle is admitted",
+        "Successful acting-parent/two-parent-event counts do not substitute for physical child throughput or ancestry-weighted genetic credit"
       ]
     },
     {
@@ -1396,9 +1402,9 @@
     },
     {
       "id": "CAP-SUBJECT-HEREDITY-TWO-PARENT-FIXED-LOCUS-RECOMBINATION",
-      "status": "DEVELOPMENT_SUPPORTED_DEFAULT_OFF_LOCAL_RECIPROCAL_PRODUCER_FULL_VALIDATED_SCIENTIFIC_ACTIVATION_UNQUALIFIED",
+      "status": "DEVELOPMENT_SUPPORTED_DEFAULT_OFF_JOINT_TRANSACTION_EXPRESSED_POSITIVE_ANCESTRY_EFFECT_UNQUALIFIED_CONTRAST_ACCESS_OPEN",
       "maturity_level": "L2_DEVELOPMENT_SUPPORTED",
-      "claim": "A default-off same-config fixed-locus two-parent heredity path is integrated through sparse mixed Birth ABI and a FULL-validated local reciprocal accepted-REPRODUCE producer. When explicitly enabled, only already accepted local reciprocal actors receive canonical two-parent overrides; the complement remains exact single-parent. Canonical/default production keeps the producer disabled, and no fitness/Selection benefit is yet qualified.",
+      "claim": "A default-off same-config fixed-locus two-parent heredity path is integrated through sparse mixed Birth ABI and a FULL-validated one-slot local reciprocal joint reproduction transaction. Fresh 412xxx confirms real transaction/two-parent expression but does not qualify a positive living descendant-ancestry effect. Zero-Simulation decomposition shows actual first-effective landmarks remain heritably near-clonal, so contrast access/pairing semantics is open. Canonical/default production remains independent single-parent and Selection/V7 are unqualified.",
       "source_docs": [
         "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
         "docs/迭代/v0.475_default_off_local_reciprocal_pairing_producer工程实现.md",
@@ -1406,7 +1412,8 @@
         "docs/迭代/v0.469_two_parent_genetic_parentage_birth_abi工程实现.md",
         "docs/迭代/v0.468_fixed_locus_two_parent_recombination_kernel工程实现.md",
         "docs/迭代/v0.467_cross_parent_recombination_minimal_abi_probe_ancestry_source-first审查.md",
-        "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md"
+        "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md",
+        "docs/迭代/v0.499_joint_reproduction_descendant_ancestry_expression_leverage_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-PAIRING-PRODUCER-ENGINEERING",
@@ -1415,7 +1422,9 @@
         "EVID-SUBJECT-NN-GENERIC-FIXED-LOCUS-TWO-PARENT-RECOMBINATION-IMPLEMENTATION",
         "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW",
         "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW",
-        "EVID-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW"
+        "EVID-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-RESULT",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-EXPRESSION-LEVERAGE-REVIEW"
       ],
       "emergence_role": "Development-supported horizontal genetic-composition substrate with a safe default-off natural local reciprocal producer. It removes the production-owner gap at engineering grade but not the scientific question of whether sparse natural activation improves hereditary search or fitness.",
       "limits": [
@@ -1425,7 +1434,10 @@
         "Birth ancestry event materialization is bounded immediate provenance and does not retain arbitrary-depth ancestry history",
         "Same-config fixed loci are a bridge, not variable-length genome/gene-duplication/evolvable homology",
         "Mechanical compatibility neutralization is explicit recombination load; no retry-until-valid",
-        "legacy lineage_id is not complete recombinant ancestry; Selection remains unqualified"
+        "legacy lineage_id is not complete recombinant ancestry; Selection remains unqualified",
+        "Fresh 412xxx qualifies transaction expression but not a positive descendant-ancestry effect",
+        "Actual first-effective joint landmark pairs remain heritably near-clonal; pairing is contrast-blind and no genotype/lineage mate oracle is admitted",
+        "Successful acting-parent/two-parent-event counts do not substitute for physical child throughput or ancestry-weighted genetic credit"
       ]
     }
   ]

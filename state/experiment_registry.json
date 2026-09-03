@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V3",
+  "active_experiment_id": "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_EXPRESSION_LEVERAGE_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_EXPRESSION_LEVERAGE_SOURCE_FIRST"
+    "REVIEW_JOINT_REPRODUCTION_HERITABLE_CONTRAST_ACCESS_PAIRING_SEMANTICS_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -30794,12 +30794,12 @@
     {
       "id": "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_EXPRESSION_LEVERAGE_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIMULATION_JOINT_TRANSACTION_EXPRESSION_DESCENDANT_LEVERAGE_REVIEW",
+      "status": "COMPLETE_ZERO_SIMULATION_EXPRESSION_LEVERAGE_REVIEW_CONTRAST_ACCESS_PAIRING_SEMANTICS_REVIEW_NEXT_SELECTION_HOLD",
       "evidence_class": "SOURCE_FIRST_RESULT_REVIEW",
       "new_mechanism": false,
       "purpose": "Using only the frozen 412xxx result, source contracts and raw artifacts, separate joint transaction event-level expression from downstream descendant survival/reproduction/capacity leverage before any mechanism change or new scientific panel.",
       "parent_experiment_id": "EXECUTE_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V3",
-      "source_doc": "docs/results/SUBJECT_HEREDITY_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_V3.md",
+      "source_doc": "docs/迭代/v0.499_joint_reproduction_descendant_ancestry_expression_leverage_source-first审查.md",
       "stop_conditions": [
         "Run zero new Simulation/world steps and do not rerun/resume/reassess 412xxx.",
         "Preserve the frozen result exactly: 26 effective exposures; primary 7 positive / 9 negative / 10 zero, median 0; positive effect not qualified and no general negative-effect claim.",
@@ -30828,13 +30828,73 @@
         "new_scientific_execution_authorized": false,
         "runtime_change_authorized": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "fresh_sources_executed": 0,
+        "result_root_writes": 0,
+        "formal_reassessment_performed": false,
+        "review_path": "studies/heredity_joint_reproduction_expression_leverage_review_v1/review.json",
+        "review_canonical_sha256": "c2ba51d4916fdf2ee7a031a37236ad97a002db20cb6b5d2ca24feb2ff6db8be8",
+        "review_file_sha256": "7aaf3a87aa079d3be91b8ea35692474d597020962039d464fbbff411996236f3",
+        "participant_delta_sum_exposed": 68,
+        "physical_birth_delta_sum_exposed": -2,
+        "two_parent_birth_delta_sum_exposed": 70,
+        "participant_identity_holds_per_source": true,
+        "weighted_birth_mass_primary_exact_source_count": 21,
+        "weighted_birth_mass_primary_sign_agreement_source_count": 23,
+        "direct_temporal_sign_reversal_source_count": 0,
+        "landmark_parent_same_legacy_lineage_descriptive_source_count": 26,
+        "landmark_body_differing_element_total": 45,
+        "landmark_body_policy_strategy_difference_count": 44,
+        "landmark_body_morphology_difference_count": 1,
+        "landmark_subject_vm_structural_width": 608,
+        "landmark_subject_vm_structural_difference_zero_source_count": 26,
+        "new_mechanism_admitted": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-RESULT",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-EXPRESSION-LEVERAGE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation frozen-raw/source review completed without rerunning or reassessing 412xxx. Exact exposed-source accounting shows +68 successful-parent participants = -2 physical births +70 extra two-parent participations, so acting-parent gain is mainly second-parent credit on one child rather than descendant throughput. Ancestry-weighted descendant birth mass tracks final ancestry far more closely than event counts, with no direct +/- reversal across frozen +256/+512/+1024 checkpoints. Actual landmark parents remain heritably near-clonal: 45 BODY differing elements total (44 policy-strategy, 1 morphology) and 0/608 SubjectVM structural difference in all 26 exposed sources; legacy lineage is descriptive only. Classification=JOINT_TRANSACTION_EXPRESSION_SUFFICIENT_ACTING_PARENT_COUNT_NOT_DESCENDANT_THROUGHPUT_LANDMARK_HERITABLE_CONTRAST_STARVED_LEVERAGE_UNRESOLVED. Next only source-first pairing semantics review; no selector, ecology/runtime/gate change, Selection or V7.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_JOINT_REPRODUCTION_HERITABLE_CONTRAST_ACCESS_PAIRING_SEMANTICS_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_JOINT_REPRODUCTION_HERITABLE_CONTRAST_ACCESS_PAIRING_SEMANTICS_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIMULATION_HERITABLE_CONTRAST_ACCESS_PAIRING_SEMANTICS_REVIEW",
+      "evidence_class": "SOURCE_FIRST_MECHANISM_SEMANTICS_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Compare general non-oracle ways for materially distinct heritable branches to reach actual joint reproduction events, separating current role-neutral hash pairing from endogenous observable partner-choice/compatibility, active search/locality and dispersal/mixing without implementing or testing any selector.",
+      "parent_experiment_id": "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_EXPRESSION_LEVERAGE_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.499_joint_reproduction_descendant_ancestry_expression_leverage_source-first审查.md",
+      "stop_conditions": [
+        "Run zero new Simulation/world steps and do not rerun/resume/reassess 412xxx.",
+        "Do not use legacy lineage, direct genotype distance, fitness, hidden ancestry or result direction as production pairing eligibility/priority.",
+        "Keep partner-choice/compatibility, active search/locality, dispersal/mixing and mutation/development as distinct mechanism/cost owners.",
+        "Do not change joint half-cost/fertility/endowment contribution weights, capacity/population, ecology, horizon or effect gate.",
+        "Admit no runtime mechanism in this review; any candidate must first define learner/subject-visible inputs, owner, cost and evolvability.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "existing_source_only": true,
+        "parent_review_canonical_sha256": "c2ba51d4916fdf2ee7a031a37236ad97a002db20cb6b5d2ca24feb2ff6db8be8",
+        "runtime_change_authorized": false,
+        "new_scientific_execution_authorized": false,
+        "lineage_or_genotype_oracle_selector_authorized": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-RESULT"
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-RESULT",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-EXPRESSION-LEVERAGE-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation frozen-raw/source review. It must explain why a strongly expressed one-slot/two-parent transaction increases acting-parent success and two-parent ancestry events but produces mixed/zero final descendant-ancestry effects before any new intervention is admitted.",
+      "result_summary": "Pending source-first semantics review. Current one-slot joint transaction is expressed, but actual first-effective landmark pairs remain near-clonal. The review must decide whether any general subject-visible, paid, evolvable pairing/choice mechanism deserves separate admission; it may not install genotype/lineage assortative mating by observer fiat.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

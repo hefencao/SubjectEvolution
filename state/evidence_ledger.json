@@ -13963,6 +13963,57 @@
       "artifact_manifest_file_sha256": "3a1157bb64df6dd1e658d4b10d20c36070fb748ce8666d1df0282689120bf51e",
       "result_summary_sha256": "1aa9c10922a75f71d0d7dd647fbbd4c9c92b12a56ca4fb4dfd50f0b4b476fa54",
       "result_summary_file_sha256": "c409e52d18c24a408f00ada3fbb2f0d47ded588456a0e80147649aace9cbf3ae"
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-EXPRESSION-LEVERAGE-REVIEW",
+      "experiment_id": "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_EXPRESSION_LEVERAGE_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_RESULT_REVIEW",
+      "status": "JOINT_TRANSACTION_EXPRESSION_SUFFICIENT_ACTING_PARENT_COUNT_NOT_DESCENDANT_THROUGHPUT_LANDMARK_HERITABLE_CONTRAST_STARVED_LEVERAGE_UNRESOLVED",
+      "source_doc": "docs/迭代/v0.499_joint_reproduction_descendant_ancestry_expression_leverage_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "c2ba51d4916fdf2ee7a031a37236ad97a002db20cb6b5d2ca24feb2ff6db8be8",
+        "review_file_sha256": "7aaf3a87aa079d3be91b8ea35692474d597020962039d464fbbff411996236f3",
+        "parent_target_canonical_sha256": "8fd01b8fa9771b1066be1a92aa8562448372c19b905d6e9186b2bb873798217a",
+        "parent_assessment_canonical_sha256": "2c471902cb927267cf3202f581ab2bac7ce7828993f28f7e53016253623da0c0",
+        "parent_result_summary_canonical_sha256": "1aa9c10922a75f71d0d7dd647fbbd4c9c92b12a56ca4fb4dfd50f0b4b476fa54",
+        "effective_exposure_source_count": 26,
+        "participant_delta_sum": 68,
+        "physical_birth_delta_sum": -2,
+        "two_parent_birth_delta_sum": 70,
+        "participant_identity_holds_per_source": true,
+        "weighted_birth_mass_primary_exact_source_count": 21,
+        "weighted_birth_mass_primary_sign_agreement_source_count": 23,
+        "weighted_birth_mass_primary_descriptive_pearson_r": 0.906,
+        "direct_temporal_sign_reversal_source_count": 0,
+        "landmark_same_legacy_lineage_descriptive_source_count": 26,
+        "landmark_body_differing_element_total": 45,
+        "landmark_body_policy_strategy_difference_count": 44,
+        "landmark_body_morphology_difference_count": 1,
+        "landmark_subject_vm_structural_width": 608,
+        "landmark_subject_vm_structural_difference_zero_source_count": 26,
+        "primary_supported_bottleneck": "actual_joint_event_heritable_contrast_access",
+        "downstream_leverage_status": "SECONDARY_UNRESOLVED",
+        "new_mechanism_admitted": false,
+        "runtime_change_authorized": false,
+        "new_scientific_execution_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "REVIEW_JOINT_REPRODUCTION_HERITABLE_CONTRAST_ACCESS_PAIRING_SEMANTICS_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.499_joint_reproduction_descendant_ancestry_expression_leverage_source-first审查.md",
+        "studies/heredity_joint_reproduction_expression_leverage_review_v1/README.md",
+        "studies/heredity_joint_reproduction_expression_leverage_review_v1/run_review.py",
+        "studies/heredity_joint_reproduction_expression_leverage_review_v1/review.json",
+        "studies/heredity_joint_reproduction_expression_leverage_review_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-RESULT"
+      ],
+      "claim_boundary": "Zero-Simulation frozen-result decomposition only. It preserves the formal nonqualified positive-effect result, identifies event-count/ancestry-credit non-equivalence and low actual landmark heritable contrast, and routes only to a source-first pairing-semantics review. It does not prove same-lineage harm, admit a mate selector, change ecology/cost/horizon/gates, or qualify Selection/V7."
     }
   ]
 }
