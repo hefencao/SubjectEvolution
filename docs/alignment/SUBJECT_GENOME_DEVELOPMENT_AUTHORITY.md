@@ -305,6 +305,14 @@ first joint landmark 的 local heritable contrast 很低，并不自动等价于
 
 如果 two-parent mechanism 的信息效应只在 parent heritable state不同时才可能表达，**contrast 可以作为 observer mediator / descriptive stratum，但不能未经独立准入就成为 production selector、seed/source chooser或 treatment eligibility。** scientific design可以考虑 outcome-independent whole-mechanism ITT，再把 event-level contrast作为中介解释；不得把“more contrast”本身定义为 fitness/value。Selection/V7仍需 ordinary ecological consequence证据。
 
+### 10.12 full transaction effect 与 hereditary-composition effect 必须有不同 intervention owner
+
+production-arbitrary first joint event 可以作为合法 causal anchor，只要 exposure 在 treatment 前由 production role-neutral planner 决定，且 hidden genotype/structure/lineage/fitness/outcome不进入 event/source选择。但这种 `independent vs full-joint` 对比只拥有 **完整 transaction effect**：event grouping、capacity success、两位 acting-parent settlement、carrier、BODY recombination、SubjectVM structural recombination及其后续 lifecycle 都共同属于 treatment，不能把结果直接重命名为某一 hereditary content owner 的效应。
+
+若要隔离 SubjectVM two-parent structural composition，合法方向是 study-local **post-birth / pre-next-activation structural neutralization**，而不是删掉 genetic-parentage sidecar或等待 hidden-contrast pair。production joint transaction、acting participation、parentage/ancestry、BODY heredity、physical child与debit必须先完整结算；cut只允许改变 `SubjectVMStorage.structural_array_names()`，replacement source必须由 treatment-independent / role-neutral owner确定，并验证 entity/nonstructural SubjectVM state不变。该类 cut 在进入 fresh science前必须单独 mechanical preflight；mechanical pass也不自动授权 panel。
+
+科学 estimator 还必须区分 **all-predeclared-source treatment-policy effect** 与 **naturally exposed conditional effect**。没有 prospective exposure 的 source可以按预注册 dynamic-regime contract贡献 zero treatment delta，但不能 replacement、extension或 run-until-contrast；pre-treatment contrast最多是observer effect-modifier sidecar，post-branch contrast是mediator，二者都不得成为 primary execution censor。Selection/V7仍需后续独立 ordinary ecological consequence 证据。
+
 ## 11. 当前治理状态
 
 - Genome / developmental ownership：整体长期架构仍为 **ARCHITECTURE HYPOTHESIS / PARTIALLY IMPLEMENTED**；same-config fixed-locus two-parent recombination、sparse mixed-parent Birth ABI、即时 parentage/bounded ancestry，以及 0.277.0 default-off one-slot/two-acting-parent joint reproduction transaction owner均已完成 shared-runtime FULL。scientific activation 已确认 transaction expression，但 positive living descendant-ancestry effect 未资格化；source-first evidence同时确认 ordinary paid/evolvable movement已经提供 physical branch transport，因此 first-landmark low contrast不授权新增dispersal。当前开放的是 natural contrast-bearing joint exposure如何在不使用hidden heredity selector的前提下被可识别地测量。canonical production仍是 `independent-birth-v1`；active search、mutual targeted reproduction、mutation/locality/density/donor/preference/latent ownership仍各自独立，必须先 source-first admission；

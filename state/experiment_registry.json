@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_ROLE_NEUTRAL_SPATIAL_MIXING_DISPERSAL_MECHANISM_ADMISSION_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_JOINT_REPRODUCTION_CONTRAST_EVENT_EXPOSURE_ESTIMAND_IDENTIFIABILITY_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_JOINT_REPRODUCTION_CONTRAST_EVENT_EXPOSURE_ESTIMAND_IDENTIFIABILITY_SOURCE_FIRST"
+    "PREFLIGHT_JOINT_REPRODUCTION_SUBJECTVM_STRUCTURAL_NEUTRALIZATION_CUT"
   ],
   "experiments": [
     {
@@ -30969,12 +30969,12 @@
     {
       "id": "REVIEW_JOINT_REPRODUCTION_CONTRAST_EVENT_EXPOSURE_ESTIMAND_IDENTIFIABILITY_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIMULATION_CONTRAST_EVENT_EXPOSURE_ESTIMAND_IDENTIFIABILITY_REVIEW",
+      "status": "COMPLETE_ZERO_SIMULATION_FULL_TRANSACTION_CAUSAL_RECOMBINATION_SPECIFIC_UNDERIDENTIFIED_STRUCTURAL_CUT_PREFLIGHT_NEXT_SELECTION_HOLD",
       "evidence_class": "SOURCE_FIRST_ESTIMAND_REVIEW",
       "new_mechanism": false,
       "purpose": "Review how to identify and evaluate sparse naturally contrast-bearing joint reproduction events without conditioning treatment selection on hidden genotype/lineage/structural difference or using the first arbitrary joint pair as an unexamined proxy for the whole recombination mechanism.",
       "parent_experiment_id": "REVIEW_ROLE_NEUTRAL_SPATIAL_MIXING_DISPERSAL_MECHANISM_ADMISSION_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.501_existing_spatial_mixing_joint_contrast_exposure_estimand_source-first审查.md",
+      "source_doc": "docs/迭代/v0.502_joint_reproduction_contrast_exposure_estimand_identifiability_source-first审查.md",
       "stop_conditions": [
         "Run zero Simulation/world steps; do not rerun/resume/reassess 412xxx or launch a new scientific panel.",
         "Do not use hidden genotype, SubjectVM structural difference, lineage, ancestry or outcome to choose treatment eligibility, seeds, sources or production match priority.",
@@ -30991,13 +30991,63 @@
         "runtime_change_authorized": false,
         "new_scientific_execution_authorized": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "fresh_sources_executed": 0,
+        "result_root_writes": 0,
+        "formal_reassessment_performed": false,
+        "review_path": "studies/heredity_joint_reproduction_contrast_exposure_estimand_review_v1/review.json",
+        "review_canonical_sha256": "7da123622ea7648ac4e65e2ed565e43fba217afce3335de388135ced9208e367",
+        "review_file_sha256": "8a61df1b797f086d375914ca9654f9785ada5b2c152843ed3f5f04b831871ced",
+        "first_arbitrary_event_causal_validity_retained": true,
+        "hidden_contrast_treatment_selection_authorized": false,
+        "all_predeclared_sources_required_for_future_primary": true,
+        "subjectvm_structural_neutralization_mechanical_preflight_admitted_next": true,
+        "fresh_preregistration_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-HEREDITY-SPATIAL-MIXING-MECHANISM-ADMISSION-REVIEW"
+        "EVID-SUBJECT-HEREDITY-SPATIAL-MIXING-MECHANISM-ADMISSION-REVIEW",
+        "EVID-SUBJECT-HEREDITY-CONTRAST-EXPOSURE-ESTIMAND-IDENTIFIABILITY-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation estimand-identifiability review. It must distinguish causal treatment exposure from observer-only heritable-contrast mediation and determine whether a population-level outcome-independent ITT is needed before any new panel.",
+      "result_summary": "Zero-Simulation estimand review preserves the v3 first production-arbitrary joint event as a valid causal anchor for the full joint transaction but rejects using it as a recombination-specific proxy. Landmark SubjectVM structural contrast was 0/608 in all 26 exposed sources; hidden contrast therefore remains observer-only and cannot select event/source/treatment. Future source-level primary must include all preregistered sources with exact zero treatment delta for frozen-window no-exposure. A three-arm I/J/J-SH0 design family is source-supported, but the J-SH0 cut is not scientifically admitted until a separate nonfresh mechanical preflight proves only joint-newborn SubjectVM structural arrays change while all transaction/BODY/parentage/ancestry owners remain exact. Selection/V7 HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_JOINT_REPRODUCTION_SUBJECTVM_STRUCTURAL_NEUTRALIZATION_CUT"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_JOINT_REPRODUCTION_SUBJECTVM_STRUCTURAL_NEUTRALIZATION_CUT",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_HISTORICAL_NONFRESH_SUBJECTVM_STRUCTURAL_NEUTRALIZATION_CUT_PREFLIGHT",
+      "evidence_class": "STUDY_LOCAL_INTERVENTION_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically validate on historical/nonfresh joint-birth state that a study-local J-SH0 control can preserve the complete production joint transaction and BODY heredity while replacing only each joint newborn SubjectVM structural arrays with the production compatibility-carrier pre-birth structure before the newborn next activates.",
+      "parent_experiment_id": "REVIEW_JOINT_REPRODUCTION_CONTRAST_EVENT_EXPOSURE_ESTIMAND_IDENTIFIABILITY_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.502_joint_reproduction_contrast_exposure_estimand_identifiability_source-first审查.md",
+      "stop_conditions": [
+        "Do not launch fresh scientific sources or mutate/reassess the frozen 412/409 formal result roots; any execution is historical/nonfresh mechanical validation only.",
+        "Do not use genotype, SubjectVM structural difference, lineage, ancestry, fitness or outcome to choose the pair/event/source; use production joint matching and production compatibility carrier only.",
+        "At the first cut event, J and J-SH0 must be exact through birth commit in resolution, acting participants, debits, slots/IDs, position, energy/endowment, BODY genotype, genetic parentage and ancestry before structural replacement.",
+        "After replacement, only SubjectVMStorage.structural_array_names may differ in the newborn; entity and behavior-relevant nonstructural SubjectVM state must remain exact and storage validation must pass before next activation.",
+        "Apply the cut rule to every later committed joint newborn in J-SH0 and never to singleton births; verify study-local checkpoint/clone/replay semantics before preregistration.",
+        "Mechanical pass does not authorize a fresh preregistration or scientific panel; Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "fresh_scientific_step_calls": 0,
+        "historical_nonfresh_mechanical_preflight_allowed": true,
+        "runtime_change_authorized": false,
+        "shared_runtime_change": false,
+        "fresh_preregistration_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "parent_review_canonical_sha256": "7da123622ea7648ac4e65e2ed565e43fba217afce3335de388135ced9208e367"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-CONTRAST-EXPOSURE-ESTIMAND-IDENTIFIABILITY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending separate mechanical preflight. No fresh science is authorized by v0.502.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

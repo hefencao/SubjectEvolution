@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_JOINT_EXPRESSION_SPATIAL_TRANSPORT_PRESENT_CONTRAST_EXPOSURE_ESTIMAND_REVIEW_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_JOINT_FULL_TRANSACTION_CAUSAL_RECOMBINATION_SPECIFIC_ESTIMAND_PREFLIGHT_NEXT_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2338,8 +2338,8 @@
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "JOINT_OWNER_EXPRESSED_EXISTING_SPATIAL_TRANSPORT_PRESENT_CONTRAST_EXPOSURE_ESTIMAND_REVIEW_NEXT",
-          "statement": "The joint transaction owner is expressed and a generic physical mixing owner is not missing: ordinary paid/evolvable movement produces cross-branch local contacts, and frozen evidence contains contrast-bearing same-tick reproduction candidates. Low contrast at fresh first-effective landmarks is therefore an exposure/conditioning problem before it is evidence for new dispersal. Next review must separate causal treatment exposure from observer-only heritable-contrast mediation without hidden-genetic matching.",
+          "status": "JOINT_OWNER_EXPRESSED_FULL_TRANSACTION_IDENTIFIED_HEREDITARY_COMPOSITION_CUT_PREFLIGHT_NEXT",
+          "statement": "The one-slot joint owner and ordinary branch transport/co-opportunity exist. The v3 first production-arbitrary event is a valid full-transaction causal anchor, but I-vs-J cannot isolate SubjectVM hereditary composition and hidden-contrast event selection is forbidden. The next owner question is only whether a study-local J-SH0 structural neutralization cut can mechanically preserve every joint/BODY/parentage owner while cutting newborn SubjectVM two-parent structural composition.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2419,10 +2419,11 @@
             "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-RESULT",
             "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-EXPRESSION-LEVERAGE-REVIEW",
             "EVID-SUBJECT-HEREDITY-PAIRING-CONTRAST-ACCESS-SEMANTICS-REVIEW",
-            "EVID-SUBJECT-HEREDITY-SPATIAL-MIXING-MECHANISM-ADMISSION-REVIEW"
+            "EVID-SUBJECT-HEREDITY-SPATIAL-MIXING-MECHANISM-ADMISSION-REVIEW",
+            "EVID-SUBJECT-HEREDITY-CONTRAST-EXPOSURE-ESTIMAND-IDENTIFIABILITY-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_JOINT_REPRODUCTION_CONTRAST_EVENT_EXPOSURE_ESTIMAND_IDENTIFIABILITY_SOURCE_FIRST"
+            "PREFLIGHT_JOINT_REPRODUCTION_SUBJECTVM_STRUCTURAL_NEUTRALIZATION_CUT"
           ]
         },
         {
@@ -2470,8 +2471,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_LEVERAGE_UNQUALIFIED_CONTRAST_EXPOSURE_ESTIMAND_REVIEW_NEXT",
-          "statement": "Selection leverage remains unqualified. Existing spatial transport and contrast-bearing reproduction co-opportunity are present, but the prior first-arbitrary-joint acting-parent ancestry estimand often lands on structurally near-identical parents. Exposure/estimand identifiability must be resolved without conditioning treatment on hidden heredity before another Selection-linked panel.",
+          "status": "SELECTION_LEVERAGE_UNQUALIFIED_HEREDITARY_COMPOSITION_IDENTIFIABILITY_PREFLIGHT_NEXT",
+          "statement": "Selection leverage remains unqualified. Full joint transaction causality is identifiable, but recombination-specific contribution is not; first-landmark hidden structural contrast cannot be used to select treatment. A clean study-local SubjectVM structural-composition control must first pass nonfresh mechanical preflight before any new scientific panel.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2543,10 +2544,11 @@
             "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-RESULT",
             "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-EXPRESSION-LEVERAGE-REVIEW",
             "EVID-SUBJECT-HEREDITY-PAIRING-CONTRAST-ACCESS-SEMANTICS-REVIEW",
-            "EVID-SUBJECT-HEREDITY-SPATIAL-MIXING-MECHANISM-ADMISSION-REVIEW"
+            "EVID-SUBJECT-HEREDITY-SPATIAL-MIXING-MECHANISM-ADMISSION-REVIEW",
+            "EVID-SUBJECT-HEREDITY-CONTRAST-EXPOSURE-ESTIMAND-IDENTIFIABILITY-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_JOINT_REPRODUCTION_CONTRAST_EVENT_EXPOSURE_ESTIMAND_IDENTIFIABILITY_SOURCE_FIRST"
+            "PREFLIGHT_JOINT_REPRODUCTION_SUBJECTVM_STRUCTURAL_NEUTRALIZATION_CUT"
           ]
         },
         {
@@ -5943,7 +5945,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_JOINT_REPRODUCTION_CONTRAST_EVENT_EXPOSURE_ESTIMAND_IDENTIFIABILITY_SOURCE_FIRST"
+    "PREFLIGHT_JOINT_REPRODUCTION_SUBJECTVM_STRUCTURAL_NEUTRALIZATION_CUT"
   ],
-  "note": "Existing paid/evolvable adult movement and frozen cross-branch reproduction co-opportunity reject a missing generic spatial-mixing owner. Next only zero-Simulation review of contrast-bearing joint exposure/estimand identifiability; no hidden-genetic event selection, mechanism/ecology change or new panel. Selection/V7 HOLD."
+  "note": "v0.502 retains first-arbitrary production joint exposure as causal for the full transaction but rejects a recombination-specific interpretation and hidden-contrast treatment selection. Next only historical/nonfresh mechanical preflight of the J-SH0 SubjectVM structural neutralization cut; no fresh panel/runtime/ecology change. Selection/V7 HOLD."
 }

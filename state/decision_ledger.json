@@ -5316,6 +5316,18 @@
         "EVID-SUBJECT-HEREDITY-SPATIAL-MIXING-MECHANISM-ADMISSION-REVIEW"
       ],
       "next_p0": "REVIEW_JOINT_REPRODUCTION_CONTRAST_EVENT_EXPOSURE_ESTIMAND_IDENTIFIABILITY_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-CONTRAST-EXPOSURE-ESTIMAND-IDENTIFIABILITY-REVIEW",
+      "experiment_id": "REVIEW_JOINT_REPRODUCTION_CONTRAST_EVENT_EXPOSURE_ESTIMAND_IDENTIFIABILITY_SOURCE_FIRST",
+      "status": "ACCEPT_FULL_TRANSACTION_CAUSAL_RECOMBINATION_SPECIFIC_UNDERIDENTIFIED_STRUCTURAL_CUT_PREFLIGHT_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.502_joint_reproduction_contrast_exposure_estimand_identifiability_source-first审查.md",
+      "decision": "Retain the causal validity of production first-arbitrary effective joint exposure for the full one-slot joint transaction, but reject interpreting that full treatment as recombination-specific utility. Hidden BODY/SubjectVM contrast may be recorded only after the production event is selected and cannot choose treatment timing, source, seed, matcher or capacity priority. Future primary design must keep all preregistered sources, assigning exact zero treatment delta to no-exposure sources under the frozen common window, with exposed conditional effects secondary. Admit only the next nonfresh mechanical preflight of a study-local J-SH0 control that preserves joint matching/capacity/acting participants/debits/one-child/endowment/BODY recombination/parentage/ancestry/carrier and replaces only every joint newborn SubjectVM structural_array_names with the production compatibility carrier pre-birth structure before next activation. No fresh preregistration/new panel/runtime/ecology/gate change; Selection/V7 HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-SPATIAL-MIXING-MECHANISM-ADMISSION-REVIEW",
+        "EVID-SUBJECT-HEREDITY-CONTRAST-EXPOSURE-ESTIMAND-IDENTIFIABILITY-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_JOINT_REPRODUCTION_SUBJECTVM_STRUCTURAL_NEUTRALIZATION_CUT"
     }
   ]
 }

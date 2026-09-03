@@ -14108,6 +14108,53 @@
         "EVID-SUBJECT-HEREDITY-LOCAL-REPRODUCTION-ACCEPTANCE-COOCCURRENCE-FUNNEL-RESULT"
       ],
       "claim_boundary": "Zero-Simulation source/frozen-evidence mechanism-admission review. It rejects a new generic spatial mixing/dispersal owner because existing paid/evolvable movement already transports standing branches and contrast-bearing reproduction co-opportunity exists. Historical current-matcher replay is mechanical and stops at first divergence; it is not a scientific counterfactual. No mixing adequacy, matcher optimality, dispersal/search/mate preference, new panel, Selection or V7 is qualified."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-CONTRAST-EXPOSURE-ESTIMAND-IDENTIFIABILITY-REVIEW",
+      "experiment_id": "REVIEW_JOINT_REPRODUCTION_CONTRAST_EVENT_EXPOSURE_ESTIMAND_IDENTIFIABILITY_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_ESTIMAND_REVIEW",
+      "status": "FIRST_ARBITRARY_JOINT_EXPOSURE_CAUSAL_FULL_TRANSACTION_EFFECT_IDENTIFIABLE_RECOMBINATION_SPECIFIC_EFFECT_UNDERIDENTIFIED_SUBJECTVM_STRUCTURAL_NEUTRALIZATION_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.502_joint_reproduction_contrast_exposure_estimand_identifiability_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "7da123622ea7648ac4e65e2ed565e43fba217afce3335de388135ced9208e367",
+        "review_file_sha256": "8a61df1b797f086d375914ca9654f9785ada5b2c152843ed3f5f04b831871ced",
+        "parent_review_canonical_sha256": "91d342a92a5a5c4d56ce2b60e61883343a5f6047df18e214a2e3ed8a280c0e99",
+        "v3_target_canonical_sha256": "8fd01b8fa9771b1066be1a92aa8562448372c19b905d6e9186b2bb873798217a",
+        "v3_result_canonical_sha256": "1aa9c10922a75f71d0d7dd647fbbd4c9c92b12a56ca4fb4dfd50f0b4b476fa54",
+        "effective_exposure_source_count_412": 26,
+        "landmark_subject_vm_structural_difference_zero_source_count_412": 26,
+        "landmark_subject_vm_structural_width_412": 608,
+        "first_arbitrary_event_causal_validity_retained": true,
+        "first_arbitrary_event_recombination_specific_proxy_rejected": true,
+        "hidden_contrast_treatment_selection_authorized": false,
+        "observer_only_pre_treatment_contrast_modifier_authorized": true,
+        "all_predeclared_sources_required_for_future_primary": true,
+        "no_exposure_source_delta_rule": 0.0,
+        "subjectvm_structural_neutralization_cut_scientifically_admitted": false,
+        "subjectvm_structural_neutralization_mechanical_preflight_admitted_next": true,
+        "runtime_change_authorized": false,
+        "new_scientific_execution_authorized": false,
+        "fresh_preregistration_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "PREFLIGHT_JOINT_REPRODUCTION_SUBJECTVM_STRUCTURAL_NEUTRALIZATION_CUT"
+      },
+      "artifacts": [
+        "docs/迭代/v0.502_joint_reproduction_contrast_exposure_estimand_identifiability_source-first审查.md",
+        "studies/heredity_joint_reproduction_contrast_exposure_estimand_review_v1/README.md",
+        "studies/heredity_joint_reproduction_contrast_exposure_estimand_review_v1/run_review.py",
+        "studies/heredity_joint_reproduction_contrast_exposure_estimand_review_v1/review.json",
+        "studies/heredity_joint_reproduction_contrast_exposure_estimand_review_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-SPATIAL-MIXING-MECHANISM-ADMISSION-REVIEW",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-RESULT",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-EXPRESSION-LEVERAGE-REVIEW"
+      ],
+      "claim_boundary": "Zero-Simulation estimand/source review only. It preserves first-arbitrary joint exposure as a causal full-transaction anchor, rejects hidden-contrast event selection, and localizes recombination-specific underidentification. J-SH0 is admitted only for a separate historical/nonfresh mechanical preflight; no fresh panel, effect claim, runtime/ecology change, Selection or V7 is qualified."
     }
   ]
 }
