@@ -14275,6 +14275,50 @@
         "EVID-SUBJECT-HEREDITY-CONTRAST-EXPOSURE-ESTIMAND-IDENTIFIABILITY-REVIEW"
       ],
       "claim_boundary": "Preregistration identity only: no fresh source has executed and no outcome has been assessed. It freezes source family, three-arm intervention, all-source structural-composition estimand, support/direction gates, execution budget, single-use runner and independent assessor. It does not qualify a structural effect, BODY recombination, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-RAW-EXECUTION",
+      "experiment_id": "EXECUTE_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL",
+      "evidence_class": "FORMAL_RAW_EXECUTION",
+      "status": "COMPLETE_RAW_32_OF_32_ASSESSMENT_NOT_RUN",
+      "source_doc": "docs/迭代/v0.505_joint_reproduction_three_arm_subjectvm_structural_composition_raw_execution.md",
+      "simulation_runs": 32,
+      "simulation_step_calls": 92893,
+      "formal": true,
+      "findings": {
+        "target_canonical_sha256": "6bb5a71dc4b93459e9dd8da21ad8fb791c486d991457a2f35102d6282fa37500",
+        "target_file_sha256": "9b8b74c7b54550a04c3d6e7791fa28c689a583232d5368ebd251af3c46758ff9",
+        "source_count": 32,
+        "completed_source_count": 32,
+        "partial_source_count": 0,
+        "requested_max_workers": 16,
+        "resolved_max_workers": 16,
+        "total_world_steps": 92893,
+        "maximum_total_world_steps": 131168,
+        "budget_respected": true,
+        "execution_file_sha256": "5a933582162cc050c71ee443e28dfbc699e5b3cf844c38816930c67bd870cdb1",
+        "raw_record_identity_manifest_sha256": "188b618298383afe3043b6b7ed4ca171c42a324d683c2baacc11008b6c526571",
+        "all_record_target_and_canonical_checksums_valid": true,
+        "nonempty_stderr_log_count": 0,
+        "scientific_assessment_performed": false,
+        "assessment_json_absent": true,
+        "artifact_manifest_absent": true,
+        "automatic_rerun_resume_overwrite": false,
+        "scientific_sign_read_for_execution_decision": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "ASSESS_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL"
+      },
+      "artifacts": [
+        "/home/unkloser/projects/SubjectEvolution-results/heredity_joint_reproduction_three_arm_structural_composition_v1/execution.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-PREREGISTRATION"
+      ],
+      "claim_boundary": "Mechanical formal execution evidence only. It establishes completeness, frozen identity and budget compliance but deliberately does not report exposure support, D_SG values/direction/median or effect qualification. Independent assessment remains separate; Selection/V7 remain unqualified.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_joint_reproduction_three_arm_structural_composition_v1",
+      "execution_file_sha256": "5a933582162cc050c71ee443e28dfbc699e5b3cf844c38816930c67bd870cdb1",
+      "raw_record_identity_manifest_sha256": "188b618298383afe3043b6b7ed4ca171c42a324d683c2baacc11008b6c526571"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL",
+  "active_experiment_id": "EXECUTE_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL",
   "next_experiment_ids": [
-    "EXECUTE_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL"
+    "ASSESS_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL"
   ],
   "experiments": [
     {
@@ -31125,12 +31125,12 @@
     {
       "id": "EXECUTE_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL",
       "type": "FORMAL_EXECUTION",
-      "status": "PENDING_SINGLE_USE_FRESH_THREE_ARM_STRUCTURAL_COMPOSITION_RAW_EXECUTION",
+      "status": "COMPLETE_SINGLE_USE_FRESH_THREE_ARM_RAW_32_OF_32_ASSESSMENT_NEXT_SELECTION_HOLD",
       "evidence_class": "FRESH_CAUSAL_PANEL_EXECUTION",
       "new_mechanism": false,
       "purpose": "Execute the frozen 413xxx I/J/J-SH0 target exactly once and write raw source records only; perform no scientific assessment in the runner.",
       "parent_experiment_id": "PREREGISTER_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL",
-      "source_doc": "docs/迭代/v0.504_joint_reproduction_three_arm_subjectvm_structural_composition_causal_panel预注册.md",
+      "source_doc": "docs/迭代/v0.505_joint_reproduction_three_arm_subjectvm_structural_composition_raw_execution.md",
       "stop_conditions": [
         "Use the exact committed target identity and result root; do not edit target/runner/assessor/source identities after prereg checkpoint.",
         "Run only seeds 413101..413132; no replacement, extension, run-until-exposure or hidden-contrast source/event selection.",
@@ -31154,13 +31154,68 @@
         "scientific_assessment_in_runner": false,
         "automatic_rerun_resume_overwrite": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "requested_max_workers": 16,
+        "resolved_max_workers": 16,
+        "completed_source_count": 32,
+        "expected_source_count": 32,
+        "partial_source_count": 0,
+        "total_world_steps": 92893,
+        "budget_respected": true,
+        "execution_file_sha256": "5a933582162cc050c71ee443e28dfbc699e5b3cf844c38816930c67bd870cdb1",
+        "raw_record_identity_manifest_sha256": "188b618298383afe3043b6b7ed4ca171c42a324d683c2baacc11008b6c526571",
+        "nonempty_stderr_log_count": 0,
+        "scientific_assessment_performed": false,
+        "assessment_file_absent": true,
+        "artifact_manifest_absent": true
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-PREREGISTRATION",
+        "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-RAW-EXECUTION"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Single-use frozen raw execution completed mechanically: 32/32 final sources, 0 partials, 0 nonempty stderr, 92,893/131,168 world steps, exact target/checksum validation, runner assessment=false. No D_SG sign/median/exposure-count inference was performed. Independent frozen assessor is the only next action; Selection/V7 HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "ASSESS_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL"
+      ]
+    },
+    {
+      "id": "ASSESS_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL",
+      "type": "FORMAL_ASSESSMENT",
+      "status": "PENDING_SINGLE_USE_INDEPENDENT_RAW_ONLY_ASSESSMENT",
+      "evidence_class": "FRESH_CAUSAL_PANEL_ASSESSMENT",
+      "new_mechanism": false,
+      "purpose": "Run the preregistered independent raw-only assessor exactly once over the completed 413xxx I/J/J-SH0 raw root; do not rerun or mutate sources.",
+      "parent_experiment_id": "EXECUTE_JOINT_REPRODUCTION_THREE_ARM_SUBJECTVM_STRUCTURAL_COMPOSITION_CAUSAL_PANEL",
+      "source_doc": "docs/迭代/v0.505_joint_reproduction_three_arm_subjectvm_structural_composition_raw_execution.md",
+      "stop_conditions": [
+        "Consume only the existing completed result root and exact frozen target; never rerun or mutate any seed source.",
+        "Require 32/32 records, zero partials, exact record/target identities and execution assessment=false before assessment.",
+        "Run studies/heredity_joint_reproduction_three_arm_structural_composition_v1/independent_assessment.py exactly once; assessment/artifact manifest must be absent before launch.",
+        "Apply exactly the frozen all-source D_SG, no-exposure-zero, support>=8, >=24/32 positive and median>0 rules; do not retune or censor on cut effectiveness/hidden contrast.",
+        "Assessment result is recorded in a separate commit; Selection/V7 are never auto-authorized."
+      ],
+      "protocol": {
+        "target_path": "studies/heredity_joint_reproduction_three_arm_structural_composition_v1/target.json",
+        "target_canonical_sha256": "6bb5a71dc4b93459e9dd8da21ad8fb791c486d991457a2f35102d6282fa37500",
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/heredity_joint_reproduction_three_arm_structural_composition_v1",
+        "required_source_count": 32,
+        "required_partial_count": 0,
+        "required_raw_world_steps_at_most": 131168,
+        "execution_file_sha256": "5a933582162cc050c71ee443e28dfbc699e5b3cf844c38816930c67bd870cdb1",
+        "raw_record_identity_manifest_sha256": "188b618298383afe3043b6b7ed4ca171c42a324d683c2baacc11008b6c526571",
+        "assessment_single_use": true,
+        "source_rerun_authorized": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-PREREGISTRATION"
+        "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-PREREGISTRATION",
+        "EVID-SUBJECT-HEREDITY-JOINT-THREE-ARM-STRUCTURAL-COMPOSITION-RAW-EXECUTION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending single-use fresh raw execution after preregistration is independently committed to canonical main.",
+      "result_summary": "Pending independent raw-only assessment; raw execution is complete but no scientific direction/qualification has been assessed.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
