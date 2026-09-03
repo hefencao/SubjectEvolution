@@ -68,14 +68,14 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "REVIEW_JOINT_REPRODUCTION_STRUCTURAL_CLASS_LOCAL_MIXING_AUTOCORRELATION_SOURCE_FIRST",
-    "status": "COMPLETE_CLONAL_PARENT_LOCAL_BIRTH_REGENERATES_STRUCTURAL_PATCHES_BEFORE_ORDINARY_DISPERSAL_MIXING_OWNER_ADMISSION_NEXT_SELECTION_HOLD",
-    "purpose": "Own the zero-step structural-class local-mixing/autocorrelation attribution and route the reproduction-before-dispersal bottleneck to generic role-neutral mixing owner admission.",
-    "next_p0": "REVIEW_ROLE_NEUTRAL_STRUCTURAL_MIXING_OWNER_ADMISSION_SOURCE_FIRST"
+    "id": "REVIEW_ROLE_NEUTRAL_STRUCTURAL_MIXING_OWNER_ADMISSION_SOURCE_FIRST",
+    "status": "COMPLETE_INHERITED_ENERGY_COSTED_ISOTROPIC_NATAL_DISPERSAL_MECHANICAL_PREFLIGHT_ADMITTED_NOT_IMPLEMENTED_SELECTION_HOLD",
+    "purpose": "Own the role-neutral structural mixing mechanism admission review and route only the generic inherited energy-costed isotropic natal-dispersal candidate to study-local mechanical preflight.",
+    "next_p0": "PREFLIGHT_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER"
   },
-  "active_experiment_id": "REVIEW_JOINT_REPRODUCTION_STRUCTURAL_CLASS_LOCAL_MIXING_AUTOCORRELATION_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_ROLE_NEUTRAL_STRUCTURAL_MIXING_OWNER_ADMISSION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_ROLE_NEUTRAL_STRUCTURAL_MIXING_OWNER_ADMISSION_SOURCE_FIRST"
+    "PREFLIGHT_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER"
   ],
   "active_iteration_source": "docs/迭代/v0.504_joint_reproduction_three_arm_subjectvm_structural_composition_causal_panel预注册.md",
   "hard_blocks": [

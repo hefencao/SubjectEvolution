@@ -5400,6 +5400,18 @@
         "EVID-SUBJECT-HEREDITY-STRUCTURAL-CLASS-LOCAL-MIXING-AUTOCORRELATION-REVIEW"
       ],
       "next_p0": "REVIEW_ROLE_NEUTRAL_STRUCTURAL_MIXING_OWNER_ADMISSION_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-ROLE-NEUTRAL-STRUCTURAL-MIXING-OWNER-ADMISSION",
+      "experiment_id": "REVIEW_ROLE_NEUTRAL_STRUCTURAL_MIXING_OWNER_ADMISSION_SOURCE_FIRST",
+      "status": "ADMIT_ONLY_STUDY_LOCAL_NATAL_DISPERSAL_MECHANICAL_PREFLIGHT",
+      "source_doc": "docs/迭代/v0.509_role_neutral_structural_mixing_owner_admission_source-first审查.md",
+      "decision": "Accept a single generic mechanism candidate for mechanical preflight only: default-off append-only inherited isotropic natal dispersal with displacement-linked newborn energy cost. Reject result-tuned fixed jitter and adult speed expansion as first remedies; hold maturity and active mate search as distinct owners. Require caller-order-neutral two-parent inheritance, child-local stateless RNG, explicit boundary semantics and a frozen birth-time mutation/placement ordering before any shared-runtime engineering. Selection/V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-STRUCTURAL-CLASS-LOCAL-MIXING-AUTOCORRELATION-REVIEW",
+        "EVID-SUBJECT-HEREDITY-ROLE-NEUTRAL-STRUCTURAL-MIXING-OWNER-ADMISSION-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER"
     }
   ]
 }

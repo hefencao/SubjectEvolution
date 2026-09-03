@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_JOINT_REPRODUCTION_STRUCTURAL_CLASS_LOCAL_MIXING_AUTOCORRELATION_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_ROLE_NEUTRAL_STRUCTURAL_MIXING_OWNER_ADMISSION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_ROLE_NEUTRAL_STRUCTURAL_MIXING_OWNER_ADMISSION_SOURCE_FIRST"
+    "PREFLIGHT_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER"
   ],
   "experiments": [
     {
@@ -31361,12 +31361,12 @@
     {
       "id": "REVIEW_ROLE_NEUTRAL_STRUCTURAL_MIXING_OWNER_ADMISSION_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ROLE_NEUTRAL_STRUCTURAL_MIXING_OWNER_ADMISSION_REVIEW",
+      "status": "COMPLETE_INHERITED_ENERGY_COSTED_ISOTROPIC_NATAL_DISPERSAL_MECHANICAL_PREFLIGHT_ADMITTED_NOT_IMPLEMENTED_SELECTION_HOLD",
       "evidence_class": "MECHANISM_ADMISSION_SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Compare the minimum generic role-neutral owners that could reduce reproduction-before-dispersal structural assortment—physically costed/evolvable offspring dispersal versus the existing adult locomotion capability envelope—before implementing, parameter-tuning or running fresh science.",
       "parent_experiment_id": "REVIEW_JOINT_REPRODUCTION_STRUCTURAL_CLASS_LOCAL_MIXING_AUTOCORRELATION_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.508_joint_reproduction_structural_class_local_mixing_autocorrelation_source-first审查.md",
+      "source_doc": "docs/迭代/v0.509_role_neutral_structural_mixing_owner_admission_source-first审查.md",
       "stop_conditions": [
         "Source-first only: no fresh Simulation panel and no modification of consumed 413xxx formal target/result.",
         "Do not treat hidden structural class, genotype distance, lineage, ancestry, fitness or assessor outcome as a dispersal or mate-search control input.",
@@ -31378,21 +31378,77 @@
       "protocol": {
         "simulation_runs": 0,
         "simulation_step_calls": 0,
-        "source_first": true,
-        "mechanism_implementation_authorized": false,
-        "candidate_owner_a": "physically-costed evolvable offspring dispersal / natal placement capability",
-        "candidate_owner_b": "existing adult locomotion capability envelope / cost semantics",
-        "active_mate_search_deferred": true,
+        "formal_source_reruns": 0,
+        "shared_runtime_changes": 0,
+        "parameter_changes": 0,
+        "review_path": "studies/heredity_role_neutral_structural_mixing_owner_admission_v1/review.json",
+        "review_canonical_sha256": "a48e89684470a4513100bd6449c9fa388e6c87767c2f5320ad83c4a5d6a61598",
+        "review_file_sha256": "d2d70784ca4cd5baa46aaaa27a0cadc47c04e6a1c06766e1e7b599d3ea9fb2b9",
+        "admitted_candidate_schema": "inherited-energy-costed-isotropic-natal-dispersal-v1",
+        "admission_level": "MECHANICAL_PREFLIGHT_ONLY",
+        "default_off_required": true,
+        "append_only_gene_required": true,
+        "isotropic_child_local_rng_required": true,
+        "physical_energy_cost_required": true,
+        "two_parent_generic_fixed_locus_recombination_required": true,
         "hidden_genetic_selector_authorized": false,
+        "shared_runtime_implementation_authorized": false,
+        "fresh_scientific_panel_authorized": false,
         "fixed_parameter_rescue_authorized": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-HEREDITY-STRUCTURAL-CLASS-LOCAL-MIXING-AUTOCORRELATION-REVIEW"
+        "EVID-SUBJECT-HEREDITY-STRUCTURAL-CLASS-LOCAL-MIXING-AUTOCORRELATION-REVIEW",
+        "EVID-SUBJECT-HEREDITY-ROLE-NEUTRAL-STRUCTURAL-MIXING-OWNER-ADMISSION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first owner comparison after v0.508 identifies reproduction-before-dispersal structural patch regeneration.",
+      "result_summary": "Zero-step owner admission review accepts only a study-local mechanical preflight of a default-off append-only inherited isotropic natal-dispersal life-history trait with explicit displacement-linked newborn energy cost. Fixed jitter, adult speed expansion and active mate search are not admitted. Birth-time mutation/placement ordering must be resolved mechanically before implementation. No shared-runtime change, fresh science, Selection or V7.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_STUDY_LOCAL_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_PREFLIGHT",
+      "evidence_class": "STUDY_LOCAL_MECHANISM_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically validate a study-local prototype for a default-off append-only inherited isotropic natal-dispersal trait, including generic two-parent inheritance, displacement-linked energy cost, child-local RNG, boundary semantics and explicit birth-time mutation ordering, without changing shared runtime.",
+      "parent_experiment_id": "REVIEW_ROLE_NEUTRAL_STRUCTURAL_MIXING_OWNER_ADMISSION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.509_role_neutral_structural_mixing_owner_admission_source-first审查.md",
+      "stop_conditions": [
+        "Use study-local pure mechanics only; do not modify shared runtime/config or execute fresh scientific worlds.",
+        "Disabled mode must preserve existing genome size/offsets and historical parent+Gaussian(0,0.35) placement identity; do not consume a new runtime RNG stream when disabled.",
+        "Enabled prototype must use one append-only life-history locus, caller-order-neutral generic two-parent inheritance and child-local isotropic RNG with no hidden class/genotype-distance/lineage/fitness input.",
+        "Dispersal distance must incur a nonzero monotonic physical energy debit; no free all-positive dispersal.",
+        "Explicitly resolve and test whether birth placement reads the pre-mutation transmitted allele or whether mutation planning is moved before placement; no silent timing ambiguity or RNG drift.",
+        "Mechanical pass may route only to a separate engineering implementation review/unit; it does not authorize fresh science, Selection or V7."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "fresh_scientific_step_calls": 0,
+        "formal_source_reruns": 0,
+        "shared_runtime_change": false,
+        "runtime_change_authorized": false,
+        "study_local_prototype_only": true,
+        "candidate_schema": "inherited-energy-costed-isotropic-natal-dispersal-v1",
+        "default_off_exactness_required": true,
+        "append_only_locus_required": true,
+        "caller_order_neutral_two_parent_required": true,
+        "child_local_isotropic_rng_required": true,
+        "displacement_linked_energy_cost_required": true,
+        "birth_time_mutation_ordering_must_be_frozen": true,
+        "fresh_scientific_execution_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-ROLE-NEUTRAL-STRUCTURAL-MIXING-OWNER-ADMISSION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending study-local mechanical preflight; no runtime implementation or scientific execution authorized.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

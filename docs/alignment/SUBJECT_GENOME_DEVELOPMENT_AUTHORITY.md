@@ -345,6 +345,16 @@ Historical/nonfresh mechanical preflight 已证明：在 production joint transa
 
 如果 reproduction-before-dispersal 成立，不能把问题简化为“move rate不够”后直接调速度，也不能结果后固定增大 newborn jitter、pairing radius、density 或 mutation。新的 mixing owner若有必要，必须 role-neutral、physical-costed，并且其强度/方向若可演化应由普通遗传/Subject Graph 路径获得；hidden structural class、lineage、genotype distance、fitness 或 assessor outcome不得控制 dispersal。offspring dispersal、adult locomotion capability envelope 与 subject-directed mate search 仍是不同 owner：前两者属于 lifecycle/embodiment mixing，后者属于 cognition/action search，必须分开 admission。
 
+### 10.16 natal dispersal 若进入遗传必须是独立、付费、可演化的 life-history owner
+
+当 evidence 指向 reproduction-before-dispersal 时，不能把 historical newborn placement noise直接调大，也不能把 adult locomotion envelope当作 heredity-specific rescue。若未来引入 natal dispersal，长期架构要求它拥有独立的 lifecycle 语义：**default-off、role-neutral、physical-costed、evolvable，并与 adult behavior owner分开。**
+
+首选遗传表示应遵守项目现有 append-only extension 原则：disabled时 genome shape与所有既有 offsets exact；enabled时在现有 genome 尾部增加独立 life-history locus，而不是复用已经承载 movement/resource/reproduction/sensing语义的 morphology locus。two-parent birth必须让该 locus经过同一 generic caller-order-neutral fixed-locus recombination，不能由 compatibility carrier、lineage或hidden structural class决定。
+
+dispersal direction只能来自 child-local / event-local stateless physical randomness或未来另行准入的可观察主体控制，不得朝“不同 branch”定向。distance若可遗传，必须有随 displacement 增长的明确 energy/material/time代价；cross-class contact本身不是 reward。birth-time mutation与placement的先后关系也属于语义合同，必须在mechanical preflight中显式冻结，不允许因实现方便形成隐含一代lag或RNG漂移。
+
+该 owner 即使机械准入，也只代表一般 dispersal capability；它是否值得进入 production、是否改善或损害 survival/resource/social/heredity，必须由后续独立 engineering + preregistered ecology evidence决定。active mate search、maturity、adult locomotion envelope仍是不同 owner，不能并入 natal dispersal。
+
 ## 11. 当前治理状态
 
 - Genome / developmental ownership：整体长期架构仍为 **ARCHITECTURE HYPOTHESIS / PARTIALLY IMPLEMENTED**；same-config fixed-locus two-parent recombination、sparse mixed-parent Birth ABI、即时 parentage/bounded ancestry 与 default-off one-slot/two-acting-parent joint transaction owner均已完成 shared-runtime substrate。full-transaction 与 SubjectVM structural-composition intervention owner已经分离；当前开放问题收敛为已有 global structural diversity 为什么很少进入 local reproductive access，以及 existing paid movement / birth placement / reproduction timing 对 structural spatial autocorrelation 的实际控制。canonical production仍为 independent single-parent；active search、mutual targeted reproduction、mutation/locality/density/donor/preference/latent ownership仍各自独立，必须先 source-first admission；

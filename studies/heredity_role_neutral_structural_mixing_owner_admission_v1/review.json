@@ -1,0 +1,117 @@
+{
+  "schema": "subjectevolution-role-neutral-structural-mixing-owner-admission-v1",
+  "classification": "INHERITED_ENERGY_COSTED_ISOTROPIC_NATAL_DISPERSAL_ADMITTED_FOR_MECHANICAL_PREFLIGHT_ADULT_SPEED_EXPANSION_AND_ACTIVE_SEARCH_NOT_ADMITTED",
+  "execution_boundary": {
+    "simulation_runs": 0,
+    "simulation_step_calls": 0,
+    "formal_source_reruns": 0,
+    "shared_runtime_changes": 0,
+    "parameter_changes": 0,
+    "selection_qualification": false,
+    "V7_authorized": false
+  },
+  "upstream_evidence": {
+    "v0_508_report_canonical_sha256": "d7e09aa48ea87710001e31c87a42eebc3237c9030e569603256773de1729bc53",
+    "v0_508_report_file_sha256": "83faaadfc016aeff6de98d46a9fa055504acaed521c773402b1192db9aa915b8",
+    "local_same_class_fraction_median": 0.9354166666666667,
+    "random_label_same_class_expectation_median": 0.048131080389144903,
+    "acting_parent_nearest_different_class_cell_distance_median": 5.0,
+    "movement_action_fraction_median": 0.42977288243703843,
+    "descendant_descendant_same_class_fraction": 0.9678638941398866,
+    "current_reproduction_eligible_descendant_age_min": 21.0
+  },
+  "source_contract": [
+    {
+      "path": "src/se/runtime/state.py",
+      "sha256": "d1b9ebeabef221d980f7f32ecd6539db7fb073f8d20430494eed9cdf7694c190"
+    },
+    {
+      "path": "src/se/runtime/sim.py",
+      "sha256": "f5e9ddba4707d84a76df6b5adcf4e21bbc107c0d11cf63a260b29a03a0068b56"
+    },
+    {
+      "path": "src/se/runtime/embodied.py",
+      "sha256": "6bb455934d9577b2a0c74b98dacff11e6e64deb7b7c51ae26bbeef825792e3da"
+    },
+    {
+      "path": "src/se/policy.py",
+      "sha256": "42e73bb3dac8117e56158ef82534cd66e42c279c33137298413eeced0cd157c9"
+    },
+    {
+      "path": "src/se/cfg.py",
+      "sha256": "3a876a4492365e5241a445ea88e0e88d3d40ec31a388160d26b2a33bed8daabd"
+    },
+    {
+      "path": "src/se/evolution/recombination.py",
+      "sha256": "4f532a212a2c8218536497bfe478f63400e46982dd90e01cb14e854012ba444c"
+    },
+    {
+      "path": "src/se/intents.py",
+      "sha256": "8db61890cac3f04c37b835cb79569d7a3480a54c416aca398461929121dbfdfc"
+    },
+    {
+      "path": "src/se/env/niches.py",
+      "sha256": "05f1571fb8cae0f4b7176c03da7c90952ac0bb9129f9afac62d56c3458bee12f"
+    },
+    {
+      "path": "src/se/env/object_custody.py",
+      "sha256": "677de32122eb00decfa85163275c575e952df693b8433c3e5233062000ae22c9"
+    }
+  ],
+  "owner_comparison": [
+    {
+      "candidate": "fixed_newborn_jitter_increase",
+      "decision": "REJECT_RESULT_TUNED_PARAMETER_RESCUE",
+      "reason": "Existing sigma=0.35 is a fixed placement compatibility noise. Increasing it after the null would hard-code more mixing, has no evolvable owner/cost trade-off, and changes newborn ecology globally."
+    },
+    {
+      "candidate": "adult_locomotion_envelope_expansion",
+      "decision": "REJECT_AS_FIRST_MIXING_OWNER",
+      "reason": "Adult locomotion already exists. Gene5 changes base displacement but the baseline movement debit is fixed per moved tick; widening the gene5 range would magnify an incompletely cost-coupled speed advantage and alter resource search, flee/social contact and object agility across the whole ecology."
+    },
+    {
+      "candidate": "reproduction_maturity_delay",
+      "decision": "HOLD_DISTINCT_LIFE_HISTORY_OWNER",
+      "reason": "A maturity trait changes generation timing and may give existing locomotion more time, but it is not itself spatial transport. It should not be introduced merely to force decorrelation."
+    },
+    {
+      "candidate": "active_mate_search_or_mutual_target",
+      "decision": "HOLD_MORE_COMPLEX_COGNITION_ACTION_OWNER",
+      "reason": "It requires observable discovery, target retention, trajectories, time/energy cost and failure semantics. It is unnecessary to establish a simpler role-neutral lifecycle mixing capability and may never read hidden genetic distance."
+    },
+    {
+      "candidate": "inherited_energy_costed_isotropic_natal_dispersal",
+      "decision": "ADMIT_MECHANICAL_PREFLIGHT_ONLY",
+      "reason": "Natal placement is a lifecycle phase distinct from adult locomotion and directly owns parent-child spatial correlation. A default-off append-only inherited trait can be role-neutral, isotropic, physically costly and selectable without knowing structural class or desired mates."
+    }
+  ],
+  "admitted_preflight_contract": {
+    "schema_default": "disabled",
+    "candidate_schema_name": "inherited-energy-costed-isotropic-natal-dispersal-v1",
+    "genome_ownership": "one append-only life-history scalar locus after all current optional genome blocks when enabled; zero loci when disabled so archived offsets remain exact",
+    "two_parent_ownership": "generic fixed-locus entity recombination must compose the appended scalar with the same caller-order-neutral parent-origin rule; no compatibility-carrier bias",
+    "birth_expression_timing": "preflight must explicitly choose and test whether birth placement reads the already-composed inherited allele before same-birth mutation or safely factors mutation planning before placement; no silent timing ambiguity",
+    "direction_owner": "stateless isotropic RNG keyed only by ordinary run/tick/child stable identity and a dedicated namespace; no entity/class/lineage/fitness target",
+    "distance_owner": "bounded inherited phenotype mapped to a versioned physical distance envelope; exact numeric science levels remain unfrozen until a later preregistration",
+    "physical_cost": "nonzero dispersal energy debit must be tied monotonically to requested/realized displacement and settled from offspring endowment (or an explicitly conserved equivalent); high distance cannot be a free all-positive trait",
+    "disabled_exactness": "disabled schema must preserve current parent+Gaussian(0,0.35) placement, genotype size, RNG identities and all archived config behavior byte-exact",
+    "boundary_semantics": "periodic wrap and nonperiodic boundary/clipping effort/cost semantics must be explicit and deterministic",
+    "parallelism": "no global mutable sampler; stable child-local random identity must make batch order/worker count irrelevant",
+    "checkpointing": "no dynamic hidden state is required beyond ordinary genotype/position/energy; enabled config/genotype shape must roundtrip through existing checkpoint identity validation",
+    "observability": "report requested displacement, realized displacement and energy debit as role-neutral mechanics; never report/use hidden class as runtime control",
+    "ecological_scope": "future science must measure survival/resource/contact/group side effects, not only heredity contrast; the mechanism is not qualified by increasing cross-class mating alone",
+    "shared_runtime_implementation_authorized": false,
+    "fresh_scientific_panel_authorized": false
+  },
+  "rejected_shortcuts": [
+    "hidden structural/genotype-distance/lineage/ancestry/fitness selector",
+    "free pairing-radius expansion",
+    "fixed population/density rescue",
+    "structural mutation increase as mixing substitute",
+    "generic fixed random-walk action",
+    "unpriced adult speed-range increase"
+  ],
+  "next_component": "PREFLIGHT_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER",
+  "claim_boundary": "This review admits only a study-local mechanical preflight of a generic inherited energy-costed isotropic natal-dispersal owner. It does not implement the mechanism, choose a science effect size/distance parameter, prove ecological benefit, rerun 413xxx, or qualify Selection/V7.",
+  "review_canonical_sha256": "a48e89684470a4513100bd6449c9fa388e6c87767c2f5320ad83c4a5d6a61598"
+}

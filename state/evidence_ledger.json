@@ -14472,6 +14472,47 @@
         "EVID-SUBJECT-HEREDITY-JOINT-STRUCTURAL-COMPOSITION-NULL-ATTRIBUTION"
       ],
       "claim_boundary": "Zero-step observer attribution only: exact structural cloning plus parent-local placement regenerates local class assortment faster than ordinary locomotion decorrelates it on part of the reproduction timescale. It does not prove a particular dispersal mechanism is beneficial, authorize parameter tuning/mate selection, or qualify Selection/V7."
+    },
+    {
+      "id": "EVID-SUBJECT-HEREDITY-ROLE-NEUTRAL-STRUCTURAL-MIXING-OWNER-ADMISSION-REVIEW",
+      "experiment_id": "REVIEW_ROLE_NEUTRAL_STRUCTURAL_MIXING_OWNER_ADMISSION_SOURCE_FIRST",
+      "evidence_class": "MECHANISM_ADMISSION_SOURCE_FIRST_REVIEW",
+      "status": "INHERITED_ENERGY_COSTED_ISOTROPIC_NATAL_DISPERSAL_MECHANICAL_PREFLIGHT_ADMITTED_ONLY",
+      "source_doc": "docs/迭代/v0.509_role_neutral_structural_mixing_owner_admission_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "a48e89684470a4513100bd6449c9fa388e6c87767c2f5320ad83c4a5d6a61598",
+        "review_file_sha256": "d2d70784ca4cd5baa46aaaa27a0cadc47c04e6a1c06766e1e7b599d3ea9fb2b9",
+        "admitted_candidate": "inherited-energy-costed-isotropic-natal-dispersal-v1",
+        "admission_level": "MECHANICAL_PREFLIGHT_ONLY",
+        "adult_locomotion_envelope_expansion_admitted": false,
+        "fixed_newborn_jitter_increase_admitted": false,
+        "maturity_delay_admitted_as_mixing_owner": false,
+        "active_mate_search_admitted": false,
+        "append_only_gene_required": true,
+        "physical_energy_cost_required": true,
+        "isotropic_role_neutral_rng_required": true,
+        "generic_two_parent_recombination_required": true,
+        "birth_time_mutation_ordering_unresolved_requires_preflight": true,
+        "shared_runtime_implementation_authorized": false,
+        "fresh_scientific_execution_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "PREFLIGHT_INHERITED_ENERGY_COSTED_NATAL_DISPERSAL_OWNER"
+      },
+      "artifacts": [
+        "docs/迭代/v0.509_role_neutral_structural_mixing_owner_admission_source-first审查.md",
+        "studies/heredity_role_neutral_structural_mixing_owner_admission_v1/README.md",
+        "studies/heredity_role_neutral_structural_mixing_owner_admission_v1/review.py",
+        "studies/heredity_role_neutral_structural_mixing_owner_admission_v1/review.json",
+        "studies/heredity_role_neutral_structural_mixing_owner_admission_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-STRUCTURAL-CLASS-LOCAL-MIXING-AUTOCORRELATION-REVIEW"
+      ],
+      "claim_boundary": "Mechanism admission review only. It admits a study-local mechanical preflight for a generic inherited, isotropic, energy-costed natal dispersal owner. It does not implement shared runtime, choose a science distance, prove benefit, authorize parameter rescue/hidden mate selection, or qualify Selection/V7."
     }
   ]
 }
