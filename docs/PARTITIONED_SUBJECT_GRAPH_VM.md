@@ -334,6 +334,7 @@ VM 自身不得把 assessment、source-count、result label 或 observer utility
 - 外部只读诊断研究。
 - default-off 的逐 activation ordered cognition operation carrier、Shared Recall consumer adapter 与 fixed-budget all-active-row scheduler；
 - default-off bounded entity/relation working-set owner、masked partner identity/energy ingress、structural sidecar、exact-one graph reference binding 与 lifecycle/checkpoint route；
+- default-off current-observed entity-targeted `MOVE_SOCIAL` mediation：只消费 ordinary policy/graph candidate route 已选 stable target；target 必须 exact-match 本 tick detected partner 与 live world identity，invalid/self/dead/remapped/not-current → `INVALID_TARGET` 且不 fallback。valid target只提供 direct/minimum-image bearing，co-located仍是 paid attempt；ordinary movement cost继续唯一结算，v1 与 SUBJ-OM1互斥。该 substrate 已通过0.279.0 bounded FULL，但不拥有 target preference、mate semantics、nonlocal tracking、contact/reproduction/fitness或Selection结论；
 
 尚未授权或尚未作为通用能力实现：
 

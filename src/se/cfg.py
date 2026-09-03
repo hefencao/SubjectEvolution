@@ -883,6 +883,9 @@ class PolicyConfig:
     # SUBJ-OM1: inherited, value-free mediation of an already selected
     # locomotor action's direction by ENV-D local object observations.
     subject_object_movement_mediation_schema: str = "disabled"
+    # Generic Subject-Graph entity-address -> bearing mediation for an already
+    # sampled MOVE_SOCIAL. Stable identity is actionable only while currently detected.
+    subject_entity_targeted_movement_mediation_schema: str = "disabled"
     # SUBJ-OA1: subject-owned actuator bridge from the already-selected
     # canonical Action to low-semantic ENV-E3A custody transitions.  The map
     # is a frozen actuator wiring, not a value/reward table.
@@ -2773,6 +2776,18 @@ def validate_config(cfg: SimulationConfig) -> None:
         raise ValueError(
             "policy.subject_object_movement_mediation_schema must be disabled or "
             "inherited-linear-object-bearing-direction-v1"
+        )
+    entity_targeted_movement_schema = cfg.policy.subject_entity_targeted_movement_mediation_schema
+    if entity_targeted_movement_schema not in {
+        "disabled", "current-observed-entity-targeted-move-social-v1"
+    }:
+        raise ValueError(
+            "policy.subject_entity_targeted_movement_mediation_schema must be disabled or "
+            "current-observed-entity-targeted-move-social-v1"
+        )
+    if entity_targeted_movement_schema != "disabled" and movement_mediation_schema != "disabled":
+        raise ValueError(
+            "entity-targeted and subject-object movement mediation are mutually exclusive in v1"
         )
     if movement_mediation_schema != "disabled":
         if cfg.environment.environment_object_observation_schema != "partial-object-field-observation-v1":

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION",
+  "active_experiment_id": "ENGINEER_DEFAULT_OFF_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION",
   "next_experiment_ids": [
-    "ENGINEER_DEFAULT_OFF_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION"
+    "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -32674,12 +32674,12 @@
     {
       "id": "ENGINEER_DEFAULT_OFF_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION",
       "type": "ENGINEERING",
-      "status": "PENDING_DEFAULT_OFF_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION",
+      "status": "COMPLETE_DEFAULT_OFF_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_FULL_VALIDATED",
       "evidence_class": "ENGINEERING_COMPONENT",
       "new_mechanism": true,
       "purpose": "Implement the preflight-qualified default-off generic current-observed stable-entity-target movement mediation for already-sampled parameterized MOVE_SOCIAL, without changing target selection, sensing locality, ordinary movement cost ownership or scientific gates.",
       "parent_experiment_id": "PREFLIGHT_SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION",
-      "source_doc": "docs/迭代/v0.523_current-observed_entity_targeted_move_social_mechanical_preflight.md",
+      "source_doc": "docs/迭代/v0.524_current-observed_entity_targeted_move_social工程实现.md",
       "stop_conditions": [
         "Implement only the preflight-qualified current-observed parameterized MOVE_SOCIAL route; no mate/genotype/lineage/fitness semantics or nonlocal tracking.",
         "Default/disabled config must preserve historical behavior and config identity except the versioned optional field default.",
@@ -32716,13 +32716,99 @@
         "new_persistent_state_expected": false,
         "gpu_host_transfer_expansion_expected": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "baseline_commit": "8a07e3b042be4a95005a34839f6ac3c48cb2ab44",
+        "scientific_simulation_runs": 0,
+        "scientific_simulation_step_calls": 0,
+        "implementation_paths": [
+          "src/se/cfg.py",
+          "src/se/config_identity.py",
+          "src/se/runtime/entity_targeted_movement.py",
+          "src/se/runtime/sim.py",
+          "src/se/runtime/state.py",
+          "src/se/runtime/reporting.py",
+          "src/se/__init__.py",
+          "pyproject.toml",
+          "tests/test_entity_targeted_movement.py"
+        ],
+        "canonical_action": "MOVE_SOCIAL",
+        "candidate_route_required": true,
+        "nonzero_stable_target_required": true,
+        "current_detected_partner_exact_identity_required": true,
+        "live_materialized_world_identity_required": true,
+        "invalid_target_failure_reason": "INVALID_TARGET",
+        "group_or_alternate_target_fallback": false,
+        "retained_id_position_tracking": false,
+        "periodic_geometry": "minimum-image-delta-v1",
+        "colocated_target": "successful-zero-translation-paid-movement-attempt",
+        "ordinary_movement_cost_owner_unchanged": true,
+        "subject_object_movement_coenable": "REJECT_CONFIG_MUTUALLY_EXCLUSIVE_V1",
+        "action_resolution_snapshot_changed": false,
+        "separate_gpu_algorithm_added": false,
+        "global_all_pairs_added": false,
+        "checkpoint_schema_changed": false,
+        "new_persistent_state": false,
+        "gpu_host_transfer_expansion": false,
+        "legacy_mvp_small_checkpoint_config_sha256": "48b69bdc4969cda87359ca1f49d4127ddf5467c4b3b7a66047bb72c1984e922b",
+        "genome_width_changed": false,
+        "focused_runtime_tests_passed": 40,
+        "focused_runtime_tests_failed": 0,
+        "compileall_passed": true,
+        "runtime_smoke_step_present": true,
+        "full_validation_status": "COMPLETE_PASSED",
+        "implementation_complete": true,
+        "full_validation_report": "/home/unkloser/projects/SubjectEvolution-results/validation/v0.524_entity_targeted_movement_full.json",
+        "full_validation_source_tree_sha256": "81e7379d33491c4ddb4b0bf03dfe1995f7fd32d9205d583447601a29f3339e4c",
+        "full_validation_core_test_file_count": 291,
+        "full_validation_planned_batch_count": 63,
+        "full_validation_completed_batch_count": 63,
+        "full_validation_shard_count": 5,
+        "full_validation_nonzero_batch_count": 0,
+        "full_validation_timeout_count": 0,
+        "full_validation_report_sha256": "170304049fce90723ec4204f094c7077e69b45c81a198413909f8726fbacddc8",
+        "next_p0": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-PREFLIGHT",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ENGINEERING"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Default-off current-observed entity-targeted MOVE_SOCIAL is accepted at engineering epoch 0.279.0. It only mediates already-sampled candidate-route MOVE_SOCIAL with an exact current-detected/live stable target; invalid targets fail INVALID_TARGET with no alternate/group fallback, valid targets use direct/minimum-image bearing, co-located attempts remain paid, ordinary movement cost stays authoritative, and v1 remains mutually exclusive with SUBJ-OM1. Bounded FULL passed 291 core files / 63 batches / 5 shards / 0 failure or timeout on fingerprint 81e7379d...9e4c. Contact/reproduction/fitness effects, mate search, Selection and V7 remain unqualified.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
+      "type": "REVIEW",
+      "status": "PENDING_ZERO_SIMULATION_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Define a non-oracular scientific activation/observer estimand for the accepted default-off current-observed entity-targeted MOVE_SOCIAL substrate before any fresh panel: separate contact persistence, heterotypic contact, reproduction candidacy and cross-structural joint realization without changing movement/reproduction parameters.",
+      "parent_experiment_id": "ENGINEER_DEFAULT_OFF_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION",
+      "source_doc": "docs/迭代/v0.524_current-observed_entity_targeted_move_social工程实现.md",
+      "stop_conditions": [
+        "Zero Simulation/world steps; source-first only.",
+        "Do not use hidden structure/genotype/lineage/fitness or known heterotypic/mate correctness as target selection or activation input.",
+        "Do not change movement distance/cost, sensing radius, density, population, mutation, natal dispersal, joint-reproduction economics or effect gates.",
+        "Separate discovery/current detection, contact persistence, heterotypic local contact, reproduction eligibility/proposal/accepted intent and joint/cross-structural realization; instrumentation gaps remain unresolved rather than inferred away.",
+        "Do not authorize a fresh panel until a prospective activation, control/cut and observer contract is independently frozen.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "shared_runtime_change": false,
+        "scientific_execution_authorized": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-PREFLIGHT"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ENGINEERING"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending shared-runtime engineering only. Mechanical preflight qualified the contract; no implementation or scientific effect exists yet.",
+      "result_summary": "Pending zero-Simulation activation/estimand review after engineering acceptance; no scientific effect claim or fresh execution is authorized.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

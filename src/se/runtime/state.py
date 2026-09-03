@@ -233,6 +233,10 @@ class StepStats:
     signal_detection_rate: float = 0.0
     partner_detection_rate: float = 0.0
     move_social_fraction: float = 0.0
+    entity_targeted_move_social_requested: int = 0
+    entity_targeted_move_social_applied: int = 0
+    entity_targeted_move_social_invalid_target: int = 0
+    entity_targeted_move_social_colocated: int = 0
     heuristic_guidance_actions: int = 0
     direct_messages: int = 0
     environment_seconds: float = 0.0

@@ -76,6 +76,11 @@ def strip_inactive_signal_target_selection(payload: dict[str, Any]) -> dict[str,
         policy.pop("subject_object_movement_mediation_schema", None)
     if (
         isinstance(policy, dict)
+        and policy.get("subject_entity_targeted_movement_mediation_schema", "disabled") == "disabled"
+    ):
+        policy.pop("subject_entity_targeted_movement_mediation_schema", None)
+    if (
+        isinstance(policy, dict)
         and policy.get("subject_object_custody_action_schema", "disabled") == "disabled"
         and tuple(policy.get("subject_object_custody_action_map", (0, 0, 0, 0, 0, 0, 0, 0)))
         == (0, 0, 0, 0, 0, 0, 0, 0)
@@ -680,6 +685,11 @@ def strip_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
         and policy.get("subject_object_movement_mediation_schema", "disabled") == "disabled"
     ):
         policy.pop("subject_object_movement_mediation_schema", None)
+    if (
+        isinstance(policy, dict)
+        and policy.get("subject_entity_targeted_movement_mediation_schema", "disabled") == "disabled"
+    ):
+        policy.pop("subject_entity_targeted_movement_mediation_schema", None)
     if (
         isinstance(policy, dict)
         and policy.get("subject_object_custody_action_schema", "disabled") == "disabled"

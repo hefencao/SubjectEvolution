@@ -5580,6 +5580,18 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-PREFLIGHT"
       ],
       "next_p0": "ENGINEER_DEFAULT_OFF_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION"
+    },
+    {
+      "id": "DEC-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ENGINEERING",
+      "experiment_id": "ENGINEER_DEFAULT_OFF_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_MEDIATION",
+      "status": "ACCEPT_DEFAULT_OFF_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_FULL_VALIDATED_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.524_current-observed_entity_targeted_move_social工程实现.md",
+      "decision": "Accept the default-off generic current-observed entity-targeted MOVE_SOCIAL substrate after impact-required bounded FULL. Preserve ordinary Action/target selection, current-detection-only identity, INVALID_TARGET no-fallback semantics, direct/minimum-image bearing, ordinary movement cost, SUBJ-OM1 mutual exclusion, common-host CPU/GPU behavior and no persistent/checkpoint/GPS expansion. Do not interpret engineering acceptance as heterotypic-contact, reproduction, fitness, mate-search, Selection or V7 evidence.",
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-PREFLIGHT",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ENGINEERING"
+      ],
+      "next_p0": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_SCIENTIFIC_ACTIVATION_ESTIMAND_SOURCE_FIRST"
     }
   ]
 }

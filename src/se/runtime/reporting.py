@@ -1196,6 +1196,21 @@ class SimulationReportingMixin:
                     if ParametricPolicy.subject_object_movement_enabled(self.cfg)
                     else None
                 ),
+                "subject_entity_targeted_movement_semantics": (
+                    {
+                        "schema": self.cfg.policy.subject_entity_targeted_movement_mediation_schema,
+                        "parameter_origin": "Subject Graph parameterized stable entity target",
+                        "canonical_action": "MOVE_SOCIAL",
+                        "action_category_resampled": False,
+                        "current_partner_detection_required": True,
+                        "retained_id_position_tracking": False,
+                        "hidden_structure_genotype_lineage_fitness_input": False,
+                        "movement_cost_owner": "ordinary locomotor movement/terrain/load/functional settlement",
+                        "runtime_seam": "post-resolver-pre-world-commit-common-host-v1",
+                    }
+                    if self.cfg.policy.subject_entity_targeted_movement_mediation_schema != "disabled"
+                    else None
+                ),
                 "subject_object_custody_action_semantics": (
                     {
                         "schema": self.cfg.policy.subject_object_custody_action_schema,
@@ -1989,6 +2004,10 @@ class SimulationReportingMixin:
             "knowledge_outcome_preference_reproduction_diversity": float(knowledge_preference_diversity[4]),
             "knowledge_use_strength_mean": knowledge_use_strength_mean,
             "move_social_fraction": stats.move_social_fraction,
+            "entity_targeted_move_social_requested": stats.entity_targeted_move_social_requested,
+            "entity_targeted_move_social_applied": stats.entity_targeted_move_social_applied,
+            "entity_targeted_move_social_invalid_target": stats.entity_targeted_move_social_invalid_target,
+            "entity_targeted_move_social_colocated": stats.entity_targeted_move_social_colocated,
             "environment_schema": self.cfg.environment.schema,
             "resource_affinity_schema": self.cfg.entities.resource_affinity_schema,
             "harvest_allocation_schema": self.cfg.entities.harvest_allocation_schema,
@@ -2815,6 +2834,10 @@ class SimulationReportingMixin:
             "action_entropy": stats.action_entropy,
             "signal_detection_rate": stats.signal_detection_rate,
             "partner_detection_rate": stats.partner_detection_rate,
+            "entity_targeted_move_social_requested": stats.entity_targeted_move_social_requested,
+            "entity_targeted_move_social_applied": stats.entity_targeted_move_social_applied,
+            "entity_targeted_move_social_invalid_target": stats.entity_targeted_move_social_invalid_target,
+            "entity_targeted_move_social_colocated": stats.entity_targeted_move_social_colocated,
             "environment_seconds": stats.environment_seconds,
             "spatial_seconds": stats.spatial_seconds,
             "observation_seconds": stats.observation_seconds,
