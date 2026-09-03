@@ -5484,6 +5484,18 @@
         "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RAW-EXECUTION-HALTED"
       ],
       "next_p0": "REVIEW_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RUNNER-HORIZON-REPAIR",
+      "experiment_id": "REVIEW_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR_SOURCE_FIRST",
+      "status": "ACCEPT_EXPECTED_REPLAY_CONFIG_EXACT_EQUALITY_NONFRESH_PREFLIGHT_NEXT_414XXX_CONSUMED_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.516_inherited_natal_dispersal_common_prehistory_runner_horizon_repair_source-first审查.md",
+      "decision": "Accept exact expected-replay-config equality as the repair contract: derive expected config from trusted checkpoint source config plus exactly the declared replay override set, then require T/C/full equality. Reject raw source equality, unconditional run.ticks masking, and restore-without-until_tick as primary repair. Keep 414xxx consumed and require a separate nonfresh full-runner preflight before any fresh replacement preregistration.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RAW-EXECUTION-HALTED",
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RUNNER-HORIZON-REPAIR-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR"
     }
   ]
 }

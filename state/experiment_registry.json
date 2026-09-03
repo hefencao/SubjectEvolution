@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL",
+  "active_experiment_id": "REVIEW_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR_SOURCE_FIRST"
+    "PREFLIGHT_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR"
   ],
   "experiments": [
     {
@@ -32022,12 +32022,12 @@
     {
       "id": "REVIEW_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SCIENCE_RUNNER_HORIZON_CONFIG_REPAIR_REVIEW",
+      "status": "COMPLETE_EXPECTED_REPLAY_CONFIG_EXACT_EQUALITY_NONFRESH_PREFLIGHT_NEXT_NO_SCIENCE_SELECTION_HOLD",
       "evidence_class": "EXECUTION_REPAIR_SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Review and repair the natal-dispersal formal runner branch/common config equality boundary after the consumed 414xxx execution halted on a run.ticks replay-horizon mismatch, without reading partial outcomes or changing scientific design parameters.",
       "parent_experiment_id": "EXECUTE_INHERITED_NATAL_DISPERSAL_COMMON_PREHISTORY_CAUSAL_PANEL",
-      "source_doc": "docs/迭代/v0.515_inherited_natal_dispersal_common_prehistory_raw_execution_halted.md",
+      "source_doc": "docs/迭代/v0.516_inherited_natal_dispersal_common_prehistory_runner_horizon_repair_source-first审查.md",
       "stop_conditions": [
         "Do not rerun/resume/replace any 414xxx source and do not read partial D_mix or downstream outcomes for design choices.",
         "Keep target 9f9d71b3...c9bea and all 414 roots immutable as historical failure evidence; do not patch the consumed target/runner in place.",
@@ -32039,20 +32039,70 @@
       ],
       "protocol": {
         "simulation_runs": 0,
+        "simulation_step_calls": 0,
         "fresh_scientific_runs": 0,
         "414xxx_rerun_authorized": false,
         "partial_outcome_reads_for_repair": false,
         "scientific_parameter_changes_authorized": false,
-        "runner_repair_scope": "branch/common config equality with run horizon metadata classification",
+        "halt_audit_canonical_sha256": "adcd5d45608f3c218d0113242d117e39ee373ccdb8cea78c79394b6e40f10a24",
+        "review_canonical_sha256": "065312dace35f3efff26e320da5155262e3506b4c9992aac5a9d0d41c7e080c1",
+        "review_file_sha256": "caf046d23dc9ca68dd74d431ae789cb1d9b2d97473105624cad05286b10257ea",
+        "accepted_repair_contract": "expected checkpoint replay config exact equality after applying exactly declared replay overrides",
+        "allowed_override_set_for_failed_panel": [
+          "run.ticks <- final_tick"
+        ],
+        "unconditional_run_ticks_mask_rejected": true,
+        "wrong_horizon_must_fail": true,
+        "model_semantic_drift_must_fail": true,
+        "replacement_prereg_required_after_preflight": true,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RAW-EXECUTION-HALTED",
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RUNNER-HORIZON-REPAIR-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation review supports exact expected-replay-config equality: T/C must equal each other and the checkpoint source config after applying exactly the declared run.ticks replay horizon. Raw branch==source equality is invalid; unconditional ticks masking is too permissive. 414xxx remains consumed; nonfresh full-runner repair preflight is next.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_NONFRESH_EXPECTED_REPLAY_CONFIG_FULL_RUNNER_MECHANICAL_PREFLIGHT",
+      "evidence_class": "EXECUTION_REPAIR_MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically validate a repaired common-prehistory runner config-equivalence contract using a nonfresh trusted checkpoint: exact expected replay config under declared until_tick, with wrong-horizon and model-semantic-drift negative controls and full branch replay identity checks.",
+      "parent_experiment_id": "REVIEW_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.516_inherited_natal_dispersal_common_prehistory_runner_horizon_repair_source-first审查.md",
+      "stop_conditions": [
+        "Do not rerun/resume/replace any 414xxx source and do not mutate the frozen v0.514 target/runner/result roots.",
+        "Use only nonfresh/mechanical fixtures; no candidate fresh family and no scientific outcome assessment.",
+        "Construct expected replay config from checkpoint source config plus exactly declared replay overrides; for this repair only run.ticks <- final_tick is allowed.",
+        "Require T.cfg == C.cfg == expected replay config; wrong horizon and any model-semantic drift must fail.",
+        "Revalidate common tick-start prestate, landmark allocation/genotype/parentage and expression-cut boundary under the repaired comparator.",
+        "Do not modify D_mix, one-cell distance, energy cost, 1024/1024 horizons, 24/32 gate, adult movement, density, mutation, Selection or V7.",
+        "Passing preflight authorizes only a separate fresh replacement preregistration, never direct execution."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "414xxx_rerun_authorized": false,
+        "frozen_v0_514_runner_mutation_allowed": false,
+        "nonfresh_full_runner_required": true,
+        "wrong_horizon_negative_control_required": true,
+        "model_semantic_drift_negative_control_required": true,
         "replacement_prereg_required": true,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RAW-EXECUTION-HALTED"
+        "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RUNNER-HORIZON-REPAIR-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first repair review; 414xxx remains consumed and no scientific result exists.",
+      "result_summary": "Pending nonfresh mechanical repair preflight.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

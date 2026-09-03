@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_NATAL_DISPERSAL_414XXX_EXECUTION_HALTED_RUNNER_REPAIR_NEXT",
+      "status": "ACTIVE_NATAL_DISPERSAL_RUNNER_EXPECTED_REPLAY_CONFIG_PREFLIGHT_NEXT",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2338,8 +2338,8 @@
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "NATAL_DISPERSAL_SCIENCE_BLOCKED_BY_RUNNER_HORIZON_VALIDITY_DEFECT",
-          "statement": "Natal dispersal owner/expression cut remain mechanically qualified, but the first fresh panel produced no scientific result because its frozen branch-validity check rejected the expected run.ticks replay-horizon override. Repair apparatus identity semantics before a fresh replacement panel.",
+          "status": "NATAL_DISPERSAL_OWNER_MECHANICALLY_READY_RUNNER_EXPECTED_REPLAY_CONFIG_PREFLIGHT_NEXT",
+          "statement": "Natal dispersal owner/expression cut remain mechanically qualified. The 414xxx science was blocked by a runner validity defect, now source-first constrained to exact expected-replay-config equality under the declared replay horizon. A nonfresh full-runner repair preflight must pass before any fresh replacement panel.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2432,10 +2432,11 @@
             "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW",
             "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-EXPRESSION-CUT-COMMON-PREHISTORY-PREFLIGHT",
             "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION",
-            "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RAW-EXECUTION-HALTED"
+            "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RAW-EXECUTION-HALTED",
+            "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RUNNER-HORIZON-REPAIR-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR_SOURCE_FIRST"
+            "PREFLIGHT_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR"
           ]
         },
         {
@@ -2483,8 +2484,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_LEVERAGE_UNQUALIFIED_FORMAL_PANEL_HALTED_RUNNER_REPAIR_FIRST",
-          "statement": "Selection remains unqualified: 414xxx has no completed source or assessment. Runner repair and a separately preregistered fresh replacement panel must precede any Selection retest.",
+          "status": "SELECTION_LEVERAGE_UNQUALIFIED_RUNNER_REPAIR_PREFLIGHT_FIRST",
+          "statement": "Selection remains unqualified. 414xxx has no completed source or assessment; only the replay-config validity defect is diagnosed. Nonfresh repair preflight and a separately preregistered fresh replacement panel must precede any Selection retest.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2569,10 +2570,11 @@
             "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-SCIENTIFIC-ACTIVATION-ESTIMAND-REVIEW",
             "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-EXPRESSION-CUT-COMMON-PREHISTORY-PREFLIGHT",
             "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION",
-            "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RAW-EXECUTION-HALTED"
+            "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RAW-EXECUTION-HALTED",
+            "EVID-SUBJECT-HEREDITY-INHERITED-NATAL-DISPERSAL-COMMON-PREHISTORY-RUNNER-HORIZON-REPAIR-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR_SOURCE_FIRST"
+            "PREFLIGHT_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR"
           ]
         },
         {
@@ -2622,9 +2624,9 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR_SOURCE_FIRST"
+        "PREFLIGHT_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR"
       ],
-      "note": "414xxx formal panel halted before any source finalized because the frozen runner compared restored branch cfg against original common cfg without masking source-specific run.ticks replay horizon. 414xxx is permanently consumed; no D_mix result/assessment exists. Next: source-first runner horizon repair review, then fresh prereg if qualified."
+      "note": "414xxx remains permanently consumed after the frozen runner halt. v0.516 source-first review proves the defect is branch-vs-source raw config equality across an explicitly declared run.ticks replay override; the accepted repair is exact expected-replay-config equality, not ticks masking. Next is nonfresh full-runner mechanical preflight only; no fresh family, D_mix assessment, Selection or V7 action is authorized."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -5991,7 +5993,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR_SOURCE_FIRST"
+    "PREFLIGHT_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR"
   ],
   "note": "414xxx is consumed by a single formal execution halt caused by frozen runner branch/common run.ticks comparison. No scientific assessment exists. Next is source-first runner repair; Selection/V7 HOLD."
 }

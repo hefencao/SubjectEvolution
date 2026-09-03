@@ -1,0 +1,102 @@
+{
+  "schema": "subjectevolution-natal-dispersal-common-prehistory-runner-horizon-repair-review-v1",
+  "classification": "EXPECTED_REPLAY_CONFIG_EXACT_EQUALITY_REQUIRED_RAW_SOURCE_EQUALITY_INVALID_UNCONDITIONAL_TICKS_MASK_TOO_PERMISSIVE_NONFRESH_PREFLIGHT_NEXT",
+  "frozen_failure_identity": {
+    "halt_audit_canonical_sha256": "adcd5d45608f3c218d0113242d117e39ee373ccdb8cea78c79394b6e40f10a24",
+    "halt_audit_file_sha256": "86edba644f411ecdaa8e171593af3924d032ab59c581549030ce7a4cedc083ec",
+    "target_canonical_sha256": "9f9d71b3f220dafcaf8b85cbb47365b834d80783a775d307d60c26a1b98c9bea",
+    "target_file_sha256": "0c70a634ca62f35b7025fe8abb5414ce685007e1cd5b1950c2aba574eacd3cb7",
+    "frozen_runner_file_sha256": "6402aa91ff5c64d800db017fbb75ce3fa12b5709211230e5383b79072a0e89b5",
+    "failure_seed": 414114,
+    "414xxx_consumed_no_rerun": true
+  },
+  "execution_boundary": {
+    "simulation_runs": 0,
+    "simulation_step_calls": 0,
+    "fresh_scientific_runs": 0,
+    "formal_source_reruns": 0,
+    "scientific_assessment_performed": false,
+    "D_mix_values_read": false
+  },
+  "source_contract": {
+    "files": [
+      {
+        "path": "studies/heredity_natal_dispersal_common_prehistory_causal_panel_v1/run_panel.py",
+        "sha256": "6402aa91ff5c64d800db017fbb75ce3fa12b5709211230e5383b79072a0e89b5"
+      },
+      {
+        "path": "studies/heredity_natal_dispersal_common_prehistory_causal_panel_v1/preexec_integration.py",
+        "sha256": "6bbde122fa118b5019aae4b814bccfd1812292bc21032d864a02873b8bb8c42f"
+      },
+      {
+        "path": "src/se/runtime/checkpointing.py",
+        "sha256": "6eed08141463c7bc451fe41f0aca126b75049152a06461e4e4b526327f07f72b"
+      },
+      {
+        "path": "src/se/gui/runner.py",
+        "sha256": "7a6ff7e2ce251454b662dea392e67ddd99fdd461fa77e416e439e600e02e2373"
+      }
+    ],
+    "from_checkpoint_declared_override": "until_tick changes only cfg.run.ticks in this panel call; no gpu_semantics_mode/checkpoint_ticks override is passed",
+    "ordinary_config_identity_retains_run_ticks": true
+  },
+  "candidate_comparison_review": {
+    "raw_branch_equals_original_source_config": {
+      "admitted": false,
+      "reason": "contradicts explicit from_checkpoint until_tick override"
+    },
+    "unconditional_mask_run_ticks": {
+      "admitted": false,
+      "reason": "would accept an incorrect replay horizon and is therefore too permissive"
+    },
+    "restore_without_declared_until_tick": {
+      "admitted": false,
+      "reason": "avoids the symptom by weakening replay provenance/run-manifest horizon ownership rather than validating the declared replay contract"
+    },
+    "exact_expected_replay_config": {
+      "admitted": true,
+      "rule": "derive expected config from checkpoint source config plus exactly the declared replay overrides, then require full dataclass equality for T and C"
+    }
+  },
+  "mechanical_facts": {
+    "source_config_ticks": 2049,
+    "declared_replay_until_tick": 1036,
+    "expected_replay_config_ticks": 1036,
+    "ordinary_config_sha_changes_when_ticks_changes": true,
+    "raw_replay_equals_source_config": false,
+    "T_and_C_same_expected_replay_config_can_be_exact": true,
+    "exact_expected_replay_match_passes_declared_horizon": true,
+    "exact_expected_replay_match_rejects_wrong_horizon": true,
+    "exact_expected_replay_match_rejects_model_semantic_drift": true,
+    "unconditional_ticks_mask_would_accept_wrong_horizon": true
+  },
+  "repair_contract": {
+    "comparison_1": "T.cfg == C.cfg",
+    "comparison_2": "T.cfg == expected_replay_config(checkpoint_source_cfg, until_tick=final_tick)",
+    "comparison_3": "C.cfg == expected_replay_config(checkpoint_source_cfg, until_tick=final_tick)",
+    "allowed_override_set_for_this_panel": [
+      "run.ticks <- final_tick"
+    ],
+    "all_other_config_fields_exact": true,
+    "wrong_horizon_must_fail": true,
+    "model_semantic_drift_must_fail": true,
+    "shared_runtime_change_required": false,
+    "frozen_v0_514_runner_mutation_allowed": false
+  },
+  "science_contract_unchanged": {
+    "D_mix": true,
+    "max_distance_world_units": 4.0,
+    "energy_per_distance": 0.028571428571428574,
+    "exposure_window_steps": 1024,
+    "followup_steps": 1024,
+    "required_positive_all_source_count": 24,
+    "positive_median_required": true,
+    "effect_size_floor": null,
+    "seed_family_reuse": false,
+    "Selection_authorized": false,
+    "V7_authorized": false
+  },
+  "next_component": "PREFLIGHT_NATAL_DISPERSAL_COMMON_PREHISTORY_RUNNER_HORIZON_REPAIR",
+  "claim_boundary": "This review diagnoses and constrains replay-config validation only. It does not repair the frozen v0.514 runner, does not authorize 414xxx reuse, and does not establish any natal-dispersal scientific effect. A separate nonfresh full-runner mechanical preflight must qualify a repaired runner before any fresh replacement preregistration.",
+  "review_canonical_sha256": "065312dace35f3efff26e320da5155262e3506b4c9992aac5a9d0d41c7e080c1"
+}
