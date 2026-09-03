@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_JOINT_DESCENDANT_ANCESTRY_V3_FRESH_412_TARGET_FROZEN_EXECUTION_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_JOINT_DESCENDANT_ANCESTRY_V3_EFFECT_NONQUALIFIED_EXPRESSION_LEVERAGE_REVIEW_NEXT_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2338,8 +2338,8 @@
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "JOINT_REPRODUCTION_OWNER_FULL_VALIDATED_REPAIRED_FRESH_EFFECT_TARGET_FROZEN",
-          "statement": "The production joint-reproduction owner is FULL-validated and the repaired checkpoint/endpoint observer apparatus has passed historical preflight. A new outcome-independent 412xxx effect target is now frozen; only its single-use execution can address the remaining effect question.",
+          "status": "JOINT_REPRODUCTION_OWNER_FULL_VALIDATED_EFFECT_EXPRESSED_POSITIVE_DESCENDANT_ANCESTRY_NOT_QUALIFIED_REVIEW_NEXT",
+          "statement": "The production joint-reproduction owner is FULL-validated and the repaired apparatus has now completed a fresh 412xxx effect panel. Effective exposure and transaction expression are directly observed, but the preregistered positive acting-parent descendant-ancestry effect is not qualified; event-expression versus downstream leverage must be separated before any further mechanism change.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2415,10 +2415,11 @@
             "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V2-EXECUTION-HALTED",
             "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-ANCESTRY-ENDPOINT-SCOPE-REVIEW",
             "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-ANCESTRY-ENDPOINT-SCOPE-RUNNER-V3-PREFLIGHT",
-            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-PREREGISTRATION"
+            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-PREREGISTRATION",
+            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-RESULT"
           ],
           "next_experiment_ids": [
-            "EXECUTE_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V3"
+            "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_EXPRESSION_LEVERAGE_SOURCE_FIRST"
           ]
         },
         {
@@ -2466,8 +2467,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_LEVERAGE_UNIDENTIFIABLE_FRESH_412_EFFECT_TARGET_FROZEN_NOT_EXECUTED",
-          "statement": "Selection leverage remains unidentifiable. Fresh 412xxx joint-versus-independent effect target is frozen but not executed. Selection/V7 remain HOLD.",
+          "status": "SELECTION_LEVERAGE_NOT_QUALIFIED_JOINT_EFFECT_MIXED_ZERO_EXPRESSION_LEVERAGE_REVIEW_NEXT",
+          "statement": "Selection leverage remains unqualified. Fresh 412xxx provides adequate effective exposure and real joint transaction expression, but final descendant ancestry deltas are mixed/zero (7 positive, 9 negative, 10 zero; median 0) and fail the preregistered positive gate. Selection/V7 remain HOLD pending source-first expression/leverage review.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2535,10 +2536,11 @@
             "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V2-EXECUTION-HALTED",
             "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-ANCESTRY-ENDPOINT-SCOPE-REVIEW",
             "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-ANCESTRY-ENDPOINT-SCOPE-RUNNER-V3-PREFLIGHT",
-            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-PREREGISTRATION"
+            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-PREREGISTRATION",
+            "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-RESULT"
           ],
           "next_experiment_ids": [
-            "EXECUTE_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V3"
+            "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_EXPRESSION_LEVERAGE_SOURCE_FIRST"
           ]
         },
         {
@@ -2588,9 +2590,9 @@
         }
       ],
       "next_experiment_ids": [
-        "EXECUTE_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V3"
+        "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_EXPRESSION_LEVERAGE_SOURCE_FIRST"
       ],
-      "note": "Fresh 409 directly localizes cross-branch co-occurrence loss to production capacity acceptance; zero-Simulation semantics review next."
+      "note": "Fresh 412xxx joint transaction effect panel completed with 26/32 effective exposures; transaction expression is strong but positive descendant-ancestry leverage is not qualified (7 positive / 9 negative / 10 zero, median 0). Zero-Simulation expression/leverage review next; Selection/V7 HOLD."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -5935,7 +5937,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "EXECUTE_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V3"
+    "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_EXPRESSION_LEVERAGE_SOURCE_FIRST"
   ],
-  "note": "411xxx repaired joint descendant-ancestry panel halted mechanically on study ancestry endpoint publication-scope parity. Source-first study-local repair/preflight next; Selection/V7 HOLD."
+  "note": "Fresh 412xxx effect panel has adequate effective exposure and strong joint transaction expression but does not qualify a positive descendant-ancestry effect; zero-Simulation expression/leverage review next."
 }

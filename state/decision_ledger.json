@@ -5268,6 +5268,18 @@
         "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-ANCESTRY-ENDPOINT-SCOPE-RUNNER-V3-PREFLIGHT"
       ],
       "next_p0": "EXECUTE_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V3"
+    },
+    {
+      "id": "DEC-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-RESULT",
+      "experiment_id": "EXECUTE_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V3",
+      "status": "ACCEPT_SUPPORTED_EXPOSURE_NONQUALIFIED_POSITIVE_JOINT_ANCESTRY_EFFECT_ROUTE_EXPRESSION_LEVERAGE_REVIEW_SELECTION_HOLD",
+      "source_doc": "docs/results/SUBJECT_HEREDITY_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_V3.md",
+      "decision": "Accept the single-use 412xxx assessment exactly as frozen: effective joint exposure support is adequate at 26/32, so effect direction is evaluable, but the positive acting-parent descendant-ancestry effect is not qualified because only 7/26 exposed sources are positive versus 20 required, 9 are negative, 10 zero, and the median is 0. The transaction is genuinely expressed through more successful acting parents and two-parent ancestry events, so supply/non-expression is not the remaining explanation. Do not convert the mixed signs into a general harm claim or rescue by changing seeds, horizon, gates, ecology, capacity or transaction semantics. Route only to a zero-Simulation frozen-raw/source review of event expression versus descendant leverage. Selection/V7 HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-RESULT",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-PREREGISTRATION"
+      ],
+      "next_p0": "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_EXPRESSION_LEVERAGE_SOURCE_FIRST"
     }
   ]
 }

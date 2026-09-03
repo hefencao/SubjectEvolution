@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V3",
+  "active_experiment_id": "EXECUTE_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V3",
   "next_experiment_ids": [
-    "EXECUTE_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V3"
+    "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_EXPRESSION_LEVERAGE_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -30657,7 +30657,7 @@
     {
       "id": "EXECUTE_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V3",
       "type": "MAINLINE_EXECUTION",
-      "status": "PENDING_FROZEN_412XXX_SINGLE_USE_EXECUTION",
+      "status": "COMPLETE_EFFECTIVE_EXPOSURE_SUPPORTED_POSITIVE_JOINT_PARENT_DESCENDANT_ANCESTRY_EFFECT_NOT_QUALIFIED_EXPRESSION_LEVERAGE_REVIEW_NEXT_SELECTION_HOLD",
       "evidence_class": "DEVELOPMENT_CAUSAL_PANEL",
       "new_mechanism": false,
       "purpose": "Execute exactly once the immutable endpoint-scope repaired v3 412xxx joint-versus-independent descendant-ancestry panel, then run independent raw-only assessment only after mechanical 32/32 completion.",
@@ -30672,8 +30672,8 @@
         "Selection/V7 remain HOLD regardless of development-grade outcome."
       ],
       "protocol": {
-        "execution_started": false,
-        "formal_invocation_count": 0,
+        "execution_started": true,
+        "formal_invocation_count": 1,
         "target_canonical_sha256": "8fd01b8fa9771b1066be1a92aa8562448372c19b905d6e9186b2bb873798217a",
         "target_file_sha256": "b44d3df8a2d45342cd6af154a696d423b1e7c746f3189451f45c8e96fd06ba59",
         "fresh_seed_family": "412xxx",
@@ -30725,13 +30725,116 @@
         "checkpoint_compatible_runner_preflight_passed": true,
         "endpoint_scope_preflight_passed": true,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "completed_source_count": 32,
+        "partial_source_count": 0,
+        "simulation_runs": 84,
+        "simulation_step_calls": 68157,
+        "requested_max_workers": 16,
+        "resolved_max_workers": 16,
+        "execution_file_sha256": "a6da699549abb91423ac9b5429a5c2ce84efa1ab3aebd737f50325314479eb98",
+        "assessment_canonical_sha256": "2c471902cb927267cf3202f581ab2bac7ce7828993f28f7e53016253623da0c0",
+        "assessment_file_sha256": "c47d55cbe3da69607f44b6904dca44d0a283dd8e83a83dede842adebba0b21fc",
+        "artifact_manifest_canonical_sha256": "56bf5de17f98c817d97d251652e5474a382052b3d6e74c6ccab263558a274457",
+        "artifact_manifest_file_sha256": "3a1157bb64df6dd1e658d4b10d20c36070fb748ce8666d1df0282689120bf51e",
+        "result_summary_canonical_sha256": "1aa9c10922a75f71d0d7dd647fbbd4c9c92b12a56ca4fb4dfd50f0b4b476fa54",
+        "result_summary_file_sha256": "c409e52d18c24a408f00ada3fbb2f0d47ded588456a0e80147649aace9cbf3ae",
+        "panel_complete": true,
+        "world_steps_observed": 68157,
+        "world_step_budget_respected": true,
+        "effective_exposure_source_count": 26,
+        "effective_exposure_seeds": [
+          412101,
+          412102,
+          412104,
+          412105,
+          412106,
+          412107,
+          412108,
+          412109,
+          412111,
+          412112,
+          412113,
+          412114,
+          412115,
+          412116,
+          412117,
+          412118,
+          412119,
+          412120,
+          412121,
+          412122,
+          412125,
+          412126,
+          412128,
+          412129,
+          412131,
+          412132
+        ],
+        "direction_status": "COMMON_EXPOSURE_SUPPORTED_POSITIVE_JOINT_PARENT_DESCENDANT_ANCESTRY_EFFECT_NOT_QUALIFIED",
+        "positive_primary_delta_source_count": 7,
+        "required_positive_primary_delta_source_count": 20,
+        "primary_delta_median": 0.0,
+        "primary_positive_source_count": 7,
+        "primary_negative_source_count": 9,
+        "primary_zero_source_count": 10,
+        "negative_effect_claim_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-PREREGISTRATION",
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-RESULT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Single-use fresh 412xxx joint-versus-independent panel completed 32/32 with 0 partials and 68,157 world steps. Effective joint exposure occurred in 26/32 sources, far above support floor 8, so direction is evaluable. The preregistered positive descendant-ancestry effect is not qualified: 7/26 positive primary deltas vs 20 required, 9 negative, 10 zero, median=0. Joint transaction expression is real (landmark successful participants 54 vs 36; two-parent-birth delta positive in all 26 exposed sources) but does not yield stable living descendant ancestry advantage. No general negative-effect claim, Selection or V7 is authorized. Next is zero-Simulation source-first expression/leverage review.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_EXPRESSION_LEVERAGE_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_EXPRESSION_LEVERAGE_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIMULATION_JOINT_TRANSACTION_EXPRESSION_DESCENDANT_LEVERAGE_REVIEW",
+      "evidence_class": "SOURCE_FIRST_RESULT_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Using only the frozen 412xxx result, source contracts and raw artifacts, separate joint transaction event-level expression from downstream descendant survival/reproduction/capacity leverage before any mechanism change or new scientific panel.",
+      "parent_experiment_id": "EXECUTE_REPAIRED_FRESH_LOCAL_RECIPROCAL_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_PANEL_V3",
+      "source_doc": "docs/results/SUBJECT_HEREDITY_JOINT_REPRODUCTION_DESCENDANT_ANCESTRY_FITNESS_V3.md",
+      "stop_conditions": [
+        "Run zero new Simulation/world steps and do not rerun/resume/reassess 412xxx.",
+        "Preserve the frozen result exactly: 26 effective exposures; primary 7 positive / 9 negative / 10 zero, median 0; positive effect not qualified and no general negative-effect claim.",
+        "Audit event-level physical birth count, successful acting-parent count, two-parent ancestry transmission and later survival/reproduction leverage separately using existing raw/source only.",
+        "Do not rescue by changing seeds, horizon, support/effect gate, population cap, density, radius, capacity priority, joint cost/fertility split, carrier rule or transaction semantics.",
+        "No Selection/V7 qualification or new mechanism admission in this pending review."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "existing_raw_only": true,
+        "parent_target_canonical_sha256": "8fd01b8fa9771b1066be1a92aa8562448372c19b905d6e9186b2bb873798217a",
+        "parent_assessment_canonical_sha256": "2c471902cb927267cf3202f581ab2bac7ce7828993f28f7e53016253623da0c0",
+        "parent_result_summary_canonical_sha256": "1aa9c10922a75f71d0d7dd647fbbd4c9c92b12a56ca4fb4dfd50f0b4b476fa54",
+        "effective_exposure_source_count": 26,
+        "support_floor": 8,
+        "positive_primary_delta_source_count": 7,
+        "negative_primary_delta_source_count": 9,
+        "zero_primary_delta_source_count": 10,
+        "required_positive_primary_delta_source_count": 20,
+        "primary_delta_median": 0.0,
+        "landmark_independent_birth_count_sum": 36,
+        "landmark_joint_birth_count_sum": 28,
+        "landmark_independent_successful_reproduce_participant_sum": 36,
+        "landmark_joint_successful_reproduce_participant_sum": 54,
+        "new_scientific_execution_authorized": false,
+        "runtime_change_authorized": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-PREREGISTRATION"
+        "EVID-SUBJECT-HEREDITY-JOINT-REPRODUCTION-DESCENDANT-ANCESTRY-FITNESS-V3-RESULT"
       ],
       "formal_evidence": false,
-      "result_summary": "Frozen 412xxx execution placeholder only; no fresh world has started.",
+      "result_summary": "Pending zero-Simulation frozen-raw/source review. It must explain why a strongly expressed one-slot/two-parent transaction increases acting-parent success and two-parent ancestry events but produces mixed/zero final descendant-ancestry effects before any new intervention is admitted.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
