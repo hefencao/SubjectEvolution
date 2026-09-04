@@ -18573,6 +18573,46 @@
         "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-TRANSFER-INFORMATION-VALUE-REVIEW"
       ],
       "claim_boundary": "Source-first design plus nonfresh development smoke only. It does not authorize fresh world execution, claim movement benefit, or qualify Selection/V7."
+    },
+    {
+      "id": "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-PIPELINE-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_PIPELINE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "CURRENT_UNIFIED_WORLD_ENTRY_OBSERVER_RECORDER_BASIS_INVARIANT_SIDECAR_QUALIFIED",
+      "source_doc": "docs/迭代/v0.586_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic_pipeline机械预检.md",
+      "simulation_runs": 3,
+      "simulation_step_calls": 4,
+      "formal": false,
+      "findings": {
+        "classification": "CURRENT_UNIFIED_STANDING_ECOLOGICAL_WORLD_ENTRY_RECORDER_BEARING_OBSERVER_AND_BASIS_INVARIANT_SIDECAR_MECHANICALLY_QUALIFIED_FRESH_PREREGISTRATION_REVIEW_NEXT",
+        "input_width": 462,
+        "trace_width": 24,
+        "config_diff_from_fresh422": 35,
+        "outside_subject_vm_diff": 0,
+        "historical_cut_present_target_exact_parity": true,
+        "repaired_none_target_logging_zero": true,
+        "paired_world_state_exact_every_step": true,
+        "recorder_alignment_all_zero": true,
+        "selected_endpoint_count": 24,
+        "snapshot_roundtrip_exact": true,
+        "offline_sidecar_world_state_exact": true,
+        "mechanical_rank_distribution_non_scientific": {
+          "0": 22,
+          "1": 2
+        },
+        "preflight_canonical_sha256": "efd5fbc3229a3b1bd0ccfdd8d47665227918714b59fa43a406ab92333d64b097",
+        "preflight_file_sha256": "1248d5883a19969e272eb5f4cfdded9d5d129470a8d789ae828f81299602665e",
+        "next_component": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_WORLD_DIAGNOSTIC_PREREGISTRATION_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.586_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic_pipeline机械预检.md",
+        "studies/cognition_entity_targeted_movement_basis_invariant_world_diagnostic_pipeline_preflight_v1/preflight.json",
+        "studies/cognition_entity_targeted_movement_basis_invariant_world_diagnostic_pipeline_preflight_v1/repaired_bearing_cut.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-DESIGN-REVIEW"
+      ],
+      "claim_boundary": "Nonfresh mechanical world-entry/observer qualification only. Mechanical rank values are not scientific evidence and do not authorize fresh execution or Selection/V7."
     }
   ]
 }

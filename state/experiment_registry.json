@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_DESIGN_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_PIPELINE",
   "next_experiment_ids": [
-    "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_PIPELINE"
+    "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_WORLD_DIAGNOSTIC_PREREGISTRATION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -36381,20 +36381,74 @@
     {
       "id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_PIPELINE",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_NONFRESH_CURRENT_UNIFIED_WORLD_ENTRY_OBSERVER_AND_BASIS_INVARIANT_SIDECAR_PREFLIGHT",
+      "status": "COMPLETE_CURRENT_UNIFIED_WORLD_ENTRY_RECORDER_BEARING_OBSERVER_BASIS_INVARIANT_SIDECAR_MECHANICALLY_QUALIFIED_PREREG_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically qualify the complete current-unified standing→ecological movement diagnostic pipeline, including repaired study-local bearing observation and representation-invariant final-structure replay, before any fresh family is selected.",
       "parent_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_DESIGN_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.585_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic_design_source-first审查.md",
+      "source_doc": "docs/迭代/v0.586_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic_pipeline机械预检.md",
       "stop_conditions": [
-        "Nonfresh mechanical identities only; no formal/fresh family.",
-        "Use462D minimal unified topology/NGLK profile with real topology physical cost.",
-        "Prove standing structural copy leaves dynamic state fresh and ordinary world uses ecological0.01.",
-        "Repair bearing observation study-locally only; production mediator must remain untouched.",
-        "Target-reference recorder alignment must remain exact.",
-        "Final-alive structural sampling must be deterministic and result-blind; basis-invariant sidecar cannot affect world execution.",
+        "Nonfresh mechanical qualification complete; no fresh family selected.",
+        "Current462D minimal unified profile only;35/35 config diffs from fresh422 remain inside SubjectVM.",
+        "Standing0.75 remains outcome-free3-generation entry and ordinary world topology owner remains ecological0.01.",
+        "Repaired bearing observer is study-local and exact with historical cut whenever target sidecar exists.",
+        "Fresh422 recorder and offline basis-invariant sidecar must not alter paired world state.",
+        "Mechanical rank counts cannot set fresh budget or classification.",
         "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "mechanical_seed": 5860001,
+        "mechanical_simulation_instances": 3,
+        "mechanical_world_step_calls": 4,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "future_fresh_family_selected": false,
+        "input_width": 462,
+        "trace_width": 24,
+        "config_diff_from_fresh422": 35,
+        "outside_subject_vm_diff": 0,
+        "standing_generations": 3,
+        "standing_owner_probability": 0.75,
+        "ecological_owner_probability": 0.01,
+        "selected_endpoint_count": 24,
+        "sample_limit_per_source": 24,
+        "basis_invariant_carrier_shape": [
+          4,
+          192
+        ],
+        "functional_result_used_as_gate": false,
+        "preflight_canonical_sha256": "efd5fbc3229a3b1bd0ccfdd8d47665227918714b59fa43a406ab92333d64b097",
+        "preflight_file_sha256": "1248d5883a19969e272eb5f4cfdded9d5d129470a8d789ae828f81299602665e",
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-DESIGN-REVIEW",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-PIPELINE-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Current-unified standing→ecological world-entry, repaired study-local bearing observer, frozen target-reference recorder, result-blind endpoint snapshot and basis-invariant offline replay are mechanically qualified without changing paired world state.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_WORLD_DIAGNOSTIC_PREREGISTRATION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_WORLD_DIAGNOSTIC_PREREGISTRATION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_FRESH_WORLD_DIAGNOSTIC_PREREGISTRATION_DESIGN_NO_IDENTITY_SELECTED",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Freeze the prospective fresh one-arm current-observed world diagnostic estimand, fixed budget, result-blind basis-invariant sidecar, raw/assessment separation and single-use governance before selecting any fresh family.",
+      "parent_experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_PIPELINE",
+      "source_doc": "docs/迭代/v0.586_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic_pipeline机械预检.md",
+      "stop_conditions": [
+        "Source-first only; do not select fresh identity in this review.",
+        "Reuse fresh422 breadth/currentness primary without improvement threshold.",
+        "Freeze 1024 world steps/source unless a pre-existing authority requires otherwise; do not tune from mechanical rank counts.",
+        "Prospectively freeze result-blind final-alive≤24/source basis-invariant sidecar.",
+        "Raw execution and independent assessment remain separate single-use units.",
+        "No rate/slot/selector changes; Selection/V7 HOLD."
       ],
       "protocol": {
         "fresh_scientific_runs": 0,
@@ -36404,10 +36458,10 @@
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-DESIGN-REVIEW"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-PIPELINE-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending nonfresh mechanical world-entry pipeline preflight.",
+      "result_summary": "Pending source-first preregistration design; no fresh identity selected.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
