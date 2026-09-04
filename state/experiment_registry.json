@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_INPUT_TRANSFER_ASSAY",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_TRANSFER_FRESH_AUDIT_DESIGN_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_TRANSFER_FRESH_AUDIT_DESIGN_SOURCE_FIRST"
+    "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_DESIGN_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -36287,12 +36287,12 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_TRANSFER_FRESH_AUDIT_DESIGN_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIMULATION_BASIS_INVARIANT_FRESH_AUDIT_INFORMATION_VALUE_REVIEW",
+      "status": "COMPLETE_DEDICATED_FRESH_REPLICATION_NOT_DECISION_RELEVANT_WORLD_DIAGNOSTIC_DESIGN_NEXT",
       "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
       "new_mechanism": false,
       "purpose": "Decide prospectively whether a corrected fresh basis-invariant transfer audit adds enough information to justify another fresh family, freeze its estimand/budget if warranted, or return directly to downstream natural-use/learning work if it would be redundant.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_INPUT_TRANSFER_ASSAY",
-      "source_doc": "docs/迭代/v0.583_generic_subject_vm_trace_basis_invariant_input_transfer_assay机械预检.md",
+      "source_doc": "docs/迭代/v0.584_generic_subject_vm_trace_basis_invariant_transfer_information_value_source-first审查.md",
       "stop_conditions": [
         "Zero-Simulation/source-first only; do not select a fresh family yet.",
         "Use the already-qualified full-token trajectory-rank assay; do not restore literal diagonal matching.",
@@ -36307,13 +36307,56 @@
         "shared_runtime_change": false,
         "future_fresh_family_selected": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "review_canonical_sha256": "94b9dfdbefa96fd36517c4b778571f08e1a83d3a8beaa39e76b677782fc60b5e",
+        "review_file_sha256": "2b1b7e87d257df87a02cbfff1f4a26085034d95f9078e66d7726d9351c45169a",
+        "dedicated_fresh_audit_authorized": false,
+        "world_diagnostic_design_authorized": true,
+        "basis_invariant_sidecar_required": true
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-INPUT-TRANSFER-ASSAY-PREFLIGHT",
+        "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-TRANSFER-INFORMATION-VALUE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Information-value review rejects a dedicated corrected fresh structural transfer replication because positive and zero outcomes lead to the same next action. Fold the qualified basis-invariant transfer sidecar into the next current-observed movement world diagnostic instead.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_DESIGN_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_DESIGN_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIMULATION_CURRENT_OBSERVED_WORLD_DIAGNOSTIC_DESIGN_WITH_BASIS_INVARIANT_SIDECAR",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Design the next fresh current-observed entity-targeted MOVE_SOCIAL world diagnostic using the current unified standing+ecological topology profile and prospectively include the qualified basis-invariant full-token transfer sidecar, without a redundant dedicated structural replication.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_TRANSFER_FRESH_AUDIT_DESIGN_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.584_generic_subject_vm_trace_basis_invariant_transfer_information_value_source-first审查.md",
+      "stop_conditions": [
+        "Zero-Simulation/source-first only; do not select fresh identity yet.",
+        "Reuse fresh422 request/currentness recorder semantics prospectively but update topology profile to current operation-factorized standing+ecological authority.",
+        "Standing variation remains outcome-free entry only; ordinary world uses ecological owner rate.",
+        "Preserve world/movement/reproduction semantics and account for topology physical cost/common prehistory prospectively.",
+        "Include basis-invariant full-token trajectory rank/support as a non-task-specific prospective sidecar; do not restore diagonal matching.",
+        "No rate/slot weighting/selector changes; Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "future_fresh_family_selected": false,
+        "basis_invariant_sidecar_required": true,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-INPUT-TRANSFER-ASSAY-PREFLIGHT"
+        "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-TRANSFER-INFORMATION-VALUE-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending information-value review for one corrected fresh basis-invariant audit versus direct downstream continuation.",
+      "result_summary": "Pending source-first composition of the next high-information world diagnostic.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

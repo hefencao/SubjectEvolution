@@ -6300,6 +6300,18 @@
         "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-INPUT-TRANSFER-ASSAY-PREFLIGHT"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_TRANSFER_FRESH_AUDIT_DESIGN_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-TRACE-BASIS-INVARIANT-TRANSFER-INFORMATION-VALUE-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_TRANSFER_FRESH_AUDIT_DESIGN_SOURCE_FIRST",
+      "status": "SKIP_REDUNDANT_FRESH_TRANSFER_REPLICATION_FOLD_SIDECAR_INTO_WORLD_DIAGNOSTIC",
+      "source_doc": "docs/迭代/v0.584_generic_subject_vm_trace_basis_invariant_transfer_information_value_source-first审查.md",
+      "decision": "Do not consume a dedicated fresh family solely to reclassify post-hoc latent transfer as formal. The corrected basis-invariant sidecar will be prospectively embedded in the next world diagnostic, which directly changes the scientific decision.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-INPUT-TRANSFER-ASSAY-PREFLIGHT",
+        "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-TRANSFER-INFORMATION-VALUE-REVIEW"
+      ],
+      "next_p0": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_DESIGN_SOURCE_FIRST"
     }
   ]
 }

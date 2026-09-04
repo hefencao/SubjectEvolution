@@ -18504,6 +18504,36 @@
         "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-TRANSFER-ATTRIBUTION"
       ],
       "claim_boundary": "Nonfresh mechanical assay qualification only; does not make fresh prevalence or natural-use claims."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-TRANSFER-INFORMATION-VALUE-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_TRANSFER_FRESH_AUDIT_DESIGN_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "DEDICATED_FRESH_REPLICATION_NOT_DECISION_RELEVANT_WORLD_DIAGNOSTIC_SUBSUMES_NEXT",
+      "source_doc": "docs/迭代/v0.584_generic_subject_vm_trace_basis_invariant_transfer_information_value_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "classification": "DEDICATED_CORRECTED_FRESH_TRANSFER_REPLICATION_NOT_DECISION_RELEVANT_FOLD_BASIS_INVARIANT_SIDECAR_INTO_WORLD_DIAGNOSTIC_DESIGN_NEXT",
+        "fresh425_full24_posthoc_source_support": 19,
+        "fresh425_full24_posthoc_endpoint_support": 29,
+        "basis_invariant_assay_qualified": true,
+        "dedicated_fresh_audit_authorized": false,
+        "next_action_same_across_positive_and_zero": true,
+        "basis_invariant_sidecar_folded_into_world_diagnostic": true,
+        "review_canonical_sha256": "94b9dfdbefa96fd36517c4b778571f08e1a83d3a8beaa39e76b677782fc60b5e",
+        "review_file_sha256": "2b1b7e87d257df87a02cbfff1f4a26085034d95f9078e66d7726d9351c45169a",
+        "next_component": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_DESIGN_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.584_generic_subject_vm_trace_basis_invariant_transfer_information_value_source-first审查.md",
+        "studies/cognition_subject_vm_trace_basis_invariant_transfer_information_value_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-INPUT-TRANSFER-ASSAY-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation information-value/governance decision. It does not upgrade fresh425 post-hoc prevalence to formal qualification and does not authorize world execution yet."
     }
   ]
 }
