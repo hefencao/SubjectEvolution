@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ASSESS_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_COEXPRESSION_ATTRIBUTION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_COEXPRESSION_ATTRIBUTION_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_DECOMPOSITION_OBSERVER"
   ],
   "experiments": [
     {
@@ -37149,12 +37149,12 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_COEXPRESSION_ATTRIBUTION_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_FROZEN_428_SIGN_AND_DYNAMIC_COEXPRESSION_ATTRIBUTION",
+      "status": "COMPLETE_PRODUCT_SIGN_AND_SAME_ACTIVATION_COMPOSITION_GAP_COMPONENT_OWNER_UNIDENTIFIED_OBSERVER_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
       "new_mechanism": false,
       "purpose": "Attribute fresh428 sign/polarity and same-activation cross-family coexpression losses from frozen bounded raw plus current execution source before any mechanism change or new fresh science.",
       "parent_experiment_id": "ASSESS_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC",
-      "source_doc": "docs/迭代/v0.599_generic_subject_vm_operation_token_candidate_time_coactivation_diagnostic正式评估.md",
+      "source_doc": "docs/迭代/v0.600_generic_subject_vm_operation_token_candidate_time_sign_coexpression_attribution_source-first审查.md",
       "stop_conditions": [
         "Frozen428 raw/source only; no fresh Simulation or assessor rerun.",
         "Preserve formal Action classification and family-specific source-support chains.",
@@ -37167,14 +37167,65 @@
         "shared_runtime_change": false,
         "fresh428_raw_rerun": false,
         "fresh428_assessor_rerun": false,
+        "all_families_structural_equal_executed": true,
+        "all_family_same_port_cancellation_zero": true,
+        "action_negative_only_rows": 87562,
+        "action_executed_zero_rows": 349709,
+        "entity_negative_only_rows": 54633,
+        "entity_executed_zero_rows": 248715,
+        "argument_executed_zero_rows": 156251,
+        "action_entity_coexpression_rows": 3961,
+        "action_argument_coexpression_rows": 2198,
+        "action_item_coexpression_rows": 763,
+        "action_relation_coexpression_rows": 0,
+        "standing_mutated_births": 1704,
+        "ecological_mutated_births": 18,
+        "trace_gate_signed": true,
+        "component_sign_owner_identified": false,
+        "review_canonical_sha256": "79562a008f6ed3b0d15941e82b61c27a31c982f9e04607f55785011daf47df78",
+        "review_file_sha256": "f00342b13dfbd13c86eb1615bab71106ece0d300eded251e9393216f59ad31ed",
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-ASSESSMENT"
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-ASSESSMENT",
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-SIGN-COEXPRESSION-ATTRIBUTION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending frozen-source sign/coexpression attribution.",
+      "result_summary": "Frozen428 attribution excludes trace-host execution and same-port cancellation as dominant explanations. Action/entity losses are product-sign/zero gaps and same-activation cross-family composition remains sparse, but raw does not separate node-value versus trace-gate/input/edge sign owners.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_DECOMPOSITION_OBSERVER"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_DECOMPOSITION_OBSERVER",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_BOUNDED_SIGN_DECOMPOSITION_OBSERVER_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically qualify a bounded study-local observer that decomposes candidate-time trace-token product sign into node-value, trace-gate and execution-input/incoming components without persisting full tapes or changing world state.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_COEXPRESSION_ATTRIBUTION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.600_generic_subject_vm_operation_token_candidate_time_sign_coexpression_attribution_source-first审查.md",
+      "stop_conditions": [
+        "Nonfresh mechanical only; no fresh identity/scientific execution.",
+        "Reuse existing contribution_trace_rows and original activation exactly once; no graph re-execution/shared runtime change.",
+        "Separate node-value sign, trace-gate sign and product sign generically across all token families; do not use task correctness.",
+        "Persist bounded counters only; no all-row node tape/stable IDs.",
+        "Paired observer-on/off world state exact. Selection/V7 HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-SIGN-COEXPRESSION-ATTRIBUTION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending nonfresh bounded sign-decomposition observer preflight.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

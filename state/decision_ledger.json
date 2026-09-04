@@ -6492,6 +6492,18 @@
         "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-ASSESSMENT"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_COEXPRESSION_ATTRIBUTION_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-SIGN-COEXPRESSION-ATTRIBUTION",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_COEXPRESSION_ATTRIBUTION_SOURCE_FIRST",
+      "status": "ACCEPT_COMPONENT_SIGN_IDENTIFIABILITY_GAP_OBSERVER_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.600_generic_subject_vm_operation_token_candidate_time_sign_coexpression_attribution_source-first审查.md",
+      "decision": "Preserve fresh428 formal sign/coexpression result and reject immediate trace sampler/rate/generation/selector changes. Execution coverage is complete for structural trace families and same-port cancellation is zero, but product sign cannot be assigned to node-value versus signed trace/input/edge gates from existing aggregates. Qualify a bounded sign-decomposition observer mechanically before considering any new fresh diagnostic.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-ASSESSMENT",
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-SIGN-COEXPRESSION-ATTRIBUTION"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_DECOMPOSITION_OBSERVER"
     }
   ]
 }

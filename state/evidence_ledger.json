@@ -19167,6 +19167,50 @@
       "claim_boundary": "Fresh428 exploratory mechanism diagnostic only. Formal source-support losses identify sign/coexpression bottlenecks but do not authorize a sampler/rate/generation/selector/binder repair, capability qualification, Selection or V7.",
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_subject_vm_operation_token_candidate_time_coactivation_diagnostic_v1",
       "report_sha256": "389fbda410cdbb299fd7961c939331961c3d9dc7a64e018be7b45b6965bc9123"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-SIGN-COEXPRESSION-ATTRIBUTION",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_COEXPRESSION_ATTRIBUTION_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "PRODUCT_SIGN_AND_SAME_ACTIVATION_COMPOSITION_GAP_COMPONENT_OWNER_UNIDENTIFIED",
+      "source_doc": "docs/迭代/v0.600_generic_subject_vm_operation_token_candidate_time_sign_coexpression_attribution_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "classification": "PRODUCT_SIGN_AND_SAME_ACTIVATION_COMPOSITION_GAP_CONFIRMED_EXECUTION_AND_CANCELLATION_NOT_DOMINANT_COMPONENT_SIGN_OWNER_NOT_IDENTIFIABLE_SIGN_DECOMPOSITION_OBSERVER_PREFLIGHT_NEXT",
+        "all_families_structural_equal_executed": true,
+        "all_family_same_port_cancellation_zero": true,
+        "action_negative_only_rows": 87562,
+        "action_executed_zero_rows": 349709,
+        "entity_negative_only_rows": 54633,
+        "entity_executed_zero_rows": 248715,
+        "argument_executed_zero_rows": 156251,
+        "coexpression_rows": {
+          "action_entity": 3961,
+          "action_argument": 2198,
+          "action_relation": 0,
+          "action_item": 763
+        },
+        "standing_mutated_births": 1704,
+        "ecological_mutated_births": 18,
+        "trace_gate_range": [
+          -1.5,
+          1.5
+        ],
+        "component_sign_owner_identified": false,
+        "review_canonical_sha256": "79562a008f6ed3b0d15941e82b61c27a31c982f9e04607f55785011daf47df78",
+        "review_file_sha256": "f00342b13dfbd13c86eb1615bab71106ece0d300eded251e9393216f59ad31ed",
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_DECOMPOSITION_OBSERVER"
+      },
+      "artifacts": [
+        "docs/迭代/v0.600_generic_subject_vm_operation_token_candidate_time_sign_coexpression_attribution_source-first审查.md",
+        "studies/cognition_subject_vm_operation_token_sign_coexpression_attribution_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-ASSESSMENT"
+      ],
+      "claim_boundary": "Frozen428 bounded raw/source attribution only. Product-sign and same-activation composition gaps are supported; node-value versus trace-gate/input/edge sign owner is not identified. No fresh/mechanism/Selection claim."
     }
   ]
 }

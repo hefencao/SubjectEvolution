@@ -1,0 +1,230 @@
+{
+  "canonical_sha256": "79562a008f6ed3b0d15941e82b61c27a31c982f9e04607f55785011daf47df78",
+  "claim_boundary": "Frozen428 bounded raw/source attribution only. Confirms product-sign and same-activation composition gaps while excluding host-execution and same-port cancellation as dominant explanations. It cannot identify trace-gate versus node-dynamics/input/edge sign owners because component signs and candidate-time genotype were not persisted. No mechanism/rate/generation change, fresh execution, Selection or V7.",
+  "classification": "PRODUCT_SIGN_AND_SAME_ACTIVATION_COMPOSITION_GAP_CONFIRMED_EXECUTION_AND_CANCELLATION_NOT_DOMINANT_COMPONENT_SIGN_OWNER_NOT_IDENTIFIABLE_SIGN_DECOMPOSITION_OBSERVER_PREFLIGHT_NEXT",
+  "decision": {
+    "V7_authorized": false,
+    "binder_repair_supported": false,
+    "bounded_sign_decomposition_observer_preflight_next": true,
+    "candidate_consumer_repair_supported": false,
+    "fresh_execution_authorized": false,
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_DECOMPOSITION_OBSERVER",
+    "rate_or_generation_change_supported": false,
+    "selection_qualification": false,
+    "trace_width_factorization_supported": false
+  },
+  "evidence_class": "SOURCE_FIRST_FROZEN_ATTRIBUTION",
+  "formal": {
+    "action_chain": {
+      "dominant_loss": {
+        "adjacent_losses": {
+          "all_sources->structural": 0,
+          "exact_one->candidate_emitted": 0,
+          "executed->nonzero": 1,
+          "nonzero->positive": 5,
+          "positive->exact_one": 0,
+          "structural->executed": 0
+        },
+        "source_loss": 5,
+        "stage": "nonzero->positive"
+      },
+      "source_support": {
+        "all_sources": 32,
+        "candidate_emitted": 26,
+        "exact_one": 26,
+        "executed": 32,
+        "nonzero": 31,
+        "positive": 26,
+        "structural": 32
+      }
+    },
+    "assessment_canonical_sha256": "aa1d575247649bc5d9e8392d3251449980cddc65db5d863afb5c926632d6977a",
+    "assessment_file_sha256": "389fbda410cdbb299fd7961c939331961c3d9dc7a64e018be7b45b6965bc9123",
+    "classification": "DIAGNOSTIC_COMPLETE_ACTION_CHAIN_DOMINANT_LOSS_NONZERO_TO_POSITIVE",
+    "coexpression_source_support": {
+      "action_argument": {
+        "both_families_positive_somewhere_source_support": 11,
+        "coexpression_source_loss": 9,
+        "same_activation_coexpression_source_support": 2
+      },
+      "action_entity": {
+        "both_families_positive_somewhere_source_support": 16,
+        "coexpression_source_loss": 14,
+        "same_activation_coexpression_source_support": 2
+      },
+      "action_item": {
+        "both_families_positive_somewhere_source_support": 15,
+        "coexpression_source_loss": 14,
+        "same_activation_coexpression_source_support": 1
+      },
+      "action_relation": {
+        "both_families_positive_somewhere_source_support": 7,
+        "coexpression_source_loss": 7,
+        "same_activation_coexpression_source_support": 0
+      }
+    }
+  },
+  "fresh428_assessor_rerun": false,
+  "fresh428_raw_rerun": false,
+  "fresh_scientific_runs": 0,
+  "identifiability": {
+    "candidate_time_genotype_persisted": false,
+    "input_edge_component_signs_persisted_in_raw": false,
+    "negative_product_owner_identified": false,
+    "node_value_sign_persisted_in_raw": false,
+    "standing_or_specific_mutation_cause_identified": false,
+    "token_product": "node_value * node_trace_gate",
+    "trace_gate_sign_persisted_in_raw": false,
+    "zero_product_after_executed_trace_host_means_node_value_zero_when_same_port_cancellation_absent": true
+  },
+  "mutation_context": {
+    "config": {
+      "ecological_owner_probability": 0.01,
+      "edge_gate_signed": true,
+      "gate_max": 1.5,
+      "gate_min": -1.5,
+      "gate_mutation_std": 0.25,
+      "input_gate_signed": true,
+      "node_bias_probability": 0.0,
+      "node_period_probability": 0.0,
+      "node_retention_probability": 0.0,
+      "standing_owner_probability": 0.75,
+      "trace_gate_signed": true
+    },
+    "ecological": {
+      "edge_parameter_mutations": 14,
+      "edge_routing_mutations": 13,
+      "mutated_births": 18,
+      "node_input_address_mutations": 0,
+      "node_input_mutations": 14,
+      "node_input_presence_mutations": 14,
+      "node_operator_mutations": 12,
+      "node_phase_mutations": 8,
+      "node_trace_mutations": 15
+    },
+    "standing": {
+      "edge_parameter_mutations": 1115,
+      "edge_routing_mutations": 1055,
+      "mutated_births": 1704,
+      "node_input_address_mutations": 24,
+      "node_input_mutations": 1129,
+      "node_input_presence_mutations": 1105,
+      "node_operator_mutations": 1104,
+      "node_phase_mutations": 1137,
+      "node_trace_mutations": 1125
+    }
+  },
+  "row_attribution": {
+    "all_families_structural_equal_executed": true,
+    "all_family_same_port_cancellation_zero": true,
+    "coexpression_row_totals": {
+      "action_argument": 2198,
+      "action_entity": 3961,
+      "action_entity_argument": 0,
+      "action_item": 763,
+      "action_relation": 0
+    },
+    "family": {
+      "action": {
+        "cancellation": 0,
+        "cancellation_source_support": 0,
+        "exact_one": 79899,
+        "executed": 520830,
+        "executed_zero_row_source_support": 32,
+        "executed_zero_rows": 349709,
+        "multi_positive": 3660,
+        "negative_only_row_source_support": 28,
+        "negative_only_rows": 87562,
+        "nonzero": 171121,
+        "positive": 83559,
+        "rows": 1319316,
+        "structural": 520830,
+        "structural_equals_executed": true
+      },
+      "argument": {
+        "cancellation": 0,
+        "cancellation_source_support": 0,
+        "exact_one": 23516,
+        "executed": 205761,
+        "executed_zero_row_source_support": 32,
+        "executed_zero_rows": 156251,
+        "multi_positive": 0,
+        "negative_only_row_source_support": 13,
+        "negative_only_rows": 25994,
+        "nonzero": 49510,
+        "positive": 23516,
+        "rows": 1319316,
+        "structural": 205761,
+        "structural_equals_executed": true
+      },
+      "entity": {
+        "cancellation": 0,
+        "cancellation_source_support": 0,
+        "exact_one": 36711,
+        "executed": 340059,
+        "executed_zero_row_source_support": 32,
+        "executed_zero_rows": 248715,
+        "multi_positive": 0,
+        "negative_only_row_source_support": 24,
+        "negative_only_rows": 54633,
+        "nonzero": 91344,
+        "positive": 36711,
+        "rows": 1319316,
+        "structural": 340059,
+        "structural_equals_executed": true
+      },
+      "item": {
+        "cancellation": 0,
+        "cancellation_source_support": 0,
+        "exact_one": 27690,
+        "executed": 248757,
+        "executed_zero_row_source_support": 31,
+        "executed_zero_rows": 190158,
+        "multi_positive": 0,
+        "negative_only_row_source_support": 15,
+        "negative_only_rows": 30909,
+        "nonzero": 58599,
+        "positive": 27690,
+        "rows": 1319316,
+        "structural": 248757,
+        "structural_equals_executed": true
+      },
+      "query": {
+        "cancellation": 0,
+        "cancellation_source_support": 0,
+        "exact_one": 17928,
+        "executed": 71811,
+        "executed_zero_row_source_support": 20,
+        "executed_zero_rows": 42166,
+        "multi_positive": 0,
+        "negative_only_row_source_support": 6,
+        "negative_only_rows": 11717,
+        "nonzero": 29645,
+        "positive": 17928,
+        "rows": 1319316,
+        "structural": 71811,
+        "structural_equals_executed": true
+      },
+      "relation": {
+        "cancellation": 0,
+        "cancellation_source_support": 0,
+        "exact_one": 14695,
+        "executed": 73344,
+        "executed_zero_row_source_support": 18,
+        "executed_zero_rows": 52672,
+        "multi_positive": 0,
+        "negative_only_row_source_support": 5,
+        "negative_only_rows": 5977,
+        "nonzero": 20672,
+        "positive": 14695,
+        "rows": 1319316,
+        "structural": 73344,
+        "structural_equals_executed": true
+      }
+    }
+  },
+  "schema": "se-cognition-subject-vm-operation-token-sign-coexpression-attribution-review-v1",
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0
+}
