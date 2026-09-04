@@ -1,0 +1,328 @@
+{
+  "V7_authorized": false,
+  "canonical_sha256": "be85ae18bda05de1717ff8607ea1c94cac8151f15310513a040a56571e058cbe",
+  "classification": "ENDPOINT_STRUCTURAL_SNAPSHOT_ROUNDTRIP_AND_FUNCTIONAL_REPLAY_RECORDER_MECHANICALLY_QUALIFIED_FRESH_PREREGISTRATION_NEXT",
+  "evidence_class": "MECHANICAL_ENDPOINT_SNAPSHOT_FUNCTIONAL_REPLAY_PREFLIGHT",
+  "fresh_execution_authorized": false,
+  "fresh_scientific_runs": 0,
+  "functional_replay": {
+    "all_24_pre_post_roundtrip_matrices_exact": true,
+    "horizon_ticks": 8,
+    "known_fixture_rows": {
+      "cross_node_delay_one": 2,
+      "cross_node_zero_delay": 1,
+      "same_node": 0,
+      "slot_permuted": 3
+    },
+    "known_fixtures_pass": true,
+    "matrix_digest": "e9f7e41da41d07b0630d85e52b850b12ea541714de5684736ce432d84915c6ae",
+    "matrix_shape": [
+      4,
+      4
+    ],
+    "neutral_rows_zero_matrix": true
+  },
+  "mechanical_endpoint_count": 24,
+  "next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+  "schema": "se-cognition-subject-vm-evolved-structure-functional-replay-recorder-preflight-v1",
+  "selection_qualification": false,
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "snapshot": {
+    "byte_exact_repeat": true,
+    "byte_length": 8244,
+    "field_count": 40,
+    "format": "deterministic-compressed-npz-v1",
+    "manifest": {
+      "__owner_entity_id": {
+        "dtype": "uint64",
+        "shape": [
+          24
+        ]
+      },
+      "__owner_subject_id": {
+        "dtype": "uint64",
+        "shape": [
+          24
+        ]
+      },
+      "edge_bandwidth": {
+        "dtype": "float32",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "edge_delay": {
+        "dtype": "uint16",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "edge_eligibility_gate": {
+        "dtype": "float32",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "edge_eligibility_temporal_mix": {
+        "dtype": "float32",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "edge_expressed": {
+        "dtype": "bool",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "edge_forward_gate": {
+        "dtype": "float32",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "edge_phase_mask": {
+        "dtype": "uint8",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "edge_region": {
+        "dtype": "uint8",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "edge_source": {
+        "dtype": "int32",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "edge_target": {
+        "dtype": "int32",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "node_activation_period": {
+        "dtype": "uint16",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "node_activation_phase": {
+        "dtype": "uint16",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "node_bias": {
+        "dtype": "float32",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "node_eligibility_gate": {
+        "dtype": "float32",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "node_eligibility_temporal_mix": {
+        "dtype": "float32",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "node_expressed": {
+        "dtype": "bool",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "node_feedback_gate": {
+        "dtype": "float32",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "node_feedback_port": {
+        "dtype": "int16",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "node_input_gate": {
+        "dtype": "float32",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "node_input_port": {
+        "dtype": "int16",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "node_modulation_gate": {
+        "dtype": "float32",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "node_operator_id": {
+        "dtype": "uint16",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "node_output_gate": {
+        "dtype": "float32",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "node_output_port": {
+        "dtype": "int16",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "node_plasticity_flags": {
+        "dtype": "uint8",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "node_prediction_gate": {
+        "dtype": "float32",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "node_prediction_port": {
+        "dtype": "int16",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "node_recall_gate": {
+        "dtype": "float32",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "node_recall_port": {
+        "dtype": "int16",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "node_region": {
+        "dtype": "uint8",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "node_retention": {
+        "dtype": "float32",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "node_signal_gate": {
+        "dtype": "float32",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "node_signal_port": {
+        "dtype": "int16",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "node_target_gate": {
+        "dtype": "float32",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "node_target_port": {
+        "dtype": "int16",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "node_trace_gate": {
+        "dtype": "float32",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "node_trace_port": {
+        "dtype": "int16",
+        "shape": [
+          24,
+          16
+        ]
+      },
+      "plasticity_flags": {
+        "dtype": "uint8",
+        "shape": [
+          24,
+          16
+        ]
+      }
+    },
+    "owner_identity_exact": true,
+    "restored_dynamic_state_zero": true,
+    "roundtrip_all_fields_exact": true,
+    "sha256": "a78a82eb579c59aed25e7ba51c3781b37fe86016ef6dfb8ad8789fd5d0a6aec3",
+    "structural_array_count": 38
+  },
+  "source_identity": {
+    "docs/迭代/v0.570_generic_subject_vm_evolved_structure_causal_transfer_audit_design_source-first审查.md": "a642ce69a1bfc8830a009e4f716e9f74b351006d42414e70dc5238cedc6af22f",
+    "src/se/subject_vm/activation.py": "92f4e72ecac819bfaf7a72888420f2512fee648c4bc34358dc5952d1173d73e1",
+    "src/se/subject_vm/storage.py": "1f7d720e3f319febe3b643beb89eb690386dff55aa8f8dc8ee0f583b8d4f8dda"
+  }
+}

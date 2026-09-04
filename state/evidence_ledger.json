@@ -18032,6 +18032,39 @@
         "EVID-SUBJECT-NN-INPUT-TRACE-CAUSAL-TRANSFER-ASSAY-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation audit design only. It freezes endpoint snapshot/replay geometry and estimands but provides no fresh evolved-structure functional prevalence or task benefit."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-FUNCTIONAL-REPLAY-RECORDER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_FUNCTIONAL_REPLAY_RECORDER",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "ENDPOINT_SNAPSHOT_FUNCTIONAL_REPLAY_RECORDER_MECHANICALLY_QUALIFIED",
+      "source_doc": "docs/迭代/v0.571_generic_subject_vm_evolved_structure_functional_replay_recorder机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "mechanical_endpoints": 24,
+        "structural_array_count": 38,
+        "snapshot_bytes": 8244,
+        "roundtrip_all_fields_exact": true,
+        "restored_dynamic_state_zero": true,
+        "all_endpoint_matrices_roundtrip_exact": true,
+        "known_fixtures_pass": true,
+        "neutral_rows_zero_matrix": true,
+        "preflight_canonical_sha256": "be85ae18bda05de1717ff8607ea1c94cac8151f15310513a040a56571e058cbe",
+        "preflight_file_sha256": "992f0f8a39d02cc039bbffa09b1402a2cd976071caec0280e4340e9326bf22c8",
+        "snapshot_npz_sha256": "a78a82eb579c59aed25e7ba51c3781b37fe86016ef6dfb8ad8789fd5d0a6aec3",
+        "byte_exact_rerun": true,
+        "next_component": "PREREGISTER_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
+      },
+      "artifacts": [
+        "docs/迭代/v0.571_generic_subject_vm_evolved_structure_functional_replay_recorder机械预检.md",
+        "studies/cognition_subject_vm_evolved_structure_functional_replay_recorder_preflight_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-CAUSAL-TRANSFER-AUDIT-DESIGN-REVIEW"
+      ],
+      "claim_boundary": "Nonfresh mechanical snapshot/functional replay evidence only; no natural evolved-structure prevalence or task benefit."
     }
   ]
 }

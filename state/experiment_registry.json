@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT_DESIGN_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_FUNCTIONAL_REPLAY_RECORDER",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_FUNCTIONAL_REPLAY_RECORDER"
+    "PREREGISTER_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
   ],
   "experiments": [
     {
@@ -35624,12 +35624,12 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_FUNCTIONAL_REPLAY_RECORDER",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_NONFRESH_ENDPOINT_SNAPSHOT_FUNCTIONAL_REPLAY_RECORDER_PREFLIGHT",
+      "status": "COMPLETE_ENDPOINT_SNAPSHOT_ROUNDTRIP_FUNCTIONAL_REPLAY_RECORDER_MECHANICALLY_QUALIFIED_FRESH_PREREGISTRATION_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically qualify complete endpoint structural snapshot serialization/roundtrip and the frozen 8-tick 4x4 functional replay before any new fresh audit.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT_DESIGN_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.570_generic_subject_vm_evolved_structure_causal_transfer_audit_design_source-first审查.md",
+      "source_doc": "docs/迭代/v0.571_generic_subject_vm_evolved_structure_functional_replay_recorder机械预检.md",
       "stop_conditions": [
         "Nonfresh/zero-Simulation only.",
         "Snapshot every fixed endpoint in the mechanical fixture; no mutation/motif filtering.",
@@ -35651,13 +35651,66 @@
           4
         ],
         "selection_qualification": false,
+        "V7_authorized": false,
+        "preflight_canonical_sha256": "be85ae18bda05de1717ff8607ea1c94cac8151f15310513a040a56571e058cbe",
+        "preflight_file_sha256": "992f0f8a39d02cc039bbffa09b1402a2cd976071caec0280e4340e9326bf22c8",
+        "snapshot_npz_sha256": "a78a82eb579c59aed25e7ba51c3781b37fe86016ef6dfb8ad8789fd5d0a6aec3",
+        "matrix_digest": "e9f7e41da41d07b0630d85e52b850b12ea541714de5684736ce432d84915c6ae",
+        "contract_tests_passed": 6,
+        "byte_exact_rerun": true
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-CAUSAL-TRANSFER-AUDIT-DESIGN-REVIEW",
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-FUNCTIONAL-REPLAY-RECORDER-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Deterministic full-structural NPZ roundtrip is exact; restored dynamic/learned state is zero; all 24 pre/post 8-tick 4x4 matrices are exact and known fixtures pass. Fresh preregistration is next.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
+      ]
+    },
+    {
+      "id": "PREREGISTER_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_FRESH_IDENTITY_AUDIT_AND_TARGET_FREEZE",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Prospectively freeze a fresh realistic-birth evolved-structure functional input→trace audit using all endpoint structural snapshots and independent 8-tick 4x4 assessment.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_FUNCTIONAL_REPLAY_RECORDER",
+      "source_doc": "docs/迭代/v0.571_generic_subject_vm_evolved_structure_functional_replay_recorder机械预检.md",
+      "stop_conditions": [
+        "Select the first clean fresh 32-source family prospectively before writing seed tokens into the study.",
+        "Reuse the v0.564 realistic 1676-birth source-balanced budget and 24 lineages/source exactly.",
+        "Raw execution persists all 768 endpoint full-structural snapshots without computing functional assessment.",
+        "Independent assessor alone computes the frozen 8-tick 4x4 matrices.",
+        "minimum_positive_required=0; zero must close out without pool widening or rate tuning.",
+        "No movement/contact/fitness/Selection/V7 claim."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "future_seed_family_selected": false,
+        "target_frozen": false,
+        "fixed_births": 1676,
+        "source_count": 32,
+        "lineages_per_source": 24,
+        "endpoint_count": 768,
+        "replay_horizon_ticks": 8,
+        "causal_matrix_shape": [
+          4,
+          4
+        ],
+        "minimum_positive_required": 0,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-CAUSAL-TRANSFER-AUDIT-DESIGN-REVIEW"
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-FUNCTIONAL-REPLAY-RECORDER-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending mechanical recorder/replay preflight.",
+      "result_summary": "Pending prospective fresh identity audit and immutable target freeze.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

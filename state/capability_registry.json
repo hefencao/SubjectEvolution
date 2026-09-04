@@ -688,7 +688,7 @@
     },
     {
       "id": "CAP-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
-      "status": "DEVELOPMENT_SUPPORTED_FUNCTIONAL_ASSAY_AND_ENDPOINT_REPLAY_DESIGN_QUALIFIED_RECORDER_PREFLIGHT_NEXT",
+      "status": "DEVELOPMENT_SUPPORTED_ENDPOINT_REPLAY_RECORDER_MECHANICALLY_QUALIFIED_FRESH_FUNCTIONAL_AUDIT_PREREGISTRATION_NEXT",
       "owner": "Existing ActionIntentBatch/ordinary conflict resolver plus world-owned stable-entity materialization; graph candidate provenance is attached only when canonical Action agrees with the ordinary policy proposal",
       "evidence_ids": [
         "EVID-SUBJECT-NN-WORLD-INTENT-OWNER-AUDIT",
@@ -738,10 +738,11 @@
         "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-ASSESSMENT",
         "EVID-SUBJECT-NN-INPUT-TRACE-LINEAGE-ASSEMBLY-REVIEW",
         "EVID-SUBJECT-NN-INPUT-TRACE-CAUSAL-TRANSFER-ASSAY-PREFLIGHT",
-        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-CAUSAL-TRANSFER-AUDIT-DESIGN-REVIEW"
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-CAUSAL-TRANSFER-AUDIT-DESIGN-REVIEW",
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-FUNCTIONAL-REPLAY-RECORDER-PREFLIGHT"
       ],
-      "supports": "Functional input→trace assay mechanics and a lossless all-endpoint 8-tick 4x4 evolved-structure replay design are qualified without mutation/motif filtering.",
-      "does_not_support": "No fresh endpoint structures have yet been recorded under this replay contract; natural functional prevalence, task benefit, Selection and V7 remain unqualified."
+      "supports": "Lossless deterministic endpoint structural recording and path-agnostic functional replay are mechanically qualified on production-valid fixtures.",
+      "does_not_support": "Fresh evolved-structure functional prevalence is not yet measured; movement/contact/fitness benefit, Selection and V7 remain unqualified."
     },
     {
       "id": "CAP-SUBJECT-NN-PREMASK-RESOURCE-EXCHANGE-CONTROL",

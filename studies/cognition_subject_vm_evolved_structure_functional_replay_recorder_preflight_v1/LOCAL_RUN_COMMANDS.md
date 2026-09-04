@@ -1,0 +1,4 @@
+```bash
+python studies/cognition_subject_vm_evolved_structure_functional_replay_recorder_preflight_v1/preflight.py
+python -m pytest -q studies/cognition_subject_vm_evolved_structure_functional_replay_recorder_preflight_v1/test_contract.py
+```
