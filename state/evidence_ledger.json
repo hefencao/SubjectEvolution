@@ -17072,6 +17072,103 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-ADDRESS-WIRING-EVOLVABILITY-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation source/config review only. It blocks a fresh ecological supply target that would silently rely on a study-only carrier, identifies the production empty-founder absorbing state under carrier-preserving evolution, and confirms an already-qualified generic clean-graph topology/trace owner can be composed with current unified cognition at zero non-SubjectVM config diff with NGLK off. It does not qualify ecological supply, world behavior, contact/reproduction/fitness, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-UNIFIED-TOPOLOGY-GENESIS-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_UNIFIED_TOPOLOGY_GENESIS",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "UNASSISTED_CURRENT_UNIFIED_TOPOLOGY_GENESIS_MECHANICALLY_QUALIFIED_EMPTY_CONTROL_EXACT_GENERIC_GENESIS_HEALTHY",
+      "source_doc": "docs/迭代/v0.551_current-observed_entity_targeted_move_social_unassisted_unified_topology_genesis机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "mechanical_seeds": [
+          5510001,
+          5510002,
+          5510003
+        ],
+        "lineages_per_seed": 16,
+        "replacement_generations": 4,
+        "mechanical_birth_executions_total": 576,
+        "fresh_scientific_runs": 0,
+        "future_seed_family_selected": false,
+        "fixed_or_random_scaffold_used": false,
+        "nglk_enabled": false,
+        "standing_source_health_owner_probability": 0.75,
+        "ecological_owner_probability_executed": false,
+        "generic_field_probability": 0.65,
+        "preflight_canonical_sha256": "c5790f79968d1840be7363c1d91d76b5097b2bffaddafb788e3337767427dd96",
+        "preflight_file_sha256": "fbf11dbfa23411abb6f1b880162254da094d36a164b648d46bd96efb5e84b21c",
+        "all_zero_controls_exact_empty": true,
+        "all_variation_seeds_qualified": true,
+        "all_repeatability_exact": true,
+        "all_registered_genesis_mutation_families_exercised": true,
+        "panel_mutation_totals": {
+          "node_expression_mutations": 98,
+          "node_operator_mutations": 83,
+          "node_phase_mutations": 83,
+          "node_input_mutations": 80,
+          "node_trace_mutations": 95,
+          "node_output_mutations": 86,
+          "node_modulation_mutations": 82,
+          "edge_expression_mutations": 101,
+          "edge_routing_mutations": 72,
+          "edge_parameter_mutations": 76
+        },
+        "final_node_subject_counts": [
+          15,
+          15,
+          14
+        ],
+        "final_edge_subject_counts": [
+          15,
+          15,
+          13
+        ],
+        "final_input_subject_counts": [
+          13,
+          14,
+          13
+        ],
+        "final_trace_subject_counts": [
+          14,
+          15,
+          14
+        ],
+        "final_action_output_subject_counts": [
+          14,
+          12,
+          10
+        ],
+        "final_relation_capable_counts": [
+          4,
+          3,
+          5
+        ],
+        "direct_structural_inheritance_exact": true,
+        "clone_exact": true,
+        "checkpoint_exact": true,
+        "physical_cost_closed_form_exact": true,
+        "descriptive_final_direct_matching_address_nodes": 0,
+        "descriptive_projection_used_for_qualification": false,
+        "ecological_supply_qualified": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_ECOLOGICAL_TOPOLOGY_SUPPLY_BUDGET_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.551_current-observed_entity_targeted_move_social_unassisted_unified_topology_genesis机械预检.md",
+        "studies/cognition_entity_targeted_movement_unassisted_unified_topology_genesis_preflight_v1/README.md",
+        "studies/cognition_entity_targeted_movement_unassisted_unified_topology_genesis_preflight_v1/LOCAL_RUN_COMMANDS.md",
+        "studies/cognition_entity_targeted_movement_unassisted_unified_topology_genesis_preflight_v1/preflight.py",
+        "studies/cognition_entity_targeted_movement_unassisted_unified_topology_genesis_preflight_v1/test_contract.py",
+        "studies/cognition_entity_targeted_movement_unassisted_unified_topology_genesis_preflight_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-FOUNDER-TOPOLOGY-REVIEW"
+      ],
+      "claim_boundary": "Nonfresh zero-Simulation mechanical source-health only. It proves current-unified generic topology/trace evolution can grow bounded generic graph structure from the true empty founder with exact controls/heredity/repeatability/cost. The zero narrow address projection is descriptive and non-gating. Ecological 0.01 supply, world behavior, contact/reproduction/fitness, Selection and V7 remain unqualified."
     }
   ]
 }

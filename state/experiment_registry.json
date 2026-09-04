@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_FOUNDER_TOPOLOGY_BASELINE_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_UNIFIED_TOPOLOGY_GENESIS",
   "next_experiment_ids": [
-    "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_UNIFIED_TOPOLOGY_GENESIS"
+    "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_ECOLOGICAL_TOPOLOGY_SUPPLY_BUDGET_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -34589,12 +34589,12 @@
     {
       "id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_UNIFIED_TOPOLOGY_GENESIS",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_ZERO_SIMULATION_UNASSISTED_UNIFIED_TOPOLOGY_GENESIS_PREFLIGHT",
+      "status": "COMPLETE_UNASSISTED_CURRENT_UNIFIED_TOPOLOGY_GENESIS_MECHANICALLY_QUALIFIED_ECOLOGICAL_BUDGET_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically verify that current unified cognition plus the already-qualified generic de-novo topology/trace owner can grow bounded generic graph structure from the real empty SubjectVM founder state with NGLK off, preserving exact heredity, identity, cost and config isolation before any fresh ecological supply preregistration.",
       "parent_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_FOUNDER_TOPOLOGY_BASELINE_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.550_current-observed_entity_targeted_move_social_unassisted_founder_topology_source-first审查.md",
+      "source_doc": "docs/迭代/v0.551_current-observed_entity_targeted_move_social_unassisted_unified_topology_genesis机械预检.md",
       "stop_conditions": [
         "Nonfresh fixed mechanical identities only; Simulation/world/fresh science remain zero.",
         "Start from SubjectVMRuntime.initialize empty graph; do not prime fixed/random scaffold.",
@@ -34617,13 +34617,79 @@
         "ecological_supply_execution_authorized": false,
         "shared_runtime_change_authorized": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "mechanical_seeds": [
+          5510001,
+          5510002,
+          5510003
+        ],
+        "mechanical_seed_count": 3,
+        "lineages_per_seed": 16,
+        "replacement_generations": 4,
+        "mechanical_birth_executions_total": 576,
+        "preflight_canonical_sha256": "c5790f79968d1840be7363c1d91d76b5097b2bffaddafb788e3337767427dd96",
+        "preflight_file_sha256": "fbf11dbfa23411abb6f1b880162254da094d36a164b648d46bd96efb5e84b21c",
+        "preflight_runner_file_sha256": "bea1ce02ec6022c67a66b693b966c47e1f4a2dde20d0326b1cd05b4623afed07",
+        "contract_test_file_sha256": "b5c5aa4d8d98516d309a711e3b24e8de4dd7df42bff4656b6a8009b915211d36",
+        "all_seeds_qualified": true,
+        "all_genesis_mutation_families_exercised": true,
+        "descriptive_matching_address_nodes": 0,
+        "descriptive_address_projection_gating": false,
+        "byte_exact_repeated_preflight": true,
+        "ecological_supply_qualified": false,
+        "next_p0": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_ECOLOGICAL_TOPOLOGY_SUPPLY_BUDGET_SOURCE_FIRST"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-FOUNDER-TOPOLOGY-REVIEW",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-UNIFIED-TOPOLOGY-GENESIS-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Nonfresh zero-Simulation preflight qualifies current-unified unassisted graph genesis: 3/3 zero controls remain exact empty, 3/3 standing source-health arms grow bounded node/edge/input/trace/output structure from the true empty founder, all ten registered genesis mutation families have panel exposure, repeatability/clone/checkpoint/direct structural inheritance/cost are exact. The narrow final address-matching projection is 0 and is explicitly non-gating. Ecological 0.01 supply remains unqualified; next is source-first realistic opportunity-budget review.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_ECOLOGICAL_TOPOLOGY_SUPPLY_BUDGET_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_ECOLOGICAL_TOPOLOGY_SUPPLY_BUDGET_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIMULATION_ECOLOGICAL_TOPOLOGY_SUPPLY_BUDGET_ESTIMAND_REVIEW",
+      "evidence_class": "SOURCE_DESIGN_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Design a result-blind, ordinary-opportunity-scale fresh ecological topology structural-supply audit after unassisted current-unified graph genesis is mechanically qualified, without turning rare motif probability into a lottery-scale birth budget.",
+      "parent_experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_UNIFIED_TOPOLOGY_GENESIS",
+      "source_doc": "docs/迭代/v0.551_current-observed_entity_targeted_move_social_unassisted_unified_topology_genesis机械预检.md",
+      "stop_conditions": [
+        "Zero Simulation/world/fresh supply; do not select a fresh identity family during the review.",
+        "Use ordinary accepted-birth opportunity as budget authority; do not invert the v0.549/v0.551 address-motif frequency to choose a budget.",
+        "Account explicitly for fresh422 having 1,676 recorded accepted births through tick1000 but no scheduled 1000→1024 birth window in evolution_progress.",
+        "Design source-balanced neutral sequential inheritance from true empty founders; no fixed/random scaffold and NGLK OFF.",
+        "Keep ecological topology owner=0.01 and generic field=0.65 exactly; no standing rescue, rate tuning, pool widening or run-until-positive.",
+        "Primary estimand should expose generic genesis/survival and address-relevant partial supply layers rather than rely solely on one exact direct motif.",
+        "No world benefit, contact/reproduction/fitness, Selection or V7 claim."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "fresh_identity_family_selected": false,
+        "fresh_structural_supply_read": false,
+        "recorded_fresh422_birth_opportunity_through_tick1000": 1676,
+        "fresh422_birth_window_complete_through_tick1024": false,
+        "ecological_topology_owner_probability": 0.01,
+        "generic_field_probability": 0.65,
+        "nglk_enabled": false,
+        "fixed_or_random_scaffold_allowed": false,
+        "standing_rescue_allowed": false,
+        "rate_tuning_authorized": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-FOUNDER-TOPOLOGY-REVIEW"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-UNIFIED-TOPOLOGY-GENESIS-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending nonfresh mechanical preflight; no fresh identities selected and no ecological supply executed.",
+      "result_summary": "Pending zero-Simulation source/design review; no fresh ecological structural supply or identity family has been consumed.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
