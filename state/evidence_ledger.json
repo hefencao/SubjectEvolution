@@ -15740,6 +15740,61 @@
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1",
       "execution_file_sha256": "d2599f50bf3bf18dca27962de7e958064ad59324d6543737997f40ec885bf9de",
       "raw_record_identity_manifest_sha256": "6521f632f7d17ccf63e1ad3d708cbda8003136bc257d00c0bc2cc89d0e327f19"
+    },
+    {
+      "id": "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT",
+      "experiment_id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL",
+      "evidence_class": "FORMAL_ASSESSMENT",
+      "status": "COMMON_EXPOSURE_SUPPORTED_POSITIVE_ENTITY_TARGETED_MOVEMENT_CONTACT_PERSISTENCE_EFFECT_NOT_QUALIFIED_SPARSE_NATURAL_ACTIVATION_ATTRIBUTION_NEXT",
+      "source_doc": "docs/results/SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVEMENT_COMMON_PREHISTORY_CAUSAL_PANEL.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": true,
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1",
+      "assessment_file_sha256": "d15caa56af3c743acdd564430c66175121eb29170b8d2fdf68a6eaa16ab9cabb",
+      "artifact_manifest_file_sha256": "e409cd7d3ec3a59e32b090bdef5e9cceb84a9fd494dfcff95630ec6ff0f3219b",
+      "findings": {
+        "assessment_canonical_sha256": "57bed990b69d2dbc0c73684cd332477e9f805f7108e6cf9bfe78d86b2fe9bbe9",
+        "artifact_manifest_canonical_sha256": "6378853ea7d8b6c015361a37fa5df47f1ae4148668d08b8f5b6333f95d868e19",
+        "source_count": 32,
+        "effective_steering_exposure_source_count": 8,
+        "minimum_effective_steering_exposure_sources": 8,
+        "support_sufficient": true,
+        "landmark_pair_count_total": 8,
+        "positive_all_source_D_contact256_count": 7,
+        "zero_all_source_D_contact256_count": 24,
+        "negative_all_source_D_contact256_count": 1,
+        "required_positive_all_source_D_contact256_count": 24,
+        "all_source_D_contact256_median": 0.0,
+        "all_source_D_contact256_mean": 0.0301513671875,
+        "all_source_D_contact256_min": -0.07421875,
+        "all_source_D_contact256_max": 0.5625,
+        "development_grade_positive_contact_persistence_effect": false,
+        "exposed_only_descriptive_positive_count": 7,
+        "exposed_only_descriptive_negative_count": 1,
+        "exposed_only_descriptive_median": 0.068359375,
+        "exposed_only_descriptive_mean": 0.12060546875,
+        "exposed_only_is_preregistered_primary": false,
+        "detected_contact_fraction_1_256_delta_mean_exposed": 0.02978515625,
+        "detected_contact_fraction_1_256_delta_median_exposed": 0.0078125,
+        "repeated_targeted_steering_events_delta_mean_exposed": 4.625,
+        "repeated_targeted_steering_events_delta_median_exposed": 0.5,
+        "joint_pair_realizations_delta_mean_exposed": 0.0,
+        "cross_structural_two_parent_birth_delta_mean_exposed": -0.125,
+        "final_alive_delta_mean_exposed": 0.0,
+        "secondary_can_rescue_primary": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_CONTACT_PERSISTENCE_ATTRIBUTION_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/assessment.json",
+        "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/artifact_manifest.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-RAW-EXECUTION"
+      ],
+      "claim_boundary": "Formal assessment rejects development-grade positive qualification for the preregistered all-source D_contact256 effect: natural steering-effective support is only 8/32 and all-source direction is 7 positive / 24 zero / 1 negative with median 0. Exposed-only 7/8 positive is descriptive mediator evidence only and cannot replace the primary. The result does not qualify heterotypic contact, reproduction, fitness, Selection/V7 or justify parameter/window/seed rescue."
     }
   ]
 }

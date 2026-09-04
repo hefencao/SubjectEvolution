@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL",
+  "active_experiment_id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL",
   "next_experiment_ids": [
-    "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL"
+    "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_CONTACT_PERSISTENCE_ATTRIBUTION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -33170,12 +33170,12 @@
     {
       "id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL",
       "type": "FORMAL_ASSESSMENT",
-      "status": "PENDING_SINGLE_USE_INDEPENDENT_RAW_ONLY_ASSESSMENT",
+      "status": "COMPLETE_COMMON_EXPOSURE_SUPPORTED_POSITIVE_ENTITY_TARGETED_MOVEMENT_CONTACT_PERSISTENCE_EFFECT_NOT_QUALIFIED_SPARSE_NATURAL_ACTIVATION_ATTRIBUTION_NEXT_SELECTION_HOLD",
       "evidence_class": "FRESH_CAUSAL_PANEL_ASSESSMENT",
       "new_mechanism": false,
       "purpose": "Run the preregistered independent raw-only assessor exactly once over the completed 419xxx current-observed entity-targeted movement common-prehistory raw root without rerunning or mutating any source.",
       "parent_experiment_id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL",
-      "source_doc": "docs/迭代/v0.530_current-observed_entity_targeted_move_social_common-prehistory_causal_panel_raw_execution.md",
+      "source_doc": "docs/results/SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVEMENT_COMMON_PREHISTORY_CAUSAL_PANEL.md",
       "stop_conditions": [
         "Consume only the existing completed 419xxx result root and exact frozen target; never rerun, resume, overwrite or mutate any 419xxx seed source.",
         "Require 32/32 records, zero partials, exact record/target identities, frozen execution SHA/raw identity digest, and execution assessment=false before launch.",
@@ -33196,14 +33196,82 @@
         "assessment_single_use": true,
         "source_rerun_authorized": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "assessment_canonical_sha256": "57bed990b69d2dbc0c73684cd332477e9f805f7108e6cf9bfe78d86b2fe9bbe9",
+        "assessment_file_sha256": "d15caa56af3c743acdd564430c66175121eb29170b8d2fdf68a6eaa16ab9cabb",
+        "artifact_manifest_canonical_sha256": "6378853ea7d8b6c015361a37fa5df47f1ae4148668d08b8f5b6333f95d868e19",
+        "artifact_manifest_file_sha256": "e409cd7d3ec3a59e32b090bdef5e9cceb84a9fd494dfcff95630ec6ff0f3219b",
+        "effective_steering_exposure_source_count": 8,
+        "minimum_effective_steering_exposure_sources": 8,
+        "positive_all_source_D_contact256_count": 7,
+        "zero_all_source_D_contact256_count": 24,
+        "negative_all_source_D_contact256_count": 1,
+        "required_positive_all_source_D_contact256_count": 24,
+        "all_source_D_contact256_median": 0.0,
+        "all_source_D_contact256_mean": 0.0301513671875,
+        "development_grade_positive_contact_persistence_effect": false,
+        "exposed_only_descriptive_positive_count": 7,
+        "exposed_only_descriptive_median": 0.068359375,
+        "exposed_only_is_primary": false,
+        "next_p0": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_CONTACT_PERSISTENCE_ATTRIBUTION_SOURCE_FIRST"
       },
       "evidence_ids": [
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION",
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-RAW-EXECUTION"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-RAW-EXECUTION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Independent single-use assessment complete. Steering-effective natural exposure is 8/32, exactly the support floor. All-source D_contact256 has 7 positive / 24 zero / 1 negative sources versus required 24 positive; median=0 and mean=+0.0301513671875, so the development-grade positive contact-persistence effect is not qualified. Exposed-only 7/8 positive is descriptive only. Route next to zero-Simulation natural-activation/contact-funnel attribution; Selection/V7 HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_CONTACT_PERSISTENCE_ATTRIBUTION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_CONTACT_PERSISTENCE_ATTRIBUTION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIMULATION_FROZEN_RAW_NATURAL_ACTIVATION_CONTACT_PERSISTENCE_ATTRIBUTION",
+      "evidence_class": "FROZEN_RAW_SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Use only frozen 419xxx raw/assessment artifacts to locate where natural current-observed entity-targeted MOVE_SOCIAL activation becomes sparse and where contact persistence fails to convert into reproduction, before considering any new owner or parameter change.",
+      "parent_experiment_id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL",
+      "source_doc": "docs/results/SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVEMENT_COMMON_PREHISTORY_CAUSAL_PANEL.md",
+      "stop_conditions": [
+        "Zero Simulation/world steps and no source rerun, resume, reassessment or mutation of frozen 419xxx artifacts.",
+        "Do not extend the 1024 search/follow-up windows, replace seeds, change support/direction gates, or redefine the primary as exposed-only.",
+        "Decompose graph target candidate -> ordinary sampled MOVE_SOCIAL equality -> current/live target -> would-be applied -> steering-changed -> repeated steering -> detected/physical contact -> reproduction candidacy/joint realization.",
+        "Structural class/genotype/lineage/fitness may be observer-only downstream attribution; never use them as target/source/treatment selectors.",
+        "Do not change movement cost/speed, sensing/locality, population, reproduction economics or admit mate-search/hidden target oracle in this review.",
+        "Any newly inferred owner gap requires a separate mechanism-admission review; Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1",
+        "target_canonical_sha256": "cd0b83f98227afdeef4098f8845a65943f4d20168504be7c459f9ece1389ce65",
+        "execution_file_sha256": "d2599f50bf3bf18dca27962de7e958064ad59324d6543737997f40ec885bf9de",
+        "raw_record_identity_manifest_sha256": "6521f632f7d17ccf63e1ad3d708cbda8003136bc257d00c0bc2cc89d0e327f19",
+        "assessment_canonical_sha256": "57bed990b69d2dbc0c73684cd332477e9f805f7108e6cf9bfe78d86b2fe9bbe9",
+        "assessment_file_sha256": "d15caa56af3c743acdd564430c66175121eb29170b8d2fdf68a6eaa16ab9cabb",
+        "artifact_manifest_canonical_sha256": "6378853ea7d8b6c015361a37fa5df47f1ae4148668d08b8f5b6333f95d868e19",
+        "artifact_manifest_file_sha256": "e409cd7d3ec3a59e32b090bdef5e9cceb84a9fd494dfcff95630ec6ff0f3219b",
+        "effective_steering_exposure_source_count": 8,
+        "all_source_positive_count": 7,
+        "all_source_zero_count": 24,
+        "all_source_negative_count": 1,
+        "all_source_median": 0.0,
+        "raw_read_only": true,
+        "parameter_changes_authorized": false,
+        "new_mechanism_admission_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending independent single-use raw-only assessment. The 419xxx raw panel is mechanically complete; no steering-support, D_contact256 or secondary scientific qualification has been computed in machine state.",
+      "result_summary": "Pending zero-Simulation frozen-raw attribution. Formal assessment shows sparse steering-effective natural activation (8/32), an exposed-only positive descriptive tendency (7/8), but no qualified all-source contact-persistence effect and no qualifying reproduction/fitness consequence.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

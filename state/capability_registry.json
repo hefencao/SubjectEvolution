@@ -688,7 +688,7 @@
     },
     {
       "id": "CAP-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
-      "status": "DEVELOPMENT_SUPPORTED_ENTITY_TARGETED_MOVEMENT_INTENT_PROPAGATION_FULL_VALIDATED",
+      "status": "DEVELOPMENT_SUPPORTED_ENTITY_TARGETED_MOVEMENT_INTENT_PROPAGATION_FULL_VALIDATED_NATURAL_STEERING_SPARSE_CONTACT_EFFECT_NOT_ALL_SOURCE_QUALIFIED",
       "owner": "Existing ActionIntentBatch/ordinary conflict resolver plus world-owned stable-entity materialization; graph candidate provenance is attached only when canonical Action agrees with the ordinary policy proposal",
       "evidence_ids": [
         "EVID-SUBJECT-NN-WORLD-INTENT-OWNER-AUDIT",
@@ -698,10 +698,11 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-PREFLIGHT",
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ENGINEERING",
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-ACTIVATION-REVIEW-INTEGRATION-DEFECT",
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-INTENT-PROPAGATION-REPAIR"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-INTENT-PROPAGATION-REPAIR",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT"
       ],
-      "supports": "Default-off graph-candidate Action/stable-target transport and fail-closed materialization remain supported. The v0.525 integration defect is repaired at 0.280.0: mediator-modified intents are rebound before downstream world movement, a real Simulation.step fixture proves target bearing reaches physical displacement, and mandatory FULL validates the final shared-runtime tree.",
-      "does_not_support": "Natural target supply sufficiency; nonlocal discovery/GPS; mate/genotype/lineage/fitness selection; proven contact-duration, heterotypic-contact, reproduction or fitness effect; Goal/solver/value/Q, Selection or V7."
+      "supports": "Default-off graph-candidate Action/stable-target transport and fail-closed materialization remain supported. The 0.280.0 intent-propagation repair reaches physical displacement. Fresh 419xxx common-prehistory assessment measures steering-effective natural activation in 8/32 sources; among those exposed sources 7/8 have positive D_contact256 descriptively, confirming the owner can alter local target interaction trajectories when naturally activated.",
+      "does_not_support": "Natural target-bearing activation breadth is sufficient only at the preregistered minimum (8/32), and the all-source positive contact-persistence qualification failed at 7 positive / 24 zero / 1 negative with median 0. This does not support general contact-duration, heterotypic-contact, reproduction or fitness benefit; mate/genotype/lineage/fitness selection; nonlocal discovery/GPS; Goal/solver/value/Q; Selection or V7."
     },
     {
       "id": "CAP-SUBJECT-NN-PREMASK-RESOURCE-EXCHANGE-CONTROL",

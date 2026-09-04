@@ -5664,6 +5664,18 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-RAW-EXECUTION"
       ],
       "next_p0": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT",
+      "experiment_id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL",
+      "status": "REJECT_DEVELOPMENT_GRADE_POSITIVE_ALL_SOURCE_CONTACT_PERSISTENCE_EFFECT_ACCEPT_SPARSE_NATURAL_ACTIVATION_ATTRIBUTION_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/results/SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVEMENT_COMMON_PREHISTORY_CAUSAL_PANEL.md",
+      "decision": "Accept the frozen single-use 419xxx formal assessment. Steering-effective natural exposure reaches the preregistered minimum at 8/32, but all-source D_contact256 is only 7 positive / 24 zero / 1 negative with median 0, so the positive contact-persistence effect is not qualified. Exposed-only 7/8 positive is a descriptive clue that physical bearing expression may work when naturally activated, not a replacement primary. Do not extend windows, replace seeds, retune gates/parameters or admit hidden mate/target selection. Route next only to zero-Simulation frozen-raw activation/contact-funnel attribution; Selection/V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-RAW-EXECUTION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT"
+      ],
+      "next_p0": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_CONTACT_PERSISTENCE_ATTRIBUTION_SOURCE_FIRST"
     }
   ]
 }
