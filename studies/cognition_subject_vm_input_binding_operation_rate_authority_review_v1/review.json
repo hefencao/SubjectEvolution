@@ -1,0 +1,93 @@
+{
+  "authority_facts": {
+    "ecological_owner_anchor_001": true,
+    "generic_topology_field_anchor_065": true,
+    "nglk_input_is_generic_node_local_field": true,
+    "presence_admitted_as_generic_topology_field_operation": true,
+    "production_unified_repeats_anchors": true,
+    "standing_owner_anchor_075": true
+  },
+  "canonical_sha256": "8ecc0b18233946554a3350a12e420f0342bca4517ac343730ba9c406a5c5e999",
+  "combined_operation_mass_boundary": {
+    "at_least_one_operation_gate_upper_bound": 0.8775000000000001,
+    "per_field_anchor": 0.65,
+    "preserves_historical_single_input_field_total_incidence": false,
+    "realized_change_bound_owner": "v0.559 presence-priority atomic composition",
+    "realized_changes_per_host_birth_max": 1,
+    "reason": "presence is an admitted additional generic field operation; reusing the per-field anchor adds a degree of freedom rather than preserving the old single-field union mass"
+  },
+  "decision": {
+    "V7_authorized": false,
+    "address_field_probability": 0.65,
+    "classification": "GENERIC_TOPOLOGY_FIELD_RATE_AUTHORITY_TRANSFERS_TO_INPUT_PRESENCE_STANDING_ECOLOGICAL_PROFILE_PREFLIGHT_NEXT",
+    "ecological_owner_probability": 0.01,
+    "fresh_supply_authorized": false,
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_PRODUCTION_PROFILE_COMPOSITION",
+    "presence_field_probability_authorized_for_profile_preflight": 0.65,
+    "production_rate_profile_authority_identified": true,
+    "selection_qualification": false,
+    "standing_owner_probability": 0.75
+  },
+  "evidence_class": "SOURCE_ARCHITECTURE_RATE_AUTHORITY_REVIEW",
+  "fresh_scientific_runs": 0,
+  "future_seed_family_selected": false,
+  "production_profile_candidates": {
+    "ecological": {
+      "address_field_probability": 0.65,
+      "config_diff_from_current_production": {
+        "topology_evolution.node_input_address_mutation_schema": [
+          "legacy-flat-v1",
+          "schema-factorized-operations-v1"
+        ],
+        "topology_evolution.node_input_presence_probability": [
+          0.0,
+          0.65
+        ]
+      },
+      "legacy_disable_probability": 0.0,
+      "nglk": {
+        "enabled": true,
+        "schema": "generic-node-local-birth-mutation-host-linkage-v1"
+      },
+      "owner_mutation_probability": 0.01,
+      "presence_field_probability": 0.65,
+      "schema": "schema-factorized-operations-v1",
+      "valid": true
+    },
+    "standing": {
+      "address_field_probability": 0.65,
+      "config_diff_from_current_production": {
+        "topology_evolution.node_input_address_mutation_schema": [
+          "legacy-flat-v1",
+          "schema-factorized-operations-v1"
+        ],
+        "topology_evolution.node_input_presence_probability": [
+          0.0,
+          0.65
+        ]
+      },
+      "legacy_disable_probability": 0.0,
+      "nglk": {
+        "enabled": true,
+        "schema": "generic-node-local-birth-mutation-host-linkage-v1"
+      },
+      "owner_mutation_probability": 0.75,
+      "presence_field_probability": 0.65,
+      "schema": "schema-factorized-operations-v1",
+      "valid": true
+    }
+  },
+  "schema": "se-cognition-subject-vm-input-binding-operation-rate-authority-review-v1",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_identity": {
+    "docs/迭代/v0.431_existing_generic_birth_mutation_profiles_full_support_source-first审查.md": "2f93573f4761516ca596429d0ca2101beaf47a1bf4411a5574c52d824978d300",
+    "docs/迭代/v0.456_generic_node_local_birth_mutation_host_linkage工程实现.md": "6b81b2c1927c080da1a1d807c302b908d85391b4efdc6369e9bbe268c887739f",
+    "docs/迭代/v0.458_production_f1_unified_subject_vm_profile工程实现.md": "caa6515057e8d9377e2b63c726109116c832730cf9d1f019bc984564647d6e7b",
+    "docs/迭代/v0.558_generic_subject_vm_input_binding_state_address_mutation_factorization_mechanism_admission_source-first审查.md": "a5ef60b46c00094662b2d0d6701de655dfe1b38af3bc22814764c94c09323f8b",
+    "docs/迭代/v0.561_generic_subject_vm_input_binding_presence_address_operation_factorization工程实现.md": "6f85330a34fab97680e25bb7b9dbfdc7d8e50d0266ce7b4a4f0f8c53cee1f814",
+    "src/se/experiments/catalytic_feedback_network_incubation_f1.py": "56a7d2665b7d44bdf04786542aeccb28f541fe5d65119de70ea16758ef27c417",
+    "src/se/subject_vm/config.py": "9444b5700d199bb8fe91a8ce2151a878e1b783d0538bb938f489c6b430634d78",
+    "src/se/subject_vm/lifecycle.py": "f70453e2405a0a4432ba74c713d4a4f28f5715fd716d399109a70137f0215c18"
+  }
+}

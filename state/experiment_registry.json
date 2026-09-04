@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ENGINEER_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_DEFAULT_OFF",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_OPERATION_PRODUCTION_RATE_AUTHORITY_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_OPERATION_PRODUCTION_RATE_AUTHORITY_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_PRODUCTION_PROFILE_COMPOSITION"
   ],
   "experiments": [
     {
@@ -35239,12 +35239,12 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_OPERATION_PRODUCTION_RATE_AUTHORITY_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIMULATION_PRODUCTION_RATE_AUTHORITY_REVIEW",
+      "status": "COMPLETE_GENERIC_FIELD_RATE_AUTHORITY_IDENTIFIED_PRODUCTION_PROFILE_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
       "new_mechanism": false,
       "purpose": "Review task-neutral production rate/profile authority for the accepted input binding presence/address operation factorization before any source-health or fresh ecological supply execution.",
       "parent_experiment_id": "ENGINEER_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_DEFAULT_OFF",
-      "source_doc": "docs/迭代/v0.561_generic_subject_vm_input_binding_presence_address_operation_factorization工程实现.md",
+      "source_doc": "docs/迭代/v0.562_generic_subject_vm_input_binding_operation_rate_authority_source-first审查.md",
       "stop_conditions": [
         "Zero-Simulation/source-first only; no fresh/source-health/ecological execution.",
         "Do not select presence/address rates from MOVE_SOCIAL/currentness/contact/fitness outcomes.",
@@ -35258,16 +35258,56 @@
         "fresh_scientific_runs": 0,
         "future_seed_family_selected": false,
         "shared_runtime_change": false,
-        "production_rate_selected": false,
+        "production_rate_selected": true,
         "task_outcome_weighting_allowed": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING"
+        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING",
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-PRODUCTION-RATE-AUTHORITY-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first production rate/profile authority review after FULL-accepted default-off engineering. No production rate or fresh execution is authorized.",
+      "result_summary": "Zero-Simulation review identifies task-neutral rate authority: presence and address use generic field anchor 0.65; standing/ecological topology owner incidence remains 0.75/0.01. Production composition changes only operations schema + presence field. Combined operation-gate mass can reach 0.8775 and is explicitly not old single-field intensity preservation. Fresh execution remains HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_PRODUCTION_PROFILE_COMPOSITION"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_PRODUCTION_PROFILE_COMPOSITION",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_NONFRESH_ZERO_SIMULATION_PRODUCTION_PROFILE_COMPOSITION_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically qualify standing/ecological production profile composition for FULL-accepted input presence/address operations using fixed nonfresh identities before any fresh supply run.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_OPERATION_PRODUCTION_RATE_AUTHORITY_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.562_generic_subject_vm_input_binding_operation_rate_authority_source-first审查.md",
+      "stop_conditions": [
+        "Zero-Simulation/nonfresh only; no scientific world execution.",
+        "Use existing anchors exactly: presence/address=0.65, standing owner=0.75, ecological owner=0.01.",
+        "Do not expand identity budget based on positive/zero outcomes.",
+        "Verify NGLK host, stream isolation, accounting/cost and legacy/tree-q compatibility.",
+        "Fresh supply, Selection and V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "future_seed_family_selected": false,
+        "shared_runtime_change": false,
+        "standing_owner_probability": 0.75,
+        "ecological_owner_probability": 0.01,
+        "address_field_probability": 0.65,
+        "presence_field_probability": 0.65,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-PRODUCTION-RATE-AUTHORITY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending fixed-identity nonfresh mechanical production-profile composition preflight.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

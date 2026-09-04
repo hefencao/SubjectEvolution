@@ -688,7 +688,7 @@
     },
     {
       "id": "CAP-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
-      "status": "DEVELOPMENT_SUPPORTED_INPUT_PRESENCE_ADDRESS_OPERATION_FULL_ACCEPTED_RATE_AUTHORITY_REVIEW_NEXT",
+      "status": "DEVELOPMENT_SUPPORTED_INPUT_OPERATION_FULL_ACCEPTED_RATE_AUTHORITY_IDENTIFIED_PROFILE_PREFLIGHT_NEXT",
       "owner": "Existing ActionIntentBatch/ordinary conflict resolver plus world-owned stable-entity materialization; graph candidate provenance is attached only when canonical Action agrees with the ordinary policy proposal",
       "evidence_ids": [
         "EVID-SUBJECT-NN-WORLD-INTENT-OWNER-AUDIT",
@@ -729,10 +729,11 @@
         "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-MECHANISM-REVIEW",
         "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-PREFLIGHT",
         "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING-ADMISSION",
-        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING"
+        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING",
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-PRODUCTION-RATE-AUTHORITY-REVIEW"
       ],
-      "supports": "Default-off operation-factorized input binding engineering is FULL-accepted at 0.283.0 with legacy/tree-q compatibility and flat genotype preserved.",
-      "does_not_support": "Production presence/address rates, natural supply, movement/contact/fitness benefit, Selection and V7 remain unqualified; next is a zero-Simulation rate/profile authority review."
+      "supports": "FULL-accepted input presence/address operations now have task-neutral generic field/profile rate authority for nonfresh composition preflight.",
+      "does_not_support": "Fresh natural supply, movement/contact/fitness benefit, Selection and V7 remain unqualified."
     },
     {
       "id": "CAP-SUBJECT-NN-PREMASK-RESOURCE-EXCHANGE-CONTROL",

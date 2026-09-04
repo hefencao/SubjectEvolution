@@ -6036,6 +6036,18 @@
         "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_OPERATION_PRODUCTION_RATE_AUTHORITY_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-INPUT-BINDING-OPERATION-PRODUCTION-RATE-AUTHORITY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_OPERATION_PRODUCTION_RATE_AUTHORITY_SOURCE_FIRST",
+      "status": "ADMIT_GENERIC_FIELD_RATE_ANCHORS_FOR_NONFRESH_PROFILE_PREFLIGHT",
+      "source_doc": "docs/迭代/v0.562_generic_subject_vm_input_binding_operation_rate_authority_source-first审查.md",
+      "decision": "Use existing task-neutral generic topology anchors for the next mechanical composition preflight: presence/address field gates 0.65, standing owner incidence 0.75, ecological owner incidence 0.01. Treat the resulting 0.8775 at-least-one-operation gate mass as a real added degree of freedom rather than hidden preservation of old input mutation intensity. Do not start fresh supply yet.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING",
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-PRODUCTION-RATE-AUTHORITY-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_PRODUCTION_PROFILE_COMPOSITION"
     }
   ]
 }

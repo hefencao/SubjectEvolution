@@ -5,22 +5,22 @@
 
 ## 1. 当前主任务
 
-active experiment：`ENGINEER_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_DEFAULT_OFF` 已 **FULL accepted**。
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_OPERATION_PRODUCTION_RATE_AUTHORITY_SOURCE_FIRST` 已完成 source-first rate authority review。
 
-固定标题：`[EVOLVE-SUBJECT] cognition: factor input binding presence from address mutation`。
+固定标题：`[MAIN-EXP] cognition: review SubjectVM input binding operation rate authority`。
 
-## 2. accepted engineering
+## 2. decisive result
 
-- default-off `schema-factorized-operations-v1` + `node_input_presence_probability=0`；
-- legacy-flat 与 v0.556 tree+q 兼容；flat genotype/checkpoint/recombination不变；
-- presence-priority atomic composition、active-only gate-preserving retarget；
-- additive presence/address/suppressed/no-op accounting；
-- FULL：293 core files，63/63 batches，5 shards，0 failure/timeout；fingerprint `e3a6b160…d4ea2fe`；report SHA `66be9209…0766a3`。
+- generic topology field anchor：presence=0.65，address=0.65；
+- standing/ecological owner incidence：0.75 / 0.01；
+- production standing/ecological candidate相对当前config仅改operations schema + presence field；NGLK保持enabled；
+- 两独立field gate联合上界=0.8775，不伪装成旧single-input-field强度保持；
+- v0.559 atomic rule仍保证每host/birth最多一个realized input change。
 
 ## 3. 类型化任务进度树
 
-- `[EVOLVE-SUBJECT]`：v0.561 accepted。
-- `[MAIN-EXP]`：next为production rate/profile source-first review。
+- `[MAIN-EXP]`：v0.562 rate authority complete；next mechanical profile preflight。
+- `[EVOLVE-SUBJECT]`：v0.561 FULL accepted。
 - `[BRANCH-EXP]`：none active。
 - `[PARAM-EXP]`：none active。
 - `[EVOLVE-ENV]`：none active。
@@ -29,12 +29,12 @@ active experiment：`ENGINEER_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUT
 
 ## 4. 下一唯一 P0
 
-`REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_OPERATION_PRODUCTION_RATE_AUTHORITY_SOURCE_FIRST`：zero-Simulation审查 existing generic topology field-rate authority 与 standing/ecological profile composition；不按task outcome选rate。
+`PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_PRODUCTION_PROFILE_COMPOSITION`：nonfresh/zero-Simulation fixed-identity preflight；不按结果扩budget。
 
 ## 5. 科学边界
 
-production presence/address rate、fresh ecological supply、MOVE_SOCIAL/contact/fitness benefit、genotype expansion、Selection/V7继续 **HOLD**。
+fresh ecological supply、自然供给充分、MOVE_SOCIAL/contact/fitness benefit、Selection/V7继续 **HOLD**。
 
 ## 6. validation governance
 
-shared accepted change最终只认FULL；FULL后仅governance/version/metadata closeout，不重复DOCS/全state suite。稳定治理锚点 **SG-11G4** / `12b18282` 保持。
+本轮source-first只跑一个最终PARAMETER profile；不叠加DOCS/全state suite。稳定治理锚点 **SG-11G4** / `12b18282` 保持。

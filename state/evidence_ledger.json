@@ -17714,6 +17714,39 @@
       "claim_boundary": "Engineering evidence only. It establishes default-off operation-factorized input binding implementation safety and compatibility under mandatory FULL. It does not select production presence/address rates, establish natural supply, movement/contact/fitness benefit, Selection or V7.",
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/validation",
       "report_sha256": "66be92097f2d5a6afb920a5f695964e001dca42a1f209658740f25f7300766a3"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-PRODUCTION-RATE-AUTHORITY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_OPERATION_PRODUCTION_RATE_AUTHORITY_SOURCE_FIRST",
+      "evidence_class": "SOURCE_ARCHITECTURE_RATE_AUTHORITY_REVIEW",
+      "status": "GENERIC_FIELD_RATE_AUTHORITY_IDENTIFIED",
+      "source_doc": "docs/迭代/v0.562_generic_subject_vm_input_binding_operation_rate_authority_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "presence_field_probability": 0.65,
+        "address_field_probability": 0.65,
+        "standing_owner_probability": 0.75,
+        "ecological_owner_probability": 0.01,
+        "combined_operation_gate_upper_bound": 0.8775000000000001,
+        "old_single_input_field_total_incidence_preserved": false,
+        "realized_changes_per_host_birth_max": 1,
+        "production_config_diff_fields": [
+          "topology_evolution.node_input_address_mutation_schema",
+          "topology_evolution.node_input_presence_probability"
+        ],
+        "fresh_scientific_runs": 0,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_PRODUCTION_PROFILE_COMPOSITION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.562_generic_subject_vm_input_binding_operation_rate_authority_source-first审查.md",
+        "studies/cognition_subject_vm_input_binding_operation_rate_authority_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING"
+      ],
+      "claim_boundary": "Zero-Simulation rate/profile authority review only. It authorizes existing generic anchors for mechanical profile preflight, not fresh supply, natural prevalence, task benefit, Selection or V7."
     }
   ]
 }
