@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_SUPPLY_LIFETIME_ATTRIBUTION_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_RECORDER",
   "next_experiment_ids": [
-    "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_RECORDER"
+    "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
   ],
   "experiments": [
     {
@@ -33991,12 +33991,12 @@
     {
       "id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_RECORDER",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_STUDY_LOCAL_PREBIND_TARGET_REFERENCE_BINDING_CURRENTNESS_RECORDER_PREFLIGHT",
+      "status": "COMPLETE_STUDY_LOCAL_TARGET_REFERENCE_BINDING_CURRENTNESS_RECORDER_MECHANICALLY_QUALIFIED_FRESH_PREREGISTRATION_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically qualify a study-local wrapper that records the immutable pre-bind working-set reference supply, graph entity-port zero/single/multi selection, selected-slot presence/currentness/age and alignment to MOVE_SOCIAL candidate/request/current-observation without changing runtime semantics.",
       "parent_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_SUPPLY_LIFETIME_ATTRIBUTION_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.542_current-observed_entity_targeted_move_social_target_reference_supply_lifetime_attribution_source-first审查.md",
+      "source_doc": "docs/迭代/v0.543_current-observed_entity_targeted_move_social_target_reference_binding_currentness_recorder机械预检.md",
       "stop_conditions": [
         "Use only nonfresh mechanical fixtures; do not select a fresh family or rerun/reassess any 421 source.",
         "Do not modify src/, shared config, reference retention, partner samples, channel loss, policy/exact-match, locality, movement or reproduction semantics.",
@@ -34012,14 +34012,77 @@
         "shared_runtime_change_authorized": false,
         "future_seed_family_selected": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "mechanical_seed": 5430001,
+        "mechanical_simulation_instances": 3,
+        "mechanical_world_step_calls": 4,
+        "fresh_scientific_world_steps": 0,
+        "frozen_421_source_rerun": false,
+        "shared_runtime_change": false,
+        "preflight_canonical_sha256": "8c108118834352a9e179019de78587ad84ee032e10ea8759ef235b9301770e3a",
+        "preflight_file_sha256": "24776c2939b8ac50e2d0d002d4a38ee1535ffe7a38ab9922f964bf4cc36b8640",
+        "recorder_file_sha256": "717d018f1fc8af29cd3e0cf27b07e9fb27c8a776b06384045c4826351502cb45",
+        "preflight_runner_file_sha256": "c261e510402aa7b9f0aa35f629d4739bde49e282899bdee85a32c3f2d57fd841",
+        "checkpoint_prestate_exact": true,
+        "two_step_state_exact": true,
+        "operation_exact": true,
+        "candidate_exact": true,
+        "intent_exact": true,
+        "resolution_exact": true,
+        "bearing_cut_audit_exact": true,
+        "stable_record_count": 144,
+        "identity_alignment_gaps": 0,
+        "byte_exact_repeated_preflight": true,
+        "next_p0": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
       },
       "evidence_ids": [
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-ASSESSMENT",
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-SUPPLY-LIFETIME-ATTRIBUTION"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-SUPPLY-LIFETIME-ATTRIBUTION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RECORDER-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending nonfresh study-local mechanical preflight. No fresh family selected and no mechanism/parameter repair authorized.",
+      "result_summary": "Mechanical preflight PASS: study-local bind/derive/movement wrapper records immutable pre-bind external/current reference supply, entity-port zero/single/multi, selected slot present/self/external/current/retained/age and aligns to candidate/request/current-valid by stable cognition identity. Observer/control checkpoint state, operation, candidate, intents, resolutions and frozen bearing cut are exact over a nonfresh two-step integration; fresh science=0, 421 rerun=0, shared change=0.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
+      ]
+    },
+    {
+      "id": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_PROSPECTIVE_FRESH_TARGET_REFERENCE_BINDING_CURRENTNESS_RECORDING_ONLY_DIAGNOSTIC_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Prospectively freeze a fresh recording-only diagnostic that decomposes natural MOVE_SOCIAL target-reference binding into pre-bind working-set supply, graph entity-port selection, selected-slot currentness/age, ordinary Action match and action-time current observation using the mechanically qualified recorder.",
+      "parent_experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_RECORDER",
+      "source_doc": "docs/迭代/v0.543_current-observed_entity_targeted_move_social_target_reference_binding_currentness_recorder机械预检.md",
+      "stop_conditions": [
+        "Select and freeze a fresh source family before any scientific execution; do not inspect candidate/reference outcomes while choosing seeds.",
+        "Keep the same production config, frozen bearing-expression cut lineage, 1024-step window and source-balanced design unless the preregistration source proves an identity-preserving change.",
+        "Freeze the recorder source identities and persist pre-bind reference supply, entity-port zero/single/multi, selected slot present/self/external/current/retained/age, candidate target-bound, ordinary match/request and movement current/valid for every source.",
+        "Mechanical seed 5430001 and fresh421 outcomes are descriptive history only and cannot define eligibility, source replacement or a favorable gate.",
+        "Do not modify shared runtime/config, retention, partner samples, channel loss, locality, policy/exact-match, movement/reproduction or target/mate semantics.",
+        "Raw execution and assessment must remain separate single-use units; Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "recording_only": true,
+        "source_count_planned": 32,
+        "exposure_window_steps_planned": 1024,
+        "fresh_seed_family_frozen": false,
+        "future_seed_family_selected": false,
+        "source_replacement_authorized": false,
+        "window_extension_authorized": false,
+        "parameter_changes_authorized": false,
+        "shared_runtime_change": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-SUPPLY-LIFETIME-ATTRIBUTION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RECORDER-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending prospective fresh recording-only target-reference binding/currentness preregistration; no fresh family selected and no fresh science authorized yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

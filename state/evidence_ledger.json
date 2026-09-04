@@ -16554,6 +16554,64 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-ASSESSMENT"
       ],
       "claim_boundary": "Zero-Simulation frozen-result/source attribution only. It localizes target binding to existing working-set supply × graph exact-one entity-port semantics and proves the downstream invalid rows are absence from the current partner-observation surface, but cannot quantify supply-vs-selection contribution because frozen421 did not persist the pre-bind view/token pattern. It does not authorize retention/channel/locality/policy changes, target/mate selection, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RECORDER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_RECORDER",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "PASS_STUDY_LOCAL_TARGET_REFERENCE_BINDING_CURRENTNESS_RECORDER_EXACT_NEUTRAL_FRESH_PREREGISTRATION_NEXT",
+      "source_doc": "docs/迭代/v0.543_current-observed_entity_targeted_move_social_target_reference_binding_currentness_recorder机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "mechanical_seed": 5430001,
+        "mechanical_simulation_instances": 3,
+        "mechanical_world_step_calls": 4,
+        "fresh_scientific_runs": 0,
+        "fresh_scientific_world_steps": 0,
+        "frozen_421_source_rerun": false,
+        "shared_runtime_or_config_change": false,
+        "preflight_canonical_sha256": "8c108118834352a9e179019de78587ad84ee032e10ea8759ef235b9301770e3a",
+        "preflight_file_sha256": "24776c2939b8ac50e2d0d002d4a38ee1535ffe7a38ab9922f964bf4cc36b8640",
+        "recorder_file_sha256": "717d018f1fc8af29cd3e0cf27b07e9fb27c8a776b06384045c4826351502cb45",
+        "preflight_runner_file_sha256": "c261e510402aa7b9f0aa35f629d4739bde49e282899bdee85a32c3f2d57fd841",
+        "prestate_semantic_leaf_count": 6105,
+        "step_semantic_leaf_count": 6222,
+        "checkpoint_state_exact": true,
+        "operation_exact": true,
+        "candidate_exact": true,
+        "intent_exact": true,
+        "resolution_exact": true,
+        "bearing_cut_audit_exact": true,
+        "stable_cognition_record_count": 144,
+        "duplicate_bind_keys": 0,
+        "derive_without_bind": 0,
+        "movement_without_candidate": 0,
+        "synthetic_current_external_covered": true,
+        "synthetic_retained_external_covered": true,
+        "synthetic_empty_slot_covered": true,
+        "synthetic_self_slot_covered": true,
+        "synthetic_zero_port_covered": true,
+        "synthetic_multi_port_covered": true,
+        "byte_exact_repeated_preflight": true,
+        "future_seed_family_selected": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
+      },
+      "artifacts": [
+        "docs/迭代/v0.543_current-observed_entity_targeted_move_social_target_reference_binding_currentness_recorder机械预检.md",
+        "studies/cognition_entity_targeted_movement_target_reference_binding_currentness_recorder_preflight_v1/README.md",
+        "studies/cognition_entity_targeted_movement_target_reference_binding_currentness_recorder_preflight_v1/recorder.py",
+        "studies/cognition_entity_targeted_movement_target_reference_binding_currentness_recorder_preflight_v1/run_preflight.py",
+        "studies/cognition_entity_targeted_movement_target_reference_binding_currentness_recorder_preflight_v1/preflight.json",
+        "studies/cognition_entity_targeted_movement_target_reference_binding_currentness_recorder_preflight_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-SUPPLY-LIFETIME-ATTRIBUTION"
+      ],
+      "claim_boundary": "Mechanical study-apparatus evidence only. It proves the study-local wrapper can distinguish pre-bind working-set supply, graph entity-port selection and selected-reference currentness/age while remaining exact-neutral. It contains no fresh natural-supply result and does not authorize retention/channel/locality/policy changes, target/mate selection, Selection or V7."
     }
   ]
 }
