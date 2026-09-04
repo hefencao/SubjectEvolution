@@ -17169,6 +17169,70 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-FOUNDER-TOPOLOGY-REVIEW"
       ],
       "claim_boundary": "Nonfresh zero-Simulation mechanical source-health only. It proves current-unified generic topology/trace evolution can grow bounded generic graph structure from the true empty founder with exact controls/heredity/repeatability/cost. The zero narrow address projection is descriptive and non-gating. Ecological 0.01 supply, world behavior, contact/reproduction/fitness, Selection and V7 remain unqualified."
+    },
+    {
+      "id": "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-ECOLOGICAL-TOPOLOGY-SUPPLY-BUDGET-REVIEW",
+      "experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_ECOLOGICAL_TOPOLOGY_SUPPLY_BUDGET_SOURCE_FIRST",
+      "evidence_class": "SOURCE_BUDGET_IDENTIFIABILITY_REVIEW",
+      "status": "REALISTIC_ORDINARY_BIRTH_SCALE_TOO_SMALL_FOR_ADDRESS_INPUT_IDENTIFIABILITY_FRESH_ECOLOGICAL_LOTTERY_REJECTED",
+      "source_doc": "docs/迭代/v0.552_current-observed_entity_targeted_move_social_unassisted_ecological_topology_supply_budget_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "fresh_identity_family_selected": false,
+        "fresh_structural_supply_read": false,
+        "frozen422_source_count": 32,
+        "frozen422_logged_horizon": 1000,
+        "frozen422_diagnostic_horizon": 1024,
+        "unlogged_tail_births_inferred": false,
+        "accepted_births_through_tick1000_total": 1676,
+        "accepted_births_min": 45,
+        "accepted_births_max": 65,
+        "accepted_births_mean": 52.375,
+        "candidate_balanced_source_budgets": {
+          "53_birth_sources": 12,
+          "52_birth_sources": 20
+        },
+        "candidate_empty_founder_lineages_per_source": 24,
+        "candidate_max_births_per_lineage": 3,
+        "ecological_owner_probability": 0.01,
+        "generic_field_probability": 0.65,
+        "input_choices_including_disabled": 463,
+        "trace_choices_including_disabled": 25,
+        "external_slot_count": 4,
+        "nglk_enabled": false,
+        "optimistic_expected_topology_owner_mutated_births": 16.76,
+        "optimistic_expected_node_expression_field_hits": 10.894000000000002,
+        "optimistic_external_current_input_expected_hits": 0.09411663066954645,
+        "optimistic_external_current_input_probability_at_least_one": 0.08982580376103688,
+        "optimistic_external_entity_trace_expected_hits": 1.7430400000000001,
+        "optimistic_direct_matching_expected_hits": 0.002447032397408208,
+        "optimistic_direct_matching_probability_at_least_one": 0.002444042636321808,
+        "fresh_ecological_supply_preregistration_authorized": false,
+        "inverse_motif_budget_authorized": false,
+        "standing_rescue_authorized": false,
+        "rate_tuning_authorized": false,
+        "task_specific_address_mutation_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_INPUT_ADDRESS_ENCODING_EVOLVABILITY_SEARCH_GEOMETRY_SOURCE_FIRST",
+        "review_canonical_sha256": "32886aaa95046352aaa867f41f40fa7ecd71d3261a43e3fb9f67ac9d61c1d93b",
+        "review_file_sha256": "cedb4ceff4695072e3b9b660c672880a458744142aab37b5019d345ff3c879de"
+      },
+      "artifacts": [
+        "docs/迭代/v0.552_current-observed_entity_targeted_move_social_unassisted_ecological_topology_supply_budget_source-first审查.md",
+        "studies/cognition_entity_targeted_movement_unassisted_ecological_topology_supply_budget_review_v1/README.md",
+        "studies/cognition_entity_targeted_movement_unassisted_ecological_topology_supply_budget_review_v1/LOCAL_RUN_COMMANDS.md",
+        "studies/cognition_entity_targeted_movement_unassisted_ecological_topology_supply_budget_review_v1/review.py",
+        "studies/cognition_entity_targeted_movement_unassisted_ecological_topology_supply_budget_review_v1/test_contract.py",
+        "studies/cognition_entity_targeted_movement_unassisted_ecological_topology_supply_budget_review_v1/review.json",
+        "docs/迭代/v0.548_current-observed_entity_targeted_move_social_unified_topology_evolvability_profile_composition_source-first审查.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-UNIFIED-TOPOLOGY-GENESIS-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation budget/identifiability review only. It shows that at the exactly logged ordinary-world opportunity mass, optimistic flat-coordinate address-input and direct-motif hit probabilities are too low for a fresh supply panel to distinguish mechanisms. It does not prove ecological supply is mathematically zero, that 0.01 is wrong, or that factorized addressing is already qualified; no fresh identity, world, Selection or V7 is authorized."
     }
   ]
 }

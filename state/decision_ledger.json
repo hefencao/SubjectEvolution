@@ -5916,6 +5916,18 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-UNIFIED-TOPOLOGY-GENESIS-PREFLIGHT"
       ],
       "next_p0": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_ECOLOGICAL_TOPOLOGY_SUPPLY_BUDGET_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-ECOLOGICAL-TOPOLOGY-SUPPLY-BUDGET-REVIEW",
+      "experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_ECOLOGICAL_TOPOLOGY_SUPPLY_BUDGET_SOURCE_FIRST",
+      "status": "REJECT_LOW_INFORMATION_FRESH_ECOLOGICAL_LOTTERY_REVIEW_GENERIC_INPUT_ADDRESS_SEARCH_GEOMETRY_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.552_current-observed_entity_targeted_move_social_unassisted_ecological_topology_supply_budget_source-first审查.md",
+      "decision": "Do not preregister or execute a fresh ecological address-wiring supply panel at the frozen realistic 1,676-birth opportunity mass. Even under the optimistic assumption that every birth already has an eligible expressed host, external-current input supply has <0.1 expected hits and <10% chance of any hit, while the direct matching motif has ~0.00245 expected hits. Generic genesis health is already independently qualified, so such a panel would mostly consume fresh identities to re-observe predictable 463-way input-coordinate dilution. Also reject inverse-motif million-birth sizing, standing-rate rescue, rate tuning and task-specific address mutation. Review the general flat input-address encoding/evolvability search geometry next; Selection/V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-UNIFIED-TOPOLOGY-GENESIS-PREFLIGHT",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-ECOLOGICAL-TOPOLOGY-SUPPLY-BUDGET-REVIEW"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_INPUT_ADDRESS_ENCODING_EVOLVABILITY_SEARCH_GEOMETRY_SOURCE_FIRST"
     }
   ]
 }

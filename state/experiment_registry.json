@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_UNIFIED_TOPOLOGY_GENESIS",
+  "active_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_ECOLOGICAL_TOPOLOGY_SUPPLY_BUDGET_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_ECOLOGICAL_TOPOLOGY_SUPPLY_BUDGET_SOURCE_FIRST"
+    "REVIEW_GENERIC_SUBJECT_VM_INPUT_ADDRESS_ENCODING_EVOLVABILITY_SEARCH_GEOMETRY_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -34653,20 +34653,19 @@
     {
       "id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_ECOLOGICAL_TOPOLOGY_SUPPLY_BUDGET_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIMULATION_ECOLOGICAL_TOPOLOGY_SUPPLY_BUDGET_ESTIMAND_REVIEW",
-      "evidence_class": "SOURCE_DESIGN_REVIEW",
+      "status": "COMPLETE_REALISTIC_1676_BIRTH_SCALE_LOW_IDENTIFIABILITY_FRESH_SUPPLY_NOT_AUTHORIZED_FLAT_INPUT_SEARCH_GEOMETRY_REVIEW_NEXT",
+      "evidence_class": "SOURCE_BUDGET_IDENTIFIABILITY_REVIEW",
       "new_mechanism": false,
-      "purpose": "Design a result-blind, ordinary-opportunity-scale fresh ecological topology structural-supply audit after unassisted current-unified graph genesis is mechanically qualified, without turning rare motif probability into a lottery-scale birth budget.",
+      "purpose": "Determine whether a fresh ecological=0.01 unassisted topology supply panel at ordinary-world accepted-birth scale can distinguish structural-supply mechanisms, before consuming any fresh identity.",
       "parent_experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_UNIFIED_TOPOLOGY_GENESIS",
-      "source_doc": "docs/迭代/v0.551_current-observed_entity_targeted_move_social_unassisted_unified_topology_genesis机械预检.md",
+      "source_doc": "docs/迭代/v0.552_current-observed_entity_targeted_move_social_unassisted_ecological_topology_supply_budget_source-first审查.md",
       "stop_conditions": [
-        "Zero Simulation/world/fresh supply; do not select a fresh identity family during the review.",
-        "Use ordinary accepted-birth opportunity as budget authority; do not invert the v0.549/v0.551 address-motif frequency to choose a budget.",
-        "Account explicitly for fresh422 having 1,676 recorded accepted births through tick1000 but no scheduled 1000→1024 birth window in evolution_progress.",
-        "Design source-balanced neutral sequential inheritance from true empty founders; no fixed/random scaffold and NGLK OFF.",
-        "Keep ecological topology owner=0.01 and generic field=0.65 exactly; no standing rescue, rate tuning, pool widening or run-until-positive.",
-        "Primary estimand should expose generic genesis/survival and address-relevant partial supply layers rather than rely solely on one exact direct motif.",
-        "No world benefit, contact/reproduction/fitness, Selection or V7 claim."
+        "Simulation/world/fresh structural supply remain zero; do not choose a fresh family.",
+        "Use only frozen422 exactly logged accepted births through tick1000 as opportunity-mass authority; do not infer the unlogged 1000→1024 tail or replay old demographic selection.",
+        "Evaluate identifiability under the existing ecological owner=0.01, field=0.65, current 462-wide input ABI, production-empty founder and NGLK OFF.",
+        "Do not size a new panel from inverse motif probability, use standing=0.75 as rescue, tune rates, or add task-specific address mutation.",
+        "If realistic-scale fresh supply is not discriminative, route to representation/search-geometry review instead of executing a lottery panel.",
+        "Selection/V7 remain HOLD."
       ],
       "protocol": {
         "simulation_runs": 0,
@@ -34674,22 +34673,81 @@
         "fresh_scientific_runs": 0,
         "fresh_identity_family_selected": false,
         "fresh_structural_supply_read": false,
-        "recorded_fresh422_birth_opportunity_through_tick1000": 1676,
-        "fresh422_birth_window_complete_through_tick1024": false,
-        "ecological_topology_owner_probability": 0.01,
+        "frozen422_logged_horizon": 1000,
+        "frozen422_diagnostic_horizon": 1024,
+        "unlogged_tail_steps_per_source": 24,
+        "unlogged_tail_births_inferred": false,
+        "accepted_birth_opportunity_mass": 1676,
+        "source_count": 32,
+        "accepted_birth_min": 45,
+        "accepted_birth_max": 65,
+        "accepted_birth_mean": 52.375,
+        "candidate_source_balanced_budget_base": 52,
+        "candidate_source_balanced_budget_remainder": 12,
+        "candidate_initial_empty_lineages_per_source": 24,
+        "candidate_max_sequential_births_per_lineage": 3,
+        "ecological_owner_probability": 0.01,
         "generic_field_probability": 0.65,
         "nglk_enabled": false,
-        "fixed_or_random_scaffold_allowed": false,
-        "standing_rescue_allowed": false,
+        "input_choices_including_disabled": 463,
+        "trace_choices_including_disabled": 25,
+        "external_slot_count": 4,
+        "optimistic_external_current_input_expected_hits": 0.09411663066954645,
+        "optimistic_external_current_input_probability_at_least_one": 0.08982580376103688,
+        "optimistic_direct_matching_expected_hits": 0.002447032397408208,
+        "optimistic_direct_matching_probability_at_least_one": 0.002444042636321808,
+        "fresh_ecological_supply_preregistration_authorized": false,
+        "inverse_motif_budget_authorized": false,
         "rate_tuning_authorized": false,
+        "new_mechanism_admitted": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_p0": "REVIEW_GENERIC_SUBJECT_VM_INPUT_ADDRESS_ENCODING_EVOLVABILITY_SEARCH_GEOMETRY_SOURCE_FIRST",
+        "review_canonical_sha256": "32886aaa95046352aaa867f41f40fa7ecd71d3261a43e3fb9f67ac9d61c1d93b",
+        "review_file_sha256": "cedb4ceff4695072e3b9b660c672880a458744142aab37b5019d345ff3c879de"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-UNIFIED-TOPOLOGY-GENESIS-PREFLIGHT",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-ECOLOGICAL-TOPOLOGY-SUPPLY-BUDGET-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Frozen422 provides exactly 1,676 accepted births through logged tick1000. Under an optimistic every-birth-has-expressed-host ceiling, the current ecological profile yields only 0.094 expected external-current input hits (P>=1≈8.98%) and 0.00245 expected direct matching hits (P>=1≈0.244%). A fresh realistic-scale supply panel would therefore mostly re-observe analytically predictable coordinate sparsity while consuming identities; fresh supply is not authorized. Next is generic input-address encoding/evolvability search-geometry review.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_INPUT_ADDRESS_ENCODING_EVOLVABILITY_SEARCH_GEOMETRY_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_ADDRESS_ENCODING_EVOLVABILITY_SEARCH_GEOMETRY_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIMULATION_GENERIC_INPUT_ADDRESS_ENCODING_SEARCH_GEOMETRY_REVIEW",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Audit whether the current flat 463-way SubjectVM input-address birth mutation representation creates a general evolvability/search-geometry bottleneck and compare schema-generic role-neutral alternatives before any mechanism admission.",
+      "parent_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_ECOLOGICAL_TOPOLOGY_SUPPLY_BUDGET_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.552_current-observed_entity_targeted_move_social_unassisted_ecological_topology_supply_budget_source-first审查.md",
+      "stop_conditions": [
+        "Zero Simulation/world/fresh supply until the representation review closes.",
+        "Do not encode MOVE_SOCIAL/currentness/external-slot correctness into mutation, fitness, parent choice or a semantic selector.",
+        "Compare flat coordinate, schema-generic family/member factorization, repeated-slot factorization, duplication/retarget and scale-only alternatives on generality and mutation-search cost.",
+        "Any shared representation change requires a separate mechanism-admission/engineering unit and FULL; this review alone may not implement it.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "fresh_identity_family_selected": false,
+        "shared_runtime_change_authorized": false,
+        "mechanism_admission_authorized": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-UNIFIED-TOPOLOGY-GENESIS-PREFLIGHT"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-ECOLOGICAL-TOPOLOGY-SUPPLY-BUDGET-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation source/design review; no fresh ecological structural supply or identity family has been consumed.",
+      "result_summary": "Pending source-first input-address representation/search-geometry review; no implementation or fresh supply authorized yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

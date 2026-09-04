@@ -1,0 +1,653 @@
+{
+  "candidate_realistic_neutral_schedule": {
+    "budget_authority": "frozen422 aggregate accepted births through exactly logged tick1000 only",
+    "initial_empty_lineages_per_source": 24,
+    "lineage_schedule": [
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 5,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 53
+      },
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 5,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 53
+      },
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 5,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 53
+      },
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 5,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 53
+      },
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 5,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 53
+      },
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 5,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 53
+      },
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 5,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 53
+      },
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 5,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 53
+      },
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 5,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 53
+      },
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 5,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 53
+      },
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 5,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 53
+      },
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 5,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 53
+      },
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 4,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 52
+      },
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 4,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 52
+      },
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 4,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 52
+      },
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 4,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 52
+      },
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 4,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 52
+      },
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 4,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 52
+      },
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 4,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 52
+      },
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 4,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 52
+      },
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 4,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 52
+      },
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 4,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 52
+      },
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 4,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 52
+      },
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 4,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 52
+      },
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 4,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 52
+      },
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 4,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 52
+      },
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 4,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 52
+      },
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 4,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 52
+      },
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 4,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 52
+      },
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 4,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 52
+      },
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 4,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 52
+      },
+      {
+        "lineage_base_opportunities": 2,
+        "lineages_with_one_extra_opportunity": 4,
+        "maximum_opportunities_per_lineage": 3,
+        "source_opportunities": 52
+      }
+    ],
+    "round_robin_child_replaces_parent_within_lineage": true,
+    "selection_or_world_demography_replayed": false,
+    "source_balanced_opportunities": [
+      53,
+      53,
+      53,
+      53,
+      53,
+      53,
+      53,
+      53,
+      53,
+      53,
+      53,
+      53,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52
+    ],
+    "source_budget_base": 52,
+    "source_budget_remainder": 12,
+    "total_birth_opportunities": 1676,
+    "total_initial_empty_lineages": 768
+  },
+  "canonical_sha256": "32886aaa95046352aaa867f41f40fa7ecd71d3261a43e3fb9f67ac9d61c1d93b",
+  "decision": {
+    "V7_authorized": false,
+    "fresh_ecological_supply_preregistration_authorized": false,
+    "million_birth_inverse_motif_budget_authorized": false,
+    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_INPUT_ADDRESS_ENCODING_EVOLVABILITY_SEARCH_GEOMETRY_SOURCE_FIRST",
+    "rate_tuning_authorized": false,
+    "reason": "At the frozen ordinary-world opportunity mass, even the optimistic every-birth-has-host ceiling gives <0.1 expected external-current input hits and <0.003 expected direct matching hits; a fresh panel would mainly re-observe predictable sparsity while consuming identities. Generic genesis health is already qualified by v0.551.",
+    "selection_qualification": false,
+    "standing_rate_rescue_authorized": false,
+    "task_specific_address_mutation_authorized": false
+  },
+  "ecological_profile": {
+    "external_slot_count": 4,
+    "fixed_or_random_scaffold_allowed": false,
+    "founder_graph": "production-empty-template",
+    "generic_field_probability": 0.65,
+    "input_choices_including_disabled": 463,
+    "nglk_enabled": false,
+    "owner_probability": 0.01,
+    "trace_choices_including_disabled": 25
+  },
+  "evidence_class": "SOURCE_FIRST_BUDGET_IDENTIFIABILITY_REVIEW",
+  "fresh_identity_family_selected": false,
+  "fresh_scientific_runs": 0,
+  "optimistic_identifiability_ceiling": {
+    "assumption": "every birth already has an eligible expressed host; therefore these are optimistic ceilings for the true empty-founder NGLK-off baseline",
+    "direct_same_host_matching_expected_hits": 0.002447032397408208,
+    "direct_same_host_matching_one_in": 684911.2426035502,
+    "direct_same_host_matching_per_birth": 1.4600431965442767e-06,
+    "direct_same_host_matching_probability_at_least_one": 0.002444042636321808,
+    "expected_node_expression_field_hits": 10.894000000000002,
+    "expected_topology_owner_mutated_births": 16.76,
+    "external_current_input_expected_hits": 0.09411663066954645,
+    "external_current_input_one_in": 17807.692307692305,
+    "external_current_input_per_birth": 5.6155507559395257e-05,
+    "external_current_input_probability_at_least_one": 0.08982580376103688,
+    "external_entity_trace_expected_hits": 1.7430400000000001,
+    "external_entity_trace_per_birth": 0.0010400000000000001
+  },
+  "schema": "se-cognition-entity-targeted-movement-unassisted-ecological-topology-supply-budget-review-v1",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_authority": {
+    "accepted_birth_log_horizon_steps": 1000,
+    "accepted_births_through_tick1000_max": 65,
+    "accepted_births_through_tick1000_mean": 52.375,
+    "accepted_births_through_tick1000_min": 45,
+    "accepted_births_through_tick1000_sorted": [
+      45,
+      46,
+      47,
+      47,
+      47,
+      48,
+      48,
+      48,
+      50,
+      51,
+      51,
+      51,
+      51,
+      52,
+      52,
+      52,
+      53,
+      53,
+      53,
+      53,
+      53,
+      53,
+      53,
+      54,
+      54,
+      55,
+      55,
+      57,
+      58,
+      60,
+      61,
+      65
+    ],
+    "accepted_births_through_tick1000_total": 1676,
+    "diagnostic_horizon_steps": 1024,
+    "frozen_family": "422xxx",
+    "seeds": [
+      422101,
+      422102,
+      422103,
+      422104,
+      422105,
+      422106,
+      422107,
+      422108,
+      422109,
+      422110,
+      422111,
+      422112,
+      422113,
+      422114,
+      422115,
+      422116,
+      422117,
+      422118,
+      422119,
+      422120,
+      422121,
+      422122,
+      422123,
+      422124,
+      422125,
+      422126,
+      422127,
+      422128,
+      422129,
+      422130,
+      422131,
+      422132
+    ],
+    "source_count": 32,
+    "sources": [
+      {
+        "accepted_births_through_tick1000": 47,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "585499b92322efdf368ded6d0217390cb4c2fe1e11c2afc22627312d0dec8d02",
+        "seed": 422101
+      },
+      {
+        "accepted_births_through_tick1000": 51,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "9dfd4ff4e4613c7ce411c5f4a7cdeb8668a0444b327e9d717cc4e895d6fa31f9",
+        "seed": 422102
+      },
+      {
+        "accepted_births_through_tick1000": 54,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "ea985ac3ac3d8e851b57d1e5b4d163ec28653b6d94004c3e4613ba805c51c51a",
+        "seed": 422103
+      },
+      {
+        "accepted_births_through_tick1000": 52,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "50df917c03679d37b5e17b39f9906307be3e84e722eb9f99dabde3317a8b6b66",
+        "seed": 422104
+      },
+      {
+        "accepted_births_through_tick1000": 55,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "8580a9691eb99e35f888a24f2aa131137b29df91e57e9509f929aa57d1cb43a3",
+        "seed": 422105
+      },
+      {
+        "accepted_births_through_tick1000": 47,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "c1d2ba372773a4a93c3b4cd324f5e34027e1ddb121143d9f8a6e4c2f83c1caeb",
+        "seed": 422106
+      },
+      {
+        "accepted_births_through_tick1000": 53,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "7289e65dfaba5657e0e9b830753838adfcede9038e63a3dc80de9af94bc52435",
+        "seed": 422107
+      },
+      {
+        "accepted_births_through_tick1000": 52,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "8be27743e62dbb88285636578a35b38b2ada672ee4b115825b1557e78765c3bc",
+        "seed": 422108
+      },
+      {
+        "accepted_births_through_tick1000": 48,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "69732095c1fbf5f8b2ec38bc0ed8c5d4098abddfe7ad21870a5ed41def5d0fb1",
+        "seed": 422109
+      },
+      {
+        "accepted_births_through_tick1000": 61,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "52858f504fd90e5878be9b16d851acda2018c27193c0945f4b20a4899f194fd0",
+        "seed": 422110
+      },
+      {
+        "accepted_births_through_tick1000": 53,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "f1a7ff351d41c0b358d755875227b4f2be69a2658b4dce1e303602767b1b5f4f",
+        "seed": 422111
+      },
+      {
+        "accepted_births_through_tick1000": 53,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "1087d95815980472ac799edde37484676ef245c029f35bb9cd854bb70917e80b",
+        "seed": 422112
+      },
+      {
+        "accepted_births_through_tick1000": 54,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "7f977a9d189a28c3899186feabae81b82b573a70861883ae9251caa29ad5a274",
+        "seed": 422113
+      },
+      {
+        "accepted_births_through_tick1000": 51,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "229577380c492b34a1cb26850ec62b6e45bf1d77bb11d8749d2b1ed586b5e7e0",
+        "seed": 422114
+      },
+      {
+        "accepted_births_through_tick1000": 53,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "fac98f7f9b0afe08ab8372c64af90f0d407e87f0cd1238aa86dc2732cfe5520e",
+        "seed": 422115
+      },
+      {
+        "accepted_births_through_tick1000": 60,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "59b9d42bf9f29bf80ac46514a71adddb10c5e46ade4dc6d762e46dc4eb940b65",
+        "seed": 422116
+      },
+      {
+        "accepted_births_through_tick1000": 65,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "85f146b093505e7405783a614a2c8e44ecd61d8149831ae08b3ca882fe01191e",
+        "seed": 422117
+      },
+      {
+        "accepted_births_through_tick1000": 45,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "854907e1bd8e81169af8738afad5bc1384cd979502f438660fcf65fef71dcee5",
+        "seed": 422118
+      },
+      {
+        "accepted_births_through_tick1000": 51,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "caa10c343caaecf874b6843a9b430b74bf57018a4a553f61dd07111b136f0b5d",
+        "seed": 422119
+      },
+      {
+        "accepted_births_through_tick1000": 53,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "1851046eb8131cc558d6f1f238666d22ad26d5286dc102bcc16fc7c48258f63e",
+        "seed": 422120
+      },
+      {
+        "accepted_births_through_tick1000": 46,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "bab9fb8b7d752dd3ab553d31d90ed712e4b2ac7f8ee09ece1495d7280304755b",
+        "seed": 422121
+      },
+      {
+        "accepted_births_through_tick1000": 53,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "eeb69a02db1da4c266bc658d97a86fc86a154345e45010be2caa7684474147f0",
+        "seed": 422122
+      },
+      {
+        "accepted_births_through_tick1000": 48,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "6eb19b0654ee8ef779697ace0c5eb9ac213ea8903ac2f39aebb9ba4b72587baf",
+        "seed": 422123
+      },
+      {
+        "accepted_births_through_tick1000": 48,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "9708ace16e4d3b5e13502a4b9f5d59a43d92df260997955298045bcc6d0fd74c",
+        "seed": 422124
+      },
+      {
+        "accepted_births_through_tick1000": 47,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "0a0bacc0e0f0a9347c233f70ea0965618546a36edde0429d7ad1f076b15bf06e",
+        "seed": 422125
+      },
+      {
+        "accepted_births_through_tick1000": 51,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "59a594434bf8db46aebecfa046baad5722dfc67b459283a7496aa065687585c1",
+        "seed": 422126
+      },
+      {
+        "accepted_births_through_tick1000": 58,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "2b4517f1784c857536d20ca42fc767f861f055302135790b837fe0bff90c2ea5",
+        "seed": 422127
+      },
+      {
+        "accepted_births_through_tick1000": 57,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "f5b09279f34a10c1236e645d5e0b2e90f733caa4e1b7d777d0688922b3330951",
+        "seed": 422128
+      },
+      {
+        "accepted_births_through_tick1000": 50,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "af021f451902bbe70fdb69809ea02810ef62a74f907fb26bb6d222cc187b90dd",
+        "seed": 422129
+      },
+      {
+        "accepted_births_through_tick1000": 55,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "b22652509757caed68e5ebc1ce6122c06d060c352b57e45dbd3ec16eaac62cfa",
+        "seed": 422130
+      },
+      {
+        "accepted_births_through_tick1000": 52,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "862df86ab7d0feb8ebc37532e7c252560f387567a90099730a88c061e4a9cdb8",
+        "seed": 422131
+      },
+      {
+        "accepted_births_through_tick1000": 53,
+        "logged_ticks": [
+          500,
+          1000
+        ],
+        "progress_file_sha256": "b6a311761b7f1e544afd474700546d55e351cd2b469ef1e4c29e232e9df22441",
+        "seed": 422132
+      }
+    ],
+    "unlogged_tail_births_inferred": false,
+    "unlogged_tail_steps_per_source": 24
+  }
+}
