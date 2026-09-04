@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_ADDRESS_WIRING_EVOLVABILITY",
+  "active_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_FOUNDER_TOPOLOGY_BASELINE_SOURCE_FIRST",
   "next_experiment_ids": [
-    "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_ECOLOGICAL_TOPOLOGY_ADDRESS_WIRING_SUPPLY_AUDIT"
+    "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_UNIFIED_TOPOLOGY_GENESIS"
   ],
   "experiments": [
     {
@@ -34490,12 +34490,12 @@
     {
       "id": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_ECOLOGICAL_TOPOLOGY_ADDRESS_WIRING_SUPPLY_AUDIT",
       "type": "PREREGISTRATION",
-      "status": "PENDING_FRESH_ZERO_SIMULATION_ECOLOGICAL_TOPOLOGY_ADDRESS_WIRING_SUPPLY_PREREGISTRATION",
+      "status": "BLOCKED_BEFORE_FRESH_IDENTITY_FIXED_CARRIER_WOULD_PROMOTE_STUDY_FIXTURE_UNASSISTED_FOUNDER_TOPOLOGY_REVIEW_REQUIRED",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Prospectively freeze a fresh zero-Simulation structural-supply audit for the production ecological topology birth incidence (0.01) on the already-qualified minimal unified cognition + carrier-preserving topology + NGLK composition before any world, fitness or Selection experiment.",
       "parent_experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_ADDRESS_WIRING_EVOLVABILITY",
-      "source_doc": "docs/迭代/v0.549_current-observed_entity_targeted_move_social_unified_topology_address_wiring_evolvability机械预检.md",
+      "source_doc": "docs/迭代/v0.550_current-observed_entity_targeted_move_social_unassisted_founder_topology_source-first审查.md",
       "stop_conditions": [
         "Do not read fresh structural/mutation outcomes before the preregistration freezes the fresh identity family, fixed birth budget, repeat hierarchy and estimand.",
         "Keep Simulation/world/fitness/Selection parent choice at zero; this is a structural birth-supply audit only.",
@@ -34518,13 +34518,112 @@
         "parameter_changes_authorized": false,
         "shared_runtime_change_authorized": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "blocked_before_fresh_identity": true,
+        "ecological_supply_executed": false
       },
       "evidence_ids": [
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-ADDRESS-WIRING-EVOLVABILITY-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending prospective preregistration; no fresh ecological structural supply has been read or executed.",
+      "result_summary": "Blocked prospectively before fresh identity selection, target freeze or structural read: production founders are empty graphs, while the carrier-preserving profile cannot create node/edge/output morphology. Using the v0.549/F1 8x8 scaffold would silently promote a study/control fixture to natural founder authority. No fresh ecological supply was consumed.",
+      "development_seeds": [],
+      "next_experiment_ids": []
+    },
+    {
+      "id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_FOUNDER_TOPOLOGY_BASELINE_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "COMPLETE_ECOLOGICAL_PREREG_BLOCKED_EXISTING_GENERIC_DE_NOVO_TOPOLOGY_OWNER_AVAILABLE_UNASSISTED_PREFLIGHT_NEXT",
+      "evidence_class": "SOURCE_CONFIG_INTEGRATION_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Resolve the ecological address-wiring preregistration blocker by auditing production founder graph initialization and determining whether already-qualified generic clean-graph topology evolution can supply an unassisted current-unified baseline without promoting study scaffolds.",
+      "parent_experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_ADDRESS_WIRING_EVOLVABILITY",
+      "source_doc": "docs/迭代/v0.550_current-observed_entity_targeted_move_social_unassisted_founder_topology_source-first审查.md",
+      "stop_conditions": [
+        "Zero Simulation/world/fresh structural supply; do not choose a fresh family.",
+        "Do not promote the v0.549/F1 fixed 8x8 carrier or historical randomize_graph_structure helper to natural founder authority.",
+        "Audit production SubjectVM founder initialization and ordinary birth inheritance before any ecological supply target.",
+        "Prefer existing SG-06A generic de-novo topology owner over a new founder initializer if current source/config composition is legal.",
+        "NGLK v1 remains OFF for unassisted genesis; do not expand linkage mechanism in this review.",
+        "Do not tune ecological/field rates, expand birth budget, add target/mate selectors, or qualify Selection/V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "fresh_identity_family_selected": false,
+        "fresh_structural_supply_read": false,
+        "production_founder_graph_empty": true,
+        "carrier_preserving_profile_absorbing_from_empty": true,
+        "study_fixed_carrier_natural_promotion_rejected": true,
+        "historical_random_graph_natural_promotion_rejected": true,
+        "existing_sg06a_clean_graph_reachability_qualified": true,
+        "current_unified_input_width": 462,
+        "frozen422_input_width": 58,
+        "unassisted_candidate_nlgk_enabled": false,
+        "standing_source_health_owner_probability": 0.75,
+        "future_ecological_owner_probability": 0.01,
+        "generic_field_probability": 0.65,
+        "standing_full_config_validate": true,
+        "ecological_full_config_validate": true,
+        "full_config_diff_count_vs_frozen422": 34,
+        "outside_subject_vm_diff_count": 0,
+        "period_bias_retention_added_for_current_genesis": false,
+        "parameter_changes_authorized": false,
+        "new_mechanism_admission_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_p0": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_UNIFIED_TOPOLOGY_GENESIS"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-ADDRESS-WIRING-EVOLVABILITY-PREFLIGHT",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-FOUNDER-TOPOLOGY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Prospective ecological supply preregistration is blocked before fresh identity because carrier-preserving evolution cannot escape the true production empty-founder graph, and the 8x8 carrier is study-only. Existing SG-06A generic topology evolution already qualifies clean-graph node/edge/input/output genesis; later trace evolvability closes cognition-token projection. A minimal current-unified de-novo topology candidate with NGLK OFF validates at standing/ecological owner rates with zero config differences outside SubjectVM. Next is nonfresh mechanical genesis preflight, not fresh ecological supply.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_UNIFIED_TOPOLOGY_GENESIS"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_UNIFIED_TOPOLOGY_GENESIS",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_ZERO_SIMULATION_UNASSISTED_UNIFIED_TOPOLOGY_GENESIS_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically verify that current unified cognition plus the already-qualified generic de-novo topology/trace owner can grow bounded generic graph structure from the real empty SubjectVM founder state with NGLK off, preserving exact heredity, identity, cost and config isolation before any fresh ecological supply preregistration.",
+      "parent_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_FOUNDER_TOPOLOGY_BASELINE_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.550_current-observed_entity_targeted_move_social_unassisted_founder_topology_source-first审查.md",
+      "stop_conditions": [
+        "Nonfresh fixed mechanical identities only; Simulation/world/fresh science remain zero.",
+        "Start from SubjectVMRuntime.initialize empty graph; do not prime fixed/random scaffold.",
+        "Use current unified cognition and only already-qualified generic de-novo topology/trace fields; NGLK OFF.",
+        "Standing 0.75 is source-health incidence only; do not use ecological outcomes or tune rates.",
+        "Execute the full frozen mechanical identity budget regardless of positive/negative address projection; no run-until-positive or pool extension.",
+        "Role-neutral graph genesis/input/trace/output/edge supply and inheritance/cost/accounting are primary mechanical checks; any MOVE_SOCIAL/entity-slot projection is descriptive only.",
+        "No shared runtime/config change, new semantic owner, selector, Selection or V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "future_seed_family_selected": false,
+        "founder_graph": "production-empty-template",
+        "fixed_or_random_scaffold_allowed": false,
+        "nglk_enabled": false,
+        "standing_source_health_owner_probability": 0.75,
+        "generic_field_probability": 0.65,
+        "ecological_supply_execution_authorized": false,
+        "shared_runtime_change_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-FOUNDER-TOPOLOGY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending nonfresh mechanical preflight; no fresh identities selected and no ecological supply executed.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

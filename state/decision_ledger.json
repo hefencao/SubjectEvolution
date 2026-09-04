@@ -5892,6 +5892,18 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-ADDRESS-WIRING-EVOLVABILITY-PREFLIGHT"
       ],
       "next_p0": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_ECOLOGICAL_TOPOLOGY_ADDRESS_WIRING_SUPPLY_AUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-FOUNDER-TOPOLOGY-REVIEW",
+      "experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_FOUNDER_TOPOLOGY_BASELINE_SOURCE_FIRST",
+      "status": "BLOCK_ECOLOGICAL_PREREG_BEFORE_FRESH_IDENTITY_REUSE_EXISTING_GENERIC_CLEAN_GRAPH_TOPOLOGY_OWNER_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.550_current-observed_entity_targeted_move_social_unassisted_founder_topology_source-first审查.md",
+      "decision": "Block the planned fresh ecological address-wiring supply preregistration before any fresh identity or structural read. Production founders are empty graphs and the carrier-preserving profile cannot create node/edge/output morphology, so using the v0.549/F1 8x8 carrier would promote a study fixture to natural founder authority. Reuse the already-qualified SG-06A generic clean-graph topology owner plus generic trace evolvability with current unified cognition; keep NGLK off because its v1 contract forbids node-expression mutation and because the unassisted baseline requires it off. Proceed only to nonfresh mechanical genesis preflight; no rate tuning, million-birth lottery, selector, Selection or V7.",
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-ADDRESS-WIRING-EVOLVABILITY-PREFLIGHT",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-FOUNDER-TOPOLOGY-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_UNIFIED_TOPOLOGY_GENESIS"
     }
   ]
 }

@@ -17010,6 +17010,68 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-EVOLVABILITY-PROFILE-COMPOSITION"
       ],
       "claim_boundary": "Zero-Simulation nonfresh mechanical/static source-health evidence only. It proves generic topology mutation reaches every current unified input/trace coordinate, NGLK changes host covariance without changing mutation marginals/value streams, a narrow matching address motif is structurally reachable, and ordinary structural inheritance/cost accounting remain exact. It does not estimate natural ecological prevalence, qualify ecological 0.01 supply, improve movement/contact/reproduction/fitness, authorize standing-rate world use, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-FOUNDER-TOPOLOGY-REVIEW",
+      "experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_FOUNDER_TOPOLOGY_BASELINE_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_ATTRIBUTION",
+      "status": "ECOLOGICAL_ADDRESS_WIRING_PREREGISTRATION_BLOCKED_BEFORE_FRESH_IDENTITY_EXISTING_GENERIC_DE_NOVO_TOPOLOGY_OWNER_AVAILABLE",
+      "source_doc": "docs/迭代/v0.550_current-observed_entity_targeted_move_social_unassisted_founder_topology_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "fresh_identity_family_selected": false,
+        "fresh_structural_supply_read": false,
+        "ecological_supply_executed": false,
+        "production_founder_node_expressed_default": false,
+        "production_founder_edge_expressed_default": false,
+        "carrier_preserving_node_expression_probability": 0.0,
+        "carrier_preserving_edge_expression_probability": 0.0,
+        "carrier_preserving_node_output_probability": 0.0,
+        "carrier_preserving_empty_founder_absorbing": true,
+        "fixed_8x8_carrier_study_only": true,
+        "historical_random_graph_study_only": true,
+        "sg06a_clean_graph_generic_topology_reachability_qualified": true,
+        "sg06a_node_expression_owner": true,
+        "sg06a_node_output_owner": true,
+        "sg06a_edge_expression_owner": true,
+        "generic_trace_birth_evolvability_qualified": true,
+        "current_unified_input_width": 462,
+        "frozen422_input_width": 58,
+        "minimal_unassisted_candidate_nglk_enabled": false,
+        "nglk_with_node_expression_fails_closed": true,
+        "standing_source_health_owner_probability": 0.75,
+        "future_ecological_owner_probability": 0.01,
+        "generic_field_probability": 0.65,
+        "candidate_full_config_validate_standing": true,
+        "candidate_full_config_validate_ecological": true,
+        "candidate_full_config_diff_vs_frozen422": 34,
+        "candidate_outside_subject_vm_diff_count": 0,
+        "fresh422_recorded_accepted_births_through_tick1000": 1676,
+        "fresh422_tick1000_birth_count_is_not_full_1024_budget": true,
+        "new_mechanism_required": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_UNIFIED_TOPOLOGY_GENESIS"
+      },
+      "artifacts": [
+        "docs/迭代/v0.550_current-observed_entity_targeted_move_social_unassisted_founder_topology_source-first审查.md",
+        "src/se/runtime/subject_vm_activation.py",
+        "src/se/subject_vm/storage.py",
+        "src/se/subject_vm/runtime.py",
+        "src/se/subject_vm/lifecycle.py",
+        "src/se/subject_vm/config.py",
+        "src/se/subject_vm/profiles.py",
+        "docs/results/TOPOLOGY_EVOLUTION_RESULTS.md",
+        "docs/results/SUBJECT_NN_GENERIC_NODE_INTRINSIC_EVOLVABILITY_SOURCE_HEALTH.md",
+        "docs/迭代/v0.447_generic_node_trace_projection_birth_evolvability工程实现.md",
+        "docs/迭代/v0.465_production_f1_intervention_debt_substrate_gradient_scale_source-first审查.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-ADDRESS-WIRING-EVOLVABILITY-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation source/config review only. It blocks a fresh ecological supply target that would silently rely on a study-only carrier, identifies the production empty-founder absorbing state under carrier-preserving evolution, and confirms an already-qualified generic clean-graph topology/trace owner can be composed with current unified cognition at zero non-SubjectVM config diff with NGLK off. It does not qualify ecological supply, world behavior, contact/reproduction/fitness, Selection or V7."
     }
   ]
 }

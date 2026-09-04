@@ -2286,14 +2286,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_GENERIC_ADDRESS_WIRING_MECHANICALLY_REACHABLE_ECOLOGICAL_SUPPLY_PREREGISTRATION_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_UNASSISTED_EMPTY_FOUNDER_GENESIS_PREFLIGHT_NEXT_ECOLOGICAL_SUPPLY_BLOCKED_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "SUPPORTED_MECHANICAL_GENERIC_ADDRESS_WIRING_REACHABILITY_ECOLOGICAL_SUPPLY_UNQUALIFIED",
-          "statement": "The current unified 462-wide ABI is mechanically reachable under the existing generic topology owner: all 462 input and 24 trace coordinates appear in the fixed standing source-health panel, and a narrow matching external currentness→reference-token motif occurs without semantic guidance. The remaining exposure question is whether ordinary ecological 0.01 births supply such coordination at adequate breadth; that fresh structural supply is still unqualified.",
+          "status": "SUPPORTED_FIXED_CARRIER_REACHABILITY_UNASSISTED_GENESIS_NOT_YET_PREFLIGHTED",
+          "statement": "v0.549 proves generic address wiring is reachable on an existing carrier, but production founders are empty and carrier-preserving evolution cannot create that carrier. Existing SG-06A de-novo topology owner removes a hard operator-absence explanation, but its current-unified empty-founder composition must be mechanically preflighted before ecological exposure supply is meaningful.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2348,17 +2348,18 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-ASSESSMENT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-EXTERNAL-REFERENCE-SELECTION-CURRENTNESS-ATTRIBUTION",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-EVOLVABILITY-PROFILE-COMPOSITION",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-ADDRESS-WIRING-EVOLVABILITY-PREFLIGHT"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-ADDRESS-WIRING-EVOLVABILITY-PREFLIGHT",
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-FOUNDER-TOPOLOGY-REVIEW"
           ],
           "next_experiment_ids": [
-            "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_ECOLOGICAL_TOPOLOGY_ADDRESS_WIRING_SUPPLY_AUDIT"
+            "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_UNIFIED_TOPOLOGY_GENESIS"
           ]
         },
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_GENERIC_TOPOLOGY_NGLK_OWNER_MECHANICALLY_SUFFICIENT_NO_NEW_OWNER_REQUIRED",
-          "statement": "No missing semantic owner is identified. The real production topology birth mutator plus NGLK can create and inherit current unified address wiring; NGLK changes node-host covariance while leaving topology mutation marginals/value streams exact. A MOVE_SOCIAL/currentness-specific selector or mutation owner is not justified.",
+          "status": "EXISTING_GENERIC_CLEAN_GRAPH_TOPOLOGY_OWNER_AVAILABLE_NO_NEW_FOUNDER_OWNER_REQUIRED",
+          "statement": "No new semantic founder owner is required: SG-06A already qualifies role-neutral clean-graph node/edge/input/output genesis and later trace evolution supplies cognition-token projection. The remaining action is composition/preflight with current unified cognition; fixed/random study scaffolds are not owner substitutes.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2484,10 +2485,11 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-ASSESSMENT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-EXTERNAL-REFERENCE-SELECTION-CURRENTNESS-ATTRIBUTION",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-EVOLVABILITY-PROFILE-COMPOSITION",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-ADDRESS-WIRING-EVOLVABILITY-PREFLIGHT"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-ADDRESS-WIRING-EVOLVABILITY-PREFLIGHT",
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-FOUNDER-TOPOLOGY-REVIEW"
           ],
           "next_experiment_ids": [
-            "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_ECOLOGICAL_TOPOLOGY_ADDRESS_WIRING_SUPPLY_AUDIT"
+            "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_UNIFIED_TOPOLOGY_GENESIS"
           ]
         },
         {
@@ -2536,8 +2538,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_UNQUALIFIED_ECOLOGICAL_ADDRESS_WIRING_SUPPLY_PREREGISTRATION_NEXT",
-          "statement": "Selection remains unqualified. v0.549 is zero-world standing source-health only; ecological 0.01 ordinary-birth structural supply, world expression, contact/reproduction consequence and fitness direction have not been tested.",
+          "status": "SELECTION_UNQUALIFIED_UNASSISTED_GENESIS_BEFORE_ECOLOGICAL_SUPPLY",
+          "statement": "Selection remains unqualified. Ecological supply cannot even be interpreted until the unassisted empty-founder generic topology composition is mechanically closed; no world/fitness test or ecological fresh supply has been run.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2656,17 +2658,18 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-ASSESSMENT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-EXTERNAL-REFERENCE-SELECTION-CURRENTNESS-ATTRIBUTION",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-EVOLVABILITY-PROFILE-COMPOSITION",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-ADDRESS-WIRING-EVOLVABILITY-PREFLIGHT"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-ADDRESS-WIRING-EVOLVABILITY-PREFLIGHT",
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-FOUNDER-TOPOLOGY-REVIEW"
           ],
           "next_experiment_ids": [
-            "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_ECOLOGICAL_TOPOLOGY_ADDRESS_WIRING_SUPPLY_AUDIT"
+            "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_UNIFIED_TOPOLOGY_GENESIS"
           ]
         },
         {
           "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "RESOLVED_MECHANICAL_REACHABILITY_IDENTIFIABLE_ECOLOGICAL_PREVALENCE_NEXT",
-          "statement": "Mechanical reachability and owner identity are now directly observable: full coordinate coverage, NGLK covariance, structural inheritance and costs are exact. The next uncertainty is quantitative fresh ecological structural supply, not a missing observer or profile ambiguity.",
+          "status": "RESOLVED_FOUNDER_INITIALIZATION_OWNER_IDENTIFIED_UNASSISTED_GENESIS_PREFLIGHT_NEXT",
+          "statement": "Founder initialization is now source-identifiable: production starts empty, historical random/fixed graph priming is study/control-only, and SG-06A is the existing generic clean-graph birth owner. Remaining uncertainty is mechanical current-unified composition, not hidden founder state.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2719,15 +2722,16 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-ASSESSMENT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-EXTERNAL-REFERENCE-SELECTION-CURRENTNESS-ATTRIBUTION",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-EVOLVABILITY-PROFILE-COMPOSITION",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-ADDRESS-WIRING-EVOLVABILITY-PREFLIGHT"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-ADDRESS-WIRING-EVOLVABILITY-PREFLIGHT",
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-FOUNDER-TOPOLOGY-REVIEW"
           ],
           "next_experiment_ids": [
-            "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_ECOLOGICAL_TOPOLOGY_ADDRESS_WIRING_SUPPLY_AUDIT"
+            "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_UNIFIED_TOPOLOGY_GENESIS"
           ]
         }
       ],
       "next_experiment_ids": [
-        "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_ECOLOGICAL_TOPOLOGY_ADDRESS_WIRING_SUPPLY_AUDIT"
+        "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_UNIFIED_TOPOLOGY_GENESIS"
       ],
       "note": "v0.517 mechanically qualifies expected replay config equality on the real formal config/checkpoint surface with wrong-horizon and model-drift fail-closed controls; 414xxx remains consumed and scientifically unassessed. Next is a new fresh replacement preregistration v2 with unchanged D_mix/dose/cost/horizon/gates; Selection/V7 HOLD."
     },
@@ -6114,7 +6118,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_ECOLOGICAL_TOPOLOGY_ADDRESS_WIRING_SUPPLY_AUDIT"
+    "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_UNIFIED_TOPOLOGY_GENESIS"
   ],
   "note": "414xxx is consumed by a single formal execution halt caused by frozen runner branch/common run.ticks comparison. No scientific assessment exists. Next is source-first runner repair; Selection/V7 HOLD."
 }
