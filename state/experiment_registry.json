@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_FUNCTIONAL_AUDIT_ESTIMAND_PREREGISTRATION_SOURCE_FIRST",
+  "active_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
   "next_experiment_ids": [
-    "PREREGISTER_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
+    "EXECUTE_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
   ],
   "experiments": [
     {
@@ -36030,12 +36030,12 @@
     {
       "id": "PREREGISTER_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
       "type": "PREREGISTRATION",
-      "status": "PENDING_PROSPECTIVE_FRESH_FAMILY_AUDIT_AND_TARGET_FREEZE",
+      "status": "COMPLETE_TARGET_FROZEN_FRESH_425XXX_FULL_STANDING_ECOLOGICAL_RAW_EXECUTION_NEXT",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Prospectively select the first clean fresh family and freeze the exact full standing+ecological structural functional audit target without executing any fresh birth.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_FUNCTIONAL_AUDIT_ESTIMAND_PREREGISTRATION_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.578_generic_subject_vm_standing_ecological_functional_audit_estimand_source-first审查.md",
+      "source_doc": "docs/迭代/v0.579_generic_subject_vm_standing_ecological_input_to_trace_causal_transfer预注册.md",
       "stop_conditions": [
         "Only after this source-first review is canonical on main.",
         "Audit one candidate family at a time prospectively; stop at first clean family and do not search later families.",
@@ -36049,7 +36049,7 @@
         "simulation_step_calls": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false,
-        "future_fresh_family_selected": false,
+        "future_fresh_family_selected": true,
         "source_count": 32,
         "lineages_per_source": 24,
         "standing_generations": 3,
@@ -36058,13 +36058,64 @@
         "endpoint_count": 768,
         "minimum_positive_required": 0,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "fresh_seed_range": [
+          425101,
+          425132
+        ],
+        "target_canonical_sha256": "edb35af11b547558d9a20e1819e65366d2c1700d19bb97065900c54b39366246",
+        "target_file_sha256": "9f04dba7b1a85b3ba8c1512ac60880794dadaeeb791037180331262f909785d9",
+        "source_identity_count": 20
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-AUDIT-ESTIMAND-REVIEW",
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Fresh425 full-profile target frozen: 32 sources,24 lineages/source,2304 standing births +1676 ecological births,768 endpoints; no fresh birth executed.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
+      ]
+    },
+    {
+      "id": "EXECUTE_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+      "type": "FORMAL_EXECUTION",
+      "status": "PENDING_SINGLE_USE_FULL_STANDING_ECOLOGICAL_RAW_EXECUTION",
+      "evidence_class": "RAW_EXECUTION",
+      "new_mechanism": false,
+      "purpose": "Execute the frozen fresh425 full standing+ecological structural functional-potential panel exactly once and persist all raw accounting plus endpoint snapshots without functional assessment.",
+      "parent_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+      "source_doc": "docs/迭代/v0.579_generic_subject_vm_standing_ecological_input_to_trace_causal_transfer预注册.md",
+      "stop_conditions": [
+        "Run only after prereg target is canonical on main.",
+        "Invoke frozen runner exactly once; consumed result root forbids rerun/resume/overwrite.",
+        "Execute all2304 standing +1676 ecological births and persist32 endpoint snapshots covering768 endpoints.",
+        "Do not compute functional matrices or inspect scientific direction in raw closeout.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "single_use": true,
+        "source_count": 32,
+        "fresh_seed_range": [
+          425101,
+          425132
+        ],
+        "standing_births_total": 2304,
+        "ecological_births_total": 1676,
+        "total_mutation_births": 3980,
+        "endpoint_count": 768,
+        "functional_assessment_in_raw": false,
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-AUDIT-ESTIMAND-REVIEW"
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-PREREGISTRATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending prospective freshness audit and immutable target freeze.",
+      "result_summary": "Pending unique fresh425 raw execution.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

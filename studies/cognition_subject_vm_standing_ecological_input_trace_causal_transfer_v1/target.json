@@ -1,0 +1,200 @@
+{
+  "assessment_contract": {
+    "horizon_ticks": 8,
+    "matrix_shape": [
+      4,
+      4
+    ],
+    "minimum_positive_required": 0,
+    "off_diagonal_reported": true,
+    "primary": "source support for >=1 endpoint with exact-nonzero diagonal causal influence",
+    "single_use": true,
+    "structural_supply_sidecars": true
+  },
+  "canonical_sha256": "edb35af11b547558d9a20e1819e65366d2c1700d19bb97065900c54b39366246",
+  "claim_boundary": "Zero-Simulation full standing+ecological neutral structural functional potential only; not natural use, fitness, Selection or V7.",
+  "ecological_births_total": 1676,
+  "ecological_source_budgets": [
+    53,
+    53,
+    53,
+    53,
+    53,
+    53,
+    53,
+    53,
+    53,
+    53,
+    53,
+    53,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52
+  ],
+  "endpoint_count": 768,
+  "evidence_class": "PREREGISTRATION",
+  "fresh_identity_audit": {
+    "candidate_family": [
+      425101,
+      425132
+    ],
+    "ecological_entity_range": [
+      425800001,
+      425801676
+    ],
+    "ecological_subject_range": [
+      425900001,
+      425901676
+    ],
+    "external_path_hits": 0,
+    "external_text_hits": 0,
+    "first_clean_family": true,
+    "founder_entity_range": [
+      425400001,
+      425400768
+    ],
+    "founder_subject_range": [
+      425500001,
+      425500768
+    ],
+    "git_path_hits": 0,
+    "git_text_hits": 0,
+    "later_families_searched": false,
+    "outcome_read_before_selection": false,
+    "schema": "se-fresh-identity-audit-v1",
+    "standing_entity_range": [
+      425600001,
+      425602304
+    ],
+    "standing_subject_range": [
+      425700001,
+      425702304
+    ]
+  },
+  "identity_ranges": {
+    "ecological_entity": [
+      425800001,
+      425801676
+    ],
+    "ecological_subject": [
+      425900001,
+      425901676
+    ],
+    "founder_entity": [
+      425400001,
+      425400768
+    ],
+    "founder_subject": [
+      425500001,
+      425500768
+    ],
+    "standing_entity": [
+      425600001,
+      425602304
+    ],
+    "standing_subject": [
+      425700001,
+      425702304
+    ]
+  },
+  "lineages_per_source": 24,
+  "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_FUNCTIONAL_AUDIT_ESTIMAND_PREREGISTRATION_SOURCE_FIRST",
+  "profile": {
+    "address_probability": 0.65,
+    "ecological_owner_probability": 0.01,
+    "ecological_role": "ordinary continuation only",
+    "input_schema": "schema-factorized-operations-v1",
+    "nglk_enabled": true,
+    "presence_probability": 0.65,
+    "standing_owner_probability": 0.75,
+    "standing_role": "outcome-free entry only",
+    "trace_probability": 0.65
+  },
+  "raw_contract": {
+    "all_births_execute": true,
+    "all_endpoint_snapshots": true,
+    "functional_matrix_in_raw": false,
+    "run_until_positive": false,
+    "single_use": true
+  },
+  "schema": "se-subject-vm-standing-ecological-input-trace-causal-transfer-target-v1",
+  "source_count": 32,
+  "source_identity": {
+    "docs/迭代/v0.577_generic_subject_vm_standing_ecological_functional_supply_pipeline机械预检.md": "57fd58a42cceef187f052a3cf54bcea190623b30a77fc0fc8f52185494daec00",
+    "docs/迭代/v0.578_generic_subject_vm_standing_ecological_functional_audit_estimand_source-first审查.md": "626e0907a0f786a780ba05bd4475ca4206ca3d50a02c6241ced1a32ad3504061",
+    "docs/迭代/v0.579_generic_subject_vm_standing_ecological_input_to_trace_causal_transfer预注册.md": "366292269e6d9dc01900faf57942d03b83cdae790f3cf556ba73fce52e6306c5",
+    "pyproject.toml": "6750bac5c24106c12feac8147e771b0eeb8997e8804d8456c85c08c3a4af6554",
+    "src/se/experiments/catalytic_feedback_network_incubation_f1.py": "56a7d2665b7d44bdf04786542aeccb28f541fe5d65119de70ea16758ef27c417",
+    "src/se/experiments/subject_vm_feedback_mixing_standing_variation.py": "c251e11da99e4622d83311724700ecc4a78bde9a8ab1ec91ba7fff35e152c386",
+    "src/se/subject_vm/activation.py": "92f4e72ecac819bfaf7a72888420f2512fee648c4bc34358dc5952d1173d73e1",
+    "src/se/subject_vm/input_address_mutation.py": "c61fd5135cf63017fb18261469b692eb0908c83106ccedd529f0c55c8679fc6c",
+    "src/se/subject_vm/lifecycle.py": "f70453e2405a0a4432ba74c713d4a4f28f5715fd716d399109a70137f0215c18",
+    "src/se/subject_vm/storage.py": "1f7d720e3f319febe3b643beb89eb690386dff55aa8f8dc8ee0f583b8d4f8dda",
+    "studies/cognition_subject_vm_standing_ecological_functional_audit_estimand_review_v1/review.json": "c305242e77b314381bc0734e6546c94239827336b4f4bdc2e9ffa8b6203bc77c",
+    "studies/cognition_subject_vm_standing_ecological_functional_supply_pipeline_preflight_v1/preflight.json": "582ebae864bb8fce4528c2720cce6e4f2a646e6407d7e68e68c72d4aebf71084",
+    "studies/cognition_subject_vm_standing_ecological_functional_supply_pipeline_preflight_v1/preflight.py": "42a8247d84124617c63578e33def99d3380ca765877b94ce6bf243b5408e354f",
+    "studies/cognition_subject_vm_standing_ecological_input_trace_causal_transfer_v1/LOCAL_RUN_COMMANDS.md": "853c33fc43fec465dd7395c7ea6ddb4eeee4576697ec499d90a1cc97d331140a",
+    "studies/cognition_subject_vm_standing_ecological_input_trace_causal_transfer_v1/README.md": "d98d1eb3f87504a3db9bd496330d42ae35d9f2aca8d82620de80effd5bcdfb5d",
+    "studies/cognition_subject_vm_standing_ecological_input_trace_causal_transfer_v1/assessor.py": "18ca81f061ddc11a11a2993b2e9947d27b457ea189b91f1f7a2d121085a66dc7",
+    "studies/cognition_subject_vm_standing_ecological_input_trace_causal_transfer_v1/contract.py": "16fa9a34539d42d6710fd2ef2bfcd4a3a327bb0c381a613eba0c788fb2230f0a",
+    "studies/cognition_subject_vm_standing_ecological_input_trace_causal_transfer_v1/fresh_identity_audit.json": "6f97c921719389eecb631adb73a113719b56af514129ec0feae74830c21a5eac",
+    "studies/cognition_subject_vm_standing_ecological_input_trace_causal_transfer_v1/run_panel.py": "cb46d090f7690d1d113059905aa68c0a4c2f6d14350e3e1895df64bb13725854",
+    "studies/cognition_subject_vm_standing_ecological_input_trace_causal_transfer_v1/test_contract.py": "e2c1dd27e935e22783c128bcc94dbf667af6095b06968f2cbb6860ec3a11d172"
+  },
+  "source_identity_count": 20,
+  "source_seeds": [
+    425101,
+    425102,
+    425103,
+    425104,
+    425105,
+    425106,
+    425107,
+    425108,
+    425109,
+    425110,
+    425111,
+    425112,
+    425113,
+    425114,
+    425115,
+    425116,
+    425117,
+    425118,
+    425119,
+    425120,
+    425121,
+    425122,
+    425123,
+    425124,
+    425125,
+    425126,
+    425127,
+    425128,
+    425129,
+    425130,
+    425131,
+    425132
+  ],
+  "standing_births_total": 2304,
+  "standing_generations": 3,
+  "study_id": "SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-V1",
+  "total_mutation_births": 3980
+}

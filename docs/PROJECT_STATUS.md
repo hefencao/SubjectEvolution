@@ -5,19 +5,17 @@
 
 ## 1. 当前主任务
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_FUNCTIONAL_AUDIT_ESTIMAND_PREREGISTRATION_SOURCE_FIRST`，状态为 **full standing+ecological fresh audit estimand/fixed budget qualified；fresh prereg next**。
+active experiment：`PREREGISTER_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT`，状态为 **fresh425 immutable target frozen；single-use raw next**。
 
-固定标题：`[MAIN-EXP] cognition: review SubjectVM standing ecological functional audit estimand`。
+固定标题：`[MAIN-EXP] cognition: preregister SubjectVM standing ecological input-to-trace causal transfer audit`。
 
 ## 2. 当前结论
 
-fresh science合同冻结：32 sources×24 lineages；3代standing共2304 births，随后realistic ecological continuation1676 births，最终768 endpoints。raw只记录birth/accounting与endpoint snapshots；independent assessor固定8-tick 4×4 replay。primary为source support exact count，minimum-positive=0。
-
-fresh424只作ecological-only背景，不能作为standing causal control。
+first-clean fresh family=`425101..425132`；founder/standing/ecological namespaces也prospective clean。target固定32×24、2304 standing births、1676 ecological births、3980 total、768 endpoints；target canonical=`edb35af11b547558d9a20e1819e65366d2c1700d19bb97065900c54b39366246`，source identities=20。fresh scientific runs仍为0。
 
 ## 3. 类型化任务进度树
 
-- `[MAIN-EXP]`：v0.578 estimand review complete；prospective fresh prereg next。
+- `[MAIN-EXP]`：v0.579 prereg complete；single-use raw next。
 - `[BRANCH-EXP]`：无HOLD探索。
 - `[PARAM-EXP]`：无活动参数实验。
 - `[EVOLVE-ENV]`：无活动环境工程。
@@ -27,14 +25,14 @@ fresh424只作ecological-only背景，不能作为standing causal control。
 
 ## 4. 下一唯一 P0
 
-`PREREGISTER_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT`
+`EXECUTE_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT`
 
-canonical后prospective审首个fresh family并冻结immutable target；target前不执行birth，family clean后停止搜索后续family。
+canonical prereg后唯一调用 frozen raw runner；raw只记录3980 births与32 endpoint snapshots，不读functional方向。
 
 ## 5. 科学边界
 
-full-profile estimand已资格化但尚无fresh result；自然使用、fitness、Selection/V7仍未资格化。
+尚无fresh425 result；natural use、fitness、Selection/V7均未资格化。
 
 ## 6. validation governance
 
-source-first review只跑一个最终 `PARAMETER` profile；不叠加DOCS/全state suite。稳定治理锚点 **SG-11G4** / `12b18282` 保持。
+prereg只跑一个最终 `PARAMETER` profile；不叠加DOCS/全state suite。稳定治理锚点 **SG-11G4** / `12b18282` 保持。

@@ -18320,6 +18320,39 @@
         "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-PIPELINE-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation preregistration design review only. No fresh identity or functional result exists; no standing causal effect, natural use, fitness, Selection or V7 claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+      "evidence_class": "PREREGISTRATION",
+      "status": "TARGET_FROZEN_FRESH_425XXX_FULL_PROFILE_FUNCTIONAL_AUDIT",
+      "source_doc": "docs/迭代/v0.579_generic_subject_vm_standing_ecological_input_to_trace_causal_transfer预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "fresh_seed_range": [
+          425101,
+          425132
+        ],
+        "standing_births_total": 2304,
+        "ecological_births_total": 1676,
+        "total_mutation_births": 3980,
+        "endpoint_count": 768,
+        "target_canonical_sha256": "edb35af11b547558d9a20e1819e65366d2c1700d19bb97065900c54b39366246",
+        "target_file_sha256": "9f04dba7b1a85b3ba8c1512ac60880794dadaeeb791037180331262f909785d9",
+        "source_identity_count": 20,
+        "fresh_scientific_runs": 0,
+        "next_component": "EXECUTE_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
+      },
+      "artifacts": [
+        "docs/迭代/v0.579_generic_subject_vm_standing_ecological_input_to_trace_causal_transfer预注册.md",
+        "studies/cognition_subject_vm_standing_ecological_input_trace_causal_transfer_v1/target.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-AUDIT-ESTIMAND-REVIEW"
+      ],
+      "claim_boundary": "Preregistration identity/budget evidence only. No fresh birth, functional result, natural-use, fitness, Selection or V7 claim."
     }
   ]
 }

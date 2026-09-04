@@ -6240,6 +6240,18 @@
         "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-AUDIT-ESTIMAND-REVIEW"
       ],
       "next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+      "status": "ACCEPT_FROZEN_TARGET_SINGLE_USE_RAW_NEXT",
+      "source_doc": "docs/迭代/v0.579_generic_subject_vm_standing_ecological_input_to_trace_causal_transfer预注册.md",
+      "decision": "Accept the first-clean fresh425 family and immutable full-profile target. Next execute the frozen raw runner once; no functional direction is read until raw closeout is separately canonical.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-AUDIT-ESTIMAND-REVIEW",
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-PREREGISTRATION"
+      ],
+      "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
     }
   ]
 }

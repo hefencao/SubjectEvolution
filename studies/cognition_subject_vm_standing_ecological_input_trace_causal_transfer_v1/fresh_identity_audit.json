@@ -1,0 +1,17 @@
+{
+  "schema": "se-fresh-identity-audit-v1",
+  "candidate_family": [425101, 425132],
+  "founder_entity_range": [425400001, 425400768],
+  "founder_subject_range": [425500001, 425500768],
+  "standing_entity_range": [425600001, 425602304],
+  "standing_subject_range": [425700001, 425702304],
+  "ecological_entity_range": [425800001, 425801676],
+  "ecological_subject_range": [425900001, 425901676],
+  "git_text_hits": 0,
+  "git_path_hits": 0,
+  "external_path_hits": 0,
+  "external_text_hits": 0,
+  "first_clean_family": true,
+  "later_families_searched": false,
+  "outcome_read_before_selection": false
+}
