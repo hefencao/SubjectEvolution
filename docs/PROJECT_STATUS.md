@@ -5,53 +5,43 @@
 
 ## 1. 当前主任务
 
-active experiment：`ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC`，状态为 **fresh421 formal assessment complete / target-reference lifecycle attribution next**。
+active experiment：`REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_SUPPLY_LIFETIME_ATTRIBUTION_SOURCE_FIRST`，状态为 **source-first complete / pre-bind reference-currentness recorder preflight next**。
 
-formal classification：`DIAGNOSTIC_COMPLETE_DOMINANT_REQUEST_FORMATION_SOURCE_SUPPORT_LOSS_MOVE_SOCIAL_CANDIDATE_TO_MOVE_SOCIAL_TARGET_BOUND_CANDIDATE`。
+v0.542 zero-Simulation review确认：fresh421 的 dominant `30 MOVE_SOCIAL candidate→12 target-bound` 已定位到 `working-set reference supply × graph entity-port exact-one binding` seam，但421没有持久化 pre-bind working-set view/token pattern，无法合法把18-source loss再分给其中任一侧。
 
-## 2. decisive source-level result
+## 2. 已确认的 owner chain
 
-source-with-any-hit funnel：
+formal config 的 entity working set capacity=5（self+4 external），retention=24 ticks；每tick从 ordinary `partner_entity_id/partner_mask` refresh，dead/remapped/expired fail closed，也可由既有 candidate/ThoughtEvent provenance补充stable reference。
 
-`32 all → 32 operation → 32 candidate → 30 MOVE_SOCIAL candidate → 12 target-bound → 12 ordinary match → 12 route → 12 requested`
+`bind_operation_references()` 只有在entity-reference ports exact-one positive且对应slot非空时绑定stable ID；`derive_action_candidates()`只复制该sidecar，不自行创造target。fresh421 `objective_item_continuation_rows=0`，所以本轮 target-bound path不是ObjectiveItem continuation。
 
-最大相邻 source loss=`18`，发生在 **MOVE_SOCIAL candidate→target-bound candidate**。所以 request formation 的 source-coverage 主瓶颈已定位到 stable entity target-reference supply/binding breadth，而不是 generic candidate generation 或 ordinary Action exact-match。
+## 3. currentness 与 exact-match 必须分开
 
-## 3. row-level / lifetime boundary
+fresh421：`2,189 requested→119 current_observed→119 valid`，invalid=2,070。由于valid是current_observed子集且计数exact相等，所有current-observed rows都进一步通过identity/alive/not-self；**2,070 invalid全部直接来自本tick未current-observed**，不是“观察后target死亡”。12个request-capable source中9个曾current-valid，3个全窗为0。
 
-row totals：`2,011,980 operation → 827,318 candidate → 112,319 MOVE_SOCIAL → 31,469 target-bound → 2,189 match/route/requested`。
+exact-match另是row-frequency问题：`31,469 target-bound→2,189 ordinary match`（约6.96%），但source support保持12→12，不能解释formal source-primary 30→12。
 
-因此 exact-match虽不再减少source coverage（12→12），但 row duty cycle约只有6.96%。同一 frozen bearing cut 又给出 `2,189 requested → 119 current/valid/applied/changed`、invalid-target=`2,070`，valid duty cycle约5.44%；12个requested-capable source中3个全窗valid=0。
+## 4. 下一唯一 P0
 
-这说明必须区分：**target-reference breadth**、**reference lifetime/current-validity**、**ordinary Action match frequency**。stable target sidecar不等于target当前存活/正确/有价值。
+`PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_RECORDER`。
 
-## 4. formal identities
+只做nonfresh/mechanical study-local wrapper，记录pre-bind external/current reference supply、entity-port zero/single/multi、selected slot present/current/age，并与MOVE_SOCIAL candidate/request/current-observed按stable row+cognition identity对齐；证明observer exact-neutral。preflight前不选fresh family，不重跑421，不修改shared runtime/config。
 
-assessment canonical=`f4004834…5b7d3`，file SHA=`5ff98e07…87bc4`；artifact manifest canonical=`87e9ba83…0771c`，33/33 artifact SHA exact。Selection=false，V7=false，policy/parameter repair authorized=false。
+## 5. frozen science boundary
 
-完整冻结结果见 `docs/results/SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVEMENT_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC.md`。
+v0.531 `D_contact256` negative、v0.536 natural funnel和v0.541 fresh421 assessment均保持冻结。当前没有证据授权target/mate selector、retention/channel-loss/partner-sample/locality调整、exact-match放宽或Selection/V7。
 
-## 5. 下一唯一 P0
+## 6. 类型化任务进度树
 
-`REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_SUPPLY_LIFETIME_ATTRIBUTION_SOURCE_FIRST`。
-
-zero Simulation，只用 frozen421 + source 区分 entity-reference acquisition/binding、working-set/reference retention、action-time current-world validation 与 exact-match frequency；不得直接新增target/mate selector、放宽exact-match、调policy/locality/movement/reproduction或用structural/fitness oracle。
-
-## 6. frozen science boundary
-
-v0.531 `D_contact256` negative 与 v0.536 natural funnel保持冻结。fresh421只定位 exposure/request-formation结构，不证明contact/reproduction/fitness benefit；Selection/V7继续HOLD。
-
-## 7. 类型化任务进度树
-
-- **[MAIN-EXP] complete**：v0.539 prereg；v0.540 raw；v0.541 formal assessment。
-- **[MAIN-EXP] next**：zero-Simulation target-reference supply/lifetime source-first attribution。
+- **[MAIN-EXP] complete**：v0.541 formal assessment；v0.542 target-reference source-first attribution。
+- **[MAIN-EXP] next**：study-local pre-bind reference/currentness recorder mechanical preflight。
 - **[ENGINEERING] no shared change**；**[DOC-GOV] active**：G016持续生效。
 - **[EVOLVE-SUBJECT] no new implementation**；**[EVOLVE-ENV] none active**；**[BRANCH-EXP] none active**；**[PARAM-EXP] none active**；Selection/V7 HOLD。
 
-## 8. 行数治理与稳定回归锚点
+## 7. 行数治理与稳定回归锚点
 
 中央 `scripts/line_budget_policy.json` + G016 + `.agents/skills/subjectevolution-size-governance/SKILL.md` 持续生效；历史稳定索引 `SG-11G4` 与 commit `12b18282` 仅作文档治理回归锚点。
 
-## 9. Git 收口
+## 8. Git 收口
 
-本单元固定标题：`[MAIN-EXP] cognition: assess entity-targeted movement request formation funnel diagnostic`。验证后只允许 `ff-only` 推进 canonical `main`；source-first attribution必须是下一独立unit。
+本单元固定标题：`[MAIN-EXP] cognition: attribute entity-targeted movement target reference lifecycle`。验证后只允许 `ff-only` 推进 canonical `main`；recorder preflight必须另开独立unit。

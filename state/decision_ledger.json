@@ -5796,6 +5796,18 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-ASSESSMENT"
       ],
       "next_p0": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_SUPPLY_LIFETIME_ATTRIBUTION_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-SUPPLY-LIFETIME-ATTRIBUTION",
+      "experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_SUPPLY_LIFETIME_ATTRIBUTION_SOURCE_FIRST",
+      "status": "ACCEPT_TARGET_REFERENCE_BINDING_LOCALIZATION_REQUIRE_PREBIND_RECORDER_BEFORE_REPAIR_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.542_current-observed_entity_targeted_move_social_target_reference_supply_lifetime_attribution_source-first审查.md",
+      "decision": "Accept the zero-Simulation source-first attribution. Fresh421 target-bound breadth is produced by existing bounded working-set reference supply plus exact-one graph entity-port binding; because the frozen artifacts omit the immutable pre-bind view and entity-token pattern, do not assign the 30→12 loss to either supply or graph selection yet. requested 2,189→current 119→valid 119 proves the 2,070 invalid rows are current-observation absence rather than additional identity/alive/not-self failure after observation. Keep ordinary exact-match as a separate row-frequency loss. Route only to a study-local nonfresh pre-bind recorder mechanical preflight; do not tune retention/channel/locality/policy or add target/mate semantics. Selection/V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-ASSESSMENT",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-SUPPLY-LIFETIME-ATTRIBUTION"
+      ],
+      "next_p0": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_RECORDER"
     }
   ]
 }

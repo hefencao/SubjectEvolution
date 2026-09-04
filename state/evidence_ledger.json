@@ -16494,6 +16494,66 @@
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_request_formation_funnel_diagnostic_v1",
       "assessment_file_sha256": "5ff98e07ca97f33779bf5464b3c0d69a8560fedbb9fa9c39e73b1ef197c87bc4",
       "artifact_manifest_file_sha256": "61255d8e0936acc4616979f8af3de9f514d02489c6dba936d40478a6d539a715"
+    },
+    {
+      "id": "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-SUPPLY-LIFETIME-ATTRIBUTION",
+      "experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_SUPPLY_LIFETIME_ATTRIBUTION_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_ATTRIBUTION",
+      "status": "TARGET_REFERENCE_BINDING_SEAM_LOCALIZED_PREBIND_SUPPLY_VS_GRAPH_SELECTION_NOT_IDENTIFIABLE_CURRENT_OBSERVATION_DUTY_CYCLE_CONFIRMED",
+      "source_doc": "docs/迭代/v0.542_current-observed_entity_targeted_move_social_target_reference_supply_lifetime_attribution_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "formal_move_social_candidate_source_count": 30,
+        "formal_target_bound_source_count": 12,
+        "formal_source_loss": 18,
+        "move_social_candidate_rows": 112319,
+        "target_bound_rows": 31469,
+        "ordinary_match_requested_rows": 2189,
+        "requested_source_count": 12,
+        "current_observed_source_count": 9,
+        "valid_target_source_count": 9,
+        "current_observed_rows": 119,
+        "valid_target_rows": 119,
+        "invalid_target_rows": 2070,
+        "target_bound_without_any_current_observed_source_ids": [
+          421118,
+          421122,
+          421124
+        ],
+        "objective_item_continuation_rows": 0,
+        "working_set_entity_capacity": 5,
+        "reference_retention_ticks": 24,
+        "partner_samples": 4,
+        "information_channel_loss": 0.15,
+        "candidate_route_creates_target": false,
+        "entity_binding_requires_exact_one_positive_port": true,
+        "entity_binding_requires_selected_slot_present": true,
+        "prebind_working_set_view_persisted_in_421": false,
+        "prebind_entity_token_pattern_persisted_in_421": false,
+        "current_observed_equals_valid_target_exact": true,
+        "additional_identity_liveness_loss_after_current_observation": false,
+        "shared_runtime_repair_required": false,
+        "parameter_changes_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_RECORDER"
+      },
+      "artifacts": [
+        "docs/迭代/v0.542_current-observed_entity_targeted_move_social_target_reference_supply_lifetime_attribution_source-first审查.md",
+        "docs/results/SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVEMENT_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC.md",
+        "src/se/subject_vm/entity_relation_working_set.py",
+        "src/se/subject_vm/action_candidate.py",
+        "src/se/subject_vm/runtime.py",
+        "src/se/runtime/subject_vm_activation.py",
+        "src/se/runtime/entity_targeted_movement.py",
+        "src/se/information.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-ASSESSMENT"
+      ],
+      "claim_boundary": "Zero-Simulation frozen-result/source attribution only. It localizes target binding to existing working-set supply × graph exact-one entity-port semantics and proves the downstream invalid rows are absence from the current partner-observation surface, but cannot quantify supply-vs-selection contribution because frozen421 did not persist the pre-bind view/token pattern. It does not authorize retention/channel/locality/policy changes, target/mate selection, Selection or V7."
     }
   ]
 }

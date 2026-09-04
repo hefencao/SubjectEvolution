@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC",
+  "active_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_SUPPLY_LIFETIME_ATTRIBUTION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_SUPPLY_LIFETIME_ATTRIBUTION_SOURCE_FIRST"
+    "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_RECORDER"
   ],
   "experiments": [
     {
@@ -33927,12 +33927,12 @@
     {
       "id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_SUPPLY_LIFETIME_ATTRIBUTION_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIMULATION_TARGET_REFERENCE_SUPPLY_LIFETIME_ATTRIBUTION",
+      "status": "COMPLETE_TARGET_REFERENCE_BINDING_SEAM_LOCALIZED_PREBIND_SUPPLY_VS_GRAPH_SELECTION_NOT_IDENTIFIABLE_CURRENT_OBSERVATION_DUTY_CYCLE_CONFIRMED_RECORDER_PREFLIGHT_NEXT",
       "evidence_class": "FROZEN_RESULT_SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Use frozen421 assessment/raw schema plus current source to distinguish stable target-reference acquisition/binding breadth, reference retention/lifetime/current-validity and ordinary Action exact-match row-frequency before admitting any mechanism change.",
       "parent_experiment_id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC",
-      "source_doc": "docs/results/SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVEMENT_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC.md",
+      "source_doc": "docs/迭代/v0.542_current-observed_entity_targeted_move_social_target_reference_supply_lifetime_attribution_source-first审查.md",
       "stop_conditions": [
         "Zero Simulation/world steps and no 421 rerun/reassessment; consume only frozen assessment/raw artifacts and source code.",
         "Treat the formal source-primary 30→12 target-bound loss separately from row-level 31,469→2,189 ordinary Action match and 2,189→119 current-validity losses.",
@@ -33957,14 +33957,69 @@
         "parameter_changes_authorized": false,
         "new_mechanism_admission_authorized": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "current_observed_row_count": 119,
+        "current_observed_source_count": 9,
+        "valid_target_source_count": 9,
+        "target_bound_without_any_current_observed_source_ids": [
+          421118,
+          421122,
+          421124
+        ],
+        "working_set_entity_capacity": 5,
+        "working_set_reference_retention_ticks": 24,
+        "policy_partner_samples": 4,
+        "information_channel_loss": 0.15,
+        "objective_item_continuation_rows": 0,
+        "prebind_working_set_view_persisted_in_421": false,
+        "prebind_entity_token_pattern_persisted_in_421": false,
+        "shared_runtime_change_required": false,
+        "next_p0": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_RECORDER"
       },
       "evidence_ids": [
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RAW-EXECUTION",
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-ASSESSMENT"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-ASSESSMENT",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-SUPPLY-LIFETIME-ATTRIBUTION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation source-first attribution. Fresh421 identifies target-reference binding breadth as the formal source-coverage bottleneck while exact-match and current-validity remain distinct row-frequency/lifetime losses; no repair is admitted yet.",
+      "result_summary": "Zero-Simulation frozen421/source review complete. MOVE_SOCIAL target binding requires working-set slot supply plus graph exact-one entity-port selection; frozen421 persists neither pre-bind view nor token pattern, so their contributions to 30→12 remain unidentified. requested 2,189→current 119→valid 119 proves all 2,070 invalid rows are current-observation absence, with no extra identity/alive/not-self loss conditional on current observation. Exact-match is a separate row-frequency bottleneck. No shared repair or selector admitted.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_RECORDER"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_RECORDER",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_STUDY_LOCAL_PREBIND_TARGET_REFERENCE_BINDING_CURRENTNESS_RECORDER_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically qualify a study-local wrapper that records the immutable pre-bind working-set reference supply, graph entity-port zero/single/multi selection, selected-slot presence/currentness/age and alignment to MOVE_SOCIAL candidate/request/current-observation without changing runtime semantics.",
+      "parent_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_SUPPLY_LIFETIME_ATTRIBUTION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.542_current-observed_entity_targeted_move_social_target_reference_supply_lifetime_attribution_source-first审查.md",
+      "stop_conditions": [
+        "Use only nonfresh mechanical fixtures; do not select a fresh family or rerun/reassess any 421 source.",
+        "Do not modify src/, shared config, reference retention, partner samples, channel loss, policy/exact-match, locality, movement or reproduction semantics.",
+        "Observe the existing bind_operation_references(operation, working_set_view, ...) seam before binding and align records by stable tick/cognition_ordinal/row; no observer field may feed graph/policy/world.",
+        "Separate external-reference supply, currently-observed-reference supply, entity-port zero/exact-one/multi, exact-one selected slot present/empty, selected reference current-vs-retained and selected age.",
+        "Align pre-bind records with derived MOVE_SOCIAL candidate and downstream requested/current-observed without using hidden target correctness, structural class, genotype, lineage or fitness.",
+        "Prove wrapper presence/absence exact-neutral for checkpoint-authoritative state, RNG, intents, resolutions and candidate output. Mechanical PASS still requires a separate fresh prospective preregistration."
+      ],
+      "protocol": {
+        "simulation_runs": "NONFRESH_MECHANICAL_ONLY",
+        "fresh_scientific_runs": 0,
+        "frozen_421_rerun_authorized": false,
+        "shared_runtime_change_authorized": false,
+        "future_seed_family_selected": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-ASSESSMENT",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-SUPPLY-LIFETIME-ATTRIBUTION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending nonfresh study-local mechanical preflight. No fresh family selected and no mechanism/parameter repair authorized.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

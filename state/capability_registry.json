@@ -688,7 +688,7 @@
     },
     {
       "id": "CAP-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
-      "status": "DEVELOPMENT_SUPPORTED_ENTITY_TARGETED_MOVEMENT_TARGET_REFERENCE_SOURCE_COVERAGE_BOTTLENECK_IDENTIFIED_LIFETIME_ATTRIBUTION_OPEN",
+      "status": "DEVELOPMENT_SUPPORTED_TARGET_REFERENCE_BINDING_OWNER_PRESENT_PREBIND_SUPPLY_VS_GRAPH_SELECTION_IDENTIFIABILITY_GAP_RECORDER_NEXT",
       "owner": "Existing ActionIntentBatch/ordinary conflict resolver plus world-owned stable-entity materialization; graph candidate provenance is attached only when canonical Action agrees with the ordinary policy proposal",
       "evidence_ids": [
         "EVID-SUBJECT-NN-WORLD-INTENT-OWNER-AUDIT",
@@ -709,10 +709,11 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RECORDER-PREFLIGHT",
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-PREREGISTRATION",
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RAW-EXECUTION",
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-ASSESSMENT"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-ASSESSMENT",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-SUPPLY-LIFETIME-ATTRIBUTION"
       ],
-      "supports": "Fresh421 establishes broad operation/candidate/MOVE_SOCIAL source coverage and identifies the dominant source-support loss at MOVE_SOCIAL candidate→stable target-bound candidate (30→12). Target-bound sources all eventually pass ordinary Action match/route/requested at least once, while existing downstream movement remains mechanically supported.",
-      "does_not_support": "Stable target sidecar does not prove action-time liveness or target correctness/value. Exact-match remains a strong row-frequency loss and requested→current-valid is only 119/2,189 rows; these require source-first lifetime/owner attribution before any selector, policy or parameter change. Selection/V7 remain unqualified."
+      "supports": "Existing bounded working-set refresh/retention, exact-one entity reference binding, candidate sidecar transport and current-observed movement validation form a complete owner chain. Fresh421 localizes source loss to the pre-bind reference-supply × graph entity-port seam; once a requested target is current-observed, identity/alive/not-self adds no further loss.",
+      "does_not_support": "Frozen421 does not persist the pre-bind working-set view or entity-token pattern, so it cannot distinguish missing reference supply from graph zero/multi/empty-slot selection. Retained address→current-observation duty cycle and ordinary Action exact-match frequency are separate effects. No selector, retention/channel/locality/policy repair, Selection or V7 is supported."
     },
     {
       "id": "CAP-SUBJECT-NN-PREMASK-RESOURCE-EXCHANGE-CONTROL",
