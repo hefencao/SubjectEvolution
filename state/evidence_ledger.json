@@ -18353,6 +18353,39 @@
         "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-AUDIT-ESTIMAND-REVIEW"
       ],
       "claim_boundary": "Preregistration identity/budget evidence only. No fresh birth, functional result, natural-use, fitness, Selection or V7 claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-RAW",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+      "evidence_class": "RAW_EXECUTION",
+      "status": "RAW_COMPLETE_32_SOURCES_3980_BIRTHS_768_ENDPOINTS",
+      "source_doc": "docs/迭代/v0.580_generic_subject_vm_standing_ecological_input_to_trace_causal_transfer_raw执行.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "raw_canonical_sha256": "d46d9359d02550a9d0eb3b6323745bb5fd36bcb736bd3ec52f3632b8e769a275",
+        "raw_file_sha256": "bfc1a4c74c3b2bcabb07bbc58574be72a39c71e56618a414ecb3a6cc5133434e",
+        "source_count": 32,
+        "standing_births": 2304,
+        "ecological_births": 1676,
+        "total_births": 3980,
+        "endpoint_count": 768,
+        "snapshot_files": 32,
+        "snapshot_total_bytes": 349043,
+        "scientific_assessment_performed": false,
+        "next_component": "ASSESS_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
+      },
+      "artifacts": [
+        "docs/迭代/v0.580_generic_subject_vm_standing_ecological_input_to_trace_causal_transfer_raw执行.md",
+        "/home/unkloser/projects/SubjectEvolution-results/cognition_subject_vm_standing_ecological_input_trace_causal_transfer_v1/raw.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-PREREGISTRATION"
+      ],
+      "claim_boundary": "Raw completeness/identity only; no structural coordinate or functional direction was assessed.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_subject_vm_standing_ecological_input_trace_causal_transfer_v1",
+      "report_sha256": "bfc1a4c74c3b2bcabb07bbc58574be72a39c71e56618a414ecb3a6cc5133434e"
     }
   ]
 }

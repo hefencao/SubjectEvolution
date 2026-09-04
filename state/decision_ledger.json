@@ -6252,6 +6252,18 @@
         "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-PREREGISTRATION"
       ],
       "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-RAW",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+      "status": "ACCEPT_RAW_COMPLETENESS_INDEPENDENT_ASSESSMENT_NEXT",
+      "source_doc": "docs/迭代/v0.580_generic_subject_vm_standing_ecological_input_to_trace_causal_transfer_raw执行.md",
+      "decision": "Accept unique fresh425 raw completeness without reading scientific direction. Next invoke the frozen independent assessor once.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-PREREGISTRATION",
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-RAW"
+      ],
+      "next_p0": "ASSESS_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
     }
   ]
 }

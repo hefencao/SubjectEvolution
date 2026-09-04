@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
+    "ASSESS_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
   ],
   "experiments": [
     {
@@ -36081,12 +36081,12 @@
     {
       "id": "EXECUTE_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
       "type": "FORMAL_EXECUTION",
-      "status": "PENDING_SINGLE_USE_FULL_STANDING_ECOLOGICAL_RAW_EXECUTION",
+      "status": "COMPLETE_RAW_32_OF_32_2304_STANDING_1676_ECOLOGICAL_768_ENDPOINTS_ASSESSMENT_NEXT",
       "evidence_class": "RAW_EXECUTION",
       "new_mechanism": false,
       "purpose": "Execute the frozen fresh425 full standing+ecological structural functional-potential panel exactly once and persist all raw accounting plus endpoint snapshots without functional assessment.",
       "parent_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
-      "source_doc": "docs/迭代/v0.579_generic_subject_vm_standing_ecological_input_to_trace_causal_transfer预注册.md",
+      "source_doc": "docs/迭代/v0.580_generic_subject_vm_standing_ecological_input_to_trace_causal_transfer_raw执行.md",
       "stop_conditions": [
         "Run only after prereg target is canonical on main.",
         "Invoke frozen runner exactly once; consumed result root forbids rerun/resume/overwrite.",
@@ -36109,13 +36109,63 @@
         "simulation_runs": 0,
         "simulation_step_calls": 0,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "raw_canonical_sha256": "d46d9359d02550a9d0eb3b6323745bb5fd36bcb736bd3ec52f3632b8e769a275",
+        "raw_file_sha256": "bfc1a4c74c3b2bcabb07bbc58574be72a39c71e56618a414ecb3a6cc5133434e",
+        "snapshot_files_complete": 32,
+        "snapshot_total_bytes": 349043,
+        "scientific_assessment_performed": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-PREREGISTRATION",
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-RAW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Unique fresh425 raw complete: 32 sources,2304 standing births,1676 ecological births,32 endpoint snapshots covering768 endpoints; no functional assessment performed.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "ASSESS_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
+      ]
+    },
+    {
+      "id": "ASSESS_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+      "type": "FORMAL_ASSESSMENT",
+      "status": "PENDING_SINGLE_USE_INDEPENDENT_FULL_PROFILE_FUNCTIONAL_REPLAY_ASSESSMENT",
+      "evidence_class": "FORMAL_ASSESSMENT",
+      "new_mechanism": false,
+      "purpose": "Independently replay all frozen fresh425 full-profile endpoint structures under the preregistered zero-state8-tick4x4 assay and classify source support with structural supply sidecars.",
+      "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+      "source_doc": "docs/迭代/v0.580_generic_subject_vm_standing_ecological_input_to_trace_causal_transfer_raw执行.md",
+      "stop_conditions": [
+        "Invoke frozen assessor exactly once after raw closeout is canonical.",
+        "Verify target/raw/snapshot identities before replay.",
+        "Use only preregistered8-tick4x4 matrices and minimum-positive=0.",
+        "Report structural coordinate supply sidecars prospectively; do not change classifier from them.",
+        "Do not rerun raw or tune standing/ecological rates after result.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "single_use": true,
+        "source_count": 32,
+        "endpoint_count": 768,
+        "horizon_ticks": 8,
+        "matrix_shape": [
+          4,
+          4
+        ],
+        "minimum_positive_required": 0,
+        "structural_supply_sidecars": true,
+        "raw_rerun_authorized": false,
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-PREREGISTRATION"
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-RAW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending unique fresh425 raw execution.",
+      "result_summary": "Pending unique independent full-profile functional replay assessment.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

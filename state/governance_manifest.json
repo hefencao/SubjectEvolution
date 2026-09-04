@@ -68,16 +68,16 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "PREREGISTER_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
-    "status": "COMPLETE_TARGET_FROZEN_FRESH_425XXX_FULL_STANDING_ECOLOGICAL_RAW_EXECUTION_NEXT",
-    "purpose": "Freeze the first-clean fresh425 full-profile target before any fresh birth execution.",
-    "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
+    "id": "EXECUTE_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+    "status": "COMPLETE_RAW_32_OF_32_2304_STANDING_1676_ECOLOGICAL_768_ENDPOINTS_ASSESSMENT_NEXT",
+    "purpose": "Freeze fresh425 raw completeness without scientific assessment.",
+    "next_p0": "ASSESS_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
   },
-  "active_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
+    "ASSESS_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
   ],
-  "active_iteration_source": "docs/迭代/v0.579_generic_subject_vm_standing_ecological_input_to_trace_causal_transfer预注册.md",
+  "active_iteration_source": "docs/迭代/v0.580_generic_subject_vm_standing_ecological_input_to_trace_causal_transfer_raw执行.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
