@@ -6146,6 +6146,8 @@
     ],
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
-  "next_experiment_ids": [],
+  "next_experiment_ids": [
+    "PREREGISTER_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH"
+  ],
   "note": "414xxx is consumed by a single formal execution halt caused by frozen runner branch/common run.ticks comparison. No scientific assessment exists. Next is source-first runner repair; Selection/V7 HOLD."
 }

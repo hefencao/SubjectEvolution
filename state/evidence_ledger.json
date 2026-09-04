@@ -17786,6 +17786,39 @@
         "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-PRODUCTION-RATE-AUTHORITY-REVIEW"
       ],
       "claim_boundary": "Nonfresh mechanical profile-composition evidence only. Counts are fixed-identity mechanics, not natural population prevalence; fresh supply, task benefit, Selection and V7 remain unqualified."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-SOURCE-HEALTH-BUDGET-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_SOURCE_HEALTH_ESTIMAND_BUDGET",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "status": "GENERIC_INPUT_OPERATION_SOURCE_HEALTH_IDENTIFIABLE_REALISTIC_BIRTH_MASS",
+      "source_doc": "docs/迭代/v0.564_generic_subject_vm_input_binding_operation_source_health_estimand_budget_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "birth_opportunity_budget": 1676,
+        "source_count": 32,
+        "generic_operation_per_birth_probability": 0.008775,
+        "generic_operation_expected_events": 14.7069,
+        "generic_operation_expected_source_support": 11.831418019102301,
+        "external_current_absent_expected_ceiling": 0.36313333333333336,
+        "external_current_present_expected_ceiling": 0.12709666666666666,
+        "direct_matching_absent_expected_ceiling": 0.009441466666666669,
+        "external_current_schema_tree_mass": 0.03333333333333333,
+        "review_canonical_sha256": "67827e5695664dc220b36ebd69ec4fa22d7f8669b679dc87b28c2f9bf65fda37",
+        "review_file_sha256": "7e9b3615ecb4b34b2d38a4ffcc1f70e8deb99088e82ec91f0a3966c9b13a9a4a",
+        "fresh_identity_family_selected": false,
+        "next_component": "PREREGISTER_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH"
+      },
+      "artifacts": [
+        "docs/迭代/v0.564_generic_subject_vm_input_binding_operation_source_health_estimand_budget_source-first审查.md",
+        "studies/cognition_subject_vm_input_binding_source_health_budget_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-INPUT-BINDING-PRODUCTION-PROFILE-PREFLIGHT"
+      ],
+      "claim_boundary": "Source-first identifiability evidence only. It authorizes a preregistration of generic operation source-health at realistic birth mass; task-specific address/trace motifs, Selection and V7 remain unqualified."
     }
   ]
 }

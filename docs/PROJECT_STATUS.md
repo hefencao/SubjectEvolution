@@ -5,37 +5,38 @@
 
 ## 1. 当前主任务
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_PRODUCTION_PROFILE_COMPOSITION` 已机械合格。
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_SOURCE_HEALTH_ESTIMAND_BUDGET`，状态为 **realistic birth mass identifiability review complete / fresh preregistration next**。
 
-固定标题：`[MAIN-EXP] cognition: preflight SubjectVM input binding production profile composition`。
+固定标题：`[MAIN-EXP] cognition: review SubjectVM input binding operation source-health budget`。
 
-## 2. decisive mechanical result
+## 2. 当前结论
 
-- 4096 paired identities；standing/ecological owner hits=3059/39；
-- ecological 39/39为standing subset，topology/accounting identity exact；
-- realized input changes=2320/34；ecological presence/address=33/1，suppressed=19；
-- NGLK host violation=0；每birth最多1个realized input change；cost/accounting exact；
-- report canonical `a93ad065…179a9`，file SHA `df2cb6a3…5190c2`，rerun byte-exact；
-- contract去冗余后 6/6 PASS，7.29s。
+frozen422 tick1000前可精确审计 ordinary accepted births=`1676`，source-balanced为20×52 + 12×53 opportunities。current schema-tree external-current address mass=`1/30`。
+
+generic ecological input-operation gate在该预算下期望约14.71 events、11.83/32 source support，可作为下一source-health primary；external-current acquisition期望上界仅0.363，matching trace direct motif仅0.00944，因此二者只能secondary non-gating。
+
+fresh family尚未选择；不得按rare positive反推预算、扩池或调rate。
 
 ## 3. 类型化任务进度树
 
-- `[MAIN-EXP]`：v0.563 mechanical preflight complete；next source-health estimand/budget review。
-- `[EVOLVE-SUBJECT]`：v0.561 FULL accepted。
-- `[BRANCH-EXP]`：none active。
-- `[PARAM-EXP]`：none active。
-- `[EVOLVE-ENV]`：none active。
-- `[ENGINEERING]`：none active。
-- `[DOC-GOV]`：risk-based validation governance canonical。
+- `[MAIN-EXP]`：v0.564 source-first review complete；下一为 fresh source-health preregistration。
+- `[BRANCH-EXP]`：当前无活动HOLD探索分支。
+- `[PARAM-EXP]`：当前无独立参数实验。
+- `[EVOLVE-ENV]`：无活动环境工程。
+- `[EVOLVE-SUBJECT]`：v0.561 operations engineering 已FULL accepted，0.283.0保持。
+- `[ENGINEERING]`：无额外shared engineering pending。
+- `[DOC-GOV]`：risk-based validation治理保持生效。
 
 ## 4. 下一唯一 P0
 
-`REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_SOURCE_HEALTH_ESTIMAND_BUDGET`：zero-Simulation，用真实ordinary birth机会与proposal geometry设计信息量足够的source-health，不做lottery budget。
+`PREREGISTER_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH`
+
+prereg只允许 prospectively audit/freeze fresh family、1676 source-balanced schedule、generic operation primary与task-motif secondary；不得在prereg单元执行fresh births。
 
 ## 5. 科学边界
 
-固定identity counts不是自然population prevalence。fresh supply、MOVE_SOCIAL/contact/fitness benefit、Selection/V7继续 **HOLD**。
+v0.531 contact negative、fresh422 fixed-profile formal、v0.552 low-identifiability、v0.553 width coupling、v0.561 operations engineering FULL均保持。movement/contact/fitness benefit、Selection/V7继续HOLD。
 
 ## 6. validation governance
 
-mechanical preflight最终只跑PARAMETER profile；测试已去除重复build。稳定治理锚点 **SG-11G4** / `12b18282` 保持。
+source-first review只跑一个最终 `PARAMETER` authority profile；不叠加DOCS/全state suite。稳定治理锚点 **SG-11G4** / `12b18282` 保持。

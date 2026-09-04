@@ -6060,6 +6060,18 @@
         "EVID-SUBJECT-NN-INPUT-BINDING-PRODUCTION-PROFILE-PREFLIGHT"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_SOURCE_HEALTH_ESTIMAND_BUDGET"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-INPUT-BINDING-OPERATION-SOURCE-HEALTH-BUDGET-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_SOURCE_HEALTH_ESTIMAND_BUDGET",
+      "status": "AUTHORIZE_REALISTIC_MASS_GENERIC_OPERATION_SOURCE_HEALTH_PREREGISTRATION_TASK_MOTIFS_NON_GATING",
+      "source_doc": "docs/迭代/v0.564_generic_subject_vm_input_binding_operation_source_health_estimand_budget_source-first审查.md",
+      "decision": "Authorize prospective fresh source-health preregistration only for generic ecological input-operation source support at the frozen realistic 1676-birth opportunity mass. External-current and matching-trace motifs remain secondary non-gating; no inverse-positive budget expansion or rate tuning.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-INPUT-BINDING-PRODUCTION-PROFILE-PREFLIGHT",
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-SOURCE-HEALTH-BUDGET-REVIEW"
+      ],
+      "next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH"
     }
   ]
 }

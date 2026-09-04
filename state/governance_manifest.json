@@ -68,16 +68,16 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_PRODUCTION_PROFILE_COMPOSITION",
-    "status": "COMPLETE_PRODUCTION_PROFILE_COMPOSITION_MECHANICALLY_QUALIFIED_SOURCE_HEALTH_DESIGN_REVIEW_NEXT",
-    "purpose": "Record fixed-identity production profile mechanical qualification before any fresh source-health design.",
-    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_SOURCE_HEALTH_ESTIMAND_BUDGET"
+    "id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_SOURCE_HEALTH_ESTIMAND_BUDGET",
+    "status": "COMPLETE_GENERIC_INPUT_OPERATION_SOURCE_HEALTH_IDENTIFIABLE_REALISTIC_BIRTH_MASS_PREREGISTRATION_NEXT",
+    "purpose": "Freeze realistic source-health estimand/budget before fresh preregistration.",
+    "next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH"
   },
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_PRODUCTION_PROFILE_COMPOSITION",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_SOURCE_HEALTH_ESTIMAND_BUDGET",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_SOURCE_HEALTH_ESTIMAND_BUDGET"
+    "PREREGISTER_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH"
   ],
-  "active_iteration_source": "docs/迭代/v0.563_generic_subject_vm_input_binding_presence_address_production_profile机械预检.md",
+  "active_iteration_source": "docs/迭代/v0.564_generic_subject_vm_input_binding_operation_source_health_estimand_budget_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0"
   ],

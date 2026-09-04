@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_PRODUCTION_PROFILE_COMPOSITION",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_SOURCE_HEALTH_ESTIMAND_BUDGET",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_SOURCE_HEALTH_ESTIMAND_BUDGET"
+    "PREREGISTER_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH"
   ],
   "experiments": [
     {
@@ -35317,12 +35317,12 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_SOURCE_HEALTH_ESTIMAND_BUDGET",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIMULATION_SOURCE_HEALTH_ESTIMAND_BUDGET_REVIEW",
+      "status": "COMPLETE_GENERIC_INPUT_OPERATION_SOURCE_HEALTH_IDENTIFIABLE_REALISTIC_BIRTH_MASS_PREREGISTRATION_NEXT",
       "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
       "new_mechanism": false,
       "purpose": "Design an informative source-health estimand and fixed budget for operation-factorized input supply using real-world ordinary birth opportunity and schema-tree proposal mass before any fresh execution.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_PRODUCTION_PROFILE_COMPOSITION",
-      "source_doc": "docs/迭代/v0.563_generic_subject_vm_input_binding_presence_address_production_profile机械预检.md",
+      "source_doc": "docs/迭代/v0.564_generic_subject_vm_input_binding_operation_source_health_estimand_budget_source-first审查.md",
       "stop_conditions": [
         "Zero-Simulation/source-first only; no fresh identities or scientific execution.",
         "Use existing ordinary accepted-birth opportunity evidence and exact schema-tree proposal geometry.",
@@ -35336,15 +35336,63 @@
         "fresh_scientific_runs": 0,
         "future_seed_family_selected": false,
         "shared_runtime_change": false,
-        "budget_selected": false,
+        "budget_selected": true,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "birth_opportunity_budget": 1676,
+        "source_count": 32,
+        "primary_estimand": "source_support_for_ecological_owner_plus_any_input_operation_gate",
+        "rare_motif_primary_gate": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-INPUT-BINDING-PRODUCTION-PROFILE-PREFLIGHT",
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-SOURCE-HEALTH-BUDGET-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Frozen422 realistic opportunity mass (1676 source-balanced births) makes generic ecological input-operation source support identifiable (~14.7 expected gate events; ~11.8/32 expected source support), while external-current and matching-trace motifs remain too sparse for primary gates. Fresh family remains unselected.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH"
+      ]
+    },
+    {
+      "id": "PREREGISTER_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_PROSPECTIVE_FRESH_SOURCE_HEALTH_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Prospectively freeze a fresh zero-Simulation direct-runtime ecological input-operation source-health audit at the realistic 1676-opportunity mass.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_SOURCE_HEALTH_ESTIMAND_BUDGET",
+      "source_doc": "docs/迭代/v0.564_generic_subject_vm_input_binding_operation_source_health_estimand_budget_source-first审查.md",
+      "stop_conditions": [
+        "Preregistration only until target/fresh identity family is frozen; do not execute source-health births in the prereg unit.",
+        "Use exactly 1676 opportunities source-balanced as 20 sources×52 plus 12 sources×53; do not expand for zero/rare positives.",
+        "Primary is source support for ecological topology-owner hit plus at least one input operation field gate.",
+        "External-current and matching-trace motifs are secondary non-gating sidecars.",
+        "Use accepted production operations profile: owner=0.01, address=0.65, presence=0.65, NGLK enabled.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "future_seed_family_selected": false,
+        "birth_opportunity_budget": 1676,
+        "source_count": 32,
+        "source_budget_52_count": 20,
+        "source_budget_53_count": 12,
+        "lineages_per_source": 24,
+        "primary_estimand": "source_support_for_ecological_owner_plus_any_input_operation_gate",
+        "rare_motif_primary_gate": false,
+        "budget_expansion_authorized": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-INPUT-BINDING-PRODUCTION-PROFILE-PREFLIGHT"
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-SOURCE-HEALTH-BUDGET-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation source-health estimand/budget review; no fresh budget or seed family selected.",
+      "result_summary": "Pending prospective preregistration; no fresh family selected or executed.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

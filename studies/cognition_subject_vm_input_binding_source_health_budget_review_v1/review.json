@@ -1,0 +1,136 @@
+{
+  "accepted_ecological_profile": {
+    "address_field_probability": 0.65,
+    "max_realized_input_changes_per_host_birth": 1,
+    "presence_field_probability": 0.65,
+    "presence_priority": true,
+    "production_rate_tuning": false,
+    "topology_owner_probability": 0.01
+  },
+  "authorities": {
+    "accepted_birth_opportunities_through_tick1000": 1676,
+    "frozen422_budget_review": "studies/cognition_entity_targeted_movement_unassisted_ecological_topology_supply_budget_review_v1/review.json",
+    "frozen422_budget_review_sha256": "cedb4ceff4695072e3b9b660c672880a458744142aab37b5019d345ff3c879de",
+    "production_profile_preflight": "studies/cognition_subject_vm_input_binding_production_profile_preflight_v1/preflight.json",
+    "production_profile_preflight_canonical": "a93ad0659ca47a7b8eda1426a74c33e9533031e444e1462fc24ae077b22179a9",
+    "production_profile_preflight_sha256": "df2cb6a3de05cacb442444607a6764f1ef08ee2509754ca6f3d128f90e5190c2",
+    "source_balanced_opportunities": [
+      53,
+      53,
+      53,
+      53,
+      53,
+      53,
+      53,
+      53,
+      53,
+      53,
+      53,
+      53,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52
+    ],
+    "source_count": 32,
+    "unlogged_1000_to_1024_tail_inferred": false
+  },
+  "canonical_sha256": "67827e5695664dc220b36ebd69ec4fa22d7f8669b679dc87b28c2f9bf65fda37",
+  "classification": "GENERIC_INPUT_OPERATION_SOURCE_HEALTH_IDENTIFIABLE_AT_REALISTIC_BIRTH_MASS_TASK_MOTIFS_NON_GATING_PREREGISTRATION_NEXT",
+  "decision": {
+    "V7_authorized": false,
+    "budget_authority": "exact frozen422 accepted-birth mass through logged tick1000: 1676 source-balanced opportunities",
+    "fresh_identity_family_selected": false,
+    "generic_operation_source_health_preregistration_authorized": true,
+    "inverse_positive_budget_expansion_authorized": false,
+    "next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH",
+    "primary_estimand": "source support for at least one ecological topology-owner hit with at least one input operation field gate hit",
+    "rare_motif_primary_gate_authorized": false,
+    "secondary_estimands": [
+      "realized presence/address/suppressed/no-op accounting",
+      "external-current address acquisition/retarget as non-gating sidecars",
+      "matching entity-reference trace direct motif as non-gating sidecar"
+    ],
+    "selection_qualification": false
+  },
+  "evidence_class": "SOURCE_FIRST_BUDGET_IDENTIFIABILITY_REVIEW",
+  "fresh_identity_family_selected": false,
+  "fresh_scientific_runs": 0,
+  "identifiability": {
+    "direct_external_current_matching_trace_absent_prestate_ceiling": {
+      "expected_events_total": 0.009441466666666669,
+      "expected_source_support": 0.009440100437744459,
+      "per_birth_probability": 5.633333333333334e-06,
+      "primary_gate_eligible": false,
+      "probability_at_least_one_total": 0.00939706230426618
+    },
+    "direct_external_current_matching_trace_present_prestate_ceiling": {
+      "expected_events_total": 0.0033045133333333334,
+      "expected_source_support": 0.003304345960066346,
+      "per_birth_probability": 1.9716666666666667e-06,
+      "primary_gate_eligible": false,
+      "probability_at_least_one_total": 0.0032990626853227623
+    },
+    "external_current_acquisition_absent_prestate_optimistic_ceiling": {
+      "expected_events_total": 0.36313333333333336,
+      "expected_source_support": 0.36111942868465574,
+      "per_birth_probability": 0.00021666666666666668,
+      "primary_gate_eligible": false,
+      "probability_at_least_one_total": 0.3045336689259024
+    },
+    "external_current_retarget_present_prestate_ceiling": {
+      "expected_events_total": 0.12709666666666666,
+      "expected_source_support": 0.12684937981674693,
+      "per_birth_probability": 7.583333333333332e-05,
+      "primary_gate_eligible": false,
+      "probability_at_least_one_total": 0.11935570499823422
+    },
+    "generic_input_operation_gate": {
+      "claim_boundary": "gate-level generic operation supply only; realized-change count remains prestate-dependent",
+      "expected_events_total": 14.706900000000003,
+      "expected_source_support": 11.831418019102301,
+      "mean_source_support_probability": 0.3697318130969469,
+      "per_birth_probability": 0.008775000000000002,
+      "primary_source_health_eligible": true,
+      "probability_at_least_one_total": 0.9999996156862289
+    },
+    "prestate_paths_are_mutually_exclusive": true,
+    "prestate_specific_ceilings_must_not_be_summed": true
+  },
+  "schema": "se-subject-vm-input-binding-operation-source-health-budget-review-v1",
+  "schema_tree_geometry": {
+    "external_current_leaf_probabilities": {
+      "23": 0.008333333333333333,
+      "29": 0.008333333333333333,
+      "35": 0.008333333333333333,
+      "41": 0.008333333333333333
+    },
+    "external_current_one_in_address_proposal": 30.0,
+    "external_current_ports": [
+      23,
+      29,
+      35,
+      41
+    ],
+    "external_current_total_mass": 0.03333333333333333,
+    "trace_choices_including_disabled": 25
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0
+}
