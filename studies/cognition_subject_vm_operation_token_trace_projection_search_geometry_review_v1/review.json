@@ -1,0 +1,129 @@
+{
+  "canonical_sha256": "1d071322800517b9eda72e5ca1316e202a74c637adafe9f9c1655f5dff3e4f6f",
+  "claim_boundary": "Zero-Simulation/source review only. It rejects immediate trace-family factorization, rate/generation tuning and scaffold blame. Fresh426 final structural/causal sidecars are not candidate-time genotype evidence. The next unit may only mechanically qualify a semantic-blind candidate-time token coactivation observer using existing activation contribution surfaces; no fresh execution, Selection or V7.",
+  "classification": "TRACE_WIDTH_DILUTION_GAP_NOT_SUPPORTED_STRUCTURAL_PAIR_COOCCURRENCE_NOT_DEPLETED_CANDIDATE_TIME_TOKEN_COACTIVATION_NOT_IDENTIFIED_OBSERVER_PREFLIGHT_NEXT",
+  "consumer_abi": {
+    "all_consumer_families_disjoint": true,
+    "assigned_coordinate_count": 22,
+    "families": {
+      "candidate_action": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "candidate_argument": [
+        16,
+        17,
+        18
+      ],
+      "entity_reference": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "objective_item_reference": [
+        6,
+        7,
+        19,
+        21
+      ],
+      "recall_query": [
+        20
+      ],
+      "relation_reference": [
+        5
+      ]
+    },
+    "mutation_choice_count_including_disabled": 25,
+    "spare_coordinate_count": 2,
+    "spare_coordinates": [
+      22,
+      23
+    ],
+    "trace_width": 24
+  },
+  "evidence_class": "SOURCE_FIRST_SEARCH_GEOMETRY_REVIEW",
+  "existing_observation_authority": {
+    "node_value_and_input_edge_contributions_already_recordable": true,
+    "runtime_contribution_trace_rows_available": true,
+    "shared_runtime_change_required_for_preflight": false,
+    "simulation_activation_contribution_trace_writer_available": true,
+    "study_local_token_contribution_reconstruction_possible_from_same_tick_node_value_plus_trace_port_gate": true,
+    "token_projection_contributions_already_serialized": false
+  },
+  "fresh426_frozen_sidecars": {
+    "candidate_time_operation_token_magnitudes_persisted": false,
+    "candidate_time_structure_persisted": false,
+    "causal_action_and_external_endpoints": 0,
+    "causal_any_action_endpoints": 15,
+    "causal_external_entity_endpoints": 4,
+    "causal_move_action_endpoints": 0,
+    "causal_rank_support_endpoints": 25,
+    "final_endpoint_count": 768,
+    "independent_marginal_expected_move_and_external": 5.6640625,
+    "observed_to_independent_expected_ratio": 1.4124137931034482,
+    "structural_external_entity_endpoints": 174,
+    "structural_move_action_endpoints": 25,
+    "structural_move_and_external_endpoints": 8
+  },
+  "fresh_scientific_runs": 0,
+  "independent_projection_composition_geometry": {
+    "interpretation": "proposal-space reference only; not a phenotype probability or fresh result",
+    "three_draw_any_action_plus_external_entity_plus_argument": 0.036864,
+    "three_draw_specific_action_plus_external_entity_plus_argument": 0.004608,
+    "two_draw_any_action_plus_argument": 0.0768,
+    "two_draw_any_action_plus_external_entity": 0.1024,
+    "two_draw_specific_action_plus_external_entity": 0.0128
+  },
+  "mechanism_review": {
+    "family_factorized_trace_sampler_authorized": false,
+    "general_trace_width_dilution_gap_supported": false,
+    "input_462d_factorization_analogy_directly_transferable": false,
+    "multi_projection_genotype_authorized": false,
+    "rate_or_generation_tuning_authorized": false,
+    "reason_factorized_sampler_rejected": "Current 24D mutation is already maximally coordinate-permutation symmetric; consumer-family factorization would require family weighting and break the stronger semantic-blind symmetry without evidence of width dilution or structural anti-cooccurrence.",
+    "standing_scaffold_repair_authorized": false
+  },
+  "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_OBSERVER",
+  "parent_attribution": {
+    "canonical_sha256": "ff0563445711c99c072f2858bf3b861ad53fbf998150435f853ae65c33130f2d",
+    "file_sha256": "8698ed1e48df5656df62edba717d77d84bbd876a8d48e596b3bde16b3449e2cb",
+    "formal_result_preserved": "DIAGNOSTIC_COMPLETE_GRAPH_EXTERNAL_SELECTION_SUPPORT_BREADTH_SCARCER_THAN_EXTERNAL_REFERENCE_SUPPLY"
+  },
+  "schema": "se-cognition-subject-vm-operation-token-trace-projection-search-geometry-review-v1",
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "standing_entry_geometry": {
+    "fresh426_specific_failure_attributed_to_this_bound": false,
+    "max_active_trace_hosts_from_empty_at_standing_boundary": 3,
+    "max_trace_port_edits_per_lineage_at_standing_boundary": 3,
+    "role_free_feedback_scaffold_trace_surface_starts_empty": true,
+    "standing_generations_in_fresh426": 3
+  },
+  "uniform_trace_mutation_geometry": {
+    "disabled_conditional_mass": 0.04,
+    "external_entity_conditional_mass": 0.16,
+    "family_conditional_mass": {
+      "candidate_action": 0.32,
+      "candidate_argument": 0.12,
+      "entity_reference": 0.2,
+      "objective_item_reference": 0.16,
+      "recall_query": 0.04,
+      "relation_reference": 0.04
+    },
+    "full_coordinate_permutation_symmetry": true,
+    "one_coordinate_width_expansion_dilution_fraction": 0.038461538461538436,
+    "one_coordinate_width_expansion_old_coordinate_retention_ratio": 0.9615384615384616,
+    "per_active_coordinate_conditional_mass": 0.04,
+    "spare_coordinates_allow_near_term_consumer_assignment_without_width_growth": 2,
+    "trace_width_is_currently_fixed": true
+  }
+}

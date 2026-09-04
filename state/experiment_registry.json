@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_ATTRIBUTION_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_TRACE_PROJECTION_SEARCH_GEOMETRY_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_TRACE_PROJECTION_SEARCH_GEOMETRY_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_OBSERVER"
   ],
   "experiments": [
     {
@@ -36729,12 +36729,12 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_TRACE_PROJECTION_SEARCH_GEOMETRY_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_GENERIC_OPERATION_TOKEN_TRACE_PROJECTION_SEARCH_GEOMETRY_REVIEW",
+      "status": "COMPLETE_TRACE_WIDTH_DILUTION_NOT_SUPPORTED_CANDIDATE_TIME_COACTIVATION_OBSERVER_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
       "new_mechanism": false,
       "purpose": "Review the generic24D cognition-operation trace-projection search geometry against the fixed consumer ABI families (entity/relation/objective-item/Action/argument/query) and determine whether the current uniform semantic-blind trace-coordinate sampler creates a general evolvability/search-dilution problem before admitting any factorized sampler or other mechanism.",
       "parent_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_ATTRIBUTION_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.591_current-observed_entity_targeted_move_social_fixed-ABI_address_emission_attribution_source-first审查.md",
+      "source_doc": "docs/迭代/v0.592_generic_subject_vm_operation_token_trace_projection_search_geometry_source-first审查.md",
       "stop_conditions": [
         "Zero-Simulation/source-first only; no fresh family or world/assessor rerun.",
         "Quantify the entire24D consumer-ABI family geometry, not only MOVE_SOCIAL or entity-reference ports.",
@@ -36752,14 +36752,61 @@
         "current_trace_sampler": "uniform coordinate plus disabled, semantic-blind",
         "mechanism_admission_in_this_review": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "review_canonical_sha256": "1d071322800517b9eda72e5ca1316e202a74c637adafe9f9c1655f5dff3e4f6f",
+        "review_file_sha256": "874503dfcfc039af096f85caa871fa43c9b0abc57a5031332d7e90c5c5c01f44",
+        "assigned_consumer_coordinate_count": 22,
+        "spare_coordinate_count": 2,
+        "per_coordinate_conditional_mass": 0.04,
+        "disabled_conditional_mass": 0.04,
+        "one_coordinate_expansion_dilution_fraction": 0.038461538461538436,
+        "factorized_trace_sampler_authorized": false,
+        "rate_or_generation_tuning_authorized": false,
+        "candidate_time_token_magnitudes_persisted": false
       },
       "evidence_ids": [
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-ASSESSMENT",
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-FIXED-ABI-ADDRESS-EMISSION-ATTRIBUTION"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-FIXED-ABI-ADDRESS-EMISSION-ATTRIBUTION",
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-TRACE-PROJECTION-SEARCH-GEOMETRY-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending generic operation-token trace projection search-geometry review; no mechanism is admitted yet.",
+      "result_summary": "Generic24D trace review finds no current input-style width-dilution gap: per coordinate and disabled proposal mass are each4%, two spare coordinates remain, and fresh426 final MOVE_SOCIAL+external structural co-occurrence is not depleted. Family factorization would break full coordinate-permutation semantic neutrality without authority. Candidate-time token coactivation remains unobserved; mechanically preflight a study-local observer next.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_OBSERVER"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_OBSERVER",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_STUDY_LOCAL_CANDIDATE_TIME_TOKEN_COACTIVATION_OBSERVER_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically qualify a semantic-blind candidate-time operation-token contribution observer using existing activation contribution surfaces, without changing SubjectVM execution or running fresh science.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_TRACE_PROJECTION_SEARCH_GEOMETRY_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.592_generic_subject_vm_operation_token_trace_projection_search_geometry_source-first审查.md",
+      "stop_conditions": [
+        "Nonfresh mechanical identities only; no fresh family/world scientific panel.",
+        "Reuse existing contribution_trace_rows and activation contribution records; do not re-execute the graph for observation.",
+        "Study-local reconstruction must sum node_value*node_trace_gate by current node_trace_port and exactly reproduce emitted thought/operation tokens for observed rows.",
+        "Cover present token, absent token, multi-node same-port summation/cancellation and bounded cognition ordinal/microstep provenance.",
+        "Paired observer-on/off execution must preserve checkpoint-authoritative runtime/world state exactly.",
+        "No trace sampler/rate/generation/scaffold mechanism admission; Selection/V7 HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "future_fresh_family_selected": false,
+        "mechanical_observer_only": true,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-TRACE-PROJECTION-SEARCH-GEOMETRY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending nonfresh candidate-time token coactivation observer mechanical preflight.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
