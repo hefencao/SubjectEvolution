@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_EXTERNAL_REFERENCE_SELECTION_CURRENTNESS_ATTRIBUTION_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_EVOLVABILITY_PROFILE_COMPOSITION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_EVOLVABILITY_PROFILE_COMPOSITION_SOURCE_FIRST"
+    "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_ADDRESS_WIRING_EVOLVABILITY"
   ],
   "experiments": [
     {
@@ -34328,12 +34328,12 @@
     {
       "id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_EVOLVABILITY_PROFILE_COMPOSITION_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIMULATION_UNIFIED_TOPOLOGY_EVOLVABILITY_PROFILE_COMPOSITION_REVIEW",
+      "status": "COMPLETE_MINIMAL_UNIFIED_TOPOLOGY_NGLK_COMPOSITION_VALID_WHOLESALE_F1_REJECTED_ADDRESS_WIRING_SUPPLY_PREFLIGHT_NEXT_SELECTION_HOLD",
       "evidence_class": "SOURCE_CONFIG_INTEGRATION_REVIEW",
       "new_mechanism": false,
       "purpose": "Compare the frozen entity-targeted movement diagnostic profile with the production-owned unified SubjectVM standing/ecological topology-evolvability profiles and determine whether generic address-wiring variation can be composed without changing world, movement, reproduction, working-set or bearing semantics.",
       "parent_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_EXTERNAL_REFERENCE_SELECTION_CURRENTNESS_ATTRIBUTION_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.547_current-observed_entity_targeted_move_social_external_reference_selection_currentness_attribution_source-first审查.md",
+      "source_doc": "docs/迭代/v0.548_current-observed_entity_targeted_move_social_unified_topology_evolvability_profile_composition_source-first审查.md",
       "stop_conditions": [
         "Zero Simulation/world steps and no fresh family, 422 rerun or reassessment.",
         "Preserve fresh422 formal classification as evidence about its frozen fixed/random-bootstrap profile; do not reinterpret it as an evolved-topology negative.",
@@ -34360,13 +34360,104 @@
         "parameter_changes_authorized": false,
         "new_mechanism_admission_authorized": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "frozen422_to_unified_capability_field_diff_count": 5,
+        "frozen422_subject_vm_input_width": 58,
+        "current_unified_subject_vm_input_width": 462,
+        "unified_to_wholesale_f1_standing_field_diff_count": 74,
+        "standing_to_ecological_owner_incidence_diff_count": 3,
+        "minimal_candidate_full_config_diff_count": 33,
+        "minimal_candidate_outside_subject_vm_diff_count": 0,
+        "minimal_candidate_to_wholesale_f1_residual_diff_count": 46,
+        "minimal_candidate_components": [
+          "production unified cognition capability",
+          "production carrier-preserving topology evolution subconfig",
+          "generic node-local mutation linkage"
+        ],
+        "minimal_candidate_feedback_ingress_evolution_enabled": false,
+        "minimal_candidate_feedback_plasticity_evolution_enabled": false,
+        "minimal_candidate_interaction_event_reception_enabled": false,
+        "standing_topology_owner_probability": 0.75,
+        "ecological_topology_owner_probability": 0.01,
+        "topology_field_probability": 0.65,
+        "standing_is_world_rate": false,
+        "ecological_is_world_birth_rate_candidate_only_after_independent_gate": true,
+        "direct_same_host_currentness_matching_trace_baseline_standing": 0.00010950323974082074,
+        "direct_same_host_currentness_matching_trace_baseline_ecological": 1.4600431965442767e-06,
+        "direct_baseline_is_total_reachability": false,
+        "topology_physical_cost_enabled": true,
+        "runtime_world_neutrality_established": false,
+        "next_p0": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_ADDRESS_WIRING_EVOLVABILITY"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-EXTERNAL-REFERENCE-SELECTION-CURRENTNESS-ATTRIBUTION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-EVOLVABILITY-PROFILE-COMPOSITION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation config/source review rejects wholesale F1 composition and admits only a minimal candidate consisting of the production unified cognition capability plus the production carrier-preserving topology-evolution subconfig and generic NGLK. This candidate validates with 33 full-config differences, all inside SubjectVM, while 46 F1-specific eligibility/feedback/reception differences remain excluded. Frozen422 also has a stale 58-wide input ABI versus current unified width 462, so simply enabling topology on the old profile would not qualify current production external validity. Standing 0.75 remains outcome-free source-health incidence; ecological 0.01 remains the ordinary-birth incidence candidate and is not yet qualified here. The large input ABI implies structural coordinate dilution, so a zero-Simulation address-wiring supply preflight is required before any world panel.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_ADDRESS_WIRING_EVOLVABILITY"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_ADDRESS_WIRING_EVOLVABILITY",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_ZERO_SIMULATION_UNIFIED_TOPOLOGY_ADDRESS_WIRING_EVOLVABILITY_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically qualify the minimal production-unified cognition + carrier-preserving topology + NGLK composition and verify role-neutral birth mutation can create/inherit entity-slot feature to matching entity-reference token address wiring without world execution or F1-specific learning-stack changes.",
+      "parent_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_EVOLVABILITY_PROFILE_COMPOSITION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.548_current-observed_entity_targeted_move_social_unified_topology_evolvability_profile_composition_source-first审查.md",
+      "stop_conditions": [
+        "Zero Simulation/world steps; use only nonfresh mechanical identities and no 422 rerun/reassessment or future scientific seed family.",
+        "Compose only production unified cognition + production standing topology subconfig + NGLK for source-health incidence; keep feedback-ingress evolution, feedback-plasticity evolution and interaction-event reception off.",
+        "Standing 0.75 is mechanical/outcome-free source-health only and must not be carried into a world panel or interpreted as natural ecological incidence.",
+        "Do not tune owner/field probabilities or coordinate choices from whether an address motif appears; no run-until-positive or pool widening.",
+        "Verify full config outside SubjectVM remains frozen422-exact and verify the generic mutator never reads MOVE_SOCIAL/entity-currentness/target/fitness semantics.",
+        "Measure role-neutral coordinate/motif supply and inheritance across a fixed mechanical identity budget; a task-relevant motif may be a descriptive projection only, not a selection filter.",
+        "Reconstruct topology accounting/physical cost and NGLK host-covariance invariants; no shared runtime/config change, new selector, Selection or V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "mechanical_profile": "production-unified-cognition-plus-standing-topology-plus-NGLK",
+        "standing_topology_owner_probability": 0.75,
+        "topology_field_probability": 0.65,
+        "frozen422_world_config_preserved": true,
+        "outside_subject_vm_config_diff_expected": 0,
+        "feedback_ingress_evolution_enabled": false,
+        "feedback_plasticity_evolution_enabled": false,
+        "interaction_event_reception_enabled": false,
+        "input_width": 462,
+        "trace_width": 24,
+        "entity_reference_token_ports": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "external_observed_current_input_ports": [
+          23,
+          29,
+          35,
+          41
+        ],
+        "analytical_direct_same_host_baseline": 0.00010950323974082074,
+        "analytical_baseline_is_gate_or_result": false,
+        "future_seed_family_selected": false,
+        "shared_runtime_change_authorized": false,
+        "parameter_changes_authorized": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-EXTERNAL-REFERENCE-SELECTION-CURRENTNESS-ATTRIBUTION"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-EVOLVABILITY-PROFILE-COMPOSITION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation owner-by-owner composition review; no fresh profile or experiment is yet admitted.",
+      "result_summary": "Pending zero-Simulation mechanical/static source-health preflight; no fresh scientific supply or world execution is authorized.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

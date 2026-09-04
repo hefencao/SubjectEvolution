@@ -16863,6 +16863,82 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-ASSESSMENT"
       ],
       "claim_boundary": "Zero-Simulation frozen-result/source attribution only. It preserves the fresh422 formal breadth classification while showing that slot/currentness owners are present and coherent and that the frozen diagnostic used a role-neutral random standing graph with generic topology/input/trace birth evolution disabled. It does not prove an evolvable unified graph can or cannot acquire current-slot addressing, does not authorize a mutation rate or profile, and does not authorize retention/movement/selector changes, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-EVOLVABILITY-PROFILE-COMPOSITION",
+      "experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_EVOLVABILITY_PROFILE_COMPOSITION_SOURCE_FIRST",
+      "evidence_class": "SOURCE_CONFIG_INTEGRATION_REVIEW",
+      "status": "UNIFIED_TOPOLOGY_NGLK_MINIMAL_COMPOSITION_VALID_WHOLESALE_F1_REJECTED_ABI_DILUTION_REQUIRES_ADDRESS_WIRING_SUPPLY_PREFLIGHT",
+      "source_doc": "docs/迭代/v0.548_current-observed_entity_targeted_move_social_unified_topology_evolvability_profile_composition_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "frozen422_to_current_unified_config_field_diff_count": 5,
+        "frozen422_input_width": 58,
+        "current_unified_input_width": 462,
+        "entity_reference_capacity_unchanged": 5,
+        "reference_retention_ticks_unchanged": 24,
+        "trace_width_unchanged": 24,
+        "unified_to_wholesale_f1_standing_diff_count": 74,
+        "standing_to_ecological_diff_count": 3,
+        "wholesale_f1_profile_rejected": true,
+        "minimal_candidate_components": [
+          "unified cognition capability",
+          "production topology evolution subconfig",
+          "NGLK"
+        ],
+        "minimal_candidate_full_config_diff_count": 33,
+        "minimal_candidate_outside_subject_vm_diff_count": 0,
+        "minimal_candidate_to_wholesale_f1_remaining_diff_count": 46,
+        "minimal_candidate_feedback_ingress_evolution": false,
+        "minimal_candidate_feedback_plasticity_evolution": false,
+        "minimal_candidate_interaction_reception": false,
+        "standing_owner_probability": 0.75,
+        "ecological_owner_probability": 0.01,
+        "field_probability": 0.65,
+        "standing_role": "outcome-free structural source-health/entry variation",
+        "ecological_role": "ordinary world birth variation after independent qualification",
+        "external_observed_current_input_ports": [
+          23,
+          29,
+          35,
+          41
+        ],
+        "entity_reference_token_ports": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "input_coordinate_choices_including_disabled": 463,
+        "trace_coordinate_choices_including_disabled": 25,
+        "analytical_direct_same_host_matching_external_currentness_trace_standing": 0.00010950323974082074,
+        "analytical_direct_same_host_matching_external_currentness_trace_ecological": 1.4600431965442767e-06,
+        "analytical_baseline_total_reachability": false,
+        "abi_search_dilution_identified": true,
+        "topology_physical_cost_enabled": true,
+        "runtime_world_neutrality_established": false,
+        "new_mutation_rate_selected_from_422": false,
+        "new_mechanism_admission_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_ADDRESS_WIRING_EVOLVABILITY"
+      },
+      "artifacts": [
+        "docs/迭代/v0.548_current-observed_entity_targeted_move_social_unified_topology_evolvability_profile_composition_source-first审查.md",
+        "src/se/subject_vm/profiles.py",
+        "src/se/subject_vm/lifecycle.py",
+        "src/se/experiments/catalytic_feedback_network_incubation_f1.py",
+        "docs/迭代/v0.448_modern_subject_vm_f1_ecology_config_composition_source-first审查.md",
+        "docs/迭代/v0.456_generic_node_local_birth_mutation_host_linkage工程实现.md",
+        "docs/迭代/v0.458_production_f1_unified_subject_vm_profile工程实现.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-EXTERNAL-REFERENCE-SELECTION-CURRENTNESS-ATTRIBUTION"
+      ],
+      "claim_boundary": "Zero-Simulation config/source composition only. It identifies a minimal production-owned topology/NGLK candidate and rejects wholesale F1 confounding, but does not prove runtime neutrality, natural address-wiring prevalence, adequacy of ecological 0.01, contact/fitness benefit, Selection or V7. The direct motif probability is an analytical narrow baseline, not a gate or expected result."
     }
   ]
 }

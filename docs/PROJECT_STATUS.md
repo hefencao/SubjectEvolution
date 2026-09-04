@@ -5,54 +5,63 @@
 
 ## 1. 当前主任务
 
-active experiment：`REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_EXTERNAL_REFERENCE_SELECTION_CURRENTNESS_ATTRIBUTION_SOURCE_FIRST`，状态为 **zero-Simulation source attribution complete / unified topology-evolvability profile composition next**。
+active experiment：`REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_EVOLVABILITY_PROFILE_COMPOSITION_SOURCE_FIRST`，状态为 **zero-Simulation profile composition complete / address-wiring mechanical preflight next**。
 
-v0.546 fresh422 formal classification保持：`DIAGNOSTIC_COMPLETE_GRAPH_EXTERNAL_SELECTION_SUPPORT_BREADTH_SCARCER_THAN_EXTERNAL_REFERENCE_SUPPLY`。本轮不重写 formal primary，只收紧其适用profile边界。
+fresh422 formal classification仍保持：`DIAGNOSTIC_COMPLETE_GRAPH_EXTERNAL_SELECTION_SUPPORT_BREADTH_SCARCER_THAN_EXTERNAL_REFERENCE_SUPPLY`；v0.547已把它限定为历史 fixed/random-bootstrap profile内的真实diagnostic，不外推为current unified evolvable graph negative。
 
-## 2. decisive attribution
+## 2. v0.548 decisive composition result
 
-fresh422 的29个 MOVE_SOCIAL-capable source中，external-reference supply=26、graph external-slot selection=20、direct joint=12；formal breadth scarcity真实存在。
+frozen422 SubjectVM → current production `unified_subject_vm_capability_config()` 只差5个config fields，但input ABI由 **58→462**；entity capacity=5、retention=24、trace width=24、entity token ports `(0..4)` 保持。
 
-源码归因进一步确认：
+直接套 production F1 standing会改变74个字段，混入interaction reception、dual eligibility、feedback evolution/plasticity evolution、physical learning stack与NGLK，无法归因，因此拒绝 wholesale F1 profile。
 
-- working-set external slot在实体仍live/retained时保持稳定，不逐tick重排；age=1表示上一tickobserved、本tick未再observed；
-- 每slot已有 `present / observed-current / retained-reference / staleness-fraction` 等神经输入，graph原则上可让currentness影响同slot entity-reference token；
-- movement mediator与pre-bind refresh消费同一tick `InformationObservation`，所以63条prebind-current external request全部保持current/valid；retained address fail-closed符合“无免费GPS”长期合同；
-- 52,001/96,672 external selections指向empty slot、42,071/44,671 external binds为age=1，更像graph address emission与bounded slot occupancy/currentness未形成可靠协调，而不是binder/validator缺owner。
+已验证的最小candidate是：
 
-## 3. 关键 external-validity 边界
+`current unified cognition + production carrier-preserving topology_evolution subconfig + generic NGLK`
 
-fresh422 runner 经 heredity v2 `runner_core` 复用历史 natural-observation SubjectVM config，并用 role-neutral `randomize_graph_structure()`安装 standing graph。该 profile 中：
+standing与ecological两档都通过纯config `validate_config`：相对frozen422 full config共33项diff，**33/33只在SubjectVM内，非SubjectVM world/policy/reproduction/natal/information=0 diff**；相对wholesale F1仍排除46项eligibility/feedback/reception差异。
 
-- generic `topology_evolution=false`；
-- `node_input_probability=0`、`node_trace_probability=0`；
-- recall structure evolution=false；
-- lifetime plasticity可调bias/edge gate，但不能重接input/trace address wiring。
+## 3. standing / ecological 分工
 
-因此 fresh422 证明的是 **fixed/random-bootstrap substrate** 的graph address-selection scarcity，不能外推为“production unified evolvable Subject Graph也无法形成current-slot addressing”。
+existing production rates不因422结果改变：topology field anchor=`0.65`；standing owner=`0.75`，ecological owner=`0.01`。
 
-项目已有 generic topology evolution、v0.447 generic trace-projection birth evolvability 与 v0.458 production-owned `unified_subject_vm_capability_config()`；当前没有新增MOVE_SOCIAL/currentness专用机制的理由。
+- standing只用于 outcome-free neutral structural source-health / entry variation；
+- ecological才是ordinary world birth incidence候选，但当前尚未资格化其address-wiring supply；
+- 禁止把standing 0.75直接放进world当rescue，也禁止根据下一preflight结果调rate。
 
-## 4. 下一唯一 P0
+## 4. 新识别出的 search-dilution 风险
 
-`REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_EVOLVABILITY_PROFILE_COMPOSITION_SOURCE_FIRST`
+current unified input width=462，而generic input mutation对463个含disabled choices均匀选取；trace对25个含disabled choices均匀选取。NGLK只共享role-neutral node host。
 
-仍然 zero Simulation：逐owner比较 frozen422 diagnostic profile 与 production unified standing/ecological profile，确认哪些 capability/evolution字段可组合，同时保持world、working-set、movement、reproduction、natal-dispersal与bearing-cut语义不变。不得从422结果事后选择新mutation rate；composition关闭前不创建fresh family。
+对最窄“一胎同时得到external slot observed-current input + matching entity-reference trace token”的direct同节点motif，解析基线（假定eligible expressed carrier）为：
 
-## 5. frozen science boundary
+- standing：约 `1.095e-4`，约1/9,132 births；
+- ecological：约 `1.460e-6`，约1/684,911 births。
 
-v0.531 contact negative保持冻结。v0.547不重新资格化contact/reproduction/fitness，不修改retention/channel/partner samples/slot/exact-match/movement，不加target/mate selector。Selection/V7继续HOLD。
+这不是总可达率或结果预期；已有standing结构、多节点edge路径、跨代累积均可提供其它路线。它只证明462维ABI存在一般structural search dilution，因此“owner存在”不能替代supply qualification。
 
-## 6. 类型化任务进度树
+## 5. 下一唯一 P0
 
-- **[MAIN-EXP] complete**：v0.544 prereg；v0.545 raw；v0.546 assessment；v0.547 source-first attribution。
-- **[MAIN-EXP] next**：zero-Simulation unified topology-evolvability profile composition review。
+`PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_ADDRESS_WIRING_EVOLVABILITY`
+
+zero Simulation / nonfresh mechanical-static：用 `unified + standing topology + NGLK` 仅作source-health incidence，固定机械identity budget验证 generic mutation真实创建/继承 input/trace/routing address wiring、NGLK covariance、topology cost/accounting与full-config isolation；不得run-until-positive或按task-positive选identity。
+
+preflight后再决定是否独立资格化 ecological=0.01 structural supply；在此之前不创建fresh world family。
+
+## 6. frozen science boundary
+
+v0.531 contact negative保持冻结。v0.548没有运行world、fitness、contact或Selection；不修改retention/channel/partner samples/slot/exact-match/movement，不加selector，不改变mutation rate。Selection/V7继续HOLD。
+
+## 7. 类型化任务进度树
+
+- **[MAIN-EXP] complete**：v0.544–v0.546 fresh422 chain；v0.547 source attribution；v0.548 profile composition。
+- **[MAIN-EXP] next**：zero-Simulation unified topology address-wiring evolvability mechanical preflight。
 - **[ENGINEERING] no shared change**；**[EVOLVE-SUBJECT] no new mechanism admitted**；**[EVOLVE-ENV] none**；**[BRANCH-EXP]/[PARAM-EXP] none active**；**[DOC-GOV] active**：G016持续生效。
 
-## 7. 行数治理与稳定回归锚点
+## 8. 行数治理与稳定回归锚点
 
 中央 `scripts/line_budget_policy.json` + G016 + `.agents/skills/subjectevolution-size-governance/SKILL.md` 持续生效；历史稳定索引 `SG-11G4` 与 commit `12b18282` 仅作文档治理回归锚点。
 
-## 8. Git 收口
+## 9. Git 收口
 
-本单元固定标题：`[MAIN-EXP] cognition: attribute entity-targeted movement external reference selection currentness`。验证后只允许ff-only推进canonical main；profile composition review必须是下一独立unit。
+本单元固定标题：`[MAIN-EXP] cognition: review entity-targeted movement topology profile composition`。验证后只允许ff-only推进canonical main；mechanical preflight必须是下一独立unit。

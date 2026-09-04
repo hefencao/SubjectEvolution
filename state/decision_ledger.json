@@ -5868,6 +5868,18 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-EXTERNAL-REFERENCE-SELECTION-CURRENTNESS-ATTRIBUTION"
       ],
       "next_p0": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_EVOLVABILITY_PROFILE_COMPOSITION_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-EVOLVABILITY-PROFILE-COMPOSITION",
+      "experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_EVOLVABILITY_PROFILE_COMPOSITION_SOURCE_FIRST",
+      "status": "ACCEPT_MINIMAL_UNIFIED_TOPOLOGY_NGLK_COMPOSITION_ADDRESS_WIRING_PREFLIGHT_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.548_current-observed_entity_targeted_move_social_unified_topology_evolvability_profile_composition_source-first审查.md",
+      "decision": "Reject wholesale F1 standing/ecological SubjectVM profiles for the movement-address diagnostic because they alter 74 fields and introduce unrelated reception/eligibility/feedback owners. Accept only a candidate composed from current production unified cognition capability + production carrier-preserving topology evolution subconfig + generic NGLK; both standing and ecological variants validate with zero full-config differences outside SubjectVM. Preserve standing 0.75 as outcome-free source-health incidence and ecological 0.01 as the ordinary-birth incidence candidate only after an independent gate. Because the current unified ABI is 462 inputs and generic coordinate mutation is role-neutral, mechanical address-wiring supply/reachability must be preflighted before any world panel. No rate tuning, selector, Selection or V7.",
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-EXTERNAL-REFERENCE-SELECTION-CURRENTNESS-ATTRIBUTION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-EVOLVABILITY-PROFILE-COMPOSITION"
+      ],
+      "next_p0": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_ADDRESS_WIRING_EVOLVABILITY"
     }
   ]
 }
