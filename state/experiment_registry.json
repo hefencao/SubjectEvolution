@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC",
+  "active_experiment_id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC",
   "next_experiment_ids": [
-    "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
+    "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
   ],
   "experiments": [
     {
@@ -34106,13 +34106,13 @@
     },
     {
       "id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC",
-      "type": "FORMAL_EXECUTION",
-      "status": "PENDING_SINGLE_USE_FRESH_422XXX_RECORDING_ONLY_RAW_EXECUTION",
-      "evidence_class": "FORMAL_RAW_EXECUTION",
+      "type": "RAW_EXECUTION",
+      "status": "COMPLETE_RAW_32_OF_32_ASSESSMENT_NOT_RUN",
+      "evidence_class": "RAW_EXECUTION",
       "new_mechanism": false,
       "purpose": "Execute the immutable fresh422 recording-only target-reference binding/currentness panel exactly once without scientific assessment.",
       "parent_experiment_id": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC",
-      "source_doc": "docs/迭代/v0.544_current-observed_entity_targeted_move_social_target_reference_binding_currentness_diagnostic预注册.md",
+      "source_doc": "docs/迭代/v0.545_current-observed_entity_targeted_move_social_target_reference_binding_currentness_diagnostic_raw_execution.md",
       "stop_conditions": [
         "Verify immutable target identity and absent formal result/log roots immediately before launch.",
         "Invoke the frozen run-panel exactly once; after launch treat 422xxx as consumed and never rerun due to tool/session interruption.",
@@ -34123,27 +34123,80 @@
       "protocol": {
         "target_canonical_sha256": "10480a3bb95da41e16a51fbc9ceddda953e31a9919e5ee18571362c27f090713",
         "target_file_sha256": "0131a7d319a29ff17ad25dbab75b1807e4253088de31a91458f482b262a14b4f",
+        "fresh_seed_family": "422xxx",
+        "source_count": 32,
+        "exposure_window_steps": 1024,
+        "maximum_total_world_steps": 32768,
         "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_target_reference_binding_currentness_diagnostic_v1",
         "log_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_target_reference_binding_currentness_diagnostic_v1_logs",
-        "source_count": 32,
-        "seed_first": 422101,
-        "seed_last": 422132,
-        "world_steps_per_source": 1024,
-        "maximum_total_world_steps": 32768,
         "single_use": true,
-        "recommended_max_workers": 16,
         "scientific_assessment_performed": false,
-        "source_replacement": false,
-        "window_extension": false,
-        "parameter_changes": false,
+        "contact_effect_requalification": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "formal_panel_invocation_count": 1,
+        "requested_max_workers": 16,
+        "resolved_max_workers": 16,
+        "completed_source_count": 32,
+        "partial_source_count": 0,
+        "world_steps_observed": 32768,
+        "world_step_budget": 32768,
+        "execution_file_sha256": "6930e1615dae9b9f56f0f55334aebc2a35529c3cf183e3a083ef93152c070235",
+        "raw_record_identity_manifest_sha256": "0ac10e1fd4fa028147e35ea6cc439d3e495bd8c3b626c881543cebd44747603a",
+        "all_record_target_and_canonical_checksums_valid": true,
+        "stdout_log_count": 32,
+        "stderr_log_count": 32,
+        "nonempty_stderr_log_count": 0,
+        "assessment_json_exists": false,
+        "artifact_manifest_exists": false,
+        "automatic_rerun_resume_overwrite": false,
+        "scientific_diagnostic_read_for_execution_decision": false,
+        "next_p0": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-PREREGISTRATION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RAW-EXECUTION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Single-use fresh422 raw execution completed mechanically: 32/32 final, 0 partial, exact 32,768/32,768 world steps, all target/record checksums exact, zero nonempty stderr and assessment=false. Diagnostic supply/selection/currentness counts remain intentionally unread; route only to independent assessor.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
+      ]
+    },
+    {
+      "id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC",
+      "type": "FORMAL_ASSESSMENT",
+      "status": "PENDING_SINGLE_USE_FRESH_422XXX_INDEPENDENT_ASSESSMENT",
+      "evidence_class": "FORMAL_ASSESSMENT",
+      "new_mechanism": false,
+      "purpose": "Independently assess the immutable complete fresh422 raw root using only the preregistered source-support supply-vs-selection breadth rule plus secondary binding-route/currentness accounting.",
+      "parent_experiment_id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC",
+      "source_doc": "docs/迭代/v0.545_current-observed_entity_targeted_move_social_target_reference_binding_currentness_diagnostic_raw_execution.md",
+      "stop_conditions": [
+        "Consume only the existing complete 422xxx raw root; never rerun or modify a source.",
+        "Verify frozen target/record identities and assessment/artifact-manifest absence before invoking the assessor exactly once.",
+        "Primary classification compares only preregistered source-support external-reference supply vs graph exact-one external-slot selection, preserving explicit ties.",
+        "ObjectiveItem/other binding routes, row totals, age/currentness and exact-match are secondary and cannot redefine primary or authorize repair.",
+        "Do not alter policy, retention, channel loss, partner samples, locality, movement/reproduction or target/mate semantics; Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "target_canonical_sha256": "10480a3bb95da41e16a51fbc9ceddda953e31a9919e5ee18571362c27f090713",
+        "target_file_sha256": "0131a7d319a29ff17ad25dbab75b1807e4253088de31a91458f482b262a14b4f",
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_target_reference_binding_currentness_diagnostic_v1",
+        "source_count": 32,
+        "single_use": true,
+        "raw_record_identity_manifest_sha256": "0ac10e1fd4fa028147e35ea6cc439d3e495bd8c3b626c881543cebd44747603a",
+        "scientific_assessment_performed": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-PREREGISTRATION"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-PREREGISTRATION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RAW-EXECUTION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending single-use fresh422 raw execution; no 422 source has run yet.",
+      "result_summary": "Pending independent fresh422 assessment; raw root is complete and immutable.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

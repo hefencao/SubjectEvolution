@@ -68,16 +68,16 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC",
-    "status": "COMPLETE_TARGET_FROZEN_FRESH_422XXX_RECORDING_ONLY_TARGET_REFERENCE_BINDING_CURRENTNESS_RAW_EXECUTION_NEXT",
-    "purpose": "Own the immutable fresh422 target-reference binding/currentness recording-only preregistration and route next only to single-use raw execution.",
-    "next_p0": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
+    "id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC",
+    "status": "COMPLETE_RAW_32_OF_32_ASSESSMENT_NOT_RUN",
+    "purpose": "Own the complete immutable fresh422 raw execution while preserving the no-interpretation boundary and route next only to independent assessment.",
+    "next_p0": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
   },
-  "active_experiment_id": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC",
+  "active_experiment_id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC",
   "next_experiment_ids": [
-    "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
+    "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
   ],
-  "active_iteration_source": "docs/迭代/v0.544_current-observed_entity_targeted_move_social_target_reference_binding_currentness_diagnostic预注册.md",
+  "active_iteration_source": "docs/迭代/v0.545_current-observed_entity_targeted_move_social_target_reference_binding_currentness_diagnostic_raw_execution.md",
   "hard_blocks": [
     "TOPO-T0"
   ],

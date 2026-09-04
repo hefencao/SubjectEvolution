@@ -2286,14 +2286,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_FRESH_422_TARGET_REFERENCE_BINDING_CURRENTNESS_TARGET_FROZEN_RAW_EXECUTION_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_FRESH_422_RAW_COMPLETE_INDEPENDENT_TARGET_REFERENCE_ASSESSMENT_NEXT_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "FRESH_422_TARGET_FROZEN_SUPPLY_VS_GRAPH_SELECTION_BREADTH_RAW_EXECUTION_NEXT",
-          "statement": "Fresh422 is prospectively frozen to identify whether external working-set reference supply breadth or graph exact-one external-slot selection breadth is scarcer among MOVE_SOCIAL-capable sources. No result exists yet; ties are preserved and currentness remains secondary.",
+          "status": "FRESH_422_RAW_COMPLETE_SUPPLY_VS_GRAPH_SELECTION_BREADTH_ASSESSMENT_NEXT",
+          "statement": "Fresh422 raw recording is complete but intentionally uninterpreted. Independent assessment must apply the frozen source-support supply-vs-selection breadth rule before assigning the scarcer exposure dimension.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2343,17 +2343,18 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-ASSESSMENT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-SUPPLY-LIFETIME-ATTRIBUTION",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RECORDER-PREFLIGHT",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-PREREGISTRATION"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-PREREGISTRATION",
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RAW-EXECUTION"
           ],
           "next_experiment_ids": [
-            "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
+            "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
           ]
         },
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_REFERENCE_OWNERS_SUPPORTED_FRESH_422_RECORDING_ONLY_DIAGNOSTIC_FROZEN_NO_SHARED_REPAIR",
-          "statement": "Existing working-set refresh/retention, exact-one binding, candidate transport and current-observed movement owners remain sufficient for the frozen diagnostic. No shared runtime repair or new selector is admitted before fresh422 evidence.",
+          "status": "EXISTING_REFERENCE_OWNERS_SUPPORTED_FRESH_422_RAW_COMPLETE_ASSESSMENT_NEXT_NO_SHARED_REPAIR",
+          "statement": "Existing reference/binding/movement owners supported successful fresh422 raw recording with no shared runtime repair; scientific owner attribution remains pending independent assessment.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2474,10 +2475,11 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-ASSESSMENT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-SUPPLY-LIFETIME-ATTRIBUTION",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RECORDER-PREFLIGHT",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-PREREGISTRATION"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-PREREGISTRATION",
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RAW-EXECUTION"
           ],
           "next_experiment_ids": [
-            "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
+            "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
           ]
         },
         {
@@ -2525,8 +2527,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_UNQUALIFIED_FRESH_422_RECORDING_ONLY_RAW_EXECUTION_NEXT",
-          "statement": "Selection remains unqualified. Fresh422 is recording-only target-reference diagnosis with no contact/reproduction/fitness estimand and cannot qualify Selection or V7.",
+          "status": "SELECTION_UNQUALIFIED_FRESH_422_RAW_COMPLETE_RECORDING_ONLY_ASSESSMENT_NEXT",
+          "statement": "Selection remains unqualified. Fresh422 raw is recording-only and has no contact/reproduction/fitness qualification.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2640,17 +2642,18 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-ASSESSMENT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-SUPPLY-LIFETIME-ATTRIBUTION",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RECORDER-PREFLIGHT",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-PREREGISTRATION"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-PREREGISTRATION",
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RAW-EXECUTION"
           ],
           "next_experiment_ids": [
-            "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
+            "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
           ]
         },
         {
           "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "FRESH_422_TARGET_FROZEN_PREBIND_SUPPLY_SELECTION_AND_CURRENTNESS_IDENTIFIABLE_RAW_EXECUTION_NEXT",
-          "statement": "The previously missing pre-bind view/token/currentness surface is now frozen into a fresh422 recording-only contract. Raw execution is required before assigning supply-vs-selection breadth or retained/current duty-cycle; alternate binding routes remain separately observable.",
+          "status": "FRESH_422_RAW_COMPLETE_FROZEN_PREBIND_AND_CURRENTNESS_SURFACES_ASSESSMENT_NEXT",
+          "statement": "The fresh422 raw root now contains the frozen pre-bind supply/selection/binding-route/currentness observables needed for independent assessment; raw completeness itself does not interpret them.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2698,15 +2701,16 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-ASSESSMENT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-SUPPLY-LIFETIME-ATTRIBUTION",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RECORDER-PREFLIGHT",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-PREREGISTRATION"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-PREREGISTRATION",
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RAW-EXECUTION"
           ],
           "next_experiment_ids": [
-            "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
+            "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
           ]
         }
       ],
       "next_experiment_ids": [
-        "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
+        "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
       ],
       "note": "v0.517 mechanically qualifies expected replay config equality on the real formal config/checkpoint surface with wrong-horizon and model-drift fail-closed controls; 414xxx remains consumed and scientifically unassessed. Next is a new fresh replacement preregistration v2 with unchanged D_mix/dose/cost/horizon/gates; Selection/V7 HOLD."
     },
@@ -6093,7 +6097,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
+    "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
   ],
   "note": "414xxx is consumed by a single formal execution halt caused by frozen runner branch/common run.ticks comparison. No scientific assessment exists. Next is source-first runner repair; Selection/V7 HOLD."
 }

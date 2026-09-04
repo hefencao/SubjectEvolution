@@ -5832,6 +5832,18 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-PREREGISTRATION"
       ],
       "next_p0": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
+    },
+    {
+      "id": "DEC-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RAW-EXECUTION",
+      "experiment_id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC",
+      "status": "ACCEPT_COMPLETE_RAW_EXECUTION_INDEPENDENT_ASSESSMENT_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.545_current-observed_entity_targeted_move_social_target_reference_binding_currentness_diagnostic_raw_execution.md",
+      "decision": "Accept the single-use fresh422 recording-only raw execution as mechanically complete without scientific diagnostic interpretation: 32/32 final, zero partials, exact 32,768/32,768 world steps, exact frozen target/record checksums, zero nonempty stderr and runner assessment=false. Never rerun/resume/replace/extend. Route only to the frozen independent assessor; Selection/V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-PREREGISTRATION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RAW-EXECUTION"
+      ],
+      "next_p0": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
     }
   ]
 }

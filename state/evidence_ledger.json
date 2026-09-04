@@ -16657,6 +16657,57 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RECORDER-PREFLIGHT"
       ],
       "claim_boundary": "Preregistration evidence only. It freezes fresh422 identities, observer/assessment rules and exact execution budget before fresh science. It contains no 422 outcome, does not authorize retention/channel/locality/policy changes, target/mate selector, contact requalification, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RAW-EXECUTION",
+      "experiment_id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC",
+      "evidence_class": "FORMAL_RAW_EXECUTION",
+      "status": "COMPLETE_RAW_32_OF_32_ASSESSMENT_NOT_RUN",
+      "source_doc": "docs/迭代/v0.545_current-observed_entity_targeted_move_social_target_reference_binding_currentness_diagnostic_raw_execution.md",
+      "simulation_runs": 32,
+      "simulation_step_calls": 32768,
+      "formal": true,
+      "findings": {
+        "target_canonical_sha256": "10480a3bb95da41e16a51fbc9ceddda953e31a9919e5ee18571362c27f090713",
+        "target_file_sha256": "0131a7d319a29ff17ad25dbab75b1807e4253088de31a91458f482b262a14b4f",
+        "target_source_identity_count": 87,
+        "source_count": 32,
+        "completed_source_count": 32,
+        "partial_source_count": 0,
+        "requested_max_workers": 16,
+        "resolved_max_workers": 16,
+        "total_world_steps": 32768,
+        "maximum_total_world_steps": 32768,
+        "budget_respected": true,
+        "world_steps_min_per_source": 1024,
+        "world_steps_max_per_source": 1024,
+        "execution_file_sha256": "6930e1615dae9b9f56f0f55334aebc2a35529c3cf183e3a083ef93152c070235",
+        "raw_record_identity_manifest_sha256": "0ac10e1fd4fa028147e35ea6cc439d3e495bd8c3b626c881543cebd44747603a",
+        "all_record_target_and_canonical_checksums_valid": true,
+        "stdout_log_count": 32,
+        "stderr_log_count": 32,
+        "nonempty_stderr_log_count": 0,
+        "scientific_assessment_performed": false,
+        "assessment_json_absent": true,
+        "artifact_manifest_absent": true,
+        "automatic_rerun_resume_overwrite": false,
+        "scientific_diagnostic_read_for_execution_decision": false,
+        "formal_panel_invocation_count": 1,
+        "contact_effect_requalification": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
+      },
+      "artifacts": [
+        "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_target_reference_binding_currentness_diagnostic_v1/execution.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-PREREGISTRATION"
+      ],
+      "claim_boundary": "Mechanical formal execution evidence only. It establishes 32/32 completeness, immutable identity and exact budget compliance but deliberately does not report or interpret supply/selection/currentness/exact-match diagnostics. Independent assessment remains separate; contact result and Selection/V7 remain unchanged.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_target_reference_binding_currentness_diagnostic_v1",
+      "execution_file_sha256": "6930e1615dae9b9f56f0f55334aebc2a35529c3cf183e3a083ef93152c070235",
+      "raw_record_identity_manifest_sha256": "0ac10e1fd4fa028147e35ea6cc439d3e495bd8c3b626c881543cebd44747603a"
     }
   ]
 }
