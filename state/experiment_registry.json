@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_RECORDER",
+  "active_experiment_id": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC",
   "next_experiment_ids": [
-    "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC"
+    "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC"
   ],
   "experiments": [
     {
@@ -33341,12 +33341,12 @@
     {
       "id": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC",
       "type": "PREREGISTRATION",
-      "status": "PENDING_PROSPECTIVE_FRESH_NATURAL_ACTIVATION_FUNNEL_RECORDING_ONLY_DIAGNOSTIC_PREREGISTRATION",
+      "status": "COMPLETE_TARGET_FROZEN_FRESH_420XXX_RECORDING_ONLY_FUNNEL_RAW_EXECUTION_NEXT_NO_SCIENCE",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Prospectively freeze a fresh recording-only natural current-observed entity-targeted MOVE_SOCIAL activation-funnel panel using the mechanically qualified cumulative recorder, to distinguish requested/current/valid/applied/steering loss without changing the production mechanism.",
       "parent_experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_RECORDER",
-      "source_doc": "docs/迭代/v0.533_current-observed_entity_targeted_move_social_natural_activation_funnel_recorder机械预检.md",
+      "source_doc": "docs/迭代/v0.534_current-observed_entity_targeted_move_social_natural_activation_funnel_diagnostic预注册.md",
       "stop_conditions": [
         "Select and freeze a fresh source family before any scientific execution; do not inspect candidate outcomes while choosing seeds.",
         "Keep the natural search window exactly 1024 steps; no extension, replacement, run-until-hit or post-result gate change.",
@@ -33359,19 +33359,117 @@
         "exposure_window_steps": 1024,
         "recording_only": true,
         "source_count_planned": 32,
-        "fresh_seed_family_frozen": false,
+        "fresh_seed_family_frozen": true,
         "source_replacement_authorized": false,
         "window_extension_authorized": false,
         "parameter_changes_authorized": false,
         "shared_runtime_change": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "fresh_seed_family": "420xxx",
+        "seeds": [
+          420101,
+          420102,
+          420103,
+          420104,
+          420105,
+          420106,
+          420107,
+          420108,
+          420109,
+          420110,
+          420111,
+          420112,
+          420113,
+          420114,
+          420115,
+          420116,
+          420117,
+          420118,
+          420119,
+          420120,
+          420121,
+          420122,
+          420123,
+          420124,
+          420125,
+          420126,
+          420127,
+          420128,
+          420129,
+          420130,
+          420131,
+          420132
+        ],
+        "source_count": 32,
+        "target_canonical_sha256": "8bd035b31ece5435c1b06dc1e01afc147bab5e28a60c16d6d302889417e25d68",
+        "target_file_sha256": "5c0f0821c08378efe5d550d794b972b6cb26f2df10fe68578f1491e7ec3316c5",
+        "target_source_identity_count": 52,
+        "world_steps_per_source": 1024,
+        "maximum_total_world_steps": 32768,
+        "stage_order": [
+          "all_sources",
+          "requested",
+          "current_observed",
+          "valid_target",
+          "would_be_applied",
+          "steering_changed"
+        ],
+        "dominant_source_loss_rule": "largest adjacent source-with-any-hit count drop including all_sources->requested; earliest transition wins ties",
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_natural_activation_funnel_diagnostic_v1",
+        "log_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_natural_activation_funnel_diagnostic_v1_logs",
+        "fresh_scientific_runs": 0,
+        "fresh_scientific_world_steps": 0,
+        "structural_strata_observer_only": true,
+        "historical_419_steering_source_count_descriptive_only": 8,
+        "next_p0": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-RECORDER-PREFLIGHT",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Fresh recording-only diagnostic target frozen before execution: 420101..420132, 1024 exact steps/source, 32,768 total steps, cumulative requested/current/valid/applied/steering funnel with deterministic dominant-loss rule. No fresh science has run.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC"
+      ]
+    },
+    {
+      "id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC",
+      "type": "RAW_EXECUTION",
+      "status": "PENDING_SINGLE_USE_FRESH_420XXX_RECORDING_ONLY_FUNNEL_RAW_EXECUTION",
+      "evidence_class": "RAW_EXECUTION",
+      "new_mechanism": false,
+      "purpose": "Execute exactly once the immutable fresh 420101..420132 recording-only 1024-step natural activation funnel target and record raw per-source funnel artifacts without assessment.",
+      "parent_experiment_id": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC",
+      "source_doc": "docs/迭代/v0.534_current-observed_entity_targeted_move_social_natural_activation_funnel_diagnostic预注册.md",
+      "stop_conditions": [
+        "Verify immutable target/source identities and absent result/log roots before launch.",
+        "Use only frozen 420101..420132, fixed 1024 steps/source and frozen roots; no replacement, window extension or run-until-hit.",
+        "Run exactly once with max-workers 0 or 16; any child/runtime/identity/partial failure HALTs and forbids automatic rerun/resume/overwrite.",
+        "Do not invoke independent assessor or interpret the dominant funnel loss in the raw execution unit.",
+        "Do not modify movement/locality/reproduction/config or requalify v0.531 contact effect; Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "target_canonical_sha256": "8bd035b31ece5435c1b06dc1e01afc147bab5e28a60c16d6d302889417e25d68",
+        "target_file_sha256": "5c0f0821c08378efe5d550d794b972b6cb26f2df10fe68578f1491e7ec3316c5",
+        "fresh_seed_family": "420xxx",
+        "source_count": 32,
+        "exposure_window_steps": 1024,
+        "maximum_total_world_steps": 32768,
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_natural_activation_funnel_diagnostic_v1",
+        "log_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_natural_activation_funnel_diagnostic_v1_logs",
+        "single_use": true,
+        "scientific_assessment_performed": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-RECORDER-PREFLIGHT"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-PREREGISTRATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending prospective fresh recording-only funnel preregistration; no source family has been selected and no fresh science is authorized yet.",
+      "result_summary": "Pending single-use raw execution only; no 420 source has run and no assessment is authorized in this preregistration unit.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

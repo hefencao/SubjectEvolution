@@ -5700,6 +5700,18 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-RECORDER-PREFLIGHT"
       ],
       "next_p0": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC"
+    },
+    {
+      "id": "DEC-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC",
+      "status": "ACCEPT_FRESH_RECORDING_ONLY_FUNNEL_TARGET_RAW_EXECUTION_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.534_current-observed_entity_targeted_move_social_natural_activation_funnel_diagnostic预注册.md",
+      "decision": "Accept the immutable fresh 420101..420132 recording-only funnel target. Freeze the same 1024-step bearing-cut common world, exact 32,768-step total budget, cumulative stage counts/first-hit/no-hit/stable target identity, observer-only structural strata and deterministic largest adjacent source-support loss rule. Route only to single-use raw execution; do not assess in the same unit, extend the window, replace seeds, retune parameters or requalify v0.531 contact persistence. Selection/V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-RECORDER-PREFLIGHT",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-PREREGISTRATION"
+      ],
+      "next_p0": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC"
     }
   ]
 }

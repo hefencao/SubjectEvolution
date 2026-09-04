@@ -1,0 +1,23 @@
+{
+  "schema": "subjectevolution-entity-targeted-movement-natural-activation-funnel-design-v1",
+  "recording_only": true,
+  "source_count": 32,
+  "exposure_window_steps": 1024,
+  "world_steps_per_source": 1024,
+  "maximum_total_world_steps": 32768,
+  "stage_order": ["all_sources", "requested", "current_observed", "valid_target", "would_be_applied", "steering_changed"],
+  "diagnostic_rule": "dominant source-support loss transition is the largest adjacent source-count drop including all_sources->requested; ties resolve to the earliest transition",
+  "row_stage_counts_reported": true,
+  "first_hit_ticks_reported": true,
+  "stable_target_pairs_reported": true,
+  "structural_strata_observer_only": true,
+  "historical_419_steering_source_count_descriptive_only": 8,
+  "same_bearing_cut_common_world_as_419": true,
+  "contact_effect_requalification": false,
+  "source_replacement": false,
+  "window_extension": false,
+  "run_until_hit": false,
+  "parameter_changes": false,
+  "selection_qualification": false,
+  "V7_authorized": false
+}
