@@ -6276,6 +6276,18 @@
         "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-ASSESSMENT"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_COORDINATE_ALIGNMENT_ATTRIBUTION_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-TRACE-BASIS-INVARIANT-TRANSFER-ATTRIBUTION",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_COORDINATE_ALIGNMENT_ATTRIBUTION_SOURCE_FIRST",
+      "status": "REJECT_LITERAL_DIAGONAL_AS_GENERAL_TRANSFER_GATE_ADMIT_BASIS_INVARIANT_ASSAY_PREFLIGHT",
+      "source_doc": "docs/迭代/v0.582_generic_subject_vm_trace_basis_invariant_transfer_attribution_source-first审查.md",
+      "decision": "Preserve the formal diagonal negative but reject its use as a general input→trace capability negative because production trace coordinates are role-neutral. Do not engineer coordinate linkage from the diagonal zero. Qualify a full-token basis-invariant support/rank assay next.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-ASSESSMENT",
+        "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-TRANSFER-ATTRIBUTION"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_INPUT_TRANSFER_ASSAY"
     }
   ]
 }

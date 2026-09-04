@@ -18434,6 +18434,41 @@
       "claim_boundary": "Fresh full standing+ecological fixed-budget zero-state structural functional-potential assessment only. Matching transfer is not observed, while cross-address transfer exists; this does not establish natural use, fitness, Selection or V7 and does not authorize slot-targeted mutation.",
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_subject_vm_standing_ecological_input_trace_causal_transfer_v1",
       "report_sha256": "4da840c28638f6a5aeb901a58b5921fa605d1b19b09d1cd75b5ad6b81eb59b05"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-TRANSFER-ATTRIBUTION",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_COORDINATE_ALIGNMENT_ATTRIBUTION_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "FORMAL_DIAGONAL_NEGATIVE_CHART_BOUND_FULL24_CAUSAL_TRANSFER_POSTHOC_PRESENT",
+      "source_doc": "docs/迭代/v0.582_generic_subject_vm_trace_basis_invariant_transfer_attribution_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "classification": "FORMAL_DIAGONAL_NEGATIVE_IS_TRACE_CHART_BOUND_FULL_24D_CAUSAL_TRANSFER_POSTHOC_OBSERVED_BASIS_INVARIANT_ASSAY_PREFLIGHT_NEXT",
+        "formal_diagonal_source_support_count": 0,
+        "formal_diagonal_endpoint_support_count": 0,
+        "selected_chart_path_equals_causal_matrix": true,
+        "identity_chart_unique_zero_of_24_permutations": true,
+        "full24_posthoc_source_support_count": 19,
+        "full24_posthoc_endpoint_support_count": 29,
+        "full24_posthoc_nonzero_entries": 45,
+        "full24_rank_distribution": {
+          "0": 739,
+          "1": 29
+        },
+        "review_canonical_sha256": "636e748b3c3188e1e526976861a1996cd44e68bcff2cb912a7aee9c4d262118b",
+        "review_file_sha256": "bb128f486635157480452f2b203715c939bcc27ff960ea712f7e4aa6c9782628",
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_INPUT_TRANSFER_ASSAY"
+      },
+      "artifacts": [
+        "docs/迭代/v0.582_generic_subject_vm_trace_basis_invariant_transfer_attribution_source-first审查.md",
+        "studies/cognition_subject_vm_trace_basis_invariant_transfer_attribution_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-ASSESSMENT"
+      ],
+      "claim_boundary": "Zero-Simulation frozen post-formal attribution. It preserves the preregistered diagonal negative but shows that literal trace-coordinate identity is not production semantic authority and that full24 causal transfer exists post hoc. It does not itself constitute a fresh formal qualification or authorize a new mutation mechanism."
     }
   ]
 }

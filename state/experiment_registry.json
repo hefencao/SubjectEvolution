@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ASSESS_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_COORDINATE_ALIGNMENT_ATTRIBUTION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_COORDINATE_ALIGNMENT_ATTRIBUTION_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_INPUT_TRANSFER_ASSAY"
   ],
   "experiments": [
     {
@@ -36188,12 +36188,12 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_COORDINATE_ALIGNMENT_ATTRIBUTION_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIMULATION_FROZEN_FULL_PROFILE_COORDINATE_ALIGNMENT_ATTRIBUTION",
+      "status": "COMPLETE_FORMAL_DIAGONAL_NEGATIVE_CHART_BOUND_FULL24_TRANSFER_POSTHOC_PRESENT_BASIS_INVARIANT_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
       "new_mechanism": false,
       "purpose": "Attribute the fresh425 matching-diagonal zero on frozen full-profile endpoint structures by auditing input-slot/trace-slot pairing, co-location/path reachability, standing-to-ecological retention/overwrite and off-diagonal causal transfer before any new experiment or mechanism.",
       "parent_experiment_id": "ASSESS_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
-      "source_doc": "docs/迭代/v0.581_generic_subject_vm_standing_ecological_input_to_trace_causal_transfer正式评估.md",
+      "source_doc": "docs/迭代/v0.582_generic_subject_vm_trace_basis_invariant_transfer_attribution_source-first审查.md",
       "stop_conditions": [
         "Zero-Simulation/read-only fresh425 frozen snapshots and assessment only.",
         "Do not rerun raw or assessor and do not select another fresh family.",
@@ -36210,13 +36210,58 @@
         "assessor_rerun_authorized": false,
         "task_specific_tuning": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "review_canonical_sha256": "636e748b3c3188e1e526976861a1996cd44e68bcff2cb912a7aee9c4d262118b",
+        "review_file_sha256": "bb128f486635157480452f2b203715c939bcc27ff960ea712f7e4aa6c9782628",
+        "full24_source_support_count": 19,
+        "full24_endpoint_support_count": 29,
+        "full24_nonzero_entries": 45,
+        "full24_rank1_endpoint_count": 29,
+        "identity_chart_unique_zero_of_24_permutations": true,
+        "general_functional_transfer_negative_supported": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-ASSESSMENT",
+        "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-TRANSFER-ATTRIBUTION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Frozen fresh425 source-first attribution preserves the formal diagonal zero but shows the trace chart is role-neutral: full24 post-hoc replay has nonzero causal transfer in19/32 sources and29/768 endpoints. Literal diagonal matching is not a valid general-transfer criterion; basis-invariant assay preflight next.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_INPUT_TRANSFER_ASSAY"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_INPUT_TRANSFER_ASSAY",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_NONFRESH_TRACE_BASIS_INVARIANT_CAUSAL_TRANSFER_ASSAY_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically qualify a path-agnostic full-token input→trace causal-map assay whose transfer-support/rank conclusions are invariant to trace-coordinate relabeling and invertible output-basis changes, before any fresh re-test.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_COORDINATE_ALIGNMENT_ATTRIBUTION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.582_generic_subject_vm_trace_basis_invariant_transfer_attribution_source-first审查.md",
+      "stop_conditions": [
+        "Nonfresh/zero-Simulation only.",
+        "Use production execute_activation and full trace token surface; no literal matching-coordinate gate.",
+        "Verify zero/wrong-input, same-node, cross-node and cross-tick controls.",
+        "Verify support/rank invariance under trace-coordinate permutations and invertible basis transforms.",
+        "Do not use fresh425 post-hoc prevalence as a pass threshold or tune a mechanism from it.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "future_fresh_family_selected": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-ASSESSMENT"
+        "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-TRANSFER-ATTRIBUTION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending frozen-snapshot attribution of coordinate alignment/retention behind the full-profile matching-transfer zero.",
+      "result_summary": "Pending basis-invariant functional assay mechanical preflight.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

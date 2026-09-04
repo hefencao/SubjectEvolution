@@ -688,7 +688,7 @@
     },
     {
       "id": "CAP-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
-      "status": "DEVELOPMENT_SUPPORTED_FULL_PROFILE_MATCHING_TRANSFER_ZERO_CROSS_ADDRESS_TRANSFER_PRESENT_ALIGNMENT_ATTRIBUTION_NEXT",
+      "status": "DEVELOPMENT_SUPPORTED_FULL24_POSTHOC_CAUSAL_TRANSFER_PRESENT_BASIS_INVARIANT_ASSAY_NEXT",
       "owner": "Existing ActionIntentBatch/ordinary conflict resolver plus world-owned stable-entity materialization; graph candidate provenance is attached only when canonical Action agrees with the ordinary policy proposal",
       "evidence_ids": [
         "EVID-SUBJECT-NN-WORLD-INTENT-OWNER-AUDIT",
@@ -749,10 +749,11 @@
         "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-AUDIT-ESTIMAND-REVIEW",
         "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-PREREGISTRATION",
         "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-RAW",
-        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-ASSESSMENT"
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-ASSESSMENT",
+        "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-TRANSFER-ATTRIBUTION"
       ],
-      "supports": "Fresh425 full standing+ecological structural supply is present and some input→trace causal reachability exists: 31 external-current endpoints,178 entity-reference-trace endpoints,10 with both, plus9 off-diagonal causal entries.",
-      "does_not_support": "No matching diagonal transfer was observed (0/32 sources,0/768 endpoints), and no matching structural coordinate endpoint exists. Coordinate alignment/retention is unresolved; natural use, fitness, Selection and V7 remain unqualified."
+      "supports": "Production full-profile frozen endpoints exhibit general latent input→trace causal transfer post hoc: 19/32 sources and29/768 endpoints over the full24D trace surface. Selected-chart directed paths exactly match observed causal entries.",
+      "does_not_support": "The preregistered literal diagonal mapping is not observed and remains formally negative, but literal trace coordinate identity has no production semantic authority. Fresh basis-invariant qualification, natural use, fitness, Selection and V7 remain open."
     },
     {
       "id": "CAP-SUBJECT-NN-PREMASK-RESOURCE-EXCHANGE-CONTROL",

@@ -1,0 +1,244 @@
+{
+  "assessor_rerun_authorized": false,
+  "canonical_sha256": "636e748b3c3188e1e526976861a1996cd44e68bcff2cb912a7aee9c4d262118b",
+  "classification": "FORMAL_DIAGONAL_NEGATIVE_IS_TRACE_CHART_BOUND_FULL_24D_CAUSAL_TRANSFER_POSTHOC_OBSERVED_BASIS_INVARIANT_ASSAY_PREFLIGHT_NEXT",
+  "decision": {
+    "V7_authorized": false,
+    "basis_invariant_assay_preflight_next": true,
+    "cross_field_address_linkage_engineering_authorized": false,
+    "diagonal_matching_is_chart_bound": true,
+    "formal_diagonal_negative_preserved": true,
+    "fresh_execution_authorized": false,
+    "general_functional_transfer_negative_supported": false,
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_INPUT_TRANSFER_ASSAY",
+    "selection_qualification": false
+  },
+  "evidence_class": "SOURCE_FIRST_FROZEN_TRACE_BASIS_ATTRIBUTION",
+  "formal_assessment": {
+    "assessment_canonical_sha256": "c8f67d8f4f01c352a3a34dc86f701febcca977f93abad773aa1f6f23e4f7a05d",
+    "assessment_file_sha256": "4da840c28638f6a5aeb901a58b5921fa605d1b19b09d1cd75b5ad6b81eb59b05",
+    "classification": "FUNCTIONAL_INPUT_TO_TRACE_TRANSFER_NOT_OBSERVED_IN_FULL_STANDING_ECOLOGICAL_FIXED_BUDGET",
+    "diagonal_nonzero_entries": 0,
+    "endpoint_support_count": 0,
+    "off_diagonal_nonzero_entries": 9,
+    "source_support_count": 0
+  },
+  "fresh_scientific_runs": 0,
+  "frozen425_rerun_authorized": false,
+  "full_24d_posthoc_diagnostic": {
+    "endpoint_count": 768,
+    "endpoint_support_count": 29,
+    "input_slot_endpoint_support": {
+      "1": 4,
+      "2": 6,
+      "3": 12,
+      "4": 7
+    },
+    "interpretation": "post-hoc frozen diagnostic, not preregistered formal primary",
+    "matrix_digest": "461753b13fac1e7257b46d7341bc90b46b8afca8207a0f9edcda52326f84bd2f",
+    "nonzero_causal_entries": 45,
+    "rank_distribution": {
+      "0": 739,
+      "1": 29
+    },
+    "source_count": 32,
+    "source_support_count": 19,
+    "trace_coordinate_endpoint_support": {
+      "1": 2,
+      "10": 1,
+      "11": 2,
+      "12": 1,
+      "13": 1,
+      "14": 2,
+      "15": 3,
+      "16": 2,
+      "17": 2,
+      "18": 1,
+      "19": 2,
+      "2": 3,
+      "20": 3,
+      "21": 1,
+      "22": 1,
+      "23": 4,
+      "3": 2,
+      "4": 2,
+      "5": 1,
+      "6": 3,
+      "7": 2,
+      "8": 4
+    }
+  },
+  "retention": {
+    "all_both_endpoint_slot_mismatches_preexist_ecological_continuation": true,
+    "both_endpoint_count": 10,
+    "both_endpoints_with_ecological_input_or_trace_edit": 0,
+    "ecological_mutation_totals": {
+      "edge_parameter_mutations": 11,
+      "edge_routing_mutations": 9,
+      "mutated_births": 14,
+      "node_input_address_mutations": 0,
+      "node_input_address_suppressed_by_presence": 5,
+      "node_input_address_unbound_noops": 3,
+      "node_input_mutations": 8,
+      "node_input_presence_mutations": 8,
+      "node_trace_mutations": 12
+    },
+    "standing_mutation_totals": {
+      "edge_parameter_mutations": 1150,
+      "edge_routing_mutations": 1152,
+      "mutated_births": 1725,
+      "node_input_address_mutations": 27,
+      "node_input_address_suppressed_by_presence": 718,
+      "node_input_address_unbound_noops": 385,
+      "node_input_mutations": 1130,
+      "node_input_presence_mutations": 1103,
+      "node_trace_mutations": 1120
+    }
+  },
+  "schema": "se-cognition-subject-vm-trace-basis-invariant-transfer-attribution-v1",
+  "selected_4_coordinate_chart": {
+    "causal_nonzero_matrix": [
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        1,
+        2,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "directed_path_matrix": [
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        1,
+        2,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "exact_global_permutation_zero_fraction": 0.041666666666666664,
+    "global_trace_slot_permutation_matching_endpoint_counts": [
+      0,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      6
+    ],
+    "identity_diagonal_pair_count": 0,
+    "identity_is_unique_zero_of_24": true,
+    "pair_endpoint_matrix": [
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        2,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "path_matrix_equals_causal_nonzero_matrix": true,
+    "same_node_matrix": [
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ]
+    ]
+  },
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "trace_semantics": {
+    "authority_doc": "docs/迭代/v0.447_generic_node_trace_projection_birth_evolvability工程实现.md",
+    "literal_entity_slot_to_equal_trace_coordinate_authority": false,
+    "production_owner": "continuous internal token / generic role-neutral node_trace_port projection",
+    "token_width": 24
+  }
+}
