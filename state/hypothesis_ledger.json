@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_FRESH_428XXX_CANDIDATE_TIME_DIAGNOSTIC_TARGET_FROZEN_RAW_NEXT",
+      "status": "ACTIVE_FRESH_428XXX_COACTIVATION_RAW_COMPLETE_ASSESSMENT_NEXT",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2799,12 +2799,12 @@
             "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-FRESH-INFORMATION-VALUE-REVIEW"
           ],
           "next_experiment_ids": [
-            "EXECUTE_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC"
+            "ASSESS_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC"
           ]
         }
       ],
       "next_experiment_ids": [
-        "EXECUTE_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC"
+        "ASSESS_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC"
       ],
       "note": "v0.517 mechanically qualifies expected replay config equality on the real formal config/checkpoint surface with wrong-horizon and model-drift fail-closed controls; 414xxx remains consumed and scientifically unassessed. Next is a new fresh replacement preregistration v2 with unchanged D_mix/dose/cost/horizon/gates; Selection/V7 HOLD."
     },
@@ -6191,7 +6191,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC"
+    "ASSESS_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC"
   ],
   "note": "414xxx is consumed by a single formal execution halt caused by frozen runner branch/common run.ticks comparison. No scientific assessment exists. Next is source-first runner repair; Selection/V7 HOLD."
 }

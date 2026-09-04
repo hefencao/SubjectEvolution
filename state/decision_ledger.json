@@ -6468,6 +6468,18 @@
         "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-PREREGISTRATION"
       ],
       "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-RAW-EXECUTION",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC",
+      "status": "ACCEPT_UNIQUE_RAW_COMPLETE_INDEPENDENT_ASSESSMENT_NEXT",
+      "source_doc": "docs/迭代/v0.598_generic_subject_vm_operation_token_candidate_time_coactivation_diagnostic_raw执行.md",
+      "decision": "Accept the unique fresh428 raw as mechanically complete without reading scientific direction:32/32 sources,8192 steps,0 partial/stderr, bounded aggregates only and32/32 record checksums exact. Do not rerun or interpret raw in this unit; proceed only to the frozen independent assessor.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-PREREGISTRATION",
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-RAW-EXECUTION"
+      ],
+      "next_p0": "ASSESS_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC"
     }
   ]
 }

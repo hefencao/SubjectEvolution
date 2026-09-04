@@ -19045,6 +19045,43 @@
         "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-FRESH-INFORMATION-VALUE-REVIEW"
       ],
       "claim_boundary": "Prospective preregistration only: no fresh428 world step or scientific result yet. No mechanism/rate/generation/binder change, capability threshold, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-RAW-EXECUTION",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC",
+      "evidence_class": "RAW_EXECUTION",
+      "status": "FRESH_428XXX_RAW_COMPLETE_32_OF_32_8192_STEPS_UNASSESSED",
+      "source_doc": "docs/迭代/v0.598_generic_subject_vm_operation_token_candidate_time_coactivation_diagnostic_raw执行.md",
+      "simulation_runs": 32,
+      "simulation_step_calls": 8192,
+      "formal": false,
+      "findings": {
+        "raw_canonical_sha256": "1449c35f49d6875e291d44a43d2a336b8f62818dcd5a8a8b9a6d642cf2db5d9a",
+        "raw_file_sha256": "42bb046a7b00f2f77bd6ab7e87cd7efcc7f9a8063f091cf5eead920ac67cb635",
+        "completed_sources": 32,
+        "world_steps": 8192,
+        "partial_sources": 0,
+        "nonempty_stderr_files": 0,
+        "record_canonical_sha_exact_count": 32,
+        "bounded_aggregate_only": true,
+        "aggregate_json_bytes_min": 1457,
+        "aggregate_json_bytes_max": 1511,
+        "full_node_tapes_persisted": false,
+        "stable_identity_lists_persisted": false,
+        "scientific_assessment_performed": false,
+        "stage_loss_classified": false,
+        "next_component": "ASSESS_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC"
+      },
+      "artifacts": [
+        "docs/迭代/v0.598_generic_subject_vm_operation_token_candidate_time_coactivation_diagnostic_raw执行.md",
+        "/home/unkloser/projects/SubjectEvolution-results/cognition_subject_vm_operation_token_candidate_time_coactivation_diagnostic_v1/raw.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-PREREGISTRATION"
+      ],
+      "claim_boundary": "Mechanical raw completeness only. Family/coexpression direction is intentionally unread until independent assessment; no mechanism/capability/Selection claim.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_subject_vm_operation_token_candidate_time_coactivation_diagnostic_v1",
+      "report_sha256": "42bb046a7b00f2f77bd6ab7e87cd7efcc7f9a8063f091cf5eead920ac67cb635"
     }
   ]
 }

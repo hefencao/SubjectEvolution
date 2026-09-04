@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC",
+  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC",
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC"
+    "ASSESS_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC"
   ],
   "experiments": [
     {
@@ -37019,12 +37019,12 @@
     {
       "id": "EXECUTE_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC",
       "type": "FORMAL_EXECUTION",
-      "status": "PENDING_FRESH_428XXX_SINGLE_USE_RAW_EXECUTION",
+      "status": "COMPLETE_RAW_32_OF_32_8192_WORLD_STEPS_ASSESSMENT_NEXT",
       "evidence_class": "RAW_EXECUTION",
       "new_mechanism": false,
       "purpose": "Execute the frozen fresh42832×256 ordinary-world candidate-time coactivation diagnostic exactly once, persisting only bounded per-source aggregates without scientific stage-loss assessment.",
       "parent_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC",
-      "source_doc": "docs/迭代/v0.597_generic_subject_vm_operation_token_candidate_time_coactivation_diagnostic预注册.md",
+      "source_doc": "docs/迭代/v0.598_generic_subject_vm_operation_token_candidate_time_coactivation_diagnostic_raw执行.md",
       "stop_conditions": [
         "Only after v0.597 preregistration is canonical on main.",
         "Verify target/source identity exact and result/log roots absent immediately before launch.",
@@ -37040,19 +37040,68 @@
         ],
         "source_count": 32,
         "world_steps_per_source": 256,
-        "maximum_world_steps": 8192,
+        "world_steps_observed": 8192,
         "preferred_max_workers": 16,
+        "requested_max_workers": 16,
+        "resolved_max_workers": 16,
         "target_canonical_sha256": "e6e7cf2a20a8f80d803091abe0c79919c3e5a66b04fd00525add298574edc114",
-        "target_file_sha256": "f84417edb255d0e40fb606337f1b3b2ddb983a36bcc4daf1545402b824e14a77",
+        "completed_source_count": 32,
+        "partial_source_count": 0,
+        "nonempty_stderr_files": 0,
+        "record_canonical_sha_exact_count": 32,
+        "raw_canonical_sha256": "1449c35f49d6875e291d44a43d2a336b8f62818dcd5a8a8b9a6d642cf2db5d9a",
+        "raw_file_sha256": "42bb046a7b00f2f77bd6ab7e87cd7efcc7f9a8063f091cf5eead920ac67cb635",
+        "full_node_tape_source_count": 0,
+        "stable_identity_list_source_count": 0,
+        "aggregate_json_bytes_min": 1457,
+        "aggregate_json_bytes_max": 1511,
         "scientific_assessment_performed": false,
+        "stage_loss_classified": false,
+        "automatic_resume_rerun_overwrite": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-PREREGISTRATION"
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-PREREGISTRATION",
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-RAW-EXECUTION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending unique fresh428 raw execution after canonical preregistration.",
+      "result_summary": "Unique fresh428 raw complete:32/32 sources and8192/8192 ordinary-world steps, bounded per-source aggregates only,0 partial/stderr,32/32 record checksums exact. Scientific stage-loss direction remains unread and assessment is absent.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "ASSESS_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC"
+      ]
+    },
+    {
+      "id": "ASSESS_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC",
+      "type": "FORMAL_ASSESSMENT",
+      "status": "PENDING_SINGLE_USE_INDEPENDENT_SOURCE_SUPPORT_ASSESSMENT",
+      "evidence_class": "FORMAL_ASSESSMENT",
+      "new_mechanism": false,
+      "purpose": "Independently assess the frozen fresh428 bounded raw once, computing preregistered Action/family source-support stage losses and same-activation coexpression diagnostics.",
+      "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC",
+      "source_doc": "docs/迭代/v0.598_generic_subject_vm_operation_token_candidate_time_coactivation_diagnostic_raw执行.md",
+      "stop_conditions": [
+        "Only after v0.598 raw closeout is canonical on main.",
+        "Verify target/raw canonical identity,32 seed checksums and assessment absence immediately before the single-use assessor call.",
+        "Use only preregistered source-support chains and coexpression rules; no new metric/threshold.",
+        "Do not rerun raw, replace sources, extend window or change mechanism. Selection/V7 HOLD."
+      ],
+      "protocol": {
+        "single_use": true,
+        "source_count": 32,
+        "world_steps": 8192,
+        "raw_canonical_sha256": "1449c35f49d6875e291d44a43d2a336b8f62818dcd5a8a8b9a6d642cf2db5d9a",
+        "raw_file_sha256": "42bb046a7b00f2f77bd6ab7e87cd7efcc7f9a8063f091cf5eead920ac67cb635",
+        "assessment_invocations": 0,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-RAW-EXECUTION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending independent assessment; raw scientific direction remains unassessed.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
