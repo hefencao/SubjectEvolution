@@ -5,49 +5,39 @@
 
 ## 1. 当前主任务
 
-active experiment：`PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC`，状态为 **immutable fresh421 recording-only upstream target frozen / raw execution next**。
+active experiment：`EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC`，状态为 **fresh421 raw complete 32/32 / assessment not run**。
 
-v0.539 在任何421 scientific execution前完成 prospective freshness audit，首个 clean family=`421101..421132`。target canonical=`30f8ec2f…1924e`，file SHA=`ad48567e…3c857`，66个 source identities；future result/log roots在freeze时均不存在。
+v0.540 single-use formal 已机械完成：`421101..421132` 全部final，0 partial，32,768/32,768 world steps，32 stdout + 32 stderr、0 nonempty stderr。target canonical=`30f8ec2f…1924e`，file SHA=`ad48567e…3c857`。
 
-## 2. frozen upstream diagnostic contract
+execution SHA=`c6389769…1fc3a`；raw-record identity digest=`04476ac3…d7acd`。32份 record 的 seed/target/world=1024/canonical checksum exact；assessment/artifact manifest仍 absent。
 
-每source复用 fresh420 的 production config 与同一 frozen bearing-expression cut，固定运行 **1024 steps**；v0.538 post-step recorder只读 current-tick runtime surface，不patch/rank/select/write-back。
+## 2. raw scientific boundary
 
-主 source-balanced funnel：`all_sources → operation_emitted → candidate_emitted_any → move_social_candidate → move_social_target_bound_candidate → ordinary_move_social_match → candidate_route_target_bound → requested`。dominant transition=相邻 source-with-any-hit count 最大下降，并列取更早transition；这是diagnostic，不是capability PASS gate。
+raw unit未读取或解释任何 upstream funnel 数值：operation、candidate、MOVE_SOCIAL、target-bound、same-row ordinary Action match、candidate-route、requested、first-hit与fail-closed accounting均保持 scientifically unread。
 
-secondary只报告row totals、first-hit与existing candidate-route fail-closed accounting，不能重选source或重定义primary。每source还强制 upstream requested rows exact 等于 frozen bearing-cut requested rows。
+因此当前没有“candidate生成不足”“target binding不足”或“exact-match是主瓶颈”等新结论。421xxx 已永久消费，不允许 rerun/resume/overwrite/replacement/window extension。
 
-每source exact 1024 steps，panel总预算 exact=`32,768`。
+## 3. 下一唯一 P0
 
-## 3. prereg validation boundary
+`ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC`。
 
-freshness audit：Git path/content与bounded external scope均0 collision；seed selection期间 Simulation/supply/outcome reads=`0`。非fresh mechanical seed=`5390001` 已走真实 config/graph/same-cut/recorder 2 steps并通过 requested alignment；其机械 `48→17→3→0` 不属于 scientific evidence。
+independent assessor只消费当前 frozen raw root，single-use调用一次；primary只能按v0.539预注册的 source-with-any-hit largest-adjacent-loss + earliest-tie规则分类，row/first-hit/accounting只能secondary。assessment另立commit。
 
-target freeze后 contract=`5/5 PASS`。没有 shared runtime/config change，没有 contact-effect requalification，没有 policy/exact-match/target/locality/movement/reproduction repair。
+## 4. frozen science boundary
 
-## 4. 下一唯一 P0
+v0.536 source funnel `32→7 requested→5 current→5 valid→5 applied→5 changed` 与 v0.531 `D_contact256` negative保持冻结。raw completeness不重写这些结果，也不授权 policy/exact-match/target/locality/movement/reproduction repair、mate selector、Selection或V7。
 
-`EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC`。
+## 5. 类型化任务进度树
 
-raw panel只能 single-use运行一次，使用 frozen `421101..421132`、1024 steps/source与固定roots；推荐 `--max-workers 16`。任何 child/runtime/identity/partial/requested-alignment failure立即 HALT，不自动 rerun/resume/overwrite。raw unit不得调用 assessor 或读取/解释 dominant upstream loss。
-
-## 5. frozen science boundary
-
-v0.536 formal 仍为 source=`32→7 requested→5 current→5 valid→5 applied→5 changed`，row=`2112→125→125→125→125`；v0.531 `D_contact256` negative保持冻结。fresh421只分解 request formation 上游，不重新评价 contact/reproduction/fitness。
-
-不授权 policy bias/exploration、exact-match放宽、target oracle、locality/movement/reproduction参数 rescue、hidden structural/mate selector。Selection/V7继续HOLD。
-
-## 6. 类型化任务进度树
-
-- **[MAIN-EXP] complete**：v0.537 source-first attribution；v0.538 upstream recorder preflight；v0.539 fresh421 prereg/target freeze。
-- **[MAIN-EXP] next**：single-use 421xxx raw recording-only execution；assessment后续独立unit。
+- **[MAIN-EXP] complete**：v0.538 upstream recorder preflight；v0.539 fresh421 prereg；v0.540 fresh421 raw execution。
+- **[MAIN-EXP] next**：single-use independent 421 assessment。
 - **[ENGINEERING] no shared change**；**[DOC-GOV] active**：G016持续生效。
 - **[EVOLVE-SUBJECT] no new implementation**；**[EVOLVE-ENV] none active**；**[BRANCH-EXP] none active**；**[PARAM-EXP] none active**；Selection/V7 HOLD。
 
-## 7. 行数治理与稳定回归锚点
+## 6. 行数治理与稳定回归锚点
 
 中央 `scripts/line_budget_policy.json` + G016 + `.agents/skills/subjectevolution-size-governance/SKILL.md` 持续生效；历史稳定索引 `SG-11G4` 与 commit `12b18282` 仅作文档治理回归锚点。
 
-## 8. Git 收口
+## 7. Git 收口
 
-本单元固定标题：`[MAIN-EXP] cognition: preregister entity-targeted movement request formation funnel diagnostic`。验证后只允许 `ff-only` 推进 canonical `main`；421 raw execution必须另开独立unit。
+本单元固定标题：`[MAIN-EXP] cognition: record entity-targeted movement request formation funnel raw execution`。验证后只允许 `ff-only` 推进 canonical `main`；assessment必须是下一独立unit。

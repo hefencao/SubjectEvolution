@@ -5772,6 +5772,18 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-PREREGISTRATION"
       ],
       "next_p0": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC"
+    },
+    {
+      "id": "DEC-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RAW-EXECUTION",
+      "experiment_id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC",
+      "status": "ACCEPT_COMPLETE_RAW_EXECUTION_INDEPENDENT_ASSESSMENT_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.540_current-observed_entity_targeted_move_social_request_formation_funnel_diagnostic_raw_execution.md",
+      "decision": "Accept the single-use 421xxx recording-only raw execution as mechanically complete without scientific funnel interpretation: 32/32 final, zero partials, exact 32,768/32,768 world steps, exact frozen target/record checksums, zero nonempty stderr and runner assessment=false. Do not rerun, resume, replace or alter the frozen contract. Route only to the frozen independent assessor; Selection/V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-PREREGISTRATION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RAW-EXECUTION"
+      ],
+      "next_p0": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC"
     }
   ]
 }

@@ -16353,6 +16353,57 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RECORDER-PREFLIGHT"
       ],
       "claim_boundary": "Prospective preregistration only. It freezes a fresh 32-source, fixed-1024-step recording-only upstream request-formation funnel diagnostic before execution. Mechanical 5380001/5390001 observations are not scientific evidence. It cannot alter candidate/policy/target semantics, requalify prior contact effects or authorize Selection/V7."
+    },
+    {
+      "id": "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RAW-EXECUTION",
+      "experiment_id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC",
+      "evidence_class": "FORMAL_RAW_EXECUTION",
+      "status": "COMPLETE_RAW_32_OF_32_ASSESSMENT_NOT_RUN",
+      "source_doc": "docs/迭代/v0.540_current-observed_entity_targeted_move_social_request_formation_funnel_diagnostic_raw_execution.md",
+      "simulation_runs": 32,
+      "simulation_step_calls": 32768,
+      "formal": true,
+      "findings": {
+        "target_canonical_sha256": "30f8ec2f78db7e0e9d48e782815b156fec770f7f73b892609310e6dfbed1924e",
+        "target_file_sha256": "ad48567e2b6a4562d27ef7b0b716c7fc4c2cd9865467083acf360c49ce33c857",
+        "target_source_identity_count": 66,
+        "source_count": 32,
+        "completed_source_count": 32,
+        "partial_source_count": 0,
+        "requested_max_workers": 16,
+        "resolved_max_workers": 16,
+        "total_world_steps": 32768,
+        "maximum_total_world_steps": 32768,
+        "budget_respected": true,
+        "world_steps_min_per_source": 1024,
+        "world_steps_max_per_source": 1024,
+        "execution_file_sha256": "c63897697abf51d4fdfcb9e3433f286857a84d2763330eb061b5b1699421fc3a",
+        "raw_record_identity_manifest_sha256": "04476ac3774e3e1e55be7a6b160dc10f26c40c84ce0ebec4af4d1d7b60dd7acd",
+        "all_record_target_and_canonical_checksums_valid": true,
+        "stdout_log_count": 32,
+        "stderr_log_count": 32,
+        "nonempty_stderr_log_count": 0,
+        "scientific_assessment_performed": false,
+        "assessment_json_absent": true,
+        "artifact_manifest_absent": true,
+        "automatic_rerun_resume_overwrite": false,
+        "scientific_funnel_read_for_execution_decision": false,
+        "formal_panel_invocation_count": 1,
+        "contact_effect_requalification": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC"
+      },
+      "artifacts": [
+        "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_request_formation_funnel_diagnostic_v1/execution.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-PREREGISTRATION"
+      ],
+      "claim_boundary": "Mechanical formal execution evidence only. It establishes 32/32 completeness, immutable identity and exact budget compliance but deliberately does not report or interpret any upstream stage support, row totals, first-hit or route accounting. Independent assessment remains separate; prior contact result and Selection/V7 remain unchanged.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_request_formation_funnel_diagnostic_v1",
+      "execution_file_sha256": "c63897697abf51d4fdfcb9e3433f286857a84d2763330eb061b5b1699421fc3a",
+      "raw_record_identity_manifest_sha256": "04476ac3774e3e1e55be7a6b160dc10f26c40c84ce0ebec4af4d1d7b60dd7acd"
     }
   ]
 }
