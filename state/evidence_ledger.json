@@ -18386,6 +18386,54 @@
       "claim_boundary": "Raw completeness/identity only; no structural coordinate or functional direction was assessed.",
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_subject_vm_standing_ecological_input_trace_causal_transfer_v1",
       "report_sha256": "bfc1a4c74c3b2bcabb07bbc58574be72a39c71e56618a414ecb3a6cc5133434e"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-ASSESSMENT",
+      "experiment_id": "ASSESS_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+      "evidence_class": "FORMAL_ASSESSMENT",
+      "status": "FUNCTIONAL_MATCHING_TRANSFER_NOT_OBSERVED_CROSS_ADDRESS_TRANSFER_PRESENT",
+      "source_doc": "docs/迭代/v0.581_generic_subject_vm_standing_ecological_input_to_trace_causal_transfer正式评估.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": true,
+      "findings": {
+        "classification": "FUNCTIONAL_INPUT_TO_TRACE_TRANSFER_NOT_OBSERVED_IN_FULL_STANDING_ECOLOGICAL_FIXED_BUDGET",
+        "source_support_count": 0,
+        "source_count": 32,
+        "endpoint_support_count": 0,
+        "endpoint_count": 768,
+        "diagonal_nonzero_entries": 0,
+        "off_diagonal_nonzero_entries": 9,
+        "max_diagonal_effect": 0.0,
+        "max_off_diagonal_effect": 0.1116560697555542,
+        "structural_supply_endpoint_totals": {
+          "both_endpoint_count": 10,
+          "entity_reference_trace_endpoint_count": 178,
+          "external_current_input_endpoint_count": 31,
+          "matching_coordinate_endpoint_count": 0
+        },
+        "structural_supply_source_support": {
+          "both_endpoint_count": 7,
+          "entity_reference_trace_endpoint_count": 32,
+          "external_current_input_endpoint_count": 20,
+          "matching_coordinate_endpoint_count": 0
+        },
+        "assessment_canonical_sha256": "c8f67d8f4f01c352a3a34dc86f701febcca977f93abad773aa1f6f23e4f7a05d",
+        "assessment_file_sha256": "4da840c28638f6a5aeb901a58b5921fa605d1b19b09d1cd75b5ad6b81eb59b05",
+        "matrix_digest": "db745c874bfbed3f15a6975bcb1b84749b796bb1ed6f4a9646773ac5c60849ee",
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_COORDINATE_ALIGNMENT_ATTRIBUTION_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.581_generic_subject_vm_standing_ecological_input_to_trace_causal_transfer正式评估.md",
+        "docs/results/SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TRACE_CAUSAL_TRANSFER.md",
+        "/home/unkloser/projects/SubjectEvolution-results/cognition_subject_vm_standing_ecological_input_trace_causal_transfer_v1/assessment.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-RAW"
+      ],
+      "claim_boundary": "Fresh full standing+ecological fixed-budget zero-state structural functional-potential assessment only. Matching transfer is not observed, while cross-address transfer exists; this does not establish natural use, fitness, Selection or V7 and does not authorize slot-targeted mutation.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_subject_vm_standing_ecological_input_trace_causal_transfer_v1",
+      "report_sha256": "4da840c28638f6a5aeb901a58b5921fa605d1b19b09d1cd75b5ad6b81eb59b05"
     }
   ]
 }

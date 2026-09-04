@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+  "active_experiment_id": "ASSESS_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
   "next_experiment_ids": [
-    "ASSESS_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
+    "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_COORDINATE_ALIGNMENT_ATTRIBUTION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -36130,12 +36130,12 @@
     {
       "id": "ASSESS_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
       "type": "FORMAL_ASSESSMENT",
-      "status": "PENDING_SINGLE_USE_INDEPENDENT_FULL_PROFILE_FUNCTIONAL_REPLAY_ASSESSMENT",
+      "status": "COMPLETE_FUNCTIONAL_MATCHING_TRANSFER_NOT_OBSERVED_CROSS_ADDRESS_TRANSFER_PRESENT_ALIGNMENT_ATTRIBUTION_NEXT",
       "evidence_class": "FORMAL_ASSESSMENT",
       "new_mechanism": false,
       "purpose": "Independently replay all frozen fresh425 full-profile endpoint structures under the preregistered zero-state8-tick4x4 assay and classify source support with structural supply sidecars.",
       "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
-      "source_doc": "docs/迭代/v0.580_generic_subject_vm_standing_ecological_input_to_trace_causal_transfer_raw执行.md",
+      "source_doc": "docs/迭代/v0.581_generic_subject_vm_standing_ecological_input_to_trace_causal_transfer正式评估.md",
       "stop_conditions": [
         "Invoke frozen assessor exactly once after raw closeout is canonical.",
         "Verify target/raw/snapshot identities before replay.",
@@ -36159,13 +36159,64 @@
         "simulation_runs": 0,
         "simulation_step_calls": 0,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "assessment_canonical_sha256": "c8f67d8f4f01c352a3a34dc86f701febcca977f93abad773aa1f6f23e4f7a05d",
+        "assessment_file_sha256": "4da840c28638f6a5aeb901a58b5921fa605d1b19b09d1cd75b5ad6b81eb59b05",
+        "matrix_digest": "db745c874bfbed3f15a6975bcb1b84749b796bb1ed6f4a9646773ac5c60849ee",
+        "source_support_count": 0,
+        "endpoint_support_count": 0,
+        "diagonal_nonzero_entries": 0,
+        "off_diagonal_nonzero_entries": 9,
+        "max_diagonal_effect": 0.0,
+        "max_off_diagonal_effect": 0.1116560697555542,
+        "external_current_input_endpoint_count": 31,
+        "entity_reference_trace_endpoint_count": 178,
+        "both_endpoint_count": 10,
+        "matching_coordinate_endpoint_count": 0
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-RAW",
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-ASSESSMENT"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Fresh425 full standing+ecological assessment: 0/32 source and 0/768 endpoint matching diagonal support; structural supply exists (31 external-current endpoints,178 entity-reference-trace endpoints,10 both) and 9 off-diagonal causal entries show nonzero cross-address reachability. Alignment attribution next.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_COORDINATE_ALIGNMENT_ATTRIBUTION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_COORDINATE_ALIGNMENT_ATTRIBUTION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIMULATION_FROZEN_FULL_PROFILE_COORDINATE_ALIGNMENT_ATTRIBUTION",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Attribute the fresh425 matching-diagonal zero on frozen full-profile endpoint structures by auditing input-slot/trace-slot pairing, co-location/path reachability, standing-to-ecological retention/overwrite and off-diagonal causal transfer before any new experiment or mechanism.",
+      "parent_experiment_id": "ASSESS_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+      "source_doc": "docs/迭代/v0.581_generic_subject_vm_standing_ecological_input_to_trace_causal_transfer正式评估.md",
+      "stop_conditions": [
+        "Zero-Simulation/read-only fresh425 frozen snapshots and assessment only.",
+        "Do not rerun raw or assessor and do not select another fresh family.",
+        "Audit role-neutral coordinate pairing and retention before proposing any sampler/linkage mechanism.",
+        "Off-diagonal causal transfer is evidence of reachability, not matching success.",
+        "No slot-specific weighting, pool widening, rate tuning, Selection or V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "frozen425_rerun_authorized": false,
+        "assessor_rerun_authorized": false,
+        "task_specific_tuning": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-RAW"
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-ASSESSMENT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending unique independent full-profile functional replay assessment.",
+      "result_summary": "Pending frozen-snapshot attribution of coordinate alignment/retention behind the full-profile matching-transfer zero.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

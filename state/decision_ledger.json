@@ -6264,6 +6264,18 @@
         "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-RAW"
       ],
       "next_p0": "ASSESS_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-ASSESSMENT",
+      "experiment_id": "ASSESS_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+      "status": "ACCEPT_FULL_PROFILE_MATCHING_ZERO_ATTRIBUTE_COORDINATE_ALIGNMENT_NEXT",
+      "source_doc": "docs/迭代/v0.581_generic_subject_vm_standing_ecological_input_to_trace_causal_transfer正式评估.md",
+      "decision": "Accept the preregistered fresh425 full-profile matching-transfer zero without widening. Because required coordinate families and off-diagonal causal transfer now exist, next attribute role-neutral input/trace coordinate alignment and retention on frozen snapshots before any new mechanism or fresh execution.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-RAW",
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-ASSESSMENT"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_COORDINATE_ALIGNMENT_ATTRIBUTION_SOURCE_FIRST"
     }
   ]
 }

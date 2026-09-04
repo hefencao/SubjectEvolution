@@ -2286,14 +2286,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_FULL_PROFILE_RAW_COMPLETE_ASSESSMENT_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_FULL_PROFILE_SUPPLY_AND_CROSS_ADDRESS_TRANSFER_PRESENT_MATCHING_ALIGNMENT_ATTRIBUTION_NEXT_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "FULL_STANDING_ECOLOGICAL_SUPPLY_SCIENCE_NOT_YET_RUN_PIPELINE_MECHANICS_QUALIFIED",
-          "statement": "Ecological-only realistic supply lacks required coordinates, but outcome-free standing-entry authority exists. Current factorized input-coordinate prevalence must be established only after combined standing+ecological mechanics are preflighted.",
+          "status": "FULL_PROFILE_REQUIRED_COORDINATE_FAMILIES_PRESENT_MATCHING_ALIGNMENT_ZERO",
+          "statement": "Standing+ecological full profile now supplies external-current inputs and entity-reference traces broadly, so gross exposure absence is no longer the primary explanation; matching slot alignment remains zero.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2363,17 +2363,18 @@
             "EVID-SUBJECT-NN-INPUT-BINDING-PRODUCTION-PROFILE-PREFLIGHT",
             "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-FUNCTIONAL-ZERO-ATTRIBUTION",
             "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-COMPOSITION-REVIEW",
-            "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-PIPELINE-PREFLIGHT"
+            "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-PIPELINE-PREFLIGHT",
+            "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-ASSESSMENT"
           ],
           "next_experiment_ids": [
-            "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_SOURCE_HEALTH_ESTIMAND_BUDGET"
+            "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_COORDINATE_ALIGNMENT_ATTRIBUTION_SOURCE_FIRST"
           ]
         },
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_OWNERS_PIPELINE_MECHANICALLY_COMPLETE_NEW_OWNER_NOT_SUPPORTED",
-          "statement": "No new owner is indicated: standing/ecological topology owners, NGLK, trace mutation and operations mechanics already exist and are independently qualified.",
+          "status": "EXISTING_OWNER_AND_GRAPH_REACHABILITY_SUPPORTED_NEW_OWNER_NOT_INDICATED",
+          "statement": "Existing standing/ecological topology owners, NGLK and functional graph propagation produce structural supply and off-diagonal causal transfer; current evidence does not support adding a new semantic owner.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2514,10 +2515,11 @@
             "EVID-SUBJECT-NN-INPUT-BINDING-PRODUCTION-PROFILE-PREFLIGHT",
             "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-FUNCTIONAL-ZERO-ATTRIBUTION",
             "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-COMPOSITION-REVIEW",
-            "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-PIPELINE-PREFLIGHT"
+            "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-PIPELINE-PREFLIGHT",
+            "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-ASSESSMENT"
           ],
           "next_experiment_ids": [
-            "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_SOURCE_HEALTH_ESTIMAND_BUDGET"
+            "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_COORDINATE_ALIGNMENT_ATTRIBUTION_SOURCE_FIRST"
           ]
         },
         {
@@ -2700,8 +2702,8 @@
         {
           "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "FRESH_SOURCE_BALANCED_FUNCTIONAL_ESTIMAND_REVIEW_NEXT",
-          "statement": "Ecological-only zero is identified at coordinate supply; full standing+ecological functional potential is not yet identifiable because the current operations sampler has not been composed across the full pipeline.",
+          "status": "MATCHING_TRANSFER_ZERO_LOCALIZED_TO_COORDINATE_ALIGNMENT_RETENTION_ATTRIBUTION_NEXT",
+          "statement": "Full-profile functional replay is identifiable: generic supply and cross-address reachability are present, but matching diagonal transfer and matching structural coordinate pairing are absent. Frozen alignment/retention attribution is next.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2763,15 +2765,16 @@
             "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-PRODUCTION-ACTIVATION-REVIEW",
             "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-FUNCTIONAL-ZERO-ATTRIBUTION",
             "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-COMPOSITION-REVIEW",
-            "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-PIPELINE-PREFLIGHT"
+            "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-PIPELINE-PREFLIGHT",
+            "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-ASSESSMENT"
           ],
           "next_experiment_ids": [
-            "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_MECHANISM_ADMISSION"
+            "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_COORDINATE_ALIGNMENT_ATTRIBUTION_SOURCE_FIRST"
           ]
         }
       ],
       "next_experiment_ids": [
-        "ASSESS_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
+        "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_COORDINATE_ALIGNMENT_ATTRIBUTION_SOURCE_FIRST"
       ],
       "note": "v0.517 mechanically qualifies expected replay config equality on the real formal config/checkpoint surface with wrong-horizon and model-drift fail-closed controls; 414xxx remains consumed and scientifically unassessed. Next is a new fresh replacement preregistration v2 with unchanged D_mix/dose/cost/horizon/gates; Selection/V7 HOLD."
     },
