@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_COEXPRESSION_ATTRIBUTION_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_DECOMPOSITION_OBSERVER",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_DECOMPOSITION_OBSERVER"
+    "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_DECOMPOSITION_FRESH_INFORMATION_VALUE_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -37201,12 +37201,12 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_DECOMPOSITION_OBSERVER",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_BOUNDED_SIGN_DECOMPOSITION_OBSERVER_PREFLIGHT",
+      "status": "COMPLETE_BOUNDED_COMPONENT_SIGN_OBSERVER_MECHANICALLY_QUALIFIED_INFORMATION_VALUE_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically qualify a bounded study-local observer that decomposes candidate-time trace-token product sign into node-value, trace-gate and execution-input/incoming components without persisting full tapes or changing world state.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_COEXPRESSION_ATTRIBUTION_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.600_generic_subject_vm_operation_token_candidate_time_sign_coexpression_attribution_source-first审查.md",
+      "source_doc": "docs/迭代/v0.601_generic_subject_vm_operation_token_candidate_time_sign_decomposition_observer机械预检.md",
       "stop_conditions": [
         "Nonfresh mechanical only; no fresh identity/scientific execution.",
         "Reuse existing contribution_trace_rows and original activation exactly once; no graph re-execution/shared runtime change.",
@@ -37215,17 +37215,64 @@
         "Paired observer-on/off world state exact. Selection/V7 HOLD."
       ],
       "protocol": {
-        "simulation_runs": 0,
+        "mechanical_seed": 6010001,
+        "mechanical_simulation_instances": 3,
+        "mechanical_world_step_calls": 4,
+        "observer_activation_calls": 6,
+        "observer_rows": 144,
+        "payload_json_bytes": [
+          1930,
+          1946
+        ],
+        "full_node_tapes_persisted": false,
+        "node_identity_lists_persisted": false,
+        "paired_world_state_exact": true,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false,
+        "preflight_canonical_sha256": "6baecd4d8afc8e716374a9240f7ab0827de9dd718637162e82e6893f407ff81c",
+        "preflight_file_sha256": "3bdc44cc50281e2ef6947a3555174c10db20a0df203bc978c6140858bfa00d39",
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-SIGN-COEXPRESSION-ATTRIBUTION"
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-SIGN-COEXPRESSION-ATTRIBUTION",
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-SIGN-DECOMPOSITION-OBSERVER-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending nonfresh bounded sign-decomposition observer preflight.",
+      "result_summary": "Study-local bounded observer mechanically separates node-value, trace-gate, product and activation-component signs across all token families; synthetic component cases are exact and paired world state is unchanged.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_DECOMPOSITION_FRESH_INFORMATION_VALUE_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_DECOMPOSITION_FRESH_INFORMATION_VALUE_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_COMPONENT_SIGN_FRESH_INFORMATION_VALUE_AND_MINIMUM_BUDGET_REVIEW",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Decide whether a new fresh component-sign diagnostic would change the next generic mechanism decision and, if so, freeze the minimum informative source/horizon budget before selecting identity.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_DECOMPOSITION_OBSERVER",
+      "source_doc": "docs/迭代/v0.601_generic_subject_vm_operation_token_candidate_time_sign_decomposition_observer机械预检.md",
+      "stop_conditions": [
+        "Zero-Simulation/source-first only; no fresh identity selection.",
+        "Compare plausible budgets against fresh428 observed source/row heterogeneity and the component-owner decision branches, not run-until-positive.",
+        "If all outcomes imply the same next action, skip fresh diagnostic.",
+        "No trace sampler/rate/generation/selector/binder changes. Selection/V7 HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "future_fresh_family_selected": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-SIGN-DECOMPOSITION-OBSERVER-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending fresh information-value/minimum-budget review.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
