@@ -17413,6 +17413,67 @@
         "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation source/mechanism admission only. It authorizes default-off shared engineering of a canonical factorized descriptor plus sibling-symmetric tree-local global proposal and independent disable contract. It does not select production q, authorize local retarget or factorized genotype storage, qualify natural supply/world benefit, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-ENGINEERING",
+      "experiment_id": "ENGINEER_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER_DEFAULT_OFF",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "status": "SUPPORTED_DEFAULT_OFF_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_FULL_VALIDATED",
+      "source_doc": "docs/迭代/v0.556_generic_subject_vm_schema_factorized_input_address_sampler工程实现.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "baseline_commit": "4d430a49",
+        "baseline_engineering_version": "0.281.0",
+        "engineering_version": "0.282.0",
+        "shared_runtime_change": true,
+        "config_change": true,
+        "descriptor_flat_bijection_count": 462,
+        "legacy_flat_default": true,
+        "legacy_random_streams_exact": [
+          90,
+          91,
+          92,
+          93
+        ],
+        "factorized_proposal_stream_base": 700,
+        "runtime_storage_checkpoint_flat_abi_unchanged": true,
+        "production_disable_probability_selected": false,
+        "focused_tests_passed": 75,
+        "line_budget_passed": true,
+        "full_required": true,
+        "full_validation_status": "COMPLETE_PASSED",
+        "full_validation_report": "/home/unkloser/projects/SubjectEvolution-results/validation/v0.556_schema_factorized_input_address_sampler_full.json",
+        "full_validation_report_sha256": "846bbe9cb34b5edfb2db186ced210f80cbf886342c5ca4f49bef17693c7d3cf2",
+        "full_validation_source_tree_sha256": "15324ef6c6ad524aa95ebd65a690efadba3e049b49aabd6ffffe6bed5ceca550",
+        "full_validation_core_test_files": 292,
+        "full_validation_batches": 63,
+        "full_validation_shards": 5,
+        "full_validation_nonzero_batches": 0,
+        "full_validation_timeouts": 0,
+        "full_validation_complete": true,
+        "full_validation_passed": true,
+        "engineering_acceptance": true,
+        "scientific_activation_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_PRODUCTION_ACTIVATION_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.556_generic_subject_vm_schema_factorized_input_address_sampler工程实现.md",
+        "src/se/subject_vm/input_address_mutation.py",
+        "src/se/subject_vm/config.py",
+        "src/se/subject_vm/lifecycle.py",
+        "tests/test_subject_vm_schema_factorized_input_address_mutation.py",
+        "/home/unkloser/projects/SubjectEvolution-results/validation/v0.556_schema_factorized_input_address_sampler_full.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-MECHANISM-ADMISSION"
+      ],
+      "claim_boundary": "Engineering evidence only. It establishes default-off shared implementation safety and compatibility under mandatory FULL. It does not select production pruning q, establish natural address supply, movement/contact/fitness benefit, Selection or V7.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/validation",
+      "report_sha256": "846bbe9cb34b5edfb2db186ced210f80cbf886342c5ca4f49bef17693c7d3cf2"
     }
   ]
 }

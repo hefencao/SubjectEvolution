@@ -2286,14 +2286,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_SCHEMA_FACTORIZED_INPUT_ADDRESS_PROPOSAL_MECHANISM_ADMITTED_DEFAULT_OFF_ENGINEERING_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_SCHEMA_FACTORIZED_INPUT_ADDRESS_ENGINEERING_ACCEPTED_ACTIVATION_AUTHORITY_REVIEW_NEXT_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "SUPPORTED_GENERAL_WIDTH_COUPLING_REPAIR_MECHANISM_ADMITTED_ENGINEERING_PENDING",
-          "statement": "The flat-width exposure coupling has an admitted generic repair principle: canonical schema factorization with sibling-symmetric local mass ownership. This removes unrelated-subtree dilution without task weights; production implementation and activation remain pending.",
+          "status": "SUPPORTED_GENERIC_WIDTH_COUPLING_REPAIR_ENGINEERING_ACCEPTED_ACTIVATION_AUTHORITY_OPEN",
+          "statement": "The generic schema-factorized input-address proposal is accepted default-off after full shared regression. Remaining exposure uncertainty is now production activation/pruning authority and natural supply, not implementation safety.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2352,17 +2352,18 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-FOUNDER-TOPOLOGY-REVIEW",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-UNIFIED-TOPOLOGY-GENESIS-PREFLIGHT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-ECOLOGICAL-TOPOLOGY-SUPPLY-BUDGET-REVIEW",
-            "EVID-SUBJECT-NN-GENERIC-INPUT-ADDRESS-SEARCH-GEOMETRY-REVIEW"
+            "EVID-SUBJECT-NN-GENERIC-INPUT-ADDRESS-SEARCH-GEOMETRY-REVIEW",
+            "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-ENGINEERING"
           ],
           "next_experiment_ids": [
-            "ENGINEER_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER_DEFAULT_OFF"
+            "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_PRODUCTION_ACTIVATION_SOURCE_FIRST"
           ]
         },
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "GENERIC_PROPOSAL_OWNER_MECHANISM_ADMITTED_NO_SEMANTIC_OWNER_REQUIRED",
-          "statement": "No MOVE_SOCIAL/currentness semantic owner is needed. The missing scalable proposal geometry is admitted as a generic input-address mutation owner derived solely from configured ABI structure, with flat runtime compatibility.",
+          "status": "GENERIC_PROPOSAL_OWNER_SUPPORTED_DEFAULT_OFF_FULL_VALIDATED_ACTIVATION_AUTHORITY_OPEN",
+          "statement": "The generic proposal owner exists and is FULL-validated without semantic weighting or genotype expansion. A task-neutral production activation/pruning parameter authority remains to be established before use.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2492,10 +2493,11 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-FOUNDER-TOPOLOGY-REVIEW",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-UNIFIED-TOPOLOGY-GENESIS-PREFLIGHT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-ECOLOGICAL-TOPOLOGY-SUPPLY-BUDGET-REVIEW",
-            "EVID-SUBJECT-NN-GENERIC-INPUT-ADDRESS-SEARCH-GEOMETRY-REVIEW"
+            "EVID-SUBJECT-NN-GENERIC-INPUT-ADDRESS-SEARCH-GEOMETRY-REVIEW",
+            "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-ENGINEERING"
           ],
           "next_experiment_ids": [
-            "ENGINEER_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER_DEFAULT_OFF"
+            "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_PRODUCTION_ACTIVATION_SOURCE_FIRST"
           ]
         },
         {
@@ -2545,8 +2547,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_UNQUALIFIED_SHARED_PROPOSAL_ENGINEERING_AND_ACTIVATION_PRECEDE_SUPPLY",
-          "statement": "Selection remains downstream. The admitted representation mechanism must first be implemented default-off and independently activated/qualified before ecological supply or fitness can be interpreted.",
+          "status": "SELECTION_UNQUALIFIED_PRODUCTION_ACTIVATION_AUTHORITY_MUST_PRECEDE_FRESH_SUPPLY_OR_FITNESS",
+          "statement": "Selection remains downstream; shared FULL and a separate activation review must precede fresh ecological supply.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2672,14 +2674,14 @@
             "EVID-SUBJECT-NN-GENERIC-INPUT-ADDRESS-SEARCH-GEOMETRY-REVIEW"
           ],
           "next_experiment_ids": [
-            "ENGINEER_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER_DEFAULT_OFF"
+            "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_PRODUCTION_ACTIVATION_SOURCE_FIRST"
           ]
         },
         {
           "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "RESOLVED_MECHANISM_PRINCIPLE_IDENTIFIED_ENGINEERING_IDENTITY_NEXT",
-          "statement": "Source plus mechanical evidence identify the representation mechanism: global leaf-uniform extension is impossible without mass reallocation; subtree-local sibling-symmetric factorization provides a task-neutral invariant. Next identifiability boundary is engineering parity/default-off behavior.",
+          "status": "RESOLVED_IMPLEMENTATION_PARITY_FULL_VALIDATED_ACTIVATION_PARAMETER_IDENTIFIABILITY_NEXT",
+          "statement": "Focused tests identify the implementation seam as legacy-compatible/default-off; bounded FULL is the remaining engineering identifiability gate.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2736,16 +2738,15 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-FOUNDER-TOPOLOGY-REVIEW",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-UNIFIED-TOPOLOGY-GENESIS-PREFLIGHT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-ECOLOGICAL-TOPOLOGY-SUPPLY-BUDGET-REVIEW",
-            "EVID-SUBJECT-NN-GENERIC-INPUT-ADDRESS-SEARCH-GEOMETRY-REVIEW"
+            "EVID-SUBJECT-NN-GENERIC-INPUT-ADDRESS-SEARCH-GEOMETRY-REVIEW",
+            "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-ENGINEERING"
           ],
           "next_experiment_ids": [
-            "ENGINEER_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER_DEFAULT_OFF"
+            "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_PRODUCTION_ACTIVATION_SOURCE_FIRST"
           ]
         }
       ],
-      "next_experiment_ids": [
-        "ENGINEER_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER_DEFAULT_OFF"
-      ],
+      "next_experiment_ids": [],
       "note": "v0.517 mechanically qualifies expected replay config equality on the real formal config/checkpoint surface with wrong-horizon and model-drift fail-closed controls; 414xxx remains consumed and scientifically unassessed. Next is a new fresh replacement preregistration v2 with unchanged D_mix/dose/cost/horizon/gates; Selection/V7 HOLD."
     },
     {
@@ -6130,8 +6131,6 @@
     ],
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
-  "next_experiment_ids": [
-    "ENGINEER_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER_DEFAULT_OFF"
-  ],
+  "next_experiment_ids": [],
   "note": "414xxx is consumed by a single formal execution halt caused by frozen runner branch/common run.ticks comparison. No scientific assessment exists. Next is source-first runner repair; Selection/V7 HOLD."
 }

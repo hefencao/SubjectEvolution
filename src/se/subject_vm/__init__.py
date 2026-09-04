@@ -160,6 +160,8 @@ from .config import (
     subject_vm_candidate_residual_ingress_enabled,
     SUBJECT_VM_TOPOLOGY_EVOLUTION_DISABLED_SCHEMA,
     SUBJECT_VM_TOPOLOGY_EVOLUTION_SCHEMA,
+    SUBJECT_VM_INPUT_ADDRESS_MUTATION_LEGACY_FLAT_SCHEMA,
+    SUBJECT_VM_INPUT_ADDRESS_MUTATION_SCHEMA_TREE_SCHEMA,
     SUBJECT_VM_NODE_LOCAL_MUTATION_LINKAGE_DISABLED_SCHEMA,
     SUBJECT_VM_NODE_LOCAL_MUTATION_LINKAGE_SCHEMA,
     SUBJECT_VM_TOPOLOGY_PHYSICAL_COST_DISABLED_SCHEMA,
@@ -451,6 +453,11 @@ from .modulation import (
     objective_fact_vector,
     propose_modulation,
 )
+from .input_address_mutation import (
+    SubjectVMInputPortDescriptor,
+    sample_schema_factorized_input_port,
+    subject_vm_input_port_descriptors,
+)
 from .ports import (
     SUBJECT_VM_CANDIDATE_RESULT_FEATURE_NAMES,
     SUBJECT_VM_OBJECTIVE_ITEM_FEATURE_NAMES,
@@ -722,11 +729,16 @@ __all__ = [
     "SubjectVMFeedbackPlasticityPhysicalCostConfig",
     "SUBJECT_VM_TOPOLOGY_EVOLUTION_DISABLED_SCHEMA",
     "SUBJECT_VM_TOPOLOGY_EVOLUTION_SCHEMA",
+    "SUBJECT_VM_INPUT_ADDRESS_MUTATION_LEGACY_FLAT_SCHEMA",
+    "SUBJECT_VM_INPUT_ADDRESS_MUTATION_SCHEMA_TREE_SCHEMA",
     "SUBJECT_VM_NODE_LOCAL_MUTATION_LINKAGE_DISABLED_SCHEMA",
     "SUBJECT_VM_NODE_LOCAL_MUTATION_LINKAGE_SCHEMA",
     "SUBJECT_VM_TOPOLOGY_PHYSICAL_COST_DISABLED_SCHEMA",
     "SUBJECT_VM_TOPOLOGY_PHYSICAL_COST_SCHEMA",
     "SubjectVMTopologyEvolutionConfig",
+    "SubjectVMInputPortDescriptor",
+    "sample_schema_factorized_input_port",
+    "subject_vm_input_port_descriptors",
     "SubjectVMNodeLocalMutationLinkageConfig",
     "SubjectVMNodeLocalMutationLinkageAccounting",
     "SubjectVMTopologyPhysicalCostConfig",

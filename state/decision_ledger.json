@@ -5964,6 +5964,18 @@
         "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-MECHANISM-ADMISSION"
       ],
       "next_p0": "ENGINEER_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER_DEFAULT_OFF"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-ENGINEERING",
+      "experiment_id": "ENGINEER_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER_DEFAULT_OFF",
+      "status": "ACCEPT_DEFAULT_OFF_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_FULL_VALIDATED_ACTIVATION_AUTHORITY_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.556_generic_subject_vm_schema_factorized_input_address_sampler工程实现.md",
+      "decision": "Accept the default-off shared schema-factorized input-address mutation implementation after mandatory core FULL. Legacy flat/default deterministic behavior remains exact, the new descriptor is production-owned and flat-port bijective, and factorized proposal streams are isolated without changing genotype/checkpoint/recombination ABI. Do not activate production science or guess a pruning probability. Next perform a zero-Simulation source-first review of task-neutral production activation and pruning authority; fresh supply, Selection and V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-MECHANISM-ADMISSION",
+        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-ENGINEERING"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_PRODUCTION_ACTIVATION_SOURCE_FIRST"
     }
   ]
 }

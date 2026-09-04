@@ -6,11 +6,14 @@ from dataclasses import dataclass
 import numpy as np
 
 from .config import (
+    SUBJECT_VM_INPUT_ADDRESS_MUTATION_LEGACY_FLAT_SCHEMA,
+    SUBJECT_VM_INPUT_ADDRESS_MUTATION_SCHEMA_TREE_SCHEMA,
     SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA,
     subject_vm_feedback_event_width,
     subject_vm_input_port_width,
     subject_vm_recall_input_width,
 )
+from .input_address_mutation import sample_schema_factorized_input_port
 from .storage import ACTIVATION_PHASE_MASK, SUPPORTED_OPERATOR_IDS, SubjectVMStorage
 from .feedback_ingress import SubjectVMFeedbackIngressAccounting
 from .feedback_plasticity import SubjectVMFeedbackPlasticityAccounting
@@ -462,9 +465,19 @@ def _mutate_topology_row(
     expressed = np.flatnonzero(storage.node_expressed[child_row])
     if expressed.size and _draw(seed, 90) < float(cfg.node_input_probability):
         node = int(linked_node_host) if linked_node_host is not None else int(expressed[int(_draw(seed, 91) * expressed.size) % expressed.size])
-        input_width = subject_vm_input_port_width(storage.cfg.activation)
-        choice = int(_draw(seed, 92) * (input_width + 1)) % (input_width + 1)
-        port = -1 if choice == input_width else choice
+        if cfg.node_input_address_mutation_schema == SUBJECT_VM_INPUT_ADDRESS_MUTATION_LEGACY_FLAT_SCHEMA:
+            input_width = subject_vm_input_port_width(storage.cfg.activation)
+            choice = int(_draw(seed, 92) * (input_width + 1)) % (input_width + 1)
+            port = -1 if choice == input_width else choice
+        elif cfg.node_input_address_mutation_schema == SUBJECT_VM_INPUT_ADDRESS_MUTATION_SCHEMA_TREE_SCHEMA:
+            port = sample_schema_factorized_input_port(
+                storage.cfg.activation,
+                disable_probability=float(cfg.node_input_disable_probability),
+                draw=lambda stream: _draw(seed, stream),
+                stream_base=700,
+            )
+        else:  # Config validation should make this unreachable.
+            raise RuntimeError("unsupported SubjectVM input address mutation schema")
         storage.node_input_port[child_row, node] = np.int16(port)
         storage.node_input_gate[child_row, node] = np.float32(
             0.0 if port < 0 else _nonzero_gate(cfg, seed, 93, float(storage.node_input_gate[child_row, node]))

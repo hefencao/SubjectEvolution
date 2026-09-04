@@ -1,65 +1,66 @@
 # SubjectEvolution 当前项目状态
-版本：**0.281.0**
+版本：**0.282.0**
 
 当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留当前执行摘要。
 
 ## 1. 当前主任务
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_SAMPLER_MECHANISM_ADMISSION`，状态为 **tree-local maximum-entropy proposal mechanism admitted / default-off engineering next**。
+active experiment：`ENGINEER_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER_DEFAULT_OFF`，状态为 **default-off shared implementation accepted / mandatory FULL complete**。
 
-v0.555严格 `Simulation=0 / world step=0 / fresh science=0`，没有shared runtime/config修改，也没有选择production disable q。
+固定标题：`[EVOLVE-SUBJECT] cognition: add schema-factorized input address mutation sampler`。
 
-## 2. decisive architecture result
+## 2. implementation scope
 
-v0.554的schema-tree 682.67× leaf probability skew不能简单要求“修成leaf-uniform”：在固定归一化proposal mass下，新增positive leaf与所有旧leaf绝对概率完全不变本身不可兼得。
+已实现准入的最小 default-off 机制：
 
-因此合法扩展不变量改为 **subtree-local mass preservation**：扩展一个schema subtree，只在该subtree自身mass内重分配，不能稀释无关siblings。
+- production-owned configured-ABI factorized input descriptor，最终 exact resolve 到现有 flat port；
+- topology config 新增显式 `legacy-flat-v1` / `schema-factorized-tree-v1` proposal schema 与独立 disable probability；
+- legacy flat 继续 default，并保持历史 stream `90/91/92/93`；
+- factorized proposal 只在显式 schema 下使用 isolated deterministic `700+` streams；
+- storage/checkpoint/recombination flat `node_input_port` genotype 不变；
+- local-retarget / latent factorized genotype 未实现；production q 未选择。
 
-在canonical schema node内，不读取task/value/fitness时，siblings唯一role-neutral authority是permutation symmetry；equal-child因此是局部maximum-entropy measure。leaf skew解释为结构路径specificity prior，而非task importance。
+## 3. engineering acceptance evidence
 
-## 3. mechanism admission
+- new sampler + SG-06A/trace/NGLK：**24/24 PASS**；
+- unified F1/recombination/two-parent ABI：**45/45 PASS**；
+- legacy config identity/checkpoint：**6/6 PASS**；
+- current unified descriptor：**462/462 exact bijection**；
+- G016：**18 governed files PASS**；
+- mandatory core FULL：**292 files / 63/63 batches / 5 shards / 0 failure / 0 timeout，complete=true，passed=true**；
+- FULL source fingerprint：`15324ef6c6ad524aa95ebd65a690efadba3e049b49aabd6ffffe6bed5ceca550`；
+- external FULL report SHA：`846bbe9cb34b5edfb2db186ced210f80cbf886342c5ca4f49bef17693c7d3cf2`。
 
-准入 default-off shared engineering：
+治理单元 `4d430a49` 已先将工程 epoch 推进到 `0.281.0`；因此本实现相对新 canonical baseline `0.281.0` 推进到 **`0.282.0`**。
 
-- production-owned factorized input-address descriptor；
-- descriptor与现有flat port exact bijection；
-- tree-local sibling-symmetric global proposal；
-- explicit width-independent disable/pruning probability；
-- legacy flat保持default/exact compatibility。
+## 4. 当前唯一 P0
 
-不准入 local-retarget、latent factorized genotype、fixed family weights或task weighting。production q仍未选择。
+`REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_PRODUCTION_ACTIVATION_SOURCE_FIRST`
 
-## 4. tracked identity
+zero-Simulation/source-first：先审 production activation 与独立 pruning/disable probability 的通用 authority。不得从 MOVE_SOCIAL/currentness/address-hit/contact/fitness 命中率反推 q；若没有 task-neutral authority，就保持 q 未选择并转 mechanical parameter-authority preflight。fresh ecological supply、Selection/V7 继续 HOLD。
 
-`studies/cognition_subject_vm_schema_factorized_input_address_sampler_mechanism_review_v1/review.json`
+## 5. 验证治理
 
-- canonical=`5cec45d32e8be4c080f497202ca205908d07737a791174362dcbf94933b9f1b9`；
-- file SHA=`89f7e0f196430b310c6a6c7bbbc04155d9d1f937a380ce213f8a5556aeb7fd3c`；
-- focused=`4/4 PASS`。
+workflow 已切换为 risk-based：accepted work unit 只跑一个最终 authority profile，不再机械叠加 focused + PARAMETER/DOCS + 全量 state tests；`tests/test_state_governance.py` 全量只在治理实现/schema/current-state contract 改变时触发。
 
-## 5. 下一唯一 P0
-
-`ENGINEER_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER_DEFAULT_OFF`
-
-shared Subject/heredity implementation：new sampler必须default-off，旧random/flat behavior保持；descriptor必须config-derived/semantic-blind/bijective；shared change需version bump与bounded FULL。engineering本身不运行fresh science。
+明确 HOLD 的 `branch-exp/param-exp/` 可使用 branch-gated `EXPLORATION` profile，仅验证继续探索所需 surface；promotion 时重新按真实 impact 验收。G006 也已禁止把 `.validation/` 临时缓存登记为 durable evidence。
 
 ## 6. frozen science boundary
 
-fresh422 fixed-profile formal、v0.531 contact negative、v0.551 genesis、v0.552 budget identifiability、v0.553 width coupling与v0.554 candidate-class preflight均保持。v0.555只准入generic mutation representation机制，不证明world/contact/fitness benefit，也不授权fresh supply、Selection或V7。
+本轮 scientific Simulation/fresh supply=`0`。v0.531 contact negative、fresh422 fixed-profile formal、v0.552 low-identifiability、v0.553 width coupling、v0.554 sampler preflight 与 v0.555 mechanism admission均保持。factorized sampler尚未被 production science 激活；Selection/V7继续HOLD。
 
 ## 7. 类型化任务进度树
 
-- **[MAIN-EXP] complete**：v0.553 general input-address geometry；v0.554 schema-tree mechanical preflight；v0.555 mechanism admission。
-- **[EVOLVE-SUBJECT] next**：default-off schema-factorized input-address mutation sampler engineering。
-- **[ENGINEERING] shared semantic implementation由EVOLVE-SUBJECT承担**；**[EVOLVE-ENV] none**；**[BRANCH-EXP] none active**；**[PARAM-EXP] none active**；**[DOC-GOV] active**：G016持续生效。
+- **[EVOLVE-SUBJECT] complete**：default-off schema-factorized input-address mutation sampler，FULL accepted。
+- **[MAIN-EXP] complete**：v0.553 width coupling、v0.554 candidate preflight、v0.555 mechanism admission。
+- **[MAIN-EXP] next**：`REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_PRODUCTION_ACTIVATION_SOURCE_FIRST`；仍是 zero-Simulation source-first，不是 fresh scientific execution。
+- **[DOC-GOV] complete**：`4d430a49` risk-based validation workflow。
+- **[ENGINEERING] no separate semantic-preserving unit**；**[EVOLVE-ENV] none**；**[BRANCH-EXP] none active**；**[PARAM-EXP] none active**。
 
-## 8. 验证治理与行数治理
-
-验证流程已改为 risk-based：明确 HOLD 的 `branch-exp/param-exp/` 使用 branch-gated `EXPLORATION` profile，仅验证继续探索所需的 focused surface，禁止 canonical status/state/version churn；决定 PROMOTE 后重新按真实 impact 验收。accepted work unit 只跑一个最终 authority profile，不再机械叠加 focused + PARAMETER/DOCS + 全量 state tests；`tests/test_state_governance.py` 全量只在治理实现/schema/current-state contract 变化时触发。
-同时清理了 9 条历史 evidence 对临时 `.validation/FULL_TEST_REPORT.json` 的 durable-artifact 引用；G006 以后禁止把 `.validation/` 缓存登记成永久证据。需要长期引用 FULL 时记录外部报告路径+SHA/identity，避免新 checkout/worktree 被旧缓存文件阻断。
+## 8. 行数治理与稳定回归锚点
 
 中央 `scripts/line_budget_policy.json` + G016 + `.agents/skills/subjectevolution-size-governance/SKILL.md` 持续生效；历史稳定索引 `SG-11G4` 与 commit `12b18282` 仅作文档治理回归锚点。
 
 ## 9. Git 收口
 
-当前治理单元固定标题：`[DOC-GOV] workflow: make validation risk-based for exploratory checkpoints`。它不改变v0.555科学结论或下一engineering职责；治理提交canonical后继续 `ENGINEER_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER_DEFAULT_OFF`。
+本单元 mandatory FULL 已 complete+passed；只补外部 report path/SHA 与 docs/state acceptance metadata，不重跑 FULL。governance check通过后按固定标题提交，并 ff-only 推进 canonical main。

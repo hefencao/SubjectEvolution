@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_SAMPLER_MECHANISM_ADMISSION",
+  "active_experiment_id": "ENGINEER_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER_DEFAULT_OFF",
   "next_experiment_ids": [
-    "ENGINEER_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER_DEFAULT_OFF"
+    "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_PRODUCTION_ACTIVATION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -34899,12 +34899,12 @@
     {
       "id": "ENGINEER_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER_DEFAULT_OFF",
       "type": "ENGINEERING",
-      "status": "PENDING_DEFAULT_OFF_SHARED_SUBJECTVM_INPUT_ADDRESS_SAMPLER_ENGINEERING_FULL_REQUIRED",
+      "status": "COMPLETE_DEFAULT_OFF_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_FULL_VALIDATED",
       "evidence_class": "ENGINEERING_COMPONENT",
       "new_mechanism": true,
       "purpose": "Implement the admitted default-off generic SubjectVM schema-factorized input-address birth-mutation proposal while preserving legacy flat behavior, runtime/checkpoint flat-port ABI and semantic neutrality.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_SAMPLER_MECHANISM_ADMISSION",
-      "source_doc": "docs/迭代/v0.555_generic_subject_vm_schema_factorized_input_address_sampler_mechanism_admission_source-first审查.md",
+      "source_doc": "docs/迭代/v0.556_generic_subject_vm_schema_factorized_input_address_sampler工程实现.md",
       "stop_conditions": [
         "Shared implementation only; scientific Simulation/fresh supply remain zero.",
         "Add a production-owned configured-ABI factorized descriptor with exact bijection to current flat input ports; do not parse live input values/outcomes/fitness.",
@@ -34920,7 +34920,7 @@
         "shared_runtime_change": true,
         "config_change": true,
         "version_bump_required": true,
-        "baseline_engineering_version": "0.280.0",
+        "baseline_engineering_version": "0.281.0",
         "full_required": true,
         "scientific_simulation_runs": 0,
         "scientific_execution_authorized": false,
@@ -34930,15 +34930,48 @@
         "local_retarget_authorized": false,
         "latent_factorized_genotype_authorized": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "engineering_version": "0.282.0",
+        "implementation_complete": true,
+        "focused_tests_passed": 75,
+        "focused_tests_failed": 0,
+        "line_budget_passed": true,
+        "descriptor_flat_bijection_count": 462,
+        "legacy_random_streams_exact": [
+          90,
+          91,
+          92,
+          93
+        ],
+        "factorized_proposal_stream_base": 700,
+        "runtime_storage_checkpoint_flat_abi_unchanged": true,
+        "full_validation_status": "COMPLETE_PASSED",
+        "engineering_acceptance": true,
+        "baseline_commit": "4d430a49",
+        "full_validation_profile": "full",
+        "full_validation_report": "/home/unkloser/projects/SubjectEvolution-results/validation/v0.556_schema_factorized_input_address_sampler_full.json",
+        "full_validation_report_sha256": "846bbe9cb34b5edfb2db186ced210f80cbf886342c5ca4f49bef17693c7d3cf2",
+        "full_validation_source_tree_sha256": "15324ef6c6ad524aa95ebd65a690efadba3e049b49aabd6ffffe6bed5ceca550",
+        "full_validation_core_test_files": 292,
+        "full_validation_planned_batches": 63,
+        "full_validation_completed_batches": 63,
+        "full_validation_shards": 5,
+        "full_validation_nonzero_batches": 0,
+        "full_validation_timeouts": 0,
+        "full_validation_complete": true,
+        "full_validation_passed": true,
+        "next_p0": "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_PRODUCTION_ACTIVATION_SOURCE_FIRST"
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-MECHANISM-ADMISSION"
+        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-MECHANISM-ADMISSION",
+        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-ENGINEERING"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending admitted default-off shared implementation; no scientific activation or fresh supply authorized.",
+      "result_summary": "Default-off shared schema-factorized input-address mutation is accepted at engineering epoch 0.282.0. Configured-ABI descriptor is 462/462 bijective with existing flat ports; legacy flat/default preserves historical 90/91/92/93 streams and config identity; factorized proposals use isolated deterministic 700+ streams; storage/checkpoint/recombination flat ABI remains unchanged. Mandatory core FULL passed 292 files / 63 batches / 5 shards / 0 failures or timeouts on source fingerprint 15324ef6...ca550. Production disable q and scientific activation remain unqualified; next is zero-Simulation production activation/pruning authority review.",
       "development_seeds": [],
-      "next_experiment_ids": [],
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_PRODUCTION_ACTIVATION_SOURCE_FIRST"
+      ],
       "mechanism_admission": {
         "mechanism_kind": "generic-subject-vm-input-address-mutation-proposal-geometry",
         "unexplained_observation_evidence_ids": [
@@ -34947,6 +34980,45 @@
         ],
         "existing_mechanisms_inadequate_reason": "The legacy flat node_input_port sampler makes every coordinate and pruning probability depend on total ABI width; shallow top-family factorization still couples nested sibling exposure to internal subtree width. Rate/scale rescue and NGLK do not change coordinate proposal geometry, while task/feature weighting would introduce semantic bias. Full schema-tree factorization is the only mechanically qualified generic candidate class."
       }
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_PRODUCTION_ACTIVATION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIMULATION_PRODUCTION_ACTIVATION_AND_PRUNING_AUTHORITY_REVIEW",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Determine a role-neutral production activation and independent pruning/disable probability authority for the accepted schema-factorized input-address mutation sampler before any source-health or fresh ecological supply run.",
+      "parent_experiment_id": "ENGINEER_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER_DEFAULT_OFF",
+      "source_doc": "docs/迭代/v0.556_generic_subject_vm_schema_factorized_input_address_sampler工程实现.md",
+      "stop_conditions": [
+        "Zero-Simulation/source-first only; do not run fresh science or source-health births in this review.",
+        "Do not choose node_input_disable_probability from MOVE_SOCIAL/currentness/address-hit/contact/fitness outcomes.",
+        "Preserve schema-factorized sibling-symmetric proposal, legacy-flat default compatibility and existing flat genotype ABI.",
+        "Review generic structural turnover/pruning authorities and existing profile anchors before selecting any nonzero production q.",
+        "Do not add local-retarget or latent factorized genotype as a parameter shortcut.",
+        "If no task-neutral parameter authority exists, keep q unselected and route to a mechanical parameter-authority preflight rather than guessing.",
+        "Fresh ecological supply, Selection and V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "future_seed_family_selected": false,
+        "shared_runtime_change": false,
+        "production_disable_probability_selected": false,
+        "task_outcome_weighting_allowed": false,
+        "local_retarget_authorized": false,
+        "latent_factorized_genotype_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-ENGINEERING"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation source-first review. Engineering is accepted, but production activation and pruning q remain intentionally unselected; no fresh supply or Selection is authorized.",
+      "development_seeds": [],
+      "next_experiment_ids": []
     }
   ]
 }
