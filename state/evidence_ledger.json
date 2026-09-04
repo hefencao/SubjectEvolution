@@ -19082,6 +19082,91 @@
       "claim_boundary": "Mechanical raw completeness only. Family/coexpression direction is intentionally unread until independent assessment; no mechanism/capability/Selection claim.",
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_subject_vm_operation_token_candidate_time_coactivation_diagnostic_v1",
       "report_sha256": "42bb046a7b00f2f77bd6ab7e87cd7efcc7f9a8063f091cf5eead920ac67cb635"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-ASSESSMENT",
+      "experiment_id": "ASSESS_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC",
+      "evidence_class": "FORMAL_ASSESSMENT",
+      "status": "ACTION_NONZERO_TO_POSITIVE_DOMINANT_CROSS_FAMILY_COEXPRESSION_SPARSE",
+      "source_doc": "docs/迭代/v0.599_generic_subject_vm_operation_token_candidate_time_coactivation_diagnostic正式评估.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": true,
+      "findings": {
+        "classification": "DIAGNOSTIC_COMPLETE_ACTION_CHAIN_DOMINANT_LOSS_NONZERO_TO_POSITIVE",
+        "assessment_canonical_sha256": "aa1d575247649bc5d9e8392d3251449980cddc65db5d863afb5c926632d6977a",
+        "assessment_file_sha256": "389fbda410cdbb299fd7961c939331961c3d9dc7a64e018be7b45b6965bc9123",
+        "action_chain": {
+          "all_sources": 32,
+          "structural": 32,
+          "executed": 32,
+          "nonzero": 31,
+          "positive": 26,
+          "exact_one": 26,
+          "candidate_emitted": 26
+        },
+        "action_dominant_loss": "nonzero->positive",
+        "action_source_loss": 5,
+        "family_dominant_losses": {
+          "entity": [
+            "nonzero->positive",
+            8
+          ],
+          "relation": [
+            "all_sources->structural",
+            11
+          ],
+          "item": [
+            "nonzero->positive",
+            7
+          ],
+          "action": [
+            "nonzero->positive",
+            5
+          ],
+          "argument": [
+            "executed->nonzero",
+            12
+          ],
+          "query": [
+            "all_sources->structural",
+            11
+          ]
+        },
+        "coexpression": {
+          "action_entity": {
+            "independent_positive_sources": 16,
+            "same_activation_sources": 2
+          },
+          "action_argument": {
+            "independent_positive_sources": 11,
+            "same_activation_sources": 2
+          },
+          "action_relation": {
+            "independent_positive_sources": 7,
+            "same_activation_sources": 0
+          },
+          "action_item": {
+            "independent_positive_sources": 15,
+            "same_activation_sources": 1
+          }
+        },
+        "route_accounting_rows_seen": 1319316,
+        "route_emitted_candidates": 79152,
+        "ambiguous_action_rows": 3660,
+        "ambiguous_argument_rows": 0,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_COEXPRESSION_ATTRIBUTION_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.599_generic_subject_vm_operation_token_candidate_time_coactivation_diagnostic正式评估.md",
+        "/home/unkloser/projects/SubjectEvolution-results/cognition_subject_vm_operation_token_candidate_time_coactivation_diagnostic_v1/assessment.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-RAW-EXECUTION"
+      ],
+      "claim_boundary": "Fresh428 exploratory mechanism diagnostic only. Formal source-support losses identify sign/coexpression bottlenecks but do not authorize a sampler/rate/generation/selector/binder repair, capability qualification, Selection or V7.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_subject_vm_operation_token_candidate_time_coactivation_diagnostic_v1",
+      "report_sha256": "389fbda410cdbb299fd7961c939331961c3d9dc7a64e018be7b45b6965bc9123"
     }
   ]
 }

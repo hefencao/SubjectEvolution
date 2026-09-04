@@ -6480,6 +6480,18 @@
         "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-RAW-EXECUTION"
       ],
       "next_p0": "ASSESS_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-ASSESSMENT",
+      "experiment_id": "ASSESS_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC",
+      "status": "ACCEPT_SIGN_AND_COEXPRESSION_GAP_FROZEN_SOURCE_ATTRIBUTION_NEXT",
+      "source_doc": "docs/迭代/v0.599_generic_subject_vm_operation_token_candidate_time_coactivation_diagnostic正式评估.md",
+      "decision": "Accept the preregistered fresh428 result without post-hoc thresholding: generic Action candidate breadth is not structurally or consumer limited at source level; its dominant loss is nonzero→positive, while addressed/structured consumer families show severe same-activation coexpression loss despite independent source positivity. Do not change the trace sampler/rate/generations or add selectors. First perform a frozen raw/source sign+dynamic-coexpression attribution.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-RAW-EXECUTION",
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-ASSESSMENT"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_COEXPRESSION_ATTRIBUTION_SOURCE_FIRST"
     }
   ]
 }

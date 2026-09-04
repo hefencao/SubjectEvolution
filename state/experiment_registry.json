@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC",
+  "active_experiment_id": "ASSESS_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC",
   "next_experiment_ids": [
-    "ASSESS_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC"
+    "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_COEXPRESSION_ATTRIBUTION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -37075,12 +37075,12 @@
     {
       "id": "ASSESS_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC",
       "type": "FORMAL_ASSESSMENT",
-      "status": "PENDING_SINGLE_USE_INDEPENDENT_SOURCE_SUPPORT_ASSESSMENT",
+      "status": "COMPLETE_ACTION_NONZERO_TO_POSITIVE_DOMINANT_CROSS_FAMILY_COEXPRESSION_SPARSE_ATTRIBUTION_NEXT",
       "evidence_class": "FORMAL_ASSESSMENT",
       "new_mechanism": false,
       "purpose": "Independently assess the frozen fresh428 bounded raw once, computing preregistered Action/family source-support stage losses and same-activation coexpression diagnostics.",
       "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC",
-      "source_doc": "docs/迭代/v0.598_generic_subject_vm_operation_token_candidate_time_coactivation_diagnostic_raw执行.md",
+      "source_doc": "docs/迭代/v0.599_generic_subject_vm_operation_token_candidate_time_coactivation_diagnostic正式评估.md",
       "stop_conditions": [
         "Only after v0.598 raw closeout is canonical on main.",
         "Verify target/raw canonical identity,32 seed checksums and assessment absence immediately before the single-use assessor call.",
@@ -37092,16 +37092,89 @@
         "source_count": 32,
         "world_steps": 8192,
         "raw_canonical_sha256": "1449c35f49d6875e291d44a43d2a336b8f62818dcd5a8a8b9a6d642cf2db5d9a",
-        "raw_file_sha256": "42bb046a7b00f2f77bd6ab7e87cd7efcc7f9a8063f091cf5eead920ac67cb635",
-        "assessment_invocations": 0,
+        "assessment_invocations": 1,
+        "assessment_canonical_sha256": "aa1d575247649bc5d9e8392d3251449980cddc65db5d863afb5c926632d6977a",
+        "assessment_file_sha256": "389fbda410cdbb299fd7961c939331961c3d9dc7a64e018be7b45b6965bc9123",
+        "classification": "DIAGNOSTIC_COMPLETE_ACTION_CHAIN_DOMINANT_LOSS_NONZERO_TO_POSITIVE",
+        "action_source_support": {
+          "all_sources": 32,
+          "structural": 32,
+          "executed": 32,
+          "nonzero": 31,
+          "positive": 26,
+          "exact_one": 26,
+          "candidate_emitted": 26
+        },
+        "action_dominant_source_loss": 5,
+        "entity_source_support": {
+          "all_sources": 32,
+          "structural": 32,
+          "executed": 32,
+          "nonzero": 27,
+          "positive": 19,
+          "exact_one": 19
+        },
+        "coexpression_source_support": {
+          "action_entity": [
+            16,
+            2
+          ],
+          "action_argument": [
+            11,
+            2
+          ],
+          "action_relation": [
+            7,
+            0
+          ],
+          "action_item": [
+            15,
+            1
+          ]
+        },
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-RAW-EXECUTION"
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-RAW-EXECUTION",
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-ASSESSMENT"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Fresh428 formal Action chain is32→32→32→31→26→26→26 with dominant nonzero→positive loss5. Entity shows the same sign-loss pattern, while cross-family same-activation composition is much sparser than per-source independent positivity (Action+entity16→2, item15→1, argument11→2, relation7→0).",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_COEXPRESSION_ATTRIBUTION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_COEXPRESSION_ATTRIBUTION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_FROZEN_428_SIGN_AND_DYNAMIC_COEXPRESSION_ATTRIBUTION",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Attribute fresh428 sign/polarity and same-activation cross-family coexpression losses from frozen bounded raw plus current execution source before any mechanism change or new fresh science.",
+      "parent_experiment_id": "ASSESS_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC",
+      "source_doc": "docs/迭代/v0.599_generic_subject_vm_operation_token_candidate_time_coactivation_diagnostic正式评估.md",
+      "stop_conditions": [
+        "Frozen428 raw/source only; no fresh Simulation or assessor rerun.",
+        "Preserve formal Action classification and family-specific source-support chains.",
+        "Separate negative/zero/cancellation, execution phase/operator/edge dynamics and same-activation composition; do not infer unavailable per-row histories beyond persisted aggregates.",
+        "No trace sampler/rate/generation/selector/binder change in this review. Selection/V7 HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "fresh428_raw_rerun": false,
+        "fresh428_assessor_rerun": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-ASSESSMENT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending independent assessment; raw scientific direction remains unassessed.",
+      "result_summary": "Pending frozen-source sign/coexpression attribution.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
