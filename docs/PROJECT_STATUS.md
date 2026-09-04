@@ -1,43 +1,40 @@
 # SubjectEvolution 当前项目状态
-版本：**0.282.0**
+版本：**0.283.0**
 
 当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留当前执行摘要。
 
 ## 1. 当前主任务
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_ENGINEERING_ADMISSION`，状态为 **default-off shared engineering contract admitted / implementation next**。
+active experiment：`ENGINEER_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_DEFAULT_OFF` 已 **FULL accepted**。
 
-固定标题：`[MAIN-EXP] cognition: admit SubjectVM input binding/address operation engineering`。
+固定标题：`[EVOLVE-SUBJECT] cognition: factor input binding presence from address mutation`。
 
-## 2. engineering contract 已冻结
+## 2. accepted engineering
 
-v0.560 不改写任何已验收模式，而是准入第三模式：`schema-factorized-operations-v1`。
+- default-off `schema-factorized-operations-v1` + `node_input_presence_probability=0`；
+- legacy-flat 与 v0.556 tree+q 兼容；flat genotype/checkpoint/recombination不变；
+- presence-priority atomic composition、active-only gate-preserving retarget；
+- additive presence/address/suppressed/no-op accounting；
+- FULL：293 core files，63/63 batches，5 shards，0 failure/timeout；fingerprint `e3a6b160…d4ea2fe`；report SHA `66be9209…0766a3`。
 
-- `legacy-flat-v1`：行为与streams `90/91/92/93`保持exact；
-- v0.556 `schema-factorized-tree-v1 + q`：显式q语义保持；
-- 新 operations mode：新增default-zero `node_input_presence_probability`，并强制旧 `node_input_disable_probability=0`；
-- address field gate=`90`、host=`91`、bind gate init=`93`、tree address=`700+`；新 presence field gate=`800`；
-- NGLK仍覆盖host选择；
-- 保留 aggregate `node_input_mutations`，新增presence/address/suppressed/unbound-noop/same-noop additive accounting；只对realized structural change计changed-field与cost；
-- flat storage/checkpoint/recombination genotype不变；
-- production rate仍未选择。
+## 3. 类型化任务进度树
 
-review canonical=`97ff43d609d55f5f27ff0887f2f3e0ea339cb0f393da1db6d172ea14782ebd6d`；focused=`5/5 PASS`；Simulation/world/fresh science=`0`。
+- `[EVOLVE-SUBJECT]`：v0.561 accepted。
+- `[MAIN-EXP]`：next为production rate/profile source-first review。
+- `[BRANCH-EXP]`：none active。
+- `[PARAM-EXP]`：none active。
+- `[EVOLVE-ENV]`：none active。
+- `[ENGINEERING]`：none active。
+- `[DOC-GOV]`：risk-based validation governance canonical。
 
-## 3. 下一唯一 P0
+## 4. 下一唯一 P0
 
-`ENGINEER_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_DEFAULT_OFF`
+`REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_OPERATION_PRODUCTION_RATE_AUTHORITY_SOURCE_FIRST`：zero-Simulation审查 existing generic topology field-rate authority 与 standing/ecological profile composition；不按task outcome选rate。
 
-这是 `[EVOLVE-SUBJECT]` shared semantic implementation：baseline `0.282.0` → engineering epoch `0.283.0`。实现必须保持旧两模式兼容、实现v0.559 atomic contract与additive accounting，且不选择production rate。
+## 5. 科学边界
 
-最终 accepted authority profile 是 impact-required bounded FULL；FULL complete+passed前不得把工程状态写成 accepted。
+production presence/address rate、fresh ecological supply、MOVE_SOCIAL/contact/fitness benefit、genotype expansion、Selection/V7继续 **HOLD**。
 
-## 4. 科学边界
+## 6. validation governance
 
-本轮无新 scientific execution。v0.531 contact negative、fresh422 fixed-profile formal、v0.552 low-identifiability、v0.553 width coupling、v0.556 factorized engineering FULL、v0.557 q-authority negative、v0.558 mechanism review与v0.559 mechanical preflight均保持。
-
-fresh ecological supply / production rate / genotype expansion / Selection / V7：**HOLD**。
-
-## 5. validation governance
-
-source-first review只跑一个最终 `PARAMETER` authority profile；不叠加DOCS或全state suite。下一 shared engineering因修改config/lifecycle/accounting，accepted前必须bounded FULL。中央G016持续生效；稳定治理锚点 **SG-11G4** / `12b18282` 保持。
+shared accepted change最终只认FULL；FULL后仅governance/version/metadata closeout，不重复DOCS/全state suite。稳定治理锚点 **SG-11G4** / `12b18282` 保持。

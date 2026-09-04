@@ -17655,6 +17655,65 @@
         "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation engineering-admission evidence only. It authorizes a default-off shared implementation contract with backward-compatible schemas/random/accounting; it does not select production rates, qualify fresh supply or effect, expand genotype, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING",
+      "experiment_id": "ENGINEER_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_DEFAULT_OFF",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "status": "SUPPORTED_DEFAULT_OFF_OPERATION_FACTORIZED_INPUT_BINDING_FULL_VALIDATED",
+      "source_doc": "docs/迭代/v0.561_generic_subject_vm_input_binding_presence_address_operation_factorization工程实现.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "baseline_engineering_version": "0.282.0",
+        "engineering_version": "0.283.0",
+        "shared_runtime_change": true,
+        "config_change": true,
+        "accounting_change": true,
+        "new_schema": "schema-factorized-operations-v1",
+        "presence_field_gate_stream": 800,
+        "address_field_gate_stream": 90,
+        "input_host_stream": 91,
+        "bind_gate_stream": 93,
+        "schema_tree_address_stream_base": 700,
+        "flat_genotype_unchanged": true,
+        "production_rate_selected": false,
+        "focused_direct_tests_passed": 24,
+        "focused_wide_compatibility_tests_passed": 45,
+        "focused_neighbor_tests_passed_before_metadata_sync": 18,
+        "full_required": true,
+        "full_validation_status": "COMPLETE_PASSED",
+        "engineering_acceptance": true,
+        "scientific_activation_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "full_validation_report": "/home/unkloser/projects/SubjectEvolution-results/validation/v0.561_input_binding_address_operation_factorization_full.json",
+        "full_validation_report_sha256": "66be92097f2d5a6afb920a5f695964e001dca42a1f209658740f25f7300766a3",
+        "full_validation_source_tree_sha256": "e3a6b1601baf85f8a71fa7ae0fdde93228f38787b5a04ac4e4c524748d4ea2fe",
+        "full_validation_core_test_files": 293,
+        "full_validation_batches": 63,
+        "full_validation_shards": 5,
+        "full_validation_nonzero_batches": 0,
+        "full_validation_timeouts": 0,
+        "full_validation_complete": true,
+        "full_validation_passed": true,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_OPERATION_PRODUCTION_RATE_AUTHORITY_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.561_generic_subject_vm_input_binding_presence_address_operation_factorization工程实现.md",
+        "src/se/subject_vm/config.py",
+        "src/se/subject_vm/lifecycle.py",
+        "src/se/subject_vm/topology_evolution.py",
+        "tests/test_subject_vm_input_binding_address_operation_factorization.py",
+        "/home/unkloser/projects/SubjectEvolution-results/validation/v0.561_input_binding_address_operation_factorization_full.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING-ADMISSION"
+      ],
+      "claim_boundary": "Engineering evidence only. It establishes default-off operation-factorized input binding implementation safety and compatibility under mandatory FULL. It does not select production presence/address rates, establish natural supply, movement/contact/fitness benefit, Selection or V7.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/validation",
+      "report_sha256": "66be92097f2d5a6afb920a5f695964e001dca42a1f209658740f25f7300766a3"
     }
   ]
 }

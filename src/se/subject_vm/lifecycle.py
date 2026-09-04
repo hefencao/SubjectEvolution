@@ -8,6 +8,7 @@ import numpy as np
 from .config import (
     SUBJECT_VM_INPUT_ADDRESS_MUTATION_LEGACY_FLAT_SCHEMA,
     SUBJECT_VM_INPUT_ADDRESS_MUTATION_SCHEMA_TREE_SCHEMA,
+    SUBJECT_VM_INPUT_ADDRESS_MUTATION_OPERATIONS_SCHEMA,
     SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA,
     subject_vm_feedback_event_width,
     subject_vm_input_port_width,
@@ -463,7 +464,48 @@ def _mutate_topology_row(
             changed_fields += 1
 
     expressed = np.flatnonzero(storage.node_expressed[child_row])
-    if expressed.size and _draw(seed, 90) < float(cfg.node_input_probability):
+    if expressed.size and cfg.node_input_address_mutation_schema == SUBJECT_VM_INPUT_ADDRESS_MUTATION_OPERATIONS_SCHEMA:
+        address_hit = _draw(seed, 90) < float(cfg.node_input_probability)
+        presence_hit = _draw(seed, 800) < float(cfg.node_input_presence_probability)
+        if address_hit or presence_hit:
+            node = int(linked_node_host) if linked_node_host is not None else int(expressed[int(_draw(seed, 91) * expressed.size) % expressed.size])
+            current_port = int(storage.node_input_port[child_row, node])
+            current_gate = float(storage.node_input_gate[child_row, node])
+            valid_prestate = current_port >= 0 or current_gate == 0.0
+            if valid_prestate and presence_hit:
+                if current_port >= 0:
+                    storage.node_input_port[child_row, node] = np.int16(-1)
+                    storage.node_input_gate[child_row, node] = np.float32(0.0)
+                else:
+                    port = sample_schema_factorized_input_port(
+                        storage.cfg.activation, disable_probability=0.0,
+                        draw=lambda stream: _draw(seed, stream), stream_base=700,
+                    )
+                    storage.node_input_port[child_row, node] = np.int16(port)
+                    storage.node_input_gate[child_row, node] = np.float32(
+                        _nonzero_gate(cfg, seed, 93, current_gate)
+                    )
+                accounting.node_input_presence_mutations += 1
+                accounting.node_input_mutations += 1
+                changed_fields += 1
+                if address_hit:
+                    accounting.node_input_address_suppressed_by_presence += 1
+            elif valid_prestate and address_hit:
+                if current_port < 0:
+                    accounting.node_input_address_unbound_noops += 1
+                else:
+                    port = sample_schema_factorized_input_port(
+                        storage.cfg.activation, disable_probability=0.0,
+                        draw=lambda stream: _draw(seed, stream), stream_base=700,
+                    )
+                    if port == current_port:
+                        accounting.node_input_address_same_noops += 1
+                    else:
+                        storage.node_input_port[child_row, node] = np.int16(port)
+                        accounting.node_input_address_mutations += 1
+                        accounting.node_input_mutations += 1
+                        changed_fields += 1
+    elif expressed.size and _draw(seed, 90) < float(cfg.node_input_probability):
         node = int(linked_node_host) if linked_node_host is not None else int(expressed[int(_draw(seed, 91) * expressed.size) % expressed.size])
         if cfg.node_input_address_mutation_schema == SUBJECT_VM_INPUT_ADDRESS_MUTATION_LEGACY_FLAT_SCHEMA:
             input_width = subject_vm_input_port_width(storage.cfg.activation)

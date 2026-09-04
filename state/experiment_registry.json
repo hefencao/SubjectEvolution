@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_ENGINEERING_ADMISSION",
+  "active_experiment_id": "ENGINEER_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_DEFAULT_OFF",
   "next_experiment_ids": [
-    "ENGINEER_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_DEFAULT_OFF"
+    "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_OPERATION_PRODUCTION_RATE_AUTHORITY_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -35180,12 +35180,12 @@
     {
       "id": "ENGINEER_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_DEFAULT_OFF",
       "type": "ENGINEERING",
-      "status": "PENDING_DEFAULT_OFF_SHARED_IMPLEMENTATION",
+      "status": "COMPLETE_DEFAULT_OFF_OPERATION_FACTORIZED_INPUT_BINDING_FULL_VALIDATED_PRODUCTION_RATE_AUTHORITY_REVIEW_NEXT",
       "evidence_class": "ENGINEERING_COMPONENT",
       "new_mechanism": true,
       "purpose": "Implement the admitted default-off SubjectVM input binding-presence/address-retarget operation factorization under a new explicit schema while preserving legacy flat and v0.556 tree+q compatibility.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_ENGINEERING_ADMISSION",
-      "source_doc": "docs/迭代/v0.560_generic_subject_vm_input_binding_state_address_mutation_factorization_engineering_admission_source-first审查.md",
+      "source_doc": "docs/迭代/v0.561_generic_subject_vm_input_binding_presence_address_operation_factorization工程实现.md",
       "stop_conditions": [
         "Shared implementation only; scientific Simulation/fresh supply remain zero.",
         "Bump engineering version from 0.282.0 to 0.283.0.",
@@ -35217,12 +35217,15 @@
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING-ADMISSION"
+        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING-ADMISSION",
+        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending admitted default-off shared engineering. No production rate, fresh supply, Selection or V7 is authorized.",
+      "result_summary": "Default-off schema-factorized-operations-v1 shared implementation is accepted at engineering epoch 0.283.0 after mandatory bounded FULL: 293 core files, 63/63 batches, 5 shards, zero failures/timeouts. Legacy flat and tree+q compatibility surfaces remain; flat genotype is unchanged. No production presence/address rate or fresh science is authorized.",
       "development_seeds": [],
-      "next_experiment_ids": [],
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_OPERATION_PRODUCTION_RATE_AUTHORITY_SOURCE_FIRST"
+      ],
       "mechanism_admission": {
         "mechanism_kind": "generic-subject-vm-input-binding-presence-address-mutation-operation-factorization",
         "unexplained_observation_evidence_ids": [
@@ -35232,6 +35235,41 @@
         ],
         "existing_mechanisms_inadequate_reason": "legacy-flat-v1 couples active address and pruning to total ABI width; schema-factorized-tree-v1 repairs address geometry but still requires a global conditional disable q for binding-state turnover, and v0.557 found no transferable task-neutral numeric q authority. v0.559 mechanically qualified a flat-state presence-toggle plus active-address-retarget operation factorization that removes global q as a required mechanism parameter without genotype expansion; v0.560 froze a backward-compatible new-schema engineering contract."
       }
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_OPERATION_PRODUCTION_RATE_AUTHORITY_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIMULATION_PRODUCTION_RATE_AUTHORITY_REVIEW",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Review task-neutral production rate/profile authority for the accepted input binding presence/address operation factorization before any source-health or fresh ecological supply execution.",
+      "parent_experiment_id": "ENGINEER_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_DEFAULT_OFF",
+      "source_doc": "docs/迭代/v0.561_generic_subject_vm_input_binding_presence_address_operation_factorization工程实现.md",
+      "stop_conditions": [
+        "Zero-Simulation/source-first only; no fresh/source-health/ecological execution.",
+        "Do not select presence/address rates from MOVE_SOCIAL/currentness/contact/fitness outcomes.",
+        "Audit whether existing generic topology field-rate authorities can transfer to the new presence field and how standing versus ecological owner incidence composes.",
+        "Preserve legacy/tree-q compatibility and the accepted operations schema; no new shared implementation in this review.",
+        "Do not activate Selection/V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "future_seed_family_selected": false,
+        "shared_runtime_change": false,
+        "production_rate_selected": false,
+        "task_outcome_weighting_allowed": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending source-first production rate/profile authority review after FULL-accepted default-off engineering. No production rate or fresh execution is authorized.",
+      "development_seeds": [],
+      "next_experiment_ids": []
     }
   ]
 }

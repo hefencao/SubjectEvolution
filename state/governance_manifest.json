@@ -68,16 +68,16 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_ENGINEERING_ADMISSION",
-    "status": "COMPLETE_OPERATION_FACTORIZED_INPUT_BINDING_ENGINEERING_CONTRACT_ADMITTED_DEFAULT_OFF_IMPLEMENTATION_NEXT",
-    "purpose": "Own the zero-Simulation shared engineering-admission contract for input presence/address operation factorization.",
-    "next_p0": "ENGINEER_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_DEFAULT_OFF"
+    "id": "ENGINEER_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_DEFAULT_OFF",
+    "status": "COMPLETE_DEFAULT_OFF_OPERATION_FACTORIZED_INPUT_BINDING_FULL_VALIDATED_PRODUCTION_RATE_AUTHORITY_REVIEW_NEXT",
+    "purpose": "Record FULL acceptance of default-off input binding presence/address operation factorization.",
+    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_OPERATION_PRODUCTION_RATE_AUTHORITY_SOURCE_FIRST"
   },
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_ENGINEERING_ADMISSION",
+  "active_experiment_id": "ENGINEER_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_DEFAULT_OFF",
   "next_experiment_ids": [
-    "ENGINEER_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_DEFAULT_OFF"
+    "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_OPERATION_PRODUCTION_RATE_AUTHORITY_SOURCE_FIRST"
   ],
-  "active_iteration_source": "docs/迭代/v0.560_generic_subject_vm_input_binding_state_address_mutation_factorization_engineering_admission_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.561_generic_subject_vm_input_binding_presence_address_operation_factorization工程实现.md",
   "hard_blocks": [
     "TOPO-T0"
   ],

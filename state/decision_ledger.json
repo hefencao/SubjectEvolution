@@ -6024,6 +6024,18 @@
         "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING-ADMISSION"
       ],
       "next_p0": "ENGINEER_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_DEFAULT_OFF"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING",
+      "experiment_id": "ENGINEER_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_DEFAULT_OFF",
+      "status": "ACCEPT_DEFAULT_OFF_OPERATION_FACTORIZED_INPUT_BINDING_FULL_VALIDATED_RATE_AUTHORITY_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.561_generic_subject_vm_input_binding_presence_address_operation_factorization工程实现.md",
+      "decision": "Accept the default-off shared input binding presence/address operation factorization after mandatory FULL. Preserve legacy flat and v0.556 tree+q compatibility, flat genotype/checkpoint/recombination ABI, and additive accounting. Do not guess or activate production mutation rates. Next perform a zero-Simulation review of task-neutral presence/address production rate and standing/ecological profile authority; fresh supply, Selection and V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING-ADMISSION",
+        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_OPERATION_PRODUCTION_RATE_AUTHORITY_SOURCE_FIRST"
     }
   ]
 }

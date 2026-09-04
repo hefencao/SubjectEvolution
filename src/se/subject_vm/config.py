@@ -195,6 +195,7 @@ SUBJECT_VM_TOPOLOGY_EVOLUTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_TOPOLOGY_EVOLUTION_SCHEMA = "bounded-heritable-graph-structure-v1"
 SUBJECT_VM_INPUT_ADDRESS_MUTATION_LEGACY_FLAT_SCHEMA = "legacy-flat-v1"
 SUBJECT_VM_INPUT_ADDRESS_MUTATION_SCHEMA_TREE_SCHEMA = "schema-factorized-tree-v1"
+SUBJECT_VM_INPUT_ADDRESS_MUTATION_OPERATIONS_SCHEMA = "schema-factorized-operations-v1"
 SUBJECT_VM_NODE_LOCAL_MUTATION_LINKAGE_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_NODE_LOCAL_MUTATION_LINKAGE_SCHEMA = "generic-node-local-birth-mutation-host-linkage-v1"
 SUBJECT_VM_TOPOLOGY_PHYSICAL_COST_DISABLED_SCHEMA = "disabled"
@@ -1231,6 +1232,7 @@ class SubjectVMTopologyEvolutionConfig:
     node_input_probability: float = 0.0
     node_input_address_mutation_schema: str = SUBJECT_VM_INPUT_ADDRESS_MUTATION_LEGACY_FLAT_SCHEMA
     node_input_disable_probability: float = 0.0
+    node_input_presence_probability: float = 0.0
     node_trace_probability: float = 0.0
     node_output_probability: float = 0.0
     node_modulation_probability: float = 0.0
@@ -2369,7 +2371,7 @@ def _load_topology_evolution_config(raw: Any) -> SubjectVMTopologyEvolutionConfi
         "node_expression_probability", "node_operator_probability",
         "node_phase_probability", "node_period_probability", "node_bias_probability",
         "bias_mutation_std", "bias_min", "bias_max",
-        "node_input_probability", "node_input_address_mutation_schema", "node_input_disable_probability",
+        "node_input_probability", "node_input_address_mutation_schema", "node_input_disable_probability", "node_input_presence_probability",
         "node_trace_probability", "node_output_probability",
         "node_modulation_probability", "node_retention_probability",
         "retention_mutation_std", "retention_min", "retention_max",
@@ -2400,6 +2402,7 @@ def _load_topology_evolution_config(raw: Any) -> SubjectVMTopologyEvolutionConfi
             raw.get("node_input_address_mutation_schema", SUBJECT_VM_INPUT_ADDRESS_MUTATION_LEGACY_FLAT_SCHEMA)
         ),
         node_input_disable_probability=float(raw.get("node_input_disable_probability", 0.0)),
+        node_input_presence_probability=float(raw.get("node_input_presence_probability", 0.0)),
         node_trace_probability=float(raw.get("node_trace_probability", 0.0)),
         node_output_probability=float(raw.get("node_output_probability", 0.0)),
         node_modulation_probability=float(raw.get("node_modulation_probability", 0.0)),
@@ -3508,7 +3511,7 @@ def _validate_topology_evolution(cfg: SubjectVMTopologyEvolutionConfig, *, subje
     for name in (
         "mutation_probability", "node_expression_probability", "node_operator_probability",
         "node_phase_probability", "node_period_probability", "node_bias_probability",
-        "node_input_probability", "node_trace_probability", "node_output_probability",
+        "node_input_probability", "node_input_presence_probability", "node_trace_probability", "node_output_probability",
         "node_modulation_probability", "node_retention_probability",
         "edge_expression_probability", "edge_routing_probability", "edge_parameter_probability",
     ):
@@ -3519,16 +3522,22 @@ def _validate_topology_evolution(cfg: SubjectVMTopologyEvolutionConfig, *, subje
     if input_address_schema not in {
         SUBJECT_VM_INPUT_ADDRESS_MUTATION_LEGACY_FLAT_SCHEMA,
         SUBJECT_VM_INPUT_ADDRESS_MUTATION_SCHEMA_TREE_SCHEMA,
+        SUBJECT_VM_INPUT_ADDRESS_MUTATION_OPERATIONS_SCHEMA,
     }:
         raise ValueError("subject_vm topology node input address mutation schema is unsupported")
     input_disable_probability = float(cfg.node_input_disable_probability)
     if not 0.0 <= input_disable_probability <= 1.0:
         raise ValueError("subject_vm topology node input disable probability must be in [0, 1]")
-    if (
-        input_address_schema == SUBJECT_VM_INPUT_ADDRESS_MUTATION_LEGACY_FLAT_SCHEMA
-        and input_disable_probability != 0.0
-    ):
+    input_presence_probability = float(cfg.node_input_presence_probability)
+    if input_address_schema in {
+        SUBJECT_VM_INPUT_ADDRESS_MUTATION_LEGACY_FLAT_SCHEMA,
+        SUBJECT_VM_INPUT_ADDRESS_MUTATION_SCHEMA_TREE_SCHEMA,
+    } and input_presence_probability != 0.0:
+        raise ValueError("legacy-flat/tree-q subject_vm input mutation requires node_input_presence_probability=0")
+    if input_address_schema == SUBJECT_VM_INPUT_ADDRESS_MUTATION_LEGACY_FLAT_SCHEMA and input_disable_probability != 0.0:
         raise ValueError("legacy-flat subject_vm input mutation requires node_input_disable_probability=0")
+    if input_address_schema == SUBJECT_VM_INPUT_ADDRESS_MUTATION_OPERATIONS_SCHEMA and input_disable_probability != 0.0:
+        raise ValueError("operation-factorized subject_vm input mutation requires node_input_disable_probability=0")
     if float(cfg.node_trace_probability) > 0.0:
         if not subject_vm.trace_enabled or int(subject_vm.trace.token_width) <= 0:
             raise ValueError("subject_vm topology node trace mutation requires an enabled trace token surface")
@@ -4959,6 +4968,10 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
             topology_section.get("node_trace_probability", 0.0)
         ) == 0.0:
             topology_section.pop("node_trace_probability", None)
+        if isinstance(topology_section, dict) and float(
+            topology_section.get("node_input_presence_probability", 0.0)
+        ) == 0.0:
+            topology_section.pop("node_input_presence_probability", None)
         if (
             isinstance(topology_section, dict)
             and topology_section.get(
@@ -5125,6 +5138,7 @@ __all__ = [
     "SUBJECT_VM_TOPOLOGY_EVOLUTION_SCHEMA",
     "SUBJECT_VM_INPUT_ADDRESS_MUTATION_LEGACY_FLAT_SCHEMA",
     "SUBJECT_VM_INPUT_ADDRESS_MUTATION_SCHEMA_TREE_SCHEMA",
+    "SUBJECT_VM_INPUT_ADDRESS_MUTATION_OPERATIONS_SCHEMA",
     "SUBJECT_VM_NODE_LOCAL_MUTATION_LINKAGE_DISABLED_SCHEMA",
     "SUBJECT_VM_NODE_LOCAL_MUTATION_LINKAGE_SCHEMA",
     "SUBJECT_VM_TOPOLOGY_PHYSICAL_COST_DISABLED_SCHEMA",

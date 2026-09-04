@@ -688,7 +688,7 @@
     },
     {
       "id": "CAP-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
-      "status": "DEVELOPMENT_SUPPORTED_INPUT_PRESENCE_ADDRESS_OPERATION_SHARED_ENGINEERING_ADMITTED_DEFAULT_OFF_FULL_REQUIRED",
+      "status": "DEVELOPMENT_SUPPORTED_INPUT_PRESENCE_ADDRESS_OPERATION_FULL_ACCEPTED_RATE_AUTHORITY_REVIEW_NEXT",
       "owner": "Existing ActionIntentBatch/ordinary conflict resolver plus world-owned stable-entity materialization; graph candidate provenance is attached only when canonical Action agrees with the ordinary policy proposal",
       "evidence_ids": [
         "EVID-SUBJECT-NN-WORLD-INTENT-OWNER-AUDIT",
@@ -728,10 +728,11 @@
         "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-PRODUCTION-ACTIVATION-REVIEW",
         "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-MECHANISM-REVIEW",
         "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-PREFLIGHT",
-        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING-ADMISSION"
+        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING-ADMISSION",
+        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING"
       ],
-      "supports": "The flat-state presence/address operation contract is mechanically qualified and now admitted for default-off shared engineering under a new explicit schema, while legacy flat and v0.556 tree+q modes remain compatibility surfaces.",
-      "does_not_support": "Implementation acceptance still requires 0.283.0 shared engineering plus bounded FULL. Production rates, genotype expansion, fresh ecological supply, movement/contact/fitness benefit, Selection and V7 remain unqualified."
+      "supports": "Default-off operation-factorized input binding engineering is FULL-accepted at 0.283.0 with legacy/tree-q compatibility and flat genotype preserved.",
+      "does_not_support": "Production presence/address rates, natural supply, movement/contact/fitness benefit, Selection and V7 remain unqualified; next is a zero-Simulation rate/profile authority review."
     },
     {
       "id": "CAP-SUBJECT-NN-PREMASK-RESOURCE-EXCHANGE-CONTROL",
