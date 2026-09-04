@@ -18650,6 +18650,47 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-PIPELINE-PREFLIGHT"
       ],
       "claim_boundary": "Source-first preregistration design only; no fresh identity or world step is consumed."
+    },
+    {
+      "id": "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC",
+      "evidence_class": "PREREGISTRATION",
+      "status": "TARGET_FROZEN_FRESH_426XXX_ONE_ARM_WORLD_DIAGNOSTIC",
+      "source_doc": "docs/迭代/v0.588_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "fresh_seed_range": [
+          426101,
+          426132
+        ],
+        "source_count": 32,
+        "world_steps_per_source": 1024,
+        "maximum_total_world_steps": 32768,
+        "standing_entity_id_range": [
+          426400001,
+          426402304
+        ],
+        "standing_subject_id_range": [
+          426500001,
+          426502304
+        ],
+        "target_canonical_sha256": "0e505376033c20c5d9a4a5f0d697adf197d0cf51369c18ccb06af8911634405a",
+        "target_file_sha256": "4422be92648c9cedfa9d67a0989fda7901ca85b6c37a3528a4b6b734d2eac83b",
+        "source_identity_count": 20,
+        "raw_computes_basis_rank": false,
+        "next_component": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC"
+      },
+      "artifacts": [
+        "docs/迭代/v0.588_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic预注册.md",
+        "studies/cognition_entity_targeted_movement_basis_invariant_world_diagnostic_v1/target.json",
+        "studies/cognition_entity_targeted_movement_basis_invariant_world_diagnostic_v1/fresh_identity_audit.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-PREREGISTRATION-REVIEW"
+      ],
+      "claim_boundary": "Prospective preregistration only; no fresh426 world step or scientific direction has been observed."
     }
   ]
 }

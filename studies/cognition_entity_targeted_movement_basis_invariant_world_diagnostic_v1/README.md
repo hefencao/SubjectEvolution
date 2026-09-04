@@ -1,0 +1,3 @@
+# Current-observed basis-invariant movement world diagnostic v1
+
+Fresh one-arm recording-only diagnostic on the current462D unified SubjectVM. Each source receives three generations of outcome-free standing topology variation, then 1024 ordinary ecological world steps with the repaired study-local bearing-expression cut and the frozen target-reference/currentness recorder. Raw execution persists result-blind final-alive structural snapshots only; the independent assessor computes the frozen breadth/currentness classification and the full-token basis-invariant causal-rank sidecar. Selection/V7 remain HOLD.

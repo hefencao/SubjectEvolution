@@ -1,0 +1,1 @@
+Use `python contract_cli.py` only if present in a future maintenance unit; normal execution is `python run_panel.py run-panel --target target.json --result-root <frozen> --log-dir <frozen> --max-workers 16`, followed in a separate unit by `python independent_assessment.py --target target.json --result-root <frozen>`. The frozen runner and assessor are single-use.

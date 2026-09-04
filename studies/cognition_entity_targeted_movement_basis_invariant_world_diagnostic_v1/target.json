@@ -1,0 +1,188 @@
+{
+  "schema": "se-cognition-entity-targeted-movement-basis-invariant-world-diagnostic-target-v1",
+  "study_id": "COGNITION_ENTITY_TARGETED_MOVEMENT_BASIS_INVARIANT_WORLD_DIAGNOSTIC_V1",
+  "seeds": [
+    426101,
+    426102,
+    426103,
+    426104,
+    426105,
+    426106,
+    426107,
+    426108,
+    426109,
+    426110,
+    426111,
+    426112,
+    426113,
+    426114,
+    426115,
+    426116,
+    426117,
+    426118,
+    426119,
+    426120,
+    426121,
+    426122,
+    426123,
+    426124,
+    426125,
+    426126,
+    426127,
+    426128,
+    426129,
+    426130,
+    426131,
+    426132
+  ],
+  "source_count": 32,
+  "world_steps_per_source": 1024,
+  "maximum_total_world_steps": 32768,
+  "standing_generations": 3,
+  "standing_owner_probability": 0.75,
+  "ecological_owner_probability": 0.01,
+  "input_width": 462,
+  "trace_width": 24,
+  "topology_physical_cost_enabled": true,
+  "recording_only": true,
+  "arm_count": 1,
+  "breadth_metrics": {
+    "move_social_candidate": "move_social_candidate",
+    "external_reference_supply": "move_social_external_reference_any",
+    "graph_external_selection": "move_social_single_external_selection",
+    "same_record_external_selection_present": "move_social_single_external_selected_present",
+    "direct_external_bound": "move_social_direct_external_bound",
+    "external_bound_all_routes": "move_social_external_bound"
+  },
+  "breadth_factor_rule": "Among sources with any MOVE_SOCIAL candidate, compare source support for same-record external working-set reference supply vs graph exact-one external-slot selection. Lower support is the scarcer breadth dimension; equal support is a tie.",
+  "breadth_tie_rule": "explicit tie; no arbitrary winner",
+  "breadth_factor_scope": "Supply-vs-selection primary compares the direct entity-reference-port factors only; ObjectiveItem continuation and other external binding routes are reported separately and cannot redefine or rescue the breadth classification.",
+  "currentness_metrics": {
+    "external_bound_current_prebind": "move_social_external_bound_current",
+    "external_bound_retained_prebind": "move_social_external_bound_retained_only",
+    "external_requested": "movement_requested_external",
+    "external_current_observed": "movement_current_observed_external",
+    "external_valid": "movement_valid_external"
+  },
+  "reference_age_bucket_count": 24,
+  "basis_invariant_sidecar": {
+    "sample_limit_per_source": 24,
+    "maximum_panel_endpoints": 768,
+    "sampling": "sha256(source_seed|stable_entity_id) first24 final-alive; all if fewer",
+    "carrier_shape": [
+      4,
+      192
+    ],
+    "horizon_ticks": 8,
+    "full_trace_width": 24,
+    "support": "rank>=1",
+    "pass_fail_threshold": null,
+    "cannot_redefine_primary": true
+  },
+  "standing_identity": {
+    "entity_range": [
+      426400001,
+      426402304
+    ],
+    "subject_range": [
+      426500001,
+      426502304
+    ],
+    "mapping": "source_index*72+(generation-1)*24+row"
+  },
+  "fresh_identity_audit_file_sha256": "58b13ba3d97965728f356eac0a2f9da80566ec136e8520682db89901545f8d44",
+  "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_basis_invariant_world_diagnostic_v1",
+  "log_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_basis_invariant_world_diagnostic_v1_logs",
+  "run_until_positive": false,
+  "source_replacement": false,
+  "window_extension": false,
+  "parameter_changes": false,
+  "raw_computes_basis_rank": false,
+  "raw_scientific_assessment_performed": false,
+  "contact_effect_requalification": false,
+  "selection_qualification": false,
+  "V7_authorized": false,
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.587_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic_preregistration_source-first审查.md",
+      "sha256": "2a1a09fc0bab81842780774c9bd5587eda8014b151bfbbd7719413495e18365a"
+    },
+    {
+      "path": "docs/迭代/v0.588_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic预注册.md",
+      "sha256": "7955bdebdb203a37793e8ef0e943526c549d972ddeabdd6b6f05fdc68d1407c3"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_basis_invariant_world_diagnostic_pipeline_preflight_v1/preflight.json",
+      "sha256": "1248d5883a19969e272eb5f4cfdded9d5d129470a8d789ae828f81299602665e"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_target_reference_binding_currentness_diagnostic_v1/recorder.py",
+      "sha256": "1d9307f485557b971c88309e28510c98bc7eee7826dcb43fb62c50389ff8ca5b"
+    },
+    {
+      "path": "src/se/runtime/entity_targeted_movement.py",
+      "sha256": "812ea7867c3cefb2b93cc1a83f0493f82191fea65ab3987a78375cd896fca834"
+    },
+    {
+      "path": "src/se/intents.py",
+      "sha256": "8db61890cac3f04c37b835cb79569d7a3480a54c416aca398461929121dbfdfc"
+    },
+    {
+      "path": "src/se/runtime/sim.py",
+      "sha256": "89618d6a44b26d7ebafbce3710fb37bf40eb802e047ded2d6d52d6045b28e626"
+    },
+    {
+      "path": "src/se/subject_vm/profiles.py",
+      "sha256": "d0f2298789bd003c597b8a70f588dde8d32b2486ed6b6d987790c3ddf7b18ba3"
+    },
+    {
+      "path": "src/se/subject_vm/lifecycle.py",
+      "sha256": "f70453e2405a0a4432ba74c713d4a4f28f5715fd716d399109a70137f0215c18"
+    },
+    {
+      "path": "src/se/subject_vm/activation.py",
+      "sha256": "92f4e72ecac819bfaf7a72888420f2512fee648c4bc34358dc5952d1173d73e1"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_feedback_mixing_standing_variation.py",
+      "sha256": "c251e11da99e4622d83311724700ecc4a78bde9a8ab1ec91ba7fff35e152c386"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_basis_invariant_world_diagnostic_v1/fresh_identity_audit.json",
+      "sha256": "58b13ba3d97965728f356eac0a2f9da80566ec136e8520682db89901545f8d44"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_basis_invariant_world_diagnostic_v1/repaired_bearing_cut.py",
+      "sha256": "14bf2e2c89c2bdda439e942a289d52a92b2cc8179d3131aa44b0ad1dbcd8bf7f"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_basis_invariant_world_diagnostic_v1/pipeline.py",
+      "sha256": "0d005d22fccddfb8441045b1cbc901806dae5bb343cf607f13b072520952b421"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_basis_invariant_world_diagnostic_v1/contract.py",
+      "sha256": "6997844abe4716e9c6370b72042d32e5867b9deec91ed7037ccc045ff32a5135"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_basis_invariant_world_diagnostic_v1/run_panel.py",
+      "sha256": "ed6639fb34534958981ba699ec7b095fcfed1578f3f692d8e4cb64baf0ebcf7e"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_basis_invariant_world_diagnostic_v1/independent_assessment.py",
+      "sha256": "79a766ff9160975225d1090786cb5366b784edb6f94210759f949120f52804a9"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_basis_invariant_world_diagnostic_v1/test_contract.py",
+      "sha256": "68ec59b1b024e02dfca4f4af9a484ebe52cec664529ce6b0bc44bb3ac1971ee9"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_basis_invariant_world_diagnostic_v1/README.md",
+      "sha256": "4a2f558cf9f8f83878b8edd5a5a11da5e4fee99b0b1890ff0fc121073f80fe73"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_basis_invariant_world_diagnostic_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "860a4ff96131301c31de243cc3cf542bca2da8b34ede3e4a6b360b9ca634f739"
+    }
+  ],
+  "canonical_sha256": "0e505376033c20c5d9a4a5f0d697adf197d0cf51369c18ccb06af8911634405a"
+}

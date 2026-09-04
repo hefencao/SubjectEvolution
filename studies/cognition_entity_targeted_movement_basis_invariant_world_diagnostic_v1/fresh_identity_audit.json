@@ -1,0 +1,16 @@
+{
+  "schema": "se-cognition-entity-targeted-movement-basis-invariant-world-diagnostic-fresh-identity-audit-v1",
+  "audit_order": "prospective-before-study-seed-token-write",
+  "candidate_seed_range": [426101, 426132],
+  "standing_entity_id_range": [426400001, 426402304],
+  "standing_subject_id_range": [426500001, 426502304],
+  "standing_child_identity_count_per_namespace": 2304,
+  "git_text_collision_count": 0,
+  "git_path_collision_count": 0,
+  "external_bounded_text_collision_count": 0,
+  "external_path_collision_count": 0,
+  "candidate_result_root_absent": true,
+  "first_clean_family": true,
+  "later_family_search_performed": false,
+  "fresh_family_selected": true
+}
