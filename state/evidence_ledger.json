@@ -18975,6 +18975,37 @@
         "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-DESIGN-REVIEW"
       ],
       "claim_boundary": "Nonfresh mechanical recorder qualification only. Mechanical stage counts are not scientific evidence and no fresh execution/mechanism is authorized."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-FRESH-INFORMATION-VALUE-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_FRESH_DIAGNOSTIC_INFORMATION_VALUE_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "FRESH_32X256_GENERIC_COACTIVATION_DIAGNOSTIC_INFORMATION_VALUE_POSITIVE",
+      "source_doc": "docs/迭代/v0.596_generic_subject_vm_operation_token_candidate_time_coactivation_fresh_diagnostic_information_value_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "classification": "FRESH_32X256_GENERIC_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC_INFORMATION_VALUE_POSITIVE_PREREGISTRATION_NEXT",
+        "dedicated_fresh_diagnostic_authorized": true,
+        "same_next_action_across_results": false,
+        "source_count": 32,
+        "world_steps_per_source": 256,
+        "maximum_world_steps": 8192,
+        "relative_world_step_budget_vs_fresh426": 0.25,
+        "fresh_family_selected": false,
+        "review_canonical_sha256": "ae8ed0ffacb42935efc2f8112733f59e377cd0b4073d64060981654dc51daee5",
+        "review_file_sha256": "428beb5b5ed8b2ef4493e3427c5154cf43c20376aae207686f4675a10fdbdcbb",
+        "next_component": "PREREGISTER_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC"
+      },
+      "artifacts": [
+        "docs/迭代/v0.596_generic_subject_vm_operation_token_candidate_time_coactivation_fresh_diagnostic_information_value_source-first审查.md",
+        "studies/cognition_subject_vm_operation_token_candidate_time_coactivation_fresh_information_value_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-RECORDER-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation information-value review only. It authorizes prospective preregistration, not a mechanism/capability claim; no fresh identity is selected yet."
     }
   ]
 }

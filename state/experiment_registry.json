@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC_RECORDER",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_FRESH_DIAGNOSTIC_INFORMATION_VALUE_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_FRESH_DIAGNOSTIC_INFORMATION_VALUE_SOURCE_FIRST"
+    "PREREGISTER_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC"
   ],
   "experiments": [
     {
@@ -36918,12 +36918,12 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_FRESH_DIAGNOSTIC_INFORMATION_VALUE_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_FRESH_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC_INFORMATION_VALUE_REVIEW",
+      "status": "COMPLETE_FRESH_32X256_DIAGNOSTIC_INFORMATION_VALUE_POSITIVE_PREREGISTRATION_NEXT",
       "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
       "new_mechanism": false,
       "purpose": "Decide whether the recorder-qualified candidate-time coactivation diagnostic adds enough decision information to justify a new fresh family, and if so freeze the smallest source/horizon/raw-assessment contract before preregistration.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC_RECORDER",
-      "source_doc": "docs/迭代/v0.595_generic_subject_vm_operation_token_candidate_time_coactivation_diagnostic_recorder机械预检.md",
+      "source_doc": "docs/迭代/v0.596_generic_subject_vm_operation_token_candidate_time_coactivation_fresh_diagnostic_information_value_source-first审查.md",
       "stop_conditions": [
         "Zero-Simulation/source-first only; do not select fresh identity yet.",
         "Use v0.594 stage estimand and v0.595 bounded recorder; no metric invention from future data.",
@@ -36937,13 +36937,58 @@
         "shared_runtime_change": false,
         "future_fresh_family_selected": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "review_canonical_sha256": "ae8ed0ffacb42935efc2f8112733f59e377cd0b4073d64060981654dc51daee5",
+        "review_file_sha256": "428beb5b5ed8b2ef4493e3427c5154cf43c20376aae207686f4675a10fdbdcbb",
+        "dedicated_fresh_diagnostic_authorized": true,
+        "source_count": 32,
+        "world_steps_per_source": 256,
+        "maximum_world_steps": 8192,
+        "raw_and_assessment_separate": true
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-RECORDER-PREFLIGHT",
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-FRESH-INFORMATION-VALUE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Information-value review admits one new fresh exploratory candidate-time coactivation diagnostic because structural/execution/sign/exact-one/coexpression outcomes lead to different next mechanism reviews. Fixed budget is32×256=8192 world steps; no threshold or adaptive extension. Fresh identity remains unselected until preregistration.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC"
+      ]
+    },
+    {
+      "id": "PREREGISTER_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_PROSPECTIVE_FRESH_FAMILY_AUDIT_AND_TARGET_FREEZE",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Prospectively select the first clean fresh family and freeze the immutable32×256 candidate-time coactivation diagnostic target, including bounded streaming raw accounting and independent source-support assessment, without executing fresh science.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_FRESH_DIAGNOSTIC_INFORMATION_VALUE_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.596_generic_subject_vm_operation_token_candidate_time_coactivation_fresh_diagnostic_information_value_source-first审查.md",
+      "stop_conditions": [
+        "Only after v0.596 is canonical on main.",
+        "Audit one candidate family prospectively and stop at first clean family.",
+        "Freeze exactly32 sources×256 world steps with the same current-unified standing3→ecological profile; no threshold/window extension/source replacement.",
+        "Raw uses v0.595 bounded recorder and must not classify direction; assessment remains separate single-use.",
+        "No trace sampler/rate/generation/binder changes. Selection/V7 HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "future_fresh_family_selected": false,
+        "source_count": 32,
+        "world_steps_per_source": 256,
+        "maximum_world_steps": 8192,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-RECORDER-PREFLIGHT"
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-FRESH-INFORMATION-VALUE-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first fresh diagnostic information-value review.",
+      "result_summary": "Pending prospective fresh-family audit and immutable target freeze.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

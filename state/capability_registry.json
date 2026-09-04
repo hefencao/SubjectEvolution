@@ -688,7 +688,7 @@
     },
     {
       "id": "CAP-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
-      "status": "DEVELOPMENT_SUPPORTED_BOUNDED_CANDIDATE_TIME_COACTIVATION_RECORDER_QUALIFIED_INFORMATION_VALUE_REVIEW_NEXT",
+      "status": "DEVELOPMENT_SUPPORTED_FRESH_32X256_CANDIDATE_TIME_DIAGNOSTIC_PREREGISTRATION_NEXT",
       "owner": "Existing ActionIntentBatch/ordinary conflict resolver plus world-owned stable-entity materialization; graph candidate provenance is attached only when canonical Action agrees with the ordinary policy proposal",
       "evidence_ids": [
         "EVID-SUBJECT-NN-WORLD-INTENT-OWNER-AUDIT",
@@ -763,10 +763,11 @@
         "EVID-SUBJECT-NN-OPERATION-TOKEN-TRACE-PROJECTION-SEARCH-GEOMETRY-REVIEW",
         "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-OBSERVER-PREFLIGHT",
         "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-DESIGN-REVIEW",
-        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-RECORDER-PREFLIGHT"
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-RECORDER-PREFLIGHT",
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-FRESH-INFORMATION-VALUE-REVIEW"
       ],
-      "supports": "A bounded streaming recorder can now distinguish generic token structural supply, execution, sign/cancellation, exact-one consumer counts and cross-family coexpression at each cognition activation without persisting unbounded node tapes or changing world state.",
-      "does_not_support": "Mechanical recorder qualification does not justify fresh execution by itself, nor a trace sampler/rate/generation/binder repair, Selection or V7. Fresh diagnostic information value and minimum budget remain to be reviewed."
+      "supports": "The candidate-time stage diagnostic is mechanically observable and has positive information value: structural, execution, sign/cancellation, exact-one, coexpression and downstream-consumer outcomes imply different next architecture reviews. A fixed32×256 fresh exploratory budget is admitted prospectively.",
+      "does_not_support": "No fresh identity/result exists yet and no trace sampler/rate/generation/binder repair, capability qualification, Selection or V7 is authorized."
     },
     {
       "id": "CAP-SUBJECT-NN-PREMASK-RESOURCE-EXCHANGE-CONTROL",

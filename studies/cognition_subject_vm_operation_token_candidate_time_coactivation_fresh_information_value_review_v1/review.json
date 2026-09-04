@@ -1,0 +1,102 @@
+{
+  "authorities": {
+    "design_canonical_sha256": "1496c9d28d64da81c8906b8c30b52998c99309176ce8b92e42e1d1b9bb33c5c5",
+    "design_file_sha256": "01dcc25cf8ce9045e339f9af1db927816430068ab39ee6fcac558b8d9bad4323",
+    "recorder_preflight_canonical_sha256": "d92ad327ee0226ff209d94edd52f14ce0e329ecbcadab659f748613b64791d43",
+    "recorder_preflight_file_sha256": "0860ecddf79e9744178f0df33b7d19f014582f876cd09a637420d917b2987ac9"
+  },
+  "budget_alternatives": [
+    {
+      "decision": "reject",
+      "reason": "Cuts source heterogeneity by75%; useful only as development smoke, not enough for source-balanced mechanism classification.",
+      "sources": 8,
+      "steps": 256,
+      "world_steps": 2048
+    },
+    {
+      "decision": "reject",
+      "reason": "Halves source heterogeneity to save only4096 steps; fresh426 shows strong between-source concentration, so this risks conflating structural-source sparsity with stage loss.",
+      "sources": 16,
+      "steps": 256,
+      "world_steps": 4096
+    },
+    {
+      "decision": "reject",
+      "reason": "Latest frozen426 external-reference first hit was116, leaving only12 ticks margin and making the fixed window too sensitive to small timing drift.",
+      "sources": 32,
+      "steps": 128,
+      "world_steps": 4096
+    },
+    {
+      "decision": "admit",
+      "reason": "Preserves source heterogeneity and leaves140 ticks beyond the latest relevant frozen426 first hit while costing25% of the prior world-step budget.",
+      "sources": 32,
+      "steps": 256,
+      "world_steps": 8192
+    },
+    {
+      "decision": "reject",
+      "reason": "Lifetime-currentness horizon is unnecessary for a same-activation token-stage diagnostic and quadruples cost without changing the target estimand.",
+      "sources": 32,
+      "steps": 1024,
+      "world_steps": 32768
+    }
+  ],
+  "canonical_sha256": "ae8ed0ffacb42935efc2f8112733f59e377cd0b4073d64060981654dc51daee5",
+  "claim_boundary": "Zero-Simulation information-value review. It authorizes prospective preregistration of a fresh exploratory diagnostic, not a mechanism or capability qualification. No seed family is selected here; no trace sampler/rate/generation change, Selection or V7.",
+  "classification": "FRESH_32X256_GENERIC_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC_INFORMATION_VALUE_POSITIVE_PREREGISTRATION_NEXT",
+  "evidence_class": "SOURCE_FIRST_INFORMATION_VALUE_REVIEW",
+  "execution_governance": {
+    "assessment_closeout_validation": "governance + PARAMETER metadata only",
+    "assessment_has_no_pass_fail_gate": true,
+    "fresh_family_selected_here": false,
+    "independent_assessor_source_support_primary": true,
+    "raw_and_assessment_separate": true,
+    "raw_closeout_validation": "governance + PARAMETER metadata only",
+    "raw_does_not_classify_stage_loss": true,
+    "raw_persists_per_source_bounded_aggregates_only": true,
+    "runner_single_use": true
+  },
+  "fresh_scientific_runs": 0,
+  "frozen426_context": {
+    "basis_invariant_transfer_source_support": 7,
+    "fresh426_not_causal_control": true,
+    "latest_external_reference_first_hit": 116,
+    "latest_move_candidate_first_hit": 1,
+    "move_social_source_support": 4,
+    "used_for_horizon_bounding_not_success_threshold": true
+  },
+  "future_fresh_family_selected": false,
+  "information_value": {
+    "dedicated_fresh_diagnostic_authorized": true,
+    "exploratory_mechanism_diagnostic": true,
+    "formal_capability_qualification": false,
+    "result_to_next_action": {
+      "candidate_consumer_then_binding_loss": "existing binder/currentness chain",
+      "coexpression_loss": "cross-field dynamic composition review",
+      "exact_one_loss": "consumer ambiguity/sparsity review",
+      "execution_loss": "phase/operator/edge coactivation review",
+      "sign_or_cancellation_loss": "generic gate/sign dynamics review",
+      "structural_projection_loss": "generic standing-entry / hereditary structural-diversity review"
+    },
+    "same_next_action_across_results": false
+  },
+  "next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC",
+  "schema": "se-cognition-subject-vm-operation-token-candidate-time-coactivation-fresh-information-value-review-v1",
+  "selected_budget": {
+    "ecological_owner_probability": 0.01,
+    "maximum_world_steps": 8192,
+    "no_pass_fail_threshold": true,
+    "no_run_until_positive": true,
+    "no_source_replacement": true,
+    "no_window_extension": true,
+    "relative_world_step_budget_vs_fresh426": 0.25,
+    "source_count": 32,
+    "standing_generations": 3,
+    "standing_owner_probability": 0.75,
+    "world_steps_per_source": 256
+  },
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0
+}
