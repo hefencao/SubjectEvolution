@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_COMPOSITION_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_PIPELINE",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_PIPELINE"
+    "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_FUNCTIONAL_AUDIT_ESTIMAND_PREREGISTRATION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -35925,12 +35925,12 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_PIPELINE",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_NONFRESH_STANDING_ECOLOGICAL_FUNCTIONAL_SUPPLY_PIPELINE_PREFLIGHT",
+      "status": "COMPLETE_STANDING_ECOLOGICAL_SNAPSHOT_REPLAY_PIPELINE_MECHANICALLY_QUALIFIED_PREREGISTRATION_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically qualify the current operation-factorized outcome-free standing-entry three-generation pipeline followed by ordinary ecological continuation, endpoint snapshot persistence and the frozen functional replay assay before any new fresh audit.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_COMPOSITION_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.576_generic_subject_vm_standing_ecological_functional_supply_composition_source-first审查.md",
+      "source_doc": "docs/迭代/v0.577_generic_subject_vm_standing_ecological_functional_supply_pipeline机械预检.md",
       "stop_conditions": [
         "Nonfresh/zero-Simulation only; no fresh family selection.",
         "Use fixed identities and fixed lineage geometry; no run-until-positive or result-conditioned widening.",
@@ -35952,13 +35952,67 @@
         "operation_schema": "schema-factorized-operations-v1",
         "NGLK_enabled": true,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "preflight_canonical_sha256": "c141b7ac6f7c3e665a5e3c786111ac12e30d878d5ef015507c31086a27edc0b5",
+        "standing_births_total": 576,
+        "ecological_births_total": 420,
+        "endpoint_count": 192,
+        "standing_to_ecological_boundary_exact": true,
+        "snapshot_replay_exact": true,
+        "functional_result_used_as_gate": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-COMPOSITION-REVIEW",
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-PIPELINE-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Nonfresh combined production role-free bootstrap -> 3-generation standing -> ecological continuation -> endpoint snapshot -> functional replay pipeline is mechanically exact. Mechanical functional-positive count is non-scientific and non-gating.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_FUNCTIONAL_AUDIT_ESTIMAND_PREREGISTRATION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_FUNCTIONAL_AUDIT_ESTIMAND_PREREGISTRATION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIMULATION_STANDING_ECOLOGICAL_FUNCTIONAL_AUDIT_ESTIMAND_PREREGISTRATION_REVIEW",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Freeze the fresh standing+ecological functional-audit estimand, exact standing-entry and ecological continuation geometry, source-support interpretation, snapshot/raw identity and independent assessment boundary after combined mechanics qualified.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_PIPELINE",
+      "source_doc": "docs/迭代/v0.577_generic_subject_vm_standing_ecological_functional_supply_pipeline机械预检.md",
+      "stop_conditions": [
+        "Zero-Simulation/source-first only; do not select a fresh family yet.",
+        "Use production role-free standing bootstrap and exactly three standing generations; standing rate remains entry-only.",
+        "Reuse the realistic 1676 ecological opportunity mass unless source-first evidence invalidates that authority; do not enlarge for positives.",
+        "Primary must be source-balanced functional transfer support from all fixed endpoints, minimum-positive=0; no direct-motif gate.",
+        "Raw records/snapshots and independent functional assessment remain separate.",
+        "Do not tune schema/rates/slot weights from mechanical or historical positives.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "future_fresh_family_selected": false,
+        "standing_generations": 3,
+        "standing_owner_probability": 0.75,
+        "ecological_owner_probability": 0.01,
+        "functional_replay_horizon_ticks": 8,
+        "causal_matrix_shape": [
+          4,
+          4
+        ],
+        "minimum_positive_required": 0,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-COMPOSITION-REVIEW"
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-PIPELINE-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending combined standing→ecological→snapshot→functional-replay mechanical preflight.",
+      "result_summary": "Pending source-first freeze of the fresh standing+ecological functional audit contract.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

@@ -5,19 +5,19 @@
 
 ## 1. 当前主任务
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_COMPOSITION_SOURCE_FIRST`，状态为 **standing authority可复用 + current operations mechanics已资格化；combined pipeline preflight next**。
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_PIPELINE`，状态为 **standing→ecological→snapshot→functional replay 整链机械资格化；fresh estimand review next**。
 
-固定标题：`[MAIN-EXP] cognition: review SubjectVM standing plus ecological functional supply composition`。
+固定标题：`[MAIN-EXP] cognition: preflight SubjectVM standing ecological functional supply pipeline`。
 
 ## 2. 当前结论
 
-fresh424 ecological-only zero不能外推到完整production supply。历史production standing已在同一462维ABI/24 trace width下完成6144 births并观察到generic trace/downstream supply，NGLK same-identity cut也有因果证据；但历史input sampler是legacy flat，因此具体input-coordinate prevalence不可迁移。
+8个nonfresh mechanical sources完成576 standing births +420 ecological births +192 endpoints。production role-free bootstrap、3代standing、ecological结构切换、全endpoint snapshot/restore与8-tick 4×4 replay全部exact；standing有288 input/288 trace mutations，ecological也非静默。
 
-v0.563已在current operations schema下机械证明standing/ecological owner composition、NGLK host与input operations exact。缺的是 standing 3代→ecological continuation→snapshot→functional replay 的整链机械保真。
+mechanical functional-positive endpoints=0只是non-scientific sidecar，不改变资格结论，也不允许扩机械预算。
 
 ## 3. 类型化任务进度树
 
-- `[MAIN-EXP]`：v0.576 source-first review complete；combined pipeline preflight next。
+- `[MAIN-EXP]`：v0.577 combined pipeline preflight complete；fresh estimand/prereg review next。
 - `[BRANCH-EXP]`：无HOLD探索。
 - `[PARAM-EXP]`：无活动参数实验。
 - `[EVOLVE-ENV]`：无活动环境工程。
@@ -27,14 +27,14 @@ v0.563已在current operations schema下机械证明standing/ecological owner co
 
 ## 4. 下一唯一 P0
 
-`PREFLIGHT_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_PIPELINE`
+`REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_FUNCTIONAL_AUDIT_ESTIMAND_PREREGISTRATION_SOURCE_FIRST`
 
-nonfresh zero-Simulation mechanical preflight：固定identity完成standing 3代→ecological continuation→全endpoint snapshot→8-tick 4×4 replay；standing=0.75不得作为world ecological rate。
+zero-Simulation冻结fresh standing+ecological functional audit的source-balanced estimand、3代standing entry、1676 ecological continuation、all-endpoint snapshot与独立assessor合同；fresh family仍未选择。
 
 ## 5. 科学边界
 
-旧standing trace/NGLK authority可复用；旧legacy-flat input coordinate prevalence不可复用。current standing+ecological functional potential、自然使用、fitness、Selection/V7仍未资格化。
+整链mechanics已资格化；fresh full-profile functional prevalence、自然使用、fitness、Selection/V7仍未资格化。
 
 ## 6. validation governance
 
-source-first review只跑一个最终 `PARAMETER` authority profile；不叠加DOCS/全state suite。稳定治理锚点 **SG-11G4** / `12b18282` 保持。
+mechanical preflight只跑一个最终 `PARAMETER` authority profile；测试只构建一次完整pipeline并同时验证persisted canonical，不重复执行同一mechanical panel。稳定治理锚点 **SG-11G4** / `12b18282` 保持。

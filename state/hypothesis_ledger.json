@@ -2286,13 +2286,13 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_STANDING_AUTHORITY_REUSABLE_OPERATIONS_MECHANICS_QUALIFIED_COMBINED_PIPELINE_PREFLIGHT_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_STANDING_ECOLOGICAL_PIPELINE_MECHANICALLY_QUALIFIED_FRESH_ESTIMAND_REVIEW_NEXT_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "ECOLOGICAL_ONLY_SUPPLY_SPARSE_STANDING_ENTRY_NOT_YET_COMPOSED_CURRENT_SAMPLER",
+          "status": "FULL_STANDING_ECOLOGICAL_SUPPLY_SCIENCE_NOT_YET_RUN_PIPELINE_MECHANICS_QUALIFIED",
           "statement": "Ecological-only realistic supply lacks required coordinates, but outcome-free standing-entry authority exists. Current factorized input-coordinate prevalence must be established only after combined standing+ecological mechanics are preflighted.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
@@ -2362,7 +2362,8 @@
             "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-PRODUCTION-RATE-AUTHORITY-REVIEW",
             "EVID-SUBJECT-NN-INPUT-BINDING-PRODUCTION-PROFILE-PREFLIGHT",
             "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-FUNCTIONAL-ZERO-ATTRIBUTION",
-            "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-COMPOSITION-REVIEW"
+            "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-COMPOSITION-REVIEW",
+            "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-PIPELINE-PREFLIGHT"
           ],
           "next_experiment_ids": [
             "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_SOURCE_HEALTH_ESTIMAND_BUDGET"
@@ -2371,7 +2372,7 @@
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_STANDING_ECOLOGICAL_OWNERS_AND_NGLK_SUFFICIENT_FOR_PIPELINE_PREFLIGHT",
+          "status": "EXISTING_OWNERS_PIPELINE_MECHANICALLY_COMPLETE_NEW_OWNER_NOT_SUPPORTED",
           "statement": "No new owner is indicated: standing/ecological topology owners, NGLK, trace mutation and operations mechanics already exist and are independently qualified.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
@@ -2512,7 +2513,8 @@
             "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-PRODUCTION-RATE-AUTHORITY-REVIEW",
             "EVID-SUBJECT-NN-INPUT-BINDING-PRODUCTION-PROFILE-PREFLIGHT",
             "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-FUNCTIONAL-ZERO-ATTRIBUTION",
-            "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-COMPOSITION-REVIEW"
+            "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-COMPOSITION-REVIEW",
+            "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-PIPELINE-PREFLIGHT"
           ],
           "next_experiment_ids": [
             "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_SOURCE_HEALTH_ESTIMAND_BUDGET"
@@ -2698,7 +2700,7 @@
         {
           "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "COMBINED_PROFILE_NOT_YET_EXECUTED_MECHANICAL_COMPOSITION_NEXT",
+          "status": "FRESH_SOURCE_BALANCED_FUNCTIONAL_ESTIMAND_REVIEW_NEXT",
           "statement": "Ecological-only zero is identified at coordinate supply; full standing+ecological functional potential is not yet identifiable because the current operations sampler has not been composed across the full pipeline.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
@@ -2760,7 +2762,8 @@
             "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-ENGINEERING",
             "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-PRODUCTION-ACTIVATION-REVIEW",
             "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-FUNCTIONAL-ZERO-ATTRIBUTION",
-            "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-COMPOSITION-REVIEW"
+            "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-COMPOSITION-REVIEW",
+            "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-PIPELINE-PREFLIGHT"
           ],
           "next_experiment_ids": [
             "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_MECHANISM_ADMISSION"
@@ -2768,7 +2771,7 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_PIPELINE"
+        "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_FUNCTIONAL_AUDIT_ESTIMAND_PREREGISTRATION_SOURCE_FIRST"
       ],
       "note": "v0.517 mechanically qualifies expected replay config equality on the real formal config/checkpoint surface with wrong-horizon and model-drift fail-closed controls; 414xxx remains consumed and scientifically unassessed. Next is a new fresh replacement preregistration v2 with unchanged D_mix/dose/cost/horizon/gates; Selection/V7 HOLD."
     },
@@ -6155,7 +6158,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_PIPELINE"
+    "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_FUNCTIONAL_AUDIT_ESTIMAND_PREREGISTRATION_SOURCE_FIRST"
   ],
   "note": "414xxx is consumed by a single formal execution halt caused by frozen runner branch/common run.ticks comparison. No scientific assessment exists. Next is source-first runner repair; Selection/V7 HOLD."
 }

@@ -68,16 +68,16 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "REVIEW_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_COMPOSITION_SOURCE_FIRST",
-    "status": "COMPLETE_STANDING_AUTHORITY_REUSABLE_CURRENT_OPERATIONS_MECHANICS_QUALIFIED_COMBINED_PIPELINE_PREFLIGHT_NEXT",
-    "purpose": "Review existing standing-entry authority and current operations mechanics before composing a full functional-supply pipeline.",
-    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_PIPELINE"
+    "id": "PREFLIGHT_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_PIPELINE",
+    "status": "COMPLETE_STANDING_ECOLOGICAL_SNAPSHOT_REPLAY_PIPELINE_MECHANICALLY_QUALIFIED_PREREGISTRATION_REVIEW_NEXT",
+    "purpose": "Freeze exact combined standing→ecological functional-supply pipeline mechanics before fresh preregistration.",
+    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_FUNCTIONAL_AUDIT_ESTIMAND_PREREGISTRATION_SOURCE_FIRST"
   },
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_COMPOSITION_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_PIPELINE",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_PIPELINE"
+    "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_FUNCTIONAL_AUDIT_ESTIMAND_PREREGISTRATION_SOURCE_FIRST"
   ],
-  "active_iteration_source": "docs/迭代/v0.576_generic_subject_vm_standing_ecological_functional_supply_composition_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.577_generic_subject_vm_standing_ecological_functional_supply_pipeline机械预检.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
