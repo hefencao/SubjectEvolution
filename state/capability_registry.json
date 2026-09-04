@@ -688,7 +688,7 @@
     },
     {
       "id": "CAP-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
-      "status": "DEVELOPMENT_SUPPORTED_SCHEMA_FACTORIZED_INPUT_ADDRESS_ENGINEERING_ACCEPTED_ACTIVATION_AUTHORITY_REVIEW_NEXT",
+      "status": "DEVELOPMENT_SUPPORTED_FACTORIZED_ADDRESS_ENGINEERING_ACCEPTED_INPUT_PRUNING_Q_AUTHORITY_BLOCKED_OPERATION_FACTORIZATION_REVIEW_NEXT",
       "owner": "Existing ActionIntentBatch/ordinary conflict resolver plus world-owned stable-entity materialization; graph candidate provenance is attached only when canonical Action agrees with the ordinary policy proposal",
       "evidence_ids": [
         "EVID-SUBJECT-NN-WORLD-INTENT-OWNER-AUDIT",
@@ -724,10 +724,11 @@
         "EVID-SUBJECT-NN-GENERIC-INPUT-ADDRESS-SEARCH-GEOMETRY-REVIEW",
         "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-PREFLIGHT",
         "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-MECHANISM-ADMISSION",
-        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-ENGINEERING"
+        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-ENGINEERING",
+        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-PRODUCTION-ACTIVATION-REVIEW"
       ],
-      "supports": "The generic schema-factorized input-address mutation mechanism is accepted default-off after mandatory FULL: production configured-ABI descriptors resolve exactly to existing flat ports, legacy flat/default deterministic behavior remains intact, and factorized proposal geometry is isolated without changing storage/checkpoint/recombination ABI.",
-      "does_not_support": "Production disable/pruning q and scientific activation remain unqualified. No natural ecological supply, movement/contact/fitness benefit, local-retarget, latent factorized genotype, Selection or V7 is supported. Next is a zero-Simulation production activation/pruning authority review."
+      "supports": "Schema-factorized address proposal engineering is accepted and width-decoupled. Independent disable/pruning is a valid owner-local contract pattern, but no transferable numeric input-binding q authority exists in current project evidence.",
+      "does_not_support": "No production input-pruning q, outcome-guided q sweep, fresh supply, local-retarget/genotype expansion, Selection or V7 is qualified. Next is a zero-Simulation binding-state/address mutation-operation factorization review."
     },
     {
       "id": "CAP-SUBJECT-NN-PREMASK-RESOURCE-EXCHANGE-CONTROL",

@@ -5976,6 +5976,18 @@
         "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-ENGINEERING"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_PRODUCTION_ACTIVATION_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-PRODUCTION-ACTIVATION-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_PRODUCTION_ACTIVATION_SOURCE_FIRST",
+      "status": "BLOCK_NUMERIC_INPUT_PRUNING_Q_SELECTION_REVIEW_BINDING_STATE_ADDRESS_OPERATION_FACTORIZATION_NEXT",
+      "source_doc": "docs/迭代/v0.557_generic_subject_vm_schema_factorized_input_address_production_activation_pruning_authority_source-first审查.md",
+      "decision": "Do not select production node_input_disable_probability from SG-06A 1/17, frozen422 1/59, eligibility 0.05, current 1/463 or outcome-guided sweeps. Those values either encode historical ABI width or another owner-specific contract. Treat the remaining debt as generic mutation-operation factorization between binding presence and address retargeting; review whether this can stay on the existing flat genotype before admitting any genotype expansion. Fresh supply, Selection and V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-ENGINEERING",
+        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-PRODUCTION-ACTIVATION-REVIEW"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_MECHANISM_ADMISSION"
     }
   ]
 }

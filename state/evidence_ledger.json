@@ -17474,6 +17474,49 @@
       "claim_boundary": "Engineering evidence only. It establishes default-off shared implementation safety and compatibility under mandatory FULL. It does not select production pruning q, establish natural address supply, movement/contact/fitness benefit, Selection or V7.",
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/validation",
       "report_sha256": "846bbe9cb34b5edfb2db186ced210f80cbf886342c5ca4f49bef17693c7d3cf2"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-PRODUCTION-ACTIVATION-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_PRODUCTION_ACTIVATION_SOURCE_FIRST",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "status": "PRODUCTION_INPUT_PRUNING_NUMERIC_AUTHORITY_NOT_IDENTIFIED_GLOBAL_Q_SELECTION_BLOCKED",
+      "source_doc": "docs/迭代/v0.557_generic_subject_vm_schema_factorized_input_address_production_activation_pruning_authority_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "sg06a_base_input_width": 16,
+        "sg06a_implicit_disable_probability": 0.058823529411764705,
+        "sg06a_preregistered_disable_probability": false,
+        "frozen422_input_width": 58,
+        "frozen422_implicit_disable_probability": 0.01694915254237288,
+        "current_input_width": 462,
+        "current_legacy_implicit_disable_probability": 0.0021598272138228943,
+        "frozen422_to_current_disable_hazard_dilution": 7.8474576271186445,
+        "independent_disable_contract_precedent_present": true,
+        "eligibility_disable_anchor": 0.05,
+        "eligibility_numeric_anchor_transferable_to_input": false,
+        "factorized_q_zero_is_production_pruning_qualified": false,
+        "factorized_q_zero_input_owner_absorbing_when_node_expression_off": true,
+        "numeric_pruning_authority_identified": false,
+        "parameter_sweep_authorized": false,
+        "fresh_scientific_runs": 0,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_MECHANISM_ADMISSION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.557_generic_subject_vm_schema_factorized_input_address_production_activation_pruning_authority_source-first审查.md",
+        "src/se/subject_vm/lifecycle.py",
+        "src/se/subject_vm/config.py",
+        "src/se/subject_vm/input_address_mutation.py",
+        "protocols/targets/subject_vm_topology_evolution_sg06a_source_health_v1.json",
+        "docs/迭代/v0.431_existing_generic_birth_mutation_profiles_full_support_source-first审查.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-ENGINEERING"
+      ],
+      "claim_boundary": "Zero-Simulation source/parameter-authority review only. It blocks arbitrary production q selection and outcome-guided sweeps; it does not show that factorized input mutation is ineffective, select a pruning rate, require genotype expansion, qualify natural supply, Selection or V7."
     }
   ]
 }

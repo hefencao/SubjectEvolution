@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ENGINEER_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER_DEFAULT_OFF",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_PRODUCTION_ACTIVATION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_PRODUCTION_ACTIVATION_SOURCE_FIRST"
+    "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_MECHANISM_ADMISSION"
   ],
   "experiments": [
     {
@@ -34984,12 +34984,12 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_PRODUCTION_ACTIVATION_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIMULATION_PRODUCTION_ACTIVATION_AND_PRUNING_AUTHORITY_REVIEW",
+      "status": "COMPLETE_PRODUCTION_INPUT_PRUNING_NUMERIC_AUTHORITY_NOT_IDENTIFIED_OPERATION_FACTORIZATION_REVIEW_NEXT",
       "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
       "new_mechanism": false,
       "purpose": "Determine a role-neutral production activation and independent pruning/disable probability authority for the accepted schema-factorized input-address mutation sampler before any source-health or fresh ecological supply run.",
       "parent_experiment_id": "ENGINEER_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER_DEFAULT_OFF",
-      "source_doc": "docs/迭代/v0.556_generic_subject_vm_schema_factorized_input_address_sampler工程实现.md",
+      "source_doc": "docs/迭代/v0.557_generic_subject_vm_schema_factorized_input_address_production_activation_pruning_authority_source-first审查.md",
       "stop_conditions": [
         "Zero-Simulation/source-first only; do not run fresh science or source-health births in this review.",
         "Do not choose node_input_disable_probability from MOVE_SOCIAL/currentness/address-hit/contact/fitness outcomes.",
@@ -35010,13 +35010,53 @@
         "local_retarget_authorized": false,
         "latent_factorized_genotype_authorized": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "numeric_pruning_authority_identified": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-ENGINEERING",
+        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-PRODUCTION-ACTIVATION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation source review found no independent task-neutral numeric authority for input-binding pruning q. SG-06A 1/17, frozen422 1/59 and current 1/463 are width-snapshot consequences; eligibility 0.05 is owner-specific. q=0 is only a control/default and becomes input-owner absorbing in fixed-carrier node-expression-off profiles. Do not sweep q; review generic binding-state/address mutation-operation factorization next.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_MECHANISM_ADMISSION"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_MECHANISM_ADMISSION",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIMULATION_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_MECHANISM_REVIEW",
+      "evidence_class": "SOURCE_ARCHITECTURE_MECHANISM_ADMISSION",
+      "new_mechanism": false,
+      "purpose": "Review generic mutation-operation factorization between input binding presence and address retargeting, preferring the existing flat genotype and requiring task-neutral owner/parameter authority before any further shared engineering or parameter activation.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_PRODUCTION_ACTIVATION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.557_generic_subject_vm_schema_factorized_input_address_production_activation_pruning_authority_source-first审查.md",
+      "stop_conditions": [
+        "Zero-Simulation/source-first only; no fresh/source-health/ecological execution.",
+        "Do not choose operation weights from MOVE_SOCIAL/currentness/address/contact/fitness or other task-positive outcomes.",
+        "Prefer preserving existing flat node_input_port storage/checkpoint/recombination ABI unless source proves it cannot support the required generic operation factorization.",
+        "Compare binding-state edit and address-retarget ownership before proposing a new genotype field.",
+        "Do not reinterpret SG-06A 1/17, frozen422 1/59, eligibility 0.05 or current 1/463 as automatically transferable input-pruning authority.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "future_seed_family_selected": false,
+        "shared_runtime_change": false,
+        "task_outcome_weighting_allowed": false,
+        "production_disable_probability_selected": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-ENGINEERING"
+        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-PRODUCTION-ACTIVATION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation source-first review. Engineering is accepted, but production activation and pruning q remain intentionally unselected; no fresh supply or Selection is authorized.",
+      "result_summary": "Pending zero-Simulation mechanism review; no numeric q, parameter sweep, shared engineering, fresh supply or Selection is authorized.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

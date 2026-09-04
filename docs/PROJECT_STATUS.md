@@ -5,39 +5,24 @@
 
 ## 1. 当前主任务
 
-active experiment：`ENGINEER_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER_DEFAULT_OFF`，状态为 **default-off shared implementation accepted / mandatory FULL complete**。
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_PRODUCTION_ACTIVATION_SOURCE_FIRST`，状态为 **production input-pruning numeric authority not identified / global q selection blocked**。
 
-固定标题：`[EVOLVE-SUBJECT] cognition: add schema-factorized input address mutation sampler`。
+固定标题：`[MAIN-EXP] cognition: review SubjectVM input binding pruning authority`。
 
-## 2. implementation scope
+## 2. decisive source result
 
-已实现准入的最小 default-off 机制：
+- SG-06A 原始 Stage-2 width=16，旧 `1/17` disable hazard只是 hard-coded `17-way` categorical 副产品；其 prereg 明确冻结0.75/0.65等参数，却没有 q；
+- fresh422 width=58 → `1/59`、current width=462 → `1/463` 同样只是 ABI snapshot；58→462又把 pruning hazard稀释7.847×；
+- eligibility owner 的显式 `disable_probability=0.05` 证明独立 disable 合同可行，但该数值属于另一 hereditary field family，不能直接移植；
+- factorized q=0 只适合作default/control；在 node-expression-off fixed carrier中，input owner自身无法把active binding变回`-1`。
 
-- production-owned configured-ABI factorized input descriptor，最终 exact resolve 到现有 flat port；
-- topology config 新增显式 `legacy-flat-v1` / `schema-factorized-tree-v1` proposal schema 与独立 disable probability；
-- legacy flat 继续 default，并保持历史 stream `90/91/92/93`；
-- factorized proposal 只在显式 schema 下使用 isolated deterministic `700+` streams；
-- storage/checkpoint/recombination flat `node_input_port` genotype 不变；
-- local-retarget / latent factorized genotype 未实现；production q 未选择。
+因此没有合法 production numeric q authority，也不允许 outcome-guided q sweep。剩余一般债务是 **binding presence edit 与 address retarget mutation operation 尚未得到通用factorization**。
 
-## 3. engineering acceptance evidence
+## 3. 当前唯一 P0
 
-- new sampler + SG-06A/trace/NGLK：**24/24 PASS**；
-- unified F1/recombination/two-parent ABI：**45/45 PASS**；
-- legacy config identity/checkpoint：**6/6 PASS**；
-- current unified descriptor：**462/462 exact bijection**；
-- G016：**18 governed files PASS**；
-- mandatory core FULL：**292 files / 63/63 batches / 5 shards / 0 failure / 0 timeout，complete=true，passed=true**；
-- FULL source fingerprint：`15324ef6c6ad524aa95ebd65a690efadba3e049b49aabd6ffffe6bed5ceca550`；
-- external FULL report SHA：`846bbe9cb34b5edfb2db186ced210f80cbf886342c5ca4f49bef17693c7d3cf2`。
+`REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_MECHANISM_ADMISSION`
 
-治理单元 `4d430a49` 已先将工程 epoch 推进到 `0.281.0`；因此本实现相对新 canonical baseline `0.281.0` 推进到 **`0.282.0`**。
-
-## 4. 当前唯一 P0
-
-`REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_PRODUCTION_ACTIVATION_SOURCE_FIRST`
-
-zero-Simulation/source-first：先审 production activation 与独立 pruning/disable probability 的通用 authority。不得从 MOVE_SOCIAL/currentness/address-hit/contact/fitness 命中率反推 q；若没有 task-neutral authority，就保持 q 未选择并转 mechanical parameter-authority preflight。fresh ecological supply、Selection/V7 继续 HOLD。
+zero-Simulation/source-first mechanism review：优先在现有 flat genotype 上分解 role-neutral binding-state edit 与 address-retarget owner；只有 source 证明 flat representation不足才考虑 genotype扩展。fresh supply、Selection/V7继续HOLD。
 
 ## 5. 验证治理
 
@@ -51,9 +36,10 @@ workflow 已切换为 risk-based：accepted work unit 只跑一个最终 authori
 
 ## 7. 类型化任务进度树
 
-- **[EVOLVE-SUBJECT] complete**：default-off schema-factorized input-address mutation sampler，FULL accepted。
+- **[EVOLVE-SUBJECT] complete**：v0.556 default-off schema-factorized input-address mutation sampler，FULL accepted。
 - **[MAIN-EXP] complete**：v0.553 width coupling、v0.554 candidate preflight、v0.555 mechanism admission。
-- **[MAIN-EXP] next**：`REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_PRODUCTION_ACTIVATION_SOURCE_FIRST`；仍是 zero-Simulation source-first，不是 fresh scientific execution。
+- **[MAIN-EXP] complete**：v0.557 production activation/pruning authority review；numeric q authority未识别。
+- **[MAIN-EXP] next**：`REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_MECHANISM_ADMISSION`；仍是 zero-Simulation mechanism review。
 - **[DOC-GOV] complete**：`4d430a49` risk-based validation workflow。
 - **[ENGINEERING] no separate semantic-preserving unit**；**[EVOLVE-ENV] none**；**[BRANCH-EXP] none active**；**[PARAM-EXP] none active**。
 
@@ -63,4 +49,4 @@ workflow 已切换为 risk-based：accepted work unit 只跑一个最终 authori
 
 ## 9. Git 收口
 
-本单元 mandatory FULL 已 complete+passed；只补外部 report path/SHA 与 docs/state acceptance metadata，不重跑 FULL。governance check通过后按固定标题提交，并 ff-only 推进 canonical main。
+本单元无 shared/runtime/test 变化，不跑 FULL/203-state suite。按 risk-based workflow 只做 canonical governance check + PARAMETER no-test validation，随后按固定标题提交并 ff-only main。
