@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC",
+  "active_experiment_id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC",
   "next_experiment_ids": [
-    "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC"
+    "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC"
   ],
   "experiments": [
     {
@@ -36547,12 +36547,12 @@
     {
       "id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC",
       "type": "FORMAL_EXECUTION",
-      "status": "PENDING_SINGLE_USE_FRESH_426XXX_RAW_EXECUTION",
+      "status": "COMPLETE_RAW_32_OF_32_32768_WORLD_STEPS_768_ENDPOINT_SNAPSHOTS_ASSESSMENT_NEXT",
       "evidence_class": "RAW_EXECUTION",
       "new_mechanism": false,
       "purpose": "Execute the frozen fresh426 one-arm current-unified world diagnostic exactly once, persisting recorder payloads and result-blind final structural snapshots without scientific assessment or basis-rank computation.",
       "parent_experiment_id": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC",
-      "source_doc": "docs/迭代/v0.588_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic预注册.md",
+      "source_doc": "docs/迭代/v0.589_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic_raw执行.md",
       "stop_conditions": [
         "Only after v0.588 target is canonical on main.",
         "Verify target exact and result/log roots absent immediately before launch.",
@@ -36569,13 +36569,63 @@
         "raw_computes_basis_rank": false,
         "scientific_assessment_performed": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "fresh_seed_range": [
+          426101,
+          426132
+        ],
+        "completed_source_count": 32,
+        "world_steps_observed": 32768,
+        "sampled_endpoint_count": 768,
+        "snapshot_files_complete": 32,
+        "snapshot_total_bytes": 301494,
+        "raw_canonical_sha256": "fbc17d0be2cbcf36ceef4187c8f87dd8d2e8a7b82750e9a16a10b5eb50ec04d1",
+        "raw_file_sha256": "bbbb0415aecf92beb160b0ab9bafd7e68d8b7531fd808e14ce6c7aef373969a6",
+        "automatic_resume_rerun_overwrite": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-PREREGISTRATION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-RAW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Unique fresh426 raw complete: 32/32 sources,32768/32768 world steps,32 result-blind structural snapshots covering768 endpoints; basis rank and scientific assessment were not computed.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC"
+      ]
+    },
+    {
+      "id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC",
+      "type": "FORMAL_ASSESSMENT",
+      "status": "PENDING_SINGLE_USE_FRESH_426XXX_INDEPENDENT_ASSESSMENT",
+      "evidence_class": "FORMAL_ASSESSMENT",
+      "new_mechanism": false,
+      "purpose": "Independently assess the frozen fresh426 world-diagnostic raw once, applying the preregistered movement breadth/currentness rules and basis-invariant full-token trajectory-rank sidecar without changing raw execution.",
+      "parent_experiment_id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC",
+      "source_doc": "docs/迭代/v0.589_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic_raw执行.md",
+      "stop_conditions": [
+        "Only after v0.589 raw completeness is canonical on main.",
+        "Verify target/raw canonical identity, all32 seed record checksums and32 snapshot SHAs before assessment.",
+        "Require assessment/artifact-manifest absence immediately before the single-use assessor call.",
+        "Use only preregistered breadth/currentness rules and full-token basis-invariant rank; fresh422 remains descriptive, not a causal control.",
+        "Do not rerun raw, replace seeds, extend window or tune rates. Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "single_use": true,
+        "source_count": 32,
+        "world_steps": 32768,
+        "sampled_endpoint_count": 768,
+        "raw_canonical_sha256": "fbc17d0be2cbcf36ceef4187c8f87dd8d2e8a7b82750e9a16a10b5eb50ec04d1",
+        "raw_file_sha256": "bbbb0415aecf92beb160b0ab9bafd7e68d8b7531fd808e14ce6c7aef373969a6",
+        "assessment_invocations": 0,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-PREREGISTRATION"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-RAW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending unique fresh426 raw execution.",
+      "result_summary": "Pending unique independent assessment of frozen fresh426 raw.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

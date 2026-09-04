@@ -18691,6 +18691,41 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-PREREGISTRATION-REVIEW"
       ],
       "claim_boundary": "Prospective preregistration only; no fresh426 world step or scientific direction has been observed."
+    },
+    {
+      "id": "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-RAW",
+      "experiment_id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC",
+      "evidence_class": "RAW_EXECUTION",
+      "status": "RAW_COMPLETE_32_SOURCES_32768_WORLD_STEPS_768_ENDPOINTS",
+      "source_doc": "docs/迭代/v0.589_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic_raw执行.md",
+      "simulation_runs": 32,
+      "simulation_step_calls": 32768,
+      "formal": false,
+      "findings": {
+        "source_count": 32,
+        "world_steps": 32768,
+        "snapshot_files": 32,
+        "endpoint_count": 768,
+        "snapshot_total_bytes": 301494,
+        "seed_record_sha_exact_count": 32,
+        "raw_canonical_sha256": "fbc17d0be2cbcf36ceef4187c8f87dd8d2e8a7b82750e9a16a10b5eb50ec04d1",
+        "raw_file_sha256": "bbbb0415aecf92beb160b0ab9bafd7e68d8b7531fd808e14ce6c7aef373969a6",
+        "raw_computed_basis_rank": false,
+        "scientific_assessment_performed": false,
+        "automatic_resume_rerun_overwrite": false,
+        "next_component": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC"
+      },
+      "artifacts": [
+        "docs/迭代/v0.589_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic_raw执行.md",
+        "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_basis_invariant_world_diagnostic_v1/raw.json",
+        "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_basis_invariant_world_diagnostic_v1/seed_426101/final_endpoints.npz"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-PREREGISTRATION"
+      ],
+      "claim_boundary": "Raw completeness/identity evidence only. No breadth/currentness direction or basis-invariant rank was computed or interpreted; no movement-benefit, fitness, Selection or V7 claim.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_basis_invariant_world_diagnostic_v1",
+      "report_sha256": "bbbb0415aecf92beb160b0ab9bafd7e68d8b7531fd808e14ce6c7aef373969a6"
     }
   ]
 }
