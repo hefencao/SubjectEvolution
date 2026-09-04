@@ -688,7 +688,7 @@
     },
     {
       "id": "CAP-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
-      "status": "DEVELOPMENT_SUPPORTED_FRESH_424_RAW_ENDPOINT_SNAPSHOTS_COMPLETE_ASSESSMENT_NEXT",
+      "status": "DEVELOPMENT_SUPPORTED_ASSAY_QUALIFIED_FRESH_424_FUNCTIONAL_TRANSFER_NOT_OBSERVED_ATTRIBUTION_NEXT",
       "owner": "Existing ActionIntentBatch/ordinary conflict resolver plus world-owned stable-entity materialization; graph candidate provenance is attached only when canonical Action agrees with the ordinary policy proposal",
       "evidence_ids": [
         "EVID-SUBJECT-NN-WORLD-INTENT-OWNER-AUDIT",
@@ -741,10 +741,11 @@
         "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-CAUSAL-TRANSFER-AUDIT-DESIGN-REVIEW",
         "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-FUNCTIONAL-REPLAY-RECORDER-PREFLIGHT",
         "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-PREREGISTRATION",
-        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-RAW"
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-RAW",
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-ASSESSMENT"
       ],
-      "supports": "Fresh424 raw endpoint structural supply is complete and identity-exact under the frozen realistic-birth budget.",
-      "does_not_support": "Functional transfer direction is intentionally unread until independent assessment; natural use/task/fitness/Selection/V7 remain unqualified."
+      "supports": "Functional assay/recorder mechanics are qualified and fresh424 endpoint assessment is complete under the fixed realistic budget.",
+      "does_not_support": "No endpoint showed zero-state input→trace transfer in the fixed budget; the cause is not yet attributed and this does not establish impossibility, natural use, fitness, Selection or V7."
     },
     {
       "id": "CAP-SUBJECT-NN-PREMASK-RESOURCE-EXCHANGE-CONTROL",

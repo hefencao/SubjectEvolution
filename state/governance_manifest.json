@@ -68,16 +68,16 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "EXECUTE_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
-    "status": "COMPLETE_RAW_32_OF_32_1676_BIRTHS_768_ENDPOINT_SNAPSHOTS_ASSESSMENT_NEXT",
-    "purpose": "Record fresh424 raw completeness without functional interpretation.",
-    "next_p0": "ASSESS_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
+    "id": "ASSESS_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+    "status": "COMPLETE_FUNCTIONAL_INPUT_TRACE_TRANSFER_NOT_OBSERVED_FIXED_REALISTIC_BUDGET_ATTRIBUTION_NEXT",
+    "purpose": "Freeze the preregistered all-zero functional replay result before frozen-snapshot attribution.",
+    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TRACE_FUNCTIONAL_ZERO_ATTRIBUTION_SOURCE_FIRST"
   },
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+  "active_experiment_id": "ASSESS_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
   "next_experiment_ids": [
-    "ASSESS_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
+    "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TRACE_FUNCTIONAL_ZERO_ATTRIBUTION_SOURCE_FIRST"
   ],
-  "active_iteration_source": "docs/迭代/v0.573_generic_subject_vm_evolved_structure_input_to_trace_causal_transfer_raw执行.md",
+  "active_iteration_source": "docs/迭代/v0.574_generic_subject_vm_evolved_structure_input_to_trace_causal_transfer正式评估.md",
   "hard_blocks": [
     "TOPO-T0"
   ],

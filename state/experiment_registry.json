@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+  "active_experiment_id": "ASSESS_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
   "next_experiment_ids": [
-    "ASSESS_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
+    "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TRACE_FUNCTIONAL_ZERO_ATTRIBUTION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -35776,12 +35776,12 @@
     {
       "id": "ASSESS_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
       "type": "FORMAL_ASSESSMENT",
-      "status": "PENDING_SINGLE_USE_INDEPENDENT_FUNCTIONAL_REPLAY_ASSESSMENT",
+      "status": "COMPLETE_FUNCTIONAL_INPUT_TRACE_TRANSFER_NOT_OBSERVED_FIXED_REALISTIC_BUDGET_ATTRIBUTION_NEXT",
       "evidence_class": "FORMAL_ASSESSMENT",
       "new_mechanism": false,
       "purpose": "Independently replay all frozen fresh424 endpoint structures under the preregistered zero-state 8-tick 4x4 functional assay and classify source support without widening.",
       "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
-      "source_doc": "docs/迭代/v0.573_generic_subject_vm_evolved_structure_input_to_trace_causal_transfer_raw执行.md",
+      "source_doc": "docs/迭代/v0.574_generic_subject_vm_evolved_structure_input_to_trace_causal_transfer正式评估.md",
       "stop_conditions": [
         "Invoke the frozen assessor exactly once after raw closeout is canonical.",
         "Verify all raw/snapshot identities before functional replay.",
@@ -35803,13 +35803,60 @@
         "simulation_runs": 0,
         "simulation_step_calls": 0,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "assessment_canonical_sha256": "36f522a68943e46f39bafd29445546ee465ac8ae5748a9ad72892e0f17fc646b",
+        "assessment_file_sha256": "9845f3e5528f075d2f63913197f61e3ca516ce65967603723fd1e991679eb446",
+        "matrix_digest": "2aae7dc846aaf25f1cadf55f1666862046c6db9d65d84bdc07fa039dac405606",
+        "source_support_count": 0,
+        "endpoint_support_count": 0,
+        "diagonal_nonzero_entries": 0,
+        "off_diagonal_nonzero_entries": 0,
+        "max_effect": 0.0
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-RAW",
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-ASSESSMENT"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Frozen fresh424 functional replay found 0/32 source support and 0/768 endpoint support; all diagonal and off-diagonal 4x4 causal entries are zero. This is a fixed-budget zero-state structural functional-potential negative, not a natural-use or fitness claim.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TRACE_FUNCTIONAL_ZERO_ATTRIBUTION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TRACE_FUNCTIONAL_ZERO_ATTRIBUTION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIMULATION_FROZEN_ENDPOINT_FUNCTIONAL_ZERO_ATTRIBUTION",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Attribute the frozen fresh424 all-zero functional matrices by auditing external-current input supply, entity-reference trace supply, then graph reachability/path viability before any new experiment or repair.",
+      "parent_experiment_id": "ASSESS_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+      "source_doc": "docs/迭代/v0.574_generic_subject_vm_evolved_structure_input_to_trace_causal_transfer正式评估.md",
+      "stop_conditions": [
+        "Zero-Simulation/read-only frozen endpoint snapshots only.",
+        "Do not rerun raw or assessor.",
+        "Audit supply before reachability: external-current input coordinates, entity-reference trace coordinates, then graph path viability.",
+        "Do not widen fresh budget or tune generic/task-specific mutation rates.",
+        "Competing explanations first; no new mechanism without admission review.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "frozen424_rerun_authorized": false,
+        "assessor_rerun_authorized": false,
+        "task_specific_tuning": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-RAW"
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-ASSESSMENT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending unique independent functional replay assessment.",
+      "result_summary": "Pending frozen endpoint structural attribution of the all-zero functional replay result.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

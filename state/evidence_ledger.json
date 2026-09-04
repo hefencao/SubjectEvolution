@@ -18135,6 +18135,43 @@
       "claim_boundary": "Raw completeness/identity evidence only. No functional matrix was computed or interpreted; no natural-use/task/fitness/Selection/V7 claim.",
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_subject_vm_evolved_structure_input_trace_causal_transfer_v1",
       "report_sha256": "b1365bf7b7ad2e59b5abe3dcbb09346ef9c1d464588b59ed3ba1e75e889225dd"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-ASSESSMENT",
+      "experiment_id": "ASSESS_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+      "evidence_class": "FORMAL_ASSESSMENT",
+      "status": "FUNCTIONAL_INPUT_TRACE_TRANSFER_NOT_OBSERVED_FIXED_REALISTIC_BUDGET",
+      "source_doc": "docs/迭代/v0.574_generic_subject_vm_evolved_structure_input_to_trace_causal_transfer正式评估.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": true,
+      "findings": {
+        "classification": "FUNCTIONAL_INPUT_TO_TRACE_TRANSFER_NOT_OBSERVED_IN_FIXED_REALISTIC_BUDGET",
+        "source_support_count": 0,
+        "source_count": 32,
+        "endpoint_support_count": 0,
+        "endpoint_count": 768,
+        "diagonal_nonzero_entries": 0,
+        "off_diagonal_nonzero_entries": 0,
+        "max_diagonal_effect": 0.0,
+        "max_off_diagonal_effect": 0.0,
+        "minimum_positive_required": 0,
+        "assessment_canonical_sha256": "36f522a68943e46f39bafd29445546ee465ac8ae5748a9ad72892e0f17fc646b",
+        "assessment_file_sha256": "9845f3e5528f075d2f63913197f61e3ca516ce65967603723fd1e991679eb446",
+        "matrix_digest": "2aae7dc846aaf25f1cadf55f1666862046c6db9d65d84bdc07fa039dac405606",
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TRACE_FUNCTIONAL_ZERO_ATTRIBUTION_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.574_generic_subject_vm_evolved_structure_input_to_trace_causal_transfer正式评估.md",
+        "docs/results/SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TRACE_CAUSAL_TRANSFER.md",
+        "/home/unkloser/projects/SubjectEvolution-results/cognition_subject_vm_evolved_structure_input_trace_causal_transfer_v1/assessment.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-RAW"
+      ],
+      "claim_boundary": "Fresh neutral fixed-budget zero-state evolved-structure functional-potential assessment only. It does not establish impossibility, natural use, MOVE_SOCIAL/contact/fitness, Selection or V7.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_subject_vm_evolved_structure_input_trace_causal_transfer_v1",
+      "report_sha256": "9845f3e5528f075d2f63913197f61e3ca516ce65967603723fd1e991679eb446"
     }
   ]
 }

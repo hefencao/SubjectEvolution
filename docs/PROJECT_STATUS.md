@@ -4,15 +4,15 @@
 当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留当前执行摘要。
 
 ## 1. 当前主任务
-active experiment：`EXECUTE_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT`，状态为 **raw complete / independent functional assessment next**。
+active experiment：`ASSESS_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT`，状态为 **fresh424 functional transfer not observed / frozen-endpoint attribution next**。
 
-固定标题：`[MAIN-EXP] cognition: record SubjectVM evolved-structure input-to-trace causal transfer raw execution`。
+固定标题：`[MAIN-EXP] cognition: assess SubjectVM evolved-structure input-to-trace causal transfer audit`。
 
 ## 2. 当前结论
-fresh424 unique raw完成：32/32 source、1676 births、32 endpoint NPZ、768 endpoints，总压缩262,746 bytes；raw canonical `8cfe59a5cb51ade8dfecd45e95cfc81e3f4d3ef62faf7e86ee24deb42f3a782b`。functional replay尚未执行。
+frozen assessor单次完成：source support **0/32**、endpoint support **0/768**，全部4×4 diagonal/off-diagonal causal entries均0，max effect=0。assessment canonical `36f522a68943e46f39bafd29445546ee465ac8ae5748a9ad72892e0f17fc646b`。assay mechanics已在v0.569/v0.571独立资格，因此下一步审frozen structures的input supply→trace supply→reachability，不扩池。
 
 ## 3. 类型化任务进度树
-- `[MAIN-EXP]`：v0.573 raw complete；independent assessor next。
+- `[MAIN-EXP]`：v0.574 formal assessment complete；source-first zero attribution next。
 - `[BRANCH-EXP]`：无HOLD探索。
 - `[PARAM-EXP]`：无活动参数实验。
 - `[EVOLVE-ENV]`：无活动环境工程。
@@ -21,12 +21,12 @@ fresh424 unique raw完成：32/32 source、1676 births、32 endpoint NPZ、768 e
 - `[DOC-GOV]`：risk-based validation保持。
 
 ## 4. 下一唯一 P0
-`ASSESS_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT`
+`REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TRACE_FUNCTIONAL_ZERO_ATTRIBUTION_SOURCE_FIRST`
 
-raw closeout canonical后单次执行frozen assessor。
+只读frozen424 endpoint snapshots，按external-current input supply→entity-reference trace supply→graph reachability归因；不执行fresh science。
 
 ## 5. 科学边界
-raw仅证明结构snapshot完整；functional prevalence、movement/contact/fitness、Selection/V7仍未判定。
+fixed-budget zero-state structural functional transfer未观察到；尚未证明不可能，也未触及natural use、movement/contact/fitness、Selection/V7。
 
 ## 6. validation governance
-raw closeout只跑governance + 轻量PARAMETER metadata validation；不重跑scientific runner。稳定治理锚点 **SG-11G4** / `12b18282` 保持。
+formal closeout只跑governance + 轻量PARAMETER metadata validation；不重跑assessor。稳定治理锚点 **SG-11G4** / `12b18282` 保持。

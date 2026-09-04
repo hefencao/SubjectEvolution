@@ -6180,6 +6180,18 @@
         "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-RAW"
       ],
       "next_p0": "ASSESS_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-ASSESSMENT",
+      "experiment_id": "ASSESS_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+      "status": "ACCEPT_FIXED_BUDGET_FUNCTIONAL_ZERO_ATTRIBUTE_FROZEN_ENDPOINTS_NEXT",
+      "source_doc": "docs/迭代/v0.574_generic_subject_vm_evolved_structure_input_to_trace_causal_transfer正式评估.md",
+      "decision": "Accept the preregistered all-zero fresh424 functional replay result without widening. Because assay mechanics are independently qualified, next attribute the zero on frozen endpoint structures in supply→reachability order before any new experiment or mechanism change.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-RAW",
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-ASSESSMENT"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TRACE_FUNCTIONAL_ZERO_ATTRIBUTION_SOURCE_FIRST"
     }
   ]
 }
