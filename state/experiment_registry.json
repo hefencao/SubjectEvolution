@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_EVOLVABILITY_PROFILE_COMPOSITION_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_ADDRESS_WIRING_EVOLVABILITY",
   "next_experiment_ids": [
-    "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_ADDRESS_WIRING_EVOLVABILITY"
+    "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_ECOLOGICAL_TOPOLOGY_ADDRESS_WIRING_SUPPLY_AUDIT"
   ],
   "experiments": [
     {
@@ -34403,12 +34403,12 @@
     {
       "id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_ADDRESS_WIRING_EVOLVABILITY",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_ZERO_SIMULATION_UNIFIED_TOPOLOGY_ADDRESS_WIRING_EVOLVABILITY_PREFLIGHT",
+      "status": "COMPLETE_UNIFIED_TOPOLOGY_ADDRESS_WIRING_MECHANICALLY_QUALIFIED_ROLE_NEUTRAL_COORDINATE_COVERAGE_NGLK_HOST_COVARIANCE_EXACT_ECOLOGICAL_SUPPLY_PREREGISTRATION_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically qualify the minimal production-unified cognition + carrier-preserving topology + NGLK composition and verify role-neutral birth mutation can create/inherit entity-slot feature to matching entity-reference token address wiring without world execution or F1-specific learning-stack changes.",
       "parent_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_EVOLVABILITY_PROFILE_COMPOSITION_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.548_current-observed_entity_targeted_move_social_unified_topology_evolvability_profile_composition_source-first审查.md",
+      "source_doc": "docs/迭代/v0.549_current-observed_entity_targeted_move_social_unified_topology_address_wiring_evolvability机械预检.md",
       "stop_conditions": [
         "Zero Simulation/world steps; use only nonfresh mechanical identities and no 422 rerun/reassessment or future scientific seed family.",
         "Compose only production unified cognition + production standing topology subconfig + NGLK for source-health incidence; keep feedback-ingress evolution, feedback-plasticity evolution and interaction-event reception off.",
@@ -34451,13 +34451,80 @@
         "shared_runtime_change_authorized": false,
         "parameter_changes_authorized": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "mechanical_seed": 5490001,
+        "mechanical_identity_budget": 65536,
+        "max_workers": 16,
+        "preflight_canonical_sha256": "25bb42d1e59596a0666e909998f53f6d52e266890699e5d8d73a16d0a0665e03",
+        "preflight_file_sha256": "2a1adabcd834a8e06de85aa22e3187ff9b77487f9fc0852e76fef4ac66dd6cb8",
+        "preflight_runner_file_sha256": "90ac8d4825a86e83257a6154e257d012df76170a13e08cd28ce0e6d44f90c14e",
+        "contract_test_file_sha256": "f60ea1311661a4aebae442b2c8b1cab9f2d0600fa16d057dc2511646ad755315",
+        "input_coordinate_support_count": 462,
+        "trace_coordinate_support_count": 24,
+        "active_input_trace_births": 19794,
+        "nglk_on_same_host_births": 19794,
+        "nglk_off_same_host_births": 2463,
+        "topology_accounting_exact_between_nglk_on_off": true,
+        "stream_mismatch_count": 0,
+        "descriptive_direct_matching_motif_nglk_on": 11,
+        "descriptive_direct_matching_motif_nglk_off": 2,
+        "descriptive_projection_used_for_identity_selection": false,
+        "descriptive_projection_used_as_scientific_prevalence": false,
+        "generic_structural_inheritance_exact": true,
+        "topology_birth_cost_reconstruction_exact": true,
+        "byte_exact_repeated_preflight": true,
+        "ecological_supply_qualified": false,
+        "next_p0": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_ECOLOGICAL_TOPOLOGY_ADDRESS_WIRING_SUPPLY_AUDIT"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-EVOLVABILITY-PROFILE-COMPOSITION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-ADDRESS-WIRING-EVOLVABILITY-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation mechanical preflight qualifies the minimal production-unified topology/NGLK path: 462/462 input and 24/24 trace coordinates are reached in the fixed 65,536-identity standing source-health panel; topology mutation marginals are exact between NGLK on/off, while all 19,794 births with active input+trace share one node host under NGLK versus 2,463 without it. A narrow matching external currentness→reference-token projection appears 11 vs 2 but is descriptive only. Structural inheritance and 353,787-unit birth-cost reconstruction are exact. Ecological 0.01 supply remains unqualified.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_ECOLOGICAL_TOPOLOGY_ADDRESS_WIRING_SUPPLY_AUDIT"
+      ]
+    },
+    {
+      "id": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_ECOLOGICAL_TOPOLOGY_ADDRESS_WIRING_SUPPLY_AUDIT",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_FRESH_ZERO_SIMULATION_ECOLOGICAL_TOPOLOGY_ADDRESS_WIRING_SUPPLY_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Prospectively freeze a fresh zero-Simulation structural-supply audit for the production ecological topology birth incidence (0.01) on the already-qualified minimal unified cognition + carrier-preserving topology + NGLK composition before any world, fitness or Selection experiment.",
+      "parent_experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_ADDRESS_WIRING_EVOLVABILITY",
+      "source_doc": "docs/迭代/v0.549_current-observed_entity_targeted_move_social_unified_topology_address_wiring_evolvability机械预检.md",
+      "stop_conditions": [
+        "Do not read fresh structural/mutation outcomes before the preregistration freezes the fresh identity family, fixed birth budget, repeat hierarchy and estimand.",
+        "Keep Simulation/world/fitness/Selection parent choice at zero; this is a structural birth-supply audit only.",
+        "Use current production unified cognition + carrier-preserving topology evolution + NGLK only; keep feedback-ingress evolution, feedback-plasticity evolution and interaction-event reception off.",
+        "Use the existing ecological topology owner probability 0.01 and generic field probability 0.65 exactly; do not tune from fresh422 or v0.549 descriptive motif counts.",
+        "Standing 0.75 is historical mechanical/source-health evidence only and may not be used as a rescue arm or substituted for ordinary ecological incidence.",
+        "Freeze source-balanced reporting and no run-until-positive/pool widening/replacement/extension rules before execution.",
+        "No MOVE_SOCIAL/currentness-specific mutation, target/mate selector, semantic reward, contact/fitness claim, Selection or V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "fresh_identity_family_selected": false,
+        "fresh_structural_supply_read": false,
+        "ecological_topology_owner_probability": 0.01,
+        "topology_field_probability": 0.65,
+        "minimal_composition_only": true,
+        "standing_owner_used_in_formal_ecological_audit": false,
+        "parameter_changes_authorized": false,
+        "shared_runtime_change_authorized": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-EVOLVABILITY-PROFILE-COMPOSITION"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-ADDRESS-WIRING-EVOLVABILITY-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation mechanical/static source-health preflight; no fresh scientific supply or world execution is authorized.",
+      "result_summary": "Pending prospective preregistration; no fresh ecological structural supply has been read or executed.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
