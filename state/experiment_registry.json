@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_FRESH_DIAGNOSTIC_INFORMATION_VALUE_SOURCE_FIRST",
+  "active_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC",
   "next_experiment_ids": [
-    "PREREGISTER_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC"
+    "EXECUTE_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC"
   ],
   "experiments": [
     {
@@ -36960,12 +36960,12 @@
     {
       "id": "PREREGISTER_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC",
       "type": "PREREGISTRATION",
-      "status": "PENDING_PROSPECTIVE_FRESH_FAMILY_AUDIT_AND_TARGET_FREEZE",
+      "status": "COMPLETE_TARGET_FROZEN_FRESH_428XXX_SINGLE_USE_RAW_NEXT",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Prospectively select the first clean fresh family and freeze the immutable32×256 candidate-time coactivation diagnostic target, including bounded streaming raw accounting and independent source-support assessment, without executing fresh science.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_FRESH_DIAGNOSTIC_INFORMATION_VALUE_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.596_generic_subject_vm_operation_token_candidate_time_coactivation_fresh_diagnostic_information_value_source-first审查.md",
+      "source_doc": "docs/迭代/v0.597_generic_subject_vm_operation_token_candidate_time_coactivation_diagnostic预注册.md",
       "stop_conditions": [
         "Only after v0.596 is canonical on main.",
         "Audit one candidate family prospectively and stop at first clean family.",
@@ -36977,18 +36977,82 @@
         "simulation_runs": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false,
-        "future_fresh_family_selected": false,
+        "future_fresh_family_selected": true,
+        "rejected_candidate_family": 427,
+        "rejected_collision_token": 427104,
+        "fresh_family": 428,
+        "fresh_seed_range": [
+          428101,
+          428132
+        ],
+        "standing_entity_id_range": [
+          428400001,
+          428402304
+        ],
+        "standing_subject_id_range": [
+          428500001,
+          428502304
+        ],
         "source_count": 32,
         "world_steps_per_source": 256,
         "maximum_world_steps": 8192,
+        "ordinary_world_no_bearing_intervention": true,
+        "raw_persists_full_node_tape": false,
+        "raw_classifies_stage_loss": false,
+        "source_identity_count": 21,
+        "target_canonical_sha256": "e6e7cf2a20a8f80d803091abe0c79919c3e5a66b04fd00525add298574edc114",
+        "target_file_sha256": "f84417edb255d0e40fb606337f1b3b2ddb983a36bcc4daf1545402b824e14a77",
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-FRESH-INFORMATION-VALUE-REVIEW"
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-FRESH-INFORMATION-VALUE-REVIEW",
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-PREREGISTRATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending prospective fresh-family audit and immutable target freeze.",
+      "result_summary": "Fresh428 immutable target frozen prospectively after427 was rejected for an existing independent numeric identity. The panel is32×256=8192 ordinary-world steps with bounded candidate-time aggregates only; raw does not classify stage loss and no bearing intervention/full node tape is present.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC"
+      ]
+    },
+    {
+      "id": "EXECUTE_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC",
+      "type": "FORMAL_EXECUTION",
+      "status": "PENDING_FRESH_428XXX_SINGLE_USE_RAW_EXECUTION",
+      "evidence_class": "RAW_EXECUTION",
+      "new_mechanism": false,
+      "purpose": "Execute the frozen fresh42832×256 ordinary-world candidate-time coactivation diagnostic exactly once, persisting only bounded per-source aggregates without scientific stage-loss assessment.",
+      "parent_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC",
+      "source_doc": "docs/迭代/v0.597_generic_subject_vm_operation_token_candidate_time_coactivation_diagnostic预注册.md",
+      "stop_conditions": [
+        "Only after v0.597 preregistration is canonical on main.",
+        "Verify target/source identity exact and result/log roots absent immediately before launch.",
+        "Invoke frozen runner exactly once with max-workers16 or0; no resume/rerun/overwrite after root consumption.",
+        "Complete all32×256 world steps; raw must not classify stage loss or persist full node tapes/stable row identity lists.",
+        "No source replacement/window extension/parameter changes; Selection/V7 HOLD."
+      ],
+      "protocol": {
+        "single_use": true,
+        "fresh_seed_range": [
+          428101,
+          428132
+        ],
+        "source_count": 32,
+        "world_steps_per_source": 256,
+        "maximum_world_steps": 8192,
+        "preferred_max_workers": 16,
+        "target_canonical_sha256": "e6e7cf2a20a8f80d803091abe0c79919c3e5a66b04fd00525add298574edc114",
+        "target_file_sha256": "f84417edb255d0e40fb606337f1b3b2ddb983a36bcc4daf1545402b824e14a77",
+        "scientific_assessment_performed": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending unique fresh428 raw execution after canonical preregistration.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

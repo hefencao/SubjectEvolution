@@ -1,0 +1,39 @@
+{
+  "candidate_families_reviewed": [
+    427,
+    428
+  ],
+  "candidate_result_root_absent": true,
+  "canonical_sha256": "53f303ac0ebe0a68781c23597d86fd9cbfe4998646a9a8c234537e7b83607f12",
+  "external_namespace_text_hits": 0,
+  "external_path_hits": 0,
+  "external_seed_text_hits": 0,
+  "git_namespace_text_hits": 0,
+  "git_path_hits": 0,
+  "git_seed_text_hits": 0,
+  "rejected_families": [
+    {
+      "collision": "427104",
+      "family": 427,
+      "location": "studies/d1m_fixed_conservative_turnover_v1/frozen/qualification-marginal/seed_92103_summary.json",
+      "reason": "independent numeric token collision"
+    }
+  ],
+  "schema": "se-cognition-subject-vm-operation-token-candidate-time-coactivation-fresh-identity-audit-v1",
+  "selected_family": 428,
+  "source_count": 32,
+  "source_seed_range": [
+    428101,
+    428132
+  ],
+  "standing_entity_id_range": [
+    428400001,
+    428402304
+  ],
+  "standing_subject_id_range": [
+    428500001,
+    428502304
+  ],
+  "stopped_at_first_clean_family": true,
+  "strict_boundary": "numeric identity must not be embedded in an alphanumeric/underscore token; SHA substrings are not identity collisions"
+}

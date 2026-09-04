@@ -6456,6 +6456,18 @@
         "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-FRESH-INFORMATION-VALUE-REVIEW"
       ],
       "next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC",
+      "status": "ACCEPT_FRESH_428XXX_IMMUTABLE_TARGET_SINGLE_USE_RAW_NEXT",
+      "source_doc": "docs/迭代/v0.597_generic_subject_vm_operation_token_candidate_time_coactivation_diagnostic预注册.md",
+      "decision": "Reject427 after a pre-existing independent numeric identity collision at427104; accept428 as the first strict-boundary clean family and freeze the32×256 ordinary-world candidate-time coactivation target. Remove the historically no-op bearing intervention, persist bounded aggregates only, and keep raw/assessment separate. Proceed only to the unique raw execution; no adaptive extension or mechanism change.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-FRESH-INFORMATION-VALUE-REVIEW",
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-PREREGISTRATION"
+      ],
+      "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC"
     }
   ]
 }

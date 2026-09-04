@@ -1,0 +1,197 @@
+{
+  "schema": "se-cognition-subject-vm-operation-token-candidate-time-coactivation-diagnostic-target-v1",
+  "study_id": "COGNITION_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC_V1",
+  "seeds": [
+    428101,
+    428102,
+    428103,
+    428104,
+    428105,
+    428106,
+    428107,
+    428108,
+    428109,
+    428110,
+    428111,
+    428112,
+    428113,
+    428114,
+    428115,
+    428116,
+    428117,
+    428118,
+    428119,
+    428120,
+    428121,
+    428122,
+    428123,
+    428124,
+    428125,
+    428126,
+    428127,
+    428128,
+    428129,
+    428130,
+    428131,
+    428132
+  ],
+  "source_count": 32,
+  "world_steps_per_source": 256,
+  "maximum_total_world_steps": 8192,
+  "standing_generations": 3,
+  "standing_owner_probability": 0.75,
+  "ecological_owner_probability": 0.01,
+  "input_width": 462,
+  "trace_width": 24,
+  "ordinary_world_no_bearing_intervention": true,
+  "topology_physical_cost_enabled": true,
+  "recording_only": true,
+  "arm_count": 1,
+  "families": [
+    "entity",
+    "relation",
+    "item",
+    "action",
+    "argument",
+    "query"
+  ],
+  "family_stages": [
+    "structural",
+    "executed",
+    "nonzero",
+    "positive",
+    "exact_one"
+  ],
+  "action_primary_chain": [
+    "all_sources",
+    "structural",
+    "executed",
+    "nonzero",
+    "positive",
+    "exact_one",
+    "candidate_emitted"
+  ],
+  "family_loss_rule": "per family largest adjacent source-support drop across structural→executed→nonzero→positive→exact_one; earliest tie",
+  "action_loss_rule": "largest adjacent source-support drop across all_sources→structural→executed→nonzero→positive→exact_one→candidate_emitted; earliest tie",
+  "coexpression_pairs": [
+    "action_entity",
+    "action_argument",
+    "action_relation",
+    "action_item"
+  ],
+  "coexpression_rule": "compare sources with both families positive anywhere against sources with same-activation positive coexpression; no pooling across partner families",
+  "no_pass_fail_threshold": true,
+  "zero_is_complete_result": true,
+  "row_totals_secondary_to_source_support": true,
+  "standing_identity": {
+    "entity_range": [
+      428400001,
+      428402304
+    ],
+    "subject_range": [
+      428500001,
+      428502304
+    ],
+    "mapping": "source_index*72+(generation-1)*24+row"
+  },
+  "fresh_identity_audit_file_sha256": "aad2fa1562a3df8ec0446913969079673fa8fa5fe07f2871cca4912c2d41bcb9",
+  "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_subject_vm_operation_token_candidate_time_coactivation_diagnostic_v1",
+  "log_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_subject_vm_operation_token_candidate_time_coactivation_diagnostic_v1_logs",
+  "run_until_positive": false,
+  "source_replacement": false,
+  "window_extension": false,
+  "parameter_changes": false,
+  "raw_classifies_stage_loss": false,
+  "raw_persists_full_node_tape": false,
+  "raw_persists_stable_ids": false,
+  "scientific_assessment_separate": true,
+  "selection_qualification": false,
+  "V7_authorized": false,
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.596_generic_subject_vm_operation_token_candidate_time_coactivation_fresh_diagnostic_information_value_source-first审查.md",
+      "sha256": "3bfa2b9e674de58999695656c21c8951eceea059714142c824bd805ab5d5d731"
+    },
+    {
+      "path": "docs/迭代/v0.597_generic_subject_vm_operation_token_candidate_time_coactivation_diagnostic预注册.md",
+      "sha256": "74976a0f55e1b62fa23f4da0afd1b45a3db31cb3decb975da83b15acb844d6f2"
+    },
+    {
+      "path": "studies/cognition_subject_vm_operation_token_candidate_time_coactivation_observer_preflight_v1/preflight.py",
+      "sha256": "704cd4de96cdfadff201748a8950bc638377653364e1baa0d590a8450220edc1"
+    },
+    {
+      "path": "studies/cognition_subject_vm_operation_token_candidate_time_coactivation_diagnostic_recorder_preflight_v1/preflight.py",
+      "sha256": "efd12e31da95b174f1f41455f8954ab4d4ed44c08eb776552f4700050c06f47b"
+    },
+    {
+      "path": "studies/cognition_subject_vm_operation_token_candidate_time_coactivation_diagnostic_recorder_preflight_v1/preflight.json",
+      "sha256": "0860ecddf79e9744178f0df33b7d19f014582f876cd09a637420d917b2987ac9"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_basis_invariant_world_diagnostic_v1/pipeline.py",
+      "sha256": "0d005d22fccddfb8441045b1cbc901806dae5bb343cf607f13b072520952b421"
+    },
+    {
+      "path": "src/se/runtime/sim.py",
+      "sha256": "89618d6a44b26d7ebafbce3710fb37bf40eb802e047ded2d6d52d6045b28e626"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "159d6c5813fdcbb40327d2e5d72fc6820f263a0a8a2014ad0f29f669552d2777"
+    },
+    {
+      "path": "src/se/subject_vm/activation.py",
+      "sha256": "92f4e72ecac819bfaf7a72888420f2512fee648c4bc34358dc5952d1173d73e1"
+    },
+    {
+      "path": "src/se/subject_vm/action_candidate.py",
+      "sha256": "d99a09e6537473bc9cc1a3f7219c1ba66226aca44f0650a68c51a226832227b5"
+    },
+    {
+      "path": "src/se/subject_vm/profiles.py",
+      "sha256": "d0f2298789bd003c597b8a70f588dde8d32b2486ed6b6d987790c3ddf7b18ba3"
+    },
+    {
+      "path": "src/se/subject_vm/lifecycle.py",
+      "sha256": "f70453e2405a0a4432ba74c713d4a4f28f5715fd716d399109a70137f0215c18"
+    },
+    {
+      "path": "studies/cognition_subject_vm_operation_token_candidate_time_coactivation_diagnostic_v1/fresh_identity_audit.json",
+      "sha256": "aad2fa1562a3df8ec0446913969079673fa8fa5fe07f2871cca4912c2d41bcb9"
+    },
+    {
+      "path": "studies/cognition_subject_vm_operation_token_candidate_time_coactivation_diagnostic_v1/pipeline.py",
+      "sha256": "1dd97c9b72ccbecfdadd34b1a527638f2a6855ccc83ecc55a79d7ef26ac5e159"
+    },
+    {
+      "path": "studies/cognition_subject_vm_operation_token_candidate_time_coactivation_diagnostic_v1/recorder.py",
+      "sha256": "f9d8029a5fa76acafc6f1d8d8ee0432853b66665f1087b8f732d4fd749fd112c"
+    },
+    {
+      "path": "studies/cognition_subject_vm_operation_token_candidate_time_coactivation_diagnostic_v1/contract.py",
+      "sha256": "588fcb416c3d03843c14dabc33e809798183bd97c3302b0ae44f96e76c33b0f3"
+    },
+    {
+      "path": "studies/cognition_subject_vm_operation_token_candidate_time_coactivation_diagnostic_v1/run_panel.py",
+      "sha256": "c8841aab052f4538235657ec168fff0031d457233a6e8b60e58ed54fee358f47"
+    },
+    {
+      "path": "studies/cognition_subject_vm_operation_token_candidate_time_coactivation_diagnostic_v1/independent_assessment.py",
+      "sha256": "288ae0d59936b9061ca41369bf6cceb2428a20fc547173d68f5e348057e70d75"
+    },
+    {
+      "path": "studies/cognition_subject_vm_operation_token_candidate_time_coactivation_diagnostic_v1/test_contract.py",
+      "sha256": "7da18705b2f20289bb8764753d6baa3a75dd448e1ff9c150a9384c9fb1cd97bb"
+    },
+    {
+      "path": "studies/cognition_subject_vm_operation_token_candidate_time_coactivation_diagnostic_v1/README.md",
+      "sha256": "1e79e72ec372a1c36282b5372a254d2fdabac555e5b4d3573312033076c61672"
+    },
+    {
+      "path": "studies/cognition_subject_vm_operation_token_candidate_time_coactivation_diagnostic_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "a73f4b6da7e70598f2d4501b9796b90275d1b753dd8bf8c069f1b362474c93f5"
+    }
+  ],
+  "canonical_sha256": "e6e7cf2a20a8f80d803091abe0c79919c3e5a66b04fd00525add298574edc114"
+}

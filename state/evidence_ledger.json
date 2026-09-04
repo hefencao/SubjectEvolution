@@ -19006,6 +19006,45 @@
         "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-RECORDER-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation information-value review only. It authorizes prospective preregistration, not a mechanism/capability claim; no fresh identity is selected yet."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC",
+      "evidence_class": "PREREGISTRATION",
+      "status": "FRESH_428XXX_32X256_IMMUTABLE_TARGET_FROZEN",
+      "source_doc": "docs/迭代/v0.597_generic_subject_vm_operation_token_candidate_time_coactivation_diagnostic预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "rejected_family": 427,
+        "rejected_collision_token": 427104,
+        "selected_family": 428,
+        "fresh_seed_range": [
+          428101,
+          428132
+        ],
+        "source_count": 32,
+        "world_steps_per_source": 256,
+        "maximum_world_steps": 8192,
+        "ordinary_world_no_bearing_intervention": true,
+        "bounded_aggregate_raw_only": true,
+        "target_canonical_sha256": "e6e7cf2a20a8f80d803091abe0c79919c3e5a66b04fd00525add298574edc114",
+        "target_file_sha256": "f84417edb255d0e40fb606337f1b3b2ddb983a36bcc4daf1545402b824e14a77",
+        "source_identity_count": 21,
+        "result_root_absent_at_freeze": true,
+        "log_root_absent_at_freeze": true,
+        "next_component": "EXECUTE_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC"
+      },
+      "artifacts": [
+        "docs/迭代/v0.597_generic_subject_vm_operation_token_candidate_time_coactivation_diagnostic预注册.md",
+        "studies/cognition_subject_vm_operation_token_candidate_time_coactivation_diagnostic_v1/target.json",
+        "studies/cognition_subject_vm_operation_token_candidate_time_coactivation_diagnostic_v1/fresh_identity_audit.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-FRESH-INFORMATION-VALUE-REVIEW"
+      ],
+      "claim_boundary": "Prospective preregistration only: no fresh428 world step or scientific result yet. No mechanism/rate/generation/binder change, capability threshold, Selection or V7."
     }
   ]
 }
